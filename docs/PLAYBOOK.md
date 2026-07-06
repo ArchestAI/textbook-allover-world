@@ -3,7 +3,9 @@
 > Everything learned building the first 6 lanes (India, Greece, Turkey, Ethiopia +
 > Japan/Mexico samples; 449 events, 429 verified). Read this before adding a country.
 > Companion docs: `sources.md` (where textbooks live), `prior-art.md` (who came before),
-> `llm-extraction.md` (the cheap-model eval), `museums.md` (Phase 1b artifacts).
+> `llm-extraction.md` (the cheap-model eval), `museums.md` (Phase 1b artifacts),
+> `MODEL-REQUIREMENTS.md` (which model tier each step needs), `OPEN-SOURCING.md`
+> (path + workload to publication).
 > The vision is `../readme.md` (the user's words — never edit it); the roadmap is `../PLAN.md`.
 
 ---
