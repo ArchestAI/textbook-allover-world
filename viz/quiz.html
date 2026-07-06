@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>One Earth — where was your heart schooled?</title>
+<style>
+  :root {
+    --bg: #121110;
+    --bg-soft: #1a1816;
+    --ink: #e9e2d4;
+    --ink-dim: #9b9183;
+    --ink-faint: #5e574d;
+    --gold: #c9a86a;
+    --line: #2c2925;
+    --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: var(--bg); color: var(--ink); font-family: var(--serif); line-height: 1.65; }
+  a { color: var(--gold); text-decoration: none; }
+
+  .top {
+    max-width: 900px; margin: 0 auto; padding: 34px 28px 0;
+    display: flex; justify-content: space-between; align-items: baseline;
+    font-size: 13px; letter-spacing: .18em; text-transform: uppercase; color: var(--ink-dim);
+  }
+  .top .mark b { color: var(--ink); font-weight: 400; }
+  .top .mark .accent { color: var(--gold); }
+  .top a { border-bottom: 1px dotted var(--gold); padding-bottom: 1px; }
+
+  main { max-width: 880px; margin: 0 auto; padding: 46px 28px 90px; }
+  h1 { text-align: center; font-size: 36px; font-weight: 400; line-height: 1.25; }
+  .sub { text-align: center; font-style: italic; color: var(--ink-dim); font-size: 16.5px; max-width: 640px; margin: 14px auto 0; }
+
+  .progress { margin: 38px auto 6px; max-width: 560px; display: flex; align-items: center; gap: 14px; }
+  .p-track { flex: 1; height: 1px; background: var(--line); position: relative; }
+  .p-fill { position: absolute; left: 0; top: -0.5px; height: 2px; background: var(--gold); transition: width .4s ease; }
+  .p-num { color: var(--ink-faint); font-size: 12.5px; letter-spacing: .12em; }
+
+  .ask { text-align: center; color: var(--gold); font-style: italic; font-size: 18px; margin: 26px 0 22px; min-height: 28px; }
+  .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+  @media (max-width: 720px) { .pair { grid-template-columns: 1fr; } }
+  .opt {
+    background: var(--bg-soft); border: 1px solid var(--line); border-radius: 10px;
+    padding: 26px 26px 22px; cursor: pointer; text-align: left;
+    font-family: var(--serif); color: var(--ink); font-size: 17.5px; font-style: italic; line-height: 1.8;
+    transition: border-color .25s ease, transform .25s ease;
+    display: flex; align-items: center; min-height: 150px;
+  }
+  .opt:hover { border-color: var(--gold); transform: translateY(-2px); }
+  .opt.chosen { border-color: var(--gold); background: rgba(201,168,106,.07); }
+  .pass-row { text-align: center; margin-top: 20px; }
+  .pass {
+    background: none; border: none; cursor: pointer; font-family: var(--serif);
+    color: var(--ink-faint); font-size: 13px; letter-spacing: .14em; text-transform: uppercase;
+    border-bottom: 1px solid transparent; padding-bottom: 2px;
+  }
+  .pass:hover { color: var(--ink-dim); border-bottom-color: var(--ink-dim); }
+
+  /* result */
+  .verdict-kicker { text-align: center; font-size: 12.5px; letter-spacing: .24em; text-transform: uppercase; color: var(--gold); margin-top: 40px; }
+  .verdict { text-align: center; font-size: 44px; font-weight: 400; margin-top: 10px; }
+  .verdict .local { color: var(--ink-faint); font-size: 22px; margin-left: 14px; }
+  .kinship { max-width: 540px; margin: 30px auto 0; }
+  .k-row { display: flex; align-items: center; gap: 12px; margin-top: 10px; }
+  .k-name { width: 90px; text-align: right; font-size: 13.5px; letter-spacing: .1em; }
+  .k-track { flex: 1; height: 6px; background: var(--bg-soft); border-radius: 3px; overflow: hidden; }
+  .k-fill { height: 100%; border-radius: 3px; }
+  .k-pct { width: 44px; color: var(--ink-faint); font-size: 12.5px; }
+  h2.r { font-weight: 400; font-size: 15px; letter-spacing: .22em; text-transform: uppercase; color: var(--gold); margin: 52px 0 4px; text-align: center; }
+  .r-sub { text-align: center; color: var(--ink-faint); font-size: 13px; font-style: italic; }
+  .tastes { max-width: 640px; margin: 20px auto 0; }
+  .taste { margin-top: 14px; text-align: center; }
+  .taste b { font-weight: 400; color: var(--ink); font-size: 17px; }
+  .taste .t-line { color: var(--ink-dim); font-style: italic; font-size: 14.5px; }
+  .sources { max-width: 680px; margin: 20px auto 0; }
+  .src { margin-top: 14px; color: var(--ink-dim); font-size: 14.5px; }
+  .src .q { font-style: italic; color: var(--ink); }
+  .src .who { color: var(--ink-faint); font-size: 13px; }
+  .src .who b { font-weight: 400; }
+  .again-row { text-align: center; margin-top: 54px; }
+  .again {
+    background: transparent; border: 1px solid var(--line); border-radius: 999px;
+    color: var(--ink-dim); font-family: var(--serif); font-size: 14px; letter-spacing: .06em;
+    padding: 9px 24px; cursor: pointer; transition: all .25s ease;
+  }
+  .again:hover { border-color: var(--gold); color: var(--gold); }
+  .disclaim { text-align: center; color: var(--ink-faint); font-size: 13px; font-style: italic; margin-top: 34px; }
+
+  footer { text-align: center; color: var(--ink-faint); font-size: 13px; padding: 10px 0 60px; }
+  footer .one-earth { letter-spacing: .3em; text-transform: uppercase; color: var(--ink-dim); margin-bottom: 8px; }
+</style>
+</head>
+<body>
+
+<div class="top">
+  <div class="mark"><b>One <span class="accent">Earth</span></b> · the taste quiz</div>
+  <div><a href="index.html">← the timeline</a> &nbsp;·&nbsp; <a href="tellings.html">the tellings</a></div>
+</div>
+
+<main id="main"></main>
+
+<footer>
+  <div class="one-earth">No one country · One earth</div>
+  <div>Scored against what 7 countries' real textbooks emphasize — nothing more scientific than that, nothing less real either.</div>
+</footer>
+
+<script src="data.js"></script>
+<script>
+(function () {
+  const D = window.WORLD;
+  const countries = D.countries;
+  const events = D.events;
+  const cinfo = Object.fromEntries(countries.map(c => [c.code, c]));
+  const main = document.getElementById('main');
+  const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+
+  /* ---------- the taught-spirit profiles ----------
+     P(c,t): share of country c's emphasis-weighted theme mass on theme t.
+     z(c,t): how distinctively country c teaches t, vs the other books. */
+  const mass = {}, tot = {};
+  for (const e of events) {
+    const w = e.emphasis || 3;
+    for (const t of e.themes) {
+      mass[e.country] = mass[e.country] || {};
+      mass[e.country][t] = (mass[e.country][t] || 0) + w;
+      tot[e.country] = (tot[e.country] || 0) + w;
+    }
+  }
+  const themes = [...new Set(events.flatMap(e => e.themes))];
+  const Z = {}; // Z[t][c]
+  for (const t of themes) {
+    const shares = countries.map(c => 1000 * ((mass[c.code] || {})[t] || 0) / (tot[c.code] || 1));
+    const mu = shares.reduce((a, b) => a + b, 0) / shares.length;
+    const sd = Math.sqrt(shares.reduce((a, b) => a + (b - mu) * (b - mu), 0) / shares.length) || 1;
+    Z[t] = {};
+    countries.forEach((c, i) => Z[t][c.code] = (shares[i] - mu) / sd);
+  }
+  const distinct = t => Math.max(...countries.map(c => Math.abs(Z[t][c.code]))) >= 0.9;
+
+  /* the 28 spirits, in the vocabulary's own words (schema/themes.md) */
+  const SPIRIT = {
+    'heroism': 'we worship heroes', 'sacrifice': 'dying for others is honored',
+    'duty-rules': 'obeying duty even unto death', 'refusing-gold': 'the sage who refuses wealth and power',
+    'looking-inward': 'philosophy that turns inside', 'generosity': 'kindness and giving honored',
+    'women-rising': 'women who stood up to lead', 'inner-war': 'civil war suffered and overcome',
+    'unification': 'fragments made one nation', 'liberation': 'throwing off a foreign ruler',
+    'golden-age': 'a remembered peak of art and thought', 'defeat-reckoning': 'defeat and humiliation remembered',
+    'reform': 'choosing to remake yourselves', 'power-hunger': 'the warning about those who seek power',
+    'exploration': 'setting out into the unknown', 'endurance': 'surviving catastrophe together',
+    'word-power': 'the poem as national soul', 'justice-cry': 'standing against injustice at personal cost',
+    'martyrdom': 'a death that becomes a banner', 'builders': 'pride in what hands built',
+    'knowledge-quest': 'honoring those who sought to understand', 'art-soul': "art and music as the nation's soul",
+    'uprooted': 'the grief of expulsion remembered', 'never-again': 'horror remembered as a vow',
+    'one-earth': 'trying to build peace among nations', 'critical-eye': 'questioning sources and the powerful',
+    'common-life': 'the dignity of ordinary people', 'resource-sovereignty': "taking back the land's wealth",
+  };
+
+  /* ---------- authored forks: pure spirit contrast, nothing to recognize ---------- */
+  const AUTHORED = [
+    { ask: 'A story stays with you when…', a: { text: 'the hero dies — and the death becomes a banner carried for centuries.', themes: ['martyrdom', 'sacrifice'] }, b: { text: 'the hero wins — and then refuses the reward and walks away.', themes: ['refusing-gold', 'generosity'] } },
+    { ask: 'The chapter you would reread first:', a: { text: 'a remembered peak — the age when art and thought burned brightest.', themes: ['golden-age', 'art-soul'] }, b: { text: 'a catastrophe survived together — the famine, the fire, the city rebuilt.', themes: ['endurance', 'never-again'] } },
+    { ask: 'A textbook does its job when it…', a: { text: 'teaches you to question the archive, the victors — even itself.', themes: ['critical-eye'] }, b: { text: 'gives ordinary lives their dignity — farmers, frontier guards, kitchens.', themes: ['common-life'] } },
+    { ask: 'Which founding feels truer to you?', a: { text: 'fragments patiently gathered into one nation.', themes: ['unification', 'builders'] }, b: { text: 'a foreign ruler thrown off — liberty as the nation’s birthday.', themes: ['liberation'] } },
+    { ask: 'The mind you admire most…', a: { text: 'turns inward — the sage who conquers the self.', themes: ['looking-inward'] }, b: { text: 'sets out — the traveler who walks off the edge of the map.', themes: ['exploration', 'knowledge-quest'] } },
+  ];
+  const N_QUOTE = 5;
+
+  /* ---------- quote pool for the sampled questions ---------- */
+  const pool = [];
+  for (const e of events) {
+    const q = e.quote || {};
+    let txt = q.translation_en || '';
+    if (!txt && q.text) {
+      let ascii = 0; for (const ch of q.text) if (ch.charCodeAt(0) < 128) ascii++;
+      if (ascii / q.text.length > 0.9) txt = q.text;
+    }
+    if (!txt || txt.length < 40 || txt.length > 240) continue;
+    if (!e.themes.length || !e.themes.some(distinct)) continue;
+    pool.push({ country: e.country, text: txt, themes: e.themes, id: e.id, title: e.title.en, src: (e.source || {}).title || '' });
+  }
+
+  const shuffle = arr => { for (let i = arr.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [arr[i], arr[j]] = [arr[j], arr[i]]; } return arr; };
+
+  function samplePairs() {
+    const items = shuffle(pool.slice());
+    const pairs = [], usedC = {};
+    const disjoint = (x, y) => !x.themes.some(t => y.themes.includes(t));
+    while (pairs.length < N_QUOTE && items.length) {
+      const a = items.shift();
+      let bi = -1;
+      for (let pass = 0; pass < 2 && bi < 0; pass++) {
+        bi = items.findIndex(b => disjoint(a, b)
+          && Math.abs(a.text.length - b.text.length) < (pass ? 200 : 110)
+          && (pass || ((usedC[a.country] || 0) + (usedC[b.country] || 0) < 3)));
+      }
+      if (bi < 0) continue;
+      const b = items.splice(bi, 1)[0];
+      usedC[a.country] = (usedC[a.country] || 0) + 1;
+      usedC[b.country] = (usedC[b.country] || 0) + 1;
+      pairs.push({ ask: 'Which moves you more?', a, b, quote: true });
+    }
+    return pairs;
+  }
+
+  /* ---------- quiz state ---------- */
+  let questions, qi, score, picks;
+  function start() {
+    questions = shuffle([...AUTHORED.map(q => ({ ...q, quote: false })), ...samplePairs()]);
+    qi = 0; picks = [];
+    score = Object.fromEntries(countries.map(c => [c.code, 0]));
+    renderQ();
+  }
+
+  function answer(q, chosen, other) {
+    if (chosen) {
+      const w = q.quote ? 1 : 1.25;
+      for (const t of chosen.themes) if (Z[t]) for (const c of countries) score[c.code] += w * Z[t][c.code];
+      if (other) for (const t of other.themes) if (Z[t]) for (const c of countries) score[c.code] -= 0.45 * Z[t][c.code];
+      picks.push({ q, chosen });
+    }
+    qi++;
+    if (qi < questions.length) renderQ(); else renderResult();
+  }
+
+  function renderQ() {
+    const q = questions[qi];
+    main.innerHTML = `
+      <h1>Where was your heart schooled?</h1>
+      <p class="sub">No names, no dates — just which telling moves you. Ten choices, then the books guess.</p>
+      <div class="progress"><span class="p-num">${qi + 1} / ${questions.length}</span><div class="p-track"><div class="p-fill" style="width:${(qi) / questions.length * 100}%"></div></div></div>
+      <div class="ask">${esc(q.ask)}</div>
+      <div class="pair">
+        <button class="opt" id="optA">${esc(q.a.text)}</button>
+        <button class="opt" id="optB">${esc(q.b.text)}</button>
+      </div>
+      <div class="pass-row"><button class="pass" id="pass">neither — next</button></div>`;
+    const go = (chosen, other, elId) => {
+      document.getElementById(elId).classList.add('chosen');
+      setTimeout(() => answer(q, chosen, other), 220);
+    };
+    document.getElementById('optA').addEventListener('click', () => go(q.a, q.b, 'optA'));
+    document.getElementById('optB').addEventListener('click', () => go(q.b, q.a, 'optB'));
+    document.getElementById('pass').addEventListener('click', () => answer(q, null, null));
+  }
+
+  function renderResult() {
+    const tau = 2.2;
+    const mx = Math.max(...countries.map(c => score[c.code]));
+    const expv = countries.map(c => Math.exp((score[c.code] - mx) / tau));
+    const sum = expv.reduce((a, b) => a + b, 0);
+    const kin = countries.map((c, i) => ({ c, p: expv[i] / sum })).sort((a, b) => b.p - a.p);
+    const nothing = picks.length === 0;
+
+    let html = `<h1>Where was your heart schooled?</h1>`;
+    if (nothing) {
+      html += `<p class="sub" style="margin-top:40px">You kept your own counsel — ten passes, no verdict. That, too, is a schooling.</p>
+        <div class="again-row"><button class="again" id="again">try again</button></div>`;
+      main.innerHTML = html;
+      document.getElementById('again').addEventListener('click', start);
+      return;
+    }
+    const top = kin[0];
+    html += `<div class="verdict-kicker">the classroom your taste most resembles</div>
+      <div class="verdict" style="color:${top.c.color}">${esc(top.c.name)}<span class="local">${esc(top.c.name_local)}</span></div>
+      <div class="kinship">` + kin.slice(0, 3).map(k =>
+        `<div class="k-row"><div class="k-name" style="color:${k.c.color}">${esc(k.c.name)}</div>
+          <div class="k-track"><div class="k-fill" style="width:${Math.round(k.p * 100)}%;background:${k.c.color}"></div></div>
+          <div class="k-pct">${Math.round(k.p * 100)}%</div></div>`).join('') + `</div>`;
+
+    // strongest tastes: themes you chose, ranked by how often + how sharply
+    const tCount = {};
+    for (const { q, chosen } of picks) for (const t of chosen.themes)
+      tCount[t] = (tCount[t] || 0) + (q.quote ? 1 : 1.25);
+    const tops = Object.entries(tCount).sort((a, b) => b[1] - a[1]).slice(0, 3);
+    if (tops.length) {
+      html += `<h2 class="r">what you kept choosing</h2><div class="tastes">` + tops.map(([t]) =>
+        `<div class="taste"><b>${esc(t.replace(/-/g, ' '))}</b><div class="t-line">${esc(SPIRIT[t] || '')}</div></div>`).join('') + `</div>`;
+    }
+
+    // the reveal: where the lines you loved actually come from
+    const qs = picks.filter(p => p.q.quote);
+    if (qs.length) {
+      html += `<h2 class="r">the lines you chose — and whose books they are</h2>
+        <div class="r-sub">this was the game: every quote is real</div><div class="sources">`;
+      for (const { chosen } of qs) {
+        const ci = cinfo[chosen.country];
+        const snip = chosen.text.length > 110 ? chosen.text.slice(0, 108).replace(/\s+\S*$/, '') + '…' : chosen.text;
+        html += `<div class="src"><span class="q">“${esc(snip)}”</span><br>
+          <span class="who">— <b style="color:${ci.color}">${esc(ci.name)}</b>, ${esc(chosen.src)} · <a href="index.html#e=${encodeURIComponent(chosen.id)}">see it taught →</a></span></div>`;
+      }
+      html += `</div>`;
+    }
+    html += `<div class="again-row"><button class="again" id="again">play again — new quotes</button></div>
+      <div class="disclaim">A game, not a verdict: hearts are bigger than curricula. But if it felt uncannily right — that is the whole thesis.</div>`;
+    main.innerHTML = html;
+    document.getElementById('again').addEventListener('click', start);
+    window.scrollTo(0, 0);
+  }
+
+  start();
+  // #demo: auto-play randomly to the result screen (for headless verification)
+  if (location.hash === '#demo') {
+    while (qi < questions.length) {
+      const q = questions[qi];
+      const pick = Math.random() < 0.5 ? [q.a, q.b] : [q.b, q.a];
+      answer(q, pick[0], pick[1]);
+    }
+  }
+})();
+</script>
+</body>
+</html>

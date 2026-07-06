@@ -298,6 +298,10 @@ the data so future events can't fall off the edges (see FIELD-NOTES 2026-07-06).
 per-key reading pages, linked from the timeline's epigraph/detail/header); registry
 notes scrubbed to reader-facing prose.
 
-Next, by payoff: (1) Phase 4½ taste quiz; (2) next countries (Egypt, then China —
-China's modern chapters MUST use the §2 jurisdiction-diversity rule); (3) Phase 1b
-museums; (4) the open-sourcing pass (docs/OPEN-SOURCING.md, 2-4 sessions).
+The Phase 4½ taste quiz shipped the same day too: `viz/quiz.html` ("Where was your
+heart schooled?") — see PLAN 4½ for the scoring design; `#demo` auto-plays to the
+result screen for headless checks.
+
+Next, by payoff: (1) next countries (Egypt, then China — China's modern chapters MUST
+use the §2 jurisdiction-diversity rule); (2) Phase 1b museums; (3) the open-sourcing
+pass (docs/OPEN-SOURCING.md, 2-4 sessions).

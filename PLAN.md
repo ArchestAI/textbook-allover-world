@@ -82,6 +82,11 @@ For each textbook/curriculum, an extraction pipeline (LLM-assisted, human-checka
 - Pure fun, zero judgment — and secretly the best demo of the thesis: if the quiz
   works at all, it proves the curricula really do cultivate different hearts.
 - Needs: enough countries extracted for distinctive profiles; build after Phase 3 alignment.
+- [x] Built 2026-07-06 (`viz/quiz.html`): 5 authored spirit-forks + 5 runtime-sampled
+  quote pairs (theme-disjoint, country hidden until the end); answers scored by z-scored
+  kinship to each country's emphasis-weighted taught-spirit profile; result = verdict +
+  kinship bars + "what you kept choosing" + the reveal of whose books the chosen lines
+  are (each linking to the timeline). `#demo` auto-plays for headless verification.
 
 ### Phase 4 — Presentation
 - The world timeline: every civilization a lane, shared events connected across lanes
