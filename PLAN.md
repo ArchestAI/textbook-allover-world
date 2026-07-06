@@ -87,6 +87,10 @@ For each textbook/curriculum, an extraction pipeline (LLM-assisted, human-checka
   kinship to each country's emphasis-weighted taught-spirit profile; result = verdict +
   kinship bars + "what you kept choosing" + the reveal of whose books the chosen lines
   are (each linking to the timeline). `#demo` auto-plays for headless verification.
+- [x] Scoring validated by simulation: an ideal player aligned with country X recovers
+  X as the verdict for all 7 lanes (78–100% over 100 randomized quizzes each; MX softest
+  at 78%, bleeding to GR — their taught profiles genuinely overlap). The mechanism the
+  quiz claims to measure is real in the data.
 
 ### Phase 4 — Presentation
 - The world timeline: every civilization a lane, shared events connected across lanes
