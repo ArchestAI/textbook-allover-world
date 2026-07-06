@@ -16,12 +16,14 @@ Usage:
       --pdf data/sources/in/lehs101.pdf            # smoke-test the validator
   python3 scripts/extract_llm.py --provider kimi --eval   # run lehs101 + diff vs gold
 """
-import argparse, json, os, pathlib, re, sys, time, urllib.request
+import argparse, http.client, json, os, pathlib, re, sys, time, urllib.request
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 
 PROVIDERS = {
-    "deepseek": {"base": "https://api.deepseek.com/v1", "key_env": "DEEPSEEK_API_KEY", "model": "deepseek-v4-flash", "temperature": 0.2},
+    # stream=True: SSE keeps bytes flowing during long generations — the plain request
+    # died with IncompleteRead ~20KB in when the connection idled (first seen Egypt 2026-07-06)
+    "deepseek": {"base": "https://api.deepseek.com/v1", "key_env": "DEEPSEEK_API_KEY", "model": "deepseek-v4-flash", "temperature": 0.2, "stream": True},
     "kimi":     {"base": "https://api.moonshot.cn/v1",  "key_env": "KIMI_API_KEY", "model": "kimi-k2.6", "temperature": 1, "max_tokens": 32000},  # k2.6: temperature must be 1; reasoning eats the output budget
     "custom":   {"base": os.environ.get("LLM_BASE_URL", ""), "key_env": "LLM_API_KEY", "model": os.environ.get("LLM_MODEL", ""), "temperature": 0.2},
 }
@@ -196,26 +198,69 @@ def call_llm(provider_cfg, model, system, user, feedback=None):
     messages = [{"role": "system", "content": system}, {"role": "user", "content": user}]
     if feedback:
         messages.append({"role": "user", "content": "Your previous output had these problems — return the FULL corrected JSON:\n- " + "\n- ".join(feedback)})
-    body = json.dumps({"model": model, "messages": messages, "temperature": provider_cfg.get("temperature", 0.2),
-                       "response_format": {"type": "json_object"}, "max_tokens": provider_cfg.get("max_tokens", 8000)}).encode()
+    stream = provider_cfg.get("stream", False)
+    payload = {"model": model, "messages": messages, "temperature": provider_cfg.get("temperature", 0.2),
+               "response_format": {"type": "json_object"}, "max_tokens": provider_cfg.get("max_tokens", 8000)}
+    if stream:
+        payload["stream"] = True
+        payload["stream_options"] = {"include_usage": True}
+    body = json.dumps(payload).encode()
     req = urllib.request.Request(provider_cfg["base"].rstrip("/") + "/chat/completions", data=body,
                                  headers={"Content-Type": "application/json", "Authorization": f"Bearer {key}"})
     t0 = time.time()
-    for attempt in (1, 2):
+    for attempt in (1, 2, 3, 4):
         try:
             with urllib.request.urlopen(req, timeout=1200) as resp:
-                out = json.loads(resp.read())
+                if stream:
+                    content, usage = read_sse(resp)
+                else:
+                    out = json.loads(resp.read())
+                    usage = out.get("usage", {})
+                    content = out["choices"][0]["message"]["content"]
             break
         except urllib.error.HTTPError as e:
-            sys.exit(f"API error {e.code} from {provider_cfg['base']}: {e.read().decode(errors='replace')[:800]}")
-        except (TimeoutError, OSError) as e:
-            if attempt == 2:
+            body = e.read().decode(errors="replace")[:800]
+            if e.code in (429, 500, 502, 503) and attempt < 4:
+                print(f"API {e.code}; backing off {12 * attempt}s...")
+                time.sleep(12 * attempt)
+                continue
+            sys.exit(f"API error {e.code} from {provider_cfg['base']}: {body}")
+        except (TimeoutError, OSError, http.client.HTTPException) as e:
+            if attempt == 4:
                 raise
-            print(f"network error ({e}); retrying once...")
-            time.sleep(5)
-    usage = out.get("usage", {})
-    content = out["choices"][0]["message"]["content"]
+            print(f"network error ({e}); retrying in {8 * attempt}s...")
+            time.sleep(8 * attempt)
     return content, usage, time.time() - t0
+
+def read_sse(resp):
+    """Accumulate an OpenAI-style SSE stream into (content, usage).
+    A stream that ends without [DONE] (server closed early under load) is a
+    TRANSPORT failure — raise so the caller's retry loop takes it, instead of
+    returning truncated JSON that burns a validation round."""
+    parts, usage, done = [], {}, False
+    for raw in resp:
+        line = raw.decode("utf-8", errors="replace").strip()
+        if not line.startswith("data:"):
+            continue
+        data = line[5:].strip()
+        if data == "[DONE]":
+            done = True
+            break
+        try:
+            chunk = json.loads(data)
+        except json.JSONDecodeError:
+            continue
+        if chunk.get("usage"):
+            usage = chunk["usage"]
+        choices = chunk.get("choices") or []
+        if choices:
+            piece = (choices[0].get("delta") or {}).get("content")
+            if piece:
+                parts.append(piece)
+    content = "".join(parts)
+    if not done or not content.strip():
+        raise http.client.IncompleteRead(content.encode()[:64])
+    return content, usage
 
 # ---------------- main flows ----------------
 def run_extraction(args):
