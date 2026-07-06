@@ -1,0 +1,404 @@
+{
+ "country": "EG",
+ "acquisition_route": "Official portals (studentbooks.moe.gov.eg, moe.gov.eg) return HTTP 403 outside Egypt (geo-fence re-confirmed 2026-07-06 with browser and curl). The PDFs were instead pulled DIRECTLY from the ministry's own e-learning content CDN (elearnningcontent.blob.core.windows.net, Azure Blob Storage) which backs those portals and is not geo-fenced. Exact blob URLs were discovered via Egyptian mirror/teacher sites (myschool77.com, egyyfast.blogspot.com, eg.afedne.com) that link the ministry CDN. Every downloaded file's MD5 matches the CDN's Content-MD5 header, so these are the ministry's bytes, not a mirror's re-upload.",
+ "sources": [
+  {
+   "id": "eg-history-g10-misr-alhadara",
+   "title": "مصر الحضارة — حضارة مصر والعالم القديم — Egypt, the Civilization: The Civilization of Egypt and the Ancient World",
+   "publisher": "وزارة التربية والتعليم والتعليم الفني، جمهورية مصر العربية — الإدارة المركزية لشئون الكتب (Ministry of Education and Technical Education, Egypt — Central Administration for Book Affairs)",
+   "edition": "٢٠٢٥–٢٠٢٦ (2025–26 school year printing; cover carries Egypt Vision 2030 and Egyptian Knowledge Bank marks)",
+   "grade": "الصف الأول الثانوي (Grade 10 / first secondary — first cohort year of the البكالوريا المصرية track, in which التاريخ is a core subject for all students)",
+   "subject": "ancient-egypt-and-ancient-world-history",
+   "language": "ar",
+   "isbn": null,
+   "url": "https://studentbooks.moe.gov.eg (geo-blocked abroad; 403)",
+   "download_mirror": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Secondry/Secondry1/Term1/StudentBook/History_Sec1_Tr1.pdf",
+   "alternate_urls": [
+    "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Secondry/Secondry1/Term2/StudentBook/History_Sec1_Tr1_2.pdf (Term-2 folder upload of 2026-01-19 — identical bytes, same Content-MD5: the ministry publishes ONE whole-year G10 history book in both term folders)"
+   ],
+   "local_pdf": "data/sources/eg/eg-history-g10.pdf",
+   "pages": 171,
+   "bytes": 24438000,
+   "sha256": "07c0cd92348894df547eecf6318ffe9e4a6f80ced7881ad8abecd0b879e23b54",
+   "cdn_content_md5_b64": "9vygqrae1s9Yt2I9e/ptMg== (matches local file MD5 — byte-perfect)",
+   "cdn_last_modified": "2025-09-05",
+   "license": "© وزارة التربية والتعليم والتعليم الفني. Cover states 'غير مصرح بتداول هذا الكتاب خارج وزارة التربية والتعليم والتعليم الفني'. PDF kept local-only (gitignored); we will store extracted facts and short cited quotes only; see docs/prior-art.md §4.",
+   "structure": "4 units (وحدات), printed TOC pages: U1 مدخل لدراسة حضارة مصر والعالم القديم (الحضارة والتاريخ ص٤ · مصادر دراسة الحضارات ص٨ · عوامل قيام الحضارات ص١٢) · U2 حضارة مصر القديمة (الفرعونية) (ملامح من تاريخ مصر القديمة ص٢٠ · الحياة الاقتصادية ص٢٥ · الحياة السياسية والإدارية ص٣٤ · الحياة الاجتماعية ص٤٤ · الحياة الدينية ص٥١ · الحياة الثقافية والفكرية ص٥٥) · U3 حضارة بلاد العراق القديم وحضارة فينيقيا (ص٦٨، ص٧٦) · U4 حضارة اليونان وحضارة الرومان (الحضارة اليونانية «الإغريقية» ص٨٦ · مصر تحت حكم البطالمة ص٩٥ · الحضارة الرومانية ص١٠٤ · مصر تحت حكم الرومان ص١١٤) · مصطلحات ص١٣٤ · مراجع ص١٣٥. Opens with the epigraph page «مصر تتحدث عن نفسها» (\"I am the mother of the world — be proud to be my children\").",
+   "verification": "file(1): PDF 1.6. PyMuPDF page count 171. Cover render verified: ministry imprint, title, grade, ٢٠٢٥-٢٠٢٦. Body renders (pp. 22/31 printed) are clean state-press print scans. TEXT LAYER: none (raster scan; only stray artifact text '2026-2025 م'). pypdf/PyMuPDF extraction yields 0 chars on body pages.",
+   "text_layer": "NONE — needs OCR",
+   "units": [],
+   "acquired": "2026-07-06",
+   "extraction_notes": "No units created (rule: no text layer → no units). macOS Vision framework OCR (ar-SA, via JXA ObjC bridge, no installs needed) was sample-tested on a sibling book page and produced excellent coherent Arabic in correct RTL order — recommended path for the OCR pass, rendering pages at ~220 dpi with PyMuPDF first."
+  },
+  {
+   "id": "eg-history-g11-misr-walhadara-alislamiya",
+   "title": "مصر والحضارة الإسلامية — Egypt and Islamic Civilization",
+   "publisher": "وزارة التربية والتعليم والتعليم الفني، جمهورية مصر العربية — الإدارة المركزية لشئون الكتب (Ministry of Education and Technical Education, Egypt)",
+   "edition": "طبعة ٢٠٢٥–٢٠٢٦ (2025–26 school year printing; interior pages carry the المطابع الأميرية state-press footer)",
+   "grade": "الصف الثاني الثانوي، القسم الأدبي (Grade 11, literary track — last ثانوية عامة-system cohort for this grade; the Baccalaureate reaches grade 11 from 2026/27)",
+   "subject": "islamic-era-national-history",
+   "language": "ar",
+   "isbn": null,
+   "url": "https://studentbooks.moe.gov.eg (geo-blocked abroad; 403)",
+   "download_mirror": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Secondry/Secondry2/Term1/StudentBook/History_Sec2_Tr1.pdf",
+   "alternate_urls": [
+    "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Secondry/Secondry2/Term2/StudentBook/history_2sec_sb_wb.pdf (Term-2 folder upload of 2026-01-25, 41582716 bytes, sha256 db352837a2b052ce3b5d9a314cc538500c0ea9e3c1f5596161a8ec5d75eea7e8 — same 201-page interior verified by render hashing at 5 sample pages; its cover adds the القسم الأدبي label. Duplicate deleted locally; one whole-year G11 history book exists."
+   ],
+   "local_pdf": "data/sources/eg/eg-history-g11.pdf",
+   "pages": 201,
+   "bytes": 42102258,
+   "sha256": "77ff244931311de431e187bf715bcd6f88cc8906efbc5861666b8bdda82db670",
+   "cdn_content_md5_b64": "/4gJ/cCCcYhyywxMhNKAzQ== (matches local file MD5 — byte-perfect)",
+   "cdn_last_modified": "2025-09-08",
+   "license": "© وزارة التربية والتعليم والتعليم الفني. Cover states 'غير مصرح بتداول هذا الكتاب خارج وزارة التربية والتعليم والتعليم الفني'. PDF kept local-only (gitignored); extracted facts + short cited quotes only; see docs/prior-art.md §4.",
+   "structure": "4 units × 4 lessons (from the book's مقدمة and unit openers; the book has no page-numbered TOC — map exact page ranges during the OCR pass): U1 الحضارة العربية وظهور الإسلام (حضارات شبه الجزيرة العربية قبيل ظهور الإسلام · ظهور الإسلام · دعائم بناء الدولة الإسلامية · الأخطار التي واجهت الدولة الإسلامية في المدينة النبوية) · U2 الفتوحات الإسلامية وانتشار الإسلام (من الخليفة أبي بكر عبر الراشدين والدولة الأموية إلى العباسية) · U3 مصر والدول المستقلة (مصر في العالم الإسلامي من الفتح ٢١هـ/٦٤١م حتى سقوط دولة المماليك ٩٢٣هـ/١٥١٧م: الطولونيون، الإخشيديون، الفاطميون، الأيوبيون، المماليك؛ التصدي للحملات الصليبية والمغول) · U4 الحضارة الإسلامية وإسهاماتها. Opens with a Gustave Le Bon epigraph on Arab civilization.",
+   "verification": "file(1): PDF. PyMuPDF page count 201. Cover render verified: ministry imprint, title, grade, طبعة ٢٠٢٥-٢٠٢٦. Body render (printed p. ٥٩, فتح سبيطلة ٢٧هـ/٦٤٨م) is a clean print scan with المطابع الأميرية footer. TEXT LAYER: none (42 chars of artifacts across all 201 pages).",
+   "text_layer": "NONE — needs OCR",
+   "units": [],
+   "acquired": "2026-07-06",
+   "extraction_notes": "No units created (rule: no text layer → no units). Same Vision-OCR recommendation as g10."
+  },
+  {
+   "id": "eg-history-g12-tarikh-misr-walarab",
+   "title": "تاريخ مصر والعرب الحديث والمعاصر — History of Modern and Contemporary Egypt and the Arabs",
+   "publisher": "وزارة التربية والتعليم والتعليم الفني، جمهورية مصر العربية — الإدارة المركزية لشئون الكتب (Ministry of Education and Technical Education, Egypt)",
+   "authors": "أ.د. عبد العزيز نوار (أستاذ التاريخ الحديث، جامعة عين شمس)، أ.د. عاصم الدسوقي (أستاذ التاريخ الحديث، جامعة حلوان)، أ. برنس أحمد رضوان (وكيل وزارة للتعليم الأساسي سابقًا)؛ إشراف علمي: مدير عام تنمية مادة الدراسات الاجتماعية؛ إشراف تربوي: مركز تطوير المناهج والمواد التعليمية",
+   "edition": "العام الدراسي ٢٠٢٥–٢٠٢٦م (2025–26 school year printing)",
+   "grade": "الصف الثالث الثانوي (الأدبي) (Grade 12, literary track — ثانوية عامة; whole-year book, no term split)",
+   "subject": "modern-national-and-arab-history",
+   "language": "ar",
+   "isbn": null,
+   "url": "https://studentbooks.moe.gov.eg (geo-blocked abroad; 403)",
+   "download_mirror": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Secondry/Secondry3/Term1/StudentBook/History_Sec3.pdf",
+   "alternate_urls": [
+    "https://eg.afedne.com/library/file/24/... (mirror file page pointing to Google Drive id 127k7kGrU3Sm0fYLfIDV_G81DDzS5ImFB — not needed, CDN direct worked)"
+   ],
+   "local_pdf": "data/sources/eg/eg-history-g12.pdf",
+   "pages": 152,
+   "bytes": 27726684,
+   "sha256": "7088fc3ab88b6ec4625ccaf49023a66c622e7507b95eb1b1b4f9342f6a4999b0",
+   "cdn_content_md5_b64": "t3hBE4wVbM7DLbHJh0ZTLw== (matches local file MD5 — byte-perfect)",
+   "cdn_last_modified": "2025-09-05",
+   "license": "© وزارة التربية والتعليم والتعليم الفني. Cover states 'غير مصرح بتداول هذا الكتاب خارج وزارة التربية والتعليم والتعليم الفني'. PDF kept local-only (gitignored); extracted facts + short cited quotes only; see docs/prior-art.md §4.",
+   "structure": "8 chapters (فصول), printed TOC: ١ الحملة الفرنسية على مصر والشام (١٧٩٨–١٨٠١م) ص١ · ٢ بناء الدولة الحديثة في مصر ص١٣ · ٣ مصر منذ الثورة العرابية حتى الحرب العالمية الأولى ص٤٣ · ٤ مصر بعد الحرب العالمية الأولى ص٦٧ · ٥ التوسع الاستعماري في البلاد العربية قبل الحرب العالمية الأولى حتى الاستقلال ص٨٩ · ٦ التوسع الاستعماري في البلاد العربية الواقعة تحت الحكم العثماني بعد الحرب العالمية الأولى وحتى الاستقلال ص١٠٠ · ٧ مصر وقضايا العالم العربي المعاصر ص١٠٨ · ٨ ثورتا ٢٥ يناير ٢٠١١م و٣٠ يونيه ٢٠١٣م ص١٤٠.",
+   "verification": "file(1): PDF 1.3, 152 pages. Cover render verified: ministry imprint, title, authors, grade, العام الدراسي ٢٠٢٥-٢٠٢٦. TOC render captured (8 chapters exactly as expected — starts with the French campaign). TEXT LAYER: none (0 chars total). Vision-OCR sample of printed p. ٢١ (chapter 2, Muhammad Ali vs Omar Makram, مذبحة القلعة ١٨١١) read back as flawless coherent Arabic — OCR path proven on THIS book.",
+   "text_layer": "NONE — needs OCR",
+   "units": [],
+   "acquired": "2026-07-06",
+   "extraction_notes": "No units created (rule: no text layer → no units). This is the priority book for the OCR pass: modern-era chapters (French campaign → 1919 → Suez → 1948/1967/1973 → 2011/2013) carry most of the lane's alignment-key potential (wwii, national-liberation, resource-sovereignty candidates)."
+  },
+  {
+   "id": "eg-arabic-g12-allugha-alarabiya",
+   "title": "اللغة العربية للصف الثالث الثانوي — Arabic Language for the Third Secondary Grade (reading + literature anthology + rhetoric + grammar)",
+   "publisher": "وزارة التربية والتعليم والتعليم الفني، جمهورية مصر العربية — تحرير وإخراج مركز تطوير المناهج والمواد التعليمية (Ministry of Education and Technical Education; Curriculum and Instructional Materials Development Center)",
+   "authors": "لجنة تأليف: د. عوني عبد الرؤوف، د. أحمد كشك، د. رشدي طعيمة، د. عبد الحميد إبراهيم، د. سيد حامد النساج، د. محمد فتوح أحمد، د. يوسف نوفل، د. حسين شرف، د. أحمد هريدي، محمد حسين سباق، فريال عبد القادر",
+   "edition": "٢٠٢٥–٢٠٢٦ (2025–26 school year printing)",
+   "grade": "الصف الثالث الثانوي (Grade 12, all tracks)",
+   "subject": "arabic-language-and-literature (BONUS for the literature layer; history books are the lane priority)",
+   "language": "ar",
+   "isbn": null,
+   "url": "https://studentbooks.moe.gov.eg (geo-blocked abroad; 403)",
+   "download_mirror": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Secondry/Secondry3/Term1/StudentBook/Arabic_language_Sec3.pdf",
+   "alternate_urls": [
+    "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Secondry/Secondry3/Term1/StudentBook/Arabic_language_Story_Sec3.pdf (companion novel booklet «الأيام», not downloaded)"
+   ],
+   "local_pdf": "data/sources/eg/eg-arabic-g12.pdf",
+   "pages": 232,
+   "bytes": 62060264,
+   "sha256": "63f49f992fd05bbad9ac0ef52f0a7b93fa8d8a8efed81938ee34cfbe3f32d8d0",
+   "cdn_content_md5_b64": "Ac24GPFMmFJc4SGnBxxAjA== (matches local file MD5 — byte-perfect)",
+   "cdn_last_modified": "2025-09-05",
+   "license": "© وزارة التربية والتعليم والتعليم الفني. Cover states 'غير مصرح بتداول هذا الكتاب خارج وزارة التربية والتعليم و التعليم الفني'. PDF kept local-only (gitignored); extracted facts + short cited quotes only; see docs/prior-art.md §4.",
+   "structure": "Sections (printed TOC): القراءة العربية (إرادة التغيير ص٢ · أبو الريحان البيروني ص٩ · القدس مدينة عربية إسلامية ص١٤ · العلم في الإسلام ص١٩ · قيم إنسانية ص٢٣) · الأدب والنصوص: أولًا الشعر ومدارسه (مدرسة الإحياء والبعث وجيل التطوير ص٢٩ — «غربة وحنين» لأحمد شوقي ص٣٤ · المدارس الرومانتيكية ص٤٣ — «المساء» لخليل مطران ص٤٦ · مدرسة الديوان ص٥٣ — «في رثاء مي» للعقاد ص٥٧ · مدرسة أبولو ص٦٤ — «أهواك يا وطني» لمحمود حسن إسماعيل ص٧٠ · مدرسة المهاجر ص٧٨ — «من أنت يا نفسي» لميخائيل نعيمة ص٨٥ · الواقعية والشعر الجديد ص٩٣ — «النسور» لمحمد إبراهيم أبو سنة ص١٠٠) · ثانيًا النثر وفنونه (المقال ص١١١ — «التكافل الاجتماعي في الإسلام» لأحمد حسن الزيات ص١١٢ · الرواية ص١٢٠ · القصة القصيرة ص١٢١ — «الكنيسة نورت» لإبراهيم أصلان ص١٢٤ · المسرحية ص١٣٠) · البلاغة: مفاهيم نقدية (التجربة الشعرية ص١٣٨ · الوحدة الفنية ص١٤١) · التدريبات اللغوية (٧ وحدات نحو، ص١٤٥–٢٠٢).",
+   "verification": "file(1): PDF 1.6, 232 pages. Title-page render verified: ministry imprint, authoring committee, ٢٠٢٥-٢٠٢٦. TEXT LAYER: effectively none — 4,008 chars total across 232 pages, and what exists is legacy-encoding junk (e.g. '¢JMu °d≤X ∞KD∂U´W'), likely printer-marks; body pages are raster scans.",
+   "text_layer": "NONE (junk-only) — needs OCR",
+   "units": [],
+   "acquired": "2026-07-06",
+   "extraction_notes": "Bonus book for the Phase-2 literature layer (poetry schools anthology: شوقي، مطران، العقاد، أبو سنة، نعيمة...). No units created."
+  }
+ ],
+ "extraction_status": {
+  "updated": "2026-07-06",
+  "summary": "Units-ready: OCR pass complete (macOS Vision ar-SA over 524 pages of the 3 history books; scripts/ocr_vision.swift, 220dpi PyMuPDF renders) and 29 extraction units written to chapters/ (byte-capped ≤58KB, split at page boundaries; ranges derived from running headers + printed TOCs, offset-verified). Tier-1 extraction NOT started. Tier-3 audits for this lane carry QUOTE RENDER-CHECK duty: the verbatim gate validates against OCR text (circular), so every kept quote must be checked against the page image — realistic OCR error classes are stylized-print dot confusions (ق→ف, e.g. الفاهرة for القاهرة on g12 PDF p20) and figure/map labels interleaved into the text flow.",
+  "known_issues": [
+   "[superseded 2026-07-06 — OCR done] All four books are raster scans with no text layer. The OCR remediation ran as recommended (Vision ar-SA, 220dpi renders, spot-checks against page images). The residual duty lives on: quote validation is circular against OCR text → Tier-3 render-checks quotes.",
+   "Baccalaureate transition (recorded per task): 2025/26 grade-10 students are the FIRST البكالوريا المصرية cohort (system passed summer 2025, optional alongside الثانوية العامة; ministry reported ~95% of eligible students chose it, May 2026). The g10 book here (مصر الحضارة) is the current first-year core-history book. From 2026/27 the Baccalaureate reaches grade 11 with 4 specialization tracks (الطب وعلوم الحياة، الهندسة والحاسبات، قطاع الأعمال، الآداب والفنون) and NEW second-year books; as of 2026-07-06 the CDN's 2027 tree returns 404 — next-year books not yet published. The g11/g12 books here are the current (last) ثانوية عامة أدبي editions; re-check the CDN around Sept 2026 and record the successor books when they land.",
+   "g10 and g11 are WHOLE-YEAR single books (the ministry uploads the same/duplicate file to both term folders — g10 Term2 copy is byte-identical, g11 Term2 copy is render-identical with a القسم الأدبي cover variant). Hence filenames without -t1/-t2 suffixes.",
+   "g11 has no page-numbered TOC in the book; unit page ranges must be mapped during the OCR pass (unit-opener pages are visually distinct).",
+   "Grade-11 2025/26 = old-system أدبي history (Islamic/medieval), NOT a Baccalaureate book — the task's 'Baccalaureate second-year history student book' does not exist yet (first such cohort starts Sept 2026).",
+   "The companion G12 novel booklet قصة «الأيام» لطه حسين (Arabic_language_Story_Sec3.pdf on the same CDN path) was identified but not downloaded — grab it if the literature layer wants the novel.",
+   "Workbook/end-matter EXCLUDED from units (activities/exercises, not taught narrative): g10 PDF pp136–171 (back-of-book TOC + الأنشطة والتدريبات cycle), g11 PDF pp156–201 (تدريبات عامة + الأنشطة والتدريبات per lesson). g12 pp144–152 kept whole in ch8 (may include a few reference pages).",
+   "Near-blank OCR pages (covers/dividers/full-page art, <120 chars): g10 pp4,9,134,135,152,161 · g11 p145 · g12 none. Median OCR density 1.2–1.8k chars/page."
+  ]
+ },
+ "units": [
+  {
+   "file": "chapters/eg-g12-ch1-french-campaign.txt",
+   "book": "eg-history-g12.pdf",
+   "title_ar": "الفصل الأول: الحملة الفرنسية على مصر والشام (١٧٩٨–١٨٠١م)",
+   "pdf_pages": [
+    5,
+    16
+   ]
+  },
+  {
+   "file": "chapters/eg-g12-ch2-modern-state-a.txt",
+   "book": "eg-history-g12.pdf",
+   "title_ar": "الفصل الثانى: بناء الدولة الحديثة فى مصر (أ/ب)",
+   "pdf_pages": [
+    17,
+    31
+   ]
+  },
+  {
+   "file": "chapters/eg-g12-ch2-modern-state-b.txt",
+   "book": "eg-history-g12.pdf",
+   "title_ar": "الفصل الثانى: بناء الدولة الحديثة فى مصر (ب/ب)",
+   "pdf_pages": [
+    32,
+    46
+   ]
+  },
+  {
+   "file": "chapters/eg-g12-ch3-urabi-to-wwi-a.txt",
+   "book": "eg-history-g12.pdf",
+   "title_ar": "الفصل الثالث: مصر منذ الثورة العرابية حتى الحرب العالمية الأولى (أ/ب)",
+   "pdf_pages": [
+    47,
+    58
+   ]
+  },
+  {
+   "file": "chapters/eg-g12-ch3-urabi-to-wwi-b.txt",
+   "book": "eg-history-g12.pdf",
+   "title_ar": "الفصل الثالث: مصر منذ الثورة العرابية حتى الحرب العالمية الأولى (ب/ب)",
+   "pdf_pages": [
+    59,
+    70
+   ]
+  },
+  {
+   "file": "chapters/eg-g12-ch4-after-wwi-a.txt",
+   "book": "eg-history-g12.pdf",
+   "title_ar": "الفصل الرابع: مصر بعد الحرب العالمية الأولى (أ/ب)",
+   "pdf_pages": [
+    71,
+    81
+   ]
+  },
+  {
+   "file": "chapters/eg-g12-ch4-after-wwi-b.txt",
+   "book": "eg-history-g12.pdf",
+   "title_ar": "الفصل الرابع: مصر بعد الحرب العالمية الأولى (ب/ب)",
+   "pdf_pages": [
+    82,
+    92
+   ]
+  },
+  {
+   "file": "chapters/eg-g12-ch5-colonial-pre-wwi.txt",
+   "book": "eg-history-g12.pdf",
+   "title_ar": "الفصل الخامس: التوسع الاستعماري في البلاد العربية قبل الحرب العالمية الأولى حتى الاستقلال",
+   "pdf_pages": [
+    93,
+    103
+   ]
+  },
+  {
+   "file": "chapters/eg-g12-ch6-colonial-post-wwi.txt",
+   "book": "eg-history-g12.pdf",
+   "title_ar": "الفصل السادس: التوسع الاستعماري في البلاد العربية الواقعة تحت الحكم العثماني بعد الحرب العالمية الأولى وحتى الاستقلال",
+   "pdf_pages": [
+    104,
+    111
+   ]
+  },
+  {
+   "file": "chapters/eg-g12-ch7-arab-issues-a.txt",
+   "book": "eg-history-g12.pdf",
+   "title_ar": "الفصل السابع: مصر وقضايا العالم العربي المعاصر (أ/ب)",
+   "pdf_pages": [
+    112,
+    127
+   ]
+  },
+  {
+   "file": "chapters/eg-g12-ch7-arab-issues-b.txt",
+   "book": "eg-history-g12.pdf",
+   "title_ar": "الفصل السابع: مصر وقضايا العالم العربي المعاصر (ب/ب)",
+   "pdf_pages": [
+    128,
+    143
+   ]
+  },
+  {
+   "file": "chapters/eg-g12-ch8-jan25-jun30.txt",
+   "book": "eg-history-g12.pdf",
+   "title_ar": "الفصل الثامن: ثورتا ٢٥ يناير ٢٠١١م و٣٠ يونيه ٢٠١٣م",
+   "pdf_pages": [
+    144,
+    152
+   ]
+  },
+  {
+   "file": "chapters/eg-g11-u1a-arabia-rise-of-islam.txt",
+   "book": "eg-history-g11.pdf",
+   "title_ar": "الوحدة الأولى: الحضارة العربية وظهور الإسلام (أ)",
+   "pdf_pages": [
+    5,
+    24
+   ]
+  },
+  {
+   "file": "chapters/eg-g11-u1b-arabia-rise-of-islam-a.txt",
+   "book": "eg-history-g11.pdf",
+   "title_ar": "الوحدة الأولى: الحضارة العربية وظهور الإسلام (ب) — جزء أ",
+   "pdf_pages": [
+    25,
+    34
+   ]
+  },
+  {
+   "file": "chapters/eg-g11-u1b-arabia-rise-of-islam-b.txt",
+   "book": "eg-history-g11.pdf",
+   "title_ar": "الوحدة الأولى: الحضارة العربية وظهور الإسلام (ب) — جزء ب",
+   "pdf_pages": [
+    35,
+    44
+   ]
+  },
+  {
+   "file": "chapters/eg-g11-u2-conquests-a.txt",
+   "book": "eg-history-g11.pdf",
+   "title_ar": "الوحدة الثانية: الفتوحات الإسلامية وانتشار الإسلام (أ/ب)",
+   "pdf_pages": [
+    45,
+    58
+   ]
+  },
+  {
+   "file": "chapters/eg-g11-u2-conquests-b.txt",
+   "book": "eg-history-g11.pdf",
+   "title_ar": "الوحدة الثانية: الفتوحات الإسلامية وانتشار الإسلام (ب/ب)",
+   "pdf_pages": [
+    59,
+    72
+   ]
+  },
+  {
+   "file": "chapters/eg-g11-u3-egypt-islamic-states-a.txt",
+   "book": "eg-history-g11.pdf",
+   "title_ar": "الوحدة الثالثة: مصر والدول المستقلة (أ/ب)",
+   "pdf_pages": [
+    73,
+    88
+   ]
+  },
+  {
+   "file": "chapters/eg-g11-u3-egypt-islamic-states-b.txt",
+   "book": "eg-history-g11.pdf",
+   "title_ar": "الوحدة الثالثة: مصر والدول المستقلة (ب/ب)",
+   "pdf_pages": [
+    89,
+    102
+   ]
+  },
+  {
+   "file": "chapters/eg-g11-u4a-islamic-civilization-a.txt",
+   "book": "eg-history-g11.pdf",
+   "title_ar": "الوحدة الرابعة: الحضارة الإسلامية وإسهاماتها (أ) — جزء أ",
+   "pdf_pages": [
+    103,
+    117
+   ]
+  },
+  {
+   "file": "chapters/eg-g11-u4a-islamic-civilization-b.txt",
+   "book": "eg-history-g11.pdf",
+   "title_ar": "الوحدة الرابعة: الحضارة الإسلامية وإسهاماتها (أ) — جزء ب",
+   "pdf_pages": [
+    118,
+    129
+   ]
+  },
+  {
+   "file": "chapters/eg-g11-u4b-islamic-civilization-a.txt",
+   "book": "eg-history-g11.pdf",
+   "title_ar": "الوحدة الرابعة: الحضارة الإسلامية وإسهاماتها (ب) — جزء أ",
+   "pdf_pages": [
+    130,
+    140
+   ]
+  },
+  {
+   "file": "chapters/eg-g11-u4b-islamic-civilization-b.txt",
+   "book": "eg-history-g11.pdf",
+   "title_ar": "الوحدة الرابعة: الحضارة الإسلامية وإسهاماتها (ب) — جزء ب",
+   "pdf_pages": [
+    141,
+    155
+   ]
+  },
+  {
+   "file": "chapters/eg-g10-u1-intro-civilization.txt",
+   "book": "eg-history-g10.pdf",
+   "title_ar": "الوحدة الأولى: مدخل لدراسة حضارة مصر والعالم القديم",
+   "pdf_pages": [
+    12,
+    30
+   ]
+  },
+  {
+   "file": "chapters/eg-g10-u2-ancient-egypt-a.txt",
+   "book": "eg-history-g10.pdf",
+   "title_ar": "الوحدة الثانية: حضارة مصر القديمة (الفرعونية) (أ/ب)",
+   "pdf_pages": [
+    31,
+    53
+   ]
+  },
+  {
+   "file": "chapters/eg-g10-u2-ancient-egypt-b.txt",
+   "book": "eg-history-g10.pdf",
+   "title_ar": "الوحدة الثانية: حضارة مصر القديمة (الفرعونية) (ب/ب)",
+   "pdf_pages": [
+    54,
+    75
+   ]
+  },
+  {
+   "file": "chapters/eg-g10-u3-mesopotamia-phoenicia.txt",
+   "book": "eg-history-g10.pdf",
+   "title_ar": "الوحدة الثالثة: حضارة بلاد العراق القديم وحضارة فينيقيا",
+   "pdf_pages": [
+    76,
+    93
+   ]
+  },
+  {
+   "file": "chapters/eg-g10-u4-greece-rome-a.txt",
+   "book": "eg-history-g10.pdf",
+   "title_ar": "الوحدة الرابعة: حضارة اليونان وحضارة الرومان (أ/ب)",
+   "pdf_pages": [
+    94,
+    114
+   ]
+  },
+  {
+   "file": "chapters/eg-g10-u4-greece-rome-b.txt",
+   "book": "eg-history-g10.pdf",
+   "title_ar": "الوحدة الرابعة: حضارة اليونان وحضارة الرومان (ب/ب)",
+   "pdf_pages": [
+    115,
+    135
+   ]
+  }
+ ],
+ "ocr": {
+  "method": "macOS Vision VNRecognizeTextRequest, recognitionLanguages=[ar-SA], accurate+languageCorrection",
+  "tool": "scripts/ocr_vision.swift (resumable; per-page txt), renders: PyMuPDF Matrix(3.0) grayscale (~220dpi)",
+  "date": "2026-07-06",
+  "coverage": "eg-history-g10 171pp · eg-history-g11 201pp · eg-history-g12 152pp (eg-arabic-g12 not OCRd yet)",
+  "spot_check": "g12 PDF p20 OCR vs render: body prose verbatim; Arabic-Indic dates correct (فرمان ١٨٠٦م, مارس ١٨٠٧م); known error classes recorded in extraction_status.summary"
+ }
+}

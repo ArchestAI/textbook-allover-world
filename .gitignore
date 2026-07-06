@@ -15,3 +15,6 @@ data/sources/**/*.txt
 
 # local news-scrape database (side experiment; regenerable binary)
 news/*.db*
+
+# browser-plugin session artifacts
+.playwright-mcp/

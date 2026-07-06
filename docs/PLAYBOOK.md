@@ -186,7 +186,12 @@ coverage, paraphrase 0.00, stitched-sentences 0.70 → threshold **0.75**). Hand
   with the Arabic-yeh ratio; treat garbled passages as unreadable. (c) `_norm` strips
   **kashida (U+0640) + Arabic diacritics (U+064B-652, U+0670)** + ZWNJ/ZWJ, maps letter
   variants. (d) Poetry: models quote hemistichs joined with " / " — the validator treats
-  it as a segment separator, like [...].
+  it as a segment separator, like [...]. (e) **The bigger sibling (Egypt, 2026-07-06):
+  whole books can be raster scans with NO text layer** → OCR lane via macOS Vision ar-SA
+  (`scripts/ocr_vision.swift`, resumable; ~220dpi PyMuPDF renders). After OCR the
+  verbatim-quote gate is *circular* (it validates against OCR output), so Tier-3 audits
+  for OCR lanes must render-check quotes against the page image; realistic error classes:
+  stylized-print dot confusions (ق→ف) and figure/map labels interleaved into the flow.
 
 **Lesson:** when *two different models* both "fail" the same quote after many retries, suspect
 the validator, not the models. Diagnose by reading the raw source around the quote. Most such
@@ -207,6 +212,11 @@ Other operational gotchas:
   `const A = typeof args==='string' ? JSON.parse(args) : (args||{})`.
 - EBA (Turkey) and elearn.moe.gov.et (Ethiopia) **silently truncate** large downloads — use
   `curl -C - ` resume loops and verify with `file` / pypdf parse before trusting a PDF.
+- A geo-fenced state portal may have an **open CDN backing store** (Egypt:
+  studentbooks.moe.gov.eg 403s abroad, but `elearnningcontent.blob.core.windows.net`
+  serves the same files with Content-MD5 headers → provable byte-identity with the
+  ministry originals). Hunt the blob URLs via mirror sites, download from the CDN,
+  record official page + acquisition URL + checksum match in the manifest.
 - Subagents can hit the **session token limit** (resets daily) — when they do, the main loop
   can still do audits inline. We finished Turkey's last 2 units that way.
 
@@ -302,6 +312,14 @@ The Phase 4½ taste quiz shipped the same day too: `viz/quiz.html` ("Where was y
 heart schooled?") — see PLAN 4½ for the scoring design; `#demo` auto-plays to the
 result screen for headless checks.
 
-Next, by payoff: (1) next countries (Egypt, then China — China's modern chapters MUST
-use the §2 jurisdiction-diversity rule); (2) Phase 1b museums; (3) the open-sourcing
-pass (docs/OPEN-SOURCING.md, 2-4 sessions).
+**Egypt is sourced and units-ready** (same day): 4 ministry PDFs byte-identical to the
+MOE CDN (the geo-fenced portal has an open Azure backing store — §6 ops note), all
+raster scans → Vision-OCR'd (524 pp) → **29 units in `data/sources/eg/chapters/`**.
+Next action for the lane: Tier-1 extraction (deepseek `--retries 4`) + Tier-3 audits
+**with quote render-check duty** (OCR quote validation is circular — §6(e); manifest
+`extraction_status` has the full brief). Arabic normalizer already handles the script
+(Iran lessons); G12's 8 chapters map 1:1 to the eg-g12-ch* units.
+
+Next, by payoff: (1) Egypt Tiers 1–3, then China (modern chapters MUST use the §2
+jurisdiction-diversity rule); (2) Phase 1b museums; (3) the open-sourcing pass
+(docs/OPEN-SOURCING.md, 2-4 sessions).

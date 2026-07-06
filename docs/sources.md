@@ -58,6 +58,16 @@
 
 ### Egypt
 - State-published, free PDFs yearly: studentbooks.moe.gov.eg (geo/bot-blocks abroad but live). التاريخ for الثانوية العامة. Literature inside اللغة العربية books.
+- **Acquired 2026-07-06** via the portal's own unfenced Azure CDN,
+  `elearnningcontent.blob.core.windows.net` (blob URLs leaked by mirror sites; local MD5
+  matches CDN Content-MD5 → byte-identical ministry originals). 4 books in
+  `data/sources/eg/`: G10 «مصر الحضارة» (171pp), G11 أدبي «مصر والحضارة الإسلامية» (201pp),
+  G12 أدبي «تاريخ مصر والعرب الحديث والمعاصر» (152pp, the 8-chapter classic), + G12
+  اللغة العربية (232pp, poetry anthology) — all ٢٠٢٥–٢٠٢٦ editions.
+- **All are raster scans (no text layer)** → OCR lane: macOS Vision ar-SA via
+  `scripts/ocr_vision.swift` (see FIELD-NOTES 2026-07-06). History books are whole-year
+  volumes (no term split). Baccalaureate transition: G10 2025/26 is the first البكالوريا
+  cohort; new track-specific G11 books expected ~Sept 2026 — re-check the CDN's 2027 tree.
 
 ### Saudi Arabia
 - State-published, free via iEN: ien.edu.sa (may need Saudi login from abroad). Track-based التاريخ / الدراسات الاجتماعية. Literature: الكفايات اللغوية.

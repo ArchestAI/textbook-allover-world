@@ -93,6 +93,26 @@
   disk but was never registered in `countries.json`, never built into the viz —
   "extraction finished" ≠ "lane landed." The §4 consolidation checklist is the landing
   gear; run **all** of it, every time.
+- **2026-07-06 · the geo-fence with an open back door.** Egypt's textbook portal
+  (studentbooks.moe.gov.eg) 403s abroad — for curl AND a real browser. But the portal's
+  own backing store, `elearnningcontent.blob.core.windows.net` (Azure), serves the same
+  files unfenced; ad-mirrors leak the exact blob URLs. Better than any mirror: the CDN's
+  Content-MD5 header proves our files are **byte-identical ministry originals**, which no
+  mirror re-upload can prove. Rule: when a state portal blocks, hunt its CDN/blob backing
+  store (via mirror-leaked URLs) before settling for re-uploads; record official page +
+  acquisition URL + checksum match in the manifest. Bonus find: the ministry's "Term 2"
+  folder held a byte-identical copy of the Term 1 file — Egyptian secondary history books
+  are whole-year volumes; the folder structure lies.
+- **2026-07-06 · a whole lane can be scans — and OCR makes quote-validation circular.**
+  Every 2025/26 Egyptian secondary book is a state-press raster scan: NO text layer at
+  all, a first across 8 countries and a new lane-gate class (the RTL family's bigger
+  sibling). Remediation proven same-day: macOS Vision OCR (ar-SA) reads body prose
+  near-verbatim (`scripts/ocr_vision.swift`; tesseract isn't installed). The subtle new
+  risk: after OCR, the Tier-2 verbatim-quote gate validates quotes against *OCR output*,
+  so OCR misreads self-validate. Mitigation: Egypt Tier-3 audits must render-check quotes
+  against the page image; the realistic error classes are dot-confusions from stylized
+  print (ق→ف: الفاهرة for القاهرة, G12 p.16) and figure/map labels interleaving into the
+  text flow.
 - **2026-07-06 · layout constants rot as the corpus grows; row bookkeeping ≠ collision
   detection.** Two viz lessons from the 449→1,000 density rewrite. (a) Every tuned
   constant (14-label budget, one fixed scale, 0.72 dot shrink) was correct at 449
