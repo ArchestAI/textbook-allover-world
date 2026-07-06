@@ -1,0 +1,239 @@
+{
+ "events": [
+  {
+   "id": "ir-crusades-capture-jerusalem",
+   "country": "IR",
+   "subject": "world-history",
+   "title": {
+    "en": "The First Crusade: capture of Jerusalem and massacre of its Muslims and Jews",
+    "local": "جنگ صلیبی اول: تصرف بیت‌المقدس و قتل عام مسلمانان و یهودیان"
+   },
+   "date": {
+    "start": 1099,
+    "precision": "year",
+    "display": "493 ق / 1099 م"
+   },
+   "location": [
+    "Jerusalem",
+    "the Levant (eastern Mediterranean coast)"
+   ],
+   "actors": [
+    "Crusaders (Christian warriors)",
+    "Fatimid and Abbasid caliphates (rival Muslim powers)"
+   ],
+   "summary_as_taught": "The chapter narrates the 'course of the Crusades' as beginning with the Crusaders exploiting Seljuk negligence and the rivalry between the Fatimid and Abbasid caliphates: in the First Crusade they captured Jerusalem and several other cities of the Levant on the eastern Mediterranean coast (1099 CE/493 AH), then put the Muslim and Jewish residents of those cities to the sword. Later, the Kurdish Muslim commander Saladin retook Jerusalem from Crusader occupation (1187), and the wars finally ended in 1291 with the Muslims victorious and the Crusaders expelled from their last foothold on the Levantine coast.",
+   "quote": {
+    "text": "چند شهر دیگر منطقهٔ شام در سواحل شرقی مدیترانه را تصرف کردند ... شهرها را از دم تیغ گذراندند",
+    "translation_en": "[they] captured several other cities of the Levant region on the eastern Mediterranean coast ... put the cities to the sword.",
+    "locator": "درس ۱۵، ص ۱۷۵"
+   },
+   "themes": [],
+   "emphasis": 3,
+   "framing_notes": "Presented under 'the course of the Crusades' as a fairly neutral chronological account, but the massacre detail is stated without euphemism, and the wider lesson stresses that Muslims ultimately won and kept their lands while crediting the militarily-defeated Crusaders' contact with 'the splendid civilization of Islam' as the channel that carried Islamic science to Europe. divergence-watch: unlike tellings that cast the Crusades primarily as Western religious zeal or as a Byzantine/Turkish defensive struggle, this Iranian textbook frames them as a story of eventual Muslim military victory paired with an acknowledged one-way transfer of learning to Europe.",
+   "alignment": {
+    "global_key": "crusades",
+    "wikidata": "Q12546"
+   },
+   "source": {
+    "title": "تاریخ (۲) از بعثت پیامبر اسلام تا پایان صفویه (پایه یازدهم) — unit ir-tarikh2-renesans-asre-jadid (pp. 174-175)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "11",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-renaissance-humanism",
+   "country": "IR",
+   "subject": "world-history",
+   "title": {
+    "en": "The Renaissance: humanism and the rebirth of classical culture",
+    "local": "رنسانس: اومانیسم و احیای فرهنگ کلاسیک"
+   },
+   "date": {
+    "start": 1300,
+    "end": 1600,
+    "precision": "era",
+    "display": "قرن چهاردهم تا شانزدهم میلادی"
+   },
+   "location": [
+    "Italy (especially Florence, Venice, Genoa)",
+    "other European countries"
+   ],
+   "actors": [
+    "Francesco Petrarch",
+    "Humanists",
+    "Leonardo da Vinci",
+    "Michelangelo",
+    "Raphael"
+   ],
+   "summary_as_taught": "The chapter frames the Renaissance ('rebirth') as a fundamental transformation, not an ordinary flowering: a new way of thinking born among wealthy Italian city-states in the 14th century that gradually remade European individual and social life. Its core was humanism — respect for human worth and confidence in human ability — voiced above all by Petrarch, 'father of humanism,' who was exiled from Florence for his political criticism and was the first to call the Middle Ages the 'Dark Age.' The lesson sets this squarely against the Church's own teaching that humans exist only to serve God and that worldly pleasure bars the way to salvation. Under humanism's influence, literature, art and architecture flourished around the human figure and nature, reaching their peak in painters like Leonardo da Vinci, Raphael and Michelangelo.",
+   "quote": {
+    "text": "او اهل فلورانس و شیفتهٔ فرهنگ و تمدن روم باستان بود.",
+    "translation_en": "He was from Florence and was enamored with the culture and civilization of ancient Rome.",
+    "locator": "درس ۱۶، ص ۱۸۵"
+   },
+   "themes": [
+    "golden-age",
+    "knowledge-quest"
+   ],
+   "emphasis": 5,
+   "framing_notes": "Presented as a positive, foundational transformation that built the modern West's civilizational base — but the chapter gives equal narrative weight to a cause many Western tellings minimize: the transmission of Greek philosophy and science to Europe through the Islamic world (via al-Andalus and Sicily), crediting Muslim scholars — foremost the Iranian Ibn Sina — as essential preservers and transmitters of Aristotle, with two full 'examine the evidence' source excerpts making the case. divergence-watch: where many retellings foreground Italy's direct rediscovery of Greco-Roman texts, this chapter foregrounds an indispensable Islamic-world relay stage before that rediscovery.",
+   "source": {
+    "title": "تاریخ (۲) از بعثت پیامبر اسلام تا پایان صفویه (پایه یازدهم) — unit ir-tarikh2-renesans-asre-jadid (pp. 181-186)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "11",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "renaissance",
+    "wikidata": "Q4692"
+   }
+  },
+  {
+   "id": "ir-geographical-discoveries-conquest",
+   "country": "IR",
+   "subject": "world-history",
+   "title": {
+    "en": "Geographical discoveries and the colonization of the Americas",
+    "local": "اکتشافات جغرافیایی و استعمار قارهٔ آمریکا"
+   },
+   "date": {
+    "start": 1492,
+    "end": 1550,
+    "precision": "century",
+    "display": "اواخر قرن پانزدهم تا اواسط قرن شانزدهم میلادی"
+   },
+   "location": [
+    "Central and South America",
+    "Spain",
+    "Portugal",
+    "the Atlantic Ocean"
+   ],
+   "actors": [
+    "Christopher Columbus",
+    "Spanish conquistadors",
+    "Native Americans"
+   ],
+   "summary_as_taught": "Backed by the king and queen of Spain, Christopher Columbus crossed the Atlantic in 1492 and reached the Americas; by the mid-16th century the Spanish, having subdued the native peoples, had brought Central America and most of South America under colonial rule. A royal charter obliged conquistadors to send a share of their plunder to the crown, and the resulting flood of looted native gold and silver made Spain one of the foremost powers of 16th-17th century Europe. The chapter states plainly that large numbers of Native Americans perished from harsh repression and deadly epidemic disease, and that Europeans destroyed native civilizations and ancient institutions, replacing them with their own religion, language and culture.",
+   "quote": {
+    "text": "یکی از بومیان قارهٔ آمریکا، حرص و طمع اروپاییان را چنین توصیف کرده است",
+    "translation_en": "One of the natives of the American continent described the greed and avarice of the Europeans thus:",
+    "locator": "درس ۱۶، ص ۱۹۲"
+   },
+   "themes": [
+    "power-hunger"
+   ],
+   "themes_proposed": [
+    "colonial-catastrophe"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter's critique is sharp and explicit — repression, plunder and the destruction of native peoples are named directly, and a native's own testimony about Spanish greed is introduced rather than paraphrased away (the vivid sentence that follows, comparing the conquistadors to hungry pigs chasing gold, could not be reproduced verbatim here because the source file's legacy-font extraction garbles every instance of the word 'gold' in this passage — the sentiment is real, the exact wording is unusable for a verbatim quote). A closing question invites students to compare the Americas' fate with Asia's lighter footprint of colonization, treating devastation as geographically specific rather than a universal colonial outcome. divergence-watch: unlike tellings that balance colonization's costs against a 'civilizing' rationale, this account offers only condemnation with no counter-frame.",
+   "source": {
+    "title": "تاریخ (۲) از بعثت پیامبر اسلام تا پایان صفویه (پایه یازدهم) — unit ir-tarikh2-renesans-asre-jadid (pp. 189-192)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "11",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-reformation-luther",
+   "country": "IR",
+   "subject": "world-history",
+   "title": {
+    "en": "The Protestant Reformation: Martin Luther and the 95 Theses",
+    "local": "نهضت اصلاح دین: مارتین لوتر و رسالهٔ نود و پنج ماده‌ای"
+   },
+   "date": {
+    "start": 1517,
+    "precision": "year",
+    "display": "1517 میلادی"
+   },
+   "location": [
+    "Wittenberg, Germany"
+   ],
+   "actors": [
+    "Martin Luther",
+    "the Pope (Catholic Church)",
+    "German princes"
+   ],
+   "summary_as_taught": "Reacting against the Church's practice of selling indulgences (forgiveness of sin) for money, the German theologian Martin Luther concluded from his study of scripture that what brings salvation is faith alone, not the performance of good works — a position that, in the chapter's own words, put him 'in effect at war with the Church.' In 1517 he posted a list of 95 theses on the door of the Wittenberg church inviting public debate; when the Pope excommunicated him and asked the Holy Roman Emperor to suppress him, German princes protected Luther and protested the Pope and Emperor instead — earning the movement the name 'Protestant.' The chapter credits this rupture with permanently ending Catholic unity, sparking religious wars across Europe, and strengthening national monarchies and national feeling at the Church's expense.",
+   "quote": {
+    "text": "آنچه مایهٔ رستگاری می‌شود ایمان است و نه انجام دادن کارهای نیک. لوتر با ابراز این نظر در واقع به جنگ با کلیسا برخاست.",
+    "translation_en": "What brings salvation is faith, not the doing of good works. By voicing this view, Luther in effect rose to war against the Church.",
+    "locator": "درس ۱۶، ص ۱۹۳"
+   },
+   "themes": [
+    "reform",
+    "critical-eye"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The lesson foregrounds Luther's theological reasoning (faith over works) as the intellectual engine of the split, and treats the 'Protestant' name itself as a teachable detail (princes protesting Pope and Emperor). It is taught as a mostly internal European Christian affair — unlike the adjacent Renaissance lesson's emphasis on Islamic civilization's role, Islam and Iran make no appearance here. A dedicated 'examine the evidence' activity has students read Luther's own thesis numbers 5, 21, 50 and 88 verbatim and judge the indulgence system for themselves.",
+   "source": {
+    "title": "تاریخ (۲) از بعثت پیامبر اسلام تا پایان صفویه (پایه یازدهم) — unit ir-tarikh2-renesans-asre-jadid (pp. 192-194)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "11",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "protestant-reformation",
+    "wikidata": "Q12562"
+   }
+  },
+  {
+   "id": "ir-joan-of-arc",
+   "country": "IR",
+   "subject": "world-history",
+   "title": {
+    "en": "Joan of Arc: the national heroine of France",
+    "local": "ژاندارک: قهرمان ملی فرانسه"
+   },
+   "date": {
+    "start": 1429,
+    "end": 1431,
+    "precision": "year",
+    "display": "1429-1431 میلادی"
+   },
+   "location": [
+    "France (especially Orléans)"
+   ],
+   "actors": [
+    "Joan of Arc (Jeanne d'Arc)",
+    "the English",
+    "the French"
+   ],
+   "summary_as_taught": "The chapter's mention of Joan of Arc is brief, set within its account of the Hundred Years' War (1337-1453) between France and England: 'a peasant girl named Joan of Arc rose to battle against the English and became the national heroine of the French.' By the war's end, England had lost every possession it held in France.",
+   "quote": {
+    "text": "به نبرد برخاست و به قهرمان ملی فرانسویان تبدیل شد.",
+    "translation_en": "[She] rose to battle and became the national heroine of the French.",
+    "locator": "درس ۱۵، ص ۱۷۶"
+   },
+   "themes": [
+    "heroism",
+    "women-rising"
+   ],
+   "emphasis": 2,
+   "framing_notes": "Given only two sentences inside the Hundred Years' War narrative, Joan of Arc is a brief illustrative aside rather than a developed hero-story — the chapter's real interest in this section is the war's military-technology aftermath (the decline of knighthood, the rise of gunpowder weapons and paid standing armies), covered in more detail than she is. Still, the chapter takes care to name her as 'a peasant girl' before crediting her with becoming the French national heroine, foregrounding both her humble origin and her sex.",
+   "source": {
+    "title": "تاریخ (۲) از بعثت پیامبر اسلام تا پایان صفویه (پایه یازدهم) — unit ir-tarikh2-renesans-asre-jadid (p. 176)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "11",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  }
+ ]
+}

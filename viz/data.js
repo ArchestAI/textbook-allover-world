@@ -36,6 +36,12 @@ window.WORLD = {
    "name": "Mexico",
    "name_local": "México",
    "color": "#4fa86b"
+  },
+  {
+   "code": "IR",
+   "name": "Iran",
+   "name_local": "ایران",
+   "color": "#3aa89e"
   }
  ],
  "events": [
@@ -9745,7 +9751,11 @@ window.WORLD = {
     "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2696/Istoria_A-Lykeiou_html-apli/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "alignment": {
+    "global_key": "fall-of-western-rome",
+    "wikidata": "Q608613"
+   }
   },
   {
    "id": "gr-slavic-settlement",
@@ -11490,7 +11500,11 @@ window.WORLD = {
     "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2698/Istoria_B-Lykeiou_html-apli/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "alignment": {
+    "global_key": "renaissance",
+    "wikidata": "Q4692"
+   }
   },
   {
    "id": "gr-printing-press",
@@ -11628,7 +11642,11 @@ window.WORLD = {
     "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2698/Istoria_B-Lykeiou_html-apli/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "alignment": {
+    "global_key": "protestant-reformation",
+    "wikidata": "Q12562"
+   }
   },
   {
    "id": "gr-st-bartholomew-massacre",
@@ -13251,7 +13269,11 @@ window.WORLD = {
     "url": "http://ebooks.edu.gr/ebooks/v/html/8547/5307/Istoria_G-Lykeiou_html-apli/index3_6.html",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "alignment": {
+    "global_key": "russian-revolution",
+    "wikidata": "Q8729"
+   }
   },
   {
    "id": "gr-wwi-outbreak-enthusiasm",
@@ -19281,6 +19303,6269 @@ window.WORLD = {
    "status": "verified"
   },
   {
+   "id": "ir-carrhae",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "Battle of Carrhae: Surena Defeats Crassus",
+    "local": "نبرد حرّان: پیروزی سورنا بر کراسوس"
+   },
+   "date": {
+    "start": -53,
+    "precision": "year",
+    "display": "53 BCE (۵۳ ق.م.)"
+   },
+   "location": [
+    "Harran (Carrhae), northern Mesopotamia"
+   ],
+   "actors": [
+    "Surena (Parthian general)",
+    "Marcus Licinius Crassus (Roman general)",
+    "Orodes II (Parthian king)"
+   ],
+   "summary_as_taught": "Rome, the superpower of that age, kept sending great armies eastward, but the Parthians were determined to defend Iran's western borders with all their strength and never again let foreigners dominate the country. In the reign of Orodes II, the famous Roman general Crassus invaded Mesopotamia with a large, well-equipped army — and at a place called Harran he was crushingly defeated by the Iranian army, and the proud Roman commander was killed. Command of the Iranian force lay with the fearless and brave general Surena, who won his great victory through varied arts of war; the chapter later adds that the thunder of Parthian drums sowed such terror in Crassus's ranks that their order collapsed.",
+   "quote": {
+    "text": "… از سپاه ایران به سختی شکست خورد و سردار مغرور روم کشته شد.",
+    "translation_en": "…was crushingly defeated by the Iranian army, and the proud Roman commander was killed.",
+    "locator": "صفحه 93 (درس 10)"
+   },
+   "themes": [
+    "heroism"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Taught as a proud moment of Parthian resistance: Crassus is 'the proud/arrogant Roman commander' (سردار مغرور), Surena 'fearless and brave' (بی‌باک و شجاع). The framing device is defense — Parthians resolved that foreigners would 'never again' rule Iran, an echo of the Alexander trauma taught earlier. The victory is told twice in the unit (in the narrative and again in the military section), a sign of its weight.",
+   "source": {
+    "title": "تاریخ (۱) ایران و جهان باستان (پایه دهم) — unit ir-tarikh1-ashkanian-sasanian-keshvardari (pp. 103-118)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "10",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-mazdak-movement",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "Mazdak's Movement for Equality",
+    "local": "جنبش مزدک"
+   },
+   "date": {
+    "start": 487,
+    "end": 531,
+    "precision": "decade",
+    "display": "reign of Kavad I, 487–531 CE (۴۸۷ ـ ۵۳۱ م.)"
+   },
+   "location": [
+    "Sasanian Empire"
+   ],
+   "actors": [
+    "Mazdak",
+    "Kavad I (Sasanian king)",
+    "Khosrow (crown prince, later Khosrow Anushirvan)"
+   ],
+   "summary_as_taught": "In the reign of Kavad I, the Sasanian state faced a social and economic movement led by Mazdak, a champion of people's equality in sharing economic and social benefits, who wanted the land and wealth of the upper classes divided among the destitute. Although Mazdak forbade his followers to fight the upper classes, the property of many nobles was plundered and matters slid into violence and excess. Kavad, who wanted to cut the power of aristocrats, nobles and priests, first rose in Mazdak's support — and the nobles deposed and imprisoned him for it; restored to the throne, he sided with Mazdak's opponents to keep his position. At the end of Kavad's reign, under the direction of his son and successor Khosrow, Mazdak was invited to a staged debate and, at its close, was put to death together with a number of his followers.",
+   "quote": {
+    "text": "او اعتقاد داشت مردم باید در زندگی از امکانات یکسان برخوردار باشند",
+    "translation_en": "He believed that people should enjoy equal means in life.",
+    "locator": "صفحه 95 (درس 10)"
+   },
+   "themes": [
+    "justice-cry"
+   ],
+   "emphasis": 3,
+   "framing_notes": "Double-edged framing: Mazdak's ideal of equality is stated sympathetically and at length, but the movement is also taught as sliding into looting, 'violence and excess' — with the caveat that Mazdak himself had forbidden violence. The kings come off worst: Kavad backs the movement for power politics and abandons it for the same reason, and the execution comes through a debate the book itself calls staged (ساختگی). No theme of heresy appears; the treatment is social, not religious.",
+   "source": {
+    "title": "تاریخ (۱) ایران و جهان باستان (پایه دهم) — unit ir-tarikh1-ashkanian-sasanian-keshvardari (pp. 103-118)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "10",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-sassanian-administration",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "Sasanian Bureaucracy and the Scribes: 'The Bond of My Soul'",
+    "local": "تشکیلات اداری ساسانی و نقش دبیران"
+   },
+   "date": {
+    "start": 224,
+    "end": 651,
+    "precision": "era",
+    "display": "Sasanian period (224–651 CE)"
+   },
+   "location": [
+    "Sasanian Empire (Ērānshahr)"
+   ],
+   "actors": [
+    "Ardashir I",
+    "the grand vizier (bozorg-farmadar)",
+    "the scribes (dabiran)"
+   ],
+   "summary_as_taught": "The Sasanians replaced the Parthians' loose federation with a centralized state: a standing army, and an administrative apparatus (divan) headed by a grand vizier, the bozorg-farmadar, who governed the country as the king's deputy whenever the king was at war or on a journey. Within this machinery the scribes (dabiran) held an exceptionally important place — trained in schools called dabirestan, drafting and archiving decrees, letters and documents, compiling the royal chronicle Khwaday-namak, and serving in the tax, judicial and military bureaus under a chief called the Iran-dabirbad. The chapter lets Ferdowsi's Shahnameh, speaking in the voice of King Ardashir, say what this class meant: scribes are the very bond of my soul, sovereign over all my secrets — through them city and army prosper.",
+   "quote": {
+    "text": "دبیران چو پیوند جان منند / همه پادشا بر نهان منند",
+    "translation_en": "Scribes are like the very bond of my soul / they are all sovereign over my secrets.",
+    "locator": "صفحه 103 (درس 11) — شاهنامهٔ فردوسی، از زبان اردشیر بابکان"
+   },
+   "themes": [
+    "knowledge-quest",
+    "builders"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter honors literacy and learning as pillars of state: Ardashir (via Ferdowsi) keeps 'the knowing' in his divan and 'leaves no work to the unlearned' — a man of poor handwriting could not even enter. Using the Shahnameh, a 10th-11th-century epic, as the voice of a 3rd-century king shows the textbook's habit of letting the national poem certify ancient Iran's virtues.",
+   "source": {
+    "title": "تاریخ (۱) ایران و جهان باستان (پایه دهم) — unit ir-tarikh1-ashkanian-sasanian-keshvardari (pp. 103-118)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "10",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-darius-justice",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "Justice and Truth as the Ideal of Kingship: Darius at Behistun",
+    "local": "عدالت و راستی در آیین کشورداری: داریوش در بیستون"
+   },
+   "date": {
+    "start": -522,
+    "end": -486,
+    "precision": "era",
+    "display": "reign of Darius I, 522–486 BCE"
+   },
+   "location": [
+    "Achaemenid Empire; Behistun (Bisotun) inscription"
+   ],
+   "actors": [
+    "Darius I"
+   ],
+   "summary_as_taught": "In the Behistun inscription, Darius I speaks of the just and fair conduct of himself and his house and openly boasts of it: neither he nor his family were liars or evil-hearted; he acted according to right and justice and harmed neither the weak nor the strong, rewarding the loyal and punishing the wrongdoer. The chapter sets this within a larger claim: ancient Iranians prized justice and truthfulness, held the just ruler as an ideal, and worshipped Mithra as the god of covenant and law. It even cites Herodotus that a Persian law forbade the king to condemn anyone to death for a single offense — laws, students read, that limited the king's own power.",
+   "quote": {
+    "text": "نه من و نه دودمانم دروغگو و بدقلب نبودیم. من موافق حق و عدالت رفتار کردم. نه ناتوان و نه توانا را نیازردم.",
+    "translation_en": "Neither I nor my family were liars or evil-hearted. I acted according to right and justice. I harmed neither the weak nor the strong.",
+    "locator": "صفحه 104 (درس 11) — سنگ‌نوشتهٔ بیستون"
+   },
+   "themes": [],
+   "themes_proposed": [
+    "just-ruler"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The royal self-praise is presented as evidence of a justice-centered idea of kingship, and an activity asks students to extract 'points about justice' from Darius's inscriptions. Yet the same lesson opens with a rare critical nudge: students are asked to discuss the aims and motives of Achaemenid kings in claiming divine appointment from Ahura Mazda. Neither justice-cry nor duty-rules fits the spirit taught here — the recurring ideal is the just sovereign (فرمانروای عادل), proposed as 'just-ruler'.",
+   "source": {
+    "title": "تاریخ (۱) ایران و جهان باستان (پایه دهم) — unit ir-tarikh1-ashkanian-sasanian-keshvardari (pp. 103-118)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "10",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-sassanian-military",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "The Sasanian Army: Armored Asvaran and a Navy to Yemen",
+    "local": "سپاه ساسانی: اسواران زره‌پوش و نیروی دریایی"
+   },
+   "date": {
+    "start": 224,
+    "end": 651,
+    "precision": "era",
+    "display": "Sasanian period (224–651 CE)"
+   },
+   "location": [
+    "Sasanian Empire",
+    "Persian Gulf, Sea of Oman, Yemen"
+   ],
+   "actors": [
+    "Ardashir I",
+    "Khosrow Anushirvan",
+    "the asvaran (armored cavalry)"
+   ],
+   "summary_as_taught": "With the Sasanians a permanent, well-equipped army came into being. Its core was the heavy armored cavalry, the asvaran — horse and rider mailed from head to foot — chosen from the young men of the noble classes, supported by light horse-archers, while the use of war elephants is counted among Sasanian military innovations. A navy existed from the dynasty's founding: Ardashir and his successors used it to secure the Persian Gulf and the Sea of Oman, and Khosrow Anushirvan used it to rescue Yemen from Abyssinian occupiers backed by Rome, taking control of Bab-el-Mandeb and the Gulf of Aden. Soldiers trained in dedicated military schools called arteshtarestan, with specialist manuals on army organization, archery, the feeding of troops and the care of horses.",
+   "themes": [
+    "builders"
+   ],
+   "emphasis": 3,
+   "framing_notes": "Military organization is taught as institution-building — schools, manuals, logistics — not conquest lore; the one named campaign (Yemen) is framed as a rescue from an occupier backed by Rome. Peasant infantry is noted, without comment, as poorly equipped and militarily unimportant, a quiet admission of the class structure inside the army.",
+   "source": {
+    "title": "تاریخ (۱) ایران و جهان باستان (پایه دهم) — unit ir-tarikh1-ashkanian-sasanian-keshvardari (pp. 103-118)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "10",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-sasanian-fall",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "The Fall of the Sasanians and the Coming of Islam",
+    "local": "انحطاط و فروپاشی ساسانیان"
+   },
+   "date": {
+    "start": 651,
+    "precision": "year",
+    "display": "651 CE / 31 AH (death of Yazdgerd III; ۶۵۱ م. / ۳۱ ق.)"
+   },
+   "location": [
+    "Sasanian Empire",
+    "Qadisiyyah and Nahavand battlefields",
+    "Merv (Khorasan)"
+   ],
+   "actors": [
+    "Yazdgerd III (last Sasanian king)",
+    "Khosrow Parviz",
+    "Shiruyeh (Kavad II)",
+    "Muslim Arab armies"
+   ],
+   "summary_as_taught": "The chapter teaches the fall as a lesson in self-inflicted ruin: kings and nobles destroyed one another — Khosrow Parviz was overthrown and killed with his own son Shiruyeh's complicity, Shiruyeh then killed most of the royal house, and in four years more than ten rulers sat on the throne, two of them daughters of Khosrow Parviz. Early in the reign of the last king, Yazdgerd III, Muslim Arabs invaded and defeated the Sasanian army in great battles such as Qadisiyyah and Nahavand; Yazdgerd fled to Khorasan and was killed near Merv in 651 CE (31 AH), and with his death Iran entered the Islamic era of its history. The book then lists six causes of the fall — among them the people's dissatisfaction with social and economic inequality and their lack of serious resistance to the Arabs, and 'the attractive message of Islam,' calling the world to worship of the one God and to equality and brotherhood.",
+   "themes": [
+    "defeat-reckoning",
+    "power-hunger"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The end of ancient Iran is framed analytically rather than tragically: a numbered list of internal causes precedes any credit to the conquerors, and the conquest is not mourned — Islam's message is described warmly ('جذّاب', attractive) and the transition reads as entry into a new era, not national loss. The ordinary people appear as actors through their refusal to fight for an unequal order. The cautionary thread — courtiers and commanders devouring the throne — is the chapter's own moral about what breaks a state.",
+   "source": {
+    "title": "تاریخ (۱) ایران و جهان باستان (پایه دهم) — unit ir-tarikh1-ashkanian-sasanian-keshvardari (pp. 103-118)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "10",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-sargon-empire",
+   "country": "IR",
+   "subject": "world-history",
+   "title": {
+    "en": "Sargon of Akkad unites Mesopotamia in the first empire",
+    "local": "امپراتوری سارگُن؛ یکپارچگی اقوام بین‌النهرین"
+   },
+   "date": {
+    "start": -2400,
+    "precision": "century",
+    "display": "حدود ۲۴۰۰ ق.م."
+   },
+   "location": [
+    "بین‌النهرین (Mesopotamia, present-day Iraq)"
+   ],
+   "actors": [
+    "Sargon of Akkad",
+    "the Akkadians",
+    "the Sumerian city-states"
+   ],
+   "summary_as_taught": "Around 2400 BCE the Akkadians, led by Sargon, overcame the rival Sumerian city-states and brought all of Mesopotamia under one command — an empire stretching from the eastern shore of the Mediterranean to the Zagros mountains. The textbook lingers on what that union meant: peoples of differing thought, custom, industry and art made one and united, so that culture and civilization moved more freely across Mesopotamia. The empire endured some two centuries before an age of weakness and instability returned, out of which the Amorites raised Old Babylon.",
+   "quote": {
+    "text": "این امپراتوری، مردم و اقوامی را که دارای اندیشه، آداب و رسوم، صنعت و هنر گوناگونی بودند، یکپارچه و متحد کرد",
+    "translation_en": "This empire made one and united peoples who possessed differing thought, customs, industry and art.",
+    "locator": "درس ۴، ص ۳۷"
+   },
+   "themes": [
+    "unification"
+   ],
+   "emphasis": 3,
+   "framing_notes": "Empire is taught through its unifying, culture-mixing work rather than its conquests. The same lesson opens with a Quranic epigraph (Q 15:19–20) on the earth spread out with sustenance for every living thing — civilization's birth framed as divine provision — and sends students to a research box on the prophet Abraham, born 'according to some archaeological and historical evidence' in the Sumerian city of Ur, weaving the Abrahamic story into Mesopotamian history. The book also credits recent excavations at Chogha Golan (Ilam province) with placing the very cradle of agriculture in the Zagros foothills of western Iran.",
+   "source": {
+    "title": "تاریخ (۱) ایران و جهان باستان (پایه دهم) — درس ۴: پیدایش تمدن؛ بین‌النهرین و مصر (صص ۳۵–۳۸)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "10",
+    "url": "http://chap.sch.ir/books/5003",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-code-of-hammurabi",
+   "country": "IR",
+   "subject": "world-history",
+   "title": {
+    "en": "Hammurabi's code, the world's first document of legislation",
+    "local": "قانون‌نامۀ حمورابی، نخستین سند قانون‌گذاری جهان"
+   },
+   "date": {
+    "start": -1750,
+    "precision": "century",
+    "display": "حدود ۱۷۵۰ ق.م. (خط زمانِ کتاب)"
+   },
+   "location": [
+    "بابِل (Babylon, Mesopotamia)"
+   ],
+   "actors": [
+    "Hammurabi",
+    "the Amorites"
+   ],
+   "summary_as_taught": "Hammurabi, the most famous ruler of the Old Babylonian dynasty, conquered wide regions of Mesopotamia and annexed them to his realm — but the book says his fame in history rests above all on the law code that remains from him, counted as the world's first document of legislation: a body of laws on farming, irrigation, shipping, the buying and selling of slaves, inheritance, marriage, and the punishment of crimes. His way of ruling rested on the king's sweeping power, the complete obedience of provincial governors, and his conviction that kingship was a gift bestowed on him by God. Babylon, his capital, became one of the great centres of international trade of the ancient world.",
+   "quote": {
+    "text": "شیوۀ حکومتی حَمورابی مبتنی بر قدرت و اختیارات فراوان پادشاه و اطاعت کامل حاکمان … از او بود",
+    "translation_en": "Hammurabi's way of ruling rested on the extensive power and authority of the king and the complete obedience of the governors … to him.",
+    "locator": "درس ۴، ص ۳۷"
+   },
+   "themes": [],
+   "emphasis": 4,
+   "framing_notes": "Taught with pride in first-ness — the world's earliest act of legislation — and with the theology of kingship stated plainly: Hammurabi 'considered kingship a gift from God to himself.' The code's contents are listed as subjects (farming, slaves, marriage, inheritance) with no individual punishments quoted. Divergence-watch: Greece's lane quotes the stele itself, eye-for-an-eye clauses included, and asks students to judge the laws against modern justice; Iran's lesson asks students to explain Hammurabi's impact on Mesopotamian civilization.",
+   "source": {
+    "title": "تاریخ (۱) ایران و جهان باستان (پایه دهم) — درس ۴: پیدایش تمدن؛ بین‌النهرین و مصر (صص ۳۷–۳۸)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "10",
+    "url": "http://chap.sch.ir/books/5003",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-egypt-nile-civilization",
+   "country": "IR",
+   "subject": "world-history",
+   "title": {
+    "en": "Egypt, gift of the Nile: pharaohs, pyramids and an obedient people",
+    "local": "مصر، هدیۀ رود نیل"
+   },
+   "date": {
+    "start": -3000,
+    "end": -525,
+    "precision": "era",
+    "display": "حدود ۳۰۰۰ تا ۵۲۵ ق.م."
+   },
+   "location": [
+    "مصر، درۀ نیل (Egypt, the Nile valley)"
+   ],
+   "actors": [
+    "the pharaohs",
+    "Egyptian peasants",
+    "Amenhotep IV (Akhenaten)"
+   ],
+   "summary_as_taught": "A while after the Sumerians began living in cities, civilization 'began to sprout' in Egypt too, along the long, abundant Nile, whose yearly flood laid down rich silt and made the wet earth fit for cultivation. In the Old Kingdom the pharaohs' power stood at its peak and the three great pyramids — still one of the architectural masterpieces of the ancient world — were built at their command; whatever a pharaoh did was counted the will of the gods, and his word came from the tongue of a god, to be obeyed without question. The book teaches the Egyptians as a patient, obedient people: beyond paying taxes, the masses were forced into unpaid labour on tombs, palaces and temples and into the pharaohs' wars. The telling closes with conquest from outside — Egypt fell to the Achaemenids in 525 BCE and to Alexander in 333 BCE.",
+   "quote": {
+    "text": "مدتی پس از آنکه سومریان زندگی در شهرها را آغاز کردند، در مصر نیز تمدن شروع به جوانه زدن کرد",
+    "translation_en": "A while after the Sumerians began living in cities, in Egypt too civilization began to sprout.",
+    "locator": "درس ۴، ص ۳۸"
+   },
+   "themes": [
+    "builders"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The conquest of Egypt by Iran's own Achaemenids (525 BCE) is given a bare timeline entry — no triumph, no apology. Akhenaten's attempt to spread the worship of one God is singled out, and the prophets Joseph and Moses, 'who called the people of Egypt to worship the One God,' are placed in the New Kingdom: Abrahamic monotheism woven into pharaonic history. Divergence-watch: Ethiopia's lane teaches the same Nile as a gift fed by its own highlands and gives Hatshepsut a proud paragraph; Iran's telling stresses the river, the god-king's absolute claim, and the corvée obedience of the ruled.",
+   "source": {
+    "title": "تاریخ (۱) ایران و جهان باستان (پایه دهم) — درس ۴: پیدایش تمدن؛ بین‌النهرین و مصر (صص ۳۸–۴۱)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "10",
+    "url": "http://chap.sch.ir/books/5003",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-indus-valley-civilization",
+   "country": "IR",
+   "subject": "world-history",
+   "title": {
+    "en": "The Indus Valley civilization: planned cities that traded with Iran",
+    "local": "تمدن درۀ سِند"
+   },
+   "date": {
+    "start": -3000,
+    "end": -1500,
+    "precision": "era",
+    "display": "حدود ۵ هزار سال پیش تا ۱۵۰۰ ق.م."
+   },
+   "location": [
+    "درۀ سند (Indus valley, present-day Pakistan)",
+    "Mohenjo-daro",
+    "Harappa"
+   ],
+   "actors": [
+    "the people of the Indus civilization (no names — the script is undeciphered)"
+   ],
+   "summary_as_taught": "Excavations in the early twentieth century revealed that an advanced civilization stood beside the Indus River about five thousand years ago; after years of digging, archaeologists brought the great, crowded cities of Mohenjo-daro and Harappa out of the earth. Its people built their cities to a precise, almost uniform plan — main and minor streets laid out at fixed widths and crossing one another, standard-sized brick, temples, baths and granaries, and a sewage network. Objects from the civilizational centres of Iran and Mesopotamia found in these digs show the two worlds traded with one another. But the tablets and writings recovered have never been deciphered, so — the book admits — about the politics, society and culture of the Indus civilization 'we know nothing.'",
+   "quote": {
+    "text": "ساکنان متمدن درۀ سند، شهرهای خود را بر اساس نقشه … معابر اصلی و فرعی را با پهنای معینی طراحی کرده…",
+    "translation_en": "The civilized inhabitants of the Indus valley built their cities according to a plan … laying out the main and minor thoroughfares at fixed widths…",
+    "locator": "درس ۵، ص ۴۲"
+   },
+   "themes": [
+    "builders"
+   ],
+   "emphasis": 3,
+   "framing_notes": "Iran joins the Harappan story that India opens its national history with — and reaches for the connection: trade goods from Iran found at Mohenjo-daro and Harappa make the Indus a neighbour, not a curiosity. As in India's telling, the undeciphered script is taught honestly as a wall — no names, no politics, only things. Divergence-watch: Ethiopia's lane states an Indo-Aryan conquest of the Dravidians as fact; Iran has the Aryan bands arrive around 1500 BCE 'when the Indus civilization had already turned to decline.'",
+   "alignment": {
+    "global_key": "harappan-civilisation",
+    "wikidata": "Q42534"
+   },
+   "source": {
+    "title": "تاریخ (۱) ایران و جهان باستان (پایه دهم) — درس ۵: هند و چین (صص ۴۲–۴۳)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "10",
+    "url": "http://chap.sch.ir/books/5003",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-buddha-enlightenment",
+   "country": "IR",
+   "subject": "world-history",
+   "title": {
+    "en": "Siddhartha under the fig tree: the claim of Nirvana",
+    "local": "بودا و رسیدن به «نیروانا»"
+   },
+   "date": {
+    "start": -563,
+    "precision": "century",
+    "display": "سدۀ ششم ق.م. (تولد بودا بنا به قولی ۵۶۳ ق.م.)"
+   },
+   "location": [
+    "شمال هند (northern India)",
+    "Bodh Gaya (Mahabodhi temple, Bihar)"
+   ],
+   "actors": [
+    "Siddhartha Gautama (the Buddha, Q9441)",
+    "the Brahmins"
+   ],
+   "summary_as_taught": "A prince named Siddhartha Gautama — born, 'by one account,' in 563 BCE — is stirred by the hard, pain-filled lives of the deprived, and at twenty-nine abandons family and splendid palace to search for a way to end human suffering. Asceticism brings him no peace; he returns to ordinary life but remains in thought and meditation, until one day, sitting beneath a fig tree, he claims that the truth and the way of saving humankind from pain have been revealed to him — he has reached Nirvana, 'the light,' and is thereafter called the Buddha. The book sets out his four noble truths and eightfold path, and frames the new faith as the most important of the creeds that rose against the superstition-mixed beliefs and crushing rituals of the Brahmins, spreading despite their enmity from India to Tibet and China.",
+   "quote": {
+    "text": "سرانجام یک روز که زیر درخت انجیری نشسته بود … ادعا کرد که حقیقت و راه نجاتِ انسان از درد و رنج برای او آشکار شده … پس از آن بود که «بودا» نامیده شد",
+    "translation_en": "Finally, one day as he sat beneath a fig tree … he claimed that the truth and the way of delivering humankind from pain and suffering had been revealed to him … It was after this that he was called 'the Buddha.'",
+    "locator": "درس ۵، ص ۴۴ («یک توضیح»)"
+   },
+   "themes": [
+    "looking-inward"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The enlightenment is narrated with a soft distancing verb — he 'claimed' (ادعا کرد) the truth had been revealed to him — the register of a state religious curriculum describing another faith; yet the social telling is warm: Buddhism as a revolt against superstition and the exhausting rites that upheld the Brahmins' caste privilege, much the same anti-ritual framing India's own textbook teaches. Divergence-watch: India teaches the Buddha as its central thinker with named sources and a teacher-of-reason emphasis; Iran gives his life in an aside box ('یک توضیح') within the history of Indian dynasties and castes.",
+   "alignment": {
+    "wikidata": "Q9441"
+   },
+   "source": {
+    "title": "تاریخ (۱) ایران و جهان باستان (پایه دهم) — درس ۵: هند و چین (صص ۴۳–۴۴)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "10",
+    "url": "http://chap.sch.ir/books/5003",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-qin-shi-huangdi-unification",
+   "country": "IR",
+   "subject": "world-history",
+   "title": {
+    "en": "Shi Huangdi, 'First Emperor': China unified and the Great Wall completed",
+    "local": "شی هُوانگ تی، نخستین امپراتور چین"
+   },
+   "date": {
+    "start": -221,
+    "precision": "year",
+    "display": "۲۲۱ ق.م."
+   },
+   "location": [
+    "چین (China)",
+    "the Great Wall, northern frontier"
+   ],
+   "actors": [
+    "Zheng / Shi Huangdi (First Emperor of Qin)",
+    "the conscripted labourers of the Wall"
+   ],
+   "summary_as_taught": "Zheng, a ruler of the Qin dynasty, defeated the local lords and landed nobles, put an end to China's political fragmentation, and founded a powerful state, taking for himself the title Shi Huangdi, 'First Emperor' — a name that until then had belonged only to gods and mythic heroes. He remade the administration and taxation, spread a wide network of roads, made weights, measures and coinage one, and joined the scattered stretches of wall on the northern frontier into a single rampart 2,400 kilometres long with 25,000 watchtowers. The book does not hide the cost: great numbers were pressed into forced labour on the Wall, and many of them died at the work; he burned the writings of Confucius and destroyed the sages who followed him. Yet after his death, under the Han, the master's teaching returned — and choosing officials by Confucian merit became a lasting tradition of China.",
+   "quote": {
+    "text": "برای ساخت این دیوار، افراد زیادی به بیگاری گرفته شدند که بسیاری از آنها در حین کار جان سپردند.",
+    "translation_en": "For the building of this wall, great numbers of people were pressed into forced labour, and many of them lost their lives in the course of the work.",
+    "locator": "درس ۵، ص ۴۷"
+   },
+   "themes": [
+    "unification",
+    "builders"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Unification is taught as achievement with its human price stated plainly — corvée deaths on the Wall, the burning of Confucius's books — but without a cautionary arc: the story resolves into the Han's meritocratic examinations and the opening of the Silk Road that joined China through Iran to Europe. Divergence-watch: Japan's lane makes Qin a parable of unification forced too fast, collapsing three years after the emperor's death. The terracotta army appears earlier in the unit as an archaeology aside — found by chance in 1974 by farmers digging a well.",
+   "source": {
+    "title": "تاریخ (۱) ایران و جهان باستان (پایه دهم) — درس ۵: هند و چین (صص ۴۶–۴۹)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "10",
+    "url": "http://chap.sch.ir/books/5003",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-religious-tolerance",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "Religious Freedom under the Achaemenids and Parthians: Cyrus Prays to Marduk",
+    "local": "آزادی دینی در دوران هخامنشی و اشکانی"
+   },
+   "date": {
+    "start": -550,
+    "end": 224,
+    "precision": "era",
+    "display": "دوران هخامنشی و اشکانی (حدود ۵۵۰ ق.م. تا ۲۲۴ م.)"
+   },
+   "location": [
+    "Achaemenid and Parthian realms (Iran and subject lands)",
+    "Babylon"
+   ],
+   "actors": [
+    "Cyrus the Great (کورش بزرگ)",
+    "Achaemenid kings",
+    "Parthian kings",
+    "Greeks, Jews, Christians and Buddhists living under Iranian rule"
+   ],
+   "summary_as_taught": "In the vast Achaemenid realm, peoples of many cultures and beliefs lived side by side, and the kings left them free to follow their own religions, honoring the ways of the nations under their rule. Cyrus the Great's magnanimous treatment of the conquered — taking Babylon without bloodshed or plunder and then praying to Marduk, the Babylonians' own great god — was, the book stresses, a new phenomenon in an age when conquerors normally massacred a city's people, looted its temples and insulted its gods. The Parthians upheld the same policy, and it bore fruit in peaceful coexistence: Greeks worshipped their own gods without harassment, Jews counted the Iranian state a refuge, Christians fleeing Roman persecution felt safe and free, and Buddhist missionaries taught in the eastern lands — a Chinese historian even records that a Parthian prince was the first to translate Buddhist books into Chinese.",
+   "quote": {
+    "text": "او وقتی بابل را بدون خونریزی و غارت فتح کرد، به نیایش و ستایش مردوک، خدای بزرگ بابلیان پرداخت.",
+    "translation_en": "When he conquered Babylon without bloodshed or plunder, he offered prayer and praise to Marduk, the great god of the Babylonians.",
+    "locator": "صفحه 131 (درس 14)"
+   },
+   "themes": [],
+   "themes_proposed": [
+    "religious-tolerance"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Religious freedom is taught as a distinctly Iranian tradition of statecraft running unbroken from Cyrus through the Parthians, with Cyrus's conduct at Babylon set against the massacre-and-plunder norm of other ancient conquerors. Divergence-watch: the same Achaemenid kingship that the Greek lane remembers chiefly as the invader of Hellas is remembered here as the shelter of Jews, Christians, Greeks and Buddhists. No existing theme key carries 'the conqueror honors the conquered's gods'; proposed as religious-tolerance.",
+   "source": {
+    "title": "تاریخ (۱) ایران و جهان باستان (پایه دهم) — unit ir-tarikh1-din-zaban-honar (pp. 140-162)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "10",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-zoroastrian-official",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "Zoroastrianism Becomes the Official Religion of Sasanian Iran",
+    "local": "رسمیت یافتن دین زرتشتی در دوران ساسانی"
+   },
+   "date": {
+    "start": 224,
+    "end": 651,
+    "precision": "era",
+    "display": "دوران ساسانی (۲۲۴–۶۵۱ م.)"
+   },
+   "location": [
+    "Sasanian Empire (Iran)"
+   ],
+   "actors": [
+    "Sasanian kings",
+    "Zoroastrian clergy (موبدان)",
+    "the mobadan mobad (موبدان موبد)"
+   ],
+   "summary_as_taught": "The Sasanian period matters immensely in the history of the Zoroastrian religion, the book teaches, because the Sasanian state declared it the official religion of Iran — and with that act, religion and politics became knotted together. The kings gave the official faith their full backing, and the Zoroastrian clergy in turn affirmed the kings' power and sovereignty; at their head stood the mobadan mobad, whom kings customarily consulted on the great affairs of state, while ranks of priests below him judged lawsuits, ran the fire temples and taught the doctrine. Fire temples multiplied across Iran's cities and villages, and the long-oral Avesta was finally written down and translated into Pahlavi. But establishment had a cost the chapter states plainly: followers of the different religions had lived in calm at the dynasty's start, and once the mobads grew strong, non-Zoroastrian groups such as the Manichaeans and Christians met troubles.",
+   "quote": {
+    "text": "با این اقدام، دین و سیاست به هم گره خوردند … روحانیان زرتشتی، قدرت و حاکمیت پادشاهان ساسانی را تأیید کردند.",
+    "translation_en": "With this act, religion and politics were knotted together … the Zoroastrian clergy affirmed the power and sovereignty of the Sasanian kings.",
+    "locator": "صفحه 133 (درس 14)"
+   },
+   "themes": [],
+   "emphasis": 4,
+   "framing_notes": "Presented as a turning point with a neutral ledger: on one side royal support and clerical consecration of royal power, on the other the mobads' growing power and new troubles for Manichaeans and Christians who had lived undisturbed before. An exam question asks students to examine the political and religious consequences of establishment — the framing invites analysis rather than celebration. The draft's 'duty-rules' tag did not match the spirit taught and was removed.",
+   "source": {
+    "title": "تاریخ (۱) ایران و جهان باستان (پایه دهم) — unit ir-tarikh1-din-zaban-honar (pp. 140-162)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "10",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-mani-execution",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "The Execution of Mani and the Persecution of His Followers",
+    "local": "اعدام مانی و آزار مانویان"
+   },
+   "date": {
+    "start": 274,
+    "precision": "year",
+    "display": "زمان بهرام یکم (مانی: ۲۱۶–۲۷۴ م.)"
+   },
+   "location": [
+    "Sasanian Empire"
+   ],
+   "actors": [
+    "Mani (مانی)",
+    "Shapur I",
+    "Bahram I",
+    "the Zoroastrian mobads"
+   ],
+   "summary_as_taught": "Mani (216–274 CE), combining teachings from the Zoroastrian, Christian and Buddhist religions, offered a new faith: he believed that he and the prophets before him had come to free the soul, which belongs to the world of light, from the material world of darkness, and to bring humanity to salvation. He obtained leave from Shapur I to preach, wrote his beliefs in a book called the Shapuregan and presented it to the king — but Shapur remained Zoroastrian, and the mobads opposed the new creed fiercely, intensifying their efforts to destroy Mani and the Manichaeans after Shapur's death. At last, in the time of Bahram I, Mani was thrown into prison and executed soon after; his followers, hunted and tortured, fled to the borderlands of the empire and to other countries.",
+   "quote": {
+    "text": "سرانجام در زمان بهرام یکم، مانی به زندان افتاد و اندکی بعد اعدام شد.",
+    "translation_en": "At last, in the time of Bahram I, Mani was thrown into prison and shortly afterwards executed.",
+    "locator": "صفحه 135 (درس 14)"
+   },
+   "themes": [],
+   "emphasis": 3,
+   "framing_notes": "Mani is described without hostility — his doctrine is summarized respectfully, and the art lesson later notes admiringly that he was a master painter whose Arzhang was a book of paintings. The agents of his death are the mobads; the king executes, but the clergy's campaign 'to destroy Mani and the Manichaeans' drives the story. The episode functions as the chapter's concrete example of what official religion cost dissenters. The book does not frame the death as a banner-martyrdom (no Karbala-like language), so no martyrdom tag; date corrected to the book's own dates for Mani (216–274 CE) from the draft's 276.",
+   "source": {
+    "title": "تاریخ (۱) ایران و جهان باستان (پایه دهم) — unit ir-tarikh1-din-zaban-honar (pp. 140-162)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "10",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-gosans-oral-literature",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "The Gosans: Parthian Minstrels Who Carried the National Epic to Ferdowsi",
+    "local": "گوسان‌ها: خنیاگران اشکانی و انتقال سینه‌به‌سینهٔ داستان‌های ملی"
+   },
+   "date": {
+    "start": -247,
+    "end": 224,
+    "precision": "era",
+    "display": "دوران اشکانی (۲۴۷ ق.م. – ۲۲۴ م.)"
+   },
+   "location": [
+    "Parthian Empire (Iran)"
+   ],
+   "actors": [
+    "the gosans (گوسان‌ها), itinerant poet-musicians",
+    "naqqals (نقالان), the storytellers who continued the tradition",
+    "Ferdowsi (فردوسی)"
+   ],
+   "summary_as_taught": "Almost no written literature survives from the Parthian era, yet the book teaches that a rich oral literature flourished: wandering poet-musicians called gosans recited the national and heroic tales from memory, with great passion, before the people. It was these gosans, the chapter says, who passed the national epics chest to chest down the generations — stories later gathered into the Khwaday-namag and sung by Ferdowsi in the Shahnameh, while the storyteller's art of naqqali has continued in Iran into the present day. Even the great love-poem Vis and Ramin, students learn, is Parthian at its root, and Shahnameh tales like Bizhan and Manizheh very likely have Parthian origins too.",
+   "quote": {
+    "text": "منظومه عاشقانه ویس و رامین، اصل و ریشه پارتی دارد",
+    "translation_en": "The love-poem Vis and Ramin has its origin and root in the Parthian era.",
+    "locator": "صفحه 138 (درس 15)"
+   },
+   "themes": [
+    "word-power"
+   ],
+   "emphasis": 3,
+   "framing_notes": "Oral poets, not kings, are the heroes of this passage: the gosans are credited with saving the national-heroic epic across dynasties and invasions and thus with making the Shahnameh possible — literature taught as the carrier of the nation's soul. The draft's central gosan quote could not be reproduced verbatim from the extracted text (RTL line-scrambling breaks its contiguity), so a clean verbatim line on the Parthian root of Vis and Ramin stands in; the draft's 'exploration' tag did not fit and was removed.",
+   "source": {
+    "title": "تاریخ (۱) ایران و جهان باستان (پایه دهم) — unit ir-tarikh1-din-zaban-honar (pp. 140-162)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "10",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-ancient-education",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "'Who Am I, and Where Have I Come From?' — Education in Ancient Iran",
+    "local": "تعلیم و تربیت در ایران باستان"
+   },
+   "date": {
+    "start": -550,
+    "end": 651,
+    "precision": "era",
+    "display": "ایران باستان، به‌ویژه عصر ساسانی"
+   },
+   "location": [
+    "Ancient Iran"
+   ],
+   "actors": [
+    "mothers and families (the first teachers)",
+    "the mobads (as the official teaching profession)",
+    "children of the royal house, nobles and scribes",
+    "children of farmers and artisans (largely outside the schools)"
+   ],
+   "summary_as_taught": "Ancient Iranians, the book teaches, took the rearing of children with deep seriousness, striving to raise them wise, virtuous, brave, patient, obedient and hard-working; Herodotus is quoted that the Persians taught their sons three things — horsemanship, archery, and telling the truth. A Pahlavi book of counsels sets out what every person who reaches fifteen must know: Who am I? Whose kin am I? Where have I come from, and where do I return? What is my duty in the world? What are my gain and my loss, and who are my friend and my enemy? Yet schooling belonged mostly to the children of the royal house, courtiers, nobles and mobads; the children of farmers and artisans learned their fathers' trades, though there is evidence that tradesmen and merchants, especially under the Sasanians, strove to get their children into school. In the Shahnameh, Ardashir counsels the people never to hold knowledge cheap, 'whether you are underling or king,' and never to rest a moment from learning.",
+   "quote": {
+    "text": "هر مردم که به سن پانزده رسد، پس او را این چند چیز بباید دانستن که: کیم؟ و خویشِ کیم؟ و از کجا آمده‌ام؟ … دینم کدام است؟ سود و زیانم چیست؟ دوست و دشمنم کیست؟",
+    "translation_en": "Every person who reaches the age of fifteen must know these things: Who am I? Whose kin am I? Where have I come from? … What is my religion? What are my gain and my loss? Who is my friend, and who my enemy?",
+    "locator": "صفحه 140 (درس 15) — اندرزنامهٔ پهلوی"
+   },
+   "themes": [
+    "knowledge-quest",
+    "looking-inward"
+   ],
+   "emphasis": 3,
+   "framing_notes": "Education is taught as an ancient national value with existential depth: an activity asks students to link the Pahlavi counsel's questions ('Who am I? Where have I come from?') to a poem of Rumi's Divan-e Shams — joining pre-Islamic wisdom to Sufi poetry in a single breath, which grounds the looking-inward tag. The class ceiling is stated openly: schools were for the children of kings, nobles and priests, and an exam question asks students to connect this to the Sasanian caste system taught in an earlier lesson.",
+   "source": {
+    "title": "تاریخ (۱) ایران و جهان باستان (پایه دهم) — unit ir-tarikh1-din-zaban-honar (pp. 140-162)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "10",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-jundi-shapur",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "The University of Jundishapur: Physicians of Iran, India and Greece Side by Side",
+    "local": "دانشگاه جندی‌شاپور، از برجسته‌ترین مراکز علمی جهان باستان"
+   },
+   "date": {
+    "start": 224,
+    "end": 651,
+    "precision": "era",
+    "display": "عصر ساسانی؛ ادامهٔ فعالیت تا قرون نخستین اسلامی"
+   },
+   "location": [
+    "Jundishapur (Gundishapur), near present-day Dezful, Khuzestan"
+   ],
+   "actors": [
+    "Khosrow Anushirvan (خسرو انوشیروان)",
+    "physicians and scholars of Iran, India and Greece",
+    "Greek philosophers sheltered from Rome"
+   ],
+   "summary_as_taught": "One of the most brilliant centers of learning of the ancient world, the book teaches, was the university that arose in the Sasanian era in the city of Jundishapur, near today's Dezful in Khuzestan. Medicine, philosophy, astronomy and theology were taught there — medicine flourishing above all — and physicians from Iran, India and Greece worked there side by side; like today's universities, it had a hospital where students joined practical care of the sick to their theoretical studies. The chapter sets this in a larger claim: Iranians were always eager to draw on the knowledge of other lands, and under Khosrow Anushirvan — who gave refuge to Greek philosophers fleeing the Roman emperor's narrow-mindedness and debated with them himself — cultural exchange with India and Rome produced a powerful scientific movement. The university carried its work on into the first Islamic centuries.",
+   "quote": {
+    "text": "پزشکانی از ایران، هند و یونان در آنجا مشغول به کار بودند.",
+    "translation_en": "Physicians from Iran, India and Greece were at work there.",
+    "locator": "صفحه 142 (درس 15)"
+   },
+   "themes": [
+    "knowledge-quest",
+    "golden-age"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Taught with explicit pride as a world-class institution — 'like today's universities,' with a teaching hospital — and as proof of Iranian openness: foreign physicians work beside Iranians, and the Sasanian king shelters philosophers whom Rome cast out. The continuation 'into the first Islamic centuries' quietly bridges ancient and Islamic Iran into one scientific civilization. Date widened from the draft's Anushirvan reign to the Sasanian era, which is what the text itself asserts for the university's origin.",
+   "source": {
+    "title": "تاریخ (۱) ایران و جهان باستان (پایه دهم) — unit ir-tarikh1-din-zaban-honar (pp. 140-162)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "10",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-persepolis",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "Persepolis: A Masterpiece Raised by the Hands of Many Nations",
+    "local": "تخت جمشید، عظیم‌ترین مجموعهٔ ساختمانی و شاهکار معماری جهان باستان"
+   },
+   "date": {
+    "start": -518,
+    "end": -330,
+    "precision": "era",
+    "display": "دوران داریوش یکم و جانشینان او (حدود ۵۱۸–۳۳۰ ق.م.)"
+   },
+   "location": [
+    "Persepolis (تخت جمشید), near Shiraz, Fars",
+    "Susa (کاخ آپادانا)"
+   ],
+   "actors": [
+    "Darius I (داریوش یکم) and his successors",
+    "architects, masons, artists and workers from across the Achaemenid realm — Ionians, Sardians, Medes, Egyptians, Babylonians"
+   ],
+   "summary_as_taught": "In the Achaemenid era, the book teaches, Iranian art and architecture reached the summit of its flowering, and its crown is Persepolis, 'the most colossal building complex and architectural masterpiece of the ancient world.' By order of Darius I and his successors it was raised — like the Apadana palace of Susa — with the participation of a great multitude of architects, masons, artists and workers, and with building materials gathered from the whole breadth of the Achaemenid realm: Darius's own foundation tablet at Susa names cedar from Lebanon, lapis from Sogdiana, turquoise from Khorasan, Ionian and Sardian stone-cutters, Median and Egyptian goldsmiths, Babylonian brick-makers. In this era the artistic experience of non-Iranian peoples fused with native ways into an art wholly new, over which, the book says, the spirit of Iranian art ruled.",
+   "quote": {
+    "text": "با مشارکت گروه کثیری از معماران، بنّایان، هنرمندان و کارگران و نیز با گردآوری مصالح ساختمانی از سرتاسر قلمرو هخامنشی، برپا شد.",
+    "translation_en": "It was raised with the participation of a great multitude of architects, masons, artists and workers, and with building materials gathered from the whole breadth of the Achaemenid realm.",
+    "locator": "صفحه 146 (درس 16)"
+   },
+   "themes": [
+    "builders",
+    "golden-age"
+   ],
+   "emphasis": 5,
+   "framing_notes": "Persepolis is framed as a superlative of world history and — pointedly — as a work of participation: the emphasis falls on the many peoples whose hands and materials built it, and an activity asks students why Darius himself stressed that participation. The lesson also notes without embarrassment that Achaemenid art was courtly, made to display royal splendor, and that its sculptors learned from Assyrian reliefs — pride here includes acknowledged borrowing. The draft's 'unification' tag (fragments made one nation) did not match this spirit and was replaced by golden-age, which the lesson's own 'summit of flowering' language supports; the draft quote misquoted عظیم‌ترین as بزرگ‌ترین and was repaired.",
+   "source": {
+    "title": "تاریخ (۱) ایران و جهان باستان (پایه دهم) — unit ir-tarikh1-din-zaban-honar (pp. 140-162)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "10",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-apadana-plunder",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "'Our Heritage Beneath the Sledgehammer': The French Removal of the Apadana of Susa",
+    "local": "میراث تمدنی ما در زیر ضربات پتک"
+   },
+   "date": {
+    "start": 1880,
+    "precision": "year",
+    "display": "۱۸۸۰ م."
+   },
+   "location": [
+    "Susa (شوش), Khuzestan",
+    "Louvre Museum, Paris"
+   ],
+   "actors": [
+    "French archaeologists",
+    "Jane Dieulafoy (ژان دیوالفوا)"
+   ],
+   "summary_as_taught": "Under the heading 'Our civilizational heritage beneath the blows of the sledgehammer,' the book teaches that in 1880 French archaeologists drew the Apadana palace of Susa out of the earth, cut away its columns and capitals and carried them to France — today only a few column bases remain at Susa, while most of what was taken out of the site is kept in the Louvre in Paris. It then lets the plunderer's own diary speak: Jane Dieulafoy writes that she stood gazing with regret at a newly unearthed stone bull of some twelve thousand kilos — impossible to move — until she could no longer master her anger, took up a sledgehammer, fell upon the stone beast, and struck it savage blows until the capital split open like ripe fruit.",
+   "quote": {
+    "text": "پتکی به دست گرفتم … و به جان حیوان سنگی افتادم … در نتیجۀ ضربات پتک، مثل میوۀ رسیده از هم شکافت",
+    "translation_en": "I took up a sledgehammer … and fell upon the stone beast … under the blows of the hammer, it split open like ripe fruit.",
+    "locator": "صفحه 145 (درس 16) — سفرنامهٔ دیولافوا"
+   },
+   "themes": [],
+   "themes_proposed": [
+    "plundered-heritage"
+   ],
+   "emphasis": 3,
+   "framing_notes": "A boxed sidebar in the art lesson framed as a national wound: the title's 'our' makes the students the owners of what was carried off, and the story is told entirely through the excavator's own memoir — a device that needs no editorializing. Divergence-watch: a French or European telling would remember the Dieulafoy mission as pioneering archaeology that filled the Louvre's Susa rooms. The grief of despoiled heritage (cf. Greece and the Parthenon marbles, Ethiopia and Maqdala) has no theme key yet; proposed as plundered-heritage.",
+   "source": {
+    "title": "تاریخ (۱) ایران و جهان باستان (پایه دهم) — unit ir-tarikh1-din-zaban-honar (pp. 140-162)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "10",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-aryan-tripartite-division",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "The threefold division of early Aryan society",
+    "local": "تقسیم‌بندی سه‌گانۀ جامعۀ آریایی"
+   },
+   "date": {
+    "start": -1500,
+    "end": -550,
+    "precision": "era",
+    "display": "2nd–1st millennium BCE (Aryan settlement of Iran)"
+   },
+   "location": [
+    "Iranian plateau"
+   ],
+   "actors": [
+    "Aryan migrant tribes"
+   ],
+   "summary_as_taught": "The Aryan tribes who migrated into Iran were kin in lineage and language and shared religious beliefs; after settling they built a pastoral, village society while keeping their tribal bonds. Alongside the tribal order stood a threefold social division by occupation, a shared inheritance of the Indo-Iranian Aryans: priests, warriors, and farmers-and-herders. The book stresses that at first this was simply a division of labor — no group held superiority or special privilege over another. Only after the Aryans founded governments, it teaches, did the concentration of power and wealth create true social classes: the change began under the short rule of the Medes and widened under the Achaemenids as conquest enriched the ruling families.",
+   "themes": [
+    "common-life"
+   ],
+   "emphasis": 2,
+   "framing_notes": "Iran's social history opens on an egalitarian note: hierarchy is presented not as natural but as a later product of conquest and concentrated wealth. The lesson roots the threefold division in both the Avesta and the Shahnameh (Jamshid as founder of the social groups), binding social history to scripture and the national epic. The equality sentence survives in the source only in a garbled passage, so no quote is carried.",
+   "source": {
+    "title": "تاریخ (۱) ایران و جهان باستان (پایه دهم) — unit ir-tarikh1-jamee-khanevade-eghtesad (pp. 119-139)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "10",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-sassanid-class-system",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "The Sasanian class system and the Letter of Tansar",
+    "local": "نظام طبقاتی ساسانی و نامۀ تنسر"
+   },
+   "date": {
+    "start": 224,
+    "end": 651,
+    "precision": "era",
+    "display": "Sasanian era (224–651 CE)"
+   },
+   "location": [
+    "Sasanian Iran"
+   ],
+   "actors": [
+    "Ardashir I (Ardashir Babakan)",
+    "Tansar, Zoroastrian priest and royal adviser",
+    "Zoroastrian mobeds",
+    "the nobility",
+    "the common people"
+   ],
+   "summary_as_taught": "The Sasanian class system rested on nobility of lineage and blood: aristocrats held their blood superior to that of ordinary people, the state kept the classes under strict watch, and moving from one class to another was forbidden or at best extremely difficult. The book teaches that the Zoroastrian mobeds defended social inequality and the privileges of the ruling class, making it appear that these distinctions were necessary for the order and stability of the country. As evidence it quotes the letter of Tansar, adviser to Ardashir I, which demands that the ranks of the people be strictly kept and mixing between classes prevented — only exceptional talents, examined by the mobeds and approved by the king, might rise. It then recalls Mazdak's great movement against these inequalities, which shook the system's foundations and pushed Khosrow Anushirvan into reforms that cut back the first-rank nobility.",
+   "quote": {
+    "text": "نظام طبقاتی عصر ساسانی بر اصالت نَسَب و خون استوار بود. اشراف و بزرگان نسب و خون خود را برتر از نسب و خون مردم عادی می‌دانستند",
+    "translation_en": "The class system of the Sasanian era rested on nobility of lineage and blood. The aristocrats and grandees considered their lineage and blood superior to the lineage and blood of ordinary people.",
+    "locator": "درس ۱۲، ص ۱۱۱"
+   },
+   "themes": [
+    "power-hunger",
+    "critical-eye"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The telling is openly critical of hereditary privilege and of clergy who sanctify it: an activity asks students why the mobeds supported a discriminatory class order and what effect that defense would have on people's relation to them. A state textbook using pre-Islamic priestly power as a cautionary tale about religion legitimizing inequality is a notable framing choice; Mazdak's rising is recounted as a social-justice response rather than a heresy.",
+   "source": {
+    "title": "تاریخ (۱) ایران و جهان باستان (پایه دهم) — unit ir-tarikh1-jamee-khanevade-eghtesad (pp. 119-139)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "10",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-women-ancient-iran",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "Women in ancient Iran: equal counsel, equal pay, and queens",
+    "local": "زنان در ایران باستان"
+   },
+   "date": {
+    "start": -550,
+    "end": 651,
+    "precision": "era",
+    "display": "Achaemenid to Sasanian eras (550 BCE – 651 CE)"
+   },
+   "location": [
+    "Persepolis",
+    "Sasanian Iran"
+   ],
+   "actors": [
+    "women workers and managers of the royal workshops",
+    "Zoroaster (Q35811)",
+    "Boran (Puran), Sasanian queen",
+    "Azarmidokht, Sasanian queen"
+   ],
+   "summary_as_taught": "In the parts of the Avesta attributed to Zoroaster himself, the book teaches, there is little difference between man and woman: his creed of good thoughts, good words and good deeds is commended to women and men alike — only portions probably compiled later by Sasanian-era mobeds place women's social standing below men's. Clay tablets from Persepolis show that under the Achaemenids women and men worked side by side with equal rights; women staffed the royal workshops and some managed them, with men working under their direction. In the Sasanian era a woman could own property, earn income, share in her husband's wealth, and bring suit in court for her rights; Boran and Azarmidokht, daughters of Khosrow Parviz, sat on the throne — among the first women sovereigns of one of the ancient world's greatest states.",
+   "quote": {
+    "text": "زن حق مالکیت و فعّالیت اقتصادی … درآمد کسب کند و در اموال همسر … برای دریافت حقوق خود، اقامۀ دعوا کند",
+    "translation_en": "A woman had the right to own property and to engage in economic activity … [she could] earn income and share in her husband's property … [and could] bring suit in court to obtain her rights.",
+    "locator": "درس ۱۲، ص ۱۱۵"
+   },
+   "themes": [
+    "women-rising"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The chapter assembles scripture, archaeology and law to present pre-Islamic Iran as notably fair to women — equal pay documented on Persepolis wage tablets, female workshop managers, reigning queens with their coins pictured. It even notes, source-critically, that the Avesta passages lowering women's status are probably later priestly additions rather than Zoroaster's own words. The Persepolis equal-pay sentence itself survives only garbled in the source text, so the quote carries the Sasanian legal rights instead.",
+   "source": {
+    "title": "تاریخ (۱) ایران و جهان باستان (پایه دهم) — unit ir-tarikh1-jamee-khanevade-eghtesad (pp. 119-139)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "10",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-zoroaster-teachings",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "Zoroaster and his teachings",
+    "local": "زرتشت و تعالیم او"
+   },
+   "date": {
+    "start": -700,
+    "end": -500,
+    "precision": "century",
+    "display": "7th–6th century BCE (the textbook's scholarly estimate)"
+   },
+   "location": [
+    "ancient Iran"
+   ],
+   "actors": [
+    "Zoroaster (Q35811)",
+    "Ahura Mazda",
+    "Valakhsh I, Parthian king",
+    "Shapur II, Sasanian king"
+   ],
+   "summary_as_taught": "Zoroaster, the messenger of the Zoroastrian religion, arose among the ancient Iranians; nothing precise is known of when or where he was born and died, and most scholars, the book says, place him in the seventh–sixth centuries BCE. His teaching rests on the oneness and worship of Ahura Mazda, creator of the heavens and the earth, and on two spirits, good and evil, between which every person freely chooses: whoever chooses good follows Ahura Mazda, whoever chooses evil follows Ahriman. He commended good thoughts, good words and good deeds, taught a Last Day on which human deeds will be judged, and condemned the customary slaughter and sacrifice of animals, especially cattle. The Avesta — an early copy of which, tradition says, burned at Persepolis at the hands of Alexander — was carried orally, breast to breast, for centuries, gathered by the Parthian king Valakhsh I, and finally written down in the 4th century CE under Shapur II.",
+   "quote": {
+    "text": "ای مردم، این حقیقت را به گوش هوش بشنوید … راه نیک و بد را شخصاً برگزینید. پیش از فرا [رسیدن] روز واپسین همه به پا خیزید و در گسترش آیین راستی بکوشید",
+    "translation_en": "O people, hear this truth with attentive ears … choose the good way or the bad for yourselves. Before the Last Day arrives, rise up, all of you, and strive to spread the faith of righteousness. (Yasna 30.2)",
+    "locator": "درس ۱۴، ص ۱۲۹ (یسنا، فصل ۳۰، بند ۲)"
+   },
+   "themes": [
+    "looking-inward",
+    "word-power"
+   ],
+   "emphasis": 4,
+   "framing_notes": "A full section of the religion lesson presents Zoroaster's monotheism, free moral choice and final judgment in warm detail, quoting the Yasna directly — pre-Islamic scripture carried respectfully inside the Islamic Republic's own textbook as part of the national spiritual lineage. The story of the Avesta surviving by memory for centuries after Alexander's fire is told as national endurance of the word.",
+   "alignment": {
+    "wikidata": "Q35811"
+   },
+   "source": {
+    "title": "تاریخ (۱) ایران و جهان باستان (پایه دهم) — unit ir-tarikh1-jamee-khanevade-eghtesad (pp. 119-139)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "10",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-qanat-system",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "The qanat: an Iranian invention that watered the dry world",
+    "local": "قنات: ابتکار ایرانیان باستان برای تأمین آب"
+   },
+   "date": {
+    "start": -550,
+    "end": -330,
+    "precision": "era",
+    "display": "Achaemenid era (550–330 BCE)"
+   },
+   "location": [
+    "central, eastern and southern Iran"
+   ],
+   "actors": [
+    "ancient Iranian engineers and diggers",
+    "Achaemenid kings"
+   ],
+   "summary_as_taught": "Digging the qanat — an underground channel that leads groundwater out to the surface — is taught as one of the outstanding innovations of the ancient Iranians for supplying water in dry, low-rainfall lands. The Achaemenid kings promoted agriculture vigorously: whoever brought barren land under cultivation was exempted from taxes for five generations, and qanats, dams and water channels were cut across the realm. Building and maintaining them demanded very complex knowledge and skill and very heavy expense, which usually only rulers and great landowners could bear. From that time until about fifty years ago, the book notes, many villages and even cities of central, eastern and southern Iran drew their water from qanats, and the technique spread from Iran to other countries of the world.",
+   "quote": {
+    "text": "کندن قنات، از جمله ابتکارات برجستۀ ایرانیان باستان برای تأمین آب در نواحی خشک و کم باران بود.",
+    "translation_en": "Digging qanats was among the outstanding innovations of the ancient Iranians for supplying water in dry and low-rainfall regions.",
+    "locator": "درس ۱۳، ص ۱۱۹"
+   },
+   "themes": [
+    "builders",
+    "knowledge-quest"
+   ],
+   "emphasis": 3,
+   "framing_notes": "Qanat technology is told with quiet pride as a homegrown gift to the world; the remark that qanat water still served Iranian towns within living memory joins ancient ingenuity to the reader's own grandparents. Engineering knowledge, not conquest, is the achievement celebrated here.",
+   "alignment": {
+    "wikidata": "Q459297"
+   },
+   "source": {
+    "title": "تاریخ (۱) ایران و جهان باستان (پایه دهم) — unit ir-tarikh1-jamee-khanevade-eghtesad (pp. 119-139)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "10",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-scylax-voyage",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "Darius, Scylax, and the sea route from India to Egypt",
+    "local": "کشف راه دریایی میان هند و مصر در زمان داریوش بزرگ"
+   },
+   "date": {
+    "start": -510,
+    "precision": "decade",
+    "display": "c. 510 BCE, reign of Darius I"
+   },
+   "location": [
+    "Indus River",
+    "Indian Ocean",
+    "Red Sea",
+    "Egypt"
+   ],
+   "actors": [
+    "Darius I",
+    "Scylax of Caryanda (Q453311)"
+   ],
+   "summary_as_taught": "During his campaign to India, when he reached the Indus, Darius the Great commissioned Scylax, a man of Asia Minor, to explore the water routes. Scylax followed the Indus down to the Indian Ocean and then, passing through the Red Sea, reached Egypt — and for the first time the sea route between India and Egypt was known. The book pairs this with another of Darius's wise and far-sighted measures: the canal he ordered dug joining the Red Sea to the Nile so that ships could pass between them, and it reproduces his cuneiform inscription beside the canal as historical evidence. Under the Achaemenids, it concludes, seafaring and sea transport flourished, with ships built to carry hundreds of tons of cargo.",
+   "quote": {
+    "text": "من پارسی هستم … فرمانِ کندنِ این آبراهه را دادم، از رودی به نام نیل که در مصر جاری است … چنان که خواست من بود",
+    "translation_en": "I am a Persian … I gave the order to dig this canal, from a river named Nile that flows in Egypt … just as was my will. (Darius I, canal inscription, Egypt)",
+    "locator": "درس ۱۳، ص ۱۲۲ (سنگ‌نوشتۀ داریوش در کنار آبراهۀ مصر)"
+   },
+   "themes": [
+    "exploration"
+   ],
+   "emphasis": 3,
+   "framing_notes": "Ancient exploration is told through royal initiative: Darius commissions, connects and inscribes. Quoting the king's first-person inscription — 'I am a Persian' — gives students a 2,500-year-old voice speaking of a Suez canal two and a half millennia before the modern one; that Scylax himself was a Greek subject of the empire passes without comment.",
+   "alignment": {
+    "wikidata": "Q453311"
+   },
+   "source": {
+    "title": "تاریخ (۱) ایران و جهان باستان (پایه دهم) — unit ir-tarikh1-jamee-khanevade-eghtesad (pp. 119-139)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "10",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-silk-road-parthian",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "The Parthians open the Silk Road",
+    "local": "گشایش جادۀ ابریشم در دوران اشکانیان"
+   },
+   "date": {
+    "start": -247,
+    "end": 224,
+    "precision": "era",
+    "display": "Parthian era (247 BCE – 224 CE)"
+   },
+   "location": [
+    "Iran",
+    "China",
+    "India",
+    "Roman Empire"
+   ],
+   "actors": [
+    "Parthian kings",
+    "Sasanian kings",
+    "Iranian merchants",
+    "Rome",
+    "China"
+   ],
+   "summary_as_taught": "With the Parthians' rise to power, trade — above all foreign commerce — flourished once more, and a key cause was the opening of political and commercial relations between Iran and China and, following that, of the famous Silk Road. Iran became the great commercial intermediary between China and India on one side and Europe on the other; Chinese silk and Indian spices had eager customers in Roman lands, and customs duties, tolls and road fees poured enormous income into the Parthian treasury. Rome tried, first in the Parthian period and again under the Sasanians, to trade directly with India and China, but both dynasties, the book says, shrewdly blocked the Romans' success. Under the Sasanians, Iranian merchants traded across a vast world from China to East Africa and central Europe, where Sasanian silver coin was current and trusted.",
+   "quote": {
+    "text": "با به قدرت رسیدن اشکانیان، بار دیگر جریان داد و ستد به خصوص بازرگانی خارجی رونق اساسی گرفت. یکی از عوامل مهم این رونق، برقراری روابط سیاسی و تجاری میان ایران و چین و در پی آن، گشایش جادۀ معروف ابریشم بود.",
+    "translation_en": "With the Parthians' coming to power, the flow of trade — especially foreign commerce — fundamentally flourished once more. One important factor in this prosperity was the establishment of political and commercial relations between Iran and China and, following that, the opening of the famous Silk Road.",
+    "locator": "درس ۱۳، ص ۱۲۶"
+   },
+   "themes": [],
+   "themes_proposed": [
+    "trade-crossroads"
+   ],
+   "emphasis": 3,
+   "framing_notes": "National pride here is the pride of the middleman: Iran as the indispensable bridge between China, India and Rome, its kings called 'shrewd' for keeping the monopoly. A research activity sends students to map the Silk Road themselves. The framing invites juxtaposition with Chinese and Turkish tellings of the same road.",
+   "alignment": {
+    "wikidata": "Q36288"
+   },
+   "source": {
+    "title": "تاریخ (۱) ایران و جهان باستان (پایه دهم) — unit ir-tarikh1-jamee-khanevade-eghtesad (pp. 119-139)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "10",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-prehistoric-tools-kashaf-rud",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "The Oldest Human Presence in Iran: the Kashaf Rud Stone Tools",
+    "local": "کهن‌ترین نشانه‌های حضور انسان در ایران: ابزارهای سنگی کشف‌رود"
+   },
+   "date": {
+    "start": -1000000,
+    "precision": "era",
+    "display": "حدود ۱ میلیون سال پیش (c. 1 million years ago)"
+   },
+   "location": [
+    "Kashaf Rud riverbed near Mashhad, Khorasan Razavi; caves and foothills across the Iranian plateau"
+   ],
+   "actors": [
+    "early humans of the Paleolithic (no named individuals)"
+   ],
+   "summary_as_taught": "The chapter opens human history in Iran on the bed of the Kashaf Rud river near Mashhad, where stone tools estimated at about one million years old are the oldest trace of human presence on Iranian soil. Caves across the plateau have yielded younger stone tools, and until about twelve thousand years ago the foothills and plains of Iran were the roaming grounds of bands who hunted animals and gathered wild plants. From there the book traces an unbroken ascent: the first farmers of the Zagros foothills sowing barley and wheat, then potters, coppersmiths and housebuilders, and — five thousand years ago — Iran's first cities, among them Susa and the planned, plumbed Burnt City (Shahr-e Sukhteh) of Sistan.",
+   "themes": [],
+   "emphasis": 2,
+   "framing_notes": "The deep antiquity of settlement on Iranian soil — a full million years — is the point, but the treatment is factual and archaeological (tools, estimates, excavations), not mythologized. No quote is carried: this section survives only in a legacy-font text layer with corrupted characters, unfit for verbatim citation.",
+   "source": {
+    "title": "تاریخ (۱) ایران و جهان باستان (پایه دهم)، درس ۸ (pp. 72–75)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "10",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-elamite-unification",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "Elam, the First Kingdom on Iranian Soil",
+    "local": "تشکیل پادشاهی ایلام"
+   },
+   "date": {
+    "start": -2600,
+    "end": -650,
+    "precision": "century",
+    "display": "حدود ۲۶۰۰ ق.م. تا قرن ۷ ق.م. (c. 2600 BCE to the 7th century BCE)"
+   },
+   "location": [
+    "Khuzestan plain and southern-central Zagros; Susa; Anshan (Fars); Chogha Zanbil"
+   ],
+   "actors": [
+    "the small independent Elamite rulers",
+    "Ashurbanipal of Assyria"
+   ],
+   "summary_as_taught": "Iran's recorded history begins with Elam, taught as the oldest Iranian civilization: around 2600 BCE the small independent Elamite rulers united and founded a kingdom on the Khuzestan plain and in the southern-central Zagros. For nearly two thousand years Elam traded, fought and exchanged religion, script and culture with its Mesopotamian neighbors, losing its independence to invasions and taking power back again, until Ashurbanipal's devastating assault in the 7th century BCE razed Susa — a city, the book notes, that regained its ancient splendor under the Achaemenids. The lesson dwells on the brick masterpiece of Chogha Zanbil and on one feature of Elamite and ancient Iranian society it plainly admires: the exalted standing of women, who held power and influence and appear prominently in social, economic, religious and political life.",
+   "themes": [
+    "unification",
+    "builders"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Elam is claimed as the beginning of *Iranian* civilization, not as a foreign predecessor — indigenous roots are the point. What the text underlines is unity (small rulers merging into one kingdom), resilience (regaining power after every Mesopotamian invasion), built achievement (Chogha Zanbil, urban Susa) and the high station of women. No quote is carried: the Elam pages survive only in a legacy-font text layer (every 'ایلام' is corrupted) unfit for verbatim citation.",
+   "source": {
+    "title": "تاریخ (۱) ایران و جهان باستان (پایه دهم)، درس ۸ (pp. 76–79)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "10",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-aryan-migration-name-of-iran",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "The Coming of the Aryans and the Name of Iran",
+    "local": "مهاجرت آریایی‌ها و نام ایران"
+   },
+   "date": {
+    "start": -1500,
+    "precision": "century",
+    "display": "حدود ۱۵۰۰ ق.م. (c. 1500 BCE, the book's accepted hypothesis)"
+   },
+   "location": [
+    "Iranian plateau; Hegmataneh/Ecbatana (modern Hamadan)"
+   ],
+   "actors": [
+    "the Aryan tribes (Medes, Persians, Parthians)",
+    "Dahyuka (Deioces), first Median king"
+   ],
+   "summary_as_taught": "The lesson begins with the meaning of the country's own name: 'Iran' comes from 'Aryan', a word meaning noble and free — so Iran is the land of noble and free people. The Aryans, a branch of the Indo-European peoples, entered the plateau around 1500 BCE and settled among its native inhabitants; from them came the Medes, Persians and Parthians, and the book calls their coming a turning point in the history of 'our dear homeland'. Pressed by the relentless plundering raids of Assyria, the scattered Median tribes united, chose the elder Dahyuka (mistakenly called Deioces, the book notes) as king, built Hegmataneh — today's Hamadan — and founded the first Aryan state of Iran.",
+   "quote": {
+    "text": "واژۀ آریایی نیز به معنای شریف و آزاده است؛ پس واژۀ ایران به معنایِ سرزمین مردمان شریف و آزاده است.",
+    "translation_en": "The word 'Aryan' means noble and free; thus the word 'Iran' means the land of noble and free people.",
+    "locator": "درس ۹، صفحهٔ ۸۰"
+   },
+   "themes": [
+    "unification"
+   ],
+   "emphasis": 3,
+   "framing_notes": "Etymology as identity: the nation's name itself is taught to mean nobility and freedom. The book explicitly replaces the legendary Pishdadian/Kayanian dynasties — which Iranians believed in 'until two centuries ago' — with modern research crediting the Medes as the first Aryan state, and cautions that 'Aryan' properly applies only to Iranians and Indians, a notable scoping of a historically abused term. Median unification is framed as defensive, provoked by Assyrian plunder.",
+   "source": {
+    "title": "تاریخ (۱) ایران و جهان باستان (پایه دهم)، درس ۹ (pp. 80–81)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "10",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-cyrus-cylinder-human-rights",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "Cyrus Takes Babylon: the Cylinder Taught as the First Charter of Human Rights",
+    "local": "فتح بابل و منشور کورش"
+   },
+   "date": {
+    "start": -539,
+    "precision": "year",
+    "display": "۵۳۹ ق.م. (539 BCE)"
+   },
+   "location": [
+    "Babylon, Mesopotamia (modern Iraq)"
+   ],
+   "actors": [
+    "Cyrus the Great (Cyrus II)",
+    "the people of Babylon"
+   ],
+   "summary_as_taught": "Cyrus, who had united the Persian tribes and taken Media with the help of its own discontented nobles, entered Babylon in 539 BCE without war or bloodshed — the book calls it one of the most humane and glorious conquests in world history. He had the story written on a clay cylinder: slavery abolished, the miseries of the downtrodden ended, every people free to worship their own god unharmed. In an age when killing and plunder were the normal way of conquerors, the book teaches, Cyrus introduced a new form of rule to the world and is honored not for the lands he took but for his humane character. The cylinder — 'symbol of the humane and tolerant culture of Iranians' — is presented as the first charter of human rights, translated into the six official languages of the United Nations, with a replica displayed at UN headquarters in New York.",
+   "quote": {
+    "text": "فرمان دادم که همه مردم در پرستش خدای خود آزاد باشند ... فرمان دادم که هیچ کس اهالی شهر را از هستی ساقط نکند. مردوک از کردار نیک من خشنود شد.",
+    "translation_en": "I commanded that all people be free to worship their own god ... I commanded that no one destroy the inhabitants of the city. Marduk was pleased by my good deeds.",
+    "locator": "درس ۹، صفحهٔ ۸۴ (ترجمهٔ منشور کورش، سطر ۲۶)"
+   },
+   "themes": [
+    "generosity"
+   ],
+   "themes_proposed": [
+    "merciful-conquest"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The emotional peak of the unit. The book stages a deliberate juxtaposition as a classroom exercise: Ashurbanipal's inscription boasting of razing Susa, salting its earth and silencing 'the sound of people's joy' in Elam, set directly against Cyrus's cylinder freeing peoples and faiths — cruelty against mercy, with the student asked to write what they feel. The 'first charter of human rights' claim is attributed to 'many scholars' and sealed with modern recognition by the UN. A conqueror honored for mercy rather than victory exceeds the current theme vocabulary — proposed as 'merciful-conquest'.",
+   "source": {
+    "title": "تاریخ (۱) ایران و جهان باستان (پایه دهم)، درس ۹ (pp. 82–84)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "10",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-greco-persian-wars-marathon",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "The Wars of Iran and Greece",
+    "local": "جنگ‌های ایران و یونان"
+   },
+   "date": {
+    "start": -494,
+    "end": -479,
+    "precision": "year",
+    "display": "۴۹۴–۴۷۹ ق.م. (494–479 BCE, per the book's own timeline)"
+   },
+   "location": [
+    "Miletus and Sardis, Asia Minor; Marathon; Athens; strait of Salamis"
+   ],
+   "actors": [
+    "Darius I",
+    "Xerxes I",
+    "the Athenians",
+    "the Spartans"
+   ],
+   "summary_as_taught": "The war with Greece is taught as trouble on the empire's western edge in Darius's last years: Athens incited the Ionian city of Miletus to revolt and joined the rebels in burning Sardis, and Darius resolved to punish the Athenians. At Marathon the Athenian commanders staked everything on a sudden hand-to-hand assault, the archers could do nothing, and the Persian force withdrew — a battle, the book says, that Greek historians ancient and modern have retold with great embellishment. Xerxes later took Athens itself but had no success in the naval battle at Salamis, where the Greeks again exaggerated their victory with unbelievable figures for the Persian fleet and army. Yet the lesson closes on standing: until Macedon rose, the Greek city-states went on recognizing and respecting Iran as the greatest power in the world.",
+   "quote": {
+    "text": "سرانجام، سرداران آتنی تنها راه چاره را در حملۀ سریع و جنگ تن به تن دیدند.",
+    "translation_en": "At last, the Athenian commanders saw the only way out in a swift assault and hand-to-hand combat.",
+    "locator": "درس ۹، صفحهٔ ۸۶"
+   },
+   "themes": [],
+   "emphasis": 3,
+   "alignment": {
+    "global_key": "greco-persian-wars",
+    "wikidata": "Q76026"
+   },
+   "framing_notes": "Divergence watch — a project centerpiece. The Greek lane teaches these same wars as the existential triumph of freedom; here they are a frontier punitive affair provoked by Athens, in which Persian power is never broken. Marathon is a sudden Athenian sortie, Sparta's backing of Athens is called half-hearted, and twice the book states that the Greeks exaggerated: Marathon 'retold with much embellishment', Salamis inflated with 'unbelievable figures'. The closing note — Greek states honored Iran as the world's greatest power — reverses the usual verdict of the wars without denying the outcome of any battle. The book's own timeline dates the wars 494–479 BCE, beginning from the Ionian revolt rather than from Marathon.",
+   "source": {
+    "title": "تاریخ (۱) ایران و جهان باستان (پایه دهم)، درس ۹ (pp. 86–87)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "10",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-alexander-invasion-persepolis-fall",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "Alexander's Invasion and the Fall of the Achaemenids",
+    "local": "حملهٔ اسکندر و فروپاشی هخامنشیان"
+   },
+   "date": {
+    "start": -334,
+    "end": -330,
+    "precision": "year",
+    "display": "۳۳۴–۳۳۰ ق.م. (334–330 BCE)"
+   },
+   "location": [
+    "Granicus, Issus, Gaugamela; Susa; Persepolis; near modern Damghan"
+   ],
+   "actors": [
+    "Alexander of Macedon",
+    "Darius III",
+    "Ariobarzan, the Iranian commander"
+   ],
+   "summary_as_taught": "Darius III, the last Achaemenid, is remembered as brave and chivalrous but without the statecraft of the first kings. In his time Alexander attacked Iran with a powerful, trained army 'thirsty for killing and plunder', defeated the imperial army in three battles, and — despite the valor and daring of Ariobarzan, the brave Iranian commander — reached Persepolis, which by his famous order was set aflame; Darius III fled and was murdered near today's Damghan in 330 BCE. The next lesson opens on the aftermath: Alexander ruled Iran with cruelty and violence, the people looked on this pitiless conqueror and his Macedonian and Greek soldiers as aliens, and their scattered revolts against foreign rule failed only for want of coordination.",
+   "quote": {
+    "text": "در زمان او، اسکندر با سپاهی بسیار قوی، آموزش دیده و تشنۀ قتل و غارت به ایران تاخت.",
+    "translation_en": "In his time, Alexander fell upon Iran with an army that was very strong, well trained, and thirsty for killing and plunder.",
+    "locator": "درس ۹، صفحهٔ ۸۷"
+   },
+   "themes": [
+    "defeat-reckoning",
+    "heroism"
+   ],
+   "emphasis": 3,
+   "framing_notes": "Divergence watch: the Alexander whom Greek classrooms meet as a civilizing hero is here an invader 'thirsty for killing and plunder' who ruled 'with cruelty and violence' and burned Persepolis. The one figure honored is the defeated Ariobarzan, whose modern statue the book pictures — the hero of this story is the loser's rearguard. The Seleucids who follow are 'aliens' whose Hellenizing project, the book says, never took deep root in Iran; resistance and eventual expulsion, not conquest, carry the narrative forward.",
+   "source": {
+    "title": "تاریخ (۱) ایران و جهان باستان (پایه دهم)، درس ۹–۱۰ (pp. 87–88, 90)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "10",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-bisotun-inscription",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "The Bisotun inscription: Darius I speaks from the mountain",
+    "local": "سنگ‌نوشتۀ بیستون"
+   },
+   "date": {
+    "start": -520,
+    "precision": "decade",
+    "display": "حدود ۵۲۰ پ.م (c. 520 BCE)"
+   },
+   "location": [
+    "Bisotun, near Harsin, Kermanshah province, Iran"
+   ],
+   "actors": [
+    "Darius I (Achaemenid)",
+    "Gaumata the Magus"
+   ],
+   "summary_as_taught": "The chapter's showcase of historical evidence is the Bisotun inscription, carved at Darius I's command on the breast of a mountain in Kermanshah and introduced as one of the largest rock inscriptions in the world. Students read Darius's own words: how Gaumata the Magus seized the kingship that had long been in his family, and how Darius, with a few men, killed the usurper and his foremost helpers and took the kingship back by the will of Ahura Mazda. The activity that follows asks students to argue, from the inscription itself, why this stone counts as a credible historical document — the king's own testimony becomes a first lesson in weighing evidence.",
+   "quote": {
+    "text": "آنهایی را که برترین مردانِ دستیار [او] بودند، کشتم ... شاهی را از او ستاندم. به خواست اَهورَه مزدا من شاه شدم",
+    "translation_en": "Those who were the foremost men, his helpers — I slew them ... I took the kingship from him. By the will of Ahura Mazda, I became king.",
+    "locator": "درس ۱، ص ۱۳ («بررسی شواهد و مدارک»)"
+   },
+   "themes": [
+    "knowledge-quest",
+    "critical-eye"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Taught not as a conquest narrative but as source criticism: the inscription illustrates what a first-hand document is, and the follow-up activity asks why it is credible evidence. National pride is present but quiet — 'one of the largest rock inscriptions in the world', on Iranian soil, in the king's own voice.",
+   "alignment": {
+    "wikidata": "Q180012"
+   },
+   "source": {
+    "title": "تاریخ (۱) ایران و جهان باستان (پایه دهم) — unit ir-tarikh1-tarikhshenasi (pp. 12-13)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "10",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-herodotus-historiography",
+   "country": "IR",
+   "subject": "world-history",
+   "title": {
+    "en": "Herodotus and the birth of historiography",
+    "local": "هرودت و آغاز تاریخ‌نگاری"
+   },
+   "date": {
+    "start": -500,
+    "end": -400,
+    "precision": "century",
+    "display": "قرن پنجم پیش از میلاد (5th century BCE)"
+   },
+   "location": [
+    "Ancient Greece"
+   ],
+   "actors": [
+    "Herodotus"
+   ],
+   "summary_as_taught": "Historiography, the chapter teaches, began in fifth-century-BCE Greece with the rise of Herodotus, who earned the title 'father of history'; his book — mostly an account of the wars of Greece and Iran — is the oldest and most complete historical work surviving from antiquity. Yet in the same breath the text cautions that in reporting events concerning Iran, Herodotus fell, wittingly or unwittingly, into errors and at times into partiality. Greek and then Roman writers carried on the road he opened and perfected the craft of history-writing. A sample research fiche later excerpts Herodotus on Persian sacrificial rites, where the one who offers may not pray for himself alone but must pray for the prosperity of the king and of all Persians.",
+   "themes": [
+    "knowledge-quest",
+    "critical-eye"
+   ],
+   "emphasis": 3,
+   "framing_notes": "A mirror of the Greek lane: the author Greek textbooks celebrate as the founder of history is honored here too, but with the explicit caution that his account of Iran contains lapses and occasional bias. Divergence-watch (descriptive): the Greco-Persian Wars enter this Iranian unit not as a war narrative but through the historian who chronicled them, framed as a problem of sources — where the Greek lane teaches the same wars as a foundational story of freedom.",
+   "alignment": {
+    "global_key": "greco-persian-wars",
+    "wikidata": "Q76026"
+   },
+   "source": {
+    "title": "تاریخ (۱) ایران و جهان باستان (پایه دهم) — unit ir-tarikh1-tarikhshenasi (pp. 14, 17)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "10",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-islamic-historiography",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "Islamic historiography and its Iranian masters: Tabari and Beyhaqi",
+    "local": "تاریخ‌نگاری در دوران اسلامی: طبری و بیهقی"
+   },
+   "date": {
+    "start": 800,
+    "end": 1100,
+    "precision": "era",
+    "display": "سده‌های ۹ تا ۱۱ میلادی (9th–11th centuries CE)"
+   },
+   "location": [
+    "Iran and the wider Islamic world"
+   ],
+   "actors": [
+    "Muhammad ibn Jarir al-Tabari",
+    "Abu'l-Fazl Beyhaqi"
+   ],
+   "summary_as_taught": "In the Islamic era, the chapter continues, history-writing spread and flourished remarkably among Muslims, and Muslim historians produced treasured works. Then comes the sentence the lesson lingers on: a great number of these historians — such as Tabari and Beyhaqi — were Iranian. The specimen list of historical writings the student is shown runs Persian and Greek side by side: the histories of Bal'ami, Beyhaqi and Tabari, Joveyni's Tarikh-e Jahangosha and Ferdowsi's Shahnameh next to Herodotus, Procopius and Xenophon's Cyropaedia.",
+   "quote": {
+    "text": "شمار زیادی از این مورّخان، مانند طبری و بِیهَقی، ایرانی بودند.",
+    "translation_en": "A great number of these historians, such as Tabari and Beyhaqi, were Iranian.",
+    "locator": "درس ۱، ص ۱۴"
+   },
+   "themes": [
+    "knowledge-quest"
+   ],
+   "emphasis": 2,
+   "framing_notes": "Islamic historiography is claimed as Iranian heritage: the one fact the text singles out for emphasis is the historians' Iranian identity. The Shahnameh and the Karnamag of Ardashir appear in the specimen list of historical writings — epic counted alongside chronicle — without further comment.",
+   "source": {
+    "title": "تاریخ (۱) ایران و جهان باستان (پایه دهم) — unit ir-tarikh1-tarikhshenasi (pp. 14-15)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "10",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-sasanian-sealings-return",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "Seventy-three Sasanian clay sealings come home",
+    "local": "بازگشت گل‌مهره‌های ساسانی به ایران"
+   },
+   "date": {
+    "start": 2015,
+    "end": 2016,
+    "precision": "year",
+    "display": "۱۳۹۴ ش (2015/16 CE)"
+   },
+   "location": [
+    "Iran"
+   ],
+   "actors": [
+    "Government of Iran"
+   ],
+   "summary_as_taught": "The lesson on why history matters ends at the present day: studying the past, it teaches, reveals the worth of cultural heritage and asks us to count it part of our identity — the nation's own birth certificate — and to strive to protect and preserve it. As living proof, the page shows Sasanian clay sealings, part of a group of seventy-three returned to Iran in 1394 SH (2015) after the government's legal pursuit, and the activity asks students to say why bringing historical objects back to the country is important and precious.",
+   "quote": {
+    "text": "میراث فرهنگی را بخشی از هویت و شناسنامۀ ملّی خویش بدانیم و در حفظ و نگهداری آن بکوشیم",
+    "translation_en": "…that we regard cultural heritage as part of our identity and our national birth certificate, and strive to protect and preserve it.",
+    "locator": "درس ۱، ص ۲۱"
+   },
+   "themes": [],
+   "themes_proposed": [
+    "historical-heritage"
+   ],
+   "emphasis": 2,
+   "framing_notes": "Heritage is framed as civic duty and self-knowledge: historical awareness of their own language, culture and religion, the chapter says, is what let Iranians endure upheavals as great as Alexander's invasion without their society and culture dissolving. Repatriation is presented as the state defending the nation's identity papers, and the student is invited to feel the objects' return as a shared national good.",
+   "source": {
+    "title": "تاریخ (۱) ایران و جهان باستان (پایه دهم) — unit ir-tarikh1-tarikhshenasi (pp. 19-21)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "10",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-hijra-calendar-epoch",
+   "country": "IR",
+   "subject": "world-history",
+   "title": {
+    "en": "The Hijra: the migration that starts the calendar",
+    "local": "هجرت پیامبر اسلام؛ مبدأ گاه‌شماری هجری"
+   },
+   "date": {
+    "start": 622,
+    "precision": "year",
+    "display": "۱ هجری (622 CE)"
+   },
+   "location": [
+    "Mecca to Medina, Arabian Peninsula"
+   ],
+   "actors": [
+    "Prophet Muhammad"
+   ],
+   "summary_as_taught": "Teaching how calendars are born, the chapter says religious epochs are the most widespread origins of timekeeping in the world: Jews count from the creation of humankind, Christians from the birth of Christ, and Muslims from the migration (hijra) of the Prophet from Mecca to Medina. The hijri lunar calendar — the common calendar of most Islamic countries — begins at the first of Muharram of the year of that migration. Iran's own official solar calendar, given legal standing in 1304 SH (1925 CE), also counts its years from the Hijra: the Prophet's migration sits at the zero point of every date an Iranian student writes.",
+   "themes": [],
+   "emphasis": 3,
+   "framing_notes": "The Hijra is taught here through chronology rather than narrative — not the story of the migration but its role as the origin of Muslim, and Iranian, time. The chapter lays religious, national and natural calendar epochs side by side as equally human solutions to the same need.",
+   "alignment": {
+    "global_key": "rise-of-islam"
+   },
+   "source": {
+    "title": "تاریخ (۱) ایران و جهان باستان (پایه دهم) — unit ir-tarikh1-tarikhshenasi (pp. 22-23, 25)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "10",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-avestan-calendar",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "The Avestan calendar: Iran's ancient art of measuring time",
+    "local": "گاه‌شماری اوستایی"
+   },
+   "date": {
+    "start": 224,
+    "end": 651,
+    "precision": "era",
+    "display": "دورۀ ساسانیان (224–651 CE)"
+   },
+   "location": [
+    "Iran"
+   ],
+   "actors": [],
+   "summary_as_taught": "'The science of history, without attention to time, has no meaning,' the chapter begins — and then unrolls Iran's long craft of measuring it. The Bisotun and Persepolis inscriptions show the Babylonian solar-lunar calendar in use under the Achaemenids, its months renamed after Iranian culture and rite. In the Sasanian era the Avestan calendar, the religious calendar of the Zoroastrians, became current in Iran: twelve solar months of thirty days, five added days called Andargah, an epoch reset at each king's accession, and a whole month intercalated every 120 years to stay true to the sun. Every month and every day bore the name of a divinity or angel — Ahura Mazda, Bahman, Ordibehesht, Mehr — names that still order the Iranian year.",
+   "quote": {
+    "text": "دانش تاریخ، بدون توجه به زمان، معنایی ندارد؛ چرا که رویدادهای تاریخی در زمان معینی در گذشته روی داده‌اند",
+    "translation_en": "The science of history, without attention to time, has no meaning — for historical events took place at a definite time in the past.",
+    "locator": "درس ۲، ص ۲۲ (سرآغاز درس)"
+   },
+   "themes": [
+    "knowledge-quest"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Timekeeping is presented as Iranian scientific achievement in continuity — Achaemenid adoption and adaptation, the Sasanian religious calendar, and onward to the solar hijri calendar made official in Iran in 1304 SH. Two full tables give the meaning of every Avestan day- and month-name: measuring time is taught as culture, not merely arithmetic.",
+   "source": {
+    "title": "تاریخ (۱) ایران و جهان باستان (پایه دهم) — unit ir-tarikh1-tarikhshenasi (pp. 22-25)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "10",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-scientific-archaeology",
+   "country": "IR",
+   "subject": "world-history",
+   "title": {
+    "en": "The rise of scientific archaeology: from the Renaissance to Pompeii",
+    "local": "پیدایش باستان‌شناسی علمی"
+   },
+   "date": {
+    "start": 1700,
+    "end": 2000,
+    "precision": "era",
+    "display": "قرن ۱۸ تا ۲۰ میلادی (18th–20th centuries CE)"
+   },
+   "location": [
+    "Europe (Germany, Italy); Mesopotamia"
+   ],
+   "actors": [
+    "Johann Joachim Winckelmann"
+   ],
+   "summary_as_taught": "During the Renaissance, travelers' and researchers' attention to the remains of ancient works grew; nobles and even popes collected old art and dug in search of more. In the eighteenth century the German historian Winckelmann opened archaeological study with his 'History of the Art of Greek Antiquity', and the excavation of Roman Pompeii in that same century set scientific archaeology on its path. The chapter follows the young science into the twentieth century, when digs across Mesopotamia — begun in hope of treasure — became planned excavations that at last uncovered a great civilization no one had known existed; today, it notes, archaeologists in equipped laboratories can read diet, disease and environment out of human, animal and plant remains thousands of years old.",
+   "quote": {
+    "text": "در دوران رنسانس توجه جهانگردان و پژوهشگران به بقایای آثار قدیمی بیشتر شد.",
+    "translation_en": "During the Renaissance, the attention of travelers and researchers to the remains of ancient works increased.",
+    "locator": "درس ۳، ص ۳۱"
+   },
+   "themes": [
+    "knowledge-quest",
+    "exploration"
+   ],
+   "emphasis": 3,
+   "framing_notes": "Archaeology is taught as a universal, cumulative human endeavor — European names and sites (Winckelmann, Pompeii, Jericho, Tutankhamun's tomb, the Lascaux cave) carry the story without rivalry, under a lesson title that calls the science 'the search for cultural heritage'. Iranian sites — Persepolis, Taq-e Bostan, Naqsh-e Rostam, the Burnt City, the Konar Sandal tepe at Jiroft — appear as the local face of the same worldwide science.",
+   "source": {
+    "title": "تاریخ (۱) ایران و جهان باستان (پایه دهم) — unit ir-tarikh1-tarikhshenasi (pp. 30-34)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "10",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-trojan-war-excavation",
+   "country": "IR",
+   "subject": "world-history",
+   "title": {
+    "en": "The Trojan War turns out to be real",
+    "local": "کشف واقعی بودن جنگ تروا"
+   },
+   "date": {
+    "start": -2000,
+    "end": -1100,
+    "precision": "era",
+    "display": "عصر میسنی (حدود ۲۰۰۰ تا ۱۱۰۰ ق.م.)؛ کشف بقایای تروا در دوران معاصر"
+   },
+   "location": [
+    "Troy (near the Dardanelles)",
+    "Mycenae, Greece"
+   ],
+   "actors": [
+    "Homer"
+   ],
+   "summary_as_taught": "For a long time, the book tells students, historians assumed the Trojan War was pure fantasy — a tale Homer had spun about his ancestors. Then the remains of an ancient city were discovered near the Dardanelles strait, and it turned out that Troy had really existed. Mycenae and the other Greek cities, trade rivals of Troy, most likely did go to war with the city sung of in the Iliad. Indeed, the book notes, most of what is known of the Mycenaean age comes from archaeology and from Homer's two epics.",
+   "quote": {
+    "text": "… تروا وجود خارجی داشته است.",
+    "translation_en": "…Troy had really existed.",
+    "locator": "صفحه 51 (درس 6)"
+   },
+   "themes": [
+    "critical-eye"
+   ],
+   "emphasis": 2,
+   "framing_notes": "Presented in a sidebar ('یک توضیح') as a small drama of evidence: a story dismissed as fiction is confirmed by the spade. The same lesson — testing legend against material evidence — structures درس 7 on Iran's own past, so myth-becoming-history is this unit's connective tissue. The war's cause is given as trade rivalry, with no heroic or romantic framing, and the excavator goes unnamed.",
+   "source": {
+    "title": "تاریخ (۱) ایران و جهان باستان (پایه دهم) — unit ir-tarikh1-yunan-rum-kavosh (pp. 60-79)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "10",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-athenian-democracy",
+   "country": "IR",
+   "subject": "world-history",
+   "title": {
+    "en": "Athenian democracy — the vote for adult male citizens only",
+    "local": "مردم‌سالاری آتن؛ حق رأی تنها برای مردان بالغ شهروند"
+   },
+   "date": {
+    "start": -600,
+    "end": -400,
+    "precision": "century",
+    "display": "قرن‌های ششم و پنجم ق.م."
+   },
+   "location": [
+    "Athens, Greece"
+   ],
+   "actors": [
+    "Pericles",
+    "Solon"
+   ],
+   "summary_as_taught": "In the sixth and fifth centuries BCE, the book teaches, a form of rule by the people took shape in Greece, above all in the city-state of Athens — though it differed from today's democracies. Only adult men born of an Athenian father and mother, who counted as citizens, had the right to vote and to share in running the city-state. Women, slaves and the foreigners resident in Athens — the greater part of its population — were barred from the vote and from political life. Athens is still painted warmly: the center of philosophy, science and art, the birthplace of democracy, and the stage of a brilliant golden age of thought and culture.",
+   "quote": {
+    "text": "فقط مردان بالغی که از پدر و مادری آتنی به دنیا آمده … حق رأی داشتند",
+    "translation_en": "Only adult men who had been born of an Athenian father and mother … had the right to vote",
+    "locator": "صفحه 54 (درس 6)"
+   },
+   "themes": [
+    "golden-age"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The book credits the Greeks with inventing a distinctive way of governing and calls Athens the birthplace of democracy and philosophy — then dwells on the exclusions, so the sentence students are given to remember is who could not vote. A classroom activity asks pupils to list the differences between ancient and modern popular rule. Divergence-watch (descriptive): the Greek lane teaches classical Athenian democracy as a formative achievement; Iran's book teaches the same institution with its limits in the foreground.",
+   "source": {
+    "title": "تاریخ (۱) ایران و جهان باستان (پایه دهم) — unit ir-tarikh1-yunan-rum-kavosh (pp. 60-79)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "10",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-spartacus-revolt",
+   "country": "IR",
+   "subject": "world-history",
+   "title": {
+    "en": "Spartacus leads the slave revolt against Rome",
+    "local": "قیام بردگان به رهبری اسپارتاکوس"
+   },
+   "date": {
+    "start": -73,
+    "end": -71,
+    "precision": "year",
+    "display": "۷۳ تا ۷۱ ق.م."
+   },
+   "location": [
+    "Roman Republic (Italy)"
+   ],
+   "actors": [
+    "Spartacus",
+    "Roman government"
+   ],
+   "summary_as_taught": "Slavery, the book says plainly, was an utterly widespread phenomenon in the Roman realm. The number of slaves, and the gulf between poor and rich, grew so great that in 73 BCE the slaves rose up under the leadership of Spartacus. The Roman state managed to crush the uprising only with difficulty — and only after two years.",
+   "quote": {
+    "text": "بردگان به رهبری اِسْپارْتاکوس قیام کردند … حکومت روم به زحمت و پس از دو سال، قیام را سرکوب کرد.",
+    "translation_en": "The slaves rose up under the leadership of Spartacus … the Roman government suppressed the uprising with difficulty, and only after two years.",
+    "locator": "صفحه 58 (درس 6)"
+   },
+   "themes": [
+    "justice-cry"
+   ],
+   "emphasis": 2,
+   "framing_notes": "A brief, factual paragraph with no heroic narrative attached; the cause the book names is the swelling number of slaves and the widening gap between rich and poor. The margin timeline dates the revolt (73–71 BCE) alongside Caesar's dictatorship, anchoring it among the landmarks of the Republic's crisis.",
+   "source": {
+    "title": "تاریخ (۱) ایران و جهان باستان (پایه دهم) — unit ir-tarikh1-yunan-rum-kavosh (pp. 60-79)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "10",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-constantine-christianity",
+   "country": "IR",
+   "subject": "world-history",
+   "title": {
+    "en": "Constantine declares Christianity equal to the empire's religions",
+    "local": "امپراتور کنستانتین مسیحیت را با ادیان دیگر امپراتوری برابر اعلام کرد (فرمان میلان)"
+   },
+   "date": {
+    "start": 313,
+    "precision": "year",
+    "display": "۳۱۳ م."
+   },
+   "location": [
+    "Roman Empire"
+   ],
+   "actors": [
+    "Constantine I (کنستانتین)"
+   ],
+   "summary_as_taught": "The rise and spread of Christianity is taught as one of the great turning points of Roman history. Despite the hostility of the Jewish leaders and the Roman rulers — who, the book says, conspired against Jesus and sought to destroy him — the new religion spread steadily and its followers multiplied. From the time of Constantine it flourished as never before: the emperor himself converted, and in 313 CE his edict declared Christianity equal to the empire's other religions and guaranteed its freedom. Some fifty years after Constantine it became the official religion of the empire, and the teachings of Jesus replaced the Romans' polytheistic beliefs with faith in the one God, profoundly reshaping the culture and morals of Roman society.",
+   "themes": [],
+   "emphasis": 3,
+   "framing_notes": "Taught with reverence: Jesus is 'حضرت عیسی(ع)', carrying the honorific Iranian textbooks reserve for prophets, and the replacement of polytheism by faith in the one God is narrated as moral progress — consonant with the book's framing of prophetic religion generally. The book states that the Jewish leaders of Palestine, in complicity with the Romans, plotted against Jesus. The edict itself is presented as a guarantee of religious freedom rather than a political calculation.",
+   "source": {
+    "title": "تاریخ (۱) ایران و جهان باستان (پایه دهم) — unit ir-tarikh1-yunan-rum-kavosh (pp. 60-79)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "10",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-cuneiform-decipherment",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "Rawlinson reads the cuneiform and Iran's forgotten past reopens",
+    "local": "خوانده شدن خط میخی به دست راولینسون و گشوده شدن تاریخ باستان ایران"
+   },
+   "date": {
+    "start": 1834,
+    "end": 1848,
+    "precision": "era",
+    "display": "در زمان محمدشاه قاجار (نیمۀ قرن نوزدهم میلادی)"
+   },
+   "location": [
+    "Bisotun (Behistun), Iran"
+   ],
+   "actors": [
+    "Sir Henry Rawlinson",
+    "Darius I (as author of the Bisotun inscription)"
+   ],
+   "summary_as_taught": "Until two centuries ago, the book teaches, Iranians knew their own ancient history only as legend mixed with fact: historians wrote from translations of the Sasanian Khwaday-namags and the stories of Ferdowsi's Shahnameh, and the Achaemenids were so completely forgotten that Persepolis was ascribed to the legendary king Jamshid — hence its name, Takht-e Jamshid — while the tomb of Cyrus at Pasargadae was honored as the grave of the mother of the prophet Solomon. Then, in the reign of Mohammad Shah Qajar, the English officer Sir Henry Rawlinson succeeded in reading the cuneiform script and translated Darius's inscription at Bisotun. European fascination surged; French archaeologists dug at Susa under an exclusive concession; and in time a generation of distinguished Iranian archaeologists, such as Ezzatollah Negahban and Ali Sami, took up the work themselves. Through these excavations the dynasties from the Medes to the Sasanians came properly into view — and it became possible, at last, to tell real history from legend.",
+   "quote": {
+    "text": "… امکان تشخیص تاریخِ واقعی از افسانه، تا حدودی فراهم آمد.",
+    "translation_en": "…it became possible, to a real degree, to tell true history apart from legend.",
+    "locator": "صفحه 65 (درس 7)"
+   },
+   "themes": [
+    "knowledge-quest",
+    "critical-eye"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The unit's emotional center: a nation so long estranged from its deep past that it gave Darius's palace to a myth-king, then recovering that past through decipherment and the spade. Foreigners open the door — an English officer, a French excavation monopoly the book notes ended in 1306 SH (1927) — and the story resolves in Iranian hands, with Iranian archaeologists named with pride. A sidebar credits the German traveler Kaempfer with coining the very name 'khat-e mikhi' (nail-script) for cuneiform. The framing is grateful rather than resentful; the export of excavated antiquities to European and American museums is recorded in a single clause, without protest.",
+   "source": {
+    "title": "تاریخ (۱) ایران و جهان باستان (پایه دهم) — unit ir-tarikh1-yunan-rum-kavosh (pp. 60-79)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "10",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-pre-aryan-civilizations",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "Civilization on the Iranian plateau millennia before the Aryans",
+    "local": "تمدن‌های پیش‌آریایی فلات ایران"
+   },
+   "date": {
+    "start": -3000,
+    "end": -700,
+    "precision": "era",
+    "display": "دوران پیش‌آریایی، ۳۰۰۰ تا حدود ۷۰۰ ق.م. (شناسایی در دو قرن اخیر)"
+   },
+   "location": [
+    "Iranian plateau — Elam, Jiroft, Shahr-e Sukhteh, Shahdad"
+   ],
+   "actors": [
+    "Iranian and foreign archaeologists"
+   ],
+   "summary_as_taught": "Modern excavation and research, the book teaches, showed that several thousand years before the Aryan tribes migrated onto the plateau, its inhabitants had already settled down, taken up farming, and founded a relatively advanced civilization. Out of this came a new periodization of ancient Iran: a 'pre-Aryan era' (c. 3000–700 BCE) — the age of Elam, Jiroft, Shahr-e Sukhteh and Shahdad — before the era of the Aryan states from the Medes to the Sasanians. The chapter opens by calling Iran the cradle of one of the world's oldest and richest civilizations, its people among the first anywhere to farm, to tame animals, and to raise cities.",
+   "themes": [
+    "builders"
+   ],
+   "themes_proposed": [
+    "ancient-roots"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The point pressed is indigeneity and depth: civilization on Iran's soil precedes the Aryans — from whom the land takes its name — by millennia, and it was archaeology, not legend, that established this. The book speaks of Aryan 'migration' (مهاجرت), not invasion. Naming Elam, Jiroft, Shahr-e Sukhteh and Shahdad hands students a map of a pre-Aryan homeland; a similar spirit (civilization on our soil before the famous ancestors) is taught in the India lane's Harappan chapters — proposed candidate theme 'ancient-roots'.",
+   "source": {
+    "title": "تاریخ (۱) ایران و جهان باستان (پایه دهم) — unit ir-tarikh1-yunan-rum-kavosh (pp. 60-79)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "10",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-conquest-peace-treaties",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "The Arab Conquest of Iran and the Peace Treaties",
+    "local": "فتح ایران و صلح‌نامه‌ها"
+   },
+   "date": {
+    "start": 633,
+    "end": 651,
+    "precision": "era",
+    "display": "۱۳–۳۱ ه.ق (633–651 CE): early Islamic conquest of Iran"
+   },
+   "location": [
+    "Iran and Iraq (al-Sawad, Qadisiyya, Jalula, Nahavand, Ray, Azerbaijan)"
+   ],
+   "actors": [
+    "Yazdegerd III",
+    "Rostam Farrokhzad",
+    "Umar ibn al-Khattab",
+    "Islamic armies",
+    "Iranian dehqans"
+   ],
+   "summary_as_taught": "With the Sasanian court weakened by decades of war against Rome, border wars with steppe peoples, and quarrels among its own nobles, Arab Muslim armies pressed into Iran under Caliph Umar, defeating the Sasanian army at Qadisiyya and, after a siege, taking Ctesiphon; the later fall of Nahavand sealed the Sasanian collapse and was named by the victors 'the Victory of Victories.' The chapter's own centerpiece is not the fighting but the peace treaties that followed it: Umar, after consulting Imam Ali and other companions, chose not to hand the conquered farmland of the Sawad to his soldiers as war-booty, and its dehqans and farmers were guaranteed safety and allowed to keep working their land as before, in exchange for jizya. The Nihavand, Ray and Azerbaijan treaties reproduced on the page add specific, human terms — guiding a lost traveler, hosting passing Muslim soldiers for a night, sparing the Zoroastrian fire-temple of Shiz from destruction.",
+   "quote": {
+    "text": "مادام که هر سال به عامل خویش جزیه دهند. مادام که از راه مانده را رهنمایی کنند",
+    "translation_en": "...as long as they pay jizya to their agent every year. As long as they guide the one who has lost the way...",
+    "locator": "Lesson 8, p. 83 (Nihavand peace treaty, quoted via Tabari)"
+   },
+   "themes": [
+    "common-life"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The chapter frames conquest through law rather than battle: the emotional weight sits on the treaties' protection of ordinary farmers' religion, land and daily life, not on the fall of the Sasanian throne itself, which is narrated briskly and without lament. Divergence-watch: this even-handed, continuity-emphasizing telling of Iran's conquest sits between two more partisan tellings it never voices — a triumphalist Arab/Islamic account of liberation from Sasanian rule, and a nationalist-elegiac account of imperial collapse — and lands closer to neither.",
+   "alignment": {
+    "global_key": "rise-of-islam"
+   },
+   "source": {
+    "title": "تاریخ (۲) از بعثت پیامبر اسلام تا پایان صفویه (پایه یازدهم) — unit ir-tarikh2-abbasian-eslam-dar-iran (pp. 80-83)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "11",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-abbasid-revolution",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "The Abbasid Revolution and Mansur's Consolidation of Power",
+    "local": "قیام عباسیان و استقرار خلافت عباسی"
+   },
+   "date": {
+    "start": 720,
+    "end": 762,
+    "precision": "era",
+    "display": "اوایل تا نیمهٔ سدهٔ دوم هجری (c. 720–762 CE)"
+   },
+   "location": [
+    "Khurasan, Kufa, Baghdad"
+   ],
+   "actors": [
+    "Abu Muslim Khorasani",
+    "al-Saffah",
+    "al-Mansur",
+    "Ibn al-Muqaffa",
+    "the Abbasid family",
+    "Iranian and Arab soldiers of Khurasan"
+   ],
+   "summary_as_taught": "In the early second century AH, the Abbasid family built a secret network of missionaries working the frontier region of Khurasan, first cataloguing Umayyad oppression of the Prophet's household and only then calling people to the rule of 'the Household of Muhammad' without naming a leader — propaganda the chapter itself calls very cunning and calculated. When Abu Muslim Khorasani joined the movement, Iranian and Arab Muslims settled in Khurasan raised black banners and became known as the 'Black-robed Ones,' defeating the Umayyads and installing al-Saffah as caliph in Kufa. His successor al-Mansur secured the new dynasty by executing the Iranian thinker and translator Ibn al-Muqaffa and — despite Abu Muslim's great service to the Abbasid cause — putting him to death too, out of fear of his commander's influence and power; Mansur went on to found Baghdad itself beside the ruins of the old Sasanian capital Ctesiphon, built largely by Iranian architects, carpenters and workers.",
+   "quote": {
+    "text": "تبلیغات داعیان عباسی بسیار زیركانه و حساب شده بود",
+    "translation_en": "The Abbasid missionaries' propaganda was very cunning and calculated.",
+    "locator": "Lesson 6, p. 63"
+   },
+   "themes": [
+    "power-hunger"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The textbook narrates the daʿwa's calculated secrecy with something closer to admiration for craft than moral judgment, then treats Mansur's killings of Ibn al-Muqaffa and Abu Muslim as the ruthless, matter-of-fact price of consolidating a throne. Iranians are foregrounded throughout — Khurasan as the movement's engine, Iranian and Arab soldiers together under the black banners, Iranian builders raising Baghdad beside Ctesiphon's ruins. Divergence-watch: crediting Khurasan and Abu Muslim as the decisive force behind the Abbasid victory reads differently here than in tellings that center the Abbasid family's own genealogical claim to the Prophet's household.",
+   "source": {
+    "title": "تاریخ (۲) از بعثت پیامبر اسلام تا پایان صفویه (پایه یازدهم) — unit ir-tarikh2-abbasian-eslam-dar-iran (pp. 63, 66-67)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "11",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-barmakid-downfall",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "The Rise and Fall of the Barmakid Family",
+    "local": "برآمدن و فروپاشی خاندان برمکی"
+   },
+   "date": {
+    "start": 786,
+    "end": 803,
+    "precision": "era",
+    "display": "۱۷۰–۱۸۷ ه.ق (786–803 CE)"
+   },
+   "location": [
+    "Baghdad, Khurasan"
+   ],
+   "actors": [
+    "Yahya al-Barmaki",
+    "al-Fadl and Ja'far ibn Yahya",
+    "Harun al-Rashid",
+    "the Barmakid family"
+   ],
+   "summary_as_taught": "Beyond Abu Muslim, other Iranians rose to great influence in the Abbasid state, none more than the Barmakid family. Harun al-Rashid, the chapter notes, owed his very position and even his life to his tutor and secretary Yahya ibn Khalid the Barmakid, to whom he entrusted the administration of the caliphate; Yahya and his two sons held such power and grandeur for seventeen years that the age itself became known in history as the rule of the Barmakids. Then, suddenly and mercilessly, by the caliph's own order, they were erased from the page of time.",
+   "quote": {
+    "text": "یحیی و دو پسرش مدت هفده سال صاحب چنان قدرت و عظمتی بودند که این دوره در تاریخ به دوران فرمانروایی برمکیان معروف شده است",
+    "translation_en": "Yahya and his two sons held such power and grandeur for seventeen years that this period became known in history as the age of Barmakid rule.",
+    "locator": "Lesson 7, p. 69"
+   },
+   "themes": [
+    "knowledge-quest",
+    "power-hunger"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter holds the Barmakids' patronage of learning and their sheer scale of power in the same breath as their destruction, presented as a cautionary tale: even the men who ran an empire for seventeen years, and to whom a caliph owed his throne, could be annihilated overnight at that caliph's word. Divergence-watch: Harun al-Rashid, remembered elsewhere (Arab and Persian storytelling, the Thousand and One Nights) chiefly as the golden age's glittering, generous caliph, appears here as the ruler who erased his own loyal Iranian ministers.",
+   "source": {
+    "title": "تاریخ (۲) از بعثت پیامبر اسلام تا پایان صفویه (پایه یازدهم) — unit ir-tarikh2-abbasian-eslam-dar-iran (pp. 68-69)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "11",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-translation-movement",
+   "country": "IR",
+   "subject": "world-history",
+   "title": {
+    "en": "The Translation Movement and the Flourishing of Science in Baghdad",
+    "local": "نهضت ترجمه و شکوفایی علمی در بغداد"
+   },
+   "date": {
+    "start": 767,
+    "end": 1010,
+    "precision": "era",
+    "display": "نیمهٔ سدهٔ دوم تا اواخر سدهٔ چهارم هجری (c. 767–1010 CE)"
+   },
+   "location": [
+    "Baghdad (Bayt al-Hikma)"
+   ],
+   "actors": [
+    "Harun al-Rashid",
+    "al-Ma'mun",
+    "the Barmakid and Sahl families",
+    "translators including Hunayn ibn Ishaq"
+   ],
+   "summary_as_taught": "At the height of Abbasid rule under Harun al-Rashid and al-Ma'mun, with Iranians sharing in the administration of the caliphate, the scientific and intellectual activity of Muslims grew remarkably, and historians credit the Barmakid and Sahl families with driving it forward. Thinkers and scholars of different languages, cultures and ethnicities gathered in Baghdad and worked in its scientific and educational centers, chief among them Bayt al-Hikma. Through the translation movement, works of philosophy, medicine, mathematics, astronomy, music, alchemy and statecraft were rendered from Pahlavi (Persian), Syriac, Greek and Sanskrit into Arabic; the chapter insists Bayt al-Hikma was never merely a translation workshop but a hub for scholarly debate, where Ma'mun took keen personal interest and scholars of differing views argued in his presence.",
+   "quote": {
+    "text": "... الحکمه صرفاً مرکزی برای ترجمه و تألیف کتاب نبود",
+    "translation_en": "...[Bayt] al-Hikma was not merely a center for translation and book-writing...",
+    "locator": "Lesson 7, p. 72"
+   },
+   "themes": [
+    "knowledge-quest",
+    "golden-age"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The translation movement is taught as a genuinely plural achievement — Persian, Syriac, Greek and Sanskrit learning meeting in Baghdad — with Iranian patrons (the Barmakids, the house of Sahl) and Pahlavi source texts given particular credit alongside the Greek corpus. Divergence-watch: a Baghdad-centered 'golden age' narrative is common across Islamic-world textbooks, but this telling leans on Iranian administrators and Iranian source-texts as its engine, where an Arab-centered telling might foreground the Arabic language and the caliphs alone.",
+   "source": {
+    "title": "تاریخ (۲) از بعثت پیامبر اسلام تا پایان صفویه (پایه یازدهم) — unit ir-tarikh2-abbasian-eslam-dar-iran (pp. 72-73)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "11",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-imam-reza-martyrdom",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "The Coerced Heirship and Martyrdom of Imam Reza",
+    "local": "ولایتعهدی و شهادت امام رضا (ع)"
+   },
+   "date": {
+    "start": 816,
+    "end": 818,
+    "precision": "year",
+    "display": "۲۰۱–۲۰۳ ه.ق (816–818 CE)"
+   },
+   "location": [
+    "Medina, Merv, Sarakhs, Tus"
+   ],
+   "actors": [
+    "Imam Reza (Ali al-Rida)",
+    "al-Ma'mun",
+    "al-Fadl ibn Sahl",
+    "the Abbasid court"
+   ],
+   "summary_as_taught": "The chapter follows the Shia imams through the Abbasid age as a story of surveillance and suppression: Imam Kazim spent his life in Medina teaching Islam and training students, but because he spoke frankly against Abbasid legitimacy he was imprisoned by al-Mahdi and Harun and eventually martyred in prison. His successor Imam Reza lived through the reigns of Amin and Ma'mun; seeking Shia support against Alid uprisings and the trust of Khorasan, Ma'mun moved Imam Reza from Medina to Merv and forced him to accept the heirship. Three years later, once the political winds had shifted, Ma'mun set out to move his capital back to Baghdad — killing his own Iranian vizier Fadl ibn Sahl at Sarakhs along the way, and, at Tus, poisoning Imam Reza and bringing him to martyrdom.",
+   "quote": {
+    "text": "در توس امام رضا ... را مسموم کرد و به شهادت رساند",
+    "translation_en": "...at Tus, [Ma'mun] poisoned Imam Reza ... and brought him to martyrdom.",
+    "locator": "Lesson 7, p. 73"
+   },
+   "themes": [
+    "martyrdom"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter holds al-Ma'mun's piety and patronage of learning (translation, debate, Bayt al-Hikma) in one hand and his lethal political expediency in the other, without reconciling them: the same caliph who prized scholarly argument is shown killing his own vizier and his own heir apparent once each was no longer useful. Divergence-watch: tellings that celebrate Ma'mun chiefly as the Translation Movement's great patron rarely dwell, as this chapter does, on his coercion and poisoning of Imam Reza — a founding grievance of Iranian Shia memory centered on the shrine city of Mashhad.",
+   "source": {
+    "title": "تاریخ (۲) از بعثت پیامبر اسلام تا پایان صفویه (پایه یازدهم) — unit ir-tarikh2-abbasian-eslam-dar-iran (p. 73)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "11",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-fatimid-cairo-al-azhar",
+   "country": "IR",
+   "subject": "world-history",
+   "title": {
+    "en": "The Fatimid Caliphate and the Foundation of al-Azhar",
+    "local": "خلافت فاطمیان و تأسیس دانشگاه الأزهر"
+   },
+   "date": {
+    "start": 909,
+    "end": 1171,
+    "precision": "era",
+    "display": "۲۹۷–۵۶۷ ه.ق (909–1171 CE)"
+   },
+   "location": [
+    "North Africa (Tunisia), Egypt (Cairo), Syria, Hejaz"
+   ],
+   "actors": [
+    "Ubayd Allah al-Mahdi",
+    "al-Mustansir",
+    "Naser Khosrow",
+    "Fatimid Ismaili da'is"
+   ],
+   "summary_as_taught": "While the Abbasid caliphate weakened, a rival Ismaili Shia dynasty claiming descent from the Prophet's daughter Fatima built a caliphate of its own in North Africa and then Egypt, founding Cairo as its capital; the two caliphates never recognized one another, and Fatimid missionaries carried Ismaili teaching as far as Iraq, Iran and Yemen, alarming Baghdad. The Iranian scholar and poet Naser Khosrow, himself drawn to Ismaili belief, travelled to Fatimid Egypt and left a traveler's account the chapter quotes at length: a city of at least twenty thousand shops, and a sultan's palace ringed by open ground so that, seen from outside the city, it appears like a mountain. At its height under al-Mustansir the Fatimid state founded al-Azhar and the Dar al-Ilm library beside it, training scholars who carried Ismaili learning from Cairo as far as India and Transoxiana, before Salah al-Din finally extinguished the dynasty.",
+   "quote": {
+    "text": "چون از بیرونِ شهر بنگرند قصرِ سلطان چون کوهی نماید",
+    "translation_en": "...for when they look at it from outside the city, the sultan's palace appears like a mountain...",
+    "locator": "Lesson 7, p. 77 (Naser Khosrow, Safarnāma, quoted in the textbook)"
+   },
+   "themes": [
+    "golden-age",
+    "knowledge-quest",
+    "builders"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter lets an Iranian eyewitness carry the wonder of Fatimid Cairo, while keeping the Fatimids' Ismaili faith and rivalry with the Sunni-recognized Abbasid caliphate clearly in view — a rival Shia caliphate's splendor, reported with curiosity rather than the ambivalence shown toward Baghdad's own politics. Divergence-watch: al-Azhar, founded here as an instrument of Ismaili Shia mission, is today the Sunni world's foremost seat of learning — a reversal the chapter does not dwell on; a hypothetical Egyptian telling would likely foreground al-Azhar's continuous prestige rather than its rival-caliphate Ismaili origin.",
+   "source": {
+    "title": "تاریخ (۲) از بعثت پیامبر اسلام تا پایان صفویه (پایه یازدهم) — unit ir-tarikh2-abbasian-eslam-dar-iran (pp. 74-78)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "11",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-ghaznavid-mahmud-india",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "Mahmud of Ghazni's Invasions of India",
+    "local": "حمله‌های محمود غزنوی به هند"
+   },
+   "date": {
+    "start": 1000,
+    "end": 1030,
+    "precision": "era",
+    "display": "اوایل سدهٔ پنجم هجری (حدود ۱۰۰۰–۱۰۳۰ م)"
+   },
+   "location": [
+    "the Indian subcontinent"
+   ],
+   "actors": [
+    "Sultan Mahmud of Ghazni"
+   ],
+   "summary_as_taught": "Among the important events of Sultan Mahmud's reign, the chapter says, were his repeated campaigns into India. He attacked India again and again under the pretext of jihad in God's path, while — the textbook states plainly — the real goal and motive behind these attacks was to seize India's abundant wealth by plundering its temples and shrines. As a result of the attacks, it adds, Islam and the Persian language found their way into the Indian subcontinent and spread there.",
+   "quote": {
+    "text": "او به بهانهٔ جهاد در راه ... خدا بارها به هند حمله کرد",
+    "translation_en": "He repeatedly attacked India under the pretext of jihad in the path of ... God.",
+    "locator": "Lesson 10, p. 102"
+   },
+   "themes": [
+    "power-hunger"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The chapter is unusually direct in separating Mahmud's stated religious pretext from what it calls his actual, material motive — plunder — while still crediting the campaigns with spreading Islam and Persian language into India as a lasting, positive consequence. Divergence-watch: a hypothetical Indian telling of these same raids (Somnath and other temples) would likely center the trauma and loss of plundered communities rather than this text's dual focus on Ghaznavid greed and Persian-Islamic cultural expansion.",
+   "source": {
+    "title": "تاریخ (۲) از بعثت پیامبر اسلام تا پایان صفویه (پایه یازدهم) — unit ir-tarikh2-ghaznavi-saljuqi-moghol (p. 102)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "11",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-dandanqan-seljuk-rise",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "The Battle of Dandanqan: Seljuk Victory over the Ghaznavids",
+    "local": "نبرد دندانقان: پیروزی سلجوقیان بر غزنویان"
+   },
+   "date": {
+    "start": 1040,
+    "precision": "year",
+    "display": "۴۳۱ ه.ق (1040 CE)"
+   },
+   "location": [
+    "Dandanqan, near Merv, Khorasan"
+   ],
+   "actors": [
+    "Mas'ud of Ghazni",
+    "Tughril Beg (Seljuk)"
+   ],
+   "summary_as_taught": "After Mahmud's death his sons Mohammad and Mas'ud fought each other over the succession; Mas'ud prevailed, but internal conflict and his own preoccupation with campaigning in India left him neglectful of his subjects — above all the people of Khorasan, badly hurt by his tax officials' heavy demands. So when the Seljuks, under Tughril Beg's command, attacked the cities of Khorasan, the people threw open the city gates to the invaders. Mas'ud was decisively defeated at the fateful battle of Dandanqan, and Ghaznavid rule over Khorasan came to an end — though the Ghaznavids kept ruling parts of eastern Iran (today's Afghanistan) and northwestern India for another century and a half.",
+   "quote": {
+    "text": "... طُغرِل، به شهرهای خراسان هجوم آوردند، مردم دروازهٔ شهرها را به روی مهاجمان گشودند",
+    "translation_en": "...[the Seljuks, under] Tughril['s command], attacked the cities of Khorasan; the people threw open the city gates to the invaders.",
+    "locator": "Lesson 10, pp. 102-103"
+   },
+   "themes": [],
+   "emphasis": 3,
+   "framing_notes": "The chapter attributes the Seljuk victory less to Seljuk strength than to Ghaznavid neglect and popular resentment of tax burdens — ordinary townspeople choosing to open their gates is the detail the text lingers on, not a battlefield heroics narrative. No entry in the shared theme vocabulary quite fits this dry, almost administrative account of one Turkic dynasty replacing another; it reads closer to political science than to a remembered national wound or triumph.",
+   "source": {
+    "title": "تاریخ (۲) از بعثت پیامبر اسلام تا پایان صفویه (پایه یازدهم) — unit ir-tarikh2-ghaznavi-saljuqi-moghol (pp. 102-103)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "11",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-nizam-almulk-admin",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "Nizam al-Mulk's Reforms — and a Vizier's Insecurity",
+    "local": "اصلاحات خواجه نظام‌الملک و ناامنی شغلی یک وزیر"
+   },
+   "date": {
+    "start": 1064,
+    "end": 1092,
+    "precision": "era",
+    "display": "دوره وزارت خواجه نظام‌الملک (۴۵۶–۴۸۵ ه.ق / حدود ۱۰۶۴–۱۰۹۲ م)"
+   },
+   "location": [
+    "Iran (Seljuk administration; centers at Isfahan, Baghdad, Nishapur)"
+   ],
+   "actors": [
+    "Khwaja Nizam al-Mulk Tusi",
+    "Sultan Malik Shah I (Seljuk)"
+   ],
+   "summary_as_taught": "Recognizing that governing an expanding realm required trained administrators, the Ghaznavids and then the Seljuks built on Samanid and Buyid bureaucratic experience; under vizier Khwaja Nizam al-Mulk Tusi this system grew so complete that historians call the age itself 'the age of Nizam al-Mulk.' He sought to strengthen central government through an administrative system rooted in ancient Iranian heritage, creating stability against the unruly tribal loyalties of Seljuk amirs and soldiers, and he founded the Nezamiyeh colleges in Baghdad, Isfahan and Nishapur, whose students and teachers included the great scholar Ghazali. Yet the chapter is candid that a vizier's power was never his own: it quotes Sultan Malik Shah threatening to strip Nizam al-Mulk of the inkwell and turban of his office for acting without royal consultation, and Nizam al-Mulk's answer — that his inkwell and the sultan's crown were bound together, inseparable, though the sultan's command would be obeyed — right before noting flatly that a vizier who fell from favor could expect dismissal, death, or confiscation of his wealth.",
+   "quote": {
+    "text": "خواهی تا بفرمایم که دوات وزارت از پیش و دستار از سرت بردارند؟ ... دوات من و تاج تو در هم بسته است و توأمانند، امّا فرمان تو را باشد",
+    "translation_en": "\"...shall I order that the vizierate's inkwell be taken from before you, and the turban from your head?\" [Nizam al-Mulk] answered: \"...my inkwell and your crown are bound together, inseparable — but your command shall be obeyed.\"",
+    "locator": "Lesson 10, pp. 105-106 (quoting Rashid al-Din, Jami' al-Tawarikh)"
+   },
+   "themes": [
+    "reform",
+    "builders",
+    "duty-rules"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The textbook holds up Nizam al-Mulk as the architect of a stable, Iranian-heritage administrative order — 'the age of Nizam al-Mulk' — while including, unusually, a primary-source exchange that undercuts any sense of security in that achievement: his own words affirm loyalty even as the sultan visibly holds his career and life in the balance. Divergence-watch: crediting a Persian bureaucratic tradition (via the Samanids and Buyids) as the template a Turkic sultanate adopted is a specifically Iranian frame for what caliphate-wide or Arab-centered tellings might describe simply as 'Islamic administration.'",
+   "source": {
+    "title": "تاریخ (۲) از بعثت پیامبر اسلام تا پایان صفویه (پایه یازدهم) — unit ir-tarikh2-ghaznavi-saljuqi-moghol (pp. 105-106)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "11",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-mongol-invasion",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "The Mongol Invasion of Iran and the Founding of the Ilkhanate",
+    "local": "هجوم مغولان به ایران و تأسیس ایلخانان"
+   },
+   "date": {
+    "start": 1220,
+    "end": 1258,
+    "precision": "era",
+    "display": "۶۱۶–۶۵۶ ه.ق (1220–1258 CE)"
+   },
+   "location": [
+    "Transoxiana, Khorasan, and other regions of Iran; Baghdad"
+   ],
+   "actors": [
+    "Genghis Khan",
+    "Sultan Muhammad Khwarazmshah",
+    "Hulegu Khan"
+   ],
+   "summary_as_taught": "The Mongols, the chapter explains, were nomadic Central Asian tribes united by Genghis Khan's political, military and legal measures; harsh conditions at home could not meet their economic needs, so they turned to war and raiding neighboring lands. When Sultan Muhammad Khwarazmshah's frontier governor at Otrar seized a caravan of five hundred merchants Genghis had sent toward Transoxiana and killed all but one of them — historians disagree on why, citing suspected espionage, a breach of etiquette, or simple greed for the caravan's wealth — the massacre gave Genghis the pretext to order the invasion of Iran. The chapter is unusually blunt about what followed: since most of the peoples under Genghis's command, in its own words, 'did not have an important cultural or civilizational background' and took no interest in cities, 'their invasion of Iran's lands lacked any intellectual or cultural substance' and brought only harm — mass killing, the destruction of cities, the enslavement of artisans and craftsmen, the migration of populations, the collapse of agriculture, and the closure of centers of learning across a wide part of Iran. About thirty years later a second wave under Genghis's grandson Hulegu destroyed the Ismaili fortresses, took Baghdad and killed the Abbasid caliph, ending the caliphate and founding the Ilkhanate — Iran's first Mongol state — before the advance was finally stopped by the Mamluks of Egypt at Ain Jalut.",
+   "quote": {
+    "text": "از نظر فرهنگی و تمدنی، دارای پیشینهٔ مهمی نبودند ... هجوم آنها به سرزمین ایران، فاقد ماهیت فکری و فرهنگی بود",
+    "translation_en": "...[most of the peoples under Genghis's command] did not have an important cultural or civilizational background ... their invasion of Iran's lands lacked any intellectual or cultural substance...",
+    "locator": "Lesson 11, pp. 114-115"
+   },
+   "themes": [
+    "defeat-reckoning"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The textbook does not simply narrate destruction; it renders an explicit civilizational verdict on the invaders — that they lacked culture and that their conquest was therefore intellectually and culturally empty — a notably strong editorial judgment for a textbook to state outright rather than imply. It also models source criticism in miniature, noting that historians disagree on Genghis's true motive for the Otrar reprisal. Divergence-watch: this is a strong candidate for a shared cross-country 'Mongol invasions' event — China, Russia, and Iraq/the Arab world (Baghdad's fall) all teach chapters of the same Mongol expansion, very likely with sharply different verdicts on what, if anything, the Mongols brought with them.",
+   "source": {
+    "title": "تاریخ (۲) از بعثت پیامبر اسلام تا پایان صفویه (پایه یازدهم) — unit ir-tarikh2-ghaznavi-saljuqi-moghol (pp. 114-115)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "11",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "mongol-invasions",
+    "wikidata": "Q2092093"
+   }
+  },
+  {
+   "id": "ir-ghazan-reforms",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "Ghazan Khan's Reforms: Islamization and Revival",
+    "local": "اصلاحات غازان خان: اسلام‌آوری و احیا"
+   },
+   "date": {
+    "start": 1295,
+    "end": 1335,
+    "precision": "era",
+    "display": "۶۹۴–۷۳۶ ه.ق (1295–1335 CE)"
+   },
+   "location": [
+    "Iran (Ilkhanate)"
+   ],
+   "actors": [
+    "Ghazan Khan",
+    "Rashid al-Din Fadlallah Hamadani",
+    "Öljaitü",
+    "Abu Sa'id"
+   ],
+   "summary_as_taught": "Islam's spread among the Mongols of Iran turned a corner with Ghazan Khan: when he and many Mongol princes and nobles converted in 694 AH (1295 CE), Islam was declared the state religion, and with the efforts of his capable vizier Rashid al-Din Fadlallah Hamadani, sweeping reforms followed in politics, economy, society and law. Iran — already more geographically and politically coherent after the Abbasid caliphate's fall and the Ilkhanate's founding — reached greater independence and authority under Ghazan, and the conversion held after him: Öljaitü, Ghazan's successor, and Öljaitü's own son Abu Sa'id were Muslim too. But Abu Sa'id's death in 736 AH (1335 CE) opened four decades of political disorder, during which Genghisid princes, Mongol commanders, and several non-Mongol local Shia dynasties — including the Sarbadars and the Marashi sayyids of Mazandaran — competed for power until Timur's rise.",
+   "quote": {
+    "text": "اُلجایتو جانشین غازان و پسرش ابوسعید نیز مسلمان بودند",
+    "translation_en": "Öljaitü, Ghazan's successor, and his son Abu Sa'id, were Muslim too.",
+    "locator": "Lesson 11, p. 116"
+   },
+   "themes": [
+    "reform",
+    "endurance"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Ghazan's conversion is taught as the hinge that let Iranian statehood recover its independence and coherence after the trauma of conquest — the chapter frames Islamization and administrative reform as a single act of national revival rather than two separate stories. Divergence-watch: a Mongol-Chinese (Yuan) telling of the same imperial family's western branch might instead emphasize continuity of Mongol tradition or the empire's fragmentation, where this Iranian telling reads Ghazan's conversion as Iran reclaiming itself.",
+   "source": {
+    "title": "تاریخ (۲) از بعثت پیامبر اسلام تا پایان صفویه (پایه یازدهم) — unit ir-tarikh2-ghaznavi-saljuqi-moghol (p. 116)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "11",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-sarbadar-uprising",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "The Sarbadar Uprising: A Shia Revolt against Mongol Oppression",
+    "local": "قیام سربداران: خیزش شیعی علیه ظلم مغول"
+   },
+   "date": {
+    "start": 1337,
+    "end": 1381,
+    "precision": "era",
+    "display": "حدود ۷۳۶–۷۸۳ ه.ق (1337–1381 CE)"
+   },
+   "location": [
+    "Sabzevar, Khorasan"
+   ],
+   "actors": [
+    "Shaykh Khalifa Mazandarani",
+    "Shaykh Hasan Juri",
+    "the Sarbadars"
+   ],
+   "summary_as_taught": "In the Ilkhanate's final years, Mongol commanders in Khorasan turned to open oppression, and the Shia people of Sabzevar — under the influence of militant Sufi shaykhs Khalifa Mazandarani and his student Hasan Juri — grew ready to resist the injustice. When the arrogance and excess of the governor's agents became intolerable, villagers of Bashtin, led by two local notables, rose up under the cry 'We give our heads to the gallows, we do not give our bodies to disgrace,' and became known as the Sarbadars. After defeating the army of the governor of Khorasan they took control of Sabzevar and proclaimed the Sarbadar state, later extending their rule to Nishapur, Bastam, Damghan and Semnan; committed defenders and promoters of the Shia faith, they were finally destroyed by Timur.",
+   "quote": {
+    "text": "سربداران، مدافع و مروّج مذهب شیعه بودند و سرانجام توسط تیمور از بین رفتند",
+    "translation_en": "The Sarbadars were defenders and promoters of the Shia faith, and were finally destroyed by Timur.",
+    "locator": "Lesson 11, p. 117"
+   },
+   "themes": [
+    "justice-cry",
+    "sacrifice"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter frames the Sarbadars as a popular movement born of a specific grievance (tax and administrative abuse by Mongol officials) fused with militant Sufi and Shia leadership, and lets their own defiant slogan — a declared readiness to die rather than accept disgrace — carry the moral weight, rather than editorializing further. Divergence-watch: the same 'better death than dishonor' spirit this chapter voices through the Sarbadars' slogan echoes the Shia martyrdom register this corpus already meets at Karbala, suggesting a recurring Iranian Shia narrative pattern rather than a one-off.",
+   "source": {
+    "title": "تاریخ (۲) از بعثت پیامبر اسلام تا پایان صفویه (پایه یازدهم) — unit ir-tarikh2-ghaznavi-saljuqi-moghol (p. 117)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "11",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-iranian-uprisings-two-centuries",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "Two Centuries of Arab Rule and the Iranian Risings in Abu Muslim's Name",
+    "local": "جنبش‌های ایرانیان در دو قرن نخست هجری"
+   },
+   "date": {
+    "start": 754,
+    "end": 838,
+    "precision": "era",
+    "display": "۱۳۷ تا ۲۲۳ ق / ۷۵۴–۸۳۸ م (جنبش‌های عصر عباسی؛ در ادامهٔ مبارزات دورهٔ اموی)"
+   },
+   "location": [
+    "Nishapur, Qumis, Ray and Qazvin (Sonbad)",
+    "Badghis, Khorasan and Sistan (Ostadsis)",
+    "Transoxiana (Eshaq the Turk; Muqanna')",
+    "Azerbaijan (Babak's mountain fortress)"
+   ],
+   "actors": [
+    "Sonbad (Zoroastrian commander of Abu Muslim)",
+    "Eshaq the Turk",
+    "Ostadsis",
+    "Muqanna' and the White-Clad (Sepid-Jamegan)",
+    "Babak Khorramdin and the Khorramdinan",
+    "the memory of Abu Muslim Khorasani",
+    "Abbasid caliphs Mansur and Mu'tasim",
+    "Afshin (Iranian general sent against Babak)"
+   ],
+   "summary_as_taught": "The chapter teaches the Umayyad caliphate as an Arab-supremacist state that met non-Arabs with 'violence and hatred' and branded Iranian Muslims as mawali, and it follows the fury this bred: for two centuries Iranians answered with rising after rising, in arms and in letters (the Sho'ubiyya insisting from the Quran itself that all peoples are equal). After the Abbasids murdered Abu Muslim — the Iranian general who had carried them to power — his name became a wound: Sonbad, Eshaq the Turk, Ostadsis and Muqanna' rose in his memory, and Babak's Khorramdinan refused to believe he had died at all, teaching that he would return to establish justice in the world. Every rising was crushed — Babak, after years of resistance, was killed with brutal cruelty in Baghdad — yet the book insists they loosened the caliphs' grip on eastern Iran and prepared the ground for the Iranian dynasties to come.",
+   "quote": {
+    "text": "معتقد بودند که ابومسلم بازخواهد گشت تا عدالت را در جهان برقرار کند",
+    "translation_en": "[The Khorramdinan denied Abu Muslim's death and] believed that he would return to establish justice in the world.",
+    "locator": "درس ۸، ص ۸۶ (جدول جنبش‌های ایرانی در دورهٔ اول خلافت عباسیان)"
+   },
+   "themes": [
+    "justice-cry",
+    "liberation"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Told with open sympathy: the risings are answers to oppression and betrayal, and the leaders' syncretic Zoroastrian, Manichaean and Mazdakite beliefs are described factually, without censure, in the state textbook of an Islamic republic — because the through-line is national, not confessional. Defeat is never the end of the story; each crushed rising 'weakened the caliphs' hold' and points forward to Iranian self-rule. The chapter also credits Iranian viziers and administrators inside the caliphate, so resistance and infiltration are taught as two arms of the same survival.",
+   "source": {
+    "title": "تاریخ (۲) از بعثت پیامبر اسلام تا پایان صفویه (پایه یازدهم)، درس ۸ (pp. 84–86)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "11",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-islamization-gradual",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "The Slow, Chosen Conversion: How Iranians Became Muslim",
+    "local": "روند اسلام آوردن مردم ایران"
+   },
+   "date": {
+    "start": 636,
+    "end": 1000,
+    "precision": "era",
+    "display": "از فتح ایران تا سدهٔ چهارم هجری (سده‌های ۷ تا ۱۰ م)"
+   },
+   "location": [
+    "Qom",
+    "Mazandaran, Gilan and Tabarestan",
+    "Fars (Estakhr)",
+    "Qazvin",
+    "the whole Iranian plateau"
+   ],
+   "actors": [
+    "the peoples of Iran (Zoroastrian, Christian, Jewish)",
+    "Alavi sayyids and Shia refugees",
+    "Imam Reza and the imamzadehs",
+    "Umayyad governors (as obstacles)",
+    "Estakhri (10th-century geographer, quoted)"
+   ],
+   "summary_as_taught": "Against any notion that Iran was converted at sword-point, the chapter teaches that while the Arab conquest of Iran's cities took less than twenty years, Iranians' acceptance of Islam took centuries — slow, uneven, and their own: the geographer Estakhri is quoted finding Fars still full of Zoroastrians, fire-temples and their books three hundred years after the conquest. What drew Iranians, the book says, was Islam's message of brotherhood and equality and the simplicity of its rites, meeting a people already monotheist and awaiting a savior; the Umayyads, by contrast, actually obstructed conversion, demeaning new Muslims as mawali and still taking jizya from them. The lesson dwells with affection on the Alavi sayyids and Shia who fled Umayyad and Abbasid oppression 'to our homeland' and won the people's trust, and on the presence of Imam Reza — and concludes that most Iranians became Muslim only once Iranian dynasties ruled.",
+   "quote": {
+    "text": "سادات علوی و شیعیانی که برای نجات از ظلم امویان و عباسیان به میهن ما پناه آوردند، نقش مهمی در این زمینه داشتند",
+    "translation_en": "The Alavi sayyids and the Shia who took refuge in our homeland to escape the oppression of the Umayyads and the Abbasids played an important role in this.",
+    "locator": "درس ۸، ص ۸۸"
+   },
+   "themes": [],
+   "emphasis": 4,
+   "framing_notes": "Remarkable agency-framing: conversion is presented as gradual, chosen, and even hindered by the Arab rulers themselves — the conquerors' misrule slowed Islam; Islam's own message and persecuted Shia refugees spread it. The Islamic Republic's textbook thereby makes Iranians' Islam their own act rather than the conquest's result, and its first-person voice — 'our homeland', 'the inclination of our ancestors' — fuses religious and national identity into one inheritance. The primary-source exercise (Estakhri on still-Zoroastrian Fars) trains students to read the slowness from evidence.",
+   "source": {
+    "title": "تاریخ (۲) از بعثت پیامبر اسلام تا پایان صفویه (پایه یازدهم)، درس ۸ (pp. 87–88)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "11",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-saffarid-yaqub",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "Ya'qub Layth the Coppersmith's Son: Power Without the Caliph's Leave",
+    "local": "یعقوب لیث صفاری؛ رویگرزادۀ عیارپیشه"
+   },
+   "date": {
+    "start": 861,
+    "end": 879,
+    "precision": "era",
+    "display": "۲۴۷–۲۶۵ ق / ۸۶۱–۸۷۹ م"
+   },
+   "location": [
+    "Qarnin village and Zaranj, Sistan",
+    "Nishapur (Tahirid capital, taken 873)",
+    "Baghdad (failed march)"
+   ],
+   "actors": [
+    "Ya'qub Layth Saffari",
+    "the ayyars and javanmards of Sistan",
+    "Muhammad ibn Tahir (Tahirid amir)",
+    "Amr Layth (brother and successor)",
+    "the Abbasid caliph"
+   ],
+   "summary_as_taught": "In Sistan, where people still pointed out the stable of Rostam's horse Rakhsh and the old heroic tales filled the air, a coppersmith's son named Ya'qub Layth put down his hammer and took up a sword. The chapter (quoting Zarrinkub at length) tells how the ayyar code of chivalry kept him from preying on the poor and the oppressed and made him a beloved people's champion, until Sistan willingly followed him; when the Tahirid amir demanded he show a diploma from the caliph, Ya'qub drew his sword from beneath his prayer rug — 'this is my covenant and my banner.' He is taught as the founder who took power without Baghdad's leave, who repeated that the Abbasid state was built on treachery and deceit — had they not destroyed Abu Muslim, the Barmakids, every Iranian who served them? — and who, loving the Iranian homeland, first set poets to composing in Persian; the caliph, the book adds, later had his captive brother Amr put to death 'ignobly'.",
+   "quote": {
+    "text": "یعقوب شمشیر از زیر مصلّیٰ بیرون آورد و گفت عهد و لوای من این است",
+    "translation_en": "Ya'qub drew his sword from beneath his prayer rug and said: THIS is my covenant and my banner.",
+    "locator": "درس ۹، ص ۹۲ (به نقل از تاریخ گردیزی، ص ۳۰۹)"
+   },
+   "themes": [
+    "heroism",
+    "liberation"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter's hero: a boxed excerpt from Zarrinkub's Ruzgaran bathes Ya'qub in the light of Rostam and the ayyar code, his modern statue in Zabol is pictured, and two primary-source activities are built around his defiance and his distrust of the Abbasids. His early banditry is acknowledged but redeemed by chivalry; the expansionist campaigns are treated briefly and neutrally as 'ups and downs' with the caliphate. Low birth is a credential here — several dynasty founders 'rose from among the common people' — and legitimacy flows from the people and the sword, not the caliph's diploma.",
+   "source": {
+    "title": "تاریخ (۲) از بعثت پیامبر اسلام تا پایان صفویه (پایه یازدهم)، درس ۹ (pp. 89–93)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "11",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-samanid-persian-literature",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "The Samanids Raise Persian Back to Life: Rudaki, Ferdowsi and the Shahnameh",
+    "local": "حمایت سامانیان از زبان و ادب فارسی"
+   },
+   "date": {
+    "start": 819,
+    "end": 999,
+    "precision": "era",
+    "display": "سده‌های سوم و چهارم هجری (دورهٔ سامانیان، ۸۱۹–۹۹۹ م)"
+   },
+   "location": [
+    "Bukhara (Samanid court)",
+    "Khorasan and Transoxiana",
+    "Tus (Ferdowsi's home and tomb)"
+   ],
+   "actors": [
+    "Samanid amirs and their Iran-loving viziers",
+    "Rudaki (father of Persian poetry)",
+    "Ferdowsi",
+    "Bal'ami (translator of Tabari)",
+    "Sultan Mahmud of Ghazni (who failed to honor Ferdowsi)"
+   ],
+   "summary_as_taught": "The chapter's most cherished story is how Persian survived: Arabic had become the language of state and faith, yet Persian Dari lived on among the common people — even many Arab settlers were absorbed into it — until Ya'qub Layth began, and the Samanid amirs and their 'Iran-loving, culture-nurturing' viziers completed, its official revival. At their court sang Rudaki, father of Persian poetry; under them Persian became a language of science and scripture, with Tabari's history and Quran commentary rendered into Persian and the first Persian geography book written. At the era's edge stands Ferdowsi, who began the Shahnameh in the last Samanid years and whose own boast the book sets in verse — thirty years of toil that 'brought Persia back to life through this Persian tongue' — before recording, pointedly, that Sultan Mahmud never knew the worth of the great poet's service and sent him away embittered.",
+   "quote": {
+    "text": "بسی رنج بردم درین سال سی / عجم زنده کردم بدین پارسی",
+    "translation_en": "Much did I toil through these thirty years / I brought Persia back to life through this Persian tongue. (Ferdowsi)",
+    "locator": "درس ۹، ص ۹۵ (بیت فردوسی)"
+   },
+   "themes": [
+    "word-power",
+    "golden-age"
+   ],
+   "emphasis": 5,
+   "framing_notes": "Language is taught as the vessel of national survival: two centuries of Arab rule could not displace Persian, and its state-sponsored revival is the Samanids' defining glory. Ferdowsi's couplet functions as a national credo — the poem as the nation's resurrection — and a research activity sends students to study his life and motives. The divergence-watch is internal: the same Mahmud who snubbed Ferdowsi is the library-burner of the next lesson.",
+   "source": {
+    "title": "تاریخ (۲) از بعثت پیامبر اسلام تا پایان صفویه (پایه یازدهم)، درس ۹ (pp. 94–95)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "11",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-scientific-flourishing",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "The Golden Age of Iranian Science: Razi, Farabi, Biruni, Ibn Sina",
+    "local": "شکوفایی علمی در عصر سامانیان و آل‌بویه"
+   },
+   "date": {
+    "start": 865,
+    "end": 1048,
+    "precision": "era",
+    "display": "سده‌های سوم تا پنجم هجری (حدود ۸۶۵–۱۰۴۸ م)"
+   },
+   "location": [
+    "Bukhara",
+    "Ray",
+    "Isfahan and Hamadan",
+    "Baghdad",
+    "Ghazna"
+   ],
+   "actors": [
+    "Muhammad Zakariya Razi (251–313 AH / 865–925)",
+    "Farabi (257–338 AH / 870–950)",
+    "Abu Rayhan Biruni (362–440 AH / 973–1048)",
+    "Ibn Sina (370–428 AH / 980–1037)",
+    "Sahib ibn Abbad (Buyid vizier, librarian of Ray)",
+    "Samanid and Buyid patrons"
+   ],
+   "summary_as_taught": "The lesson parades the giants of what some writers call Iran's 'golden age' — and asks students to debate whether the name is deserved: Farabi, the 'Second Teacher' after Aristotle; Razi, discoverer of alcohol and sulfuric acid, whom George Sarton called the greatest physician of Islam and the medieval world; Biruni, master of mathematics, astronomy and geodesy in Persian, Arabic and Sanskrit; and Ibn Sina, who left over a hundred works, wrote the first complete course of philosophy in Persian, and whose Qanun remained a medical authority even in Europe for centuries. The book's explanation is pointed: the Iranian dynasties, above all the Samanids and Buyids, gave scholars material and moral protection, and their tolerance — 'avoiding fanaticism and narrow-mindedness' — let thinkers of every creed and school work in security. The vizier Sahib ibn Abbad kept a library of more than 100,000 volumes at Ray and, unlike the princes before him, threw its doors open to all seekers of knowledge.",
+   "quote": {
+    "text": "آثار ماندگاری در زمینه پزشکی، شیمی و فلسفه نوشته و به عنوان کاشف الکل و جوهر گوگرد (اسید سولفوریک) مشهور شده است",
+    "translation_en": "[Razi] wrote enduring works in medicine, chemistry and philosophy, and became famous as the discoverer of alcohol and of oil of sulfur (sulfuric acid).",
+    "locator": "درس ۹، ص ۹۸"
+   },
+   "themes": [
+    "knowledge-quest",
+    "golden-age"
+   ],
+   "emphasis": 5,
+   "framing_notes": "Science flowers, in this telling, because Iranian dynasties protected it with tolerance — the causal arrow from broad-mindedness to brilliance is the lesson's explicit moral, sharpened by the Mahmud-at-Ray episode that follows. Notable: the textbook of an Islamic state cites a Western historian of science with approval and celebrates philosophy and philosophers — the very books burned in the next lesson. Pre-Islamic continuity is stressed throughout (Jundishapur's medical school feeding Baghdad; ancient Iranian mathematics and navigation carried into Islamic science).",
+   "source": {
+    "title": "تاریخ (۲) از بعثت پیامبر اسلام تا پایان صفویه (پایه یازدهم)، درس ۹ (pp. 95–98)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "11",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-maritime-trade",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "Iranian Seafarers of the Persian Gulf: the Rahnameh Books and the Indian Ocean Trade",
+    "local": "توسعهٔ دریانوردی و تجارت دریایی ایرانیان"
+   },
+   "date": {
+    "start": 850,
+    "end": 1100,
+    "precision": "era",
+    "display": "سده‌های سوم تا پنجم هجری (قرن ۹ تا ۱۱ م)"
+   },
+   "location": [
+    "Persian Gulf ports: Siraf, Mahruban, Sinez, Ganaveh, Rishahr, Nabend, Obolla",
+    "Sea of Oman and the Indian Ocean",
+    "India, China, Southeast Asia, East Africa"
+   ],
+   "actors": [
+    "Iranian sailors and navigators",
+    "Iranian merchants"
+   ],
+   "summary_as_taught": "The book reaches back proudly past Islam: Iranian sailors had mastered the monsoon winds and far routes in antiquity, and in the Islamic centuries that inherited craft — written down in rahnamehs, handbooks of winds, stars, positions, sails, harbors and sea-lanes — carried Persian Gulf trade to India, China, Southeast Asia and East Africa. Islam itself, the chapter notes, reached those lands through Iranian merchants and seafarers. Port cities flourished along the Gulf, and Siraf became one of the great hubs of the regional and world exchange of its day.",
+   "quote": {
+    "text": "دریانوردان و بازرگانان ایرانی به اتکای دانش و تجربیات فراوانی که در این زمینه داشتند، فعالیت خود را گسترش دادند",
+    "translation_en": "Relying on the great knowledge and experience they possessed in this field, Iranian seafarers and merchants expanded their activity.",
+    "locator": "درس ۹، ص ۱۰۰"
+   },
+   "themes": [
+    "exploration"
+   ],
+   "emphasis": 3,
+   "framing_notes": "A quieter pride: unbroken continuity from ancient Iranian navigation into the Islamic era, with Iranians as the carriers of Islam eastward — the faith spreads here by trade, not conquest, and the spreaders are Iranian, not Arab. The rahnameh handbooks are given a 'read more' box of their own, honoring accumulated practical knowledge alongside the lesson's philosophers.",
+   "source": {
+    "title": "تاریخ (۲) از بعثت پیامبر اسلام تا پایان صفویه (پایه یازدهم)، درس ۹ (pp. 99–100)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "11",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-mahmud-library-burning",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "Mahmud of Ghazni at Ray: Massacre by Pretext and the Burning of the Library",
+    "local": "حملهٔ محمود غزنوی به ری و به آتش کشیدن کتابخانهٔ آن"
+   },
+   "date": {
+    "start": 1029,
+    "precision": "year",
+    "display": "۴۲۰ ق / ۱۰۲۹ م"
+   },
+   "location": [
+    "Ray (near modern Tehran)"
+   ],
+   "actors": [
+    "Sultan Mahmud of Ghazni",
+    "the scholars and people of Ray",
+    "the Shia Buyid rulers of Ray",
+    "the Abbasid caliphate (whose favor Mahmud courted)"
+   ],
+   "summary_as_taught": "The lesson's tone turns cold when the Turkic Ghaznavids replace the Iranian dynasties. Mahmud, it teaches, cloaked his political and religious ambitions 'in the garb of jihad in the way of God' and of fighting the caliphate's enemies: in 420 AH (1029 CE) he attacked Ray, seat of the Shia Buyids, killed many of its scholars and townspeople on the pretext that they were Ismailis, and burned the city's important library on the pretext that it held books of philosophy. Set directly against the tolerance just credited to the Samanids and Buyids, the episode is taught as what befalls learning when zealotry serves power.",
+   "quote": {
+    "text": "بسیاری از علما و مردم … به بهانهٔ اسماعیلی بودن به قتل رساند و کتابخانهٔ مهم آنجا … به آتش کشید",
+    "translation_en": "He put many of the scholars and people to death on the pretext that they were Ismailis, and the important library there ... he gave to the flames.",
+    "locator": "درس ۱۰، ص ۱۰۱"
+   },
+   "themes": [
+    "power-hunger"
+   ],
+   "emphasis": 3,
+   "framing_notes": "Strikingly, the state textbook of Shia Iran condemns a Muslim conqueror's declared jihad as pretext — 'به بهانهٔ' ('on the pretext of') twice in a single sentence — framing sectarian violence against Shia-ruled Ray and the burning of philosophy books as power politics in religious dress. The framing is descriptive, not doctrinal: Mahmud is faulted for false piety and destruction of knowledge, and the same lesson has already noted his failure to honor Ferdowsi. Ellipses in the quote mark small omissions ('شهر را'; 'را، به بهانهٔ وجود کتاب‌های فلسفی،') forced by line-wrap scrambling in the extracted text.",
+   "source": {
+    "title": "تاریخ (۲) از بعثت پیامبر اسلام تا پایان صفویه (پایه یازدهم)، درس ۱۰ (p. 101)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "11",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-ghazan-conversion",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "Ghazan Khan Converts to Islam and Declares It the Official Religion",
+    "local": "اسلام آوردن غازان خان و اعلام رسمیت دین اسلام"
+   },
+   "date": {
+    "start": 1282,
+    "end": 1295,
+    "precision": "era",
+    "display": "۶۸۱–۶۹۴ ه.ق (1282–1295 CE)"
+   },
+   "location": [
+    "Tabriz"
+   ],
+   "actors": [
+    "Ghazan Khan",
+    "Tegüder (Ahmad)",
+    "Shams al-Din Muhammad Juvayni",
+    "Iranian viziers and scholars"
+   ],
+   "summary_as_taught": "Islam's acceptance by the Mongols followed a halting path. Tegüder, Hulegu's son, became the first Muslim Ilkhan — converting before he took power and adopting the Islamic name Ahmad, with Iranian statesmen led by Shams al-Din Juvayni instrumental in raising him to the throne — but non-Muslim Mongol princes backed by Arghun deposed and killed him; Iranian officials nonetheless kept working to convert the Mongols and rein in their uncivil conduct. They finally succeeded with Ghazan, the seventh Ilkhan, a commanding figure they guided to Islam in 694 AH (1295 CE); many Mongol amirs and soldiers followed his lead, and Ghazan — who had taken the Islamic name Mahmud — declared Islam the state religion and prayed at the congregational mosque of Tabriz, later setting stipends for sayyids, Sufi shaykhs and religious scholars. Shia influence grew so far in the years after that his own successor, Öljaitü, converted to Shiism.",
+   "quote": {
+    "text": "در مسجد جامع تبریز نماز گزارد",
+    "translation_en": "...[Ghazan] prayed at the congregational mosque of Tabriz.",
+    "locator": "Lesson 12, p. 126"
+   },
+   "themes": [
+    "unification",
+    "reform"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter credits Iranian statesmen, not the Mongols themselves, as the driving force behind Islamization — twice attempted (Tegüder, then Ghazan), the first attempt undone by violence. Framing this as the moment the Ilkhanid state 'took on an Iranian-Islamic character' and people 'felt less estranged from it' casts religious conversion as a story of Iranian cultural victory over its conquerors. Oddity: this event covers similar ground to Ghazan material in the neighboring unit on the Mongol invasion (ir-tarikh2-ghaznavi-saljuqi-moghol), but draws on this chapter's separate 'religion and beliefs' section and adds the Tegüder backstory that unit lacks.",
+   "source": {
+    "title": "تاریخ (۲) از بعثت پیامبر اسلام تا پایان صفویه (پایه یازدهم) — unit ir-tarikh2-ilkhani-teymuri-safavi (p. 126)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "11",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-zain-taybadi-refusal",
+   "country": "IR",
+   "subject": "literature",
+   "title": {
+    "en": "Sheikh Zain al-Din Taybadi Refuses Timur, Then Warns Him",
+    "local": "امتناع شیخ زین‌الدین تایبادی از دیدار با تیمور و هشدار او"
+   },
+   "date": {
+    "start": 1380,
+    "end": 1390,
+    "precision": "decade",
+    "display": "اواخر سدهٔ هشتم هجری (حدود دهه ۱۳۸۰ م)"
+   },
+   "location": [
+    "Torbat-e Jam, Khorasan"
+   ],
+   "actors": [
+    "Shaykh Zain al-Din Abu Bakr Taybadi",
+    "Timur (Tamerlane)"
+   ],
+   "summary_as_taught": "During one of his campaigns into Iran, the chapter's 'anecdote and insight' box relates, Timur arrived at Torbat-e Jam and resolved to visit the great Sufi shaykh Zain al-Din Abu Bakr Taybadi. When the city's notables asked the shaykh to accept the invitation, he refused, saying, 'The dervish has no business with the amir.' Timur insisted; even offered a formal letter of expediency urging the meeting, the shaykh still declined, saying he was 'a village man' who did not know courtly manners — so Timur himself went to the shaykh's hermitage. Taybadi counseled him toward justice and against oppression, and when Timur asked why the shaykh had never given the previous, wine-drinking shah the same advice, he answered with a warning aimed as much at Timur as at any king: 'We told him, but he did not listen. God Most High appointed you over him. If you too do not listen, He will appoint another over you.'",
+   "quote": {
+    "text": "گفتیم، نشنید. حق تعالی تو را به او گماشت. تو اگر نیز نشنوی، دیگری بر تو گمارد!",
+    "translation_en": "\"We told him, but he did not listen. God Most High appointed you over him. If you too do not listen, He will appoint another over you!\"",
+    "locator": "Lesson 12, p. 127 ('Anecdote and Insight' box)"
+   },
+   "themes": [
+    "refusing-gold",
+    "justice-cry"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Told as a literary anecdote rather than a political-history event, the story lets a poor dervish hold moral authority over the era's most feared conqueror — refusing him twice, then closing with a warning that power itself is conditional and revocable. Timur, cast elsewhere in this unit as a mass killer, is shown here submitting to a moral lesson, softening (without erasing) the era's violence for the reader.",
+   "source": {
+    "title": "تاریخ (۲) از بعثت پیامبر اسلام تا پایان صفویه (پایه یازدهم) — unit ir-tarikh2-ilkhani-teymuri-safavi (p. 127)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "11",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-timurid-herat-flourishing",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "Herat Becomes a Center of Art, Science and Culture under the Timurids",
+    "local": "شکوفایی هرات به عنوان مرکز فرهنگ و هنر در عصر تیموری"
+   },
+   "date": {
+    "start": 1405,
+    "end": 1507,
+    "precision": "era",
+    "display": "سدهٔ نهم هجری (حدود ۱۴۰۵–۱۵۰۷ م)"
+   },
+   "location": [
+    "Herat; also Maragheh, Tabriz, Shiraz, Samarkand"
+   ],
+   "actors": [
+    "Shahrukh (Timurid)",
+    "Sultan Hussein Bayqara",
+    "Amir Ali-Shir Nava'i",
+    "Kamal al-Din Behzad",
+    "Gawhar Shad"
+   ],
+   "summary_as_taught": "Mongol conquest had fused the artistic traditions and artists of many conquered lands together, and out of that collision, the chapter says, great cultural and artistic centers arose in cities across the realm — Maragheh, Tabriz, Shiraz, Herat and Samarkand among them — each anchored by enormous libraries. Herat, above all, flourished under Shahrukh Timurid and his successors: its wealth, libraries and celebrated artists made it one of the great scientific, cultural and artistic centers of the Islamic world, prized by Timurid princes and by ministers like the poet Ali-Shir Nava'i, vizier to Sultan Hussein Bayqara. Dozens of painters, calligraphers, illuminators and bookbinders worked there, chief among them Kamal al-Din Behzad, whose school of painting marked a turning point in the art; their most sumptuous joint achievement was the Baysonghori Shahnameh, copied and illustrated for the art-loving prince Baysonghor, Shahrukh's own son. Architecture flourished alongside painting, from Ghazan's mausoleum complex at Tabriz to the mosques, madrasas and khanqahs that Shahrukh's wife Gawhar Shad — remembered as wealthy, learned and politically astute — endowed at Mashhad and Herat in her own right.",
+   "quote": {
+    "text": "پیدایش مراکز بزرگ فرهنگی و هنری در شهرهای مختلف، به خصوص مراغه، تبریز، شیراز، هرات و سمرقند",
+    "translation_en": "The rise of great cultural and artistic centers in various cities, especially Maragheh, Tabriz, Shiraz, Herat and Samarkand...",
+    "locator": "Lesson 12, pp. 125, 129"
+   },
+   "themes": [
+    "golden-age",
+    "art-soul",
+    "builders",
+    "women-rising"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Cultural flourishing is presented as Iranian society's answer to catastrophe — a society that 'overcame this political and military turmoil and carried on its intellectual, cultural and artistic life,' in the chapter's own framing of the unit. Timur's destructiveness is acknowledged but passed over quickly in favor of what his heirs built; Gawhar Shad's own patronage, named and credited rather than folded into her husband's, is a notable instance of a woman's independent civic role given full textbook billing.",
+   "source": {
+    "title": "تاریخ (۲) از بعثت پیامبر اسلام تا پایان صفویه (پایه یازدهم) — unit ir-tarikh2-ilkhani-teymuri-safavi (pp. 125, 129)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "11",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-safavid-establishment",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "Shah Ismail Establishes the Safavid State and Makes Twelver Shiism Official",
+    "local": "تأسیس حکومت صفوی و رسمیت مذهب شیعه دوازده امامی"
+   },
+   "date": {
+    "start": 1501,
+    "precision": "year",
+    "display": "۹۰۷ ه.ق / ۸۸۰ ش (1501 CE)"
+   },
+   "location": [
+    "Tabriz"
+   ],
+   "actors": [
+    "Shah Ismail I",
+    "the Qizilbash"
+   ],
+   "summary_as_taught": "In a homeland thrown into disorder as the Aq Qoyunlu state collapsed, Ismail — son of Shaykh Haydar and heir to leadership of the Safavid Sufi order, which had turned militant and political two generations earlier — defeated the Aq Qoyunlu with an army drawn from Qizilbash tribes and, after taking Tabriz, crowned himself king of Iran there. His most important act after taking the throne, the chapter says, was making Twelver Shia Islam the official religion, a decision with two major consequences: it drew Shia communities into the service of the young Safavid state, unifying and organizing them under it, and it set Iran clearly apart from its Sunni Muslim neighbors, above all the Ottoman Empire to the west and the Uzbeks and Mughals of India to the east. Ismail then eliminated internal rivals, above all local rulers, achieving Iran's political and geographic unity, before turning to external enemies and driving back Uzbek raiders who had been pillaging Khorasan, bringing much of eastern Iran under Safavid rule.",
+   "quote": {
+    "text": "رسمی کردن مذهب شیعه دوازده امامی بود ... این اقدام سبب تمایز آشکار ایران از همسایگان مسلمان خود، به ویژه امپراتوری عثمانی در غرب و ازبکان و گورکانیان هند در شرق، شد",
+    "translation_en": "[Shah Ismail's most important act was] making Twelver Shia Islam the official religion ... this act caused a clear distinction of Iran from its Muslim neighbors, especially the Ottoman Empire in the west and the Uzbeks and the Mughals of India in the east.",
+    "locator": "Lesson 13, p. 137"
+   },
+   "themes": [
+    "unification",
+    "liberation"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter treats Shia establishment as a double achievement — internal unification and external self-definition against Sunni neighbors in one stroke — and traces the dynasty's own roots back through named generations of Safavid Sufi shaykhs, several killed in earlier power struggles, giving Ismail's rise the shape of a family destiny fulfilled. Divergence-watch: an Ottoman telling of this same founding moment would very likely frame Safavid Shiism as a destabilizing heresy on its eastern border rather than as Iran's unifying self-definition — this is a strong candidate for a future shared 'Safavid-Ottoman rivalry' key alongside the Chaldiran event below.",
+   "source": {
+    "title": "تاریخ (۲) از بعثت پیامبر اسلام تا پایان صفویه (پایه یازدهم) — unit ir-tarikh2-ilkhani-teymuri-safavi (p. 137)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "11",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-chaldiran-battle",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "The Battle of Chaldiran: First Major Safavid Defeat by the Ottoman Army",
+    "local": "جنگ چالدران: نخستین شکست بزرگ صفویان از عثمانی"
+   },
+   "date": {
+    "start": 1514,
+    "precision": "year",
+    "display": "۹۲۰ ه.ق (1514 CE)"
+   },
+   "location": [
+    "Chaldiran plain, near Khoy"
+   ],
+   "actors": [
+    "Shah Ismail I",
+    "Sultan Selim I (Ottoman)",
+    "Qizilbash army",
+    "Ottoman artillery corps"
+   ],
+   "summary_as_taught": "Ismail and his Qizilbash forces moved to confront Ottoman Sultan Selim, who was marching toward Iran with a huge army; Selim cited Safavid missionary activity inside his own realm as pretext, but the chapter states plainly that his real motive was fear of the powerful new Safavid state taking shape beside him. In the fierce battle that followed on the plain of Chaldiran, Safavid soldiers fought with courage and valor but could not overcome the Ottomans' artillery and firearms; they were defeated, and Tabriz, the Safavid capital, fell under Ottoman occupation for a time. The chapter sets two contradictory eyewitness accounts side by side for students to compare: a Venetian traveler's report crediting scattered, poorly-led Iranian cavalry with breaking the first Janissary ranks before Ottoman guns routed their horses, against a Persian court chronicle's more heroic memory — 'the fire of battle blazed from morning until near midday ... His Majesty, the faith-protecting Shah, trusting in God's grace, ... charged the enemy' — even as it admits many of the beloved nobles perished.",
+   "quote": {
+    "text": "به اشتعال درآمد از صباح تا به نزدیک زوال ... حضرت شاه دین پناه ... توکل بر کرم کردگار کرده ... بر مخالفان حمله برد",
+    "translation_en": "...[the fire of battle] blazed from morning until near midday ... His Majesty, the faith-protecting Shah ... trusting in God's grace ... charged the enemy.",
+    "locator": "Lesson 13, p. 138 (quoting Khorshah ibn Qobad Hosseini, Tarikh-e Ilchi-ye Nezam Shah; compared there with a Venetian traveler's account)"
+   },
+   "themes": [
+    "defeat-reckoning",
+    "critical-eye"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Rather than adjudicate the battle through a single narrative, the textbook explicitly juxtaposes a foreign and a domestic primary source and asks students what the two accounts share and where they differ — a deliberate lesson in reading sources against each other, not just a defeat remembered. Divergence-watch: this is a natural companion to a hypothetical Turkish telling of the same battle, which would likely read Chaldiran as a triumphant vindication of Ottoman military modernity over a dangerous Shia rival, mirroring how this project's Turkey/Greece pairs already show one battlefield read as two opposite holy days.",
+   "source": {
+    "title": "تاریخ (۲) از بعثت پیامبر اسلام تا پایان صفویه (پایه یازدهم) — unit ir-tarikh2-ilkhani-teymuri-safavi (pp. 137-138)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "11",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "chaldiran-1514",
+    "wikidata": "Q745110"
+   }
+  },
+  {
+   "id": "ir-shah-abbas-liberation",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "Shah Abbas I Expels the Portuguese from the Persian Gulf and Ushers In a Golden Age",
+    "local": "شاه عباس اول: بیرون راندن پرتغالی‌ها از خلیج فارس و عصر شکوفایی صفوی"
+   },
+   "date": {
+    "start": 1588,
+    "end": 1629,
+    "precision": "era",
+    "display": "۹۹۶–۱۰۳۸ ه.ق (1588–1629 CE)"
+   },
+   "location": [
+    "Persian Gulf",
+    "Isfahan"
+   ],
+   "actors": [
+    "Shah Abbas I",
+    "Allahverdi Khan (Georgian)",
+    "English naval forces"
+   ],
+   "summary_as_taught": "Shah Abbas I inherited a Safavid state destabilized by feuding Qizilbash chiefs, Ottoman occupation of western territory, and Uzbek raids in the east; he rebuilt central authority by crushing rebellious Qizilbash amirs and creating a new standing army loyal to himself alone, recruited largely from converted Georgian, Armenian and Circassian youth and including, for the first time, dedicated musket and artillery units — the Georgian-born Allahverdi Khan rose through its ranks to the state's highest military and political offices. He then turned to Iran's external enemies: making peace with the Ottomans so as not to fight on two fronts, he drove the Uzbeks from Khorasan, then struck the Ottomans by surprise in Azerbaijan, freeing the northwest and adding Iraq and the Shia shrine cities to Safavid territory. Since Iran had no navy of its own, Shah Abbas turned to English ships to help end more than a century of Portuguese occupation of Persian Gulf coasts and islands — a victory still marked every year as Iran's National Persian Gulf Day — while at home he moved the capital to Isfahan and, using the principles of engineering and urban planning, made it, in the chapter's own words, 'one of the most beautiful and prosperous cities in the world.'",
+   "quote": {
+    "text": "این شهر را به یکی از زیباترین و آبادترین شهرهای جهان تبدیل کرد",
+    "translation_en": "[He] made this city into one of the most beautiful and prosperous cities in the world.",
+    "locator": "Lesson 13, p. 140"
+   },
+   "themes": [
+    "liberation",
+    "golden-age",
+    "builders"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter frames Shah Abbas's reign almost entirely as restoration and triumph, crediting his 'wise measures and use of knowledgeable advisors' for turning Iran into 'one of the great political and economic centers of the world' — while setting alongside that story, as a separate critical-thinking exercise, the fact that this same king imprisoned and killed some of his own sons and potential heirs, inviting students to weigh the reasons and consequences rather than supplying a verdict. Divergence-watch: framing the anti-Portuguese campaign as a proud, still-celebrated national holiday is a distinctly present-day Iranian state framing that a European or Portuguese telling of the same Persian Gulf contest would likely render as imperial retreat, not Iranian liberation.",
+   "source": {
+    "title": "تاریخ (۲) از بعثت پیامبر اسلام تا پایان صفویه (پایه یازدهم) — unit ir-tarikh2-ilkhani-teymuri-safavi (pp. 139-140)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "11",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-conquest-sham-egypt",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "The Conquest of Syria and Egypt: Three Offers and a Caliph's Letter of Safety",
+    "local": "فتح شام و مصر: سه پیشنهاد و امان‌نامهٔ خلیفه"
+   },
+   "date": {
+    "start": 634,
+    "end": 641,
+    "precision": "year",
+    "display": "۱۳–۲۰ ق / 13–20 AH (634–641 CE)"
+   },
+   "location": [
+    "Syria (Sham)",
+    "Jerusalem (Bayt al-Maqdis / Aelia)",
+    "Egypt",
+    "Alexandria"
+   ],
+   "actors": [
+    "Caliph Umar ibn al-Khattab",
+    "Abu Ubayda ibn al-Jarrah",
+    "Khalid ibn al-Walid",
+    "Amr ibn al-As",
+    "Heraclius",
+    "the Christian inhabitants of Aelia (Jerusalem)"
+   ],
+   "summary_as_taught": "The chapter teaches that when Muslim armies met an enemy they followed the Prophet's teaching and offered three choices: accept Islam, submit and pay the jizya, or fight. Most towns of Syria and Egypt — weary of Byzantine taxation and religious persecution — chose peace treaties that guaranteed their lives, property and freedom of worship, churches and fire-temples alike. The people of Jerusalem declared they would surrender only to the caliph in person, and Umar traveled from Medina to sign their treaty himself. Jizya, the book insists, was protection money rather than punishment: Khalid ibn al-Walid promised Hira it need not pay if unprotected, and Abu Ubayda returned the tax to Syrian Christians when he feared he could no longer keep them safe from Heraclius' counterattack.",
+   "quote": {
+    "text": "این نامه امانی است که عمر، امیرمؤمنان، به مردم ایلیا می‌دهد […] کلیساهایشان مسکون و ویران نشود و از آن نکاهند و حدود آن را کم نکنند […] و در کار دینشان مزاحمت نبینند و کسی از ایشان زیان نبیند و کسی از یهودان در ایلیا با آنها مقیم نشود.",
+    "translation_en": "This is the letter of safety that Umar, Commander of the Faithful, gives to the people of Aelia [Jerusalem] […] their churches shall not be occupied nor destroyed, nor shall anything be taken from them, nor their precincts diminished […] and they shall not be molested in the practice of their religion, and none of them shall be harmed, and no Jew shall dwell with them in Aelia.",
+    "locator": "درس ۵، صفحهٔ ۵۰ (صلح‌نامهٔ بیت‌المقدس، به نقل از تاریخ طبری)"
+   },
+   "themes": [
+    "generosity",
+    "critical-eye"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The conquests are framed as overwhelmingly consensual — towns 'mostly opened by peace treaties' — with Byzantium cast as the oppressor from whom the conquered were relieved; military violence is acknowledged but never described. The treaty of Aelia is set as a source-analysis exercise in which students are explicitly invited to accept OR reject the claim of Muslim tolerance, an unusually open framing; the treaty's clause barring Jews from residing in Jerusalem is reproduced without comment. The section closes by crediting the universal message of Islam, addressed to every human regardless of colour, tongue or class, for the peoples' gradual conversion.",
+   "source": {
+    "title": "تاریخ (۲) از بعثت پیامبر اسلام تا پایان صفویه (پایه یازدهم)، درس ۵ (pp. 48–52)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "11",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-uthman-assassination-ali-caliphate",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "The Killing of Uthman and the People's Oath to Imam Ali",
+    "local": "قتل عثمان و بیعت مردم با امام علی"
+   },
+   "date": {
+    "start": 656,
+    "precision": "year",
+    "display": "۳۵ ق / 35 AH (656 CE)"
+   },
+   "location": [
+    "Medina"
+   ],
+   "actors": [
+    "Caliph Uthman ibn Affan",
+    "Imam Ali ibn Abi Talib",
+    "Abu Dharr al-Ghifari",
+    "Ammar ibn Yasir",
+    "Marwan ibn al-Hakam",
+    "protesters from Kufa, Basra and Egypt"
+   ],
+   "summary_as_taught": "Uthman is taught as the turning point among the first caliphs: he recalled a man the Prophet had exiled, gave his Umayyad kinsmen a free hand in running the caliphate, and lifted the limits Umar had set on the enrichment of the Quraysh elite, who seized vast estates in Iran, Syria and Egypt. When companions such as Abu Dharr and Ammar Yasir protested, the caliph — under the sway of advisers like Marwan ibn al-Hakam — exiled the critics. People streamed to Medina from Kufa, Basra and Egypt to be heard; Imam Ali mediated and Uthman agreed to change course, but his entourage blocked reform, and the enraged protesters stormed his house and killed him. The people of Medina then pressed the caliphate on Ali, who resolved to govern by the Book of God and the Prophet's practice alone.",
+   "quote": null,
+   "themes": [
+    "justice-cry",
+    "power-hunger"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Uthman is shown less as personally wicked than as captive to his Umayyad circle; the book contrasts him with Abu Bakr and Umar, who 'to some extent took care' to keep justice among Muslims. A source-analysis box gives Ibn Mas'ud's angry resignation as treasurer when told not to touch Walid ibn Uqba's unpaid loan from the treasury. Ali's accession is the people's insistent choice, and the shura sidebar records his sole condition — the Book and the Sunnah, refusing to be bound by his predecessors' precedent. No quote is carried: the Uthman passages survive only in legacy-font type unfit for verbatim citation.",
+   "source": {
+    "title": "تاریخ (۲) از بعثت پیامبر اسلام تا پایان صفویه (پایه یازدهم)، درس ۵ (pp. 45–47)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "11",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-ali-caliphate-battles",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "Imam Ali's Caliphate: Equal Shares, Three Imposed Wars, Martyrdom",
+    "local": "خلافت امام علی: تقسیم مساوی بیت‌المال، سه جنگ تحمیلی و شهادت"
+   },
+   "date": {
+    "start": 656,
+    "end": 661,
+    "precision": "year",
+    "display": "۳۵–۴۰ ق / 35–40 AH (656–661 CE)"
+   },
+   "location": [
+    "Medina",
+    "Kufa",
+    "Jamal (near Basra)",
+    "Siffin",
+    "Nahrawan"
+   ],
+   "actors": [
+    "Imam Ali ibn Abi Talib",
+    "Talha",
+    "Zubayr",
+    "Muawiya ibn Abi Sufyan",
+    "Amr ibn al-As",
+    "the Kharijites"
+   ],
+   "summary_as_taught": "Ali's five-year caliphate is taught as a struggle to restore Islamic brotherhood and justice against a small group grown used to privilege and wealth. He divided the treasury equally among all Muslims — Arab and non-Arab, black and white, slave and free — and when Talha and Zubayr demanded precedence for Arabs and Quraysh he called such ranking oppression, saying he had recited the whole Quran and found the sons of Ishmael not a wood-chip's worth of superiority over the sons of Isaac. His opponents imposed three wars on him: Jamal against the oath-breakers Talha and Zubayr, Siffin against Muawiya — saved from certain defeat only by Amr ibn al-As's trick — and Nahrawan against the Kharijites; he moved the capital from Medina to Kufa to face them. The wars left lasting social damage and a rivalry between Iraq and Syria, and the timeline closes with Ali's martyrdom in Kufa in Ramadan of 40 AH.",
+   "quote": null,
+   "themes": [
+    "inner-war",
+    "justice-cry",
+    "martyrdom"
+   ],
+   "emphasis": 5,
+   "framing_notes": "A full-page illustrated timeline of Ali's life — from sleeping in the Prophet's bed on the night of the hijra, through Badr, Uhud, Khaybar and Ghadir Khumm ('appointment to the imamate and succession'), to his martyrdom — gives him more visual reverence than any caliph; the Shi'a reading of Ghadir Khumm is stated as fact. The three wars are framed as forced upon a just imam by oath-breakers and Umayyad aristocrats, the Kharijites appearing only as a final enemy. His Ishmael/Isaac saying about equal shares is quoted from Ya'qubi in the printed book, but that passage survives only in corrupted legacy type, so it is paraphrased here rather than cited verbatim.",
+   "source": {
+    "title": "تاریخ (۲) از بعثت پیامبر اسلام تا پایان صفویه (پایه یازدهم)، درس ۵ (pp. 45–48)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "11",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-umayyad-establishment-peace-treaty",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "The Peace Imposed on Imam Hasan and the Founding of the Umayyad Caliphate",
+    "local": "صلح تحمیلی بر امام حسن و تأسیس خلافت اموی"
+   },
+   "date": {
+    "start": 661,
+    "precision": "year",
+    "display": "۴۱ ق / 41 AH (661 CE)"
+   },
+   "location": [
+    "Kufa",
+    "Sham (Syria)"
+   ],
+   "actors": [
+    "Imam Hasan ibn Ali",
+    "Muawiya ibn Abi Sufyan",
+    "Qays ibn Sa'd ibn Ubada",
+    "the Kufan commanders"
+   ],
+   "summary_as_taught": "After Ali's martyrdom the people everywhere except Muawiya's Syria pledged allegiance to Imam Hasan, the Prophet's grandson whom he had named a lord of the youths of Paradise. Muawiya ignored Hasan's letters warning him off rebellion and bloodshed and marched on Iraq, while his intrigues bought or split Hasan's commanders until the imam — even targeted by an assassination attempt from within his own camp — could no longer trust the Kufans. To stop the spilling of Muslim blood, the book teaches, peace 'was imposed' on Hasan: he ceded the caliphate on conditions that Muawiya rule by the Book and Sunnah, appoint no successor but leave the matter to a council, and guarantee the safety of the people and of Ali's followers. Muawiya thus took the throne, the era of the first caliphs ended, and the Umayyad dynasty of thirteen caliphs began.",
+   "quote": {
+    "text": "رفتار معاویه بر اساس کتاب و سنت و سلوک خلفای سلف [پیشین] باشد؛ معاویه برای پس از خود جانشینی تعیین نکند و این امر را به شورا واگذارد؛ جان و مال و فرزندان مردم در امان بماند […] در نهان و آشکار به بدخواهی علی و حسن و آزردن یاران ایشان نپردازد.",
+    "translation_en": "Muawiya's conduct shall be according to the Book, the Sunnah and the way of the previous caliphs; Muawiya shall not name a successor after himself but shall leave the matter to a council; the lives, property and children of the people shall remain safe […] he shall not, secretly or openly, pursue malice against Ali and Hasan, nor persecute their companions.",
+    "locator": "درس ۶، صفحهٔ ۵۴ (شروط صلح‌نامهٔ امام حسن با معاویه، به نقل از بلاذری)"
+   },
+   "themes": [
+    "inner-war",
+    "power-hunger"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The verb is passive and repeated: peace was 'imposed' on Hasan by Muawiya's scheming and the treachery of the Kufan commanders — the treaty is a rescue of Muslim lives, never a surrender. Muawiya's rise is painted in the vocabulary of purchase and fraud: he claims to avenge Uthman while having withheld help from him, and hires 'clever but worldly' politicians like Amr ibn al-As with governorships and treasury largesse. The boxed treaty conditions set up the later charge that naming Yazid heir broke the pact.",
+   "source": {
+    "title": "تاریخ (۲) از بعثت پیامبر اسلام تا پایان صفویه (پایه یازدهم)، درس ۶ (pp. 53–55)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "11",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-umayyad-rule-character-coercion",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "Caliphate into Kingship: the Five Deviations of Umayyad Rule",
+    "local": "از خلافت تا سلطنت: انحراف‌های پنج‌گانهٔ حکومت اموی"
+   },
+   "date": {
+    "start": 661,
+    "end": 750,
+    "precision": "era",
+    "display": "۴۱–۱۳۲ ق / 41–132 AH (661–750 CE)"
+   },
+   "location": [
+    "Sham (Damascus)",
+    "the caliphate from al-Andalus to Khorasan"
+   ],
+   "actors": [
+    "Muawiya ibn Abi Sufyan",
+    "Yazid ibn Muawiya",
+    "al-Hajjaj ibn Yusuf al-Thaqafi",
+    "Umar ibn Abd al-Aziz",
+    "the mawali (non-Arab Muslims, above all Iranians)"
+   ],
+   "summary_as_taught": "The chapter's verdict on the Umayyads is systematic: the deepest change they brought was the distancing of government from the human and moral values of the Quran and the Prophet, turning the religious caliphate into kingship. It counts the marks one by one — power taken and kept by the sword, allegiance extracted by threat and bribery, critics like the Shia of Hujr ibn Adi put to death, the caliphate made hereditary from Muawiya's appointment of Yazid onward, Arabs set above the mawali who were barred from office, jizya wrung even from new converts, and the doctrine of predestination spread so that people would accept Umayyad rule as God's unalterable decree. Umar ibn Abd al-Aziz alone tried to govern by the Book — halting the conquests, ending the jizya on converts, banning the ritual cursing of Ali — but his reign was short and his successors discarded the reforms. This contempt for non-Arabs, the book concludes, drove Iranians toward the Prophet's household and filled the anti-Umayyad risings, from Mukhtar's to the Abbasid revolution that destroyed the dynasty in 132 AH.",
+   "quote": {
+    "text": "معاویه به مُلک [پادشاهی] نشست، بر بقیهٔ شورا و جماعت مسلمانان اعم از انصار و مهاجران غلبه کرد. […] اما جماعت نبود و برعکس، سال تفرقه، زور، اجبار و غلبه بود…",
+    "translation_en": "Muawiya seated himself in kingship and overpowered the rest of the consultative council and the community of Muslims, Ansar and Muhajirun alike. […] But it was no community; on the contrary, it was the year of division, force, coercion and domination… (the historian Jahiz, on the year Muawiya's reign began — named by others 'the Year of the Community')",
+    "locator": "درس ۶، صفحهٔ ۵۷ (بررسی شواهد و مدارک، متن ۳، به نقل از رسائل جاحظ)"
+   },
+   "themes": [
+    "power-hunger",
+    "justice-cry"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The section is a formal indictment in five numbered counts, each measured as a 'deviation' from the Prophet's model; the tone is analytic rather than narrative, and never accusatory of Islam itself — the dynasty, not the faith, is on trial. Three primary texts — a Kufan notable who pointedly greets Muawiya as 'king' rather than Commander of the Faithful, Muawiya's own admission that he won rule 'with this very sword', and Jahiz's verdict — are given to students as a source-analysis exercise on how the caliphate was founded. Umar ibn Abd al-Aziz stands as the honored exception who proves the rule. The prominence of Iranian mawali in the uprisings table quietly folds the Umayyad story into Iranian national memory.",
+   "source": {
+    "title": "تاریخ (۲) از بعثت پیامبر اسلام تا پایان صفویه (پایه یازدهم)، درس ۶ (pp. 55–61)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "11",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-imam-hussein-karbala-uprising",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "The Uprising of Imam Hussein at Karbala",
+    "local": "قیام امام حسین در کربلا"
+   },
+   "date": {
+    "start": 680,
+    "precision": "month",
+    "display": "محرم ۶۱ ق / Muharram 61 AH (October 680 CE)"
+   },
+   "location": [
+    "Medina",
+    "Mecca",
+    "Karbala"
+   ],
+   "actors": [
+    "Imam Hussein ibn Ali",
+    "Yazid ibn Muawiya",
+    "Hussein's companions",
+    "the Prophet's family, taken captive"
+   ],
+   "summary_as_taught": "Yazid, the book teaches, was a caliph who openly trampled religious law and cast doubt on the Prophet's very mission, seeking to avenge his clan's old defeats by the Prophet's house — a course that could have ended in the complete erasure of Islam, for when the faith's official defender declares it void, no reason remains for anyone else to keep it. Imam Hussein, last survivor of the five beneath the Prophet's cloak, refused allegiance, left Medina for Mecca and turned toward Kufa; at Karbala in Muharram of 61 AH he and his companions were martyred and his family taken captive. By this stand, the chapter argues, Hussein stripped Yazid's rule of religious legitimacy at a decisive historical moment, halted the drive toward Islam's destruction, and seeded the later risings against the Umayyads — the Penitents, Mukhtar with his Iranian mawali, and onward to the revolution that toppled the dynasty. Ashura is presented as a great and fateful event not only of Islamic history but of human history.",
+   "quote": {
+    "text": "با قیام امام حسین […] مشروعیت دینی از حکومت یزید سلب شد و او چنان در موضع ذلّت و ضعف قرار گرفت که نتوانست اهداف خود را عملی سازد.",
+    "translation_en": "With the uprising of Imam Hussein […] religious legitimacy was stripped from Yazid's government, and he fell into such a position of abasement and weakness that he could not carry out his designs.",
+    "locator": "درس ۶، صفحهٔ ۶۰ (استنباط و تحلیل تاریخی)"
+   },
+   "themes": [
+    "martyrdom",
+    "justice-cry",
+    "sacrifice",
+    "heroism"
+   ],
+   "themes_proposed": [
+    "martyrdom-as-salvation"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter's emotional and doctrinal peak: a boxed essay answers 'why did Imam Hussein rise?' in six numbered steps, concluding that the very survival of Islam was the fruit of Karbala — a framing that goes beyond mourning a martyr to making the martyrdom salvific (hence the proposed theme). Yazid is said to have had 'no acceptance, truth, or legitimacy whatsoever', while Hussein's authority rests on his person as last of the Prophet's household — the Shi'a doctrine of the imamate taught as history. Follow-up questions ask why the other imams did NOT rise, teaching prudent patience alongside the martyr's exception. A table of eight anti-Umayyad uprisings, several led or manned by Iranians, casts Karbala as the fountainhead of resistance down to the Abbasid revolution.",
+   "source": {
+    "title": "تاریخ (۲) از بعثت پیامبر اسلام تا پایان صفویه (پایه یازدهم)، درس ۶ (pp. 59–61)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "11",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-hijra-habasha",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "The First Migration: Persecuted Muslims Find Refuge with the Christian King of Abyssinia",
+    "local": "مهاجرت مسلمانان به حبشه"
+   },
+   "date": {
+    "start": 615,
+    "precision": "year",
+    "display": "سال پنجم بعثت (c. 615 CE)"
+   },
+   "location": [
+    "Mecca",
+    "Abyssinia (Habasha), beyond the Red Sea"
+   ],
+   "actors": [
+    "Prophet Muhammad",
+    "the persecuted poor of Mecca (Ammar, his parents Yasir and Sumayya, Bilal the Abyssinian)",
+    "Ja'far ibn Abi Talib",
+    "the Negus (Najashi), Christian king of Abyssinia",
+    "Quraysh envoys"
+   ],
+   "summary_as_taught": "The Quraysh, the book says, resorted to anything to stop the new faith, and the cruelest tortures fell on the believers who had no tribe to shield them — Ammar, his parents Yasir and Sumayya, and Bilal the Abyssinian, the destitute (mustad'afan) of Mecca. To deliver this group, in the fifth year of his mission the Prophet asked them to cross the Red Sea to Abyssinia under Ja'far ibn Abi Talib, for its Christian king, the Negus, treated his people with goodness and fairness. When the Quraysh sent a delegation to drag the refugees home, Ja'far's words to the king about the Prophet and Islam moved him to refuse.",
+   "quote": {
+    "text": "رسول خدا به منظور رهانیدن این گروه از مسلمانان، در سال پنجم بعثت از آنان خواست … به سرزمین حبشه در آن سوی دریای سرخ مهاجرت کنند",
+    "translation_en": "To deliver this group of Muslims, the Messenger of God asked them, in the fifth year of his mission, … to migrate to the land of Abyssinia on the far side of the Red Sea.",
+    "locator": "درس ۳، ص ۲۸"
+   },
+   "themes": [
+    "generosity"
+   ],
+   "emphasis": 2,
+   "framing_notes": "Taught in an aside box ('yek tozih'), yet striking: Iran's official textbook presents a Christian king as the just protector of the first Muslims, and his fairness — not force — as what saved them. It extends the chapter's recurring emphasis that Islam's first believers were the young, the poor and the unprotected, and that their persecution, endured without recanting, is part of the faith's founding story.",
+   "source": {
+    "title": "تاریخ (۲) از بعثت پیامبر اسلام تا پایان صفویه (پایه یازدهم)، درس ۳ (pp. 34–37)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "11",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-hijra-medina",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "The Hijra: the Prophet and the Muslims Migrate to Medina",
+    "local": "هجرت پیامبر و پیروانش از مکه به مدینه"
+   },
+   "date": {
+    "start": 622,
+    "precision": "year",
+    "display": "۱ هجری قمری (622 CE)"
+   },
+   "location": [
+    "Mecca",
+    "Medina (Yathrib)",
+    "Arabia"
+   ],
+   "actors": [
+    "Prophet Muhammad",
+    "Ali ibn Abi Talib",
+    "Muslim migrants (Muhajirun)",
+    "Ansar of Medina",
+    "Quraysh conspirators of Dar al-Nadwa"
+   ],
+   "summary_as_taught": "After the second pledge of Aqaba gave the Muslims a secure base in Yathrib, the Prophet ordered them to migrate, and they left Mecca gradually — some with their families, some leaving family behind; until the conquest of Mecca, migration remained a condition of the pledge itself. When the Prophet learned of the Quraysh plot in Dar al-Nadwa to kill him, he slipped out of Mecca in secret while Ali, 'with courage and self-sacrifice,' spent the whole night in the Prophet's bed to mislead the assassins. The Ansar received the Messenger and the migrants warmly into their homes; the first mosque rose on land bought from two orphans, and the poorest migrants — the People of the Bench — settled beside it. The book calls the Hijra one of the destiny-making events of Islamic history: from it the Muslim community and government were built, and from it the calendar itself is counted.",
+   "quote": {
+    "text": "پیامبر نیز پس از آنکه از دسیسهٔ مشرکان در دارالندوه برای کشتن خود آگاه شد، تصمیم گرفت مخفیانه از مکه خارج شود … حضرت علی … با شجاعت و فداکاری، تمام شب را در منزل پیامبر ماند و در جای ایشان خوابید",
+    "translation_en": "The Prophet, after learning of the polytheists' plot in Dar al-Nadwa to kill him, decided to leave Mecca in secret … Ali … with courage and self-sacrifice stayed the whole night in the Prophet's house and slept in his place.",
+    "locator": "درس ۴، ص ۳۳"
+   },
+   "themes": [
+    "sacrifice"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The founding turning point of the whole book — the calendar's own zero, as a student activity underlines by asking why this event became the era's base. The telling is strategic and communal (a safe base, an ordered migration, a mosque, a brotherhood) rather than miraculous, and the single most dwelt-on human moment is Ali's night in the Prophet's bed — the book's word is 'fadakari', self-sacrifice — planting the figure of Ali at the story's heart from the first Medinan page.",
+   "source": {
+    "title": "تاریخ (۲) از بعثت پیامبر اسلام تا پایان صفویه (پایه یازدهم)، درس ۴ (pp. 38–49)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "11",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "alignment": {
+    "global_key": "rise-of-islam",
+    "wikidata": "Q131482"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-constitution-medina",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "The General Pact of Medina: 'One Community' as a Written Constitution",
+    "local": "پیمان‌نامهٔ عمومی مدینه"
+   },
+   "date": {
+    "start": 622,
+    "precision": "year",
+    "display": "سال اول هجرت (622–623 CE)"
+   },
+   "location": [
+    "Medina"
+   ],
+   "actors": [
+    "Prophet Muhammad",
+    "Muhajirun and Ansar",
+    "Jewish tribes of Medina",
+    "non-Muslim groups of Medina"
+   ],
+   "summary_as_taught": "Medina was a city of scattered tribes with old feuds and mixed faiths, under threat from Mecca. To bind it into one political and military whole, the Prophet drew up a general pact — 'in the common phrase of our own era, the Constitution of Medina' — and had Muslims and many non-Muslim groups endorse it. Its clauses, which the book has students read directly, declare the believers 'one community to the exclusion of all other people,' guarantee Jews who keep the pact help and equality without wrong ('their religion is theirs, and the Muslims' religion is the Muslims''), and make God and Muhammad the arbiter of every dangerous dispute. The book calls it the Prophet's most important act in founding a coherent social and political order — the start of the Islamic umma and state, completed as the verses on jihad, khums, zakat and jizya came down.",
+   "quote": {
+    "text": "آنان در برابر دیگر مردمان، یک امت هستند.",
+    "translation_en": "They are one community (umma), to the exclusion of all other people.",
+    "locator": "درس ۴، ص ۳۶"
+   },
+   "themes": [
+    "unification"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Framed proudly in modern constitutional language — students are asked why scholars call it 'the Constitution of Madinat al-Nabi' and to compare its rights and duties with the lawless tribal age before it. Coexistence clauses for the Jews of Medina are quoted in full and taught as principled pluralism under Islamic arbitration; the later expulsion of the Jewish tribes is narrated separately as the consequence of their breaking this same pact.",
+   "source": {
+    "title": "تاریخ (۲) از بعثت پیامبر اسلام تا پایان صفویه (پایه یازدهم)، درس ۴ (pp. 38–49)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "11",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "alignment": {
+    "global_key": "rise-of-islam"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-battle-badr",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "The Battle of Badr: Permission to Fight Is Given to the Wronged",
+    "local": "غزوهٔ بدر"
+   },
+   "date": {
+    "start": 624,
+    "precision": "year",
+    "display": "سال دوم هجرت (624 CE)"
+   },
+   "location": [
+    "Badr, between Mecca and Medina, Hijaz"
+   ],
+   "actors": [
+    "Prophet Muhammad",
+    "about 300 Muslim fighters",
+    "about 950 Quraysh warriors",
+    "Quraysh of Mecca"
+   ],
+   "summary_as_taught": "After the Hijra the Quraysh remained 'the greatest and most obstinate enemies' of the new community, so when the verses of jihad came down in the first year, the Prophet formed a military force. The book grounds that permission in the Quran itself: fighting is allowed 'to those upon whom war has been imposed, because they have been wronged' — the very people driven unjustly from their homes for saying 'Our Lord is God.' Muslim patrols pressed the Meccan caravan route to Syria — the Quraysh, it notes, had seized and plundered the migrants' property — until in the second year about 300 Muslim fighters met some 950 Quraysh warriors at Badr and won. The victory dealt Quraysh an irreparable blow, broke their standing in the Hijaz, and inclined the region's people toward Islam; the reverses of Uhud and the failed siege at the Ditch could not undo it.",
+   "quote": {
+    "text": "به کسانی که جنگ بر آنان تحمیل گردیده، اجازهٔ جهاد داده شده است؛ چراکه مورد ستم قرار گرفته‌اند",
+    "translation_en": "Permission for jihad has been given to those upon whom war has been imposed, because they have been wronged. (Quran 22:39, as cited by the textbook)",
+    "locator": "درس ۴، ص ۳۷ (سورهٔ حج، آیهٔ ۳۹)"
+   },
+   "themes": [
+    "justice-cry"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The first battle of Islam is framed entirely as defense of the wronged: the jihad verse of the oppressed is the passage the book puts under the narrative, and the caravan raids are explained as recovering property the Quraysh had plundered from the migrants. Victory against three-to-one odds is reported factually, without miracle-language; the strategic consequence (Quraysh prestige broken, tribes inclining to Islam) is the point.",
+   "source": {
+    "title": "تاریخ (۲) از بعثت پیامبر اسلام تا پایان صفویه (پایه یازدهم)، درس ۴ (pp. 38–49)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "11",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-conquest-makkah",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "The Conquest of Mecca: a City Taken Peacefully, its Persecutors Forgiven",
+    "local": "فتح مکه"
+   },
+   "date": {
+    "start": 630,
+    "precision": "month",
+    "display": "رمضان سال ۸ هجری (January 630 CE)"
+   },
+   "location": [
+    "Mecca",
+    "the Kaaba"
+   ],
+   "actors": [
+    "Prophet Muhammad",
+    "a Muslim army of ten thousand",
+    "Quraysh of Mecca"
+   ],
+   "summary_as_taught": "About two years after the peace of Hudaybiyya — which the Quran itself had called a manifest victory — the Quraysh broke the treaty, and the Prophet swiftly raised an army of ten thousand. In Ramadan of the eighth year Mecca was taken peacefully and the Kaaba was cleansed of its idols; the surrounding tribes accepted Islam step by step, until the ninth year became known as the Year of Delegations, when tribal envoys streamed to Medina to submit. The book's moral center comes in its portrait of the Prophet's character: when the Quraysh bowed in surrender, he overlooked the years of cruelty they had inflicted on him and the Muslims — the conqueror who did not avenge.",
+   "quote": {
+    "text": "پس از فتح مکه، هنگامی که قریش سر تسلیم فرود آوردند … از ستمی که به ایشان و مسلمانان کرده بودند …",
+    "translation_en": "After the conquest of Mecca, when the Quraysh bowed their heads in surrender, [the Prophet] overlooked the wrongs they had done to him and to the Muslims.",
+    "locator": "درس ۴، ص ۴۱"
+   },
+   "themes": [
+    "generosity"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Conquest is narrated in two sentences; forgiveness gets the paragraph. The book leans on the words 'peacefully' and 'overlooked', placing the amnesty within a longer portrait of the Prophet's gentleness — no palace, no guards, patched clothes, mildness to defeated enemies — so that the fall of Mecca reads as a triumph of character rather than of arms.",
+   "source": {
+    "title": "تاریخ (۲) از بعثت پیامبر اسلام تا پایان صفویه (پایه یازدهم)، درس ۴ (pp. 38–49)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "11",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "alignment": {
+    "global_key": "rise-of-islam"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-ghadir-khumm",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "Ghadir Khumm: the Prophet's Most Important Testament — Ali Named Successor",
+    "local": "اجتماع غدیر خم و انتصاب علی به جانشینی پیامبر"
+   },
+   "date": {
+    "start": 632,
+    "precision": "year",
+    "display": "ذی‌الحجهٔ سال ۱۰ هجری (632 CE)"
+   },
+   "location": [
+    "Mecca",
+    "Ghadir Khumm, on the road from Mecca to Medina"
+   ],
+   "actors": [
+    "Prophet Muhammad",
+    "Imam Ali",
+    "the mass of Muslim pilgrims of the Farewell Hajj"
+   ],
+   "summary_as_taught": "In the tenth year of the Hijra the Prophet led the Hajj with a vast crowd of Muslims — the Farewell Pilgrimage. His greatest worry in those days, the book says, was the future of the Islamic community. So on the road home, at a place called Ghadir Khumm, he delivered a long sermon — his most important testament — in which he introduced Imam Ali as his successor and declared the revelation of the Quran ended and his own mission complete. Within months he ordered a last army toward Syria under young Usama ibn Zayd — an order some companions resisted and which was never carried out in his lifetime — and on 28 Safar of year 11 he died in Medina and was buried there.",
+   "quote": {
+    "text": "رسول خدا پس از پایان مراسم حج و هنگام بازگشت به مدینه … در مکانی به نام غدیر خُم … معرفی امام علی … به جانشینی خویش، ختم نزول آیات قرآن",
+    "translation_en": "The Messenger of God, after the close of the Hajj rites and on the way back to Medina … at a place called Ghadir Khumm … introducing Imam Ali … as his own successor, [announced] the sealing of the Quran's revelation. (The sermon is called 'his most important testament.')",
+    "locator": "درس ۴، ص ۳۹"
+   },
+   "themes": [],
+   "themes_proposed": [
+    "designated-succession"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The designation of Ali at Ghadir Khumm is stated as plain historical fact — 'his most important testament' — not as a contested claim; the lesson's timeline lists 'the gathering of Ghadir Khumm and the appointment of Ali to the succession of the Prophet' alongside the Farewell Hajj. Divergence-watch: Sunni-tradition curricula (e.g., the Turkish lane's rise-of-islam chapters) pass from the Farewell Sermon straight to Abu Bakr without teaching Ghadir; here Ghadir is the hinge on which the next lesson's succession dispute turns. No theme key carries this spirit — a designated sacred succession — hence the proposal.",
+   "source": {
+    "title": "تاریخ (۲) از بعثت پیامبر اسلام تا پایان صفویه (پایه یازدهم)، درس ۴ (pp. 38–49)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "11",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-saqifa-abubakr",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "Saqifa: While Ali Buries the Prophet, Abu Bakr Is Chosen Caliph",
+    "local": "ماجرای سقیفه و انتخاب ابوبکر به خلافت"
+   },
+   "date": {
+    "start": 632,
+    "precision": "year",
+    "display": "۱۱ هجری قمری (632 CE)"
+   },
+   "location": [
+    "Saqifa of Banu Sa'ida, Medina"
+   ],
+   "actors": [
+    "Ansar chiefs (Sa'd ibn Ubada of Khazraj)",
+    "Abu Bakr",
+    "Umar ibn al-Khattab",
+    "Abu Ubayda al-Jarrah",
+    "Imam Ali and Banu Hashim (absent, at the burial)"
+   ],
+   "summary_as_taught": "While Imam Ali and the Banu Hashim were performing the Prophet's burial rites, a group of the Ansar gathered under the roofed porch (saqifa) of Banu Sa'ida to settle who would lead; Abu Bakr, Umar and Abu Ubayda hurried from the Muhajirun to join them. The book has students read Tabari's account of the debate itself: the Ansar claim precedence as the faith's first defenders, Abu Bakr answers that the Muhajirun believed first, stood by the Prophet in the hardest moments, and are his kin — 'what better than that the Muhajirun take the leadership, and the ministry and counsel be yours.' Umar and Abu Ubayda, then the Aws — partly out of rivalry with Khazraj — gave Abu Bakr their hands; the Khazraj chief Sa'd ibn Ubada and his tribe refused to the end. Students are then asked: were these criteria fitting or sufficient for choosing the Prophet's successor — and why?",
+   "quote": {
+    "text": "خداوند، محمد را برای پیامبری به سوی مردم فرستاد… گروهی از مهاجران به تصدیق و ایمان و یاری او در لحظات سخت بر دیگران سبقت گرفتند و از کمیِ جمعیت نهراسیدند، … آنها خویشاوندان پیامبرند",
+    "translation_en": "God sent Muhammad to the people as a prophet… a group of the Muhajirun outraced all others in affirming him, believing in him and helping him in the hardest moments, and they did not fear their small numbers … they are the Prophet's kinsmen. (Abu Bakr at Saqifa, as quoted from Tabari)",
+    "locator": "درس ۵، ص ۴۳ (به نقل از تاریخ طبری)"
+   },
+   "themes": [
+    "critical-eye"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The lesson opens not with the event but with an appeal: Muslims disagree over the succession, and the right way to hold that disagreement is the way of Shia and Sunni scholars who defended their beliefs while laboring for Muslim unity — only then does Saqifa begin. The juxtaposition is left to do the work: the previous lesson ends with Ali designated at Ghadir; this one opens with Ali at the graveside while the caliphate is decided elsewhere. The book teaches through primary sources (Tabari, Jahiz) and closes by inviting students to judge whether Saqifa's criteria — precedence, tribal weight, kinship — were adequate at all: the Shia reading is carried by sequence and question, never by polemic.",
+   "source": {
+    "title": "تاریخ (۲) از بعثت پیامبر اسلام تا پایان صفویه (پایه یازدهم)، درس ۵ (pp. 50–52)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "11",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-first-caliphs-consolidation",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "The First Caliphs: Revolts Crushed, Conquests Begun, and Three Ways of Choosing a Successor",
+    "local": "تثبیت و گسترش اسلام در دوران خلفای نخستین"
+   },
+   "date": {
+    "start": 632,
+    "end": 656,
+    "precision": "year",
+    "display": "۱۱ تا ۳۵ هجری قمری (632–656 CE)"
+   },
+   "location": [
+    "Medina",
+    "Arabian Peninsula",
+    "conquered lands adjoining Arabia (including Iran)"
+   ],
+   "actors": [
+    "Abu Bakr",
+    "Umar ibn al-Khattab",
+    "Uthman ibn Affan",
+    "rebel tribes and false prophets",
+    "open supporters of Imam Ali",
+    "Piruz (Firuz) Nahavandi, called Abu Lu'lu'"
+   ],
+   "summary_as_taught": "The community the Prophet founded was ruled for thirty years by his first successors, the era later called the Rashidun caliphate. Abu Bakr's two years were consumed by three oppositions: tribes converted late and never at home in the faith, men who claimed prophethood as the Prophet lay dying, and those who rejected his caliphate and openly stood with Ali — his army, the book records, defeated the apostates and false prophets and severely suppressed the objectors as well. Each succession then took a different form: Abu Bakr named Umar in a written testament; under Umar (13–23 AH) came the great conquests of the lands adjoining Arabia; wounded by a slave, Piruz Nahavandi, he left the choice to a six-man council, whose deliberations ended in Uthman (23–35 AH).",
+   "quote": {
+    "text": "شورایی شش نفره … تشکیل داد و اعضای آن را مأمور کرد که از میان خود یک نفر را به … عنوان خلیفه برگزینند",
+    "translation_en": "[Umar, before his death,] formed a six-member council and charged its members to choose one from among themselves as caliph.",
+    "locator": "درس ۵، ص ۴۴"
+   },
+   "themes": [],
+   "emphasis": 3,
+   "framing_notes": "The conquests — the map reaches across Iran — are given a single clause here, with neither triumph nor grievance; Iran's own experience of them is deferred to a later lesson. Quietly loaded details stand in the record: supporters of Ali listed among those Abu Bakr's army 'severely suppressed,' and a footnote naming Umar's assailant as an Iranian slave, Piruz Nahavandi — both stated without comment. The unit ends mid-story with Uthman's election; the civil strife of his reign belongs to the next unit.",
+   "source": {
+    "title": "تاریخ (۲) از بعثت پیامبر اسلام تا پایان صفویه (پایه یازدهم)، درس ۵ (pp. 50–52)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "11",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-sources-islamic-historiography",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "Sources for Islamic-era Iranian history: the historian as detective",
+    "local": "منابع پژوهش در تاریخ اسلام و ایرانِ دورۀ اسلامی"
+   },
+   "date": {
+    "start": 610,
+    "end": 1736,
+    "precision": "era",
+    "display": "از ظهور اسلام تا پایان عصر صفوی (7th–early 18th century CE)"
+   },
+   "location": [
+    "Iran",
+    "the Islamic world"
+   ],
+   "actors": [
+    "Muslim historians and geographers",
+    "Tabari",
+    "Beyhaqi",
+    "Ferdowsi",
+    "Istakhri"
+   ],
+   "summary_as_taught": "The unit opens by teaching that history is a science resting on its own method and rules, and that a historian — like a detective at a crime scene, like a judge on the bench — may pronounce nothing without evidence. It then lays out the sources through which Islamic-era Iran can be known: places like the cave of Hira and the plain of Chaldiran, each 'the stage of a historical event', mosques and caravanserais, bowls and jewellery, lullabies and legends, and then the great written genres — universal histories that begin at Creation, local and dynastic histories, versified epics like Ferdowsi's Shahnameh, travelogues, geographies, poetry, court documents and mirrors-for-princes. Above the written sources stand the Qur'an, presented as the wellspring of Islamic historiography and a first-hand document of the Prophet's life, and beside it the hadith and sira literature. A boxed feature lingers over Istakhri's tenth-century map — described as among the oldest documents bearing the name Persian Gulf, now inscribed in a UNESCO world register.",
+   "quote": {
+    "text": "تاریخ، علمی متکی بر روش و قواعد خاص خود است. … کارآگاه، برای بررسی جرم و روشن کردن ابعاد مختلف آن، نیازمند چه چیزهایی است؟",
+    "translation_en": "History is a science resting on its own particular method and rules. … What does a detective need in order to investigate a crime and bring its different dimensions to light?",
+    "locator": "درس ۱، ص ۲"
+   },
+   "themes": [
+    "knowledge-quest",
+    "critical-eye"
+   ],
+   "emphasis": 3,
+   "framing_notes": "History is framed as an evidence-science — the historian explicitly compared to a detective and a judge — and the catalogue of sources doubles as a gallery of Iranian achievement (Tabari, Beyhaqi, Ferdowsi 'weighty and far-famed'). The Qur'an heads the written sources as the model of Islamic historiography. A feature box on Istakhri's map and its UNESCO registration brings a present-day naming concern (the Persian Gulf) into a lesson on method, and a follow-up activity asks students to collect further historical texts that use the name.",
+   "source": {
+    "title": "تاریخ (۲) از بعثت پیامبر اسلام تا پایان صفویه (پایه یازدهم) — unit ir-tarikh2-manabe-zohur-eslam (pp. 2-12)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "11",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-critical-method-masudi",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "Mas'udi's method: travel, and seeing with one's own eyes",
+    "local": "روش پژوهش مسعودی: سفر و مشاهدۀ مستقیم"
+   },
+   "date": {
+    "start": 900,
+    "end": 1000,
+    "precision": "century",
+    "display": "قرن چهارم هجری قمری (10th century CE)"
+   },
+   "location": [
+    "Iraq",
+    "Khorasan",
+    "Armenia and Azerbaijan",
+    "Sind",
+    "East Africa",
+    "China"
+   ],
+   "actors": [
+    "Ali ibn al-Husayn al-Mas'udi",
+    "Abu'l-Fazl Beyhaqi"
+   ],
+   "summary_as_taught": "Lesson 2 teaches the craft of doubt: faced with a historical report, the historian must first weigh its narrator — his birthplace, beliefs, motives, and above all the distance in time and place between the teller and the event — and then test the report itself against reason, against other sources, against archaeology, against its own coordinates of time and place, and even against the natural sciences. The model held up to students is the tenth-century historian Mas'udi, who would not stay home with second-hand reports but crossed Sind, Zanj, China, Khorasan, Armenia, Iraq and Syria to see for himself, writing that whoever remains in his homeland cannot equal one who has spent his life travelling and taking the finest of reports at first hand. Beyhaqi is quoted beside him: a report deserves belief only from a truthful teller, and only when 'reason' testifies that it is true.",
+   "quote": {
+    "text": "خاطر ما به سفر و بادیه‌پیمایی، به دریا و خشکی مشغول بود که بدایع ملل را به مشاهده دریابیم و ویژگی‌های سرزمین را از طریق مشاهده و رؤیت توانستیم ببینیم. چنان که دیار سِند و زَنگ و … چین و… را درنوردیدیم و شرق و غرب را پیمودیم.",
+    "translation_en": "Our mind was set on travel and desert-crossing, by sea and by land, that we might grasp the wonders of the nations through observation and see the features of the lands with our own eyes — so we traversed the lands of Sind and Zanj and … China and …, and paced the East and the West.",
+    "locator": "درس ۲، ص ۱۴ (مروج الذهب)"
+   },
+   "themes": [
+    "exploration",
+    "critical-eye"
+   ],
+   "emphasis": 3,
+   "framing_notes": "Empirical verification is celebrated, and every exemplar of source criticism the lesson names — Mas'udi, Beyhaqi, Ya'qubi, Maqdisi, Miskawayh, Ibn Isfandiyar — is drawn from the Islamic tradition, presenting critical method as an inheritance of Muslim historiography. Reason ('aql) is taught as a criterion of truth: the old historians rightly dismissed reports that contradicted it. Modern archaeology and the experimental sciences are added as continuations of that tradition, not correctives to it.",
+   "source": {
+    "title": "تاریخ (۲) از بعثت پیامبر اسلام تا پایان صفویه (پایه یازدهم) — unit ir-tarikh2-manabe-zohur-eslam (pp. 13-18)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "11",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-year-of-elephant",
+   "country": "IR",
+   "subject": "world-history",
+   "title": {
+    "en": "The Year of the Elephant: Abraha's failed march on Mecca",
+    "local": "عام‌الفیل: حملۀ نافرجام اَبرهه به مکه"
+   },
+   "date": {
+    "start": 570,
+    "precision": "year",
+    "display": "عام‌الفیل (به گفتۀ بسیاری از مورخان برابر ۵۷۰ م)"
+   },
+   "location": [
+    "Mecca",
+    "Yemen"
+   ],
+   "actors": [
+    "Abraha",
+    "the people of Mecca"
+   ],
+   "summary_as_taught": "In a footnote to the lesson on the Prophet's birth, students learn why the year is called 'Am al-Fil, the Year of the Elephant: in that year Abraha, who held sway over Yemen, marched an elephant-borne army against Mecca to destroy the Ka'bah — and failed. Many historians, the note adds, set that year at 570 CE, and the timeline of the Prophet's life printed across the page begins there, at his birth in the Year of the Elephant. The failed attack stands as the fixed point from which the story of Islam is counted.",
+   "quote": {
+    "text": "در آن سال اَبرهه که بر یمن تسلط داشت، با سپاهی فیل… به قصد ویرانی کعبه به مکه حمله کرد، اما ناکام ماند.",
+    "translation_en": "In that year Abraha, who held sway over Yemen, with an army of elephants … attacked Mecca intending to destroy the Ka'bah — but he failed.",
+    "locator": "درس ۳، ص ۲۰ (پانوشت)"
+   },
+   "themes": [],
+   "emphasis": 2,
+   "framing_notes": "Taught as chronology, not miracle: the footnote records only that Abraha 'failed', without the birds of the Qur'anic Elephant narrative. The event exists in the book to anchor the Prophet's birth in time — the illustrated timeline of his life before revelation opens at 'Am al-Fil (570 CE).",
+   "source": {
+    "title": "تاریخ (۲) از بعثت پیامبر اسلام تا پایان صفویه (پایه یازدهم) — unit ir-tarikh2-manabe-zohur-eslam (p. 20)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "11",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-jahiliyyah-society",
+   "country": "IR",
+   "subject": "world-history",
+   "title": {
+    "en": "Arabia on the eve of Islam: the age of Jahiliyyah",
+    "local": "شبه‌جزیرۀ عربستان در آستانۀ ظهور اسلام؛ عصر جاهلیت"
+   },
+   "date": {
+    "start": 500,
+    "end": 610,
+    "precision": "era",
+    "display": "عصر جاهلیت (سدۀ ششم و اوایل سدۀ هفتم میلادی)"
+   },
+   "location": [
+    "Arabian Peninsula",
+    "Mecca",
+    "Yathrib",
+    "Ta'if",
+    "Yemen"
+   ],
+   "actors": [
+    "Arab tribes",
+    "Quraysh",
+    "women of Arabia",
+    "hanifs",
+    "Jews of Yathrib",
+    "Christians of Najran"
+   ],
+   "summary_as_taught": "Before Islam, the book teaches, Arabia knew no state: life was the tribe, held together by blood-ties, pride of lineage and unquestioning obedience to the shaykh, and tribal zealotry fed war upon war. Courage meant fighting without mercy; a woman held a low station in a society that prized the strong arm, and fathers longed for sons who could bring home plunder — the Qur'an itself is cited rebuking the man whose face darkens at news of a daughter. Idols filled the Ka'bah and poetry was the Arabs' one glory, the prize poems hung upon the Ka'bah's curtain, while only a scattering of hanifs, Jews, Christians, Zoroastrians and Manichaeans kept other faiths. 'Jahiliyyah', the book insists, does not mean illiteracy but a culture of harshness, insolence and vengeance in place of reason and forbearance — and it drives the point home with Imam Ali's sermon to the Arabs on what they had been.",
+   "quote": {
+    "text": "بدترین آیین را برگزیده بودید و در بدترین سرای خزیده … خون یکدیگر، ریزان؛ از خویشاوندان، بریده و گریزان.",
+    "translation_en": "You had chosen the worst of creeds and crouched in the worst of abodes … spilling one another's blood, severed and fleeing from your own kin. (Imam Ali on pre-Islamic Arabia, Nahj al-Balagha, sermon 26)",
+    "locator": "درس ۳، ص ۲۴ (خطبۀ ۲۶ نهج‌البلاغه، ترجمۀ شهیدی)"
+   },
+   "themes": [
+    "common-life"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Pre-Islamic Arabia is painted dark so that the dawn of Islam will shine: harsh virtues, degraded women, idols, blood-feud. The book is careful to redefine jahiliyyah as moral harshness rather than ignorance of letters, and it treats the Qur'an and Nahj al-Balagha as historical evidence for social conditions, cited with chapter and verse like any other source. The Arabs' admired customs — hospitality, generosity, endurance — are acknowledged, then reframed as tribal values with a violent edge.",
+   "source": {
+    "title": "تاریخ (۲) از بعثت پیامبر اسلام تا پایان صفویه (پایه یازدهم) — unit ir-tarikh2-manabe-zohur-eslam (pp. 20-24)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "11",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-first-revelation",
+   "country": "IR",
+   "subject": "world-history",
+   "title": {
+    "en": "The revelation at Hira: 'Read!' — Muhammad's mission begins",
+    "local": "بعثت حضرت محمد و نزول نخستین آیات"
+   },
+   "date": {
+    "start": 610,
+    "precision": "year",
+    "display": "۲۷ رجب یا به روایتی رمضان، در چهل‌سالگی پیامبر (c. 610 CE)"
+   },
+   "location": [
+    "Cave of Hira, near Mecca"
+   ],
+   "actors": [
+    "Prophet Muhammad",
+    "the angel of revelation (فرشتۀ وحی)"
+   ],
+   "summary_as_taught": "Muhammad, known among the people of Mecca for honesty, truthfulness, right dealing, wisdom and good temper, would withdraw for parts of each year — above all in Ramadan — to the cave of Hira on a mountain near Mecca, alone in worship and communion with God. On the 27th of Rajab, or by another account in Ramadan, of his fortieth year, in the midst of worship and reflection, the angel of revelation came down to him with the first verses of Surah al-'Alaq — and the first word was a command: Read. The book prints the verses whole, in Arabic and Persian: read, in the name of your Lord who created the human being from a clot; it is God who taught by the pen, taught humankind what it did not know. With their descent, the lesson says, his prophethood and divine mission began.",
+   "quote": {
+    "text": "بخوان به نام پروردگارت که آفرید. آدمی را از لختۀ خونی آفرید. بخوان، و پروردگارت ارجمندترین است.",
+    "translation_en": "Read, in the name of your Lord who created — created the human being from a clot of blood. Read, and your Lord is the most generous. (the textbook's Persian rendering of Surah al-'Alaq 1-3)",
+    "locator": "درس ۳، ص ۲۵ (سورۀ علق، آیات ۱–۳)"
+   },
+   "themes": [
+    "word-power",
+    "knowledge-quest"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The narrative and emotional peak of the unit: revelation is narrated as historical fact, with date, place and the Prophet's age, and the Qur'anic verses are printed as the event's own document. What the book stresses in Islam's first moment is reading, the pen and knowledge. The chapter that frames the lesson is titled 'The Rise of Islam, a New Movement in Human History' and opens by telling students that Muslims are near a quarter of humanity and over 99% of Iran's people, Islam forming a great part of 'our identity' — the Meccan story is taught as the Iranian student's own.",
+   "alignment": {
+    "global_key": "rise-of-islam"
+   },
+   "source": {
+    "title": "تاریخ (۲) از بعثت پیامبر اسلام تا پایان صفویه (پایه یازدهم) — unit ir-tarikh2-manabe-zohur-eslam (pp. 24-25)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "11",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-crusades-capture-jerusalem",
+   "country": "IR",
+   "subject": "world-history",
+   "title": {
+    "en": "The First Crusade: capture of Jerusalem and massacre of its Muslims and Jews",
+    "local": "جنگ صلیبی اول: تصرف بیت‌المقدس و قتل عام مسلمانان و یهودیان"
+   },
+   "date": {
+    "start": 1099,
+    "precision": "year",
+    "display": "493 ق / 1099 م"
+   },
+   "location": [
+    "Jerusalem",
+    "the Levant (eastern Mediterranean coast)"
+   ],
+   "actors": [
+    "Crusaders (Christian warriors)",
+    "Fatimid and Abbasid caliphates (rival Muslim powers)"
+   ],
+   "summary_as_taught": "The chapter narrates the 'course of the Crusades' as beginning with the Crusaders exploiting Seljuk negligence and the rivalry between the Fatimid and Abbasid caliphates: in the First Crusade they captured Jerusalem and several other cities of the Levant on the eastern Mediterranean coast (1099 CE/493 AH), then put the Muslim and Jewish residents of those cities to the sword. Later, the Kurdish Muslim commander Saladin retook Jerusalem from Crusader occupation (1187), and the wars finally ended in 1291 with the Muslims victorious and the Crusaders expelled from their last foothold on the Levantine coast.",
+   "quote": {
+    "text": "چند شهر دیگر منطقهٔ شام در سواحل شرقی مدیترانه را تصرف کردند ... شهرها را از دم تیغ گذراندند",
+    "translation_en": "[they] captured several other cities of the Levant region on the eastern Mediterranean coast ... put the cities to the sword.",
+    "locator": "درس ۱۵، ص ۱۷۵"
+   },
+   "themes": [],
+   "emphasis": 3,
+   "framing_notes": "Presented under 'the course of the Crusades' as a fairly neutral chronological account, but the massacre detail is stated without euphemism, and the wider lesson stresses that Muslims ultimately won and kept their lands while crediting the militarily-defeated Crusaders' contact with 'the splendid civilization of Islam' as the channel that carried Islamic science to Europe. divergence-watch: unlike tellings that cast the Crusades primarily as Western religious zeal or as a Byzantine/Turkish defensive struggle, this Iranian textbook frames them as a story of eventual Muslim military victory paired with an acknowledged one-way transfer of learning to Europe.",
+   "alignment": {
+    "global_key": "crusades",
+    "wikidata": "Q12546"
+   },
+   "source": {
+    "title": "تاریخ (۲) از بعثت پیامبر اسلام تا پایان صفویه (پایه یازدهم) — unit ir-tarikh2-renesans-asre-jadid (pp. 174-175)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "11",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-renaissance-humanism",
+   "country": "IR",
+   "subject": "world-history",
+   "title": {
+    "en": "The Renaissance: humanism and the rebirth of classical culture",
+    "local": "رنسانس: اومانیسم و احیای فرهنگ کلاسیک"
+   },
+   "date": {
+    "start": 1300,
+    "end": 1600,
+    "precision": "era",
+    "display": "قرن چهاردهم تا شانزدهم میلادی"
+   },
+   "location": [
+    "Italy (especially Florence, Venice, Genoa)",
+    "other European countries"
+   ],
+   "actors": [
+    "Francesco Petrarch",
+    "Humanists",
+    "Leonardo da Vinci",
+    "Michelangelo",
+    "Raphael"
+   ],
+   "summary_as_taught": "The chapter frames the Renaissance ('rebirth') as a fundamental transformation, not an ordinary flowering: a new way of thinking born among wealthy Italian city-states in the 14th century that gradually remade European individual and social life. Its core was humanism — respect for human worth and confidence in human ability — voiced above all by Petrarch, 'father of humanism,' who was exiled from Florence for his political criticism and was the first to call the Middle Ages the 'Dark Age.' The lesson sets this squarely against the Church's own teaching that humans exist only to serve God and that worldly pleasure bars the way to salvation. Under humanism's influence, literature, art and architecture flourished around the human figure and nature, reaching their peak in painters like Leonardo da Vinci, Raphael and Michelangelo.",
+   "quote": {
+    "text": "او اهل فلورانس و شیفتهٔ فرهنگ و تمدن روم باستان بود.",
+    "translation_en": "He was from Florence and was enamored with the culture and civilization of ancient Rome.",
+    "locator": "درس ۱۶، ص ۱۸۵"
+   },
+   "themes": [
+    "golden-age",
+    "knowledge-quest"
+   ],
+   "emphasis": 5,
+   "framing_notes": "Presented as a positive, foundational transformation that built the modern West's civilizational base — but the chapter gives equal narrative weight to a cause many Western tellings minimize: the transmission of Greek philosophy and science to Europe through the Islamic world (via al-Andalus and Sicily), crediting Muslim scholars — foremost the Iranian Ibn Sina — as essential preservers and transmitters of Aristotle, with two full 'examine the evidence' source excerpts making the case. divergence-watch: where many retellings foreground Italy's direct rediscovery of Greco-Roman texts, this chapter foregrounds an indispensable Islamic-world relay stage before that rediscovery.",
+   "source": {
+    "title": "تاریخ (۲) از بعثت پیامبر اسلام تا پایان صفویه (پایه یازدهم) — unit ir-tarikh2-renesans-asre-jadid (pp. 181-186)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "11",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "renaissance",
+    "wikidata": "Q4692"
+   }
+  },
+  {
+   "id": "ir-geographical-discoveries-conquest",
+   "country": "IR",
+   "subject": "world-history",
+   "title": {
+    "en": "Geographical discoveries and the colonization of the Americas",
+    "local": "اکتشافات جغرافیایی و استعمار قارهٔ آمریکا"
+   },
+   "date": {
+    "start": 1492,
+    "end": 1550,
+    "precision": "century",
+    "display": "اواخر قرن پانزدهم تا اواسط قرن شانزدهم میلادی"
+   },
+   "location": [
+    "Central and South America",
+    "Spain",
+    "Portugal",
+    "the Atlantic Ocean"
+   ],
+   "actors": [
+    "Christopher Columbus",
+    "Spanish conquistadors",
+    "Native Americans"
+   ],
+   "summary_as_taught": "Backed by the king and queen of Spain, Christopher Columbus crossed the Atlantic in 1492 and reached the Americas; by the mid-16th century the Spanish, having subdued the native peoples, had brought Central America and most of South America under colonial rule. A royal charter obliged conquistadors to send a share of their plunder to the crown, and the resulting flood of looted native gold and silver made Spain one of the foremost powers of 16th-17th century Europe. The chapter states plainly that large numbers of Native Americans perished from harsh repression and deadly epidemic disease, and that Europeans destroyed native civilizations and ancient institutions, replacing them with their own religion, language and culture.",
+   "quote": {
+    "text": "یکی از بومیان قارهٔ آمریکا، حرص و طمع اروپاییان را چنین توصیف کرده است",
+    "translation_en": "One of the natives of the American continent described the greed and avarice of the Europeans thus:",
+    "locator": "درس ۱۶، ص ۱۹۲"
+   },
+   "themes": [
+    "power-hunger"
+   ],
+   "themes_proposed": [
+    "colonial-catastrophe"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter's critique is sharp and explicit — repression, plunder and the destruction of native peoples are named directly, and a native's own testimony about Spanish greed is introduced rather than paraphrased away (the vivid sentence that follows, comparing the conquistadors to hungry pigs chasing gold, could not be reproduced verbatim here because the source file's legacy-font extraction garbles every instance of the word 'gold' in this passage — the sentiment is real, the exact wording is unusable for a verbatim quote). A closing question invites students to compare the Americas' fate with Asia's lighter footprint of colonization, treating devastation as geographically specific rather than a universal colonial outcome. divergence-watch: unlike tellings that balance colonization's costs against a 'civilizing' rationale, this account offers only condemnation with no counter-frame.",
+   "source": {
+    "title": "تاریخ (۲) از بعثت پیامبر اسلام تا پایان صفویه (پایه یازدهم) — unit ir-tarikh2-renesans-asre-jadid (pp. 189-192)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "11",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-reformation-luther",
+   "country": "IR",
+   "subject": "world-history",
+   "title": {
+    "en": "The Protestant Reformation: Martin Luther and the 95 Theses",
+    "local": "نهضت اصلاح دین: مارتین لوتر و رسالهٔ نود و پنج ماده‌ای"
+   },
+   "date": {
+    "start": 1517,
+    "precision": "year",
+    "display": "1517 میلادی"
+   },
+   "location": [
+    "Wittenberg, Germany"
+   ],
+   "actors": [
+    "Martin Luther",
+    "the Pope (Catholic Church)",
+    "German princes"
+   ],
+   "summary_as_taught": "Reacting against the Church's practice of selling indulgences (forgiveness of sin) for money, the German theologian Martin Luther concluded from his study of scripture that what brings salvation is faith alone, not the performance of good works — a position that, in the chapter's own words, put him 'in effect at war with the Church.' In 1517 he posted a list of 95 theses on the door of the Wittenberg church inviting public debate; when the Pope excommunicated him and asked the Holy Roman Emperor to suppress him, German princes protected Luther and protested the Pope and Emperor instead — earning the movement the name 'Protestant.' The chapter credits this rupture with permanently ending Catholic unity, sparking religious wars across Europe, and strengthening national monarchies and national feeling at the Church's expense.",
+   "quote": {
+    "text": "آنچه مایهٔ رستگاری می‌شود ایمان است و نه انجام دادن کارهای نیک. لوتر با ابراز این نظر در واقع به جنگ با کلیسا برخاست.",
+    "translation_en": "What brings salvation is faith, not the doing of good works. By voicing this view, Luther in effect rose to war against the Church.",
+    "locator": "درس ۱۶، ص ۱۹۳"
+   },
+   "themes": [
+    "reform",
+    "critical-eye"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The lesson foregrounds Luther's theological reasoning (faith over works) as the intellectual engine of the split, and treats the 'Protestant' name itself as a teachable detail (princes protesting Pope and Emperor). It is taught as a mostly internal European Christian affair — unlike the adjacent Renaissance lesson's emphasis on Islamic civilization's role, Islam and Iran make no appearance here. A dedicated 'examine the evidence' activity has students read Luther's own thesis numbers 5, 21, 50 and 88 verbatim and judge the indulgence system for themselves.",
+   "source": {
+    "title": "تاریخ (۲) از بعثت پیامبر اسلام تا پایان صفویه (پایه یازدهم) — unit ir-tarikh2-renesans-asre-jadid (pp. 192-194)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "11",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "protestant-reformation",
+    "wikidata": "Q12562"
+   }
+  },
+  {
+   "id": "ir-joan-of-arc",
+   "country": "IR",
+   "subject": "world-history",
+   "title": {
+    "en": "Joan of Arc: the national heroine of France",
+    "local": "ژاندارک: قهرمان ملی فرانسه"
+   },
+   "date": {
+    "start": 1429,
+    "end": 1431,
+    "precision": "year",
+    "display": "1429-1431 میلادی"
+   },
+   "location": [
+    "France (especially Orléans)"
+   ],
+   "actors": [
+    "Joan of Arc (Jeanne d'Arc)",
+    "the English",
+    "the French"
+   ],
+   "summary_as_taught": "The chapter's mention of Joan of Arc is brief, set within its account of the Hundred Years' War (1337-1453) between France and England: 'a peasant girl named Joan of Arc rose to battle against the English and became the national heroine of the French.' By the war's end, England had lost every possession it held in France.",
+   "quote": {
+    "text": "به نبرد برخاست و به قهرمان ملی فرانسویان تبدیل شد.",
+    "translation_en": "[She] rose to battle and became the national heroine of the French.",
+    "locator": "درس ۱۵، ص ۱۷۶"
+   },
+   "themes": [
+    "heroism",
+    "women-rising"
+   ],
+   "emphasis": 2,
+   "framing_notes": "Given only two sentences inside the Hundred Years' War narrative, Joan of Arc is a brief illustrative aside rather than a developed hero-story — the chapter's real interest in this section is the war's military-technology aftermath (the decline of knighthood, the rise of gunpowder weapons and paid standing armies), covered in more detail than she is. Still, the chapter takes care to name her as 'a peasant girl' before crediting her with becoming the French national heroine, foregrounding both her humble origin and her sex.",
+   "source": {
+    "title": "تاریخ (۲) از بعثت پیامبر اسلام تا پایان صفویه (پایه یازدهم) — unit ir-tarikh2-renesans-asre-jadid (p. 176)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "11",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-fall-constantinople",
+   "country": "IR",
+   "subject": "world-history",
+   "title": {
+    "en": "Fall of Constantinople to the Ottomans",
+    "local": "فتح قسطنطنیه توسط عثمانی"
+   },
+   "date": {
+    "start": 1453,
+    "precision": "year",
+    "display": "857 ق / 1453 م"
+   },
+   "location": [
+    "Constantinople (modern Istanbul)"
+   ],
+   "actors": [
+    "Mehmed the Conqueror (Ottoman Sultan)",
+    "Byzantine Empire"
+   ],
+   "summary_as_taught": "The chapter frames Byzantium's long endurance before its fall: sustained by a comparatively strong economy, army and especially navy, the Eastern Roman Empire held on for centuries against repeated Muslim assaults even after losing its African territories and much of its Asian domain, with Constantinople's prime location and strong walls anchoring its control of subject provinces and protection of key trade routes. In the end, though, the Eastern Roman Empire was 'finally shattered' when the Muslim Ottoman Turks conquered Constantinople in 1453 CE (857 AH).",
+   "quote": {
+    "text": "قسطنطنیه، پایتخت امپراتوری بیزانس، به سبب برخورداری از موقعیت جغرافیایی و ارتباطیِ ویژه و داشتن باروهای دفاعی مستحکم",
+    "translation_en": "Constantinople, the capital of the Byzantine Empire, by virtue of its special geographic and communications position and its strong defensive walls...",
+    "locator": "درس ۱۵، ص ۱۶۸"
+   },
+   "themes": [],
+   "emphasis": 3,
+   "framing_notes": "Told from a comfortable third-party distance — neither Greek tragedy nor Turkish triumph — as the closing fact of a passage that spends more words on Byzantium's centuries of resilience than on the conquest itself; the fall itself is a single flat sentence. divergence-watch: this sits between the corpus's Greek telling of 1453 as catastrophe/martyrdom and Turkey's (pending) telling as glorious founding conquest — this Iranian world-history lesson treats it as neither wound nor triumph, just the hinge between 'medieval' Europe and the Renaissance lesson that follows two lessons later.",
+   "alignment": {
+    "global_key": "fall-of-constantinople",
+    "wikidata": "Q46755"
+   },
+   "source": {
+    "title": "تاریخ (۲) از بعثت پیامبر اسلام تا پایان صفویه (پایه یازدهم) — unit ir-tarikh2-safavi-farhang-qorune-vosta (p. 168)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "11",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-chaldiran-ottoman-rivalry",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "Battle of Chaldiran",
+    "local": "جنگ چالدران"
+   },
+   "date": {
+    "start": 1514,
+    "precision": "year",
+    "display": "920 ق / 1514 م"
+   },
+   "location": [
+    "Chaldiran, northwestern Iran"
+   ],
+   "actors": [
+    "Shah Ismail I",
+    "Sultan Selim I (Ottoman)",
+    "Qizilbash army",
+    "Ottoman army"
+   ],
+   "summary_as_taught": "The chapter frames Chaldiran within a longer Ottoman-Safavid rivalry: Ottoman sultans, who by then considered themselves caliph of all Muslims and sought full mastery of the Islamic world, saw the rise of a powerful Safavid Iran as a serious threat. A few years after Shah Ismail I took power, Sultan Selim marched a great army toward Iran to destroy the young Safavid state — massacring Shiites and followers of the Safavid order in Asia Minor along the way, then defeating the Iranians at Chaldiran (1514). Later Ottoman sultans invaded repeatedly, but the chapter stresses that the Safavids 'understood the circumstances' and resisted in various ways, eventually forcing some Ottoman rulers to abandon the war and sign peace treaties.",
+   "quote": {
+    "text": "در چالدران ایرانیان را شکست داد.",
+    "translation_en": "[The Ottoman army] defeated the Iranians at Chaldiran.",
+    "locator": "درس ۱۳، ص ۱۵۳"
+   },
+   "themes": [],
+   "emphasis": 4,
+   "framing_notes": "The defeat itself gets a single clause; the chapter's real emphasis falls on Ottoman religious violence against Shiites in Asia Minor (named explicitly as massacre) and on Safavid staying power afterward — repeated Ottoman invasions blunted by 'various' forms of Safavid resistance until some Ottoman rulers sued for peace. The rivalry is explicitly rooted in the Ottoman sultans' self-image as caliphs of all Islam threatened by a rival Muslim power, framing this as an intra-Islamic contest for supremacy rather than a Muslim-versus-outsider war. divergence-watch: a Turkish textbook would be expected to tell 1514 as an Ottoman victory that checked Safavid/Shia expansion into Anatolia — the same battlefield, read here as a wound endured rather than a triumph won.",
+   "source": {
+    "title": "تاریخ (۲) از بعثت پیامبر اسلام تا پایان صفویه (پایه یازدهم) — unit ir-tarikh2-safavi-farhang-qorune-vosta (pp. 152-153)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "11",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "chaldiran-1514",
+    "wikidata": "Q745110"
+   }
+  },
+  {
+   "id": "ir-naqsh-e-jahan-square",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "Construction of Naqsh-e Jahan Square",
+    "local": "ساخت میدان نقش جهان"
+   },
+   "date": {
+    "start": 1598,
+    "end": 1629,
+    "precision": "decade",
+    "display": "اوایل قرن ۱۱ قمری (early 11th century AH)"
+   },
+   "location": [
+    "Isfahan"
+   ],
+   "actors": [
+    "Shah Abbas I",
+    "Safavid architects and artists"
+   ],
+   "summary_as_taught": "The chapter calls Naqsh-e Jahan Square 'one of the most beautiful and most important historical complexes of Iran and the world' and the emblem of Safavid architecture, built at Shah Abbas I's initiative. Its importance lay equally in its grandeur and its range of uses — royal festivals, polo and archery contests, receiving ambassadors, troop reviews, theater and fireworks — while foreign travelers reported it filled with ordinary people and musicians on Nowruz eve. It tied together the city's busiest centers, the mosque and the bazaar, and was overlooked by the Ali Qapu palace as a symbol of political power; UNESCO inscribed it as a World Heritage Site in 1979.",
+   "quote": {
+    "text": "ارتباط آن با مراکز پر رفت و آمد شهر، یعنی مسجد و بازار بود.",
+    "translation_en": "[One of its features was] its connection with the busiest centers of the city — namely, the mosque and the bazaar.",
+    "locator": "درس ۱۴، ص ۱۶۰"
+   },
+   "themes": [
+    "golden-age",
+    "builders"
+   ],
+   "emphasis": 5,
+   "framing_notes": "Presented with unreserved national pride — 'one of the most beautiful... in Iran and the world' — and personally credited to Shah Abbas I. The chapter shows the square serving both the state (Ali Qapu's political symbolism, ambassadors received, troops reviewed) and ordinary people (Nowruz nights 'filled with the people' and musicians), and closes on its UNESCO recognition as if to certify the same pride with outside validation.",
+   "source": {
+    "title": "تاریخ (۲) از بعثت پیامبر اسلام تا پایان صفویه (پایه یازدهم) — unit ir-tarikh2-safavi-farhang-qorune-vosta (pp. 160-161)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "11",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-ardabil-carpet",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "The Ardabil Carpet",
+    "local": "فرش اردبیل"
+   },
+   "date": {
+    "start": 1539,
+    "precision": "year",
+    "display": "حدود ۹۴۶ ق (c. 946 AH / 1539 CE)"
+   },
+   "location": [
+    "Kashan (woven there)",
+    "Ardabil (shrine destination)",
+    "London (current location)"
+   ],
+   "actors": [
+    "Shah Tahmasp I",
+    "Kashani artists (Maqsud Kashani)"
+   ],
+   "summary_as_taught": "The chapter credits the Safavids with lifting Iran's carpet-weaving art 'out of its rural and tribal state' and turning it into a state-supervised national industry, with large workshops established across the country, especially in the capital. Its showcase example is the Ardabil Carpet — commissioned by Shah Tahmasp I as an offering for the tomb of Sheikh Safi al-Din Ardabili and woven by Kashani artists (named elsewhere in the lesson as Maqsud Kashani) — called 'one of the artistic masterpieces of the world.' The chapter notes, without further comment, that the carpet now resides in London's Victoria and Albert Museum.",
+   "quote": {
+    "text": "صفویان هنر اصیل فرش بافی ایران را از حالت روستایی و عشایری خارج كردند و به صورت یک صنعت ملی درآوردند.",
+    "translation_en": "The Safavids took the authentic art of Iranian carpet-weaving out of its rural and tribal state and turned it into a national industry.",
+    "locator": "درس ۱۴، ص ۱۶۳"
+   },
+   "themes": [
+    "art-soul",
+    "golden-age"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Carpet-weaving is framed as a craft the Safavid state deliberately professionalized and nationalized — 'out of its rural and tribal state' — rather than as timeless folk tradition; state patronage, not just artisan skill, gets the credit. The carpet's present home in a London museum is noted flatly, without triumph or grievance, in the same register the lesson uses for Safavid metalwork now held in the Louvre, the Met and the Hermitage — foreign museums cited as further proof of the era's greatness rather than a loss to be reckoned with.",
+   "source": {
+    "title": "تاریخ (۲) از بعثت پیامبر اسلام تا پایان صفویه (پایه یازدهم) — unit ir-tarikh2-safavi-farhang-qorune-vosta (p. 163)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "11",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-germanic-invasions",
+   "country": "IR",
+   "subject": "world-history",
+   "title": {
+    "en": "Germanic invasions of the Western Roman Empire",
+    "local": "هجوم ژرمن‌ها به امپراتوری روم غربی"
+   },
+   "date": {
+    "start": 400,
+    "end": 600,
+    "precision": "era",
+    "display": "قرن ۵-۶ میلادی (5th-6th centuries CE)"
+   },
+   "location": [
+    "Western Europe"
+   ],
+   "actors": [
+    "Germanic tribes (Goths, Vandals, Franks, Saxons)",
+    "Western Roman Empire"
+   ],
+   "summary_as_taught": "Where Byzantium endured, the chapter says, the Western Roman Empire could not withstand the flood of Germanic invasions in the 5th-6th centuries and broke apart into separate territories, each ruled by a different Germanic people. Economically and culturally the toll was severe: trade-based cities declined and were abandoned, merchants and craftsmen fled, most schools closed, and over time Greek and Roman science, literature, architecture and art were simply forgotten. A side note adds that Rome dismissively called these peoples 'barbarians' for not knowing how to read or write — yet today's Germans, English, French, Dutch, Spanish and Italians, and the European migrants who founded the United States, all trace their ancestry to them.",
+   "quote": {
+    "text": "بیشتر شهرهای اروپای غربی که بر پایهٔ تجارت رونق گرفته بودند به سرعت رو به انحطاط ... نهادند و متروکه شدند.",
+    "translation_en": "Most Western European cities that had flourished on trade rapidly fell ... into decline and were abandoned.",
+    "locator": "درس ۱۵، ص ۱۶۹"
+   },
+   "themes": [],
+   "emphasis": 3,
+   "framing_notes": "Told as a civilizational cautionary tale — decline of cities, trade, schooling and inherited Greek/Roman knowledge — in explicit contrast to Byzantium's survival in the very same lesson (a deliberate 'unlike X, Y collapsed' structure). A footnote catches the irony in the 'barbarian' label (Rome used it simply because Germanic peoples didn't read or write Latin) and closes by noting that most of today's Western European nations, and the European settlers of the United States, descend from these same 'barbarian' peoples — a quietly leveling coda to a story of collapse.",
+   "source": {
+    "title": "تاریخ (۲) از بعثت پیامبر اسلام تا پایان صفویه (پایه یازدهم) — unit ir-tarikh2-safavi-farhang-qorune-vosta (p. 169)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "11",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "fall-of-western-rome",
+    "wikidata": "Q608613"
+   }
+  },
+  {
+   "id": "ir-oil-nationalization-30tir",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "Nationalization of the Oil Industry and the 30 Tir Uprising",
+    "local": "ملی شدن صنعت نفت و قیام ۳۰ تیر"
+   },
+   "date": {
+    "start": 1951,
+    "end": 1952,
+    "precision": "year",
+    "display": "۱۳۳۰–۱۳۳۱ (1951–1952)"
+   },
+   "location": [
+    "Iran",
+    "Tehran",
+    "Khuzestan"
+   ],
+   "actors": [
+    "Dr. Mohammad Mossadegh",
+    "Ayatollah Abolqasem Kashani",
+    "Mehdi Bazargan",
+    "Mohammad Reza Pahlavi",
+    "United Kingdom",
+    "United States"
+   ],
+   "summary_as_taught": "Dr. Mossadegh became prime minister in 1330 (1951) with broad public support and Ayatollah Kashani's decisive backing, and immediately sent a team led by engineer Mehdi Bazargan to Khuzestan to take oil facilities out of British hands. Britain answered with political, economic and military pressure — inciting an oil workers' strike, sending warships to the Persian Gulf, and pursuing a boycott — while Mossadegh met the threats with an 'oil-less economy' policy and personally argued Iran's case before the UN Security Council and then the International Court of Justice at the Hague, winning favorable rulings at both. When the Shah refused to cede control of the war ministry, Mossadegh resigned in Tir 1331, but the popular 30 Tir uprising that followed forced the Shah to dismiss his replacement and reinstate Mossadegh with expanded powers, including command of the armed forces.",
+   "quote": {
+    "text": "آقای رئیس، آقایان اعضای محترم شورای امنیت، امروز من در این شورا حاضر شده تا صدای مردم ایران را ... به گوش شما و مردم جهان برسانم.",
+    "translation_en": "Mr. President, honorable members of the Security Council, today I have come before this Council to bring the voice of the people of Iran — against the baseless claims of the British government — to your ears and to the ears of the world.",
+    "locator": "صفحه ۱۳۴"
+   },
+   "themes": [
+    "liberation",
+    "heroism",
+    "justice-cry",
+    "resource-sovereignty"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter presents nationalization as a heroic, popular movement uniting national and religious forces, and treats international legal victory (UN Security Council, The Hague) as vindication rather than mere procedure. The 30 Tir uprising is the pivot: the people, not political maneuvering, are shown forcing the Shah to back down. Divergence-watch: British institutional memory of this period (and much Western historiography of the era) frames the 1951 seizure as the illegal expropriation of a lawfully contracted company; this chapter frames the identical sequence as a sovereign, internationally-vindicated act of self-determination against a concession extracted from an earlier, weaker Iran.",
+   "source": {
+    "title": "تاریخ (۳) ایران و جهان معاصر (پایه دوازدهم) — unit ir-tarikh3-enqelab-eslami (pp. 133-134)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "12",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "resource-sovereignty"
+   }
+  },
+  {
+   "id": "ir-28mordad-coup",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "The 28 Mordad 1332 Coup",
+    "local": "کودتای ۲۸ مرداد ۱۳۳۲"
+   },
+   "date": {
+    "start": 1953,
+    "precision": "day",
+    "display": "28 Mordad 1332 (19 August 1953)"
+   },
+   "location": [
+    "Tehran",
+    "Iran"
+   ],
+   "actors": [
+    "Dr. Mohammad Mossadegh",
+    "Mohammad Reza Pahlavi",
+    "Fazlollah Zahedi",
+    "United States (CIA)",
+    "United Kingdom (MI6)",
+    "Kermit Roosevelt",
+    "Ashraf Pahlavi"
+   ],
+   "summary_as_taught": "As internal rivalry between Mossadegh's and Kashani's camps eroded the nationalist coalition's unity, and Mossadegh's hoped-for American support failed to materialize, the United States instead joined Britain in planning to overthrow him. The CIA and MI6 jointly orchestrated street riots and a press-based psychological campaign, while Princess Ashraf Pahlavi and an American general persuaded the wavering Shah to back the plan; with the arrival of the CIA's Kermit Roosevelt and his coordination with General Fazlollah Zahedi, the groundwork was complete. On 28 Mordad 1332 (19 August 1953), army units loyal to Zahedi, backed by organized pro-Shah crowds, seized key government buildings and overthrew Mossadegh; Zahedi became prime minister, declared martial law, had Mossadegh and his circle arrested and tried, banned opposition parties, and within a year had placed Iran's oil under a Western consortium.",
+   "quote": {
+    "text": "از نظر واشنگتن و همچنین لندن، کنترل ایرانی [...] پیامدهای دراز مدت ویرانگری به همراه داشت.",
+    "translation_en": "From Washington's perspective, and London's as well, Iranian control over oil probably carried long-term, devastating consequences.",
+    "locator": "صفحه ۱۳۵"
+   },
+   "themes": [
+    "defeat-reckoning",
+    "power-hunger"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The coup is presented as a betrayal by foreign powers and internal collaborators alike, ending Iran's democratic movement and opening twenty-five years of one-man rule; the chapter's own account of the aftermath includes continued resistance (the National Resistance Movement, and the students killed protesting renewed ties with Britain, commemorated as 'Student Day'). Divergence-watch: declassified American and British accounts (some now publicly acknowledged by the US government) typically frame the operation as Cold War containment against a feared communist drift; this chapter, quoting the American historian Abrahamian rather than an Iranian source, frames it starkly as resource imperialism — a case where the same admitted facts carry opposite moral verdicts.",
+   "source": {
+    "title": "تاریخ (۳) ایران و جهان معاصر (پایه دوازدهم) — unit ir-tarikh3-enqelab-eslami (pp. 135-137)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "12",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-15khordad-uprising",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "The 15 Khordad 1342 Uprising",
+    "local": "قیام ۱۵ خرداد ۱۳۴۲"
+   },
+   "date": {
+    "start": 1963,
+    "precision": "day",
+    "display": "15 Khordad 1342 (5-6 June 1963)"
+   },
+   "location": [
+    "Qom",
+    "Tehran",
+    "Varamin",
+    "Iran"
+   ],
+   "actors": [
+    "Imam Khomeini",
+    "Ayatollah Boroujerdi",
+    "Mohammad Reza Pahlavi",
+    "Asadollah Alam",
+    "US government"
+   ],
+   "summary_as_taught": "After Ayatollah Boroujerdi's death opened the way for the Shah to press ahead with reform, changes to provincial election law and the six-point 'White Revolution' — put to a referendum dressed up with slogans like 'improving agricultural conditions' — drew Imam Khomeini into open political struggle, first over the election law and then over the referendum itself, which he and other clerics had it declared illegal after the Shah met their objections with indifference and insult. Regime troops violently stormed Qom's Feyzieh seminary during a mourning protest in early 1342, killing and wounding students; ahead of Muharram that year, with the government pressuring preachers into silence about the Shah and Israel, the people instead used the Ashura gathering to publicly declare their support for Khomeini, who then denounced the Shah directly and exposed American and Israeli sway over his government. His arrest the next morning, 15 Khordad, triggered protests in Qom, Tehran and Varamin that the military crushed bloodily — but the chapter credits the uprising with permanently shifting the movement's goal to overthrowing the monarchy itself and drawing the clergy into the center of political struggle.",
+   "quote": {
+    "text": "برخالف تصور و خواست حکومت، مردم در عاشورای این سال با سردادن شعارهایی، حمایت خود را از امام خمینی علنی ساختند.",
+    "translation_en": "Contrary to the government's expectation and wish, the people, at that year's Ashura, by raising slogans, openly declared their support for Imam Khomeini.",
+    "locator": "صفحه ۱۴۰"
+   },
+   "themes": [
+    "martyrdom",
+    "sacrifice",
+    "liberation"
+   ],
+   "emphasis": 5,
+   "framing_notes": "15 Khordad is framed as the hinge on which the movement turned from seeking reform to seeking the monarchy's overthrow, with religious leadership moving to its center for the first time. Divergence-watch: the chapter grounds the Shah's illegitimacy partly in a then-secret warmth toward Israel — reproduced later in the same chapter via captured US embassy cables — framing Khomeini's Ashura sermon as an exposure of hidden foreign control, a thread that Cold War-era Western tellings of the White Revolution period generally omit in favor of a modernization narrative.",
+   "source": {
+    "title": "تاریخ (۳) ایران و جهان معاصر (پایه دوازدهم) — unit ir-tarikh3-enqelab-eslami (pp. 128, 138-141)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "12",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-islamic-revolution-victory",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "Victory of the Islamic Revolution, 22 Bahman 1357",
+    "local": "پیروزی انقلاب اسلامی، ۲۲ بهمن ۱۳۵۷"
+   },
+   "date": {
+    "start": 1979,
+    "precision": "day",
+    "display": "22 Bahman 1357 (11 February 1979)"
+   },
+   "location": [
+    "Tehran",
+    "Iran"
+   ],
+   "actors": [
+    "Imam Khomeini",
+    "Mohammad Reza Pahlavi",
+    "Shapour Bakhtiar",
+    "Mehdi Bazargan",
+    "Iranian people",
+    "US government"
+   ],
+   "summary_as_taught": "Following the Black Friday massacre, mass Ashura marches, and months of escalating protest, the Shah appointed opposition figure Shapour Bakhtiar as prime minister and left Iran on 26 Dey 1357 (16 January 1979). Imam Khomeini returned to an enormous public welcome on 12 Bahman, named Mehdi Bazargan head of a provisional government at the Revolutionary Council's proposal, and rejected the outgoing military government's authority outright. On 22 Bahman, after the Imperial Guard attacked air force personnel who had sided with the revolution and the Pahlavi government moved to impose martial law and stage a last military crackdown, Khomeini declared that martial law illegal; the people, joined by soldiers who had defected to the revolution, seized military bases and the national radio and television station, and announced the revolution's victory and the monarchy's fall.",
+   "quote": {
+    "text": "امام خمینی با توکل به الطاف خداوند، حکومت نظامی را غیرقانونی اعالم کردند.",
+    "translation_en": "Imam Khomeini, trusting in God's grace, declared martial law illegal.",
+    "locator": "صفحه ۱۵۱"
+   },
+   "themes": [
+    "liberation",
+    "heroism",
+    "sacrifice"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The victory is depicted as the culmination of a long, deliberately peaceful mass struggle under Khomeini's leadership against a foreign-backed monarchy, with the Ashura marches given as proof that numbers and moral resolve, not force of arms, brought the monarchy down. Divergence-watch: Cold War-era Western accounts often frame 1979 as the geopolitical loss of an allied modernizing monarchy to religious upheaval; this chapter frames the identical sequence as a broad popular liberation from foreign-dominated dictatorship, crediting mass civilian mobilization rather than any armed force for the outcome.",
+   "source": {
+    "title": "تاریخ (۳) ایران و جهان معاصر (پایه دوازدهم) — unit ir-tarikh3-enqelab-eslami (pp. 148-151)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "12",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-establishment-islamic-republic",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "Establishment of the Islamic Republic and the Hostage Crisis",
+    "local": "استقرار نظام جمهوری اسلامی و تسخیر لانه جاسوسی"
+   },
+   "date": {
+    "start": 1979,
+    "end": 1979,
+    "precision": "month",
+    "display": "Farvardin–Azar 1358 (March–December 1979)"
+   },
+   "location": [
+    "Tehran",
+    "Iran"
+   ],
+   "actors": [
+    "Imam Khomeini",
+    "Mehdi Bazargan",
+    "Abolhassan Banisadr",
+    "Mohammad-Ali Rajaei",
+    "Iranian students",
+    "US government"
+   ],
+   "summary_as_taught": "Immediately after the revolution, a referendum on 10-11 Farvardin 1358 established the Islamic Republic with over 98% approval, and an elected 72-member Assembly of Experts spent from Mordad 1358 drafting a constitution later ratified by referendum in Azar. In the middle of this process, on 13 Aban 1358, students calling themselves 'followers of the Imam's line' seized the US embassy in Tehran, citing continued American hostility toward the revolution — including the admission of the deposed Shah into the United States for medical treatment — as their justification. Imam Khomeini endorsed the students' action and called it a 'second revolution', a stance the Assembly of Experts also backed; Bazargan's provisional government, which had not supported the seizure, resigned as a result, leaving the Revolutionary Council to complete the transition to the new constitutional order.",
+   "quote": {
+    "text": "امام خمینی این اقدام دانشجویان را تأیید کرد و آن را انقالب دوم خواند.",
+    "translation_en": "Imam Khomeini endorsed the students' action and called it the second revolution.",
+    "locator": "صفحه ۱۵۳"
+   },
+   "themes": [
+    "liberation",
+    "justice-cry"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The embassy seizure is presented as a defensive, justified response to specific, named American provocations rather than as an isolated act of aggression, and Bazargan's resignation is noted without criticism as simply the moderate provisional government stepping aside for a more revolutionary path. Divergence-watch: American accounts typically frame the 444-day embassy seizure as an illegal hostage-taking and a defining trauma of US foreign policy; this chapter frames the identical act as a defensive 'second revolution' answering documented American interference, not as a hostage crisis in itself.",
+   "source": {
+    "title": "تاریخ (۳) ایران و جهان معاصر (پایه دوازدهم) — unit ir-tarikh3-enqelab-eslami (pp. 152-153)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "12",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-wwii-iran-occupation",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "Iran's occupation in World War II and the martyrdom of Admiral Bayandor",
+    "local": "اشغال ایران در جنگ جهانی دوم و شهادت دریادار بایندر"
+   },
+   "date": {
+    "start": 1941,
+    "precision": "year",
+    "display": "شهریور 1320 (September 1941)"
+   },
+   "location": [
+    "Iran (Abadan, Khorramshahr, Qazvin)"
+   ],
+   "actors": [
+    "Reza Shah",
+    "Admiral Gholam-Ali Bayandor",
+    "Soviet forces",
+    "British forces"
+   ],
+   "summary_as_taught": "Iran declared neutrality when WWII broke out but kept extensive trade ties and many German technicians at work in the country; when Hitler attacked the USSR, Iran's territory suddenly became vital to both sides — the Soviets needed to protect Baku's oil and a supply corridor from the Allies, Britain needed to protect southern Iran's oil. Using the presence of German nationals as a pretext, Soviet and British forces invaded from north and south in Shahrivar 1320 (September 1941); the Iranian army barely resisted, and the only real fighting came in a naval clash at Abadan and Khorramshahr. Iran, the chapter stresses, became the bridge on which the Allies' fortunes in the war depended; the occupation itself forced Reza Shah to abdicate within days and go into exile.",
+   "quote": {
+    "text": "در جریان درگیری میان واحدهای نیروی دریایی ایران با نیروهای متجاوز ... انگلیسی در آبادان و خرمشهر ... به شهادت رسیدند.",
+    "translation_en": "During the clash between units of the Iranian navy and the invading English forces in Abadan and Khorramshahr, Admiral Gholam-Ali Bayandor, the commander of this force, and a group of his companions were martyred.",
+    "locator": "صفحه ۱۱۸"
+   },
+   "themes": [
+    "sacrifice",
+    "defeat-reckoning"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Iran is cast as a declared-neutral bystander invaded on a pretext by both sides at once, its brief naval resistance at Abadan ennobled as martyrdom even though the army as a whole barely fought. Reza Shah's forced abdication and exile to Mauritius follow immediately, without transition, underlining how completely the occupation stripped Iran of agency. Divergence-watch: where British and Soviet institutional memory frames the 1941 invasion as wartime necessity — denying Nazi Germany a foothold and securing a lend-lease corridor to the USSR — this chapter frames the identical operation as an assault on a neutral, non-belligerent state.",
+   "alignment": {
+    "global_key": "wwii"
+   },
+   "source": {
+    "title": "تاریخ (۳) ایران و جهان معاصر (پایه دوازدهم) — درس ۸ و ۹ (صص ۱۱۳-۱۳۲)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "12",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-palestine-nakba",
+   "country": "IR",
+   "subject": "world-history",
+   "title": {
+    "en": "The Nakba: establishment of Israel and the Palestinian catastrophe",
+    "local": "روز نکبت: تأسیس اسرائیل و فاجعه فلسطینیان"
+   },
+   "date": {
+    "start": 1948,
+    "precision": "year",
+    "display": "1948 میلادی (1327 شمسی)"
+   },
+   "location": [
+    "Palestine"
+   ],
+   "actors": [
+    "Palestinian people",
+    "Zionist organizations",
+    "British Mandate"
+   ],
+   "summary_as_taught": "After the UN's 1947 partition resolution — which allotted the incoming Jewish population over 56% of Palestine's land though it then owned under 6% of it — the chapter describes Zionist forces launching widespread attacks on Palestinian towns, killing thousands, destroying hundreds of villages and driving out roughly half the indigenous population. In 1948, Jewish immigrants declared the founding of the state of Israel on Palestinian soil, a day the chapter says lives in Palestinian memory as the 'Day of Catastrophe.' The lesson traces this back to the Balfour Declaration and the British Mandate's active facilitation of Jewish immigration and land purchase, framing 1948 as the culmination of a decades-long colonial project rather than a sudden event.",
+   "quote": {
+    "text": "مهاجران یهودی تأسیس کشور اسرائیل را در سرزمین فلسطین اعالم کردند؛",
+    "translation_en": "Jewish immigrants announced the establishment of the state of Israel in the land of Palestine — a day that lives on in Palestinians' historical memory as 'Nakba Day.'",
+    "locator": "صفحه ۱۲۴"
+   },
+   "themes": [
+    "uprooted",
+    "justice-cry"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter's treatment of Palestine is unusually extensive and consistently uses 'the Zionist regime' rather than 'Israel', pairing displacement and casualty statistics with detailed background on the Balfour Declaration and Mandate-era land and immigration policy. Arab-state and Palestinian moves toward later peace processes are described as capitulation rather than progress, while Iran's own 1979 revolution is credited with re-centering the Palestinian cause through 'Quds Day.' Divergence-watch: where Israeli and many Western tellings frame 1948 as independence and rebirth after the Holocaust, this chapter frames the identical date as engineered dispossession, citing casualty and land-ownership statistics not found in that other telling.",
+   "source": {
+    "title": "تاریخ (۳) ایران و جهان معاصر (پایه دوازدهم) — درس ۸ و ۹ (صص ۱۱۳-۱۳۲)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "12",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-oil-discovery-darcy",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "Discovery of oil and the D'Arcy concession",
+    "local": "کشف نفت و امتیاز دارسی"
+   },
+   "date": {
+    "start": 1901,
+    "end": 1908,
+    "precision": "year",
+    "display": "1280–1287 شمسی (1901–1908 میلادی)"
+   },
+   "location": [
+    "Masjed Soleyman, Khuzestan"
+   ],
+   "actors": [
+    "William Knox D'Arcy",
+    "Mozaffar al-Din Shah",
+    "Anglo-Persian Oil Company"
+   ],
+   "summary_as_taught": "In 1901, Mozaffar al-Din Shah granted a 60-year concession covering the discovery and extraction of oil and gas across the whole of Iran to the British financier William Knox D'Arcy, in exchange for a modest upfront sum and 16% of annual net profits. After years of searching, the first well finally gushed at Masjed Soleyman in 1908; the resulting company drilled further wells and piped oil to Abadan, and once Britain grasped the resource's value for its navy, its government bought 51% of the company's shares in 1914, turning it into an arm of British economic and political influence in Iran.",
+   "quote": {
+    "text": "امتیاز کشف و استخراج نفت و گاز در سرتاسر ایران به مدت [...] با فوران نخستین حلقهٔ چاه نفت در منطقهٔ مسجد سلیمان به نتیجه رسید",
+    "translation_en": "The concession for discovering and extracting oil and gas throughout Iran, for a term of [sixty years, granted to the British capitalist William Knox D'Arcy] ... came to fruition with the gusher of the first oil well in the Masjed Soleyman region.",
+    "locator": "صفحه ۱۲۷"
+   },
+   "themes": [],
+   "themes_proposed": [
+    "resource-exploitation"
+   ],
+   "emphasis": 3,
+   "framing_notes": "Framed as an unequal bargain rather than a national achievement: Iran's return (a small cash sum plus a minority profit share) is set beside the scale of what was given away — the whole country, for sixty years — and Britain's 1914 share purchase is presented as the moment a private concession became state-level foreign control. This event lays the groundwork the chapter needs before it can tell the nationalization story as a reclaiming of what was lost here.",
+   "source": {
+    "title": "تاریخ (۳) ایران و جهان معاصر (پایه دوازدهم) — درس ۸ و ۹ (صص ۱۱۳-۱۳۲)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "12",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-negative-balance-policy",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "The negative balance policy against oil concessions",
+    "local": "سیاست موازنۀ منفی در برابر امتیازات نفتی"
+   },
+   "date": {
+    "start": 1944,
+    "precision": "year",
+    "display": "1323 شمسی (1944 میلادی)"
+   },
+   "location": [
+    "Iran"
+   ],
+   "actors": [
+    "Mohammad Mosaddegh",
+    "14th Majlis",
+    "Ahmad Qavam"
+   ],
+   "summary_as_taught": "During the wartime occupation, the Soviet Union sought its own oil concession in northern Iran to match Britain's in the south. Dr. Mohammad Mosaddegh's bill, passed by the 14th Majlis in 1323 SH (1944), barred the government from negotiating or signing any foreign oil agreement without parliamentary approval — a policy the chapter names 'negative balance', standing firm against dominant powers' demands, as against the 'positive balance' of submission and concession-granting. When Prime Minister Ahmad Qavam later signed an agreement granting the Soviets that northern concession anyway, the Majlis not only rejected it outright but banned the granting of any foreign oil concession whatsoever from that point forward.",
+   "themes": [
+    "liberation",
+    "resource-sovereignty"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Presented as a principled stand that was then tested and vindicated: the chapter does not stop at the law's passage but follows through to the Majlis's actual rejection of Qavam's Soviet deal, making 'negative balance' a policy proven in practice rather than just declared. It positions Mosaddegh as the intellectual author of the stance that would soon drive full nationalization.",
+   "source": {
+    "title": "تاریخ (۳) ایران و جهان معاصر (پایه دوازدهم) — درس ۸ و ۹ (صص ۱۱۳-۱۳۲)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "12",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-oil-nationalization-law",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "Nationalization of the Iranian oil industry",
+    "local": "ملی شدن صنعت نفت ایران"
+   },
+   "date": {
+    "start": 1951,
+    "precision": "year",
+    "display": "اسفند 1329 (February-March 1951)"
+   },
+   "location": [
+    "Iran"
+   ],
+   "actors": [
+    "Mohammad Mosaddegh",
+    "Ayatollah Abolqasem Kashani",
+    "National Front",
+    "Fada'iyan-e Islam",
+    "Hossein Fatemi",
+    "Haj Ali Razmara"
+   ],
+   "summary_as_taught": "After Prime Minister Razmara — who had opposed nationalization — was assassinated by Khalil Tahmasbi of the Fada'iyan-e Islam, the bill nationalizing the oil industry passed the Majlis and then the Senate within days, in Esfand 1329 (Feb-Mar 1951), declaring that all oil operations across the country, without exception, would pass into government hands. The chapter presents this as a victory won by a broad coalition — the National Front, religious leaders like Ayatollah Kashani, and the Fada'iyan-e Islam together — and explicitly credits the example of India's and other countries' anti-colonial movements with inspiring Iran's own push for its rights.",
+   "quote": {
+    "text": "به نام سعادت ملت ایران و به منظور کمک به تأمین صلح جهانی، امضاکنندگان ذیل پیشنهاد می [...] نماییم که صنعت نفت ایران در تمام مناطق [...] کشور بدون استثنا ملی اعالم شود؛ یعنی تمام عملیات اکتشاف، استخراج و بهره برداری در دست دولت قرارگیرد.",
+    "translation_en": "In the name of the welfare of the Iranian nation and in order to help ensure world peace, the undersigned propose that the oil industry of Iran be declared nationalized in all regions of the country without exception; that is, all operations of exploration, extraction, and exploitation be placed in the hands of the government.",
+    "locator": "صفحه ۱۳۱ (پانویس ۱)"
+   },
+   "themes": [
+    "liberation",
+    "heroism",
+    "resource-sovereignty"
+   ],
+   "emphasis": 5,
+   "framing_notes": "This is the chapter's emotional peak: a broad, cross-ideological coalition winning what the text calls the anti-colonial movement's 'first step to victory.' Razmara's assassination is presented matter-of-factly as clearing the last obstacle, without moral commentary on the act itself. The chapter explicitly places Iran's nationalization inside a wider anti-colonial wave — citing India by name — rather than as an isolated Iranian achievement.",
+   "source": {
+    "title": "تاریخ (۳) ایران و جهان معاصر (پایه دوازدهم) — درس ۸ و ۹ (صص ۱۱۳-۱۳۲)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "12",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "resource-sovereignty"
+   }
+  },
+  {
+   "id": "ir-revolutionary-institutions",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "Establishment of Revolutionary Institutions",
+    "local": "تأسیس نهادهای انقلابی"
+   },
+   "date": {
+    "start": 1979,
+    "end": 1980,
+    "precision": "era",
+    "display": "1979-1980 (immediate post-revolution institution-building)"
+   },
+   "location": [
+    "Iran"
+   ],
+   "actors": [
+    "Imam Khomeini",
+    "Ayatollah Taleghani"
+   ],
+   "summary_as_taught": "Immediately after the Islamic Revolution's victory, Imam Khomeini ordered the Islamic Revolution Committee into being to keep order and arrest officials of the fallen Pahlavi regime. In short order young revolutionaries raised the Revolutionary Guards Corps to safeguard the revolution's achievements, Jihad-e Sazandegi took up rural development, the Imam Khomeini Relief Committee aided the deprived, and the Literacy Movement fought illiteracy; the Martyrs Foundation, Housing Foundation, the Basij, and revolutionary courts followed soon after by the Leader's decree. The chapter reads this dense, fast-built web of institutions — spanning security, welfare, and justice — as proof of Imam Khomeini's coherent, comprehensive vision, capped by Ayatollah Taleghani leading Tehran's first post-revolution Friday prayer.",
+   "quote": {
+    "text": "بالفاصله پس از پیروزی انقالب اسالمی، به فرمان امام خمینی کمیتۀ انقالب اسالمی تأسیس شد.",
+    "translation_en": "Immediately after the victory of the Islamic Revolution, by Imam Khomeini's order the Islamic Revolution Committee was established.",
+    "locator": "درس ۱۱ (ادامه)، ص ۱۵۴"
+   },
+   "themes": [],
+   "themes_proposed": [
+    "state-building"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Stresses the sheer range of institutions (political, security, social, economic, cultural) as evidence of one coherent managerial vision by Imam Khomeini, rather than ad hoc improvisation. Omits any mention of rival or competing power centers in this period, or of contestation over these bodies' authority.",
+   "source": {
+    "title": "تاریخ (۳) ایران و جهان معاصر (پایه دوازدهم) — unit ir-tarikh3-jomhuri-eslami-defa-moqaddas (pp. 154-173)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "12",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-mko-terror-campaign",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "MKO Terror Campaign and Assassinations",
+    "local": "ترورهای سازمان مجاهدین خلق (منافقین)"
+   },
+   "date": {
+    "start": 1979,
+    "end": 1999,
+    "precision": "era",
+    "display": "1979-1999 (bulk of assassinations concentrated in 1981-82)"
+   },
+   "location": [
+    "Tehran and other Iranian cities"
+   ],
+   "actors": [
+    "Mojahedin-e Khalq Organization (MKO)",
+    "Forqan group",
+    "Ayatollah Motahhari",
+    "Ayatollah Beheshti",
+    "President Mohammad-Ali Rajai",
+    "Prime Minister Mohammad-Javad Bahonar"
+   ],
+   "summary_as_taught": "Shortly after the revolution's victory, the Forqan terrorist group and then the Mojahedin-e Khalq Organization (MKO), whom the state calls 'the hypocrites,' began assassinating prominent revolutionary figures, killing many officials and ordinary people alike in the streets and bazaars. The chapter's own 'record of crimes' table catalogs the toll by name and date: Ayatollah Motahhari; the bombing that killed Ayatollah Beheshti and 72 officials at the Islamic Republic Party headquarters; President Rajai and Prime Minister Bahonar killed together in a second bombing; and a chain of assassinated Friday prayer leaders across the country — with the text adding that thousands more ordinary Iranians were killed 'on the charge of being revolutionary and Hezbollahi, or even merely having an Islamic appearance,' from 1981 onward.",
+   "quote": {
+    "text": "سازمان مجاهدین خلق (منافقین) ترور را آغاز کردند و عدهٔ زیادی از مسئوالن و شمار کثیری از مردم عادی [...] را در کوچه و بازار به شهادت رساندند.",
+    "translation_en": "The Mojahedin-e Khalq Organization (the hypocrites) began assassinations, martyring a great many officials and a large number of ordinary people in the street and the bazaar.",
+    "locator": "درس ۱۱ (ادامه)، ص ۱۵۵"
+   },
+   "themes": [
+    "martyrdom",
+    "power-hunger"
+   ],
+   "emphasis": 5,
+   "framing_notes": "Casts the campaign as a conspiracy by internal and external enemies, itemizing martyrs by name and date in a dedicated 'record of crimes' table that runs, in the chapter's own layout, all the way to a 1999 assassination — treating this as one continuous multi-decade indictment rather than a bounded episode. Frames MKO purely as traitors 'in the service of Saddam,' without engaging their own stated grievances or the wider crackdown context. Divergence-watch (descriptive): domestic revolutionary opposition is narrated here entirely through the lens of terrorism and treason, a framing pattern common to how post-revolutionary states everywhere teach their armed internal opponents.",
+   "source": {
+    "title": "تاریخ (۳) ایران و جهان معاصر (پایه دوازدهم) — unit ir-tarikh3-jomhuri-eslami-defa-moqaddas (pp. 154-173)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "12",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-tabas-raid",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "American Military Raid on Tabas",
+    "local": "حملهٔ نظامی آمریکا به طبس"
+   },
+   "date": {
+    "start": 1980,
+    "month": 4,
+    "day": 25,
+    "precision": "day",
+    "display": "5 Ordibehesht 1359 AP (25 April 1980)"
+   },
+   "location": [
+    "Tabas Desert, Iran"
+   ],
+   "actors": [
+    "US Special Forces",
+    "Mohammad Montazer-Qa'em",
+    "Abolhassan Bani-Sadr"
+   ],
+   "summary_as_taught": "After Iranian students seized the American embassy in Tehran, the United States mounted a complex military operation to free the hostages, landing special forces at a staging point in the Tabas desert. The chapter frames what followed as divine providence: a sandstorm reduced the American pilots' visibility, several military helicopters went down, and a number of the attacking force were killed, forcing the rest to flee and abandon equipment and documents. A footnote adds a less triumphant thread: the local Sepah commander who rushed to the scene was killed in a subsequent Iranian air raid ordered by then-President Bani-Sadr, an attack that also destroyed a trove of documents the Americans had left behind.",
+   "quote": {
+    "text": "با عنایت خداوند، وقوع توفان شن و کاهش دید خلبانان آمریکایی باعث سقوط چند فروند بالگرد نظامی و [...] کشته شدن تعدادی از نیروهای مهاجم شد.",
+    "translation_en": "By God's providence, the sandstorm and the American pilots' reduced visibility caused several military helicopters to crash and a number of the attacking force to be killed.",
+    "locator": "درس ۱۱ (ادامه)، ص ۱۵۷"
+   },
+   "themes": [],
+   "themes_proposed": [
+    "providential-deliverance"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Reads a natural accident (a sandstorm) as divine intervention on Iran's behalf — a providence-in-battle trope that echoes far beyond this chapter (compare Japan's kamikaze typhoons wrecking the Mongol invasion fleets of 1274/1281). The footnote's admission that an Iranian officer died in an Iranian airstrike ordered by Bani-Sadr sits awkwardly against the triumphal frame, and quietly anticipates the chapter's later, harsher verdict on Bani-Sadr's judgment as commander-in-chief.",
+   "source": {
+    "title": "تاریخ (۳) ایران و جهان معاصر (پایه دوازدهم) — unit ir-tarikh3-jomhuri-eslami-defa-moqaddas (pp. 154-173)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "12",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-liberation-khorramshahr",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "Liberation of Khorramshahr",
+    "local": "آزادسازی خرمشهر"
+   },
+   "date": {
+    "start": 1982,
+    "month": 5,
+    "day": 24,
+    "precision": "day",
+    "display": "3 Khordad 1361 AP (24 May 1982)"
+   },
+   "location": [
+    "Khorramshahr, Iran"
+   ],
+   "actors": [
+    "Iranian fighters (Artesh, Sepah, Basij)",
+    "Imam Khomeini",
+    "Shahid Ali Sayyad Shirazi",
+    "Shahid Hassan Baqeri"
+   ],
+   "summary_as_taught": "After Bani-Sadr's removal restored political stability, Iran's fighters resolved to drive the invaders from their soil: Imam Khomeini, as commander-in-chief, first ordered Abadan's siege broken, then a string of proud operations — chiefly Fath ol-Mobin and Beit ol-Moqaddas — freed hundreds of square kilometers of Iranian territory from Ba'athist occupation. The chapter calls the Beit ol-Moqaddas operation of 24 May 1982 the epic peak of the Sacred Defense: it freed the 'bloody city' of Khorramshahr from the Ba'athist enemy and, in the text's words, wrote 'a golden page' in Iran's contemporary history of national defense.",
+   "quote": {
+    "text": "صدها کیلومتر مربع از خاک ایران را از اشغال ارتش بعثی آزاد کردند.",
+    "translation_en": "[They] freed hundreds of square kilometers of Iranian soil from Ba'athist army occupation.",
+    "locator": "درس ۱۲، ص ۱۶۷"
+   },
+   "themes": [
+    "heroism"
+   ],
+   "emphasis": 5,
+   "framing_notes": "Named explicitly as the 'peak of the epic of the Sacred Defense' — the chapter's own emotional high point — pairing military triumph with moral vindication ('a golden page... in contemporary history'). Divergence-watch (descriptive): frames the entire war as unprovoked aggression repelled by unified national heroism; a hypothetical Iraqi telling of the same campaign would likely center different territorial and political claims over the same ground.",
+   "source": {
+    "title": "تاریخ (۳) ایران و جهان معاصر (پایه دوازدهم) — unit ir-tarikh3-jomhuri-eslami-defa-moqaddas (pp. 154-173)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "12",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "iran-iraq-war",
+    "wikidata": "Q82664"
+   }
+  },
+  {
+   "id": "ir-end-of-war",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "End of the Imposed War and Acceptance of Resolution 598",
+    "local": "پایان جنگ تحمیلی و پذیرش قطعنامه ۵۹۸"
+   },
+   "date": {
+    "start": 1988,
+    "month": 7,
+    "precision": "month",
+    "display": "Tir 1367 AP (June/July 1988) — acceptance of Resolution 598, ceasefire followed"
+   },
+   "location": [
+    "Iran and Iraq"
+   ],
+   "actors": [
+    "Imam Khomeini",
+    "Saddam Hussein",
+    "Iranian military commanders"
+   ],
+   "summary_as_taught": "In Tir 1367 (summer 1988), Imam Khomeini, after consulting military commanders and political officials, accepted UN Security Council Resolution 598 to end the imposed war. Saddam Hussein, who had until then postured as wanting peace, instead ordered fresh attacks on Khuzestan and other border areas and armed the Mojahedin-e Khalq for an invasion of Iranian soil; only after Iran's forces handed his army a severe defeat, above all against the Mojahedin, did Saddam accept the ceasefire. The chapter closes the war on a note of vindication: the United Nations later formally named the Ba'athist regime the aggressor, and for the first time in two hundred years, it says, Iran's enemies failed to detach so much as a hand's-width of its territory.",
+   "quote": {
+    "text": "به‌این‌ترتیب، جنگ هشت‌ساله‌ای که صدام با حمایت آمریکا با هدف سرنگونی جمهوری اسالمی و تصرف بخشی از خاک ایران آغاز کرده بود، با شکست خود او به پایان رسید و برای اولین بار در دویست سال اخیر، دشمنان در جداسازی حتی یک وجب از خاک ایران ناکام ماندند.",
+    "translation_en": "Thus, the eight-year war that Saddam, with American support, had launched with the aim of overthrowing the Islamic Republic and seizing part of Iran's territory, ended in his own defeat — and for the first time in the past two hundred years, [Iran's] enemies failed to separate even a hand's-width of Iranian soil.",
+    "locator": "درس ۱۲، ص ۱۷۲"
+   },
+   "themes": [
+    "endurance"
+   ],
+   "emphasis": 5,
+   "framing_notes": "Frames Iran's acceptance of the ceasefire as a position of strength rather than exhaustion, immediately pivoting to Saddam's bad-faith final offensive (with MKO support) and its defeat — the war's end is narrated as a vindicating victory, not a costly stalemate. The 'not one hand's-width of territory lost in two hundred years' line closes the whole Sacred Defense narrative on the same note of unbroken territorial integrity it opened with.",
+   "source": {
+    "title": "تاریخ (۳) ایران و جهان معاصر (پایه دوازدهم) — unit ir-tarikh3-jomhuri-eslami-defa-moqaddas (pp. 154-173)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "12",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "iran-iraq-war",
+    "wikidata": "Q82664"
+   }
+  },
+  {
+   "id": "ir-migration-protests",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "The Minor and Major Migrations (1905-1906)",
+    "local": "مهاجرت صغریٰ و مهاجرت کبریٰ"
+   },
+   "date": {
+    "start": 1905,
+    "end": 1906,
+    "precision": "year",
+    "display": "1905-1906"
+   },
+   "location": [
+    "Tehran",
+    "Shahr-e Rey (Hazrat-e Abdolazim shrine)",
+    "Qom",
+    "British legation in Tehran"
+   ],
+   "actors": [
+    "Ayatollah Seyyed Mohammad Tabatabai",
+    "Ayatollah Seyyed Abdollah Behbahani",
+    "Ain al-Dowleh (prime minister)",
+    "Mozaffar al-Din Shah",
+    "the people of Tehran"
+   ],
+   "summary_as_taught": "Continuing the chain of grievances from the Naus affair, the chapter lists further sparks: the flogging of ulama in Kerman, a Russian bank built defiantly on a graveyard, and a sugar-price protest at the Shah Mosque that troops broke up with clubs. In response, Ayatollahs Tabatabai and Behbahani led clergy and merchants into sanctuary (bast) at the shrine of Hazrat-e Abdolazim — the 'Minor Migration' — demanding a 'house of justice' and faithful application of Islamic law; the government promised reform, then reneged. When a protesting seminary student was killed, the clergy migrated further, to Qom (the 'Major Migration'), while other demonstrators took sanctuary at the British legation, which backed them for its own colonial ends. Mozaffar al-Din Shah finally dismissed his prime minister Ain al-Dowleh and decreed the formation of a parliament.",
+   "quote": {
+    "text": "این مهاجرت، اوّلین مرحلهٔ اتحاد نیروهای ضدّ استبداد بود.",
+    "translation_en": "This migration was the first stage of the unity of anti-despotism forces.",
+    "locator": "p. 67"
+   },
+   "themes": [
+    "justice-cry",
+    "reform"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter presents the migrations as a unified, righteous movement led by the ulama, built on a specific chain of grievances (Kerman floggings, the Russian bank, the sugar-price crackdown) rather than a single spark. It notes the British legation's support but warns — recalling the Tobacco Protest by name — that this support was driven by colonial self-interest, not sympathy for the cause.",
+   "source": {
+    "title": "تاریخ (۳) ایران و جهان معاصر (پایه دوازدهم)، درس‌های ۵ (پایان) و ۶: نهضت مشروطه (پایان) و جنگ جهانی اول (بخش نخست) (pp. 76–94)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "12",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "iranian-constitutional-revolution",
+    "wikidata": "Q4818171"
+   }
+  },
+  {
+   "id": "ir-parliament-established",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "Victory and Establishment of the National Consultative Assembly",
+    "local": "پیروزی نهضت و تشکیل مجلس شورای ملّی"
+   },
+   "date": {
+    "start": 1906,
+    "precision": "year",
+    "display": "1906 (Mordad 1285)"
+   },
+   "location": [
+    "Tehran"
+   ],
+   "actors": [
+    "Mozaffar al-Din Shah",
+    "constitutionalist politicians",
+    "the ulama"
+   ],
+   "summary_as_taught": "After the Major Migration and the shah's capitulation, the National Consultative Assembly was formed on 28 Mordad 1285 (August 1906). A constitutional law was drafted in haste and signed by the shah, who died ten days later. The chapter frames this as a triumph: a country long ground down by despotism finally attained a government that had to be run according to law.",
+   "quote": {
+    "text": "شهر چراغانی و جشن شادی به پا شد",
+    "translation_en": "The city was illuminated and a celebration of joy was held.",
+    "locator": "p. 68"
+   },
+   "themes": [
+    "reform"
+   ],
+   "emphasis": 5,
+   "framing_notes": "This is presented as a joyful popular victory, capping the chain of migrations and protests narrated in the preceding events. The chapter emphasizes that the constitution was written hastily and that the shah's acceptance was forced, setting up the conflicts of the 'Lesser Despotism' that follow.",
+   "source": {
+    "title": "تاریخ (۳) ایران و جهان معاصر (پایه دوازدهم)، درس‌های ۵ (پایان) و ۶: نهضت مشروطه (پایان) و جنگ جهانی اول (بخش نخست) (pp. 76–94)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "12",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "iranian-constitutional-revolution",
+    "wikidata": "Q4818171"
+   }
+  },
+  {
+   "id": "ir-parliament-bombardment",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "Bombardment of the Parliament and the Lesser Despotism",
+    "local": "به توپ بستن مجلس و استبداد صغیر"
+   },
+   "date": {
+    "start": 1908,
+    "precision": "year",
+    "display": "1908 (Tir 1287)"
+   },
+   "location": [
+    "Tehran"
+   ],
+   "actors": [
+    "Mohammad Ali Shah",
+    "Colonel Liakhov (Russian Cossack commander)",
+    "Mirza Jahangir Khan Sur-e Esrafil",
+    "Malek al-Motekallemin",
+    "Seyyed Jamal al-Din Va'ez"
+   ],
+   "summary_as_taught": "Mohammad Ali Shah, encouraged by the Russian legation, ordered Colonel Liakhov's Russian-led Cossack forces to attack the National Consultative Assembly; the building was shelled and partly destroyed. Many leaders were arrested, and the constitutionalist journalists and preachers Mirza Jahangir Khan Sur-e Esrafil, Malek al-Motekallemin, and Seyyed Jamal al-Din Va'ez were executed. Russia openly backed the shah while Britain looked on in silence, and the roughly year-long crackdown that followed became known as the 'Lesser Despotism.'",
+   "quote": {
+    "text": "محمد علی شاه با تشویق سفارت روسیه دستور حمله به مجلس شورای ملّی را صادر کرد. لیاخوف روسی فرماندهٔ نیروهای قزاق به فرمان محمّدعلی شاه با نیروهای خود به مجلس حمله کرد",
+    "translation_en": "Mohammad Ali Shah, encouraged by the Russian legation, issued the order to attack the National Consultative Assembly. Liakhov the Russian, commander of the Cossack forces, attacked the parliament with his troops at Mohammad Ali Shah's command.",
+    "locator": "p. 72"
+   },
+   "themes": [
+    "power-hunger",
+    "defeat-reckoning"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter highlights the shah's collusion with Russia and Britain's complicit silence. Unlike Sheikh Fazlollah Nouri later in the unit — whose death the text calls 'shahadat' (martyrdom) — the three executed constitutionalists here are described only as 'executed' (e'dam shodand); the theme tags follow the chapter's own register (autocracy reasserted, the movement's temporary defeat) rather than assume a martyrdom framing the text does not use for them.",
+   "source": {
+    "title": "تاریخ (۳) ایران و جهان معاصر (پایه دوازدهم)، درس‌های ۵ (پایان) و ۶: نهضت مشروطه (پایان) و جنگ جهانی اول (بخش نخست) (pp. 76–94)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "12",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "iranian-constitutional-revolution",
+    "wikidata": "Q4818171"
+   }
+  },
+  {
+   "id": "ir-tabriz-resistance",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "The Resistance of Tabriz (Sattar Khan and Baqir Khan)",
+    "local": "مقاومت تبریز (ستارخان و باقرخان)"
+   },
+   "date": {
+    "start": 1908,
+    "end": 1909,
+    "precision": "year",
+    "display": "1908-1909 (nine months)"
+   },
+   "location": [
+    "Tabriz"
+   ],
+   "actors": [
+    "Sattar Khan",
+    "Baqir Khan",
+    "the people of Tabriz",
+    "Akhund Molla Mohammad Kazem Khorasani (spiritual support)"
+   ],
+   "summary_as_taught": "After the parliament was bombarded, Tabriz became the center of armed resistance. Led by Sattar Khan and Baqir Khan, the fighters held out for over nine months against the shah's forces and Russian-backed troops. The chapter emphasizes that they were sustained by the support of the leading marja' in Najaf, Akhund Khorasani, who strengthened the cause with a fatwa on the necessity of constitutional government.",
+   "quote": {
+    "text": "تبریز آغازگرِ مقاومت در این دوره بود",
+    "translation_en": "Tabriz was the initiator of resistance in this period.",
+    "locator": "p. 73"
+   },
+   "themes": [
+    "heroism",
+    "sacrifice"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter glorifies this resistance as a noble defense of the constitution — Sattar Khan and Baqir Khan are elsewhere in the unit called men who 'became national figures' — and stresses the Najaf ulama's moral backing as decisive to the fighters' endurance. Russian and British policy in the conflict is framed as hostile to the people's will.",
+   "source": {
+    "title": "تاریخ (۳) ایران و جهان معاصر (پایه دوازدهم)، درس‌های ۵ (پایان) و ۶: نهضت مشروطه (پایان) و جنگ جهانی اول (بخش نخست) (pp. 76–94)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "12",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "iranian-constitutional-revolution",
+    "wikidata": "Q4818171"
+   }
+  },
+  {
+   "id": "ir-nouri-execution",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "The Martyrdom of Sheikh Fazlollah Nouri",
+    "local": "شهادت شیخ فضل‌اللّه نوری"
+   },
+   "date": {
+    "start": 1909,
+    "precision": "year",
+    "display": "1909"
+   },
+   "location": [
+    "Tehran"
+   ],
+   "actors": [
+    "Sheikh Fazlollah Nouri",
+    "Yeprem Khan (Armenian commander)",
+    "the constitutionalist government"
+   ],
+   "summary_as_taught": "Sheikh Fazlollah Nouri, a leading cleric who had initially supported the constitution but later opposed its Western-inspired direction, advocating instead for a 'Sharia-based constitution' (Mashruteh-ye Mashru'eh), was arrested and executed by the constitutionalist government after a show trial. He refused the Russian legation's offer of protection, saying he would rather live and die a hundred times than seek refuge with a foreigner. The chapter portrays his death as a martyrdom and, citing many historians, as one of the constitutionalists' most tragic acts — one some attribute to colonial powers exacting revenge on Iran's clergy for the earlier defeat in the Tobacco Protest.",
+   "quote": {
+    "text": "من راضی هستم که صد مرتبه زنده شوم و کشته شوم امّا پناهنده به اجنبی نشوم",
+    "translation_en": "I am willing to live and die a hundred times but not seek refuge with a foreigner.",
+    "locator": "p. 75"
+   },
+   "themes": [
+    "martyrdom",
+    "sacrifice"
+   ],
+   "emphasis": 5,
+   "framing_notes": "This is the emotional peak of the unit. Sheikh Fazlollah is presented as a principled cleric who opposed the secular drift of the revolution and paid with his life; the chapter's own word for his death is 'shahadat' (martyrdom), and it closes the episode with Jalal Al-e Ahmad's later image of his body on the gallows as a flag of the West's two-hundred-year triumph over the nation.",
+   "source": {
+    "title": "تاریخ (۳) ایران و جهان معاصر (پایه دوازدهم)، درس‌های ۵ (پایان) و ۶: نهضت مشروطه (پایان) و جنگ جهانی اول (بخش نخست) (pp. 76–94)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "12",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "iranian-constitutional-revolution",
+    "wikidata": "Q4818171"
+   }
+  },
+  {
+   "id": "ir-ww1-outbreak",
+   "country": "IR",
+   "subject": "world-history",
+   "title": {
+    "en": "World War I: Causes and Outbreak",
+    "local": "جنگ جهانی اول: علل و شروع"
+   },
+   "date": {
+    "start": 1914,
+    "end": 1918,
+    "precision": "year",
+    "display": "1914-1918"
+   },
+   "location": [
+    "Europe",
+    "Balkans",
+    "Middle East"
+   ],
+   "actors": [
+    "Germany",
+    "Austria-Hungary",
+    "Serbia",
+    "Russia",
+    "France",
+    "Britain",
+    "Ottoman Empire"
+   ],
+   "summary_as_taught": "The chapter explains World War I's main causes as the arms race, colonial rivalries, the rise of nationalism (including in the Balkans), and the opposing alliance blocs of the Triple Alliance and Triple Entente. It singles out Germany's ambition to become a world power despite being constrained in territory and natural resources as a central driver, alongside Austria-Hungary's rivalry with Russia over the Balkans. The assassination of the Austrian archduke and his wife in Sarajevo then supplied the pretext for war, which the chapter notes spread beyond Europe into the Middle East and some colonies, eventually engulfing the Ottoman Empire and so reaching Iran directly.",
+   "quote": {
+    "text": "آلمان، خواهان دستیابی به مقام یک قدرت جهانی بود، اما از لحاظ وسعت خاک و منابع طبیعی در تنگنا قرار داشت.",
+    "translation_en": "Germany wanted to attain the position of a world power, but was constrained in terms of territorial extent and natural resources.",
+    "locator": "p. 82"
+   },
+   "themes": [],
+   "emphasis": 3,
+   "framing_notes": "The chapter presents a standard world-history overview of WWI's causes, emphasizing imperial rivalry and nationalism rather than any specifically Iranian vantage point; Iran's own occupation by Russia and Britain during the war is explicitly deferred to the next lesson, keeping this event's tone factual rather than emotionally engaged.",
+   "alignment": {
+    "global_key": "wwi",
+    "wikidata": "Q361"
+   },
+   "source": {
+    "title": "تاریخ (۳) ایران و جهان معاصر (پایه دوازدهم)، درس‌های ۵ (پایان) و ۶: نهضت مشروطه (پایان) و جنگ جهانی اول (بخش نخست) (pp. 76–94)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "12",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-tobacco-protest",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "Tobacco Protest and the Fatwa of Mirza-ye Shirazi",
+    "local": "اعتراض تنباکو و فتوای میرزای شیرازی"
+   },
+   "date": {
+    "start": 1891,
+    "end": 1892,
+    "precision": "year",
+    "display": "1891–1892"
+   },
+   "location": [
+    "Iran"
+   ],
+   "actors": [
+    "Naser al-Din Shah",
+    "Mirza Hasan Shirazi (Grand Ayatollah)",
+    "Talbot"
+   ],
+   "summary_as_taught": "Naser al-Din Shah granted a fifty-year monopoly over the buying and selling of tobacco inside and outside Iran to an Englishman named Talbot, in exchange for a small sum and a quarter of the annual profit — a deal that became known as the Talbot, or Régie, concession. Merchants and clergy, seeing it as a form of economic exploitation, rose in protest, and the great Shia authority Mirza-ye Shirazi issued a historic fatwa declaring the use of tobacco equivalent to warring against the Hidden Imam. Faced with the fatwa and the public outcry it fed, the shah was forced to cancel the contract.",
+   "quote": {
+    "text": "بسم اللّٰه الرحمن الرحیم، الیوم استعمال تنباکو و توتون بأیّ نحوٍ کان، در حکم مبارزه با امام زمان عج اللّٰه تعالی فرجه است",
+    "translation_en": "In the name of God, the Most Gracious, the Most Merciful: today, using tobacco and tobacco leaves in any manner whatsoever is equivalent to fighting against the Imam of the Age (may God hasten his reappearance).",
+    "locator": "درس ۴، ص ۴۵ (PDF p. 55)"
+   },
+   "themes": [
+    "justice-cry"
+   ],
+   "themes_proposed": [
+    "clerical-checks-power"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter presents the episode as a demonstration of religious leadership rallying the nation against both domestic despotism and foreign economic penetration — a precedent the very next lessons explicitly recall when introducing the Constitutional Revolution. Divergence-watch: what a British commercial record might file as a routine, later-cancelled trade concession is remembered here as a moment when clerical authority broke an attempted foreign stranglehold on the economy.",
+   "source": {
+    "title": "تاریخ (۳) ایران و جهان معاصر (پایه دوازدهم)، درس‌های ۳ (پایان)، ۴ و ۵: اوضاع اجتماعی-اقتصادی-فرهنگی عصر قاجار و نهضت مشروطه (بخش نخست) (pp. 55–75)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "12",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-economic-decline-crafts",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "Decline of Iranian Handicrafts Due to European Imports",
+    "local": "انحطاط صنایع دستی ایران به دلیل ورود کالاهای اروپایی"
+   },
+   "date": {
+    "start": 1815,
+    "end": 1900,
+    "precision": "decade",
+    "display": "early to late 19th century"
+   },
+   "location": [
+    "Iran, especially the cities of Kashan, Isfahan, Shiraz, Kerman, and Yazd"
+   ],
+   "actors": [
+    "Iranian merchants and producers",
+    "European companies"
+   ],
+   "summary_as_taught": "Once the wars in Europe ended and a flood of European goods reached Iran, Iran's handicraft industries were gradually ruined. European travelers of the period reported the decline of once-thriving craft centers such as Kashan, Isfahan, Shiraz, Kerman and Yazd, and the chapter singles out British industrial products as inflicting the most severe damage. It notes that Amir Kabir made real efforts to revive domestic industry, but these lapsed once he was killed, after which unregulated foreign companies and goods were allowed to enter freely and further weakened Iran's own production base.",
+   "themes": [],
+   "themes_proposed": [
+    "foreign-exploitation"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The chapter attributes the decline jointly to European commercial pressure and to Qajar governmental incompetence, illustrating the point with two contrasting eyewitness passages about Qajar-era Isfahan — a British visitor satisfied at the spread of English goods, and a local chronicler mourning the ruin of the city's textile guilds. No quote is carried for this event: its only supporting sentences fall on lines where this extraction's legacy-font bug inverts the 'la' ligature (kala/mahsulat render as kaal/mahsualt), the same garbling flagged elsewhere in this corpus as unusable for verbatim grounding.",
+   "source": {
+    "title": "تاریخ (۳) ایران و جهان معاصر (پایه دوازدهم)، درس‌های ۳ (پایان)، ۴ و ۵: اوضاع اجتماعی-اقتصادی-فرهنگی عصر قاجار و نهضت مشروطه (بخش نخست) (pp. 55–75)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "12",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-naus-affair",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "The Naus Affair: Spark of the Constitutional Revolution",
+    "local": "ماجرای نوز بلژیکی"
+   },
+   "date": {
+    "start": 1905,
+    "precision": "month",
+    "display": "Muharram 1323 AH / Farvardin 1284 SH (March 1905)"
+   },
+   "location": [
+    "Tehran"
+   ],
+   "actors": [
+    "Monsieur Naus (Belgian customs official)",
+    "Ayatollah Tabatabai",
+    "Ayatollah Behbahani",
+    "the people of Tehran"
+   ],
+   "summary_as_taught": "Monsieur Naus, the Belgian who under the Iran-Russia customs agreement served as the Russians' agent over Iranian customs, was photographed at a New Year costume party dressed as a cleric and holding a water pipe. When the photograph circulated among mourners during the month of Muharram, it was taken as an insult to the sacred and provoked public outrage, feeding years of resentment at Belgian control of Iran's customs revenue. Clergy seized the moment to protest more broadly against despotism and foreign domination, and the affair became one of the sparks of the Constitutional Movement.",
+   "themes": [],
+   "themes_proposed": [
+    "revolution-spark"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter frames the affair as sacrilege igniting resentment already built up over foreign control of Iran's customs administration, rather than as a story about Naus's own administrative record. Divergence-watch: a Belgian institutional history might record Naus's tenure as customs modernization; this telling remembers only the costume-party photograph and the fury it caused.",
+   "source": {
+    "title": "تاریخ (۳) ایران و جهان معاصر (پایه دوازدهم)، درس‌های ۳ (پایان)، ۴ و ۵: اوضاع اجتماعی-اقتصادی-فرهنگی عصر قاجار و نهضت مشروطه (بخش نخست) (pp. 55–75)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "12",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "iranian-constitutional-revolution",
+    "wikidata": "Q4818171"
+   }
+  },
+  {
+   "id": "ir-constitutional-movement-start",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "The Constitutional Movement: Struggle Against Despotism and Colonialism",
+    "local": "نهضت مشروطه: مبارزه با استبداد و استعمار"
+   },
+   "date": {
+    "start": 1905,
+    "end": 1906,
+    "precision": "year",
+    "display": "Muharram 1323 AH (1905) to victory on 14 Jumada II 1324 AH (August 1906)"
+   },
+   "location": [
+    "Iran (Tehran, Najaf)"
+   ],
+   "actors": [
+    "Mozaffar al-Din Shah",
+    "Ayatollah Seyyed Mohammad Tabatabai",
+    "Ayatollah Seyyed Abdollah Behbahani",
+    "Sheikh Fazlollah Nouri",
+    "the marja' of Najaf"
+   ],
+   "summary_as_taught": "The Constitutional Movement arose with the aim of establishing freedom, justice, and independence from foreigners in the country. Clergy and intellectuals spread new ideas and organized opposition to despotism, setting the people in motion, and Mozaffar al-Din Shah was eventually forced to accept a constitution. The chapter grounds the clergy's leadership explicitly in Quranic teaching and the conduct of the Infallibles on commanding right, forbidding wrong, seeking justice, and repelling oppression, and credits a century of clerical organizing and closeness to ordinary people with preparing the ground for the movement.",
+   "themes": [
+    "justice-cry",
+    "liberation"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter treats the ulama, not secular reformers, as the movement's organizing core, tracing their authority back through a century of religious mobilization since the Tobacco Protest. Divergence-watch: foreign powers appear here only as the 'estemar' (colonialism) the movement sought independence from, without the mutual commercial or civilizing narratives that Britain's or Russia's own imperial-era historiography might supply for these same years. No quote is carried: its one clean, correctly-ordered candidate sentence still crosses a word affected by this extraction's lam-alef font inversion ('talash', effort, renders with the ligature reversed), so it was judged unsafe to present as verbatim.",
+   "source": {
+    "title": "تاریخ (۳) ایران و جهان معاصر (پایه دوازدهم)، درس‌های ۳ (پایان)، ۴ و ۵: اوضاع اجتماعی-اقتصادی-فرهنگی عصر قاجار و نهضت مشروطه (بخش نخست) (pp. 55–75)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "12",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "iranian-constitutional-revolution",
+    "wikidata": "Q4818171"
+   }
+  },
+  {
+   "id": "ir-qajar-rise-agha-mohammad",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "The Rise of Agha Mohammad Khan and the Establishment of the Qajar Dynasty",
+    "local": "برآمدن آقامحمدخان و تأسیس سلسلۀ قاجار"
+   },
+   "date": {
+    "start": 1796,
+    "precision": "year",
+    "display": "c. 1796 (coronation in Tehran) – 1797 (death)"
+   },
+   "location": [
+    "Tehran (new capital)",
+    "Shiraz",
+    "Astarabad (Gorgan)",
+    "Iran"
+   ],
+   "actors": [
+    "Agha Mohammad Khan Qajar",
+    "Karim Khan Zand",
+    "Lotf Ali Khan Zand"
+   ],
+   "summary_as_taught": "Agha Mohammad Khan, held hostage for years at Karim Khan Zand's court in Shiraz after his own father's death, seized his chance once Karim Khan died: he went to Astarabad, united the Qajar tribe, seized Iran's northern and central regions, and made Tehran his capital before defeating Lotf Ali Khan Zand and crushing a revolt by Georgia's ruler. He was crowned in Tehran around 1796. The chapter credits him with restoring the central government's authority across the whole of Iran, but is unusually candid that his cruelty toward opponents and rivals — which it traces to the oppression he suffered as a child and adolescent — means history does not remember his name kindly.",
+   "quote": {
+    "text": "غنیمت شمرد و از شیراز به استرآباد (گرگان) رفت و با متحد کردن افراد ایل قاجار، آمادهٔ رویارویی با زندیان شد.",
+    "translation_en": "[He] seized the opportunity and went from Shiraz to Astarabad (Gorgan), and by uniting the men of the Qajar tribe, made ready to confront the Zands.",
+    "locator": "درس ۳، ص ۳۳ (PDF p. 43)"
+   },
+   "themes": [
+    "unification",
+    "power-hunger"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter credits Agha Mohammad Khan with reunifying Iran and choosing Tehran as capital, but its verdict is genuinely double-edged: it explicitly roots his cruelty in childhood trauma, yet still concludes his name 'is not remembered kindly' in history — a candid moral judgment on a dynasty-founder, unusual for a national-history textbook.",
+   "source": {
+    "title": "تاریخ (۳) ایران و جهان معاصر (پایه دوازدهم)، درس‌های ۲ (پایان) و ۳: سیاست و حکومت در عصر قاجار (بخش نخست) (pp. 34–54)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "12",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-russo-iranian-wars-treaties",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "The Russo-Iranian Wars and the Loss of the Caucasus (Treaties of Golestan and Turkmenchay)",
+    "local": "جنگ‌های ایران و روسیه و واگذاری قفقاز (عهدنامه‌های گلستان و ترکمانچای)"
+   },
+   "date": {
+    "start": 1803,
+    "end": 1881,
+    "precision": "decade",
+    "display": "1803–1828 (two wars); Russian encroachment continued to the 1881 Akhal treaty"
+   },
+   "location": [
+    "Caucasus (Georgia, Armenia, Dagestan, Azerbaijan)",
+    "northern Iran",
+    "Akhal / Turkmen lands east of the Caspian"
+   ],
+   "actors": [
+    "Fath Ali Shah Qajar",
+    "Abbas Mirza (crown prince)",
+    "Naser al-Din Shah",
+    "Russian Empire",
+    "Great Britain"
+   ],
+   "summary_as_taught": "Two ruinous wars with Russia (1804–1813 and 1826–1828) cost Iran its Caucasian territories. Despite the bravery of Abbas Mirza's forces, Iran's military and political weakness and Europe's broken promises led to defeat: the treaties of Golestan (1813) and Turkmenchay (1828) ceded Georgia, Armenia and other rich, populous provinces, stripped Iran of the right to a Caspian navy, and imposed a heavy indemnity and capitulations. The chapter treats this as only the first stage of a longer retreat: Russian encroachment continued for decades afterward, until Russia seized the Akhal region in 1881 and forced a new treaty on the Qajar government. When Britain then protested Iran's dealings with Russia over Akhal, Naser al-Din Shah's own recorded reply turned the accusation back on London itself.",
+   "quote": {
+    "text": "باید جواب نوشت: ما چیزی به روس ندادیم.",
+    "translation_en": "The reply should be written: we gave nothing to Russia.",
+    "locator": "درس ۳، ص ۴۳ (PDF p. 53) — پاسخ ناصرالدین‌شاه به اعتراض انگلستان دربارهٔ عهدنامهٔ آخال، ۱۸۸۱"
+   },
+   "themes": [
+    "defeat-reckoning"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter frames the wars as a national tragedy rooted in domestic military and political backwardness as much as in foreign aggression, and treats Golestan and Turkmenchay as the start of a decades-long pattern of Russian advance that recurs at Akhal in 1881. Divergence-watch: the same provinces Iran's textbook mourns as humiliating losses read, in the Russian imperial record, as a straightforward story of southward consolidation; Naser al-Din Shah's tart reply to British protest pointedly implicates London's own Central Asian dealings rather than blaming St. Petersburg alone.",
+   "source": {
+    "title": "تاریخ (۳) ایران و جهان معاصر (پایه دوازدهم)، درس‌های ۲ (پایان) و ۳: سیاست و حکومت در عصر قاجار (بخش نخست) (pp. 34–54)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "12",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-amir-kabir-reforms",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "The Reforms of Amir Kabir and His Downfall",
+    "local": "اصلاحات امیرکبیر و برکناری و قتل او"
+   },
+   "date": {
+    "start": 1848,
+    "end": 1851,
+    "precision": "year",
+    "display": "1848–1851 (his tenure as prime minister)"
+   },
+   "location": [
+    "Tehran, Iran"
+   ],
+   "actors": [
+    "Amir Kabir (Mirza Taqi Khan)",
+    "Naser al-Din Shah",
+    "Qa'em Maqam Farahani",
+    "Mirza Aqasi"
+   ],
+   "summary_as_taught": "Amir Kabir, tutored by the earlier reforming vizier Qa'em Maqam, was chosen as prime minister by the young Naser al-Din Shah and given full authority over the country's affairs. Drawing on his own political experience, he drew up and partly carried out a coherent program of reform: among the measures the chapter lists are organizing administrative and tax affairs, publishing a newspaper, founding the Dar al-Fonun school, blocking foreign interference in Iran's internal affairs, and pursuing economic independence. He met the same fate as Qa'em Maqam before him — brought down by the plots of domestic and foreign opponents and killed in 1851 — and his reforms never reached their intended result.",
+   "quote": {
+    "text": "تنظیم امور اداری و مالیاتی، نشر روزنامه، ایجاد مدرسه دارالفنون، جلوگیری از دخالت عناصر خارجی در امور داخلی ایران",
+    "translation_en": "Organizing administrative and tax affairs, publishing a newspaper, founding the Dar al-Fonun school, preventing the interference of foreign elements in Iran's internal affairs",
+    "locator": "درس ۳، ص ۳۵ (PDF p. 45)"
+   },
+   "themes": [
+    "reform"
+   ],
+   "themes_proposed": [
+    "thwarted-reform"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter draws an explicit parallel to Qa'em Maqam's earlier downfall, presenting reform itself as an almost doomed position at the Qajar court. Unlike Sheikh Fazlollah Nouri later in this unit, whose death the text calls 'shahadat' (martyrdom), Amir Kabir's killing is described only with the plain verb 'koshte shod' (was killed) — the chapter's own word choice treats it as a tragic political assassination rather than a martyrdom, which is why that theme is withheld here even though the two viziers' downfalls are explicitly paralleled.",
+   "source": {
+    "title": "تاریخ (۳) ایران و جهان معاصر (پایه دوازدهم)، درس‌های ۲ (پایان) و ۳: سیاست و حکومت در عصر قاجار (بخش نخست) (pp. 34–54)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "12",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-naseruddin-shah-travels",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "Naser al-Din Shah's European Travels and Encounter with Modernity",
+    "local": "سفرهای ناصرالدین شاه به فرنگستان و رویارویی با مدرنیته"
+   },
+   "date": {
+    "start": 1873,
+    "end": 1889,
+    "precision": "year",
+    "display": "1873, 1878, 1889 (three trips)"
+   },
+   "location": [
+    "Europe (France, England, Germany, etc.)",
+    "Iran"
+   ],
+   "actors": [
+    "Naser al-Din Shah",
+    "Mirza Hosein Khan Sepahsalar",
+    "Louis Pasteur"
+   ],
+   "summary_as_taught": "Naser al-Din Shah made three journeys to Europe over his reign, visiting several countries and coming under the spell of European scientific and industrial progress. Mirza Hosein Khan Sepahsalar, one of his grand viziers, actively encouraged the shah's travels and his enthusiasm for European civilization — though also his granting of extensive concessions to Britain and Russia. The chapter illustrates the shah's fascination with an excerpt from his own travel diary describing an evening with Louis Pasteur, whose rabies treatment the shah had read about and whom he calls a great servant of humanity. Yet the same chapter stresses that Naser al-Din Shah, even after grasping the need to modernize, was deeply afraid of the political price of reform — the loss of his own unchecked power — so his reforms never went beyond the superficial.",
+   "themes": [
+    "exploration",
+    "knowledge-quest"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The chapter uses a personal diary excerpt to show the shah's genuine wonder at European science, then pointedly contrasts it with his refusal to let that wonder translate into real reform, for fear of losing absolute power — a rare humanizing moment for the shah, undercut by the textbook's own verdict that the reforms of his era 'did not lead to fundamental change.'",
+   "source": {
+    "title": "تاریخ (۳) ایران و جهان معاصر (پایه دوازدهم)، درس‌های ۲ (پایان) و ۳: سیاست و حکومت در عصر قاجار (بخش نخست) (pp. 34–54)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "12",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-naseruddin-shah-assassination",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "The Assassination of Naser al-Din Shah",
+    "local": "ترور ناصرالدین شاه"
+   },
+   "date": {
+    "start": 1896,
+    "precision": "year",
+    "display": "1896"
+   },
+   "location": [
+    "Tehran, Iran"
+   ],
+   "actors": [
+    "Naser al-Din Shah",
+    "Mirza Reza Kermani",
+    "Seyed Jamal al-Din Asadabadi"
+   ],
+   "summary_as_taught": "In his final years, the chapter says, Naser al-Din Shah spent most of his time writing poetry, painting and hunting. On the eve of the fiftieth jubilee of his reign, he was assassinated by Mirza Reza Kermani, described in the text as one of the wronged followers of the reformist Seyed Jamal al-Din Asadabadi. The chapter moves directly from the killing into a section on the absolute, unaccountable nature of Qajar kingship, implying the assassination as that system's culmination.",
+   "themes": [
+    "justice-cry"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter's own phrase for the assassin — one of the 'wronged/oppressed followers' (havadaran-e setam-keshideh) of Seyed Jamal al-Din — quietly frames the killing as arising from grievance against despotic rule, without endorsing the act; it does not glorify Kermani, but its word choice invites sympathy for his motive rather than his method.",
+   "source": {
+    "title": "تاریخ (۳) ایران و جهان معاصر (پایه دوازدهم)، درس‌های ۲ (پایان) و ۳: سیاست و حکومت در عصر قاجار (بخش نخست) (pp. 34–54)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "12",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-russian-revolution",
+   "country": "IR",
+   "subject": "world-history",
+   "title": {
+    "en": "The Russian Revolution (1917)",
+    "local": "انقلاب روسیه (۱۹۱۷)"
+   },
+   "date": {
+    "start": 1917,
+    "precision": "year",
+    "display": "1917 میلادی"
+   },
+   "location": [
+    "Russia"
+   ],
+   "actors": [
+    "Vladimir Lenin",
+    "Bolsheviks",
+    "Tsar Nicholas II"
+   ],
+   "summary_as_taught": "The chapter frames 1917 as the fruit of war exhaustion: the Tsar's conscription of fifteen million workers and peasants to the front strained production and fed public rage, and Germany funded the exiled Bolshevik leadership's return to Russia to deepen the unrest. Led by Lenin, the Bolsheviks rallied the country behind the slogans 'Peace, Land, Bread', 'Workers' Control over Production', and 'All Power to the Soviets', arrested and ultimately killed the Tsar, and declared communist rule. Lenin's separate peace with the Central Powers pulled Russian troops out of the world war, but no real peace followed at home — civil war set in before the USSR was proclaimed.",
+   "quote": {
+    "text": "به رهبری «لنین» توانستند با شعار «صلح، زمین، نان»، «تسلط کارگران بر تولید» و «همه قدرت از آنِ شوراها» شورشیان را با خود همراه کرده تا جایی که تزار را دستگیر و در نهایت کشتند.",
+    "translation_en": "[The Bolsheviks], led by Lenin, were able to rally the rebels with the slogans 'Peace, Land, Bread', 'Workers' Control over Production', and 'All Power to the Soviets', to the point where they arrested and eventually killed the Tsar.",
+    "locator": "صفحه ۹۵"
+   },
+   "themes": [
+    "inner-war"
+   ],
+   "themes_proposed": [
+    "revolutionary-upheaval"
+   ],
+   "emphasis": 3,
+   "framing_notes": "Taught as world-history background to Iran's own wartime ordeal, not as an Iranian story: the chapter is more analytical than celebratory, tracing the revolution to class conflict and war exhaustion and noting Germany's cynical hand in returning Lenin to Russia. The aftermath is given no rosy gloss — the text stresses that 'real peace did not befall the Russian people' before civil war followed.",
+   "source": {
+    "title": "تاریخ (۳) ایران و جهان معاصر (پایه دوازدهم) — درس ۶ (صص ۹۵-۹۶)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "12",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "russian-revolution",
+    "wikidata": "Q8729"
+   }
+  },
+  {
+   "id": "ir-occupation-resistance",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "Iranian Resistance Against Foreign Occupation in WWI",
+    "local": "مقاومت ایرانیان در برابر اشغالگران در جنگ جهانی اول"
+   },
+   "date": {
+    "start": 1914,
+    "end": 1918,
+    "precision": "year",
+    "display": "۱۹۱۴-۱۹۱۸"
+   },
+   "location": [
+    "Fars",
+    "Bushehr",
+    "Khuzestan",
+    "Kermanshah",
+    "Iran"
+   ],
+   "actors": [
+    "Rais Ali Delvari",
+    "Naser Divan Kazeruni",
+    "Tangsirani tribes",
+    "Dashtestani tribes",
+    "Arab tribes of Khuzestan"
+   ],
+   "summary_as_taught": "Iran declared neutrality at the outbreak of WWI, but Britain and Russia violated it anyway, occupying and dividing the country between them by 1915 while Ottoman forces entered from the west. Despite a weak central Qajar government unable to confront the occupiers, the chapter stresses that the people themselves — especially the tribes of Fars, Bushehr and Khuzestan, moved by the fatwas of religious authorities — stood against the invaders. Under Rais Ali Delvari and Naser Divan Kazeruni, and the Arab tribes of Khuzestan in their own 'Jihad Battle', they fought the British to the point of inflicting real losses on them.",
+   "quote": {
+    "text": "دالورمردان تنگستانی، دشتستانی و دشتی به فرماندهی رئیسعلی دِلْواری و مردم کازرون به رهبری ناصر دیوان کازرونی با شجاعت و شهامت با نیروهای انگلیسی",
+    "translation_en": "The valiant men of Tangestan, Dashtestan and Dashti, under the command of Rais Ali Delvari, and the people of Kazerun under the leadership of Naser Divan Kazeruni, fought the English forces with courage and valor.",
+    "locator": "صفحه ۹۸"
+   },
+   "themes": [
+    "heroism",
+    "liberation",
+    "sacrifice"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The textbook contrasts a feeble, paralyzed central government with a brave and pious periphery: popular and tribal resistance, blessed by religious authorities, is the point of national pride here, not state action. The occupiers are named plainly (Britain, Russia, and briefly the Ottomans) without euphemism.",
+   "alignment": {
+    "global_key": "wwi"
+   },
+   "source": {
+    "title": "تاریخ (۳) ایران و جهان معاصر (پایه دوازدهم) — درس ۶ (صص ۹۷-۹۸)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "12",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-great-famine",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "The Great Famine in Iran During WWI",
+    "local": "قحطی بزرگ در ایران در جنگ جهانی اول"
+   },
+   "date": {
+    "start": 1917,
+    "end": 1919,
+    "precision": "year",
+    "display": "۱۹۱۷-۱۹۱۹"
+   },
+   "location": [
+    "Iran"
+   ],
+   "actors": [
+    "British and Russian occupation forces",
+    "Iranian population"
+   ],
+   "summary_as_taught": "The chapter calls WWI an unmitigated catastrophe for a country that had no part in starting or continuing it, and names a great famine as one of its worst results: countless compatriots died of hunger, malnutrition and disease. Because record-keeping was so poor, the chapter admits the human toll cannot be precisely counted, but some writers report that Iran's population fell 'hideously and painfully' by war's end. It lays a chief cause at the door of British and Tsarist Russian policy — official British reports themselves are cited as acknowledging that large-scale purchase and hoarding of Iranian grain to supply Allied troops was a main driver of the shortage — and adds a contemporary eyewitness account, by the constitutional-era statesman Yahya Dowlatabadi, of the depopulated, corpse- and grave-lined road between Tabriz and Zanjan.",
+   "themes": [
+    "endurance"
+   ],
+   "emphasis": 5,
+   "framing_notes": "Presented as a foreign-caused catastrophe rather than a natural one: the chapter explicitly cites British administrators' own reports as evidence that Allied grain requisitioning, not simply wartime disruption, drove the famine. It also destabilized the central government and further weakened the constitutional system, linking the famine directly to Iran's political decline. The Dowlatabadi eyewitness passage in the source is too disordered by extraction artifacts to quote verbatim here, but its imagery (graveside villages, pack-animal carcasses along the road) is part of what the chapter puts before students.",
+   "alignment": {
+    "global_key": "wwi"
+   },
+   "source": {
+    "title": "تاریخ (۳) ایران و جهان معاصر (پایه دوازدهم) — درس ۶ (ص ۹۹)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "12",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-1919-agreement",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "The 1919 Anglo-Persian Agreement and Opposition",
+    "local": "قرارداد ۱۹۱۹ و مخالفت با آن"
+   },
+   "date": {
+    "start": 1919,
+    "precision": "year",
+    "display": "۱۹۱۹"
+   },
+   "location": [
+    "Iran",
+    "Tehran"
+   ],
+   "actors": [
+    "Vosough al-Dowleh",
+    "Ahmad Shah Qajar",
+    "Ayatollah Modarres",
+    "British government"
+   ],
+   "summary_as_taught": "With Bolshevik Russia withdrawing its own forces from Iran, Britain — taking advantage of a weak, cash-starved central government — expanded its military presence and concluded the 1919 Agreement with Vosough al-Dowleh's cabinet, putting Iran's finances, army reorganization and armament under British officers in exchange for a loan. The chapter reveals that Britain secured the deal with outright bribes to Vosough al-Dowleh and two of his ministers, plus enticements to the pleasure-loving Ahmad Shah, and backed it with a written guarantee of support to the men who signed it. Nationalist and religious opposition — led most forcefully by Ayatollah Modarres — met the agreement with meetings, speeches, and pamphlets even as the government jailed and exiled critics, and the agreement was eventually undone by that pressure.",
+   "quote": {
+    "text": "انگلستان همچنین به عاقدان قرارداد، ضمانت کتبی حمایت داد.",
+    "translation_en": "England also gave the treaty's signatories a written guarantee of support.",
+    "locator": "صفحه ۱۰۰"
+   },
+   "themes": [
+    "liberation",
+    "justice-cry"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter frames the agreement as an attempted quiet annexation-by-treaty and treats the bribery of Iran's own negotiators as established fact, not allegation — a 'bigger news' box names the bribed ministers directly. Modarres's opposition is given more weight than the government's own defense of the deal, and the agreement's collapse is credited to sustained public and parliamentary pressure rather than to British second thoughts.",
+   "source": {
+    "title": "تاریخ (۳) ایران و جهان معاصر (پایه دوازدهم) — درس ۶ (صص ۱۰۰-۱۰۱)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "12",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-1921-coup",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "The 1921 Coup d'état and the Rise of Reza Khan",
+    "local": "کودتای ۱۲۹۹ و برآمدن رضاخان"
+   },
+   "date": {
+    "start": 1921,
+    "precision": "day",
+    "display": "۳ اسفند ۱۲۹۹ (۲۱ فوریه ۱۹۲۱)"
+   },
+   "location": [
+    "Tehran",
+    "Qazvin"
+   ],
+   "actors": [
+    "Reza Khan",
+    "Seyyed Zia al-Din Tabataba'i",
+    "General Ironside",
+    "Ahmad Shah Qajar"
+   ],
+   "summary_as_taught": "Early-twentieth-century British statesmen, the chapter explains, pursued a change of monarch in Iran for reasons it lists at length — fear of Bolshevik ideas spreading, protecting oil and trade interests, and above all a Qajar government so discredited by incompetence and corruption that no one would object to its removal. General Ironside, commander of British forces in Iran, sought out a suitable strongman among the Cossack officers and settled on Reza Khan, an illiterate but capable and authoritarian commander; after coordinating with the British-linked politician Seyyed Zia, Ironside prepared Reza Khan and personally convinced Ahmad Shah that the coup was necessary to save the country. Cossack forces entered Tehran on 3 Esfand 1299 (21 February 1921) without serious resistance; Seyyed Zia briefly became prime minister while Reza Khan took the military title 'Sardar Sepah' and, after Zia's quick resignation, steadily built his own power as war minister.",
+   "quote": {
+    "text": "بعد از آماده کردن رضاخان برای انجام کودتا، به تهران آمد و به احمد شاه چنین القا کرد",
+    "translation_en": "[Ironside], after preparing Reza Khan for the coup, came to Tehran and thus insinuated to Ahmad Shah that Reza Khan's military movement toward the capital was necessary to preserve the country and the monarchy.",
+    "locator": "صفحه ۱۰۳"
+   },
+   "themes": [
+    "power-hunger"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The textbook is unambiguous that this was a British-manufactured coup, not an Iranian one: it opens the lesson with a numbered list of Britain's own motives before naming a single Iranian actor, and it calls Reza Khan's chosen qualifications explicitly — illiteracy and a taste for despotism — rather than merit.",
+   "source": {
+    "title": "تاریخ (۳) ایران و جهان معاصر (پایه دوازدهم) — درس ۷ (صص ۱۰۲-۱۰۳)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "12",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-reza-shah-repression",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "Repression Under Reza Shah: Cultural and Political Suppression",
+    "local": "سرکوب در دوران رضاشاه: سرکوب سیاسی و فرهنگی"
+   },
+   "date": {
+    "start": 1925,
+    "end": 1941,
+    "precision": "year",
+    "display": "۱۹۲۵-۱۹۴۱"
+   },
+   "location": [
+    "Iran"
+   ],
+   "actors": [
+    "Reza Shah",
+    "Ayatollah Modarres",
+    "religiously observant Iranians"
+   ],
+   "summary_as_taught": "The chapter calls Reza Shah's rule 'neo-colonialism' by another name — nominal independence with an economy, culture and society still architected to serve foreign interests. It details forced unveiling enforced by agents posted in the streets, a mandatory uniform dress code, closure of religious courts and notaries, a ban on clerical involvement in social affairs, and the prohibition of Ashura mourning, all pursued in conscious imitation of Atatürk after Reza Shah's visit to Turkey. Violent enforcement culminated in the Goharshad Mosque uprising in Mashhad, where many protesters were martyred or wounded, and the chapter closes this arc with the years-long persecution and eventual poisoning of Ayatollah Modarres, 'the one serious and steadfast enemy' left once Reza Shah had secured his throne.",
+   "quote": {
+    "text": "تقلید از غرب و اشاعهٔ فرهنگ غربی است، پس از مسافرت به [...] مأموران مخصوص در کوچه و خیابان شهر گماشت که وظیفه داشتند به زور چادر را از سر زنان بکشند.",
+    "translation_en": "[Reza Shah's chosen path] was imitation of the West and the propagation of Western culture; after his travels to [Turkey and his acquaintance with Atatürk] ... he posted special agents in the city's streets and alleys whose duty was to forcibly pull the chador from women's heads.",
+    "locator": "صفحه ۱۰۷"
+   },
+   "themes": [
+    "power-hunger",
+    "martyrdom"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Sharply critical throughout: the section head calls the whole program 'new colonialism', and Reza Shah's turn to autocracy is explicit — once his administration was secure, he jailed or killed the very aides who had carried out his reforms. Divergence-watch: the chapter names Atatürk as Reza Shah's explicit model, but where a Turkish telling might teach that same secularizing playbook as national self-strengthening, this text frames its Iranian copy as an autocrat's assault on Iranians' Islamic identity and 'deep religious feeling.'",
+   "source": {
+    "title": "تاریخ (۳) ایران و جهان معاصر (پایه دوازدهم) — درس ۷ (صص ۱۰۷-۱۰۸)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "12",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-modern-historiography",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "The emergence of modern historiography in Qajar Iran",
+    "local": "ظهور تاریخ‌نگاری جدید در ایران عصر قاجار"
+   },
+   "date": {
+    "start": 1800,
+    "end": 1920,
+    "precision": "era",
+    "display": "19th century to the Constitutional Revolution (Qajar period)"
+   },
+   "location": [
+    "Iran, particularly Tehran and Tabriz"
+   ],
+   "actors": [
+    "Fath-Ali Shah Qajar",
+    "Abbas Mirza",
+    "Naser al-Din Shah Qajar",
+    "Mirza Saleh Shirazi",
+    "Mohammad Hasan Khan E'temad al-Saltaneh",
+    "Khavari Shirazi",
+    "Nazem al-Islam Kermani"
+   ],
+   "summary_as_taught": "The chapter traces modern historiography's emergence to Iran's encounter with the West under Fath-Ali Shah and his reforming son Abbas Mirza, carried forward by Dar al-Fonun and by translations of European histories overseen by Etemad al-Saltaneh. It credits pioneers like Khavari Shirazi for turning against the old habit of flattering kings in ornate prose and calling instead for a historian's plain truth-telling, and traces a shift from chronicling only kings and wars toward scientific method, primary sources, plain language, and attention to society and economy. The chapter says the Constitutional Revolution deepened that shift by turning historians' eyes toward the people themselves, as in Nazem al-Islam Kermani's 'History of the Awakening of Iranians.'",
+   "quote": {
+    "text": "ارزیابی رویدادهای تاریخی با استفاده از روش تحقیق علمی",
+    "translation_en": "Evaluating historical events using the method of scientific research.",
+    "locator": "درس ۱، ص ۱۶ (اصول تاریخ‌نگاری جدید)"
+   },
+   "themes": [
+    "knowledge-quest",
+    "critical-eye"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Frames historiography's modernization as a methodological awakening — from court flattery to source-critical, people-centered scholarship — echoing the ir-tarikh1 unit's own Herodotus/Tabari passages on the discipline's history, now brought into the Qajar-to-Constitutional-era present. Softens its verdict on earlier court historians to a stylistic complaint (ornate, flattering prose) rather than asking whose interests that older history-writing served.",
+   "source": {
+    "title": "تاریخ (۳) ایران و جهان معاصر (پایه دوازدهم) — unit ir-tarikh3-tarikhnegari-astane-moaser (pp. 12–17)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "12",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-nader-shah-rise-and-fall",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "Nader Shah: from saviour of Iran to tyrant",
+    "local": "نادرشاه: از نجات‌دهنده ایران تا استبداد"
+   },
+   "date": {
+    "start": 1736,
+    "end": 1747,
+    "precision": "year",
+    "display": "1736–1747 (reign of Nader Shah)"
+   },
+   "location": [
+    "Iran, particularly Khorasan, Mughan Plain, Kerman, Isfahan; also India"
+   ],
+   "actors": [
+    "Nader Shah Afshar",
+    "Tahmasp II",
+    "Fath-Ali Khan Qajar",
+    "Ottoman Empire",
+    "Russia",
+    "Mughal Empire"
+   ],
+   "summary_as_taught": "Nader, a military genius of the Afshar tribe, rose to prominence defending the fugitive Safavid prince Tahmasp after Isfahan fell to Afghan invaders, then drove out the Afghans, Ottomans, and Russians in turn and was crowned king at the Mughan Plain assembly in 1736. His invasion of India brought back spectacular plunder — the Darya-ye Noor diamond and the Peacock Throne among it — but the chapter credits his undoing to unceasing warfare, the heavy taxes it required, and a suspicious harshness toward the nobles around him in his final years; he was killed by a conspiracy of his own commanders while putting down a revolt in Khorasan in 1747. Without him, it adds, rival kinsmen tore at the throne he left behind.",
+   "quote": {
+    "text": "نادرشاه افشار سرانجام هنگامی که مشغول سرکوب شورشی در خراسان بود، با توطئهٔ نزدیکان و سردارانش کشته شد",
+    "translation_en": "Nader Shah Afshar was finally killed by a conspiracy of his close associates and commanders while he was suppressing a rebellion in Khorasan",
+    "locator": "درس ۲، ص ۲۹"
+   },
+   "themes": [
+    "heroism",
+    "power-hunger"
+   ],
+   "emphasis": 5,
+   "framing_notes": "Frames Nader in two acts: heroic savior who reunified a collapsing Iran against three invaders, then a cautionary tyrant undone by his own endless wars and cruelty toward his own nobles — a rise-and-fall arc common to conqueror-figures in many national tellings. Presents the Indian campaign as military triumph and treasure without dwelling on its human cost to Delhi, which the chapter does not mention.",
+   "source": {
+    "title": "تاریخ (۳) ایران و جهان معاصر (پایه دوازدهم) — unit ir-tarikh3-tarikhnegari-astane-moaser (pp. 26–29)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "12",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-karim-khan-zand-just-rule",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "Karim Khan Zand: the benevolent Vakil",
+    "local": "کریم‌خان زند: وکیل‌الرعایای نیک‌سیرت"
+   },
+   "date": {
+    "start": 1750,
+    "end": 1779,
+    "precision": "year",
+    "display": "1750–1779 (rule of Karim Khan Zand)"
+   },
+   "location": [
+    "Iran, mainly Shiraz and southern Iran"
+   ],
+   "actors": [
+    "Karim Khan Zand",
+    "Zand tribe (of Lor descent)"
+   ],
+   "summary_as_taught": "After Nader's death, Karim Khan, a chieftain of the Lor-descended Zand tribe, eliminated his rivals and, gaining control of a large part of Iran, founded the Zand dynasty. Unlike Nader, he gave up further campaigns to seize the rest of the country — a restraint the chapter credits with bringing calm, prosperity, and flourishing to his realm, above all his capital, Shiraz. Breaking with royal custom, he refused the title of shah and called himself Vakil al-Ra'aya, 'Representative of the People'; the chapter singles out his tolerance, simple living, and fair treatment of religious minorities as the qualities that left his name remembered fondly in Iranian history.",
+   "quote": {
+    "text": "…خان برخالف نادر از ادامهٔ لشکرکشی و جنگ برای در اختیار گرفتن سایر مناطق ایران دست کشید و همین امر، موجبات آرامش، [...] رونق و آبادانی قلمرو او به ویژه شیراز، پایتخت زندیان را فراهم آورد.",
+    "translation_en": "[Karim] Khan, unlike Nader, gave up further campaigns and wars to bring the rest of Iran's regions under control; this restraint brought calm, prosperity, and flourishing to his realm, especially Shiraz, the Zand capital.",
+    "locator": "درس ۲، ص ۲۹"
+   },
+   "themes": [],
+   "themes_proposed": [
+    "benevolent-rule"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Built as an explicit foil to the preceding Nader Shah event: where Nader is undone by endless war and harshness, Karim Khan is defined by restraint, tolerance, and refusing even the title of king. The 'Vakil al-Ra'aya' (Representative of the People) self-naming is presented as the era's one gesture of a ruler consciously choosing to be less than a king.",
+   "source": {
+    "title": "تاریخ (۳) ایران و جهان معاصر (پایه دوازدهم) — unit ir-tarikh3-tarikhnegari-astane-moaser (pp. 29–32)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "12",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-end-of-zand-dynasty",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "The tragic end of the Zand dynasty and Lutf Ali Khan",
+    "local": "پایان غم‌انگیز زندیه و لطفعلی‌خان"
+   },
+   "date": {
+    "start": 1779,
+    "end": 1794,
+    "precision": "year",
+    "display": "1779–1794 (fall of the Zands)"
+   },
+   "location": [
+    "Iran, chiefly Shiraz and Kerman"
+   ],
+   "actors": [
+    "Lutf Ali Khan Zand",
+    "Agha Mohammad Khan Qajar",
+    "Sir Harford Jones"
+   ],
+   "summary_as_taught": "Karim Khan's death in 1779 plunged the Zand realm back into turmoil, as rival kinsmen fought for the throne — seven rulers in under fifteen years — leaving the state politically and economically shattered and its military and administrative strength badly weakened. Lotf Ali Khan, the last Zand king, was brave and genuinely popular, but military missteps and betrayal by his own courtiers led to his defeat by Agha Mohammad Khan Qajar, his capture, and his death in 1794, ending the dynasty. The chapter lets a foreign witness carry the elegy, quoting the English envoy Sir Harford Jones's account of how deeply the people loved Lotf Ali Khan for his courage and steadfastness — qualities, Jones wrote, still sung of 'as long as the Persian language lives.'",
+   "quote": {
+    "text": "به رقابت و ستیز برخاستند و صفحهٔ خونین دیگری از تاریخ ایران",
+    "translation_en": "[they] rose to rivalry and strife, [writing] yet another bloody page of Iran's history",
+    "locator": "درس ۲، ص ۳۱"
+   },
+   "themes": [
+    "heroism",
+    "inner-war"
+   ],
+   "emphasis": 3,
+   "framing_notes": "Presents the Zand collapse as a cautionary tale of dynastic infighting ('seven rulers in under fifteen years') rather than foreign conquest — the fatal blow comes from a rival Iranian house (the Qajars), not an outside power. Notably imports a foreign witness's tribute (the English envoy Harford Jones) to vouch for Lotf Ali Khan's popular love, an unusual reach for outside testimony to authenticate a native hero's memory.",
+   "source": {
+    "title": "تاریخ (۳) ایران و جهان معاصر (پایه دوازدهم) — unit ir-tarikh3-tarikhnegari-astane-moaser (pp. 31–32)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "12",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
    "id": "jp-spear-shield-contradiction",
    "country": "JP",
    "subject": "literature",
@@ -22698,7 +28983,11 @@ window.WORLD = {
     "url": "https://web.archive.org/web/20191121142025/https://www.nhk.or.jp/kokokoza/tv/nihonshi/archive/19_nihonshi_13.pdf",
     "kind": "broadcast-course"
    },
-   "status": "verified"
+   "status": "verified",
+   "alignment": {
+    "global_key": "mongol-invasions",
+    "wikidata": "Q2092093"
+   }
   },
   {
    "id": "jp-kamakura-fall",
@@ -25022,7 +31311,11 @@ window.WORLD = {
     "url": "https://web.archive.org/web/20201003065259/https://www.nhk.or.jp/kokokoza/tv/sekaishi/archive/20_sekaishi_13.pdf",
     "kind": "broadcast-course"
    },
-   "status": "verified"
+   "status": "verified",
+   "alignment": {
+    "global_key": "fall-of-western-rome",
+    "wikidata": "Q608613"
+   }
   },
   {
    "id": "jp-canossa-humiliation",
@@ -25165,7 +31458,10 @@ window.WORLD = {
     "url": "https://web.archive.org/web/20201003114619/https://www.nhk.or.jp/kokokoza/tv/sekaishi/archive/20_sekaishi_15.pdf",
     "kind": "broadcast-course"
    },
-   "status": "verified"
+   "status": "verified",
+   "alignment": {
+    "global_key": "mongol-invasions"
+   }
   },
   {
    "id": "jp-ottoman-constantinople",
@@ -25578,7 +31874,13 @@ window.WORLD = {
     "url": "https://web.archive.org/web/20210414020919/https://www.nhk.or.jp/kokokoza/tv/sekaishi/archive/20_sekaishi_21.pdf",
     "kind": "broadcast-course"
    },
-   "status": "verified"
+   "status": "verified",
+   "alignment": {
+    "global_key": "protestant-reformation",
+    "also": [
+     "renaissance"
+    ]
+   }
   },
   {
    "id": "jp-peace-of-westphalia",
@@ -26119,7 +32421,8 @@ window.WORLD = {
    "emphasis": 4,
    "framing_notes": "Source register: broadcast-course study memo (世界史 第31回, 監修・講師: 中嶋毅, a Russia specialist) — a professor's narrative summary, not a textbook page. The revolution is framed strictly as a child of total war: the opening section is titled 'the World War and Russia's suffering,' and economic collapse, workers' resistance, and Central Asian revolts against war mobilization shake the empire before any revolutionary appears. The telling is notably unromantic — no storming-of-the-Winter-Palace imagery; revolutions happen through strikes, mutinies, and support won — and the civil war/intervention section explains foreign intervention as the capitalist governments' attempt to stop revolution from spreading, ending in failure. The closing framing asks the historical meaning of the USSR's appearance as a 'challenger to the capitalist world,' with neither celebration nor condemnation.",
    "alignment": {
-    "wikidata": "Q8729"
+    "wikidata": "Q8729",
+    "global_key": "russian-revolution"
    },
    "source": {
     "title": "NHK高校講座 世界史 学習メモ (監修: 本村凌二) 第31回「ロシア革命」（監修・講師: 中嶋毅）",
@@ -28552,7 +34855,8 @@ window.WORLD = {
     "locator": "Sección 'Lázaro Cárdenas del Río (1934-1940)'"
    },
    "themes": [
-    "reform"
+    "reform",
+    "resource-sovereignty"
    ],
    "emphasis": 4,
    "framing_notes": "The oil expropriation — elsewhere the great patriotic set piece of Mexican memory — is here a single matter-of-fact sentence ('sobresaliendo la expropiación de la industria petrolera'), with no foreign reaction and none of the famous popular collection to pay the debt. The emotional weight of the Cárdenas passage goes instead to land reform, rural schools, and refuge for Spanish exiles. The stated purpose is ending foreign economic dependence; the word used is nationalization, framed as reform rather than confrontation.",
@@ -28564,7 +34868,10 @@ window.WORLD = {
     "url": "https://libros.conaliteg.gob.mx/2021/TB4HA.htm",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "alignment": {
+    "global_key": "resource-sovereignty"
+   }
   },
   {
    "id": "mx-escuadron-201",
@@ -29902,7 +36209,11 @@ window.WORLD = {
     "url": "https://libros.conaliteg.gob.mx/2021/TB6HA.htm",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "alignment": {
+    "global_key": "russian-revolution",
+    "wikidata": "Q8729"
+   }
   },
   {
    "id": "mx-nazi-holocaust",
@@ -35524,7 +41835,11 @@ window.WORLD = {
     "url": "https://ogmmateryal.eba.gov.tr/panel/upload/pdf/l4ckw2eie3b.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "alignment": {
+    "global_key": "chaldiran-1514",
+    "wikidata": "Q745110"
+   }
   },
   {
    "id": "tr-misir-fethi-hilafet",
@@ -36610,7 +42925,10 @@ window.WORLD = {
     "url": "https://ogmmateryal.eba.gov.tr/panel/upload/pdf/l4ckw2eie3b.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "alignment": {
+    "global_key": "mongol-invasions"
+   }
   },
   {
    "id": "tr-elbistan-1277",
@@ -39022,7 +45340,7 @@ window.WORLD = {
    "kind": "event",
    "wikidata": "Q46755",
    "title": "Fall of Constantinople, 1453",
-   "note": "Greece: catastrophe and martyrdom. Turkey (tier 1, pending): glorious founding conquest. One day, two opposite holy days."
+   "note": "Greece: catastrophe and martyrdom. Turkey: glorious founding conquest — one day, two opposite holy days. Japan teaches 'a city of many names'; Iran marks the close of Europe's Middle Ages. Four tellings."
   },
   {
    "key": "conquest-of-mexico",
@@ -39125,14 +45443,76 @@ window.WORLD = {
    "kind": "event",
    "wikidata": "Q76026",
    "title": "The Greco-Persian Wars, 499–449 BCE",
-   "note": "Greece teaches Thermopylae and Salamis as the birth of freedom's defense; Iran's textbooks teach the Achaemenid world the Greeks were resisting — the empire as order, not menace. The founding story of 'East vs West', finally told from both shores. (GR ancient books + IR extraction pending as of registration.)"
+   "note": "Greece teaches Thermopylae and Salamis as the birth of freedom's defense; Iran's textbooks teach the Achaemenid world the Greeks were resisting — the empire as order, not menace. The founding story of 'East vs West', finally told from both shores. Both landed 2026-07: GR Delian-League arc ↔ IR 'Wars of Iran and Greece' (494–479 by the book's own timeline)."
   },
   {
    "key": "rise-of-islam",
    "kind": "event",
    "wikidata": "Q432",
    "title": "The rise of Islam, 7th century",
-   "note": "Four tellings already: Turkey teaches the Prophet's Mecca and Medina from inside the faith; Ethiopia teaches the FIRST hijra — Muslims fleeing to the Christian king of Aksum's protection, taught with pride as Ethiopia's hospitality; Japan's world-history teaches the expansion and jizya; Iran incoming. One faith's birth, told as origin, refuge, neighbor and observer."
+   "note": "Five tellings: Turkey teaches the Prophet's Mecca and Medina from inside the faith; Ethiopia teaches the FIRST hijra — refuge with the Christian king of Aksum, taught with pride as Ethiopian hospitality; Japan's world-history teaches the expansion and jizya; Iran teaches the revelation, Medina, Mecca and Ghadir — and then the conquest that reached Iran itself, with its peace treaties. Origin, refuge, neighbor, observer, and the converted."
+  },
+  {
+   "key": "mongol-invasions",
+   "kind": "event",
+   "wikidata": "Q2092093",
+   "title": "The Mongol invasions and conquests, 1206–1405",
+   "note": "Iran teaches the catastrophe and the long recovery; Turkey teaches Köse Dağ 1243 breaking Seljuk Anatolia; Japan's national history teaches 元寇 as the trial that strained the samurai order — while Japan's own world-history course teaches the same Mongols as builders of a connected Eurasia. One century, told as wound and as web — even inside one country."
+  },
+  {
+   "key": "chaldiran-1514",
+   "kind": "event",
+   "wikidata": "Q745110",
+   "title": "The Battle of Chaldiran, 1514",
+   "note": "Turkey's Tarih 10 teaches unification secured; Iran's Tarikh 2 teaches a defeat examined through two contrasting primary sources (critical-eye). One battlefield, opposite lessons — the Ottoman–Safavid mirror of 1453."
+  },
+  {
+   "key": "renaissance",
+   "kind": "event",
+   "wikidata": "Q4692",
+   "title": "The Renaissance",
+   "note": "Greece teaches it as the contribution of Greek scholars carrying manuscripts west — parentage claimed; Iran observes Europe's turn from outside; Japan pairs it with the Reformation in a single lesson. The rebirth, and who gets credit for the birth."
+  },
+  {
+   "key": "protestant-reformation",
+   "kind": "event",
+   "wikidata": "Q12562",
+   "title": "The Protestant Reformation",
+   "note": "Greece teaches Luther from the 95 Theses to Augsburg; Iran's world-history frames the fracture of Christendom; Japan compresses Renaissance-and-Reformation into Europe's double transformation."
+  },
+  {
+   "key": "russian-revolution",
+   "kind": "event",
+   "wikidata": "Q8729",
+   "title": "The Russian Revolution, 1917–1922",
+   "note": "Four countries teach it: Greece and Mexico as power-hunger's cautionary tale, Japan as inner war, Iran as the neighboring empire's collapse felt on its own border. Same October, four compass points."
+  },
+  {
+   "key": "fall-of-western-rome",
+   "kind": "event",
+   "wikidata": "Q608613",
+   "title": "The Fall of the Western Roman Empire, 476",
+   "note": "Greece teaches endurance — the East continues when the West ends; Japan teaches the birth of Western Europe out of the fall; Iran narrates a third party's collapse, analytically. An ending that is, in two books, a beginning."
+  },
+  {
+   "key": "iranian-constitutional-revolution",
+   "kind": "event",
+   "wikidata": "Q4818171",
+   "title": "The Iranian Constitutional Revolution, 1905–1911",
+   "note": "Iran teaches Mashruteh as its own arc of awakening — protests, a parliament won, bombarded, and won back, with martyrs on both sides of the constitutional question. Kin to young-turk-revolution (1908); future partners: Russia 1905, China 1911."
+  },
+  {
+   "key": "iran-iraq-war",
+   "kind": "event",
+   "wikidata": "Q82664",
+   "title": "The Iran–Iraq War, 1980–1988",
+   "note": "Iran teaches the Sacred Defense: Khorramshahr's liberation as a national festival, Resolution 598 accepted as the chalice endured. Partner pending: an Iraqi lane teaching the same eight years."
+  },
+  {
+   "key": "resource-sovereignty",
+   "kind": "spirit",
+   "title": "Taking back the land's wealth from foreign hands",
+   "note": "Mexico 1938: Cárdenas and the expropiación petrolera. Iran 1951: Mosaddegh and melli shodan-e naft, defended at 30 Tir. Two continents, one reclaimed underground, the same sovereign pride. Also a theme key (schema/themes.md) since 2026-07-06."
   }
  ]
 };

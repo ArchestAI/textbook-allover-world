@@ -1,0 +1,226 @@
+{
+ "events": [
+  {
+   "id": "ir-wwii-iran-occupation",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "Iran's occupation in World War II and the martyrdom of Admiral Bayandor",
+    "local": "اشغال ایران در جنگ جهانی دوم و شهادت دریادار بایندر"
+   },
+   "date": {
+    "start": 1941,
+    "precision": "year",
+    "display": "شهریور 1320 (September 1941)"
+   },
+   "location": [
+    "Iran (Abadan, Khorramshahr, Qazvin)"
+   ],
+   "actors": [
+    "Reza Shah",
+    "Admiral Gholam-Ali Bayandor",
+    "Soviet forces",
+    "British forces"
+   ],
+   "summary_as_taught": "Iran declared neutrality when WWII broke out but kept extensive trade ties and many German technicians at work in the country; when Hitler attacked the USSR, Iran's territory suddenly became vital to both sides — the Soviets needed to protect Baku's oil and a supply corridor from the Allies, Britain needed to protect southern Iran's oil. Using the presence of German nationals as a pretext, Soviet and British forces invaded from north and south in Shahrivar 1320 (September 1941); the Iranian army barely resisted, and the only real fighting came in a naval clash at Abadan and Khorramshahr. Iran, the chapter stresses, became the bridge on which the Allies' fortunes in the war depended; the occupation itself forced Reza Shah to abdicate within days and go into exile.",
+   "quote": {
+    "text": "در جریان درگیری میان واحدهای نیروی دریایی ایران با نیروهای متجاوز ... انگلیسی در آبادان و خرمشهر ... به شهادت رسیدند.",
+    "translation_en": "During the clash between units of the Iranian navy and the invading English forces in Abadan and Khorramshahr, Admiral Gholam-Ali Bayandor, the commander of this force, and a group of his companions were martyred.",
+    "locator": "صفحه ۱۱۸"
+   },
+   "themes": [
+    "sacrifice",
+    "defeat-reckoning"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Iran is cast as a declared-neutral bystander invaded on a pretext by both sides at once, its brief naval resistance at Abadan ennobled as martyrdom even though the army as a whole barely fought. Reza Shah's forced abdication and exile to Mauritius follow immediately, without transition, underlining how completely the occupation stripped Iran of agency. Divergence-watch: where British and Soviet institutional memory frames the 1941 invasion as wartime necessity — denying Nazi Germany a foothold and securing a lend-lease corridor to the USSR — this chapter frames the identical operation as an assault on a neutral, non-belligerent state.",
+   "alignment": {
+    "global_key": "wwii"
+   },
+   "source": {
+    "title": "تاریخ (۳) ایران و جهان معاصر (پایه دوازدهم) — درس ۸ و ۹ (صص ۱۱۳-۱۳۲)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "12",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-palestine-nakba",
+   "country": "IR",
+   "subject": "world-history",
+   "title": {
+    "en": "The Nakba: establishment of Israel and the Palestinian catastrophe",
+    "local": "روز نکبت: تأسیس اسرائیل و فاجعه فلسطینیان"
+   },
+   "date": {
+    "start": 1948,
+    "precision": "year",
+    "display": "1948 میلادی (1327 شمسی)"
+   },
+   "location": [
+    "Palestine"
+   ],
+   "actors": [
+    "Palestinian people",
+    "Zionist organizations",
+    "British Mandate"
+   ],
+   "summary_as_taught": "After the UN's 1947 partition resolution — which allotted the incoming Jewish population over 56% of Palestine's land though it then owned under 6% of it — the chapter describes Zionist forces launching widespread attacks on Palestinian towns, killing thousands, destroying hundreds of villages and driving out roughly half the indigenous population. In 1948, Jewish immigrants declared the founding of the state of Israel on Palestinian soil, a day the chapter says lives in Palestinian memory as the 'Day of Catastrophe.' The lesson traces this back to the Balfour Declaration and the British Mandate's active facilitation of Jewish immigration and land purchase, framing 1948 as the culmination of a decades-long colonial project rather than a sudden event.",
+   "quote": {
+    "text": "مهاجران یهودی تأسیس کشور اسرائیل را در سرزمین فلسطین اعالم کردند؛",
+    "translation_en": "Jewish immigrants announced the establishment of the state of Israel in the land of Palestine — a day that lives on in Palestinians' historical memory as 'Nakba Day.'",
+    "locator": "صفحه ۱۲۴"
+   },
+   "themes": [
+    "uprooted",
+    "justice-cry"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter's treatment of Palestine is unusually extensive and consistently uses 'the Zionist regime' rather than 'Israel', pairing displacement and casualty statistics with detailed background on the Balfour Declaration and Mandate-era land and immigration policy. Arab-state and Palestinian moves toward later peace processes are described as capitulation rather than progress, while Iran's own 1979 revolution is credited with re-centering the Palestinian cause through 'Quds Day.' Divergence-watch: where Israeli and many Western tellings frame 1948 as independence and rebirth after the Holocaust, this chapter frames the identical date as engineered dispossession, citing casualty and land-ownership statistics not found in that other telling.",
+   "source": {
+    "title": "تاریخ (۳) ایران و جهان معاصر (پایه دوازدهم) — درس ۸ و ۹ (صص ۱۱۳-۱۳۲)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "12",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-oil-discovery-darcy",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "Discovery of oil and the D'Arcy concession",
+    "local": "کشف نفت و امتیاز دارسی"
+   },
+   "date": {
+    "start": 1901,
+    "end": 1908,
+    "precision": "year",
+    "display": "1280–1287 شمسی (1901–1908 میلادی)"
+   },
+   "location": [
+    "Masjed Soleyman, Khuzestan"
+   ],
+   "actors": [
+    "William Knox D'Arcy",
+    "Mozaffar al-Din Shah",
+    "Anglo-Persian Oil Company"
+   ],
+   "summary_as_taught": "In 1901, Mozaffar al-Din Shah granted a 60-year concession covering the discovery and extraction of oil and gas across the whole of Iran to the British financier William Knox D'Arcy, in exchange for a modest upfront sum and 16% of annual net profits. After years of searching, the first well finally gushed at Masjed Soleyman in 1908; the resulting company drilled further wells and piped oil to Abadan, and once Britain grasped the resource's value for its navy, its government bought 51% of the company's shares in 1914, turning it into an arm of British economic and political influence in Iran.",
+   "quote": {
+    "text": "امتیاز کشف و استخراج نفت و گاز در سرتاسر ایران به مدت [...] با فوران نخستین حلقهٔ چاه نفت در منطقهٔ مسجد سلیمان به نتیجه رسید",
+    "translation_en": "The concession for discovering and extracting oil and gas throughout Iran, for a term of [sixty years, granted to the British capitalist William Knox D'Arcy] ... came to fruition with the gusher of the first oil well in the Masjed Soleyman region.",
+    "locator": "صفحه ۱۲۷"
+   },
+   "themes": [],
+   "themes_proposed": [
+    "resource-exploitation"
+   ],
+   "emphasis": 3,
+   "framing_notes": "Framed as an unequal bargain rather than a national achievement: Iran's return (a small cash sum plus a minority profit share) is set beside the scale of what was given away — the whole country, for sixty years — and Britain's 1914 share purchase is presented as the moment a private concession became state-level foreign control. This event lays the groundwork the chapter needs before it can tell the nationalization story as a reclaiming of what was lost here.",
+   "source": {
+    "title": "تاریخ (۳) ایران و جهان معاصر (پایه دوازدهم) — درس ۸ و ۹ (صص ۱۱۳-۱۳۲)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "12",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-negative-balance-policy",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "The negative balance policy against oil concessions",
+    "local": "سیاست موازنۀ منفی در برابر امتیازات نفتی"
+   },
+   "date": {
+    "start": 1944,
+    "precision": "year",
+    "display": "1323 شمسی (1944 میلادی)"
+   },
+   "location": [
+    "Iran"
+   ],
+   "actors": [
+    "Mohammad Mosaddegh",
+    "14th Majlis",
+    "Ahmad Qavam"
+   ],
+   "summary_as_taught": "During the wartime occupation, the Soviet Union sought its own oil concession in northern Iran to match Britain's in the south. Dr. Mohammad Mosaddegh's bill, passed by the 14th Majlis in 1323 SH (1944), barred the government from negotiating or signing any foreign oil agreement without parliamentary approval — a policy the chapter names 'negative balance', standing firm against dominant powers' demands, as against the 'positive balance' of submission and concession-granting. When Prime Minister Ahmad Qavam later signed an agreement granting the Soviets that northern concession anyway, the Majlis not only rejected it outright but banned the granting of any foreign oil concession whatsoever from that point forward.",
+   "themes": [
+    "liberation",
+    "resource-sovereignty"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Presented as a principled stand that was then tested and vindicated: the chapter does not stop at the law's passage but follows through to the Majlis's actual rejection of Qavam's Soviet deal, making 'negative balance' a policy proven in practice rather than just declared. It positions Mosaddegh as the intellectual author of the stance that would soon drive full nationalization.",
+   "source": {
+    "title": "تاریخ (۳) ایران و جهان معاصر (پایه دوازدهم) — درس ۸ و ۹ (صص ۱۱۳-۱۳۲)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "12",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-oil-nationalization-law",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "Nationalization of the Iranian oil industry",
+    "local": "ملی شدن صنعت نفت ایران"
+   },
+   "date": {
+    "start": 1951,
+    "precision": "year",
+    "display": "اسفند 1329 (February-March 1951)"
+   },
+   "location": [
+    "Iran"
+   ],
+   "actors": [
+    "Mohammad Mosaddegh",
+    "Ayatollah Abolqasem Kashani",
+    "National Front",
+    "Fada'iyan-e Islam",
+    "Hossein Fatemi",
+    "Haj Ali Razmara"
+   ],
+   "summary_as_taught": "After Prime Minister Razmara — who had opposed nationalization — was assassinated by Khalil Tahmasbi of the Fada'iyan-e Islam, the bill nationalizing the oil industry passed the Majlis and then the Senate within days, in Esfand 1329 (Feb-Mar 1951), declaring that all oil operations across the country, without exception, would pass into government hands. The chapter presents this as a victory won by a broad coalition — the National Front, religious leaders like Ayatollah Kashani, and the Fada'iyan-e Islam together — and explicitly credits the example of India's and other countries' anti-colonial movements with inspiring Iran's own push for its rights.",
+   "quote": {
+    "text": "به نام سعادت ملت ایران و به منظور کمک به تأمین صلح جهانی، امضاکنندگان ذیل پیشنهاد می [...] نماییم که صنعت نفت ایران در تمام مناطق [...] کشور بدون استثنا ملی اعالم شود؛ یعنی تمام عملیات اکتشاف، استخراج و بهره برداری در دست دولت قرارگیرد.",
+    "translation_en": "In the name of the welfare of the Iranian nation and in order to help ensure world peace, the undersigned propose that the oil industry of Iran be declared nationalized in all regions of the country without exception; that is, all operations of exploration, extraction, and exploitation be placed in the hands of the government.",
+    "locator": "صفحه ۱۳۱ (پانویس ۱)"
+   },
+   "themes": [
+    "liberation",
+    "heroism",
+    "resource-sovereignty"
+   ],
+   "emphasis": 5,
+   "framing_notes": "This is the chapter's emotional peak: a broad, cross-ideological coalition winning what the text calls the anti-colonial movement's 'first step to victory.' Razmara's assassination is presented matter-of-factly as clearing the last obstacle, without moral commentary on the act itself. The chapter explicitly places Iran's nationalization inside a wider anti-colonial wave — citing India by name — rather than as an isolated Iranian achievement.",
+   "source": {
+    "title": "تاریخ (۳) ایران و جهان معاصر (پایه دوازدهم) — درس ۸ و ۹ (صص ۱۱۳-۱۳۲)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "12",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "resource-sovereignty"
+   }
+  }
+ ]
+}

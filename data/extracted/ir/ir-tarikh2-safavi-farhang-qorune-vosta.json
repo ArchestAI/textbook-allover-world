@@ -1,0 +1,223 @@
+{
+ "events": [
+  {
+   "id": "ir-fall-constantinople",
+   "country": "IR",
+   "subject": "world-history",
+   "title": {
+    "en": "Fall of Constantinople to the Ottomans",
+    "local": "فتح قسطنطنیه توسط عثمانی"
+   },
+   "date": {
+    "start": 1453,
+    "precision": "year",
+    "display": "857 ق / 1453 م"
+   },
+   "location": [
+    "Constantinople (modern Istanbul)"
+   ],
+   "actors": [
+    "Mehmed the Conqueror (Ottoman Sultan)",
+    "Byzantine Empire"
+   ],
+   "summary_as_taught": "The chapter frames Byzantium's long endurance before its fall: sustained by a comparatively strong economy, army and especially navy, the Eastern Roman Empire held on for centuries against repeated Muslim assaults even after losing its African territories and much of its Asian domain, with Constantinople's prime location and strong walls anchoring its control of subject provinces and protection of key trade routes. In the end, though, the Eastern Roman Empire was 'finally shattered' when the Muslim Ottoman Turks conquered Constantinople in 1453 CE (857 AH).",
+   "quote": {
+    "text": "قسطنطنیه، پایتخت امپراتوری بیزانس، به سبب برخورداری از موقعیت جغرافیایی و ارتباطیِ ویژه و داشتن باروهای دفاعی مستحکم",
+    "translation_en": "Constantinople, the capital of the Byzantine Empire, by virtue of its special geographic and communications position and its strong defensive walls...",
+    "locator": "درس ۱۵، ص ۱۶۸"
+   },
+   "themes": [],
+   "emphasis": 3,
+   "framing_notes": "Told from a comfortable third-party distance — neither Greek tragedy nor Turkish triumph — as the closing fact of a passage that spends more words on Byzantium's centuries of resilience than on the conquest itself; the fall itself is a single flat sentence. divergence-watch: this sits between the corpus's Greek telling of 1453 as catastrophe/martyrdom and Turkey's (pending) telling as glorious founding conquest — this Iranian world-history lesson treats it as neither wound nor triumph, just the hinge between 'medieval' Europe and the Renaissance lesson that follows two lessons later.",
+   "alignment": {
+    "global_key": "fall-of-constantinople",
+    "wikidata": "Q46755"
+   },
+   "source": {
+    "title": "تاریخ (۲) از بعثت پیامبر اسلام تا پایان صفویه (پایه یازدهم) — unit ir-tarikh2-safavi-farhang-qorune-vosta (p. 168)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "11",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-chaldiran-ottoman-rivalry",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "Battle of Chaldiran",
+    "local": "جنگ چالدران"
+   },
+   "date": {
+    "start": 1514,
+    "precision": "year",
+    "display": "920 ق / 1514 م"
+   },
+   "location": [
+    "Chaldiran, northwestern Iran"
+   ],
+   "actors": [
+    "Shah Ismail I",
+    "Sultan Selim I (Ottoman)",
+    "Qizilbash army",
+    "Ottoman army"
+   ],
+   "summary_as_taught": "The chapter frames Chaldiran within a longer Ottoman-Safavid rivalry: Ottoman sultans, who by then considered themselves caliph of all Muslims and sought full mastery of the Islamic world, saw the rise of a powerful Safavid Iran as a serious threat. A few years after Shah Ismail I took power, Sultan Selim marched a great army toward Iran to destroy the young Safavid state — massacring Shiites and followers of the Safavid order in Asia Minor along the way, then defeating the Iranians at Chaldiran (1514). Later Ottoman sultans invaded repeatedly, but the chapter stresses that the Safavids 'understood the circumstances' and resisted in various ways, eventually forcing some Ottoman rulers to abandon the war and sign peace treaties.",
+   "quote": {
+    "text": "در چالدران ایرانیان را شکست داد.",
+    "translation_en": "[The Ottoman army] defeated the Iranians at Chaldiran.",
+    "locator": "درس ۱۳، ص ۱۵۳"
+   },
+   "themes": [],
+   "emphasis": 4,
+   "framing_notes": "The defeat itself gets a single clause; the chapter's real emphasis falls on Ottoman religious violence against Shiites in Asia Minor (named explicitly as massacre) and on Safavid staying power afterward — repeated Ottoman invasions blunted by 'various' forms of Safavid resistance until some Ottoman rulers sued for peace. The rivalry is explicitly rooted in the Ottoman sultans' self-image as caliphs of all Islam threatened by a rival Muslim power, framing this as an intra-Islamic contest for supremacy rather than a Muslim-versus-outsider war. divergence-watch: a Turkish textbook would be expected to tell 1514 as an Ottoman victory that checked Safavid/Shia expansion into Anatolia — the same battlefield, read here as a wound endured rather than a triumph won.",
+   "source": {
+    "title": "تاریخ (۲) از بعثت پیامبر اسلام تا پایان صفویه (پایه یازدهم) — unit ir-tarikh2-safavi-farhang-qorune-vosta (pp. 152-153)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "11",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "chaldiran-1514",
+    "wikidata": "Q745110"
+   }
+  },
+  {
+   "id": "ir-naqsh-e-jahan-square",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "Construction of Naqsh-e Jahan Square",
+    "local": "ساخت میدان نقش جهان"
+   },
+   "date": {
+    "start": 1598,
+    "end": 1629,
+    "precision": "decade",
+    "display": "اوایل قرن ۱۱ قمری (early 11th century AH)"
+   },
+   "location": [
+    "Isfahan"
+   ],
+   "actors": [
+    "Shah Abbas I",
+    "Safavid architects and artists"
+   ],
+   "summary_as_taught": "The chapter calls Naqsh-e Jahan Square 'one of the most beautiful and most important historical complexes of Iran and the world' and the emblem of Safavid architecture, built at Shah Abbas I's initiative. Its importance lay equally in its grandeur and its range of uses — royal festivals, polo and archery contests, receiving ambassadors, troop reviews, theater and fireworks — while foreign travelers reported it filled with ordinary people and musicians on Nowruz eve. It tied together the city's busiest centers, the mosque and the bazaar, and was overlooked by the Ali Qapu palace as a symbol of political power; UNESCO inscribed it as a World Heritage Site in 1979.",
+   "quote": {
+    "text": "ارتباط آن با مراکز پر رفت و آمد شهر، یعنی مسجد و بازار بود.",
+    "translation_en": "[One of its features was] its connection with the busiest centers of the city — namely, the mosque and the bazaar.",
+    "locator": "درس ۱۴، ص ۱۶۰"
+   },
+   "themes": [
+    "golden-age",
+    "builders"
+   ],
+   "emphasis": 5,
+   "framing_notes": "Presented with unreserved national pride — 'one of the most beautiful... in Iran and the world' — and personally credited to Shah Abbas I. The chapter shows the square serving both the state (Ali Qapu's political symbolism, ambassadors received, troops reviewed) and ordinary people (Nowruz nights 'filled with the people' and musicians), and closes on its UNESCO recognition as if to certify the same pride with outside validation.",
+   "source": {
+    "title": "تاریخ (۲) از بعثت پیامبر اسلام تا پایان صفویه (پایه یازدهم) — unit ir-tarikh2-safavi-farhang-qorune-vosta (pp. 160-161)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "11",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-ardabil-carpet",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "The Ardabil Carpet",
+    "local": "فرش اردبیل"
+   },
+   "date": {
+    "start": 1539,
+    "precision": "year",
+    "display": "حدود ۹۴۶ ق (c. 946 AH / 1539 CE)"
+   },
+   "location": [
+    "Kashan (woven there)",
+    "Ardabil (shrine destination)",
+    "London (current location)"
+   ],
+   "actors": [
+    "Shah Tahmasp I",
+    "Kashani artists (Maqsud Kashani)"
+   ],
+   "summary_as_taught": "The chapter credits the Safavids with lifting Iran's carpet-weaving art 'out of its rural and tribal state' and turning it into a state-supervised national industry, with large workshops established across the country, especially in the capital. Its showcase example is the Ardabil Carpet — commissioned by Shah Tahmasp I as an offering for the tomb of Sheikh Safi al-Din Ardabili and woven by Kashani artists (named elsewhere in the lesson as Maqsud Kashani) — called 'one of the artistic masterpieces of the world.' The chapter notes, without further comment, that the carpet now resides in London's Victoria and Albert Museum.",
+   "quote": {
+    "text": "صفویان هنر اصیل فرش بافی ایران را از حالت روستایی و عشایری خارج كردند و به صورت یک صنعت ملی درآوردند.",
+    "translation_en": "The Safavids took the authentic art of Iranian carpet-weaving out of its rural and tribal state and turned it into a national industry.",
+    "locator": "درس ۱۴، ص ۱۶۳"
+   },
+   "themes": [
+    "art-soul",
+    "golden-age"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Carpet-weaving is framed as a craft the Safavid state deliberately professionalized and nationalized — 'out of its rural and tribal state' — rather than as timeless folk tradition; state patronage, not just artisan skill, gets the credit. The carpet's present home in a London museum is noted flatly, without triumph or grievance, in the same register the lesson uses for Safavid metalwork now held in the Louvre, the Met and the Hermitage — foreign museums cited as further proof of the era's greatness rather than a loss to be reckoned with.",
+   "source": {
+    "title": "تاریخ (۲) از بعثت پیامبر اسلام تا پایان صفویه (پایه یازدهم) — unit ir-tarikh2-safavi-farhang-qorune-vosta (p. 163)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "11",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-germanic-invasions",
+   "country": "IR",
+   "subject": "world-history",
+   "title": {
+    "en": "Germanic invasions of the Western Roman Empire",
+    "local": "هجوم ژرمن‌ها به امپراتوری روم غربی"
+   },
+   "date": {
+    "start": 400,
+    "end": 600,
+    "precision": "era",
+    "display": "قرن ۵-۶ میلادی (5th-6th centuries CE)"
+   },
+   "location": [
+    "Western Europe"
+   ],
+   "actors": [
+    "Germanic tribes (Goths, Vandals, Franks, Saxons)",
+    "Western Roman Empire"
+   ],
+   "summary_as_taught": "Where Byzantium endured, the chapter says, the Western Roman Empire could not withstand the flood of Germanic invasions in the 5th-6th centuries and broke apart into separate territories, each ruled by a different Germanic people. Economically and culturally the toll was severe: trade-based cities declined and were abandoned, merchants and craftsmen fled, most schools closed, and over time Greek and Roman science, literature, architecture and art were simply forgotten. A side note adds that Rome dismissively called these peoples 'barbarians' for not knowing how to read or write — yet today's Germans, English, French, Dutch, Spanish and Italians, and the European migrants who founded the United States, all trace their ancestry to them.",
+   "quote": {
+    "text": "بیشتر شهرهای اروپای غربی که بر پایهٔ تجارت رونق گرفته بودند به سرعت رو به انحطاط ... نهادند و متروکه شدند.",
+    "translation_en": "Most Western European cities that had flourished on trade rapidly fell ... into decline and were abandoned.",
+    "locator": "درس ۱۵، ص ۱۶۹"
+   },
+   "themes": [],
+   "emphasis": 3,
+   "framing_notes": "Told as a civilizational cautionary tale — decline of cities, trade, schooling and inherited Greek/Roman knowledge — in explicit contrast to Byzantium's survival in the very same lesson (a deliberate 'unlike X, Y collapsed' structure). A footnote catches the irony in the 'barbarian' label (Rome used it simply because Germanic peoples didn't read or write Latin) and closes by noting that most of today's Western European nations, and the European settlers of the United States, descend from these same 'barbarian' peoples — a quietly leveling coda to a story of collapse.",
+   "source": {
+    "title": "تاریخ (۲) از بعثت پیامبر اسلام تا پایان صفویه (پایه یازدهم) — unit ir-tarikh2-safavi-farhang-qorune-vosta (p. 169)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "11",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "fall-of-western-rome",
+    "wikidata": "Q608613"
+   }
+  }
+ ]
+}

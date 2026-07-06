@@ -34,6 +34,7 @@ must be a spirit several countries actually teach.
 | `one-earth` | Trying to build peace among nations (the readme's own phrase) | UN · League of Nations · EEC · Olympics · Non-Aligned Movement · Rio summit |
 | `critical-eye` | Teaching students to question sources and the powerful | NCERT reading the archive "against the grain" · Dales refuting Wheeler · Thucydides on his own city |
 | `common-life` | The dignity and history of ordinary people | Man'yōshū frontier guards · Mughal peasants · soldaderas · querns and drains |
+| `resource-sovereignty` | Taking back the land's wealth from foreign hands | Cárdenas' 1938 oil expropriation (MX) · Mosaddegh's 1951 oil nationalization, defended at 30 Tir (IR) |
 
 ## Usage rules
 1. Tag the spirit **the textbook itself attaches** to the event, not the one we think fits.
@@ -56,3 +57,6 @@ The vocabulary is static per extraction run but grows between runs, by evidence:
 History: 2026-06-13 — added `knowledge-quest`, `art-soul`, `uprooted`, `never-again`,
 `one-earth`, `critical-eye`, `common-life`, justified by 44/172 events with empty themes
 clustering into these seven spirits across India and Greece.
+2026-07-06 — added `resource-sovereignty` when Iran landed: the reclaiming-the-underground
+spirit taught with identical pride in Mexico 1938 (PEMEX) and Iran 1951 (melli shodan-e
+naft + 30 Tir); promoted from Tier-3 auditor `themes_proposed`, backfilled 4 events (MX 1, IR 3).

@@ -278,5 +278,14 @@
    "extraction_notes": "pypdf text layer is real machine-readable Persian but typical RTL artifacts occur (line-order jumbling within lines, occasional split letters). Unit files were cleaned: tatweel stripped, whitespace collapsed, page-number junk lines dropped, and student-exercise apparatus removed (فعالیت prompts, پرسش‌های نمونه end-of-lesson question sections, lines containing question marks or ending in classroom imperatives) to fit the 24-unit / ~60KB budget. Narrative text, primary-source excerpts (بررسی شواهد و مدارک) and بیشتر بدانیم sidebars are retained. Because Persian averages ~9 bytes/word in UTF-8, several units split lessons at page boundaries (marked ادامه / بخش نخست in titles); every lesson of every book is fully covered."
   }
  ],
- "_rebuild_note": "2026-07-02: all unit .txt files re-extracted with PyMuPDF — the original pypdf extraction scrambled RTL word order, causing systematic quote-validation failures."
+ "_rebuild_note": "2026-07-02: all unit .txt files re-extracted with PyMuPDF — the original pypdf extraction scrambled RTL word order, causing systematic quote-validation failures.",
+ "extraction_status": {
+  "updated": "2026-07-06",
+  "summary": "All 3 books extracted & Tier-3 verified: tarikh1 (7 units), tarikh2 (9 units), tarikh3 (8 units) — 140 events, lane consolidated (countries.json, 10 alignment threads incl. chaldiran-1514, mongol-invasions, iranian-constitutional-revolution, iran-iraq-war, resource-sovereignty).",
+  "known_issues": [
+   "Source txt artifacts (documented in docs/FIELD-NOTES.md): ZWNJ chunk-transposition + lam-alef inversion; ~8 quotes dropped as unrecoverable rather than approximated (no quote beats a wrong quote).",
+   "Omission recorded as data: tarikh3 p.83 sidebar 'نقش زنان در انقلاب مشروطیت' (women donating jewelry to found the National Bank; street demonstrations) not yet extracted — queued as a women-rising candidate event.",
+   "Sacred-Defense unit teaches sacralized war framing at unit level, but event-level prose did not attach death-in-duty explicitly; honored-sacrifice membership deliberately withheld (restraint rule)."
+  ]
+ }
 }
