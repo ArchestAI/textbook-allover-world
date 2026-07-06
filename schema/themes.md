@@ -34,7 +34,13 @@ must be a spirit several countries actually teach.
 | `one-earth` | Trying to build peace among nations (the readme's own phrase) | UN · League of Nations · EEC · Olympics · Non-Aligned Movement · Rio summit |
 | `critical-eye` | Teaching students to question sources and the powerful | NCERT reading the archive "against the grain" · Dales refuting Wheeler · Thucydides on his own city |
 | `common-life` | The dignity and history of ordinary people | Man'yōshū frontier guards · Mughal peasants · soldaderas · querns and drains |
-| `resource-sovereignty` | Taking back the land's wealth from foreign hands | Cárdenas' 1938 oil expropriation (MX) · Mosaddegh's 1951 oil nationalization, defended at 30 Tir (IR) |
+| `resource-sovereignty` | Taking back the land's wealth from foreign hands | Cárdenas' 1938 oil expropriation (MX) · Mosaddegh's 1951 oil nationalization, defended at 30 Tir (IR) · Nasser's 1956 Canal nationalization (EG) |
+| `tolerance` | Protecting the different is honored | Mehmet II's autonomy to Orthodox/Armenians/Jews (TR) · Umar declining to pray inside the Holy Sepulchre (EG) · Khalid's al-Hirah covenant (EG) |
+| `state-building` | Building the institutions of a new order | the Prophet's Medina market/land/irrigation rules (EG) · Iran's revolutionary institutions, jihad-e sazandegi (IR) |
+| `foreign-exploitation` | Foreign goods and finance hollowing the homeland, remembered | occupation economics: Egypt kept agricultural, industry starved (EG) · European imports ruining Qajar crafts (IR) |
+| `thwarted-reform` | Reform crushed before it could save | Amir Kabir's reforms ended by his murder (IR) · Egypt's 1923 constitution rolled back under ultimatum (EG) |
+| `taught-the-world` | Claiming the credit for civilizing others | Greek manuscripts carried west (GR) · algebra, Harun's clock, arches, the Code Civil's fiqh debt (EG) |
+| `interfaith-unity` | Faiths joining hands in one national cause | 1919's crescent-and-cross (EG) · Khilafat and Non-cooperation joining Hindus and Muslims (IN) |
 
 ## Usage rules
 1. Tag the spirit **the textbook itself attaches** to the event, not the one we think fits.
@@ -60,3 +66,12 @@ clustering into these seven spirits across India and Greece.
 2026-07-06 — added `resource-sovereignty` when Iran landed: the reclaiming-the-underground
 spirit taught with identical pride in Mexico 1938 (PEMEX) and Iran 1951 (melli shodan-e
 naft + 30 Tir); promoted from Tier-3 auditor `themes_proposed`, backfilled 4 events (MX 1, IR 3).
+2026-07-06 (evening) — Egypt landed with the largest single-lane harvest: promoted
+`tolerance` (EG ×5 + TR istanbul-fethi), `state-building` (EG + IR revolutionary-institutions),
+`foreign-exploitation` (EG + IR economic-decline-crafts), `thwarted-reform` (EG + IR
+amir-kabir), `taught-the-world` (EG ×5 + GR renaissance-greek-scholars), `interfaith-unity`
+(EG 1919 + IN non-cooperation/Khilafat) — every promotion evidenced in ≥2 countries' events;
+partners backfilled the same day. Still-watching proposals (1 country): maat-justice ×3,
+softened-defeat ×2, pan-arab-solidarity ×2, unequal-treaty ×3, popular-sovereignty ×2,
+mercy-in-victory, colonial-extraction, non-cooperation-resistance, rule-of-law, and others
+recorded in the EG event files' themes_proposed.

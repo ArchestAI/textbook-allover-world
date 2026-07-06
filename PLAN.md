@@ -47,7 +47,7 @@
 - Start with open-access programs (Smithsonian/Met CC0, ColBase Japan, Paris Musées,
   Wikimedia Commons via Wikidata Q-ids); license metadata per item
 
-### Phase 2 — Extraction (the big job; loop to polish) — 7 LANES LANDED · EGYPT UNITS-READY (2026-07-06)
+### Phase 2 — Extraction (the big job; loop to polish) — 8 LANES · 1,162 EVENTS (EGYPT LANDED 2026-07-06)
 > Method matured into the 3-tier cheap-LLM + validator + Claude-audit pipeline (see
 > `docs/PLAYBOOK.md`). Complete & verified: India (NCERT XII), Greece (Γ΄ Λυκείου),
 > Turkey (Tarih 9-11 + İnkılap 12), Ethiopia (History 9-12). Next: Mexico, Japan.

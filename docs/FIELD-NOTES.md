@@ -42,6 +42,22 @@
   `-1980` for CE 1980 — the Iran–Iraq war placed 3,960 years early, beside Hammurabi.
   Timeline poison, caught at audit. If it recurs: validator heuristic (a modern-history
   book should never yield negative years).
+- **2026-07-06 · both cheap providers died mid-lane — and the lane landed anyway.**
+  Kimi's account was already suspended; deepseek went 402 (insufficient balance) partway
+  through Egypt's Tier-1. What saved the lane: extract_llm.py KEEPS the last parseable
+  draft on failure — 20 of 22 "failed" units held 4–6 good events with 1–4 fixable quote
+  problems, and the Iran escalation path (promote drafts, Tier-3 quote-repair) ran at
+  full-lane scale; 2 draft-less units were drafted by their audit agents (bounded 2/29
+  frontier-drafting deviation). Lesson: failed drafts are the disaster-recovery asset —
+  never delete them on failure, and never design a run that assumes a live fallback
+  provider (billing can kill one silently mid-run).
+- **2026-07-06 · the drafter has a celebrity bias.** Across G10's Greece-Rome units the
+  cheap model consistently drafted famous-individual narratives (Solon, Pericles,
+  Alexander, Cleopatra, Augustus) and skipped institutional/structural sections (Sparta's
+  constitution, the Republic, the Library of Alexandria) — even where the chapter's own
+  learning objectives named them. A selection-bias class distinct from the jurisdiction
+  rule: audit rubrics should check drafted events against the chapter's own stated
+  objectives. (Prompt now instructs institutional coverage; PLAYBOOK §2.)
 
 ## The validator (Tier 2)
 
@@ -55,6 +71,19 @@
   Arabic-yeh ratio); kashida/diacritics/ZWNJ need stripping; poetry hemistichs quote as
   " / "-joined segments. Meta-lesson: **eyeball a body page before trusting any "text
   layer OK" check** (PLAYBOOK §6).
+- **2026-07-06 · the scan-lane artifact family, mapped in the wild (Egypt, 29 units).**
+  Three classes beyond what the manifest predicted: (a) **ﷺ and رضي الله عنه honorific
+  ligatures** — Vision OCR emits different garbage every occurrence (وا، ٤، لا، فود، غول،
+  حف، له…); one such garble became a one-word "quote" that passed the verbatim gate
+  trivially → the gate now rejects quotes under 3 words/12 chars. (b) **Two-column zigzag
+  interleave** — the OCR sorter orders lines by page-Y only, so sidebar boxes (معلومة
+  إثرائية، فكر وناقش) splice line-by-line into main text; hit ~20 times across the lane;
+  auditors de-interleave the unit text against the page image (future fix: x-cluster
+  before y-sort in ocr_vision.swift). (c) **ى/ي alef-maksura** — Egyptian print uses ى
+  finally; `_norm` now unifies it. And the predicted circular-quote risk manifested
+  exactly once measurably: a quote reading ولم where the page prints فلم passed the
+  shingle gate at 0.83 and was caught ONLY by the render-check — the image check is a
+  real gate, not ceremony.
 - **Escalation economics (Iran).** After ~5 failed cheap rounds on a hard script, stop
   paying for retries: promote drafts with known-issues notes and give Tier-3 explicit
   QUOTE-REPAIR duty. Frontier verbatim copying is reliable across scripts; the drafting
@@ -151,6 +180,17 @@
   to see each other, both proposed `chaldiran-1514`. When isolated agents surface the
   same key, register it. (Corpus milestone the same day: exactly **1,000 events**,
   7 lanes, zero samples left.)
+- **2026-07-06 · a hub civilization is an alignment engine.** Egypt landed and the
+  registry grew by ELEVEN keys in one day (27→38) — every one with verified events on
+  both sides already in the corpus: Saqifa taught as constitutional founding (EG) vs
+  Shia-inflected open question (IR); Hammurabi and Sargon claimed as lessons by both
+  Cairo and Tehran; Periclean Athens taught by Greece as its peak and by Egypt with the
+  exclusions bulleted; Egypt's army in the Morea joining greek-1821 as the third voice.
+  Best of all: Greece's pyramids framing note had *predicted* "an Egyptian telling would
+  likely not narrate them through a Greek historian's account of tyranny" — Egypt's own
+  telling landed months later and the prediction is now checkable on one tellings page.
+  Lesson: lanes that sat at civilizational crossroads (Egypt; next: China) pay alignment
+  dividends far above their event count — sequence them early.
 - **2026-07-06 · our own viz was silently omitting 27 events.** The timeline's
   hard-coded scale (−2700→2012) clamped everything outside it into invisible edge
   stacks: Lucy at −6M yrs, Göbekli Tepe, Jōmon — and six 2013–2019 events (15 Temmuz,

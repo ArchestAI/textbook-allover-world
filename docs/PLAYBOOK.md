@@ -281,22 +281,30 @@ viz/       index.html (reads data.js) · data.js (generated — never hand-edit)
 
 ## 10. Status & next (updated 2026-07-06)
 
-**Seven lanes. 1,000 events. Zero samples.** India (NCERT XII) · Greece (Α΄/Β΄/Γ΄ Λυκείου
-+ 1821) · Turkey (4 MEB books) · Ethiopia (History 9-12) · Mexico (5 Telebachillerato
-books incl. the first literature corpus) · Japan (four-layer free-source lane — see
-docs/sources-japan.md) · **Iran (chap.sch.ir Tarikh 1-3, landed 2026-07-06; the RTL
-lessons live in §6 and FIELD-NOTES)**. Every event Tier-3 verified; the pilot is retired.
-Alignment registry: **27 keys** — new today: chaldiran-1514 (TR/IR), mongol-invasions
-(IR/TR/JP, incl. Japan's own two-course split), russian-revolution (GR/MX/JP/IR),
-renaissance + protestant-reformation (GR/IR/JP), fall-of-western-rome (GR/JP/IR),
-iranian-constitutional-revolution + iran-iraq-war (stubs with pending partners),
-resource-sovereignty (spirit, MX/IR). fall-of-constantinople now has four tellings;
-greco-persian-wars has both shores. Theme vocabulary: 28 (`resource-sovereignty`
-promoted per §7). Git repo local since 2026-07-06 (born clean); companion docs
-MODEL-REQUIREMENTS / OPEN-SOURCING / FIELD-NOTES + a SessionStart capture hook.
+**Eight lanes. 1,162 events. Zero samples.** Egypt landed 2026-07-06 (162 events, 29
+OCR'd units, every quote render-checked against page images — the first scan-only lane).
+The lane survived BOTH cheap providers dying mid-run (kimi suspended, deepseek 402):
+kept failed-drafts + Tier-3 quote-repair recovered 20/22 units, 2 were audit-drafted.
+Registry: **38 keys** (+11 in one day — the hub-civilization effect, see FIELD-NOTES);
+theme vocabulary: **34** (+6 promoted with cross-country evidence: tolerance,
+state-building, foreign-exploitation, thwarted-reform, taught-the-world,
+interfaith-unity). Validator hardened: min-quote-length, ى/ي, SSE streaming + 16k
+output cap for Arabic drafts.
+
+The lanes: India (NCERT XII) · Greece (Α΄/Β΄/Γ΄ Λυκείου + 1821) · Turkey (4 MEB books)
+· Ethiopia (History 9-12) · Mexico (5 Telebachillerato books incl. the first literature
+corpus) · Japan (four-layer free-source lane — docs/sources-japan.md) · Iran
+(chap.sch.ir Tarikh 1-3; the RTL lessons in §6) · **Egypt (MOE G10-12 history via the
+ministry CDN; the scan-lane lessons in §6(e))**. Every event Tier-3 verified; the pilot
+is retired. Highlight threads: fall-of-constantinople (4 tellings) ·
+ancient-egypt-civilization (4 countries) · greek-1821 (now 3 voices: birthday, wound,
+and the army sent) · greco-persian-wars (both shores) · nakba-1948 + october-war-1973
+(the wound's neighbors). Git repo local since 2026-07-06 (born clean).
 **Pending:** Japan textbook-scan upgrade (user buying/scanning 詳説日本史, 歴史総合,
-言語文化 → OCR lane when scans arrive); Iran women-of-Mashruteh sidebar event
-(recorded in the IR manifest known-issues).
+言語文化 → OCR lane when scans arrive — reuse scripts/ocr_vision.swift); Iran
+women-of-Mashruteh sidebar event (IR manifest known-issues); cheap-provider balances
+(kimi suspended + deepseek empty, 2026-07-06) must be recharged before the China lane's
+Tier-1 — and China's modern chapters MUST use the §2 jurisdiction-diversity rule.
 
 Viz density upgrade landed 2026-07-06: zoom to any year range (era chips ·
 drag-brush · ⌘-scroll · `#y=` deep links), density-adaptive relayout (label budget,
@@ -312,14 +320,12 @@ The Phase 4½ taste quiz shipped the same day too: `viz/quiz.html` ("Where was y
 heart schooled?") — see PLAN 4½ for the scoring design; `#demo` auto-plays to the
 result screen for headless checks.
 
-**Egypt is sourced and units-ready** (same day): 4 ministry PDFs byte-identical to the
-MOE CDN (the geo-fenced portal has an open Azure backing store — §6 ops note), all
-raster scans → Vision-OCR'd (524 pp) → **29 units in `data/sources/eg/chapters/`**.
-Next action for the lane: Tier-1 extraction (deepseek `--retries 4`) + Tier-3 audits
-**with quote render-check duty** (OCR quote validation is circular — §6(e); manifest
-`extraction_status` has the full brief). Arabic normalizer already handles the script
-(Iran lessons); G12's 8 chapters map 1:1 to the eg-g12-ch* units.
+Egypt ran end-to-end the same day — sourcing (ministry CDN, byte-identical), Vision-OCR
+(524 pp), 29 units, Tier-1 (streamed deepseek; survived both providers dying), 9-agent
+sonnet Tier-3 fleet with render-check duty, consolidation (11 keys, 6 theme promotions,
+lane registered, viz rebuilt). The audit-brief + consolidation-ledger pattern worked and
+lives on in this section's history for the next scan lane.
 
-Next, by payoff: (1) Egypt Tiers 1–3, then China (modern chapters MUST use the §2
-jurisdiction-diversity rule); (2) Phase 1b museums; (3) the open-sourcing pass
+Next, by payoff: (1) China (recharge a cheap provider first; modern chapters MUST use
+the §2 jurisdiction-diversity rule); (2) Phase 1b museums; (3) the open-sourcing pass
 (docs/OPEN-SOURCING.md, 2-4 sessions).

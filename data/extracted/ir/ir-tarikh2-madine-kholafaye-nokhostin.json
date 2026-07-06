@@ -138,7 +138,10 @@
     "kind": "official-textbook"
    },
    "alignment": {
-    "global_key": "rise-of-islam"
+    "global_key": "constitution-of-medina",
+    "also": [
+     "rise-of-islam"
+    ]
    },
    "status": "verified"
   },
@@ -227,7 +230,10 @@
     "kind": "official-textbook"
    },
    "alignment": {
-    "global_key": "rise-of-islam"
+    "global_key": "conquest-of-mecca-630",
+    "also": [
+     "rise-of-islam"
+    ]
    },
    "status": "verified"
   },
@@ -317,7 +323,10 @@
     "url": "http://chap.sch.ir/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "alignment": {
+    "global_key": "saqifa-succession"
+   }
   },
   {
    "id": "ir-first-caliphs-consolidation",

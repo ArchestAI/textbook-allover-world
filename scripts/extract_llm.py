@@ -59,6 +59,8 @@ def _norm(s):
     # Persian/Arabic script: strip ZWNJ/ZWJ (usage varies between text layers) and
     # normalize Arabic-vs-Persian letter variants (ي/ی, ك/ک) and alef forms
     s = re.sub(r"[\u200c\u200d]", "", s)
+    # alef maksura \u0649 \u2194 yeh (Egyptian print uses \u0649 finally where models write \u064a; Egypt 2026-07-06)
+    s = s.replace("\u0649", "\u064a")
     s = s.replace("\u064a", "\u06cc").replace("\u0643", "\u06a9").replace("\u0622", "\u0627").replace("\u0623", "\u0627").replace("\u0625", "\u0627")
     # lam-alef inversion (Iran, 2026-07-06): legacy fonts render \u0644\u0627 (la) as
     # \u0627\u0644 (al); ligature forms FEF5-FEFC decompose the same way. Collapsing
@@ -157,6 +159,11 @@ def validate(events, source_text, country, ignore_ids=()):
         if q:
             if not q.get("text"):
                 probs.append(f"{eid}: quote present but quote.text empty")
+            elif len(q["text"].split()) < 3 or len(q["text"]) < 12:
+                # a 1-2 word "quote" (often an OCR-garbled ﷺ glyph like لا) matches
+                # trivially anywhere — too short to verify or to mean anything.
+                # 3-word maxims stay legal (اذهبوا فأنتم الطلقاء · العدل أساس الملك)
+                probs.append(f"{eid}: quote too short to verify — use a full clause or drop the quote")
             elif not quote_in_text(q["text"], source_text):
                 probs.append(f"{eid}: quote.text is NOT verbatim in the source — copy it exactly or drop the quote")
             if q.get("text") and len(q["text"]) > 600:
@@ -180,7 +187,9 @@ From ONE textbook chapter you produce 3-6 event records as JSON. You report the 
 HARD RULES (mechanically checked; violations are returned to you to fix):
 - Output: a single JSON object {{"events": [...]}}. No prose, no markdown fences.
 - Each event: id ("{country.lower()}-<slug>", new/unique), country "{country}", subject, title {{en, local}}, date {{start: int astronomical year (480 BCE = -480), end?: int, precision: day|month|year|decade|century|era|legendary, display: string}}, location [], actors [], summary_as_taught (2-5 sentences, the chapter's own framing, written to move the reader the way the chapter does), quote {{text: VERBATIM passage from the chapter, max 2 sentences, the most human/striking one; translation_en if not English; locator: page}}, themes [only keys from the vocabulary below, only when the textbook itself attaches that spirit; may be empty], emphasis 1-5, framing_notes (what is stressed/softened/omitted/unique — descriptive, never accusatory), source {{title: "{source_title} (pp. x-y)", publisher, year, grade, url: "{source_url}", kind: "{source_kind}"}}, status "extracted".
-- Quotes MUST appear verbatim in the chapter text (whitespace differences are tolerated, wording is not). If you cannot reproduce a passage exactly, OMIT the quote field — a missing quote is fine, an altered one is not.
+- Quotes MUST appear verbatim in the chapter text (whitespace differences are tolerated, wording is not). Copy quotation marks exactly as printed («» or " " — never substitute '). A quote must be a full clause (4+ words). If you cannot reproduce a passage exactly, OMIT the quote field — a missing quote is fine, an altered one is not.
+- WRITE IN ENGLISH: summary_as_taught, framing_notes, actors, location and title.en are ALWAYS English (transliterate names), whatever the source language. Native script belongs ONLY in title.local, quote.text and quote.locator; quote.translation_en is REQUIRED whenever the source is not English.
+- Cover what the chapter itself emphasizes — including institutions, systems and structures (a constitution, a library, an economic order), not only famous individuals. If the chapter's own objectives name a topic, it deserves an event.
 - Do NOT invent alignment.global_key or wikidata ids; omit alignment unless instructed.
 - Choose NARRATIVE MOMENTS a nation wants remembered — not topical section summaries. Span the chapter's full time range where possible (discovery and historiography stories count as events). One event should be the chapter's emotional peak.
 - If the chapter teaches a clear spirit that has NO key in the vocabulary, leave themes sparse and put a candidate (free-form kebab-case) in an optional "themes_proposed" array — it is reviewed by humans, not validated.
