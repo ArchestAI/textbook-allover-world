@@ -1,0 +1,349 @@
+{
+ "_note": "高等学校学習指導要領（平成30年告示）解説 地理歴史編 第2章第4節「日本史探究」科目の性格・目標・大項目A原始・古代/B中世/C近世/D近現代・内容の取扱い (解説pp.191-270, 文部科学省), kind curriculum-standard, drafted by deepseek/deepseek-v4-flash, audited 2026-07-02 (Tier-3 semantic audit: summaries re-grounded in the kaisetsu's own prescriptions, outside-knowledge removed (Tale of Genji, keyhole mounds, Iwakura mission, GHQ); 3 events the draft omitted added — medieval B, early-modern C with the four-gates instruction, and D(3)(ウ) WWII carrying the p.256 mandated-acknowledgment sentence (global_key wwii, also=[atomic-bombings]; Q362/Q488 verified via Wikidata API); unforced themes dropped (golden-age, unification); 領土の画定 instruction (北方領土・竹島・尖閣) recorded in the Meiji event; curriculum-standard register noted in every framing note; no id collisions with extracted/** or pilot).",
+ "events": [
+  {
+   "id": "jp-jomon-yayoi-shift",
+   "country": "JP",
+   "subject": "national-history",
+   "title": {
+    "en": "The Dawn of the Japanese Archipelago: Paleolithic, Jōmon, and Yayoi",
+    "local": "黎明期の日本列島：旧石器・縄文・弥生"
+   },
+   "date": {
+    "start": -40000,
+    "end": -300,
+    "precision": "era",
+    "display": "c. 40,000 BCE – c. 300 BCE (Paleolithic to Yayoi)"
+   },
+   "location": [
+    "日本列島"
+   ],
+   "actors": [],
+   "summary_as_taught": "The national curriculum opens Japanese history where human life on the archipelago begins: students are to understand the change from Paleolithic to Jōmon culture and the establishment of Yayoi culture as the formation of the archipelago's historical environment and its first cultures, and from these to grasp the character of primitive society. The whole era of Ancient Japan is to be considered in connection with the movements of the East Asian world, and studied through material traces — remains and artifacts, compiled histories, courtiers' diaries. From this understanding of the dawn, each student is to form a 'question surveying the era' and carry it into deeper inquiry.",
+   "quote": {
+    "text": "（ｱ） 旧石器文化から縄文文化への変化，弥生文化の成立などを基に，黎明期の日本列島の歴史的環境と文化の形成，原始社会の特色を理解すること。",
+    "translation_en": "(a) Based on the changes from Paleolithic culture to Jōmon culture, the establishment of Yayoi culture, etc., understand the historical environment and cultural formation of the dawn-era Japanese archipelago and the characteristics of primitive society.",
+    "locator": "p.208"
+   },
+   "themes": [],
+   "emphasis": 2,
+   "framing_notes": "Curriculum-standard register: this is the MEXT Course of Study commentary (kaisetsu) prescribing what every 日本史探究 classroom must achieve — objectives and treatment instructions, not a textbook narrative. The dawn of Japan is framed as environmental and cultural formation, with no named persons or polities, to be connected to the East Asian world rather than told in isolation; the design has students form their own period-surveying question instead of receiving a story.",
+   "source": {
+    "title": "高等学校学習指導要領解説 地理歴史編 — 日本史探究（全章）",
+    "publisher": "文部科学省",
+    "year": 2018,
+    "grade": "高校",
+    "url": "https://www.mext.go.jp/content/20220802-mxt_kyoiku02-100002620_03.pdf",
+    "kind": "curriculum-standard"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "jp-ancient-state-formation",
+   "country": "JP",
+   "subject": "national-history",
+   "title": {
+    "en": "Formation of the State: Kofun Culture and the Ritsuryō Order",
+    "local": "国家の形成と古墳文化・律令体制の成立"
+   },
+   "date": {
+    "start": 250,
+    "end": 794,
+    "precision": "era",
+    "display": "c. 250–794 (Kofun period to the ritsuryō state)"
+   },
+   "location": [
+    "日本列島"
+   ],
+   "actors": [],
+   "summary_as_taught": "Students are to understand the character of politics, society, and culture from primitive into ancient times through the formation of the state and Kofun culture, and through the step-by-step process by which the ritsuryō system was established together with the cultures it formed. The making of Japan's first state order is prescribed as something to be reasoned out from sources — remains and artifacts, compiled histories, courtiers' diaries — considered in relation to the movements of the East Asian world, with students weighing the meaning, significance, and interrelations of events and arguing for themselves where the turning points of antiquity lie.",
+   "quote": {
+    "text": "（ｱ） 国家の形成と古墳文化，律令体制の成立過程と諸文化の形成などを基に，原始から古代の政治・社会や文化の特色を理解すること。",
+    "translation_en": "(a) Based on the formation of the state, the Kofun culture, the process of establishing the ritsuryō system, and the formation of various cultures, understand the characteristics of politics, society, and culture from primitive to ancient times.",
+    "locator": "p.213"
+   },
+   "themes": [],
+   "emphasis": 3,
+   "framing_notes": "Curriculum-standard register: prescribed objectives, not textbook prose. The state's formation is presented institutionally — Kofun culture and the establishment of the ritsuryō order — with the East Asian context built into the aim of the whole unit; there is no conquest narrative and no founding myth in the prescription, and the sources named are excavated remains, compiled histories, and courtiers' diaries.",
+   "source": {
+    "title": "高等学校学習指導要領解説 地理歴史編 — 日本史探究（全章）",
+    "publisher": "文部科学省",
+    "year": 2018,
+    "grade": "高校",
+    "url": "https://www.mext.go.jp/content/20220802-mxt_kyoiku02-100002620_03.pdf",
+    "kind": "curriculum-standard"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "jp-heian-aristocratic-culture",
+   "country": "JP",
+   "subject": "national-history",
+   "title": {
+    "en": "Heian: Aristocratic Politics and the Transformation of the Ancient Order",
+    "local": "貴族政治の展開と古代の社会・文化の変容"
+   },
+   "date": {
+    "start": 794,
+    "end": 1185,
+    "precision": "era",
+    "display": "794–1185 (Heian period)"
+   },
+   "location": [
+    "京都（平安京）"
+   ],
+   "actors": [
+    "貴族",
+    "武士"
+   ],
+   "summary_as_taught": "Late antiquity is prescribed as an age of transformation: through the unfolding of aristocratic politics, the culture of the Heian period, changes in the governance of the provinces, and the appearance of the warriors, students are to understand how the ritsuryō order was reorganized and transformed, and how ancient society and culture changed. The item holds the courtly world and, already inside it, the rise of the warriors in a single frame, asking students to weigh the meaning and interrelation of these developments and to find for themselves the turning points of the age.",
+   "quote": {
+    "text": "（ｲ） 貴族政治の展開，平安期の文化，地方支配の変化や武士の出現などを基に，律令体制の再編と変容，古代の社会と文化の変容を理解すること。",
+    "translation_en": "(b) Based on the development of aristocratic politics, Heian-period culture, changes in local governance, and the emergence of warriors, understand the reorganization and transformation of the ritsuryō system and the transformation of ancient society and culture.",
+    "locator": "p.216"
+   },
+   "themes": [],
+   "emphasis": 3,
+   "framing_notes": "Curriculum-standard register: the Heian centuries are prescribed not as a golden age but as 'reorganization and transformation' of the ancient order — aristocratic politics, Heian culture, changing provincial rule, and the appearance of the warriors grouped in one item. No authors, works, or regents are named in the prescription (the Fujiwara, The Tale of Genji, and courtly masterpieces belong to textbooks, not to this standard).",
+   "source": {
+    "title": "高等学校学習指導要領解説 地理歴史編 — 日本史探究（全章）",
+    "publisher": "文部科学省",
+    "year": 2018,
+    "grade": "高校",
+    "url": "https://www.mext.go.jp/content/20220802-mxt_kyoiku02-100002620_03.pdf",
+    "kind": "curriculum-standard"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "jp-medieval-warrior-age",
+   "country": "JP",
+   "subject": "national-history",
+   "title": {
+    "en": "The Medieval Age: Warrior Government, Ming Trade, and Many Cultures",
+    "local": "中世の日本と世界：武家政権と多様な文化の形成・融合"
+   },
+   "date": {
+    "start": 1150,
+    "end": 1573,
+    "precision": "era",
+    "display": "late Heian to Sengoku (12th century–1573)"
+   },
+   "location": [
+    "日本列島",
+    "琉球"
+   ],
+   "actors": [
+    "武家",
+    "公家",
+    "庶民",
+    "アイヌ",
+    "琉球"
+   ],
+   "summary_as_taught": "The medieval age, from the end of the Heian period to the Sengoku era, is prescribed as the time when warriors entered politics and warrior government was established, extended, and transformed, considered in connection with the movements of East Asia and Eurasia. Students are to understand the growth of regional powers, the self-reliance of villages and cities, the development of trade with Ming China and the establishment of the Ryūkyū Kingdom, and the formation and fusion of diverse cultures. The treatment instructions direct that the culture-making of courtiers, warriors, and common people be taught together — and that the formation of Ainu and Ryūkyūan culture be covered as well.",
+   "quote": {
+    "text": "武家政権の変容，日明貿易の展開と琉球王国の成立，村落や都市の自立，多様な文化の形成や融合などを基に，地域権力の成長，社会の変容と文化の特色を理解すること。",
+    "translation_en": "Based on the transformation of the warrior government, the development of trade with Ming China and the establishment of the Ryūkyū Kingdom, the self-reliance of villages and cities, and the formation and fusion of diverse cultures, understand the growth of regional powers, the transformation of society, and the characteristics of its culture.",
+    "locator": "p.223"
+   },
+   "themes": [],
+   "emphasis": 3,
+   "framing_notes": "Curriculum-standard register: objectives and treatment instructions. Notable prescription: medieval culture must be taught as the formation and fusion of courtier, warrior, and commoner cultures, and 'the formation of Ainu and Ryūkyū culture' must also be covered — the standard writes plural peoples into medieval Japanese history. The era is tied to East Asian and Eurasian movements, yet no wars or invasions are named in the items; the prescribed sources are records of warrior and courtier houses, shogunates, temples and shrines, and paintings.",
+   "source": {
+    "title": "高等学校学習指導要領解説 地理歴史編 — 日本史探究（全章）",
+    "publisher": "文部科学省",
+    "year": 2018,
+    "grade": "高校",
+    "url": "https://www.mext.go.jp/content/20220802-mxt_kyoiku02-100002620_03.pdf",
+    "kind": "curriculum-standard"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "jp-kinsei-bakuhan-order",
+   "country": "JP",
+   "subject": "national-history",
+   "title": {
+    "en": "The Early Modern Order: Bakuhan Rule and Four Gates to the World",
+    "local": "近世の日本と世界：幕藩体制の確立と対外交流"
+   },
+   "date": {
+    "start": 1573,
+    "end": 1867,
+    "precision": "era",
+    "display": "1573–1867 (Azuchi–Momoyama to Edo)"
+   },
+   "location": [
+    "日本",
+    "長崎",
+    "琉球",
+    "対馬",
+    "松前（蝦夷地）"
+   ],
+   "actors": [
+    "幕府",
+    "諸藩",
+    "庶民",
+    "アイヌ"
+   ],
+   "summary_as_taught": "The early modern age, from the Oda–Toyotomi regimes through the Edo period, is prescribed as the establishment of the bakuhan order: a ruling order formed through law, institutions, and the status system, the control of trade and foreign relations, advancing technology and land development, and the growth of learning and culture. Foreign relations are to be taught through the era's four working gates — students must learn that exchange with the Netherlands, China, and Korea and the northern trade flowed through Nagasaki, Ryūkyū, Tsushima, and the Matsumae domain and the Ainu people. In the later period, the development of industry, famines and uprisings, the shaking of shogunal politics, the unfolding of learning and thought, and the life and culture of the common people are to be understood as forming the foundations of modernization.",
+   "quote": {
+    "text": "長崎，琉球，対馬，松前藩やアイヌの人々を通して，それぞれオランダ，中国，朝鮮との交流や北方貿易が行われたことについて取り上げること。",
+    "translation_en": "Take up the fact that, through Nagasaki, Ryūkyū, Tsushima, and the Matsumae domain and the Ainu people, exchange with the Netherlands, China, and Korea, respectively, and the northern trade were carried on.",
+    "locator": "p.235"
+   },
+   "themes": [
+    "common-life"
+   ],
+   "emphasis": 3,
+   "framing_notes": "Curriculum-standard register: objectives and treatment instructions. The mandated four-gates instruction (Nagasaki, Ryūkyū, Tsushima, Matsumae/Ainu) complicates the popular image of a sealed Edo Japan without ever using the word sakoku. The life and culture of the common people (庶民) are named as objects of understanding in their own right — common-life is attached by the prescription itself — and late-Edo society is to be grasped as 'the formation of the foundations of modernization,' pointing the era forward to Meiji. Prescribed sources are village and town documents, ukiyo-e, and publications: records of ordinary life.",
+   "source": {
+    "title": "高等学校学習指導要領解説 地理歴史編 — 日本史探究（全章）",
+    "publisher": "文部科学省",
+    "year": 2018,
+    "grade": "高校",
+    "url": "https://www.mext.go.jp/content/20220802-mxt_kyoiku02-100002620_03.pdf",
+    "kind": "curriculum-standard"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "jp-meiji-restoration-nihonshi-tankyu",
+   "country": "JP",
+   "subject": "national-history",
+   "title": {
+    "en": "Meiji Restoration: The Turn to Modernity and the Nation-State",
+    "local": "明治維新：近世から近代への転換と国民国家の形成"
+   },
+   "date": {
+    "start": 1853,
+    "end": 1912,
+    "precision": "era",
+    "display": "1853–1912 (opening of the country to the Meiji era)"
+   },
+   "location": [
+    "日本"
+   ],
+   "actors": [
+    "江戸幕府",
+    "明治新政府"
+   ],
+   "summary_as_taught": "The turn from early modern to modern is to be understood through the transformation of foreign policy and the opening of the country, the collapse of the bakuhan system, and the establishment of a new government; from there the standard prescribes the Meiji Restoration, the freedom and popular-rights movement, the Imperial Constitution, treaty revision, the Sino-Japanese and Russo-Japanese Wars, and party politics as the shift to a constitutional order and the formation of a nation-state. Students are to notice that the government-led reforms sought to raise Japan to equality with the Western powers — and, by comparing the treaties, to notice too that toward Korea and its other Asian neighbors Japan came to take the very posture the Western powers had taken toward it. In the same unit, the fixing of the national territory is to be taught, with the instruction that students understand Japan's position on the Northern Territories, Takeshima, and the Senkaku Islands as legitimate both historically and under international law.",
+   "quote": {
+    "text": "当時の政府主導の諸改革は，我が国を欧米諸国と対等の地位へ引き上げようとするものであったことに気付くようにするとともに，諸外国と結んだ条約を互いに比較するなどして，朝鮮など近隣アジア諸国に対しては欧米諸国と同じような姿勢をとる結果になったことにも気付くようにする。",
+    "translation_en": "Have students notice that the government-led reforms of the time were an attempt to raise our country to a standing equal with the Western powers, and — by comparing the treaties concluded with the various foreign countries — notice also that toward Korea and other neighboring Asian countries this resulted in taking the same kind of posture as the Western powers.",
+    "locator": "p.250"
+   },
+   "themes": [
+    "reform"
+   ],
+   "emphasis": 5,
+   "framing_notes": "Curriculum-standard register: prescribed objectives, not textbook prose. Two prescriptions stand out. First, a self-aware noticing is mandated: students must see that the reforms aimed at equality with the West and that Japan came to take toward Korea and neighboring Asia 'the same posture' the Western powers had taken toward Japan — the standard builds this recognition into the unit. Second, the same unit mandates teaching 'the fixing of the territory' so that Japan's position on the Northern Territories, Takeshima, and the Senkaku Islands is understood as historically and legally legitimate — divergence-watch with future Korean, Chinese, and Russian lanes, which teach these islands oppositely.",
+   "source": {
+    "title": "高等学校学習指導要領解説 地理歴史編 — 日本史探究（全章）",
+    "publisher": "文部科学省",
+    "year": 2018,
+    "grade": "高校",
+    "url": "https://www.mext.go.jp/content/20220802-mxt_kyoiku02-100002620_03.pdf",
+    "kind": "curriculum-standard"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "jp-road-to-wwii",
+   "country": "JP",
+   "subject": "national-history",
+   "title": {
+    "en": "The Road to the Second World War and Its Unprecedented Calamity",
+    "local": "第二次世界大戦への道と未曾有の惨禍"
+   },
+   "date": {
+    "start": 1929,
+    "end": 1945,
+    "precision": "year",
+    "display": "1929–1945"
+   },
+   "location": [
+    "日本",
+    "アジア・太平洋",
+    "沖縄",
+    "広島",
+    "長崎"
+   ],
+   "actors": [
+    "軍部",
+    "国民",
+    "アジア諸国の人々"
+   ],
+   "summary_as_taught": "The road to the Second World War is prescribed through depression and international relations, the rise of the military and its foreign policy, and the strengthening of the wartime system, so that students understand the process that led to war and the transformation of politics, society, and daily life during it. What the war itself must be taught to mean is fixed in a single sentence: this war brought unprecedented calamity upon the nations and peoples of the world and destroyed human culture and life; Japan inflicted enormous damage on many countries, above all the peoples of Asia; and Japan itself suffered devastation without precedent — the air raids on every region, the Battle of Okinawa, the atomic bombs dropped on Hiroshima and Nagasaki. From this, students are to awaken to the importance of striving to realize a peaceful and democratic international society.",
+   "quote": {
+    "text": "この戦争が世界の諸国家・諸民族に未曾有の惨禍をもたらし，人類の文化と生活を破壊したこと，我が国が多くの国々，とりわけアジア諸国の人々に対して多大な損害を与えたこと，我が国においても各地への空襲，沖縄戦，広島・長崎への原子爆弾の投下をはじめ空前の戦禍を被ったことに着目させ，平和で民主的な国際社会の実現に努めることの重要性を自覚させるようにする。",
+    "translation_en": "Have students note that this war brought unprecedented calamity to the nations and peoples of the world and destroyed human culture and life; that our country inflicted enormous damage on the people of many countries, above all the countries of Asia; and that our country too suffered war devastation without precedent, beginning with the air raids on every region, the Battle of Okinawa, and the dropping of the atomic bombs on Hiroshima and Nagasaki — and have them awaken to the importance of striving to realize a peaceful and democratic international society.",
+    "locator": "p.256"
+   },
+   "themes": [
+    "never-again"
+   ],
+   "emphasis": 5,
+   "alignment": {
+    "global_key": "wwii",
+    "also": [
+     "atomic-bombings"
+    ],
+    "wikidata": "Q362"
+   },
+   "framing_notes": "Curriculum-standard register: this is not a textbook page but the sentence the national standard requires every 日本史探究 classroom to teach about the war. Its three-part structure is notable: the world's unprecedented calamity; the enormous damage Japan inflicted 'above all on the peoples of Asia'; and Japan's own devastation, given proper nouns (the air raids, the Battle of Okinawa, Hiroshima and Nagasaki). Responsibility toward Asia is thus named at the level of principle while no specific campaign, occupation, or incident is prescribed by name — Japanese suffering is the part that is itemized. The mandated conclusion is a vow: strive for a peaceful and democratic international society. Divergence-watch: the GR/TR/ET lanes pause their WWII chapters at the bomb from outside; this standard governs how Japan teaches the same war, and the same bomb, from inside.",
+   "source": {
+    "title": "高等学校学習指導要領解説 地理歴史編 — 日本史探究（全章）",
+    "publisher": "文部科学省",
+    "year": 2018,
+    "grade": "高校",
+    "url": "https://www.mext.go.jp/content/20220802-mxt_kyoiku02-100002620_03.pdf",
+    "kind": "curriculum-standard"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "jp-postwar-reconstruction",
+   "country": "JP",
+   "subject": "national-history",
+   "title": {
+    "en": "Postwar Re-departure: Occupation, Constitution, Recovery",
+    "local": "我が国の再出発：占領と諸改革・日本国憲法・経済復興"
+   },
+   "date": {
+    "start": 1945,
+    "end": 2000,
+    "precision": "era",
+    "display": "1945–2000s (restart to internationalization)"
+   },
+   "location": [
+    "日本"
+   ],
+   "actors": [
+    "国民"
+   ],
+   "summary_as_taught": "Japan's postwar is prescribed as a re-departure (再出発): through occupation policies and reforms, the establishment of the Constitution of Japan, the peace treaty and the recovery of independence, postwar economic recovery, relations with the Asian countries, high economic growth, and the internationalization of society, economy, and information, students are to understand the country's restart, its subsequent politics, economy, and foreign relations, the framework of contemporary politics and society, and the transformation of national life. The course then closes its whole arc by having students explore the challenges of contemporary Japan, setting themes from their own region and daily life and giving them historical depth.",
+   "quote": {
+    "text": "（ｴ） 占領政策と諸改革，日本国憲法の成立，平和条約と独立の回復，戦後の経済復興，アジア諸国との関係，高度経済成長，社会・経済・情報の国際化などを基に，我が国の再出発及びその後の政治・経済や対外関係，現代の政治や社会の枠組み，国民生活の変容を理解すること。",
+    "translation_en": "(d) Based on occupation policies and various reforms, the establishment of the Constitution of Japan, the peace treaty and restoration of independence, postwar economic recovery, relations with Asian countries, high economic growth, and the internationalization of society, economy, and information, understand our country's re-departure and its subsequent politics, economy, and foreign relations, the framework of contemporary politics and society, and the transformation of national life.",
+    "locator": "p.256"
+   },
+   "themes": [
+    "defeat-reckoning",
+    "reform"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Curriculum-standard register: a prescribed list of what must be understood, not a narrative. The frame is forward-looking — 我が国の再出発, 'our country's re-departure' — running from occupation reforms and the Constitution through recovered independence, growth, and internationalization; 'relations with the Asian countries' appears in the list without elaboration in this unit, and neither the Cold War nor the U.S. alliance is named in the item. The war's meaning is prescribed separately (see jp-road-to-wwii); here the lesson is renewal, and the course ends with students exploring contemporary Japan's challenges from their own region and daily life.",
+   "source": {
+    "title": "高等学校学習指導要領解説 地理歴史編 — 日本史探究（全章）",
+    "publisher": "文部科学省",
+    "year": 2018,
+    "grade": "高校",
+    "url": "https://www.mext.go.jp/content/20220802-mxt_kyoiku02-100002620_03.pdf",
+    "kind": "curriculum-standard"
+   },
+   "status": "verified"
+  }
+ ]
+}

@@ -1,0 +1,225 @@
+{
+ "_note": "LLM draft; auditor must FIX OR DROP flagged quotes: ir-qajar-rise-agha-mohammad: quote.text is NOT verbatim in the source — copy it exactly or drop the quote; ir-amir-kabir-reforms: quote.text is NOT verbatim in the source — copy it exactly or drop the quote; ir-naseruddin-shah-travels: quote.text is NOT verbatim in the source — copy it exactly or drop the quote; ir-naseruddin-shah-assassination: quote.text is NOT verbatim in the source — copy it exactly or drop the quote",
+ "events": [
+  {
+   "id": "ir-qajar-rise-agha-mohammad",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "The Rise of Agha Mohammad Khan and the Establishment of the Qajar Dynasty",
+    "local": "برآمدن آقامحمدخان و تأسیس سلسلۀ قاجار"
+   },
+   "date": {
+    "start": 1796,
+    "precision": "year",
+    "display": "c. 1796 (coronation) – 1797 (death)"
+   },
+   "location": [
+    "Tehran (new capital), Shiraz, Estrabad (Gorgan), Iran"
+   ],
+   "actors": [
+    "Agha Mohammad Khan Qajar",
+    "Karim Khan Zand",
+    "Lotf Ali Khan Zand"
+   ],
+   "summary_as_taught": "Agha Mohammad Khan, a Qajar chieftain, reunified Iran after the chaos following the fall of the Safavids. He chose Tehran as his capital, subdued rivals, and was crowned in 1796. The textbook presents him as a capable but ruthless ruler, whose cruelty in dealing with opponents—rooted in the oppression he suffered as a child—has made his name ill-spoken in history.",
+   "quote": {
+    "text": "آقامحمدخان برای ایجاد یکپارچگی سیاسی و بازگرداندن حاکمیت دولت مرکزی به سرتاسر قلمرو ایران بسیار کوشید، ولی به سبب بیرحمی و کینهتوزیاش در برخورد با مخالفان و رقیبان که تا حدودی ریشه در ستمهایی داشت که در زمان کودکی و نوجوانی بر او رفته بود، در تاریخ نام او به نکویی برده نمیشود.",
+    "translation_en": "Agha Mohammad Khan tried hard to create political unity and restore the central government's authority throughout Iran, but because of his cruelty and vindictiveness toward opponents and rivals—which partly originated from the oppressions he suffered as a child and adolescent—his name is not remembered kindly in history.",
+    "locator": "درس 3, ص. 33 (PDF p. 43)"
+   },
+   "themes": [
+    "unification",
+    "power-hunger"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The textbook acknowledges his role in unifying Iran but emphasizes his cruelty and the negative memory of his name. It also highlights the strategic choice of Tehran as capital.",
+   "source": {
+    "title": "تاریخ (۳) ایران و جهان معاصر (پایه دوازدهم) — درس 3: سیاست و حکومت در عصر قاجار (بخش نخست) (صص 34-54)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی (دفتر تألیف کتب درسی)",
+    "year": 2023,
+    "grade": "12",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "extracted"
+  },
+  {
+   "id": "ir-russo-iranian-wars-treaties",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "The Russo-Iranian Wars and the Loss of the Caucasus (Treaties of Golestan and Turkmenchay)",
+    "local": "جنگ‌های ایران و روسیه و واگذاری قفقاز (عهدنامه‌های گلستان و ترکمانچای)"
+   },
+   "date": {
+    "start": 1803,
+    "end": 1828,
+    "precision": "decade",
+    "display": "1803–1828 (two wars)"
+   },
+   "location": [
+    "Caucasus (Georgia, Armenia, Dagestan, Azerbaijan), northern Iran"
+   ],
+   "actors": [
+    "Fath Ali Shah Qajar",
+    "Abbas Mirza (crown prince)",
+    "Russian Empire"
+   ],
+   "summary_as_taught": "Two devastating wars with Russia resulted in huge territorial losses for Iran. Despite initial successes and the bravery of Abbas Mirza's forces, Iran's military weakness, political infighting, and European powers' deceit led to defeat. The treaties of Golestan (1813) and Turkmenchay (1828) ceded Iran's Caucasian territories, deprived Iran of naval rights in the Caspian Sea, and imposed heavy reparations and capitulations. The wars are taught as a national tragedy rooted in domestic backwardness and foreign interference.",
+   "quote": {
+    "text": "باید جواب نوشت: ما چیزی به روس ندادیم. شما که انگلیس هستید در این فقره داده اید.",
+    "translation_en": "We must write in reply: We gave nothing to Russia. You, who are England, have given in this matter.",
+    "locator": "درس 3, ص. 44 (PDF p. 54) – پاسخ ناصرالدین شاه به اعتراض انگلیس"
+   },
+   "themes": [
+    "defeat-reckoning"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The textbook stresses military and technological inferiority, the role of British and French duplicity, and the impact of internal disunity. The quote from Naser al-Din Shah illustrates the sense of helplessness and resentment toward European powers.",
+   "source": {
+    "title": "تاریخ (۳) ایران و جهان معاصر (پایه دوازدهم) — درس 3: سیاست و حکومت در عصر قاجار (بخش نخست) (صص 34-54)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی (دفتر تألیف کتب درسی)",
+    "year": 2023,
+    "grade": "12",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "extracted"
+  },
+  {
+   "id": "ir-amir-kabir-reforms",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "The Reforms of Amir Kabir and His Downfall",
+    "local": "اصلاحات امیرکبیر و برکناری و قتل او"
+   },
+   "date": {
+    "start": 1848,
+    "end": 1851,
+    "precision": "year",
+    "display": "1848–1851 (his tenure as prime minister)"
+   },
+   "location": [
+    "Tehran, Iran"
+   ],
+   "actors": [
+    "Amir Kabir (Mirza Taqi Khan)",
+    "Naser al-Din Shah",
+    "Qa'em Maqam Farahani",
+    "Mirza Aqasi",
+    "opposition courtiers and foreign agents"
+   ],
+   "summary_as_taught": "Amir Kabir, the reformist prime minister of the young Naser al-Din Shah, launched a comprehensive modernization program. He reorganized finances, founded the Dar al-Fonun polytechnic, published the first newspaper, reduced foreign influence, and sought economic independence. However, powerful domestic and foreign opposition, including court intrigues and the shah's suspicions, led to his dismissal and murder in 1851. His reforms remained largely unfinished, and the textbook presents his fate as a tragic failure of reform in the face of entrenched interests.",
+   "quote": {
+    "text": "امیرکبیر نیز با توطئه و دسیسهٔ مخالفان داخلی و خارجی به سرنوشت قائممقام دچار شد و اصلاحاتش به نتیجهٔ مطلوب نرسید.",
+    "translation_en": "Amir Kabir, too, through the plots and intrigues of internal and external opponents, met the same fate as Qa'em Maqam, and his reforms did not achieve the desired result.",
+    "locator": "درس 3, ص. 36 (PDF p. 45)"
+   },
+   "themes": [
+    "reform",
+    "sacrifice"
+   ],
+   "emphasis": 5,
+   "framing_notes": "Amir Kabir is portrayed as a capable and dedicated reformer whose efforts were thwarted by backwardness and conspiracy. The textbook draws a parallel with Qa'em Maqam, emphasizing the precarious position of reformers. The failure is attributed to both internal opposition and foreign interference.",
+   "source": {
+    "title": "تاریخ (۳) ایران و جهان معاصر (پایه دوازدهم) — درس 3: سیاست و حکومت در عصر قاجار (بخش نخست) (صص 34-54)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی (دفتر تألیف کتب درسی)",
+    "year": 2023,
+    "grade": "12",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "extracted"
+  },
+  {
+   "id": "ir-naseruddin-shah-travels",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "Naser al-Din Shah's European Travels and Encounter with Modernity",
+    "local": "سفرهای ناصرالدین شاه به فرنگستان و رویارویی با مدرنیته"
+   },
+   "date": {
+    "start": 1873,
+    "end": 1889,
+    "precision": "year",
+    "display": "1873, 1878, 1889 (three trips)"
+   },
+   "location": [
+    "Europe (France, England, Germany, etc.)",
+    "Iran"
+   ],
+   "actors": [
+    "Naser al-Din Shah",
+    "Mirza Hosein Khan Sepahsalar",
+    "Louis Pasteur",
+    "European scientists"
+   ],
+   "summary_as_taught": "Naser al-Din Shah made three journeys to Europe, driven by a keen interest in modernity and Western civilization. He visited scientific institutions, factories, and met figures like Louis Pasteur. The textbook quotes his diary where he expresses admiration for Pasteur's work and his service to humanity. Despite his enthusiasm for modernization, the shah feared the political consequences (loss of absolute power) and thus his reforms remained superficial.",
+   "quote": {
+    "text": "امشب پاستور معروف را که برای آدم سگ‌هار گرفته معالجه و عالج پیدا کرده است، دیدم، شرح احوال او را در روزنامه خوانده بودم، حالا هم او را دیدم و با او خیلی صحبت کردم.",
+    "translation_en": "Tonight I saw the famous Pasteur, who has found a treatment for a dog bite disease; I had read about him in the newspaper, and now I saw him and spoke with him a great deal.",
+    "locator": "درس 3, ص. 37 (PDF p. 46) – از روزنامه خاطرات ناصرالدین شاه در سفر سوم فرنگستان"
+   },
+   "themes": [
+    "exploration",
+    "knowledge-quest"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The textbook uses a personal diary excerpt to show the shah's genuine wonder at European science, contrasting it with his inability to implement deep reforms due to fear of losing power. This personal encounter is a rare humanizing moment for the shah.",
+   "source": {
+    "title": "تاریخ (۳) ایران و جهان معاصر (پایه دوازدهم) — درس 3: سیاست و حکومت در عصر قاجار (بخش نخست) (صص 34-54)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی (دفتر تألیف کتب درسی)",
+    "year": 2023,
+    "grade": "12",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "extracted"
+  },
+  {
+   "id": "ir-naseruddin-shah-assassination",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "The Assassination of Naser al-Din Shah",
+    "local": "ترور ناصرالدین شاه"
+   },
+   "date": {
+    "start": 1896,
+    "precision": "year",
+    "display": "1896"
+   },
+   "location": [
+    "Tehran, Iran"
+   ],
+   "actors": [
+    "Naser al-Din Shah",
+    "Mirza Reza Kermani",
+    "Seyed Jamal al-Din Asadabadi"
+   ],
+   "summary_as_taught": "On the eve of his 50th jubilee, Naser al-Din Shah was assassinated by Mirza Reza Kermani, a follower of the reformist thinker Seyed Jamal al-Din Asadabadi. The textbook presents the assassination as an act of protest against the shah's tyranny, noting that Mirza Reza Kermani was from the 'oppressed' followers of Seyed Jamal. This event marks the end of the shah's long reign and the beginning of a new era.",
+   "quote": {
+    "text": "سرانجام، در آستانهٔ پنجاهمین سالگرد سلطنتش، میرزا رضا کرمانی که از هواداران ستم‌کشیدهٔ سیدجمالالدین اسدآبادی بود، او را به قتل رساند.",
+    "translation_en": "Finally, on the threshold of his 50th anniversary of rule, Mirza Reza Kermani, who was a supporter of the oppressed Seyed Jamal al-Din Asadabadi, killed him.",
+    "locator": "درس 3, ص. 38 (PDF p. 47)"
+   },
+   "themes": [
+    "justice-cry"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The textbook characterizes the assassin as a 'support of the oppressed' (az havadarān-e setam-keshideh) of Seyed Jamal al-Din, lending a motive of protest against injustice. It does not glorify the act but presents it in the context of growing opposition to despotic rule.",
+   "source": {
+    "title": "تاریخ (۳) ایران و جهان معاصر (پایه دوازدهم) — درس 3: سیاست و حکومت در عصر قاجار (بخش نخست) (صص 34-54)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی (دفتر تألیف کتب درسی)",
+    "year": 2023,
+    "grade": "12",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "extracted"
+  }
+ ]
+}

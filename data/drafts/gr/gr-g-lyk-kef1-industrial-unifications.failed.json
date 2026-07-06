@@ -1,0 +1,399 @@
+{
+ "_note": "FAILED draft kept for diagnosis",
+ "attempts": [
+  {
+   "round": 0,
+   "usage": {
+    "prompt_tokens": 24404,
+    "completion_tokens": 8000,
+    "total_tokens": 32404,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 5176
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 24404
+   },
+   "secs": 59.1,
+   "problems": [
+    "output was not valid JSON: Unterminated string starting at: line 126 column 17 (char 9543)"
+   ]
+  },
+  {
+   "round": 1,
+   "usage": {
+    "prompt_tokens": 24444,
+    "completion_tokens": 8000,
+    "total_tokens": 32444,
+    "prompt_tokens_details": {
+     "cached_tokens": 24320
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 4130
+    },
+    "prompt_cache_hit_tokens": 24320,
+    "prompt_cache_miss_tokens": 124
+   },
+   "secs": 55.8,
+   "problems": [
+    "output was not valid JSON: Expecting value: line 183 column 17 (char 13305)"
+   ]
+  },
+  {
+   "round": 2,
+   "usage": {
+    "prompt_tokens": 24441,
+    "completion_tokens": 6669,
+    "total_tokens": 31110,
+    "prompt_tokens_details": {
+     "cached_tokens": 24320
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 2900
+    },
+    "prompt_cache_hit_tokens": 24320,
+    "prompt_cache_miss_tokens": 121
+   },
+   "secs": 52.7,
+   "problems": [
+    "gr-german-unification: quote.text is NOT verbatim in the source — copy it exactly or drop the quote"
+   ]
+  },
+  {
+   "round": 3,
+   "usage": {
+    "prompt_tokens": 24442,
+    "completion_tokens": 8000,
+    "total_tokens": 32442,
+    "prompt_tokens_details": {
+     "cached_tokens": 24320
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 6393
+    },
+    "prompt_cache_hit_tokens": 24320,
+    "prompt_cache_miss_tokens": 122
+   },
+   "secs": 62.7,
+   "problems": [
+    "output was not valid JSON: Unterminated string starting at: line 62 column 18 (char 4086)"
+   ]
+  },
+  {
+   "round": 4,
+   "usage": {
+    "prompt_tokens": 24444,
+    "completion_tokens": 5581,
+    "total_tokens": 30025,
+    "prompt_tokens_details": {
+     "cached_tokens": 24320
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 1087
+    },
+    "prompt_cache_hit_tokens": 24320,
+    "prompt_cache_miss_tokens": 124
+   },
+   "secs": 46.1,
+   "problems": [
+    "gr-german-unification: quote.text is NOT verbatim in the source — copy it exactly or drop the quote"
+   ]
+  }
+ ],
+ "events": [
+  {
+   "id": "gr-crimean-war-impact",
+   "country": "GR",
+   "subject": "national-history",
+   "title": {
+    "en": "The Crimean War and the Greek Revolution of 1854",
+    "local": "Ο Κριμαϊκός Πόλεμος και η Επανάσταση του 1854"
+   },
+   "date": {
+    "start": 1853,
+    "end": 1856,
+    "precision": "year",
+    "display": "1853–1856"
+   },
+   "location": [
+    "Crimea",
+    "Epirus",
+    "Thessaly",
+    "Macedonia",
+    "Piraeus"
+   ],
+   "actors": [
+    "Florence Nightingale",
+    "King Otto",
+    "the Greek government",
+    "British and French forces"
+   ],
+   "summary_as_taught": "The Crimean War, fought between Russia and the Ottoman Empire with British and French support, sparked a Greek uprising in Epirus and Thessaly in 1854. The Greek king and government supported the rebellion, but Britain and France blockaded Piraeus and forced Otto to dismiss his Russophile government. The failure of the revolution and the Anglo-French intervention marked a turning point in Greek politics, weakening Russophilia and strengthening anti-Slavism. The war also highlighted the brutal conditions for soldiers, with Florence Nightingale emerging as a heroic figure organizing care for the wounded.",
+   "quote": {
+    "text": "Η επανάσταση του 1854 ξέσπασε με την ευκαιρία του Κριμαϊκού Πολέμου κατά τα μέσα του Ιανουαρίου, πρώτα στην Ήπειρο (Ραδοβίζι), με αφορμή τη φορολογική καταπίεση, και σχεδόν ταυτόχρονα στη Θεσσαλία (Αγραφα).",
+    "translation_en": "The revolution of 1854 broke out on the occasion of the Crimean War in mid-January, first in Epirus (Radovizi), on the occasion of tax oppression, and almost simultaneously in Thessaly (Agrafa).",
+    "locator": "Section 5, quote from Stefanos Papadopoulos"
+   },
+   "themes": [
+    "liberation",
+    "defeat-reckoning"
+   ],
+   "emphasis": 5,
+   "framing_notes": "This event is the emotional peak for Greek national history in the chapter. The textbook emphasizes the disillusionment with Russia and the shift toward Western orientation, framing the failed uprising as a lesson in realpolitik. The heroic image of Florence Nightingale is also presented, but with less emphasis than the Greek national narrative.",
+   "source": {
+    "title": "Ιστορία του Νέου και του Σύγχρονου Κόσμου (1815–σήμερα), Γ΄ Λυκείου — ΚΕΦΑΛΑΙΟ Α΄ (μέρος 2): Ανατολικό ζήτημα, Βιομηχανική επανάσταση, ιταλική και γερμανική ενοποίηση, η Αμερικανική ήπειρος (pp. 5-8)",
+    "publisher": "ΙΤΥΕ Διόφαντος",
+    "year": 2020,
+    "grade": "Γ΄ Λυκείου",
+    "url": "http://ebooks.edu.gr/ebooks/v/html/8547/5307/Istoria_G-Lykeiou_html-apli/index1_5.html",
+    "kind": "official-textbook"
+   },
+   "status": "extracted"
+  },
+  {
+   "id": "gr-industrial-revolution",
+   "country": "GR",
+   "subject": "national-history",
+   "title": {
+    "en": "The Industrial Revolution and the rise of social movements",
+    "local": "Η Βιομηχανική Επανάσταση και η άνοδος των κοινωνικών κινημάτων"
+   },
+   "date": {
+    "start": 1760,
+    "end": 1850,
+    "precision": "era",
+    "display": "1760–1850"
+   },
+   "location": [
+    "England",
+    "Europe",
+    "USA"
+   ],
+   "actors": [
+    "James Watt",
+    "George Stephenson",
+    "Ned Ludd",
+    "Elizabeth Cady Stanton",
+    "Karl Marx"
+   ],
+   "summary_as_taught": "The Industrial Revolution began in England due to favorable conditions: capital, labor, coal, and colonies. Key inventions like the steam engine and spinning jenny transformed production. The factory system led to horrific working conditions, especially for children, sparking the Luddite movement, trade unions, and feminist movements. The first women's rights convention in 1848 and the publication of the Communist Manifesto reflected the growing social tensions. The revolution spread to Europe and the USA, creating a global economic system centered on the industrial core.",
+   "quote": {
+    "text": "Ανάμεσα στα παιδιά που απασχολούνται στα ορυχεία της Αγγλίας υπάρχουν πάντα και παντού μερικά που είναι μικρότερα από έξι ετών.",
+    "translation_en": "Among the children employed in the mines of England there are always and everywhere some who are younger than six years old.",
+    "locator": "Section 6, quote from Lein Weissensteiner"
+   },
+   "themes": [
+    "reform",
+    "justice-cry",
+    "endurance"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The textbook treats the Industrial Revolution as a turning point in world history, emphasizing both progress (productivity, population growth) and its dark side (child labor, social conflict). The inclusion of feminist and labor movements shows a balanced view, though the focus remains on England as the pioneer.",
+   "source": {
+    "title": "Ιστορία του Νέου και του Σύγχρονου Κόσμου (1815–σήμερα), Γ΄ Λυκείου — ΚΕΦΑΛΑΙΟ Α΄ (μέρος 2): Ανατολικό ζήτημα, Βιομηχανική επανάσταση, ιταλική και γερμανική ενοποίηση, η Αμερικανική ήπειρος (pp. 9-12)",
+    "publisher": "ΙΤΥΕ Διόφαντος",
+    "year": 2020,
+    "grade": "Γ΄ Λυκείου",
+    "url": "http://ebooks.edu.gr/ebooks/v/html/8547/5307/Istoria_G-Lykeiou_html-apli/index1_6.html",
+    "kind": "official-textbook"
+   },
+   "status": "extracted"
+  },
+  {
+   "id": "gr-1848-revolutions",
+   "country": "GR",
+   "subject": "national-history",
+   "title": {
+    "en": "The Revolutions of 1848 and the failure of liberal nationalism",
+    "local": "Οι Επαναστάσεις του 1848 και η αποτυχία του φιλελεύθερου εθνικισμού"
+   },
+   "date": {
+    "start": 1848,
+    "end": 1849,
+    "precision": "year",
+    "display": "1848–1849"
+   },
+   "location": [
+    "Paris",
+    "Vienna",
+    "Budapest",
+    "Frankfurt",
+    "Prague"
+   ],
+   "actors": [
+    "Lajos Kossuth",
+    "Franz Palacky",
+    "Frederick William IV",
+    "Metternich"
+   ],
+   "summary_as_taught": "The 1848 revolution in Paris sparked uprisings across Europe. In the Austrian Empire, Hungarian patriots led by Kossuth demanded a constitution, while Czech nationalists under Palacky sought autonomy. The Frankfurt Assembly attempted to create a unified German state but refused to compromise with Prussian absolutism. The revolutions ultimately failed due to rivalries among nationalities and military intervention. In France, Louis Napoleon Bonaparte emerged as a new strongman, promising glory from the past.",
+   "quote": {
+    "text": "Η επανάσταση στη Γαλλία υπήρξε το σύνθημα για διάφορες εξεγέρσεις σε πολλές χώρες της ηπειρωτικής Ευρώπης, ιδίως στην Αυστρία και στις γερμανικές χώρες.",
+    "translation_en": "The revolution in France was the signal for various uprisings in many continental European countries, especially in Austria and the German states.",
+    "locator": "Section 7, first paragraph under 1848"
+   },
+   "themes": [
+    "liberation",
+    "defeat-reckoning",
+    "unification"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The textbook presents 1848 as a pivotal but failed attempt to establish liberal and national states. The focus is on the fragmentation of the Habsburg Empire and the eventual triumph of conservatism. The role of nationalism is critically examined.",
+   "source": {
+    "title": "Ιστορία του Νέου και του Σύγχρονου Κόσμου (1815–σήμερα), Γ΄ Λυκείου — ΚΕΦΑΛΑΙΟ Α΄ (μέρος 2): Ανατολικό ζήτημα, Βιομηχανική επανάσταση, ιταλική και γερμανική ενοποίηση, η Αμερικανική ήπειρος (pp. 13-14)",
+    "publisher": "ΙΤΥΕ Διόφαντος",
+    "year": 2020,
+    "grade": "Γ΄ Λυκείου",
+    "url": "http://ebooks.edu.gr/ebooks/v/html/8547/5307/Istoria_G-Lykeiou_html-apli/index1_7.html",
+    "kind": "official-textbook"
+   },
+   "status": "extracted"
+  },
+  {
+   "id": "gr-italian-unification",
+   "country": "GR",
+   "subject": "national-history",
+   "title": {
+    "en": "Italian Unification: from a 'geographical expression' to a kingdom",
+    "local": "Ιταλική Ενοποίηση: από μια «γεωγραφική έκφραση» σε βασίλειο"
+   },
+   "date": {
+    "start": 1859,
+    "end": 1871,
+    "precision": "year",
+    "display": "1859–1871"
+   },
+   "location": [
+    "Piedmont",
+    "Venetia",
+    "Rome",
+    "Turin"
+   ],
+   "actors": [
+    "Cavour",
+    "Victor Emmanuel II",
+    "Giuseppe Garibaldi",
+    "Napoleon III"
+   ],
+   "summary_as_taught": "Italy in 1859 was still a 'geographical expression', fragmented into many states. Cavour, the liberal prime minister of Piedmont, modernized the kingdom and skillfully used diplomacy and war to unify Italy. After the 1859 war against Austria, plebiscites in central and southern Italian states voted to join Piedmont. In 1861, the first Italian parliament proclaimed Victor Emmanuel II king. Venetia was added in 1866 after an alliance with Prussia, and Rome was annexed in 1871 during the Franco-Prussian War, becoming the capital.",
+   "quote": {
+    "text": "Την ενοποίηση προωθούσαν οι φιλελεύθεροι διανοούμενοι, καθώς και οι έμποροι και άλλοι εκπρόσωποι των Ιταλών αστών, που επιδίωκαν την κατάργηση των κρατικών συνόρων και των δασμολογικών και άλλων νομικών φραγμών στις ιταλικές χώρες.",
+    "translation_en": "Unification was promoted by liberal intellectuals, as well as merchants and other representatives of the Italian bourgeoisie, who sought the abolition of state borders and tariff and other legal barriers in the Italian lands.",
+    "locator": "Section 7, paragraph on Italian unification"
+   },
+   "themes": [
+    "unification",
+    "reform"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The textbook presents Italian unification as a successful top-down process led by a liberal monarchist state (Piedmont), contrasting with the failed popular revolutions of 1848. Cavour is portrayed as a pragmatic and capable leader.",
+   "source": {
+    "title": "Ιστορία του Νέου και του Σύγχρονου Κόσμου (1815–σήμερα), Γ΄ Λυκείου — ΚΕΦΑΛΑΙΟ Α΄ (μέρος 2): Ανατολικό ζήτημα, Βιομηχανική επανάσταση, ιταλική και γερμανική ενοποίηση, η Αμερικανική ήπειρος (pp. 14-16)",
+    "publisher": "ΙΤΥΕ Διόφαντος",
+    "year": 2020,
+    "grade": "Γ΄ Λυκείου",
+    "url": "http://ebooks.edu.gr/ebooks/v/html/8547/5307/Istoria_G-Lykeiou_html-apli/index1_7.html",
+    "kind": "official-textbook"
+   },
+   "status": "extracted"
+  },
+  {
+   "id": "gr-german-unification",
+   "country": "GR",
+   "subject": "national-history",
+   "title": {
+    "en": "German Unification: blood and iron under Bismarck",
+    "local": "Γερμανική Ενοποίηση: με σίδερο και αίμα υπό τον Μπίσμαρκ"
+   },
+   "date": {
+    "start": 1862,
+    "end": 1871,
+    "precision": "year",
+    "display": "1862–1871"
+   },
+   "location": [
+    "Prussia",
+    "Austria",
+    "France",
+    "Versailles"
+   ],
+   "actors": [
+    "Otto von Bismarck",
+    "William I",
+    "Napoleon III",
+    "Helmuth von Moltke"
+   ],
+   "summary_as_taught": "Bismarck, as Prussian chancellor, deliberately pursued German unification 'with iron and blood'. He defeated Austria in the Seven Weeks' War (1866), dissolving the German Confederation and excluding Austria from German affairs. Then he provoked the Franco-Prussian War (1870-71), leading to a decisive Prussian victory at Sedan. The German Empire was proclaimed in the Hall of Mirrors at Versailles on January 18, 1871. France ceded Alsace-Lorraine and paid heavy reparations. The textbook contrasts Bismarck's realism with Napoleon III's blundering, and notes that Bismarck's legacy was a powerful but unstable state.",
+   "quote": {
+    "text": "Οπωσδήποτε η ένωση της Γερμανίας κάτω από την ηγεσία της Πρωσίας θα περάσει από μια σειρά γεγονότων και συγκρούσεων, για να πραγματοποιηθεί τελικά 'με το σίδερο και με το αίμα', όπως από παλαιότερα το είχε διατυπώσει προγραμματικά ο Μπίσμαρκ.",
+    "translation_en": "In any case, the unification of Germany under Prussian leadership would go through a series of events and conflicts to be finally realized 'with iron and blood', as Bismarck had programmatically formulated earlier.",
+    "locator": "Section 7, quote from I. Dimakis"
+   },
+   "themes": [
+    "unification",
+    "power-hunger"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The textbook treats German unification as the central event of the period, emphasizing Realpolitik and Bismarck's genius. The Kissinger comparison is included to highlight the long-term consequences of Bismarck's authoritarian methods. The emotional peak is the proclamation at Versailles, framed as a humiliation for France.",
+   "source": {
+    "title": "Ιστορία του Νέου και του Σύγχρονου Κόσμου (1815–σήμερα), Γ΄ Λυκείου — ΚΕΦΑΛΑΙΟ Α΄ (μέρος 2): Ανατολικό ζήτημα, Βιομηχανική επανάσταση, ιταλική και γερμανική ενοποίηση, η Αμερικανική ήπειρος (pp. 16-19)",
+    "publisher": "ΙΤΥΕ Διόφαντος",
+    "year": 2020,
+    "grade": "Γ΄ Λυκείου",
+    "url": "http://ebooks.edu.gr/ebooks/v/html/8547/5307/Istoria_G-Lykeiou_html-apli/index1_7.html",
+    "kind": "official-textbook"
+   },
+   "status": "extracted"
+  },
+  {
+   "id": "gr-american-civil-war",
+   "country": "GR",
+   "subject": "national-history",
+   "title": {
+    "en": "The American Civil War: emancipation and the preservation of the Union",
+    "local": "Ο Αμερικανικός Εμφύλιος Πόλεμος: χειραφέτηση και διάσωση της Ένωσης"
+   },
+   "date": {
+    "start": 1861,
+    "end": 1865,
+    "precision": "year",
+    "display": "1861–1865"
+   },
+   "location": [
+    "United States",
+    "Fort Sumter",
+    "Gettysburg",
+    "Appomattox"
+   ],
+   "actors": [
+    "Abraham Lincoln",
+    "Union Army",
+    "Confederate States"
+   ],
+   "summary_as_taught": "The American Civil War was caused by the Southern states' refusal to abolish slavery and their secession from the Union. President Lincoln's primary goal was to preserve the Union, but he also framed emancipation as essential to saving 'the last best hope of earth'. The industrial North defeated the agrarian South, which relied on slavery. The war cost 720,000 lives and led to the abolition of slavery. After the war, the USA experienced unprecedented economic growth, becoming a global industrial power by the 1870s.",
+   "quote": {
+    "text": "Παραχωρώντας ελευθερία στους σκλάβους, διασφαλίζουμε την ελευθερία των ελευθέρων - αξιοπρεπείς και ως προς ότι δίνουμε και ως προς ότι διατηρούμε. Θα σώσουμε αξιοπρεπώς ή αθλίως θα χάσουμε την τελευταία καλή ελπίδα του κόσμου.",
+    "translation_en": "In giving freedom to the slave, we assure freedom to the free - honorable alike in what we give and what we preserve. We shall nobly save, or meanly lose, the last best hope of earth.",
+    "locator": "Section 8, quote from Abraham Lincoln's Annual Message to Congress, December 1, 1862"
+   },
+   "themes": [
+    "liberation",
+    "inner-war",
+    "reform"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The textbook emphasizes the moral dimension (slavery) and the outcome (industrial growth). Lincoln is presented as a heroic figure focused on the Union. The quote is used to highlight the democratic stakes. The chapter contrasts the USA's success with the underdevelopment of Latin America, attributing it to institutions and culture.",
+   "source": {
+    "title": "Ιστορία του Νέου και του Σύγχρονου Κόσμου (1815–σήμερα), Γ΄ Λυκείου — ΚΕΦΑΛΑΙΟ Α΄ (μέρος 2): Ανατολικό ζήτημα, Βιομηχανική επανάσταση, ιταλική και γερμανική ενοποίηση, η Αμερικανική ήπειρος (pp. 20-23)",
+    "publisher": "ΙΤΥΕ Διόφαντος",
+    "year": 2020,
+    "grade": "Γ΄ Λυκείου",
+    "url": "http://ebooks.edu.gr/ebooks/v/html/8547/5307/Istoria_G-Lykeiou_html-apli/index1_8.html",
+    "kind": "official-textbook"
+   },
+   "status": "extracted"
+  }
+ ]
+}

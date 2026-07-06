@@ -1,0 +1,293 @@
+{
+ "_note": "From History Student Textbook Grade 9 (Ministry of Education, Ethiopia, 2022), Units 4-6 and start of Unit 7 (pp. 74-131); drafted by deepseek/deepseek-v4-flash, audited.",
+ "events": [
+  {
+   "id": "et-rise-of-islam",
+   "country": "ET",
+   "subject": "world-history",
+   "title": {
+    "en": "The Rise and Expansion of Islam",
+    "local": "The Rise and Expansion of Islam"
+   },
+   "date": {
+    "start": 610,
+    "precision": "year",
+    "display": "c. 610 AD"
+   },
+   "location": [
+    "Arabian Peninsula",
+    "Mecca",
+    "Medina",
+    "North Africa",
+    "Spain",
+    "Central Asia"
+   ],
+   "actors": [
+    "Prophet Mohammed",
+    "Quraysh Arabs",
+    "Umayyad Caliphate",
+    "Abbasid Caliphate"
+   ],
+   "summary_as_taught": "The rise of Islam in the early seventh century AD was a great event in the history of the world, beginning with the life and teaching of the Prophet Mohammed in Mecca around 610 AD. Persecuted by the Quraysh Arabs, the Prophet and his followers moved to Medina in 622 AD — the Hejira, which marked the beginning year of the Islamic calendar. After the Prophet's death, the great Arab conquests under the Umayyad and then Abbasid caliphates created a Muslim Arab empire stretching from North Africa and Spain in the west to Central Asia in the east, changing the political, religious and social structures of the Near East and Middle East.",
+   "quote": {
+    "text": "The rise of Islam in the early seventh century AD was a great event in the history of the world.",
+    "translation_en": "The rise of Islam in the early seventh century AD was a great event in the history of the world.",
+    "locator": "page 77"
+   },
+   "themes": [],
+   "emphasis": 3,
+   "framing_notes": "Taught respectfully and factually as a pivotal world event, with the meaning of 'Islam' and 'Muslim' explained to students. The treatment is notably positive for a world-history unit: later sections credit Islam with promoting trade, linking diverse African peoples 'through better cultural understanding and a spirit of cooperation', and powering the rise of the great West African empires. No national spirit is attached; Ethiopia's own Muslim sultanates are reserved for the following unit.",
+   "source": {
+    "title": "History Student Textbook Grade 9 — The Middle Ages and Early Modern World, Peoples and States of Africa to 1500, and Africa and the Outside World 1500-1880s (Units 4-6, start of 7) (pp. 74-131)",
+    "publisher": "Ministry of Education, Ethiopia",
+    "year": 2022,
+    "grade": "9",
+    "url": "https://elearn.moe.gov.et/storage/Text%20book%20new/History/19.%20History%20Grade%209%20Student%20TextBook%20%20Final%20Submission%20(1).pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "rise-of-islam"
+   }
+  },
+  {
+   "id": "et-fall-of-constantinople",
+   "country": "ET",
+   "subject": "world-history",
+   "title": {
+    "en": "The Ottoman Conquest of Constantinople",
+    "local": "The Ottoman Conquest of Constantinople"
+   },
+   "date": {
+    "start": 1453,
+    "precision": "year",
+    "display": "1453"
+   },
+   "location": [
+    "Constantinople (Istanbul)",
+    "Anatolia",
+    "Balkan Peninsula"
+   ],
+   "actors": [
+    "Ottoman Turks",
+    "Byzantine Empire"
+   ],
+   "summary_as_taught": "The Ottoman Turks, who had replaced the Seljuks by the end of the 13th century, expanded through Anatolia and the Balkans, defeating the Serbs in 1389 and the Bulgarians in 1393. In 1453 they conquered Constantinople, renamed it Istanbul and made it their capital, ending the Byzantine Empire — the East Roman Empire that had survived the fall of the West. The textbook presents the Ottoman Empire as 'a superpower of the time' that continued Islamic civilization, controlled the trade route from Europe to Asia, and banned European merchants from going to the Far East.",
+   "quote": {
+    "text": "The Ottomans conquered Constantinople in 1453, renamed it Istanbul and made it their capital.",
+    "translation_en": "The Ottomans conquered Constantinople in 1453, renamed it Istanbul and made it their capital.",
+    "locator": "page 78"
+   },
+   "themes": [],
+   "emphasis": 2,
+   "framing_notes": "Taught matter-of-factly as one stage of Ottoman expansion — neither the catastrophe mourned in Greek textbooks nor a founding triumph as in Turkish ones; the unit summary states simply that the Byzantine Empire 'fell to the Ottoman Turks in 1453'. Divergence-watch: a useful third, neutral telling of a date that is a holy day of opposite meaning elsewhere. The book's main use of the Ottomans is causal — their blockade of the Europe-Far East trade route is what triggers the Age of Explorations.",
+   "alignment": {
+    "global_key": "fall-of-constantinople",
+    "wikidata": "Q46755"
+   },
+   "source": {
+    "title": "History Student Textbook Grade 9 — The Middle Ages and Early Modern World, Peoples and States of Africa to 1500, and Africa and the Outside World 1500-1880s (Units 4-6, start of 7) (pp. 74-131)",
+    "publisher": "Ministry of Education, Ethiopia",
+    "year": 2022,
+    "grade": "9",
+    "url": "https://elearn.moe.gov.et/storage/Text%20book%20new/History/19.%20History%20Grade%209%20Student%20TextBook%20%20Final%20Submission%20(1).pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "et-age-of-explorations",
+   "country": "ET",
+   "subject": "world-history",
+   "title": {
+    "en": "The Age of Explorations and Discoveries",
+    "local": "The Age of Explorations and Discoveries"
+   },
+   "date": {
+    "start": 1492,
+    "end": 1522,
+    "precision": "era",
+    "display": "15th and 16th centuries"
+   },
+   "location": [
+    "Atlantic Ocean",
+    "Indian Ocean",
+    "India",
+    "America",
+    "West Africa"
+   ],
+   "actors": [
+    "Vasco da Gama",
+    "Christopher Columbus",
+    "Ferdinand Magellan",
+    "Prince Henry the Navigator",
+    "Queen Isabella"
+   ],
+   "summary_as_taught": "European explorations of the fifteenth and sixteenth centuries were initiated in part by the need to bypass the Ottoman Turkish blockade of the old trade route to the Far East, and were sponsored by rulers like Prince Henry the Navigator of Portugal and Queen Isabella of Spain 'for the sake of their economy, religion and glory'. Columbus reached America in 1492 without knowing he had found new lands; Vasco da Gama discovered a new sea route to India in 1498; Magellan circumnavigated the world between 1519 and 1522. The newly discovered lands were later conquered and became colonies of European powers, and the Discoveries enhanced the pace of globalisation and the faster development of capitalism.",
+   "quote": {
+    "text": "The age of European explorations and discoveries was in the fifteenth and sixteenth centuries. The explorations were, in part, initiated by the need to bypass the Ottoman Turkish blockade of the old long-distance trade route from Europe to the Far East.",
+    "translation_en": "The age of European explorations and discoveries was in the fifteenth and sixteenth centuries. The explorations were, in part, initiated by the need to bypass the Ottoman Turkish blockade of the old long-distance trade route from Europe to the Far East.",
+    "locator": "page 81"
+   },
+   "themes": [
+    "exploration"
+   ],
+   "emphasis": 3,
+   "framing_notes": "Taught with economic motives foregrounded and the word 'discovered' placed in quotation marks for the 'New World'. The framing turns darker as the African units take over: the Discoveries open the Trans-Atlantic Slave Trade, and the book later states flatly that 'European explorers were generally direct agents of colonial expansion' — exploration is admired as a feat but read from the African shore.",
+   "source": {
+    "title": "History Student Textbook Grade 9 — The Middle Ages and Early Modern World, Peoples and States of Africa to 1500, and Africa and the Outside World 1500-1880s (Units 4-6, start of 7) (pp. 74-131)",
+    "publisher": "Ministry of Education, Ethiopia",
+    "year": 2022,
+    "grade": "9",
+    "url": "https://elearn.moe.gov.et/storage/Text%20book%20new/History/19.%20History%20Grade%209%20Student%20TextBook%20%20Final%20Submission%20(1).pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "et-transatlantic-slave-trade",
+   "country": "ET",
+   "subject": "world-history",
+   "title": {
+    "en": "The Trans-Atlantic Slave Trade",
+    "local": "The Trans-Atlantic Slave Trade"
+   },
+   "date": {
+    "start": 1450,
+    "end": 1800,
+    "precision": "era",
+    "display": "15th century to the opening of the 19th century"
+   },
+   "location": [
+    "West Africa",
+    "Atlantic Ocean",
+    "America",
+    "Caribbean",
+    "Western Europe"
+   ],
+   "actors": [
+    "European slave traders",
+    "monopolistic slave-trading companies",
+    "African coastal states",
+    "enslaved Africans"
+   ],
+   "summary_as_taught": "The discovery of America in 1492 laid the background for the Atlantic slave trade: after enslaved Native Americans died of disease and harsh treatment and white slaves could not resist the tropical climate, Europeans transported black people from West Africa as slaves from the fifteenth century to the opening of the 19th century. It is taught as the triangular trade connecting Africa, America and Europe, passing through piratic, monopolistic and free-trade phases. Economically it undermined African craft technology and agriculture while the accumulated wealth led to the industrialization of Western Europe; politically it threw black Africa into confusion and violence; socially it undermined the morality and dignity of Africans, who were treated as property rather than human beings. More than 12 million native Africans were enslaved and deported from the continent.",
+   "quote": {
+    "text": "Enslaved people were never treated as human beings but as properties.",
+    "translation_en": "Enslaved people were never treated as human beings but as properties.",
+    "locator": "page 120"
+   },
+   "themes": [
+    "justice-cry"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The moral center of the unit: a learning objective explicitly directs students to 'criticise the crime against humanity committed during the slave trade', and human suffering is stressed alongside the economic mechanics. The book does not omit African participation — it notes pre-existing slavery in Mali, Songhai and Benin and the coastal states' willingness to exchange slaves for arms — but the indictment falls on the European-run triangular system whose profits industrialized Western Europe while depopulating Africa.",
+   "source": {
+    "title": "History Student Textbook Grade 9 — The Middle Ages and Early Modern World, Peoples and States of Africa to 1500, and Africa and the Outside World 1500-1880s (Units 4-6, start of 7) (pp. 74-131)",
+    "publisher": "Ministry of Education, Ethiopia",
+    "year": 2022,
+    "grade": "9",
+    "url": "https://elearn.moe.gov.et/storage/Text%20book%20new/History/19.%20History%20Grade%209%20Student%20TextBook%20%20Final%20Submission%20(1).pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "et-dutch-settlement-south-africa",
+   "country": "ET",
+   "subject": "world-history",
+   "title": {
+    "en": "The White Settlement in South Africa",
+    "local": "The White Settlement in South Africa"
+   },
+   "date": {
+    "start": 1652,
+    "end": 1839,
+    "precision": "era",
+    "display": "1652 to the late 1830s"
+   },
+   "location": [
+    "Cape of Good Hope",
+    "South Africa",
+    "Zuurveld"
+   ],
+   "actors": [
+    "Dutch East India trading company",
+    "Van Riebeck",
+    "Boers",
+    "Khoisan people",
+    "Xhosa people",
+    "British government"
+   ],
+   "summary_as_taught": "In 1652 the Dutch trading company established a tiny permanent settlement on the southern shores of South Africa, and from 1657 released soldiers were allowed to set up as Boers (farmers) on Khoisan grazing land, leading directly to the first Khoi-Dutch war in 1659. The Khoisan lost their material resources, political rights, language and cultural identity, while the Xhosa, with a strong warrior tradition and closely-knit social organisation, resisted the Trek Boers through frontier wars that continued for a century. The British seized the Cape in 1795, pushed the Xhosa back, and abolished slavery in the colony — a policy favouring the natives that disgusted the slave-holding Boers and drove several thousand Boer families north in the Great Trek of the late 1830s.",
+   "quote": {
+    "text": "The Boers’ settlement on Khoisan grazing land directly led to the first Khoi-Dutch war in 1659.",
+    "translation_en": "The Boers' settlement on Khoisan grazing land directly led to the first Khoi-Dutch war in 1659.",
+    "locator": "page 122"
+   },
+   "themes": [
+    "defeat-reckoning"
+   ],
+   "emphasis": 3,
+   "framing_notes": "Told from the side of the dispossessed: the narrative tracks what the Khoisan lost — land, independence, language, identity — and credits Xhosa resistance, while the settlers' motives are examined critically (the Great Trek is explained as opposition 'to the new ideas of equality between blacks and whites'). The British appear ambivalently, as conquerors of the Xhosa but also as the power that abolished slavery.",
+   "source": {
+    "title": "History Student Textbook Grade 9 — The Middle Ages and Early Modern World, Peoples and States of Africa to 1500, and Africa and the Outside World 1500-1880s (Units 4-6, start of 7) (pp. 74-131)",
+    "publisher": "Ministry of Education, Ethiopia",
+    "year": 2022,
+    "grade": "9",
+    "url": "https://elearn.moe.gov.et/storage/Text%20book%20new/History/19.%20History%20Grade%209%20Student%20TextBook%20%20Final%20Submission%20(1).pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "et-solomonic-restoration",
+   "country": "ET",
+   "subject": "national-history",
+   "title": {
+    "en": "The \"Restoration\" of the \"Solomonic\" Dynasty",
+    "local": "The \"Solomonic\" Dynasty & the Christian Kingdom"
+   },
+   "date": {
+    "start": 1270,
+    "precision": "year",
+    "display": "1270"
+   },
+   "location": [
+    "Amhara",
+    "Tigray",
+    "Lasta",
+    "northern Shewa",
+    "Ethiopian highlands"
+   ],
+   "actors": [
+    "Yekuno Amlak",
+    "Amde-Tsion",
+    "Zagwe dynasty",
+    "Queen of Sheba (legendary)",
+    "King Solomon (legendary)",
+    "Menilek I (legendary)"
+   ],
+   "summary_as_taught": "In 1270 Yekuno Amlak, a local ruler in Amhara who claimed descent from the Aksumite kings, founded the so-called \"Solomonic\" dynasty, using the legend of the Queen of Sheba and King Solomon to claim that the Zagwe rulers were illegitimate. The claim was elaborated in the 14th-century Kibre Negest (\"Glory of Kings\"), and Ethiopian monarchs from Yekuno Amlak to Emperor Haile Silassie I claimed descent from Menilek I, son of the Queen of Sheba and King Solomon. From a kingdom confined to the northern highlands, Amde-Tsion (r. 1314-44) led a wide and rapid territorial expansion driven by control of the Zeila trade route. For two centuries the medieval monarchs had no permanent capital like Aksum or Lalibela, ruling their vast territory through mobile courts and administering it through the gult system of tribute rights over the peasantry.",
+   "quote": {
+    "text": "Yekuno Amlak and his followers took this dynastic name to justify their legitimacy by claiming that the Zagwe rulers were illegitimate.",
+    "translation_en": "Yekuno Amlak and his followers took this dynastic name to justify their legitimacy by claiming that the Zagwe rulers were illegitimate.",
+    "locator": "page 129"
+   },
+   "themes": [
+    "word-power"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The deep-continuity narrative in action — one unbroken line from Aksum through the medieval kingdom to Haile Silassie I — yet the book is strikingly candid about its construction: \"Solomonic\" and \"restoration\" are kept in quotation marks, and students are told the descent from King Solomon 'is legendary and cannot be historically proven'. The Kibre Negest is taught as the text that made the legend state doctrine (the legitimating power of a book). Expansion is explained by economic motives — trade routes and territorial seizures — not by religious destiny, and even the mobile capitals' deforestation and pollution are noted.",
+   "source": {
+    "title": "History Student Textbook Grade 9 — The Middle Ages and Early Modern World, Peoples and States of Africa to 1500, and Africa and the Outside World 1500-1880s (Units 4-6, start of 7) (pp. 74-131)",
+    "publisher": "Ministry of Education, Ethiopia",
+    "year": 2022,
+    "grade": "9",
+    "url": "https://elearn.moe.gov.et/storage/Text%20book%20new/History/19.%20History%20Grade%209%20Student%20TextBook%20%20Final%20Submission%20(1).pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  }
+ ]
+}

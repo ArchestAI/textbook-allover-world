@@ -1,0 +1,226 @@
+{
+ "_note": "LLM draft; auditor must FIX OR DROP flagged quotes: ir-crusades-capture-jerusalem: quote.text is NOT verbatim in the source — copy it exactly or drop the quote; ir-renaissance-humanism: quote.text is NOT verbatim in the source — copy it exactly or drop the quote; ir-geographical-discoveries-conquest: quote.text is NOT verbatim in the source — copy it exactly or drop the quote; ir-reformation-luther: quote.text is NOT verbatim in the source — copy it exactly or drop the quote",
+ "events": [
+  {
+   "id": "ir-crusades-capture-jerusalem",
+   "country": "IR",
+   "subject": "world-history",
+   "title": {
+    "en": "The First Crusade: Capture of Jerusalem and Massacre of Muslims and Jews",
+    "local": "جنگ صلیبی اول: تصرف بیت‌المقدس و قتل عام مسلمانان و یهودیان"
+   },
+   "date": {
+    "start": 1099,
+    "precision": "year",
+    "display": "1099 میلادی"
+   },
+   "location": [
+    "بیت‌المقدس (اورشلیم)",
+    "شام (سواحل شرقی مدیترانه)"
+   ],
+   "actors": [
+    "صلیبیان (جنگ‌جویان مسیحی)"
+   ],
+   "summary_as_taught": "صلیبیان در نخستین جنگ صلیبی با استفاده از غفلت حکومت سلجوقی و اختلاف میان خلافت‌های فاطمی و عباسی، موفق به تصرف شهر بیت‌المقدس و چند شهر دیگر در منطقه شام شدند. آن‌ها پس از تصرف، ساکنان مسلمان و یهودی این شهرها را به قتل رساندند. این واقعه نشان‌دهنده خشونت و تعصب مذهبی در جنگ‌های صلیبی است.",
+   "quote": {
+    "text": "صلیبیان در نخستین جنگ صلیبی... شهر بیت‌المقدس و چند شهر دیگر منطقهٔ شام... را تصرف کردند و مسلمان و یهودی آن شهرها را از دم تیغ گذراندند.",
+    "translation_en": "The Crusaders in the first crusade... captured the city of Jerusalem and several other cities of the Levant... and put the Muslims and Jews of those cities to the sword.",
+    "locator": "صفحه 175"
+   },
+   "themes": [],
+   "emphasis": 3,
+   "framing_notes": "فصلنامه رویداد را به صورت واقعی و بدون اظهار نظر ارزشی مستقیم ارائه می‌دهد، اما از طریق انتخاب جزئیات قتل عام، خشونت جنگ‌های صلیبی را برجسته می‌کند.",
+   "source": {
+    "title": "تاریخ (۲) از بعثت پیامبر اسلام تا پایان صفویه (پایه یازدهم) — unit ir-tarikh2-renesans-asre-jadid (pp. 174-194)",
+    "publisher": "وزارت آموزش و پرورش جمهوری اسلامی ایران",
+    "year": 1402,
+    "grade": "پایه یازدهم",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "extracted"
+  },
+  {
+   "id": "ir-renaissance-humanism",
+   "country": "IR",
+   "subject": "world-history",
+   "title": {
+    "en": "The Renaissance: Humanism and the Rebirth of Classical Culture",
+    "local": "رنسانس: اومانیسم و احیای فرهنگ کلاسیک"
+   },
+   "date": {
+    "start": 1300,
+    "end": 1600,
+    "precision": "century",
+    "display": "قرن چهاردهم تا شانزدهم میلادی"
+   },
+   "location": [
+    "ایتالیا (به ویژه فلورانس، ونیز، جنوا)",
+    "سایر کشورهای اروپایی"
+   ],
+   "actors": [
+    "فرانسیسکو پترارک",
+    "انسان‌گرایان (اومانیست‌ها)",
+    "لئوناردو داوینچی",
+    "میکل‌آنژ",
+    "رافائل"
+   ],
+   "summary_as_taught": "رنسانس به معنای نوزایی و تجدید حیات، از ایتالیا آغاز شد و به تدریج به دیگر نقاط اروپا گسترش یافت. مهم‌ترین ویژگی این دوره، گرایش به انسان‌گرایی (اومانیسم) بود که بر ارزش و توانایی انسان تأکید داشت. نویسندگان و اندیشمندانی مانند پترارک با احیای آثار یونان و روم باستان، قرون وسطا را «عصر تاریکی» نامیدند و سبک جدیدی از زندگی را پایه‌گذاری کردند. هنر و معماری نیز با محوریت انسان و طبیعت به شکوفایی بی‌سابقه‌ای دست یافت.",
+   "quote": {
+    "text": "پترارک نخستین کسی بود که قرون وسطا را «عصر تاریکی» نامید.",
+    "translation_en": "Petrarch was the first person to call the Middle Ages the 'Dark Age'.",
+    "locator": "صفحه 185"
+   },
+   "themes": [
+    "golden-age",
+    "art-soul",
+    "knowledge-quest"
+   ],
+   "emphasis": 5,
+   "framing_notes": "کتاب درسی رنسانس را به عنوان یک تحول اساسی و مثبت در تاریخ اروپا معرفی می‌کند و نقش ایتالیا و تأثیر تمدن اسلامی را در این تحول برجسته می‌سازد. بر انسان‌گرایی و دستاوردهای فرهنگی تأکید دارد.",
+   "source": {
+    "title": "تاریخ (۲) از بعثت پیامبر اسلام تا پایان صفویه (پایه یازدهم) — unit ir-tarikh2-renesans-asre-jadid (pp. 174-194)",
+    "publisher": "وزارت آموزش و پرورش جمهوری اسلامی ایران",
+    "year": 1402,
+    "grade": "پایه یازدهم",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "extracted"
+  },
+  {
+   "id": "ir-geographical-discoveries-conquest",
+   "country": "IR",
+   "subject": "world-history",
+   "title": {
+    "en": "Geographical Discoveries and the Colonization of the Americas",
+    "local": "اکتشافات جغرافیایی و استعمار قارهٔ آمریکا"
+   },
+   "date": {
+    "start": 1492,
+    "end": 1550,
+    "precision": "century",
+    "display": "اواخر قرن پانزدهم تا اواسط قرن شانزدهم میلادی"
+   },
+   "location": [
+    "آمریکای مرکزی و جنوبی",
+    "اسپانیا",
+    "پرتغال",
+    "اقیانوس اطلس"
+   ],
+   "actors": [
+    "کریستف کلمب",
+    "فاتحان اسپانیایی",
+    "بومیان آمریکا"
+   ],
+   "summary_as_taught": "کریستف کلمب با حمایت پادشاه اسپانیا در سال 1492 از اقیانوس اطلس عبور کرد و به قارهٔ آمریکا رسید. پس از آن، اسپانیایی‌ها با خشونت فراوان بومیان را سرکوب کردند و تمدن‌های آنان را نابود ساختند. غارت طلا و نقره بومیان، اسپانیا را به قدرتی بزرگ تبدیل کرد، اما بومیان قارهٔ آمریکا بر اثر سرکوب و بیماری‌های مرگبار از بین رفتند.",
+   "quote": {
+    "text": "فاتحان اسپانیایی شهوت طلا دارند و در آرزوی آن می‌میرند. جسمشان از طمع متورم شده و گرسنگیشان حریصانه است؛ همچون خوکِ گرسنه در پی طلا هستند.",
+    "translation_en": "The Spanish conquerors have a lust for gold and die longing for it. Their bodies are swollen with greed and their hunger is voracious; like hungry pigs they seek gold.",
+    "locator": "صفحه 192"
+   },
+   "themes": [
+    "power-hunger",
+    "uprooted",
+    "justice-cry"
+   ],
+   "emphasis": 4,
+   "framing_notes": "فصلنامه با استفاده از نقل قول مستقیم از یک بومی آمریکا، حرص و طمع استعمارگران را محکوم می‌کند و جنایت‌های آنان را برجسته می‌سازد. این رویکرد انتقادی نسبت به استعمار اروپایی مشهود است.",
+   "source": {
+    "title": "تاریخ (۲) از بعثت پیامبر اسلام تا پایان صفویه (پایه یازدهم) — unit ir-tarikh2-renesans-asre-jadid (pp. 174-194)",
+    "publisher": "وزارت آموزش و پرورش جمهوری اسلامی ایران",
+    "year": 1402,
+    "grade": "پایه یازدهم",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "extracted"
+  },
+  {
+   "id": "ir-reformation-luther",
+   "country": "IR",
+   "subject": "world-history",
+   "title": {
+    "en": "The Protestant Reformation: Martin Luther and the 95 Theses",
+    "local": "نهضت اصلاح دین: مارتین لوتر و رسالهٔ نود و پنج ماده‌ای"
+   },
+   "date": {
+    "start": 1517,
+    "precision": "year",
+    "display": "1517 میلادی"
+   },
+   "location": [
+    "ویتنبرگ، آلمان"
+   ],
+   "actors": [
+    "مارتین لوتر",
+    "پاپ کلیسای کاتولیک",
+    "شاهزادگان آلمانی"
+   ],
+   "summary_as_taught": "مارتین لوتر، کشیش آلمانی، در سال 1517 با نصب رسالهٔ نود و پنج ماده‌ای بر در کلیسای ویتنبرگ، به فروش آمرزش‌نامه‌ها و انحرافات کلیسای کاتولیک اعتراض کرد. او معتقد بود نجات انسان تنها از طریق ایمان حاصل می‌شود، نه با اعمال نیک یا پرداخت پول. این اعتراض به جنبش پروتستان انجامید و موجب تضعیف قدرت کلیسای کاتولیک و تقویت پادشاهان ملی شد.",
+   "quote": {
+    "text": "پاپ نه قدرت و نه ارادۀ آن را دارد که مجازاتی را عفو کند، مگر مجازاتی‌هایی که خودش با صواب‌دید خود یا برحسب قانون کلیسایی بر مردم تحمیل کرده است.",
+    "translation_en": "The Pope has neither the power nor the will to forgive any penalty except those which he himself has imposed by his own authority or by ecclesiastical law.",
+    "locator": "صفحه 194 (بند 5 از رسالهٔ نود و پنج ماده‌ای)"
+   },
+   "themes": [
+    "reform",
+    "critical-eye"
+   ],
+   "emphasis": 4,
+   "framing_notes": "فصلنامه نهضت اصلاح دین را به عنوان واکنشی به فساد کلیسا و تلاش برای بازگشت به تعالیم اصیل مسیحیت معرفی می‌کند. متن رسالهٔ لوتر مستقیماً نقل شده و به نقد فروش آمرزش می‌پردازد.",
+   "source": {
+    "title": "تاریخ (۲) از بعثت پیامبر اسلام تا پایان صفویه (پایه یازدهم) — unit ir-tarikh2-renesans-asre-jadid (pp. 174-194)",
+    "publisher": "وزارت آموزش و پرورش جمهوری اسلامی ایران",
+    "year": 1402,
+    "grade": "پایه یازدهم",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "extracted"
+  },
+  {
+   "id": "ir-joan-of-arc",
+   "country": "IR",
+   "subject": "world-history",
+   "title": {
+    "en": "Joan of Arc: The National Heroine of France",
+    "local": "ژاندارک: قهرمان ملی فرانسه"
+   },
+   "date": {
+    "start": 1429,
+    "end": 1431,
+    "precision": "year",
+    "display": "1429-1431 میلادی"
+   },
+   "location": [
+    "فرانسه (به ویژه اورلئان)"
+   ],
+   "actors": [
+    "ژاندارک (Jeanne d'Arc)",
+    "انگلیسی‌ها",
+    "فرانسویان"
+   ],
+   "summary_as_taught": "در جریان جنگ‌های صدساله بین فرانسه و انگلستان، دختری روستایی به نام ژاندارک به نبرد با انگلیسی‌ها برخاست و به قهرمان ملی فرانسه تبدیل شد. او با رهبری نظامی خود، روحیهٔ فرانسویان را تقویت کرد و در پایان جنگ، انگلستان تمام متصرفات خود در فرانسه را از دست داد.",
+   "quote": {
+    "text": "در جریان جنگ‌های صد ساله، دختری روستایی به نام ژاندارک با انگلیسی‌ها به نبرد برخاست و به قهرمان ملی فرانسویان تبدیل شد.",
+    "translation_en": "During the Hundred Years' War, a peasant girl named Joan of Arc rose up to fight the English and became the national heroine of the French.",
+    "locator": "صفحه 184"
+   },
+   "themes": [
+    "heroism"
+   ],
+   "emphasis": 2,
+   "framing_notes": "فصلنامه به طور مختصر به ژاندارک اشاره می‌کند و او را به عنوان نماد مقاومت ملی فرانسه معرفی می‌کند. این رویداد در میان موضوعات اصلی درس، جایگاه فرعی دارد.",
+   "source": {
+    "title": "تاریخ (۲) از بعثت پیامبر اسلام تا پایان صفویه (پایه یازدهم) — unit ir-tarikh2-renesans-asre-jadid (pp. 174-194)",
+    "publisher": "وزارت آموزش و پرورش جمهوری اسلامی ایران",
+    "year": 1402,
+    "grade": "پایه یازدهم",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "extracted"
+  }
+ ]
+}

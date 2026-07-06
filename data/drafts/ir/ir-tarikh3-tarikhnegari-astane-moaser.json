@@ -1,0 +1,187 @@
+{
+ "_note": "LLM draft; auditor must FIX OR DROP flagged quotes: ir-modern-historiography: quote.text is NOT verbatim in the source — copy it exactly or drop the quote; ir-karim-khan-zand-just-rule: quote.text is NOT verbatim in the source — copy it exactly or drop the quote; ir-end-of-zand-dynasty: quote.text is NOT verbatim in the source — copy it exactly or drop the quote",
+ "events": [
+  {
+   "id": "ir-modern-historiography",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "The emergence of modern historiography in Qajar Iran",
+    "local": "ظهور تاریخ‌نگاری جدید در ایران عصر قاجار"
+   },
+   "date": {
+    "start": 1800,
+    "end": 1900,
+    "precision": "century",
+    "display": "19th century (Qajar period)"
+   },
+   "location": [
+    "Iran, particularly Tehran and Tabriz"
+   ],
+   "actors": [
+    "Fath-Ali Shah Qajar",
+    "Abbas Mirza",
+    "Naser al-Din Shah Qajar",
+    "Mirza Saleh Shirazi",
+    "Mohammad Hasan Khan E'temad al-Saltaneh",
+    "Khavari Shirazi",
+    "Mirza Fath-Ali Akhundzadeh"
+   ],
+   "summary_as_taught": "The chapter teaches that modern historiography in Iran emerged from the encounter with the West, particularly through translations of European works, the establishment of Dar al-Fonun, and the efforts of reform-minded princes like Abbas Mirza. Traditional court historians who wrote in ornate language and flattered kings were criticized by pioneers like Khavari Shirazi, who called for truthfulness. The new historiography emphasized scientific methods, use of sources, simple language, and attention to social and economic life, culminating in works like Nazem al-Islam Kermani's 'History of the Awakening of Iranians' which highlighted the role of the people in the Constitutional Revolution.",
+   "quote": {
+    "text": "تاریخ‌نگار را هم لازم است که راست‌گفتاری پیشه کند … فرشته را دیو نخواند و دیو را فرشته نداند",
+    "translation_en": "The historian must make truth-telling his habit… not call an angel a demon nor a demon an angel",
+    "locator": "Page 15, from Khavari Shirazi's Tarikh-e Zolqarnain"
+   },
+   "themes": [
+    "reform",
+    "critical-eye"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Stresses the shift from flattery to truth, and from political to social history. The Constitutional Revolution is presented as a turning point in historical consciousness. Softens the role of earlier Islamic historiography by calling it 'limited' to kings and wars.",
+   "source": {
+    "title": "تاریخ (۳) ایران و جهان معاصر (پایه دوازدهم) — unit ir-tarikh3-tarikhnegari-astane-moaser (pp. 12–17)",
+    "publisher": "وزارت آموزش و پرورش",
+    "year": 2023,
+    "grade": 12,
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "extracted"
+  },
+  {
+   "id": "ir-nader-shah-rise-and-fall",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "Nader Shah: from saviour of Iran to tyrant",
+    "local": "نادرشاه: از نجات‌دهنده ایران تا استبداد"
+   },
+   "date": {
+    "start": 1736,
+    "end": 1747,
+    "precision": "year",
+    "display": "1736–1747 (reign of Nader Shah)"
+   },
+   "location": [
+    "Iran, particularly Khorasan, Mughan Plain, Kerman, Isfahan; also India"
+   ],
+   "actors": [
+    "Nader Shah Afshar",
+    "Tahmasp II",
+    "Fath-Ali Khan Qajar",
+    "Ottoman Empire",
+    "Russia",
+    "Mughal Empire"
+   ],
+   "summary_as_taught": "Nader, a military genius from the Afshar tribe, emerged after the fall of the Safavids and the Afghan occupation. He defeated the Afghans, expelled the Russians and Ottomans, and reunified Iran. Crowned king at the Mughan Plain in 1736, he invaded India and brought back immense wealth, including the Koh-i-Noor diamond. However, his constant wars, heavy taxes, paranoia, and harshness alienated his subjects, leading to his assassination by his own officers in 1747. The textbook attributes his failure to his lack of attention to administration and his inability to establish a stable succession.",
+   "quote": {
+    "text": "نادرشاه افشار سرانجام هنگامی که مشغول سرکوب شورشی در خراسان بود، با توطئهٔ نزدیکان و سردارانش کشته شد",
+    "translation_en": "Nader Shah Afshar was finally killed by a conspiracy of his close associates and commanders while he was suppressing a rebellion in Khorasan",
+    "locator": "Page 29"
+   },
+   "themes": [
+    "heroism",
+    "defeat-reckoning"
+   ],
+   "emphasis": 5,
+   "framing_notes": "Nader is portrayed as a brilliant military leader who saved Iran but failed as a ruler due to his excesses. The invasion of India is presented as a financial necessity rather than mere aggression. His assassination is taught as a lesson in the consequences of tyranny.",
+   "source": {
+    "title": "تاریخ (۳) ایران و جهان معاصر (پایه دوازدهم) — unit ir-tarikh3-tarikhnegari-astane-moaser (pp. 26–29)",
+    "publisher": "وزارت آموزش و پرورش",
+    "year": 2023,
+    "grade": 12,
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "extracted"
+  },
+  {
+   "id": "ir-karim-khan-zand-just-rule",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "Karim Khan Zand: the benevolent Vakil",
+    "local": "کریم‌خان زند: وکیل‌الرعایای نیک‌سیرت"
+   },
+   "date": {
+    "start": 1750,
+    "end": 1779,
+    "precision": "year",
+    "display": "1750–1779 (rule of Karim Khan Zand)"
+   },
+   "location": [
+    "Iran, mainly Shiraz and southern Iran"
+   ],
+   "actors": [
+    "Karim Khan Zand",
+    "Zand tribe"
+   ],
+   "summary_as_taught": "After Nader's death, Karim Khan Zand, a tribal chief of the Zand tribe, emerged as a just and modest ruler. Unlike other rulers, he refused the title of king and called himself 'Vakil al-Ra'aya' (Representative of the People). He brought peace, economic stability, and cultural revival to southern Iran, with Shiraz as his capital. The textbook highlights his humane qualities: tolerance, simplicity, and care for the common people, which earned him a lasting positive reputation.",
+   "quote": {
+    "text": "بعضی از خصوصیات اخلاقی کریم‌خان مانند مدارا و همدردی با مردم، ساده‌زیستی و رفتار مناسب با اقلیت‌های دینی و مذهبی باعث شده است که نام و نشان نیکی از او در تاریخ ایران به جا بماند",
+    "translation_en": "Some of Karim Khan's moral characteristics, such as tolerance and sympathy for the people, simple living, and proper treatment of religious minorities, have caused his good name to remain in Iranian history",
+    "locator": "Page 30"
+   },
+   "themes": [
+    "generosity",
+    "justice-cry"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Karim Khan is presented as an ideal ruler in contrast to Nader. The textbook emphasizes his 'Vakil al-Ra'aya' title as a unique departure from royal tradition. The period is depicted as a brief golden age of peace and prosperity.",
+   "source": {
+    "title": "تاریخ (۳) ایران و جهان معاصر (پایه دوازدهم) — unit ir-tarikh3-tarikhnegari-astane-moaser (pp. 29–32)",
+    "publisher": "وزارت آموزش و پرورش",
+    "year": 2023,
+    "grade": 12,
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "extracted"
+  },
+  {
+   "id": "ir-end-of-zand-dynasty",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "The tragic end of the Zand dynasty and Lutf Ali Khan",
+    "local": "پایان غم‌انگیز زندیه و لطفعلی‌خان"
+   },
+   "date": {
+    "start": 1779,
+    "end": 1794,
+    "precision": "year",
+    "display": "1779–1794 (fall of the Zands)"
+   },
+   "location": [
+    "Iran, chiefly Shiraz and Kerman"
+   ],
+   "actors": [
+    "Lutf Ali Khan Zand",
+    "Agha Mohammad Khan Qajar",
+    "Sir Harford Jones"
+   ],
+   "summary_as_taught": "After Karim Khan's death in 1779, internal strife among the Zand family led to rapid decline. Seven rulers in fifteen years brought political and economic collapse. Lutf Ali Khan, the last Zand king, was brave and popular but made military mistakes and was betrayed by his courtiers. He was defeated by Agha Mohammad Khan Qajar, captured, and killed in 1794, ending the Zand dynasty. The textbook includes a moving description by Sir Harford Jones of how the people loved Lutf Ali Khan and sang songs about his courage.",
+   "quote": {
+    "text": "«مردم لطفعلی‌خان را به خاطر صفات شایسته‌اش بسیار دوست داشتند. شهامت، پایداری، شجاعت و... هنوز موضوع ترانه‌هایی است که شاید تا زبان فارسی زنده است، زنده بمانند»",
+    "translation_en": "The people loved Lutf Ali Khan very much for his worthy qualities. Bravery, steadfastness, courage... are still the subject of songs that may live as long as the Persian language lives",
+    "locator": "Page 31, from Sir Harford Jones"
+   },
+   "themes": [
+    "heroism",
+    "defeat-reckoning"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The fall of the Zand dynasty is taught as a cautionary tale about internal disunity. Lutf Ali Khan is romanticized as a tragic hero. The quote from a Western observer adds a sense of historical testimony.",
+   "source": {
+    "title": "تاریخ (۳) ایران و جهان معاصر (پایه دوازدهم) — unit ir-tarikh3-tarikhnegari-astane-moaser (pp. 31–32)",
+    "publisher": "وزارت آموزش و پرورش",
+    "year": 2023,
+    "grade": 12,
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "extracted"
+  }
+ ]
+}

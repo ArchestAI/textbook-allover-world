@@ -1,0 +1,399 @@
+{
+ "country": "JP",
+ "sources": [
+  {
+   "id": "jp-nhk-kokokoza-sekaishi",
+   "title": "NHK高校講座 世界史 学習メモ (監修: 本村凌二)",
+   "publisher": "NHK (Japan Broadcasting Corporation) / NHK学園",
+   "edition": "2020年度 テレビ学習メモ (全40回)",
+   "grade": "高等学校 (senior high school)",
+   "subject": "world-history",
+   "language": "ja",
+   "url_pattern": "https://web.archive.org/web/<timestamp>/https://www.nhk.or.jp/kokokoza/tv/sekaishi/archive/20_sekaishi_<01..40>.pdf",
+   "license": "© NHK. Live site auth-gated since Oct 2025 (NHK ONE); fetched via Wayback Machine. Facts + short cited quotes only; never redistribute. Per-lesson Wayback URL recorded in each unit file.",
+   "kind": "broadcast-course",
+   "files": [
+    "chapters/jp-nhk-sekaishi-01-kodai-bunmei.txt — 第1-6回 古代文明 (invitation/Orient/Greece/Rome/India/SE Asia)",
+    "chapters/jp-nhk-sekaishi-02-higashi-ajia-isuramu.txt — 第7-12回 東アジア世界・イスラーム・ビザンツ",
+    "chapters/jp-nhk-sekaishi-03-chusei-yurashia.txt — 第13-18回 中世欧州・十字軍・モンゴル・明清・朝鮮王朝",
+    "chapters/jp-nhk-sekaishi-04-taikokai-kinsei.txt — 第19-23回 大航海時代・ルネサンス・宗教改革・主権国家・ロシア帝国",
+    "chapters/jp-nhk-sekaishi-05-kakumei-sangyo.txt — 第24-29回 米仏革命・産業革命・国民国家・帝国主義(印・東アジア)",
+    "chapters/jp-nhk-sekaishi-06-sekai-taisen.txt — 第30-34回 第一次大戦・ロシア革命・第二次大戦・アジア独立・中東再編",
+    "chapters/jp-nhk-sekaishi-07-reisen-gendai.txt — 第35-40回 冷戦・現代中国・アフリカ独立・ラテンアメリカ・朝鮮半島・未来"
+   ],
+   "authorship_note": "The course front is 本村凌二 (ancient Mediterranean lessons 2-4); each of the 40 lessons carries its own 監修・講師 credit (水島司, 佐川英治, 羽田正, 大月康弘, 上田信, 六反田豊, 落合一泰, 溝辺泰雄, 大久保桂子, 中嶋毅, 中野耕太郎, 山下範久, 三ツ井崇). Per-lesson credits preserved in unit provenance headers.",
+   "acquired": "2026-07-02",
+   "extraction": {
+    "method": "Wayback CDX enumeration of nhk.or.jp/kokokoza/tv/sekaishi/archive/20_sekaishi_*.pdf (40/40 captures, one truncated capture of lesson 39 replaced with the 2022-02-19 snapshot) → pypdf text extraction → boilerplate/furigana cleanup → grouped into 7 era units with per-lesson provenance headers.",
+    "coverage": "Complete 2020 course, all 40 lessons. The 2015 run (2015sekaishi_01..40) and the re-hosted assets/memo/memo_00000006xx set exist in the archive as variants of the same course."
+   }
+  },
+  {
+   "id": "jp-nhk-kokokoza-nihonshi",
+   "title": "NHK高校講座 日本史 テレビ学習メモ (2019年度版, 全40回)",
+   "publisher": "NHK (日本放送協会) — NHK高校講座",
+   "edition": "2019年度 (旧課程・日本史B対応; 第1回〜第40回で完結 — 事前調査の「48回」は誤りで、3世代のサイト版すべてで40回構成を確認)",
+   "grade": "高等学校 (通信制課程向け放送講座)",
+   "subject": "national-history",
+   "language": "ja",
+   "url_pattern": "https://web.archive.org/web/<timestamp>/https://www.nhk.or.jp/kokokoza/tv/nihonshi/archive/19_nihonshi_<NN>.pdf",
+   "license": "(c) NHK. Live site auth-gated since Oct 2025; fetched via Wayback Machine. We store extracted facts and short cited quotes (<=2 sentences) only; working text not redistributed. See docs/sources-japan.md Layer 2.",
+   "lecturers": {
+    "第1-2回・第38-40回": "武藤正人",
+    "第3-7回": "渡辺晃宏",
+    "第8-12回": "本郷和人",
+    "第13-16回": "楠木武",
+    "第17-21回": "山本博文",
+    "第22-25回": "佐伯英志",
+    "第26-31回": "小風秀雅",
+    "第32-37回": "季武嘉也"
+   },
+   "lecturers_note": "The docs' shorthand '日本史=本郷和人' is imprecise: the 学習メモ PDFs credit eight 監修・講師/執筆・講師 by era; 本郷和人 wrote lessons 8-12 only. Unit source_titles list the actual lecturers.",
+   "files": [
+    "jp-nhk-nihonshi-01-genshi-ritsuryo.txt — 第1〜5回 原始〜律令国家（縄文・弥生・古墳・飛鳥・奈良）",
+    "jp-nhk-nihonshi-02-heian.txt — 第6〜10回 平安時代（摂関政治・武士の登場・院政・平氏政権）",
+    "jp-nhk-nihonshi-03-kamakura-muromachi.txt — 第11〜15回 鎌倉・室町時代（幕府の誕生からモンゴル襲来・室町文化まで）",
+    "jp-nhk-nihonshi-04-sengoku-azuchi-momoyama.txt — 第16〜18回 戦国・安土桃山時代（下剋上・鉄砲伝来・天下統一）",
+    "jp-nhk-nihonshi-05-edo.txt — 第19〜25回 江戸時代（幕藩体制・鎖国・元禄文化から政治改革まで）",
+    "jp-nhk-nihonshi-06-bakumatsu-meiji.txt — 第26〜32回 幕末・明治（開国・明治維新・憲法制定・日清日露戦争）",
+    "jp-nhk-nihonshi-07-taisho-showa-senzen.txt — 第33〜37回 大正・昭和戦前戦中（大正デモクラシーから太平洋戦争まで）",
+    "jp-nhk-nihonshi-08-sengo.txt — 第38〜40回 戦後（占領改革・高度経済成長・激変する世界と日本）"
+   ],
+   "units": [
+    {
+     "slug": "jp-nhk-nihonshi-01-genshi-ritsuryo",
+     "title_local": "NHK高校講座 日本史 — 原始〜律令国家（縄文・弥生・古墳・飛鳥・奈良）",
+     "title_en": "NHK Kokokoza Japanese History — From Prehistory to the Ritsuryo State (Jomon, Yayoi, Kofun, Asuka, Nara)",
+     "file": "data/sources/jp/chapters/jp-nhk-nihonshi-01-genshi-ritsuryo.txt",
+     "source_url": "https://web.archive.org/web/20190715005255/http://www.nhk.or.jp:80/kokokoza/tv/nihonshi/archive/19_nihonshi_01.pdf",
+     "source_kind": "broadcast-course",
+     "source_title": "NHK高校講座 日本史 学習メモ 第1〜5回 (監修・講師: 武藤正人・渡辺晃宏)",
+     "subject_hint": "national-history",
+     "words": 5617,
+     "lessons": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "slug": "jp-nhk-nihonshi-02-heian",
+     "title_local": "NHK高校講座 日本史 — 平安時代（摂関政治・武士の登場・院政・平氏政権）",
+     "title_en": "NHK Kokokoza Japanese History — The Heian Period (Regency Politics, Rise of the Samurai, Insei, Taira Regime)",
+     "file": "data/sources/jp/chapters/jp-nhk-nihonshi-02-heian.txt",
+     "source_url": "https://web.archive.org/web/20190715003233/http://www.nhk.or.jp:80/kokokoza/tv/nihonshi/archive/19_nihonshi_06.pdf",
+     "source_kind": "broadcast-course",
+     "source_title": "NHK高校講座 日本史 学習メモ 第6〜10回 (監修・講師: 渡辺晃宏・本郷和人)",
+     "subject_hint": "national-history",
+     "words": 4957,
+     "lessons": [
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "slug": "jp-nhk-nihonshi-03-kamakura-muromachi",
+     "title_local": "NHK高校講座 日本史 — 鎌倉・室町時代（幕府の誕生からモンゴル襲来・室町文化まで）",
+     "title_en": "NHK Kokokoza Japanese History — Kamakura and Muromachi Periods (Birth of the Shogunate to the Mongol Invasions and Muromachi Culture)",
+     "file": "data/sources/jp/chapters/jp-nhk-nihonshi-03-kamakura-muromachi.txt",
+     "source_url": "https://web.archive.org/web/20191204214433/https://www.nhk.or.jp/kokokoza/tv/nihonshi/archive/19_nihonshi_11.pdf",
+     "source_kind": "broadcast-course",
+     "source_title": "NHK高校講座 日本史 学習メモ 第11〜15回 (監修・講師: 本郷和人・楠木武)",
+     "subject_hint": "national-history",
+     "words": 5156,
+     "lessons": [
+      11,
+      12,
+      13,
+      14,
+      15
+     ]
+    },
+    {
+     "slug": "jp-nhk-nihonshi-04-sengoku-azuchi-momoyama",
+     "title_local": "NHK高校講座 日本史 — 戦国・安土桃山時代（下剋上・鉄砲伝来・天下統一）",
+     "title_en": "NHK Kokokoza Japanese History — Sengoku and Azuchi-Momoyama Periods (Gekokujo, Arrival of Firearms, Unification)",
+     "file": "data/sources/jp/chapters/jp-nhk-nihonshi-04-sengoku-azuchi-momoyama.txt",
+     "source_url": "https://web.archive.org/web/20191203030436/https://www.nhk.or.jp/kokokoza/tv/nihonshi/archive/19_nihonshi_16.pdf",
+     "source_kind": "broadcast-course",
+     "source_title": "NHK高校講座 日本史 学習メモ 第16〜18回 (監修・講師: 楠木武・山本博文)",
+     "subject_hint": "national-history",
+     "words": 3259,
+     "lessons": [
+      16,
+      17,
+      18
+     ]
+    },
+    {
+     "slug": "jp-nhk-nihonshi-05-edo",
+     "title_local": "NHK高校講座 日本史 — 江戸時代（幕藩体制・鎖国・元禄文化から政治改革まで）",
+     "title_en": "NHK Kokokoza Japanese History — The Edo Period (Bakuhan System, Sakoku, Genroku Culture to the Reform Era)",
+     "file": "data/sources/jp/chapters/jp-nhk-nihonshi-05-edo.txt",
+     "source_url": "https://web.archive.org/web/20191206081746/https://www.nhk.or.jp/kokokoza/tv/nihonshi/archive/19_nihonshi_19.pdf",
+     "source_kind": "broadcast-course",
+     "source_title": "NHK高校講座 日本史 学習メモ 第19〜25回 (監修・講師: 山本博文・佐伯英志)",
+     "subject_hint": "national-history",
+     "words": 7005,
+     "lessons": [
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+     ]
+    },
+    {
+     "slug": "jp-nhk-nihonshi-06-bakumatsu-meiji",
+     "title_local": "NHK高校講座 日本史 — 幕末・明治（開国・明治維新・憲法制定・日清日露戦争）",
+     "title_en": "NHK Kokokoza Japanese History — Bakumatsu and Meiji (Opening of Japan, Meiji Restoration, Constitution, Sino- and Russo-Japanese Wars)",
+     "file": "data/sources/jp/chapters/jp-nhk-nihonshi-06-bakumatsu-meiji.txt",
+     "source_url": "https://web.archive.org/web/20200401210541/https://www.nhk.or.jp/kokokoza/tv/nihonshi/archive/19_nihonshi_26.pdf",
+     "source_kind": "broadcast-course",
+     "source_title": "NHK高校講座 日本史 学習メモ 第26〜32回 (監修・講師: 小風秀雅・季武嘉也)",
+     "subject_hint": "national-history",
+     "words": 8205,
+     "lessons": [
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+     ]
+    },
+    {
+     "slug": "jp-nhk-nihonshi-07-taisho-showa-senzen",
+     "title_local": "NHK高校講座 日本史 — 大正・昭和戦前戦中（大正デモクラシーから太平洋戦争まで）",
+     "title_en": "NHK Kokokoza Japanese History — Taisho and Prewar/Wartime Showa (Taisho Democracy to the Pacific War)",
+     "file": "data/sources/jp/chapters/jp-nhk-nihonshi-07-taisho-showa-senzen.txt",
+     "source_url": "https://web.archive.org/web/20200401210719/https://www.nhk.or.jp/kokokoza/tv/nihonshi/archive/19_nihonshi_33.pdf",
+     "source_kind": "broadcast-course",
+     "source_title": "NHK高校講座 日本史 学習メモ 第33〜37回 (監修・講師: 季武嘉也)",
+     "subject_hint": "national-history",
+     "words": 5118,
+     "lessons": [
+      33,
+      34,
+      35,
+      36,
+      37
+     ]
+    },
+    {
+     "slug": "jp-nhk-nihonshi-08-sengo",
+     "title_local": "NHK高校講座 日本史 — 戦後（占領改革・高度経済成長・激変する世界と日本）",
+     "title_en": "NHK Kokokoza Japanese History — Postwar Japan (Occupation Reforms, High-Speed Growth, Japan in a Changing World)",
+     "file": "data/sources/jp/chapters/jp-nhk-nihonshi-08-sengo.txt",
+     "source_url": "https://web.archive.org/web/20200401204530/https://www.nhk.or.jp/kokokoza/tv/nihonshi/archive/19_nihonshi_38.pdf",
+     "source_kind": "broadcast-course",
+     "source_title": "NHK高校講座 日本史 学習メモ 第38〜40回 (監修・講師: 武藤正人)",
+     "subject_hint": "national-history",
+     "words": 3453,
+     "lessons": [
+      38,
+      39,
+      40
+     ]
+    }
+   ],
+   "acquired": "2026-07-02",
+   "extraction": {
+    "method": "Wayback CDX inventory -> curl (id_ raw-bytes endpoint, retries) all 40 lesson PDFs -> pypdf text extraction -> cleanup (page numbers, boilerplate headers, isolated furigana ruby lines) -> grouped into 8 chronological era units.",
+    "coverage": "Complete: all 40 lessons of the 2019 season fetched and extracted (no failures). Lessons 41-48 do not exist: CDX shows the 2019 set (19_nihonshi_01..40), the 2015 set (nihonshi_01..40) and the 2024 memo set (digest-identical memo_00000005xx) all end at lesson 40; the archived 2020-04 course page lists exactly 40 PDFs."
+   }
+  },
+  {
+   "id": "jp-mext-kaisetsu-chireki",
+   "title": "高等学校学習指導要領（平成30年告示）解説 地理歴史編",
+   "publisher": "文部科学省 (MEXT — Ministry of Education, Culture, Sports, Science and Technology)",
+   "edition": "平成30年告示 (2018), 解説 平成30年7月 (一部更新版PDF, 2022-08公開)",
+   "grade": "高等学校 (senior high school)",
+   "subject": "history-curriculum (歴史総合・日本史探究・世界史探究)",
+   "language": "ja",
+   "url_pattern": "https://www.mext.go.jp/content/20220802-mxt_kyoiku02-100002620_03.pdf",
+   "license": "Government document (MEXT). Verbatim quoting unproblematic; prescribes unit-by-unit what must be taught and the interpretive angle.",
+   "kind": "curriculum-standard",
+   "files": [
+    "chapters/jp-kaisetsu-rekishisogo-kindaika.txt — 第2章第3節「歴史総合」科目の性格・目標・大項目Ａ「歴史の扉」・Ｂ「近代化と私たち」(解説pp.123-153)",
+    "chapters/jp-kaisetsu-rekishisogo-kokusai-taishu-globalka.txt — 第2章第3節「歴史総合」大項目Ｃ「国際秩序の変化や大衆化と私たち」・Ｄ「グローバル化と私たち」・内容の取扱い (解説pp.154-190)",
+    "chapters/jp-kaisetsu-nihonshi-tankyu.txt — 第2章第4節「日本史探究」科目の性格・目標・大項目Ａ原始・古代／Ｂ中世／Ｃ近世／Ｄ近現代の地域・日本と世界・内容の取扱い (解説pp.191-270)",
+    "chapters/jp-kaisetsu-sekaishi-tankyu-1.txt — 第2章第5節「世界史探究」科目の性格・目標・大項目Ａ「世界史へのまなざし」・Ｂ「諸地域の歴史的特質の形成」・Ｃ「諸地域の交流・再編」(解説pp.271-314)",
+    "chapters/jp-kaisetsu-sekaishi-tankyu-2.txt — 第2章第5節「世界史探究」大項目Ｄ「諸地域の結合・変容」・Ｅ「地球世界の課題」・内容の取扱い (解説pp.315-349)"
+   ],
+   "units": [
+    {
+     "slug": "jp-kaisetsu-rekishisogo-kindaika",
+     "title_local": "学習指導要領解説 地理歴史編 — 歴史総合（その1）近代化と私たち",
+     "title_en": "MEXT Course of Study Commentary (Geography & History) — Rekishi Sogo Part 1: Modernization and Us (subject aims, A: Gateway to History, B: Modernization)",
+     "file": "data/sources/jp/chapters/jp-kaisetsu-rekishisogo-kindaika.txt",
+     "source_url": "https://www.mext.go.jp/content/20220802-mxt_kyoiku02-100002620_03.pdf",
+     "source_kind": "curriculum-standard",
+     "source_title": "高等学校学習指導要領解説 地理歴史編 (平成30年告示) — 第2章第3節「歴史総合」科目の性格・目標・大項目Ａ「歴史の扉」・Ｂ「近代化と私たち」(解説pp.123-153)",
+     "subject_hint": "modern-history (integrated Japan+world)",
+     "words": 4967
+    },
+    {
+     "slug": "jp-kaisetsu-rekishisogo-kokusai-taishu-globalka",
+     "title_local": "学習指導要領解説 地理歴史編 — 歴史総合（その2）国際秩序の変化や大衆化と私たち・グローバル化と私たち",
+     "title_en": "MEXT Course of Study Commentary (Geography & History) — Rekishi Sogo Part 2: Changing International Order & Massification, and Globalization and Us",
+     "file": "data/sources/jp/chapters/jp-kaisetsu-rekishisogo-kokusai-taishu-globalka.txt",
+     "source_url": "https://www.mext.go.jp/content/20220802-mxt_kyoiku02-100002620_03.pdf",
+     "source_kind": "curriculum-standard",
+     "source_title": "高等学校学習指導要領解説 地理歴史編 (平成30年告示) — 第2章第3節「歴史総合」大項目Ｃ「国際秩序の変化や大衆化と私たち」・Ｄ「グローバル化と私たち」・内容の取扱い (解説pp.154-190)",
+     "subject_hint": "modern-history (integrated Japan+world)",
+     "words": 6916
+    },
+    {
+     "slug": "jp-kaisetsu-nihonshi-tankyu",
+     "title_local": "学習指導要領解説 地理歴史編 — 日本史探究（全章）",
+     "title_en": "MEXT Course of Study Commentary (Geography & History) — Nihonshi Tankyu (Advanced Japanese History), complete chapter",
+     "file": "data/sources/jp/chapters/jp-kaisetsu-nihonshi-tankyu.txt",
+     "source_url": "https://www.mext.go.jp/content/20220802-mxt_kyoiku02-100002620_03.pdf",
+     "source_kind": "curriculum-standard",
+     "source_title": "高等学校学習指導要領解説 地理歴史編 (平成30年告示) — 第2章第4節「日本史探究」科目の性格・目標・大項目Ａ原始・古代／Ｂ中世／Ｃ近世／Ｄ近現代の地域・日本と世界・内容の取扱い (解説pp.191-270)",
+     "subject_hint": "national-history",
+     "words": 9237
+    },
+    {
+     "slug": "jp-kaisetsu-sekaishi-tankyu-1",
+     "title_local": "学習指導要領解説 地理歴史編 — 世界史探究（その1）まなざし・諸地域の歴史的特質・交流と再編",
+     "title_en": "MEXT Course of Study Commentary (Geography & History) — Sekaishi Tankyu (Advanced World History) Part 1: A Gaze on World History; Formation of Regional Characteristics; Exchange and Reorganization",
+     "file": "data/sources/jp/chapters/jp-kaisetsu-sekaishi-tankyu-1.txt",
+     "source_url": "https://www.mext.go.jp/content/20220802-mxt_kyoiku02-100002620_03.pdf",
+     "source_kind": "curriculum-standard",
+     "source_title": "高等学校学習指導要領解説 地理歴史編 (平成30年告示) — 第2章第5節「世界史探究」科目の性格・目標・大項目Ａ「世界史へのまなざし」・Ｂ「諸地域の歴史的特質の形成」・Ｃ「諸地域の交流・再編」(解説pp.271-314)",
+     "subject_hint": "world-history",
+     "words": 8127
+    },
+    {
+     "slug": "jp-kaisetsu-sekaishi-tankyu-2",
+     "title_local": "学習指導要領解説 地理歴史編 — 世界史探究（その2）諸地域の結合・変容と地球世界の課題",
+     "title_en": "MEXT Course of Study Commentary (Geography & History) — Sekaishi Tankyu (Advanced World History) Part 2: Integration and Transformation of Regions; Challenges of the Global World",
+     "file": "data/sources/jp/chapters/jp-kaisetsu-sekaishi-tankyu-2.txt",
+     "source_url": "https://www.mext.go.jp/content/20220802-mxt_kyoiku02-100002620_03.pdf",
+     "source_kind": "curriculum-standard",
+     "source_title": "高等学校学習指導要領解説 地理歴史編 (平成30年告示) — 第2章第5節「世界史探究」大項目Ｄ「諸地域の結合・変容」・Ｅ「地球世界の課題」・内容の取扱い (解説pp.315-349)",
+     "subject_hint": "world-history",
+     "words": 7380
+    }
+   ],
+   "acquired": "2026-07-02",
+   "extraction": {
+    "method": "pypdf text extraction of the three history-subject chapters (455-page PDF; print page = PDF page − 3) → header/furigana cleanup → paragraph reconstruction → curation keeping the content-prescribing prose (「〜については…を扱う/気付くようにする」 passages, 大項目/中項目 aims, boxed 学習指導要領 knowledge items ア, （内容の取扱い） mandates incl. 北方領土/竹島/尖閣, and interpretive worked examples 例：), dropping repeated classroom-pedagogy boilerplate. Each retained paragraph carries its print-page number [p.NNN].",
+    "coverage": "歴史総合 complete (2 units), 日本史探究 complete (1 unit), 世界史探究 complete (2 units, split for the 60KB cap). 地理総合/地理探究 chapters out of scope. Raw chapters are 80-98k chars each; curation retains the prescriptive/interpretive layer (~15-20%)."
+   }
+  },
+  {
+   "id": "jp-publisher-framing",
+   "title": "教科書会社の編修趣意書と『詳説日本史』見本紙面（出版社自身による教科書の狙い）",
+   "publisher": "山川出版社 / 東京書籍 (編修趣意書はMEXT検定公開ページ経由)",
+   "edition": "令和4年度検定済 (2023年度使用開始): 山川『詳説日本史』日探705, 東京書籍『歴史総合』歴総002",
+   "grade": "高等学校",
+   "subject": "national-history + modern-history (publisher framing)",
+   "language": "ja",
+   "url_pattern": "https://www.mext.go.jp/a_menu/shotou/kyoukasho/tenji/1371187.htm ; https://new-textbook.yamakawa.co.jp/",
+   "license": "編修趣意書: publisher statements centrally published by MEXT for textbook adoption — quoting for research is standard practice. 見本紙面 (sample spreads): © 山川出版社 — facts + short cited quotes downstream; excerpts kept as working text with page provenance, not for redistribution.",
+   "kind": "commercial-textbook",
+   "files": [
+    "chapters/jp-publisher-framing.txt — 4 sections: 山川日探705趣意書(教育基本法対照)/同(指導要領対照・配当時数)/東書歴総002趣意書/山川内容解説資料の詳説日本史見本紙面 (pp.42,50,140,142,144)"
+   ],
+   "units": [
+    {
+     "slug": "jp-publisher-framing",
+     "title_local": "編修趣意書（山川『詳説日本史』・東京書籍『歴史総合』）と『詳説日本史』見本紙面",
+     "title_en": "Publisher framing documents: Yamakawa Shosetsu Nihonshi and Tokyo Shoseki Rekishi Sogo editorial-intent statements (henshu shuisho), plus real Shosetsu Nihonshi sample-spread prose",
+     "file": "data/sources/jp/chapters/jp-publisher-framing.txt",
+     "source_url": "https://www.mext.go.jp/a_menu/shotou/kyoukasho/tenji/1371187.htm",
+     "source_kind": "commercial-textbook",
+     "source_title": "山川出版社『詳説日本史』(日探705) 編修趣意書; 東京書籍『歴史総合』(歴総002-901) 編修趣意書; 山川出版社 内容解説資料『詳説日本史』見本紙面 (教科書pp.42-52, 138-146)",
+     "subject_hint": "national-history + modern-history",
+     "words": 10213
+    }
+   ],
+   "acquired": "2026-07-02",
+   "extraction": {
+    "method": "shuisho PDFs: full pypdf text (whitespace-normalized). 見本紙面 digest: CID-font PDF — kept only pages whose body prose extracts cleanly (textbook pp.42,50,140,142,144); furigana ruby lines and production artifacts removed, CID-garbled quote marks restored (『』「」), unreadable runs marked 〔…中略（抽出不能部分）…〕, per-page textbook-page provenance.",
+    "coverage": "Yamakawa 日探705 shuisho complete (both 対照表 docs incl. 配当授業時数 = per-era emphasis proxy); Tokyo Shoseki 歴総002 shuisho complete; digest sample spreads: 5 of 15 spread pages (天平文化 and 織豊政権/桃山文化 sections) — the cleanest-extracting ones under the 60KB unit cap."
+   }
+  },
+  {
+   "id": "jp-tokyoshoseki-genbun-literature-canon",
+   "title": "東京書籍『精選言語文化』の文学カノン（シラバス・編修趣意書＋パブリックドメイン本文）",
+   "publisher": "東京書籍 (シラバス・編修趣意書) / 青空文庫・Wikisource・Wikibooks (パブリックドメイン本文翻刻)",
+   "edition": "令和4年度検定済 言文002-902『精選言語文化』(2022年度使用開始, 高1必修「言語文化」)",
+   "grade": "高等学校 第1学年 (必履修科目「言語文化」2単位)",
+   "subject": "literature (classical + modern Japanese literature, kanbun)",
+   "language": "ja (+ classical Chinese originals)",
+   "url_pattern": "https://ten.tokyo-shoseki.co.jp/text/hs/kokugo/ ; https://www.aozora.gr.jp/ ; https://ja.wikisource.org/ ; https://zh.wikisource.org/",
+   "license": "教材選定・配列・学習目標 = 東京書籍の著作物 (facts recorded, short cited quotes only). 文学作品本文 = public domain (authors d. pre-1956 or classical); transcriptions from Aozora Bunko / Wikisource / Wikibooks with per-excerpt URLs. 著作権保護期間中の現代作品 (志賀直哉・村上春樹ら) は本文非引用、教材事実のみ.",
+   "kind": "commercial-textbook",
+   "files": [
+    "ts_genbun_syllabus.pdf — 東京書籍『精選言語文化』年間指導計画例 (43pp, 全教材名+学習目標+評価規準)",
+    "ts_genbun_shuisho.pdf — 同 編修趣意書 (7pp, 教育基本法対照+指導要領対照+配当時数)",
+    "kaisetsu_kokugo.pdf — 学習指導要領解説 国語編の「言語文化」章 (科目の枠組み)",
+    "chapters/jp-genbun-*.txt — 4 units (canon framing + public-domain excerpts)"
+   ],
+   "units": [
+    {
+     "slug": "jp-genbun-ocho-monogatari-waka",
+     "title_local": "王朝の物語と和歌 ― 竹取物語・伊勢物語・土佐日記・万葉集・古今和歌集・新古今和歌集",
+     "title_en": "Heian court tales and waka: Taketori, Ise, Tosa Diary, and the Man'yoshu / Kokinshu / Shinkokinshu anthologies (Tokyo Shoseki Gengo Bunka classical canon)",
+     "file": "data/sources/jp/chapters/jp-genbun-ocho-monogatari-waka.txt",
+     "source_url": "https://ten.tokyo-shoseki.co.jp/text/hs/kokugo/",
+     "source_kind": "commercial-textbook",
+     "source_title": "東京書籍『精選言語文化』シラバス+編修趣意書 (canon) / 青空文庫ほか (本文)",
+     "subject_hint": "literature",
+     "words": 2936
+    },
+    {
+     "slug": "jp-genbun-zuihitsu-gunki-kiko",
+     "title_local": "随筆と軍記・紀行 ― 徒然草・方丈記・枕草子・平家物語・奥の細道",
+     "title_en": "Zuihitsu essays, war tales and travel writing: Tsurezuregusa, Hojoki, Makura no Soshi, Heike Monogatari, Oku no Hosomichi",
+     "file": "data/sources/jp/chapters/jp-genbun-zuihitsu-gunki-kiko.txt",
+     "source_url": "https://ten.tokyo-shoseki.co.jp/text/hs/kokugo/",
+     "source_kind": "commercial-textbook",
+     "source_title": "東京書籍『精選言語文化』シラバス+編修趣意書 (canon) / 青空文庫ほか (本文)",
+     "subject_hint": "literature",
+     "words": 3042
+    },
+    {
+     "slug": "jp-genbun-kanbun-no-sekai",
+     "title_local": "漢文の世界 ― 故事成語・唐詩・史話・論語",
+     "title_en": "The world of kanbun: Chinese classics as Japanese language culture — idiom-origin fables, Tang poetry, and the Analects",
+     "file": "data/sources/jp/chapters/jp-genbun-kanbun-no-sekai.txt",
+     "source_url": "https://ten.tokyo-shoseki.co.jp/text/hs/kokugo/",
+     "source_kind": "commercial-textbook",
+     "source_title": "東京書籍『精選言語文化』シラバス+編修趣意書 (canon) / 青空文庫ほか (本文)",
+     "subject_hint": "literature",
+     "words": 2528
+    },
+    {
+     "slug": "jp-genbun-kindai-shosetsu-shi",
+     "title_local": "近代の小説と詩 ― 羅生門・城の崎にて・一つのメルヘン、および山月記・こころ・舞姫",
+     "title_en": "Modern fiction and poetry: Rashomon, At Kinosaki, Nakahara Chuya — plus the wider national canon (Sangetsuki, Kokoro, Maihime)",
+     "file": "data/sources/jp/chapters/jp-genbun-kindai-shosetsu-shi.txt",
+     "source_url": "https://ten.tokyo-shoseki.co.jp/text/hs/kokugo/",
+     "source_kind": "commercial-textbook",
+     "source_title": "東京書籍『精選言語文化』シラバス+編修趣意書 (canon) / 青空文庫ほか (本文)",
+     "subject_hint": "literature",
+     "words": 3010
+    }
+   ],
+   "acquired": "2026-07-02",
+   "extraction": {
+    "method": "Syllabus/shuisho: pypdf full text (kaisetsu: AES decrypt with empty password). Canon identified from 全教材名 in the 年間指導計画例 (43pp): 現代文編=羅生門/城の崎にて/鏡/天井裏の時計/随筆2/詩歌(短歌抄・俳句抄・小景異情・一つのメルヘン・I was born・あいだ)/桜読み比べ; 古文編=児のそら寝・絵仏師良秀ほか説話/徒然草(4段)/方丈記/枕草子/伊勢物語(芥川・東下り・筒井筒・梓弓)/土佐日記(馬のはなむけ・羽根・帰京)/万葉・古今・新古今/竹取(天の羽衣・富士の山)/平家(木曽の最期)/奥の細道(漂泊の思ひ・平泉・大垣)/昔の犬は何と鳴く/文体の変遷; 漢文編=訓読の基本/故事成語(矛盾・助長・推敲)/寓話(借虎威・朝三暮四・塞翁馬)/絶句と律詩八首(鹿柴・春暁・送元二使安西・黄鶴楼・涼州詞・春望・香炉峰下)/文/史話(晏子之御・管鮑之交・臥薪嘗胆)/論語十章+『論語』の注釈を読む. Excerpts of ~18 works fetched from Aozora Bunko (羅生門127/方丈記975/山月記624/こころ773/舞姫2078/在りし日の歌219), ja.wikisource (竹取・土佐・徒然草・枕草子・おくのほそ道・万葉・古今・新古今), ja.wikibooks 原文翻刻 (伊勢物語・平家物語), zh.wikisource (韓非子・孟子・淮南子・戦国策・論語・唐詩) — each excerpt sliced programmatically from the fetched file and carries its own provenance line.",
+    "coverage": "Complete canon list of the textbook; verbatim excerpts for the public-domain core (~18 works). NOT the textbook itself — upgrade when user's physical 言語文化 textbook scan arrives.",
+    "findings": "(1) 『源氏物語』はこの必修教科書に不在 — 必修2単位の制約で物語は竹取・伊勢のみ; 源氏は選択「古典探究」送り. (2) 漢文(古典中国語)が「外国文学」ではなく「我が国の言語文化」として必修国語内で教えられる. (3) 現代文の定番でも著作権存続作品(城の崎にて・鏡等)と、国民テクスト化したPD作品(羅生門)が混在 — 羅生門は事実上全社採録."
+   }
+  }
+ ]
+}

@@ -1,0 +1,380 @@
+{
+ "_note": "NHK高校講座 日本史 学習メモ 第33〜37回 大正デモクラシー〜太平洋戦争 (監修・講師: 季武嘉也, 2019), kind broadcast-course, drafted by deepseek/deepseek-v4-flash, audited 2026-07-02 (added missing 第34回 Washington-system event and 軍部の台頭/日中戦争 event; split Pacific War into outbreak and defeat so Hiroshima/Nagasaki anchors the atomic-bombings cluster; register notes corrected to lecture-memo voice; Q362/Q488 verified via Wikidata API).",
+ "events": [
+  {
+   "id": "jp-first-protection-movement",
+   "country": "JP",
+   "subject": "national-history",
+   "title": {
+    "en": "The First Constitutional Protection Movement: the people topple a cabinet",
+    "local": "第一次護憲運動"
+   },
+   "date": {
+    "start": 1912,
+    "end": 1913,
+    "precision": "year",
+    "display": "1912–1913年"
+   },
+   "location": [
+    "Tokyo, Japan"
+   ],
+   "actors": [
+    "the people (国民)",
+    "Katsura Tarō",
+    "Saionji Kinmochi",
+    "Yamagata Aritomo"
+   ],
+   "summary_as_taught": "Victory in the Russo-Japanese War dissolved Japan's security fears and bred a 'first-rank nation' consciousness — and a people who had long endured in silence began, at last, to voice their own demands. When the army, refused its two new divisions, brought down the Saionji cabinet by withholding an army minister, and General Katsura Tarō of Chōshū took power, the people concluded that the elder statesman Yamagata Aritomo — Chōshū again — was pulling the strings behind it all, and that the domain-clique politicians had made the government their private property. Furious crowds surrounded the Diet and demanded Katsura's resignation; his attempt to escape the crisis with an imperial rescript only fed their anger, and the cabinet fell. Having changed a government with their own hands, the lesson concludes, the people came to know their own strength.",
+   "quote": {
+    "text": "国民は、この一連の動きの背後では同じく長州藩出身の元老・山県有朋が糸を引いており、彼ら藩閥政治家が政権を私物化していると考えた。",
+    "translation_en": "The people believed that behind this series of moves the elder statesman Yamagata Aritomo — also from the Chōshū domain — was pulling the strings, and that these domain-clique politicians had made the government their private property.",
+    "locator": "NHK高校講座 日本史 学習メモ 第33回"
+   },
+   "themes": [
+    "justice-cry"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Broadcast-course register: a lecture memo in the professor's voice (季武嘉也), not a textbook page — it opens by asking why Taishō democracy happened and answers from both domestic and international sides. The telling is built as a popular-awakening arc: 'first-rank nation' pride turning inward against domain-clique politics, and it ends not on the cabinet's fall but on the people's new awareness of their own power. The cabinet's use of an imperial rescript is presented matter-of-factly as a tactic that backfired.",
+   "source": {
+    "title": "NHK高校講座 日本史 学習メモ 第33回 大正デモクラシー",
+    "publisher": "NHK",
+    "year": 2019,
+    "grade": "high school",
+    "url": "https://web.archive.org/web/20200401210719/https://www.nhk.or.jp/kokokoza/tv/nihonshi/archive/19_nihonshi_33.pdf",
+    "kind": "broadcast-course"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "jp-rice-riots",
+   "country": "JP",
+   "subject": "national-history",
+   "title": {
+    "en": "The Rice Riots and Japan's first true party cabinet",
+    "local": "米騒動と原内閣"
+   },
+   "date": {
+    "start": 1918,
+    "precision": "year",
+    "display": "1918年"
+   },
+   "location": [
+    "Toyama Prefecture (fishing villages)",
+    "nationwide Japan"
+   ],
+   "actors": [
+    "housewives of Toyama fishing villages",
+    "Hara Takashi",
+    "Yamagata Aritomo"
+   ],
+   "summary_as_taught": "The First World War swelled Japan's economy — and its prices; when the Siberian Expedition was announced in 1918, speculation sent the price of rice soaring. A people who could no longer afford to buy rice rose in riots across the whole country, sparked by news reports of protests by housewives in the fishing villages of Toyama Prefecture. The lesson calls the Rice Riots an event that shook Japanese society to its foundations: even Yamagata Aritomo, the elder statesman who recommended prime ministers to the emperor, was at last compelled to name Hara Takashi — president of the Rikken Seiyūkai and a member of the House of Representatives — as prime minister. Hara filled almost every cabinet post with his party's men and carried out the policies people wanted, from railways to industry to higher education; but universal suffrage, loudly demanded at the time, he set aside as premature.",
+   "quote": {
+    "text": "こうして米を買うことが困難となった国民は、富山県の漁村の主婦たちの抗議行動の報道を契機に全国各地で暴動を起こした。",
+    "translation_en": "Thus the people, for whom buying rice had become difficult, rose in riots all over the country, triggered by reports of the protest actions of housewives in the fishing villages of Toyama Prefecture.",
+    "locator": "NHK高校講座 日本史 学習メモ 第33回"
+   },
+   "themes": [
+    "common-life"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Lecture-memo register: the Hara cabinet is the 'important achievement of Taishō democracy' the lesson set out to explain, and the riots are the pressure that produced it. Ordinary, unnamed people — above all the Toyama housewives whose protest was the spark — are the moving force of the story; the pivot is Yamagata being forced to recommend a commoner. The memo closes on a check to the arc: Hara himself refused universal suffrage as premature.",
+   "source": {
+    "title": "NHK高校講座 日本史 学習メモ 第33回 大正デモクラシー",
+    "publisher": "NHK",
+    "year": 2019,
+    "grade": "high school",
+    "url": "https://web.archive.org/web/20200401210719/https://www.nhk.or.jp/kokokoza/tv/nihonshi/archive/19_nihonshi_33.pdf",
+    "kind": "broadcast-course"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "jp-washington-system",
+   "country": "JP",
+   "subject": "national-history",
+   "title": {
+    "en": "Japan in the new postwar order: Versailles, the rejected racial-equality clause, and the Washington system",
+    "local": "新たな国際秩序―ヴェルサイユ条約とワシントン体制"
+   },
+   "date": {
+    "start": 1919,
+    "end": 1930,
+    "precision": "year",
+    "display": "1919–1930年"
+   },
+   "location": [
+    "Paris",
+    "Washington, D.C.",
+    "China (Shandong)",
+    "Korea"
+   ],
+   "actors": [
+    "Shidehara Kijūrō",
+    "Japan at the Paris Peace Conference",
+    "May Fourth Movement (China)",
+    "March First Movement (Korea)"
+   ],
+   "summary_as_taught": "Four years of the First World War, the lesson opens, inflicted suffering beyond imagination and put the very way humanity conducts itself — above all the way states deal with states — into question. At Paris in 1919 Japan was confirmed in the former German rights in Shandong and given the South Sea islands under mandate, and it became a permanent council member of the new League of Nations alongside Britain, France, and Italy; yet when this markedly risen Japan asked that the abolition of racial discrimination be written into the League Covenant, the demand was, in the end, not accepted. Meanwhile self-determination swept the world: China's May Fourth Movement demanded Shandong back and Korea's March First movement demanded independence — Japan had made its place among the powers unshakable, but to those outside the powers it now looked like an imperialist state. Japan joined the Washington Conference of 1921–22 and its treaties, and through Shidehara Kijūrō pursued a cooperative diplomacy that aimed not at seizing territory but at economic coexistence and co-prosperity — a course that held through the London naval treaty of 1930, even as depression deepened and Japan's interests in a reunifying China grew unstable.",
+   "quote": {
+    "text": "こうして、国際的地位が著しく上昇した日本は、講和会議の場で国際連盟規約に人種差別の撤廃を明記するよう要求したが、結局これは認められなかった。",
+    "translation_en": "Japan, whose international standing had thus risen markedly, demanded at the peace conference that the abolition of racial discrimination be written into the Covenant of the League of Nations — but in the end this was not accepted.",
+    "locator": "NHK高校講座 日本史 学習メモ 第34回"
+   },
+   "themes": [
+    "one-earth"
+   ],
+   "emphasis": 3,
+   "framing_notes": "Lecture-memo register (季武嘉也): the lesson asks how Japan's international position changed in the postwar order and how Japan responded. Distinctive inclusions: Japan's rejected racial-equality proposal at Paris is stated flatly ('in the end this was not accepted'), and the May Fourth and March First movements are taught as the other face of Japan's rise — 'seen as an imperialist state' by those outside the powers, in the memo's own words. Shidehara's cooperative diplomacy is rendered warmly: coexistence and co-prosperity instead of snatching territory. Divergence-watch: Mexico's lane teaches Versailles as a flawed peace among the powers; this telling is about a non-European power's new seat at the table and the limit it met there.",
+   "alignment": {
+    "global_key": "wwi"
+   },
+   "source": {
+    "title": "NHK高校講座 日本史 学習メモ 第34回 新たな国際秩序",
+    "publisher": "NHK",
+    "year": 2019,
+    "grade": "high school",
+    "url": "https://web.archive.org/web/20200401205408/https://www.nhk.or.jp/kokokoza/tv/nihonshi/archive/19_nihonshi_34.pdf",
+    "kind": "broadcast-course"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "jp-universal-suffrage-peace-preservation",
+   "country": "JP",
+   "subject": "national-history",
+   "title": {
+    "en": "Universal suffrage and the Peace Preservation Law: democracy and its shadow, in one year",
+    "local": "普通選挙法と治安維持法"
+   },
+   "date": {
+    "start": 1918,
+    "end": 1925,
+    "precision": "year",
+    "display": "1918–1925年"
+   },
+   "location": [
+    "Japan"
+   ],
+   "actors": [
+    "Katō Takaaki",
+    "Suzuki Bunji (Yūaikai)",
+    "Hiratsuka Raichō (New Women's Association)",
+    "Zenkoku Suiheisha (National Levelers Association)"
+   ],
+   "summary_as_taught": "When the First World War ended, movements for social reform surged: workers and tenant farmers struck across the country; the Yūaikai, founded in 1912 by Suzuki Bunji with just fifteen members, grew by 1921 into the nationwide Japan Federation of Labor; people suffering discrimination founded the Zenkoku Suiheisha in 1922 and began a national movement; and Hiratsuka Raichō, who had started the Bluestocking Society, founded the New Women's Association in 1920 to demand women's freedom of political activity. All these currents converged into the universal-suffrage movement, and in 1925, after the Second Constitutional Protection Movement, the Katō Takaaki cabinet made universal (manhood) suffrage law, while alternation between the two great parties brought genuine party politics into being — the voice of the masses now weighed on politics, the economy, and society. But in the same breath, politicians and bureaucrats who feared the masses had grown strong enough to overturn Japanese society from its roots enacted the Peace Preservation Law, to police anyone who would deny the emperor system or private property.",
+   "quote": {
+    "text": "差別問題で苦しむ人々も1922年に全国水平社を結成し全国的な運動を開始、さらに青鞜社を起こした平塚らいてうは1920年に新婦人協会を創立し、女性の政治活動の自由を訴えた。",
+    "translation_en": "People suffering from discrimination also formed the Zenkoku Suiheisha (National Levelers Association) in 1922 and began a nationwide movement; and Hiratsuka Raichō, who had launched the Bluestocking Society, founded the New Women's Association in 1920 and appealed for women's freedom of political activity.",
+    "locator": "NHK高校講座 日本史 学習メモ 第35回"
+   },
+   "themes": [
+    "justice-cry",
+    "women-rising"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Lecture-memo register: the lesson's frame is the 'massification' of Japanese society after WWI, and it deliberately pairs the achievement with its shadow — universal suffrage and the Peace Preservation Law taught in a single section, in one breath. Strikers, tenant farmers, Burakumin organizers, and women's-rights campaigners are all named as the currents that converged into the 1925 franchise. The same lesson goes on to teach commuter suburbs, 'modern boys and modern girls', the first radio broadcasts (1925), and then the Shōwa Depression — mass democracy, mass culture, and mass hardship as one era. The suffrage won is manhood suffrage; the memo does not remark that women remained excluded from it.",
+   "source": {
+    "title": "NHK高校講座 日本史 学習メモ 第35回 揺れ動く日本の社会と経済",
+    "publisher": "NHK",
+    "year": 2019,
+    "grade": "high school",
+    "url": "https://web.archive.org/web/20200401210025/https://www.nhk.or.jp/kokokoza/tv/nihonshi/archive/19_nihonshi_35.pdf",
+    "kind": "broadcast-course"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "jp-manchurian-incident",
+   "country": "JP",
+   "subject": "national-history",
+   "title": {
+    "en": "The Manchurian Incident and the walk into isolation",
+    "local": "満州事変と国際連盟脱退"
+   },
+   "date": {
+    "start": 1931,
+    "end": 1933,
+    "precision": "year",
+    "display": "1931–1933年"
+   },
+   "location": [
+    "Manchuria (Northeast China)",
+    "Geneva (League of Nations)"
+   ],
+   "actors": [
+    "Kwantung Army (関東軍)",
+    "Chiang Kai-shek's Nationalist government",
+    "Lytton Commission (League of Nations)",
+    "Wakatsuki Reijirō and Inukai Tsuyoshi cabinets"
+   ],
+   "summary_as_taught": "The 1920s, the lesson says, were the high tide of Japan's democratization and its pursuit of international peace — and then, from around 1930, the country turned and drove toward war. Chiang Kai-shek's Nationalist government had unified China and set out to recover foreign-held rights, while depression-stricken Japan looked to Manchuria for the resources of heavy industry and land for its growing population. On September 18, 1931, the Kwantung Army blew up its own railway at Liutiaohu and, using the explosion as its pretext, launched military action across Manchuria and eastern Inner Mongolia; the party cabinets of Wakatsuki and Inukai held to non-expansion, but the Saitō 'national unity' cabinet that followed signed the Japan–Manchukuo Protocol and recognized the state the Kwantung Army had built. China appealed at once to the League of Nations charging Japan's conduct as unjust; the Lytton commission's report recognized Chinese sovereignty, and when the League adopted a recommendation that Japanese forces withdraw from Manchuria, Japan refused, gave notice of withdrawal from the League — and so began, the memo says, to walk the road of isolation from international society.",
+   "quote": {
+    "text": "日本はそれを拒否し、国際連盟からの脱退を通告した。こうして、日本は国際社会から孤立する道を歩み始めることになった。",
+    "translation_en": "Japan refused it and gave notice of its withdrawal from the League of Nations. Thus Japan began to walk the road of isolation from international society.",
+    "locator": "NHK高校講座 日本史 学習メモ 第36回"
+   },
+   "themes": [],
+   "emphasis": 4,
+   "framing_notes": "Lecture-memo register: the lesson opens on the whiplash — democratization at its peak, then 'a sudden turn toward war' — and asks why the Manchurian Incident happened. The false-flag is stated without hedging: the Kwantung Army 'blew up the railway itself and, using that as a pretext,' went into action; the Lytton report is described as recognizing Chinese sovereignty. The closing line — Japan beginning to 'walk the road of isolation' — carries the moral weight of the telling. Divergence-watch: this Japanese telling attributes the incident squarely to Japan's own army acting alone; it is the army, not the government or the nation, that acts, with the civilian cabinets shown trying and failing to contain it.",
+   "source": {
+    "title": "NHK高校講座 日本史 学習メモ 第36回 日中戦争",
+    "publisher": "NHK",
+    "year": 2019,
+    "grade": "high school",
+    "url": "https://web.archive.org/web/20200401205356/https://www.nhk.or.jp/kokokoza/tv/nihonshi/archive/19_nihonshi_36.pdf",
+    "kind": "broadcast-course"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "jp-nicchu-senso",
+   "country": "JP",
+   "subject": "national-history",
+   "title": {
+    "en": "The military's rise and the undeclared war with China",
+    "local": "軍部の台頭と日中戦争"
+   },
+   "date": {
+    "start": 1932,
+    "end": 1938,
+    "precision": "year",
+    "display": "1932–1938年"
+   },
+   "location": [
+    "Tokyo, Japan",
+    "Marco Polo Bridge (Beijing)",
+    "Nanjing, China"
+   ],
+   "actors": [
+    "young officers (青年将校)",
+    "Inukai Tsuyoshi",
+    "Konoe Fumimaro",
+    "Chinese Nationalist–Communist united front"
+   ],
+   "summary_as_taught": "Party cabinets — the dream held since the Freedom and People's Rights Movement — had begun only in 1924, but the military seethed at their economic policies and cooperative diplomacy, and attempted coups and assassinations of leading figures followed one another. In the May 15 Incident of 1932 young naval officers murdered Prime Minister Inukai, and party cabinets came to an end; public sympathy for the young officers grew, thought control tightened until even liberal and democratic ideas were under attack, and after the suppressed February 26 uprising of 1936 the rule that service ministers be active-duty officers was revived, so that no cabinet the military disliked could easily come into being. When Japanese and Chinese troops clashed at the Marco Polo Bridge outside Beijing in July 1937, the fighting spread in a flash from north to central China — and, with no declaration of war ever issued, the Sino-Japanese War began. Japan threw its whole strength into taking Nanjing, the Nationalist capital, and succeeded, expecting a dispirited China to come to the table; instead the Nationalist–Communist united front resisted stubbornly, Konoe's cabinet gave up on negotiation and chose to set up a puppet regime, and the war sank into a quagmire, while at home the National Mobilization Law and the spiritual-mobilization campaign bent people and goods to the war.",
+   "quote": {
+    "text": "こうして、宣戦布告がおこなわれないまま日中戦争が始まった。",
+    "translation_en": "Thus, without any declaration of war ever being made, the Sino-Japanese War began.",
+    "locator": "NHK高校講座 日本史 学習メモ 第36回"
+   },
+   "themes": [
+    "power-hunger"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Lecture-memo register. The military's rise is taught as a warning arc: assassination ends party government, popular sympathy for the assassins shifts the public mood, and an institutional change (the revived active-duty minister rule) locks in the military's grip — a democracy dismantled step by step. On the war the memo is direct: the undeclared beginning, the all-out drive on Nanjing, the choice of a puppet regime, the quagmire. Notable silence, per this project's divergence-watch: the fall of Nanjing is taught only as a strategic objective achieved and a failed bargaining chip; the memo says nothing of events inside the city. The suffering shown is structural — mobilization of people and goods at home — rather than that of Chinese civilians.",
+   "source": {
+    "title": "NHK高校講座 日本史 学習メモ 第36回 日中戦争",
+    "publisher": "NHK",
+    "year": 2019,
+    "grade": "high school",
+    "url": "https://web.archive.org/web/20200401205356/https://www.nhk.or.jp/kokokoza/tv/nihonshi/archive/19_nihonshi_36.pdf",
+    "kind": "broadcast-course"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "jp-pacific-war-outbreak",
+   "country": "JP",
+   "subject": "national-history",
+   "title": {
+    "en": "The road to war: the Tripartite Pact, the oil embargo, and December 8, 1941",
+    "local": "太平洋戦争の勃発"
+   },
+   "date": {
+    "start": 1939,
+    "end": 1941,
+    "precision": "year",
+    "display": "1939–1941年"
+   },
+   "location": [
+    "French Indochina",
+    "Washington, D.C.",
+    "British Malaya",
+    "Pearl Harbor, Hawaii"
+   ],
+   "actors": [
+    "Konoe Fumimaro",
+    "Nomura Kichisaburō",
+    "Tōjō Hideki",
+    "United States"
+   ],
+   "summary_as_taught": "With no exit in sight from the war in China, war broke out in Europe too in 1939; the two wars, the lesson says, gradually intertwined until the Second World War had drawn in sixty countries and cost what is put at sixty to eighty million lives. Japan watched at first, but when France fell in 1940 it moved troops into northern French Indochina, seeking the oil and rubber it needed to carry on the China war after America had let the commerce treaty lapse; the Konoe cabinet proclaimed a Greater East Asia Co-Prosperity Sphere and signed the Tripartite Pact with Germany and Italy to hold America in check. Each side expected that firmness would make the other yield — the result, the memo observes, was only to harden the other's attitude further: the advance into southern Indochina brought the freezing of Japanese assets and a ban on oil exports to Japan, the Nomura negotiations ran aground, Konoe resigned, and when the Hull Note demanded total withdrawal from China and Southeast Asia, the Tōjō cabinet gave up on talks and set the date. On December 8, 1941, the army struck British Malaya and the navy struck Pearl Harbor; Germany and Italy declared war on America under the pact, and at last the whole world was dragged into the war.",
+   "quote": {
+    "text": "そしてその日、日本の陸軍はイギリス領マレー半島を、海軍はハワイ真珠湾を攻撃し太平洋戦争が勃発、日独伊の三国軍事同盟にもとづいてドイツとイタリアもアメリカに宣戦布告して、ついに世界中が戦争に巻き込まれていった。",
+    "translation_en": "And on that day Japan's army attacked the British Malay Peninsula and its navy attacked Pearl Harbor in Hawaii, and the Pacific War broke out; under the Japan–Germany–Italy military alliance, Germany and Italy too declared war on America, and at last the whole world was dragged into the war.",
+    "locator": "NHK高校講座 日本史 学習メモ 第37回"
+   },
+   "themes": [],
+   "emphasis": 4,
+   "framing_notes": "Lecture-memo register: the lesson's driving question is why Japan 'drove into a Pacific war it was said to have little chance of winning.' The road to war is taught as mutual miscalculation — 'each expected that by taking a strong stance the other would compromise, but the result was to harden the other's attitude ever further' — a notably symmetrical framing of the Japan–U.S. spiral, with resources (oil, rubber) as its motor. The Greater East Asia Co-Prosperity Sphere appears as a policy announced, without comment on its content or on the territories concerned. Divergence-watch: Greece's and Mexico's lanes teach the world war's outbreak from Europe; this telling knots the China war and the European war together and reaches Pearl Harbor through the embargo-and-negotiation spiral rather than beginning there.",
+   "alignment": {
+    "global_key": "wwii",
+    "wikidata": "Q362"
+   },
+   "source": {
+    "title": "NHK高校講座 日本史 学習メモ 第37回 太平洋戦争",
+    "publisher": "NHK",
+    "year": 2019,
+    "grade": "high school",
+    "url": "https://web.archive.org/web/20200401205318/https://www.nhk.or.jp/kokokoza/tv/nihonshi/archive/19_nihonshi_37.pdf",
+    "kind": "broadcast-course"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "jp-pacific-war-defeat",
+   "country": "JP",
+   "subject": "national-history",
+   "title": {
+    "en": "Defeat: Midway, Saipan, the atomic bombs, and the surrender",
+    "local": "敗戦―原爆投下とポツダム宣言受諾"
+   },
+   "date": {
+    "start": 1942,
+    "end": 1945,
+    "precision": "year",
+    "display": "1942–1945年"
+   },
+   "location": [
+    "Midway Atoll",
+    "Saipan",
+    "Hiroshima, Japan",
+    "Nagasaki, Japan"
+   ],
+   "actors": [
+    "Tōjō Hideki",
+    "Suzuki Kantarō",
+    "the Shōwa Emperor (昭和天皇)",
+    "United States",
+    "Soviet Union"
+   ],
+   "summary_as_taught": "From the outset, the Japanese side itself judged that it could fight a short, decisive war, but that in a long one its inferior productive strength and national power made victory unlikely — and after early victories that swept Southeast Asia and the western Pacific into its sphere, the defeat at Midway in June 1942 turned the tide exactly as feared. Saipan fell in June 1944 and the Tōjō cabinet resigned; the Koiso cabinet fought on while probing for a way to end the war, and failed; under Suzuki Kantarō the question narrowed to how to reach the end on the least ruinous terms. Japan pinned its hopes on Soviet mediation — but the Allies, the Soviet Union among them, had already decided on Japan's unconditional surrender and on Soviet entry into the war. In August 1945 atomic bombs were dropped on Hiroshima and Nagasaki and the Soviet Union attacked; even then there were men in the military who insisted on fighting on, but the Emperor's decision overruled them, and Japan accepted the Potsdam Declaration and surrendered unconditionally.",
+   "quote": {
+    "text": "1945年8月には広島、長崎に原子爆弾が投下され、ソ連も参戦した。それでも軍のなかには戦争継続を主張する者がいたが、それを天皇の裁断で抑え、無条件降伏するポツダム宣言を受け入れた。",
+    "translation_en": "In August 1945 atomic bombs were dropped on Hiroshima and Nagasaki, and the Soviet Union too entered the war. Even then there were those in the military who insisted on continuing the war, but this was held down by the Emperor's decision, and Japan accepted the Potsdam Declaration, surrendering unconditionally.",
+    "locator": "NHK高校講座 日本史 学習メモ 第37回"
+   },
+   "themes": [
+    "defeat-reckoning"
+   ],
+   "emphasis": 5,
+   "framing_notes": "Lecture-memo register, and remarkably terse at the climax: Hiroshima and Nagasaki receive a single factual sentence — no casualty figure, no scene beneath the bombs — while the memo's weight falls on the machinery of ending the war: the succession of cabinets, the false hope of Soviet mediation, and the Emperor's decision overruling the military as the act that ends it. The arc is fatalistic — Japan is shown knowing from the start that a long war was unwinnable, and the telling follows that logic to its end. Divergence-watch: this is Japan's own entry in the atomic-bombings cluster, and within this unit the bombs are taught as the penultimate fact before surrender, where the Greek, Turkish, Ethiopian, and Mexican lanes teach them with explicit horror or moral framing; the passive voice ('bombs were dropped') names no one who dropped them.",
+   "alignment": {
+    "global_key": "atomic-bombings",
+    "wikidata": "Q488",
+    "also": [
+     "wwii"
+    ]
+   },
+   "source": {
+    "title": "NHK高校講座 日本史 学習メモ 第37回 太平洋戦争",
+    "publisher": "NHK",
+    "year": 2019,
+    "grade": "high school",
+    "url": "https://web.archive.org/web/20200401205318/https://www.nhk.or.jp/kokokoza/tv/nihonshi/archive/19_nihonshi_37.pdf",
+    "kind": "broadcast-course"
+   },
+   "status": "verified"
+  }
+ ]
+}

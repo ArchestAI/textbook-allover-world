@@ -1,0 +1,235 @@
+{
+ "_note": "تاریخ (۲) از بعثت پیامبر اسلام تا پایان صفویه (پایه یازدهم), درس‌های ۱–۳: منابع پژوهش در تاریخ اسلام و ایران / روش پژوهش و اعتبارسنجی / ظهور اسلام در مکه — بخش نخست (pp. 1-25, chap.sch.ir); drafted by deepseek, quotes repaired + audited by Claude. All four flagged quotes were rebuilt from clean contiguous stretches of the RTL re-extraction; the draft's Arabic-script Qur'an quotes (16:58-59, 96:1-2) survive only as diacritic-scrambled legacy type in the source, so they were replaced with the textbook's own clean Persian renderings (Nahj al-Balagha sermon 26; Surah al-'Alaq 1-3).",
+ "events": [
+  {
+   "id": "ir-sources-islamic-historiography",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "Sources for Islamic-era Iranian history: the historian as detective",
+    "local": "منابع پژوهش در تاریخ اسلام و ایرانِ دورۀ اسلامی"
+   },
+   "date": {
+    "start": 610,
+    "end": 1736,
+    "precision": "era",
+    "display": "از ظهور اسلام تا پایان عصر صفوی (7th–early 18th century CE)"
+   },
+   "location": [
+    "Iran",
+    "the Islamic world"
+   ],
+   "actors": [
+    "Muslim historians and geographers",
+    "Tabari",
+    "Beyhaqi",
+    "Ferdowsi",
+    "Istakhri"
+   ],
+   "summary_as_taught": "The unit opens by teaching that history is a science resting on its own method and rules, and that a historian — like a detective at a crime scene, like a judge on the bench — may pronounce nothing without evidence. It then lays out the sources through which Islamic-era Iran can be known: places like the cave of Hira and the plain of Chaldiran, each 'the stage of a historical event', mosques and caravanserais, bowls and jewellery, lullabies and legends, and then the great written genres — universal histories that begin at Creation, local and dynastic histories, versified epics like Ferdowsi's Shahnameh, travelogues, geographies, poetry, court documents and mirrors-for-princes. Above the written sources stand the Qur'an, presented as the wellspring of Islamic historiography and a first-hand document of the Prophet's life, and beside it the hadith and sira literature. A boxed feature lingers over Istakhri's tenth-century map — described as among the oldest documents bearing the name Persian Gulf, now inscribed in a UNESCO world register.",
+   "quote": {
+    "text": "تاریخ، علمی متکی بر روش و قواعد خاص خود است. … کارآگاه، برای بررسی جرم و روشن کردن ابعاد مختلف آن، نیازمند چه چیزهایی است؟",
+    "translation_en": "History is a science resting on its own particular method and rules. … What does a detective need in order to investigate a crime and bring its different dimensions to light?",
+    "locator": "درس ۱، ص ۲"
+   },
+   "themes": [
+    "knowledge-quest",
+    "critical-eye"
+   ],
+   "emphasis": 3,
+   "framing_notes": "History is framed as an evidence-science — the historian explicitly compared to a detective and a judge — and the catalogue of sources doubles as a gallery of Iranian achievement (Tabari, Beyhaqi, Ferdowsi 'weighty and far-famed'). The Qur'an heads the written sources as the model of Islamic historiography. A feature box on Istakhri's map and its UNESCO registration brings a present-day naming concern (the Persian Gulf) into a lesson on method, and a follow-up activity asks students to collect further historical texts that use the name.",
+   "source": {
+    "title": "تاریخ (۲) از بعثت پیامبر اسلام تا پایان صفویه (پایه یازدهم) — unit ir-tarikh2-manabe-zohur-eslam (pp. 2-12)",
+    "publisher": "chap.sch.ir",
+    "year": 2026,
+    "grade": "11",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-critical-method-masudi",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "Mas'udi's method: travel, and seeing with one's own eyes",
+    "local": "روش پژوهش مسعودی: سفر و مشاهدۀ مستقیم"
+   },
+   "date": {
+    "start": 900,
+    "end": 1000,
+    "precision": "century",
+    "display": "قرن چهارم هجری قمری (10th century CE)"
+   },
+   "location": [
+    "Iraq",
+    "Khorasan",
+    "Armenia and Azerbaijan",
+    "Sind",
+    "East Africa",
+    "China"
+   ],
+   "actors": [
+    "Ali ibn al-Husayn al-Mas'udi",
+    "Abu'l-Fazl Beyhaqi"
+   ],
+   "summary_as_taught": "Lesson 2 teaches the craft of doubt: faced with a historical report, the historian must first weigh its narrator — his birthplace, beliefs, motives, and above all the distance in time and place between the teller and the event — and then test the report itself against reason, against other sources, against archaeology, against its own coordinates of time and place, and even against the natural sciences. The model held up to students is the tenth-century historian Mas'udi, who would not stay home with second-hand reports but crossed Sind, Zanj, China, Khorasan, Armenia, Iraq and Syria to see for himself, writing that whoever remains in his homeland cannot equal one who has spent his life travelling and taking the finest of reports at first hand. Beyhaqi is quoted beside him: a report deserves belief only from a truthful teller, and only when 'reason' testifies that it is true.",
+   "quote": {
+    "text": "خاطر ما به سفر و بادیه‌پیمایی، به دریا و خشکی مشغول بود که بدایع ملل را به مشاهده دریابیم و ویژگی‌های سرزمین را از طریق مشاهده و رؤیت توانستیم ببینیم. چنان که دیار سِند و زَنگ و … چین و… را درنوردیدیم و شرق و غرب را پیمودیم.",
+    "translation_en": "Our mind was set on travel and desert-crossing, by sea and by land, that we might grasp the wonders of the nations through observation and see the features of the lands with our own eyes — so we traversed the lands of Sind and Zanj and … China and …, and paced the East and the West.",
+    "locator": "درس ۲، ص ۱۴ (مروج الذهب)"
+   },
+   "themes": [
+    "exploration",
+    "critical-eye"
+   ],
+   "emphasis": 3,
+   "framing_notes": "Empirical verification is celebrated, and every exemplar of source criticism the lesson names — Mas'udi, Beyhaqi, Ya'qubi, Maqdisi, Miskawayh, Ibn Isfandiyar — is drawn from the Islamic tradition, presenting critical method as an inheritance of Muslim historiography. Reason ('aql) is taught as a criterion of truth: the old historians rightly dismissed reports that contradicted it. Modern archaeology and the experimental sciences are added as continuations of that tradition, not correctives to it.",
+   "source": {
+    "title": "تاریخ (۲) از بعثت پیامبر اسلام تا پایان صفویه (پایه یازدهم) — unit ir-tarikh2-manabe-zohur-eslam (pp. 13-18)",
+    "publisher": "chap.sch.ir",
+    "year": 2026,
+    "grade": "11",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-year-of-elephant",
+   "country": "IR",
+   "subject": "world-history",
+   "title": {
+    "en": "The Year of the Elephant: Abraha's failed march on Mecca",
+    "local": "عام‌الفیل: حملۀ نافرجام اَبرهه به مکه"
+   },
+   "date": {
+    "start": 570,
+    "precision": "year",
+    "display": "عام‌الفیل (به گفتۀ بسیاری از مورخان برابر ۵۷۰ م)"
+   },
+   "location": [
+    "Mecca",
+    "Yemen"
+   ],
+   "actors": [
+    "Abraha",
+    "the people of Mecca"
+   ],
+   "summary_as_taught": "In a footnote to the lesson on the Prophet's birth, students learn why the year is called 'Am al-Fil, the Year of the Elephant: in that year Abraha, who held sway over Yemen, marched an elephant-borne army against Mecca to destroy the Ka'bah — and failed. Many historians, the note adds, set that year at 570 CE, and the timeline of the Prophet's life printed across the page begins there, at his birth in the Year of the Elephant. The failed attack stands as the fixed point from which the story of Islam is counted.",
+   "quote": {
+    "text": "در آن سال اَبرهه که بر یمن تسلط داشت، با سپاهی فیل… به قصد ویرانی کعبه به مکه حمله کرد، اما ناکام ماند.",
+    "translation_en": "In that year Abraha, who held sway over Yemen, with an army of elephants … attacked Mecca intending to destroy the Ka'bah — but he failed.",
+    "locator": "درس ۳، ص ۲۰ (پانوشت)"
+   },
+   "themes": [],
+   "emphasis": 2,
+   "framing_notes": "Taught as chronology, not miracle: the footnote records only that Abraha 'failed', without the birds of the Qur'anic Elephant narrative. The event exists in the book to anchor the Prophet's birth in time — the illustrated timeline of his life before revelation opens at 'Am al-Fil (570 CE).",
+   "source": {
+    "title": "تاریخ (۲) از بعثت پیامبر اسلام تا پایان صفویه (پایه یازدهم) — unit ir-tarikh2-manabe-zohur-eslam (p. 20)",
+    "publisher": "chap.sch.ir",
+    "year": 2026,
+    "grade": "11",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-jahiliyyah-society",
+   "country": "IR",
+   "subject": "world-history",
+   "title": {
+    "en": "Arabia on the eve of Islam: the age of Jahiliyyah",
+    "local": "شبه‌جزیرۀ عربستان در آستانۀ ظهور اسلام؛ عصر جاهلیت"
+   },
+   "date": {
+    "start": 500,
+    "end": 610,
+    "precision": "era",
+    "display": "عصر جاهلیت (سدۀ ششم و اوایل سدۀ هفتم میلادی)"
+   },
+   "location": [
+    "Arabian Peninsula",
+    "Mecca",
+    "Yathrib",
+    "Ta'if",
+    "Yemen"
+   ],
+   "actors": [
+    "Arab tribes",
+    "Quraysh",
+    "women of Arabia",
+    "hanifs",
+    "Jews of Yathrib",
+    "Christians of Najran"
+   ],
+   "summary_as_taught": "Before Islam, the book teaches, Arabia knew no state: life was the tribe, held together by blood-ties, pride of lineage and unquestioning obedience to the shaykh, and tribal zealotry fed war upon war. Courage meant fighting without mercy; a woman held a low station in a society that prized the strong arm, and fathers longed for sons who could bring home plunder — the Qur'an itself is cited rebuking the man whose face darkens at news of a daughter. Idols filled the Ka'bah and poetry was the Arabs' one glory, the prize poems hung upon the Ka'bah's curtain, while only a scattering of hanifs, Jews, Christians, Zoroastrians and Manichaeans kept other faiths. 'Jahiliyyah', the book insists, does not mean illiteracy but a culture of harshness, insolence and vengeance in place of reason and forbearance — and it drives the point home with Imam Ali's sermon to the Arabs on what they had been.",
+   "quote": {
+    "text": "بدترین آیین را برگزیده بودید و در بدترین سرای خزیده … خون یکدیگر، ریزان؛ از خویشاوندان، بریده و گریزان.",
+    "translation_en": "You had chosen the worst of creeds and crouched in the worst of abodes … spilling one another's blood, severed and fleeing from your own kin. (Imam Ali on pre-Islamic Arabia, Nahj al-Balagha, sermon 26)",
+    "locator": "درس ۳، ص ۲۴ (خطبۀ ۲۶ نهج‌البلاغه، ترجمۀ شهیدی)"
+   },
+   "themes": [
+    "common-life"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Pre-Islamic Arabia is painted dark so that the dawn of Islam will shine: harsh virtues, degraded women, idols, blood-feud. The book is careful to redefine jahiliyyah as moral harshness rather than ignorance of letters, and it treats the Qur'an and Nahj al-Balagha as historical evidence for social conditions, cited with chapter and verse like any other source. The Arabs' admired customs — hospitality, generosity, endurance — are acknowledged, then reframed as tribal values with a violent edge.",
+   "source": {
+    "title": "تاریخ (۲) از بعثت پیامبر اسلام تا پایان صفویه (پایه یازدهم) — unit ir-tarikh2-manabe-zohur-eslam (pp. 20-24)",
+    "publisher": "chap.sch.ir",
+    "year": 2026,
+    "grade": "11",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-first-revelation",
+   "country": "IR",
+   "subject": "world-history",
+   "title": {
+    "en": "The revelation at Hira: 'Read!' — Muhammad's mission begins",
+    "local": "بعثت حضرت محمد و نزول نخستین آیات"
+   },
+   "date": {
+    "start": 610,
+    "precision": "year",
+    "display": "۲۷ رجب یا به روایتی رمضان، در چهل‌سالگی پیامبر (c. 610 CE)"
+   },
+   "location": [
+    "Cave of Hira, near Mecca"
+   ],
+   "actors": [
+    "Prophet Muhammad",
+    "the angel of revelation (فرشتۀ وحی)"
+   ],
+   "summary_as_taught": "Muhammad, known among the people of Mecca for honesty, truthfulness, right dealing, wisdom and good temper, would withdraw for parts of each year — above all in Ramadan — to the cave of Hira on a mountain near Mecca, alone in worship and communion with God. On the 27th of Rajab, or by another account in Ramadan, of his fortieth year, in the midst of worship and reflection, the angel of revelation came down to him with the first verses of Surah al-'Alaq — and the first word was a command: Read. The book prints the verses whole, in Arabic and Persian: read, in the name of your Lord who created the human being from a clot; it is God who taught by the pen, taught humankind what it did not know. With their descent, the lesson says, his prophethood and divine mission began.",
+   "quote": {
+    "text": "بخوان به نام پروردگارت که آفرید. آدمی را از لختۀ خونی آفرید. بخوان، و پروردگارت ارجمندترین است.",
+    "translation_en": "Read, in the name of your Lord who created — created the human being from a clot of blood. Read, and your Lord is the most generous. (the textbook's Persian rendering of Surah al-'Alaq 1-3)",
+    "locator": "درس ۳، ص ۲۵ (سورۀ علق، آیات ۱–۳)"
+   },
+   "themes": [
+    "word-power",
+    "knowledge-quest"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The narrative and emotional peak of the unit: revelation is narrated as historical fact, with date, place and the Prophet's age, and the Qur'anic verses are printed as the event's own document. What the book stresses in Islam's first moment is reading, the pen and knowledge. The chapter that frames the lesson is titled 'The Rise of Islam, a New Movement in Human History' and opens by telling students that Muslims are near a quarter of humanity and over 99% of Iran's people, Islam forming a great part of 'our identity' — the Meccan story is taught as the Iranian student's own.",
+   "alignment": {
+    "global_key": "rise-of-islam"
+   },
+   "source": {
+    "title": "تاریخ (۲) از بعثت پیامبر اسلام تا پایان صفویه (پایه یازدهم) — unit ir-tarikh2-manabe-zohur-eslam (pp. 24-25)",
+    "publisher": "chap.sch.ir",
+    "year": 2026,
+    "grade": "11",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  }
+ ]
+}

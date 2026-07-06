@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>One Earth — what we teach our children</title>
+<style>
+  :root {
+    --bg: #121110;
+    --bg-soft: #1a1816;
+    --ink: #e9e2d4;
+    --ink-dim: #9b9183;
+    --ink-faint: #5e574d;
+    --gold: #c9a86a;
+    --line: #2c2925;
+    --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: var(--serif);
+    line-height: 1.6;
+  }
+  .wrap { max-width: 1340px; margin: 0 auto; padding: 0 28px; }
+
+  header { padding: 64px 0 8px; text-align: center; }
+  header h1 {
+    font-size: 42px; font-weight: 400; letter-spacing: .22em;
+    text-transform: uppercase;
+  }
+  header h1 .accent { color: var(--gold); }
+  header .sub {
+    margin-top: 10px; color: var(--ink-dim); font-size: 16px; font-style: italic;
+  }
+  header .countries { margin-top: 18px; font-size: 14px; letter-spacing: .12em; color: var(--ink-dim); }
+  header .countries b { font-weight: 400; }
+
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; padding: 26px 0 6px; }
+  .chip {
+    font-family: var(--serif); font-size: 13.5px; color: var(--ink-dim);
+    background: transparent; border: 1px solid var(--line); border-radius: 999px;
+    padding: 5px 14px; cursor: pointer; transition: all .25s ease; letter-spacing: .04em;
+  }
+  .chip:hover { border-color: var(--gold); color: var(--ink); }
+  .chip.active { border-color: var(--gold); color: var(--gold); background: rgba(201,168,106,.08); }
+  .chip.spirit { font-style: italic; }
+  .chip.spirit::before { content: "✦ "; color: var(--gold); font-style: normal; font-size: 11px; }
+
+  .epigraph {
+    min-height: 84px; display: flex; align-items: center; justify-content: center;
+    text-align: center; padding: 14px 8vw; transition: opacity .4s ease;
+  }
+  .epigraph p { font-size: 18.5px; font-style: italic; color: var(--gold); max-width: 880px; line-height: 1.75; }
+  .epigraph p .plain { color: var(--ink-dim); font-style: italic; }
+
+  .stage { position: relative; overflow-x: auto; padding-bottom: 8px; }
+  svg { display: block; }
+  text { font-family: var(--serif); }
+
+  .lane-name { fill: var(--ink); font-size: 17px; letter-spacing: .06em; }
+  .lane-local { fill: var(--ink-faint); font-size: 12px; }
+  .tick-label { fill: var(--ink-faint); font-size: 11.5px; }
+  .ev-label { fill: var(--ink-dim); font-size: 11.5px; transition: fill .25s ease, opacity .25s ease; }
+  .ev-dot { cursor: pointer; transition: opacity .25s ease; }
+  .dim { opacity: .14; }
+  .lit-dim { opacity: .25; }
+
+  #tooltip {
+    position: fixed; pointer-events: none; z-index: 50; display: none;
+    background: var(--bg-soft); border: 1px solid var(--line); border-radius: 6px;
+    padding: 8px 12px; font-size: 13px; color: var(--ink); max-width: 280px;
+    box-shadow: 0 8px 30px rgba(0,0,0,.5);
+  }
+  #tooltip .tt-date { color: var(--gold); font-size: 12px; }
+
+  .legend { text-align: center; color: var(--ink-faint); font-size: 12.5px; padding: 2px 0 30px; letter-spacing: .05em; }
+  .legend .lg-gold { color: var(--gold); }
+
+  /* detail panel */
+  #detail { max-width: 980px; margin: 0 auto; padding: 10px 28px 80px; display: none; }
+  #detail.open { display: block; animation: rise .45s ease; }
+  @keyframes rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+  .d-rule { border: 0; border-top: 1px solid var(--line); margin: 8px 0 34px; }
+  .d-country { font-size: 13px; letter-spacing: .2em; text-transform: uppercase; }
+  .d-title { font-size: 30px; font-weight: 400; margin-top: 6px; }
+  .d-local { color: var(--ink-faint); font-size: 17px; margin-left: 12px; }
+  .d-date { color: var(--gold); margin-top: 2px; font-size: 15px; }
+  .d-summary { margin-top: 18px; font-size: 17px; max-width: 760px; }
+  .d-quote { margin: 26px 0 6px; padding-left: 22px; border-left: 2px solid var(--gold); max-width: 720px; }
+  .d-quote .q-orig { font-size: 19px; font-style: italic; color: var(--ink); line-height: 1.8; }
+  .d-quote .q-tr { margin-top: 6px; color: var(--ink-dim); font-size: 15px; }
+  .d-quote .q-loc { margin-top: 4px; color: var(--ink-faint); font-size: 12.5px; }
+  .d-themes { margin-top: 20px; display: flex; gap: 8px; flex-wrap: wrap; }
+  .d-framing { margin-top: 20px; color: var(--ink-dim); font-size: 14.5px; max-width: 760px; }
+  .d-framing b { color: var(--ink); font-weight: 400; font-style: italic; }
+  .d-source { margin-top: 22px; color: var(--ink-faint); font-size: 12.5px; }
+  .d-source a { color: var(--gold); text-decoration: none; border-bottom: 1px dotted var(--gold); }
+
+  .d-align { margin-top: 44px; }
+  .d-align h3 { font-weight: 400; font-size: 15px; letter-spacing: .18em; text-transform: uppercase; color: var(--gold); }
+  .d-align .align-note { color: var(--ink-dim); font-style: italic; font-size: 14.5px; margin-top: 6px; max-width: 760px; }
+  .align-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; margin-top: 20px; }
+  .align-card {
+    background: var(--bg-soft); border: 1px solid var(--line); border-radius: 8px;
+    padding: 18px 20px; cursor: pointer; transition: border-color .25s ease, transform .25s ease;
+    border-top-width: 3px;
+  }
+  .align-card:hover { transform: translateY(-2px); }
+  .align-card .ac-country { font-size: 11.5px; letter-spacing: .18em; text-transform: uppercase; }
+  .align-card .ac-title { font-size: 17px; margin-top: 6px; }
+  .align-card .ac-date { color: var(--gold); font-size: 12.5px; margin-top: 2px; }
+  .align-card .ac-sum { color: var(--ink-dim); font-size: 13.5px; margin-top: 10px; line-height: 1.55; }
+
+  footer { text-align: center; color: var(--ink-faint); font-size: 13px; padding: 30px 0 60px; }
+  footer .one-earth { letter-spacing: .3em; text-transform: uppercase; color: var(--ink-dim); margin-bottom: 8px; }
+</style>
+</head>
+<body>
+
+<header class="wrap">
+  <h1>One <span class="accent">Earth</span></h1>
+  <div class="sub">What we teach our children — the events, and the spirits inside them</div>
+  <div class="countries" id="countryline"></div>
+</header>
+
+<div class="wrap chips" id="chips"></div>
+<div class="epigraph" id="epigraph"><p class="plain" id="epi-text"></p></div>
+
+<div class="wrap stage" id="stage"></div>
+<div class="legend">● history &nbsp;&nbsp; ○ literature &nbsp;&nbsp; <span class="lg-gold">—</span> the same spirit, or the same moment, in another country’s book · larger = more central in the textbook · click anything</div>
+
+<div id="detail"></div>
+<div id="tooltip"></div>
+
+<footer>
+  <div class="one-earth">No one country · One earth</div>
+  <div>India: real extraction from NCERT Class XII, verified · Greece, Japan, Mexico: illustrative samples pending extraction · See PLAN.md</div>
+</footer>
+
+<script src="data.js"></script>
+<script>
+(function () {
+  const D = window.WORLD;
+  const countries = D.countries;
+  const events = D.events;
+  const alignKeys = D.alignKeys;
+  const byId = Object.fromEntries(events.map(e => [e.id, e]));
+  const cinfo = Object.fromEntries(countries.map(c => [c.code, c]));
+
+  const DEFAULT_EPI = 'Hover an age. Click a story. Choose a <i>✦ spirit</i> above to see the same lesson taught on three continents.';
+
+  document.getElementById('countryline').innerHTML =
+    countries.map(c => `<b style="color:${c.color}">${c.name}</b> <span style="opacity:.55">${c.name_local}</span>`).join(' &nbsp;·&nbsp; ');
+
+  /* ---------- time scale: piecewise linear, more room for recent centuries ---------- */
+  const SEGS = [[-2700, -820, 0.55], [-820, 0, 1.0], [0, 1000, 0.8], [1000, 1500, 0.7], [1500, 1800, 0.95], [1800, 1900, 0.75], [1900, 2012, 1.35]];
+  const totalW = SEGS.reduce((s, g) => s + g[2], 0);
+  const LANE_TOP = 60, LANE_H = 118;
+  const PAD_L = 150, PAD_R = 40, W = 1340, H = LANE_TOP + countries.length * LANE_H + 60;
+  const SPAN = W - PAD_L - PAD_R;
+  function X(year) {
+    let acc = 0;
+    for (const [a, b, w] of SEGS) {
+      if (year <= b) {
+        const t = (Math.max(year, a) - a) / (b - a);
+        return PAD_L + ((acc + t * w) / totalW) * SPAN;
+      }
+      acc += w;
+    }
+    return PAD_L + SPAN;
+  }
+  const fmtYear = y => y < 0 ? Math.abs(y) + ' BCE' : '' + y;
+
+  /* ---------- build svg ---------- */
+  const NS = 'http://www.w3.org/2000/svg';
+  const svg = document.createElementNS(NS, 'svg');
+  svg.setAttribute('viewBox', `0 0 ${W} ${H}`);
+  svg.style.minWidth = '980px';
+  svg.style.width = '100%';
+  document.getElementById('stage').appendChild(svg);
+  const el = (name, attrs, parent) => {
+    const n = document.createElementNS(NS, name);
+    for (const k in attrs) n.setAttribute(k, attrs[k]);
+    (parent || svg).appendChild(n);
+    return n;
+  };
+
+  // ticks
+  const TICKS = [-2600, -2000, -1500, -1000, -500, 0, 300, 600, 900, 1200, 1500, 1700, 1800, 1850, 1900, 1950, 2000];
+  const gTicks = el('g', {});
+  for (const t of TICKS) {
+    const x = X(t);
+    el('line', { x1: x, y1: LANE_TOP - 18, x2: x, y2: H - 36, stroke: 'var(--line)', 'stroke-width': 1 }, gTicks);
+    const lbl = el('text', { x: x, y: H - 18, 'text-anchor': 'middle', class: 'tick-label' }, gTicks);
+    lbl.textContent = fmtYear(t);
+  }
+
+  // lanes
+  const LANE_ORDER = countries.map(c => c.code);
+  const laneY = {};
+  LANE_ORDER.forEach((code, i) => {
+    const y = LANE_TOP + i * LANE_H + LANE_H / 2;
+    laneY[code] = y;
+    el('line', { x1: PAD_L, y1: y, x2: W - PAD_R, y2: y, stroke: cinfo[code].color, 'stroke-width': 1, opacity: .28 });
+    const n = el('text', { x: 18, y: y - 2, class: 'lane-name' });
+    n.textContent = cinfo[code].name;
+    n.setAttribute('fill', cinfo[code].color);
+    const l = el('text', { x: 18, y: y + 16, class: 'lane-local' });
+    l.textContent = cinfo[code].name_local;
+  });
+
+  // meanwhile guide line
+  const guide = el('line', { x1: 0, y1: LANE_TOP - 18, x2: 0, y2: H - 36, stroke: 'var(--gold)', 'stroke-width': 1, opacity: 0 });
+  const guideLbl = el('text', { x: 0, y: LANE_TOP - 26, 'text-anchor': 'middle', fill: 'var(--gold)', 'font-size': 12, opacity: 0 });
+
+  /* ---------- connections layer (under dots) ---------- */
+  const gLinks = el('g', {});
+
+  /* ---------- place events with collision relief ---------- */
+  const SLOT_CYCLE = [0, 1, -1, 2, -2];
+  const placed = [];
+  for (const code of LANE_ORDER) {
+    const evs = events.filter(e => e.country === code).sort((a, b) => a.date.start - b.date.start);
+    const dense = evs.length > 14;
+    let lastX = -1e9, slotIdx = 0;
+    for (const e of evs) {
+      const x = X(e.date.start);
+      slotIdx = (x - lastX < 26) ? (slotIdx + 1) % SLOT_CYCLE.length : 0;
+      lastX = x;
+      placed.push({ e, x, y: laneY[code] + SLOT_CYCLE[slotIdx] * (dense ? 19 : 24), dense });
+    }
+  }
+  const pos = Object.fromEntries(placed.map(p => [p.e.id, p]));
+
+  // label budget: in dense lanes only the most-emphasized events get permanent labels
+  const labelOk = {};
+  for (const code of LANE_ORDER) {
+    const lane = placed.filter(p => p.e.country === code);
+    lane.slice().sort((a, b) => (b.e.emphasis || 3) - (a.e.emphasis || 3))
+      .slice(0, lane.length > 14 ? 14 : lane.length)
+      .forEach(p => labelOk[p.e.id] = true);
+  }
+
+  // labels: alternate above/below per lane, 3 dodge levels per side
+  const laneState = {};
+  for (const p of placed) {
+    if (!labelOk[p.e.id]) continue;
+    const lane = p.e.country;
+    const st = laneState[lane] = laneState[lane] || { i: 0, above: [], below: [] };
+    const short = p.e.title.en.length > 34 ? p.e.title.en.slice(0, 32).replace(/\s+\S*$/, '') + '…' : p.e.title.en;
+    const wEst = short.length * 5.7;
+    const pick = side => {
+      const arr = st[side];
+      for (let lvl = 0; lvl < 3; lvl++) {
+        const rightEdge = arr[lvl] === undefined ? -1e9 : arr[lvl];
+        if (p.x - wEst / 2 > rightEdge + 6) { arr[lvl] = p.x + wEst / 2; return lvl; }
+      }
+      return -1;
+    };
+    let side = st.i % 2 ? 'below' : 'above';
+    let lvl = pick(side);
+    if (lvl === -1) { side = side === 'above' ? 'below' : 'above'; lvl = pick(side); }
+    st.i++;
+    if (lvl === -1) continue; // give up; tooltip still works
+    const yOff = side === 'above' ? -(16 + lvl * 13) : (26 + lvl * 13);
+    const t = el('text', { x: p.x, y: p.y + yOff, 'text-anchor': 'middle', class: 'ev-label', 'data-for': p.e.id });
+    t.textContent = short;
+    p.labelEl = t;
+  }
+
+  // dots
+  for (const p of placed) {
+    const e = p.e, c = cinfo[e.country].color;
+    const r = (4.5 + (e.emphasis || 3) * 1.55) * (p.dense ? 0.72 : 1);
+    const isLit = e.subject === 'literature';
+    const dot = el('circle', {
+      cx: p.x, cy: p.y, r,
+      fill: isLit ? 'transparent' : c,
+      stroke: c, 'stroke-width': isLit ? 2 : 0,
+      class: 'ev-dot', 'data-id': e.id,
+    });
+    dot.addEventListener('mouseenter', ev => {
+      showTip(ev, e);
+      guide.setAttribute('x1', p.x); guide.setAttribute('x2', p.x); guide.setAttribute('opacity', .5);
+      guideLbl.setAttribute('x', p.x); guideLbl.textContent = e.date.display || fmtYear(e.date.start);
+      guideLbl.setAttribute('opacity', .9);
+    });
+    dot.addEventListener('mousemove', ev => moveTip(ev));
+    dot.addEventListener('mouseleave', () => { hideTip(); guide.setAttribute('opacity', 0); guideLbl.setAttribute('opacity', 0); });
+    dot.addEventListener('click', () => openDetail(e.id, true));
+    p.dotEl = dot;
+  }
+
+  /* ---------- connection arcs ---------- */
+  function arcPath(a, b) {
+    const mx = (a.x + b.x) / 2;
+    const bend = Math.min(70, Math.abs(a.x - b.x) * .2 + 18);
+    const my = (a.y + b.y) / 2 - (a.y === b.y ? bend : 0);
+    return `M ${a.x} ${a.y} Q ${mx} ${my} ${b.x} ${b.y}`;
+  }
+  const keysOf = e => e.alignment ? [e.alignment.global_key, ...(e.alignment.also || [])].filter(Boolean) : [];
+  function membersOfKey(key) {
+    return events.filter(e => keysOf(e).includes(key)).map(e => pos[e.id]);
+  }
+  function drawLinks(pts, opacity) {
+    const sorted = pts.slice().sort((a, b) => a.y - b.y || a.x - b.x);
+    for (let i = 0; i < sorted.length - 1; i++) {
+      el('path', { d: arcPath(sorted[i], sorted[i + 1]), fill: 'none', stroke: 'var(--gold)', 'stroke-width': 1.4, opacity }, gLinks);
+    }
+  }
+  function clearLinks() { while (gLinks.firstChild) gLinks.removeChild(gLinks.firstChild); }
+  function faintLinks() {
+    clearLinks();
+    for (const k of alignKeys) drawLinks(membersOfKey(k.key), 0.13);
+  }
+  faintLinks();
+
+  /* ---------- tooltip ---------- */
+  const tip = document.getElementById('tooltip');
+  function showTip(ev, e) {
+    tip.innerHTML = `<div class="tt-date">${e.date.display || fmtYear(e.date.start)}</div>${e.title.en}`;
+    tip.style.display = 'block'; moveTip(ev);
+  }
+  function moveTip(ev) {
+    tip.style.left = Math.min(ev.clientX + 14, window.innerWidth - 300) + 'px';
+    tip.style.top = (ev.clientY + 14) + 'px';
+  }
+  function hideTip() { tip.style.display = 'none'; }
+
+  /* ---------- chips: spirits + themes ---------- */
+  const chipsBox = document.getElementById('chips');
+  const epi = document.getElementById('epi-text');
+  let active = null; // {kind:'spirit'|'theme'|'event', key}
+
+  const spiritKeys = alignKeys.filter(k => k.kind === 'spirit');
+  const eventKeys = alignKeys.filter(k => k.kind === 'event');
+  const themeSet = [...new Set(events.flatMap(e => e.themes))].sort();
+
+  const chipIndex = [];
+  function addChip(label, cls, data) {
+    const b = document.createElement('button');
+    b.className = 'chip ' + cls;
+    b.textContent = label;
+    b.addEventListener('click', () => toggle(data, b));
+    chipsBox.appendChild(b);
+    chipIndex.push({ btn: b, data });
+    return b;
+  }
+  for (const k of spiritKeys) addChip(k.title.toLowerCase(), 'spirit', { kind: 'spirit', key: k.key, note: k.note });
+  for (const k of eventKeys) addChip(k.title, 'spirit', { kind: 'event', key: k.key, note: k.note });
+  for (const t of themeSet) addChip(t.replace(/-/g, ' '), '', { kind: 'theme', key: t });
+
+  function toggle(data, btn) {
+    const was = btn.classList.contains('active');
+    document.querySelectorAll('.chip').forEach(c => c.classList.remove('active'));
+    if (was) { active = null; render(); return; }
+    btn.classList.add('active');
+    active = data;
+    render();
+  }
+
+  function matches(e) {
+    if (!active) return true;
+    if (active.kind === 'theme') return e.themes.includes(active.key);
+    return keysOf(e).includes(active.key);
+  }
+
+  function render() {
+    clearLinks();
+    if (!active) {
+      faintLinks();
+      epi.innerHTML = DEFAULT_EPI;
+      epi.className = 'plain';
+    } else {
+      const pts = placed.filter(p => matches(p.e));
+      drawLinks(pts, 0.8);
+      if (active.note) { epi.textContent = active.note; epi.className = ''; }
+      else {
+        const n = pts.length, c = new Set(pts.map(p => p.e.country)).size;
+        epi.textContent = `“${active.key.replace(/-/g, ' ')}” — taught ${n} times across ${c} of 3 countries.`;
+        epi.className = '';
+      }
+    }
+    for (const p of placed) {
+      const on = matches(p.e);
+      const isLit = p.e.subject === 'literature';
+      p.dotEl.setAttribute('class', 'ev-dot' + (on ? '' : (isLit ? ' lit-dim' : ' dim')));
+      if (p.labelEl) p.labelEl.setAttribute('class', 'ev-label' + (on ? '' : ' dim'));
+      if (p.labelEl && on && active) p.labelEl.setAttribute('fill', 'var(--gold)');
+      else if (p.labelEl) p.labelEl.removeAttribute('fill');
+    }
+  }
+  epi.innerHTML = DEFAULT_EPI;
+
+  /* ---------- detail panel ---------- */
+  const detail = document.getElementById('detail');
+  function openDetail(id, scroll) {
+    const e = byId[id];
+    const c = cinfo[e.country];
+    let html = `<hr class="d-rule">
+      <div class="d-country" style="color:${c.color}">${c.name} · ${e.subject.replace(/-/g, ' ')}</div>
+      <div class="d-title">${e.title.en}${e.title.local ? `<span class="d-local">${e.title.local}</span>` : ''}</div>
+      <div class="d-date">${e.date.display || fmtYear(e.date.start)}</div>
+      <p class="d-summary">${e.summary_as_taught}</p>`;
+    if (e.quote) {
+      html += `<div class="d-quote"><div class="q-orig">${e.quote.text}</div>`;
+      if (e.quote.translation_en) html += `<div class="q-tr">${e.quote.translation_en}</div>`;
+      if (e.quote.locator) html += `<div class="q-loc">${e.quote.locator}</div>`;
+      html += `</div>`;
+    }
+    html += `<div class="d-themes">${e.themes.map(t => `<span class="chip" style="cursor:default">${t.replace(/-/g, ' ')}</span>`).join('')}</div>`;
+    if (e.framing_notes) html += `<p class="d-framing"><b>How this telling is special:</b> ${e.framing_notes}</p>`;
+    const s = e.source;
+    const cite = [s.title, s.publisher, s.grade, s.year].filter(Boolean).join(' · ');
+    let host = '';
+    try { host = s.url ? new URL(s.url).hostname : ''; } catch (_) {}
+    html += `<div class="d-source">Source: ${cite}${s.url ? ` — <a href="${s.url}" target="_blank" rel="noopener">${host}</a>` : ''}${s.kind === 'illustrative-sample' ? ' — illustrative sample, pending real extraction' : (e.status === 'verified' ? ' — verified against the source text' : '')}</div>`;
+
+    const gk = e.alignment && e.alignment.global_key;
+    if (gk) {
+      const keyInfo = alignKeys.find(k => k.key === gk);
+      const others = events.filter(o => o.id !== e.id && keysOf(o).includes(gk));
+      if (others.length) {
+        html += `<div class="d-align"><h3>${keyInfo && keyInfo.kind === 'spirit' ? 'The same spirit, in another book' : 'The same moment, in another book'}</h3>`;
+        if (keyInfo) html += `<p class="align-note">${keyInfo.note}</p>`;
+        html += `<div class="align-grid">` + others.map(o => {
+          const oc = cinfo[o.country];
+          return `<div class="align-card" style="border-top-color:${oc.color}" data-id="${o.id}">
+            <div class="ac-country" style="color:${oc.color}">${oc.name}</div>
+            <div class="ac-title">${o.title.en}</div>
+            <div class="ac-date">${o.date.display || fmtYear(o.date.start)}</div>
+            <div class="ac-sum">${o.summary_as_taught}</div>
+          </div>`;
+        }).join('') + `</div></div>`;
+      }
+    }
+    detail.innerHTML = html;
+    detail.className = 'open';
+    detail.querySelectorAll('.align-card').forEach(card =>
+      card.addEventListener('click', () => openDetail(card.getAttribute('data-id'), false)));
+    if (scroll) detail.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+
+  /* deep links: #e=jp-wwii opens an event, #k=honored-sacrifice activates a chip */
+  const hash = decodeURIComponent(location.hash.slice(1));
+  if (hash.startsWith('e=') && byId[hash.slice(2)]) openDetail(hash.slice(2), false);
+  if (hash.startsWith('k=')) {
+    const found = chipIndex.find(c => c.data.key === hash.slice(2));
+    if (found) toggle(found.data, found.btn);
+  }
+})();
+</script>
+</body>
+</html>

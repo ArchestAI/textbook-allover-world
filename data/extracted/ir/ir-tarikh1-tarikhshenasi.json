@@ -1,0 +1,292 @@
+{
+ "_note": "تاریخ (۱) ایران و جهان باستان (پایه دهم), درس‌های ۱–۳: تاریخ‌شناسی / زمان و گاه‌شماری / باستان‌شناسی (pp. 11-34, chap.sch.ir); drafted by deepseek, quotes repaired + audited by Claude. The draft's Persian-Gulf-naming event was dropped: its only textual support (p. 28) is a legacy-font garbled stretch of this extraction, unusable for grounding or verbatim quoting.",
+ "events": [
+  {
+   "id": "ir-bisotun-inscription",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "The Bisotun inscription: Darius I speaks from the mountain",
+    "local": "سنگ‌نوشتۀ بیستون"
+   },
+   "date": {
+    "start": -520,
+    "precision": "decade",
+    "display": "حدود ۵۲۰ پ.م (c. 520 BCE)"
+   },
+   "location": [
+    "Bisotun, near Harsin, Kermanshah province, Iran"
+   ],
+   "actors": [
+    "Darius I (Achaemenid)",
+    "Gaumata the Magus"
+   ],
+   "summary_as_taught": "The chapter's showcase of historical evidence is the Bisotun inscription, carved at Darius I's command on the breast of a mountain in Kermanshah and introduced as one of the largest rock inscriptions in the world. Students read Darius's own words: how Gaumata the Magus seized the kingship that had long been in his family, and how Darius, with a few men, killed the usurper and his foremost helpers and took the kingship back by the will of Ahura Mazda. The activity that follows asks students to argue, from the inscription itself, why this stone counts as a credible historical document — the king's own testimony becomes a first lesson in weighing evidence.",
+   "quote": {
+    "text": "آنهایی را که برترین مردانِ دستیار [او] بودند، کشتم ... شاهی را از او ستاندم. به خواست اَهورَه مزدا من شاه شدم",
+    "translation_en": "Those who were the foremost men, his helpers — I slew them ... I took the kingship from him. By the will of Ahura Mazda, I became king.",
+    "locator": "درس ۱، ص ۱۳ («بررسی شواهد و مدارک»)"
+   },
+   "themes": [
+    "knowledge-quest",
+    "critical-eye"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Taught not as a conquest narrative but as source criticism: the inscription illustrates what a first-hand document is, and the follow-up activity asks why it is credible evidence. National pride is present but quiet — 'one of the largest rock inscriptions in the world', on Iranian soil, in the king's own voice.",
+   "alignment": {
+    "wikidata": "Q180012"
+   },
+   "source": {
+    "title": "تاریخ (۱) ایران و جهان باستان (پایه دهم) — unit ir-tarikh1-tarikhshenasi (pp. 12-13)",
+    "publisher": "chap.sch.ir",
+    "year": 2026,
+    "grade": "10",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-herodotus-historiography",
+   "country": "IR",
+   "subject": "world-history",
+   "title": {
+    "en": "Herodotus and the birth of historiography",
+    "local": "هرودت و آغاز تاریخ‌نگاری"
+   },
+   "date": {
+    "start": -500,
+    "end": -400,
+    "precision": "century",
+    "display": "قرن پنجم پیش از میلاد (5th century BCE)"
+   },
+   "location": [
+    "Ancient Greece"
+   ],
+   "actors": [
+    "Herodotus"
+   ],
+   "summary_as_taught": "Historiography, the chapter teaches, began in fifth-century-BCE Greece with the rise of Herodotus, who earned the title 'father of history'; his book — mostly an account of the wars of Greece and Iran — is the oldest and most complete historical work surviving from antiquity. Yet in the same breath the text cautions that in reporting events concerning Iran, Herodotus fell, wittingly or unwittingly, into errors and at times into partiality. Greek and then Roman writers carried on the road he opened and perfected the craft of history-writing. A sample research fiche later excerpts Herodotus on Persian sacrificial rites, where the one who offers may not pray for himself alone but must pray for the prosperity of the king and of all Persians.",
+   "themes": [
+    "knowledge-quest",
+    "critical-eye"
+   ],
+   "emphasis": 3,
+   "framing_notes": "A mirror of the Greek lane: the author Greek textbooks celebrate as the founder of history is honored here too, but with the explicit caution that his account of Iran contains lapses and occasional bias. Divergence-watch (descriptive): the Greco-Persian Wars enter this Iranian unit not as a war narrative but through the historian who chronicled them, framed as a problem of sources — where the Greek lane teaches the same wars as a foundational story of freedom.",
+   "alignment": {
+    "global_key": "greco-persian-wars",
+    "wikidata": "Q76026"
+   },
+   "source": {
+    "title": "تاریخ (۱) ایران و جهان باستان (پایه دهم) — unit ir-tarikh1-tarikhshenasi (pp. 14, 17)",
+    "publisher": "chap.sch.ir",
+    "year": 2026,
+    "grade": "10",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-islamic-historiography",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "Islamic historiography and its Iranian masters: Tabari and Beyhaqi",
+    "local": "تاریخ‌نگاری در دوران اسلامی: طبری و بیهقی"
+   },
+   "date": {
+    "start": 800,
+    "end": 1100,
+    "precision": "era",
+    "display": "سده‌های ۹ تا ۱۱ میلادی (9th–11th centuries CE)"
+   },
+   "location": [
+    "Iran and the wider Islamic world"
+   ],
+   "actors": [
+    "Muhammad ibn Jarir al-Tabari",
+    "Abu'l-Fazl Beyhaqi"
+   ],
+   "summary_as_taught": "In the Islamic era, the chapter continues, history-writing spread and flourished remarkably among Muslims, and Muslim historians produced treasured works. Then comes the sentence the lesson lingers on: a great number of these historians — such as Tabari and Beyhaqi — were Iranian. The specimen list of historical writings the student is shown runs Persian and Greek side by side: the histories of Bal'ami, Beyhaqi and Tabari, Joveyni's Tarikh-e Jahangosha and Ferdowsi's Shahnameh next to Herodotus, Procopius and Xenophon's Cyropaedia.",
+   "quote": {
+    "text": "شمار زیادی از این مورّخان، مانند طبری و بِیهَقی، ایرانی بودند.",
+    "translation_en": "A great number of these historians, such as Tabari and Beyhaqi, were Iranian.",
+    "locator": "درس ۱، ص ۱۴"
+   },
+   "themes": [
+    "knowledge-quest"
+   ],
+   "emphasis": 2,
+   "framing_notes": "Islamic historiography is claimed as Iranian heritage: the one fact the text singles out for emphasis is the historians' Iranian identity. The Shahnameh and the Karnamag of Ardashir appear in the specimen list of historical writings — epic counted alongside chronicle — without further comment.",
+   "source": {
+    "title": "تاریخ (۱) ایران و جهان باستان (پایه دهم) — unit ir-tarikh1-tarikhshenasi (pp. 14-15)",
+    "publisher": "chap.sch.ir",
+    "year": 2026,
+    "grade": "10",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-sasanian-sealings-return",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "Seventy-three Sasanian clay sealings come home",
+    "local": "بازگشت گل‌مهره‌های ساسانی به ایران"
+   },
+   "date": {
+    "start": 2015,
+    "end": 2016,
+    "precision": "year",
+    "display": "۱۳۹۴ ش (2015/16 CE)"
+   },
+   "location": [
+    "Iran"
+   ],
+   "actors": [
+    "Government of Iran"
+   ],
+   "summary_as_taught": "The lesson on why history matters ends at the present day: studying the past, it teaches, reveals the worth of cultural heritage and asks us to count it part of our identity — the nation's own birth certificate — and to strive to protect and preserve it. As living proof, the page shows Sasanian clay sealings, part of a group of seventy-three returned to Iran in 1394 SH (2015) after the government's legal pursuit, and the activity asks students to say why bringing historical objects back to the country is important and precious.",
+   "quote": {
+    "text": "میراث فرهنگی را بخشی از هویت و شناسنامۀ ملّی خویش بدانیم و در حفظ و نگهداری آن بکوشیم",
+    "translation_en": "…that we regard cultural heritage as part of our identity and our national birth certificate, and strive to protect and preserve it.",
+    "locator": "درس ۱، ص ۲۱"
+   },
+   "themes": [],
+   "themes_proposed": [
+    "historical-heritage"
+   ],
+   "emphasis": 2,
+   "framing_notes": "Heritage is framed as civic duty and self-knowledge: historical awareness of their own language, culture and religion, the chapter says, is what let Iranians endure upheavals as great as Alexander's invasion without their society and culture dissolving. Repatriation is presented as the state defending the nation's identity papers, and the student is invited to feel the objects' return as a shared national good.",
+   "source": {
+    "title": "تاریخ (۱) ایران و جهان باستان (پایه دهم) — unit ir-tarikh1-tarikhshenasi (pp. 19-21)",
+    "publisher": "chap.sch.ir",
+    "year": 2026,
+    "grade": "10",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-hijra-calendar-epoch",
+   "country": "IR",
+   "subject": "world-history",
+   "title": {
+    "en": "The Hijra: the migration that starts the calendar",
+    "local": "هجرت پیامبر اسلام؛ مبدأ گاه‌شماری هجری"
+   },
+   "date": {
+    "start": 622,
+    "precision": "year",
+    "display": "۱ هجری (622 CE)"
+   },
+   "location": [
+    "Mecca to Medina, Arabian Peninsula"
+   ],
+   "actors": [
+    "Prophet Muhammad"
+   ],
+   "summary_as_taught": "Teaching how calendars are born, the chapter says religious epochs are the most widespread origins of timekeeping in the world: Jews count from the creation of humankind, Christians from the birth of Christ, and Muslims from the migration (hijra) of the Prophet from Mecca to Medina. The hijri lunar calendar — the common calendar of most Islamic countries — begins at the first of Muharram of the year of that migration. Iran's own official solar calendar, given legal standing in 1304 SH (1925 CE), also counts its years from the Hijra: the Prophet's migration sits at the zero point of every date an Iranian student writes.",
+   "themes": [],
+   "emphasis": 3,
+   "framing_notes": "The Hijra is taught here through chronology rather than narrative — not the story of the migration but its role as the origin of Muslim, and Iranian, time. The chapter lays religious, national and natural calendar epochs side by side as equally human solutions to the same need.",
+   "alignment": {
+    "global_key": "rise-of-islam"
+   },
+   "source": {
+    "title": "تاریخ (۱) ایران و جهان باستان (پایه دهم) — unit ir-tarikh1-tarikhshenasi (pp. 22-23, 25)",
+    "publisher": "chap.sch.ir",
+    "year": 2026,
+    "grade": "10",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-avestan-calendar",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "The Avestan calendar: Iran's ancient art of measuring time",
+    "local": "گاه‌شماری اوستایی"
+   },
+   "date": {
+    "start": 224,
+    "end": 651,
+    "precision": "era",
+    "display": "دورۀ ساسانیان (224–651 CE)"
+   },
+   "location": [
+    "Iran"
+   ],
+   "actors": [],
+   "summary_as_taught": "'The science of history, without attention to time, has no meaning,' the chapter begins — and then unrolls Iran's long craft of measuring it. The Bisotun and Persepolis inscriptions show the Babylonian solar-lunar calendar in use under the Achaemenids, its months renamed after Iranian culture and rite. In the Sasanian era the Avestan calendar, the religious calendar of the Zoroastrians, became current in Iran: twelve solar months of thirty days, five added days called Andargah, an epoch reset at each king's accession, and a whole month intercalated every 120 years to stay true to the sun. Every month and every day bore the name of a divinity or angel — Ahura Mazda, Bahman, Ordibehesht, Mehr — names that still order the Iranian year.",
+   "quote": {
+    "text": "دانش تاریخ، بدون توجه به زمان، معنایی ندارد؛ چرا که رویدادهای تاریخی در زمان معینی در گذشته روی داده‌اند",
+    "translation_en": "The science of history, without attention to time, has no meaning — for historical events took place at a definite time in the past.",
+    "locator": "درس ۲، ص ۲۲ (سرآغاز درس)"
+   },
+   "themes": [
+    "knowledge-quest"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Timekeeping is presented as Iranian scientific achievement in continuity — Achaemenid adoption and adaptation, the Sasanian religious calendar, and onward to the solar hijri calendar made official in Iran in 1304 SH. Two full tables give the meaning of every Avestan day- and month-name: measuring time is taught as culture, not merely arithmetic.",
+   "source": {
+    "title": "تاریخ (۱) ایران و جهان باستان (پایه دهم) — unit ir-tarikh1-tarikhshenasi (pp. 22-25)",
+    "publisher": "chap.sch.ir",
+    "year": 2026,
+    "grade": "10",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ir-scientific-archaeology",
+   "country": "IR",
+   "subject": "world-history",
+   "title": {
+    "en": "The rise of scientific archaeology: from the Renaissance to Pompeii",
+    "local": "پیدایش باستان‌شناسی علمی"
+   },
+   "date": {
+    "start": 1700,
+    "end": 2000,
+    "precision": "era",
+    "display": "قرن ۱۸ تا ۲۰ میلادی (18th–20th centuries CE)"
+   },
+   "location": [
+    "Europe (Germany, Italy); Mesopotamia"
+   ],
+   "actors": [
+    "Johann Joachim Winckelmann"
+   ],
+   "summary_as_taught": "During the Renaissance, travelers' and researchers' attention to the remains of ancient works grew; nobles and even popes collected old art and dug in search of more. In the eighteenth century the German historian Winckelmann opened archaeological study with his 'History of the Art of Greek Antiquity', and the excavation of Roman Pompeii in that same century set scientific archaeology on its path. The chapter follows the young science into the twentieth century, when digs across Mesopotamia — begun in hope of treasure — became planned excavations that at last uncovered a great civilization no one had known existed; today, it notes, archaeologists in equipped laboratories can read diet, disease and environment out of human, animal and plant remains thousands of years old.",
+   "quote": {
+    "text": "در دوران رنسانس توجه جهانگردان و پژوهشگران به بقایای آثار قدیمی بیشتر شد.",
+    "translation_en": "During the Renaissance, the attention of travelers and researchers to the remains of ancient works increased.",
+    "locator": "درس ۳، ص ۳۱"
+   },
+   "themes": [
+    "knowledge-quest",
+    "exploration"
+   ],
+   "emphasis": 3,
+   "framing_notes": "Archaeology is taught as a universal, cumulative human endeavor — European names and sites (Winckelmann, Pompeii, Jericho, Tutankhamun's tomb, the Lascaux cave) carry the story without rivalry, under a lesson title that calls the science 'the search for cultural heritage'. Iranian sites — Persepolis, Taq-e Bostan, Naqsh-e Rostam, the Burnt City, the Konar Sandal tepe at Jiroft — appear as the local face of the same worldwide science.",
+   "source": {
+    "title": "تاریخ (۱) ایران و جهان باستان (پایه دهم) — unit ir-tarikh1-tarikhshenasi (pp. 30-34)",
+    "publisher": "chap.sch.ir",
+    "year": 2026,
+    "grade": "10",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  }
+ ]
+}

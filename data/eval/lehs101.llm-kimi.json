@@ -1,0 +1,270 @@
+{
+ "_note": "LLM-DRAFT extraction by kimi/kimi-k2.6; mechanically validated (quotes verbatim, vocab, schema). PENDING semantic audit before status 'verified'.",
+ "extractor": {
+  "provider": "kimi",
+  "model": "kimi-k2.6",
+  "attempts": [
+   {
+    "round": 0,
+    "usage": {
+     "prompt_tokens": 17768,
+     "completion_tokens": 7694,
+     "total_tokens": 25462,
+     "cached_tokens": 16384,
+     "prompt_tokens_details": {
+      "cached_tokens": 16384
+     }
+    },
+    "secs": 167.3,
+    "problems": [
+     "in-harappan-civilisation: id already exists in the corpus — pick another slug",
+     "in-mohenjodaro-planned-city: id already exists in the corpus — pick another slug",
+     "in-meluhha-trade: id already exists in the corpus — pick another slug",
+     "in-harappan-end: id already exists in the corpus — pick another slug",
+     "in-harappan-discovery: id already exists in the corpus — pick another slug"
+    ]
+   },
+   {
+    "round": 1,
+    "usage": {
+     "prompt_tokens": 17885,
+     "completion_tokens": 10624,
+     "total_tokens": 28509
+    },
+    "secs": 138.9,
+    "problems": [
+     "in-harappan-overview: status must be 'extracted' (verification is a separate step)",
+     "in-mohenjodaro-planned-urbanism: status must be 'extracted' (verification is a separate step)",
+     "in-harappan-meluhha-exchange: status must be 'extracted' (verification is a separate step)",
+     "in-harappan-decline-and-memory: status must be 'extracted' (verification is a separate step)",
+     "in-harappan-twentieth-century-discovery: status must be 'extracted' (verification is a separate step)"
+    ]
+   },
+   {
+    "round": 2,
+    "usage": {
+     "prompt_tokens": 17911,
+     "completion_tokens": 10494,
+     "total_tokens": 28405,
+     "cached_tokens": 16384,
+     "prompt_tokens_details": {
+      "cached_tokens": 16384
+     }
+    },
+    "secs": 169.3,
+    "problems": []
+   }
+  ]
+ },
+ "events": [
+  {
+   "id": "in-harappan-overview",
+   "country": "IN",
+   "subject": "national-history",
+   "title": {
+    "en": "The Harappan (Indus Valley) Civilisation",
+    "local": "हड़प्पा सभ्यता"
+   },
+   "date": {
+    "start": -2600,
+    "end": -1900,
+    "precision": "era",
+    "display": "2600–1900 BCE (Mature phase)"
+   },
+   "location": [
+    "Indus and Saraswati basins; Pakistan and NW India, from Jammu to Gujarat"
+   ],
+   "actors": [
+    "the Harappan people (no named individuals — the script is undeciphered)"
+   ],
+   "summary_as_taught": "The chapter opens not with kings but with things — a seal, bricks, beads and bones — because the Harappan script remains undeciphered. The civilisation's total span is taught as 6000 BCE to 1300 BCE, with the urban Mature phase from 2600–1900 BCE. Students learn of more than 2000 sites across the Indus and Saraswati basins, with nearly two-thirds in the Saraswati basin, and five major cities: Rakhigarhi, Mohenjodaro, Harappa, Dholavira and Ganweriwala. Knowledge itself, recovered by archaeologists, is the protagonist of India's first history lesson.",
+   "quote": {
+    "text": "Yet we know a great deal about the lives of the people who lived in the region from what they left behind – their houses, pots, ornaments, tools and seals – in other words, from archaeological evidence.",
+    "translation_en": "",
+    "locator": "p. 1"
+   },
+   "themes": [
+    "builders",
+    "golden-age"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The curriculum opens with a civilisation known entirely from material culture because its script cannot be read. The 2026-27 reprint emphasises an Early-Harappan start of 6000 BCE, the Saraswati basin's importance, and Rakhigarhi genetic research asserting indigenous continuity — all part of a live national debate about origins.",
+   "source": {
+    "title": "Themes in Indian History Part I, Theme One (pp. 1–4)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XII",
+    "url": "https://ncert.nic.in/textbook/pdf/lehs101.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "extracted"
+  },
+  {
+   "id": "in-mohenjodaro-planned-urbanism",
+   "country": "IN",
+   "subject": "national-history",
+   "title": {
+    "en": "Mohenjodaro: a planned urban centre",
+    "local": "मोहनजोदड़ो"
+   },
+   "date": {
+    "start": -2600,
+    "end": -1900,
+    "precision": "era",
+    "display": "c. 2600–1900 BCE"
+   },
+   "location": [
+    "Mohenjodaro, Sind (today Pakistan)"
+   ],
+   "actors": [
+    "anonymous planners and labourers"
+   ],
+   "summary_as_taught": "The textbook teaches Mohenjodaro as a planned urban centre divided into the Citadel and Lower Town, where platforms required an estimated four million person-days of labour. Bricks across the entire civilisation follow a standardised 4:2:1 ratio, streets are laid out on a grid, and drains were built before the houses were erected. Every house had a brick-paved bathroom connected to the street drains, and the city contained about 700 wells. The Great Bath sits on the Citadel, yet no palace with spectacular finds and no proven king has been found — the civic engineering itself is the monument.",
+   "quote": {
+    "text": "It is certainly the most complete ancient system as yet discovered.",
+    "translation_en": "",
+    "locator": "p. 7 (Source 2)"
+   },
+   "themes": [
+    "builders"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The pride object is municipal infrastructure rather than royal power. The textbook explicitly notes that some archaeologists believe Harappan society had no rulers, and even suggests a democratic system may have been practiced.",
+   "source": {
+    "title": "Themes in Indian History Part I, Theme One (pp. 5–8)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XII",
+    "url": "https://ncert.nic.in/textbook/pdf/lehs101.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "extracted"
+  },
+  {
+   "id": "in-harappan-meluhha-exchange",
+   "country": "IN",
+   "subject": "national-history",
+   "title": {
+    "en": "Meluhha: contact with distant lands",
+    "local": "मेलुहा"
+   },
+   "date": {
+    "start": -2500,
+    "precision": "era",
+    "display": "3rd millennium BCE"
+   },
+   "location": [
+    "Arabian Sea routes: Lothal, Sutkagendor → Magan (Oman), Dilmun (Bahrain), Mesopotamia"
+   ],
+   "actors": [
+    "Harappan seafarers and merchants"
+   ],
+   "summary_as_taught": "India's first history chapter already reaches across the ocean: chemical traces of nickel tie Omani copper to Harappan artefacts, and distinctive Harappan jars appear in Oman. Mesopotamian texts of the third millennium BCE name Magan (Oman), Dilmun (Bahrain) and Meluhha — possibly the Harappan region — listing products such as carnelian, lapis lazuli, copper, gold and wood. Meluhha is described as a land of seafarers, and a Mesopotamian myth invokes the haja-bird, perhaps the peacock, in a royal palace.",
+   "quote": {
+    "text": "May your bird be the haja-bird, may its call be heard in the royal palace.",
+    "translation_en": "",
+    "locator": "p. 14"
+   },
+   "themes": [
+    "exploration"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The textbook establishes world-connectedness from the very beginning: Indian civilisation is framed as already global, known to foreign literate societies by name.",
+   "source": {
+    "title": "Themes in Indian History Part I, Theme One (pp. 13–14)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XII",
+    "url": "https://ncert.nic.in/textbook/pdf/lehs101.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "extracted"
+  },
+  {
+   "id": "in-harappan-decline-and-memory",
+   "country": "IN",
+   "subject": "national-history",
+   "title": {
+    "en": "The end of the Harappan civilisation",
+    "local": "सभ्यता का अंत"
+   },
+   "date": {
+    "start": -1900,
+    "end": -1300,
+    "precision": "era",
+    "display": "c. 1900–1300 BCE"
+   },
+   "location": [
+    "former Harappan region; new settlements in Gujarat, Haryana, western Uttar Pradesh"
+   ],
+   "actors": [
+    "R.E.M. Wheeler",
+    "George Dales",
+    "Rakhigarhi researchers (Vasant Shinde et al.)"
+   ],
+   "summary_as_taught": "By around 1800 BCE the cities empty; writing, seals, weights and long-distance trade vanish, and life turns rural in Gujarat, Haryana and western Uttar Pradesh. Causes offered include climate change, floods, rivers shifting or drying, and overuse of the land, together with the collapse of a unifying state. The chapter then presents a famous historiographical reversal: R.E.M. Wheeler's 1947 theory that 'Aryan' invaders destroyed the civilisation, dismantled by George Dales in 1964 because the skeletons were not even from the same period. The current edition adds Rakhigarhi DNA research claiming an indigenous genetic continuity that 'rules out large scale immigration of the so-called Aryans'.",
+   "quote": {
+    "text": "On circumstantial evidence, Indra stands accused.",
+    "translation_en": "",
+    "locator": "p. 18 (Source 3)"
+   },
+   "themes": [
+    "endurance"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The textbook uses the 'invasion' debate to teach that re-examination of evidence can reverse interpretations. The inclusion of recent Rakhigarhi archaeogenetic claims gives the decline narrative contemporary political resonance in debates about Indian origins.",
+   "source": {
+    "title": "Themes in Indian History Part I, Theme One (pp. 17–18)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XII",
+    "url": "https://ncert.nic.in/textbook/pdf/lehs101.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "extracted"
+  },
+  {
+   "id": "in-harappan-twentieth-century-discovery",
+   "country": "IN",
+   "subject": "national-history",
+   "title": {
+    "en": "1924: the world learns India is 3,000 years older",
+    "local": "सभ्यता की खोज"
+   },
+   "date": {
+    "start": 1924,
+    "precision": "year",
+    "display": "1875–1924"
+   },
+   "location": [
+    "Harappa, Mohenjodaro; announced to the world from British India"
+   ],
+   "actors": [
+    "Alexander Cunningham",
+    "Daya Ram Sahni",
+    "Rakhal Das Banerji",
+    "John Marshall"
+   ],
+   "summary_as_taught": "Cunningham held a Harappan seal in 1875 but could not place it, believing Indian history began in the Ganga valley. In 1921 Daya Ram Sahni excavated at Harappa, Rakhal Das Banerji found matching seals at Mohenjodaro, and in 1924 John Marshall announced a new civilisation to the world. S.N. Roy wrote that Marshall 'left India three thousand years older than he had found her.' After Partition placed the major sites in Pakistan, Indian archaeologists discovered Kalibangan, Lothal, Dholavira and Rakhigarhi to reclaim the heritage within new borders.",
+   "quote": {
+    "text": "Marshall left India three thousand years older than he had found her.",
+    "translation_en": "",
+    "locator": "p. 20"
+   },
+   "themes": [
+    "exploration"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The discovery is taught as a lesson in frames of reference: the seal could not be understood until a context existed for it. The narrative quietly carries the subtext of a nation whose deepest past was split by the 1947 border.",
+   "source": {
+    "title": "Themes in Indian History Part I, Theme One (pp. 19–21)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XII",
+    "url": "https://ncert.nic.in/textbook/pdf/lehs101.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "extracted"
+  }
+ ]
+}

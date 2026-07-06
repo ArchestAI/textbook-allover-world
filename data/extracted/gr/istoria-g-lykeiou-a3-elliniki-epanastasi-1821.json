@@ -1,0 +1,266 @@
+{
+ "_note": "REAL EXTRACTION from the Greek state textbook «Ιστορία του Νεότερου και του Σύγχρονου Κόσμου (από το 1815 έως σήμερα)», Γ΄ Γενικού Λυκείου, Chapter Α΄ section 3: «Η Ελληνική Επανάσταση του 1821 — ένα μήνυμα ελευθερίας για την Ευρώπη». Fetched from the plain-HTML ('html-apli') edition on ebooks.edu.gr (per-chapter page index1_3.html); raw copy in data/sources/gr/. Quotes verbatim from the chapter text (the apli edition has no printed page numbers, so locators cite section/sidebar). Every record re-checked against the fetched text. These chapter-level events complement the pilot's single gr-1821 record.",
+ "events": [
+  {
+   "id": "gr-philiki-etaireia",
+   "country": "GR",
+   "subject": "world-history",
+   "title": {
+    "en": "The Filiki Etaireia: three obscure merchants found the conspiracy of a nation",
+    "local": "Η Φιλική Εταιρεία"
+   },
+   "date": {
+    "start": 1814,
+    "end": 1821,
+    "precision": "year",
+    "display": "1814–1821"
+   },
+   "location": [
+    "Odessa (Russian Empire, today Ukraine)",
+    "the Ottoman-ruled Greek lands"
+   ],
+   "actors": [
+    "Emmanouil Xanthos",
+    "Nikolaos Skoufas",
+    "Athanasios Tsakalof",
+    "Ioannis Kapodistrias (Q220430)",
+    "Alexandros Ypsilantis (Q319700)"
+   ],
+   "summary_as_taught": "The Revolution of 1821, the textbook teaches, was made by the Filiki Etaireia — a secret patriotic society founded in 1814 in Odessa by three Greeks the book pointedly calls 'άσημους' (obscure): merchants or merchants' clerks. Their plan: initiate as many prominent Greeks as possible, hand the leadership to Ioannis Kapodistrias (then Russia's foreign minister), and through him secure Russian support. Only the first goal succeeded — Kapodistrias refused, judging the moment unripe and Russian backing harmful to the cause — so in 1820 the leadership passed to Alexandros Ypsilantis, a prince and Russian army officer whose acceptance the book calls 'a product of patriotism, but also of a lack of prudence'.",
+   "quote": {
+    "text": "Η Φιλική Εταιρεία ήταν η φωνή του αιχμάλωτου έθνους, στην οποία ανταποκρίθηκε το πανελλήνιο.",
+    "translation_en": "The Filiki Etaireia was the voice of the captive nation, and the whole of Hellenism answered it.",
+    "locator": "Κεφ. Α΄ §3, «Η εδραίωση της επανάστασης»"
+   },
+   "themes": [
+    "liberation"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The founding myth is deliberately humble: not kings or generals but three nobodies in a foreign port set the nation in motion — a 'captive nation' finding its voice. The textbook is also strikingly candid about failure and prudence: Kapodistrias' refusal is presented sympathetically, and Ypsilantis' acceptance is criticized as imprudent even while honored as patriotic. The chapter later explicitly rejects the reading that the Etaireia sought a 'Balkan Federation', insisting its goal was a free Greek polity in which other Christians would share as Greek citizens.",
+   "alignment": {
+    "global_key": "greek-1821",
+    "wikidata": "Q634186",
+    "also": [
+     "national-liberation"
+    ]
+   },
+   "source": {
+    "title": "Ιστορία του Νεότερου και του Σύγχρονου Κόσμου (από το 1815 έως σήμερα), Γ΄ Γενικού Λυκείου — Κεφ. Α΄ §3",
+    "publisher": "ΙΤΥΕ «Διόφαντος» / Υπουργείο Παιδείας (Διαδραστικά Σχολικά Βιβλία)",
+    "grade": "Γ΄ Λυκείου (Grade 12)",
+    "url": "http://ebooks.edu.gr/ebooks/v/html/8547/5307/Istoria_G-Lykeiou_html-apli/index1_3.html",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "gr-ypsilantis-sacred-band",
+   "country": "GR",
+   "subject": "world-history",
+   "title": {
+    "en": "Ypsilantis crosses the Pruth; the Sacred Band dies at Dragatsani",
+    "local": "Η επανάσταση στις Παραδουνάβιες Ηγεμονίες — ο Ιερός Λόχος στο Δραγατσάνι"
+   },
+   "date": {
+    "start": 1821,
+    "precision": "month",
+    "display": "February–September 1821 (Julian dates)"
+   },
+   "location": [
+    "Moldavia and Wallachia (Danubian Principalities, today Romania/Moldova)",
+    "Iași",
+    "Dragatsani",
+    "Secu Monastery"
+   ],
+   "actors": [
+    "Alexandros Ypsilantis (Q319700)",
+    "the Ieros Lochos (Sacred Band) of student volunteers",
+    "Theodoros Vladimirescu",
+    "Georgakis Olympios",
+    "Ioannis Farmakis"
+   ],
+   "summary_as_taught": "On 22 February 1821 Ypsilantis crossed the river Pruth into Moldavia and raised the banner 'Fight for Faith and Fatherland'. The textbook teaches the campaign as heroic and doomed: a motley army of over 6,000, of whom some 2,000 were Greeks including the 450 students of the Sacred Band; no Russian help came — the tsar condemned the rising — and on 7 June at Dragatsani the inexperienced force was slaughtered, over 200 Sacred Band men, 'the flower of Greek youth in the Principalities', falling in battle. Ypsilantis died in 1828 a prisoner in an Austrian fortress, 'inconsolable' that he never reached fighting Greece; Georgakis Olympios wrote the epilogue by blowing up the powder magazine of Secu Monastery, taking many Turks with him to death.",
+   "quote": {
+    "text": "ΜΑΧΟΥ ΥΠΕΡ ΠΙΣΤΕΩΣ ΚΑΙ ΠΑΤΡΙΔΟΣ! Η ώρα ήλθεν, ω Άνδρες Έλληνες! [...] Εις τα όπλα λοιπόν, φίλοι, η Πατρίς Μάς Προσκαλεί!",
+    "translation_en": "FIGHT FOR FAITH AND FATHERLAND! The hour has come, O Men of Greece! [...] To arms then, friends — the Fatherland calls us!",
+    "locator": "Κεφ. Α΄ §3, sidebar: Ypsilantis' revolutionary proclamation, Iași, 24 February 1821"
+   },
+   "themes": [
+    "liberation",
+    "sacrifice",
+    "martyrdom"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Defeat taught as founding sacrifice: the chapter dwells on the heroism of the Sacred Band students and on Ypsilantis' tragic afterlife rather than on the strategic failure, while still candidly noting the 'lack of a serious war plan' and the killing of Vladimirescu that alienated the local peasants. The proclamation quoted in the sidebar frames 1821 from the first hour as a European event — Greece performing liberty before the eyes of Europe.",
+   "alignment": {
+    "global_key": "greek-1821",
+    "wikidata": "Q182062",
+    "also": [
+     "national-liberation"
+    ]
+   },
+   "source": {
+    "title": "Ιστορία του Νεότερου και του Σύγχρονου Κόσμου (από το 1815 έως σήμερα), Γ΄ Γενικού Λυκείου — Κεφ. Α΄ §3",
+    "publisher": "ΙΤΥΕ «Διόφαντος» / Υπουργείο Παιδείας (Διαδραστικά Σχολικά Βιβλία)",
+    "grade": "Γ΄ Λυκείου (Grade 12)",
+    "url": "http://ebooks.edu.gr/ebooks/v/html/8547/5307/Istoria_G-Lykeiou_html-apli/index1_3.html",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "gr-alamana-diakos",
+   "country": "GR",
+   "subject": "world-history",
+   "title": {
+    "en": "Alamana: Athanasios Diakos refuses the pasha and dies impaled",
+    "local": "Η μάχη της Αλαμάνας — ο μαρτυρικός θάνατος του Αθανάσιου Διάκου"
+   },
+   "date": {
+    "start": 1821,
+    "precision": "day",
+    "display": "23 April 1821 (Julian)"
+   },
+   "location": [
+    "Alamana bridge (Spercheios river), near Thermopylae, Central Greece",
+    "Lamia"
+   ],
+   "actors": [
+    "Athanasios Diakos (Q469525)",
+    "Omer Vrioni",
+    "Kiose Mehmet"
+   ],
+   "summary_as_taught": "At the Alamana bridge on 23 April 1821 Athanasios Diakos with a small band faced a 2,000-strong Ottoman-Albanian force sent to crush the revolution in the Peloponnese. Captured wounded after his men were decimated, Diakos astonished Omer Vrioni with his courage; offered service under the pasha, he answered — the textbook quotes the famous reply — that he would neither serve him nor be of use to him if he did. He met death by impalement, the book teaches, 'with bravery and greatness of soul'.",
+   "quote": {
+    "text": "Ούτε σε δουλεύω [υπηρετώ] πασά, ούτε σ' ωφελώ κι αν σε δουλεύσω",
+    "translation_en": "Neither will I serve you, pasha, nor would I be of any use to you if I did.",
+    "locator": "Κεφ. Α΄ §3, «Η εδραίωση της επανάστασης» (the bracketed gloss is the textbook's own)"
+   },
+   "themes": [
+    "sacrifice",
+    "martyrdom",
+    "heroism"
+   ],
+   "emphasis": 4,
+   "framing_notes": "A deliberate echo of Thermopylae — same ground, same lesson, twenty-three centuries apart: a small band, a refusal, an honored death. The torture is named plainly (ανασκολοπισμός, impalement) and answered with the vocabulary of virtue ('γενναιότητα και μεγαλοψυχία'). The chapter pairs Diakos with bishop Isaias of Salona, who fell in battle days earlier — clergy and klepht dying side by side is part of the telling. Compare Mexico's Niños Héroes and Japan's 47 rōnin under the 'honored-sacrifice' spirit.",
+   "alignment": {
+    "wikidata": "Q2570192",
+    "global_key": "greek-1821",
+    "also": [
+     "national-liberation"
+    ]
+   },
+   "source": {
+    "title": "Ιστορία του Νεότερου και του Σύγχρονου Κόσμου (από το 1815 έως σήμερα), Γ΄ Γενικού Λυκείου — Κεφ. Α΄ §3",
+    "publisher": "ΙΤΥΕ «Διόφαντος» / Υπουργείο Παιδείας (Διαδραστικά Σχολικά Βιβλία)",
+    "grade": "Γ΄ Λυκείου (Grade 12)",
+    "url": "http://ebooks.edu.gr/ebooks/v/html/8547/5307/Istoria_G-Lykeiou_html-apli/index1_3.html",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "gr-chios-massacre",
+   "country": "GR",
+   "subject": "world-history",
+   "title": {
+    "en": "The destruction of Chios: a massacre that moved the world",
+    "local": "Η καταστροφή της Χίου"
+   },
+   "date": {
+    "start": 1822,
+    "precision": "month",
+    "display": "April 1822"
+   },
+   "location": [
+    "Chios island, Aegean Sea"
+   ],
+   "actors": [
+    "the 100,000 inhabitants of Chios",
+    "Kara Ali (Ottoman admiral)",
+    "Lykourgos Logothetis",
+    "Konstantinos Kanaris (Q365201)",
+    "Eugène Delacroix (Q33477)"
+   ],
+   "summary_as_taught": "In April 1822, after an ill-timed landing by Samian revolutionaries gave the pretext, Ottoman troops under Kara Ali subjected Chios to 'a catastrophe of unprecedented savagery': of 100,000 inhabitants some 30,000 were slaughtered or enslaved and the rest fled as refugees; the prosperous island was given to the flames. The textbook teaches the paradox that such atrocities 'steadied the revolution': the massacre raised a wave of philhellenism across the world — Delacroix's painting carries the protest into the Louvre — and in June the Psarian fire-ship captain Konstantinos Kanaris avenged the island by burning Kara Ali's flagship with the admiral aboard.",
+   "quote": {
+    "text": "Η σφαγή της Χίου ξεσήκωσε κύμα φιλελληνισμού σε όλο τον κόσμο.",
+    "translation_en": "The massacre of Chios raised a wave of philhellenism across the whole world.",
+    "locator": "Κεφ. Α΄ §3, «Η εξέλιξη της Επανάστασης»"
+   },
+   "themes": [
+    "endurance",
+    "justice-cry"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Suffering is taught as an actor in history: the textbook explicitly argues that Ottoman cruelty consolidated the revolution by converting Europe's conscience. Art is enlisted as evidence — the Delacroix caption says the painting turns 'the rawness and ugliness of war' into 'a protest with universal content'. The candid admission that the trigger was an 'άκαιρο' (ill-timed) Samian adventure keeps the telling from being purely martyrological. Divergence-watch: Turkish textbooks narrate 1821-22 from the imperial side.",
+   "alignment": {
+    "wikidata": "Q1144988",
+    "global_key": "greek-1821",
+    "also": [
+     "national-liberation"
+    ]
+   },
+   "source": {
+    "title": "Ιστορία του Νεότερου και του Σύγχρονου Κόσμου (από το 1815 έως σήμερα), Γ΄ Γενικού Λυκείου — Κεφ. Α΄ §3",
+    "publisher": "ΙΤΥΕ «Διόφαντος» / Υπουργείο Παιδείας (Διαδραστικά Σχολικά Βιβλία)",
+    "grade": "Γ΄ Λυκείου (Grade 12)",
+    "url": "http://ebooks.edu.gr/ebooks/v/html/8547/5307/Istoria_G-Lykeiou_html-apli/index1_3.html",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "gr-exodus-messolonghi",
+   "country": "GR",
+   "subject": "world-history",
+   "title": {
+    "en": "The Exodus of Messolonghi: the besieged break out on Palm Sunday night",
+    "local": "Η Έξοδος του Μεσολογγίου"
+   },
+   "date": {
+    "start": 1826,
+    "precision": "day",
+    "display": "night of 10/11 April 1826 (Julian), Palm Sunday"
+   },
+   "location": [
+    "Messolonghi, western Central Greece"
+   ],
+   "actors": [
+    "the 'Free Besieged' — fighters, women and children of Messolonghi",
+    "Ibrahim Pasha",
+    "Mahmut Reşid Kütahı Pasha",
+    "Lord Byron (Q5679)",
+    "Dionysios Solomos (Q166172)"
+   ],
+   "summary_as_taught": "In 1826 the combined armies of Kütahı and Ibrahim closed the second siege of Messolonghi — the town that had received and mourned Lord Byron, with 'the whole of Hellenism and all of sympathizing Europe' watching. On the night of 10/11 April 1826, Palm Sunday, the starving defenders — the 'Free Besieged' of the national poet Dionysios Solomos — staged their heroic exodus, in which countless fighters and women and children perished. The fall was a heavy blow, the book teaches, yet the exodus 'rekindled the flame of the revolution' and sent philhellenism surging across Europe.",
+   "quote": {
+    "text": "η ηρωική έξοδος των πολιορκημένων τη νύχτα της 10ης προς την 11η Απριλίου, Κυριακή των Βαΐων, προκάλεσε αισθήματα θαυμασμού σε Έλληνες και Ευρωπαίους",
+    "translation_en": "the heroic exodus of the besieged, on the night of the 10th to the 11th of April, Palm Sunday, stirred feelings of admiration in Greeks and Europeans alike",
+    "locator": "Κεφ. Α΄ §3, caption to Vryzakis' painting «Έξοδος του Μεσολογγίου» (1853)"
+   },
+   "themes": [
+    "sacrifice",
+    "heroism",
+    "word-power"
+   ],
+   "emphasis": 5,
+   "framing_notes": "A military defeat taught as a moral victory — the textbook's interest is entirely in the admiration the exodus provoked, not the fall itself. Literature is welded onto history: the defenders are introduced through Solomos' poem 'The Free Besieged', so every Greek student meets the event simultaneously as history and as national poetry; Byron's death there (1824) makes it Europe's event too. The liturgical timestamp — Palm Sunday — quietly fuses the sacrifice with Holy Week.",
+   "alignment": {
+    "global_key": "greek-1821",
+    "wikidata": "Q650567",
+    "also": [
+     "national-liberation"
+    ]
+   },
+   "source": {
+    "title": "Ιστορία του Νεότερου και του Σύγχρονου Κόσμου (από το 1815 έως σήμερα), Γ΄ Γενικού Λυκείου — Κεφ. Α΄ §3",
+    "publisher": "ΙΤΥΕ «Διόφαντος» / Υπουργείο Παιδείας (Διαδραστικά Σχολικά Βιβλία)",
+    "grade": "Γ΄ Λυκείου (Grade 12)",
+    "url": "http://ebooks.edu.gr/ebooks/v/html/8547/5307/Istoria_G-Lykeiou_html-apli/index1_3.html",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  }
+ ]
+}

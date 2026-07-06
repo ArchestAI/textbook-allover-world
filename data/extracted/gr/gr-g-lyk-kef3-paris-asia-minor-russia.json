@@ -1,0 +1,229 @@
+{
+ "_note": "Greek state textbook «Ιστορία του Νεότερου και του Σύγχρονου Κόσμου (από το 1815 έως σήμερα)», Γ΄ Λυκείου, Κεφ. Γ΄ §§4-6 (Paris Peace Conference, Asia Minor War, Russian Revolution; source data/sources/gr/chapters/gr-g-lyk-kef3-paris-asia-minor-russia.txt), drafted by deepseek/deepseek-v4-flash, audited 2026-06-13",
+ "events": [
+  {
+   "id": "gr-paris-peace-conference",
+   "country": "GR",
+   "subject": "world-history",
+   "title": {
+    "en": "The Paris Peace Conference (1919-1920)",
+    "local": "Το Συνέδριο Ειρήνης των Παρισίων (1919-1920)"
+   },
+   "date": {
+    "start": 1919,
+    "end": 1920,
+    "precision": "year",
+    "display": "1919-1920"
+   },
+   "location": [
+    "Paris, France"
+   ],
+   "actors": [
+    "Georges Clemenceau",
+    "Woodrow Wilson",
+    "David Lloyd George",
+    "Eleftherios Venizelos"
+   ],
+   "summary_as_taught": "The victors of World War I met in Paris to redraw the map of Europe and the Near East from the Baltic to the Persian Gulf, no longer along dynastic lines but along those of the nationalities. In December 1918 the Greek prime minister Venizelos, relying on British and French support and on unprecedented diplomatic skill, submitted Greece's national claims — Northern Epirus, Thrace, the western coast of Asia Minor, and the islands of the eastern Aegean except the Dodecanese — grounded in the ethnological composition of their populations. The conference produced the Treaty of Versailles with Germany and, for Greece, the Treaty of Sèvres with the Ottoman Empire; but the chapter also teaches that the victors' nationalism and 'predatory dispositions' created a Europe of 25 million minority inhabitants and bred the revisionism that would undo the peace.",
+   "quote": {
+    "text": "Το πλήρωμα του χρόνου ήλθεν. Η Ελλάς εκλήθη υπό του Συνεδρίου της Ειρήνης να καταλάβη την Σμύρνην, ίνα ασφαλίση την τάξιν.",
+    "translation_en": "The fullness of time has come. Greece was summoned by the Peace Conference to occupy Smyrna, in order to secure order.",
+    "locator": "Κεφ. Γ΄ §5, sidebar: διάγγελμα του Βενιζέλου προς τον λαό της Σμύρνης (index3_5.html)"
+   },
+   "themes": [
+    "liberation"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter stresses the favorable conjuncture (Russia removed by the Bolsheviks, Anglo-French desire to curb Italy through Greece) and calls Venizelos' diplomatic handling successful 'without precedent'. Greek claims are presented as resting on the ethnological composition of the populations, and Venizelos' definition of nationality as 'national consciousness' is quoted as agreeing with Wilson's self-determination principle. The provisional character of the Smyrna mandate (a plebiscite after five years of Greek administration) is stated plainly. Strikingly, the same chapter is openly critical of the victors as a whole — their 'nationalism and predatory dispositions' are blamed for the minorities problem and the revisionism that led toward a new war.",
+   "source": {
+    "title": "Ιστορία του Νεότερου και του Σύγχρονου Κόσμου (από το 1815 έως σήμερα), Γ΄ Γενικού Λυκείου — Κεφ. Γ΄ §§4-6: Το Συνέδριο Ειρήνης των Παρισίων, ο Μικρασιατικός Πόλεμος, η Ρωσική Επανάσταση",
+    "publisher": "ΙΤΥΕ «Διόφαντος» / Υπουργείο Παιδείας (Διαδραστικά Σχολικά Βιβλία)",
+    "grade": "Γ΄ Λυκείου (Grade 12)",
+    "url": "http://ebooks.edu.gr/ebooks/v/html/8547/5307/Istoria_G-Lykeiou_html-apli/index3_4.html",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "gr-treaty-of-sevres",
+   "country": "GR",
+   "subject": "world-history",
+   "title": {
+    "en": "The Treaty of Sèvres (August 1920)",
+    "local": "Η Συνθήκη των Σεβρών (Αύγουστος 1920)"
+   },
+   "date": {
+    "start": 1920,
+    "end": 1920,
+    "precision": "day",
+    "display": "28 July/10 August 1920"
+   },
+   "location": [
+    "Sèvres, France"
+   ],
+   "actors": [
+    "Eleftherios Venizelos",
+    "Allied Powers",
+    "Ottoman Empire"
+   ],
+   "summary_as_taught": "The Treaty of Sèvres granted Greece Eastern and Western Thrace, recognized Greek sovereignty over most Aegean islands (except the Dodecanese), and entrusted Greece with the provisional administration of the Smyrna region. Constantinople and the Straits were placed under neutral control. The treaty proved short-lived, buried under the ruins of the Asia Minor Disaster.",
+   "quote": {
+    "text": "Η συνθήκη αυτή ωστόσο αποδείχτηκε βραχύβια και τάφηκε κάτω από τα ερείπια της Μικρασιατικής Καταστροφής.",
+    "translation_en": "This treaty, however, proved short-lived and was buried under the ruins of the Asia Minor Disaster.",
+    "locator": "Κεφ. Γ΄ §4, «Η Συνθήκη των Σεβρών» (index3_4.html)"
+   },
+   "themes": [
+    "liberation"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Presented as the peak of Greek diplomatic achievement but immediately set up as fragile: in the very sentence that lists the gains, the textbook adds that the treaty was 'buried under the ruins of the Asia Minor Disaster', foreshadowing the catastrophe three pages before narrating it. The later verdict on Lausanne — 'harsh and humiliating for Greece' compared with Sèvres — completes the arc from triumph to reckoning.",
+   "source": {
+    "title": "Ιστορία του Νεότερου και του Σύγχρονου Κόσμου (από το 1815 έως σήμερα), Γ΄ Γενικού Λυκείου — Κεφ. Γ΄ §§4-6: Το Συνέδριο Ειρήνης των Παρισίων, ο Μικρασιατικός Πόλεμος, η Ρωσική Επανάσταση",
+    "publisher": "ΙΤΥΕ «Διόφαντος» / Υπουργείο Παιδείας (Διαδραστικά Σχολικά Βιβλία)",
+    "grade": "Γ΄ Λυκείου (Grade 12)",
+    "url": "http://ebooks.edu.gr/ebooks/v/html/8547/5307/Istoria_G-Lykeiou_html-apli/index3_4.html",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "gr-asia-minor-disaster",
+   "country": "GR",
+   "subject": "world-history",
+   "title": {
+    "en": "The Asia Minor Disaster (1922): the burning of Smyrna and the persecution of Greeks",
+    "local": "Η Μικρασιατική Καταστροφή (1922): η πυρπόληση της Σμύρνης και οι διωγμοί των Ελλήνων"
+   },
+   "date": {
+    "start": 1922,
+    "end": 1922,
+    "precision": "month",
+    "display": "August–September 1922"
+   },
+   "location": [
+    "Smyrna (modern Izmir, Turkey)",
+    "Asia Minor",
+    "Pontus",
+    "Eastern Thrace"
+   ],
+   "actors": [
+    "Mustafa Kemal",
+    "Metropolitan Chrysostomos of Smyrna",
+    "Greek army",
+    "Turkish nationalist forces"
+   ],
+   "summary_as_taught": "After the Greek army's defeat and retreat, Turkish forces burned Smyrna and carried out a fierce persecution of the Greek populations of Asia Minor, Pontus, and Eastern Thrace. Metropolitan Chrysostomos refused to flee and was martyred by a Turkish mob. This national catastrophe triggered an internal crisis in Greece, leading to a military revolt, the abdication of King Constantine, and the execution of six royalist politicians. The subsequent Treaty of Lausanne (1923) enforced a compulsory exchange of populations.",
+   "quote": {
+    "text": "Προτού πεθάνει, ο μητροπολίτης ακρωτηριάστηκε φρικτά. Μια πηγή αναφέρει ότι ένας Τουρκοκρητικός, στον οποίο ο Χρυσόστομος είχε κάνει κάποτε μια χάρη, τον συμπόνεσε κι έβαλε τέλος στην αγωνία του με τέσσερις πυροβολισμούς.",
+    "translation_en": "Before dying, the metropolitan was horribly mutilated. One source reports that a Turkish Cretan, to whom Chrysostomos had once done a favor, took pity on him and ended his agony with four gunshots.",
+    "locator": "Κεφ. Γ΄ §5, sidebar για τον μαρτυρικό θάνατο του μητροπολίτη Χρυσοστόμου (index3_5.html)"
+   },
+   "themes": [
+    "martyrdom",
+    "defeat-reckoning",
+    "uprooted"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The emotional peak of the chapter, told in graphic detail: 'national calamity' (εθνική συμφορά), 'relentless persecution', a metropolitan who 'found a martyr's death'. Notably, the sidebar sources include a Greek soldier candidly admitting Greek army brutality against Muslim civilians ('we Greeks showed much barbarity'), alongside Turkish documents (Talaat's secret 1914 deportation order, a Turkish officer's testimony on the Merzifon massacres) whose cited book titles use the word 'genocide'. Divergence-watch: the chapter itself prints Atatürk's 1927 speech framing the same war as the Turkish nation rising 'against those who threatened the very existence of Turkey' — the event Turkish textbooks teach as the War of Independence.",
+   "source": {
+    "title": "Ιστορία του Νεότερου και του Σύγχρονου Κόσμου (από το 1815 έως σήμερα), Γ΄ Γενικού Λυκείου — Κεφ. Γ΄ §§4-6: Το Συνέδριο Ειρήνης των Παρισίων, ο Μικρασιατικός Πόλεμος, η Ρωσική Επανάσταση",
+    "publisher": "ΙΤΥΕ «Διόφαντος» / Υπουργείο Παιδείας (Διαδραστικά Σχολικά Βιβλία)",
+    "grade": "Γ΄ Λυκείου (Grade 12)",
+    "url": "http://ebooks.edu.gr/ebooks/v/html/8547/5307/Istoria_G-Lykeiou_html-apli/index3_5.html",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "gr-pontic-issue",
+   "country": "GR",
+   "subject": "world-history",
+   "title": {
+    "en": "The Pontic Issue and the quest for an independent Pontus (1918-1920)",
+    "local": "Το Ποντιακό Ζήτημα και η επιδίωξη ανεξάρτητου Πόντου (1918-1920)"
+   },
+   "date": {
+    "start": 1918,
+    "end": 1920,
+    "precision": "year",
+    "display": "1918–1920"
+   },
+   "location": [
+    "Pontus (northern Asia Minor)",
+    "Trebizond"
+   ],
+   "actors": [
+    "Metropolitan Chrysanthos Philippidis",
+    "Eleftherios Venizelos",
+    "Pontic Greek organizations"
+   ],
+   "summary_as_taught": "From the summer of 1918, Pontic Greek organizations pushed for an independent Pontic or Pontic-Armenian state, submitting the request to the Paris Peace Conference. Venizelos considered such a state unfeasible and feared it would weaken Greece's claims to regions adjacent to her; he favored instead Pontic Greek support for an Armenian state. The Pontic Greeks, reinforced by refugees fleeing Bolshevik reprisals in southern Russia, persisted, and in January 1920 a Pontic-Armenian Federation was chosen — but, unprotected by the Allies and without an organized army of its own, it fell victim to the Turkish national movement organized by Mustafa Kemal.",
+   "quote": {
+    "text": "Ο Βενιζέλος θεωρούσε την ίδρυση ενός τέτοιου κράτους ανέφικτη, ενώ έκρινε ότι η αποδοχή από την Ελλάδα αυτού του αιτήματος των Ελλήνων του Πόντου θα εξασθενούσε τα αιτήματα της χώρας σε περιοχές γειτονικές προς αυτήν.",
+    "translation_en": "Venizelos considered the establishment of such a state unfeasible, and judged that Greece's acceptance of this demand from the Pontic Greeks would weaken the country's claims in regions adjacent to it.",
+    "locator": "Κεφ. Γ΄ §5, «Η κίνηση για την ανεξαρτησία του Πόντου» (index3_5.html)"
+   },
+   "themes": [
+    "liberation",
+    "uprooted"
+   ],
+   "emphasis": 3,
+   "framing_notes": "Taught as an unrealized national aspiration: the map caption calls the federation's failure the work of 'the rise of Turkish nationalism', while Venizelos' refusal is explained sympathetically as diplomatic tactics, not indifference. Sidebars tie Pontic Hellenism to education and national consciousness (the Frontistirio of Trebizond, 1682-1922) and to the suffering that followed; the chapter's framing of Metropolitan Chrysanthos is of a leader who 'fought at the forefront' for an autonomous Republic of Pontus.",
+   "source": {
+    "title": "Ιστορία του Νεότερου και του Σύγχρονου Κόσμου (από το 1815 έως σήμερα), Γ΄ Γενικού Λυκείου — Κεφ. Γ΄ §§4-6: Το Συνέδριο Ειρήνης των Παρισίων, ο Μικρασιατικός Πόλεμος, η Ρωσική Επανάσταση",
+    "publisher": "ΙΤΥΕ «Διόφαντος» / Υπουργείο Παιδείας (Διαδραστικά Σχολικά Βιβλία)",
+    "grade": "Γ΄ Λυκείου (Grade 12)",
+    "url": "http://ebooks.edu.gr/ebooks/v/html/8547/5307/Istoria_G-Lykeiou_html-apli/index3_5.html",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "gr-russian-revolution",
+   "country": "GR",
+   "subject": "world-history",
+   "title": {
+    "en": "The Russian Revolution (1917-1922): from the fall of the Tsar to the establishment of the USSR",
+    "local": "Η Ρωσική Επανάσταση (1917-1922): από την πτώση του τσάρου στην ίδρυση της ΕΣΣΔ"
+   },
+   "date": {
+    "start": 1917,
+    "end": 1922,
+    "precision": "year",
+    "display": "1917-1922"
+   },
+   "location": [
+    "Petrograd (St. Petersburg)",
+    "Moscow",
+    "Russia",
+    "Soviet Union"
+   ],
+   "actors": [
+    "Vladimir Lenin",
+    "Leon Trotsky",
+    "Alexander Kerensky",
+    "Joseph Stalin",
+    "Nikolai Bukharin"
+   ],
+   "summary_as_taught": "In early 1917, with Russia's endurance exhausted, massive protests and army mutinies brought down the monarchy; a dual regime followed, the weak provisional government facing the ever-stronger soviets. The Bolsheviks under Lenin seized power by force in November (October Old Style), having promised peace, land, and the self-determination of the peoples — promises, the textbook notes, they were not finally willing to keep. The new regime signed the Treaty of Brest-Litovsk with Germany, ceding vast territories, founded the Third (Communist) International in 1919, and after a three-year civil war established the USSR in 1922. The federation formally combined the autonomy of the nationalities with internationalism, but power passed to the federal government and the Communist Party — the only recognized party — and the right of member states to secede 'was never applied, because such an opportunity was never given'.",
+   "quote": {
+    "text": "Η εξουσία περιήλθε στην ομοσπονδιακή κυβέρνηση και το Κομμουνιστικό Κόμμα που ελεγχόταν από τους Ρώσους και που ήταν το μόνο αναγνωρισμένο πολιτικό κόμμα στη Σοβιετική Ένωση.",
+    "translation_en": "Power fell to the federal government and the Communist Party, which was controlled by the Russians and was the only recognized political party in the Soviet Union.",
+    "locator": "Κεφ. Γ΄ §6, «Η ίδρυση και η οργάνωση της ΕΣΣΔ» (index3_6.html)"
+   },
+   "themes": [
+    "power-hunger"
+   ],
+   "emphasis": 3,
+   "framing_notes": "Taught soberly as the event that turned Russia from Europe toward Asia and alarmed the watching world (Spartacists, Béla Kun). The chapter's recurring note is the gap between promise and practice: self-determination proclaimed but the country's dismemberment refused, voluntary secession 'never applied', all parties abolished except the Communist Party itself placed under the leadership's tutelage. Stalin is introduced as 'merciless toward the internal opposition', and a Solzhenitsyn sidebar on the forced applause for Stalin — where the first man to stop clapping is arrested — carries the textbook's cautionary verdict on the regime.",
+   "source": {
+    "title": "Ιστορία του Νεότερου και του Σύγχρονου Κόσμου (από το 1815 έως σήμερα), Γ΄ Γενικού Λυκείου — Κεφ. Γ΄ §§4-6: Το Συνέδριο Ειρήνης των Παρισίων, ο Μικρασιατικός Πόλεμος, η Ρωσική Επανάσταση",
+    "publisher": "ΙΤΥΕ «Διόφαντος» / Υπουργείο Παιδείας (Διαδραστικά Σχολικά Βιβλία)",
+    "grade": "Γ΄ Λυκείου (Grade 12)",
+    "url": "http://ebooks.edu.gr/ebooks/v/html/8547/5307/Istoria_G-Lykeiou_html-apli/index3_6.html",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  }
+ ]
+}

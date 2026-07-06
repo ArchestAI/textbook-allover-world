@@ -1,0 +1,216 @@
+{
+ "_note": "LLM draft; auditor must FIX OR DROP flagged quotes: ir-revolutionary-institutions: quote.text is NOT verbatim in the source — copy it exactly or drop the quote; ir-mko-terror-campaign: quote.text is NOT verbatim in the source — copy it exactly or drop the quote; ir-tabas-raid: quote.text is NOT verbatim in the source — copy it exactly or drop the quote; ir-liberation-khorramshahr: quote.text is NOT verbatim in the source — copy it exactly or drop the quote",
+ "events": [
+  {
+   "id": "ir-revolutionary-institutions",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "Establishment of Revolutionary Institutions",
+    "local": "تأسیس نهادهای انقلابی"
+   },
+   "date": {
+    "start": 1979,
+    "precision": "era",
+    "display": "1979-1981 (initial establishment)"
+   },
+   "location": [
+    "Iran"
+   ],
+   "actors": [
+    "امام خمینی (Ayatollah Khomeini)"
+   ],
+   "summary_as_taught": "بالفاصله پس از پیروزی انقلاب اسلامی، به فرمان امام خمینی کمیته انقلاب اسلامی تأسیس شد. سپس سپاه پاسداران، جهاد سازندگی، کمیته امداد، نهضت سوادآموزی، بنیاد شهید، بنیاد مسکن، بسیج مستضعفان و دادگاه‌های انقلاب تشکیل شدند. همچنین اولین نماز جمعه تهران به امامت آیت‌الله طالقانی اقامه گردید.",
+   "quote": {
+    "text": "بالفاصله پس از پیروزی انقلاب اسلامی، به فرمان امام خمینی کمیته انقلاب اسلامی تأسیس شد.",
+    "locator": "صفحه ۱۵۴"
+   },
+   "themes": [
+    "builders"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The textbook presents the establishment of revolutionary institutions as a deliberate and comprehensive plan by Imam Khomeini to consolidate the Islamic Republic. It emphasizes the diversity of institutions covering political, security, social, economic, and cultural dimensions.",
+   "source": {
+    "title": "تاریخ (۳) ایران و جهان معاصر (پایه دوازدهم) — unit ir-tarikh3-jomhuri-eslami-defa-moqaddas (pp. 154-173)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی",
+    "year": 2026,
+    "grade": "12",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "extracted"
+  },
+  {
+   "id": "ir-mko-terror-campaign",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "MKO Terror Campaign and Assassinations",
+    "local": "ترورهای سازمان مجاهدین خلق (منافقین)"
+   },
+   "date": {
+    "start": 1979,
+    "end": 1988,
+    "precision": "era",
+    "display": "1979-1988 (especially 1981)"
+   },
+   "location": [
+    "Tehran and other Iranian cities"
+   ],
+   "actors": [
+    "سازمان مجاهدین خلق (منافقین)",
+    "گروه فرقان",
+    "شهیدان مطهری، بهشتی، رجایی، باهنر و دیگران"
+   ],
+   "summary_as_taught": "پس از پیروزی انقلاب، گروهک تروریستی فرقان و سپس سازمان مجاهدین خلق (منافقین) ترور شخصیت‌های برجسته انقلابی را آغاز کردند. آنها عده زیادی از مسئولان و مردم عادی را در کوچه و بازار به شهادت رساندند. از جمله ترورهای مهم می‌توان به شهادت آیت‌الله مطهری، آیت‌الله بهشتی و ۷۲ تن از مسئولان در انفجار دفتر حزب جمهوری اسلامی، و شهادت رئیس جمهور رجایی و نخست‌وزیر باهنر اشاره کرد.",
+   "quote": {
+    "text": "سازمان مجاهدین خلق (منافقین) ترور را آغاز کردند و عدهٔ زیادی از مسئولان و شمار کثیری از مردم عادی را در کوچه و بازار به شهادت رساندند.",
+    "locator": "صفحه ۱۵۵"
+   },
+   "themes": [
+    "martyrdom",
+    "power-hunger"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The textbook details the terror campaign as a major conspiracy by internal and external enemies against the Islamic Republic. It lists martyrs systematically and emphasizes the role of the MKO as traitors collaborating with Saddam.",
+   "source": {
+    "title": "تاریخ (۳) ایران و جهان معاصر (پایه دوازدهم) — unit ir-tarikh3-jomhuri-eslami-defa-moqaddas (pp. 154-173)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی",
+    "year": 2026,
+    "grade": "12",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "extracted"
+  },
+  {
+   "id": "ir-tabas-raid",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "American Military Raid on Tabas",
+    "local": "حملهٔ نظامی آمریکا به طبس"
+   },
+   "date": {
+    "start": -1980,
+    "month": 5,
+    "day": 5,
+    "precision": "day",
+    "display": "5 Ordibehesht 1359 (25 April 1980)"
+   },
+   "location": [
+    "Tabas Desert, Iran"
+   ],
+   "actors": [
+    "US Special Forces",
+    "Imam Khomeini",
+    "Mohammad Montazer‑Qa’em"
+   ],
+   "summary_as_taught": "پس از تسخیر سفارت آمریکا، دولت آمریکا عملیات نظامی پیچیده‌ای برای نجات گروگان‌ها طراحی کرد. نیروهای ویژه آمریکا در صحرای طبس پیاده شدند اما با عنایت خداوند، وقوع توفان شن باعث سقوط چند بالگرد و کشته شدن تعدادی از مهاجمان شد. بقیه با به جای گذاشتن تجهیزات و اسناد مجبور به فرار شدند.",
+   "quote": {
+    "text": "با عنایت خداوند، وقوع توفان شن و کاهش دید خلبانان آمریکایی باعث سقوط چند فروند بالگرد نظامی و کشته شدن تعدادی از نیروهای مهاجم شد.",
+    "locator": "صفحه ۱۵۷"
+   },
+   "themes": [],
+   "emphasis": 3,
+   "framing_notes": "The textbook presents the Tabas raid as a divine intervention that thwarted the American operation. It emphasizes that the Americans left behind equipment and documents, and that a local Iranian commander was martyred by an order from Bani Sadr.",
+   "source": {
+    "title": "تاریخ (۳) ایران و جهان معاصر (پایه دوازدهم) — unit ir-tarikh3-jomhuri-eslami-defa-moqaddas (pp. 154-173)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی",
+    "year": 2026,
+    "grade": "12",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "extracted"
+  },
+  {
+   "id": "ir-liberation-khorramshahr",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "Liberation of Khorramshahr",
+    "local": "آزادسازی خرمشهر"
+   },
+   "date": {
+    "start": -1982,
+    "month": 3,
+    "day": 3,
+    "precision": "day",
+    "display": "3 Khordad 1361 (24 May 1982)"
+   },
+   "location": [
+    "Khorramshahr, Iran"
+   ],
+   "actors": [
+    "Iranian fighters (Artash, Sepah, Basij)",
+    "Imam Khomeini",
+    "Shahid Sayyad Shirazi",
+    "Shahid Hassan Baqeri"
+   ],
+   "summary_as_taught": "پس از آزادسازی آبادان، رزمندگان اسلام عملیات بیت‌المقدس را انجام دادند که به آزادی خرمشهر انجامید. این عملیات اوج حماسه دفاع مقدس نامیده می‌شود. خرمشهر پس از ۵۷۵ روز اشغال توسط ارتش بعثی عراق آزاد شد و برگ زرینی در تاریخ معاصر ایران ثبت گردید.",
+   "quote": {
+    "text": "اوج حماسهٔ دفاع مقدس ملت ایران در عملیات بیت‌المقدس (سوم خرداد ۱۳۶۱) و با آزادی شهر (خرمشهر) از اسارت دشمن بعثی رقم خورد و برگ زرینی در دفاع از ایران در تاریخ معاصر ثبت شد.",
+    "locator": "صفحه ۱۶۷"
+   },
+   "themes": [
+    "heroism",
+    "sacrifice"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The liberation of Khorramshahr is presented as the peak of the sacred defense, a moment of national pride. The textbook emphasizes the heroism of the fighters and the strategic importance of the operation.",
+   "source": {
+    "title": "تاریخ (۳) ایران و جهان معاصر (پایه دوازدهم) — unit ir-tarikh3-jomhuri-eslami-defa-moqaddas (pp. 154-173)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی",
+    "year": 2026,
+    "grade": "12",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "extracted"
+  },
+  {
+   "id": "ir-end-of-war",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "End of the Imposed War and Acceptance of Resolution 598",
+    "local": "پایان جنگ تحمیلی و پذیرش قطعنامه ۵۹۸"
+   },
+   "date": {
+    "start": -1988,
+    "month": 7,
+    "precision": "month",
+    "display": "Tir 1367 (July 1988) – acceptance of Resolution 598; ceasefire August 1988"
+   },
+   "location": [
+    "Iran and Iraq"
+   ],
+   "actors": [
+    "Imam Khomeini",
+    "Saddam Hussein",
+    "Iranian military commanders"
+   ],
+   "summary_as_taught": "در تیرماه ۱۳۶۷، امام خمینی پس از مشورت با فرماندهان نظامی، قطعنامه ۵۹۸ شورای امنیت را پذیرفت. صدام ابتدا با حمله مجدد و تجهیز منافقین تلاش کرد، اما پس از شکست، آتش‌بس را پذیرفت. در نهایت، سازمان ملل رژیم بعثی را به عنوان متجاوز معرفی کرد و برای اولین بار در دویست سال، دشمنان نتوانستند یک وجب از خاک ایران را جدا کنند.",
+   "quote": {
+    "text": "به‌ترتیب، جنگ هشت‌ساله‌ای که صدام با حمایت آمریکا با هدف سرنگونی جمهوری اسلامی و تصرف بخشی از خاک ایران آغاز کرده بود، با شکست خود او به پایان رسید و برای اولین بار در دویست سال اخیر، دشمنان در جداسازی حتی یک وجب از خاک ایران ناکام ماندند.",
+    "locator": "صفحه ۱۷۲"
+   },
+   "themes": [
+    "endurance",
+    "unification"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The textbook frames the end of the war as a victory for Iran, despite initial hesitation. It emphasizes that Iran's acceptance of the resolution was a strategic decision, and that the ultimate outcome was a defeat for Saddam and a testament to Iranian resistance.",
+   "source": {
+    "title": "تاریخ (۳) ایران و جهان معاصر (پایه دوازدهم) — unit ir-tarikh3-jomhuri-eslami-defa-moqaddas (pp. 154-173)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی",
+    "year": 2026,
+    "grade": "12",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "extracted"
+  }
+ ]
+}

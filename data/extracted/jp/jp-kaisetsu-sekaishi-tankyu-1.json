@@ -1,0 +1,384 @@
+{
+ "_note": "高等学校学習指導要領（平成30年告示）解説 地理歴史編 第2章第5節「世界史探究」科目の性格・目標・大項目Ａ「世界史へのまなざし」・Ｂ「諸地域の歴史的特質の形成」・Ｃ「諸地域の交流・再編」(解説pp.271-314), kind curriculum-standard; drafted by deepseek/deepseek-v4-flash, audited 2026-07-02 (Tier-3 semantic audit: 4 draft events rewritten in place — themes not attached by the 解説 stripped, unnamed actors like Genghis/Khubilai removed, register noted as curriculum prescription throughout; 4 events added to cover 大項目Ａまなざし, Ｂ(3)(ｳ)西アジアと地中海, Ｃ(2)(ｲ)アジア海域交易と銀, Ｃ(3)(ｱ)アジア諸帝国; fall-of-constantinople aligned via the undated Ottoman clause with wikidata Q160077 verified live — NOTE registry data/global-events.json lists Q46755 for this key, which resolves to Benny Goodman, propagated in pilot/et/tr files, flagged for corpus fix; harappan-civilisation Q42534 verified; no id collisions with extracted/pilot).",
+ "events": [
+  {
+   "id": "jp-human-origins-dispersal",
+   "country": "JP",
+   "subject": "world-history",
+   "title": {
+    "en": "A Gaze upon World History: Humankind's Birth and Planet-Wide Dispersal",
+    "local": "世界史へのまなざし——人類の誕生と地球規模での拡散・移動"
+   },
+   "date": {
+    "start": -300000,
+    "precision": "era",
+    "display": "地球と生命の誕生から現生人類の拡散まで (deep time to the dispersal of Homo sapiens)"
+   },
+   "location": [
+    "地球全域 (the whole Earth)"
+   ],
+   "actors": [
+    "人類 (humankind)",
+    "現生人類 (Homo sapiens — one single species)"
+   ],
+   "summary_as_taught": "The subject opens not with kings or wars but with the Earth itself: the birth of humankind is to be placed within the long process of the planet's formation and the birth and evolution of life, so that students feel how everything the course will cover — ancient civilizations, the making of modern democratic society — happened in a strikingly short span of that deep time. Humankind then dispersed and migrated across the globe's diverse environments, constrained by nature yet actively working upon it and devising the means to survive: one single species, nurturing different lives and cultures region by region. A companion unit turns to clothing, food and shelter, family, education and leisure, so that students grasp that their own daily lives are connected to world history. The aim of this opening gaze is that students, touching a past unlike the present and a past that leads into the present, awaken to the meaning and significance of learning world history.",
+   "quote": {
+    "text": "現生人類は一つの種でありながら，地域ごとに多様な生活や文化を育みつつ，地球上の広い地域に拡散・移動してきたことに触れ，地球の歴史における人類の歴史の位置と人類の特性に気付くようにする。",
+    "translation_en": "It touches on how modern humans, while being a single species, dispersed and migrated across broad areas of the Earth while nurturing diverse ways of life and cultures region by region, so that students notice the place of human history within the history of the Earth and the distinctive character of humankind.",
+    "locator": "p.286 (解説)"
+   },
+   "themes": [
+    "common-life"
+   ],
+   "emphasis": 3,
+   "framing_notes": "Register: this is the official commentary (解説) on a curriculum standard — it prescribes to teachers what is to be dealt with (「扱う」) and what students are to be led to notice (「気付くようにする」); there is no narrative voice and no textbook page behind it. The prescribed opening of 世界史探究 is deliberately planetary and personal at once: deep time first (a suggested opening question asks how much of the Earth's history the story of life and humankind occupies), then the student's own 衣食住・家族・教育・余暇 as doors into world history — that everyday-life connection (p.287: 私たちの日常生活が世界の歴史とつながっていること) grounds the common-life tag. No nation, including Japan, has appeared yet.",
+   "source": {
+    "title": "高等学校学習指導要領（平成30年告示）解説 地理歴史編 — 第2章第5節「世界史探究」大項目Ａ「世界史へのまなざし」 (解説pp.285-287)",
+    "publisher": "文部科学省 / 東洋館出版社",
+    "year": 2018,
+    "grade": "高等学校 (選択科目・世界史探究)",
+    "url": "https://www.mext.go.jp/content/20220802-mxt_kyoiku02-100002620_03.pdf",
+    "kind": "curriculum-standard"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "jp-ancient-civilizations",
+   "country": "JP",
+   "subject": "world-history",
+   "title": {
+    "en": "The Historical Character of the Ancient Civilizations: Orient, Indus, China",
+    "local": "古代文明の歴史的特質"
+   },
+   "date": {
+    "start": -3000,
+    "end": -1000,
+    "precision": "era",
+    "display": "c. 3000–1000 BCE"
+   },
+   "location": [
+    "メソポタミア・エジプト (the Orient)",
+    "エーゲ海域 (the Aegean)",
+    "インダス川流域・南アジア (the Indus valley and South Asia)",
+    "黄河・長江流域 (the Yellow and Yangtze river valleys)"
+   ],
+   "actors": [
+    "オリエントの灌漑農耕民 (irrigation farmers of the Orient)",
+    "インダス文明の人々 (the people of the Indus civilization)",
+    "アーリヤ人 (the Aryans)",
+    "殷・周 (Shang and Zhou)"
+   ],
+   "summary_as_taught": "The three civilizations are to be studied together, through the relation between natural environment and human activity. The Orient: a mostly arid West Asia where irrigation agriculture along the great rivers of Mesopotamia and Egypt reached the stage of civilization earliest, where exchange with surrounding regions spread culture outward, and which left things that reach into the present — the sexagesimal system, the calendar — as well as giving rise, in the Aegean, to a civilization born under its influence. South Asia: diverse natural conditions held together by the monsoon, farming adjusted to how much rain falls, and the Indus civilization taught as 'a model for diverse South Asian societies,' followed by the Aryan entry into the north and Brahmanism bound to the varna order — the frame of the later caste system. East Asia: monsoon-belt agriculture, the neolithic cultures of the Yellow and Yangtze valleys, the rise of Shang and Zhou, and the appearance in this period of essential elements of Chinese civilization, among them the origin of Chinese characters. Africa and the Americas may also be taken up, according to students' interest.",
+   "quote": {
+    "text": "インダス文明については，その舞台となった南アジアは多様な自然条件の下にあるが，モンスーンの影響を受ける点で共通性をもっており，降水量の多少に応じた農耕が展開され，多様な農作物が作られてきたこと，インダス文明が，多様な南アジア社会のモデルであったことを扱う。",
+    "translation_en": "Regarding the Indus civilization: it deals with how South Asia, its stage, lies under diverse natural conditions yet shares the influence of the monsoon; how agriculture developed according to the amount of rainfall and diverse crops came to be grown; and how the Indus civilization was a model for diverse South Asian societies.",
+    "locator": "p.294 (解説)"
+   },
+   "themes": [],
+   "emphasis": 4,
+   "framing_notes": "Register: prescriptive curriculum commentary (「〜を扱う」「気付くようにする」), instructions to teachers rather than a story told to students. The organizing idea is environment and civilization — the section's handling note requires the environment–human relation to be touched from a geographical viewpoint, and the three civilizations are to be learned 総合的に (as a whole), not as separate national origins. The Indus civilization — with which India's own NCERT lane opens national history — appears here as one founding case among three, framed outward as 'a model for diverse South Asian societies'; no cities, artifacts or excavators are named at this level of prescription. Africa and the Americas are optional, by student interest.",
+   "alignment": {
+    "global_key": "harappan-civilisation",
+    "wikidata": "Q42534"
+   },
+   "source": {
+    "title": "高等学校学習指導要領（平成30年告示）解説 地理歴史編 — 第2章第5節「世界史探究」大項目Ｂ（2）「古代文明の歴史的特質」 (解説pp.293-294)",
+    "publisher": "文部科学省 / 東洋館出版社",
+    "year": 2018,
+    "grade": "高等学校 (選択科目・世界史探究)",
+    "url": "https://www.mext.go.jp/content/20220802-mxt_kyoiku02-100002620_03.pdf",
+    "kind": "curriculum-standard"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "jp-qin-han-tang-east-asia",
+   "country": "JP",
+   "subject": "world-history",
+   "title": {
+    "en": "East Asia and Central Eurasia: From Qin and Han to Tang",
+    "local": "東アジアと中央ユーラシアの歴史的特質——秦・漢と遊牧国家、唐と近隣諸国"
+   },
+   "date": {
+    "start": -221,
+    "end": 907,
+    "precision": "era",
+    "display": "221 BCE – 907 CE (秦の統一から唐の滅亡まで)"
+   },
+   "location": [
+    "中国 (China)",
+    "中央ユーラシアの草原地帯 (the Central Eurasian steppe)",
+    "朝鮮半島・日本・渤海 (Korea, Japan, Balhae)",
+    "パミール高原の東西 (either side of the Pamirs)"
+   ],
+   "actors": [
+    "秦・漢 (Qin and Han)",
+    "匈奴・鮮卑 (the Xiongnu and Xianbei)",
+    "隋・唐 (Sui and Tang)",
+    "日本・新羅・渤海 (Japan, Silla and Balhae)",
+    "トルコ系王朝 (Turkic dynasties)"
+   ],
+   "summary_as_taught": "Students first meet the birth of East Asia's religious and cultural character: the Hundred Schools, the emergence of Confucianism and Daoism, and the coming of Buddhism to East Asia. Then the political shape: the emperor-centered order of Qin and Han, investiture (sakuhō) relations with neighboring countries, and the activities of the Xiongnu and Xianbei — the formation of relations among East Asian states. Sui and Tang are taught as arising against the background of contact with the nomadic states; under the stability of the Tang's wide rule, Japan, Silla and Balhae advanced the building of their own state systems by taking in Tang political institutions and culture. Finally, Turkic dynasties migrating and settling on both sides of the Pamirs spread Turkic language and culture across many regions, which in time accepted Islam.",
+   "quote": {
+    "text": "次に，秦・漢における皇帝を中心とした統治体制の特質，近隣諸国との冊封関係，匈奴や鮮卑の活動などについて扱い，東アジア国家間の関係の形成に気付くようにする。",
+    "translation_en": "Next, it deals with the character of the emperor-centered system of rule under Qin and Han, the investiture relations with neighboring countries, and the activities of the Xiongnu and Xianbei, so that students notice the formation of relations among East Asian states.",
+    "locator": "p.298 (解説)"
+   },
+   "themes": [],
+   "emphasis": 4,
+   "framing_notes": "Register: curriculum-standard commentary; prescription, not narration. Two framings stand out for this lane: nomadic peoples are treated as co-makers of East Asian history — Sui and Tang themselves emerge from contact with nomad states — rather than as a barbarian backdrop; and Japan is placed on the periphery of a Tang-centered order, one of several neighbors (with Silla and Balhae) that built their state systems by adopting Tang institutions and culture. The handling note for this section (p.297) directs that Japan's own movements be kept in view, that Japan be compared and related to other Asian countries, and that students notice state–religion relations and the coexistence of different religions.",
+   "source": {
+    "title": "高等学校学習指導要領（平成30年告示）解説 地理歴史編 — 第2章第5節「世界史探究」大項目Ｂ（3）（ｱ）東アジアと中央ユーラシア (解説pp.297-298)",
+    "publisher": "文部科学省 / 東洋館出版社",
+    "year": 2018,
+    "grade": "高等学校 (選択科目・世界史探究)",
+    "url": "https://www.mext.go.jp/content/20220802-mxt_kyoiku02-100002620_03.pdf",
+    "kind": "curriculum-standard"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "jp-west-asia-mediterranean-formation",
+   "country": "JP",
+   "subject": "world-history",
+   "title": {
+    "en": "West Asia and the Mediterranean as One World: Persia, Greece, Rome, and the Rise of Christianity and Islam",
+    "local": "西アジアと地中海周辺の歴史的特質——キリスト教とイスラームの成立"
+   },
+   "date": {
+    "start": -550,
+    "end": 900,
+    "precision": "era",
+    "display": "アケメネス朝からアッバース朝まで (Achaemenid Persia to the Abbasids)"
+   },
+   "location": [
+    "西アジア (West Asia)",
+    "地中海周辺 (the Mediterranean rim)",
+    "コンスタンティノープル (Constantinople)",
+    "アラビア半島 (the Arabian Peninsula)"
+   ],
+   "actors": [
+    "アケメネス朝・ササン朝 (the Achaemenids and Sasanians)",
+    "ギリシャのポリス (the Greek poleis)",
+    "アレクサンドロス (Alexander)",
+    "ローマ (Rome)",
+    "ビザンツ帝国 (the Byzantine Empire)",
+    "ムハンマド (Muhammad)",
+    "ウマイヤ朝・アッバース朝 (the Umayyads and Abbasids)",
+    "ムスリム商人 (Muslim merchants)"
+   ],
+   "summary_as_taught": "The Achaemenids are taught as the Iranian power that unified all of West Asia under a stable order and laid out the long roads that quickened exchange among regions; the Sasanians as growing an Iranian culture while facing the Roman Empire, a culture then carried widely east and west. Greek culture formed around the polis in the eastern Mediterranean, was borne across West Asia by Alexander's expedition, and strongly marked Rome, which set out from a single city-state to conquer the regions around the Mediterranean and build a great empire — the point students must reach being that the history of West Asia and the Mediterranean 'unfolded as one.' Christianity's birth inside the Roman Empire and its later course are taught for the role they played in forming eastern and western Europe: a gradually Hellenizing Byzantium whose capital Constantinople, standing at the relay point of Europe and Asia, prospered economically; and a western Europe that lost political unity to Germanic movements and Islam's advance, established its distinctiveness over against Byzantium, Christianized amid resistance to Islamic power and the Normans, and formed feudal society. Islam enters through the activity of Muhammad, who appeared in seventh-century Arabia: the Arab-Muslim conquests, Umayyad rule over vast territory, and the Abbasid state established on Islamic law follow, with Muslim merchants' trade quickening along secured routes between ports and cities, and an Islamic culture growing under the Abbasids on Greek and Iranian foundations, fusing traditional and ethnic elements from across Eurasia.",
+   "quote": {
+    "text": "また，地中海東部ではポリスを中心とするギリシャ文化が形成されたこと，ギリシャ文化はアレクサンドロスの遠征で西アジア一帯に伝えられるとともに，ローマにも強い影響を与えたこと，都市国家から出発したローマが地中海の周辺諸地域を征服し，大帝国を建設したことなどを扱い，西アジアと地中海周辺の歴史が一体となって展開していたことに気付くようにする。",
+    "translation_en": "It also deals with how Greek culture centering on the polis formed in the eastern Mediterranean; how Greek culture was carried across West Asia by Alexander's expedition and strongly influenced Rome as well; and how Rome, setting out from a city-state, conquered the regions around the Mediterranean and built a great empire — so that students notice that the history of West Asia and the Mediterranean rim unfolded as a single whole.",
+    "locator": "p.300 (解説)"
+   },
+   "themes": [],
+   "themes_proposed": [
+    "religious-coexistence"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Register: prescriptive curriculum commentary. Greece and Rome are not taught as the origin of a separate 'Western civilization' but as one strand of a West Asia–Mediterranean whole that 'unfolded as one,' with Persia given equal structural billing — a quiet contrast with the Greek lane, where the same antiquity is national patrimony. Christianity and Islam are handled symmetrically, as religions on which state formation rests; the section's handling note (p.297) tells teachers to have students notice the coexistence of different religions (hence the proposed theme). Constantinople appears here at its height — the prosperous relay point of Europe and Asia — not yet as the city whose fall other lanes mourn or celebrate.",
+   "source": {
+    "title": "高等学校学習指導要領（平成30年告示）解説 地理歴史編 — 第2章第5節「世界史探究」大項目Ｂ（3）（ｳ）西アジアと地中海周辺 (解説pp.300-301)",
+    "publisher": "文部科学省 / 東洋館出版社",
+    "year": 2018,
+    "grade": "高等学校 (選択科目・世界史探究)",
+    "url": "https://www.mext.go.jp/content/20220802-mxt_kyoiku02-100002620_03.pdf",
+    "kind": "curriculum-standard"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "jp-mongol-empire-network",
+   "country": "JP",
+   "subject": "world-history",
+   "title": {
+    "en": "Song Society and the Mongol Expansion: A Circuit of Sea and Land around Eurasia",
+    "local": "宋の社会とモンゴル帝国の拡大——ユーラシアを循環する交通・交易体系"
+   },
+   "date": {
+    "start": 960,
+    "end": 1300,
+    "precision": "era",
+    "display": "宋代から13世紀モンゴルの広域支配まで (Song era to the Mongol 13th century)"
+   },
+   "location": [
+    "中国 (China)",
+    "朝鮮半島からロシア平原まで (from the Korean Peninsula to the Russian plain)",
+    "ユーラシアの海域と内陸 (the sea lanes and interior of Eurasia)",
+    "日本 (Japan)"
+   ],
+   "actors": [
+    "契丹・女真 (the Khitans and Jurchens)",
+    "宋の新興地主層 (the Song's newly risen landowning elite)",
+    "モンゴル・元 (the Mongols; the Yuan)",
+    "大陸と日本を往来した仏教僧・商人 (Buddhist monks and traders moving between the continent and Japan)"
+   ],
+   "summary_as_taught": "As Tang, the Uighurs and Tibet fell, the Khitans and then the Jurchens rose in their place, confronting Song politically and militarily while trading with it; Chinese society itself transformed from the late Tang onward — a newly risen landlord class became the bearer of politics, industry and culture developed, and commercial cities flourished. Onto this stage come the Mongols: by the thirteenth century they had come to rule the vast span from the Korean Peninsula to the Russian plain, and once the Yuan had destroyed the Southern Song they brought the maritime networks under their control as well, completing a transport-and-trade system that circulated around Eurasia by sea and by land. Japan is expressly kept in the frame: attention is drawn to the exchange of Buddhist monks and the quickening of trade between the continent and Japan from Song into Yuan times. The model lesson asks why Mongol wide-area rule became possible — and then asks each student what the empire's rise meant for the development of exchange across sea and land.",
+   "quote": {
+    "text": "モンゴルが 13 世紀には朝鮮半島からロシア平原に及ぶ広大な地域を支配するに至った過程を扱い，元が南宋を滅ぼしてからは，海域のネットワークをも支配下に入れ，ユーラシアを海域と内陸で循環する交通・交易体系をつくり上げたことに気付くようにする。",
+    "translation_en": "It deals with the process by which the Mongols came, in the 13th century, to rule the vast area stretching from the Korean Peninsula to the Russian plain, so that students notice that after the Yuan destroyed the Southern Song they brought the maritime networks under their control as well, and created a transport-and-trade system circulating around Eurasia by sea and by land.",
+    "locator": "p.307 (解説)"
+   },
+   "themes": [],
+   "emphasis": 5,
+   "framing_notes": "Register: prescriptive curriculum commentary; the worked example devoted to this item marks its weight. The Mongols are framed as system-builders — the completion of a circulating Eurasian order of exchange — not as destroyers; conquest appears only as 'the process by which they came to rule,' and the model questions center on connectivity. Striking for this lane: the Mongol invasions of Japan (元寇), a defining trial in Japan's own national-history telling (cf. jp-mongol-invasions), go unmentioned here — Japan's connection to the Mongol century is taught instead through monks and trade. Descriptive divergence to watch across the Japanese-history and world-history lanes.",
+   "source": {
+    "title": "高等学校学習指導要領（平成30年告示）解説 地理歴史編 — 第2章第5節「世界史探究」大項目Ｃ（2）（ｱ）宋の社会とモンゴル帝国の拡大 (解説pp.306-307)",
+    "publisher": "文部科学省 / 東洋館出版社",
+    "year": 2018,
+    "grade": "高等学校 (選択科目・世界史探究)",
+    "url": "https://www.mext.go.jp/content/20220802-mxt_kyoiku02-100002620_03.pdf",
+    "kind": "curriculum-standard"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "jp-asia-maritime-trade-silver",
+   "country": "JP",
+   "subject": "world-history",
+   "title": {
+    "en": "The Rise of Asian Maritime Trade: Ming China, Japan's Silver, and Europe's Entry",
+    "local": "アジア海域交易の興隆——明と日本・朝鮮、銀の流入とヨーロッパ勢力の参入"
+   },
+   "date": {
+    "start": 1368,
+    "end": 1600,
+    "precision": "era",
+    "display": "明の成立から16世紀まで (from the founding of the Ming through the 16th century)"
+   },
+   "location": [
+    "東南アジアの港市 (the port cities of Southeast Asia)",
+    "インド洋・南シナ海 (the Indian Ocean and South China Sea)",
+    "中国 (Ming China)",
+    "日本・朝鮮・琉球 (Japan, Korea and Ryūkyū)"
+   ],
+   "actors": [
+    "ムスリム商人 (Muslim merchants)",
+    "明 (the Ming)",
+    "倭寇 (the wakō)",
+    "日本・朝鮮・琉球 (Japan, Korea and Ryūkyū)",
+    "ポルトガル・スペイン (Portugal and Spain)",
+    "豊臣政権 (the Toyotomi regime)"
+   ],
+   "summary_as_taught": "At the meeting point of Indian Ocean and South China Sea shipping, Muslim merchant activity spread into island Southeast Asia and port cities developed everywhere; by the sixteenth century the region prospered on the spice trade even while competing with Portugal and the other European states that had come in search of its goods. The Ming, newly risen amid the dissolution of the Mongol empire, adopted an extreme maritime prohibition to suppress the wakō — and for that very reason entered into official relations with Japan, Korea and Ryūkyū; enjoying the prosperity of its commerce and industry, in the sixteenth century it suffered the Mongols in the north and the wakō on its southeast coast, and the effects brought about by the Toyotomi regime's dispatch of troops to Korea are also to be touched on. The pivot students must notice: in that century a great mass of silver from Japan and the American continent poured into Asia's markets, quickening trade and intensifying the struggle over its profits. A model lesson asks why Spain and Portugal pressed out across the seas toward Asia, Africa and the Americas.",
+   "quote": {
+    "text": "その際，16 世紀には日本やアメリカ大陸から大量の銀がアジアの市場に流入し，それが交易の活発化とともに，交易の利益を巡る抗争の激化を促進したことに気付くようにする。",
+    "translation_en": "In this connection, students are to notice that in the 16th century a great quantity of silver flowed into Asian markets from Japan and the American continent, and that this, along with the quickening of trade, promoted the intensification of struggles over the profits of that trade.",
+    "locator": "p.308 (解説)"
+   },
+   "themes": [],
+   "emphasis": 4,
+   "framing_notes": "Register: prescriptive curriculum commentary. Japan enters world history here from the sea — as a silver power inside an Asian trading world that Europeans join as competitors among others, not yet as masters. Hideyoshi's invasion of Korea appears in a single clause, seen from the Ming side of the water, as 'the effects brought about by the Toyotomi regime's dispatch of troops to Korea' — compare the fuller treatment in the Japanese-history lane (jp-hideyoshi-korea-invasion). The silver sentence makes sixteenth-century Japan a driver of the first globally linked economy.",
+   "source": {
+    "title": "高等学校学習指導要領（平成30年告示）解説 地理歴史編 — 第2章第5節「世界史探究」大項目Ｃ（2）（ｲ）アジア海域での交易の興隆、明と日本・朝鮮の動向 (解説pp.308-309)",
+    "publisher": "文部科学省 / 東洋館出版社",
+    "year": 2018,
+    "grade": "高等学校 (選択科目・世界史探究)",
+    "url": "https://www.mext.go.jp/content/20220802-mxt_kyoiku02-100002620_03.pdf",
+    "kind": "curriculum-standard"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "jp-early-modern-asian-empires",
+   "country": "JP",
+   "subject": "world-history",
+   "title": {
+    "en": "The Flourishing Empires of Early Modern Asia: Ottomans, Safavids, Mughals, the Qing — and Tokugawa Japan's Guarded Openings",
+    "local": "アジア諸帝国の繁栄——オスマン帝国・サファヴィー朝・ムガル帝国・清と徳川日本"
+   },
+   "date": {
+    "start": 1453,
+    "end": 1800,
+    "precision": "era",
+    "display": "15世紀半ば〜18世紀 (mid-15th to 18th centuries)"
+   },
+   "location": [
+    "西アジア・バルカン半島・北アフリカ (Ottoman lands)",
+    "イラン (Iran)",
+    "インド亜大陸 (the Indian subcontinent)",
+    "中国 (Qing China)",
+    "日本・朝鮮 (Japan and Korea)",
+    "東南アジア (Southeast Asia)"
+   ],
+   "actors": [
+    "オスマン帝国 (the Ottoman Empire)",
+    "サファヴィー朝 (the Safavids)",
+    "ムガル帝国 (the Mughals)",
+    "清 (the Manchu-founded Qing)",
+    "朝鮮の両班 (the Korean yangban)",
+    "徳川幕府 (the Tokugawa shogunate)"
+   ],
+   "summary_as_taught": "The three Islamic empires are taught as flourishing in exchange with one another: the Ottomans, who destroyed the Byzantine Empire and ruled a vast territory spanning West Asia, the Balkan Peninsula and North Africa; the Safavids ruling Iran; the Mughals ruling most of the Indian subcontinent. What students must notice about all three: standing armies and bureaucracies developed under strong imperial power — and a rule that tolerated the religious and ethnic diversity of the regions ruled, interpreting Islamic law flexibly to fit local realities, with prosperity resting on the growth of trade as international commerce quickened. The Qing, founded by the Manchus, likewise came to rule an enormous domain and governed many peoples while respecting the religions, cultures and traditions of each region, as great quantities of silver flowed into China from an international commerce hungry for its wealth and many Chinese moved out into Southeast Asia. Korea is taught through yangban rule grounded in Zhu Xi learning; Japan through the Tokugawa bakuhan system, under which overseas trade and exchange were controlled — yet relations with the outside world were maintained through Nagasaki, Ryūkyū, Tsushima and the Ainu. In Southeast Asia, the geographic and cultural framework that leads to the present took shape.",
+   "quote": {
+    "text": "これらの諸帝国は，いずれも強力な皇帝権力の下で常備軍と官僚制が発達したこと，また，支配地域の宗教的，民族的多様性を容認し，イスラーム法を柔軟に解釈して地域の実情に合わせた統治を行ったこと，繁栄の背景には国際商業の活発化に伴う交易の発展があったことに気付くようにする。",
+    "translation_en": "Students are to notice that in all of these empires standing armies and bureaucracies developed under strong imperial power; that they tolerated the religious and ethnic diversity of the regions they ruled, interpreting Islamic law flexibly and governing in accordance with local realities; and that behind their prosperity lay the development of trade accompanying the quickening of international commerce.",
+    "locator": "p.311 (解説)"
+   },
+   "themes": [],
+   "themes_proposed": [
+    "religious-coexistence"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Register: prescriptive curriculum commentary. Two things stand out. First, the destruction of the Byzantine Empire — the catastrophe of 1453 in the Greek lane, the founding conquest in the Turkish lane — passes here in a single undated relative clause (「ビザンツ帝国を滅ぼして…」), a doorway to Ottoman breadth rather than an event with weight of its own; that near-silence is itself this lane's telling of 1453, which is what the alignment records. Second, the portrait of empire is administrative and appreciative: what students must notice is tolerance of religious and ethnic diversity and flexible law (hence the proposed theme). Tokugawa Japan is taught as controlled but connected — kept open to the world through Nagasaki, Ryūkyū, Tsushima and the Ainu — rather than as a closed country.",
+   "alignment": {
+    "global_key": "fall-of-constantinople",
+    "wikidata": "Q160077"
+   },
+   "source": {
+    "title": "高等学校学習指導要領（平成30年告示）解説 地理歴史編 — 第2章第5節「世界史探究」大項目Ｃ（3）（ｱ）西アジアや南アジアの諸帝国、清と日本・朝鮮などの動向 (解説pp.311-312)",
+    "publisher": "文部科学省 / 東洋館出版社",
+    "year": 2018,
+    "grade": "高等学校 (選択科目・世界史探究)",
+    "url": "https://www.mext.go.jp/content/20220802-mxt_kyoiku02-100002620_03.pdf",
+    "kind": "curriculum-standard"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "jp-triangular-trade-slavery",
+   "country": "JP",
+   "subject": "world-history",
+   "title": {
+    "en": "The Atlantic Triangular Trade: Europe's Prosperity and Africa's Devastation",
+    "local": "大西洋三角貿易の展開——ヨーロッパの繁栄とアフリカの損害"
+   },
+   "date": {
+    "start": 1500,
+    "end": 1800,
+    "precision": "era",
+    "display": "16〜18世紀 (16th–18th centuries)"
+   },
+   "location": [
+    "ヨーロッパ (Europe)",
+    "アフリカ (Africa)",
+    "西インド諸島を含むアメリカ大陸 (the Americas, including the West Indies)"
+   ],
+   "actors": [
+    "重商主義政策をとるヨーロッパ諸国、特にイギリスとフランス (mercantilist European states, above all England and France)",
+    "奴隷とされたアフリカの人々 (enslaved Africans)",
+    "プランテーション (the plantations)"
+   ],
+   "summary_as_taught": "Under the newly formed sovereign-state system, each country pursued mercantilist policy to increase national wealth; in time territorial rule came to matter as much as trade, and England and France fought each other for colonies in Asia and the Americas. The triangular trade binding Europe, Africa and the Americas quickened until the three regions began to be closely linked into one economy. Then the curriculum draws its double ledger and requires students to notice both columns: the wealth of the slave trade was brought to Europe — in England, together with the establishment of parliamentary politics, it consolidated the fiscal base that produced the country's prosperity from the eighteenth century onward — while Africa, made the supplier of slaves, lost precious labor and suffered enormous damage down to the collapse of local societies, and the American continents, the West Indies included, were fixed into plantation monoculture.",
+   "quote": {
+    "text": "さらに，奴隷貿易による富がヨーロッパにもたらされたこと，特にイギリスでは議会政治の確立とともに財政基盤も整備されたことが，18 世紀以降のイギリスの繁栄をもたらしたこと，一方，奴隷を供給したアフリカは貴重な労働力を失い，地域社会が崩壊するなど甚大な損害を受けたこと，西インド諸島を含むアメリカ大陸ではプランテーションが発達し，モノカルチャー経済が広まったことなどに気付くようにする。",
+    "translation_en": "Furthermore, students are to notice that the wealth from the slave trade was brought to Europe — that in England especially, the consolidation of a fiscal base alongside the establishment of parliamentary politics produced England's prosperity from the 18th century onward — while, on the other hand, Africa, which supplied the slaves, lost precious labor and suffered enormous damage, including the collapse of local societies; and that on the American continents, including the West Indies, plantations developed and monoculture economies spread.",
+    "locator": "p.313 (解説)"
+   },
+   "themes": [],
+   "emphasis": 4,
+   "framing_notes": "Register: prescriptive curriculum commentary, and unusually pointed for one — the same passage that credits the slave trade with England's parliamentary-fiscal prosperity requires students to notice Africa's 'enormous damage' and the collapse of its societies. Slavery is thus taught as constitutive of Europe's rise, not a side story: the item sits in the same small unit as the Reformation, the sovereign-state system and the Scientific Revolution, i.e., inside the standard account of how modern Europe formed. No named person, ship or testimony appears at this level of prescription; the moral weight is carried entirely by the ledger's two columns.",
+   "source": {
+    "title": "高等学校学習指導要領（平成30年告示）解説 地理歴史編 — 第2章第5節「世界史探究」大項目Ｃ（3）（ｲ）大西洋三角貿易の展開 (解説pp.312-313)",
+    "publisher": "文部科学省 / 東洋館出版社",
+    "year": 2018,
+    "grade": "高等学校 (選択科目・世界史探究)",
+    "url": "https://www.mext.go.jp/content/20220802-mxt_kyoiku02-100002620_03.pdf",
+    "kind": "curriculum-standard"
+   },
+   "status": "verified"
+  }
+ ]
+}

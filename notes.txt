@@ -1,0 +1,32 @@
+Both are usable; they fail in opposite directions.
+
+  - DeepSeek v4-flash — the workhorse. ~30s per round, ~$0.01–0.03 per chapter, converges in
+  ≤4 retry rounds. Its weakness is quote paraphrasing (the validator beats it out of it) and
+  theme-tagging valence errors — it tagged Ashoka's remorse over his own victory as
+  defeat-reckoning.
+  - Kimi k2.6 — the craftsman. Dramatically better judgment: it independently reproduced the
+  gold's full event structure on the held-out chapter, explicitly identified Ashoka's remorse
+  inscription as "the chapter's emotional center" (your moving criterion, found by a budget
+  model), and wrote near-gold framing notes like "the decipherer is as central as the king."
+  Cost: 7–14 minutes per round of reasoning.
+
+  The most valuable output was the bugs Kimi refused to let go of. It insisted for nine
+  rounds on quoting the chapter's namesake passage — and it was right every time. The quote
+  spans a PDF page break, where running headers and figure captions interrupt the text layer,
+  so my "verbatim" check could never match it. The validator now uses shingle-coverage
+  matching, with the threshold (0.75) set empirically: genuine page-break quotes measure
+  0.79–0.81, paraphrase 0.00, stitched-distant-sentences 0.70. Plus fixes for curly
+  quotes/en-dashes, reasoning-model output budgets, and markdown fences in JSON mode. All
+  regression-checked against previously-passing files.
+
+  Recommended production setup (written into docs/llm-extraction.md): DeepSeek for the bulk
+  first pass with --retries 4, Kimi for chapters that audit poorly or as a second independent
+  extractor when we want cross-model agreement, and Tier 3 (me) owning themes + framing-note
+  audit for both — that's precisely where each model is weakest. Also one caveat I
+  documented: the first eval round (lehs101) was contaminated since the gold exemplar in the
+  prompt was that chapter's answer key; only the lehs102 held-out numbers count.
+
+  Next natural move: point this pipeline at the next tier-A country — Greece's three state
+  textbooks (the scout already mapped the URL patterns) or Turkey/Ethiopia — with cheap-model
+  extraction and a Claude audit pass per file. Say the word and I'll wire it into a
+  workflow.

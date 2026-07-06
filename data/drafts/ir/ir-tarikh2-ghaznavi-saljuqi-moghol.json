@@ -1,0 +1,260 @@
+{
+ "_note": "LLM draft; auditor must FIX OR DROP flagged quotes: ir-ghaznavid-mahmud-india: quote.text is NOT verbatim in the source — copy it exactly or drop the quote; ir-dandanqan-seljuk-rise: quote.text is NOT verbatim in the source — copy it exactly or drop the quote; ir-nizam-almulk-admin: quote.text is NOT verbatim in the source — copy it exactly or drop the quote; ir-mongol-invasion: quote.text is NOT verbatim in the source — copy it exactly or drop the quote",
+ "events": [
+  {
+   "id": "ir-ghaznavid-mahmud-india",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "Mahmud of Ghazni's Invasions of India",
+    "local": "حمله‌های محمود غزنوی به هند"
+   },
+   "date": {
+    "start": 1000,
+    "end": 1030,
+    "precision": "decade",
+    "display": "اوایل قرن پنجم هجری (حدود ۱۰۰۰-۱۰۳۰ م)"
+   },
+   "location": [
+    "شبه قاره هند"
+   ],
+   "actors": [
+    "سلطان محمود غزنوی"
+   ],
+   "summary_as_taught": "محمود غزنوی به بهانهٔ جهاد در راه خدا بارها به هند حمله کرد، اما هدف اصلی او دستیابی به ثروت هند از طریق غارت معابد و پرستشگاه‌ها بود. این حملات باعث گسترش اسلام و زبان فارسی در شبه قاره هند شد.",
+   "quote": {
+    "text": "او به بهانهٔ جهاد در راه خدا بارها به هند حمله کرد؛ در حالی که هدف و انگیزهٔ اصلی از این حمالت، دستیابی به ثروت فراوان هند از طریق غارت معابد و پرستشگاه‌های آن سرزمین بود.",
+    "translation_en": "He repeatedly attacked India under the pretext of jihad in God's path, while the main goal and motive of these attacks was to obtain the abundant wealth of India by plundering its temples and places of worship.",
+    "locator": "صفحه ۱۱۰"
+   },
+   "themes": [
+    "power-hunger"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The textbook presents Mahmud's motivations as economic plunder rather than religious zeal, criticizing the pretext of jihad.",
+   "source": {
+    "title": "تاریخ (۲) از بعثت پیامبر اسلام تا پایان صفویه (پایه یازدهم) - درس ۱۰ و ۱۱",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی",
+    "year": 2026,
+    "grade": "پایه یازدهم",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "extracted"
+  },
+  {
+   "id": "ir-dandanqan-seljuk-rise",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "Battle of Dandanqan: Seljuk Victory over the Ghaznavids",
+    "local": "نبرد دندانقان: پیروزی سلجوقیان بر غزنویان"
+   },
+   "date": {
+    "start": 1040,
+    "precision": "year",
+    "display": "۴۳۱ هجری قمری (۱۰۴۰ م)"
+   },
+   "location": [
+    "دندانقان، نزدیک مرو (خراسان)"
+   ],
+   "actors": [
+    "مسعود غزنوی",
+    "طغرل بیک سلجوقی"
+   ],
+   "summary_as_taught": "پس از درگیری‌های داخلی غزنویان، مسعود غزنوی از وضعیت مردم خراسان غافل ماند. هنگامی که سلجوقیان به فرماندهی طغرل به شهرهای خراسان هجوم آوردند، مردم دروازه‌ها را گشودند. در نبرد سرنوشت‌ساز دندانقان، مسعود شکست خورد و سلطهٔ غزنویان بر خراسان پایان یافت.",
+   "quote": {
+    "text": "به دنبال شکست مسعود غزنوی از سلجوقیان در نبرد سرنوشت‌ساز دندانقان (ق۴۳۱)، سلطهٔ غزنویان بر خراسان به سر رسید",
+    "translation_en": "Following the defeat of Mas'ud Ghaznavi by the Seljuks at the fateful battle of Dandanqan (431 AH), Ghaznavid rule over Khorasan came to an end.",
+    "locator": "صفحه ۱۱۰"
+   },
+   "themes": [
+    "defeat-reckoning"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The victory is attributed to popular support for the Seljuks against Ghaznavid oppression.",
+   "source": {
+    "title": "تاریخ (۲) از بعثت پیامبر اسلام تا پایان صفویه (پایه یازدهم) - درس ۱۰ و ۱۱",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی",
+    "year": 2026,
+    "grade": "پایه یازدهم",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "extracted"
+  },
+  {
+   "id": "ir-nizam-almulk-admin",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "Nizam al-Mulk's Administrative Reforms under the Seljuks",
+    "local": "اصلاحات اداری خواجه نظام‌الملک در دوره سلجوقی"
+   },
+   "date": {
+    "start": 1063,
+    "end": 1092,
+    "precision": "decade",
+    "display": "دوره وزارت خواجه نظام‌الملک (حدود ۱۰۶۳-۱۰۹۲ م)"
+   },
+   "location": [
+    "ایران (مرکز: اصفهان، بغداد)"
+   ],
+   "actors": [
+    "خواجه نظام‌الملک توسی",
+    "سلطان ملکشاه سلجوقی"
+   ],
+   "summary_as_taught": "نظام‌الملک با تقویت و توسعه نظام اداری مبتنی بر میراث کهن ایرانی، به دنبال ایجاد ثبات و مقابله با نیروی خودسر امیران و نظامیان قبیله‌ای بود. او دیوان‌سالاری را گسترش داد و با ایجاد مدارس نظامیه، به ترویج علوم دینی پرداخت. این نظام اداری الگوی حکومت‌های بعدی شد.",
+   "quote": {
+    "text": "خواجه نظام‌الملک در تالش بود که با تقویت حکومت مرکزی از طریق تقویت و توسعهٔ نظام اداری مدّنظر خود که مبتنی بر میراث اداری کهن ایرانی بود، ضمن ایجاد ثبات و استمرار، با نیروی سرکش امیران و نظامیان سلجوقی که به سنت‌های قبیله‌ای خود همچنان وفادار بودند، مقابله کند.",
+    "translation_en": "Khwaja Nizam al-Mulk sought to strengthen the central government by reinforcing and expanding his desired administrative system based on ancient Iranian administrative heritage, while creating stability and continuity, to counter the rebellious force of Seljuk amirs and military men who remained loyal to their tribal traditions.",
+    "locator": "صفحه ۱۱۳-۱۱۴"
+   },
+   "themes": [
+    "reform",
+    "builders"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The textbook idealizes Nizam al-Mulk as the architect of a stable, centralized state, emphasizing Iranian administrative continuity.",
+   "source": {
+    "title": "تاریخ (۲) از بعثت پیامبر اسلام تا پایان صفویه (پایه یازدهم) - درس ۱۰ و ۱۱",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی",
+    "year": 2026,
+    "grade": "پایه یازدهم",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "extracted"
+  },
+  {
+   "id": "ir-mongol-invasion",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "The Mongol Invasion of Iran",
+    "local": "هجوم مغولان به ایران"
+   },
+   "date": {
+    "start": 1220,
+    "end": 1225,
+    "precision": "year",
+    "display": "۶۱۶-۶۲۲ هجری قمری (۱۲۲۰-۱۲۲۵ م)"
+   },
+   "location": [
+    "ماوراءالنهر، خراسان، و سایر مناطق ایران"
+   ],
+   "actors": [
+    "چنگیزخان مغول",
+    "سلطان محمد خوارزمشاه"
+   ],
+   "summary_as_taught": "هجوم مغول به ایران در زمان سلطان محمد خوارزمشاه آغاز شد. بهانهٔ حمله، کشتار بازرگانان مغول در اترار بود. این هجوم با کشتار جمعیت، ویرانی شهرها، اسارت صنعتگران و هنرمندان، و زوال اقتصاد همراه بود و منجر به سقوط خوارزمشاهیان شد.",
+   "quote": {
+    "text": "هجوم مغول به ایران در ابتدای قرن هفتم هجری، آغازگر دوران جدیدی در تاریخ ایران و جهان اسالم بود و پیامدهای سیاسی، اجتماعی، اقتصادی و فرهنگی مهمی داشت که منجر به تغییر و تحوالت شد.",
+    "translation_en": "The Mongol invasion of Iran at the beginning of the seventh century AH marked the beginning of a new era in the history of Iran and the Islamic world and had important political, social, economic and cultural consequences that led to changes and transformations.",
+    "locator": "صفحه ۱۲۲"
+   },
+   "themes": [
+    "defeat-reckoning",
+    "endurance"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter emphasizes the destructive nature of the invasion and its long-term consequences, portraying it as a catastrophic event.",
+   "source": {
+    "title": "تاریخ (۲) از بعثت پیامبر اسلام تا پایان صفویه (پایه یازدهم) - درس ۱۰ و ۱۱",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی",
+    "year": 2026,
+    "grade": "پایه یازدهم",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "extracted"
+  },
+  {
+   "id": "ir-ghazan-reforms",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "Ghazan Khan's Reforms: Islamization and Revival",
+    "local": "اصلاحات غازان خان: اسلام‌آوری و احیا"
+   },
+   "date": {
+    "start": 1295,
+    "end": 1304,
+    "precision": "year",
+    "display": "۶۹۴-۷۰۳ هجری قمری (۱۲۹۵-۱۳۰۴ م)"
+   },
+   "location": [
+    "سراسر ایران"
+   ],
+   "actors": [
+    "غازان خان",
+    "رشیدالدین فضل‌الله همدانی"
+   ],
+   "summary_as_taught": "با مسلمان شدن غازان خان در سال ۶۹۴ هجری، اسلام دین رسمی اعالم شد. به همراه وزیر خود رشیدالدین فضل‌الله، اصلاحات گسترده‌ای در زمینه‌های سیاسی، اقتصادی، اجتماعی و حقوقی انجام داد. ایران تحت حکومت او به استقلال و اقتدار بیشتری رسید و از ویرانی‌های دوران اولیه مغول فاصله گرفت.",
+   "quote": {
+    "text": "با مسلمان شدن غازان... اسالم دین رسمی اعالم شد و در پرتو تالش‌های رشیدالدین فضل‌اللّه همدانی، وزیرِ كاردانِ ایلخانان، اصالحات گسترده‌ای در عرصه‌های سیاسی، اقتصادی، اجتماعی و حقوقی انجام گرفت.",
+    "translation_en": "With Ghazan's conversion to Islam... Islam was declared the official religion, and thanks to the efforts of Rashid al-Din Fadlallah Hamadani, the capable vizier of the Ilkhans, extensive reforms were carried out in political, economic, social and legal fields.",
+    "locator": "صفحه ۱۲۴"
+   },
+   "themes": [
+    "reform",
+    "unification"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The textbook presents Ghazan's conversion and reforms as a turning point that revived Iranian statehood and culture after the Mongol destruction.",
+   "source": {
+    "title": "تاریخ (۲) از بعثت پیامبر اسلام تا پایان صفویه (پایه یازدهم) - درس ۱۰ و ۱۱",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی",
+    "year": 2026,
+    "grade": "پایه یازدهم",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "extracted"
+  },
+  {
+   "id": "ir-sarbadar-uprising",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "The Sarbadar Uprising: A Shiite Revolt against Mongol Oppression",
+    "local": "قیام سربداران: خیزش شیعی علیه ظلم مغول"
+   },
+   "date": {
+    "start": 1337,
+    "end": 1381,
+    "precision": "decade",
+    "display": "حدود ۷۳۶-۷۸۳ هجری قمری (۱۳۳۷-۱۳۸۱ م)"
+   },
+   "location": [
+    "سبزوار، خراسان"
+   ],
+   "actors": [
+    "شیخ خلیفه مازندرانی",
+    "شیخ حسن جوری",
+    "سربداران"
+   ],
+   "summary_as_taught": "در اواخر دوره ایلخانان، مردم سبزوار که از ظلم مأموران مغول به ستوه آمده بودند، به رهبری دو تن از بزرگان محلی با شعار «سر به دار می‌دهیم، تن به ذلت نمی‌دهیم» قیام کردند و به سربداران معروف شدند. آنها بر سبزوار تسلط یافتند و حکومت سربداری را تأسیس کردند که مروج مذهب شیعه بود.",
+   "quote": {
+    "text": "سربداران با شكست سپاه حاكم خراسان، بر سبزوار تسلط یافتند و تأسیس حكومت سربداری را اعالم كردند.",
+    "translation_en": "The Sarbadars, after defeating the army of the governor of Khorasan, gained control of Sabzevar and declared the establishment of the Sarbadar government.",
+    "locator": "صفحه ۱۲۵"
+   },
+   "themes": [
+    "justice-cry",
+    "martyrdom"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The textbook highlights the Sarbadars as a popular Shiite movement against Mongol tyranny, emphasizing their courage and religious identity.",
+   "source": {
+    "title": "تاریخ (۲) از بعثت پیامبر اسلام تا پایان صفویه (پایه یازدهم) - درس ۱۰ و ۱۱",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی",
+    "year": 2026,
+    "grade": "پایه یازدهم",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "extracted"
+  }
+ ]
+}

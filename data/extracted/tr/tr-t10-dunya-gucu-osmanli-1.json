@@ -1,0 +1,215 @@
+{
+ "_note": "REAL EXTRACTION from Tarih 10 (MEB Ortaöğretim Ders Kitabı), Ünite 5 'Dünya Gücü Osmanlı (1453-1595) (I)' (ogmmateryal.eba.gov.tr PDF), drafted by deepseek/deepseek-v4-flash, audited 2026-06-13",
+ "events": [
+  {
+   "id": "tr-istanbul-fethi",
+   "country": "TR",
+   "subject": "national-history",
+   "title": {
+    "en": "Conquest of Istanbul (1453)",
+    "local": "İstanbul'un Fethi (1453)"
+   },
+   "date": {
+    "start": 1453,
+    "precision": "day",
+    "display": "29 May 1453"
+   },
+   "location": [
+    "İstanbul",
+    "Haliç",
+    "Edirne"
+   ],
+   "actors": [
+    "II. Mehmet (Fatih Sultan Mehmet)",
+    "Akşemseddin",
+    "Molla Gürani",
+    "Urban (Macar asıllı top dökümcü)",
+    "Baltaoğlu Süleyman Bey"
+   ],
+   "summary_as_taught": "The conquest of Istanbul is taught as both a strategic necessity for the Ottoman state — whose Balkan and Anatolian lands the Byzantine city divided — and the fulfilment of the Prophet Muhammad's tiding that 'Istanbul will surely be conquered.' Mehmet II built Rumeli Hisarı, cast the giant şahi cannons in Edirne with the Hungarian engineer Urban, and had ships hauled overland into the Golden Horn during the night of 21–22 April, stunning the defenders. Entering the city on Tuesday 29 May 1453, he ended the thousand-year Byzantine Empire, converted Hagia Sophia into a mosque, and granted the Orthodox, Armenian and Jewish communities religious autonomy and protection. The textbook teaches that the conquest closed the Middle Ages and opened the New Age, and that these strategic gains set the Ottoman state on its way to becoming a world power.",
+   "quote": {
+    "text": "İstanbul'da Latin külahı görmektense Osmanlı serpuşu görmek daha iyidir.",
+    "translation_en": "It is better to see an Ottoman turban in Istanbul than a Latin hat.",
+    "locator": "Ünite 5, bölüm 5.2 'İstanbul'un Fethi ve Fethin Sonuçları', 'Bizans'ın Savunma Hazırlıkları' başlığı (halkın Katolik ayinine tepkisi)"
+   },
+   "themes": [
+    "heroism"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The defining national triumph of the unit: at once a military masterstroke and a sacred mission promised by the Prophet. The chapter stresses Byzantine provocations (inciting Crusades, sheltering rival princes) as justification, the Greek populace's preference for 'the Ottoman turban over the Latin hat', and Mehmet's post-conquest tolerance toward Orthodox, Armenian and Jewish subjects — explicitly contrasted with the Latin Crusaders' earlier sack of the city. Divergence-watch: the Greek curriculum teaches the same day, 29 May 1453, as the Fall of Constantinople — catastrophe and martyrdom; here it is a glorious founding conquest and the opening of a new age.",
+   "alignment": {
+    "global_key": "fall-of-constantinople",
+    "wikidata": "Q46755"
+   },
+   "source": {
+    "title": "Tarih 10 (MEB Ortaöğretim Ders Kitabı) — Dünya Gücü Osmanlı (1453-1595) (I)",
+    "publisher": "MEB",
+    "year": 2023,
+    "grade": "10",
+    "url": "https://ogmmateryal.eba.gov.tr/panel/upload/pdf/l4ckw2eie3b.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "tr-fatih-merkezilesme",
+   "country": "TR",
+   "subject": "national-history",
+   "title": {
+    "en": "Fatih's Centralization and Institutionalization",
+    "local": "Fatih'in Merkeziyetçiliği ve Kurumsallaşma"
+   },
+   "date": {
+    "start": 1453,
+    "end": 1481,
+    "precision": "era",
+    "display": "1453–1481 (Fatih Sultan Mehmet Dönemi)"
+   },
+   "location": [
+    "İstanbul",
+    "Osmanlı toprakları"
+   ],
+   "actors": [
+    "II. Mehmet (Fatih Sultan Mehmet)",
+    "Çandarlı Halil Paşa",
+    "Vezir-i âzamlar"
+   ],
+   "summary_as_taught": "After the conquest, Mehmet II is taught as the builder of an absolute, centralized state: he turned the independent frontier (uç) lords into ordinary sancak governors, bound the janissaries directly to his own person as representatives of the sultan's authority in the provinces, and broke the power of the Çandarlı family of grand viziers. He limited the grand vizier's authority, left only the application of sharia to the ulema, separated the judiciary from the executive, and used the ruler's traditional right to issue customary (örfi) law to prepare a new kanunname. He also rebuilt and repopulated the ruined city, settling Muslims, Greeks, Armenians, Latins and Jews from across the realm and beyond, so that Istanbul became a cosmopolitan capital whose culture gradually shaped the whole empire.",
+   "themes": [
+    "reform"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Centralization is narrated approvingly, as institutionalization and the removal of every rival to the sultan's authority. The chapter explicitly insists that resemblances between Ottoman and Byzantine institutions were not imitation but developments within the Ottomans' own tradition. The large-scale resettlement (iskân) of Muslim and non-Muslim populations into Istanbul — including the stated priority of increasing the Muslim share of the population — is presented as revival and development of a derelict city.",
+   "source": {
+    "title": "Tarih 10 (MEB Ortaöğretim Ders Kitabı) — Dünya Gücü Osmanlı (1453-1595) (I)",
+    "publisher": "MEB",
+    "year": 2023,
+    "grade": "10",
+    "url": "https://ogmmateryal.eba.gov.tr/panel/upload/pdf/l4ckw2eie3b.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "tr-caldiran-savasi",
+   "country": "TR",
+   "subject": "national-history",
+   "title": {
+    "en": "Battle of Çaldıran (1514)",
+    "local": "Çaldıran Muharebesi (1514)"
+   },
+   "date": {
+    "start": 1514,
+    "precision": "year",
+    "display": "1514"
+   },
+   "location": [
+    "Çaldıran Ovası",
+    "Doğu Anadolu",
+    "Tebriz"
+   ],
+   "actors": [
+    "Yavuz Sultan Selim",
+    "Şah İsmail"
+   ],
+   "summary_as_taught": "Selim I (Yavuz), who took the throne convinced that his father had not answered the Safavid threat, is taught as moving against Shah İsmail, whose Shiite propaganda had incited Turkmen revolts in Anatolia such as the Şahkulu rising of 1511. Pursuing a deliberate peace policy in the west, Selim met the Safavid army on the Çaldıran plain in 1514 and won decisively; two weeks later he entered Tabriz and had the hutbe read in his name. The victory is presented as a turning point: Eastern Anatolia with its Turkmen and Kurdish tribes joined the empire, the Tabriz–Aleppo and Tabriz–Bursa Silk Road routes came under Ottoman control, and peace returned to Anatolia as many Shiite groups fled to Iran and communal strife ended.",
+   "themes": [
+    "unification"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The war is framed defensively: Safavid propaganda, incited revolts, the blockade of Turkmen migration from Central Asia, Safevi-Venetian ties and insulting letters between the two rulers are listed as causes, while Selim's pre-campaign measures against İsmail's followers in Anatolia are noted only briefly as 'punishment'. Çaldıran is placed under the chapter heading 'efforts to unify the Turkish-Islamic world', and its aftermath is taught as social peace and the strengthening of the Ottoman order in Anatolia.",
+   "source": {
+    "title": "Tarih 10 (MEB Ortaöğretim Ders Kitabı) — Dünya Gücü Osmanlı (1453-1595) (I)",
+    "publisher": "MEB",
+    "year": 2023,
+    "grade": "10",
+    "url": "https://ogmmateryal.eba.gov.tr/panel/upload/pdf/l4ckw2eie3b.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "tr-misir-fethi-hilafet",
+   "country": "TR",
+   "subject": "national-history",
+   "title": {
+    "en": "Conquest of Egypt and the Caliphate (1516-1517)",
+    "local": "Mısır'ın Fethi ve Hilafet (1516-1517)"
+   },
+   "date": {
+    "start": 1516,
+    "end": 1517,
+    "precision": "year",
+    "display": "1516 (Mercidabık) – 1517 (Ridaniye)"
+   },
+   "location": [
+    "Mercidabık",
+    "Ridaniye",
+    "Kahire",
+    "Halep",
+    "Şam"
+   ],
+   "actors": [
+    "Yavuz Sultan Selim",
+    "Kansu Gavri",
+    "Tomanbay"
+   ],
+   "summary_as_taught": "Selim I is taught as turning south after the Mamluks, alarmed by Ottoman expansion, allied with the Safavids and mistreated Ottoman envoys. Superior in firearms — cannon and muskets against Mamluk lancers — the Ottoman army won at Mercidabık in 1516, where Sultan Kansu Gavri died in flight, and at Ridaniye near Cairo in 1517, bringing Syria, Palestine and Egypt under Ottoman control. The Mamluk treasury and the Spice Route passed to the Ottomans, and the holy relics and the key of the Kaaba were handed to Selim. As protector of the holy cities of Mecca and Medina, the Ottoman sultan united the caliphate with the sultanate and became the leader of the Islamic world.",
+   "themes": [
+    "unification"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The campaign is presented as part of the effort to unify the Turkish-Islamic world; Mamluk alliances with the Karamanids, Dulkadirids and Safavids against the Ottomans are given as its cause. Ottoman technological superiority and its psychological effect on the Mamluk army are stressed, as is Selim's respect for the Abbasid caliph after Mercidabık. The transfer of the caliphate is taught as the moment the Ottoman sultan became leader of the Islamic world; Tomanbay's execution is reported briefly as securing calm in Egypt.",
+   "source": {
+    "title": "Tarih 10 (MEB Ortaöğretim Ders Kitabı) — Dünya Gücü Osmanlı (1453-1595) (I)",
+    "publisher": "MEB",
+    "year": 2023,
+    "grade": "10",
+    "url": "https://ogmmateryal.eba.gov.tr/panel/upload/pdf/l4ckw2eie3b.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "tr-mohac-viyana-seferleri",
+   "country": "TR",
+   "subject": "national-history",
+   "title": {
+    "en": "Mohaç and the Siege of Vienna (1526, 1529)",
+    "local": "Mohaç Meydan Muharebesi ve Viyana Kuşatması (1526, 1529)"
+   },
+   "date": {
+    "start": 1526,
+    "end": 1529,
+    "precision": "year",
+    "display": "1526 (Mohaç) – 1529 (Viyana Kuşatması)"
+   },
+   "location": [
+    "Mohaç Ovası",
+    "Budin",
+    "Viyana"
+   ],
+   "actors": [
+    "Kanuni Sultan Süleyman",
+    "Kral II. Lajos",
+    "Ferdinand",
+    "Şarlken"
+   ],
+   "summary_as_taught": "Süleyman I (Kanuni), inheriting a strong economy while Europe was absorbed in its own quarrels, is taught as concentrating on the west: after Belgrade (1521) and Rhodes (1522), he crushed the Hungarian army at Mohaç in 1526 in a battle lasting only two or three hours; King Lajos II drowned in the Danube, Buda surrendered, and Süleyman placed the Transylvanian voivode John Zápolya (Yanoş) on the Hungarian throne. When the Habsburg archduke Ferdinand claimed Hungary and took Buda, Süleyman retook the city and in 1529 besieged Vienna to draw Ferdinand into open battle, lifting the siege when Ferdinand refused to fight, winter approached, the great cannons had not been brought and supplies ran short. These campaigns are taught as the opening of the long Ottoman–Habsburg struggle for mastery of Eastern and Central Europe.",
+   "themes": [
+    "heroism"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Mohaç is narrated as proof of overwhelming Ottoman military superiority, while the failed Vienna siege is explained entirely by circumstances — winter, supply shortages, the absence of heavy artillery, Ferdinand's refusal to give battle — rather than as a defeat. A boxed reading dwells on the panic the Ottoman advance caused in Europe: Turks seen as 'God's scourge', believed invincible, with some oppressed Christians said to prefer Turkish rule; European fear and fascination are presented as the measure of Ottoman power.",
+   "source": {
+    "title": "Tarih 10 (MEB Ortaöğretim Ders Kitabı) — Dünya Gücü Osmanlı (1453-1595) (I)",
+    "publisher": "MEB",
+    "year": 2023,
+    "grade": "10",
+    "url": "https://ogmmateryal.eba.gov.tr/panel/upload/pdf/l4ckw2eie3b.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  }
+ ]
+}

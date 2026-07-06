@@ -1,0 +1,58 @@
+# Shared Human Spirits — controlled theme vocabulary
+
+The heart of the project: the same spirits taught everywhere, through different stories.
+Every event record carries zero or more of these keys (`themes` field). Keep this list
+short and human — it grows only by evidence (see Growth protocol below), and every entry
+must be a spirit several countries actually teach.
+
+| key | spirit | examples of the same spirit, different stories |
+|---|---|---|
+| `heroism` | We worship heroes | Yamato Takeru · Heracles · Joan of Arc · Cuauhtémoc |
+| `sacrifice` | Dying for others is honored | 47 rōnin · Thermopylae · the Alamo · Adwa fighters |
+| `duty-rules` | Obeying duty/rules even unto death | Bushidō · Socrates drinking the hemlock · Roman discipline |
+| `refusing-gold` | Poets & sages who refuse wealth/power | Diogenes & Alexander · Saigyō leaving the court · Cincinnatus returning to his plow |
+| `looking-inward` | Philosophy that turns inside | Zen · Stoics · Sufism · Augustine |
+| `generosity` | Kindness and giving honored | hospitality codes (xenia, ḍiyāfa, omotenashi) |
+| `women-rising` | Women who stood up to lead | Himiko · Boudicca · Hatshepsut · Taytu Betul · Sor Juana · Rani Lakshmibai |
+| `inner-war` | Civil war suffered and overcome | Sengoku · US Civil War · Mexican Revolution · stásis in Greek poleis |
+| `unification` | Fragments made one nation | Meiji · Risorgimento · German unification · Menelik II |
+| `liberation` | Throwing off a foreign ruler | Greek 1821 · Mexican 1810 · Ethiopia vs. Italy · Indian independence |
+| `golden-age` | A remembered peak of art & thought | Heian · Periclean Athens · al-Andalus · Renaissance · Aksum |
+| `defeat-reckoning` | Defeat, occupation, humiliation remembered | post-1945 Japan · France 1940 · Ottoman partition |
+| `reform` | Choosing to remake yourselves | Meiji reforms · Atatürk · Reformation · Perestroika |
+| `power-hunger` | Bad people seeking power (the warning) | tyrants in every tradition; textbooks teach the cautionary tale |
+| `exploration` | Setting out into the unknown | Zheng He · Polynesian navigators · Magellan · Ibn Battuta |
+| `endurance` | Surviving catastrophe together | plagues, famines, earthquakes, atomic bombings |
+| `word-power` | The poem/story as national soul | Man'yōshū · Homer · Shahnameh · Divine Comedy · Kebra Nagast |
+| `justice-cry` | Standing against injustice at personal cost | prophets · Zola's J'accuse · civil-rights marchers |
+| `martyrdom` | A death that becomes a banner | Hidalgo · Yohannes IV · Hussein at Karbala |
+| `builders` | Pride in what hands built | pyramids · cathedrals · Great Wall · Lalibela · terraced fields |
+| `knowledge-quest` | Honoring those who sought to understand the world | Planck & Einstein (taught in Greek lyceum) · al-Biruni learning Sanskrit · decipherments of Brahmi and Linear B |
+| `art-soul` | Art and music as the nation's soul (beyond the written word) | Theofilos · impressionism · Theodorakis · ukiyo-e · Mexican muralists |
+| `uprooted` | The grief of expulsion and exile remembered | Asia Minor 1922 · Partition 1947 · Pontic Greeks · expulsions everywhere |
+| `never-again` | Horror remembered as a vow | Hiroshima · the Holocaust · WWI's ten million dead |
+| `one-earth` | Trying to build peace among nations (the readme's own phrase) | UN · League of Nations · EEC · Olympics · Non-Aligned Movement · Rio summit |
+| `critical-eye` | Teaching students to question sources and the powerful | NCERT reading the archive "against the grain" · Dales refuting Wheeler · Thucydides on his own city |
+| `common-life` | The dignity and history of ordinary people | Man'yōshū frontier guards · Mughal peasants · soldaderas · querns and drains |
+
+## Usage rules
+1. Tag the spirit **the textbook itself attaches** to the event, not the one we think fits.
+2. A theme is evidence of shared humanity only when sourced — quote or cite the passage when possible.
+3. When a country teaches a spirit through literature rather than history (common in Japan,
+   Greece, Iran, Ethiopia), record it as a `literature` subject event with `precision: "era"` or `"legendary"`.
+4. An empty `themes` array is fine — it is better than a forced tag.
+
+## Growth protocol (added 2026-06-13, after the first 172 events)
+The vocabulary is static per extraction run but grows between runs, by evidence:
+1. Extractors/auditors who meet a spirit with no key put a candidate in the optional
+   `themes_proposed` field (free-form kebab-case; not validated against this table).
+2. After each country lands, review: a candidate is **promoted** into this table when the
+   spirit appears in events from **at least two countries** (proposed, or latent in
+   empty-theme events). The validator picks up new rows automatically — it parses this table.
+3. After a promotion, run a backfill pass to retag earlier events that carried the spirit
+   without a key.
+4. Never rename or repurpose an existing key (ids are forever); deprecate by noting it here
+   and stopping new use.
+History: 2026-06-13 — added `knowledge-quest`, `art-soul`, `uprooted`, `never-again`,
+`one-earth`, `critical-eye`, `common-life`, justified by 44/172 events with empty themes
+clustering into these seven spirits across India and Greece.

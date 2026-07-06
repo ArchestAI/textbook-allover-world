@@ -1,0 +1,398 @@
+{
+ "_note": "文部科学省『高等学校学習指導要領（平成30年告示）解説 地理歴史編』第2章第5節「世界史探究」大項目Ｄ「諸地域の結合・変容」・Ｅ「地球世界の課題」・内容の取扱い（解説pp.315-349）, kind curriculum-standard; drafted by deepseek/deepseek-v4-flash, audited 2026-07-02 (subject corrected to world-history, alignment keys added, themes re-grounded, two events added to cover 大項目Ｅ).",
+ "events": [
+  {
+   "id": "jp-industrial-atlantic-revolutions",
+   "country": "JP",
+   "subject": "world-history",
+   "title": {
+    "en": "The Industrial Revolution and the Trans-Atlantic Revolutions",
+    "local": "産業革命と環大西洋革命"
+   },
+   "date": {
+    "start": 1760,
+    "end": 1848,
+    "precision": "decade",
+    "display": "c. 1760–1848"
+   },
+   "location": [
+    "Western Europe",
+    "the Americas"
+   ],
+   "actors": [],
+   "summary_as_taught": "Here the course's modern arc begins: students are to understand structurally how the nation-state and modern democratic society were formed — on the basis of the Industrial Revolution and the 'trans-Atlantic revolutions' taken together as one connected process, alongside liberalism, nationalism, and the course of the American Civil War. The standard sets this inside the nineteenth century's unification of the world, the moment when regions first came to hold close political and economic relations with one another. Throughout, teachers are directed to keep Japan's own movements in view and to touch on Japan's comparisons and relations with other countries.",
+   "quote": {
+    "text": "産業革命と環大西洋革命，自由主義とナショナリズム，南北戦争の展開などを基に，国民国家と近代民主主義社会の形成を構造的に理解すること。",
+    "translation_en": "On the basis of the Industrial Revolution and the trans-Atlantic revolutions, liberalism and nationalism, the course of the American Civil War, and so forth, to understand structurally the formation of the nation-state and of modern democratic society.",
+    "locator": "解説 p.319–320（知識事項ア（ｱ））"
+   },
+   "themes": [],
+   "emphasis": 4,
+   "framing_notes": "Source register: MEXT's official commentary (解説) on the 2018 Course of Study for 世界史探究 — prescriptive curriculum language (扱う 'shall treat', 気付くようにする 'bring students to notice'), stating what every Japanese advanced world-history classroom must cover; not a textbook's narrative voice. Distinctive framing: the American, French, and other revolutions of the age are not named individually in this passage — they are bundled as the 環大西洋革命 (trans-Atlantic revolutions) and paired with the Industrial Revolution as a single structural process producing the nation-state and modern democracy, where other lanes (GR/TR/ET) teach 'the French Revolution' as a chapter in its own right. Japan's own trajectory is ordered kept 'in view' for comparison across the whole unit.",
+   "alignment": {
+    "global_key": "industrial-revolution",
+    "also": [
+     "french-revolution"
+    ],
+    "wikidata": "Q2269"
+   },
+   "source": {
+    "title": "高等学校学習指導要領解説 地理歴史編 — 世界史探究（その2）諸地域の結合・変容と地球世界の課題 (pp. 315-349)",
+    "publisher": "文部科学省",
+    "year": 2018,
+    "grade": "高等学校",
+    "url": "https://www.mext.go.jp/content/20220802-mxt_kyoiku02-100002620_03.pdf",
+    "kind": "curriculum-standard"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "jp-nationalism-unification",
+   "country": "JP",
+   "subject": "world-history",
+   "title": {
+    "en": "Liberalism, Nationalism, and the Unifications of Italy and Germany",
+    "local": "自由主義とナショナリズム — イタリアとドイツの統一運動"
+   },
+   "date": {
+    "start": 1815,
+    "end": 1871,
+    "precision": "year",
+    "display": "1815–1871"
+   },
+   "location": [
+    "Europe",
+    "Italy",
+    "Germany"
+   ],
+   "actors": [
+    "Italy",
+    "Germany",
+    "Russia",
+    "Austria"
+   ],
+   "summary_as_taught": "Liberalism and nationalism are taught as forces that rose out of the resistance movements and reforms of the Napoleonic Wars and the backlash, region by region, against the Vienna system — then hardened into the unification movements of Italy and Germany, 'carried out by military force.' Students are also to notice the Vienna system's character as an international order, the emperor-led reforms in Russia and Austria and their limits, the first spread of socialist thought, and Romanticism as the great cultural current of the age. The through-line is the formation of nation-states in Europe.",
+   "quote": {
+    "text": "ナポレオン戦争中の抵抗運動や諸改革，ウィーン体制に対する各地での反発，その後に軍事力をもって展開されたイタリアとドイツの統一運動など，ヨーロッパで自由主義とナショナリズムが高まったことや国民国家が形成されたことを扱う。",
+    "translation_en": "It treats the resistance movements and reforms during the Napoleonic Wars, the backlash in various regions against the Vienna system, and the subsequent unification movements of Italy and Germany carried out by military force — the rise of liberalism and nationalism in Europe and the formation of nation-states.",
+    "locator": "解説 p.320"
+   },
+   "themes": [
+    "unification"
+   ],
+   "emphasis": 3,
+   "framing_notes": "Source register: curriculum-standard commentary — prescription of content, not narration; no individuals are named. Notable phrasing: the Italian and German unifications are to be taught as movements 'carried out by military force' (軍事力をもって展開された), an unusually blunt clause for this genre. Politics, ideology, and culture are prescribed together: the Vienna order, tsar- and emperor-led reform 'and its limits,' early socialism, and Romanticism in a single breath.",
+   "source": {
+    "title": "高等学校学習指導要領解説 地理歴史編 — 世界史探究（その2）諸地域の結合・変容と地球世界の課題 (pp. 315-349)",
+    "publisher": "文部科学省",
+    "year": 2018,
+    "grade": "高等学校",
+    "url": "https://www.mext.go.jp/content/20220802-mxt_kyoiku02-100002620_03.pdf",
+    "kind": "curriculum-standard"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "jp-us-civil-war",
+   "country": "JP",
+   "subject": "world-history",
+   "title": {
+    "en": "The American Civil War",
+    "local": "南北戦争の展開"
+   },
+   "date": {
+    "start": 1861,
+    "end": 1865,
+    "precision": "year",
+    "display": "1861–1865"
+   },
+   "location": [
+    "United States"
+   ],
+   "actors": [
+    "the North",
+    "the South",
+    "immigrants"
+   ],
+   "summary_as_taught": "The Civil War is taught as the deepening of a North–South conflict that had run since the era of independence, brought to the point of civil war by territorial expansion and the birth of new states. In this telling, what follows the guns matters as much as the war itself: Northern-led Reconstruction turned mass immigration and concentrated capital into an industrial leap, Britain suffered a cotton crisis while India's cotton boomed, and — students are to notice — while the United States rose, the countries of Latin America remained economically subordinated to the Euro-American capitalist powers even after their independence.",
+   "quote": {
+    "text": "独立期以来の南北の対立が領土拡張と新州誕生をきっかけに深刻化して内戦へ至ったこと",
+    "translation_en": "That the North–South conflict running since the era of independence deepened, with territorial expansion and the birth of new states as the trigger, until it came to civil war.",
+    "locator": "解説 p.321"
+   },
+   "themes": [
+    "inner-war"
+   ],
+   "emphasis": 3,
+   "framing_notes": "Source register: curriculum-standard — prescribed content, not a textbook page. The telling is economics-forward: the war's trigger is given as territorial expansion and new states, and its meaning is measured in labor, capital, and cotton (Britain's cotton crisis, India's boom, America's industrial takeoff); slavery and emancipation are not named in this passage. Distinctive pairing: the rise of the United States is taught in the same breath as Latin America's continued economic subordination to the Euro-American powers.",
+   "alignment": {
+    "wikidata": "Q8676"
+   },
+   "source": {
+    "title": "高等学校学習指導要領解説 地理歴史編 — 世界史探究（その2）諸地域の結合・変容と地球世界の課題 (pp. 315-349)",
+    "publisher": "文部科学省",
+    "year": 2018,
+    "grade": "高等学校",
+    "url": "https://www.mext.go.jp/content/20220802-mxt_kyoiku02-100002620_03.pdf",
+    "kind": "curriculum-standard"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "jp-global-migration-19c",
+   "country": "JP",
+   "subject": "world-history",
+   "title": {
+    "en": "The International Division of Labor and the Movement of Migrant Labor",
+    "local": "国際的な分業体制と労働力の移動"
+   },
+   "date": {
+    "start": 1800,
+    "end": 1900,
+    "precision": "century",
+    "display": "19th century"
+   },
+   "location": [
+    "Europe",
+    "the Americas",
+    "Oceania",
+    "East Asia",
+    "South Asia",
+    "Hawaii"
+   ],
+   "actors": [
+    "Western powers",
+    "European emigrants",
+    "Chinese and South Asian migrant laborers",
+    "Japanese emigrants to Hawaii and the United States"
+   ],
+   "summary_as_taught": "The world market is taught through the people it moved: as the Western powers advanced, Asia's traditional handicrafts and village economies were battered and drawn into an international division of labor centered on Europe; great streams of European emigrants crossed to the Americas and Oceania; and migrant laborers from China and South Asia were supplied in vast numbers to the world's labor market. Students are to notice that the powers' advance into Asia aimed at markets for industrial goods and sources of raw materials — and that within this worldwide movement of people, Japanese emigration to Hawaii and the United States began. The model inquiry turns to the migrants themselves: students read what life was like in the places migrants left, and consider why they went.",
+   "quote": {
+    "text": "この時期に多くの人々が労働の場を国外へ求めたのはなぜだろうか",
+    "translation_en": "Why, in this period, did so many people seek their place of labor outside their own country?",
+    "locator": "解説 p.323（学習例の問い）"
+   },
+   "themes": [],
+   "emphasis": 3,
+   "framing_notes": "Source register: curriculum-standard — the 解説's structural prose, plus one model classroom inquiry (問い) that supplies the unit's human turn: students are to read the migrants' places of origin and their motives for leaving. Distinctive: Japan appears here as an emigrant nation — the beginning of Japanese emigration to Hawaii and the United States is a mandated point of notice — placing Japanese departures inside the same world stream as Chinese and South Asian migrant labor and the European transatlantic migrations.",
+   "source": {
+    "title": "高等学校学習指導要領解説 地理歴史編 — 世界史探究（その2）諸地域の結合・変容と地球世界の課題 (pp. 315-349)",
+    "publisher": "文部科学省",
+    "year": 2018,
+    "grade": "高等学校",
+    "url": "https://www.mext.go.jp/content/20220802-mxt_kyoiku02-100002620_03.pdf",
+    "kind": "curriculum-standard"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "jp-wwi-end-of-empires",
+   "country": "JP",
+   "subject": "world-history",
+   "title": {
+    "en": "The First World War and the End of the 'Age of Empires'",
+    "local": "第一次世界大戦と「帝国の時代」の終止符"
+   },
+   "date": {
+    "start": 1914,
+    "end": 1918,
+    "precision": "year",
+    "display": "1914–1918"
+   },
+   "location": [
+    "Europe",
+    "Middle East",
+    "Asia-Pacific"
+   ],
+   "actors": [
+    "Germany",
+    "Austria-Hungary",
+    "Russia",
+    "Ottoman Empire",
+    "Soviet Union",
+    "United States",
+    "Japan",
+    "nationalist movements of China, India, Turkey, Egypt, and Southeast Asia"
+   ],
+   "summary_as_taught": "The First World War is taught as the event that 'put an end to the age of empires': four empires — German, Austro-Hungarian, Russian, Ottoman — vanished in it, and the Russian Revolution and the birth of the Soviet Union handed a new ideal and ideology to labor movements in the advanced countries and to the nationalist leaderships of Asia and Africa. Out of the war comes the Versailles-Washington order of collective security, disarmament, and peace treaties, with the League of Nations — the world's first international organization — and its specialized agencies, in which, students are to notice, Japan played a major role. The United States rises as the new industrial power that shaped the war's end, its mass-production, mass-consumption way of life spreading until mass society appears in Europe, America, and Japan alike, while nationalism gains a broad popular base in China, India, and Turkey and quickens in Egypt and Southeast Asia.",
+   "quote": {
+    "text": "大戦により四つの帝国（ドイツ，オーストリア・ハンガリー，ロシア，オスマン）が消滅して「帝国の時代」に終止符が打たれたこと",
+    "translation_en": "That the war extinguished four empires (the German, the Austro-Hungarian, the Russian, and the Ottoman), putting an end to the 'age of empires.'",
+    "locator": "解説 p.326"
+   },
+   "themes": [
+    "one-earth"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Source register: curriculum-standard commentary; the sweep is structural, with no named individuals. Distinctive: the war is defined by what it ended — the 'age of empires' — and the Russian Revolution is taught chiefly as a supplier of new ideas and ideology to labor movements and to Asian and African nationalism. Japan's mandated appearances in this passage are affirmative: a major role in the League of Nations and its specialized agencies, and membership in the emerging mass society; the destabilization of that same order by 'Germany, Italy, and Japan' is taken up in the following subunit's model inquiry.",
+   "alignment": {
+    "global_key": "wwi",
+    "wikidata": "Q361"
+   },
+   "source": {
+    "title": "高等学校学習指導要領解説 地理歴史編 — 世界史探究（その2）諸地域の結合・変容と地球世界の課題 (pp. 315-349)",
+    "publisher": "文部科学省",
+    "year": 2018,
+    "grade": "高等学校",
+    "url": "https://www.mext.go.jp/content/20220802-mxt_kyoiku02-100002620_03.pdf",
+    "kind": "curriculum-standard"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "jp-wwii-nuclear-devastation",
+   "country": "JP",
+   "subject": "world-history",
+   "title": {
+    "en": "The Second World War: Immense Sacrifice, Nuclear Devastation, and the Postwar Order",
+    "local": "第二次世界大戦の展開と大戦後の国際秩序"
+   },
+   "date": {
+    "start": 1939,
+    "end": 1945,
+    "precision": "year",
+    "display": "1939–1945"
+   },
+   "location": [
+    "Europe",
+    "Asia",
+    "Pacific"
+   ],
+   "actors": [
+    "United States",
+    "United Kingdom",
+    "Soviet Union",
+    "the Allied powers",
+    "civilians"
+   ],
+   "summary_as_taught": "The Second World War receives the unit's most insistent prescription: teachers are to fix students' attention on the war's expansion and the widening of its battlefields and on 'the enormous damage wrought by nuclear weapons,' to bring them to understand that the very character of this war produced immense sacrifice including great numbers of civilians, and to have them notice the composite, complex nature the war possessed. From the devastation the standard moves directly to what was built on it: the Allied coalition of the United States, Britain, and the Soviet Union and the political road to war's end, then the creation of a new US-led international political and economic order — the United Nations and the Bretton Woods system — carrying the Universal Declaration of Human Rights, the current toward outlawing war, and the accelerating principle of national self-determination.",
+   "quote": {
+    "text": "第二次世界大戦については，戦争の拡大と戦場の広域化，核兵器がもたらした甚大な被害などに着目させ，戦争の様相が多数の民間人を含む膨大な犠牲をもたらしたことを理解させ",
+    "translation_en": "As for the Second World War, have students attend to the war's expansion and the widening of its battlefields and to the enormous damage wrought by nuclear weapons, and have them understand that the aspect the war took brought immense sacrifice, including great numbers of civilians.",
+    "locator": "解説 p.331"
+   },
+   "themes": [
+    "never-again",
+    "one-earth"
+   ],
+   "emphasis": 5,
+   "framing_notes": "Source register: curriculum-standard — the unit's most heavily prescribed passage, three directive verbs in one sentence (着目させ・理解させ・気付かせる); this is what is required of every classroom, not a textbook's telling. Divergence-watch, descriptive: nuclear devastation and mass civilian sacrifice are mandated as the focus, yet the passage names no city, no attacker, and no theater — where the GR/TR/ET/MX lanes pause their WWII chapters at a named Hiroshima, here the bomb's damage is a prescribed lens without a proper noun. Japan's own war in Asia is not separately prescribed in this passage either; Japan appears earlier among the depression-era powers (Italy, Germany, Japan) whose course destabilized the Versailles-Washington order, and the war itself is to be understood through its 'composite and complex character' (複合的で複雑な性格). The arc bends from devastation straight to the UN, the Universal Declaration of Human Rights, and the outlawing of war — catastrophe taught as the ground of the postwar order.",
+   "alignment": {
+    "global_key": "wwii",
+    "also": [
+     "atomic-bombings"
+    ],
+    "wikidata": "Q362"
+   },
+   "source": {
+    "title": "高等学校学習指導要領解説 地理歴史編 — 世界史探究（その2）諸地域の結合・変容と地球世界の課題 (pp. 315-349)",
+    "publisher": "文部科学省",
+    "year": 2018,
+    "grade": "高等学校",
+    "url": "https://www.mext.go.jp/content/20220802-mxt_kyoiku02-100002620_03.pdf",
+    "kind": "curriculum-standard"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "jp-cold-war-peace-seeking",
+   "country": "JP",
+   "subject": "world-history",
+   "title": {
+    "en": "The Cold War, International Organizations, and the Search for Peace",
+    "local": "国際機構の形成と平和への模索 — 冷戦の展開と終結"
+   },
+   "date": {
+    "start": 1945,
+    "end": 1991,
+    "precision": "era",
+    "display": "1945–1991 and the post-Cold War decades"
+   },
+   "location": [
+    "Europe",
+    "East Asia",
+    "worldwide"
+   ],
+   "actors": [
+    "United Nations",
+    "United States",
+    "Soviet Union",
+    "third world and non-aligned nations",
+    "citizens' protest movements",
+    "European Union"
+   ],
+   "summary_as_taught": "The Cold War enters this course as a problem of peace: the United Nations' collective security was stronger than the League's — it could authorize force — yet the five great powers' vetoes shackled it under the Cold War, so conflict resolution passed to military alliances and other bodies while American and Soviet nuclear arsenals grew and the weapons spread to Britain, France, and the world. Students trace the third world's calls for peaceful coexistence (the Asian-African Conference, the non-aligned summits), the Partial Test Ban Treaty after the Cuban crisis, citizens' protests against the Vietnam War and the Soviet invasion of Afghanistan, and then the ending — Malta, German unification — followed not by quiet but by frequent regional conflicts, from the Gulf War and former Yugoslavia to Palestine and Iraq, and a rising emphasis on 'human security' to prevent conflict before it begins. Over the whole subunit stands one instruction: bring students to notice the diverse actors who aim at a peaceful and democratic world.",
+   "quote": {
+    "text": "平和で民主的な世界を目指す多様な行動主体に気付くようにすること",
+    "translation_en": "Bring students to notice the diverse actors who aim at a peaceful and democratic world.",
+    "locator": "解説 p.334（内容の取扱い）"
+   },
+   "themes": [
+    "one-earth"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Source register: curriculum-standard for the course's capstone division, 大項目Ｅ「地球世界の課題」 (Problems of the Global World). Distinctive: the Cold War is organized not around superpower rivalry but around conflict resolution and its machinery — the veto-bound UN, arms control after Cuba, citizens' protest, and post-Cold War interventions up to 'human security' and the EU's refugee dilemmas — under an explicit instruction to notice the diverse actors seeking a peaceful, democratic world. Alignment-watch: Greece teaches the Cold War from inside it (the Truman Doctrine aimed at Greece itself) and Ethiopia as a superpower chessboard; Japan's standard teaches it as the world's long search for institutions of peace.",
+   "alignment": {
+    "global_key": "cold-war",
+    "wikidata": "Q8683"
+   },
+   "source": {
+    "title": "高等学校学習指導要領解説 地理歴史編 — 世界史探究（その2）諸地域の結合・変容と地球世界の課題 (pp. 315-349)",
+    "publisher": "文部科学省",
+    "year": 2018,
+    "grade": "高等学校",
+    "url": "https://www.mext.go.jp/content/20220802-mxt_kyoiku02-100002620_03.pdf",
+    "kind": "curriculum-standard"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "jp-asia-africa-independence",
+   "country": "JP",
+   "subject": "world-history",
+   "title": {
+    "en": "The Independence of Asian and African Nations and the Turn to Regional Solidarity",
+    "local": "アジア・アフリカ諸国の独立と地域連携の動き"
+   },
+   "date": {
+    "start": 1945,
+    "end": 1969,
+    "precision": "decade",
+    "display": "1945–1960s"
+   },
+   "location": [
+    "South Asia",
+    "Southeast Asia",
+    "East Asia",
+    "Africa",
+    "Middle East"
+   ],
+   "actors": [
+    "Asian and African nations",
+    "Organisation of African Unity (OAU)",
+    "ASEAN",
+    "great powers and former colonial rulers"
+   ],
+   "summary_as_taught": "Decolonization is taught as a wave: independence movements spread stage by stage from Asia to Africa in the 1950s, and by the 1960s the great majority of Asian and African colonies had achieved independence, giving rise to regional bonds — the OAU, ASEAN — that took on security and economic roles of their own. The standard frames this as the harbinger of a new world: the old international order of powers and their colonies and dependencies giving way to an order of many sovereign nation-states, with most of the new countries moving, even under American and Soviet intervention, toward a 'third world' belonging to neither camp. It keeps a sober second register too: in the newly independent states, conflicts such as the successive Middle East wars broke out, drawing in the great powers and former colonial rulers, and their resolution became a great problem.",
+   "quote": {
+    "text": "1950 年代になって独立運動がアジアからアフリカへと段階的に波及し，1960 年代にはアジア・アフリカ諸国の植民地の大半が独立を達成したこと",
+    "translation_en": "That in the 1950s the independence movements spread step by step from Asia to Africa, and that in the 1960s the great majority of the colonies of the Asian and African nations achieved independence.",
+    "locator": "解説 p.334"
+   },
+   "themes": [
+    "liberation"
+   ],
+   "emphasis": 3,
+   "framing_notes": "Source register: curriculum-standard, within 大項目Ｅ「地球世界の課題」; the preceding 大項目Ｄ hands off to it explicitly ('independence of Asian and African countries after the San Francisco Peace Treaty is treated in Ｅ(1)'). Independence is taught as achievement — a stepwise wave with regional organizations (OAU, ASEAN) as its mature fruit — and as world-order transformation: the birth of a sovereign-nation-state order and of a 'third world' outside both Cold War camps. The passage's sober counterweight is mandated notice of post-independence conflicts, above all the Middle East wars, drawing intervention by great powers and former metropoles. Japan is not an actor in this passage.",
+   "source": {
+    "title": "高等学校学習指導要領解説 地理歴史編 — 世界史探究（その2）諸地域の結合・変容と地球世界の課題 (pp. 315-349)",
+    "publisher": "文部科学省",
+    "year": 2018,
+    "grade": "高等学校",
+    "url": "https://www.mext.go.jp/content/20220802-mxt_kyoiku02-100002620_03.pdf",
+    "kind": "curriculum-standard"
+   },
+   "status": "verified"
+  }
+ ]
+}

@@ -1,0 +1,276 @@
+{
+ "_note": "LLM draft; auditor must FIX OR DROP flagged quotes: ir-parliament-bombardment: quote.text is NOT verbatim in the source — copy it exactly or drop the quote; ir-tabriz-resistance: quote.text is NOT verbatim in the source — copy it exactly or drop the quote; ir-ww1-outbreak: quote.text is NOT verbatim in the source — copy it exactly or drop the quote",
+ "events": [
+  {
+   "id": "ir-migration-protests",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "The Minor and Major Migrations (1905-1906)",
+    "local": "مهاجرت صغریٰ و مهاجرت کبریٰ"
+   },
+   "date": {
+    "start": 1905,
+    "end": 1906,
+    "precision": "year",
+    "display": "1905-1906"
+   },
+   "location": [
+    "Tehran",
+    "Shahr-e Rey (Hazrat-e Abdolazim shrine)",
+    "Qom",
+    "British embassy in Tehran"
+   ],
+   "actors": [
+    "Ayatollah Seyyed Mohammad Tabatabai",
+    "Ayatollah Seyyed Abdollah Behbahani",
+    "Ain od-Dowleh (prime minister)",
+    "Mozaffar ad-Din Shah",
+    "the people of Tehran"
+   ],
+   "summary_as_taught": "The first spark of the Constitutional Revolution was the arrest of a cleric over sugar prices, but the movement grew through two key migrations. In the first (Minor Migration, 1905), clerics and merchants took sanctuary at the shrine of Hazrat-e Abdolazim, demanding a 'house of justice' and Islamic law. The government promised reforms but reneged. In the second (Major Migration, 1906), after a student was killed, the clerics moved to Qom and many protestors gathered at the British embassy, which supported them for its own ends. Eventually, Mozaffar ad-Din Shah was forced to dismiss the prime minister and issue the decree for a parliament.",
+   "quote": {
+    "text": "این مهاجرت، اوّلین مرحلهٔ اتحاد نیروهای ضدّ استبداد بود.",
+    "translation_en": "This migration was the first stage of the unity of anti-despotism forces.",
+    "locator": "p. 67"
+   },
+   "themes": [
+    "liberation",
+    "justice-cry"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter presents these migrations as a unified, righteous movement against despotism, led by the ulama. It notes the British embassy's support but warns that it was driven by colonial interests, reminding readers of the lesson of the Tobacco Protest.",
+   "source": {
+    "title": "تاریخ (۳) ایران و جهان معاصر (پایه دوازدهم) — unit ir-tarikh3-mashrute-jang-jahani-aval (pp. 76-94)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی",
+    "year": 2026,
+    "grade": "12",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "extracted"
+  },
+  {
+   "id": "ir-parliament-established",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "Victory and Establishment of the National Consultative Assembly",
+    "local": "پیروزی نهضت و تشکیل مجلس شورای ملّی"
+   },
+   "date": {
+    "start": 1906,
+    "precision": "year",
+    "display": "1906 (Mordad 1285)"
+   },
+   "location": [
+    "Tehran"
+   ],
+   "actors": [
+    "Mozaffar ad-Din Shah",
+    "the people",
+    "the ulama"
+   ],
+   "summary_as_taught": "After the major migration and the shah's capitulation, the National Consultative Assembly was formed on Mordad 28, 1285 (August 1906). A constitutional law was written and signed by the shah, who died ten days later. The chapter frames this as a triumph: a nation emerging from centuries of despotism to a government based on law.",
+   "quote": {
+    "text": "شهر چراغانی و جشن شادی به پا شد",
+    "translation_en": "The city was illuminated and a celebration of joy was held.",
+    "locator": "p. 68"
+   },
+   "themes": [
+    "reform",
+    "liberation"
+   ],
+   "emphasis": 5,
+   "framing_notes": "This is presented as a joyful popular victory. The chapter emphasizes that the constitution was written hastily and that the shah's acceptance was forced, setting up later conflicts.",
+   "source": {
+    "title": "تاریخ (۳) ایران و جهان معاصر (پایه دوازدهم) — unit ir-tarikh3-mashrute-jang-jahani-aval (pp. 76-94)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی",
+    "year": 2026,
+    "grade": "12",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "extracted"
+  },
+  {
+   "id": "ir-parliament-bombardment",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "Bombardment of the Parliament and the Lesser Despotism",
+    "local": "به توپ بستن مجلس و استبداد صغیر"
+   },
+   "date": {
+    "start": 1908,
+    "precision": "year",
+    "display": "1908 (Tir 1287)"
+   },
+   "location": [
+    "Tehran"
+   ],
+   "actors": [
+    "Mohammad Ali Shah",
+    "Colonel Liakhov (Russian Cossack commander)",
+    "Sheikh Fazlollah Nouri (initially a constitutionalist)",
+    "the constitutionalists"
+   ],
+   "summary_as_taught": "Mohammad Ali Shah, who opposed the constitution, conspired with Russia. He ordered the Cossack forces under Liakhov to attack the parliament building. It was bombarded and destroyed. Many leaders were arrested, and the pro-constitutionalist clerics and journalists Seyyed Jamal al-Din Va'ez, Malek al-Motekallemin, and Mirza Jahangir Khan Sur-e Esrafil were executed. This began a period of 'Lesser Despotism' lasting about a year.",
+   "quote": {
+    "text": "میرزا جهانگیرخان صوراسرافیل، ملک‌المتکلّمین و سیّد‌جمال‌الدین واعظ اعدام شدند.",
+    "translation_en": "Mirza Jahangir Khan Sur-e Esrafil, Malek al-Motekallemin, and Seyyed Jamal al-Din Va'ez were executed.",
+    "locator": "p. 72"
+   },
+   "themes": [
+    "power-hunger",
+    "martyrdom"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter highlights the brutality of the shah and the role of Russia. It notes that the British remained silent. The executions are presented as martyrdoms for the constitutional cause.",
+   "source": {
+    "title": "تاریخ (۳) ایران و جهان معاصر (پایه دوازدهم) — unit ir-tarikh3-mashrute-jang-jahani-aval (pp. 76-94)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی",
+    "year": 2026,
+    "grade": "12",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "extracted"
+  },
+  {
+   "id": "ir-tabriz-resistance",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "The Resistance of Tabriz (Sattar Khan and Baqir Khan)",
+    "local": "مقاومت تبریز (ستارخان و باقرخان)"
+   },
+   "date": {
+    "start": 1908,
+    "end": 1909,
+    "precision": "year",
+    "display": "1908-1909 (nine months)"
+   },
+   "location": [
+    "Tabriz"
+   ],
+   "actors": [
+    "Sattar Khan",
+    "Baqir Khan",
+    "the people of Tabriz",
+    "Akhund Molla Mohammad Kazem Khorasani (spiritual support)"
+   ],
+   "summary_as_taught": "After the parliament was bombarded, Tabriz became the center of armed resistance. Led by Sattar Khan and Baqir Khan, the fighters held out for over nine months against the shah's forces and Russian-backed troops. The chapter emphasizes that they were sustained by the support of the leading marja' in Najaf, Akhund Khorasani, who declared the cause a religious duty.",
+   "quote": {
+    "text": "تبریز آغازگرِ مقاومت در این دوره بود و دو تن از مجاهدان نام‌آور آن خطّه به نام‌های ستارخان و باقرخان، بیش از نُه ماه در برابر دشمنان مشروطه مقاومت کردند.",
+    "translation_en": "Tabriz was the initiator of resistance in this period, and two famous fighters of that region, named Sattar Khan and Baqir Khan, resisted the enemies of the constitution for more than nine months.",
+    "locator": "p. 73"
+   },
+   "themes": [
+    "heroism",
+    "sacrifice"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter glorifies this resistance as a noble defense of the constitution. The roles of the ulama in Najaf are stressed as crucial moral support. The mention of Russian and British policies is framed as hostile to the people's will.",
+   "source": {
+    "title": "تاریخ (۳) ایران و جهان معاصر (پایه دوازدهم) — unit ir-tarikh3-mashrute-jang-jahani-aval (pp. 76-94)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی",
+    "year": 2026,
+    "grade": "12",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "extracted"
+  },
+  {
+   "id": "ir-nouri-execution",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "The Martyrdom of Sheikh Fazlollah Nouri",
+    "local": "شهادت شیخ فضل‌اللّه نوری"
+   },
+   "date": {
+    "start": 1909,
+    "precision": "year",
+    "display": "1909"
+   },
+   "location": [
+    "Tehran"
+   ],
+   "actors": [
+    "Sheikh Fazlollah Nouri",
+    "Yeprem Khan (Armenian commander)",
+    "the constitutionalist government"
+   ],
+   "summary_as_taught": "Sheikh Fazlollah Nouri, a leading cleric who had initially supported the constitution but later opposed its Western-inspired direction, advocating instead for a 'Sharia-based constitution' (Mashruteh-ye Mashru'eh), was arrested and executed by the constitutionalist government after a show trial. He refused offers of foreign protection, stating he would rather die a hundred times than seek refuge with non-Muslims. The chapter portrays him as a martyr and his death as a tragic act of ingratitude by the constitutionalists, instigated by foreign influence.",
+   "quote": {
+    "text": "من راضی هستم که صد مرتبه زنده شوم و کشته شوم امّا پناهنده به اجنبی نشوم",
+    "translation_en": "I am willing to live and die a hundred times but not seek refuge with a foreigner.",
+    "locator": "p. 75"
+   },
+   "themes": [
+    "martyrdom",
+    "sacrifice"
+   ],
+   "emphasis": 5,
+   "framing_notes": "This is the emotional peak of the chapter. Sheikh Fazlollah is presented as a principled cleric who opposed the secular drift of the revolution and paid with his life. The chapter suggests that his execution was a tool of foreign powers to eliminate opposition. The quote rejecting foreign protection is highlighted as evidence of his piety and nationalism.",
+   "source": {
+    "title": "تاریخ (۳) ایران و جهان معاصر (پایه دوازدهم) — unit ir-tarikh3-mashrute-jang-jahani-aval (pp. 76-94)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی",
+    "year": 2026,
+    "grade": "12",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "extracted"
+  },
+  {
+   "id": "ir-ww1-outbreak",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "World War I: Causes and Outbreak",
+    "local": "جنگ جهانی اول: علل و شروع"
+   },
+   "date": {
+    "start": 1914,
+    "end": 1918,
+    "precision": "year",
+    "display": "1914-1918"
+   },
+   "location": [
+    "Europe",
+    "Balkans",
+    "Middle East"
+   ],
+   "actors": [
+    "Germany",
+    "Austria-Hungary",
+    "Serbia",
+    "Russia",
+    "France",
+    "Britain",
+    "Ottoman Empire"
+   ],
+   "summary_as_taught": "The chapter explains the main causes of World War I: the arms race, imperial rivalries, nationalism in the Balkans, and the alliance systems (Triple Alliance vs Triple Entente). The immediate trigger was the assassination of Archduke Franz Ferdinand of Austria by a Serbian nationalist in Sarajevo. The war quickly engulfed Europe and the Middle East, involving the Ottoman Empire and thus affecting Iran directly.",
+   "quote": {
+    "text": "اتفاقی که در روز ٢٨ ژوئن ١٩١۴ افتاد، بهانه آغاز جنگ را فراهم آورد؛ آنها توسط یک صربِ ملی‌گرای متعصب کشته شدند.",
+    "translation_en": "The event that occurred on June 28, 1914, provided the pretext for the start of the war; they were killed by a fanatical Serbian nationalist.",
+    "locator": "p. 84"
+   },
+   "themes": [],
+   "emphasis": 3,
+   "framing_notes": "The chapter presents a standard overview of WWI causes, emphasizing the role of imperialism and nationalism. It notes that Iran was occupied by Russia and Britain during the war, but this is covered in the next lesson. The tone is factual, without the emotional engagement of the constitutional events.",
+   "source": {
+    "title": "تاریخ (۳) ایران و جهان معاصر (پایه دوازدهم) — unit ir-tarikh3-mashrute-jang-jahani-aval (pp. 76-94)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی",
+    "year": 2026,
+    "grade": "12",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "extracted"
+  }
+ ]
+}

@@ -1,0 +1,262 @@
+{
+ "_note": "LLM-DRAFT extraction by deepseek/deepseek-v4-flash; mechanically validated (quotes verbatim, vocab, schema). PENDING semantic audit before status 'verified'.",
+ "extractor": {
+  "provider": "deepseek",
+  "model": "deepseek-v4-flash",
+  "attempts": [
+   {
+    "round": 0,
+    "usage": {
+     "prompt_tokens": 17643,
+     "completion_tokens": 2911,
+     "total_tokens": 20554,
+     "prompt_tokens_details": {
+      "cached_tokens": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 363
+     },
+     "prompt_cache_hit_tokens": 0,
+     "prompt_cache_miss_tokens": 17643
+    },
+    "secs": 29.5,
+    "problems": [
+     "in-harappan-civilisation: id already exists in the corpus — pick another slug",
+     "in-mohenjodaro-planned-city: id already exists in the corpus — pick another slug",
+     "in-harappan-discovery: id already exists in the corpus — pick another slug"
+    ]
+   },
+   {
+    "round": 1,
+    "usage": {
+     "prompt_tokens": 17718,
+     "completion_tokens": 3187,
+     "total_tokens": 20905,
+     "prompt_tokens_details": {
+      "cached_tokens": 17536
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 610
+     },
+     "prompt_cache_hit_tokens": 17536,
+     "prompt_cache_miss_tokens": 182
+    },
+    "secs": 32.1,
+    "problems": []
+   }
+  ]
+ },
+ "events": [
+  {
+   "id": "in-harappan-subsistence",
+   "country": "IN",
+   "subject": "national-history",
+   "title": {
+    "en": "Subsistence and Agriculture in the Harappan Civilisation",
+    "local": "हड़प्पा सभ्यता में निर्वाह और कृषि"
+   },
+   "date": {
+    "start": -2600,
+    "end": -1900,
+    "precision": "era",
+    "display": "c. 2600–1900 BCE (Mature Harappan)"
+   },
+   "location": [
+    "Harappan sites across Indus and Saraswati basins, including Gujarat, Haryana, Rajasthan"
+   ],
+   "actors": [
+    "Harappan farmers",
+    "archaeo-botanists",
+    "archaeo-zoologists"
+   ],
+   "summary_as_taught": "The Harappans ate a wide variety of plant and animal products, including wheat, barley, lentils, chickpeas, sesame, millets, and rice, as well as cattle, sheep, goat, buffalo, pig, fish, and fowl. Archaeologists reconstruct these practices from charred grains and animal bones. Evidence of ploughing comes from a ploughed field at Kalibangan and terracotta models of ploughs. Irrigation was likely needed, with traces of canals at Shortughai and reservoirs at Dholavira.",
+   "quote": {
+    "text": "The field had two sets of furrows at right angles to each other, suggesting that two different crops were grown together.",
+    "locator": "p. 3"
+   },
+   "themes": [
+    "endurance"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The textbook emphasizes the scientific reconstruction of diet and agriculture through archaeological methods, presenting the Harappans as a resourceful people who adapted to semi-arid conditions. The mention of a ploughed field shows early agricultural sophistication.",
+   "source": {
+    "title": "Themes in Indian History Part I, Theme One: Bricks, Beads and Bones (pp. 1–27)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XII",
+    "url": "https://ncert.nic.in/textbook/pdf/lehs101.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "extracted"
+  },
+  {
+   "id": "in-harappan-craft-beads",
+   "country": "IN",
+   "subject": "national-history",
+   "title": {
+    "en": "Craft Production: Bead-making at Chanhudaro and Beyond",
+    "local": "शिल्प उत्पादन: चान्हूदड़ो और अन्य स्थानों पर मनका निर्माण"
+   },
+   "date": {
+    "start": -2600,
+    "end": -1900,
+    "precision": "era",
+    "display": "c. 2600–1900 BCE"
+   },
+   "location": [
+    "Chanhudaro",
+    "Lothal",
+    "Nageshwar",
+    "Balakot",
+    "Mohenjodaro",
+    "Harappa"
+   ],
+   "actors": [
+    "Harappan craftspersons",
+    "bead-makers",
+    "shell-workers"
+   ],
+   "summary_as_taught": "Chanhudaro was a tiny settlement almost exclusively devoted to craft production, including bead-making, shell-cutting, and metal-working. Beads were made from a variety of materials: carnelian, jasper, crystal, quartz, steatite, copper, bronze, gold, shell, faience, and terracotta. Techniques varied by material; carnelian was fired to achieve its red colour. Specialized drills have been found at Chanhudaro, Lothal, and Dholavira. Waste material is a key indicator of craft centres.",
+   "quote": {
+    "text": "This is a tiny settlement (less than 7 hectares) as compared to Mohenjodaro (125 hectares), almost exclusively devoted to craft production, including bead-making, shell-cutting, metal-working, seal-making and weight-making.",
+    "locator": "p. 10"
+   },
+   "themes": [
+    "builders"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The chapter highlights the specialization and sophistication of Harappan crafts, with detailed descriptions of materials and techniques. It shows how archaeologists identify production centres through waste and tools.",
+   "source": {
+    "title": "Themes in Indian History Part I, Theme One: Bricks, Beads and Bones (pp. 10–12)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XII",
+    "url": "https://ncert.nic.in/textbook/pdf/lehs101.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "extracted"
+  },
+  {
+   "id": "in-harappan-seals-script-weights",
+   "country": "IN",
+   "subject": "national-history",
+   "title": {
+    "en": "Seals, Script, and Weights: Tools of Exchange and Administration",
+    "local": "मुहरें, लिपि और बाट: विनिमय और प्रशासन के उपकरण"
+   },
+   "date": {
+    "start": -2600,
+    "end": -1900,
+    "precision": "era",
+    "display": "c. 2600–1900 BCE"
+   },
+   "location": [
+    "Harappan settlements, with seals found in Mesopotamia"
+   ],
+   "actors": [
+    "Harappan merchants",
+    "seal-engravers",
+    "scribes"
+   ],
+   "summary_as_taught": "Seals were used to mark goods for long-distance trade, with impressions on wet clay to ensure tamper-proof packaging. The Harappan script remains undeciphered, but it had 375-400 signs and was written right to left. Weights followed a binary-decimal system, with smaller ones for jewellery and beads. The uniformity of seals, weights, and bricks across the region suggests a strong administrative system.",
+   "quote": {
+    "text": "Although the script remains undeciphered to date, it was evidently not alphabetical (where each sign stands for a vowel or a consonant) as it has just too many signs – somewhere between 375 and 400.",
+    "locator": "p. 15"
+   },
+   "themes": [
+    "exploration"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The textbook presents the script as an enigmatic but sophisticated system, emphasizing the practical uses of seals and weights in trade. It also notes the possibility of widespread literacy based on the variety of inscribed objects.",
+   "source": {
+    "title": "Themes in Indian History Part I, Theme One: Bricks, Beads and Bones (pp. 15–16)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XII",
+    "url": "https://ncert.nic.in/textbook/pdf/lehs101.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "extracted"
+  },
+  {
+   "id": "in-harappan-great-bath",
+   "country": "IN",
+   "subject": "national-history",
+   "title": {
+    "en": "The Great Bath: A Ritual Structure at Mohenjodaro",
+    "local": "महान स्नानागार: मोहनजोदड़ो में एक अनुष्ठानिक संरचना"
+   },
+   "date": {
+    "start": -2600,
+    "end": -1900,
+    "precision": "era",
+    "display": "c. 2600–1900 BCE"
+   },
+   "location": [
+    "Mohenjodaro, Citadel"
+   ],
+   "actors": [
+    "Harappan builders",
+    "ritual bathers"
+   ],
+   "summary_as_taught": "The Great Bath is a large rectangular tank in the Citadel, made watertight with bricks and gypsum mortar, with steps on north and south leading into it. Nearby is a smaller building with eight bathrooms. The uniqueness of the structure and its location suggest it was used for a special ritual bath. The tank's drain and well indicate careful planning.",
+   "quote": {
+    "text": "The uniqueness of the structure, as well as the context in which it was found (the Citadel, with several distinctive buildings), has led scholars to suggest that it was meant for some kind of a special ritual bath.",
+    "locator": "p. 8"
+   },
+   "themes": [
+    "builders"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter presents the Great Bath as a remarkable feat of engineering and a possible religious structure, but it does not confirm its purpose. It reflects the textbook's approach of presenting interpretations based on archaeological context.",
+   "source": {
+    "title": "Themes in Indian History Part I, Theme One: Bricks, Beads and Bones (pp. 8–9)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XII",
+    "url": "https://ncert.nic.in/textbook/pdf/lehs101.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "extracted"
+  },
+  {
+   "id": "in-harappan-authority-democracy",
+   "country": "IN",
+   "subject": "national-history",
+   "title": {
+    "en": "Debating Ancient Authority: Did Harappan Society Have Rulers?",
+    "local": "प्राचीन सत्ता पर बहस: क्या हड़प्पा समाज में शासक थे?"
+   },
+   "date": {
+    "start": -2600,
+    "end": -1900,
+    "precision": "era",
+    "display": "c. 2600–1900 BCE"
+   },
+   "location": [
+    "Mohenjodaro, Harappa, and other Harappan settlements"
+   ],
+   "actors": [
+    "Harappan people",
+    "archaeologists (Wheeler, Dales, etc.)"
+   ],
+   "summary_as_taught": "Archaeologists debate whether Harappan society had rulers. Some argue it had no rulers and everyone was equal; others suggest multiple rulers or a single state. The textbook notes the 'priest-king' statue and large buildings, but also says 'some archaeologists are of the opinion that Harappan society had no rulers'. It introduces the possibility that the Harappans practiced 'some sort of democratic system', citing the uniformity of artefacts and planned settlements.",
+   "quote": {
+    "text": "Some archaeologists are of the opinion that Harappan society had no rulers, and that everybody enjoyed equal status.",
+    "locator": "p. 16"
+   },
+   "themes": [],
+   "emphasis": 3,
+   "framing_notes": "This is a notable framing: the textbook deliberately presents the absence of clear rulers as a positive possibility, using words like 'democratic system' and 'equal status'. This is a contrast to many ancient civilizations where kings are central. The chapter emphasizes that interpretations can change.",
+   "source": {
+    "title": "Themes in Indian History Part I, Theme One: Bricks, Beads and Bones (pp. 16–17)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XII",
+    "url": "https://ncert.nic.in/textbook/pdf/lehs101.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "extracted"
+  }
+ ]
+}

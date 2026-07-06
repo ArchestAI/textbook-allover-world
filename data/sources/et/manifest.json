@@ -1,0 +1,246 @@
+{
+  "country": "ET",
+  "notes": "Each grade's book has 9 curricular units (36 chapters total). To stay within the 24-extraction-unit budget, adjacent chapters were merged and oversized ones split, so extraction units are contiguous page spans that may start/end mid-chapter (boundaries snap to lesson/section starts where possible; '[page N]' markers preserved in unit files). Pedagogical apparatus (learning outcomes/competencies, activities, review questions, figure captions, running headers) stripped during text extraction; narrative and unit summaries kept. Grade 11 and 12 books revisit the Grade 9 and 10 syllabi respectively in greater depth.",
+  "sources": [
+    {
+      "id": "et-moe-history-grade-9",
+      "title": "History Student Textbook Grade 9",
+      "publisher": "Federal Democratic Republic of Ethiopia, Ministry of Education (with Hawassa University)",
+      "edition": "New curriculum, first published 2023 (© 2023 FDRE MoE; 'Final Submission' print, GEQIP-E)",
+      "grade": "Grade 9",
+      "subject": "national-history",
+      "language": "en",
+      "url": "https://elearn.moe.gov.et/storage/Text%20book%20new/History/19.%20History%20Grade%209%20Student%20TextBook%20%20Final%20Submission%20(1).pdf",
+      "mirror_used": "https://fetena.net/books_asset/books_26/collection/grade%209-history_fetena_net_bd0b.pdf",
+      "local_pdf": "data/sources/et/et-history-grade-9.pdf",
+      "pdf_pages": 219,
+      "license": "© FDRE Ministry of Education. Official PDFs freely distributed via elearn.moe.gov.et (GEQIP-E donor-funded program); formal text reserves all rights. We store extracted facts and short cited quotes only; see docs/prior-art.md §4.",
+      "acquisition_note": "MoE elearn server unreachable during acquisition (TLS resets); PDF obtained from fetena.net mirror of the same official file.",
+      "acquired": "2026-06-13",
+      "units": [
+        {
+          "slug": "et-g9-history-to-13th-c",
+          "title_en": "History, Human Evolution, Ancient World Civilizations, and Ethiopia and the Horn to the End of the 13th Century (Units 1-3)",
+          "file": "data/sources/et/chapters/et-g9-history-to-13th-c.txt",
+          "pdf_pages": "10-71",
+          "words": 12700
+        },
+        {
+          "slug": "et-g9-medieval-world-africa-to-1880s",
+          "title_en": "The Middle Ages and Early Modern World, Peoples and States of Africa to 1500, and Africa and the Outside World 1500-1880s (Units 4-6, start of 7)",
+          "file": "data/sources/et/chapters/et-g9-medieval-world-africa-to-1880s.txt",
+          "pdf_pages": "74-131",
+          "words": 11844
+        },
+        {
+          "slug": "et-g9-ethiopia-13th-to-17th-c",
+          "title_en": "States, Principalities, Population Movements and Interactions in Ethiopia, 13th to Mid-16th Century, and Political Processes to the Gondarine Era (Units 7-8)",
+          "file": "data/sources/et/chapters/et-g9-ethiopia-13th-to-17th-c.txt",
+          "pdf_pages": "132-173",
+          "words": 11919
+        },
+        {
+          "slug": "et-g9-gondar-zemene-mesafint-revolutions",
+          "title_en": "Ethiopia from the Gondarine Period to the Zemene Mesafint, and the Age of Revolutions 1750s-1815 (Units 8-9)",
+          "file": "data/sources/et/chapters/et-g9-gondar-zemene-mesafint-revolutions.txt",
+          "pdf_pages": "174-217",
+          "words": 12004
+        }
+      ]
+    },
+    {
+      "id": "et-moe-history-grade-10",
+      "title": "History Student Textbook Grade 10",
+      "publisher": "Federal Democratic Republic of Ethiopia, Ministry of Education (with Hawassa University)",
+      "edition": "New curriculum, first published August 2023 (© 2023 FDRE MoE, GEQIP-E; final version July 2022 typescript)",
+      "grade": "Grade 10",
+      "subject": "national-history",
+      "language": "en",
+      "url": "https://elearn.moe.gov.et/storage/Text%20book%20new/History/20_History_Grade_10_Students_TextBook_final_version_JULY_2022.pdf",
+      "mirror_used": "https://fetena.net/books_asset/books_27/collection/grade%2010-history_fetena_net_3957.pdf",
+      "local_pdf": "data/sources/et/et-history-grade-10.pdf",
+      "pdf_pages": 246,
+      "license": "© FDRE Ministry of Education. Official PDFs freely distributed via elearn.moe.gov.et (GEQIP-E donor-funded program); formal text reserves all rights. We store extracted facts and short cited quotes only; see docs/prior-art.md §4.",
+      "acquisition_note": "MoE elearn server unreachable during acquisition; PDF obtained from fetena.net mirror of the same official file.",
+      "acquired": "2026-06-13",
+      "units": [
+        {
+          "slug": "et-g10-capitalism-colonial-africa",
+          "title_en": "Development of Capitalism and Nationalism 1815-1914 and Africa and the Colonial Experience (Units 1-2, start of 3)",
+          "file": "data/sources/et/chapters/et-g10-capitalism-colonial-africa.txt",
+          "pdf_pages": "9-60",
+          "words": 10098
+        },
+        {
+          "slug": "et-g10-ethiopia-mid19c-1941-ww-era",
+          "title_en": "Social, Economic and Political Developments in Ethiopia, Mid-19th Century to 1941, and the Age of World Wars (Units 3-4)",
+          "file": "data/sources/et/chapters/et-g10-ethiopia-mid19c-1941-ww-era.txt",
+          "pdf_pages": "61-105",
+          "words": 9975
+        },
+        {
+          "slug": "et-g10-world-wars-global-since-1945",
+          "title_en": "Society and Politics in the Age of World Wars (continued) and Global and Regional Developments since 1945 (Units 4-5)",
+          "file": "data/sources/et/chapters/et-g10-world-wars-global-since-1945.txt",
+          "pdf_pages": "106-150",
+          "words": 9935
+        },
+        {
+          "slug": "et-g10-ethiopia-1941-1991-africa-since-1960",
+          "title_en": "Ethiopia: Internal Developments and External Influences 1941-1991, and Africa since 1960 (Units 6-7)",
+          "file": "data/sources/et/chapters/et-g10-ethiopia-1941-1991-africa-since-1960.txt",
+          "pdf_pages": "153-193",
+          "words": 9982
+        },
+        {
+          "slug": "et-g10-post-1991-ethiopia-heritages",
+          "title_en": "Africa since 1960 (end), Post-1991 Developments in Ethiopia, and Indigenous Knowledge and Heritages of Ethiopia (Units 7-9)",
+          "file": "data/sources/et/chapters/et-g10-post-1991-ethiopia-heritages.txt",
+          "pdf_pages": "194-238",
+          "words": 9953
+        }
+      ]
+    },
+    {
+      "id": "et-moe-history-grade-11",
+      "title": "History Student Textbook Grade 11",
+      "publisher": "Federal Democratic Republic of Ethiopia, Ministry of Education (with Hawassa University)",
+      "edition": "New curriculum, 2023 web edition (G11-History-STB-2023-web)",
+      "grade": "Grade 11",
+      "subject": "national-history",
+      "language": "en",
+      "url": "https://elearn.moe.gov.et/storage/2023%20Text%20books/G11-History-STB-2023-web.pdf",
+      "mirror_used": "https://fetena.net/books_asset/books_28/collection/grade%2011-history_fetena_net_2728.pdf",
+      "local_pdf": "data/sources/et/et-history-grade-11.pdf",
+      "pdf_pages": 270,
+      "license": "© FDRE Ministry of Education. Official PDFs freely distributed via elearn.moe.gov.et (GEQIP-E donor-funded program); formal text reserves all rights. We store extracted facts and short cited quotes only; see docs/prior-art.md §4.",
+      "acquisition_note": "MoE elearn server unreachable during acquisition; PDF obtained from fetena.net mirror of the same official file.",
+      "acquired": "2026-06-13",
+      "units": [
+        {
+          "slug": "et-g11-historiography-ancient-civilizations",
+          "title_en": "History, Historiography and Human Evolution, and Major Spots of Ancient World Civilizations (Units 1-2)",
+          "file": "data/sources/et/chapters/et-g11-historiography-ancient-civilizations.txt",
+          "pdf_pages": "8-46",
+          "words": 12961
+        },
+        {
+          "slug": "et-g11-ethiopia-horn-to-13th-c",
+          "title_en": "Ancient Civilizations (end), Peoples, States and Historical Processes in Ethiopia and the Horn to the End of the 13th Century, and start of the Middle Ages (Units 2-4)",
+          "file": "data/sources/et/chapters/et-g11-ethiopia-horn-to-13th-c.txt",
+          "pdf_pages": "47-85",
+          "words": 12899
+        },
+        {
+          "slug": "et-g11-middle-ages-early-modern-world",
+          "title_en": "The Middle Ages and Early Modern World, c. 500 AD-1789 (Unit 4, core)",
+          "file": "data/sources/et/chapters/et-g11-middle-ages-early-modern-world.txt",
+          "pdf_pages": "86-119",
+          "words": 12857
+        },
+        {
+          "slug": "et-g11-africa-to-1500",
+          "title_en": "Early Modern World (end), Peoples and States of Africa to 1500, and Africa and the Outside World 1500-1880s (Units 4-6)",
+          "file": "data/sources/et/chapters/et-g11-africa-to-1500.txt",
+          "pdf_pages": "120-157",
+          "words": 12341
+        },
+        {
+          "slug": "et-g11-africa-outside-world-ethiopian-states",
+          "title_en": "Africa and the Outside World (continued) and States, Principalities, Population Movements and Interactions in Ethiopia, 13th to Mid-16th Century (Units 6-7)",
+          "file": "data/sources/et/chapters/et-g11-africa-outside-world-ethiopian-states.txt",
+          "pdf_pages": "158-194",
+          "words": 13377
+        },
+        {
+          "slug": "et-g11-ethiopia-gondar-to-19th-c",
+          "title_en": "Ethiopian States and Principalities (continued) and Political, Social and Economic Processes in Ethiopia, Mid-16th to Mid-19th Century (Units 7-8)",
+          "file": "data/sources/et/chapters/et-g11-ethiopia-gondar-to-19th-c.txt",
+          "pdf_pages": "195-230",
+          "words": 13335
+        },
+        {
+          "slug": "et-g11-age-of-revolutions-1789-1815",
+          "title_en": "Ethiopia Mid-16th to Mid-19th Century (end) and the Age of Revolutions, 1789-1815 (Units 8-9)",
+          "file": "data/sources/et/chapters/et-g11-age-of-revolutions-1789-1815.txt",
+          "pdf_pages": "231-268",
+          "words": 13008
+        }
+      ]
+    },
+    {
+      "id": "et-moe-history-grade-12",
+      "title": "History Student Textbook Grade 12",
+      "publisher": "Federal Democratic Republic of Ethiopia, Ministry of Education (with Hawassa University)",
+      "edition": "New curriculum, first published 2023 (© 2023 FDRE MoE, GEQIP-E, ISBN 978-99990-0-067-3; Hawassa University)",
+      "grade": "Grade 12",
+      "subject": "national-history",
+      "language": "en",
+      "url": "https://elearn.moe.gov.et/storage/2023%20Text%20books/Grade%2012/G12-History-STB-2023-web.pdf",
+      "mirror_used": "https://kehulum.com/bfile_asset/books_99/collection/grade-12-history-new-curriculum--student-textbook-kehulumcom17599097897dd4.pdf",
+      "local_pdf": "data/sources/et/et-history-grade-12.pdf",
+      "pdf_pages": 290,
+      "license": "© FDRE Ministry of Education. Official PDFs freely distributed via elearn.moe.gov.et (GEQIP-E donor-funded program); formal text reserves all rights. We store extracted facts and short cited quotes only; see docs/prior-art.md §4.",
+      "acquisition_note": "First download (fetena.net books_29 'history' PDF, 484 pp, OCR scan) turned out to be the OLD-curriculum Grade 12 book; replaced with the official 2023 new-curriculum edition mirrored on kehulum.com. Canonical MoE URL recorded.",
+      "acquired": "2026-06-13",
+      "units": [
+        {
+          "slug": "et-g12-capitalism-nationalism-colonial-africa",
+          "title_en": "Development of Capitalism and Nationalism 1815-1914, and Africa and the Colonial Experience (Units 1-2)",
+          "file": "data/sources/et/chapters/et-g12-capitalism-nationalism-colonial-africa.txt",
+          "pdf_pages": "8-44",
+          "words": 11355
+        },
+        {
+          "slug": "et-g12-colonial-africa-modern-ethiopia",
+          "title_en": "Africa and the Colonial Experience (end), and Social, Economic and Political Developments in Ethiopia, Mid-19th Century to 1941 (Units 2-3)",
+          "file": "data/sources/et/chapters/et-g12-colonial-africa-modern-ethiopia.txt",
+          "pdf_pages": "45-80",
+          "words": 11427
+        },
+        {
+          "slug": "et-g12-ethiopia-to-1941-world-wars",
+          "title_en": "Ethiopia Mid-19th Century to 1941 (continued), and Society and Politics in the Age of World Wars, 1914-1945 (Units 3-4)",
+          "file": "data/sources/et/chapters/et-g12-ethiopia-to-1941-world-wars.txt",
+          "pdf_pages": "81-119",
+          "words": 11457
+        },
+        {
+          "slug": "et-g12-world-wars-global-since-1945",
+          "title_en": "Age of World Wars (end), and Global and Regional Developments since 1945 (Units 4-5)",
+          "file": "data/sources/et/chapters/et-g12-world-wars-global-since-1945.txt",
+          "pdf_pages": "120-156",
+          "words": 11251
+        },
+        {
+          "slug": "et-g12-cold-war-ethiopia-1941-1991",
+          "title_en": "Global Developments since 1945 (end), and Ethiopia: Internal Developments and External Influences, 1941-1991 (Units 5-6)",
+          "file": "data/sources/et/chapters/et-g12-cold-war-ethiopia-1941-1991.txt",
+          "pdf_pages": "157-190",
+          "words": 11071
+        },
+        {
+          "slug": "et-g12-ethiopia-1941-1991-africa-1960s",
+          "title_en": "Ethiopia 1941-1991 (continued), and Africa since the 1960s (Units 6-7)",
+          "file": "data/sources/et/chapters/et-g12-ethiopia-1941-1991-africa-1960s.txt",
+          "pdf_pages": "191-223",
+          "words": 10048
+        },
+        {
+          "slug": "et-g12-africa-1960s-post-1991-ethiopia",
+          "title_en": "Africa since the 1960s (continued), and Post-1991 Developments in Ethiopia (Units 7-8)",
+          "file": "data/sources/et/chapters/et-g12-africa-1960s-post-1991-ethiopia.txt",
+          "pdf_pages": "224-255",
+          "words": 10434
+        },
+        {
+          "slug": "et-g12-post-1991-indigenous-heritages",
+          "title_en": "Post-1991 Developments in Ethiopia (end), and Indigenous Knowledge Systems and Heritages of Ethiopia (Units 8-9)",
+          "file": "data/sources/et/chapters/et-g12-post-1991-indigenous-heritages.txt",
+          "pdf_pages": "256-290",
+          "words": 10211
+        }
+      ]
+    }
+  ]
+}

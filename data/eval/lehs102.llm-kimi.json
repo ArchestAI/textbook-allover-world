@@ -1,0 +1,337 @@
+{
+ "_note": "LLM-DRAFT extraction by kimi/kimi-k2.6; passed mechanical validation after the page-break validator fix (offline re-check, no extra API round). PENDING semantic audit.",
+ "extractor": {
+  "provider": "kimi",
+  "model": "kimi-k2.6",
+  "attempts": [
+   {
+    "round": 0,
+    "usage": {
+     "prompt_tokens": 18154,
+     "completion_tokens": 19113,
+     "total_tokens": 37267,
+     "cached_tokens": 256,
+     "prompt_tokens_details": {
+      "cached_tokens": 256
+     }
+    },
+    "secs": 334.7,
+    "problems": [
+     "in-prinsep-piyadassi: quote.text is NOT verbatim in the source — copy it exactly or drop the quote",
+     "in-asoka-kalinga-dhamma: id already exists in the corpus — pick another slug",
+     "in-samudragupta-prashasti: quote too long (max ~2 sentences)"
+    ]
+   },
+   {
+    "round": 1,
+    "usage": {
+     "prompt_tokens": 18241,
+     "completion_tokens": 16314,
+     "total_tokens": 34555,
+     "cached_tokens": 16384,
+     "prompt_tokens_details": {
+      "cached_tokens": 16384
+     }
+    },
+    "secs": 227.5,
+    "problems": [
+     "in-prinsep-piyadassi: quote.text is NOT verbatim in the source — copy it exactly or drop the quote"
+    ]
+   },
+   {
+    "round": 2,
+    "usage": {
+     "prompt_tokens": 18197,
+     "completion_tokens": 15388,
+     "total_tokens": 33585,
+     "cached_tokens": 16384,
+     "prompt_tokens_details": {
+      "cached_tokens": 16384
+     }
+    },
+    "secs": 284.4,
+    "problems": [
+     "in-prinsep-piyadassi: quote.text is NOT verbatim in the source — copy it exactly or drop the quote",
+     "in-prashasti-poetry-kingship: quote.text is NOT verbatim in the source — copy it exactly or drop the quote"
+    ]
+   },
+   {
+    "round": 3,
+    "usage": {
+     "prompt_tokens": 18226,
+     "completion_tokens": 18772,
+     "total_tokens": 36998,
+     "cached_tokens": 16384,
+     "prompt_tokens_details": {
+      "cached_tokens": 16384
+     }
+    },
+    "secs": 314.7,
+    "problems": [
+     "in-prinsep-piyadassi: quote.text is NOT verbatim in the source — copy it exactly or drop the quote",
+     "in-prashasti-poetry-kingship: quote too long (max ~2 sentences)"
+    ]
+   },
+   {
+    "round": 4,
+    "usage": {
+     "prompt_tokens": 18219,
+     "completion_tokens": 15275,
+     "total_tokens": 33494
+    },
+    "secs": 17032.1,
+    "problems": [
+     "in-prinsep-piyadassi: quote.text is NOT verbatim in the source — copy it exactly or drop the quote",
+     "in-asoka-kalinga-remorse: quote.text is NOT verbatim in the source — copy it exactly or drop the quote"
+    ]
+   }
+  ]
+ },
+ "events": [
+  {
+   "id": "in-prinsep-piyadassi",
+   "country": "IN",
+   "subject": "national-history",
+   "title": {
+    "en": "Prinsep and Piyadassi: deciphering the king 'pleasant to behold'",
+    "local": "प्रिन्सेप और पियदस्सी"
+   },
+   "date": {
+    "start": 1838,
+    "precision": "year",
+    "display": "1838"
+   },
+   "location": [
+    "East India Company mint; epigraphic sites across the subcontinent"
+   ],
+   "actors": [
+    "James Prinsep",
+    "Piyadassi / Asoka"
+   ],
+   "summary_as_taught": "The textbook opens this theme not with an ancient battle but with a colonial-era decipherment. James Prinsep, an officer in the East India Company mint, decoded Brahmi and Kharosthi in the 1830s and discovered inscriptions mentioning a king called Piyadassi—'pleasant to behold'—whom he identified as Asoka from Buddhist texts. This breakthrough gave a new direction to investigations into early Indian political history and allowed scholars to reconstruct dynastic lineages from coins and stone.",
+   "quote": {
+    "text": "He found that most of these mentioned a king referred to as Piyadassi – meaning “pleasant to behold”; there were a few inscriptions which also referred to the king as Asoka, one of the most famous rulers known from Buddhist texts.",
+    "locator": "p. 28"
+   },
+   "themes": [],
+   "emphasis": 4,
+   "framing_notes": "The chapter frames Indian political history as beginning with a nineteenth-century epigraphic discovery; the decipherer is as central as the king. The colonial context (East India Company, Asiatic Society) is noted but not critically examined. The tone is one of intellectual breakthrough.",
+   "source": {
+    "title": "Themes in Indian History Part I, Theme Two: Kings, Farmers and Towns (pp. 28–29)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XII",
+    "url": "https://ncert.nic.in/textbook/pdf/lehs102.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "extracted"
+  },
+  {
+   "id": "in-magadha-rise",
+   "country": "IN",
+   "subject": "national-history",
+   "title": {
+    "en": "Magadha: first amongst the sixteen mahajanapadas",
+    "local": "मगध: सोलह महाजनपदों में प्रथम"
+   },
+   "date": {
+    "start": -600,
+    "end": -400,
+    "precision": "era",
+    "display": "c. sixth–fourth centuries BCE"
+   },
+   "location": [
+    "Magadha (present-day Bihar)",
+    "Rajagaha",
+    "Pataliputra"
+   ],
+   "actors": [
+    "Bimbisara",
+    "Ajatasattu",
+    "Mahapadma Nanda",
+    "early Buddhist and Jaina writers"
+   ],
+   "summary_as_taught": "Between the sixth and fourth centuries BCE, Magadha became the most powerful mahajanapada. The textbook juxtaposes two explanations: modern historians cite productive agriculture, accessible iron mines, forest elephants and cheap Ganga trade routes; early Buddhist and Jaina writers attribute its dominance to ruthlessly ambitious kings and their ministers. The capital shifted from the fortified hill settlement of Rajagaha to Pataliputra on the river.",
+   "quote": {
+    "text": "However, early Buddhist and Jaina writers who wrote about Magadha attributed its power to the policies of individuals: ruthlessly ambitious kings of whom Bimbisara, Ajatasattu and Mahapadma Nanda are the best known, and their ministers, who helped implement their policies.",
+    "locator": "p. 30"
+   },
+   "themes": [],
+   "emphasis": 4,
+   "framing_notes": "The textbook deliberately contrasts modern historical causation with ancient textual attribution, teaching students that explanations are contested. Magadha is framed as the incubator of empire, with fortifications, armies and bureaucracies foregrounded.",
+   "source": {
+    "title": "Themes in Indian History Part I, Theme Two: Kings, Farmers and Towns (pp. 30–31)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XII",
+    "url": "https://ncert.nic.in/textbook/pdf/lehs102.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "extracted"
+  },
+  {
+   "id": "in-asoka-kalinga-remorse",
+   "country": "IN",
+   "subject": "national-history",
+   "title": {
+    "en": "Asoka's conquest of Kalinga and the anguish of the king",
+    "local": "कलिंग विजय और अशोक का पश्चाताप"
+   },
+   "date": {
+    "start": -260,
+    "precision": "year",
+    "display": "c. 260 BCE (8th regnal year)"
+   },
+   "location": [
+    "Kalinga (present-day coastal Orissa)"
+   ],
+   "actors": [
+    "Asoka (Devanampiya Piyadassi)",
+    "the people of Kalinga"
+   ],
+   "summary_as_taught": "The chapter presents Asoka as arguably the most famous ruler of early India, but its moral and emotional peak is his inscription confessing remorse for the Kalinga war. After deporting 150,000 and killing 100,000, the king describes his repentance and intense devotion to Dhamma—respect for elders, kindness to servants, and tolerance of other religions. The textbook notes that nationalist leaders later regarded this humility as inspiring, and it urges students to ask why the anguish inscription is missing from Orissa itself.",
+   "quote": {
+    "text": "One hundred and fifty thousand men were deported, a hundred thousand were killed, and many more died. After that, now that (the country of the) Kalingas has been taken, Devanampiya (is devoted) to an intense study of Dhamma, to the love of Dhamma, and to instructing (the people) in Dhamma.",
+    "locator": "p. 48, Source 11"
+   },
+   "themes": [],
+   "emphasis": 5,
+   "framing_notes": "This is the chapter’s emotional center: a ruler publicly declaring horror at his own conquest. The textbook frames the message as uniquely humble for an ancient empire-builder. It also teaches skepticism—asking whether the inscription’s absence in Orissa is significant and whether Asoka’s claim that earlier kings had no reporters is literally true.",
+   "source": {
+    "title": "Themes in Indian History Part I, Theme Two: Kings, Farmers and Towns (pp. 32–33, 48–49)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XII",
+    "url": "https://ncert.nic.in/textbook/pdf/lehs102.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "extracted"
+  },
+  {
+   "id": "in-roman-trade-pepper",
+   "country": "IN",
+   "subject": "national-history",
+   "title": {
+    "en": "Roman merchants and the pepper coast of the subcontinent",
+    "local": "रोमन व्यापारी और काली मिर्च का तट"
+   },
+   "date": {
+    "start": 50,
+    "end": 100,
+    "precision": "era",
+    "display": "c. first century CE"
+   },
+   "location": [
+    "Malabar coast (present-day Kerala)",
+    "Arabian Sea routes"
+   ],
+   "actors": [
+    "Anonymous Greek sailor (Periplus author)",
+    "Roman traders",
+    "Tamil merchants (masattuvan)"
+   ],
+   "summary_as_taught": "The chapter stresses that early Indian political history was deeply entangled with long-distance trade. Reproducing the Greek Periplus of the Erythraean Sea, the textbook describes Romans sending large ships to the Malabar coast for pepper and malabathrum, paying in gold coin, and carrying back pearls, ivory and silk. Archaeological evidence from Kodumanal and Roman coin hoards in south India confirm these networks crossed political boundaries.",
+   "quote": {
+    "text": "They (i.e. traders from abroad) send large ships to these market-towns on account of the great quantity and bulk of pepper and malabathrum (possibly cinnamon, produced in these regions).",
+    "locator": "p. 44, Source 9"
+   },
+   "themes": [],
+   "emphasis": 3,
+   "framing_notes": "World-connectedness is taught as a structural feature of early India: the subcontinent was never isolated. The textbook uses a foreign travelogue to validate Indian prosperity and asks students to notice that south India was not part of the Roman Empire yet was tightly bound to it economically.",
+   "source": {
+    "title": "Themes in Indian History Part I, Theme Two: Kings, Farmers and Towns (pp. 44–45)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XII",
+    "url": "https://ncert.nic.in/textbook/pdf/lehs102.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "extracted"
+  },
+  {
+   "id": "in-prashasti-poetry-kingship",
+   "country": "IN",
+   "subject": "national-history",
+   "title": {
+    "en": "Divine kings and the Prayaga Prashasti of Samudragupta",
+    "local": "दिव्य राजा और प्रयाग प्रशस्ति"
+   },
+   "date": {
+    "start": 335,
+    "end": 375,
+    "precision": "year",
+    "display": "c. 335–375 CE"
+   },
+   "location": [
+    "Prayaga (Allahabad)",
+    "Gupta Empire"
+   ],
+   "actors": [
+    "Samudragupta",
+    "Harishena (court poet)",
+    "Kushana rulers"
+   ],
+   "summary_as_taught": "After the Mauryas, the chapter shows kings claiming divine status to secure rank. Kushana rulers installed colossal statues of themselves in shrines and took the title devaputra. The Gupta court poet Harishena composed the Prayaga Prashasti, praising Samudragupta as Purusha, the Supreme Being, whose feet wipe away the fame of rival kings. The textbook stresses that contemporaries treasured such poems as literature rather than literal truth, and historians must read them critically.",
+   "quote": {
+    "text": "He was without an antagonist on earth; he, by the overflowing of the multitude of (his) many good qualities adorned by hundreds of good actions, has wiped off the fame of other kings with the soles of (his) feet;",
+    "locator": "p. 37, Source 4"
+   },
+   "themes": [
+    "word-power"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The textbook introduces post-Mauryan kingship through poetry, coins and sculpture rather than through administrative records. It explicitly warns students not to take prashastis at face value—a lesson in decoding royal ideology. The framing is theatrical: godlike statues, coins bearing deities, and poets equating kings with the Supreme Being.",
+   "source": {
+    "title": "Themes in Indian History Part I, Theme Two: Kings, Farmers and Towns (pp. 36–37)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XII",
+    "url": "https://ncert.nic.in/textbook/pdf/lehs102.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "extracted"
+  },
+  {
+   "id": "in-prabhavati-gupta-grant",
+   "country": "IN",
+   "subject": "national-history",
+   "title": {
+    "en": "Prabhavati Gupta donates the village of Danguna",
+    "local": "प्रभावती गुप्त का दांगुना ग्राम दान"
+   },
+   "date": {
+    "start": 390,
+    "precision": "year",
+    "display": "c. 390 CE (13th regnal year)"
+   },
+   "location": [
+    "Danguna (Deccan, Vakataka territory)"
+   ],
+   "actors": [
+    "Prabhavati Gupta",
+    "Chanalasvamin (Acharya)",
+    "Chandragupta II (father)",
+    "Vakataka rulers"
+   ],
+   "summary_as_taught": "In a chapter dominated by kings, a rare queen takes center stage. Prabhavati Gupta, daughter of Chandragupta II, granted the village of Danguna to a teacher despite Sanskrit legal texts denying women independent access to land. The copperplate lists extensive exemptions—no soldiers, no forced supply of grass, hides or charcoal—and commands peasants and Brahmanas to obey the new lord. The textbook uses her to show that legal norms were not uniformly implemented and to explore rural power relations through inscriptions.",
+   "quote": {
+    "text": "Be it known to you that on the twelfth (lunar day) of the bright (fortnight) of Karttika, we have, in order to increase our religious merit donated this village with the pouring out of water, to the Acharya (teacher) Chanalasvamin …",
+    "locator": "p. 41, Source 8"
+   },
+   "themes": [
+    "women-rising"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Prabhavati Gupta is one of the few named women in this political history chapter, and her inscription is taught as an exception that proves the rule of patriarchal legal texts. The textbook hedges—suggesting her royal status made her situation exceptional—but her presence disrupts the otherwise male-centric narrative of kingship and offers a rare window onto female land rights.",
+   "source": {
+    "title": "Themes in Indian History Part I, Theme Two: Kings, Farmers and Towns (pp. 40–41)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XII",
+    "url": "https://ncert.nic.in/textbook/pdf/lehs102.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "extracted"
+  }
+ ]
+}

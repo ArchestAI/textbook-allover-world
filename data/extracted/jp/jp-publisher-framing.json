@@ -1,0 +1,266 @@
+{
+ "_note": "山川出版社『詳説日本史』(日探705) 編修趣意書＋東京書籍『歴史総合』(歴総002-901) 編修趣意書＋山川 内容解説資料『詳説日本史』見本紙面 (教科書pp.50, 52, 142, 144, 146), kind commercial-textbook; budget-LLM draft, Tier-3 semantic audit 2026-07-02: all six events grounded in the real sample-spread prose (the two 趣意書 sections are publisher aims, not taught events — their claims recorded in framing_notes); jp-gyoki-social-welfare quote replaced with the true verbatim p.52 passage (draft had dropped しかし; ends at 僧もいた before a footnote marker); jp-hideyoshi-unification's heading-only quote replaced with substantive verbatim p.142 passage; verbatim quotes added to jp-kojiki-nihonshoki-compilation (p.50) and jp-sword-hunt-land-survey (p.142); translation_en added to every quote; outside-knowledge removed (太安万侶 not in the extractable spread; Sen no Rikyū/Kanō Eitoku wabicha claims cut from jp-momoyama-culture); summaries re-grounded in the spreads' own wording; forced themes dropped (common-life on Gyōki; golden-age on Momoyama; defeat-reckoning/never-again on the Korea invasions → themes empty with themes_proposed aggression-acknowledged, the spread's own heading being 対外政策と侵略戦争); emphasis recalibrated to the spreads (2-4); per-event source titles/pages corrected (draft carried a 'pp. x-y' placeholder); no alignment keys fit the 16 registered global keys, so alignment omitted (no Q-ids to verify); no id collisions with data/extracted/** or data/pilot/pilot.json; validator gate: 6 events, 0 problems.",
+ "events": [
+  {
+   "id": "jp-kojiki-nihonshoki-compilation",
+   "country": "JP",
+   "subject": "national-history",
+   "title": {
+    "en": "Compilation of the Kojiki and Nihonshoki",
+    "local": "古事記・日本書紀の編纂（国史編纂と『万葉集』）"
+   },
+   "date": {
+    "start": 712,
+    "end": 720,
+    "precision": "year",
+    "display": "712-720年"
+   },
+   "location": [
+    "平城京（奈良）"
+   ],
+   "actors": [
+    "天武天皇",
+    "舎人親王"
+   ],
+   "summary_as_taught": "The textbook presents Japan's earliest official histories as a product of the heightened national consciousness that came with the establishment of the ritsuryo state: the government, following the Chinese model, compiled national histories to show, from its own standpoint, the origins of its rule and the course of the state's formation and development. The compilation project begun under Emperor Tenmu produced in the Nara period the Kojiki, which records history down to Empress Suiko in Japanese-language text using the sounds and meanings of Chinese characters, and in 720 the Nihonshoki, compiled under Prince Toneri in classical-Chinese annalistic style on the model of Chinese dynastic histories, recording myth, legend, and history from the age of the gods to Empress Jito with the emperor at the center. Alongside the histories, a 713 order had each province record its products, place-name origins, and elders' traditions in gazetteers (fudoki).",
+   "quote": {
+    "text": "律令国家の確立にともなう国家意識の高まりを反映して、政府の立場から統治の由来や国家の形成・発展の経緯を示すために、中国にならって国史の編纂がおこなわれた。",
+    "translation_en": "Reflecting the rise in national consciousness that accompanied the establishment of the ritsuryō state, national histories were compiled on the Chinese model in order to show, from the government's standpoint, the origins of its rule and the course of the state's formation and development.",
+    "locator": "p.50"
+   },
+   "themes": [
+    "word-power",
+    "golden-age"
+   ],
+   "emphasis": 3,
+   "framing_notes": "Real Shōsetsu Nihonshi textbook prose, reproduced on a sample spread in Yamakawa's own promotional digest (内容解説資料) — pages the publisher chose to showcase the book. The telling is explicitly source-critical about purpose: the histories were written 'from the government's standpoint' to legitimize rule, and the surrounding spread frames Tenpyō culture as a cosmopolitan aristocratic flowering fed by the kentōshi missions. The publisher's 編修趣意書 for the same book promises culture is always narrated 'in connection with the era's background and exchange with neighboring countries'.",
+   "source": {
+    "title": "山川出版社『詳説日本史』(日探705) 見本紙面（令和5年度用 内容解説資料, 教科書p.50）",
+    "publisher": "山川出版社",
+    "year": 2023,
+    "grade": "高等学校",
+    "url": "https://new-textbook.yamakawa.co.jp/",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "jp-gyoki-social-welfare",
+   "country": "JP",
+   "subject": "national-history",
+   "title": {
+    "en": "Gyoki's Social Welfare Works",
+    "local": "行基の社会事業"
+   },
+   "date": {
+    "start": 740,
+    "precision": "decade",
+    "display": "8世紀前半〜半ば"
+   },
+   "location": [
+    "畿内（平城京周辺）"
+   ],
+   "actors": [
+    "行基",
+    "光明皇后"
+   ],
+   "summary_as_taught": "The textbook teaches that Nara-period Buddhism was strictly controlled by the government, with monks' activity generally confined to the temples — and then holds up Gyoki as the exception: a monk who preached to the common people while carrying out social works, building irrigation and relief facilities, and who was supported by many of the people even while under state crackdown. A note adds that he was later made Great High Priest (daisōjō) and cooperated in the casting of the Great Buddha, and links such works to the Buddhist idea that good deeds accumulate merit, citing Empress Kōmyō's orphanage-infirmary (Hiden'in) and dispensary (Seyakuin) in the same spirit.",
+   "quote": {
+    "text": "しかし行基のように、民衆への布教とともに用水施設や救済施設をつくる社会事業をおこない、国家から取締りを受けながらも多くの民衆に支持された僧もいた",
+    "translation_en": "But there were also monks like Gyōki who, along with preaching to the common people, carried out social works, building irrigation facilities and relief facilities, and who — though subjected to state crackdowns — were supported by many of the people.",
+    "locator": "p.52"
+   },
+   "themes": [
+    "generosity"
+   ],
+   "emphasis": 2,
+   "framing_notes": "Real Shōsetsu Nihonshi prose from the publisher's sample spread. One sentence plus a footnote — a passing but warm mention. The framing stresses the tension between state-controlled official Buddhism and a monk the state suppressed yet the people supported; the crackdown is stated plainly, without blame of either side. Gyoki's later rehabilitation (Great Buddha project) is relegated to the footnote.",
+   "source": {
+    "title": "山川出版社『詳説日本史』(日探705) 見本紙面（令和5年度用 内容解説資料, 教科書p.52）",
+    "publisher": "山川出版社",
+    "year": 2023,
+    "grade": "高等学校",
+    "url": "https://new-textbook.yamakawa.co.jp/",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "jp-hideyoshi-unification",
+   "country": "JP",
+   "subject": "national-history",
+   "title": {
+    "en": "Toyotomi Hideyoshi Unifies Japan",
+    "local": "豊臣秀吉の全国統一"
+   },
+   "date": {
+    "start": 1582,
+    "end": 1590,
+    "precision": "year",
+    "display": "1582-1590年"
+   },
+   "location": [
+    "日本全国"
+   ],
+   "actors": [
+    "豊臣秀吉",
+    "明智光秀",
+    "柴田勝家",
+    "徳川家康",
+    "島津氏",
+    "北条氏"
+   ],
+   "summary_as_taught": "The textbook narrates a swift, methodical consolidation: on learning of the Honnoji Incident, Hideyoshi made peace with the Mori, turned back to defeat Akechi Mitsuhide at Yamazaki, then broke Shibata Katsuie at Shizugatake (1583). It stresses his use of court authority — taking the office of kampaku and ordering the Shimazu to cease fighting 'in the name of the emperor's will' — before subduing Kyushu in 1587, destroying the Hojo at Odawara in 1590, subjugating the Date and the northeast, and transferring the Tokugawa to the Kanto. The result is described as all daimyo integrated under a single regime that was close to Hideyoshi's personal dictatorship, his will transmitted to the daimyo through close advisers and chief retainers.",
+   "quote": {
+    "text": "まもなく奥羽でおきた一揆・反乱を鎮圧し、全国の大名を 1 つの政権のもとに統合した。この政権は秀吉の独裁に近く、その意思を側近や重臣が大名らに伝達し指導することで、政治が遂行された。",
+    "translation_en": "Soon he suppressed the uprisings and revolts that broke out in Ōu, and integrated the daimyō of the whole country under a single regime. This regime was close to a dictatorship of Hideyoshi: government was carried out by his close advisers and chief retainers transmitting and directing his will to the daimyō.",
+    "locator": "p.142"
+   },
+   "themes": [
+    "unification"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Real Shōsetsu Nihonshi prose from the publisher's sample spread — a page Yamakawa itself picked to show the book's register: dense factual narrative, battle by battle, with the political mechanics (imperial authority, kampaku office, transfers of domains) foregrounded. Unification is presented as completing Nobunaga's project, and the regime is characterized bluntly as near-dictatorship rather than celebrated.",
+   "source": {
+    "title": "山川出版社『詳説日本史』(日探705) 見本紙面（令和5年度用 内容解説資料, 教科書p.142）",
+    "publisher": "山川出版社",
+    "year": 2023,
+    "grade": "高等学校",
+    "url": "https://new-textbook.yamakawa.co.jp/",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "jp-sword-hunt-land-survey",
+   "country": "JP",
+   "subject": "national-history",
+   "title": {
+    "en": "Sword Hunt and Taiko Land Survey",
+    "local": "刀狩令と太閤検地"
+   },
+   "date": {
+    "start": 1588,
+    "end": 1591,
+    "precision": "year",
+    "display": "1588-1591年"
+   },
+   "location": [
+    "日本全国"
+   ],
+   "actors": [
+    "豊臣秀吉",
+    "百姓（村）"
+   ],
+   "summary_as_taught": "The textbook presents Hideyoshi's land and status policies as the foundation of the early modern order. The land survey registered the cultivator on each plot, denied landlords the right to collect rents, and recognized one tax-bearing peasant's holding per plot (ichi-chi ichi-sakunin), while the village-contract system (murauke) made villages collectively responsible for delivering taxes; in 1591, ahead of the continental invasion, kokudaka for the whole country were surveyed as the basis for mobilizing the daimyo. The Sword Hunt edict of 1588 is presented as intended to prevent uprisings and keep the peasants at cultivation, and together with edicts against changing status (hitobarai), these policies fixed the separation of warriors and servants from the peasantry.",
+   "quote": {
+    "text": "地主などが小作料をとる権利を認めず、年貢を負担する百姓 1 人の土地所持を認めた （一地一作人） 。",
+    "translation_en": "It did not recognize the right of landlords and the like to take rents, but recognized the landholding of the single peasant who bore the land tax (one plot, one cultivator).",
+    "locator": "p.142"
+   },
+   "themes": [
+    "reform"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Real Shōsetsu Nihonshi prose from the publisher's sample spread. The spread pairs the narrative with primary documents in a 読みといてみよう (read-and-decode) exercise: the Sword Hunt edict itself and Hideyoshi's letter to Asano ordering the survey enforced even if resisters are cut down village by village and the land left tenantless — the textbook lets the violence of enforcement speak through the sources rather than the narration. This source-work format is exactly what the publisher's 編修趣意書 advertises.",
+   "source": {
+    "title": "山川出版社『詳説日本史』(日探705) 見本紙面（令和5年度用 内容解説資料, 教科書pp.142・144）",
+    "publisher": "山川出版社",
+    "year": 2023,
+    "grade": "高等学校",
+    "url": "https://new-textbook.yamakawa.co.jp/",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "jp-korean-invasion",
+   "country": "JP",
+   "subject": "national-history",
+   "title": {
+    "en": "Hideyoshi's Invasions of Korea",
+    "local": "秀吉の朝鮮侵略"
+   },
+   "date": {
+    "start": 1592,
+    "end": 1598,
+    "precision": "year",
+    "display": "1592-93年（文禄の役）・1597-98年（慶長の役）"
+   },
+   "location": [
+    "朝鮮半島",
+    "名護屋（肥前）"
+   ],
+   "actors": [
+    "豊臣秀吉",
+    "朝鮮の義兵",
+    "李舜臣",
+    "明"
+   ],
+   "summary_as_taught": "Under the section heading 'Foreign Policy and Wars of Aggression', the textbook recounts that after Korea refused to lead the way to a conquest of Ming China, Hideyoshi built Nagoya castle in Hizen and sent his armies across in 1592; they quickly took Hanseong (Seoul), but Korean popular militias (uibyeong) rose against them, Yi Sun-sin's navy struck their supply lines, and Ming relief armies stalled the advance. After failed peace talks and a second, harder campaign from 1597, the armies were withdrawn on Hideyoshi's death in 1598. The costs are tallied on every side: the Korean people suffered great sacrifices and long harbored hatred toward Japan, many Koreans were taken captive to Japan, Ming finances were ruined, and the Toyotomi regime itself was shaken.",
+   "quote": {
+    "text": "朝鮮の人々は大きな犠牲を強いられ、日本に対する憎しみを長く抱いた。",
+    "translation_en": "The people of Korea were forced to bear great sacrifices, and long harbored hatred toward Japan.",
+    "locator": "p.146"
+   },
+   "themes": [],
+   "themes_proposed": [
+    "aggression-acknowledged"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Real Shōsetsu Nihonshi prose from the publisher's sample spread — and the section heading itself uses the word 侵略 (aggression) for Japan's own campaign. Nothing is glorified: Korean resistance is given its own agency, the victims' lasting hatred and the abduction of captives are stated flatly, and the enterprise ends in failure. Notably, this is a page the publisher chose to showcase; its 編修趣意書 claims the book narrates 'objectively, from a fair standpoint' and raises international problems to foster respect for other countries — this spread is what that claim looks like in practice.",
+   "source": {
+    "title": "山川出版社『詳説日本史』(日探705) 見本紙面（令和5年度用 内容解説資料, 教科書pp.144・146）",
+    "publisher": "山川出版社",
+    "year": 2023,
+    "grade": "高等学校",
+    "url": "https://new-textbook.yamakawa.co.jp/",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "jp-momoyama-culture",
+   "country": "JP",
+   "subject": "national-history",
+   "title": {
+    "en": "Momoyama Culture",
+    "local": "桃山文化"
+   },
+   "date": {
+    "start": 1573,
+    "end": 1615,
+    "precision": "era",
+    "display": "安土桃山時代"
+   },
+   "location": [
+    "安土・京都・大坂など"
+   ],
+   "actors": [
+    "織田信長",
+    "豊臣秀吉",
+    "大名・豪商"
+   ],
+   "summary_as_taught": "The textbook names the culture of the Oda-Toyotomi age after the seats of its rulers and defines its character as luxury and grandeur, reflecting the might of the unifiers and daimyo who had concentrated warrior power and the spirit of merchants grown rich on war and trade. Compared with Muromachi culture its Buddhist coloring faded and a secular, human-centered strain grew strong, and contact with Europe, active exchange with Asia, and the invasion of Korea gave it a many-sided character. Its emblems are the castle: soaring keeps (tenshu) and shoin-style palaces whose great halls staged the lord's authority and the ranks of his vassals, with giant castle towns spreading at their feet.",
+   "quote": {
+    "text": "その特色は、武家の権力を結集した天下人や大名の威勢、あるいは戦争や貿易で大きな富を得た豪商の気風を反映した豪華さや壮大さにある。",
+    "translation_en": "Its distinctive character lies in luxury and grandeur, reflecting the might of the unifiers and daimyō who had concentrated warrior power, and the spirit of the wealthy merchants who gained great riches through war and trade.",
+    "locator": "p.146"
+   },
+   "themes": [
+    "art-soul"
+   ],
+   "emphasis": 3,
+   "framing_notes": "Real Shōsetsu Nihonshi prose from the publisher's sample spread. The culture is explained sociologically — art as the display of power and new money, architecture as an instrument of lordship — rather than aesthetically celebrated; even its 'many-sided character' is credited partly to the Korean invasion, keeping the war visible inside the culture chapter. This matches the 編修趣意書's stated policy of narrating cultural history 'in connection with the era's background and exchange with neighboring countries'.",
+   "source": {
+    "title": "山川出版社『詳説日本史』(日探705) 見本紙面（令和5年度用 内容解説資料, 教科書p.146）",
+    "publisher": "山川出版社",
+    "year": 2023,
+    "grade": "高等学校",
+    "url": "https://new-textbook.yamakawa.co.jp/",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  }
+ ]
+}

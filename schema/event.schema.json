@@ -1,0 +1,112 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://textbook-allover-world/schema/event.schema.json",
+  "title": "Textbook Event",
+  "description": "One historical event AS TAUGHT by one country's high-school textbook. The unit of the whole project. The same real-world event appears once per country that teaches it, linked by alignment.global_key.",
+  "type": "object",
+  "required": ["id", "country", "title", "date", "summary_as_taught", "themes", "source"],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z]{2}-[a-z0-9-]+$",
+      "description": "Country-prefixed slug, e.g. 'jp-meiji-restoration'"
+    },
+    "country": {
+      "type": "string",
+      "description": "ISO 3166-1 alpha-2 of the country whose textbook this comes from, e.g. 'JP'"
+    },
+    "subject": {
+      "type": "string",
+      "enum": ["national-history", "world-history", "literature"],
+      "description": "Which textbook type taught it"
+    },
+    "title": {
+      "type": "object",
+      "required": ["en"],
+      "properties": {
+        "en": { "type": "string" },
+        "local": { "type": "string", "description": "Title in the textbook's own language, verbatim if possible" }
+      }
+    },
+    "date": {
+      "type": "object",
+      "required": ["start"],
+      "properties": {
+        "start": { "type": "integer", "description": "Astronomical year: 1868, -480 for 480 BCE" },
+        "end": { "type": "integer" },
+        "precision": { "type": "string", "enum": ["day", "month", "year", "decade", "century", "era", "legendary"] },
+        "display": { "type": "string", "description": "Human form, e.g. '480 BCE' or 'c. 1600s'" }
+      }
+    },
+    "location": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "Place names; modern country codes welcome alongside"
+    },
+    "actors": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "People/groups the textbook centers. Use Wikidata Q-ids in parentheses when known."
+    },
+    "summary_as_taught": {
+      "type": "string",
+      "description": "2-5 sentences: how THIS textbook frames the event. Not 'the truth' — the telling. Neutral reporting of a non-neutral narrative."
+    },
+    "quote": {
+      "type": "object",
+      "description": "Optional short verbatim quote (fair-use length) showing the framing or the spirit",
+      "properties": {
+        "text": { "type": "string" },
+        "translation_en": { "type": "string" },
+        "locator": { "type": "string", "description": "page/chapter" }
+      }
+    },
+    "themes": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "Keys from schema/themes.md — the shared human spirits this telling carries",
+      "minItems": 0
+    },
+    "themes_proposed": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "Candidate spirits with no key yet (free-form kebab-case, NOT validated). Reviewed per the Growth protocol in schema/themes.md; promoted when seen across >=2 countries."
+    },
+    "emphasis": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 5,
+      "description": "How central is this in the textbook? 5 = a defining national story, 1 = a passing mention"
+    },
+    "framing_notes": {
+      "type": "string",
+      "description": "What is notable about this telling: what is stressed, softened, omitted, or unique vs. other countries' tellings. Descriptive, never accusatory."
+    },
+    "alignment": {
+      "type": "object",
+      "description": "How this links to the same event in other countries' books",
+      "properties": {
+        "global_key": { "type": "string", "description": "PRIMARY shared slug across countries (the most specific applicable). Registered in data/global-events.json" },
+        "also": { "type": "array", "items": { "type": "string" }, "description": "Additional registered keys this event belongs to (e.g. Gallipoli: global_key=honored-sacrifice, also=[wwi]). Added 2026-07-02." },
+        "wikidata": { "type": "string", "pattern": "^Q[0-9]+$", "description": "Neutral anchor, e.g. Q362 for WWII" }
+      }
+    },
+    "source": {
+      "type": "object",
+      "required": ["title"],
+      "properties": {
+        "title": { "type": "string", "description": "Textbook or curriculum document title" },
+        "publisher": { "type": "string" },
+        "year": { "type": "integer" },
+        "grade": { "type": "string" },
+        "url": { "type": "string" },
+        "kind": { "type": "string", "enum": ["official-textbook", "commercial-textbook", "curriculum-standard", "exam-syllabus", "broadcast-course", "illustrative-sample"], "description": "'broadcast-course' = public-broadcaster curriculum-aligned course material (e.g. NHK高校講座); 'illustrative-sample' marks pilot data authored before real extraction" }
+      }
+    },
+    "status": {
+      "type": "string",
+      "enum": ["sample", "extracted", "verified"],
+      "description": "Pipeline state: sample = hand-authored pilot; extracted = machine pass; verified = checked against source passage"
+    }
+  }
+}

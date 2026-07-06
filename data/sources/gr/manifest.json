@@ -1,0 +1,467 @@
+{
+  "country": "GR",
+  "sources": [
+    {
+      "id": "gr-istoria-neoterou-sygchronou-kosmou-g-lykeiou",
+      "title": "Ιστορία του Νεότερου και του Σύγχρονου Κόσμου (από το 1815 έως σήμερα)",
+      "publisher": "ΙΤΥΕ «Διόφαντος» / Υπουργείο Παιδείας — Διαδραστικά Σχολικά Βιβλία (ebooks.edu.gr), DSpace handle 8547/5307",
+      "edition": "html-apli (plain, non-enriched HTML edition), per-chapter pages",
+      "grade": "Γ΄ Γενικού Λυκείου (Grade 12)",
+      "subject": "world-history",
+      "language": "el",
+      "url": "http://ebooks.edu.gr/ebooks/v/html/8547/5307/Istoria_G-Lykeiou_html-apli/",
+      "license": "© Ministry of Education / ΙΤΥΕ «Διόφαντος». Official Greek state textbooks, freely readable online at ebooks.edu.gr. We store one fetched chapter for verification plus extracted facts and short cited quotes only; see docs/prior-art.md §4.",
+      "files": [
+        "Istoria_G-Lykeiou_html-apli_index.html  (book TOC/player page; full chapter map in <option> elements)",
+        "Istoria_G-Lykeiou_html-apli_index1_3.html  (Κεφ. Α΄ §3: Η Ελληνική Επανάσταση του 1821 — raw HTML, UTF-8)",
+        "Istoria_G-Lykeiou_html-apli_index1_3.txt  (same chapter, tag-stripped plain text used for quote verification)"
+      ],
+      "acquired": "2026-06-12",
+      "extraction": {
+        "output": "data/extracted/gr/istoria-g-lykeiou-a3-elliniki-epanastasi-1821.json",
+        "method": "curl with browser User-Agent against the per-chapter html-apli pages (indexN_M.html, UTF-8, no JS needed); full-text read of chapter A.3; events extracted to schema/event.schema.json; verification pass re-checking every date, name, number and quote verbatim against the fetched text.",
+        "coverage": "Chapter A section 3 only (1 of ~40 sections in 7 chapters). WWII/occupation (index5_3), Civil War (index6_2) and the rest pending."
+      },
+      "full_book_map": {
+        "mapped": "2026-06-13",
+        "url_pattern": "http://ebooks.edu.gr/ebooks/v/html/8547/5307/Istoria_G-Lykeiou_html-apli/index<chapter>_<section>.html (chapters 1-7; also index_epil.html, index_pin.html, index_glos.html, index_bibl.html)",
+        "structure": "7 chapters (ΚΕΦΑΛΑΙΑ Α΄-Ζ΄) with 39 numbered sections plus epilogue, tables, glossary, bibliography. Section index1_3.html (Greek Revolution of 1821) excluded from the unit files because it was already extracted separately; index_pin/index_glos/index_bibl (tables/glossary/bibliography) excluded as non-narrative apparatus.",
+        "raw_pages": "data/sources/gr/chapters/raw/  (41 section pages fetched 2026-06-13, UTF-8)",
+        "text_cleaning": "scripts/extract_llm.py html_to_text() applied to the HTML after the <div id=\"eclass_ebook_body\"> marker (drops the site header and the repeated TOC <select> menu); paragraphs re-flowed, blank lines collapsed. Each unit file begins with a '===== <title> =====' line and uses '----- indexN_M.html -----' separators between source pages.",
+        "units": [
+          {
+            "slug": "gr-g-lyk-kef1-vienna-greek-state",
+            "sections": [
+              "index1_1",
+              "index1_2",
+              "index1_4"
+            ],
+            "words": 5546
+          },
+          {
+            "slug": "gr-g-lyk-kef1-industrial-unifications",
+            "sections": [
+              "index1_5",
+              "index1_6",
+              "index1_7",
+              "index1_8"
+            ],
+            "words": 6583
+          },
+          {
+            "slug": "gr-g-lyk-kef2-colonialism-balkan-wars",
+            "sections": [
+              "index2_1",
+              "index2_2",
+              "index2_3",
+              "index2_4",
+              "index2_5"
+            ],
+            "words": 9264
+          },
+          {
+            "slug": "gr-g-lyk-kef3-wwi-outbreak-greece",
+            "sections": [
+              "index3_1",
+              "index3_2",
+              "index3_3"
+            ],
+            "words": 4559
+          },
+          {
+            "slug": "gr-g-lyk-kef3-paris-asia-minor-russia",
+            "sections": [
+              "index3_4",
+              "index3_5",
+              "index3_6"
+            ],
+            "words": 5544
+          },
+          {
+            "slug": "gr-g-lyk-kef4-interwar",
+            "sections": [
+              "index4_1",
+              "index4_2",
+              "index4_3",
+              "index4_4",
+              "index4_5"
+            ],
+            "words": 8126
+          },
+          {
+            "slug": "gr-g-lyk-kef5-wwii-outbreak",
+            "sections": [
+              "index5_1",
+              "index5_2",
+              "index5_3"
+            ],
+            "words": 7950
+          },
+          {
+            "slug": "gr-g-lyk-kef5-wwii-end-holocaust",
+            "sections": [
+              "index5_4",
+              "index5_5",
+              "index5_6",
+              "index5_7"
+            ],
+            "words": 5555
+          },
+          {
+            "slug": "gr-g-lyk-kef6-un-cold-war",
+            "sections": [
+              "index6_1",
+              "index6_2",
+              "index6_3",
+              "index6_4"
+            ],
+            "words": 8526
+          },
+          {
+            "slug": "gr-g-lyk-kef6-europe-greece-cyprus",
+            "sections": [
+              "index6_5",
+              "index6_6",
+              "index6_7",
+              "index6_8"
+            ],
+            "words": 7042
+          },
+          {
+            "slug": "gr-g-lyk-kef7-19th-century-culture",
+            "sections": [
+              "index7_1"
+            ],
+            "words": 5886
+          },
+          {
+            "slug": "gr-g-lyk-kef7-20th-century-culture-a",
+            "sections": [
+              "index7_2 (part 1 of 3)"
+            ],
+            "words": 7054
+          },
+          {
+            "slug": "gr-g-lyk-kef7-20th-century-culture-b",
+            "sections": [
+              "index7_2 (part 2 of 3)"
+            ],
+            "words": 7083
+          },
+          {
+            "slug": "gr-g-lyk-kef7-20th-century-culture-c-epilogue",
+            "sections": [
+              "index7_2 (part 3 of 3)",
+              "index_epil"
+            ],
+            "words": 7177
+          }
+        ],
+        "unit_files": "data/sources/gr/chapters/<slug>.txt"
+      }
+    },
+    {
+      "id": "gr-istoria-archaiou-kosmou-a-lykeiou",
+      "title": "Ιστορία του Αρχαίου Κόσμου: Από τους προϊστορικούς πολιτισμούς της Ανατολής έως την εποχή του Ιουστινιανού",
+      "author": "Αντώνης Ν. Μαστραπάς",
+      "publisher": "ΙΤΥΕ «Διόφαντος» / Υπουργείο Παιδείας — Διαδραστικά Σχολικά Βιβλία (ebooks.edu.gr), DSpace id 8547/2696 (html edition); student-book PDF is DSpace handle 8547/2482 (code 22-0021)",
+      "edition": "html-apli (plain HTML edition), per-section pages; current official edition",
+      "grade": "Α΄ Γενικού Λυκείου (Grade 10)",
+      "subject": "world-history-ancient",
+      "language": "el",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2696/Istoria_A-Lykeiou_html-apli/",
+      "license": "© Ministry of Education / ΙΤΥΕ «Διόφαντος». Official Greek state textbooks, freely readable online at ebooks.edu.gr. We store the fetched section pages for verification plus extracted facts and short cited quotes only; see docs/prior-art.md §4.",
+      "acquired": "2026-07-02",
+      "full_book_map": {
+        "mapped": "2026-07-02",
+        "url_pattern": "https://ebooks.edu.gr/ebooks/v/html/8547/2696/Istoria_A-Lykeiou_html-apli/index<roman-chapter><part>_<section>.html (chapters I-VIII; also index_chronological.html, index_terms.html, index_references.html)",
+        "structure": "8 chapters (Ι. Πολιτισμοί της Εγγύς Ανατολής, ΙΙ. Οι Αρχαίοι Έλληνες, ΙΙΙ. Ελληνιστικοί χρόνοι, IV. Ο Ελληνισμός της Δύσης, V. Οι Μεγάλες Κατακτήσεις, VI. Η Ρωμαϊκή Αυτοκρατορία, VII. Η Ύστερη Αρχαιότητα, VIII. Πολιτισμοί της Νότιας Ασίας και της Άπω Ανατολής); 88 section pages fetched incl. chapter-intro pages (index<ch>1_0). Chronological table, term index and bibliography excluded as non-narrative apparatus.",
+        "raw_pages": "data/sources/gr/chapters/raw-a-lyk/  (88 section pages fetched 2026-07-02, UTF-8)",
+        "text_cleaning": "scripts/extract_llm.py html_to_text() applied to the HTML after the <div id=\"eclass_ebook_body\"> marker (drops the site header and the repeated TOC <select> menu); blank lines collapsed. Each unit file begins with a '===== <title> =====' line and uses '----- <page>.html -----' separators between source pages.",
+        "units": [
+          {
+            "slug": "gr-a-lyk-kef1-mesopotamia-egypt",
+            "sections": [
+              "indexI1_0",
+              "indexI1_1",
+              "indexI1_2",
+              "indexI1_3",
+              "indexI1_4",
+              "indexI2_1",
+              "indexI2_2",
+              "indexI2_3",
+              "indexI2_4"
+            ],
+            "words": 7665
+          },
+          {
+            "slug": "gr-a-lyk-kef1-phoenicians-persians",
+            "sections": [
+              "indexI3_1",
+              "indexI3_2",
+              "indexI3_3",
+              "indexI3_4",
+              "indexI4_1",
+              "indexI4_2",
+              "indexI4_3",
+              "indexI4_4",
+              "indexI5_1",
+              "indexI5_2",
+              "indexI5_3",
+              "indexI5_4",
+              "indexI6_1",
+              "indexI6_2",
+              "indexI6_3",
+              "indexI6_4",
+              "indexI7"
+            ],
+            "words": 8626
+          },
+          {
+            "slug": "gr-a-lyk-kef2-aegean-mycenaean",
+            "sections": [
+              "indexII1_0",
+              "indexII1_1",
+              "indexII1_2"
+            ],
+            "words": 6196
+          },
+          {
+            "slug": "gr-a-lyk-kef2-homeric-archaic",
+            "sections": [
+              "indexII2_1",
+              "indexII2_2"
+            ],
+            "words": 7638
+          },
+          {
+            "slug": "gr-a-lyk-kef2-classical",
+            "sections": [
+              "indexII2_3"
+            ],
+            "words": 8994
+          },
+          {
+            "slug": "gr-a-lyk-kef3-hellenistic",
+            "sections": [
+              "indexIII1_0",
+              "indexIII1_1",
+              "indexIII1_2",
+              "indexIII2_1",
+              "indexIII2_2",
+              "indexIII2_3",
+              "indexIII2_4",
+              "indexIII2_5",
+              "indexIII2_6"
+            ],
+            "words": 9619
+          },
+          {
+            "slug": "gr-a-lyk-kef4-west-carthage-rome",
+            "sections": [
+              "indexIV1_0",
+              "indexIV1_1",
+              "indexIV1_2",
+              "indexIV1_3",
+              "indexIV1_4",
+              "indexIV2_1",
+              "indexIV2_2",
+              "indexIV3_1",
+              "indexIV3_2",
+              "indexIV3_3",
+              "indexIV3_4",
+              "indexIV3_5",
+              "indexIV3_6"
+            ],
+            "words": 10876
+          },
+          {
+            "slug": "gr-a-lyk-kef5-roman-expansion",
+            "sections": [
+              "indexV1_0",
+              "indexV1_1",
+              "indexV1_2",
+              "indexV1_3",
+              "indexV2_1",
+              "indexV2_2",
+              "indexV2_3",
+              "indexV2_4"
+            ],
+            "words": 7672
+          },
+          {
+            "slug": "gr-a-lyk-kef6-roman-empire",
+            "sections": [
+              "indexVI1_0",
+              "indexVI1_1",
+              "indexVI1_2",
+              "indexVI1_3",
+              "indexVI1_4",
+              "indexVI2_1",
+              "indexVI2_2",
+              "indexVI2_3",
+              "indexVI2_4",
+              "indexVI2_5"
+            ],
+            "words": 9467
+          },
+          {
+            "slug": "gr-a-lyk-kef7-late-antiquity",
+            "sections": [
+              "indexVII1_0",
+              "indexVII1_1",
+              "indexVII1_2",
+              "indexVII1_3",
+              "indexVII1_4",
+              "indexVII1_5"
+            ],
+            "words": 7379
+          },
+          {
+            "slug": "gr-a-lyk-kef7-justinian-asia",
+            "sections": [
+              "indexVII2_1",
+              "indexVII2_2",
+              "indexVII3_1",
+              "indexVII3_2",
+              "indexVIII1_0",
+              "indexVIII1_1",
+              "indexVIII1_2",
+              "indexVIII1_3",
+              "indexVIII2_1",
+              "indexVIII2_2"
+            ],
+            "words": 9441
+          }
+        ],
+        "unit_files": "data/sources/gr/chapters/<slug>.txt"
+      }
+    },
+    {
+      "id": "gr-istoria-mesaionikou-neoterou-kosmou-b-lykeiou",
+      "title": "Ιστορία του Μεσαιωνικού και του Νεότερου Κόσμου 565-1815",
+      "publisher": "ΙΤΥΕ «Διόφαντος» / Υπουργείο Παιδείας — Διαδραστικά Σχολικά Βιβλία (ebooks.edu.gr), DSpace id 8547/2698 (html edition); student-book PDF is DSpace handle 8547/2492 (code 22-0052-02)",
+      "edition": "html-apli (plain HTML edition), per-section pages; current official edition",
+      "grade": "Β΄ Γενικού Λυκείου (Grade 11)",
+      "subject": "world-history-medieval-early-modern",
+      "language": "el",
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2698/Istoria_B-Lykeiou_html-apli/",
+      "license": "© Ministry of Education / ΙΤΥΕ «Διόφαντος». Official Greek state textbooks, freely readable online at ebooks.edu.gr. We store the fetched section pages for verification plus extracted facts and short cited quotes only; see docs/prior-art.md §4.",
+      "acquired": "2026-07-02",
+      "full_book_map": {
+        "mapped": "2026-07-02",
+        "url_pattern": "https://ebooks.edu.gr/ebooks/v/html/8547/2698/Istoria_B-Lykeiou_html-apli/index<chapter>_<section>.html (chapters 1-7; also index_glos.html, index_bibl.html)",
+        "structure": "7 chapters covering 565-1815 (Byzantium from Justinian's death to 1453, the medieval West, medieval civilisation, Renaissance/Reformation, Ottoman rule, Enlightenment and the revolutions to the Congress of Vienna); 50 numbered section pages. Glossary and bibliography excluded as non-narrative apparatus.",
+        "raw_pages": "data/sources/gr/chapters/raw-b-lyk/  (50 section pages fetched 2026-07-02, UTF-8)",
+        "text_cleaning": "scripts/extract_llm.py html_to_text() applied to the HTML after the <div id=\"eclass_ebook_body\"> marker (drops the site header and the repeated TOC <select> menu); blank lines collapsed. Each unit file begins with a '===== <title> =====' line and uses '----- <page>.html -----' separators between source pages.",
+        "units": [
+          {
+            "slug": "gr-b-lyk-kef1-justinian-verdun",
+            "sections": [
+              "index1_1",
+              "index1_2",
+              "index1_3",
+              "index1_4",
+              "index1_5",
+              "index1_6",
+              "index1_7",
+              "index1_8"
+            ],
+            "words": 8429
+          },
+          {
+            "slug": "gr-b-lyk-kef2-byzantine-apogee",
+            "sections": [
+              "index2_1",
+              "index2_2",
+              "index2_3",
+              "index2_4",
+              "index2_5",
+              "index2_6",
+              "index2_7"
+            ],
+            "words": 7414
+          },
+          {
+            "slug": "gr-b-lyk-kef3-schism-crusades",
+            "sections": [
+              "index3_1",
+              "index3_2",
+              "index3_3",
+              "index3_4",
+              "index3_5",
+              "index3_6",
+              "index3_7"
+            ],
+            "words": 6522
+          },
+          {
+            "slug": "gr-b-lyk-kef4-latinokratia-palaiologoi",
+            "sections": [
+              "index4_1",
+              "index4_2",
+              "index4_3",
+              "index4_4",
+              "index4_5",
+              "index4_6",
+              "index4_7",
+              "index4_8"
+            ],
+            "words": 8044
+          },
+          {
+            "slug": "gr-b-lyk-kef5-medieval-civilization",
+            "sections": [
+              "index5_1",
+              "index5_2",
+              "index5_3",
+              "index5_4"
+            ],
+            "words": 7268
+          },
+          {
+            "slug": "gr-b-lyk-kef6-renaissance-reformation",
+            "sections": [
+              "index6_1",
+              "index6_2",
+              "index6_3",
+              "index6_4"
+            ],
+            "words": 6713
+          },
+          {
+            "slug": "gr-b-lyk-kef6-ottoman-rule-thirty-years-war",
+            "sections": [
+              "index6_5",
+              "index6_6",
+              "index6_7",
+              "index6_8"
+            ],
+            "words": 7834
+          },
+          {
+            "slug": "gr-b-lyk-kef7-enlightenment-revolutions",
+            "sections": [
+              "index7_1",
+              "index7_2",
+              "index7_3",
+              "index7_4"
+            ],
+            "words": 9810
+          },
+          {
+            "slug": "gr-b-lyk-kef7-ottoman-decline-greek-culture",
+            "sections": [
+              "index7_5",
+              "index7_6",
+              "index7_7",
+              "index7_8"
+            ],
+            "words": 6479
+          }
+        ],
+        "unit_files": "data/sources/gr/chapters/<slug>.txt"
+      }
+    }
+  ]
+}

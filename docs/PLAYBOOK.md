@@ -1,0 +1,266 @@
+# The Playbook — how we run this project
+
+> Everything learned building the first 6 lanes (India, Greece, Turkey, Ethiopia +
+> Japan/Mexico samples; 449 events, 429 verified). Read this before adding a country.
+> Companion docs: `sources.md` (where textbooks live), `prior-art.md` (who came before),
+> `llm-extraction.md` (the cheap-model eval), `museums.md` (Phase 1b artifacts).
+> The vision is `../readme.md` (the user's words — never edit it); the roadmap is `../PLAN.md`.
+
+---
+
+## 1. The core insight that makes this work
+
+**Quality of extraction is the whole project.** A timeline of slightly-wrong tellings is
+worse than useless — it would manufacture the very misunderstanding we're trying to cure.
+So every process decision below serves one goal: *the record must faithfully report what
+the textbook teaches, grounded in its own words.*
+
+Three sub-insights everything else follows from:
+
+1. **Facts are not copyrightable; expression is.** We store extracted facts + short cited
+   quotes (≤2 sentences) + links. Never redistribute scans. This is what makes the dataset
+   publishable and legal. (See `prior-art.md` §4.)
+2. **Divergence is the product, not a bug.** When countries teach the same event
+   differently — or omit it — that's first-class data. We show it, never adjudicate it.
+   The readme's rule: "Just leave it, show the differences."
+3. **Cheap models fail in *mechanically detectable* ways.** A weak model's hallucinations
+   are mostly fabricated quotes, invented theme keys, bad dates — all catchable by code.
+   This is why the tiered pipeline (below) works: deterministic validation catches the
+   detectable failures, and a strong model only judges what's left (meaning).
+
+---
+
+## 2. The extraction pipeline (3 tiers)
+
+```
+TIER 1  cheap LLM (deepseek-v4-flash; kimi-k2.6 fallback)   drafts 3-6 events/chapter
+TIER 2  scripts/extract_llm.py validator (no LLM, free)      rejects the mechanically-checkable
+TIER 3  Claude audit (workflow agent, or inline)             judges MEANING, sets status:verified
+```
+
+**Tier 2 catches** (feeds failures back to Tier 1, up to `--retries N`): quote not verbatim
+in source · theme not in vocabulary · invented global_key · id collision/format · non-integer
+dates · missing schema fields · emphasis out of 1-5 · status≠extracted.
+
+**Tier 3 (Claude) catches** what code can't: summary reflects the chapter (not the model's
+outside knowledge) · framing notes neutral & insightful · themes attached only where the
+textbook attaches the spirit · valence errors (e.g. tagging a victor's remorse as
+`defeat-reckoning`) · alignment keys genuinely applicable · translations faithful. Then it
+sets `status: "verified"` and writes to `data/extracted/<cc>/`.
+
+**The division of labor, proven by held-out eval** (`llm-extraction.md`): cheap model owns
+events/dates/quotes/summaries; Claude owns themes + framing. Each is weakest exactly where
+the other is strong.
+
+### Provider notes (hard-won; codified in extract_llm.py)
+- **deepseek-v4-flash** — the workhorse. ~30s/round, cents/chapter, reliable. Use `--retries 4`.
+  Prompt-caching makes retry rounds nearly free on input tokens.
+- **kimi-k2.6** — the quality fallback (262k ctx, swallows oversized units). Quirks: rejects
+  any `temperature ≠ 1`; fences JSON even in json_object mode; reasoning eats the output
+  budget (needs `max_tokens` ~32k); `.cn` endpoint, not `.ai`, for the key we have.
+  **Content-filters some topics** (refused a WWII unit) — a real per-country consideration.
+- Keys live in `keeees.ke` (gitignored). Script reads `DEEPSEEK_API_KEY` / `KIMI_API_KEY`.
+- `set -a; source keeees.ke; set +a` before any run.
+
+---
+
+## 3. The per-country routine
+
+For each new country, run the **generalized workflow** (saved script, see §5). It does:
+
+1. **Enumerate** (1 agent): download the official textbook PDFs/HTML (see `sources.md` for
+   per-country URLs), extract text, split into **extraction units** of ~3-8k words / ≤60KB,
+   capped at ~24 units. One chapter per unit; merge small, split huge. Writes
+   `data/sources/<cc>/chapters/<slug>.txt` + `data/sources/<cc>/manifest.json`.
+2. **Cheap Extract** (1 runner agent/unit, model: haiku): shells `extract_llm.py` with
+   deepseek `--retries 4`; on failure, one kimi round. Drafts → `data/drafts/<cc>/`.
+3. **Audit** (1 Claude agent/unit, pipelined): the Tier-3 audit; verified files →
+   `data/extracted/<cc>/`, drafts deleted.
+
+Then **consolidate** (main loop, see §4 checklist).
+
+### Rules for the audit (give these to every Tier-3 agent)
+- `summary_as_taught`: 2-5 sentences, the **textbook's framing**, written to *move the reader
+  the way the chapter does* (the user's success metric is emotional resonance — grounded).
+- Tag a theme only when **the textbook itself attaches that spirit**. Empty themes > forced tags.
+- `framing_notes`: descriptive, never accusatory. Note what's stressed/softened/omitted/unique.
+  Flag **divergence-watch** when another country teaches it oppositely — descriptively.
+- `alignment.global_key` only from `data/global-events.json`. Verify any wikidata Q-id via the
+  API (`wbsearchentities`) — never guess.
+- `id`: `<cc>-<slug>`, check no collision across `data/extracted/**` and `data/pilot/`.
+- Re-run `--validate-only` after edits; 0 problems before promoting.
+
+---
+
+## 4. Consolidation checklist (after each country lands)
+
+```bash
+set -a; source keeees.ke; set +a                 # if any re-runs needed
+python3 scripts/build_viz_data.py                # merges + asserts id uniqueness & known countries
+```
+Then:
+- [ ] Recover failed drafts: re-validate with `--validate-only`; many failures are validator
+      false-negatives (see §6) → pass instantly after a fix. Genuine paraphrases → hand the
+      draft to an audit agent with "fix-or-drop the flagged quote."
+- [ ] **Prune superseded samples**: when real data covers a pilot sample, remove it from
+      `data/pilot/pilot.json` (e.g. removed `gr-1821`, `gr-wwii`, `gr-civil-war`). Keep samples
+      whose era isn't extracted yet (ancient-Greece samples stay until Α΄/Β΄ Λυκείου books).
+- [ ] Register the country in `data/countries.json` (code, name, name_local, color) — this sets
+      lane order and must exist before build.
+- [ ] Add new **alignment keys** to `data/global-events.json`; tag the same key on *every*
+      country that teaches the event/spirit (both sides of a divergence).
+- [ ] **Grow the theme vocabulary if warranted** (see §7).
+- [ ] Screenshot via headless Chrome (see §5) and eyeball density/labels.
+- [ ] Update `PLAN.md` status + this country's `manifest.json` (incl. any omissions found).
+
+---
+
+## 5. Scripts & commands (the toolbox)
+
+| script | what | run |
+|---|---|---|
+| `scripts/extract_llm.py` | Tier-1 driver + Tier-2 validator. Drives deepseek/kimi, retries against the mechanical gate, keeps failed drafts for diagnosis. | `--provider deepseek --retries 4 --source-file X.txt --country CC --source-title "..." --source-url "..." --out draft.json` |
+| ↳ validate only | run the gate on any file (no API) | `--validate-only F.json --pdf X.pdf` (or `--source-file X.txt`) |
+| ↳ eval | run on lehs101 (gold exists) for model comparison | `--provider kimi --eval` |
+| `scripts/build_viz_data.py` | merge pilot + all `data/extracted/**` + global-events → `viz/data.js`. Asserts no dup ids, all countries registered. | `python3 scripts/build_viz_data.py` |
+| `scripts/tr_extract.py`, `tr_units.py` | one-off helpers from the Turkey run (PDF dump, DP unit-partition). Country-specific; reference, not general. | — |
+
+**Headless screenshot** (verify the viz without a human):
+```bash
+"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless --disable-gpu \
+  --window-size=1440,1250 --screenshot=/tmp/v.png --virtual-time-budget=3500 \
+  "file://$PWD/viz/index.html"            # add #e=<event-id> or #k=<align-key> to deep-link
+```
+The viz reads `viz/data.js` (file://-safe, no server). Deep-link hashes: `#e=jp-wwii` opens an
+event; `#k=national-liberation` activates an alignment/spirit thread.
+
+**Source text extraction** (pypdf installed in user site-packages):
+```python
+from pypdf import PdfReader
+r = PdfReader('x.pdf'); text = "\n".join((p.extract_text() or "") for p in r.pages)
+```
+
+---
+
+## 6. Validator failure classes (each fixed once, free forever)
+
+The validator's verbatim-quote check evolved by meeting real PDF/text-layer artifacts. The
+threshold and tolerances were set **empirically** (page-break quotes score 0.79-0.81 shingle
+coverage, paraphrase 0.00, stitched-sentences 0.70 → threshold **0.75**). Handled now in `_norm`
++ `quote_in_text`:
+- **Unicode punctuation** — curly quotes ' ' " ", en/em dashes – —, ellipsis … → normalized.
+- **Ligatures** — ﬁ ﬂ ﬀ ﬃ ﬄ → fi fl ff ffi ffl.
+- **Line-break hyphenation** — `conver-\nsion` → hyphens stripped both sides (lossless for compare).
+- **Page-break interruption** — running headers/captions split a quote across pages →
+  shingle-coverage match (8-word windows, ≥0.75 must hit).
+- **Explicit omission markers** — `[...]` / `…` in a quote → split into segments, each verbatim.
+
+- **RTL (Persian/Arabic) — a whole artifact family** (learned on Iran, 2026-07-02):
+  (a) **pypdf scrambles RTL word order** — the unit text itself becomes word-salad; no
+  normalizer can fix it. Use **PyMuPDF (fitz)** for RTL PDFs, and eyeball a body page before
+  trusting any "text layer OK" check. (b) Legacy fonts inside otherwise-clean books produce
+  Arabic ي/ك and **inverted lam-alef** (تحوالت for تحولات) on some pages — measure per-unit
+  with the Arabic-yeh ratio; treat garbled passages as unreadable. (c) `_norm` strips
+  **kashida (U+0640) + Arabic diacritics (U+064B-652, U+0670)** + ZWNJ/ZWJ, maps letter
+  variants. (d) Poetry: models quote hemistichs joined with " / " — the validator treats
+  it as a segment separator, like [...].
+
+**Lesson:** when *two different models* both "fail" the same quote after many retries, suspect
+the validator, not the models. Diagnose by reading the raw source around the quote. Most such
+failures recover offline with zero new API cost.
+
+**Escalation path when the cheap model can't quote a script reliably** (Iran): after ~5
+deepseek rounds still failing on many quotes (mixed near-miss coverage + zero-coverage
+half-corrected legacy text), stop paying for more rounds — promote the drafts with
+known-issues notes and send them to Tier-3 audits with explicit QUOTE-REPAIR duty (the
+auditor re-copies each flagged quote verbatim from clean source passages, or swaps to a
+clean supporting quote). Claude's verbatim copying is reliable across scripts; the cheap
+model still did the drafting work, so the economics hold.
+
+Other operational gotchas:
+- Background `tail`-buffered command output can read empty mid-run — wait for the completion
+  notification, don't conclude "still running" from an empty read.
+- Workflow `args` may arrive as a JSON **string**, not an object — scripts parse defensively:
+  `const A = typeof args==='string' ? JSON.parse(args) : (args||{})`.
+- EBA (Turkey) and elearn.moe.gov.et (Ethiopia) **silently truncate** large downloads — use
+  `curl -C - ` resume loops and verify with `file` / pypdf parse before trusting a PDF.
+- Subagents can hit the **session token limit** (resets daily) — when they do, the main loop
+  can still do audits inline. We finished Turkey's last 2 units that way.
+
+---
+
+## 7. The theme vocabulary & its growth protocol
+
+`schema/themes.md` is the controlled vocabulary of shared human **spirits** (heroism,
+sacrifice, refusing-gold, women-rising, …). It is **static within an extraction run**
+(the validator hard-rejects unknown keys) but **grows between runs, by evidence**:
+
+1. Extractors/auditors meeting a spirit with no key put a candidate in the optional
+   `themes_proposed` field (free-form, not validated).
+2. After a country lands, a candidate is **promoted** into the table when the spirit appears
+   in events from **≥2 countries**. The validator parses the table → new key is instantly legal.
+3. **Backfill**: retag earlier events that carried the spirit without a key.
+4. Never rename/repurpose a key (ids are forever); deprecate by note.
+
+History: started at 20 (a pre-data guess capped "~25"). After 172 events, 44 had empty themes
+clustering into 7 new spirits → added `knowledge-quest`, `art-soul`, `uprooted`, `never-again`,
+`one-earth`, `critical-eye`, `common-life`; backfilled 31 events.
+
+---
+
+## 8. Data model & layout (quick ref)
+
+- **Event** = one historical event *as taught by one country* (`schema/event.schema.json`).
+  Same real event → one record per country, linked by `alignment.global_key` (+ optional
+  Wikidata Q-id as neutral anchor). The unit of the whole project.
+- **Alignment keys** (`data/global-events.json`): `kind:"event"` = same real event in N books
+  (anchor: Q-id); `kind:"spirit"` = same human spirit via *different* stories (the heart).
+  Current: wwii, fall-of-constantinople, conquest-of-mexico, harappan-civilisation,
+  cyprus-divide (events); honored-sacrifice, national-liberation (spirits).
+- **Status ladder**: `sample` (hand-authored pilot) → `extracted` (cheap-model draft, gated) →
+  `verified` (Claude-audited). Only build from these; the viz badges them.
+```
+data/
+  countries.json            lane registry (order, color) — MUST list a country before build
+  global-events.json        alignment-key registry
+  pilot/pilot.json          illustrative samples (status:sample) — prune as real data lands
+  sources/<cc>/             manifest.json + chapters/*.txt + raw PDFs (PDFs gitignored)
+  drafts/<cc>/              Tier-1 drafts awaiting audit (transient)
+  extracted/<cc>/           verified events — the real corpus
+scripts/   build_viz_data.py · extract_llm.py
+viz/       index.html (reads data.js) · data.js (generated — never hand-edit)
+```
+
+---
+
+## 9. Standing principles (operationalized from the readme)
+
+1. History is neutral; parties/governments may not be — record what is *taught*, cite it.
+2. Whitewashing exists — don't fix it, **show it**. Omissions are data (e.g. NCERT's
+   rationalisation deleted "Understanding Partition" & the Mughal-courts chapter — recorded
+   in the manifest, not silently dropped).
+3. The point is the **shared spirit** AND the honest **differences**. Both, always.
+4. Make people *moved, easily* — quotes as epigraphs, side-by-side tellings, beautiful quiet
+   typography over dashboards. One moving juxtaposition beats ten charts.
+5. **No one country. One earth.**
+
+---
+
+## 10. Status & next (updated 2026-07-02)
+
+**All six lanes are real.** India (NCERT XII) · Greece (Γ΄ Λυκείου + 1821) · Turkey (4 MEB
+books) · Ethiopia (History 9-12) · Mexico (5 Telebachillerato books incl. the first
+literature corpus) · **Japan (four-layer free-source lane: NHK broadcast-course essays ×80
+lessons via Wayback, MEXT 解説, publisher 趣意書 + 詳説日本史 sample prose, 言語文化 canon
+with Aozora public-domain texts — see docs/sources-japan.md)**. ~730 events, ~99% verified;
+only 5 ancient-Greece samples remain (Α΄/Β΄ Λυκείου books pending).
+Alignment registry: 16 keys; the atomic-bombings thread now has all five distances including
+Japan at the center. Multi-key membership via `alignment.also`.
+**Japan upgrade path pending:** the user is buying + scanning real textbooks (詳説日本史,
+歴史総合, 言語文化) — when scans arrive, build an OCR ingestion step and extract the real
+books as first-class sources, superseding the proxy layers where they overlap.
+
+Next, by payoff: (1) Japan textbook-scan upgrade (when user delivers); (2) viz density
+upgrade (zoom/era-filter — 730 events crowd the lanes); (3) deeper Phase 3 mining +
+side-by-side "one event, N tellings" pages; (4) Phase 4½ taste quiz; (5) next countries
+(Α΄/Β΄ Λυκείου for ancient Greece; then tier-A: Iran, Egypt, China); (6) Phase 1b museums.

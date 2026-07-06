@@ -1,0 +1,242 @@
+{
+ "_note": "Ιστορία του Μεσαιωνικού και του Νεότερου Κόσμου 565-1815 (Β΄ Λυκείου), Κεφ. 3 «Από το Σχίσμα των δύο Εκκλησιών ως την άλωση της Κωνσταντινούπολης από τους Σταυροφόρους (1054-1204)»; drafted by deepseek/deepseek-v4-flash (3 events), Tier-3 semantic audit by Claude 2026-07-02: added gr-sack-of-constantinople-1204 and gr-investiture-controversy, corrected divergence notes against TR/ET extractions, verified all quotes verbatim against source. Note: the 1054 Schism itself is named in the chapter title but not narrated in this unit's text, so no standalone Schism event was extracted.",
+ "events": [
+  {
+   "id": "gr-battle-of-manzikert",
+   "country": "GR",
+   "subject": "national-history",
+   "title": {
+    "en": "Battle of Manzikert and the loss of Asia Minor",
+    "local": "Η μάχη του Ματζικέρτ και η απώλεια της Μικράς Ασίας"
+   },
+   "date": {
+    "start": 1071,
+    "precision": "year",
+    "display": "1071"
+   },
+   "location": [
+    "Manzikert (Asia Minor)",
+    "Asia Minor"
+   ],
+   "actors": [
+    "Romanos IV Diogenes",
+    "Seljuk Turks",
+    "Byzantine army (mercenaries and foreign troops)"
+   ],
+   "summary_as_taught": "In 1071 Emperor Romanos IV Diogenes marched east to stop the Seljuk invasions with an army the chapter shows, through Kedrenos, as unworthy of a Roman emperor — hastily gathered foreigners, and famous soldiers of the Romans reduced to a few men 'broken by poverty and anxiety', unpaid and unarmed. At Manzikert the Byzantine army was decimated and Romanos taken prisoner; he signed a peace treaty and was released, only to be destroyed by his political rivals on his return to Constantinople. The Seljuks used this as a pretext to annul the treaty, and within a decade they conquered most of Asia Minor — the defeat turned into a calamity. At least sixty cities were destroyed, Christians were slaughtered or enslaved, famine and plague completed the ruin, and whole populations fled to the western coasts and the Aegean islands while their emptied lands were settled by Turks: the beginning of the Islamization of a great part of Asia Minor's population.",
+   "quote": {
+    "text": "Ο Αυτοκράτορας ξεκίνησε για την εκστρατεία βιαστικά, με στρατό που δεν άρμοζε σε αυτοκράτορα των Ρωμαίων, αλλά που ήταν χαρακτηριστικός των καιρών: τον αποτελούσαν Βούλγαροι, Ούζοι και άλλοι ξένοι που έτυχε να βρίσκονται εκεί, καθώς επίσης και Φράγκοι και Βαράγγοι.",
+    "translation_en": "The Emperor set out on the campaign hastily, with an army unbefitting an emperor of the Romans, but characteristic of the times: it was made up of Bulgarians, Uzes and other foreigners who happened to be there, as well as Franks and Varangians.",
+    "locator": "Sidebar «Ο στρατός του Ρωμανού Δ' Διογένη» (Γεώργιος Κεδρηνός, II, 668-669), Κεφ. 3 §1β (index3_1.html)"
+   },
+   "themes": [
+    "defeat-reckoning",
+    "uprooted"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter locates the causes at home: half a century of political instability, sale of offices and cuts to military spending, so that the army at Manzikert was 'characteristic of the times'. The aftermath is taught as a human catastrophe through the eyes of Anna Komnene and Matthew of Edessa — slaughter, enslavement, famine, terror driving people into caves and mountains — and §3 extends the arc to Myriokephalon (1176), where Choniates has Manuel I liken himself to Romanos Diogenes. The raiders are described as inspired by the idea of annihilating the enemies of Islam; the flight and replacement of populations is taught as the root of the Turkification and Islamization of Asia Minor. Divergence-watch: Turkey's textbooks teach the same battle (Malazgirt) as a founding victory that opened the gates of Anatolia to the Turks (cf. tr-malazgirt-1071, tr-miryokefalon-1176) — the same two battles, a homeland gained in one book and lost in the other.",
+   "source": {
+    "title": "Ιστορία του Μεσαιωνικού και του Νεότερου Κόσμου 565-1815 (Β΄ Γενικού Λυκείου) — 3. Από το Σχίσμα των δύο Εκκλησιών ως την άλωση της Κωνσταντινούπολης από τους Σταυροφόρους (1054-1204)",
+    "publisher": "Ινστιτούτο Τεχνολογίας Υπολογιστών και Εκδόσεων «Διόφαντος»",
+    "year": 2024,
+    "grade": "Β΄ Γενικού Λυκείου (11th grade)",
+    "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2698/Istoria_B-Lykeiou_html-apli/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "gr-venetian-trade-privileges-1082",
+   "country": "GR",
+   "subject": "national-history",
+   "title": {
+    "en": "The chrysobull of 1082: trade privileges to Venice",
+    "local": "Το χρυσόβουλλο του 1082: εμπορικά προνόμια στη Βενετία"
+   },
+   "date": {
+    "start": 1082,
+    "precision": "year",
+    "display": "1082"
+   },
+   "location": [
+    "Constantinople (Byzantine Empire)",
+    "Venice"
+   ],
+   "actors": [
+    "Alexios I Komnenos",
+    "Venetian merchants",
+    "John II Komnenos",
+    "Manuel I Komnenos",
+    "Enrico Dandolo"
+   ],
+   "summary_as_taught": "With the chrysobull of 1082, in return for Venetian naval help against the Normans, Alexios I granted the Venetians the right to trade freely throughout the empire without paying a single coin in customs duties, together with many shops and three docks in Constantinople. The agreement laid the foundations of Venice's colonial empire in the East — and shook the empire's own commercial system, which ceased to dominate the Mediterranean markets and lost its role as middleman in the Eastern trade. Every attempt to shake off the burden failed: John II was forced, after Venetian attacks on the Aegean islands, to ratify the treaty in full, while Manuel I answered Venetian arrogance by arresting every Venetian in the empire in a single day (1171), and popular fury against the Latins erupted again in 1182. Alarmed, circles within Venice gradually formed the view that only the definitive elimination of Byzantium could secure the Serenissima's monopoly in the trade of the East — a policy whose exponent was Doge Enrico Dandolo.",
+   "quote": {
+    "text": "Και παραχώρησε στους Βενετούς όλα τα εμπορικά καταστήματα που υπήρχαν από την παλιά εβραϊκή σκάλα μέχρι τη Βίγλα καθώς και όλες τις ενδιάμεσες σκάλες (αποβάθρες).",
+    "translation_en": "And he granted to the Venetians all the commercial establishments that existed from the old Jewish wharf as far as the Vigla, as well as all the intermediate wharves (docks).",
+    "locator": "Sidebar «Εμπορικά προνόμια στους Βενετούς» (Άννα Κομνηνή, Αλεξιάς VI, 10), Κεφ. 3 §4α (index3_4.html)"
+   },
+   "themes": [
+    "power-hunger"
+   ],
+   "themes_proposed": [
+    "economic-subordination"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The chapter's introduction names the intensifying economic penetration of the Italians as a defining mark of the whole period 1054-1204. The 1082 privileges are taught as a bargain whose price compounds across a century: each Komnenian attempt to loosen the Venetian grip ends in capitulation or violence, and the section closes by naming Dandolo — drawing a straight line from the chrysobull to 1204. The Choniates sidebar renders Manuel's fury at Venetian insolence in storm imagery; the 1171 mass arrest and the 1182 'massacres and lootings against the Latins' are reported factually, as answers to arrogance, without dwelling on the Byzantine violence itself.",
+   "source": {
+    "title": "Ιστορία του Μεσαιωνικού και του Νεότερου Κόσμου 565-1815 (Β΄ Γενικού Λυκείου) — 3. Από το Σχίσμα των δύο Εκκλησιών ως την άλωση της Κωνσταντινούπολης από τους Σταυροφόρους (1054-1204)",
+    "publisher": "Ινστιτούτο Τεχνολογίας Υπολογιστών και Εκδόσεων «Διόφαντος»",
+    "year": 2024,
+    "grade": "Β΄ Γενικού Λυκείου (11th grade)",
+    "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2698/Istoria_B-Lykeiou_html-apli/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "gr-investiture-controversy",
+   "country": "GR",
+   "subject": "world-history",
+   "title": {
+    "en": "The Investiture Controversy: pope against emperor (1075–1122)",
+    "local": "Η διαμάχη για την περιβολή: η σύγκρουση Εκκλησίας και Κράτους στη Δύση (1075-1122)"
+   },
+   "date": {
+    "start": 1075,
+    "end": 1122,
+    "precision": "year",
+    "display": "1075–1122"
+   },
+   "location": [
+    "Rome",
+    "Germany",
+    "Canossa (Italy)",
+    "Worms"
+   ],
+   "actors": [
+    "Pope Gregory VII",
+    "Emperor Henry IV",
+    "German princes",
+    "Papacy",
+    "Holy Roman Empire"
+   ],
+   "summary_as_taught": "The chapter teaches the struggle between the Church of Rome and the Holy Roman Empire as a fight 'for the mastery of the world', ignited by Pope Gregory VII's reform — abolishing the sale of offices, imposing clerical celibacy and, above all, forbidding emperors to invest bishops. The Dictatus Papae of 1075 set out the papal claims in sentences the textbook quotes bare: only the bishop of Rome can depose bishops, all rulers kiss the pope's feet alone, the pope can depose emperors. Henry IV answered with the synod of Worms (1076), which called the pope a false monk and a rapacious wolf and deposed him; the pope anathematized the emperor and stripped him of all authority, and — the chapter relays the famous story with a cautious 'it is said' — Henry was forced to humble himself before the pope at the fortress of Canossa (1077). The phase closed with the Concordat of Worms (1122), practically a victory for the Church; and the Church's power, the chapter concludes, was displayed above all in the Crusades.",
+   "quote": {
+    "text": "Ο πάπας μπορεί να καθαιρεί αυτοκράτορες. Καμιά σύνοδος δεν μπορεί να συγκληθεί χωρίς την έγκριση του",
+    "translation_en": "The pope can depose emperors. No synod may be convened without his approval.",
+    "locator": "Sidebar «Αποσπάσματα από την παπική γνωμοδότηση» (Dictatus Papae, στο J. Le Goff), Κεφ. 3 §6γ (index3_6.html)"
+   },
+   "themes": [],
+   "emphasis": 2,
+   "framing_notes": "Taught in the Western-Europe half of the chapter as the background that explains the Crusades: the chapter's introduction names the pope's power imposing itself on the German kings as one of the period's defining changes, and §6γ ends by stating that the Church's strength showed itself above all in the Crusades — the bridge into §7. The textbook lets the Dictatus Papae excerpts speak for themselves (rulers kissing the pope's feet, emperors deposed) and hedges the Canossa legend with 'it is said' (Λέγεται). A study question asks students to discuss the relation of secular and ecclesiastical power in the West — a struggle foreign to the Byzantine half of the chapter, where no such contest between emperor and patriarch is described.",
+   "source": {
+    "title": "Ιστορία του Μεσαιωνικού και του Νεότερου Κόσμου 565-1815 (Β΄ Γενικού Λυκείου) — 3. Από το Σχίσμα των δύο Εκκλησιών ως την άλωση της Κωνσταντινούπολης από τους Σταυροφόρους (1054-1204)",
+    "publisher": "Ινστιτούτο Τεχνολογίας Υπολογιστών και Εκδόσεων «Διόφαντος»",
+    "year": 2024,
+    "grade": "Β΄ Γενικού Λυκείου (11th grade)",
+    "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2698/Istoria_B-Lykeiou_html-apli/",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "gr-first-crusade-proclamation",
+   "country": "GR",
+   "subject": "world-history",
+   "title": {
+    "en": "Pope Urban II proclaims the First Crusade",
+    "local": "Η κήρυξη της Πρώτης Σταυροφορίας από τον πάπα Ουρβανό Β'"
+   },
+   "date": {
+    "start": 1095,
+    "end": 1099,
+    "precision": "year",
+    "display": "November 1095 – July 1099"
+   },
+   "location": [
+    "Western Europe",
+    "Constantinople (Byzantine Empire)",
+    "Asia Minor",
+    "Jerusalem"
+   ],
+   "actors": [
+    "Pope Urban II",
+    "Alexios I Komnenos",
+    "Godfrey of Bouillon",
+    "Crusader armies",
+    "Seljuk Turks"
+   ],
+   "summary_as_taught": "The chapter traces the crusading idea to the revival of pilgrimages to the Holy Lands and to intense Western rumors of Turkish atrocities against pilgrims — and then states plainly that this explanation of the chroniclers is not confirmed by historical research: the initiative came from the popes, who had already given the character of holy war to the Spanish Reconquista and sought leverage against the German emperor. The idea of crusade was foreign to Byzantium; Alexios I had asked the West for mercenaries, not crusaders, and received them with distrust. In November 1095 Urban II called the faithful to holy war with the cry 'God wills it', and many answered, seeing a chance to secure eternal salvation and escape hunger and hardship at once. A disorganized people's crusade looted its way across Byzantine territory and was annihilated in Asia Minor; the feudal lords who followed, bound by oath to return former imperial lands to Alexios, defeated the Turks at Dorylaion (1097) and stormed Jerusalem in July 1099, turning it into a Frankish kingdom. The chapter's balance sheet is bleak: none of the proclaimed aims was achieved, hatred between Christians and Muslims was rekindled, Greek-Latin enmity deepened until the Fourth Crusade led to the fall of Constantinople, and Richard the Lionheart's sale of Cyprus to the Lusignans opened four centuries of Latin rule on the island.",
+   "quote": {
+    "text": "Γιατί αυτή η χώρα, που περιβάλλεται από όλες τις μεριές από θάλασσα και οροσειρές, είναι υπερπλήρης από σας. Δεν της περισσεύουν τα πλούτη. Μόλις και μεταβίας μπορεί να θρέψει αυτούς που την καλλιεργούν. Γι' αυτό αλληλοτρώγεστε και σπαράζετε μεταξύ σας. Πάψτε πια τις εχθρότητες, ας σταματήσουν οι διαφωνίες κι ας πάρουν τέλος οι πόλεμοι μεταξύ σας αφήστε κάθε μίσος και διχογνωμία να κοιμηθούν. Πάρτε το δρόμο για τους Αγίους Τόπους, ελευθερώσετε αυτή τη γη από το γένος του Διαβόλου και υποτάξτε τη σε σας.",
+    "translation_en": "For this land, surrounded on every side by sea and mountain ranges, is overfull with you. Its riches do not suffice; it can barely feed those who till it. That is why you devour and tear one another apart. Cease your hostilities, let disagreements stop and the wars among you come to an end; let every hatred and discord be laid to sleep. Take the road to the Holy Lands, free that land from the race of the Devil and subject it to yourselves.",
+    "locator": "Sidebar «Ο πάπας κηρύσσει τη Σταυροφορία» (Γουλιέλμος από την Τύρο), Κεφ. 3 §7α (index3_7.html)"
+   },
+   "themes": [
+    "critical-eye"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Notably source-critical teaching: the textbook explicitly rejects the 12th-century chroniclers' claim that Turkish fanaticism caused the crusades ('this view is not confirmed by historical research'), and a study question asks students to sort the pope's own arguments into spiritual-religious and material ones — the chosen excerpt of Urban's speech leads with overpopulation and hunger, not faith. Papal power politics and Europe's economic expansionism are named as the real drivers, and the crusades are said to have 'undermined Byzantium and contributed to its fall'. Byzantium's distance from the whole idea is stressed (Alexios expected mercenaries, not crusaders). Divergence-watch: Turkey's Tarih 10 teaches the same crusades as the struggle of Crescent and Cross breaking against Anatolia (tr-hacli-seferleri), and Ethiopia's world history as one of the medieval encounters of faiths — the Greek telling centers what the crusades did to Byzantium.",
+   "source": {
+    "title": "Ιστορία του Μεσαιωνικού και του Νεότερου Κόσμου 565-1815 (Β΄ Γενικού Λυκείου) — 3. Από το Σχίσμα των δύο Εκκλησιών ως την άλωση της Κωνσταντινούπολης από τους Σταυροφόρους (1054-1204)",
+    "publisher": "Ινστιτούτο Τεχνολογίας Υπολογιστών και Εκδόσεων «Διόφαντος»",
+    "year": 2024,
+    "grade": "Β΄ Γενικού Λυκείου (11th grade)",
+    "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2698/Istoria_B-Lykeiou_html-apli/",
+    "kind": "official-textbook"
+   },
+   "alignment": {
+    "global_key": "crusades"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "gr-sack-of-constantinople-1204",
+   "country": "GR",
+   "subject": "national-history",
+   "title": {
+    "en": "Sack of Constantinople by the Fourth Crusade (1204)",
+    "local": "Η άλωση της Κωνσταντινούπολης από τους Σταυροφόρους (1204)"
+   },
+   "date": {
+    "start": 1204,
+    "precision": "day",
+    "display": "13 April 1204"
+   },
+   "location": [
+    "Constantinople (Byzantine Empire)"
+   ],
+   "actors": [
+    "Crusaders of the Fourth Crusade",
+    "Pope Innocent III",
+    "Boniface of Montferrat",
+    "Venetians",
+    "Isaac II Angelos",
+    "Alexios V Doukas Mourtzouphlos"
+   ],
+   "summary_as_taught": "At the end of the 12th century the empire's political, military and economic weakness was plain to all, and in this heavy climate the Fourth Crusade unfolded: conceived by the ambitious Pope Innocent III around a vague and indefinable aim, with Venice contracted, for a fee, to carry and supply the armies bound for Egypt or Syria. In January 1203 the crusaders accepted the deposed Isaac II Angelos's proposal to restore him; the decision to attack Constantinople, the chapter says, appears to have been finalized at Corfu, and the crusaders who first beheld the Queen of Cities shuddered — no man was so unmoved as not to tremble before a city so rich. They took it in July 1203 and restored Isaac, but stayed the winter; Latin arrogance and crushing taxation inflamed the population, Alexios V Mourtzouphlos seized the throne, and in March 1204 the crusaders signed the partition of the empire (the Partitio Romaniae). On 13 April 1204 the city fell, and the massacres and lootings surpassed every precedent — even Pope Innocent III condemned the faithful of Christ who 'swam in Christian blood' — while precious works of art were carried off to adorn the cathedrals and noble towers of the West. With this fall begins the long Frankokratia in the Greek lands, lasting in some regions until the 17th century.",
+   "quote": {
+    "text": "Αυτοί οι πιστοί του Χριστού, που όφειλαν να στραφούν εναντίον των απίστων, κολύμπησαν στο χριστιανικό αίμα. Δεν λογάριασαν, ούτε θρησκεία, ούτε ηλικία, ούτε φύλο.",
+    "translation_en": "These faithful of Christ, who ought to have turned against the infidels, swam in Christian blood. They spared neither religion, nor age, nor sex.",
+    "locator": "Sidebar «Ο πάπας Ιννοκέντιος στηλιτεύει το μένος των Σταυροφόρων», Κεφ. 3 §7δ-ε (index3_7.html)"
+   },
+   "themes": [
+    "defeat-reckoning"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter's culminating event — the unit's very title runs 'from the Schism to the fall of Constantinople to the Crusaders'. The indictment is delivered in Western voices: Villehardouin's crusaders shudder at the richest city in the world, then Innocent III himself condemns what they did to it — a betrayal of Christians by Christians needs no Greek accuser. Venice's role is prepared in §4 (circles around Dandolo concluding only Byzantium's elimination would secure their monopoly), though §7 attributes the crusade's idea to Innocent III and notes the attack decision matured en route; the Byzantine side's own failures (dynastic intrigue, Mourtzouphlos's coup, Alexios V's flight) are not softened. No casualty figures are given; the grief is carried by the looted churches and the bronze horses of the Hippodrome shown standing today in Venice. Divergence-watch: Turkey's Tarih 10 records the same sack inside its crusades unit (tr-hacli-seferleri), with the comment that Byzantium suffered the greatest harm while Turkish dominance in Anatolia grew stronger; Ethiopia's world history notes the Fourth Crusade turning to loot 'fellow-Christian Constantinople' as the expeditions' final contradiction (et-crusades-holy-land). Here alone the sack is the destination the whole chapter walks toward — a Greek wound inflicted by fellow Christians, the opening of centuries of Frankish rule, taught a chapter before the Ottoman conquest of 1453.",
+   "source": {
+    "title": "Ιστορία του Μεσαιωνικού και του Νεότερου Κόσμου 565-1815 (Β΄ Γενικού Λυκείου) — 3. Από το Σχίσμα των δύο Εκκλησιών ως την άλωση της Κωνσταντινούπολης από τους Σταυροφόρους (1054-1204)",
+    "publisher": "Ινστιτούτο Τεχνολογίας Υπολογιστών και Εκδόσεων «Διόφαντος»",
+    "year": 2024,
+    "grade": "Β΄ Γενικού Λυκείου (11th grade)",
+    "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2698/Istoria_B-Lykeiou_html-apli/",
+    "kind": "official-textbook"
+   },
+   "alignment": {
+    "global_key": "crusades"
+   },
+   "status": "verified"
+  }
+ ]
+}

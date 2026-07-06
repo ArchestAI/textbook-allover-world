@@ -1,0 +1,24 @@
+{
+ "_note": "ILLUSTRATIVE PILOT DATA. Hand-authored to demonstrate schema + visualization before real textbook extraction (Phase 2). Every record has source.kind='illustrative-sample' and status='sample'. Framings reflect well-documented general tendencies of each country's curriculum, not verified passages. 2026-06-12: removed sample gr-1821 — superseded by real extraction in data/extracted/gr/. 2026-06-13: removed samples gr-wwii, gr-civil-war — superseded by real Γ΄ Λυκείου extraction. 2026-07-02: removed all 7 MX samples — superseded by real Telebachillerato extraction (data/extracted/mx/). 2026-07-02: removed all 8 JP samples — superseded by real four-layer extraction (data/extracted/jp/). 2026-07-02: removed the final 5 GR ancient samples — superseded by real Α΄/Β΄ Λυκείου extraction. THE PILOT PHASE IS COMPLETE: every event in the corpus is now real.",
+ "countries": [
+  {
+   "code": "JP",
+   "name": "Japan",
+   "name_local": "日本",
+   "color": "#d4544f"
+  },
+  {
+   "code": "GR",
+   "name": "Greece",
+   "name_local": "Ελλάδα",
+   "color": "#4f7fd4"
+  },
+  {
+   "code": "MX",
+   "name": "Mexico",
+   "name_local": "México",
+   "color": "#4fa86b"
+  }
+ ],
+ "events": []
+}

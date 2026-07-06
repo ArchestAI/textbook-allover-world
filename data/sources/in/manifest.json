@@ -1,0 +1,37 @@
+{
+  "country": "IN",
+  "sources": [
+    {
+      "id": "in-ncert-themes-indian-history",
+      "title": "Themes in Indian History, Parts I–III (complete current series)",
+      "publisher": "NCERT (National Council of Educational Research and Training)",
+      "edition": "Reprint 2026-27",
+      "grade": "Class XII",
+      "subject": "national-history",
+      "language": "en",
+      "url_pattern": "https://ncert.nic.in/textbook/pdf/lehs<part><chapter>.pdf",
+      "license": "© NCERT. Official PDFs freely downloadable from ncert.nic.in. We store extracted facts and short cited quotes only; see docs/prior-art.md §4.",
+      "files": [
+        "lehs101.pdf — Theme 1: Bricks, Beads and Bones (Harappan Civilisation)",
+        "lehs102.pdf — Theme 2: Kings, Farmers and Towns (c. 600 BCE–600 CE)",
+        "lehs103.pdf — Theme 3: Kinship, Caste and Class (the Mahabharata)",
+        "lehs104.pdf — Theme 4: Thinkers, Beliefs and Buildings (Buddha, Sanchi)",
+        "lehs201.pdf — Theme 5: Through the Eyes of Travellers (Al-Biruni, Ibn Battuta, Bernier)",
+        "lehs202.pdf — Theme 6: Bhakti-Sufi Traditions",
+        "lehs203.pdf — Theme 7: An Imperial Capital: Vijayanagara",
+        "lehs204.pdf — Theme 8: Peasants, Zamindars and the State (Mughal agrarian)",
+        "lehs301.pdf — Theme 9: Colonialism and the Countryside",
+        "lehs302.pdf — Theme 10: Rebels and the Raj (1857)",
+        "lehs303.pdf — Theme 11: Mahatma Gandhi and the Nationalist Movement",
+        "lehs304.pdf — Theme 12: Framing the Constitution"
+      ],
+      "omissions_note": "FINDING (2026-06-12): the pre-2022 series had 15 themes. NCERT's 'rationalisation' removed at least 'Kings and Chronicles' (Mughal court histories) and 'Understanding Partition' from the current official edition (their PDF slots now 404). The Mughal era survives only via agrarian/travel/devotional chapters; Partition appears only inside the Gandhi chapter's final pages. Curricular omission is first-class data for this project — consider extracting the archived pre-2022 chapters as a clearly-labelled separate source for an 'editions diff' case study.",
+      "acquired": "2026-06-12",
+      "extraction": {
+        "outputs": "data/extracted/in/lehs*.json (12 files, 70 events, all verified)",
+        "method": "Per-chapter extractor agent (full-text read → schema records, status 'extracted') piped into an independent adversarial verifier agent (re-extracts PDF text, checks every date/name/number/quote verbatim, fixes in place, upgrades to 'verified'). Orchestrated by workflow extract-india-plus-greek-scout, run wf_0dad2d9a-b0d.",
+        "coverage": "Complete current edition."
+      }
+    }
+  ]
+}

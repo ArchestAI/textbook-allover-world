@@ -1,0 +1,372 @@
+{
+ "_note": "NHK高校講座 日本史 学習メモ 第38〜40回 戦後 (監修・講師: 武藤正人, 2019), kind broadcast-course, drafted by deepseek/deepseek-v4-flash, audited 2026-07-02 (Tier-3 semantic audit: constitution actors as Shidehara cabinet per source; 第40回 politics+economy merged into one event per the episode's own study-prompt grouping to meet the 3-8 gate; framing notes kept descriptive, lecture-memo register noted throughout; cold-war alignment Q8683 verified against Wikidata; no id collisions with extracted/pilot).",
+ "events": [
+  {
+   "id": "jp-occupation-reforms",
+   "country": "JP",
+   "subject": "national-history",
+   "title": {
+    "en": "Occupation and the Five Major Reforms",
+    "local": "占領と国内改革"
+   },
+   "date": {
+    "start": 1945,
+    "end": 1947,
+    "precision": "year",
+    "display": "1945–1947"
+   },
+   "location": [
+    "Japan under Allied occupation",
+    "Tokyo"
+   ],
+   "actors": [
+    "Douglas MacArthur",
+    "GHQ/SCAP",
+    "Japanese government"
+   ],
+   "summary_as_taught": "On the basis of the Potsdam Declaration Japan had accepted, Allied forces under MacArthur as Supreme Commander moved into Japan; GHQ, set up in Tokyo, ruled indirectly, issuing its occupation policies to the Japanese government as directives. The basic line was the removal of militarism and democratization: the army was dissolved, the war's leaders were arrested, and twenty-eight of them were indicted as Class A war-crimes suspects and tried at the Tokyo Trial. GHQ's Five Major Reforms directive — liberation of women, guarantee of workers' right to organize, democratization of education, abolition of the secret-police system, democratization of the economy — brought suffrage for all men and women aged twenty and over and the first women in the Diet, laws fostering labor unions, the 6-3-3-4 school system, the abolition of the Peace Preservation Law and the Special Higher Police, the dissolution of the zaibatsu, and land reform. Yet even as democratization advanced, the land itself lay devastated: swelling unemployment, food shortages and fierce inflation made the people's daily life desperately hard.",
+   "quote": {
+    "text": "これにより、選挙法が改正されて満20歳以上の男女に参政権が与えられて女性議員が誕生し、労働組合を育成する法整備がすすみ、教育基本法や学校教育法が制定されて、6・3・3・4制の学校制度がはじまった。",
+    "translation_en": "As a result, the election law was revised, giving suffrage to all men and women aged twenty and over, and women Diet members were born; legal groundwork to foster labor unions went forward; and the Fundamental Law of Education and the School Education Law were enacted, beginning the 6-3-3-4 school system.",
+    "locator": "NHK高校講座 日本史 学習メモ 第38回"
+   },
+   "themes": [
+    "reform",
+    "defeat-reckoning"
+   ],
+   "emphasis": 5,
+   "framing_notes": "Broadcast-course register: a lecture memo by 武藤正人, opening with study questions, not a textbook page. The reforms are narrated as GHQ directives which the Japanese government carries out — the mechanism of indirect rule is itself the lesson — and democratization is paired in a single closing sentence with the people's hardship. The war that produced the occupation enters only as 敗戦 (defeat) and as leaders indicted at the Tokyo Trial, reported in one factual clause with no discussion of the tribunal or of the war in Asia — the unit begins after the end. Where the GR/TR/ET/MX lanes narrate Japan's war years from various receiving and observing ends, this telling starts at the rebuilding; the atomic bombings do not appear anywhere in the unit.",
+   "source": {
+    "title": "NHK高校講座 日本史 学習メモ 第38回 (占領と国内改革)",
+    "publisher": "NHK",
+    "year": 2019,
+    "grade": "high school",
+    "url": "https://web.archive.org/web/20200401204530/https://www.nhk.or.jp/kokokoza/tv/nihonshi/archive/19_nihonshi_38.pdf",
+    "kind": "broadcast-course"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "jp-constitution-enactment",
+   "country": "JP",
+   "subject": "national-history",
+   "title": {
+    "en": "Enactment of the Constitution of Japan",
+    "local": "日本国憲法の制定"
+   },
+   "date": {
+    "start": 1945,
+    "end": 1947,
+    "precision": "year",
+    "display": "1945–1947"
+   },
+   "location": [
+    "Tokyo"
+   ],
+   "actors": [
+    "GHQ",
+    "Shidehara Kijūrō cabinet",
+    "Imperial Diet"
+   ],
+   "summary_as_taught": "In October 1945 GHQ instructed the Shidehara cabinet to revise the constitution; the revision outline the government produced the following February was rejected by GHQ as conservative, and GHQ drew up a revision draft of its own, consulting Japan's private constitutional drafts and foreign examples. The government reworked this into a new bill, published in April 1946, which passed through deliberation in the Imperial Diet and was promulgated as the Constitution of Japan on November 3, 1946, taking effect from May 3, 1947. The new constitution set out three principles — popular sovereignty, respect for fundamental human rights, and renunciation of war (pacifism) — and the emperor was defined as the symbol of the unity of the people. On its foundation many institutions were remade: a Local Autonomy Law under which governors and mayors are chosen by direct election, a new Civil Code establishing a family system of equal rights for men and women, and a Supreme Court holding the power to review the constitutionality of legislation.",
+   "quote": {
+    "text": "天皇は国民統合の象徴と定められた。",
+    "translation_en": "The emperor was defined as the symbol of the unity of the people.",
+    "locator": "NHK高校講座 日本史 学習メモ 第38回"
+   },
+   "themes": [
+    "reform"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The memo's own introduction assigns the constitution 'a great role in setting the direction of postwar Japanese society' and asks by what course and against what historical background it was made; the answer given is procedural — instruction, rejection of the conservative outline, GHQ's own draft, Diet deliberation — with no controversy raised over the text's foreign origin. That GHQ consulted Japanese private drafts and foreign examples is noted, giving the GHQ-drafted text a partly Japanese lineage within the memo's own account. 戦争放棄 (renunciation of war) is listed flatly as one of the three principles, without elaboration into a vow or any link to the war's destruction — a striking spareness next to how other lanes teach the price of that war. Lecture-memo register (武藤正人), not a textbook page.",
+   "source": {
+    "title": "NHK高校講座 日本史 学習メモ 第38回 (占領と国内改革)",
+    "publisher": "NHK",
+    "year": 2019,
+    "grade": "high school",
+    "url": "https://web.archive.org/web/20200401204530/https://www.nhk.or.jp/kokokoza/tv/nihonshi/archive/19_nihonshi_38.pdf",
+    "kind": "broadcast-course"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "jp-cold-war-korean-war",
+   "country": "JP",
+   "subject": "national-history",
+   "title": {
+    "en": "The Cold War begins; the Korean War revives Japan's economy",
+    "local": "冷戦の開始と経済復興"
+   },
+   "date": {
+    "start": 1945,
+    "end": 1950,
+    "precision": "year",
+    "display": "1945–1950"
+   },
+   "location": [
+    "Japan",
+    "Korean Peninsula",
+    "China"
+   ],
+   "actors": [
+    "United States",
+    "Soviet Union",
+    "GHQ",
+    "National Police Reserve"
+   ],
+   "summary_as_taught": "In October 1945 the Allied countries, reflecting on the enormous sacrifices of the Second World War, created the United Nations, centered on a Security Council with the United States, Britain, France, the Soviet Union and China as permanent members. But from around 1947 the confrontation called the Cold War became plain between the US and the USSR and the UN's security system began to shake: NATO in 1949, the Warsaw Pact in 1955, and a two-camp order that would long weigh on international society. The Korean peninsula, divided under US and Soviet occupation, split in 1948 into the Republic of Korea and the DPRK, and in 1949 the Communist Party, victorious in the civil war, established the People's Republic of China. Amid all this, American policy toward Japan turned — from democratization first, to raising Japan into a strong state of the free camp. When the Korean War broke out in 1950, Japan became the base from which UN forces sortied, and the special-procurement boom breathed life back into the Japanese economy — while the Red Purge of communists intensified, purged public figures returned, and at GHQ's direction the National Police Reserve was created.",
+   "quote": {
+    "text": "1950年に朝鮮戦争が勃発すると、日本は国連軍が出撃する基地となり、その特需によって日本経済は息をふきかえした。",
+    "translation_en": "When the Korean War broke out in 1950, Japan became the base from which UN forces sortied, and through the special procurements it brought, the Japanese economy breathed again.",
+    "locator": "NHK高校講座 日本史 学習メモ 第38回"
+   },
+   "themes": [
+    "one-earth"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The Cold War is taught as the shaping condition of occupied Japan, in the professor's lecture-memo voice. The memo lets an irony stand without comment: the UN, born of the Allies' reflection on the war's enormous sacrifice, is destabilized within two years — and Japan's economic resurrection comes from a war next door, reported in the vivid phrase 息をふきかえした ('breathed again'). The Red Purge, the return of depurged wartime figures and the creation of the Police Reserve are listed in the same breath, with no comment on the tension between rearmament and the new constitution. Korea appears as geography and catalyst; the Korean experience of the same war is outside the frame.",
+   "alignment": {
+    "global_key": "cold-war",
+    "wikidata": "Q8683"
+   },
+   "source": {
+    "title": "NHK高校講座 日本史 学習メモ 第38回 (占領と国内改革)",
+    "publisher": "NHK",
+    "year": 2019,
+    "grade": "high school",
+    "url": "https://web.archive.org/web/20200401204530/https://www.nhk.or.jp/kokokoza/tv/nihonshi/archive/19_nihonshi_38.pdf",
+    "kind": "broadcast-course"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "jp-san-francisco-peace-treaty",
+   "country": "JP",
+   "subject": "national-history",
+   "title": {
+    "en": "The San Francisco Peace Treaty and the return of sovereignty",
+    "local": "サンフランシスコ平和条約と主権回復"
+   },
+   "date": {
+    "start": 1951,
+    "end": 1954,
+    "precision": "year",
+    "display": "1951–1954"
+   },
+   "location": [
+    "San Francisco",
+    "Japan",
+    "Okinawa"
+   ],
+   "actors": [
+    "Third Yoshida Shigeru cabinet",
+    "United States",
+    "48 signatory nations"
+   ],
+   "summary_as_taught": "In September 1951 the peace conference met in San Francisco, and Japan signed the peace treaty with 48 countries including the United States; when it took effect the following April, Japan recovered its sovereignty as an independent state. With that, Japan recognized Korea's independence, renounced its claims to Taiwan, the Kuril Islands and southern Sakhalin, and accepted that the Amami, Okinawa and Ogasawara islands would remain under American administration. On the same day the Japan–US Security Treaty was signed: on the stated grounds of guarding the peace of the Far East and Japan's security, American forces would go on being stationed in Japan even after independence — behind which lay the third Yoshida cabinet's intent to put economic recovery first under the shelter of American security. The 1952 Administrative Agreement had Japan share the costs of the bases; the government took a course of building up defense strength, reorganizing the Police Reserve into the Safety Force in 1952, and in 1954, under the MSA agreement with the United States, the Self-Defense Forces and the Defense Agency were founded.",
+   "quote": {
+    "text": "平和条約の調印と同じ日、日米安全保障条約（安保条約）が調印され、極東の平和と日本の安全をまもるという理由で、日本の独立後もアメリカ軍が駐留をつづけることになった。",
+    "translation_en": "On the same day as the signing of the peace treaty, the Japan–US Security Treaty was signed, and on the grounds of guarding the peace of the Far East and Japan's security, American forces would continue to be stationed in Japan even after independence.",
+    "locator": "NHK高校講座 日本史 学習メモ 第39回"
+   },
+   "themes": [],
+   "emphasis": 4,
+   "framing_notes": "The recovery of sovereignty is the arc's payoff, but every cost is enumerated in the same level voice: territories renounced, Okinawa and the other islands left under American administration (no lament attached), and a permanent garrison justified in the treaty's terms — the memo's phrasing という理由で ('on the stated grounds that') holds the official rationale at a slight arm's length without contesting it. Yoshida's economics-first-under-American-protection line is explained as strategy, not judged. The rearmament steps — Safety Force, then SDF — are listed without raising the constitutional question the previous episode's peace clause might invite. Lecture-memo register (武藤正人).",
+   "source": {
+    "title": "NHK高校講座 日本史 学習メモ 第39回 (国際社会への復帰と高度経済成長)",
+    "publisher": "NHK",
+    "year": 2019,
+    "grade": "high school",
+    "url": "https://web.archive.org/web/20200401204206/https://www.nhk.or.jp/kokokoza/tv/nihonshi/archive/19_nihonshi_39.pdf",
+    "kind": "broadcast-course"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "jp-anpo-struggle",
+   "country": "JP",
+   "subject": "national-history",
+   "title": {
+    "en": "The 1955 system and the Anpo struggle",
+    "local": "安保改定と国内対立（55年体制と安保闘争）"
+   },
+   "date": {
+    "start": 1954,
+    "end": 1960,
+    "precision": "year",
+    "display": "1954–1960"
+   },
+   "location": [
+    "Tokyo",
+    "National Diet"
+   ],
+   "actors": [
+    "Hatoyama Ichirō",
+    "Kishi Nobusuke",
+    "Liberal Democratic Party",
+    "Japan Socialist Party",
+    "labor unions, students and ordinary citizens"
+   ],
+   "summary_as_taught": "When the Yoshida cabinet fell at the end of 1954 over the shipbuilding scandal, the Hatoyama cabinet called for an 'autonomous constitution' and rearmament; against this the Japan Socialist Party, split into left and right, reunified and secured the one-third of seats needed to block constitutional revision, while on the conservative side the Japan Democratic Party and the Liberal Party merged into the Liberal Democratic Party. The arrangement formed in 1955 — the conservatives, centered on the LDP, holding power, with the Socialists and the progressive camp opposing them — is called the 55 system, and it lasted thirty-eight years. The Kishi cabinet, formed in 1957, preached a 'new Japan–US era' and signed the revised Security Treaty in January 1960 — and opposition boiled up on the fear that Japan, inside America's Asian strategic order, risked being dragged into war. When the LDP forced the treaty's approval through the Diet in May, labor unions, students and great numbers of ordinary citizens joined vast demonstrations to block it — the Anpo struggle; the new treaty passed into force automatically in June amid the continuing protests, and the moment it took effect, the Kishi cabinet resigned en masse.",
+   "quote": {
+    "text": "5月、自民党が条約承認の強行採決を行うと、労働組合、学生、多数の一般市民が参加して大規模なデモによる阻止行動を行った（安保闘争）。",
+    "translation_en": "In May, when the LDP forced the vote approving the treaty, labor unions, students and a great number of ordinary citizens joined in vast demonstrations to block it (the Anpo struggle).",
+    "locator": "NHK高校講座 日本史 学習メモ 第39回"
+   },
+   "themes": [],
+   "emphasis": 4,
+   "framing_notes": "The memo gives the party system and the street equal billing. The protesters' motive is stated in their own terms — the danger of being dragged into war within America's Asian strategy — and the government's act is named plainly with the loaded word 強行採決 (forced vote), yet no side is endorsed: the sequence forced vote → mass demonstrations → automatic passage → cabinet resignation is left to speak for itself. This is the unit's one scene of mass politics, where ordinary citizens appear as actors in security policy; the deaths and violence of June 1960 are not mentioned. Lecture-memo register (武藤正人).",
+   "source": {
+    "title": "NHK高校講座 日本史 学習メモ 第39回 (国際社会への復帰と高度経済成長)",
+    "publisher": "NHK",
+    "year": 2019,
+    "grade": "high school",
+    "url": "https://web.archive.org/web/20200401204206/https://www.nhk.or.jp/kokokoza/tv/nihonshi/archive/19_nihonshi_39.pdf",
+    "kind": "broadcast-course"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "jp-high-economic-growth-olympics",
+   "country": "JP",
+   "subject": "national-history",
+   "title": {
+    "en": "High economic growth and the Tokyo Olympics",
+    "local": "高度経済成長と東京オリンピック"
+   },
+   "date": {
+    "start": 1955,
+    "end": 1973,
+    "precision": "year",
+    "display": "1955–1970s"
+   },
+   "location": [
+    "Japan",
+    "Tokyo",
+    "Osaka",
+    "Minamata"
+   ],
+   "actors": [
+    "Ikeda Hayato cabinet",
+    "Japanese industry",
+    "reformist local governments"
+   ],
+   "summary_as_taught": "From 1955 into the 1970s Japan grew at extraordinary speed, and the engine the memo names is the Income Doubling Plan of the Ikeda cabinet of 1960 — double the GNP within ten years — which drove the building of infrastructure and the shift of the industrial structure toward mining and manufacturing, while technological innovation sharpened Japan's international competitiveness and exports swelled. The economy outran its own plan: by 1968 Japan's GNP was second in the capitalist world after America, and the GNP of 1970 reached 1.7 times the plan's target. The main factors were economy-first policy, an energy revolution accompanied by resource development, cheap crude oil from the Middle East and a weak yen; and in 1964 the Tokyo Olympics, in 1970 the Osaka World Exposition, displayed Japan's postwar recovery and economic power to the world. But the changes bred problems: the pollution diseases, Minamata disease above all, drew great social attention, and housing shortage, noise, surging traffic accidents, the gap between village and city, and rural depopulation grew severe — until, through the 1960s and 70s, many localities elected reformist governors and mayors who put the ordering of citizens' lives above economic development.",
+   "quote": {
+    "text": "1964年に東京オリンピックが、1970年には大阪で日本万国博覧会が開催され、日本の戦後復興と経済力が世界に向けてアピールされた。",
+    "translation_en": "In 1964 the Tokyo Olympics, and in 1970 the Japan World Exposition in Osaka, were held, and Japan's postwar recovery and economic power were displayed to the world.",
+    "locator": "NHK高校講座 日本史 学習メモ 第39回"
+   },
+   "themes": [],
+   "emphasis": 4,
+   "framing_notes": "The episode's own study instruction — 'pay attention also to the negative side of high economic growth' — is built into the telling: causes, triumphs and damages get comparable space, and the section ends not with the Expo but with pollution victims and the reformist local governments elected in response. Growth is explained by policy and structural factors (plan, energy, oil, exchange rate), never by national character. The Olympics sentence is the unit's single note of open pride — recovery 'displayed to the world.' Lecture-memo register (武藤正人).",
+   "source": {
+    "title": "NHK高校講座 日本史 学習メモ 第39回 (国際社会への復帰と高度経済成長)",
+    "publisher": "NHK",
+    "year": 2019,
+    "grade": "high school",
+    "url": "https://web.archive.org/web/20200401204206/https://www.nhk.or.jp/kokokoza/tv/nihonshi/archive/19_nihonshi_39.pdf",
+    "kind": "broadcast-course"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "jp-cold-war-end-55-system",
+   "country": "JP",
+   "subject": "national-history",
+   "title": {
+    "en": "A world transformed: the Cold War ends, the 55 system collapses, the bubble bursts",
+    "local": "激変する世界と日本（55年体制の終幕と長引く不況）"
+   },
+   "date": {
+    "start": 1973,
+    "end": 2001,
+    "precision": "year",
+    "display": "1973–2001"
+   },
+   "location": [
+    "Soviet Union",
+    "Berlin",
+    "Malta",
+    "Japan"
+   ],
+   "actors": [
+    "Mikhail Gorbachev",
+    "George H. W. Bush",
+    "Liberal Democratic Party",
+    "Japan Socialist Party",
+    "Japanese enterprises",
+    "Koizumi Jun'ichirō cabinet"
+   ],
+   "summary_as_taught": "In 1985 the Gorbachev government came to power in the Soviet Union and pressed perestroika, its wave spreading into Eastern Europe as movements of democratization; in November 1989 the Berlin Wall that had divided East from West was taken down, in December, on the Mediterranean island of Malta, President Bush and General Secretary Gorbachev met and declared the Cold War at an end, and by the end of 1991 the two Germanys had unified and the Soviet Union itself dissolved. The end of the Cold War struck Japan's 55 system hard: the Socialist Party weakened, the Recruit and Sagawa Kyūbin affairs amplified the people's anger at politics, and the LDP split and failed to hold a majority in the 1993 general election — a coalition of eight non-LDP parties and groups took power, the 55 system collapsed, and thereafter, with voters loyal to no party forming the majority, unstable governments followed one another and the confusion deepened. The economy had been transformed too: the first oil shock of 1973 brought the first negative real growth of the postwar era and the end of high economic growth, yet Japanese firms slimmed their management and innovated until low-priced, high-quality Japanese goods advanced across the world in the 1980s — bringing fierce trade friction with America and, at the 1985 G5 meeting, the demand that Japan accept a strong yen; the strong-yen recession that followed was itself overcome, and because so many firms put their profits into land and shares, prices shot upward into what was being called, by the late 1980s, the bubble economy. From 1991 land and stock prices fell, the bubble collapsed, and Japan turned to long recession; the Koizumi cabinet from 2001, under the banner 'structural reform with no sanctuaries,' pushed deregulation and postal privatization, and the economy regained a recovering keel — but many firms were pressed into restructuring, unstable employment grew, and economic inequality widened among the people.",
+   "quote": {
+    "text": "アメリカのブッシュ大統領とソ連のゴルバチョフ書記長が会談し、冷戦の終結を宣言した。",
+    "translation_en": "President Bush of the United States and General Secretary Gorbachev of the Soviet Union met and declared the end of the Cold War.",
+    "locator": "NHK高校講座 日本史 学習メモ 第40回"
+   },
+   "themes": [],
+   "emphasis": 3,
+   "framing_notes": "The episode 激変する世界と日本 teaches world history and domestic Japan as one motion, and its own study prompt binds them: what influence did the Cold War's end and the Soviet collapse have on Japan's politics and economy? The 55 system's fall is attributed to two forces given equal weight — the Socialists' weakening after the Cold War, and corruption scandals that 'amplified the people's anger at politics' (国民の怒り, the memo's own strong phrase) — with no politician blamed by name, and the aftermath described bleakly: unaffiliated voters in the majority, unstable cabinets, deepening 混迷 (confusion). The economic story is told as a cycle of blow and adaptation — each shock (oil crisis, strong-yen recession) is followed in the same sentence by how firms overcame it, so resilience is the through-line without being named; the bubble is explained mechanically (profits into land and shares) with no villain, and Koizumi's reforms receive credit for recovery and, in the same breath, the costs — restructuring, unstable employment, widening inequality — in the memo's characteristic both-sides-in-one-sentence construction. Lecture-memo register (武藤正人), a professor's narrative voice, not a textbook page.",
+   "alignment": {
+    "global_key": "cold-war",
+    "wikidata": "Q8683"
+   },
+   "source": {
+    "title": "NHK高校講座 日本史 学習メモ 第40回 (激変する世界と日本)",
+    "publisher": "NHK",
+    "year": 2019,
+    "grade": "high school",
+    "url": "https://web.archive.org/web/20200401204342/https://www.nhk.or.jp/kokokoza/tv/nihonshi/archive/19_nihonshi_40.pdf",
+    "kind": "broadcast-course"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "jp-great-east-japan-earthquake",
+   "country": "JP",
+   "subject": "national-history",
+   "title": {
+    "en": "The present world and Japan: terror, the 3.11 disaster, and today's tasks",
+    "local": "現在の世界と日本（東日本大震災と現代の課題）"
+   },
+   "date": {
+    "start": 2001,
+    "end": 2011,
+    "precision": "year",
+    "display": "2001–2011"
+   },
+   "location": [
+    "Japan",
+    "Tōhoku",
+    "Fukushima"
+   ],
+   "actors": [
+    "Koizumi Jun'ichirō cabinet",
+    "Self-Defense Forces",
+    "Tokyo Electric Power Company",
+    "residents forced to evacuate"
+   ],
+   "summary_as_taught": "After the Cold War, economic globalization advanced — and so did new forms of international tension: regional conflicts of ethnicity, religion and culture, and wars of states against non-state organizations; after the terror attacks on America of September 2001 the threat of terrorism spread through the world, and the Koizumi cabinet dispatched the Self-Defense Forces for rear-area and reconstruction support in the Afghanistan action of 2001 and the Iraq War of 2003. Then, on March 11, 2011, a super-huge earthquake with its focus in the Pacific off Tōhoku struck, and about twenty thousand people perished — the Great East Japan Earthquake; at TEPCO's Fukushima Daiichi nuclear plant a grave accident released great quantities of radioactive material, and great numbers of residents were forced to evacuate. Decommissioning the reactors and decontaminating the polluted land demand sustained effort, while the shape of the energy balance and the development of renewable energy have become matters of contention. The memo closes on Japan's present tasks — a shrinking, aging population swelling social-security costs, deepening labor problems, economic and regional disparity, and discrimination by nationality, birth and sex that still persists — and asks the student to consider what role, as a member of international society and as a citizen of Japan, they ought to play.",
+   "quote": {
+    "text": "2011年3月11日、東北沖の太平洋を震源とする超巨大地震が発生し、約2万人が犠牲となった（東日本大震災）。また、東京電力福島第一原子力発電所で大量の放射性物質を放出する深刻な事故が発生し、多数の住民が避難を余儀なくされた。",
+    "translation_en": "On March 11, 2011, a super-huge earthquake with its focus in the Pacific off Tōhoku occurred, and about twenty thousand people perished (the Great East Japan Earthquake). And at TEPCO's Fukushima Daiichi Nuclear Power Station a grave accident releasing great quantities of radioactive material occurred, and a great number of residents were forced to evacuate.",
+    "locator": "NHK高校講座 日本史 学習メモ 第40回"
+   },
+   "themes": [
+    "endurance",
+    "one-earth"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The unit ends in the present tense and, finally, in the second person: after reporting the quake's toll and the Fukushima accident in two spare sentences, the memo turns to an inventory of unsolved problems — energy, an aging and shrinking population, disparity, and discrimination by nationality, birth and sex that 'still exists' — and closes by charging the student to think about what role to play as a member of international society. The register here is civic homework rather than finished history. The SDF dispatches to Afghanistan and Iraq are described in the government's terms, 'rear-area support and reconstruction support,' without the constitutional debate; international cooperation against shared threats is presented as a necessity. Lecture-memo register (武藤正人).",
+   "source": {
+    "title": "NHK高校講座 日本史 学習メモ 第40回 (激変する世界と日本)",
+    "publisher": "NHK",
+    "year": 2019,
+    "grade": "high school",
+    "url": "https://web.archive.org/web/20200401204342/https://www.nhk.or.jp/kokokoza/tv/nihonshi/archive/19_nihonshi_40.pdf",
+    "kind": "broadcast-course"
+   },
+   "status": "verified"
+  }
+ ]
+}

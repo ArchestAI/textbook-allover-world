@@ -1,0 +1,386 @@
+{
+ "_note": "Ethiopia MoE History Student Textbook Grade 12 (2023), Units 3-4 (pp. 81-119); drafted by deepseek/deepseek-v4-flash, audited (3 Unit-4 world-wars events added during audit to cover the second half of the chapter).",
+ "events": [
+  {
+   "id": "et-battle-of-adwa",
+   "country": "ET",
+   "subject": "national-history",
+   "title": {
+    "en": "The Victory of Adwa",
+    "local": "The Victory of Adwa"
+   },
+   "date": {
+    "start": 1896,
+    "precision": "year",
+    "display": "1896"
+   },
+   "location": [
+    "Adwa, Ethiopia"
+   ],
+   "actors": [
+    "Emperor Menilek II",
+    "Ethiopian forces",
+    "Italian forces"
+   ],
+   "summary_as_taught": "The unit teaches the victory of Adwa as a significant landmark in the history of modern Ethiopia whose meaning reached far beyond it: the Ethiopian victory over the white Italians restored black dignity and pride as far away as South Africa and the United States, taught that black people are not inferior to white people, and contributed to the birth of movements like Pan-Africanism, Ethiopianism and Rastafarianism. Internally, Adwa guaranteed Ethiopia's political independence, making it the sole independent African country whose independence was recognized by the colonial powers in the era of colonialism. It showed Ethiopians that if they are united they would be strong and invincible — even those with grievances against Menilek II were not reluctant to die for Ethiopia. The victory also enabled Menilek to sign boundary treaties with all the neighboring colonial powers between 1897 and 1908, though these were never demarcated and are still sources of conflict.",
+   "quote": {
+    "text": "The Ethiopian victory over the white Italians restored black dignity and pride in places as far away as South Africa and the United States.",
+    "translation_en": "The Ethiopian victory over the white Italians restored black dignity and pride in places as far away as South Africa and the United States.",
+    "locator": "p. 81"
+   },
+   "themes": [
+    "heroism",
+    "sacrifice",
+    "unification"
+   ],
+   "emphasis": 5,
+   "framing_notes": "This lesson is about Adwa's significance rather than the battle itself, and dwells as much on the external meaning — black dignity, Pan-Africanism, the impetus to anti-colonial struggle worldwide — as on the national one. Unity across ethnic and religious differences is presented as Adwa's central lesson (a review exercise: the battle 'was won by the sacrifices made Ethiopians from all corners'). The never-colonized identity is taught explicitly. The book notes without elaboration that Eritrea remained under Italian control until 1941, and is candid that the post-Adwa boundary treaties 'are still sources of conflict'.",
+   "alignment": {
+    "global_key": "national-liberation"
+   },
+   "source": {
+    "title": "History Student Textbook Grade 12 — Ethiopia Mid-19th Century to 1941 (continued), and Society and Politics in the Age of World Wars, 1914-1945 (Units 3-4)",
+    "publisher": "Ministry of Education, Ethiopia",
+    "year": 2023,
+    "grade": "12",
+    "url": "https://elearn.moe.gov.et/storage/2023%20Text%20books/Grade%2012/G12-History-STB-2023-web.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "et-creation-of-eritrea",
+   "country": "ET",
+   "subject": "national-history",
+   "title": {
+    "en": "The Birth of Eritrea as an Italian Colony",
+    "local": "The Birth of Eritrea as an Italian Colony"
+   },
+   "date": {
+    "start": 1890,
+    "precision": "day",
+    "display": "January 1, 1890"
+   },
+   "location": [
+    "Mereb Melash region (present-day Eritrea)"
+   ],
+   "actors": [
+    "Emperor Menilek II",
+    "Count Pietro Antonelli",
+    "Ras Mekonnen",
+    "Italian government"
+   ],
+   "summary_as_taught": "The lesson traces how long years of Italo-Shewan friendship — Assab bought by the Rubatino shipping company and transferred to the Italian government in 1882, the 1883 Treaty of Commerce and Friendship, the 1887 Convention of Neutrality — ended in the Treaty of Wuchale of May 2, 1889, whose Article III delimited the Italian-occupied territories in the Mereb Melash region. Menilek's territorial cessions did not satisfy the Italian colonial dream: the Italians pushed beyond the agreed borders and cheated Ras Mekonnen in Rome into signing an additional convention on 1 October 1889. Against Menilek's protest, they occupied the whole of the Mereb Melash as far as the Mereb River, and on January 1, 1890 declared the creation of their colony of Eritrea.",
+   "quote": {
+    "text": "on January 1, 1890 the Italians declared the creation of their colony of Eritrea.",
+    "translation_en": "On January 1, 1890 the Italians declared the creation of their colony of Eritrea.",
+    "locator": "p. 84"
+   },
+   "themes": [
+    "defeat-reckoning"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The lesson objective tells students to 'denounce the systematic occupation of Eritrea by the Italian colonizers', and the narrative is built as step-by-step Italian encroachment and deception — including the cheating of Ras Mekonnen — rather than conquest in battle. Menilek's own cessions and his use of Italian friendship in his bid for the imperial throne are stated plainly but not criticized. Divergence-watch: the colony's birth is taught as the amputation of the Mereb Melash from Ethiopia, a framing that sits very differently from an Eritrean national narrative of origins.",
+   "source": {
+    "title": "History Student Textbook Grade 12 — Ethiopia Mid-19th Century to 1941 (continued), and Society and Politics in the Age of World Wars, 1914-1945 (Units 3-4)",
+    "publisher": "Ministry of Education, Ethiopia",
+    "year": 2023,
+    "grade": "12",
+    "url": "https://elearn.moe.gov.et/storage/2023%20Text%20books/Grade%2012/G12-History-STB-2023-web.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "et-deposition-of-lij-iyasu",
+   "country": "ET",
+   "subject": "national-history",
+   "title": {
+    "en": "The Deposition of Lej Iyasu",
+    "local": "The Deposition of Lej Iyasu"
+   },
+   "date": {
+    "start": 1916,
+    "precision": "day",
+    "display": "September 27, 1916"
+   },
+   "location": [
+    "Addis Ababa, Ethiopia"
+   ],
+   "actors": [
+    "Lej Iyasu",
+    "Empress Zewditu",
+    "Ras Teferi Mekonnen",
+    "Negus Mikael",
+    "Shewan nobility",
+    "Abune Mathewos"
+   ],
+   "summary_as_taught": "After Menilek's 1906 stroke and the death of Ras Mekonnen, succession dominated Ethiopian politics; the young Lej Iyasu, designated heir in 1909, exercised full power from 1911 to 1916. The unit teaches that Iyasu introduced significant reforms — auditing of government property, a municipal police force, a Department of Education, moves against unfair practices like the Quragngna and Leba Shay — and tried to give Ethiopian Muslims equal status; it insists he was not favoring Islam over Christianity as his opponents claimed. But his treatment of the Shewan nobility and his pro-German and pro-Turkish policy during World War I led Britain, France and Italy to ally with internal forces against him; excommunicated by Abune Mathewos, he was deposed on September 27, 1916. Zewditu was named Empress and Dejach Teferi Mekonnen Ras and heir to the throne, and the attempt of Iyasu's father Negus Mikael to reverse the coup was crushed at the bloody battle of Segele on October 27, 1916.",
+   "quote": {
+    "text": "On September 27, 1916, Lej Iyasu was deposed.",
+    "translation_en": "On September 27, 1916, Lej Iyasu was deposed.",
+    "locator": "p. 87"
+   },
+   "themes": [
+    "power-hunger",
+    "reform",
+    "inner-war"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The textbook is notably sympathetic to Lej Iyasu: his religious policy is presented as an attempt at equal citizenship for Christians and Muslims, the charge that he favored Islam is explicitly rejected, and his personal conduct is listed as material 'taken by his opponents'. The deposition is framed as a convergence of aggrieved nobility, the church, and the three colonial powers alarmed by his WWI-era stance. The same lesson carries the power struggle on through the Zewditu–Teferi diarchy to Teferi's coronation as Emperor Haile Selassie in 1930 and the absolutist groundwork of the 1931 constitution, which this record only touches.",
+   "source": {
+    "title": "History Student Textbook Grade 12 — Ethiopia Mid-19th Century to 1941 (continued), and Society and Politics in the Age of World Wars, 1914-1945 (Units 3-4)",
+    "publisher": "Ministry of Education, Ethiopia",
+    "year": 2023,
+    "grade": "12",
+    "url": "https://elearn.moe.gov.et/storage/2023%20Text%20books/Grade%2012/G12-History-STB-2023-web.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "et-italian-invasion-and-battle-of-maychew",
+   "country": "ET",
+   "subject": "national-history",
+   "title": {
+    "en": "Italian Invasion and the Battle of Maychew",
+    "local": "Italian Invasion and the Battle of Maychew"
+   },
+   "date": {
+    "start": 1935,
+    "end": 1936,
+    "precision": "day",
+    "display": "October 3, 1935 – May 5, 1936"
+   },
+   "location": [
+    "Northern Ethiopia (Mekelle, Tembien, Amba Aradom, Maychew)",
+    "Southern and southeastern fronts"
+   ],
+   "actors": [
+    "Emperor Haile Selassie I",
+    "Ras Kassa Hailu",
+    "Ras Mulugeta Yegezu",
+    "Ras Emeru Haile Selassie",
+    "Marshal Badoglio"
+   ],
+   "summary_as_taught": "To take revenge for the humiliating defeat at Adwa, Fascist Italy launched a war of aggression and invaded Ethiopia on October 3, 1935. The unit follows the northern front — the battles of Tembien, Ras Emeru's success ambushing Italian ascari at Endabaguna, the rout of Ras Mulugeta at Amba Aradom — stressing that the major Ethiopian weakness was lack of coordination even as the forces fought with zeal and dedication. At Maychew on 31 March 1936 the Emperor himself commanded the final battle; the Italians fought from well-fortified positions with marked superiority in the air, and defeat was followed by merciless aerial bombardment of the retreating troops. Addis Ababa fell to Marshal Badoglio on May 5, 1936, and the League of Nations, on which Haile Selassie had pinned his hopes at Geneva, imposed sanctions on both the victim Ethiopia and the aggressor Italy.",
+   "quote": {
+    "text": "The final battle on the northern front was fought at Maychew on 31 March 1936.",
+    "translation_en": "The final battle on the northern front was fought at Maychew on 31 March 1936.",
+    "locator": "p. 91"
+   },
+   "themes": [
+    "sacrifice",
+    "defeat-reckoning"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The invasion is taught as fascist revenge for Adwa and a bid to restore the glory of ancient Rome. Ethiopian bravery on every front is stressed against Italian air power and numbers, with lack of coordination named as the decisive Ethiopian weakness. The League of Nations' response — sanctioning 'both the victim Ethiopia and the aggressor, Italy' — is recounted with evident indignation; the Emperor's flight is mentioned only as the background of anarchy in Addis Ababa, without judgment. The chapter's world-history unit later lists this same invasion among the League failures on the road to World War II.",
+   "alignment": {
+    "global_key": "wwii",
+    "wikidata": "Q362"
+   },
+   "source": {
+    "title": "History Student Textbook Grade 12 — Ethiopia Mid-19th Century to 1941 (continued), and Society and Politics in the Age of World Wars, 1914-1945 (Units 3-4)",
+    "publisher": "Ministry of Education, Ethiopia",
+    "year": 2023,
+    "grade": "12",
+    "url": "https://elearn.moe.gov.et/storage/2023%20Text%20books/Grade%2012/G12-History-STB-2023-web.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "et-patriotic-resistance-and-women-patriots",
+   "country": "ET",
+   "subject": "national-history",
+   "title": {
+    "en": "The Patriotic Resistance, Women Patriots, and the War of Liberation",
+    "local": "The Patriotic Resistance and the War of Liberation"
+   },
+   "date": {
+    "start": 1936,
+    "end": 1941,
+    "precision": "era",
+    "display": "1936–1941"
+   },
+   "location": [
+    "Throughout Ethiopia (especially Gojjam, Begemder, Shewa)"
+   ],
+   "actors": [
+    "Ras Desta Damtew",
+    "Abune Petros",
+    "Kebedech Seyoum",
+    "Shewanesh Abrha",
+    "Woyzero Shewareged Gedle",
+    "Emperor Haile Selassie I"
+   ],
+   "summary_as_taught": "Although Italy occupied the towns, the unit teaches that the occupation was largely confined to them by a nationwide patriotic resistance: conventional at first, it turned to guerrilla warfare after the Graziani massacre of February 1937, when tens of thousands of innocent civilians were massacred, monks of Debre Libanos were murdered, and Abune Petros was executed and became a martyr of the resistance. Ethiopians, irrespective of ethnic and religious differences, fought until 1941 — though the book also frankly names the banda who collaborated. Women patriots are given their own section: figures like Kebedech Seyoum and Shewanesh Abrha became rallying points of the movement, and women supplied and nursed the combatants, shamed the reluctant, took part in actual combat, and served as Inner Patriots passing information, arms and medicine from inside the Italian camp. When Italy entered World War II in June 1940, Britain joined the war of liberation; Addis Ababa was liberated on April 6, 1941, and Emperor Haile Selassie returned to his capital on May 5, 1941.",
+   "quote": {
+    "text": "Women played a key role in the resistance struggle of 1936 - 41. They collected wood, fetched water, prepared food for the combatants, and took care of the wounded.",
+    "translation_en": "Women played a key role in the resistance struggle of 1936 - 41. They collected wood, fetched water, prepared food for the combatants, and took care of the wounded.",
+    "locator": "p. 96"
+   },
+   "themes": [
+    "sacrifice",
+    "endurance",
+    "martyrdom",
+    "women-rising",
+    "liberation"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The inclusiveness of the resistance — all ethnic and religious groups — is stressed, and the dedicated section on women patriots and the Inner Patriots (West Arbegnoch) is a distinctive emphasis. Collaborators (banda) are named openly, including great nobles, and said to have created more problems for the patriots than the Italians themselves. Liberation is credited to the patriots together with British forces once Italy's entry into World War II ended Ethiopia's isolation; a review exercise marks 'Ethiopia was liberated by the struggle of British forces alone' as false, and another implies fascist rule made some positive contributions (roads, urban infrastructure and factories are listed for the occupied towns).",
+   "alignment": {
+    "global_key": "national-liberation"
+   },
+   "source": {
+    "title": "History Student Textbook Grade 12 — Ethiopia Mid-19th Century to 1941 (continued), and Society and Politics in the Age of World Wars, 1914-1945 (Units 3-4)",
+    "publisher": "Ministry of Education, Ethiopia",
+    "year": 2023,
+    "grade": "12",
+    "url": "https://elearn.moe.gov.et/storage/2023%20Text%20books/Grade%2012/G12-History-STB-2023-web.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "et-world-war-i",
+   "country": "ET",
+   "subject": "world-history",
+   "title": {
+    "en": "World War I and Its Settlement",
+    "local": "World War I and Its Settlement"
+   },
+   "date": {
+    "start": 1914,
+    "end": 1918,
+    "precision": "year",
+    "display": "1914–1918"
+   },
+   "location": [
+    "Europe",
+    "Africa",
+    "the Pacific",
+    "Middle East"
+   ],
+   "actors": [
+    "Otto von Bismarck",
+    "Gavrilo Princip",
+    "Woodrow Wilson",
+    "Georges Clemenceau",
+    "David Lloyd George"
+   ],
+   "summary_as_taught": "The unit teaches World War I as 'the War to End All Wars': no previous conflict had mobilized so many soldiers, and it brought chemical weapons, the first mass bombardment of civilians from the sky, and some of the century's first large-scale civilian massacres. It traces the two armed camps — the Triple Alliance and the Triple Entente — the Sarajevo assassination, trench warfare where hundreds often died for each meter of land gained, and the two decisive turns of Russia's withdrawal and America's entry. About 8 million soldiers died, nearly three times as many were wounded, and the old Russian, German, Austro-Hungarian and Ottoman empires collapsed. The peace settlement, dominated by the 'Big Three' at Paris, imposed on Germany the Versailles treaty — the 'Diktat' that made excellent propaganda for Hitler and the Nazis — and created the League of Nations, the world's first international organization responsible for keeping world peace.",
+   "quote": {
+    "text": "On the eleventh day of the eleventh month, at the eleventh hour, it was official, the war was over.",
+    "translation_en": "On the eleventh day of the eleventh month, at the eleventh hour, it was official, the war was over.",
+    "locator": "p. 105"
+   },
+   "themes": [
+    "never-again",
+    "one-earth"
+   ],
+   "emphasis": 3,
+   "framing_notes": "Taught as standard world history, foregrounding the unprecedented scale of the slaughter and presenting Versailles as an imposed 'dictated peace' that fed the rise of Nazism. The League of Nations is taught with its failures attached: its credibility 'seriously weakened' after Manchuria 1931 and 'the Fascist Italian aggression in Ethiopia in 1935' — the point where the world-history unit touches the national story. The same chapter's Ethiopian unit shows the war's reach into Ethiopia through the colonial powers' move against Lej Iyasu.",
+   "source": {
+    "title": "History Student Textbook Grade 12 — Ethiopia Mid-19th Century to 1941 (continued), and Society and Politics in the Age of World Wars, 1914-1945 (Units 3-4)",
+    "publisher": "Ministry of Education, Ethiopia",
+    "year": 2023,
+    "grade": "12",
+    "url": "https://elearn.moe.gov.et/storage/2023%20Text%20books/Grade%2012/G12-History-STB-2023-web.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "wwi"
+   }
+  },
+  {
+   "id": "et-russian-revolution-1917",
+   "country": "ET",
+   "subject": "world-history",
+   "title": {
+    "en": "The Russian Revolution of 1917",
+    "local": "The Russian Revolution of 1917"
+   },
+   "date": {
+    "start": 1917,
+    "precision": "month",
+    "display": "February–October 1917"
+   },
+   "location": [
+    "Petrograd, Russia"
+   ],
+   "actors": [
+    "Tsar Nicholas II",
+    "Vladimir Lenin",
+    "Leon Trotsky",
+    "the Bolsheviks"
+   ],
+   "summary_as_taught": "The revolution is taught in two phases: the February Revolution, a bourgeois revolution that ended the autocracy of Tsar Nicholas II and made Russia for a time more democratic, and the October Revolution, in which the Soviets led by Lenin's Bolshevik party seized power from the Provisional Government in a nearly bloodless revolt. Its causes are given plainly as Russia's political, social and economic problems — the Tsar's dictatorship, the losses of World War I, centuries of oppression of the peasant class, inflation and famine. The book presents it as one of the most important events in modern world history: through Communism, Russia served as a model for third world countries seeking to modernize their governments, and the revolution laid the basis for the Cold War.",
+   "quote": {
+    "text": "On October 25, 1917, Lenin led the Bolsheviks in a nearly bloodless revolt against the ineffective Provisional Government.",
+    "translation_en": "On October 25, 1917, Lenin led the Bolsheviks in a nearly bloodless revolt against the ineffective Provisional Government.",
+    "locator": "p. 111"
+   },
+   "themes": [],
+   "emphasis": 2,
+   "framing_notes": "Taught descriptively and without condemnation, with traces of older Marxist vocabulary surviving in the prose ('bourgeois revolution', the 'ineffective' Provisional Government, Lenin's slogans quoted with energy). The significance is framed for an audience in the Global South — Communist Russia as a model for third world countries seeking to modernize — without spelling out the resonance for Ethiopia's own later history. The Red Terror, civil war and famine after October are not covered in this unit.",
+   "source": {
+    "title": "History Student Textbook Grade 12 — Ethiopia Mid-19th Century to 1941 (continued), and Society and Politics in the Age of World Wars, 1914-1945 (Units 3-4)",
+    "publisher": "Ministry of Education, Ethiopia",
+    "year": 2023,
+    "grade": "12",
+    "url": "https://elearn.moe.gov.et/storage/2023%20Text%20books/Grade%2012/G12-History-STB-2023-web.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "et-wwii-outbreak-1939",
+   "country": "ET",
+   "subject": "world-history",
+   "title": {
+    "en": "The Road to World War II and Its Outbreak",
+    "local": "The Road to World War II and Its Outbreak"
+   },
+   "date": {
+    "start": 1939,
+    "precision": "day",
+    "display": "September 1, 1939"
+   },
+   "location": [
+    "Europe"
+   ],
+   "actors": [
+    "Adolf Hitler",
+    "Benito Mussolini",
+    "Neville Chamberlain",
+    "Edouard Daladier"
+   ],
+   "summary_as_taught": "The unit teaches that the attempts to keep peace after World War I failed in the 1930s because of the rise of dictators: Japan took Manchuria and left the League, Hitler rearmed, militarized the Rhineland and took Austria, and Mussolini invaded Ethiopia in 1935 — aggression the League of Nations failed to stop. Britain and France answered with appeasement, conceding the Sudetenland at Munich in 1938 because they were not ready for war, until Hitler broke his promises, and World War II broke out on September 1, 1939 with the invasion of Poland. The German blitzkrieg then quickly conquered most of Europe; as France fell in June 1940, Mussolini — mistakenly calculating the war was near its end — declared war so as to be on the winning side.",
+   "quote": {
+    "text": "Finally, World War II broke out on September 1, 1939, when Hitler invaded Poland.",
+    "translation_en": "Finally, World War II broke out on September 1, 1939, when Hitler invaded Poland.",
+    "locator": "p. 118"
+   },
+   "themes": [
+    "power-hunger"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The road to war is told as a catalogue of dictators' aggressions met by appeasement, and Ethiopia stands inside it: Mussolini's 1935 invasion appears alongside Manchuria and the Rhineland as proof of the League's failure, quietly linking the national story of Unit 3 to the world catastrophe of Unit 4. The interwar lessons preceding it analyze Fascism and Nazism at length — their appeal to the unemployed, ex-soldiers and the young, and Hitler's racial doctrine. The source unit's coverage of the war's course breaks off with the fall of France and Vichy, so the later course and end of the war are not represented in this extract.",
+   "alignment": {
+    "global_key": "wwii",
+    "wikidata": "Q362"
+   },
+   "source": {
+    "title": "History Student Textbook Grade 12 — Ethiopia Mid-19th Century to 1941 (continued), and Society and Politics in the Age of World Wars, 1914-1945 (Units 3-4)",
+    "publisher": "Ministry of Education, Ethiopia",
+    "year": 2023,
+    "grade": "12",
+    "url": "https://elearn.moe.gov.et/storage/2023%20Text%20books/Grade%2012/G12-History-STB-2023-web.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  }
+ ]
+}

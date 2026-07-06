@@ -1,0 +1,216 @@
+{
+ "_note": "REAL EXTRACTION from «Historia de México I» (Telebachillerato Comunitario, SEP 2021), Bloques I–III (categorías teórico-metodológicas / escuelas de interpretación histórica / poblamiento de América), drafted by deepseek/deepseek-v4-flash, audited 2026-07-02",
+ "events": [
+  {
+   "id": "mx-bering-strait",
+   "country": "MX",
+   "subject": "national-history",
+   "title": {
+    "en": "The Peopling of America via the Bering Strait",
+    "local": "El poblamiento de América a través del Estrecho de Bering"
+   },
+   "date": {
+    "start": -70000,
+    "end": -30000,
+    "precision": "era",
+    "display": "Hace 70,000 a 30,000 años"
+   },
+   "location": [
+    "Estrecho de Bering (entre Siberia y Alaska)"
+   ],
+   "actors": [
+    "Grupos nómadas de cazadores-recolectores asiáticos"
+   ],
+   "summary_as_taught": "The block on the peopling of America teaches, as the most accepted theory, that human beings entered the continent from Asia: during the glaciations the sea level fell and the lands between Siberia and Alaska formed a bridge joining the two continents, which bands of nomads of no more than forty people crossed. The migration is said to have begun some 70,000 years ago and lasted until about 30,000 years ago, resting on the discovery of fossil remains of humans and of the animals that crossed with them; cold and the scarcity of plants and animals drove the hunter groups onward in search of food, not once but in several waves. The chapter sets this account beside its rivals — Hrdlicka's single Asian origin, Rivet's multiple origins including Australia and Polynesia — and beside the older myths and legends, from the lost tribes of Israel and Phoenician navigators to the Popol Vuh of the Maya and the Five Suns of the Mexica, that once explained where the Americans came from.",
+   "quote": {
+    "text": "Esta teoría sostiene que el paso migratorio inició hace 70 mil años aproximadamente y duró hasta hace 30 mil años, basándose en el descubrimiento de restos fósiles humanos y de animales que supuestamente también cruzaron este estrecho.",
+    "translation_en": "This theory holds that the migratory passage began approximately 70 thousand years ago and lasted until 30 thousand years ago, resting on the discovery of fossil remains of humans and of animals that supposedly also crossed this strait.",
+    "locator": "Bloque III, 'Teorías acerca del poblamiento de América'"
+   },
+   "themes": [
+    "exploration"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Presented as 'one of the most accepted theories', with the Bering crossing judged 'relatively easier for the hunters' than the improbable sea voyage from Australia; the scientific theories (single origin vs. Rivet's multiple origin) are laid out as a live debate rather than settled fact. Myths and legends of the peopling are included but explicitly marked as lacking verifiable scientific support — with the pointed observation that in their day they served to legitimize, from the Europeans' point of view, the ways the inhabitants were seen and treated during the expansion.",
+   "source": {
+    "title": "Historia de México I (Telebachillerato Comunitario, SEP) — Revisas las categorías teórico-metodológicas para el estudio de la Historia / Identificas las escuelas de interpretación histórica / Describes el poblamiento de América",
+    "publisher": "SEP",
+    "year": 2021,
+    "grade": "Telebachillerato",
+    "url": "https://libros.conaliteg.gob.mx/2021/TB3HA.htm",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "mx-bernal-diaz",
+   "country": "MX",
+   "subject": "national-history",
+   "title": {
+    "en": "Bernal Díaz del Castillo Writes the True History of the Conquest of New Spain",
+    "local": "Bernal Díaz del Castillo escribe la Historia verdadera de la Conquista de la Nueva España"
+   },
+   "date": {
+    "start": 1550,
+    "end": 1600,
+    "precision": "era",
+    "display": "Siglo XVI"
+   },
+   "location": [
+    "Nueva España (actual México)"
+   ],
+   "actors": [
+    "Bernal Díaz del Castillo"
+   ],
+   "summary_as_taught": "Teaching what historiography is — the record and systematization of what has happened in societies — the chapter offers as Mexico's example the Historia verdadera de la Conquista de la Nueva España, one of the first written works we have for knowing the Conquest of Mexico. Bernal Díaz del Castillo, who arrived in America with Hernán Cortés, began writing it when he was over eighty years old; it is a chronicle that narrates the way this conquistador saw the reality he was living. Through it, the chapter says, we can know many events of the Conquest — Spanish and indigenous figures and the atmosphere surrounding each action, from the first contacts with the natives to the battles at Tabasco and México-Tenochtitlan and the expeditions through Central America.",
+   "quote": {
+    "text": "Se trata de una crónica que narra la forma en que este conquistador veía la realidad que estaba viviendo.",
+    "translation_en": "It is a chronicle that narrates the way in which this conquistador saw the reality he was living.",
+    "locator": "Bloque I, 'Historiografía'"
+   },
+   "themes": [
+    "knowledge-quest"
+   ],
+   "emphasis": 2,
+   "framing_notes": "Held up as the Mexican example of historiography and as a chronicle of 'great value'; its standpoint is stated plainly — how this conquistador saw the reality he was living — without discussion of its biases, though the chapter's own lessons on polysemy ('each historian reconstructs events from his particular point of view') and on submitting sources to critical examination sit alongside. Indigenous people appear as figures described in the chronicle, not as chroniclers; a later aside notes José de Acosta denouncing the exaggerations written by Europeans who never visited the continent.",
+   "source": {
+    "title": "Historia de México I (Telebachillerato Comunitario, SEP) — Revisas las categorías teórico-metodológicas para el estudio de la Historia / Identificas las escuelas de interpretación histórica / Describes el poblamiento de América",
+    "publisher": "SEP",
+    "year": 2021,
+    "grade": "Telebachillerato",
+    "url": "https://libros.conaliteg.gob.mx/2021/TB3HA.htm",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "mx-annales-school",
+   "country": "MX",
+   "subject": "national-history",
+   "title": {
+    "en": "The Emergence of the Annales School",
+    "local": "El surgimiento de la Escuela de los Annales"
+   },
+   "date": {
+    "start": 1929,
+    "precision": "year",
+    "display": "1929"
+   },
+   "location": [
+    "Francia"
+   ],
+   "actors": [
+    "Marc Bloch",
+    "Lucien Febvre"
+   ],
+   "summary_as_taught": "Closing the block on schools of historical interpretation — after positivism, historicism and Marxism — the chapter presents the Annales school, born in France toward 1929 around the journal Annales of economic and social history. Marc Bloch and Lucien Febvre criticized the foundations of positivism and promoted explaining the past of peoples in all their dimensions: geographic, social, cultural, economic and psychological; history is not the tale of isolated deeds with individuals as protagonists, but of the great collective phenomena and the processes that affect social groups. The historian, they hold, does not reproduce the past faithfully but interprets it from his own concepts and subjectivity; a 'Sabías que' ties the school to Mexico through Luis González y González, follower of Braudel and teacher of generations of Mexican historians.",
+   "quote": {
+    "text": "criticaron los fundamentos del positivismo y promovieron la idea de explicar el pasado de los pueblos tomando en cuenta todas sus dimensiones: geográfica, social, cultural, económica y psicológica.",
+    "translation_en": "they criticized the foundations of positivism and promoted the idea of explaining the past of peoples by taking into account all their dimensions: geographic, social, cultural, economic and psychological.",
+    "locator": "Bloque II, 'Escuela de los Annales'"
+   },
+   "themes": [
+    "critical-eye",
+    "knowledge-quest"
+   ],
+   "emphasis": 3,
+   "framing_notes": "Taught as the school that 'marks a new course' in the study of history and 'opened the way' to different methodologies — the most sympathetically framed of the four schools presented, and the only one given a living Mexican lineage (Luis González y González, 'one of the most important Mexican historians'). The critique runs one way: Annales criticizes positivism; no criticisms of Annales itself are offered.",
+   "source": {
+    "title": "Historia de México I (Telebachillerato Comunitario, SEP) — Revisas las categorías teórico-metodológicas para el estudio de la Historia / Identificas las escuelas de interpretación histórica / Describes el poblamiento de América",
+    "publisher": "SEP",
+    "year": 2021,
+    "grade": "Telebachillerato",
+    "url": "https://libros.conaliteg.gob.mx/2021/TB3HA.htm",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "mx-naia-discovery",
+   "country": "MX",
+   "subject": "national-history",
+   "title": {
+    "en": "The Discovery of Naia, a 12,000-Year-Old Skeleton in a Cenote near Tulum",
+    "local": "El descubrimiento de Naia, un esqueleto de 12,000 años en un cenote de Tulum"
+   },
+   "date": {
+    "start": 2014,
+    "precision": "year",
+    "display": "Mayo de 2014 (restos de hace 12–13 mil años)"
+   },
+   "location": [
+    "Cenote Hoyo Negro, Tulum, Quintana Roo, México"
+   ],
+   "actors": [
+    "Naia (mujer de unos 15 años)",
+    "Pilar Luna",
+    "James Chatters"
+   ],
+   "summary_as_taught": "The block on the peopling of America opens with news from May 2014: in a cenote near Tulum — today a submerged cave fifty metres deep, with a chamber so dark its discoverers named it Hoyo Negro — divers found the skeleton of a woman of about fifteen who probably fell in while searching for water, twelve to thirteen thousand years ago; specialists consider them the oldest human remains found in America. For Pilar Luna, co-director of the Tulum Speleological Project, the discovery places Mexico in an outstanding position to understand the link between the first settlers of America and the indigenous groups of today. Students are invited to imagine where this woman came from and how she lived until she fell into the well where her remains were found thousands of years later; a note adds that her name, Naia, means 'water nymph' and comes from Greek culture.",
+   "quote": {
+    "text": "Hoyo Negro es una cápsula de tiempo que ha conservado la información sobre el clima y la vida humana, animal y vegetal que existían al final de la última era de hielo.",
+    "translation_en": "Hoyo Negro is a time capsule that has preserved the information about the climate and the human, animal and plant life that existed at the end of the last ice age.",
+    "locator": "Bloque III, noticia sobre Naia — declaración del doctor James Chatters"
+   },
+   "themes": [
+    "knowledge-quest",
+    "common-life"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The girl in the cenote frames the entire block — 'Mexico repositions itself in the debate' on the origin of America's peoples — blending national scientific pride (Chatters's 'time capsule'; Rissolo calling the Yucatán cenotes the most promising sources for studying Paleoamerican man) with intimate empathy for one adolescent's death long ago. The claimed link between the first settlers and today's indigenous peoples is presented as a promise the discovery holds, not a proven result, and students are asked which school of historical interpretation could best study the find.",
+   "source": {
+    "title": "Historia de México I (Telebachillerato Comunitario, SEP) — Revisas las categorías teórico-metodológicas para el estudio de la Historia / Identificas las escuelas de interpretación histórica / Describes el poblamiento de América",
+    "publisher": "SEP",
+    "year": 2021,
+    "grade": "Telebachillerato",
+    "url": "https://libros.conaliteg.gob.mx/2021/TB3HA.htm",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "mx-malala-nobel",
+   "country": "MX",
+   "subject": "national-history",
+   "title": {
+    "en": "Malala Yousafzai and Kailash Satyarthi Win the Nobel Peace Prize",
+    "local": "Malala Yousafzai y Kailash Satyarthi ganan el Premio Nobel de la Paz"
+   },
+   "date": {
+    "start": 2014,
+    "precision": "day",
+    "display": "10 de octubre de 2014"
+   },
+   "location": [
+    "Pakistán",
+    "India"
+   ],
+   "actors": [
+    "Malala Yousafzai",
+    "Kailash Satyarthi",
+    "Comité Nobel de Noruega"
+   ],
+   "summary_as_taught": "To teach who the 'actors of history' are, the chapter reproduces the news of 10 October 2014: the Norwegian Nobel Committee awarded the Peace Prize to the Pakistani adolescent Malala Yousafzai and the Indian Kailash Satyarthi 'for their struggle against the repression of children and young people and for the right of all children to education'. It recounts Satyarthi's peaceful protests against child exploitation 'in the tradition of Gandhi', and Malala — gravely wounded two years earlier when her school bus was attacked — whose 'heroic struggle' in the most dangerous circumstances made her a leading spokesperson for girls' right to education; in rewarding a Hindu and a Muslim, an Indian and a Pakistani, the Committee also bet on a joint fight for education and against extremisms. The lesson the chapter draws: all of us make history, and outstanding individuals leave through their actions a mark that endures — students are asked what they themselves do today that could shape the future.",
+   "quote": {
+    "text": "por su lucha contra la represión de los niños y de los jóvenes y por el derecho de todos los niños a la educación.",
+    "translation_en": "for their struggle against the repression of children and young people and for the right of all children to education.",
+    "locator": "Bloque I, 'Actores de la Historia' — noticia del Nobel de la Paz 2014"
+   },
+   "themes": [
+    "women-rising",
+    "justice-cry"
+   ],
+   "emphasis": 3,
+   "framing_notes": "A contemporary world news item with no Mexico connection, chosen to show that individuals — not only collectivities and institutions — are actors of history; the emphasis falls on youth, courage and the right to education, and on cooperation across the India–Pakistan and Hindu–Muslim divides. The chapter then turns the lesson on the student: we all inherit history and make it, and even small acts can influence the generations to come.",
+   "source": {
+    "title": "Historia de México I (Telebachillerato Comunitario, SEP) — Revisas las categorías teórico-metodológicas para el estudio de la Historia / Identificas las escuelas de interpretación histórica / Describes el poblamiento de América",
+    "publisher": "SEP",
+    "year": 2021,
+    "grade": "Telebachillerato",
+    "url": "https://libros.conaliteg.gob.mx/2021/TB3HA.htm",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  }
+ ]
+}

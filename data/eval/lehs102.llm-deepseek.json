@@ -1,0 +1,306 @@
+{
+ "_note": "LLM-DRAFT extraction by deepseek/deepseek-v4-flash; mechanically validated (quotes verbatim, vocab, schema). PENDING semantic audit before status 'verified'.",
+ "extractor": {
+  "provider": "deepseek",
+  "model": "deepseek-v4-flash",
+  "attempts": [
+   {
+    "round": 0,
+    "usage": {
+     "prompt_tokens": 17965,
+     "completion_tokens": 3243,
+     "total_tokens": 21208,
+     "prompt_tokens_details": {
+      "cached_tokens": 17920
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 1045
+     },
+     "prompt_cache_hit_tokens": 17920,
+     "prompt_cache_miss_tokens": 45
+    },
+    "secs": 25.4,
+    "problems": [
+     "in-mahajanapadas-magadha: id already exists in the corpus — pick another slug",
+     "in-asoka-kalinga-dhamma: id already exists in the corpus — pick another slug",
+     "in-prabhavati-gupta-land-grant: quote.text is NOT verbatim in the source — copy it exactly or drop the quote"
+    ]
+   },
+   {
+    "round": 1,
+    "usage": {
+     "prompt_tokens": 18053,
+     "completion_tokens": 4712,
+     "total_tokens": 22765,
+     "prompt_tokens_details": {
+      "cached_tokens": 17920
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 2426
+     },
+     "prompt_cache_hit_tokens": 17920,
+     "prompt_cache_miss_tokens": 133
+    },
+    "secs": 36.2,
+    "problems": [
+     "in-kushana-gold-coins-trade: quote.text is NOT verbatim in the source — copy it exactly or drop the quote",
+     "in-pandyan-chief-senguttuvan: quote.text is NOT verbatim in the source — copy it exactly or drop the quote"
+    ]
+   },
+   {
+    "round": 2,
+    "usage": {
+     "prompt_tokens": 18036,
+     "completion_tokens": 3870,
+     "total_tokens": 21906,
+     "prompt_tokens_details": {
+      "cached_tokens": 17920
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 865
+     },
+     "prompt_cache_hit_tokens": 17920,
+     "prompt_cache_miss_tokens": 116
+    },
+    "secs": 29.1,
+    "problems": [
+     "in-prinsep-deciphers-brahmi: id already exists in the corpus — pick another slug",
+     "in-asoka-dhamma-inscriptions: quote.text is NOT verbatim in the source — copy it exactly or drop the quote",
+     "in-kushana-divine-kings: theme 'power-hungry' is not in schema/themes.md vocabulary"
+    ]
+   },
+   {
+    "round": 3,
+    "usage": {
+     "prompt_tokens": 18054,
+     "completion_tokens": 3881,
+     "total_tokens": 21935,
+     "prompt_tokens_details": {
+      "cached_tokens": 17920
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 1457
+     },
+     "prompt_cache_hit_tokens": 17920,
+     "prompt_cache_miss_tokens": 134
+    },
+    "secs": 28.5,
+    "problems": []
+   }
+  ]
+ },
+ "events": [
+  {
+   "id": "in-magadha-ascendancy",
+   "country": "IN",
+   "subject": "national-history",
+   "title": {
+    "en": "The Rise of Magadha as the Most Powerful Mahajanapada",
+    "local": "मगध का सबसे शक्तिशाली महाजनपद के रूप में उदय"
+   },
+   "date": {
+    "start": -600,
+    "end": -400,
+    "precision": "era",
+    "display": "c. 6th to 4th centuries BCE"
+   },
+   "location": [
+    "Magadha (present-day Bihar)"
+   ],
+   "actors": [
+    "Bimbisara",
+    "Ajatasattu",
+    "Mahapadma Nanda"
+   ],
+   "summary_as_taught": "Magadha became the most powerful mahajanapada due to productive agriculture, accessible iron mines, elephants for the army, and river routes. Early Buddhist and Jaina writers attributed its power to ruthlessly ambitious kings like Bimbisara, Ajatasattu, and Mahapadma Nanda and their ministers. The capital shifted from Rajagaha to Pataliputra.",
+   "quote": {
+    "text": "Magadha (in present-day Bihar) became the most powerful mahajanapada.",
+    "locator": "p. 31"
+   },
+   "themes": [
+    "power-hunger",
+    "unification"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The textbook presents both geographical advantages and individual ambition as explanations, inviting discussion on different historical interpretations.",
+   "source": {
+    "title": "Themes in Indian History Part I, Theme Two: Kings, Farmers and Towns (pp. 28-52)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XII",
+    "url": "https://ncert.nic.in/textbook/pdf/lehs102.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "extracted"
+  },
+  {
+   "id": "in-asoka-kalinga-repentance",
+   "country": "IN",
+   "subject": "national-history",
+   "title": {
+    "en": "Asoka's Conquest of Kalinga and Repentance",
+    "local": "अशोक का कलिंग विजय और पश्चाताप"
+   },
+   "date": {
+    "start": -268,
+    "end": -231,
+    "precision": "era",
+    "display": "c. 268-231 BCE (Kalinga war c. 260 BCE)"
+   },
+   "location": [
+    "Kalinga (present-day coastal Orissa)"
+   ],
+   "actors": [
+    "Asoka (Devanampiya Piyadassi)"
+   ],
+   "summary_as_taught": "Asoka conquered Kalinga in the eighth year of his reign, causing immense suffering: 150,000 deported, 100,000 killed, many more died. After the war, Asoka turned to the study and propagation of Dhamma, expressing deep repentance. He inscribed his messages on rocks and pillars across the empire.",
+   "quote": {
+    "text": "One hundred and fifty thousand men were deported, a hundred thousand were killed, and many more died. After that, now that (the country of) the Kalingas has been taken, Devanampiya (is devoted) to an intense study of Dhamma, to the love of Dhamma, and to instructing (the people) in Dhamma.",
+    "locator": "Source 11, p. 48"
+   },
+   "themes": [
+    "defeat-reckoning",
+    "reform"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter emphasizes the human cost of war and Asoka's subsequent moral transformation, using the inscription to show both the ruler's perspective and the limitations of such sources.",
+   "source": {
+    "title": "Themes in Indian History Part I, Theme Two: Kings, Farmers and Towns (pp. 28-52)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XII",
+    "url": "https://ncert.nic.in/textbook/pdf/lehs102.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "extracted"
+  },
+  {
+   "id": "in-decipherment-brahmi-prinsep",
+   "country": "IN",
+   "subject": "national-history",
+   "title": {
+    "en": "Decipherment of Brahmi Script by James Prinsep",
+    "local": "जेम्स प्रिंसेप द्वारा ब्राह्मी लिपि का गूढ़लेख"
+   },
+   "date": {
+    "start": 1838,
+    "precision": "year",
+    "display": "1838"
+   },
+   "location": [
+    "India (British India)"
+   ],
+   "actors": [
+    "James Prinsep",
+    "European scholars",
+    "Indian pandits"
+   ],
+   "summary_as_taught": "James Prinsep, an officer in the East India Company's mint, deciphered the Brahmi and Kharosthi scripts in 1838. This breakthrough allowed historians to read Asokan inscriptions and reconstruct early Indian political history. The decipherment involved painstaking comparison with Devanagari and Greek scripts.",
+   "quote": {
+    "text": "James Prinsep, an officer in the mint of the East India Company, deciphered Brahmi and Kharosthi, two scripts used in the earliest inscriptions and coins.",
+    "locator": "p. 28"
+   },
+   "themes": [
+    "word-power",
+    "exploration"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The textbook highlights the role of colonial-era scholarship in uncovering India's ancient past, a common theme in postcolonial historiography.",
+   "source": {
+    "title": "Themes in Indian History Part I, Theme Two: Kings, Farmers and Towns (pp. 28-52)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XII",
+    "url": "https://ncert.nic.in/textbook/pdf/lehs102.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "extracted"
+  },
+  {
+   "id": "in-prabhavati-gupta-land-grant",
+   "country": "IN",
+   "subject": "national-history",
+   "title": {
+    "en": "Land Grant by Queen Prabhavati Gupta",
+    "local": "रानी प्रभावती गुप्ता द्वारा भूमि-दान"
+   },
+   "date": {
+    "start": 400,
+    "precision": "era",
+    "display": "c. 5th century CE (Chandragupta II's reign: 375-415 CE)"
+   },
+   "location": [
+    "Village of Danguna, possibly in present-day Maharashtra or Madhya Pradesh"
+   ],
+   "actors": [
+    "Prabhavati Gupta",
+    "Vakataka rulers",
+    "Acharya Chanalasvamin"
+   ],
+   "summary_as_taught": "Prabhavati Gupta, daughter of Chandragupta II and queen of the Vakataka dynasty, donated the village of Danguna to a Brahmana teacher. The copperplate inscription records exemptions from taxes and entry by soldiers. Although legal texts denied women independent access to land, this grant shows exceptional cases, reflecting the gap between norms and practice.",
+   "quote": {
+    "text": "Prabhavati Gupta … commands the gramakutumbinas (householders/peasants living in the village), Brahmanas and others living in the village of Danguna …",
+    "locator": "Source 8, p. 41"
+   },
+   "themes": [
+    "women-rising",
+    "duty-rules"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The textbook uses this inscription to discuss land grants, rural society, and the complex relationship between legal texts and actual practice. It also highlights the exceptional position of a queen.",
+   "source": {
+    "title": "Themes in Indian History Part I, Theme Two: Kings, Farmers and Towns (pp. 28-52)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XII",
+    "url": "https://ncert.nic.in/textbook/pdf/lehs102.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "extracted"
+  },
+  {
+   "id": "in-roman-trade-malabar",
+   "country": "IN",
+   "subject": "national-history",
+   "title": {
+    "en": "Roman Trade on the Malabar Coast (c. 1st century CE)",
+    "local": "मालाबार तट पर रोमन व्यापार (पहली शताब्दी ई.पू.)"
+   },
+   "date": {
+    "start": -100,
+    "end": 200,
+    "precision": "era",
+    "display": "c. 1st century BCE - 2nd century CE (Periplus text: c. 1st century CE)"
+   },
+   "location": [
+    "Malabar coast (present-day Kerala)",
+    "Kodumanal (Tamil Nadu)"
+   ],
+   "actors": [
+    "Roman merchants",
+    "Indian traders (masattuvan, setthis)",
+    "anonymous Greek sailor (author of Periplus)"
+   ],
+   "summary_as_taught": "The Periplus of the Erythraean Sea describes thriving trade between the Roman Empire and the Malabar coast. Large ships brought coin, coral, glass, and metals, and exported pepper, pearls, ivory, silk, and gemstones. Archaeological evidence from Kodumanal shows bead-making industries, and hoards of Roman coins have been found in south India.",
+   "quote": {
+    "text": "They (i.e. traders from abroad) send large ships to these market-towns on account of the great quantity and bulk of pepper and malabathrum (possibly cinnamon, produced in these regions).",
+    "locator": "Source 9, p. 44"
+   },
+   "themes": [
+    "exploration",
+    "builders"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The textbook uses this trade to illustrate the interconnectedness of early India with the Mediterranean world, and how coinage and inscriptions reveal economic networks beyond political boundaries.",
+   "source": {
+    "title": "Themes in Indian History Part I, Theme Two: Kings, Farmers and Towns (pp. 28-52)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XII",
+    "url": "https://ncert.nic.in/textbook/pdf/lehs102.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "extracted"
+  }
+ ]
+}

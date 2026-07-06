@@ -1,0 +1,117 @@
+{
+  "country": "MX",
+  "sources": [
+    {
+      "id": "mx-sep-tbc-historia-mexico-1",
+      "title": "Historia de México I (Telebachillerato Comunitario)",
+      "publisher": "Secretaría de Educación Pública (SEP), Subsecretaría de Educación Media Superior, Dirección General del Bachillerato — Telebachillerato Comunitario",
+      "edition": "© SEP 2015, quinta reimpresión; CONALITEG 2021 cycle (TB3HA)",
+      "authors": "Maritza Sosa Ameneyro, Alejandro Suazo Sánchez",
+      "grade": "Tercer semestre (upper secondary, Telebachillerato Comunitario)",
+      "subject": "national-history",
+      "language": "es",
+      "source_pdf": "data/sources/mx/historia-de-mexico-1.pdf",
+      "url": "https://libros.conaliteg.gob.mx/2021/TB3HA.htm",
+      "structure": "7 bloques, 197 PDF pages. PDF quirk: each spread appears twice (pages 2k and 2k+1 are near-identical); text extracted from even pages only.",
+      "license": "© SEP / CONALITEG. Official free textbooks (libros de texto gratuitos), 'Distribución gratuita, prohibida su venta'; official page-viewer editions at libros.conaliteg.gob.mx. We store extracted facts and short cited quotes only; see docs/prior-art.md §4.",
+      "files": [
+        "mx-hm1-historia-teoria-poblamiento.txt — Revisas las categorías teórico-metodológicas para el estudio de la Historia / Identificas las escuelas de interpretación histórica / Describes el poblamiento de América (PDF pp. 18-75, 6694 words)",
+        "mx-hm1-mexico-antiguo.txt — Ubicas y explicas los procesos de desarrollo sociocultural de las sociedades del México Antiguo (PDF pp. 76-117, 7545 words)",
+        "mx-hm1-conquista-virreinato-independencia.txt — Describes el proceso de Conquista de México / Caracterizas la vida en México durante el Virreinato / Analizas la Guerra de Independencia (PDF pp. 118-185, 9112 words)"
+      ],
+      "acquired": "2026-07-02",
+      "isbn": "978-607-9463-12-0"
+    },
+    {
+      "id": "mx-sep-tbc-historia-mexico-2",
+      "title": "Historia de México II (Telebachillerato Comunitario)",
+      "publisher": "Secretaría de Educación Pública (SEP), Subsecretaría de Educación Media Superior, Dirección General del Bachillerato — Telebachillerato Comunitario",
+      "edition": "© SEP 2015; CONALITEG 2021 cycle (TB4HA)",
+      "authors": "Gloria Araceli Cruz Martín del Campo, Marcelino León Ochoa, Leticia Marín Hernández",
+      "grade": "Tercer semestre (per 2021 reprint cover; originally cuarto semestre)",
+      "subject": "national-history",
+      "language": "es",
+      "source_pdf": "data/sources/mx/historia-de-mexico-2.pdf",
+      "url": "https://libros.conaliteg.gob.mx/2021/TB4HA.htm",
+      "structure": "7 bloques, 250 PDF pages (printed page = PDF page - 2). PDF quirk: most pages carry leftover render layers of another page of the same bloque before the real page content; cleaned by page-number-marker segmentation + shingle dedupe.",
+      "license": "© SEP / CONALITEG. Official free textbooks (libros de texto gratuitos), 'Distribución gratuita, prohibida su venta'; official page-viewer editions at libros.conaliteg.gob.mx. We store extracted facts and short cited quotes only; see docs/prior-art.md §4.",
+      "files": [
+        "mx-hm2-estado-nacion-consolidacion.txt — Describes las ideologías que formaron a México como estado-nación / Defines las dificultades internas y externas para consolidar a México como país (PDF pp. 18-70, 9508 words)",
+        "mx-hm2-porfiriato.txt — Explicas las características del régimen porfirista y las causas de su decadencia (1877-1910) (PDF pp. 71-108, 7311 words)",
+        "mx-hm2-revolucion-mexicana.txt — Analizas las etapas de la Revolución Mexicana y las pugnas entre diferentes facciones (PDF pp. 109-142, 6705 words)",
+        "mx-hm2-posrevolucion-estado-moderno.txt — Reconoces la importancia de la institucionalización de México en la época posrevolucionaria y su impacto en la actualidad / La consolidación del Estado moderno mexicano (PDF pp. 143-195, 7377 words)",
+        "mx-hm2-mexico-contemporaneo.txt — Analizas los problemas del México contemporáneo aportando posibles soluciones (PDF pp. 196-224, 3959 words)"
+      ],
+      "acquired": "2026-07-02",
+      "isbn": "978-607-8229-91-8"
+    },
+    {
+      "id": "mx-sep-tbc-historia-universal-contemporanea",
+      "title": "Historia Universal Contemporánea (Telebachillerato Comunitario)",
+      "publisher": "Secretaría de Educación Pública (SEP), Subsecretaría de Educación Media Superior, Dirección General del Bachillerato — Telebachillerato Comunitario",
+      "edition": "© SEP 2015, cuarta reimpresión; CONALITEG 2021 cycle (TB6HA); editorial services FLACSO",
+      "authors": "Lilia Palos Gómez",
+      "grade": "Quinto semestre (upper secondary, Telebachillerato Comunitario)",
+      "subject": "world-history",
+      "language": "es",
+      "source_pdf": "data/sources/mx/historia-universal-contemporanea.pdf",
+      "url": "https://libros.conaliteg.gob.mx/2021/TB6HA.htm",
+      "structure": "5 bloques, 263 PDF pages. PDF quirk: one display font lacks a ToUnicode map, so headings/box text extract as shifted glyph codes; decoded programmatically (+0x1D shift with accent/ligature table) during unit building.",
+      "license": "© SEP / CONALITEG. Official free textbooks (libros de texto gratuitos), 'Distribución gratuita, prohibida su venta'; official page-viewer editions at libros.conaliteg.gob.mx. We store extracted facts and short cited quotes only; see docs/prior-art.md §4.",
+      "files": [
+        "mx-huc-imperialismo-primera-guerra.txt — Comprendes la expansión del imperialismo y sus consecuencias a principios del siglo XX (PDF pp. 20-55, 6188 words)",
+        "mx-huc-revolucion-rusa-totalitarismos-crisis.txt — Comprendes el movimiento de la Revolución Rusa y de los gobiernos totalitarios en el devenir mundial / Analizas la crisis económica de 1929 y la trascendencia de la Segunda Guerra Mundial (I) (PDF pp. 56-117, 8873 words)",
+        "mx-huc-segunda-guerra-guerra-fria.txt — Analizas la crisis económica de 1929 y la trascendencia de la Segunda Guerra Mundial (II) / Explicas el proceso de desarrollo histórico de la Guerra Fría (PDF pp. 118-175, 8804 words)",
+        "mx-huc-fin-mundo-bipolar.txt — Reflexionas acerca de los procesos históricos actuales en el entorno mundial (I) (PDF pp. 176-211, 7850 words)",
+        "mx-huc-mundo-actual-globalizacion.txt — Reflexionas acerca de los procesos históricos actuales en el entorno mundial (II) (PDF pp. 212-239, 4872 words)"
+      ],
+      "acquired": "2026-07-02"
+    },
+    {
+      "id": "mx-sep-tbc-literatura-1",
+      "title": "Literatura I (Telebachillerato Comunitario)",
+      "publisher": "Secretaría de Educación Pública (SEP), Subsecretaría de Educación Media Superior, Dirección General del Bachillerato — Telebachillerato Comunitario",
+      "edition": "© SEP 2015, cuarta reimpresión; CONALITEG 2020 cycle (TB3LA)",
+      "authors": "María Fernanda Cacho Ortega, Tamara Cacho Ortega",
+      "grade": "Tercer semestre (upper secondary, Telebachillerato Comunitario)",
+      "subject": "literature",
+      "language": "es",
+      "source_pdf": "data/sources/mx/literatura-1.pdf",
+      "url": "https://libros.conaliteg.gob.mx/20/TB3LA.htm",
+      "structure": "6 bloques, 383 PDF pages. PDF quirk: many pages carry trailing leftover render layers of other pages; cleaned by digit-line truncation + shingle dedupe.",
+      "license": "© SEP / CONALITEG. Official free textbooks (libros de texto gratuitos), 'Distribución gratuita, prohibida su venta'; official page-viewer editions at libros.conaliteg.gob.mx. We store extracted facts and short cited quotes only; see docs/prior-art.md §4.",
+      "files": [
+        "mx-lit1-literatura-como-arte.txt — Identificas a la Literatura como arte (PDF pp. 18-70, 5342 words)",
+        "mx-lit1-genero-narrativo.txt — Reconoces el género narrativo (PDF pp. 71-125, 8202 words)",
+        "mx-lit1-fabula-epopeya.txt — Reconoces y demuestras las diferencias entre la fábula y la epopeya (PDF pp. 126-183, 8347 words)",
+        "mx-lit1-mito-leyenda.txt — Reconoces y demuestras las diferencias entre el mito y la leyenda (PDF pp. 184-233, 8755 words)",
+        "mx-lit1-cuento.txt — Comprendes y analizas las características del cuento (I) (PDF pp. 234-270, 9619 words)",
+        "mx-lit1-cuento-novela.txt — Comprendes y analizas las características del cuento (II) / Identificas y analizas las características de la novela (PDF pp. 271-320, 9688 words)"
+      ],
+      "acquired": "2026-07-02",
+      "isbn": "978-607-8229-88-8"
+    },
+    {
+      "id": "mx-sep-tbc-literatura-2",
+      "title": "Literatura II (Telebachillerato Comunitario)",
+      "publisher": "Secretaría de Educación Pública (SEP), Subsecretaría de Educación Media Superior, Dirección General del Bachillerato — Telebachillerato Comunitario",
+      "edition": "© SEP 2015; CONALITEG 2020 cycle (TB4LA)",
+      "authors": "Emma Garduño Morales, Leticia Pérez Arriaga",
+      "grade": "Cuarto semestre (upper secondary, Telebachillerato Comunitario)",
+      "subject": "literature",
+      "language": "es",
+      "source_pdf": "data/sources/mx/literatura-2.pdf",
+      "url": "https://libros.conaliteg.gob.mx/20/TB4LA.htm",
+      "structure": "6 bloques, 212 PDF pages. PDF quirk: each spread appears twice (pages 2k and 2k+1 near-identical); text extracted from even pages only.",
+      "license": "© SEP / CONALITEG. Official free textbooks (libros de texto gratuitos), 'Distribución gratuita, prohibida su venta'; official page-viewer editions at libros.conaliteg.gob.mx. We store extracted facts and short cited quotes only; see docs/prior-art.md §4.",
+      "files": [
+        "mx-lit2-genero-lirico.txt — Reconoces el género lírico (PDF pp. 18-55, 7214 words)",
+        "mx-lit2-analisis-lirico-dramatico.txt — Analizas e interpretas el género lírico / Reconoces y analizas el género dramático (I) (PDF pp. 56-105, 8494 words)",
+        "mx-lit2-genero-dramatico-2.txt — Reconoces y analizas el género dramático (II) (PDF pp. 106-127, 6594 words)",
+        "mx-lit2-tragedia.txt — Analizas las características de la tragedia (PDF pp. 128-157, 6927 words)",
+        "mx-lit2-comedia-drama-teatro.txt — Diferencias y analizas las características de la comedia y el drama / Representas el arte teatral en tu comunidad (PDF pp. 158-197, 7118 words)"
+      ],
+      "acquired": "2026-07-02"
+    }
+  ]
+}

@@ -1,0 +1,282 @@
+{
+ "_note": "Historia Universal Contemporánea (Telebachillerato Comunitario, SEP), unit 'Reflexionas acerca de los procesos históricos actuales en el entorno mundial (I)'; drafted by deepseek/deepseek-v4-flash, semantically audited by Claude (Tier-3).",
+ "events": [
+  {
+   "id": "mx-fall-of-berlin-wall",
+   "country": "MX",
+   "subject": "world-history",
+   "title": {
+    "en": "The Fall of the Berlin Wall and the Soviet Collapse",
+    "local": "La caída del muro de Berlín y el quiebre soviético"
+   },
+   "date": {
+    "start": 1989,
+    "end": 1991,
+    "precision": "year",
+    "display": "1989–1991"
+   },
+   "location": [
+    "Berlin, Germany",
+    "Eastern Europe",
+    "Soviet Union"
+   ],
+   "actors": [
+    "Mikhail Gorbachev",
+    "Soviet leaders",
+    "dissident intellectuals",
+    "peoples of the Soviet bloc"
+   ],
+   "summary_as_taught": "The Soviet system, once lifted by literacy and scientific advance, was ground down by arms spending, bureaucracy and the corruption of its own leaders — shortages grew so severe that people joked they were a superpower without toilet paper. Gorbachev's glasnost and perestroika opened the door, and in 1989 the socialist bloc dissolved: the Berlin Wall, greatest symbol of the bipolar world, came down and Germany reunified. The USSR itself disappeared in 1991, Yugoslavia broke apart, and each freed nation had to rebuild its economy and heal old wounds left by militarist repression. The United States emerged dominant, but the book calls it 'un triunfo poco merecido' — an unearned victory for a country that preached equality and justice while facing its own corruption and racism — and asks who the Americans' new 'enemies' would now be.",
+   "quote": {
+    "text": "se decía: “somos una superpotencia, pero no hay con qué limpiarse después de ir al sanitario”, sí, hasta eso escaseaba, el papel sanitario.",
+    "translation_en": "it was said: 'we are a superpower, but there is nothing to wipe with after going to the toilet' — yes, even that was scarce, toilet paper.",
+    "locator": "section 'La caída del muro de Berlín y el quiebre soviético'"
+   },
+   "themes": [
+    "reform",
+    "critical-eye"
+   ],
+   "emphasis": 5,
+   "framing_notes": "Emphasizes internal decay — shortages, bureaucratization, corrupt socialist leaders, the questioning generation of 1968 — as the cause of collapse; Reagan, NATO and Western pressure are absent. Unique: the section 'Fin del mundo bipolar' immediately undercuts the victor, calling the US triumph 'poco merecido' and framing its interventions to 'implant democracies' as pretexts for predominance, then poses rhetorical questions inviting students to doubt the unipolar order. Human detail (the toilet-paper joke, the bread lines) carries the emotional weight.",
+   "alignment": {
+    "global_key": "cold-war",
+    "wikidata": "Q8683"
+   },
+   "source": {
+    "title": "Historia Universal Contemporánea (Telebachillerato Comunitario, SEP) — Reflexionas acerca de los procesos históricos actuales en el entorno mundial (I)",
+    "publisher": "SEP",
+    "year": 2019,
+    "grade": "Telebachillerato",
+    "url": "https://libros.conaliteg.gob.mx/2021/TB6HA.htm",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "mx-gulf-war",
+   "country": "MX",
+   "subject": "world-history",
+   "title": {
+    "en": "The Gulf War and the US Invasion of Iraq",
+    "local": "La guerra del Golfo Pérsico"
+   },
+   "date": {
+    "start": 1990,
+    "end": 2003,
+    "precision": "year",
+    "display": "1990–1991 (Tormenta del Desierto); invasion and occupation of Iraq after 2001"
+   },
+   "location": [
+    "Kuwait",
+    "Iraq",
+    "Persian Gulf"
+   ],
+   "actors": [
+    "Saddam Hussein",
+    "George Bush",
+    "US-led coalition",
+    "United Kingdom",
+    "Spain"
+   ],
+   "summary_as_taught": "Iraq, strained by its long war with Iran, wanted oil at 25 dollars a barrel while Kuwait cut it to 14; with debts and old border claims added, Saddam Hussein's troops invaded Kuwait by surprise in August 1990. A US-commanded coalition answered with Operation Desert Storm, bombing Iraqi territory for 47 days until Iraq withdrew in February 1991. After the September 11 attacks, the Americans accused Hussein of being a dictator with nuclear weapons who favored terrorism; they invaded with British and Spanish backing, captured, tried and executed him, and imposed what the book calls a 'gobierno títere' — a puppet government — while their troops keep occupying a country whose civilians suffer daily. The book teaches flatly that the inspectors sent to Iraq found no nuclear weapons, so the invasion 'no se justificaba,' that US forces have tortured Iraqi prisoners, and that Western powers intervene in the Middle East 'con falsos argumentos' to secure their supply of oil.",
+   "quote": {
+    "text": "Es un hecho que el grupo de personas, entre los que había científicos, que fueron a Iraq no encontraron armas nucleares, por lo que la invasión de Estados Unidos de América, apoyada por Inglaterra y España, no se justificaba.",
+    "translation_en": "It is a fact that the group of people, among whom there were scientists, who went to Iraq found no nuclear weapons, so the invasion by the United States of America, supported by England and Spain, was not justified.",
+    "locator": "section 'La guerra del Golfo Pérsico'"
+   },
+   "themes": [
+    "power-hunger"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Oil is stressed as the determining cause of Middle East conflict, and the injustice of the 2003 invasion (no nuclear weapons found) and US torture of prisoners in Iraqi jails and Guantánamo are asserted as plain fact. Written as if the occupation were still ongoing. The term 'fundamentalism' is defined carefully and neutrally. Softened/omitted: Iraqi conduct in occupied Kuwait, Hussein's internal repression beyond the US accusations, and any dating of the 2003 invasion itself. Notably harsher on the United States than US or European tellings of the same war.",
+   "source": {
+    "title": "Historia Universal Contemporánea (Telebachillerato Comunitario, SEP) — Reflexionas acerca de los procesos históricos actuales en el entorno mundial (I)",
+    "publisher": "SEP",
+    "year": 2019,
+    "grade": "Telebachillerato",
+    "url": "https://libros.conaliteg.gob.mx/2021/TB6HA.htm",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "mx-china-economic-reforms",
+   "country": "MX",
+   "subject": "world-history",
+   "title": {
+    "en": "China's Economic Reforms Under Deng Xiaoping",
+    "local": "Las reformas económicas de China bajo Deng Xiaoping"
+   },
+   "date": {
+    "start": 1966,
+    "end": 2014,
+    "precision": "decade",
+    "display": "From the Cultural Revolution (1966) through the reform decades"
+   },
+   "location": [
+    "China"
+   ],
+   "actors": [
+    "Deng Xiaoping",
+    "Mao Zedong",
+    "Chinese Communist Party",
+    "students at Tiananmen"
+   ],
+   "summary_as_taught": "Mao's Cultural Revolution of 1966 set out to erase every 'bourgeois' expression — arts, fashion, literature, films — until all Chinese dressed alike in the same styles and cloth, but growth decayed and the young wanted to decide their own lives while old leaders answered with armed force. When student protests filled Tiananmen Square, the government — in the book's words — 'decided to intervene to achieve modernization, unity and order,' keeping accelerated growth within a socialist market economy under the Communist Party's political monopoly. Deng Xiaoping led reforms without caring whether the measures were capitalist, socialist, Marxist or Maoist, so long as the results benefited his people, and they have given good results: private and foreign investment, mixed state-capital companies, and trade agreements with countries including Mexico. Yet China still keeps a repressive policy against its opponents even as it opens ever more to the world, and Washington has designated it its strategic competitor.",
+   "quote": {
+    "text": "Aseguraba que “no importa que el gato sea blanco o negro, siempre que cace al ratón”.",
+    "translation_en": "He maintained that 'it does not matter whether the cat is white or black, as long as it catches the mouse.'",
+    "locator": "section 'China'"
+   },
+   "themes": [
+    "reform"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Tiananmen is framed with striking softness: the intervention is described as the government's decision 'to achieve modernization, unity and order,' with no mention of a massacre — though ongoing repression of opponents is stated plainly elsewhere in the same section. Stresses Deng's pragmatism (the cat proverb) and results 'benefiting his people'; the Cultural Revolution is presented as anti-Western uniformity that hurt the economy. Unique Mexican angle: China's trade agreements with Mexico are noted alongside its rivalry with the United States.",
+   "source": {
+    "title": "Historia Universal Contemporánea (Telebachillerato Comunitario, SEP) — Reflexionas acerca de los procesos históricos actuales en el entorno mundial (I)",
+    "publisher": "SEP",
+    "year": 2019,
+    "grade": "Telebachillerato",
+    "url": "https://libros.conaliteg.gob.mx/2021/TB6HA.htm",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "mx-israel-palestine-conflict",
+   "country": "MX",
+   "subject": "world-history",
+   "title": {
+    "en": "Conflicts in the Near East: Israel–Palestine, Lebanon, Syria",
+    "local": "Los conflictos en el Cercano Oriente"
+   },
+   "date": {
+    "start": 1943,
+    "end": 2011,
+    "precision": "era",
+    "display": "Last third of the 20th century to the Syrian revolts of 2011 (ongoing)"
+   },
+   "location": [
+    "Israel",
+    "Palestine",
+    "Lebanon",
+    "Syria"
+   ],
+   "actors": [
+    "Yasser Arafat",
+    "OLP (PLO)",
+    "Hezbollah",
+    "Israel",
+    "Bashar al-Assad"
+   ],
+   "summary_as_taught": "While the rest of the world tried new political and economic projects in the last third of the twentieth century, the Near East lived its own conflicts. The confrontation between Israel and Palestine sharpened: Yasser Arafat won UN recognition of the PLO as the Palestinians' representative in 1976, and after his death more radical groups entered the struggle. In Lebanon — where since 1943 the president must be a Maronite Christian, the prime minister a Sunni and the speaker of Parliament a Shia, every citizen belonging to one of 17 recognized confessions — expelled radicals from Syria and Palestine took refuge and the fighting with other religious groups deepened, while Israeli invasions and Hezbollah reprisals followed one another for decades. In Syria, protests that began peacefully in 2011 met repression, chemical-weapons attacks and mutual accusations between regime and opposition, driving thousands of refugees into Lebanon; what all these struggles share, the book concludes, are old demands for territory — many of them born of decolonization.",
+   "quote": {
+    "text": "Lo que tienen en común estas luchas son las viejas demandas por sus territorios, el reconocimiento de las diferencias entre un Islam tradicional y otro radicalizado, pero en la base son muchos originados por la descolonización.",
+    "translation_en": "What these struggles have in common are the old demands for their territories, the recognition of the differences between a traditional Islam and a radicalized one, but at bottom many of them spring from decolonization.",
+    "locator": "section 'Los conflictos en el Cercano Oriente'"
+   },
+   "themes": [],
+   "emphasis": 3,
+   "framing_notes": "Presents the conflicts as a tangle rooted in decolonization and in the split between 'traditional' and 'radicalized' Islam, with careful, almost sociological description of Lebanon's confessional power-sharing. The Syrian section reports both the regime's accusations against 'external forces' and the opposition's denunciations without adjudicating. Softened/omitted: the 1948 creation of Israel, the Arab–Israeli wars, and any US role — a notable silence in a book that elsewhere names Washington freely.",
+   "source": {
+    "title": "Historia Universal Contemporánea (Telebachillerato Comunitario, SEP) — Reflexionas acerca de los procesos históricos actuales en el entorno mundial (I)",
+    "publisher": "SEP",
+    "year": 2019,
+    "grade": "Telebachillerato",
+    "url": "https://libros.conaliteg.gob.mx/2021/TB6HA.htm",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "mx-globalization-inequality",
+   "country": "MX",
+   "subject": "world-history",
+   "title": {
+    "en": "Globalization and the Contrasts Between Rich and Poor",
+    "local": "Los contrastes sociales y económicos del mundo actual"
+   },
+   "date": {
+    "start": 1990,
+    "end": 2010,
+    "precision": "decade",
+    "display": "Last decades of the 20th century into the 2000s"
+   },
+   "location": [
+    "Global (North America, Asia, Africa, Latin America)"
+   ],
+   "actors": [
+    "Transnational corporations",
+    "maquiladora workers",
+    "developing countries",
+    "United States"
+   ],
+   "summary_as_taught": "Economic globalization, the book teaches, is largely the behavior of producers seeking better conditions to revitalize their capital in the world market — and its dark face is stark. Six states concentrate almost two-thirds of world production while the 100 least-developed countries together barely reach 1% of world GDP, and per-capita income makes the numbers 'much more dramatic.' Transnational corporations absorb local industries and set up maquiladoras in poor countries, hiring women to assemble tiny electronic parts and even putting children to work, in conditions often worse than those already prevailing; other countries must exhaust their natural resources or 'sell' their people to compete. Even the United States, richest of all, is examined through Braudel: its Far West was frontier expansion 'at the cost of territories that were not theirs,' and its Black minority, with its rich, its poets and its universities, 'has not obtained true acceptance from many whites.'",
+   "quote": {
+    "text": "Del total de Estados existente en el mundo, seis de ellos concentran casi dos tercios de la producción mundial; entre los 10 primeros llegan 75%, y entre todos apenas superan 15% de la población mundial.",
+    "translation_en": "Of all the states existing in the world, six of them concentrate almost two-thirds of world production; the top 10 reach 75%, and all together they barely exceed 15% of the world's population.",
+    "locator": "section 'Los contrastes sociales y económicos del mundo actual'"
+   },
+   "themes": [
+    "common-life",
+    "critical-eye"
+   ],
+   "emphasis": 5,
+   "framing_notes": "Strongly stresses global injustice through statistics and the human face of the maquiladora — women assembling electronics, children at work. Uniquely resonant for Mexican readers: the US Far West is labeled 'part of a myth,' its frontier run 'at the cost of territories that were not theirs' — a quiet echo of Mexico's own losses — and Braudel is quoted on Black Americans' incomplete acceptance. Neoliberalism and transnationals are the named engines of the gap; the unit's closing reflection turns this into a plea for 'una luz que llegue a todos,' a hegemony of common well-being.",
+   "source": {
+    "title": "Historia Universal Contemporánea (Telebachillerato Comunitario, SEP) — Reflexionas acerca de los procesos históricos actuales en el entorno mundial (I)",
+    "publisher": "SEP",
+    "year": 2019,
+    "grade": "Telebachillerato",
+    "url": "https://libros.conaliteg.gob.mx/2021/TB6HA.htm",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "mx-european-union-formation",
+   "country": "MX",
+   "subject": "world-history",
+   "title": {
+    "en": "The Formation and Expansion of the European Union",
+    "local": "La Unión Europea"
+   },
+   "date": {
+    "start": 1957,
+    "end": 1991,
+    "precision": "year",
+    "display": "1957 (Treaty of Rome) – 1991 (Maastricht), later growing to 25 member states"
+   },
+   "location": [
+    "Europe"
+   ],
+   "actors": [
+    "The founding six (Germany, Belgium, France, Italy, Luxembourg, Netherlands)",
+    "European Parliament",
+    "European Council",
+    "European Commission"
+   ],
+   "summary_as_taught": "The European Coal and Steel Community of the 1950s was the first step by six founders — Germany, Belgium, France, Italy, Luxembourg and the Netherlands — toward an economic and political union that would secure lasting peace. The 1957 Treaty of Rome created the European Economic Community, and the 1991 Treaty of Maastricht consolidated the economic and monetary union under the name European Union. Its member states remain sovereign, independent nations but pool their sovereignty to gain collective influence and strength, deciding together through shared institutions; nearly 500 million people now live in a Union committed to peace, democracy, the rule of law and human rights. Borders have practically disappeared for its inhabitants, and the free movement of goods, people and services has opened opportunities that transformed the lives of millions of Europeans.",
+   "quote": {
+    "text": "La creación, expansión y desarrollo de la Unión Europea ha liberado a sus ciudadanos de una serie de restricciones diversas en el curso de los últimos 50 años.",
+    "translation_en": "The creation, expansion and development of the European Union has freed its citizens from a series of diverse restrictions over the course of the last 50 years.",
+    "locator": "section 'La Unión Europea'"
+   },
+   "themes": [
+    "one-earth"
+   ],
+   "emphasis": 3,
+   "framing_notes": "Taught glowingly as the model of what pooled sovereignty can achieve — peace, rights, free movement — an implicit counterpoint to the unit's dark portrait of US-led globalization. Appears within the 'Bloques económicos actuales' section as one bloc among many (ALCA, Mercosur, APEC, CEI...). The book's figures are dated (25 member states); omitted: euroscepticism, enlargement tensions, or any downside of integration.",
+   "source": {
+    "title": "Historia Universal Contemporánea (Telebachillerato Comunitario, SEP) — Reflexionas acerca de los procesos históricos actuales en el entorno mundial (I)",
+    "publisher": "SEP",
+    "year": 2019,
+    "grade": "Telebachillerato",
+    "url": "https://libros.conaliteg.gob.mx/2021/TB6HA.htm",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  }
+ ]
+}

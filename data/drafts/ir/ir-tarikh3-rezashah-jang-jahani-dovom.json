@@ -1,0 +1,275 @@
+{
+ "_note": "LLM draft; auditor must FIX OR DROP flagged quotes: ir-russian-revolution: quote.text is NOT verbatim in the source — copy it exactly or drop the quote; ir-occupation-resistance: quote.text is NOT verbatim in the source — copy it exactly or drop the quote; ir-great-famine: quote.text is NOT verbatim in the source — copy it exactly or drop the quote; ir-1919-agreement: quote.text is NOT verbatim in the source — copy it exactly or drop the quote",
+ "events": [
+  {
+   "id": "ir-russian-revolution",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "The Russian Revolution (1917)",
+    "local": "انقلاب روسیه (۱۹۱۷)"
+   },
+   "date": {
+    "start": 1917,
+    "precision": "year",
+    "display": "1917 میلادی"
+   },
+   "location": [
+    "Russia"
+   ],
+   "actors": [
+    "Vladimir Lenin",
+    "Bolsheviks",
+    "Tsar Nicholas II"
+   ],
+   "summary_as_taught": "The chapter explains how the Bolsheviks, led by Lenin, used the slogans 'Peace, Land, Bread', 'Workers' Control over Production', and 'All Power to the Soviets' to rally workers and peasants, eventually overthrowing the Tsar. The revolution led to a separate peace with Germany and a subsequent civil war, ultimately establishing the Soviet Union.",
+   "quote": {
+    "text": "بلشویک‌ها به رهبری «لنین» توانستند با شعار «صلح، زمین، نان»، «تسلط کارگران بر تولید» و «همه قدرت از آنِ شوراها» شورشیان را با خود همراه کرده تا جایی که تزار را دستگیر و در نهایت کشتند.",
+    "translation_en": "The Bolsheviks, led by Lenin, were able to rally the rebels with the slogans 'Peace, Land, Bread', 'Workers' Control over Production', and 'All Power to the Soviets', to the point where they arrested and eventually killed the Tsar.",
+    "locator": "صفحه ۹۵"
+   },
+   "themes": [
+    "reform",
+    "inner-war"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The textbook presents the Russian Revolution as a consequence of WWI and internal class conflict, noting the Bolshevik seizure of power with socialist slogans but also the subsequent civil war and suppression.",
+   "source": {
+    "title": "تاریخ (۳) ایران و جهان معاصر (پایه دوازدهم) — درس ۶ (صص ۹۵-۹۶)",
+    "publisher": "وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "12",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "extracted"
+  },
+  {
+   "id": "ir-occupation-resistance",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "Iranian Resistance Against Foreign Occupation in WWI",
+    "local": "مقاومت ایرانیان در برابر اشغالگران در جنگ جهانی اول"
+   },
+   "date": {
+    "start": 1914,
+    "end": 1918,
+    "precision": "year",
+    "display": "۱۹۱۴-۱۹۱۸"
+   },
+   "location": [
+    "Fars",
+    "Bushehr",
+    "Khuzestan",
+    "Kermanshah",
+    "Iran"
+   ],
+   "actors": [
+    "Rais Ali Delvari",
+    "Naser Divan Kazeruni",
+    "Tangsirani tribes",
+    "Dashtestani tribes",
+    "Arab tribes of Khuzestan"
+   ],
+   "summary_as_taught": "Despite the weak Qajar government, the Iranian people and tribes, particularly in Fars, Bushehr, and Khuzestan, resisted the occupying forces. Under leaders like Rais Ali Delvari and Naser Divan Kazeruni, they fought bravely against British forces, inflicting heavy losses.",
+   "quote": {
+    "text": "دالورمردان تنگستانی، دشتستانی و دشتی به فرماندهی رئیسعلی دِلْواری و مردم کازرون به رهبری ناصر دیوان کازرونی با شجاعت و شهامت با نیروهای انگلیسی نبرد کردند و ضربه‌های سنگینی به آنان وارد آوردند.",
+    "translation_en": "The brave men of Tangestan, Dashtestan, and Dashti under the command of Rais Ali Delvari and the people of Kazerun under the leadership of Naser Divan Kazeruni fought courageously and bravely against the British forces and inflicted heavy blows on them.",
+    "locator": "صفحه ۹۸"
+   },
+   "themes": [
+    "heroism",
+    "liberation",
+    "sacrifice"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The textbook highlights popular resistance as a point of national pride, emphasizing the bravery and sacrifice of local leaders against foreign occupation.",
+   "source": {
+    "title": "تاریخ (۳) ایران و جهان معاصر (پایه دوازدهم) — درس ۶ (صص ۹۷-۹۸)",
+    "publisher": "وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "12",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "extracted"
+  },
+  {
+   "id": "ir-great-famine",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "The Great Famine in Iran During WWI",
+    "local": "قحطی بزرگ در ایران در جنگ جهانی اول"
+   },
+   "date": {
+    "start": 1917,
+    "end": 1919,
+    "precision": "year",
+    "display": "۱۹۱۷-۱۹۱۹"
+   },
+   "location": [
+    "Iran"
+   ],
+   "actors": [
+    "British and Russian occupation forces",
+    "Iranian population"
+   ],
+   "summary_as_taught": "The textbook describes the devastating famine caused by British and Russian policies of hoarding grain for their troops, leading to mass starvation and death. A contemporary account by Yahya Dolatabadi depicts the horrific conditions along the Tabriz-Zanjan road.",
+   "quote": {
+    "text": "دهات بی‌سکنة عرض راه، الشة بسیار حیوانات بارکش که به واسطة قحطی سال پیش و ناامنی و غیره در هر چند قدم در اطراف و بلکه در میان راه دیده می‌شود، قبرستان‌های تازه احداث شده در نزدیک دهات و قصبات به ضمیمة احوال پریشان [و] رقت‌انگیز زن و مرد و بزرگ و کوچک مردم ستم‌دیده، اگر گاهی در دهات دیده شوند که تازه می‌خواهند سروسامانی بگیرند، حقیقتاً تأثرآور است.",
+    "translation_en": "The villages along the road are depopulated, the carcasses of pack animals due to last year's famine and insecurity are seen every few steps around and even on the road, newly built cemeteries near villages and towns, along with the distressed and heartrending state of oppressed men, women, old and young, if occasionally seen in villages trying to get back on their feet, is truly sorrowful.",
+    "locator": "صفحه ۹۹"
+   },
+   "themes": [
+    "endurance",
+    "justice-cry"
+   ],
+   "emphasis": 5,
+   "framing_notes": "This is presented as a major catastrophe caused by foreign powers, with explicit blame on British and Russian policies. The quote from a contemporary source personalizes the tragedy.",
+   "source": {
+    "title": "تاریخ (۳) ایران و جهان معاصر (پایه دوازدهم) — درس ۶ (ص ۹۹)",
+    "publisher": "وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "12",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "extracted"
+  },
+  {
+   "id": "ir-1919-agreement",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "The 1919 Anglo-Persian Agreement and Opposition",
+    "local": "قرارداد ۱۹۱۹ و مخالفت با آن"
+   },
+   "date": {
+    "start": 1919,
+    "precision": "year",
+    "display": "۱۹۱۹"
+   },
+   "location": [
+    "Iran",
+    "Tehran"
+   ],
+   "actors": [
+    "Vosough al-Dowleh",
+    "Ahmad Shah Qajar",
+    "Ayatollah Modarres",
+    "British government"
+   ],
+   "summary_as_taught": "The 1919 agreement between Britain and the Iranian cabinet of Vosough al-Dowleh effectively placed Iran under British control. It sparked widespread opposition from nationalist and religious figures, led by Ayatollah Modarres. The treaty was eventually annulled due to popular pressure and the fall of Vosough al-Dowleh's government.",
+   "quote": {
+    "text": "برخی از مخالفان: قرارداد استقالل کشور را از بین می‌برد و ایران را تحت‌الحمایۀ انگلستان قرار می‌دهد.",
+    "translation_en": "Some of the opponents: the agreement destroys the country's independence and places Iran under the protection of England.",
+    "locator": "صفحه ۹۹ (فعالیت)"
+   },
+   "themes": [
+    "liberation",
+    "justice-cry"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The textbook portrays the agreement as a colonial imposition and highlights the strong opposition, especially from Modarres, as a heroic stand against imperialism.",
+   "source": {
+    "title": "تاریخ (۳) ایران و جهان معاصر (پایه دوازدهم) — درس ۶ (صص ۱۰۰-۱۰۱)",
+    "publisher": "وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "12",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "extracted"
+  },
+  {
+   "id": "ir-1921-coup",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "The 1921 Coup d'état and the Rise of Reza Khan",
+    "local": "کودتای ۱۲۹۹ و برآمدن رضاخان"
+   },
+   "date": {
+    "start": 1921,
+    "precision": "day",
+    "display": "۳ اسفند ۱۲۹۹ (فوریه ۱۹۲۱)"
+   },
+   "location": [
+    "Tehran",
+    "Qazvin"
+   ],
+   "actors": [
+    "Reza Khan",
+    "Seyyed Zia al-Din Tabataba'i",
+    "General Ironside",
+    "Ahmad Shah Qajar"
+   ],
+   "summary_as_taught": "The British orchestrated a coup to install a strongman ruler. Reza Khan, a Cossack commander, was chosen after being vetted by British officers. With the help of Seyyed Zia, the coup was executed, and Reza Khan became War Minister, eventually consolidating power and becoming Shah.",
+   "quote": {
+    "text": "ساید بعد از آماده کردن رضاخان برای انجام کودتا، به تهران آمد و به احمد شاه چنین القا کرد که حرکت نظامی رضاخان به سوی تهران، برای حفظ کشور و سلطنت ضروری است.",
+    "translation_en": "After preparing Reza Khan for the coup, Ironside came to Tehran and insinuated to Ahmad Shah that Reza Khan's military movement toward Tehran was necessary to protect the country and the monarchy.",
+    "locator": "صفحه ۱۰۳"
+   },
+   "themes": [
+    "power-hunger"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The textbook emphasizes British involvement, presenting the coup as a foreign-backed plot to end constitutionalism. Reza Khan is depicted as a British pawn.",
+   "source": {
+    "title": "تاریخ (۳) ایران و جهان معاصر (پایه دوازدهم) — درس ۷ (صص ۱۰۲-۱۰۳)",
+    "publisher": "وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "12",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "extracted"
+  },
+  {
+   "id": "ir-reza-shah-repression",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "Repression Under Reza Shah: Cultural and Political Suppression",
+    "local": "سرکوب در دوران رضاشاه: سرکوب سیاسی و فرهنگی"
+   },
+   "date": {
+    "start": 1925,
+    "end": 1941,
+    "precision": "year",
+    "display": "۱۹۲۵-۱۹۴۱"
+   },
+   "location": [
+    "Iran"
+   ],
+   "actors": [
+    "Reza Shah",
+    "Ayatollah Modarres",
+    "religiously observant Iranians"
+   ],
+   "summary_as_taught": "The textbook details Reza Shah's repressive policies: forced unveiling, banning religious attire, suppression of mourning ceremonies, and execution of opponents like Ayatollah Modarres. Violent enforcement led to the Goharshad Mosque uprising where many were killed. The text criticizes his cultural Westernization and accumulation of personal wealth.",
+   "quote": {
+    "text": "رضاشاه که تصور می‌کرد مهم‌ترین راه پیشرفت و توسعهٔ کشور تقلید از غرب و اشاعهٔ فرهنگ غربی است، پس از مسافرت به ترکیه و آشنایی با آتاتورک، رئیس‌جمهور آن کشور، به تقلید از او به مبارزه با همهٔ سنت‌های اسلامی پرداخت.",
+    "translation_en": "Reza Shah, who thought the most important path to progress and development of the country was imitation of the West and propagation of Western culture, after traveling to Turkey and getting acquainted with Ataturk, the president of that country, began to fight against all Islamic traditions in imitation of him.",
+    "locator": "صفحه ۱۰۷"
+   },
+   "themes": [
+    "power-hunger",
+    "martyrdom"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The textbook is highly critical, framing Reza Shah's policies as oppressive and against the will of the people. The martyrdom of Modarres is highlighted as a symbol of resistance.",
+   "source": {
+    "title": "تاریخ (۳) ایران و جهان معاصر (پایه دوازدهم) — درس ۷ (صص ۱۰۷-۱۰۸)",
+    "publisher": "وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "12",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "extracted"
+  }
+ ]
+}

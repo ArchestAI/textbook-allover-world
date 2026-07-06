@@ -1,0 +1,283 @@
+{
+ "_note": "LLM draft; auditor must FIX OR DROP flagged quotes: ir-conquest-peace-treaties: quote.text is NOT verbatim in the source — copy it exactly or drop the quote; ir-abbasid-revolution: quote.text is NOT verbatim in the source — copy it exactly or drop the quote; ir-barmakid-downfall: quote.text is NOT verbatim in the source — copy it exactly or drop the quote; ir-translation-movement: quote.text is NOT verbatim in the source — copy it exactly or drop the quote",
+ "events": [
+  {
+   "id": "ir-conquest-peace-treaties",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "The Arab Conquest of Iran and the Peace Treaties",
+    "local": "فتح ایران و صلح‌نامه‌ها"
+   },
+   "date": {
+    "start": 633,
+    "end": 651,
+    "precision": "decade",
+    "display": "633–651 CE (early Islamic conquests)"
+   },
+   "location": [
+    "Iran, Iraq (al-Sawad, Nihavand, Ray, Azerbaijan)"
+   ],
+   "actors": [
+    "Yazdegerd III",
+    "Rostam Farrokhzad",
+    "Umar ibn al-Khattab",
+    "Islamic armies",
+    "Iranian dehqans"
+   ],
+   "summary_as_taught": "The Arab Muslim conquest of Iran, beginning in the caliphate of Abu Bakr and intensifying under Umar, culminated in decisive battles at Qadisiyya, Jalula, and Nihavand. After the fall of Ctesiphon, the Sasanian Empire collapsed. The peace treaties documented in the textbook guarantee protection of life, property, and religion for Iranians who paid jizya, notably preserving fire temples and allowing local administration to continue.",
+   "quote": {
+    "text": "صلح‌نامهٔ نهاوند: «... جان‌ها و مال‌ها و زمین‌هایشان را امان می‌دهد که کسی دینشان را تغییر ندهد و از انجام ترتیبات دینشان منع نکند، مادام که هر سال به عامل خویش جزیه دهند. ...»",
+    "translation_en": "Peace treaty of Nihavand: '... grants safety to their lives, properties, and lands, that no one shall change their religion or prevent them from performing their religious rites, as long as they pay the jizya every year to their agent...'",
+    "locator": "page 83 (from Tabari, quoted in the textbook)"
+   },
+   "themes": [
+    "generosity",
+    "endurance"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The textbook emphasizes the relative tolerance of the Muslim conquerors, highlighting that peace treaties protected Iranian religious sites and customs. The conquest is framed as a transition that preserved local structures and led to the eventual flourishing of Iranian Islamic civilization.",
+   "source": {
+    "title": "تاریخ (۲) از بعثت پیامبر اسلام تا پایان صفویه (پایه یازدهم) — درس 8 (صص 87–91)",
+    "publisher": "Chap. Sch. Iran",
+    "year": 2026,
+    "grade": "11",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "extracted"
+  },
+  {
+   "id": "ir-abbasid-revolution",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "The Abbasid Revolution and the Rise of the Abbasids",
+    "local": "قیام عباسیان و برآمدن عباسیان"
+   },
+   "date": {
+    "start": 720,
+    "end": 750,
+    "precision": "decade",
+    "display": "c. 720–750 CE (early 2nd century AH)"
+   },
+   "location": [
+    "Khurasan, Kufa, Merv"
+   ],
+   "actors": [
+    "Abu Muslim Khorasani",
+    "al-Saffah",
+    "al-Mansur",
+    "the Abbasid family",
+    "Iranian converts and Arabs"
+   ],
+   "summary_as_taught": "The Abbasid revolution was a carefully orchestrated clandestine movement that used the slogan 'al-Rida min Al Muhammad' to gather support from Shiites and others disaffected with Umayyad rule. Propaganda centered on Umayyad corruption and oppression of the Prophet's family. With the joining of Abu Muslim Khorasani, the movement gained military momentum, leading to the defeat of the last Umayyad caliph and the establishment of Abbasid rule.",
+   "quote": {
+    "text": "او سپس ابومسلم خراسانی‌را با وجود خدمات بزرگی که به عباسیان کرده بود، ناجوانمردانه کشت؛ زیرا نگران نفوذ و قدرت فراوان فرماندهٔ سیاه جامگان بود.",
+    "translation_en": "He then killed Abu Muslim Khorasani unjustly, despite the great services he had rendered to the Abbasids, because he was worried about the great influence and power of the commander of the Black-flagged ones.",
+    "locator": "page 75"
+   },
+   "themes": [
+    "heroism",
+    "martyrdom",
+    "reform"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The textbook presents the Abbasid revolution as a successful uprising against tyranny, but also highlights the betrayal of Abu Muslim as a dark moment. The role of Iranians is emphasized: they were key organizers and soldiers. The 'black banners' are a symbol of this movement.",
+   "source": {
+    "title": "تاریخ (۲) از بعثت پیامبر اسلام تا پایان صفویه (پایه یازدهم) — درس 6 و 7 (صص 71–78)",
+    "publisher": "Chap. Sch. Iran",
+    "year": 2026,
+    "grade": "11",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "extracted"
+  },
+  {
+   "id": "ir-barmakid-downfall",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "The Rise and Fall of the Barmakid Family",
+    "local": "برآمدن و فروپاشی خاندان برمکی"
+   },
+   "date": {
+    "start": 750,
+    "end": 803,
+    "precision": "decade",
+    "display": "2nd half of 8th century CE"
+   },
+   "location": [
+    "Baghdad, Khurasan"
+   ],
+   "actors": [
+    "Yahya al-Barmaki",
+    "his sons al-Fadl and Ja'far",
+    "Harun al-Rashid",
+    "the Barmakid family"
+   ],
+   "summary_as_taught": "The Barmakids, an Iranian family of Buddhist origin from Balkh, rose to immense power and influence as viziers under Harun al-Rashid, administering the caliphate for 17 years. They were patrons of science, culture, and the translation movement. However, in a sudden reversal, Harun ordered their execution and confiscation of their wealth, erasing them from history. This dramatic fall is presented as an example of the volatility of power.",
+   "quote": {
+    "text": "سرانجام به طور ناگهانی و بی‌رحمانه به دستور خلیفه از صفحهٔ روزگار محو شدند.",
+    "translation_en": "Finally, suddenly and ruthlessly, by order of the caliph, they were erased from the page of time.",
+    "locator": "page 76"
+   },
+   "themes": [
+    "knowledge-quest",
+    "power-hunger",
+    "generosity"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The Barmakids are portrayed as enlightened patrons who fostered Islamic civilization, but their downfall is attributed to the caliph's jealousy and fear of their power. The textbook includes this as a cautionary tale about the precarious position of even the most powerful servants.",
+   "source": {
+    "title": "تاریخ (۲) از بعثت پیامبر اسلام تا پایان صفویه (پایه یازدهم) — درس 7 (صص 75–77)",
+    "publisher": "Chap. Sch. Iran",
+    "year": 2026,
+    "grade": "11",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "extracted"
+  },
+  {
+   "id": "ir-translation-movement",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "The Translation Movement and the Flourishing of Science in Baghdad",
+    "local": "نهضت ترجمه و شکوفایی علمی در بغداد"
+   },
+   "date": {
+    "start": 750,
+    "end": 950,
+    "precision": "century",
+    "display": "8th–10th centuries CE"
+   },
+   "location": [
+    "Baghdad, Bait al-Hikma"
+   ],
+   "actors": [
+    "Harun al-Rashid",
+    "al-Ma'mun",
+    "translators like Hunayn ibn Ishaq",
+    "Iranian scholars",
+    "the Barmakids"
+   ],
+   "summary_as_taught": "Under Abbasid patronage, particularly during the reigns of Harun al-Rashid and al-Ma'mun, a massive translation movement rendered works from Persian, Syriac, Greek, and Sanskrit into Arabic. The Bait al-Hikma (House of Wisdom) served as a center for translation, research, and scholarly debate. This movement laid the foundation for the Islamic Golden Age, enabling advances in philosophy, medicine, astronomy, and mathematics.",
+   "quote": {
+    "text": "در آن زمان تعداد زیادی از اندیشمندان و دانشمندان با زبان، فرهنگ و قومیت متفاوت در بغداد، پایتخت عباسیان، گرد هم آمده و در مراکز علمی و آموزشی آن شهر مشغول به کار بودند.",
+    "translation_en": "At that time, a large number of thinkers and scientists of different languages, cultures, and ethnicities gathered in Baghdad, the Abbasid capital, and were working in its scientific and educational centers.",
+    "locator": "page 72"
+   },
+   "themes": [
+    "knowledge-quest",
+    "golden-age",
+    "exploration"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The translation movement is presented as a collaborative effort involving Iranians, Arabs, Christians, and others. It is framed as a direct consequence of Islamic teachings encouraging knowledge, and the support of caliphs and ministers. The textbook emphasizes the rational and open-minded atmosphere under al-Ma'mun.",
+   "source": {
+    "title": "تاریخ (۲) از بعثت پیامبر اسلام تا پایان صفویه (پایه یازدهم) — درس 7 (صص 78–81)",
+    "publisher": "Chap. Sch. Iran",
+    "year": 2026,
+    "grade": "11",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "extracted"
+  },
+  {
+   "id": "ir-imam-reza-martyrdom",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "The Coerced Heirship and Martyrdom of Imam Reza",
+    "local": "ولایتعهدی و شهادت امام رضا (ع)"
+   },
+   "date": {
+    "start": 816,
+    "end": 818,
+    "precision": "year",
+    "display": "816–818 CE (201–203 AH)"
+   },
+   "location": [
+    "Medina, Merv, Tus (Mashhad)"
+   ],
+   "actors": [
+    "Imam Reza (Ali al-Rida)",
+    "al-Ma'mun",
+    "al-Fadl ibn Sahl",
+    "the Abbasid court"
+   ],
+   "summary_as_taught": "Al-Ma'mun, seeking to quell Alid uprisings and gain support from Iranians and Shiites, forced Imam Reza to leave Medina for Merv and accept the position of heir apparent. However, after three years, political circumstances changed. On his journey back to Baghdad, al-Ma'mun had his Iranian vizier al-Fadl ibn Sahl killed at Sarakhs, and then poisoned Imam Reza at Tus, leading to his martyrdom.",
+   "quote": {
+    "text": "مأمون پس از سه سال، با تغییر شرایط سیاسی، تصمیم گرفت پایتخت خود را به بغداد منتقل کند. او در مسیر بغداد، ابتدا در سَرَخس وزیر ایرانی خود فضل بن سهل را کشت و سپس در توس امام رضا‌را مسموم کرد و به شهادت رساند.",
+    "translation_en": "After three years, with the change of political conditions, Ma'mun decided to move his capital to Baghdad. On the way to Baghdad, he first killed his Iranian vizier Fadl ibn Sahl at Sarakhs, and then poisoned Imam Reza at Tus and martyred him.",
+    "locator": "page 80"
+   },
+   "themes": [
+    "martyrdom",
+    "justice-cry",
+    "sacrifice"
+   ],
+   "emphasis": 5,
+   "framing_notes": "This event is taught as a clear act of betrayal and political murder. The martyrdom of Imam Reza is a cornerstone of Iranian Shia identity and is presented with emotional weight. The textbook notes that al-Ma'mun's actions were driven by changing political expediency, not principle.",
+   "source": {
+    "title": "تاریخ (۲) از بعثت پیامبر اسلام تا پایان صفویه (پایه یازدهم) — درس 7 (صص 80–81)",
+    "publisher": "Chap. Sch. Iran",
+    "year": 2026,
+    "grade": "11",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "extracted"
+  },
+  {
+   "id": "ir-fatimid-cairo-al-azhar",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "The Fatimid Caliphate and the Foundation of al-Azhar",
+    "local": "خلافت فاطمیان و تأسیس دانشگاه الأزهر"
+   },
+   "date": {
+    "start": 909,
+    "end": 1171,
+    "precision": "century",
+    "display": "909–1171 CE (297–567 AH)"
+   },
+   "location": [
+    "North Africa (Tunisia), Egypt (Cairo), Syria, Hejaz"
+   ],
+   "actors": [
+    "Ubayd Allah al-Mahdi",
+    "al-Mu'izz li-Din Allah",
+    "al-Mustansir",
+    "Fatimid Ismaili da'is"
+   ],
+   "summary_as_taught": "The Fatimids, an Ismaili Shia dynasty claiming descent from the Prophet's daughter Fatima, established a rival caliphate in North Africa and later conquered Egypt, founding the city of Cairo (al-Qahira) as their capital. At its peak under al-Mustansir, the Fatimid state experienced cultural and economic flourishing. The al-Azhar mosque-university was established as a center of learning, including a large library and the Dar al-Ilm, to promote Ismaili teachings and scholarship.",
+   "quote": {
+    "text": "و آن شهری شد که نظیر آن کم باشد. و تقدیر کردم که در این شهر قاهره، از بیست هزار دکان کم نباشد...",
+    "translation_en": "It became a city with few equals. And I estimated that in this city of Cairo, there are no less than twenty thousand shops...",
+    "locator": "page 85 (from Naser Khosrow's Safarnama)"
+   },
+   "themes": [
+    "golden-age",
+    "knowledge-quest",
+    "builders"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The Fatimid period is presented as a high point of Islamic civilization, with impressive architecture, economic prosperity, and intellectual activity. The textbook emphasizes the establishment of al-Azhar and Dar al-Ilm as major centers of learning that rivaled Baghdad's Bait al-Hikma. The Fatimids' Ismaili identity is noted as a distinct Shia branch that actively propagated their faith.",
+   "source": {
+    "title": "تاریخ (۲) از بعثت پیامبر اسلام تا پایان صفویه (پایه یازدهم) — درس 7 (صص 82–86)",
+    "publisher": "Chap. Sch. Iran",
+    "year": 2026,
+    "grade": "11",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "extracted"
+  }
+ ]
+}

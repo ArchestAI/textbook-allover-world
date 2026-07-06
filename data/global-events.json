@@ -1,0 +1,129 @@
+{
+ "_note": "Registry of alignment keys. Two kinds: 'event' = the same real-world event taught in several countries (anchor: Wikidata Q-id); 'spirit' = the same human spirit taught through DIFFERENT stories (the heart of the project).",
+ "keys": [
+  {
+   "key": "wwii",
+   "kind": "event",
+   "wikidata": "Q362",
+   "title": "World War II",
+   "note": "The hardest shared event. Japan teaches defeat and the bomb; Greece teaches 'Ohi' and famine; Mexico teaches a proud small squadron. Same war, three almost non-overlapping chapters."
+  },
+  {
+   "key": "fall-of-constantinople",
+   "kind": "event",
+   "wikidata": "Q46755",
+   "title": "Fall of Constantinople, 1453",
+   "note": "Greece: catastrophe and martyrdom. Turkey (tier 1, pending): glorious founding conquest. One day, two opposite holy days."
+  },
+  {
+   "key": "conquest-of-mexico",
+   "kind": "event",
+   "wikidata": "Q170314",
+   "title": "Conquest of the Aztec Empire, 1519–21",
+   "note": "Mexico: catastrophe + birth of mestizo nation, Cuauhtémoc the hero. Spain (tier 2, pending): expansion narrative. Side-by-side pending Spanish extraction."
+  },
+  {
+   "key": "harappan-civilisation",
+   "kind": "event",
+   "wikidata": "Q42534",
+   "title": "The Harappan / Indus Valley Civilisation",
+   "note": "India teaches it as the opening of national history (NCERT Theme One) — a civilisation of builders with no named kings. Future alignment: Pakistan teaches the same cities as ITS origin; Iraqi/Gulf books know it from the Mesopotamian shore as Meluhha."
+  },
+  {
+   "key": "honored-sacrifice",
+   "kind": "spirit",
+   "title": "Honored death in obedience to duty",
+   "note": "Thermopylae (GR, 480 BCE) · Socrates and the hemlock (GR, 399 BCE) · the 47 rōnin (JP, 1703) · the Niños Héroes (MX, 1847). Three continents, twenty-two centuries, one lesson: there are things worth more than living."
+  },
+  {
+   "key": "national-liberation",
+   "kind": "spirit",
+   "title": "Rising against a foreign ruler, led by martyrs",
+   "note": "Greece 1821 and Mexico 1810 — one decade apart, same arc: priests/captains who die before the victory, women in the founding story, liberation as the national birthday."
+  },
+  {
+   "key": "cyprus-divide",
+   "kind": "event",
+   "wikidata": "Q229",
+   "title": "Cyprus, 1571–1974: conquest, division, and 1974",
+   "note": "Turkey's Tarih 10 teaches 1571 as protective conquest and 1974 as the 'Peace Operation' that secured Turkish Cypriots' right to live; Greece's Γ΄ Λυκείου teaches the same 1974 as invasion and national wound. One island, two living griefs — shown side by side, not adjudicated."
+  },
+  {
+   "key": "wwi",
+   "kind": "event",
+   "wikidata": "Q361",
+   "title": "World War I",
+   "note": "Greece teaches outbreak-enthusiasm turning to ten million dead; Ethiopia a distant war that redrew Africa; Turkey enters through Çanakkale (see honored-sacrifice). The war that ended four empires, taught from three distances."
+  },
+  {
+   "key": "french-revolution",
+   "kind": "event",
+   "wikidata": "Q6534",
+   "title": "The French Revolution & Napoleon",
+   "note": "Ethiopia teaches it as the world's turn toward rights; Turkey as the source of the nationalism that would unmake the Ottoman world — the same storm, blessing and threat."
+  },
+  {
+   "key": "industrial-revolution",
+   "kind": "event",
+   "wikidata": "Q2269",
+   "title": "The Industrial Revolution",
+   "note": "Greece, Turkey and Ethiopia each teach Britain's machines as the moment the world's power balance tipped — none of the three was at the controls."
+  },
+  {
+   "key": "cold-war",
+   "kind": "event",
+   "wikidata": "Q8683",
+   "title": "The Cold War",
+   "note": "Greece teaches it from inside (Truman Doctrine aimed at Greece itself); Ethiopia from the middle (a superpower chessboard that armed the Horn). Berlin's wall falls in both books."
+  },
+  {
+   "key": "balkan-wars",
+   "kind": "event",
+   "wikidata": "Q165725",
+   "title": "The Balkan Wars, 1912–13",
+   "note": "Greece: territory doubled, Thessaloniki won. Turkey: catastrophe and the muhacir columns of Muslim refugees. One war, one grief mirrored — the uprooted spirit on both sides."
+  },
+  {
+   "key": "young-turk-revolution",
+   "kind": "event",
+   "wikidata": "Q4298662",
+   "title": "The Young Turk Revolution, 1908",
+   "note": "Turkey teaches the Second Constitutional Era as reform reclaimed; Greece teaches its impact on Hellenism in the empire. The same hope, read from inside and outside."
+  },
+  {
+   "key": "atomic-bombings",
+   "kind": "event",
+   "wikidata": "Q488",
+   "title": "Hiroshima and Nagasaki, 1945",
+   "note": "Five countries pause at the same moment: Greece, Turkey, Ethiopia and Mexico teach the bomb from afar — and at the center, Japan's own telling: defeat, Hiroshima and Nagasaki, and what was rebuilt from it. The same fire, seen from five distances. Members usually also=[wwii]."
+  },
+  {
+   "key": "crusades",
+   "kind": "event",
+   "wikidata": "Q12546",
+   "title": "The Crusades",
+   "note": "Turkey teaches the Haçlı Seferleri as waves broken against Anatolia; Ethiopia's world-history teaches them among the medieval encounters of faiths."
+  },
+  {
+   "key": "greek-1821",
+   "kind": "event",
+   "wikidata": "Q182062",
+   "title": "The Greek War of Independence, 1821",
+   "note": "Greece teaches its birth through martyrs (Chios, Messolonghi); Turkey teaches the same years as the 'Yunan isyanı' — a rebellion that dismembered an order. A nation's birthday and a neighbor's wound, side by side. Members usually also=[national-liberation]."
+  },
+  {
+   "key": "greco-persian-wars",
+   "kind": "event",
+   "wikidata": "Q76026",
+   "title": "The Greco-Persian Wars, 499–449 BCE",
+   "note": "Greece teaches Thermopylae and Salamis as the birth of freedom's defense; Iran's textbooks teach the Achaemenid world the Greeks were resisting — the empire as order, not menace. The founding story of 'East vs West', finally told from both shores. (GR ancient books + IR extraction pending as of registration.)"
+  },
+  {
+   "key": "rise-of-islam",
+   "kind": "event",
+   "wikidata": "Q432",
+   "title": "The rise of Islam, 7th century",
+   "note": "Four tellings already: Turkey teaches the Prophet's Mecca and Medina from inside the faith; Ethiopia teaches the FIRST hijra — Muslims fleeing to the Christian king of Aksum's protection, taught with pride as Ethiopia's hospitality; Japan's world-history teaches the expansion and jizya; Iran incoming. One faith's birth, told as origin, refuge, neighbor and observer."
+  }
+ ]
+}

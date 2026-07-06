@@ -1,0 +1,352 @@
+{
+ "_note": "高等学校学習指導要領解説 地理歴史編 (平成30年告示) — 第2章第3節「歴史総合」大項目Ｃ「国際秩序の変化や大衆化と私たち」・Ｄ「グローバル化と私たち」・内容の取扱い (解説pp.154-190), 文部科学省, kind curriculum-standard, drafted by deepseek/deepseek-v4-flash, audited 2026-07-02 (WWI event's misattached quote — the p.165 WWII line — replaced with the p.159 League-of-Nations passage; added the missing 大衆化 event (大正デモクラシー・大衆社会, p.160); postwar-reforms event extended to the peace treaty and recovery of independence per the (ｲ) item; alignment keys added (wwi / atomic-bombings+wwii / cold-war; Q361, Q488, Q8683 verified via Wikidata API); themes corrected to spirits the 解説 itself attaches; register notes rewritten — this is prescribed curriculum, not textbook prose).",
+ "events": [
+  {
+   "id": "jp-world-war-i-total-war",
+   "country": "JP",
+   "subject": "national-history",
+   "title": {
+    "en": "World War I as Total War and the Postwar International Cooperative Order",
+    "local": "総力戦と第一次世界大戦後の国際協調体制"
+   },
+   "date": {
+    "start": 1914,
+    "end": 1919,
+    "precision": "era",
+    "display": "1914–1919"
+   },
+   "location": [
+    "Europe",
+    "Asia",
+    "Japan"
+   ],
+   "actors": [
+    "the major powers",
+    "Japan",
+    "the United States",
+    "the Soviet Union",
+    "the League of Nations",
+    "nationalist movements in Asia and Egypt"
+   ],
+   "summary_as_taught": "The curriculum has students grasp the First World War as a total war, and the postwar order as something built out of reflection on its calamities: a League of Nations founded on the idea of collective security, international disarmament conferences, the pact renouncing war. Japan enters this story sideways — through the wartime boom that enriched it, the widening gaps and postwar slump that stirred mass movements, and its new seat as a permanent member of the League's Council, 'a new role in international society'. Around Japan the standard sets the world turning: revolution in Russia creating history's first socialist government, the United States rising to lead international politics and economy in Britain's place, and wartime economic growth in China and India feeding the nationalism that shook the powers' colonial rule.",
+   "quote": {
+    "text": "第一次世界大戦の惨禍への反省から集団安全保障の考えに基づく国際連盟が創設された",
+    "translation_en": "out of reflection on the calamities of the First World War, the League of Nations was created, founded on the idea of collective security",
+    "locator": "解説 p.159"
+   },
+   "themes": [
+    "never-again",
+    "one-earth"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Register: this is the national curriculum standard's commentary (解説) — prose prescribing what teachers must 'treat' (扱う) and what students should 'come to notice' (気付くようにする), not a textbook narrative. The fighting itself is barely narrated; the weight falls on what followed — the Versailles–Washington cooperative order and Japan's elevation within it. Japan's WWI is taught through its wartime economic boom and new diplomatic standing; Japan's own belligerency and territorial gains go unmentioned in this passage. Divergence-watch: Greece and Turkey teach WWI from inside the fighting (outbreak enthusiasm turning to slaughter; Çanakkale); here the war is a distant engine of economic and international change.",
+   "alignment": {
+    "global_key": "wwi",
+    "wikidata": "Q361"
+   },
+   "source": {
+    "title": "高等学校学習指導要領解説 地理歴史編 (平成30年告示) — 第2章第3節「歴史総合」大項目Ｃ「国際秩序の変化や大衆化と私たち」・Ｄ「グローバル化と私たち」・内容の取扱い (解説pp.154-190)",
+    "publisher": "文部科学省",
+    "year": 2018,
+    "grade": "高等学校",
+    "url": "https://www.mext.go.jp/content/20220802-mxt_kyoiku02-100002620_03.pdf",
+    "kind": "curriculum-standard"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "jp-taisho-democracy-mass-society",
+   "country": "JP",
+   "subject": "national-history",
+   "title": {
+    "en": "Taishō Democracy and the Formation of Mass Society",
+    "local": "大正デモクラシーと大衆社会の形成"
+   },
+   "date": {
+    "start": 1912,
+    "end": 1928,
+    "precision": "era",
+    "display": "1910s–1920s"
+   },
+   "location": [
+    "Japan",
+    "United States",
+    "Europe"
+   ],
+   "actors": [
+    "the masses (大衆)",
+    "women's movements",
+    "party politicians",
+    "the new middle class and students",
+    "mass media"
+   ],
+   "summary_as_taught": "The other face of the era, the standard teaches, is the arrival of the masses. In the West, ordinary people gained real political influence, and women — whose role in society grew large during the First World War — advanced in status, with suffrage widening behind them. In Japan, students follow the crowd from the First Movement to Protect Constitutional Government and the rice riots, through the spread of minpon-shugi thought and the universal-suffrage movement, to the realization of party politics — and are to notice that behind the era's socialist, labor, farmers', buraku-liberation and women's movements stood not only workers but a new middle class and students stepping into society. Around them a mass-consumption society takes shape: American lifestyles, standardizing daily life, and newspapers, magazines and radio raising the masses' political self-awareness until the media itself comes to sway politics.",
+   "quote": {
+    "text": "民本主義思想の普及，普通選挙運動の高まり，第二次護憲運動の展開を経て，政党政治が実現していく過程",
+    "translation_en": "the process by which party politics came to be realized — through the spread of minpon-shugi ('people-as-the-base') thought, the rise of the universal-suffrage movement, and the unfolding of the Second Movement to Protect Constitutional Government",
+    "locator": "解説 p.160"
+   },
+   "themes": [
+    "women-rising",
+    "common-life"
+   ],
+   "emphasis": 3,
+   "framing_notes": "Curriculum-standard register: prescribed content, not textbook prose. 'Massification' (大衆化) is one of the two title-concepts of the whole unit, and the standard prescribes Western mass society and Japanese Taishō democracy as a single movement — American democracy and the Russian revolution are explicitly named among the world currents behind Japan's party politics. Women's rising status is tied to their enlarged role during the First World War; the buraku-liberation movement is listed beside labor and socialist movements as part of the era's search for what state and society should be. Media is taught double-edged — it raises the masses' political awareness and comes to influence politics — a thread the next section picks up in wartime information control.",
+   "source": {
+    "title": "高等学校学習指導要領解説 地理歴史編 (平成30年告示) — 第2章第3節「歴史総合」大項目Ｃ「国際秩序の変化や大衆化と私たち」・Ｄ「グローバル化と私たち」・内容の取扱い (解説pp.154-190)",
+    "publisher": "文部科学省",
+    "year": 2018,
+    "grade": "高等学校",
+    "url": "https://www.mext.go.jp/content/20220802-mxt_kyoiku02-100002620_03.pdf",
+    "kind": "curriculum-standard"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "jp-great-depression-fascism",
+   "country": "JP",
+   "subject": "national-history",
+   "title": {
+    "en": "The Great Depression, the Spread of Fascism, and Japan's Foreign Policy",
+    "local": "世界恐慌とファシズムの伸張、日本の対外政策"
+   },
+   "date": {
+    "start": 1929,
+    "end": 1937,
+    "precision": "era",
+    "display": "1929–1937"
+   },
+   "location": [
+    "Japan",
+    "China",
+    "Germany",
+    "Italy",
+    "Soviet Union",
+    "United States"
+   ],
+   "actors": [
+    "Japan's military",
+    "fascist movements",
+    "China's Nationalist government",
+    "the League of Nations",
+    "mass media"
+   ],
+   "summary_as_taught": "The standard directs teachers to treat the Great Depression through each country's answer to it: the New Deal, bloc economies, Italy and Germany seeking escape from crisis through territorial expansion, the Soviet Union raising industrial output under five-year plans while Stalin's dictatorship took hold, and Japan aiming to overcome the depression through aggressive fiscal spending and export surpluses — and the limits of that course. Fascism is taught as forces that rejected liberalism and communism, raised chauvinism and statism, and monopolized power by binding themselves to mass movements — forces able to spread, students are to notice, because the international organizations and treaties of the day were fragile. For Japan, students follow the advance onto the continent from the Manchurian Incident to the war with China, the movement to remake the state, the military's rise, and the media's part in information control and the forming of public opinion — and, beside all this, China pulling itself together under the Nationalist government.",
+   "quote": {
+    "text": "満州事変から日中戦争に至る大陸への日本の進出を取り上げ，諸国との関係を変化させていった日本の動き",
+    "translation_en": "taking up Japan's advance onto the continent from the Manchurian Incident to the Sino-Japanese War, the movements of a Japan that went on changing its relations with other countries",
+    "locator": "解説 p.163"
+   },
+   "themes": [
+    "power-hunger"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Curriculum-standard register: prescriptive prose (扱う／触れる／気付くようにする), not a textbook page. Japan's road to war is framed structurally — economic crisis, social unrest, the military's rise, media and opinion — and its expansion is termed 'advance onto the continent' (大陸への進出) that 'changed relations with other countries'; no specific episodes of the war in China are named at this level, which is left to individual textbooks. Notably, the standard sets China's own effort at unification under the Nationalist government alongside Japan's movements, and offers the weakness of international organizations as the condition that let fascism grow. Comparative and analytic rather than narrative in tone.",
+   "source": {
+    "title": "高等学校学習指導要領解説 地理歴史編 (平成30年告示) — 第2章第3節「歴史総合」大項目Ｃ「国際秩序の変化や大衆化と私たち」・Ｄ「グローバル化と私たち」・内容の取扱い (解説pp.154-190)",
+    "publisher": "文部科学省",
+    "year": 2018,
+    "grade": "高等学校",
+    "url": "https://www.mext.go.jp/content/20220802-mxt_kyoiku02-100002620_03.pdf",
+    "kind": "curriculum-standard"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "jp-world-war-two-atomic-bomb",
+   "country": "JP",
+   "subject": "national-history",
+   "title": {
+    "en": "World War II: Unprecedented Calamity and the Atomic Bombings",
+    "local": "第二次世界大戦と原子爆弾の投下"
+   },
+   "date": {
+    "start": 1939,
+    "end": 1945,
+    "precision": "era",
+    "display": "1939–1945"
+   },
+   "location": [
+    "Japan",
+    "Asia",
+    "Europe",
+    "Pacific",
+    "Hiroshima",
+    "Nagasaki",
+    "Okinawa"
+   ],
+   "actors": [
+    "Japan",
+    "the Allied powers",
+    "the peoples of Asia",
+    "civilians"
+   ],
+   "summary_as_taught": "The standard requires that the Second World War be grasped as a total war on a world scale, complex in character — capitalist against socialist states, imperial powers entangled with their colonies — its battlefields widening, its sacrifice and damage falling immensely on ordinary civilians. Then comes the passage that carries the unit's moral weight: students are to fix their attention on the fact that this war brought unprecedented calamity upon the world's nations and peoples and destroyed human culture and life; that our country inflicted enormous damage on many countries, above all on the peoples of Asia; and that Japan itself suffered devastation without precedent — the air raids, the Battle of Okinawa, the atomic bombs dropped on Hiroshima and Nagasaki. All of it is prescribed toward a single awareness: the importance of striving to realize a peaceful and democratic international society.",
+   "quote": {
+    "text": "我が国が多くの国々，とりわけアジア諸国の人々に対して多大な損害を与えたこと",
+    "translation_en": "that our country inflicted enormous damage on many countries, above all on the peoples of Asian nations",
+    "locator": "解説 p.165"
+   },
+   "themes": [
+    "never-again",
+    "defeat-reckoning"
+   ],
+   "emphasis": 5,
+   "framing_notes": "This is the curriculum standard's own language, not a textbook page: the 解説 prescribes what students must be made to notice (着目させ) and made aware of (自覚させる). The prescription is deliberately double-sided — the harm Japan caused ('enormous damage… above all to the peoples of Asian nations') and the harm Japan suffered (air raids, Okinawa, Hiroshima and Nagasaki) — and both are pointed at the same lesson of peace. The damage to Asia is acknowledged in general terms; no specific events in China or elsewhere are named at this level, leaving that to individual textbooks. Divergence-watch: where the Greek, Ethiopian and Mexican lanes teach WWII through named national episodes (occupation and famine, a distant war's shadow, a proud squadron), Japan's standard centers the war's totality and the bomb — the atomic bombings taught from inside, as national experience.",
+   "alignment": {
+    "global_key": "atomic-bombings",
+    "also": [
+     "wwii"
+    ],
+    "wikidata": "Q488"
+   },
+   "source": {
+    "title": "高等学校学習指導要領解説 地理歴史編 (平成30年告示) — 第2章第3節「歴史総合」大項目Ｃ「国際秩序の変化や大衆化と私たち」・Ｄ「グローバル化と私たち」・内容の取扱い (解説pp.154-190)",
+    "publisher": "文部科学省",
+    "year": 2018,
+    "grade": "高等学校",
+    "url": "https://www.mext.go.jp/content/20220802-mxt_kyoiku02-100002620_03.pdf",
+    "kind": "curriculum-standard"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "jp-postwar-reforms-constitution",
+   "country": "JP",
+   "subject": "national-history",
+   "title": {
+    "en": "Postwar Reforms, the Constitution of Japan, and the Recovery of Independence",
+    "local": "戦後改革と日本国憲法の制定・日本の独立の回復"
+   },
+   "date": {
+    "start": 1945,
+    "end": 1952,
+    "precision": "era",
+    "display": "1945–1952"
+   },
+   "location": [
+    "Japan",
+    "Germany",
+    "United States"
+   ],
+   "actors": [
+    "the Allied occupation",
+    "the Japanese people",
+    "the Japanese government"
+   ],
+   "summary_as_taught": "Under Allied occupation, students learn, both Germany and Japan underwent reforms aimed at demilitarization and democratization. The standard adds a sentence of quiet weight: Japan's postwar reforms are to be taught as having been carried out sustained by the Japanese people's own reflection on the war — and with them, the enactment of the Constitution of Japan. The story then bends with the world: the coming of the Cold War, new states forming in Germany, on the Korean peninsula and in China, and the outbreak of the Korean War turned the Allies' occupation policy, and against that background Japan concluded a peace treaty with the Allied powers and recovered its independence. Students are also to notice the role the Cold War assigned to Japan, and what the policies America pursued in it meant.",
+   "quote": {
+    "text": "戦争に対する日本国民の反省に支えられて実施されたものである",
+    "translation_en": "were carried out sustained by the Japanese people's reflection on the war",
+    "locator": "解説 p.165"
+   },
+   "themes": [
+    "reform",
+    "never-again"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Curriculum-standard register: prescribed content, not narrative. Notable: the reforms are not framed as simply imposed — the standard requires touching on the fact that they were 'sustained by the Japanese people's reflection on the war', placing popular agency alongside the occupation. Germany and Japan are set in deliberate parallel as occupied states being demilitarized and democratized. Independence is taught as a consequence of the Cold War's hardening — occupation policy 'turned' with East–West tension and the Korean War — and students are asked what role was expected of Japan and what U.S. policy meant, an analytic rather than celebratory framing.",
+   "source": {
+    "title": "高等学校学習指導要領解説 地理歴史編 (平成30年告示) — 第2章第3節「歴史総合」大項目Ｃ「国際秩序の変化や大衆化と私たち」・Ｄ「グローバル化と私たち」・内容の取扱い (解説pp.154-190)",
+    "publisher": "文部科学省",
+    "year": 2018,
+    "grade": "高等学校",
+    "url": "https://www.mext.go.jp/content/20220802-mxt_kyoiku02-100002620_03.pdf",
+    "kind": "curriculum-standard"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "jp-cold-war-economic-growth",
+   "country": "JP",
+   "subject": "national-history",
+   "title": {
+    "en": "The Cold War and Japan's High Economic Growth",
+    "local": "冷戦と日本の高度経済成長"
+   },
+   "date": {
+    "start": 1952,
+    "end": 1973,
+    "precision": "era",
+    "display": "1952–1973"
+   },
+   "location": [
+    "Japan",
+    "United States",
+    "Asia",
+    "Okinawa"
+   ],
+   "actors": [
+    "Japan's government",
+    "the United States",
+    "Asian and African nations",
+    "protest movements"
+   ],
+   "summary_as_taught": "Japan's postwar rise is taught inside the Cold War's weather. Students see Japan admitted to the United Nations amid the Cold War 'thaw', attending the Asian–African Conference at Bandung while belonging to the Western camp, and concluding the basic treaty with South Korea within the Cold War's framework; they see Okinawa's reversion to Japan set against Asia's international situation, and the Vietnam anti-war and student movements that peaked in the late 1960s in Japan as in other advanced countries. On the economic side, the standard teaches that Japan, grounded in the Bretton Woods system, stretched its exports to neighboring Asia and North America, expanded demand at home, and achieved remarkable growth. But the same passage plants the shadow: pollution surfaces in the 1960s as an environmental problem common to the advanced countries, and, under the influence of the counterculture, movements for environmental and consumer protection begin to sprout.",
+   "quote": {
+    "text": "近隣アジア諸国や北米へ輸出を伸ばし，内需も拡大させたことなどを通じて，日本経済が目覚ましい成長を遂げた",
+    "translation_en": "through stretching exports to neighboring Asian countries and North America and expanding domestic demand, the Japanese economy achieved remarkable growth",
+    "locator": "解説 p.176"
+   },
+   "themes": [],
+   "emphasis": 4,
+   "framing_notes": "Curriculum-standard register. The standard consistently places Japan's economic miracle within international structures — Bretton Woods, the Cold War, U.S. policy, regional integration — rather than as a purely national achievement, and it requires the costs (pollution, and the protective movements it bred) to be taught in the same breath as the growth. Politically Japan appears navigating the Cold War from inside the Western camp yet reaching toward Asia (Bandung, the treaty with South Korea); the '55-year system' and Okinawa's reversion are also prescribed. The emphasis throughout is on 'noticing' relationships — growth, cold war, decolonization, regional connection — over narrating triumph.",
+   "alignment": {
+    "global_key": "cold-war",
+    "wikidata": "Q8683"
+   },
+   "source": {
+    "title": "高等学校学習指導要領解説 地理歴史編 (平成30年告示) — 第2章第3節「歴史総合」大項目Ｃ「国際秩序の変化や大衆化と私たち」・Ｄ「グローバル化と私たち」・内容の取扱い (解説pp.154-190)",
+    "publisher": "文部科学省",
+    "year": 2018,
+    "grade": "高等学校",
+    "url": "https://www.mext.go.jp/content/20220802-mxt_kyoiku02-100002620_03.pdf",
+    "kind": "curriculum-standard"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "jp-globalization-challenges",
+   "country": "JP",
+   "subject": "national-history",
+   "title": {
+    "en": "Globalization: One Market, Deepening Problems, and Japan's Role after the Cold War",
+    "local": "グローバル化と現代の課題"
+   },
+   "date": {
+    "start": 1989,
+    "precision": "era",
+    "display": "1989–present"
+   },
+   "location": [
+    "Japan",
+    "world"
+   ],
+   "actors": [
+    "Japan",
+    "international organizations",
+    "multinational corporations"
+   ],
+   "summary_as_taught": "After the Cold War — its end taught through the 1989 declaration and the Soviet Union's dissolution — the standard has students watch a divided world market become one: former socialist economies opening, China's reform and opening, trade liberalization and cross-border frameworks like APEC, multinational corporations moving production across borders, Japanese firms among them, while the information-technology revolution of the 1990s accelerates everything into a highly informationized, knowledge-based society. But the prescription insists on the shadows as much as the integration: economic gaps widening between and within nations, resource, energy and global environmental problems deepening, democratization advancing unevenly, exclusionary nationalisms rising against regional integration, and regional conflicts and terrorism spreading after the September 11 attacks. In this world, students are to notice Japan's part: a country that established its standing as an advanced nation and has borne an important role in international society — through official development assistance, United Nations peacekeeping operations, and work toward sustainable development.",
+   "quote": {
+    "text": "グローバル化の進展の中で国家間の経済格差や国内の所得格差の拡大，資源・エネルギー問題や地球環境問題といった諸課題が深刻化している",
+    "translation_en": "amid the advance of globalization, problems such as the widening of economic gaps between nations and of income gaps within them, and resource-energy and global environmental problems, are growing more serious",
+    "locator": "解説 p.179"
+   },
+   "themes": [
+    "one-earth"
+   ],
+   "emphasis": 3,
+   "framing_notes": "Curriculum-standard register; this large theme (大項目Ｄ) is the capstone of 歴史総合, built to connect history to 'contemporary issues'. Notable: globalization is prescribed with its discontents built in — every integrative development (market unification, regional blocs, IT) is paired with a required 'noticing' of its problems (inequality, backlash nationalism, multiplying regional conflicts and terrorism). Japan is framed as a responsible senior member of international society — ODA, PKO, sustainable development — a self-image of contribution rather than power. The handling instructions also direct that sources be treated fairly and their characteristics weighed.",
+   "source": {
+    "title": "高等学校学習指導要領解説 地理歴史編 (平成30年告示) — 第2章第3節「歴史総合」大項目Ｃ「国際秩序の変化や大衆化と私たち」・Ｄ「グローバル化と私たち」・内容の取扱い (解説pp.154-190)",
+    "publisher": "文部科学省",
+    "year": 2018,
+    "grade": "高等学校",
+    "url": "https://www.mext.go.jp/content/20220802-mxt_kyoiku02-100002620_03.pdf",
+    "kind": "curriculum-standard"
+   },
+   "status": "verified"
+  }
+ ]
+}

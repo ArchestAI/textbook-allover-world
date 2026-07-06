@@ -1,0 +1,110 @@
+# Project Plan — Textbook All Over the World
+
+> Vision: see `readme.md`. People misunderstand each other across cultures. High-school
+> textbooks of history and literature are the core of how each nation tells itself who it is.
+> If we collect them, extract what they teach, align the events on one shared timeline, and
+> show both the shared human spirit and the honest differences — people may hate each other
+> a little less. No one country. One earth.
+
+> **METHODOLOGY: see `docs/PLAYBOOK.md`** — the operational playbook (pipeline, routines,
+> rules, scripts, gotchas, consolidation checklist). This file is the roadmap; the playbook
+> is the how-to.
+>
+> **Status (2026-06):** 4 lanes complete & verified — India, Greece, Turkey, Ethiopia
+> (~449 events, ~429 verified). Japan + Mexico still samples. Live divergence pairs:
+> 1453 (GR/TR/ET), 1919-23 (TR/GR), Cyprus 1974 (TR/GR).
+
+## Phases
+
+### Phase 0 — Foundation (done)
+- [x] Define data schema (`schema/event.schema.json`)
+- [x] Define controlled vocabulary of shared human themes/"spirits" (`schema/themes.md`)
+- [x] Define country list, tier 1 + tier 2 (`schema/countries.md`)
+- [x] Research: which textbooks are legally & freely accessible per country (`docs/sources.md`)
+- [x] Research: prior art — who has done comparative textbook work before (`docs/prior-art.md`)
+- [x] Pilot dataset (hand-authored, illustrative) + working timeline visualization (`viz/`)
+
+### Phase 1 — Sourcing
+- Acquire sources country by country, in order of access ease:
+  - **Tier A** (state-published, free official PDFs): India (NCERT), Greece, Mexico, Egypt,
+    Iran, Turkey, Ethiopia, Saudi Arabia, China — download official PDFs, record exact
+    edition, grade, ISBN, URL in `data/sources/<country>/manifest.json`
+  - **Tier B** (commercial textbooks, free curriculum standards): Japan (MEXT Course of
+    Study), UK (GCSE/A-level specs), France (Éduscol programmes), USA (state standards +
+    OpenStax), Germany, Italy — use standards + openly licensed textbooks as proxy
+  - **Tier C** (hard): fill in with curriculum documents, exam syllabi, library access
+- Rule: we never redistribute copyrighted scans. We store *extracted facts + short cited
+  quotes + links*. Facts and timelines are not copyrightable; expression is.
+
+### Phase 1b — Museums & artifacts layer (added 2026-06-12)
+- National museums and art museums as a second source: pictures of relics and antiques
+  attached to events and spirits — see `docs/museums.md`
+- Museum captions are narrative data too: how a country labels its relics (and other
+  countries' relics it holds) is framing, like a textbook paragraph
+- Start with open-access programs (Smithsonian/Met CC0, ColBase Japan, Paris Musées,
+  Wikimedia Commons via Wikidata Q-ids); license metadata per item
+
+### Phase 2 — Extraction (the big job; loop to polish) — 4 COUNTRIES DONE
+> Method matured into the 3-tier cheap-LLM + validator + Claude-audit pipeline (see
+> `docs/PLAYBOOK.md`). Complete & verified: India (NCERT XII), Greece (Γ΄ Λυκείου),
+> Turkey (Tarih 9-11 + İnkılap 12), Ethiopia (History 9-12). Next: Mexico, Japan.
+> Original first-extraction note (kept for provenance):
+> First real extraction done: NCERT *Themes in Indian History* Part I, Theme One
+> (Class XII) → `data/extracted/in/lehs1-ch1.json`, 5 events, every date/name/quote
+> verified against the source text. India is now a real (non-sample) lane in the viz.
+For each textbook/curriculum, an extraction pipeline (LLM-assisted, human-checkable):
+1. **Segment**: chapter → section → passage
+2. **Extract events**: title, date range, place, actors, summary *as the textbook frames it*
+3. **Extract framing**: emphasis (how much space), tone, the values/spirits attached
+   (heroism, sacrifice, integrity, women leading, looking inward…)
+4. **Extract explicit spirit passages**: textbooks often state values directly — capture quotes
+5. **Validate loop**: second pass checks every record against the source passage; disagreements
+   flagged for review. Iterate until stable.
+- Output: one JSON file per (country, subject) conforming to `schema/event.schema.json`
+
+### Phase 3 — Alignment
+- Map each national event to a **global event key** (use Wikidata Q-ids where possible as
+  neutral anchors, e.g. WWII = Q362)
+- Same event, many national tellings → side-by-side comparison records
+- Theme alignment: the same *spirit* taught through different stories
+  (47 rōnin / Thermopylae / Alamo — sacrifice; Diogenes / saigyō / sadhus — refusing gold)
+- Differences are DATA, not problems: where narratives diverge or omit, we show it neutrally.
+  No country gets edited; the gaps speak for themselves.
+
+### Phase 4½ — "Where are you from?" taste quiz (entertainment; idea 2026-06-13)
+- The inversion of the project: textbooks shape taste, so taste betrays the textbook.
+- Quiz shows pairs of stories/heroes/values from the corpus ("which moves you more?");
+  answers are scored against each country's taught-spirit profile (theme weights ×
+  emphasis from the extracted data) → "your taste says you grew up in … 🇬🇷/🇯🇵/🇲🇽".
+- Pure fun, zero judgment — and secretly the best demo of the thesis: if the quiz
+  works at all, it proves the curricula really do cultivate different hearts.
+- Needs: enough countries extracted for distinctive profiles; build after Phase 3 alignment.
+
+### Phase 4 — Presentation
+- The world timeline: every civilization a lane, shared events connected across lanes
+- Views: by time, by theme/spirit, by event (one event, N tellings), by country
+- Aesthetic goals: beautiful, quiet, easy to search, easy to compare, capable of moving
+  someone. Show "while X happened here, Y happened there."
+- Tech: static site, no backend needed at first; data ships as JSON
+
+## Repo layout
+```
+readme.md            — the vision (original, untouched)
+PLAN.md              — this file
+docs/                — research: sources.md, prior-art.md
+schema/              — event.schema.json, themes.md, countries.md
+data/
+  sources/<cc>/      — manifests of acquired source material (not the scans themselves)
+  extracted/<cc>/    — extraction output per country
+  pilot/             — hand-authored illustrative data used by the demo
+  global-events.json — registry of alignment keys
+viz/                 — the visualization (open viz/index.html in a browser)
+```
+
+## Honest principles (from readme.md, made operational)
+1. History is neutral; parties and governments may not be — record what is *taught*, cite it.
+2. Whitewashing exists — don't fix it, **show it**: omissions and divergences are first-class data.
+3. The point is the shared spirit: heroes, sacrifice, generosity, poets who refuse gold,
+   philosophy that looks inward, women who stood up, recovery from inner war.
+4. Differences are also the point: every culture is unique (rules in Japan, etc.) — celebrate, don't flatten.
+5. No one country. One earth.

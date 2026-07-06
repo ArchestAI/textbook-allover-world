@@ -1,0 +1,282 @@
+{
+ "country": "IR",
+ "sources": [
+  {
+   "id": "ir-tarikh1-bastan",
+   "title": "تاریخ (۱) ایران و جهان باستان — History 1: Iran and the Ancient World",
+   "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش (Organization for Educational Research and Planning, Ministry of Education, Iran)",
+   "edition": "چاپ سال تحصیلی ۱۴۰۴–۱۴۰۵ (2025–26 school year printing)",
+   "grade": "پایه دهم، رشتهٔ ادبیات و علوم انسانی (Grade 10, humanities track)",
+   "subject": "national-and-world-history",
+   "language": "fa",
+   "book_code": "110219",
+   "isbn": null,
+   "url": "http://chap.sch.ir/books/5003",
+   "download_mirror": "https://dl.daneshchi.ir/file/chap-school/Tarikh-Ensani-10_Daneshchi.iR.pdf",
+   "local_pdf": "data/sources/ir/tarikh-1-iran-jahan-bastan.pdf",
+   "license": "© سازمان پژوهش و برنامه‌ریزی آموزشی. Official free PDFs distributed via chap.sch.ir (geo-restricted; identical PDFs rehosted by Iranian mirror daneshchi.ir, imprint and ISBN verified against the وزارت آموزش و پرورش title page). We store extracted facts and short cited quotes only; see docs/prior-art.md §4.",
+   "lessons_total": 16,
+   "units": [
+    {
+     "slug": "ir-tarikh1-tarikhshenasi",
+     "title_local": "درس 1: تاریخ و تاریخ‌نگاری / درس 2: تاریخ؛ زمان و گاه‌شماری / درس 3: باستان‌شناسی؛ در جست‌وجوی میراث فرهنگی (بخش نخست)",
+     "title_en": "Lesson 1: History and Historiography / Lesson 2: History: Time and Chronology / Lesson 3: Archaeology: In Search of Cultural Heritage (part 1)",
+     "file": "data/sources/ir/chapters/ir-tarikh1-tarikhshenasi.txt",
+     "pdf_pages": "11-34",
+     "words": 6230,
+     "kb": 53.8
+    },
+    {
+     "slug": "ir-tarikh1-beynolnahreyn-misr-hend-chin",
+     "title_local": "درس 3: باستان‌شناسی؛ در جست‌وجوی میراث فرهنگی (ادامه) / درس 4: پیدایش تمدن؛ بین‌النهرین و مصر / درس 5: هند و چین",
+     "title_en": "Lesson 3: Archaeology: In Search of Cultural Heritage (cont.) / Lesson 4: The Birth of Civilization: Mesopotamia and Egypt / Lesson 5: India and China",
+     "file": "data/sources/ir/chapters/ir-tarikh1-beynolnahreyn-misr-hend-chin.txt",
+     "pdf_pages": "35-59",
+     "words": 6825,
+     "kb": 58.0
+    },
+    {
+     "slug": "ir-tarikh1-yunan-rum-kavosh",
+     "title_local": "درس 6: یونان و روم / درس 7: مطالعه و کاوش در گذشته‌های دور",
+     "title_en": "Lesson 6: Greece and Rome / Lesson 7: Studying and Exploring the Distant Past",
+     "file": "data/sources/ir/chapters/ir-tarikh1-yunan-rum-kavosh.txt",
+     "pdf_pages": "60-79",
+     "words": 5480,
+     "kb": 47.3
+    },
+    {
+     "slug": "ir-tarikh1-sepidedam-aryaiha-hakhamaneshian",
+     "title_local": "درس 8: سپیده‌دم تمدن ایرانی / درس 9: از ورود آریایی‌ها تا پایان هخامنشیان / درس 10: اشکانیان و ساسانیان (بخش نخست)",
+     "title_en": "Lesson 8: The Dawn of Iranian Civilization / Lesson 9: From the Arrival of the Aryans to the End of the Achaemenids / Lesson 10: Parthians and Sasanians (part 1)",
+     "file": "data/sources/ir/chapters/ir-tarikh1-sepidedam-aryaiha-hakhamaneshian.txt",
+     "pdf_pages": "80-102",
+     "words": 6680,
+     "kb": 56.7
+    },
+    {
+     "slug": "ir-tarikh1-ashkanian-sasanian-keshvardari",
+     "title_local": "درس 10: اشکانیان و ساسانیان (ادامه) / درس 11: آیین کشورداری",
+     "title_en": "Lesson 10: Parthians and Sasanians (cont.) / Lesson 11: The Ways of Statecraft",
+     "file": "data/sources/ir/chapters/ir-tarikh1-ashkanian-sasanian-keshvardari.txt",
+     "pdf_pages": "103-118",
+     "words": 5811,
+     "kb": 50.5
+    },
+    {
+     "slug": "ir-tarikh1-jamee-khanevade-eghtesad",
+     "title_local": "درس 12: جامعه و خانواده / درس 13: اقتصاد و معیشت / درس 14: دین و اعتقادات (بخش نخست)",
+     "title_en": "Lesson 12: Society and Family / Lesson 13: Economy and Livelihood / Lesson 14: Religion and Beliefs (part 1)",
+     "file": "data/sources/ir/chapters/ir-tarikh1-jamee-khanevade-eghtesad.txt",
+     "pdf_pages": "119-139",
+     "words": 6548,
+     "kb": 56.3
+    },
+    {
+     "slug": "ir-tarikh1-din-zaban-honar",
+     "title_local": "درس 14: دین و اعتقادات (ادامه) / درس 15: زبان، علم و آموزش / درس 16: هنر و معماری",
+     "title_en": "Lesson 14: Religion and Beliefs (cont.) / Lesson 15: Language, Science and Education / Lesson 16: Art and Architecture",
+     "file": "data/sources/ir/chapters/ir-tarikh1-din-zaban-honar.txt",
+     "pdf_pages": "140-162",
+     "words": 6369,
+     "kb": 55.1
+    }
+   ],
+   "acquired": "2026-07-02",
+   "extraction_notes": "pypdf text layer is real machine-readable Persian but typical RTL artifacts occur (line-order jumbling within lines, occasional split letters). Unit files were cleaned: tatweel stripped, whitespace collapsed, page-number junk lines dropped, and student-exercise apparatus removed (فعالیت prompts, پرسش‌های نمونه end-of-lesson question sections, lines containing question marks or ending in classroom imperatives) to fit the 24-unit / ~60KB budget. Narrative text, primary-source excerpts (بررسی شواهد و مدارک) and بیشتر بدانیم sidebars are retained. Because Persian averages ~9 bytes/word in UTF-8, several units split lessons at page boundaries (marked ادامه / بخش نخست in titles); every lesson of every book is fully covered."
+  },
+  {
+   "id": "ir-tarikh2-besat-safavieh",
+   "title": "تاریخ (۲) از بعثت پیامبر اسلام تا پایان صفویه — History 2: From the Prophet of Islam's Mission to the End of the Safavids",
+   "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش (Organization for Educational Research and Planning, Ministry of Education, Iran)",
+   "edition": "چاپ سال تحصیلی ۱۴۰۴–۱۴۰۵ (2025–26 school year printing)",
+   "grade": "پایه یازدهم، رشتهٔ ادبیات و علوم انسانی (Grade 11, humanities track)",
+   "subject": "national-and-world-history",
+   "language": "fa",
+   "book_code": "111219",
+   "isbn": "978-964-05-2792-4",
+   "url": "http://chap.sch.ir/books/5348",
+   "download_mirror": "https://dl.daneshchi.ir/file/chap-school/Tarikh-Ensani-11_Daneshchi.iR.pdf",
+   "local_pdf": "data/sources/ir/tarikh-2-besat-ta-safavieh.pdf",
+   "license": "© سازمان پژوهش و برنامه‌ریزی آموزشی. Official free PDFs distributed via chap.sch.ir (geo-restricted; identical PDFs rehosted by Iranian mirror daneshchi.ir, imprint and ISBN verified against the وزارت آموزش و پرورش title page). We store extracted facts and short cited quotes only; see docs/prior-art.md §4.",
+   "lessons_total": 16,
+   "units": [
+    {
+     "slug": "ir-tarikh2-manabe-zohur-eslam",
+     "title_local": "درس 1: منابع پژوهش در تاریخ اسلام و ایران دورۀ اسلامی / درس 2: روش پژوهش در تاریخ؛ سنجش اعتبار شواهد و مدارک / درس 3: ظهور اسلام در مکه (بخش نخست)",
+     "title_en": "Lesson 1: Sources for the History of Islam and Islamic-era Iran / Lesson 2: Historical Method: Assessing the Credibility of Evidence / Lesson 3: The Rise of Islam in Mecca (part 1)",
+     "file": "data/sources/ir/chapters/ir-tarikh2-manabe-zohur-eslam.txt",
+     "pdf_pages": "9-33",
+     "words": 6933,
+     "kb": 59.0
+    },
+    {
+     "slug": "ir-tarikh2-madine-kholafaye-nokhostin",
+     "title_local": "درس 3: ظهور اسلام در مکه (ادامه) / درس 4: امت و حکومت نبوی در مدینه / درس 5: تثبیت و گسترش اسلام در دوران خلفای نخستین (بخش نخست)",
+     "title_en": "Lesson 3: The Rise of Islam in Mecca (cont.) / Lesson 4: The Prophet's Community and Government in Medina / Lesson 5: Consolidation and Expansion of Islam under the First Caliphs (part 1)",
+     "file": "data/sources/ir/chapters/ir-tarikh2-madine-kholafaye-nokhostin.txt",
+     "pdf_pages": "34-52",
+     "words": 6912,
+     "kb": 58.6
+    },
+    {
+     "slug": "ir-tarikh2-kholafa-omavian",
+     "title_local": "درس 5: تثبیت و گسترش اسلام در دوران خلفای نخستین (ادامه) / درس 6: امویان بر مسند قدرت (بخش نخست)",
+     "title_en": "Lesson 5: Consolidation and Expansion of Islam under the First Caliphs (cont.) / Lesson 6: The Umayyads in Power (part 1)",
+     "file": "data/sources/ir/chapters/ir-tarikh2-kholafa-omavian.txt",
+     "pdf_pages": "53-70",
+     "words": 6728,
+     "kb": 59.0
+    },
+    {
+     "slug": "ir-tarikh2-abbasian-eslam-dar-iran",
+     "title_local": "درس 6: امویان بر مسند قدرت (ادامه) / درس 7: جهان اسلام در عصر خلافت عباسی / درس 8: اسلام در ایران؛ زمینه‌های ظهور تمدن ایرانی ـ اسلامی (بخش نخست)",
+     "title_en": "Lesson 6: The Umayyads in Power (cont.) / Lesson 7: The Islamic World under the Abbasid Caliphate / Lesson 8: Islam in Iran: Foundations of Irano-Islamic Civilization (part 1)",
+     "file": "data/sources/ir/chapters/ir-tarikh2-abbasian-eslam-dar-iran.txt",
+     "pdf_pages": "71-91",
+     "words": 6517,
+     "kb": 57.9
+    },
+    {
+     "slug": "ir-tarikh2-hokumathaye-irani",
+     "title_local": "درس 8: اسلام در ایران؛ زمینه‌های ظهور تمدن ایرانی ـ اسلامی (ادامه) / درس 9: حکومت‌های ایرانی قرن‌های سوم تا پنجم هجری و شکوفایی تمدن ایرانی ـ اسلامی / درس 10: ایران در دوران غزنویان، سلجوقیان و خوارزمشاهیان (بخش نخست)",
+     "title_en": "Lesson 8: Islam in Iran: Foundations of Irano-Islamic Civilization (cont.) / Lesson 9: Iranian Dynasties of the 3rd-5th Centuries AH and the Flourishing of Irano-Islamic Civilization / Lesson 10: Iran under the Ghaznavids, Seljuks and Khwarazmians (part 1)",
+     "file": "data/sources/ir/chapters/ir-tarikh2-hokumathaye-irani.txt",
+     "pdf_pages": "92-109",
+     "words": 6419,
+     "kb": 58.0
+    },
+    {
+     "slug": "ir-tarikh2-ghaznavi-saljuqi-moghol",
+     "title_local": "درس 10: ایران در دوران غزنویان، سلجوقیان و خوارزمشاهیان (ادامه) / درس 11: هجوم مغولان به ایران و پیامدهای آن (بخش نخست)",
+     "title_en": "Lesson 10: Iran under the Ghaznavids, Seljuks and Khwarazmians (cont.) / Lesson 11: The Mongol Invasion of Iran and Its Consequences (part 1)",
+     "file": "data/sources/ir/chapters/ir-tarikh2-ghaznavi-saljuqi-moghol.txt",
+     "pdf_pages": "110-129",
+     "words": 6335,
+     "kb": 58.2
+    },
+    {
+     "slug": "ir-tarikh2-ilkhani-teymuri-safavi",
+     "title_local": "درس 11: هجوم مغولان به ایران و پیامدهای آن (ادامه) / درس 12: حیات فکری، فرهنگی و هنری در عصر مغول و تیموری / درس 13: تأسیس و تثبیت حکومت صفوی (بخش نخست)",
+     "title_en": "Lesson 11: The Mongol Invasion of Iran and Its Consequences (cont.) / Lesson 12: Intellectual, Cultural and Artistic Life under the Mongols and Timurids / Lesson 13: The Foundation and Consolidation of the Safavid State (part 1)",
+     "file": "data/sources/ir/chapters/ir-tarikh2-ilkhani-teymuri-safavi.txt",
+     "pdf_pages": "130-150",
+     "words": 6557,
+     "kb": 58.4
+    },
+    {
+     "slug": "ir-tarikh2-safavi-farhang-qorune-vosta",
+     "title_local": "درس 13: تأسیس و تثبیت حکومت صفوی (ادامه) / درس 14: فرهنگ و هنر در عصر صفوی / درس 15: اروپا در قرون وسطا (بخش نخست)",
+     "title_en": "Lesson 13: The Foundation and Consolidation of the Safavid State (cont.) / Lesson 14: Culture and Art in the Safavid Era / Lesson 15: Europe in the Middle Ages (part 1)",
+     "file": "data/sources/ir/chapters/ir-tarikh2-safavi-farhang-qorune-vosta.txt",
+     "pdf_pages": "151-173",
+     "words": 6824,
+     "kb": 59.7
+    },
+    {
+     "slug": "ir-tarikh2-renesans-asre-jadid",
+     "title_local": "درس 15: اروپا در قرون وسطا (ادامه) / درس 16: رنسانس و عصر جدید",
+     "title_en": "Lesson 15: Europe in the Middle Ages (cont.) / Lesson 16: The Renaissance and the Early Modern Era",
+     "file": "data/sources/ir/chapters/ir-tarikh2-renesans-asre-jadid.txt",
+     "pdf_pages": "174-194",
+     "words": 6467,
+     "kb": 56.7
+    }
+   ],
+   "acquired": "2026-07-02",
+   "extraction_notes": "pypdf text layer is real machine-readable Persian but typical RTL artifacts occur (line-order jumbling within lines, occasional split letters). Unit files were cleaned: tatweel stripped, whitespace collapsed, page-number junk lines dropped, and student-exercise apparatus removed (فعالیت prompts, پرسش‌های نمونه end-of-lesson question sections, lines containing question marks or ending in classroom imperatives) to fit the 24-unit / ~60KB budget. Narrative text, primary-source excerpts (بررسی شواهد و مدارک) and بیشتر بدانیم sidebars are retained. Because Persian averages ~9 bytes/word in UTF-8, several units split lessons at page boundaries (marked ادامه / بخش نخست in titles); every lesson of every book is fully covered."
+  },
+  {
+   "id": "ir-tarikh3-moaser",
+   "title": "تاریخ (۳) ایران و جهان معاصر — History 3: Contemporary Iran and the World",
+   "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش (Organization for Educational Research and Planning, Ministry of Education, Iran)",
+   "edition": "چاپ سال تحصیلی ۱۴۰۴–۱۴۰۵ (2025–26 school year printing)",
+   "grade": "پایه دوازدهم، رشتهٔ ادبیات و علوم انسانی (Grade 12, humanities track)",
+   "subject": "national-and-world-history",
+   "language": "fa",
+   "book_code": "112219",
+   "isbn": "978-964-05-3123-5",
+   "url": "http://chap.sch.ir/books/7386",
+   "download_mirror": "https://dl.daneshchi.ir/file/chap-school/Tarikh-Ensani-12_Daneshchi.iR.pdf",
+   "local_pdf": "data/sources/ir/tarikh-3-iran-jahan-moaser.pdf",
+   "license": "© سازمان پژوهش و برنامه‌ریزی آموزشی. Official free PDFs distributed via chap.sch.ir (geo-restricted; identical PDFs rehosted by Iranian mirror daneshchi.ir, imprint and ISBN verified against the وزارت آموزش و پرورش title page). We store extracted facts and short cited quotes only; see docs/prior-art.md §4.",
+   "lessons_total": 12,
+   "units": [
+    {
+     "slug": "ir-tarikh3-tarikhnegari-astane-moaser",
+     "title_local": "درس 1: تاریخ‌نگاری و منابع دورۀ معاصر / درس 2: ایران و جهان در آستانۀ دورۀ معاصر (بخش نخست)",
+     "title_en": "Lesson 1: Historiography and Sources of the Contemporary Era / Lesson 2: Iran and the World on the Eve of the Contemporary Era (part 1)",
+     "file": "data/sources/ir/chapters/ir-tarikh3-tarikhnegari-astane-moaser.txt",
+     "pdf_pages": "11-33",
+     "words": 6731,
+     "kb": 59.7
+    },
+    {
+     "slug": "ir-tarikh3-qajar-siasat",
+     "title_local": "درس 2: ایران و جهان در آستانۀ دورۀ معاصر (ادامه) / درس 3: سیاست و حکومت در عصر قاجار (از آغاز تا پایان سلطنت ناصرالدین شاه) (بخش نخست)",
+     "title_en": "Lesson 2: Iran and the World on the Eve of the Contemporary Era (cont.) / Lesson 3: Politics and Government in the Qajar Era (to the End of Naser al-Din Shah) (part 1)",
+     "file": "data/sources/ir/chapters/ir-tarikh3-qajar-siasat.txt",
+     "pdf_pages": "34-54",
+     "words": 6860,
+     "kb": 61.0
+    },
+    {
+     "slug": "ir-tarikh3-qajar-jamee-mashrute",
+     "title_local": "درس 3: سیاست و حکومت در عصر قاجار (از آغاز تا پایان سلطنت ناصرالدین شاه) (ادامه) / درس 4: اوضاع اجتماعی، اقتصادی و فرهنگی عصر قاجار / درس 5: نهضت مشروطۀ ایران (بخش نخست)",
+     "title_en": "Lesson 3: Politics and Government in the Qajar Era (to the End of Naser al-Din Shah) (cont.) / Lesson 4: Social, Economic and Cultural Conditions of the Qajar Era / Lesson 5: Iran's Constitutional Movement (part 1)",
+     "file": "data/sources/ir/chapters/ir-tarikh3-qajar-jamee-mashrute.txt",
+     "pdf_pages": "55-75",
+     "words": 6842,
+     "kb": 60.1
+    },
+    {
+     "slug": "ir-tarikh3-mashrute-jang-jahani-aval",
+     "title_local": "درس 5: نهضت مشروطۀ ایران (ادامه) / درس 6: جنگ جهانی اول و ایران (بخش نخست)",
+     "title_en": "Lesson 5: Iran's Constitutional Movement (cont.) / Lesson 6: World War I and Iran (part 1)",
+     "file": "data/sources/ir/chapters/ir-tarikh3-mashrute-jang-jahani-aval.txt",
+     "pdf_pages": "76-94",
+     "words": 6556,
+     "kb": 57.8
+    },
+    {
+     "slug": "ir-tarikh3-rezashah-jang-jahani-dovom",
+     "title_local": "درس 6: جنگ جهانی اول و ایران (ادامه) / درس 7: ایران در دورۀ حکومت رضاشاه / درس 8: جنگ جهانی دوم و جهانِ پس از آن (بخش نخست)",
+     "title_en": "Lesson 6: World War I and Iran (cont.) / Lesson 7: Iran under Reza Shah / Lesson 8: World War II and the Postwar World (part 1)",
+     "file": "data/sources/ir/chapters/ir-tarikh3-rezashah-jang-jahani-dovom.txt",
+     "pdf_pages": "95-112",
+     "words": 7040,
+     "kb": 60.3
+    },
+    {
+     "slug": "ir-tarikh3-jahane-pas-az-jang-nafte-melli",
+     "title_local": "درس 8: جنگ جهانی دوم و جهانِ پس از آن (ادامه) / درس 9: نهضت ملی شدن صنعت نفت ایران (بخش نخست)",
+     "title_en": "Lesson 8: World War II and the Postwar World (cont.) / Lesson 9: The Nationalization of Iran's Oil Industry (part 1)",
+     "file": "data/sources/ir/chapters/ir-tarikh3-jahane-pas-az-jang-nafte-melli.txt",
+     "pdf_pages": "113-132",
+     "words": 6969,
+     "kb": 60.7
+    },
+    {
+     "slug": "ir-tarikh3-enqelab-eslami",
+     "title_local": "درس 9: نهضت ملی شدن صنعت نفت ایران (ادامه) / درس 10: انقلاب اسلامی / درس 11: استقرار و تثبیت نظام جمهوری اسلامی (بخش نخست)",
+     "title_en": "Lesson 9: The Nationalization of Iran's Oil Industry (cont.) / Lesson 10: The Islamic Revolution / Lesson 11: Establishment and Consolidation of the Islamic Republic (part 1)",
+     "file": "data/sources/ir/chapters/ir-tarikh3-enqelab-eslami.txt",
+     "pdf_pages": "133-153",
+     "words": 6901,
+     "kb": 60.0
+    },
+    {
+     "slug": "ir-tarikh3-jomhuri-eslami-defa-moqaddas",
+     "title_local": "درس 11: استقرار و تثبیت نظام جمهوری اسلامی (ادامه) / درس 12: جنگ تحمیلی و دفاع مقدس",
+     "title_en": "Lesson 11: Establishment and Consolidation of the Islamic Republic (cont.) / Lesson 12: The Imposed War and the Sacred Defense",
+     "file": "data/sources/ir/chapters/ir-tarikh3-jomhuri-eslami-defa-moqaddas.txt",
+     "pdf_pages": "154-173",
+     "words": 6860,
+     "kb": 59.4
+    }
+   ],
+   "acquired": "2026-07-02",
+   "extraction_notes": "pypdf text layer is real machine-readable Persian but typical RTL artifacts occur (line-order jumbling within lines, occasional split letters). Unit files were cleaned: tatweel stripped, whitespace collapsed, page-number junk lines dropped, and student-exercise apparatus removed (فعالیت prompts, پرسش‌های نمونه end-of-lesson question sections, lines containing question marks or ending in classroom imperatives) to fit the 24-unit / ~60KB budget. Narrative text, primary-source excerpts (بررسی شواهد و مدارک) and بیشتر بدانیم sidebars are retained. Because Persian averages ~9 bytes/word in UTF-8, several units split lessons at page boundaries (marked ادامه / بخش نخست in titles); every lesson of every book is fully covered."
+  }
+ ],
+ "_rebuild_note": "2026-07-02: all unit .txt files re-extracted with PyMuPDF — the original pypdf extraction scrambled RTL word order, causing systematic quote-validation failures."
+}

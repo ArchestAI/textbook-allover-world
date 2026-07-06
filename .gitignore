@@ -1,0 +1,17 @@
+# secrets & session state — never commit
+keeees.ke*
+.env
+fable_session.txt
+
+# macOS cruft
+.DS_Store
+
+# bulky re-downloadable source material (any depth) — manifests are the committed
+# record. Also keeps copyrighted full text out of the repo: events carry only
+# short cited quotes.
+data/sources/**/*.pdf
+data/sources/**/*.html
+data/sources/**/*.txt
+
+# local news-scrape database (side experiment; regenerable binary)
+news/*.db*
