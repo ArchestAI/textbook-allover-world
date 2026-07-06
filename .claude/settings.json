@@ -1,0 +1,15 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "echo 'Findings-ledger protocol: docs/FIELD-NOTES.md records hard-won lessons, surprises, and new risk classes discovered while working. If this session surfaces one, APPEND a dated entry (append protocol at top of that file). Also on the per-country consolidation checklist: PLAYBOOK §4.'",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}

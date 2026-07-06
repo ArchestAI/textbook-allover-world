@@ -125,6 +125,9 @@ Then:
 - [ ] **Grow the theme vocabulary if warranted** (see §7).
 - [ ] Screenshot via headless Chrome (see §5) and eyeball density/labels.
 - [ ] Update `PLAN.md` status + this country's `manifest.json` (incl. any omissions found).
+- [ ] **Append new hard-won findings to `FIELD-NOTES.md`** (append protocol at its top) —
+      war stories, surprises, new risk classes. If nothing surprised you, say so honestly
+      and skip; don't pad the ledger.
 
 ---
 
