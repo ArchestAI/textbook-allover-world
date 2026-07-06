@@ -56,6 +56,12 @@ def _norm(s):
     # normalize Arabic-vs-Persian letter variants (ي/ی, ك/ک) and alef forms
     s = re.sub(r"[\u200c\u200d]", "", s)
     s = s.replace("\u064a", "\u06cc").replace("\u0643", "\u06a9").replace("\u0622", "\u0627").replace("\u0623", "\u0627").replace("\u0625", "\u0627")
+    # lam-alef inversion (Iran, 2026-07-06): legacy fonts render \u0644\u0627 (la) as
+    # \u0627\u0644 (al); ligature forms FEF5-FEFC decompose the same way. Collapsing
+    # both orders to alef+lam on BOTH sides is lossless for comparison (the definite
+    # article is already alef+lam and maps to itself).
+    s = re.sub("[\ufef5-\ufefc]", "\u0627\u0644", s)
+    s = s.replace("\u0644\u0627", "\u0627\u0644")
     # kashida (tatweel) and Arabic vowel diacritics: present in justified/annotated
     # source text, legitimately omitted by models quoting it
     s = re.sub(r"[\u0640\u064b-\u0652\u0670]", "", s)
