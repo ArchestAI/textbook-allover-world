@@ -23,7 +23,9 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 PROVIDERS = {
     # stream=True: SSE keeps bytes flowing during long generations — the plain request
     # died with IncompleteRead ~20KB in when the connection idled (first seen Egypt 2026-07-06)
-    "deepseek": {"base": "https://api.deepseek.com/v1", "key_env": "DEEPSEEK_API_KEY", "model": "deepseek-v4-flash", "temperature": 0.2, "stream": True},
+    # max_tokens 16k: Arabic JSON drafts run 6-9k completion tokens — the old 8k default
+    # length-truncated them into "JSON parse failed" rounds (Egypt 2026-07-06)
+    "deepseek": {"base": "https://api.deepseek.com/v1", "key_env": "DEEPSEEK_API_KEY", "model": "deepseek-v4-flash", "temperature": 0.2, "stream": True, "max_tokens": 16000},
     "kimi":     {"base": "https://api.moonshot.cn/v1",  "key_env": "KIMI_API_KEY", "model": "kimi-k2.6", "temperature": 1, "max_tokens": 32000},  # k2.6: temperature must be 1; reasoning eats the output budget
     "custom":   {"base": os.environ.get("LLM_BASE_URL", ""), "key_env": "LLM_API_KEY", "model": os.environ.get("LLM_MODEL", ""), "temperature": 0.2},
 }
@@ -208,7 +210,7 @@ def call_llm(provider_cfg, model, system, user, feedback=None):
     req = urllib.request.Request(provider_cfg["base"].rstrip("/") + "/chat/completions", data=body,
                                  headers={"Content-Type": "application/json", "Authorization": f"Bearer {key}"})
     t0 = time.time()
-    for attempt in (1, 2, 3, 4):
+    for attempt in (1, 2, 3, 4, 5, 6):
         try:
             with urllib.request.urlopen(req, timeout=1200) as resp:
                 if stream:
@@ -220,13 +222,13 @@ def call_llm(provider_cfg, model, system, user, feedback=None):
             break
         except urllib.error.HTTPError as e:
             body = e.read().decode(errors="replace")[:800]
-            if e.code in (429, 500, 502, 503) and attempt < 4:
+            if e.code in (429, 500, 502, 503) and attempt < 6:
                 print(f"API {e.code}; backing off {12 * attempt}s...")
                 time.sleep(12 * attempt)
                 continue
             sys.exit(f"API error {e.code} from {provider_cfg['base']}: {body}")
         except (TimeoutError, OSError, http.client.HTTPException) as e:
-            if attempt == 4:
+            if attempt == 6:
                 raise
             print(f"network error ({e}); retrying in {8 * attempt}s...")
             time.sleep(8 * attempt)
