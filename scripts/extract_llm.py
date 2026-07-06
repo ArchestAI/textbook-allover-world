@@ -54,6 +54,15 @@ def load_source_text(args):
 _PUNCT_MAP = str.maketrans({"‘": "'", "’": "'", "“": '"', "”": '"',
                             "–": "-", "—": "-", "…": "...", "\ufb01": "fi", "\ufb02": "fl", "\ufb00": "ff", "\ufb03": "ffi", "\ufb04": "ffl", " ": " "})
 
+def _quote_too_short(text):
+    """Script-aware minimum-quote gate. CJK counts characters (no word spaces);
+    spaced scripts count words. 6 han/kana chars ≈ a short clause; 3 spaced words
+    ≈ a maxim. Both thresholds set by real corpus examples, see FIELD-NOTES."""
+    cjk = sum(1 for ch in text if "぀" <= ch <= "ヿ" or "一" <= ch <= "鿿")
+    if cjk >= 6:
+        return False
+    return len(text.split()) < 3 or len(text) < 12
+
 def _norm(s):
     s = s.translate(_PUNCT_MAP).lower()
     # Persian/Arabic script: strip ZWNJ/ZWJ (usage varies between text layers) and
@@ -159,10 +168,12 @@ def validate(events, source_text, country, ignore_ids=()):
         if q:
             if not q.get("text"):
                 probs.append(f"{eid}: quote present but quote.text empty")
-            elif len(q["text"].split()) < 3 or len(q["text"]) < 12:
+            elif _quote_too_short(q["text"]):
                 # a 1-2 word "quote" (often an OCR-garbled ﷺ glyph like لا) matches
                 # trivially anywhere — too short to verify or to mean anything.
-                # 3-word maxims stay legal (اذهبوا فأنتم الطلقاء · العدل أساس الملك)
+                # 3-word maxims stay legal (اذهبوا فأنتم الطلقاء · العدل أساس الملك).
+                # CJK has no spaces: measure by han/kana chars, not .split() —
+                # the word-count version silently rejected EVERY Chinese quote (2026-07-07)
                 probs.append(f"{eid}: quote too short to verify — use a full clause or drop the quote")
             elif not quote_in_text(q["text"], source_text):
                 probs.append(f"{eid}: quote.text is NOT verbatim in the source — copy it exactly or drop the quote")
