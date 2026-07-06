@@ -1,0 +1,570 @@
+{
+ "country": "CN",
+ "acquisition_route": "Official portal is basic.smartedu.cn (国家中小学智慧教育平台, MoE/中央电化教育馆). The platform's catalog API is fully open (s-file-1/2/3.ykt.cbern.com.cn zxx/ndrs + ndrv2 JSON endpoints) and lists every 统编版 volume with publisher, asset URLs, ti_size AND ti_md5 — the ministry publishes its own file checksums. The PDF asset store (rN-ndr-private.ykt.cbern.com.cn) answers HEAD without auth (ETag/Content-Length recorded) but since ~2024 GETs require an X-ND-AUTH MAC token from a logged-in session (dummy tokens rejected; viewer itself now needs login — the old 'views free' note is stale). Bytes were therefore acquired from the GitHub mirror TapXWorld/ChinaTextbook (repo the user pointed to; snapshot of the smartedu PDFs, 2024-06 commits) via raw.githubusercontent.com, then verified against the MINISTRY'S OWN MD5s from the ndrs catalog: 4 of 5 history volumes match byte-perfectly (md5 == ti_md5, size == ti_size) — those are ministry bytes, not a mirror re-upload. The 5th (纲要下) is a genuine earlier smartedu upload predating current catalog records; fidelity proven by render-comparison against the ministry's OPEN per-page transcode JPEGs (rN-ndr.ykt.cbern.com.cn .../transcode/image/N.jpg, ~180dpi, no auth) plus an authentic imprint page. Discovery during verification: smartedu re-uploaded revised printings in 2025-08..2026-03; see known_issues.",
+ "official_catalog_endpoints": {
+  "catalog_version": "https://s-file-1.ykt.cbern.com.cn/zxx/ndrs/resources/tch_material/version/data_version.json",
+  "catalog_parts": "https://s-file-2.ykt.cbern.com.cn/zxx/ndrs/resources/tch_material/part_100.json (…part_101/102/103.json; all 5 history volumes sit in part_101)",
+  "details_old_with_md5": "https://s-file-2.ykt.cbern.com.cn/zxx/ndrs/resources/tch_material/details/{contentId}.json (ti_items[].ti_md5 + ti_size = ministry checksum of the pre-2025 upload)",
+  "details_current": "https://s-file-2.ykt.cbern.com.cn/zxx/ndrv2/resources/tch_material/details/{contentId}.json (ti_md5 + ti_size + rN-ndr-private storage URLs of the current upload)",
+  "open_page_images": "https://rN-ndr.ykt.cbern.com.cn/edu_product/esp/assets/{contentId}.t/zh-CN/{transcode_ts}/transcode/image/{page}.jpg — per-page ~180dpi JPEG of the CURRENT printing, serves without auth; usable to re-acquire/verify current printings (raster only)"
+ },
+ "sources": [
+  {
+   "id": "cn-hist-gangyao-shang",
+   "title": "普通高中教科书 历史 必修 中外历史纲要（上） — Outline of Chinese and World History, Vol. I (Chinese history, compulsory)",
+   "publisher": "人民教育出版社 (People's Education Press), 教育部组织编写 (compiled under MoE organization), 国家教材委员会审核通过 (2019 seal on cover)",
+   "editors": "总主编 张海鹏、徐蓝；本册主编 张帆、李帆",
+   "edition": "统编版, 2019年12月第1版 series; e-book imprint's 版次/印次 block is blank/absent (electronic edition) — bytes are the ministry upload that smartedu served until its 2025-08-26 refresh",
+   "grade": "高中一年级 (grade 10), 必修 — taken by ALL senior-high students",
+   "subject": "chinese-history-survey (ancient → 新时代)",
+   "language": "zh-Hans",
+   "isbn": null,
+   "isbn_note": "no ISBN in e-book text layer or imprint render; the print edition's ISBN is not asserted here",
+   "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=aadd94cd-2d05-4716-aa25-dab70c9fc7a4&catalogType=tchMaterial&subCatalog=tchMaterial",
+   "download_mirror": "https://raw.githubusercontent.com/TapXWorld/ChinaTextbook/master/高中/历史/统编版-人民教育出版社/普通高中教科书·历史必修 中外历史纲要（上）.pdf",
+   "alternate_urls": [
+    "current-upload PDF (login-gated GET): https://r1-ndr-private.ykt.cbern.com.cn/edu_product/esp/assets/aadd94cd-2d05-4716-aa25-dab70c9fc7a4.pkg/普通高中教科书 历史 必修 中外历史纲要（上）_1756191818507.pdf — HEAD 200: ETag \"175a85d41a4c2f5462d678ae86909d79-4\", 40533238 B, Last-Modified 2025-08-26; ndrv2 ti_md5 189dbda0c7cc255c2f12c4120a85fa1a (REVISED printing, see known_issues)",
+    "open page images of current printing: https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/aadd94cd-2d05-4716-aa25-dab70c9fc7a4.t/zh-CN/1756191820464/transcode/image/{1..~223}.jpg"
+   ],
+   "local_pdf": "data/sources/cn/cn-gangyao-shang.pdf",
+   "pages": 222,
+   "bytes": 45042587,
+   "sha256": "1b36e2ca5d7592dba5b268f65b138bc4559069ee101989553f82da3f75f88d1c",
+   "md5": "c39d057f2d4e93098cb4733e90733b0b",
+   "ministry_checksum_match": "BYTE-PERFECT: local md5 c39d057f2d4e93098cb4733e90733b0b == ministry ndrs catalog ti_md5, and 45042587 B == ti_size. These are the ministry's own bytes (its pre-2025-08 upload), acquired via mirror.",
+   "license": "© 人民教育出版社 / 教育部. PDF and extracted unit .txt kept local-only (gitignored); events will carry only short cited quotes per docs/prior-art.md §4.",
+   "structure": "10 单元 / 29 课 + 活动课 + 附录, printed pages 1-200 (PDF page = printed + 7): U1 从中华文明起源到秦汉统一多民族封建国家的建立与巩固 p1 (课1-4) · U2 三国两晋南北朝的民族交融与隋唐统一多民族封建国家的发展 p27 (课5-8) · U3 辽宋夏金多民族政权的并立与元朝的统一 p51 (课9-12) · U4 明清中国版图的奠定与面临的挑战 p76 (课13-15) · U5 晚清时期的内忧外患与救亡图存 p95 (课16-18) · U6 辛亥革命与中华民国的建立 p115 (课19-20) · U7 中国共产党成立与新民主主义革命兴起 p127 (课21-22) · U8 中华民族的抗日战争和人民解放战争 p140 (课23-25) · U9 中华人民共和国成立和社会主义革命与建设 p164 (课26-27) · U10 改革开放与社会主义现代化建设新时期 p180 (课28-29) · 活动课 家国情怀与统一多民族国家的演进 p197 · 附录 (大事年表等) p201.",
+   "verification": "file(1): PDF 1.7. PyMuPDF: 222 pages. Cover render: 普通高中教科书 / 历史 必修 / 中外历史纲要（上）/ 人民教育出版社 + 国家教材委员会审核通过 2019 seal (Great Wall cover). Title page: 教育部组织编写. Editor page verified (张海鹏/徐蓝 总主编). TEXT LAYER: born-digital, excellent — body pages extract as coherent Chinese with CJK punctuation, no per-character spacing artifacts (samples: p16 第2课 诸侯纷争与变法运动, p41 第6课 从隋唐盛世到五代十国, p181-183 第27课 sensitive-era passages read clean).",
+   "text_layer": "GOOD (born-digital)",
+   "acquired": "2026-07-06",
+   "extraction_notes": "10 units created (one per 单元). Excluded from units: 活动课 PDF 204-207, 附录/年表 208-218, 编后记/定价 219-222."
+  },
+  {
+   "id": "cn-hist-gangyao-xia",
+   "title": "普通高中教科书 历史 必修 中外历史纲要（下） — Outline of Chinese and World History, Vol. II (world history, compulsory)",
+   "publisher": "人民教育出版社 (People's Education Press), 教育部组织编写, 国家教材委员会审核通过 (2019 seal on cover)",
+   "editors": "总主编 张海鹏、徐蓝；本册主编 晏绍祥、张顺洪",
+   "edition": "统编版, 2019年12月第1版 (imprint page in-file: 版次 2019年12月第1版; 印次 blank in e-book), 审图号 GS(2019)3381号",
+   "grade": "高中一年级 (grade 10), 必修 — taken by ALL senior-high students",
+   "subject": "world-history-survey (ancient civilizations → 人类命运共同体)",
+   "language": "zh-Hans",
+   "isbn": "978-7-107-34154-0",
+   "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec47ff37-71bf-4a88-b4da-f934d0cc40ea&catalogType=tchMaterial&subCatalog=tchMaterial",
+   "download_mirror": "https://raw.githubusercontent.com/TapXWorld/ChinaTextbook/master/高中/历史/统编版-人民教育出版社/普通高中教科书·历史必修 中外历史纲要（下）.pdf",
+   "alternate_urls": [
+    "current-upload PDF (login-gated GET): https://r1-ndr-private.ykt.cbern.com.cn/edu_product/esp/assets/ec47ff37-71bf-4a88-b4da-f934d0cc40ea.pkg/pdf_1772437686635.pdf — HEAD 200: ETag \"afa8455da34a7d44bf7486c88986cf1d-4\", 35222708 B, Last-Modified 2026-03-02; ndrv2 ti_md5 6222889a342ebf2dcbcd748428954526 (revised/expanded printing)",
+    "intermediate ministry upload per ndrs catalog: ti_md5 abf9bc80442e1c36cb62c2c203308c32, 30676457 B (no longer fetchable; legacy assets_document URL 403s)",
+    "open page images of current printing: https://r2-ndr.ykt.cbern.com.cn/edu_product/esp/assets/ec47ff37-71bf-4a88-b4da-f934d0cc40ea.t/zh-CN/1772437687168/transcode/image/{N}.jpg"
+   ],
+   "local_pdf": "data/sources/cn/cn-gangyao-xia.pdf",
+   "pages": 166,
+   "bytes": 15243968,
+   "sha256": "bee3af6ea7f25bf867de22cc7458172d145c9b98dd9d8322aa58c0af038179bd",
+   "md5": "8aadceb3a84b51716defd6903eb5bac4",
+   "ministry_checksum_match": "NO direct md5 match — this is the smartedu upload as mirrored 2024-06, and the ministry catalog now lists only two LATER uploads (30676457 B intermediate; 35222708 B current 2026-03). Fidelity evidence instead: (a) mirror repo's 4 sibling history volumes are md5-proven ministry bytes (same pipeline); (b) render comparison vs the ministry's open transcode images of the CURRENT printing — PDF p16 (printed p9, 第2课) is content-identical line-for-line incl. 学思之窗 Plato quote and 史料阅读 Darius; (c) imprint page carries the authentic PEP block (版次 2019年12月第1版, ISBN, 审图号); (d) divergences vs current printing are REAL edition revisions localized to later pages (第15课 expanded), not corruption — see known_issues.",
+   "license": "© 人民教育出版社 / 教育部. PDF and extracted unit .txt kept local-only (gitignored); short cited quotes only.",
+   "structure": "9 单元 / 23 课 + 活动课 + 附录, printed pages 1-145 (PDF = printed + 7): U1 古代文明的产生与发展 p1 (课1-2) · U2 中古时期的世界 p14 (课3-5) · U3 走向整体的世界 p33 (课6-7) · U4 资本主义制度的确立 p44 (课8-9) · U5 工业革命与马克思主义的诞生 p56 (课10-11) · U6 世界殖民体系与亚非拉民族独立运动 p68 (课12-13) · U7 两次世界大战、十月革命与国际秩序的演变 p81 (课14-17) · U8 20世纪下半叶世界的新变化 p107 (课18-21) · U9 当代世界发展的特点与主要趋势 p132 (课22-23) · 活动课 放眼世界，推动构建人类命运共同体 p143 · 附录 中外历史大事年表 p146.",
+   "verification": "file(1): PDF 1.7. PyMuPDF: 166 pages. Cover render: 中外历史纲要（下）+ PEP + 2019 seal (Colosseum cover). Imprint page render verified (full 版权页 block). TEXT LAYER: born-digital, excellent (samples: p16 第2课, p41 第6课 全球航路的开辟 read clean). A '统编版' watermark string appears in the text layer of many pages (harmless, noted in unit headers).",
+   "text_layer": "GOOD (born-digital)",
+   "acquired": "2026-07-06",
+   "extraction_notes": "9 units created (one per 单元). Excluded: 活动课 PDF 150-152, 附录/年表 153-163, 后记/定价 164-166."
+  },
+  {
+   "id": "cn-hist-xb1-guojia-zhidu",
+   "title": "普通高中教科书 历史 选择性必修1 国家制度与社会治理 — State Institutions and Social Governance",
+   "publisher": "人民教育出版社, 教育部组织编写, 国家教材委员会审核通过 (2019 seal)",
+   "editors": "总主编 张海鹏、徐蓝；本册主编 卜宪群、李帆",
+   "edition": "统编版; e-book imprint's 版次/ISBN block absent (electronic edition)",
+   "grade": "高中二年级 (grade 11), 选择性必修 — history-electing students",
+   "subject": "political-institutions-and-governance (thematic, China + world, ancient → contemporary)",
+   "language": "zh-Hans",
+   "isbn": null,
+   "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=7786158e-01d7-4544-a358-5759664c78ea&catalogType=tchMaterial&subCatalog=tchMaterial",
+   "download_mirror": "https://raw.githubusercontent.com/TapXWorld/ChinaTextbook/master/高中/历史/统编版-人民教育出版社/普通高中教科书·历史选择性必修1 国家制度与社会治理.pdf",
+   "alternate_urls": [
+    "current-upload PDF (login-gated GET): https://r1-ndr-private.ykt.cbern.com.cn/edu_product/esp/assets/7786158e-01d7-4544-a358-5759664c78ea.pkg/普通高中教科书 历史 选择性必修1 国家制度与社会治理_1756191819457.pdf — HEAD 200: ETag \"c42f17df98005ed9a09c5a7011279cbb-3\", 28451073 B, Last-Modified 2026-03-24; ndrv2 ti_md5 f935b52fb00034f2304b7822fe64544e"
+   ],
+   "local_pdf": "data/sources/cn/cn-hist-xb1.pdf",
+   "pages": 119,
+   "bytes": 14387432,
+   "sha256": "dd1bad18adae304b8bfb62ff48d8e5547abe21c1ee45897a4602d0277ee62526",
+   "md5": "e7bb5037cf2d4804e3a5da83061f41ba",
+   "ministry_checksum_match": "BYTE-PERFECT: md5 == ministry ndrs ti_md5 e7bb5037cf2d4804e3a5da83061f41ba, size == ti_size 14387432.",
+   "license": "© 人民教育出版社 / 教育部. Local-only (gitignored); short cited quotes only.",
+   "structure": "6 单元 / 18 课 + 活动课, printed pages 1-110+ (PDF = printed + 5): U1 政治制度 p1 (课1-4) · U2 官员的选拔与管理 p29 (课5-7) · U3 法律与教化 p44 (课8-10) · U4 民族关系与国家关系 p61 (课11-14) · U5 货币与赋税制度 p86 (课15-16) · U6 基层治理与社会保障 p98 (课17-18) · 活动课 中国历史上的大一统国家治理 p110.",
+   "verification": "file(1): PDF 1.7. PyMuPDF: 119 pages. Cover render verified (科举/宫廷 painting cover, 选择性必修1, PEP, 2019 seal). Editor page verified. TEXT LAYER: born-digital, excellent (samples p16, p41 read clean).",
+   "text_layer": "GOOD (born-digital)",
+   "acquired": "2026-07-06",
+   "extraction_notes": "6 units created (U1 split at 第3课 boundary to respect the 58KB cap; U5+U6 merged, both small). Excluded: 活动课 PDF 115-119."
+  },
+  {
+   "id": "cn-hist-xb2-jingji-shehui",
+   "title": "普通高中教科书 历史 选择性必修2 经济与社会生活 — Economy and Social Life",
+   "publisher": "人民教育出版社, 教育部组织编写, 国家教材委员会审核通过 (2019 seal)",
+   "editors": "总主编 张海鹏、徐蓝 (series)",
+   "edition": "统编版; e-book imprint's 版次/ISBN block absent (electronic edition)",
+   "grade": "高中二年级 (grade 11), 选择性必修",
+   "subject": "economic-and-social-history (thematic, China + world)",
+   "language": "zh-Hans",
+   "isbn": null,
+   "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=183e709c-5a7f-44b9-a633-51eb0cd81f0b&catalogType=tchMaterial&subCatalog=tchMaterial",
+   "download_mirror": "https://raw.githubusercontent.com/TapXWorld/ChinaTextbook/master/高中/历史/统编版-人民教育出版社/普通高中教科书·历史选择性必修2 经济与社会生活.pdf",
+   "alternate_urls": [
+    "current-upload PDF (login-gated GET): https://r1-ndr-private.ykt.cbern.com.cn/edu_product/esp/assets/183e709c-5a7f-44b9-a633-51eb0cd81f0b.pkg/普通高中教科书 历史 选择性必修2 经济与社会生活_1756191816942.pdf — HEAD 200: ETag \"266397747e2703474ed7577c59bed6ef-4\", 33839099 B, Last-Modified 2025-12-26; ndrv2 ti_md5 cb516dd7daea0567d7930436efa39adb"
+   ],
+   "local_pdf": "data/sources/cn/cn-hist-xb2.pdf",
+   "pages": 102,
+   "bytes": 10168720,
+   "sha256": "95b5c9185f04d9560e0c06b177cbeaa17f279c2e043f5637778a27cf82bcd492",
+   "md5": "b8404bedad2f74cbdc6000d6542c1191",
+   "ministry_checksum_match": "BYTE-PERFECT: md5 == ministry ndrs ti_md5 b8404bedad2f74cbdc6000d6542c1191, size == ti_size 10168720.",
+   "license": "© 人民教育出版社 / 教育部. Local-only (gitignored); short cited quotes only.",
+   "structure": "6 单元 / 15 课 + 活动课 (PDF = printed + 5): U1 食物生产与社会生活 p1 (课1-3) · U2 生产工具与劳作方式 p18 (课4-6) · U3 商业贸易与日常生活 p35 (课7-9) · U4 村落、城镇与居住环境 p55 (课10-11) · U5 交通与社会变迁 p68 (课12-13) · U6 医疗与公共卫生 p81 (课14-15) · 活动课 技术进步与社会生活的变化 p93.",
+   "verification": "file(1): PDF 1.7. PyMuPDF: 102 pages. Cover text layer verified (选择性必修2 经济与社会生活, PEP). TEXT LAYER: born-digital, excellent (samples p16 咖啡与咖啡馆, p41 清明上河图 caption read clean).",
+   "text_layer": "GOOD (born-digital)",
+   "acquired": "2026-07-06",
+   "extraction_notes": "5 units created (U4+U5 merged, both small). Excluded: 活动课 PDF 98-102."
+  },
+  {
+   "id": "cn-hist-xb3-wenhua-jiaoliu",
+   "title": "普通高中教科书 历史 选择性必修3 文化交流与传播 — Cultural Exchange and Transmission",
+   "publisher": "人民教育出版社, 教育部组织编写, 国家教材委员会审核通过 (2019 seal)",
+   "editors": "总主编 张海鹏、徐蓝 (series)",
+   "edition": "统编版; e-book imprint's 版次/ISBN block absent (electronic edition)",
+   "grade": "高中二年级 (grade 11), 选择性必修",
+   "subject": "cultural-exchange-history (thematic, China + world)",
+   "language": "zh-Hans",
+   "isbn": null,
+   "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=f2442c65-9148-47ee-9d57-37e6f801fdb4&catalogType=tchMaterial&subCatalog=tchMaterial",
+   "download_mirror": "https://raw.githubusercontent.com/TapXWorld/ChinaTextbook/master/高中/历史/统编版-人民教育出版社/普通高中教科书·历史选择性必修3 文化交流与传播.pdf",
+   "alternate_urls": [
+    "current-upload PDF (login-gated GET): https://r1-ndr-private.ykt.cbern.com.cn/edu_product/esp/assets/f2442c65-9148-47ee-9d57-37e6f801fdb4.pkg/普通高中教科书 历史 选择性必修3 文化交流与传播_1756191817723.pdf — HEAD 200: ETag \"40f9052b57caa5e7d08cde300ca67035-5\", 45016682 B, Last-Modified 2025-12-19; ndrv2 ti_md5 08b409bf602b57d9066fc0473ac99a7d"
+   ],
+   "local_pdf": "data/sources/cn/cn-hist-xb3.pdf",
+   "pages": 106,
+   "bytes": 10459974,
+   "sha256": "9727121c81ee10630d0f98400e39a80dfcf8c7a468bdd0934779a71a9b1e42ae",
+   "md5": "0241e1888ecd881c76a2f67e46086ef2",
+   "ministry_checksum_match": "BYTE-PERFECT: md5 == ministry ndrs ti_md5 0241e1888ecd881c76a2f67e46086ef2, size == ti_size 10459974.",
+   "license": "© 人民教育出版社 / 教育部. Local-only (gitignored); short cited quotes only.",
+   "structure": "6 单元 / 15 课 + 活动课 (PDF = printed + 5): U1 源远流长的中华文化 p1 (课1-2) · U2 丰富多样的世界文化 p14 (课3-5) · U3 人口迁徙、文化交融与认同 p33 (课6-8) · U4 商路、贸易与文化交流 p48 (课9-10) · U5 战争与文化交锋 p60 (课11-13) · U6 文化的传承与保护 p79 (课14-15) · 活动课 信息革命与人类文化共享 p93.",
+   "verification": "file(1): PDF 1.7. PyMuPDF: 106 pages. Cover text layer verified (选择性必修3 文化交流与传播, PEP). TEXT LAYER: born-digital, excellent (samples p16 中华文化的世界意义 incl. 汉诗 quotes, p41 塔西佗 passage read clean).",
+   "text_layer": "GOOD (born-digital)",
+   "acquired": "2026-07-06",
+   "extraction_notes": "5 units created (U3+U4 merged, both small). Excluded: 活动课 PDF 98-106."
+  }
+ ],
+ "bonus_literature_urls_not_downloaded": {
+  "note": "统编版 高中语文 必修 上/下 identified for the future literature layer — URLs only, NOT downloaded per task scope.",
+  "yuwen-bixiu-shang": {
+   "official_page": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=b8e9a3fe-dae7-49c0-86cb-d146f883fd8e&catalogType=tchMaterial&subCatalog=tchMaterial",
+   "cdn_pdf_login_gated": "https://r1-ndr-private.ykt.cbern.com.cn/edu_product/esp/assets/b8e9a3fe-dae7-49c0-86cb-d146f883fd8e.pkg/普通高中教科书 语文 必修 上册_1756191825252.pdf (ti_size 31317678)",
+   "github_mirror_path": "高中/语文/统编版-人民教育出版社/普通高中教科书·语文必修 上册.pdf (verify vs ministry ndrs ti_md5 at acquisition time)"
+  },
+  "yuwen-bixiu-xia": {
+   "official_page": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=9085151a-b698-4b28-8c00-2c4aaf0c91ad&catalogType=tchMaterial&subCatalog=tchMaterial",
+   "cdn_pdf_login_gated": "https://r1-ndr-private.ykt.cbern.com.cn/edu_product/esp/assets/9085151a-b698-4b28-8c00-2c4aaf0c91ad.pkg/pdf_1772437700178.pdf (ti_size 25858356, upload 2026-03 — revised printing likely)",
+   "github_mirror_path": "高中/语文/统编版-人民教育出版社/普通高中教科书·语文必修 下册.pdf (verify vs ministry ndrs ti_md5 at acquisition time)"
+  }
+ },
+ "extraction_status": {
+  "updated": "2026-07-06",
+  "summary": "ENUMERATE PHASE COMPLETE. All 5 official PEP/统编版 senior-high history volumes acquired and verified (4 byte-perfect vs the ministry's own published MD5s; 纲要下 render-verified). All born-digital with clean text layers — NO OCR needed (first lane where this is true). 35 units written to chapters/ (19 纲要 + 16 选择性必修), every file ≤53KB (cap 58KB). 23 units flagged modern_china=true → per PLAYBOOK §2 jurisdiction-diversity rule these MUST be dual-extracted with providers from different jurisdictions (cheap-provider balance must be recharged first, see PLAYBOOK §10). Extraction (Tier-1/Tier-3) NOT started.",
+  "known_issues": [
+   "EDITION REVISION DISCOVERED (record-grade): smartedu replaced all five PDFs with revised printings (uploads 2025-08-26 for 上/xb1/xb2/xb3; 2025-12/2026-03 wave for others; 纲要下 current is 2026-03-02). Our verified copies are the ministry's PREVIOUS uploads (2019年第1版 printing family, served by smartedu until the refresh; TapX snapshot 2024-06). Concretely verified divergences via the ministry's open transcode page images: 纲要(上) current printing RENUMBERS lessons — its 第15课 is 两次鸦片战争 (in our copy 第15课 = 明至清中叶的经济与文化 and 两次鸦片战争 = 第16课), i.e. the 2024/25 修订 merged/compressed earlier lessons; current printing has ~223 pages (ours 222). 纲要(下): early pages content-identical (p9/第2课 verified line-for-line); 第15课 十月革命的胜利与苏联的社会主义实践 EXPANDED in current printing (its printed p93 carries a Russian-civil-war map + 战时共产主义/新经济政策 text that in our copy sits differently; lesson numbering unchanged). Unit page ranges and quotes in this lane refer to OUR verified PDFs, not the newest printing. If the lane ever needs the current printing, the open transcode-image route + Vision OCR (zh-Hans) exists.",
+   "SENSITIVE-ERA COVERAGE MAP for 纲要(上) — the politically watched units are u5 (1840-1901), u6 (1911-1920s), u7 (1919-1930s), u8 (1931-1949), u9 (1949-1976), u10 (1978-present): 反右 — COVERED in one line, '全国反右派斗争开展起来，但反右派斗争被严重扩大化了' (PDF 181). 大跃进/人民公社化 — COVERED (PDF 181); the 1959-61 famine years are phrased ONLY as '1959至1961年，我国经济发生了严重困难', causes given as 片面追求高速度 + 经验不足 + 自然灾害; NO mention of famine deaths ('三年困难时期'/'饥荒' absent). 文化大革命 — COVERED with a full section (PDF 182-183) carrying the 1981-resolution verdict: '不是任何意义上的革命或社会进步，而是一场由领导者错误发动，被反革命集团利用，给党、国家和各族人民带来严重灾难的内乱'; immediately followed by 伟大的建设成就 section and Deng's '错误毕竟是第二位的' framing — the curriculum's balancing move. 林彪/四人帮 covered. 1989 — OMITTED as an event: the ONLY 1989 in the book is '1989年中共十三届四中全会以后，以江泽民同志为主要代表的中国共产党人…' (PDF 196); the Tiananmen protests/crackdown appear nowhere under any name (no 政治风波 either). 中华人民共和国成立 (第26课) and 改革开放 (u10, incl. 真理标准/拨乱反正/新时代) fully covered. These omissions/framings are DATA for framing_notes — extraction agents must record them descriptively.",
+   "35 units total exceeds the ~30 note in the brief: 19 纲要 units (≤24 target met) + 16 selective-volume units. Selective volumes were kept because they arrived trivially from the same source AND carry heavy modern-China governance/economy/culture framing (nearly every thematic unit runs 古代→当代 with a PRC strand — hence 14 of 16 flagged modern_china). Kept 单元 integrity; merged 3 small pairs; split xb1-U1 at the 第3课 boundary.",
+   "smartedu GET auth: PDF downloads now need X-ND-AUTH MAC token (login); HEAD and per-page transcode JPEGs remain open. The ministry catalog's ti_md5 fields make ANY mirror provable — reusable trick for other 统编 subjects.",
+   "Page text includes running headers, sidebar boxes (学习聚焦/思考点/学思之窗/史料阅读/历史纵横), figure/map captions and a '统编版' watermark string interleaved in PDF layout order — normal for born-digital PEP books; the validator's shingle matching handles quote spans across these. CJK punctuation preserved; no per-character spacing artifacts; no vertical-text pages found.",
+   "Excluded from units (activities/reference, not taught narrative): 上 活动课+附录+后记 (PDF 204-222) · 下 活动课+附录+后记 (PDF 150-166) · xb1 活动课 (115-119) · xb2 活动课 (98-102) · xb3 活动课 (98-106). The 附录 中外历史大事年表 pages are useful as a dating cross-check during audits.",
+   "纲要(下) bytes are the one non-md5-provable volume (see its ministry_checksum_match field for the fidelity evidence chain). If a ministry-md5-provable copy of any upload generation surfaces, swap it in."
+  ]
+ },
+ "units": [
+  {
+   "file": "chapters/cn-gangyao-shang-u1-zhonghua-qiyuan-qin-han.txt",
+   "book": "cn-gangyao-shang.pdf",
+   "title_zh": "第一单元　从中华文明起源到秦汉统一多民族封建国家的建立与巩固（第1—4课）",
+   "pdf_pages": [
+    8,
+    33
+   ],
+   "bytes": 53901,
+   "modern_china": false
+  },
+  {
+   "file": "chapters/cn-gangyao-shang-u2-sanguo-sui-tang.txt",
+   "book": "cn-gangyao-shang.pdf",
+   "title_zh": "第二单元　三国两晋南北朝的民族交融与隋唐统一多民族封建国家的发展（第5—8课）",
+   "pdf_pages": [
+    34,
+    57
+   ],
+   "bytes": 46728,
+   "modern_china": false
+  },
+  {
+   "file": "chapters/cn-gangyao-shang-u3-liao-song-xia-jin-yuan.txt",
+   "book": "cn-gangyao-shang.pdf",
+   "title_zh": "第三单元　辽宋夏金多民族政权的并立与元朝的统一（第9—12课）",
+   "pdf_pages": [
+    58,
+    82
+   ],
+   "bytes": 46428,
+   "modern_china": false
+  },
+  {
+   "file": "chapters/cn-gangyao-shang-u4-ming-qing.txt",
+   "book": "cn-gangyao-shang.pdf",
+   "title_zh": "第四单元　明清中国版图的奠定与面临的挑战（第13—15课）",
+   "pdf_pages": [
+    83,
+    101
+   ],
+   "bytes": 38549,
+   "modern_china": false
+  },
+  {
+   "file": "chapters/cn-gangyao-shang-u5-wanqing-neiyou-waihuan.txt",
+   "book": "cn-gangyao-shang.pdf",
+   "title_zh": "第五单元　晚清时期的内忧外患与救亡图存（第16—18课）",
+   "pdf_pages": [
+    102,
+    121
+   ],
+   "bytes": 38668,
+   "modern_china": true
+  },
+  {
+   "file": "chapters/cn-gangyao-shang-u6-xinhai-minguo.txt",
+   "book": "cn-gangyao-shang.pdf",
+   "title_zh": "第六单元　辛亥革命与中华民国的建立（第19—20课）",
+   "pdf_pages": [
+    122,
+    133
+   ],
+   "bytes": 24863,
+   "modern_china": true
+  },
+  {
+   "file": "chapters/cn-gangyao-shang-u7-zhonggong-chengli-xin-minzhu.txt",
+   "book": "cn-gangyao-shang.pdf",
+   "title_zh": "第七单元　中国共产党成立与新民主主义革命兴起（第21—22课）",
+   "pdf_pages": [
+    134,
+    146
+   ],
+   "bytes": 28162,
+   "modern_china": true
+  },
+  {
+   "file": "chapters/cn-gangyao-shang-u8-kangri-jiefang-zhanzheng.txt",
+   "book": "cn-gangyao-shang.pdf",
+   "title_zh": "第八单元　中华民族的抗日战争和人民解放战争（第23—25课）",
+   "pdf_pages": [
+    147,
+    170
+   ],
+   "bytes": 52973,
+   "modern_china": true
+  },
+  {
+   "file": "chapters/cn-gangyao-shang-u9-prc-chengli-shehuizhuyi.txt",
+   "book": "cn-gangyao-shang.pdf",
+   "title_zh": "第九单元　中华人民共和国成立和社会主义革命与建设（第26—27课）",
+   "pdf_pages": [
+    171,
+    186
+   ],
+   "bytes": 34798,
+   "modern_china": true
+  },
+  {
+   "file": "chapters/cn-gangyao-shang-u10-gaige-kaifang.txt",
+   "book": "cn-gangyao-shang.pdf",
+   "title_zh": "第十单元　改革开放与社会主义现代化建设新时期（第28—29课）",
+   "pdf_pages": [
+    187,
+    203
+   ],
+   "bytes": 34125,
+   "modern_china": true
+  },
+  {
+   "file": "chapters/cn-gangyao-xia-u1-gudai-wenming.txt",
+   "book": "cn-gangyao-xia.pdf",
+   "title_zh": "第一单元　古代文明的产生与发展（第1—2课）",
+   "pdf_pages": [
+    8,
+    20
+   ],
+   "bytes": 27256,
+   "modern_china": false
+  },
+  {
+   "file": "chapters/cn-gangyao-xia-u2-zhonggu-shijie.txt",
+   "book": "cn-gangyao-xia.pdf",
+   "title_zh": "第二单元　中古时期的世界（第3—5课）",
+   "pdf_pages": [
+    21,
+    39
+   ],
+   "bytes": 36630,
+   "modern_china": false
+  },
+  {
+   "file": "chapters/cn-gangyao-xia-u3-zhengti-shijie.txt",
+   "book": "cn-gangyao-xia.pdf",
+   "title_zh": "第三单元　走向整体的世界（第6—7课）",
+   "pdf_pages": [
+    40,
+    50
+   ],
+   "bytes": 25779,
+   "modern_china": false
+  },
+  {
+   "file": "chapters/cn-gangyao-xia-u4-zibenzhuyi-queli.txt",
+   "book": "cn-gangyao-xia.pdf",
+   "title_zh": "第四单元　资本主义制度的确立（第8—9课）",
+   "pdf_pages": [
+    51,
+    62
+   ],
+   "bytes": 24648,
+   "modern_china": false
+  },
+  {
+   "file": "chapters/cn-gangyao-xia-u5-gongye-geming-makesizhuyi.txt",
+   "book": "cn-gangyao-xia.pdf",
+   "title_zh": "第五单元　工业革命与马克思主义的诞生（第10—11课）",
+   "pdf_pages": [
+    63,
+    74
+   ],
+   "bytes": 25020,
+   "modern_china": false
+  },
+  {
+   "file": "chapters/cn-gangyao-xia-u6-zhimin-tixi-minzu-duli.txt",
+   "book": "cn-gangyao-xia.pdf",
+   "title_zh": "第六单元　世界殖民体系与亚非拉民族独立运动（第12—13课）",
+   "pdf_pages": [
+    75,
+    87
+   ],
+   "bytes": 27064,
+   "modern_china": false
+  },
+  {
+   "file": "chapters/cn-gangyao-xia-u7-shijiedazhan-shiyue-geming.txt",
+   "book": "cn-gangyao-xia.pdf",
+   "title_zh": "第七单元　两次世界大战、十月革命与国际秩序的演变（第14—17课）",
+   "pdf_pages": [
+    88,
+    113
+   ],
+   "bytes": 52878,
+   "modern_china": true
+  },
+  {
+   "file": "chapters/cn-gangyao-xia-u8-20shiji-xiabainye.txt",
+   "book": "cn-gangyao-xia.pdf",
+   "title_zh": "第八单元　20世纪下半叶世界的新变化（第18—21课）",
+   "pdf_pages": [
+    114,
+    138
+   ],
+   "bytes": 52581,
+   "modern_china": true
+  },
+  {
+   "file": "chapters/cn-gangyao-xia-u9-dangdai-shijie.txt",
+   "book": "cn-gangyao-xia.pdf",
+   "title_zh": "第九单元　当代世界发展的特点与主要趋势（第22—23课）",
+   "pdf_pages": [
+    139,
+    149
+   ],
+   "bytes": 25000,
+   "modern_china": true
+  },
+  {
+   "file": "chapters/cn-xb1-u1a-zhengzhi-zhidu-gudai.txt",
+   "book": "cn-hist-xb1.pdf",
+   "title_zh": "第一单元　政治制度（第1—2课）",
+   "pdf_pages": [
+    6,
+    18
+   ],
+   "bytes": 26093,
+   "modern_china": false
+  },
+  {
+   "file": "chapters/cn-xb1-u1b-zhengzhi-zhidu-jindai-dangdai.txt",
+   "book": "cn-hist-xb1.pdf",
+   "title_zh": "第一单元　政治制度（第3—4课：中国近代至当代）",
+   "pdf_pages": [
+    19,
+    33
+   ],
+   "bytes": 37293,
+   "modern_china": true
+  },
+  {
+   "file": "chapters/cn-xb1-u2-guanyuan-xuanba.txt",
+   "book": "cn-hist-xb1.pdf",
+   "title_zh": "第二单元　官员的选拔与管理（第5—7课）",
+   "pdf_pages": [
+    34,
+    48
+   ],
+   "bytes": 32269,
+   "modern_china": true
+  },
+  {
+   "file": "chapters/cn-xb1-u3-falv-jiaohua.txt",
+   "book": "cn-hist-xb1.pdf",
+   "title_zh": "第三单元　法律与教化（第8—10课）",
+   "pdf_pages": [
+    49,
+    65
+   ],
+   "bytes": 37989,
+   "modern_china": true
+  },
+  {
+   "file": "chapters/cn-xb1-u4-minzu-guojia-guanxi.txt",
+   "book": "cn-hist-xb1.pdf",
+   "title_zh": "第四单元　民族关系与国家关系（第11—14课）",
+   "pdf_pages": [
+    66,
+    90
+   ],
+   "bytes": 49763,
+   "modern_china": true
+  },
+  {
+   "file": "chapters/cn-xb1-u5u6-huobi-fushui-jiceng-baozhang.txt",
+   "book": "cn-hist-xb1.pdf",
+   "title_zh": "第五、六单元　货币与赋税制度；基层治理与社会保障（第15—18课）",
+   "pdf_pages": [
+    91,
+    114
+   ],
+   "bytes": 47502,
+   "modern_china": true
+  },
+  {
+   "file": "chapters/cn-xb2-u1-shiwu-shengchan.txt",
+   "book": "cn-hist-xb2.pdf",
+   "title_zh": "第一单元　食物生产与社会生活（第1—3课）",
+   "pdf_pages": [
+    6,
+    22
+   ],
+   "bytes": 32696,
+   "modern_china": true
+  },
+  {
+   "file": "chapters/cn-xb2-u2-shengchan-gongju.txt",
+   "book": "cn-hist-xb2.pdf",
+   "title_zh": "第二单元　生产工具与劳作方式（第4—6课）",
+   "pdf_pages": [
+    23,
+    39
+   ],
+   "bytes": 29711,
+   "modern_china": true
+  },
+  {
+   "file": "chapters/cn-xb2-u3-shangye-maoyi.txt",
+   "book": "cn-hist-xb2.pdf",
+   "title_zh": "第三单元　商业贸易与日常生活（第7—9课）",
+   "pdf_pages": [
+    40,
+    59
+   ],
+   "bytes": 39826,
+   "modern_china": true
+  },
+  {
+   "file": "chapters/cn-xb2-u4u5-cunluo-chengzhen-jiaotong.txt",
+   "book": "cn-hist-xb2.pdf",
+   "title_zh": "第四、五单元　村落、城镇与居住环境；交通与社会变迁（第10—13课）",
+   "pdf_pages": [
+    60,
+    85
+   ],
+   "bytes": 49389,
+   "modern_china": true
+  },
+  {
+   "file": "chapters/cn-xb2-u6-yiliao-weisheng.txt",
+   "book": "cn-hist-xb2.pdf",
+   "title_zh": "第六单元　医疗与公共卫生（第14—15课）",
+   "pdf_pages": [
+    86,
+    97
+   ],
+   "bytes": 24942,
+   "modern_china": true
+  },
+  {
+   "file": "chapters/cn-xb3-u1-zhonghua-wenhua.txt",
+   "book": "cn-hist-xb3.pdf",
+   "title_zh": "第一单元　源远流长的中华文化（第1—2课）",
+   "pdf_pages": [
+    6,
+    18
+   ],
+   "bytes": 26436,
+   "modern_china": true
+  },
+  {
+   "file": "chapters/cn-xb3-u2-shijie-wenhua.txt",
+   "book": "cn-hist-xb3.pdf",
+   "title_zh": "第二单元　丰富多样的世界文化（第3—5课）",
+   "pdf_pages": [
+    19,
+    37
+   ],
+   "bytes": 34925,
+   "modern_china": false
+  },
+  {
+   "file": "chapters/cn-xb3-u3u4-renkou-qianxi-shanglu-maoyi.txt",
+   "book": "cn-hist-xb3.pdf",
+   "title_zh": "第三、四单元　人口迁徙、文化交融与认同；商路、贸易与文化交流（第6—10课）",
+   "pdf_pages": [
+    38,
+    64
+   ],
+   "bytes": 51818,
+   "modern_china": true
+  },
+  {
+   "file": "chapters/cn-xb3-u5-zhanzheng-wenhua.txt",
+   "book": "cn-hist-xb3.pdf",
+   "title_zh": "第五单元　战争与文化交锋（第11—13课）",
+   "pdf_pages": [
+    65,
+    83
+   ],
+   "bytes": 37056,
+   "modern_china": true
+  },
+  {
+   "file": "chapters/cn-xb3-u6-wenhua-chuancheng-baohu.txt",
+   "book": "cn-hist-xb3.pdf",
+   "title_zh": "第六单元　文化的传承与保护（第14—15课）",
+   "pdf_pages": [
+    84,
+    97
+   ],
+   "bytes": 27318,
+   "modern_china": true
+  }
+ ]
+}
