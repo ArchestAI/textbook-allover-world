@@ -92,7 +92,10 @@ For each textbook/curriculum, an extraction pipeline (LLM-assisted, human-checka
 - [x] Density upgrade for 1,000 events (2026-07-06): zoom to any year range (era chips,
   drag-brush, ⌘-scroll, `#y=` deep links), density-adaptive labels/dots per view,
   deep-time shelf (−6M yrs visible), data-derived scale bounds so nothing clamps off
-  the edges. Next in Phase 4: "one event, N tellings" pages.
+  the edges.
+- [x] "One event, N tellings" pages (2026-07-06): `viz/tellings.html` — thread index +
+  full side-by-side reading pages per alignment key, grouped by country, quotes as
+  centerpieces (RTL-safe), cross-linked with the timeline both ways.
 
 ## Repo layout
 ```

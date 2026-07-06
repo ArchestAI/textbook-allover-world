@@ -54,6 +54,9 @@
   }
   .epigraph p { font-size: 18.5px; font-style: italic; color: var(--gold); max-width: 880px; line-height: 1.75; }
   .epigraph p .plain { color: var(--ink-dim); font-style: italic; }
+  .epi-link { color: var(--gold); font-style: normal; font-size: 14px; text-decoration: none; border-bottom: 1px dotted var(--gold); white-space: nowrap; }
+  header .sub2 { margin-top: 8px; font-size: 13.5px; letter-spacing: .08em; }
+  header .sub2 a { color: var(--gold); text-decoration: none; border-bottom: 1px dotted var(--gold); padding-bottom: 1px; }
 
   .eras { display: flex; flex-wrap: wrap; gap: 6px 26px; justify-content: center; padding: 0 0 10px; }
   .era {
@@ -100,7 +103,7 @@
   .d-rule { border: 0; border-top: 1px solid var(--line); margin: 8px 0 34px; }
   .d-country { font-size: 13px; letter-spacing: .2em; text-transform: uppercase; }
   .d-title { font-size: 30px; font-weight: 400; margin-top: 6px; }
-  .d-local { color: var(--ink-faint); font-size: 17px; margin-left: 12px; }
+  .d-local { color: var(--ink-faint); font-size: 17px; margin-left: 12px; display: inline-block; }
   .d-date { color: var(--gold); margin-top: 2px; font-size: 15px; }
   .d-summary { margin-top: 18px; font-size: 17px; max-width: 760px; }
   .d-quote { margin: 26px 0 6px; padding-left: 22px; border-left: 2px solid var(--gold); max-width: 720px; }
@@ -137,6 +140,7 @@
 <header class="wrap">
   <h1>One <span class="accent">Earth</span></h1>
   <div class="sub">What we teach our children — the events, and the spirits inside them</div>
+  <div class="sub2"><a href="tellings.html">one event, many tellings — read the threads →</a></div>
   <div class="countries" id="countryline"></div>
 </header>
 
@@ -530,7 +534,9 @@
       const all = placed.filter(p => matches(p.e));
       const hidden = all.length - inViewPts.length;
       if (active.note) {
-        epi.textContent = active.note + (hidden > 0 ? ` — ${hidden} of its tellings lie outside this view.` : '');
+        const escNote = active.note.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+        epi.innerHTML = escNote + (hidden > 0 ? ` — ${hidden} of its tellings lie outside this view.` : '')
+          + ` <a class="epi-link" href="tellings.html#k=${encodeURIComponent(active.key)}">read the tellings →</a>`;
         epi.className = '';
       } else {
         const n = all.length, c = new Set(all.map(p => p.e.country)).size;
@@ -663,11 +669,11 @@
     const c = cinfo[e.country];
     let html = `<hr class="d-rule">
       <div class="d-country" style="color:${c.color}">${c.name} · ${e.subject.replace(/-/g, ' ')}</div>
-      <div class="d-title">${e.title.en}${e.title.local ? `<span class="d-local">${e.title.local}</span>` : ''}</div>
+      <div class="d-title">${e.title.en}${e.title.local ? `<span class="d-local" dir="auto">${e.title.local}</span>` : ''}</div>
       <div class="d-date">${e.date.display || fmtYear(e.date.start)}</div>
       <p class="d-summary">${e.summary_as_taught}</p>`;
     if (e.quote) {
-      html += `<div class="d-quote"><div class="q-orig">${e.quote.text}</div>`;
+      html += `<div class="d-quote"><div class="q-orig" dir="auto">${e.quote.text}</div>`;
       if (e.quote.translation_en) html += `<div class="q-tr">${e.quote.translation_en}</div>`;
       if (e.quote.locator) html += `<div class="q-loc">${e.quote.locator}</div>`;
       html += `</div>`;
@@ -686,7 +692,7 @@
       const others = events.filter(o => o.id !== e.id && keysOf(o).includes(gk));
       if (others.length) {
         html += `<div class="d-align"><h3>${keyInfo && keyInfo.kind === 'spirit' ? 'The same spirit, in another book' : 'The same moment, in another book'}</h3>`;
-        if (keyInfo) html += `<p class="align-note">${keyInfo.note}</p>`;
+        if (keyInfo) html += `<p class="align-note">${keyInfo.note} <a class="epi-link" href="tellings.html#k=${encodeURIComponent(gk)}">read all ${others.length + 1} tellings side by side →</a></p>`;
         html += `<div class="align-grid">` + others.map(o => {
           const oc = cinfo[o.country];
           return `<div class="align-card" style="border-top-color:${oc.color}" data-id="${o.id}">

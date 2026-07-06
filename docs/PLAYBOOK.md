@@ -152,6 +152,10 @@ The viz reads `viz/data.js` (file://-safe, no server). Deep-link hashes (combina
 `#t=uprooted` lights a theme; `#y=1900,2022` zooms to a year range (also reachable in the UI
 via era chips, drag-brush, ⌘/Ctrl-scroll; double-click or Esc resets). For screenshots,
 `--window-size=1440,1750` captures all 7 lanes; add `#y=` to verify zoomed density.
+**`viz/tellings.html`** is the reading companion: no hash → index of all threads;
+`#k=<align-key>` → the full "one event, N tellings" page (tellings grouped by country,
+quotes as centerpieces, RTL-safe). Registry `note` fields are **reader-facing prose** —
+keep maintainer bookkeeping out of them (cross-links already live in `alignment.also`).
 
 **Source text extraction** (pypdf installed in user site-packages):
 ```python
@@ -290,8 +294,10 @@ dot size/opacity, slot dodge recompute per view), a deep-time shelf (Lucy → G�
 Tepe now visible), rectangle-based label collision, and scale bounds derived from
 the data so future events can't fall off the edges (see FIELD-NOTES 2026-07-06).
 
-Next, by payoff: (1) "one event, N tellings" pages — constantinople, chaldiran,
-atomic-bombings and greco-persian threads are ready-made; (2) Phase 4½ taste quiz;
-(3) next countries (Egypt, then China — China's modern chapters MUST use the §2
-jurisdiction-diversity rule); (4) Phase 1b museums; (5) the open-sourcing pass
-(docs/OPEN-SOURCING.md, 2-4 sessions).
+"One event, N tellings" pages landed the same day: `viz/tellings.html` (thread index +
+per-key reading pages, linked from the timeline's epigraph/detail/header); registry
+notes scrubbed to reader-facing prose.
+
+Next, by payoff: (1) Phase 4½ taste quiz; (2) next countries (Egypt, then China —
+China's modern chapters MUST use the §2 jurisdiction-diversity rule); (3) Phase 1b
+museums; (4) the open-sourcing pass (docs/OPEN-SOURCING.md, 2-4 sessions).

@@ -45347,7 +45347,7 @@ window.WORLD = {
    "kind": "event",
    "wikidata": "Q170314",
    "title": "Conquest of the Aztec Empire, 1519–21",
-   "note": "Mexico: catastrophe + birth of mestizo nation, Cuauhtémoc the hero. Spain (tier 2, pending): expansion narrative. Side-by-side pending Spanish extraction."
+   "note": "Mexico: catastrophe + birth of mestizo nation, Cuauhtémoc the hero. The Spanish telling — an expansion narrative — will join when Spain's textbooks are extracted."
   },
   {
    "key": "harappan-civilisation",
@@ -45422,7 +45422,7 @@ window.WORLD = {
    "kind": "event",
    "wikidata": "Q488",
    "title": "Hiroshima and Nagasaki, 1945",
-   "note": "Five countries pause at the same moment: Greece, Turkey, Ethiopia and Mexico teach the bomb from afar — and at the center, Japan's own telling: defeat, Hiroshima and Nagasaki, and what was rebuilt from it. The same fire, seen from five distances. Members usually also=[wwii]."
+   "note": "Five countries pause at the same moment: Greece, Turkey, Ethiopia and Mexico teach the bomb from afar — and at the center, Japan's own telling: defeat, Hiroshima and Nagasaki, and what was rebuilt from it. The same fire, seen from five distances."
   },
   {
    "key": "crusades",
@@ -45436,14 +45436,14 @@ window.WORLD = {
    "kind": "event",
    "wikidata": "Q182062",
    "title": "The Greek War of Independence, 1821",
-   "note": "Greece teaches its birth through martyrs (Chios, Messolonghi); Turkey teaches the same years as the 'Yunan isyanı' — a rebellion that dismembered an order. A nation's birthday and a neighbor's wound, side by side. Members usually also=[national-liberation]."
+   "note": "Greece teaches its birth through martyrs (Chios, Messolonghi); Turkey teaches the same years as the 'Yunan isyanı' — a rebellion that dismembered an order. A nation's birthday and a neighbor's wound, side by side."
   },
   {
    "key": "greco-persian-wars",
    "kind": "event",
    "wikidata": "Q76026",
    "title": "The Greco-Persian Wars, 499–449 BCE",
-   "note": "Greece teaches Thermopylae and Salamis as the birth of freedom's defense; Iran's textbooks teach the Achaemenid world the Greeks were resisting — the empire as order, not menace. The founding story of 'East vs West', finally told from both shores. Both landed 2026-07: GR Delian-League arc ↔ IR 'Wars of Iran and Greece' (494–479 by the book's own timeline)."
+   "note": "Greece teaches Thermopylae and Salamis as the birth of freedom's defense; Iran's textbooks teach the Achaemenid world the Greeks were resisting — the empire as order, not menace. The founding story of 'East vs West', finally told from both shores — Greece's Delian-League arc beside Iran's 'Wars of Iran and Greece' (494–479 by the book's own timeline)."
   },
   {
    "key": "rise-of-islam",
@@ -45499,7 +45499,7 @@ window.WORLD = {
    "kind": "event",
    "wikidata": "Q4818171",
    "title": "The Iranian Constitutional Revolution, 1905–1911",
-   "note": "Iran teaches Mashruteh as its own arc of awakening — protests, a parliament won, bombarded, and won back, with martyrs on both sides of the constitutional question. Kin to young-turk-revolution (1908); future partners: Russia 1905, China 1911."
+   "note": "Iran teaches Mashruteh as its own arc of awakening — protests, a parliament won, bombarded, and won back, with martyrs on both sides of the constitutional question. Kin to the Young Turk Revolution of 1908; Russia's 1905 and China's 1911 will join it when those lanes land."
   },
   {
    "key": "iran-iraq-war",
@@ -45512,7 +45512,7 @@ window.WORLD = {
    "key": "resource-sovereignty",
    "kind": "spirit",
    "title": "Taking back the land's wealth from foreign hands",
-   "note": "Mexico 1938: Cárdenas and the expropiación petrolera. Iran 1951: Mosaddegh and melli shodan-e naft, defended at 30 Tir. Two continents, one reclaimed underground, the same sovereign pride. Also a theme key (schema/themes.md) since 2026-07-06."
+   "note": "Mexico 1938: Cárdenas and the expropiación petrolera. Iran 1951: Mosaddegh and melli shodan-e naft, defended at 30 Tir. Two continents, one reclaimed underground, the same sovereign pride."
   }
  ]
 };
