@@ -63,6 +63,17 @@ the other is strong.
   **Content-filters some topics** (refused a WWII unit) — a real per-country consideration.
 - Keys live in `keeees.ke` (gitignored). Script reads `DEEPSEEK_API_KEY` / `KIMI_API_KEY`.
 - `set -a; source keeees.ke; set +a` before any run.
+- **Jurisdiction-diversity rule** (added 2026-07-06): a refusal is a *loud* failure — caught
+  instantly, unit re-routed (recorded filter events so far: 1, kimi, a WWII unit). The real
+  risk is *silent event-selection bias*: the drafter chooses which 3-6 passages become
+  events, and a model whose home jurisdiction is an actor in the chapter could quietly
+  under-surface a paragraph. Rule: for such units (modern China, and any chapter where the
+  provider's government is a party), draft with a provider from a **different jurisdiction**
+  — the driver is provider-agnostic (`--provider custom` + `LLM_BASE_URL`/`LLM_MODEL`/
+  `LLM_API_KEY`, any OpenAI-compatible API; Haiku/Mistral/Llama-host class all work).
+  For the China lane: **dual-extract** sensitive units with two providers from different
+  jurisdictions and diff the event coverage; disagreements go to Tier-3. The verbatim-quote
+  gate + Claude audit already block silent *rewriting*; this rule closes silent *omission*.
 
 ---
 
