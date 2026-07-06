@@ -262,21 +262,28 @@ viz/       index.html (reads data.js) · data.js (generated — never hand-edit)
 
 ---
 
-## 10. Status & next (updated 2026-07-02)
+## 10. Status & next (updated 2026-07-06)
 
-**All six lanes are real.** India (NCERT XII) · Greece (Γ΄ Λυκείου + 1821) · Turkey (4 MEB
-books) · Ethiopia (History 9-12) · Mexico (5 Telebachillerato books incl. the first
-literature corpus) · **Japan (four-layer free-source lane: NHK broadcast-course essays ×80
-lessons via Wayback, MEXT 解説, publisher 趣意書 + 詳説日本史 sample prose, 言語文化 canon
-with Aozora public-domain texts — see docs/sources-japan.md)**. ~730 events, ~99% verified;
-only 5 ancient-Greece samples remain (Α΄/Β΄ Λυκείου books pending).
-Alignment registry: 16 keys; the atomic-bombings thread now has all five distances including
-Japan at the center. Multi-key membership via `alignment.also`.
-**Japan upgrade path pending:** the user is buying + scanning real textbooks (詳説日本史,
-歴史総合, 言語文化) — when scans arrive, build an OCR ingestion step and extract the real
-books as first-class sources, superseding the proxy layers where they overlap.
+**Seven lanes. 1,000 events. Zero samples.** India (NCERT XII) · Greece (Α΄/Β΄/Γ΄ Λυκείου
++ 1821) · Turkey (4 MEB books) · Ethiopia (History 9-12) · Mexico (5 Telebachillerato
+books incl. the first literature corpus) · Japan (four-layer free-source lane — see
+docs/sources-japan.md) · **Iran (chap.sch.ir Tarikh 1-3, landed 2026-07-06; the RTL
+lessons live in §6 and FIELD-NOTES)**. Every event Tier-3 verified; the pilot is retired.
+Alignment registry: **27 keys** — new today: chaldiran-1514 (TR/IR), mongol-invasions
+(IR/TR/JP, incl. Japan's own two-course split), russian-revolution (GR/MX/JP/IR),
+renaissance + protestant-reformation (GR/IR/JP), fall-of-western-rome (GR/JP/IR),
+iranian-constitutional-revolution + iran-iraq-war (stubs with pending partners),
+resource-sovereignty (spirit, MX/IR). fall-of-constantinople now has four tellings;
+greco-persian-wars has both shores. Theme vocabulary: 28 (`resource-sovereignty`
+promoted per §7). Git repo local since 2026-07-06 (born clean); companion docs
+MODEL-REQUIREMENTS / OPEN-SOURCING / FIELD-NOTES + a SessionStart capture hook.
+**Pending:** Japan textbook-scan upgrade (user buying/scanning 詳説日本史, 歴史総合,
+言語文化 → OCR lane when scans arrive); Iran women-of-Mashruteh sidebar event
+(recorded in the IR manifest known-issues).
 
-Next, by payoff: (1) Japan textbook-scan upgrade (when user delivers); (2) viz density
-upgrade (zoom/era-filter — 730 events crowd the lanes); (3) deeper Phase 3 mining +
-side-by-side "one event, N tellings" pages; (4) Phase 4½ taste quiz; (5) next countries
-(Α΄/Β΄ Λυκείου for ancient Greece; then tier-A: Iran, Egypt, China); (6) Phase 1b museums.
+Next, by payoff: (1) viz density upgrade (zoom/era-filter — 1,000 events crowd the
+lanes and labels overlap); (2) "one event, N tellings" pages — constantinople,
+chaldiran, atomic-bombings and greco-persian threads are ready-made; (3) Phase 4½
+taste quiz; (4) next countries (Egypt, then China — China's modern chapters MUST use
+the §2 jurisdiction-diversity rule); (5) Phase 1b museums; (6) the open-sourcing pass
+(docs/OPEN-SOURCING.md, 2-4 sessions).

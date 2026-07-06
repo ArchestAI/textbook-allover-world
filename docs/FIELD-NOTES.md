@@ -32,6 +32,16 @@
   proven by held-out eval (`llm-extraction.md`). Also learned: our first eval was
   accidentally an answer-key test (gold exemplar in the prompt WAS the eval chapter) —
   **always hold out.**
+- **2026-07-06 · verbatim-but-misattributed.** From the Iran tarikh3 audit: a draft quote
+  that IS in the source word-for-word — attached to the wrong event (Khomeini's 1964
+  Capitulation speech pasted onto the 1963 15-Khordad uprising; the drafter
+  pattern-matched "fiery speech → arrest" across two separate episodes). Passes every
+  mechanical gate *by construction*; only meaning-level audit catches attribution.
+  Tier-3 duty now explicitly includes: does this quote belong to THIS event's episode?
+- **2026-07-06 · the BCE sign bug.** Solar-Hijri conversion made a cheap model emit
+  `-1980` for CE 1980 — the Iran–Iraq war placed 3,960 years early, beside Hammurabi.
+  Timeline poison, caught at audit. If it recurs: validator heuristic (a modern-history
+  book should never yield negative years).
 
 ## The validator (Tier 2)
 
@@ -49,6 +59,19 @@
   paying for retries: promote drafts with known-issues notes and give Tier-3 explicit
   QUOTE-REPAIR duty. Frontier verbatim copying is reliable across scripts; the drafting
   work is already paid for, so the tier split still holds (PLAYBOOK §6).
+- **2026-07-06 · the RTL family grew two members.** (a) *lam-alef inversion*: legacy
+  fonts render لا as ال corpus-wide (انقلاب→انقالب) — cosmetic and mappable → now
+  normalized in `_norm` (both orders collapse to alef+lam; regression 24 IR files +
+  gold, 0 problems). (b) *ZWNJ chunk-transposition*: text runs at half-space/footnote
+  boundaries emitted locally out of order — NOT mappable; route around garbled spans.
+  Three audit agents converged on the same diagnosis independently; one imported
+  `quote_in_text()` and tested every candidate quote programmatically instead of
+  eyeballing bidi text — **adopt that trick** for all future RTL quote repair.
+- **2026-07-06 · re-extraction after drafting = silent drift.** Several quotes failed
+  that the drafts' own `_note` never flagged: the source .txt was re-extracted (the
+  RTL-correct pass) AFTER drafting, changing the artifact landscape underneath the
+  flags. Rule: a source re-extraction invalidates draft-time flags — re-run
+  `--validate-only` against CURRENT source before auditing.
 
 ## Ops & harness
 
@@ -88,3 +111,14 @@
 - **Frontier intelligence is capex; cheap tokens are opex** (`MODEL-REQUIREMENTS.md`).
   Every T3 diagnosis becomes free T0 code forever; that one-way conversion is why a
   solo project can afford a 16-country corpus.
+- **2026-07-06 · the parallel that refused to align.** Iran's 2026 textbook teaches the
+  Tabas sandstorm as divine intervention; Japan's 2026 NHK course *never says 神風* —
+  its Mongol-invasion storms are plain 暴風雨 inside a pan-Asian story crediting Korean
+  and Vietnamese resistance. One curriculum sacralizes weather while the other quietly
+  de-sacralizes its own founding storm-myth. `providential-deliverance` stays a
+  one-country proposal — and the refusal is better data than the rhyme would have been.
+  (Corollary: the ≥2-country promotion rule works. It just said no.)
+- **2026-07-06 · convergent suggestions are a strong prior.** Two audit agents, unable
+  to see each other, both proposed `chaldiran-1514`. When isolated agents surface the
+  same key, register it. (Corpus milestone the same day: exactly **1,000 events**,
+  7 lanes, zero samples left.)

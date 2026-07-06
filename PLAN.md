@@ -10,9 +10,12 @@
 > rules, scripts, gotchas, consolidation checklist). This file is the roadmap; the playbook
 > is the how-to.
 >
-> **Status (2026-06):** 4 lanes complete & verified — India, Greece, Turkey, Ethiopia
-> (~449 events, ~429 verified). Japan + Mexico still samples. Live divergence pairs:
-> 1453 (GR/TR/ET), 1919-23 (TR/GR), Cyprus 1974 (TR/GR).
+> **Status (2026-07-06):** SEVEN lanes complete & verified — India, Greece, Turkey,
+> Ethiopia, Japan, Mexico, Iran. **1,000 events, all verified-real, zero samples left.**
+> 27 alignment keys + 28-theme vocabulary (`resource-sovereignty` promoted MX+IR).
+> Live divergence threads: 1453 (GR/TR/JP/IR) · Chaldiran 1514 (TR/IR) · Cyprus 1974
+> (TR/GR) · Greco-Persian wars (GR/IR, both shores) · the Mongol century (IR/TR/JP —
+> Japan disagreeing with itself across its two courses) · atomic bombings (5 lanes).
 
 ## Phases
 
