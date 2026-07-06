@@ -147,8 +147,11 @@ Then:
   --window-size=1440,1250 --screenshot=/tmp/v.png --virtual-time-budget=3500 \
   "file://$PWD/viz/index.html"            # add #e=<event-id> or #k=<align-key> to deep-link
 ```
-The viz reads `viz/data.js` (file://-safe, no server). Deep-link hashes: `#e=jp-wwii` opens an
-event; `#k=national-liberation` activates an alignment/spirit thread.
+The viz reads `viz/data.js` (file://-safe, no server). Deep-link hashes (combinable with `&`):
+`#e=jp-wwii` opens an event; `#k=national-liberation` activates an alignment/spirit thread;
+`#t=uprooted` lights a theme; `#y=1900,2022` zooms to a year range (also reachable in the UI
+via era chips, drag-brush, ⌘/Ctrl-scroll; double-click or Esc resets). For screenshots,
+`--window-size=1440,1750` captures all 7 lanes; add `#y=` to verify zoomed density.
 
 **Source text extraction** (pypdf installed in user site-packages):
 ```python
@@ -281,9 +284,14 @@ MODEL-REQUIREMENTS / OPEN-SOURCING / FIELD-NOTES + a SessionStart capture hook.
 言語文化 → OCR lane when scans arrive); Iran women-of-Mashruteh sidebar event
 (recorded in the IR manifest known-issues).
 
-Next, by payoff: (1) viz density upgrade (zoom/era-filter — 1,000 events crowd the
-lanes and labels overlap); (2) "one event, N tellings" pages — constantinople,
-chaldiran, atomic-bombings and greco-persian threads are ready-made; (3) Phase 4½
-taste quiz; (4) next countries (Egypt, then China — China's modern chapters MUST use
-the §2 jurisdiction-diversity rule); (5) Phase 1b museums; (6) the open-sourcing pass
+Viz density upgrade landed 2026-07-06: zoom to any year range (era chips ·
+drag-brush · ⌘-scroll · `#y=` deep links), density-adaptive relayout (label budget,
+dot size/opacity, slot dodge recompute per view), a deep-time shelf (Lucy → Göbekli
+Tepe now visible), rectangle-based label collision, and scale bounds derived from
+the data so future events can't fall off the edges (see FIELD-NOTES 2026-07-06).
+
+Next, by payoff: (1) "one event, N tellings" pages — constantinople, chaldiran,
+atomic-bombings and greco-persian threads are ready-made; (2) Phase 4½ taste quiz;
+(3) next countries (Egypt, then China — China's modern chapters MUST use the §2
+jurisdiction-diversity rule); (4) Phase 1b museums; (5) the open-sourcing pass
 (docs/OPEN-SOURCING.md, 2-4 sessions).

@@ -55,8 +55,18 @@
   .epigraph p { font-size: 18.5px; font-style: italic; color: var(--gold); max-width: 880px; line-height: 1.75; }
   .epigraph p .plain { color: var(--ink-dim); font-style: italic; }
 
+  .eras { display: flex; flex-wrap: wrap; gap: 6px 26px; justify-content: center; padding: 0 0 10px; }
+  .era {
+    background: none; border: none; cursor: pointer; font-family: var(--serif);
+    font-size: 12px; letter-spacing: .2em; text-transform: uppercase;
+    color: var(--ink-faint); padding: 2px 1px 5px; border-bottom: 1px solid transparent;
+    transition: color .25s ease, border-color .25s ease;
+  }
+  .era:hover { color: var(--ink); }
+  .era.active { color: var(--gold); border-bottom-color: var(--gold); }
+
   .stage { position: relative; overflow-x: auto; padding-bottom: 8px; }
-  svg { display: block; }
+  svg { display: block; user-select: none; -webkit-user-select: none; }
   text { font-family: var(--serif); }
 
   .lane-name { fill: var(--ink); font-size: 17px; letter-spacing: .06em; }
@@ -66,6 +76,7 @@
   .ev-dot { cursor: pointer; transition: opacity .25s ease; }
   .dim { opacity: .14; }
   .lit-dim { opacity: .25; }
+  .fade-layer { transition: opacity .22s ease; }
 
   #tooltip {
     position: fixed; pointer-events: none; z-index: 50; display: none;
@@ -75,6 +86,10 @@
   }
   #tooltip .tt-date { color: var(--gold); font-size: 12px; }
 
+  .viewinfo {
+    text-align: center; color: var(--gold); opacity: .8; font-style: italic;
+    font-size: 12.5px; letter-spacing: .06em; min-height: 22px; padding-top: 2px;
+  }
   .legend { text-align: center; color: var(--ink-faint); font-size: 12.5px; padding: 2px 0 30px; letter-spacing: .05em; }
   .legend .lg-gold { color: var(--gold); }
 
@@ -128,15 +143,17 @@
 <div class="wrap chips" id="chips"></div>
 <div class="epigraph" id="epigraph"><p class="plain" id="epi-text"></p></div>
 
+<div class="wrap eras" id="eras"></div>
 <div class="wrap stage" id="stage"></div>
-<div class="legend">● history &nbsp;&nbsp; ○ literature &nbsp;&nbsp; <span class="lg-gold">—</span> the same spirit, or the same moment, in another country’s book · larger = more central in the textbook · click anything</div>
+<div class="viewinfo" id="viewinfo"></div>
+<div class="legend">● history &nbsp; ○ literature &nbsp; <span class="lg-gold">—</span> the same spirit, or the same moment, in another country’s book · larger = more central · click anything · <span class="lg-gold">drag across the years to zoom</span> · double-click to see all time</div>
 
 <div id="detail"></div>
 <div id="tooltip"></div>
 
 <footer>
   <div class="one-earth">No one country · One earth</div>
-  <div>1,000 events from the real textbooks of 7 countries — India, Greece, Turkey, Ethiopia, Japan, Mexico, Iran — every one verified against its source · See PLAN.md</div>
+  <div id="footline"></div>
 </footer>
 
 <script src="data.js"></script>
@@ -149,29 +166,89 @@
   const byId = Object.fromEntries(events.map(e => [e.id, e]));
   const cinfo = Object.fromEntries(countries.map(c => [c.code, c]));
 
-  const DEFAULT_EPI = 'Hover an age. Click a story. Choose a <i>✦ spirit</i> above to see the same lesson taught on three continents.';
+  const DEFAULT_EPI = 'Hover an age. Click a story. Drag across the years to zoom in. Choose a <i>✦ spirit</i> above to see the same lesson taught across the earth.';
 
   document.getElementById('countryline').innerHTML =
     countries.map(c => `<b style="color:${c.color}">${c.name}</b> <span style="opacity:.55">${c.name_local}</span>`).join(' &nbsp;·&nbsp; ');
+  document.getElementById('footline').textContent =
+    `${events.length.toLocaleString('en-US')} events from the real textbooks of ${countries.length} countries — ` +
+    countries.map(c => c.name).join(', ') + ' — every one verified against its source · See PLAN.md';
 
-  /* ---------- time scale: piecewise linear, more room for recent centuries ---------- */
-  const SEGS = [[-2700, -820, 0.55], [-820, 0, 1.0], [0, 1000, 0.8], [1000, 1500, 0.7], [1500, 1800, 0.95], [1800, 1900, 0.75], [1900, 2012, 1.35]];
+  /* ---------- time scale ----------
+     Piecewise bands (hand-tuned density), including a compressed deep-time
+     shelf so prehistory (Lucy, Göbekli Tepe, Jōmon) is visible, not a smear
+     on the left edge. Zooming works in cumulative-band space, so relative
+     densities survive at every zoom level and inversion is exact. */
+  const SEGS = [
+    [-6100000, -100000, 0.12],
+    [-100000, -10000, 0.10],
+    [-10000, -2700, 0.16],
+    [-2700, -820, 0.50],
+    [-820, 0, 0.95],
+    [0, 1000, 0.80],
+    [1000, 1500, 0.70],
+    [1500, 1800, 0.95],
+    [1800, 1900, 0.78],
+    [1900, 2022, 1.40],
+  ];
+  {  // never let data fall off the scale — clamped events are silent omissions
+    const starts = events.map(e => e.date.start);
+    SEGS[0][0] = Math.min(SEGS[0][0], Math.min(...starts) - 100000);
+    SEGS[SEGS.length - 1][1] = Math.max(SEGS[SEGS.length - 1][1], Math.max(...starts) + 3);
+  }
   const totalW = SEGS.reduce((s, g) => s + g[2], 0);
-  const LANE_TOP = 60, LANE_H = 118;
-  const PAD_L = 150, PAD_R = 40, W = 1340, H = LANE_TOP + countries.length * LANE_H + 60;
-  const SPAN = W - PAD_L - PAD_R;
-  function X(year) {
+  const FULL = [SEGS[0][0], SEGS[SEGS.length - 1][1]];
+  function uOf(year) {              // year -> 0..1 across the full band space
     let acc = 0;
     for (const [a, b, w] of SEGS) {
-      if (year <= b) {
-        const t = (Math.max(year, a) - a) / (b - a);
-        return PAD_L + ((acc + t * w) / totalW) * SPAN;
-      }
+      if (year < a) return acc / totalW;
+      if (year <= b) return (acc + (year - a) / (b - a) * w) / totalW;
       acc += w;
     }
-    return PAD_L + SPAN;
+    return 1;
   }
-  const fmtYear = y => y < 0 ? Math.abs(y) + ' BCE' : '' + y;
+  function yearOf(u) {              // inverse of uOf
+    let t = Math.max(0, Math.min(1, u)) * totalW, acc = 0;
+    for (const [a, b, w] of SEGS) {
+      if (t <= acc + w) return a + (t - acc) / w * (b - a);
+      acc += w;
+    }
+    return FULL[1];
+  }
+
+  const LANE_TOP = 60, LANE_H = 126;
+  const PAD_L = 150, PAD_R = 40, W = 1340, H = LANE_TOP + countries.length * LANE_H + 60;
+  const SPAN = W - PAD_L - PAD_R;
+
+  let dom = FULL.slice();           // current visible year domain
+  let uDom = [0, 1];
+  const isFull = () => uDom[0] <= 0.0001 && uDom[1] >= 0.9999;
+  function X(year) { return PAD_L + (uOf(year) - uDom[0]) / (uDom[1] - uDom[0]) * SPAN; }
+  function Xinv(px) { return yearOf(uDom[0] + (px - PAD_L) / SPAN * (uDom[1] - uDom[0])); }
+
+  const fmtYear = y => {
+    const a = Math.abs(y);
+    if (y <= -1000000) return (a / 1000000).toFixed(a % 1000000 ? 1 : 0).replace(/\.0$/, '') + 'M yrs ago';
+    if (y <= -20000) return Math.round(a / 1000) + 'k yrs ago';
+    if (y < 0) return a.toLocaleString('en-US') + ' BCE';
+    return '' + Math.round(y);
+  };
+
+  const FULLTICKS = [-6000000, -2500, -500, 0, 300, 600, 900, 1200, 1500, 1700, 1800, 1850, 1900, 1950, 2000];
+  function ticksFor(a, b) {
+    if (isFull()) return FULLTICKS;
+    if (a <= -20000) {
+      let t = [-6000000, -3000000, -1000000, -10000, -5000, -3000].filter(v => v >= a && v <= b);
+      if (b > -2500) t = t.concat([-2000, -1000, 0, 500, 1000, 1500, 2000].filter(v => v <= b));
+      return t;
+    }
+    const span = b - a;
+    const steps = [1, 2, 4, 5, 10, 20, 25, 50, 100, 200, 250, 500, 1000, 2000];
+    const step = steps.find(s => span / s <= 11) || 5000;
+    const out = [];
+    for (let v = Math.ceil(a / step) * step; v <= b; v += step) out.push(v);
+    return out;
+  }
 
   /* ---------- build svg ---------- */
   const NS = 'http://www.w3.org/2000/svg';
@@ -179,6 +256,7 @@
   svg.setAttribute('viewBox', `0 0 ${W} ${H}`);
   svg.style.minWidth = '980px';
   svg.style.width = '100%';
+  svg.style.cursor = 'crosshair';
   document.getElementById('stage').appendChild(svg);
   const el = (name, attrs, parent) => {
     const n = document.createElementNS(NS, name);
@@ -187,15 +265,7 @@
     return n;
   };
 
-  // ticks
-  const TICKS = [-2600, -2000, -1500, -1000, -500, 0, 300, 600, 900, 1200, 1500, 1700, 1800, 1850, 1900, 1950, 2000];
-  const gTicks = el('g', {});
-  for (const t of TICKS) {
-    const x = X(t);
-    el('line', { x1: x, y1: LANE_TOP - 18, x2: x, y2: H - 36, stroke: 'var(--line)', 'stroke-width': 1 }, gTicks);
-    const lbl = el('text', { x: x, y: H - 18, 'text-anchor': 'middle', class: 'tick-label' }, gTicks);
-    lbl.textContent = fmtYear(t);
-  }
+  const gTicks = el('g', { class: 'fade-layer' });
 
   // lanes
   const LANE_ORDER = countries.map(c => c.code);
@@ -211,76 +281,41 @@
     l.textContent = cinfo[code].name_local;
   });
 
+  const gLinks = el('g', { class: 'fade-layer' });   // connection arcs, under dots
+  const gDots = el('g', {});
+  const gLabels = el('g', { class: 'fade-layer' });
+
   // meanwhile guide line
   const guide = el('line', { x1: 0, y1: LANE_TOP - 18, x2: 0, y2: H - 36, stroke: 'var(--gold)', 'stroke-width': 1, opacity: 0 });
   const guideLbl = el('text', { x: 0, y: LANE_TOP - 26, 'text-anchor': 'middle', fill: 'var(--gold)', 'font-size': 12, opacity: 0 });
 
-  /* ---------- connections layer (under dots) ---------- */
-  const gLinks = el('g', {});
+  // brush visuals
+  const brushRect = el('rect', { y: LANE_TOP - 18, height: H - 36 - (LANE_TOP - 18), fill: 'var(--gold)', 'fill-opacity': .08, stroke: 'var(--gold)', 'stroke-opacity': .55, 'stroke-width': 1, visibility: 'hidden' });
+  const brushLbl = el('text', { y: LANE_TOP - 26, 'text-anchor': 'middle', fill: 'var(--gold)', 'font-size': 12, visibility: 'hidden' });
 
-  /* ---------- place events with collision relief ---------- */
-  const SLOT_CYCLE = [0, 1, -1, 2, -2];
-  const placed = [];
-  for (const code of LANE_ORDER) {
-    const evs = events.filter(e => e.country === code).sort((a, b) => a.date.start - b.date.start);
-    const dense = evs.length > 14;
-    let lastX = -1e9, slotIdx = 0;
-    for (const e of evs) {
-      const x = X(e.date.start);
-      slotIdx = (x - lastX < 26) ? (slotIdx + 1) % SLOT_CYCLE.length : 0;
-      lastX = x;
-      placed.push({ e, x, y: laneY[code] + SLOT_CYCLE[slotIdx] * (dense ? 19 : 24), dense });
-    }
-  }
-  const pos = Object.fromEntries(placed.map(p => [p.e.id, p]));
+  /* ---------- density tiers ----------
+     tier by number of events in view in the lane:
+       0 calm  (≤18)   full-size dots, wide slots, label everything that fits
+       1 dense (≤70)   smaller dots, tighter slots, 22-label budget
+       2 packed (>70)  smallest dots, translucent fill so stacks read as texture */
+  const TIER_SLOTS = [[0, 1, -1, 2, -2], [0, 1, -1, 2, -2, 3, -3], [0, 1, -1, 2, -2, 3, -3]];
+  const TIER_SPACING = [24, 17, 13];
+  const TIER_RSCALE = [1, 0.72, 0.58];
+  const TIER_FILLOP = [1, 0.92, 0.8];
+  const TIER_LABELS = [999, 22, 12];
 
-  // label budget: in dense lanes only the most-emphasized events get permanent labels
-  const labelOk = {};
-  for (const code of LANE_ORDER) {
-    const lane = placed.filter(p => p.e.country === code);
-    lane.slice().sort((a, b) => (b.e.emphasis || 3) - (a.e.emphasis || 3))
-      .slice(0, lane.length > 14 ? 14 : lane.length)
-      .forEach(p => labelOk[p.e.id] = true);
-  }
-
-  // labels: alternate above/below per lane, 3 dodge levels per side
-  const laneState = {};
-  for (const p of placed) {
-    if (!labelOk[p.e.id]) continue;
-    const lane = p.e.country;
-    const st = laneState[lane] = laneState[lane] || { i: 0, above: [], below: [] };
-    const short = p.e.title.en.length > 34 ? p.e.title.en.slice(0, 32).replace(/\s+\S*$/, '') + '…' : p.e.title.en;
-    const wEst = short.length * 5.7;
-    const pick = side => {
-      const arr = st[side];
-      for (let lvl = 0; lvl < 3; lvl++) {
-        const rightEdge = arr[lvl] === undefined ? -1e9 : arr[lvl];
-        if (p.x - wEst / 2 > rightEdge + 6) { arr[lvl] = p.x + wEst / 2; return lvl; }
-      }
-      return -1;
-    };
-    let side = st.i % 2 ? 'below' : 'above';
-    let lvl = pick(side);
-    if (lvl === -1) { side = side === 'above' ? 'below' : 'above'; lvl = pick(side); }
-    st.i++;
-    if (lvl === -1) continue; // give up; tooltip still works
-    const yOff = side === 'above' ? -(16 + lvl * 13) : (26 + lvl * 13);
-    const t = el('text', { x: p.x, y: p.y + yOff, 'text-anchor': 'middle', class: 'ev-label', 'data-for': p.e.id });
-    t.textContent = short;
-    p.labelEl = t;
-  }
-
-  // dots
+  /* ---------- persistent dot elements ---------- */
+  const placed = events.map(e => ({ e, x: undefined, y: 0, r: 0, tx: 0, ty: 0, tr: 0, inView: true, vis: false, tier: 0, dotEl: null, labelEl: null }));
+  const byIdP = Object.fromEntries(placed.map(p => [p.e.id, p]));
   for (const p of placed) {
     const e = p.e, c = cinfo[e.country].color;
-    const r = (4.5 + (e.emphasis || 3) * 1.55) * (p.dense ? 0.72 : 1);
     const isLit = e.subject === 'literature';
     const dot = el('circle', {
-      cx: p.x, cy: p.y, r,
+      cx: 0, cy: 0, r: 0,
       fill: isLit ? 'transparent' : c,
       stroke: c, 'stroke-width': isLit ? 2 : 0,
       class: 'ev-dot', 'data-id': e.id,
-    });
+    }, gDots);
     dot.addEventListener('mouseenter', ev => {
       showTip(ev, e);
       guide.setAttribute('x1', p.x); guide.setAttribute('x2', p.x); guide.setAttribute('opacity', .5);
@@ -289,8 +324,127 @@
     });
     dot.addEventListener('mousemove', ev => moveTip(ev));
     dot.addEventListener('mouseleave', () => { hideTip(); guide.setAttribute('opacity', 0); guideLbl.setAttribute('opacity', 0); });
-    dot.addEventListener('click', () => openDetail(e.id, true));
+    dot.addEventListener('click', () => { if (!brushJustEnded) openDetail(e.id, true); });
     p.dotEl = dot;
+  }
+
+  const setDot = (p, x, y, r) => {
+    p.x = x; p.y = y; p.r = r;
+    p.dotEl.setAttribute('cx', x); p.dotEl.setAttribute('cy', y); p.dotEl.setAttribute('r', r);
+  };
+
+  /* ---------- layout: recompute positions/sizes/labels for current domain ---------- */
+  const laneTier = {};
+  let anim = null, wheelTimer = null;
+
+  function layout(animate, deferDressing) {
+    for (const p of placed) p.inView = p.e.date.start >= dom[0] && p.e.date.start <= dom[1];
+    for (const code of LANE_ORDER) {
+      const n = placed.reduce((s, p) => s + (p.inView && p.e.country === code ? 1 : 0), 0);
+      laneTier[code] = n > 70 ? 2 : n > 18 ? 1 : 0;
+    }
+    for (const code of LANE_ORDER) {
+      const lane = placed.filter(p => p.inView && p.e.country === code).sort((a, b) => a.e.date.start - b.e.date.start);
+      const tier = laneTier[code], cyc = TIER_SLOTS[tier], sp = TIER_SPACING[tier];
+      let lastX = -1e9, slotIdx = 0;
+      for (const p of lane) {
+        const x = X(p.e.date.start);
+        slotIdx = (x - lastX < 26) ? (slotIdx + 1) % cyc.length : 0;
+        lastX = x;
+        p.tx = x; p.ty = laneY[code] + cyc[slotIdx] * sp;
+        p.tr = (4.5 + (p.e.emphasis || 3) * 1.55) * TIER_RSCALE[tier];
+        p.tier = tier;
+      }
+    }
+
+    gLabels.style.opacity = 0; gTicks.style.opacity = 0; gLinks.style.opacity = 0;
+    if (anim) { cancelAnimationFrame(anim); anim = null; }
+
+    const movers = [];
+    for (const p of placed) {
+      if (!p.inView) { p.dotEl.style.display = 'none'; p.vis = false; continue; }
+      p.dotEl.style.display = '';
+      if (p.e.subject !== 'literature') p.dotEl.setAttribute('fill-opacity', TIER_FILLOP[p.tier]);
+      if (animate && p.vis && p.x !== undefined) movers.push({ p, x0: p.x, y0: p.y, r0: p.r });
+      else setDot(p, p.tx, p.ty, p.tr);
+      p.vis = true;
+    }
+
+    const dress = () => {
+      rebuildTicks();
+      rebuildLabels();
+      applyState();
+      gLabels.style.opacity = 1; gTicks.style.opacity = 1; gLinks.style.opacity = 1;
+    };
+    if (deferDressing) {           // wheel-zoom: move dots now, dress once the wheel rests
+      clearTimeout(wheelTimer);
+      wheelTimer = setTimeout(dress, 140);
+      return;
+    }
+    if (!animate || !movers.length) { dress(); return; }
+    const T = 420, t0 = performance.now();
+    const step = now => {
+      const t = Math.min(1, (now - t0) / T), k = 1 - Math.pow(1 - t, 3);
+      for (const m of movers) setDot(m.p, m.x0 + (m.p.tx - m.x0) * k, m.y0 + (m.p.ty - m.y0) * k, m.r0 + (m.p.tr - m.r0) * k);
+      if (t < 1) anim = requestAnimationFrame(step);
+      else { anim = null; dress(); }
+    };
+    anim = requestAnimationFrame(step);
+  }
+
+  function rebuildTicks() {
+    while (gTicks.firstChild) gTicks.removeChild(gTicks.firstChild);
+    for (const t of ticksFor(dom[0], dom[1])) {
+      const x = X(t);
+      if (x < PAD_L - 1 || x > W - PAD_R + 1) continue;
+      el('line', { x1: x, y1: LANE_TOP - 18, x2: x, y2: H - 36, stroke: 'var(--line)', 'stroke-width': 1 }, gTicks);
+      const lbl = el('text', { x: x, y: H - 18, 'text-anchor': 'middle', class: 'tick-label' }, gTicks);
+      lbl.textContent = fmtYear(t);
+    }
+  }
+
+  // labels: emphasis-ranked budget per lane, alternate above/below, 3 dodge levels per side
+  function rebuildLabels() {
+    while (gLabels.firstChild) gLabels.removeChild(gLabels.firstChild);
+    for (const p of placed) p.labelEl = null;
+    const labelOk = {};
+    for (const code of LANE_ORDER) {
+      const lane = placed.filter(p => p.inView && p.e.country === code);
+      lane.slice().sort((a, b) => (b.e.emphasis || 3) - (a.e.emphasis || 3))
+        .slice(0, TIER_LABELS[laneTier[code]])
+        .forEach(p => labelOk[p.e.id] = true);
+    }
+    for (const code of LANE_ORDER) {
+      const lane = placed.filter(p => p.inView && p.e.country === code).sort((a, b) => a.e.date.start - b.e.date.start);
+      const tier = laneTier[code];
+      const gap = tier === 2 ? 12 : 6, baseA = tier === 2 ? 20 : 16, baseB = tier === 2 ? 30 : 26;
+      // labels anchor to their dot's y (which carries a slot offset), so "levels"
+      // are not true rows — collision must be checked as rectangles, not rows
+      const rects = [];
+      let alt = 0;
+      for (const p of lane) {
+        if (!labelOk[p.e.id]) continue;
+        const short = p.e.title.en.length > 34 ? p.e.title.en.slice(0, 32).replace(/\s+\S*$/, '') + '…' : p.e.title.en;
+        const wEst = short.length * 5.7;
+        const cx = Math.max(95 + wEst / 2, Math.min(p.x, W - 8 - wEst / 2));  // keep clear of the svg edges
+        const L = cx - wEst / 2, R = cx + wEst / 2;
+        const first = alt++ % 2 ? 'below' : 'above';
+        let spot = null;
+        for (const side of [first, first === 'above' ? 'below' : 'above']) {
+          for (let lvl = 0; lvl < 3 && !spot; lvl++) {
+            const y = p.y + (side === 'above' ? -(baseA + lvl * 13) : (baseB + lvl * 13));
+            if (!rects.some(r => L < r.R + gap && R > r.L - gap && y > r.y - 12 && y < r.y + 12))
+              spot = y;
+          }
+          if (spot !== null) break;
+        }
+        if (spot === null) continue; // give up; tooltip still works
+        rects.push({ L, R, y: spot });
+        const t = el('text', { x: cx, y: spot, 'text-anchor': 'middle', class: 'ev-label', 'data-for': p.e.id }, gLabels);
+        t.textContent = short;
+        p.labelEl = t;
+      }
+    }
   }
 
   /* ---------- connection arcs ---------- */
@@ -302,7 +456,7 @@
   }
   const keysOf = e => e.alignment ? [e.alignment.global_key, ...(e.alignment.also || [])].filter(Boolean) : [];
   function membersOfKey(key) {
-    return events.filter(e => keysOf(e).includes(key)).map(e => pos[e.id]);
+    return events.filter(e => keysOf(e).includes(key)).map(e => byIdP[e.id]);
   }
   function drawLinks(pts, opacity) {
     const sorted = pts.slice().sort((a, b) => a.y - b.y || a.x - b.x);
@@ -311,11 +465,6 @@
     }
   }
   function clearLinks() { while (gLinks.firstChild) gLinks.removeChild(gLinks.firstChild); }
-  function faintLinks() {
-    clearLinks();
-    for (const k of alignKeys) drawLinks(membersOfKey(k.key), 0.13);
-  }
-  faintLinks();
 
   /* ---------- tooltip ---------- */
   const tip = document.getElementById('tooltip');
@@ -355,10 +504,10 @@
   function toggle(data, btn) {
     const was = btn.classList.contains('active');
     document.querySelectorAll('.chip').forEach(c => c.classList.remove('active'));
-    if (was) { active = null; render(); return; }
+    if (was) { active = null; applyState(); return; }
     btn.classList.add('active');
     active = data;
-    render();
+    applyState();
   }
 
   function matches(e) {
@@ -367,23 +516,30 @@
     return keysOf(e).includes(active.key);
   }
 
-  function render() {
+  /* dim/links/epigraph for the current filter + view — the one renderer */
+  function applyState() {
     clearLinks();
+    const vis = placed.filter(p => p.inView);
     if (!active) {
-      faintLinks();
+      for (const k of alignKeys) drawLinks(membersOfKey(k.key).filter(p => p.inView), 0.13);
       epi.innerHTML = DEFAULT_EPI;
       epi.className = 'plain';
     } else {
-      const pts = placed.filter(p => matches(p.e));
-      drawLinks(pts, 0.8);
-      if (active.note) { epi.textContent = active.note; epi.className = ''; }
-      else {
-        const n = pts.length, c = new Set(pts.map(p => p.e.country)).size;
-        epi.textContent = `“${active.key.replace(/-/g, ' ')}” — taught ${n} times across ${c} of 3 countries.`;
+      const inViewPts = vis.filter(p => matches(p.e));
+      drawLinks(inViewPts, 0.8);
+      const all = placed.filter(p => matches(p.e));
+      const hidden = all.length - inViewPts.length;
+      if (active.note) {
+        epi.textContent = active.note + (hidden > 0 ? ` — ${hidden} of its tellings lie outside this view.` : '');
+        epi.className = '';
+      } else {
+        const n = all.length, c = new Set(all.map(p => p.e.country)).size;
+        epi.textContent = `“${active.key.replace(/-/g, ' ')}” — taught ${n} times across ${c} of ${countries.length} countries.`
+          + (hidden > 0 ? ` ${hidden} lie outside this view.` : '');
         epi.className = '';
       }
     }
-    for (const p of placed) {
+    for (const p of vis) {
       const on = matches(p.e);
       const isLit = p.e.subject === 'literature';
       p.dotEl.setAttribute('class', 'ev-dot' + (on ? '' : (isLit ? ' lit-dim' : ' dim')));
@@ -391,8 +547,114 @@
       if (p.labelEl && on && active) p.labelEl.setAttribute('fill', 'var(--gold)');
       else if (p.labelEl) p.labelEl.removeAttribute('fill');
     }
+    updateViewInfo();
+    updateHash();
   }
-  epi.innerHTML = DEFAULT_EPI;
+
+  /* ---------- zoom: eras, brush, wheel, reset ---------- */
+  const ERAS = [
+    ['all time', FULL],
+    ['deep past', [-6100000, -2500]],
+    ['antiquity', [-2700, 500]],
+    ['500–1500', [500, 1500]],
+    ['1500–1800', [1500, 1800]],
+    ['1800–1900', [1800, 1900]],
+    ['1900–now', [1900, FULL[1]]],
+  ];
+  const erasBox = document.getElementById('eras');
+  const eraBtns = ERAS.map(([label, d]) => {
+    const b = document.createElement('button');
+    b.className = 'era';
+    b.textContent = label;
+    b.addEventListener('click', () => zoomTo(d[0], d[1], true));
+    erasBox.appendChild(b);
+    return { btn: b, d };
+  });
+  function markEra() {
+    for (const { btn, d } of eraBtns)
+      btn.classList.toggle('active', Math.abs(d[0] - dom[0]) < Math.max(2, Math.abs(d[0]) * .01) && Math.abs(d[1] - dom[1]) < 2);
+  }
+
+  function zoomTo(a, b, animate, deferDressing) {
+    if (b < a) [a, b] = [b, a];
+    a = Math.max(FULL[0], a); b = Math.min(FULL[1], b);
+    if (b - a < 4) { const m = (a + b) / 2; a = m - 2; b = m + 2; }
+    dom = [a, b];
+    uDom = [uOf(a), uOf(b)];
+    if (uDom[1] - uDom[0] < 0.002) {   // keep at least a sliver of band space
+      const m = (uDom[0] + uDom[1]) / 2;
+      uDom = [Math.max(0, m - 0.001), Math.min(1, m + 0.001)];
+      dom = [yearOf(uDom[0]), yearOf(uDom[1])];
+    }
+    markEra();
+    layout(animate, deferDressing);
+  }
+
+  const viewinfo = document.getElementById('viewinfo');
+  function updateViewInfo() {
+    if (isFull()) { viewinfo.textContent = ''; return; }
+    const n = placed.reduce((s, p) => s + (p.inView ? 1 : 0), 0);
+    viewinfo.textContent = `${fmtYear(Math.round(dom[0]))} — ${fmtYear(Math.round(dom[1]))} · ${n.toLocaleString('en-US')} of ${events.length.toLocaleString('en-US')} events in view`;
+  }
+
+  let hashTouched = false;   // don't strip a #e= deep link the user arrived with
+  function updateHash() {
+    const parts = [];
+    if (active) parts.push((active.kind === 'theme' ? 't=' : 'k=') + active.key);
+    if (!isFull()) parts.push(`y=${Math.round(dom[0])},${Math.round(dom[1])}`);
+    if (parts.length) hashTouched = true;
+    if (!parts.length && !hashTouched) return;
+    const url = location.href.split('#')[0] + (parts.length ? '#' + parts.join('&') : '');
+    history.replaceState(null, '', url);
+  }
+
+  // brush: drag horizontally across the stage to zoom into that span
+  const vbX = ev => {
+    const r = svg.getBoundingClientRect();
+    return (ev.clientX - r.left) / r.width * W;
+  };
+  let brushStart = null, brushJustEnded = false;
+  svg.addEventListener('mousedown', ev => {
+    if (ev.button !== 0) return;
+    brushStart = vbX(ev);
+  });
+  window.addEventListener('mousemove', ev => {
+    if (brushStart === null) return;
+    const x = vbX(ev);
+    const a = Math.min(brushStart, x), b = Math.max(brushStart, x);
+    if (b - a < 6) { brushRect.setAttribute('visibility', 'hidden'); brushLbl.setAttribute('visibility', 'hidden'); return; }
+    brushRect.setAttribute('x', a); brushRect.setAttribute('width', b - a); brushRect.setAttribute('visibility', 'visible');
+    brushLbl.setAttribute('x', (a + b) / 2);
+    brushLbl.textContent = `${fmtYear(Math.round(Xinv(a)))} — ${fmtYear(Math.round(Xinv(b)))}`;
+    brushLbl.setAttribute('visibility', 'visible');
+  });
+  window.addEventListener('mouseup', ev => {
+    if (brushStart === null) return;
+    const x = vbX(ev);
+    const a = Math.min(brushStart, x), b = Math.max(brushStart, x);
+    brushStart = null;
+    brushRect.setAttribute('visibility', 'hidden'); brushLbl.setAttribute('visibility', 'hidden');
+    if (b - a < 12) return;                    // a click, not a brush
+    brushJustEnded = true; setTimeout(() => brushJustEnded = false, 0);
+    zoomTo(Xinv(a), Xinv(b), true);
+  });
+  svg.addEventListener('dblclick', ev => {
+    if (ev.target.tagName === 'circle') return;
+    zoomTo(FULL[0], FULL[1], true);
+  });
+  window.addEventListener('keydown', ev => {
+    if (ev.key === 'Escape' && !isFull()) zoomTo(FULL[0], FULL[1], true);
+  });
+  // pinch / ⌘-scroll zoom, centred on the cursor
+  svg.addEventListener('wheel', ev => {
+    if (!ev.ctrlKey && !ev.metaKey) return;
+    ev.preventDefault();
+    const f = Math.exp(ev.deltaY * 0.0022);   // deltaY>0 zooms out
+    const cu = uDom[0] + (vbX(ev) - PAD_L) / SPAN * (uDom[1] - uDom[0]);
+    let a = cu - (cu - uDom[0]) * f, b = cu + (uDom[1] - cu) * f;
+    a = Math.max(0, a); b = Math.min(1, b);
+    zoomTo(yearOf(a), yearOf(b), false, true);
+  }, { passive: false });
 
   /* ---------- detail panel ---------- */
   const detail = document.getElementById('detail');
@@ -443,13 +705,21 @@
     if (scroll) detail.scrollIntoView({ behavior: 'smooth', block: 'start' });
   }
 
-  /* deep links: #e=jp-wwii opens an event, #k=honored-sacrifice activates a chip */
-  const hash = decodeURIComponent(location.hash.slice(1));
-  if (hash.startsWith('e=') && byId[hash.slice(2)]) openDetail(hash.slice(2), false);
-  if (hash.startsWith('k=')) {
-    const found = chipIndex.find(c => c.data.key === hash.slice(2));
+  /* ---------- first paint + deep links ----------
+     #e=jp-wwii opens an event · #k=honored-sacrifice lights a spirit/moment ·
+     #t=uprooted lights a theme · #y=1900,2012 zooms · combine with & */
+  epi.innerHTML = DEFAULT_EPI;
+  const params = new URLSearchParams(decodeURIComponent(location.hash.slice(1)).replace(/^#/, ''));
+  const y = (params.get('y') || '').split(',').map(Number);
+  if (y.length === 2 && y.every(v => Number.isFinite(v))) zoomTo(y[0], y[1], false);
+  else { markEra(); layout(false); }
+  const wantKey = params.get('k') || params.get('t');
+  if (wantKey) {
+    const found = chipIndex.find(c => c.data.key === wantKey);
     if (found) toggle(found.data, found.btn);
   }
+  const wantE = params.get('e');
+  if (wantE && byId[wantE]) openDetail(wantE, false);
 })();
 </script>
 </body>

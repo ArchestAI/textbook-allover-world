@@ -89,6 +89,10 @@ For each textbook/curriculum, an extraction pipeline (LLM-assisted, human-checka
 - Aesthetic goals: beautiful, quiet, easy to search, easy to compare, capable of moving
   someone. Show "while X happened here, Y happened there."
 - Tech: static site, no backend needed at first; data ships as JSON
+- [x] Density upgrade for 1,000 events (2026-07-06): zoom to any year range (era chips,
+  drag-brush, ⌘-scroll, `#y=` deep links), density-adaptive labels/dots per view,
+  deep-time shelf (−6M yrs visible), data-derived scale bounds so nothing clamps off
+  the edges. Next in Phase 4: "one event, N tellings" pages.
 
 ## Repo layout
 ```

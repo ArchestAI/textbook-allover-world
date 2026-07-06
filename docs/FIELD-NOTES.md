@@ -93,6 +93,15 @@
   disk but was never registered in `countries.json`, never built into the viz —
   "extraction finished" ≠ "lane landed." The §4 consolidation checklist is the landing
   gear; run **all** of it, every time.
+- **2026-07-06 · layout constants rot as the corpus grows; row bookkeeping ≠ collision
+  detection.** Two viz lessons from the 449→1,000 density rewrite. (a) Every tuned
+  constant (14-label budget, one fixed scale, 0.72 dot shrink) was correct at 449
+  events and silently wrong at 1,000 — replaced by *density-adaptive tiers* computed
+  per lane per view, so the next 500 events can't rot them again. (b) The label
+  placer tracked collisions per "dodge level," but labels anchor to dots that carry
+  slot offsets — levels were never actual rows, so level-clean layouts overlapped
+  on screen (latent at 449, visible at 1,000). When placement is 2-D, collide
+  rectangles, not row abstractions (viz/index.html rebuildLabels).
 
 ## Data & meaning
 
@@ -122,3 +131,11 @@
   to see each other, both proposed `chaldiran-1514`. When isolated agents surface the
   same key, register it. (Corpus milestone the same day: exactly **1,000 events**,
   7 lanes, zero samples left.)
+- **2026-07-06 · our own viz was silently omitting 27 events.** The timeline's
+  hard-coded scale (−2700→2012) clamped everything outside it into invisible edge
+  stacks: Lucy at −6M yrs, Göbekli Tepe, Jōmon — and six 2013–2019 events (15 Temmuz,
+  Naia, Meskel-UNESCO…). The project's own principle (*omissions are data; check the
+  teller*) applies to the renderer too: any fixed domain becomes a silent-omission
+  machine as the corpus grows past it. Fix: scale bounds now derive from the data at
+  load + a compressed deep-time shelf so prehistory is *visible*, and the zoom rebuild
+  reports "N of 1,000 events in view" so nothing hides (viz/index.html).
