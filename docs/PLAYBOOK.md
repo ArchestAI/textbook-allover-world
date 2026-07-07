@@ -150,7 +150,10 @@ Then:
 The viz reads `viz/data.js` (file://-safe, no server). Deep-link hashes (combinable with `&`):
 `#e=jp-wwii` opens an event; `#k=national-liberation` activates an alignment/spirit thread;
 `#t=uprooted` lights a theme; `#y=1900,2022` zooms to a year range (also reachable in the UI
-via era chips, drag-brush, ⌘/Ctrl-scroll; double-click or Esc resets). For screenshots,
+via era chips, drag-brush, ⌘/Ctrl-scroll; double-click or Esc resets); `#c=EG&m=others&by=GR`
+focuses a country's gaze view (tap any country name/lane label — its own telling vs. what
+other lanes write about it; the gaze index is computed in build_viz_data.py, navigation
+metadata only). For screenshots,
 `--window-size=1440,1750` captures all 7 lanes; add `#y=` to verify zoomed density.
 **`viz/tellings.html`** is the reading companion: no hash → index of all threads;
 `#k=<align-key>` → the full "one event, N tellings" page (tellings grouped by country,
