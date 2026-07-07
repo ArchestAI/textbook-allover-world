@@ -23,6 +23,62 @@ codes = {c["code"] for c in countries}
 missing = {e["country"] for e in events} - codes
 assert not missing, f"events reference unregistered countries: {missing}"
 
+# ---------- the gaze index ----------
+# Computed navigation metadata (NOT extracted record): which countries is each
+# event ABOUT? Derived from (a) a curated map of alignment keys with determinate
+# subject countries and (b) a conservative gazetteer over title/location/actors.
+# Deliberately high-precision: better to miss a gaze than to invent one.
+import re
+
+KEY_ABOUT = {
+    "fall-of-constantinople": ["GR", "TR"], "conquest-of-mexico": ["MX"],
+    "harappan-civilisation": ["IN"], "cyprus-divide": ["GR", "TR"],
+    "greek-1821": ["GR"], "greco-persian-wars": ["GR", "IR"],
+    "chaldiran-1514": ["TR", "IR"], "iranian-constitutional-revolution": ["IR"],
+    "iran-iraq-war": ["IR"], "ancient-egypt-civilization": ["EG"],
+    "urabi-revolt": ["EG"], "october-war-1973": ["EG"],
+    "periclean-golden-age": ["GR"], "library-of-alexandria": ["EG"],
+    "gandhi-non-cooperation": ["IN"], "mexican-constitution-1917": ["MX"],
+    "silk-road": ["CN", "IR"], "alexander-conquests": ["GR", "IR"],
+    "columbian-exchange": ["MX"], "meiji-restoration": ["JP"],
+    "xinhai-1911": ["CN"], "atomic-bombings": ["JP"],
+    "young-turk-revolution": ["TR"], "balkan-wars": ["GR", "TR"],
+}
+
+GAZ = {
+    "IN": r"india|indian|mughal|delhi|bengal|harappa|mohenjo|indus|ganges|nehru|gandhi|sanskrit|nalanda|ashoka|maurya",
+    "GR": r"greece|greek|athens|athenian|sparta|hellen|byzantine|byzantium|crete|thessaloniki|pericles|homer|macedon|ελλά|yunan",
+    "TR": r"turkey|turkish|ottoman|osman|anatolia|istanbul|constantinople|seljuk|atat[uü]rk|izmir|türk",
+    "ET": r"ethiopia|abyssinia|aksum|axum|adwa|addis ababa|menelik|haile selassie|lalibela",
+    "JP": r"\bjapan|japanese|nippon|tokyo|kyoto|meiji|samurai|hiroshima|nagasaki|shogun|日本",
+    "MX": r"mexic|aztec|tenochtitlan|maya\b|yucat|ju[aá]rez|zapata|cuauht[eé]moc|c[aá]rdenas|mestiz",
+    "IR": r"\biran|persia|achaemenid|sasani|sassani|safavid|parthian|tehran|isfahan|persepolis|cyrus|darius|xerxes|khomeini|mosadd|ایران",
+    "EG": r"egypt|cairo|alexandria|\bnile\b|pharaoh|giza|khufu|cheops|suez|mamluk|fatimid|nasser|muhammad ali|tutankh|akhenaten|ramses|urabi|مصر",
+    "CN": r"\bchina|chinese|beijing|peking|shanghai|confuci|zheng he|zhang qian|opium war|manchuria|kublai|\bqing\b|ming dynasty|sun yat-sen|中国|中國",
+}
+GAZ = {c: re.compile(p, re.I) for c, p in GAZ.items()}
+
+def about_of(e):
+    hay = " ".join([
+        e["title"].get("en", ""), e["title"].get("local") or "",
+        " ".join(e.get("location") or []), " ".join(e.get("actors") or []),
+    ])
+    out = {c for c, rx in GAZ.items() if rx.search(hay)}
+    al = e.get("alignment") or {}
+    for k in [al.get("global_key")] + (al.get("also") or []):
+        out.update(KEY_ABOUT.get(k, []))
+    return sorted(out)
+
+n_gaze = 0
+for e in events:
+    ab = about_of(e)
+    if ab:
+        e["about"] = ab
+        if any(c != e["country"] for c in ab):
+            n_gaze += 1
+print(f"gaze index: {sum(1 for e in events if e.get('about'))} events tagged, "
+      f"{n_gaze} carry a cross-gaze (a lane writing about another country)")
+
 bundle = {"countries": countries, "events": events, "alignKeys": keys}
 
 out = ROOT / "viz" / "data.js"

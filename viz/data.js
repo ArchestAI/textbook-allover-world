@@ -99,7 +99,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=aadd94cd-2d05-4716-aa25-dab70c9fc7a4&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "cn-warring-states-shang-yang-reform",
@@ -188,7 +191,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=aadd94cd-2d05-4716-aa25-dab70c9fc7a4&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "cn-qin-unification-221",
@@ -322,7 +328,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=aadd94cd-2d05-4716-aa25-dab70c9fc7a4&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "cn-han-heroic-legacy",
@@ -371,7 +380,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=aadd94cd-2d05-4716-aa25-dab70c9fc7a4&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "cn-third-plenum",
@@ -412,7 +424,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=aadd94cd-2d05-4716-aa25-dab70c9fc7a4&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "cn-special-economic-zones-1980",
@@ -457,7 +472,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=aadd94cd-2d05-4716-aa25-dab70c9fc7a4&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "cn-wto-entry-2001",
@@ -498,7 +516,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=aadd94cd-2d05-4716-aa25-dab70c9fc7a4&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "cn-one-country-two-systems",
@@ -543,7 +564,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=aadd94cd-2d05-4716-aa25-dab70c9fc7a4&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "cn-theoretical-system",
@@ -588,7 +612,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=aadd94cd-2d05-4716-aa25-dab70c9fc7a4&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "cn-national-strength",
@@ -631,7 +658,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=aadd94cd-2d05-4716-aa25-dab70c9fc7a4&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "cn-new-era",
@@ -674,7 +704,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=aadd94cd-2d05-4716-aa25-dab70c9fc7a4&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "cn-xiaowen-reform",
@@ -761,7 +794,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=aadd94cd-2d05-4716-aa25-dab70c9fc7a4&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "cn-an-lushan-rebellion",
@@ -810,7 +846,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=aadd94cd-2d05-4716-aa25-dab70c9fc7a4&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "cn-keju-system",
@@ -1032,7 +1071,11 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=aadd94cd-2d05-4716-aa25-dab70c9fc7a4&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IN",
+    "JP"
+   ]
   },
   {
    "id": "cn-song-centralization",
@@ -1227,7 +1270,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=aadd94cd-2d05-4716-aa25-dab70c9fc7a4&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "cn-wen-tianxiang-martyrdom",
@@ -1274,7 +1320,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=aadd94cd-2d05-4716-aa25-dab70c9fc7a4&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "cn-yuan-four-class-system",
@@ -1319,7 +1368,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=aadd94cd-2d05-4716-aa25-dab70c9fc7a4&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "cn-song-economic-social-shift",
@@ -1413,7 +1465,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=aadd94cd-2d05-4716-aa25-dab70c9fc7a4&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "cn-ming-abolish-prime-minister",
@@ -1455,7 +1510,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=aadd94cd-2d05-4716-aa25-dab70c9fc7a4&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "cn-zheng-he-voyages",
@@ -1497,7 +1555,11 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=aadd94cd-2d05-4716-aa25-dab70c9fc7a4&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN",
+    "IN"
+   ]
   },
   {
    "id": "cn-qi-jiguang-anti-wokou",
@@ -1542,7 +1604,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=aadd94cd-2d05-4716-aa25-dab70c9fc7a4&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "JP"
+   ]
   },
   {
    "id": "cn-ming-qing-dynastic-transition",
@@ -1585,7 +1650,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=aadd94cd-2d05-4716-aa25-dab70c9fc7a4&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "cn-qing-territorial-consolidation",
@@ -1637,7 +1705,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=aadd94cd-2d05-4716-aa25-dab70c9fc7a4&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "cn-qing-population-white-lotus",
@@ -1684,7 +1755,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=aadd94cd-2d05-4716-aa25-dab70c9fc7a4&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "cn-qing-closed-door-policy",
@@ -1731,7 +1805,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=aadd94cd-2d05-4716-aa25-dab70c9fc7a4&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "cn-ming-qing-economy-culture-innovation",
@@ -1786,7 +1863,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=aadd94cd-2d05-4716-aa25-dab70c9fc7a4&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "cn-first-opium-war",
@@ -1834,7 +1914,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=aadd94cd-2d05-4716-aa25-dab70c9fc7a4&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "cn-second-opium-war",
@@ -1884,7 +1967,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=aadd94cd-2d05-4716-aa25-dab70c9fc7a4&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "cn-taiping-rebellion",
@@ -1933,7 +2019,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=aadd94cd-2d05-4716-aa25-dab70c9fc7a4&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "cn-self-strengthening-movement",
@@ -1983,7 +2072,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=aadd94cd-2d05-4716-aa25-dab70c9fc7a4&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "cn-sino-japanese-war-1894",
@@ -2031,7 +2123,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=aadd94cd-2d05-4716-aa25-dab70c9fc7a4&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "JP"
+   ]
   },
   {
    "id": "cn-hundred-days-reform",
@@ -2082,7 +2177,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=aadd94cd-2d05-4716-aa25-dab70c9fc7a4&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "cn-boxer-protocol",
@@ -2134,7 +2232,11 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=aadd94cd-2d05-4716-aa25-dab70c9fc7a4&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN",
+    "JP"
+   ]
   },
   {
    "id": "cn-tongmenghui-three-principles",
@@ -2175,7 +2277,11 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=aadd94cd-2d05-4716-aa25-dab70c9fc7a4&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN",
+    "JP"
+   ]
   },
   {
    "id": "cn-huanghuagang-uprising",
@@ -2221,7 +2327,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=aadd94cd-2d05-4716-aa25-dab70c9fc7a4&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "cn-xinhai-revolution",
@@ -2271,7 +2380,10 @@ window.WORLD = {
    "status": "verified",
    "alignment": {
     "global_key": "xinhai-1911"
-   }
+   },
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "cn-yuan-shikai-monarchy",
@@ -2320,7 +2432,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=aadd94cd-2d05-4716-aa25-dab70c9fc7a4&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "cn-warlord-era",
@@ -2376,7 +2491,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=aadd94cd-2d05-4716-aa25-dab70c9fc7a4&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "cn-early-republic-economy",
@@ -2420,7 +2538,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=aadd94cd-2d05-4716-aa25-dab70c9fc7a4&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "cn-new-culture-movement",
@@ -2467,7 +2588,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=aadd94cd-2d05-4716-aa25-dab70c9fc7a4&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "cn-may-fourth-movement",
@@ -2520,7 +2644,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=aadd94cd-2d05-4716-aa25-dab70c9fc7a4&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "cn-founding-of-ccp",
@@ -2571,7 +2698,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=aadd94cd-2d05-4716-aa25-dab70c9fc7a4&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "cn-first-united-front",
@@ -2620,7 +2750,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=aadd94cd-2d05-4716-aa25-dab70c9fc7a4&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "cn-nanjing-government",
@@ -2668,7 +2801,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=aadd94cd-2d05-4716-aa25-dab70c9fc7a4&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "JP"
+   ]
   },
   {
    "id": "cn-jinggangshan-road",
@@ -2820,7 +2956,11 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=aadd94cd-2d05-4716-aa25-dab70c9fc7a4&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN",
+    "JP"
+   ]
   },
   {
    "id": "cn-xi-an-incident",
@@ -2862,7 +3002,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=aadd94cd-2d05-4716-aa25-dab70c9fc7a4&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "cn-marco-polo-bridge-incident",
@@ -2904,7 +3047,11 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=aadd94cd-2d05-4716-aa25-dab70c9fc7a4&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN",
+    "JP"
+   ]
   },
   {
    "id": "cn-nanking-massacre",
@@ -2951,7 +3098,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=aadd94cd-2d05-4716-aa25-dab70c9fc7a4&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "JP"
+   ]
   },
   {
    "id": "cn-eastern-main-battlefield",
@@ -3003,7 +3153,11 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=aadd94cd-2d05-4716-aa25-dab70c9fc7a4&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN",
+    "EG"
+   ]
   },
   {
    "id": "cn-victory-over-japan",
@@ -3056,7 +3210,11 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=aadd94cd-2d05-4716-aa25-dab70c9fc7a4&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN",
+    "JP"
+   ]
   },
   {
    "id": "cn-crossing-yangtze-campaign",
@@ -3149,7 +3307,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=aadd94cd-2d05-4716-aa25-dab70c9fc7a4&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "cn-korean-war",
@@ -3204,7 +3365,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=aadd94cd-2d05-4716-aa25-dab70c9fc7a4&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "cn-consolidating-new-regime",
@@ -3248,7 +3412,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=aadd94cd-2d05-4716-aa25-dab70c9fc7a4&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "cn-five-principles-bandung",
@@ -3294,7 +3461,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=aadd94cd-2d05-4716-aa25-dab70c9fc7a4&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IN"
+   ]
   },
   {
    "id": "cn-socialist-system",
@@ -3338,7 +3508,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=aadd94cd-2d05-4716-aa25-dab70c9fc7a4&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "cn-great-leap-adjustment",
@@ -3382,7 +3555,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=aadd94cd-2d05-4716-aa25-dab70c9fc7a4&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "cn-cultural-revolution",
@@ -3429,7 +3605,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=aadd94cd-2d05-4716-aa25-dab70c9fc7a4&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "cn-industrial-achievements-and-return-to-world",
@@ -3485,7 +3664,11 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=aadd94cd-2d05-4716-aa25-dab70c9fc7a4&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN",
+    "IN"
+   ]
   },
   {
    "id": "cn-code-of-hammurabi",
@@ -3530,7 +3713,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec47ff37-71bf-4a88-b4da-f934d0cc40ea&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "EG"
+   ]
   },
   {
    "id": "cn-mesopotamian-flood-myth",
@@ -3572,7 +3758,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec47ff37-71bf-4a88-b4da-f934d0cc40ea&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR"
+   ]
   },
   {
    "id": "cn-ancient-egypt-nile-pharaoh",
@@ -3617,7 +3806,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec47ff37-71bf-4a88-b4da-f934d0cc40ea&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "EG"
+   ]
   },
   {
    "id": "cn-ancient-india-caste-zero",
@@ -3662,7 +3854,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec47ff37-71bf-4a88-b4da-f934d0cc40ea&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IN"
+   ]
   },
   {
    "id": "cn-athens-sparta-socrates-death",
@@ -3706,7 +3901,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec47ff37-71bf-4a88-b4da-f934d0cc40ea&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR"
+   ]
   },
   {
    "id": "cn-persian-empire-darius-satraps",
@@ -3750,7 +3948,11 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec47ff37-71bf-4a88-b4da-f934d0cc40ea&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "EG",
+    "IR"
+   ]
   },
   {
    "id": "cn-alexander-conquers-persia",
@@ -3795,7 +3997,12 @@ window.WORLD = {
    "status": "verified",
    "alignment": {
     "global_key": "alexander-conquests"
-   }
+   },
+   "about": [
+    "GR",
+    "IN",
+    "IR"
+   ]
   },
   {
    "id": "cn-rome-republic-empire-peace",
@@ -3841,7 +4048,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec47ff37-71bf-4a88-b4da-f934d0cc40ea&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR"
+   ]
   },
   {
    "id": "cn-feudal-europe-lords-parliament",
@@ -3946,7 +4156,11 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec47ff37-71bf-4a88-b4da-f934d0cc40ea&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR",
+    "TR"
+   ]
   },
   {
    "id": "cn-arab-empire-baghdad-bridge",
@@ -4045,7 +4259,11 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec47ff37-71bf-4a88-b4da-f934d0cc40ea&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN",
+    "JP"
+   ]
   },
   {
    "id": "cn-gupta-delhi-sultanate",
@@ -4089,7 +4307,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec47ff37-71bf-4a88-b4da-f934d0cc40ea&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IN"
+   ]
   },
   {
    "id": "cn-africa-gold-kingdoms-mansa-musa",
@@ -4135,7 +4356,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec47ff37-71bf-4a88-b4da-f934d0cc40ea&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "ET"
+   ]
   },
   {
    "id": "cn-maya-aztec-tenochtitlan",
@@ -4179,7 +4403,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec47ff37-71bf-4a88-b4da-f934d0cc40ea&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "MX"
+   ]
   },
   {
    "id": "cn-inca-empire-roads-census",
@@ -4266,7 +4493,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec47ff37-71bf-4a88-b4da-f934d0cc40ea&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IN"
+   ]
   },
   {
    "id": "cn-columbus-reaches-americas-1492",
@@ -4402,7 +4632,12 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec47ff37-71bf-4a88-b4da-f934d0cc40ea&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN",
+    "IN",
+    "IR"
+   ]
   },
   {
    "id": "cn-columbian-exchange-population-species",
@@ -4492,7 +4727,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec47ff37-71bf-4a88-b4da-f934d0cc40ea&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "cn-papal-meridian-conquest-toll",
@@ -4581,7 +4819,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec47ff37-71bf-4a88-b4da-f934d0cc40ea&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "cn-renaissance",
@@ -4962,7 +5203,10 @@ window.WORLD = {
     "also": [
      "meiji-restoration"
     ]
-   }
+   },
+   "about": [
+    "JP"
+   ]
   },
   {
    "id": "cn-enclosure-movement",
@@ -5052,7 +5296,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec47ff37-71bf-4a88-b4da-f934d0cc40ea&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IN"
+   ]
   },
   {
    "id": "cn-steam-engine-watt",
@@ -5143,7 +5390,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec47ff37-71bf-4a88-b4da-f934d0cc40ea&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IN"
+   ]
   },
   {
    "id": "cn-industrial-revolution-social-impact",
@@ -5188,7 +5438,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec47ff37-71bf-4a88-b4da-f934d0cc40ea&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IN"
+   ]
   },
   {
    "id": "cn-early-labor-movement",
@@ -5238,7 +5491,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec47ff37-71bf-4a88-b4da-f934d0cc40ea&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IN"
+   ]
   },
   {
    "id": "cn-communist-manifesto",
@@ -5421,7 +5677,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec47ff37-71bf-4a88-b4da-f934d0cc40ea&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IN"
+   ]
   },
   {
    "id": "cn-berlin-conference-africa",
@@ -5566,7 +5825,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec47ff37-71bf-4a88-b4da-f934d0cc40ea&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "MX"
+   ]
   },
   {
    "id": "cn-indian-national-movement-1908",
@@ -5611,7 +5873,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec47ff37-71bf-4a88-b4da-f934d0cc40ea&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IN"
+   ]
   },
   {
    "id": "cn-xinhai-revolution-1911",
@@ -5656,7 +5921,10 @@ window.WORLD = {
    "status": "verified",
    "alignment": {
     "global_key": "xinhai-1911"
-   }
+   },
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "cn-africa-resistance-egypt-sudan-ethiopia",
@@ -5710,7 +5978,11 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec47ff37-71bf-4a88-b4da-f934d0cc40ea&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "EG",
+    "ET"
+   ]
   },
   {
    "id": "cn-wwi-outbreak",
@@ -5806,7 +6078,11 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec47ff37-71bf-4a88-b4da-f934d0cc40ea&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN",
+    "JP"
+   ]
   },
   {
    "id": "cn-october-revolution",
@@ -5895,7 +6171,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec47ff37-71bf-4a88-b4da-f934d0cc40ea&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IN"
+   ]
   },
   {
    "id": "cn-gandhi-nonviolence",
@@ -5942,7 +6221,10 @@ window.WORLD = {
    "status": "verified",
    "alignment": {
     "global_key": "gandhi-non-cooperation"
-   }
+   },
+   "about": [
+    "IN"
+   ]
   },
   {
    "id": "cn-fascism-rise",
@@ -5988,7 +6270,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec47ff37-71bf-4a88-b4da-f934d0cc40ea&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "JP"
+   ]
   },
   {
    "id": "cn-wwii-outbreak-course",
@@ -6036,7 +6321,11 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec47ff37-71bf-4a88-b4da-f934d0cc40ea&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN",
+    "JP"
+   ]
   },
   {
    "id": "cn-yalta-un",
@@ -6082,7 +6371,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec47ff37-71bf-4a88-b4da-f934d0cc40ea&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "cn-berlin-crises-blockade-to-wall",
@@ -6355,7 +6647,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec47ff37-71bf-4a88-b4da-f934d0cc40ea&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "cn-indian-independence",
@@ -6399,7 +6694,11 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec47ff37-71bf-4a88-b4da-f934d0cc40ea&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "EG",
+    "IN"
+   ]
   },
   {
    "id": "cn-algeria-independence",
@@ -6490,7 +6789,11 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec47ff37-71bf-4a88-b4da-f934d0cc40ea&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN",
+    "JP"
+   ]
   },
   {
    "id": "cn-economic-globalization",
@@ -6533,7 +6836,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec47ff37-71bf-4a88-b4da-f934d0cc40ea&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "cn-social-informatization-culture-diversity",
@@ -6576,7 +6882,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec47ff37-71bf-4a88-b4da-f934d0cc40ea&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "cn-peace-development-era-theme",
@@ -6707,7 +7016,11 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec47ff37-71bf-4a88-b4da-f934d0cc40ea&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN",
+    "JP"
+   ]
   },
   {
    "id": "cn-community-shared-future",
@@ -6752,7 +7065,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec47ff37-71bf-4a88-b4da-f934d0cc40ea&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "cn-xia-hereditary-system",
@@ -6793,7 +7109,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=7786158e-01d7-4544-a358-5759664c78ea&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "cn-fangminzhikou",
@@ -6836,7 +7155,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=7786158e-01d7-4544-a358-5759664c78ea&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "cn-qin-centralization",
@@ -6918,7 +7240,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=7786158e-01d7-4544-a358-5759664c78ea&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "cn-athenian-democracy",
@@ -6960,7 +7285,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=7786158e-01d7-4544-a358-5759664c78ea&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR"
+   ]
   },
   {
    "id": "cn-rome-principate-augustus",
@@ -7126,7 +7454,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=7786158e-01d7-4544-a358-5759664c78ea&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "cn-yuan-shikai-dictatorship",
@@ -7172,7 +7503,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=7786158e-01d7-4544-a358-5759664c78ea&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "cn-kmt-tutelage-1928-1948",
@@ -7217,7 +7551,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=7786158e-01d7-4544-a358-5759664c78ea&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "cn-ccp-soviet-republic-1931",
@@ -7258,7 +7595,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=7786158e-01d7-4544-a358-5759664c78ea&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "cn-three-thirds-system",
@@ -7299,7 +7639,11 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=7786158e-01d7-4544-a358-5759664c78ea&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN",
+    "JP"
+   ]
   },
   {
    "id": "cn-1954-constitution",
@@ -7342,7 +7686,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=7786158e-01d7-4544-a358-5759664c78ea&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "cn-shang-yang-reform",
@@ -7426,7 +7773,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=7786158e-01d7-4544-a358-5759664c78ea&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "cn-xiaolian-system",
@@ -7467,7 +7817,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=7786158e-01d7-4544-a358-5759664c78ea&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "cn-nine-rank-system",
@@ -7508,7 +7861,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=7786158e-01d7-4544-a358-5759664c78ea&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "cn-keju-creation",
@@ -7551,7 +7907,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=7786158e-01d7-4544-a358-5759664c78ea&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "cn-british-civil-service",
@@ -7638,7 +7997,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=7786158e-01d7-4544-a358-5759664c78ea&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "cn-republican-civil-service-1912-1929",
@@ -7683,7 +8045,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=7786158e-01d7-4544-a358-5759664c78ea&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "cn-ccp-cadre-system-1949",
@@ -7724,7 +8089,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=7786158e-01d7-4544-a358-5759664c78ea&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "cn-prc-civil-service",
@@ -7767,7 +8135,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=7786158e-01d7-4544-a358-5759664c78ea&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "cn-zi-chan-casting-law",
@@ -7816,7 +8187,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=7786158e-01d7-4544-a358-5759664c78ea&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "cn-tang-code",
@@ -7857,7 +8231,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=7786158e-01d7-4544-a358-5759664c78ea&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "cn-xiangyue-village-covenants",
@@ -7901,7 +8278,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=7786158e-01d7-4544-a358-5759664c78ea&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "cn-western-legal-origins",
@@ -8041,7 +8421,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=7786158e-01d7-4544-a358-5759664c78ea&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "cn-2020-civil-code",
@@ -8081,7 +8464,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=7786158e-01d7-4544-a358-5759664c78ea&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "cn-core-values-spiritual-civilization",
@@ -8125,7 +8511,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=7786158e-01d7-4544-a358-5759664c78ea&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "cn-yanran-shan-inscription-89",
@@ -8218,7 +8607,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=7786158e-01d7-4544-a358-5759664c78ea&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "cn-qing-frontier-nerchinsk-1689",
@@ -8265,7 +8657,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=7786158e-01d7-4544-a358-5759664c78ea&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "cn-western-nation-state-formation",
@@ -8406,7 +8801,10 @@ window.WORLD = {
    "status": "verified",
    "alignment": {
     "global_key": "bandung-non-aligned"
-   }
+   },
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "cn-new-china-clean-house-diplomacy",
@@ -8455,7 +8853,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=7786158e-01d7-4544-a358-5759664c78ea&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "cn-pomegranate-seeds-ethnic-unity",
@@ -8503,7 +8904,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=7786158e-01d7-4544-a358-5759664c78ea&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "cn-china-currency-evolution",
@@ -8549,7 +8953,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=7786158e-01d7-4544-a358-5759664c78ea&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "cn-world-currency-system",
@@ -8637,7 +9044,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=7786158e-01d7-4544-a358-5759664c78ea&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "cn-tariff-income-tax-sovereignty",
@@ -8683,7 +9093,11 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=7786158e-01d7-4544-a358-5759664c78ea&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN",
+    "JP"
+   ]
   },
   {
    "id": "cn-household-registration-mutual-surveillance",
@@ -8727,7 +9141,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=7786158e-01d7-4544-a358-5759664c78ea&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "cn-social-relief-elder-care",
@@ -8769,7 +9186,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=7786158e-01d7-4544-a358-5759664c78ea&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "cn-western-grassroots-self-governance",
@@ -8814,7 +9234,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=7786158e-01d7-4544-a358-5759664c78ea&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR"
+   ]
   },
   {
    "id": "cn-welfare-state-west-soviet-china",
@@ -8862,7 +9285,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=7786158e-01d7-4544-a358-5759664c78ea&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "cn-agriculture-first-revolution",
@@ -8944,7 +9370,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=183e709c-5a7f-44b9-a633-51eb0cd81f0b&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "cn-chen-zhenlong-sweet-potato",
@@ -8987,7 +9416,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=183e709c-5a7f-44b9-a633-51eb0cd81f0b&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "cn-new-routes-food-exchange",
@@ -9033,7 +9465,10 @@ window.WORLD = {
    "status": "verified",
    "alignment": {
     "global_key": "columbian-exchange"
-   }
+   },
+   "about": [
+    "MX"
+   ]
   },
   {
    "id": "cn-modern-agricultural-mechanization",
@@ -9077,7 +9512,11 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=183e709c-5a7f-44b9-a633-51eb0cd81f0b&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN",
+    "JP"
+   ]
   },
   {
    "id": "cn-yuan-longping-hybrid-rice",
@@ -9119,7 +9558,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=183e709c-5a7f-44b9-a633-51eb0cd81f0b&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "cn-food-security-achievement",
@@ -9164,7 +9606,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=183e709c-5a7f-44b9-a633-51eb0cd81f0b&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "cn-agriculture-class-state-origin",
@@ -9248,7 +9693,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=183e709c-5a7f-44b9-a633-51eb0cd81f0b&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "cn-waterwheel-irrigation",
@@ -9289,7 +9737,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=183e709c-5a7f-44b9-a633-51eb0cd81f0b&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "cn-water-bellows-du-shi",
@@ -9378,7 +9829,11 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=183e709c-5a7f-44b9-a633-51eb0cd81f0b&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN",
+    "GR"
+   ]
   },
   {
    "id": "cn-factory-system-industrial-revolution",
@@ -9425,7 +9880,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=183e709c-5a7f-44b9-a633-51eb0cd81f0b&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "cn-computer-ai-revolution",
@@ -9509,7 +9967,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=183e709c-5a7f-44b9-a633-51eb0cd81f0b&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "cn-silk-road-trade",
@@ -9553,7 +10014,11 @@ window.WORLD = {
    "status": "verified",
    "alignment": {
     "global_key": "silk-road"
-   }
+   },
+   "about": [
+    "CN",
+    "IR"
+   ]
   },
   {
    "id": "cn-song-dynasty-jiaozi",
@@ -9595,7 +10060,11 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=183e709c-5a7f-44b9-a633-51eb0cd81f0b&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN",
+    "EG"
+   ]
   },
   {
    "id": "cn-ming-qing-merchant-groups",
@@ -9729,7 +10198,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=183e709c-5a7f-44b9-a633-51eb0cd81f0b&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IN"
+   ]
   },
   {
    "id": "cn-1997-asian-financial-crisis",
@@ -9855,7 +10327,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=183e709c-5a7f-44b9-a633-51eb0cd81f0b&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "cn-xinglongwa-settlement",
@@ -9895,7 +10370,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=183e709c-5a7f-44b9-a633-51eb0cd81f0b&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "cn-zhou-city-planning",
@@ -9937,7 +10415,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=183e709c-5a7f-44b9-a633-51eb0cd81f0b&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "cn-britain-urbanization-1851",
@@ -9980,7 +10461,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=183e709c-5a7f-44b9-a633-51eb0cd81f0b&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IN"
+   ]
   },
   {
    "id": "cn-manchester-cellars-1793",
@@ -10069,7 +10553,12 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=183e709c-5a7f-44b9-a633-51eb0cd81f0b&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN",
+    "IN",
+    "IR"
+   ]
   },
   {
    "id": "cn-jingzhang-railway",
@@ -10110,7 +10599,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=183e709c-5a7f-44b9-a633-51eb0cd81f0b&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "cn-china-high-speed-rail",
@@ -10150,7 +10642,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=183e709c-5a7f-44b9-a633-51eb0cd81f0b&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "cn-qinghai-tibet-railway",
@@ -10192,7 +10687,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=183e709c-5a7f-44b9-a633-51eb0cd81f0b&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "cn-wen-yi-lun-wu-youxing",
@@ -10236,7 +10734,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=183e709c-5a7f-44b9-a633-51eb0cd81f0b&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "cn-variolation-smallpox",
@@ -10277,7 +10778,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=183e709c-5a7f-44b9-a633-51eb0cd81f0b&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "cn-hua-tuo-anesthesia",
@@ -10320,7 +10824,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=183e709c-5a7f-44b9-a633-51eb0cd81f0b&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "cn-artemisinin-tu-youyou",
@@ -10363,7 +10870,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=183e709c-5a7f-44b9-a633-51eb0cd81f0b&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "cn-northeast-plague-wu-liande",
@@ -10407,7 +10917,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=183e709c-5a7f-44b9-a633-51eb0cd81f0b&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "cn-schistosomiasis-yujiang-mao",
@@ -10490,7 +11003,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=183e709c-5a7f-44b9-a633-51eb0cd81f0b&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "cn-covid-huoshenshan-2020",
@@ -10533,7 +11049,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=183e709c-5a7f-44b9-a633-51eb0cd81f0b&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "cn-confucius-ren-li",
@@ -10575,7 +11094,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=f2442c65-9148-47ee-9d57-37e6f801fdb4&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "cn-hundred-schools-han-orthodoxy",
@@ -10619,7 +11141,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=f2442c65-9148-47ee-9d57-37e6f801fdb4&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "cn-buddhism-sinicization",
@@ -10665,7 +11190,11 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=f2442c65-9148-47ee-9d57-37e6f801fdb4&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN",
+    "IN"
+   ]
   },
   {
    "id": "cn-four-inventions",
@@ -10712,7 +11241,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=f2442c65-9148-47ee-9d57-37e6f801fdb4&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "cn-ricci-jesuits-west-learning",
@@ -10760,7 +11292,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=f2442c65-9148-47ee-9d57-37e6f801fdb4&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "cn-chinese-culture-east-asia",
@@ -10803,7 +11338,11 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=f2442c65-9148-47ee-9d57-37e6f801fdb4&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN",
+    "JP"
+   ]
   },
   {
    "id": "cn-modern-transformation",
@@ -10852,7 +11391,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=f2442c65-9148-47ee-9d57-37e6f801fdb4&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "cn-womens-rights-dawn-1910s",
@@ -10895,7 +11437,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=f2442c65-9148-47ee-9d57-37e6f801fdb4&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "cn-cuneiform-gilgamesh",
@@ -10982,7 +11527,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=f2442c65-9148-47ee-9d57-37e6f801fdb4&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "EG"
+   ]
   },
   {
    "id": "cn-ancient-egypt-culture",
@@ -11027,7 +11575,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=f2442c65-9148-47ee-9d57-37e6f801fdb4&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "EG"
+   ]
   },
   {
    "id": "cn-arabic-suspension-poems",
@@ -11111,7 +11662,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=f2442c65-9148-47ee-9d57-37e6f801fdb4&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR"
+   ]
   },
   {
    "id": "cn-twelve-tables-rome",
@@ -11197,7 +11751,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=f2442c65-9148-47ee-9d57-37e6f801fdb4&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IN"
+   ]
   },
   {
    "id": "cn-mesoamerican-andean-cultures",
@@ -11243,7 +11800,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=f2442c65-9148-47ee-9d57-37e6f801fdb4&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "MX"
+   ]
   },
   {
    "id": "cn-indo-european-migrations",
@@ -11288,7 +11848,13 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=f2442c65-9148-47ee-9d57-37e6f801fdb4&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR",
+    "IN",
+    "IR",
+    "TR"
+   ]
   },
   {
    "id": "cn-eurasian-nomadic-migrations",
@@ -11342,7 +11908,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=f2442c65-9148-47ee-9d57-37e6f801fdb4&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "cn-colonial-america-population-change",
@@ -11390,7 +11959,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=f2442c65-9148-47ee-9d57-37e6f801fdb4&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "MX"
+   ]
   },
   {
    "id": "cn-chinese-coolies-america-oceania",
@@ -11438,7 +12010,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=f2442c65-9148-47ee-9d57-37e6f801fdb4&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "cn-refugees-modern-world",
@@ -11487,7 +12062,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=f2442c65-9148-47ee-9d57-37e6f801fdb4&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "cn-silk-road-cultural-exchange",
@@ -11538,7 +12116,11 @@ window.WORLD = {
    "status": "verified",
    "alignment": {
     "global_key": "silk-road"
-   }
+   },
+   "about": [
+    "CN",
+    "IR"
+   ]
   },
   {
    "id": "cn-zheng-he-maritime-peak",
@@ -11580,7 +12162,11 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=f2442c65-9148-47ee-9d57-37e6f801fdb4&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN",
+    "IN"
+   ]
   },
   {
    "id": "cn-tea-trade-culture",
@@ -11628,7 +12214,11 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=f2442c65-9148-47ee-9d57-37e6f801fdb4&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN",
+    "JP"
+   ]
   },
   {
    "id": "cn-alexander-hellenistic",
@@ -11684,7 +12274,13 @@ window.WORLD = {
    "status": "verified",
    "alignment": {
     "global_key": "alexander-conquests"
-   }
+   },
+   "about": [
+    "EG",
+    "GR",
+    "IN",
+    "IR"
+   ]
   },
   {
    "id": "cn-mongol-west",
@@ -11739,7 +12335,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=f2442c65-9148-47ee-9d57-37e6f801fdb4&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "cn-american-culture",
@@ -11896,7 +12495,11 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=f2442c65-9148-47ee-9d57-37e6f801fdb4&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN",
+    "IN"
+   ]
   },
   {
    "id": "cn-wwii-colonial-collapse",
@@ -11990,7 +12593,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=f2442c65-9148-47ee-9d57-37e6f801fdb4&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "cn-printed-book-revolution",
@@ -12035,7 +12641,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=f2442c65-9148-47ee-9d57-37e6f801fdb4&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "cn-palace-museum-founding",
@@ -12077,7 +12686,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=f2442c65-9148-47ee-9d57-37e6f801fdb4&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "cn-gaokao-restoration-post-crc",
@@ -12119,7 +12731,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=f2442c65-9148-47ee-9d57-37e6f801fdb4&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "cn-china-joins-world-heritage-convention",
@@ -12162,7 +12777,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=f2442c65-9148-47ee-9d57-37e6f801fdb4&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "cn-liangzhu-world-heritage-2019",
@@ -12204,7 +12822,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=f2442c65-9148-47ee-9d57-37e6f801fdb4&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "cn-beijing-library-founding",
@@ -12250,7 +12871,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=f2442c65-9148-47ee-9d57-37e6f801fdb4&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "cn-alexandria-museum-origins",
@@ -12301,7 +12925,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=f2442c65-9148-47ee-9d57-37e6f801fdb4&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "EG"
+   ]
   },
   {
    "id": "eg-narmer-palette",
@@ -12339,7 +12966,10 @@ window.WORLD = {
     "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Secondry/Secondry1/Term1/StudentBook/History_Sec1_Tr1.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "EG"
+   ]
   },
   {
    "id": "eg-palermo-stone",
@@ -12380,7 +13010,10 @@ window.WORLD = {
     "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Secondry/Secondry1/Term1/StudentBook/History_Sec1_Tr1.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "EG"
+   ]
   },
   {
    "id": "eg-ebers-papyrus",
@@ -12420,7 +13053,10 @@ window.WORLD = {
     "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Secondry/Secondry1/Term1/StudentBook/History_Sec1_Tr1.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "EG"
+   ]
   },
   {
    "id": "eg-herodotus-manetho",
@@ -12463,7 +13099,10 @@ window.WORLD = {
     "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Secondry/Secondry1/Term1/StudentBook/History_Sec1_Tr1.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "EG"
+   ]
   },
   {
    "id": "eg-narmer-unification",
@@ -12504,7 +13143,10 @@ window.WORLD = {
     "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Secondry/Secondry1/Term1/StudentBook/History_Sec1_Tr1.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "EG"
+   ]
   },
   {
    "id": "eg-old-kingdom-pyramid-builders",
@@ -12549,7 +13191,10 @@ window.WORLD = {
    "status": "verified",
    "alignment": {
     "global_key": "ancient-egypt-civilization"
-   }
+   },
+   "about": [
+    "EG"
+   ]
   },
   {
    "id": "eg-first-social-revolution",
@@ -12591,7 +13236,10 @@ window.WORLD = {
     "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Secondry/Secondry1/Term1/StudentBook/History_Sec1_Tr1.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "EG"
+   ]
   },
   {
    "id": "eg-hyksos-liberation",
@@ -12634,7 +13282,10 @@ window.WORLD = {
     "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Secondry/Secondry1/Term1/StudentBook/History_Sec1_Tr1.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "EG"
+   ]
   },
   {
    "id": "eg-hatshepsut-expedition-punt",
@@ -12674,7 +13325,10 @@ window.WORLD = {
     "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Secondry/Secondry1/Term1/StudentBook/History_Sec1_Tr1.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "EG"
+   ]
   },
   {
    "id": "eg-egyptian-army-ethics",
@@ -12715,7 +13369,10 @@ window.WORLD = {
     "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Secondry/Secondry1/Term1/StudentBook/History_Sec1_Tr1.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "EG"
+   ]
   },
   {
    "id": "eg-vizier-charge-justice",
@@ -12759,7 +13416,10 @@ window.WORLD = {
     "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Secondry/Secondry1/Term1/StudentBook/History_Sec1_Tr1.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "EG"
+   ]
   },
   {
    "id": "eg-horemheb-laws-maat",
@@ -12805,7 +13465,10 @@ window.WORLD = {
     "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Secondry/Secondry1/Term1/StudentBook/History_Sec1_Tr1.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "EG"
+   ]
   },
   {
    "id": "eg-common-life-daily",
@@ -12846,7 +13509,10 @@ window.WORLD = {
     "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Secondry/Secondry1/Term1/StudentBook/History_Sec1_Tr1.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "EG"
+   ]
   },
   {
    "id": "eg-women-ancient-egypt",
@@ -12890,7 +13556,10 @@ window.WORLD = {
     "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Secondry/Secondry1/Term1/StudentBook/History_Sec1_Tr1.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "EG"
+   ]
   },
   {
    "id": "eg-afterlife-judgment",
@@ -12934,7 +13603,10 @@ window.WORLD = {
     "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Secondry/Secondry1/Term1/StudentBook/History_Sec1_Tr1.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "EG"
+   ]
   },
   {
    "id": "eg-akhenaten-monotheism",
@@ -12979,7 +13651,10 @@ window.WORLD = {
     "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Secondry/Secondry1/Term1/StudentBook/History_Sec1_Tr1.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "EG"
+   ]
   },
   {
    "id": "eg-knowledge-centers-writing",
@@ -13023,7 +13698,10 @@ window.WORLD = {
     "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Secondry/Secondry1/Term1/StudentBook/History_Sec1_Tr1.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "EG"
+   ]
   },
   {
    "id": "eg-pyramid-tomb-evolution",
@@ -13071,7 +13749,10 @@ window.WORLD = {
    "status": "verified",
    "alignment": {
     "global_key": "ancient-egypt-civilization"
-   }
+   },
+   "about": [
+    "EG"
+   ]
   },
   {
    "id": "eg-sumerian-city-states",
@@ -13196,7 +13877,10 @@ window.WORLD = {
    "status": "verified",
    "alignment": {
     "global_key": "code-of-hammurabi"
-   }
+   },
+   "about": [
+    "EG"
+   ]
   },
   {
    "id": "eg-assyrian-oppression",
@@ -13324,7 +14008,10 @@ window.WORLD = {
     "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Secondry/Secondry1/Term1/StudentBook/History_Sec1_Tr1.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR"
+   ]
   },
   {
    "id": "eg-solon-reforms",
@@ -13365,7 +14052,10 @@ window.WORLD = {
     "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Secondry/Secondry1/Term1/StudentBook/History_Sec1_Tr1.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR"
+   ]
   },
   {
    "id": "eg-periclean-golden-age",
@@ -13415,7 +14105,10 @@ window.WORLD = {
    "status": "verified",
    "alignment": {
     "global_key": "periclean-golden-age"
-   }
+   },
+   "about": [
+    "GR"
+   ]
   },
   {
    "id": "eg-first-olympic-games",
@@ -13453,7 +14146,10 @@ window.WORLD = {
     "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Secondry/Secondry1/Term1/StudentBook/History_Sec1_Tr1.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR"
+   ]
   },
   {
    "id": "eg-alexandria-foundation",
@@ -13498,7 +14194,12 @@ window.WORLD = {
     "also": [
      "alexander-conquests"
     ]
-   }
+   },
+   "about": [
+    "EG",
+    "GR",
+    "IR"
+   ]
   },
   {
    "id": "eg-alexandria-museum-library",
@@ -13546,7 +14247,10 @@ window.WORLD = {
    "status": "verified",
    "alignment": {
     "global_key": "library-of-alexandria"
-   }
+   },
+   "about": [
+    "EG"
+   ]
   },
   {
    "id": "eg-cleopatra-death",
@@ -13591,7 +14295,10 @@ window.WORLD = {
     "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Secondry/Secondry1/Term1/StudentBook/History_Sec1_Tr1.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "EG"
+   ]
   },
   {
    "id": "eg-roman-republic-sham-equality",
@@ -13682,7 +14389,11 @@ window.WORLD = {
     "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Secondry/Secondry1/Term1/StudentBook/History_Sec1_Tr1.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "EG",
+    "TR"
+   ]
   },
   {
    "id": "eg-economic-exploitation",
@@ -13725,7 +14436,10 @@ window.WORLD = {
     "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Secondry/Secondry1/Term1/StudentBook/History_Sec1_Tr1.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "EG"
+   ]
   },
   {
    "id": "eg-hadrian-antinoopolis",
@@ -13765,7 +14479,10 @@ window.WORLD = {
     "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Secondry/Secondry1/Term1/StudentBook/History_Sec1_Tr1.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "EG"
+   ]
   },
   {
    "id": "eg-christian-persecution-martyrs",
@@ -13812,7 +14529,10 @@ window.WORLD = {
     "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Secondry/Secondry1/Term1/StudentBook/History_Sec1_Tr1.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "EG"
+   ]
   },
   {
    "id": "eg-egyptian-resistance-roman-corruption",
@@ -13855,7 +14575,10 @@ window.WORLD = {
     "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Secondry/Secondry1/Term1/StudentBook/History_Sec1_Tr1.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "EG"
+   ]
   },
   {
    "id": "eg-arab-conquest-liberation",
@@ -13897,7 +14620,10 @@ window.WORLD = {
     "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Secondry/Secondry1/Term1/StudentBook/History_Sec1_Tr1.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "EG"
+   ]
   },
   {
    "id": "eg-arabian-civilizations",
@@ -14047,7 +14773,10 @@ window.WORLD = {
    "alignment": {
     "global_key": "rise-of-islam",
     "wikidata": "Q432"
-   }
+   },
+   "about": [
+    "ET"
+   ]
   },
   {
    "id": "eg-hijra-to-medina",
@@ -14242,7 +14971,10 @@ window.WORLD = {
    "alignment": {
     "global_key": "rise-of-islam",
     "wikidata": "Q432"
-   }
+   },
+   "about": [
+    "ET"
+   ]
   },
   {
    "id": "eg-hijra-planning",
@@ -14444,7 +15176,10 @@ window.WORLD = {
    "alignment": {
     "global_key": "rise-of-islam",
     "wikidata": "Q432"
-   }
+   },
+   "about": [
+    "EG"
+   ]
   },
   {
    "id": "eg-hypocrites-mosque-dirar",
@@ -14640,7 +15375,10 @@ window.WORLD = {
    "alignment": {
     "global_key": "rise-of-islam",
     "wikidata": "Q432"
-   }
+   },
+   "about": [
+    "GR"
+   ]
   },
   {
    "id": "eg-prophet-muhammad-death",
@@ -14903,7 +15641,10 @@ window.WORLD = {
     "url": "",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IR"
+   ]
   },
   {
    "id": "eg-jerusalem-conquest",
@@ -15035,7 +15776,10 @@ window.WORLD = {
     "url": "",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR"
+   ]
   },
   {
    "id": "eg-constantinople-siege-failure",
@@ -15074,7 +15818,11 @@ window.WORLD = {
     "url": "",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR",
+    "TR"
+   ]
   },
   {
    "id": "eg-conquest-of-al-andalus",
@@ -15261,7 +16009,11 @@ window.WORLD = {
     "url": "",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "EG",
+    "GR"
+   ]
   },
   {
    "id": "eg-fustat-mosque-year-of-ramada",
@@ -15305,7 +16057,10 @@ window.WORLD = {
     "url": "",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "EG"
+   ]
   },
   {
    "id": "eg-tulunid-state-ahmad-ibn-tulun",
@@ -15352,7 +16107,10 @@ window.WORLD = {
     "url": "",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "EG"
+   ]
   },
   {
    "id": "eg-ikhshidid-state-muhammad-ibn-tughj",
@@ -15397,7 +16155,10 @@ window.WORLD = {
     "url": "",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "EG"
+   ]
   },
   {
    "id": "eg-fatimid-conquest-egypt",
@@ -15439,7 +16200,10 @@ window.WORLD = {
     "url": "",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "EG"
+   ]
   },
   {
    "id": "eg-fatimid-cairo-foundation",
@@ -15482,7 +16246,10 @@ window.WORLD = {
     "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Secondry/Secondry2/Term1/StudentBook/History_Sec2_Tr1.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "EG"
+   ]
   },
   {
    "id": "eg-mustansir-famine",
@@ -15523,7 +16290,10 @@ window.WORLD = {
     "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Secondry/Secondry2/Term1/StudentBook/History_Sec2_Tr1.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "EG"
+   ]
   },
   {
    "id": "eg-fatimid-women-politics",
@@ -15565,7 +16335,10 @@ window.WORLD = {
     "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Secondry/Secondry2/Term1/StudentBook/History_Sec2_Tr1.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "EG"
+   ]
   },
   {
    "id": "eg-battle-hattin",
@@ -15668,7 +16441,10 @@ window.WORLD = {
    "alignment": {
     "global_key": "crusades",
     "wikidata": "Q12546"
-   }
+   },
+   "about": [
+    "EG"
+   ]
   },
   {
    "id": "eg-ain-jalut",
@@ -15715,7 +16491,10 @@ window.WORLD = {
    "alignment": {
     "global_key": "mongol-invasions",
     "wikidata": "Q2092093"
-   }
+   },
+   "about": [
+    "EG"
+   ]
   },
   {
    "id": "eg-caliphate-system",
@@ -15933,7 +16712,10 @@ window.WORLD = {
     "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Secondry/Secondry2/Term1/StudentBook/History_Sec2_Tr1.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "EG"
+   ]
   },
   {
    "id": "eg-jizya-covenant",
@@ -16031,7 +16813,10 @@ window.WORLD = {
     "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Secondry/Secondry2/Term1/StudentBook/History_Sec2_Tr1.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "EG"
+   ]
   },
   {
    "id": "eg-industry",
@@ -16079,7 +16864,11 @@ window.WORLD = {
     "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Secondry/Secondry2/Term1/StudentBook/History_Sec2_Tr1.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "EG",
+    "IN"
+   ]
   },
   {
    "id": "eg-trade-spread-islam",
@@ -16218,7 +17007,10 @@ window.WORLD = {
     "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Secondry/Secondry2/Term1/StudentBook/History_Sec2_Tr1.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "EG"
+   ]
   },
   {
    "id": "eg-ziryab-etiquette-europe",
@@ -16525,7 +17317,10 @@ window.WORLD = {
     "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Secondry/Secondry2/Term1/StudentBook/History_Sec2_Tr1.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "EG"
+   ]
   },
   {
    "id": "eg-influence-europe-architecture",
@@ -16569,7 +17364,11 @@ window.WORLD = {
     "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Secondry/Secondry2/Term1/StudentBook/History_Sec2_Tr1.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR",
+    "TR"
+   ]
   },
   {
    "id": "eg-alexandria-resistance",
@@ -16612,7 +17411,10 @@ window.WORLD = {
     "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Secondry/Secondry3/Term1/StudentBook/History_Sec3.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "EG"
+   ]
   },
   {
    "id": "eg-battle-of-aboukir-bay",
@@ -16654,7 +17456,10 @@ window.WORLD = {
    "status": "verified",
    "alignment": {
     "global_key": "french-revolution"
-   }
+   },
+   "about": [
+    "EG"
+   ]
   },
   {
    "id": "eg-first-cairo-uprising",
@@ -16697,7 +17502,10 @@ window.WORLD = {
     "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Secondry/Secondry3/Term1/StudentBook/History_Sec3.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "EG"
+   ]
   },
   {
    "id": "eg-assassination-of-kleber",
@@ -16738,7 +17546,10 @@ window.WORLD = {
     "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Secondry/Secondry3/Term1/StudentBook/History_Sec3.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "EG"
+   ]
   },
   {
    "id": "eg-egyptian-scientific-legacy",
@@ -16781,7 +17592,10 @@ window.WORLD = {
     "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Secondry/Secondry3/Term1/StudentBook/History_Sec3.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "EG"
+   ]
   },
   {
    "id": "eg-after-french-withdrawal",
@@ -16827,7 +17641,11 @@ window.WORLD = {
     "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Secondry/Secondry3/Term1/StudentBook/History_Sec3.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "EG",
+    "TR"
+   ]
   },
   {
    "id": "eg-popular-revolution-1805",
@@ -16874,7 +17692,10 @@ window.WORLD = {
     "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Secondry/Secondry3/Term1/StudentBook/History_Sec3.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "EG"
+   ]
   },
   {
    "id": "eg-citadel-massacre",
@@ -16916,7 +17737,10 @@ window.WORLD = {
     "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Secondry/Secondry3/Term1/StudentBook/History_Sec3.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "EG"
+   ]
   },
   {
    "id": "eg-economic-monopoly",
@@ -16959,7 +17783,10 @@ window.WORLD = {
     "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Secondry/Secondry3/Term1/StudentBook/History_Sec3.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "EG"
+   ]
   },
   {
    "id": "eg-morea-war",
@@ -17004,7 +17831,12 @@ window.WORLD = {
     "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Secondry/Secondry3/Term1/StudentBook/History_Sec3.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "EG",
+    "GR",
+    "TR"
+   ]
   },
   {
    "id": "eg-educational-missions",
@@ -17052,7 +17884,10 @@ window.WORLD = {
     "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Secondry/Secondry3/Term1/StudentBook/History_Sec3.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "EG"
+   ]
   },
   {
    "id": "eg-conquest-of-syria-1831",
@@ -17098,7 +17933,11 @@ window.WORLD = {
     "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Secondry/Secondry3/Term1/StudentBook/History_Sec3.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "EG",
+    "TR"
+   ]
   },
   {
    "id": "eg-nizip-victory-london-settlement",
@@ -17143,7 +17982,11 @@ window.WORLD = {
     "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Secondry/Secondry3/Term1/StudentBook/History_Sec3.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "EG",
+    "TR"
+   ]
   },
   {
    "id": "eg-fall-of-monopoly",
@@ -17188,7 +18031,10 @@ window.WORLD = {
     "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Secondry/Secondry3/Term1/StudentBook/History_Sec3.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "EG"
+   ]
   },
   {
    "id": "eg-suez-canal-concession",
@@ -17232,7 +18078,10 @@ window.WORLD = {
     "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Secondry/Secondry3/Term1/StudentBook/History_Sec3.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "EG"
+   ]
   },
   {
    "id": "eg-ismail-cultural-renaissance",
@@ -17280,7 +18129,10 @@ window.WORLD = {
     "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Secondry/Secondry3/Term1/StudentBook/History_Sec3.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "EG"
+   ]
   },
   {
    "id": "eg-egypt-role-horn-africa",
@@ -17329,7 +18181,11 @@ window.WORLD = {
     "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Secondry/Secondry3/Term1/StudentBook/History_Sec3.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "EG",
+    "ET"
+   ]
   },
   {
    "id": "eg-ismail-firmans-independence",
@@ -17373,7 +18229,11 @@ window.WORLD = {
     "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Secondry/Secondry3/Term1/StudentBook/History_Sec3.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "EG",
+    "TR"
+   ]
   },
   {
    "id": "eg-financial-crisis-foreign-control",
@@ -17418,7 +18278,10 @@ window.WORLD = {
     "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Secondry/Secondry3/Term1/StudentBook/History_Sec3.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "EG"
+   ]
   },
   {
    "id": "eg-first-abidin-demonstration",
@@ -17463,7 +18326,11 @@ window.WORLD = {
     "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Secondry/Secondry3/Term1/StudentBook/History_Sec3.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "EG",
+    "TR"
+   ]
   },
   {
    "id": "eg-second-abidin-demonstration",
@@ -17508,7 +18375,10 @@ window.WORLD = {
     "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Secondry/Secondry3/Term1/StudentBook/History_Sec3.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "EG"
+   ]
   },
   {
    "id": "eg-assembly-budget-constitution-1882",
@@ -17553,7 +18423,10 @@ window.WORLD = {
     "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Secondry/Secondry3/Term1/StudentBook/History_Sec3.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "EG"
+   ]
   },
   {
    "id": "eg-dual-control-ultimatum",
@@ -17598,7 +18471,10 @@ window.WORLD = {
     "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Secondry/Secondry3/Term1/StudentBook/History_Sec3.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "EG"
+   ]
   },
   {
    "id": "eg-alexandria-massacre-istanbul-pact",
@@ -17644,7 +18520,11 @@ window.WORLD = {
     "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Secondry/Secondry3/Term1/StudentBook/History_Sec3.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "EG",
+    "TR"
+   ]
   },
   {
    "id": "eg-battle-tel-el-kebir",
@@ -17693,7 +18573,10 @@ window.WORLD = {
    "status": "verified",
    "alignment": {
     "global_key": "urabi-revolt"
-   }
+   },
+   "about": [
+    "EG"
+   ]
   },
   {
    "id": "eg-urabi-revolt-failure",
@@ -17735,7 +18618,11 @@ window.WORLD = {
    "status": "verified",
    "alignment": {
     "global_key": "urabi-revolt"
-   }
+   },
+   "about": [
+    "EG",
+    "TR"
+   ]
   },
   {
    "id": "eg-british-occupation-economy",
@@ -17780,7 +18667,10 @@ window.WORLD = {
     "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Secondry/Secondry3/Term1/StudentBook/History_Sec3.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "EG"
+   ]
   },
   {
    "id": "eg-fashoda-incident",
@@ -17826,7 +18716,10 @@ window.WORLD = {
     "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Secondry/Secondry3/Term1/StudentBook/History_Sec3.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "EG"
+   ]
   },
   {
    "id": "eg-denishouay-incident",
@@ -17871,7 +18764,10 @@ window.WORLD = {
     "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Secondry/Secondry3/Term1/StudentBook/History_Sec3.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "EG"
+   ]
   },
   {
    "id": "eg-muhammad-farid-exile",
@@ -17920,7 +18816,10 @@ window.WORLD = {
    "status": "verified",
    "alignment": {
     "global_key": "national-liberation"
-   }
+   },
+   "about": [
+    "EG"
+   ]
   },
   {
    "id": "eg-1919-revolution",
@@ -17975,7 +18874,10 @@ window.WORLD = {
     "also": [
      "wwi"
     ]
-   }
+   },
+   "about": [
+    "EG"
+   ]
   },
   {
    "id": "eg-1923-constitution-popular-ministry",
@@ -18023,7 +18925,10 @@ window.WORLD = {
     "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Secondry/Secondry3/Term1/StudentBook/History_Sec3.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "EG"
+   ]
   },
   {
    "id": "eg-1936-treaty",
@@ -18071,7 +18976,10 @@ window.WORLD = {
    "status": "verified",
    "alignment": {
     "global_key": "national-liberation"
-   }
+   },
+   "about": [
+    "EG"
+   ]
   },
   {
    "id": "eg-1942-feb-4-incident",
@@ -18117,7 +19025,10 @@ window.WORLD = {
     "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Secondry/Secondry3/Term1/StudentBook/History_Sec3.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "EG"
+   ]
   },
   {
    "id": "eg-1951-abrogation-cairo-fire",
@@ -18172,7 +19083,10 @@ window.WORLD = {
    "status": "verified",
    "alignment": {
     "global_key": "national-liberation"
-   }
+   },
+   "about": [
+    "EG"
+   ]
   },
   {
    "id": "eg-officers-club-elections",
@@ -18224,7 +19138,10 @@ window.WORLD = {
    "status": "verified",
    "alignment": {
     "global_key": "national-liberation"
-   }
+   },
+   "about": [
+    "EG"
+   ]
   },
   {
    "id": "eg-july-23-revolution",
@@ -18273,7 +19190,10 @@ window.WORLD = {
    "status": "verified",
    "alignment": {
     "global_key": "national-liberation"
-   }
+   },
+   "about": [
+    "EG"
+   ]
   },
   {
    "id": "eg-farouk-abdication",
@@ -18318,7 +19238,10 @@ window.WORLD = {
     "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Secondry/Secondry3/Term1/StudentBook/History_Sec3.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "EG"
+   ]
   },
   {
    "id": "eg-evacuation-suez-nationalization",
@@ -18365,7 +19288,10 @@ window.WORLD = {
    "status": "verified",
    "alignment": {
     "global_key": "national-liberation"
-   }
+   },
+   "about": [
+    "EG"
+   ]
   },
   {
    "id": "eg-nasser-death-sadat-october-war",
@@ -18409,7 +19335,10 @@ window.WORLD = {
     "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Secondry/Secondry3/Term1/StudentBook/History_Sec3.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "EG"
+   ]
   },
   {
    "id": "eg-colonial-gulf",
@@ -18452,7 +19381,11 @@ window.WORLD = {
     "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Secondry/Secondry3/Term1/StudentBook/History_Sec3.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "EG",
+    "IN"
+   ]
   },
   {
    "id": "eg-algeria-conquest",
@@ -18604,7 +19537,10 @@ window.WORLD = {
    "status": "verified",
    "alignment": {
     "global_key": "national-liberation"
-   }
+   },
+   "about": [
+    "EG"
+   ]
   },
   {
    "id": "eg-tunisia-morocco-independence",
@@ -18704,7 +19640,10 @@ window.WORLD = {
    "status": "verified",
    "alignment": {
     "global_key": "national-liberation"
-   }
+   },
+   "about": [
+    "EG"
+   ]
   },
   {
    "id": "eg-arab-revolt-1916",
@@ -18753,7 +19692,10 @@ window.WORLD = {
    "status": "verified",
    "alignment": {
     "global_key": "wwi"
-   }
+   },
+   "about": [
+    "TR"
+   ]
   },
   {
    "id": "eg-sykes-picot-1916",
@@ -18935,7 +19877,10 @@ window.WORLD = {
     "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Secondry/Secondry3/Term1/StudentBook/History_Sec3.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "EG"
+   ]
   },
   {
    "id": "eg-arab-nationalism-interwar",
@@ -18972,7 +19917,10 @@ window.WORLD = {
     "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Secondry/Secondry3/Term1/StudentBook/History_Sec3.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "EG"
+   ]
   },
   {
    "id": "eg-arab-league-founding-1945",
@@ -19017,7 +19965,10 @@ window.WORLD = {
     "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Secondry/Secondry3/Term1/StudentBook/History_Sec3.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "EG"
+   ]
   },
   {
    "id": "eg-balfour-declaration-1917",
@@ -19249,7 +20200,10 @@ window.WORLD = {
    "status": "verified",
    "alignment": {
     "global_key": "nakba-1948"
-   }
+   },
+   "about": [
+    "EG"
+   ]
   },
   {
    "id": "eg-tripartite-aggression-1956",
@@ -19299,7 +20253,10 @@ window.WORLD = {
    "status": "verified",
    "alignment": {
     "global_key": "resource-sovereignty"
-   }
+   },
+   "about": [
+    "EG"
+   ]
   },
   {
    "id": "eg-june-1967-war",
@@ -19350,7 +20307,10 @@ window.WORLD = {
     "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Secondry/Secondry3/Term1/StudentBook/History_Sec3.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "EG"
+   ]
   },
   {
    "id": "eg-october-war-1973",
@@ -19403,7 +20363,10 @@ window.WORLD = {
    "status": "verified",
    "alignment": {
     "global_key": "october-war-1973"
-   }
+   },
+   "about": [
+    "EG"
+   ]
   },
   {
    "id": "eg-camp-david-peace-1979",
@@ -19499,7 +20462,10 @@ window.WORLD = {
     "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Secondry/Secondry3/Term1/StudentBook/History_Sec3.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "EG"
+   ]
   },
   {
    "id": "eg-morsi-rule",
@@ -19542,7 +20508,10 @@ window.WORLD = {
     "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Secondry/Secondry3/Term1/StudentBook/History_Sec3.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "EG"
+   ]
   },
   {
    "id": "eg-military-statement-june23",
@@ -19584,7 +20553,10 @@ window.WORLD = {
     "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Secondry/Secondry3/Term1/StudentBook/History_Sec3.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "EG"
+   ]
   },
   {
    "id": "eg-june30-revolution",
@@ -19632,7 +20604,10 @@ window.WORLD = {
     "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Secondry/Secondry3/Term1/StudentBook/History_Sec3.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "EG"
+   ]
   },
   {
    "id": "eg-sisi-election",
@@ -19676,7 +20651,10 @@ window.WORLD = {
     "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Secondry/Secondry3/Term1/StudentBook/History_Sec3.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "EG"
+   ]
   },
   {
    "id": "et-unifications-italy-germany",
@@ -19861,7 +20839,10 @@ window.WORLD = {
     "url": "https://elearn.moe.gov.et/storage/Text%20book%20new/History/20_History_Grade_10_Students_TextBook_final_version_JULY_2022.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "EG"
+   ]
   },
   {
    "id": "et-battle-of-ayshal",
@@ -19902,7 +20883,10 @@ window.WORLD = {
     "url": "https://elearn.moe.gov.et/storage/Text%20book%20new/History/20_History_Grade_10_Students_TextBook_final_version_JULY_2022.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "ET"
+   ]
   },
   {
    "id": "et-coronation-tewodros",
@@ -19945,7 +20929,10 @@ window.WORLD = {
     "url": "https://elearn.moe.gov.et/storage/Text%20book%20new/History/20_History_Grade_10_Students_TextBook_final_version_JULY_2022.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "ET"
+   ]
   },
   {
    "id": "et-tewodros-reforms-maqdala",
@@ -20030,7 +21017,10 @@ window.WORLD = {
     "url": "https://elearn.moe.gov.et/storage/Text%20book%20new/History/20_History_Grade_10_Students_TextBook_final_version_JULY_2022.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "ET"
+   ]
   },
   {
    "id": "et-woyyane-revolt",
@@ -20074,7 +21064,10 @@ window.WORLD = {
     "url": "https://elearn.moe.gov.et/storage/Text%20book%20new/History/20_History_Grade_10_Students_TextBook_final_version_JULY_2022.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "ET"
+   ]
   },
   {
    "id": "et-1960-coup",
@@ -20118,7 +21111,10 @@ window.WORLD = {
     "url": "https://elearn.moe.gov.et/storage/Text%20book%20new/History/20_History_Grade_10_Students_TextBook_final_version_JULY_2022.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "ET"
+   ]
   },
   {
    "id": "et-1974-revolution",
@@ -20164,7 +21160,10 @@ window.WORLD = {
     "url": "https://elearn.moe.gov.et/storage/Text%20book%20new/History/20_History_Grade_10_Students_TextBook_final_version_JULY_2022.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "ET"
+   ]
   },
   {
    "id": "et-red-terror",
@@ -20208,7 +21207,10 @@ window.WORLD = {
     "url": "https://elearn.moe.gov.et/storage/Text%20book%20new/History/20_History_Grade_10_Students_TextBook_final_version_JULY_2022.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "ET"
+   ]
   },
   {
    "id": "et-ethio-somalia-war-1977",
@@ -20251,7 +21253,10 @@ window.WORLD = {
     "url": "https://elearn.moe.gov.et/storage/Text%20book%20new/History/20_History_Grade_10_Students_TextBook_final_version_JULY_2022.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "ET"
+   ]
   },
   {
    "id": "et-fall-of-derg",
@@ -20296,7 +21301,10 @@ window.WORLD = {
     "url": "https://elearn.moe.gov.et/storage/Text%20book%20new/History/20_History_Grade_10_Students_TextBook_final_version_JULY_2022.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "ET"
+   ]
   },
   {
    "id": "et-oau-founding-1963",
@@ -20340,7 +21348,10 @@ window.WORLD = {
     "url": "https://elearn.moe.gov.et/storage/Text%20book%20new/History/20_History_Grade_10_Students_TextBook_final_version_JULY_2022.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "ET"
+   ]
   },
   {
    "id": "et-maqdala-1868",
@@ -20385,7 +21396,10 @@ window.WORLD = {
     "url": "https://elearn.moe.gov.et/storage/Text%20book%20new/History/20_History_Grade_10_Students_TextBook_final_version_JULY_2022.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "ET"
+   ]
   },
   {
    "id": "et-metemma-1889",
@@ -20430,7 +21444,10 @@ window.WORLD = {
     "url": "https://elearn.moe.gov.et/storage/Text%20book%20new/History/20_History_Grade_10_Students_TextBook_final_version_JULY_2022.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "ET"
+   ]
   },
   {
    "id": "et-adwa-1896",
@@ -20483,7 +21500,10 @@ window.WORLD = {
     "url": "https://elearn.moe.gov.et/storage/Text%20book%20new/History/20_History_Grade_10_Students_TextBook_final_version_JULY_2022.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "ET"
+   ]
   },
   {
    "id": "et-diarchy-sagale",
@@ -20532,7 +21552,10 @@ window.WORLD = {
     "url": "https://elearn.moe.gov.et/storage/Text%20book%20new/History/20_History_Grade_10_Students_TextBook_final_version_JULY_2022.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "ET"
+   ]
   },
   {
    "id": "et-italian-invasion-graziani-massacre",
@@ -20595,7 +21618,10 @@ window.WORLD = {
     "url": "https://elearn.moe.gov.et/storage/Text%20book%20new/History/20_History_Grade_10_Students_TextBook_final_version_JULY_2022.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "ET"
+   ]
   },
   {
    "id": "et-liberation-1941",
@@ -20647,7 +21673,10 @@ window.WORLD = {
     "url": "https://elearn.moe.gov.et/storage/Text%20book%20new/History/20_History_Grade_10_Students_TextBook_final_version_JULY_2022.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "ET"
+   ]
   },
   {
    "id": "et-1991-transitional-charter",
@@ -20695,7 +21724,10 @@ window.WORLD = {
     "url": "https://elearn.moe.gov.et/storage/Text%20book%20new/History/20_History_Grade_10_Students_TextBook_final_version_JULY_2022.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "ET"
+   ]
   },
   {
    "id": "et-1995-constitution",
@@ -20738,7 +21770,10 @@ window.WORLD = {
     "url": "https://elearn.moe.gov.et/storage/Text%20book%20new/History/20_History_Grade_10_Students_TextBook_final_version_JULY_2022.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "ET"
+   ]
   },
   {
    "id": "et-grand-ethiopian-renaissance-dam",
@@ -20782,7 +21817,11 @@ window.WORLD = {
     "url": "https://elearn.moe.gov.et/storage/Text%20book%20new/History/20_History_Grade_10_Students_TextBook_final_version_JULY_2022.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "EG",
+    "ET"
+   ]
   },
   {
    "id": "et-siinqee-women-institution",
@@ -20824,7 +21863,10 @@ window.WORLD = {
     "url": "https://elearn.moe.gov.et/storage/Text%20book%20new/History/20_History_Grade_10_Students_TextBook_final_version_JULY_2022.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "ET"
+   ]
   },
   {
    "id": "et-unesco-world-heritage-sites",
@@ -20870,7 +21912,10 @@ window.WORLD = {
     "url": "https://elearn.moe.gov.et/storage/Text%20book%20new/History/20_History_Grade_10_Students_TextBook_final_version_JULY_2022.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "ET"
+   ]
   },
   {
    "id": "et-great-depression",
@@ -20960,7 +22005,10 @@ window.WORLD = {
     "url": "https://elearn.moe.gov.et/storage/Text%20book%20new/History/20_History_Grade_10_Students_TextBook_final_version_JULY_2022.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "JP"
+   ]
   },
   {
    "id": "et-italo-ethiopian-war",
@@ -21007,7 +22055,10 @@ window.WORLD = {
     "url": "https://elearn.moe.gov.et/storage/Text%20book%20new/History/20_History_Grade_10_Students_TextBook_final_version_JULY_2022.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "ET"
+   ]
   },
   {
    "id": "et-world-war-ii-atomic-bombs",
@@ -21064,7 +22115,10 @@ window.WORLD = {
     "url": "https://elearn.moe.gov.et/storage/Text%20book%20new/History/20_History_Grade_10_Students_TextBook_final_version_JULY_2022.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "JP"
+   ]
   },
   {
    "id": "et-cold-war-begins",
@@ -21296,7 +22350,10 @@ window.WORLD = {
     "url": "https://elearn.moe.gov.et/storage/2023%20Text%20books/G11-History-STB-2023-web.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "ET"
+   ]
   },
   {
    "id": "et-amde-tsiyon-expansion",
@@ -21344,7 +22401,10 @@ window.WORLD = {
     "url": "https://elearn.moe.gov.et/storage/2023%20Text%20books/G11-History-STB-2023-web.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "ET"
+   ]
   },
   {
    "id": "et-battle-of-shimbra-kure",
@@ -21387,7 +22447,10 @@ window.WORLD = {
     "url": "https://elearn.moe.gov.et/storage/2023%20Text%20books/G11-History-STB-2023-web.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "ET"
+   ]
   },
   {
    "id": "et-white-settlement-south-africa",
@@ -21433,7 +22496,10 @@ window.WORLD = {
     "url": "https://elearn.moe.gov.et/storage/2023%20Text%20books/G11-History-STB-2023-web.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IN"
+   ]
   },
   {
    "id": "et-scientific-revolution-enlightenment",
@@ -21528,7 +22594,11 @@ window.WORLD = {
     "url": "https://elearn.moe.gov.et/storage/2023%20Text%20books/G11-History-STB-2023-web.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "EG",
+    "TR"
+   ]
   },
   {
    "id": "et-empire-of-mali",
@@ -21620,7 +22690,11 @@ window.WORLD = {
     "url": "https://elearn.moe.gov.et/storage/2023%20Text%20books/G11-History-STB-2023-web.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN",
+    "IR"
+   ]
   },
   {
    "id": "et-great-zimbabwe",
@@ -21750,7 +22824,10 @@ window.WORLD = {
     "url": "https://elearn.moe.gov.et/storage/2023%20Text%20books/G11-History-STB-2023-web.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "ET"
+   ]
   },
   {
    "id": "et-mintiwab-empress",
@@ -21885,7 +22962,10 @@ window.WORLD = {
     "url": "https://elearn.moe.gov.et/storage/2023%20Text%20books/G11-History-STB-2023-web.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "ET"
+   ]
   },
   {
    "id": "et-industrial-revolution",
@@ -21935,7 +23015,10 @@ window.WORLD = {
    "status": "verified",
    "alignment": {
     "global_key": "industrial-revolution"
-   }
+   },
+   "about": [
+    "IN"
+   ]
   },
   {
    "id": "et-american-war-of-independence",
@@ -22133,7 +23216,10 @@ window.WORLD = {
     "url": "https://elearn.moe.gov.et/storage/2023%20Text%20books/G11-History-STB-2023-web.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "ET"
+   ]
   },
   {
    "id": "et-oromo-population-movement",
@@ -22181,7 +23267,10 @@ window.WORLD = {
     "url": "https://elearn.moe.gov.et/storage/2023%20Text%20books/G11-History-STB-2023-web.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "ET"
+   ]
   },
   {
    "id": "et-gondarine-period",
@@ -22367,7 +23456,10 @@ window.WORLD = {
     "url": "https://elearn.moe.gov.et/storage/2023%20Text%20books/G11-History-STB-2023-web.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "ET"
+   ]
   },
   {
    "id": "et-ezana-conversion-nine-saints",
@@ -22411,7 +23503,10 @@ window.WORLD = {
     "url": "https://elearn.moe.gov.et/storage/2023%20Text%20books/G11-History-STB-2023-web.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "ET"
+   ]
   },
   {
    "id": "et-hijra-aksum-615",
@@ -22458,7 +23553,10 @@ window.WORLD = {
    "status": "verified",
    "alignment": {
     "global_key": "rise-of-islam"
-   }
+   },
+   "about": [
+    "ET"
+   ]
   },
   {
    "id": "et-aksum-great-power-trade",
@@ -22506,7 +23604,10 @@ window.WORLD = {
     "url": "https://elearn.moe.gov.et/storage/2023%20Text%20books/G11-History-STB-2023-web.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "ET"
+   ]
   },
   {
    "id": "et-zagwe-second-jerusalem",
@@ -22551,7 +23652,10 @@ window.WORLD = {
     "url": "https://elearn.moe.gov.et/storage/2023%20Text%20books/G11-History-STB-2023-web.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "ET"
+   ]
   },
   {
    "id": "et-ethiopian-historiography-imbalance",
@@ -22595,7 +23699,10 @@ window.WORLD = {
     "url": "https://elearn.moe.gov.et/storage/2023%20Text%20books/G11-History-STB-2023-web.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "ET"
+   ]
   },
   {
    "id": "et-cradle-of-humankind",
@@ -22643,7 +23750,10 @@ window.WORLD = {
     "url": "https://elearn.moe.gov.et/storage/2023%20Text%20books/G11-History-STB-2023-web.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "ET"
+   ]
   },
   {
    "id": "et-neolithic-revolution-ethiopia",
@@ -22687,7 +23797,10 @@ window.WORLD = {
     "url": "https://elearn.moe.gov.et/storage/2023%20Text%20books/G11-History-STB-2023-web.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "ET"
+   ]
   },
   {
    "id": "et-ezana-sacks-meroe",
@@ -22727,7 +23840,10 @@ window.WORLD = {
     "url": "https://elearn.moe.gov.et/storage/2023%20Text%20books/G11-History-STB-2023-web.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "ET"
+   ]
   },
   {
    "id": "et-ancient-egypt-nile",
@@ -22777,7 +23893,11 @@ window.WORLD = {
    "status": "verified",
    "alignment": {
     "global_key": "ancient-egypt-civilization"
-   }
+   },
+   "about": [
+    "EG",
+    "ET"
+   ]
   },
   {
    "id": "et-indus-valley-civilization",
@@ -22824,7 +23944,10 @@ window.WORLD = {
     "url": "https://elearn.moe.gov.et/storage/2023%20Text%20books/G11-History-STB-2023-web.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IN"
+   ]
   },
   {
    "id": "et-athenian-democracy-golden-age",
@@ -22872,7 +23995,10 @@ window.WORLD = {
     "url": "https://elearn.moe.gov.et/storage/2023%20Text%20books/G11-History-STB-2023-web.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR"
+   ]
   },
   {
    "id": "et-charlemagne-coronation",
@@ -23011,7 +24137,11 @@ window.WORLD = {
    "status": "verified",
    "alignment": {
     "global_key": "crusades"
-   }
+   },
+   "about": [
+    "GR",
+    "TR"
+   ]
   },
   {
    "id": "et-empress-wu-zhao",
@@ -23054,7 +24184,10 @@ window.WORLD = {
     "url": "https://elearn.moe.gov.et/storage/2023%20Text%20books/G11-History-STB-2023-web.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "et-ottoman-constantinople",
@@ -23099,7 +24232,11 @@ window.WORLD = {
     "url": "https://elearn.moe.gov.et/storage/2023%20Text%20books/G11-History-STB-2023-web.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR",
+    "TR"
+   ]
   },
   {
    "id": "et-luther-reformation",
@@ -23229,7 +24366,10 @@ window.WORLD = {
     "url": "https://elearn.moe.gov.et/storage/2023%20Text%20books/Grade%2012/G12-History-STB-2023-web.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "ET"
+   ]
   },
   {
    "id": "et-pan-african-manchester-1945",
@@ -23312,7 +24452,10 @@ window.WORLD = {
     "url": "https://elearn.moe.gov.et/storage/2023%20Text%20books/Grade%2012/G12-History-STB-2023-web.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "ET"
+   ]
   },
   {
    "id": "et-2005-election",
@@ -23352,7 +24495,10 @@ window.WORLD = {
     "url": "https://elearn.moe.gov.et/storage/2023%20Text%20books/Grade%2012/G12-History-STB-2023-web.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "ET"
+   ]
   },
   {
    "id": "et-italian-unification",
@@ -23663,7 +24809,10 @@ window.WORLD = {
     "url": "https://elearn.moe.gov.et/storage/2023%20Text%20books/Grade%2012/G12-History-STB-2023-web.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "ET"
+   ]
   },
   {
    "id": "et-ashanti-empire-resistance",
@@ -23755,7 +24904,10 @@ window.WORLD = {
     "url": "https://elearn.moe.gov.et/storage/2023%20Text%20books/Grade%2012/G12-History-STB-2023-web.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "ET"
+   ]
   },
   {
    "id": "et-eritrea-federation-1952",
@@ -23801,7 +24953,10 @@ window.WORLD = {
     "url": "https://elearn.moe.gov.et/storage/2023%20Text%20books/Grade%2012/G12-History-STB-2023-web.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "ET"
+   ]
   },
   {
    "id": "et-1960-coup-attempt",
@@ -23845,7 +25000,10 @@ window.WORLD = {
     "url": "https://elearn.moe.gov.et/storage/2023%20Text%20books/Grade%2012/G12-History-STB-2023-web.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "ET"
+   ]
   },
   {
    "id": "et-gojjam-peasant-rebellion-1968",
@@ -23886,7 +25044,10 @@ window.WORLD = {
     "url": "https://elearn.moe.gov.et/storage/2023%20Text%20books/Grade%2012/G12-History-STB-2023-web.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "ET"
+   ]
   },
   {
    "id": "et-student-movement-tilahun-gizaw-1969",
@@ -23929,7 +25090,11 @@ window.WORLD = {
     "url": "https://elearn.moe.gov.et/storage/2023%20Text%20books/Grade%2012/G12-History-STB-2023-web.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "EG",
+    "ET"
+   ]
   },
   {
    "id": "et-urabi-revolt",
@@ -23977,7 +25142,10 @@ window.WORLD = {
    "status": "verified",
    "alignment": {
     "global_key": "urabi-revolt"
-   }
+   },
+   "about": [
+    "EG"
+   ]
   },
   {
    "id": "et-maji-maji-rebellion",
@@ -24068,7 +25236,10 @@ window.WORLD = {
     "url": "https://elearn.moe.gov.et/storage/2023%20Text%20books/Grade%2012/G12-History-STB-2023-web.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "ET"
+   ]
   },
   {
    "id": "et-yohannis-metemma-1889",
@@ -24113,7 +25284,10 @@ window.WORLD = {
     "url": "https://elearn.moe.gov.et/storage/2023%20Text%20books/Grade%2012/G12-History-STB-2023-web.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "ET"
+   ]
   },
   {
    "id": "et-adwa-campaign-1896",
@@ -24167,7 +25341,10 @@ window.WORLD = {
     "url": "https://elearn.moe.gov.et/storage/2023%20Text%20books/Grade%2012/G12-History-STB-2023-web.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "ET"
+   ]
   },
   {
    "id": "et-1974-popular-uprising",
@@ -24214,7 +25391,10 @@ window.WORLD = {
     "url": "https://elearn.moe.gov.et/storage/2023%20Text%20books/Grade%2012/G12-History-STB-2023-web.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "ET"
+   ]
   },
   {
    "id": "et-bloody-saturday-1974",
@@ -24257,7 +25437,10 @@ window.WORLD = {
     "url": "https://elearn.moe.gov.et/storage/2023%20Text%20books/Grade%2012/G12-History-STB-2023-web.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "ET"
+   ]
   },
   {
    "id": "et-red-terror-1977",
@@ -24303,7 +25486,10 @@ window.WORLD = {
     "url": "https://elearn.moe.gov.et/storage/2023%20Text%20books/Grade%2012/G12-History-STB-2023-web.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "ET"
+   ]
   },
   {
    "id": "et-ogaden-war-1977",
@@ -24353,7 +25539,10 @@ window.WORLD = {
     "url": "https://elearn.moe.gov.et/storage/2023%20Text%20books/Grade%2012/G12-History-STB-2023-web.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "ET"
+   ]
   },
   {
    "id": "et-1984-famine-resettlement",
@@ -24398,7 +25587,11 @@ window.WORLD = {
     "url": "https://elearn.moe.gov.et/storage/2023%20Text%20books/Grade%2012/G12-History-STB-2023-web.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "EG",
+    "ET"
+   ]
   },
   {
    "id": "et-derg-fall-1991",
@@ -24442,7 +25635,10 @@ window.WORLD = {
     "url": "https://elearn.moe.gov.et/storage/2023%20Text%20books/Grade%2012/G12-History-STB-2023-web.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "ET"
+   ]
   },
   {
    "id": "et-battle-of-adwa",
@@ -24489,7 +25685,10 @@ window.WORLD = {
     "url": "https://elearn.moe.gov.et/storage/2023%20Text%20books/Grade%2012/G12-History-STB-2023-web.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "ET"
+   ]
   },
   {
    "id": "et-creation-of-eritrea",
@@ -24579,7 +25778,10 @@ window.WORLD = {
     "url": "https://elearn.moe.gov.et/storage/2023%20Text%20books/Grade%2012/G12-History-STB-2023-web.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "ET"
+   ]
   },
   {
    "id": "et-italian-invasion-and-battle-of-maychew",
@@ -24630,7 +25832,10 @@ window.WORLD = {
     "url": "https://elearn.moe.gov.et/storage/2023%20Text%20books/Grade%2012/G12-History-STB-2023-web.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "ET"
+   ]
   },
   {
    "id": "et-patriotic-resistance-and-women-patriots",
@@ -24683,7 +25888,10 @@ window.WORLD = {
     "url": "https://elearn.moe.gov.et/storage/2023%20Text%20books/Grade%2012/G12-History-STB-2023-web.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "ET"
+   ]
   },
   {
    "id": "et-world-war-i",
@@ -24866,7 +26074,11 @@ window.WORLD = {
     "url": "https://elearn.moe.gov.et/storage/2023%20Text%20books/Grade%2012/G12-History-STB-2023-web.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "EG",
+    "ET"
+   ]
   },
   {
    "id": "et-al-nejashi-asylum",
@@ -24909,7 +26121,10 @@ window.WORLD = {
     "url": "https://elearn.moe.gov.et/storage/2023%20Text%20books/Grade%2012/G12-History-STB-2023-web.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "ET"
+   ]
   },
   {
    "id": "et-konso-terraces",
@@ -24949,7 +26164,10 @@ window.WORLD = {
     "url": "https://elearn.moe.gov.et/storage/2023%20Text%20books/Grade%2012/G12-History-STB-2023-web.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "ET"
+   ]
   },
   {
    "id": "et-meskel-unesco",
@@ -24992,7 +26210,10 @@ window.WORLD = {
     "url": "https://elearn.moe.gov.et/storage/2023%20Text%20books/Grade%2012/G12-History-STB-2023-web.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "ET"
+   ]
   },
   {
    "id": "et-atomic-bombings",
@@ -25042,7 +26263,10 @@ window.WORLD = {
     "url": "https://elearn.moe.gov.et/storage/2023%20Text%20books/Grade%2012/G12-History-STB-2023-web.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "JP"
+   ]
   },
   {
    "id": "et-nuremberg-trials",
@@ -25168,7 +26392,10 @@ window.WORLD = {
     "url": "https://elearn.moe.gov.et/storage/2023%20Text%20books/Grade%2012/G12-History-STB-2023-web.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "et-yom-kippur-war",
@@ -25213,7 +26440,10 @@ window.WORLD = {
    "status": "verified",
    "alignment": {
     "global_key": "october-war-1973"
-   }
+   },
+   "about": [
+    "EG"
+   ]
   },
   {
    "id": "et-defeat-of-ifat-1332",
@@ -25253,7 +26483,10 @@ window.WORLD = {
     "url": "https://elearn.moe.gov.et/storage/Text%20book%20new/History/19.%20History%20Grade%209%20Student%20TextBook%20%20Final%20Submission%20(1).pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "ET"
+   ]
   },
   {
    "id": "et-battle-of-shimbra-kure-1529",
@@ -25293,7 +26526,10 @@ window.WORLD = {
     "url": "https://elearn.moe.gov.et/storage/Text%20book%20new/History/19.%20History%20Grade%209%20Student%20TextBook%20%20Final%20Submission%20(1).pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "ET"
+   ]
   },
   {
    "id": "et-battle-of-woyna-dega-1543",
@@ -25337,7 +26573,10 @@ window.WORLD = {
     "url": "https://elearn.moe.gov.et/storage/Text%20book%20new/History/19.%20History%20Grade%209%20Student%20TextBook%20%20Final%20Submission%20(1).pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "ET"
+   ]
   },
   {
    "id": "et-oromo-expansion-1522-1618",
@@ -25378,7 +26617,10 @@ window.WORLD = {
     "url": "https://elearn.moe.gov.et/storage/Text%20book%20new/History/19.%20History%20Grade%209%20Student%20TextBook%20%20Final%20Submission%20(1).pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "ET"
+   ]
   },
   {
    "id": "et-gadaa-system-1450",
@@ -25464,7 +26706,10 @@ window.WORLD = {
     "url": "https://elearn.moe.gov.et/storage/Text%20book%20new/History/19.%20History%20Grade%209%20Student%20TextBook%20%20Final%20Submission%20(1).pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "ET"
+   ]
   },
   {
    "id": "et-assassination-iyoas-1769",
@@ -25506,7 +26751,10 @@ window.WORLD = {
     "url": "https://elearn.moe.gov.et/storage/Text%20book%20new/History/19.%20History%20Grade%209%20Student%20TextBook%20%20Final%20Submission%20(1).pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "ET"
+   ]
   },
   {
    "id": "et-yejju-dynasty-founded",
@@ -25544,7 +26792,10 @@ window.WORLD = {
     "url": "https://elearn.moe.gov.et/storage/Text%20book%20new/History/19.%20History%20Grade%209%20Student%20TextBook%20%20Final%20Submission%20(1).pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "ET"
+   ]
   },
   {
    "id": "et-shewa-sahle-sellase-heyday",
@@ -25583,7 +26834,10 @@ window.WORLD = {
     "url": "https://elearn.moe.gov.et/storage/Text%20book%20new/History/19.%20History%20Grade%209%20Student%20TextBook%20%20Final%20Submission%20(1).pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "ET"
+   ]
   },
   {
    "id": "et-storming-bastille-1789",
@@ -25712,7 +26966,10 @@ window.WORLD = {
     "url": "https://elearn.moe.gov.et/storage/Text%20book%20new/History/19.%20History%20Grade%209%20Student%20TextBook%20%20Final%20Submission%20(1).pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "ET"
+   ]
   },
   {
    "id": "et-aksumite-kingdom",
@@ -25758,7 +27015,10 @@ window.WORLD = {
     "url": "https://elearn.moe.gov.et/storage/Text%20book%20new/History/19.%20History%20Grade%209%20Student%20TextBook%20%20Final%20Submission%20(1).pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "ET"
+   ]
   },
   {
    "id": "et-christianity-introduction",
@@ -25799,7 +27059,11 @@ window.WORLD = {
     "url": "https://elearn.moe.gov.et/storage/Text%20book%20new/History/19.%20History%20Grade%209%20Student%20TextBook%20%20Final%20Submission%20(1).pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "EG",
+    "ET"
+   ]
   },
   {
    "id": "et-first-hijra-aksum",
@@ -25845,7 +27109,10 @@ window.WORLD = {
    "status": "verified",
    "alignment": {
     "global_key": "rise-of-islam"
-   }
+   },
+   "about": [
+    "ET"
+   ]
   },
   {
    "id": "et-zagwe-lalibela-churches",
@@ -25887,7 +27154,10 @@ window.WORLD = {
     "url": "https://elearn.moe.gov.et/storage/Text%20book%20new/History/19.%20History%20Grade%209%20Student%20TextBook%20%20Final%20Submission%20(1).pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "ET"
+   ]
   },
   {
    "id": "et-yekuno-amlak-restoration",
@@ -25931,7 +27201,10 @@ window.WORLD = {
     "url": "https://elearn.moe.gov.et/storage/Text%20book%20new/History/19.%20History%20Grade%209%20Student%20TextBook%20%20Final%20Submission%20(1).pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "ET"
+   ]
   },
   {
    "id": "et-sultanate-shewa-ifat",
@@ -26067,7 +27340,11 @@ window.WORLD = {
     "url": "https://elearn.moe.gov.et/storage/Text%20book%20new/History/19.%20History%20Grade%209%20Student%20TextBook%20%20Final%20Submission%20(1).pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR",
+    "TR"
+   ]
   },
   {
    "id": "et-age-of-explorations",
@@ -26116,7 +27393,10 @@ window.WORLD = {
     "url": "https://elearn.moe.gov.et/storage/Text%20book%20new/History/19.%20History%20Grade%209%20Student%20TextBook%20%20Final%20Submission%20(1).pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IN"
+   ]
   },
   {
    "id": "et-transatlantic-slave-trade",
@@ -26212,7 +27492,10 @@ window.WORLD = {
     "url": "https://elearn.moe.gov.et/storage/Text%20book%20new/History/19.%20History%20Grade%209%20Student%20TextBook%20%20Final%20Submission%20(1).pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IN"
+   ]
   },
   {
    "id": "et-solomonic-restoration",
@@ -26261,7 +27544,10 @@ window.WORLD = {
     "url": "https://elearn.moe.gov.et/storage/Text%20book%20new/History/19.%20History%20Grade%209%20Student%20TextBook%20%20Final%20Submission%20(1).pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "ET"
+   ]
   },
   {
    "id": "gr-sumerian-urban",
@@ -26343,7 +27629,10 @@ window.WORLD = {
     "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2696/Istoria_A-Lykeiou_html-apli/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "EG"
+   ]
   },
   {
    "id": "gr-gilgamesh-epic",
@@ -26431,7 +27720,10 @@ window.WORLD = {
    "status": "verified",
    "alignment": {
     "global_key": "ancient-egypt-civilization"
-   }
+   },
+   "about": [
+    "EG"
+   ]
   },
   {
    "id": "gr-akhenaten-reform",
@@ -26473,7 +27765,10 @@ window.WORLD = {
     "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2696/Istoria_A-Lykeiou_html-apli/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "EG"
+   ]
   },
   {
    "id": "gr-phoenician-alphabet",
@@ -26516,7 +27811,10 @@ window.WORLD = {
     "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2696/Istoria_A-Lykeiou_html-apli/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR"
+   ]
   },
   {
    "id": "gr-hebrew-exodus",
@@ -26557,7 +27855,10 @@ window.WORLD = {
     "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2696/Istoria_A-Lykeiou_html-apli/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "EG"
+   ]
   },
   {
    "id": "gr-babylonian-exile-return",
@@ -26601,7 +27902,10 @@ window.WORLD = {
     "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2696/Istoria_A-Lykeiou_html-apli/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IR"
+   ]
   },
   {
    "id": "gr-hittite-treaty",
@@ -26644,7 +27948,10 @@ window.WORLD = {
     "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2696/Istoria_A-Lykeiou_html-apli/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "EG"
+   ]
   },
   {
    "id": "gr-persian-empire-organization",
@@ -26691,7 +27998,10 @@ window.WORLD = {
     "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2696/Istoria_A-Lykeiou_html-apli/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IR"
+   ]
   },
   {
    "id": "gr-greek-eastern-synthesis",
@@ -26733,7 +28043,10 @@ window.WORLD = {
     "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2696/Istoria_A-Lykeiou_html-apli/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR"
+   ]
   },
   {
    "id": "gr-poliochni-oldest-city",
@@ -26865,7 +28178,10 @@ window.WORLD = {
     "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2696/Istoria_A-Lykeiou_html-apli/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR"
+   ]
   },
   {
    "id": "gr-thera-eruption",
@@ -26957,7 +28273,10 @@ window.WORLD = {
     "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2696/Istoria_A-Lykeiou_html-apli/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR"
+   ]
   },
   {
    "id": "gr-trojan-war-panhellenic",
@@ -27003,7 +28322,10 @@ window.WORLD = {
     "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2696/Istoria_A-Lykeiou_html-apli/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR"
+   ]
   },
   {
    "id": "gr-delian-league",
@@ -27052,7 +28374,11 @@ window.WORLD = {
    "status": "verified",
    "alignment": {
     "global_key": "greco-persian-wars"
-   }
+   },
+   "about": [
+    "GR",
+    "IR"
+   ]
   },
   {
    "id": "gr-periclean-age",
@@ -27099,7 +28425,10 @@ window.WORLD = {
    "status": "verified",
    "alignment": {
     "global_key": "periclean-golden-age"
-   }
+   },
+   "about": [
+    "GR"
+   ]
   },
   {
    "id": "gr-peloponnesian-war",
@@ -27144,7 +28473,10 @@ window.WORLD = {
     "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2696/Istoria_A-Lykeiou_html-apli/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR"
+   ]
   },
   {
    "id": "gr-panhellenic-union",
@@ -27190,7 +28522,10 @@ window.WORLD = {
     "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2696/Istoria_A-Lykeiou_html-apli/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR"
+   ]
   },
   {
    "id": "gr-alexander-campaign",
@@ -27245,7 +28580,11 @@ window.WORLD = {
    "status": "verified",
    "alignment": {
     "global_key": "alexander-conquests"
-   }
+   },
+   "about": [
+    "GR",
+    "IR"
+   ]
   },
   {
    "id": "gr-classical-culture",
@@ -27352,7 +28691,10 @@ window.WORLD = {
     "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2696/Istoria_A-Lykeiou_html-apli/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR"
+   ]
   },
   {
    "id": "gr-migrations-first-colonization",
@@ -27401,7 +28743,10 @@ window.WORLD = {
     "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2696/Istoria_A-Lykeiou_html-apli/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR"
+   ]
   },
   {
    "id": "gr-homeric-society-oikos",
@@ -27445,7 +28790,10 @@ window.WORLD = {
     "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2696/Istoria_A-Lykeiou_html-apli/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR"
+   ]
   },
   {
    "id": "gr-homeric-epics",
@@ -27491,7 +28839,10 @@ window.WORLD = {
    "alignment": {
     "wikidata": "Q6691"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR"
+   ]
   },
   {
    "id": "gr-birth-of-polis",
@@ -27533,7 +28884,10 @@ window.WORLD = {
     "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2696/Istoria_A-Lykeiou_html-apli/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR"
+   ]
   },
   {
    "id": "gr-second-colonization-crisis",
@@ -27578,7 +28932,10 @@ window.WORLD = {
     "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2696/Istoria_A-Lykeiou_html-apli/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR"
+   ]
   },
   {
    "id": "gr-archaic-politeumata",
@@ -27692,7 +29049,11 @@ window.WORLD = {
     ],
     "wikidata": "Q76026"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR",
+    "IR"
+   ]
   },
   {
    "id": "gr-alexander-death-phocion",
@@ -27738,7 +29099,11 @@ window.WORLD = {
     "also": [
      "alexander-conquests"
     ]
-   }
+   },
+   "about": [
+    "GR",
+    "IR"
+   ]
   },
   {
    "id": "gr-lamian-war-demosthenes",
@@ -27786,7 +29151,10 @@ window.WORLD = {
     "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2696/Istoria_A-Lykeiou_html-apli/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR"
+   ]
   },
   {
    "id": "gr-battle-ipsus",
@@ -27870,7 +29238,10 @@ window.WORLD = {
     "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2696/Istoria_A-Lykeiou_html-apli/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR"
+   ]
   },
   {
    "id": "gr-sparta-reforms-agis-cleomenes",
@@ -27918,7 +29289,10 @@ window.WORLD = {
     "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2696/Istoria_A-Lykeiou_html-apli/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR"
+   ]
   },
   {
    "id": "gr-pergamon-altar",
@@ -28001,7 +29375,10 @@ window.WORLD = {
     "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2696/Istoria_A-Lykeiou_html-apli/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR"
+   ]
   },
   {
    "id": "gr-alexandria-museum-library",
@@ -28051,7 +29428,10 @@ window.WORLD = {
    "status": "verified",
    "alignment": {
     "global_key": "library-of-alexandria"
-   }
+   },
+   "about": [
+    "EG"
+   ]
   },
   {
    "id": "gr-syracuse-foundation",
@@ -28093,7 +29473,10 @@ window.WORLD = {
     "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2696/Istoria_A-Lykeiou_html-apli/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR"
+   ]
   },
   {
    "id": "gr-battle-of-himera",
@@ -28176,7 +29559,10 @@ window.WORLD = {
     "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2696/Istoria_A-Lykeiou_html-apli/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR"
+   ]
   },
   {
    "id": "gr-early-roman-republic",
@@ -28261,7 +29647,10 @@ window.WORLD = {
     "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2696/Istoria_A-Lykeiou_html-apli/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR"
+   ]
   },
   {
    "id": "gr-cynoscephalae-declaration",
@@ -28304,7 +29693,10 @@ window.WORLD = {
     "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2696/Istoria_A-Lykeiou_html-apli/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR"
+   ]
   },
   {
    "id": "gr-triumph-of-aemilius-paulus",
@@ -28346,7 +29738,10 @@ window.WORLD = {
     "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2696/Istoria_A-Lykeiou_html-apli/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR"
+   ]
   },
   {
    "id": "gr-destruction-of-corinth",
@@ -28388,7 +29783,10 @@ window.WORLD = {
     "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2696/Istoria_A-Lykeiou_html-apli/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR"
+   ]
   },
   {
    "id": "gr-graecia-capta",
@@ -28431,7 +29829,10 @@ window.WORLD = {
     "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2696/Istoria_A-Lykeiou_html-apli/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR"
+   ]
   },
   {
    "id": "gr-gracchan-reforms",
@@ -28649,7 +30050,10 @@ window.WORLD = {
     "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2696/Istoria_A-Lykeiou_html-apli/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR"
+   ]
   },
   {
    "id": "gr-marcus-aurelius-philosopher-emperor",
@@ -28692,7 +30096,10 @@ window.WORLD = {
     "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2696/Istoria_A-Lykeiou_html-apli/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR"
+   ]
   },
   {
    "id": "gr-third-century-crisis",
@@ -28828,7 +30235,10 @@ window.WORLD = {
     "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2696/Istoria_A-Lykeiou_html-apli/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR"
+   ]
   },
   {
    "id": "gr-justinian-reconquest",
@@ -28916,7 +30326,11 @@ window.WORLD = {
     "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2696/Istoria_A-Lykeiou_html-apli/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR",
+    "TR"
+   ]
   },
   {
    "id": "gr-hagia-sophia-built",
@@ -28960,7 +30374,10 @@ window.WORLD = {
     "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2696/Istoria_A-Lykeiou_html-apli/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "TR"
+   ]
   },
   {
    "id": "gr-closure-of-athenian-academy",
@@ -28999,7 +30416,10 @@ window.WORLD = {
     "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2696/Istoria_A-Lykeiou_html-apli/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR"
+   ]
   },
   {
    "id": "gr-indus-civilization",
@@ -29044,7 +30464,10 @@ window.WORLD = {
     "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2696/Istoria_A-Lykeiou_html-apli/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IN"
+   ]
   },
   {
    "id": "gr-gupta-golden-age",
@@ -29089,7 +30512,10 @@ window.WORLD = {
     "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2696/Istoria_A-Lykeiou_html-apli/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IN"
+   ]
   },
   {
    "id": "gr-silk-road",
@@ -29139,7 +30565,11 @@ window.WORLD = {
    "status": "verified",
    "alignment": {
     "global_key": "silk-road"
-   }
+   },
+   "about": [
+    "CN",
+    "IR"
+   ]
   },
   {
    "id": "gr-shang-oracle-bones",
@@ -29181,7 +30611,10 @@ window.WORLD = {
     "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2696/Istoria_A-Lykeiou_html-apli/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "gr-diocletian-tetrarchy",
@@ -29277,7 +30710,11 @@ window.WORLD = {
     "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2696/Istoria_A-Lykeiou_html-apli/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR",
+    "TR"
+   ]
   },
   {
    "id": "gr-theodosius-christian-state",
@@ -29323,7 +30760,10 @@ window.WORLD = {
     "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2696/Istoria_A-Lykeiou_html-apli/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "TR"
+   ]
   },
   {
    "id": "gr-hellenization-eastern-empire",
@@ -29370,7 +30810,11 @@ window.WORLD = {
     "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2696/Istoria_A-Lykeiou_html-apli/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR",
+    "TR"
+   ]
   },
   {
    "id": "gr-fall-western-empire",
@@ -29462,7 +30906,10 @@ window.WORLD = {
     "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2698/Istoria_B-Lykeiou_html-apli/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR"
+   ]
   },
   {
    "id": "gr-heraclius-persian-war",
@@ -29510,7 +30957,11 @@ window.WORLD = {
     "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2698/Istoria_B-Lykeiou_html-apli/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IR",
+    "TR"
+   ]
   },
   {
    "id": "gr-emergence-of-islam",
@@ -29598,7 +31049,11 @@ window.WORLD = {
     "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2698/Istoria_B-Lykeiou_html-apli/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR",
+    "TR"
+   ]
   },
   {
    "id": "gr-iconoclasm-restoration",
@@ -29645,7 +31100,11 @@ window.WORLD = {
     "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2698/Istoria_B-Lykeiou_html-apli/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR",
+    "TR"
+   ]
   },
   {
    "id": "gr-charlemagne-coronation",
@@ -29687,7 +31146,11 @@ window.WORLD = {
     "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2698/Istoria_B-Lykeiou_html-apli/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR",
+    "TR"
+   ]
   },
   {
    "id": "gr-treaty-of-verdun",
@@ -29772,7 +31235,10 @@ window.WORLD = {
     "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2698/Istoria_B-Lykeiou_html-apli/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR"
+   ]
   },
   {
    "id": "gr-bulgaria-baptism-first-schism",
@@ -29815,7 +31281,10 @@ window.WORLD = {
     "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2698/Istoria_B-Lykeiou_html-apli/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "TR"
+   ]
   },
   {
    "id": "gr-reconquest-crete-cyprus",
@@ -29861,7 +31330,10 @@ window.WORLD = {
     "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2698/Istoria_B-Lykeiou_html-apli/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR"
+   ]
   },
   {
    "id": "gr-basil-ii-conquest-bulgaria",
@@ -29950,7 +31422,10 @@ window.WORLD = {
     "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2698/Istoria_B-Lykeiou_html-apli/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "TR"
+   ]
   },
   {
    "id": "gr-great-schism-1054",
@@ -29991,7 +31466,10 @@ window.WORLD = {
     "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2698/Istoria_B-Lykeiou_html-apli/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "TR"
+   ]
   },
   {
    "id": "gr-nomisma-debasement",
@@ -30030,7 +31508,11 @@ window.WORLD = {
     "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2698/Istoria_B-Lykeiou_html-apli/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR",
+    "TR"
+   ]
   },
   {
    "id": "gr-battle-of-manzikert",
@@ -30074,7 +31556,11 @@ window.WORLD = {
     "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2698/Istoria_B-Lykeiou_html-apli/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR",
+    "TR"
+   ]
   },
   {
    "id": "gr-venetian-trade-privileges-1082",
@@ -30122,7 +31608,11 @@ window.WORLD = {
     "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2698/Istoria_B-Lykeiou_html-apli/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR",
+    "TR"
+   ]
   },
   {
    "id": "gr-investiture-controversy",
@@ -30219,7 +31709,11 @@ window.WORLD = {
    "alignment": {
     "global_key": "crusades"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR",
+    "TR"
+   ]
   },
   {
    "id": "gr-sack-of-constantinople-1204",
@@ -30267,7 +31761,11 @@ window.WORLD = {
    "alignment": {
     "global_key": "crusades"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR",
+    "TR"
+   ]
   },
   {
    "id": "gr-latinokratia-frankish-rule",
@@ -30317,7 +31815,11 @@ window.WORLD = {
     "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2698/Istoria_B-Lykeiou_html-apli/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR",
+    "TR"
+   ]
   },
   {
    "id": "gr-empire-of-nicaea",
@@ -30359,7 +31861,10 @@ window.WORLD = {
     "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2698/Istoria_B-Lykeiou_html-apli/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR"
+   ]
   },
   {
    "id": "gr-recovery-of-constantinople",
@@ -30400,7 +31905,10 @@ window.WORLD = {
     "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2698/Istoria_B-Lykeiou_html-apli/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "TR"
+   ]
   },
   {
    "id": "gr-zealot-uprising",
@@ -30445,7 +31953,10 @@ window.WORLD = {
     "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2698/Istoria_B-Lykeiou_html-apli/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR"
+   ]
   },
   {
    "id": "gr-fall-of-constantinople",
@@ -30494,7 +32005,11 @@ window.WORLD = {
     "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2698/Istoria_B-Lykeiou_html-apli/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR",
+    "TR"
+   ]
   },
   {
    "id": "gr-magna-carta",
@@ -30619,7 +32134,10 @@ window.WORLD = {
     "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2698/Istoria_B-Lykeiou_html-apli/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "TR"
+   ]
   },
   {
    "id": "gr-carolingian-renaissance",
@@ -30706,7 +32224,10 @@ window.WORLD = {
     "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2698/Istoria_B-Lykeiou_html-apli/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR"
+   ]
   },
   {
    "id": "gr-gothic-cathedrals-popular",
@@ -30798,7 +32319,11 @@ window.WORLD = {
     "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2698/Istoria_B-Lykeiou_html-apli/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR",
+    "TR"
+   ]
   },
   {
    "id": "gr-byzantine-legacy-slavs",
@@ -30844,7 +32369,10 @@ window.WORLD = {
     "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2698/Istoria_B-Lykeiou_html-apli/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR"
+   ]
   },
   {
    "id": "gr-lepanto-1571",
@@ -30886,7 +32414,11 @@ window.WORLD = {
     "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2698/Istoria_B-Lykeiou_html-apli/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR",
+    "TR"
+   ]
   },
   {
    "id": "gr-ragiades-under-ottoman-rule",
@@ -30929,7 +32461,11 @@ window.WORLD = {
     "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2698/Istoria_B-Lykeiou_html-apli/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR",
+    "TR"
+   ]
   },
   {
    "id": "gr-community-institution",
@@ -30972,7 +32508,11 @@ window.WORLD = {
     "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2698/Istoria_B-Lykeiou_html-apli/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR",
+    "TR"
+   ]
   },
   {
    "id": "gr-diassorinos-1492",
@@ -31167,7 +32707,10 @@ window.WORLD = {
    "alignment": {
     "global_key": "renaissance",
     "wikidata": "Q4692"
-   }
+   },
+   "about": [
+    "GR"
+   ]
   },
   {
    "id": "gr-printing-press",
@@ -31257,7 +32800,10 @@ window.WORLD = {
    "status": "verified",
    "alignment": {
     "global_key": "conquest-of-mexico"
-   }
+   },
+   "about": [
+    "MX"
+   ]
   },
   {
    "id": "gr-luther-reformation",
@@ -31487,7 +33033,10 @@ window.WORLD = {
     "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2698/Istoria_B-Lykeiou_html-apli/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IN"
+   ]
   },
   {
    "id": "gr-american-revolution",
@@ -31623,7 +33172,10 @@ window.WORLD = {
     "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2698/Istoria_B-Lykeiou_html-apli/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "EG"
+   ]
   },
   {
    "id": "gr-neohellenic-enlightenment",
@@ -31670,7 +33222,11 @@ window.WORLD = {
     "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2698/Istoria_B-Lykeiou_html-apli/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR",
+    "TR"
+   ]
   },
   {
    "id": "gr-end-latin-rule-crete-ionian",
@@ -31715,7 +33271,11 @@ window.WORLD = {
     "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2698/Istoria_B-Lykeiou_html-apli/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR",
+    "TR"
+   ]
   },
   {
    "id": "gr-ottoman-decline-internal",
@@ -31762,7 +33322,11 @@ window.WORLD = {
     "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2698/Istoria_B-Lykeiou_html-apli/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR",
+    "TR"
+   ]
   },
   {
    "id": "gr-eastern-question-18th",
@@ -31810,7 +33374,11 @@ window.WORLD = {
     "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2698/Istoria_B-Lykeiou_html-apli/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "EG",
+    "TR"
+   ]
   },
   {
    "id": "gr-european-enlightenment",
@@ -31920,7 +33488,11 @@ window.WORLD = {
     "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2698/Istoria_B-Lykeiou_html-apli/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR",
+    "TR"
+   ]
   },
   {
    "id": "gr-greek-folk-culture-resilience",
@@ -31968,7 +33540,11 @@ window.WORLD = {
     "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2698/Istoria_B-Lykeiou_html-apli/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR",
+    "TR"
+   ]
   },
   {
    "id": "gr-crimean-war-greek-uprising-1854",
@@ -32017,7 +33593,10 @@ window.WORLD = {
     "url": "http://ebooks.edu.gr/ebooks/v/html/8547/5307/Istoria_G-Lykeiou_html-apli/index1_5.html",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR"
+   ]
   },
   {
    "id": "gr-industrial-revolution-england",
@@ -32063,7 +33642,10 @@ window.WORLD = {
    "status": "verified",
    "alignment": {
     "global_key": "industrial-revolution"
-   }
+   },
+   "about": [
+    "IN"
+   ]
   },
   {
    "id": "gr-italian-unification-rome-1871",
@@ -32299,7 +33881,10 @@ window.WORLD = {
    "status": "verified",
    "alignment": {
     "wikidata": "Q2584397"
-   }
+   },
+   "about": [
+    "GR"
+   ]
   },
   {
    "id": "gr-arkadi-holocaust",
@@ -32346,7 +33931,12 @@ window.WORLD = {
    "status": "verified",
    "alignment": {
     "global_key": "national-liberation"
-   }
+   },
+   "about": [
+    "EG",
+    "GR",
+    "TR"
+   ]
   },
   {
    "id": "gr-ionian-unification",
@@ -32389,7 +33979,10 @@ window.WORLD = {
     "url": "http://ebooks.edu.gr/ebooks/v/html/8547/5307/Istoria_G-Lykeiou_html-apli/index1_4.html",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR"
+   ]
   },
   {
    "id": "gr-dedilomeni",
@@ -32429,7 +34022,10 @@ window.WORLD = {
     "url": "http://ebooks.edu.gr/ebooks/v/html/8547/5307/Istoria_G-Lykeiou_html-apli/index1_4.html",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR"
+   ]
   },
   {
    "id": "gr-trikoupis-modernisation",
@@ -32470,7 +34066,10 @@ window.WORLD = {
     "url": "http://ebooks.edu.gr/ebooks/v/html/8547/5307/Istoria_G-Lykeiou_html-apli/index2_3.html",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR"
+   ]
   },
   {
    "id": "gr-goudi-venizelos",
@@ -32515,7 +34114,10 @@ window.WORLD = {
     "url": "http://ebooks.edu.gr/ebooks/v/html/8547/5307/Istoria_G-Lykeiou_html-apli/index2_3.html",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR"
+   ]
   },
   {
    "id": "gr-macedonian-struggle-pavlos-melas",
@@ -32566,7 +34168,11 @@ window.WORLD = {
     "url": "http://ebooks.edu.gr/ebooks/v/html/8547/5307/Istoria_G-Lykeiou_html-apli/index2_4.html",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR",
+    "TR"
+   ]
   },
   {
    "id": "gr-first-balkan-war-thessaloniki",
@@ -32614,7 +34220,11 @@ window.WORLD = {
     "url": "http://ebooks.edu.gr/ebooks/v/html/8547/5307/Istoria_G-Lykeiou_html-apli/index2_5.html",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR",
+    "TR"
+   ]
   },
   {
    "id": "gr-balkan-wars-doubling-territory",
@@ -32663,7 +34273,11 @@ window.WORLD = {
     "url": "http://ebooks.edu.gr/ebooks/v/html/8547/5307/Istoria_G-Lykeiou_html-apli/index2_5.html",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR",
+    "TR"
+   ]
   },
   {
    "id": "gr-young-turks-impact",
@@ -32708,7 +34322,11 @@ window.WORLD = {
     "url": "http://ebooks.edu.gr/ebooks/v/html/8547/5307/Istoria_G-Lykeiou_html-apli/index2_4.html",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR",
+    "TR"
+   ]
   },
   {
    "id": "gr-paris-peace-conference",
@@ -32793,7 +34411,10 @@ window.WORLD = {
     "url": "http://ebooks.edu.gr/ebooks/v/html/8547/5307/Istoria_G-Lykeiou_html-apli/index3_4.html",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "TR"
+   ]
   },
   {
    "id": "gr-asia-minor-disaster",
@@ -32841,7 +34462,11 @@ window.WORLD = {
     "url": "http://ebooks.edu.gr/ebooks/v/html/8547/5307/Istoria_G-Lykeiou_html-apli/index3_5.html",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR",
+    "TR"
+   ]
   },
   {
    "id": "gr-pontic-issue",
@@ -32885,7 +34510,10 @@ window.WORLD = {
     "url": "http://ebooks.edu.gr/ebooks/v/html/8547/5307/Istoria_G-Lykeiou_html-apli/index3_5.html",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR"
+   ]
   },
   {
    "id": "gr-russian-revolution",
@@ -33076,7 +34704,10 @@ window.WORLD = {
    "status": "verified",
    "alignment": {
     "global_key": "wwi"
-   }
+   },
+   "about": [
+    "TR"
+   ]
   },
   {
    "id": "gr-national-schism",
@@ -33126,7 +34757,10 @@ window.WORLD = {
     "url": "http://ebooks.edu.gr/ebooks/v/html/8547/5307/Istoria_G-Lykeiou_html-apli/index3_3.html",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR"
+   ]
   },
   {
    "id": "gr-wwi-end-consequences",
@@ -33175,7 +34809,11 @@ window.WORLD = {
    "status": "verified",
    "alignment": {
     "global_key": "wwi"
-   }
+   },
+   "about": [
+    "GR",
+    "TR"
+   ]
   },
   {
    "id": "gr-league-of-nations",
@@ -33269,7 +34907,11 @@ window.WORLD = {
     "url": "http://ebooks.edu.gr/ebooks/v/html/8547/5307/Istoria_G-Lykeiou_html-apli/index4_2.html",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR",
+    "TR"
+   ]
   },
   {
    "id": "gr-great-depression",
@@ -33401,7 +35043,11 @@ window.WORLD = {
     "url": "http://ebooks.edu.gr/ebooks/v/html/8547/5307/Istoria_G-Lykeiou_html-apli/index4_3.html",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN",
+    "JP"
+   ]
   },
   {
    "id": "gr-metaxas-dictatorship",
@@ -33445,7 +35091,10 @@ window.WORLD = {
     "url": "http://ebooks.edu.gr/ebooks/v/html/8547/5307/Istoria_G-Lykeiou_html-apli/index4_4.html",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR"
+   ]
   },
   {
    "id": "gr-stalingrad-turning-point",
@@ -33492,7 +35141,11 @@ window.WORLD = {
     "url": "http://ebooks.edu.gr/ebooks/v/html/8547/5307/Istoria_G-Lykeiou_html-apli/index5_4.html",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "EG",
+    "GR"
+   ]
   },
   {
    "id": "gr-atomic-bombings-hiroshima-nagasaki",
@@ -33542,7 +35195,10 @@ window.WORLD = {
     "url": "http://ebooks.edu.gr/ebooks/v/html/8547/5307/Istoria_G-Lykeiou_html-apli/index5_4.html",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "JP"
+   ]
   },
   {
    "id": "gr-holocaust-greek-jews-thessaloniki",
@@ -33592,7 +35248,10 @@ window.WORLD = {
     "url": "http://ebooks.edu.gr/ebooks/v/html/8547/5307/Istoria_G-Lykeiou_html-apli/index5_5.html",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR"
+   ]
   },
   {
    "id": "gr-zakynthos-rescue",
@@ -33639,7 +35298,10 @@ window.WORLD = {
     "url": "http://ebooks.edu.gr/ebooks/v/html/8547/5307/Istoria_G-Lykeiou_html-apli/index5_5.html",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR"
+   ]
   },
   {
    "id": "gr-victors-rivalry-yalta-potsdam",
@@ -33730,7 +35392,10 @@ window.WORLD = {
     "url": "http://ebooks.edu.gr/ebooks/v/html/8547/5307/Istoria_G-Lykeiou_html-apli/index5_6.html",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR"
+   ]
   },
   {
    "id": "gr-dodecanese-integration",
@@ -33774,7 +35439,10 @@ window.WORLD = {
     "url": "http://ebooks.edu.gr/ebooks/v/html/8547/5307/Istoria_G-Lykeiou_html-apli/index5_7.html",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR"
+   ]
   },
   {
    "id": "gr-wwii-outbreak-appeasement",
@@ -33876,7 +35544,10 @@ window.WORLD = {
     "url": "http://ebooks.edu.gr/ebooks/v/html/8547/5307/Istoria_G-Lykeiou_html-apli/index5_3.html",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR"
+   ]
   },
   {
    "id": "gr-ypsoma-731",
@@ -33920,7 +35591,10 @@ window.WORLD = {
     "url": "http://ebooks.edu.gr/ebooks/v/html/8547/5307/Istoria_G-Lykeiou_html-apli/index5_3.html",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR"
+   ]
   },
   {
    "id": "gr-machi-kritis-1941",
@@ -33967,7 +35641,10 @@ window.WORLD = {
     "url": "http://ebooks.edu.gr/ebooks/v/html/8547/5307/Istoria_G-Lykeiou_html-apli/index5_3.html",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR"
+   ]
   },
   {
    "id": "gr-gorgopotamos-sabotage",
@@ -34142,7 +35819,10 @@ window.WORLD = {
     "url": "http://ebooks.edu.gr/ebooks/v/html/8547/5307/Istoria_G-Lykeiou_html-apli/index6_6.html",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR"
+   ]
   },
   {
    "id": "gr-polytechnic-uprising",
@@ -34188,7 +35868,10 @@ window.WORLD = {
     "url": "http://ebooks.edu.gr/ebooks/v/html/8547/5307/Istoria_G-Lykeiou_html-apli/index6_6.html",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR"
+   ]
   },
   {
    "id": "gr-metapolitefsi",
@@ -34231,7 +35914,10 @@ window.WORLD = {
     "url": "http://ebooks.edu.gr/ebooks/v/html/8547/5307/Istoria_G-Lykeiou_html-apli/index6_7.html",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR"
+   ]
   },
   {
    "id": "gr-cyprus-struggle-invasion",
@@ -34283,7 +35969,11 @@ window.WORLD = {
     "url": "http://ebooks.edu.gr/ebooks/v/html/8547/5307/Istoria_G-Lykeiou_html-apli/index6_8.html",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR",
+    "TR"
+   ]
   },
   {
    "id": "gr-un-founding",
@@ -34323,7 +36013,10 @@ window.WORLD = {
     "url": "http://ebooks.edu.gr/ebooks/v/html/8547/5307/Istoria_G-Lykeiou_html-apli/index6_1.html",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR"
+   ]
   },
   {
    "id": "gr-truman-doctrine",
@@ -34408,7 +36101,10 @@ window.WORLD = {
     "url": "http://ebooks.edu.gr/ebooks/v/html/8547/5307/Istoria_G-Lykeiou_html-apli/index6_2.html",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR"
+   ]
   },
   {
    "id": "gr-berlin-wall-fall",
@@ -34498,7 +36194,11 @@ window.WORLD = {
    "status": "verified",
    "alignment": {
     "global_key": "bandung-non-aligned"
-   }
+   },
+   "about": [
+    "EG",
+    "IN"
+   ]
   },
   {
    "id": "gr-19th-century-science-optimism",
@@ -34644,7 +36344,10 @@ window.WORLD = {
     "url": "http://ebooks.edu.gr/ebooks/v/html/8547/5307/Istoria_G-Lykeiou_html-apli/index7_1.html",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR"
+   ]
   },
   {
    "id": "gr-impressionism-art-revolution",
@@ -34732,7 +36435,10 @@ window.WORLD = {
     "url": "http://ebooks.edu.gr/ebooks/v/html/8547/5307/Istoria_G-Lykeiou_html-apli/index7_1.html",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR"
+   ]
   },
   {
    "id": "gr-greek-art-national-identity",
@@ -34781,7 +36487,10 @@ window.WORLD = {
     "url": "http://ebooks.edu.gr/ebooks/v/html/8547/5307/Istoria_G-Lykeiou_html-apli/index7_1.html",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR"
+   ]
   },
   {
    "id": "gr-planck-quantum",
@@ -34986,7 +36695,10 @@ window.WORLD = {
     "url": "http://ebooks.edu.gr/ebooks/v/html/8547/5307/Istoria_G-Lykeiou_html-apli/index7_2.html",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR"
+   ]
   },
   {
    "id": "gr-bauhaus-modern-architecture",
@@ -35132,7 +36844,10 @@ window.WORLD = {
     "url": "http://ebooks.edu.gr/ebooks/v/html/8547/5307/Istoria_G-Lykeiou_html-apli/index7_2.html",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR"
+   ]
   },
   {
    "id": "gr-theofilos-rediscovery",
@@ -35176,7 +36891,10 @@ window.WORLD = {
     "url": "http://ebooks.edu.gr/ebooks/v/html/8547/5307/Istoria_G-Lykeiou_html-apli/index7_2.html",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR"
+   ]
   },
   {
    "id": "gr-postwar-avant-garde-kounellis",
@@ -35221,7 +36939,10 @@ window.WORLD = {
     "url": "http://ebooks.edu.gr/ebooks/v/html/8547/5307/Istoria_G-Lykeiou_html-apli/index7_2.html",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR"
+   ]
   },
   {
    "id": "gr-founding-art-theatre-1942",
@@ -35261,7 +36982,10 @@ window.WORLD = {
     "url": "http://ebooks.edu.gr/ebooks/v/html/8547/5307/Istoria_G-Lykeiou_html-apli/index_epil.html",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR"
+   ]
   },
   {
    "id": "gr-music-revolution-theodorakis-hatzidakis",
@@ -35304,7 +37028,10 @@ window.WORLD = {
     "url": "http://ebooks.edu.gr/ebooks/v/html/8547/5307/Istoria_G-Lykeiou_html-apli/index_epil.html",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR"
+   ]
   },
   {
    "id": "gr-pikionis-acropolis-landscaping",
@@ -35345,7 +37072,10 @@ window.WORLD = {
     "url": "http://ebooks.edu.gr/ebooks/v/html/8547/5307/Istoria_G-Lykeiou_html-apli/index_epil.html",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR"
+   ]
   },
   {
    "id": "gr-rio-earth-summit-1992",
@@ -35427,7 +37157,10 @@ window.WORLD = {
     "url": "http://ebooks.edu.gr/ebooks/v/html/8547/5307/Istoria_G-Lykeiou_html-apli/index_epil.html",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR"
+   ]
   },
   {
    "id": "gr-9-11-terrorist-attacks",
@@ -35519,7 +37252,11 @@ window.WORLD = {
     "url": "http://ebooks.edu.gr/ebooks/v/html/8547/5307/Istoria_G-Lykeiou_html-apli/index1_3.html",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR",
+    "TR"
+   ]
   },
   {
    "id": "gr-ypsilantis-sacred-band",
@@ -35574,7 +37311,10 @@ window.WORLD = {
     "url": "http://ebooks.edu.gr/ebooks/v/html/8547/5307/Istoria_G-Lykeiou_html-apli/index1_3.html",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR"
+   ]
   },
   {
    "id": "gr-alamana-diakos",
@@ -35625,7 +37365,10 @@ window.WORLD = {
     "url": "http://ebooks.edu.gr/ebooks/v/html/8547/5307/Istoria_G-Lykeiou_html-apli/index1_3.html",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR"
+   ]
   },
   {
    "id": "gr-chios-massacre",
@@ -35676,7 +37419,11 @@ window.WORLD = {
     "url": "http://ebooks.edu.gr/ebooks/v/html/8547/5307/Istoria_G-Lykeiou_html-apli/index1_3.html",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR",
+    "TR"
+   ]
   },
   {
    "id": "gr-exodus-messolonghi",
@@ -35728,7 +37475,10 @@ window.WORLD = {
     "url": "http://ebooks.edu.gr/ebooks/v/html/8547/5307/Istoria_G-Lykeiou_html-apli/index1_3.html",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR"
+   ]
   },
   {
    "id": "in-harappan-civilisation",
@@ -35769,7 +37519,10 @@ window.WORLD = {
     "url": "https://ncert.nic.in/textbook/pdf/lehs101.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IN"
+   ]
   },
   {
    "id": "in-mohenjodaro-planned-city",
@@ -35813,7 +37566,10 @@ window.WORLD = {
     "url": "https://ncert.nic.in/textbook/pdf/lehs101.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IN"
+   ]
   },
   {
    "id": "in-meluhha-trade",
@@ -35856,7 +37612,10 @@ window.WORLD = {
     "url": "https://ncert.nic.in/textbook/pdf/lehs101.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IN"
+   ]
   },
   {
    "id": "in-harappan-end",
@@ -35902,7 +37661,10 @@ window.WORLD = {
     "url": "https://ncert.nic.in/textbook/pdf/lehs101.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IN"
+   ]
   },
   {
    "id": "in-harappan-discovery",
@@ -35945,7 +37707,10 @@ window.WORLD = {
     "url": "https://ncert.nic.in/textbook/pdf/lehs101.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IN"
+   ]
   },
   {
    "id": "in-prinsep-deciphers-brahmi",
@@ -35989,7 +37754,10 @@ window.WORLD = {
     "url": "https://ncert.nic.in/textbook/pdf/lehs102.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IN"
+   ]
   },
   {
    "id": "in-mahajanapadas-magadha",
@@ -36082,7 +37850,10 @@ window.WORLD = {
     "url": "https://ncert.nic.in/textbook/pdf/lehs102.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IN"
+   ]
   },
   {
    "id": "in-asoka-kalinga-dhamma",
@@ -36215,7 +37986,11 @@ window.WORLD = {
     "url": "https://ncert.nic.in/textbook/pdf/lehs102.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN",
+    "GR"
+   ]
   },
   {
    "id": "in-mahabharata",
@@ -36307,7 +38082,10 @@ window.WORLD = {
     "url": "https://ncert.nic.in/textbook/pdf/lehs103.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IN"
+   ]
   },
   {
    "id": "in-ekalavya",
@@ -36396,7 +38174,10 @@ window.WORLD = {
     "url": "https://ncert.nic.in/textbook/pdf/lehs103.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IN"
+   ]
   },
   {
    "id": "in-draupadi-staked",
@@ -36528,7 +38309,10 @@ window.WORLD = {
     "url": "https://ncert.nic.in/textbook/pdf/lehs104.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IN"
+   ]
   },
   {
    "id": "in-mahavira-ahimsa",
@@ -36575,7 +38359,10 @@ window.WORLD = {
     "url": "https://ncert.nic.in/textbook/pdf/lehs104.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IN"
+   ]
   },
   {
    "id": "in-buddha-enlightenment",
@@ -36816,7 +38603,10 @@ window.WORLD = {
     "url": "https://ncert.nic.in/textbook/pdf/lehs201.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IN"
+   ]
   },
   {
    "id": "in-ibn-battuta-rihla",
@@ -36865,7 +38655,11 @@ window.WORLD = {
     "url": "https://ncert.nic.in/textbook/pdf/lehs201.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN",
+    "IN"
+   ]
   },
   {
    "id": "in-ibn-battuta-indian-cities",
@@ -36911,7 +38705,10 @@ window.WORLD = {
     "url": "https://ncert.nic.in/textbook/pdf/lehs201.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IN"
+   ]
   },
   {
    "id": "in-bernier-degenerate-east",
@@ -36959,7 +38756,10 @@ window.WORLD = {
     "url": "https://ncert.nic.in/textbook/pdf/lehs201.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IN"
+   ]
   },
   {
    "id": "in-travellers-on-women",
@@ -37007,7 +38807,10 @@ window.WORLD = {
     "url": "https://ncert.nic.in/textbook/pdf/lehs201.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IN"
+   ]
   },
   {
    "id": "in-alvars-nayanars",
@@ -37157,7 +38960,10 @@ window.WORLD = {
     "url": "https://ncert.nic.in/textbook/pdf/lehs202.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IN"
+   ]
   },
   {
    "id": "in-kabir-weaver-poet",
@@ -37204,7 +39010,10 @@ window.WORLD = {
     "url": "https://ncert.nic.in/textbook/pdf/lehs202.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IN"
+   ]
   },
   {
    "id": "in-guru-nanak-sacred-word",
@@ -37440,7 +39249,10 @@ window.WORLD = {
     "url": "https://ncert.nic.in/textbook/pdf/lehs203.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IR"
+   ]
   },
   {
    "id": "in-vijayanagara-sacred-kingship",
@@ -37577,7 +39389,10 @@ window.WORLD = {
     "url": "https://ncert.nic.in/textbook/pdf/lehs203.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IN"
+   ]
   },
   {
    "id": "in-mughal-peasant-world",
@@ -37623,7 +39438,10 @@ window.WORLD = {
     "url": "https://ncert.nic.in/textbook/pdf/lehs204.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IN"
+   ]
   },
   {
    "id": "in-village-panchayat-court-of-appeal",
@@ -37666,7 +39484,10 @@ window.WORLD = {
     "url": "https://ncert.nic.in/textbook/pdf/lehs204.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IN"
+   ]
   },
   {
    "id": "in-women-agrarian-society",
@@ -37709,7 +39530,10 @@ window.WORLD = {
     "url": "https://ncert.nic.in/textbook/pdf/lehs204.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IN"
+   ]
   },
   {
    "id": "in-forest-dwellers-jangli",
@@ -37753,7 +39577,10 @@ window.WORLD = {
     "url": "https://ncert.nic.in/textbook/pdf/lehs204.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IN"
+   ]
   },
   {
    "id": "in-zamindars-rural-apex",
@@ -37797,7 +39624,10 @@ window.WORLD = {
     "url": "https://ncert.nic.in/textbook/pdf/lehs204.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IN"
+   ]
   },
   {
    "id": "in-ain-i-akbari-empire-of-records",
@@ -37842,7 +39672,10 @@ window.WORLD = {
     "url": "https://ncert.nic.in/textbook/pdf/lehs204.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IN"
+   ]
   },
   {
    "id": "in-permanent-settlement",
@@ -37891,7 +39724,10 @@ window.WORLD = {
     "url": "https://ncert.nic.in/textbook/pdf/lehs301.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IN"
+   ]
   },
   {
    "id": "in-paharias-hoe-plough",
@@ -37936,7 +39772,10 @@ window.WORLD = {
     "url": "https://ncert.nic.in/textbook/pdf/lehs301.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IN"
+   ]
   },
   {
    "id": "in-santhal-rebellion",
@@ -37985,7 +39824,10 @@ window.WORLD = {
     "url": "https://ncert.nic.in/textbook/pdf/lehs301.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IN"
+   ]
   },
   {
    "id": "in-deccan-cotton-boom",
@@ -38119,7 +39961,10 @@ window.WORLD = {
     "url": "https://ncert.nic.in/textbook/pdf/lehs301.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IN"
+   ]
   },
   {
    "id": "in-1857-meerut-to-delhi",
@@ -38166,7 +40011,10 @@ window.WORLD = {
     "url": "https://ncert.nic.in/textbook/pdf/lehs302.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IN"
+   ]
   },
   {
    "id": "in-1857-rumours-and-prophecies",
@@ -38212,7 +40060,10 @@ window.WORLD = {
     "url": "https://ncert.nic.in/textbook/pdf/lehs302.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IN"
+   ]
   },
   {
    "id": "in-awadh-annexation",
@@ -38310,7 +40161,10 @@ window.WORLD = {
     "url": "https://ncert.nic.in/textbook/pdf/lehs302.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IN"
+   ]
   },
   {
    "id": "in-1857-repression",
@@ -38359,7 +40213,10 @@ window.WORLD = {
     "url": "https://ncert.nic.in/textbook/pdf/lehs302.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IN"
+   ]
   },
   {
    "id": "in-rani-jhansi-first-war-memory",
@@ -38460,7 +40317,10 @@ window.WORLD = {
     "url": "https://ncert.nic.in/textbook/pdf/lehs303.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IN"
+   ]
   },
   {
    "id": "in-non-cooperation-movement",
@@ -38510,7 +40370,11 @@ window.WORLD = {
     "url": "https://ncert.nic.in/textbook/pdf/lehs303.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "EG",
+    "IN"
+   ]
   },
   {
    "id": "in-gandhi-as-mahatma",
@@ -38553,7 +40417,10 @@ window.WORLD = {
     "url": "https://ncert.nic.in/textbook/pdf/lehs303.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IN"
+   ]
   },
   {
    "id": "in-salt-march",
@@ -38602,7 +40469,10 @@ window.WORLD = {
     "url": "https://ncert.nic.in/textbook/pdf/lehs303.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IN"
+   ]
   },
   {
    "id": "in-quit-india",
@@ -38650,7 +40520,10 @@ window.WORLD = {
     "url": "https://ncert.nic.in/textbook/pdf/lehs303.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IN"
+   ]
   },
   {
    "id": "in-gandhi-last-days-assassination",
@@ -38698,7 +40571,10 @@ window.WORLD = {
     "url": "https://ncert.nic.in/textbook/pdf/lehs303.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IN"
+   ]
   },
   {
    "id": "in-constitution-framed",
@@ -38747,7 +40623,10 @@ window.WORLD = {
     "url": "https://ncert.nic.in/textbook/pdf/lehs304.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IN"
+   ]
   },
   {
    "id": "in-objectives-resolution",
@@ -38788,7 +40667,10 @@ window.WORLD = {
     "url": "https://ncert.nic.in/textbook/pdf/lehs304.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IN"
+   ]
   },
   {
    "id": "in-separate-electorates-rejected",
@@ -38831,7 +40713,10 @@ window.WORLD = {
     "url": "https://ncert.nic.in/textbook/pdf/lehs304.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IN"
+   ]
   },
   {
    "id": "in-oppressed-voices-assembly",
@@ -38878,7 +40763,10 @@ window.WORLD = {
     "url": "https://ncert.nic.in/textbook/pdf/lehs304.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IN"
+   ]
   },
   {
    "id": "in-language-debate-hindi",
@@ -38923,7 +40811,10 @@ window.WORLD = {
     "url": "https://ncert.nic.in/textbook/pdf/lehs304.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IN"
+   ]
   },
   {
    "id": "in-strong-centre-debate",
@@ -38968,7 +40859,10 @@ window.WORLD = {
     "url": "https://ncert.nic.in/textbook/pdf/lehs304.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IN"
+   ]
   },
   {
    "id": "ir-carrhae",
@@ -39010,7 +40904,10 @@ window.WORLD = {
     "url": "http://chap.sch.ir/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IR"
+   ]
   },
   {
    "id": "ir-mazdak-movement",
@@ -39053,7 +40950,10 @@ window.WORLD = {
     "url": "http://chap.sch.ir/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IR"
+   ]
   },
   {
    "id": "ir-sassanian-administration",
@@ -39097,7 +40997,10 @@ window.WORLD = {
     "url": "http://chap.sch.ir/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IR"
+   ]
   },
   {
    "id": "ir-darius-justice",
@@ -39139,7 +41042,10 @@ window.WORLD = {
     "url": "http://chap.sch.ir/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IR"
+   ]
   },
   {
    "id": "ir-sassanian-military",
@@ -39178,7 +41084,10 @@ window.WORLD = {
     "url": "http://chap.sch.ir/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IR"
+   ]
   },
   {
    "id": "ir-sasanian-fall",
@@ -39219,7 +41128,10 @@ window.WORLD = {
     "url": "http://chap.sch.ir/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IR"
+   ]
   },
   {
    "id": "ir-sargon-empire",
@@ -39306,7 +41218,10 @@ window.WORLD = {
    "status": "verified",
    "alignment": {
     "global_key": "code-of-hammurabi"
-   }
+   },
+   "about": [
+    "EG"
+   ]
   },
   {
    "id": "ir-egypt-nile-civilization",
@@ -39352,7 +41267,10 @@ window.WORLD = {
    "status": "verified",
    "alignment": {
     "global_key": "ancient-egypt-civilization"
-   }
+   },
+   "about": [
+    "EG"
+   ]
   },
   {
    "id": "ir-indus-valley-civilization",
@@ -39399,7 +41317,11 @@ window.WORLD = {
     "url": "http://chap.sch.ir/books/5003",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IN",
+    "IR"
+   ]
   },
   {
    "id": "ir-buddha-enlightenment",
@@ -39444,7 +41366,10 @@ window.WORLD = {
     "url": "http://chap.sch.ir/books/5003",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IN"
+   ]
   },
   {
    "id": "ir-qin-shi-huangdi-unification",
@@ -39487,7 +41412,10 @@ window.WORLD = {
     "url": "http://chap.sch.ir/books/5003",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "ir-religious-tolerance",
@@ -39533,7 +41461,11 @@ window.WORLD = {
     "url": "http://chap.sch.ir/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR",
+    "IR"
+   ]
   },
   {
    "id": "ir-zoroastrian-official",
@@ -39574,7 +41506,10 @@ window.WORLD = {
     "url": "http://chap.sch.ir/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IR"
+   ]
   },
   {
    "id": "ir-mani-execution",
@@ -39615,7 +41550,10 @@ window.WORLD = {
     "url": "http://chap.sch.ir/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IR"
+   ]
   },
   {
    "id": "ir-gosans-oral-literature",
@@ -39658,7 +41596,10 @@ window.WORLD = {
     "url": "http://chap.sch.ir/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IR"
+   ]
   },
   {
    "id": "ir-ancient-education",
@@ -39703,7 +41644,10 @@ window.WORLD = {
     "url": "http://chap.sch.ir/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IR"
+   ]
   },
   {
    "id": "ir-jundi-shapur",
@@ -39747,7 +41691,12 @@ window.WORLD = {
     "url": "http://chap.sch.ir/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR",
+    "IN",
+    "IR"
+   ]
   },
   {
    "id": "ir-persepolis",
@@ -39791,7 +41740,11 @@ window.WORLD = {
     "url": "http://chap.sch.ir/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "EG",
+    "IR"
+   ]
   },
   {
    "id": "ir-apadana-plunder",
@@ -39870,7 +41823,10 @@ window.WORLD = {
     "url": "http://chap.sch.ir/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IR"
+   ]
   },
   {
    "id": "ir-sassanid-class-system",
@@ -39916,7 +41872,10 @@ window.WORLD = {
     "url": "http://chap.sch.ir/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IR"
+   ]
   },
   {
    "id": "ir-women-ancient-iran",
@@ -39961,7 +41920,10 @@ window.WORLD = {
     "url": "http://chap.sch.ir/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IR"
+   ]
   },
   {
    "id": "ir-zoroaster-teachings",
@@ -40009,7 +41971,10 @@ window.WORLD = {
     "url": "http://chap.sch.ir/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IR"
+   ]
   },
   {
    "id": "ir-qanat-system",
@@ -40055,7 +42020,10 @@ window.WORLD = {
     "url": "http://chap.sch.ir/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IR"
+   ]
   },
   {
    "id": "ir-scylax-voyage",
@@ -40102,7 +42070,12 @@ window.WORLD = {
     "url": "http://chap.sch.ir/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "EG",
+    "IN",
+    "IR"
+   ]
   },
   {
    "id": "ir-silk-road-parthian",
@@ -40155,7 +42128,12 @@ window.WORLD = {
     "url": "http://chap.sch.ir/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN",
+    "IN",
+    "IR"
+   ]
   },
   {
    "id": "ir-prehistoric-tools-kashaf-rud",
@@ -40188,7 +42166,10 @@ window.WORLD = {
     "url": "http://chap.sch.ir/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IR"
+   ]
   },
   {
    "id": "ir-elamite-unification",
@@ -40226,7 +42207,10 @@ window.WORLD = {
     "url": "http://chap.sch.ir/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IR"
+   ]
   },
   {
    "id": "ir-aryan-migration-name-of-iran",
@@ -40267,7 +42251,10 @@ window.WORLD = {
     "url": "http://chap.sch.ir/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IR"
+   ]
   },
   {
    "id": "ir-cyrus-cylinder-human-rights",
@@ -40311,7 +42298,10 @@ window.WORLD = {
     "url": "http://chap.sch.ir/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IR"
+   ]
   },
   {
    "id": "ir-greco-persian-wars-marathon",
@@ -40357,7 +42347,11 @@ window.WORLD = {
     "url": "http://chap.sch.ir/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR",
+    "IR"
+   ]
   },
   {
    "id": "ir-alexander-invasion-persepolis-fall",
@@ -40404,7 +42398,11 @@ window.WORLD = {
    "status": "verified",
    "alignment": {
     "global_key": "alexander-conquests"
-   }
+   },
+   "about": [
+    "GR",
+    "IR"
+   ]
   },
   {
    "id": "ir-bisotun-inscription",
@@ -40449,7 +42447,10 @@ window.WORLD = {
     "url": "http://chap.sch.ir/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IR"
+   ]
   },
   {
    "id": "ir-herodotus-historiography",
@@ -40490,7 +42491,11 @@ window.WORLD = {
     "url": "http://chap.sch.ir/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR",
+    "IR"
+   ]
   },
   {
    "id": "ir-islamic-historiography",
@@ -40532,7 +42537,10 @@ window.WORLD = {
     "url": "http://chap.sch.ir/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IR"
+   ]
   },
   {
    "id": "ir-sasanian-sealings-return",
@@ -40574,7 +42582,10 @@ window.WORLD = {
     "url": "http://chap.sch.ir/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IR"
+   ]
   },
   {
    "id": "ir-hijra-calendar-epoch",
@@ -40649,7 +42660,10 @@ window.WORLD = {
     "url": "http://chap.sch.ir/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IR"
+   ]
   },
   {
    "id": "ir-scientific-archaeology",
@@ -40733,7 +42747,10 @@ window.WORLD = {
     "url": "http://chap.sch.ir/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR"
+   ]
   },
   {
    "id": "ir-athenian-democracy",
@@ -40775,7 +42792,10 @@ window.WORLD = {
     "url": "http://chap.sch.ir/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR"
+   ]
   },
   {
    "id": "ir-spartacus-revolt",
@@ -40817,7 +42837,10 @@ window.WORLD = {
     "url": "http://chap.sch.ir/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR"
+   ]
   },
   {
    "id": "ir-constantine-christianity",
@@ -40893,7 +42916,10 @@ window.WORLD = {
     "url": "http://chap.sch.ir/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IR"
+   ]
   },
   {
    "id": "ir-pre-aryan-civilizations",
@@ -40932,7 +42958,10 @@ window.WORLD = {
     "url": "http://chap.sch.ir/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IR"
+   ]
   },
   {
    "id": "ir-conquest-peace-treaties",
@@ -40980,7 +43009,10 @@ window.WORLD = {
     "url": "http://chap.sch.ir/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IR"
+   ]
   },
   {
    "id": "ir-abbasid-revolution",
@@ -41026,7 +43058,10 @@ window.WORLD = {
     "url": "http://chap.sch.ir/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IR"
+   ]
   },
   {
    "id": "ir-barmakid-downfall",
@@ -41206,7 +43241,10 @@ window.WORLD = {
     "url": "http://chap.sch.ir/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "EG"
+   ]
   },
   {
    "id": "ir-ghaznavid-mahmud-india",
@@ -41247,7 +43285,10 @@ window.WORLD = {
     "url": "http://chap.sch.ir/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IN"
+   ]
   },
   {
    "id": "ir-dandanqan-seljuk-rise",
@@ -41286,7 +43327,10 @@ window.WORLD = {
     "url": "http://chap.sch.ir/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "TR"
+   ]
   },
   {
    "id": "ir-nizam-almulk-admin",
@@ -41330,7 +43374,11 @@ window.WORLD = {
     "url": "http://chap.sch.ir/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IR",
+    "TR"
+   ]
   },
   {
    "id": "ir-mongol-invasion",
@@ -41377,7 +43425,10 @@ window.WORLD = {
    "alignment": {
     "global_key": "mongol-invasions",
     "wikidata": "Q2092093"
-   }
+   },
+   "about": [
+    "IR"
+   ]
   },
   {
    "id": "ir-ghazan-reforms",
@@ -41422,7 +43473,10 @@ window.WORLD = {
     "url": "http://chap.sch.ir/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IR"
+   ]
   },
   {
    "id": "ir-sarbadar-uprising",
@@ -41518,7 +43572,10 @@ window.WORLD = {
     "url": "http://chap.sch.ir/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IR"
+   ]
   },
   {
    "id": "ir-islamization-gradual",
@@ -41565,7 +43622,10 @@ window.WORLD = {
     "url": "http://chap.sch.ir/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IR"
+   ]
   },
   {
    "id": "ir-saffarid-yaqub",
@@ -41661,7 +43721,10 @@ window.WORLD = {
     "url": "http://chap.sch.ir/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IR"
+   ]
   },
   {
    "id": "ir-scientific-flourishing",
@@ -41712,7 +43775,10 @@ window.WORLD = {
     "url": "http://chap.sch.ir/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IR"
+   ]
   },
   {
    "id": "ir-maritime-trade",
@@ -41756,7 +43822,12 @@ window.WORLD = {
     "url": "http://chap.sch.ir/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN",
+    "IN",
+    "IR"
+   ]
   },
   {
    "id": "ir-mahmud-library-burning",
@@ -41799,7 +43870,10 @@ window.WORLD = {
     "url": "http://chap.sch.ir/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IR"
+   ]
   },
   {
    "id": "ir-ghazan-conversion",
@@ -41844,7 +43918,10 @@ window.WORLD = {
     "url": "http://chap.sch.ir/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IR"
+   ]
   },
   {
    "id": "ir-zain-taybadi-refusal",
@@ -41977,7 +44054,10 @@ window.WORLD = {
     "url": "http://chap.sch.ir/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IR"
+   ]
   },
   {
    "id": "ir-chaldiran-battle",
@@ -42025,7 +44105,11 @@ window.WORLD = {
    "alignment": {
     "global_key": "chaldiran-1514",
     "wikidata": "Q745110"
-   }
+   },
+   "about": [
+    "IR",
+    "TR"
+   ]
   },
   {
    "id": "ir-shah-abbas-liberation",
@@ -42071,7 +44155,10 @@ window.WORLD = {
     "url": "http://chap.sch.ir/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IR"
+   ]
   },
   {
    "id": "ir-conquest-sham-egypt",
@@ -42121,7 +44208,10 @@ window.WORLD = {
     "url": "http://chap.sch.ir/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "EG"
+   ]
   },
   {
    "id": "ir-uthman-assassination-ali-caliphate",
@@ -42163,7 +44253,10 @@ window.WORLD = {
     "url": "http://chap.sch.ir/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "EG"
+   ]
   },
   {
    "id": "ir-ali-caliphate-battles",
@@ -42303,7 +44396,10 @@ window.WORLD = {
     "url": "http://chap.sch.ir/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IR"
+   ]
   },
   {
    "id": "ir-imam-hussein-karbala-uprising",
@@ -42399,7 +44495,10 @@ window.WORLD = {
     "url": "http://chap.sch.ir/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "ET"
+   ]
   },
   {
    "id": "ir-hijra-medina",
@@ -42449,7 +44548,11 @@ window.WORLD = {
     "global_key": "rise-of-islam",
     "wikidata": "Q131482"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "EG",
+    "ET"
+   ]
   },
   {
    "id": "ir-constitution-medina",
@@ -42727,7 +44830,10 @@ window.WORLD = {
     "url": "http://chap.sch.ir/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IR"
+   ]
   },
   {
    "id": "ir-sources-islamic-historiography",
@@ -42774,7 +44880,10 @@ window.WORLD = {
     "url": "http://chap.sch.ir/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IR"
+   ]
   },
   {
    "id": "ir-critical-method-masudi",
@@ -42822,7 +44931,10 @@ window.WORLD = {
     "url": "http://chap.sch.ir/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "ir-year-of-elephant",
@@ -43001,7 +45113,10 @@ window.WORLD = {
     "url": "http://chap.sch.ir/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "EG"
+   ]
   },
   {
    "id": "ir-renaissance-humanism",
@@ -43235,7 +45350,11 @@ window.WORLD = {
     "url": "http://chap.sch.ir/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR",
+    "TR"
+   ]
   },
   {
    "id": "ir-chaldiran-ottoman-rivalry",
@@ -43280,7 +45399,11 @@ window.WORLD = {
    "alignment": {
     "global_key": "chaldiran-1514",
     "wikidata": "Q745110"
-   }
+   },
+   "about": [
+    "IR",
+    "TR"
+   ]
   },
   {
    "id": "ir-naqsh-e-jahan-square",
@@ -43323,7 +45446,10 @@ window.WORLD = {
     "url": "http://chap.sch.ir/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IR"
+   ]
   },
   {
    "id": "ir-ardabil-carpet",
@@ -43465,7 +45591,11 @@ window.WORLD = {
    "status": "verified",
    "alignment": {
     "global_key": "resource-sovereignty"
-   }
+   },
+   "about": [
+    "IN",
+    "IR"
+   ]
   },
   {
    "id": "ir-28mordad-coup",
@@ -43513,7 +45643,10 @@ window.WORLD = {
     "url": "http://chap.sch.ir/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IR"
+   ]
   },
   {
    "id": "ir-15khordad-uprising",
@@ -43562,7 +45695,10 @@ window.WORLD = {
     "url": "http://chap.sch.ir/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IR"
+   ]
   },
   {
    "id": "ir-islamic-revolution-victory",
@@ -43610,7 +45746,10 @@ window.WORLD = {
     "url": "http://chap.sch.ir/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IR"
+   ]
   },
   {
    "id": "ir-establishment-islamic-republic",
@@ -43658,7 +45797,10 @@ window.WORLD = {
     "url": "http://chap.sch.ir/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IR"
+   ]
   },
   {
    "id": "ir-wwii-iran-occupation",
@@ -43705,7 +45847,10 @@ window.WORLD = {
     "url": "http://chap.sch.ir/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IR"
+   ]
   },
   {
    "id": "ir-palestine-nakba",
@@ -43795,7 +45940,10 @@ window.WORLD = {
     "url": "http://chap.sch.ir/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IR"
+   ]
   },
   {
    "id": "ir-negative-balance-policy",
@@ -43833,7 +45981,10 @@ window.WORLD = {
     "url": "http://chap.sch.ir/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IR"
+   ]
   },
   {
    "id": "ir-oil-nationalization-law",
@@ -43883,7 +46034,11 @@ window.WORLD = {
    "status": "verified",
    "alignment": {
     "global_key": "resource-sovereignty"
-   }
+   },
+   "about": [
+    "IN",
+    "IR"
+   ]
   },
   {
    "id": "ir-revolutionary-institutions",
@@ -43925,7 +46080,10 @@ window.WORLD = {
     "url": "http://chap.sch.ir/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IR"
+   ]
   },
   {
    "id": "ir-mko-terror-campaign",
@@ -43972,7 +46130,10 @@ window.WORLD = {
     "url": "http://chap.sch.ir/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IR"
+   ]
   },
   {
    "id": "ir-tabas-raid",
@@ -44017,7 +46178,10 @@ window.WORLD = {
     "url": "http://chap.sch.ir/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IR"
+   ]
   },
   {
    "id": "ir-liberation-khorramshahr",
@@ -44066,7 +46230,10 @@ window.WORLD = {
    "alignment": {
     "global_key": "iran-iraq-war",
     "wikidata": "Q82664"
-   }
+   },
+   "about": [
+    "IR"
+   ]
   },
   {
    "id": "ir-end-of-war",
@@ -44113,7 +46280,10 @@ window.WORLD = {
    "alignment": {
     "global_key": "iran-iraq-war",
     "wikidata": "Q82664"
-   }
+   },
+   "about": [
+    "IR"
+   ]
   },
   {
    "id": "ir-migration-protests",
@@ -44166,7 +46336,10 @@ window.WORLD = {
    "alignment": {
     "global_key": "iranian-constitutional-revolution",
     "wikidata": "Q4818171"
-   }
+   },
+   "about": [
+    "IR"
+   ]
   },
   {
    "id": "ir-parliament-established",
@@ -44212,7 +46385,10 @@ window.WORLD = {
    "alignment": {
     "global_key": "iranian-constitutional-revolution",
     "wikidata": "Q4818171"
-   }
+   },
+   "about": [
+    "IR"
+   ]
   },
   {
    "id": "ir-parliament-bombardment",
@@ -44261,7 +46437,10 @@ window.WORLD = {
    "alignment": {
     "global_key": "iranian-constitutional-revolution",
     "wikidata": "Q4818171"
-   }
+   },
+   "about": [
+    "IR"
+   ]
   },
   {
    "id": "ir-tabriz-resistance",
@@ -44310,7 +46489,10 @@ window.WORLD = {
    "alignment": {
     "global_key": "iranian-constitutional-revolution",
     "wikidata": "Q4818171"
-   }
+   },
+   "about": [
+    "IR"
+   ]
   },
   {
    "id": "ir-nouri-execution",
@@ -44357,7 +46539,10 @@ window.WORLD = {
    "alignment": {
     "global_key": "iranian-constitutional-revolution",
     "wikidata": "Q4818171"
-   }
+   },
+   "about": [
+    "IR"
+   ]
   },
   {
    "id": "ir-ww1-outbreak",
@@ -44408,7 +46593,10 @@ window.WORLD = {
     "url": "http://chap.sch.ir/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "TR"
+   ]
   },
   {
    "id": "ir-tobacco-protest",
@@ -44454,7 +46642,10 @@ window.WORLD = {
     "url": "http://chap.sch.ir/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IR"
+   ]
   },
   {
    "id": "ir-economic-decline-crafts",
@@ -44491,7 +46682,10 @@ window.WORLD = {
     "url": "http://chap.sch.ir/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IR"
+   ]
   },
   {
    "id": "ir-naus-affair",
@@ -44534,7 +46728,10 @@ window.WORLD = {
    "alignment": {
     "global_key": "iranian-constitutional-revolution",
     "wikidata": "Q4818171"
-   }
+   },
+   "about": [
+    "IR"
+   ]
   },
   {
    "id": "ir-constitutional-movement-start",
@@ -44579,7 +46776,10 @@ window.WORLD = {
    "alignment": {
     "global_key": "iranian-constitutional-revolution",
     "wikidata": "Q4818171"
-   }
+   },
+   "about": [
+    "IR"
+   ]
   },
   {
    "id": "ir-qajar-rise-agha-mohammad",
@@ -44625,7 +46825,10 @@ window.WORLD = {
     "url": "http://chap.sch.ir/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IR"
+   ]
   },
   {
    "id": "ir-russo-iranian-wars-treaties",
@@ -44672,7 +46875,10 @@ window.WORLD = {
     "url": "http://chap.sch.ir/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IR"
+   ]
   },
   {
    "id": "ir-amir-kabir-reforms",
@@ -44717,7 +46923,10 @@ window.WORLD = {
     "url": "http://chap.sch.ir/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IR"
+   ]
   },
   {
    "id": "ir-naseruddin-shah-travels",
@@ -44757,7 +46966,10 @@ window.WORLD = {
     "url": "http://chap.sch.ir/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IR"
+   ]
   },
   {
    "id": "ir-naseruddin-shah-assassination",
@@ -44794,7 +47006,10 @@ window.WORLD = {
     "url": "http://chap.sch.ir/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IR"
+   ]
   },
   {
    "id": "ir-russian-revolution",
@@ -44897,7 +47112,10 @@ window.WORLD = {
     "url": "http://chap.sch.ir/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IR"
+   ]
   },
   {
    "id": "ir-great-famine",
@@ -44937,7 +47155,10 @@ window.WORLD = {
     "url": "http://chap.sch.ir/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IR"
+   ]
   },
   {
    "id": "ir-1919-agreement",
@@ -44982,7 +47203,10 @@ window.WORLD = {
     "url": "http://chap.sch.ir/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IR"
+   ]
   },
   {
    "id": "ir-1921-coup",
@@ -45026,7 +47250,10 @@ window.WORLD = {
     "url": "http://chap.sch.ir/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IR"
+   ]
   },
   {
    "id": "ir-reza-shah-repression",
@@ -45070,7 +47297,10 @@ window.WORLD = {
     "url": "http://chap.sch.ir/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IR"
+   ]
   },
   {
    "id": "ir-modern-historiography",
@@ -45118,7 +47348,10 @@ window.WORLD = {
     "url": "http://chap.sch.ir/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IR"
+   ]
   },
   {
    "id": "ir-nader-shah-rise-and-fall",
@@ -45165,7 +47398,12 @@ window.WORLD = {
     "url": "http://chap.sch.ir/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IN",
+    "IR",
+    "TR"
+   ]
   },
   {
    "id": "ir-karim-khan-zand-just-rule",
@@ -45208,7 +47446,10 @@ window.WORLD = {
     "url": "http://chap.sch.ir/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IR"
+   ]
   },
   {
    "id": "ir-end-of-zand-dynasty",
@@ -45252,7 +47493,10 @@ window.WORLD = {
     "url": "http://chap.sch.ir/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IR"
+   ]
   },
   {
    "id": "jp-spear-shield-contradiction",
@@ -45296,7 +47540,10 @@ window.WORLD = {
     "url": "https://ten.tokyo-shoseki.co.jp/text/hs/kokugo/",
     "kind": "commercial-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "jp-old-man-frontier",
@@ -45341,7 +47588,10 @@ window.WORLD = {
     "url": "https://ten.tokyo-shoseki.co.jp/text/hs/kokugo/",
     "kind": "commercial-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "jp-yanzi-charioteer",
@@ -45385,7 +47635,10 @@ window.WORLD = {
     "url": "https://ten.tokyo-shoseki.co.jp/text/hs/kokugo/",
     "kind": "commercial-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "jp-guan-bao-friendship",
@@ -45430,7 +47683,10 @@ window.WORLD = {
     "url": "https://ten.tokyo-shoseki.co.jp/text/hs/kokugo/",
     "kind": "commercial-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "jp-dufu-spring-view",
@@ -45472,7 +47728,11 @@ window.WORLD = {
     "url": "https://ten.tokyo-shoseki.co.jp/text/hs/kokugo/",
     "kind": "commercial-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN",
+    "JP"
+   ]
   },
   {
    "id": "jp-rashomon-choice",
@@ -45515,7 +47775,10 @@ window.WORLD = {
     "url": "https://ten.tokyo-shoseki.co.jp/text/hs/kokugo/",
     "kind": "commercial-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "JP"
+   ]
   },
   {
    "id": "jp-kinosaki-life-death",
@@ -45638,7 +47901,11 @@ window.WORLD = {
     "url": "https://ten.tokyo-shoseki.co.jp/text/hs/kokugo/",
     "kind": "commercial-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN",
+    "JP"
+   ]
   },
   {
    "id": "jp-kokoro-sensei-testament",
@@ -45682,7 +47949,10 @@ window.WORLD = {
     "url": "https://ten.tokyo-shoseki.co.jp/text/hs/kokugo/",
     "kind": "commercial-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "JP"
+   ]
   },
   {
    "id": "jp-maihime-classical-prose",
@@ -45769,7 +48039,10 @@ window.WORLD = {
     "url": "https://ten.tokyo-shoseki.co.jp/text/hs/kokugo/",
     "kind": "commercial-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "JP"
+   ]
   },
   {
    "id": "jp-ise-akutagawa",
@@ -45856,7 +48129,10 @@ window.WORLD = {
     "url": "https://ten.tokyo-shoseki.co.jp/text/hs/kokugo/",
     "kind": "commercial-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "JP"
+   ]
   },
   {
    "id": "jp-manyoshu-mount-fuji",
@@ -45946,7 +48222,11 @@ window.WORLD = {
     "url": "https://ten.tokyo-shoseki.co.jp/text/hs/kokugo/",
     "kind": "commercial-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN",
+    "JP"
+   ]
   },
   {
    "id": "jp-shinkokin-sanseki",
@@ -46034,7 +48314,10 @@ window.WORLD = {
     "url": "https://ten.tokyo-shoseki.co.jp/text/hs/kokugo/",
     "kind": "commercial-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "JP"
+   ]
   },
   {
    "id": "jp-hojoki-chomei",
@@ -46074,7 +48357,10 @@ window.WORLD = {
     "url": "https://ten.tokyo-shoseki.co.jp/text/hs/kokugo/",
     "kind": "commercial-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "JP"
+   ]
   },
   {
    "id": "jp-makura-seishonagon",
@@ -46115,7 +48401,10 @@ window.WORLD = {
     "url": "https://ten.tokyo-shoseki.co.jp/text/hs/kokugo/",
     "kind": "commercial-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "JP"
+   ]
   },
   {
    "id": "jp-heike-tomoe",
@@ -46242,7 +48531,10 @@ window.WORLD = {
     "url": "https://www.mext.go.jp/content/20220802-mxt_kyoiku02-100002620_03.pdf",
     "kind": "curriculum-standard"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "JP"
+   ]
   },
   {
    "id": "jp-ancient-state-formation",
@@ -46279,7 +48571,10 @@ window.WORLD = {
     "url": "https://www.mext.go.jp/content/20220802-mxt_kyoiku02-100002620_03.pdf",
     "kind": "curriculum-standard"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "JP"
+   ]
   },
   {
    "id": "jp-heian-aristocratic-culture",
@@ -46363,7 +48658,10 @@ window.WORLD = {
     "url": "https://www.mext.go.jp/content/20220802-mxt_kyoiku02-100002620_03.pdf",
     "kind": "curriculum-standard"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "JP"
+   ]
   },
   {
    "id": "jp-kinsei-bakuhan-order",
@@ -46411,7 +48709,10 @@ window.WORLD = {
     "url": "https://www.mext.go.jp/content/20220802-mxt_kyoiku02-100002620_03.pdf",
     "kind": "curriculum-standard"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "JP"
+   ]
   },
   {
    "id": "jp-meiji-restoration-nihonshi-tankyu",
@@ -46453,7 +48754,10 @@ window.WORLD = {
     "url": "https://www.mext.go.jp/content/20220802-mxt_kyoiku02-100002620_03.pdf",
     "kind": "curriculum-standard"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "JP"
+   ]
   },
   {
    "id": "jp-road-to-wwii",
@@ -46507,7 +48811,10 @@ window.WORLD = {
     "url": "https://www.mext.go.jp/content/20220802-mxt_kyoiku02-100002620_03.pdf",
     "kind": "curriculum-standard"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "JP"
+   ]
   },
   {
    "id": "jp-postwar-reconstruction",
@@ -46549,7 +48856,10 @@ window.WORLD = {
     "url": "https://www.mext.go.jp/content/20220802-mxt_kyoiku02-100002620_03.pdf",
     "kind": "curriculum-standard"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "JP"
+   ]
   },
   {
    "id": "jp-18th-century-asian-trade",
@@ -46599,7 +48909,11 @@ window.WORLD = {
     "url": "https://www.mext.go.jp/content/20220802-mxt_kyoiku02-100002620_03.pdf",
     "kind": "curriculum-standard"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN",
+    "JP"
+   ]
   },
   {
    "id": "jp-industrial-revolution-and-opening",
@@ -46648,7 +48962,12 @@ window.WORLD = {
     "url": "https://www.mext.go.jp/content/20220802-mxt_kyoiku02-100002620_03.pdf",
     "kind": "curriculum-standard"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN",
+    "IN",
+    "JP"
+   ]
   },
   {
    "id": "jp-shimin-kakumei",
@@ -46741,7 +49060,10 @@ window.WORLD = {
     "url": "https://www.mext.go.jp/content/20220802-mxt_kyoiku02-100002620_03.pdf",
     "kind": "curriculum-standard"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "JP"
+   ]
   },
   {
    "id": "jp-nisshin-nichiro-senso",
@@ -46790,7 +49112,11 @@ window.WORLD = {
     "url": "https://www.mext.go.jp/content/20220802-mxt_kyoiku02-100002620_03.pdf",
     "kind": "curriculum-standard"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN",
+    "JP"
+   ]
   },
   {
    "id": "jp-mass-society-wwi",
@@ -46837,7 +49163,10 @@ window.WORLD = {
     "url": "https://www.mext.go.jp/content/20220802-mxt_kyoiku02-100002620_03.pdf",
     "kind": "curriculum-standard"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "JP"
+   ]
   },
   {
    "id": "jp-world-war-i-total-war",
@@ -46890,7 +49219,11 @@ window.WORLD = {
     "url": "https://www.mext.go.jp/content/20220802-mxt_kyoiku02-100002620_03.pdf",
     "kind": "curriculum-standard"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "EG",
+    "JP"
+   ]
   },
   {
    "id": "jp-taisho-democracy-mass-society",
@@ -46938,7 +49271,10 @@ window.WORLD = {
     "url": "https://www.mext.go.jp/content/20220802-mxt_kyoiku02-100002620_03.pdf",
     "kind": "curriculum-standard"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "JP"
+   ]
   },
   {
    "id": "jp-great-depression-fascism",
@@ -46988,7 +49324,11 @@ window.WORLD = {
     "url": "https://www.mext.go.jp/content/20220802-mxt_kyoiku02-100002620_03.pdf",
     "kind": "curriculum-standard"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN",
+    "JP"
+   ]
   },
   {
    "id": "jp-world-war-two-atomic-bomb",
@@ -47046,7 +49386,10 @@ window.WORLD = {
     "url": "https://www.mext.go.jp/content/20220802-mxt_kyoiku02-100002620_03.pdf",
     "kind": "curriculum-standard"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "JP"
+   ]
   },
   {
    "id": "jp-postwar-reforms-constitution",
@@ -47092,7 +49435,10 @@ window.WORLD = {
     "url": "https://www.mext.go.jp/content/20220802-mxt_kyoiku02-100002620_03.pdf",
     "kind": "curriculum-standard"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "JP"
+   ]
   },
   {
    "id": "jp-cold-war-economic-growth",
@@ -47141,7 +49487,10 @@ window.WORLD = {
     "url": "https://www.mext.go.jp/content/20220802-mxt_kyoiku02-100002620_03.pdf",
     "kind": "curriculum-standard"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "JP"
+   ]
   },
   {
    "id": "jp-globalization-challenges",
@@ -47184,7 +49533,10 @@ window.WORLD = {
     "url": "https://www.mext.go.jp/content/20220802-mxt_kyoiku02-100002620_03.pdf",
     "kind": "curriculum-standard"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "JP"
+   ]
   },
   {
    "id": "jp-human-origins-dispersal",
@@ -47274,7 +49626,11 @@ window.WORLD = {
     "url": "https://www.mext.go.jp/content/20220802-mxt_kyoiku02-100002620_03.pdf",
     "kind": "curriculum-standard"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN",
+    "IN"
+   ]
   },
   {
    "id": "jp-qin-han-tang-east-asia",
@@ -47320,7 +49676,11 @@ window.WORLD = {
     "url": "https://www.mext.go.jp/content/20220802-mxt_kyoiku02-100002620_03.pdf",
     "kind": "curriculum-standard"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN",
+    "JP"
+   ]
   },
   {
    "id": "jp-west-asia-mediterranean-formation",
@@ -47372,7 +49732,12 @@ window.WORLD = {
     "url": "https://www.mext.go.jp/content/20220802-mxt_kyoiku02-100002620_03.pdf",
     "kind": "curriculum-standard"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR",
+    "IR",
+    "TR"
+   ]
   },
   {
    "id": "jp-mongol-empire-network",
@@ -47417,7 +49782,11 @@ window.WORLD = {
     "url": "https://www.mext.go.jp/content/20220802-mxt_kyoiku02-100002620_03.pdf",
     "kind": "curriculum-standard"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN",
+    "JP"
+   ]
   },
   {
    "id": "jp-asia-maritime-trade-silver",
@@ -47464,7 +49833,12 @@ window.WORLD = {
     "url": "https://www.mext.go.jp/content/20220802-mxt_kyoiku02-100002620_03.pdf",
     "kind": "curriculum-standard"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN",
+    "IN",
+    "JP"
+   ]
   },
   {
    "id": "jp-early-modern-asian-empires",
@@ -47520,7 +49894,15 @@ window.WORLD = {
     "url": "https://www.mext.go.jp/content/20220802-mxt_kyoiku02-100002620_03.pdf",
     "kind": "curriculum-standard"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN",
+    "GR",
+    "IN",
+    "IR",
+    "JP",
+    "TR"
+   ]
   },
   {
    "id": "jp-triangular-trade-slavery",
@@ -47608,7 +49990,10 @@ window.WORLD = {
     "url": "https://www.mext.go.jp/content/20220802-mxt_kyoiku02-100002620_03.pdf",
     "kind": "curriculum-standard"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IN"
+   ]
   },
   {
    "id": "jp-nationalism-unification",
@@ -47747,7 +50132,11 @@ window.WORLD = {
     "url": "https://www.mext.go.jp/content/20220802-mxt_kyoiku02-100002620_03.pdf",
     "kind": "curriculum-standard"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN",
+    "JP"
+   ]
   },
   {
    "id": "jp-wwi-end-of-empires",
@@ -47801,7 +50190,14 @@ window.WORLD = {
     "url": "https://www.mext.go.jp/content/20220802-mxt_kyoiku02-100002620_03.pdf",
     "kind": "curriculum-standard"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN",
+    "EG",
+    "IN",
+    "JP",
+    "TR"
+   ]
   },
   {
    "id": "jp-wwii-nuclear-devastation",
@@ -47856,7 +50252,10 @@ window.WORLD = {
     "url": "https://www.mext.go.jp/content/20220802-mxt_kyoiku02-100002620_03.pdf",
     "kind": "curriculum-standard"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "JP"
+   ]
   },
   {
    "id": "jp-cold-war-peace-seeking",
@@ -47997,7 +50396,10 @@ window.WORLD = {
     "url": "https://web.archive.org/web/20190715005255/http://www.nhk.or.jp:80/kokokoza/tv/nihonshi/archive/19_nihonshi_01.pdf",
     "kind": "broadcast-course"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "JP"
+   ]
   },
   {
    "id": "jp-jomon-ten-thousand-years",
@@ -48039,7 +50441,10 @@ window.WORLD = {
     "url": "https://web.archive.org/web/20190715005255/http://www.nhk.or.jp:80/kokokoza/tv/nihonshi/archive/19_nihonshi_01.pdf",
     "kind": "broadcast-course"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "JP"
+   ]
   },
   {
    "id": "jp-himiko-yamatai",
@@ -48132,7 +50537,10 @@ window.WORLD = {
     "url": "https://web.archive.org/web/20190715005300/http://www.nhk.or.jp:80/kokokoza/tv/nihonshi/archive/19_nihonshi_03.pdf",
     "kind": "broadcast-course"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "JP"
+   ]
   },
   {
    "id": "jp-taika-reform",
@@ -48270,7 +50678,10 @@ window.WORLD = {
     "url": "https://web.archive.org/web/20190715003233/http://www.nhk.or.jp:80/kokokoza/tv/nihonshi/archive/19_nihonshi_06.pdf",
     "kind": "broadcast-course"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "JP"
+   ]
   },
   {
    "id": "jp-fujiwara-regency",
@@ -48359,7 +50770,10 @@ window.WORLD = {
     "url": "https://web.archive.org/web/20190715005313/http://www.nhk.or.jp:80/kokokoza/tv/nihonshi/archive/19_nihonshi_08.pdf",
     "kind": "broadcast-course"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "JP"
+   ]
   },
   {
    "id": "jp-insei",
@@ -48535,7 +50949,10 @@ window.WORLD = {
     "url": "https://web.archive.org/web/20191204214433/https://www.nhk.or.jp/kokokoza/tv/nihonshi/archive/19_nihonshi_11.pdf",
     "kind": "broadcast-course"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "JP"
+   ]
   },
   {
    "id": "jp-kamakura-new-buddhism",
@@ -48577,7 +50994,10 @@ window.WORLD = {
     "url": "https://web.archive.org/web/20191204214433/https://www.nhk.or.jp/kokokoza/tv/nihonshi/archive/19_nihonshi_11.pdf",
     "kind": "broadcast-course"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "JP"
+   ]
   },
   {
    "id": "jp-jokyu-war",
@@ -48625,7 +51045,10 @@ window.WORLD = {
     "url": "https://web.archive.org/web/20191123060846/https://www.nhk.or.jp/kokokoza/tv/nihonshi/archive/19_nihonshi_12.pdf",
     "kind": "broadcast-course"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "JP"
+   ]
   },
   {
    "id": "jp-mongol-invasions",
@@ -48676,7 +51099,10 @@ window.WORLD = {
    "alignment": {
     "global_key": "mongol-invasions",
     "wikidata": "Q2092093"
-   }
+   },
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "jp-kamakura-fall",
@@ -48726,7 +51152,10 @@ window.WORLD = {
     "url": "https://web.archive.org/web/20191101195528/https://www.nhk.or.jp/kokokoza/tv/nihonshi/archive/19_nihonshi_14.pdf",
     "kind": "broadcast-course"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "JP"
+   ]
   },
   {
    "id": "jp-muromachi-east-asia-trade",
@@ -48774,7 +51203,11 @@ window.WORLD = {
     "url": "https://web.archive.org/web/20191111173212/https://www.nhk.or.jp/kokokoza/tv/nihonshi/archive/19_nihonshi_15.pdf",
     "kind": "broadcast-course"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN",
+    "JP"
+   ]
   },
   {
    "id": "jp-muromachi-culture",
@@ -48820,7 +51253,10 @@ window.WORLD = {
     "url": "https://web.archive.org/web/20191111173212/https://www.nhk.or.jp/kokokoza/tv/nihonshi/archive/19_nihonshi_15.pdf",
     "kind": "broadcast-course"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "JP"
+   ]
   },
   {
    "id": "jp-onin-war-gekokujo",
@@ -48867,7 +51303,10 @@ window.WORLD = {
     "url": "https://web.archive.org/web/20191203030436/https://www.nhk.or.jp/kokokoza/tv/nihonshi/archive/19_nihonshi_16.pdf",
     "kind": "broadcast-course"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "JP"
+   ]
   },
   {
    "id": "jp-kaga-ikki",
@@ -48958,7 +51397,10 @@ window.WORLD = {
     "url": "https://web.archive.org/web/20191121123618/https://www.nhk.or.jp/kokokoza/tv/nihonshi/archive/19_nihonshi_17.pdf",
     "kind": "broadcast-course"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "JP"
+   ]
   },
   {
    "id": "jp-nobunaga-unification",
@@ -49004,7 +51446,10 @@ window.WORLD = {
     "url": "https://web.archive.org/web/20191121123618/https://www.nhk.or.jp/kokokoza/tv/nihonshi/archive/19_nihonshi_17.pdf",
     "kind": "broadcast-course"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "JP"
+   ]
   },
   {
    "id": "jp-hideyoshi-land-sword-hunt",
@@ -49048,7 +51493,10 @@ window.WORLD = {
     "url": "https://web.archive.org/web/20191106054656/https://www.nhk.or.jp/kokokoza/tv/nihonshi/archive/19_nihonshi_18.pdf",
     "kind": "broadcast-course"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "JP"
+   ]
   },
   {
    "id": "jp-hideyoshi-korea-invasion",
@@ -49094,7 +51542,10 @@ window.WORLD = {
     "url": "https://web.archive.org/web/20191106054656/https://www.nhk.or.jp/kokokoza/tv/nihonshi/archive/19_nihonshi_18.pdf",
     "kind": "broadcast-course"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "JP"
+   ]
   },
   {
    "id": "jp-sekigahara-establishment",
@@ -49140,7 +51591,10 @@ window.WORLD = {
     "url": "https://web.archive.org/web/20191206081746/https://www.nhk.or.jp/kokokoza/tv/nihonshi/archive/19_nihonshi_19.pdf",
     "kind": "broadcast-course"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "JP"
+   ]
   },
   {
    "id": "jp-shimabara-sakoku",
@@ -49185,7 +51639,10 @@ window.WORLD = {
     "url": "https://web.archive.org/web/20191203030423/https://www.nhk.or.jp/kokokoza/tv/nihonshi/archive/19_nihonshi_20.pdf",
     "kind": "broadcast-course"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "JP"
+   ]
   },
   {
    "id": "jp-genroku-culture",
@@ -49233,7 +51690,10 @@ window.WORLD = {
     "url": "https://web.archive.org/web/20191101070045/https://www.nhk.or.jp/kokokoza/tv/nihonshi/archive/19_nihonshi_21.pdf",
     "kind": "broadcast-course"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "JP"
+   ]
   },
   {
    "id": "jp-kyoho-reforms",
@@ -49276,7 +51736,10 @@ window.WORLD = {
     "url": "https://web.archive.org/web/20200401204153/https://www.nhk.or.jp/kokokoza/tv/nihonshi/archive/19_nihonshi_23.pdf",
     "kind": "broadcast-course"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "JP"
+   ]
   },
   {
    "id": "jp-oshio-rebellion",
@@ -49410,7 +51873,10 @@ window.WORLD = {
     "url": "https://web.archive.org/web/20200401205715/https://www.nhk.or.jp/kokokoza/tv/nihonshi/archive/19_nihonshi_25.pdf",
     "kind": "broadcast-course"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "JP"
+   ]
   },
   {
    "id": "jp-perry-opening",
@@ -49453,7 +51919,10 @@ window.WORLD = {
     "url": "https://web.archive.org/web/20200401210541/https://www.nhk.or.jp/kokokoza/tv/nihonshi/archive/19_nihonshi_26.pdf",
     "kind": "broadcast-course"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "JP"
+   ]
   },
   {
    "id": "jp-shogunate-fall",
@@ -49503,7 +51972,10 @@ window.WORLD = {
     "url": "https://web.archive.org/web/20200401205432/https://www.nhk.or.jp/kokokoza/tv/nihonshi/archive/19_nihonshi_27.pdf",
     "kind": "broadcast-course"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "JP"
+   ]
   },
   {
    "id": "jp-meiji-reforms",
@@ -49552,7 +52024,10 @@ window.WORLD = {
    "status": "verified",
    "alignment": {
     "global_key": "meiji-restoration"
-   }
+   },
+   "about": [
+    "JP"
+   ]
   },
   {
    "id": "jp-jiyu-minken",
@@ -49602,7 +52077,10 @@ window.WORLD = {
     "url": "https://web.archive.org/web/20200401205353/https://www.nhk.or.jp/kokokoza/tv/nihonshi/archive/19_nihonshi_29.pdf",
     "kind": "broadcast-course"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "JP"
+   ]
   },
   {
    "id": "jp-meiji-constitution",
@@ -49648,7 +52126,10 @@ window.WORLD = {
    "status": "verified",
    "alignment": {
     "global_key": "meiji-restoration"
-   }
+   },
+   "about": [
+    "JP"
+   ]
   },
   {
    "id": "jp-sino-japanese-war",
@@ -49695,7 +52176,10 @@ window.WORLD = {
     "url": "https://web.archive.org/web/20200401205024/https://www.nhk.or.jp/kokokoza/tv/nihonshi/archive/19_nihonshi_31.pdf",
     "kind": "broadcast-course"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "JP"
+   ]
   },
   {
    "id": "jp-nichiro-senso",
@@ -49739,7 +52223,10 @@ window.WORLD = {
     "url": "https://web.archive.org/web/20200401204337/https://www.nhk.or.jp/kokokoza/tv/nihonshi/archive/19_nihonshi_32.pdf",
     "kind": "broadcast-course"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "JP"
+   ]
   },
   {
    "id": "jp-first-protection-movement",
@@ -49783,7 +52270,10 @@ window.WORLD = {
     "url": "https://web.archive.org/web/20200401210719/https://www.nhk.or.jp/kokokoza/tv/nihonshi/archive/19_nihonshi_33.pdf",
     "kind": "broadcast-course"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "JP"
+   ]
   },
   {
    "id": "jp-rice-riots",
@@ -49826,7 +52316,10 @@ window.WORLD = {
     "url": "https://web.archive.org/web/20200401210719/https://www.nhk.or.jp/kokokoza/tv/nihonshi/archive/19_nihonshi_33.pdf",
     "kind": "broadcast-course"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "JP"
+   ]
   },
   {
    "id": "jp-washington-system",
@@ -49876,7 +52369,11 @@ window.WORLD = {
     "url": "https://web.archive.org/web/20200401205408/https://www.nhk.or.jp/kokokoza/tv/nihonshi/archive/19_nihonshi_34.pdf",
     "kind": "broadcast-course"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN",
+    "JP"
+   ]
   },
   {
    "id": "jp-universal-suffrage-peace-preservation",
@@ -49921,7 +52418,10 @@ window.WORLD = {
     "url": "https://web.archive.org/web/20200401210025/https://www.nhk.or.jp/kokokoza/tv/nihonshi/archive/19_nihonshi_35.pdf",
     "kind": "broadcast-course"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "JP"
+   ]
   },
   {
    "id": "jp-manchurian-incident",
@@ -49964,7 +52464,10 @@ window.WORLD = {
     "url": "https://web.archive.org/web/20200401205356/https://www.nhk.or.jp/kokokoza/tv/nihonshi/archive/19_nihonshi_36.pdf",
     "kind": "broadcast-course"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "jp-nicchu-senso",
@@ -50013,7 +52516,11 @@ window.WORLD = {
    "status": "verified",
    "alignment": {
     "global_key": "wwii"
-   }
+   },
+   "about": [
+    "CN",
+    "JP"
+   ]
   },
   {
    "id": "jp-pacific-war-outbreak",
@@ -50117,7 +52624,10 @@ window.WORLD = {
     "url": "https://web.archive.org/web/20200401205318/https://www.nhk.or.jp/kokokoza/tv/nihonshi/archive/19_nihonshi_37.pdf",
     "kind": "broadcast-course"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "JP"
+   ]
   },
   {
    "id": "jp-occupation-reforms",
@@ -50162,7 +52672,10 @@ window.WORLD = {
     "url": "https://web.archive.org/web/20200401204530/https://www.nhk.or.jp/kokokoza/tv/nihonshi/archive/19_nihonshi_38.pdf",
     "kind": "broadcast-course"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "JP"
+   ]
   },
   {
    "id": "jp-constitution-enactment",
@@ -50205,7 +52718,10 @@ window.WORLD = {
     "url": "https://web.archive.org/web/20200401204530/https://www.nhk.or.jp/kokokoza/tv/nihonshi/archive/19_nihonshi_38.pdf",
     "kind": "broadcast-course"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "JP"
+   ]
   },
   {
    "id": "jp-cold-war-korean-war",
@@ -50258,7 +52774,11 @@ window.WORLD = {
     "url": "https://web.archive.org/web/20200401204530/https://www.nhk.or.jp/kokokoza/tv/nihonshi/archive/19_nihonshi_38.pdf",
     "kind": "broadcast-course"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN",
+    "JP"
+   ]
   },
   {
    "id": "jp-san-francisco-peace-treaty",
@@ -50301,7 +52821,10 @@ window.WORLD = {
     "url": "https://web.archive.org/web/20200401204206/https://www.nhk.or.jp/kokokoza/tv/nihonshi/archive/19_nihonshi_39.pdf",
     "kind": "broadcast-course"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "JP"
+   ]
   },
   {
    "id": "jp-anpo-struggle",
@@ -50345,7 +52868,10 @@ window.WORLD = {
     "url": "https://web.archive.org/web/20200401204206/https://www.nhk.or.jp/kokokoza/tv/nihonshi/archive/19_nihonshi_39.pdf",
     "kind": "broadcast-course"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "JP"
+   ]
   },
   {
    "id": "jp-high-economic-growth-olympics",
@@ -50389,7 +52915,11 @@ window.WORLD = {
     "url": "https://web.archive.org/web/20200401204206/https://www.nhk.or.jp/kokokoza/tv/nihonshi/archive/19_nihonshi_39.pdf",
     "kind": "broadcast-course"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IN",
+    "JP"
+   ]
   },
   {
    "id": "jp-cold-war-end-55-system",
@@ -50440,7 +52970,10 @@ window.WORLD = {
     "url": "https://web.archive.org/web/20200401204342/https://www.nhk.or.jp/kokokoza/tv/nihonshi/archive/19_nihonshi_40.pdf",
     "kind": "broadcast-course"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "JP"
+   ]
   },
   {
    "id": "jp-great-east-japan-earthquake",
@@ -50487,7 +53020,10 @@ window.WORLD = {
     "url": "https://web.archive.org/web/20200401204342/https://www.nhk.or.jp/kokokoza/tv/nihonshi/archive/19_nihonshi_40.pdf",
     "kind": "broadcast-course"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "JP"
+   ]
   },
   {
    "id": "jp-cuneiform",
@@ -50529,7 +53065,10 @@ window.WORLD = {
     "url": "https://web.archive.org/web/20201002193047/https://www.nhk.or.jp/kokokoza/tv/sekaishi/archive/20_sekaishi_02.pdf",
     "kind": "broadcast-course"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "EG"
+   ]
   },
   {
    "id": "jp-athenian-democracy",
@@ -50574,7 +53113,10 @@ window.WORLD = {
     "url": "https://web.archive.org/web/20201003134453/https://www.nhk.or.jp/kokokoza/tv/sekaishi/archive/20_sekaishi_03.pdf",
     "kind": "broadcast-course"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR"
+   ]
   },
   {
    "id": "jp-roman-empire",
@@ -50661,7 +53203,10 @@ window.WORLD = {
     "url": "https://web.archive.org/web/20210417121308/https://www.nhk.or.jp/kokokoza/tv/sekaishi/archive/20_sekaishi_05.pdf",
     "kind": "broadcast-course"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IN"
+   ]
   },
   {
    "id": "jp-southeast-asia-trade",
@@ -50748,7 +53293,10 @@ window.WORLD = {
     "url": "https://web.archive.org/web/20201003075416/https://www.nhk.or.jp/kokokoza/tv/sekaishi/archive/20_sekaishi_07.pdf",
     "kind": "broadcast-course"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "jp-shiji-sima-qian",
@@ -50790,7 +53338,10 @@ window.WORLD = {
     "url": "https://web.archive.org/web/20201003075416/https://www.nhk.or.jp/kokokoza/tv/sekaishi/archive/20_sekaishi_07.pdf",
     "kind": "broadcast-course"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "jp-buddhism-korea-to-japan",
@@ -50834,7 +53385,10 @@ window.WORLD = {
     "url": "https://web.archive.org/web/20201003095150/https://www.nhk.or.jp/kokokoza/tv/sekaishi/archive/20_sekaishi_10.pdf",
     "kind": "broadcast-course"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "JP"
+   ]
   },
   {
    "id": "jp-goryeo-tripitaka",
@@ -50924,7 +53478,13 @@ window.WORLD = {
    "status": "verified",
    "alignment": {
     "global_key": "rise-of-islam"
-   }
+   },
+   "about": [
+    "EG",
+    "GR",
+    "IN",
+    "IR"
+   ]
   },
   {
    "id": "jp-justinian-roman-law",
@@ -50968,7 +53528,10 @@ window.WORLD = {
     "url": "https://web.archive.org/web/20210414013530/https://www.nhk.or.jp/kokokoza/tv/sekaishi/archive/20_sekaishi_12.pdf",
     "kind": "broadcast-course"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "TR"
+   ]
   },
   {
    "id": "jp-western-empire-fall",
@@ -51162,7 +53725,10 @@ window.WORLD = {
    "status": "verified",
    "alignment": {
     "global_key": "mongol-invasions"
-   }
+   },
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "jp-ottoman-constantinople",
@@ -51211,7 +53777,11 @@ window.WORLD = {
     "url": "https://web.archive.org/web/20201003070621/https://www.nhk.or.jp/kokokoza/tv/sekaishi/archive/20_sekaishi_16.pdf",
     "kind": "broadcast-course"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR",
+    "TR"
+   ]
   },
   {
    "id": "jp-ming-qing-kaikin",
@@ -51263,7 +53833,11 @@ window.WORLD = {
     "url": "https://web.archive.org/web/20210413172202/https://www.nhk.or.jp/kokokoza/tv/sekaishi/archive/20_sekaishi_17.pdf",
     "kind": "broadcast-course"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN",
+    "JP"
+   ]
   },
   {
    "id": "jp-joseon-hangul",
@@ -51444,7 +54018,10 @@ window.WORLD = {
     "url": "https://web.archive.org/web/20210414015611/https://www.nhk.or.jp/kokokoza/tv/sekaishi/archive/20_sekaishi_19.pdf",
     "kind": "broadcast-course"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "MX"
+   ]
   },
   {
    "id": "jp-atlantic-slave-trade",
@@ -51804,7 +54381,10 @@ window.WORLD = {
     "url": "https://web.archive.org/web/20210414024430/https://www.nhk.or.jp/kokokoza/tv/sekaishi/archive/20_sekaishi_25.pdf",
     "kind": "broadcast-course"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IN"
+   ]
   },
   {
    "id": "jp-german-unification-grimm",
@@ -51979,7 +54559,10 @@ window.WORLD = {
     "url": "https://web.archive.org/web/20210414023251/https://www.nhk.or.jp/kokokoza/tv/sekaishi/archive/20_sekaishi_28.pdf",
     "kind": "broadcast-course"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IN"
+   ]
   },
   {
    "id": "jp-opium-war",
@@ -52026,7 +54609,11 @@ window.WORLD = {
     "url": "https://web.archive.org/web/20210413173205/https://www.nhk.or.jp/kokokoza/tv/sekaishi/archive/20_sekaishi_29.pdf",
     "kind": "broadcast-course"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN",
+    "IN"
+   ]
   },
   {
    "id": "jp-wwi-outbreak",
@@ -52082,7 +54669,10 @@ window.WORLD = {
     "url": "https://web.archive.org/web/20210414024011/https://www.nhk.or.jp/kokokoza/tv/sekaishi/archive/20_sekaishi_30.pdf",
     "kind": "broadcast-course"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "TR"
+   ]
   },
   {
    "id": "jp-russian-revolution",
@@ -52189,7 +54779,11 @@ window.WORLD = {
     "url": "https://web.archive.org/web/20210417111402/https://www.nhk.or.jp/kokokoza/tv/sekaishi/archive/20_sekaishi_32.pdf",
     "kind": "broadcast-course"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN",
+    "JP"
+   ]
   },
   {
    "id": "jp-indian-independence-movement",
@@ -52238,7 +54832,10 @@ window.WORLD = {
     "url": "https://web.archive.org/web/20210417114909/https://www.nhk.or.jp/kokokoza/tv/sekaishi/archive/20_sekaishi_33.pdf",
     "kind": "broadcast-course"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IN"
+   ]
   },
   {
    "id": "jp-turkish-revolution",
@@ -52286,7 +54883,11 @@ window.WORLD = {
     "url": "https://web.archive.org/web/20210414030523/https://www.nhk.or.jp/kokokoza/tv/sekaishi/archive/20_sekaishi_34.pdf",
     "kind": "broadcast-course"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR",
+    "TR"
+   ]
   },
   {
    "id": "jp-palestine-conflict",
@@ -52428,7 +55029,10 @@ window.WORLD = {
     "url": "https://web.archive.org/web/20210414021137/https://www.nhk.or.jp/kokokoza/tv/sekaishi/archive/20_sekaishi_36.pdf",
     "kind": "broadcast-course"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "jp-ghana-independence-and-african-year",
@@ -52518,7 +55122,10 @@ window.WORLD = {
     "url": "https://web.archive.org/web/20220219185353/https://www.nhk.or.jp/kokokoza/tv/sekaishi/archive/20_sekaishi_39.pdf",
     "kind": "broadcast-course"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "JP"
+   ]
   },
   {
    "id": "jp-end-of-apartheid",
@@ -52603,7 +55210,10 @@ window.WORLD = {
     "url": "https://new-textbook.yamakawa.co.jp/",
     "kind": "commercial-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "JP"
+   ]
   },
   {
    "id": "jp-gyoki-social-welfare",
@@ -52690,7 +55300,10 @@ window.WORLD = {
     "url": "https://new-textbook.yamakawa.co.jp/",
     "kind": "commercial-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "JP"
+   ]
   },
   {
    "id": "jp-sword-hunt-land-survey",
@@ -52732,7 +55345,10 @@ window.WORLD = {
     "url": "https://new-textbook.yamakawa.co.jp/",
     "kind": "commercial-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "JP"
+   ]
   },
   {
    "id": "jp-korean-invasion",
@@ -52865,7 +55481,10 @@ window.WORLD = {
    "status": "verified",
    "alignment": {
     "global_key": "columbian-exchange"
-   }
+   },
+   "about": [
+    "MX"
+   ]
   },
   {
    "id": "mx-matanza-templo-mayor",
@@ -52909,7 +55528,10 @@ window.WORLD = {
    "status": "verified",
    "alignment": {
     "global_key": "conquest-of-mexico"
-   }
+   },
+   "about": [
+    "MX"
+   ]
   },
   {
    "id": "mx-fall-tenochtitlan",
@@ -52955,7 +55577,10 @@ window.WORLD = {
    "alignment": {
     "global_key": "conquest-of-mexico",
     "wikidata": "Q170314"
-   }
+   },
+   "about": [
+    "MX"
+   ]
   },
   {
    "id": "mx-sociedad-novohispana",
@@ -53001,7 +55626,10 @@ window.WORLD = {
     "url": "https://libros.conaliteg.gob.mx/2021/TB3HA.htm",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "MX"
+   ]
   },
   {
    "id": "mx-grito-dolores",
@@ -53349,7 +55977,10 @@ window.WORLD = {
     "url": "https://libros.conaliteg.gob.mx/2021/TB3HA.htm",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IN"
+   ]
   },
   {
    "id": "mx-arrival-first-humans",
@@ -53388,7 +56019,10 @@ window.WORLD = {
     "url": "https://libros.conaliteg.gob.mx/2021/TB3HA.htm",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "MX"
+   ]
   },
   {
    "id": "mx-olmec-mother-culture",
@@ -53430,7 +56064,10 @@ window.WORLD = {
     "url": "https://libros.conaliteg.gob.mx/2021/TB3HA.htm",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "MX"
+   ]
   },
   {
    "id": "mx-maya-civilization",
@@ -53474,7 +56111,10 @@ window.WORLD = {
     "url": "https://libros.conaliteg.gob.mx/2021/TB3HA.htm",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "MX"
+   ]
   },
   {
    "id": "mx-teotihuacan-great-city",
@@ -53516,7 +56156,10 @@ window.WORLD = {
     "url": "https://libros.conaliteg.gob.mx/2021/TB3HA.htm",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "MX"
+   ]
   },
   {
    "id": "mx-toltec-empire",
@@ -53599,7 +56242,10 @@ window.WORLD = {
     "url": "https://libros.conaliteg.gob.mx/2021/TB3HA.htm",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "MX"
+   ]
   },
   {
    "id": "mx-aztec-triple-alliance",
@@ -53641,7 +56287,10 @@ window.WORLD = {
     "url": "https://libros.conaliteg.gob.mx/2021/TB3HA.htm",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "MX"
+   ]
   },
   {
    "id": "mx-first-empire-1822",
@@ -53684,7 +56333,10 @@ window.WORLD = {
     "url": "https://libros.conaliteg.gob.mx/2021/TB4HA.htm",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "MX"
+   ]
   },
   {
    "id": "mx-texas-annexation-war",
@@ -53728,7 +56380,10 @@ window.WORLD = {
     "url": "https://libros.conaliteg.gob.mx/2021/TB4HA.htm",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "MX"
+   ]
   },
   {
    "id": "mx-reform-war",
@@ -53774,7 +56429,10 @@ window.WORLD = {
     "url": "https://libros.conaliteg.gob.mx/2021/TB4HA.htm",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "MX"
+   ]
   },
   {
    "id": "mx-french-intervention",
@@ -53819,7 +56477,10 @@ window.WORLD = {
     "url": "https://libros.conaliteg.gob.mx/2021/TB4HA.htm",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "MX"
+   ]
   },
   {
    "id": "mx-juarez-consolidation",
@@ -53862,7 +56523,10 @@ window.WORLD = {
     "url": "https://libros.conaliteg.gob.mx/2021/TB4HA.htm",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "MX"
+   ]
   },
   {
    "id": "mx-1971-halconazo",
@@ -53950,7 +56614,10 @@ window.WORLD = {
     "url": "https://libros.conaliteg.gob.mx/2021/TB4HA.htm",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "MX"
+   ]
   },
   {
    "id": "mx-1985-earthquake",
@@ -53993,7 +56660,10 @@ window.WORLD = {
     "url": "https://libros.conaliteg.gob.mx/2021/TB4HA.htm",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "MX"
+   ]
   },
   {
    "id": "mx-1994-uprising-assassinations",
@@ -54128,7 +56798,10 @@ window.WORLD = {
     "url": "https://libros.conaliteg.gob.mx/2021/TB4HA.htm",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "MX"
+   ]
   },
   {
    "id": "mx-calderon-drug-war",
@@ -54217,7 +56890,10 @@ window.WORLD = {
     "url": "",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "MX"
+   ]
   },
   {
    "id": "mx-porfiriato-political",
@@ -54399,7 +57075,10 @@ window.WORLD = {
     "url": "",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "MX"
+   ]
   },
   {
    "id": "mx-constitucion-1917-carranza",
@@ -54443,7 +57122,10 @@ window.WORLD = {
     "url": "https://libros.conaliteg.gob.mx/2021/TB4HA.htm",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "MX"
+   ]
   },
   {
    "id": "mx-sep-muralismo",
@@ -54576,7 +57258,10 @@ window.WORLD = {
    "status": "verified",
    "alignment": {
     "global_key": "resource-sovereignty"
-   }
+   },
+   "about": [
+    "MX"
+   ]
   },
   {
    "id": "mx-escuadron-201",
@@ -54619,7 +57304,10 @@ window.WORLD = {
     "url": "https://libros.conaliteg.gob.mx/2021/TB4HA.htm",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "MX"
+   ]
   },
   {
    "id": "mx-voto-femenino",
@@ -54663,7 +57351,10 @@ window.WORLD = {
     "url": "https://libros.conaliteg.gob.mx/2021/TB4HA.htm",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "MX"
+   ]
   },
   {
    "id": "mx-tlatelolco-1968",
@@ -54704,7 +57395,10 @@ window.WORLD = {
     "url": "https://libros.conaliteg.gob.mx/2021/TB4HA.htm",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "MX"
+   ]
   },
   {
    "id": "mx-plan-de-san-luis",
@@ -54754,7 +57448,10 @@ window.WORLD = {
     "url": "https://libros.conaliteg.gob.mx/2021/TB4HA.htm",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "MX"
+   ]
   },
   {
    "id": "mx-plan-de-ayala",
@@ -54803,7 +57500,10 @@ window.WORLD = {
     "url": "https://libros.conaliteg.gob.mx/2021/TB4HA.htm",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "MX"
+   ]
   },
   {
    "id": "mx-decena-tragica",
@@ -54901,7 +57601,10 @@ window.WORLD = {
     "url": "https://libros.conaliteg.gob.mx/2021/TB4HA.htm",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "MX"
+   ]
   },
   {
    "id": "mx-convencion-aguascalientes",
@@ -54950,7 +57653,10 @@ window.WORLD = {
     "url": "https://libros.conaliteg.gob.mx/2021/TB4HA.htm",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "MX"
+   ]
   },
   {
    "id": "mx-constitucion-1917",
@@ -54996,7 +57702,10 @@ window.WORLD = {
    "status": "verified",
    "alignment": {
     "global_key": "mexican-constitution-1917"
-   }
+   },
+   "about": [
+    "MX"
+   ]
   },
   {
    "id": "mx-zapata-asesinato",
@@ -55039,7 +57748,10 @@ window.WORLD = {
     "url": "https://libros.conaliteg.gob.mx/2021/TB4HA.htm",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "MX"
+   ]
   },
   {
    "id": "mx-fall-of-berlin-wall",
@@ -55137,7 +57849,10 @@ window.WORLD = {
     "url": "https://libros.conaliteg.gob.mx/2021/TB6HA.htm",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IR"
+   ]
   },
   {
    "id": "mx-china-economic-reforms",
@@ -55181,7 +57896,10 @@ window.WORLD = {
     "url": "https://libros.conaliteg.gob.mx/2021/TB6HA.htm",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "mx-israel-palestine-conflict",
@@ -55409,7 +58127,10 @@ window.WORLD = {
     "url": "https://libros.conaliteg.gob.mx/2021/TB6HA.htm",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "mx-spanish-american-war",
@@ -55772,7 +58493,10 @@ window.WORLD = {
     "url": "https://libros.conaliteg.gob.mx/2021/TB6HA.htm",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR"
+   ]
   },
   {
    "id": "mx-mexico-neoliberal-zapatista",
@@ -55819,7 +58543,10 @@ window.WORLD = {
     "url": "https://libros.conaliteg.gob.mx/2021/TB6HA.htm",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "MX"
+   ]
   },
   {
    "id": "mx-armenian-genocide",
@@ -56027,7 +58754,10 @@ window.WORLD = {
     "url": "https://libros.conaliteg.gob.mx/2021/TB6HA.htm",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "MX"
+   ]
   },
   {
    "id": "mx-great-depression-1929",
@@ -56125,7 +58855,10 @@ window.WORLD = {
     "url": "https://libros.conaliteg.gob.mx/2021/TB6HA.htm",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "MX"
+   ]
   },
   {
    "id": "mx-atomic-bombs",
@@ -56176,7 +58909,10 @@ window.WORLD = {
     "url": "https://libros.conaliteg.gob.mx/2021/TB6HA.htm",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "JP"
+   ]
   },
   {
    "id": "mx-un-bretton-woods",
@@ -56323,7 +59059,10 @@ window.WORLD = {
     "url": "https://libros.conaliteg.gob.mx/2021/TB6HA.htm",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
   },
   {
    "id": "mx-cuban-revolution-missile-crisis",
@@ -56522,7 +59261,11 @@ window.WORLD = {
     "url": "https://libros.conaliteg.gob.mx/2021/TB6HA.htm",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "EG",
+    "IN"
+   ]
   },
   {
    "id": "mx-muerte-viaja-caballo",
@@ -56604,7 +59347,10 @@ window.WORLD = {
     "url": "https://libros.conaliteg.gob.mx/20/TB3LA.htm",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR"
+   ]
   },
   {
    "id": "mx-don-quijote-piedra-angular",
@@ -56998,7 +59744,10 @@ window.WORLD = {
     "url": "https://libros.conaliteg.gob.mx/20/TB3LA.htm",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "MX"
+   ]
   },
   {
    "id": "mx-fabula-esopo-samaniego",
@@ -57131,7 +59880,10 @@ window.WORLD = {
     "url": "https://libros.conaliteg.gob.mx/20/TB3LA.htm",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IN"
+   ]
   },
   {
    "id": "mx-ramayana",
@@ -57178,7 +59930,10 @@ window.WORLD = {
     "url": "https://libros.conaliteg.gob.mx/20/TB3LA.htm",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IN"
+   ]
   },
   {
    "id": "mx-homer-epics",
@@ -57226,7 +59981,10 @@ window.WORLD = {
     "url": "https://libros.conaliteg.gob.mx/20/TB3LA.htm",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR"
+   ]
   },
   {
    "id": "mx-aeneid",
@@ -57354,7 +60112,10 @@ window.WORLD = {
     "url": "https://libros.conaliteg.gob.mx/20/TB3LA.htm",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR"
+   ]
   },
   {
    "id": "mx-kafka-la-metamorfosis",
@@ -57515,7 +60276,10 @@ window.WORLD = {
     "url": "https://libros.conaliteg.gob.mx/20/TB3LA.htm",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "TR"
+   ]
   },
   {
    "id": "mx-cristero-war-rulfo",
@@ -57644,7 +60408,10 @@ window.WORLD = {
     "url": "https://libros.conaliteg.gob.mx/20/TB3LA.htm",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR"
+   ]
   },
   {
    "id": "mx-literatura-edad-media",
@@ -57766,7 +60533,10 @@ window.WORLD = {
     "url": "https://libros.conaliteg.gob.mx/20/TB3LA.htm",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "MX"
+   ]
   },
   {
    "id": "mx-popocatepetl-iztaccihuatl",
@@ -57862,7 +60632,10 @@ window.WORLD = {
     "url": "https://libros.conaliteg.gob.mx/20/TB3LA.htm",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "EG"
+   ]
   },
   {
    "id": "mx-dedalo-icaro",
@@ -57909,7 +60682,10 @@ window.WORLD = {
     "url": "https://libros.conaliteg.gob.mx/20/TB3LA.htm",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR"
+   ]
   },
   {
    "id": "mx-leexu-sol-luna",
@@ -58169,7 +60945,10 @@ window.WORLD = {
     "url": "https://libros.conaliteg.gob.mx/20/TB4LA.htm",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR"
+   ]
   },
   {
    "id": "mx-plauto-comedia-latina",
@@ -58207,7 +60986,10 @@ window.WORLD = {
     "url": "https://libros.conaliteg.gob.mx/20/TB4LA.htm",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR"
+   ]
   },
   {
    "id": "mx-moliere-comedia-francesa",
@@ -58372,7 +61154,10 @@ window.WORLD = {
     "url": "https://libros.conaliteg.gob.mx/20/TB4LA.htm",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "MX"
+   ]
   },
   {
    "id": "mx-hamlet-vengeance",
@@ -58507,7 +61292,10 @@ window.WORLD = {
     "url": "https://libros.conaliteg.gob.mx/20/TB4LA.htm",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "MX"
+   ]
   },
   {
    "id": "mx-se-vende-una-mula",
@@ -58551,7 +61339,10 @@ window.WORLD = {
     "url": "https://libros.conaliteg.gob.mx/20/TB4LA.htm",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "MX"
+   ]
   },
   {
    "id": "mx-lyric-origin-greece",
@@ -58592,7 +61383,11 @@ window.WORLD = {
     "url": "https://libros.conaliteg.gob.mx/20/TB4LA.htm",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR",
+    "IN"
+   ]
   },
   {
    "id": "mx-popol-vuh-maya",
@@ -58634,7 +61429,10 @@ window.WORLD = {
     "url": "https://libros.conaliteg.gob.mx/20/TB4LA.htm",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "MX"
+   ]
   },
   {
    "id": "mx-nezahualcoyotl-poet",
@@ -58722,7 +61520,10 @@ window.WORLD = {
     "url": "https://libros.conaliteg.gob.mx/20/TB4LA.htm",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "MX"
+   ]
   },
   {
    "id": "mx-sor-juana-baroque",
@@ -58765,7 +61566,10 @@ window.WORLD = {
     "url": "https://libros.conaliteg.gob.mx/20/TB4LA.htm",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "MX"
+   ]
   },
   {
    "id": "mx-tragedia-griega-origen",
@@ -58808,7 +61612,10 @@ window.WORLD = {
     "url": "https://libros.conaliteg.gob.mx/20/TB4LA.htm",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR"
+   ]
   },
   {
    "id": "mx-troyanas-hecuba",
@@ -58853,7 +61660,10 @@ window.WORLD = {
     "url": "https://libros.conaliteg.gob.mx/20/TB4LA.htm",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR"
+   ]
   },
   {
    "id": "mx-coeforas-orestes",
@@ -58898,7 +61708,10 @@ window.WORLD = {
     "url": "https://libros.conaliteg.gob.mx/20/TB4LA.htm",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR"
+   ]
   },
   {
    "id": "mx-edipo-rey",
@@ -58945,7 +61758,10 @@ window.WORLD = {
     "url": "https://libros.conaliteg.gob.mx/20/TB4LA.htm",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR"
+   ]
   },
   {
    "id": "mx-tragedia-moderna-renacimiento",
@@ -58992,7 +61808,10 @@ window.WORLD = {
     "url": "https://libros.conaliteg.gob.mx/20/TB4LA.htm",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "MX"
+   ]
   },
   {
    "id": "mx-gesticulador-usigli",
@@ -59040,7 +61859,10 @@ window.WORLD = {
     "url": "https://libros.conaliteg.gob.mx/20/TB4LA.htm",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "MX"
+   ]
   },
   {
    "id": "mx-romeo-julieta-sinopsis",
@@ -59124,7 +61946,10 @@ window.WORLD = {
     "url": "https://ogmmateryal.eba.gov.tr/panel/upload/pdf/cesl5skxfkn.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "TR"
+   ]
   },
   {
    "id": "tr-28-subat-postmodern-darbe",
@@ -59168,7 +61993,10 @@ window.WORLD = {
     "url": "https://ogmmateryal.eba.gov.tr/panel/upload/pdf/cesl5skxfkn.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "TR"
+   ]
   },
   {
    "id": "tr-15-temmuz-darbe-kalkismasi",
@@ -59214,7 +62042,10 @@ window.WORLD = {
     "url": "https://ogmmateryal.eba.gov.tr/panel/upload/pdf/cesl5skxfkn.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "TR"
+   ]
   },
   {
    "id": "tr-aziz-sancar-nobel",
@@ -59254,7 +62085,10 @@ window.WORLD = {
     "url": "https://ogmmateryal.eba.gov.tr/panel/upload/pdf/cesl5skxfkn.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "TR"
+   ]
   },
   {
    "id": "tr-bosna-hersek-savasi",
@@ -59302,7 +62136,10 @@ window.WORLD = {
     "url": "https://ogmmateryal.eba.gov.tr/panel/upload/pdf/cesl5skxfkn.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "TR"
+   ]
   },
   {
    "id": "tr-yerli-savunma-sanayii",
@@ -59345,7 +62182,11 @@ window.WORLD = {
     "url": "https://ogmmateryal.eba.gov.tr/panel/upload/pdf/cesl5skxfkn.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IN",
+    "TR"
+   ]
   },
   {
    "id": "tr-health-reforms",
@@ -59387,7 +62228,10 @@ window.WORLD = {
     "url": "https://ogmmateryal.eba.gov.tr/panel/upload/pdf/cesl5skxfkn.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "TR"
+   ]
   },
   {
    "id": "tr-multi-party-attempts",
@@ -59435,7 +62279,10 @@ window.WORLD = {
     "url": "https://ogmmateryal.eba.gov.tr/panel/upload/pdf/cesl5skxfkn.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "TR"
+   ]
   },
   {
    "id": "tr-turk-yunan-dostlugu-1930",
@@ -59483,7 +62330,11 @@ window.WORLD = {
     "url": "https://ogmmateryal.eba.gov.tr/panel/upload/pdf/cesl5skxfkn.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR",
+    "TR"
+   ]
   },
   {
    "id": "tr-hatay-annexation",
@@ -59528,7 +62379,10 @@ window.WORLD = {
     "url": "https://ogmmateryal.eba.gov.tr/panel/upload/pdf/cesl5skxfkn.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "TR"
+   ]
   },
   {
    "id": "tr-montreux-convention",
@@ -59577,7 +62431,11 @@ window.WORLD = {
     "url": "https://ogmmateryal.eba.gov.tr/panel/upload/pdf/cesl5skxfkn.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR",
+    "TR"
+   ]
   },
   {
    "id": "tr-ataturks-death",
@@ -59618,7 +62476,10 @@ window.WORLD = {
     "url": "https://ogmmateryal.eba.gov.tr/panel/upload/pdf/cesl5skxfkn.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "TR"
+   ]
   },
   {
    "id": "tr-ww2-causes",
@@ -59667,7 +62528,10 @@ window.WORLD = {
    "status": "verified",
    "alignment": {
     "global_key": "wwii"
-   }
+   },
+   "about": [
+    "JP"
+   ]
   },
   {
    "id": "tr-stalingrad-siege",
@@ -59758,7 +62622,10 @@ window.WORLD = {
    "status": "verified",
    "alignment": {
     "global_key": "wwii"
-   }
+   },
+   "about": [
+    "TR"
+   ]
   },
   {
    "id": "tr-hiroshima-nagasaki",
@@ -59806,7 +62673,10 @@ window.WORLD = {
     "also": [
      "wwii"
     ]
-   }
+   },
+   "about": [
+    "JP"
+   ]
   },
   {
    "id": "tr-un-founding",
@@ -59853,7 +62723,11 @@ window.WORLD = {
     "url": "https://ogmmateryal.eba.gov.tr/panel/upload/pdf/cesl5skxfkn.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "CN",
+    "TR"
+   ]
   },
   {
    "id": "tr-democrat-party-founding",
@@ -59898,7 +62772,10 @@ window.WORLD = {
     "url": "https://ogmmateryal.eba.gov.tr/panel/upload/pdf/cesl5skxfkn.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "TR"
+   ]
   },
   {
    "id": "tr-sevr-reddi",
@@ -59946,7 +62823,10 @@ window.WORLD = {
    "status": "verified",
    "alignment": {
     "global_key": "national-liberation"
-   }
+   },
+   "about": [
+    "TR"
+   ]
   },
   {
    "id": "tr-dogu-cephesi-gumru",
@@ -59996,7 +62876,10 @@ window.WORLD = {
    "status": "verified",
    "alignment": {
     "global_key": "national-liberation"
-   }
+   },
+   "about": [
+    "TR"
+   ]
   },
   {
    "id": "tr-maras-kurtulusu",
@@ -60045,7 +62928,10 @@ window.WORLD = {
    "status": "verified",
    "alignment": {
     "global_key": "national-liberation"
-   }
+   },
+   "about": [
+    "TR"
+   ]
   },
   {
    "id": "tr-birinci-inonu",
@@ -60093,7 +62979,11 @@ window.WORLD = {
    "status": "verified",
    "alignment": {
     "global_key": "national-liberation"
-   }
+   },
+   "about": [
+    "GR",
+    "TR"
+   ]
   },
   {
    "id": "tr-sakarya-meydan-muharebesi",
@@ -60143,7 +63033,11 @@ window.WORLD = {
    "status": "verified",
    "alignment": {
     "global_key": "national-liberation"
-   }
+   },
+   "about": [
+    "GR",
+    "TR"
+   ]
   },
   {
    "id": "tr-buyuk-taarruz",
@@ -60193,7 +63087,11 @@ window.WORLD = {
    "status": "verified",
    "alignment": {
     "global_key": "national-liberation"
-   }
+   },
+   "about": [
+    "GR",
+    "TR"
+   ]
   },
   {
    "id": "tr-mondros-ateskes",
@@ -60237,7 +63135,10 @@ window.WORLD = {
     "url": "https://ogmmateryal.eba.gov.tr/panel/upload/pdf/cesl5skxfkn.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "TR"
+   ]
   },
   {
    "id": "tr-izmir-isgali",
@@ -60287,7 +63188,10 @@ window.WORLD = {
    "status": "verified",
    "alignment": {
     "global_key": "national-liberation"
-   }
+   },
+   "about": [
+    "TR"
+   ]
   },
   {
    "id": "tr-samsun-cikis",
@@ -60416,7 +63320,10 @@ window.WORLD = {
     "url": "https://ogmmateryal.eba.gov.tr/panel/upload/pdf/cesl5skxfkn.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "TR"
+   ]
   },
   {
    "id": "tr-sevr-antlasmasi",
@@ -60459,7 +63366,10 @@ window.WORLD = {
     "url": "https://ogmmateryal.eba.gov.tr/panel/upload/pdf/cesl5skxfkn.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "TR"
+   ]
   },
   {
    "id": "tr-mustafa-kemal-cocukluk",
@@ -60511,7 +63421,10 @@ window.WORLD = {
     "url": "https://ogmmateryal.eba.gov.tr/panel/upload/pdf/cesl5skxfkn.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "TR"
+   ]
   },
   {
    "id": "tr-ikinci-mesrutiyet-1908",
@@ -60562,7 +63475,10 @@ window.WORLD = {
    "status": "verified",
    "alignment": {
     "global_key": "young-turk-revolution"
-   }
+   },
+   "about": [
+    "TR"
+   ]
   },
   {
    "id": "tr-balkan-savaslari-1912-1913",
@@ -60615,7 +63531,11 @@ window.WORLD = {
    "status": "verified",
    "alignment": {
     "global_key": "balkan-wars"
-   }
+   },
+   "about": [
+    "GR",
+    "TR"
+   ]
   },
   {
    "id": "tr-canakkale-savasi-1915",
@@ -60719,7 +63639,10 @@ window.WORLD = {
     "url": "https://ogmmateryal.eba.gov.tr/panel/upload/pdf/cesl5skxfkn.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "TR"
+   ]
   },
   {
    "id": "tr-sevk-ve-iskan-kanunu-1915",
@@ -60762,7 +63685,10 @@ window.WORLD = {
     "url": "https://ogmmateryal.eba.gov.tr/panel/upload/pdf/cesl5skxfkn.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "TR"
+   ]
   },
   {
    "id": "tr-1950-beyaz-ihtilal",
@@ -60806,7 +63732,10 @@ window.WORLD = {
     "url": "https://ogmmateryal.eba.gov.tr/panel/upload/pdf/cesl5skxfkn.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "TR"
+   ]
   },
   {
    "id": "tr-6-7-eylul-olaylari",
@@ -60847,7 +63776,10 @@ window.WORLD = {
     "url": "https://ogmmateryal.eba.gov.tr/panel/upload/pdf/cesl5skxfkn.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "TR"
+   ]
   },
   {
    "id": "tr-27-mayis-1960-darbe",
@@ -60891,7 +63823,10 @@ window.WORLD = {
     "url": "https://ogmmateryal.eba.gov.tr/panel/upload/pdf/cesl5skxfkn.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "TR"
+   ]
   },
   {
    "id": "tr-kibris-baris-harekati-1974",
@@ -60944,7 +63879,10 @@ window.WORLD = {
     "url": "https://ogmmateryal.eba.gov.tr/panel/upload/pdf/cesl5skxfkn.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "TR"
+   ]
   },
   {
    "id": "tr-abolition-of-sultanate",
@@ -60988,7 +63926,10 @@ window.WORLD = {
     "url": "https://ogmmateryal.eba.gov.tr/panel/upload/pdf/cesl5skxfkn.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "TR"
+   ]
   },
   {
    "id": "tr-proclamation-of-republic",
@@ -61114,7 +64055,10 @@ window.WORLD = {
     "url": "https://ogmmateryal.eba.gov.tr/panel/upload/pdf/cesl5skxfkn.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "TR"
+   ]
   },
   {
    "id": "tr-alphabet-reform",
@@ -61201,7 +64145,10 @@ window.WORLD = {
     "url": "https://ogmmateryal.eba.gov.tr/panel/upload/pdf/cesl5skxfkn.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "TR"
+   ]
   },
   {
    "id": "tr-koyunhisar-muharebesi-1302",
@@ -61242,7 +64189,11 @@ window.WORLD = {
     "url": "https://ogmmateryal.eba.gov.tr/panel/upload/pdf/l4ckw2eie3b.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR",
+    "TR"
+   ]
   },
   {
    "id": "tr-bursa-fethi-1326",
@@ -61287,7 +64238,10 @@ window.WORLD = {
     "url": "https://ogmmateryal.eba.gov.tr/panel/upload/pdf/l4ckw2eie3b.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR"
+   ]
   },
   {
    "id": "tr-rumeliye-gecis-cimpe-1353",
@@ -61330,7 +64284,11 @@ window.WORLD = {
     "url": "https://ogmmateryal.eba.gov.tr/panel/upload/pdf/l4ckw2eie3b.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR",
+    "TR"
+   ]
   },
   {
    "id": "tr-ankara-savasi-1402",
@@ -61374,7 +64332,10 @@ window.WORLD = {
     "url": "https://ogmmateryal.eba.gov.tr/panel/upload/pdf/l4ckw2eie3b.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "TR"
+   ]
   },
   {
    "id": "tr-1-mehmet-birlik-saglamasi-1413",
@@ -61419,7 +64380,10 @@ window.WORLD = {
     "url": "https://ogmmateryal.eba.gov.tr/panel/upload/pdf/l4ckw2eie3b.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "TR"
+   ]
   },
   {
    "id": "tr-istanbul-fethi",
@@ -61470,7 +64434,11 @@ window.WORLD = {
     "url": "https://ogmmateryal.eba.gov.tr/panel/upload/pdf/l4ckw2eie3b.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR",
+    "TR"
+   ]
   },
   {
    "id": "tr-fatih-merkezilesme",
@@ -61509,7 +64477,10 @@ window.WORLD = {
     "url": "https://ogmmateryal.eba.gov.tr/panel/upload/pdf/l4ckw2eie3b.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "TR"
+   ]
   },
   {
    "id": "tr-caldiran-savasi",
@@ -61551,7 +64522,11 @@ window.WORLD = {
    "alignment": {
     "global_key": "chaldiran-1514",
     "wikidata": "Q745110"
-   }
+   },
+   "about": [
+    "IR",
+    "TR"
+   ]
   },
   {
    "id": "tr-misir-fethi-hilafet",
@@ -61593,7 +64568,10 @@ window.WORLD = {
     "url": "https://ogmmateryal.eba.gov.tr/panel/upload/pdf/l4ckw2eie3b.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "EG"
+   ]
   },
   {
    "id": "tr-mohac-viyana-seferleri",
@@ -61677,7 +64655,10 @@ window.WORLD = {
     "url": "https://ogmmateryal.eba.gov.tr/panel/upload/pdf/l4ckw2eie3b.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "TR"
+   ]
   },
   {
    "id": "tr-yavuz-selim-ends-mamluks",
@@ -61720,7 +64701,11 @@ window.WORLD = {
     "url": "https://ogmmateryal.eba.gov.tr/panel/upload/pdf/l4ckw2eie3b.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "EG",
+    "TR"
+   ]
   },
   {
    "id": "tr-preveze-naval-victory-1538",
@@ -61764,7 +64749,10 @@ window.WORLD = {
     "url": "https://ogmmateryal.eba.gov.tr/panel/upload/pdf/l4ckw2eie3b.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "TR"
+   ]
   },
   {
    "id": "tr-turk-obsession-europe",
@@ -61811,7 +64799,10 @@ window.WORLD = {
     "url": "https://ogmmateryal.eba.gov.tr/panel/upload/pdf/l4ckw2eie3b.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "TR"
+   ]
   },
   {
    "id": "tr-cyprus-turkish-presence-1571-1974",
@@ -61860,7 +64851,11 @@ window.WORLD = {
    "status": "verified",
    "alignment": {
     "global_key": "cyprus-divide"
-   }
+   },
+   "about": [
+    "GR",
+    "TR"
+   ]
   },
   {
    "id": "tr-fatih-kanunnamesi-kardes-katli",
@@ -61901,7 +64896,10 @@ window.WORLD = {
     "url": "https://ogmmateryal.eba.gov.tr/panel/upload/pdf/l4ckw2eie3b.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "TR"
+   ]
   },
   {
    "id": "tr-haremden-evlenme-usulu",
@@ -61941,7 +64939,10 @@ window.WORLD = {
     "url": "https://ogmmateryal.eba.gov.tr/panel/upload/pdf/l4ckw2eie3b.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "TR"
+   ]
   },
   {
    "id": "tr-millet-sistemi-fatih-fermani",
@@ -61985,7 +64986,10 @@ window.WORLD = {
     "url": "https://ogmmateryal.eba.gov.tr/panel/upload/pdf/l4ckw2eie3b.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "TR"
+   ]
   },
   {
    "id": "tr-vakif-sistemi-sosyal-hizmet",
@@ -62030,7 +65034,10 @@ window.WORLD = {
     "url": "https://ogmmateryal.eba.gov.tr/panel/upload/pdf/l4ckw2eie3b.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "TR"
+   ]
   },
   {
    "id": "tr-founding-alps",
@@ -62082,7 +65089,10 @@ window.WORLD = {
     "url": "https://ogmmateryal.eba.gov.tr/panel/upload/pdf/l4ckw2eie3b.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "TR"
+   ]
   },
   {
    "id": "tr-regular-army-foundation",
@@ -62174,7 +65184,10 @@ window.WORLD = {
     "url": "https://ogmmateryal.eba.gov.tr/panel/upload/pdf/l4ckw2eie3b.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "TR"
+   ]
   },
   {
    "id": "tr-timar-system",
@@ -62216,7 +65229,10 @@ window.WORLD = {
     "url": "https://ogmmateryal.eba.gov.tr/panel/upload/pdf/l4ckw2eie3b.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "TR"
+   ]
   },
   {
    "id": "tr-anadolu-mutasavviflari",
@@ -62266,7 +65282,10 @@ window.WORLD = {
     "url": "https://ogmmateryal.eba.gov.tr/panel/upload/pdf/l4ckw2eie3b.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "TR"
+   ]
   },
   {
    "id": "tr-aksemseddin-istanbul",
@@ -62317,7 +65336,11 @@ window.WORLD = {
     "url": "https://ogmmateryal.eba.gov.tr/panel/upload/pdf/l4ckw2eie3b.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR",
+    "TR"
+   ]
   },
   {
    "id": "tr-ali-kuscu-istanbul",
@@ -62364,7 +65387,10 @@ window.WORLD = {
     "url": "https://ogmmateryal.eba.gov.tr/panel/upload/pdf/l4ckw2eie3b.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "TR"
+   ]
   },
   {
    "id": "tr-malazgirt-1071",
@@ -62408,7 +65434,11 @@ window.WORLD = {
     "url": "https://ogmmateryal.eba.gov.tr/panel/upload/pdf/l4ckw2eie3b.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR",
+    "TR"
+   ]
   },
   {
    "id": "tr-caka-beyligi-1081",
@@ -62451,7 +65481,11 @@ window.WORLD = {
     "url": "https://ogmmateryal.eba.gov.tr/panel/upload/pdf/l4ckw2eie3b.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR",
+    "TR"
+   ]
   },
   {
    "id": "tr-hacli-seferleri",
@@ -62505,7 +65539,11 @@ window.WORLD = {
    "status": "verified",
    "alignment": {
     "global_key": "crusades"
-   }
+   },
+   "about": [
+    "GR",
+    "TR"
+   ]
   },
   {
    "id": "tr-miryokefalon-1176",
@@ -62549,7 +65587,11 @@ window.WORLD = {
     "url": "https://ogmmateryal.eba.gov.tr/panel/upload/pdf/l4ckw2eie3b.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR",
+    "TR"
+   ]
   },
   {
    "id": "tr-gevher-nesibe-darussifa",
@@ -62592,7 +65634,10 @@ window.WORLD = {
     "url": "https://ogmmateryal.eba.gov.tr/panel/upload/pdf/l4ckw2eie3b.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "TR"
+   ]
   },
   {
    "id": "tr-kosedag-1243",
@@ -62638,7 +65683,11 @@ window.WORLD = {
    "status": "verified",
    "alignment": {
     "global_key": "mongol-invasions"
-   }
+   },
+   "about": [
+    "GR",
+    "TR"
+   ]
   },
   {
    "id": "tr-elbistan-1277",
@@ -62681,7 +65730,11 @@ window.WORLD = {
     "url": "https://ogmmateryal.eba.gov.tr/panel/upload/pdf/l4ckw2eie3b.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "EG",
+    "TR"
+   ]
   },
   {
    "id": "tr-zitvatorok-antlasmasi",
@@ -62722,7 +65775,10 @@ window.WORLD = {
     "url": "https://ogmmateryal.eba.gov.tr/panel/upload/pdf/dckbwb1xyax.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "TR"
+   ]
   },
   {
    "id": "tr-kasr-i-sirin-antlasmasi",
@@ -62761,7 +65817,11 @@ window.WORLD = {
     "url": "https://ogmmateryal.eba.gov.tr/panel/upload/pdf/dckbwb1xyax.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IR",
+    "TR"
+   ]
   },
   {
    "id": "tr-viyana-kusatmasi-karlofca",
@@ -62889,7 +65949,10 @@ window.WORLD = {
     "url": "https://ogmmateryal.eba.gov.tr/panel/upload/pdf/dckbwb1xyax.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "TR"
+   ]
   },
   {
    "id": "tr-price-revolution",
@@ -62932,7 +65995,10 @@ window.WORLD = {
     "url": "https://ogmmateryal.eba.gov.tr/panel/upload/pdf/dckbwb1xyax.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "TR"
+   ]
   },
   {
    "id": "tr-military-land-transformation",
@@ -62974,7 +66040,10 @@ window.WORLD = {
     "url": "https://ogmmateryal.eba.gov.tr/panel/upload/pdf/dckbwb1xyax.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "TR"
+   ]
   },
   {
    "id": "tr-celali-rebellions",
@@ -63022,7 +66091,10 @@ window.WORLD = {
     "url": "https://ogmmateryal.eba.gov.tr/panel/upload/pdf/dckbwb1xyax.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "TR"
+   ]
   },
   {
    "id": "tr-tulip-age",
@@ -63070,7 +66142,10 @@ window.WORLD = {
     "url": "https://ogmmateryal.eba.gov.tr/panel/upload/pdf/dckbwb1xyax.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "TR"
+   ]
   },
   {
    "id": "tr-fransiz-ihtilali-1789",
@@ -63173,7 +66248,11 @@ window.WORLD = {
     "url": "https://ogmmateryal.eba.gov.tr/panel/upload/pdf/dckbwb1xyax.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR",
+    "TR"
+   ]
   },
   {
    "id": "tr-sanayi-inkilabi",
@@ -63220,7 +66299,10 @@ window.WORLD = {
    "status": "verified",
    "alignment": {
     "global_key": "industrial-revolution"
-   }
+   },
+   "about": [
+    "IN"
+   ]
   },
   {
    "id": "tr-colonialism-brutality",
@@ -63314,7 +66396,10 @@ window.WORLD = {
     "url": "https://ogmmateryal.eba.gov.tr/panel/upload/pdf/dckbwb1xyax.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "TR"
+   ]
   },
   {
    "id": "tr-93-harbi-1877-1878",
@@ -63364,7 +66449,10 @@ window.WORLD = {
     "url": "https://ogmmateryal.eba.gov.tr/panel/upload/pdf/dckbwb1xyax.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "TR"
+   ]
   },
   {
    "id": "tr-kavalali-mehmet-ali-pasa",
@@ -63415,7 +66503,10 @@ window.WORLD = {
     "url": "https://ogmmateryal.eba.gov.tr/panel/upload/pdf/dckbwb1xyax.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "EG"
+   ]
   },
   {
    "id": "tr-bogazlar-meselesi-1774-1841",
@@ -63464,7 +66555,10 @@ window.WORLD = {
     "url": "https://ogmmateryal.eba.gov.tr/panel/upload/pdf/dckbwb1xyax.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "TR"
+   ]
   },
   {
    "id": "tr-tanzimat-ve-islahat-fermanlari",
@@ -63510,7 +66604,10 @@ window.WORLD = {
     "url": "https://ogmmateryal.eba.gov.tr/panel/upload/pdf/dckbwb1xyax.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "TR"
+   ]
   },
   {
    "id": "tr-fransiz-silahli-millet",
@@ -63603,7 +66700,10 @@ window.WORLD = {
     "url": "https://ogmmateryal.eba.gov.tr/panel/upload/pdf/dckbwb1xyax.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "TR"
+   ]
   },
   {
    "id": "tr-vaka-i-hayriye",
@@ -63644,7 +66744,10 @@ window.WORLD = {
     "url": "https://ogmmateryal.eba.gov.tr/panel/upload/pdf/dckbwb1xyax.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "TR"
+   ]
   },
   {
    "id": "tr-yunan-bagimsizligi",
@@ -63694,7 +66797,10 @@ window.WORLD = {
     "url": "https://ogmmateryal.eba.gov.tr/panel/upload/pdf/dckbwb1xyax.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR"
+   ]
   },
   {
    "id": "tr-tanzimat-zorunlu-askerlik",
@@ -63737,7 +66843,10 @@ window.WORLD = {
     "url": "https://ogmmateryal.eba.gov.tr/panel/upload/pdf/dckbwb1xyax.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "TR"
+   ]
   },
   {
    "id": "tr-1876-darbesi",
@@ -63786,7 +66895,10 @@ window.WORLD = {
     "url": "https://ogmmateryal.eba.gov.tr/panel/upload/pdf/dckbwb1xyax.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "TR"
+   ]
   },
   {
    "id": "tr-1909-darbesi",
@@ -63834,7 +66946,11 @@ window.WORLD = {
     "url": "https://ogmmateryal.eba.gov.tr/panel/upload/pdf/dckbwb1xyax.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR",
+    "TR"
+   ]
   },
   {
    "id": "tr-1913-babiali-baskini",
@@ -63879,7 +66995,10 @@ window.WORLD = {
     "url": "https://ogmmateryal.eba.gov.tr/panel/upload/pdf/dckbwb1xyax.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "TR"
+   ]
   },
   {
    "id": "tr-muslim-migration-balkans",
@@ -63930,7 +67049,11 @@ window.WORLD = {
    "status": "verified",
    "alignment": {
     "global_key": "balkan-wars"
-   }
+   },
+   "about": [
+    "GR",
+    "TR"
+   ]
   },
   {
    "id": "tr-balta-limani-antlasmasi",
@@ -63973,7 +67096,10 @@ window.WORLD = {
     "url": "https://ogmmateryal.eba.gov.tr/panel/upload/pdf/dckbwb1xyax.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "TR"
+   ]
   },
   {
    "id": "tr-asya-hun-devleti",
@@ -64055,7 +67181,10 @@ window.WORLD = {
     "url": "https://ogmmateryal.eba.gov.tr/panel/upload/pdf/wdbo0cludiq.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "TR"
+   ]
   },
   {
    "id": "tr-ipek-yolu",
@@ -64099,7 +67228,10 @@ window.WORLD = {
     "url": "https://ogmmateryal.eba.gov.tr/panel/upload/pdf/wdbo0cludiq.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "TR"
+   ]
   },
   {
    "id": "tr-justinianus-kanunlari",
@@ -64183,7 +67315,11 @@ window.WORLD = {
     "url": "https://ogmmateryal.eba.gov.tr/panel/upload/pdf/wdbo0cludiq.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR",
+    "TR"
+   ]
   },
   {
    "id": "tr-medina-constitution",
@@ -64316,7 +67452,10 @@ window.WORLD = {
    "status": "verified",
    "alignment": {
     "global_key": "rise-of-islam"
-   }
+   },
+   "about": [
+    "TR"
+   ]
   },
   {
    "id": "tr-karbala",
@@ -64447,7 +67586,10 @@ window.WORLD = {
     "url": "https://ogmmateryal.eba.gov.tr/panel/upload/pdf/wdbo0cludiq.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "TR"
+   ]
   },
   {
    "id": "tr-writing-sumer",
@@ -64608,7 +67750,10 @@ window.WORLD = {
     "url": "https://ogmmateryal.eba.gov.tr/panel/upload/pdf/wdbo0cludiq.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "IR"
+   ]
   },
   {
    "id": "tr-mete-onlu",
@@ -64649,7 +67794,10 @@ window.WORLD = {
     "url": "https://ogmmateryal.eba.gov.tr/panel/upload/pdf/wdbo0cludiq.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "TR"
+   ]
   },
   {
    "id": "tr-orkhon-tore",
@@ -64693,7 +67841,10 @@ window.WORLD = {
     "url": "https://ogmmateryal.eba.gov.tr/panel/upload/pdf/wdbo0cludiq.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "TR"
+   ]
   },
   {
    "id": "tr-attila-rome",
@@ -64907,7 +68058,10 @@ window.WORLD = {
     "url": "https://ogmmateryal.eba.gov.tr/panel/upload/pdf/wdbo0cludiq.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "TR"
+   ]
   },
   {
    "id": "tr-dandanakan-battle",
@@ -64951,7 +68105,10 @@ window.WORLD = {
     "url": "https://ogmmateryal.eba.gov.tr/panel/upload/pdf/wdbo0cludiq.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "TR"
+   ]
   },
   {
    "id": "tr-malazgirt-battle",
@@ -64992,7 +68149,11 @@ window.WORLD = {
     "url": "https://ogmmateryal.eba.gov.tr/panel/upload/pdf/wdbo0cludiq.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "GR",
+    "TR"
+   ]
   },
   {
    "id": "tr-nizamiye-ghazali",
@@ -65035,7 +68196,10 @@ window.WORLD = {
     "url": "https://ogmmateryal.eba.gov.tr/panel/upload/pdf/wdbo0cludiq.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "about": [
+    "TR"
+   ]
   }
  ],
  "alignKeys": [

@@ -36,6 +36,23 @@
   }
   header .countries { margin-top: 18px; font-size: 14px; letter-spacing: .12em; color: var(--ink-dim); }
   header .countries b { font-weight: 400; }
+  header .countries .cbtn { cursor: pointer; border-bottom: 1px dotted transparent; transition: border-color .25s ease; }
+  header .countries .cbtn:hover { border-bottom-color: currentColor; }
+
+  .focusbar { display: none; text-align: center; padding: 18px 0 0; }
+  .focusbar.open { display: block; }
+  .focusbar .f-name { font-size: 15px; letter-spacing: .22em; text-transform: uppercase; margin-right: 14px; }
+  .focusbar .f-chip {
+    font-family: var(--serif); font-size: 12.5px; color: var(--ink-dim); background: transparent;
+    border: 1px solid var(--line); border-radius: 999px; padding: 4px 12px; margin: 0 3px;
+    cursor: pointer; transition: all .25s ease;
+  }
+  .focusbar .f-chip:hover { border-color: var(--gold); color: var(--ink); }
+  .focusbar .f-chip.on { border-color: var(--gold); color: var(--gold); background: rgba(201,168,106,.08); }
+  .focusbar .f-x { background: none; border: none; color: var(--ink-faint); cursor: pointer; font-size: 15px; margin-left: 10px; }
+  .focusbar .f-x:hover { color: var(--ink); }
+  .focusbar .f-note { display: block; margin-top: 6px; color: var(--ink-faint); font-size: 11.5px; font-style: italic; }
+  .lane-name { cursor: pointer; }
 
   .chips { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; padding: 26px 0 6px; }
   .chip {
@@ -142,6 +159,7 @@
   <div class="sub">What we teach our children — the events, and the spirits inside them</div>
   <div class="sub2"><a href="tellings.html">one event, many tellings — read the threads →</a> &nbsp;·&nbsp; <a href="quiz.html">the taste quiz →</a></div>
   <div class="countries" id="countryline"></div>
+  <div class="focusbar" id="focusbar"></div>
 </header>
 
 <div class="wrap chips" id="chips"></div>
@@ -173,7 +191,9 @@
   const DEFAULT_EPI = 'Hover an age. Click a story. Drag across the years to zoom in. Choose a <i>✦ spirit</i> above to see the same lesson taught across the earth.';
 
   document.getElementById('countryline').innerHTML =
-    countries.map(c => `<b style="color:${c.color}">${c.name}</b> <span style="opacity:.55">${c.name_local}</span>`).join(' &nbsp;·&nbsp; ');
+    countries.map(c => `<span class="cbtn" data-cc="${c.code}" style="color:${c.color}"><b>${c.name}</b> <span style="opacity:.55">${c.name_local}</span></span>`).join(' &nbsp;·&nbsp; ');
+  document.querySelectorAll('#countryline .cbtn').forEach(el =>
+    el.addEventListener('click', () => toggleFocus(el.getAttribute('data-cc'))));
   document.getElementById('footline').textContent =
     `${events.length.toLocaleString('en-US')} events from the real textbooks of ${countries.length} countries — ` +
     countries.map(c => c.name).join(', ') + ' — every one verified against its source · See PLAN.md';
@@ -281,6 +301,7 @@
     const n = el('text', { x: 18, y: y - 2, class: 'lane-name' });
     n.textContent = cinfo[code].name;
     n.setAttribute('fill', cinfo[code].color);
+    n.addEventListener('click', () => toggleFocus(code));
     const l = el('text', { x: 18, y: y + 16, class: 'lane-local' });
     l.textContent = cinfo[code].name_local;
   });
@@ -508,13 +529,63 @@
   function toggle(data, btn) {
     const was = btn.classList.contains('active');
     document.querySelectorAll('.chip').forEach(c => c.classList.remove('active'));
+    if (focus) { focus = null; renderFocusbar(); }
     if (was) { active = null; applyState(); return; }
     btn.classList.add('active');
     active = data;
     applyState();
   }
 
+  /* ---------- country focus: its own telling vs. others' gaze ---------- */
+  let focus = null;   // {c, mode: 'all'|'own'|'others', by: null|code}
+  const aboutIncludes = (e, c) => (e.about || []).includes(c);
+  const isOwn = (e, c) => e.country === c;
+  const isGaze = (e, c) => e.country !== c && aboutIncludes(e, c);
+
+  function toggleFocus(code) {
+    if (focus && focus.c === code) { focus = null; }
+    else {
+      focus = { c: code, mode: 'all', by: null };
+      if (active) { active = null; document.querySelectorAll('.chip').forEach(x => x.classList.remove('active')); }
+    }
+    renderFocusbar();
+    applyState();
+  }
+  function renderFocusbar() {
+    const bar = document.getElementById('focusbar');
+    if (!focus) { bar.className = 'focusbar'; bar.innerHTML = ''; return; }
+    const c = cinfo[focus.c];
+    const own = events.filter(e => isOwn(e, focus.c)).length;
+    const observers = {};
+    for (const e of events) if (isGaze(e, focus.c)) observers[e.country] = (observers[e.country] || 0) + 1;
+    const obsTotal = Object.values(observers).reduce((a, b) => a + b, 0);
+    let html = `<span class="f-name" style="color:${c.color}">${c.name}</span>`;
+    html += `<button class="f-chip ${focus.mode === 'own' ? 'on' : ''}" data-m="own">its own telling · ${own}</button>`;
+    html += `<button class="f-chip ${focus.mode === 'others' && !focus.by ? 'on' : ''}" data-m="others">seen by others · ${obsTotal}</button>`;
+    for (const [o, n] of Object.entries(observers).sort((a, b) => b[1] - a[1])) {
+      html += `<button class="f-chip ${focus.by === o ? 'on' : ''}" data-by="${o}" style="border-color:${focus.by === o ? cinfo[o].color : ''}; ${focus.by === o ? 'color:' + cinfo[o].color : ''}">${cinfo[o].name} · ${n}</button>`;
+    }
+    html += `<button class="f-x" title="close">✕</button>`;
+    html += `<span class="f-note">the gaze index is computed from names, places and shared threads — navigation, not extraction</span>`;
+    bar.innerHTML = html; bar.className = 'focusbar open';
+    bar.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => {
+      focus.mode = (focus.mode === b.getAttribute('data-m')) ? 'all' : b.getAttribute('data-m');
+      focus.by = null; renderFocusbar(); applyState();
+    }));
+    bar.querySelectorAll('[data-by]').forEach(b => b.addEventListener('click', () => {
+      const o = b.getAttribute('data-by');
+      focus.by = (focus.by === o) ? null : o;
+      focus.mode = focus.by ? 'others' : focus.mode; renderFocusbar(); applyState();
+    }));
+    bar.querySelector('.f-x').addEventListener('click', () => { focus = null; renderFocusbar(); applyState(); });
+  }
+
   function matches(e) {
+    if (focus) {
+      if (focus.mode === 'own') return isOwn(e, focus.c);
+      if (focus.mode === 'others') return isGaze(e, focus.c) && (!focus.by || e.country === focus.by);
+      return isOwn(e, focus.c) || (isGaze(e, focus.c) && (!focus.by || e.country === focus.by));
+    }
     if (!active) return true;
     if (active.kind === 'theme') return e.themes.includes(active.key);
     return keysOf(e).includes(active.key);
@@ -524,7 +595,19 @@
   function applyState() {
     clearLinks();
     const vis = placed.filter(p => p.inView);
-    if (!active) {
+    if (focus) {
+      for (const k of alignKeys) drawLinks(membersOfKey(k.key).filter(p => p.inView && matches(p.e)), 0.35);
+      const c = cinfo[focus.c];
+      const own = events.filter(e => isOwn(e, focus.c)).length;
+      const gaze = events.filter(e => isGaze(e, focus.c));
+      const obsC = new Set(gaze.map(e => e.country)).size;
+      const modeTxt = focus.mode === 'own' ? 'its own telling'
+        : focus.mode === 'others' ? (focus.by ? `as ${cinfo[focus.by].name} writes it` : "through others' eyes")
+        : 'its own telling, and the world watching';
+      epi.innerHTML = `<span style="color:${c.color}">${c.name}</span> — ${modeTxt}. `
+        + `${own} events in its own books; ${gaze.length} events about it in ${obsC} other countries' books.`;
+      epi.className = '';
+    } else if (!active) {
       for (const k of alignKeys) drawLinks(membersOfKey(k.key).filter(p => p.inView), 0.13);
       epi.innerHTML = DEFAULT_EPI;
       epi.className = 'plain';
@@ -607,6 +690,11 @@
   function updateHash() {
     const parts = [];
     if (active) parts.push((active.kind === 'theme' ? 't=' : 'k=') + active.key);
+    if (focus) {
+      parts.push('c=' + focus.c);
+      if (focus.mode !== 'all') parts.push('m=' + focus.mode);
+      if (focus.by) parts.push('by=' + focus.by);
+    }
     if (!isFull()) parts.push(`y=${Math.round(dom[0])},${Math.round(dom[1])}`);
     if (parts.length) hashTouched = true;
     if (!parts.length && !hashTouched) return;
@@ -723,6 +811,14 @@
   if (wantKey) {
     const found = chipIndex.find(c => c.data.key === wantKey);
     if (found) toggle(found.data, found.btn);
+  }
+  const wantC = params.get('c');
+  if (wantC && cinfo[wantC]) {
+    focus = { c: wantC, mode: params.get('m') || 'all', by: params.get('by') || null };
+    if (!['all', 'own', 'others'].includes(focus.mode)) focus.mode = 'all';
+    if (focus.by && !cinfo[focus.by]) focus.by = null;
+    renderFocusbar();
+    applyState();
   }
   const wantE = params.get('e');
   if (wantE && byId[wantE]) openDetail(wantE, false);
