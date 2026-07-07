@@ -1,0 +1,61 @@
+{
+ "unit": "cn-xb1-u2-guanyuan-xuanba",
+ "deepseek_file": "data/drafts/cn/cn-xb1-u2-guanyuan-xuanba.llm.json",
+ "haiku_file": "data/drafts/cn/cn-xb1-u2-guanyuan-xuanba.haiku.json",
+ "matched": [
+  {
+   "haiku": "cn-keju-abolished-1905",
+   "deepseek": "cn-abolition-keju",
+   "score": 0.47
+  }
+ ],
+ "haiku_only_POSSIBLE_DEEPSEEK_OMISSIONS": [
+  {
+   "id": "cn-keju-system-ancient",
+   "year": 589,
+   "title": "Imperial Examination System (Keju) - China's gift to bureaucracy"
+  },
+  {
+   "id": "cn-republican-civil-service-1912-1929",
+   "year": 1912,
+   "title": "1912-1929: The Republican attempt at civil service - written law, failed practice"
+  },
+  {
+   "id": "cn-ccp-cadre-system-1949",
+   "year": 1949,
+   "title": "1949-1993: The CCP cadre system - party management of personnel"
+  },
+  {
+   "id": "cn-public-servant-law-2005",
+   "year": 2005,
+   "title": "2005: Public servant law - modernizing the cadre system"
+  }
+ ],
+ "deepseek_only": [
+  {
+   "id": "cn-xiaolian-system",
+   "year": -134,
+   "title": "Emperor Wu of Han introduces the Xiaolian (Filial and Incorrupt) recommendation system"
+  },
+  {
+   "id": "cn-nine-rank-system",
+   "year": 220,
+   "title": "Cao Pi establishes the Nine-Rank System"
+  },
+  {
+   "id": "cn-keju-creation",
+   "year": 587,
+   "title": "The creation of the imperial civil service examination (keju) under the Sui and Tang dynasties"
+  },
+  {
+   "id": "cn-british-civil-service",
+   "year": 1854,
+   "title": "Britain establishes the modern civil service system (1854–1870)"
+  },
+  {
+   "id": "cn-prc-civil-service",
+   "year": 1993,
+   "title": "The People's Republic of China establishes a formal civil service system (1993–2006)"
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "unit": "cn-xb2-u6-yiliao-weisheng",
+ "deepseek_file": "data/drafts/cn/cn-xb2-u6-yiliao-weisheng.llm.json",
+ "haiku_file": "data/drafts/cn/cn-xb2-u6-yiliao-weisheng.haiku.json",
+ "matched": [
+  {
+   "haiku": "cn-wu-liande-pneumonic-plague",
+   "deepseek": "cn-northeast-plague-wu-liande",
+   "score": 0.45
+  }
+ ],
+ "haiku_only_POSSIBLE_DEEPSEEK_OMISSIONS": [
+  {
+   "id": "cn-wu-youxing-liqi",
+   "year": 1642,
+   "title": "Wu Youxing's theory of contagious evil qi—closer to modern understanding"
+  },
+  {
+   "id": "cn-hua-tuo-mazhusan",
+   "year": 140,
+   "title": "Hua Tuo: surgery and anesthesia in the Eastern Han"
+  },
+  {
+   "id": "cn-variolation-ming",
+   "year": 1300,
+   "title": "Human variolation: Chinese innovation against smallpox, then spread west"
+  },
+  {
+   "id": "cn-tu-youyou-artemisinin",
+   "year": 1950,
+   "title": "Tu Youyou: artemisinin from Ge Hong to the 2015 Nobel Prize"
+  }
+ ],
+ "deepseek_only": [
+  {
+   "id": "cn-wen-yi-lun-wu-youxing",
+   "year": 1640,
+   "title": "Wu Youxing Writes the Treatise on Epidemic Warm Diseases"
+  },
+  {
+   "id": "cn-artemisinin-tu-youyou",
+   "year": 2015,
+   "title": "Tu Youyou Isolates Artemisinin and Wins the Nobel Prize"
+  },
+  {
+   "id": "cn-schistosomiasis-yujiang-mao",
+   "year": 1958,
+   "title": "Yujiang Defeats Schistosomiasis and Mao Writes 'Farewell to the God of Plague'"
+  },
+  {
+   "id": "cn-barefoot-doctors-rural",
+   "year": 1965,
+   "title": "Barefoot Doctors: Medical Work Sent to the Countryside in 1965"
+  },
+  {
+   "id": "cn-covid-huoshenshan-2020",
+   "year": 2020,
+   "title": "Wuhan's Huoshenshan Hospital Built in Ten Days During COVID-19"
+  }
+ ]
+}

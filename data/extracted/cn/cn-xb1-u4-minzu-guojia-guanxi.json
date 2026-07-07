@@ -1,0 +1,382 @@
+{
+ "events": [
+  {
+   "id": "cn-yanran-shan-inscription-89",
+   "country": "CN",
+   "subject": "national-history",
+   "title": {
+    "en": "The Yanran Mountain Inscription: Dou Xian's defeat of the Northern Xiongnu",
+    "local": "燕然山铭：窦宪大败北匈奴勒石记功"
+   },
+   "date": {
+    "start": 89,
+    "precision": "year",
+    "display": "89 CE"
+   },
+   "location": [
+    "Yanran Mountain, northern frontier of the Eastern Han (modern central Gobi Province, Mongolia)"
+   ],
+   "actors": [
+    "Dou Xian",
+    "Ban Gu",
+    "Northern Xiongnu",
+    "Eastern Han court"
+   ],
+   "summary_as_taught": "In 89 CE the Eastern Han general Dou Xian crushed the Northern Xiongnu and had a victory inscription carved into Yanran Mountain; the historian Ban Gu composed the text to proclaim Han virtue and majesty. The textbook highlights the 2017 rediscovery of the cliffside carving in Mongolia as archaeological confirmation of the historical record. The episode caps the Han shift from early heqin appeasement to military assertion and frontier consolidation, embedding the Xiongnu into the longer story of a unified multi-ethnic state.",
+   "quote": {
+    "text": "89年，窦宪率军大败北匈奴，在燕然山南麓勒石记功，由随军出征的班固撰文，宣扬汉朝德威。",
+    "translation_en": "In 89 CE, Dou Xian led an army to inflict a great defeat on the Northern Xiongnu, and had a record of merit carved into the rock on the southern slope of Yanran Mountain; the text was composed by Ban Gu, who accompanied the army, to proclaim the virtue and majesty of the Han.",
+    "locator": "p. 62"
+   },
+   "themes": [],
+   "emphasis": 4,
+   "framing_notes": "The textbook frames the inscription both as a military climax of Han-Xiongnu relations and as a modern archaeological proof that validates the Chinese historical record. It sits inside a longer arc that includes the Western Regions Protectorate and the Hexi Four Commanderies, stressing institutional and military means of building a unified multi-ethnic state. Locator corrected from the primary draft's raw PDF-page index (67) to the textbook's own printed page number (62).",
+   "source": {
+    "title": "普通高中教科书 历史 选择性必修1 国家制度与社会治理，人民教育出版社，2019 (pp. 61-85)",
+    "publisher": "人民教育出版社",
+    "year": 2019,
+    "grade": "Senior secondary (elective-compulsory 1)",
+    "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=7786158e-01d7-4544-a358-5759664c78ea&catalogType=tchMaterial&subCatalog=tchMaterial",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "cn-tang-to-yuan-unification",
+   "country": "CN",
+   "subject": "national-history",
+   "title": {
+    "en": "From the Tang's 'Heavenly Khan' to the Yuan's Completed Unification",
+    "local": "从“天可汗”到元朝完成统一"
+   },
+   "date": {
+    "start": 618,
+    "end": 1279,
+    "precision": "era",
+    "display": "618–1279 (Tang dynasty to Yuan unification)"
+   },
+   "location": [
+    "Chang'an (Xi'an)",
+    "Tibet (Tubo)",
+    "Tang and Yuan frontiers"
+   ],
+   "actors": [
+    "Emperor Taizong of Tang",
+    "Princess Wencheng",
+    "Princess Jincheng",
+    "Kublai Khan",
+    "Phagpa (Imperial Preceptor)"
+   ],
+   "summary_as_taught": "The chapter portrays the Tang court as the magnetic center of an unprecedented fusion: frontier peoples honored Emperor Taizong as 'Heavenly Khan,' Princess Wencheng and Princess Jincheng married into Tibet, and Tang and Tibet repeatedly made alliances, while protectorates and 'loose-rein' prefectures let local chiefs govern under nominal central authority — integration narrated as cultural attraction rather than conquest. The chapter carries this arc forward to its completion under the Yuan: ending the centuries in which the Liao, Song, Western Xia, Tibet and Dali had coexisted as rival regimes, the Mongol-founded dynasty unified the whole country, governing Tibet through the lama Phagpa as Imperial Preceptor and a new central Bureau of Buddhist and Tibetan Affairs. The chapter calls this the moment China's 'unified multi-ethnic state' — the unit's own phrase — took the lasting shape the Ming and Qing would inherit and consolidate.",
+   "quote": {
+    "text": "元朝结束了唐末五代以来辽、宋、西夏、吐蕃、大理等政权长期并存和对峙的局面，完成了全国的统一。",
+    "translation_en": "The Yuan dynasty ended the long period, dating from the late Tang and Five Dynasties, in which the Liao, Song, Western Xia, Tibet (Tubo), Dali and other regimes had coexisted and confronted one another, and completed the unification of the whole country.",
+    "locator": "p. 64"
+   },
+   "themes": [
+    "state-building",
+    "tolerance",
+    "unification"
+   ],
+   "emphasis": 5,
+   "framing_notes": "A genuine divergence-watch moment: the same Mongol-founded empire that Iran's textbook teaches as catastrophe and long recovery, and Japan's national-history course teaches as the threatening 元寇 invasions, is here taught from the inside as a legitimate Chinese dynasty completing China's own unification — the Yuan is claimed as 'ours,' not suffered as a foreign conquest. The chapter notes, without elaborating, that Yuan rule also involved 'explicitly different treatment' of different peoples. Merges what the primary draft (Tang) and the coverage-diff's second draft (haiku_only 'cn-yuan-unified-multiethnic') each told as separate events, since both are beats in one lesson's single continuous arc and the unit file's 8-event cap does not allow both as separate entries.",
+   "alignment": {
+    "global_key": "mongol-invasions"
+   },
+   "source": {
+    "title": "普通高中教科书 历史 选择性必修1 国家制度与社会治理，人民教育出版社，2019 (pp. 61-85)",
+    "publisher": "人民教育出版社",
+    "year": 2019,
+    "grade": "Senior secondary (elective-compulsory 1)",
+    "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=7786158e-01d7-4544-a358-5759664c78ea&catalogType=tchMaterial&subCatalog=tchMaterial",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "cn-qing-frontier-nerchinsk-1689",
+   "country": "CN",
+   "subject": "national-history",
+   "title": {
+    "en": "Qing Frontier Governance and the Treaty of Nerchinsk",
+    "local": "清朝边疆治理与《尼布楚条约》"
+   },
+   "date": {
+    "start": 1644,
+    "end": 1689,
+    "precision": "era",
+    "display": "1644–1689 (Qing frontier institutions to the Treaty of Nerchinsk)"
+   },
+   "location": [
+    "Nerchinsk (Qing-Russia border)",
+    "Tibet",
+    "Mongolia",
+    "southwest China"
+   ],
+   "actors": [
+    "Kangxi Emperor",
+    "Dalai Lama V",
+    "Panchen Lama V",
+    "Russian Tsardom"
+   ],
+   "summary_as_taught": "The chapter surveys how the Qing governed its frontiers: a Court of Colonial Affairs (Lifanyuan) managed ethnic-frontier business, marriage alliances bound Inner Mongolia to the throne, military campaigns broke a Dzungar Mongol rebellion and won back the Torghut Mongols, the Dalai and Panchen Lamas received their titles directly from the emperor, and in the southwest hereditary native chieftains were gradually replaced by rotating imperial officials ('gaitu guiliu'). The chapter singles out one moment as a first: in 1689, Qing China and Russia concluded the Treaty of Nerchinsk, which it calls the very first border treaty the Qing government ever signed — an early instance of China negotiating its frontiers through treaty rather than force alone.",
+   "quote": {
+    "text": "1689年，中俄订立《尼布楚条约》，这是清朝政府签订的第一个边界条约。",
+    "translation_en": "In 1689, China and Russia concluded the Treaty of Nerchinsk — the first border treaty ever signed by the Qing government.",
+    "locator": "p. 67"
+   },
+   "themes": [
+    "state-building"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter frames Nerchinsk as a diplomatic milestone in its own right, distinct from the tribute-and-title tools used elsewhere on the frontier — a bridge to the next lesson's account of Western-style international law, which the chapter later notes reached China only in 1864 via the translated 'Wanguo Gongfa.' Added via coverage-diff (haiku_only 'cn-qing-nerchinsk-treaty-1689'): entirely absent from the primary draft, which jumped from the Tang directly to Europe and 1949, skipping the whole Qing frontier-governance section.",
+   "source": {
+    "title": "普通高中教科书 历史 选择性必修1 国家制度与社会治理，人民教育出版社，2019 (pp. 61-85)",
+    "publisher": "人民教育出版社",
+    "year": 2019,
+    "grade": "Senior secondary (elective-compulsory 1)",
+    "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=7786158e-01d7-4544-a358-5759664c78ea&catalogType=tchMaterial&subCatalog=tchMaterial",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "cn-western-nation-state-formation",
+   "country": "CN",
+   "subject": "world-history",
+   "title": {
+    "en": "The Hundred Years' War and the Rise of the Western Nation-State",
+    "local": "百年战争与西方民族国家的兴起"
+   },
+   "date": {
+    "start": 1337,
+    "end": 1815,
+    "precision": "era",
+    "display": "1337–1815 (Hundred Years' War to the Napoleonic era)"
+   },
+   "location": [
+    "England",
+    "France"
+   ],
+   "actors": [
+    "Joan of Arc",
+    "Henry VIII",
+    "Louis XIV"
+   ],
+   "summary_as_taught": "The chapter opens this lesson with the Hundred Years' War (1337-1453): fighting to expel English armies, France found its national heroine Joan of Arc, and the war 'promoted the awakening of national consciousness' in both England and France. From the 15th century it traces the direct construction of the modern nation-state: royal power centralized as feudal lords weakened, Henry VIII's 1534 Act of Supremacy broke England's church free of Rome, Louis XIV's Versailles broke the independence of the French nobility, and both London and Paris standardized a national language for official use. The chapter credits the French Revolution and the Napoleonic Wars with spreading this consciousness further, as flags, anthems and national holidays appeared and personal loyalty shifted from king and church to nation.",
+   "quote": {
+    "text": "在战争中，法国为了赶走英国军队，奋起抗争，涌现出了民族女英雄贞德。这场战争促进了英、法两国民族意识的觉醒。",
+    "translation_en": "In the war, France rose up to drive out the English army, and there emerged the national heroine Joan of Arc. This war promoted the awakening of national consciousness in both England and France.",
+    "locator": "p. 69"
+   },
+   "themes": [
+    "heroism",
+    "state-building"
+   ],
+   "emphasis": 4,
+   "framing_notes": "A rare named-heroine moment in an otherwise institutional unit — Joan of Arc gets the same 'national heroine' language China's own textbooks reserve for their own martyrs, though the chapter does not dwell on her; it moves quickly from her war to the abstract mechanics of state formation (law, language, court ceremony) that follow. Added via chapter-objective audit (not the coverage-diff): 'the formation of modern Western nation-states' is half of the chapter's own second stated objective, and this whole nation-state-formation narrative — including the unit's only named heroic figure — was missing from the primary draft, which captured only the international-law half of the same lesson (Westphalia).",
+   "source": {
+    "title": "普通高中教科书 历史 选择性必修1 国家制度与社会治理，人民教育出版社，2019 (pp. 61-85)",
+    "publisher": "人民教育出版社",
+    "year": 2019,
+    "grade": "Senior secondary (elective-compulsory 1)",
+    "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=7786158e-01d7-4544-a358-5759664c78ea&catalogType=tchMaterial&subCatalog=tchMaterial",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "cn-westphalia-international-law",
+   "country": "CN",
+   "subject": "world-history",
+   "title": {
+    "en": "The Peace of Westphalia and the Making of Modern International Law",
+    "local": "《威斯特伐利亚和约》与近代国际法的形成"
+   },
+   "date": {
+    "start": 1648,
+    "end": 1982,
+    "precision": "era",
+    "display": "1648–1982"
+   },
+   "location": [
+    "Westphalia, Holy Roman Empire (modern Germany)",
+    "Geneva",
+    "The Hague",
+    "New York"
+   ],
+   "actors": [
+    "Holy Roman Emperor",
+    "German Protestant and Catholic princes",
+    "Kingdom of France",
+    "Sweden",
+    "Hugo Grotius"
+   ],
+   "summary_as_taught": "The chapter presents the 1648 Peace of Westphalia, ending decades of religious war in Germany, as the birth of modern international law: it established the principles of state territory, sovereignty and independence, and set the precedent of ending wars through negotiated conferences rather than force, though the chapter notes Western powers would later apply these rules with double standards outside Europe. It traces the arc onward — the 1815 Vienna System's balance of great powers, the League of Nations founded in 1920 (which the chapter faults for lacking the US and admitting the USSR too late to be effective), the 1928 Kellogg-Briand Pact renouncing war as an instrument of policy (which 'was never truly implemented'), and the 1945 UN Charter's Security Council and collective-security machinery. Since 1945, it adds, international law's reach has widened into disarmament, human rights, environment and outer space, even as some powerful states still withdraw from treaties or act without UN authorization.",
+   "quote": {
+    "text": "威斯特伐利亚体系确立了国际关系中的国家领土、主权与独立等原则，开创了用国际会议和通过谈判达成协议的形式解决国际争端、结束国际战争的先例，确认了缔约国必须遵守条约、各缔约国可以对违约国集体制裁的国际法基本原则。",
+    "translation_en": "The Westphalian system established the principles of state territory, sovereignty and independence in international relations, created the precedent of resolving international disputes and ending international wars through international conferences and negotiated agreements, and affirmed the basic principles of international law that contracting states must abide by treaties and that all contracting states may collectively sanction a violator state.",
+    "locator": "p. 71"
+   },
+   "themes": [
+    "state-building",
+    "one-earth"
+   ],
+   "emphasis": 5,
+   "framing_notes": "Presented as a rational breakthrough in European history: the shift from feudal fragmentation and religious war to a system of sovereign states governed by law. The chapter neutrally credits this European invention with laying the groundwork for global international law, while embedding a caution that Western states later operated with double standards. Locator corrected from the primary draft's raw PDF-page index (76) to the textbook's own printed page number (71); date range and summary extended from the 1648-only scope to the chapter's full 20th-century arc (League of Nations, Kellogg-Briand, UN Charter, UNCLOS), which the chapter itself teaches as one continuous thread and the chapter's own objective ('国际法的发展') calls for.",
+   "source": {
+    "title": "普通高中教科书 历史 选择性必修1 国家制度与社会治理，人民教育出版社，2019 (pp. 61-85)",
+    "publisher": "人民教育出版社",
+    "year": 2019,
+    "grade": "Senior secondary (elective-compulsory 1)",
+    "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=7786158e-01d7-4544-a358-5759664c78ea&catalogType=tchMaterial&subCatalog=tchMaterial",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "cn-five-principles-bandung-breakthrough",
+   "country": "CN",
+   "subject": "national-history",
+   "title": {
+    "en": "The Five Principles of Peaceful Coexistence and China's Diplomatic Breakthrough",
+    "local": "和平共处五项原则与外交突破"
+   },
+   "date": {
+    "start": 1954,
+    "end": 1972,
+    "precision": "era",
+    "display": "1954–1972"
+   },
+   "location": [
+    "Beijing",
+    "Bandung, Indonesia",
+    "United Nations, New York"
+   ],
+   "actors": [
+    "Zhou Enlai",
+    "Richard Nixon"
+   ],
+   "summary_as_taught": "In June 1954 China proposed the Five Principles of Peaceful Coexistence as the standard for relations between states, and at the Bandung Conference the following year it offered the formula 'seek common ground while reserving differences,' opening friendly cooperation across Asia and Africa. Through the following two decades, the chapter recounts, China's diplomacy broke through Western isolation piece by piece: France recognized China in 1964, a wave of Western states normalized relations from 1970, and in 1971 the People's Republic recovered all its lawful rights at the United Nations. The chapter's own chosen image of this breakthrough is Zhou Enlai walking onto the tarmac in 1972 to shake the hand of Richard Nixon, the first US president to visit China — diplomatic recognition rising from 19 countries in 1950 to 111 by the time of that visit.",
+   "quote": {
+    "text": "1954 年6 月，中国倡导以和平共处五项原则作为国际关系准则。",
+    "translation_en": "In June 1954, China proposed the Five Principles of Peaceful Coexistence as the norms governing international relations.",
+    "locator": "p. 81"
+   },
+   "themes": [
+    "one-earth"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter's chosen visual centerpiece — Zhou Enlai's handshake with Nixon — closes an arc that begins with dignity-restoration language ('ending a century of humiliating diplomacy') and ends with a bar chart of ever-rising diplomatic recognition; Bandung's 'seeking common ground' is taught as China's own diplomatic signature rather than as one voice within the wider Non-Aligned Movement other countries' textbooks might credit collectively. Added via chapter-objective audit (not the coverage-diff): the chapter's own third objective names 'the major achievements of independent, peaceful diplomacy,' and this entire 1954-1972 breakthrough arc — including the chapter's own chosen photograph — was missing from the primary draft, which covered only the 1949 founding principles and the ethnic-autonomy lesson. Suggested new alignment key: 'bandung-conference-1955' (kind: event) — a globally-taught founding moment of the Non-Aligned Movement likely to recur in other post-colonial lanes.",
+   "source": {
+    "title": "普通高中教科书 历史 选择性必修1 国家制度与社会治理，人民教育出版社，2019 (pp. 61-85)",
+    "publisher": "人民教育出版社",
+    "year": 2019,
+    "grade": "Senior secondary (elective-compulsory 1)",
+    "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=7786158e-01d7-4544-a358-5759664c78ea&catalogType=tchMaterial&subCatalog=tchMaterial",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "bandung-non-aligned"
+   }
+  },
+  {
+   "id": "cn-new-china-clean-house-diplomacy",
+   "country": "CN",
+   "subject": "national-history",
+   "title": {
+    "en": "New China 'Cleans the House' and Founds Independent Diplomacy",
+    "local": "新中国“打扫干净屋子再请客”与独立自主和平外交"
+   },
+   "date": {
+    "start": 1949,
+    "precision": "year",
+    "display": "1949 CE"
+   },
+   "location": [
+    "Beijing",
+    "China"
+   ],
+   "actors": [
+    "Mao Zedong",
+    "Chinese Communist Party",
+    "Central People's Government of the PRC",
+    "Soviet Union"
+   ],
+   "summary_as_taught": "The textbook frames 1949 as a decisive rupture: a century of humiliating diplomacy ends when the People's Republic refuses to inherit old treaties and instead 'starts anew,' 'cleans the house' of imperialist privileges, and 'leans to one side' toward the socialist camp. The Common Program is cited to ground these principles in law, and the narrative moves the reader from victimhood to dignity by stressing that recognition now requires equality, mutual benefit and mutual respect for territorial sovereignty.",
+   "quote": {
+    "text": "凡与国民党反动派断绝关系、并对中华人民共和国采取友好态度的外国政府，中华人民共和国中央人民政府可在平等、互利及互相尊重领土主权的基础上，与之谈判，建立外交关系。",
+    "translation_en": "Any foreign government that breaks off relations with the Kuomintang reactionaries and adopts a friendly attitude toward the People's Republic of China may, on the basis of equality, mutual benefit and mutual respect for territorial sovereignty, negotiate and establish diplomatic relations with the Central People's Government of the People's Republic of China.",
+    "locator": "p. 80"
+   },
+   "themes": [
+    "liberation"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The emotional core of this lesson. The textbook explicitly contrasts the new diplomacy with the 'old China humiliating diplomacy' of the preceding century. The three slogans are taught as a package that secured revolutionary gains and prevented isolation; the narrative softens the ideological rigidity of 'leaning to one side' by presenting it as necessary self-defense in a hostile world — an explicit Cold War bloc-choice, tagged accordingly below. Locator corrected from the primary draft's raw PDF-page index (85) to the textbook's own printed page number (80).",
+   "alignment": {
+    "also": [
+     "cold-war"
+    ]
+   },
+   "source": {
+    "title": "普通高中教科书 历史 选择性必修1 国家制度与社会治理，人民教育出版社，2019 (pp. 61-85)",
+    "publisher": "人民教育出版社",
+    "year": 2019,
+    "grade": "Senior secondary (elective-compulsory 1)",
+    "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=7786158e-01d7-4544-a358-5759664c78ea&catalogType=tchMaterial&subCatalog=tchMaterial",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "cn-pomegranate-seeds-ethnic-unity",
+   "country": "CN",
+   "subject": "national-history",
+   "title": {
+    "en": "The 'Pomegranate Seeds' and Regional Ethnic Autonomy",
+    "local": "像石榴籽一样紧紧抱在一起：民族区域自治制度"
+   },
+   "date": {
+    "start": 1947,
+    "end": 2017,
+    "precision": "era",
+    "display": "1947–2017 (from Inner Mongolia autonomy to 'community consciousness')"
+   },
+   "location": [
+    "Inner Mongolia",
+    "Xinjiang",
+    "Tibet",
+    "Guangxi",
+    "Ningxia",
+    "China"
+   ],
+   "actors": [
+    "Chinese Communist Party",
+    "ethnic minorities of China",
+    "Xi Jinping"
+   ],
+   "summary_as_taught": "The textbook traces regional ethnic autonomy from the 1947 founding of the Inner Mongolia Autonomous Region through its constitutional anchoring in 1954 to Xi Jinping's call to 'cast firm the sense of community for the Chinese nation.' The pomegranate-seed metaphor is offered as the emotional image of national unity: distinct yet inseparable, with autonomy framed not as separation but as a device that strengthens the unified multi-ethnic state while guaranteeing minorities' rights.",
+   "quote": {
+    "text": "促进各民族像石榴籽一样紧紧抱在一起，共同团结奋斗、共同繁荣发展。",
+    "translation_en": "Promote all ethnic groups to hold tightly together like the seeds of a pomegranate, united in common struggle and common prosperity.",
+    "locator": "p. 78"
+   },
+   "themes": [
+    "unification"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The narrative fuses institutional history (1947, 1954, 1984 laws) with affective political imagery. The 'three cannot do without' and 'five identifications' are taught as natural truths of coexistence. What is softened is any tension between autonomy and central control; the textbook presents them as perfectly harmonious, with the 2017 constitutional-level 'community consciousness' marking the culmination. Locator corrected from the primary draft's raw PDF-page index (83) to the textbook's own printed page number (78).",
+   "source": {
+    "title": "普通高中教科书 历史 选择性必修1 国家制度与社会治理，人民教育出版社，2019 (pp. 61-85)",
+    "publisher": "人民教育出版社",
+    "year": 2019,
+    "grade": "Senior secondary (elective-compulsory 1)",
+    "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=7786158e-01d7-4544-a358-5759664c78ea&catalogType=tchMaterial&subCatalog=tchMaterial",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  }
+ ]
+}

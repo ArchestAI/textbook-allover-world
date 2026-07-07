@@ -1,0 +1,56 @@
+{
+ "unit": "cn-gangyao-shang-u10-gaige-kaifang",
+ "deepseek_file": "data/drafts/cn/cn-gangyao-shang-u10-gaige-kaifang.llm.json",
+ "haiku_file": "data/drafts/cn/cn-gangyao-shang-u10-gaige-kaifang.haiku.json",
+ "matched": [
+  {
+   "haiku": "cn-u10-truth-standard-1978",
+   "deepseek": "cn-reform-and-opening-process",
+   "score": 0.54
+  },
+  {
+   "haiku": "cn-u10-11th-plenary-session-3rd-1978",
+   "deepseek": "cn-third-plenum",
+   "score": 0.52
+  },
+  {
+   "haiku": "cn-u10-economic-rise-2000s",
+   "deepseek": "cn-national-strength",
+   "score": 0.35
+  }
+ ],
+ "haiku_only_POSSIBLE_DEEPSEEK_OMISSIONS": [
+  {
+   "id": "cn-u10-special-economic-zones-1980",
+   "year": 1980,
+   "title": "Special Economic Zones: the opening to the outside world begins"
+  },
+  {
+   "id": "cn-u10-wto-2001",
+   "year": 2001,
+   "title": "China joins the World Trade Organization"
+  },
+  {
+   "id": "cn-u10-hongkong-return-1997",
+   "year": 1997,
+   "title": "Hong Kong's return: 'One Country, Two Systems' realized"
+  }
+ ],
+ "deepseek_only": [
+  {
+   "id": "cn-one-country-two-systems",
+   "year": 1984,
+   "title": "One country, two systems and the return of Hong Kong and Macau"
+  },
+  {
+   "id": "cn-theoretical-system",
+   "year": 1978,
+   "title": "Formation of the theoretical system of socialism with Chinese characteristics"
+  },
+  {
+   "id": "cn-new-era",
+   "year": 2017,
+   "title": "Socialism with Chinese characteristics enters a new era"
+  }
+ ]
+}

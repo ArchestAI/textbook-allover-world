@@ -1,0 +1,61 @@
+{
+ "unit": "cn-xb1-u5u6-huobi-fushui-jiceng-baozhang",
+ "deepseek_file": "data/drafts/cn/cn-xb1-u5u6-huobi-fushui-jiceng-baozhang.llm.json",
+ "haiku_file": "data/drafts/cn/cn-xb1-u5u6-huobi-fushui-jiceng-baozhang.haiku.json",
+ "matched": [
+  {
+   "haiku": "cn-qing-loss-of-tariff-sovereignty",
+   "deepseek": "cn-tariff-autonomy-recovery",
+   "score": 0.5
+  },
+  {
+   "haiku": "cn-1951-new-china-tariff-system",
+   "deepseek": "cn-social-security-poverty-alleviation",
+   "score": 0.35
+  }
+ ],
+ "haiku_only_POSSIBLE_DEEPSEEK_OMISSIONS": [
+  {
+   "id": "cn-song-jiaozi-paper-money",
+   "year": 960,
+   "title": "Northern Song: Invention of world's first paper money (jiaozi)"
+  },
+  {
+   "id": "cn-ming-yitiao-bianfa-tax-reform",
+   "year": 1581,
+   "title": "16th century: Zhang Juzheng's 'Single Whip' tax reform—labor becomes cash, commodities replace feudal obligations"
+  },
+  {
+   "id": "cn-1816-british-gold-standard",
+   "year": 1816,
+   "title": "1816: Britain adopts the gold standard—foundation of the modern world monetary system"
+  },
+  {
+   "id": "cn-1929-great-depression-gold-standard-collapse",
+   "year": 1929,
+   "title": "1929: US Great Depression breaks gold standard, destroying world monetary order"
+  }
+ ],
+ "deepseek_only": [
+  {
+   "id": "cn-jiaozi-invention",
+   "year": 1023,
+   "title": "The invention of paper money (Jiaozi) in the Northern Song dynasty"
+  },
+  {
+   "id": "cn-qin-currency-unification",
+   "year": -221,
+   "title": "Qin Shihuang unifies currency into the round square-hole coin"
+  },
+  {
+   "id": "cn-bretton-woods-system",
+   "year": 1944,
+   "title": "The Bretton Woods system establishes the U.S. dollar as the world currency"
+  },
+  {
+   "id": "cn-head-tax-abolition",
+   "year": 1712,
+   "title": "Abolition of the head tax under the Qing dynasty"
+  }
+ ]
+}

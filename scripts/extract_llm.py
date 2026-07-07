@@ -85,17 +85,28 @@ def _norm(s):
     s = re.sub(r"[-\u2010\u2011\u2012]", "", s)
     return re.sub(r"\s+", "", s)
 
+def _tokens(s):
+    """Script-aware tokens: CJK has no word spaces, so whitespace-split silently
+    breaks every mechanism built on it (found three times on the CN lane,
+    2026-07-07). CJK-heavy text tokenizes per character; else whitespace words."""
+    cjk = sum(1 for ch in s if "぀" <= ch <= "ヿ" or "一" <= ch <= "鿿")
+    if cjk >= max(4, len(s) // 4):
+        return [ch for ch in s if not ch.isspace()]
+    return s.split()
+
 def _segment_match(seg, nt):
     if _norm(seg) in nt:
         return True
     # shingle coverage: a page-break interruption (running header/caption between pages)
     # kills only the windows that cross it; a paraphrase kills nearly all of them.
     # Measured on real data: page-break quotes 0.79-0.81, paraphrase 0.00, stitched 0.70.
-    words = seg.split()
-    K = 8
+    # CJK: tokens are characters, so windows are 12 chars (~2 clauses) instead of 8 words.
+    words = _tokens(seg)
+    K = 12 if words and len(words[0]) == 1 and not words[0].isascii() else 8
     if len(words) < K:
         return False
-    shingles = [" ".join(words[i:i + K]) for i in range(len(words) - K + 1)]
+    shingles = ["".join(words[i:i + K]) if K == 12 else " ".join(words[i:i + K])
+                for i in range(len(words) - K + 1)]
     return sum(1 for s in shingles if _norm(s) in nt) / len(shingles) >= 0.75
 
 def quote_in_text(quote, text):
@@ -106,7 +117,7 @@ def quote_in_text(quote, text):
     if _norm(quote) in nt:
         return True
     # split on omission markers AND on " / " (poetry hemistich/verse-line separator)
-    segs = [s for s in re.split(r"\[\s*(?:\.\.\.|…)\s*\]|…|\.\.\.|\s/+\s", quote) if len(s.split()) >= 3]
+    segs = [s for s in re.split(r"\[\s*(?:\.\.\.|…)\s*\]|…|\.\.\.|\s/+\s", quote) if len(_tokens(s)) >= 3]
     if not segs:
         return False
     return all(_segment_match(s, nt) for s in segs)
@@ -132,7 +143,7 @@ def validate(events, source_text, country, ignore_ids=()):
     if not isinstance(events, list) or not events:
         return ["output must contain a non-empty 'events' array"]
     if not (3 <= len(events) <= 8):
-        probs.append(f"expected 3-6 events, got {len(events)}")
+        probs.append(f"expected 3-8 events, got {len(events)}")
     for e in events:
         eid = e.get("id", "<missing id>")
         for f in REQUIRED:
@@ -197,7 +208,7 @@ From ONE textbook chapter you produce 3-6 event records as JSON. You report the 
 
 HARD RULES (mechanically checked; violations are returned to you to fix):
 - Output: a single JSON object {{"events": [...]}}. No prose, no markdown fences.
-- Each event: id ("{country.lower()}-<slug>", new/unique), country "{country}", subject, title {{en, local}}, date {{start: int astronomical year (480 BCE = -480), end?: int, precision: day|month|year|decade|century|era|legendary, display: string}}, location [], actors [], summary_as_taught (2-5 sentences, the chapter's own framing, written to move the reader the way the chapter does), quote {{text: VERBATIM passage from the chapter, max 2 sentences, the most human/striking one; translation_en if not English; locator: page}}, themes [only keys from the vocabulary below, only when the textbook itself attaches that spirit; may be empty], emphasis 1-5, framing_notes (what is stressed/softened/omitted/unique — descriptive, never accusatory), source {{title: "{source_title} (pp. x-y)", publisher, year, grade, url: "{source_url}", kind: "{source_kind}"}}, status "extracted".
+- Each event: id ("{country.lower()}-<slug>", new/unique), country "{country}", subject, title {{en, local}}, date {{start: int astronomical year (480 BCE = -480), end?: int, precision: day|month|year|decade|century|era|legendary, display: string}}, location [], actors [], summary_as_taught (2-5 sentences, the chapter's own framing, written to move the reader the way the chapter does), quote {{text: VERBATIM passage from the chapter, max 2 sentences, the most human/striking one; translation_en if not English; locator: the PRINTED page number that appears in the page's own header/footer text — NOT the "PDF PAGE N" marker number}}, themes [only keys from the vocabulary below, only when the textbook itself attaches that spirit; may be empty], emphasis 1-5, framing_notes (what is stressed/softened/omitted/unique — descriptive, never accusatory), source {{title: "{source_title} (pp. x-y)", publisher, year, grade, url: "{source_url}", kind: "{source_kind}"}}, status "extracted".
 - Quotes MUST appear verbatim in the chapter text (whitespace differences are tolerated, wording is not). Copy quotation marks exactly as printed («» or " " — never substitute '). A quote must be a full clause (4+ words). If you cannot reproduce a passage exactly, OMIT the quote field — a missing quote is fine, an altered one is not.
 - WRITE IN ENGLISH: summary_as_taught, framing_notes, actors, location and title.en are ALWAYS English (transliterate names), whatever the source language. Native script belongs ONLY in title.local, quote.text and quote.locator; quote.translation_en is REQUIRED whenever the source is not English.
 - Cover what the chapter itself emphasizes — including institutions, systems and structures (a constitution, a library, an economic order), not only famous individuals. If the chapter's own objectives name a topic, it deserves an event.

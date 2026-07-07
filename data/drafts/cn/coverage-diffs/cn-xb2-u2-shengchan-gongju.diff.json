@@ -1,0 +1,41 @@
+{
+ "unit": "cn-xb2-u2-shengchan-gongju",
+ "deepseek_file": "data/drafts/cn/cn-xb2-u2-shengchan-gongju.llm.json",
+ "haiku_file": "data/drafts/cn/cn-xb2-u2-shengchan-gongju.haiku.json",
+ "matched": [
+  {
+   "haiku": "cn-warring-states-iron-tools",
+   "deepseek": "cn-iron-plow-spread",
+   "score": 0.58
+  },
+  {
+   "haiku": "cn-industrial-revolution-factory",
+   "deepseek": "cn-factory-system-industrial-revolution",
+   "score": 0.57
+  },
+  {
+   "haiku": "cn-eniac-computer-1946",
+   "deepseek": "cn-computer-ai-revolution",
+   "score": 0.55
+  },
+  {
+   "haiku": "cn-beidou-navigation-2020",
+   "deepseek": "cn-space-deep-sea-achievements",
+   "score": 0.49
+  }
+ ],
+ "haiku_only_POSSIBLE_DEEPSEEK_OMISSIONS": [
+  {
+   "id": "cn-irrigation-wheel-and-water-pump",
+   "year": -206,
+   "title": "Water-powered irrigation: the overshot wheel and treadle pump"
+  }
+ ],
+ "deepseek_only": [
+  {
+   "id": "cn-waterwheel-irrigation",
+   "year": 618,
+   "title": "Invention of the waterwheel for irrigation during the Tang dynasty"
+  }
+ ]
+}

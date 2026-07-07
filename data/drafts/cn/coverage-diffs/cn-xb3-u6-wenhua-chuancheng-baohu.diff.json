@@ -1,0 +1,61 @@
+{
+ "unit": "cn-xb3-u6-wenhua-chuancheng-baohu",
+ "deepseek_file": "data/drafts/cn/cn-xb3-u6-wenhua-chuancheng-baohu.llm.json",
+ "haiku_file": "data/drafts/cn/cn-xb3-u6-wenhua-chuancheng-baohu.haiku.json",
+ "matched": [
+  {
+   "haiku": "cn-forbidden-city-museum-establishment",
+   "deepseek": "cn-palace-museum-founding",
+   "score": 0.44
+  }
+ ],
+ "haiku_only_POSSIBLE_DEEPSEEK_OMISSIONS": [
+  {
+   "id": "cn-beijing-university-education-reform",
+   "year": 1898,
+   "title": "Beijing University and modern education reform"
+  },
+  {
+   "id": "cn-printing-book-revolution",
+   "year": 105,
+   "title": "Printing and the book revolution as cultural transmission"
+  },
+  {
+   "id": "cn-beijing-library-modernization",
+   "year": 1909,
+   "title": "Beijing Library and the modernization of library systems"
+  },
+  {
+   "id": "cn-world-heritage-convention",
+   "year": 1972,
+   "title": "World Heritage Convention and global cultural heritage protection"
+  }
+ ],
+ "deepseek_only": [
+  {
+   "id": "cn-printed-book-revolution",
+   "year": 1040,
+   "title": "The Birth of the Printed Book: From Bi Sheng to Gutenberg"
+  },
+  {
+   "id": "cn-cai-yuanpei-peking-university-reform",
+   "year": 1916,
+   "title": "Cai Yuanpei Reforms Peking University"
+  },
+  {
+   "id": "cn-gaokao-restoration-post-crc",
+   "year": 1977,
+   "title": "Restoration of the Gaokao after the Cultural Revolution's Destruction of Education"
+  },
+  {
+   "id": "cn-china-joins-world-heritage-convention",
+   "year": 1985,
+   "title": "China Joins the World Heritage Convention"
+  },
+  {
+   "id": "cn-liangzhu-world-heritage-2019",
+   "year": 2019,
+   "title": "Liangzhu Inscribed on the World Heritage List"
+  }
+ ]
+}

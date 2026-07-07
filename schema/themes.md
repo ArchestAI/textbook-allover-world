@@ -41,6 +41,10 @@ must be a spirit several countries actually teach.
 | `thwarted-reform` | Reform crushed before it could save | Amir Kabir's reforms ended by his murder (IR) · Egypt's 1923 constitution rolled back under ultimatum (EG) |
 | `taught-the-world` | Claiming the credit for civilizing others | Greek manuscripts carried west (GR) · algebra, Harun's clock, arches, the Code Civil's fiqh debt (EG) |
 | `interfaith-unity` | Faiths joining hands in one national cause | 1919's crescent-and-cross (EG) · Khilafat and Non-cooperation joining Hindus and Muslims (IN) |
+| `unequal-treaty` | The treaty signed at gunpoint, remembered | Nanjing 1842 & the Boxer Protocol (CN) · capitulations and the Canal concession (EG) |
+| `rule-of-law` | Law set above rulers, carved to last | Hammurabi's stele as taught in Cairo and Beijing · Magna Carta in China's own civics |
+| `popular-sovereignty` | Power answers to the people | Duke Shao's "damming the people's mouths" warning (CN) · Athens' ostracism as China teaches it · Egypt's 1805 popular installation of a governor |
+| `ethnic-fusion` | Peoples merging into one nation, honored | 民族交融 across China's dynastic units · Mexico's mestizaje |
 
 ## Usage rules
 1. Tag the spirit **the textbook itself attaches** to the event, not the one we think fits.
@@ -75,3 +79,11 @@ partners backfilled the same day. Still-watching proposals (1 country): maat-jus
 softened-defeat ×2, pan-arab-solidarity ×2, unequal-treaty ×3, popular-sovereignty ×2,
 mercy-in-victory, colonial-extraction, non-cooperation-resistance, rule-of-law, and others
 recorded in the EG event files' themes_proposed.
+2026-07-07 — China landed: promoted `unequal-treaty` (CN ×5 + EG ×3), `rule-of-law`
+(CN ×2 + EG), `popular-sovereignty` (CN ×4 + EG ×2), `ethnic-fusion` (CN's 民族交融 +
+MX mestizaje, backfilled mx-sociedad-novohispana); backfilled `taught-the-world` onto
+tr-tulip-age (Lady Montagu's 1718 inoculation letter — the fourth country on that spirit).
+CN watch-list proposals recorded in event files: national-rejuvenation ×3,
+guardians-of-memory ×4, conquest-crossroads, civilizational-continuity, ethnic-fusion
+precursors, wronged-loyalist, healers-calling, class-liberation ×2, reform-unravels,
+sham-transition, and others.

@@ -1,0 +1,51 @@
+{
+ "unit": "cn-gangyao-xia-u8-20shiji-xiabainye",
+ "deepseek_file": "data/drafts/cn/cn-gangyao-xia-u8-20shiji-xiabainye.llm.json",
+ "haiku_file": "data/drafts/cn/cn-gangyao-xia-u8-20shiji-xiabainye.haiku.json",
+ "matched": [
+  {
+   "haiku": "cn-u8-cold-war-berlin",
+   "deepseek": "cn-berlin-blockade",
+   "score": 0.64
+  },
+  {
+   "haiku": "cn-u8-cuban-missile-crisis",
+   "deepseek": "cn-cuban-missile-crisis",
+   "score": 0.95
+  },
+  {
+   "haiku": "cn-u8-khrushchev-reforms",
+   "deepseek": "cn-us-civil-rights",
+   "score": 0.35
+  },
+  {
+   "haiku": "cn-u8-india-independence",
+   "deepseek": "cn-indian-independence",
+   "score": 0.6
+  }
+ ],
+ "haiku_only_POSSIBLE_DEEPSEEK_OMISSIONS": [
+  {
+   "id": "cn-u8-berlin-wall",
+   "year": 1961,
+   "title": "Berlin Wall: partition made concrete"
+  },
+  {
+   "id": "cn-u8-algeria-independence",
+   "year": 1954,
+   "title": "Algeria's armed struggle against French colonialism"
+  }
+ ],
+ "deepseek_only": [
+  {
+   "id": "cn-soviet-collapse",
+   "year": 1991,
+   "title": "Collapse of the Soviet Union and the End of the Cold War"
+  },
+  {
+   "id": "cn-reform-and-opening",
+   "year": 1978,
+   "title": "China's Reform and Opening Up under Deng Xiaoping"
+  }
+ ]
+}

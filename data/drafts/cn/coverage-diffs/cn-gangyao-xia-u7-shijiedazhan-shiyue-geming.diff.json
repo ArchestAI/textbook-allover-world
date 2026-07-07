@@ -1,0 +1,51 @@
+{
+ "unit": "cn-gangyao-xia-u7-shijiedazhan-shiyue-geming",
+ "deepseek_file": "data/drafts/cn/cn-gangyao-xia-u7-shijiedazhan-shiyue-geming.llm.json",
+ "haiku_file": "data/drafts/cn/cn-gangyao-xia-u7-shijiedazhan-shiyue-geming.haiku.json",
+ "matched": [
+  {
+   "haiku": "cn-u7-october-revolution",
+   "deepseek": "cn-october-revolution",
+   "score": 0.92
+  },
+  {
+   "haiku": "cn-u7-versailles-washington",
+   "deepseek": "cn-versailles-system",
+   "score": 0.64
+  },
+  {
+   "haiku": "cn-u7-gandhi-noncooperation",
+   "deepseek": "cn-gandhi-nonviolence",
+   "score": 0.78
+  }
+ ],
+ "haiku_only_POSSIBLE_DEEPSEEK_OMISSIONS": [
+  {
+   "id": "cn-u7-wwi-causes",
+   "year": 1898,
+   "title": "Imperial rivalries drive World War I"
+  },
+  {
+   "id": "cn-u7-fascism-rise",
+   "year": 1919,
+   "title": "Rise of fascism: extreme nationalism and war"
+  }
+ ],
+ "deepseek_only": [
+  {
+   "id": "cn-wwi-outbreak",
+   "year": 1914,
+   "title": "Outbreak of the First World War"
+  },
+  {
+   "id": "cn-soviet-industrialization",
+   "year": 1928,
+   "title": "Soviet Industrialization and the Stalinist Model"
+  },
+  {
+   "id": "cn-yalta-un",
+   "year": 1945,
+   "title": "The Yalta System and the Founding of the United Nations"
+  }
+ ]
+}

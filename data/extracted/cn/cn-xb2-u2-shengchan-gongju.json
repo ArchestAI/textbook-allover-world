@@ -1,0 +1,313 @@
+{
+ "events": [
+  {
+   "id": "cn-iron-plow-spread",
+   "country": "CN",
+   "subject": "national-history",
+   "title": {
+    "en": "Iron Tools and Ox-Drawn Plows Transform Warring States Farming",
+    "local": "铁犁牛耕的推广"
+   },
+   "date": {
+    "start": -475,
+    "end": 220,
+    "precision": "era",
+    "display": "Warring States through Han (c. 475 BCE – 220 CE)"
+   },
+   "location": [
+    "China (Hui County, Henan, and beyond)"
+   ],
+   "actors": [
+    "Warring States farmers and iron smiths"
+   ],
+   "summary_as_taught": "During the Warring States period, iron farm tools gradually became widespread, illustrated by an excavated iron plowshare from Hui County, Henan. Sharp, durable iron tools greatly increased people's ability to till and clear new land; a companion sidebar traces the fuller arc from stone-age hoe-farming through ox-drawn plow-farming, which spread in the Spring-and-Autumn/Warring-States period and became traditional Chinese agriculture's dominant method after the Han dynasty.",
+   "quote": {
+    "text": "锐利而耐用的铁农具的普及，使得人们耕作、拓荒的能力大幅度提高。",
+    "translation_en": "The widespread use of sharp and durable iron farm tools greatly increased people's ability to farm and open up wasteland.",
+    "locator": "p. 19"
+   },
+   "themes": [
+    "builders"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Presents the bronze-to-iron leap as a key driver of the shift from collective to individual family farming. Attributed to accumulated craft knowledge rather than to any named inventor."
+   ,
+   "source": {
+    "title": "普通高中教科书 历史 选择性必修2 经济与社会生活，人民教育出版社，2019 (pp. 19-20)",
+    "publisher": "人民教育出版社",
+    "year": 2019,
+    "grade": "高中二年级，选择性必修2",
+    "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=183e709c-5a7f-44b9-a633-51eb0cd81f0b&catalogType=tchMaterial&subCatalog=tchMaterial",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "cn-waterwheel-irrigation",
+   "country": "CN",
+   "subject": "national-history",
+   "title": {
+    "en": "The Tang Dynasty Waterwheel, Sung in Verse",
+    "local": "筒车的发明与使用"
+   },
+   "date": {
+    "start": 618,
+    "end": 907,
+    "precision": "era",
+    "display": "Tang dynasty (618–907 CE)"
+   },
+   "location": [
+    "China"
+   ],
+   "actors": [
+    "Tang-dynasty artisans and farmers"
+   ],
+   "summary_as_taught": "The chapter traces irrigation tools from Neolithic pottery water-carrying through the lever-based shadoof (used in Egypt and China alike) to the Eastern Han's chain pump (later refined by the Three Kingdoms engineer Ma Jun) and, by the Tang dynasty, the tongche waterwheel, which used the current itself to lift water into fields, cutting human labor. It illustrates the device with a Tang poem celebrating the wheel's tireless, curving motion.",
+   "quote": {
+    "text": "水能利物，轮乃曲成。升降满农夫之用，低徊随匠氏之程。",
+    "translation_en": "Water can benefit all things; the wheel is shaped in curves. Its rise and fall fully serve the farmer's needs, its turning follows the craftsman's design.",
+    "locator": "p. 20"
+   },
+   "themes": [
+    "builders"
+   ],
+   "emphasis": 3,
+   "framing_notes": "Illustrated through poetry rather than a policy statement — a rare moment of aesthetic delight in a technical-history unit. Presented as incremental refinement (shadoof to chain-pump to waterwheel) rather than a single inventor's leap."
+   ,
+   "source": {
+    "title": "普通高中教科书 历史 选择性必修2 经济与社会生活，人民教育出版社，2019 (p. 20)",
+    "publisher": "人民教育出版社",
+    "year": 2019,
+    "grade": "高中二年级，选择性必修2",
+    "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=183e709c-5a7f-44b9-a633-51eb0cd81f0b&catalogType=tchMaterial&subCatalog=tchMaterial",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "cn-water-bellows-du-shi",
+   "country": "CN",
+   "subject": "national-history",
+   "title": {
+    "en": "Du Shi's Water-Powered Bellows Speeds Up Iron Smelting",
+    "local": "杜诗发明水排"
+   },
+   "date": {
+    "start": 25,
+    "end": 220,
+    "precision": "era",
+    "display": "Eastern Han (25–220 CE)"
+   },
+   "location": [
+    "Nanyang, Henan"
+   ],
+   "actors": [
+    "Du Shi (杜诗), Nanyang magistrate",
+    "Nanyang ironworking artisans"
+   ],
+   "summary_as_taught": "Nanyang had been famed for ironworking since the Warring States, with a Han-dynasty iron office and archaeologically-confirmed smelting workshops. Building on that accumulated craft experience, the Eastern Han magistrate Du Shi invented the shuipai, a water-driven bellows that pumped air into smelting furnaces without human labor, greatly raising output — the textbook quotes the classical verdict that it took 'little strength' yet 'accomplished much,' to the people's convenience.",
+   "quote": {
+    "text": "水排以水力为动力，装置皮橐鼓风，将空气送入冶铁炉，“用力少，见功多，百姓便之”，大大提高了生产效率。",
+    "translation_en": "The shuipai used water power to drive bellows that pumped air into the iron-smelting furnace — \"using little strength, it accomplished much, and the common people found it convenient\" — greatly improving production efficiency.",
+    "locator": "p. 22"
+   },
+   "themes": [
+    "builders"
+   ],
+   "emphasis": 3,
+   "framing_notes": "Added via coverage-diff adjudication: the primary draft skipped the entire metalworking-tools passage (this Du Shi vignette, plus textile and ceramics tool-making) in favor of the more famous later material (Industrial Revolution, computers, satellites). Du Shi is credited for improving an existing device atop generations of local craft knowledge, not for rank or genius."
+   ,
+   "source": {
+    "title": "普通高中教科书 历史 选择性必修2 经济与社会生活，人民教育出版社，2019 (p. 22)",
+    "publisher": "人民教育出版社",
+    "year": 2019,
+    "grade": "高中二年级，选择性必修2",
+    "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=183e709c-5a7f-44b9-a633-51eb0cd81f0b&catalogType=tchMaterial&subCatalog=tchMaterial",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "cn-labor-organization-forms",
+   "country": "CN",
+   "subject": "world-history",
+   "title": {
+    "en": "\"If One Man Does Not Plow\": Household Farming, Manor, and Workshop",
+    "local": "劳作方式的发展：农业家庭式、庄园式与手工业作坊式"
+   },
+   "date": {
+    "start": -475,
+    "end": 1400,
+    "precision": "era",
+    "display": "Warring States China through medieval Europe (5th century BCE – 15th century CE)"
+   },
+   "location": [
+    "China",
+    "ancient Greece and Rome",
+    "medieval Western Europe"
+   ],
+   "actors": [
+    "farming families",
+    "Warring States rulers",
+    "Roman slaves and landlords",
+    "medieval European serfs",
+    "artisan households"
+   ],
+   "summary_as_taught": "Before the industrial age, the textbook teaches, household-based farming was the norm across civilizations: as iron-plow ox-farming spread, individual family plots replaced collective labor, and Warring-States rulers actively encouraged the \"men plow, women weave\" household division captured in an old proverb; the same shift to family-unit farming followed the breakup of clans in ancient Greece and Rome. Alongside it, the chapter describes unfree manorial labor — Roman slave-worked estates in the late Republic, medieval European serfs bound to a lord's land, and a manor-like character to China's Wei-Jin fortified communities (坞堡) — and hereditary handicraft households and workshops passed from father to son or master to apprentice and registered by the state.",
+   "quote": {
+    "text": "中国古代谚语说：“一夫不耕，或受之饥；一妇不织，或受之寒。”",
+    "translation_en": "An old Chinese proverb says: \"If one man does not plow, someone will go hungry; if one woman does not weave, someone will suffer cold.\"",
+    "locator": "p. 23"
+   },
+   "themes": [
+    "common-life"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Added via a learning-objectives check: the unit's own stated goal of understanding 'the main forms of labor' names this section explicitly, yet neither draft touched it, both gravitating to flashier material instead (a celebrity-bias pattern this project watches for). The chapter grounds the section in Mao Zedong's own analysis (quoted: under feudalism peasants produced 'not only the farm goods but also most of the handicraft goods they needed') before illustrating it with a folk proverb — a rare moment centering ordinary households rather than rulers or battles. Draws a factual, non-moralizing contrast between free household labor and unfree manorial/slave labor across three civilizations."
+   ,
+   "source": {
+    "title": "普通高中教科书 历史 选择性必修2 经济与社会生活，人民教育出版社，2019 (pp. 21-23)",
+    "publisher": "人民教育出版社",
+    "year": 2019,
+    "grade": "高中二年级，选择性必修2",
+    "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=183e709c-5a7f-44b9-a633-51eb0cd81f0b&catalogType=tchMaterial&subCatalog=tchMaterial",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "cn-factory-system-industrial-revolution",
+   "country": "CN",
+   "subject": "world-history",
+   "title": {
+    "en": "The Factory System: the Best of Times, the Worst of Times",
+    "local": "工厂制度与工业革命的社会影响"
+   },
+   "date": {
+    "start": 1760,
+    "end": 1886,
+    "precision": "era",
+    "display": "1760s–1886 (Britain, then Europe and beyond)"
+   },
+   "location": [
+    "Britain; later Europe, the Americas, and China"
+   ],
+   "actors": [
+    "factory workers",
+    "factory owners",
+    "Friedrich Engels",
+    "Charles Dickens"
+   ],
+   "summary_as_taught": "The Industrial Revolution replaced hand production with machine manufacturing and the factory system: workers gathered under one roof, run in shifts to keep machines running day and night, bound by owners' strict rules (fines, corporal punishment, dismissal). The textbook credits it with urbanization, faster transport, sharper time-consciousness, and spreading elementary education, while naming the human cost directly — long hours, disease, and the labor movements it provoked, from Lyon's silk-workers' uprisings and Britain's Chartism to Germany's Silesian weavers' revolt and Chicago's 1886 general strike, commemorated ever after as International Workers' Day. China enters this story too: 19th-century Self-Strengthening enterprises and nationalist entrepreneurs like Zhang Jian imported the Western factory model to build China's own early industry.",
+   "quote": {
+    "text": "这是最好的时候，这是最坏的时候；这是智慧的年代，这是愚蠢的年代；这是信仰的时期，这是怀疑的时期；这是光明的季节，这是黑暗的季节；这是希望之春，这是失望之冬；人们前面有着各样事物，人们前面一无所有；人们正在直登天堂，人们正在直下地狱……",
+    "translation_en": "It was the best of times, it was the worst of times; it was the age of wisdom, it was the age of foolishness; it was the epoch of belief, it was the epoch of incredulity; it was the season of Light, it was the season of Darkness; it was the spring of hope, it was the winter of despair; we had everything before us, we had nothing before us; we were all going direct to Heaven, we were all going direct the other way...",
+    "locator": "p. 28"
+   },
+   "themes": [
+    "justice-cry"
+   ],
+   "emphasis": 5,
+   "framing_notes": "Divergence-watch: unlike Greece, Turkey, and Ethiopia's tellings of the Industrial Revolution as the moment the world's power balance tipped (none of the three in control), China's telling centers factory discipline, workers' health, and labor movements — a class-struggle lens consistent with the chapter's Marx/Engels citations elsewhere in the unit — before pivoting to China's own 19th-century adoption of the factory model. Balanced: progress and urbanization are credited, but the Dickens epigraph and named strikes keep the human cost in view rather than resolving it."
+   ,
+   "alignment": {
+    "global_key": "industrial-revolution"
+   },
+   "source": {
+    "title": "普通高中教科书 历史 选择性必修2 经济与社会生活，人民教育出版社，2019 (pp. 25-29)",
+    "publisher": "人民教育出版社",
+    "year": 2019,
+    "grade": "高中二年级，选择性必修2",
+    "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=183e709c-5a7f-44b9-a633-51eb0cd81f0b&catalogType=tchMaterial&subCatalog=tchMaterial",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "cn-computer-ai-revolution",
+   "country": "CN",
+   "subject": "world-history",
+   "title": {
+    "en": "ENIAC, 1946: the Dawn of the Computer Age",
+    "local": "电子计算机与人工智能的兴起"
+   },
+   "date": {
+    "start": 1946,
+    "precision": "year",
+    "display": "1946 (ENIAC); 1950s (AI concept); 1990s (internet commercialization)"
+   },
+   "location": [
+    "University of Pennsylvania, United States"
+   ],
+   "actors": [
+    "US military",
+    "American scientists"
+   ],
+   "summary_as_taught": "To meet the needs of ballistic calculation, the US military built ENIAC, the world's first electronic computer, at the University of Pennsylvania in 1946, opening the computer age. From it, the chapter traces a causal chain: military computer networks (1969) evolving into the internet, commercialized in the 1990s and now spanning the globe; and, from 1950s American research, an artificial-intelligence field now producing robots, automation, and (in China's own recent record) disaster-response drones that mapped 50 square kilometers of the 2013 Lushan earthquake zone.",
+   "quote": {
+    "text": "1946年，为满足弹道计算的需求，美国军方研制的世界上第一台电子计算机“埃尼阿克”在宾夕法尼亚大学问世。",
+    "translation_en": "In 1946, to meet the needs of ballistic calculation, the US military developed the world's first electronic computer, \"ENIAC\", at the University of Pennsylvania.",
+    "locator": "p. 30"
+   },
+   "themes": [
+    "knowledge-quest"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Framed as a global, cumulative causal chain (military need to ENIAC to networks to internet to AI) rather than a story of American supremacy — the chapter moves quickly on to describe AI/computing as something China itself now applies (manufacturing robots, disaster response) rather than merely receives."
+   ,
+   "source": {
+    "title": "普通高中教科书 历史 选择性必修2 经济与社会生活，人民教育出版社，2019 (pp. 30-31)",
+    "publisher": "人民教育出版社",
+    "year": 2019,
+    "grade": "高中二年级，选择性必修2",
+    "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=183e709c-5a7f-44b9-a633-51eb0cd81f0b&catalogType=tchMaterial&subCatalog=tchMaterial",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "cn-space-deep-sea-achievements",
+   "country": "CN",
+   "subject": "national-history",
+   "title": {
+    "en": "Beidou, the Moon's Far Side, and 10,909 Meters Down",
+    "local": "中国现代科技成就：北斗、探月、深潜"
+   },
+   "date": {
+    "start": 2019,
+    "end": 2020,
+    "precision": "era",
+    "display": "2019–2020"
+   },
+   "location": [
+    "China; the Moon's far side; Mariana Trench"
+   ],
+   "actors": [
+    "Chinese aerospace engineers",
+    "China National Space Administration"
+   ],
+   "summary_as_taught": "The chapter frames a cluster of recent Chinese achievements as a microcosm of modern scientific progress: on 3 January 2019, Chang'e-4 made humanity's first-ever soft landing on the Moon's far side and released the Yutu-2 rover; on 23 June 2020, China completed the Beidou satellite navigation system's global deployment six months ahead of schedule; and in 2020 the crewed submersible Fendouzhe reached 10,909 meters in the Mariana Trench, a Chinese deep-diving record placing the country at the world-leading edge. All three are described as independently developed (自主研发).",
+   "quote": {
+    "text": "2020年6月23日，中国在西昌卫星发射中心成功发射第55颗北斗导航卫星，提前半年完成北斗全球系统星座部署。",
+    "translation_en": "On June 23, 2020, China successfully launched the 55th BeiDou navigation satellite from the Xichang Satellite Launch Center, completing the BeiDou global system constellation deployment half a year ahead of schedule.",
+    "locator": "p. 30"
+   },
+   "themes": [
+    "exploration",
+    "builders"
+   ],
+   "emphasis": 5,
+   "framing_notes": "Presented as a natural continuation of the unit's arc from ancient tools to modern high technology, with heavy emphasis on self-reliance (自主研发) rather than competition with named rivals."
+   ,
+   "source": {
+    "title": "普通高中教科书 历史 选择性必修2 经济与社会生活，人民教育出版社，2019 (pp. 30-32)",
+    "publisher": "人民教育出版社",
+    "year": 2019,
+    "grade": "高中二年级，选择性必修2",
+    "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=183e709c-5a7f-44b9-a633-51eb0cd81f0b&catalogType=tchMaterial&subCatalog=tchMaterial",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  }
+ ]
+}

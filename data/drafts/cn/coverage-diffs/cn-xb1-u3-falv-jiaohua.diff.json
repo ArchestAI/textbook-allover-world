@@ -1,0 +1,56 @@
+{
+ "unit": "cn-xb1-u3-falv-jiaohua",
+ "deepseek_file": "data/drafts/cn/cn-xb1-u3-falv-jiaohua.llm.json",
+ "haiku_file": "data/drafts/cn/cn-xb1-u3-falv-jiaohua.haiku.json",
+ "matched": [
+  {
+   "haiku": "cn-tang-code-mature-law",
+   "deepseek": "cn-tang-code",
+   "score": 0.6
+  },
+  {
+   "haiku": "cn-western-law-systems",
+   "deepseek": "cn-western-legal-origins",
+   "score": 0.68
+  }
+ ],
+ "haiku_only_POSSIBLE_DEEPSEEK_OMISSIONS": [
+  {
+   "id": "cn-legalism-vs-confucianism",
+   "year": -500,
+   "title": "Legalism vs. Confucianism - the ancient debate on law and morality"
+  },
+  {
+   "id": "cn-local-covenants-moral-education",
+   "year": 960,
+   "title": "Ming-Qing: Village Covenants - law and moral teaching merged"
+  },
+  {
+   "id": "cn-socialist-legal-construction-1949-2010",
+   "year": 1949,
+   "title": "1949-2010: Chinese socialist legal system - from institution-building to law-based governance"
+  },
+  {
+   "id": "cn-core-values-spiritual-civilization",
+   "year": 1980,
+   "title": "Socialist core values and spiritual civilization - the modern merger of law and education"
+  }
+ ],
+ "deepseek_only": [
+  {
+   "id": "cn-zi-chan-casting-law",
+   "year": -536,
+   "title": "Zi Chan Casts the Law: the first written law in China"
+  },
+  {
+   "id": "cn-1954-constitution",
+   "year": 1954,
+   "title": "The 1954 Constitution: establishing the socialist legal foundation"
+  },
+  {
+   "id": "cn-2020-civil-code",
+   "year": 2020,
+   "title": "The 2020 Civil Code: a milestone in socialist legal system"
+  }
+ ]
+}

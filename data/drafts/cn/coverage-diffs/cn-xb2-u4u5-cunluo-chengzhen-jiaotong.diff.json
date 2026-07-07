@@ -1,0 +1,56 @@
+{
+ "unit": "cn-xb2-u4u5-cunluo-chengzhen-jiaotong",
+ "deepseek_file": "data/drafts/cn/cn-xb2-u4u5-cunluo-chengzhen-jiaotong.llm.json",
+ "haiku_file": "data/drafts/cn/cn-xb2-u4u5-cunluo-chengzhen-jiaotong.haiku.json",
+ "matched": [
+  {
+   "haiku": "cn-2008-beijing-tianjin-highspeed-rail",
+   "deepseek": "cn-china-high-speed-rail",
+   "score": 0.66
+  }
+ ],
+ "haiku_only_POSSIBLE_DEEPSEEK_OMISSIONS": [
+  {
+   "id": "cn-ancient-villages-8000bp",
+   "year": -8000,
+   "title": "Xinglingwa: the 'first village of China' (8,000+ years ago)"
+  },
+  {
+   "id": "cn-1851-britain-first-urban-nation",
+   "year": 1851,
+   "title": "1851: Britain becomes the world's first majority-urban nation"
+  },
+  {
+   "id": "cn-1881-tangshan-railway",
+   "year": 1881,
+   "title": "1881: China's first practical railway, Tangshan to Xuguezhuang"
+  },
+  {
+   "id": "cn-1903-wright-brothers",
+   "year": 1903,
+   "title": "1903: The Wright brothers' first flight opens the air age"
+  }
+ ],
+ "deepseek_only": [
+  {
+   "id": "cn-xinglongwa-settlement",
+   "year": -6000,
+   "title": "Xinglongwa Site: the First Village of China"
+  },
+  {
+   "id": "cn-zhou-city-planning",
+   "year": -1046,
+   "title": "Zhou Dynasty Urban Planning System"
+  },
+  {
+   "id": "cn-jingzhang-railway",
+   "year": 1909,
+   "title": "Beijing–Zhangjiakou Railway: China's First Self-Designed Main Line"
+  },
+  {
+   "id": "cn-zheng-he",
+   "year": 1405,
+   "title": "Zheng He's Seven Voyages to the Western Seas"
+  }
+ ]
+}

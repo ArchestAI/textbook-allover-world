@@ -1,0 +1,34 @@
+{
+ "unit": "cn-gangyao-shang-u7-zhonggong-chengli-xin-minzhu",
+ "deepseek_file": "data/drafts/cn/cn-gangyao-shang-u7-zhonggong-chengli-xin-minzhu.llm.json",
+ "haiku_file": "data/drafts/cn/cn-gangyao-shang-u7-zhonggong-chengli-xin-minzhu.haiku.json",
+ "matched": [
+  {
+   "haiku": "cn-may-fourth-movement",
+   "deepseek": "cn-may-fourth-movement",
+   "score": 0.72
+  },
+  {
+   "haiku": "cn-founding-communist-party",
+   "deepseek": "cn-founding-of-ccp",
+   "score": 0.68
+  },
+  {
+   "haiku": "cn-first-united-front",
+   "deepseek": "cn-northern-expedition-and-breakup",
+   "score": 0.35
+  },
+  {
+   "haiku": "cn-nanchang-uprising-jinggang-base",
+   "deepseek": "cn-jinggangshan-road",
+   "score": 0.56
+  },
+  {
+   "haiku": "cn-long-march",
+   "deepseek": "cn-long-march",
+   "score": 0.97
+  }
+ ],
+ "haiku_only_POSSIBLE_DEEPSEEK_OMISSIONS": [],
+ "deepseek_only": []
+}

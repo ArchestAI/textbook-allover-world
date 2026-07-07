@@ -192,6 +192,12 @@ coverage, paraphrase 0.00, stitched-sentences 0.70 → threshold **0.75**). Hand
   verbatim-quote gate is *circular* (it validates against OCR output), so Tier-3 audits
   for OCR lanes must render-check quotes against the page image; realistic error classes:
   stylized-print dot confusions (ق→ف) and figure/map labels interleaved into the flow.
+  (f) **CJK (China, 2026-07-07):** whitespace tokenization silently breaks EVERY gate
+  built on it — three validator sites shared the bug (`_tokens()` now serves all three);
+  born-digital PEP PDFs can hide **private-use-area glyphs** (U+E797) inside
+  transliterated names — copy the exact bytes; and drafts cite the "PDF PAGE N" marker
+  instead of the printed page (offsets +5/+7 per book) — the prompt now demands printed
+  pages, and a locator sweep belongs in every CJK lane's consolidation.
 
 **Lesson:** when *two different models* both "fail" the same quote after many retries, suspect
 the validator, not the models. Diagnose by reading the raw source around the quote. Most such
@@ -281,7 +287,19 @@ viz/       index.html (reads data.js) · data.js (generated — never hand-edit)
 
 ## 10. Status & next (updated 2026-07-06)
 
-**Eight lanes. 1,162 events. Zero samples.** Egypt landed 2026-07-06 (162 events, 29
+**Nine lanes. 1,431 events. Zero samples.** China landed 2026-07-07 (269 events, 35
+units from 5 byte-verified ministry volumes) — the first full run of the §2
+jurisdiction-diversity rule: 23 modern units dual-extracted (deepseek + Haiku agents),
+coverage-diffs adjudicated by the Tier-3 fleet (~15 silent omissions restored,
+fabrications caught in both directions — see FIELD-NOTES 2026-07-07). Registry: **47
+keys** (+9: gandhi-non-cooperation, mexican-constitution-1917, korean-war ×3 countries,
+silk-road ×3 shores, alexander-conquests ×4, columbian-exchange, meiji-restoration,
+bandung-non-aligned, xinhai-1911 — fulfilling the Iranian-constitutional key's oldest
+pending partner). Themes: **38** (+4 promoted: unequal-treaty, rule-of-law,
+popular-sovereignty, ethnic-fusion; taught-the-world backfilled to 4 countries via
+tr-tulip-age). Validator: unified CJK tokenizer; prompt demands printed-page locators.
+
+Superseded status for reference — Eight lanes / 1,162 events (2026-07-06): Egypt landed 2026-07-06 (162 events, 29
 OCR'd units, every quote render-checked against page images — the first scan-only lane).
 The lane survived BOTH cheap providers dying mid-run (kimi suspended, deepseek 402):
 kept failed-drafts + Tier-3 quote-repair recovered 20/22 units, 2 were audit-drafted.

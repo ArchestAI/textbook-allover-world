@@ -1,0 +1,385 @@
+{
+ "events": [
+  {
+   "id": "cn-renaissance",
+   "country": "CN",
+   "subject": "world-history",
+   "title": {
+    "en": "The Renaissance",
+    "local": "文艺复兴"
+   },
+   "date": {
+    "start": 1300,
+    "end": 1600,
+    "precision": "century",
+    "display": "14–17世纪"
+   },
+   "location": [
+    "Florence, Italy",
+    "Europe"
+   ],
+   "actors": [
+    "Dante Alighieri",
+    "Petrarch",
+    "Boccaccio",
+    "Leonardo da Vinci",
+    "Michelangelo",
+    "Raphael",
+    "William Shakespeare"
+   ],
+   "summary_as_taught": "The Renaissance was a cultural movement in Europe from the 14th to 17th centuries that revived classical culture while actually creating a new culture for the emerging bourgeoisie. Its spiritual core was humanism—centering on humans rather than God, affirming human dignity and worth. Italian literary and artistic giants such as Dante, Petrarch, Boccaccio, Leonardo, Michelangelo, and Raphael broke with medieval rigid styles and celebrated worldly life and human emotion. The movement later spread across Europe, reaching Shakespeare in England.",
+   "quote": {
+    "text": "封建的中世纪的终结和现代资本主义纪元的开端，是以一位大人物为标志的。这位人物就是意大利人但丁，他是中世纪的最后一位诗人，同时又是新时代的最初一位诗人。",
+    "translation_en": "The end of the feudal Middle Ages and the beginning of the modern capitalist era were marked by a great figure. That figure was the Italian Dante, who was the last poet of the Middle Ages and the first poet of a new era.",
+    "locator": "p. 45"
+   },
+   "themes": [
+    "golden-age",
+    "knowledge-quest"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The textbook presents the Renaissance as a critical ideological liberation that paved the way for later bourgeois revolutions. It uses Marx's authoritative quotation about Dante to underscore the epochal shift. The focus is on cultural and intellectual achievements while omitting negative consequences such as colonial expansion or internal conflicts. The same lesson pairs this celebration with a harder-edged science story a few pages on: Copernicus's heliocentric treatise banned, Galileo sentenced to life imprisonment for confirming it — the church's resistance to reason continuing well past Dante's century.",
+   "alignment": {
+    "global_key": "renaissance"
+   },
+   "source": {
+    "title": "普通高中教科书 历史 必修 中外历史纲要（下） 人民教育出版社， 2019（pp. 51-62）",
+    "publisher": "人民教育出版社",
+    "year": 2019,
+    "grade": "高中必修",
+    "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec47ff37-71bf-4a88-b4da-f934d0cc40ea&catalogType=tchMaterial&subCatalog=tchMaterial",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "cn-enlightenment",
+   "country": "CN",
+   "subject": "world-history",
+   "title": {
+    "en": "The Enlightenment",
+    "local": "启蒙运动"
+   },
+   "date": {
+    "start": 1680,
+    "end": 1800,
+    "precision": "century",
+    "display": "17–18世纪"
+   },
+   "location": [
+    "France",
+    "Great Britain",
+    "Europe",
+    "North America"
+   ],
+   "actors": [
+    "Voltaire",
+    "Montesquieu",
+    "Jean-Jacques Rousseau",
+    "John Locke",
+    "Immanuel Kant",
+    "Adam Smith"
+   ],
+   "summary_as_taught": "Building on the Renaissance, Reformation, and scientific revolution, the Enlightenment was a movement that used reason and science to dispel ignorance, superstition, and despotism. 'Reason' was its spiritual core. France became its center, with thinkers like Montesquieu advocating separation of powers, Voltaire favoring enlightened monarchy, and Rousseau championing popular sovereignty. The Enlightenment provided the theoretical preparation and propaganda for bourgeois revolutions, directly inspiring the American War of Independence and the French Revolution, and also became a spiritual weapon for colonized and semi-colonized peoples striving for national independence.",
+   "quote": {
+    "text": "当人民被迫服从而服从时，他们做得对；但是，一旦人民可以打破自己身上的桎梏而打破它时，他们就做得更对。",
+    "translation_en": "When the people are forced to obey and do so, they do right; but once the people can break the yoke upon them and do break it, they do even more right.",
+    "locator": "p. 48"
+   },
+   "themes": [
+    "liberation",
+    "reform"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The textbook highly praises the Enlightenment as the ideological foundation of bourgeois revolutions, stressing its international impact, especially on anti-colonial movements. It also hints at limitations (via Engels's critique in the 'Exploration and Expansion' section) but overall presents it as a progressive force.",
+   "source": {
+    "title": "普通高中教科书 历史 必修 中外历史纲要（下） 人民教育出版社， 2019（pp. 51-62）",
+    "publisher": "人民教育出版社",
+    "year": 2019,
+    "grade": "高中必修",
+    "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec47ff37-71bf-4a88-b4da-f934d0cc40ea&catalogType=tchMaterial&subCatalog=tchMaterial",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "cn-reformation-luther-95-theses",
+   "country": "CN",
+   "subject": "world-history",
+   "title": {
+    "en": "The Reformation: Luther's Ninety-Five Theses",
+    "local": "宗教改革"
+   },
+   "date": {
+    "start": 1517,
+    "end": 1600,
+    "precision": "century",
+    "display": "16世纪（1517年起）"
+   },
+   "location": [
+    "Wittenberg, Germany",
+    "Switzerland",
+    "England",
+    "Europe"
+   ],
+   "actors": [
+    "Martin Luther",
+    "John Calvin"
+   ],
+   "summary_as_taught": "As the Renaissance eroded the Catholic Church's authority, people grew increasingly resentful of Rome's long exploitation. In 1517 the German theology professor Martin Luther, at Wittenberg University, wrote his famous Ninety-Five Theses denouncing the church's sale of indulgences, opening the Reformation. Luther taught that the soul's salvation rests on faith alone rather than elaborate ritual, that all stand equal before God, and that each nation should have its own independent, frugal church conducting worship in its own language — forming the Lutheran branch of Protestantism, followed soon after by Switzerland's Calvinism and England's state church. The textbook credits the Reformation with further liberating minds, spreading and developing humanism, aiding the growth of European capitalism, and helping form Europe's modern nation-states.",
+   "quote": {
+    "text": "1517年，德意志维登堡大学神学教授马丁·路德撰写了著名的《九十五条论纲》，痛斥教廷推销赎罪券的欺骗行为，拉开了宗教改革的序幕。",
+    "translation_en": "In 1517, Martin Luther, a professor of theology at Wittenberg University in Germany, wrote the famous Ninety-Five Theses, denouncing the church's fraudulent sale of indulgences, and opened the curtain on the Reformation.",
+    "locator": "p. 46"
+   },
+   "themes": [
+    "reform"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The unit's own introduction names the Renaissance, the Reformation, and the Enlightenment together as the three movements that 'liberated people's thought' — the Enlightenment event's own summary even calls the Reformation and modern science its direct antecedents — yet only Renaissance and Enlightenment had been drafted as events; this fills that gap. Unlike the Renaissance and Enlightenment, the chapter draws no line here to colonial or national-liberation movements; the emphasis stays on doctrine (faith alone, equality before God) and institutions (national, vernacular churches).",
+   "alignment": {
+    "global_key": "protestant-reformation"
+   },
+   "source": {
+    "title": "普通高中教科书 历史 必修 中外历史纲要（下） 人民教育出版社， 2019（pp. 51-62）",
+    "publisher": "人民教育出版社",
+    "year": 2019,
+    "grade": "高中必修",
+    "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec47ff37-71bf-4a88-b4da-f934d0cc40ea&catalogType=tchMaterial&subCatalog=tchMaterial",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "cn-british-revolution",
+   "country": "CN",
+   "subject": "world-history",
+   "title": {
+    "en": "The English Bourgeois Revolution and the Glorious Revolution",
+    "local": "英国资产阶级革命与光荣革命"
+   },
+   "date": {
+    "start": 1640,
+    "end": 1688,
+    "precision": "year",
+    "display": "1640–1688年"
+   },
+   "location": [
+    "England"
+   ],
+   "actors": [
+    "Oliver Cromwell",
+    "the English Parliament",
+    "Robert Walpole"
+   ],
+   "summary_as_taught": "In the 16th–17th centuries, the English bourgeoisie and new nobility challenged absolute monarchy through Parliament. The revolution began in 1640, leading to civil war, the execution of the king, a republic, military dictatorship, and the Restoration. In 1688 the Glorious Revolution consolidated the gains. The Bill of Rights (1689) and the Act of Settlement (1701) expanded Parliament's power and limited the monarchy, gradually establishing a constitutional monarchy. The cabinet system took shape in the 18th century, with the prime minister emerging as the effective head of government.",
+   "quote": {
+    "text": "18世纪20年代，在当时的多数党领袖、财政大臣沃波尔主持下，责任内阁制开始形成，沃波尔被后人认为是第一任首相，其住宅唐宁街10号成为历任首相官邸。",
+    "translation_en": "In the 1720s, under the leadership of Walpole — then the majority-party leader and Chancellor of the Exchequer — the system of responsible cabinet government began to take shape; Walpole is regarded by later generations as the first prime minister, and his residence at 10 Downing Street became the official residence of successive prime ministers.",
+    "locator": "p. 52"
+   },
+   "themes": [
+    "state-building"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The textbook emphasizes the repeated struggles and the ultimate establishment of constitutional monarchy as a durable model for bourgeois rule, anchored by the vivid detail that Walpole's Downing Street residence became every later prime minister's official address. The Glorious Revolution is presented positively as consolidating the revolution's achievements; a fuller reckoning with bourgeois democracy's limits (the 1832 Reform Act's still-tiny electorate) appears only in the lesson's closing exercises.",
+   "source": {
+    "title": "普通高中教科书 历史 必修 中外历史纲要（下） 人民教育出版社， 2019（pp. 51-62）",
+    "publisher": "人民教育出版社",
+    "year": 2019,
+    "grade": "高中必修",
+    "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec47ff37-71bf-4a88-b4da-f934d0cc40ea&catalogType=tchMaterial&subCatalog=tchMaterial",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "cn-american-revolution",
+   "country": "CN",
+   "subject": "world-history",
+   "title": {
+    "en": "The American Revolutionary War and the 1787 Constitution",
+    "local": "美国独立战争与1787年宪法"
+   },
+   "date": {
+    "start": 1775,
+    "end": 1787,
+    "precision": "year",
+    "display": "1775–1787年"
+   },
+   "location": [
+    "Thirteen Colonies of North America"
+   ],
+   "actors": [
+    "George Washington",
+    "Continental Congress"
+   ],
+   "summary_as_taught": "British restrictions and exploitation of the 13 North American colonies stirred strong discontent, and war broke out in 1775 with the skirmish at Lexington. The Declaration of Independence, issued on July 4, 1776, proclaimed popular sovereignty and declared independence; after hard fighting, Britain recognized U.S. independence in 1783. The Constitution of 1787 established the principle of separation of powers among the legislature, executive, and judiciary, and created a federal system — the first relatively complete bourgeois written constitution, though one that still acknowledged slavery and denied equal rights to women, Black people, and Native Americans.",
+   "quote": {
+    "text": "1776年7月4日，大陆会议发表《独立宣言》，阐述了人民主权思想，宣告北美殖民地脱离英国独立。",
+    "translation_en": "On July 4, 1776, the Continental Congress issued the Declaration of Independence, expounding the idea of popular sovereignty and proclaiming the North American colonies' independence from Britain.",
+    "locator": "p. 50"
+   },
+   "themes": [
+    "liberation",
+    "state-building"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The textbook classifies the American Revolution as both a national liberation movement and a bourgeois revolution. It affirms the Constitution's progressive significance while clearly pointing out its shortcomings (slavery, racial discrimination), reflecting a dialectical historical-materialist perspective.",
+   "source": {
+    "title": "普通高中教科书 历史 必修 中外历史纲要（下） 人民教育出版社， 2019（pp. 51-62）",
+    "publisher": "人民教育出版社",
+    "year": 2019,
+    "grade": "高中必修",
+    "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec47ff37-71bf-4a88-b4da-f934d0cc40ea&catalogType=tchMaterial&subCatalog=tchMaterial",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "cn-french-revolution",
+   "country": "CN",
+   "subject": "world-history",
+   "title": {
+    "en": "The French Revolution and the Napoleonic Empire",
+    "local": "法国大革命与拿破仑帝国"
+   },
+   "date": {
+    "start": 1789,
+    "end": 1815,
+    "precision": "year",
+    "display": "1789–1815年"
+   },
+   "location": [
+    "France"
+   ],
+   "actors": [
+    "Napoleon Bonaparte",
+    "Louis XVI",
+    "Constituent Assembly"
+   ],
+   "summary_as_taught": "Feudal absolutism in France blocked capitalist development, and the revolution erupted with the storming of the Bastille on July 14, 1789. The Constituent Assembly issued the Declaration of the Rights of Man and of the Citizen, enshrining human rights, liberty, equality, rule of law, popular sovereignty, and the protection of private property. Beset by counterrevolutionary forces at home and abroad, the revolution turned radical, and in 1799 Napoleon seized power in a coup and built first a military dictatorship, then an empire. Napoleon preserved the revolution's capitalist economic order even as he invaded other European countries, spreading its principles and making his Civil Code a model for many nations' law. The Napoleonic Empire fell in 1815.",
+   "quote": {
+    "text": "这场革命（法国大革命）的效果就是摧毁若干世纪以来绝对统治欧洲大部分人民的、通常被称为封建制的那些政治制度，代之以更一致、更简单、以人人地位平等为基础的社会政治秩序。",
+    "translation_en": "The effect of this revolution (the French Revolution) was to destroy those political institutions, commonly called feudal, which for centuries had absolutely ruled most of the peoples of Europe, and to replace them with a more consistent, simpler social political order based on the equality of all persons.",
+    "locator": "p. 51"
+   },
+   "themes": [
+    "state-building",
+    "popular-sovereignty"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The textbook gives the French Revolution the highest evaluation among all revolutions, emphasizing that it dealt a heavy blow to European feudalism and spread revolutionary principles across the continent. Napoleon's dictatorship and foreign wars are noted but do not diminish the overall positive assessment; Tocqueville's quotation is used to support the textbook's argument about the revolution's profound impact. Unlike the American Revolution taught two paragraphs earlier in this same lesson, this is framed throughout as an internal reckoning with homegrown absolutism rather than a fight against a foreign ruler — its rallying principle, like the American Declaration's, is popular sovereignty (人民主权).",
+   "alignment": {
+    "global_key": "french-revolution"
+   },
+   "source": {
+    "title": "普通高中教科书 历史 必修 中外历史纲要（下） 人民教育出版社， 2019（pp. 51-62）",
+    "publisher": "人民教育出版社",
+    "year": 2019,
+    "grade": "高中必修",
+    "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec47ff37-71bf-4a88-b4da-f934d0cc40ea&catalogType=tchMaterial&subCatalog=tchMaterial",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "cn-american-civil-war",
+   "country": "CN",
+   "subject": "world-history",
+   "title": {
+    "en": "The American Civil War (War of Secession)",
+    "local": "美国内战（南北战争）"
+   },
+   "date": {
+    "start": 1861,
+    "end": 1865,
+    "precision": "year",
+    "display": "1861–1865年"
+   },
+   "location": [
+    "United States"
+   ],
+   "actors": [
+    "Abraham Lincoln",
+    "the Federal Government",
+    "Southern secessionists"
+   ],
+   "summary_as_taught": "After independence, the United States saw growing tensions between North and South over tariffs, territorial expansion, and above all the slavery issue. The Civil War broke out in 1861. The Lincoln administration issued the Homestead Act and the Emancipation Proclamation, winning broad support and ultimately defeating the Southern secessionist forces. The war preserved national unity, basically solved the land problem for farmers, and legally recognized the civil rights of Black people, laying the foundation for America's subsequent rise and rapid development. However, Black people continued to face severe discrimination.",
+   "quote": {
+    "text": "自1863年1月1日起，凡当时仍在叛乱的任何一个州或地区，其境内所有奴隶都应永远获得自由。",
+    "translation_en": "On the first day of January, 1863, all slaves within any State or designated part of a State in rebellion against the United States shall be then, thenceforward, and forever free.",
+    "locator": "p. 53"
+   },
+   "themes": [
+    "unification",
+    "liberation"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The textbook frames the Civil War as a war to maintain national unity, similar to how China views its own unity struggles. It praises the Federal victory and its progressive consequences while also noting the continuing discrimination against Black people, reflecting historical materialism's attention to the gap between legal rights and actual social conditions.",
+   "source": {
+    "title": "普通高中教科书 历史 必修 中外历史纲要（下） 人民教育出版社， 2019（pp. 51-62）",
+    "publisher": "人民教育出版社",
+    "year": 2019,
+    "grade": "高中必修",
+    "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec47ff37-71bf-4a88-b4da-f934d0cc40ea&catalogType=tchMaterial&subCatalog=tchMaterial",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "cn-capitalism-expands-1861-1871",
+   "country": "CN",
+   "subject": "world-history",
+   "title": {
+    "en": "The Expansion of Capitalism: Russia, Italy, Germany, and Japan",
+    "local": "资本主义的扩展"
+   },
+   "date": {
+    "start": 1861,
+    "end": 1871,
+    "precision": "year",
+    "display": "1861–1871年"
+   },
+   "location": [
+    "Russia",
+    "Italy",
+    "Germany",
+    "Japan"
+   ],
+   "actors": [
+    "Russian Imperial government",
+    "Kingdom of Italy",
+    "Wilhelm I of Prussia",
+    "Otto von Bismarck",
+    "Meiji government of Japan"
+   ],
+   "summary_as_taught": "As capitalism's institutions spread beyond their first three homes, the textbook follows four different roads to the same shore. Facing an unprecedented crisis, Russia's tsarist government abolished serfdom in 1861 and layered on further top-down reforms — local self-government, a unified judiciary, universal conscription — that grew capitalism without ever touching the tsar's own absolute power. Italy and Germany, both fragmented for centuries, became nations through war: Italy through revolution and wars against foreign occupiers, forming a kingdom in 1861 and completing unification in 1870; Prussia's King Wilhelm I and his 'iron and blood' chancellor Bismarck defeated Denmark, Austria, and France in turn, and the German Empire was proclaimed in the Hall of Mirrors at Versailles in 1871. Japan, confronting the danger of becoming a semi-colony, overthrew the shogunate in 1868 in the Meiji Restoration, centralizing power, abolishing the old feudal ranks, and pursuing 'a rich country, a strong army' — though the textbook adds that the new constitution made the emperor sacred and all-powerful, that real power sat with oligarchs and the military, and that Japan itself soon turned to foreign aggression and expansion.",
+   "quote": {
+    "text": "1870年9月，普军打败法国军队，俘虏法国皇帝。普军长驱直入，进逼巴黎城下。1871年初，德意志帝国在法国凡尔赛宫镜厅宣布成立，威廉一世加冕为德意志帝国皇帝。",
+    "translation_en": "In September 1870, the Prussian army defeated the French army and captured the French emperor. The Prussian army drove straight in, pressing to the gates of Paris. In early 1871, the German Empire was proclaimed in the Hall of Mirrors at the Palace of Versailles in France, and Wilhelm I was crowned German Emperor.",
+    "locator": "p. 54"
+   },
+   "themes": [
+    "reform",
+    "unification"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter groups four countries under one banner, 'the expansion of capitalism,' but the four paths it describes are structurally different: Russia's is reform granted from above that leaves the tsar's own power untouched; Italy's and Germany's are wars of unification (tellingly, Italy's paragraph names no individual leader at all, while Germany's centers Bismarck's 'iron and blood' and closes on the Hall of Mirrors coronation scene); Japan's is a restoration whose gains the chapter immediately qualifies, noting a sacralized emperor, real power held by oligarchs and the military, and the militarism and foreign aggression that followed. Divergence-watch: this cautionary coda to Meiji is a natural point of comparison with Japan's own textbooks, which are expected to center the Restoration's modernizing achievements rather than its warning — Japan's own extracted lane already carries jp-meiji-reforms and jp-meiji-constitution, both currently unaligned, waiting for exactly this kind of partner.",
+   "source": {
+    "title": "普通高中教科书 历史 必修 中外历史纲要（下） 人民教育出版社， 2019（pp. 51-62）",
+    "publisher": "人民教育出版社",
+    "year": 2019,
+    "grade": "高中必修",
+    "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec47ff37-71bf-4a88-b4da-f934d0cc40ea&catalogType=tchMaterial&subCatalog=tchMaterial",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "also": [
+     "meiji-restoration"
+    ]
+   }
+  }
+ ]
+}

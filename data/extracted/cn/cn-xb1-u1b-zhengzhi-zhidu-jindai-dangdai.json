@@ -1,0 +1,346 @@
+{
+ "events": [
+  {
+   "id": "cn-republic-1912-provisional-constitution",
+   "country": "CN",
+   "subject": "national-history",
+   "title": {
+    "en": "1912: the Republic is founded and the Provisional Constitution guards against dictatorship",
+    "local": "中华民国成立与《中华民国临时约法》"
+   },
+   "date": {
+    "start": 1912,
+    "precision": "month",
+    "display": "1912年1月-3月"
+   },
+   "location": [
+    "Nanjing"
+   ],
+   "actors": [
+    "Sun Yat-sen (孙中山)",
+    "Yuan Shikai (袁世凯)",
+    "Provisional Senate (临时参议院)"
+   ],
+   "summary_as_taught": "On 1 January 1912, Sun Yat-sen took office in Nanjing as Provisional President, marking the birth of a republican government in China; the Qing emperor soon abdicated, and the new Republic adopted a five-colour flag, the solar calendar, and its own reign-year count. When Sun ceded the provisional presidency to Yuan Shikai, the Provisional Senate issued the Provisional Constitution to guard against Yuan's dictatorship, establishing separation of executive, legislative and judicial power and a cabinet system answerable to parliament. The textbook calls it China's first document with the character of a bourgeois-republican constitution, of progressive significance against autocratic monarchy.",
+   "quote": {
+    "text": "《中华民国临时约法》是中国历史上第一部具有资产阶级共和国宪法性质的重要文件，具有反对君主专制制度的进步意义。",
+    "translation_en": "The Provisional Constitution of the Republic of China was the first document in Chinese history with the character of a bourgeois-republican constitution, of progressive significance in opposing the system of autocratic monarchy.",
+    "locator": "p. 14"
+   },
+   "themes": [
+    "state-building"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Audit enriched the summary with the founding scene itself (Sun's inauguration, abdication, new flag/calendar) that the primary draft's narrower quote-driven summary had skipped, using detail an independent second draft also surfaced. Audit dropped the draft's 'liberation' tag: the chapter frames this as ending domestic autocratic monarchy, not throwing off a foreign ruler.",
+   "source": {
+    "title": "普通高中教科书 历史 选择性必修1 国家制度与社会治理，人民教育出版社，2019 (pp. 19-21)",
+    "publisher": "人民教育出版社",
+    "year": 2019,
+    "grade": "选择性必修1 (高二年级)",
+    "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=7786158e-01d7-4544-a358-5759664c78ea&catalogType=tchMaterial&subCatalog=tchMaterial",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "cn-yuan-shikai-dictatorship",
+   "country": "CN",
+   "subject": "national-history",
+   "title": {
+    "en": "Yuan Shikai's path to dictatorship: Song Jiaoren's murder, the throne, and its collapse",
+    "local": "袁世凯之路：刺宋、称帝与迅速败亡"
+   },
+   "date": {
+    "start": 1913,
+    "end": 1916,
+    "precision": "era",
+    "display": "1913-1916年"
+   },
+   "location": [
+    "Shanghai",
+    "Beijing"
+   ],
+   "actors": [
+    "Yuan Shikai (袁世凯)",
+    "Song Jiaoren (宋教仁)",
+    "Frank Goodnow (古德诺)",
+    "Peace Planning Society (筹安会)"
+   ],
+   "summary_as_taught": "After the Kuomintang won the most seats in parliament, Song Jiaoren, as leader of the majority party, stood to head a cabinet answerable to parliament — a direct threat to Yuan Shikai's dictatorial ambitions. In spring 1913 Song was assassinated at Shanghai railway station; the Kuomintang's 'Second Revolution' in response was quickly crushed, and party politics survived from then on in name only. Having monopolized power, Yuan moved next toward monarchy, aided by his American constitutional adviser Goodnow and the Peace Planning Society; in 1915 he accepted the throne, but nationwide opposition forced him to abandon it within months. After Yuan's death, no one in the Beiyang faction could reunite it, and its internal rivalries collapsed into warlord chaos.",
+   "quote": {
+    "text": "1915年，袁世凯接受“劝进”当上了皇帝。不久，在革命党人和各界人士的反对下，袁世凯被迫取消帝制。",
+    "translation_en": "In 1915, Yuan Shikai accepted the throne after being 'urged to ascend.' Soon after, opposed by revolutionaries and public figures from all walks of life, Yuan was forced to abolish the imperial system.",
+    "locator": "p. 15"
+   },
+   "themes": [
+    "power-hunger",
+    "thwarted-reform"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Merged on audit from two narrative beats the chapter tells back-to-back on the same page — Song's assassination (already in the primary draft) and Yuan's monarchy bid (added via coverage-diff: haiku-only candidate cn-yuan-restoration-1915, confirmed substantive against the source and written fresh with its own verbatim quote) — combined into one continuous arc to keep the unit's total event count within the validator's range while preserving both moments. The textbook frames Song's murder as exposing dictatorship's threat to parliamentary politics, and Yuan's throne and its swift collapse as personal ambition overreaching, with warlordism as the near-inevitable consequence once he removed himself as the Beiyang faction's only unifying figure.",
+   "source": {
+    "title": "普通高中教科书 历史 选择性必修1 国家制度与社会治理，人民教育出版社，2019 (pp. 19-21)",
+    "publisher": "人民教育出版社",
+    "year": 2019,
+    "grade": "选择性必修1 (高二年级)",
+    "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=7786158e-01d7-4544-a358-5759664c78ea&catalogType=tchMaterial&subCatalog=tchMaterial",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "cn-kmt-tutelage-1928-1948",
+   "country": "CN",
+   "subject": "national-history",
+   "title": {
+    "en": "1928-1948: KMT 'political tutelage' — the textbook calls it one-party dictatorship",
+    "local": "国民党的“训政”"
+   },
+   "date": {
+    "start": 1928,
+    "end": 1948,
+    "precision": "era",
+    "display": "1928-1948年（“训政”时期）"
+   },
+   "location": [
+    "China (Nanjing)"
+   ],
+   "actors": [
+    "Kuomintang (KMT/国民党)",
+    "Chiang Kai-shek (蒋介石)"
+   ],
+   "summary_as_taught": "After the KMT became China's new ruling party in 1928, it declared the period of military rule over and a period of 'political tutelage' (训政) begun. Under the KMT's own Outline of Tutelage, the party's National Congress exercised the people's political rights on their behalf, the party's Central Executive Committee held that authority between congresses, and all five branches of government were entrusted to the Nationalist government — an arrangement the textbook says betrayed Sun Yat-sen's founding principle that 'sovereignty resides in the people.' Tutelage was meant to last six years but was repeatedly extended until 1948, when the KMT finally convened a 'National Assembly' and installed Chiang Kai-shek and Li Zongren as president and vice-president — dressing dictatorship, the textbook says, in constitutional government's clothes. The textbook states plainly that KMT tutelage was, in fact, one-party dictatorship depriving the people of their rights.",
+   "quote": {
+    "text": "可见，国民党的所谓“训政”，就是剥夺人民权利的一党专政。",
+    "translation_en": "It can thus be seen that the KMT's so-called 'political tutelage' was in fact a one-party dictatorship that deprived the people of their rights.",
+    "locator": "p. 16"
+   },
+   "themes": [
+    "power-hunger"
+   ],
+   "themes_proposed": [
+    "sham-transition"
+   ],
+   "emphasis": 5,
+   "framing_notes": "Recording the framing precisely, as instructed: the textbook does not soften the KMT's own claim to be a transitional government preparing China for constitutional rule — it explicitly names the arrangement 一党专政 ('one-party dictatorship') that deprived the people of their rights, language this same textbook does not use for the CCP-led arrangements it discusses elsewhere in the unit (the Three-Thirds System is framed as democratic cooperation; the people's congress system as guaranteeing 'all power belongs to the people'). The 1948 'constitutional government' is treated as cosmetic, unable to prevent the KMT regime's ultimate collapse. Added via coverage-diff (haiku-only candidate cn-kmt-tutelage-1928-1948; confirmed as a substantive, chapter-taught passage and written fresh from the source text) — the primary draft omitted this entirely despite it being, in the second drafter's own words, 'one of the textbook's most critical passages about the Republican period.'",
+   "source": {
+    "title": "普通高中教科书 历史 选择性必修1 国家制度与社会治理，人民教育出版社，2019 (pp. 20-21)",
+    "publisher": "人民教育出版社",
+    "year": 2019,
+    "grade": "选择性必修1 (高二年级)",
+    "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=7786158e-01d7-4544-a358-5759664c78ea&catalogType=tchMaterial&subCatalog=tchMaterial",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "cn-ccp-soviet-republic-1931",
+   "country": "CN",
+   "subject": "national-history",
+   "title": {
+    "en": "1931: the Chinese Soviet Republic's provisional government, at Ruijin",
+    "local": "中华苏维埃共和国临时中央政府成立"
+   },
+   "date": {
+    "start": 1931,
+    "precision": "month",
+    "display": "1931年11月7-20日"
+   },
+   "location": [
+    "Ruijin, Jiangxi"
+   ],
+   "actors": [
+    "Chinese Communist Party (中国共产党)",
+    "Mao Zedong (毛泽东)"
+   ],
+   "summary_as_taught": "Amid the CCP's armed resistance to KMT one-party rule, rural revolutionary base areas multiplied — by summer 1930 more than a dozen existed across over ten provinces, each building its own soviet-style government. From 7 to 20 November 1931 the First National Congress of Chinese Soviets met at Ruijin, Jiangxi: it drew up a constitutional outline, passed land and labor laws, and proclaimed the Provisional Central Government of the Chinese Soviet Republic, whose power the outline vested in workers, peasants, Red Army soldiers, and all toiling people. Mao Zedong was elected chairman of both the Central Executive Committee and its people's commissariat. The textbook calls this an attempt to build a people's revolutionary government.",
+   "quote": {
+    "text": "1931 年11 月7 日至20 日，中华苏维埃第一次全国代表大会在江西瑞金召开。大会制定了宪法大纲，通过了土地法、劳动法等法令，宣布中华苏维埃共和国临时中央政府正式成立。",
+    "translation_en": "From 7 to 20 November 1931, the First National Congress of Chinese Soviets convened in Ruijin, Jiangxi. The Congress drew up a constitutional outline, passed laws including a Land Law and a Labor Law, and proclaimed the formal establishment of the Provisional Central Government of the Chinese Soviet Republic.",
+    "locator": "p. 16"
+   },
+   "themes": [
+    "state-building"
+   ],
+   "emphasis": 3,
+   "framing_notes": "Added via coverage-diff (haiku-only candidate cn-ccp-soviet-republic-1931; confirmed substantive and written fresh from the source). The chapter places this directly alongside the KMT's 1928 tutelage — same years, same page-space — as the CCP's own institutional experiment, framed as an attempt at people's revolutionary power in explicit contrast to the KMT arrangement the chapter has just called one-party dictatorship.",
+   "source": {
+    "title": "普通高中教科书 历史 选择性必修1 国家制度与社会治理，人民教育出版社，2019 (pp. 21-22)",
+    "publisher": "人民教育出版社",
+    "year": 2019,
+    "grade": "选择性必修1 (高二年级)",
+    "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=7786158e-01d7-4544-a358-5759664c78ea&catalogType=tchMaterial&subCatalog=tchMaterial",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "cn-three-thirds-system",
+   "country": "CN",
+   "subject": "national-history",
+   "title": {
+    "en": "The 'Three-Thirds System' in the Anti-Japanese Base Areas",
+    "local": "抗日根据地的“三三制”原则"
+   },
+   "date": {
+    "start": 1941,
+    "precision": "day",
+    "display": "1941年5月1日"
+   },
+   "location": [
+    "Shaan-Gan-Ning Border Region (陕甘宁边区)",
+    "Yan'an"
+   ],
+   "actors": [
+    "Chinese Communist Party (中国共产党)"
+   ],
+   "summary_as_taught": "To consolidate the anti-Japanese united front during severe wartime hardship, the CCP implemented the 'Three-Thirds System' in border-region government bodies, guaranteeing that Communists held only one-third of positions so that members of other parties and non-party figures could take part in the border region's representative and administrative work alongside them. The textbook presents this as democratic cooperation that strengthened the united front and the anti-Japanese democratic government it built.",
+   "quote": {
+    "text": "本党愿与各党各派及一切群众团体进行选举联盟，并在候选名单中确定共产党员只占三分之一，以便各党各派及无党无派人士均能参加边区民意机关之活动与边区行政之管理。",
+    "translation_en": "Our Party is willing to form an electoral alliance with all parties, groups, and mass organizations, and to set in the candidate lists that Communist Party members account for only one-third, so that members of all parties and groups, as well as those with no party affiliation, can take part in the border region's representative bodies and in the administration of the border region government.",
+    "locator": "p. 17"
+   },
+   "themes": [
+    "tolerance"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Taught as a model of democratic cooperation and united-front policy, emphasizing the Party's willingness to share power deliberately. Audit dropped the draft's 'unification' tag: the theme's registered meaning is fragmented polities becoming one nation, which does not describe a power-sharing quota within a coalition; 'tolerance' (protecting the different) is the better fit.",
+   "source": {
+    "title": "普通高中教科书 历史 选择性必修1 国家制度与社会治理，人民教育出版社，2019 (pp. 22-23)",
+    "publisher": "人民教育出版社",
+    "year": 2019,
+    "grade": "选择性必修1 (高二年级)",
+    "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=7786158e-01d7-4544-a358-5759664c78ea&catalogType=tchMaterial&subCatalog=tchMaterial",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "cn-1954-constitution",
+   "country": "CN",
+   "subject": "national-history",
+   "title": {
+    "en": "1949-1954: from the Common Programme to the People's Congress System",
+    "local": "从《共同纲领》到1954年宪法：人民代表大会制度的建立"
+   },
+   "date": {
+    "start": 1949,
+    "end": 1954,
+    "precision": "era",
+    "display": "1949-1954年"
+   },
+   "location": [
+    "Beijing"
+   ],
+   "actors": [
+    "Chinese People's Political Consultative Conference (中国人民政治协商会议)",
+    "First National People's Congress (第一届全国人民代表大会)",
+    "Mao Zedong (毛泽东)"
+   ],
+   "summary_as_taught": "On the eve of the PRC's founding, Mao Zedong's 'On the People's Democratic Dictatorship' declared that the bourgeois-republic path had failed in China and must give way to a people's republic resting on a worker-peasant alliance under working-class leadership. In September 1949 the first plenary session of the Chinese People's Political Consultative Conference passed the Common Programme, which functioned as a provisional constitution vesting state power in people's congresses and people's governments at every level. Five years later, the First National People's Congress adopted the 1954 Constitution, formally establishing the people's congress system as China's fundamental political system in the form of the nation's basic law. The textbook credits the system with advancing socialist democracy and law, but is candid that it was weakened after 1957 by the anti-rightist campaign's excesses and then further disrupted by the Cultural Revolution, before being restored and expanded by the 1982 Constitution.",
+   "quote": {
+    "text": "1954年9月，第一届全国人民代表大会第一次会议召开，通过了《中华人民共和国宪法》，以国家根本法的形式规定了我国实行人民代表大会制度，标志着人民代表大会制度正式建立起来。",
+    "translation_en": "In September 1954, the First Session of the First National People's Congress was convened and passed the Constitution of the People's Republic of China, which stipulated in the form of the fundamental law of the state that China practices the system of people's congresses, marking the formal establishment of the people's congress system.",
+    "locator": "p. 18"
+   },
+   "themes": [
+    "state-building"
+   ],
+   "emphasis": 5,
+   "framing_notes": "Merged on audit: the primary draft's 1954-Constitution event is expanded to include its own lead-in — the 1949 CPPCC/Common Programme step, added via coverage-diff (haiku-only candidate cn-prc-founded-1949, confirmed substantive against the source) — since the chapter narrates them as one continuous two-stage founding on a single page, and combining keeps the unit's event count within the validator's range. The chapter frames 1949-54 as the resolution of the institutional crisis running through modern Chinese history since 1912: each earlier attempt at a 'bourgeois republic' (the 1912 Constitution, Yuan's dictatorship, KMT tutelage) is presented as having failed or betrayed popular sovereignty, so the people's congress system is taught as the arrangement that finally makes it real. Audit also dropped the draft's redundant 'reform' tag for a founding constitutional act already covered by 'state-building.'",
+   "source": {
+    "title": "普通高中教科书 历史 选择性必修1 国家制度与社会治理，人民教育出版社，2019 (pp. 22-24)",
+    "publisher": "人民教育出版社",
+    "year": 2019,
+    "grade": "选择性必修1 (高二年级)",
+    "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=7786158e-01d7-4544-a358-5759664c78ea&catalogType=tchMaterial&subCatalog=tchMaterial",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "cn-shang-yang-reform",
+   "country": "CN",
+   "subject": "national-history",
+   "title": {
+    "en": "Shang Yang's Reforms (356–350 BCE)",
+    "local": "商鞅变法"
+   },
+   "date": {
+    "start": -356,
+    "end": -350,
+    "precision": "decade",
+    "display": "约公元前356—前350年"
+   },
+   "location": [
+    "Qin state (秦国)"
+   ],
+   "actors": [
+    "Shang Yang (商鞅)",
+    "Duke Xiao of Qin (秦孝公)"
+   ],
+   "summary_as_taught": "Shang Yang carried out the most thorough reforms of the Warring States period: abolishing the well-field system, rewarding farming and weaving, ending hereditary aristocratic privilege in favor of rewards for military merit, organizing households into mutually responsible groups, and establishing the county system. The textbook credits these measures with transforming Qin from a weak frontier state into a political and military power that overshadowed its rivals, laying the foundation for Qin's eventual unification.",
+   "quote": {
+    "text": "秦国废除井田制，奖励耕织，废除世卿世禄制，奖励军功，实行什伍连坐，建立县制等。这一系列措施打击了贵族特权，促进了封建政治、经济、军事的发展，使秦国从一个西部边陲弱国一跃成为虎视群雄的政治军事强国，为秦成就统一霸业奠定了基础。",
+    "translation_en": "The state of Qin abolished the well-field system, rewarded farming and weaving, abolished the hereditary system of aristocratic offices and stipends, rewarded military merit, organized households into mutually responsible groups, and established the county system. These measures struck at aristocratic privilege and advanced feudal political, economic, and military development, transforming Qin from a weak frontier state in the west into a political and military power that eyed the other states as its rivals, laying the foundation for Qin's eventual unification.",
+    "locator": "p. 22"
+   },
+   "themes": [
+    "reform",
+    "state-building"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Taught as the most thorough and successful reform in Chinese history, opening a lesson explicitly titled 'China's Successive Reforms,' whose own learning-focus box quotes the Book of Changes on 'change' as a Chinese tradition — of all the events in this unit, this is the one the textbook's own vocabulary most directly labels 'reform' (变法).",
+   "source": {
+    "title": "普通高中教科书 历史 选择性必修1 国家制度与社会治理，人民教育出版社，2019 (pp. 27-28)",
+    "publisher": "人民教育出版社",
+    "year": 2019,
+    "grade": "选择性必修1 (高二年级)",
+    "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=7786158e-01d7-4544-a358-5759664c78ea&catalogType=tchMaterial&subCatalog=tchMaterial",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "cn-1978-third-plenum",
+   "country": "CN",
+   "subject": "national-history",
+   "title": {
+    "en": "The Third Plenary Session of the 11th Central Committee (1978)",
+    "local": "中共十一届三中全会"
+   },
+   "date": {
+    "start": 1978,
+    "precision": "year",
+    "display": "1978年12月"
+   },
+   "location": [
+    "Beijing"
+   ],
+   "actors": [
+    "Deng Xiaoping (邓小平)",
+    "Chinese Communist Party (中国共产党)"
+   ],
+   "summary_as_taught": "The session decided to stop 'taking class struggle as the key link' and shifted the Party's focus to socialist modernization and reform and opening-up. The textbook presents this as the historic decision that launched China's rapid transformation, later calling reform and opening-up 'the key move' for realizing national rejuvenation.",
+   "quote": {
+    "text": "1978年12月，中共十一届三中全会召开，以邓小平为主要代表的中国共产党人决定停止“以阶级斗争为纲”的错误做法，作出把全党工作着重点转移到社会主义现代化建设上来、实行改革开放的历史性决策。",
+    "translation_en": "In December 1978, the Third Plenary Session of the 11th Central Committee of the CCP was held. The Chinese Communists, represented chiefly by Deng Xiaoping, decided to stop the erroneous practice of 'taking class struggle as the key link,' and made the historic decision to shift the whole Party's focus to socialist modernization and to carry out reform and opening-up.",
+    "locator": "p. 25"
+   },
+   "themes": [
+    "reform"
+   ],
+   "emphasis": 5,
+   "framing_notes": "Framed as the decisive turning point away from the Cultural Revolution's errors; the chapter calls reform and opening-up the 'key move' for national rejuvenation. Audit fixed the draft's locator (it cited p. 31; the quoted sentence is on p. 30) and dropped the draft's 'liberation' tag — the textbook frames this as the Party correcting its own prior domestic errors, not throwing off a foreign ruler.",
+   "source": {
+    "title": "普通高中教科书 历史 选择性必修1 国家制度与社会治理，人民教育出版社，2019 (pp. 30-33)",
+    "publisher": "人民教育出版社",
+    "year": 2019,
+    "grade": "选择性必修1 (高二年级)",
+    "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=7786158e-01d7-4544-a358-5759664c78ea&catalogType=tchMaterial&subCatalog=tchMaterial",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  }
+ ]
+}

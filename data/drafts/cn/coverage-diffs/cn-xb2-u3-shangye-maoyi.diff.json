@@ -1,0 +1,51 @@
+{
+ "unit": "cn-xb2-u3-shangye-maoyi",
+ "deepseek_file": "data/drafts/cn/cn-xb2-u3-shangye-maoyi.llm.json",
+ "haiku_file": "data/drafts/cn/cn-xb2-u3-shangye-maoyi.haiku.json",
+ "matched": [
+  {
+   "haiku": "cn-wto-accession-2001",
+   "deepseek": "cn-china-joins-wto",
+   "score": 1.35
+  }
+ ],
+ "haiku_only_POSSIBLE_DEEPSEEK_OMISSIONS": [
+  {
+   "id": "cn-silk-road-trade",
+   "year": -206,
+   "title": "Silk Road connects Asia, Europe, and North Africa"
+  },
+  {
+   "id": "cn-money-credit-contracts",
+   "year": -3000,
+   "title": "Currency, credit, and written contracts enable commerce"
+  },
+  {
+   "id": "cn-world-market-formation",
+   "year": 1500,
+   "title": "New routes and colonialism form the global market (15th–19th centuries)"
+  },
+  {
+   "id": "cn-1997-asian-financial-crisis",
+   "year": 1997,
+   "title": "1997 Asian Financial Crisis: speculative collapse and contagion"
+  }
+ ],
+ "deepseek_only": [
+  {
+   "id": "cn-song-dynasty-jiaozi",
+   "year": 960,
+   "title": "The world's first paper currency: Jiaozi of the Song Dynasty"
+  },
+  {
+   "id": "cn-ming-qing-merchant-groups",
+   "year": 1368,
+   "title": "The rise of regional merchant groups: Jin merchants and Hui merchants"
+  },
+  {
+   "id": "cn-dutch-east-india-company",
+   "year": 1602,
+   "title": "The Dutch East India Company: a model of colonial commerce"
+  }
+ ]
+}

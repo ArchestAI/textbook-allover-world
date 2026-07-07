@@ -1,0 +1,61 @@
+{
+ "unit": "cn-xb3-u3u4-renkou-qianxi-shanglu-maoyi",
+ "deepseek_file": "data/drafts/cn/cn-xb3-u3u4-renkou-qianxi-shanglu-maoyi.llm.json",
+ "haiku_file": "data/drafts/cn/cn-xb3-u3u4-renkou-qianxi-shanglu-maoyi.haiku.json",
+ "matched": [
+  {
+   "haiku": "cn-zhang-qian-western-regions",
+   "deepseek": "cn-silk-road-cultural-exchange",
+   "score": 0.55
+  }
+ ],
+ "haiku_only_POSSIBLE_DEEPSEEK_OMISSIONS": [
+  {
+   "id": "cn-silk-road-trade",
+   "year": -100,
+   "title": "The Silk Road: Chinese silk becomes the world's most coveted luxury"
+  },
+  {
+   "id": "cn-zheng-he-voyages",
+   "year": 1405,
+   "title": "Zheng He's voyages: the Ming fleet reaches across the Indian Ocean and beyond"
+  },
+  {
+   "id": "cn-coolies-americas",
+   "year": 1840,
+   "title": "Chinese coolies: indentured labor in the 19th-century Americas and Oceania"
+  },
+  {
+   "id": "cn-tea-trade-culture",
+   "year": 1600,
+   "title": "Tea as cultural ambassador: Chinese tea transforms global rituals from Russia to England"
+  }
+ ],
+ "deepseek_only": [
+  {
+   "id": "cn-indo-european-migrations",
+   "year": -2000,
+   "title": "Indo-European Migrations and Their Impact on Early Regional Cultures"
+  },
+  {
+   "id": "cn-eurasian-nomadic-migrations",
+   "year": 200,
+   "title": "Eurasian Nomadic Migrations (3rd–6th Century) and Regional Cultural Development"
+  },
+  {
+   "id": "cn-colonial-america-population-change",
+   "year": 1492,
+   "title": "Colonial Expansion and Changes in America's Ethnic Composition"
+  },
+  {
+   "id": "cn-chinese-coolies-america-oceania",
+   "year": 1850,
+   "title": "Chinese Coolies and the Development of the Americas and Oceania"
+  },
+  {
+   "id": "cn-refugees-modern-world",
+   "year": 1945,
+   "title": "The Plight of Refugees and International Relief Efforts"
+  }
+ ]
+}

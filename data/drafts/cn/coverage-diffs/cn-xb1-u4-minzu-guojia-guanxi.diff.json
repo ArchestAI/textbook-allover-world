@@ -1,0 +1,51 @@
+{
+ "unit": "cn-xb1-u4-minzu-guojia-guanxi",
+ "deepseek_file": "data/drafts/cn/cn-xb1-u4-minzu-guojia-guanxi.llm.json",
+ "haiku_file": "data/drafts/cn/cn-xb1-u4-minzu-guojia-guanxi.haiku.json",
+ "matched": [
+  {
+   "haiku": "cn-1947-inner-mongolia-autonomy",
+   "deepseek": "cn-pomegranate-seeds-ethnic-unity",
+   "score": 0.43
+  },
+  {
+   "haiku": "cn-1648-westphalia-international-law",
+   "deepseek": "cn-westphalia-1648-international-law",
+   "score": 0.91
+  }
+ ],
+ "haiku_only_POSSIBLE_DEEPSEEK_OMISSIONS": [
+  {
+   "id": "cn-tang-heaven-khan",
+   "year": 629,
+   "title": "Tang Dynasty: Northwest frontier peoples call Tang Taizong 'Heavenly Khan'"
+  },
+  {
+   "id": "cn-yuan-unified-multiethnic",
+   "year": 1271,
+   "title": "1271: Kublai Khan's Yuan Dynasty completes nationwide unification, ending the Song-Liao-Xia-Jin-Tibet division"
+  },
+  {
+   "id": "cn-qing-nerchinsk-treaty-1689",
+   "year": 1689,
+   "title": "1689: First border treaty—China and Russia sign the Treaty of Nerchinsk"
+  }
+ ],
+ "deepseek_only": [
+  {
+   "id": "cn-yanran-shan-inscription-89",
+   "year": 89,
+   "title": "The Yanran Mountain Inscription: Dou Xian’s defeat of the Northern Xiongnu"
+  },
+  {
+   "id": "cn-tang-heavenly-khan-fusion",
+   "year": 618,
+   "title": "The Tang as 'Heavenly Khan' and unprecedented ethnic fusion"
+  },
+  {
+   "id": "cn-new-china-clean-house-diplomacy",
+   "year": 1949,
+   "title": "New China 'cleans the house' and founds independent diplomacy"
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "unit": "cn-xb2-u1-shiwu-shengchan",
+ "deepseek_file": "data/drafts/cn/cn-xb2-u1-shiwu-shengchan.llm.json",
+ "haiku_file": "data/drafts/cn/cn-xb2-u1-shiwu-shengchan.haiku.json",
+ "matched": [],
+ "haiku_only_POSSIBLE_DEEPSEEK_OMISSIONS": [
+  {
+   "id": "cn-agriculture-origin-neolithic",
+   "year": -10000,
+   "title": "10,000 years ago: Agricultural revolution—humans transition from foraging to farming"
+  },
+  {
+   "id": "cn-gender-division-agriculture",
+   "year": -10000,
+   "title": "With agriculture came gender hierarchy—women's productive role diminished"
+  },
+  {
+   "id": "cn-new-world-crops-eurasia-africa",
+   "year": 1492,
+   "title": "15th-16th centuries: American crops (maize, potato, sweet potato) transform Eurasia and Africa"
+  },
+  {
+   "id": "cn-20c-farm-mechanization",
+   "year": 1900,
+   "title": "20th century: Agricultural mechanization and hybrid breeding increase yields 3-10 fold"
+  },
+  {
+   "id": "cn-global-food-security-challenge",
+   "year": 2000,
+   "title": "21st century: Over 1 billion people face hunger despite agricultural abundance"
+  }
+ ],
+ "deepseek_only": [
+  {
+   "id": "cn-hemudu-rice-origin",
+   "year": -5000,
+   "title": "Earliest Rice Cultivation: Hemudu Site"
+  },
+  {
+   "id": "cn-ancient-agriculture-system",
+   "year": -475,
+   "title": "Formation of Intensive Farming in Ancient China"
+  },
+  {
+   "id": "cn-chen-zhenlong-sweet-potato",
+   "year": 1582,
+   "title": "Chen Zhenlong Introduces Sweet Potato from Luzon"
+  },
+  {
+   "id": "cn-yuan-longping-hybrid-rice",
+   "year": 2014,
+   "title": "Yuan Longping and Super Hybrid Rice Break World Record"
+  },
+  {
+   "id": "cn-food-security-achievement",
+   "year": 2005,
+   "title": "China Feeds 22% of World Population with 7% of Arable Land"
+  }
+ ]
+}

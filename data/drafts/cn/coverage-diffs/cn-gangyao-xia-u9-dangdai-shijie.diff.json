@@ -1,0 +1,56 @@
+{
+ "unit": "cn-gangyao-xia-u9-dangdai-shijie",
+ "deepseek_file": "data/drafts/cn/cn-gangyao-xia-u9-dangdai-shijie.llm.json",
+ "haiku_file": "data/drafts/cn/cn-gangyao-xia-u9-dangdai-shijie.haiku.json",
+ "matched": [
+  {
+   "haiku": "cn-u9-cold-war-end",
+   "deepseek": "cn-peace-development-era-theme",
+   "score": 0.35
+  },
+  {
+   "haiku": "cn-u9-9-11-war-on-terror",
+   "deepseek": "cn-social-informatization-culture-diversity",
+   "score": 0.35
+  },
+  {
+   "haiku": "cn-u9-belt-and-road",
+   "deepseek": "cn-community-shared-future",
+   "score": 0.35
+  }
+ ],
+ "haiku_only_POSSIBLE_DEEPSEEK_OMISSIONS": [
+  {
+   "id": "cn-u9-european-union",
+   "year": 1993,
+   "title": "European Union: integration and global power"
+  },
+  {
+   "id": "cn-u9-wto-china",
+   "year": 2001,
+   "title": "China joins the World Trade Organization"
+  },
+  {
+   "id": "cn-u9-paris-agreement",
+   "year": 2015,
+   "title": "Paris Agreement on climate change"
+  }
+ ],
+ "deepseek_only": [
+  {
+   "id": "cn-post-cold-war-multipolarization",
+   "year": 1991,
+   "title": "World Multipolarization after the Cold War"
+  },
+  {
+   "id": "cn-economic-globalization",
+   "year": 1995,
+   "title": "Acceleration of Economic Globalization"
+  },
+  {
+   "id": "cn-global-challenges",
+   "year": 2008,
+   "title": "Challenges Facing Human Development"
+  }
+ ]
+}

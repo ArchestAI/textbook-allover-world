@@ -1,0 +1,51 @@
+{
+ "unit": "cn-gangyao-shang-u9-prc-chengli-shehuizhuyi",
+ "deepseek_file": "data/drafts/cn/cn-gangyao-shang-u9-prc-chengli-shehuizhuyi.llm.json",
+ "haiku_file": "data/drafts/cn/cn-gangyao-shang-u9-prc-chengli-shehuizhuyi.haiku.json",
+ "matched": [
+  {
+   "haiku": "cn-u9-prc-founding-1949",
+   "deepseek": "cn-founding-prc",
+   "score": 0.95
+  },
+  {
+   "haiku": "cn-u9-korean-war-entry-1950",
+   "deepseek": "cn-korean-war",
+   "score": 0.53
+  },
+  {
+   "haiku": "cn-u9-cultural-revolution-1966-1976",
+   "deepseek": "cn-cultural-revolution",
+   "score": 0.43
+  }
+ ],
+ "haiku_only_POSSIBLE_DEEPSEEK_OMISSIONS": [
+  {
+   "id": "cn-u9-socialist-transformation-1953-1956",
+   "year": 1950,
+   "title": "The transition to socialism: land reform and socialization of agriculture, handicraft, and commerce"
+  },
+  {
+   "id": "cn-u9-socialist-construction-achievements",
+   "year": 1950,
+   "title": "Building an independent industrial system: atomic bombs, hydrogen bombs, and satellites"
+  }
+ ],
+ "deepseek_only": [
+  {
+   "id": "cn-five-principles-bandung",
+   "year": 1953,
+   "title": "Five Principles of Peaceful Coexistence and the Bandung Conference"
+  },
+  {
+   "id": "cn-socialist-system",
+   "year": 1953,
+   "title": "Establishment of the Socialist System and the 1954 Constitution"
+  },
+  {
+   "id": "cn-great-leap-adjustment",
+   "year": 1958,
+   "title": "The Great Leap Forward and Economic Adjustment"
+  }
+ ]
+}

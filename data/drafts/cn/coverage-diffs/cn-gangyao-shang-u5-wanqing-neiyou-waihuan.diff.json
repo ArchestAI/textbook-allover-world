@@ -1,0 +1,46 @@
+{
+ "unit": "cn-gangyao-shang-u5-wanqing-neiyou-waihuan",
+ "deepseek_file": "data/drafts/cn/cn-gangyao-shang-u5-wanqing-neiyou-waihuan.llm.json",
+ "haiku_file": "data/drafts/cn/cn-gangyao-shang-u5-wanqing-neiyou-waihuan.haiku.json",
+ "matched": [
+  {
+   "haiku": "cn-first-opium-war",
+   "deepseek": "cn-humen-opium-war",
+   "score": 0.52
+  },
+  {
+   "haiku": "cn-taiping-heavenly-kingdom",
+   "deepseek": "cn-taiping-rebellion",
+   "score": 0.72
+  },
+  {
+   "haiku": "cn-yangwu-movement",
+   "deepseek": "cn-self-strengthening-movement",
+   "score": 0.78
+  },
+  {
+   "haiku": "cn-sino-japanese-war-1894",
+   "deepseek": "cn-sino-japanese-war-1894",
+   "score": 0.57
+  },
+  {
+   "haiku": "cn-boxer-rebellion-eight-power-invasion",
+   "deepseek": "cn-boxer-protocol",
+   "score": 0.66
+  }
+ ],
+ "haiku_only_POSSIBLE_DEEPSEEK_OMISSIONS": [
+  {
+   "id": "cn-second-opium-war",
+   "year": 1856,
+   "title": "The Second Opium War and the collapse of the unequal treaty system"
+  }
+ ],
+ "deepseek_only": [
+  {
+   "id": "cn-hundred-days-reform",
+   "year": 1898,
+   "title": "The Hundred Days' Reform (Wuxu Reform)"
+  }
+ ]
+}

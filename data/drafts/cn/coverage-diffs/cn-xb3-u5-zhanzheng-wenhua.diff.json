@@ -1,0 +1,46 @@
+{
+ "unit": "cn-xb3-u5-zhanzheng-wenhua",
+ "deepseek_file": "data/drafts/cn/cn-xb3-u5-zhanzheng-wenhua.llm.json",
+ "haiku_file": "data/drafts/cn/cn-xb3-u5-zhanzheng-wenhua.haiku.json",
+ "matched": [
+  {
+   "haiku": "cn-alexander-hellenistic-age",
+   "deepseek": "cn-alexander-hellenistic",
+   "score": 1.02
+  },
+  {
+   "haiku": "cn-mongol-western-expeditions",
+   "deepseek": "cn-mongol-west",
+   "score": 1.35
+  },
+  {
+   "haiku": "cn-american-independence-culture",
+   "deepseek": "cn-american-culture",
+   "score": 0.85
+  },
+  {
+   "haiku": "cn-napoleonic-wars-european-culture",
+   "deepseek": "cn-napoleonic-reconstruction",
+   "score": 1.0
+  },
+  {
+   "haiku": "cn-wwi-colonial-awakening",
+   "deepseek": "cn-wwi-awakening",
+   "score": 1.21
+  }
+ ],
+ "haiku_only_POSSIBLE_DEEPSEEK_OMISSIONS": [
+  {
+   "id": "cn-wwii-colonial-system-collapse",
+   "year": 1941,
+   "title": "World War II and collapse of the world colonial system"
+  }
+ ],
+ "deepseek_only": [
+  {
+   "id": "cn-postwar-culture",
+   "year": 1945,
+   "title": "Cultural Development of Emerging Nation-States after WWII"
+  }
+ ]
+}

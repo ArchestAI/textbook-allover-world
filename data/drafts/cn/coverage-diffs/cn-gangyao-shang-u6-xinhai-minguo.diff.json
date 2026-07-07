@@ -1,0 +1,40 @@
+{
+ "unit": "cn-gangyao-shang-u6-xinhai-minguo",
+ "deepseek_file": "data/drafts/cn/cn-gangyao-shang-u6-xinhai-minguo.llm.json",
+ "haiku_file": "data/drafts/cn/cn-gangyao-shang-u6-xinhai-minguo.haiku.json",
+ "matched": [
+  {
+   "haiku": "cn-1911-wuchang-uprising",
+   "deepseek": "cn-huanghuagang-uprising",
+   "score": 0.44
+  },
+  {
+   "haiku": "cn-republic-proclaimed",
+   "deepseek": "cn-xinhai-revolution",
+   "score": 0.52
+  },
+  {
+   "haiku": "cn-provisional-constitution",
+   "deepseek": "cn-early-republic-economy",
+   "score": 0.44
+  },
+  {
+   "haiku": "cn-yuan-shikai-empire",
+   "deepseek": "cn-warlord-era",
+   "score": 0.35
+  },
+  {
+   "haiku": "cn-new-culture-movement",
+   "deepseek": "cn-new-culture-movement",
+   "score": 0.92
+  }
+ ],
+ "haiku_only_POSSIBLE_DEEPSEEK_OMISSIONS": [],
+ "deepseek_only": [
+  {
+   "id": "cn-yuan-shikai-monarchy",
+   "year": 1913,
+   "title": "Yuan Shikai's Monarchical Attempt and the National Protection War"
+  }
+ ]
+}

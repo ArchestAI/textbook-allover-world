@@ -1,0 +1,46 @@
+{
+ "unit": "cn-gangyao-shang-u8-kangri-jiefang-zhanzheng",
+ "deepseek_file": "data/drafts/cn/cn-gangyao-shang-u8-kangri-jiefang-zhanzheng.llm.json",
+ "haiku_file": "data/drafts/cn/cn-gangyao-shang-u8-kangri-jiefang-zhanzheng.haiku.json",
+ "matched": [
+  {
+   "haiku": "cn-u8-mukden-incident-1931",
+   "deepseek": "cn-918-incident",
+   "score": 0.6
+  },
+  {
+   "haiku": "cn-u8-xian-incident-1936",
+   "deepseek": "cn-xi-an-incident",
+   "score": 0.54
+  },
+  {
+   "haiku": "cn-u8-marco-polo-bridge-1937",
+   "deepseek": "cn-marco-polo-bridge-incident",
+   "score": 0.75
+  },
+  {
+   "haiku": "cn-u8-nanjing-massacre-1937",
+   "deepseek": "cn-nanking-massacre",
+   "score": 0.68
+  },
+  {
+   "haiku": "cn-u8-victory-september-1945",
+   "deepseek": "cn-victory-over-japan",
+   "score": 0.64
+  }
+ ],
+ "haiku_only_POSSIBLE_DEEPSEEK_OMISSIONS": [
+  {
+   "id": "cn-u8-east-asian-main-battleground",
+   "year": 1937,
+   "title": "China's war was the Eastern main battleground of World Anti-Fascist War"
+  }
+ ],
+ "deepseek_only": [
+  {
+   "id": "cn-crossing-yangtze-campaign",
+   "year": 1949,
+   "title": "The Crossing-the-Yangtze Campaign and the Fall of Nanjing"
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "unit": "cn-xb3-u1-zhonghua-wenhua",
+ "deepseek_file": "data/drafts/cn/cn-xb3-u1-zhonghua-wenhua.llm.json",
+ "haiku_file": "data/drafts/cn/cn-xb3-u1-zhonghua-wenhua.haiku.json",
+ "matched": [],
+ "haiku_only_POSSIBLE_DEEPSEEK_OMISSIONS": [
+  {
+   "id": "cn-confucius-spring-autumn",
+   "year": -551,
+   "title": "Confucius: ren (humaneness) and the foundation of Chinese ethics"
+  },
+  {
+   "id": "cn-warring-states-hundred-schools",
+   "year": -475,
+   "title": "Hundred Schools of Thought: Warring States philosophy competing and flourishing"
+  },
+  {
+   "id": "cn-buddhism-sinicization",
+   "year": 100,
+   "title": "Buddhism arrives from India and becomes Chinese: the sinicization of a foreign faith"
+  },
+  {
+   "id": "cn-western-learning-qing",
+   "year": 1580,
+   "title": "Western learning enters the Qing: Matteo Ricci and the openness of early encounter"
+  },
+  {
+   "id": "cn-new-culture-marxism",
+   "year": 1915,
+   "title": "New Culture Movement and the transmission of Marxism to China: science and democracy meet revolution"
+  }
+ ],
+ "deepseek_only": [
+  {
+   "id": "cn-civilization-founding",
+   "year": -2070,
+   "title": "Foundation of Chinese civilization and establishment of Confucian orthodoxy"
+  },
+  {
+   "id": "cn-buddhism-sinicization",
+   "year": 1,
+   "title": "The introduction and sinicization of Buddhism"
+  },
+  {
+   "id": "cn-four-inventions",
+   "year": 701,
+   "title": "The four great inventions and their global impact"
+  },
+  {
+   "id": "cn-east-asian-fluence",
+   "year": -400,
+   "title": "Chinese cultural influence on East Asia"
+  },
+  {
+   "id": "cn-modern-transformation",
+   "year": 1840,
+   "title": "Modern transformation: from Western learning to Marxism"
+  }
+ ]
+}

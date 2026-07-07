@@ -1,0 +1,279 @@
+{
+ "events": [
+  {
+   "id": "cn-wen-yi-lun-wu-youxing",
+   "country": "CN",
+   "subject": "national-history",
+   "title": {
+    "en": "Wu Youxing Writes the Treatise on Epidemic Warm Diseases",
+    "local": "吴有性著《温疫论》"
+   },
+   "date": {
+    "start": 1640,
+    "precision": "decade",
+    "display": "c. 1640s (late Ming–early Qing)"
+   },
+   "location": ["Jiangsu Wu County (Suzhou area); also Beijing, Hebei, Shandong, Zhejiang"],
+   "actors": ["Wu Youxing (physician)", "plague victims in the northern provinces"],
+   "summary_as_taught": "The chapter opens with the human devastation of plague during the Ming–Qing transition, quoting that in Wu Youxing's hometown not one family survived. Moved to anguish, Wu abandoned the civil-service examinations and turned to medicine, producing the masterpiece Treatise on Epidemic Warm Diseases. He proposed the new theory that 'pestilential qi' causes infectious disease — a concept the textbook frames as closer to modern understanding and advanced for its era in the world.",
+   "quote": {
+    "text": "一巷百余家，无一家仅免；一门数十口，无一口仅存",
+    "translation_en": "In one lane of over a hundred families, not one family was spared; in one household of several dozen people, not a single person survived.",
+    "locator": "p. 82"
+   },
+   "themes": ["knowledge-quest"],
+   "themes_proposed": ["healers-calling"],
+   "emphasis": 5,
+   "framing_notes": "The chapter chooses to begin not with ancient theory but with a visceral scene of total loss, then a scholar's personal conversion from Confucian orthodoxy to medical practice. The text explicitly stresses the globally advanced nature of Wu's theory for his era. Placed at the opening to establish that Chinese medicine responded to epidemic disaster with empirically grounded innovation.",
+   "source": {
+    "title": "普通高中教科书 历史 选择性必修2 经济与社会生活（p. 82）",
+    "publisher": "人民教育出版社",
+    "year": 2019,
+    "grade": "选择性必修2",
+    "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=183e709c-5a7f-44b9-a633-51eb0cd81f0b&catalogType=tchMaterial&subCatalog=tchMaterial",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "cn-variolation-smallpox",
+   "country": "CN",
+   "subject": "national-history",
+   "title": {
+    "en": "Variolation: China's Smallpox Inoculation, Later Carried to Europe",
+    "local": "人痘接种法"
+   },
+   "date": {
+    "start": 1500,
+    "precision": "era",
+    "display": "widely used by the mid-Ming dynasty; later spread to Europe"
+   },
+   "location": ["China", "Europe"],
+   "actors": ["Chinese physicians"],
+   "summary_as_taught": "Among the ancient methods of fighting epidemic disease, the chapter credits Chinese physicians with inventing variolation against smallpox — inoculating people with matter from smallpox scabs to induce protective immunity. The technique was already in wide use by the mid-Ming dynasty, and later spread to Europe. The very next lines turn to the different method that would supersede it: in the late 18th century, the British physician Jenner invented cowpox vaccination, sharply lowering smallpox's incidence.",
+   "quote": {
+    "text": "中国古人为了防治天花，发明了人痘接种。人痘接种法在明朝中期已经广泛使用，后来传到欧洲。",
+    "translation_en": "To prevent and treat smallpox, the ancient Chinese invented variolation [inoculation with smallpox matter]. The variolation method was already in wide use by the mid-Ming dynasty, and later spread to Europe.",
+    "locator": "p. 83"
+   },
+   "themes": ["taught-the-world"],
+   "emphasis": 3,
+   "framing_notes": "The chapter's own wording claims only that variolation 'spread to Europe' (传到欧洲) — it does not explicitly credit it as the source of Jenner's later cowpox method, which the very next sentence introduces as a separate 'advance of modern medicine.' Divergence-watch: Turkey's Tarih 11 makes a closely parallel claim for the Ottoman Empire — Lady Montagu's 1718 letter cites smallpox inoculation practiced in Istanbul 'before Europe' (see tr-tulip-age in this project's TR lane) — two textbooks, two civilizations, each proud of having inoculated before Jenner.",
+   "source": {
+    "title": "普通高中教科书 历史 选择性必修2 经济与社会生活（p. 83）",
+    "publisher": "人民教育出版社",
+    "year": 2019,
+    "grade": "选择性必修2",
+    "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=183e709c-5a7f-44b9-a633-51eb0cd81f0b&catalogType=tchMaterial&subCatalog=tchMaterial",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "cn-hua-tuo-anesthesia",
+   "country": "CN",
+   "subject": "national-history",
+   "title": {
+    "en": "Hua Tuo: Anesthesia and Surgery in the Eastern Han",
+    "local": "华佗：麻沸散与外科手术"
+   },
+   "date": {
+    "start": 150,
+    "end": 220,
+    "precision": "era",
+    "display": "late Eastern Han (2nd–3rd century CE)"
+   },
+   "location": ["China"],
+   "actors": ["Hua Tuo (华佗)", "Zhang Zhongjing (张仲景)", "Sun Simiao (孙思邈)"],
+   "summary_as_taught": "In its roll call of Chinese medicine's theoretical and clinical achievements, the chapter names Hua Tuo, a master surgeon of the late Eastern Han who created the anesthetic compound 'mafeisan' and the Five-Animal exercises for preserving health. In the same breath it names Zhang Zhongjing, who turned to medicine after typhoid killed much of his clan and wrote the foundational Treatise on Cold Damage Disorders, and the Tang-dynasty Sun Simiao, honored by later generations as the 'King of Medicine' for his clinical encyclopedia, the Thousand Gold Prescriptions.",
+   "quote": {
+    "text": "东汉晚期，名医华佗精通外科手术，创制了麻醉药“麻沸散”以及健身方法“五禽戏”。",
+    "translation_en": "In the late Eastern Han, the famous physician Hua Tuo mastered surgery, and created both the anesthetic 'mafeisan' and the health-preserving exercises known as the 'Five-Animal Play.'",
+    "locator": "p. 84"
+   },
+   "themes": ["knowledge-quest"],
+   "emphasis": 3,
+   "framing_notes": "The textbook bundles three physicians from two different dynasties (Han, Han, Tang) into one continuous paragraph as if listing a single unbroken lineage of medical greatness; it gives Hua Tuo and Zhang Zhongjing one sentence each and no dates, letting the honorific 'King of Medicine' for Sun Simiao carry the emotional weight of the whole passage. This whole achievements section — the chapter's proudest catalogue of named Chinese medical figures — was entirely absent from the primary draft; added here via coverage-diff adjudication. Lesson 14 later closes (p. 87) with an uncommented side-by-side comparison exercise pairing the Hippocratic Oath with Sun Simiao's own ethics text 'On the Absolute Sincerity of Great Physicians' (大医精诚, which vows to treat rich and poor, 'Chinese and foreign,' all alike) — missed by both drafts and not separately recorded here for lack of a free event slot, but worth a coordinator's look: it is the chapter's clearest built-in same-spirit, cross-civilization comparison.",
+   "source": {
+    "title": "普通高中教科书 历史 选择性必修2 经济与社会生活（p. 84）",
+    "publisher": "人民教育出版社",
+    "year": 2019,
+    "grade": "选择性必修2",
+    "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=183e709c-5a7f-44b9-a633-51eb0cd81f0b&catalogType=tchMaterial&subCatalog=tchMaterial",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "cn-artemisinin-tu-youyou",
+   "country": "CN",
+   "subject": "national-history",
+   "title": {
+    "en": "Tu Youyou Isolates Artemisinin and Wins the Nobel Prize",
+    "local": "屠呦呦分离青蒿素与获诺贝尔奖"
+   },
+   "date": {
+    "start": 2015,
+    "precision": "year",
+    "display": "2015 (Nobel Prize)"
+   },
+   "location": ["China (national research)", "global malaria-endemic regions"],
+   "actors": ["Tu Youyou and her research team", "Ge Hong (4th-century historical inspiration)"],
+   "summary_as_taught": "In the textbook's account of post-1949 medicine, Tu Youyou's team is presented as the culmination of a thousand-year thread: inspired by Ge Hong's fourth-century text on emergency remedies, they isolated artemisinin, which has played a huge role in humanity's fight against malaria. The 2015 Nobel Prize in Physiology or Medicine is treated as international confirmation that Chinese medical wisdom, updated through modern science, can save millions of lives worldwide — and the chapter adds that Chinese medicine has been flourishing and 'going global' ever since.",
+   "quote": {
+    "text": "屠呦呦等专家组成的研究团队，受到葛洪的《肘后备急方》中关于青蒿抗疟记载的启发，从青蒿中分离出能够有效抵抗疟疾的青蒿素，对人类防治疟疾发挥了巨大作用。2015 年，屠呦呦获得诺贝尔生理学或医学奖。",
+    "translation_en": "A research team composed of experts including Tu Youyou, inspired by Ge Hong's Emergency Formulas Handy at the Elbow and its record of qinghao treating malaria, isolated from qinghao the artemisinin that can effectively resist malaria, playing a huge role for humanity in the prevention and treatment of malaria. In 2015, Tu Youyou was awarded the Nobel Prize in Physiology or Medicine.",
+    "locator": "p. 85"
+   },
+   "themes": ["knowledge-quest", "taught-the-world"],
+   "emphasis": 5,
+   "framing_notes": "The narrative deliberately bridges ancient and modern — Ge Hong's classical prescription is read as a direct ancestor of the Nobel-winning discovery. The chapter frames this as a triumph of the PRC's science system under the policy of integrating Chinese and Western medicine, and explicitly claims a benefit to 'humanity' and a turn toward 'the world' (走向世界) — the clearest taught-the-world claim in this unit, more explicit than the variolation passage two pages earlier.",
+   "source": {
+    "title": "普通高中教科书 历史 选择性必修2 经济与社会生活（p. 85）",
+    "publisher": "人民教育出版社",
+    "year": 2019,
+    "grade": "选择性必修2",
+    "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=183e709c-5a7f-44b9-a633-51eb0cd81f0b&catalogType=tchMaterial&subCatalog=tchMaterial",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "cn-northeast-plague-wu-liande",
+   "country": "CN",
+   "subject": "national-history",
+   "title": {
+    "en": "The Northeast Plague and the 1911 Shenyang International Conference",
+    "local": "东北鼠疫与1911年沈阳国际鼠疫研究会"
+   },
+   "date": {
+    "start": 1910,
+    "end": 1911,
+    "precision": "month",
+    "display": "Late 1910 – early 1911"
+   },
+   "location": ["Northeast China (Manchuria)", "Shenyang"],
+   "actors": ["Wu Lien-teh (伍连德) and medical staff", "public-health experts from 12 countries"],
+   "summary_as_taught": "The textbook presents the Manchurian plague outbreak as the moment modern epidemic control arrived in China. Wu Lien-teh led a large medical team to suppress the outbreak, earning international recognition. In April 1911, Shenyang hosted China's first international health conference, with Wu as chair, where experts from Britain, Japan, Russia, Germany, France and other countries established internationally recognized prevention norms. The episode is framed as a milestone that advanced China's modern public-health enterprise.",
+   "quote": {
+    "text": "1911年4月国际鼠疫研究会在沈阳召开，伍连德任主席。这是在中国召开的首次国际卫生会议，来自英、日、俄、德、法等12个国家的公共卫生专家聚集一堂，确定了许多国际通行的防疫准则，推动了中国近代公共防疫事业的发展。",
+    "translation_en": "In April 1911 the International Plague Research Conference was held in Shenyang, with Wu Lien-teh as chair. This was the first international health conference convened in China; public-health experts from twelve countries including Britain, Japan, Russia, Germany and France gathered together, established many internationally applied prevention norms, and advanced the development of modern public epidemic prevention in China.",
+    "locator": "p. 86"
+   },
+   "themes": ["heroism", "one-earth"],
+   "emphasis": 4,
+   "framing_notes": "Highlighted as internationally validated — China not only received foreign medicine but helped set global rules, on Chinese soil, well before the WHO (founded 1948, a sidebar this chapter also carries on p. 91 naming China a founding member — not separately recorded here for lack of a free event slot, but the same internationalist thread, worth a coordinator's look). The 'first international health conference on Chinese soil' is stressed as a point of national pride and institutional birth. Softened: any mention of colonial medical context or foreign powers' regional interests in Manchuria is absent.",
+   "source": {
+    "title": "普通高中教科书 历史 选择性必修2 经济与社会生活（p. 86）",
+    "publisher": "人民教育出版社",
+    "year": 2019,
+    "grade": "选择性必修2",
+    "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=183e709c-5a7f-44b9-a633-51eb0cd81f0b&catalogType=tchMaterial&subCatalog=tchMaterial",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "cn-schistosomiasis-yujiang-mao",
+   "country": "CN",
+   "subject": "national-history",
+   "title": {
+    "en": "Yujiang Defeats Schistosomiasis and Mao Writes 'Farewell to the God of Plague'",
+    "local": "余江县消灭血吸虫病与毛泽东作《送瘟神》"
+   },
+   "date": {
+    "start": 1958,
+    "precision": "month",
+    "display": "July 1958"
+   },
+   "location": ["Yujiang County, Jiangxi Province"],
+   "actors": ["Mao Zedong", "local eradication workers and peasants of Yujiang"],
+   "summary_as_taught": "The chapter's emotional peak in its socialist-era section is the eradication of schistosomiasis in Yujiang County, which left Mao so exhilarated he could not sleep and composed the two 'Farewell to the God of Plague' poems. The textbook quotes both poems in full, presenting victory over the 'small worm' as a triumph of mass mobilization and socialist public health. The event symbolizes the state's ability to conquer diseases that had plagued rural China for centuries.",
+   "quote": {
+    "text": "借问瘟君欲何往，纸船明烛照天烧。",
+    "translation_en": "May I ask the Plague Lord where he intends to go? Paper boats and bright candles burn to illuminate the sky.",
+    "locator": "p. 89"
+   },
+   "themes": ["endurance"],
+   "emphasis": 5,
+   "framing_notes": "The only place in the chapter where a leader's personal literary emotion is centered. The poems are given unusual space, turning a public-health statistic into a lyrical national celebration. The text asks students to analyze Mao's feelings, inviting emotional identification with the state-as-healer. Softened: the human costs or difficulties of the campaign itself are absent; only the triumphant result and the poetic response are shown.",
+   "source": {
+    "title": "普通高中教科书 历史 选择性必修2 经济与社会生活（p. 89）",
+    "publisher": "人民教育出版社",
+    "year": 2019,
+    "grade": "选择性必修2",
+    "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=183e709c-5a7f-44b9-a633-51eb0cd81f0b&catalogType=tchMaterial&subCatalog=tchMaterial",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "cn-barefoot-doctors-rural",
+   "country": "CN",
+   "subject": "national-history",
+   "title": {
+    "en": "Barefoot Doctors: Medical Work Sent to the Countryside in 1965",
+    "local": "1965年乡村医生与医疗卫生工作重点放到农村"
+   },
+   "date": {
+    "start": 1965,
+    "precision": "year",
+    "display": "1965"
+   },
+   "location": ["Rural villages across China"],
+   "actors": ["Mao Zedong", "barefoot doctors (rural medical practitioners)", "mobile medical teams"],
+   "summary_as_taught": "Faced with a countryside short of doctors and medicine, Mao's 1965 instruction to place medical work's focus in the rural areas triggered a nationwide mobilization. The textbook describes how mobile medical teams went deep into villages and how semi-peasant, semi-doctor 'barefoot doctors,' without fixed salary, formed a network penetrating every hamlet. They are credited with a major contribution to rural medical development and presented as a distinctively Chinese solution to primary care.",
+   "quote": {
+    "text": "1965年，毛泽东指示，要求“把医疗卫生工作的重点放到农村去”。全国各地纷纷组织巡回医疗队深入农村，积极为农民防病治病。",
+    "translation_en": "In 1965, Mao Zedong issued an instruction demanding that 'the focus of medical and health work be placed in the countryside.' Across the country, mobile medical teams were organized to go deep into rural areas, actively preventing and treating disease for the peasants.",
+    "locator": "p. 90"
+   },
+   "themes": ["common-life"],
+   "emphasis": 4,
+   "framing_notes": "Frames this as a distinctively Chinese institutional innovation that brought modern medicine to the poorest peripheries. The barefoot doctor is idealized as a figure of selfless service — unpaid, both farmer and healer, omnipresent. The text notes skill levels rose after reform, but the era of the 1965 mobilization carries the emotional weight. One of the chapter's strongest moments dignifying ordinary rural practitioners.",
+   "source": {
+    "title": "普通高中教科书 历史 选择性必修2 经济与社会生活（p. 90）",
+    "publisher": "人民教育出版社",
+    "year": 2019,
+    "grade": "选择性必修2",
+    "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=183e709c-5a7f-44b9-a633-51eb0cd81f0b&catalogType=tchMaterial&subCatalog=tchMaterial",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "cn-covid-huoshenshan-2020",
+   "country": "CN",
+   "subject": "national-history",
+   "title": {
+    "en": "Wuhan's Huoshenshan Hospital Built in Ten Days During COVID-19",
+    "local": "武汉火神山医院十天建成与新冠肺炎防控"
+   },
+   "date": {
+    "start": 2020,
+    "precision": "year",
+    "display": "2020"
+   },
+   "location": ["Wuhan, Hubei Province"],
+   "actors": ["Chinese government and health authorities", "construction and medical workers in Wuhan", "COVID-19 patients"],
+   "summary_as_taught": "The chapter culminates with the COVID-19 outbreak as the supreme test of China's modern medical and health system. Wuhan's Huoshenshan Hospital was designed and delivered in ten days, Leishenshan in twelve, while sixteen converted cabin hospitals treated twelve thousand patients. The textbook states that China's approach of early detection, reporting, isolation, diagnosis and treatment — relying on the masses and scientific, law-based, orderly prevention — won world respect and offered effective Chinese experience for humanity's fight against epidemics.",
+   "quote": {
+    "text": "武汉的火神山医院，从方案设计到交付使用仅用了10天，雷神山医院仅用12天。由武汉会展中心、体育场馆等改造的16家方舱医院，以先进的设备、充足的床位和完善的功能，前后救治新型冠状病毒感染者1.2万人次。",
+    "translation_en": "Wuhan's Huoshenshan Hospital went from design to handover in just ten days, and Leishenshan Hospital in just twelve days. Sixteen makeshift hospitals converted from Wuhan's convention centers and sports venues, with advanced equipment, ample beds and complete functions, treated twelve thousand people infected with the novel coronavirus.",
+    "locator": "p. 92"
+   },
+   "themes": ["endurance", "builders"],
+   "emphasis": 5,
+   "framing_notes": "Presented as the validation of everything preceding it: the institutions, the state capacity, and the mass-line health policy. Speed — ten days, twelve days — is the narrative device that proves systemic capability. The text explicitly claims China provided 'Chinese experience' to the world. Omitted: any domestic criticism or early-stage difficulties; the story is one of seamless, victorious mobilization.",
+   "source": {
+    "title": "普通高中教科书 历史 选择性必修2 经济与社会生活（p. 92）",
+    "publisher": "人民教育出版社",
+    "year": 2019,
+    "grade": "选择性必修2",
+    "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=183e709c-5a7f-44b9-a633-51eb0cd81f0b&catalogType=tchMaterial&subCatalog=tchMaterial",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  }
+ ]
+}

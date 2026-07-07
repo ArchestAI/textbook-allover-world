@@ -1,0 +1,350 @@
+{
+ "events": [
+  {
+   "id": "cn-silk-road-trade",
+   "country": "CN",
+   "subject": "world-history",
+   "title": {
+    "en": "The Silk Road: Silk West, Treasures East",
+    "local": "丝绸之路：沟通亚欧北非的商贸通道"
+   },
+   "date": {
+    "start": -206,
+    "end": 1757,
+    "precision": "era",
+    "display": "Han dynasty through the Qing Canton System (206 BCE – 1757 CE)"
+   },
+   "location": [
+    "Central Asia, West Asia, Europe, North Africa, and China's southeastern ports"
+   ],
+   "actors": [
+    "Chinese, Central Asian, and Arab merchants"
+   ],
+   "summary_as_taught": "The unit's own opening line names the Silk Road as the great trade corridor linking Asia, Europe, and North Africa: merchants carried Chinese silk westward through Central and West Asia to Europe and North Africa, and brought back rare treasures in return. After the Tang and Song, the chapter says, maritime trade grew to rival it — ships from southeastern ports reaching the South China Sea, the Persian Gulf, the Arabian Sea, and the Red Sea, trading porcelain, paper, and tea alongside silk, oveseen by government Maritime Trade Offices. By the Ming and Qing, this openness narrowed into a formal tributary system, and in 1757 the Qing court restricted all foreign trade to Canton alone, handled solely by the officially licensed \"Thirteen Hongs.\"",
+   "quote": {
+    "text": "丝绸之路是古代贯通亚、欧、北非的重要贸易通道。通过丝绸之路，商人们将中国生产的丝绸等运往中亚、西亚、欧洲和北非，再把欧洲和中亚等地的奇珍异宝输往中国。",
+    "translation_en": "The Silk Road was an important trade corridor connecting Asia, Europe, and North Africa in ancient times. Along it, merchants carried silk and other goods produced in China to Central Asia, West Asia, Europe, and North Africa, and brought back to China the rare treasures of Europe and Central Asia in return.",
+    "locator": "p. 38"
+   },
+   "themes": [
+    "exploration"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Added via coverage-diff adjudication — the primary draft omitted the Silk Road entirely despite it being the unit's own opening thesis. Framed as bidirectional, mutual enrichment (silk going out, treasures coming back) rather than one-way Chinese export dominance; the later narrowing into the tributary/Canton system (1757) is stated factually as a change, not moralized. Strong candidate for a new 'silk-road' alignment key — Iran's lane teaches the same road from its own shore.",
+   "source": {
+    "title": "普通高中教科书 历史 选择性必修2 经济与社会生活，人民教育出版社，2019 (pp. 35-39)",
+    "publisher": "人民教育出版社",
+    "year": 2019,
+    "grade": "高中二年级，选择性必修2",
+    "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=183e709c-5a7f-44b9-a633-51eb0cd81f0b&catalogType=tchMaterial&subCatalog=tchMaterial",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "silk-road"
+   }
+  },
+  {
+   "id": "cn-song-dynasty-jiaozi",
+   "country": "CN",
+   "subject": "world-history",
+   "title": {
+    "en": "From Cowries to Jiaozi: Money, Credit, and Contracts Enable Trade",
+    "local": "货币、信贷、商业契约：从贝币到交子"
+   },
+   "date": {
+    "start": -3000,
+    "end": 1900,
+    "precision": "era",
+    "display": "Antiquity through the Qing dynasty"
+   },
+   "location": [
+    "China; Mesopotamia; Egypt; Asia Minor"
+   ],
+   "actors": [
+    "Song dynasty merchants and government financial authorities",
+    "ancient Mesopotamian and Egyptian lenders"
+   ],
+   "summary_as_taught": "The textbook's own framing is explicit: money, credit, and commercial contracts eased exchange, expanded commerce's reach, and changed how people lived and thought. It traces currency from Shang-dynasty cowrie shells and Egyptian copper/silver blocks to Asia Minor's 8th–7th-century-BCE metal coins; credit from 22nd-century-BCE Mesopotamian temple lending and Egyptian loan contracts to Tang \"flying money\" transfers; and, as its centerpiece, Song-dynasty jiaozi and huizi paper notes gradually displacing older exchange methods, followed by Ming-Qing pawnshops and Qing money-shop banknotes (庄票).",
+   "quote": {
+    "text": "货币、信贷和商业契约便利了交换，扩展了商业的领域，改变了人们的生活方式和观念。",
+    "translation_en": "Currency, credit, and commercial contracts made exchange easier, expanded the reach of commerce, and changed people's ways of life and their outlook.",
+    "locator": "p. 39"
+   },
+   "themes": [
+    "knowledge-quest"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Merges the primary draft's narrow Jiaozi vignette with the coverage-diff's broader currency/credit/contract thesis, which the draft otherwise omitted entirely. Retitled: the source text nowhere calls jiaozi 'the world's first paper currency' — that framing was the drafter's own outside knowledge, not the chapter's, so this record drops the claim rather than repeat it uncited. Taught as independent, parallel innovation across civilizations rather than Chinese priority.",
+   "source": {
+    "title": "普通高中教科书 历史 选择性必修2 经济与社会生活，人民教育出版社，2019 (pp. 39-40)",
+    "publisher": "人民教育出版社",
+    "year": 2019,
+    "grade": "高中二年级，选择性必修2",
+    "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=183e709c-5a7f-44b9-a633-51eb0cd81f0b&catalogType=tchMaterial&subCatalog=tchMaterial",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "cn-ming-qing-merchant-groups",
+   "country": "CN",
+   "subject": "national-history",
+   "title": {
+    "en": "\"Without Hui Merchants, No Town\": the Rise of Regional Merchant Guilds",
+    "local": "明清商帮：晋商与徽商"
+   },
+   "date": {
+    "start": 1368,
+    "end": 1912,
+    "precision": "era",
+    "display": "Ming and Qing dynasties (1368–1912), peaking in the 18th–19th centuries"
+   },
+   "location": [
+    "Shanxi (Jin merchants)",
+    "Anhui (Hui merchants)"
+   ],
+   "actors": [
+    "Jin merchants (Shanxi)",
+    "Hui merchants (Anhui)"
+   ],
+   "summary_as_taught": "As Ming-Qing commercial farming and handicrafts deepened, powerful regional merchant guilds (商帮) built nationwide trade networks. Shanxi's Jin merchants dominated the salt trade and pioneered piaohao remittance banks — Pingyao's Xietongqing, founded in 1856, ran 33 branches across the country. Anhui's Hui merchants were so pervasive a folk saying held \"without Hui merchants, no town\"; a Qing emperor honored their charitable relief work with a memorial archway still standing in Shexian.",
+   "quote": {
+    "text": "徽商俗称“徽帮”，形成于宋代，兴盛于明清，民间有“无徽不成镇”的俗语。",
+    "translation_en": "Hui merchants, commonly called the \"Hui clique,\" took shape in the Song dynasty and flourished in the Ming and Qing; a folk saying held that \"without Hui merchants, there is no town.\"",
+    "locator": "p. 37"
+   },
+   "themes": [
+    "generosity",
+    "builders"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Pairs commercial success with state-recognized philanthropy (the imperial archway), presenting wealth and civic virtue as complementary rather than in tension.",
+   "source": {
+    "title": "普通高中教科书 历史 选择性必修2 经济与社会生活，人民教育出版社，2019 (pp. 36-37)",
+    "publisher": "人民教育出版社",
+    "year": 2019,
+    "grade": "高中二年级，选择性必修2",
+    "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=183e709c-5a7f-44b9-a633-51eb0cd81f0b&catalogType=tchMaterial&subCatalog=tchMaterial",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "cn-world-market-colonial-formation",
+   "country": "CN",
+   "subject": "world-history",
+   "title": {
+    "en": "\"Everywhere Settle, Everywhere Establish Connections\": the Colonial World Market",
+    "local": "世界市场的形成"
+   },
+   "date": {
+    "start": 1500,
+    "end": 1914,
+    "precision": "era",
+    "display": "16th century – 1914"
+   },
+   "location": [
+    "Europe, the Americas, Africa, Asia"
+   ],
+   "actors": [
+    "Portuguese and Spanish colonizers",
+    "Dutch, English, and French trading companies"
+   ],
+   "summary_as_taught": "Before the 15th century, the world's regions developed largely in isolation. After the new sea routes opened, Portugal and Spain began large-scale colonial plunder; Dutch, English, and French rivals joined the scramble for overseas colonies, building direct commercial ties across the globe and forming the first world market. The Industrial Revolution's huge factories then needed wider markets and raw materials from everywhere; steam locomotives and steamships tightened the connections, and industrial powers used their new economic and military strength to plant colonies and semi-colonies across Latin America, Asia, and Africa, dumping manufactured goods and extracting raw materials. After the Second Industrial Revolution, capital export — not just commodity trade — locked less-developed regions into economic subordination; by the early 20th century the world had been almost entirely carved up among the great powers.",
+   "quote": {
+    "text": "不断扩大产品销路的需要，驱使资产阶级奔走于全球各地。它必须到处落户，到处开发，到处建立联系。",
+    "translation_en": "The need for a constantly expanding market for its products drives the bourgeoisie over the whole surface of the globe. It must nestle everywhere, settle everywhere, establish connections everywhere.",
+    "locator": "p. 42 (quoting Marx and Engels, The Communist Manifesto)"
+   },
+   "themes": [
+    "foreign-exploitation"
+   ],
+   "alignment": {
+    "also": [
+     "industrial-revolution"
+    ]
+   },
+   "emphasis": 5,
+   "framing_notes": "Added via coverage-diff adjudication — the primary draft's Dutch East India Company event covered only one piece of this lesson-length arc (new routes to colonization to Industrial Revolution to capital export to the pre-WWI carve-up of the world). Names the slave trade, colonial plunder, and unequal trade directly, presented as coercive integration rather than mutual gain; China's own place in this system (semi-colonial status, unequal treaties) is developed elsewhere in the book rather than here.",
+   "source": {
+    "title": "普通高中教科书 历史 选择性必修2 经济与社会生活，人民教育出版社，2019 (pp. 42-46)",
+    "publisher": "人民教育出版社",
+    "year": 2019,
+    "grade": "高中二年级，选择性必修2",
+    "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=183e709c-5a7f-44b9-a633-51eb0cd81f0b&catalogType=tchMaterial&subCatalog=tchMaterial",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "cn-dutch-east-india-company",
+   "country": "CN",
+   "subject": "world-history",
+   "title": {
+    "en": "The Dutch East India Company: a Trading Firm with the Powers of a State",
+    "local": "荷兰东印度公司"
+   },
+   "date": {
+    "start": 1602,
+    "end": 1799,
+    "precision": "era",
+    "display": "1602 (founding) – 1799"
+   },
+   "location": [
+    "Netherlands; Cape of Good Hope; Ceylon; Malabar Coast; Java; Sumatra"
+   ],
+   "actors": [
+    "Dutch merchants",
+    "Dutch States General",
+    "VOC directors"
+   ],
+   "summary_as_taught": "In 1602, Dutch merchants pooled capital into the East India Company (VOC), which received a government monopoly over trade from the Cape of Good Hope to the Strait of Magellan and the extraordinary right to wage war, sign treaties, raise armies, mint currency, and appoint officials in its own name. Wielding these powers, it seized the Cape, Ceylon, and Malabar from Portugal and key footholds in Java and Sumatra, becoming the prototype of the chartered joint-stock trading company that Britain, France, and the Netherlands all used to dominate global commerce.",
+   "quote": {
+    "text": "1602年，荷兰的大商人集股组成海外贸易公司——东印度公司。公司从政府那里得到了从好望角到麦哲伦海峡之间广阔区域的贸易垄断权。",
+    "translation_en": "In 1602, large Dutch merchants pooled shares to form an overseas trading company — the East India Company. The company obtained from the government a trade monopoly over the vast region from the Cape of Good Hope to the Strait of Magellan.",
+    "locator": "p. 44"
+   },
+   "themes": [
+    "power-hunger"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Presented critically, as an instrument of colonial plunder and early capital accumulation rather than a heroic commercial achievement — its state-like powers (war, treaties, coinage) are listed as evidence of that critique.",
+   "source": {
+    "title": "普通高中教科书 历史 选择性必修2 经济与社会生活，人民教育出版社，2019 (p. 44)",
+    "publisher": "人民教育出版社",
+    "year": 2019,
+    "grade": "高中二年级，选择性必修2",
+    "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=183e709c-5a7f-44b9-a633-51eb0cd81f0b&catalogType=tchMaterial&subCatalog=tchMaterial",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "cn-1997-asian-financial-crisis",
+   "country": "CN",
+   "subject": "world-history",
+   "title": {
+    "en": "1997: Speculators Break the Asian Tigers' Currencies",
+    "local": "1997年亚洲金融危机"
+   },
+   "date": {
+    "start": 1997,
+    "end": 2008,
+    "precision": "era",
+    "display": "1997 (cf. the 2008 international financial crisis)"
+   },
+   "location": [
+    "Thailand, Indonesia, South Korea, East Asia"
+   ],
+   "actors": [
+    "international speculators",
+    "Southeast Asian governments"
+   ],
+   "summary_as_taught": "In 1997, international speculators attacked Southeast Asian financial markets through many channels, throwing financial order into disarray and triggering a crisis that swept East Asia: the currencies of Thailand, Indonesia, and South Korea collapsed sharply, Asian stock markets tumbled, and many large firms went bankrupt. The textbook pairs this directly with the 2008 international financial crisis as twin proofs that deepening globalization has widened the world's rich-poor gap and made economic crises both more frequent and more far-reaching.",
+   "quote": {
+    "text": "1997 年，一些国际投机者通过各种渠道对东南亚金融市场进行疯狂投机，严重扰乱了金融秩序，造成了一场遍及东南亚并波及东亚多国的金融危机。",
+    "translation_en": "In 1997, international speculators used every available channel to launch a frenzy of speculation against Southeast Asian financial markets, severely disrupting financial order and triggering a crisis that swept Southeast Asia and spilled over into other East Asian countries.",
+    "locator": "p. 49"
+   },
+   "themes": [],
+   "emphasis": 3,
+   "framing_notes": "Added via coverage-diff adjudication — a specific, dateable event neither draft captured. Agency is placed squarely on 'international speculators'; no blame falls on the affected nations. Good candidate for a future 'asian-financial-crisis-1997' alignment key when Thai, Indonesian, or Korean lanes are extracted.",
+   "source": {
+    "title": "普通高中教科书 历史 选择性必修2 经济与社会生活，人民教育出版社，2019 (p. 49)",
+    "publisher": "人民教育出版社",
+    "year": 2019,
+    "grade": "高中二年级，选择性必修2",
+    "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=183e709c-5a7f-44b9-a633-51eb0cd81f0b&catalogType=tchMaterial&subCatalog=tchMaterial",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "cn-bretton-woods-institutions",
+   "country": "CN",
+   "subject": "world-history",
+   "title": {
+    "en": "Building a Post-War Economic Order: IMF, World Bank, GATT",
+    "local": "布雷顿森林体系与关贸总协定"
+   },
+   "date": {
+    "start": 1945,
+    "end": 1995,
+    "precision": "era",
+    "display": "1945 (Bretton Woods institutions) – 1995 (WTO founded)"
+   },
+   "location": [
+    "Washington, D.C.; Geneva"
+   ],
+   "actors": [
+    "United States",
+    "International Monetary Fund",
+    "World Bank",
+    "GATT/WTO member states"
+   ],
+   "summary_as_taught": "Under US leadership after the Second World War, the Bretton Woods system took shape: the International Monetary Fund, founded in 1945, rebuilt the international monetary order to stabilize exchange rates and balance-of-payments, while the World Bank, founded the same year, encouraged foreign investment and postwar reconstruction, later redirecting its lending toward developing countries. Parallel to this, 23 nations reached the General Agreement on Tariffs and Trade in 1947 to raise living standards and cut trade barriers; in 1995 GATT became the World Trade Organization, which China itself joined in 2001. The chapter also names the risk side of this architecture: the 1997 Asian and 2008 global financial crises it helped transmit worldwide.",
+   "quote": {
+    "text": "1945年，国际货币基金组织成立，重建国际货币制度，以维持汇率的稳定和国际收支的平衡，增强会员国维持经济繁荣的信心。",
+    "translation_en": "In 1945, the International Monetary Fund was established to rebuild the international monetary system, in order to maintain exchange-rate stability and balance-of-payments equilibrium, and to strengthen member states' confidence in sustaining economic prosperity.",
+    "locator": "p. 52"
+   },
+   "themes": [
+    "one-earth"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Added via a learning-objectives check: the unit's own goal of understanding 'trade and financial changes since the 20th century' names exactly this institutional architecture, which neither draft touched — both jumped straight to China's own 2001 WTO accession without the institutions China was joining. Framed as cooperative infrastructure for shared prosperity, with China's later rising role (2010 IMF's third-largest member; 2015 AIIB; 2016 RMB as reserve currency) folded in as participation rather than confrontation.",
+   "source": {
+    "title": "普通高中教科书 历史 选择性必修2 经济与社会生活，人民教育出版社，2019 (pp. 51-53)",
+    "publisher": "人民教育出版社",
+    "year": 2019,
+    "grade": "高中二年级，选择性必修2",
+    "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=183e709c-5a7f-44b9-a633-51eb0cd81f0b&catalogType=tchMaterial&subCatalog=tchMaterial",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "cn-china-joins-wto",
+   "country": "CN",
+   "subject": "national-history",
+   "title": {
+    "en": "2001: China Joins the World Trade Organization",
+    "local": "中国加入世界贸易组织"
+   },
+   "date": {
+    "start": 2001,
+    "precision": "year",
+    "display": "2001"
+   },
+   "location": [
+    "China; Geneva (WTO headquarters)"
+   ],
+   "actors": [
+    "Chinese government",
+    "WTO member states"
+   ],
+   "summary_as_taught": "In 2001, China formally joined the World Trade Organization, a milestone the textbook presents as a triumphant turn in its reform-and-opening story: membership gave China's economy a favorable seat for rule-making and competition in globalization, opened broader room for development, and profoundly affected economic-system reform and modernization, marking a new stage in the country's opening to the world.",
+   "quote": {
+    "text": "2001年，中国正式加入世界贸易组织，使中国经济在全球化进程中获得参与制定规则和竞争的有利位置，从而得到更为广阔的发展空间，对经济体制改革和现代化建设产生深刻影响，标志着中国对外开放进入了一个新的阶段。",
+    "translation_en": "In 2001, China formally joined the World Trade Organization, placing its economy in an advantageous position to participate in rule-making and competition in the process of globalization, thereby gaining broader development space and profoundly affecting economic system reform and modernization, marking a new stage in China's opening up.",
+    "locator": "p. 52"
+   },
+   "themes": [
+    "reform",
+    "one-earth"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The unit's clearest emotional high point: framed as a strategic success following on from, and vindicating, decades of reform and opening-up, in deliberate contrast to the earlier colonial-era and unequal-treaty material.",
+   "source": {
+    "title": "普通高中教科书 历史 选择性必修2 经济与社会生活，人民教育出版社，2019 (p. 52)",
+    "publisher": "人民教育出版社",
+    "year": 2019,
+    "grade": "高中二年级，选择性必修2",
+    "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=183e709c-5a7f-44b9-a633-51eb0cd81f0b&catalogType=tchMaterial&subCatalog=tchMaterial",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  }
+ ]
+}

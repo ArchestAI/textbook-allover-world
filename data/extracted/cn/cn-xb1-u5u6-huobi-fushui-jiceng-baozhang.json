@@ -1,0 +1,363 @@
+{
+ "events": [
+  {
+   "id": "cn-china-currency-evolution",
+   "country": "CN",
+   "subject": "national-history",
+   "title": {
+    "en": "China's Currency Evolution: from Qin's Round Coin to Song's Paper Money",
+    "local": "中国货币的演进：从秦半两到宋交子"
+   },
+   "date": {
+    "start": -221,
+    "end": 1127,
+    "precision": "era",
+    "display": "221 BCE – 12th century (Qin to Northern Song)"
+   },
+   "location": [
+    "China"
+   ],
+   "actors": [
+    "Qin Shi Huang",
+    "Northern Song government",
+    "Sichuan merchants"
+   ],
+   "summary_as_taught": "After unifying the warring states, the chapter recounts, Qin Shi Huang standardized currency into the round coin with a square hole, based on the earlier 'huan qian' style — a form Chinese coinage kept for over two thousand years. Copper remained China's staple money for a millennium more, but coins were chronically scarce because people hoarded or melted them down; the chapter credits the Northern Song, faced with this 'money shortage,' with inventing the world's first paper money, 'jiaozi,' first as a private Sichuan instrument and then as a state-backed currency circulating alongside copper coins. It notes, without dwelling on it, that the Yuan's later attempt to make paper the sole currency ended in hyperinflation and fiscal collapse, so the Ming restored a mixed copper-and-paper system.",
+   "quote": {
+    "text": "北宋诞生了世界上最早的纸币，称为“交子”。",
+    "translation_en": "The Northern Song gave birth to the world's earliest paper money, called 'Jiaozi.'",
+    "locator": "p. 88"
+   },
+   "themes": [
+    "unification"
+   ],
+   "themes_proposed": [
+    "economic-innovation"
+   ],
+   "emphasis": 3,
+   "framing_notes": "Presents China's monetary history as a continuous story of pioneering solutions to real economic problems — currency unification for a new empire, paper money for a coin shortage — without dwelling on the Yuan's own paper-money collapse the same passage mentions in passing. Merges the primary draft's two separate Qin-currency and Jiaozi events (both from the same lesson's single 'China's currency' subsection) to fit the unit file's 8-event cap; both were also independently reached by the coverage-diff's second draft (haiku's 'cn-song-jiaozi-paper-money' matched this exactly, confirming no real omission there).",
+   "source": {
+    "title": "普通高中教科书 历史 选择性必修1 国家制度与社会治理，人民教育出版社，2019 (pp. 86-109)",
+    "publisher": "人民教育出版社",
+    "year": 2019,
+    "grade": "Senior secondary (elective-compulsory 1)",
+    "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=7786158e-01d7-4544-a358-5759664c78ea&catalogType=tchMaterial&subCatalog=tchMaterial",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "cn-world-currency-system",
+   "country": "CN",
+   "subject": "world-history",
+   "title": {
+    "en": "The World Currency System: from the Gold Standard to Bretton Woods",
+    "local": "世界货币体系：从金本位制到布雷顿森林体系"
+   },
+   "date": {
+    "start": 1816,
+    "end": 1944,
+    "precision": "era",
+    "display": "1816–1944"
+   },
+   "location": [
+    "Britain",
+    "United States",
+    "Bretton Woods, New Hampshire"
+   ],
+   "actors": [
+    "Britain",
+    "United States",
+    "44 Allied nations"
+   ],
+   "summary_as_taught": "In 1816 Britain, then the world's leading capitalist power, legislated the gold standard, and other capitalist states followed until a gold-based system centered on the pound sterling stood behind a century of world trade. The chapter narrates its violent end: the 1929 US crisis triggered bank runs and a collapse of gold reserves, forcing Washington to suspend gold convertibility, after which Britain, France and the US each built rival currency blocs around their own money. In July 1944, the chapter continues, 44 nations meeting at Bretton Woods rebuilt a shared order around the US dollar, fixed at 35 dollars per ounce of gold — a system that stabilized trade and finance for decades while also cementing, in the chapter's own words, America's economic hegemony. It closes by noting the system's own 1970s unraveling into floating exchange rates, and that the dollar still leads world settlement today even as the euro, yen and yuan gain ground.",
+   "quote": {
+    "text": "1944年7月，美国、英国等44个国家在美国新罕布什尔州布雷顿森林召开会议，讨论战后国际货币问题。",
+    "translation_en": "In July 1944, 44 countries, including the United States and the United Kingdom, met in Bretton Woods, New Hampshire, USA, to discuss postwar international monetary issues.",
+    "locator": "p. 91"
+   },
+   "themes": [
+    "one-earth"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Told as a rise-fall-rebuild cycle — a shared monetary standard collapses into 'every state for itself' and has to be painstakingly remade after catastrophe — and the chapter is candid that each system, including Bretton Woods, doubled as a vehicle for the leading power's hegemony. Merges the primary draft's Bretton Woods event with the chapter's own Gold Standard founding-and-collapse narrative (coverage-diff haiku_only 'cn-1816-british-gold-standard' and 'cn-1929-great-depression-gold-standard-collapse'), the direct, causally-linked lead-in the primary draft skipped, to fit the unit file's 8-event cap.",
+   "source": {
+    "title": "普通高中教科书 历史 选择性必修1 国家制度与社会治理，人民教育出版社，2019 (pp. 86-109)",
+    "publisher": "人民教育出版社",
+    "year": 2019,
+    "grade": "Senior secondary (elective-compulsory 1)",
+    "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=7786158e-01d7-4544-a358-5759664c78ea&catalogType=tchMaterial&subCatalog=tchMaterial",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "cn-ming-qing-tax-reform",
+   "country": "CN",
+   "subject": "national-history",
+   "title": {
+    "en": "From the Single Whip Law to the Abolition of the Head Tax",
+    "local": "从一条鞭法到摊丁入亩：人头税的终结"
+   },
+   "date": {
+    "start": 1581,
+    "end": 1723,
+    "precision": "era",
+    "display": "1581–1723 (Ming Wanli to Qing Yongzheng reign)"
+   },
+   "location": [
+    "China (Ming and Qing empires)"
+   ],
+   "actors": [
+    "Zhang Juzheng",
+    "Kangxi Emperor",
+    "Yongzheng Emperor"
+   ],
+   "summary_as_taught": "As the commodity economy grew and silver circulated more widely in the late Ming, the chapter recounts, Grand Secretary Zhang Juzheng pushed the Single Whip Law through the whole empire, merging taxes and labor service and converting both uniformly into silver — the labor peasants had owed the state in person was now paid for out of tax revenue instead, a change the chapter calls 'a major transformation in China's tax and labor-service system.' The Qing carried this logic to its conclusion: in 1712 the Kangxi Emperor fixed the head-tax amount forever, exempting all future population growth, and the Yongzheng Emperor then folded that fixed sum into the land tax entirely. The chapter's own verdict is that this abolished a head tax that had stood for about 2,000 years of Chinese history, and 'further weakened the state's personal bondage over the common people.'",
+   "quote": {
+    "text": "从此，在中国历史上存在了约2000年的人头税彻底废除，国家对百姓的人身束缚进一步减弱。",
+    "translation_en": "From then on, the head tax that had existed for about 2,000 years was completely abolished, and the state's personal control over the people further weakened.",
+    "locator": "p. 95"
+   },
+   "themes": [
+    "reform"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Presented as a straightforwardly progressive reform, freeing the peasantry from personal bondage, with no discussion of the fiscal consequences of the change. Merges the primary draft's own head-tax event with the direct institutional precursor that made it possible (Zhang Juzheng's Single Whip Law), which neither cheap draft surfaced (coverage-diff haiku_only 'cn-ming-yitiao-bianfa-tax-reform') despite the chapter's own 'major transformation' framing — without it, the leap from labor-owed-in-person to a silver-only head tax is hard to follow.",
+   "source": {
+    "title": "普通高中教科书 历史 选择性必修1 国家制度与社会治理，人民教育出版社，2019 (pp. 86-109)",
+    "publisher": "人民教育出版社",
+    "year": 2019,
+    "grade": "Senior secondary (elective-compulsory 1)",
+    "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=7786158e-01d7-4544-a358-5759664c78ea&catalogType=tchMaterial&subCatalog=tchMaterial",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "cn-tariff-income-tax-sovereignty",
+   "country": "CN",
+   "subject": "national-history",
+   "title": {
+    "en": "Tariffs and Income Tax: Reclaiming and Building Fiscal Sovereignty",
+    "local": "关税与个人所得税：主权的丧失与重建"
+   },
+   "date": {
+    "start": 1799,
+    "end": 1987,
+    "precision": "era",
+    "display": "1799–1987"
+   },
+   "location": [
+    "China",
+    "Britain"
+   ],
+   "actors": [
+    "Qing government",
+    "Western powers (Britain, United States, France, Japan)",
+    "Nationalist government",
+    "People's Republic of China"
+   ],
+   "summary_as_taught": "Before the Opium War, the chapter states, China enjoyed complete tariff autonomy; the Treaty of Nanjing (1842) and the unequal treaties that followed forced China to accept foreign-negotiated 'agreed tariffs' and put the Maritime Customs Service under decades of foreign control. Recovering this became a nationalist cause — the 1927 Nationalist government renegotiated tariff treaties with the major powers by 1930, though the chapter insists genuine autonomy returned only with the People's Republic's 1949 founding, its first independent tariff code later modernized in 1985 and 1987. Britain, the chapter separately notes, pioneered a different fiscal tool entirely, trying the world's first personal income tax in 1799; China's own version arrived only fitfully — drafted but unenforced in 1914, briefly collected from 1936, and not properly established until the National People's Congress's 1980 law, which the chapter invites students to connect directly to the end of the planned economy.",
+   "quote": {
+    "text": "直到中华人民共和国成立，中国才真正收回关税自主权。",
+    "translation_en": "It was not until the founding of the People's Republic of China that China truly regained tariff autonomy.",
+    "locator": "p. 96"
+   },
+   "themes": [
+    "foreign-exploitation",
+    "unequal-treaty"
+   ],
+   "emphasis": 5,
+   "framing_notes": "Strongly framed as national humiliation and recovery: the chapter's own phrase for the Nanjing Treaty clause is that it 'opened an evil precedent' (开了恶例); only the PRC's 1949 claim to full recovery counts as genuine, though the 1927-30 Nationalist renegotiations are credited too. VALENCE CHECK per brief: this event's core spirit — sovereignty over a fiscal/administrative institution reclaimed from treaty-bound foreign control — is a close cousin of, but deliberately NOT tagged as, resource-sovereignty (that key is for NATURAL-RESOURCE reclaiming: Mexican/Iranian oil, Egypt's Canal); tagged instead as a themes_proposed candidate, 'unequal-treaty,' which Egypt's lane has already proposed three times — this would be the second country, meeting the promotion bar. Merges the primary draft's tariff event with the chapter's own paired income-tax subsection (missed by both cheap drafts, though the chapter itself teaches the two back-to-back under one heading, 'the origin and evolution of tariff and personal-income-tax systems'), and folds in the chapter's own 1951/1985/1987 tariff-modernization coda that a coverage-diff match (haiku's 'cn-1951-new-china-tariff-system', a false-positive match against an unrelated social-security event) had actually flagged as a gap.",
+   "source": {
+    "title": "普通高中教科书 历史 选择性必修1 国家制度与社会治理，人民教育出版社，2019 (pp. 86-109)",
+    "publisher": "人民教育出版社",
+    "year": 2019,
+    "grade": "Senior secondary (elective-compulsory 1)",
+    "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=7786158e-01d7-4544-a358-5759664c78ea&catalogType=tchMaterial&subCatalog=tchMaterial",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "cn-household-registration-mutual-surveillance",
+   "country": "CN",
+   "subject": "national-history",
+   "title": {
+    "en": "Household Registers and Mutual-Surveillance Units: Ancient China's Grassroots Control",
+    "local": "户籍制度与基层什伍保甲组织"
+   },
+   "date": {
+    "start": -375,
+    "end": 1757,
+    "precision": "era",
+    "display": "375 BCE – 1757 CE (Warring States to Qing)"
+   },
+   "location": [
+    "China"
+   ],
+   "actors": [
+    "Duke Xian of Qin",
+    "Xiao He",
+    "Wang Anshi",
+    "Wang Yangming"
+   ],
+   "summary_as_taught": "The chapter traces two intertwined institutions built to secure taxes, labor and order at the grassroots. Household registration began, it says, when Duke Xian of Qin in 375 BCE ordered households 'mutually registered in fives' — a system Qin extended into separate rolls for commoners, nobles, officials and merchants, and which later dynasties refined into Han's 'registered subjects,' Tang's triennial re-registration, and Ming's 'Yellow Registers' stored in a lake-island archive under armed guard. Alongside registration, the chapter describes nested mutual-surveillance units binding neighbors to watch one another: Qin-Han's wu and li groups, Tang's linbao, Wang Anshi's Song-dynasty baojia law, and Wang Yangming's Ming-era 'tithing tablets,' which the Qing finally fused with household registration into a single, empire-wide baojia system reaching 'from the city to the village.'",
+   "quote": {
+    "text": "公元前375年，秦献公“为户籍相伍”，即以五家为“伍”的办法编排户口。",
+    "translation_en": "In 375 BCE, Duke Xian of Qin instituted 'mutual registration of households in fives,' organizing the population by grouping every five households into a 'wu.'",
+    "locator": "p. 99"
+   },
+   "themes": [
+    "state-building"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter states its own throughline directly in the unit's opening page: registration and mutual-surveillance units together served 'first to guarantee the collection of taxes and labor service, and also to preserve social stability' — control and order taught as one continuous administrative logic stretching across two millennia, with almost no individual drama beyond Xiao He's famous rescue of the Qin population registers for the founding Han court. Added via chapter-objective audit (not the coverage-diff, which flagged no candidates here because BOTH cheap drafts skipped this entire lesson): 'ancient Chinese household-registration systems for tax/labor purposes and representative grassroots-management organizations' is the chapter's own first stated objective for this lesson, and neither cheap draft produced a single event from Lesson 17's first half.",
+   "source": {
+    "title": "普通高中教科书 历史 选择性必修1 国家制度与社会治理，人民教育出版社，2019 (pp. 86-109)",
+    "publisher": "人民教育出版社",
+    "year": 2019,
+    "grade": "Senior secondary (elective-compulsory 1)",
+    "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=7786158e-01d7-4544-a358-5759664c78ea&catalogType=tchMaterial&subCatalog=tchMaterial",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "cn-social-relief-elder-care",
+   "country": "CN",
+   "subject": "national-history",
+   "title": {
+    "en": "Granaries, Charitable Estates, and Care for the Old: China's Traditions of Social Relief",
+    "local": "历代社会救济与优抚政策"
+   },
+   "date": {
+    "start": -200,
+    "end": 1800,
+    "precision": "era",
+    "display": "2nd century BCE – 19th century (Han to Qing)"
+   },
+   "location": [
+    "China"
+   ],
+   "actors": [
+    "Fan Zhongyan",
+    "Emperor Wen of Sui"
+   ],
+   "summary_as_taught": "Relief, the chapter teaches, was chiefly the government's responsibility, with private effort in a supporting role: the Han built 'ever-normal granaries' to smooth grain prices, and Sui Wendi both stocked state granaries against famine and encouraged 'community granaries,' so that official reserves answered great disasters and local ones answered small. From the Tang onward the state ran dedicated shelters for the poor, elderly, orphaned and homeless — the Tang's almshouses, Song's Field-of-Blessing courts, Yuan's Multitude-Aid courts, Ming-Qing's Houses of Sustenance — while, after the Song, lineages took up their own charity: Fan Zhongyan's 'charitable land,' bought from his own wealth, fed and clothed his whole clan and covered marriages and funerals. The chapter also notes the older custom of the emperor personally granting elderly subjects a dove-topped cane as a mark of respect.",
+   "quote": {
+    "text": "从唐朝开始，政府设有收容贫老、孤儿和乞讨流浪人员的专门机构，如唐朝的养病坊、宋朝的福田院、元朝的众济院、明清的养济院。",
+    "translation_en": "Beginning with the Tang dynasty, the government maintained dedicated institutions to take in the poor and elderly, orphans, and beggars and vagrants — such as the Tang's Almshouses for the Sick, the Song's Field-of-Blessing Courts, the Yuan's Multitude-Aid Courts, and the Ming-Qing Houses of Sustenance.",
+    "locator": "p. 103"
+   },
+   "themes": [
+    "generosity"
+   ],
+   "emphasis": 4,
+   "framing_notes": "One of the unit's warmest passages, quoting Mencius's condemnation of rulers who let people 'starve by the roadside without opening the granaries' and closing on a discussion question asking why relief for the poor is the beginning of 'benevolent government' — an explicitly moral framing distinct from the more administrative registration/surveillance material in the same lesson. Added via chapter-objective audit (not the coverage-diff, for the same reason as above): 'the important measures ancient Chinese dynasties took for social relief and honoring the vulnerable' is the chapter's own second stated objective for this lesson, entirely unaddressed by both cheap drafts.",
+   "source": {
+    "title": "普通高中教科书 历史 选择性必修1 国家制度与社会治理，人民教育出版社，2019 (pp. 86-109)",
+    "publisher": "人民教育出版社",
+    "year": 2019,
+    "grade": "Senior secondary (elective-compulsory 1)",
+    "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=7786158e-01d7-4544-a358-5759664c78ea&catalogType=tchMaterial&subCatalog=tchMaterial",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "cn-western-grassroots-self-governance",
+   "country": "CN",
+   "subject": "world-history",
+   "title": {
+    "en": "From the Greek Village Assembly to the Modern Community: the West's Grassroots Self-Rule",
+    "local": "西方基层治理：从古希腊村社到现代社区"
+   },
+   "date": {
+    "start": -500,
+    "end": 1991,
+    "precision": "era",
+    "display": "5th century BCE – 1991 (ancient Greece to modern Britain)"
+   },
+   "location": [
+    "Greece",
+    "Western Europe",
+    "Britain",
+    "France",
+    "United States"
+   ],
+   "actors": [
+    "Greek citizens",
+    "medieval guilds",
+    "British Parliament"
+   ],
+   "summary_as_taught": "The chapter's West begins in ancient Greece, where the village (deme) assembly of all adult male citizens was the highest authority — registering citizens at eighteen, voting on their status, and letting the rejected appeal to a jury-court. Medieval manors and, from the 10th-11th centuries, chartered self-governing cities carried local rule forward through guilds and church, before industrializing Britain's 1835 municipal reform put elected councils and local taxation on a modern footing and France's Revolution installed elected mayors answerable to both Paris and their own voters. The chapter follows the thread into the 20th century, where industrial-era social problems birthed volunteer-run neighborhood relief, postwar states built self-governing 'communities' delivering welfare and planning input, and by the 1980s-90s Britain and others were contracting community services out to private and voluntary providers altogether.",
+   "quote": {
+    "text": "凡父母双方均为公民者有公民权，公民在十八岁时在他们村社的名簿中登记。当他们登记之时，村社成员对他们宣誓投票，作出决定……如果投票结果认为他没有自由民身份，他得向陪审法庭申诉……",
+    "translation_en": "Whoever has both parents citizens has citizen rights, and citizens are registered on the roll of their village community at the age of eighteen. When they are registered, the members of the community swear an oath and vote on them and reach a decision... if the vote finds that he is not a free man, he may appeal to the jury-court...",
+    "locator": "p. 105"
+   },
+   "themes": [],
+   "emphasis": 3,
+   "framing_notes": "A comparative-institutions sweep in the same register as the unit's currency and legal-system arcs; the chapter's implicit contrast is with the Chinese material two lessons earlier — the West's story is one of citizens and localities claiming authority from below, where China's is chiefly the state extending registration and mutual-watch downward from above. Added via chapter-objective audit (not the coverage-diff, for the same reason as above): 'the features and origins of grassroots governance in the West's main countries' is the chapter's own third stated objective for this lesson, entirely unaddressed by both cheap drafts.",
+   "source": {
+    "title": "普通高中教科书 历史 选择性必修1 国家制度与社会治理，人民教育出版社，2019 (pp. 86-109)",
+    "publisher": "人民教育出版社",
+    "year": 2019,
+    "grade": "Senior secondary (elective-compulsory 1)",
+    "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=7786158e-01d7-4544-a358-5759664c78ea&catalogType=tchMaterial&subCatalog=tchMaterial",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "cn-welfare-state-west-soviet-china",
+   "country": "CN",
+   "subject": "world-history",
+   "title": {
+    "en": "Building the Welfare State: the West, the Soviet Union, and China",
+    "local": "现代社会保障制度的建立：西方、苏联与中国"
+   },
+   "date": {
+    "start": 1601,
+    "end": 2021,
+    "precision": "era",
+    "display": "1601–2021"
+   },
+   "location": [
+    "England",
+    "Germany",
+    "United States",
+    "Soviet Union",
+    "China"
+   ],
+   "actors": [
+    "Franklin D. Roosevelt",
+    "Vladimir Lenin",
+    "Chinese Communist Party"
+   ],
+   "summary_as_taught": "England's Poor Law in the early 17th century began a European tradition of poor relief, the chapter recounts, followed by Germany's 1880s social-insurance system and, as its chosen emblem of the arc, Franklin Roosevelt's 1935 Social Security Act, which it calls the definitive founding of America's modern system; Britain and the Nordic states built full welfare states after 1945, while the chapter credits Lenin's belief that 'the best form of worker insurance is state insurance' for a distinct Soviet system that by 1977 covered every citizen's pensions, healthcare and social services. China's own path, the chapter continues, began with 1951's Labor Insurance Regulations and grew, through reform and opening, into what it calls the world's largest social security system — over 999 million people covered for basic pensions and 1.3 billion for basic medical insurance by the end of 2020. Its culmination, quoting Xi Jinping directly, is the 2021 declaration that all 98.99 million rural poor under the current standard had been lifted out of poverty, 'a miracle that will go down in history.'",
+   "quote": {
+    "text": "在迎来中国共产党成立一百周年的重要时刻，我国脱贫攻坚战取得了全面胜利，现行标准下9899万农村贫困人口全部脱贫，832个贫困县全部摘帽，12.8万个贫困村全部出列，区域性整体贫困得到解决，完成了消除绝对贫困的艰巨任务，创造了又一个彪炳史册的人间奇迹！",
+    "translation_en": "At the important moment of the centenary of the Communist Party of China, our country achieved a complete victory in the battle against poverty: under the current standard, all 98.99 million rural poor were lifted out of poverty, all 832 poor counties had their label removed, all 128,000 poor villages were delisted, and regional overall poverty was resolved — completing the arduous task of eliminating absolute poverty and creating another miracle that will go down in history!",
+    "locator": "p. 108"
+   },
+   "themes": [
+    "state-building",
+    "common-life"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter sets three welfare traditions side by side without ranking them, though its own space and emotional register climb steadily toward China's ending: Western welfare states are credited with real gains but also a caution that generous benefits strain budgets and 'can encourage laziness'; the Soviet Union appears as a distinct ideological alternative; China's own arc closes on a direct quotation from Xi Jinping calling poverty eradication a historic miracle — the only one of the three tellings to end in a leader's own voice. Merges the primary draft's own China-only event with the chapter's Western/Soviet comparative material (entirely absent from both cheap drafts, and the source of a coverage-diff false-positive match — haiku's 'cn-1951-new-china-tariff-system,' actually about tariffs, was matched at a low 0.35 score against this event's earlier China-only form, confirming it was a scorer error, not a real duplicate) so the unit file's 8-event cap could still hold a full account of the lesson's actual three-way comparison.",
+   "source": {
+    "title": "普通高中教科书 历史 选择性必修1 国家制度与社会治理，人民教育出版社，2019 (pp. 86-109)",
+    "publisher": "人民教育出版社",
+    "year": 2019,
+    "grade": "Senior secondary (elective-compulsory 1)",
+    "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=7786158e-01d7-4544-a358-5759664c78ea&catalogType=tchMaterial&subCatalog=tchMaterial",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  }
+ ]
+}

@@ -180,6 +180,33 @@
   to see each other, both proposed `chaldiran-1514`. When isolated agents surface the
   same key, register it. (Corpus milestone the same day: exactly **1,000 events**,
   7 lanes, zero samples left.)
+- **2026-07-07 · the jurisdiction rule earned its keep (China lane).** First full run of
+  §2's dual-extraction: 23 modern-China units drafted independently by a CN-jurisdiction
+  provider and a US-jurisdiction one, then diffed. The verdict: ~15 genuine silent
+  omissions restored from the second jurisdiction's mirror — but they were mostly
+  *institutional* chapters (an entire WWII section, regime-consolidation pillars, library
+  development), not the political scandals the rule anticipated; the real drafter
+  signature is **quotable-drama bias, not censorship** — and it cut BOTH ways (one unit
+  skipped famous liberators for administrative documents). Fabrications were caught in
+  both directions too: the CN drafter injected plausible-but-unattested actors and dates;
+  the US drafter invented a Long March casualty figure and leaked one unit's content into
+  another. Meanwhile kimi content-filtered 2 of 3 CN fallback calls — including a
+  PRE-MODERN Ming–Qing chapter (lifetime filter tally: 3, all kimi) — while deepseek
+  drafted every sensitive unit clean. Both risk classes are real; they just live in
+  different places than the rule guessed. And the books themselves keep arguing the
+  project's premise: this lane's texts *stage* a Hippocratic-Oath↔大医精诚 comparison and
+  a Herodotus↔Sima Qian one, ask students what's shared — then omit Hungary 1956 entirely
+  and give 1989 exactly one subordinate clause. Divergence and kinship, same shelf.
+- **2026-07-07 · a gate is a teacher: the CJK tokenization saga.** A min-quote guard
+  tuned on Arabic counted whitespace words; Chinese has none. Every CJK quote read as
+  "one word — too short," and the retry feedback then *taught both drafters to strip
+  quotes entirely* (first run: 124 events, zero quotes) — a miscalibrated gate doesn't
+  just reject output, it reshapes it. Fixing it surfaced the same root cause in two more
+  validator sites (omission-segment filter, page-break shingles), found independently by
+  two auditors. One `_tokens()` helper now serves all three. Rules: regression-test every
+  gate against every script in the corpus before deploying; and when a run goes quiet,
+  remember a FAIL-only monitor cannot distinguish disaster from progress — watch OK
+  events whenever a new gate is live.
 - **2026-07-06 · a hub civilization is an alignment engine.** Egypt landed and the
   registry grew by ELEVEN keys in one day (27→38) — every one with verified events on
   both sides already in the corpus: Saqifa taught as constitutional founding (EG) vs

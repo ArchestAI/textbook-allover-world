@@ -1,0 +1,61 @@
+{
+ "unit": "cn-xb1-u1b-zhengzhi-zhidu-jindai-dangdai",
+ "deepseek_file": "data/drafts/cn/cn-xb1-u1b-zhengzhi-zhidu-jindai-dangdai.llm.json",
+ "haiku_file": "data/drafts/cn/cn-xb1-u1b-zhengzhi-zhidu-jindai-dangdai.haiku.json",
+ "matched": [
+  {
+   "haiku": "cn-republic-founded-1912",
+   "deepseek": "cn-republic-1912-provisional-constitution",
+   "score": 0.46
+  },
+  {
+   "haiku": "cn-song-jiaoren-assassination-1913",
+   "deepseek": "cn-song-jiaoren-assassination",
+   "score": 1.1
+  }
+ ],
+ "haiku_only_POSSIBLE_DEEPSEEK_OMISSIONS": [
+  {
+   "id": "cn-yuan-restoration-1915",
+   "year": 1915,
+   "title": "1915: Yuan Shikai restores the monarchy - and fails"
+  },
+  {
+   "id": "cn-kmt-tutelage-1928-1948",
+   "year": 1928,
+   "title": "1928-1948: The KMT's Tutelage - dictatorship dressed as transition"
+  },
+  {
+   "id": "cn-ccp-soviet-republic-1931",
+   "year": 1931,
+   "title": "1931: The Chinese Soviet Republic - the CCP's system experiment"
+  },
+  {
+   "id": "cn-prc-founded-1949",
+   "year": 1949,
+   "title": "1949: The People's Republic - people's power made law"
+  }
+ ],
+ "deepseek_only": [
+  {
+   "id": "cn-three-thirds-system",
+   "year": 1941,
+   "title": "The 'Three-Thirds System' in the Anti-Japanese Base Areas"
+  },
+  {
+   "id": "cn-1954-constitution",
+   "year": 1954,
+   "title": "1954 Constitution Establishes the People's Congress System"
+  },
+  {
+   "id": "cn-shang-yang-reform",
+   "year": -356,
+   "title": "Shang Yang's Reforms (356–350 BCE)"
+  },
+  {
+   "id": "cn-1978-third-plenum",
+   "year": 1978,
+   "title": "The Third Plenary Session of the 11th Central Committee (1978)"
+  }
+ ]
+}

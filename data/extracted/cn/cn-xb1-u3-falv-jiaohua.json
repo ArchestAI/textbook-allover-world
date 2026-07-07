@@ -1,0 +1,287 @@
+{
+ "events": [
+  {
+   "id": "cn-zi-chan-casting-law",
+   "country": "CN",
+   "subject": "national-history",
+   "title": {
+    "en": "Zi Chan's Written Law and the Legalist Turn That Unified Qin",
+    "local": "子产铸刑书与法家的胜利"
+   },
+   "date": {
+    "start": -536,
+    "end": -221,
+    "precision": "era",
+    "display": "536–221 BCE (Spring and Autumn's first written law to Qin's unification)"
+   },
+   "location": ["Zheng state (modern Henan, China)", "China (Warring States)"],
+   "actors": ["Zi Chan (Zheng minister)", "Shu Xiang (Jin official, opponent)", "Confucius", "Mencius", "Shang Yang", "Han Feizi", "King Zheng of Qin (First Emperor)"],
+   "summary_as_taught": "In the Spring and Autumn period, Zi Chan of the Zheng state cast penal laws onto metal vessels, creating the first written law in Chinese history and igniting an early debate over rule by law versus rule by virtue. That debate hardened in the Warring States: Confucius and Mencius held human nature was good and urged rulers to govern through benevolence, while Shang Yang and Han Feizi held it was bad and pressed for strict law and clear reward and punishment. The chapter is candid that Confucian benevolence could not deliver the wealth and military strength Warring States rulers needed, while Legalism could — when King Zheng of Qin read Han Feizi's writings he declared he would die without regret if he could meet the man himself, and under Legalist guidance Qin grew rich and strong, unified the six states, and founded China's first centralized empire.",
+   "quote": {
+    "text": "郑国的子产“铸刑书”，把刑法浇铸在金属器皿上，制定了中国历史上最早的成文法。",
+    "translation_en": "Zi Chan of the Zheng state 'cast the penal law,' pouring the penal code onto metal vessels, establishing the earliest written law in Chinese history.",
+    "locator": "p. 45"
+   },
+   "themes": ["state-building", "unification"],
+   "emphasis": 5,
+   "framing_notes": "The chapter uses Zi Chan's origin-story to open a debate it then resolves with a clear practical verdict: Legalism, not Confucian virtue, suited the Warring States' struggle for survival, and the chapter draws a direct causal line from Han Feizi's doctrine to Qin's unification. Companion piece to the Tang Code's later fusion of the two traditions. Enriched via chapter-objective audit: the chapter's own first stated learning objective ('先秦时期成文法的产生过程，以及...德治、法治关系的讨论') covers both halves of this story; the primary draft captured only the Zi Chan origin point and dropped the debate and its Qin-unification payoff entirely. (Kept as one event, not two, to respect the unit file's 3-8 event cap.)",
+   "source": {
+    "title": "普通高中教科书 历史 选择性必修1 国家制度与社会治理，人民教育出版社，2019 (pp. 44-60)",
+    "publisher": "人民教育出版社",
+    "year": 2019,
+    "grade": "Senior secondary (elective-compulsory 1)",
+    "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=7786158e-01d7-4544-a358-5759664c78ea&catalogType=tchMaterial&subCatalog=tchMaterial",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "cn-tang-code",
+   "country": "CN",
+   "subject": "national-history",
+   "title": {
+    "en": "The Tang Code: symbol of the maturation of the Chinese legal system",
+    "local": "《唐律疏议》"
+   },
+   "date": {
+    "start": 653,
+    "precision": "year",
+    "display": "653 CE (Tang dynasty)"
+   },
+   "location": ["China"],
+   "actors": ["Tang Gaozong (Emperor)", "legal scholars of the Tang court"],
+   "summary_as_taught": "The Tang Code (the Yonghui Code and its commentary, known as the Tang Code Commentary) is the earliest and most complete feudal legal code surviving in China, marking the maturation of the Chinese legal tradition. It integrated Confucian ethics with legal rules so thoroughly that dozens of statutes protected filial piety alone. The chapter presents it as the template later dynasties built their own laws upon, and as the emblem of law and ritual fused into a single system.",
+   "quote": {
+    "text": "《唐律疏议》继承了汉魏以来法律制定和阐释的经验，是中国现存最早、最为完整的封建法典，是中华法系确立的标志。",
+    "translation_en": "The Tang Code Commentary inherited the experience of legal formulation and interpretation since the Han and Wei dynasties; it is the earliest and most complete feudal code in existence in China, and is the symbol of the establishment of the Chinese legal system.",
+    "locator": "p. 47"
+   },
+   "themes": ["state-building"],
+   "emphasis": 5,
+   "framing_notes": "The chapter directly uses the phrase 'symbol of the establishment of the Chinese legal system' (中华法系确立的标志). The Tang Code is held up as a peak of legal achievement and a fusion of Confucian morality with law.",
+   "source": {
+    "title": "普通高中教科书 历史 选择性必修1 国家制度与社会治理，人民教育出版社，2019 (pp. 44-60)",
+    "publisher": "人民教育出版社",
+    "year": 2019,
+    "grade": "Senior secondary (elective-compulsory 1)",
+    "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=7786158e-01d7-4544-a358-5759664c78ea&catalogType=tchMaterial&subCatalog=tchMaterial",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "cn-xiangyue-village-covenants",
+   "country": "CN",
+   "subject": "national-history",
+   "title": {
+    "en": "Village Covenants: moral instruction reaching the grassroots",
+    "local": "乡约教化"
+   },
+   "date": {
+    "start": 1050,
+    "end": 1750,
+    "precision": "era",
+    "display": "11th–18th century (Northern Song to Qing dynasty)"
+   },
+   "location": ["China"],
+   "actors": ["Lü Dajun (Northern Song)", "Zhu Yuanzhang (Ming Taizu)", "Kangxi Emperor", "Yongzheng Emperor"],
+   "summary_as_taught": "Beginning in the Song dynasty, the chapter teaches, Confucian scholars carried moral instruction down to village level through 'covenants' (xiangyue): the Lü brothers' Lü Family Village Covenant urged neighbors to encourage each other's virtue, correct each other's faults, and aid one another in hardship. In the late Ming, covenants turned to publicly reciting the Hongwu Emperor's Six Maxims and gradually took on real coercive force, so that those who broke them could be reported to the authorities. The Qing continued the practice with the Kangxi Emperor's Sixteen Maxims, so that a system Confucian literati had started as voluntary moral suasion ended up administered by the state and, in the chapter's own words, merged with law.",
+   "quote": {
+    "text": "一、德业相劝；二、过失相规；三、礼俗相交；四、患难相恤。",
+    "translation_en": "First, encourage one another in virtue and conduct; second, correct one another's faults; third, treat one another according to ritual and custom; fourth, aid one another in hardship.",
+    "locator": "p. 48"
+   },
+   "themes": ["state-building"],
+   "emphasis": 4,
+   "framing_notes": "The chapter narrates this as an evolution, not a static institution: what began as scholar-led moral education was absorbed and given binding force by government, becoming — in the chapter's own words — merged with law. A clean illustration of the unit's core theme, that law (fa) and moral instruction (jiaohua) were never taught as separate strands in Chinese governance. Added via coverage-diff (haiku_only 'cn-local-covenants-moral-education'): this institution is the concrete embodiment of 'jiaohua,' half the unit's own title, and was entirely absent from the primary draft.",
+   "source": {
+    "title": "普通高中教科书 历史 选择性必修1 国家制度与社会治理，人民教育出版社，2019 (pp. 44-60)",
+    "publisher": "人民教育出版社",
+    "year": 2019,
+    "grade": "Senior secondary (elective-compulsory 1)",
+    "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=7786158e-01d7-4544-a358-5759664c78ea&catalogType=tchMaterial&subCatalog=tchMaterial",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "cn-western-legal-origins",
+   "country": "CN",
+   "subject": "world-history",
+   "title": {
+    "en": "Origins of Western Law: from Roman Law to the Napoleonic Code",
+    "local": "近代西方法律制度的渊源"
+   },
+   "date": {
+    "start": -450,
+    "end": 1804,
+    "precision": "era",
+    "display": "c. 450 BCE – 1804 CE"
+   },
+   "location": ["Rome (Italy)", "England", "France"],
+   "actors": ["Roman Republic", "Justinian I", "English barons", "King John of England", "Napoleon Bonaparte"],
+   "summary_as_taught": "The chapter traces Western law to Rome's Twelve Tables (c. 450 BCE), issued to ease conflict between commoners and nobles, and to Justinian's 6th-century Corpus Juris Civilis, called the highest achievement of ancient Roman law. In England, courts and circuit judges built up a common law from custom, capped by the 1215 Magna Carta's principles that law is supreme and royal power is limited; in France, the 1789 Revolution and Napoleon's 1804 Civil Code founded a rival tradition of comprehensive written codes. The chapter distills the result into two families it expects students to compare: common law, where judges may set precedent, and civil law, where written codes govern and judges play a narrower role — with individual rights, separation of powers, and procedural protections like the presumption of innocence common to both.",
+   "quote": {
+    "text": "13世纪，英国通过《大宪章》，确立了法律至上和王权有限的原则。",
+    "translation_en": "In the 13th century, England adopted the Magna Carta, establishing the principles of legal supremacy and limited royal power.",
+    "locator": "p. 51"
+   },
+   "themes": ["state-building"],
+   "emphasis": 4,
+   "framing_notes": "Presented as parallel, descriptive world history rather than a value judgment — but the chapter does note the class limits of these systems (property determined legal standing; women, Black Americans and Indigenous peoples were still fighting for full civil rights into the 20th century), a critical aside the unit's China-focused sections do not turn on themselves. Expanded from the primary draft's Roman-law-to-Magna-Carta scope to include the Napoleonic Code and the common-law/civil-law comparison the chapter itself draws, per the chapter's own objective ('了解近代西方法律制度的渊源和基本特征').",
+   "source": {
+    "title": "普通高中教科书 历史 选择性必修1 国家制度与社会治理，人民教育出版社，2019 (pp. 44-60)",
+    "publisher": "人民教育出版社",
+    "year": 2019,
+    "grade": "Senior secondary (elective-compulsory 1)",
+    "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=7786158e-01d7-4544-a358-5759664c78ea&catalogType=tchMaterial&subCatalog=tchMaterial",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "cn-religious-ethics-western-instruction",
+   "country": "CN",
+   "subject": "world-history",
+   "title": {
+    "en": "The Church's Moral Instruction and the Inquisition in Christian Europe",
+    "local": "宗教伦理与教化"
+   },
+   "date": {
+    "start": 392,
+    "end": 1820,
+    "precision": "era",
+    "display": "392–1820 CE"
+   },
+   "location": ["Rome", "Spain", "Geneva"],
+   "actors": ["the Catholic Church", "Spanish Inquisition", "Michael Servetus", "Martin Luther"],
+   "summary_as_taught": "After Christianity became Rome's state religion in 392, the chapter teaches, the Church shaped nearly every corner of medieval European life — marriage, funerals, festivals, schooling — while also preserving classical learning through monastic copying. But the chapter does not soften the coercive side of this instruction: it tolerated no dissenting voice, and Spain's crown-controlled Inquisition, founded in 1480, had tried more than 300,000 people as heretics by 1820, sending over 100,000 to be burned. The Reformation later split the Church into Catholic and Protestant camps, and the chapter notes that reformers persecuted rivals in turn — Calvinists burned the Spanish scientist Michael Servetus at Geneva in 1553 — before closing with Marx and Engels' verdict that every law expresses the outlook of whichever class holds power.",
+   "quote": {
+    "text": "1480年，西班牙建立了国王控制的宗教法庭，以此来打击异己。到1820 年，西班牙宗教法庭审判的“异端”有30多万人，其中10多万人被判处火刑。",
+    "translation_en": "In 1480, Spain established a crown-controlled Inquisition to strike down dissenters. By 1820, Spain's Inquisition had tried more than 300,000 people as 'heretics,' of whom over 100,000 were sentenced to be burned at the stake.",
+    "locator": "p. 53"
+   },
+   "themes": [],
+   "themes_proposed": ["religious-social-control"],
+   "emphasis": 4,
+   "framing_notes": "A notably unsentimental telling for a unit that otherwise treats Chinese moral instruction (jiaohua) with warmth: the chapter pairs the Church's genuine civilizing role with dispassionate persecution statistics and closes on a Marxist reading of law as class interest, framing Western religious ethics far more critically than the unit frames its own tradition of ritual and covenant. Added via chapter-objective audit (not the coverage-diff): 'knowing religious ethics' role in Western social development' is the chapter's own third stated objective, and this whole section — a full page — was missing from both cheap drafts, which favored the more celebrated Magna-Carta/Napoleonic-Code narrative instead.",
+   "alignment": {
+    "also": ["protestant-reformation"]
+   },
+   "source": {
+    "title": "普通高中教科书 历史 选择性必修1 国家制度与社会治理，人民教育出版社，2019 (pp. 44-60)",
+    "publisher": "人民教育出版社",
+    "year": 2019,
+    "grade": "Senior secondary (elective-compulsory 1)",
+    "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=7786158e-01d7-4544-a358-5759664c78ea&catalogType=tchMaterial&subCatalog=tchMaterial",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "cn-1954-constitution-legal-system",
+   "country": "CN",
+   "subject": "national-history",
+   "title": {
+    "en": "The 1954 Constitution and the long build to a complete socialist legal system",
+    "local": "1954年《中华人民共和国宪法》与法治建设"
+   },
+   "date": {
+    "start": 1954,
+    "end": 2010,
+    "precision": "era",
+    "display": "1954–2010"
+   },
+   "location": ["Beijing, China"],
+   "actors": ["First National People's Congress"],
+   "summary_as_taught": "In 1954, the First National People's Congress adopted the Constitution of the People's Republic of China along with organic laws for the State Council, the People's Courts and the People's Procuratorate, establishing socialist China's political, legislative and judicial systems and laying the first foundation for its rule of law. The chapter is candid that this foundation was badly damaged during the Cultural Revolution, and traces its slow rebuilding afterward — through the 1982 Constitution, a run of basic laws, and constitutional amendments in 1999 and 2004 — until, by the end of 2010, it reports, a complete system of socialist law with Chinese characteristics had formed, a milestone the chapter calls a marker of China's maturing socialist system.",
+   "quote": {
+    "text": "1954年，第一届全国人民代表大会第一次会议制定了《中华人民共和国宪法》《中华人民共和国国务院组织法》《中华人民共和国人民法院组织法》《中华人民共和国人民检察院组织法》，确立了社会主义中国的政治制度、立法制度、司法制度，初步奠定了中国法治建设的基础。",
+    "translation_en": "In 1954, the First Session of the First National People's Congress enacted the Constitution of the People's Republic of China, the Organic Law of the State Council, the Organic Law of the People's Courts, and the Organic Law of the People's Procuratorate, establishing the political, legislative, and judicial systems of socialist China and initially laying the foundation for China's rule of law construction.",
+    "locator": "p. 55"
+   },
+   "themes": ["state-building"],
+   "emphasis": 5,
+   "framing_notes": "The chapter's own arc: foundation (1954) to severe damage ('文化大革命'时期，社会主义法制遭到严重破坏') to patient reconstruction to a declared 2010 milestone. The Cultural Revolution's toll on the legal system is stated plainly. Note: id disambiguated from the political-institutions unit's own 'cn-1954-constitution' event (same year, different angle: that unit centers the People's Congress system; this one centers the legal/judicial system) to avoid a cross-unit id collision. Extended from the primary draft's 1954-only scope to include the chapter's own 2010 milestone statement, resolving the coverage-diff's 'cn-socialist-legal-construction-1949-2010' candidate by enrichment rather than a separate event (the arc's start and current-era end were already covered by this event and cn-2020-civil-code).",
+   "source": {
+    "title": "普通高中教科书 历史 选择性必修1 国家制度与社会治理，人民教育出版社，2019 (pp. 44-60)",
+    "publisher": "人民教育出版社",
+    "year": 2019,
+    "grade": "Senior secondary (elective-compulsory 1)",
+    "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=7786158e-01d7-4544-a358-5759664c78ea&catalogType=tchMaterial&subCatalog=tchMaterial",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "cn-2020-civil-code",
+   "country": "CN",
+   "subject": "national-history",
+   "title": {
+    "en": "The 2020 Civil Code: 'an encyclopedia of social life'",
+    "local": "《中华人民共和国民法典》"
+   },
+   "date": {
+    "start": 2020,
+    "precision": "month",
+    "display": "May 2020"
+   },
+   "location": ["Beijing, China"],
+   "actors": ["National People's Congress"],
+   "summary_as_taught": "In May 2020, the Third Session of the 13th National People's Congress passed the Civil Code of the People's Republic of China, the first law in PRC history to be named a 'code.' The chapter describes it as an 'encyclopedia of social life,' systematizing 70 years of civil legal norms, drawing on 5,000 years of Chinese legal culture, and borrowing from global legal civilization. It is presented as a landmark of socialist rule of law with Chinese characteristics, explicitly protecting rights of life, health, property, and personal dignity.",
+   "quote": {
+    "text": "2020年5月，十三届全国人大三次会议通过了《中华人民共和国民法典》。",
+    "translation_en": "In May 2020, the Third Session of the 13th National People's Congress adopted the Civil Code of the People's Republic of China.",
+    "locator": "p. 56"
+   },
+   "themes": ["state-building"],
+   "emphasis": 5,
+   "framing_notes": "The chapter devotes nearly a full page to praising the Civil Code, calling it a symbol of the maturity of the socialist legal system and explicitly naming the rights it protects. The quote is the simplest verbatim statement of its passage.",
+   "source": {
+    "title": "普通高中教科书 历史 选择性必修1 国家制度与社会治理，人民教育出版社，2019 (pp. 44-60)",
+    "publisher": "人民教育出版社",
+    "year": 2019,
+    "grade": "Senior secondary (elective-compulsory 1)",
+    "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=7786158e-01d7-4544-a358-5759664c78ea&catalogType=tchMaterial&subCatalog=tchMaterial",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "cn-core-values-spiritual-civilization",
+   "country": "CN",
+   "subject": "national-history",
+   "title": {
+    "en": "Socialist Core Values and the Moral Models Who Embody Them",
+    "local": "社会主义核心价值观与道德模范"
+   },
+   "date": {
+    "start": 1981,
+    "end": 2012,
+    "precision": "era",
+    "display": "1980s–2012"
+   },
+   "location": ["China"],
+   "actors": ["CCP Central Committee", "Huang Danian", "Yang Shanzhou"],
+   "summary_as_taught": "Alongside its legal system, the chapter teaches, China built a parallel campaign of moral instruction: the 1980s' 'Five Stresses, Four Points of Beauty and Three Loves,' then 1990s civility campaigns, then a 2001 citizen-morality outline, culminating in the Party's 2012 formulation of twelve socialist core values spanning the national, social and individual levels. The chapter grounds these abstractions in two named moral models: Huang Danian, a geophysicist who gave up a comfortable career abroad and worked himself to death at 58 advancing China's technology, and Yang Shanzhou, a retired official who spent twenty years personally reforesting a mountain. Both are held up as proof that the values become real when, in the chapter's words, 'every person starts from small things, from one small step at a time.'",
+   "quote": {
+    "text": "培育和践行社会主义核心价值观，涌现出杨善洲、黄大年等一大批热爱祖国、奉献人民、自强不息、砥砺前行、积极进取、崇德向善的全国道德模范。",
+    "translation_en": "In cultivating and practicing the socialist core values, a great number of national moral models have emerged — Yang Shanzhou, Huang Danian and others — who love their country, give themselves to the people, are self-reliant, press forward, strive to improve, and honor virtue.",
+    "locator": "p. 59"
+   },
+   "themes": [],
+   "themes_proposed": ["moral-exemplar"],
+   "emphasis": 4,
+   "framing_notes": "Mirrors the ancient xiangyue material earlier in the same unit: once again the chapter pairs an abstract moral-education campaign with named exemplars whose biography makes the abstraction feel personal and attainable, a recurring device across both the unit's ancient and contemporary halves. Added via coverage-diff (haiku_only 'cn-core-values-spiritual-civilization'): 'spiritual civilization construction' is the chapter's own fourth stated objective and this entire second half of the lesson — including its only named contemporary individuals — was missing from the primary draft, which covered only the rule-of-law half of the same lesson.",
+   "source": {
+    "title": "普通高中教科书 历史 选择性必修1 国家制度与社会治理，人民教育出版社，2019 (pp. 44-60)",
+    "publisher": "人民教育出版社",
+    "year": 2019,
+    "grade": "Senior secondary (elective-compulsory 1)",
+    "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=7786158e-01d7-4544-a358-5759664c78ea&catalogType=tchMaterial&subCatalog=tchMaterial",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  }
+ ]
+}
