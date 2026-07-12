@@ -101,6 +101,19 @@
   RTL-correct pass) AFTER drafting, changing the artifact landscape underneath the
   flags. Rule: a source re-extraction invalidates draft-time flags — re-run
   `--validate-only` against CURRENT source before auditing.
+- **2026-07-10 · a rule without a gate drifts.** The ≤2-sentence quote posture existed
+  from day 1 in prose (prior-art §4, PLAYBOOK §1) but had no T0 gate — the first
+  mechanical sweep (open-sourcing prep) found 22 events with empty `source.url` and
+  ~1 in 14 quotes over the limit, across every lane. Meanwhile every rule the
+  validator actually gates (verbatim quotes, theme vocabulary, dates) drifted zero
+  times in 9 lanes. A posture rule is only as durable as its gate; the publication
+  posture now has one (`scripts/check_quote_compliance.py`, run per release). Echo of
+  the CJK lesson, second verse: the sweep's own sentence counter had to be taught
+  every script in the corpus — Greek π.Χ., Turkish «II. Mehmed» ordinals,
+  Arabic-Indic list numerals, CJK trailing 」 — 29 of its first 105 flags were the
+  counter's own artifacts (a sonnet classification fleet caught all five artifact
+  families in one pass). Regression-test every new gate against every script; the
+  rule already existed and was still under-applied the first time.
 
 ## Ops & harness
 
@@ -151,6 +164,16 @@
   slot offsets — levels were never actual rows, so level-clean layouts overlapped
   on screen (latent at 449, visible at 1,000). When placement is 2-D, collide
   rectangles, not row abstractions (viz/index.html rebuildLabels).
+- **2026-07-10 · official portals rot and gate fast.** Eight days after acquisition,
+  ALL five CONALITEG manifest URLs 404'd — the portal silently dropped its year-prefix
+  paths (books live on at bare paths; 145 URLs re-pointed corpus-wide the same day).
+  The same day's checks found NHK Kokokoza newly behind a login (our content predates
+  the gate via Wayback) and smartedu detail pages 403 to anonymous fetch. A lane's
+  link set starts decaying the day it lands; the manifest's record of *what* was
+  published is the durable citation — URLs are perishable pointers to it. Rule: link
+  sweep before every release (first one recorded in docs/RIGHTS.md); the Egypt
+  pattern (official page + acquisition URL + checksum) is the gold standard because
+  identity survives dead links.
 
 ## Data & meaning
 
@@ -226,3 +249,16 @@
   machine as the corpus grows past it. Fix: scale bounds now derive from the data at
   load + a compressed deep-time shelf so prehistory is *visible*, and the zoom rebuild
   reports "N of 1,000 events in view" so nothing hides (viz/index.html).
+- **2026-07-10 · the copyright risk lives in what textbooks quote, not in the
+  textbooks.** The 9-lane rights pass (docs/RIGHTS.md) found zero RED sources: every
+  jurisdiction's own statute carries a quotation right that covers the facts +
+  short-cited-quotes posture (Iran 1970 Act §7, Egypt 82/2002 §171, PRC §24(2),
+  India §52, Greece §19, Turkey iktibas §35, Ethiopia §10-11, Mexico LFDA §148,
+  Japan §32) — the day-1 posture design held up in five legal traditions. The real
+  exposure is third-party content *embedded in* the books: Turkey's paid stock
+  photos (never redistribute images), and the Mexican literature corpus quoting
+  living/recent authors (a Bradbury story reproduced whole by the textbook; Kundera,
+  Rulfo, Monterroso) — a ministry's own prose is the *safest* thing we quote. The
+  quote-length flags cluster the same way: 59 of 105 were the textbooks themselves
+  quoting primary sources, 42 of those public-domain. Posture consequence: length
+  discipline matters most exactly where the underlying author is modern.
