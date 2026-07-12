@@ -1,5 +1,7 @@
 {
  "country": "EG",
+ "license_notes": "YELLOW — Egyptian MoETE (studentbooks.moe.gov.eg via its own elearnningcontent CDN), all rights reserved; cover states books may not be circulated outside the Ministry, but Law 82/2002 Art.171 grants an explicit teaching/quotation exception with attribution, and Art.141's public-domain carve-out (official documents only) does not reach textbooks — facts + ≤2-sentence cited quotes fit the statutory exception; keep quotes minimal given the ministry's own no-circulation notice.",
+ "rights_checked": "2026-07-10",
  "acquisition_route": "Official portals (studentbooks.moe.gov.eg, moe.gov.eg) return HTTP 403 outside Egypt (geo-fence re-confirmed 2026-07-06 with browser and curl). The PDFs were instead pulled DIRECTLY from the ministry's own e-learning content CDN (elearnningcontent.blob.core.windows.net, Azure Blob Storage) which backs those portals and is not geo-fenced. Exact blob URLs were discovered via Egyptian mirror/teacher sites (myschool77.com, egyyfast.blogspot.com, eg.afedne.com) that link the ministry CDN. Every downloaded file's MD5 matches the CDN's Content-MD5 header, so these are the ministry's bytes, not a mirror's re-upload.",
  "sources": [
   {

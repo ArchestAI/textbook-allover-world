@@ -1,5 +1,7 @@
 {
   "country": "MX",
+  "license_notes": "YELLOW — © SEP/CONALITEG; conventionally copyrighted (LFDA Art. 29: 100-year term, no government-work carve-out; Art. 83 vests rights in SEP). 'Distribución gratuita, prohibida su venta' bars sale only; no CONALITEG-specific reuse terms exist (gob.mx/terminos governs downloading materials, not excerpting). We rely on LFDA Art. 148 fracc. I & III (cited quotation / research-criticism reproduction, source credited). URLs re-pointed 2026-07-10: portal dropped the /2021/ and /20/ path prefixes — all five books now live at bare paths (verified 200).",
+  "rights_checked": "2026-07-10",
   "sources": [
     {
       "id": "mx-sep-tbc-historia-mexico-1",
@@ -11,7 +13,7 @@
       "subject": "national-history",
       "language": "es",
       "source_pdf": "data/sources/mx/historia-de-mexico-1.pdf",
-      "url": "https://libros.conaliteg.gob.mx/2021/TB3HA.htm",
+      "url": "https://libros.conaliteg.gob.mx/TB3HA.htm",
       "structure": "7 bloques, 197 PDF pages. PDF quirk: each spread appears twice (pages 2k and 2k+1 are near-identical); text extracted from even pages only.",
       "license": "© SEP / CONALITEG. Official free textbooks (libros de texto gratuitos), 'Distribución gratuita, prohibida su venta'; official page-viewer editions at libros.conaliteg.gob.mx. We store extracted facts and short cited quotes only; see docs/prior-art.md §4.",
       "files": [
@@ -32,7 +34,7 @@
       "subject": "national-history",
       "language": "es",
       "source_pdf": "data/sources/mx/historia-de-mexico-2.pdf",
-      "url": "https://libros.conaliteg.gob.mx/2021/TB4HA.htm",
+      "url": "https://libros.conaliteg.gob.mx/TB4HA.htm",
       "structure": "7 bloques, 250 PDF pages (printed page = PDF page - 2). PDF quirk: most pages carry leftover render layers of another page of the same bloque before the real page content; cleaned by page-number-marker segmentation + shingle dedupe.",
       "license": "© SEP / CONALITEG. Official free textbooks (libros de texto gratuitos), 'Distribución gratuita, prohibida su venta'; official page-viewer editions at libros.conaliteg.gob.mx. We store extracted facts and short cited quotes only; see docs/prior-art.md §4.",
       "files": [
@@ -55,7 +57,7 @@
       "subject": "world-history",
       "language": "es",
       "source_pdf": "data/sources/mx/historia-universal-contemporanea.pdf",
-      "url": "https://libros.conaliteg.gob.mx/2021/TB6HA.htm",
+      "url": "https://libros.conaliteg.gob.mx/TB6HA.htm",
       "structure": "5 bloques, 263 PDF pages. PDF quirk: one display font lacks a ToUnicode map, so headings/box text extract as shifted glyph codes; decoded programmatically (+0x1D shift with accent/ligature table) during unit building.",
       "license": "© SEP / CONALITEG. Official free textbooks (libros de texto gratuitos), 'Distribución gratuita, prohibida su venta'; official page-viewer editions at libros.conaliteg.gob.mx. We store extracted facts and short cited quotes only; see docs/prior-art.md §4.",
       "files": [
@@ -77,7 +79,7 @@
       "subject": "literature",
       "language": "es",
       "source_pdf": "data/sources/mx/literatura-1.pdf",
-      "url": "https://libros.conaliteg.gob.mx/20/TB3LA.htm",
+      "url": "https://libros.conaliteg.gob.mx/TB3LA.htm",
       "structure": "6 bloques, 383 PDF pages. PDF quirk: many pages carry trailing leftover render layers of other pages; cleaned by digit-line truncation + shingle dedupe.",
       "license": "© SEP / CONALITEG. Official free textbooks (libros de texto gratuitos), 'Distribución gratuita, prohibida su venta'; official page-viewer editions at libros.conaliteg.gob.mx. We store extracted facts and short cited quotes only; see docs/prior-art.md §4.",
       "files": [
@@ -101,7 +103,7 @@
       "subject": "literature",
       "language": "es",
       "source_pdf": "data/sources/mx/literatura-2.pdf",
-      "url": "https://libros.conaliteg.gob.mx/20/TB4LA.htm",
+      "url": "https://libros.conaliteg.gob.mx/TB4LA.htm",
       "structure": "6 bloques, 212 PDF pages. PDF quirk: each spread appears twice (pages 2k and 2k+1 near-identical); text extracted from even pages only.",
       "license": "© SEP / CONALITEG. Official free textbooks (libros de texto gratuitos), 'Distribución gratuita, prohibida su venta'; official page-viewer editions at libros.conaliteg.gob.mx. We store extracted facts and short cited quotes only; see docs/prior-art.md §4.",
       "files": [

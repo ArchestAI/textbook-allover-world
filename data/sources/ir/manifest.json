@@ -1,5 +1,7 @@
 {
  "country": "IR",
+ "license_notes": "GREEN — OERP/Iranian MoE (chap.sch.ir), all rights reserved but Iran has no copyright relations with the US (Copyright Office Circular 38a: 'None') and its 1970 Act §7 grants an explicit quotation right for educational/scientific use with attribution; the portal's anti-piracy notice targets unauthorized full-file mirrors, not short cited quotation — facts + ≤2-sentence quotes with citation are safe.",
+ "rights_checked": "2026-07-10",
  "sources": [
   {
    "id": "ir-tarikh1-bastan",
@@ -280,11 +282,11 @@
  ],
  "_rebuild_note": "2026-07-02: all unit .txt files re-extracted with PyMuPDF — the original pypdf extraction scrambled RTL word order, causing systematic quote-validation failures.",
  "extraction_status": {
-  "updated": "2026-07-06",
-  "summary": "All 3 books extracted & Tier-3 verified: tarikh1 (7 units), tarikh2 (9 units), tarikh3 (8 units) — 140 events, lane consolidated (countries.json, 10 alignment threads incl. chaldiran-1514, mongol-invasions, iranian-constitutional-revolution, iran-iraq-war, resource-sovereignty).",
+  "updated": "2026-07-10",
+  "summary": "All 3 books extracted & Tier-3 verified: tarikh1 (7 units), tarikh2 (9 units), tarikh3 (8 units) — 141 events (140 at consolidation + the queued women-of-Mashruteh sidebar, added 2026-07-10), lane consolidated (countries.json, 10 alignment threads incl. chaldiran-1514, mongol-invasions, iranian-constitutional-revolution, iran-iraq-war, resource-sovereignty).",
   "known_issues": [
    "Source txt artifacts (documented in docs/FIELD-NOTES.md): ZWNJ chunk-transposition + lam-alef inversion; ~8 quotes dropped as unrecoverable rather than approximated (no quote beats a wrong quote).",
-   "Omission recorded as data: tarikh3 p.83 sidebar 'نقش زنان در انقلاب مشروطیت' (women donating jewelry to found the National Bank; street demonstrations) not yet extracted — queued as a women-rising candidate event.",
+   "RESOLVED 2026-07-10: the tarikh3 women-of-Mashruteh sidebar (PDF p.83 = printed p.73, 'نقش زنان در انقلاب مشروطیت') is now extracted as ir-women-of-mashruteh (women-rising + resource-sovereignty). The sidebar sits in a ZWNJ-transposed stretch of the unit txt, so the quote was render-checked against the page image; one clean-order sentence carried as the quote, the jewelry-donation detail as summary fact.",
    "Sacred-Defense unit teaches sacralized war framing at unit level, but event-level prose did not attach death-in-duty explicitly; honored-sacrifice membership deliberately withheld (restraint rule)."
   ]
  }

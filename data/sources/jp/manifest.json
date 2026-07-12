@@ -1,5 +1,7 @@
 {
  "country": "JP",
+ "license_notes": "MIXED, per layer (see per-source license_notes + docs/RIGHTS.md): MEXT commentary GREEN (site ToU is CC BY 4.0-compatible, 政府標準利用規約2.0 — attribution required); Aozora/Wikisource public-domain texts GREEN (Aozora's 取り扱い規準 explicitly permits free reuse; author list verified clear of the 2018 term extension and 戦時加算); NHK Kokokoza YELLOW (all-rights-reserved default, Art. 32(1) quotation is the operative basis; live site now login-gated, content via Wayback snapshots); publisher 編修趣意書 GREEN-ish (MEXT-stated public-research purpose + Art. 32); Yamakawa 見本紙面 YELLOW — highest-risk item in the lane, short cited quotes only, never bulk excerpts.",
+ "rights_checked": "2026-07-10",
  "sources": [
   {
    "id": "jp-nhk-kokokoza-sekaishi",
@@ -26,7 +28,8 @@
    "extraction": {
     "method": "Wayback CDX enumeration of nhk.or.jp/kokokoza/tv/sekaishi/archive/20_sekaishi_*.pdf (40/40 captures, one truncated capture of lesson 39 replaced with the 2022-02-19 snapshot) → pypdf text extraction → boilerplate/furigana cleanup → grouped into 7 era units with per-lesson provenance headers.",
     "coverage": "Complete 2020 course, all 40 lessons. The 2015 run (2015sekaishi_01..40) and the re-hosted assets/memo/memo_00000006xx set exist in the archive as variants of the same course."
-   }
+   },
+   "license_notes": "YELLOW — © NHK. No permissive license or educational-reuse carve-out found (Art. 35 / SARTRAS cover in-lesson streaming, not republication); notices ('許可なく転載することを禁じます') stop at what the Copyright Act permits — Art. 32(1) quotation is the operative basis for ≤2-sentence cited quotes. Live site now behind NHK ONE login; content from Wayback 2019–2020 snapshots predating the gate."
   },
   {
    "id": "jp-nhk-kokokoza-nihonshi",
@@ -209,7 +212,8 @@
    "extraction": {
     "method": "Wayback CDX inventory -> curl (id_ raw-bytes endpoint, retries) all 40 lesson PDFs -> pypdf text extraction -> cleanup (page numbers, boilerplate headers, isolated furigana ruby lines) -> grouped into 8 chronological era units.",
     "coverage": "Complete: all 40 lessons of the 2019 season fetched and extracted (no failures). Lessons 41-48 do not exist: CDX shows the 2019 set (19_nihonshi_01..40), the 2015 set (nihonshi_01..40) and the 2024 memo set (digest-identical memo_00000005xx) all end at lesson 40; the archived 2020-04 course page lists exactly 40 PDFs."
-   }
+   },
+   "license_notes": "YELLOW — © NHK. Same posture as jp-nhk-kokokoza-sekaishi: Art. 32(1) quotation right, attributed short quotes only; Wayback snapshots predating the NHK ONE login gate."
   },
   {
    "id": "jp-mext-kaisetsu-chireki",
@@ -290,7 +294,8 @@
    "extraction": {
     "method": "pypdf text extraction of the three history-subject chapters (455-page PDF; print page = PDF page − 3) → header/furigana cleanup → paragraph reconstruction → curation keeping the content-prescribing prose (「〜については…を扱う/気付くようにする」 passages, 大項目/中項目 aims, boxed 学習指導要領 knowledge items ア, （内容の取扱い） mandates incl. 北方領土/竹島/尖閣, and interpretive worked examples 例：), dropping repeated classroom-pedagogy boilerplate. Each retained paragraph carries its print-page number [p.NNN].",
     "coverage": "歴史総合 complete (2 units), 日本史探究 complete (1 unit), 世界史探究 complete (2 units, split for the 60KB cap). 地理総合/地理探究 chapters out of scope. Raw chapters are 80-98k chars each; curation retains the prescriptive/interpretive layer (~15-20%)."
-   }
+   },
+   "license_notes": "GREEN — © MEXT, released under MEXT's Website Terms of Use (mext.go.jp/b_menu/1351168.htm), CC BY 4.0-compatible per 政府標準利用規約2.0: reproduction/adaptation/commercial use permitted with attribution (出典：文部科学省ホームページ + URL). A terms-of-use grant, not an Art. 13 public-domain claim (the 解説 is commentary, not the promulgated 告示)."
   },
   {
    "id": "jp-publisher-framing",
@@ -323,7 +328,8 @@
    "extraction": {
     "method": "shuisho PDFs: full pypdf text (whitespace-normalized). 見本紙面 digest: CID-font PDF — kept only pages whose body prose extracts cleanly (textbook pp.42,50,140,142,144); furigana ruby lines and production artifacts removed, CID-garbled quote marks restored (『』「」), unreadable runs marked 〔…中略（抽出不能部分）…〕, per-page textbook-page provenance.",
     "coverage": "Yamakawa 日探705 shuisho complete (both 対照表 docs incl. 配当授業時数 = per-era emphasis proxy); Tokyo Shoseki 歴総002 shuisho complete; digest sample spreads: 5 of 15 spread pages (天平文化 and 織豊政権/桃山文化 sections) — the cleanest-extracting ones under the 60KB unit cap."
-   }
+   },
+   "license_notes": "編修趣意書 (MEXT-hosted, publisher-authored): GREEN-ish — no explicit reuse license, but MEXT states a public-research purpose for hosting them (mext.go.jp/.../1364484.htm) and Art. 32 protects short cited quotation. 見本紙面 sample spreads: YELLOW — © 山川出版社, blanket rights-reserved (new-textbook.yamakawa.co.jp); highest-risk item in the JP lane: facts + short cited quotes only, never bulk excerpts, no redistribution."
   },
   {
    "id": "jp-tokyoshoseki-genbun-literature-canon",
@@ -393,7 +399,8 @@
     "method": "Syllabus/shuisho: pypdf full text (kaisetsu: AES decrypt with empty password). Canon identified from 全教材名 in the 年間指導計画例 (43pp): 現代文編=羅生門/城の崎にて/鏡/天井裏の時計/随筆2/詩歌(短歌抄・俳句抄・小景異情・一つのメルヘン・I was born・あいだ)/桜読み比べ; 古文編=児のそら寝・絵仏師良秀ほか説話/徒然草(4段)/方丈記/枕草子/伊勢物語(芥川・東下り・筒井筒・梓弓)/土佐日記(馬のはなむけ・羽根・帰京)/万葉・古今・新古今/竹取(天の羽衣・富士の山)/平家(木曽の最期)/奥の細道(漂泊の思ひ・平泉・大垣)/昔の犬は何と鳴く/文体の変遷; 漢文編=訓読の基本/故事成語(矛盾・助長・推敲)/寓話(借虎威・朝三暮四・塞翁馬)/絶句と律詩八首(鹿柴・春暁・送元二使安西・黄鶴楼・涼州詞・春望・香炉峰下)/文/史話(晏子之御・管鮑之交・臥薪嘗胆)/論語十章+『論語』の注釈を読む. Excerpts of ~18 works fetched from Aozora Bunko (羅生門127/方丈記975/山月記624/こころ773/舞姫2078/在りし日の歌219), ja.wikisource (竹取・土佐・徒然草・枕草子・おくのほそ道・万葉・古今・新古今), ja.wikibooks 原文翻刻 (伊勢物語・平家物語), zh.wikisource (韓非子・孟子・淮南子・戦国策・論語・唐詩) — each excerpt sliced programmatically from the fetched file and carries its own provenance line.",
     "coverage": "Complete canon list of the textbook; verbatim excerpts for the public-domain core (~18 works). NOT the textbook itself — upgrade when user's physical 言語文化 textbook scan arrives.",
     "findings": "(1) 『源氏物語』はこの必修教科書に不在 — 必修2単位の制約で物語は竹取・伊勢のみ; 源氏は選択「古典探究」送り. (2) 漢文(古典中国語)が「外国文学」ではなく「我が国の言語文化」として必修国語内で教えられる. (3) 現代文の定番でも著作権存続作品(城の崎にて・鏡等)と、国民テクスト化したPD作品(羅生門)が混在 — 羅生門は事実上全社採録."
-   }
+   },
+   "license_notes": "Canon-as-fact GREEN: which works are taught + their grouping is uncopyrightable curriculum fact; syllabus prose is © 東京書籍 (ten.tokyo-shoseki.co.jp/info/copyright/) — short cited quotes under Art. 32 only. Literature texts GREEN: public domain; Aozora 取り扱い規準 permits free copy/redistribution, no permission needed (volunteer attribution a courtesy); Wikisource/Wikibooks CC BY-SA wraps the transcription layer only. Authors verified clear of the 2018 life+70 extension (old 50-yr terms expired pre-cutoff) and of 戦時加算 (Allied-nationals only, N/A)."
   }
  ]
 }
