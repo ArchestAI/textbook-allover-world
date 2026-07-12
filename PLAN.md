@@ -10,12 +10,13 @@
 > rules, scripts, gotchas, consolidation checklist). This file is the roadmap; the playbook
 > is the how-to.
 >
-> **Status (2026-07-06):** SEVEN lanes complete & verified — India, Greece, Turkey,
-> Ethiopia, Japan, Mexico, Iran. **1,000 events, all verified-real, zero samples left.**
-> 27 alignment keys + 28-theme vocabulary (`resource-sovereignty` promoted MX+IR).
-> Live divergence threads: 1453 (GR/TR/JP/IR) · Chaldiran 1514 (TR/IR) · Cyprus 1974
-> (TR/GR) · Greco-Persian wars (GR/IR, both shores) · the Mongol century (IR/TR/JP —
-> Japan disagreeing with itself across its two courses) · atomic bombings (5 lanes).
+> **Status (2026-07-10):** NINE lanes complete & verified — India, Greece, Turkey,
+> Ethiopia, Japan, Mexico, Iran, Egypt, China. **1,432 events, all verified-real, zero
+> samples left.** 47 alignment keys + 38-theme vocabulary. Live divergence threads:
+> 1453 (GR/TR/JP/IR) · Greco-Persian wars (both shores) · the Mongol century (IR/TR/JP/CN)
+> · atomic bombings (5 lanes) · silk-road (3 shores) · korean-war (3 lanes) ·
+> alexander-conquests (4 lanes) · nakba-1948 + october-war-1973. Open-sourcing pass
+> begun 2026-07-10 (see docs/OPEN-SOURCING.md); current per-lane detail in PLAYBOOK §10.
 
 ## Phases
 
@@ -91,6 +92,11 @@ For each textbook/curriculum, an extraction pipeline (LLM-assisted, human-checka
   X as the verdict for all 7 lanes (78–100% over 100 randomized quizzes each; MX softest
   at 78%, bleeding to GR — their taught profiles genuinely overlap). The mechanism the
   quiz claims to measure is real in the data.
+- [x] Re-validated 2026-07-10 at 9 lanes (quiz reads data.js at runtime, so EG+CN joined
+  the scoring automatically): all 9 recovered by majority (60–100%); EG softest at 60%,
+  bleeding to GR/IR — the hub-civilization overlap FIELD-NOTES predicted; MX sharpened
+  78→88% as more lanes entered the z-scores. Quiz UI updated: dynamic lane count in the
+  footer, 10 newer spirits added to the result-page glossary.
 
 ### Phase 4 — Presentation
 - The world timeline: every civilization a lane, shared events connected across lanes

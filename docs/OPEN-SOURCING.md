@@ -1,5 +1,16 @@
 # Open-Sourcing Assessment — how big is the job?
 
+> **Progress 2026-07-10:** pass begun. Item 1 drafted (`LICENSE` MIT — swap to
+> Apache-2.0 is a 1-file change if preferred — + `LICENSE-DATA.md` CC BY 4.0 with the
+> quotes notice). Item 2 done mechanically (`scripts/check_quote_compliance.py`; 22
+> missing source-URLs found & fixed; 105 quote-length flags classified for a policy
+> decision — see the session report). Item 3: `CONTRIBUTING.md` drafted; PLAYBOOK→
+> METHODOLOGY de-personalization still open (the big one). Item 4 drafted at
+> `docs/README-public-draft.md` (blocked on the readme.md→VISION.md rename decision —
+> APFS case-insensitivity). Item 5 researched for all 9 lanes → `docs/RIGHTS.md`.
+> Item 6 done (content secret-scan clean; `news/` untracked; `notes.txt` prune-or-keep
+> decision open). Items 7–8 not started.
+>
 > Written 2026-07-06, at repo initialization. Verdict up front:
 >
 > **The workload is moderate — NOT large. Roughly 2–4 focused sessions.**

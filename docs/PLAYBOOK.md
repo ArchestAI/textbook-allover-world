@@ -5,7 +5,9 @@
 > Companion docs: `sources.md` (where textbooks live), `prior-art.md` (who came before),
 > `llm-extraction.md` (the cheap-model eval), `museums.md` (Phase 1b artifacts),
 > `MODEL-REQUIREMENTS.md` (which model tier each step needs), `OPEN-SOURCING.md`
-> (path + workload to publication).
+> (path + workload to publication), `WAR-STORIES.md` (the session diary collected —
+> private side of the publish line), `METHODOLOGY.md` (this playbook de-personalized
+> for the public).
 > The vision is `../readme.md` (the user's words — never edit it); the roadmap is `../PLAN.md`.
 
 ---
@@ -139,6 +141,7 @@ Then:
 | ↳ validate only | run the gate on any file (no API) | `--validate-only F.json --pdf X.pdf` (or `--source-file X.txt`) |
 | ↳ eval | run on lehs101 (gold exists) for model comparison | `--provider kimi --eval` |
 | `scripts/build_viz_data.py` | merge pilot + all `data/extracted/**` + global-events → `viz/data.js`. Asserts no dup ids, all countries registered. | `python3 scripts/build_viz_data.py` |
+| `scripts/check_quote_compliance.py` | T0 publication-posture sweep: every event cites source title+URL; quotes ≤2 sentences / ≤350 chars (script-aware terminators, era-abbreviation handling). Exit 1 on citation failures; quote flags are for Tier-3 eyeball. | `python3 scripts/check_quote_compliance.py` |
 | `scripts/tr_extract.py`, `tr_units.py` | one-off helpers from the Turkey run (PDF dump, DP unit-partition). Country-specific; reference, not general. | — |
 
 **Headless screenshot** (verify the viz without a human):
@@ -288,9 +291,14 @@ viz/       index.html (reads data.js) · data.js (generated — never hand-edit)
 
 ---
 
-## 10. Status & next (updated 2026-07-06)
+## 10. Status & next (updated 2026-07-10)
 
-**Nine lanes. 1,431 events. Zero samples.** China landed 2026-07-07 (269 events, 35
+**Nine lanes. 1,432 events. Zero samples.** (2026-07-10: the queued Iran
+women-of-Mashruteh sidebar landed as `ir-women-of-mashruteh` — render-checked against
+the page image per the §6 RTL rules; and the taste quiz was re-validated at 9 lanes:
+every lane recovered by its ideal player, EG softest at 60% bleeding to GR/IR — the
+hub-civilization overlap — while MX sharpened 78→88% as more lanes entered the
+z-scores.) China landed 2026-07-07 (269 events, 35
 units from 5 byte-verified ministry volumes) — the first full run of the §2
 jurisdiction-diversity rule: 23 modern units dual-extracted (deepseek + Haiku agents),
 coverage-diffs adjudicated by the Tier-3 fleet (~15 silent omissions restored,
@@ -322,10 +330,9 @@ ancient-egypt-civilization (4 countries) · greek-1821 (now 3 voices: birthday, 
 and the army sent) · greco-persian-wars (both shores) · nakba-1948 + october-war-1973
 (the wound's neighbors). Git repo local since 2026-07-06 (born clean).
 **Pending:** Japan textbook-scan upgrade (user buying/scanning 詳説日本史, 歴史総合,
-言語文化 → OCR lane when scans arrive — reuse scripts/ocr_vision.swift); Iran
-women-of-Mashruteh sidebar event (IR manifest known-issues); cheap-provider balances
-(kimi suspended + deepseek empty, 2026-07-06) must be recharged before the China lane's
-Tier-1 — and China's modern chapters MUST use the §2 jurisdiction-diversity rule.
+言語文化 → OCR lane when scans arrive — reuse scripts/ocr_vision.swift); kimi remains
+suspended (deepseek carried China solo; recharge or swap the fallback before a lane
+that needs one).
 
 Viz density upgrade landed 2026-07-06: zoom to any year range (era chips ·
 drag-brush · ⌘-scroll · `#y=` deep links), density-adaptive relayout (label budget,
@@ -347,6 +354,8 @@ sonnet Tier-3 fleet with render-check duty, consolidation (11 keys, 6 theme prom
 lane registered, viz rebuilt). The audit-brief + consolidation-ledger pattern worked and
 lives on in this section's history for the next scan lane.
 
-Next, by payoff: (1) China (recharge a cheap provider first; modern chapters MUST use
-the §2 jurisdiction-diversity rule); (2) Phase 1b museums; (3) the open-sourcing pass
-(docs/OPEN-SOURCING.md, 2-4 sessions).
+Next, by payoff: (1) the open-sourcing pass (docs/OPEN-SOURCING.md — begun 2026-07-10:
+per-source rights research, quote-compliance sweep, licensing/CONTRIBUTING drafts);
+(2) Phase 1b museums (docs/museums.md — emotional depth, mostly free API fetches);
+(3) a 10th lane — Russia or Brazil (near-Tier-A), or a UK/USA standards lane to light
+the deliberate GB↔IN and US↔MX divergence pairs.
