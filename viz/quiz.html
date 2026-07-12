@@ -102,7 +102,7 @@
 
 <footer>
   <div class="one-earth">No one country · One earth</div>
-  <div>Scored against what 7 countries' real textbooks emphasize — nothing more scientific than that, nothing less real either.</div>
+  <div>Scored against what <span id="nlanes">9</span> countries' real textbooks emphasize — nothing more scientific than that, nothing less real either.</div>
 </footer>
 
 <script src="data.js"></script>
@@ -138,7 +138,9 @@
   }
   const distinct = t => Math.max(...countries.map(c => Math.abs(Z[t][c.code]))) >= 0.9;
 
-  /* the 28 spirits, in the vocabulary's own words (schema/themes.md) */
+  document.getElementById('nlanes').textContent = countries.length;
+
+  /* the taught spirits, in the vocabulary's own words (schema/themes.md) */
   const SPIRIT = {
     'heroism': 'we worship heroes', 'sacrifice': 'dying for others is honored',
     'duty-rules': 'obeying duty even unto death', 'refusing-gold': 'the sage who refuses wealth and power',
@@ -154,6 +156,11 @@
     'uprooted': 'the grief of expulsion remembered', 'never-again': 'horror remembered as a vow',
     'one-earth': 'trying to build peace among nations', 'critical-eye': 'questioning sources and the powerful',
     'common-life': 'the dignity of ordinary people', 'resource-sovereignty': "taking back the land's wealth",
+    'tolerance': 'protecting the different is honored', 'state-building': 'building the institutions of a new order',
+    'foreign-exploitation': 'foreign finance hollowing the homeland', 'thwarted-reform': 'reform crushed before it could save',
+    'taught-the-world': 'claiming the credit for civilizing others', 'interfaith-unity': 'faiths joining hands in one cause',
+    'unequal-treaty': 'the treaty signed at gunpoint, remembered', 'rule-of-law': 'law set above rulers, carved to last',
+    'popular-sovereignty': 'power answers to the people', 'ethnic-fusion': 'peoples merging into one nation, honored',
   };
 
   /* ---------- authored forks: pure spirit contrast, nothing to recognize ---------- */

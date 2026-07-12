@@ -15466,7 +15466,7 @@ window.WORLD = {
     "publisher": "وزارة التربية والتعليم",
     "year": 2025,
     "grade": "11 adabi",
-    "url": "",
+    "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Secondry/Secondry2/Term1/StudentBook/History_Sec2_Tr1.pdf",
     "kind": "official-textbook"
    },
    "status": "verified",
@@ -15510,7 +15510,7 @@ window.WORLD = {
     "publisher": "وزارة التربية والتعليم",
     "year": 2025,
     "grade": "11 adabi",
-    "url": "",
+    "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Secondry/Secondry2/Term1/StudentBook/History_Sec2_Tr1.pdf",
     "kind": "official-textbook"
    },
    "status": "verified"
@@ -15552,7 +15552,7 @@ window.WORLD = {
     "publisher": "وزارة التربية والتعليم",
     "year": 2025,
     "grade": "11 adabi",
-    "url": "",
+    "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Secondry/Secondry2/Term1/StudentBook/History_Sec2_Tr1.pdf",
     "kind": "official-textbook"
    },
    "status": "verified"
@@ -15600,7 +15600,7 @@ window.WORLD = {
     "publisher": "وزارة التربية والتعليم",
     "year": 2025,
     "grade": "11 adabi",
-    "url": "",
+    "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Secondry/Secondry2/Term1/StudentBook/History_Sec2_Tr1.pdf",
     "kind": "official-textbook"
    },
    "status": "verified"
@@ -15638,7 +15638,7 @@ window.WORLD = {
     "publisher": "وزارة التربية والتعليم",
     "year": 2025,
     "grade": "11 adabi",
-    "url": "",
+    "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Secondry/Secondry2/Term1/StudentBook/History_Sec2_Tr1.pdf",
     "kind": "official-textbook"
    },
    "status": "verified",
@@ -15687,7 +15687,7 @@ window.WORLD = {
     "publisher": "وزارة التربية والتعليم",
     "year": 2025,
     "grade": "11 adabi",
-    "url": "",
+    "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Secondry/Secondry2/Term1/StudentBook/History_Sec2_Tr1.pdf",
     "kind": "official-textbook"
    },
    "status": "verified"
@@ -15732,7 +15732,7 @@ window.WORLD = {
     "publisher": "وزارة التربية والتعليم",
     "year": 2025,
     "grade": "11 adabi",
-    "url": "",
+    "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Secondry/Secondry2/Term1/StudentBook/History_Sec2_Tr1.pdf",
     "kind": "official-textbook"
    },
    "status": "verified"
@@ -15773,7 +15773,7 @@ window.WORLD = {
     "publisher": "وزارة التربية والتعليم",
     "year": 2025,
     "grade": "11 adabi",
-    "url": "",
+    "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Secondry/Secondry2/Term1/StudentBook/History_Sec2_Tr1.pdf",
     "kind": "official-textbook"
    },
    "status": "verified",
@@ -15815,7 +15815,7 @@ window.WORLD = {
     "publisher": "وزارة التربية والتعليم",
     "year": 2025,
     "grade": "11 adabi",
-    "url": "",
+    "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Secondry/Secondry2/Term1/StudentBook/History_Sec2_Tr1.pdf",
     "kind": "official-textbook"
    },
    "status": "verified",
@@ -15865,7 +15865,7 @@ window.WORLD = {
     "publisher": "وزارة التربية والتعليم",
     "year": 2025,
     "grade": "11 adabi",
-    "url": "",
+    "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Secondry/Secondry2/Term1/StudentBook/History_Sec2_Tr1.pdf",
     "kind": "official-textbook"
    },
    "status": "verified"
@@ -15909,7 +15909,7 @@ window.WORLD = {
     "publisher": "وزارة التربية والتعليم",
     "year": 2025,
     "grade": "11 adabi",
-    "url": "",
+    "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Secondry/Secondry2/Term1/StudentBook/History_Sec2_Tr1.pdf",
     "kind": "official-textbook"
    },
    "status": "verified"
@@ -15950,7 +15950,7 @@ window.WORLD = {
     "publisher": "وزارة التربية والتعليم",
     "year": 2025,
     "grade": "11 adabi",
-    "url": "",
+    "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Secondry/Secondry2/Term1/StudentBook/History_Sec2_Tr1.pdf",
     "kind": "official-textbook"
    },
    "status": "verified"
@@ -16006,7 +16006,7 @@ window.WORLD = {
     "publisher": "وزارة التربية والتعليم",
     "year": 2025,
     "grade": "11 adabi",
-    "url": "",
+    "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Secondry/Secondry2/Term1/StudentBook/History_Sec2_Tr1.pdf",
     "kind": "official-textbook"
    },
    "status": "verified",
@@ -16054,7 +16054,7 @@ window.WORLD = {
     "publisher": "وزارة التربية والتعليم",
     "year": 2025,
     "grade": "11 adabi",
-    "url": "",
+    "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Secondry/Secondry2/Term1/StudentBook/History_Sec2_Tr1.pdf",
     "kind": "official-textbook"
    },
    "status": "verified",
@@ -16104,7 +16104,7 @@ window.WORLD = {
     "publisher": "وزارة التربية والتعليم",
     "year": 2025,
     "grade": "11 adabi",
-    "url": "",
+    "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Secondry/Secondry2/Term1/StudentBook/History_Sec2_Tr1.pdf",
     "kind": "official-textbook"
    },
    "status": "verified",
@@ -16152,7 +16152,7 @@ window.WORLD = {
     "publisher": "وزارة التربية والتعليم",
     "year": 2025,
     "grade": "11 adabi",
-    "url": "",
+    "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Secondry/Secondry2/Term1/StudentBook/History_Sec2_Tr1.pdf",
     "kind": "official-textbook"
    },
    "status": "verified",
@@ -16197,7 +16197,7 @@ window.WORLD = {
     "publisher": "وزارة التربية والتعليم",
     "year": 2025,
     "grade": "11 adabi",
-    "url": "",
+    "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Secondry/Secondry2/Term1/StudentBook/History_Sec2_Tr1.pdf",
     "kind": "official-textbook"
    },
    "status": "verified",
@@ -46495,6 +46495,55 @@ window.WORLD = {
    ]
   },
   {
+   "id": "ir-women-of-mashruteh",
+   "country": "IR",
+   "subject": "national-history",
+   "title": {
+    "en": "Women in the Constitutional Revolution",
+    "local": "نقش زنان در انقلاب مشروطیت"
+   },
+   "date": {
+    "start": 1905,
+    "end": 1907,
+    "precision": "year",
+    "display": "1905-1907"
+   },
+   "location": [
+    "Tehran"
+   ],
+   "actors": [
+    "Iranian women"
+   ],
+   "summary_as_taught": "A 'learn more' sidebar pauses the political narrative to credit Iranian women across the whole constitutional arc. In the Minor Migration they joined the street demonstrations demanding the migrated ulama's return; when the constitutional decree was won, they went to the Majlis to demand that the deputies finish the constitution. And at the founding of the National Bank, women donated their personal gold and jewelry to raise part of its capital and put their savings at the government's disposal, so that this national undertaking would be carried out far from the hands of foreigners and from borrowing from them. The sidebar frames all of it as wise action (kar-ha-ye kheradmandaneh) drawn from the women's Irano-Islamic identity.",
+   "quote": {
+    "text": "پس از صدور فرمان مشروطه، زنان به مجلس رفتند و خواستار تکمیل قانون اساسی توسط نمایندگان شدند.",
+    "translation_en": "After the issuing of the constitutional decree, women went to the parliament and demanded the completion of the constitution by the deputies.",
+    "locator": "p. 73"
+   },
+   "themes": [
+    "women-rising",
+    "resource-sovereignty"
+   ],
+   "emphasis": 2,
+   "framing_notes": "The chapter's main Mashruteh narrative names no women; they enter through this titled sidebar (بیشتر بدانیم, 'learn more'), which presents their activism as wise and explicitly rooted in 'Irano-Islamic identity' — the 2026 textbook's frame for legitimate female political action. The National Bank passage attaches the anti-foreign-dependence spirit in so many words (kept 'far from the hands of foreigners and borrowing from them'), which is why resource-sovereignty is tagged alongside women-rising. The sidebar placement itself — apparatus rather than main narrative — is part of the emphasis picture. Quote render-checked against the page image (printed p. 73): the sidebar sits in a ZWNJ-transposed stretch of the extracted text layer; one clean-order sentence is carried as the quote and the jewelry donation as summary fact.",
+   "source": {
+    "title": "تاریخ (۳) ایران و جهان معاصر (پایه دوازدهم)، درس‌های ۵ (پایان) و ۶: نهضت مشروطه (پایان) و جنگ جهانی اول (بخش نخست) (pp. 76–94)",
+    "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
+    "year": 2026,
+    "grade": "12",
+    "url": "http://chap.sch.ir/",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "iranian-constitutional-revolution",
+    "wikidata": "Q4818171"
+   },
+   "about": [
+    "IR"
+   ]
+  },
+  {
    "id": "ir-nouri-execution",
    "country": "IR",
    "subject": "national-history",
@@ -55475,7 +55524,7 @@ window.WORLD = {
     "publisher": "SEP",
     "year": 2021,
     "grade": "Telebachillerato",
-    "url": "https://libros.conaliteg.gob.mx/2021/TB3HA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB3HA.htm",
     "kind": "official-textbook"
    },
    "status": "verified",
@@ -55522,7 +55571,7 @@ window.WORLD = {
     "publisher": "SEP",
     "year": 2021,
     "grade": "Telebachillerato",
-    "url": "https://libros.conaliteg.gob.mx/2021/TB3HA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB3HA.htm",
     "kind": "official-textbook"
    },
    "status": "verified",
@@ -55570,7 +55619,7 @@ window.WORLD = {
     "publisher": "SEP",
     "year": 2021,
     "grade": "Telebachillerato",
-    "url": "https://libros.conaliteg.gob.mx/2021/TB3HA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB3HA.htm",
     "kind": "official-textbook"
    },
    "status": "verified",
@@ -55623,7 +55672,7 @@ window.WORLD = {
     "publisher": "SEP",
     "year": 2021,
     "grade": "Telebachillerato",
-    "url": "https://libros.conaliteg.gob.mx/2021/TB3HA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB3HA.htm",
     "kind": "official-textbook"
    },
    "status": "verified",
@@ -55669,7 +55718,7 @@ window.WORLD = {
     "publisher": "SEP",
     "year": 2021,
     "grade": "Telebachillerato",
-    "url": "https://libros.conaliteg.gob.mx/2021/TB3HA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB3HA.htm",
     "kind": "official-textbook"
    },
    "status": "verified",
@@ -55715,7 +55764,7 @@ window.WORLD = {
     "publisher": "SEP",
     "year": 2021,
     "grade": "Telebachillerato",
-    "url": "https://libros.conaliteg.gob.mx/2021/TB3HA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB3HA.htm",
     "kind": "official-textbook"
    },
    "status": "verified",
@@ -55760,7 +55809,7 @@ window.WORLD = {
     "publisher": "SEP",
     "year": 2021,
     "grade": "Telebachillerato",
-    "url": "https://libros.conaliteg.gob.mx/2021/TB3HA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB3HA.htm",
     "kind": "official-textbook"
    },
    "status": "verified",
@@ -55804,7 +55853,7 @@ window.WORLD = {
     "publisher": "SEP",
     "year": 2021,
     "grade": "Telebachillerato",
-    "url": "https://libros.conaliteg.gob.mx/2021/TB3HA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB3HA.htm",
     "kind": "official-textbook"
    },
    "status": "verified"
@@ -55845,7 +55894,7 @@ window.WORLD = {
     "publisher": "SEP",
     "year": 2021,
     "grade": "Telebachillerato",
-    "url": "https://libros.conaliteg.gob.mx/2021/TB3HA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB3HA.htm",
     "kind": "official-textbook"
    },
    "status": "verified"
@@ -55887,7 +55936,7 @@ window.WORLD = {
     "publisher": "SEP",
     "year": 2021,
     "grade": "Telebachillerato",
-    "url": "https://libros.conaliteg.gob.mx/2021/TB3HA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB3HA.htm",
     "kind": "official-textbook"
    },
    "status": "verified"
@@ -55930,7 +55979,7 @@ window.WORLD = {
     "publisher": "SEP",
     "year": 2021,
     "grade": "Telebachillerato",
-    "url": "https://libros.conaliteg.gob.mx/2021/TB3HA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB3HA.htm",
     "kind": "official-textbook"
    },
    "status": "verified"
@@ -55974,7 +56023,7 @@ window.WORLD = {
     "publisher": "SEP",
     "year": 2021,
     "grade": "Telebachillerato",
-    "url": "https://libros.conaliteg.gob.mx/2021/TB3HA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB3HA.htm",
     "kind": "official-textbook"
    },
    "status": "verified",
@@ -56016,7 +56065,7 @@ window.WORLD = {
     "publisher": "SEP",
     "year": 2021,
     "grade": "Telebachillerato (High School)",
-    "url": "https://libros.conaliteg.gob.mx/2021/TB3HA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB3HA.htm",
     "kind": "official-textbook"
    },
    "status": "verified",
@@ -56061,7 +56110,7 @@ window.WORLD = {
     "publisher": "SEP",
     "year": 2021,
     "grade": "Telebachillerato (High School)",
-    "url": "https://libros.conaliteg.gob.mx/2021/TB3HA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB3HA.htm",
     "kind": "official-textbook"
    },
    "status": "verified",
@@ -56108,7 +56157,7 @@ window.WORLD = {
     "publisher": "SEP",
     "year": 2021,
     "grade": "Telebachillerato (High School)",
-    "url": "https://libros.conaliteg.gob.mx/2021/TB3HA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB3HA.htm",
     "kind": "official-textbook"
    },
    "status": "verified",
@@ -56153,7 +56202,7 @@ window.WORLD = {
     "publisher": "SEP",
     "year": 2021,
     "grade": "Telebachillerato (High School)",
-    "url": "https://libros.conaliteg.gob.mx/2021/TB3HA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB3HA.htm",
     "kind": "official-textbook"
    },
    "status": "verified",
@@ -56197,7 +56246,7 @@ window.WORLD = {
     "publisher": "SEP",
     "year": 2021,
     "grade": "Telebachillerato (High School)",
-    "url": "https://libros.conaliteg.gob.mx/2021/TB3HA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB3HA.htm",
     "kind": "official-textbook"
    },
    "status": "verified"
@@ -56239,7 +56288,7 @@ window.WORLD = {
     "publisher": "SEP",
     "year": 2021,
     "grade": "Telebachillerato (High School)",
-    "url": "https://libros.conaliteg.gob.mx/2021/TB3HA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB3HA.htm",
     "kind": "official-textbook"
    },
    "status": "verified",
@@ -56284,7 +56333,7 @@ window.WORLD = {
     "publisher": "SEP",
     "year": 2021,
     "grade": "Telebachillerato (High School)",
-    "url": "https://libros.conaliteg.gob.mx/2021/TB3HA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB3HA.htm",
     "kind": "official-textbook"
    },
    "status": "verified",
@@ -56330,7 +56379,7 @@ window.WORLD = {
     "publisher": "SEP",
     "year": 2021,
     "grade": "Telebachillerato",
-    "url": "https://libros.conaliteg.gob.mx/2021/TB4HA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB4HA.htm",
     "kind": "official-textbook"
    },
    "status": "verified",
@@ -56377,7 +56426,7 @@ window.WORLD = {
     "publisher": "SEP",
     "year": 2021,
     "grade": "Telebachillerato",
-    "url": "https://libros.conaliteg.gob.mx/2021/TB4HA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB4HA.htm",
     "kind": "official-textbook"
    },
    "status": "verified",
@@ -56426,7 +56475,7 @@ window.WORLD = {
     "publisher": "SEP",
     "year": 2021,
     "grade": "Telebachillerato",
-    "url": "https://libros.conaliteg.gob.mx/2021/TB4HA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB4HA.htm",
     "kind": "official-textbook"
    },
    "status": "verified",
@@ -56474,7 +56523,7 @@ window.WORLD = {
     "publisher": "SEP",
     "year": 2021,
     "grade": "Telebachillerato",
-    "url": "https://libros.conaliteg.gob.mx/2021/TB4HA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB4HA.htm",
     "kind": "official-textbook"
    },
    "status": "verified",
@@ -56520,7 +56569,7 @@ window.WORLD = {
     "publisher": "SEP",
     "year": 2021,
     "grade": "Telebachillerato",
-    "url": "https://libros.conaliteg.gob.mx/2021/TB4HA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB4HA.htm",
     "kind": "official-textbook"
    },
    "status": "verified",
@@ -56566,7 +56615,7 @@ window.WORLD = {
     "publisher": "SEP",
     "year": 2021,
     "grade": "Telebachillerato",
-    "url": "https://libros.conaliteg.gob.mx/2021/TB4HA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB4HA.htm",
     "kind": "official-textbook"
    },
    "status": "verified"
@@ -56611,7 +56660,7 @@ window.WORLD = {
     "publisher": "SEP",
     "year": 2021,
     "grade": "Telebachillerato",
-    "url": "https://libros.conaliteg.gob.mx/2021/TB4HA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB4HA.htm",
     "kind": "official-textbook"
    },
    "status": "verified",
@@ -56657,7 +56706,7 @@ window.WORLD = {
     "publisher": "SEP",
     "year": 2021,
     "grade": "Telebachillerato",
-    "url": "https://libros.conaliteg.gob.mx/2021/TB4HA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB4HA.htm",
     "kind": "official-textbook"
    },
    "status": "verified",
@@ -56705,7 +56754,7 @@ window.WORLD = {
     "publisher": "SEP",
     "year": 2021,
     "grade": "Telebachillerato",
-    "url": "https://libros.conaliteg.gob.mx/2021/TB4HA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB4HA.htm",
     "kind": "official-textbook"
    },
    "status": "verified"
@@ -56748,7 +56797,7 @@ window.WORLD = {
     "publisher": "SEP",
     "year": 2021,
     "grade": "Telebachillerato",
-    "url": "https://libros.conaliteg.gob.mx/2021/TB4HA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB4HA.htm",
     "kind": "official-textbook"
    },
    "status": "verified"
@@ -56795,7 +56844,7 @@ window.WORLD = {
     "publisher": "SEP",
     "year": 2021,
     "grade": "Telebachillerato",
-    "url": "https://libros.conaliteg.gob.mx/2021/TB4HA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB4HA.htm",
     "kind": "official-textbook"
    },
    "status": "verified",
@@ -56840,7 +56889,7 @@ window.WORLD = {
     "publisher": "SEP",
     "year": 2021,
     "grade": "Telebachillerato",
-    "url": "https://libros.conaliteg.gob.mx/2021/TB4HA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB4HA.htm",
     "kind": "official-textbook"
    },
    "status": "verified"
@@ -56887,7 +56936,7 @@ window.WORLD = {
     "publisher": "SEP",
     "year": 2021,
     "grade": "Telebachillerato",
-    "url": "",
+    "url": "https://libros.conaliteg.gob.mx/TB4HA.htm",
     "kind": "official-textbook"
    },
    "status": "verified",
@@ -56935,7 +56984,7 @@ window.WORLD = {
     "publisher": "SEP",
     "year": 2021,
     "grade": "Telebachillerato",
-    "url": "",
+    "url": "https://libros.conaliteg.gob.mx/TB4HA.htm",
     "kind": "official-textbook"
    },
    "status": "verified"
@@ -56979,7 +57028,7 @@ window.WORLD = {
     "publisher": "SEP",
     "year": 2021,
     "grade": "Telebachillerato",
-    "url": "",
+    "url": "https://libros.conaliteg.gob.mx/TB4HA.htm",
     "kind": "official-textbook"
    },
    "status": "verified"
@@ -57026,7 +57075,7 @@ window.WORLD = {
     "publisher": "SEP",
     "year": 2021,
     "grade": "Telebachillerato",
-    "url": "",
+    "url": "https://libros.conaliteg.gob.mx/TB4HA.htm",
     "kind": "official-textbook"
    },
    "status": "verified"
@@ -57072,7 +57121,7 @@ window.WORLD = {
     "publisher": "SEP",
     "year": 2021,
     "grade": "Telebachillerato",
-    "url": "",
+    "url": "https://libros.conaliteg.gob.mx/TB4HA.htm",
     "kind": "official-textbook"
    },
    "status": "verified",
@@ -57119,7 +57168,7 @@ window.WORLD = {
     "publisher": "SEP",
     "year": 2021,
     "grade": "Telebachillerato Comunitario",
-    "url": "https://libros.conaliteg.gob.mx/2021/TB4HA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB4HA.htm",
     "kind": "official-textbook"
    },
    "status": "verified",
@@ -57168,7 +57217,7 @@ window.WORLD = {
     "publisher": "SEP",
     "year": 2021,
     "grade": "Telebachillerato Comunitario",
-    "url": "https://libros.conaliteg.gob.mx/2021/TB4HA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB4HA.htm",
     "kind": "official-textbook"
    },
    "status": "verified"
@@ -57211,7 +57260,7 @@ window.WORLD = {
     "publisher": "SEP",
     "year": 2021,
     "grade": "Telebachillerato Comunitario",
-    "url": "https://libros.conaliteg.gob.mx/2021/TB4HA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB4HA.htm",
     "kind": "official-textbook"
    },
    "status": "verified"
@@ -57252,7 +57301,7 @@ window.WORLD = {
     "publisher": "SEP",
     "year": 2021,
     "grade": "Telebachillerato Comunitario",
-    "url": "https://libros.conaliteg.gob.mx/2021/TB4HA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB4HA.htm",
     "kind": "official-textbook"
    },
    "status": "verified",
@@ -57301,7 +57350,7 @@ window.WORLD = {
     "publisher": "SEP",
     "year": 2021,
     "grade": "Telebachillerato Comunitario",
-    "url": "https://libros.conaliteg.gob.mx/2021/TB4HA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB4HA.htm",
     "kind": "official-textbook"
    },
    "status": "verified",
@@ -57348,7 +57397,7 @@ window.WORLD = {
     "publisher": "SEP",
     "year": 2021,
     "grade": "Telebachillerato Comunitario",
-    "url": "https://libros.conaliteg.gob.mx/2021/TB4HA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB4HA.htm",
     "kind": "official-textbook"
    },
    "status": "verified",
@@ -57392,7 +57441,7 @@ window.WORLD = {
     "publisher": "SEP",
     "year": 2021,
     "grade": "Telebachillerato Comunitario",
-    "url": "https://libros.conaliteg.gob.mx/2021/TB4HA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB4HA.htm",
     "kind": "official-textbook"
    },
    "status": "verified",
@@ -57445,7 +57494,7 @@ window.WORLD = {
     "publisher": "SEP",
     "year": 2021,
     "grade": "Telebachillerato",
-    "url": "https://libros.conaliteg.gob.mx/2021/TB4HA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB4HA.htm",
     "kind": "official-textbook"
    },
    "status": "verified",
@@ -57497,7 +57546,7 @@ window.WORLD = {
     "publisher": "SEP",
     "year": 2021,
     "grade": "Telebachillerato",
-    "url": "https://libros.conaliteg.gob.mx/2021/TB4HA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB4HA.htm",
     "kind": "official-textbook"
    },
    "status": "verified",
@@ -57549,7 +57598,7 @@ window.WORLD = {
     "publisher": "SEP",
     "year": 2021,
     "grade": "Telebachillerato",
-    "url": "https://libros.conaliteg.gob.mx/2021/TB4HA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB4HA.htm",
     "kind": "official-textbook"
    },
    "status": "verified"
@@ -57598,7 +57647,7 @@ window.WORLD = {
     "publisher": "SEP",
     "year": 2021,
     "grade": "Telebachillerato",
-    "url": "https://libros.conaliteg.gob.mx/2021/TB4HA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB4HA.htm",
     "kind": "official-textbook"
    },
    "status": "verified",
@@ -57650,7 +57699,7 @@ window.WORLD = {
     "publisher": "SEP",
     "year": 2021,
     "grade": "Telebachillerato",
-    "url": "https://libros.conaliteg.gob.mx/2021/TB4HA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB4HA.htm",
     "kind": "official-textbook"
    },
    "status": "verified",
@@ -57696,7 +57745,7 @@ window.WORLD = {
     "publisher": "SEP",
     "year": 2021,
     "grade": "Telebachillerato",
-    "url": "https://libros.conaliteg.gob.mx/2021/TB4HA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB4HA.htm",
     "kind": "official-textbook"
    },
    "status": "verified",
@@ -57745,7 +57794,7 @@ window.WORLD = {
     "publisher": "SEP",
     "year": 2021,
     "grade": "Telebachillerato",
-    "url": "https://libros.conaliteg.gob.mx/2021/TB4HA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB4HA.htm",
     "kind": "official-textbook"
    },
    "status": "verified",
@@ -57799,7 +57848,7 @@ window.WORLD = {
     "publisher": "SEP",
     "year": 2019,
     "grade": "Telebachillerato",
-    "url": "https://libros.conaliteg.gob.mx/2021/TB6HA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB6HA.htm",
     "kind": "official-textbook"
    },
    "status": "verified"
@@ -57846,7 +57895,7 @@ window.WORLD = {
     "publisher": "SEP",
     "year": 2019,
     "grade": "Telebachillerato",
-    "url": "https://libros.conaliteg.gob.mx/2021/TB6HA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB6HA.htm",
     "kind": "official-textbook"
    },
    "status": "verified",
@@ -57893,7 +57942,7 @@ window.WORLD = {
     "publisher": "SEP",
     "year": 2019,
     "grade": "Telebachillerato",
-    "url": "https://libros.conaliteg.gob.mx/2021/TB6HA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB6HA.htm",
     "kind": "official-textbook"
    },
    "status": "verified",
@@ -57942,7 +57991,7 @@ window.WORLD = {
     "publisher": "SEP",
     "year": 2019,
     "grade": "Telebachillerato",
-    "url": "https://libros.conaliteg.gob.mx/2021/TB6HA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB6HA.htm",
     "kind": "official-textbook"
    },
    "status": "verified"
@@ -57987,7 +58036,7 @@ window.WORLD = {
     "publisher": "SEP",
     "year": 2019,
     "grade": "Telebachillerato",
-    "url": "https://libros.conaliteg.gob.mx/2021/TB6HA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB6HA.htm",
     "kind": "official-textbook"
    },
    "status": "verified"
@@ -58031,7 +58080,7 @@ window.WORLD = {
     "publisher": "SEP",
     "year": 2019,
     "grade": "Telebachillerato",
-    "url": "https://libros.conaliteg.gob.mx/2021/TB6HA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB6HA.htm",
     "kind": "official-textbook"
    },
    "status": "verified"
@@ -58077,7 +58126,7 @@ window.WORLD = {
     "publisher": "SEP",
     "year": 2021,
     "grade": "Telebachillerato",
-    "url": "https://libros.conaliteg.gob.mx/2021/TB6HA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB6HA.htm",
     "kind": "official-textbook"
    },
    "status": "verified"
@@ -58124,7 +58173,7 @@ window.WORLD = {
     "publisher": "SEP",
     "year": 2021,
     "grade": "Telebachillerato",
-    "url": "https://libros.conaliteg.gob.mx/2021/TB6HA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB6HA.htm",
     "kind": "official-textbook"
    },
    "status": "verified",
@@ -58174,7 +58223,7 @@ window.WORLD = {
     "publisher": "SEP",
     "year": 2021,
     "grade": "Telebachillerato",
-    "url": "https://libros.conaliteg.gob.mx/2021/TB6HA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB6HA.htm",
     "kind": "official-textbook"
    },
    "status": "verified"
@@ -58218,7 +58267,7 @@ window.WORLD = {
     "publisher": "SEP",
     "year": 2021,
     "grade": "Telebachillerato",
-    "url": "https://libros.conaliteg.gob.mx/2021/TB6HA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB6HA.htm",
     "kind": "official-textbook"
    },
    "status": "verified"
@@ -58266,7 +58315,7 @@ window.WORLD = {
     "publisher": "SEP",
     "year": 2021,
     "grade": "Telebachillerato",
-    "url": "https://libros.conaliteg.gob.mx/2021/TB6HA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB6HA.htm",
     "kind": "official-textbook"
    },
    "status": "verified"
@@ -58314,7 +58363,7 @@ window.WORLD = {
     "publisher": "SEP",
     "year": 2021,
     "grade": "Telebachillerato",
-    "url": "https://libros.conaliteg.gob.mx/2021/TB6HA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB6HA.htm",
     "kind": "official-textbook"
    },
    "status": "verified"
@@ -58357,7 +58406,7 @@ window.WORLD = {
     "publisher": "SEP",
     "year": 2021,
     "grade": "Telebachillerato Comunitario",
-    "url": "https://libros.conaliteg.gob.mx/2021/TB6HA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB6HA.htm",
     "kind": "official-textbook"
    },
    "status": "verified"
@@ -58397,7 +58446,7 @@ window.WORLD = {
     "publisher": "SEP",
     "year": 2021,
     "grade": "Telebachillerato Comunitario",
-    "url": "https://libros.conaliteg.gob.mx/2021/TB6HA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB6HA.htm",
     "kind": "official-textbook"
    },
    "status": "verified"
@@ -58440,7 +58489,7 @@ window.WORLD = {
     "publisher": "SEP",
     "year": 2021,
     "grade": "Telebachillerato Comunitario",
-    "url": "https://libros.conaliteg.gob.mx/2021/TB6HA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB6HA.htm",
     "kind": "official-textbook"
    },
    "status": "verified"
@@ -58490,7 +58539,7 @@ window.WORLD = {
     "publisher": "SEP",
     "year": 2021,
     "grade": "Telebachillerato Comunitario",
-    "url": "https://libros.conaliteg.gob.mx/2021/TB6HA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB6HA.htm",
     "kind": "official-textbook"
    },
    "status": "verified",
@@ -58540,7 +58589,7 @@ window.WORLD = {
     "publisher": "SEP",
     "year": 2021,
     "grade": "Telebachillerato Comunitario",
-    "url": "https://libros.conaliteg.gob.mx/2021/TB6HA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB6HA.htm",
     "kind": "official-textbook"
    },
    "status": "verified",
@@ -58591,7 +58640,7 @@ window.WORLD = {
     "publisher": "SEP",
     "year": 2021,
     "grade": "Telebachillerato",
-    "url": "https://libros.conaliteg.gob.mx/2021/TB6HA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB6HA.htm",
     "kind": "official-textbook"
    },
    "status": "verified"
@@ -58641,7 +58690,7 @@ window.WORLD = {
     "publisher": "SEP",
     "year": 2021,
     "grade": "Telebachillerato",
-    "url": "https://libros.conaliteg.gob.mx/2021/TB6HA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB6HA.htm",
     "kind": "official-textbook"
    },
    "status": "verified",
@@ -58698,7 +58747,7 @@ window.WORLD = {
     "publisher": "SEP",
     "year": 2021,
     "grade": "Telebachillerato",
-    "url": "https://libros.conaliteg.gob.mx/2021/TB6HA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB6HA.htm",
     "kind": "official-textbook"
    },
    "status": "verified"
@@ -58751,7 +58800,7 @@ window.WORLD = {
     "publisher": "SEP",
     "year": 2021,
     "grade": "Telebachillerato",
-    "url": "https://libros.conaliteg.gob.mx/2021/TB6HA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB6HA.htm",
     "kind": "official-textbook"
    },
    "status": "verified",
@@ -58797,7 +58846,7 @@ window.WORLD = {
     "publisher": "SEP",
     "year": 2021,
     "grade": "Telebachillerato",
-    "url": "https://libros.conaliteg.gob.mx/2021/TB6HA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB6HA.htm",
     "kind": "official-textbook"
    },
    "status": "verified"
@@ -58852,7 +58901,7 @@ window.WORLD = {
     "publisher": "SEP",
     "year": 2021,
     "grade": "Telebachillerato",
-    "url": "https://libros.conaliteg.gob.mx/2021/TB6HA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB6HA.htm",
     "kind": "official-textbook"
    },
    "status": "verified",
@@ -58906,7 +58955,7 @@ window.WORLD = {
     "publisher": "SEP",
     "year": 2021,
     "grade": "Telebachillerato",
-    "url": "https://libros.conaliteg.gob.mx/2021/TB6HA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB6HA.htm",
     "kind": "official-textbook"
    },
    "status": "verified",
@@ -58954,7 +59003,7 @@ window.WORLD = {
     "publisher": "SEP",
     "year": 2021,
     "grade": "Telebachillerato",
-    "url": "https://libros.conaliteg.gob.mx/2021/TB6HA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB6HA.htm",
     "kind": "official-textbook"
    },
    "status": "verified"
@@ -59006,7 +59055,7 @@ window.WORLD = {
     "publisher": "SEP",
     "year": 2021,
     "grade": "Telebachillerato",
-    "url": "https://libros.conaliteg.gob.mx/2021/TB6HA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB6HA.htm",
     "kind": "official-textbook"
    },
    "status": "verified"
@@ -59056,7 +59105,7 @@ window.WORLD = {
     "publisher": "SEP",
     "year": 2021,
     "grade": "Telebachillerato",
-    "url": "https://libros.conaliteg.gob.mx/2021/TB6HA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB6HA.htm",
     "kind": "official-textbook"
    },
    "status": "verified",
@@ -59110,7 +59159,7 @@ window.WORLD = {
     "publisher": "SEP",
     "year": 2021,
     "grade": "Telebachillerato",
-    "url": "https://libros.conaliteg.gob.mx/2021/TB6HA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB6HA.htm",
     "kind": "official-textbook"
    },
    "status": "verified"
@@ -59161,7 +59210,7 @@ window.WORLD = {
     "publisher": "SEP",
     "year": 2021,
     "grade": "Telebachillerato",
-    "url": "https://libros.conaliteg.gob.mx/2021/TB6HA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB6HA.htm",
     "kind": "official-textbook"
    },
    "status": "verified"
@@ -59209,7 +59258,7 @@ window.WORLD = {
     "publisher": "SEP",
     "year": 2021,
     "grade": "Telebachillerato",
-    "url": "https://libros.conaliteg.gob.mx/2021/TB6HA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB6HA.htm",
     "kind": "official-textbook"
    },
    "status": "verified"
@@ -59258,7 +59307,7 @@ window.WORLD = {
     "publisher": "SEP",
     "year": 2021,
     "grade": "Telebachillerato",
-    "url": "https://libros.conaliteg.gob.mx/2021/TB6HA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB6HA.htm",
     "kind": "official-textbook"
    },
    "status": "verified",
@@ -59303,7 +59352,7 @@ window.WORLD = {
     "publisher": "Secretaría de Educación Pública (SEP)",
     "year": 2020,
     "grade": "Telebachillerato (upper secondary)",
-    "url": "https://libros.conaliteg.gob.mx/20/TB3LA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB3LA.htm",
     "kind": "official-textbook"
    },
    "status": "verified"
@@ -59344,7 +59393,7 @@ window.WORLD = {
     "publisher": "Secretaría de Educación Pública (SEP)",
     "year": 2020,
     "grade": "Telebachillerato (upper secondary)",
-    "url": "https://libros.conaliteg.gob.mx/20/TB3LA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB3LA.htm",
     "kind": "official-textbook"
    },
    "status": "verified",
@@ -59390,7 +59439,7 @@ window.WORLD = {
     "publisher": "Secretaría de Educación Pública (SEP)",
     "year": 2020,
     "grade": "Telebachillerato (upper secondary)",
-    "url": "https://libros.conaliteg.gob.mx/20/TB3LA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB3LA.htm",
     "kind": "official-textbook"
    },
    "status": "verified"
@@ -59434,7 +59483,7 @@ window.WORLD = {
     "publisher": "Secretaría de Educación Pública (SEP)",
     "year": 2020,
     "grade": "Telebachillerato (upper secondary)",
-    "url": "https://libros.conaliteg.gob.mx/20/TB3LA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB3LA.htm",
     "kind": "official-textbook"
    },
    "status": "verified"
@@ -59477,7 +59526,7 @@ window.WORLD = {
     "publisher": "Secretaría de Educación Pública (SEP)",
     "year": 2020,
     "grade": "Telebachillerato (upper secondary)",
-    "url": "https://libros.conaliteg.gob.mx/20/TB3LA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB3LA.htm",
     "kind": "official-textbook"
    },
    "status": "verified"
@@ -59518,7 +59567,7 @@ window.WORLD = {
     "publisher": "SEP",
     "year": 2020,
     "grade": "Telebachillerato Comunitario",
-    "url": "https://libros.conaliteg.gob.mx/20/TB3LA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB3LA.htm",
     "kind": "official-textbook"
    },
    "status": "verified"
@@ -59562,7 +59611,7 @@ window.WORLD = {
     "publisher": "SEP",
     "year": 2020,
     "grade": "Telebachillerato Comunitario",
-    "url": "https://libros.conaliteg.gob.mx/20/TB3LA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB3LA.htm",
     "kind": "official-textbook"
    },
    "status": "verified"
@@ -59612,7 +59661,7 @@ window.WORLD = {
     "publisher": "SEP",
     "year": 2020,
     "grade": "Telebachillerato Comunitario",
-    "url": "https://libros.conaliteg.gob.mx/20/TB3LA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB3LA.htm",
     "kind": "official-textbook"
    },
    "status": "verified"
@@ -59659,7 +59708,7 @@ window.WORLD = {
     "publisher": "SEP",
     "year": 2020,
     "grade": "Telebachillerato Comunitario",
-    "url": "https://libros.conaliteg.gob.mx/20/TB3LA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB3LA.htm",
     "kind": "official-textbook"
    },
    "status": "verified"
@@ -59700,7 +59749,7 @@ window.WORLD = {
     "publisher": "SEP",
     "year": 2020,
     "grade": "Telebachillerato Comunitario",
-    "url": "https://libros.conaliteg.gob.mx/20/TB3LA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB3LA.htm",
     "kind": "official-textbook"
    },
    "status": "verified"
@@ -59741,7 +59790,7 @@ window.WORLD = {
     "publisher": "SEP",
     "year": 2020,
     "grade": "Telebachillerato Comunitario",
-    "url": "https://libros.conaliteg.gob.mx/20/TB3LA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB3LA.htm",
     "kind": "official-textbook"
    },
    "status": "verified",
@@ -59791,7 +59840,7 @@ window.WORLD = {
     "publisher": "SEP",
     "year": 2020,
     "grade": "Telebachillerato Comunitario",
-    "url": "https://libros.conaliteg.gob.mx/20/TB3LA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB3LA.htm",
     "kind": "official-textbook"
    },
    "status": "verified"
@@ -59833,7 +59882,7 @@ window.WORLD = {
     "publisher": "SEP",
     "year": 2020,
     "grade": "Telebachillerato Comunitario",
-    "url": "https://libros.conaliteg.gob.mx/20/TB3LA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB3LA.htm",
     "kind": "official-textbook"
    },
    "status": "verified"
@@ -59877,7 +59926,7 @@ window.WORLD = {
     "publisher": "SEP",
     "year": 2020,
     "grade": "Telebachillerato Comunitario",
-    "url": "https://libros.conaliteg.gob.mx/20/TB3LA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB3LA.htm",
     "kind": "official-textbook"
    },
    "status": "verified",
@@ -59927,7 +59976,7 @@ window.WORLD = {
     "publisher": "SEP",
     "year": 2020,
     "grade": "Telebachillerato Comunitario",
-    "url": "https://libros.conaliteg.gob.mx/20/TB3LA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB3LA.htm",
     "kind": "official-textbook"
    },
    "status": "verified",
@@ -59978,7 +60027,7 @@ window.WORLD = {
     "publisher": "SEP",
     "year": 2020,
     "grade": "Telebachillerato Comunitario",
-    "url": "https://libros.conaliteg.gob.mx/20/TB3LA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB3LA.htm",
     "kind": "official-textbook"
    },
    "status": "verified",
@@ -60025,7 +60074,7 @@ window.WORLD = {
     "publisher": "SEP",
     "year": 2020,
     "grade": "Telebachillerato Comunitario",
-    "url": "https://libros.conaliteg.gob.mx/20/TB3LA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB3LA.htm",
     "kind": "official-textbook"
    },
    "status": "verified"
@@ -60067,7 +60116,7 @@ window.WORLD = {
     "publisher": "SEP",
     "year": 2020,
     "grade": "Telebachillerato Comunitario",
-    "url": "https://libros.conaliteg.gob.mx/20/TB3LA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB3LA.htm",
     "kind": "official-textbook"
    },
    "status": "verified"
@@ -60109,7 +60158,7 @@ window.WORLD = {
     "publisher": "SEP",
     "year": 2020,
     "grade": "Telebachillerato",
-    "url": "https://libros.conaliteg.gob.mx/20/TB3LA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB3LA.htm",
     "kind": "official-textbook"
    },
    "status": "verified",
@@ -60151,7 +60200,7 @@ window.WORLD = {
     "publisher": "SEP",
     "year": 2020,
     "grade": "Telebachillerato",
-    "url": "https://libros.conaliteg.gob.mx/20/TB3LA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB3LA.htm",
     "kind": "official-textbook"
    },
    "status": "verified"
@@ -60191,7 +60240,7 @@ window.WORLD = {
     "publisher": "SEP",
     "year": 2020,
     "grade": "Telebachillerato",
-    "url": "https://libros.conaliteg.gob.mx/20/TB3LA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB3LA.htm",
     "kind": "official-textbook"
    },
    "status": "verified"
@@ -60231,7 +60280,7 @@ window.WORLD = {
     "publisher": "SEP",
     "year": 2020,
     "grade": "Telebachillerato",
-    "url": "https://libros.conaliteg.gob.mx/20/TB3LA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB3LA.htm",
     "kind": "official-textbook"
    },
    "status": "verified"
@@ -60273,7 +60322,7 @@ window.WORLD = {
     "publisher": "SEP",
     "year": 2020,
     "grade": "Telebachillerato",
-    "url": "https://libros.conaliteg.gob.mx/20/TB3LA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB3LA.htm",
     "kind": "official-textbook"
    },
    "status": "verified",
@@ -60320,7 +60369,7 @@ window.WORLD = {
     "publisher": "SEP",
     "year": 2020,
     "grade": "Telebachillerato",
-    "url": "https://libros.conaliteg.gob.mx/20/TB3LA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB3LA.htm",
     "kind": "official-textbook"
    },
    "status": "verified"
@@ -60361,7 +60410,7 @@ window.WORLD = {
     "publisher": "SEP",
     "year": 2020,
     "grade": "Telebachillerato Comunitario",
-    "url": "https://libros.conaliteg.gob.mx/20/TB3LA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB3LA.htm",
     "kind": "official-textbook"
    },
    "status": "verified"
@@ -60405,7 +60454,7 @@ window.WORLD = {
     "publisher": "SEP",
     "year": 2020,
     "grade": "Telebachillerato Comunitario",
-    "url": "https://libros.conaliteg.gob.mx/20/TB3LA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB3LA.htm",
     "kind": "official-textbook"
    },
    "status": "verified",
@@ -60447,7 +60496,7 @@ window.WORLD = {
     "publisher": "SEP",
     "year": 2020,
     "grade": "Telebachillerato Comunitario",
-    "url": "https://libros.conaliteg.gob.mx/20/TB3LA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB3LA.htm",
     "kind": "official-textbook"
    },
    "status": "verified"
@@ -60487,7 +60536,7 @@ window.WORLD = {
     "publisher": "SEP",
     "year": 2020,
     "grade": "Telebachillerato Comunitario",
-    "url": "https://libros.conaliteg.gob.mx/20/TB3LA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB3LA.htm",
     "kind": "official-textbook"
    },
    "status": "verified"
@@ -60530,7 +60579,7 @@ window.WORLD = {
     "publisher": "SEP / Conaliteg",
     "year": 2020,
     "grade": "Telebachillerato",
-    "url": "https://libros.conaliteg.gob.mx/20/TB3LA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB3LA.htm",
     "kind": "official-textbook"
    },
    "status": "verified",
@@ -60580,7 +60629,7 @@ window.WORLD = {
     "publisher": "SEP / Conaliteg",
     "year": 2020,
     "grade": "Telebachillerato",
-    "url": "https://libros.conaliteg.gob.mx/20/TB3LA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB3LA.htm",
     "kind": "official-textbook"
    },
    "status": "verified"
@@ -60629,7 +60678,7 @@ window.WORLD = {
     "publisher": "SEP / Conaliteg",
     "year": 2020,
     "grade": "Telebachillerato",
-    "url": "https://libros.conaliteg.gob.mx/20/TB3LA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB3LA.htm",
     "kind": "official-textbook"
    },
    "status": "verified",
@@ -60679,7 +60728,7 @@ window.WORLD = {
     "publisher": "SEP / Conaliteg",
     "year": 2020,
     "grade": "Telebachillerato",
-    "url": "https://libros.conaliteg.gob.mx/20/TB3LA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB3LA.htm",
     "kind": "official-textbook"
    },
    "status": "verified",
@@ -60729,7 +60778,7 @@ window.WORLD = {
     "publisher": "SEP / Conaliteg",
     "year": 2020,
     "grade": "Telebachillerato",
-    "url": "https://libros.conaliteg.gob.mx/20/TB3LA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB3LA.htm",
     "kind": "official-textbook"
    },
    "status": "verified"
@@ -60774,7 +60823,7 @@ window.WORLD = {
     "publisher": "SEP",
     "year": 2020,
     "grade": "Telebachillerato Comunitario",
-    "url": "https://libros.conaliteg.gob.mx/20/TB4LA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB4LA.htm",
     "kind": "official-textbook"
    },
    "status": "verified"
@@ -60816,7 +60865,7 @@ window.WORLD = {
     "publisher": "SEP",
     "year": 2020,
     "grade": "Telebachillerato Comunitario",
-    "url": "https://libros.conaliteg.gob.mx/20/TB4LA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB4LA.htm",
     "kind": "official-textbook"
    },
    "status": "verified"
@@ -60857,7 +60906,7 @@ window.WORLD = {
     "publisher": "SEP",
     "year": 2020,
     "grade": "Telebachillerato Comunitario",
-    "url": "https://libros.conaliteg.gob.mx/20/TB4LA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB4LA.htm",
     "kind": "official-textbook"
    },
    "status": "verified"
@@ -60899,7 +60948,7 @@ window.WORLD = {
     "publisher": "SEP",
     "year": 2020,
     "grade": "Telebachillerato Comunitario",
-    "url": "https://libros.conaliteg.gob.mx/20/TB4LA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB4LA.htm",
     "kind": "official-textbook"
    },
    "status": "verified"
@@ -60942,7 +60991,7 @@ window.WORLD = {
     "publisher": "SEP",
     "year": 2020,
     "grade": "Telebachillerato Comunitario",
-    "url": "https://libros.conaliteg.gob.mx/20/TB4LA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB4LA.htm",
     "kind": "official-textbook"
    },
    "status": "verified",
@@ -60983,7 +61032,7 @@ window.WORLD = {
     "publisher": "SEP",
     "year": 2020,
     "grade": "Telebachillerato Comunitario",
-    "url": "https://libros.conaliteg.gob.mx/20/TB4LA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB4LA.htm",
     "kind": "official-textbook"
    },
    "status": "verified",
@@ -61025,7 +61074,7 @@ window.WORLD = {
     "publisher": "SEP",
     "year": 2020,
     "grade": "Telebachillerato Comunitario",
-    "url": "https://libros.conaliteg.gob.mx/20/TB4LA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB4LA.htm",
     "kind": "official-textbook"
    },
    "status": "verified"
@@ -61067,7 +61116,7 @@ window.WORLD = {
     "publisher": "SEP",
     "year": 2020,
     "grade": "Telebachillerato Comunitario",
-    "url": "https://libros.conaliteg.gob.mx/20/TB4LA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB4LA.htm",
     "kind": "official-textbook"
    },
    "status": "verified"
@@ -61108,7 +61157,7 @@ window.WORLD = {
     "publisher": "SEP",
     "year": 2020,
     "grade": "Telebachillerato Comunitario",
-    "url": "https://libros.conaliteg.gob.mx/20/TB4LA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB4LA.htm",
     "kind": "official-textbook"
    },
    "status": "verified"
@@ -61151,7 +61200,7 @@ window.WORLD = {
     "publisher": "SEP-Conaliteg",
     "year": 2020,
     "grade": "Telebachillerato Comunitario",
-    "url": "https://libros.conaliteg.gob.mx/20/TB4LA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB4LA.htm",
     "kind": "official-textbook"
    },
    "status": "verified",
@@ -61202,7 +61251,7 @@ window.WORLD = {
     "publisher": "SEP-Conaliteg",
     "year": 2020,
     "grade": "Telebachillerato Comunitario",
-    "url": "https://libros.conaliteg.gob.mx/20/TB4LA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB4LA.htm",
     "kind": "official-textbook"
    },
    "status": "verified"
@@ -61247,7 +61296,7 @@ window.WORLD = {
     "publisher": "SEP-Conaliteg",
     "year": 2020,
     "grade": "Telebachillerato Comunitario",
-    "url": "https://libros.conaliteg.gob.mx/20/TB4LA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB4LA.htm",
     "kind": "official-textbook"
    },
    "status": "verified"
@@ -61289,7 +61338,7 @@ window.WORLD = {
     "publisher": "SEP-Conaliteg",
     "year": 2020,
     "grade": "Telebachillerato Comunitario",
-    "url": "https://libros.conaliteg.gob.mx/20/TB4LA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB4LA.htm",
     "kind": "official-textbook"
    },
    "status": "verified",
@@ -61336,7 +61385,7 @@ window.WORLD = {
     "publisher": "SEP-Conaliteg",
     "year": 2020,
     "grade": "Telebachillerato Comunitario",
-    "url": "https://libros.conaliteg.gob.mx/20/TB4LA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB4LA.htm",
     "kind": "official-textbook"
    },
    "status": "verified",
@@ -61380,7 +61429,7 @@ window.WORLD = {
     "publisher": "SEP / Conaliteg",
     "year": 2020,
     "grade": "Telebachillerato",
-    "url": "https://libros.conaliteg.gob.mx/20/TB4LA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB4LA.htm",
     "kind": "official-textbook"
    },
    "status": "verified",
@@ -61426,7 +61475,7 @@ window.WORLD = {
     "publisher": "SEP / Conaliteg",
     "year": 2020,
     "grade": "Telebachillerato",
-    "url": "https://libros.conaliteg.gob.mx/20/TB4LA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB4LA.htm",
     "kind": "official-textbook"
    },
    "status": "verified",
@@ -61473,7 +61522,7 @@ window.WORLD = {
     "publisher": "SEP / Conaliteg",
     "year": 2020,
     "grade": "Telebachillerato",
-    "url": "https://libros.conaliteg.gob.mx/20/TB4LA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB4LA.htm",
     "kind": "official-textbook"
    },
    "status": "verified"
@@ -61517,7 +61566,7 @@ window.WORLD = {
     "publisher": "SEP / Conaliteg",
     "year": 2020,
     "grade": "Telebachillerato",
-    "url": "https://libros.conaliteg.gob.mx/20/TB4LA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB4LA.htm",
     "kind": "official-textbook"
    },
    "status": "verified",
@@ -61563,7 +61612,7 @@ window.WORLD = {
     "publisher": "SEP / Conaliteg",
     "year": 2020,
     "grade": "Telebachillerato",
-    "url": "https://libros.conaliteg.gob.mx/20/TB4LA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB4LA.htm",
     "kind": "official-textbook"
    },
    "status": "verified",
@@ -61609,7 +61658,7 @@ window.WORLD = {
     "publisher": "SEP-Conaliteg",
     "year": 2020,
     "grade": "Telebachillerato (2° semestre)",
-    "url": "https://libros.conaliteg.gob.mx/20/TB4LA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB4LA.htm",
     "kind": "official-textbook"
    },
    "status": "verified",
@@ -61657,7 +61706,7 @@ window.WORLD = {
     "publisher": "SEP-Conaliteg",
     "year": 2020,
     "grade": "Telebachillerato (2° semestre)",
-    "url": "https://libros.conaliteg.gob.mx/20/TB4LA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB4LA.htm",
     "kind": "official-textbook"
    },
    "status": "verified",
@@ -61705,7 +61754,7 @@ window.WORLD = {
     "publisher": "SEP-Conaliteg",
     "year": 2020,
     "grade": "Telebachillerato (2° semestre)",
-    "url": "https://libros.conaliteg.gob.mx/20/TB4LA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB4LA.htm",
     "kind": "official-textbook"
    },
    "status": "verified",
@@ -61755,7 +61804,7 @@ window.WORLD = {
     "publisher": "SEP-Conaliteg",
     "year": 2020,
     "grade": "Telebachillerato (2° semestre)",
-    "url": "https://libros.conaliteg.gob.mx/20/TB4LA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB4LA.htm",
     "kind": "official-textbook"
    },
    "status": "verified",
@@ -61805,7 +61854,7 @@ window.WORLD = {
     "publisher": "SEP-Conaliteg",
     "year": 2020,
     "grade": "Telebachillerato (2° semestre)",
-    "url": "https://libros.conaliteg.gob.mx/20/TB4LA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB4LA.htm",
     "kind": "official-textbook"
    },
    "status": "verified",
@@ -61856,7 +61905,7 @@ window.WORLD = {
     "publisher": "SEP-Conaliteg",
     "year": 2020,
     "grade": "Telebachillerato (2° semestre)",
-    "url": "https://libros.conaliteg.gob.mx/20/TB4LA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB4LA.htm",
     "kind": "official-textbook"
    },
    "status": "verified",
@@ -61903,7 +61952,7 @@ window.WORLD = {
     "publisher": "SEP-Conaliteg",
     "year": 2020,
     "grade": "Telebachillerato (2° semestre)",
-    "url": "https://libros.conaliteg.gob.mx/20/TB4LA.htm",
+    "url": "https://libros.conaliteg.gob.mx/TB4LA.htm",
     "kind": "official-textbook"
    },
    "status": "verified"
