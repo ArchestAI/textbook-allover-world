@@ -1,0 +1,367 @@
+{
+ "_note": "Tier-3 audit of a haiku-primary single-jurisdiction draft (state d, gap-drafted). Two of five drafted quotes silently spliced two non-adjacent sentences together as if continuous prose (the Swahili city-states and Portuguese-Kilwa events each skipped 20+ lines of intervening source text without any ellipsis marker) — both replaced with genuinely contiguous verbatim excerpts; a third quote ran 3 sentences and was trimmed to 2 adjacent ones; a missing quote (Dahomey) was added. All locators (drafted as odd 'Pages X-Y (PDF Z-W)' ranges) replaced with single verified printed pages. This is the assignment's flagged 'heavy material' chapter (the Atlantic and trans-Saharan slave trade's African side) — selection check against the chapter's own named subsections found THREE completely un-drafted sections carrying real textbook weight: 'The Role of Kanem-Bornu' (Africa's longest-lived empire, entirely absent from the draft), the 'Slavery on the Swahili Coast' subsection, and — most importantly — the 'In Their Own Words' box quoting Olaudah Equiano's own account of slavery in his Igbo homeland before his capture, the chapter's only first-person African voice and completely missing from the draft. All three restored as new events; framing_notes throughout kept descriptive per the assignment brief's heavy-material instruction. See CONSOLIDATION-LEDGER.md.",
+ "events": [
+  {
+   "id": "us-battle-tondibi-songhai-1591",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "Battle of Tondibi: Songhai Empire's defeat and the rise of Morocco"
+   },
+   "date": {
+    "start": 1591,
+    "precision": "year",
+    "display": "1591"
+   },
+   "location": [
+    "Tondibi",
+    "Mali"
+   ],
+   "actors": [
+    "Askia Ishaq II (Songhai)",
+    "Ahmad al-Mansur (Saadi Morocco)",
+    "Judar Pasha",
+    "Queen Elizabeth I of England (supplier)"
+   ],
+   "summary_as_taught": "The Songhai Empire fell to the Saadi army of Morocco at the Battle of Tondibi in 1591, an event that transformed West African power dynamics. Though Songhai forces vastly outnumbered the Moroccan army, Saadi's possession of firearms supplied by Queen Elizabeth I of England — who hoped to make Morocco an ally against Spain — proved decisive. The battle marked the end of Songhai's dominance: its commander, an enslaved Spanish eunuch named Judar Pasha, marched on Djenné, Gao and Timbuktu, sacking and burning each in turn.",
+   "quote": {
+    "text": "Following their victory on the battlefield, the commander of the Saadi army, an enslaved Spanish eunuch named Judar Pasha, moved on the key cities and trading centers of the empire. The Saadi sacked and pillaged Djenné, Gao, and Timbuktu, burning them to the ground.",
+    "locator": "p. 91"
+   },
+   "themes": [],
+   "emphasis": 4,
+   "framing_notes": "The chapter stresses European involvement in African politics through the provision of firearms, presenting the battle as a turning point that reoriented trade from trans-Saharan routes toward coastal European trading posts. It does not soften the aftermath: the same passage records that the Saadi \"filled in water wells and destroyed fields of crops\" and \"spared few, not even women and children.\"",
+   "source": {
+    "title": "World History Volume 2 (OpenStax) (pp. 91-110)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2024,
+    "grade": "College",
+    "url": "https://openstax.org/details/books/world-history-volume-2",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-swahili-city-states-indian-ocean-trade",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "Rise of Swahili city-states in Indian Ocean trade"
+   },
+   "date": {
+    "start": 700,
+    "end": 1500,
+    "precision": "century",
+    "display": "7th-15th centuries"
+   },
+   "location": [
+    "Mogadishu",
+    "Mombasa",
+    "Zanzibar",
+    "Kilwa",
+    "Sofala",
+    "Tanzania",
+    "Kenya",
+    "Somalia"
+   ],
+   "actors": [
+    "Arab Muslim merchants",
+    "Persian merchants",
+    "Bantu peoples",
+    "Rulers of Kilwa",
+    "Ali ibn al-Hassan Shirazi"
+   ],
+   "summary_as_taught": "Beginning in the seventh century, Swahili city-states emerged as prosperous trading hubs connecting Africa to the Indian Ocean world, using monsoon winds and the coconut-fiber dhow to trade with Arabia, Persia, India and beyond. Arab and Persian merchants settled among Bantu populations, and intermarriage helped commercial networks flourish; the fused Swahili language and a syncretic Islam that retained ancestor veneration and gave women higher status than elsewhere in the Muslim world grew from this contact. Cities like Kilwa, Mombasa, and Zanzibar grew wealthy trading gold, ivory, and enslaved peoples, and their elites adorned themselves with Indian glass beads and Chinese silk and porcelain.",
+   "quote": {
+    "text": "Sharing a religion made it easier for them to interact with the Arab and Persian merchants and sailors who inhabited cities on the coast of East Africa, as well as with Muslim merchants in North Africa, on the Arabian Peninsula, and in India.",
+    "locator": "p. 93"
+   },
+   "themes": [
+    "golden-age",
+    "ethnic-fusion"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter teaches this as an example of African agency and sophistication in global trade networks before European disruption, highlighting the syncretic version of Islam practiced on the coast as distinctive and noting women's higher status there as an exception to patterns elsewhere in the Muslim world. The intermarriage and language fusion this section describes (Bantu grammar plus Bantu-and-Arabic vocabulary, forming Swahili) is the same 'peoples merging into one nation' spirit China's own textbooks tag 民族交融 and Mexico's tag mestizaje.",
+   "source": {
+    "title": "World History Volume 2 (OpenStax) (pp. 91-110)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2024,
+    "grade": "College",
+    "url": "https://openstax.org/details/books/world-history-volume-2",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-swahili-coast-slavery",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "Slavery on the Swahili Coast"
+   },
+   "date": {
+    "start": 1600,
+    "end": 1800,
+    "precision": "century",
+    "display": "17th–19th centuries"
+   },
+   "location": [
+    "Zanzibar",
+    "Swahili coast",
+    "Arabian Peninsula",
+    "Indian Ocean world"
+   ],
+   "actors": [
+    "Yao, Marava and Makua societies",
+    "Arab Muslim buyers",
+    "Omani traders",
+    "Dutch, Portuguese and French trading companies"
+   ],
+   "summary_as_taught": "Enslaved people were traded across East Africa's markets, especially on Zanzibar, captured through wars between societies such as the Yao, Marava, and Makua and marched to the coast, where nearly three-quarters died of starvation, exhaustion, or disease before they could even be sold. Most were bought by Arab Muslims, who could not enslave fellow Muslims, and sent to the Arabian Peninsula, the Middle East, or North Africa, though some were sold as far as India or China; by the seventeenth century the trade had quadrupled in size, and European companies — the Dutch East India Company alone purchasing roughly half a million people — soon dwarfed the scale of the Muslim trade.",
+   "quote": {
+    "text": "People captured in the interior were marched to the Swahili coast and held there until buyers for them could be found, although starvation, exhaustion, and disease killed nearly three-quarters before they could be sold.",
+    "locator": "p. 94"
+   },
+   "themes": [],
+   "emphasis": 4,
+   "framing_notes": "The chapter gives this trade its own named subsection with specific mortality and volume figures rather than folding it into the surrounding narrative of cosmopolitan trade and cultural fusion — the same section that celebrates Swahili syncretism and prosperity states plainly, a few pages later, the death toll of the march to market. Descriptive tone throughout; no verdict is rendered on any of the parties named.",
+   "source": {
+    "title": "World History Volume 2 (OpenStax) (pp. 91-110)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2024,
+    "grade": "College",
+    "url": "https://openstax.org/details/books/world-history-volume-2",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-portuguese-conquest-kilwa-sofala-1495",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "Portuguese conquest of Kilwa and establishment of coastal control"
+   },
+   "date": {
+    "start": 1495,
+    "end": 1698,
+    "precision": "year",
+    "display": "1495-1698"
+   },
+   "location": [
+    "Kilwa",
+    "Sofala",
+    "Mombasa",
+    "Zanzibar",
+    "Mozambique",
+    "East Africa"
+   ],
+   "actors": [
+    "Francisco de Almeida",
+    "Muhammad Arcone",
+    "Emir Ibrahim",
+    "Portuguese traders",
+    "Ottoman and Somali forces",
+    "Omani Sultanate"
+   ],
+   "summary_as_taught": "Portuguese explorers, seeking to control African trade and wealth, exploited internal dissent within the Sultanate of Kilwa to seize the Swahili coast in the early sixteenth century. After landing at Kilwa in 1505 with five hundred soldiers, Francisco de Almeida installed a favorable ruler and imposed a monopoly requiring Kilwans to ship goods only on Portuguese vessels, financially harming local merchants. Portuguese dominance along the coast lasted nearly two centuries — surviving Somali-Ottoman attacks and disease that killed many Portuguese residents — until the Omani Sultanate drove them out in 1698, with Fort Jesus in Mombasa falling that year.",
+   "quote": {
+    "text": "In 1505, Francisco de Almeida, another Portuguese explorer, landed five hundred Portuguese soldiers on the island of Kilwa and replaced Emir Ibrahim with a Kilwan aristocrat called Muhammad Arcone, who was more amenable to dealing with the Portuguese.",
+    "locator": "p. 97"
+   },
+   "themes": [
+    "foreign-exploitation"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter shows Portuguese tactics of installing favorable rulers and imposing shipping monopolies as disrupting existing merchant communities and causing economic decline, while also noting the Swahili coast's own long history of inter-city rivalry — the chapter states directly that competition among the city-states \"prevented them from unifying in the face of the threat of Portuguese domination.\"",
+   "source": {
+    "title": "World History Volume 2 (OpenStax) (pp. 91-110)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2024,
+    "grade": "College",
+    "url": "https://openstax.org/details/books/world-history-volume-2",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-kanem-bornu-empire",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "Kanem-Bornu: Africa's Longest-Lived Empire"
+   },
+   "date": {
+    "start": 900,
+    "end": 1846,
+    "precision": "century",
+    "display": "c. 900 CE – 1846 (continued under new rulers into the late 19th century)"
+   },
+   "location": [
+    "Lake Chad basin",
+    "Central Sudan",
+    "Njimi",
+    "Bornu"
+   ],
+   "actors": [
+    "Humai I",
+    "Mai Dunama Dibbalemi",
+    "the Sefuwa dynasty",
+    "Mai Idris Aloma",
+    "Bulala pastoralists"
+   ],
+   "summary_as_taught": "Arising around 900 CE east of Lake Chad, Kanem grew under the Muslim Sefuwa dynasty into a major trans-Saharan trading power; under Dunama Dibbalemi in the thirteenth century, a cavalry force of forty thousand extended its control north to the Fezzan and secured diplomatic ties across North Africa. The empire's prosperity rested on trading captives — taken in raids justified as jihad against non-Muslim neighbors — to North African and later European buyers. Weakened by succession wars with the Bulala, the Sefuwa relocated to Bornu, revived under Mai Idris Aloma with Ottoman-trained troops and firearms, then gradually declined until Fulani conquest in 1808 and the last Sefuwa king's death in 1846 — though the state itself, by the textbook's own account, continued under new rulers into the late nineteenth century, the longest-lived of all African kingdoms.",
+   "quote": {
+    "text": "The longest-lived of all the African kingdoms, Kanem-Bornu depended primarily on trade in the enslaved, whom it acquired by raiding neighboring states.",
+    "locator": "p. 100"
+   },
+   "themes": [
+    "state-building"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The textbook holds two facts in the same breath, unresolved: Kanem-Bornu's superlative longevity (the chapter's own words, 'the longest-lived of all the African kingdoms') and its economic dependence on slave-raiding justified as holy war. The empire's administrative and military reforms under Aloma are credited with sustaining it for over a century, on the same terms as its wealth — through captives and firearms.",
+   "source": {
+    "title": "World History Volume 2 (OpenStax) (pp. 91-110)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2024,
+    "grade": "College",
+    "url": "https://openstax.org/details/books/world-history-volume-2",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-whydah-slave-port-expansion-1680-1725",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "Emergence of Whydah as a major slave trading port"
+   },
+   "date": {
+    "start": 1650,
+    "end": 1725,
+    "precision": "year",
+    "display": "1650-1725"
+   },
+   "location": [
+    "Whydah",
+    "Bight of Benin",
+    "Gulf of Guinea",
+    "Slave Coast",
+    "West Africa"
+   ],
+   "actors": [
+    "French West India Company",
+    "English Royal African Company",
+    "Dutch West India Company",
+    "Portuguese traders",
+    "Yoruba kingdom of Oyo",
+    "King Agaja of Dahomey"
+   ],
+   "summary_as_taught": "Whydah transformed from a small coastal settlement into one of Africa's largest slave ports, second only to Luanda, as European trading companies moved their markets there. Between 1650 and 1690, the number of captives brought to Whydah increased from one thousand to ten thousand per year; by 1725, an estimated 378,000 enslaved people — a third of all African captives in that quarter-century — had been taken from Whydah, drawn from routes originating in the former Mali Empire and in the Yoruba kingdom of Oyo's wars against its neighbors.",
+   "quote": {
+    "text": "Between 1650 and 1690, the number of captives brought to Whydah in caravans increased dramatically, from about one thousand people per year to about ten thousand. It is estimated that in the quarter-century between 1700 and 1725, fully a third of all captives coming from Africa—approximately 378,000 of them—were taken out of Whydah.",
+    "locator": "p. 103"
+   },
+   "themes": [],
+   "emphasis": 4,
+   "framing_notes": "The chapter states plainly that the profits from Whydah's trade flowed to \"virtually everyone involved, except for the enslaved people\" — African slave merchants, the Whydah state's customs duties, local porters and suppliers, and European buyers alike — a rare moment where the textbook names who benefited and who alone did not.",
+   "source": {
+    "title": "World History Volume 2 (OpenStax) (pp. 91-110)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2024,
+    "grade": "College",
+    "url": "https://openstax.org/details/books/world-history-volume-2",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-dahomey-conquest-slave-coast-1727",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "Dahomey's conquest and militarization through the slave trade"
+   },
+   "date": {
+    "start": 1727,
+    "end": 1737,
+    "precision": "year",
+    "display": "1727-1737"
+   },
+   "location": [
+    "Dahomey",
+    "Whydah",
+    "Slave Coast",
+    "Gulf of Guinea",
+    "West Africa"
+   ],
+   "actors": [
+    "King Agaja of Dahomey",
+    "Kingdom of Oyo",
+    "Aja kingdoms",
+    "European slave traders"
+   ],
+   "summary_as_taught": "In 1727, King Agaja of Dahomey conquered the kingdom of Whydah and gradually brought the entire Slave Coast under Dahomey's control by 1737. Initially reluctant to engage in the slave trade, Dahomey's rulers were convinced by near-constant, economically damaging warfare against neighboring Oyo to abandon their reluctance and exercise strict royal control over the trade instead. By the end of the century, Dahomey had become one of the most heavily armed and militarized states in West Africa, trading captives for the firearms that sustained its own power.",
+   "quote": {
+    "text": "In 1727, King Agaja of Dahomey conquered the kingdom of Whydah and incorporated it into his own. The fall of Whydah was part of a larger campaign by Agaja to restore traditional social and political controls over the region, which was then home to several smaller Aja kingdoms including Dahomey.",
+    "locator": "p. 104"
+   },
+   "themes": [
+    "power-hunger",
+    "state-building"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter frames Dahomey's embrace of the slave trade as a reluctant, externally forced choice — the kingdom did not seek it out but was driven to it by war with Oyo — rather than simple opportunism, showing how European demand reshaped African political development and militarization from the inside.",
+   "source": {
+    "title": "World History Volume 2 (OpenStax) (pp. 91-110)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2024,
+    "grade": "College",
+    "url": "https://openstax.org/details/books/world-history-volume-2",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-equiano-slave-trade-account",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "Olaudah Equiano Describes the Slave Trade in His Own Words"
+   },
+   "date": {
+    "start": 1745,
+    "end": 1756,
+    "precision": "century",
+    "display": "mid-18th century (as recalled in Equiano's memoir, before his own capture)"
+   },
+   "location": [
+    "Igboland (present-day Nigeria)"
+   ],
+   "actors": [
+    "Olaudah Equiano"
+   ],
+   "summary_as_taught": "Olaudah Equiano, kidnapped with his sister as a child and later freed to become a London abolitionist, recalled in his memoir what he knew of slavery in his own Igbo community before his capture: traders known as Oye-Eboe brought firearms and goods to barter, and the strictest account was required of how any enslaved people they carried had been obtained; his own community sold only prisoners of war or people convicted of crimes such as kidnapping or adultery. Equiano draws a sharp contrast between the condition of enslaved people kept within his own society — who worked no more than other community members, ate and lived similarly, and could even own property or slaves of their own — and the condition of the enslaved in the West Indies, and describes children posting watch in trees against kidnappers during their parents' absence in the fields.",
+   "quote": {
+    "text": "Those prisoners which were not sold or redeemed we kept as slaves but how different was their condition from that of the slaves in the West Indies! With us they do no more work than other members of the community, even their master.",
+    "locator": "p. 106 (Olaudah Equiano, The Interesting Narrative of the Life of Olaudah Equiano)"
+   },
+   "themes": [
+    "justice-cry",
+    "common-life"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The only first-person African voice in this chapter, and the only one attributed to someone who was himself enslaved: the guiding questions ask readers to note how people came to be enslaved in Equiano's own society and where the enslaved stood within it, using his direct comparison to complicate rather than simplify the chapter's account of the slave trade. Equiano's later life as a London abolitionist is named in the chapter's introduction to the excerpt but not elaborated within the quoted passage itself, which is restricted to childhood memory.",
+   "source": {
+    "title": "World History Volume 2 (OpenStax) (pp. 91-110)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2024,
+    "grade": "College",
+    "url": "https://openstax.org/details/books/world-history-volume-2",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  }
+ ]
+}

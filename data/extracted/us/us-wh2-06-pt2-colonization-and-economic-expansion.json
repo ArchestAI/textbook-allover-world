@@ -1,0 +1,391 @@
+{
+ "_note": "Tier-3 audit: dual-jurisdiction merge of deepseek (CN-jurisdiction) + Haiku (US-jurisdiction) drafts. MAJOR FINDING: deepseek (CN-jurisdiction) surfaced the Canton system's China-favorable trade surplus but completely omitted BOTH Opium Wars — the exact jurisdiction-bias risk the dual-draft rule exists to catch, here running as omission-of-China's-defeat rather than omission-of-China's-agency. Both Opium War events restored from the haiku (US-jurisdiction) draft, the only place they appear, and both are now cross-referenced against China's own telling (cn-first-opium-war, cn-second-opium-war) and Japan's (jp-opium-war) — see each event's framing_notes for exactly what the US book carries and omits (Lin Zexu is never named; the burning of the Yuanmingyuan and Russia's million-square-kilometer land seizure are absent; Chinese popular resistance at Guangzhou/Dagu/Tianjin is absent). This unit's other section, 'Colonial Resistance and Revolution' (Americas + Africa, ~120 lines / a third of the unit), was thinly covered by both drafters (deepseek: 2 of at least 6 named episodes; haiku: 0) — restored as two consolidated events. To fit the 8-event cap, the Seven Years' War was folded into the East India Company conquest event rather than kept standalone (it is already taught in full from the American-colonial angle elsewhere in this lane: us-hist-04-pt2, us-hist-05-pt1).",
+ "events": [
+  {
+   "id": "us-seven-years-war-eic-india-conquest",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "From the Seven Years' War to the Company's Conquest of India",
+    "local": ""
+   },
+   "date": {
+    "start": 1756,
+    "end": 1818,
+    "precision": "era",
+    "display": "1756-1818"
+   },
+   "location": [
+    "Europe",
+    "North America",
+    "India",
+    "Bengal",
+    "Buxar",
+    "Mysore",
+    "Maratha Empire"
+   ],
+   "actors": [
+    "George Washington",
+    "Frederick the Great",
+    "Robert Clive",
+    "British East India Company",
+    "Shah Alam II",
+    "Iroquois Confederacy"
+   ],
+   "summary_as_taught": "The Seven Years' War (1756-1763) began as a European power struggle but spread worldwide, drawing in Native American tribes (the Iroquois Confederacy's alliance with Britain helped decide the 1759 fall of Quebec), Indian princes, and West African trading posts; the 1763 Treaty of Paris stripped France of its North American, Caribbean, Indian, and African possessions and left Britain, in the chapter's words, 'the world's leading economic, military, and political power.' Britain turned that power on India immediately: in 1757 the East India Company's forces under Robert Clive defeated Bengal's pro-French ruler, and in 1764 they defeated a far larger army led by the Mughal emperor Shah Alam II at Buxar, after which the Mughals kept the north and west but ceded the Company effective control of southern and eastern India. The 1765 grant of Bengal's tax-collection rights funded further conquest — Mysore fell by 1799, the Maratha Empire by 1818 — mostly through indirect rule, in which cooperating Indian elites kept local authority and sepoy soldiers enforced Company law in exchange for British backing. The Company's own commercial focus shifted across this same period, from spices to Indian textiles to, by the early 1800s, Indian-grown opium traded for Chinese tea — the pivot this unit's Opium War events pick up.",
+   "quote": {
+    "text": "In 1757, the forces of the British East India Company led by Robert Clive defeated the ruler of Bengal, a region in northeast India, who had favored the French. The British East India Company’s victory left it in control of territory larger than the island of Britain itself.",
+    "translation_en": "",
+    "locator": "222-225"
+   },
+   "themes": [
+    "foreign-exploitation",
+    "state-building"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter narrates a private company's military conquest of a subcontinent in the same procedural register as a European dynastic war — Clive's victory and the tax-collection grant are cause-and-effect, without dwelling on what the 'immense wealth gained from tax collection' cost the Bengali peasants who paid it. Indigenous resistance to the conquest itself gets one clause ('the Indigenous peoples of India provided the only significant source of resistance') and isn't developed until the 1857 Mutiny, later in this unit. The Seven Years'/French and Indian War half of this event is kept brief here since it is already taught in full from the American-colonial angle elsewhere in this lane (us-hist-04-pt2, us-hist-05-pt1); George Washington's own 1755 letter describing the Fort Duquesne defeat, printed as a primary-source box on this same page, is the fuller telling.",
+   "source": {
+    "title": "World History Volume 2 (OpenStax) (pp. 218-232)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2024,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-2",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-qing-prosperity-canton-system",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "Qing Prosperity and the Canton System",
+    "local": ""
+   },
+   "date": {
+    "start": 1644,
+    "end": 1842,
+    "precision": "era",
+    "display": "1644-1842"
+   },
+   "location": [
+    "China",
+    "Grand Canal",
+    "Canton (Guangzhou)"
+   ],
+   "actors": [
+    "Qing dynasty",
+    "Chinese merchant guilds",
+    "European traders"
+   ],
+   "summary_as_taught": "After conquering the Ming, the Qing dynasty rebuilt China's economy: it lowered taxes and military spending, redistributed seized land to new small farms with government-supplied tools and animals, and let American crops like potatoes and tobacco open hillsides rice farming never had. The Qing modernized infrastructure — improving the 1,100-mile Grand Canal that still carried the south's rice north to Beijing — and expanded foreign trade through treaties like the 1727 Treaty of Kyakhta with Russia. From 1759 the Canton system confined all Western trade to Guangzhou, channeled exclusively through licensed Chinese guilds and under Chinese law, with Europeans barred from bringing weapons or warships into port or settling their families there; by 1833 China was exporting twenty-eight times more tea than before, paid overwhelmingly in silver, giving China what the textbook calls 'a very favorable balance of trade with Europe' — an imbalance that, the chapter notes, 'encouraged European nations to find a way to chip away at China's trade advantages.'",
+   "quote": {
+    "text": "China enjoyed a very favorable balance of trade with Europe. This encouraged European nations to find a way to chip away at China’s trade advantages.",
+    "translation_en": "",
+    "locator": "225-226"
+   },
+   "themes": [
+    "state-building"
+   ],
+   "emphasis": 3,
+   "framing_notes": "This is the chapter's fullest picture of Qing strength on its own terms — self-sufficient, prosperous, dictating trade terms to Europe from a position of confidence — before the Opium Wars events that follow undo it. The final sentence is written as a deliberate pivot, naming European resentment as the direct motive for what comes next.",
+   "source": {
+    "title": "World History Volume 2 (OpenStax) (pp. 218-232)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2024,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-2",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-first-opium-war",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "The First Opium War and the Treaty of Nanjing",
+    "local": ""
+   },
+   "date": {
+    "start": 1839,
+    "end": 1842,
+    "precision": "year",
+    "display": "1839-1842"
+   },
+   "location": [
+    "China",
+    "Canton (Guangzhou)",
+    "Hong Kong"
+   ],
+   "actors": [
+    "British merchants",
+    "Qing dynasty",
+    "British East India Company"
+   ],
+   "summary_as_taught": "British merchants sought to reverse China's favorable balance of trade by importing opium from India; a centuries-old habit of chewing opium turned, in the early 1800s, into far more addictive smoking, and opium addiction became a serious problem despite China's 1729 ban on the recreational drug, which British traders simply ignored. When the Chinese government seized British opium stores in Canton in 1839, Britain sent military forces that used superior technology and organization to defeat China's outdated military in almost every engagement — unable to conquer the country outright, they raided its coast until it could not respond. The 1842 Treaty of Nanjing forced China to cede Hong Kong, open five ports, grant Britain favorable trading terms, and pay a large indemnity; a follow-up treaty the next year placed British citizens in China beyond the reach of Chinese courts.",
+   "quote": {
+    "text": "In 1842, Great Britain and China signed the Treaty of Nanjing, which forced China to surrender Hong Kong to Great Britain, opened five ports to European traders, and gave the British a favorable trading status. The Chinese were also forced to pay a huge fine.",
+    "translation_en": "",
+    "locator": "231-232"
+   },
+   "themes": [
+    "foreign-exploitation",
+    "unequal-treaty"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Divergence-watch: China's own textbook (cn-first-opium-war) names this 'China's first unequal treaty' and 'the beginning of China's modern history' — the hinge of its whole national narrative — and centers Commissioner Lin Zexu's public destruction of 20,000 chests of opium at Humen beach in June 1839, quoting his condemnation of opium dealers who 'poisoned their bodies.' This US telling never names Lin Zexu or Humen at all; the war opens here simply with 'the Chinese government seized opium in British warehouses in Canton,' with no Chinese individual given agency or voice, and the opium trade itself is narrated as a rational British response to an unfavorable trade balance rather than a moral emergency. Japan's own telling (jp-opium-war) opens even earlier, with Macartney's 1793 refusal (see this lane's own us-qing-consolidation-kangxi-macartney, wh2-02-pt3) — a throughline this US book's chapter sequence unintentionally recreates without naming it.",
+   "source": {
+    "title": "World History Volume 2 (OpenStax) (pp. 218-232)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2024,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-2",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-second-opium-war",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "The Second Opium War and the Convention of Beijing",
+    "local": ""
+   },
+   "date": {
+    "start": 1856,
+    "end": 1860,
+    "precision": "year",
+    "display": "1856-1860"
+   },
+   "location": [
+    "China",
+    "Chinese coast",
+    "Beijing"
+   ],
+   "actors": [
+    "Great Britain",
+    "France",
+    "Qing government",
+    "United States",
+    "Russia"
+   ],
+   "summary_as_taught": "After a brief peace, the Second Opium War broke out in 1856 when Chinese soldiers seized a British-flagged ship suspected of piracy; Britain demanded the ship's return and an apology, the Qing government refused, and the British navy bombarded the Chinese coast, with France joining for its own access to Chinese markets while the US and Russia gave limited support short of formally joining. Like the first war, the second was 'marked by European raids on the Chinese coast that damaged and humiliated China but did not threaten its existence.' The 1860 Convention of Beijing ceded Chinese territory to Russia, expanded British Hong Kong, protected Christians from religious discrimination, and eliminated nearly all restrictions on foreign access — opening what the chapter calls a 'continuous series' of further treaties China would later call 'unequal treaties' because they were imposed rather than negotiated; Hong Kong itself was not returned to China until 1997.",
+   "quote": {
+    "text": "The war ended in 1860 with the Convention of Beijing, which ceded select Chinese territories to Russia, expanded the borders of British-controlled Hong Kong, prevented religious discrimination against Christians, and eliminated almost all restrictions on foreign access to China.",
+    "translation_en": "",
+    "locator": "233-236"
+   },
+   "themes": [
+    "foreign-exploitation",
+    "unequal-treaty"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Three things China's own telling gives real weight that this one omits entirely, per cn-second-opium-war: the Anglo-French army's looting and burning of the Yuanmingyuan (Old Summer Palace) before entering Beijing; Russia's seizure of 'over a million square kilometers' of Chinese territory via the Beijing and Aigun treaties, treated by China's book with equal weight to the British/French terms, here compressed to the single clause 'ceded select Chinese territories to Russia'; and Chinese popular resistance — militia at Guangzhou, workers walking off foreign jobs, townspeople at Dagu and Tianjin — which China's chapter quotes Engels calling 'a people's war to defend the survival of the Chinese nation.' This US telling has no Chinese actor at all apart from 'the Qing government' refusing an apology; the war is a transaction between Britain, France, Russia, and an undifferentiated Chinese state.",
+   "source": {
+    "title": "World History Volume 2 (OpenStax) (pp. 218-232)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2024,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-2",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-indian-mutiny-1857",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "The Indian Mutiny of 1857 (Sepoy Rebellion)",
+    "local": ""
+   },
+   "date": {
+    "start": 1857,
+    "end": 1859,
+    "precision": "year",
+    "display": "1857-1859"
+   },
+   "location": [
+    "North India",
+    "Bengal"
+   ],
+   "actors": [
+    "Mangal Pandey",
+    "British East India Company",
+    "Lord Dalhousie",
+    "Mughal Empire",
+    "sepoys"
+   ],
+   "summary_as_taught": "Long-simmering resentment against the Company's shift from indirect to direct rule, Lord Dalhousie's 'doctrine of the lapse' annexing states without heirs, Christian missionary activity, and British interference with customs like sati and Persian-language schooling all fed Indian anger by the 1850s. The immediate trigger was the Enfield rifle's cartridges, greased with beef or pork fat offensive to Hindus and Muslims alike; in March 1857 the sepoy Mangal Pandey attacked two British officers over it, was executed, and India erupted into mass revolt. Though the rebels outnumbered the British, British forces stayed unified while Indians divided along religious, ethnic, and geographic lines; after fierce fighting and war crimes on both sides, Britain declared victory in July 1859 with mass executions of rebel leaders, then abolished the East India Company altogether and began direct rule as the British Raj, which lasted until 1947.",
+   "quote": {
+    "text": "In March 1857, a sepoy named Mangal Pandey, a devout Hindu from the high-ranking Brahmin caste, attacked two British officers. The British executed him, and India erupted into a mass revolt.",
+    "translation_en": "",
+    "locator": "229-231"
+   },
+   "themes": [
+    "inner-war",
+    "justice-cry"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter treats Indian grievances as legitimate and specific (naming five distinct causes) while still framing British victory as the natural result of Indian disunity — 'unable to work together across religious, ethnic, and geographic divisions' — rather than of British force. The transition to Crown rule is presented as administrative correction, not intensified empire. Dropped 'liberation' and 'martyrdom' from the deepseek draft's tags: the chapter's own emphasis lands on internal Indian division and British reprisal, not on the mutiny's success or on named martyrs the way, e.g., Lapulapu or Hidalgo are treated elsewhere in this corpus.",
+   "source": {
+    "title": "World History Volume 2 (OpenStax) (pp. 218-232)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2024,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-2",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-queen-nzinga-resistance",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "Queen Nzinga's Resistance to Portuguese Colonialism",
+    "local": ""
+   },
+   "date": {
+    "start": 1624,
+    "end": 1656,
+    "precision": "year",
+    "display": "1624-1656"
+   },
+   "location": [
+    "Ndongo",
+    "Matamba",
+    "Angola"
+   ],
+   "actors": [
+    "Queen Nzinga",
+    "Portuguese Empire",
+    "Kingdom of Kongo",
+    "Dutch slave traders"
+   ],
+   "summary_as_taught": "Queen Nzinga of Ndongo and Matamba led a decades-long resistance against Portuguese expansion and slave trading. After initially negotiating a treaty and converting to Catholicism to build trust, she fought back when Portugal demanded vassalage, allied with escaped enslaved people, the kingdom of Kongo, and Dutch slave traders, and prevented the Portuguese from moving deeper into Africa. She finally concluded a peace treaty in 1656, after which hostilities ceased.",
+   "quote": {
+    "text": "To assure the Portuguese that she negotiated in good faith, she agreed to convert to Roman Catholicism and had the Portuguese governor’s wife serve as her godmother.",
+    "translation_en": "",
+    "locator": "227-228"
+   },
+   "themes": [
+    "women-rising",
+    "liberation"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter emphasizes Nzinga's diplomatic skill and long resistance, presenting her as a powerful female leader who used European tools (Catholic conversion, Dutch alliance) without surrendering sovereignty. It also notes the internal African divide the conflict exposed: 'more powerful nobles, who hoped to benefit from engaging in the slave trade with Portugal, supported the Europeans' against their own queen.",
+   "source": {
+    "title": "World History Volume 2 (OpenStax) (pp. 218-232)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2024,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-2",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-americas-indigenous-resistance",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "Indigenous resistance in the colonial Americas",
+    "local": ""
+   },
+   "date": {
+    "start": 1493,
+    "end": 1717,
+    "precision": "era",
+    "display": "1493-1717"
+   },
+   "location": [
+    "Hispaniola",
+    "New Mexico",
+    "Virginia",
+    "New England",
+    "Carolinas"
+   ],
+   "actors": [
+    "Popé (Po'pay)",
+    "Pueblo people",
+    "Apache",
+    "Metacomet (King Philip)",
+    "Wampanoag",
+    "Powhatan Confederacy",
+    "Yamasee"
+   ],
+   "summary_as_taught": "Indigenous resistance to European colonization began almost immediately — Hispaniola's inhabitants wiped out Columbus's first colony, La Navidad, in 1493 — and continued across the English and Spanish colonies for two centuries. In 1680 the Tewa Pueblo leader Popé united the Pueblo and Apache in a revolt that killed 400 Spanish and expelled colonizers from New Mexico for twelve years; when Spain returned, it granted the Pueblo land and legal representation and stopped attacking their traditional religion. In New England, the Wampanoag leader Metacomet (called King Philip by the English) united tribes in 1675 against land seizure, dishonest trading, and forced conversion, destroying several settlements before his forces were defeated in 1676 — the English displayed his severed head at Plymouth and enslaved his surviving followers on Caribbean sugar plantations. Virginia's Powhatan Confederacy fought a generation of wars against English settlers from 1609 to 1646, and the Yamasee of the Carolinas rose in 1715-17 over the same grievances, only to be killed, enslaved, or scattered like Metacomet's people before them.",
+   "quote": {
+    "text": "English colonial leaders displayed Metacomet’s severed head in Plymouth as a grisly trophy of their success.",
+    "translation_en": "",
+    "locator": "241-244"
+   },
+   "themes": [
+    "liberation"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter is unusually candid about the brutality of English reprisals — Metacomet's severed head displayed as a trophy, his followers sold into Caribbean slavery — details a US national-history textbook might soften more. Four resistance episodes spanning two centuries and both the Spanish and English empires are compressed under one heading, 'Resistance in the Americas,' with only the Pueblo Revolt developed as a full case study; it is also the only one here with a lasting institutional outcome (Spain's land grants and toleration of Pueblo religion), which the chapter credits explicitly.",
+   "source": {
+    "title": "World History Volume 2 (OpenStax) (pp. 218-232)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2024,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-2",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-africa-colonial-resistance-cape-asante",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "African resistance at the Cape and against the Asante Wars",
+    "local": ""
+   },
+   "date": {
+    "start": 1652,
+    "end": 1900,
+    "precision": "era",
+    "display": "1652-1900"
+   },
+   "location": [
+    "Cape of Good Hope",
+    "Xhosa territory",
+    "Asante Empire (Ghana)"
+   ],
+   "actors": [
+    "Khoikhoi",
+    "San (Khoisan)",
+    "Xhosa",
+    "Dutch East India Company",
+    "Asante Empire",
+    "Fante Confederacy",
+    "British"
+   ],
+   "summary_as_taught": "At the Cape of Good Hope, settled by the Dutch East India Company in 1652, the pastoralist Khoikhoi and San (jointly the Khoisan) lost hunting and grazing land to Dutch farms and herds; they burned Dutch farms and stole cattle, the Dutch retaliated against Khoisan settlements, and by the later eighteenth century many Khoisan were reduced to forced 'apprenticeships' the textbook calls 'a situation very much like slavery.' Further inland, the outnumbered but better-armed Dutch fought two wars against Xhosa farmers, and Khoisan farm laborers rose in armed revolt alongside the Xhosa from 1799 to 1803. On the west coast, the Asante Empire resisted the British-backed Fante Confederacy and Britain's slave trade for decades in the Anglo-Asante Wars (1823-1900), repeatedly forcing British forces back to their coastal forts before finally losing in 1900; British rule over the coast lasted until Ghana won independence in 1957 through nonviolent resistance and political pressure.",
+   "quote": {
+    "text": "Although technically the Khoisan were not enslaved, they had been reduced to a situation very much like slavery.",
+    "translation_en": "",
+    "locator": "246-248"
+   },
+   "themes": [
+    "liberation"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The chapter uses careful, near-legalistic language for the Khoisan forced-labor system ('technically... not enslaved... very much like slavery'), naming the Dutch euphemism ('apprenticeships') while stating plainly what it actually was. The Asante Wars get the chapter's longest continuous resistance timeline (1823-1900) and the only one explicitly tied to a modern outcome — Ghana's 1957 independence — closing this section on eventual success, unlike the Americas section (us-americas-indigenous-resistance), which ends in defeat and enslavement.",
+   "source": {
+    "title": "World History Volume 2 (OpenStax) (pp. 218-232)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2024,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-2",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  }
+ ]
+}

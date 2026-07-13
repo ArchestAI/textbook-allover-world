@@ -1,0 +1,361 @@
+{
+  "_note": "US World History Volume 2 (OpenStax), Chapter 15.1 'A Global Economy' (printed pp. 621-634, a 14-page unit — the densest of this US-lane audit batch). Single-jurisdiction (US-only, Haiku) dual draft — deepseek never ran; CN cross-draft pending recharge. All draft locators were approximate; every locator below was re-derived from the actual PDF page headers/footers. Restoration pass against selection bias: the draft's 5 events covered European/NAFTA/China trade integration and two privatization/protest case studies, but skipped three named subsections entirely: 'Exporting Culture' (Americanization and the cultural pushback against it), the 1980s U.S.-Japan trade-friction episode inside 'Winners and Losers in a Globalizing World', and the chapter's only dedicated 'Past Meets Present' primary-source box (the 1911 Triangle Shirtwaist fire paired with the 2013 Rana Plaza collapse). All three restored to fill the unit to its 8-event cap.",
+  "events": [
+    {
+      "id": "us-wh-eu-formation-expansion",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "European Union Formation, Expansion, and Brexit"
+      },
+      "date": {
+        "start": 1951,
+        "end": 2020,
+        "precision": "year",
+        "display": "1951 (ECSC) - 2020 (Brexit)"
+      },
+      "location": [
+        "Western Europe",
+        "France",
+        "West Germany",
+        "United Kingdom"
+      ],
+      "actors": [
+        "West Germany",
+        "France",
+        "Italy",
+        "Belgium",
+        "Netherlands",
+        "Luxembourg",
+        "Charles de Gaulle",
+        "United Kingdom"
+      ],
+      "summary_as_taught": "Six Western European nations founded the European Coal and Steel Community in 1951 to break down trade barriers and, in the chapter's words, 'preserve the peace'; this grew into the European Economic Community in 1957 and the European Union in 1993, eventually a single market of twenty-seven states with free movement of goods, money, and people, and its own currency from 1999. France's Charles de Gaulle twice vetoed British entry, fearing Britain's ties to Washington would turn Europe into an American-dependent 'Atlantic community' rather than a properly European one; Britain finally joined in 1973, after de Gaulle had left office. In 2016, 52 percent of British voters chose to leave over sovereignty and immigration concerns, and the UK formally exited on January 31, 2020, in a breakup the chapter calls 'hardly amicable.'",
+      "quote": {
+        "text": "It is to be foreseen that the cohesion of its members, who would be very numerous and diverse, would not endure for long, and that ultimately it would appear as a colossal Atlantic community under American dependence and direction, and which would quickly have absorbed the community of Europe.",
+        "locator": "Chapter 15, page 624: Charles de Gaulle, \"Veto on British Membership of the EEC\" (January 1963)"
+      },
+      "themes": [
+        "one-earth",
+        "state-building"
+      ],
+      "emphasis": 5,
+      "framing_notes": "De Gaulle's veto speech is quoted at length in a dedicated 'In Their Own Words' box with discussion questions asking students to judge whether he was right to worry about American influence — the chapter lets his suspicion of the U.S. stand largely unrebutted rather than dismissing it. The desire for European independence from American economic and military dominance is named directly as a driver of integration, an unusually candid acknowledgment of a rival's motive in a U.S. textbook. Brexit is framed even-handedly, giving both the sovereignty/immigration case and the trade-cost case without favoring either. No global_key tagged: the chapter's own opening frames this unit's globalization story as centuries-older and bigger than the Cold War ('World Wars I and II were only temporary interruptions'), so EU integration is Cold-War-adjacent but not the same taught event as cold-war's registered East-West confrontations.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax) (Ch. 15, pp. 621-634)",
+        "publisher": "Rice University",
+        "year": 2016,
+        "grade": "High School/AP",
+        "url": "https://openstax.org/details/books/world-history-volume-2",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-wh-nafta-implementation",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "NAFTA: Regional Trade, Manufacturing Job Losses, and the USMCA"
+      },
+      "date": {
+        "start": 1992,
+        "end": 2020,
+        "precision": "year",
+        "display": "1992 (signed) - 2020 (replaced by USMCA)"
+      },
+      "location": [
+        "United States",
+        "Mexico",
+        "Canada"
+      ],
+      "actors": [
+        "United States",
+        "Mexico",
+        "Canada",
+        "George H.W. Bush",
+        "Carlos Salinas de Gortari",
+        "Brian Mulroney",
+        "Donald Trump"
+      ],
+      "summary_as_taught": "After the 1988 Canada-U.S. Free Trade Agreement succeeded, Mexico sought similar access; by the end of 1992 all three countries had signed NAFTA, which took effect in 1994 despite resistance from U.S. industrial workers who feared factories would relocate to lower-wage Mexico. Both the supporters' and opponents' predictions proved accurate: U.S.-Mexico trade surged 465 percent by 2015 and Mexican GDP per capita grew over 24 percent, but the United States lost nearly eighteen million manufacturing jobs between 1993 and 2021 as production moved to Mexican maquiladoras — clothing-industry jobs alone fell 85 percent. Economists dispute how much of this was NAFTA's doing versus automation, but the belief that NAFTA impoverished American workers has shaped U.S. politics since the 1990s, leading President Trump to renegotiate it into the USMCA in 2020.",
+      "quote": {
+        "text": "Despite considerable resistance within the United States, largely from industrial workers who feared their factories and jobs would be relocated to Mexico where wages were far lower, the agreement was ratified by all three countries and went into effect in 1994.",
+        "locator": "Chapter 15, page 626"
+      },
+      "themes": [],
+      "emphasis": 5,
+      "framing_notes": "Notably balanced for a U.S. textbook on a U.S. policy: it states outright that critics' fears 'proved accurate' alongside the trade-growth success story, and gives a specific, human-scale example (Brake Parts Inc. moving from California to Nuevo Laredo, costing roughly three hundred jobs) rather than only aggregate statistics. Mexico's own gains (GDP growth, trade surge) are named, not just the U.S. costs. This world-history telling sits inside a much longer 'Winners and Losers in a Globalizing World' section (not fully promoted here under the unit's 8-event cap) that also covers 1980s U.S.-Japan trade friction as a structurally similar earlier episode — see us-wh-us-japan-trade-tensions-1980s in this same file. Divergence-watch: Mexico's own textbooks are expected to carry NAFTA/T-MEC from the receiving side; a candidate cross-lane pairing for a future MX-lane check.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax) (Ch. 15, pp. 621-634)",
+        "publisher": "Rice University",
+        "year": 2016,
+        "grade": "High School/AP",
+        "url": "https://openstax.org/details/books/world-history-volume-2",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-wh-china-economic-opening",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "China's Economic Opening and Rise as a Global Manufacturing Power"
+      },
+      "date": {
+        "start": 1970,
+        "end": 2022,
+        "precision": "era",
+        "display": "1970s-2022"
+      },
+      "location": [
+        "China",
+        "Shanghai",
+        "Guangzhou",
+        "Shenzhen"
+      ],
+      "actors": [
+        "Deng Xiaoping",
+        "China",
+        "Multinational corporations"
+      ],
+      "summary_as_taught": "Starting in the 1970s under Deng Xiaoping, China pursued a market-based growth strategy — adopting capitalist tools without ending Communist rule, a shift the chapter calls the 'Opening of China' — that multinational corporations helped drive by building factories in coastal cities like Shanghai, Guangzhou, and Shenzhen, staffed by migrants from the Chinese countryside. Ships loaded with Chinese factory goods crossed the Pacific and Indian Oceans and passed through the Suez and Panama Canals; with the world's largest population, China became the world's largest consumer market as well as its factory floor. China joined the WTO in 2001, became the world's second-largest economy by 2010, and as of 2022 was projected to overtake the United States as the largest economy by 2030.",
+      "quote": {
+        "text": "Multinationals have been crucial in the emergence of modern China as an economic powerhouse.",
+        "locator": "Chapter 15, page 630"
+      },
+      "themes": [
+        "reform"
+      ],
+      "emphasis": 4,
+      "framing_notes": "Credits multinational corporations as the driving force of China's rise rather than centering Chinese state policy or agency — Deng is named as the strategy's author but the chapter's own sentence structure puts 'multinationals' as the subject of the story. Presented uncomplicatedly as a globalization success, with no mention here of state direction, labor conditions, or political control (those appear in this same section's China-adjacent material on privatization and, separately, this unit's earlier Tiananmen coverage in the pt5 unit, which does carry global_key cold-war as part of that chapter's own Cold War narrative). Divergence-watch: China's own textbook narrates this era's economic side as its own achievement, not a multinational-driven story — cn-third-plenum and cn-special-economic-zones-1980 (Chapter 14.5 audit, this same US-lane batch) both frame reform as a domestic turning point the Party engineered, a real contrast in whose agency each book centers for the identical transformation.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax) (Ch. 15, pp. 621-634)",
+        "publisher": "Rice University",
+        "year": 2016,
+        "grade": "High School/AP",
+        "url": "https://openstax.org/details/books/world-history-volume-2",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-wh-cochabamba-water-war",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "The Cochabamba Water War: Privatization's Limits in Bolivia"
+      },
+      "date": {
+        "start": 1999,
+        "end": 2000,
+        "precision": "year",
+        "display": "1999-2000"
+      },
+      "location": [
+        "Bolivia",
+        "Cochabamba"
+      ],
+      "actors": [
+        "Bechtel Corporation",
+        "Bolivian government",
+        "World Bank",
+        "International Monetary Fund"
+      ],
+      "summary_as_taught": "Pushed by the World Bank and IMF's preference for privatizing public services, the Bolivian city of Cochabamba awarded its water system to the U.S.-based Bechtel Corporation in 1999. Service got worse, not better — rates rose even for households that received no water at all — sparking large, sometimes violent protests that came to be called the Cochabamba Water War. The Bolivian government sided with the protesters, expelled Bechtel, and passed a law in April 2000 ending water privatization; the international attention forced the World Bank itself to promise to revise its recommendations.",
+      "quote": {
+        "text": "By January 2000, however, water delivery in Cochabamba had actually become worse. Service rates increased even for people who did not receive any water at all.",
+        "locator": "Chapter 15, page 630"
+      },
+      "themes": [
+        "justice-cry",
+        "resource-sovereignty"
+      ],
+      "emphasis": 3,
+      "framing_notes": "Framed explicitly as a policy failure and a case where 'the World Bank promised to study and revise its procedures' — a rare admission in this chapter that a Western-led development institution was wrong and had to answer for it, set directly against a companion sentence noting privatization worked well elsewhere in Latin America. Shares its resource-sovereignty theme with Mexico's 1938 oil expropriation and Iran's 1951 oil nationalization already in this corpus's vocabulary — water instead of oil, but the identical reclaiming-the-commons spirit.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax) (Ch. 15, pp. 621-634)",
+        "publisher": "Rice University",
+        "year": 2016,
+        "grade": "High School/AP",
+        "url": "https://openstax.org/details/books/world-history-volume-2",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-wh-wto-seattle-protests",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "The WTO and the 1999 Seattle Protests"
+      },
+      "date": {
+        "start": 1995,
+        "end": 1999,
+        "precision": "year",
+        "display": "1995 (WTO founded) - 1999 (Seattle protests)"
+      },
+      "location": [
+        "Seattle, Washington"
+      ],
+      "actors": [
+        "World Trade Organization",
+        "students",
+        "labor unions",
+        "environmentalists",
+        "police"
+      ],
+      "summary_as_taught": "GATT, the postwar trade-arbitration framework dating to 1947, transformed into the World Trade Organization in 1995, clearing a path for free trade among 123 countries and ensuring nondiscriminatory (though not barrier-free) trade among members; many saw it as globalization's triumph, and China's 2001 entry was read as confirmation. But because the WTO symbolizes globalization, its meetings draw protest: in 1999 in Seattle, a coalition of students, labor unionists, environmentalists, and other activists protested what the chapter itself calls 'the abuses associated with globalization,' and police met marches and sit-ins with rubber bullets and tear gas, halting the trade talks.",
+      "quote": {
+        "text": "In 1999, in Seattle, Washington, a diverse group of students, labor union representatives, environmentalists, and activists of many kinds protested the abuses associated with globalization.",
+        "locator": "Chapter 15, page 627"
+      },
+      "themes": [
+        "critical-eye",
+        "justice-cry"
+      ],
+      "emphasis": 3,
+      "framing_notes": "The chapter's own phrase — 'the abuses associated with globalization' — validates the protesters' framing rather than dismissing it as fringe disruption, and the police response (rubber bullets, tear gas) is stated plainly rather than justified. This sits inside a broader, largely pro-globalization chapter, making Seattle one of the few passages where organized opposition to the free-trade order is treated as reasonable rather than merely disruptive.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax) (Ch. 15, pp. 621-634)",
+        "publisher": "Rice University",
+        "year": 2016,
+        "grade": "High School/AP",
+        "url": "https://openstax.org/details/books/world-history-volume-2",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-wh-exporting-american-culture-globalization",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "Exporting Culture: Americanization and Its Pushback"
+      },
+      "date": {
+        "start": 1945,
+        "end": 2021,
+        "precision": "era",
+        "display": "1945-2021"
+      },
+      "location": [
+        "United States",
+        "South Korea",
+        "France",
+        "Germany",
+        "Japan"
+      ],
+      "actors": [
+        "U.S. troops",
+        "Hollywood",
+        "K-pop artists",
+        "France"
+      ],
+      "summary_as_taught": "U.S. troops stationed abroad after World War II, followed by exports like Coca-Cola, Levi's, and Hollywood films, made American culture unusually influential worldwide; in occupied Germany and Japan this Americanization was deliberate policy, meant to build a foundation for U.S.-style democracy through popular culture, and it took root in South Korea and South Vietnam too. Fearing the loss of their own cultural industries, countries pushed back: Brazil, Greece, Spain, and South Korea imposed foreign-film screen quotas, and in 1993 France required its radio stations to devote 40 percent of airtime to French music. By the twenty-first century, culture flowed in more directions: Japanese anime and manga went global, and South Korean K-pop and shows like Squid Game reached worldwide audiences — proof, the chapter argues, that globalization is 'cultural sharing rather than a one-directional flow.'",
+      "quote": {
+        "text": "In 1993, France forced the nation's radio stations to allocate 40 percent of their airtime to exclusively French music.",
+        "locator": "Chapter 15, page 631"
+      },
+      "themes": [],
+      "emphasis": 3,
+      "framing_notes": "The chapter states its own thesis outright — that twenty-first-century globalization has become multidirectional rather than a one-way American export — using K-pop's American hip-hop roots and Korean reinvention as its proof text. This is a restored omission: 'Exporting Culture' is a named subsection with a K-pop figure of its own, entirely absent from the original draft, which stopped at economics and never reached the cultural half of globalization the chapter treats as equally important.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax) (Ch. 15, pp. 621-634)",
+        "publisher": "Rice University",
+        "year": 2016,
+        "grade": "High School/AP",
+        "url": "https://openstax.org/details/books/world-history-volume-2",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-wh-us-japan-trade-tensions-1980s",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "The 1980s U.S.-Japan Trade Friction"
+      },
+      "date": {
+        "start": 1970,
+        "end": 1991,
+        "precision": "era",
+        "display": "1970s-early 1990s"
+      },
+      "location": [
+        "United States",
+        "Japan"
+      ],
+      "actors": [
+        "Ronald Reagan",
+        "Walter Mondale",
+        "American auto workers",
+        "Japan"
+      ],
+      "summary_as_taught": "From the 1970s, many Americans resented that globalization let Japan — 'its enemy during World War II,' the chapter notes pointedly — race ahead of U.S. manufacturers; by the 1980s Japan's electronics and automobile exports had created a large U.S. trade deficit. Walter Mondale, the 1984 Democratic presidential nominee, called the deficit a threat and warned of a looming global trade war, and American autoworkers accused Japan of unfair trade practices and restricting U.S. car sales there. In 1981 President Reagan pressured Japan into limiting car exports, and Washington also moved to restrict foreign steel and semiconductor imports; by the 1990s, as Japan's economy cooled, American anxiety about Japanese dominance faded with it.",
+      "quote": {
+        "text": "Political figures like Walter Mondale, the 1984 Democratic Party nominee for president, called the trade deficit a threat to the United States and spoke in dire terms about an emerging global trade war.",
+        "locator": "Chapter 15, page 632"
+      },
+      "themes": [],
+      "emphasis": 3,
+      "framing_notes": "The chapter names Japan as America's WWII 'enemy' in the very sentence introducing its economic rise, an editorial choice that frames 1980s trade anxiety as haunted by wartime memory rather than purely commercial; it then undercuts the panic's substance directly ('the reality was more complicated') even while reporting the tough-talk politics straight. Structurally this passage is the chapter's own precedent for NAFTA-era anxieties, presented as history repeating: an earlier trading partner's rise, American job-loss fears, and protectionist political response. A restored omission — the original draft's 'Winners and Losers' coverage stopped at NAFTA and did not reach this section, despite the chapter using it as NAFTA's own explicit historical parallel ('the complaints that arose during the NAFTA debates had been voiced for decades').",
+      "source": {
+        "title": "World History Volume 2 (OpenStax) (Ch. 15, pp. 621-634)",
+        "publisher": "Rice University",
+        "year": 2016,
+        "grade": "High School/AP",
+        "url": "https://openstax.org/details/books/world-history-volume-2",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-wh-rana-plaza-triangle-fire-sweatshops",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "Sweatshops Then and Now: The Triangle Fire and Rana Plaza"
+      },
+      "date": {
+        "start": 1911,
+        "end": 2013,
+        "precision": "day",
+        "display": "March 25, 1911 and April 24, 2013"
+      },
+      "location": [
+        "New York City",
+        "Bangladesh"
+      ],
+      "actors": [
+        "Triangle Shirtwaist Factory workers",
+        "Rana Plaza garment workers",
+        "Nike",
+        "Gap",
+        "Walmart"
+      ],
+      "summary_as_taught": "The chapter pairs two garment-industry disasters a century apart as one lesson. On March 25, 1911, a fire at New York's Triangle Shirtwaist Factory killed 146 workers, mostly immigrant women and girls, trapped because the doors had been locked; the ensuing outrage and revelations of government corruption forced New York to create a factory-safety commission. On April 24, 2013, the Rana Plaza garment-factory complex in Bangladesh collapsed, killing 1,134 workers and injuring 2,500 more who had been sewing clothes for luxury brands despite owners knowing the building was structurally unsound; the disaster triggered massive protests demanding compensation and prosecution, and a movement for transparency in Bangladesh's garment industry. The chapter frames both as outsourcing's oldest and newest faces of the same problem: profit prioritized over the people who make the goods.",
+      "quote": {
+        "text": "On March 25, 1911, a fire started at the Triangle shirtwaist factory in New York City that caused the deaths of 146 workers, most of them immigrant women and girls of Italian or Jewish heritage.",
+        "locator": "Chapter 15, page 633"
+      },
+      "themes": [
+        "justice-cry"
+      ],
+      "emphasis": 5,
+      "framing_notes": "This is the chapter's only dedicated 'The Past Meets the Present' box and its most emotionally direct material in the entire economics unit — restored here after the original draft omitted it entirely. The pairing itself is the chapter's argument: it explicitly draws the parallel between 1911 New York and 2013 Bangladesh as the same exploitation in a new geography, rather than treating globalization's sweatshops as a wholly modern phenomenon. Both disasters are followed by the same narrative beat — public outrage forcing institutional accountability (New York's Factory Investigating Commission; Bangladeshi industry-transparency efforts) — making this less a single event than a continuity the textbook wants students to feel across a century.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax) (Ch. 15, pp. 621-634)",
+        "publisher": "Rice University",
+        "year": 2016,
+        "grade": "High School/AP",
+        "url": "https://openstax.org/details/books/world-history-volume-2",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    }
+  ]
+}

@@ -1,0 +1,245 @@
+{
+ "_note": "Tier-3 audit: dual-jurisdiction merge of deepseek (CN-jurisdiction) draft + Haiku (US-jurisdiction) .dual draft. Both drafters independently converged on the same five narrative moments (Indus Valley, Aryan/Vedic caste origins, Buddha/Buddhism, Ashoka/Mauryan Empire, Gupta golden age) — no coverage disagreement to diff. The Haiku draft's summaries, quotes, and framing_notes were substantially fuller and are used as the base; deepseek's shorter quotes were dropped in favor of Haiku's more substantive ones (all re-verified verbatim). Considered but not restored: the chapter-opening tail of section 5.3 (Champa and Funan in central/southern Vietnam, two paragraphs before 5.4 begins) — real content but markedly thinner than the five promoted topics (no named individual actor, no strong quotable line), so left as a genuine minor omission rather than a sixth event; noted in the ledger. Locators corrected to page estimates proportional to each quote's position in the 201-216 printed range. See CONSOLIDATION-LEDGER.md.",
+ "events": [
+  {
+   "id": "us-harappan-indus-valley",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "Harappa and Mohenjo-Daro: The Indus Valley Civilization",
+    "local": ""
+   },
+   "date": {
+    "start": -2600,
+    "end": -1700,
+    "precision": "era",
+    "display": "c. 2600–1700 BCE"
+   },
+   "location": [
+    "Indus Valley",
+    "Harappa",
+    "Mohenjo-Daro",
+    "Pakistan",
+    "India"
+   ],
+   "actors": [
+    "Indus Valley inhabitants",
+    "Merchants and traders"
+   ],
+   "summary_as_taught": "Unlike Mesopotamia, Egypt, or China, the Indus Valley civilization shows little evidence of rule by hereditary monarchs — instead the chapter describes a common urban culture built around orderly grid streets, standardized ovens-fired bricks, and advanced drainage, with no consensus among scholars on how such complexity was coordinated without a powerful central state (one theory: republic-like states dominated by priestly specialists). Harappa and Mohenjo-Daro each housed perhaps forty thousand people in multi-story homes with indoor plumbing, alongside large bathhouses and city walls, and profited from long-distance trade with Mesopotamia and Egypt. The chapter gives real space to women's apparent status: more figurines depict female than male deities, women were buried with female relatives rather than husbands, and the tiny bronze 'Dancing Girl' figurine from Mohenjo-Daro is presented as evidence of a fluid class structure whose exact meaning scholars still debate. Around 1700 BCE most communities were abandoned, likely from self-inflicted environmental collapse — irrigation salinizing the soil, deforestation for brick-firing accelerating erosion.",
+   "quote": {
+    "text": "The Indus River valley produced two of the ancient world’s most technologically advanced cities, Harappa and Mohenjo-Daro. Within them, residents developed a highly urban society and rich spiritual life, with altars featuring fire and incense, practices such as ceremonial bathing, and a symbolic vocabulary using elephants and bulls as revered animals.",
+    "locator": "p. 203"
+   },
+   "themes": [
+    "builders",
+    "common-life"
+   ],
+   "themes_proposed": [
+    "environmental-decline"
+   ],
+   "emphasis": 5,
+   "framing_notes": "Stresses engineering sophistication (drainage, standardized bricks, grid planning) without a centralized ruling class — an explicit contrast to Egypt, Mesopotamia, and China named in the same paragraph — and treats the civilization's collapse as a cautionary environmental tale (irrigation-driven soil salinization, deforestation) rather than conquest or invasion. Divergence-watch: India's own NCERT textbook (IN lane, in-harappan-end) teaches the collapse through a historiography lesson this US chapter never raises — Mortimer Wheeler's 1947 theory that Aryan invaders massacred Mohenjo-daro was dismantled by Dales in 1964 (the skeletons were not even from the same period), and current editions cite Rakhigarhi DNA evidence against 'large scale immigration of the so-called Aryans.' The same site is a shared origin story: Pakistan's own textbooks teach the Harappan civilization as their own national past.",
+   "alignment": {
+    "global_key": "harappan-civilisation"
+   },
+   "source": {
+    "title": "World History Volume 1 (OpenStax) (pp. 201-216)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2023,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-1",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-aryans-vedic-caste",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "Aryan Conquest and the Vedic Religion: Origins of the Caste System",
+    "local": ""
+   },
+   "date": {
+    "start": -1800,
+    "precision": "year",
+    "display": "c. 1800 BCE (Aryan arrival)"
+   },
+   "location": [
+    "India",
+    "Indian subcontinent"
+   ],
+   "actors": [
+    "Aryans",
+    "Brahmans (priestly class)",
+    "Conquered peoples"
+   ],
+   "summary_as_taught": "The chapter frames the Aryans plainly as conquerors who entered India around 1800 BCE bringing the Vedic religion, ritual fire-sacrifice, and a hierarchy imposed on the peoples they subdued. Later priestly texts, the Upanishads, transformed Vedic ritual into Brahmanism through the doctrines of samsara (rebirth) and karma (the moral weight of past actions determining one's station), which together sanctified a strict fourfold varna order: Brahmans at the top by virtue of ritual knowledge, then Kshatriya warriors, Vaishya merchants and commoners, and Shudras — non-Aryan servants denied access to Vedic teaching and comprising over half the population. Beneath even this sat the Dalits, 'untouchables' the chapter identifies as likely descendants of pre-Aryan populations, placed entirely outside the four-tier system. The chapter is direct about the system's function: karma doctrine made an unequal birth look like cosmic justice rather than imposed hierarchy, 'locking people in their inherited class from birth to death.'",
+   "quote": {
+    "text": "In this way, the Vedic religion of the Aryans religion produced the varna, a strictly hierarchical society based on inherited status.",
+    "locator": "p. 207"
+   },
+   "themes": [
+    "duty-rules"
+   ],
+   "themes_proposed": [
+    "cosmic-order-through-ritual"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Names the Aryan arrival as conquest, not migration, and is unusually blunt for a textbook about caste's function ('locked people in their inherited class from birth to death') rather than presenting it as neutral social organization. Divergence-watch, a sharp one: India's own current NCERT textbook (IN lane, in-harappan-end) actively contests the premise this US chapter states as fact — it teaches that Wheeler's 'Aryan invasion' theory was dismantled by later archaeology and cites Rakhigarhi DNA findings against 'large scale immigration of the so-called Aryans' altogether. The same word, 'Aryan,' anchors a settled conquest narrative in one country's classroom and a contested, actively-revised one in the other's.",
+   "source": {
+    "title": "World History Volume 1 (OpenStax) (pp. 201-216)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2023,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-1",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-buddha-buddhism",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "Buddha Sakyamuni and the Rise of Buddhism: Challenge to Brahmanism",
+    "local": ""
+   },
+   "date": {
+    "start": -563,
+    "precision": "year",
+    "display": "c. 563 BCE (Buddha's birth)"
+   },
+   "location": [
+    "India",
+    "Nepal border"
+   ],
+   "actors": [
+    "Buddha Sakyamuni (Siddartha Gautama)",
+    "Brahmans",
+    "Buddhist monks and nuns",
+    "Female Buddhists",
+    "Lower-caste adherents"
+   ],
+   "summary_as_taught": "Buddha Sakyamuni abandoned a life of royal luxury after an awakening and taught the Four Noble Truths and Eightfold Path as a route out of suffering toward nirvana — a direct challenge, the chapter says, to Brahmanist authority and ritualism. Missionaries and lay Buddhists used his teaching to assail the caste system, and the chapter credits Buddhism with attracting women through the promise of enlightenment on equal terms with men: before Buddhism, Brahmanist teaching held women's bodies spiritually unclean and excluded them from public ritual, while Buddhism protected them from that exclusion and offered greater participation. But the chapter refuses a simple liberation story — it notes that Buddhist monasteries were themselves segregated into male and female spheres, with nuns given lower standing and fewer privileges, so that women who converted often found the new faith just as patriarchal as the old.",
+   "quote": {
+    "text": "Buddhism explores the depths of human suffering, desire, envy, decadence, and death, offering adherents a way out of an eternal cycle of misery if they adopt the Four Noble Truths leading to the Eightfold Path.",
+    "locator": "p. 209"
+   },
+   "themes": [
+    "liberation",
+    "looking-inward"
+   ],
+   "themes_proposed": [
+    "anti-caste-challenge"
+   ],
+   "emphasis": 5,
+   "framing_notes": "Frames Buddhism as social reform as much as spiritual path — its challenge to caste and its appeal to women and lower castes are given as much space as its metaphysics — but immediately qualifies the gender story with the monasteries' own internal patriarchy, avoiding a clean liberation narrative. Divergence-watch: India's own NCERT unit (IN lane, in-sangha-equality) teaches the same egalitarian claim through the sangha's own admission rule — kings and slaves equal within it — and adds a detail this US chapter omits entirely: the Therigatha, surviving verses in the voices of the Buddha's own women monastics, used to teach that women's spiritual testimony was recorded, not merely permitted.",
+   "source": {
+    "title": "World History Volume 1 (OpenStax) (pp. 201-216)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2023,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-1",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-ashoka-mauryan-empire",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "Ashoka and the Mauryan Empire: Transformation from Warrior to Buddhist Reformer",
+    "local": ""
+   },
+   "date": {
+    "start": -268,
+    "precision": "year",
+    "display": "c. 268 BCE (Ashoka's reign)"
+   },
+   "location": [
+    "India",
+    "Mauryan Empire",
+    "Kalinga"
+   ],
+   "actors": [
+    "Emperor Ashoka",
+    "Chandragupta Maurya",
+    "Kalinga"
+   ],
+   "summary_as_taught": "Chandragupta Maurya unified much of north India around 322 BCE, ruling through a large standing army, a civilian bureaucracy, and an elaborate spy network born of constant fear of assassination. The empire's high point came under his grandson Ashoka, whose personal story the chapter frames as the era's central drama: as army commander he laid siege to Kalinga and won a battle that killed an estimated 100,000 people, and the carnage itself became the awakening that turned him to Buddhism and to reforms — hospitals, wells, rest-houses, traveling magistrates — meant to demonstrate compassionate rule rather than force. His inscribed stone pillars, simpler in newly conquered territory and more detailed near the capital, are read by the chapter as evidence of a flexible empire that let local custom persist as long as subjects met basic obligations.",
+   "quote": {
+    "text": "As the head of the Mauryan army laying siege to the kingdom of Kalinga, he won a great battle that caused an estimated 100,000 deaths. The carnage brought an awakening that led Ashoka to Buddhism and to reforms intended to promote harmony and compassionate rule throughout India.",
+    "locator": "p. 213"
+   },
+   "themes": [
+    "reform",
+    "looking-inward"
+   ],
+   "themes_proposed": [
+    "warrior-to-reformer-transformation"
+   ],
+   "emphasis": 5,
+   "framing_notes": "Builds the entire Ashoka narrative around a single conversion moment — mass killing producing moral awakening — rather than treating Buddhist patronage as simple piety. Divergence-watch: India's own NCERT unit (IN lane, in-asoka-kalinga-dhamma) teaches this same conversion through Ashoka's own edicts, quoted directly, and adds a critical-eye turn this US chapter does not raise — the chapter notes the Kalinga remorse edict is itself absent from Kalinga (Orissa), the conquered land, and asks students whether the anguish was too painful to inscribe there, or whether the public repentance was also a form of statecraft.",
+   "source": {
+    "title": "World History Volume 1 (OpenStax) (pp. 201-216)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2023,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-1",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-gupta-classical-india",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "Gupta Dynasty and the Classical Age: Literature, Mathematics, and Art",
+    "local": ""
+   },
+   "date": {
+    "start": 320,
+    "end": 600,
+    "precision": "year",
+    "display": "c. 320–600 CE"
+   },
+   "location": [
+    "India",
+    "Northern India"
+   ],
+   "actors": [
+    "Chandragupta (Gupta founder)",
+    "Brahmagupta (mathematician)",
+    "Poets and scholars"
+   ],
+   "summary_as_taught": "The Gupta dynasty (320–600 CE), its founder deliberately taking the name of the Mauryan Chandragupta, patronized a Sanskrit classical literature that the chapter treats as India's most lasting export: the Mahabharata and Ramayana, epics of duty and honor that spread across Southeast Asia and remain retold today. Gupta-era mathematicians developed the decimal placeholder and the concept of zero, with the astronomer Brahmagupta later pioneering negative numbers. Buddhist universities such as Nalanda drew students from as far as China even as Hinduism remained the state religion, and personal devotional practice (bhakti) grew in popularity, particularly in the Tamil south, bypassing Brahman priests as intermediaries between worshipper and deity. The chapter closes the era matter-of-factly: Gupta stability collapsed under invasion by the Huns, fragmenting northern India even as trade and cultural exchange deepened in the south.",
+   "quote": {
+    "text": "Texts such as the Mahabharata and Ramayana glorified ideas about duty, valor, and performing a proper role in society (Figure 5.24). The first was a collection of thrilling poems featuring feuding rulers and powerful families, the other an epic tale of a warrior prince’s journey to recover his honor.",
+    "locator": "p. 215"
+   },
+   "themes": [
+    "golden-age",
+    "word-power",
+    "knowledge-quest"
+   ],
+   "themes_proposed": [
+    "devotional-pluralism"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Presents the Gupta era as a 'classical age' defined by intellectual export (zero, decimals, epic literature) rather than military conquest — the dynasty's wars barely feature. Notably includes the Kama Sutra alongside epic and mathematical achievement as evidence of a 'holistic, confident civilization,' an unusually candid inclusion for a US textbook. No Gupta-era event was found in the IN-lane files sampled for this audit to cross-check directly; a divergence-watch comparison is left for a future pass.",
+   "source": {
+    "title": "World History Volume 1 (OpenStax) (pp. 201-216)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2023,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-1",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  }
+ ]
+}

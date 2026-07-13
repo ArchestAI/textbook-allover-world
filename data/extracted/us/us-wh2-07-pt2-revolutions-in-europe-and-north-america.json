@@ -1,0 +1,342 @@
+{
+  "_note": "World History Volume 2, Chapter 7 Part 2 (Revolutions in Europe and North America), US jurisdiction. Covers 7.3 Revolutions: America, France, and Haiti. Single-jurisdiction draft — audited against section headings; the draft's Haitian-Revolution event had imported facts (yellow fever, 'second republic', Cuba, 1862 non-recognition) that actually belong to Part 3's own source text, not this chapter's — trimmed here and restored properly in Part 3. Native American losses and Napoleon's rise/fall, both given real weight in this section, were absent from the draft and are added.",
+  "events": [
+    {
+      "id": "us-wh-american-independence-declaration-1776",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "The American Declaration of Independence, 1776"
+      },
+      "date": {
+        "start": 1776,
+        "precision": "day",
+        "display": "July 4, 1776"
+      },
+      "location": [
+        "Philadelphia, Pennsylvania",
+        "Thirteen Colonies"
+      ],
+      "actors": [
+        "Continental Congress",
+        "King George III",
+        "George Washington"
+      ],
+      "summary_as_taught": "Colonial resentment built over Britain's 1763 Proclamation Line restricting westward settlement and a series of taxes — especially the 1765 Stamp Act, which taxed legal documents and printed materials purely to raise ongoing revenue rather than repay a specific debt, while colonists had no representatives in Parliament to consent to it. Parliament's repeal of the Stamp Act was followed by the Declaratory Act asserting total authority over the colonies, and further crises (troops sent to Massachusetts, a tea monopoly granted to the East India Company) pushed the Continental Congresses of 1774 and 1775 toward a full break. In 1776 the Second Continental Congress approved the Declaration of Independence, a document the textbook says was modeled on Enlightenment sovereignty and natural-rights principles, particularly John Locke's social contract theory; twelve of the thirteen colonies approved it, New York alone abstaining. Britain initially won most battles, but Washington's Continental Army prevailed at Yorktown in 1781, and the Treaty of Paris formally ended the war in September 1783.",
+      "quote": {
+        "text": "Furthermore, colonists were unable to vote for members of Parliament and thus had no representatives to consent to this taxation on their behalf.",
+        "locator": "OpenStax World History Volume 2, Section 7.3 \"The American Revolution\""
+      },
+      "themes": [
+        "popular-sovereignty",
+        "liberation"
+      ],
+      "emphasis": 5,
+      "framing_notes": "The chapter frames the war's cause less as a single unifying 'love of liberty' than as a fiscal and representation dispute (taxation without consent) that escalated through specific policy fights — the Stamp Act, the Declaratory Act, and the tea monopoly — before erupting into war; it credits Locke's social contract theory as the Declaration's philosophical source and notes New York's abstention as evidence that colonial support was not universal.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax)",
+        "publisher": "OpenStax / Rice University",
+        "year": 2020,
+        "url": "https://openstax.org/details/books/world-history-volume-2",
+        "kind": "commercial-textbook"
+      },
+      "status": "verified",
+      "alignment": {
+        "global_key": "american-revolution"
+      }
+    },
+    {
+      "id": "us-wh-american-constitution-federal-authority-1787-1789",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "The U.S. Constitution and the Strengthening of Federal Authority, 1787–1789"
+      },
+      "date": {
+        "start": 1787,
+        "end": 1789,
+        "precision": "year",
+        "display": "1787–1789"
+      },
+      "location": [
+        "Philadelphia, Pennsylvania",
+        "United States"
+      ],
+      "actors": [
+        "Constitutional Convention delegates",
+        "George Washington"
+      ],
+      "summary_as_taught": "After the Revolutionary War ended in 1783, the weakness of the Articles of Confederation became apparent — Congress could not impose taxes or control foreign policy. To address these shortcomings, delegates at the Constitutional Convention in 1787 drafted a new Constitution that granted the federal government power to tax and regulate interstate commerce; when officially adopted in 1789, it replaced the Articles and significantly strengthened the country's central governmental authority. In theory the Constitution reflected Enlightenment democratic ideals, but in practice full rights extended only to White men of property, and the document protected slavery through the Three-Fifths Clause, which counted three-fifths of the enslaved population toward a slaveholding state's taxation and representation. The textbook notes that although the Three-Fifths Clause was eventually repealed in 1868, the political disenfranchisement of Black citizens persisted well beyond that date.",
+      "quote": {
+        "text": "By effectively implying that enslaved people were less than fully human and denying them voting rights, this clause enshrined racial prejudice in the Constitution's foundations.",
+        "locator": "OpenStax World History Volume 2, Section 7.3 \"The American Revolution\""
+      },
+      "themes": [
+        "state-building",
+        "critical-eye"
+      ],
+      "emphasis": 4,
+      "framing_notes": "The Constitution is taught as an attempt to realize Enlightenment principles while also revealing their contradictions and incompleteness. The textbook stresses that the Constitution applied only to propertied White men, excluding women, African Americans, Native Americans, and many immigrants from full political rights. The Three-Fifths Clause is highlighted, in the book's own judgmental language ('enshrined racial prejudice'), as evidence that slavery was protected by, not abolished by, the new political order.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax)",
+        "publisher": "OpenStax / Rice University",
+        "year": 2020,
+        "url": "https://openstax.org/details/books/world-history-volume-2",
+        "kind": "commercial-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-wh-native-americans-revolutionary-war-catastrophe",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "\"An Unmitigated Catastrophe\": Native Americans and the Revolutionary War"
+      },
+      "date": {
+        "start": 1775,
+        "end": 1783,
+        "precision": "year",
+        "display": "1775–1783"
+      },
+      "location": [
+        "Western New York",
+        "Pennsylvania"
+      ],
+      "actors": [
+        "Thayendanegea (Mohawk chief)"
+      ],
+      "summary_as_taught": "The textbook names the American Revolutionary War \"an unmitigated catastrophe\" for Native Americans: fearing that a colonial victory would devastate their lands, Native leaders such as Mohawk chief Thayendanegea allied with the British and gave them strategic military support, while Revolutionary armies destroyed Native American towns and crops across western New York and Pennsylvania. When the war ended, Native American representatives were excluded from the peace negotiations altogether, a decision the book connects directly to the significant loss of Native lands and autonomy that followed.",
+      "quote": {
+        "text": "At the war's conclusion, Native American representatives were excluded from all negotiations, which ultimately resulted in significant loss of their lands and autonomy.",
+        "locator": "OpenStax World History Volume 2, Section 7.3 \"The American Revolution\""
+      },
+      "themes": [
+        "critical-eye",
+        "uprooted"
+      ],
+      "emphasis": 3,
+      "framing_notes": "This paragraph was entirely absent from the draft, which followed only the Declaration/Constitution thread. The chapter interrupts the founding narrative to name its cost for Native peoples directly, in its own unusually blunt language ('an unmitigated catastrophe'); it credits Native leaders' alliance with Britain to a rational fear of colonial expansion rather than treating it as mere loyalism, and stresses that the peace process itself — not just wartime violence — sealed the loss of land and autonomy.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax)",
+        "publisher": "OpenStax / Rice University",
+        "year": 2020,
+        "url": "https://openstax.org/details/books/world-history-volume-2",
+        "kind": "commercial-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-wh-french-declaration-rights-man-citizen-1789",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "The French Declaration of the Rights of Man and of the Citizen, 1789"
+      },
+      "date": {
+        "start": 1789,
+        "precision": "year",
+        "display": "August 1789"
+      },
+      "location": [
+        "France",
+        "Paris"
+      ],
+      "actors": [
+        "National Assembly",
+        "Louis XVI",
+        "Olympe de Gouges"
+      ],
+      "summary_as_taught": "Economic crisis (poor harvests, a near-bankrupt Crown, and the cost of backing the American war) and the rigid three-estate system — a clergy and nobility making up roughly 4 percent of the population but holding around 40 percent of French land and paying almost no tax, against a Third Estate that bore the tax burden — pushed France toward crisis. When Louis XVI summoned the long-dormant Estates General in 1789, the Third Estate refused to accept a voting system that let the clergy and nobility always outvote it, broke away as a National Assembly, and — after popular uprisings seized the Bastille — won the king's acquiescence. The National Assembly's Declaration of the Rights of Man and of the Citizen upheld natural rights, representative government, equality before the law, and freedom of expression, but, as the playwright Olympe de Gouges immediately protested in her own 1791 Declaration of the Rights of Woman and of the Female Citizen, it did not extend citizenship to women. The chapter also credits the sans-culottes — working people too poor to afford the aristocracy's fashionable culottes — and a crowd of women demanding bread as forces that kept pressure on the king until his own attempted flight cost him what popular support remained.",
+      "quote": {
+        "text": "In 1791, Gouges published her Declaration of the Rights of Woman and of the Female Citizen, which emphasized women's equality with men and asserted that women should experience the same rights of citizenship as their male counterparts.",
+        "locator": "OpenStax World History Volume 2, Section 7.3 \"The French Revolution\""
+      },
+      "themes": [
+        "popular-sovereignty",
+        "women-rising"
+      ],
+      "emphasis": 5,
+      "framing_notes": "The French Declaration is taught as more radical than the American in its explicit claims to universal rights and its mandating of representative government and equality before the law. However, it is also presented as incomplete: it excluded women, which the chapter illustrates through Gouges's own counter-declaration rather than stating in the abstract, and the revolution's subsequent execution of the king and Reign of Terror revealed the violent contradictions embedded in claims to liberty and equality.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax)",
+        "publisher": "OpenStax / Rice University",
+        "year": 2020,
+        "url": "https://openstax.org/details/books/world-history-volume-2",
+        "kind": "commercial-textbook"
+      },
+      "status": "verified",
+      "alignment": {
+        "global_key": "french-revolution"
+      }
+    },
+    {
+      "id": "us-wh-french-terror-robespierre-1793-1794",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "The Reign of Terror and the Execution of King Louis XVI, 1793–1794"
+      },
+      "date": {
+        "start": 1793,
+        "end": 1794,
+        "precision": "year",
+        "display": "1793–1794 (Louis XVI executed January 1793)"
+      },
+      "location": [
+        "France",
+        "Paris"
+      ],
+      "actors": [
+        "Maximilien de Robespierre",
+        "Committee of Public Safety",
+        "Louis XVI",
+        "The Mountain (radical Jacobins)"
+      ],
+      "summary_as_taught": "The French Revolution's radical phase unfolded as conflicting revolutionary groups vied for control. The radical Jacobin faction called the Mountain advocated the execution of King Louis XVI, while moderate Girondins opposed it; after the king's trial, the Mountain prevailed, and Louis XVI was executed in January 1793. Under the rallying cry \"liberté, égalité, fraternité\" (liberty, equality, brotherhood), Maximilien de Robespierre and the Committee of Public Safety led the Reign of Terror (1793–1794), achieving progressive reforms — controlling grain prices, legalizing divorce, abolishing slavery — while tens of thousands were arbitrarily imprisoned or executed to silence dissent. By 1794, opposition to Robespierre's methods grew, and he was himself executed on the guillotine in July 1794.",
+      "quote": {
+        "text": "Under the battle cry liberté, égalité, fraternité (liberty, equality, brotherhood), this radical phase of the revolution achieved many progressive reforms, including controlling the price of grain, legalizing divorce, and abolishing slavery.",
+        "locator": "OpenStax World History Volume 2, Section 7.3 \"The French Revolution\""
+      },
+      "themes": [
+        "power-hunger",
+        "reform"
+      ],
+      "emphasis": 5,
+      "framing_notes": "The Terror is taught as revealing the dark side of revolutionary fervor and the dangers of concentrating power in the name of the people. While Robespierre championed equality and enacted real reforms, the textbook stresses these were 'inherently contradictory' given the violence used to enforce them, and that Robespierre himself was consumed by the same machinery he built — a cautionary tale rather than a civil war between two armed sides.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax)",
+        "publisher": "OpenStax / Rice University",
+        "year": 2020,
+        "url": "https://openstax.org/details/books/world-history-volume-2",
+        "kind": "commercial-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-wh-napoleon-rise-empire-fall-1799-1815",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "Napoléon's Rise, Empire, and Fall, 1799–1815"
+      },
+      "date": {
+        "start": 1799,
+        "end": 1815,
+        "precision": "year",
+        "display": "1799–1815"
+      },
+      "location": [
+        "France",
+        "Europe",
+        "Russia"
+      ],
+      "actors": [
+        "Napoléon Bonaparte",
+        "Louis XVIII"
+      ],
+      "summary_as_taught": "As the Directory struggled against radical Jacobins seeking to revive the Terror and conservatives seeking to restore the monarchy, amid famine and economic hardship, it invited the charismatic and ruthless general Napoléon Bonaparte to build a more authoritative government in 1799 — a moment the textbook frames as the point where the French Revolution's democratic tradition transformed into \"popular authoritarianism.\" Napoléon preserved some revolutionary gains but also reinstated slavery in France's colonies and declared himself emperor in 1804, ruling a massive empire at his height. A disastrous invasion of Russia and a string of military defeats forced his abdication in 1814; he returned briefly to power before his final defeat by the British and Prussians at Waterloo in 1815, after which he was banished from France for the rest of his life. The restored French monarchy under Louis XVIII that followed, the book notes, could no longer rule as an absolute monarch and had to recognize its subjects' new constitutional rights.",
+      "quote": {
+        "text": "Napoléon was ultimately banished from France and forced to spend the rest of his days in exile.",
+        "locator": "OpenStax World History Volume 2, Section 7.3 \"The French Revolution\""
+      },
+      "themes": [
+        "power-hunger"
+      ],
+      "emphasis": 4,
+      "framing_notes": "This entire arc — the Directory's collapse, Napoléon's coup, his empire, and his fall — was absent from the draft, which stopped at the Terror. The chapter's own phrase, 'popular authoritarianism,' frames Napoléon as revolutionary energy curdling into personal rule rather than a national triumph or tragedy; the restoration is narrated as incomplete (Louis XVIII bound by constitutional limits), not a clean return to the old order.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax)",
+        "publisher": "OpenStax / Rice University",
+        "year": 2020,
+        "url": "https://openstax.org/details/books/world-history-volume-2",
+        "kind": "commercial-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-wh-haitian-revolution-outbreak-1791-1794",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "The Haitian Revolution: Outbreak and Emancipation, 1791–1794"
+      },
+      "date": {
+        "start": 1791,
+        "end": 1794,
+        "precision": "year",
+        "display": "1791–1794"
+      },
+      "location": [
+        "Saint-Domingue",
+        "Caribbean"
+      ],
+      "actors": [
+        "Dutty Boukman",
+        "Gens de couleur libres"
+      ],
+      "summary_as_taught": "The textbook frames the Haitian Revolution as the first uprising of enslaved people in history to topple a colonial regime and establish national independence — though independence came at a tremendous cost, since France later forced the new republic to pay steep indemnities that impoverished it for years. Saint-Domingue, France's wealthiest colony, produced some 40 percent of Europe's sugar and nearly half its coffee on the labor of roughly 500,000 enslaved people, alongside about 40,000 Whites and 30,000 gens de couleur libres (free people of color, some of whom owned enslaved people themselves); each group pursued its own interests after 1789, and conflict between Whites and gens de couleur libres exploded in 1791. The rebellion's deeper spark, the book says, came less from French Revolutionary ideals than from rumors that France had abolished slavery and from Vodou, the faith enslaved Africans used to formalize their rebellion pact at a secret 1791 ceremony at Bois Caïman led by the priest Dutty Boukman. As the revolt spread to the capital and then drew in France, Britain, and Spain, France abolished slavery outright in 1794, in the revolution's most radical phase.",
+      "quote": {
+        "text": "Nevertheless, it is clear that Vodou was a vital spiritual tradition for enslaved Africans, and one of the few areas in which they could achieve a sense of psychological independence.",
+        "locator": "OpenStax World History Volume 2, Section 7.3 \"The Haitian Revolution\""
+      },
+      "themes": [
+        "liberation",
+        "justice-cry"
+      ],
+      "emphasis": 5,
+      "framing_notes": "The textbook is careful to complicate a simple Enlightenment-inspired narrative: it names rumor, self-interest among free people of color (some enslavers themselves), and Vodou as Saint-Domingue's own causal forces rather than crediting French revolutionary ideals as the primary spark. The most consequential aftermath (conservative backlash, Haiti's non-recognition, its influence on other slave revolts) is not in this excerpt — it opens Part 3's text and is recorded there as us-wh-haitian-revolution-aftermath-atlantic-shockwaves.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax)",
+        "publisher": "OpenStax / Rice University",
+        "year": 2020,
+        "url": "https://openstax.org/details/books/world-history-volume-2",
+        "kind": "commercial-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-wh-toussaint-louverture-leader",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "Toussaint Louverture: From Enslaved to Governor, and Dessalines's Independence, 1801–1804"
+      },
+      "date": {
+        "start": 1801,
+        "end": 1804,
+        "precision": "year",
+        "display": "1801–1804"
+      },
+      "location": [
+        "Saint-Domingue",
+        "Haiti",
+        "France"
+      ],
+      "actors": [
+        "Toussaint Louverture",
+        "Jean-Jacques Dessalines",
+        "Napoléon Bonaparte"
+      ],
+      "summary_as_taught": "With Toussaint Louverture, a formerly enslaved military leader, at the helm, enslaved people across Saint-Domingue and the neighboring Dominican Republic were freed by 1801; Louverture then promoted a constitution — grounded, like the American and French revolutions, in natural rights and social contract theory — that made him governor-general of Haiti for life with the power to name his own successor, while still nominally keeping Haiti within the French Empire. The book credits him with directly addressing racial inequality by extending citizenship to all Black, Indigenous, and mixed-race residents regardless of race, even as he forced formerly enslaved Haitians back into the sugarcane fields; political rights, however, went only to male citizens, and Haitian women did not gain the vote until the twentieth century, as in France and the United States. Arrested in 1802 when Napoléon tried to reclaim the colony, Louverture was deported to a French prison, where he wrote a memoir defending his honor against charges of treason before his death; his successor Jean-Jacques Dessalines went on to defeat Napoléon's army, rename the country Haiti, and declare its independence on January 1, 1804.",
+      "quote": {
+        "text": "Doubtless, I owe this treatment to my color; but my color,—my color,—has it hindered me from serving my country with zeal and fidelity? Does the color of my skin impair my honor and my bravery?",
+        "locator": "OpenStax World History Volume 2, Section 7.3, \"In Their Own Words: Toussaint Louverture\""
+      },
+      "themes": [
+        "heroism",
+        "martyrdom"
+      ],
+      "emphasis": 5,
+      "framing_notes": "Toussaint is taught as one of the most significant military and political figures of the revolutionary era; his portrait opens the chapter, signaling his central importance. The chapter hands his own defense to him directly through his prison memoir rather than summarizing it — the primary-source excerpt is built entirely around his rhetorical question about race and honor. The textbook does not shy from his own contradictions (governor-for-life powers, forced labor in the cane fields) even while treating him sympathetically.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax)",
+        "publisher": "OpenStax / Rice University",
+        "year": 2020,
+        "url": "https://openstax.org/details/books/world-history-volume-2",
+        "kind": "commercial-textbook"
+      },
+      "status": "verified"
+    }
+  ]
+}

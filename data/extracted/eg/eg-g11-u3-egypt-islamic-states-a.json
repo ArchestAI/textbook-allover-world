@@ -1,238 +1,241 @@
 {
- "events": [
-  {
-   "id": "eg-islamic-conquest-egypt",
-   "country": "EG",
-   "subject": "national-history",
-   "title": {
-    "en": "The Islamic Conquest of Egypt",
-    "local": "الفتح الإسلامي لمصر"
-   },
-   "date": {
-    "start": 640,
-    "end": 641,
-    "precision": "year",
-    "display": "20–21 AH / 640–641 CE"
-   },
-   "location": [
-    "al-Arish",
-    "al-Farama (Port Said)",
-    "Bilbeis",
-    "Umm Dunayn",
-    "Babylon Fortress (Old Cairo)",
-    "Alexandria"
-   ],
-   "actors": [
-    "Amr ibn al-As",
-    "Caliph Umar ibn al-Khattab",
-    "al-Zubayr ibn al-Awwam",
-    "Ubada ibn al-Samit",
-    "al-Muqawqis (Byzantine governor of Egypt)",
-    "Patriarch Benjamin of the Coptic Orthodox Church"
-   ],
-   "summary_as_taught": "The lesson opens by naming Egypt singled out for good fortune: blessed with Islam, named repeatedly in the Qur'an, and the subject of a hadith (from Sahih Muslim) in which the Prophet foretells its conquest and instructs Muslims to 'treat her people well, for they have a covenant and a kinship-bond.' Amr ibn al-As led some four thousand men from Palestine into Egypt in 20 AH/640 CE, taking al-Arish without a fight, forcing al-Farama after a month's siege, defeating the Byzantine commander al-Artabun near Bilbeis, and finally besieging al-Muqawqis inside Babylon Fortress for seven months until he sought terms — terms students read in full, including a guarantee that Muslims would not touch the churches. Alexandria fell after a fourteen-month siege in 21 AH/641 CE on similarly generous conditions, and Amr's own post-conquest proclamation abolished Roman taxation and restored the exiled Coptic Patriarch Benjamin to his seat. The chapter's chosen witness to what changed is Benjamin himself.",
-   "quote": {
-    "text": "كنت في بلدى فوجدت بها أمنًا بعد الخوف، واطمئنانًا بعد البلاء، وقد صرف اللّٰه عنا اضطهاد الكفرة الرومان وبأسهم",
-    "translation_en": "I was in my own country and found in it security after fear, and reassurance after affliction, and God turned from us the persecution of the infidel Romans and their violence.",
-    "locator": "p. 79، شهادة على الفتح"
-   },
-   "themes": [
-    "liberation",
-    "heroism",
-    "tolerance"
-   ],
-   "emphasis": 5,
-   "framing_notes": "Frames the conquest as liberation throughout — Roman rule is described in terms of forced labor, religious persecution and a fugitive Patriarch hiding thirteen years in the desert — with Benjamin's own testimony as the emotional payoff, contrasted in the same reading passage with Bishop John of Nikiu's praise that Amr 'never laid a hand on the church's property.' Divergence-watch (descriptive): this is an unusual variant of the 'liberation' spirit found elsewhere in the corpus (Greek 1821, Mexican 1810) — there the people who rise up and the people who are freed are the same; here Egypt's book frames an outside military conquest itself as the liberating act for the conquered population, collapsing conqueror and liberator into one figure. The conquest's opening hadith and the treaty terms (no forced conversion, churches spared, Jews permitted to remain in Alexandria) are given as much narrative weight as the fighting.",
-   "alignment": {
-    "global_key": "rise-of-islam"
-   },
-   "source": {
-    "title": "مصر والحضارة الإسلامية — الصف الثاني الثانوي (أدبي)، وزارة التربية والتعليم، ٢٠٢٥–٢٠٢٦ (صفحات 73-88)",
-    "publisher": "وزارة التربية والتعليم",
-    "year": 2025,
-    "grade": "11 adabi",
-    "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Secondry/Secondry2/Term1/StudentBook/History_Sec2_Tr1.pdf",
-    "kind": "official-textbook"
-   },
-   "status": "verified"
-  },
-  {
-   "id": "eg-fustat-mosque-year-of-ramada",
-   "country": "EG",
-   "subject": "national-history",
-   "title": {
-    "en": "Fustat, the Mosque of Amr, and the Year of Ramada",
-    "local": "الفسطاط ومسجد عمرو وعام الرمادة"
-   },
-   "date": {
-    "start": 641,
-    "end": 642,
-    "precision": "year",
-    "display": "21 AH / 641-642 CE"
-   },
-   "location": [
-    "Fustat (Old Cairo), Egypt"
-   ],
-   "actors": [
-    "Amr ibn al-As",
-    "Caliph Umar ibn al-Khattab",
-    "Nasir Khusraw (later visitor, 439 AH)"
-   ],
-   "summary_as_taught": "Returning from Alexandria after the treaty, Amr ibn al-As founded Egypt's new Islamic capital where he had pitched his tent on the way in, naming it Fustat ('the tent'); it grew into the era's trading hub. At its center he built the Mosque of Amr — six gates, an open courtyard, palm-trunk columns and a palm-frond roof — among the first mosques in Africa, later called 'the crown of mosques'; the traveler Nasir Khusraw, visiting in 439 AH, described five thousand scholars, scribes and travelers filling it daily from dawn to the night prayer. The chapter pairs this civic founding with a sharper story of what Egypt meant to the wider Islamic state: in the Year of Ramada's famine, Caliph Umar wrote to Amr accusing him, only half joking, of letting Medina starve while Egypt ate its fill — 'help, then help!' — and Amr answered with a one-line riddle-boast, 'I have sent you a camel whose head is with you and whose tail is with me,' meaning a grain caravan so long its front had reached Umar before its back left Egypt.",
-   "quote": {
-    "text": "من عبد اللّٰه عمر أمير المؤمنين، إلى ابن العاص سلام. أما بعد: فلعمري يا عمرو ما تبالي إذا شبعت أنت ومن معك، أن أهلك أنا ومن معي، فيا غوثاه ثم يا غوثاه يردّد ذلك. فكتب إليه عمرو: من عبد اللّٰه عمرو بن العاص إلى أمير المؤمنين، أما بعد: فيا لبيك ثم يا لبيك، قد بعثت إليك بعيرًا أوّلها عندك وآخرها عندي، والسلام عليك ورحمة اللّٰه وبركاته.",
-    "translation_en": "From the servant of God, Umar, Commander of the Faithful, to Ibn al-As, peace. Now then: by my life, Amr, do you not care if you and those with you are full while I and those with me starve? Alas! Alas! — repeating it. So Amr wrote back to him: From the servant of God, Amr ibn al-As, to the Commander of the Faithful. Now then: at your service, at your service! I have sent you a camel whose front reaches you while its rear is still with me. Peace, God's mercy and blessings be upon you.",
-    "locator": "p. 80، كتاب عمر بن الخطاب إلى عمرو بن العاص"
-   },
-   "themes": [
-    "builders",
-    "knowledge-quest"
-   ],
-   "emphasis": 4,
-   "framing_notes": "Pairs civic pride (mosque, capital, centuries of scholarship attested by an outside traveler) with a rare moment of caliphal humor under real strain — Umar's letter is teasing but the famine it names was not, and Amr's camel riddle turns a logistics report into wit. The book gives no numeral year for the Ramada famine itself, only 'the Year of Ramada,' and places it after the 642 CE mosque story; the episode is conventionally dated to 18 AH/639 CE in Islamic historiography, before Amr's own governorship of Egypt properly began, so the chapter's placement should be read as thematic (grouped under 'Amr's works in Egypt') rather than strictly chronological.",
-   "source": {
-    "title": "مصر والحضارة الإسلامية — الصف الثاني الثانوي (أدبي)، وزارة التربية والتعليم، ٢٠٢٥–٢٠٢٦ (صفحات 73-88)",
-    "publisher": "وزارة التربية والتعليم",
-    "year": 2025,
-    "grade": "11 adabi",
-    "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Secondry/Secondry2/Term1/StudentBook/History_Sec2_Tr1.pdf",
-    "kind": "official-textbook"
-   },
-   "status": "verified"
-  },
-  {
-   "id": "eg-tulunid-state-ahmad-ibn-tulun",
-   "country": "EG",
-   "subject": "national-history",
-   "title": {
-    "en": "The Tulunid State under Ahmad ibn Tulun",
-    "local": "الدولة الطولونية في عهد أحمد بن طولون"
-   },
-   "date": {
-    "start": 868,
-    "end": 905,
-    "precision": "era",
-    "display": "254–292 AH / 868–905 CE"
-   },
-   "location": [
-    "Egypt",
-    "Damascus and Syria",
-    "Hijaz"
-   ],
-   "actors": [
-    "Ahmad ibn Tulun",
-    "Khumarawayh ibn Ahmad ibn Tulun",
-    "Caliph al-Mu'tamid (Abbasid)"
-   ],
-   "summary_as_taught": "Ahmad ibn Tulun, a Turkish governor appointed by the Abbasid caliph, gradually consolidated power and established the first independent state in Egypt since the Islamic conquest. He expanded his rule into Syria and the Hijaz, built a new capital called al-Qata'i, and strengthened Egypt's economy. His son Khumarawayh later secured a 30-year treaty with the Abbasids, married his daughter Qatr al-Nada to the caliph, and maintained autonomy until internal strife led to the dynasty's fall.",
-   "quote": {
-    "text": "لما دخل أحمد بن طولون دمشق وقع بها حريق عند كنيسة مريم، فركب ابن طولون إليه ومعه أبو زرعة النصري وأبو عبد اللّٰه أحمد بن محمد الواسطي كاتبه فقال ابن طولون لأبي زرعة: «ما يسمى هذا الموضع قال: كنيسة مريم ، فأمر بسبعين ألف دينار من ماله لبنائها وأن يعطى لكل من احترق له شيء",
-    "translation_en": "When Ahmad ibn Tulun entered Damascus, a fire broke out at the Church of Mary. Ibn Tulun rode to it with Abu Zur'a al-Nasri and his secretary Abu Abdallah Ahmad ibn Muhammad al-Wasiti, and asked Abu Zur'a, 'What is this place called?' He said, 'the Church of Mary.' So he ordered seventy thousand dinars of his own money for its rebuilding, and that everyone who had lost something to the fire be compensated.",
-    "locator": "p. 84، مسؤولية حاكم"
-   },
-   "themes": [
-    "reform",
-    "builders",
-    "tolerance"
-   ],
-   "emphasis": 4,
-   "framing_notes": "Presents Ibn Tulun's rise as competence and character winning autonomy without ever formally renouncing Abbasid allegiance — he keeps naming the caliph in the Friday sermon even as he stops obeying him. The Damascus church-fire anecdote is taught as a 'ruler's responsibility' case study with explicit discussion prompts on religious tolerance and freedom of worship, not as an aside — restoring a church at personal cost is presented as what legitimate rule looks like. Khumarawayh's marriage alliance is framed as the dynasty's diplomatic high point, and its fall is attributed entirely to internal strife and Abbasid opportunism after his murder, not to any fault in the state's founding principles.",
-   "source": {
-    "title": "مصر والحضارة الإسلامية — الصف الثاني الثانوي (أدبي)، وزارة التربية والتعليم، ٢٠٢٥–٢٠٢٦ (صفحات 73-88)",
-    "publisher": "وزارة التربية والتعليم",
-    "year": 2025,
-    "grade": "11 adabi",
-    "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Secondry/Secondry2/Term1/StudentBook/History_Sec2_Tr1.pdf",
-    "kind": "official-textbook"
-   },
-   "status": "verified"
-  },
-  {
-   "id": "eg-ikhshidid-state-muhammad-ibn-tughj",
-   "country": "EG",
-   "subject": "national-history",
-   "title": {
-    "en": "The Ikhshidid State under Muhammad ibn Tughj al-Ikhshid",
-    "local": "الدولة الإخشيدية في عهد محمد بن طغج الإخشيد"
-   },
-   "date": {
-    "start": 935,
-    "end": 969,
-    "precision": "era",
-    "display": "323–358 AH / 935–969 CE"
-   },
-   "location": [
-    "Egypt",
-    "Damascus and Syria",
-    "Hijaz road"
-   ],
-   "actors": [
-    "Muhammad ibn Tughj al-Ikhshid",
-    "Kafur al-Ikhshidi",
-    "the Abbasid caliph"
-   ],
-   "summary_as_taught": "Muhammad ibn Tughj al-Ikhshid, an able Turkish general, was appointed governor of Egypt and Syria by the Abbasid caliph after he secured the pilgrimage route against Bedouin attacks. He established an independent-minded state, took the title 'al-Ikhshid', and successfully defended Egypt from Fatimid incursions. After his death, his son Anujur ruled under the regency of Kafur al-Ikhshidi, who effectively governed and maintained stability until the Fatimids conquered Egypt in 969.",
-   "quote": {
-    "text": "فعندما هاجم مجموعة من الأعراب قافلة الحجاج المارين ببلاد الشام، استطاع «محمد بن طغج» التصدي لهجوم الأعراب وقضى عليهم، وأمَّنَ طريق الحج",
-    "translation_en": "When a group of Bedouins attacked the pilgrims' caravan passing through Syria, Muhammad ibn Tughj was able to confront the Bedouin attack, eliminate them, and secure the pilgrim route.",
-    "locator": "p. 86"
-   },
-   "themes": [
-    "duty-rules"
-   ],
-   "emphasis": 3,
-   "framing_notes": "Muhammad ibn Tughj's rise is credited to a single policing success (destroying a Bedouin raiding party that attacked the Hajj caravan) rather than conquest, and his title 'al-Ikhshid' is glossed for students as a foreign honorific ('king of kings,' from his Farghana homeland) rather than an Arabic one — the chapter treats this as unremarkable. Kafur's regency is framed admiringly for what he declined: real power without the title of emir, keeping only 'al-Ustadh' ('the Master') until his own death. The dynasty's end is narrated in a single clause crediting Jawhar al-Siqilli's arrival, with no resistance described on the Ikhshidid side.",
-   "source": {
-    "title": "مصر والحضارة الإسلامية — الصف الثاني الثانوي (أدبي)، وزارة التربية والتعليم، ٢٠٢٥–٢٠٢٦ (صفحات 73-88)",
-    "publisher": "وزارة التربية والتعليم",
-    "year": 2025,
-    "grade": "11 adabi",
-    "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Secondry/Secondry2/Term1/StudentBook/History_Sec2_Tr1.pdf",
-    "kind": "official-textbook"
-   },
-   "status": "verified"
-  },
-  {
-   "id": "eg-fatimid-conquest-egypt",
-   "country": "EG",
-   "subject": "national-history",
-   "title": {
-    "en": "The Fatimid Conquest of Egypt",
-    "local": "الفتح الفاطمي لمصر"
-   },
-   "date": {
-    "start": 969,
-    "precision": "year",
-    "display": "358 AH / 969 CE"
-   },
-   "location": [
-    "Alexandria",
-    "Fustat",
-    "Egypt"
-   ],
-   "actors": [
-    "Jawhar al-Siqilli"
-   ],
-   "summary_as_taught": "The Fatimid general Jawhar al-Siqilli led a campaign from Ifriqiya and peacefully entered Alexandria after negotiations with the Egyptians, who asked for amnesty. The Fatimid conquest ended Ikhshidid and Abbasid rule in Egypt, making it part of the Fatimid Caliphate, which rivaled the Abbasids. This event is presented as a culmination of repeated Fatimid attempts to take Egypt, a long-coveted territory.",
-   "quote": {
-    "text": "فانتهز «جوهر الصقلي» الأزمة وخرج بجيشه من مدينة القيروان ووصل إلى الإسكندرية ودخلها سلميًا، ثم دارت بينه وبين المصريين مفاوضات صلح بعد طلبهم الأمان؛ فأجابهم جوهر إليه",
-    "translation_en": "Jawhar al-Siqilli seized the opportunity, left with his army from the city of Kairouan, reached Alexandria, and entered it peacefully. Then negotiations for peace took place between him and the Egyptians after they asked for amnesty, and Jawhar granted it to them.",
-    "locator": "p. 88"
-   },
-   "themes": [
-    "unification"
-   ],
-   "emphasis": 4,
-   "framing_notes": "Frames Egypt as 'the Fatimids' dream from the first moment of their state,' with three prior failed invasions named to establish perseverance before Jawhar's success — failure attributed entirely to Abbasid commanders' resistance, not Fatimid weakness. The conquest itself is narrated as peaceful negotiation (Alexandria entered without resistance, amnesty requested and granted) rather than battle, ending Ikhshidid and Abbasid authority in Egypt in the same sentence and immediately pivoting to Fatimid Egypt as 'a strong rival to the Abbasid caliphate in Baghdad' — continuity of Egypt's strategic importance is the throughline across all three dynasties in this unit.",
-   "source": {
-    "title": "مصر والحضارة الإسلامية — الصف الثاني الثانوي (أدبي)، وزارة التربية والتعليم، ٢٠٢٥–٢٠٢٦ (صفحات 73-88)",
-    "publisher": "وزارة التربية والتعليم",
-    "year": 2025,
-    "grade": "11 adabi",
-    "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Secondry/Secondry2/Term1/StudentBook/History_Sec2_Tr1.pdf",
-    "kind": "official-textbook"
-   },
-   "status": "verified"
-  }
- ]
+  "events": [
+    {
+      "id": "eg-islamic-conquest-egypt",
+      "country": "EG",
+      "subject": "national-history",
+      "title": {
+        "en": "The Islamic Conquest of Egypt",
+        "local": "الفتح الإسلامي لمصر"
+      },
+      "date": {
+        "start": 640,
+        "end": 641,
+        "precision": "year",
+        "display": "20–21 AH / 640–641 CE"
+      },
+      "location": [
+        "al-Arish",
+        "al-Farama (Port Said)",
+        "Bilbeis",
+        "Umm Dunayn",
+        "Babylon Fortress (Old Cairo)",
+        "Alexandria"
+      ],
+      "actors": [
+        "Amr ibn al-As",
+        "Caliph Umar ibn al-Khattab",
+        "al-Zubayr ibn al-Awwam",
+        "Ubada ibn al-Samit",
+        "al-Muqawqis (Byzantine governor of Egypt)",
+        "Patriarch Benjamin of the Coptic Orthodox Church"
+      ],
+      "summary_as_taught": "The lesson opens by naming Egypt singled out for good fortune: blessed with Islam, named repeatedly in the Qur'an, and the subject of a hadith (from Sahih Muslim) in which the Prophet foretells its conquest and instructs Muslims to 'treat her people well, for they have a covenant and a kinship-bond.' Amr ibn al-As led some four thousand men from Palestine into Egypt in 20 AH/640 CE, taking al-Arish without a fight, forcing al-Farama after a month's siege, defeating the Byzantine commander al-Artabun near Bilbeis, and finally besieging al-Muqawqis inside Babylon Fortress for seven months until he sought terms — terms students read in full, including a guarantee that Muslims would not touch the churches. Alexandria fell after a fourteen-month siege in 21 AH/641 CE on similarly generous conditions, and Amr's own post-conquest proclamation abolished Roman taxation and restored the exiled Coptic Patriarch Benjamin to his seat. The chapter's chosen witness to what changed is Benjamin himself.",
+      "quote": {
+        "text": "كنت في بلدى فوجدت بها أمنًا بعد الخوف، واطمئنانًا بعد البلاء، وقد صرف اللّٰه عنا اضطهاد الكفرة الرومان وبأسهم",
+        "translation_en": "I was in my own country and found in it security after fear, and reassurance after affliction, and God turned from us the persecution of the infidel Romans and their violence.",
+        "locator": "p. 79، شهادة على الفتح"
+      },
+      "themes": [
+        "liberation",
+        "heroism",
+        "tolerance"
+      ],
+      "emphasis": 5,
+      "framing_notes": "Frames the conquest as liberation throughout — Roman rule is described in terms of forced labor, religious persecution and a fugitive Patriarch hiding thirteen years in the desert — with Benjamin's own testimony as the emotional payoff, contrasted in the same reading passage with Bishop John of Nikiu's praise that Amr 'never laid a hand on the church's property.' Divergence-watch (descriptive): this is an unusual variant of the 'liberation' spirit found elsewhere in the corpus (Greek 1821, Mexican 1810) — there the people who rise up and the people who are freed are the same; here Egypt's book frames an outside military conquest itself as the liberating act for the conquered population, collapsing conqueror and liberator into one figure. The conquest's opening hadith and the treaty terms (no forced conversion, churches spared, Jews permitted to remain in Alexandria) are given as much narrative weight as the fighting.",
+      "alignment": {
+        "global_key": "rise-of-islam"
+      },
+      "source": {
+        "title": "مصر والحضارة الإسلامية — الصف الثاني الثانوي (أدبي)، وزارة التربية والتعليم، ٢٠٢٥–٢٠٢٦ (صفحات 73-88)",
+        "publisher": "وزارة التربية والتعليم",
+        "year": 2025,
+        "grade": "11 adabi",
+        "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Secondry/Secondry2/Term1/StudentBook/History_Sec2_Tr1.pdf",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "eg-fustat-mosque-year-of-ramada",
+      "country": "EG",
+      "subject": "national-history",
+      "title": {
+        "en": "Fustat, the Mosque of Amr, and the Year of Ramada",
+        "local": "الفسطاط ومسجد عمرو وعام الرمادة"
+      },
+      "date": {
+        "start": 641,
+        "end": 642,
+        "precision": "year",
+        "display": "21 AH / 641-642 CE"
+      },
+      "location": [
+        "Fustat (Old Cairo), Egypt"
+      ],
+      "actors": [
+        "Amr ibn al-As",
+        "Caliph Umar ibn al-Khattab",
+        "Nasir Khusraw (later visitor, 439 AH)"
+      ],
+      "summary_as_taught": "Returning from Alexandria after the treaty, Amr ibn al-As founded Egypt's new Islamic capital where he had pitched his tent on the way in, naming it Fustat ('the tent'); it grew into the era's trading hub. At its center he built the Mosque of Amr — six gates, an open courtyard, palm-trunk columns and a palm-frond roof — among the first mosques in Africa, later called 'the crown of mosques'; the traveler Nasir Khusraw, visiting in 439 AH, described five thousand scholars, scribes and travelers filling it daily from dawn to the night prayer. The chapter pairs this civic founding with a sharper story of what Egypt meant to the wider Islamic state: in the Year of Ramada's famine, Caliph Umar wrote to Amr accusing him, only half joking, of letting Medina starve while Egypt ate its fill — 'help, then help!' — and Amr answered with a one-line riddle-boast, 'I have sent you a camel whose head is with you and whose tail is with me,' meaning a grain caravan so long its front had reached Umar before its back left Egypt.",
+      "quote": {
+        "text": "من عبد اللّٰه عمر أمير المؤمنين، إلى ابن العاص سلام. أما بعد: فلعمري يا عمرو ما تبالي إذا شبعت أنت ومن معك، أن أهلك أنا ومن معي، فيا غوثاه ثم يا غوثاه يردّد ذلك. فكتب إليه عمرو: من عبد اللّٰه عمرو بن العاص إلى أمير المؤمنين، أما بعد: فيا لبيك ثم يا لبيك، قد بعثت إليك بعيرًا أوّلها عندك وآخرها عندي، والسلام عليك ورحمة اللّٰه وبركاته.",
+        "translation_en": "From the servant of God, Umar, Commander of the Faithful, to Ibn al-As, peace. Now then: by my life, Amr, do you not care if you and those with you are full while I and those with me starve? Alas! Alas! — repeating it. So Amr wrote back to him: From the servant of God, Amr ibn al-As, to the Commander of the Faithful. Now then: at your service, at your service! I have sent you a camel whose front reaches you while its rear is still with me. Peace, God's mercy and blessings be upon you.",
+        "locator": "p. 80، كتاب عمر بن الخطاب إلى عمرو بن العاص"
+      },
+      "themes": [
+        "builders",
+        "knowledge-quest"
+      ],
+      "emphasis": 4,
+      "framing_notes": "Pairs civic pride (mosque, capital, centuries of scholarship attested by an outside traveler) with a rare moment of caliphal humor under real strain — Umar's letter is teasing but the famine it names was not, and Amr's camel riddle turns a logistics report into wit. The book gives no numeral year for the Ramada famine itself, only 'the Year of Ramada,' and places it after the 642 CE mosque story; the episode is conventionally dated to 18 AH/639 CE in Islamic historiography, before Amr's own governorship of Egypt properly began, so the chapter's placement should be read as thematic (grouped under 'Amr's works in Egypt') rather than strictly chronological.",
+      "source": {
+        "title": "مصر والحضارة الإسلامية — الصف الثاني الثانوي (أدبي)، وزارة التربية والتعليم، ٢٠٢٥–٢٠٢٦ (صفحات 73-88)",
+        "publisher": "وزارة التربية والتعليم",
+        "year": 2025,
+        "grade": "11 adabi",
+        "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Secondry/Secondry2/Term1/StudentBook/History_Sec2_Tr1.pdf",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "eg-tulunid-state-ahmad-ibn-tulun",
+      "country": "EG",
+      "subject": "national-history",
+      "title": {
+        "en": "The Tulunid State under Ahmad ibn Tulun",
+        "local": "الدولة الطولونية في عهد أحمد بن طولون"
+      },
+      "date": {
+        "start": 868,
+        "end": 905,
+        "precision": "era",
+        "display": "254–292 AH / 868–905 CE"
+      },
+      "location": [
+        "Egypt",
+        "Damascus and Syria",
+        "Hijaz"
+      ],
+      "actors": [
+        "Ahmad ibn Tulun",
+        "Khumarawayh ibn Ahmad ibn Tulun",
+        "Caliph al-Mu'tamid (Abbasid)"
+      ],
+      "summary_as_taught": "Ahmad ibn Tulun, a Turkish governor appointed by the Abbasid caliph, gradually consolidated power and established the first independent state in Egypt since the Islamic conquest. He expanded his rule into Syria and the Hijaz, built a new capital called al-Qata'i, and strengthened Egypt's economy. His son Khumarawayh later secured a 30-year treaty with the Abbasids, married his daughter Qatr al-Nada to the caliph, and maintained autonomy until internal strife led to the dynasty's fall.",
+      "quote": {
+        "text": "لما دخل أحمد بن طولون دمشق وقع بها حريق عند كنيسة مريم، فركب ابن طولون إليه ومعه أبو زرعة النصري وأبو عبد اللّٰه أحمد بن محمد الواسطي كاتبه فقال ابن طولون لأبي زرعة: «ما يسمى هذا الموضع قال: كنيسة مريم ، فأمر بسبعين ألف دينار من ماله لبنائها وأن يعطى لكل من احترق له شيء",
+        "translation_en": "When Ahmad ibn Tulun entered Damascus, a fire broke out at the Church of Mary. Ibn Tulun rode to it with Abu Zur'a al-Nasri and his secretary Abu Abdallah Ahmad ibn Muhammad al-Wasiti, and asked Abu Zur'a, 'What is this place called?' He said, 'the Church of Mary.' So he ordered seventy thousand dinars of his own money for its rebuilding, and that everyone who had lost something to the fire be compensated.",
+        "locator": "p. 84، مسؤولية حاكم"
+      },
+      "themes": [
+        "reform",
+        "builders",
+        "tolerance"
+      ],
+      "emphasis": 4,
+      "framing_notes": "Presents Ibn Tulun's rise as competence and character winning autonomy without ever formally renouncing Abbasid allegiance — he keeps naming the caliph in the Friday sermon even as he stops obeying him. The Damascus church-fire anecdote is taught as a 'ruler's responsibility' case study with explicit discussion prompts on religious tolerance and freedom of worship, not as an aside — restoring a church at personal cost is presented as what legitimate rule looks like. Khumarawayh's marriage alliance is framed as the dynasty's diplomatic high point, and its fall is attributed entirely to internal strife and Abbasid opportunism after his murder, not to any fault in the state's founding principles.",
+      "source": {
+        "title": "مصر والحضارة الإسلامية — الصف الثاني الثانوي (أدبي)، وزارة التربية والتعليم، ٢٠٢٥–٢٠٢٦ (صفحات 73-88)",
+        "publisher": "وزارة التربية والتعليم",
+        "year": 2025,
+        "grade": "11 adabi",
+        "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Secondry/Secondry2/Term1/StudentBook/History_Sec2_Tr1.pdf",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "eg-ikhshidid-state-muhammad-ibn-tughj",
+      "country": "EG",
+      "subject": "national-history",
+      "title": {
+        "en": "The Ikhshidid State under Muhammad ibn Tughj al-Ikhshid",
+        "local": "الدولة الإخشيدية في عهد محمد بن طغج الإخشيد"
+      },
+      "date": {
+        "start": 935,
+        "end": 969,
+        "precision": "era",
+        "display": "323–358 AH / 935–969 CE"
+      },
+      "location": [
+        "Egypt",
+        "Damascus and Syria",
+        "Hijaz road"
+      ],
+      "actors": [
+        "Muhammad ibn Tughj al-Ikhshid",
+        "Kafur al-Ikhshidi",
+        "the Abbasid caliph"
+      ],
+      "summary_as_taught": "Muhammad ibn Tughj al-Ikhshid, an able Turkish general, was appointed governor of Egypt and Syria by the Abbasid caliph after he secured the pilgrimage route against Bedouin attacks. He established an independent-minded state, took the title 'al-Ikhshid', and successfully defended Egypt from Fatimid incursions. After his death, his son Anujur ruled under the regency of Kafur al-Ikhshidi, who effectively governed and maintained stability until the Fatimids conquered Egypt in 969.",
+      "quote": {
+        "text": "فعندما هاجم مجموعة من الأعراب قافلة الحجاج المارين ببلاد الشام، استطاع «محمد بن طغج» التصدي لهجوم الأعراب وقضى عليهم، وأمَّنَ طريق الحج",
+        "translation_en": "When a group of Bedouins attacked the pilgrims' caravan passing through Syria, Muhammad ibn Tughj was able to confront the Bedouin attack, eliminate them, and secure the pilgrim route.",
+        "locator": "p. 86"
+      },
+      "themes": [
+        "duty-rules"
+      ],
+      "emphasis": 3,
+      "framing_notes": "Muhammad ibn Tughj's rise is credited to a single policing success (destroying a Bedouin raiding party that attacked the Hajj caravan) rather than conquest, and his title 'al-Ikhshid' is glossed for students as a foreign honorific ('king of kings,' from his Farghana homeland) rather than an Arabic one — the chapter treats this as unremarkable. Kafur's regency is framed admiringly for what he declined: real power without the title of emir, keeping only 'al-Ustadh' ('the Master') until his own death. The dynasty's end is narrated in a single clause crediting Jawhar al-Siqilli's arrival, with no resistance described on the Ikhshidid side.",
+      "source": {
+        "title": "مصر والحضارة الإسلامية — الصف الثاني الثانوي (أدبي)، وزارة التربية والتعليم، ٢٠٢٥–٢٠٢٦ (صفحات 73-88)",
+        "publisher": "وزارة التربية والتعليم",
+        "year": 2025,
+        "grade": "11 adabi",
+        "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Secondry/Secondry2/Term1/StudentBook/History_Sec2_Tr1.pdf",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "eg-fatimid-conquest-egypt",
+      "country": "EG",
+      "subject": "national-history",
+      "title": {
+        "en": "The Fatimid Conquest of Egypt",
+        "local": "الفتح الفاطمي لمصر"
+      },
+      "date": {
+        "start": 969,
+        "precision": "year",
+        "display": "358 AH / 969 CE"
+      },
+      "location": [
+        "Alexandria",
+        "Fustat",
+        "Egypt"
+      ],
+      "actors": [
+        "Jawhar al-Siqilli"
+      ],
+      "summary_as_taught": "The Fatimid general Jawhar al-Siqilli led a campaign from Ifriqiya and peacefully entered Alexandria after negotiations with the Egyptians, who asked for amnesty. The Fatimid conquest ended Ikhshidid and Abbasid rule in Egypt, making it part of the Fatimid Caliphate, which rivaled the Abbasids. This event is presented as a culmination of repeated Fatimid attempts to take Egypt, a long-coveted territory.",
+      "quote": {
+        "text": "فانتهز «جوهر الصقلي» الأزمة وخرج بجيشه من مدينة القيروان ووصل إلى الإسكندرية ودخلها سلميًا، ثم دارت بينه وبين المصريين مفاوضات صلح بعد طلبهم الأمان؛ فأجابهم جوهر إليه",
+        "translation_en": "Jawhar al-Siqilli seized the opportunity, left with his army from the city of Kairouan, reached Alexandria, and entered it peacefully. Then negotiations for peace took place between him and the Egyptians after they asked for amnesty, and Jawhar granted it to them.",
+        "locator": "p. 88"
+      },
+      "themes": [
+        "unification"
+      ],
+      "emphasis": 4,
+      "framing_notes": "Frames Egypt as 'the Fatimids' dream from the first moment of their state,' with three prior failed invasions named to establish perseverance before Jawhar's success — failure attributed entirely to Abbasid commanders' resistance, not Fatimid weakness. The conquest itself is narrated as peaceful negotiation (Alexandria entered without resistance, amnesty requested and granted) rather than battle, ending Ikhshidid and Abbasid authority in Egypt in the same sentence and immediately pivoting to Fatimid Egypt as 'a strong rival to the Abbasid caliphate in Baghdad' — continuity of Egypt's strategic importance is the throughline across all three dynasties in this unit.",
+      "source": {
+        "title": "مصر والحضارة الإسلامية — الصف الثاني الثانوي (أدبي)، وزارة التربية والتعليم، ٢٠٢٥–٢٠٢٦ (صفحات 73-88)",
+        "publisher": "وزارة التربية والتعليم",
+        "year": 2025,
+        "grade": "11 adabi",
+        "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Secondry/Secondry2/Term1/StudentBook/History_Sec2_Tr1.pdf",
+        "kind": "official-textbook"
+      },
+      "status": "verified",
+      "alignment": {
+        "global_key": "fatimid-caliphate"
+      }
+    }
+  ]
 }

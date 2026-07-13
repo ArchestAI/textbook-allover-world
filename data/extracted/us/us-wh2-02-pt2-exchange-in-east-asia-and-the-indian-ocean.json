@@ -1,0 +1,314 @@
+{
+  "_note": "Tier-3 audit: dual-jurisdiction merge of deepseek (CN-jurisdiction) draft + Haiku (US-jurisdiction) .dual draft, cross-checked against source. Both drafters covered the same four passages (founding/rise, Portuguese conquest, Magellan/Mactan, Dutch takeover) but split them differently; kept deepseek's finer six-event split (the source has a real sidebar break for 'Lapulapu: A Filipino Folk Hero') and folded in haiku's fuller 1509-1511 date range for the Portuguese conquest. One passage neither drafter turned into its own event — Zheng He's six tributary visits to Malacca and the Ming-protected spread of Islam via Sufi accommodation — got real textbook space (a full paragraph plus the Sufi-tolerance paragraph that follows it) and is restored here as its own event; it is the first US-side telling of Zheng He from Malacca's vantage (compare us-zheng-he-voyages in wh1-17-pt2, the Ming's own vantage). See CONSOLIDATION-LEDGER.md.",
+  "events": [
+    {
+      "id": "us-malacca-founding",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "Parameswara founds the Malacca Sultanate",
+        "local": ""
+      },
+      "date": {
+        "start": 1400,
+        "precision": "year",
+        "display": "c. 1400"
+      },
+      "location": [
+        "Malacca (Melaka), Malay Peninsula"
+      ],
+      "actors": [
+        "Parameswara (Sultan Iskander)",
+        "Orang Laut"
+      ],
+      "summary_as_taught": "After the destruction of Singapura, the refugee prince Parameswara fled to a fishing village at the mouth of the Malacca River. Inspired by the courage of a small deer that did not fear his hunting dogs, he chose the spot to build a new kingdom. He converted to Islam, took the title of sultan, and allied with the Orang Laut, who kept the seas free of pirates.",
+      "quote": {
+        "text": "Parameswara, supposedly inspired by the courage of a small deer that did not fear his hunting dogs, decided this was the spot on which to build a new kingdom.",
+        "translation_en": "",
+        "locator": "50"
+      },
+      "themes": [
+        "state-building"
+      ],
+      "emphasis": 4,
+      "framing_notes": "The founding story is presented as a traditional legend with a moral about courage. The role of the Orang Laut as allies is highlighted. Conversion to Islam is presented as a strategic move to form trade alliances.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax) (pp. 50-55)",
+        "publisher": "OpenStax, Rice University",
+        "year": 2024,
+        "grade": "college",
+        "url": "https://openstax.org/details/books/world-history-volume-2",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-malacca-zheng-he-ming-protection",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "Ming China shields Malacca; Islam spreads through Sufi accommodation",
+        "local": ""
+      },
+      "date": {
+        "start": 1405,
+        "end": 1456,
+        "precision": "era",
+        "display": "early-to-mid 15th century"
+      },
+      "location": [
+        "Malacca",
+        "Ming China"
+      ],
+      "actors": [
+        "Admiral Zheng He",
+        "Yongle Emperor",
+        "Ayutthaya Kingdom (Siam)",
+        "Ming Dynasty",
+        "Sufi teachers"
+      ],
+      "summary_as_taught": "Malacca's sultans cultivated a tributary relationship with China's Ming dynasty: Admiral Zheng He visited the port six times during his voyages for the Yongle emperor, and Ming envoys warned the rival Ayutthaya Kingdom of Siam that Malacca was a Chinese vassal not to be interfered with. By the mid-fifteenth century the Ming had turned inward, but Malacca had by then grown strong enough to repel two Ayutthaya invasions on its own, in 1446 and 1456. Freed from that threat, Malacca spread its influence and Islam across Southeast Asia, mostly peacefully: Sufi teachers adapted the faith to local traditions, letting new converts keep worshipping nature spirits and letting women keep the active commercial role already common in the region.",
+      "quote": {
+        "text": "Malacca also established relations with China’s Ming dynasty, whose Admiral Zheng He visited Malacca six times during the voyages he undertook in the service of the Yongle emperor.",
+        "translation_en": "",
+        "locator": "50-51"
+      },
+      "themes": [
+        "tolerance"
+      ],
+      "emphasis": 3,
+      "framing_notes": "The textbook credits Ming China's protection, not Malacca's own arms, for the sultanate's early survival against Ayutthaya — a dependency the book frames as ending only once Malacca had 'grown strong enough' to fend for itself. Islam's spread is described as mostly peaceful, carried by accommodating Sufi teachers rather than conquest. Divergence-watch / cross-reference: the same Zheng He voyages are taught from the Ming side in wh1-17-pt2 as us-zheng-he-voyages (gifts of porcelain, silk and gold; tribute of ivory and exotic animals), and China's own textbooks (e.g. cn-zheng-he-voyages, cn-zheng-he-maritime-peak) teach the admiral as a national maritime hero. The alignment key 'zheng-he-voyages' remains an unregistered candidate (data/global-events.json _candidates) — this event and its wh1-17-pt2 sibling would be its first same-book, cross-volume US pairing.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax) (pp. 50-55)",
+        "publisher": "OpenStax, Rice University",
+        "year": 2024,
+        "grade": "college",
+        "url": "https://openstax.org/details/books/world-history-volume-2",
+        "kind": "official-textbook"
+      },
+      "status": "verified",
+      "alignment": {
+        "also": [
+          "zheng-he-voyages"
+        ]
+      }
+    },
+    {
+      "id": "us-malacca-golden-age",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "The golden age of Malacca",
+        "local": ""
+      },
+      "date": {
+        "start": 1470,
+        "end": 1500,
+        "precision": "decade",
+        "display": "late 15th century"
+      },
+      "location": [
+        "Malacca Sultanate (Malay Peninsula, Sumatra)"
+      ],
+      "actors": [
+        "Sultan Mansur Shah",
+        "Sultan Alauddin Riayat Shah",
+        "Hang Tuah",
+        "nine elite knights"
+      ],
+      "summary_as_taught": "Under Sultan Mansur Shah and his son Alauddin Riayat Shah, Malacca reached its height of power. Mansur Shah expanded the kingdom and married a Majapahit princess. The city was governed by the Undang-Undang Melaka legal code, which regulated trade and made Malacca a safe port. This period is remembered as the golden age of Malacca, marked by flourishing Malay literature and the spread of Islam.",
+      "quote": {
+        "text": "Malacca reached the height of its power in the late fifteenth century under the reigns of Sultan Mansur Shah and his son Sultan Alauddin Riayat Shah. During this period, often thought of as ‘the golden age’ of Malacca, Mansur Shah pursued an expansionist policy, adding the gold-rich state of Pahang on the east coast of the Malay Peninsula to his kingdom.",
+        "translation_en": "",
+        "locator": "51"
+      },
+      "themes": [
+        "golden-age",
+        "builders"
+      ],
+      "emphasis": 5,
+      "framing_notes": "The textbook explicitly uses the term 'golden age' and emphasizes the legal code, trade regulation, and cultural flourishing. The role of Hang Tuah and the knights is briefly mentioned. The spread of Islam is noted as a peaceful process facilitated by Sufi teachers.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax) (pp. 50-55)",
+        "publisher": "OpenStax, Rice University",
+        "year": 2024,
+        "grade": "college",
+        "url": "https://openstax.org/details/books/world-history-volume-2",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-portuguese-conquest-malacca",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "Portuguese capture of Malacca",
+        "local": ""
+      },
+      "date": {
+        "start": 1509,
+        "end": 1511,
+        "precision": "year",
+        "display": "1509-1511"
+      },
+      "location": [
+        "Malacca"
+      ],
+      "actors": [
+        "Afonso de Albuquerque",
+        "Sultan Mahmud Shah",
+        "Nina Chatu",
+        "Diogo Lopes de Sequeira"
+      ],
+      "summary_as_taught": "In 1509, Portuguese envoy Diogo Lopes de Sequeira arrived seeking a trade agreement that would let Portugal replace Venice as Europe's spice-trade hub; Sultan Mahmud Shah initially agreed, but on the advice of Gujarati and Javanese Muslim merchants who knew of Portuguese attacks elsewhere in India, he sent ships to attack Sequeira's fleet in 1510, taking several Portuguese captive. In 1511 the military commander Afonso de Albuquerque arrived with over a thousand armed troops, bombarded the city after the sultan stalled for a week, and — helped by Hindu, Chinese, and Burmese merchants eager to break Muslim commercial dominance — captured Malacca within a month. Albuquerque built a fortress, freed the Portuguese prisoners, and installed the Hindu merchant Nina Chatu as chief administrator; Mahmud Shah fled and, from new bases in the Riau Islands and then Johor and Perak, his line kept attacking Portuguese Malacca for decades.",
+      "quote": {
+        "text": "Whoever is Lord of Malacca has his hand on the throat of Venice.",
+        "translation_en": "",
+        "locator": "52"
+      },
+      "themes": [],
+      "themes_proposed": [
+        "colonial-conquest"
+      ],
+      "emphasis": 5,
+      "framing_notes": "The conquest is framed as a straightforward extension of the spice race with Venice — Tomé Pires' 'hand on the throat of Venice' line supplies the strategic logic before the fighting even starts. The textbook is candid that Albuquerque's victory depended on local defections: Hindu, Chinese, and Burmese merchants are named as active collaborators hoping Portuguese power would break Muslim commercial dominance, framing the conquest as exploiting existing rivalries in the port rather than simply imposing over them.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax) (pp. 50-55)",
+        "publisher": "OpenStax, Rice University",
+        "year": 2024,
+        "grade": "college",
+        "url": "https://openstax.org/details/books/world-history-volume-2",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-dutch-malacca-1641",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "Dutch and Johor expel Portuguese from Malacca",
+        "local": ""
+      },
+      "date": {
+        "start": 1606,
+        "end": 1641,
+        "precision": "year",
+        "display": "1606-1641"
+      },
+      "location": [
+        "Malacca"
+      ],
+      "actors": [
+        "Dutch East India Company",
+        "Sultan of Johor",
+        "forces from Johor"
+      ],
+      "summary_as_taught": "In 1606, the Dutch signed a treaty with the Sultan of Johor to jointly attack the Portuguese in Malacca. With Dutch assistance, Johor's forces destroyed Aceh's navy in 1629 and defeated the Portuguese in 1641. The Dutch East India Company then took control of Malacca, fulfilling their goal of dominating the spice trade.",
+      "quote": {
+        "text": "In 1606, the government of the Netherlands, eager to gain an advantage over its European competitors, signed a treaty with the sultan of Johor.",
+        "translation_en": "",
+        "locator": "53"
+      },
+      "themes": [],
+      "emphasis": 3,
+      "framing_notes": "The Dutch takeover is presented as a result of strategic alliances and military cooperation with local rulers. The Portuguese loss is attributed to their inability to maintain control. The event marks the shift from Portuguese to Dutch colonial dominance in the region.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax) (pp. 50-55)",
+        "publisher": "OpenStax, Rice University",
+        "year": 2024,
+        "grade": "college",
+        "url": "https://openstax.org/details/books/world-history-volume-2",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-magellan-mactan",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "Magellan killed at the Battle of Mactan",
+        "local": ""
+      },
+      "date": {
+        "start": 1521,
+        "precision": "day",
+        "display": "April 27, 1521"
+      },
+      "location": [
+        "Mactan Island, Philippines"
+      ],
+      "actors": [
+        "Ferdinand Magellan",
+        "Rajah Humabon",
+        "Lapulapu"
+      ],
+      "summary_as_taught": "Magellan, after crossing the Pacific, reached the Philippines and allied with Rajah Humabon. He agreed to help Humabon defeat his rival Lapulapu. At the Battle of Mactan, Magellan was killed. The survivors eventually reached the Spice Islands and returned to Spain, completing the first circumnavigation.",
+      "quote": {
+        "text": "At the Battle of Mactan on April 27, 1521, he was killed.",
+        "translation_en": "",
+        "locator": "54"
+      },
+      "themes": [
+        "exploration"
+      ],
+      "emphasis": 4,
+      "framing_notes": "Magellan's death is presented as a turning point in his voyage. The narrative focuses on his attempt to find a westward route to the Spice Islands and his conversion efforts. Lapulapu is introduced as a rival ruler, but his heroism is developed in the sidebar.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax) (pp. 50-55)",
+        "publisher": "OpenStax, Rice University",
+        "year": 2024,
+        "grade": "college",
+        "url": "https://openstax.org/details/books/world-history-volume-2",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-lapulapu-folk-hero",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "Lapulapu as a Filipino folk hero",
+        "local": ""
+      },
+      "date": {
+        "start": 1521,
+        "precision": "year",
+        "display": "1521 (legend); 20th-21st century commemoration"
+      },
+      "location": [
+        "Philippines"
+      ],
+      "actors": [
+        "Lapulapu",
+        "Carlos Calao",
+        "Mariano Ponce",
+        "Rodrigo Duterte"
+      ],
+      "summary_as_taught": "The sidebar describes Lapulapu as a folk hero who represents the spirit of Filipino resistance. He is mentioned in a 1614 poem, used by independence activists, and commemorated with statues, currency, and a national day. In 2017, President Duterte proclaimed April 27 as Lapulapu Day.",
+      "quote": {
+        "text": "Lapulapu, the indigenous leader who defied and defeated Ferdinand Magellan, has been a folk hero in the Philippines for hundreds of years, representing the spirit of the Filipino people and their unwillingness to be dictated to by non-Filipinos.",
+        "translation_en": "",
+        "locator": "54"
+      },
+      "themes": [
+        "heroism",
+        "liberation"
+      ],
+      "emphasis": 4,
+      "framing_notes": "This sidebar explicitly celebrates Lapulapu as a national hero. It highlights his enduring legacy in Philippine culture and politics. The textbook presents this as an example of how historical figures are remembered and used for national identity.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax) (pp. 50-55)",
+        "publisher": "OpenStax, Rice University",
+        "year": 2024,
+        "grade": "college",
+        "url": "https://openstax.org/details/books/world-history-volume-2",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    }
+  ]
+}

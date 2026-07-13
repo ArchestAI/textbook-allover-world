@@ -1,0 +1,197 @@
+{
+ "_note": "Tier-3 audit: single-jurisdiction (US-only) promotion — CN cross-draft pending deepseek recharge (this unit was flagged, no deepseek draft ever ran). Audited against source for selection bias against the chapter's own section flow (Prehistoric China omitted as minor/no quotable narrative moment; the four covered events — Shang, Zhou, Hundred Schools/Confucianism, Qin — are the chapter's own narrative peaks). Quotes re-verified verbatim and re-punctuated to the source's own curly-quote style; locators corrected from a placeholder range to page estimates proportional to each quote's position in the 165-179 printed range (the source .txt carries no inline page markers). See CONSOLIDATION-LEDGER.md.",
+ "events": [
+  {
+   "id": "us-shang-oracle-bones",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "Shang Dynasty and Oracle Bone Script",
+    "local": ""
+   },
+   "date": {
+    "start": -1600,
+    "end": -1050,
+    "precision": "century",
+    "display": "c. 1600–1050 BCE"
+   },
+   "location": [
+    "China",
+    "Zhengzhou",
+    "Anyang"
+   ],
+   "actors": [
+    "Shang kings",
+    "Fu Hao",
+    "King Wu Ding"
+   ],
+   "summary_as_taught": "The Shang were China's first dynasty for which solid evidence survives, long dismissed as mythical like the Xia until nineteenth-century scholars traced inscribed 'oracle bones' back to a medicine shop and identified them as divination records. Shang kings ruled as high priests, cracking heated bones to read the spirits' verdicts on harvests, campaigns, and heirs, while commanding enough labor and metalworking skill to raise thirty-foot city walls and cast bronze vessels weighing hundreds of pounds. The chapter does not soften the dynasty's violence: war captives were enslaved or sacrificed, and later royal tombs held not a few victims but hundreds, with one record crediting King Wu Ding with over nine thousand sacrificial deaths in a single ritual. Amid this, the chapter singles out the general Fu Hao — a queen who led armies into battle — as a notable exception to the era's norms.",
+   "quote": {
+    "text": "The Shang were long thought to be a mythological dynasty like the Xia until scholars in the late nineteenth century discovered old turtle shells inscribed with Chinese characters in a medicine shop. Eventually, these shells and other “oracle bones,” once used in the art of divination, were found to be written records from China’s first dynasty.",
+    "locator": "p. 169"
+   },
+   "themes": [
+    "knowledge-quest",
+    "builders"
+   ],
+   "themes_proposed": [
+    "ritual-authority"
+   ],
+   "emphasis": 5,
+   "framing_notes": "Told as a detective story of Western and Chinese scholarship recovering a lost script, then pivots to the scale of Shang human sacrifice without euphemism — the chapter gives the numbers (nine thousand in one ritual) rather than a general statement of cruelty. Fu Hao's command of armies is flagged as unusual for the period. Divergence-watch: China's own textbook (CN lane) opens this same era not with the Shang's oracle bones but with the Zhou-era He Zun bronze vessel as the first material proof of the name 'China' itself (cn-he-zun-earliest-china) — a nation-naming frame this US chapter never raises.",
+   "source": {
+    "title": "World History Volume 1 (OpenStax) (pp. 165-179)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2023,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-1",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-zhou-mandate-heaven",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "Zhou Dynasty and the Mandate of Heaven",
+    "local": ""
+   },
+   "date": {
+    "start": -1046,
+    "precision": "year",
+    "display": "c. 1046 BCE"
+   },
+   "location": [
+    "China",
+    "Shaanxi",
+    "Haojing",
+    "Luoyang"
+   ],
+   "actors": [
+    "King Wu",
+    "Shang kings",
+    "Zhou nobility"
+   ],
+   "summary_as_taught": "The Zhou, once vassals of the Shang on the western frontier, overthrew their overlords around 1046 BCE under King Wu and justified the conquest with a new idea: the Mandate of Heaven, the claim that heaven itself had revoked the Shang's right to rule because its kings had grown despotic and had conferred that right on the Zhou instead. The chapter presents this as a durable piece of political theology — it required rulers to demonstrate morality and care for the common people to keep heaven's favor, made floods, famine, and rebellion legible as signs a mandate was slipping, and was later invoked even by non-Chinese conquerors such as the Mongols and Jurchen who took the throne. The Zhou also pulled back from the Shang's mass human sacrifice and phased out oracle-bone divination, distancing their rule from Shang practice even as they kept its script and bronze craft.",
+   "quote": {
+    "text": "The Zhou victory and Shang defeat were recorded in various Chinese classical texts as proof that the heavens had revoked the Shang's right to rule and conferred it upon the new Zhou dynasty.",
+    "locator": "p. 173"
+   },
+   "themes": [],
+   "themes_proposed": [
+    "mandate-of-heaven"
+   ],
+   "emphasis": 5,
+   "framing_notes": "Presented as a Chinese political invention with lasting consequences — legitimizing conquest after the fact, but also giving subjects a moral vocabulary ('the mandate has been lost') for later rebellion. No existing vocabulary key fits precisely: the concept turns on heaven's judgment of a ruler's morality rather than on the people's own voice, so it is not tagged 'popular-sovereignty' (reserved elsewhere in the corpus for direct-consultation moments like Duke Shao's warning to King Li). Flagged as a themes_proposed candidate since it is a distinct, recurring spirit in Chinese textbook material.",
+   "source": {
+    "title": "World History Volume 1 (OpenStax) (pp. 165-179)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2023,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-1",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-confucianism",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "Confucianism and the Hundred Schools of Thought",
+    "local": ""
+   },
+   "date": {
+    "start": -770,
+    "end": -221,
+    "precision": "era",
+    "display": "770–221 BCE (Hundred Schools era)"
+   },
+   "location": [
+    "China",
+    "State of Lu"
+   ],
+   "actors": [
+    "Kong Fuzi (Confucius)",
+    "Confucian disciples",
+    "Mengzi",
+    "Laozi",
+    "Zhuangzi",
+    "Mozi",
+    "Sunzi"
+   ],
+   "summary_as_taught": "Out of the political turmoil of the Warring States era came the Hundred Schools of Thought, an 'axial age' the chapter treats as a Chinese counterpart to intellectual ferment elsewhere in the ancient world. Confucianism, founded by a minor teacher from the small state of Lu later known as Confucius, taught that a virtuous ruler leads by moral example and ritual observance, that five key relationships (ruler-subject, father-son, husband-wife, elder-younger sibling, friend-friend) structure a well-ordered society, and that literacy, humility, and merit should be prized over birth. The chapter presents this as a system anyone could be trained into through education, not an inherited trait, and sets it against the rival schools of Daoism (wuwei, minimal governance) and Legalism (law backed by reward and punishment) that would shape Qin statecraft.",
+   "quote": {
+    "text": "A central tenet of Confucianism is the importance of exemplifying virtuous leadership by living a moral life, studiously observing rituals, and being tirelessly devoted to the duties owed to the leader's subjects.",
+    "locator": "p. 175"
+   },
+   "themes": [
+    "duty-rules",
+    "looking-inward"
+   ],
+   "themes_proposed": [
+    "moral-leadership"
+   ],
+   "emphasis": 5,
+   "framing_notes": "Reproduces several Analects passages verbatim in an 'In Their Own Words' box, letting Confucius's voice carry the lesson rather than paraphrase alone. Frames Confucianism as trainable rather than hereditary ('Confucius believed junzi could be created through education'), and treats Legalism and Daoism as intellectual rivals in the same marketplace of ideas rather than as lesser traditions. Divergence-watch: China's own textbook (cn-confucius-laozi-hundred-schools) credits Confucius specifically with 'ren' (benevolence) and Laozi with China's earliest dialectics, and an auditor's note on that file flags that the Chinese drafter's own event list initially skipped Confucius and Laozi in favor of statecraft and conquest, despite the unit's stated objectives naming them as core content — a selection bias running the opposite direction from this US chapter, which centers the philosophers.",
+   "source": {
+    "title": "World History Volume 1 (OpenStax) (pp. 165-179)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2023,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-1",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-qin-unification",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "Qin Unification and Shihuangdi's Legalist Reforms",
+    "local": ""
+   },
+   "date": {
+    "start": -221,
+    "end": -206,
+    "precision": "year",
+    "display": "221–206 BCE"
+   },
+   "location": [
+    "China",
+    "Xi'an"
+   ],
+   "actors": [
+    "Qin Shi Huang (Shihuangdi)",
+    "Lord Shang",
+    "Ying Zheng"
+   ],
+   "summary_as_taught": "The frontier state of Qin, once a marginal horse-raising territory on the Zhou's western edge, rose to dominance by embracing the Legalist reforms of the migrant minister Lord Shang, who prized written law, merit-based office, and a 'rich country and strong army' over aristocratic privilege. Its king Ying Zheng crushed the last rival states within a decade and proclaimed himself Qin Shi Huang, China's first emperor, standardizing script, coinage, and law. The chapter credits his reign with two enormous projects — an early Great Wall against steppe raiders and the Terracotta Army guarding his tomb — while also detailing his brutality: the burning of texts and, by one oft-repeated story, the live burial of hundreds of scholars. It adds a caution rare for a textbook: modern scholars question how much of that brutality was exaggerated by the succeeding Han dynasty to legitimize its own rule, warning students against reproducing 'a history written by the winners.'",
+   "quote": {
+    "text": "The Qin state leveraged this location by trading with peoples from central Asia. At the same time, their vulnerability on the periphery kept them in a state of constant alert and readiness for war, creating a more militaristic culture and an experienced army that proved invaluable when set against their Chinese neighbors in the east.",
+    "locator": "p. 178"
+   },
+   "themes": [
+    "reform",
+    "power-hunger",
+    "builders"
+   ],
+   "themes_proposed": [
+    "state-centralization"
+   ],
+   "emphasis": 5,
+   "framing_notes": "Balances admiration for administrative innovation (standardized writing, coinage, law; a merit-based path upward for lower aristocrats) against an unusually explicit warning about propagandized brutality — the chapter's own historiographical aside about sources 'written by the winners' is a distinctly critical-eye move for a textbook. Omits a detail China's own textbook keeps: Lord Shang's eventual execution once his patron died (cn-warring-states-shang-yang-reform), and where China's own account of unification is described by an auditor there as 'overwhelmingly triumphalist' with dynasty after dynasty piling on praise, this US chapter frames the same conquest as achievement shadowed by tyranny.",
+   "source": {
+    "title": "World History Volume 1 (OpenStax) (pp. 165-179)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2023,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-1",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  }
+ ]
+}

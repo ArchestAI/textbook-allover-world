@@ -1,0 +1,350 @@
+{
+ "_note": "Tier-3 audit: single-jurisdiction (US-only, Haiku) — CN/IR cross-drafts pending deepseek recharge, per AUDIT-BRIEF-WH.md §1(b). Checked the four drafted events against the chapter's own section headings ('A Connected Islamic World', 'Politics and Religion in the Ummah', 'Islamic Trade Networks', 'Technology in the Islamic World') and found three real gaps the single drafter's selection missed: the caliphate-fragmentation opening (Rashidun→Umayyad→Abbasid→Fatimid/Cordoba split→Mongols ending the Abbasid Caliphate in 1258 — IR's own wound, see cross-references below), the dhimmi/jizya paragraph inside 'Politics and Religion in the Ummah', and the Islamic slave-trade paragraph inside 'Islamic Trade Networks' (the kept trade-networks event's own summary never mentioned it despite nominally covering that section). All three restored as new events. Also fixed a valence overreach: the Vienna-siege event's 'power-hunger' theme tag (the passage is fairly neutral/admiring toward Suleiman, not a cautionary tyrant narrative) — dropped.",
+ "events": [
+  {
+   "id": "us-suleiman-ottoman-siege-vienna",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "Ottoman Expansion and Suleiman's Siege of Vienna",
+    "local": ""
+   },
+   "date": {
+    "start": 1526,
+    "end": 1529,
+    "precision": "year",
+    "display": "1526–1529"
+   },
+   "location": [
+    "Ottoman Empire",
+    "Hungary",
+    "Vienna",
+    "Austria",
+    "Black Sea",
+    "Central Europe"
+   ],
+   "actors": [
+    "Suleiman I",
+    "Ottoman armies",
+    "Hungarian forces",
+    "Habsburgs",
+    "Viennese defenders"
+   ],
+   "summary_as_taught": "In 1526, Ottoman armies under Sultan Suleiman 'the Magnificent' defeated the Hungarians at the Battle of Mohacs, setting the stage for an Ottoman attempt to conquer Vienna and expand further into Central Europe. In May 1529, Suleiman led an army of roughly 100,000 soldiers from the Black Sea through spring rains toward Vienna; though weakened by equipment losses to the heavy rain, the Ottoman forces reached Vienna's walls in September and began a siege the greatly outnumbered Viennese defenders managed to repulse. Suleiman retreated to Constantinople; though the siege failed, it alarmed kingdoms across Europe and redirected his later attention east toward Iran and Mesopotamia. By the end of his life in 1566, the Ottoman Empire was near the height of its power and territorial reach.",
+   "quote": {
+    "text": "In May 1529, Suleiman's army of approximately 100,000 soldiers set out from the Black Sea through the spring rains for the culmination of Ottoman expansion into central Europe. Though somewhat weakened by the loss of equipment to heavier-than-expected rain, they reached the walls of Vienna in September and began the siege.",
+    "translation_en": "",
+    "locator": "111"
+   },
+   "themes": [],
+   "emphasis": 5,
+   "framing_notes": "The textbook frames the siege as a dramatic showdown emphasizing European resilience ('despite being greatly outnumbered, the Viennese defenders were able to repulse each Ottoman advance') while still acknowledging Ottoman military reach. The tone toward Suleiman himself stays fairly neutral/admiring ('the Magnificent') rather than cautionary.",
+   "source": {
+    "title": "World History Volume 2 (OpenStax) (pp. 111-122)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2024,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-2",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-caliphate-fragmentation-abbasid-mongols",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "From one ummah to three caliphates: fragmentation and the Mongols",
+    "local": ""
+   },
+   "date": {
+    "start": 610,
+    "end": 1258,
+    "precision": "era",
+    "display": "7th century – 1258"
+   },
+   "location": [
+    "Arabia",
+    "Syria",
+    "Baghdad",
+    "Cairo",
+    "Cordoba, Spain"
+   ],
+   "actors": [
+    "Prophet Muhammad",
+    "Rashidun caliphs",
+    "Umayyad dynasty",
+    "Abbasid dynasty",
+    "Fatimid dynasty",
+    "Umayyads of Cordoba",
+    "Mongols"
+   ],
+   "summary_as_taught": "Islam's seventh-century expansion under Muhammad, the Rashidun caliphs, and the Umayyad dynasty carried the ummah from Arabia into Iran, Spain, and the lands between. In 750 the Umayyads fell to the Abbasid revolution, which moved the capital to Baghdad — but the Umayyads in Spain refused to recognize the new rulers and set up their own caliphate at Cordoba, and by the year 1000 the Muslim world had split into three rival caliphates: Sunni Abbasids in Baghdad, Shi'ite Fatimids in Cairo, and Sunni Umayyads in Cordoba. The Mongol invasions of the thirteenth century both extended the ummah's reach and ended the Abbasid Caliphate outright in 1258; the Ottoman and Safavid empires rose from that vacuum in the centuries after.",
+   "quote": {
+    "text": "By the year 1000, there were three rival caliphates: the Sunni Abbasids ruling from Baghdad, the Shi‘ite Fatimids ruling from Cairo, and a rival Sunni caliphate, the Umayyads, ruling from Cordoba in Spain.",
+    "translation_en": "",
+    "locator": "112"
+   },
+   "themes": [],
+   "emphasis": 4,
+   "framing_notes": "Thirteen centuries of caliphal history are compressed into two paragraphs as scaffolding for the gunpowder-empire chapters that follow, not narrated as their own drama — the Abbasid-Fatimid-Umayyad three-way Sunni/Shi'ite split gets one sentence, the fall of Baghdad one clause. Divergence-watch/cross-reference: Iran's own textbooks teach the Abbasid Revolution and Baghdad's founding from inside (ir-abbasid-revolution), the Fatimid Caliphate and al-Azhar's founding (ir-fatimid-cairo-al-azhar), and the Mongol conquest ending in 1258 as catastrophe and long recovery (ir-mongol-invasion, under the registered mongol-invasions alignment key) — three episodes this US telling compresses into a single paragraph of background. Considered but declined the registered 'rise-of-islam' key: that key's own note centers Mecca/Medina/hijra and 7th-century expansion specifically, while this event's real center of gravity is the later dynastic fragmentation through 1258 — a narrower future US event scoped to just the Rashidun/Umayyad conquests might fit it better.",
+   "source": {
+    "title": "World History Volume 2 (OpenStax) (pp. 111-122)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2024,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-2",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-dhimmi-jizya-system",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "Dhimmi status and the jizya tax for non-Muslims",
+    "local": ""
+   },
+   "date": {
+    "start": 1500,
+    "end": 1600,
+    "precision": "era",
+    "display": "16th century (with older roots)"
+   },
+   "location": [
+    "Islamic world",
+    "Ottoman Bulgaria"
+   ],
+   "actors": [
+    "dhimmis",
+    "Muslim rulers",
+    "ulama"
+   ],
+   "summary_as_taught": "Non-Muslims living under Muslim rule — dhimmis — were allowed to practice their own religions and granted legal protection so long as they acknowledged Muslim sovereignty, most visibly by paying the jizya poll tax; a surviving 1615 Ottoman receipt records the tax collected from a village in Bulgaria. The dhimmi system also carried real restrictions on dress, on which jobs dhimmis could hold, and on social mobility, so that life was generally harder for a dhimmi than for a Muslim of the same class — many converted to Islam to improve their standing or to marry into Muslim families, though the traffic ran one way: non-Muslim women could marry Muslim men without converting, but a Muslim woman could marry only a Muslim man.",
+   "quote": {
+    "text": "The dhimmi system was intended to provide religious minorities with official standing within the Muslim community and grant them legal protection, but it usually also included some restrictions on their public lives, such as their clothing choices, and it limited the jobs they could hold and thus their social mobility.",
+    "translation_en": "",
+    "locator": "112-113"
+   },
+   "themes": [
+    "tolerance"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The textbook presents dhimmi status as a genuine legal protection, not merely nominal, while being candid that it came with real restrictions and a social cost — 'life was often harder for dhimmis than for Muslims of the same social class' is stated plainly rather than softened. The one-directional marriage rule is noted without further comment on what it implies about gender and religious hierarchy together.",
+   "source": {
+    "title": "World History Volume 2 (OpenStax) (pp. 111-122)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2024,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-2",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-islamic-trade-networks-sufi-expansion",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "Islamic Trade Networks and Sufi Missionary Expansion of Islam",
+    "local": ""
+   },
+   "date": {
+    "start": 1400,
+    "end": 1600,
+    "precision": "year",
+    "display": "c. 1400–1600"
+   },
+   "location": [
+    "Indian Ocean",
+    "Central Asia",
+    "Southeast Asia",
+    "West Africa",
+    "East Africa",
+    "Silk Roads",
+    "Sahara Desert",
+    "Islamic world"
+   ],
+   "actors": [
+    "Muslim merchants",
+    "Sufi orders",
+    "Sufi missionaries",
+    "Islamic scholars",
+    "Ulama",
+    "Armenian Christians",
+    "Jewish merchants",
+    "Chinese merchants"
+   ],
+   "summary_as_taught": "Despite political fragmentation, the Islamic world maintained cohesion through religion, shared beliefs, and extensive trade networks. Trade routes crisscrossed the larger Islamic world by sea and land, connecting merchants in India and Southeast Asia to East Africa, Egypt, and the Arabian Peninsula; caravans crossed the Sahara extending trade into West Africa. Sufi mystics, forming 'brotherhood' orders led by teachers revered as saints, played an especially important missionary role — unlike complex theological treatises, Sufi practices using music, poetry, and dancing attracted ordinary people and helped introduce Islam to North and West Africa, Central Asia, India, and Southeast Asia. Non-Muslim minorities actively participated in this network too: Armenian Christians dominated the silk trade, and Jewish communities, exempt from sharia's ban on interest, rose to prominence as moneylenders and bankers serving both Muslim and Christian clients.",
+   "quote": {
+    "text": "Because Sufi practices often attracted the attention of ordinary people for whom complex theological treatises and abstruse legal debates held little interest, Sufis helped introduce Islam to places as far-flung as North and West Africa, central Asia, and India and served as missionaries of the expanding religion.",
+    "translation_en": "",
+    "locator": "116"
+   },
+   "themes": [
+    "tolerance"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The textbook presents Islamic expansion through trade and Sufi mission as organic and accommodating — Sufi teachers adapting to draw in ordinary people, non-Muslim minorities welcomed for their specializations and networks. The narrative centers the attractiveness of Islamic commercial and religious networks to those who joined them, not the experience or agency of communities that did not convert.",
+   "source": {
+    "title": "World History Volume 2 (OpenStax) (pp. 111-122)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2024,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-2",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-islamic-slave-trade",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "The Islamic world's slave trade",
+    "local": ""
+   },
+   "date": {
+    "start": 700,
+    "end": 1800,
+    "precision": "era",
+    "display": "7th–19th century"
+   },
+   "location": [
+    "North and sub-Saharan Africa",
+    "Central and Eastern Europe",
+    "India",
+    "Indonesia",
+    "Sahara Desert",
+    "Zabid, Yemen"
+   ],
+   "actors": [
+    "Muslim traders",
+    "enslaved people"
+   ],
+   "summary_as_taught": "Since sharia forbade enslaving fellow Muslims, Islamic slavers instead drew captives from non-Muslim regions — North and sub-Saharan Africa, central and eastern Europe, India, and Indonesia — trading them across the Sahara and through hubs like Yemen's Zabid market for cloth, pottery, and precious metals. Women outnumbered enslaved men two to one: men mostly labored in irrigation, mining, or animal care, while most enslaved women became domestic servants or were kept for sexual purposes, with only limited legal recourse against mistreatment. Muhammad's own encouragement of manumission, the right of the enslaved to purchase their freedom, and the rule that an owner's children by an enslaved woman were born free all meant the population could not reproduce itself in bondage, so traders kept needing new captives — a demand that kept the trade alive into the nineteenth century.",
+   "quote": {
+    "text": "Within the Islamic world, women outnumbered men among the enslaved two to one. Men were primarily employed in domestic work or service within the estates of the rich, laboring on irrigation projects and in mines or taking care of animals.",
+    "translation_en": "",
+    "locator": "117-118"
+   },
+   "themes": [],
+   "themes_proposed": [
+    "enslaved-lives"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The textbook is direct about the scale and mechanics of the trade (the two-to-one gender ratio, the uses enslaved men and women were put to, the legal structure that prevented a self-reproducing enslaved population) without euphemism, presented as a structural feature of Islamic commerce alongside spices and silk rather than as a separate moral reckoning. No individual enslaved person is named or quoted; the section has no primary-source voice of its own, unlike the chapter's other boxed features.",
+   "source": {
+    "title": "World History Volume 2 (OpenStax) (pp. 111-122)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2024,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-2",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-islamic-cartography-piri-reis-ibn-battuta",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "Islamic Cartography and Geographic Knowledge: Piri Reis and Ibn Battuta",
+    "local": ""
+   },
+   "date": {
+    "start": 1300,
+    "end": 1513,
+    "precision": "year",
+    "display": "c. 1300–1513"
+   },
+   "location": [
+    "Islamic world",
+    "Ottoman Empire",
+    "Morocco",
+    "Mecca",
+    "China",
+    "East Africa",
+    "Sahara"
+   ],
+   "actors": [
+    "Piri Reis",
+    "Ibn Battuta",
+    "Christopher Columbus",
+    "Portuguese explorers"
+   ],
+   "summary_as_taught": "Scientific and technological innovations supporting trade and travel were especially prized in the Islamic world, particularly mapmaking. In 1513, Ottoman admiral and cartographer Piri Reis completed a map of the known world, synthesizing observations from Christopher Columbus, Portuguese explorers in India, and several Arab sources; only about a third of it survives. Ibn Battuta, a fourteenth-century Moroccan who reputedly traveled more than seventy-three thousand miles, set out for the hajj to Mecca but kept going — reaching China, returning via East Africa, and crossing the Sahara to Mali as an envoy of Morocco's king — and dictated travel memoirs still used by historians today. Islamic innovators also devised mathematics to calculate the qibla, the direction to Mecca; by the fourteenth century, Damascus's official timekeeper Shams al-Din al-Khalili applied trigonometry precise enough that modern satellite technology barely improves on it.",
+   "quote": {
+    "text": "For example, in 1513, the Ottoman admiral and cartographer Piri Reis completed a map of the known world (Figure 4.9). To do so, he relied on observations made by Christopher Columbus, Portuguese explorers in India, and several Arab sources.",
+    "translation_en": "",
+    "locator": "119"
+   },
+   "themes": [
+    "knowledge-quest",
+    "exploration"
+   ],
+   "emphasis": 3,
+   "framing_notes": "Piri Reis is presented as an integrator of global knowledge, folding in Columbus's own observations alongside Arab sources — Islamic geography as synthesis rather than isolated tradition. Ibn Battuta is named directly in this project's own theme vocabulary as an exploration exemplar (schema/themes.md), and this passage is the textbook's fullest telling of him.",
+   "source": {
+    "title": "World History Volume 2 (OpenStax) (pp. 111-122)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2024,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-2",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-gunpowder-empires-ottoman-safavid-mughal",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "The Gunpowder Empires: Ottoman, Safavid, and Mughal Technological and Military Integration",
+    "local": ""
+   },
+   "date": {
+    "start": 1453,
+    "end": 1600,
+    "precision": "year",
+    "display": "1453–1600"
+   },
+   "location": [
+    "Ottoman Empire",
+    "Safavid Iran",
+    "Mughal India",
+    "Constantinople",
+    "Mediterranean",
+    "Middle East",
+    "South Asia"
+   ],
+   "actors": [
+    "Ottoman Empire",
+    "Janissary corps",
+    "Safavid Empire",
+    "Mughal Empire"
+   ],
+   "summary_as_taught": "Gunpowder, originally developed in China, reached the Islamic world in the thirteenth and fourteenth centuries, possibly via the Mongols. By the fifteenth century the three great Islamic empires — Ottoman, Safavid, and Mughal — had adopted and improved on gunpowder technology, using firearms like the arquebus and the matchlock rifle; the Ottomans famously deployed artillery at the 1453 siege of Constantinople. Historians once coined 'gunpowder empires' for the shared trait these three states displayed: conceiving of the entire state as a military force, with political, economic, and cultural resources all coordinated by the center to arm and defend it. For more than two centuries they were among the world's strongest, most stable economies, patrons of art and architecture still ranked among history's best, earning them the awe and fear of their contemporaries.",
+   "quote": {
+    "text": "Their view of the state and their ability to consolidate resources in order to pay for technological advances also enabled these three empires to research, develop, and deploy new military technologies, including firearms and cannon, much more quickly than their enemies did. For more than two centuries, they were among the strongest and most stable economies in the world.",
+    "translation_en": "",
+    "locator": "117"
+   },
+   "themes": [
+    "state-building"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The textbook flags its own framework as contested — 'today that theory is largely disputed, but the name has remained' — a rare moment of the book showing its historiographical work rather than presenting a settled account. The 'gunpowder empires' concept nonetheless organizes the whole passage around military-technological determinism.",
+   "source": {
+    "title": "World History Volume 2 (OpenStax) (pp. 111-122)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2024,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-2",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  }
+ ]
+}

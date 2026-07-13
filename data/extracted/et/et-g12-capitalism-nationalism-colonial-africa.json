@@ -1,362 +1,365 @@
 {
- "_note": "Ethiopia MoE History Student Textbook Grade 12 (2023), Units 1-2: Development of Capitalism and Nationalism 1815-1914, and Africa and the Colonial Experience (pp. 8-44); drafted by deepseek/deepseek-v4-flash, audited 2026-06-13.",
- "events": [
-  {
-   "id": "et-italian-unification",
-   "country": "ET",
-   "subject": "world-history",
-   "title": {
-    "en": "The Unification of Italy",
-    "local": "Unification of Italy"
-   },
-   "date": {
-    "start": 1815,
-    "end": 1871,
-    "precision": "year",
-    "display": "1815–1871"
-   },
-   "location": [
-    "Italian Peninsula",
-    "Piedmont",
-    "Sicily",
-    "Rome"
-   ],
-   "actors": [
-    "Camillo Cavour",
-    "Giuseppe Garibaldi",
-    "Victor Emmanuel II",
-    "Napoleon III"
-   ],
-   "summary_as_taught": "Italian unification was the political and social process that united the separate states of the Italian Peninsula into a single nation, dated by most historians from the Congress of Vienna in 1815 to the Franco-Prussian War in 1871. Piedmont — the only Italian state really independent of Austria, with a constitution, a parliament and civil rights — took the lead, and its prime minister Cavour, the architect of unification 'from above', won French alliance and provoked the 1859 war that drove Austria from Lombardy. Garibaldi, whose skill in guerrilla warfare and magnetic personality made people of all classes eager to fight and die under his leadership, led his Thousand Volunteers through Sicily and took Naples, and in 1861 Victor Emmanuel II assumed the title King of Italy. Venetia was gained through the Austro-Prussian War of 1866, and when the Franco-Prussian War forced the French troops out of Rome in 1870, Rome was seized and soon became the capital of Italy.",
-   "quote": {
-    "text": "The main obstacle to Italian political unification was the power of Austria.",
-    "translation_en": "The main obstacle to Italian political unification was the power of Austria.",
-    "locator": "p. 19"
-   },
-   "themes": [
-    "unification",
-    "heroism"
-   ],
-   "emphasis": 4,
-   "framing_notes": "A full lesson, presented as one of the two 'major manifestations of nationalism' the unit promises to cover in depth. Austria is cast as the main obstacle; Cavour's diplomacy 'from above' and Garibaldi's popular movement from below are given complementary credit, with the masses said to support Garibaldi hoping for 'freedom from oppression and bitter life'. The founding of the International Red Cross after Solferino is noted in passing. Mazzini, prominent in the Grade 10 telling, is absent here.",
-   "source": {
-    "title": "History Student Textbook Grade 12 — Development of Capitalism and Nationalism 1815-1914, and Africa and the Colonial Experience (Units 1-2) (pp. 18-21)",
-    "publisher": "Ministry of Education, Ethiopia",
-    "year": 2023,
-    "grade": "12",
-    "url": "https://elearn.moe.gov.et/storage/2023%20Text%20books/Grade%2012/G12-History-STB-2023-web.pdf",
-    "kind": "official-textbook"
-   },
-   "status": "verified"
-  },
-  {
-   "id": "et-german-unification",
-   "country": "ET",
-   "subject": "world-history",
-   "title": {
-    "en": "The Unification of Germany under Bismarck",
-    "local": "Unification of Germany"
-   },
-   "date": {
-    "start": 1862,
-    "end": 1871,
-    "precision": "year",
-    "display": "1862–1871"
-   },
-   "location": [
-    "German Confederation (the Bund)",
-    "Prussia",
-    "Versailles"
-   ],
-   "actors": [
-    "Otto von Bismarck",
-    "William I of Prussia",
-    "Von Roon"
-   ],
-   "summary_as_taught": "In the 1850s Germany was a loose confederation of 39 states presided over by Austria, a form of unity that did not satisfy German nationalists. Otto von Bismarck, appointed chief minister of Prussia, was politically conservative but a political realist and extremely able: he collected taxes for army reform without the consent of parliament, and German nationalism rapidly shifted from its liberal and democratic character of 1848 to his authoritarian rule. Knowing that Germany could not be united under Prussia without war against Austria and probably France, he kept good relations with Russia and unified Germany through three military successes: against Denmark in 1864, against Austria at Koniggratz in 1866, and against France in 1870-71. The German Confederation became an Empire with the proclamation of King Wilhelm I as German Emperor at the Palace of Versailles, to the humiliation of France.",
-   "quote": {
-    "text": "Bismarck knew that Germany could not be united under Prussia without war against Austria and probably France.",
-    "translation_en": "Bismarck knew that Germany could not be united under Prussia without war against Austria and probably France.",
-    "locator": "p. 22"
-   },
-   "themes": [
-    "unification"
-   ],
-   "emphasis": 4,
-   "framing_notes": "Bismarck is presented admiringly as able and realist rather than as a cautionary figure; his bypassing of parliament is reported flatly ('There was no resistance'). The lesson explicitly marks the shift of German nationalism from liberal-democratic to authoritarian, and stresses diplomacy (good relations with Russia, common interest against Polish nationalism) as much as the three wars. The proclamation at Versailles 'to the humiliation of France' quietly seeds the road to 1914.",
-   "source": {
-    "title": "History Student Textbook Grade 12 — Development of Capitalism and Nationalism 1815-1914, and Africa and the Colonial Experience (Units 1-2) (pp. 22-23)",
-    "publisher": "Ministry of Education, Ethiopia",
-    "year": 2023,
-    "grade": "12",
-    "url": "https://elearn.moe.gov.et/storage/2023%20Text%20books/Grade%2012/G12-History-STB-2023-web.pdf",
-    "kind": "official-textbook"
-   },
-   "status": "verified"
-  },
-  {
-   "id": "et-us-civil-war",
-   "country": "ET",
-   "subject": "world-history",
-   "title": {
-    "en": "The American Civil War: Secession and Slavery",
-    "local": "The American Civil War"
-   },
-   "date": {
-    "start": 1861,
-    "end": 1865,
-    "precision": "year",
-    "display": "1861–1865"
-   },
-   "location": [
-    "United States: 23 northern Union states and 11 seceded Confederate states"
-   ],
-   "actors": [
-    "Abraham Lincoln",
-    "John Wilkes Booth"
-   ],
-   "summary_as_taught": "Several issues divided the North and South of the USA — tariffs, states' rights, the North's economic dominance — but the chapter is emphatic that the slavery issue outweighed all others and was the only issue capable of producing secession and civil war. Lincoln's election in 1860 triggered secession; the North fought initially to end secession, not slavery, and despite its advantages in population, industry, railways and naval power did not win easily, for the South had initially better generals and fought with great determination. Lincoln's Emancipation Proclamation made the war a struggle against slavery, which made it politically and morally impossible for any European government to support the Confederacy, since slavery was now regarded in Europe as obsolete, totally wrong, and totally indefensible. The war claimed 620,000 lives; days after the Confederate defeat Lincoln was assassinated, and the Thirteenth, Fourteenth and Fifteenth Amendments abolished slavery, granted citizenship to former slaves, and allowed them to vote.",
-   "quote": {
-    "text": "The civil war decided once and for all the issues of secession and slavery.",
-    "translation_en": "The civil war decided once and for all the issues of secession and slavery.",
-    "locator": "p. 26"
-   },
-   "themes": [
-    "inner-war"
-   ],
-   "emphasis": 3,
-   "framing_notes": "Slavery is taught as the decisive cause, with the other North-South disputes as background; the book is careful to note the North 'initially was fighting to end secession not to end slavery', and presents the Emancipation Proclamation partly as diplomacy that closed off European support for the South. African American troops serving 'with distinction' and runaway slaves damaging the Confederacy are highlighted. Abolition is framed as a settled moral verdict ('totally wrong, and totally indefensible').",
-   "source": {
-    "title": "History Student Textbook Grade 12 — Development of Capitalism and Nationalism 1815-1914, and Africa and the Colonial Experience (Units 1-2) (pp. 24-27)",
-    "publisher": "Ministry of Education, Ethiopia",
-    "year": 2023,
-    "grade": "12",
-    "url": "https://elearn.moe.gov.et/storage/2023%20Text%20books/Grade%2012/G12-History-STB-2023-web.pdf",
-    "kind": "official-textbook"
-   },
-   "status": "verified"
-  },
-  {
-   "id": "et-assassination-franz-ferdinand",
-   "country": "ET",
-   "subject": "world-history",
-   "title": {
-    "en": "The Assassination of Archduke Franz Ferdinand",
-    "local": "The Assassination of Franz Ferdinand"
-   },
-   "date": {
-    "start": 1914,
-    "precision": "day",
-    "display": "28 June 1914"
-   },
-   "location": [
-    "Sarajevo, Bosnia"
-   ],
-   "actors": [
-    "Archduke Franz Ferdinand",
-    "Gavrilo Princip"
-   ],
-   "summary_as_taught": "The unit's lesson on the 'Eastern Question' traces how the decline of the Ottoman Empire drew the great powers into rivalry in the Balkans, and how the Balkan Wars of 1912-13 stripped the Ottomans of almost all their European territory while leaving the allies quarrelling over Macedonia. The most alarming result was the growth of tension between Austria-Hungary and Serbia, aggravated when the Serb nationalist Gavrilo Princip assassinated the Austrian prince Franz Ferdinand on June 28, 1914 in Sarajevo. This convinced Austria-Hungary that crushing Serbia's independence was the only solution, and its invasion of Serbia led to the First World War.",
-   "quote": {
-    "text": "The conflict between Austria-Hungary and Serbia was aggravated by the assassination of the Austrian prince, Franz Ferdinand by a Serb nationalist named Gavrilo Princip on June 28, 1914, in Sarajevo, capital of Bosnia.",
-    "translation_en": "The conflict between Austria-Hungary and Serbia was aggravated by the assassination of the Austrian prince, Franz Ferdinand by a Serb nationalist named Gavrilo Princip on June 28, 1914, in Sarajevo, capital of Bosnia.",
-    "locator": "p. 31"
-   },
-   "themes": [],
-   "emphasis": 3,
-   "framing_notes": "Taught as the endpoint of the Eastern Question and Balkan Wars narrative, not as a story of its own: the unit closes here, having argued throughout that nationalism 'created the atmosphere which made World War I possible'. The assassination is a trigger within structural causes (Pan-Slav anger at the 1908 annexation of Bosnia, alliance blocs), not a martyrdom; the war itself is left to a later unit. The Balkan Wars' ethnic cleansing is named frankly, 'with all parties being responsible for grave atrocities against civilians'.",
-   "source": {
-    "title": "History Student Textbook Grade 12 — Development of Capitalism and Nationalism 1815-1914, and Africa and the Colonial Experience (Units 1-2) (pp. 27-31)",
-    "publisher": "Ministry of Education, Ethiopia",
-    "year": 2023,
-    "grade": "12",
-    "url": "https://elearn.moe.gov.et/storage/2023%20Text%20books/Grade%2012/G12-History-STB-2023-web.pdf",
-    "kind": "official-textbook"
-   },
-   "status": "verified"
-  },
-  {
-   "id": "et-berlin-conference",
-   "country": "ET",
-   "subject": "world-history",
-   "title": {
-    "en": "The Berlin Conference and the Partition of Africa",
-    "local": "The Berlin Conference"
-   },
-   "date": {
-    "start": 1884,
-    "end": 1885,
-    "precision": "year",
-    "display": "November 1884 – February 1885"
-   },
-   "location": [
-    "Berlin, Germany",
-    "Africa"
-   ],
-   "actors": [
-    "Otto von Bismarck",
-    "King Leopold II of Belgium",
-    "Thirteen European powers"
-   ],
-   "summary_as_taught": "After the era of 'Legitimate Trade' — which replaced the slave trade but could not bring significant improvement to the majority of West Africans — European commercial competition culminated in the Scramble for Africa, driven by the search for raw materials and markets, national pride, and fear over the balance of power. Bismarck initiated the Berlin Conference of 1884-85, where representatives of 13 European countries added international agreement to the carving up of Africa that was already underway; although the main agenda was Africa, no African country, including Ethiopia and Liberia, was invited to take part. The conference recognized King Leopold's authority in the Congo basin, and Article 36 of its General Act required 'effective occupation' for colonial claims to remain valid. The militarily superior European states went on to colonize the entire African continent except Ethiopia and Liberia.",
-   "quote": {
-    "text": "no African country, including Ethiopia and Liberia, was invited to take part in the Conference.",
-    "translation_en": "no African country, including Ethiopia and Liberia, was invited to take part in the Conference.",
-    "locator": "p. 40"
-   },
-   "themes": [
-    "power-hunger"
-   ],
-   "emphasis": 4,
-   "framing_notes": "The exclusion of Africans from the decision over their own continent is the stressed fact, with Ethiopia named alongside Liberia as the exception to colonization — the unit's anchor for Ethiopia's never-colonized identity. Uniquely directive framing: a lesson objective tells students to 'denounce the motives of the European powers'. The technology gap (river boats, steamships, rifles, anti-malaria medicine) is given as what made conquest easy, and the 'Legitimate Trade' is taught as benefiting European merchants and African rulers while undermining indigenous crafts and arming rulers 'to plunder their own people'.",
-   "source": {
-    "title": "History Student Textbook Grade 12 — Development of Capitalism and Nationalism 1815-1914, and Africa and the Colonial Experience (Units 1-2) (pp. 34-40)",
-    "publisher": "Ministry of Education, Ethiopia",
-    "year": 2023,
-    "grade": "12",
-    "url": "https://elearn.moe.gov.et/storage/2023%20Text%20books/Grade%2012/G12-History-STB-2023-web.pdf",
-    "kind": "official-textbook"
-   },
-   "status": "verified"
-  },
-  {
-   "id": "et-samori-toure-resistance",
-   "country": "ET",
-   "subject": "world-history",
-   "title": {
-    "en": "Samori Toure's Resistance against the French",
-    "local": "Samori Toure of Mandinka"
-   },
-   "date": {
-    "start": 1882,
-    "end": 1898,
-    "precision": "year",
-    "display": "1882–1898"
-   },
-   "location": [
-    "Wassoulou Empire (present-day Guinea, Mali, Sierra Leone, Côte d'Ivoire)",
-    "Bure gold mines",
-    "Bissandugu"
-   ],
-   "actors": [
-    "Samori Toure",
-    "French colonial forces",
-    "British colonial rulers in Freetown"
-   ],
-   "summary_as_taught": "The Africans did not welcome the European colonizers, the chapter teaches, and their resistance had a clear ideological basis: it was an attempt to safeguard their sovereignty. Samori Toure, a Muslim religious figure and military leader, built the Wassoulou Empire in West Africa with a well-trained, properly armed army, importing firearms through Freetown and even offering to place his empire under British protection in his search for modern weapons. From 1882 his forces repulsed French attacks, and in 1885 a three-directional counter-offensive expelled the French from the Bure gold mines; but after the fall of his capital Bissandugu in 1892, the British refusal to sell him more arms, and the failure of his anti-colonial coalition with the Ashanti, he surrendered in 1898 and died in exile in Gabon. His sixteen-year struggle is the unit's fullest portrait of African resistance to colonial conquest.",
-   "quote": {
-    "text": "Samori Toure strongly resisted the colonial rule of France in West Africa until the French defeated and captured him in 1898.",
-    "translation_en": "Samori Toure strongly resisted the colonial rule of France in West Africa until the French defeated and captured him in 1898.",
-    "locator": "p. 41"
-   },
-   "themes": [
-    "liberation"
-   ],
-   "themes_proposed": [
-    "anti-colonial-resistance"
-   ],
-   "emphasis": 4,
-   "framing_notes": "The longest resistance narrative in the unit, told with respect for Samori's state-building, military organization and adaptability (admiring even the French discipline he sought to copy). His defeat is explained structurally — resistances 'were not well-organized', Europeans had 'marked superiority in military training and quality of firearms', and could 'mobilize the Africans against fellow Africans' — setting up the immediate contrast with Ethiopia's success at Adwa on the same page. British realpolitik (selling arms, then refusing) is reported without comment.",
-   "source": {
-    "title": "History Student Textbook Grade 12 — Development of Capitalism and Nationalism 1815-1914, and Africa and the Colonial Experience (Units 1-2) (pp. 41-43)",
-    "publisher": "Ministry of Education, Ethiopia",
-    "year": 2023,
-    "grade": "12",
-    "url": "https://elearn.moe.gov.et/storage/2023%20Text%20books/Grade%2012/G12-History-STB-2023-web.pdf",
-    "kind": "official-textbook"
-   },
-   "status": "verified"
-  },
-  {
-   "id": "et-adwa-only-successful-resistance",
-   "country": "ET",
-   "subject": "national-history",
-   "title": {
-    "en": "The Battle of Adwa: Africa's Only Successful Anti-Colonial Struggle",
-    "local": "The Battle of Adwa"
-   },
-   "date": {
-    "start": 1896,
-    "precision": "year",
-    "display": "1896"
-   },
-   "location": [
-    "Adwa, Ethiopia"
-   ],
-   "actors": [
-    "Emperor Menelik II",
-    "Italian colonial forces"
-   ],
-   "summary_as_taught": "The attempts made by Africans to stop the European powers from colonizing their countries were not successful, the chapter concludes — partly because the resistances were not well organized, and because the Europeans had marked superiority in military training and firearms. The only successful anti-colonial struggle in Africa was that of Ethiopia: under Emperor Menelik II, Ethiopians defeated the Italians at the battle of Adwa in 1896, and Ethiopia became the only country in Africa whose independence was recognized by the colonial powers in the era of colonialism.",
-   "quote": {
-    "text": "The only successful anti-colonial struggle in Africa was that of Ethiopia. Ethiopians under Emperor Menelik II had managed to defeat the Italians at the battle of Adwa in 1896 and Ethiopia became the only country in Africa whose independence was recognized by the colonial powers in the era of colonialism.",
-    "translation_en": "The only successful anti-colonial struggle in Africa was that of Ethiopia. Ethiopians under Emperor Menelik II had managed to defeat the Italians at the battle of Adwa in 1896 and Ethiopia became the only country in Africa whose independence was recognized by the colonial powers in the era of colonialism.",
-    "locator": "p. 43"
-   },
-   "themes": [
-    "heroism",
-    "liberation"
-   ],
-   "emphasis": 4,
-   "framing_notes": "In this unit Adwa is a single paragraph, but it is the pivot of the whole African-resistance lesson: every other resistance (Samori, the Ashanti) is narrated to end in defeat, and Ethiopia is named as the lone exception — recognized as independent by the colonial powers themselves. No battle detail, no Taytu, no Wuchale background here; the full national telling belongs to other units and grades. The framing is of uniqueness rather than triumphalism: Ethiopia stands for what all the resisters were attempting, the safeguarding of sovereignty.",
-   "alignment": {
-    "global_key": "national-liberation"
-   },
-   "source": {
-    "title": "History Student Textbook Grade 12 — Development of Capitalism and Nationalism 1815-1914, and Africa and the Colonial Experience (Units 1-2) (p. 43)",
-    "publisher": "Ministry of Education, Ethiopia",
-    "year": 2023,
-    "grade": "12",
-    "url": "https://elearn.moe.gov.et/storage/2023%20Text%20books/Grade%2012/G12-History-STB-2023-web.pdf",
-    "kind": "official-textbook"
-   },
-   "status": "verified"
-  },
-  {
-   "id": "et-ashanti-empire-resistance",
-   "country": "ET",
-   "subject": "world-history",
-   "title": {
-    "en": "The Ashanti Empire and Its Resistance to Britain",
-    "local": "The Ashanti"
-   },
-   "date": {
-    "start": 1701,
-    "end": 1902,
-    "precision": "year",
-    "display": "1701–1902"
-   },
-   "location": [
-    "Kumasi, Gold Coast (present-day Ghana)"
-   ],
-   "actors": [
-    "Osei Tutu",
-    "Komfo Anokye",
-    "British forces"
-   ],
-   "summary_as_taught": "Osei Tutu, Asantehene of Ashanti from 1701 to 1717, and his priest Komfo Anokye unified the independent Akan-speaking chiefdoms into the most powerful political and military state in the coastal region, with Kumasi as capital, a constitution, a centralized army, the new festival of Odwira — and, most importantly, the Golden Stool, which he argued represented the ancestors of all the Ashanti and upon which he legitimized his dynasty. The empire grew rich on gold, but by the early 1800s had become a major exporter of enslaved people, and from 1790 until 1896 it was in a continuous state of war, which weakened it against the British. Between 1823 and 1873 the Ashanti resisted British advance; Kumasi was captured in 1874, the empire conquered again in 1897, and after a final uprising in 1900 the British exiled the Asantehene and annexed the empire into their Gold Coast colony in 1902.",
-   "quote": {
-    "text": "Between 1823 and 1873, the Ashanti Empire resisted British advance on their territory.",
-    "translation_en": "Between 1823 and 1873, the Ashanti Empire resisted British advance on their territory.",
-    "locator": "p. 44"
-   },
-   "themes": [
-    "unification"
-   ],
-   "themes_proposed": [
-    "anti-colonial-resistance"
-   ],
-   "emphasis": 3,
-   "framing_notes": "More space goes to the empire's founding and unification — Golden Stool, constitution, Odwira festival — than to the wars with Britain, presenting the Ashanti as state-builders before they were resisters. The book is frank that the empire exported enslaved people and that the consequence of this trade 'was terrible', with constant slave-raiding wars weakening it against the British: African agency in decline is acknowledged, not softened. The arc of conquest, exile and annexation completes the unit's pattern of failed resistance against which Ethiopia's Adwa stands alone.",
-   "source": {
-    "title": "History Student Textbook Grade 12 — Development of Capitalism and Nationalism 1815-1914, and Africa and the Colonial Experience (Units 1-2) (pp. 43-44)",
-    "publisher": "Ministry of Education, Ethiopia",
-    "year": 2023,
-    "grade": "12",
-    "url": "https://elearn.moe.gov.et/storage/2023%20Text%20books/Grade%2012/G12-History-STB-2023-web.pdf",
-    "kind": "official-textbook"
-   },
-   "status": "verified"
-  }
- ]
+  "_note": "Ethiopia MoE History Student Textbook Grade 12 (2023), Units 1-2: Development of Capitalism and Nationalism 1815-1914, and Africa and the Colonial Experience (pp. 8-44); drafted by deepseek/deepseek-v4-flash, audited 2026-06-13.",
+  "events": [
+    {
+      "id": "et-italian-unification",
+      "country": "ET",
+      "subject": "world-history",
+      "title": {
+        "en": "The Unification of Italy",
+        "local": "Unification of Italy"
+      },
+      "date": {
+        "start": 1815,
+        "end": 1871,
+        "precision": "year",
+        "display": "1815–1871"
+      },
+      "location": [
+        "Italian Peninsula",
+        "Piedmont",
+        "Sicily",
+        "Rome"
+      ],
+      "actors": [
+        "Camillo Cavour",
+        "Giuseppe Garibaldi",
+        "Victor Emmanuel II",
+        "Napoleon III"
+      ],
+      "summary_as_taught": "Italian unification was the political and social process that united the separate states of the Italian Peninsula into a single nation, dated by most historians from the Congress of Vienna in 1815 to the Franco-Prussian War in 1871. Piedmont — the only Italian state really independent of Austria, with a constitution, a parliament and civil rights — took the lead, and its prime minister Cavour, the architect of unification 'from above', won French alliance and provoked the 1859 war that drove Austria from Lombardy. Garibaldi, whose skill in guerrilla warfare and magnetic personality made people of all classes eager to fight and die under his leadership, led his Thousand Volunteers through Sicily and took Naples, and in 1861 Victor Emmanuel II assumed the title King of Italy. Venetia was gained through the Austro-Prussian War of 1866, and when the Franco-Prussian War forced the French troops out of Rome in 1870, Rome was seized and soon became the capital of Italy.",
+      "quote": {
+        "text": "The main obstacle to Italian political unification was the power of Austria.",
+        "translation_en": "The main obstacle to Italian political unification was the power of Austria.",
+        "locator": "p. 19"
+      },
+      "themes": [
+        "unification",
+        "heroism"
+      ],
+      "emphasis": 4,
+      "framing_notes": "A full lesson, presented as one of the two 'major manifestations of nationalism' the unit promises to cover in depth. Austria is cast as the main obstacle; Cavour's diplomacy 'from above' and Garibaldi's popular movement from below are given complementary credit, with the masses said to support Garibaldi hoping for 'freedom from oppression and bitter life'. The founding of the International Red Cross after Solferino is noted in passing. Mazzini, prominent in the Grade 10 telling, is absent here.",
+      "source": {
+        "title": "History Student Textbook Grade 12 — Development of Capitalism and Nationalism 1815-1914, and Africa and the Colonial Experience (Units 1-2) (pp. 18-21)",
+        "publisher": "Ministry of Education, Ethiopia",
+        "year": 2023,
+        "grade": "12",
+        "url": "https://elearn.moe.gov.et/storage/2023%20Text%20books/Grade%2012/G12-History-STB-2023-web.pdf",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "et-german-unification",
+      "country": "ET",
+      "subject": "world-history",
+      "title": {
+        "en": "The Unification of Germany under Bismarck",
+        "local": "Unification of Germany"
+      },
+      "date": {
+        "start": 1862,
+        "end": 1871,
+        "precision": "year",
+        "display": "1862–1871"
+      },
+      "location": [
+        "German Confederation (the Bund)",
+        "Prussia",
+        "Versailles"
+      ],
+      "actors": [
+        "Otto von Bismarck",
+        "William I of Prussia",
+        "Von Roon"
+      ],
+      "summary_as_taught": "In the 1850s Germany was a loose confederation of 39 states presided over by Austria, a form of unity that did not satisfy German nationalists. Otto von Bismarck, appointed chief minister of Prussia, was politically conservative but a political realist and extremely able: he collected taxes for army reform without the consent of parliament, and German nationalism rapidly shifted from its liberal and democratic character of 1848 to his authoritarian rule. Knowing that Germany could not be united under Prussia without war against Austria and probably France, he kept good relations with Russia and unified Germany through three military successes: against Denmark in 1864, against Austria at Koniggratz in 1866, and against France in 1870-71. The German Confederation became an Empire with the proclamation of King Wilhelm I as German Emperor at the Palace of Versailles, to the humiliation of France.",
+      "quote": {
+        "text": "Bismarck knew that Germany could not be united under Prussia without war against Austria and probably France.",
+        "translation_en": "Bismarck knew that Germany could not be united under Prussia without war against Austria and probably France.",
+        "locator": "p. 22"
+      },
+      "themes": [
+        "unification"
+      ],
+      "emphasis": 4,
+      "framing_notes": "Bismarck is presented admiringly as able and realist rather than as a cautionary figure; his bypassing of parliament is reported flatly ('There was no resistance'). The lesson explicitly marks the shift of German nationalism from liberal-democratic to authoritarian, and stresses diplomacy (good relations with Russia, common interest against Polish nationalism) as much as the three wars. The proclamation at Versailles 'to the humiliation of France' quietly seeds the road to 1914.",
+      "source": {
+        "title": "History Student Textbook Grade 12 — Development of Capitalism and Nationalism 1815-1914, and Africa and the Colonial Experience (Units 1-2) (pp. 22-23)",
+        "publisher": "Ministry of Education, Ethiopia",
+        "year": 2023,
+        "grade": "12",
+        "url": "https://elearn.moe.gov.et/storage/2023%20Text%20books/Grade%2012/G12-History-STB-2023-web.pdf",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "et-us-civil-war",
+      "country": "ET",
+      "subject": "world-history",
+      "title": {
+        "en": "The American Civil War: Secession and Slavery",
+        "local": "The American Civil War"
+      },
+      "date": {
+        "start": 1861,
+        "end": 1865,
+        "precision": "year",
+        "display": "1861–1865"
+      },
+      "location": [
+        "United States: 23 northern Union states and 11 seceded Confederate states"
+      ],
+      "actors": [
+        "Abraham Lincoln",
+        "John Wilkes Booth"
+      ],
+      "summary_as_taught": "Several issues divided the North and South of the USA — tariffs, states' rights, the North's economic dominance — but the chapter is emphatic that the slavery issue outweighed all others and was the only issue capable of producing secession and civil war. Lincoln's election in 1860 triggered secession; the North fought initially to end secession, not slavery, and despite its advantages in population, industry, railways and naval power did not win easily, for the South had initially better generals and fought with great determination. Lincoln's Emancipation Proclamation made the war a struggle against slavery, which made it politically and morally impossible for any European government to support the Confederacy, since slavery was now regarded in Europe as obsolete, totally wrong, and totally indefensible. The war claimed 620,000 lives; days after the Confederate defeat Lincoln was assassinated, and the Thirteenth, Fourteenth and Fifteenth Amendments abolished slavery, granted citizenship to former slaves, and allowed them to vote.",
+      "quote": {
+        "text": "The civil war decided once and for all the issues of secession and slavery.",
+        "translation_en": "The civil war decided once and for all the issues of secession and slavery.",
+        "locator": "p. 26"
+      },
+      "themes": [
+        "inner-war"
+      ],
+      "emphasis": 3,
+      "framing_notes": "Slavery is taught as the decisive cause, with the other North-South disputes as background; the book is careful to note the North 'initially was fighting to end secession not to end slavery', and presents the Emancipation Proclamation partly as diplomacy that closed off European support for the South. African American troops serving 'with distinction' and runaway slaves damaging the Confederacy are highlighted. Abolition is framed as a settled moral verdict ('totally wrong, and totally indefensible').",
+      "source": {
+        "title": "History Student Textbook Grade 12 — Development of Capitalism and Nationalism 1815-1914, and Africa and the Colonial Experience (Units 1-2) (pp. 24-27)",
+        "publisher": "Ministry of Education, Ethiopia",
+        "year": 2023,
+        "grade": "12",
+        "url": "https://elearn.moe.gov.et/storage/2023%20Text%20books/Grade%2012/G12-History-STB-2023-web.pdf",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "et-assassination-franz-ferdinand",
+      "country": "ET",
+      "subject": "world-history",
+      "title": {
+        "en": "The Assassination of Archduke Franz Ferdinand",
+        "local": "The Assassination of Franz Ferdinand"
+      },
+      "date": {
+        "start": 1914,
+        "precision": "day",
+        "display": "28 June 1914"
+      },
+      "location": [
+        "Sarajevo, Bosnia"
+      ],
+      "actors": [
+        "Archduke Franz Ferdinand",
+        "Gavrilo Princip"
+      ],
+      "summary_as_taught": "The unit's lesson on the 'Eastern Question' traces how the decline of the Ottoman Empire drew the great powers into rivalry in the Balkans, and how the Balkan Wars of 1912-13 stripped the Ottomans of almost all their European territory while leaving the allies quarrelling over Macedonia. The most alarming result was the growth of tension between Austria-Hungary and Serbia, aggravated when the Serb nationalist Gavrilo Princip assassinated the Austrian prince Franz Ferdinand on June 28, 1914 in Sarajevo. This convinced Austria-Hungary that crushing Serbia's independence was the only solution, and its invasion of Serbia led to the First World War.",
+      "quote": {
+        "text": "The conflict between Austria-Hungary and Serbia was aggravated by the assassination of the Austrian prince, Franz Ferdinand by a Serb nationalist named Gavrilo Princip on June 28, 1914, in Sarajevo, capital of Bosnia.",
+        "translation_en": "The conflict between Austria-Hungary and Serbia was aggravated by the assassination of the Austrian prince, Franz Ferdinand by a Serb nationalist named Gavrilo Princip on June 28, 1914, in Sarajevo, capital of Bosnia.",
+        "locator": "p. 31"
+      },
+      "themes": [],
+      "emphasis": 3,
+      "framing_notes": "Taught as the endpoint of the Eastern Question and Balkan Wars narrative, not as a story of its own: the unit closes here, having argued throughout that nationalism 'created the atmosphere which made World War I possible'. The assassination is a trigger within structural causes (Pan-Slav anger at the 1908 annexation of Bosnia, alliance blocs), not a martyrdom; the war itself is left to a later unit. The Balkan Wars' ethnic cleansing is named frankly, 'with all parties being responsible for grave atrocities against civilians'.",
+      "source": {
+        "title": "History Student Textbook Grade 12 — Development of Capitalism and Nationalism 1815-1914, and Africa and the Colonial Experience (Units 1-2) (pp. 27-31)",
+        "publisher": "Ministry of Education, Ethiopia",
+        "year": 2023,
+        "grade": "12",
+        "url": "https://elearn.moe.gov.et/storage/2023%20Text%20books/Grade%2012/G12-History-STB-2023-web.pdf",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "et-berlin-conference",
+      "country": "ET",
+      "subject": "world-history",
+      "title": {
+        "en": "The Berlin Conference and the Partition of Africa",
+        "local": "The Berlin Conference"
+      },
+      "date": {
+        "start": 1884,
+        "end": 1885,
+        "precision": "year",
+        "display": "November 1884 – February 1885"
+      },
+      "location": [
+        "Berlin, Germany",
+        "Africa"
+      ],
+      "actors": [
+        "Otto von Bismarck",
+        "King Leopold II of Belgium",
+        "Thirteen European powers"
+      ],
+      "summary_as_taught": "After the era of 'Legitimate Trade' — which replaced the slave trade but could not bring significant improvement to the majority of West Africans — European commercial competition culminated in the Scramble for Africa, driven by the search for raw materials and markets, national pride, and fear over the balance of power. Bismarck initiated the Berlin Conference of 1884-85, where representatives of 13 European countries added international agreement to the carving up of Africa that was already underway; although the main agenda was Africa, no African country, including Ethiopia and Liberia, was invited to take part. The conference recognized King Leopold's authority in the Congo basin, and Article 36 of its General Act required 'effective occupation' for colonial claims to remain valid. The militarily superior European states went on to colonize the entire African continent except Ethiopia and Liberia.",
+      "quote": {
+        "text": "no African country, including Ethiopia and Liberia, was invited to take part in the Conference.",
+        "translation_en": "no African country, including Ethiopia and Liberia, was invited to take part in the Conference.",
+        "locator": "p. 40"
+      },
+      "themes": [
+        "power-hunger"
+      ],
+      "emphasis": 4,
+      "framing_notes": "The exclusion of Africans from the decision over their own continent is the stressed fact, with Ethiopia named alongside Liberia as the exception to colonization — the unit's anchor for Ethiopia's never-colonized identity. Uniquely directive framing: a lesson objective tells students to 'denounce the motives of the European powers'. The technology gap (river boats, steamships, rifles, anti-malaria medicine) is given as what made conquest easy, and the 'Legitimate Trade' is taught as benefiting European merchants and African rulers while undermining indigenous crafts and arming rulers 'to plunder their own people'.",
+      "source": {
+        "title": "History Student Textbook Grade 12 — Development of Capitalism and Nationalism 1815-1914, and Africa and the Colonial Experience (Units 1-2) (pp. 34-40)",
+        "publisher": "Ministry of Education, Ethiopia",
+        "year": 2023,
+        "grade": "12",
+        "url": "https://elearn.moe.gov.et/storage/2023%20Text%20books/Grade%2012/G12-History-STB-2023-web.pdf",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "et-samori-toure-resistance",
+      "country": "ET",
+      "subject": "world-history",
+      "title": {
+        "en": "Samori Toure's Resistance against the French",
+        "local": "Samori Toure of Mandinka"
+      },
+      "date": {
+        "start": 1882,
+        "end": 1898,
+        "precision": "year",
+        "display": "1882–1898"
+      },
+      "location": [
+        "Wassoulou Empire (present-day Guinea, Mali, Sierra Leone, Côte d'Ivoire)",
+        "Bure gold mines",
+        "Bissandugu"
+      ],
+      "actors": [
+        "Samori Toure",
+        "French colonial forces",
+        "British colonial rulers in Freetown"
+      ],
+      "summary_as_taught": "The Africans did not welcome the European colonizers, the chapter teaches, and their resistance had a clear ideological basis: it was an attempt to safeguard their sovereignty. Samori Toure, a Muslim religious figure and military leader, built the Wassoulou Empire in West Africa with a well-trained, properly armed army, importing firearms through Freetown and even offering to place his empire under British protection in his search for modern weapons. From 1882 his forces repulsed French attacks, and in 1885 a three-directional counter-offensive expelled the French from the Bure gold mines; but after the fall of his capital Bissandugu in 1892, the British refusal to sell him more arms, and the failure of his anti-colonial coalition with the Ashanti, he surrendered in 1898 and died in exile in Gabon. His sixteen-year struggle is the unit's fullest portrait of African resistance to colonial conquest.",
+      "quote": {
+        "text": "Samori Toure strongly resisted the colonial rule of France in West Africa until the French defeated and captured him in 1898.",
+        "translation_en": "Samori Toure strongly resisted the colonial rule of France in West Africa until the French defeated and captured him in 1898.",
+        "locator": "p. 41"
+      },
+      "themes": [
+        "liberation"
+      ],
+      "themes_proposed": [
+        "anti-colonial-resistance"
+      ],
+      "emphasis": 4,
+      "framing_notes": "The longest resistance narrative in the unit, told with respect for Samori's state-building, military organization and adaptability (admiring even the French discipline he sought to copy). His defeat is explained structurally — resistances 'were not well-organized', Europeans had 'marked superiority in military training and quality of firearms', and could 'mobilize the Africans against fellow Africans' — setting up the immediate contrast with Ethiopia's success at Adwa on the same page. British realpolitik (selling arms, then refusing) is reported without comment.",
+      "source": {
+        "title": "History Student Textbook Grade 12 — Development of Capitalism and Nationalism 1815-1914, and Africa and the Colonial Experience (Units 1-2) (pp. 41-43)",
+        "publisher": "Ministry of Education, Ethiopia",
+        "year": 2023,
+        "grade": "12",
+        "url": "https://elearn.moe.gov.et/storage/2023%20Text%20books/Grade%2012/G12-History-STB-2023-web.pdf",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "et-adwa-only-successful-resistance",
+      "country": "ET",
+      "subject": "national-history",
+      "title": {
+        "en": "The Battle of Adwa: Africa's Only Successful Anti-Colonial Struggle",
+        "local": "The Battle of Adwa"
+      },
+      "date": {
+        "start": 1896,
+        "precision": "year",
+        "display": "1896"
+      },
+      "location": [
+        "Adwa, Ethiopia"
+      ],
+      "actors": [
+        "Emperor Menelik II",
+        "Italian colonial forces"
+      ],
+      "summary_as_taught": "The attempts made by Africans to stop the European powers from colonizing their countries were not successful, the chapter concludes — partly because the resistances were not well organized, and because the Europeans had marked superiority in military training and firearms. The only successful anti-colonial struggle in Africa was that of Ethiopia: under Emperor Menelik II, Ethiopians defeated the Italians at the battle of Adwa in 1896, and Ethiopia became the only country in Africa whose independence was recognized by the colonial powers in the era of colonialism.",
+      "quote": {
+        "text": "The only successful anti-colonial struggle in Africa was that of Ethiopia. Ethiopians under Emperor Menelik II had managed to defeat the Italians at the battle of Adwa in 1896 and Ethiopia became the only country in Africa whose independence was recognized by the colonial powers in the era of colonialism.",
+        "translation_en": "The only successful anti-colonial struggle in Africa was that of Ethiopia. Ethiopians under Emperor Menelik II had managed to defeat the Italians at the battle of Adwa in 1896 and Ethiopia became the only country in Africa whose independence was recognized by the colonial powers in the era of colonialism.",
+        "locator": "p. 43"
+      },
+      "themes": [
+        "heroism",
+        "liberation"
+      ],
+      "emphasis": 4,
+      "framing_notes": "In this unit Adwa is a single paragraph, but it is the pivot of the whole African-resistance lesson: every other resistance (Samori, the Ashanti) is narrated to end in defeat, and Ethiopia is named as the lone exception — recognized as independent by the colonial powers themselves. No battle detail, no Taytu, no Wuchale background here; the full national telling belongs to other units and grades. The framing is of uniqueness rather than triumphalism: Ethiopia stands for what all the resisters were attempting, the safeguarding of sovereignty.",
+      "alignment": {
+        "global_key": "battle-of-adwa-1896",
+        "also": [
+          "national-liberation"
+        ]
+      },
+      "source": {
+        "title": "History Student Textbook Grade 12 — Development of Capitalism and Nationalism 1815-1914, and Africa and the Colonial Experience (Units 1-2) (p. 43)",
+        "publisher": "Ministry of Education, Ethiopia",
+        "year": 2023,
+        "grade": "12",
+        "url": "https://elearn.moe.gov.et/storage/2023%20Text%20books/Grade%2012/G12-History-STB-2023-web.pdf",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "et-ashanti-empire-resistance",
+      "country": "ET",
+      "subject": "world-history",
+      "title": {
+        "en": "The Ashanti Empire and Its Resistance to Britain",
+        "local": "The Ashanti"
+      },
+      "date": {
+        "start": 1701,
+        "end": 1902,
+        "precision": "year",
+        "display": "1701–1902"
+      },
+      "location": [
+        "Kumasi, Gold Coast (present-day Ghana)"
+      ],
+      "actors": [
+        "Osei Tutu",
+        "Komfo Anokye",
+        "British forces"
+      ],
+      "summary_as_taught": "Osei Tutu, Asantehene of Ashanti from 1701 to 1717, and his priest Komfo Anokye unified the independent Akan-speaking chiefdoms into the most powerful political and military state in the coastal region, with Kumasi as capital, a constitution, a centralized army, the new festival of Odwira — and, most importantly, the Golden Stool, which he argued represented the ancestors of all the Ashanti and upon which he legitimized his dynasty. The empire grew rich on gold, but by the early 1800s had become a major exporter of enslaved people, and from 1790 until 1896 it was in a continuous state of war, which weakened it against the British. Between 1823 and 1873 the Ashanti resisted British advance; Kumasi was captured in 1874, the empire conquered again in 1897, and after a final uprising in 1900 the British exiled the Asantehene and annexed the empire into their Gold Coast colony in 1902.",
+      "quote": {
+        "text": "Between 1823 and 1873, the Ashanti Empire resisted British advance on their territory.",
+        "translation_en": "Between 1823 and 1873, the Ashanti Empire resisted British advance on their territory.",
+        "locator": "p. 44"
+      },
+      "themes": [
+        "unification"
+      ],
+      "themes_proposed": [
+        "anti-colonial-resistance"
+      ],
+      "emphasis": 3,
+      "framing_notes": "More space goes to the empire's founding and unification — Golden Stool, constitution, Odwira festival — than to the wars with Britain, presenting the Ashanti as state-builders before they were resisters. The book is frank that the empire exported enslaved people and that the consequence of this trade 'was terrible', with constant slave-raiding wars weakening it against the British: African agency in decline is acknowledged, not softened. The arc of conquest, exile and annexation completes the unit's pattern of failed resistance against which Ethiopia's Adwa stands alone.",
+      "source": {
+        "title": "History Student Textbook Grade 12 — Development of Capitalism and Nationalism 1815-1914, and Africa and the Colonial Experience (Units 1-2) (pp. 43-44)",
+        "publisher": "Ministry of Education, Ethiopia",
+        "year": 2023,
+        "grade": "12",
+        "url": "https://elearn.moe.gov.et/storage/2023%20Text%20books/Grade%2012/G12-History-STB-2023-web.pdf",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    }
+  ]
 }

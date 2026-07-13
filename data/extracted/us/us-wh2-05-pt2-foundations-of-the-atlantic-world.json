@@ -1,0 +1,389 @@
+{
+ "_note": "Tier-3 audit of a gap-drafted (deepseek-only) extraction. This is an unusually long, dense unit (431 lines vs. ~270-290 for neighboring parts) and the 5-event draft left major textbook-weighted content uncovered: (1) the tail of section 5.1's Wars of Religion (Bartholomew's Day massacre, the Spanish Armada, the Thirty Years' War) actually lives at the TOP of this file's page range, not in Part 1's — confirmed by grep: Part 1's own source text contains none of this, so the two events the Part 1 draft fabricated on this exact same material were correctly dropped there and are restored here, where the content genuinely is; (2) the extensive Indigenous-cosmology/gender-roles passage inside 'The Columbian Exchange' subsection (cyclical time, animism, land-as-unownable, women choosing tribal leaders among the Iroquois and Wampanoag, respected third-gender roles) was entirely skipped; (3) the Portuguese exploration/African-slave-trade-origins subsection (Henry the Navigator, Elmina-era citadels, the 1441 first shipment, the 1455 Romanus Pontifex) was entirely skipped, despite the chapter's own opening paragraph naming the Atlantic slave trade as one of its three central threads. Three events added for these; kept events had non-verbatim stitched quotes repaired, two received quote-swaps to primary-source material per the audit brief (the Aztec eyewitness 'Massacre in the Temple' account for Cortes; the Portuguese/African-trade quote). Cross-references added throughout to this lane's national-history siblings in us-hist-02 (grepped): us-columbus-1492, us-cortes-aztec, us-portuguese-slave-trade, us-spanish-armada, us-columbian-exchange.",
+ "events": [
+  {
+   "id": "us-columbus-transatlantic-voyages-1492",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "Christopher Columbus's transatlantic voyages and the Columbus Day debate"
+   },
+   "date": {
+    "start": 1492,
+    "end": 1504,
+    "precision": "year",
+    "display": "1492-1504"
+   },
+   "location": [
+    "Bahamas",
+    "Caribbean",
+    "Hispaniola",
+    "Cuba",
+    "Atlantic Ocean"
+   ],
+   "actors": [
+    "Christopher Columbus",
+    "King Ferdinand and Queen Isabella (Spain)",
+    "Arawak people",
+    "Indigenous peoples of the Caribbean"
+   ],
+   "summary_as_taught": "On August 3, 1492, Columbus set sail from Spain with three ships funded by Ferdinand and Isabella; five weeks after leaving the Canaries he reached the Bahamas, believing them part of Asia. From there he sailed to Cuba and Hispaniola, took some Arawak people captive back to Europe, and returned to the Americas three more times, still certain he had found a route to Asia. The textbook opens this account by noting Norse explorers reached North America some five hundred years earlier, and closes it with a direct discussion of the modern Columbus Day vs. Indigenous Peoples' Day debate, presenting Columbus's legacy as contested rather than settled.",
+   "quote": {
+    "text": "While some believe he should be honored, others, including many Native Americans, believe that as a known enslaver of Africans and Native Americans, he should not be glorified.",
+    "locator": "p. 170"
+   },
+   "themes": [
+    "exploration",
+    "critical-eye"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The textbook explicitly teaches the historiographical debate over Columbus's legacy as part of the event itself — a dedicated 'Past Meets the Present' box on the Columbus Day/Indigenous Peoples' Day controversy — rather than presenting a settled heroic narrative. This world-history telling also opens by relativizing Columbus's \"first contact\" claim (Norse explorers reached Vinland five centuries earlier). Also taught in this lane's national-history book (us-columbus-1492), which centers Columbus's own 1493 letter to the Spanish crown and its 'distortions and fabrications' — a closer, more textual critical-eye treatment than this chapter's broader public-memory debate.",
+   "source": {
+    "title": "World History, Volume 2: from 1400 (OpenStax) (Ch. 5 Pt. 2, pp. 164-179)",
+    "publisher": "OpenStax / Rice University",
+    "year": 2022,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-2",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "columbian-exchange"
+   }
+  },
+  {
+   "id": "us-portuguese-exploration-henry-navigator-slave-trade-origins",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "Portugal's Atlantic empire and the origins of the African slave trade"
+   },
+   "date": {
+    "start": 1415,
+    "end": 1488,
+    "precision": "year",
+    "display": "1415-1488"
+   },
+   "location": [
+    "Portugal",
+    "Ceuta",
+    "Madeira",
+    "Azores",
+    "Cape Verde",
+    "Elmina (Ghana)",
+    "Kongo"
+   ],
+   "actors": [
+    "King Afonso IV of Portugal",
+    "Prince Henry the Navigator",
+    "Bartolomeu Dias",
+    "Pope Nicholas V",
+    "Kingdom of Kongo"
+   ],
+   "summary_as_taught": "Portugal, small and poor-soiled but blessed with a coastline and currents suited to exploration, built a maritime empire beginning under King Afonso IV and continuing under his grandson Prince Henry, later dubbed \"the Navigator.\" Driven by both religious zeal — including hope of allying with the legendary Christian king Prester John against Islam — and the pursuit of wealth, Portuguese explorers claimed Atlantic island chains, sailed down Africa's coast, and in 1488 rounded the Cape of Good Hope. Along the way they built citadels on land leased from local rulers, bartering for gold, ivory, and enslaved people; the first shipment of enslaved Africans reached Portugal in 1441, Kongo's own royal family converted to Catholicism and supplied captives from rival tribes, and a 1455 papal decree affirmed Portugal's exclusive right to this trade.",
+   "quote": {
+    "text": "The Portuguese claim to the riches of African trade was affirmed in 1455 in the Romanus Pontifex, a papal decree issued by Pope Nicholas V that granted Portugal exclusive rights to trade in Africa south of Cape Bojador, on the coast of Morocco. The interests of the Africans who controlled these lands were not considered.",
+    "locator": "p. 169"
+   },
+   "themes": [
+    "critical-eye"
+   ],
+   "emphasis": 4,
+   "framing_notes": "This subsection ('Portuguese Exploration') was entirely absent from the original draft despite the chapter's own opening paragraph naming 'the development of the Atlantic slave trade' as one of three central threads of the whole chapter — restored here. The textbook does not let the papal-sanctioned framing stand uncontested: its own closing sentence flatly states that African interests 'were not considered,' a rare editorial aside in an otherwise descriptive narrative. Also taught in this lane's national-history book as the Elmina Castle passage (us-portuguese-slave-trade), which follows the trade forward into the Madeira sugar plantations rather than back to Henry the Navigator's own motives, as this chapter does.",
+   "source": {
+    "title": "World History, Volume 2: from 1400 (OpenStax) (Ch. 5 Pt. 2, pp. 164-179)",
+    "publisher": "OpenStax / Rice University",
+    "year": 2022,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-2",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-treaty-tordesillas-1494-world-division",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "Treaty of Tordesillas: Spain and Portugal divide the New World"
+   },
+   "date": {
+    "start": 1494,
+    "end": 1529,
+    "precision": "year",
+    "display": "1494-1529"
+   },
+   "location": [
+    "Tordesillas",
+    "Spain",
+    "Atlantic Ocean",
+    "South America",
+    "Pacific Ocean"
+   ],
+   "actors": [
+    "King Ferdinand and Queen Isabella (Spain)",
+    "Portuguese king",
+    "Pope Alexander VI",
+    "Pope Julius II",
+    "Francis I of France"
+   ],
+   "summary_as_taught": "After Columbus's discoveries alarmed Portugal, Spain sought papal mediation; Pope Alexander VI decreed a dividing line, and the 1494 Treaty of Tordesillas moved it west, giving Spain most of the Americas but Portugal the eastern bulge of Brazil. Later disputes over Asia and the Pacific — resolved by Pope Leo X in 1514 and the 1529 Treaty of Zaragoza — extended the same logic across the globe. The textbook frames this as two nations dividing the world \"never questioning their right to do so,\" repeatedly seeking papal sanction for claims that ignored Indigenous peoples entirely — and notes that England, the Netherlands, and France simply ignored both treaties outright.",
+   "quote": {
+    "text": "As the French king Francis I explained, \"The sun shines for me as it does for others.\"",
+    "locator": "p. 175"
+   },
+   "themes": [
+    "state-building"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The textbook is pointedly critical of the Tordesillas/Zaragoza framework, stressing that Spain and Portugal divided the globe 'never questioning their right to do so' while ignoring Indigenous peoples' own claims. Francis I's quip, kept here as the quote, is the chapter's own chosen rebuttal — a rival Catholic monarch refusing to accept a papally sanctioned monopoly he had no part in negotiating.",
+   "source": {
+    "title": "World History, Volume 2: from 1400 (OpenStax) (Ch. 5 Pt. 2, pp. 164-179)",
+    "publisher": "OpenStax / Rice University",
+    "year": 2022,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-2",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-cortes-conquest-aztec-mexico-1519-1521",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "Hernan Cortes and the conquest of the Aztec Empire, in an Aztec eyewitness's own words"
+   },
+   "date": {
+    "start": 1519,
+    "end": 1521,
+    "precision": "year",
+    "display": "1519-1521"
+   },
+   "location": [
+    "Mexico",
+    "Tenochtitlan",
+    "Yucatan Peninsula",
+    "Tlaxcala",
+    "New Spain"
+   ],
+   "actors": [
+    "Hernan Cortes",
+    "Moctezuma II",
+    "Aztec Empire",
+    "Tlaxcalan allies",
+    "Motecuhzoma"
+   ],
+   "summary_as_taught": "In 1519, conquistador Hernan Cortes landed in Mexico and marched to the Aztec capital Tenochtitlan, where the emperor Moctezuma II first welcomed the Spanish before Cortes took him prisoner as a puppet ruler. When Spanish soldiers massacred unarmed dancers, singers, and musicians during an Aztec religious festival in 1520, the city rose against them; the textbook presents this moment through a lengthy Aztec eyewitness account (from Miguel Leon-Portilla's The Broken Spears) rather than only the Spanish version. Moctezuma was killed and the Spanish driven out, but returned in 1521 with Tlaxcalan allies to besiege a city already devastated by smallpox, taking Tenochtitlan after three months and renaming it Mexico City, capital of New Spain.",
+   "quote": {
+    "text": "The Spaniards attacked the musicians first, slashing at their hands and faces until they had killed all of them. The singers—and even the spectators—were also killed.",
+    "locator": "p. 172"
+   },
+   "themes": [
+    "power-hunger",
+    "defeat-reckoning"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The original draft's quote paraphrased the Spanish-side narrative alone; swapped here for the chapter's own featured primary source, a full 'In Their Own Words' box giving an Aztec witness's account of the temple massacre in its own voice — the single most textbook-weighted, moving passage in this unit, per the audit brief's preference for primary-source box material. Divergence-watch: this lane's national-history book (us-cortes-aztec) tells the same conquest through Malintzin's mediating role and explicitly credits disease and native disunity over Spanish arms, rejecting 'the traditional European narrative' of inevitable superiority in its own words; this world-history telling makes the same anti-triumphalist point through a different method — centering the Aztecs' own account of Spanish atrocity rather than a historiographical rebuttal.",
+   "source": {
+    "title": "World History, Volume 2: from 1400 (OpenStax) (Ch. 5 Pt. 2, pp. 164-179)",
+    "publisher": "OpenStax / Rice University",
+    "year": 2022,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-2",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "conquest-of-mexico"
+   }
+  },
+  {
+   "id": "us-pizarro-conquest-inca-peru-1532",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "Francisco Pizarro and the conquest of the Inca Empire"
+   },
+   "date": {
+    "start": 1530,
+    "end": 1536,
+    "precision": "year",
+    "display": "1530-1536"
+   },
+   "location": [
+    "Peru",
+    "Cuzco",
+    "Canary Islands",
+    "South America"
+   ],
+   "actors": [
+    "Francisco Pizarro",
+    "Atahualpa",
+    "Inca Empire",
+    "Manco Inca"
+   ],
+   "summary_as_taught": "Inspired by Cortes's success, Francisco Pizarro sailed to conquer Peru in 1530. The Inca ruler had recently died of smallpox and rival heirs were fighting a civil war; Pizarro exploited the chaos, capturing Atahualpa in 1532. Atahualpa promised to fill a room with gold and two with silver in exchange for his freedom — the Spanish took the ransom and executed him anyway the following year. Pizarro seized the Inca capital Cuzco, but resistance continued: in 1536, some 100,000 Inca laid siege to the city under the leader Manco Inca, unable to dislodge the Spanish for want of gunpowder weapons.",
+   "quote": {
+    "text": "In 1532, he captured Atahualpa, one of the parties in the civil war; the following year, the Spanish executed him, despite his promises to fill an entire room with gold and two with silver if Pizarro set him free.",
+    "locator": "p. 173"
+   },
+   "themes": [
+    "power-hunger"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The textbook frames Atahualpa's execution, after his ransom was paid, as a broken promise rather than a straightforward military victory — the same anti-triumphalist instinct visible in the Cortes account, crediting disease and internal Inca conflict over Spanish superiority. The 1536 siege under Manco Inca is included specifically to show Indigenous resistance continuing well past the fall of the capital.",
+   "source": {
+    "title": "World History, Volume 2: from 1400 (OpenStax) (Ch. 5 Pt. 2, pp. 164-179)",
+    "publisher": "OpenStax / Rice University",
+    "year": 2022,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-2",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-columbian-exchange-disease-plants-animals",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "The Columbian Exchange: plants, animals, and a catastrophic exchange of disease"
+   },
+   "date": {
+    "start": 1492,
+    "end": 1600,
+    "precision": "century",
+    "display": "Late 15th-16th centuries"
+   },
+   "location": [
+    "Americas",
+    "Europe",
+    "Africa",
+    "Asia",
+    "Atlantic World"
+   ],
+   "actors": [
+    "Europeans",
+    "Indigenous Americans",
+    "Enslaved Africans"
+   ],
+   "summary_as_taught": "Beginning with first contact in 1492, the Columbian Exchange carried plants, animals, ideas, enslaved people, and diseases back and forth across the Atlantic. Europeans introduced wheat, grapes, and livestock to the Americas, while maize, potatoes, tomatoes, chili peppers, and chocolate reshaped diets across Europe, Africa, and Asia; horses transformed Plains hunting cultures and sheep transformed Navajo weaving. But the deadliest cargo traveled to the Americas: without any prior exposure or immunity to Old World pathogens, Indigenous peoples who contracted diseases like smallpox, typhus, and measles died at rates some scholars estimate reached 95 percent — a toll the textbook attributes not only to biology but to the violence, enslavement, and deliberate destruction of resources that came with European colonization.",
+   "quote": {
+    "text": "When these diseases were brought by Europeans and the enslaved Africans who often accompanied them, native peoples without natural immunity who contracted them experienced a death rate that some scholars estimate was as high as 95 percent.",
+    "locator": "p. 178"
+   },
+   "themes": [
+    "endurance"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The textbook is explicit that biology alone does not explain the death toll: it names European violence, forced hiding from slave raids, and the deliberate depletion of Indigenous resources as compounding factors alongside disease, and closes the chapter section by noting Indigenous peoples 'still resisted European incursions... beginning a centuries-long struggle with echoes in the present day.'",
+   "source": {
+    "title": "World History, Volume 2: from 1400 (OpenStax) (Ch. 5 Pt. 2, pp. 164-179)",
+    "publisher": "OpenStax / Rice University",
+    "year": 2022,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-2",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "columbian-exchange"
+   }
+  },
+  {
+   "id": "us-indigenous-worldviews-cosmology-gender-roles",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "Indigenous American cosmology, land, and gender before and at contact"
+   },
+   "date": {
+    "start": 1400,
+    "end": 1492,
+    "precision": "era",
+    "display": "before 1492"
+   },
+   "location": [
+    "North America",
+    "Americas"
+   ],
+   "actors": [
+    "Aztec people",
+    "Iroquois",
+    "Wampanoag",
+    "Indigenous peoples of the Americas"
+   ],
+   "summary_as_taught": "Where Europeans held to a linear Christian view of time with a beginning and an end, many Indigenous peoples saw the world as cyclical — the Aztecs, for instance, believed their world was only the latest in a series created and destroyed, sustained by sacrifice. Indigenous cosmologies were often animistic, with sacred power residing in animals, plants, and land itself rather than one divine being, which is part of why the very idea of owning land struck many groups as nonsensical. Gender roles also diverged sharply from Europe's: women were revered as farmers, builders, and healers with real political voice, and in some societies people who did not live by their birth sex's assigned roles were respected as possessing great spiritual power rather than punished.",
+   "quote": {
+    "text": "Among the Iroquois of North America, for example, women often attended tribal councils to advise male clan representatives, and women chose the tribe's male leaders. Among the Wampanoag of southern New England, women could serve as tribal leaders.",
+    "locator": "p. 176"
+   },
+   "themes": [
+    "women-rising"
+   ],
+   "themes_proposed": [
+    "third-gender-respected"
+   ],
+   "emphasis": 4,
+   "framing_notes": "This entire passage (roughly forty lines within 'The Columbian Exchange' subsection) was skipped by the original draft, which covered only the plants/animals/disease material — restored here as its own event given its real weight and distinct subject. The chapter treats Indigenous cosmology on its own terms rather than through a European lens, and is unusually direct for a textbook about gender: it states plainly that people living outside their birth sex's assigned roles 'were often regarded as possessing great spiritual power and were treated with respect,' without hedging or euphemism.",
+   "source": {
+    "title": "World History, Volume 2: from 1400 (OpenStax) (Ch. 5 Pt. 2, pp. 164-179)",
+    "publisher": "OpenStax / Rice University",
+    "year": 2022,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-2",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-european-wars-of-religion-1570s-1640s",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "Europe's Wars of Religion: Bartholomew's Day, the Armada, and the Thirty Years' War"
+   },
+   "date": {
+    "start": 1572,
+    "end": 1648,
+    "precision": "year",
+    "display": "1572-1648"
+   },
+   "location": [
+    "France",
+    "Spanish Netherlands",
+    "England",
+    "Holy Roman Empire",
+    "Europe"
+   ],
+   "actors": [
+    "Huguenots",
+    "French Catholics",
+    "Henry IV of France",
+    "Philip II of Spain",
+    "Elizabeth I",
+    "German Catholic and Protestant states"
+   ],
+   "summary_as_taught": "Outside England, disputes over a kingdom's religion turned violently deadly. In France, fighting between Huguenots and Catholics culminated in the 1572 St. Bartholomew's Day massacre of prominent Huguenots gathered in Paris for a royal wedding; peace came only when the Huguenot Henry IV took the throne, converted to Catholicism, and granted Huguenots freedom of worship in the 1598 Edict of Nantes. In the Spanish Netherlands, Philip II fought Calvinist rebels for decades before the northern provinces won independence, and in 1588 his Spanish Armada failed to conquer Protestant England, famously outmaneuvered and then scattered by a storm. From 1618 to 1648 the Thirty Years' War consumed the Holy Roman Empire as most of Europe's powers took sides, the German lands themselves paying the price in destroyed farms and villages, until the Peace of Westphalia recognized the independence of nearly a thousand separate German entities.",
+   "quote": {
+    "text": "The Spanish armada was famously outmaneuvered by the smaller, faster English ships, and as the remaining vessels started for home by sailing north around Scotland and Ireland, most were destroyed by a storm.",
+    "locator": "p. 165"
+   },
+   "themes": [
+    "endurance"
+   ],
+   "emphasis": 3,
+   "framing_notes": "This material is the true tail of section 5.1's 'Wars of Religion' subsection — its printed pages fall inside this Part 2 file's own page range, not Part 1's, which is why Part 1's draft (grepped and confirmed to contain none of this content) had no basis for the two events it fabricated on this exact same material; both were dropped there and restored here, where the content genuinely lives. The chapter stresses that ordinary German civilians bore the war's cost regardless of which side's mercenaries did the fighting, and treats the Peace of Westphalia's fragmentation of the Empire into nearly a thousand independent entities as the war's defining legacy. Also taught in this lane's national-history book as a stand-alone event (us-spanish-armada), which frames 1588 as opening room for English, French, and Dutch colonization Spain could no longer block — a link this world-history chapter does not draw explicitly.",
+   "source": {
+    "title": "World History, Volume 2: from 1400 (OpenStax) (Ch. 5 Pt. 2, pp. 164-179)",
+    "publisher": "OpenStax / Rice University",
+    "year": 2022,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-2",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  }
+ ]
+}

@@ -1,0 +1,390 @@
+{
+ "_note": "Tier-3 audit: single-jurisdiction (US-only, Haiku) — CN/JP cross-drafts pending deepseek recharge, per AUDIT-BRIEF-WH.md §1(b). Checked against the chapter's own section headings ('Industrial Frontiers': Canada/Italy/Russia/Japan; 'Obstacles to Industrialization': India/Egypt/Latin America/China) and found the entire 'Obstacles to Industrialization' section — roughly a third of the unit, four full country case studies — missing from the draft. Restored India (deindustrialization), Egypt (Muhammad Ali), Latin America (export lock-in), and China (Opium Wars framed as cause of non-industrialization, the 'century of humiliation' phrase) as four new events. Dropped Italy's shorter paragraph to stay under the 8-event cap — the four restored 'Obstacles' case studies carry more cross-lane value (India toward the IN lane, Egypt toward eg-popular-revolution-1805/eg-nizip-victory-london-settlement, China toward this unit's own us-first-opium-war/us-second-opium-war in wh2-06-pt2). The Meiji Restoration event can now be tagged to the registered meiji-restoration alignment key (JP + CN already carry it).",
+ "events": [
+  {
+   "id": "us-meiji-restoration-japan",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "Meiji Restoration and Japanese Rapid Industrialization",
+    "local": ""
+   },
+   "date": {
+    "start": 1867,
+    "end": 1905,
+    "precision": "year",
+    "display": "1867–1905"
+   },
+   "location": [
+    "Japan",
+    "Tokyo",
+    "Yokohama",
+    "Nagasaki"
+   ],
+   "actors": [
+    "Emperor Meiji (Mutsuhito)",
+    "Tokugawa Yoshinobu",
+    "daimyo",
+    "samurai",
+    "Iwasaki Yataro (Mitsubishi)",
+    "Commodore Matthew Perry"
+   ],
+   "summary_as_taught": "Following Commodore Matthew Perry's 1853 arrival in Edo Bay with U.S. gunships and Japan's forced opening under the 1854 Convention of Kanagawa, Japanese modernizers — remembering China's humbling in the First Opium War — concluded that adopting Western technology and institutions was the only way to avoid the same fate, and called for the emperor to resume rule from the shogun. Emperor Meiji ascended the throne in January 1867; the shogun resigned that November, the shogunate officially ended in January 1868, and by 1871 the daimyo had surrendered their lands and titles for yearly stipends while samurai lost their exclusive warrior status. Industrialization became a core state goal: the government built Japan's first railroad (Tokyo-Yokohama, 1872), invested heavily in shipbuilding and mining, gave peasants land titles, and established near-universal public schooling by 1900, while private zaibatsu like Iwasaki Yataro's Mitsubishi grew alongside state industry. By 1895 Japan defeated non-industrialized China in the Sino-Japanese War, and by 1905 it defeated Russia — proof, the chapter says, that Japan had joined the world's industrial powers.",
+   "quote": {
+    "text": "Industrialization was a major goal of Japan's Meiji government, and the state played a greater role in it than in most western countries in the nineteenth century. The first goal was to build railroads to unite the regions of the country and assist in further industrial development.",
+    "translation_en": "",
+    "locator": "340"
+   },
+   "themes": [
+    "reform",
+    "unification",
+    "state-building"
+   ],
+   "emphasis": 5,
+   "framing_notes": "Japan is framed as the exception that proves the rule — the one non-Western nation to industrialize successfully — with strategic state direction, samurai self-reinvention as managers, and cultural preservation credited as the reasons why. The 1895 and 1905 victories close the story as proof of success, without dwelling on what those wars meant for China or Russia. Alignment: this event joins the registered meiji-restoration key alongside Japan's own telling (its self-remaking through prefectures, conscription, and a constitution) and China's (Meiji filed among capitalism's expansions, with a warning of the militarism it would bring) — a third vantage, crediting the same reforms as the model non-Western nations should have followed.",
+   "alignment": {
+    "global_key": "meiji-restoration"
+   },
+   "source": {
+    "title": "World History Volume 2 (OpenStax) (pp. 327-344)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2024,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-2",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-second-industrial-revolution-technologies",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "Innovations of the Second Industrial Revolution",
+    "local": ""
+   },
+   "date": {
+    "start": 1850,
+    "end": 1920,
+    "precision": "year",
+    "display": "1850s–1920s"
+   },
+   "location": [
+    "Britain",
+    "United States",
+    "France",
+    "Germany"
+   ],
+   "actors": [
+    "George Westinghouse",
+    "Karl Benz",
+    "Thomas Edison",
+    "Guglielmo Marconi",
+    "Lumière brothers",
+    "George Eastman"
+   ],
+   "summary_as_taught": "The Second Industrial Revolution transformed production and communication on top of the first: steel advanced through the Bessemer and Siemens-Martin processes, enabling heavier rail and the first skyscrapers, while Westinghouse's 1869 air brake let trains travel faster and stop safely. Transportation diversified beyond rail — the 1885 safety bicycle and Karl Benz's 1886 gasoline automobile both reached mass audiences, the latter reshaping cities and creating new demand for rubber and petroleum. Electricity, powered by steam and water turbines, became the dominant industrial force, lighting factories through the incandescent bulb (Swan 1878, Edison 1879) and enabling round-the-clock production, while the telegraph, telephone, and Marconi's 1901 transatlantic wireless signal shrank the distances between continents. Photographic innovation culminated in cinema: the Lumière brothers' first paid public screening in Paris in 1895, and by 1903 Edwin S. Porter's The Great Train Robbery had pioneered the action film.",
+   "quote": {
+    "text": "Between the middle of the nineteenth century and the beginning of the twentieth, these nations embarked on a new phase of industrialization. European and U.S. industry was transformed again by new sources of power, technological innovations, new forms of transportation, and growing communications networks.",
+    "translation_en": "",
+    "locator": "327"
+   },
+   "themes": [
+    "knowledge-quest"
+   ],
+   "emphasis": 5,
+   "framing_notes": "Technological innovation is presented as the engine of the era, catalogued invention by invention and credited to named (predominantly Western) inventors, with little discussion of how these technologies enabled colonial conquest or ran on resources extracted from the colonies this same unit later describes.",
+   "source": {
+    "title": "World History Volume 2 (OpenStax) (pp. 327-344)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2024,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-2",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-russia-industrialization-crimean-war",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "Russia's Industrialization Challenges and the Crimean War",
+    "local": ""
+   },
+   "date": {
+    "start": 1820,
+    "end": 1900,
+    "precision": "year",
+    "display": "1820s–1900"
+   },
+   "location": [
+    "Russia",
+    "Moscow",
+    "St. Petersburg",
+    "Siberia"
+   ],
+   "actors": [
+    "Russian tsars",
+    "Sergei Witte"
+   ],
+   "summary_as_taught": "Russia began industrializing in the early nineteenth century, importing British textile equipment and building steamship lines and, by 1851, a Moscow-St. Petersburg railroad — but it remained far behind the West, a gap exposed when it lost the 1856 Crimean War despite outnumbering Britain and France and fighting on home ground, because their steamships and factories simply outperformed Russia's few roads and railways. After the defeat, Russia abolished serfdom in 1861 to create a factory workforce, and in the 1890s Finance Minister Sergei Witte pushed railway expansion, including the Trans-Siberian line begun in 1891, bringing track mileage to roughly 36,000 miles by 1900. Even so, Russia's vast distances, thin artisan class, and reliance on exporting raw materials rather than manufacturing meant it did not close the gap with Western Europe and the US until the twentieth century.",
+   "quote": {
+    "text": "Nevertheless, Russia remained relatively unindustrialized compared to the United States and much of western and central Europe. This became apparent when Russia lost the Crimean War in 1856, despite having a population larger than that of its opponents Britain and France.",
+    "translation_en": "",
+    "locator": "338"
+   },
+   "themes": [
+    "reform"
+   ],
+   "emphasis": 3,
+   "framing_notes": "Russia's lag is framed as structural (geography, serfdom, a thin artisan base) rather than a deliberate policy choice, with the Crimean defeat as the wake-up call that justified reform. The narrative implies that even tsarist urgency and real investment could not fully close a gap already set by earlier conditions.",
+   "source": {
+    "title": "World History Volume 2 (OpenStax) (pp. 327-344)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2024,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-2",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-canada-confederation-railway",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "Canadian Confederation and the Canadian Pacific Railroad",
+    "local": ""
+   },
+   "date": {
+    "start": 1867,
+    "end": 1885,
+    "precision": "year",
+    "display": "1867–1885"
+   },
+   "location": [
+    "Canada",
+    "Manitoba",
+    "British Columbia",
+    "Rupert's Land"
+   ],
+   "actors": [
+    "British Parliament",
+    "Louis Riel",
+    "Métis people",
+    "Prime Minister John A. Macdonald"
+   ],
+   "summary_as_taught": "In 1867 the British North American Act created the self-governing Dominion of Canada from Nova Scotia, New Brunswick, and the Province of Canada, still under Queen Victoria. When the new Dominion bought Rupert's Land in 1869 to build a transcontinental railroad, the Métis — French-speaking, Catholic, of mixed First Nations and French ancestry — feared losing their land and culture and united under Louis Riel to resist government surveys; after brief violence, Canada granted them 200,000 hectares, incorporated in 1870 as the new province of Manitoba. British Columbia joined in 1871 on the promise of a railroad within ten years, delivered in 1885 by the Canadian Pacific Railroad, built largely by European and Chinese immigrant labor; the 1878 National Policy then used tariffs up to 20 percent to protect Canadian industry, enriching the industrial east while prairie residents paid artificially high prices.",
+   "quote": {
+    "text": "In 1867, to facilitate national defense and build a transcontinental railroad, the British Parliament passed the British North American Act, joining its colonies of Nova Scotia, New Brunswick, and the Province of Canada (which included Ontario and Quebec) in the Dominion of Canada.",
+    "translation_en": "",
+    "locator": "341"
+   },
+   "themes": [
+    "state-building",
+    "unification"
+   ],
+   "emphasis": 3,
+   "framing_notes": "Confederation is framed as driven by defense and railroad ambitions, with the Métis resistance presented sympathetically and its resolution (land grant, Manitoba's founding) as a reasonable compromise, consistent with the chapter's broader technology-as-progress narrative.",
+   "source": {
+    "title": "World History Volume 2 (OpenStax) (pp. 327-344)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2024,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-2",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-india-deindustrialization",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "India's Deindustrialization Under British Rule",
+    "local": ""
+   },
+   "date": {
+    "start": 1700,
+    "end": 1850,
+    "precision": "era",
+    "display": "18th–19th century"
+   },
+   "location": [
+    "India",
+    "Bengal"
+   ],
+   "actors": [
+    "British Parliament",
+    "Dwarkanath Tagore",
+    "Indian weavers"
+   ],
+   "summary_as_taught": "India entered the nineteenth century as the world's largest cotton-cloth exporter, with a Mughal-built infrastructure of ports, roads, and bridges — but Britain, unwilling to let its colony become a rival, moved to dismantle that industry through what the textbook names 'deindustrialization.' The 1700s Calico Acts had already banned finished Indian cotton imports to protect English weavers; once British textile production mechanized, cheap mass-produced English cloth flooded Indian markets and destroyed local weavers' livelihoods. Some Indian entrepreneurs adapted — Dwarkanath Tagore partnered with British investors to open India's first coal mine in 1834 and build textile factories that briefly out-competed British cloth in the Chinese market — but Britain's cash-crop policy evicted small farmers who could not pay taxes to make room for cotton plantations, and the resulting loss of food land brought famines that killed roughly thirty million people, ending the century with India transformed from manufacturer into exporter of cotton, tea, sugar, and the opium Britain sold onward into China.",
+   "quote": {
+    "text": "The loss of food-producing land in the late eighteenth century led to devastating famines that killed some thirty million people.",
+    "translation_en": "",
+    "locator": "343"
+   },
+   "themes": [
+    "foreign-exploitation"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The textbook names 'deindustrialization' explicitly and traces a full mechanism — legal exclusion, price competition, then cash-crop land conversion — rather than treating India's poverty as a natural starting condition; the thirty-million-death famine figure is stated once, plainly, without further discussion. Dwarkanath Tagore's story is given real space as counter-evidence that Indian capital and enterprise existed and briefly competed, softening (without reversing) the deindustrialization thesis. Cross-reference within this lane: this book's own East India Company conquest of Bengal (us-seven-years-war-eic-india-conquest, wh2-06-pt2) is the political story this economic one completes, and Tagore's own opium-trading partnership is the same India-to-China pipeline narrated from Britain's end in us-first-opium-war (also wh2-06-pt2).",
+   "source": {
+    "title": "World History Volume 2 (OpenStax) (pp. 327-344)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2024,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-2",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-egypt-muhammad-ali-modernization",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "Muhammad Ali's Modernization of Egypt, and Its Limits",
+    "local": ""
+   },
+   "date": {
+    "start": 1805,
+    "end": 1840,
+    "precision": "year",
+    "display": "1805–1840"
+   },
+   "location": [
+    "Egypt",
+    "Sudan",
+    "Arabian Peninsula",
+    "Crete",
+    "Syria"
+   ],
+   "actors": [
+    "Muhammad Ali",
+    "Mamluks",
+    "Ottoman Sultan Selim III",
+    "Britain",
+    "Austria"
+   ],
+   "summary_as_taught": "In 1805 the Albanian Ottoman officer Muhammad Ali took power in Egypt with local political and religious backing, then in 1811 defeated the Mamluks to win effective independence and the title of khedive. He used cotton profits — grown by peasants in the winter off-season and sold to Britain — to modernize his army and navy, build irrigation and a weapons foundry, found a military college and a medical college for women, and build paper mills, sugar refineries, and textile factories with imported European machinery, even as peasants resented the forced labor and conscription his projects demanded. His army then seized Sudan, western Arabia, Crete, and Syria, until the alarmed Ottoman sultan called in European help; blockaded by Britain and Austria, Muhammad Ali was forced at the 1840 Convention of London to shrink his army, dissolve his navy, and surrender every conquest but Egypt and Sudan, in exchange for hereditary rule for his family. Europe finished the deindustrialization with the 1838 Treaty of Balta Liman, which cut Ottoman import taxes on British and French goods and undercut Egyptian factories that, lacking coal, could not compete on price.",
+   "quote": {
+    "text": "Peasants, however, resented both the forced labor system employed in many construction projects and conscription into the army. Many ran away or deliberately crippled themselves to avoid them.",
+    "translation_en": "",
+    "locator": "345"
+   },
+   "themes": [
+    "state-building",
+    "thwarted-reform"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter credits Muhammad Ali's modernization in real detail — army, navy, irrigation, a women's medical college, factories — before showing Europe dismantle it by force (the Convention of London) and by treaty (Balta Liman), explicitly calling Egypt's story 'a similar process of deindustrialization' to India's. Divergence-watch: Egypt's own textbook covers this same arc from inside as eg-popular-revolution-1805 (his 1805 appointment), eg-economic-monopoly (his industrial program), and eg-nizip-victory-london-settlement (the 1840-41 settlement this US book calls the Convention of London) — a fuller telling this one paragraph compresses into 'obstacles to industrialization.'",
+   "source": {
+    "title": "World History Volume 2 (OpenStax) (pp. 327-344)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2024,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-2",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-china-opium-wars-century-humiliation",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "The Opium Wars as Cause: China's 'Century of Humiliation'",
+    "local": ""
+   },
+   "date": {
+    "start": 1839,
+    "end": 1860,
+    "precision": "era",
+    "display": "1839–1860"
+   },
+   "location": [
+    "China",
+    "Hong Kong",
+    "Beijing"
+   ],
+   "actors": [
+    "Qing dynasty",
+    "Britain",
+    "France",
+    "United States",
+    "Russia"
+   ],
+   "summary_as_taught": "Revisiting the Opium Wars from a different question — why didn't China industrialize? — the chapter recounts Britain's First Opium War victory (1839-1842), which won Hong Kong and five treaty ports, followed by 1844 trade and missionary rights for France and the United States too. Defeat in the Second Opium War (1856-1860) forced the Treaty of Tianjin's further concessions; when China refused to honor it, British and French troops occupied Beijing in 1860 and looted and burned the emperor's Old Summer Palace, illustrated here with the ruin's own photograph. The Treaty of Tianjin's six-million-tael silver indemnity flowed out of China rather than into its businesses, and the chapter names this defeat the start of what 'the Chinese have called \"the century of humiliation,\"' a weakness that, with unemployment and a neglected Grand Canal, fed uprisings against the Qing — including the Taiping Rebellion, whose opening chapters this same section begins to tell and which concludes, with its full 20-30 million death toll, as us-taiping-rebellion in this lane's immediate next unit (wh2-09-pt2).",
+   "quote": {
+    "text": "China’s defeat in the Opium Wars began what the Chinese have called “the century of humiliation.”",
+    "translation_en": "",
+    "locator": "343"
+   },
+   "themes": [
+    "unequal-treaty",
+    "foreign-exploitation"
+   ],
+   "emphasis": 4,
+   "framing_notes": "This is the same First and Second Opium Wars this lane's wh2-06-pt2 unit already tells (us-first-opium-war, us-second-opium-war) — revisited here, one chapter later, inside a comparative 'Great Divergence' argument about why China failed to industrialize, and carrying facts the earlier telling doesn't: the five ports named individually, the Treaty of Tianjin's six-million-tael indemnity (distinct from Nanjing's fine), the Old Summer Palace photograph, and the book's own use of the phrase 'the century of humiliation' — language China's own textbooks use for this era (compare cn-first-opium-war's 'beginning of China's modern history'). Kept as its own event rather than merged with the wh2-06-pt2 pair since it is a genuinely different passage with a different argument, not a duplicated one; ledgered for the consolidator's awareness given the real-event overlap.",
+   "source": {
+    "title": "World History Volume 2 (OpenStax) (pp. 327-344)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2024,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-2",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-latin-america-export-economies",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "Latin America's Lock-In as Export Economies",
+    "local": ""
+   },
+   "date": {
+    "start": 1800,
+    "end": 1870,
+    "precision": "era",
+    "display": "19th century"
+   },
+   "location": [
+    "Brazil",
+    "Paraguay",
+    "Chile"
+   ],
+   "actors": [
+    "Brazil",
+    "Paraguay",
+    "Chile",
+    "Argentina",
+    "Uruguay"
+   ],
+   "summary_as_taught": "Freed from Spanish and Portuguese rule, Latin American nations tried to industrialize — Brazil imported steam engines for sugar, coffee, and textiles; Paraguay built an iron foundry and a steamship line; Chile opened coal mines and built mills — but independence also removed the tariff protections that had shielded local handicrafts, and European and US imports undersold what local factories could make or supply. Merchants and planters found it more profitable to keep exporting the cash crops (sugar, coffee, later Brazilian rubber) that had defined the colonial economy than to compete with foreign manufacturers, locking the region into exporting raw materials worth less than the finished goods made from them, while the mines and railroads that were built ran on European and US financing and equipment that funneled profits back out. Regional wars compounded the damage: from 1864 to 1870 Paraguay alone fought the combined forces of Uruguay, Brazil, and Argentina in the War of the Triple Alliance, a war that, with disease, killed much of its population.",
+   "quote": {
+    "text": "For example, from 1864 to 1870, Paraguay battled the united forces of Uruguay, Brazil, and Argentina in the War of the Triple Alliance. By the time the war ended, it and infectious diseases had killed much of Paraguay’s population.",
+    "translation_en": "",
+    "locator": "344"
+   },
+   "themes": [
+    "foreign-exploitation"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The textbook treats Latin America's failure to industrialize as an economic trap sprung by independence itself — removing protective tariffs — rather than by direct colonial rule, a subtly different mechanism from the India and Egypt cases in this same section. The War of the Triple Alliance's death toll is stated flatly, without a casualty figure, in contrast to India's named thirty-million famine toll elsewhere in this unit.",
+   "source": {
+    "title": "World History Volume 2 (OpenStax) (pp. 327-344)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2024,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-2",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  }
+ ]
+}

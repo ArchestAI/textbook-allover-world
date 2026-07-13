@@ -1,0 +1,294 @@
+{
+  "_note": "US WORLD HISTORY VOLUME 1, CHAPTER 17 PART 2: The Ottomans, the Mamluks, and the Ming — audited and promoted from the single US-jurisdiction (Haiku) draft; deepseek never drafted this unit (402 mid-run). Tier-3 audit 2026-07-13. Two section-weighted omissions restored: the Ottoman devshirme/Janissary system (a ~75-line subsection with its own primary-source box, entirely skipped) and the Red Turban rebellion / Hongwu's founding of the Ming (the REAL version of the content the pt1 drafter had fabricated out of thin air for a 'us-hong-wu-ming-1368' event that has been deleted from pt1 — this chapter section, 17.2, is where that material actually lives).",
+  "events": [
+    {
+      "id": "us-mamluk-slave-soldier-system",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "The Mamluk Slave-Soldier System and Elite Military Service"
+      },
+      "date": {
+        "start": 800,
+        "end": 1250,
+        "precision": "century",
+        "display": "c. 800–1250 (formalized by 1250)"
+      },
+      "location": [
+        "Egypt",
+        "Mamluk Sultanate",
+        "Islamic world",
+        "Central Asia"
+      ],
+      "actors": [
+        "Mamluks",
+        "Muslim rulers",
+        "Abbasid Caliphate",
+        "Turkic tribes",
+        "Ayyubid sultans"
+      ],
+      "summary_as_taught": "Islamic rulers beginning in the Abbasid Caliphate purchased young boys from central Asian and Caucasian tribes, converted them to Islam, trained them in military and administrative skills, and freed them upon completion of their training. These 'mamluks' (meaning 'owned') became an elite military and administrative class, with loyalty to their patrons rather than to biological families. In Egypt, having been a slave-soldier became a path to the greatest success and standing in society, with mamluks often holding provincial governor positions.",
+      "quote": {
+        "text": "Known as mamluks (from an Arabic word meaning \"someone owned\"), the boys were taken primarily from Turkic tribes in central Asia, as well as from the Caucasus and eastern Europe, and then converted to Islam and educated. Because they were freed upon completing their training, the rule against enslaving other Muslims was not violated.",
+        "translation_en": null,
+        "locator": "p. 720"
+      },
+      "themes": [
+        "state-building"
+      ],
+      "emphasis": 3,
+      "framing_notes": "The US textbook frames the Mamluk system as a sophisticated solution to the problem of succession and loyalty: rather than relying on biological sons (who might lack ability), rulers could select and train the most capable men regardless of birth. It notes that while the system was militarily effective, the mamluks' own meritocratic culture created instability when sultans tried to establish hereditary succession — a tension that marked Mamluk history and is developed further in this book's dedicated 'Mamluk Sultanate' event below.",
+      "source": {
+        "title": "World History Volume 1 (OpenStax) (pp. 720-732)",
+        "publisher": "OpenStax / Rice University",
+        "year": null,
+        "grade": "High School",
+        "url": "https://openstax.org/details/books/world-history-volume-1",
+        "kind": "commercial-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-ottoman-devshirme-janissaries",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "The Ottoman Devshirme Levy and the Janissary Corps"
+      },
+      "date": {
+        "start": 1300,
+        "end": 1453,
+        "precision": "century",
+        "display": "14th–15th century"
+      },
+      "location": [
+        "Balkans",
+        "Ottoman Empire",
+        "Istanbul",
+        "Anatolia"
+      ],
+      "actors": [
+        "Ottoman sultans",
+        "Christian Balkan families",
+        "Janissaries",
+        "Konstantin Mihailović"
+      ],
+      "summary_as_taught": "Beginning in the fourteenth century, the Ottomans developed the devshirme ('gathering'), a periodic levy under which agents took Christian boys, ideally aged eight to ten, from Balkan families as a form of tax; the children were taught Turkish, forcibly converted to Islam, and trained as scribes, palace administrators, or — most commonly — soldiers of the elite Janissary corps. The state believed the Janissaries, cut off from the biological families to whom they might otherwise owe loyalty, would prove more dependable than the Turkish nobility, whose vassals had abandoned Sultan Bayezid I at the Battle of Ankara; some boys reached the empire's highest offices, including Grand Vizier, and some families reportedly bribed officials to have their own sons selected. The chapter also preserves the firsthand account of Konstantin Mihailović, a Serbian Janissary who described his own capture and a failed escape attempt with his brothers.",
+      "quote": {
+        "text": "Then the whole region pursued us, and having caught and bound us, they beat us and tortured us and dragged us behind horses. It is a wonder that our soul remained in us.",
+        "translation_en": null,
+        "locator": "p. 724 (Konstantin Mihailović, Memoirs of a Janissary, written 1490–1501)"
+      },
+      "themes": [
+        "state-building"
+      ],
+      "themes_proposed": [
+        "child-levy-forced-conscription"
+      ],
+      "emphasis": 4,
+      "framing_notes": "Neither drafter surfaced this subsection at all, despite it running longer than the Mamluk slave-soldier material both drafts did cover, and despite containing this chapter's only 'In Their Own Words' primary-source box. The textbook frames the devshirme primarily through Ottoman state logic (a deliberate strategy to build a class of officials and soldiers loyal only to the sultan) while still preserving a genuinely harrowing firsthand account of the human cost to individual conscripted children — the two readings sit side by side without the chapter resolving them into a single verdict.",
+      "source": {
+        "title": "World History Volume 1 (OpenStax) (pp. 720-732)",
+        "publisher": "OpenStax / Rice University",
+        "year": null,
+        "grade": "High School",
+        "url": "https://openstax.org/details/books/world-history-volume-1",
+        "kind": "commercial-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-mamluk-sultanate-golden-age",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "The Mamluk Sultanate's Golden Age and Decline, 1250–1517"
+      },
+      "date": {
+        "start": 1250,
+        "end": 1517,
+        "precision": "year",
+        "display": "1250–1517"
+      },
+      "location": [
+        "Egypt",
+        "Cairo",
+        "Levant",
+        "Syria",
+        "Red Sea"
+      ],
+      "actors": [
+        "Mamluk sultans and commanders",
+        "Saif ad-Din Qutuz",
+        "Baybars",
+        "Bahri dynasty",
+        "Burji dynasty",
+        "Abbasid refugees",
+        "Caliph al-Mustansir"
+      ],
+      "summary_as_taught": "After taking power in 1250, the Mamluks defeated the Mongols at Ain Jalut (1260) under Sultan Qutuz, who was assassinated shortly after his triumph by the rival commander Baybars, who then claimed the throne; the Mamluks went on to gradually retake the Crusader States in the Levant, with the final stronghold Acre falling in 1291. Under Baybars and the Bahri dynasty, Cairo became a prominent center of Muslim intellectual culture, and the Mamluks gained religious legitimacy by sheltering Abbasid family refugees and proclaiming one, al-Mustansir, as caliph under their protection. However, by the late fourteenth century, the Burji dynasty faced chronic internal instability — rioting soldiers, food-shortage unrest, and difficulty controlling Syrian Arabs and Bedouin tribes — before losing Syria and then Cairo to the Ottomans in 1516–17.",
+      "quote": {
+        "text": "Mamluk rulers were pious Muslims who protected pilgrims bound for the holy cities of Mecca, Medina, and Jerusalem. They built mosques and madrasas, and Cairo grew into an important center of religious scholarship.",
+        "translation_en": null,
+        "locator": "p. 727"
+      },
+      "themes": [
+        "builders",
+        "state-building"
+      ],
+      "emphasis": 4,
+      "framing_notes": "The US textbook presents the Mamluk Sultanate as a period of cultural flowering punctuated by chronic political instability rooted in the slave-soldier system's own succession logic (no hereditary claim commanded automatic loyalty). Divergence-watch, self-correction: this chapter's own condensed backstory mention of Ain Jalut in section 17.1 (see us-mamluk-sultanate-rise in this book's pt1 file) names only Baybars and omits Qutuz; THIS section's fuller retelling does credit Qutuz with commanding the victory and records that Baybars seized power by having him assassinated immediately afterward — closer to Egypt's own centering of Qutuz (data/extracted/eg/eg-g11-u3-egypt-islamic-states-b.json, eg-ain-jalut) than the pt1 mention suggested, though this book frames Baybars's coup as opportunism rather than lingering on Qutuz's personal battlefield courage the way Egypt's own discarded-helmet, God-invoking account does.",
+      "source": {
+        "title": "World History Volume 1 (OpenStax) (pp. 720-732)",
+        "publisher": "OpenStax / Rice University",
+        "year": null,
+        "grade": "High School",
+        "url": "https://openstax.org/details/books/world-history-volume-1",
+        "kind": "commercial-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-hongwu-ming-founding-1368",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "The Red Turban Rebellion and Hongwu's Founding of the Ming Dynasty"
+      },
+      "date": {
+        "start": 1351,
+        "end": 1368,
+        "precision": "year",
+        "display": "1351–1368"
+      },
+      "location": [
+        "China",
+        "Nanjing",
+        "Dadu (Beijing)"
+      ],
+      "actors": [
+        "Zhu Yuanzhang (Hongwu emperor)",
+        "Red Turbans",
+        "White Lotus society",
+        "Last Yuan emperor"
+      ],
+      "summary_as_taught": "As natural disasters, epidemics, and mismanagement weakened Yuan rule, millenarian religious sects arose, including the White Lotus Buddhist movement, whose prophecy of a new Buddha and a new age was seized on by a secret peasant society, the Red Turbans, who rose in armed rebellion in 1351 calling for Mongol rule's overthrow. In 1352, a young wandering Buddhist monk named Zhu Yuanzhang joined the Red Turbans and married the daughter of one of its leaders; after capturing Nanjing in 1356 and eliminating his rivals within the movement, he defeated the last Yuan emperor in 1368, destroyed the Yuan palace at Dadu, and proclaimed himself the Hongwu emperor of a new dynasty, the Ming ('bright'). Though Hongwu tried to resolve social disparities by abolishing slavery and raising taxes on the wealthy, and restored agricultural productivity and political stability, he also eliminated the office of chief minister, built a secret police force, and ordered the execution of thousands he believed opposed him.",
+      "quote": {
+        "text": "He eliminated the office of chief minister so that he might govern without interference, established a force of secret police, and ordered the execution of thousands of people who he believed disagreed with his policies.",
+        "translation_en": null,
+        "locator": "p. 730"
+      },
+      "themes": [
+        "liberation",
+        "power-hunger"
+      ],
+      "emphasis": 4,
+      "framing_notes": "The textbook holds two arcs together without resolving them: a peasant-monk's rise against foreign Mongol rule at the head of a millenarian religious movement, and that same figure's subsequent turn to secret police and mass execution once in power. The chapter states plainly that Hongwu 'was never able to fully bridge the gap between rich and poor' despite his own redistributive intentions — a rare moment of the textbook naming a reformer's failure on his own declared terms rather than only an external critique.",
+      "source": {
+        "title": "World History Volume 1 (OpenStax) (pp. 720-732)",
+        "publisher": "OpenStax / Rice University",
+        "year": null,
+        "grade": "High School",
+        "url": "https://openstax.org/details/books/world-history-volume-1",
+        "kind": "commercial-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-zheng-he-voyages",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "Admiral Zheng He's Maritime Expeditions and Ming Global Ambitions, 1405–1433"
+      },
+      "date": {
+        "start": 1405,
+        "end": 1433,
+        "precision": "year",
+        "display": "1405–1433"
+      },
+      "location": [
+        "China",
+        "Southeast Asia",
+        "Indian Ocean",
+        "India",
+        "Arabia",
+        "East Africa"
+      ],
+      "actors": [
+        "Zheng He (Admiral)",
+        "Yongle emperor",
+        "Zhu Di",
+        "Chinese fleets",
+        "Foreign rulers"
+      ],
+      "summary_as_taught": "The Yongle emperor, reversing his father Hongwu's isolationist policy of forbidding nearly all maritime trade, dispatched Admiral Zheng He on seven naval expeditions between 1405 and 1433 in order to make foreign rulers aware of China's wealth and power. Chinese fleets consisting of thousands of ships sailed to Southeast Asia, India, Arabia, and East Africa, where Zheng He presented foreign rulers with gifts of porcelain, silk, and gold and returned with tribute for the emperor in the form of ivory and exotic animals such as zebras and ostriches. The chapter notes China had no direct contact with the Ottoman state during this era: Hongwu had sent an announcement of his accession to the Byzantine emperor, believing him still in power in Constantinople, but there was no further correspondence between the two states for at least a century.",
+      "quote": {
+        "text": "Chinese fleets consisting of thousands of ships sailed to Southeast Asia, India, Arabia, and East Africa. Zheng He presented foreign rulers with gifts of porcelain, silk, and gold to impress upon them the splendor of the Ming dynasty, and he returned with tribute for the emperor in the form of ivory and exotic animals such as zebras and ostriches.",
+        "translation_en": null,
+        "locator": "p. 731"
+      },
+      "themes": [
+        "exploration"
+      ],
+      "emphasis": 4,
+      "framing_notes": "The US textbook frames Zheng He's voyages as diplomacy and display rather than conquest or colonization — gifts given, tribute received, no territory claimed. Cross-reference: this book's world-history volume 2 also teaches Zheng He (data/drafts/us/us-wh2-02-pt1-exchange-in-east-asia-and-the-indian-ocean, audited separately, distinct id) — two tellings within the same US lane, allowed under this project's intra-lane rule since they are different books. China's own textbooks teach the SAME voyages from the giving side with real ambivalence the US book does not carry: China's cn-gangyao-shang-u4-ming-qing.json is candid the voyages were 'a projection of prestige rather than commerce' abandoned once costs became clear, and cn-gangyao-xia-u3-zhengti-shijie.json's cn-zheng-he-voyages-liang-qichao event quotes reformer Liang Qichao's lament that 'after Columbus, there arose countless Columbuses... but after Zheng He, there was never a second Zheng He' — a self-critical historiographical question this US telling, which simply reports the voyages as evidence of Ming wealth and reach, never raises. No shared alignment key is assigned: 'zheng-he-voyages' is a standing candidate in this corpus (proposed by the China-lane audit, evidenced there by CN x3, ET, and JP; now a fifth and sixth country with this US event and its wh2-02 sibling) but is not yet in data/global-events.json's registered key list — see CONSOLIDATION-LEDGER.",
+      "source": {
+        "title": "World History Volume 1 (OpenStax) (pp. 720-732)",
+        "publisher": "OpenStax / Rice University",
+        "year": null,
+        "grade": "High School",
+        "url": "https://openstax.org/details/books/world-history-volume-1",
+        "kind": "commercial-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-forbidden-city-beijing-ming",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "The Forbidden City and Ming Capital Relocation to Beijing, 1402–1420"
+      },
+      "date": {
+        "start": 1402,
+        "end": 1420,
+        "precision": "year",
+        "display": "1402–1420"
+      },
+      "location": [
+        "Beijing",
+        "China",
+        "Nanjing",
+        "Forbidden City"
+      ],
+      "actors": [
+        "Yongle emperor",
+        "Zhu Di",
+        "Ming court",
+        "Ming administrators"
+      ],
+      "summary_as_taught": "The Yongle emperor moved the Ming capital from Nanjing to Beijing and began construction of the Forbidden City, a walled compound of palaces, temples, and gardens reserved for the emperor and his household, with guards carefully limiting access to only the most important people. The Meridian Gate's central gateway was reserved exclusively for the emperor, with only two exceptions: the empress on her wedding day and men who had passed the imperial examinations for entering state service. The chapter frames the construction of the Forbidden City, alongside the Ming Tombs begun in 1420, as conveying 'an image of China's power, wealth, and magnificence.'",
+      "quote": {
+        "text": "The main entrance was the Meridian Gate, which had five separate gateways. The central one was reserved for exclusive use by the emperor with only two exceptions: the empress could use the central gate on her wedding day, as could men who had successfully passed the imperial examinations for entering into state service as an administrator.",
+        "translation_en": null,
+        "locator": "p. 731"
+      },
+      "themes": [
+        "builders",
+        "state-building"
+      ],
+      "emphasis": 3,
+      "framing_notes": "The US textbook frames the Forbidden City as a symbol of Ming power and centralized authority, its rigid, access-restricted architecture embodying hierarchical values, but pointedly notes that a merit-based exception admitted successful examination graduates through the same gate as the empress — a detail the chapter offers without further comment, letting the reader weigh how much that exception cuts against the compound's overall exclusivity.",
+      "source": {
+        "title": "World History Volume 1 (OpenStax) (pp. 720-732)",
+        "publisher": "OpenStax / Rice University",
+        "year": null,
+        "grade": "High School",
+        "url": "https://openstax.org/details/books/world-history-volume-1",
+        "kind": "commercial-textbook"
+      },
+      "status": "verified"
+    }
+  ]
+}

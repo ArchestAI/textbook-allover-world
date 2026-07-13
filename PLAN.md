@@ -10,9 +10,11 @@
 > rules, scripts, gotchas, consolidation checklist). This file is the roadmap; the playbook
 > is the how-to.
 >
-> **Status (2026-07-13):** TEN lanes complete & verified — India, Greece, Turkey,
-> Ethiopia, Japan, Mexico, Iran, Egypt, China, United States. **1,791 events, all
-> verified-real, zero samples.** 55 alignment keys + 38-theme vocabulary. Live
+> **Status (2026-07-14):** TEN lanes complete & verified — India, Greece, Turkey,
+> Ethiopia, Japan, Mexico, Iran, Egypt, China, United States (now with BOTH its
+> national story and world history — OpenStax U.S. History + World History Vols. 1-2).
+> **2,419 events, all verified-real, zero samples.** 78 alignment keys + 40-theme
+> vocabulary; gaze index 704 cross-gaze events — every lane both tells and is told. Live
 > divergence threads: 1453 (GR/TR/JP/IR) · Greco-Persian wars (both shores) · the
 > Mongol century (IR/TR/JP/CN) · **atomic bombings (6 lanes — now incl. the dropper's
 > own telling)** · korean-war (4 lanes) · silk-road (3 shores) · alexander-conquests
@@ -115,6 +117,27 @@ For each textbook/curriculum, an extraction pipeline (LLM-assisted, human-checka
 - [x] "One event, N tellings" pages (2026-07-06): `viz/tellings.html` — thread index +
   full side-by-side reading pages per alignment key, grouped by country, quotes as
   centerpieces (RTL-safe), cross-linked with the timeline both ways.
+
+### Phase 5 — The mining layer (derived dimensions; landed 2026-07-13)
+> Method & status: `docs/MINING.md`. Sidecar registries in `data/mined/` computed over the
+> verified corpus — never editing it. Three axes:
+- [x] **Stance mining**: every telling tagged with what it *upholds* and *condemns* against a
+  25-key values vocabulary (`schema/values.md`) derived bottom-up from 9-lane discovery and
+  frozen before tagging, plus a free-text *advocates* line (the chapter's message). All 1,432
+  events tagged, mechanical gate green. Headline: `foreign-domination` condemned in all 9 lanes —
+  the corpus's single most shared stance; `liberation`, `knowledge-quest`, `national-unity`
+  upheld in all 9.
+- [x] **Figures registry**: 4,070 actor surface-strings resolved to 3,466 canonical figures
+  across scripts (324 taught in ≥2 lanes; Muhammad, Mussolini and Columbus lead at 7 each);
+  cross-lane Q-ids verified against Wikidata.
+- [x] **Places registry**: 1,738 location strings resolved to 1,151 places, ancient and modern
+  names cross-referenced, 650 geocoded (multi-lane coords replaced from Wikidata P625) — the
+  gazetteer that makes the map possible.
+- [x] **Viz**: `viz/values.html` (the common denominator + each lane's loudest lessons),
+  `viz/figures.html` (the same faces in nine mirrors), `viz/atlas.html` (the world drawn by
+  the dots alone) — all linked from the timeline header.
+- [ ] US lane mining backfill (lane landed mid-pass; see docs/MINING.md §4½) + spot audit of
+  inline-tagged batches.
 
 ## Repo layout
 ```

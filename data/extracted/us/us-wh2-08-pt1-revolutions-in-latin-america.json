@@ -1,0 +1,347 @@
+{
+  "_note": "World History Volume 2, Chapter 8 Part 1 (Revolutions in Latin America), US jurisdiction. Covers 8.1 Revolution for Whom? and 8.2 Spanish North America. Single-jurisdiction draft — audited against section headings; the ENTIRE 8.2 section (the Mexican War of Independence — Hidalgo, Morelos, Guerrero, Iturbide) was absent from the draft, which covered only 8.1. Restored here, with direct cross-references to MX's own telling of the same events (data/extracted/mx). To fit both sections within the 8-event cap, the two 1780s tax revolts (Túpac Amaru II and the Comuneros) — which the textbook itself pairs as parallel cases — are merged into one event.",
+  "events": [
+    {
+      "id": "us-wh-bourbon-reforms-social-hierarchy-creole-discontent-1760s-1790s",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "Social Hierarchy and Bourbon Reforms in Spanish America"
+      },
+      "date": {
+        "start": 1700,
+        "end": 1795,
+        "precision": "era",
+        "display": "18th century"
+      },
+      "location": [
+        "Spanish America",
+        "New Spain",
+        "Caracas"
+      ],
+      "actors": [
+        "Peninsulares",
+        "Creole elites",
+        "Castas (mixed-race population)"
+      ],
+      "summary_as_taught": "By the late eighteenth century, Spanish American society was rigidly stratified by \"color\" — more than an economic marker, whiteness denoted presumed Christian and moral superiority, and Iberian-born peninsulares considered themselves superior even to American-born Spaniards, the creoles, who dominated as landed elites but were barred from the highest offices. Beneath both stood a vast mixed-race population of castas (mestizos, pardos), free and enslaved Africans, and American Indians. The Bourbon monarchy's reforms — a new intendancy system run by peninsulares, an expanded American-born militia whose top ranks stayed peninsular, the 1767 expulsion of the Jesuits (who had educated many creoles), and \"free trade\" policies that let Spanish goods undercut colonial producers — brought prosperity to some but deepened creole resentment at being wealthy yet powerless. That resentment sharpened in 1795 when the Crown let mixed-race people purchase a cédula real, a card granting legal \"White\" status and its privileges; both peninsulares and creoles reacted with alarm, fearing (especially after Saint-Domingue's 1791 slave revolt) that any upward mobility for castas would threaten the racial order they depended on.",
+      "quote": {
+        "text": "They believed that keeping the castas subordinated was the key to colonial security and safety.",
+        "locator": "OpenStax World History Volume 2, Section 8.1 \"Social Hierarchy and Bourbon Reforms in Spanish America\""
+      },
+      "themes": [
+        "foreign-exploitation"
+      ],
+      "emphasis": 4,
+      "framing_notes": "The textbook presents Spanish American independence as growing out of tensions among colonial groups (peninsulares vs. creoles, White vs. mixed-race), not simply colony-versus-empire. It stresses that creole elites wanted more power for themselves, not a more equal society — a distinction the book returns to when contrasting Hidalgo/Morelos's social program with the later, more conservative Iturbide movement in 8.2.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax)",
+        "publisher": "OpenStax / Rice University",
+        "year": 2020,
+        "url": "https://openstax.org/details/books/world-history-volume-2",
+        "kind": "commercial-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-wh-tupac-amaru-comunero-rebellions-1780-1781",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "Two 1780s Tax Revolts: Túpac Amaru II and the Comuneros"
+      },
+      "date": {
+        "start": 1780,
+        "end": 1781,
+        "precision": "year",
+        "display": "1780–1781"
+      },
+      "location": [
+        "Viceroyalty of Peru",
+        "Cuzco",
+        "Viceroyalty of New Granada",
+        "Bogotá"
+      ],
+      "actors": [
+        "José Gabriel Condorcanqui Noguera (Túpac Amaru II)",
+        "Comunero rebels"
+      ],
+      "summary_as_taught": "The book pairs two 1780s uprisings, both sparked by a hike in the colonial sales tax as Spain shifted from tribute payments to systematic forced labor. Near Cuzco, José Gabriel Condorcanqui Noguera, a respected mixed-race leader, took the name Túpac Amaru II — claiming descent from the last Inca ruler — and mobilized roughly forty thousand Indigenous people against forced labor; threatened by a revolt that seemed to be turning against White rule itself, outnumbered creoles set aside their disputes with Spain and joined colonial forces to crush it, killing Túpac Amaru II and tens of thousands of others. In New Granada, the 1781 Comunero Revolt rose against Crown monopolies on tobacco and liquor and marched on Bogotá; Spanish authorities first negotiated, agreeing to repeal the taxes and favor creoles over peninsulares in appointments, but once the rebels dispersed, the viceroy had the revolt's leaders arrested and executed anyway. The textbook reads both as warning signs of a discontented mixed-race population, and, in the Comunero case, of a colonial government willing to break its own bargains once the immediate threat had passed.",
+      "quote": {
+        "text": "outnumbered creoles joined the Spanish and brutally crushed the revolt, which had threatened to become a rebellion against White, not simply Spanish, rule.",
+        "locator": "OpenStax World History Volume 2, Section 8.1 \"Social Hierarchy and Bourbon Reforms in Spanish America\""
+      },
+      "themes": [
+        "martyrdom",
+        "critical-eye"
+      ],
+      "emphasis": 4,
+      "framing_notes": "The textbook explicitly frames these as a matched pair ('Two such insurrections...'), not separate stories — merged here for that reason. Túpac Amaru II's death anticipates the martyr pattern the book later gives Hidalgo and Morelos in 8.2; the Comunero case is the book's clearest example of colonial negotiation acting in bad faith once the immediate threat passed.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax)",
+        "publisher": "OpenStax / Rice University",
+        "year": 2020,
+        "url": "https://openstax.org/details/books/world-history-volume-2",
+        "kind": "commercial-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-wh-haitian-revolution-shock-spanish-american-elites-1791-1804",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "The Haitian Revolution: Fear and Reaction in Spanish America, 1791–1804"
+      },
+      "date": {
+        "start": 1791,
+        "end": 1804,
+        "precision": "year",
+        "display": "1791–1804"
+      },
+      "location": [
+        "Saint-Domingue",
+        "Haiti",
+        "Spanish America"
+      ],
+      "actors": [
+        "Toussaint Louverture",
+        "Jean-Jacques Dessalines",
+        "Creole aristocracy"
+      ],
+      "summary_as_taught": "The 1776 and 1789 declarations both claimed \"all men were created equal,\" but the book stresses both were meant chiefly for White property-owning men; even so, they partly inspired Saint-Domingue's 1791 slave revolt, led by Toussaint Louverture and Jean-Jacques Dessalines, both born enslaved. The book frames Haiti's revolution as having two distinct goals — political independence from France for free Blacks and mixed-race elites, but a more fundamental freedom from slavery itself for the enslaved — and, through guerrilla tactics against a French army already ravaged by yellow fever, Haiti became the Western Hemisphere's second liberated, republican nation by January 1804. Rather than inspiring Spanish American creoles to follow the \"liberty-seeking Anglo-American colonists,\" though, the book says Haiti's example did the opposite: fear that American Indians, enslaved and free Africans, and mixed-race people might attempt the same thing made the creole aristocracy hesitant, dampening rather than arousing their support for independence.",
+      "quote": {
+        "text": "made the creole aristocracy hesitant to imitate the liberty-seeking Anglo-American colonists and dampened rather than aroused their support for independence from their parent countries.",
+        "locator": "OpenStax World History Volume 2, Section 8.1 \"The Napoleonic Era\""
+      },
+      "themes": [
+        "liberation",
+        "critical-eye"
+      ],
+      "emphasis": 4,
+      "framing_notes": "The book's own point here runs against the era's usual causal story: it explicitly names Haiti's revolutionary success as something that delayed rather than sped Spanish American independence, out of elite fear of a similar uprising from below — a complication of the 'revolutionary contagion' narrative rather than confirmation of it.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax)",
+        "publisher": "OpenStax / Rice University",
+        "year": 2020,
+        "url": "https://openstax.org/details/books/world-history-volume-2",
+        "kind": "commercial-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-wh-peninsular-war-cadiz-constitution-1808-1814",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "Napoléon's Occupation of Spain, the Colonial Juntas, and the Cádiz Constitution, 1807–1814"
+      },
+      "date": {
+        "start": 1807,
+        "end": 1814,
+        "precision": "year",
+        "display": "1807–1814"
+      },
+      "location": [
+        "Spain",
+        "Cádiz",
+        "Spanish America"
+      ],
+      "actors": [
+        "Napoléon Bonaparte",
+        "Carlos IV",
+        "Fernando VII",
+        "Cortes of Cádiz"
+      ],
+      "summary_as_taught": "Napoléon's 1807 Continental Blockade against Britain required marching through Spain to reach Portugal; finding Spain a compliant satellite, he forced both Carlos IV and his son Fernando VII to surrender the throne and installed his brother Joseph Bonaparte instead, triggering the Peninsular War (1808–1814) as Spanish, Portuguese, and British forces resisted. Spanish insurgents formed regional juntas to govern in the king's absence, and creole elites in Mexico City, Caracas, Buenos Aires, Santiago, and Bogotá followed suit — for the first time exercising genuine local self-rule, which the book says breathed new life into the desire for independence across the four viceroyalties. In Spain, a national parliament at Cádiz produced the liberal Constitution of 1812, promising freedom of speech and assembly and abolishing the Inquisition, and extended the franchise to Indigenous and mestizo men — but explicitly excluded men of African ancestry, whom it legally grouped with felons, debtors, and domestic servants. When Fernando VII was restored in 1814, he dissolved the Cortes, rejected the Constitution, and sent troops to reimpose absolutist rule — a reversal the book says the creole juntas, having tasted self-government, could no longer accept.",
+      "quote": {
+        "text": "the document legally grouped all Spanish Americans of African ancestry with felons, debtors, and domestic servants, as people denied the right to govern themselves.",
+        "locator": "OpenStax World History Volume 2, Section 8.1 \"The Peninsular War and the American Question\""
+      },
+      "themes": [
+        "state-building",
+        "critical-eye"
+      ],
+      "emphasis": 4,
+      "framing_notes": "The textbook credits the juntas with real, if accidental, self-government rather than treating the Peninsular War as a purely European sideshow — it is named as the direct trigger of the independence movements that follow. The Cádiz Constitution's franchise exclusion of African-ancestry men is stated in the book's own blunt terms, not softened.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax)",
+        "publisher": "OpenStax / Rice University",
+        "year": 2020,
+        "url": "https://openstax.org/details/books/world-history-volume-2",
+        "kind": "commercial-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-wh-hidalgo-grito-dolores-1810",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "Miguel Hidalgo and the Grito de Dolores, 1810–1811"
+      },
+      "date": {
+        "start": 1810,
+        "end": 1811,
+        "precision": "year",
+        "display": "1810–1811"
+      },
+      "location": [
+        "Dolores, Guanajuato",
+        "New Spain"
+      ],
+      "actors": [
+        "Miguel Hidalgo y Costilla"
+      ],
+      "summary_as_taught": "A well-educated creole priest, Miguel Hidalgo y Costilla, launched New Spain's first independence uprising from the bottom of the social hierarchy — though he proclaimed conservative aims, fighting nominally in the name of the exiled king Fernando VII and under the banner of the Virgin of Guadalupe. In his September 16, 1810 Grito de Dolores, he called on peasants and unemployed miners to overthrow the viceregal government, demanding the abolition of slavery and tribute, the redistribution of wealth, and the return of land to Indigenous people; within days he had raised an army of roughly sixty thousand — over a third of Mexico City's own population — that was 55 percent Indigenous and 20 percent mixed-race. After his followers sacked towns and killed Guanajuato's barricaded elite, creoles and peninsulares who had first supported Hidalgo united against him, and royalist forces captured and executed him in March 1811. The book closes his story by naming him \"the father of independence and one of Mexico's greatest national heroes,\" with September 16 now Mexico's Independence Day.",
+      "quote": {
+        "text": "He demanded the abolition of slavery and tribute, the redistribution of wealth, and the return of land to the Indigenous people.",
+        "locator": "OpenStax World History Volume 2, Section 8.2 \"The Mexican War of Independence\""
+      },
+      "themes": [
+        "liberation",
+        "martyrdom"
+      ],
+      "emphasis": 5,
+      "framing_notes": "Divergence-watch, US↔MX: Mexico's own telling (mx-grito-dolores, data/extracted/mx/mx-hm1-conquista-virreinato-independencia.json) centers the same date and the same 'father of independence' framing, but stresses Hidalgo's stated loyalty to Fernando VII as a nuance and treats internal/external causes (Enlightenment, Napoleon's invasion of Spain, colonial inequality) as more important than the hero himself. This US telling gives more weight to the army's social composition (55% Indigenous, 20% mixed-race, over a third of Mexico City's population) and to the violence at Guanajuato as the turning point that united elites against Hidalgo — a beat MX's own account does not dwell on. Both center Hidalgo's execution as the movement's founding martyrdom.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax)",
+        "publisher": "OpenStax / Rice University",
+        "year": 2020,
+        "url": "https://openstax.org/details/books/world-history-volume-2",
+        "kind": "commercial-textbook"
+      },
+      "status": "verified",
+      "alignment": {
+        "global_key": "mexican-independence-war"
+      }
+    },
+    {
+      "id": "us-wh-morelos-sentimientos-nacion-1813",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "José María Morelos and the Sentiments of the Nation, 1812–1815"
+      },
+      "date": {
+        "start": 1812,
+        "end": 1815,
+        "precision": "year",
+        "display": "1812–1815"
+      },
+      "location": [
+        "Chilpancingo",
+        "Southern Mexico"
+      ],
+      "actors": [
+        "José María Morelos y Pavón"
+      ],
+      "summary_as_taught": "After Hidalgo's death, José María Morelos y Pavón — a rural priest from a poor mestizo family, closer to Indigenous communities than Hidalgo had been — organized a disciplined insurrection of artisans and peasants and set out clearer goals: an end to slavery and the casta system, abolition of Indigenous tribute, and land reform. In 1813, at his movement's height, he convened a congress at Chilpancingo that declared Mexican independence and commissioned a constitution, guided by his own Sentiments of the Nation, which the textbook quotes directly: sovereignty flowing from the people through a national congress, powers divided among branches, laws applying equally to all, and slavery and caste distinctions abolished forever. Morelos could not, however, broaden his support beyond mestizo followers to moderate creoles, and royalist forces captured and executed him in December 1815, ending the war's first phase.",
+      "quote": {
+        "text": "Slavery is prohibited forever, as are the distinctions of caste, with all being equal and only vice and virtue distinguishing one American from the other.",
+        "locator": "OpenStax World History Volume 2, Section 8.2, \"In Their Own Words: Sentiments of the Nation\""
+      },
+      "themes": [
+        "liberation",
+        "popular-sovereignty",
+        "martyrdom"
+      ],
+      "emphasis": 5,
+      "framing_notes": "Divergence-watch, US↔MX: Mexico's own telling (mx-sentimientos-nacion, data/extracted/mx/mx-hm1-conquista-virreinato-independencia.json) quotes the identical Article 1 ('America is free and independent...') and likewise frames Morelos as 'the movement's lawgiver' and a second martyr; both books single out the same articles (popular sovereignty, division of powers, abolition of slavery and tribute, equality before the law). This US telling adds detail MX's own account compresses — Morelos's specifically mestizo and Indigenous support base, and his inability to win over moderate creoles, which the book credits as the reason his movement, unlike Iturbide's later one, failed to broaden its coalition.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax)",
+        "publisher": "OpenStax / Rice University",
+        "year": 2020,
+        "url": "https://openstax.org/details/books/world-history-volume-2",
+        "kind": "commercial-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-wh-mexican-independence-war-guerrero-civil-war-1815-1820",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "\"A Revolutionary Civil War\": Guerrero's Guerrilla War, 1815–1820"
+      },
+      "date": {
+        "start": 1815,
+        "end": 1820,
+        "precision": "year",
+        "display": "1815–1820"
+      },
+      "location": [
+        "New Spain",
+        "Southern Mexico"
+      ],
+      "actors": [
+        "Vicente Ramón Guerrero Saldaña"
+      ],
+      "summary_as_taught": "The book stresses that it was the viceroyalty's own government, not the Spanish Crown directly, that fought Hidalgo's and Morelos's rebellions, and that the royalist armies which crushed them were 95 percent Mexican-born, mostly creole and mixed-race — making this, in the textbook's own words, \"a revolutionary civil war\" with divided loyalties rather than a straightforward colony-versus-empire fight. After Morelos's execution, his follower Vicente Ramón Guerrero Saldaña — a casta whose own father had supported the Spanish Crown and whose uncle served in the Spanish militia — kept up guerrilla operations against Spanish authorities for several more years. By 1820 the Viceroyalty of New Spain was relatively calm, with the patriots not yet having won enough popular support, though the book notes Spain's grip on the colony had weakened considerably — and further rebellion was about to break out again because of events back in Spain.",
+      "quote": {
+        "text": "Mexico was experiencing a revolutionary civil war.",
+        "locator": "OpenStax World History Volume 2, Section 8.2 \"The Mexican War of Independence\""
+      },
+      "themes": [
+        "inner-war",
+        "liberation"
+      ],
+      "emphasis": 3,
+      "framing_notes": "The textbook uses this section to complicate a simple Spain-vs-Mexico story with its own explicit label, 'revolutionary civil war' — stressing that Mexicans fought Mexicans on both sides. Guerrero's divided family loyalties (a father loyal to Spain, a son leading the rebellion) are offered as a small, human illustration of that same fracture.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax)",
+        "publisher": "OpenStax / Rice University",
+        "year": 2020,
+        "url": "https://openstax.org/details/books/world-history-volume-2",
+        "kind": "commercial-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-wh-iturbide-plan-iguala-independence-1821-1824",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "Iturbide, the Plan de Iguala, and Mexican Independence, 1821–1824"
+      },
+      "date": {
+        "start": 1821,
+        "end": 1824,
+        "precision": "year",
+        "display": "1821–1824"
+      },
+      "location": [
+        "Mexico City",
+        "Iguala",
+        "Córdoba"
+      ],
+      "actors": [
+        "Agustín de Iturbide",
+        "Vicente Guerrero",
+        "Guadalupe Victoria"
+      ],
+      "summary_as_taught": "When Fernando VII was forced to reinstate Spain's liberal Cádiz Constitution in 1820, Mexico's conservative creole elite — landowners, officers, and church officials who stood to lose privileges under it — launched a second independence movement, this one aimed not at social equality (Hidalgo and Morelos's goal) but at creoles ruling Mexico for themselves. Royalist officer Agustín de Iturbide, who had fought against both Hidalgo and Morelos, struck a pragmatic alliance with Guerrero, and on February 24, 1821 proclaimed the Plan de Iguala, built on \"Three Guarantees\" — independence, the Catholic religion, and equality for all Mexican-born residents — and calling for a new Mexican monarchy. Iturbide entered Mexico City in triumph that September, on the 300th anniversary of the Aztec Empire's fall, and was crowned Emperor Agustín I in 1822; his reign collapsed within a year under fiscal strain and lack of popular support, and Mexico became a republic under the compromise Constitution of 1824. The book ends the arc with Iturbide's own fate: when he changed his mind and returned from exile, he was captured on arrival and shot by the new republic's troops.",
+      "quote": {
+        "text": "When Iturbide changed his mind and decided to return from exile, he was captured as soon as he arrived at the port and was shot by the new republican troops.",
+        "locator": "OpenStax World History Volume 2, Section 8.2 \"Iturbide and the Plan de Iguala\""
+      },
+      "themes": [
+        "state-building",
+        "liberation"
+      ],
+      "emphasis": 5,
+      "framing_notes": "The book draws a sharp line between Hidalgo/Morelos's egalitarian social program and Iturbide's elite-preserving nationalism, even though Iturbide is the one who actually secures independence — the achievement is framed as a compromise between conservative and liberal interests (the 'Three Guarantees,' the Constitution of 1824) rather than a vindication of either revolutionary priest's vision. Iturbide's own execution closes the chapter's independence arc on the same martyr-note struck by Hidalgo and Morelos, though the book does not use that word for him.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax)",
+        "publisher": "OpenStax / Rice University",
+        "year": 2020,
+        "url": "https://openstax.org/details/books/world-history-volume-2",
+        "kind": "commercial-textbook"
+      },
+      "status": "verified",
+      "alignment": {
+        "global_key": "mexican-independence-war"
+      }
+    }
+  ]
+}

@@ -1,0 +1,249 @@
+{
+  "_note": "Tier-3 audit: dual-jurisdiction merge of deepseek (CN-jurisdiction) draft + Haiku (US-jurisdiction) .dual draft. Both drafters converged on four events (Aksum/Ezana, Himyar, Kushan/Kanishka, Zenobia/Palmyra); deepseek additionally drafted a fifth event, pre-Islamic Arab tribes, that the Haiku draft omitted entirely — restored here on textbook weight, since section 10.4 ('The Margins of Empire') gives it a full named subsection setting up the following chapter's rise of Islam. Summaries and framing_notes are built from Haiku's fuller drafts (re-verified); quotes use deepseek's shorter, single-sentence selections, which stayed comfortably under the audit's 350-char ceiling where Haiku's longer multi-sentence quotes needed trimming anyway. Locators corrected to page estimates proportional to each quote's position in the 431-448 printed range. See CONSOLIDATION-LEDGER.md.",
+  "events": [
+    {
+      "id": "us-ezana-aksum-christianity",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "King Ezana and the Christianization of Aksum",
+        "local": ""
+      },
+      "date": {
+        "start": 340,
+        "precision": "year",
+        "display": "c. 340 CE (Ezana's reign)"
+      },
+      "location": [
+        "Aksum",
+        "Ethiopia",
+        "Eritrea",
+        "Red Sea"
+      ],
+      "actors": [
+        "King Ezana",
+        "Frumentius",
+        "Athanasius (Christian patriarch of Alexandria)",
+        "Beja and Nubian peoples"
+      ],
+      "summary_as_taught": "Aksum, a Red Sea trading power in what is now Ethiopia and Eritrea, underwent religious transformation in the mid-fourth century when King Ezana converted to Christianity through Frumentius — a Christian from Tyre who had entered Aksum as an enslaved man, was freed, and chose to stay and build the local church, later consecrated bishop by the patriarch of Alexandria. The chapter treats the conversion as inseparable from geopolitics: Frumentius's ordination by a foreign patriarch 'often strained relations with local rulers' by putting outside Christian powers in a position to influence Aksumite religious policy, and Ezana's conversion may have been, the chapter suggests, a means of aligning Aksum more closely with Rome. Christianity spread first through cities under Frumentius, then into the countryside via later Roman missionaries; because Alexandria's oversight was infrequent, Ethiopian Christianity developed distinct local characteristics rather than a purely imported form.",
+      "quote": {
+        "text": "King Ezana came to power in the mid-fourth century, and what we know about the Christianization of Aksum comes largely from his reign.",
+        "locator": "p. 432"
+      },
+      "themes": [
+        "reform"
+      ],
+      "themes_proposed": [
+        "royal-conversion"
+      ],
+      "emphasis": 4,
+      "framing_notes": "Frames Ezana's conversion partly as political calculation — alignment with Rome — rather than pure faith, and treats Ethiopian Christianity's later distinctiveness as a positive adaptation born of distance from Alexandria rather than a deviation to correct. Divergence-watch: Ethiopia's own textbooks (ET lane, et-ezana-conversion-nine-saints and et-christianity-introduction) teach the same conversion as straightforward royal will — 'the desire of the kings' — without this US chapter's political-alliance framing, and credit the later Nine Saints (unmentioned here) with actually carrying the faith to 'a large section of the population' and translating the Bible into Ge'ez; this US chapter also keeps the detail that Frumentius entered Aksum enslaved, a fact absent from the ET-lane summaries reviewed.",
+      "source": {
+        "title": "World History Volume 1 (OpenStax) (pp. 431-448)",
+        "publisher": "OpenStax, Rice University",
+        "year": 2023,
+        "grade": "college",
+        "url": "https://openstax.org/details/books/world-history-volume-1",
+        "kind": "commercial-textbook"
+      },
+      "status": "verified",
+      "alignment": {
+        "global_key": "aksum-christianization"
+      }
+    },
+    {
+      "id": "us-himyar-religious-conflict",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "Himyar Kingdom: Religious Transformation and Persecution of Christians",
+        "local": ""
+      },
+      "date": {
+        "start": 390,
+        "end": 522,
+        "precision": "year",
+        "display": "c. 390 CE (Abu Karib As'ad conversion) – 522 CE (Dhu Nuwas persecution)"
+      },
+      "location": [
+        "Himyar",
+        "Southern Arabia",
+        "Yemen",
+        "Najran",
+        "Zafar"
+      ],
+      "actors": [
+        "King Abu Karib As'ad",
+        "King Dhu Nuwas",
+        "Christian population",
+        "Jewish population"
+      ],
+      "summary_as_taught": "Himyar unified southern Arabia's Red Sea trade for the first time under a single government, then underwent its own religious transformation when King Abu Karib As'ad converted to Judaism around 390 CE, a choice the chapter notes some scholars read as political — creating a Jewish state once Byzantine Christian control made one impossible in Palestine itself. Judaism spread first among the elite; churches nonetheless rose in Himyarite cities in the following century, and the kingdom responded to what it saw as Christian interference with violence, trying and executing Christian missionaries and merchants. That violence escalated sharply under King Dhu Nuwas, whose 522 campaign killed priests, burned churches, and culminated in the mass execution of Christians at Najran — a massacre severe enough to draw Christian Aksum across the Red Sea in retaliatory conquest.",
+      "quote": {
+        "text": "In 522, King Dhu Nuwas began to conduct a military campaign against any Ethiopians or Christian sympathizers in the kingdom.",
+        "locator": "p. 436"
+      },
+      "themes": [],
+      "themes_proposed": [
+        "state-sponsored-religious-violence"
+      ],
+      "emphasis": 4,
+      "framing_notes": "Distinguishes an earlier phase of pragmatic religious politics ('political rather than religious motivations spurred much of this violence') from Dhu Nuwas's later ideological escalation, rather than treating all the persecution as continuous. The Najran massacre is the direct trigger the chapter gives, later in this same section, for King Kaleb of Aksum's retaliatory conquest of Himyar in the 520s — the two kingdoms' religious violence read here as directly causal, not parallel.",
+      "source": {
+        "title": "World History Volume 1 (OpenStax) (pp. 431-448)",
+        "publisher": "OpenStax, Rice University",
+        "year": 2023,
+        "grade": "college",
+        "url": "https://openstax.org/details/books/world-history-volume-1",
+        "kind": "commercial-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-kanishka-kushan-empire",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "Emperor Kanishka and the Kushan Empire: Silk Roads Crossroads and Buddhist Patronage",
+        "local": ""
+      },
+      "date": {
+        "start": 127,
+        "end": 150,
+        "precision": "year",
+        "display": "c. mid-2nd century CE (Kanishka's reign, dates uncertain)"
+      },
+      "location": [
+        "Kushan Empire",
+        "Gandhara",
+        "Central Asia",
+        "China",
+        "India"
+      ],
+      "actors": [
+        "Emperor Kanishka",
+        "Kushan rulers",
+        "Buddhist monks and scholars",
+        "Lokaksema"
+      ],
+      "summary_as_taught": "Arising from the Yuezhi's unification of nomadic tribes, the Kushan Empire stretched at its height from Uzbekistan to northern India, with its Gandhara region producing a hybrid artistic style — Buddhist subjects rendered in Greco-Roman form — reflecting a population claiming descent from Macedonian Greeks, Parthians, and Indian peoples alike. The chapter reads Kushan coinage bearing both Zoroastrian fire altars and Buddhist imagery as evidence of a deliberate policy of religious accommodation, though it notes Buddhism received particular royal favor: Kanishka convened the Fourth Buddhist Council, sponsored the translation of Buddhist texts into Sanskrit, and Kushan artisans produced the first known images of the Buddha in human form. The monk Lokaksema's translation work at the Han court in the 180s CE is presented as the mechanism by which this Silk Roads crossroads carried Buddhism onward into China, spreading 'both intentionally and organically.'",
+      "quote": {
+        "text": "Under the control of the emperor Kanishka, who ruled the empire during the mid-second century CE (the exact dates are uncertain), the Kushan Empire reached its greatest extent and cultural influence.",
+        "locator": "p. 441"
+      },
+      "themes": [
+        "tolerance",
+        "knowledge-quest"
+      ],
+      "themes_proposed": [
+        "multicultural-empire"
+      ],
+      "emphasis": 4,
+      "framing_notes": "Frames Kushan as a deliberately pluralist state rather than a culturally uniform one — Greco-Roman art on Buddhist subjects, Zoroastrian and Buddhist symbols on the same coinage — and credits both royal policy (Kanishka's councils and translations) and organic trade-route diffusion for Buddhism's spread to China, treating the two as complementary rather than competing explanations.",
+      "source": {
+        "title": "World History Volume 1 (OpenStax) (pp. 431-448)",
+        "publisher": "OpenStax, Rice University",
+        "year": 2023,
+        "grade": "college",
+        "url": "https://openstax.org/details/books/world-history-volume-1",
+        "kind": "commercial-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-zenobia-palmyra",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "Queen Zenobia of Palmyra: Trading City and Brief Imperial Ascent",
+        "local": ""
+      },
+      "date": {
+        "start": 267,
+        "end": 272,
+        "precision": "year",
+        "display": "267–272 CE (Zenobia's reign)"
+      },
+      "location": [
+        "Palmyra",
+        "Syria",
+        "Anatolia",
+        "Egypt"
+      ],
+      "actors": [
+        "Queen Zenobia",
+        "Septimius Odaenathus",
+        "Roman emperor Aurelian",
+        "Sasanian Empire"
+      ],
+      "summary_as_taught": "Palmyra grew wealthy as a semi-autonomous Roman trading city astride the Silk Roads and Persian Gulf routes, its fortunes rising further once Trajan's annexation of the rival Nabataean Kingdom removed its trade competition. When Palmyra's leader Septimius Odaenathus was assassinated in 267 while fighting as a Roman ally, his widow Zenobia took power as regent and, within two years, declared herself empress and broke from Rome outright — expanding her kingdom into Anatolia and Egypt while the empire was consumed by the Crisis of the Third Century. Her independence lasted barely three years: Emperor Aurelian conquered Palmyra in 272 and took her captive, and the chapter notes that popular legend, though sources disagree on her actual fate, remembers her led through Rome in gold chains — the wealth she had built now the visible measure of her downfall.",
+      "quote": {
+        "text": "In 269, Zenobia broke off ties with the Roman state and expanded the borders of her kingdom, first taking Anatolia and then Egypt.",
+        "locator": "p. 446"
+      },
+      "themes": [
+        "women-rising"
+      ],
+      "themes_proposed": [
+        "female-regency-to-empire"
+      ],
+      "emphasis": 3,
+      "framing_notes": "Presents Zenobia sympathetically but not uncritically — her ambition read as shrewd exploitation of Rome's internal crisis, her defeat as a matter of being ultimately outmatched by Roman power rather than a moral failing. The chapter is careful to flag that 'sources differ on her ultimate fate,' modeling source skepticism around the popular gold-chains anecdote rather than presenting it as settled fact.",
+      "source": {
+        "title": "World History Volume 1 (OpenStax) (pp. 431-448)",
+        "publisher": "OpenStax, Rice University",
+        "year": 2023,
+        "grade": "college",
+        "url": "https://openstax.org/details/books/world-history-volume-1",
+        "kind": "commercial-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-pre-islamic-arab-tribes",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "Pre-Islamic Arab Tribes and the Roots of Arabic Culture",
+        "local": ""
+      },
+      "date": {
+        "start": -1000,
+        "end": 600,
+        "precision": "era",
+        "display": "c. 1000 BCE – 600 CE"
+      },
+      "location": [
+        "Arabian Peninsula"
+      ],
+      "actors": [
+        "Bedouin tribes",
+        "Ghassanids",
+        "Lakhmids"
+      ],
+      "summary_as_taught": "Nomadic Bedouin tribes — patriarchal, patrilineal, tightly bound by kinship and wary of outsiders — had survived Arabia's harsh environment through pastoral herding since at least the early first millennium BCE. By Late Antiquity many Arab tribes had become clients of the two great empires: the Lakhmids allied with the Sasanians, the Ghassanids with the Byzantines, functioning as a buffer between them and clashing with each other in the process. The chapter closes this section by cataloguing pre-Islamic Arabia's religious diversity — polytheism, Judaism, Christianity, and Zoroastrianism all present, with the Kaaba in Mecca already a pilgrimage site 'perhaps setting the stage' for Islamic practice — and credits the Ghassanids with helping forge a shared Arab identity through kinship organization, a growing oral poetic tradition, and a language that would become Arabic, just as Arabic script itself was coming into wider written use by the sixth century.",
+      "quote": {
+        "text": "The composition of poetry was a major feature of pre-Islamic culture and formed part of an oral tradition that passed poems from generation to generation.",
+        "locator": "p. 448"
+      },
+      "themes": [
+        "word-power"
+      ],
+      "themes_proposed": [
+        "tribal-identity"
+      ],
+      "emphasis": 3,
+      "framing_notes": "Explicitly a scene-setting chapter close for the rise of Islam in the following chapter — the Kaaba's pre-Islamic pilgrimage status and the client-kingdom rivalry of Ghassanids and Lakhmids are framed as the raw material Islam would later draw on and transform, not as self-contained history. Restored by the auditor: the Haiku (US-jurisdiction) draft omitted this event entirely despite section 10.4 giving it its own named subsection ('The Arab Tribes') with real narrative weight; the deepseek (CN-jurisdiction) draft surfaced it independently and its coverage is preserved here.",
+      "source": {
+        "title": "World History Volume 1 (OpenStax) (pp. 431-448)",
+        "publisher": "OpenStax, Rice University",
+        "year": 2023,
+        "grade": "college",
+        "url": "https://openstax.org/details/books/world-history-volume-1",
+        "kind": "commercial-textbook"
+      },
+      "status": "verified"
+    }
+  ]
+}

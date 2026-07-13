@@ -1,0 +1,342 @@
+{
+ "_note": "US World History Volume 1, Chapter 10 Part 1: Empires of Faith — sections 10.1 The Eastward Shift, 10.2 The Byzantine Empire and Persia (pp. 411-430). Single-jurisdiction (US-only, deepseek-only draft) — no CN cross-draft exists for this unit; deepseek died mid-run before a second jurisdiction could be drafted. Tier-3 audit 2026-07-13: the original 5-event draft covered only Roman/Byzantine material (Constantine, Constantinople, Nicaea, the 410 sack, Justinian) and left section 10.2's entire Persia half — 'From Parthian to Sasanian Persia' and 'The Last Great Empires of Antiquity', roughly half of that section's own text — completely unrepresented. Restored with two new events (Sasanian founding/Shapur I's capture of Valerian; the Byzantine-Sasanian wars). Also restored the murder of Hypatia (415), a distinct, moving narrative moment in 10.1's 'Rule of Roman Christianity' subsection the draft skipped entirely. All 8 events carry a verbatim quote (the draft had none). Locators are page estimates proportional to each quote's line position in the source .txt — this born-digital chapter carries no inline page markers, only the provenance header's printed-page range (411-430).",
+ "events": [
+  {
+   "id": "us-constantine-conversion-312",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "Constantine's Conversion at the Milvian Bridge"
+   },
+   "date": {
+    "start": 312,
+    "precision": "year",
+    "display": "312 CE"
+   },
+   "location": [
+    "Rome, Italy"
+   ],
+   "actors": [
+    "Constantine the Great",
+    "Maxentius",
+    "Eusebius of Caesarea"
+   ],
+   "summary_as_taught": "The textbook tells Constantine's decisive victory over Maxentius at the Milvian Bridge (312) through his official biographer Eusebius's account of a vision commanding 'By this sign, conquer' — but immediately flags that Constantine's true motives are disputed among historians, not settled fact. It stresses that even after his professed conversion, Constantine sent out 'a carefully balanced message aimed to please Christians and traditional polytheists alike,' pointing to the deliberately ambiguous inscription on his own triumphal arch in Rome. The chapter treats this caution, not triumphant certainty, as the real story: Constantine's Christianity opened the door to imperial patronage — the 313 Edict of Milan — without yet making the empire officially Christian.",
+   "quote": {
+    "text": "By this sign, conquer.",
+    "locator": "Chapter 10, Section 10.1 (Constantinople and the Roman East), p. 414"
+   },
+   "themes": [
+    "critical-eye"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter treats Constantine's motives as an open question rather than settled fact — it explicitly calls the vision's meaning 'disputed' and stresses his 'carefully balanced message' to both faiths, illustrated by the deliberately ambiguous inscription on the Arch of Constantine. Divergence-watch: Greece's own world-history course (gr-constantine-christianity, in gr-a-lyk-kef7-late-antiquity) tells this same 312-330 arc as one continuous event and goes further, quoting two modern historians against each other on whether the conversion was conviction or statecraft — the identical open question, framed even more explicitly as historiographical debate. Egypt's textbook (eg-christian-persecution-martyrs, in eg-g10-u4-greece-rome-b) tells the same 313 Edict of Milan from the opposite vantage — as relief granted to an Egyptian Christian community that had just endured Diocletian's 'Era of Martyrs,' a persecution still marked by the living Coptic calendar. Where the US book centers the emperor's own calculation, Egypt centers the persecuted community's memory.",
+   "source": {
+    "title": "World History Volume 1 (OpenStax) (pp. 411-430)",
+    "publisher": "OpenStax / Rice University",
+    "year": 2023,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-1",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-constantinople-founded-330",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "Founding of Constantinople"
+   },
+   "date": {
+    "start": 330,
+    "precision": "year",
+    "display": "330 CE"
+   },
+   "location": [
+    "Constantinople (modern Istanbul, Turkey)"
+   ],
+   "actors": [
+    "Constantine the Great"
+   ],
+   "summary_as_taught": "The textbook frames Constantine's 330 refounding of Byzantium as Constantinople less as a practical relocation than as a deliberate act of self-legitimation: he collected artworks from across the empire — the Serpent Column from Delphi, an Augustan victory monument from Nicopolis, an Egyptian obelisk — to dress the new capital as both heir and culmination of Roman history. Though 'not initially intended to replace Rome,' the city's location on the eastern frontier gave it strategic access to trade routes and the sites of the empire's most active military campaigns, and its founding is presented as the moment the empire's center of gravity permanently shifted east.",
+   "quote": {
+    "text": "These represented Constantine’s attempt to mark the city as both the continuation and culmination of Roman history to that point, giving legitimacy to Constantinople and to his reign.",
+    "locator": "Chapter 10, Section 10.1 (Constantinople: The “New Rome”?), p. 415"
+   },
+   "themes": [
+    "builders"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Stresses appropriation and legitimation over mere relocation: the chapter frames Constantine's imported monuments as a deliberate claim that the new capital was Rome's 'continuation and culmination,' not its replacement — a distinction the book makes explicit rather than assuming. Divergence-watch: Greece's own course (gr-constantine-christianity, in gr-a-lyk-kef7-late-antiquity) treats this same 330 founding as the literal starting point of Byzantine history itself — 'the independence of Constantinople alone' is said to have determined the empire's eleven-century existence — a far higher-stakes framing than the US book's more incidental 'eastward shift' emphasis.",
+   "source": {
+    "title": "World History Volume 1 (OpenStax) (pp. 411-430)",
+    "publisher": "OpenStax / Rice University",
+    "year": 2023,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-1",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-council-nicaea-325",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "The Council of Nicaea (325 CE)"
+   },
+   "date": {
+    "start": 325,
+    "precision": "year",
+    "display": "325 CE"
+   },
+   "location": [
+    "Nicaea (modern İznik, Turkey)"
+   ],
+   "actors": [
+    "Constantine the Great",
+    "Arius",
+    "bishops of the Christian Church"
+   ],
+   "summary_as_taught": "The textbook presents the Council of Nicaea (325) as Constantine's first use of an ecumenical council — bishops gathered from across the Roman East and West — to settle a doctrinal dispute by imperial convening rather than leaving it to the church alone. Rejecting the Arian view that Jesus was 'created... but had a beginning,' the council adopted the Nicene Creed declaring him 'begotten, not made' and 'consubstantial' with God. The chapter frames this as the template for how later emperors kept trying to control Christian orthodoxy through councils and law, even as bishops periodically contested that authority.",
+   "quote": {
+    "text": "They adopted the Nicene Creed, a statement of dogma that declared Jesus was “begotten, not made” and was “consubstantial” with God, expressly embracing his divinity.",
+    "locator": "Chapter 10, Section 10.1 (The Rule of Roman Christianity), p. 417"
+   },
+   "themes": [
+    "state-building"
+   ],
+   "emphasis": 3,
+   "framing_notes": "Frames the council chiefly as a display of imperial reach into doctrine rather than as theology taught for its own sake: Constantine 'convened' it, and the chapter's throughline is that 'emperors sometimes used [councils] to exercise control over church-related matters,' with bishops 'sometimes' contesting that role. The Arian dispute and the Creed's exact wording are given briefly, in service of that institutional point.",
+   "source": {
+    "title": "World History Volume 1 (OpenStax) (pp. 411-430)",
+    "publisher": "OpenStax / Rice University",
+    "year": 2023,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-1",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-hypatia-alexandria-415",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "The Murder of Hypatia in Alexandria"
+   },
+   "date": {
+    "start": 415,
+    "precision": "year",
+    "display": "415 CE"
+   },
+   "location": [
+    "Alexandria, Egypt"
+   ],
+   "actors": [
+    "Hypatia",
+    "Bishop Cyril of Alexandria"
+   ],
+   "summary_as_taught": "The textbook presents Hypatia's murder as proof that a bishop could wield violent, extralegal power even under a Christian government meant to keep order. Hypatia was a respected Alexandrian teacher of mathematics and philosophy with a wide circle of both Christian and pagan friends, but Bishop Cyril saw her influence as a political threat; he was able to convince the city's Christian population to attack and kill her, an act that secured his own authority. The chapter sets this violence against its own note that elite pagans and Christians could otherwise 'debate religion together' as intellectual peers, sharpening the contrast between elite civility and mob violence enabled from above.",
+   "quote": {
+    "text": "Hypatia’s teaching of mathematics and philosophy was viewed as a threat to the Christian order in the city, which ultimately led to her demise.",
+    "locator": "Chapter 10, Section 10.1 (The Rule of Roman Christianity), p. 419"
+   },
+   "themes": [
+    "knowledge-quest"
+   ],
+   "themes_proposed": [
+    "intellectual-persecution"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Told as a case study in how bishops could wield violence outside formal law, not as tragedy centered on Hypatia herself: the chapter's verdict is causal and unsentimental — the killing 'secured' Cyril's own position — rather than eulogy for the victim. It follows directly after a note that pagan intellectuals like Libanius and Symmachus could hold public office and debate philosophy amicably with Christian counterparts, so the murder reads as a departure from that norm rather than its logical extension. The same murder is taught again in this book's chapter 15 (us-hypatia-murder, us-wh1-15-pt1) in graphic physical detail as a signal event of Christian persecution of pagans in Roman North Africa — there Bishop Cyril goes unnamed and the mob is the actor; here Cyril's political calculation is the story and the violence itself goes undetailed. Kept as separate events per the genuinely-different-content precedent (institutional-power analysis vs. persecution narrative).",
+   "source": {
+    "title": "World History Volume 1 (OpenStax) (pp. 411-430)",
+    "publisher": "OpenStax / Rice University",
+    "year": 2023,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-1",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-sack-rome-410",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "The Sack of Rome by the Visigoths (410 CE)"
+   },
+   "date": {
+    "start": 410,
+    "precision": "year",
+    "display": "410 CE"
+   },
+   "location": [
+    "Rome, Italy"
+   ],
+   "actors": [
+    "Alaric",
+    "Stilicho",
+    "Honorius"
+   ],
+   "summary_as_taught": "The textbook narrates Alaric's three-day sack of Rome in 410 as the culmination of Roman mismanagement of the Visigoths — the execution of the general Stilicho, who had urged paying and pacifying them, removed the one figure holding the peace together. Yet the chapter is careful to correct the popular image of catastrophe: the sack 'produced little physical damage' and mainly 'damaged the prestige of the grand old city' by plundering its wealth rather than destroying it. This measured framing continues immediately afterward in a 'Dueling Voices' feature pitting Gibbon's 1776 verdict of inevitable moral decline against two modern historians who each question what 'the fall of Rome' even means — teaching the sack as the opening move of a live historiographical argument, not a settled catastrophe.",
+   "quote": {
+    "text": "Remembered as a seminal moment in the empire’s decline, this “sacking” of the city of Rome itself produced little physical damage but plundered a good deal of the city’s wealth and further damaged the prestige of the grand old city.",
+    "locator": "Chapter 10, Section 10.1 (The Fall of the Roman West), p. 420"
+   },
+   "themes": [
+    "critical-eye"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Deliberately undercuts the popular 'Rome burned' image with a corrective ('little physical damage... damaged the prestige') rather than dramatizing the sack, and the very next subsection ('The End of Rome') turns this correction into an explicit historiography lesson, printing Gibbon (1776), Peter Brown (1971), and Clifford Ando (2008) side by side so students see the 'fall of Rome' as contested interpretation rather than settled fact.",
+   "source": {
+    "title": "World History Volume 1 (OpenStax) (pp. 411-430)",
+    "publisher": "OpenStax / Rice University",
+    "year": 2023,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-1",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-justinian-hagia-sophia",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "Justinian's Building Program: Hagia Sophia and Legal Codification"
+   },
+   "date": {
+    "start": 527,
+    "end": 565,
+    "precision": "era",
+    "display": "527–565 CE"
+   },
+   "location": [
+    "Constantinople (modern Istanbul, Turkey)"
+   ],
+   "actors": [
+    "Justinian I",
+    "Theodora",
+    "Belisarius",
+    "Procopius"
+   ],
+   "summary_as_taught": "The textbook presents Justinian's reign (527-565) as Byzantium's high-water mark of Roman-Christian synthesis: he built the Hagia Sophia, 'certainly the most impressive' of his churches, and commissioned the Code of Justinian to unify centuries of imperial law, preserving it in Latin even as Greek had become the empire's working language, to keep the link to Rome's past. His general Belisarius reconquered Vandal North Africa and Ostrogothic Italy, restoring Byzantine rule to Rome itself by 536. But the chapter deliberately undercuts this achievement narrative with Procopius's Anecdota ('Secret History'), a scandalous, likely-unpublished exposé that recast Justinian and his empress Theodora — elsewhere honored in mosaic as a pious benefactor — as 'conniving, deceitful rulers,' reducing Theodora to a courtesan of disgraceful origin. The textbook treats this hostile source not as fact but as evidence of how disillusioned contemporaries could see the same reign.",
+   "quote": {
+    "text": "she joined the women of the stage and straightway became a courtesan, of the sort whom men of ancient times used to call ‘infantry.’",
+    "locator": "Chapter 10, Section 10.2 (Procopius and the Portrayal of Theodora, “In Their Own Words”), p. 426"
+   },
+   "themes": [
+    "builders",
+    "golden-age",
+    "rule-of-law"
+   ],
+   "emphasis": 5,
+   "framing_notes": "Balances imperial achievement against a hostile primary source rather than presenting one master narrative: the building/legal/military record is given first and at length, then the chapter quotes Procopius's Anecdota at length as its counterweight, explicitly noting the work's 'clearly embellished' content and 'critical viewpoint.' Divergence-watch: Greece's own course (gr-justinian-reconquest and siblings, in gr-a-lyk-kef7-justinian-asia) covers the identical reign — Hagia Sophia as 'the pride of Christian architecture,' the Corpus Juris Civilis, Belisarius's campaigns — but from the winning side's own textbook, using Belisarius's real letter of desperation from Italy (no soldiers, no money) rather than Theodora's scandal as its primary-source counterweight; both books, independently, choose a primary source that complicates triumph rather than celebrating it.",
+   "source": {
+    "title": "World History Volume 1 (OpenStax) (pp. 411-430)",
+    "publisher": "OpenStax / Rice University",
+    "year": 2023,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-1",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-sasanian-empire-founding",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "The Rise of Sasanian Persia and Shapur I's Capture of Valerian"
+   },
+   "date": {
+    "start": 224,
+    "end": 260,
+    "precision": "era",
+    "display": "224–260 CE (Ardashir I to Shapur I)"
+   },
+   "location": [
+    "Ctesiphon",
+    "Sasanian Persia (modern Iran)"
+   ],
+   "actors": [
+    "Ardashir I",
+    "Shapur I",
+    "Valerian (Roman emperor, captured)"
+   ],
+   "summary_as_taught": "The textbook introduces the Sasanians less as Persia's own story than as Rome's most formidable eastern rival: founded in 224 by Ardashir after the Parthians' long decline, the dynasty is presented chiefly through its wars against Rome, climaxing in Shapur I's capture of the emperor Valerian in 260 — the very image the chapter opens on. The 'King of Kings' ruled a centralized state where local officials answered directly to him, unlike the looser Parthian system of semiautonomous satrapies, and Ardashir made Zoroastrianism the state religion to bind subjects' loyalty to crown and faith together. The book also credits the empire's position astride the Silk Roads, between Rome and China, as the source of its trading wealth.",
+   "quote": {
+    "text": "On the right, King Shapur I looks down from his horse at the kneeling Valerian, the first Roman emperor ever taken captive in battle.",
+    "locator": "Chapter 10 opener, Figure 10.1 caption, p. 411 (the episode is retold in Section 10.2, ‘From Parthian to Sasanian Persia’)"
+   },
+   "themes": [
+    "state-building"
+   ],
+   "emphasis": 4,
+   "alignment": {
+    "also": [
+     "silk-road"
+    ]
+   },
+   "framing_notes": "Introduces the Sasanians almost entirely through their standing as Rome's rival, not through their own internal history: the dynasty's founding gets a single sentence, while the wars against Rome carry the narrative weight, and the chapter's own cover image (Figure 10.1) is this same victory. Zoroastrianism is described analytically as a loyalty-binding state religion rather than as lived faith. Divergence-watch: Iran's own textbook (ir-tarikh1-ashkanian-sasanian-keshvardari, e.g. ir-sassanian-administration) teaches this same dynasty as its own national story — a centralized bureaucracy, a scribal class the Shahnameh calls 'the bond of my soul,' a purpose-built army and navy — with Rome appearing only as one rival among several, not the organizing lens the US book uses.",
+   "source": {
+    "title": "World History Volume 1 (OpenStax) (pp. 411-430)",
+    "publisher": "OpenStax / Rice University",
+    "year": 2023,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-1",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-byzantine-sasanian-wars",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "The Last Great Empires of Antiquity: Byzantium and Persia at War"
+   },
+   "date": {
+    "start": 532,
+    "end": 628,
+    "precision": "era",
+    "display": "532–628 CE"
+   },
+   "location": [
+    "Constantinople",
+    "Ctesiphon",
+    "Armenia",
+    "Syria"
+   ],
+   "actors": [
+    "Khosrow I",
+    "Khosrow II",
+    "Justinian I",
+    "Maurice (Byzantine emperor)"
+   ],
+   "summary_as_taught": "By the sixth and seventh centuries, the textbook frames Byzantium and Sasanian Persia as the 'last great empires of antiquity,' locked in the ancient world's longest sustained rivalry even as both courts traded gifts and hosted each other's embassies between wars. Khosrow I broke a hard-won 532 peace to seize Byzantine Armenia and Syria while Justinian was preoccupied reconquering Italy; his successor Khosrow II pushed further, using the murder of his former patron Emperor Maurice as a pretext to occupy Palestine, Egypt, and Libya by 619, before a Byzantine counterattack recovered every lost province and toppled him in 628. The book stresses that despite the warfare, the two courts recognized each other as legitimate rival sovereigns using nearly identical tools of legitimacy — capital cities as power centers, claims to a glorious past, art as propaganda — and that both empires used smaller neighboring states as proxies.",
+   "quote": {
+    "text": "They each recognized the other’s legitimacy as a rival state, even as they vied for universal power.",
+    "locator": "Chapter 10, Section 10.2 (The Last Great Empires of Antiquity), p. 430"
+   },
+   "themes": [],
+   "themes_proposed": [
+    "rival-recognition"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Closes the chapter without a clear victor: both empires are shown exhausting each other through 'seemingly perpetual war' while simultaneously legitimizing one another through shared diplomatic ritual, an even-handed frame that avoids casting either side as naturally dominant, and the chapter ends by naming both powers' 'geographic might' as dwindling together — setting up the disruptions of the following chapter. Divergence-watch: Iran's own textbook (ir-sasanian-fall, in ir-tarikh1-ashkanian-sasanian-keshvardari) narrates Khosrow II's downfall not as a battlefield defeat by Byzantium but as self-inflicted collapse — his own son had him overthrown and killed, and the ensuing chaos (ten rulers in four years) is framed as the true cause of Sasanian ruin, with the subsequent Arab conquest explained analytically rather than mourned. The US book, by contrast, frames Khosrow II's 628 deposition as the closing act of a two-power rivalry with Byzantium.",
+   "source": {
+    "title": "World History Volume 1 (OpenStax) (pp. 411-430)",
+    "publisher": "OpenStax / Rice University",
+    "year": 2023,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-1",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  }
+ ]
+}

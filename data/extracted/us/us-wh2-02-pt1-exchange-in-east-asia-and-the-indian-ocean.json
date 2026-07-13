@@ -1,0 +1,396 @@
+{
+  "_note": "US WORLD HISTORY VOLUME 2, CHAPTER 2 PART 1: Exchange in East Asia and the Indian Ocean — audited and promoted via full dual-jurisdiction diff (deepseek CN-jurisdiction draft + Haiku US-jurisdiction draft), merged best-of-both, plus 2 section-weighted restorations (Aurangzeb's religious-revival policies with the sati/Bahina Bai primary source, and the Henry-the-Navigator-through-East-India-companies arc of 'European Colonialism') that neither drafter surfaced. Tier-3 audit 2026-07-13.",
+  "events": [
+    {
+      "id": "us-babur-mughal-founding",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "Babur and the Founding of the Mughal Empire, 1494–1530"
+      },
+      "date": {
+        "start": 1494,
+        "end": 1530,
+        "precision": "year",
+        "display": "1494–1530 (Delhi conquest 1526)"
+      },
+      "location": [
+        "Fergana",
+        "Central Asia",
+        "Kabul",
+        "Delhi",
+        "India"
+      ],
+      "actors": [
+        "Zahir al-Din Muhammad Babur",
+        "Delhi Sultanate",
+        "Timur (ancestor)",
+        "Chinggis Khan (ancestor)"
+      ],
+      "summary_as_taught": "Babur, descended from Timur through his father and from Chinggis Khan through his mother, became ruler of the small central Asian state of Fergana at age eleven in 1494 and set himself the task of reclaiming his ancestor Timur's lost domains. In 1504 he conquered Kabul with only family and two hundred fighting men, and in 1526, using Persian-taught artillery tactics, he defeated the much larger army of the Delhi Sultanate to found the Mughal Empire. Despite ruling India, Babur never adopted its culture: he described its people as lacking 'both personal beauty and manners,' built Persian-style gardens to recreate a taste of home, maintained a post road to Kabul, and — honoring his own wish — was ultimately buried there rather than in Agra.",
+      "quote": {
+        "text": "He described the people of India as lacking both personal beauty and manners.",
+        "translation_en": null,
+        "locator": "p. 36"
+      },
+      "themes": [
+        "exploration",
+        "state-building"
+      ],
+      "emphasis": 4,
+      "framing_notes": "The US textbook presents Babur as a conqueror who prized India's wealth while holding its people and culture in open contempt — a founding figure whose own empire he never considered fully home. The 200-man crossing of the Hindu Kush to seize Kabul is told as a bold, almost reckless gamble, in keeping with the chapter's broader interest in individual daring alongside institutional history.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax) (pp. 33-49)",
+        "publisher": "OpenStax / Rice University",
+        "year": null,
+        "grade": "High School",
+        "url": "https://openstax.org/details/books/world-history-volume-2",
+        "kind": "commercial-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-akbar-mughal-tolerance",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "Akbar's Reign, Religious Tolerance, and Administrative Reform, 1556–1605"
+      },
+      "date": {
+        "start": 1556,
+        "end": 1605,
+        "precision": "year",
+        "display": "1556–1605"
+      },
+      "location": [
+        "Mughal Empire",
+        "India",
+        "Northern India",
+        "Agra"
+      ],
+      "actors": [
+        "Akbar",
+        "Hindu and Muslim nobles",
+        "Portuguese Jesuits",
+        "Mansabdars",
+        "Din-i Ilahi adherents"
+      ],
+      "summary_as_taught": "Illiterate, possibly from severe dyslexia, Akbar nonetheless became the greatest Mughal emperor by embracing India rather than holding it at arm's length as his father and grandfather had: he incorporated Hindus and Muslims alike into his administration, abolished the jizya tax on non-Muslims in 1568, funded new Hindu temples, and let sharia and Hindu law each govern their own communities. He rebuilt the bureaucracy around mansabdars — civil servants promoted on merit, assigned tax-revenue land that reverted to the emperor at death — and hosted interfaith religious debates that eventually included Jesuits, before abandoning organized religion altogether for his own syncretic cult, Din-i Ilahi, whose adherents held him to be an agent of God bound to tolerate every faith. The chapter credits his reign with real prosperity — trade, a library in many languages, new schools for both Hindus and Muslims — but also notes a cost beneath the tolerance: Akbar introduced the harem to India, and efforts to remove royal women from public life caused their names to disappear from the official record even as some, informally, wielded real influence.",
+      "quote": {
+        "text": "In 1568, he abolished the jizya, a tax imposed on non-Muslims. He allowed new Hindu temples to be built, which had previously been prohibited, and provided several of them with money to support their activities.",
+        "translation_en": null,
+        "locator": "p. 36"
+      },
+      "themes": [
+        "tolerance",
+        "state-building",
+        "golden-age"
+      ],
+      "emphasis": 5,
+      "framing_notes": "The US textbook frames Akbar as an exemplary tolerant ruler whose pluralism and merit-based bureaucracy underwrote real prosperity, but it does not let the tolerance narrative go uncomplicated — the harem and the erasure of women's names from the record sit inside the same reign as the interfaith debate hall. Divergence-watch: India's own NCERT textbook (data/extracted/in/lehs204.json, in-ain-i-akbari-empire-of-records) teaches the SAME Mughal administrative apparatus this event describes — land-revenue assessment, provincial record-keeping — through the Ain-i Akbari itself, and pointedly teaches students to read that source critically as 'a view of society from its apex' that assumed any revolt against Akbar was predestined to fail; this US telling stays at the level of institutional achievement (the mansabdar system, tolerance) without that source-critical layer.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax) (pp. 33-49)",
+        "publisher": "OpenStax / Rice University",
+        "year": null,
+        "grade": "High School",
+        "url": "https://openstax.org/details/books/world-history-volume-2",
+        "kind": "commercial-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-taj-mahal-shah-jahan",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "Shah Jahan: The Taj Mahal, the Peacock Throne, and the Red Fort"
+      },
+      "date": {
+        "start": 1628,
+        "end": 1648,
+        "precision": "year",
+        "display": "1628–1648 (Taj Mahal built 1631)"
+      },
+      "location": [
+        "Agra",
+        "Delhi",
+        "India"
+      ],
+      "actors": [
+        "Shah Jahan",
+        "Mumtaz Mahal",
+        "Mughal architects and artisans"
+      ],
+      "summary_as_taught": "Shah Jahan, who took the throne in 1628, commissioned the gold-and-gemstone Peacock Throne and, in 1631, the Taj Mahal — a white marble tomb in Agra for his favorite wife Mumtaz Mahal, who had died the previous year delivering their fourteenth child. The chapter calls the Taj Mahal 'an exemplary work of Persianate architecture' that 'perfectly reflects the hybridized Indo-Islamic culture of the Mughal dynasty,' embellished with semiprecious stones and Quranic verses Shah Jahan chose himself. In 1648 he moved the capital from Agra to Delhi and built the Red Fort, a red sandstone complex of marble-and-stucco palaces supplied by canals and Persian water wheels — building projects that, the chapter notes, beautified both cities while draining the treasury and raising the tax burden on India's peasants.",
+      "quote": {
+        "text": "The tomb, in the city of Agra, perfectly reflects the hybridized Indo-Islamic culture of the Mughal dynasty and is considered an exemplary work of Persianate architecture. It is embellished with semiprecious stones and bears verses in elegant calligraphy, chosen from the Quran by Shah Jahan himself.",
+        "translation_en": null,
+        "locator": "p. 39"
+      },
+      "themes": [
+        "builders",
+        "golden-age"
+      ],
+      "emphasis": 4,
+      "framing_notes": "Deepseek's draft alone surfaced this event; the US-jurisdiction draft skipped it entirely despite the Taj Mahal being the chapter's single most illustrated set piece (a dedicated figure and 'Persianate architecture' analysis). The textbook presents the Taj Mahal as devotion made monumental, but immediately follows the beauty with a cost-accounting: the same building boom that produced it and the Red Fort emptied the treasury and fell on peasants as higher taxes — grandeur and its price told in the same breath.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax) (pp. 33-49)",
+        "publisher": "OpenStax / Rice University",
+        "year": null,
+        "grade": "High School",
+        "url": "https://openstax.org/details/books/world-history-volume-2",
+        "kind": "commercial-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-gujarat-trade-diaspora",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "The Sultanate of Gujarat and the Diversity of Indian Ocean Trade"
+      },
+      "date": {
+        "start": 1500,
+        "end": 1573,
+        "precision": "year",
+        "display": "16th century (incorporated into Mughal Empire in 1573)"
+      },
+      "location": [
+        "Gujarat",
+        "Arabian Sea",
+        "Indian Ocean",
+        "Surat",
+        "Khambat"
+      ],
+      "actors": [
+        "Gujarati merchants",
+        "Muslim trade-diaspora communities",
+        "Parsis",
+        "Jews",
+        "Nestorian Christians",
+        "Akbar"
+      ],
+      "summary_as_taught": "Before Akbar incorporated it into the Mughal Empire in 1573, the Sultanate of Gujarat on India's northwestern coast was a major hub of Indian Ocean trade, its ports of Surat and Khambat timed to the monsoon winds that carried ships from East Africa and Arabia. Its population was strikingly diverse — mostly Hindu, but with substantial Muslim trade-diaspora communities (descended from Persian and Arab merchants, or from Hindu converts who found shared faith eased business trust), Sufi lineages, Zoroastrian Parsis whose ancestors had fled Persia after the Islamic conquest, and Nestorian Christians and Jews. The chapter argues this diversity was not incidental to Gujarat's prosperity but a cause of it: merchants of a shared faith and background traded more easily with counterparts abroad, so Arabs traded with Arabs and Jews maintained ties to Jewish communities across North Africa and the Middle East.",
+      "quote": {
+        "text": "The great religious and ethnic diversity of Gujarat contributed to its commercial success because merchants there traded more easily with others of the same religion and ethnic background in other parts of the world. Arabs traded with Arabs and Persians with Persians.",
+        "translation_en": null,
+        "locator": "p. 42"
+      },
+      "themes": [
+        "tolerance",
+        "common-life"
+      ],
+      "emphasis": 3,
+      "framing_notes": "The US-jurisdiction draft alone surfaced this event; deepseek skipped it entirely. The textbook's argument here is specifically economic rather than moral: diversity is framed as a practical trust mechanism for long-distance commerce (shared faith easing credit and partnership across oceans) rather than as tolerance for its own sake — a more transactional case for pluralism than the Akbar event's.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax) (pp. 33-49)",
+        "publisher": "OpenStax / Rice University",
+        "year": null,
+        "grade": "High School",
+        "url": "https://openstax.org/details/books/world-history-volume-2",
+        "kind": "commercial-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-aurangzeb-religious-revival-sati",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "Aurangzeb's Islamic Revival, the Persecution of Sikhs, and the Practice of Sati"
+      },
+      "date": {
+        "start": 1658,
+        "end": 1680,
+        "precision": "era",
+        "display": "1658–1680s"
+      },
+      "location": [
+        "Mughal Empire",
+        "Deccan Plateau",
+        "Punjab"
+      ],
+      "actors": [
+        "Aurangzeb I",
+        "Guru Tegh Bahadur",
+        "Bahina Bai",
+        "Hindu subjects",
+        "Sikh community"
+      ],
+      "summary_as_taught": "Aurangzeb I, who seized the Mughal throne in 1658, led an Islamic revival that reversed his predecessors' pluralism: a pious man who stopped mid-battle for daily prayer, he ended the interfaith debates his forebears had sponsored, reimposed a tax on Hindu pilgrims and then on all non-Muslims, favored Muslim immigrants over Indian-born Hindus for administrative posts, and at times ordered the destruction of temples belonging to Hindus who resisted his rule. He also tried, unsuccessfully, to end the Hindu practice of sati, a widow's self-immolation on her husband's funeral pyre — the chapter preserves the seventeenth-century Hindu poet Bahina Bai's own words on wifely devotion as a primary-source window into why the custom persisted despite his ban. Aurangzeb's persecution of Sikhs and his execution of their guru, Tegh Bahadur, backfired, the chapter notes, only 'inspiring even greater resistance to Mughal authority.'",
+      "quote": {
+        "text": "Without a husband, one does not keep God in mind. Blessed is she who knows herself as a dutiful wife.",
+        "translation_en": null,
+        "locator": "p. 42 (Bahina Bai, Bahina Bai: A Translation of Her Autobiography and Verses, tr. Justine E. Abbot, 17th c.)"
+      },
+      "themes": [
+        "duty-rules",
+        "martyrdom"
+      ],
+      "themes_proposed": [
+        "religious-orthodoxy-enforcement"
+      ],
+      "emphasis": 4,
+      "framing_notes": "Neither drafter surfaced this material at all, despite it opening the chapter's own 'Rise of the Maratha Empire' section (Shivaji is introduced only afterward, as one of 'the many Hindus who opposed Aurangzeb') and containing the unit's only other primary-source box beside the Janissary memoir in the sibling chapter. The textbook presents Aurangzeb's ban on sati and Bahina Bai's own devotional voice side by side without editorializing, letting the primary source itself carry the weight of explaining why a practice a ruler outlawed nonetheless continued among 'many pious Hindus.'",
+      "source": {
+        "title": "World History Volume 2 (OpenStax) (pp. 33-49)",
+        "publisher": "OpenStax / Rice University",
+        "year": null,
+        "grade": "High School",
+        "url": "https://openstax.org/details/books/world-history-volume-2",
+        "kind": "commercial-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-shivaji-maratha-empire",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "Shivaji and the Rise of the Maratha Empire Against Mughal Dominance"
+      },
+      "date": {
+        "start": 1663,
+        "end": 1680,
+        "precision": "year",
+        "display": "1663–1680"
+      },
+      "location": [
+        "Deccan Plateau",
+        "Western India",
+        "Gujarat",
+        "Surat"
+      ],
+      "actors": [
+        "Shivaji",
+        "Aurangzeb I",
+        "Maratha armies"
+      ],
+      "summary_as_taught": "Shivaji, a Maratha leader who had gained military experience serving both Muslim and Hindu rulers, defeated Aurangzeb's commanders repeatedly, withstood a two-year siege before crushing a much larger Mughal army in 1663, and within a year had seized the port of Surat itself. Eight years after Aurangzeb tried and failed to make an ally of him, Shivaji declared himself an emperor on par with Aurangzeb, replaced Persian with Marathi as his court's vernacular and Sanskrit for administrative terminology, and patronized Hindu holy sites and scholars — yet he also funded Islamic institutions and, when Aurangzeb imposed his tax on non-Muslims, wrote to tell him he 'could not be a good Muslim if he did not understand that God had created all people, not only Muslims.' Shivaji died in 1680, but the war he began continued: by 1705 Maratha armies controlled the Gujarat coast, and over the next twenty years the Marathas took roughly a third of India as the overstretched Mughals retreated.",
+      "quote": {
+        "text": "Shivaji wrote to inform him that he could not be a good Muslim if he did not understand that God had created all people, not only Muslims.",
+        "translation_en": null,
+        "locator": "p. 44"
+      },
+      "themes": [
+        "liberation",
+        "tolerance"
+      ],
+      "emphasis": 4,
+      "framing_notes": "The US textbook frames Shivaji's rebellion as both a military and a cultural throwing-off of Mughal Persian dominance — Marathi and Sanskrit deliberately displacing Persian as acts of sovereignty, not just administration. It resists a simple Hindu-vs-Muslim binary by centering the letter in which a Hindu rebel lectures a Muslim emperor on Islamic universalism, a rebuke on the emperor's own religious terms.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax) (pp. 33-49)",
+        "publisher": "OpenStax / Rice University",
+        "year": null,
+        "grade": "High School",
+        "url": "https://openstax.org/details/books/world-history-volume-2",
+        "kind": "commercial-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-portuguese-india-arrival",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "Vasco da Gama, Cabral, and the Portuguese Arrival in India, 1498–1509"
+      },
+      "date": {
+        "start": 1498,
+        "end": 1509,
+        "precision": "year",
+        "display": "1498–1509"
+      },
+      "location": [
+        "Cape of Good Hope",
+        "Calicut",
+        "Cochin",
+        "Chaul",
+        "Diu",
+        "India"
+      ],
+      "actors": [
+        "Vasco da Gama",
+        "Pedro Alvares Cabral",
+        "Zamorin of Calicut",
+        "Mamluk Sultanate",
+        "Sultanate of Gujarat"
+      ],
+      "summary_as_taught": "In 1498, Vasco da Gama became the first European to sail all the way to India, rounding the Cape of Good Hope and landing at Calicut in search of an all-water route to the source of spices, silks, and porcelain that had previously reached Europe only through many overland intermediaries. In 1500, Pedro Alvares Cabral established a trading post at Calicut, but to eliminate competition he had his men seize Muslim merchant ships in the harbor, strip and burn them, and bombard the port, killing roughly six hundred Muslim sailors; da Gama himself, returning in 1502, bombarded Calicut again when the ruler refused to expel its Arab merchants. Local powers fought back: after the Portuguese destroyed the zamorin of Calicut's annual spice fleet to Egypt, Calicut's Muslim merchants turned to the Mamluk Sultanate for help, and in 1508 a combined Mamluk-Gujarati fleet defeated the Portuguese at Chaul — but in 1509 the Portuguese decisively defeated a combined Egyptian-Gujarati-Calicut fleet at Diu, a victory that won them a trading post there and a payment in gold, and cemented naval dominance they would build on for the rest of the century.",
+      "quote": {
+        "text": "To eliminate competition, Cabral had his men seize Muslim merchant ships in the harbor, strip them of their cargoes, and burn them, and he then bombarded the port.",
+        "translation_en": null,
+        "locator": "p. 47"
+      },
+      "themes": [
+        "power-hunger",
+        "exploration"
+      ],
+      "emphasis": 4,
+      "framing_notes": "The US textbook does not soften the violence of the Portuguese arrival — the ship-burning and bombardments are reported plainly, without euphemism, and the chapter is explicit that Indian Ocean commerce 'was already being carried on' at a thriving scale long before Europeans 'were just setting out on voyages of exploration,' resisting a discovery-narrative frame. It also shows local and regional powers (Calicut, the Mamluk Sultanate, Gujarat) mounting a real, nearly successful coalition response, rather than passive victims — the 1509 Diu battle is taught as a contest with an uncertain outcome, not a foregone European triumph.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax) (pp. 33-49)",
+        "publisher": "OpenStax / Rice University",
+        "year": null,
+        "grade": "High School",
+        "url": "https://openstax.org/details/books/world-history-volume-2",
+        "kind": "commercial-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-portuguese-east-india-companies-expansion",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "From Henry the Navigator to the East India Companies: The Machinery of European Expansion"
+      },
+      "date": {
+        "start": 1415,
+        "end": 1685,
+        "precision": "era",
+        "display": "1415–1685"
+      },
+      "location": [
+        "Portugal",
+        "West Africa",
+        "Goa",
+        "Ceylon",
+        "England",
+        "Netherlands",
+        "France",
+        "India"
+      ],
+      "actors": [
+        "Prince Henry the Navigator",
+        "Bartolomeu Dias",
+        "British East India Company",
+        "Dutch and French East India companies"
+      ],
+      "summary_as_taught": "Portugal's push into the Atlantic began after its 1415 capture of Ceuta, when Prince Henry ('the Navigator') was granted the right to authorize — and profit from — voyages down Africa's coast in search of gold; the chapter notes plainly that alongside gold, 'enslaved people were also purchased and sold in Lisbon.' The chapter identifies the fall of Constantinople to the Ottomans in 1453 as the specific trigger that turned Portuguese exploration into a race for new trade routes: with the old spice routes now 'entirely in Muslim hands,' the search for an all-water path to Asia intensified, eventually producing the cartaz — a document, bearing the Christian cross, that the Portuguese forced all Indian Ocean shipping to purchase on pain of having cargo seized and ships sunk. Portugal used the same divide-and-conquer alliance-making that won Diu to acquire Goa and, through a succession dispute, Ceylon; by 1600 England, and soon the Netherlands and France, had chartered their own joint-stock East India companies to compete for the same trade, and by 1685 the English company was openly blockading Mughal ports over a tax dispute.",
+      "quote": {
+        "text": "After the fall of Constantinople to the Ottoman Empire in 1453, access to the known routes to spices and other Asian goods that Europeans desired lay entirely in Muslim hands.",
+        "translation_en": null,
+        "locator": "p. 46"
+      },
+      "themes": [
+        "state-building"
+      ],
+      "themes_proposed": [
+        "colonial-joint-stock-finance"
+      ],
+      "emphasis": 4,
+      "framing_notes": "Neither drafter surfaced this arc, which spans the fall-of-Constantinople-as-trigger causal claim, the cartaz extortion system, and the shift from Portuguese monopoly to competing national joint-stock companies. This is the fall-of-constantinople key's connective-tissue role rather than a dedicated retelling — used here only as one link in a causal chain toward Portuguese Indian Ocean expansion, distinct from this same US lane's dedicated 1453 narrative in World History Vol. 1 (us-fall-constantinople-1453) and its passing fourth mention as a cannon-technology proof point (us-cannon-fortifications-siege-warfare) — a recurring motif this textbook series returns to from at least three different angles. No alignment key is assigned here since the passage's own subject is Portuguese trade mechanics, not 1453 itself.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax) (pp. 33-49)",
+        "publisher": "OpenStax / Rice University",
+        "year": null,
+        "grade": "High School",
+        "url": "https://openstax.org/details/books/world-history-volume-2",
+        "kind": "commercial-textbook"
+      },
+      "status": "verified"
+    }
+  ]
+}

@@ -1,311 +1,313 @@
 {
- "_note": "REAL EXTRACTION from «Historia Universal Contemporánea» (Telebachillerato Comunitario, SEP 2021), bloques sobre la Revolución Rusa, los gobiernos totalitarios y la crisis de 1929 / Segunda Guerra Mundial (I), drafted by deepseek/deepseek-v4-flash, audited 2026-07-02",
- "events": [
-  {
-   "id": "mx-armenian-genocide",
-   "country": "MX",
-   "subject": "world-history",
-   "title": {
-    "en": "The Armenian genocide: the first genocide of the twentieth century",
-    "local": "El genocidio armenio: el primer genocidio del siglo XX"
-   },
-   "date": {
-    "start": 1914,
-    "end": 1918,
-    "precision": "era",
-    "display": "Durante la Primera Guerra Mundial"
-   },
-   "location": [
-    "Imperio otomano",
-    "Armenia"
-   ],
-   "actors": [
-    "armenios",
-    "asirios",
-    "turcos y kurdos musulmanes",
-    "Jóvenes Turcos"
-   ],
-   "summary_as_taught": "Before turning to Russia, the bloque pauses in the Ottoman Empire: while Europe fought the Great War, Muslim Turkish and Kurdish groups attacked the Christian Armenian and Assyrian minorities — clashes running since 1894. In 1908 the Young Turks accepted Armenian proposals to protect their beliefs and rights in a future constitution, yet more than a million Armenians fled to Russia, the Balkans, France, Canada and the United States, escaping a massacre in which over a million and a half died — what the book names 'the first genocide of the twentieth century'. The United States protested and Russia gave asylum, folding Russian Armenia into the future Soviet Union, 'but Armenia disappeared as a people'.",
-   "quote": {
-    "text": "Sin embargo, más de un millón de armenios emigraron a Rusia, los Balcanes, Francia, Canadá y Estados Unidos, huyendo de la masacre donde murieron más de millón y medio de armenios, en lo que se conoce como el primer genocidio del siglo XX.",
-    "translation_en": "However, more than a million Armenians emigrated to Russia, the Balkans, France, Canada and the United States, fleeing the massacre in which more than a million and a half Armenians died, in what is known as the first genocide of the twentieth century.",
-    "locator": "Apertura del bloque, 'Aprende más' (antes de 'Los antecedentes')"
-   },
-   "themes": [
-    "uprooted"
-   ],
-   "emphasis": 2,
-   "framing_notes": "Mexico's world-history book states plainly that this was 'the first genocide of the twentieth century' and that 'Armenia disappeared as a people', told with sympathy for the refugees as a brief prologue to the Russian Revolution. Divergence-watch: Turkey's own textbook teaches the same years through the Sevk ve İskân (relocation and resettlement) law — one event, named genocide in one classroom and relocation in another.",
-   "alignment": {
-    "wikidata": "Q80034"
-   },
-   "source": {
-    "title": "Historia Universal Contemporánea (Telebachillerato Comunitario, SEP) — Comprendes el movimiento de la Revolución Rusa y de los gobiernos totalitarios en el devenir mundial / Analizas la crisis económica de 1929 y la trascendencia de la Segunda Guerra Mundial (I)",
-    "publisher": "SEP",
-    "year": 2021,
-    "grade": "Telebachillerato",
-    "url": "https://libros.conaliteg.gob.mx/TB6HA.htm",
-    "kind": "official-textbook"
-   },
-   "status": "verified"
-  },
-  {
-   "id": "mx-russian-revolution-soviet-state",
-   "country": "MX",
-   "subject": "world-history",
-   "title": {
-    "en": "The Russian Revolution and the Soviet state: from Lenin's promise to Stalin's terror",
-    "local": "La Revolución Rusa y el Estado soviético: de la promesa de Lenin al terror de Stalin"
-   },
-   "date": {
-    "start": 1917,
-    "end": 1953,
-    "precision": "year",
-    "display": "Octubre de 1917 – 1953"
-   },
-   "location": [
-    "Rusia",
-    "Unión Soviética",
-    "Siberia",
-    "México"
-   ],
-   "actors": [
-    "Nicolás II",
-    "Lenin",
-    "José Stalin",
-    "Lev Kámenev",
-    "León Trotsky",
-    "bolcheviques",
-    "mencheviques"
-   ],
-   "summary_as_taught": "The section opens with the Kaiser's verdict on his cousin — Nicholas II was a good family man 'but not clever enough, nor cruel enough' — an absolutist tsar more worried about his son's illness than about workers and peasants who were exploited, marginalized and beaten with his full consent. Into that misery Lenin, backed by intellectuals like Lev Kamenev and Joseph Stalin, promised 'land, bread and peace', and in October 1917 the Bolsheviks took power; landowners and the Church who resisted were jailed, killed or 'convinced' by the Red Army, and the civil war of 1918–1920 imposed the new ideology by force. By 1922 Russia had become the USSR, with sailors already saying the communist government was as repressive and bureaucratic as the tsar's; when Lenin died, Stalin shook off his rivals in the ruling troika and sent Trotsky into an exile that ended with his assassination in Mexico. Under Stalinism, five-year plans dictated what and how much to produce while workers and peasants were 'exploited to the maximum'; the KGB, family denunciations, silenced intellectuals, 'purges' and Siberian exile made up the machinery of fear. Stalin, who liked to be called 'the little Father', held power for 26 years — industrial production grew, the book concedes, but society lived 'an epoch of terror'.",
-   "quote": {
-    "text": "Lenin, apoyado por un grupo de intelectuales como Lev Kámenev y José Stalin, había prometido “tierra, pan y paz”.",
-    "translation_en": "Lenin, supported by a group of intellectuals such as Lev Kamenev and Joseph Stalin, had promised 'land, bread and peace'.",
-    "locator": "Sección 'La guerra civil y la victoria socialista'"
-   },
-   "themes": [
-    "power-hunger"
-   ],
-   "emphasis": 4,
-   "framing_notes": "A double-edged telling: tsarist absolutism and the misery of workers and peasants are stressed (the section opens on the Kaiser's 'not cruel enough' quip), but so is Bolshevik and then Stalinist repression — Stalinism is classed bluntly alongside fascism, Nazism and Falangism as a totalitarianism, with no socialist indulgence despite the same book crediting the socialist system for weathering the 1929 crisis. The one Mexican thread is Trotsky, murdered in Mexico, mentioned without elaboration. Softened or omitted: no death tolls, no gulag by name, no collectivization famine; the bloque's declared lesson is the danger of charismatic leaders and the importance of exercising liberty.",
-   "source": {
-    "title": "Historia Universal Contemporánea (Telebachillerato Comunitario, SEP) — Comprendes el movimiento de la Revolución Rusa y de los gobiernos totalitarios en el devenir mundial / Analizas la crisis económica de 1929 y la trascendencia de la Segunda Guerra Mundial (I)",
-    "publisher": "SEP",
-    "year": 2021,
-    "grade": "Telebachillerato",
-    "url": "https://libros.conaliteg.gob.mx/TB6HA.htm",
-    "kind": "official-textbook"
-   },
-   "status": "verified",
-   "alignment": {
-    "global_key": "russian-revolution",
-    "wikidata": "Q8729"
-   }
-  },
-  {
-   "id": "mx-nazi-holocaust",
-   "country": "MX",
-   "subject": "world-history",
-   "title": {
-    "en": "Nazi totalitarianism and the Holocaust",
-    "local": "El nazismo y el Holocausto"
-   },
-   "date": {
-    "start": 1933,
-    "end": 1945,
-    "precision": "era",
-    "display": "1933-1945"
-   },
-   "location": [
-    "Alemania",
-    "Europa ocupada",
-    "campos de concentración"
-   ],
-   "actors": [
-    "Adolf Hitler",
-    "Heinrich Himmler",
-    "Joseph Goebbels",
-    "nazis",
-    "judíos",
-    "gitanos",
-    "comunistas"
-   ],
-   "summary_as_taught": "Hitler preached that Germans were a pure Aryan race, that the state should purge the weak and exterminate the 'impure' such as the Jews — proposing gas as the means. Once chancellor in 1933 he ended the republic, made every German join the party, created the Gestapo, and sent opponents to concentration camps. The book walks students through the camps in unsparing detail: families separated on arrival from the cattle cars, heads shaved, numbers tattooed on the arm for life, cruel experiments, death by hunger, cold, exhaustion or the arbitrary decision of the Nazis — who killed six million human beings, Jews, Roma and communists, in gas chambers, thousands each day carried to the crematoria. The Nazi plan, it concludes, was to 'free' Europe of those groups so as not to 'contaminate' the race.",
-   "quote": {
-    "text": "El plan nazi era liberar a Europa de esos grupos para no “contaminar” la raza.",
-    "translation_en": "The Nazi plan was to free Europe of those groups so as not to 'contaminate' the race.",
-    "locator": "Sección 'Tercera fase: ofensiva y victoria aliada'"
-   },
-   "themes": [
-    "power-hunger",
-    "never-again"
-   ],
-   "emphasis": 5,
-   "framing_notes": "Racism and extermination are condemned without hedging; the second bloque opens by asking how ideologies can lead to 'murdering children, women and the elderly in gas chambers' and whether it could happen today — an explicit never-again lesson tied to the human-rights aims of the course. Unique aside: the book claims Lenin had already used gas against peasants who opposed the Bolsheviks, folding Nazi and Soviet violence into one warning about totalitarianism. The Night of the Long Knives, the Gestapo and Hitler Youth propaganda ('Youth serves the leader') supply the mechanics of the terror; Mussolini and Hitler are pictured side by side as the faces of totalitarian government.",
-   "alignment": {
-    "wikidata": "Q2763"
-   },
-   "source": {
-    "title": "Historia Universal Contemporánea (Telebachillerato Comunitario, SEP) — Comprendes el movimiento de la Revolución Rusa y de los gobiernos totalitarios en el devenir mundial / Analizas la crisis económica de 1929 y la trascendencia de la Segunda Guerra Mundial (I)",
-    "publisher": "SEP",
-    "year": 2021,
-    "grade": "Telebachillerato",
-    "url": "https://libros.conaliteg.gob.mx/TB6HA.htm",
-    "kind": "official-textbook"
-   },
-   "status": "verified"
-  },
-  {
-   "id": "mx-spanish-civil-war-exile",
-   "country": "MX",
-   "subject": "world-history",
-   "title": {
-    "en": "Spanish Civil War, Falangism, and Mexican asylum",
-    "local": "La guerra civil española, el falangismo y el asilo mexicano"
-   },
-   "date": {
-    "start": 1936,
-    "end": 1939,
-    "precision": "year",
-    "display": "1936-1939"
-   },
-   "location": [
-    "España",
-    "Guernica",
-    "México",
-    "Morelia"
-   ],
-   "actors": [
-    "Francisco Franco",
-    "Lázaro Cárdenas",
-    "republicanos",
-    "falangistas",
-    "niños del buque Mexique"
-   ],
-   "summary_as_taught": "After the Popular Front won the 1936 elections, Spain slid into civil war: Germany and Italy armed the right, the USSR the left, and 'Spain bled itself dry' — Franco bombed republican zones where old people, children and women died alike, and the Nazis, in an attack the book calls brutal beyond measure, bombed Guernica to help him win. In 1939 the Republic surrendered, Franco installed a totalitarian military regime, and the flight of republicans and socialists began; only France and Latin America received them. Mexico's page turns warm here: under Lázaro Cárdenas, 500 Spanish children arrived aboard the ship Mexique and were given a school created especially for them in Morelia, while exiled intellectuals founded the Casa de España — today's Colegio de México. 'Our country opened its doors to this community', the book says, and they gave back to Mexico in turn.",
-   "quote": {
-    "text": "Abordo del buque Mexique arribaron a México 500 niños españoles; fueron trasladados a Morelia y se instalaron en la escuela Espaxa-Mpxico, creada especialmente para ellos.",
-    "translation_en": "On board the ship Mexique, 500 Spanish children arrived in Mexico; they were transferred to Morelia and settled in the Spain-Mexico school, created especially for them.",
-    "locator": "Sección 'Falangismo en España'"
-   },
-   "themes": [
-    "inner-war",
-    "uprooted",
-    "generosity"
-   ],
-   "emphasis": 4,
-   "framing_notes": "The war itself is compressed — Guernica, foreign meddling, Franco's totalitarian victory — while Mexico's asylum is told with visible pride and in the first person ('Nuestro país abrió sus puertas'); the follow-up activity even sends students to historical novels about the Falange era. Cárdenas's welcome, the Mexique children and the Casa de España→Colegio de México lineage make this the bloque's one moment where Mexico steps into world history as a protagonist, and a generous one.",
-   "alignment": {
-    "wikidata": "Q10859"
-   },
-   "source": {
-    "title": "Historia Universal Contemporánea (Telebachillerato Comunitario, SEP) — Comprendes el movimiento de la Revolución Rusa y de los gobiernos totalitarios en el devenir mundial / Analizas la crisis económica de 1929 y la trascendencia de la Segunda Guerra Mundial (I)",
-    "publisher": "SEP",
-    "year": 2021,
-    "grade": "Telebachillerato",
-    "url": "https://libros.conaliteg.gob.mx/TB6HA.htm",
-    "kind": "official-textbook"
-   },
-   "status": "verified"
-  },
-  {
-   "id": "mx-great-depression-1929",
-   "country": "MX",
-   "subject": "world-history",
-   "title": {
-    "en": "The Wall Street Crash of 1929 and the Great Depression",
-    "local": "El crack de 1929 y la Gran Depresión"
-   },
-   "date": {
-    "start": 1929,
-    "end": 1932,
-    "precision": "year",
-    "display": "Octubre de 1929 – 1932"
-   },
-   "location": [
-    "Estados Unidos",
-    "Nueva York",
-    "mundo"
-   ],
-   "actors": [
-    "inversores",
-    "publicistas",
-    "gobierno estadounidense"
-   ],
-   "summary_as_taught": "The 'happy twenties' set the stage: the United States, unscarred by the war and enriched by Europe's debts, lived a boom of radios, refrigerators, jazz and Hollywood — a society 'built on the idea that it was good to consume', with publicists deploying every technical and psychological trick. Then in October 1929 the New York stock exchange crashed; overproduction, speculation, inflation and credit to the insolvent brought 'the greatest recession the capitalist system has suffered in its history'. The book counts the cost: more than 32,000 US businesses gone, a million families who lost everything, hundreds of suicides, some 15 million unemployed, world trade cut by two thirds and Europe's dollar-tied economies dragged down. The USSR, it notes, suffered far less thanks to its socialist system, and intellectuals and workers in the West turned their eyes toward socialism while liberal capitalism sank in chaos.",
-   "quote": {
-    "text": "El suceso que desencadenó finalmente la crisis económica fue el derrumbe o crack de la bolsa de valores de Nueva York, en octubre de 1929.",
-    "translation_en": "The event that finally triggered the economic crisis was the collapse or crash of the New York stock exchange, in October 1929.",
-    "locator": "Sección 'La crisis económica mundial de 1929'"
-   },
-   "themes": [],
-   "emphasis": 3,
-   "framing_notes": "The crash is framed as a systemic failure of liberal capitalism, preceded by a long, half-admiring, half-critical portrait of US consumerism that asks students directly what they think of a lifestyle 'based on consumption' and of 'imposing fashions with advertising tricks'. The USSR's relative immunity is credited to socialism. Recovery is barely treated — no New Deal by name, and the president who later leads the US out of the crisis appears as 'Teodoro Roosevelt' (sic).",
-   "source": {
-    "title": "Historia Universal Contemporánea (Telebachillerato Comunitario, SEP) — Comprendes el movimiento de la Revolución Rusa y de los gobiernos totalitarios en el devenir mundial / Analizas la crisis económica de 1929 y la trascendencia de la Segunda Guerra Mundial (I)",
-    "publisher": "SEP",
-    "year": 2021,
-    "grade": "Telebachillerato",
-    "url": "https://libros.conaliteg.gob.mx/TB6HA.htm",
-    "kind": "official-textbook"
-   },
-   "status": "verified"
-  },
-  {
-   "id": "mx-wwii-1939-1945",
-   "country": "MX",
-   "subject": "world-history",
-   "title": {
-    "en": "The Second World War: from the Axis to the German surrender, with Mexico's Squadron 201",
-    "local": "La Segunda Guerra Mundial: del Eje a la rendición alemana, con el Escuadrón 201"
-   },
-   "date": {
-    "start": 1939,
-    "end": 1945,
-    "precision": "year",
-    "display": "1939–1945"
-   },
-   "location": [
-    "Europa",
-    "norte de África",
-    "Pacífico",
-    "Pearl Harbor"
-   ],
-   "actors": [
-    "Adolf Hitler",
-    "Benito Mussolini",
-    "José Stalin",
-    "Charles de Gaulle",
-    "Emperador Hirohito",
-    "Roosevelt",
-    "Escuadrón 201"
-   ],
-   "summary_as_taught": "The unit tells the war in three phases: Germany takes Poland's Danzig corridor in September 1939, Holland is bombed for refusing to surrender, Paris falls, and from London De Gaulle broadcasts that France has lost a battle but not the war, while families gather in secret around the BBC. Britain endures bombs dropped 'not on military targets but on the cities'; Operation Barbarossa breaks against partisan scorched earth, the Russian winter, and a besieged Leningrad where more than three thousand people died of hunger and cold each day for 900 days. Japan — its schools and Shinto faith teaching that to die for the divinized emperor was 'a sacred mission', its kamikazes diving their planes into enemy ships — strikes Pearl Harbor on 7 December 1941, bringing the United States into the war. Then the Allied offensive: Normandy, the liberation of Paris, Mussolini executed, Hitler's suicide, surrender on 7 May 1945. Among the many nations answering the Allied call the book places Mexico, which sent Squadron 201 and refused to sell the Axis oil or anything else — adding that the rewards promised to such countries were rarely kept in full.",
-   "quote": {
-    "text": "México, por ejemplo, apoyó a los Aliados enviando destacamentos, como el escuadrón 201, y negindose a vender petróleo o cualquier otro producto a las potencias del Eje.",
-    "translation_en": "Mexico, for example, supported the Allies by sending detachments, such as Squadron 201, and by refusing to sell oil or any other product to the Axis powers.",
-    "locator": "Sección 'Tercera fase: ofensiva y victoria aliada'"
-   },
-   "themes": [
-    "endurance",
-    "duty-rules"
-   ],
-   "emphasis": 4,
-   "framing_notes": "A world-history telling with a Global-South accent: Mexico's own contribution (Squadron 201 and the oil embargo) is one proud sentence, and the book immediately notes that the Allies' promises to the colonized countries that fought 'were rarely fully kept', seeding later trouble in Vietnam, the Philippines, Africa, India and the Near East. Civilian endurance — London's shelters lived in for weeks, Moscow's trenches, Leningrad's 900 days — is stressed over generals; Japan is explained anthropologically (Shinto, education, soldiers preferring death to capture), and the book even passes on, without endorsing, the speculation that the US 'permitted' Pearl Harbor in order to enter the war. Mussolini's earlier subjugation of Ethiopia, Eritrea and Somalia in his Mare Nostrum dream — a defining chapter in Ethiopia's own textbooks — is a brief prelude here. The unit ends at the German surrender with the Pacific still burning; the atomic bomb belongs to the next bloque.",
-   "alignment": {
-    "global_key": "wwii",
-    "wikidata": "Q362"
-   },
-   "source": {
-    "title": "Historia Universal Contemporánea (Telebachillerato Comunitario, SEP) — Comprendes el movimiento de la Revolución Rusa y de los gobiernos totalitarios en el devenir mundial / Analizas la crisis económica de 1929 y la trascendencia de la Segunda Guerra Mundial (I)",
-    "publisher": "SEP",
-    "year": 2021,
-    "grade": "Telebachillerato",
-    "url": "https://libros.conaliteg.gob.mx/TB6HA.htm",
-    "kind": "official-textbook"
-   },
-   "status": "verified"
-  }
- ]
+  "_note": "REAL EXTRACTION from «Historia Universal Contemporánea» (Telebachillerato Comunitario, SEP 2021), bloques sobre la Revolución Rusa, los gobiernos totalitarios y la crisis de 1929 / Segunda Guerra Mundial (I), drafted by deepseek/deepseek-v4-flash, audited 2026-07-02",
+  "events": [
+    {
+      "id": "mx-armenian-genocide",
+      "country": "MX",
+      "subject": "world-history",
+      "title": {
+        "en": "The Armenian genocide: the first genocide of the twentieth century",
+        "local": "El genocidio armenio: el primer genocidio del siglo XX"
+      },
+      "date": {
+        "start": 1914,
+        "end": 1918,
+        "precision": "era",
+        "display": "Durante la Primera Guerra Mundial"
+      },
+      "location": [
+        "Imperio otomano",
+        "Armenia"
+      ],
+      "actors": [
+        "armenios",
+        "asirios",
+        "turcos y kurdos musulmanes",
+        "Jóvenes Turcos"
+      ],
+      "summary_as_taught": "Before turning to Russia, the bloque pauses in the Ottoman Empire: while Europe fought the Great War, Muslim Turkish and Kurdish groups attacked the Christian Armenian and Assyrian minorities — clashes running since 1894. In 1908 the Young Turks accepted Armenian proposals to protect their beliefs and rights in a future constitution, yet more than a million Armenians fled to Russia, the Balkans, France, Canada and the United States, escaping a massacre in which over a million and a half died — what the book names 'the first genocide of the twentieth century'. The United States protested and Russia gave asylum, folding Russian Armenia into the future Soviet Union, 'but Armenia disappeared as a people'.",
+      "quote": {
+        "text": "Sin embargo, más de un millón de armenios emigraron a Rusia, los Balcanes, Francia, Canadá y Estados Unidos, huyendo de la masacre donde murieron más de millón y medio de armenios, en lo que se conoce como el primer genocidio del siglo XX.",
+        "translation_en": "However, more than a million Armenians emigrated to Russia, the Balkans, France, Canada and the United States, fleeing the massacre in which more than a million and a half Armenians died, in what is known as the first genocide of the twentieth century.",
+        "locator": "Apertura del bloque, 'Aprende más' (antes de 'Los antecedentes')"
+      },
+      "themes": [
+        "uprooted"
+      ],
+      "emphasis": 2,
+      "framing_notes": "Mexico's world-history book states plainly that this was 'the first genocide of the twentieth century' and that 'Armenia disappeared as a people', told with sympathy for the refugees as a brief prologue to the Russian Revolution. Divergence-watch: Turkey's own textbook teaches the same years through the Sevk ve İskân (relocation and resettlement) law — one event, named genocide in one classroom and relocation in another.",
+      "alignment": {
+        "wikidata": "Q80034",
+        "global_key": "armenian-genocide-1915"
+      },
+      "source": {
+        "title": "Historia Universal Contemporánea (Telebachillerato Comunitario, SEP) — Comprendes el movimiento de la Revolución Rusa y de los gobiernos totalitarios en el devenir mundial / Analizas la crisis económica de 1929 y la trascendencia de la Segunda Guerra Mundial (I)",
+        "publisher": "SEP",
+        "year": 2021,
+        "grade": "Telebachillerato",
+        "url": "https://libros.conaliteg.gob.mx/TB6HA.htm",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "mx-russian-revolution-soviet-state",
+      "country": "MX",
+      "subject": "world-history",
+      "title": {
+        "en": "The Russian Revolution and the Soviet state: from Lenin's promise to Stalin's terror",
+        "local": "La Revolución Rusa y el Estado soviético: de la promesa de Lenin al terror de Stalin"
+      },
+      "date": {
+        "start": 1917,
+        "end": 1953,
+        "precision": "year",
+        "display": "Octubre de 1917 – 1953"
+      },
+      "location": [
+        "Rusia",
+        "Unión Soviética",
+        "Siberia",
+        "México"
+      ],
+      "actors": [
+        "Nicolás II",
+        "Lenin",
+        "José Stalin",
+        "Lev Kámenev",
+        "León Trotsky",
+        "bolcheviques",
+        "mencheviques"
+      ],
+      "summary_as_taught": "The section opens with the Kaiser's verdict on his cousin — Nicholas II was a good family man 'but not clever enough, nor cruel enough' — an absolutist tsar more worried about his son's illness than about workers and peasants who were exploited, marginalized and beaten with his full consent. Into that misery Lenin, backed by intellectuals like Lev Kamenev and Joseph Stalin, promised 'land, bread and peace', and in October 1917 the Bolsheviks took power; landowners and the Church who resisted were jailed, killed or 'convinced' by the Red Army, and the civil war of 1918–1920 imposed the new ideology by force. By 1922 Russia had become the USSR, with sailors already saying the communist government was as repressive and bureaucratic as the tsar's; when Lenin died, Stalin shook off his rivals in the ruling troika and sent Trotsky into an exile that ended with his assassination in Mexico. Under Stalinism, five-year plans dictated what and how much to produce while workers and peasants were 'exploited to the maximum'; the KGB, family denunciations, silenced intellectuals, 'purges' and Siberian exile made up the machinery of fear. Stalin, who liked to be called 'the little Father', held power for 26 years — industrial production grew, the book concedes, but society lived 'an epoch of terror'.",
+      "quote": {
+        "text": "Lenin, apoyado por un grupo de intelectuales como Lev Kámenev y José Stalin, había prometido “tierra, pan y paz”.",
+        "translation_en": "Lenin, supported by a group of intellectuals such as Lev Kamenev and Joseph Stalin, had promised 'land, bread and peace'.",
+        "locator": "Sección 'La guerra civil y la victoria socialista'"
+      },
+      "themes": [
+        "power-hunger"
+      ],
+      "emphasis": 4,
+      "framing_notes": "A double-edged telling: tsarist absolutism and the misery of workers and peasants are stressed (the section opens on the Kaiser's 'not cruel enough' quip), but so is Bolshevik and then Stalinist repression — Stalinism is classed bluntly alongside fascism, Nazism and Falangism as a totalitarianism, with no socialist indulgence despite the same book crediting the socialist system for weathering the 1929 crisis. The one Mexican thread is Trotsky, murdered in Mexico, mentioned without elaboration. Softened or omitted: no death tolls, no gulag by name, no collectivization famine; the bloque's declared lesson is the danger of charismatic leaders and the importance of exercising liberty.",
+      "source": {
+        "title": "Historia Universal Contemporánea (Telebachillerato Comunitario, SEP) — Comprendes el movimiento de la Revolución Rusa y de los gobiernos totalitarios en el devenir mundial / Analizas la crisis económica de 1929 y la trascendencia de la Segunda Guerra Mundial (I)",
+        "publisher": "SEP",
+        "year": 2021,
+        "grade": "Telebachillerato",
+        "url": "https://libros.conaliteg.gob.mx/TB6HA.htm",
+        "kind": "official-textbook"
+      },
+      "status": "verified",
+      "alignment": {
+        "global_key": "russian-revolution",
+        "wikidata": "Q8729"
+      }
+    },
+    {
+      "id": "mx-nazi-holocaust",
+      "country": "MX",
+      "subject": "world-history",
+      "title": {
+        "en": "Nazi totalitarianism and the Holocaust",
+        "local": "El nazismo y el Holocausto"
+      },
+      "date": {
+        "start": 1933,
+        "end": 1945,
+        "precision": "era",
+        "display": "1933-1945"
+      },
+      "location": [
+        "Alemania",
+        "Europa ocupada",
+        "campos de concentración"
+      ],
+      "actors": [
+        "Adolf Hitler",
+        "Heinrich Himmler",
+        "Joseph Goebbels",
+        "nazis",
+        "judíos",
+        "gitanos",
+        "comunistas"
+      ],
+      "summary_as_taught": "Hitler preached that Germans were a pure Aryan race, that the state should purge the weak and exterminate the 'impure' such as the Jews — proposing gas as the means. Once chancellor in 1933 he ended the republic, made every German join the party, created the Gestapo, and sent opponents to concentration camps. The book walks students through the camps in unsparing detail: families separated on arrival from the cattle cars, heads shaved, numbers tattooed on the arm for life, cruel experiments, death by hunger, cold, exhaustion or the arbitrary decision of the Nazis — who killed six million human beings, Jews, Roma and communists, in gas chambers, thousands each day carried to the crematoria. The Nazi plan, it concludes, was to 'free' Europe of those groups so as not to 'contaminate' the race.",
+      "quote": {
+        "text": "El plan nazi era liberar a Europa de esos grupos para no “contaminar” la raza.",
+        "translation_en": "The Nazi plan was to free Europe of those groups so as not to 'contaminate' the race.",
+        "locator": "Sección 'Tercera fase: ofensiva y victoria aliada'"
+      },
+      "themes": [
+        "power-hunger",
+        "never-again"
+      ],
+      "emphasis": 5,
+      "framing_notes": "Racism and extermination are condemned without hedging; the second bloque opens by asking how ideologies can lead to 'murdering children, women and the elderly in gas chambers' and whether it could happen today — an explicit never-again lesson tied to the human-rights aims of the course. Unique aside: the book claims Lenin had already used gas against peasants who opposed the Bolsheviks, folding Nazi and Soviet violence into one warning about totalitarianism. The Night of the Long Knives, the Gestapo and Hitler Youth propaganda ('Youth serves the leader') supply the mechanics of the terror; Mussolini and Hitler are pictured side by side as the faces of totalitarian government.",
+      "alignment": {
+        "wikidata": "Q2763",
+        "global_key": "holocaust"
+      },
+      "source": {
+        "title": "Historia Universal Contemporánea (Telebachillerato Comunitario, SEP) — Comprendes el movimiento de la Revolución Rusa y de los gobiernos totalitarios en el devenir mundial / Analizas la crisis económica de 1929 y la trascendencia de la Segunda Guerra Mundial (I)",
+        "publisher": "SEP",
+        "year": 2021,
+        "grade": "Telebachillerato",
+        "url": "https://libros.conaliteg.gob.mx/TB6HA.htm",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "mx-spanish-civil-war-exile",
+      "country": "MX",
+      "subject": "world-history",
+      "title": {
+        "en": "Spanish Civil War, Falangism, and Mexican asylum",
+        "local": "La guerra civil española, el falangismo y el asilo mexicano"
+      },
+      "date": {
+        "start": 1936,
+        "end": 1939,
+        "precision": "year",
+        "display": "1936-1939"
+      },
+      "location": [
+        "España",
+        "Guernica",
+        "México",
+        "Morelia"
+      ],
+      "actors": [
+        "Francisco Franco",
+        "Lázaro Cárdenas",
+        "republicanos",
+        "falangistas",
+        "niños del buque Mexique"
+      ],
+      "summary_as_taught": "After the Popular Front won the 1936 elections, Spain slid into civil war: Germany and Italy armed the right, the USSR the left, and 'Spain bled itself dry' — Franco bombed republican zones where old people, children and women died alike, and the Nazis, in an attack the book calls brutal beyond measure, bombed Guernica to help him win. In 1939 the Republic surrendered, Franco installed a totalitarian military regime, and the flight of republicans and socialists began; only France and Latin America received them. Mexico's page turns warm here: under Lázaro Cárdenas, 500 Spanish children arrived aboard the ship Mexique and were given a school created especially for them in Morelia, while exiled intellectuals founded the Casa de España — today's Colegio de México. 'Our country opened its doors to this community', the book says, and they gave back to Mexico in turn.",
+      "quote": {
+        "text": "Abordo del buque Mexique arribaron a México 500 niños españoles; fueron trasladados a Morelia y se instalaron en la escuela Espaxa-Mpxico, creada especialmente para ellos.",
+        "translation_en": "On board the ship Mexique, 500 Spanish children arrived in Mexico; they were transferred to Morelia and settled in the Spain-Mexico school, created especially for them.",
+        "locator": "Sección 'Falangismo en España'"
+      },
+      "themes": [
+        "inner-war",
+        "uprooted",
+        "generosity"
+      ],
+      "emphasis": 4,
+      "framing_notes": "The war itself is compressed — Guernica, foreign meddling, Franco's totalitarian victory — while Mexico's asylum is told with visible pride and in the first person ('Nuestro país abrió sus puertas'); the follow-up activity even sends students to historical novels about the Falange era. Cárdenas's welcome, the Mexique children and the Casa de España→Colegio de México lineage make this the bloque's one moment where Mexico steps into world history as a protagonist, and a generous one.",
+      "alignment": {
+        "wikidata": "Q10859"
+      },
+      "source": {
+        "title": "Historia Universal Contemporánea (Telebachillerato Comunitario, SEP) — Comprendes el movimiento de la Revolución Rusa y de los gobiernos totalitarios en el devenir mundial / Analizas la crisis económica de 1929 y la trascendencia de la Segunda Guerra Mundial (I)",
+        "publisher": "SEP",
+        "year": 2021,
+        "grade": "Telebachillerato",
+        "url": "https://libros.conaliteg.gob.mx/TB6HA.htm",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "mx-great-depression-1929",
+      "country": "MX",
+      "subject": "world-history",
+      "title": {
+        "en": "The Wall Street Crash of 1929 and the Great Depression",
+        "local": "El crack de 1929 y la Gran Depresión"
+      },
+      "date": {
+        "start": 1929,
+        "end": 1932,
+        "precision": "year",
+        "display": "Octubre de 1929 – 1932"
+      },
+      "location": [
+        "Estados Unidos",
+        "Nueva York",
+        "mundo"
+      ],
+      "actors": [
+        "inversores",
+        "publicistas",
+        "gobierno estadounidense"
+      ],
+      "summary_as_taught": "The 'happy twenties' set the stage: the United States, unscarred by the war and enriched by Europe's debts, lived a boom of radios, refrigerators, jazz and Hollywood — a society 'built on the idea that it was good to consume', with publicists deploying every technical and psychological trick. Then in October 1929 the New York stock exchange crashed; overproduction, speculation, inflation and credit to the insolvent brought 'the greatest recession the capitalist system has suffered in its history'. The book counts the cost: more than 32,000 US businesses gone, a million families who lost everything, hundreds of suicides, some 15 million unemployed, world trade cut by two thirds and Europe's dollar-tied economies dragged down. The USSR, it notes, suffered far less thanks to its socialist system, and intellectuals and workers in the West turned their eyes toward socialism while liberal capitalism sank in chaos.",
+      "quote": {
+        "text": "El suceso que desencadenó finalmente la crisis económica fue el derrumbe o crack de la bolsa de valores de Nueva York, en octubre de 1929.",
+        "translation_en": "The event that finally triggered the economic crisis was the collapse or crash of the New York stock exchange, in October 1929.",
+        "locator": "Sección 'La crisis económica mundial de 1929'"
+      },
+      "themes": [],
+      "emphasis": 3,
+      "framing_notes": "The crash is framed as a systemic failure of liberal capitalism, preceded by a long, half-admiring, half-critical portrait of US consumerism that asks students directly what they think of a lifestyle 'based on consumption' and of 'imposing fashions with advertising tricks'. The USSR's relative immunity is credited to socialism. Recovery is barely treated — no New Deal by name, and the president who later leads the US out of the crisis appears as 'Teodoro Roosevelt' (sic).",
+      "source": {
+        "title": "Historia Universal Contemporánea (Telebachillerato Comunitario, SEP) — Comprendes el movimiento de la Revolución Rusa y de los gobiernos totalitarios en el devenir mundial / Analizas la crisis económica de 1929 y la trascendencia de la Segunda Guerra Mundial (I)",
+        "publisher": "SEP",
+        "year": 2021,
+        "grade": "Telebachillerato",
+        "url": "https://libros.conaliteg.gob.mx/TB6HA.htm",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "mx-wwii-1939-1945",
+      "country": "MX",
+      "subject": "world-history",
+      "title": {
+        "en": "The Second World War: from the Axis to the German surrender, with Mexico's Squadron 201",
+        "local": "La Segunda Guerra Mundial: del Eje a la rendición alemana, con el Escuadrón 201"
+      },
+      "date": {
+        "start": 1939,
+        "end": 1945,
+        "precision": "year",
+        "display": "1939–1945"
+      },
+      "location": [
+        "Europa",
+        "norte de África",
+        "Pacífico",
+        "Pearl Harbor"
+      ],
+      "actors": [
+        "Adolf Hitler",
+        "Benito Mussolini",
+        "José Stalin",
+        "Charles de Gaulle",
+        "Emperador Hirohito",
+        "Roosevelt",
+        "Escuadrón 201"
+      ],
+      "summary_as_taught": "The unit tells the war in three phases: Germany takes Poland's Danzig corridor in September 1939, Holland is bombed for refusing to surrender, Paris falls, and from London De Gaulle broadcasts that France has lost a battle but not the war, while families gather in secret around the BBC. Britain endures bombs dropped 'not on military targets but on the cities'; Operation Barbarossa breaks against partisan scorched earth, the Russian winter, and a besieged Leningrad where more than three thousand people died of hunger and cold each day for 900 days. Japan — its schools and Shinto faith teaching that to die for the divinized emperor was 'a sacred mission', its kamikazes diving their planes into enemy ships — strikes Pearl Harbor on 7 December 1941, bringing the United States into the war. Then the Allied offensive: Normandy, the liberation of Paris, Mussolini executed, Hitler's suicide, surrender on 7 May 1945. Among the many nations answering the Allied call the book places Mexico, which sent Squadron 201 and refused to sell the Axis oil or anything else — adding that the rewards promised to such countries were rarely kept in full.",
+      "quote": {
+        "text": "México, por ejemplo, apoyó a los Aliados enviando destacamentos, como el escuadrón 201, y negindose a vender petróleo o cualquier otro producto a las potencias del Eje.",
+        "translation_en": "Mexico, for example, supported the Allies by sending detachments, such as Squadron 201, and by refusing to sell oil or any other product to the Axis powers.",
+        "locator": "Sección 'Tercera fase: ofensiva y victoria aliada'"
+      },
+      "themes": [
+        "endurance",
+        "duty-rules"
+      ],
+      "emphasis": 4,
+      "framing_notes": "A world-history telling with a Global-South accent: Mexico's own contribution (Squadron 201 and the oil embargo) is one proud sentence, and the book immediately notes that the Allies' promises to the colonized countries that fought 'were rarely fully kept', seeding later trouble in Vietnam, the Philippines, Africa, India and the Near East. Civilian endurance — London's shelters lived in for weeks, Moscow's trenches, Leningrad's 900 days — is stressed over generals; Japan is explained anthropologically (Shinto, education, soldiers preferring death to capture), and the book even passes on, without endorsing, the speculation that the US 'permitted' Pearl Harbor in order to enter the war. Mussolini's earlier subjugation of Ethiopia, Eritrea and Somalia in his Mare Nostrum dream — a defining chapter in Ethiopia's own textbooks — is a brief prelude here. The unit ends at the German surrender with the Pacific still burning; the atomic bomb belongs to the next bloque.",
+      "alignment": {
+        "global_key": "wwii",
+        "wikidata": "Q362"
+      },
+      "source": {
+        "title": "Historia Universal Contemporánea (Telebachillerato Comunitario, SEP) — Comprendes el movimiento de la Revolución Rusa y de los gobiernos totalitarios en el devenir mundial / Analizas la crisis económica de 1929 y la trascendencia de la Segunda Guerra Mundial (I)",
+        "publisher": "SEP",
+        "year": 2021,
+        "grade": "Telebachillerato",
+        "url": "https://libros.conaliteg.gob.mx/TB6HA.htm",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    }
+  ]
 }

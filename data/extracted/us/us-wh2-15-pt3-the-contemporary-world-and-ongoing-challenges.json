@@ -1,0 +1,357 @@
+{
+  "_note": "US World History Volume 2 (OpenStax), Chapter 15.4 'Ongoing Problems and Solutions' (printed pp. 653-667, the chapter's final and densest section — nuclear proliferation, 9/11, Iraq, ISIL, refugees, ultranationalism, Central American civil wars, Venezuela/Chile ongoing abuses, Rwanda, African state violence, Rohingya, Uyghurs, Boko Haram, the Taliban, the veil debate, and the Global North/South divide all appear in twenty pages). Single-jurisdiction (US-only, Haiku) dual draft — deepseek never ran; CN cross-draft pending recharge. All draft locators were approximate; every locator below was re-derived from the actual PDF page headers/footers. This unit's 8-event cap is the tightest fit of the whole batch: to make room for the Rwandan genocide (800,000 dead, entirely absent from the draft) and the Global North/South-and-resource-curse subsection (also absent, and an explicit section learning objective), the draft's separate Rohingya event was merged with China's Uyghur persecution — a merge the chapter's own text invites, introducing both together as parallel 'case[s]' of the same pattern. Restoration candidates NOT promoted for lack of room: Central American civil wars (El Salvador, Guatemala, Nicaragua) driving U.S. migration; ongoing Venezuela/Chile human-rights abuses; the veil-ban 'Dueling Voices' primary-source box (France/Belgium bans vs. Muslim women's own words); post-Cold-War nuclear proliferation (India/Pakistan 1998, North Korea 2006); NATO expansion and the 1990s Balkans intervention.",
+  "events": [
+    {
+      "id": "us-wh-911-attacks-war-on-terror",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "September 11, 2001, and the Beginning of the War on Terror"
+      },
+      "date": {
+        "start": 2001,
+        "precision": "day",
+        "display": "September 11, 2001"
+      },
+      "location": [
+        "New York City",
+        "Pentagon",
+        "Shanksville, Pennsylvania",
+        "Afghanistan"
+      ],
+      "actors": [
+        "al-Qaeda",
+        "Osama bin Laden",
+        "United States",
+        "Taliban"
+      ],
+      "summary_as_taught": "On September 11, 2001, nineteen al-Qaeda hijackers crashed four passenger planes into the World Trade Center, the Pentagon, and a Pennsylvania field, killing nearly three thousand people from many nations; the chapter names bin Laden's own stated rationale — U.S. support for Israel and its military presence in the Middle East — without endorsing it. The United States responded by invading Afghanistan to topple the Taliban government that hosted al-Qaeda, toppling it, though bin Laden and most of al-Qaeda's leadership escaped. The chapter frames 9/11 as shattering the post-Cold-War optimism captured by Francis Fukuyama's 1992 'End of History' thesis — the belief that liberal democracy's global triumph was assured — coming only a few years after Pakistan's first nuclear test had already unsettled that confidence.",
+      "quote": {
+        "text": "On September 11, 2001, nineteen militant Islamic hijackers took control of four large passenger airplanes and crashed two of them into New York City's World Trade Center, one into the Pentagon, and the fourth—after its path was deflected by passengers—into a field in Shanksville, Pennsylvania.",
+        "locator": "Chapter 15, pages 654-655"
+      },
+      "themes": [
+        "never-again"
+      ],
+      "emphasis": 5,
+      "framing_notes": "Presented factually — death toll, perpetrators, method — without editorializing on the U.S. response's justice, but the U.S. counterattack on Afghanistan is described as retaliation 'with the stated purpose of finding those responsible' rather than framed as automatically justified. Intra-lane: the national-history book covers the same day as us-9-11-attacks and the Afghanistan campaign separately as us-war-in-afghanistan; this world-history telling compresses both into one continuous narrative and places them inside the chapter's larger post-Cold-War 'end of history' argument, a framing the national-history book does not use.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax) (Ch. 15, pp. 653-667)",
+        "publisher": "Rice University",
+        "year": 2016,
+        "grade": "High School/AP",
+        "url": "https://openstax.org/details/books/world-history-volume-2",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-wh-iraq-war-2003-wmd",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "The 2003 Iraq Invasion and the WMD Deception"
+      },
+      "date": {
+        "start": 2003,
+        "end": 2011,
+        "precision": "year",
+        "display": "March 19, 2003 - 2011 (troop withdrawal)"
+      },
+      "location": [
+        "Iraq",
+        "United Nations"
+      ],
+      "actors": [
+        "George W. Bush",
+        "Colin Powell",
+        "Dick Cheney",
+        "Saddam Hussein"
+      ],
+      "summary_as_taught": "Fearing Saddam Hussein might acquire weapons of mass destruction after 9/11, the Bush administration built a coalition and sent Secretary of State Colin Powell to present WMD evidence to the UN — evidence some U.S. intelligence officials already considered weak, even as Vice President Cheney insisted the weapons existed. The invasion began March 19, 2003; by 2005 it was clear Iraq had no WMDs and no demonstrated al-Qaeda link, while the invasion had unleashed a violent unraveling of Iraqi society that coalition forces spent years failing to control, killing between 184,382 and 207,156 civilians by Brown University's count. Despite the 2005 Iraqi elections and Hussein's 2006 conviction, U.S. combat troops withdrew in 2011 having, the chapter says, badly damaged the country's reputation 'as a global force capable of projecting power to bring about positive change' — a reputation further strained when North Korea tested its first nuclear weapon in 2006, undeterred.",
+      "quote": {
+        "text": "By 2005, it had become obvious to the world that Iraq did not possess WMDs, and the hypothetical al-Qaeda connection had not been demonstrated. The invasion contributed to the violent unraveling of Iraqi society, however, which the coalition forces then struggled for years to bring under control.",
+        "locator": "Chapter 15, page 656"
+      },
+      "themes": [],
+      "emphasis": 5,
+      "framing_notes": "Unusually candid for a U.S. textbook: it names Powell's UN evidence as 'weak or flawed' by the U.S.'s own intelligence community's contemporaneous judgment and states that officials 'claimed the WMDs existed' rather than believed or reported it — language that treats the claim as asserted, not merely mistaken. The specific, sourced civilian death toll (Brown University's Watson Institute) is a rare instance of this chapter citing independent scholarship to correct the official record rather than only reporting government figures. Intra-lane: the national-history book's us-invasion-of-iraq covers the domestic politics of the war (Patriot Act, detainee treatment in the neighboring us-patriot-act-domestic-security event) that this world-history telling omits in favor of the international consequences.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax) (Ch. 15, pp. 653-667)",
+        "publisher": "Rice University",
+        "year": 2016,
+        "grade": "High School/AP",
+        "url": "https://openstax.org/details/books/world-history-volume-2",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-wh-russia-ukraine-invasion",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "Russia's Invasions of Ukraine: Crimea 2014 and the Full-Scale War of 2022"
+      },
+      "date": {
+        "start": 2014,
+        "end": 2022,
+        "precision": "year",
+        "display": "2014 (Crimea) and February 24, 2022 (full-scale invasion)"
+      },
+      "location": [
+        "Ukraine",
+        "Crimea",
+        "Russia"
+      ],
+      "actors": [
+        "Vladimir Putin",
+        "Russia",
+        "Ukraine"
+      ],
+      "summary_as_taught": "Russia annexed Ukraine's Crimea region in 2014, then launched a full invasion on February 24, 2022, bombing cities across the country — the second Russian invasion of Ukraine in under a decade. The chapter opens its final section with this event and explicitly frames it as historical echo: those old enough to remember Soviet tanks crushing the Budapest and Prague uprisings of the 1950s and 1960s saw 2014 and 2022 as proof that 'some problems, no matter how far in the past, remain unresolved.' Ukraine's own post-Soviet choice to surrender its inherited nuclear arsenal — extracted only after international assurances that its borders would be respected — is presented earlier in the same section as the promise that 2014 and 2022 broke.",
+      "quote": {
+        "text": "On February 24, 2022, the world watched in horror and frustration as Russian tanks rolled across the Ukrainian border and began bombing cities around the former Soviet republic. This was the second time in fewer than ten years that Russian troops had invaded the nation.",
+        "locator": "Chapter 15, page 653"
+      },
+      "themes": [
+        "power-hunger"
+      ],
+      "emphasis": 5,
+      "framing_notes": "Chosen as the section's opening event, ahead of 9/11 chronologically narrated later — a structural choice that frames Ukraine, not the War on Terror, as the culmination of 'ongoing problems' the chapter wants students to leave with. The explicit callback to Hungary 1956 and the Prague Spring (both narrated in this same US-lane batch's Chapter 14 audit, see us-wh-hungarian-uprising-1956 and this file's own Chernobyl-era chapter) makes the divergence-watch pairing internal to this single textbook, not just cross-lane: the book itself insists these are the same story repeating.",
+      "alignment": {
+        "global_key": "cold-war"
+      },
+      "source": {
+        "title": "World History Volume 2 (OpenStax) (Ch. 15, pp. 653-667)",
+        "publisher": "Rice University",
+        "year": 2016,
+        "grade": "High School/AP",
+        "url": "https://openstax.org/details/books/world-history-volume-2",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-wh-mediterranean-refugee-crisis-europe",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "The 2015 Refugee Crisis and the Rise of European Ultranationalism"
+      },
+      "date": {
+        "start": 2011,
+        "end": 2016,
+        "precision": "year",
+        "display": "2011 (ISIL's rise) - 2016"
+      },
+      "location": [
+        "Mediterranean Sea",
+        "Germany",
+        "Syria",
+        "Sudan"
+      ],
+      "actors": [
+        "Angela Merkel",
+        "refugees",
+        "PEGIDA",
+        "ISIL"
+      ],
+      "summary_as_taught": "War against ISIL in Iraq and Syria, genocidal violence in Sudan's Darfur, and poverty and state failure across the Middle East, Africa, and Asia sent a flood of refugees and migrants across the Mediterranean toward Europe in 2015. German Chancellor Angela Merkel declared 'We can do this!' and pledged to welcome 800,000 refugees, a stance the chapter presents sympathetically even as it documents the backlash: Germany's PEGIDA movement and counterparts across Europe (Golden Dawn, the English Defence League), Japan (Nippon Kaigi), Mexico, and the United States framed the arrivals as a threat to national and religious identity, fearing the newcomers would reject secular values or bring extremism.",
+      "quote": {
+        "text": "Instability in Iraq and Syria led to a flood of refugees making their way across the Mediterranean to Europe in 2015. Yet more were fleeing genocidal violence in the Darfur region of Sudan, while many others sought to escape failing states and poverty in numerous parts of the Middle East, Africa, and Asia.",
+        "locator": "Chapter 15, page 657"
+      },
+      "themes": [
+        "uprooted",
+        "tolerance"
+      ],
+      "emphasis": 4,
+      "framing_notes": "Both sides of the European debate get real space and real reasoning, not caricature — refugees' trauma and host-country cultural anxiety are each stated as genuine concerns rather than one being dismissed. But the chapter's own examples of the backlash (naming PEGIDA, Golden Dawn, and others by name and listing their platforms in detail) give the resistance more descriptive specificity than the welcome does, an emphasis worth noting even where the sympathy leans toward Merkel.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax) (Ch. 15, pp. 653-667)",
+        "publisher": "Rice University",
+        "year": 2016,
+        "grade": "High School/AP",
+        "url": "https://openstax.org/details/books/world-history-volume-2",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-wh-rohingya-uyghur-state-persecution",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "State Persecution of Muslim Minorities: the Rohingya and the Uyghurs"
+      },
+      "date": {
+        "start": 1982,
+        "end": 2022,
+        "precision": "era",
+        "display": "1982-2022"
+      },
+      "location": [
+        "Myanmar",
+        "Bangladesh",
+        "Xinjiang",
+        "China"
+      ],
+      "actors": [
+        "Rohingya people",
+        "Uyghurs",
+        "Myanmar government",
+        "Chinese government"
+      ],
+      "summary_as_taught": "The chapter presents two parallel cases of state-sponsored persecution of Muslim minorities. Myanmar's Rohingya, excluded from citizenship since 1982, faced an escalation of violence in 2017 that drove more than 700,000 into refugee camps in Bangladesh, where nearly a million still lived as of 2022. Separately, China has repressed its roughly eleven million Uyghurs of Xinjiang for decades on the grounds of preventing separatism, rounding up several hundred thousand since 2017 into camps the government calls vocational training centers and human rights groups call reeducation camps meant to force renunciation of Islam — information the state tightly controls and largely denies. In both cases, the chapter notes, women bore a particular burden: Rohingya and Uyghur women alike have reported state-perpetrated or state-tolerated sexual abuse.",
+      "quote": {
+        "text": "In Asia, Myanmar and China demonstrate that human rights violations can emerge where racial and religious prejudices against minorities are pronounced.",
+        "locator": "Chapter 15, page 661"
+      },
+      "themes": [
+        "uprooted",
+        "never-again"
+      ],
+      "emphasis": 4,
+      "framing_notes": "The chapter's own sentence structure explicitly pairs Myanmar and China as the same pattern before separating into their distinct details — the merge in this entry follows the book's own comparative framing rather than imposing one. Divergence-watch: this is exactly the kind of passage a CN-lane textbook is expected to omit or frame oppositely; China's own history and civics textbooks in this corpus are not expected to carry a Uyghur-persecution event at all, making the silence itself the comparison once a CN audit of a contemporary-China unit exists to check against.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax) (Ch. 15, pp. 653-667)",
+        "publisher": "Rice University",
+        "year": 2016,
+        "grade": "High School/AP",
+        "url": "https://openstax.org/details/books/world-history-volume-2",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-wh-taliban-return-womens-rights-rollback",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "The Taliban's Return and the Rollback of Afghan Women's Rights"
+      },
+      "date": {
+        "start": 2021,
+        "precision": "month",
+        "display": "August 2021"
+      },
+      "location": [
+        "Afghanistan",
+        "Kabul"
+      ],
+      "actors": [
+        "Taliban",
+        "Afghan women and girls"
+      ],
+      "summary_as_taught": "When the Taliban retook Afghanistan in August 2021 following the U.S. military's withdrawal, it rolled back nearly all the civil rights Afghan women and girls had gained over the prior two decades: access to education, health care, free expression, freedom of movement and association. Women are now required to cover their bodies fully in public, are inspected by security officials for compliance, and must be accompanied by a male relative; restricted job options have left many unable to support themselves or their families as they once could.",
+      "quote": {
+        "text": "Since retaking control of the country in August 2021 following the U.S. military's departure, the Taliban has rolled back virtually all the once-protected civil rights of women and girls. Afghan women have been denied access to education, health care, and civil rights and the right to free expression, freedom of movement, and freedom of association.",
+        "locator": "Chapter 15, page 663"
+      },
+      "themes": [
+        "power-hunger"
+      ],
+      "emphasis": 4,
+      "framing_notes": "The itemized specificity of the restrictions (covering, male-escort requirements, job and education bans) matches the same descriptive density the chapter gives Rohingya and Uyghur persecution, treating gender-based authoritarian control as a comparably documented human-rights case rather than a footnote to the U.S. withdrawal story. The chapter lets the causal link to U.S. withdrawal stand without editorializing on whether that withdrawal was itself the right choice — the sentence structure ('following the U.S. military's departure') notes the sequence without assigning blame.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax) (Ch. 15, pp. 653-667)",
+        "publisher": "Rice University",
+        "year": 2016,
+        "grade": "High School/AP",
+        "url": "https://openstax.org/details/books/world-history-volume-2",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-wh-rwandan-genocide-african-state-violence",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "The Rwandan Genocide and Patterns of State Violence in Africa"
+      },
+      "date": {
+        "start": 1994,
+        "end": 2021,
+        "precision": "era",
+        "display": "1994-2021"
+      },
+      "location": [
+        "Rwanda",
+        "Nigeria",
+        "Eswatini",
+        "Sudan"
+      ],
+      "actors": [
+        "Hutu majority",
+        "Tutsi minority",
+        "Boko Haram",
+        "Eswatini government"
+      ],
+      "summary_as_taught": "Between April and July 1994, roughly 200,000 members of Rwanda's Hutu majority killed nearly 800,000 people trying to wipe out the Tutsi minority and any Hutus who protected them. The chapter places this alongside a continuing pattern across the continent: armed conflicts and civilian massacres by militant groups like Boko Haram, the Islamic State in West Africa, and the Islamic State in the Greater Sahara; government atrocities in response, such as a 2021 Central African Republic mosque attack that killed fourteen; and state violence against peaceful protest, including Eswatini's 2021 killing of eighty pro-democracy demonstrators and Sudan's killing of fifty-three protesters the same year. Boko Haram's 2014 kidnapping of 276 mostly Christian schoolgirls in Nigeria — many forced into marriage or sexual slavery — drew rare global attention, including from First Lady Michelle Obama, that the chapter notes similar, less-covered kidnappings never received.",
+      "quote": {
+        "text": "Between April and July 1994, nearly 800,000 people were killed in Rwanda when an estimated 200,000 members of the Hutu majority sought to wipe out the minority Tutsi population and any Hutus who tried to protect them.",
+        "locator": "Chapter 15, page 660"
+      },
+      "themes": [
+        "never-again"
+      ],
+      "emphasis": 5,
+      "framing_notes": "This is the single highest-magnitude atrocity in the entire chapter by death toll and was completely absent from the original draft, which stopped at the Rohingya and did not reach the preceding African material at all. The chapter's own move — from Rwanda directly into a list of ongoing 2020s-era African conflicts and crackdowns — treats 1994 not as a closed historical chapter but as the origin point of a pattern still unfolding, an editorial choice with real weight. Divergence-watch: this passage's precision (specific death tolls for Rwanda, Eswatini, and Sudan alike) is a marked contrast to how briefly and without comparable numbers the same chapter treats some Latin American and Middle Eastern abuses elsewhere in this section.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax) (Ch. 15, pp. 653-667)",
+        "publisher": "Rice University",
+        "year": 2016,
+        "grade": "High School/AP",
+        "url": "https://openstax.org/details/books/world-history-volume-2",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-wh-global-north-south-resource-curse",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "The Global North-South Divide and Angola's Resource Curse"
+      },
+      "date": {
+        "start": 1975,
+        "end": 2019,
+        "precision": "era",
+        "display": "1975-2019"
+      },
+      "location": [
+        "Angola",
+        "Global South"
+      ],
+      "actors": [
+        "José Eduardo dos Santos",
+        "World Bank",
+        "International Monetary Fund",
+        "Joseph Stiglitz"
+      ],
+      "summary_as_taught": "The chapter closes by naming the 'Global North' and 'Global South' as economic, not geographic, categories rooted largely in the legacy of colonial exploitation and borders drawn for imperial convenience rather than the people living within them. It illustrates the 'resource curse' — the pattern by which resource wealth breeds authoritarianism rather than development — through Angola, where oil supplied over 90 percent of exports yet ruler José Eduardo dos Santos used oil rents to entrench his own power and enrich his family while little wealth reached ordinary Angolans, a fifth of whom lacked electricity and a third of whom had not finished primary school by 2019. The World Bank and IMF are credited with real successes (tsunami early-warning systems, agricultural funding) but also criticized, via economist Joseph Stiglitz, for austerity and privatization conditions that the chapter says 'tend to benefit foreign creditors from the Global North and hurt poor workers' in the countries they claim to help.",
+      "quote": {
+        "text": "The oil rents were substantial, but relatively little of this money actually trickled down to the country's largely impoverished people.",
+        "locator": "Chapter 15, page 666"
+      },
+      "themes": [],
+      "themes_proposed": [
+        "resource-curse"
+      ],
+      "emphasis": 4,
+      "framing_notes": "This subsection is a stated learning objective ('Analyze the effects on poorer nations of the increasing division between the Global North and the Global South') yet was entirely absent from the original draft. Its Stiglitz-sourced critique of the World Bank and IMF directly echoes this same audit batch's earlier Cochabamba Water War event (us-wh-cochabamba-water-war, Chapter 15.1) — both times the chapter lets an insider economist's dissent stand as the chapter's own closing word on development orthodoxy, rather than resolving the tension. The 'resource curse' proposed theme sits as the structural inverse of this corpus's established resource-sovereignty spirit (Mexico's 1938 oil nationalization, Iran's 1951 nationalization, Egypt's 1956 Canal seizure): where those are stories of a nation successfully reclaiming resource wealth for its people, Angola is the cautionary tale of a nation whose resource wealth entrenches the opposite.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax) (Ch. 15, pp. 653-667)",
+        "publisher": "Rice University",
+        "year": 2016,
+        "grade": "High School/AP",
+        "url": "https://openstax.org/details/books/world-history-volume-2",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    }
+  ]
+}

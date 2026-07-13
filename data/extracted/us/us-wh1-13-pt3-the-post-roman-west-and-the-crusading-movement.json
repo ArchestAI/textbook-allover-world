@@ -1,0 +1,299 @@
+{
+ "_note": "US WORLD HISTORY VOLUME 1, CHAPTER 13 PART 3 (sec 13.4 The Crusading Movement, pp. 563-578) — audited and promoted from the single US-jurisdiction (Haiku gap-draft, unflagged) draft; deepseek never drafted this unit. Tier-3 audit 2026-07-13. The draft's 4 events (First Crusade, Outremer founding, Saladin/Hattin, Third Crusade) covered less than half the section's own narrative arc, which the chapter itself organizes as 'The First, Second, and Third Crusades' (all three named in its own subheading, but the draft skipped the Second entirely), plus two further named subsections the draft skipped outright: 'Experiencing the Crusades' (Outremer's society, toleration, and trade, with the chapter's only boxed primary source — Usama ibn Munqidh) and 'Later Crusading' (the Fourth Crusade's 1204 sack of Constantinople, the movement's transformation and decline through the fall of Acre in 1291, and a 'Modern Crusade?' epilogue on post-9/11 rhetoric). Restored all four omissions as new events. Three retained quotes were also repaired: two exceeded the 2-sentence limit by silently splicing non-adjacent sentences, and one (Outremer founding) was not verbatim (mis-transcribed 'the crusaders' for the source's 'The crusading armies' and ran into a Figure caption). Page locators are estimated proportionally from the chapter's printed-page header (563-578); this source file carries no embedded page markers.",
+ "events": [
+  {
+   "id": "us-wh1-13-first-crusade-jerusalem",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "The First Crusade and the Capture of Jerusalem"
+   },
+   "date": {
+    "start": 1096,
+    "end": 1099,
+    "precision": "year",
+    "display": "1096–1099 CE"
+   },
+   "location": ["Anatolia", "Antioch", "Jerusalem", "Syria", "Palestine", "Constantinople"],
+   "actors": ["Pope Urban II", "Peter the Hermit", "Byzantine Emperor Alexios I", "Crusader armies", "Seljuk Turks"],
+   "summary_as_taught": "The First Crusade (1096–1099) is presented as the movement's one true success: 'of all the Crusades, this was the only one that accomplished its objective.' The chapter contrasts the doomed followers of Peter the Hermit, ferried into Anatolia by the Byzantines and destroyed almost to a man, with the better-organized aristocratic armies that fought a bloody siege at Antioch and then broke faith with Emperor Alexios by keeping the city for a Norman lord rather than returning it as promised. Reaching Jerusalem in the summer of 1099, the crusaders fasted and circled its walls as penitents before storming the city and massacring its Muslim and Jewish inhabitants — 'an act that shocked Muslims and Christians alike.' Victory let them found the Crusader States, or Outremer ('overseas'), claiming Jerusalem as capital.",
+   "quote": {
+    "text": "Before attacking the city, the crusaders fasted and walked around its walls as penitents, an act that shows the blending of pilgrimage with armed conflict. The crusaders then took the city, and in an act that shocked Muslims and Christians alike, they massacred the Muslim and Jewish inhabitants.",
+    "locator": "p. 571"
+   },
+   "themes": [],
+   "emphasis": 5,
+   "framing_notes": "The chapter leads with the First Crusade's uniqueness — 'of all the Crusades, this was the only one that accomplished its objective' — a framing it keeps returning to as the later crusades fail. It dwells on the moral contradiction of 'armed pilgrimage': fasting and penitential walking around the walls immediately followed by a massacre it says 'shocked Muslims and Christians alike,' without softening or omitting that Jewish as well as Muslim residents were killed. The broken promise to Alexios over Antioch is narrated as the origin of the crusader–Byzantine rift that recurs through the whole movement. Divergence-watch: Turkey's Tarih 10 (tr-hacli-seferleri) tells this same campaign from the receiving end — İznik lost, but Kılıç Arslan I's resistance kept Anatolia from falling — naming Muslim disunity, not crusader piety, as the reason Jerusalem fell; Greece's own First Crusade unit (gr-first-crusade-proclamation) is explicitly source-critical, rejecting the chroniclers' claim that Turkish atrocities caused the crusade and naming papal power politics and land-hunger as the real drivers, closing on a 'bleak balance sheet' that none of the crusade's proclaimed aims were achieved; Ethiopia's world-history unit (et-crusades-holy-land) likewise frames the whole movement around its ultimate failure ('the Christians could not hold it') rather than treating 1099 as the singular triumph this chapter does.",
+   "source": {
+    "title": "World History Volume 1 (OpenStax) (pp. 563-578)",
+    "publisher": "OpenStax / Rice University",
+    "year": null,
+    "grade": "High School",
+    "url": "https://openstax.org/details/books/world-history-volume-1",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "crusades",
+    "wikidata": "Q12546"
+   }
+  },
+  {
+   "id": "us-wh1-13-crusader-states-outremer",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "The Establishment of the Crusader States (Outremer)"
+   },
+   "date": {
+    "start": 1099,
+    "precision": "year",
+    "display": "1099 CE"
+   },
+   "location": ["Edessa", "Antioch", "Tripoli", "Jerusalem", "Syria", "Palestine"],
+   "actors": ["Crusader aristocracy", "Byzantine Emperor Alexios I"],
+   "summary_as_taught": "After capturing Jerusalem, the crusading armies secured their gains by founding four Crusader States — the County of Edessa, the Principality of Antioch, the County of Tripoli, and the Kingdom of Jerusalem — collectively called Outremer ('overseas') by the French, with Jerusalem as their capital. The chapter turns almost immediately from triumph to fragility: Outremer had alienated Byzantium by keeping cities like Antioch rather than returning them as promised, its European aristocrats and knights fought each other over land 'even when faced with a common enemy,' and the new states were chronically short of soldiers because so few Europeans stayed. These structural weaknesses, laid out just after the conquest, set up everything that follows — Zengi's capture of Edessa, Saladin's later victories, and the eventual collapse of the Crusader States.",
+   "quote": {
+    "text": "The crusading armies then took other important cities in the area, and to secure their control they established the four Crusader States: the County of Edessa, the Principality of Antioch, the County of Tripoli, and the Kingdom of Jerusalem.",
+    "locator": "p. 571"
+   },
+   "themes": ["state-building"],
+   "emphasis": 3,
+   "framing_notes": "The chapter pivots almost at once from celebrating the conquest to cataloguing Outremer's built-in weaknesses — broken promises to Byzantium, aristocratic infighting over land, a permanent shortage of settlers — read together as the reasons the Crusader States could not hold what they had won, well before Zengi or Saladin appear on the page. Political title-craft is foregrounded here (four named states, the French coinage 'Outremer,' Jerusalem as capital) more than any account of how these territories were actually governed day to day; that fuller social picture — taxation, administration, coexistence with local populations — is reserved for the later 'Experiencing the Crusades' section (see us-wh1-13-experiencing-crusades-outremer-society).",
+   "source": {
+    "title": "World History Volume 1 (OpenStax) (pp. 563-578)",
+    "publisher": "OpenStax / Rice University",
+    "year": null,
+    "grade": "High School",
+    "url": "https://openstax.org/details/books/world-history-volume-1",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "crusades",
+    "wikidata": "Q12546"
+   }
+  },
+  {
+   "id": "us-wh1-13-second-crusade-edessa",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "The Second Crusade: The Loss of Edessa and a Disaster in Anatolia"
+   },
+   "date": {
+    "start": 1147,
+    "end": 1149,
+    "precision": "year",
+    "display": "1147–1149 CE"
+   },
+   "location": ["Edessa", "Anatolia", "Holy Land", "France", "Germany"],
+   "actors": ["Imad al-Din Zengi", "Bernard of Clairvaux", "King Louis VII of France", "King Conrad III of Germany", "Byzantine Emperor"],
+   "summary_as_taught": "A generation after the First Crusade's triumph, Outremer's position eroded: the Turkic aristocrat Imad al-Din Zengi, cultivating a reputation as a defender of Islam even while spending 'most of his career ruthlessly scheming against other Muslim rulers,' captured the County of Edessa, and his assassination did nothing to relieve the danger. The loss prompted the pope to call the Second Crusade (1147–1149), preached by a new generation led by Bernard of Clairvaux — who also wrote the rule for the new Knights Templar order — and fought under King Louis VII of France and King Conrad III of Germany. The armies were defeated in separate battles in Anatolia and few soldiers reached the Holy Land; many blamed the Byzantine emperor, 'who had learned to be distrustful of European armies,' while Bernard himself was humiliated and apologized to the pope, blaming the crusaders' own sins for the defeat. The chapter calls it 'a disaster that seemed as complete as the First Crusade had looked miraculous.'",
+   "quote": {
+    "text": "Bernard of Clairvaux was humiliated and apologized to the pope, claiming the sins of the crusaders had caused the defeat. It was a disaster that seemed as complete as the First Crusade had looked miraculous.",
+    "locator": "p. 573"
+   },
+   "themes": ["defeat-reckoning"],
+   "emphasis": 3,
+   "framing_notes": "Named in the subsection's own title ('The First, Second, and Third Crusades'), the Second Crusade gets a compressed but pointed telling built around failure and blame — Bernard of Clairvaux's public humiliation, the pinning of defeat on 'the sins of the crusaders,' and the explicit 'miraculous'/'disaster' contrast with 1099. The chapter also credits this crusade's preaching moment with founding the Knights Templar's rule, tying military-religious order-building to the failure narrative rather than to a victory. Zengi himself is drawn ambivalently — 'praised as a defender of Islam' by Muslims even though he spent his career 'ruthlessly scheming against other Muslim rulers' — a rare moment where this US book applies the same skeptical, propaganda-aware reading to a Muslim leader's public image that Greece's own textbook applies to crusader recruitment rhetoric (gr-first-crusade-proclamation).",
+   "source": {
+    "title": "World History Volume 1 (OpenStax) (pp. 563-578)",
+    "publisher": "OpenStax / Rice University",
+    "year": null,
+    "grade": "High School",
+    "url": "https://openstax.org/details/books/world-history-volume-1",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "crusades",
+    "wikidata": "Q12546"
+   }
+  },
+  {
+   "id": "us-wh1-13-saladin-hattin-1187",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "Saladin's Rise and the Battle of the Horns of Hattin"
+   },
+   "date": {
+    "start": 1187,
+    "precision": "year",
+    "display": "1187 CE"
+   },
+   "location": ["Syria", "Egypt", "Horns of Hattin (Israel)", "Jerusalem"],
+   "actors": ["Saladin (Salah al-Din)", "Imad al-Din Zengi's successors", "Crusader nobility"],
+   "summary_as_taught": "Zengi's successors, 'well liked, even by crusaders,' strove to unite the Muslim princes in jihad against Outremer; the most famous, Salah al-Din — Saladin in the Christian world — is introduced as 'humane, fair-minded, and, in Christians terms, chivalrous.' He expanded his territory from Syria into Egypt, founded the Ayyubid dynasty from the ashes of the Shia Fatimid Caliphate, and took up his religious calling to wage jihad against the crusaders. In 1187, after years of gathering allies and eroding the military power of Outremer, he destroyed the crusaders at the Battle of the Horns of Hattin; within months, Jerusalem fell to Saladin.",
+   "quote": {
+    "text": "In 1187, after years of gathering allies and eroding the military power of Outremer, he destroyed the crusaders at the Battle of the Horns of Hattin (in today’s Israel). Within months, Jerusalem fell to Saladin.",
+    "locator": "p. 573"
+   },
+   "themes": [],
+   "emphasis": 5,
+   "framing_notes": "Saladin is introduced with admiring but hedged language — humane, fair-minded, and chivalrous 'in Christians terms,' a phrase that frames the compliment as filtered through a foreign value system rather than asserted outright in the book's own voice; the fuller, unqualified 'hero' label appears only once the story reaches the Third Crusade and Richard the Lionhearted (see us-wh1-13-third-crusade). Zengi's mixed portrait one paragraph earlier — publicly 'praised as a defender of Islam' while privately 'ruthlessly scheming' — sets Saladin up, by contrast, as the successor whose piety and unity-building are not undercut by the same cynicism. Divergence-watch: Egypt's own textbook (eg-battle-hattin) tells this battle as 'the climax of the anti-Crusader struggle,' opens with Reynald de Châtillon's caravan raids as the sole trigger, closes on Saladin sparing King Guy while personally executing Reynald, and tags the recovery of Jerusalem with its own section title 'liberation' (تحرير) — a charged word this US chapter avoids, preferring the neutral 'Jerusalem fell to Saladin.' This US account also omits Reynald's truce-breaking trigger and any casualty or ransom detail on either side, keeping the battle a matter of generalship and alliance-building rather than grievance and mercy.",
+   "source": {
+    "title": "World History Volume 1 (OpenStax) (pp. 563-578)",
+    "publisher": "OpenStax / Rice University",
+    "year": null,
+    "grade": "High School",
+    "url": "https://openstax.org/details/books/world-history-volume-1",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "crusades",
+    "wikidata": "Q12546"
+   }
+  },
+  {
+   "id": "us-wh1-13-third-crusade",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "The Third Crusade: Richard the Lionhearted and the Treaty with Saladin"
+   },
+   "date": {
+    "start": 1189,
+    "end": 1192,
+    "precision": "year",
+    "display": "1189–1192 CE"
+   },
+   "location": ["Mediterranean", "Cyprus", "Palestine coastline", "Holy Land"],
+   "actors": ["Richard I of England (Richard the Lionhearted)", "Holy Roman Emperor", "King of France", "Saladin"],
+   "summary_as_taught": "Alarmed that Outremer might be 'wiped off the map' after Hattin, and determined to retake Jerusalem, kings from England, the Holy Roman Empire, and France, along with other princes, answered the call to the Third Crusade (1189–1192). On arrival the crusaders fell to squabbling with each other and with Outremer's own aristocracy, so they managed only to take Cyprus and the Holy Land's coastline, never breaking through inland. Richard I of England — 'known in popular stories as Richard the Lionhearted' — ultimately negotiated a treaty with Saladin leaving Jerusalem under Muslim rule but guaranteeing Christian pilgrims free access to the city, and the chapter credits both leaders as 'examples of chivalric virtue in Europe and heroes of their respective religions.' It closes the episode as bittersweet: 'one of the last successes the crusaders were to have in the Holy Land.'",
+   "quote": {
+    "text": "Eventually, Richard I of England, known in popular stories as Richard the Lionhearted, negotiated a treaty with Saladin that left Jerusalem under Muslim control but allowed Christian pilgrims to freely visit the city. Both Saladin and Richard were praised as examples of chivalric virtue in Europe and heroes of their respective religions.",
+    "locator": "pp. 573–574"
+   },
+   "themes": ["heroism"],
+   "emphasis": 5,
+   "framing_notes": "The chapter grants both Richard and Saladin the same honorific in the same sentence — 'heroes of their respective religions' — the clearest case in this unit of the book crediting Muslim and Christian leaders with parallel virtue rather than favoring one side's telling. Failure is narrated candidly: infighting among the crusaders and with Outremer's own aristocracy, not merely Muslim strength, is named as the reason they never moved inland, and the negotiated Jerusalem-under-Muslim-rule outcome is presented as the practical best available rather than dressed up as a win. The closing line — 'one of the last successes' — signals mid-chapter that the movement's decline is coming, setting up the Fourth Crusade and 'Later Crusading' material that follows (us-wh1-13-fourth-crusade-sack-constantinople, us-wh1-13-later-crusading-decline-fall-of-acre).",
+   "source": {
+    "title": "World History Volume 1 (OpenStax) (pp. 563-578)",
+    "publisher": "OpenStax / Rice University",
+    "year": null,
+    "grade": "High School",
+    "url": "https://openstax.org/details/books/world-history-volume-1",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "crusades",
+    "wikidata": "Q12546"
+   }
+  },
+  {
+   "id": "us-wh1-13-experiencing-crusades-outremer-society",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "Experiencing the Crusades: Coexistence, Toleration, and Trade in Outremer"
+   },
+   "date": {
+    "start": 1099,
+    "end": 1291,
+    "precision": "era",
+    "display": "1099–1291 CE (the life of the Crusader States)"
+   },
+   "location": ["Outremer", "Jerusalem", "Antioch", "Syria", "Venice", "Genoa", "Constantinople", "Acre"],
+   "actors": ["Usama ibn Munqidh", "Knights Templar", "Italian merchants of Venice and Genoa", "Marco Polo", "native Christian, Muslim, and Jewish communities"],
+   "summary_as_taught": "Beyond the battles, the chapter devotes a full section to daily life in Outremer: initial 'ignorance and religious bigotry' led crusaders to expel or kill Muslim and Jewish populations in some places, but policies of toleration and protection emerged — less from principle than from necessity, since 'lords needed workers, and if they could not be had, then native communities had to be preserved, not brutalized.' Government stayed feudal in form, but native populations paid taxes in cash or goods rather than owing serf labor, and Muslim scribes and Islamic and Jewish courts continued to function. The Muslim poet-warrior Usama ibn Munqidh, who 'could count Christians among his friends,' is quoted describing Templar friends protecting his right to pray toward Mecca from a newly arrived, ignorant crusader. The chapter also credits Italian merchants from Venice and Genoa, who profited shipping pilgrims and fighters and won trading posts in Constantinople, Antioch, and Acre, with connecting Europe to Afro-Eurasian trade routes and inspiring the age of exploration that produced Marco Polo.",
+   "quote": {
+    "text": "One day I entered this mosque . . . and stood up in the act of praying, upon which one of the Franks rushed upon me, got hold of me and turned my face eastward saying ‘This is the way thou shouldst pray.’ A group of Templars hasted to him, seized him and repelled him from me.",
+    "translation_en": "One day I entered this mosque . . . and stood up in the act of praying, upon which one of the Franks rushed upon me, got hold of me and turned my face eastward saying 'This is the way thou shouldst pray.' A group of Templars hasted to him, seized him and repelled him from me.",
+    "locator": "p. 575 (box 'A Muslim View of the Crusades' / 'In Their Own Words' — Usama ibn Munqidh, Memoirs of an Arab-Syrian Gentleman, trans. P.K. Hitti)"
+   },
+   "themes": ["tolerance", "exploration"],
+   "emphasis": 4,
+   "framing_notes": "This section supplies the human texture the battle narrative skips: the Usama ibn Munqidh excerpt is the chapter's only sustained non-Christian first-person voice, used to show a Muslim intellectual who both counted crusaders as friends and 'admonished his readers never to trust the Franks' — nuance rather than a single verdict. The book is explicit that toleration was pragmatic rather than principled ('less to do with the crusaders' growing familiarity... and more to do with the lack of settlers from Europe'), avoiding a rosier coexistence narrative even while describing real cooperation. The trade material folds the Crusades into a celebratory story about Europe's opening to the world — Venetian and Genoese merchants, spices and silk from China, Marco Polo — giving the movement's economic legacy a more positive framing than its religious or military one. No sibling lane in this corpus currently extracts comparable Outremer social/economic material; Turkey's Tarih 10 covers pragmatic toleration through a different example (Mehmet II's later autonomy grants) outside its crusades unit, and Ethiopia's world-history unit stops at the military balance sheet without describing Outremer's internal society.",
+   "source": {
+    "title": "World History Volume 1 (OpenStax) (pp. 563-578)",
+    "publisher": "OpenStax / Rice University",
+    "year": null,
+    "grade": "High School",
+    "url": "https://openstax.org/details/books/world-history-volume-1",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "crusades",
+    "wikidata": "Q12546"
+   }
+  },
+  {
+   "id": "us-wh1-13-fourth-crusade-sack-constantinople",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "The Fourth Crusade and the Sack of Constantinople"
+   },
+   "date": {
+    "start": 1202,
+    "end": 1204,
+    "precision": "year",
+    "display": "1202–1204 CE"
+   },
+   "location": ["Zara (Dalmatian coast)", "Constantinople", "Byzantine Empire"],
+   "actors": ["Pope Innocent III", "Crusaders of the Fourth Crusade", "Venetian leadership", "Byzantine Empire"],
+   "summary_as_taught": "Enthusiasm for crusading was waning by 1202, when Pope Innocent III called for a new expedition; wary of the overland Anatolian route and, after years of accumulated distrust, of Constantinople too, the crusaders hired Venetian ships to sail directly to the Holy Land. When they could not pay their passage, Venice's leader redirected them to attack the Christian port of Zara, a Venetian trade rival — a diversion that got the whole army excommunicated by a furious pope. The crusaders then sailed on to Constantinople, were drawn into Byzantine court politics through 'a complicated attempt to put a pro-crusader emperor on the throne,' and ended by attacking and sacking the city itself: 'a city that had stood against countless enemies for nearly a thousand years had been crushed.' The chapter calls the sack 'a deep betrayal of the Greek Christians and of crusading ideals,' noting it wrecked relations between the Catholic and Orthodox churches even as Catholics set up a short-lived Latin Empire there.",
+   "quote": {
+    "text": "The crusaders continued to Constantinople, where they became involved in the internal politics of the Byzantine Empire and attacked the city, sacking it after a complicated attempt to put a pro-crusader emperor on the throne. A city that had stood against countless enemies for nearly a thousand years had been crushed.",
+    "locator": "p. 576"
+   },
+   "themes": [],
+   "emphasis": 5,
+   "framing_notes": "This is the chapter's most self-critical turn: the sack is called 'a deep betrayal of the Greek Christians and of crusading ideals' in the book's own voice, and the causal chain is laid entirely at Venetian commercial interest (the Zara detour) and crusader political opportunism (the 'pro-crusader emperor' scheme), not at any Byzantine or Muslim provocation — Innocent III's excommunication of his own crusaders after Zara shows even the papacy judged the expedition to have gone wrong before Constantinople was reached. No casualty numbers or looting details are given; the wound is conveyed through the single image of a thousand-year-old city 'crushed.' Divergence-watch: Turkey's Tarih 10 (tr-hacli-seferleri) records the same 1204 sack through an Anatolian lens, saying Byzantium suffered the greatest harm while Turkish dominance in Anatolia grew stronger as a result; Greece's own unit (gr-sack-of-constantinople-1204) makes this sack its chapter's entire culminating destination, quoting Innocent III's own condemnation that the crusaders 'swam in Christian blood' and tracing the centuries-long Frankokratia that followed; Ethiopia's world-history text notes only that 'the crusaders fought other christians instead of the muslims' and helped Venetian merchants defeat Byzantine rivals. This US telling sits closest to Greece's own moral verdict but gives the episode a fraction of the space and none of the long aftermath that the Greek telling carries as its central wound.",
+   "source": {
+    "title": "World History Volume 1 (OpenStax) (pp. 563-578)",
+    "publisher": "OpenStax / Rice University",
+    "year": null,
+    "grade": "High School",
+    "url": "https://openstax.org/details/books/world-history-volume-1",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "crusades",
+    "wikidata": "Q12546"
+   }
+  },
+  {
+   "id": "us-wh1-13-later-crusading-decline-fall-of-acre",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "Later Crusading: Transformation, Decline, and the Fall of Acre"
+   },
+   "date": {
+    "start": 1291,
+    "precision": "era",
+    "display": "1291 CE and after (fall of Acre through the crusading ideal's decline)"
+   },
+   "location": ["Egypt", "North Africa", "Acre", "Baltic region", "France", "Italy"],
+   "actors": ["King Louis IX of France (St. Louis)", "Knights Templar", "King of France (early 14th century)", "the papacy"],
+   "summary_as_taught": "Later crusades increasingly targeted Egypt, seen as the key to controlling the Holy Land, but grew 'increasingly French and less successful'; King Louis IX of France led the Seventh and Eighth Crusades against Muslim rulers in North Africa and died of illness there before being canonized as St. Louis. When Acre, the last Crusader-held port, fell in 1291, 'the last of the Crusader States fell with it.' The crusading idea itself was 'transformed by practice and experience': popes called holy wars against non-Christians in the Baltic, heretics in France, and even the pope's own enemies in Italy, while indulgences and tax relief turned crusading into a routine, even hereditary, family practice by the thirteenth century. Papal power's decline and the revival of royal authority ended the movement's popularity — the clearest case is the early-fourteenth-century French king's prosecution of the Knights Templar for blasphemy and apostasy, ending in executions and the order's dissolution 'largely to please the French king.' The chapter closes by tracing the crusading idea into the present: romanticized in films and video games, its rhetoric was also 'revived in the United States' after 9/11 to describe the fight against terrorism, though it cites a historian's warning that 'holy war' language 'omits the messiness of everyday life' — coexistence as well as conflict — in the medieval encounter the chapter has just finished describing.",
+   "quote": {
+    "text": "When the port city of Acre in present-day Israel fell in 1291, the last of the Crusader States fell with it.",
+    "locator": "p. 577"
+   },
+   "themes": ["critical-eye"],
+   "emphasis": 4,
+   "framing_notes": "This event compresses three of the chapter's closing beats — later crusades' decline, the crusading ideal's expansion beyond the Holy Land (Baltic pagans, French heretics, the papacy's own Italian rivals), and a modern epilogue on post-9/11 'holy war' rhetoric — because none individually rises to the weight of a named crusade, but together they carry the chapter's own argument about how the movement ended and what its language still does. The commercialization of crusading (indulgences, tax relief, family tradition 'by the thirteenth century') and the Templar prosecution 'largely to please the French king' both frame the late movement as captured by royal and financial interests rather than piety, continuing the critical thread opened at the Fourth Crusade. The 'Modern Crusade?' epilogue is unusually explicit for a textbook: it cites historian Matthew Gabriele on how post-9/11 American rhetoric revived 'holy war' framing, then has Gabriele himself caution that the term 'omits the messiness of everyday life in the spaces in which Muslims and Christians lived side-by-side' — asking readers to hold the chapter's own violence and coexistence stories together rather than pick one. No sibling lane in this corpus currently extracts crusading's Baltic/heretic expansion, the Templar suppression, or this modern-rhetoric epilogue; ending a medieval unit by naming the United States' own post-9/11 discourse is a distinctively American, self-reflexive framing choice.",
+   "source": {
+    "title": "World History Volume 1 (OpenStax) (pp. 563-578)",
+    "publisher": "OpenStax / Rice University",
+    "year": null,
+    "grade": "High School",
+    "url": "https://openstax.org/details/books/world-history-volume-1",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "crusades",
+    "wikidata": "Q12546"
+   }
+  }
+ ]
+}

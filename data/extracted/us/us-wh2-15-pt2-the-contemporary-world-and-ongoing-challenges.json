@@ -1,0 +1,365 @@
+{
+  "_note": "US World History Volume 2 (OpenStax), Chapter 15.2 'Debates about the Environment' and 15.3 'Science and Technology for Today's World' (printed pp. 635-652, an 18-page unit — the largest in this US-lane audit batch). Single-jurisdiction (US-only, Haiku) dual draft — deepseek never ran; CN cross-draft pending recharge. All draft locators were approximate; every locator below was re-derived from the actual PDF page headers/footers, and the Paris Agreement quote (originally spliced two non-adjacent sentences with an ellipsis) was replaced with a genuinely contiguous verbatim sentence. Restoration pass against selection bias: the draft's 6 events covered Silent Spring, Chernobyl, computing, the internet, the Arab Spring, and climate governance, but the entire 'Medical Miracles and Ongoing Health Challenges' subsection (smallpox eradication, the AIDS crisis, Ebola, COVID-19) was completely unrepresented, as was 15.2's own explicit learning objective on environmentalism facing resistance (Timber Wars, Greenpeace vs. Arctic sealers, the Amazon). Both restored to fill the unit to its 8-event cap; Three Mile Island (1979) was folded into the existing Chernobyl event rather than given a separate slot, since the chapter itself narrates them back-to-back as the same anti-nuclear story.",
+  "events": [
+    {
+      "id": "us-wh-rachel-carson-silent-spring",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "Rachel Carson's Silent Spring and the Rise of Environmentalism"
+      },
+      "date": {
+        "start": 1962,
+        "end": 1972,
+        "precision": "year",
+        "display": "1962 (published) - 1972 (DDT banned)"
+      },
+      "location": [
+        "United States"
+      ],
+      "actors": [
+        "Rachel Carson",
+        "chemical companies"
+      ],
+      "summary_as_taught": "Published in 1962, Rachel Carson's bestseller Silent Spring linked the chemical industry's political power to the harm pesticides like DDT were doing as they entered the food supply and human bodies; chemical companies condemned it, but the book became a National Book Award finalist and inspired a generation of young activists, helping lead to DDT's 1972 ban in U.S. agriculture. It landed alongside a run of visible ecological disasters — Nigeria's 1958 Niger Delta oil spill, Pennsylvania's still-burning Centralia mine fire, oil spills in the UK and Santa Barbara, Ohio's Cuyahoga River catching fire — and the 1970 Limits to Growth report, feeding both the first Earth Day (twenty million Americans, April 1970) and the European green-party movement.",
+      "quote": {
+        "text": "Carson drew connections between the political power of the chemical industry and the many adverse effects of chemicals that made their way into food supplies and human bodies.",
+        "locator": "Chapter 15, page 635"
+      },
+      "themes": [
+        "critical-eye",
+        "justice-cry"
+      ],
+      "emphasis": 4,
+      "framing_notes": "Carson is honored unambiguously — her later inductions (American Academy of Arts and Letters, posthumous Presidential Medal of Freedom) are noted, and industry condemnation is presented as confirming her book's threat to entrenched interests rather than undermining her credibility. The chapter is careful to note the Green Revolution's benefits (millions saved from hunger) alongside its environmental costs immediately before introducing Carson, framing her critique as a necessary correction to genuine progress rather than a rejection of it.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax) (Ch. 15, pp. 635-652)",
+        "publisher": "Rice University",
+        "year": 2016,
+        "grade": "High School/AP",
+        "url": "https://openstax.org/details/books/world-history-volume-2",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-wh-chernobyl-three-mile-island-nuclear-disasters",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "Three Mile Island and Chernobyl: Two Nuclear Disasters"
+      },
+      "date": {
+        "start": 1979,
+        "end": 1986,
+        "precision": "year",
+        "display": "1979 (Three Mile Island) and 1986 (Chernobyl)"
+      },
+      "location": [
+        "Pennsylvania",
+        "Chernobyl",
+        "Ukraine",
+        "Soviet Union"
+      ],
+      "actors": [
+        "Jimmy Carter",
+        "Soviet Union",
+        "Zoya Danilovna Bruk",
+        "Anatoly Shimanskiy"
+      ],
+      "summary_as_taught": "Still the worst nuclear accident in U.S. history, Three Mile Island's 1979 partial meltdown released radioactive gas and drove more than 100,000 residents to flee, shattering public confidence despite President Carter's efforts to calm fears. Seven years later, Chernobyl's 1986 meltdown was the single largest uncontrolled radioactive release ever recorded: the Soviet Union admitted only thirty-one direct deaths, but more than 200,000 people were permanently resettled and the UN later estimated four thousand more eventual deaths from exposure. The chapter lets two Soviet survivors speak in their own words — an environmental inspector describing a childhood taught that nuclear plants were 'magical,' met with a wall of 'Top Secret' stamps after the accident, and a journalist for whom the invisible radiation was harder to comprehend than the visible destruction of Hiroshima and Nagasaki.",
+      "quote": {
+        "text": "You feel how some completely unseen thing can enter and then destroy the whole world, can crawl in and enter you.",
+        "locator": "Chapter 15, page 638: Anatoly Shimanskiy, journalist, interviewed in Svetlana Alexievich, Voices from Chernobyl (trans. Keith Gessen)"
+      },
+      "themes": [
+        "never-again",
+        "endurance"
+      ],
+      "emphasis": 5,
+      "framing_notes": "The Soviet government's information suppression is stated directly as a motive ('to reduce its embarrassment and maintain an image of technical dominance'), and the chapter frames Chernobyl as lasting damage to the USSR's claim to competent superpower status, not just an engineering failure. Pairing the two disasters lets the chapter make an implicit comparison without stating it outright: Three Mile Island triggered public panic and swift policy response in an open society, while Chernobyl's true toll stayed hidden for years under Soviet secrecy — a contrast the primary-source survivor testimony makes viscerally clear ('we still have it better,' one recalls being told, even while starved of real information).",
+      "source": {
+        "title": "World History Volume 2 (OpenStax) (Ch. 15, pp. 635-652)",
+        "publisher": "Rice University",
+        "year": 2016,
+        "grade": "High School/AP",
+        "url": "https://openstax.org/details/books/world-history-volume-2",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-wh-environmentalism-resistance-timber-wars-amazon",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "Environmentalism's Resistance: Timber Wars, Arctic Sealers, and the Amazon"
+      },
+      "date": {
+        "start": 1970,
+        "end": 1994,
+        "precision": "era",
+        "display": "1970s-1994"
+      },
+      "location": [
+        "Pacific Northwest",
+        "Arctic",
+        "Canada",
+        "Amazon rainforest",
+        "Brazil"
+      ],
+      "actors": [
+        "Greenpeace",
+        "loggers",
+        "Arctic sealers",
+        "Brazilian ranchers and farmers",
+        "Indigenous peoples"
+      ],
+      "summary_as_taught": "Environmentalism, largely championed by the affluent developed world, repeatedly collided with people who depended on the resources it wanted protected. When Greenpeace and other groups campaigned in the 1970s to ban seal hunting as cruel and unsustainable, Canadian and other Arctic communities whose livelihoods depended on sealing felt unfairly cast as villains by outsiders who barely knew their lives. A similar fight broke out in the 1980s Pacific Northwest, where environmentalists protesting logging to save the spotted owl faced tens of thousands of loggers insisting their livelihoods mattered more than one species — the 'Timber Wars,' settled only by an unsatisfying 1994 compromise. The same dynamic played out over the Amazon: while Western environmentalists warned of the rainforest's irreplaceable biodiversity and Indigenous displacement, Brazilian ranchers, loggers, and farmers found in its clearing real jobs, lumber, and cropland — the Save the Rainforest campaign only slowed deforestation once wealthy countries' pressure aligned with Brazil's own 1990s policy shift.",
+      "quote": {
+        "text": "They resented being portrayed as unfeeling killers by organizations that appeared to know little about their lives.",
+        "locator": "Chapter 15, page 641"
+      },
+      "themes": [],
+      "themes_proposed": [
+        "environmental-justice-tension"
+      ],
+      "emphasis": 4,
+      "framing_notes": "This is a stated learning objective for the section ('Identify ways in which environmental groups have faced resistance'), yet the original draft did not surface it at all. The chapter is unusually even-handed here, granting real legitimacy to both sides in each conflict rather than treating resistance to environmentalism as simple ignorance or greed — it explicitly frames the North-South tension as 'developed countries have mostly freed themselves from concerns about survival' while 'developing countries like Brazil must exploit their natural resources to get by,' naming China's rising coal use in the same breath without singling it out for special condemnation.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax) (Ch. 15, pp. 635-652)",
+        "publisher": "Rice University",
+        "year": 2016,
+        "grade": "High School/AP",
+        "url": "https://openstax.org/details/books/world-history-volume-2",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-wh-paris-agreement-climate-governance",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "Global Climate Governance: From Montreal to Paris"
+      },
+      "date": {
+        "start": 1987,
+        "end": 2015,
+        "precision": "year",
+        "display": "1987 (Montreal Protocol) - 2015 (Paris Agreement)"
+      },
+      "location": [
+        "Montreal",
+        "Rio de Janeiro",
+        "Paris",
+        "United Nations"
+      ],
+      "actors": [
+        "Margaret Thatcher",
+        "Ronald Reagan",
+        "James Hansen",
+        "UNFCCC"
+      ],
+      "summary_as_taught": "The 1987 Montreal Protocol, which banned ozone-depleting chemicals and let the ozone layer begin recovering almost immediately, became the model global environmental diplomats hoped to repeat for climate change: in 1989, British Prime Minister Margaret Thatcher urged the UN to treat warming with similar urgency, proposing nuclear power over coal even as her own country's green movement resisted nuclear energy. President Reagan stayed unmoved despite NASA scientist James Hansen's 1988 congressional testimony that global warming was real and dangerous, but the world moved anyway: the UN Framework Convention on Climate Change was created in 1992, leading through Kyoto, Copenhagen, and finally the 2015 Paris Agreement, which set a 2°C warming limit but left compliance to each country's own proportional pledge, with no enforcement mechanism.",
+      "quote": {
+        "text": "At the United Nations in 1989, Prime Minister Margaret Thatcher of the United Kingdom gave an urgent warning about the environment and especially climate change.",
+        "locator": "Chapter 15, page 641"
+      },
+      "themes": [
+        "one-earth"
+      ],
+      "emphasis": 4,
+      "framing_notes": "U.S. resistance under Reagan is named specifically and traced to neoliberal ideology shared with Thatcher, an unusually direct identification of a U.S. president's personal responsibility for blocking climate action; the chapter does not let America's global-response chapter close on a triumphant note, ending instead on the acknowledgment that 'many countries are not fulfilling the promises they made.'",
+      "source": {
+        "title": "World History Volume 2 (OpenStax) (Ch. 15, pp. 635-652)",
+        "publisher": "Rice University",
+        "year": 2016,
+        "grade": "High School/AP",
+        "url": "https://openstax.org/details/books/world-history-volume-2",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-wh-digital-computer-revolution",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "The Digital Computer Revolution"
+      },
+      "date": {
+        "start": 1950,
+        "end": 1989,
+        "precision": "era",
+        "display": "1950s-1980s"
+      },
+      "location": [
+        "United States",
+        "Silicon Valley"
+      ],
+      "actors": [
+        "Intel Corporation",
+        "IBM",
+        "Apple Inc.",
+        "Digital Equipment Company"
+      ],
+      "summary_as_taught": "Postwar digital computing advanced from the transistor through the silicon integrated circuit, which freed computers from room-filling size, though machines remained confined to universities and the military until 1970s minicomputers from IBM and Digital Equipment Company reached government and business use. Intel, founded in Silicon Valley in 1968, developed the programmable microprocessor, enabling the 1975 Altair 8800 — the first marketed personal computer — followed by Apple, Commodore, and Tandy machines that brought computing to a mass market; by 1982 the U.S. had 5.5 million personal computers. Apple's 1984 Macintosh, with its mouse and graphical interface, set the template competitors would copy, and by the end of the 1980s microprocessors were embedded in cars, televisions, and appliances — a transformation the chapter calls 'as powerful as the nineteenth century's Industrial Revolution.'",
+      "quote": {
+        "text": "The silicon-based integrated circuit freed computer technology from size constraints and opened the door to additional advancements in computing power.",
+        "locator": "Chapter 15, page 643"
+      },
+      "themes": [
+        "knowledge-quest"
+      ],
+      "emphasis": 5,
+      "framing_notes": "Told almost entirely as an American innovation story — Intel, Apple, IBM — with no non-U.S. actors named in the whole subsection, and structured as a democratization narrative moving computing power from military/academic hands to ordinary consumers' desks. The ARPANET origin of the internet, introduced in this same passage as a Cold War-era Department of Defense project, bridges directly into the next event in this file.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax) (Ch. 15, pp. 635-652)",
+        "publisher": "Rice University",
+        "year": 2016,
+        "grade": "High School/AP",
+        "url": "https://openstax.org/details/books/world-history-volume-2",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-wh-internet-social-media-revolution",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "The Internet and Social Media Revolution"
+      },
+      "date": {
+        "start": 1980,
+        "end": 2022,
+        "precision": "era",
+        "display": "1980s-2022"
+      },
+      "location": [
+        "United States",
+        "worldwide"
+      ],
+      "actors": [
+        "U.S. Department of Defense",
+        "America Online",
+        "Facebook",
+        "Apple Inc.",
+        "China",
+        "Russia"
+      ],
+      "summary_as_taught": "From 1980s hobbyist bulletin board systems and Cold War-era ARPANET research, the internet grew into a commercial network reaching more than a billion regular users by 2005; Facebook, launched in 2004 for Harvard students, had half a billion users by 2010 and nearly three billion by 2022. Apple's 2007 iPhone put wireless internet access in pockets worldwide, transforming communication in developing countries that had skipped landline infrastructure entirely — small farmers banking by phone, schoolchildren without libraries accessing the internet directly. But by 2022 governments had learned to fear social media's power as much as prize its reach: China blocks Facebook and Twitter for the state-monitored WeChat, India banned TikTok, Russia banned Instagram and Facebook after invading Ukraine, and Turkmenistan requires an oath against evading censorship just to get internet access, while in the U.S. itself lawmakers grapple with extremism, disinformation, and Russian election interference on the same platforms.",
+      "quote": {
+        "text": "By 2005, more than one billion people worldwide were using the internet regularly. They were able to shop online, make phone calls around the world, and even create their own websites with almost no technical training.",
+        "locator": "Chapter 15, page 647"
+      },
+      "themes": [
+        "one-earth"
+      ],
+      "emphasis": 5,
+      "framing_notes": "Deliberately double-edged: the same paragraph structure that celebrates smartphones bypassing weak infrastructure in Africa pivots, within a page, to a list of authoritarian crackdowns and the U.S. Senate's own finding that 'Russian intelligence operatives used Facebook, Twitter, and Instagram to manipulate voters' — the chapter refuses to let either the utopian or dystopian reading stand alone.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax) (Ch. 15, pp. 635-652)",
+        "publisher": "Rice University",
+        "year": 2016,
+        "grade": "High School/AP",
+        "url": "https://openstax.org/details/books/world-history-volume-2",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-wh-arab-spring-social-media",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "The Arab Spring and Social-Media Activism"
+      },
+      "date": {
+        "start": 2010,
+        "end": 2012,
+        "precision": "year",
+        "display": "December 2010 - 2012"
+      },
+      "location": [
+        "Tunisia",
+        "Egypt",
+        "Cairo",
+        "Libya",
+        "Syria",
+        "Yemen"
+      ],
+      "actors": [
+        "Muhammad Bouazizi",
+        "Asmaa Mahfouz",
+        "Hosni Mubarak",
+        "Zine al-Abidine Ben Ali"
+      ],
+      "summary_as_taught": "When Muhammad Bouazizi, a young Tunisian college graduate, set himself on fire in December 2010 after officials confiscated his fruit cart, protests spread until President Ben Ali fled the country in January 2011. Tunisia's example reached Egypt: after another self-immolation, twenty-five-year-old activist Asmaa Mahfouz posted a YouTube video urging young Egyptians to protest, and weeks of demonstrations at Tahrir Square — organized and broadcast by text, photo, and video from thousands of phones — forced Hosni Mubarak's resignation on February 11, 2011; he was later convicted for ordering violence against protesters. The Arab Spring spread to Libya, Yemen, Syria, Morocco, Lebanon, and Jordan, toppling governments in Egypt and Tunisia but igniting civil wars in Syria, Iraq, and Libya that killed thousands and produced a Mediterranean refugee crisis — social media, the chapter notes, proved better at scaling protest than at building the durable movements needed afterward.",
+      "quote": {
+        "text": "These demonstrations were fueled by and broadcast to the world through text messages, photos, tweets, videos, and Facebook posts sent by thousands of mobile phones, including that of Mahfouz.",
+        "locator": "Chapter 15, page 647"
+      },
+      "themes": [
+        "justice-cry",
+        "popular-sovereignty"
+      ],
+      "emphasis": 4,
+      "framing_notes": "Names Mahfouz specifically as a catalyst rather than treating the movement as leaderless or spontaneous, and does not let the story end in triumph — the pivot to civil war in Syria, Iraq, and Libya sits in the very next sentence after Mubarak's resignation, refusing a clean liberation narrative. The closing observation, that the movements 'struggled to find a purpose in countries without a well-established resistance movement,' is a rare moment of the textbook offering its own analytical verdict rather than only reporting events.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax) (Ch. 15, pp. 635-652)",
+        "publisher": "Rice University",
+        "year": 2016,
+        "grade": "High School/AP",
+        "url": "https://openstax.org/details/books/world-history-volume-2",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-wh-smallpox-eradication-aids-crisis",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "Medical Miracles: Smallpox Eradication and the AIDS Crisis"
+      },
+      "date": {
+        "start": 1959,
+        "end": 2000,
+        "precision": "era",
+        "display": "1959 (WHO smallpox campaign begins) - 2000"
+      },
+      "location": [
+        "worldwide",
+        "New York City",
+        "Sub-Saharan Africa"
+      ],
+      "actors": [
+        "World Health Organization",
+        "Jonas Salk",
+        "ACT UP",
+        "Centers for Disease Control"
+      ],
+      "summary_as_taught": "Beginning in 1959 and intensifying from 1967, the World Health Organization's mass-vaccination campaign eradicated smallpox globally by 1980 — the most effective disease-eradication effort in history, following on the heels of Jonas Salk's polio vaccine, which Salk refused to patent so it could spread freely worldwide. But without a vaccine, the 1981 emergence of AIDS among Los Angeles's gay community exposed the limits of medical triumph: as the U.S. government was slow to fund research and the media framed it as a disease of an already-stigmatized group, activists at New York's Lesbian and Gay Community Services Center founded the AIDS Coalition to Unleash Power (ACT UP) in 1987 to force public and government attention through nonviolent protest. By 1987 more than 60,000 had died worldwide; by 2000 the disease was manageable in the developed world but still devastating Sub-Saharan Africa, where nearly 70 percent of the world's HIV-positive people live and stigma still keeps many from seeking care.",
+      "quote": {
+        "text": "ACT UP engaged in nonviolent protest to bring attention to their cause and worked to correct misinformation regarding the disease and those who were infected with it.",
+        "locator": "Chapter 15, page 650"
+      },
+      "themes": [
+        "justice-cry"
+      ],
+      "emphasis": 5,
+      "framing_notes": "This entire named subsection — smallpox, polio, DNA medicine, AIDS, Ebola, COVID-19 — was completely absent from the original draft, which stopped at computing and the internet. AIDS is the chapter's clear emotional center here: government inaction is stated as fact ('the government was slow to fund research'), the media's stigmatizing frame is named explicitly, and ACT UP's grassroots pressure is credited with forcing the budget and attention increase that followed — a rare case in this textbook of an activist movement, not a government or institution, being credited as the causal actor. The chapter's own 'Public Art and Modern Pandemics' box (not separately promoted here) extends the same activism into murals on the Berlin Wall and a 2014 malaria-awareness mural in Kenya, framing public art as doing work 'more' effective than laboratories and government reports.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax) (Ch. 15, pp. 635-652)",
+        "publisher": "Rice University",
+        "year": 2016,
+        "grade": "High School/AP",
+        "url": "https://openstax.org/details/books/world-history-volume-2",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    }
+  ]
+}

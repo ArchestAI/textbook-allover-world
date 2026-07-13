@@ -1,0 +1,328 @@
+{
+  "events": [
+    {
+      "id": "us-late-bronze-age-diplomatic-world",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "The Late Bronze Age World: a shared diplomatic culture",
+        "local": "The Late Bronze Age World: a shared diplomatic culture"
+      },
+      "date": {
+        "start": -1600,
+        "end": -1200,
+        "precision": "era",
+        "display": "c. 1600–1200 BCE (the Late Bronze Age)"
+      },
+      "location": [
+        "Egypt",
+        "Hittite Asia Minor",
+        "Mitanni",
+        "Assyria",
+        "Kassite and Elamite Mesopotamia",
+        "Ugarit"
+      ],
+      "actors": [
+        "Egypt",
+        "Hittites",
+        "Mitanni",
+        "Assyrians",
+        "Kassites",
+        "Elamites",
+        "Ugarit scribes"
+      ],
+      "summary_as_taught": "With Egypt as the dominant power, a set of very different kingdoms — Minoan Crete, Mycenaean Greece, the Hittites, Mitanni and Assyrians, the Kassites and Elamites — nonetheless shared a common Late Bronze Age culture built on a redistributive economy, in which farmers' agricultural taxes were stored and redistributed to artisans and officials by palace or temple, and on a common diplomatic language: royal correspondence in Akkadian cuneiform, marriages between royal families to seal alliances, and tribute paid by weaker states to avoid attack. Interaction between these cultures also produced real cultural achievement: in the small kingdom of Ugarit, scribes adapted their writing to their own Semitic language and used it to record epic poetry about their chief god, the storm-god Baal.",
+      "quote": {
+        "text": "Official correspondence was often written in Akkadian cuneiform, military alliances were sealed by arranged marriages between the royal families of allied states, and vassal states paid tribute to dominant states to avoid military assault.",
+        "locator": "p. 220"
+      },
+      "themes": [
+        "word-power"
+      ],
+      "emphasis": 3,
+      "framing_notes": "This subsection is the chapter's own thesis statement for the whole unit's 'interconnectedness' objective, establishing the shared diplomatic and economic system that later sections (Phoenicians, Greeks, Etruscans) build on. The Ugarit detail is the section's single named example of 'great cultural achievement' from this interaction, which is why it — rather than the diplomatic machinery itself — carries the word-power tag.",
+      "source": {
+        "title": "World History, Volume 1: to 1500 (OpenStax) (pp. 217–224)",
+        "publisher": "OpenStax, Rice University",
+        "year": 2023,
+        "grade": "college",
+        "url": "https://openstax.org/details/books/world-history-volume-1",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-minoan-crete",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "Minoan Crete: Palace of Knossos and the Myth of the Minotaur",
+        "local": "Minoan Crete: Palace of Knossos and the Myth of the Minotaur"
+      },
+      "date": {
+        "start": -1600,
+        "precision": "century",
+        "display": "c. 1600 BCE (height of Minoan civilization)"
+      },
+      "location": [
+        "Crete",
+        "Knossos",
+        "Thera"
+      ],
+      "actors": [
+        "Minoans",
+        "King Minos (mythical)"
+      ],
+      "summary_as_taught": "By 2000 BCE a unique culture had developed on Crete, reaching its height around 1600 BCE; the later Classical Greek myth of King Minos, his Labyrinth and the bull-headed Minotaur is read by historians as a distant memory of this earlier civilization. Its unfortified palaces, the largest at Knossos, suggest Crete was peacefully united under one government, recording its administration on a still-undeciphered script called Linear A; bullfighting scenes in courtyard frescoes may be the myth's real-world basis, and figurines of a snake-associated goddess — alongside other depictions of women — lead the book to suggest, cautiously, that women may have held real social status in Minoan society.",
+      "quote": {
+        "text": "Historians see in the myth a distant memory of the earlier civilization on Crete and use the term Minoan, derived from Minos, to describe it.",
+        "translation_en": "",
+        "locator": "p. 220"
+      },
+      "themes": [
+        "golden-age",
+        "builders"
+      ],
+      "emphasis": 4,
+      "framing_notes": "The book treats the Minotaur myth as decodable evidence rather than pure fiction, walking students through how a bullfighting ritual and a real, unfortified palace culture could harden into legend. On women's status it hedges carefully ('may mean that at least some women enjoyed high social status') rather than asserting it. Greece's own textbook teaches the same civilization far more assertively on this point (GR lane, gr-minoan-palaces-women, itself titled around 'the high position of women' and tagged women-rising) and adds a Pax Minoica theory this book never mentions — a genuine divergence in how confidently each book reads the same unfortified-palace evidence.",
+      "source": {
+        "title": "World History, Volume 1: to 1500 (OpenStax) (pp. 217–224)",
+        "publisher": "OpenStax, Rice University",
+        "year": 2023,
+        "grade": "college",
+        "url": "https://openstax.org/details/books/world-history-volume-1",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-mycenaean-greece",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "Mycenaean Greece and the Trojan War in Archaeology and Epic",
+        "local": "Mycenaean Greece and the Trojan War in Archaeology and Epic"
+      },
+      "date": {
+        "start": -1600,
+        "end": -1200,
+        "precision": "era",
+        "display": "c. 1600–1200 BCE (Late Bronze Age)"
+      },
+      "location": [
+        "Mycenae",
+        "Tiryns",
+        "Thebes",
+        "Pylos",
+        "Sparta",
+        "Troy"
+      ],
+      "actors": [
+        "Mycenaean Greeks",
+        "King Agamemnon (legendary)",
+        "Homer (poet)"
+      ],
+      "summary_as_taught": "Unlike unified Crete, Bronze Age mainland Greece — named Mycenaean after its largest city — was divided into separate, fortified kingdoms at Mycenae, Tiryns, Thebes, Pylos and Sparta, writing in a newly adapted script called Linear B, an early form of Greek. These palace sites correspond to the kingdoms of Homer's Iliad, and archaeologists' discovery of Bronze Age Troy in western Turkey suggests the epic's Trojan War, led by King Agamemnon of Mycenae, preserves real oral memory of these kingdoms; even the Linear B tablets' word for these rulers, Wanax, matches the word the Iliad uses for its heroic kings.",
+      "quote": {
+        "text": "The Linear B tablets indicate that the ruler of these palaces was known as the Wanax or “lord,” the same word used to describe the heroic kings of the Iliad.",
+        "translation_en": "",
+        "locator": "p. 222"
+      },
+      "themes": [
+        "heroism"
+      ],
+      "emphasis": 3,
+      "framing_notes": "The book's throughline is corroboration — archaeology validating epic memory — rather than heroism for its own sake, though the Wanax/Iliad word-match is offered as the clinching piece of evidence. Greece's own textbook covers the same civilization through a different lens (GR lane, gr-mycenaean-linear-b-decipherment): its centerpiece is the modern detective story of Schliemann's 1876 dig and Ventris and Chadwick's 1952 decipherment, tagged knowledge-quest, while a companion GR lesson (gr-trojan-war-panhellenic) reads the Trojan War itself as the first 'panhellenic enterprise' via a Thucydides extract — a national-unity frame this book never applies.",
+      "source": {
+        "title": "World History, Volume 1: to 1500 (OpenStax) (pp. 217–224)",
+        "publisher": "OpenStax, Rice University",
+        "year": 2023,
+        "grade": "college",
+        "url": "https://openstax.org/details/books/world-history-volume-1",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-late-bronze-age-collapse",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "Late Bronze Age Collapse: Sea Peoples and the Fall of Kingdoms",
+        "local": "Late Bronze Age Collapse: Sea Peoples and the Fall of Kingdoms"
+      },
+      "date": {
+        "start": -1200,
+        "end": -1100,
+        "precision": "century",
+        "display": "c. 1200–1100 BCE"
+      },
+      "location": [
+        "Eastern Mediterranean",
+        "Greece",
+        "Egypt",
+        "Hittite Empire",
+        "Levant"
+      ],
+      "actors": [
+        "Sea Peoples (Peleset, Akawasha, Lukka, Shardana, Tursha)",
+        "Dorians",
+        "Libyans",
+        "Phrygians",
+        "Aramaeans"
+      ],
+      "summary_as_taught": "After 1200 BCE, a century of wars and invasions destroyed many Bronze Age powers: Mycenaean palaces were burned, perhaps amid lower-class revolt and natural disaster, literacy collapsed, and Greece entered a 'Dark Age' as Dorian tribes migrated south. Across the wider Mediterranean, groups Egyptian inscriptions call the 'Sea Peoples' — the Philistines among them — destroyed the Hittite Empire and Levantine kingdoms, while Libyans pushed into Egypt, Phrygians into Asia Minor, and Aramaeans into Syria and Mesopotamia; the resulting scarcity of tin for bronze pushed metalworkers toward iron, and by 900 BCE the Iron Age had begun.",
+      "quote": {
+        "text": "The attacks of the Sea Peoples and Libyans contributed to the later collapse of Egypt’s central governments after 1100 BCE, ending the New Kingdom period.",
+        "translation_en": "",
+        "locator": "p. 223"
+      },
+      "themes": [],
+      "emphasis": 5,
+      "framing_notes": "The book narrates this collapse as a genuinely region-wide catastrophe with no single villain, giving equal weight to internal revolt, climate and migration as causes; unlike this book's own earlier account of the same collapse from Egypt's side (see us-sea-peoples-late-bronze-collapse, Ch.4), this telling centers Greece and names the Dorian migration explicitly. Greece's own textbook covers the same Dorian migrations from the inside (GR lane, gr-migrations-first-colonization), reframing what this book calls a 'Dark Age' as a period the Greek book insists on calling one of 'reconstruction and organizational creativity' instead — the same centuries, opposite verdicts on what to call them.",
+      "source": {
+        "title": "World History, Volume 1: to 1500 (OpenStax) (pp. 217–224)",
+        "publisher": "OpenStax, Rice University",
+        "year": 2023,
+        "grade": "college",
+        "url": "https://openstax.org/details/books/world-history-volume-1",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-phoenician-alphabet",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "Phoenician Invention of the Alphabet: Democratizing Literacy",
+        "local": "Phoenician Invention of the Alphabet: Democratizing Literacy"
+      },
+      "date": {
+        "start": -1100,
+        "precision": "century",
+        "display": "c. 1100 BCE"
+      },
+      "location": [
+        "Sidon",
+        "Tyre",
+        "Canaan (modern Lebanon)"
+      ],
+      "actors": [
+        "Phoenicians",
+        "Canaanites"
+      ],
+      "summary_as_taught": "Around 1100 BCE the Phoenicians, descended from the Bronze Age Canaanites and settled in king-ruled port cities like Sidon and Tyre, invented the world's first known alphabet — consonant symbols simple enough that ordinary people, not just a specialized scribal class, could become literate. The book credits this more efficient record-keeping directly with the Phoenicians' commercial success, and traces its spread as Aramaeans and Israelites adapted it to their own languages and, by the eighth century BCE, the Greeks did too.",
+      "quote": {
+        "text": "Because the Phoenician alphabet simplified the earlier script of the Canaanites, more people could now become literate, not just a small, specialized group of scribes.",
+        "translation_en": "",
+        "locator": "p. 223"
+      },
+      "themes": [],
+      "themes_proposed": [
+        "literacy-democratization"
+      ],
+      "emphasis": 4,
+      "framing_notes": "The book's own emphasis is specifically on access — a script simple enough to escape a scribal elite — rather than on literature or scholarship, which is why neither 'word-power' (poem/story as soul) nor 'knowledge-quest' (seeking to understand the world) cleanly fits; this event is left untagged rather than forced into either. Notably, two other lanes already teach this identical event and split the same way: Greece (GR lane, gr-phoenician-alphabet) tags it knowledge-quest, and Egypt (EG lane, eg-phoenician-alphabet) tags it word-power — three countries, no shared vocabulary term, and no global_key yet links any of the three tellings. Strong candidate for both a new theme and a new alignment key; see ledger.",
+      "source": {
+        "title": "World History, Volume 1: to 1500 (OpenStax) (pp. 217–224)",
+        "publisher": "OpenStax, Rice University",
+        "year": 2023,
+        "grade": "college",
+        "url": "https://openstax.org/details/books/world-history-volume-1",
+        "kind": "official-textbook"
+      },
+      "status": "verified",
+      "alignment": {
+        "global_key": "phoenician-alphabet"
+      }
+    },
+    {
+      "id": "us-greek-colonization",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "Greek Colonization and Contact with the Etruscans",
+        "local": "Greek Colonization and Contact with the Etruscans"
+      },
+      "date": {
+        "start": -800,
+        "end": -600,
+        "precision": "century",
+        "display": "8th–6th centuries BCE"
+      },
+      "location": [
+        "Italy",
+        "Sicily",
+        "Sardinia",
+        "Spain",
+        "France",
+        "Black Sea"
+      ],
+      "actors": [
+        "Greek colonists",
+        "Etruscans",
+        "Phoenicians"
+      ],
+      "summary_as_taught": "From the eighth century BCE, Greeks founded colonies across the Mediterranean — North Africa, Spain, France, the Black Sea coast, the Italian peninsula — some built for resource extraction (grain, tin, timber shipped home to Greece), others for trade with major and minor powers. These colonial ventures brought Greeks and Phoenicians into contact with the Etruscans of northern Italy, who ran their own independent city-states on a similar model — each ruled by a king and council of elders — adopted Greek art and architecture, and reshaped the Greek-derived alphabet for their own still-undeciphered language, eventually expanding to colonize Rome itself by 600 BCE.",
+      "quote": {
+        "text": "It was through these colonial ventures that Greeks and Phoenicians came into contact with the Etruscans of the northern Italian peninsula.",
+        "translation_en": "",
+        "locator": "p. 224"
+      },
+      "themes": [
+        "exploration"
+      ],
+      "emphasis": 3,
+      "framing_notes": "The chapter treats Greek colonization as a network-building enterprise — new shores as sources of goods and trade partners — rather than as heroic adventure, and pointedly credits the Etruscans with real cultural agency (adapting, not merely copying, Greek models) rather than casting them as passive recipients.",
+      "source": {
+        "title": "World History, Volume 1: to 1500 (OpenStax) (pp. 217–224)",
+        "publisher": "OpenStax, Rice University",
+        "year": 2023,
+        "grade": "college",
+        "url": "https://openstax.org/details/books/world-history-volume-1",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-battle-of-cumae",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "Battle of Cumae: End of Etruscan Dominance",
+        "local": "Battle of Cumae: End of Etruscan Dominance"
+      },
+      "date": {
+        "start": -474,
+        "precision": "year",
+        "display": "474 BCE"
+      },
+      "location": [
+        "Cumae, southern Italy"
+      ],
+      "actors": [
+        "Syracuse (Greek city-state)",
+        "Etruscan fleet"
+      ],
+      "summary_as_taught": "The Etruscan states dominated the Italian peninsula until 474 BCE, when the naval forces of the Greek city-state of Syracuse won a decisive victory over the Etruscan fleet off Cumae, breaking Etruscan power and leaving Syracuse and Carthage as the chief powers of the western Mediterranean. The book notes, however, that Rome — an Etruscan city itself since about 600 BCE — kept Etruscan cultural influence long after Etruscan political power was broken, from the reading of sacrificial entrails to elaborate tomb-building.",
+      "quote": {
+        "text": "In that year, at the Battle of Cumae off the coast of southern Italy, the naval forces of the Greek city-state of Syracuse won a decisive victory over the Etruscan fleet and emerged as the chief power in the region, along with Carthage.",
+        "translation_en": "",
+        "locator": "p. 224"
+      },
+      "themes": [],
+      "emphasis": 3,
+      "framing_notes": "The battle is taught as a hinge in regional power, but the book immediately pivots to Etruscan cultural survival inside Rome even after Etruscan political defeat — a deliberate separation of political and cultural power that sets up the chapter's next section on Rome's own Etruscan-influenced origins.",
+      "source": {
+        "title": "World History, Volume 1: to 1500 (OpenStax) (pp. 217–224)",
+        "publisher": "OpenStax, Rice University",
+        "year": 2023,
+        "grade": "college",
+        "url": "https://openstax.org/details/books/world-history-volume-1",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    }
+  ]
+}

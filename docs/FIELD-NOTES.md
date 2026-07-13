@@ -59,6 +59,38 @@
   rule: audit rubrics should check drafted events against the chapter's own stated
   objectives. (Prompt now instructs institutional coverage; PLAYBOOK §2.)
 
+- **2026-07-13 · haiku over-proposes Wikidata Q-ids — 91% rejected on verification.** In the
+  figures-normalization fleet, haiku attached Q-ids to 1,366 canonical figures despite the spec
+  saying "only if certain"; wbgetentities label-matching rejected 1,240 of them. The insight:
+  cheap models treat "optional, only when sure" fields as "fill if plausible" — any optional
+  identifier field needs a *mechanical verification pass, not a prompt instruction*. Fix lives in
+  `scripts/verify_wikidata.py` (batch label-match + P625 coordinate replacement); rejected ids are
+  dropped, never kept. Same pass fixed 138 place coordinates from Wikidata ground truth.
+
+- **2026-07-14 · the jurisdiction rule's first confirmed catch (US world-history, Opium Wars).**
+  Third full run of the dual-extraction protocol, first positive: the CN-jurisdiction
+  drafter surfaced China's favorable Canton trade balance but omitted BOTH Opium Wars
+  from a chapter whose own title weights them; the US-jurisdiction draft carried them;
+  the Tier-3 coverage diff restored them with divergence-watch notes against China's
+  own tellings (Lin Zexu, the era's central wound there, is never named in the US book).
+  Exactly the silent selection-omission the rule was written for, in the predicted
+  direction. Two prior clean runs were not evidence of safety — they were evidence the
+  insurance hadn't been needed yet. Rule stands: PLAYBOOK §2.
+- **2026-07-14 · cheap drafters do not respect unit seams.** When a chapter is split
+  into -pt files, drafters of EVERY kind (deepseek, Haiku dual, Haiku gap) repeatedly
+  filed real content under the wrong part — verbatim passages from the adjacent file,
+  usually with missing quote fields, sometimes reading as "fabrication" until grep
+  finds the text next door. Root cause: the sourcing split by PDF page count, so
+  passages bleed across seams and drafters fill perceived gaps rather than report thin
+  coverage. Countermeasures now standard: auditors judge drafts ONLY against their own
+  unit's source (catches it reliably — ~8 instances caught, 0 missed that we know of),
+  and future enumerate agents must split at section boundaries with paragraph
+  integrity, never at raw page breaks. Sibling finding: single-draft units showed a
+  strong first-section bias (one fleet's six units ALL covered only the opening
+  section — the Mexican War of Independence, all of Brazil, Equiano's testimony were
+  simply absent); the section-heading completeness check is the countermeasure and is
+  now permanent audit-brief boilerplate.
+
 ## The validator (Tier 2)
 
 - **Empirical thresholds beat designed ones.** Shingle-coverage 0.75 was *measured*, not
@@ -148,6 +180,17 @@
   labor. Rule: align Tier-2's quote caps with the publication gate before the next
   lane; add the enum check.
 
+- **2026-07-14 · the quote near-miss family kept growing (US world-history audit).**
+  New members beyond the 07-13 set: a false sentence-ending period fabricated exactly
+  where the source runs into a "(Figure N.NN)" parenthetical (~6 instances); silent
+  splices — non-adjacent sentences joined with no ellipsis marker; the spaced ellipsis
+  ". . ." not recognized as an omission marker by either gate (now fixed in BOTH
+  extract_llm.py and check_quote_compliance.py); and Vol-2 draft page locators being
+  systematically wrong because the curated .txt units carry no inline page markers —
+  auditors re-verified against the PDF itself. Also found unvalidated fields: `subject`
+  (two "national-history" slips in world-history units) and `precision` (07-13 finding)
+  — a schema-enum pass belongs in the validator before the next lane.
+
 ## Ops & harness
 
 - **Downloads lie.** EBA (Turkey) and elearn.moe.gov.et (Ethiopia) silently truncate
@@ -207,6 +250,23 @@
   sweep before every release (first one recorded in docs/RIGHTS.md); the Egypt
   pattern (official page + acquisition URL + checksum) is the gold standard because
   identity survives dead links.
+
+- **2026-07-13 · the session limit killed a 41-agent fleet mid-run — and the main loop finished the
+  job inline.** The stance-tagging fleet (41 sonnet agents over 1,432 events) hit the subscription
+  session limit with 8 batches done; 33 died mid-flight, reset ~21h away. The PLAYBOOK §6 precedent
+  (Turkey's last units audited inline) scaled all the way up: the main loop read and tagged the
+  remaining 20 batches (~790 events) itself, writing outputs in the fleet's exact format so the
+  same gate (`consolidate_stance.py`) validated human- and fleet-tagged batches identically.
+  Insight: design fleet output formats so the main loop can *impersonate a worker* — recovery is
+  then a change of executor, not of pipeline.
+
+- **2026-07-13 · a concurrent session landed the US lane (359 events) mid-mining.** `data/extracted/us/`
+  and a countries.json edit appeared while the mining fleets ran; the build jumped from 1,432/9 to
+  1,791/10 between two invocations of build_viz_data.py. No corruption — the mined layer keys by
+  event id and degrades gracefully — but the insight is a new risk class: **long-running derived-data
+  passes must treat the corpus as a moving target.** Rule: registries record which lanes they cover
+  (vocab_version/meta), and a lane landing later gets its own backfill pass rather than invalidating
+  the layer. US mining backfill is the pending item in docs/MINING.md.
 
 ## Data & meaning
 
@@ -309,3 +369,30 @@
   risk is gone (a provider whose government is a party in a LIVE dispute remains the
   danger case); the protocol stays. Rule lives: PLAYBOOK §2; diff-duty pattern in
   data/drafts/us/AUDIT-BRIEF.md.
+
+- **2026-07-13 · the smallest common denominator is real — and it is anti-imperial.** First full
+  stance-mining pass (docs/MINING.md): every telling asked what it upholds/condemns against a
+  25-key vocabulary derived bottom-up from 9-lane discovery. `foreign-domination` is condemned in
+  **all nine lanes** (202 events) — the most shared moral stance in the corpus — with `liberation`,
+  `knowledge-quest`, `reform`, `national-unity`, `builders` and `justice-cry` upheld in all nine.
+  63% of events carry an `advocates` one-liner (what the chapter wants the student to believe).
+  The figures registry gave a twin finding: the people taught in the most lanes are **Muhammad,
+  Mussolini and Columbus (7 each)** — one prophet, one warning, one hinge. Nine curricula that
+  agree on almost nothing agree on this: empire done *to us* is the world's shared villain.
+- **2026-07-14 · the first divergence of taught FACT, not framing (Aryan invasion).**
+  The US world-history book teaches the "Aryan invasion" of the Indus Valley as settled
+  fact; India's own current NCERT teaches that theory's dismantling — Dales refuting
+  Wheeler, the Rakhigarhi DNA work. Same harappan-civilisation thread, contradictory
+  factual claims, both recorded descriptively. Until now divergences were of emphasis,
+  valence, or omission; this is two classrooms teaching incompatible statements about
+  the same evidence. No adjudication — the juxtaposition IS the record; the reader sees
+  the gap. Watch for more of this class as lanes multiply (candidate second instance:
+  Tlaxcalan troop counts, US 200,000 vs MX 80,000, logged 07-13).
+- **2026-07-14 · the gaze went symmetric.** Before the world-history extension the
+  corpus was lopsided: nine lanes wrote about America, America wrote only about itself.
+  After: 704 cross-gaze events (from 388), the US lane carries tellings of 1453, the
+  Mongol century, Cyrus, Adwa, Karbala, the conquest — and the registry's dividend was
+  23 keys promoted in one consolidation, most fulfilling partners that had waited
+  months (iran-1953-coup was the _candidates list's oldest entry). Lesson for lane
+  selection: a lane's value is less its own story than how many waiting threads it
+  completes — count pending partners before choosing the next country.

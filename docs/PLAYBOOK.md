@@ -291,9 +291,29 @@ viz/       index.html (reads data.js) · data.js (generated — never hand-edit)
 
 ---
 
-## 10. Status & next (updated 2026-07-13)
+## 10. Status & next (updated 2026-07-14)
 
-**Ten lanes. 1,791 events. Zero samples.** The United States landed 2026-07-13: 359
+**Ten lanes. 2,419 events. Zero samples.** The US lane grew its world-history subject
+2026-07-14: OpenStax World History Vols. 1–2 (1,514 pp, 92 units, 628 events — the lane
+now totals 987 across three books). The run survived deepseek dying mid-fleet (402,
+again): 32 units drafted before death, 45 flagged units covered by their Haiku dual
+drafts, 29 gap units Haiku-drafted per the recovery path; 15-agent Tier-3 fleet audited
+all four draft states. **The jurisdiction-diversity rule scored its first confirmed
+catch** — the CN drafter omitted both Opium Wars; the diff restored them (FIELD-NOTES
+2026-07-14). Registry: **78 keys** (+23 in one consolidation — iran-1953-coup,
+manzikert, adwa, karbala, fatimid-caliphate, al-andalus, zheng-he, suez-1956,
+six-day-war, balfour + sykes-picot, salt-march, holocaust, armenian-genocide,
+communist-manifesto, enlightenment, cyrus-takes-babylon, qadesh, phoenician-alphabet,
+mexican-independence-war, mansa-musa, aksum-christianization, great-schism…); the
+russian-revolution key backfilled across SEVEN lanes. Themes: **40** (+2 promoted:
+maat-justice EG+US, guardians-of-memory CN+US). Gaze index 388→704 cross-gaze events —
+the US now looks outward. Validator: spaced-ellipsis omission fixed in both gates;
+schema-enum pass (subject/precision) queued. STANDING DEBT: 31 flagged world-history
+units carry single-jurisdiction (US-only) drafts — re-draft with a CN-jurisdiction
+provider and coverage-diff when deepseek is recharged (ledger lines mark each).
+kimi AND deepseek are now both dead — no live cheap API; recharge before any new lane.
+
+Superseded — Ten lanes / 1,791 events (2026-07-13): **national-history only.** The United States landed 2026-07-13: 359
 events from 61 units of OpenStax *U.S. History* (987 pp, born-digital — easiest text
 lane yet) — the first openly-licensed lane (CC BY-NC-SA 4.0; posture deliberately rides
 §107 fair use + Feist instead, to keep SA out of our CC BY dataset — see RIGHTS.md) and

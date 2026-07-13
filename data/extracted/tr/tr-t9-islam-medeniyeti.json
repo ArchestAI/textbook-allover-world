@@ -1,227 +1,233 @@
 {
- "_note": "Turkish state textbook Tarih 9 (MEB Ortaöğretim Ders Kitabı), unit 'İslam Medeniyetinin Doğuşu (II)'; drafted by deepseek/deepseek-v4-flash, audited 2026-06-13.",
- "events": [
-  {
-   "id": "tr-medina-constitution",
-   "country": "TR",
-   "subject": "national-history",
-   "title": {
-    "en": "The Constitution of Medina",
-    "local": "Medine Sözleşmesi"
-   },
-   "date": {
-    "start": 622,
-    "precision": "year",
-    "display": "622"
-   },
-   "location": [
-    "Medine"
-   ],
-   "actors": [
-    "Hz. Muhammed",
-    "Müslümanlar",
-    "Medine'deki Yahudi kabileleri"
-   ],
-   "summary_as_taught": "After the Hijra, Hz. Muhammad declared brotherhood between the Meccan emigrants (muhacir) and the Medinan helpers (ensar) to end tribalism and all claims of superiority, and then — far from excluding or expelling the city's non-Muslims — signed with them the Medina Contract, the first written agreement of the Islamic State. The unit teaches that the contract reordered Medinan society: freedom of religion and conscience, rights and responsibilities, and the joint defence of the city were bound to fixed principles. Though different in form from today's constitutions, it carried constitutional content, granting citizens a social and political identity unseen in that age and securing non-Muslims' freedom of belief and safety of life and property.",
-   "quote": {
-    "text": "Yahudilerin dinleri de Müslümanların dinleri de kendilerinedir!",
-    "translation_en": "The Jews have their religion and the Muslims have theirs!",
-    "locator": "unit 5.2, source box 'Medine Sözleşmesi (622)', article 25"
-   },
-   "themes": [
-    "unification"
-   ],
-   "emphasis": 4,
-   "framing_notes": "Stressed: the pluralism and legal character of the earliest Islamic polity — the contract is explicitly likened to a modern constitution and presented as a remarkable advance for an age in which oppression and lawlessness prevailed. The rights granted to non-Muslims carry the moral weight, with article 25 on freedom of religion quoted in a source box. The document's purpose of forming a political as well as religious union is also taught; later conflict with Medina's Jewish tribes (the move against the Banu Qurayza after the Battle of the Trench) is mentioned in a single sentence and not connected back to the contract.",
-   "source": {
-    "title": "Tarih 9 (MEB Ortaöğretim Ders Kitabı) — İslam Medeniyetinin Doğuşu (II)",
-    "publisher": "MEB",
-    "year": 2023,
-    "grade": "9",
-    "url": "https://ogmmateryal.eba.gov.tr/panel/upload/pdf/wdbo0cludiq.pdf",
-    "kind": "official-textbook"
-   },
-   "status": "verified",
-   "alignment": {
-    "global_key": "rise-of-islam"
-   }
-  },
-  {
-   "id": "tr-bedir-savasi",
-   "country": "TR",
-   "subject": "national-history",
-   "title": {
-    "en": "The Battle of Badr and the Literacy Ransom",
-    "local": "Bedir Savaşı"
-   },
-   "date": {
-    "start": 624,
-    "precision": "year",
-    "display": "624"
-   },
-   "location": [
-    "Bedir Kuyuları"
-   ],
-   "actors": [
-    "Hz. Muhammed",
-    "sahabeler",
-    "Mekkeli esirler"
-   ],
-   "summary_as_taught": "The Muslims set out to intercept a Meccan caravan whose profits were intended to finance war against them, and won the battle fought before the wells of Badr in 624. The spoils were shared among those who fought, and most prisoners were to be freed for ransom. The detail the unit dwells on is that poor prisoners who could not pay but knew how to read and write were released in return for teaching ten Muslims each to read and write — cited again later in the unit as proof of the importance Hz. Muhammad gave to education.",
-   "quote": {
-    "text": "Esirlerin, fakir olup ödeme yapamayacak olanlarından okuma yazma bilenler, on Müslümana okuma yazma öğretmesi karşılığında serbest bırakılmıştır.",
-    "translation_en": "Those among the prisoners who were poor and unable to pay, but who knew how to read and write, were set free in return for teaching ten Muslims to read and write.",
-    "locator": "unit 5.2, section 'Bedir Savaşı (624)'"
-   },
-   "themes": [
-    "knowledge-quest"
-   ],
-   "emphasis": 3,
-   "framing_notes": "The battle itself is told briefly and framed defensively (the Meccans meant the caravan's profits for war on the Muslims); the framing weight falls on the literacy ransom, which the unit presents twice as evidence of the Prophet's devotion to education — it returns in the 'Bilim Medeniyeti' section alongside his sending students, even non-Muslims, to the medical centre of Jundishapur. No casualty figures or battlefield detail are given.",
-   "source": {
-    "title": "Tarih 9 (MEB Ortaöğretim Ders Kitabı) — İslam Medeniyetinin Doğuşu (II)",
-    "publisher": "MEB",
-    "year": 2023,
-    "grade": "9",
-    "url": "https://ogmmateryal.eba.gov.tr/panel/upload/pdf/wdbo0cludiq.pdf",
-    "kind": "official-textbook"
-   },
-   "status": "verified"
-  },
-  {
-   "id": "tr-conquest-mecca",
-   "country": "TR",
-   "subject": "national-history",
-   "title": {
-    "en": "The Conquest of Mecca and the General Amnesty",
-    "local": "Mekke'nin Fethi ve Genel Af"
-   },
-   "date": {
-    "start": 630,
-    "precision": "year",
-    "display": "630"
-   },
-   "location": [
-    "Mekke"
-   ],
-   "actors": [
-    "Hz. Muhammed",
-    "Osman bin Talha",
-    "Mekkeli müşrikler"
-   ],
-   "summary_as_taught": "When the Meccan polytheists broke the Treaty of Hudaybiyya, Hz. Muhammad marched on Mecca, and in 630 the city was taken swiftly and without bloodshed. Ever pursuing a peaceful policy, the Prophet first declared a general amnesty; no one's property was touched and the prisoners were freed. He returned the keys of the Kaaba to Osman bin Talha — the man who had once barred him from it — reciting the verse that God commands trusts to be given to those worthy of them; and though the city's conqueror, he lodged in a tent rather than take back his old house by force.",
-   "quote": {
-    "text": "Ey Ebû Talhâ evlâdı! Atalarınızdan kalma olan emaneti sizde payidar ve baki olmak üzere alınız. Bunu zalim olmaksızın hiçbir kimse sizden alamaz.",
-    "translation_en": "O sons of Abu Talha! Take this trust that has come from your ancestors, to remain with you and be lasting. No one shall take it from you unless they are unjust.",
-    "locator": "unit 5.2, source box 'Osman bin Talhâ ve Kâbe'nin anahtarı'"
-   },
-   "themes": [
-    "generosity",
-    "refusing-gold"
-   ],
-   "emphasis": 4,
-   "framing_notes": "The conquest is taught above all as a lesson in magnanimity: amnesty, untouched property, the trust (emanet) returned to its keeper, the victorious commander who would not reclaim even his own house. The Osman bin Talha story fills a full source box and ends by noting that the care of the Kaaba remained in his family 'until the end of the Ottoman State', quietly tying the Prophet's act to Ottoman-Turkish continuity. Military detail is minimal, and the Meccans' breach of Hudaybiyya is given as the sole cause of the campaign.",
-   "source": {
-    "title": "Tarih 9 (MEB Ortaöğretim Ders Kitabı) — İslam Medeniyetinin Doğuşu (II)",
-    "publisher": "MEB",
-    "year": 2023,
-    "grade": "9",
-    "url": "https://ogmmateryal.eba.gov.tr/panel/upload/pdf/wdbo0cludiq.pdf",
-    "kind": "official-textbook"
-   },
-   "status": "verified",
-   "alignment": {
-    "global_key": "rise-of-islam"
-   }
-  },
-  {
-   "id": "tr-karbala",
-   "country": "TR",
-   "subject": "national-history",
-   "title": {
-    "en": "The Battle of Karbala and the Martyrdom of Husayn",
-    "local": "Kerbela Olayı"
-   },
-   "date": {
-    "start": 680,
-    "precision": "day",
-    "display": "10 Ekim 680"
-   },
-   "location": [
-    "Kerbela, Irak"
-   ],
-   "actors": [
-    "Hz. Hüseyin",
-    "Yezid",
-    "Ubeydullah bin Ziyad"
-   ],
-   "summary_as_taught": "With Muaviye, the unit teaches, the caliphate passed from election by consultation to dynastic succession, and when his son Yezid became caliph, Hz. Hüseyin refused him allegiance. Invited by the people of Kufa, Hüseyin set out with his family despite many pleas to turn back; the army sent by Kufa's governor Ubeydullah bin Ziyad followed them to Karbala and attacked on 10 October 680. Hz. Hüseyin and many relatives of the Prophet were martyred there, and the survivors were sent to Yezid in Damascus. This bitter event, the unit says, deeply grieved Muslims, turned society against Yezid and the Emevi dynasty, and became the definitive line of the Shia-Sunni division that continues to this day.",
-   "quote": {
-    "text": "Başta Hz. Hüseyin olmak üzere Hz. Muhammed’in pek çok akrabası burada şehit edildi.",
-    "translation_en": "Foremost among them Hz. Husayn, many of Hz. Muhammad's relatives were martyred here.",
-    "locator": "unit 5.3, source box on Kerbela (from İrfan Aycan–İbrahim Sarıçam, Emeviler)"
-   },
-   "themes": [
-    "martyrdom"
-   ],
-   "emphasis": 4,
-   "framing_notes": "Taught as a shared Muslim grief rather than in sectarian terms: the dead are 'martyred' (şehit), the event is twice called 'acı' (bitter), and it is named the milestone of sect divisions 'continuing to the present day'. The legitimacy framing is notable — Muaviye is said to have taken the caliphate by tribalism and the sword against the consultative principle of the Four Caliphs, and the hatred born of Karbala is later listed among the causes of the Emevi state's fall. The unit does not take a Sunni or Shia side; the loss is presented as belonging to all Muslims.",
-   "source": {
-    "title": "Tarih 9 (MEB Ortaöğretim Ders Kitabı) — İslam Medeniyetinin Doğuşu (II)",
-    "publisher": "MEB",
-    "year": 2023,
-    "grade": "9",
-    "url": "https://ogmmateryal.eba.gov.tr/panel/upload/pdf/wdbo0cludiq.pdf",
-    "kind": "official-textbook"
-   },
-   "status": "verified"
-  },
-  {
-   "id": "tr-andalus-civilization",
-   "country": "TR",
-   "subject": "national-history",
-   "title": {
-    "en": "Andalusian Civilization: A Bridge to Europe",
-    "local": "Endülüs Medeniyeti: Avrupa'ya Köprü"
-   },
-   "date": {
-    "start": 756,
-    "end": 1492,
-    "precision": "era",
-    "display": "756–1492"
-   },
-   "location": [
-    "İspanya (Endülüs)",
-    "Portekiz"
-   ],
-   "actors": [
-    "Endülüs Müslümanları",
-    "Tarık bin Ziyad",
-    "Abdurrahman bin Muaviye",
-    "İbn-i Rüşd",
-    "Avrupalı tercümanlar"
-   ],
-   "summary_as_taught": "From 756 the Andalusian Umayyads, and after them the other Muslim states of Spain, ruled Iberia and made it the cradle of a high and brilliant civilization while the West, where rational inquiry was banned, lived through a dark age. Through the translation centres of Spain and Sicily, Arabic works of philosophy, medicine, astronomy and mathematics passed into Latin; Europe came to know Aristotle through Ibn Rushd, a 'revolution of the mind' took place, and Andalusian agriculture, architecture, music and letters left their mark on Europe from rice and paper-making to La Fontaine and Dante. The unit closes on grief: after the fall of the Beni Ahmer state in 1492, thousands of books were burned and Muslims were forcibly Christianized or driven into exile — and the Ottoman State gave great help to the Muslims and Jews who fled.",
-   "quote": {
-    "text": "Endülüs, Müslümanlar idaresinde yüksek ve parlak bir medeniyetin doğuşuna beşiklik etmiştir.",
-    "translation_en": "Andalusia, under Muslim administration, cradled the birth of a high and brilliant civilization.",
-    "locator": "unit 5.3, section 'Avrupa'da İslamiyet'in Yayılması'"
-   },
-   "themes": [
-    "golden-age",
-    "knowledge-quest"
-   ],
-   "emphasis": 4,
-   "framing_notes": "A proud civilizational narrative: Islam as the teacher of Europe, with the debt to Andalusia catalogued at length (translation schools modelled on the Beytü'l-hikme, Ibn Rushd read at the University of Paris, rice, sugar cane, cotton, paper-making, Frankonian musical notation), reinforced elsewhere in the unit by Briffault's line that Islam's greatest gift to the modern world is science. 1492 is told as persecution — book-burning, forced conversion, expulsion — with the Ottoman rescue of Muslims and Jews as the emotional close, joining Andalusia to the Turkish national story. The Reconquista is not narrated from the Spanish side; Christian kings appear mainly as admirers and patrons of translation from Arabic.",
-   "source": {
-    "title": "Tarih 9 (MEB Ortaöğretim Ders Kitabı) — İslam Medeniyetinin Doğuşu (II)",
-    "publisher": "MEB",
-    "year": 2023,
-    "grade": "9",
-    "url": "https://ogmmateryal.eba.gov.tr/panel/upload/pdf/wdbo0cludiq.pdf",
-    "kind": "official-textbook"
-   },
-   "status": "verified"
-  }
- ]
+  "_note": "Turkish state textbook Tarih 9 (MEB Ortaöğretim Ders Kitabı), unit 'İslam Medeniyetinin Doğuşu (II)'; drafted by deepseek/deepseek-v4-flash, audited 2026-06-13.",
+  "events": [
+    {
+      "id": "tr-medina-constitution",
+      "country": "TR",
+      "subject": "national-history",
+      "title": {
+        "en": "The Constitution of Medina",
+        "local": "Medine Sözleşmesi"
+      },
+      "date": {
+        "start": 622,
+        "precision": "year",
+        "display": "622"
+      },
+      "location": [
+        "Medine"
+      ],
+      "actors": [
+        "Hz. Muhammed",
+        "Müslümanlar",
+        "Medine'deki Yahudi kabileleri"
+      ],
+      "summary_as_taught": "After the Hijra, Hz. Muhammad declared brotherhood between the Meccan emigrants (muhacir) and the Medinan helpers (ensar) to end tribalism and all claims of superiority, and then — far from excluding or expelling the city's non-Muslims — signed with them the Medina Contract, the first written agreement of the Islamic State. The unit teaches that the contract reordered Medinan society: freedom of religion and conscience, rights and responsibilities, and the joint defence of the city were bound to fixed principles. Though different in form from today's constitutions, it carried constitutional content, granting citizens a social and political identity unseen in that age and securing non-Muslims' freedom of belief and safety of life and property.",
+      "quote": {
+        "text": "Yahudilerin dinleri de Müslümanların dinleri de kendilerinedir!",
+        "translation_en": "The Jews have their religion and the Muslims have theirs!",
+        "locator": "unit 5.2, source box 'Medine Sözleşmesi (622)', article 25"
+      },
+      "themes": [
+        "unification"
+      ],
+      "emphasis": 4,
+      "framing_notes": "Stressed: the pluralism and legal character of the earliest Islamic polity — the contract is explicitly likened to a modern constitution and presented as a remarkable advance for an age in which oppression and lawlessness prevailed. The rights granted to non-Muslims carry the moral weight, with article 25 on freedom of religion quoted in a source box. The document's purpose of forming a political as well as religious union is also taught; later conflict with Medina's Jewish tribes (the move against the Banu Qurayza after the Battle of the Trench) is mentioned in a single sentence and not connected back to the contract.",
+      "source": {
+        "title": "Tarih 9 (MEB Ortaöğretim Ders Kitabı) — İslam Medeniyetinin Doğuşu (II)",
+        "publisher": "MEB",
+        "year": 2023,
+        "grade": "9",
+        "url": "https://ogmmateryal.eba.gov.tr/panel/upload/pdf/wdbo0cludiq.pdf",
+        "kind": "official-textbook"
+      },
+      "status": "verified",
+      "alignment": {
+        "global_key": "rise-of-islam"
+      }
+    },
+    {
+      "id": "tr-bedir-savasi",
+      "country": "TR",
+      "subject": "national-history",
+      "title": {
+        "en": "The Battle of Badr and the Literacy Ransom",
+        "local": "Bedir Savaşı"
+      },
+      "date": {
+        "start": 624,
+        "precision": "year",
+        "display": "624"
+      },
+      "location": [
+        "Bedir Kuyuları"
+      ],
+      "actors": [
+        "Hz. Muhammed",
+        "sahabeler",
+        "Mekkeli esirler"
+      ],
+      "summary_as_taught": "The Muslims set out to intercept a Meccan caravan whose profits were intended to finance war against them, and won the battle fought before the wells of Badr in 624. The spoils were shared among those who fought, and most prisoners were to be freed for ransom. The detail the unit dwells on is that poor prisoners who could not pay but knew how to read and write were released in return for teaching ten Muslims each to read and write — cited again later in the unit as proof of the importance Hz. Muhammad gave to education.",
+      "quote": {
+        "text": "Esirlerin, fakir olup ödeme yapamayacak olanlarından okuma yazma bilenler, on Müslümana okuma yazma öğretmesi karşılığında serbest bırakılmıştır.",
+        "translation_en": "Those among the prisoners who were poor and unable to pay, but who knew how to read and write, were set free in return for teaching ten Muslims to read and write.",
+        "locator": "unit 5.2, section 'Bedir Savaşı (624)'"
+      },
+      "themes": [
+        "knowledge-quest"
+      ],
+      "emphasis": 3,
+      "framing_notes": "The battle itself is told briefly and framed defensively (the Meccans meant the caravan's profits for war on the Muslims); the framing weight falls on the literacy ransom, which the unit presents twice as evidence of the Prophet's devotion to education — it returns in the 'Bilim Medeniyeti' section alongside his sending students, even non-Muslims, to the medical centre of Jundishapur. No casualty figures or battlefield detail are given.",
+      "source": {
+        "title": "Tarih 9 (MEB Ortaöğretim Ders Kitabı) — İslam Medeniyetinin Doğuşu (II)",
+        "publisher": "MEB",
+        "year": 2023,
+        "grade": "9",
+        "url": "https://ogmmateryal.eba.gov.tr/panel/upload/pdf/wdbo0cludiq.pdf",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "tr-conquest-mecca",
+      "country": "TR",
+      "subject": "national-history",
+      "title": {
+        "en": "The Conquest of Mecca and the General Amnesty",
+        "local": "Mekke'nin Fethi ve Genel Af"
+      },
+      "date": {
+        "start": 630,
+        "precision": "year",
+        "display": "630"
+      },
+      "location": [
+        "Mekke"
+      ],
+      "actors": [
+        "Hz. Muhammed",
+        "Osman bin Talha",
+        "Mekkeli müşrikler"
+      ],
+      "summary_as_taught": "When the Meccan polytheists broke the Treaty of Hudaybiyya, Hz. Muhammad marched on Mecca, and in 630 the city was taken swiftly and without bloodshed. Ever pursuing a peaceful policy, the Prophet first declared a general amnesty; no one's property was touched and the prisoners were freed. He returned the keys of the Kaaba to Osman bin Talha — the man who had once barred him from it — reciting the verse that God commands trusts to be given to those worthy of them; and though the city's conqueror, he lodged in a tent rather than take back his old house by force.",
+      "quote": {
+        "text": "Ey Ebû Talhâ evlâdı! Atalarınızdan kalma olan emaneti sizde payidar ve baki olmak üzere alınız. Bunu zalim olmaksızın hiçbir kimse sizden alamaz.",
+        "translation_en": "O sons of Abu Talha! Take this trust that has come from your ancestors, to remain with you and be lasting. No one shall take it from you unless they are unjust.",
+        "locator": "unit 5.2, source box 'Osman bin Talhâ ve Kâbe'nin anahtarı'"
+      },
+      "themes": [
+        "generosity",
+        "refusing-gold"
+      ],
+      "emphasis": 4,
+      "framing_notes": "The conquest is taught above all as a lesson in magnanimity: amnesty, untouched property, the trust (emanet) returned to its keeper, the victorious commander who would not reclaim even his own house. The Osman bin Talha story fills a full source box and ends by noting that the care of the Kaaba remained in his family 'until the end of the Ottoman State', quietly tying the Prophet's act to Ottoman-Turkish continuity. Military detail is minimal, and the Meccans' breach of Hudaybiyya is given as the sole cause of the campaign.",
+      "source": {
+        "title": "Tarih 9 (MEB Ortaöğretim Ders Kitabı) — İslam Medeniyetinin Doğuşu (II)",
+        "publisher": "MEB",
+        "year": 2023,
+        "grade": "9",
+        "url": "https://ogmmateryal.eba.gov.tr/panel/upload/pdf/wdbo0cludiq.pdf",
+        "kind": "official-textbook"
+      },
+      "status": "verified",
+      "alignment": {
+        "global_key": "rise-of-islam"
+      }
+    },
+    {
+      "id": "tr-karbala",
+      "country": "TR",
+      "subject": "national-history",
+      "title": {
+        "en": "The Battle of Karbala and the Martyrdom of Husayn",
+        "local": "Kerbela Olayı"
+      },
+      "date": {
+        "start": 680,
+        "precision": "day",
+        "display": "10 Ekim 680"
+      },
+      "location": [
+        "Kerbela, Irak"
+      ],
+      "actors": [
+        "Hz. Hüseyin",
+        "Yezid",
+        "Ubeydullah bin Ziyad"
+      ],
+      "summary_as_taught": "With Muaviye, the unit teaches, the caliphate passed from election by consultation to dynastic succession, and when his son Yezid became caliph, Hz. Hüseyin refused him allegiance. Invited by the people of Kufa, Hüseyin set out with his family despite many pleas to turn back; the army sent by Kufa's governor Ubeydullah bin Ziyad followed them to Karbala and attacked on 10 October 680. Hz. Hüseyin and many relatives of the Prophet were martyred there, and the survivors were sent to Yezid in Damascus. This bitter event, the unit says, deeply grieved Muslims, turned society against Yezid and the Emevi dynasty, and became the definitive line of the Shia-Sunni division that continues to this day.",
+      "quote": {
+        "text": "Başta Hz. Hüseyin olmak üzere Hz. Muhammed’in pek çok akrabası burada şehit edildi.",
+        "translation_en": "Foremost among them Hz. Husayn, many of Hz. Muhammad's relatives were martyred here.",
+        "locator": "unit 5.3, source box on Kerbela (from İrfan Aycan–İbrahim Sarıçam, Emeviler)"
+      },
+      "themes": [
+        "martyrdom"
+      ],
+      "emphasis": 4,
+      "framing_notes": "Taught as a shared Muslim grief rather than in sectarian terms: the dead are 'martyred' (şehit), the event is twice called 'acı' (bitter), and it is named the milestone of sect divisions 'continuing to the present day'. The legitimacy framing is notable — Muaviye is said to have taken the caliphate by tribalism and the sword against the consultative principle of the Four Caliphs, and the hatred born of Karbala is later listed among the causes of the Emevi state's fall. The unit does not take a Sunni or Shia side; the loss is presented as belonging to all Muslims.",
+      "source": {
+        "title": "Tarih 9 (MEB Ortaöğretim Ders Kitabı) — İslam Medeniyetinin Doğuşu (II)",
+        "publisher": "MEB",
+        "year": 2023,
+        "grade": "9",
+        "url": "https://ogmmateryal.eba.gov.tr/panel/upload/pdf/wdbo0cludiq.pdf",
+        "kind": "official-textbook"
+      },
+      "status": "verified",
+      "alignment": {
+        "global_key": "karbala-680"
+      }
+    },
+    {
+      "id": "tr-andalus-civilization",
+      "country": "TR",
+      "subject": "national-history",
+      "title": {
+        "en": "Andalusian Civilization: A Bridge to Europe",
+        "local": "Endülüs Medeniyeti: Avrupa'ya Köprü"
+      },
+      "date": {
+        "start": 756,
+        "end": 1492,
+        "precision": "era",
+        "display": "756–1492"
+      },
+      "location": [
+        "İspanya (Endülüs)",
+        "Portekiz"
+      ],
+      "actors": [
+        "Endülüs Müslümanları",
+        "Tarık bin Ziyad",
+        "Abdurrahman bin Muaviye",
+        "İbn-i Rüşd",
+        "Avrupalı tercümanlar"
+      ],
+      "summary_as_taught": "From 756 the Andalusian Umayyads, and after them the other Muslim states of Spain, ruled Iberia and made it the cradle of a high and brilliant civilization while the West, where rational inquiry was banned, lived through a dark age. Through the translation centres of Spain and Sicily, Arabic works of philosophy, medicine, astronomy and mathematics passed into Latin; Europe came to know Aristotle through Ibn Rushd, a 'revolution of the mind' took place, and Andalusian agriculture, architecture, music and letters left their mark on Europe from rice and paper-making to La Fontaine and Dante. The unit closes on grief: after the fall of the Beni Ahmer state in 1492, thousands of books were burned and Muslims were forcibly Christianized or driven into exile — and the Ottoman State gave great help to the Muslims and Jews who fled.",
+      "quote": {
+        "text": "Endülüs, Müslümanlar idaresinde yüksek ve parlak bir medeniyetin doğuşuna beşiklik etmiştir.",
+        "translation_en": "Andalusia, under Muslim administration, cradled the birth of a high and brilliant civilization.",
+        "locator": "unit 5.3, section 'Avrupa'da İslamiyet'in Yayılması'"
+      },
+      "themes": [
+        "golden-age",
+        "knowledge-quest"
+      ],
+      "emphasis": 4,
+      "framing_notes": "A proud civilizational narrative: Islam as the teacher of Europe, with the debt to Andalusia catalogued at length (translation schools modelled on the Beytü'l-hikme, Ibn Rushd read at the University of Paris, rice, sugar cane, cotton, paper-making, Frankonian musical notation), reinforced elsewhere in the unit by Briffault's line that Islam's greatest gift to the modern world is science. 1492 is told as persecution — book-burning, forced conversion, expulsion — with the Ottoman rescue of Muslims and Jews as the emotional close, joining Andalusia to the Turkish national story. The Reconquista is not narrated from the Spanish side; Christian kings appear mainly as admirers and patrons of translation from Arabic.",
+      "source": {
+        "title": "Tarih 9 (MEB Ortaöğretim Ders Kitabı) — İslam Medeniyetinin Doğuşu (II)",
+        "publisher": "MEB",
+        "year": 2023,
+        "grade": "9",
+        "url": "https://ogmmateryal.eba.gov.tr/panel/upload/pdf/wdbo0cludiq.pdf",
+        "kind": "official-textbook"
+      },
+      "status": "verified",
+      "alignment": {
+        "global_key": "al-andalus"
+      }
+    }
+  ]
 }

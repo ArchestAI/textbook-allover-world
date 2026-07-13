@@ -1,0 +1,341 @@
+{
+  "_note": "World History Volume 2, Chapter 10 Part 1 (Life and Labor in the Industrial World), US jurisdiction. Covers 10.1 Inventions, Innovations, and Mechanization. Single-jurisdiction (deepseek) draft — audited against section headings; the draft covered only 'The Industrial Workplace' subsection (electricity/assembly lines, hours/wages, Phossy Jaw, the 1873 depression). 'The Industrial Home' (consumer goods, food safety, medical advances, sanitation, lighting, appliances) and most of 'The Family in the Industrial Age' (child-labor law, women/children leaving factories, piecework, family size) — together well over half the source text — were entirely absent and are restored here.",
+  "events": [
+    {
+      "id": "us-electricity-and-assembly-line",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "Electricity, the Assembly Line, and Taylorism Transform the Factory"
+      },
+      "date": {
+        "start": 1870,
+        "end": 1914,
+        "precision": "era",
+        "display": "1870–1914 (Second Industrial Revolution)"
+      },
+      "location": [
+        "Industrialized nations (Europe, North America, Japan)"
+      ],
+      "actors": [
+        "Frederick Winslow Taylor",
+        "Harrington Emerson"
+      ],
+      "summary_as_taught": "The book opens by contrasting the nineteenth century's transformation with the centuries before it, when farm life changed little from one generation to the next. Electricity replaced steam and gas by century's end, running factory machinery and, crucially, turning night into day — where oil and gas lighting had limited winter workdays to daylight hours, electric light let factory floors run twenty-four hours in every season. Moving assembly lines brought interchangeable parts to stationary workers, which required close supervision and replaced family work-gangs led by a father with paid foremen; the mechanization of each step made most factory work unskilled and, in the book's words, \"almost transform[ed] workers into machines themselves.\" By 1911, Frederick Winslow Taylor's \"scientific management\" (Taylorism) tried to squeeze out wasted motion with stopwatch timing — one proponent claimed U.S. railroads could save $1 million a day — and even non-Taylorized workplaces adopted its emphasis on constant, sped-up labor, which workers deeply resented.",
+      "quote": {
+        "text": "With electric lights, though, the factory floor could be lit twenty-four hours a day, and workers could labor long into the night in all seasons.",
+        "locator": "OpenStax World History Volume 2, Section 10.1 \"The Industrial Workplace\""
+      },
+      "themes": [
+        "common-life",
+        "critical-eye"
+      ],
+      "emphasis": 4,
+      "framing_notes": "The textbook frames mechanization as a genuine double-edged transformation — the same electricity and assembly line that increased output is shown directly producing longer hours and more alienated labor, and Taylorism is described in terms ('timing their movements with stopwatches') that invite the reader's own discomfort rather than presenting it as neutral efficiency.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax)",
+        "publisher": "OpenStax / Rice University",
+        "year": 2020,
+        "url": "https://openstax.org/details/books/world-history-volume-2",
+        "kind": "commercial-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-working-day-long-hours",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "Long Hours, Unequal Wages, and the Body's Toll"
+      },
+      "date": {
+        "start": 1870,
+        "end": 1911,
+        "precision": "era",
+        "display": "1870s–1911"
+      },
+      "location": [
+        "Europe",
+        "United States",
+        "Japan",
+        "Russia"
+      ],
+      "actors": [
+        "Factory workers",
+        "Japan's cotton spinners"
+      ],
+      "summary_as_taught": "Nineteenth-century workers commonly toiled ten to twelve hours a day, six days a week — reform in Russia only cut the workday from fourteen (sometimes eighteen) hours to eleven and a half in 1897, and Japan's teenaged cotton spinners often worked seventeen-hour stretches. Pay followed a strict hierarchy: adult men earned the most, women about half as much, and children often just a quarter of a man's wage, with no unemployment insurance or government housing to fall back on when factories shut down unexpectedly. The pace and hours took a direct physical toll the book catalogs in unflinching detail — lost fingers and hands, back problems and miscarriages from constant standing, breathing disease from inhaled textile fibers, hearing loss from machine noise, and in Japan's silk industry, scalding from boiling cocoons; in some places supervisors beat workers, and Japanese cotton-mill girls sent by poor parents were often caned or whipped.",
+      "quote": {
+        "text": "Constant standing resulted in back problems, swollen feet, and miscarriages.",
+        "locator": "OpenStax World History Volume 2, Section 10.1 \"The Industrial Workplace\""
+      },
+      "themes": [
+        "common-life",
+        "critical-eye"
+      ],
+      "emphasis": 4,
+      "framing_notes": "The textbook moves without transition from wage tables into a blunt, body-by-body catalog of injury — the effect is cumulative and global, deliberately placing Russian, Japanese, and unnamed Western workers' suffering side by side rather than treating any one nation's labor conditions as exceptional.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax)",
+        "publisher": "OpenStax / Rice University",
+        "year": 2020,
+        "url": "https://openstax.org/details/books/world-history-volume-2",
+        "kind": "commercial-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-phossy-jaw",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "\"Phossy Jaw\": Alice Hamilton and the Disease America Denied"
+      },
+      "date": {
+        "start": 1908,
+        "end": 1943,
+        "precision": "year",
+        "display": "1908 investigation, recalled by Hamilton in 1943"
+      },
+      "location": [
+        "Illinois",
+        "United States"
+      ],
+      "actors": [
+        "Alice Hamilton",
+        "John Andrews"
+      ],
+      "summary_as_taught": "In 1943, physician and industrial-disease pioneer Dr. Alice Hamilton recalled how American doctors had assured her \"phossy jaw\" — a horrific condition caused by breathing phosphorus fumes or ingesting phosphorus residue from match-making, which killed jawbone tissue and could cost a worker an eye or the jaw itself — supposedly did not exist in the United States because American factories were so clean. Living among working-class families in Chicago, she instead heard constant stories of carbon-monoxide poisoning in steel mills and lead palsy among painters, in a state with no compensation law for occupational injury or disease; in 1908 a colleague's investigation of American match factories turned up more than 150 cases of phossy jaw, some as severe as anything reported in Europe, including deaths from blood poisoning.",
+      "quote": {
+        "text": "Sometimes the abscess forms in the upper jaw and works up into the orbit, causing the loss of an eye.",
+        "locator": "OpenStax World History Volume 2, Section 10.1, \"In Their Own Words: The Poisonous Occupations in Illinois\""
+      },
+      "themes": [
+        "justice-cry",
+        "critical-eye"
+      ],
+      "emphasis": 5,
+      "framing_notes": "This is the chapter's emotional peak, told entirely in Hamilton's own first-person voice rather than the textbook's narration — her account directly indicts the American medical establishment's denial ('I had been assured by medical men, who claimed to know, that there was no phossy jaw in the United States') rather than only naming employer neglect.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax)",
+        "publisher": "OpenStax / Rice University",
+        "year": 2020,
+        "url": "https://openstax.org/details/books/world-history-volume-2",
+        "kind": "commercial-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-long-depression-1873",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "The Long Depression of 1873"
+      },
+      "date": {
+        "start": 1873,
+        "end": 1879,
+        "precision": "decade",
+        "display": "1873–1879 (Long Depression)"
+      },
+      "location": [
+        "Vienna",
+        "United States",
+        "Germany",
+        "France",
+        "Britain",
+        "Russia"
+      ],
+      "actors": [
+        "Vienna Stock Exchange"
+      ],
+      "summary_as_taught": "A fall in the value of silver set off a worldwide financial panic in 1873, opening a period known as the Long Depression: the Vienna Stock Exchange collapsed on \"Black Friday,\" May 9, 1873, more than one hundred U.S. railroads went out of business in the first year alone, German railroads failed, and unemployment soared in Britain's coal, iron, steel, and shipbuilding industries. Between 1873 and the century's end, periodic recessions and depressions alternated with boom periods, rocking economies — and workers, who had no safety net for unemployment — around the world.",
+      "quote": {
+        "text": "Banks failed, and more than one hundred railroads went out of business in the United States in the first year alone.",
+        "locator": "OpenStax World History Volume 2, Section 10.1 \"The Industrial Workplace\""
+      },
+      "themes": [
+        "common-life"
+      ],
+      "emphasis": 3,
+      "framing_notes": "The textbook uses this crisis to illustrate the instability of industrial capitalism and the global interconnectedness of economies, listing five countries' distinct symptoms of the same panic rather than treating it as a single-nation event.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax)",
+        "publisher": "OpenStax / Rice University",
+        "year": 2020,
+        "url": "https://openstax.org/details/books/world-history-volume-2",
+        "kind": "commercial-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-industrial-home-consumer-goods-food-medicine",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "The Industrial Home: Consumer Goods, Adulterated Food, and Medical Advance"
+      },
+      "date": {
+        "start": 1860,
+        "end": 1901,
+        "precision": "era",
+        "display": "1860s–1901"
+      },
+      "location": [
+        "Britain",
+        "France",
+        "Germany",
+        "United States"
+      ],
+      "actors": [
+        "Robert Koch",
+        "Louis Pasteur",
+        "Joseph Lister"
+      ],
+      "summary_as_taught": "Mass production brought the middle class's former luxuries — clothing, shoes, furniture, soap, books, even inexpensive art prints — within reach of working families for the first time, while refrigerated railcars and canneries gave cities canned meat, fish, fruit, and vegetables year-round and cheap colonial sugar made sweets widely available; workers' real wages had risen enough by century's end that most could afford these goods. The bounty came adulterated, though: slaughterhouses were often filthy, canned meat sometimes held maggots, green vegetable dye was made with poisonous arsenic, and bread might be bulked out with chalk dust or alum — yet the book insists that even so, processed food supplied calories many workers would otherwise have lacked, and an 1874 study found American laborers ate fresh meat daily. Medicine advanced alongside: Robert Koch and Louis Pasteur's discovery of disease-causing germs led to vaccines against anthrax, rabies, cholera, and diphtheria, Pasteur's pasteurization made milk safer after the 1860s, Joseph Lister's antiseptic method and the 1901 discovery of blood types transformed surgery, and piped water plus sewer systems sharply cut cholera and typhoid. Life expectancy for a German man rose from thirty-four to forty-five between 1876 and 1901, and for a German woman from thirty-seven to forty-eight — gains the book credits broadly to sanitation, food access, and medical care, reaching the working class through free clinics and public taps even where private plumbing remained a middle-class privilege.",
+      "quote": {
+        "text": "Undoubtedly, fresh and unadulterated food would have been healthier and tastier, but packaged and processed foods at least provided the calories necessary for survival",
+        "locator": "OpenStax World History Volume 2, Section 10.1 \"The Industrial Home\""
+      },
+      "themes": [
+        "knowledge-quest",
+        "common-life"
+      ],
+      "emphasis": 4,
+      "framing_notes": "This entire subsection was absent from the draft, which stopped at the 1873 depression. The book's own verdict on adulterated food is deliberately double-edged (unsafe, yet better than scarcity) rather than simply celebratory of industrial abundance, and it explicitly extends the benefits of sanitation and medicine down to the working class rather than treating them as middle-class gains alone.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax)",
+        "publisher": "OpenStax / Rice University",
+        "year": 2020,
+        "url": "https://openstax.org/details/books/world-history-volume-2",
+        "kind": "commercial-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-industrial-home-illumination-appliances",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "From Gaslight to Electricity: Illuminating the Industrial Home"
+      },
+      "date": {
+        "start": 1800,
+        "end": 1911,
+        "precision": "era",
+        "display": "19th–early 20th century"
+      },
+      "location": [
+        "London",
+        "Berlin",
+        "Paris",
+        "Mexico City"
+      ],
+      "actors": [],
+      "summary_as_taught": "Illumination moved from candles and kerosene through gas — London lit the first gas streetlights in 1807, and by the 1880s most British families used gas to light, heat, and cook — to electricity, which the book calls transformative: clear, bright, and relatively safe light let people read at night and enabled city nightlife, with Paris (1875), Berlin (1882), and Mexico City (1897) all installing electric streetlights, and brightly lit amusement parks becoming magical urban attractions. Gas had real dangers the book does not gloss over — dim, smelly light and exploding or suffocating gas lines — while new appliances (adjustable cookstoves, mangle washing machines, early vacuum cleaners) eased middle-class domestic labor even as they raised the standard middle-class women were expected to meet, since elaborate daily meals and spotless homes became the new norm rather than the exception.",
+      "quote": {
+        "text": "Brightly lit amusement parks and urban pleasure gardens were magical places for city dwellers to enjoy.",
+        "locator": "OpenStax World History Volume 2, Section 10.1 \"The Industrial Home\""
+      },
+      "themes": [
+        "common-life"
+      ],
+      "emphasis": 3,
+      "framing_notes": "Absent from the draft. The book pairs technological wonder (electric light as 'magical') with a frank account of gas's mundane dangers, and closes on an ambivalent note: new appliances eased labor but also raised the bar of what a 'clean' middle-class home was expected to be, a burden that fell on women.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax)",
+        "publisher": "OpenStax / Rice University",
+        "year": 2020,
+        "url": "https://openstax.org/details/books/world-history-volume-2",
+        "kind": "commercial-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-child-labor-laws-family-reshaping",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "Child Labor Laws and the Reshaping of the Working-Class Family"
+      },
+      "date": {
+        "start": 1819,
+        "end": 1921,
+        "precision": "era",
+        "display": "1819–1921"
+      },
+      "location": [
+        "Britain",
+        "Prussia",
+        "United States",
+        "Japan",
+        "Russia"
+      ],
+      "actors": [
+        "Working-class families"
+      ],
+      "summary_as_taught": "As mechanization reduced the need for physical strength, women's and children's presence in factories actually declined by century's end — working-class men, like the middle class, came to see keeping wives at home as a point of pride, and male laborers often pushed to exclude women, blaming their willingness to accept low wages for depressing everyone's pay. Britain led in restricting child labor: its 1819 Factory Act capped children's hours at twelve a day, and its 1833 Act barred under-nines from textile mills, capped under-fourteens at eight hours plus two hours of required schooling, and gave all child workers an hour for lunch; Prussia's 1839 Child Labor Act similarly banned under-nine employment and night work, though such laws, the book notes, were widely evaded by families needing the income and employers wanting cheap labor, and opposed by politicians who felt they interfered with business or with a father's authority. Compulsory-education laws, not factory laws alone, finally moved most American and western European children from factories to schoolrooms by 1900 — though in later-industrializing Russia and Japan, married women and children kept working outside the home far longer (over 70 percent of the poorest Japanese married women in 1911, dropping to 44 percent just a decade later). Married women who still needed income increasingly worked from home instead — minding neighbors' children, taking in laundry or boarders, or doing piecework assembling toys, jewelry, or flowers, often with their children hawking newspapers alongside them — and family size itself shrank as children stopped being economic assets and became costly dependents, from four-to-six children in working-class families before midcentury to two-to-four by 1900.",
+      "quote": {
+        "text": "Many politicians also opposed such legislation, not only because it interfered with business but also because it deprived men of the right to govern their families.",
+        "locator": "OpenStax World History Volume 2, Section 10.1 \"The Family in the Industrial Age\""
+      },
+      "themes": [
+        "reform",
+        "common-life"
+      ],
+      "emphasis": 4,
+      "framing_notes": "Absent from the draft apart from its final birth-control paragraph (see us-birth-control-movement). The book credits compulsory-education laws, not child-labor laws themselves, as the real force that ended most child factory work — and is careful to note that Russia and Japan's later industrialization meant married women and children stayed in the workforce there long after Western Europe and the US had pushed them toward home-based work.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax)",
+        "publisher": "OpenStax / Rice University",
+        "year": 2020,
+        "url": "https://openstax.org/details/books/world-history-volume-2",
+        "kind": "commercial-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-birth-control-movement",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "The Birth Control Movement: Sanger, Stopes, and the Malthusian League"
+      },
+      "date": {
+        "start": 1877,
+        "end": 1914,
+        "precision": "era",
+        "display": "1877–1914"
+      },
+      "location": [
+        "United States",
+        "Great Britain"
+      ],
+      "actors": [
+        "Margaret Sanger",
+        "Marie Stopes",
+        "Annie Besant",
+        "Charles Bradlaugh"
+      ],
+      "summary_as_taught": "As children shifted from economic assets to costly dependents, working-class families sought to limit births just as the middle class already had: vulcanized rubber enabled more reliable condoms, cervical caps, and \"womb veils\" (early diaphragms), and new printing let pamphlets on family limitation circulate widely. Named for Thomas Malthus — who had urged limiting births to keep population within the land's capacity, though he himself opposed contraceptive devices — Britain's Malthusian League (founded 1877) advocated contraception, joined by Charles Bradlaugh and Annie Besant in the 1870s and Marie Stopes in the new century; in the United States, visiting nurse Margaret Sanger, who had seen repeated pregnancies wreck working-class women's health, championed and popularized the very term \"birth control.\" Where the Catholic Church held sway and contraceptive devices were frowned upon, women instead married later to delay childbearing.",
+      "quote": {
+        "text": "In the United States, Margaret Sanger, a visiting nurse who cared for working-class women in New York and witnessed the detrimental effects on their health of repeated pregnancies, championed birth control, a term she popularized, as Stopes was doing the same in Britain.",
+        "locator": "OpenStax World History Volume 2, Section 10.1 \"The Family in the Industrial Age\""
+      },
+      "themes": [
+        "reform",
+        "women-rising"
+      ],
+      "emphasis": 3,
+      "framing_notes": "The textbook presents birth control as both a practical response to economic pressure (see us-child-labor-laws-family-reshaping for the same underlying shift) and a deliberate reform movement led largely by women, naming Sanger, Stopes, and Besant individually rather than treating contraception as an anonymous social trend.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax)",
+        "publisher": "OpenStax / Rice University",
+        "year": 2020,
+        "url": "https://openstax.org/details/books/world-history-volume-2",
+        "kind": "commercial-textbook"
+      },
+      "status": "verified"
+    }
+  ]
+}

@@ -28,7 +28,7 @@ MAX_SENTENCES = 2
 MAX_CHARS = 350  # generous ceiling; 2 sentences should sit well under this in any script
 
 # one omission-marker class, then terminators; ellipsis is an omission, not a terminator
-OMISSION = re.compile(r"\[\s*(?:\.\.\.|…)\s*\]|…|\.\.\.")
+OMISSION = re.compile(r"\[\s*(?:\.\.\.|…)\s*\]|…|\.\.\.|\.\s+\.\s+\.(?:\s*\.)?")  # incl. spaced ellipsis ". . ." (FIELD-NOTES 2026-07-14)
 TERMINATORS = re.compile(r"[.!?؟۔।॥。！？։።፧]+")
 # periods that are abbreviation/number artifacts, not sentence ends
 FALSE_ENDS = re.compile(r"(?<=\b[A-Za-z])\.(?=[A-Za-z]\b)|(?<=[\d٠-٩۰-۹])\.(?=[\d٠-٩۰-۹])")

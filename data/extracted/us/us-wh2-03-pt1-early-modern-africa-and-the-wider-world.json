@@ -1,0 +1,308 @@
+{
+  "_note": "Tier-3 audit of deepseek/deepseek-v4-flash draft (single-jurisdiction, state c). All 5 drafted locators were bare page-guess numbers ('77','79','84','87','88') and every one was off by 1-3 pages from the source PDF's actual printed page; all re-verified directly (world-history-v2-openstax.pdf, offset PDF_0indexed-9=printed for this chapter) and reformatted to the corpus's 'p. NN' convention. Selection check against this unit's own section headings found two un-drafted passages carrying real textbook weight — the chapter-opening Elmina/St. George of the Mine vignette (which the textbook itself calls the marker many historians use for 'the beginning of the early modern period') and the 'Preserving Mali's Past' Past-Meets-Present box on the 2012 Timbuktu mosque attacks — restored as new events. See CONSOLIDATION-LEDGER.md.",
+  "events": [
+    {
+      "id": "us-elmina-castle-portuguese-trade",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "St. George of the Mine (Elmina): Portugal's Foothold and the Chapter's Marker for 'Early Modern'"
+      },
+      "date": {
+        "start": 1450,
+        "end": 1500,
+        "precision": "century",
+        "display": "15th century (chapter-opening vignette)"
+      },
+      "location": [
+        "Elmina (present-day Ghana)"
+      ],
+      "actors": [
+        "Portuguese traders"
+      ],
+      "summary_as_taught": "The chapter opens with the Portuguese building the castle of St. George of the Mine, later called Elmina, on the coast of present-day Ghana — an event many historians treat as marking the start of the early modern period. The fortress gave Portugal a foothold in a West African gold trade then controlled by Songhai; Portuguese traders soon combined the gold trade with a growing trade in enslaved people, becoming intermediaries between Benin and the Akan mines, and by the sixteenth century Elmina had become one of the earliest direct links between European slavers and the African interior's slave markets.",
+      "quote": {
+        "text": "The Portuguese built the castle of St. George of the Mine (later called Elmina) in the fifteenth century, which many historians characterize as the beginning of the early modern period. By the sixteenth century, Elmina had become one of the earliest direct links between European slavers and the slave markets of the African interior.",
+        "locator": "p. 75"
+      },
+      "themes": [],
+      "emphasis": 4,
+      "framing_notes": "The chapter's own opening image and periodization marker: it chooses a fortress built for gold and, within a generation, repurposed for the slave trade, as the emblem of an entire historical era's beginning. The passage states plainly and without commentary that Portuguese traders 'combined the flows of trade in these two highly valued commodities' — gold and captive people — as a matter of profit margins.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax) (pp. 75-90)",
+        "publisher": "OpenStax / Rice University",
+        "year": 2024,
+        "grade": "College",
+        "url": "https://openstax.org/details/books/world-history-volume-2",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-trans-saharan-trade-camels",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "Camels Open the Trans-Saharan Trade",
+        "local": ""
+      },
+      "date": {
+        "start": 800,
+        "precision": "century",
+        "display": "8th century CE onwards"
+      },
+      "location": [
+        "Sahara Desert",
+        "North Africa",
+        "West Africa"
+      ],
+      "actors": [
+        "Tuareg people",
+        "Amazigh traders",
+        "Arab merchants"
+      ],
+      "summary_as_taught": "The introduction of the camel by the Romans and the invention of the camel saddle by the Tuareg enabled regular long-distance trade across the Sahara. Camel caravans moved gold, salt, ivory, and enslaved people, connecting West Africa to the Mediterranean and the Middle East. Oasis towns and Amazigh intermediaries facilitated this network, which also spread Islam through shared values and Arabic literacy.",
+      "quote": {
+        "text": "Capable of lasting days without water and having feet and eyelashes adapted for travel in sandy environments, camels enabled the people of North Africa to carry on regular long-distance trade across the Sahara for the first time beginning in the eighth century CE.",
+        "locator": "p. 78"
+      },
+      "themes": [],
+      "emphasis": 4,
+      "framing_notes": "The chapter emphasizes technology (the camel saddle, the date palm) and the role of nomadic Amazigh intermediaries and oasis towns, framing the trade as foundational to later global economies while also naming the human cost directly: captives are listed among camel-caravan cargo alongside gold, salt and copper from the outset.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax) (pp. 75-90)",
+        "publisher": "OpenStax / Rice University",
+        "year": 2024,
+        "grade": "College",
+        "url": "https://openstax.org/details/books/world-history-volume-2",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-mali-empire-mansa-musa",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "The Mali Empire under Mansa Musa",
+        "local": ""
+      },
+      "date": {
+        "start": 1235,
+        "end": 1400,
+        "precision": "decade",
+        "display": "1235–1400"
+      },
+      "location": [
+        "Mali",
+        "Timbuktu",
+        "Djenné",
+        "Gao"
+      ],
+      "actors": [
+        "Sundiata Keita",
+        "Mansa Musa",
+        "Malinke people"
+      ],
+      "summary_as_taught": "Sundiata Keita founded the Mali Empire around 1235, consolidating the Mande people and controlling key trading towns. His successor Mansa Musa, a devout Muslim, transformed Timbuktu into a center of Islamic scholarship with mosques and schools. Mali's wealth from gold and salt made it famous, but internal rebellions and external attacks weakened it by the 15th century.",
+      "quote": {
+        "text": "Mali's most famous ruler, the fourteenth-century Mansa Musa, transformed the trading center of Timbuktu by establishing mosques and schools there that became repositories of Islamic scholarship and learning.",
+        "locator": "p. 82"
+      },
+      "themes": [
+        "golden-age",
+        "knowledge-quest"
+      ],
+      "emphasis": 5,
+      "framing_notes": "The chapter presents Mali as a golden age of Islamic learning and trade, but also notes the empire's decline due to weak successors, rebellions, and the arrival of the Portuguese. Also taught, with different quotes and details, in World History Volume 1's overlapping chapter (us-mali-sundiata and us-mansa-musa-catalan-atlas in us-wh1-15-pt2) — the two volumes' deliberate 1400-1500 overlap means Mali's founding is one of the corpus's few events told twice within the same US lane by genuinely different chapter treatments, not a verbatim republish (contrast the wh1-01/wh2-01 'Understanding the Past' case, which is a verbatim republish).",
+      "source": {
+        "title": "World History Volume 2 (OpenStax) (pp. 75-90)",
+        "publisher": "OpenStax / Rice University",
+        "year": 2024,
+        "grade": "College",
+        "url": "https://openstax.org/details/books/world-history-volume-2",
+        "kind": "official-textbook"
+      },
+      "status": "verified",
+      "alignment": {
+        "also": [
+          "mansa-musa-hajj"
+        ]
+      }
+    },
+    {
+      "id": "us-preserving-malis-past",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "Preserving Mali's Past: Heritage Under Threat"
+      },
+      "date": {
+        "start": 2012,
+        "precision": "year",
+        "display": "2012 (with ongoing Djenné mosque-preservation debates)"
+      },
+      "location": [
+        "Timbuktu, Mali",
+        "Djenné, Mali"
+      ],
+      "actors": [
+        "National Movement for the Liberation of Azawad (Tuareg separatists)",
+        "Ansar Dine",
+        "UNESCO",
+        "residents of Djenné"
+      ],
+      "summary_as_taught": "The chapter's 'Past Meets the Present' box asks who owns a nation's history: in 2012, Tuareg separatists of the National Movement for the Liberation of Azawad and members of Ansar Dine, a group linked to al-Qaeda, attacked Timbuktu's mosques, which they considered 'idolatrous.' In Djenné, the annual mud replastering of the Great Mosque — a practice worshippers believe earns religious merit — has been complicated by the building's 1988 UNESCO World Heritage designation, which protects the mosque and surrounding mud-brick houses from alteration and has prevented residents from modernizing their homes.",
+      "quote": {
+        "text": "In 2012, members of the Tuareg separatist group, the National Movement for the Liberation of Azawad, which seeks independence for northern Mali, and members of Ansar Dine, a group linked to al-Qaeda, attacked mosques in the city of Timbuktu.",
+        "locator": "p. 84"
+      },
+      "themes": [
+        "guardians-of-memory"
+      ],
+      "emphasis": 3,
+      "framing_notes": "A direct bridge from Mali's medieval golden age to a present-day conflict over who gets to define and preserve that legacy — the box poses two live tensions without resolving either: religious purism versus heritage preservation in Timbuktu, and international conservation versus residents' own religious practice and right to modernize in Djenné.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax) (pp. 75-90)",
+        "publisher": "OpenStax / Rice University",
+        "year": 2024,
+        "grade": "College",
+        "url": "https://openstax.org/details/books/world-history-volume-2",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-sunni-ali-sack-timbuktu",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "Sunni Ali Sacks Timbuktu",
+        "local": ""
+      },
+      "date": {
+        "start": 1468,
+        "precision": "year",
+        "display": "1468"
+      },
+      "location": [
+        "Timbuktu",
+        "Songhai Empire"
+      ],
+      "actors": [
+        "Sunni Ali",
+        "Sonni Baru",
+        "Tuareg",
+        "Mossi"
+      ],
+      "summary_as_taught": "Sunni Ali, founder of the Songhai Empire, captured Timbuktu in 1468, driving out the Amazigh governor and killing many scholars. His harsh rule earned him a reputation as a tyrant, leading to an exodus of scholars and merchants. He later besieged Djenné for seven months, but there he accommodated the scholarly community, preserving Islamic learning.",
+      "quote": {
+        "text": "\"He perpetuated terrible wickedness in the city, putting it to flame, sacking it, and killing large numbers of people,\" one chronicler from Timbuktu recorded.",
+        "locator": "p. 85"
+      },
+      "themes": [
+        "power-hunger",
+        "uprooted"
+      ],
+      "emphasis": 4,
+      "framing_notes": "The chapter contrasts Sunni Ali's brutality at Timbuktu — earning him \"a reputation as a butcher and a tyrant\" and driving the surviving scholars into exile at Oualata — with his later accommodation of Djenné's scholarly community, framing him as a ruler capable of both destruction and calculated tolerance. Also taught, from a different section of Volume 1's overlapping chapter, as us-sunni-ali-songhai (us-wh1-15-pt3), which centers the same chronicler's condemnation against Songhai oral tradition's opposite verdict of him as a hero.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax) (pp. 75-90)",
+        "publisher": "OpenStax / Rice University",
+        "year": 2024,
+        "grade": "College",
+        "url": "https://openstax.org/details/books/world-history-volume-2",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-askia-great-reforms",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "Askia the Great's Reforms and the Revival of Timbuktu",
+        "local": ""
+      },
+      "date": {
+        "start": 1493,
+        "end": 1528,
+        "precision": "decade",
+        "display": "1493–1528"
+      },
+      "location": [
+        "Songhai Empire",
+        "Timbuktu",
+        "Gao"
+      ],
+      "actors": [
+        "Askia Muhammad Ture (Askia the Great)",
+        "Leo Africanus"
+      ],
+      "summary_as_taught": "Askia the Great overthrew Sunni Ali's son and strengthened Songhai by centralizing administration and basing his authority on Islam. He standardized weights and measures, employed trade inspectors, and promoted Islamic scholarship. Under his rule Timbuktu revived from the destruction Sunni Ali had left behind: Leo Africanus, visiting in the sixteenth century, described a city of wealthy merchants and richly maintained scholars, its public libraries stocked with manuscripts that sold for more than any other merchandise.",
+      "quote": {
+        "text": "great numbers of religious teachers, judges, scholars and other learned persons, who are bountifully maintained at the king's expense. Here too are brought various manuscripts or written books from Barbary, which are sold for more money than any other merchandise.",
+        "locator": "p. 89 (Leo Africanus, Description of Africa)"
+      },
+      "themes": [
+        "reform",
+        "state-building",
+        "golden-age"
+      ],
+      "emphasis": 5,
+      "framing_notes": "The chapter presents Askia as an effective ruler who modernized the empire's administration and revived Timbuktu's learning, using Islam to legitimize a rule not rooted in Songhai ethnic tradition. The Leo Africanus quote (used here in place of the drafter's drier weights-and-measures line) is the chapter's own most vivid evidence for the revival, valuing manuscripts above all other merchandise in the city's market.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax) (pp. 75-90)",
+        "publisher": "OpenStax / Rice University",
+        "year": 2024,
+        "grade": "College",
+        "url": "https://openstax.org/details/books/world-history-volume-2",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-songhai-decline-civil-war",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "The Decline of Songhai through Civil War",
+        "local": ""
+      },
+      "date": {
+        "start": 1528,
+        "end": 1591,
+        "precision": "decade",
+        "display": "1528–1591"
+      },
+      "location": [
+        "Songhai Empire"
+      ],
+      "actors": [
+        "Askia the Great",
+        "Askia Musa",
+        "Ali Fulan",
+        "the Askia dynasty"
+      ],
+      "summary_as_taught": "After Askia the Great became old and reliant on palace officials, his sons revolted and deposed him in 1528. Civil war ensued, with kinslayings and instability. Successive rulers failed to govern effectively, weakening the empire and inviting external intervention. The loss of central control led to the empire's vulnerability to Moroccan invasion.",
+      "quote": {
+        "text": "In 1528 Askia's sons revolted, deposed him, and declared one of the brothers, Musa, king.",
+        "locator": "p. 90"
+      },
+      "themes": [
+        "inner-war"
+      ],
+      "emphasis": 3,
+      "framing_notes": "The chapter attributes Songhai's decline to internal strife and weak leadership, not external forces alone, portraying the civil war as a collapse of the state's administrative system that set up the empire's final defeat, told in Part 2 of this unit (us-battle-tondibi-songhai-1591, us-wh2-03-pt2).",
+      "source": {
+        "title": "World History Volume 2 (OpenStax) (pp. 75-90)",
+        "publisher": "OpenStax / Rice University",
+        "year": 2024,
+        "grade": "College",
+        "url": "https://openstax.org/details/books/world-history-volume-2",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    }
+  ]
+}

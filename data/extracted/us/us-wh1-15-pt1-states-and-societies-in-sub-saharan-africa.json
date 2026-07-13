@@ -1,0 +1,305 @@
+{
+  "_note": "Tier-3 audit: deepseek-only draft (single draft, unflagged), standard audit. Confirmed the North-African-Christianity material (Perpetua/Felicitas, Augustine, Hypatia) is genuinely inside section 15.1's own scope ('Culture and Society in Medieval Africa' explicitly contains a full subsection, 'The Expansion of Christianity in Africa', devoted to Alexandria/Carthage/Hippo) — not off-scope padding by the drafter. The orchestrator's suggested restorations (Great Zimbabwe, Ghana/Songhai empires, trans-Saharan trade) turned out to belong to section 15.2, covered in the sibling pt2 unit, not this one; restoring them here would have duplicated pt2's fuller treatment. Instead restored two section-weighted narrative threads within 15.1 itself that the single drafter skipped entirely: desert monasticism (Antony of the Desert / Amma Sarah) and the conversion of Aksum's King Ezana by the missionary Frumentius — both full paragraphs with vivid, quotable material and strong divergence-watch value against Ethiopia's own lane. All 6 original quote locators were wrong (drafter used proportional guesses); re-verified every quote against the actual PDF (world-history-v1-openstax.pdf, pages 630-642 0-indexed = printed 621-633, confirmed via footer page numbers) and corrected all locators. Swapped the Perpetua quote for a more human excerpt (infant in prison, Felicitas giving birth in prison) and the Mansa Musa quote for the chapter-opening al-Umari primary-source line (both more 'primary-source-feeling' than the originals). Repaired one near-miss quote (Augustine's, which only passed the mechanical gate via fuzzy shingle-matching because '(Figure 15.8)' interrupted the sentence before its period) to a fully exact verbatim excerpt. Removed several forced theme tags not actually attached by the textbook (Bantu's builders/knowledge-quest, Augustine's reform, Hypatia's power-hunger/justice-cry, Swahili's exploration, Mansa Musa's exploration) and replaced with better-evidenced tags. See CONSOLIDATION-LEDGER.md. CONSOLIDATION (2026-07-13, orchestrator): the unit's us-mansa-musa-pilgrimage event was removed — the sibling pt2 unit promoted the same pilgrimage from sec. 15.2's fuller treatment (now id us-mansa-musa-catalan-atlas); chapter 15 opens on Mansa Musa (Figure 15.1 / al-Umari) as a preview and then gives the full dramatized narrative in 15.2, so per the keep-the-fuller-treatment precedent (Nat Turner, us-hist-12/13) the 15.2 telling is canonical and now carries the opener's al-Umari hook and the CN/ET divergence-watch in its framing_notes.",
+  "events": [
+    {
+      "id": "us-bantu-migrations",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "The Bantu Migrations and Ironworking"
+      },
+      "date": {
+        "start": 500,
+        "end": 1000,
+        "precision": "era",
+        "display": "c. 500–1000 CE"
+      },
+      "location": [
+        "West Africa, equatorial rainforest",
+        "eastern, western and southeastern sub-Saharan Africa"
+      ],
+      "actors": [
+        "Bantu-speaking peoples",
+        "Nok people"
+      ],
+      "summary_as_taught": "The textbook traces a centuries-long, technology-driven migration: Bantu speakers who had been on the move since perhaps 3000 BCE gained ironworking skill from the Nok people between 500 and 1000 CE, letting them push out of the equatorial rainforest and spread iron-tool farms of sorghum and millet, with some cattle, across the eastern, western, and southeastern subcontinent into land only thinly held by hunter-gatherers. For centuries it stresses this was a stateless society organized by kinship rather than kings — small round-house settlements, women tending crops and children while men herded, hunted, and traded — with archaeological evidence pointing to male dominance despite exceptional women leaders, until the tenth century, when 'relatively powerful' kingdoms began to consolidate in the southern savanna.",
+      "quote": {
+        "text": "Early Iron Age Bantu settlements tended to be small, typically consisting of a dozen or so round houses encircling a livestock pen of cattle or goats.",
+        "translation_en": "",
+        "locator": "p. 625"
+      },
+      "themes": [
+        "common-life"
+      ],
+      "emphasis": 3,
+      "framing_notes": "The textbook frames the migration as gradual and technology-driven (ironworking learned from the Nok) rather than conquest-driven, and is explicit that for most of this period it was a stateless, kinship-organized society with no rigid political hierarchy. On gender it assigns women domestic/agricultural labor and men herding/hunting/trade, and states plainly that 'archaeological evidence of male dominance is considerable' even though women leaders were not unheard of — a more candid framing than a simple division-of-labor account would suggest.",
+      "source": {
+        "title": "World History Volume 1 (OpenStax) (pp. 621–633)",
+        "publisher": "OpenStax, Rice University",
+        "year": 2023,
+        "grade": "college",
+        "url": "https://openstax.org/details/books/world-history-volume-1",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-desert-monasticism",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "Desert Monasticism in Egypt: Antony and Amma Sarah"
+      },
+      "date": {
+        "start": 300,
+        "end": 400,
+        "precision": "era",
+        "display": "c. 300–400 CE"
+      },
+      "location": [
+        "Egypt",
+        "the Nile valley and western desert"
+      ],
+      "actors": [
+        "Antony of the Desert",
+        "Amma (Mother) Sarah"
+      ],
+      "summary_as_taught": "The textbook traces Christian monasticism's origin to Roman persecution: believers fleeing the Nile sought refuge in Egypt's western desert, where Antony of the Desert, around the year 300, ended his own life of isolation to gather followers, and where three distinct forms of religious life — solitary hermits, communal 'brothers,' and hierarchical abbot-led houses — had emerged within a hundred years. Religious women joined too, it notes, some assuming leadership roles in communal houses while others, like Amma (Mother) Sarah, chose solitude: according to legend she spent sixty years in a small dwelling beside a river 'so focused on the state of her soul' that she never once looked at the water beside her. The book credits this North African discipline with later being 'imitated by Christians in Europe and elsewhere.'",
+      "quote": {
+        "text": "According to legend, for sixty years Amma Sarah lived a severely ascetic existence in a small dwelling beside a river, probably the Nile, at which she never looked because she was so focused on the state of her soul that little else held interest for her.",
+        "translation_en": "",
+        "locator": "p. 628"
+      },
+      "themes": [
+        "looking-inward",
+        "women-rising"
+      ],
+      "emphasis": 3,
+      "framing_notes": "Section-weighted content the single draft skipped entirely, despite two full paragraphs and the section's most striking individual vignette after Hypatia. The textbook treats North African monastic practice as the template later 'imitated by Christians in Europe' — crediting Africa as the origin point of a discipline usually associated with medieval Europe — and is specific that women's participation sometimes included leadership, not only solitary asceticism.",
+      "source": {
+        "title": "World History Volume 1 (OpenStax) (pp. 621–633)",
+        "publisher": "OpenStax, Rice University",
+        "year": 2023,
+        "grade": "college",
+        "url": "https://openstax.org/details/books/world-history-volume-1",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-frumentius-ezana-aksum",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "The Conversion of Aksum's King Ezana"
+      },
+      "date": {
+        "start": 300,
+        "precision": "century",
+        "display": "4th century CE"
+      },
+      "location": [
+        "Aksum (Ethiopian highlands)",
+        "Eritrean coast",
+        "Alexandria, Egypt"
+      ],
+      "actors": [
+        "Frumentius (Abba Selama)",
+        "King Ezana of Aksum",
+        "Athanasius, bishop of Alexandria"
+      ],
+      "summary_as_taught": "The textbook credits a single shipwrecked missionary, Frumentius, with converting the Aksumite kingdom to Christianity: taken into the royal court as a tutor, he converted the 'devout polytheist' King Ezana, who was baptized and then sent Frumentius back to Alexandria to request a bishop for Ethiopia. Bishop Athanasius appointed Frumentius himself, who took the name 'Selama' and, the book suggests, likely founded Ethiopia's first Christian monastery — folding Aksum's conversion into the same Alexandria-centered church network that produced the Donatist controversy and the later Coptic Church.",
+      "quote": {
+        "text": "Shipwrecked on the Eritrean coast, Frumentius was brought to the royal court and in the role of tutor converted King Ezana, then a devout polytheist.",
+        "translation_en": "",
+        "locator": "p. 628"
+      },
+      "themes": [],
+      "themes_proposed": [
+        "court-led-conversion"
+      ],
+      "emphasis": 3,
+      "framing_notes": "Second section-weighted omission restored: a full paragraph the single draft skipped. The textbook centers the story entirely on Frumentius and the royal court, without naming Ezana's dynasty or dating the conversion precisely, and treats it as a satellite of the Alexandrian church rather than an independent Ethiopian story. Divergence-watch: Ethiopia's own textbook (et-ezana-conversion-nine-saints) tells the same episode with far more Ethiopia-centered detail — Ezana's trilingual inscription and cross-bearing coins as proof, the later Nine Saints who translated the Bible into Ge'ez and built church liturgy, Saint Yared's hymns — and explicitly frames the conversion as voluntary and court-led, unlike Rome's populist evangelization, while also stating plainly that an Egyptian bishop headed the Ethiopian church until 1959. This US passage omits the Ge'ez Bible, the Nine Saints, and the 1959 Ethiopianization entirely, ending the story at Frumentius's own appointment as bishop.",
+      "source": {
+        "title": "World History Volume 1 (OpenStax) (pp. 621–633)",
+        "publisher": "OpenStax, Rice University",
+        "year": 2023,
+        "grade": "college",
+        "url": "https://openstax.org/details/books/world-history-volume-1",
+        "kind": "official-textbook"
+      },
+      "status": "verified",
+      "alignment": {
+        "global_key": "aksum-christianization"
+      }
+    },
+    {
+      "id": "us-perpetua-felicitas",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "The Martyrdom of Perpetua and Felicitas"
+      },
+      "date": {
+        "start": 203,
+        "precision": "year",
+        "display": "c. 203 CE"
+      },
+      "location": [
+        "Carthage, North Africa (modern Tunisia)"
+      ],
+      "actors": [
+        "Perpetua",
+        "Felicitas",
+        "Roman authorities"
+      ],
+      "summary_as_taught": "The textbook tells the story preserved in Perpetua's own prison diary: a young Christian mother imprisoned with her infant alongside her pregnant servant Felicitas, who gave birth while still in prison, before both were executed together with other Christians in the arena at Carthage. It frames their story as the best-documented example of the third-century persecutions that punished Christians for refusing to honor the Roman state cults, treating this refusal as treason.",
+      "quote": {
+        "text": "One such story, passed down through a diary, tells of the life of Perpetua, a young Christian mother imprisoned along with her infant and her pregnant servant Felicitas, who gave birth while in prison.",
+        "translation_en": "",
+        "locator": "p. 628"
+      },
+      "themes": [
+        "martyrdom"
+      ],
+      "emphasis": 4,
+      "framing_notes": "The textbook is explicit that 'most of the evidence we have of this community comes to us in the form of martyr stories' — it treats Perpetua's diary as primary-source evidence, not devotional legend. Notably it does not dwell on the mechanics of the execution itself ('executed... in the arena'), a markedly more restrained telling than its later, graphic account of Hypatia's death in the same section.",
+      "source": {
+        "title": "World History Volume 1 (OpenStax) (pp. 621–633)",
+        "publisher": "OpenStax, Rice University",
+        "year": 2023,
+        "grade": "college",
+        "url": "https://openstax.org/details/books/world-history-volume-1",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-augustine-hippo",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "Augustine of Hippo and the Donatist Controversy"
+      },
+      "date": {
+        "start": 395,
+        "precision": "year",
+        "display": "c. 395 CE (as bishop of Hippo)"
+      },
+      "location": [
+        "Hippo (modern Annaba, Algeria)",
+        "Carthage",
+        "Milan"
+      ],
+      "actors": [
+        "Augustine of Hippo",
+        "Donatus",
+        "Emperor Constantine"
+      ],
+      "summary_as_taught": "Augustine, born to a Roman colonist father and an indigenous African mother in Roman Numidia, converted to Christianity in Italy after reading of the desert hermit Antony, then returned home as bishop of Hippo in 395. The textbook credits him with ending the century-long Donatist schism — the belief that clergy who had renounced their faith under persecution could never again validly perform sacraments — by leading the Donatists' expulsion at the 411 Council of Carthage, and with reassuring Christians shaken by Rome's 410 sack, in The City of God, that the earthly city could fall while the Kingdom of God endured. It notes that the earliest surviving portrait of him, a sixth-century fresco, depicts him as darker-skinned — an explicit acknowledgment of his origins as a Romanized African.",
+      "quote": {
+        "text": "During his time in Italy, Augustine read an account of the life of Antony of the Desert, the famous Egyptian hermit, and was inspired to convert to Christianity",
+        "translation_en": "",
+        "locator": "p. 629"
+      },
+      "themes": [
+        "looking-inward"
+      ],
+      "emphasis": 3,
+      "framing_notes": "The textbook stresses Augustine's mixed heritage and calls out that the earliest known portrait shows him 'darker skinned, an acknowledgment of his origins as a Romanized African' — a specific visual/racial framing point made for no other figure in this section. It treats the Donatist controversy as a century-long, distinctly North African rift finally settled by imperial council rather than by theological consensus alone.",
+      "source": {
+        "title": "World History Volume 1 (OpenStax) (pp. 621–633)",
+        "publisher": "OpenStax, Rice University",
+        "year": 2023,
+        "grade": "college",
+        "url": "https://openstax.org/details/books/world-history-volume-1",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-hypatia-murder",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "The Murder of the Philosopher Hypatia"
+      },
+      "date": {
+        "start": 415,
+        "precision": "year",
+        "display": "415 CE"
+      },
+      "location": [
+        "Alexandria, Egypt"
+      ],
+      "actors": [
+        "Hypatia",
+        "Christian mob",
+        "Roman officials"
+      ],
+      "summary_as_taught": "In 415, the textbook recounts, a Christian mob set upon the pagan philosopher Hypatia as she rode through Alexandria, pulled her from her chariot, dragged her to a temple, flayed her alive with shards of roof tiles, dismembered her, and burned the remains. It calls her murder 'a signal event in the assertion of Christian dominance' in the empire, and is explicit that violence against pagans generally 'was both actively and passively tolerated by the central administration and provincial governors.'",
+      "quote": {
+        "text": "Pulled from the cart, she was dragged to a nearby temple where she was tortured, flayed alive with shards of roof tiles, and then dismembered.",
+        "translation_en": "",
+        "locator": "p. 630"
+      },
+      "themes": [],
+      "themes_proposed": [
+        "religious-intolerance"
+      ],
+      "emphasis": 5,
+      "framing_notes": "The textbook narrates Hypatia's death in far more graphic physical detail (chariot, flaying, dismemberment, burning) than either Perpetua's or Augustine's stories in the same section, and states plainly that the violence 'was both actively and passively tolerated by the central administration and provincial governors' — an explicit acknowledgment of state complicity absent from its earlier account of Roman persecution of Christians. It frames her murder as the turning point marking Rome's shift from persecuted to persecutor faith. (Removed 'power-hunger' and 'justice-cry' from the draft's themes: neither fits the textbook's own framing — the mob is not a power-seeking tyrant, and Hypatia herself does not 'cry out' against injustice in the passage, she is its victim.) The same murder is taught earlier in this book's chapter 10 (us-hypatia-alexandria-415, us-wh1-10-pt1) as a brief case study in episcopal extralegal power — naming Bishop Cyril and his political motive, both absent from this chapter's telling, while leaving the violence undetailed. Kept as separate events per the genuinely-different-content precedent (persecution narrative vs. institutional-power analysis).",
+      "source": {
+        "title": "World History Volume 1 (OpenStax) (pp. 621–633)",
+        "publisher": "OpenStax, Rice University",
+        "year": 2023,
+        "grade": "college",
+        "url": "https://openstax.org/details/books/world-history-volume-1",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-swahili-civilization",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "The Emergence of Swahili Civilization"
+      },
+      "date": {
+        "start": 1200,
+        "precision": "century",
+        "display": "13th century CE"
+      },
+      "location": [
+        "East African coast (modern Kenya, Tanzania, Mozambique)"
+      ],
+      "actors": [
+        "Bantu peoples",
+        "Arab traders",
+        "al-Masudi",
+        "Swahili city-states"
+      ],
+      "summary_as_taught": "The textbook traces the Swahili coast's rise from the eighth century, when Muslim traders from Arabia and Egypt began settling among the Bantu communities already there, intermarrying and blending languages and cultures until, by the 1200s, 'a distinct Swahili civilization had emerged' — sea-facing, trade-based, Islamic in faith, and speaking its own Arabic-Bantu dialect. It cites the Arab traveler al-Masudi's 915 account of the coast's brisk trade (ivory, gold, and leopard skins out; pottery and glass in) as evidence of its long commercial pedigree, while noting that Islam, so successful on the coast, 'made virtually no impact' on the interior for centuries more.",
+      "quote": {
+        "text": "By the 1200s, a distinct Swahili civilization had emerged, speaking a distinct Arabic-Bantu dialect, oriented toward the sea rather than the African interior, dominated by independent city-states that specialized in trade, and Islamic in faith.",
+        "translation_en": "",
+        "locator": "p. 633"
+      },
+      "themes": [
+        "ethnic-fusion"
+      ],
+      "emphasis": 3,
+      "framing_notes": "No registered global_key applies: 'rise-of-islam' (data/global-events.json) covers the 7th-century Mecca/Medina origin of Islam, a different event from this 8th-13th-century coastal trade diffusion, so it is not tagged here. The textbook grounds the account in a named primary source (al-Masudi, 915) and stresses the coast's outward, maritime orientation over its African hinterland; it explicitly separates Islam's coastal success from its later, much-delayed inland spread. Ethiopia's own textbook (et-swahili-coast) covers the same coast in far more granular detail — 37 named trading towns, the Arab slave trade in Zanj people stated plainly, Zheng He's 15th-century fleets and a giraffe gift to the Chinese emperor as a set piece — none of which this passage carries; the US telling stays general (no town names) and does not mention the slave trade in this section.",
+      "source": {
+        "title": "World History Volume 1 (OpenStax) (pp. 621–633)",
+        "publisher": "OpenStax, Rice University",
+        "year": 2023,
+        "grade": "college",
+        "url": "https://openstax.org/details/books/world-history-volume-1",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    }
+  ]
+}

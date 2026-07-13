@@ -1,0 +1,224 @@
+{
+  "_note": "Tier-3 audit of a gap-drafted (deepseek-only) extraction. Three of five quotes stitched non-adjacent sentences across a paragraph break or trimmed wording mid-sentence (not paraphrase, but not verbatim as claimed); all repaired, two swapped to stronger primary-source material per the audit brief (Byron's own words defending the Luddites; Marx's own 'letters of blood and fire' line from Das Kapital, replacing a flat paraphrase of the surrounding prose). Two quote-less events (Industrial Revolution, Communist Manifesto) received verbatim quotes. Theme corrections: dropped 'inner-war' from the Luddites (a labor uprising, not a civil war — the same mistag class caught elsewhere in this lane), dropped 'reform' from Marx's Manifesto (the text is explicit that Marx called for 'forcible overthrow,' not reform), dropped 'state-building' from the Industrial Revolution event (a technological/economic transformation, not an institutional one). FIELD-NOTES: this unit's opening 12 lines (pre-Revolutionary War tension, the Quebec Act of 1774) are the tail of section 6.2, not 6.3 — belongs to the 06-pt2 unit's page range, not this one; left unused here, flagged for whoever audits 06-pt2 (not among this agent's assigned units), the same page-range-vs-section-boundary bleed documented for wh2-05-pt1/pt2. CN-lane divergence-watch per the audit brief's era note: grepped data/extracted/cn and found cn-communist-manifesto (cn-gangyao-xia-u5-gongye-geming-makesizhuyi.json) — same event, opposite valence; ledgered as a communist-manifesto candidate key below, not invented (unregistered in data/global-events.json).",
+  "events": [
+    {
+      "id": "us-adam-smith-wealth-of-nations-capitalism-1776",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "Adam Smith and 'The Wealth of Nations': foundation of capitalism"
+      },
+      "date": {
+        "start": 1776,
+        "precision": "year",
+        "display": "1776"
+      },
+      "location": [
+        "Scotland",
+        "Britain",
+        "Europe",
+        "Americas"
+      ],
+      "actors": [
+        "Adam Smith (Scottish economist)",
+        "Thomas Le Gendre",
+        "Jean-Baptiste Colbert"
+      ],
+      "summary_as_taught": "In 1776, Scottish economist Adam Smith published An Inquiry into the Nature and Causes of the Wealth of Nations, the first comprehensive philosophical examination of how nations should manage their economies. Smith argued that individuals pursuing only their own gain were, without intending it, 'led by an invisible hand' to benefit society more than deliberate planning could, and he advocated reducing tariffs and government regulation. He was also a critic of slavery on economic grounds — arguing enslaved labor was inefficient and its true costs were passed to consumers — even as he used the same rational-choice reasoning to minimize the suffering he acknowledged in the same book, comparing enslaved people's treatment to the interest a master takes in keeping 'working cattle' fit for labor.",
+      "quote": {
+        "text": "He intends only his own security; and by directing that industry in such a manner as its produce may be of the greatest value, he intends only his own gain, and he is in this, as in many other cases, led by an invisible hand to promote an end which was no part of his intention.",
+        "locator": "p. 238"
+      },
+      "themes": [
+        "reform",
+        "critical-eye"
+      ],
+      "emphasis": 4,
+      "framing_notes": "The textbook presents Smith's ideas as displacing mercantilism and does not treat him as beyond criticism: it quotes his own troubling comparison of enslaved people to livestock alongside his economic case against slavery, and closes by noting modern scholars reject his reliance on purely rational actors and condemn 'the moral failings of the invisible hand' toward enslaved people, poor workers, and colonial subjects.",
+      "source": {
+        "title": "World History, Volume 2: from 1400 (OpenStax) (Ch. 6 Pt. 3, pp. 233-246)",
+        "publisher": "OpenStax / Rice University",
+        "year": 2022,
+        "grade": "college",
+        "url": "https://openstax.org/details/books/world-history-volume-2",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-industrial-revolution-steam-engine-factories",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "Industrial Revolution: mechanization and factory production"
+      },
+      "date": {
+        "start": 1776,
+        "end": 1820,
+        "precision": "year",
+        "display": "Late 18th-early 19th centuries"
+      },
+      "location": [
+        "Britain",
+        "England",
+        "Europe",
+        "North America"
+      ],
+      "actors": [
+        "James Watt (engineer)",
+        "Thomas Savery",
+        "Robert Fulton",
+        "Matthew Murray",
+        "Factory owners",
+        "Workers"
+      ],
+      "summary_as_taught": "In the late 1700s, Western European nations began mechanizing production, moving from cottage labor (farm families spinning and weaving at home for an entrepreneur) to factories, where owners gained direct control over workers by concentrating them in one place. British factories increasingly ran on steam power — first used by Hero of Alexandria around 70 CE as a toy, then commercialized by Thomas Savery in 1698, and improved by James Watt by 1776 — driving both machinery and the locomotives and steamboats that moved raw materials and finished goods. The chapter is explicit that this transition created tremendous wealth for owners and cheaper consumer goods, but at the price of workers' control over their own lives: even outside the factory, employers like the Hamilton Manufacturing Company regulated employees' private conduct.",
+      "quote": {
+        "text": "For example, the 1848 employee handbook for the Hamilton Manufacturing Company stated that \"the company will not employ any one who is habitually absent from public worship on the Sabbath, or known to be guilty of immorality.\"",
+        "locator": "p. 240"
+      },
+      "themes": [],
+      "emphasis": 5,
+      "framing_notes": "The textbook balances technological triumph against the human cost in the same breath, singling out loss of personal autonomy — not just wages or hours — as 'perhaps most important' among industrialization's harms, and choosing an employer's own words policing workers' Sabbath attendance and morality as its proof.",
+      "source": {
+        "title": "World History, Volume 2: from 1400 (OpenStax) (Ch. 6 Pt. 3, pp. 233-246)",
+        "publisher": "OpenStax / Rice University",
+        "year": 2022,
+        "grade": "college",
+        "url": "https://openstax.org/details/books/world-history-volume-2",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-luddite-movement-worker-resistance-1811",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "Luddite movement: worker resistance to mechanization"
+      },
+      "date": {
+        "start": 1811,
+        "end": 1816,
+        "precision": "year",
+        "display": "1811-1816"
+      },
+      "location": [
+        "Britain",
+        "Yorkshire",
+        "Nottinghamshire"
+      ],
+      "actors": [
+        "Luddites (textile workers)",
+        "Ned Ludd (mythical figure)",
+        "Lord Byron",
+        "British Parliament"
+      ],
+      "summary_as_taught": "Beginning in 1811, British textile workers calling themselves Luddites, after the mythical Ned Ludd, destroyed machinery, rioted, and set fires against the mechanization of their trade — not out of a broader ideology, the textbook stresses, but simple anger at the destruction of their traditional way of life. The chapter stages two contemporary primary sources against each other: a sworn 1812 deposition describing an armed nighttime raid on a mill, and a magistrate's letter to London on the economic grievances (undercut wages) behind the unrest. Most British leaders wanted the Luddites hanged or exiled, and Parliament made industrial sabotage a capital offense, but the poet Lord Byron defended them in Parliament, arguing the 'mob' spoke for ordinary people and warning that the same workers who had 'enabled' Britain's power could 'also defy' it if driven to despair.",
+      "quote": {
+        "text": "\"it is the mob\" that \"enabled you to defy all the world and can also defy you when neglect and calamity have driven them to despair.\" He urged the British government to respond to the protesting workers with \"conciliation and firmness\" rather than violence.",
+        "locator": "p. 241"
+      },
+      "themes": [
+        "justice-cry"
+      ],
+      "emphasis": 3,
+      "framing_notes": "The textbook presents the Luddites sympathetically as workers defending a threatened way of life rather than as mindless technophobes, and gives real space to Byron's dissenting parliamentary voice against the era's dominant call for execution — an unusually generous primary-source treatment for a movement British authorities ultimately crushed by 1816.",
+      "source": {
+        "title": "World History, Volume 2: from 1400 (OpenStax) (Ch. 6 Pt. 3, pp. 233-246)",
+        "publisher": "OpenStax / Rice University",
+        "year": 2022,
+        "grade": "college",
+        "url": "https://openstax.org/details/books/world-history-volume-2",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-karl-marx-communist-manifesto-1848",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "Karl Marx and The Communist Manifesto: critique of capitalism"
+      },
+      "date": {
+        "start": 1848,
+        "precision": "year",
+        "display": "1848"
+      },
+      "location": [
+        "Germany",
+        "Europe"
+      ],
+      "actors": [
+        "Karl Marx",
+        "Friedrich Engels",
+        "Georg Hegel"
+      ],
+      "summary_as_taught": "In 1848, Karl Marx and Friedrich Engels published The Communist Manifesto, arguing that 'the history of all hitherto existing society is the history of class struggles.' Marx, who had embraced Hegel's view of history progressing through conflict toward greater freedom, and Engels predicted socialism — public rather than private ownership of production — would eventually replace capitalism as one stage on the way to a classless communist society, and they called for the forcible overthrow of existing societies, a line many communists later took as a declaration of war on capitalism.",
+      "quote": {
+        "text": "the history of all hitherto existing society is the history of class struggles.",
+        "locator": "p. 244"
+      },
+      "themes": [
+        "justice-cry"
+      ],
+      "emphasis": 4,
+      "framing_notes": "The textbook presents Marx's critique as rooted in genuine awareness of capitalist exploitation, tracing his ideas forward to real revolutions (Russia 1917, China, Vietnam, North Korea, Cuba, Laos) and even to contemporary American politics (Bernie Sanders), while noting he does not actually advocate what Marx called for. Divergence-watch: China's own textbook teaches this same 1848 publication as the birth of Marxism and 'scientific socialism,' presenting the proletariat's eventual victory as historically inevitable and quoting Marx's own line that the bourgeoisie 'produces its own gravediggers' (cn-communist-manifesto, theme: justice-cry) — a triumphalist, teleological framing this US chapter does not share; this book instead treats Marx as a controversial, debated intellectual figure whose predictions remain contested rather than a confirmed historical law. LEDGER: communist-manifesto is not yet a registered global_key; candidate for consolidation with cn-communist-manifesto and this event's id.",
+      "source": {
+        "title": "World History, Volume 2: from 1400 (OpenStax) (Ch. 6 Pt. 3, pp. 233-246)",
+        "publisher": "OpenStax / Rice University",
+        "year": 2022,
+        "grade": "college",
+        "url": "https://openstax.org/details/books/world-history-volume-2",
+        "kind": "official-textbook"
+      },
+      "status": "verified",
+      "alignment": {
+        "global_key": "communist-manifesto"
+      }
+    },
+    {
+      "id": "us-marx-das-kapital-1867-exploitation",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "Marx's 'Das Kapital': capitalism's violent origins and the exploitation of labor"
+      },
+      "date": {
+        "start": 1867,
+        "precision": "year",
+        "display": "1867"
+      },
+      "location": [
+        "Germany",
+        "Europe"
+      ],
+      "actors": [
+        "Karl Marx",
+        "Friedrich Engels",
+        "Bourgeoisie",
+        "Proletariat"
+      ],
+      "summary_as_taught": "In Das Kapital (1867), Marx argued that capitalism arose from feudal society's collapse: peasants freed from serfdom and guild restrictions were also, in the same act, stripped of any means of production of their own, forced to become sellers of their own labor with nothing else to sell. Where 'bourgeois historians' saw only emancipation in this story, Marx insisted the other half — dispossession — was the truth that mattered. He went on to argue that capitalists, the bourgeoisie, paid workers, the proletariat, far less than their labor was worth and used the profit to buy political power that entrenched the wealthy's rule, a process he believed would eventually collapse under its own contradictions and return control of society to the workers.",
+      "quote": {
+        "text": "But, on the other hand, these new freedmen became sellers of themselves only after they had been robbed of all their own means of production, and of all the guarantees of existence afforded by the old feudal arrangements. And the history of this, their expropriation, is written in the annals of mankind in letters of blood and fire.",
+        "locator": "p. 245"
+      },
+      "themes": [
+        "justice-cry"
+      ],
+      "emphasis": 4,
+      "framing_notes": "The original draft's quote paraphrased the surrounding prose about wages and surplus value; swapped here for Marx's own primary-source words on capitalism's origin story, which the chapter presents as a deliberate corrective to a one-sided 'emancipation' narrative — the more textbook-weighted and rhetorically striking choice, per the audit brief's preference for primary-source material. The textbook treats Marx's analysis as a serious, still-debated intellectual contribution rather than settled history, closing by noting modern scholars criticize his theories even as socialist and communist movements they inspired remain active worldwide.",
+      "source": {
+        "title": "World History, Volume 2: from 1400 (OpenStax) (Ch. 6 Pt. 3, pp. 233-246)",
+        "publisher": "OpenStax / Rice University",
+        "year": 2022,
+        "grade": "college",
+        "url": "https://openstax.org/details/books/world-history-volume-2",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    }
+  ]
+}

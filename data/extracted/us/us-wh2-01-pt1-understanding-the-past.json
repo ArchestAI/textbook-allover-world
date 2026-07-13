@@ -1,0 +1,209 @@
+{
+ "_note": "Tier-3 audit of deepseek/deepseek-v4-flash draft (single-jurisdiction, state c). MAJOR FINDING: this chapter — 'Understanding the Past,' OpenStax World History Volume 2's introductory methodology chapter — is ~90% verbatim-identical to World History Volume 1's own Chapter 1 of the same title, ALREADY promoted and verified as us-wh1-01-pt1/pt2 (compared directly, source-text to source-text: same Hagia Sophia intro, same primary/secondary-source discussion, same Herodotus/Sima Qian passage, same Hidden in History and Achebe boxes, same UN declaration paragraph — OpenStax reuses one methodology chapter across both volumes, swapping only the 'Documentary/Textual Sources' worked example per volume: Volume 1 uses the Cortés/Aztec Templo Mayor Dueling Voices box, Volume 2 uses the Child Labor (Sadler v. Hope) and Vest suffrage-speech boxes). Per AUDIT-BRIEF-WH's explicit 'separate books = separate tellings = separate events are allowed' rule, all 5 events are kept as distinct US-lane records with their own verified quotes/locators, but every event whose underlying passage is the shared/duplicated prose is cross-referenced to its wh1-01 sibling rather than treated as a fresh independent finding. See CONSOLIDATION-LEDGER.md for the full reasoning.",
+ "events": [
+  {
+   "id": "us-hagia-sophia-transformation",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "Hagia Sophia: From Byzantine Church to Ottoman Mosque to Modern Museum and Mosque",
+    "local": "Hagia Sophia: From Byzantine Church to Ottoman Mosque to Modern Museum and Mosque"
+   },
+   "date": {
+    "start": 537,
+    "end": 2020,
+    "precision": "era",
+    "display": "6th century CE to present"
+   },
+   "location": [
+    "Istanbul, Turkey"
+   ],
+   "actors": [
+    "Byzantine emperor Justinian I",
+    "Ottoman sultan Mehmed II"
+   ],
+   "summary_as_taught": "The Hagia Sophia, built under Justinian I as a Byzantine church, was converted into a mosque by Sultan Mehmed II after the 1453 conquest of Constantinople, recognized for its beauty and sacred continuity. Today, it has served as a museum and again as a mosque, illustrating how a building can be a primary source that reveals layers of history, including political power, religious change, and cultural adaptation.",
+   "quote": {
+    "text": "To Muslims, the Christian God and the Muslim God are the same, so Mehmed made the church a mosque—following a long tradition in the Middle East of continuing the use of sacred spaces.",
+    "locator": "p. 17"
+   },
+   "themes": [
+    "builders",
+    "tolerance"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter uses the Hagia Sophia as a case study for interpreting material primary sources, emphasizing the building's longevity and the continuity of sacred space across religions rather than the conquest that changed its ownership. This is the identical passage Volume 1's chapter promotes as us-hagia-sophia (us-wh1-01-pt1), which already carries the fuller divergence-watch note (Turkey's tr-istanbul-fethi triumph vs. Greece's gr-fall-of-constantinople loss) — see that event for the cross-lane comparison; this Volume 2 telling picks a different sentence from the same paragraph (the shared-God rationale for reuse, rather than the awe-inspiring-architecture rationale) but draws the same lesson.",
+   "alignment": {
+    "global_key": "fall-of-constantinople"
+   },
+   "source": {
+    "title": "World History Volume 2 (OpenStax) (pp. 9-23)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2023,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-2",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-child-labor-debate-1832",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "Parliamentary Debate on Child Labor Regulation in Great Britain (1832)",
+    "local": "Parliamentary Debate on Child Labor Regulation in Great Britain (1832)"
+   },
+   "date": {
+    "start": 1832,
+    "precision": "month",
+    "display": "March 16, 1832"
+   },
+   "location": [
+    "London, England"
+   ],
+   "actors": [
+    "Michael Sadler",
+    "John Thomas Hope"
+   ],
+   "summary_as_taught": "In the 1830s, as Great Britain industrialized, reformer Michael Sadler urged Parliament to regulate child labor in textile factories, describing children worked to exhaustion until they 'droop and sicken' and die before reaching adulthood. Opponent John Thomas Hope argued that regulation would harm manufacturers' profits and that child labor benefited families and the children themselves. The chapter presents both speeches as primary sources, teaching students to evaluate competing narratives and consider how rhetoric reflects class and economic interests — this is Volume 2's own worked example for the 'Documentary Sources: Competing Narratives' lesson, in the exact slot Volume 1's chapter fills with the Cortés/Aztec conquest Dueling Voices box.",
+   "quote": {
+    "text": "they receive them fatigued and exhausted, many a weary hour after the day has closed—they see them droop and sicken, and, in many cases, become cripples and die, before they reach their prime",
+    "locator": "p. 20"
+   },
+   "themes": [
+    "common-life",
+    "justice-cry"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter uses these speeches to illustrate the importance of analyzing author, audience, intent, and context, explicitly asking students what perspective is missing and to recognize that both sides argue from self-interest as well as principle. Unique to Volume 2 — no equivalent event exists in Volume 1's otherwise near-identical chapter.",
+   "source": {
+    "title": "World History Volume 2 (OpenStax) (pp. 9-23)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2023,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-2",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-vest-womens-suffrage-1887",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "Senator George G. Vest's Speech Against Women's Suffrage (1887)",
+    "local": "Senator George G. Vest's Speech Against Women's Suffrage (1887)"
+   },
+   "date": {
+    "start": 1887,
+    "precision": "month",
+    "display": "January 25, 1887"
+   },
+   "location": [
+    "Washington, D.C."
+   ],
+   "actors": [
+    "George G. Vest"
+   ],
+   "summary_as_taught": "In 1887, Senator Vest argued against women's suffrage, claiming that women were emotional and belonged in the domestic sphere, and that granting them the vote would degrade them. The chapter uses this primary source for the 'Textual Sources: The Importance of Language' lesson, analyzing linguistic and rhetorical choices and exposing how appeals to tradition and protection can mask exclusion. It flags, in its own framing text, that Vest's Democratic Party 'tended to be anti-Black and anti-immigrant' and found its greatest support in the rural South, and asks students directly where his anti-immigrant bias is revealed in the speech.",
+   "quote": {
+    "text": "I believe [women] are better than men, but I do not believe they are adapted to the political work of this world.",
+    "locator": "p. 21"
+   },
+   "themes": [
+    "critical-eye"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The chapter frames this speech as an example of how language can be used to justify inequality, asking students to consider the author's background and political context rather than presenting Vest's argument at face value.",
+   "source": {
+    "title": "World History Volume 2 (OpenStax) (pp. 9-23)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2023,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-2",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-achebe-indigenous-history",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "Chinua Achebe on the Value of Indigenous History",
+    "local": "Chinua Achebe on the Value of Indigenous History"
+   },
+   "date": {
+    "start": 2000,
+    "precision": "year",
+    "display": "c. 2000"
+   },
+   "location": [
+    "Nigeria"
+   ],
+   "actors": [
+    "Chinua Achebe"
+   ],
+   "summary_as_taught": "The chapter features an interview with Nigerian novelist Chinua Achebe, who explains how his novel Things Fall Apart resonated with a class of South Korean students because they recognized their own history of colonization (by Japan) in his story of colonization in Africa. Achebe calls for understanding history from indigenous perspectives, emphasizing that a story rooted in one people's own experience can still speak to strangers who share nothing but the experience of dispossession.",
+   "quote": {
+    "text": "So these people across the waters were able to relate to the story of dispossession in Africa.",
+    "locator": "p. 23"
+   },
+   "themes": [],
+   "themes_proposed": ["shared-humanity"],
+   "emphasis": 3,
+   "framing_notes": "This 'Past Meets the Present' feature connects historical colonialism to contemporary global understanding, stressing indigenous voices and cross-cultural resonance. Identical box to Volume 1's chapter, promoted there as us-achebe-global-resonance (us-wh1-01-pt2, part 2 of that volume's split) — themes_proposed 'shared-humanity' matches the sibling event's own proposal, now with a second occurrence.",
+   "source": {
+    "title": "World History Volume 2 (OpenStax) (pp. 9-23)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2023,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-2",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-un-human-rights-declarations",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "The United Nations Universal Declaration of Human Rights and Global Citizenship",
+    "local": "The United Nations Universal Declaration of Human Rights and Global Citizenship"
+   },
+   "date": {
+    "start": 1948,
+    "precision": "year",
+    "display": "1948 (and subsequent declarations)"
+   },
+   "location": [
+    "New York City, United Nations"
+   ],
+   "actors": [
+    "Eleanor Roosevelt",
+    "United Nations"
+   ],
+   "summary_as_taught": "Emerging from the 'human wreckage of the two world wars,' the United Nations established the Universal Declaration of Human Rights in 1948, followed by conventions on the rights of women, children, and disabled persons. The chapter presents these declarations as foundational to the idea of global citizenship, where all people share rights and obligations that transcend national borders.",
+   "quote": {
+    "text": "Beginning in 1948, the United Nations (UN) established a series of universal declarations that conceived of all people as deserving of human rights and dignity.",
+    "locator": "p. 11"
+   },
+   "themes": [
+    "one-earth",
+    "never-again"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter frames global citizenship as a response to war and a positive outcome of globalization, explicitly tracing the idea's origin to \"the human wreckage of the two world wars.\" It notes that in times of strife people revert to national identities, but treats understanding the world as essential regardless. Identical passage to Volume 1's us-un-human-rights-declaration (us-wh1-01-pt1), which tags only one-earth; this Volume 2 audit adds never-again given the chapter's own explicit war-to-declaration causal link.",
+   "source": {
+    "title": "World History Volume 2 (OpenStax) (pp. 9-23)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2023,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-2",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  }
+ ]
+}

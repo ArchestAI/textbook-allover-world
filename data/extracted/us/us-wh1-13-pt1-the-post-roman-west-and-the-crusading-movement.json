@@ -1,0 +1,362 @@
+{
+  "_note": "US World History Volume 1, Chapter 13 Part 1: The Post-Roman West in the Early Middle Ages (sec 13.1), OpenStax — audited and promoted from the single US-jurisdiction (Haiku) draft; deepseek never drafted this unit (402 mid-run). The draft's 4 events covered only the narrow Frankish-dynastic thread (fall of Rome, Charlemagne, Verdun); restored 4 section-weighted events the chapter gives comparable or greater space to (Germanic successor kingdoms/acculturation, Viking-Magyar-Islamic raids and the rise of feudalism, church and monasticism, the Umayyad conquest of Spain and Al-Andalus/convivencia). Two quotes repaired: one was an ellipsis-spliced 3-sentence composite, one stitched together two sentences from different, non-adjacent paragraphs. Tier-3 audit 2026-07-13.",
+  "events": [
+    {
+      "id": "us-wh1-13-fall-western-rome",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "The Fall of the Western Roman Empire"
+      },
+      "date": {
+        "start": 476,
+        "precision": "year",
+        "display": "476 CE"
+      },
+      "location": [
+        "Rome",
+        "Italy",
+        "Western Europe"
+      ],
+      "actors": [
+        "Odoacer",
+        "Romulus Augustulus",
+        "Germanic peoples"
+      ],
+      "summary_as_taught": "In 476 CE, the Germanic general Odoacer deposed the child emperor Romulus Augustulus and made himself King of Italy rather than claiming the title of Roman emperor — the date traditionally used to mark the Western Empire's end. The textbook is careful to qualify this: there was no single moment when Rome 'fell,' Roman authority had already ceased to govern much of the west by the late fifth century, and it says plainly that even 476 as the marker date may be arbitrary. Rather than framing 476 as catastrophe, the book stresses that the Germanic peoples who took power were not hostile to Roman culture — Latin remained the language of the educated, and successor kingdoms adopted the Latin alphabet, Christianity, and Roman administrative habits. The chapter treats the fall less as an ending than as the opening act of a new, blended medieval civilization.",
+      "quote": {
+        "text": "Traditionally, though, the end of the empire is fixed at 476, when a German general named Odoacer deposed the emperor Romulus Augustulus and established himself not as a Roman emperor but as King of Italy.",
+        "locator": "Chapter 13, section 'Europe after the Roman Empire', printed page 534"
+      },
+      "themes": [],
+      "emphasis": 4,
+      "framing_notes": "The book explicitly hedges the date's significance ('even that date may be arbitrary') and frames 476 as an administrative marker rather than a trauma — the very next paragraph notes Roman culture 'lasted longer than Roman political authority' in many places. What's stressed is continuity (Latin, the alphabet, Christianity, bureaucratic habits carrying into the successor kingdoms); what's omitted is any sense of catastrophe, siege, or suffering at Rome itself. Divergence-watch: Greece's lane (gr-fall-western-empire) reads the same 476 through what endures in the East; Iran's lane (ir-germanic-invasions) narrates it as a third party's collapse; Japan's lane (jp-western-empire-fall) frames it explicitly as the birth of Western Europe. This US telling sits closest to Japan's — continuity/birth rather than rupture — but stops short of Japan's explicit 'birth of Western Europe' framing device.",
+      "alignment": {
+        "global_key": "fall-of-western-rome",
+        "wikidata": "Q608613"
+      },
+      "source": {
+        "title": "World History Volume 1 (OpenStax)",
+        "url": "https://openstax.org/details/books/world-history-volume-1",
+        "year": 2016,
+        "kind": "commercial-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-wh1-13-germanic-successor-kingdoms",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "Germanic Successor Kingdoms: Theodoric, Clovis, and the Path to the Carolingians"
+      },
+      "date": {
+        "start": 493,
+        "end": 754,
+        "precision": "era",
+        "display": "493–754 CE"
+      },
+      "location": [
+        "Italy",
+        "Ostrogothic Kingdom",
+        "Francia",
+        "Rome",
+        "Papal States"
+      ],
+      "actors": [
+        "Theodoric the Great",
+        "Cassiodorus",
+        "Boethius",
+        "Clovis I",
+        "Pépin le Bref (Pippin the Short)",
+        "Pope"
+      ],
+      "summary_as_taught": "The textbook presents Germanic kingship after Rome's collapse as a process it names 'acculturation' rather than conquest alone. Theodoric the Great, an Arian Christian who became King of Italy in 493, governed through Roman aristocrats like Cassiodorus and Boethius, rebuilt aqueducts and city walls, and married into rival Germanic dynasties — though late in his reign his tolerance of Catholic Italy broke down into persecution. Clovis I, founder of the Frankish kingdom, took the opposite religious path: converting to Catholicism, unlike the Arian Ostrogoths and Visigoths, let him work with Gallo-Roman bishops and aristocrats and convene a joint council of bishops at Orleans. When the Merovingian dynasty Clovis founded weakened through generations of divided inheritance, the Carolingians replaced it: in exchange for papal backing to become king, Pépin le Bref granted the pope Italian lands in 754 — the Donation of Pepin — giving the papacy its own territorial power.",
+      "quote": {
+        "text": "The Germanic peoples and the Roman population they conquered were able to create a new society by blending cultural traditions—a process called acculturation—in three ways.",
+        "locator": "Chapter 13, section 'German Successor States', printed page 535"
+      },
+      "themes": [
+        "state-building"
+      ],
+      "emphasis": 3,
+      "framing_notes": "The chapter names its own analytical frame — 'acculturation' — and gives two contrasting case studies under that heading: Theodoric ruling as an Arian outsider leaning on Roman administrators, versus Clovis converting to the majority faith and uniting Franks and Gallo-Romans through the church. The book is candid that Theodoric's toleration was time-limited ('until late in his reign, when his distrust of Catholics led him to persecute them'), avoiding a clean success story. The 754 Donation of Pepin is framed as the origin of the Papal States' 'territorial power,' setting up the church-state entanglement that shapes the Charlemagne narrative immediately following. Divergence-watch: Greece's lane (gr-justinian-reconquest) narrates this same Ostrogothic kingdom from its other end — Justinian's 533–554 reconquest that destroyed it — where this US passage covers only its founding under Theodoric.",
+      "source": {
+        "title": "World History Volume 1 (OpenStax)",
+        "url": "https://openstax.org/details/books/world-history-volume-1",
+        "year": 2016,
+        "kind": "commercial-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-wh1-13-charlemagne-empire",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "The Rise of Charlemagne and the Carolingian Empire"
+      },
+      "date": {
+        "start": 768,
+        "end": 814,
+        "precision": "year",
+        "display": "768–814 CE"
+      },
+      "location": [
+        "Francia",
+        "Frankish Empire",
+        "Germany",
+        "Italy",
+        "Spain",
+        "Western Europe"
+      ],
+      "actors": [
+        "Charlemagne (Charles the Great)",
+        "Frankish nobility",
+        "Pope",
+        "Alcuin of York",
+        "Harun al-Rashid",
+        "Einhard"
+      ],
+      "summary_as_taught": "Charlemagne (r. 768–814), the book says, was 'the most influential ruler in the early European Middle Ages' — a tall, energetic Christian king who campaigned nearly every year, conquering and converting peoples across central Europe from France to Germany, northern Italy, and Spain. He reorganized his government, tried to revive learning, and reformed the church, and his court at Aachen drew scholars such as Alcuin of York, who perfected a clearer handwriting script used to copy classical texts — a burst of activity the book calls the Carolingian Renaissance. Yet the chapter is equally interested in Charlemagne as a global diplomat rather than only a conqueror: it devotes a full primary-source excerpt (Einhard's Vita Karoli Magni) to the Abbasid caliph Harun al-Rashid's gift of an elephant, and notes his correspondence with Byzantine rulers and the trade of enslaved people on his eastern frontier with Al-Andalus.",
+      "quote": {
+        "text": "A few years before this, Charles had asked him for an elephant, and he sent the only one that he had.",
+        "locator": "Chapter 13, primary-source box 'Charlemagne Receives an Elephant' (Einhard, Vita Karoli Magni), printed page 538"
+      },
+      "themes": [
+        "reform",
+        "builders"
+      ],
+      "emphasis": 5,
+      "framing_notes": "The chapter balances 'conqueror' and 'cultural patron' without resolving the tension: Charlemagne 'campaigned nearly every year of his reign, conquering land and subjugating peoples,' language the book does not soften, but the same paragraphs credit him with reviving learning and reforming the church. The elephant anecdote, excerpted at length from Einhard, stresses Charlemagne's reach beyond Christendom — friendly correspondence with 'Aaron, King of the Persians' [Harun al-Rashid] and the Byzantine emperors — complicating a purely Frank-vs-everyone-else picture. One detail is included but not dwelt on: the book notes in passing, alongside his diplomatic and intellectual achievements, that Charlemagne 'facilitated the trade of enslaved people taken on his eastern frontier with Al-Andalus.'",
+      "source": {
+        "title": "World History Volume 1 (OpenStax)",
+        "url": "https://openstax.org/details/books/world-history-volume-1",
+        "year": 2016,
+        "kind": "commercial-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-wh1-13-charlemagne-coronation",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "Charlemagne's Coronation as Emperor"
+      },
+      "date": {
+        "start": 800,
+        "precision": "year",
+        "display": "25 December 800 CE"
+      },
+      "location": [
+        "Rome",
+        "Basilica of St. Peter",
+        "Papal States"
+      ],
+      "actors": [
+        "Charlemagne",
+        "Pope Leo III",
+        "Byzantine Empire"
+      ],
+      "summary_as_taught": "On Christmas Day 800, Pope Leo III crowned Charlemagne 'Emperor of the Romans' in St. Peter's Basilica, reviving the western imperial title for the first time since 476. The book frames the coronation as a deliberate act with real diplomatic consequences: it angered Byzantine rulers and set the stage for east-west conflict over prestige and territory, since Constantinople still considered itself Rome's sole legitimate heir. At the same time, the coronation bound popes and emperors together in a relationship the book describes as both cooperative and conflictual, each side finding advantage in working together against common enemies.",
+      "quote": {
+        "text": "On Christmas Day in the year 800, Charlemagne was crowned Emperor of the Romans by Pope Leo III. This coronation angered Byzantine rulers and set the stage for conflict between east and west in their quest for prestige and territory.",
+        "locator": "Chapter 13, section 'German Successor States', printed page 539"
+      },
+      "themes": [],
+      "emphasis": 4,
+      "framing_notes": "The book is precise about what's at stake: not personal glory but geopolitical prestige and territorial rivalry with Byzantium, and a template — popes crowning emperors — that recurs through medieval Europe. It presents pope and emperor as knowing, mutually strategic partners rather than treating the coronation as staged or contested. Divergence-watch: this coronation is the West's answer to the fall-of-western-rome story this same US lane tells elsewhere in the chapter (us-wh1-13-fall-western-rome) — 324 years after 476, a rival claim to Roman continuity that the book says explicitly 'angered' Constantinople, where the Byzantine-adjacent framing (see Greece's gr-fall-western-empire) holds that the East alone continued Rome.",
+      "source": {
+        "title": "World History Volume 1 (OpenStax)",
+        "url": "https://openstax.org/details/books/world-history-volume-1",
+        "year": 2016,
+        "kind": "commercial-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-wh1-13-collapse-carolingian-verdun",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "The Collapse of the Carolingian Empire and the Treaty of Verdun"
+      },
+      "date": {
+        "start": 843,
+        "precision": "year",
+        "display": "843 CE"
+      },
+      "location": [
+        "Frankish Empire",
+        "Western Europe",
+        "Francia"
+      ],
+      "actors": [
+        "Louis the Pious",
+        "Charles the Bald",
+        "Louis the German",
+        "Lothair"
+      ],
+      "summary_as_taught": "Charlemagne's son Louis the Pious continued the empire's religious and intellectual projects but lacked his father's standing as a warrior-king, and even in his own lifetime his three sons rebelled against him. The book frames the empire's breakup as structural rather than accidental: under the Frankish custom of partible inheritance, the sons forced Louis to abdicate and in 843 split the realm three ways at the Treaty of Verdun, creating the Kingdom of the West Franks, the Kingdom of the East Franks, and a middle strip called Lotharingia. None of Louis's sons found the settlement acceptable, and as each generation divided its own diminished inheritance further, the book describes Charlemagne and Louis's project of reviving a Christian Roman Empire under Germanic leadership as having simply crumbled.",
+      "quote": {
+        "text": "They eventually forced him to abdicate, and under the principle of partible inheritance, in 843 they divided the empire among them in an agreement called the Treaty of Verdun.",
+        "locator": "Chapter 13, section 'The Collapse of the Carolingian Empire and the Rise of Feudal Society', printed pages 539–540"
+      },
+      "themes": [],
+      "emphasis": 4,
+      "framing_notes": "The book locates the cause of collapse in Frankish inheritance custom itself — 'partible inheritance' — rather than any external shock; the Treaty of Verdun is framed as sons dividing a father's estate, not as conquest or defeat. It explicitly says none of the three brothers found the split acceptable and traces the same land-hunger into their sons' generation, priming the reader for what the same section covers next: Magyar, North African, and Viking raiders exploiting the weakened Carolingian center (us-wh1-13-invasions-and-feudalism), and feudalism rising as the response to that insecurity.",
+      "source": {
+        "title": "World History Volume 1 (OpenStax)",
+        "url": "https://openstax.org/details/books/world-history-volume-1",
+        "year": 2016,
+        "kind": "commercial-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-wh1-13-invasions-and-feudalism",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "Viking, Magyar, and Islamic Raids — and the Rise of Feudal Society"
+      },
+      "date": {
+        "start": 846,
+        "end": 955,
+        "precision": "era",
+        "display": "846–955 CE"
+      },
+      "location": [
+        "Western Europe",
+        "Britain",
+        "Normandy",
+        "Hungary",
+        "Scandinavia",
+        "Rome",
+        "Sicily"
+      ],
+      "actors": [
+        "Vikings (Norse raiders)",
+        "Magyars",
+        "Rollo",
+        "Otto the Great",
+        "Aghlabids"
+      ],
+      "summary_as_taught": "With the Carolingian center weakened, the book describes new threats arriving from multiple directions: Magyars, steppe nomads who settled Hungary and raided Germany until Otto the Great broke their power at the Battle of Lechfeld in 955; North African Islamic raiders who pushed into Sicily and, by 846, sacked churches on the outskirts of Rome; and the Vikings, whom the book calls 'more famous today' than the other two, who raided monasteries and churches for their undefended wealth before settling — overrunning most of Anglo-Saxon Britain by 865 and receiving the duchy of Normandy in 911. Out of this insecurity, the book says, medieval Europe built feudalism: lords granted land as fiefs to warrior-vassals in exchange for military service, while unfree serfs — described as the largest class of people in European society at the time — worked the land under a lord's manor, owing labor, goods, and a 10 percent tithe, though the book is careful to note serfs were not enslaved and could not be bought or sold.",
+      "quote": {
+        "text": "Their reputation for ferocity may have been exaggerated by clerical authors, but the sudden nature of the violent raids, and the inability of Frankish or Anglo-Saxon armies to defeat them, instilled fear in the population of western Europe.",
+        "locator": "Chapter 13, section 'The Collapse of the Carolingian Empire and the Rise of Feudal Society', printed page 541"
+      },
+      "themes": [
+        "common-life"
+      ],
+      "emphasis": 4,
+      "framing_notes": "The book ranks the three waves of raiders by modern fame rather than scale — Vikings get roughly four times the text devoted to Magyars and Islamic raiders combined, introduced as 'more famous today.' It hedges on Viking savagery ('their reputation for ferocity may have been exaggerated by clerical authors') while still stressing the fear their unpredictability caused. Feudalism is framed as a rational adaptation to insecurity — 'the basic need for security' — rather than an imposed design; the book takes care to distinguish serfs from enslaved people even while detailing their obligations and lack of rights. Divergence-watch: China's world-history lane (cn-feudal-europe-lords-parliament) teaches this same lord-vassal-manor system but carries it forward to Magna Carta (1215) and the 1295 Model Parliament, framing feudalism as the seedbed of representative government — a throughline this US passage does not draw, stopping at the system's formation.",
+      "source": {
+        "title": "World History Volume 1 (OpenStax)",
+        "url": "https://openstax.org/details/books/world-history-volume-1",
+        "year": 2016,
+        "kind": "commercial-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-wh1-13-church-monasticism-medieval-west",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "The Church, Monasticism, and Religious Life in the Post-Roman West"
+      },
+      "date": {
+        "start": 530,
+        "end": 840,
+        "precision": "era",
+        "display": "c. 530–840 CE"
+      },
+      "location": [
+        "Western Europe",
+        "Rome",
+        "Canterbury",
+        "Poitiers",
+        "Visigothic Spain"
+      ],
+      "actors": [
+        "Pope Gregory the Great",
+        "Augustine of Canterbury",
+        "Benedict of Nursia",
+        "Radegund",
+        "Clothilde",
+        "Bertha of Kent",
+        "Louis the Pious"
+      ],
+      "summary_as_taught": "The book credits the church with transforming the old Roman world into the new in three ways: converting Germanic peoples (Pope Gregory the Great sent Augustine of Canterbury to the Anglo-Saxons, and royal wives like Clothilde and Bertha of Kent are credited with persuading their husbands, Clovis and Ethelbert, to convert), preserving classical learning through monastic copying, and legitimizing new rulers through bishops and coronation rites. Benedict of Nursia's monastic 'Rule,' balancing prayer and work, became the dominant model, and double monasteries housing both men and women under an abbess gave women religious authority independent of father or husband — the book singles out Radegund, a Frankish queen who fled her husband's court after he murdered her brother to found and lead the Monastery of the Holy Cross. Jewish communities, tolerated under Rome for their antiquity, faced a harder position under the new Christian kingdoms — forced conversion or expulsion threatened Jews in Visigothic Spain, even as rulers like Louis the Pious granted them considerable freedoms — leaving their status, the book says, often precarious.",
+      "quote": {
+        "text": "Monasticism gave women a role in society that was not based on their relationship to a father or husband, and some women enjoyed considerable influence as abbesses.",
+        "locator": "Chapter 13, section 'Religion and Society in Medieval Europe', printed page 544"
+      },
+      "themes": [
+        "women-rising"
+      ],
+      "emphasis": 3,
+      "framing_notes": "The book gives monasticism a specifically gendered edge not present elsewhere in the chapter: it names the queens Clothilde and Bertha as agents of royal conversion, then singles out Radegund's biography — fleeing a violent husband to found and lead her own monastery — to argue double monasteries gave women authority 'not based on their relationship to a father or husband.' Its treatment of Jewish communities is comparatively brief and unresolved: it stresses Rome's precedent of toleration eroding, cites Visigothic Spain's forced-conversion policy, and offers Louis the Pious as a counterexample, concluding only that the position 'was often precarious' — description without a verdict.",
+      "source": {
+        "title": "World History Volume 1 (OpenStax)",
+        "url": "https://openstax.org/details/books/world-history-volume-1",
+        "year": 2016,
+        "kind": "commercial-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-wh1-13-al-andalus-convivencia",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "The Umayyad Conquest of Spain and the Contested Memory of Al-Andalus"
+      },
+      "date": {
+        "start": 711,
+        "end": 1002,
+        "precision": "era",
+        "display": "711–1002 CE"
+      },
+      "location": [
+        "Al-Andalus",
+        "Iberian Peninsula",
+        "Cordoba",
+        "Spain"
+      ],
+      "actors": [
+        "Abd al-Rahman I",
+        "Abd al-Rahman III",
+        "al-Mansur",
+        "Visigoths",
+        "Amazigh (Berber) soldiers",
+        "Américo Castro"
+      ],
+      "summary_as_taught": "In 711 Umayyad armies crossed from North Africa and overran Visigothic Spain, whose king had converted to Catholicism but never fully integrated with his Hispano-Roman subjects. Abd al-Rahman I, a Umayyad prince who fled the Abbasid destruction of his family in Syria, built alliances with discontented Amazigh soldiers to found a new state at Cordoba, called Al-Andalus, which by the tenth century had grown into one of Europe's largest cities, rivaling Constantinople and Baghdad as a center of trade, learning, and the arts, with translation schools and Jewish, Christian, and Muslim scholars alike. The book explicitly names and debates this era's twentieth-century historiographical label, convivencia ('living together'), coined by the Spanish historian Américo Castro: some historians read it as genuine coexistence, others as a romanticized gloss on a period still marked by conquest, raiding, and eventual religious hostility. The Caliphate's political unity did not survive its own success — after the general al-Mansur's death, the book says, it collapsed due to infighting, breaking into smaller successor states.",
+      "quote": {
+        "text": "Some historians have viewed this period of toleration, now called convivencia (“living together”), as a particular example of coexistence and nonviolent interaction among people of different faiths.",
+        "locator": "Chapter 13, boxed feature 'Convivencia and the Memory of Al-Andalus', printed page 547"
+      },
+      "themes": [
+        "golden-age",
+        "tolerance",
+        "critical-eye"
+      ],
+      "emphasis": 5,
+      "framing_notes": "This is the chapter's longest single subsection and the only one built explicitly around a live historiographical debate: the book presents convivencia as a real, named concept, then immediately supplies a competing view — 'this is a romanticized view of a period when religious hostility contributed to armed conflict and violence' — without resolving which reading is correct, a rare moment of the book showing its own interpretive seams rather than narrating a settled account. It stresses cosmopolitan detail (translation schools, 'protected' legal status for Jews and Christians, a population near 100,000) while still naming the violence framing the era on both ends: the 711 conquest and al-Mansur's sack of Barcelona and Leon before the Caliphate's collapse. Divergence-watch: Turkey's lane (tr-andalus-civilization, 756–1492) frames the same civilization as 'a bridge to Europe' rescuing the West from a 'dark age,' ending in explicit grief at Al-Andalus's fall — a more triumphant and more elegiac telling than this US book's hedged, debate-first framing. Egypt's lane (eg-ziryab-etiquette-europe) narrates one specific strand of the same transmission — the Baghdad-to-Cordoba musician Ziryab teaching Europe manners and dress. This US lane also touches Cordoba more briefly, from the Islamic-world side, in its wh2-04 unit (us-caliphate-fragmentation-abbasid-mongols), which covers the Cordoba caliphate only as one node in a wider Sunni-fragmentation story.",
+      "source": {
+        "title": "World History Volume 1 (OpenStax)",
+        "url": "https://openstax.org/details/books/world-history-volume-1",
+        "year": 2016,
+        "kind": "commercial-textbook"
+      },
+      "status": "verified",
+      "alignment": {
+        "global_key": "al-andalus"
+      }
+    }
+  ]
+}

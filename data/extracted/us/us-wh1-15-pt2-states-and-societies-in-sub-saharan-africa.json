@@ -1,0 +1,222 @@
+{
+  "_note": "Tier-3 audit of deepseek/deepseek-v4-flash draft (single-jurisdiction, state c). Quotes re-verified verbatim against the source PDF with exact printed-page locators (world-history-v1-openstax.pdf, offset PDF_0indexed-9=printed for this chapter); one quote trimmed to meet the 2-sentence/350-char rule; themes recalibrated against the ET lane's own Mali/Great Zimbabwe events for cross-lane consistency. See CONSOLIDATION-LEDGER.md.",
+  "events": [
+    {
+      "id": "us-ghana-empire",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "The Ghana Empire and Trans-Saharan Trade",
+        "local": "The Ghana Empire and Trans-Saharan Trade"
+      },
+      "date": {
+        "start": 500,
+        "end": 1200,
+        "precision": "century",
+        "display": "6th–13th centuries"
+      },
+      "location": [
+        "West Africa: western Mali to southeastern Mauritania, including Koumbi Saleh and Awdaghost"
+      ],
+      "actors": [
+        "Soninke people",
+        "Diabe Cisse",
+        "Sanhaja people"
+      ],
+      "summary_as_taught": "The Ghana Empire grew powerful by controlling the trans-Saharan trade in gold and salt. Its king commanded vast armies and amassed legendary wealth, described by Arab scholars as the richest goldmines on earth. The empire's capital consisted of two cities, one Muslim and one royal, with the king maintaining a monopoly on gold nuggets over an ounce. Ghana's tolerance of Muslim traders and later conversion to Islam marked a significant cultural shift, but internal strife and the opening of new trade routes eventually led to its decline.",
+      "quote": {
+        "text": "Ghana consists of two cities situated on a plain. One of these, which is inhabited by Muslims, is large and possesses twelve mosques, in which they assemble for the Friday prayer.",
+        "translation_en": "",
+        "locator": "p. 636 (al-Bakri, Book of Roads and Kingdoms, 1067–1068, quoted in sec. 15.2)"
+      },
+      "themes": [
+        "golden-age",
+        "builders"
+      ],
+      "emphasis": 4,
+      "framing_notes": "The textbook stresses Ghana's wealth and trade network and frames the Africanization of Islam (tolerant coexistence, then conversion after 1055's sectarian warfare) as a story of cultural adaptation rather than imposition. It records the empire's captive trade factually — al-Idrisi's account of raids on the Lamlam region, an estimated 5,000 captives crossing the Sahara yearly — as one revenue stream alongside gold, salt and copper, without dwelling on the raids' human cost the way it dwells on the court's splendor.",
+      "source": {
+        "title": "World History Volume 1 (OpenStax) (pp. 634–646)",
+        "publisher": "OpenStax, Rice University",
+        "year": 2023,
+        "grade": "college",
+        "url": "https://openstax.org/details/books/world-history-volume-1",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-mali-sundiata",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "Founding of the Mali Empire under Sundiata Keita",
+        "local": "Founding of the Mali Empire under Sundiata Keita"
+      },
+      "date": {
+        "start": 1235,
+        "precision": "year",
+        "display": "1235 CE"
+      },
+      "location": [
+        "West Africa: upper Senegal and Niger Rivers, including Niani, Koumbi Saleh, and Oualata"
+      ],
+      "actors": [
+        "Sundiata Keita",
+        "Soumaoro (Sosso king)",
+        "Malinke people"
+      ],
+      "summary_as_taught": "After the Sosso kingdom under Soumaoro terrorized the region, Prince Sundiata of the Keita clan rallied the Mande kingdoms and defeated the Sosso in 1235. Sundiata unified the Malinke people, took the title mansa, and expanded Mali to control the trans-Saharan trade routes and goldfields. His empire became the largest and richest in medieval Africa, with a diversified economy and a policy of indirect rule over vassal states.",
+      "themes": [
+        "unification",
+        "heroism",
+        "state-building"
+      ],
+      "emphasis": 5,
+      "framing_notes": "The textbook presents Sundiata as a near-mythical figure from Mande oral tradition (\"passed down by generations of bards\") and centers his rise as the empire's founding hero story. The violence of Sosso raids and the later resentment of vassal states subjected to indirect rule are mentioned but not dwelt upon. No standalone primary-source quote is given for Sundiata in this section (unlike Ghana's al-Bakri or Mali's al-Umari/Ibn Battuta boxes) — the story is told entirely in the textbook's own narrative voice. Also taught, with the same founding arc, in World History Volume 2's overlapping chapter (see us-mali-empire-mansa-musa in us-wh2-03-pt1).",
+      "source": {
+        "title": "World History Volume 1 (OpenStax) (pp. 634–646)",
+        "publisher": "OpenStax, Rice University",
+        "year": 2023,
+        "grade": "college",
+        "url": "https://openstax.org/details/books/world-history-volume-1",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-mansa-musa-catalan-atlas",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "Mansa Musa's Pilgrimage to Mecca (1324–1325)",
+        "local": "Mansa Musa's Pilgrimage to Mecca (1324–1325)"
+      },
+      "date": {
+        "start": 1324,
+        "end": 1325,
+        "precision": "year",
+        "display": "1324–1325"
+      },
+      "location": [
+        "Mali Empire to Cairo and Mecca; also depicted in the Catalan Atlas"
+      ],
+      "actors": [
+        "Mansa Musa",
+        "Sultan of Egypt"
+      ],
+      "summary_as_taught": "Mansa Musa, the most famous Malian king, performed the hajj to Mecca with a huge caravan including sixty thousand soldiers and a hundred camel-loads of gold. In Cairo, he gave away so much gold that its value fell for twelve years. His journey captured the attention of the Islamic world and was immortalized in the Catalan Atlas, where he is shown enthroned with a gold nugget, symbolizing Mali's immense wealth.",
+      "quote": {
+        "text": "\"The black lord is named Mussa Melly, lord of the Blacks of Guineas. This king is the richest and most noble lord of all this country by reason of the abundance of gold taken out of his land.\"",
+        "translation_en": "",
+        "locator": "p. 640 (caption of the Catalan Atlas, 1375, quoted in sec. 15.2)"
+      },
+      "themes": [
+        "golden-age",
+        "generosity"
+      ],
+      "emphasis": 5,
+      "framing_notes": "The textbook treats this as Mali's golden age and a marker of global fame; it does not discuss the source of the gold or the labor that mined it, keeping focus on the legendary wealth and the awe it produced in foreign observers. The pilgrimage is also the book's own hook for the whole chapter: Figure 15.1 opens chapter 15 on the Catalan Atlas image of Musa enthroned, captioned with al-Umari's praise ('the bravest, richest, the most fortunate, the most victorious over his enemies'), and sec. 15.1 credits his return with the scholars, architects, and books that made Timbuktu a center of Quranic scholarship — that opener/preview mention (originally drafted as a separate event in the sibling us-wh1-15-pt1 unit) was consolidated into this fuller 15.2 telling per the keep-the-fuller-treatment precedent (Nat Turner, us-hist-12/13). Also taught in World History Volume 2's overlapping chapter (us-mali-empire-mansa-musa, us-wh2-03-pt1) and in two other lanes: China bundles the same pilgrimage into a broader 'gold kingdoms' survey (cn-africa-gold-kingdoms-mansa-musa, '100 camels carrying gold'), while Ethiopia (et-empire-of-mali) makes it the emotional centerpiece of its West Africa unit — explicit proof against 'the colonial image of an Africa without history,' paired with the griot tradition of Sundiata's founding. This US telling carries neither the anti-colonial argument nor the oral-tradition frame, centering instead the eyewitness awe of foreign observers (al-Umari, Ibn Battuta, the Catalan Atlas), and likewise tags golden-age and generosity — the same spirit, taught near-identically by a US and an African textbook about a third country's history.",
+      "source": {
+        "title": "World History Volume 1 (OpenStax) (pp. 634–646)",
+        "publisher": "OpenStax, Rice University",
+        "year": 2023,
+        "grade": "college",
+        "url": "https://openstax.org/details/books/world-history-volume-1",
+        "kind": "official-textbook"
+      },
+      "status": "verified",
+      "alignment": {
+        "global_key": "mansa-musa-hajj"
+      }
+    },
+    {
+      "id": "us-mapungubwe-first-state",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "Kingdom of Mapungubwe: Southern Africa's First State",
+        "local": "Kingdom of Mapungubwe: Southern Africa's First State"
+      },
+      "date": {
+        "start": 1000,
+        "end": 1300,
+        "precision": "century",
+        "display": "11th–13th centuries"
+      },
+      "location": [
+        "Mapungubwe Hill, Limpopo River valley, present-day South Africa/Zimbabwe border"
+      ],
+      "actors": [
+        "Leopard's Kopje people",
+        "Mapungubwean kings",
+        "commoners and elites"
+      ],
+      "summary_as_taught": "Mapungubwe, flourishing between the eleventh and thirteenth centuries, is considered southern Africa's first class-based state. Its people developed a complex economy based on cattle, gold mining, and long-distance trade with the Swahili coast, evidenced by glass beads from India and Chinese celadon pottery. The elite lived atop Mapungubwe Hill in stone enclosures, while commoners dwelt in mud and thatch homes below, marking a clear social hierarchy. The kingdom declined due to intense droughts and resource scarcity around 1300.",
+      "quote": {
+        "text": "Mapungubwe is thought to be the first class-based social system in southern Africa, with sharp distinctions between wealthy rulers and their subjects.",
+        "translation_en": "",
+        "locator": "p. 643 (sec. 15.2)"
+      },
+      "themes": [
+        "state-building",
+        "builders"
+      ],
+      "emphasis": 4,
+      "framing_notes": "The textbook leans on archaeological evidence for class distinction, trade and terracing (the hillside terracing at Mapela Hill mirrors the theme vocabulary's own 'terraced fields' example), while noting that little is known about how the gold-mining labor was organized ('it is probable that it was largely forced labor'). The kingdom's decline is attributed to climate change and drought, not internal failure — the chapter never blames the rulers for the collapse.",
+      "source": {
+        "title": "World History Volume 1 (OpenStax) (pp. 634–646)",
+        "publisher": "OpenStax, Rice University",
+        "year": 2023,
+        "grade": "college",
+        "url": "https://openstax.org/details/books/world-history-volume-1",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-great-zimbabwe",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "Great Zimbabwe: Stone Architecture and Trade Empire",
+        "local": "Great Zimbabwe: Stone Architecture and Trade Empire"
+      },
+      "date": {
+        "start": 1200,
+        "end": 1500,
+        "precision": "century",
+        "display": "13th–16th centuries"
+      },
+      "location": [
+        "Zimbabwean plateau, including Hill Complex and Great Enclosure"
+      ],
+      "actors": [
+        "Shona people",
+        "unknown kings and elites",
+        "Vicente Pegado (Portuguese explorer)"
+      ],
+      "summary_as_taught": "Great Zimbabwe, founded by the Shona people, became a powerful trading empire controlling gold, ivory, and copper exports to the Swahili coast. Its most famous structure, the Great Enclosure, is the largest ancient monument in sub-Saharan Africa, built with drystone walls up to thirty-five feet high. The site covers 1,700 acres and housed around eighteen thousand people, with a hierarchical society led by hereditary chiefs. Trade with Kilwa made Zimbabwean gold the source of Kilwa's wealth, and the ruins impressed later European explorers.",
+      "quote": {
+        "text": "Among the gold mines of the inland plains between the Limpopo and Zambezi rivers there is a fortress built of stones of marvelous size, and there appears to be no mortar joining them.",
+        "translation_en": "",
+        "locator": "p. 644 (Vicente Pegado, quoted in sec. 15.2)"
+      },
+      "themes": [
+        "builders",
+        "golden-age"
+      ],
+      "emphasis": 5,
+      "framing_notes": "The textbook centers the architectural achievement and trading wealth of Great Zimbabwe, and presents the Portuguese explorer Pegado's account as testimony to the site's grandeur rather than a colonial claim on it — the chapter notes the debates over the site's purpose (religious site, burial ground, royal palace, granary) without resolving them, and mentions the persistence of hunter-gatherer populations without dwelling on conflict with the Shona. Also taught, independently, in Ethiopia's own Africa-to-1500 unit (et-great-zimbabwe, same themes builders+golden-age) — two textbooks from outside Zimbabwe reaching for the same spirit to describe the same ruins.",
+      "source": {
+        "title": "World History Volume 1 (OpenStax) (pp. 634–646)",
+        "publisher": "OpenStax, Rice University",
+        "year": 2023,
+        "grade": "college",
+        "url": "https://openstax.org/details/books/world-history-volume-1",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    }
+  ]
+}

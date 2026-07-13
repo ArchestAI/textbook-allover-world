@@ -1,0 +1,276 @@
+{
+ "_note": "Tier-3 audit of a gap-drafted (deepseek-only) extraction. IMPORTANT FIELD-NOTES finding: two of the five draft events (\"St. Bartholomew's Day Massacre, 1572\" and \"The Thirty Years' War\") had NO basis anywhere in this chapter excerpt — the source text (sec 5.1, printed pp. 155-163) never mentions Bartholomew's Day, 1572 massacre, 1618, 1648, Westphalia, Huguenot warfare, or the Thirty Years' War at all (confirmed by direct grep). This is not a quote near-miss or paraphrase; the drafter fabricated two entire events from outside/parametric knowledge of the Reformation era rather than the given chapter text. Both dropped outright — no quote could be repaired because no such passage exists to quote. Replaced with three events grounded in real, textbook-weighted content the draft skipped entirely: the Catholic Reformation/Council of Trent/Jesuits (a full named subsection), Zwingli and the Anabaptists (also within a named subsection, given only a passing actor-list mention in the draft), and the Puritans/Separatists departing for North America (the chapter's own final paragraphs and its explicit bridge into the book's Atlantic World throughline — arguably the highest-value omission for a US lane). The three retained events also had quote defects (stitched non-adjacent sentences, over the 2-sentence cap) — all repaired, several swapped to Luther's own Ninety-five Theses primary-source text per the brief's preference for primary-source box material.",
+ "events": [
+  {
+   "id": "us-martin-luther-ninety-five-theses-1517",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "Martin Luther's Ninety-five Theses and the beginning of the Protestant Reformation"
+   },
+   "date": {
+    "start": 1517,
+    "precision": "year",
+    "display": "1517"
+   },
+   "location": [
+    "Wittenberg",
+    "Germany",
+    "Europe"
+   ],
+   "actors": [
+    "Martin Luther",
+    "Johann Tetzel",
+    "Pope Leo X",
+    "Albert, Archbishop of Mainz"
+   ],
+   "summary_as_taught": "In 1517, Martin Luther, a professor at the University of Wittenberg, became outraged when the Dominican friar Johann Tetzel began selling indulgences in his city. Luther drafted ninety-five arguments against the practice and, according to many historians, nailed them to the castle church door at Wittenberg, also distributing printed copies throughout Germany. The textbook quotes several of the actual theses, including Luther's insistence that charity toward the poor was worth more than buying a way out of purgatory. Although Luther initially sought reform rather than rebellion, his refusal to recant at Augsburg led to his excommunication in 1521.",
+   "quote": {
+    "text": "Christians are to be taught that he who gives to the poor or lends to the needy does a better deed than he who buys indulgences.",
+    "locator": "p. 158"
+   },
+   "themes": [
+    "reform",
+    "justice-cry"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The textbook presents Luther's actions as a watershed moment, and uniquely for this chapter gives Luther's own words a dedicated \"In Their Own Words\" box of several actual theses rather than only paraphrasing them — a primary-source treatment none of this unit's other reformers receive. The printing press's role in spreading his ideas across Europe is highlighted as the mechanism that turned a local dispute into a continental movement.",
+   "source": {
+    "title": "World History, Volume 2: from 1400 (OpenStax) (Ch. 5 Pt. 1, pp. 155-163)",
+    "publisher": "OpenStax / Rice University",
+    "year": 2022,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-2",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "protestant-reformation"
+   }
+  },
+  {
+   "id": "us-henry-viii-english-reformation-1534",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "Henry VIII and the English Reformation: establishment of the Church of England"
+   },
+   "date": {
+    "start": 1534,
+    "precision": "year",
+    "display": "1534"
+   },
+   "location": [
+    "England",
+    "Canterbury",
+    "Rome"
+   ],
+   "actors": [
+    "King Henry VIII",
+    "Catherine of Aragon",
+    "Anne Boleyn",
+    "Archbishop of Canterbury",
+    "Parliament"
+   ],
+   "summary_as_taught": "Unlike Luther, Henry VIII of England had a reputation as a devout Catholic and a critic of Luther. But wanting a son to secure the succession, he sought an annulment from Catherine of Aragon to marry Anne Boleyn; when the pope refused, Henry declared the English church free of papal authority, and Parliament passed the 1534 Act of Supremacy making the English monarch its head. The textbook is explicit that this was a political rupture, not a religious conversion — the Church of England remained largely Catholic in doctrine and ritual under Henry's own rule.",
+   "quote": {
+    "text": "When the pope refused to annul the marriage, Henry declared the English church no longer bound by the pope's authority. In 1534, Parliament passed the Act of Supremacy, establishing the Church of England with the English monarch as its head.",
+    "locator": "p. 161"
+   },
+   "themes": [
+    "power-hunger"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The textbook stresses that the English Reformation differed fundamentally from the Continental Reformation because it began with a king seeking personal and dynastic advantage rather than genuine religious conviction — the chapter's own framing explicitly withholds the self-remaking spirit it grants Luther, Zwingli, and Calvin (a 'reform' tag would misread this passage; it is presented as the opposite of principled reform).",
+   "source": {
+    "title": "World History, Volume 2: from 1400 (OpenStax) (Ch. 5 Pt. 1, pp. 155-163)",
+    "publisher": "OpenStax / Rice University",
+    "year": 2022,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-2",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-calvin-predestination-calvinism",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "John Calvin and the doctrine of predestination"
+   },
+   "date": {
+    "start": 1530,
+    "end": 1564,
+    "precision": "year",
+    "display": "Mid-16th century"
+   },
+   "location": [
+    "Geneva",
+    "Switzerland",
+    "France",
+    "Netherlands",
+    "Scotland",
+    "Europe"
+   ],
+   "actors": [
+    "John Calvin",
+    "Calvinists",
+    "Huguenots"
+   ],
+   "summary_as_taught": "In Geneva, John Calvin taught predestination: God had already determined which souls would be saved and which damned, and no one could ever know for certain which they were, or do anything to change it. Despite this denial of human agency, Calvinists strove to lead rigidly moral lives of hard work and piety, seeking in their own virtue reassurance that they were among the saved — and policed that morality through a special tribunal, the Consistory. Calvinism spread rapidly beyond Geneva, taking root as the Dutch Reformed Church, Scotland's Presbyterian Church, and France's Huguenots.",
+   "quote": {
+    "text": "Calvin espoused a doctrine known as predestination, which held that God had predetermined which souls would be granted salvation upon death and which were destined for hell. No person could ever know for certain whether they were saved or damned, and there was nothing they could do to ensure salvation.",
+    "locator": "p. 160"
+   },
+   "themes": [
+    "reform"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The textbook teaches Calvinism as a more psychologically demanding form of Protestantism than Lutheranism — salvation is fixed and unknowable, yet believers are driven toward rigid moral discipline anyway, seeking reassurance rather than certainty. Its geographic spread (Netherlands, Scotland, France) is presented as evidence of the doctrine's real pull despite offering no comfort of control.",
+   "source": {
+    "title": "World History, Volume 2: from 1400 (OpenStax) (Ch. 5 Pt. 1, pp. 155-163)",
+    "publisher": "OpenStax / Rice University",
+    "year": 2022,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-2",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-zwingli-anabaptists-radical-reformation",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "Zwingli, the Anabaptists, and the radical wing of the Reformation"
+   },
+   "date": {
+    "start": 1519,
+    "end": 1531,
+    "precision": "year",
+    "display": "1519-1531"
+   },
+   "location": [
+    "Zurich",
+    "Switzerland",
+    "Central Europe",
+    "Low Countries"
+   ],
+   "actors": [
+    "Ulrich Zwingli",
+    "Konrad Grebel",
+    "Swiss Brethren",
+    "Anabaptists"
+   ],
+   "summary_as_taught": "In Zurich, the priest Ulrich Zwingli pushed the Reformation further than Luther had — rejecting transubstantiation, banning organs and religious imagery, and having the Bible printed in German rather than Latin — before he was killed in 1531 in fighting between Catholic and Protestant Swiss cantons. Among those he inspired was the merchant Konrad Grebel, who broke away in 1524 to found the Swiss Brethren, one of several Anabaptist movements that rejected infant baptism, held that only adults could truly renounce sin, and advocated separating church from state. Those beliefs — and their refusal to hold office, serve in the army, or accept a ruler's authority over religion — made Anabaptists feared and violently persecuted by Catholic and Protestant rulers alike.",
+   "quote": {
+    "text": "Because of their refusal to hold public office, serve in the army, or accept secular rulers' right to control religious affairs, Anabaptists were widely feared by most European rulers and were often subject to violent attacks.",
+    "locator": "p. 160"
+   },
+   "themes": [
+    "reform"
+   ],
+   "emphasis": 3,
+   "framing_notes": "This subsection (\"Calvinists, Anabaptists, and Anglicans\") was reduced by the original draft to a single passing mention of Zwingli's name in another event's actor list — restored here as its own event. The chapter states the Anabaptists' persecution matter-of-factly rather than framing it as martyrdom, but the substance is striking for a US book: beliefs later foundational to American religious liberty (voluntary adult faith, separation of church and state) were, in their European infancy, grounds for being \"widely feared\" and attacked by every established power, Catholic and Protestant alike.",
+   "source": {
+    "title": "World History, Volume 2: from 1400 (OpenStax) (Ch. 5 Pt. 1, pp. 155-163)",
+    "publisher": "OpenStax / Rice University",
+    "year": 2022,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-2",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-catholic-reformation-council-trent-jesuits",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "The Catholic Reformation: the Council of Trent and the founding of the Jesuits"
+   },
+   "date": {
+    "start": 1540,
+    "end": 1563,
+    "precision": "year",
+    "display": "1540-1563"
+   },
+   "location": [
+    "Trent",
+    "Rome",
+    "Europe"
+   ],
+   "actors": [
+    "Europe's bishops and clergy",
+    "Ignatius of Loyola",
+    "Society of Jesus (Jesuits)",
+    "Ursuline order"
+   ],
+   "summary_as_taught": "The Catholic Church did not stand by as members left for new Protestant faiths. At the 1545 Council of Trent, Europe's bishops reaffirmed that both faith and good works were needed for salvation and that scripture and church tradition both carried authority — while also correcting real abuses the reformers had named: the sale of indulgences was banned outright, church officials could no longer appoint relatives, and bishops were limited to a single bishopric. The Spanish noble Ignatius of Loyola founded the Society of Jesus, the Jesuits, to educate young Catholic men and convert non-Christians; since the Jesuits had no female branch, the newly founded Ursuline order took up the education of young women.",
+   "quote": {
+    "text": "Indulgences were retained, but their sale was forbidden. The council prohibited church officials from appointing relatives to church offices, limited bishops to holding office in only one bishopric, and took steps to improve the education of Catholic clergy and curb their luxurious habits.",
+    "locator": "p. 162"
+   },
+   "themes": [
+    "reform"
+   ],
+   "emphasis": 4,
+   "framing_notes": "This subsection (\"The Catholic Reformation and the Wars of Religion\") was entirely absent from the original draft, which fabricated two unrelated events in its place (see this file's _note) — restored here. The textbook grants the Counter-Reformation real moral seriousness, describing the council as 'aware of very real problems within the church' and correcting them, rather than treating it only as defensive doctrine-restating; the same passage still affirms transubstantiation and the faith-plus-works formula Luther and Calvin had each rejected.",
+   "source": {
+    "title": "World History, Volume 2: from 1400 (OpenStax) (Ch. 5 Pt. 1, pp. 155-163)",
+    "publisher": "OpenStax / Rice University",
+    "year": 2022,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-2",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-puritans-separatists-depart-england",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "Elizabeth's religious settlement and the Puritans and Separatists who left for North America"
+   },
+   "date": {
+    "start": 1559,
+    "end": 1630,
+    "precision": "era",
+    "display": "1559-1630s"
+   },
+   "location": [
+    "England",
+    "mainland Europe",
+    "North America"
+   ],
+   "actors": [
+    "Elizabeth I",
+    "Puritans",
+    "Separatists",
+    "James I",
+    "Charles I"
+   ],
+   "summary_as_taught": "Elizabeth I's 1559 Act of Uniformity restored the Book of Common Prayer as England's only legal form of worship, but English Calvinists known as Puritans kept pressing to strip the Church of England of its remaining Catholic ritual and its governance by a monarch rather than elected elders. Elizabeth refused to change how the church was governed. Under her successor James I, Puritans who wanted to separate from the Church of England entirely — the Separatists — began leaving England for mainland Europe and North America to build the Christian communities they believed they could not build at home; more Puritans followed under Charles I.",
+   "quote": {
+    "text": "Puritans who wished to separate from the Church of England (known as Separatists) began to depart England for places, including mainland Europe and North America, where they believed they would be able to establish ideal Christian communities.",
+    "locator": "p. 163"
+   },
+   "themes": [
+    "exploration"
+   ],
+   "emphasis": 4,
+   "framing_notes": "This is the chapter's own bridge from a century of European religious history into this book's central subject, the Atlantic World: Separatist emigration is presented as the direct human consequence of Elizabeth's and her successors' refusal to further reform the Church of England. It was entirely absent from the original draft, which fabricated two unrelated events instead (see this file's _note) — restored here as, arguably, the highest-value omission in the unit for a US-focused lane. Also taught in this lane's national-history book as the Pilgrims' 1620 voyage and the Mayflower Compact (us-plymouth-compact) — a separate telling of the same departure, from the arrival side rather than the England side.",
+   "source": {
+    "title": "World History, Volume 2: from 1400 (OpenStax) (Ch. 5 Pt. 1, pp. 155-163)",
+    "publisher": "OpenStax / Rice University",
+    "year": 2022,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-2",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  }
+ ]
+}

@@ -1,0 +1,254 @@
+{
+  "_note": "US WORLD HISTORY VOLUME 1, CHAPTER 17 PART 1: The Ottomans, the Mamluks, and the Ming — audited and promoted from the single US-jurisdiction (Haiku) draft; deepseek never drafted this unit (402 mid-run). Tier-3 audit 2026-07-13. The draft's 'us-hong-wu-ming-1368' event was deleted in full: none of its content (Zhu Yuanzhang's monkhood, the Red Turbans, the abolition of slavery, etc.) appears anywhere in this chapter section's source text — the drafter imported outside knowledge wholesale. Section 17.2 (this book's Part 2) is titled 'From the Mamluks to Ming China' and is where any real Ming material belongs; see that unit instead. Two section-weighted omissions restored: the Ottoman timar system and 'The Renaissance' subsection, both entirely absent from the original draft despite substantial textbook space.",
+  "events": [
+    {
+      "id": "us-timur-battle-ankara-1402",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "Timur's Invasion and the Battle of Ankara, 1402"
+      },
+      "date": {
+        "start": 1400,
+        "end": 1405,
+        "precision": "year",
+        "display": "1400–1405 (battle July 1402)"
+      },
+      "location": [
+        "Anatolia",
+        "Ankara",
+        "Central Asia",
+        "Samarkand"
+      ],
+      "actors": [
+        "Timur (Tamerlane)",
+        "Bayezid I",
+        "Ottoman vassals and Turkish tribes",
+        "Ibn Khaldun",
+        "Ulugbek"
+      ],
+      "summary_as_taught": "Timur, a Mongol from central Asia, sought to rebuild the empire of Chinggis Khan and conquered much of western Asia in the 1380s and 1390s. When Ottoman ruler Bayezid I refused to submit and instead aided Timur's enemies, Timur invaded Anatolia; at the Battle of Ankara in July 1402, Bayezid's Turkish vassals, unwilling to risk their lives for their Ottoman overlord, abandoned the field, and Bayezid was captured and died a prisoner. Though Timur's armies could be devastatingly brutal — the chapter cites reports of 100,000 to 200,000 killed after Isfahan's revolt, with soldiers 'amassing piles of severed heads' — he spared skilled artisans and sent them to his capital, Samarkand, which he turned into a center of learning and art; his grandson Ulugbek later built an observatory there. The chapter notes the split verdict on Timur: 'many in Asia regarded [him] as a villain,' while he was 'a hero of the Turks and Mongols of central Asia,' and the North African historian Ibn Khaldun credited him with unifying the world's Muslims into one empire.",
+      "quote": {
+        "text": "On the field at Ankara, one of the great weaknesses of Bayezid's Ottoman state was revealed. [...] These men, Bayezid's unwilling vassals, had no wish to risk their lives for their Ottoman overlords.",
+        "translation_en": null,
+        "locator": "p. 706"
+      },
+      "themes": [
+        "power-hunger",
+        "builders"
+      ],
+      "themes_proposed": [
+        "conquest-crossroads"
+      ],
+      "emphasis": 4,
+      "framing_notes": "The US textbook holds Timur's brutality and his cultural patronage side by side without resolving them into a single verdict, explicitly reporting that he was remembered as both villain and hero depending on who is asked. The Battle of Ankara itself is taught as a pivotal moment that temporarily halted Ottoman expansion but did not destroy the Ottoman state; after Timur's death in 1405, the Ottomans recovered and resumed their rise, a resilience the chapter frames as foreshadowing their eventual dominance.",
+      "source": {
+        "title": "World History Volume 1 (OpenStax) (pp. 697-719)",
+        "publisher": "OpenStax / Rice University",
+        "year": null,
+        "grade": "High School",
+        "url": "https://openstax.org/details/books/world-history-volume-1",
+        "kind": "commercial-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-ottoman-timar-system",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "The Ottoman Timar System of Land and Military Administration"
+      },
+      "date": {
+        "start": 1413,
+        "end": 1451,
+        "precision": "era",
+        "display": "1413–1451 (Mehmed I and Murad II)"
+      },
+      "location": [
+        "Anatolia",
+        "Ottoman Empire"
+      ],
+      "actors": [
+        "Mehmed I",
+        "Murad II",
+        "Ottoman cavalry and administrative elite",
+        "Timariots"
+      ],
+      "summary_as_taught": "After Mehmed I emerged victorious from the civil war among Bayezid I's sons in 1413, he and his son Murad II rebuilt the Ottoman state around the timar: a grant of the right to collect taxes from a district's merchants, farmers, and artisans, awarded to cavalry officers and other administrative elites in exchange for military service. Timars were nonhereditary and could be revoked by the sultan at will, and were awarded 'regardless of religion or ethnicity,' with elite women occasionally receiving them too; because a timar could also be lost if the population under it declined, timariots had a direct, self-interested incentive to govern their lands well and make them more productive.",
+      "quote": {
+        "text": "A timar might also be lost if the population of the land declined; this encouraged timariots to treat the people on their holdings well.",
+        "translation_en": null,
+        "locator": "p. 709"
+      },
+      "themes": [
+        "state-building",
+        "tolerance"
+      ],
+      "emphasis": 3,
+      "framing_notes": "The textbook presents the timar system as a deliberately designed institution whose incentive structure aligned elite self-interest with decent local governance — a system-level explanation for Ottoman administrative stability, not just a story about individual rulers. It also stresses religious and ethnic inclusiveness in who could hold a timar, part of this chapter's recurring emphasis on Ottoman pragmatic tolerance toward conquered populations.",
+      "source": {
+        "title": "World History Volume 1 (OpenStax) (pp. 697-719)",
+        "publisher": "OpenStax / Rice University",
+        "year": null,
+        "grade": "High School",
+        "url": "https://openstax.org/details/books/world-history-volume-1",
+        "kind": "commercial-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-fall-constantinople-1453",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "The Fall of Constantinople and the Ottoman Conquest, 1453"
+      },
+      "date": {
+        "start": 1453,
+        "precision": "day",
+        "display": "29 May 1453"
+      },
+      "location": [
+        "Constantinople",
+        "Istanbul",
+        "Byzantine Empire",
+        "Bosporus"
+      ],
+      "actors": [
+        "Mehmed II (Mehmed the Conqueror)",
+        "Constantine XI Palaeologus",
+        "Ottoman forces",
+        "Byzantine defenders",
+        "Hungarian gunsmith Urban"
+      ],
+      "summary_as_taught": "In 1453, Mehmed II summoned Muslim and Christian vassals and deployed newly constructed ships and European-made bombards to breach Constantinople's walls after a fifty-seven-day siege; Ottoman artillery, including cannons that could fire twelve-hundred-pound granite balls more than a mile, overwhelmed defensive walls that had held since the fifth century. Perhaps twenty thousand defenders fell, including the last Byzantine emperor, Constantine XI Palaeologus, who died fighting for his city. Rather than raze the conquered capital, Mehmed rebuilt it as Istanbul, his new capital, and established the millet system, under which Christian and Jewish communities kept 'a substantial degree of autonomy' under their own leaders and law; he also issued his own kanun law code alongside sharia to centralize his authority, while forbidding his troops to enslave his new Christian subjects.",
+      "quote": {
+        "text": "What a town this was! And we have allowed it to be destroyed!",
+        "translation_en": null,
+        "locator": "p. 712 (\"The Sack of Constantinople, 1453,\" EyeWitness to History, attributed to Mehmed II)"
+      },
+      "themes": [
+        "heroism",
+        "state-building",
+        "tolerance"
+      ],
+      "emphasis": 5,
+      "framing_notes": "The chapter's 'Dueling Voices' box pairs a horrified eyewitness account of the sack's violence with the same eyewitness's report of Mehmed weeping over the destruction — a complicating, humanizing detail this book chooses to foreground rather than a triumphal one. It also singles out Constantine XI's death defending his city for individual notice, even as the overall narrative centers Ottoman agency. This is the same book's THIRD telling of this event within World History Vol. 1: chapter 1 ('Understanding the Past') uses Mehmed's conquest twice more as worked pedagogical examples — us-mehmed-constantinople-causation (a causation-ranking exercise) and us-hagia-sophia (a primary-source-reading exercise) — while this chapter alone gives the full narrative siege account. Divergence-watch, the fall-of-constantinople key's now many-country telling: this book pairs Ottoman state-building (millet, kanun) with a still-visible Byzantine tragedy, structurally distinct from Greece's own catastrophe-and-martyrdom framing and Turkey's own glorious-founding framing (see data/extracted/gr/gr-b-lyk-kef4-latinokratia-palaiologoi.json and data/extracted/tr/tr-t10-dunya-gucu-osmanli-1.json) — and from this same US lane's own world-history-vol-2 sibling telling in ch. wh2-04-pt2 (drafted by another auditor).",
+      "alignment": {
+        "global_key": "fall-of-constantinople"
+      },
+      "source": {
+        "title": "World History Volume 1 (OpenStax) (pp. 697-719)",
+        "publisher": "OpenStax / Rice University",
+        "year": null,
+        "grade": "High School",
+        "url": "https://openstax.org/details/books/world-history-volume-1",
+        "kind": "commercial-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-ottoman-mediterranean-dominance",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "Ottoman Dominance of the Eastern Mediterranean and Rise of the Gatekeeper State"
+      },
+      "date": {
+        "start": 1453,
+        "end": 1517,
+        "precision": "era",
+        "display": "1453–1517"
+      },
+      "location": [
+        "Ottoman Empire",
+        "Constantinople",
+        "Istanbul",
+        "Anatolia",
+        "Balkans",
+        "Eastern Mediterranean"
+      ],
+      "actors": [
+        "Mehmed II",
+        "Ottoman dynasty",
+        "European merchants",
+        "Genoese and Venetian traders"
+      ],
+      "summary_as_taught": "Following the conquest of Constantinople, the Ottoman state gained control of key Mediterranean ports and the Silk Roads that brought silk, spices, and other luxury goods from East Asia, and after defeating the Mamluk Sultanate in 1517 the Ottomans also commanded Red Sea ports in Egypt, gaining further control over the spice trade. By the late fifteenth century, Ottoman ships were trading with India and dominating Black Sea trade previously controlled by Venetian and Genoese merchants. The chapter draws a direct causal line from this Ottoman dominance to European exploration: the exclusion of Italian merchants, heavy overland taxes, and 'many Europeans' dislike for transacting business with Muslims' together pushed western Europeans to seek all-water oceanic routes to Asia.",
+      "quote": {
+        "text": "With the fall of the Byzantine Empire and the collapse of Timurid authority, the Ottoman state could now assert its authority in both the East and the West, effectively making itself a gatekeeper between the two worlds.",
+        "translation_en": null,
+        "locator": "p. 714"
+      },
+      "themes": [
+        "state-building"
+      ],
+      "emphasis": 3,
+      "framing_notes": "The US textbook frames Ottoman Mediterranean dominance as a direct consequence of the conquest of Constantinople and treats it as a genuine driver of world history rather than a regional footnote: Ottoman control over land trade routes is presented as the very reason Western Europeans went looking for ocean routes to Asia — casting the Ottomans, not European initiative alone, as the proximate cause of the Age of Exploration this same textbook series covers elsewhere.",
+      "source": {
+        "title": "World History Volume 1 (OpenStax) (pp. 697-719)",
+        "publisher": "OpenStax / Rice University",
+        "year": null,
+        "grade": "High School",
+        "url": "https://openstax.org/details/books/world-history-volume-1",
+        "kind": "commercial-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-renaissance-humanism",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "Renaissance Humanism and the Byzantine Inheritance"
+      },
+      "date": {
+        "start": 1300,
+        "end": 1543,
+        "precision": "era",
+        "display": "14th century – 1543 (Renaissance humanism to the Scientific Revolution)"
+      },
+      "location": [
+        "Italy",
+        "Florence",
+        "Venice",
+        "Rome"
+      ],
+      "actors": [
+        "Petrarch",
+        "Marsilio Ficino",
+        "Nicholas of Cusa",
+        "Nicolaus Copernicus",
+        "Johannes Kepler",
+        "Galileo Galilei",
+        "Byzantine scholars"
+      ],
+      "summary_as_taught": "As Constantinople fell, Byzantine scholars fled west carrying the complete works of Plato and Aristotle's works in the original Greek, texts previously unknown in western Europe or available only through Arabic translation. Beginning in the 1300s, Italian humanists such as Petrarch had already turned to classical Latin and the example of Cicero and Virgil; access to the fuller Greek corpus deepened the movement, and Marsilio Ficino, translating all of Plato into Latin, argued the human soul stood at the center of Creation because it joined the godly and physical worlds — a philosophical foundation for humanism's stress on human dignity over sinful 'fallen' nature. The chapter traces this Neoplatonic thread forward into the Scientific Revolution, crediting the conviction that mathematics reveals ultimate truth with shaping Copernicus, Kepler, and Galileo, and into Renaissance art's new realism, from Brunelleschi's rediscovery of linear perspective to Michelangelo's idealized human body.",
+      "quote": {
+        "text": "Humanists stressed the beauty and dignity of humanity instead of focusing on its sinful, \"fallen\" nature.",
+        "translation_en": null,
+        "locator": "p. 716"
+      },
+      "themes": [
+        "knowledge-quest",
+        "golden-age"
+      ],
+      "emphasis": 4,
+      "framing_notes": "Both drafters skipped this subsection entirely despite it running nearly a quarter of the chapter's own text. Divergence-watch: Greece's own textbook (data/extracted/gr/gr-b-lyk-kef6-renaissance-reformation.json, gr-renaissance-greek-scholars) tells the identical transmission story — Byzantine scholars fleeing to Italy with Greek manuscripts — but claims it as Greek parentage, crediting named Greek scholars (Manuel Chrysoloras and others) as the Renaissance's active carriers and co-founders. This US telling instead centers Italian humanists (Petrarch, Ficino) as the intellectual protagonists and treats the fleeing Byzantines chiefly as suppliers of raw textual material rather than credited originators — the same transmission, different authorship claimed for it.",
+      "alignment": {
+        "global_key": "renaissance",
+        "wikidata": "Q4692"
+      },
+      "source": {
+        "title": "World History Volume 1 (OpenStax) (pp. 697-719)",
+        "publisher": "OpenStax / Rice University",
+        "year": null,
+        "grade": "High School",
+        "url": "https://openstax.org/details/books/world-history-volume-1",
+        "kind": "commercial-textbook"
+      },
+      "status": "verified"
+    }
+  ]
+}

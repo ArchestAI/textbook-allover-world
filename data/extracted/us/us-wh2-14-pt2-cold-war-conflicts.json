@@ -1,0 +1,344 @@
+{
+  "_note": "Tier-3 audit of single-jurisdiction (US/Haiku) draft — deepseek never ran for this unit (402 mid-run). Restored two section-weighted omissions: Tibet's 1950-51 annexation (folded into the Chinese Revolution event; the sole draft skipped it entirely though the source gives it its own paragraph), and the SEATO/Taiwan Strait Crises paragraph (new event) at the tail of 'The Two Koreas' section. Added the Great Leap Forward and Cultural Revolution as two new events — the source's 'Great Leap Forward and the Cultural Revolution' subsection begins in this file's page range but the Cultural Revolution narrative (Red Guards' rampage, the ~2 million death toll, Liu Shaoqi/Deng Xiaoping's purge, Lin Biao's rise and 1971 death) continues directly into us-wh2-14-pt3's page range; rather than splitting one continuous narrative into a truncated half-event in each file, the full Cultural Revolution event lives HERE (its quote is sourced only from this file's own text, per the validator's per-file source check; its summary draws on the fuller arc using both files, which is permitted since summaries are not verbatim-checked) — pt3's promoted file and ledger line note this explicitly to avoid double-counting. Single-jurisdiction (US-only) — CN cross-draft pending deepseek recharge.",
+  "events": [
+    {
+      "id": "us-wh-chinese-communist-victory-prc",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "The Chinese Communist Revolution, the Founding of the PRC, and the Annexation of Tibet"
+      },
+      "date": {
+        "start": 1949,
+        "end": 1951,
+        "precision": "year",
+        "display": "October 1, 1949 (Tibet: 1950–51)"
+      },
+      "location": [
+        "China",
+        "Beijing",
+        "Tiananmen Square",
+        "Tibet"
+      ],
+      "actors": [
+        "Mao Zedong",
+        "Chiang Kai-shek",
+        "Chinese Communist Party",
+        "Guomindang"
+      ],
+      "summary_as_taught": "In 1949, after decades of civil conflict, the Chinese Communist Party (CCP) led by Mao Zedong defeated the Nationalist Guomindang (GMD) led by Chiang Kai-shek, whose numerical, financial, and urban advantages were undercut by corruption, hyperinflation, and an alienated population, while the CCP won loyalty through land reform and disciplined administration. On October 1, 1949, Mao proclaimed the People's Republic of China in Beijing's Tiananmen Square; the GMD retreated to Taiwan, and the United States refused to recognize the new government, insisting Taiwan remained the 'real' China. The PRC then moved to reclaim Tibet, which had governed itself independently since 1912; when negotiations failed, Chinese forces invaded in October 1950 and overwhelmed Tibet's small army, and in 1951 the two governments signed the Seventeen Point Agreement — an event the CCP called the 'liberation of Tibet,' though the Dalai Lama's government later said it had been signed under duress. In February 1950 the PRC also signed a mutual-assistance treaty with the Soviet Union as part of Mao's 'Lean to One Side' foreign policy, aligning China with the socialist world.",
+      "quote": {
+        "text": "In 1951, representatives of the PRC and the Tibetan government signed the Seventeen Point Agreement making the region once again part of China, an event described by the CCP as the “liberation of Tibet.”",
+        "locator": "Chapter 14, p. 582-583 (Chinese Revolution)"
+      },
+      "themes": [
+        "state-building"
+      ],
+      "emphasis": 5,
+      "framing_notes": "The chapter attributes the CCP's victory chiefly to Nationalist failure (corruption, hyperinflation, alienated peasants and workers) and CCP discipline and land reform, without editorializing about communism's merits. Its own scare quotes around 'liberation of Tibet' — attributing the phrase explicitly to the CCP rather than adopting it — signal skepticism, and the chapter gives the Tibetan government's own account (a treaty signed under duress) equal final say in the paragraph. Divergence-watch: China's own lane teaches this as cn-founding-prc, with a corresponding cn-consolidating-new-regime event on land reform; its telling of Tibet's incorporation is not among the events surfaced so far in this corpus, making the contrast itself worth watching for when it lands.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax)",
+        "publisher": "Rice University",
+        "year": 2016,
+        "grade": "High School/AP",
+        "url": "https://openstax.org/details/books/world-history-volume-2",
+        "kind": "official-textbook"
+      },
+      "status": "verified",
+      "alignment": {
+        "global_key": "cold-war",
+        "wikidata": "Q8683"
+      }
+    },
+    {
+      "id": "us-wh-korean-war-proxy-conflict",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "The Korean War: The First Cold War Proxy Conflict"
+      },
+      "date": {
+        "start": 1950,
+        "end": 1953,
+        "precision": "day",
+        "display": "June 25, 1950 – July 27, 1953"
+      },
+      "location": [
+        "Korea",
+        "North Korea",
+        "South Korea",
+        "Korean peninsula",
+        "Seoul",
+        "Pusan",
+        "Incheon",
+        "38th parallel",
+        "Yalu River"
+      ],
+      "actors": [
+        "Harry S. Truman",
+        "Douglas MacArthur",
+        "Kim Il-sung",
+        "Syngman Rhee",
+        "Mao Zedong",
+        "Joseph Stalin"
+      ],
+      "summary_as_taught": "On June 25, 1950, North Korea invaded South Korea and took Seoul within two days. Truman, reasoning from the domino theory that a communist Korea threatened Japan, won UN backing (the Soviet Union was boycotting the Security Council and could not veto) and committed U.S. forces. MacArthur's Incheon landing reversed the war, but his advance to the Yalu River — against Chinese warnings — brought Chinese troops into the fight that October, driving UN forces back below the 38th parallel into a grinding stalemate. The July 27, 1953 Armistice fixed a Demilitarized Zone near the original border; the chapter states plainly that the war gained no territory for either side, cost roughly three million lives (mostly Korean civilians), left Korea's cities in ruins, and — 'like many of the proxy wars of the Cold War' — was futile. It confirmed Truman's commitment to NSC-68, more than tripling U.S. defense spending, and left China isolated as an 'aggressor nation' dependent on Soviet support.",
+      "quote": {
+        "text": "Like many of the proxy wars of the Cold War, in which the troops of nations allied with the United States and the Soviet Union faced off against one another rather than risk direct conflict between the superpowers, the Korean War was futile.",
+        "locator": "Chapter 14, p. 584-586 (The Two Koreas)"
+      },
+      "themes": [
+        "endurance"
+      ],
+      "themes_proposed": [
+        "proxy-conflict-futility"
+      ],
+      "emphasis": 5,
+      "framing_notes": "Unusually for a war the U.S. itself fought, the chapter names the outcome 'futile' in its own voice rather than leaving the reader to judge — a rare direct verdict in this chapter. It also states outright that Stalin warned Kim Il-sung against invading and sent no Soviet forces, complicating any simple 'Soviet aggression' reading. Divergence-watch: this is now the war's fourth or fifth telling in this corpus. China's lane teaches it as cn-korean-war ('Resisting America, Aiding Korea' / 抗美援朝), with Yang Gensi's sacrifice as its emotional center — a hero narrative where this chapter gives only futility and stalemate. Japan's lane (jp-cold-war-korean-war) teaches the same war as the shock that revived its own economy, a frame entirely absent here. See data/global-events.json's korean-war key note for the fuller four-book comparison.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax)",
+        "publisher": "Rice University",
+        "year": 2016,
+        "grade": "High School/AP",
+        "url": "https://openstax.org/details/books/world-history-volume-2",
+        "kind": "official-textbook"
+      },
+      "status": "verified",
+      "alignment": {
+        "global_key": "korean-war",
+        "also": [
+          "cold-war"
+        ]
+      }
+    },
+    {
+      "id": "us-wh-seato-taiwan-strait-crises",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "SEATO and the Taiwan Strait Crises"
+      },
+      "date": {
+        "start": 1954,
+        "end": 1958,
+        "precision": "year",
+        "display": "1954–1958"
+      },
+      "location": [
+        "Southeast Asia",
+        "Jinmen (Quemoy)",
+        "Mazu (Matsu)",
+        "Taiwan",
+        "China"
+      ],
+      "actors": [
+        "United States",
+        "People's Republic of China",
+        "Taiwan"
+      ],
+      "summary_as_taught": "China's entry into the Korean War hardened U.S. resolve on two fronts: protecting Nationalist Taiwan and containing communism across Asia. In 1954 the United States joined Britain, France, Thailand, Pakistan, the Philippines, Australia, and New Zealand to form the Southeast Asia Treaty Organization (SEATO) — an alliance the chapter notes had no capacity to mobilize troops and focused mainly on raising living standards to make communism less attractive. The PRC, alarmed by SEATO, bombarded the Nationalist-held islands of Jinmen, Mazu, and Dachen in what the chapter calls the First Taiwan Strait Crisis, prompting the U.S. to sign a Mutual Defense Treaty with Taiwan; a further PRC bombardment of Jinmen and Mazu became the Second Taiwan Strait Crisis, ending once the U.S. began resupplying the Nationalist garrisons. The chapter notes the standoff was not resolved until the 1970s, when U.S.–PRC relations normalized.",
+      "themes": [],
+      "themes_proposed": [
+        "sphere-of-influence-power"
+      ],
+      "emphasis": 3,
+      "framing_notes": "The chapter dates both the 'First' and 'Second' Taiwan Strait Crises to 1958 without clearly distinguishing their years — worth noting as a point where the text's own internal dating is unclear, since the First Taiwan Strait Crisis is more commonly dated 1954–55 elsewhere. The episode is treated as a minor flashpoint rather than a full crisis, folded into the SEATO paragraph rather than given its own subsection, even though it directly anticipates the cross-strait tension that persists into the present.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax)",
+        "publisher": "Rice University",
+        "year": 2016,
+        "grade": "High School/AP",
+        "url": "https://openstax.org/details/books/world-history-volume-2",
+        "kind": "official-textbook"
+      },
+      "status": "verified",
+      "alignment": {
+        "global_key": "cold-war",
+        "wikidata": "Q8683"
+      }
+    },
+    {
+      "id": "us-wh-vietnam-war-ho-chi-minh-independence",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "Ho Chi Minh's Declaration of Independence and the First Indochina War"
+      },
+      "date": {
+        "start": 1945,
+        "end": 1954,
+        "precision": "year",
+        "display": "September 2, 1945 – 1954"
+      },
+      "location": [
+        "Vietnam",
+        "Indochina",
+        "North Vietnam",
+        "South Vietnam",
+        "Dien Bien Phu"
+      ],
+      "actors": [
+        "Ho Chi Minh",
+        "Viet Minh",
+        "France",
+        "United States"
+      ],
+      "summary_as_taught": "On September 2, 1945, Ho Chi Minh proclaimed Vietnam's independence from France, in a declaration the chapter reproduces at length: a catalogue of colonial grievances (including more than two million dead of famine under joint French-Japanese rule) and an appeal to the same principles of self-determination the Allies had proclaimed at Tehran and San Francisco. The chapter notes that U.S. military personnel who had worked with Ho during the war liked and respected him and never questioned his patriotism — but because he was also a communist, and because Washington judged France's cooperation essential to containing communism in Europe, the United States funded France's war to reclaim its colony instead of backing Vietnamese independence. The First Indochina War, with China and the USSR aiding Ho's forces, ended in France's 1954 defeat at Dien Bien Phu; the Geneva Accords split Vietnam at the seventeenth parallel pending 1956 reunification elections that Ho was expected to win easily.",
+      "quote": {
+        "text": "A people who have courageously opposed French domination for more than eighty years, a people who have fought side by side with the Allies against the fascists during these last years, such a people must be free and independent!",
+        "locator": "Chapter 14, p. 587 (Southeast Asia — Ho Chi Minh Proclaims Independence, 'In Their Own Words')"
+      },
+      "themes": [
+        "liberation"
+      ],
+      "themes_proposed": [
+        "self-determination-denied"
+      ],
+      "emphasis": 5,
+      "framing_notes": "By reproducing Ho Chi Minh's own declaration at length in an 'In Their Own Words' box, and by noting American soldiers' personal regard for him, the chapter builds real sympathy for Vietnamese independence before explaining, in the very next paragraph, why the U.S. chose to fund French recolonization anyway — the tension is presented but not resolved or excused. Ledger note: vietnam-war remains a candidate global_key across the US lane; this event and us-wh-diem-ngo-dinh-south-vietnam-dictatorship together carry most of this chapter's Vietnam content.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax)",
+        "publisher": "Rice University",
+        "year": 2016,
+        "grade": "High School/AP",
+        "url": "https://openstax.org/details/books/world-history-volume-2",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-wh-diem-ngo-dinh-south-vietnam-dictatorship",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "Ngo Dinh Diem's South Vietnam and the Start of the Vietnam War"
+      },
+      "date": {
+        "start": 1954,
+        "end": 1963,
+        "precision": "year",
+        "display": "1954–1963"
+      },
+      "location": [
+        "South Vietnam",
+        "Vietnam",
+        "Hue"
+      ],
+      "actors": [
+        "Ngo Dinh Diem",
+        "Madame Nhu",
+        "John F. Kennedy",
+        "United States"
+      ],
+      "summary_as_taught": "Rather than allow the 1956 reunification elections Ho Chi Minh would have won, the U.S.-backed Ngo Dinh Diem — a wealthy Catholic anti-communist in an overwhelmingly Buddhist, poor country — held a rigged 1955 referendum claiming 98 percent support and made himself president. Diem banned opposition, used the military against Buddhist protesters, and redistributed Buddhist peasants' land to Catholics; in 1963, Buddhist monks began setting themselves on fire in public to protest his rule, a spectacle Diem's sister-in-law Madame Nhu dismissed by comparing the deaths to 'barbecues.' By 1959 the North's Communist Party had declared a 'people's war' to reunify Vietnam under communism, and southern communists who had relocated north after Geneva formed the National Liberation Front (the Viet Cong) in 1960 to return south and organize an insurgency — the start of what the chapter calls the Second Indochina War, or simply the Vietnam War. President Kennedy responded as his predecessors had: money and military advisers to Saigon, but no ground troops.",
+      "quote": {
+        "text": "Diem's sister-in-law and South Vietnam's unofficial First Lady, Madame Nhu, compared the suicides to “barbecues.”",
+        "locator": "Chapter 14, p. 587-589 (Southeast Asia)"
+      },
+      "themes": [
+        "martyrdom",
+        "justice-cry"
+      ],
+      "emphasis": 4,
+      "framing_notes": "The chapter is unflinching about Diem's brutality and religious persecution — it does not soften the self-immolations or Madame Nhu's remark — but frames the underlying U.S. choice (denying the 1956 election specifically because Ho would have won it) with less moral weight than it gives Diem's own conduct, stating the fact plainly without further comment. Ledger note: vietnam-war remains a candidate global_key; this event carries the chapter's transition from the colonial-era Ho Chi Minh independence story to the Cold War proxy conflict that follows in later chapter sections.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax)",
+        "publisher": "Rice University",
+        "year": 2016,
+        "grade": "High School/AP",
+        "url": "https://openstax.org/details/books/world-history-volume-2",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-wh-great-leap-forward-famine",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "The Great Leap Forward and Its Famine"
+      },
+      "date": {
+        "start": 1958,
+        "end": 1961,
+        "precision": "year",
+        "display": "1958–1961"
+      },
+      "location": [
+        "China"
+      ],
+      "actors": [
+        "Mao Zedong",
+        "Peng Dehuai",
+        "Zhou Enlai",
+        "Deng Xiaoping",
+        "Liu Shaoqi"
+      ],
+      "summary_as_taught": "After a successful first Five-Year Plan built up Chinese industry from 1953, Mao launched the Great Leap Forward in 1958, aiming to overtake British industrial output while simultaneously boosting agriculture to fund it. More than twenty-five thousand rural communes absorbed private property, labor, and daily life — communal kitchens, communal child care, quotas set by commune leaders — while farm laborers were also ordered to produce steel in backyard furnaces, stripping the countryside of wood and furniture for fuel to make steel the chapter says was 'of such low quality that it was worthless.' Grain requisitioning to feed the cities, combined with bad weather and labor diverted from farming, produced a catastrophic famine: the chapter reports Chinese historians' estimate of five million dead against Western historians' estimate of thirty to fifty million, between 1959 and 1961. Stunned, Mao ceded day-to-day control to Zhou Enlai, Deng Xiaoping, and Liu Shaoqi, who began reversing the worst policies — but when Defense Minister Peng Dehuai criticized Mao's handling of the crisis, Mao dismissed him and replaced him with Lin Biao.",
+      "quote": {
+        "text": "Some Chinese historians place the death toll at five million, while Western historians believe thirty to fifty million people died between 1959 and 1961.",
+        "locator": "Chapter 14, p. 589 (The Great Leap Forward and the Cultural Revolution)"
+      },
+      "themes": [
+        "endurance"
+      ],
+      "themes_proposed": [
+        "utopian-catastrophe"
+      ],
+      "emphasis": 5,
+      "framing_notes": "The chapter gives the death toll as a direct source dispute — Chinese-historian and Western-historian estimates side by side, an order of magnitude apart — rather than picking one number, letting the scale of disagreement itself communicate the catastrophe's severity. It credits Deng Xiaoping's course correction (letting peasants sell surplus grain) as genuinely effective, and notes Mao's political motive (resentment of Zhou, Deng, and Liu's successes) for purging Peng Dehuai, connecting the famine's aftermath directly to the power struggle that produces the Cultural Revolution. Divergence-watch: China's own lane teaches this as cn-great-leap-adjustment, likely with a different balance of emphasis between the Leap's stated goals and its human cost.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax)",
+        "publisher": "Rice University",
+        "year": 2016,
+        "grade": "High School/AP",
+        "url": "https://openstax.org/details/books/world-history-volume-2",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-wh-cultural-revolution-red-guards",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "The Cultural Revolution"
+      },
+      "date": {
+        "start": 1966,
+        "end": 1971,
+        "precision": "year",
+        "display": "1966–1971"
+      },
+      "location": [
+        "China",
+        "Beijing"
+      ],
+      "actors": [
+        "Mao Zedong",
+        "Lin Biao",
+        "Liu Shaoqi",
+        "Deng Xiaoping"
+      ],
+      "summary_as_taught": "In 1966, resentful of the officials who had steered China out of the Great Leap Forward's famine, Mao warned that 'revisionists' were subverting the Party and called on students and young workers to wage 'class struggle.' Organized into Red Guards and armed with quotations from Mao's 'Little Red Book' (compiled by Lin Biao), millions rallied in Beijing that August to purge China of the 'Four Olds' — old customs, culture, habits, and ideas — attacking and killing teachers and school administrators; at one school, students beat the gardener to death for the 'bourgeois' offense of tending a lawn. Housed and fed at state expense, Red Guards then rampaged nationwide, destroying books, art, temples, monasteries, and historical sites, beating people into confessing 'bourgeois thoughts' — a campaign whose death toll is unknown but may have reached two million. Liu Shaoqi and Deng Xiaoping were purged for insufficient revolutionary fervor; by 1968 Mao moved to curb the Red Guards themselves, sending them and other urban youth to the countryside to 'learn from the peasants.' Lin Biao, named Mao's successor in 1969, died in a 1971 plane crash while apparently fleeing toward the Soviet Union, possibly fearing Mao had turned on him too.",
+      "quote": {
+        "text": "Red Guards then attacked and killed their teachers and school administrators. At one school, students beat the gardener to death because he tended the lawn, a bourgeois concern.",
+        "locator": "Chapter 14, p. 589 (The Great Leap Forward and the Cultural Revolution; continues into Ch. 14 p. 590)"
+      },
+      "themes": [
+        "power-hunger"
+      ],
+      "emphasis": 5,
+      "framing_notes": "The chapter frames the Cultural Revolution as originating in Mao's personal resentment of colleagues who had successfully cleaned up his own famine, then escalating through a movement he could summon but ultimately could not fully control — he both unleashes the Red Guards in 1966 and disbands them in 1968 once their usefulness ends, and even his hand-picked successor dies fleeing him. The single anecdote of the gardener beaten to death for tending a lawn is used to carry the movement's essential irrationality in miniature, standing in for the unknown two million. Divergence-watch: China's own lane teaches this as cn-cultural-revolution, and a separate cn-gaokao-restoration-post-crc event names the movement's damage to education specifically — worth comparing how directly each book names Mao's personal role versus systemic/ideological causes. Content note: this event synthesizes across the page break between Chapter 14 Part 2 (this file, through the gardener anecdote) and Part 3 (the Red Guards' countrywide rampage, the ~2 million estimate, the Liu/Deng purge, and Lin Biao's 1969 appointment and 1971 death) to avoid splitting one continuous narrative in half; see the us-wh2-14-pt3 ledger entry, which does not duplicate this event.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax)",
+        "publisher": "Rice University",
+        "year": 2016,
+        "grade": "High School/AP",
+        "url": "https://openstax.org/details/books/world-history-volume-2",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    }
+  ]
+}

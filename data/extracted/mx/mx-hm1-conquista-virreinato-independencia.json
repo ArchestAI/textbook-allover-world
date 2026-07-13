@@ -1,322 +1,328 @@
 {
- "_note": "REAL EXTRACTION from «Historia de México I» (Telebachillerato Comunitario, SEP 2021), Bloques V–VII (Conquista de México, Virreinato, Guerra de Independencia), drafted by deepseek/deepseek-v4-flash, audited 2026-07-02",
- "events": [
-  {
-   "id": "mx-columbus-discovery",
-   "country": "MX",
-   "subject": "national-history",
-   "title": {
-    "en": "Discovery of America",
-    "local": "El descubrimiento de América"
-   },
-   "date": {
-    "start": 1492,
-    "precision": "day",
-    "display": "12 de octubre de 1492"
-   },
-   "location": [
-    "Isla San Salvador (actual Bahamas)"
-   ],
-   "actors": [
-    "Cristóbal Colón",
-    "Reyes Católicos (Fernando e Isabel)"
-   ],
-   "summary_as_taught": "While the Mexica and Maya cultures flourished in Mesoamerica, on the other side of the sea Columbus — convinced the Earth was round and the Atlantic route to India shorter than it was — waited seven years for the Catholic Monarchs to back a voyage nobody believed in. On 12 October 1492, with the provisions nearly exhausted, the expedition touched land at an island he named San Salvador, and he called its people 'indios' because he was sure he had reached India. The chapter calls it one of the most important events in the history of Humanity, follows Columbus through three more voyages, and notes that he died in 1506 without the recognition history would later give him — asking students to imagine the fear of two months on an unknown, dangerous sea.",
-   "quote": {
-    "text": "El 12 de octubre de 1492 la expedición tocó tierra en una isla a la que Colón nombró San Salvador y a sus habitantes los llamó indios, pues estaba convencido que había llegado a la India.",
-    "translation_en": "On 12 October 1492 the expedition touched land at an island that Columbus named San Salvador, and he called its inhabitants Indians, for he was convinced he had reached India.",
-    "locator": "Bloque V, 'El descubrimiento de América'"
-   },
-   "themes": [
-    "exploration"
-   ],
-   "emphasis": 4,
-   "framing_notes": "Taught as 'one of the most important events in the history of Humanity', framed through Columbus's daring, his error about the size of the Earth, and his perseverance against disbelief — down to his death 'without the recognition that centuries later history has given him'. The parallel greatness of the Maya, Mexica and Inca on the American shore is set alongside Europe's story. The indigenous perspective enters mainly through reflection activities ('how do you think the peoples of America reacted to the arrival of the Spaniards?'); the violence of colonization is deferred to later sections.",
-   "source": {
-    "title": "Historia de México I (Telebachillerato Comunitario, SEP) — Describes el proceso de Conquista de México / Caracterizas la vida en México durante el Virreinato / Analizas la Guerra de Independencia",
-    "publisher": "SEP",
-    "year": 2021,
-    "grade": "Telebachillerato",
-    "url": "https://libros.conaliteg.gob.mx/TB3HA.htm",
-    "kind": "official-textbook"
-   },
-   "status": "verified",
-   "alignment": {
-    "global_key": "columbian-exchange"
-   }
-  },
-  {
-   "id": "mx-matanza-templo-mayor",
-   "country": "MX",
-   "subject": "national-history",
-   "title": {
-    "en": "Massacre of the Templo Mayor and the Noche Triste",
-    "local": "Matanza del Templo Mayor y la Noche Triste"
-   },
-   "date": {
-    "start": 1520,
-    "precision": "year",
-    "display": "1520"
-   },
-   "location": [
-    "Tenochtitlán (actual Ciudad de México)"
-   ],
-   "actors": [
-    "Pedro de Alvarado",
-    "Mexicas",
-    "Cuitláhuac",
-    "Hernán Cortés"
-   ],
-   "summary_as_taught": "With Cortés away from Tenochtitlán — Governor Diego Velázquez had ordered his arrest for disobedience — Pedro de Alvarado was left in command. Indignant that the Mexica were celebrating a feast in honor of Huitzilopochtli, he ordered indigenous people killed, in the event known as the Massacre of the Templo Mayor. The enraged Mexica, led by Cuitláhuac, who had succeeded Moctezuma, drove the Spaniards out of the city and inflicted heavy losses on them — the Noche Triste, after which, the chapter recounts, Cortés wept for his dead soldiers beneath an ahuehuete tree.",
-   "quote": {
-    "text": "Indignado porque los mexicas celebraban una fiesta en honor a Huitzilopochtli, ordenó asesinar indígenas, en un evento conocido como la Matanza del Templo Mayor.",
-    "translation_en": "Indignant because the Mexica were celebrating a feast in honor of Huitzilopochtli, he ordered indigenous people to be killed, in an event known as the Massacre of the Templo Mayor.",
-    "locator": "Bloque V, 'Etapas de la Conquista'"
-   },
-   "themes": [],
-   "emphasis": 3,
-   "framing_notes": "The massacre is told in two terse sentences, its motive given only as Alvarado's indignation at the festival; no casualty figures or context of prior tension are offered. The Mexica response is framed as righteous fury under Cuitláhuac's leadership, while the Noche Triste is humanized from the Spanish side through Cortés weeping under the 'árbol de la noche triste'. The unit gives no year for the episode; it sits between the arrival of November 1519 and the fall of August 1521. Divergence-watch (descriptive): part of the Conquest arc whose Spanish telling is pending.",
-   "source": {
-    "title": "Historia de México I (Telebachillerato Comunitario, SEP) — Describes el proceso de Conquista de México / Caracterizas la vida en México durante el Virreinato / Analizas la Guerra de Independencia",
-    "publisher": "SEP",
-    "year": 2021,
-    "grade": "Telebachillerato",
-    "url": "https://libros.conaliteg.gob.mx/TB3HA.htm",
-    "kind": "official-textbook"
-   },
-   "status": "verified",
-   "alignment": {
-    "global_key": "conquest-of-mexico"
-   }
-  },
-  {
-   "id": "mx-fall-tenochtitlan",
-   "country": "MX",
-   "subject": "national-history",
-   "title": {
-    "en": "Fall of Tenochtitlán and the Birth of Mestizo Mexico",
-    "local": "Caída de Tenochtitlán y nacimiento del México mestizo"
-   },
-   "date": {
-    "start": 1521,
-    "precision": "day",
-    "display": "13 de agosto de 1521"
-   },
-   "location": [
-    "Tenochtitlán-Tlatelolco (actual Ciudad de México)"
-   ],
-   "actors": [
-    "Hernán Cortés",
-    "Cuauhtémoc",
-    "Tlaxcaltecas"
-   ],
-   "summary_as_taught": "Resolved after the Noche Triste to take Tenochtitlán by arms, Cortés besieged the city and, supported by some 80,000 Tlaxcaltec warriors, finally defeated the Mexica on 13 August 1521, with Cuauhtémoc as emperor. The next block opens at the Plaza de las Tres Culturas in Tlatelolco, where a plaque on the colonial church reads that the city, 'heroically defended by Cuauhtémoc', fell to Hernán Cortés — 'neither triumph nor defeat', but 'the painful birth of the mestizo people that is the Mexico of today'. Students are asked to discuss this encounter of two worlds that culminates in the formation of the Nation.",
-   "quote": {
-    "text": "El 13 de agosto de 1521, heroicamente defendido por Cuauhtémoc, cayó Tlatelolco en poder de Hernán Cortés. No fue triunfo ni derrota. Fue el doloroso nacimiento del pueblo mestizo que es el México de hoy.",
-    "translation_en": "On 13 August 1521, heroically defended by Cuauhtémoc, Tlatelolco fell into the power of Hernán Cortés. It was neither triumph nor defeat. It was the painful birth of the mestizo people that is the Mexico of today.",
-    "locator": "Bloque VI, 'Para iniciar, reflexiona' (placa de la Plaza de las Tres Culturas, citada de Riding, Vecinos distantes)"
-   },
-   "themes": [
-    "heroism"
-   ],
-   "emphasis": 5,
-   "framing_notes": "Cuauhtémoc is the hero of the fall, and the decisive role of 80,000 Tlaxcaltec allies is stated plainly — the Conquest is not taught as Spaniards alone against Mexica. The emotional center is the Tlatelolco plaque's refusal of both 'triumph' and 'defeat': the Conquest is taught as the painful origin of mestizo national identity rather than as a foreign victory. The siege's destruction and indigenous suffering are not detailed here (the demographic collapse appears later, in the Virreinato block). Divergence-watch (descriptive): Spain's telling of the same event is pending for comparison.",
-   "source": {
-    "title": "Historia de México I (Telebachillerato Comunitario, SEP) — Describes el proceso de Conquista de México / Caracterizas la vida en México durante el Virreinato / Analizas la Guerra de Independencia",
-    "publisher": "SEP",
-    "year": 2021,
-    "grade": "Telebachillerato",
-    "url": "https://libros.conaliteg.gob.mx/TB3HA.htm",
-    "kind": "official-textbook"
-   },
-   "status": "verified",
-   "alignment": {
-    "global_key": "conquest-of-mexico",
-    "wikidata": "Q170314"
-   }
-  },
-  {
-   "id": "mx-sociedad-novohispana",
-   "country": "MX",
-   "subject": "national-history",
-   "title": {
-    "en": "Colonial society of New Spain: castes, encomienda and inequality",
-    "local": "La sociedad novohispana: castas, encomienda y desigualdad"
-   },
-   "date": {
-    "start": 1521,
-    "end": 1810,
-    "precision": "era",
-    "display": "El Virreinato (1521–1810)"
-   },
-   "location": [
-    "Nueva España"
-   ],
-   "actors": [
-    "Españoles peninsulares",
-    "Criollos",
-    "Mestizos",
-    "Indígenas",
-    "Esclavos africanos"
-   ],
-   "summary_as_taught": "New Spain's society was a pyramid: peninsular Spaniards at the top, then criollos, mestizos with 'a minimum of rights', indigenous people, and enslaved people at the base. Forced labor under the repartimiento and the epidemics the Spaniards brought collapsed the indigenous population from around 11 million in 1521 to 1.5 million by 1600, so that enslaved Africans were brought to do the heaviest work. The chapter sets apart, as a 'text for reflection', the words of a bishop quoted by Humboldt on the 'reciprocal hatred' between those who possess everything and those who have nothing — and teaches this accumulation of injustices, inequalities and lack of opportunity as the soil in which the desire for independence grew.",
-   "quote": {
-    "text": "De ello resulta entre los indios y los blancos esta oposición de intereses, este odio recíproco, que tan fácilmente nace entre los que poseen todo y los que nada tienen; entre los dueños y los esclavos.",
-    "translation_en": "From this arises, between the Indians and the whites, this opposition of interests, this reciprocal hatred, which so easily springs up between those who possess everything and those who have nothing; between masters and slaves.",
-    "locator": "Bloque VI, 'Texto para reflexionar' (informe del obispo de Valladolid de Michoacán, en Humboldt, Ensayo político sobre el Reino de la Nueva España)"
-   },
-   "themes": [
-    "common-life",
-    "ethnic-fusion"
-   ],
-   "emphasis": 3,
-   "framing_notes": "The Virreinato block is taught structurally — institutions, territorial divisions, the caste pyramid, the economy — rather than through heroes. Exploitation is stated with unusual bluntness (the 11-million-to-1.5-million demographic collapse; the discrimination of indigenous people and Blacks), and inequality is framed explicitly as a cause that 'favored uprisings and rebellions' and, in time, the war of Independence. The era's cultural achievements — the Real y Pontificia Universidad, Sor Juana Inés de la Cruz, the baroque — are also credited, and missionaries such as Vasco de Quiroga and Bartolomé de las Casas are singled out as protectors of the indigenous.",
-   "source": {
-    "title": "Historia de México I (Telebachillerato Comunitario, SEP) — Describes el proceso de Conquista de México / Caracterizas la vida en México durante el Virreinato / Analizas la Guerra de Independencia",
-    "publisher": "SEP",
-    "year": 2021,
-    "grade": "Telebachillerato",
-    "url": "https://libros.conaliteg.gob.mx/TB3HA.htm",
-    "kind": "official-textbook"
-   },
-   "status": "verified"
-  },
-  {
-   "id": "mx-grito-dolores",
-   "country": "MX",
-   "subject": "national-history",
-   "title": {
-    "en": "Grito de Dolores: Beginning of the Independence War",
-    "local": "Grito de Dolores: Inicio de la Guerra de Independencia"
-   },
-   "date": {
-    "start": 1810,
-    "precision": "day",
-    "display": "16 de septiembre de 1810"
-   },
-   "location": [
-    "Dolores, Guanajuato"
-   ],
-   "actors": [
-    "Miguel Hidalgo y Costilla",
-    "Ignacio Allende",
-    "Josefa Ortiz de Domínguez"
-   ],
-   "summary_as_taught": "When the Querétaro conspiracy was discovered, the plotters chose to take up arms 'somewhat precipitately', and the criollo priest Miguel Hidalgo — a reader of the Enlightenment — invited the people of Dolores, Guanajuato, to join the struggle in the early hours of 16 September 1810. His call at first recognized Fernando VII as legitimate king while denouncing the Virreinato's bad government; he rallied the Bajío, won important victories, and decreed the abolition of slavery in New Spain. Defeated at Puente de Calderón in January 1811, Hidalgo was captured with Allende, Aldama and Jiménez and shot in Chihuahua — the death that closes the first stage of the movement. The block opens with the Grito the President repeats every September, remembering 'the heroes who gave us Patria and liberty'.",
-   "quote": {
-    "text": "decidió invitar al pueblo de Dolores en Guanajuato a unirse a la lucha por la independencia, así fue como en la madrugada del 16 de septiembre de 1810 dio inicio el movimiento de Independencia.",
-    "translation_en": "he decided to invite the people of Dolores, in Guanajuato, to join the struggle for independence; thus it was that in the early hours of 16 September 1810 the Independence movement began.",
-    "locator": "Bloque VII, 'Primera etapa: Miguel Hidalgo y Costilla'"
-   },
-   "themes": [
-    "liberation",
-    "martyrdom"
-   ],
-   "emphasis": 5,
-   "framing_notes": "The Grito is taught as the founding act of the Patria, prepared by conspirators (including Josefa Ortiz de Domínguez) and precipitated by betrayal — the chapter itself calls the rising 'un tanto precipitada'. Hidalgo's initial loyalty to Fernando VII is stated, a nuance often absent from commemoration, and his execution makes him the movement's first martyr. The chapter also insists that more important than the heroes were the internal and external factors (Enlightenment, Napoleon's invasion of Spain, colonial inequality) behind the war; internal divisions of the movement are not dwelt on.",
-   "source": {
-    "title": "Historia de México I (Telebachillerato Comunitario, SEP) — Describes el proceso de Conquista de México / Caracterizas la vida en México durante el Virreinato / Analizas la Guerra de Independencia",
-    "publisher": "SEP",
-    "year": 2021,
-    "grade": "Telebachillerato",
-    "url": "https://libros.conaliteg.gob.mx/TB3HA.htm",
-    "kind": "official-textbook"
-   },
-   "status": "verified",
-   "alignment": {
-    "global_key": "national-liberation"
-   }
-  },
-  {
-   "id": "mx-sentimientos-nacion",
-   "country": "MX",
-   "subject": "national-history",
-   "title": {
-    "en": "Morelos, the Congress of Anáhuac and the Sentimientos de la Nación",
-    "local": "Morelos, el Congreso de Anáhuac y los Sentimientos de la Nación"
-   },
-   "date": {
-    "start": 1813,
-    "precision": "day",
-    "display": "14 de septiembre de 1813"
-   },
-   "location": [
-    "Chilpancingo, Guerrero"
-   ],
-   "actors": [
-    "José María Morelos y Pavón",
-    "Ignacio López Rayón",
-    "Congreso de Anáhuac"
-   ],
-   "summary_as_taught": "After Hidalgo's death, José María Morelos y Pavón carried the movement forward and saw that the insurgency needed a government: on 14 September 1813 he formed a National Congress at Chilpancingo, known as the First Congress of Anáhuac. Before it he presented the Sentimientos de la Nación, declaring that America is free and independent of Spain and of every other nation, that sovereignty flows directly from the people, and establishing a republic with divided powers, the abolition of slavery and tribute, and equality of all before the law. When Fernando VII returned to the throne, persecution of the insurgents intensified; Morelos was captured and, on 22 December 1815, shot at San Cristóbal Ecatepec.",
-   "quote": {
-    "text": "1° Que la América es libre e independiente de España y de toda otra Nación, Gobierno o Monarquía, y que así se sancione, dando al mundo las razones…",
-    "translation_en": "1st. That America is free and independent of Spain and of every other Nation, Government or Monarchy, and that this be so sanctioned, giving the world the reasons…",
-    "locator": "Bloque VII, 'Segunda etapa: José María Morelos y Pavón' — Sentimientos de la Nación, artículo 1°"
-   },
-   "themes": [
-    "liberation",
-    "martyrdom"
-   ],
-   "emphasis": 4,
-   "framing_notes": "Morelos is taught as the movement's lawgiver: the emphasis falls on the Sentimientos' articles — popular sovereignty, division of powers, abolition of slavery and tribute, equality before the law — two of which the chapter quotes verbatim. By this stage, the chapter notes, the movement 'had taken another meaning': from loyalty to Fernando VII to outright independence. The document's establishment of Catholicism as the sole religion is stated without comment, and Morelos's execution, like Hidalgo's, closes a stage of the war with a martyr's death.",
-   "source": {
-    "title": "Historia de México I (Telebachillerato Comunitario, SEP) — Describes el proceso de Conquista de México / Caracterizas la vida en México durante el Virreinato / Analizas la Guerra de Independencia",
-    "publisher": "SEP",
-    "year": 2021,
-    "grade": "Telebachillerato",
-    "url": "https://libros.conaliteg.gob.mx/TB3HA.htm",
-    "kind": "official-textbook"
-   },
-   "status": "verified",
-   "alignment": {
-    "global_key": "national-liberation"
-   }
-  },
-  {
-   "id": "mx-trigarante-entry",
-   "country": "MX",
-   "subject": "national-history",
-   "title": {
-    "en": "Entry of the Trigarante Army and Consummation of Independence",
-    "local": "Entrada del Ejército Trigarante y consumación de la Independencia"
-   },
-   "date": {
-    "start": 1821,
-    "precision": "day",
-    "display": "27 de septiembre de 1821"
-   },
-   "location": [
-    "Ciudad de México"
-   ],
-   "actors": [
-    "Agustín de Iturbide",
-    "Vicente Guerrero",
-    "Juan de O'Donojú"
-   ],
-   "summary_as_taught": "With Guerrero fighting on almost alone after the deaths of the great insurgents, the criollos entrusted independence to Agustín de Iturbide, who instead allied with Vicente Guerrero. The Plan de Iguala (24 February 1821) declared the independence of New Spain and gave birth to the Army of the Three Guarantees, whose flag adopted the colors Mexico's flag keeps today; O'Donojú, arriving to find the Trigarantes in control of the whole territory, recognized the separation in the Treaty of Córdoba. On 27 September 1821 the Ejército Trigarante entered Mexico City in triumph, the Act of Independence was signed the next day, and — after Iturbide's brief empire — 'thus the new independent Nation was formally born', becoming in 1824 the Republic that endures to this day.",
-   "quote": {
-    "text": "El 27 de septiembre de 1821, el Ejército Trigarante, entraba triunfante a la ciudad de México.",
-    "translation_en": "On 27 September 1821, the Trigarante Army entered Mexico City in triumph.",
-    "locator": "Bloque VII, 'Tercera etapa: Consumación de la Independencia de México'"
-   },
-   "themes": [
-    "liberation"
-   ],
-   "emphasis": 4,
-   "framing_notes": "The consummation is taught as triumph through alliance — a royalist commander and an insurgent chief joining forces — with pride in the tricolor flag born of the Plan de Iguala. The Plan's monarchist content (a throne offered to Fernando VII or another royal) and Iturbide's coronation as first emperor are stated matter-of-factly; the swift change to a Republic in 1824 closes the story, and the fall of the Empire and its controversies are left untold.",
-   "source": {
-    "title": "Historia de México I (Telebachillerato Comunitario, SEP) — Describes el proceso de Conquista de México / Caracterizas la vida en México durante el Virreinato / Analizas la Guerra de Independencia",
-    "publisher": "SEP",
-    "year": 2021,
-    "grade": "Telebachillerato",
-    "url": "https://libros.conaliteg.gob.mx/TB3HA.htm",
-    "kind": "official-textbook"
-   },
-   "status": "verified",
-   "alignment": {
-    "global_key": "national-liberation"
-   }
-  }
- ]
+  "_note": "REAL EXTRACTION from «Historia de México I» (Telebachillerato Comunitario, SEP 2021), Bloques V–VII (Conquista de México, Virreinato, Guerra de Independencia), drafted by deepseek/deepseek-v4-flash, audited 2026-07-02",
+  "events": [
+    {
+      "id": "mx-columbus-discovery",
+      "country": "MX",
+      "subject": "national-history",
+      "title": {
+        "en": "Discovery of America",
+        "local": "El descubrimiento de América"
+      },
+      "date": {
+        "start": 1492,
+        "precision": "day",
+        "display": "12 de octubre de 1492"
+      },
+      "location": [
+        "Isla San Salvador (actual Bahamas)"
+      ],
+      "actors": [
+        "Cristóbal Colón",
+        "Reyes Católicos (Fernando e Isabel)"
+      ],
+      "summary_as_taught": "While the Mexica and Maya cultures flourished in Mesoamerica, on the other side of the sea Columbus — convinced the Earth was round and the Atlantic route to India shorter than it was — waited seven years for the Catholic Monarchs to back a voyage nobody believed in. On 12 October 1492, with the provisions nearly exhausted, the expedition touched land at an island he named San Salvador, and he called its people 'indios' because he was sure he had reached India. The chapter calls it one of the most important events in the history of Humanity, follows Columbus through three more voyages, and notes that he died in 1506 without the recognition history would later give him — asking students to imagine the fear of two months on an unknown, dangerous sea.",
+      "quote": {
+        "text": "El 12 de octubre de 1492 la expedición tocó tierra en una isla a la que Colón nombró San Salvador y a sus habitantes los llamó indios, pues estaba convencido que había llegado a la India.",
+        "translation_en": "On 12 October 1492 the expedition touched land at an island that Columbus named San Salvador, and he called its inhabitants Indians, for he was convinced he had reached India.",
+        "locator": "Bloque V, 'El descubrimiento de América'"
+      },
+      "themes": [
+        "exploration"
+      ],
+      "emphasis": 4,
+      "framing_notes": "Taught as 'one of the most important events in the history of Humanity', framed through Columbus's daring, his error about the size of the Earth, and his perseverance against disbelief — down to his death 'without the recognition that centuries later history has given him'. The parallel greatness of the Maya, Mexica and Inca on the American shore is set alongside Europe's story. The indigenous perspective enters mainly through reflection activities ('how do you think the peoples of America reacted to the arrival of the Spaniards?'); the violence of colonization is deferred to later sections.",
+      "source": {
+        "title": "Historia de México I (Telebachillerato Comunitario, SEP) — Describes el proceso de Conquista de México / Caracterizas la vida en México durante el Virreinato / Analizas la Guerra de Independencia",
+        "publisher": "SEP",
+        "year": 2021,
+        "grade": "Telebachillerato",
+        "url": "https://libros.conaliteg.gob.mx/TB3HA.htm",
+        "kind": "official-textbook"
+      },
+      "status": "verified",
+      "alignment": {
+        "global_key": "columbian-exchange"
+      }
+    },
+    {
+      "id": "mx-matanza-templo-mayor",
+      "country": "MX",
+      "subject": "national-history",
+      "title": {
+        "en": "Massacre of the Templo Mayor and the Noche Triste",
+        "local": "Matanza del Templo Mayor y la Noche Triste"
+      },
+      "date": {
+        "start": 1520,
+        "precision": "year",
+        "display": "1520"
+      },
+      "location": [
+        "Tenochtitlán (actual Ciudad de México)"
+      ],
+      "actors": [
+        "Pedro de Alvarado",
+        "Mexicas",
+        "Cuitláhuac",
+        "Hernán Cortés"
+      ],
+      "summary_as_taught": "With Cortés away from Tenochtitlán — Governor Diego Velázquez had ordered his arrest for disobedience — Pedro de Alvarado was left in command. Indignant that the Mexica were celebrating a feast in honor of Huitzilopochtli, he ordered indigenous people killed, in the event known as the Massacre of the Templo Mayor. The enraged Mexica, led by Cuitláhuac, who had succeeded Moctezuma, drove the Spaniards out of the city and inflicted heavy losses on them — the Noche Triste, after which, the chapter recounts, Cortés wept for his dead soldiers beneath an ahuehuete tree.",
+      "quote": {
+        "text": "Indignado porque los mexicas celebraban una fiesta en honor a Huitzilopochtli, ordenó asesinar indígenas, en un evento conocido como la Matanza del Templo Mayor.",
+        "translation_en": "Indignant because the Mexica were celebrating a feast in honor of Huitzilopochtli, he ordered indigenous people to be killed, in an event known as the Massacre of the Templo Mayor.",
+        "locator": "Bloque V, 'Etapas de la Conquista'"
+      },
+      "themes": [],
+      "emphasis": 3,
+      "framing_notes": "The massacre is told in two terse sentences, its motive given only as Alvarado's indignation at the festival; no casualty figures or context of prior tension are offered. The Mexica response is framed as righteous fury under Cuitláhuac's leadership, while the Noche Triste is humanized from the Spanish side through Cortés weeping under the 'árbol de la noche triste'. The unit gives no year for the episode; it sits between the arrival of November 1519 and the fall of August 1521. Divergence-watch (descriptive): part of the Conquest arc whose Spanish telling is pending.",
+      "source": {
+        "title": "Historia de México I (Telebachillerato Comunitario, SEP) — Describes el proceso de Conquista de México / Caracterizas la vida en México durante el Virreinato / Analizas la Guerra de Independencia",
+        "publisher": "SEP",
+        "year": 2021,
+        "grade": "Telebachillerato",
+        "url": "https://libros.conaliteg.gob.mx/TB3HA.htm",
+        "kind": "official-textbook"
+      },
+      "status": "verified",
+      "alignment": {
+        "global_key": "conquest-of-mexico"
+      }
+    },
+    {
+      "id": "mx-fall-tenochtitlan",
+      "country": "MX",
+      "subject": "national-history",
+      "title": {
+        "en": "Fall of Tenochtitlán and the Birth of Mestizo Mexico",
+        "local": "Caída de Tenochtitlán y nacimiento del México mestizo"
+      },
+      "date": {
+        "start": 1521,
+        "precision": "day",
+        "display": "13 de agosto de 1521"
+      },
+      "location": [
+        "Tenochtitlán-Tlatelolco (actual Ciudad de México)"
+      ],
+      "actors": [
+        "Hernán Cortés",
+        "Cuauhtémoc",
+        "Tlaxcaltecas"
+      ],
+      "summary_as_taught": "Resolved after the Noche Triste to take Tenochtitlán by arms, Cortés besieged the city and, supported by some 80,000 Tlaxcaltec warriors, finally defeated the Mexica on 13 August 1521, with Cuauhtémoc as emperor. The next block opens at the Plaza de las Tres Culturas in Tlatelolco, where a plaque on the colonial church reads that the city, 'heroically defended by Cuauhtémoc', fell to Hernán Cortés — 'neither triumph nor defeat', but 'the painful birth of the mestizo people that is the Mexico of today'. Students are asked to discuss this encounter of two worlds that culminates in the formation of the Nation.",
+      "quote": {
+        "text": "El 13 de agosto de 1521, heroicamente defendido por Cuauhtémoc, cayó Tlatelolco en poder de Hernán Cortés. No fue triunfo ni derrota. Fue el doloroso nacimiento del pueblo mestizo que es el México de hoy.",
+        "translation_en": "On 13 August 1521, heroically defended by Cuauhtémoc, Tlatelolco fell into the power of Hernán Cortés. It was neither triumph nor defeat. It was the painful birth of the mestizo people that is the Mexico of today.",
+        "locator": "Bloque VI, 'Para iniciar, reflexiona' (placa de la Plaza de las Tres Culturas, citada de Riding, Vecinos distantes)"
+      },
+      "themes": [
+        "heroism"
+      ],
+      "emphasis": 5,
+      "framing_notes": "Cuauhtémoc is the hero of the fall, and the decisive role of 80,000 Tlaxcaltec allies is stated plainly — the Conquest is not taught as Spaniards alone against Mexica. The emotional center is the Tlatelolco plaque's refusal of both 'triumph' and 'defeat': the Conquest is taught as the painful origin of mestizo national identity rather than as a foreign victory. The siege's destruction and indigenous suffering are not detailed here (the demographic collapse appears later, in the Virreinato block). Divergence-watch (descriptive): Spain's telling of the same event is pending for comparison.",
+      "source": {
+        "title": "Historia de México I (Telebachillerato Comunitario, SEP) — Describes el proceso de Conquista de México / Caracterizas la vida en México durante el Virreinato / Analizas la Guerra de Independencia",
+        "publisher": "SEP",
+        "year": 2021,
+        "grade": "Telebachillerato",
+        "url": "https://libros.conaliteg.gob.mx/TB3HA.htm",
+        "kind": "official-textbook"
+      },
+      "status": "verified",
+      "alignment": {
+        "global_key": "conquest-of-mexico",
+        "wikidata": "Q170314"
+      }
+    },
+    {
+      "id": "mx-sociedad-novohispana",
+      "country": "MX",
+      "subject": "national-history",
+      "title": {
+        "en": "Colonial society of New Spain: castes, encomienda and inequality",
+        "local": "La sociedad novohispana: castas, encomienda y desigualdad"
+      },
+      "date": {
+        "start": 1521,
+        "end": 1810,
+        "precision": "era",
+        "display": "El Virreinato (1521–1810)"
+      },
+      "location": [
+        "Nueva España"
+      ],
+      "actors": [
+        "Españoles peninsulares",
+        "Criollos",
+        "Mestizos",
+        "Indígenas",
+        "Esclavos africanos"
+      ],
+      "summary_as_taught": "New Spain's society was a pyramid: peninsular Spaniards at the top, then criollos, mestizos with 'a minimum of rights', indigenous people, and enslaved people at the base. Forced labor under the repartimiento and the epidemics the Spaniards brought collapsed the indigenous population from around 11 million in 1521 to 1.5 million by 1600, so that enslaved Africans were brought to do the heaviest work. The chapter sets apart, as a 'text for reflection', the words of a bishop quoted by Humboldt on the 'reciprocal hatred' between those who possess everything and those who have nothing — and teaches this accumulation of injustices, inequalities and lack of opportunity as the soil in which the desire for independence grew.",
+      "quote": {
+        "text": "De ello resulta entre los indios y los blancos esta oposición de intereses, este odio recíproco, que tan fácilmente nace entre los que poseen todo y los que nada tienen; entre los dueños y los esclavos.",
+        "translation_en": "From this arises, between the Indians and the whites, this opposition of interests, this reciprocal hatred, which so easily springs up between those who possess everything and those who have nothing; between masters and slaves.",
+        "locator": "Bloque VI, 'Texto para reflexionar' (informe del obispo de Valladolid de Michoacán, en Humboldt, Ensayo político sobre el Reino de la Nueva España)"
+      },
+      "themes": [
+        "common-life",
+        "ethnic-fusion"
+      ],
+      "emphasis": 3,
+      "framing_notes": "The Virreinato block is taught structurally — institutions, territorial divisions, the caste pyramid, the economy — rather than through heroes. Exploitation is stated with unusual bluntness (the 11-million-to-1.5-million demographic collapse; the discrimination of indigenous people and Blacks), and inequality is framed explicitly as a cause that 'favored uprisings and rebellions' and, in time, the war of Independence. The era's cultural achievements — the Real y Pontificia Universidad, Sor Juana Inés de la Cruz, the baroque — are also credited, and missionaries such as Vasco de Quiroga and Bartolomé de las Casas are singled out as protectors of the indigenous.",
+      "source": {
+        "title": "Historia de México I (Telebachillerato Comunitario, SEP) — Describes el proceso de Conquista de México / Caracterizas la vida en México durante el Virreinato / Analizas la Guerra de Independencia",
+        "publisher": "SEP",
+        "year": 2021,
+        "grade": "Telebachillerato",
+        "url": "https://libros.conaliteg.gob.mx/TB3HA.htm",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "mx-grito-dolores",
+      "country": "MX",
+      "subject": "national-history",
+      "title": {
+        "en": "Grito de Dolores: Beginning of the Independence War",
+        "local": "Grito de Dolores: Inicio de la Guerra de Independencia"
+      },
+      "date": {
+        "start": 1810,
+        "precision": "day",
+        "display": "16 de septiembre de 1810"
+      },
+      "location": [
+        "Dolores, Guanajuato"
+      ],
+      "actors": [
+        "Miguel Hidalgo y Costilla",
+        "Ignacio Allende",
+        "Josefa Ortiz de Domínguez"
+      ],
+      "summary_as_taught": "When the Querétaro conspiracy was discovered, the plotters chose to take up arms 'somewhat precipitately', and the criollo priest Miguel Hidalgo — a reader of the Enlightenment — invited the people of Dolores, Guanajuato, to join the struggle in the early hours of 16 September 1810. His call at first recognized Fernando VII as legitimate king while denouncing the Virreinato's bad government; he rallied the Bajío, won important victories, and decreed the abolition of slavery in New Spain. Defeated at Puente de Calderón in January 1811, Hidalgo was captured with Allende, Aldama and Jiménez and shot in Chihuahua — the death that closes the first stage of the movement. The block opens with the Grito the President repeats every September, remembering 'the heroes who gave us Patria and liberty'.",
+      "quote": {
+        "text": "decidió invitar al pueblo de Dolores en Guanajuato a unirse a la lucha por la independencia, así fue como en la madrugada del 16 de septiembre de 1810 dio inicio el movimiento de Independencia.",
+        "translation_en": "he decided to invite the people of Dolores, in Guanajuato, to join the struggle for independence; thus it was that in the early hours of 16 September 1810 the Independence movement began.",
+        "locator": "Bloque VII, 'Primera etapa: Miguel Hidalgo y Costilla'"
+      },
+      "themes": [
+        "liberation",
+        "martyrdom"
+      ],
+      "emphasis": 5,
+      "framing_notes": "The Grito is taught as the founding act of the Patria, prepared by conspirators (including Josefa Ortiz de Domínguez) and precipitated by betrayal — the chapter itself calls the rising 'un tanto precipitada'. Hidalgo's initial loyalty to Fernando VII is stated, a nuance often absent from commemoration, and his execution makes him the movement's first martyr. The chapter also insists that more important than the heroes were the internal and external factors (Enlightenment, Napoleon's invasion of Spain, colonial inequality) behind the war; internal divisions of the movement are not dwelt on.",
+      "source": {
+        "title": "Historia de México I (Telebachillerato Comunitario, SEP) — Describes el proceso de Conquista de México / Caracterizas la vida en México durante el Virreinato / Analizas la Guerra de Independencia",
+        "publisher": "SEP",
+        "year": 2021,
+        "grade": "Telebachillerato",
+        "url": "https://libros.conaliteg.gob.mx/TB3HA.htm",
+        "kind": "official-textbook"
+      },
+      "status": "verified",
+      "alignment": {
+        "global_key": "mexican-independence-war",
+        "also": [
+          "national-liberation"
+        ]
+      }
+    },
+    {
+      "id": "mx-sentimientos-nacion",
+      "country": "MX",
+      "subject": "national-history",
+      "title": {
+        "en": "Morelos, the Congress of Anáhuac and the Sentimientos de la Nación",
+        "local": "Morelos, el Congreso de Anáhuac y los Sentimientos de la Nación"
+      },
+      "date": {
+        "start": 1813,
+        "precision": "day",
+        "display": "14 de septiembre de 1813"
+      },
+      "location": [
+        "Chilpancingo, Guerrero"
+      ],
+      "actors": [
+        "José María Morelos y Pavón",
+        "Ignacio López Rayón",
+        "Congreso de Anáhuac"
+      ],
+      "summary_as_taught": "After Hidalgo's death, José María Morelos y Pavón carried the movement forward and saw that the insurgency needed a government: on 14 September 1813 he formed a National Congress at Chilpancingo, known as the First Congress of Anáhuac. Before it he presented the Sentimientos de la Nación, declaring that America is free and independent of Spain and of every other nation, that sovereignty flows directly from the people, and establishing a republic with divided powers, the abolition of slavery and tribute, and equality of all before the law. When Fernando VII returned to the throne, persecution of the insurgents intensified; Morelos was captured and, on 22 December 1815, shot at San Cristóbal Ecatepec.",
+      "quote": {
+        "text": "1° Que la América es libre e independiente de España y de toda otra Nación, Gobierno o Monarquía, y que así se sancione, dando al mundo las razones…",
+        "translation_en": "1st. That America is free and independent of Spain and of every other Nation, Government or Monarchy, and that this be so sanctioned, giving the world the reasons…",
+        "locator": "Bloque VII, 'Segunda etapa: José María Morelos y Pavón' — Sentimientos de la Nación, artículo 1°"
+      },
+      "themes": [
+        "liberation",
+        "martyrdom"
+      ],
+      "emphasis": 4,
+      "framing_notes": "Morelos is taught as the movement's lawgiver: the emphasis falls on the Sentimientos' articles — popular sovereignty, division of powers, abolition of slavery and tribute, equality before the law — two of which the chapter quotes verbatim. By this stage, the chapter notes, the movement 'had taken another meaning': from loyalty to Fernando VII to outright independence. The document's establishment of Catholicism as the sole religion is stated without comment, and Morelos's execution, like Hidalgo's, closes a stage of the war with a martyr's death.",
+      "source": {
+        "title": "Historia de México I (Telebachillerato Comunitario, SEP) — Describes el proceso de Conquista de México / Caracterizas la vida en México durante el Virreinato / Analizas la Guerra de Independencia",
+        "publisher": "SEP",
+        "year": 2021,
+        "grade": "Telebachillerato",
+        "url": "https://libros.conaliteg.gob.mx/TB3HA.htm",
+        "kind": "official-textbook"
+      },
+      "status": "verified",
+      "alignment": {
+        "global_key": "mexican-independence-war",
+        "also": [
+          "national-liberation"
+        ]
+      }
+    },
+    {
+      "id": "mx-trigarante-entry",
+      "country": "MX",
+      "subject": "national-history",
+      "title": {
+        "en": "Entry of the Trigarante Army and Consummation of Independence",
+        "local": "Entrada del Ejército Trigarante y consumación de la Independencia"
+      },
+      "date": {
+        "start": 1821,
+        "precision": "day",
+        "display": "27 de septiembre de 1821"
+      },
+      "location": [
+        "Ciudad de México"
+      ],
+      "actors": [
+        "Agustín de Iturbide",
+        "Vicente Guerrero",
+        "Juan de O'Donojú"
+      ],
+      "summary_as_taught": "With Guerrero fighting on almost alone after the deaths of the great insurgents, the criollos entrusted independence to Agustín de Iturbide, who instead allied with Vicente Guerrero. The Plan de Iguala (24 February 1821) declared the independence of New Spain and gave birth to the Army of the Three Guarantees, whose flag adopted the colors Mexico's flag keeps today; O'Donojú, arriving to find the Trigarantes in control of the whole territory, recognized the separation in the Treaty of Córdoba. On 27 September 1821 the Ejército Trigarante entered Mexico City in triumph, the Act of Independence was signed the next day, and — after Iturbide's brief empire — 'thus the new independent Nation was formally born', becoming in 1824 the Republic that endures to this day.",
+      "quote": {
+        "text": "El 27 de septiembre de 1821, el Ejército Trigarante, entraba triunfante a la ciudad de México.",
+        "translation_en": "On 27 September 1821, the Trigarante Army entered Mexico City in triumph.",
+        "locator": "Bloque VII, 'Tercera etapa: Consumación de la Independencia de México'"
+      },
+      "themes": [
+        "liberation"
+      ],
+      "emphasis": 4,
+      "framing_notes": "The consummation is taught as triumph through alliance — a royalist commander and an insurgent chief joining forces — with pride in the tricolor flag born of the Plan de Iguala. The Plan's monarchist content (a throne offered to Fernando VII or another royal) and Iturbide's coronation as first emperor are stated matter-of-factly; the swift change to a Republic in 1824 closes the story, and the fall of the Empire and its controversies are left untold.",
+      "source": {
+        "title": "Historia de México I (Telebachillerato Comunitario, SEP) — Describes el proceso de Conquista de México / Caracterizas la vida en México durante el Virreinato / Analizas la Guerra de Independencia",
+        "publisher": "SEP",
+        "year": 2021,
+        "grade": "Telebachillerato",
+        "url": "https://libros.conaliteg.gob.mx/TB3HA.htm",
+        "kind": "official-textbook"
+      },
+      "status": "verified",
+      "alignment": {
+        "global_key": "national-liberation"
+      }
+    }
+  ]
 }

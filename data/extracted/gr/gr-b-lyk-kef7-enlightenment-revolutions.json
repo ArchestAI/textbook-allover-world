@@ -1,280 +1,283 @@
 {
- "_note": "Ιστορία του Μεσαιωνικού και του Νεότερου Κόσμου 565-1815 (Β΄ Λυκείου), kef. 7 μέρος Α΄ — Διαφωτισμός, βιομηχανική επανάσταση, Αμερικανική και Γαλλική επανάσταση; drafted by deepseek/deepseek-v4-flash, audited by Claude",
- "events": [
-  {
-   "id": "gr-enlightenment",
-   "country": "GR",
-   "subject": "national-history",
-   "title": {
-    "en": "The Enlightenment (Age of Reason)",
-    "local": "Ο Διαφωτισμός (Αιώνας των Φώτων)"
-   },
-   "date": {
-    "start": 1688,
-    "end": 1789,
-    "precision": "era",
-    "display": "1688–1789"
-   },
-   "location": [
-    "Western Europe (especially England and France)"
-   ],
-   "actors": [
-    "Voltaire",
-    "Montesquieu",
-    "Rousseau",
-    "John Locke",
-    "Beccaria",
-    "Diderot"
-   ],
-   "summary_as_taught": "The 18th century is taught as the age of reason and liberty: critical thought puts every inherited value on trial, and against absolutism the philosophes raise the natural rights of man. Students meet the thinkers in their own words, through source sidebars — Voltaire begging men to remember they are brothers, Montesquieu dividing the three powers so that no monarch can both make tyrannical laws and enforce them, Rousseau giving the law to the general will of the people, Beccaria humanizing punishment, and others demanding the abolition of slavery. These ideas spread through salons, cafés, newspapers and the Encyclopédie, and the chapter credits them directly with the American Declaration of Independence, the US Constitution and the French Revolution.",
-   "quote": {
-    "text": "Δε μας έδωσες καρδιά για να μισούμε ο ένας τον άλλο και χέρια για να αλληλοσφαζόμαστε, θεέ όλων των όντων, όλης της οικουμένης και όλων των εποχών. Μακάρι οι άνθρωποι να μπορούσαν να θυμηθούν ότι είναι αδέλφια!",
-    "translation_en": "You did not give us hearts to hate one another, nor hands to slaughter one another, God of all beings, of all the world and of all ages. Would that men could remember they are brothers!",
-    "locator": "sidebar «Ανεκτικότητα», section 1α — from Voltaire's Essay on Tolerance (1763)"
-   },
-   "themes": [
-    "knowledge-quest",
-    "reform"
-   ],
-   "emphasis": 4,
-   "framing_notes": "The chapter teaches the Enlightenment largely through primary-source sidebars, with comprehension questions on each — students read Voltaire, Montesquieu and Rousseau directly. The Montesquieu excerpt retains his example that among 'the Turks', where all three powers are concentrated in the sultan, 'a horrific despotism prevails' — a resonant choice for pupils whose national story runs through Ottoman rule, and a divergence-watch point against the Turkish telling of the same era. The Greek graft is planted early: Rigas's preface to his Physics Anthology, hoping 'the fallen Greek nation may recover', appears as a sidebar inside the European narrative, preparing the Neo-Hellenic Enlightenment.",
-   "source": {
-    "title": "Ιστορία του Μεσαιωνικού και του Νεότερου Κόσμου 565-1815 (Β΄ Γενικού Λυκείου) — 7. Από τη συνθήκη της Βεστφαλίας (1648) έως το συνέδριο της Βιέννης (1815), μέρος Α΄: Διαφωτισμός, βιομηχανική επανάσταση, Αμερικανική και Γαλλική επανάσταση",
-    "publisher": "Υπουργείο Παιδείας, Έρευνας και Θρησκευμάτων / Ινστιτούτο Εκπαιδευτικής Πολιτικής",
-    "year": 2026,
-    "grade": "Β' Λυκείου",
-    "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2698/Istoria_B-Lykeiou_html-apli/",
-    "kind": "official-textbook"
-   },
-   "status": "verified"
-  },
-  {
-   "id": "gr-industrial-revolution-beginnings",
-   "country": "GR",
-   "subject": "national-history",
-   "title": {
-    "en": "The beginnings of the Industrial Revolution and economic liberalism",
-    "local": "Οι απαρχές της Βιομηχανικής Επανάστασης και ο οικονομικός φιλελευθερισμός"
-   },
-   "date": {
-    "start": 1750,
-    "end": 1800,
-    "precision": "era",
-    "display": "second half of the 18th century"
-   },
-   "location": [
-    "England",
-    "Western Europe"
-   ],
-   "actors": [
-    "James Watt",
-    "Adam Smith",
-    "the physiocrats (Quesnay, Gournay, Turgot)"
-   ],
-   "summary_as_taught": "In the same century the economy has its own revolution: accumulated trading capital, a population explosion and villagers streaming into the cities meet Watt's perfected steam engine, and production leaps — first in English textiles, for England, the greatest commercial and naval power in the world, leads the way. Beside the machines stands a new creed: against the old state-directed mercantilism, the physiocrats and Adam Smith teach that the law of supply and demand, not the state, should govern economic life. The book gives the new capitalist system a double face: growth, railways and steamships on one side; on the other, a one-sided division of wealth, the great social inequalities and conflicts of the 19th century, and a hunger for markets and raw materials that fed imperialism.",
-   "quote": {
-    "text": "laissez faire, laissez passer, αφήστε τους ανθρώπους να δρουν ελεύθεροι στην οικονομική ζωή, αφήστε τα αγαθά να διακινούνται ελεύθερα",
-    "translation_en": "Laissez faire, laissez passer — let people act freely in economic life, let goods move freely.",
-    "locator": "section 2β (Οι οικονομικές θεωρίες)"
-   },
-   "themes": [],
-   "emphasis": 3,
-   "framing_notes": "Economics is taught in step with ideas — the section moves from steam engines to Quesnay and Adam Smith without a seam, treating the Industrial Revolution as the economic expression of the Enlightenment's rationalism. Distinctively, the book refuses triumphalism: capitalism's social dead-ends, the one-sided distribution of wealth and the feeding of imperialism are named in the same breath as progress, and it notes that the Mediterranean countries — Greece implicitly among them — remained for a long time on the margin of developments. Aligned tellings exist in ET, JP and TR.",
-   "alignment": {
-    "global_key": "industrial-revolution"
-   },
-   "source": {
-    "title": "Ιστορία του Μεσαιωνικού και του Νεότερου Κόσμου 565-1815 (Β΄ Γενικού Λυκείου) — 7. Από τη συνθήκη της Βεστφαλίας (1648) έως το συνέδριο της Βιέννης (1815), μέρος Α΄: Διαφωτισμός, βιομηχανική επανάσταση, Αμερικανική και Γαλλική επανάσταση",
-    "publisher": "Υπουργείο Παιδείας, Έρευνας και Θρησκευμάτων / Ινστιτούτο Εκπαιδευτικής Πολιτικής",
-    "year": 2026,
-    "grade": "Β' Λυκείου",
-    "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2698/Istoria_B-Lykeiou_html-apli/",
-    "kind": "official-textbook"
-   },
-   "status": "verified"
-  },
-  {
-   "id": "gr-american-revolution",
-   "country": "GR",
-   "subject": "national-history",
-   "title": {
-    "en": "The American Revolution and the birth of a new nation",
-    "local": "Η Αμερικανική Επανάσταση και η γέννηση ενός νέου κράτους"
-   },
-   "date": {
-    "start": 1773,
-    "end": 1787,
-    "precision": "year",
-    "display": "1773–1787"
-   },
-   "location": [
-    "Thirteen North American colonies (Boston, Philadelphia, Yorktown)"
-   ],
-   "actors": [
-    "George Washington",
-    "Benjamin Franklin",
-    "Thomas Jefferson"
-   ],
-   "summary_as_taught": "England's thirteen colonies, taxed to pay for the mother country's wars and bound to trade with her alone, break away: tea into Boston harbour in 1773, and on 4 July 1776 the Declaration of Independence — which the book calls the first practical application of the political ideas of the Enlightenment. Reinforced by French and other European volunteers and led by Washington, the initially disorganized colonists prevail at Yorktown, and in 1783 England recognizes their independence. The Constitution of 1787 then establishes two institutions unknown until that time — federation and a republic without a king; the book stresses that not merely a new state was created but a new Nation, whose successful example set off revolutionary movements in Latin America and across Europe.",
-   "quote": {
-    "text": "Θεωρούμε ως αναμφισβήτητες τις παρακάτω αλήθειες: όλοι οι άνθρωποι γεννήθηκαν ίσοι και ο Δημιουργός τους προίκισε με ορισμένα αναπαλλοτρίωτα δικαιώματα.",
-    "translation_en": "We hold these truths to be self-evident: that all men are created equal, and that they are endowed by their Creator with certain unalienable rights.",
-    "locator": "sidebar «Απόσπασμα από τη Διακήρυξη της Ανεξαρτησίας», section 3γ"
-   },
-   "themes": [
-    "liberation",
-    "unification"
-   ],
-   "emphasis": 4,
-   "framing_notes": "Taught warmly and entirely as a prelude to liberty: the milestone that proved a revolution could succeed. The book dwells on the novelty of the constitutional design (federation, kingless republic) and on the birth of 'a new Nation' out of many peoples. A uniquely Greek touch closes the section: a discussion exercise asks students to compare Crèvecœur's portrait of 'the American, this new man' with Thucydides' portrait of the Athenians in Pericles' Funeral Oration — even 1776 is read through the classical mirror.",
-   "source": {
-    "title": "Ιστορία του Μεσαιωνικού και του Νεότερου Κόσμου 565-1815 (Β΄ Γενικού Λυκείου) — 7. Από τη συνθήκη της Βεστφαλίας (1648) έως το συνέδριο της Βιέννης (1815), μέρος Α΄: Διαφωτισμός, βιομηχανική επανάσταση, Αμερικανική και Γαλλική επανάσταση",
-    "publisher": "Υπουργείο Παιδείας, Έρευνας και Θρησκευμάτων / Ινστιτούτο Εκπαιδευτικής Πολιτικής",
-    "year": 2026,
-    "grade": "Β' Λυκείου",
-    "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2698/Istoria_B-Lykeiou_html-apli/",
-    "kind": "official-textbook"
-   },
-   "status": "verified"
-  },
-  {
-   "id": "gr-french-revolution-storming-bastille",
-   "country": "GR",
-   "subject": "national-history",
-   "title": {
-    "en": "The French Revolution: The Storming of the Bastille (1789)",
-    "local": "Η Γαλλική Επανάσταση: Η Άλωση της Βαστίλλης (1789)"
-   },
-   "date": {
-    "start": 1789,
-    "precision": "year",
-    "display": "1789"
-   },
-   "location": [
-    "Paris, France"
-   ],
-   "actors": [
-    "the people of Paris",
-    "the Third Estate",
-    "Louis XVI"
-   ],
-   "summary_as_taught": "France in 1789 is a kingdom of privileges: Clergy and Nobles hold everything, the Third Estate carries every burden, and after ruined harvests a loaf of bread devours 88% of a working family's income. When the Estates-General are summoned only to approve new taxes, the deputies of the Third Estate proclaim themselves a National Assembly and swear in the tennis court not to disperse until they have given France a constitution. On 14 July, with the cry 'Liberty, Equality, Fraternity', the people of Paris storm the Bastille, symbol of absolutist oppression; within weeks the privileges are abolished and the Declaration of the Rights of Man and of the Citizen lays down the principles of the new order. The chapter calls the Revolution indisputably the most important event in the history of revolutions.",
-   "quote": {
-    "text": "Άρθρο 1. Οι άνθρωποι γεννιούνται και παραμένουν ελεύθεροι και έχουν τα ίδια δικαιώματα, Οι κοινωνικές διακρίσεις μόνο στο κοινό συμφέρον μπορούν να βασίζονται.",
-    "translation_en": "Article 1. Men are born and remain free and equal in rights. Social distinctions may be founded only upon the common good.",
-    "locator": "sidebar «Άρθρα της Διακήρυξης» (Declaration of the Rights of Man and of the Citizen), section 4β"
-   },
-   "themes": [
-    "reform",
-    "common-life"
-   ],
-   "emphasis": 5,
-   "framing_notes": "The chapter states flatly that the French Revolution is 'indisputably the most important event in the history of revolutions' and gives it more space than any other topic in the unit. The masses are the protagonists — the storming crowd, the armed women marching on Versailles, Marat's warning that the people 'will break the chains of wealth' — and the closing balance sheet is glowing: the concept of the citizen as a responsible individual returns 'for the first time since Greek antiquity', a line of continuity that speaks directly to the Greek reader. The republic, the Terror and Robespierre's fall are narrated, but the Terror is framed as 'excesses' within an overwhelmingly positive assessment. Aligned tellings exist in TR, JP and ET.",
-   "alignment": {
-    "global_key": "french-revolution"
-   },
-   "source": {
-    "title": "Ιστορία του Μεσαιωνικού και του Νεότερου Κόσμου 565-1815 (Β΄ Γενικού Λυκείου) — 7. Από τη συνθήκη της Βεστφαλίας (1648) έως το συνέδριο της Βιέννης (1815), μέρος Α΄: Διαφωτισμός, βιομηχανική επανάσταση, Αμερικανική και Γαλλική επανάσταση",
-    "publisher": "Υπουργείο Παιδείας, Έρευνας και Θρησκευμάτων / Ινστιτούτο Εκπαιδευτικής Πολιτικής",
-    "year": 2026,
-    "grade": "Β' Λυκείου",
-    "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2698/Istoria_B-Lykeiou_html-apli/",
-    "kind": "official-textbook"
-   },
-   "status": "verified"
-  },
-  {
-   "id": "gr-napoleonic-wars-congress-vienna",
-   "country": "GR",
-   "subject": "national-history",
-   "title": {
-    "en": "The Napoleonic Era and the Congress of Vienna (1815)",
-    "local": "Η Εποχή του Ναπολέοντα και το Συνέδριο της Βιέννης (1815)"
-   },
-   "date": {
-    "start": 1799,
-    "end": 1815,
-    "precision": "year",
-    "display": "1799–1815"
-   },
-   "location": [
-    "Europe (France, Italy, Egypt, Russia, Waterloo, Vienna)",
-    "Ionian Islands"
-   ],
-   "actors": [
-    "Napoleon Bonaparte",
-    "the European powers"
-   ],
-   "summary_as_taught": "From First Consul to Emperor, Napoleon masters Europe from Italy to Spain, until the Russian campaign of 1812 begins the end; defeated at Leipzig (1813) and finally at Waterloo (1815), he dies in exile on Saint Helena, while the Congress of Vienna restores the old absolutist order under the principles of legitimacy and the balance of power. Yet the book insists the courts of Europe laboured in vain, for Napoleon's national armies had already sown the ideas of national independence and political liberty across the continent. For the enslaved Greeks the drama is personal: when the French take the Ionian Islands (1797) the people welcome them with unprecedented enthusiasm, and Rigas and Korais alike look to Napoleon as the awaited liberator — but after 1802 he poses instead as protector of the Ottoman Empire, the hopes in foreign aid evaporate once more, and the conviction ripens that the Greeks must win their freedom by their own strength.",
-   "quote": {
-    "text": "Η Γαλλική επανάστασις και ο Ναπολέων έκαμε, κατά την γνώμην μου, να ανοίξουν τα μάτια του κόσμου. Πρωτήτερα τα έθνη δεν εγνωρίζοντο, τους βασιλείς τους ενόμιζον ως θεούς της γής, και ό,τι και αν έκαμναν, το έλεγαν καλά καμωμένο.",
-    "translation_en": "The French Revolution and Napoleon, in my opinion, opened the eyes of the world. Before, the nations did not know one another; men thought of kings as gods upon the earth, and whatever they did, they called it well done.",
-    "locator": "sidebar «Ο Θ. Κολοκοτρώνης για τη Γαλλική Επανάσταση και το Ναπολέοντα», section 4η — Kolokotronis, Memoirs"
-   },
-   "themes": [
-    "liberation"
-   ],
-   "emphasis": 4,
-   "framing_notes": "Napoleon is handled ambivalently — the general who spread the Revolution's ideas across Europe and the ruler who declared the Revolution over; the heroic portrait crossing the Alps sits beside the caricature 'The Congress dances'. What is unique is the Greek subplot: the Ionian islanders' enthusiasm in 1797, Rigas's and Korais's hopes in the French liberator, the disillusion after Amiens (1802), and the chapter's conclusion that the Greeks now understood they must rely on their own forces — the psychological doorstep of 1821. A sidebar hands the final verdict to Kolokotronis, the fighter of 1821 himself.",
-   "alignment": {
-    "global_key": "french-revolution"
-   },
-   "source": {
-    "title": "Ιστορία του Μεσαιωνικού και του Νεότερου Κόσμου 565-1815 (Β΄ Γενικού Λυκείου) — 7. Από τη συνθήκη της Βεστφαλίας (1648) έως το συνέδριο της Βιέννης (1815), μέρος Α΄: Διαφωτισμός, βιομηχανική επανάσταση, Αμερικανική και Γαλλική επανάσταση",
-    "publisher": "Υπουργείο Παιδείας, Έρευνας και Θρησκευμάτων / Ινστιτούτο Εκπαιδευτικής Πολιτικής",
-    "year": 2026,
-    "grade": "Β' Λυκείου",
-    "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2698/Istoria_B-Lykeiou_html-apli/",
-    "kind": "official-textbook"
-   },
-   "status": "verified"
-  },
-  {
-   "id": "gr-neohellenic-enlightenment",
-   "country": "GR",
-   "subject": "national-history",
-   "title": {
-    "en": "The Neo-Hellenic Enlightenment and Rigas Velestinlis",
-    "local": "Ο Νεοελληνικός Διαφωτισμός και ο Ρήγας Βελεστινλής"
-   },
-   "date": {
-    "start": 1750,
-    "end": 1821,
-    "precision": "era",
-    "display": "1750–1821"
-   },
-   "location": [
-    "Greek lands under Ottoman rule",
-    "Greek communities abroad (Vienna, Trieste, the Danubian principalities)"
-   ],
-   "actors": [
-    "Rigas Velestinlis (Feraios)",
-    "Adamantios Korais",
-    "Eugenios Voulgaris",
-    "Iosipos Moisiodax",
-    "the Anonymous author of the Elliniki Nomarchia"
-   ],
-   "summary_as_taught": "Through the Greek communities abroad, the Enlightenment reaches the enslaved Greek world and becomes, between 1750 and 1821, a movement of its own: schools are founded, books printed, the sciences studied, all with the declared aim of enlightening the subjugated Greeks so that they may claim their liberation. Rigas Velestinlis translates and writes to make his countrymen sharers of Western thought, prints the great Charta of Greece and the New Political Constitution with its famous Thourios, and envisions a common uprising of all the Balkan peoples — until the Austrian authorities arrest him in Trieste and hand him to the Ottomans, who execute him in Belgrade on 24 June 1798. Adamantios Korais, rejecting revolutionary excesses, follows the 'middle road': metakenosis, pouring back into Greece the learning Western Europe had itself received from classical antiquity. Despite sharp quarrels with conservative circles, the chapter concludes that this ferment matured the idea of a national liberation that would rest on Greek forces alone.",
-   "quote": {
-    "text": "Έως πότε, ω Έλληνες, να πλανώμεθα τόσον αστοχάστως; Διατί να μην στρέψωμεν και μίαν φοράν τους οφθαλμούς μας εις τα απελθόντα, δια να καταλάβωμεν ευκολώτερα τα μέλλοντα;",
-    "translation_en": "How long, O Greeks, shall we wander so thoughtlessly? Why do we not turn our eyes, for once, to what has passed, so as to understand more easily what is to come?",
-    "locator": "sidebar «Έως πότε, ώ Έλληνες, να πλανώμεθα;», section 1δ — from the Elliniki Nomarchia, by an anonymous Greek"
-   },
-   "themes": [
-    "liberation",
-    "knowledge-quest"
-   ],
-   "emphasis": 4,
-   "framing_notes": "This is where the chapter comes home: the European ideas of section 1 are shown taking root among the 'enslaved Greeks', with liberation as the explicit purpose of enlightenment. Rigas's execution is reported factually, without martyr rhetoric — the emotional weight is carried instead by his pan-Balkan vision and by the anonymous Nomarchia's cry against waiting for foreign saviours, which foreshadows the self-reliance lesson of the Napoleon section. The book keeps the ideological spectrum honest: Korais's moderate 'middle road' and the conservative rejoinder of Athanasios Parios are both named before the conclusion that the ferment matured the idea of self-reliant national liberation.",
-   "source": {
-    "title": "Ιστορία του Μεσαιωνικού και του Νεότερου Κόσμου 565-1815 (Β΄ Γενικού Λυκείου) — 7. Από τη συνθήκη της Βεστφαλίας (1648) έως το συνέδριο της Βιέννης (1815), μέρος Α΄: Διαφωτισμός, βιομηχανική επανάσταση, Αμερικανική και Γαλλική επανάσταση",
-    "publisher": "Υπουργείο Παιδείας, Έρευνας και Θρησκευμάτων / Ινστιτούτο Εκπαιδευτικής Πολιτικής",
-    "year": 2026,
-    "grade": "Β' Λυκείου",
-    "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2698/Istoria_B-Lykeiou_html-apli/",
-    "kind": "official-textbook"
-   },
-   "status": "verified"
-  }
- ]
+  "_note": "Ιστορία του Μεσαιωνικού και του Νεότερου Κόσμου 565-1815 (Β΄ Λυκείου), kef. 7 μέρος Α΄ — Διαφωτισμός, βιομηχανική επανάσταση, Αμερικανική και Γαλλική επανάσταση; drafted by deepseek/deepseek-v4-flash, audited by Claude",
+  "events": [
+    {
+      "id": "gr-enlightenment",
+      "country": "GR",
+      "subject": "national-history",
+      "title": {
+        "en": "The Enlightenment (Age of Reason)",
+        "local": "Ο Διαφωτισμός (Αιώνας των Φώτων)"
+      },
+      "date": {
+        "start": 1688,
+        "end": 1789,
+        "precision": "era",
+        "display": "1688–1789"
+      },
+      "location": [
+        "Western Europe (especially England and France)"
+      ],
+      "actors": [
+        "Voltaire",
+        "Montesquieu",
+        "Rousseau",
+        "John Locke",
+        "Beccaria",
+        "Diderot"
+      ],
+      "summary_as_taught": "The 18th century is taught as the age of reason and liberty: critical thought puts every inherited value on trial, and against absolutism the philosophes raise the natural rights of man. Students meet the thinkers in their own words, through source sidebars — Voltaire begging men to remember they are brothers, Montesquieu dividing the three powers so that no monarch can both make tyrannical laws and enforce them, Rousseau giving the law to the general will of the people, Beccaria humanizing punishment, and others demanding the abolition of slavery. These ideas spread through salons, cafés, newspapers and the Encyclopédie, and the chapter credits them directly with the American Declaration of Independence, the US Constitution and the French Revolution.",
+      "quote": {
+        "text": "Δε μας έδωσες καρδιά για να μισούμε ο ένας τον άλλο και χέρια για να αλληλοσφαζόμαστε, θεέ όλων των όντων, όλης της οικουμένης και όλων των εποχών. Μακάρι οι άνθρωποι να μπορούσαν να θυμηθούν ότι είναι αδέλφια!",
+        "translation_en": "You did not give us hearts to hate one another, nor hands to slaughter one another, God of all beings, of all the world and of all ages. Would that men could remember they are brothers!",
+        "locator": "sidebar «Ανεκτικότητα», section 1α — from Voltaire's Essay on Tolerance (1763)"
+      },
+      "themes": [
+        "knowledge-quest",
+        "reform"
+      ],
+      "emphasis": 4,
+      "framing_notes": "The chapter teaches the Enlightenment largely through primary-source sidebars, with comprehension questions on each — students read Voltaire, Montesquieu and Rousseau directly. The Montesquieu excerpt retains his example that among 'the Turks', where all three powers are concentrated in the sultan, 'a horrific despotism prevails' — a resonant choice for pupils whose national story runs through Ottoman rule, and a divergence-watch point against the Turkish telling of the same era. The Greek graft is planted early: Rigas's preface to his Physics Anthology, hoping 'the fallen Greek nation may recover', appears as a sidebar inside the European narrative, preparing the Neo-Hellenic Enlightenment.",
+      "source": {
+        "title": "Ιστορία του Μεσαιωνικού και του Νεότερου Κόσμου 565-1815 (Β΄ Γενικού Λυκείου) — 7. Από τη συνθήκη της Βεστφαλίας (1648) έως το συνέδριο της Βιέννης (1815), μέρος Α΄: Διαφωτισμός, βιομηχανική επανάσταση, Αμερικανική και Γαλλική επανάσταση",
+        "publisher": "Υπουργείο Παιδείας, Έρευνας και Θρησκευμάτων / Ινστιτούτο Εκπαιδευτικής Πολιτικής",
+        "year": 2026,
+        "grade": "Β' Λυκείου",
+        "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2698/Istoria_B-Lykeiou_html-apli/",
+        "kind": "official-textbook"
+      },
+      "status": "verified",
+      "alignment": {
+        "global_key": "enlightenment"
+      }
+    },
+    {
+      "id": "gr-industrial-revolution-beginnings",
+      "country": "GR",
+      "subject": "national-history",
+      "title": {
+        "en": "The beginnings of the Industrial Revolution and economic liberalism",
+        "local": "Οι απαρχές της Βιομηχανικής Επανάστασης και ο οικονομικός φιλελευθερισμός"
+      },
+      "date": {
+        "start": 1750,
+        "end": 1800,
+        "precision": "era",
+        "display": "second half of the 18th century"
+      },
+      "location": [
+        "England",
+        "Western Europe"
+      ],
+      "actors": [
+        "James Watt",
+        "Adam Smith",
+        "the physiocrats (Quesnay, Gournay, Turgot)"
+      ],
+      "summary_as_taught": "In the same century the economy has its own revolution: accumulated trading capital, a population explosion and villagers streaming into the cities meet Watt's perfected steam engine, and production leaps — first in English textiles, for England, the greatest commercial and naval power in the world, leads the way. Beside the machines stands a new creed: against the old state-directed mercantilism, the physiocrats and Adam Smith teach that the law of supply and demand, not the state, should govern economic life. The book gives the new capitalist system a double face: growth, railways and steamships on one side; on the other, a one-sided division of wealth, the great social inequalities and conflicts of the 19th century, and a hunger for markets and raw materials that fed imperialism.",
+      "quote": {
+        "text": "laissez faire, laissez passer, αφήστε τους ανθρώπους να δρουν ελεύθεροι στην οικονομική ζωή, αφήστε τα αγαθά να διακινούνται ελεύθερα",
+        "translation_en": "Laissez faire, laissez passer — let people act freely in economic life, let goods move freely.",
+        "locator": "section 2β (Οι οικονομικές θεωρίες)"
+      },
+      "themes": [],
+      "emphasis": 3,
+      "framing_notes": "Economics is taught in step with ideas — the section moves from steam engines to Quesnay and Adam Smith without a seam, treating the Industrial Revolution as the economic expression of the Enlightenment's rationalism. Distinctively, the book refuses triumphalism: capitalism's social dead-ends, the one-sided distribution of wealth and the feeding of imperialism are named in the same breath as progress, and it notes that the Mediterranean countries — Greece implicitly among them — remained for a long time on the margin of developments. Aligned tellings exist in ET, JP and TR.",
+      "alignment": {
+        "global_key": "industrial-revolution"
+      },
+      "source": {
+        "title": "Ιστορία του Μεσαιωνικού και του Νεότερου Κόσμου 565-1815 (Β΄ Γενικού Λυκείου) — 7. Από τη συνθήκη της Βεστφαλίας (1648) έως το συνέδριο της Βιέννης (1815), μέρος Α΄: Διαφωτισμός, βιομηχανική επανάσταση, Αμερικανική και Γαλλική επανάσταση",
+        "publisher": "Υπουργείο Παιδείας, Έρευνας και Θρησκευμάτων / Ινστιτούτο Εκπαιδευτικής Πολιτικής",
+        "year": 2026,
+        "grade": "Β' Λυκείου",
+        "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2698/Istoria_B-Lykeiou_html-apli/",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "gr-american-revolution",
+      "country": "GR",
+      "subject": "national-history",
+      "title": {
+        "en": "The American Revolution and the birth of a new nation",
+        "local": "Η Αμερικανική Επανάσταση και η γέννηση ενός νέου κράτους"
+      },
+      "date": {
+        "start": 1773,
+        "end": 1787,
+        "precision": "year",
+        "display": "1773–1787"
+      },
+      "location": [
+        "Thirteen North American colonies (Boston, Philadelphia, Yorktown)"
+      ],
+      "actors": [
+        "George Washington",
+        "Benjamin Franklin",
+        "Thomas Jefferson"
+      ],
+      "summary_as_taught": "England's thirteen colonies, taxed to pay for the mother country's wars and bound to trade with her alone, break away: tea into Boston harbour in 1773, and on 4 July 1776 the Declaration of Independence — which the book calls the first practical application of the political ideas of the Enlightenment. Reinforced by French and other European volunteers and led by Washington, the initially disorganized colonists prevail at Yorktown, and in 1783 England recognizes their independence. The Constitution of 1787 then establishes two institutions unknown until that time — federation and a republic without a king; the book stresses that not merely a new state was created but a new Nation, whose successful example set off revolutionary movements in Latin America and across Europe.",
+      "quote": {
+        "text": "Θεωρούμε ως αναμφισβήτητες τις παρακάτω αλήθειες: όλοι οι άνθρωποι γεννήθηκαν ίσοι και ο Δημιουργός τους προίκισε με ορισμένα αναπαλλοτρίωτα δικαιώματα.",
+        "translation_en": "We hold these truths to be self-evident: that all men are created equal, and that they are endowed by their Creator with certain unalienable rights.",
+        "locator": "sidebar «Απόσπασμα από τη Διακήρυξη της Ανεξαρτησίας», section 3γ"
+      },
+      "themes": [
+        "liberation",
+        "unification"
+      ],
+      "emphasis": 4,
+      "framing_notes": "Taught warmly and entirely as a prelude to liberty: the milestone that proved a revolution could succeed. The book dwells on the novelty of the constitutional design (federation, kingless republic) and on the birth of 'a new Nation' out of many peoples. A uniquely Greek touch closes the section: a discussion exercise asks students to compare Crèvecœur's portrait of 'the American, this new man' with Thucydides' portrait of the Athenians in Pericles' Funeral Oration — even 1776 is read through the classical mirror.",
+      "source": {
+        "title": "Ιστορία του Μεσαιωνικού και του Νεότερου Κόσμου 565-1815 (Β΄ Γενικού Λυκείου) — 7. Από τη συνθήκη της Βεστφαλίας (1648) έως το συνέδριο της Βιέννης (1815), μέρος Α΄: Διαφωτισμός, βιομηχανική επανάσταση, Αμερικανική και Γαλλική επανάσταση",
+        "publisher": "Υπουργείο Παιδείας, Έρευνας και Θρησκευμάτων / Ινστιτούτο Εκπαιδευτικής Πολιτικής",
+        "year": 2026,
+        "grade": "Β' Λυκείου",
+        "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2698/Istoria_B-Lykeiou_html-apli/",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "gr-french-revolution-storming-bastille",
+      "country": "GR",
+      "subject": "national-history",
+      "title": {
+        "en": "The French Revolution: The Storming of the Bastille (1789)",
+        "local": "Η Γαλλική Επανάσταση: Η Άλωση της Βαστίλλης (1789)"
+      },
+      "date": {
+        "start": 1789,
+        "precision": "year",
+        "display": "1789"
+      },
+      "location": [
+        "Paris, France"
+      ],
+      "actors": [
+        "the people of Paris",
+        "the Third Estate",
+        "Louis XVI"
+      ],
+      "summary_as_taught": "France in 1789 is a kingdom of privileges: Clergy and Nobles hold everything, the Third Estate carries every burden, and after ruined harvests a loaf of bread devours 88% of a working family's income. When the Estates-General are summoned only to approve new taxes, the deputies of the Third Estate proclaim themselves a National Assembly and swear in the tennis court not to disperse until they have given France a constitution. On 14 July, with the cry 'Liberty, Equality, Fraternity', the people of Paris storm the Bastille, symbol of absolutist oppression; within weeks the privileges are abolished and the Declaration of the Rights of Man and of the Citizen lays down the principles of the new order. The chapter calls the Revolution indisputably the most important event in the history of revolutions.",
+      "quote": {
+        "text": "Άρθρο 1. Οι άνθρωποι γεννιούνται και παραμένουν ελεύθεροι και έχουν τα ίδια δικαιώματα, Οι κοινωνικές διακρίσεις μόνο στο κοινό συμφέρον μπορούν να βασίζονται.",
+        "translation_en": "Article 1. Men are born and remain free and equal in rights. Social distinctions may be founded only upon the common good.",
+        "locator": "sidebar «Άρθρα της Διακήρυξης» (Declaration of the Rights of Man and of the Citizen), section 4β"
+      },
+      "themes": [
+        "reform",
+        "common-life"
+      ],
+      "emphasis": 5,
+      "framing_notes": "The chapter states flatly that the French Revolution is 'indisputably the most important event in the history of revolutions' and gives it more space than any other topic in the unit. The masses are the protagonists — the storming crowd, the armed women marching on Versailles, Marat's warning that the people 'will break the chains of wealth' — and the closing balance sheet is glowing: the concept of the citizen as a responsible individual returns 'for the first time since Greek antiquity', a line of continuity that speaks directly to the Greek reader. The republic, the Terror and Robespierre's fall are narrated, but the Terror is framed as 'excesses' within an overwhelmingly positive assessment. Aligned tellings exist in TR, JP and ET.",
+      "alignment": {
+        "global_key": "french-revolution"
+      },
+      "source": {
+        "title": "Ιστορία του Μεσαιωνικού και του Νεότερου Κόσμου 565-1815 (Β΄ Γενικού Λυκείου) — 7. Από τη συνθήκη της Βεστφαλίας (1648) έως το συνέδριο της Βιέννης (1815), μέρος Α΄: Διαφωτισμός, βιομηχανική επανάσταση, Αμερικανική και Γαλλική επανάσταση",
+        "publisher": "Υπουργείο Παιδείας, Έρευνας και Θρησκευμάτων / Ινστιτούτο Εκπαιδευτικής Πολιτικής",
+        "year": 2026,
+        "grade": "Β' Λυκείου",
+        "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2698/Istoria_B-Lykeiou_html-apli/",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "gr-napoleonic-wars-congress-vienna",
+      "country": "GR",
+      "subject": "national-history",
+      "title": {
+        "en": "The Napoleonic Era and the Congress of Vienna (1815)",
+        "local": "Η Εποχή του Ναπολέοντα και το Συνέδριο της Βιέννης (1815)"
+      },
+      "date": {
+        "start": 1799,
+        "end": 1815,
+        "precision": "year",
+        "display": "1799–1815"
+      },
+      "location": [
+        "Europe (France, Italy, Egypt, Russia, Waterloo, Vienna)",
+        "Ionian Islands"
+      ],
+      "actors": [
+        "Napoleon Bonaparte",
+        "the European powers"
+      ],
+      "summary_as_taught": "From First Consul to Emperor, Napoleon masters Europe from Italy to Spain, until the Russian campaign of 1812 begins the end; defeated at Leipzig (1813) and finally at Waterloo (1815), he dies in exile on Saint Helena, while the Congress of Vienna restores the old absolutist order under the principles of legitimacy and the balance of power. Yet the book insists the courts of Europe laboured in vain, for Napoleon's national armies had already sown the ideas of national independence and political liberty across the continent. For the enslaved Greeks the drama is personal: when the French take the Ionian Islands (1797) the people welcome them with unprecedented enthusiasm, and Rigas and Korais alike look to Napoleon as the awaited liberator — but after 1802 he poses instead as protector of the Ottoman Empire, the hopes in foreign aid evaporate once more, and the conviction ripens that the Greeks must win their freedom by their own strength.",
+      "quote": {
+        "text": "Η Γαλλική επανάστασις και ο Ναπολέων έκαμε, κατά την γνώμην μου, να ανοίξουν τα μάτια του κόσμου. Πρωτήτερα τα έθνη δεν εγνωρίζοντο, τους βασιλείς τους ενόμιζον ως θεούς της γής, και ό,τι και αν έκαμναν, το έλεγαν καλά καμωμένο.",
+        "translation_en": "The French Revolution and Napoleon, in my opinion, opened the eyes of the world. Before, the nations did not know one another; men thought of kings as gods upon the earth, and whatever they did, they called it well done.",
+        "locator": "sidebar «Ο Θ. Κολοκοτρώνης για τη Γαλλική Επανάσταση και το Ναπολέοντα», section 4η — Kolokotronis, Memoirs"
+      },
+      "themes": [
+        "liberation"
+      ],
+      "emphasis": 4,
+      "framing_notes": "Napoleon is handled ambivalently — the general who spread the Revolution's ideas across Europe and the ruler who declared the Revolution over; the heroic portrait crossing the Alps sits beside the caricature 'The Congress dances'. What is unique is the Greek subplot: the Ionian islanders' enthusiasm in 1797, Rigas's and Korais's hopes in the French liberator, the disillusion after Amiens (1802), and the chapter's conclusion that the Greeks now understood they must rely on their own forces — the psychological doorstep of 1821. A sidebar hands the final verdict to Kolokotronis, the fighter of 1821 himself.",
+      "alignment": {
+        "global_key": "french-revolution"
+      },
+      "source": {
+        "title": "Ιστορία του Μεσαιωνικού και του Νεότερου Κόσμου 565-1815 (Β΄ Γενικού Λυκείου) — 7. Από τη συνθήκη της Βεστφαλίας (1648) έως το συνέδριο της Βιέννης (1815), μέρος Α΄: Διαφωτισμός, βιομηχανική επανάσταση, Αμερικανική και Γαλλική επανάσταση",
+        "publisher": "Υπουργείο Παιδείας, Έρευνας και Θρησκευμάτων / Ινστιτούτο Εκπαιδευτικής Πολιτικής",
+        "year": 2026,
+        "grade": "Β' Λυκείου",
+        "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2698/Istoria_B-Lykeiou_html-apli/",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "gr-neohellenic-enlightenment",
+      "country": "GR",
+      "subject": "national-history",
+      "title": {
+        "en": "The Neo-Hellenic Enlightenment and Rigas Velestinlis",
+        "local": "Ο Νεοελληνικός Διαφωτισμός και ο Ρήγας Βελεστινλής"
+      },
+      "date": {
+        "start": 1750,
+        "end": 1821,
+        "precision": "era",
+        "display": "1750–1821"
+      },
+      "location": [
+        "Greek lands under Ottoman rule",
+        "Greek communities abroad (Vienna, Trieste, the Danubian principalities)"
+      ],
+      "actors": [
+        "Rigas Velestinlis (Feraios)",
+        "Adamantios Korais",
+        "Eugenios Voulgaris",
+        "Iosipos Moisiodax",
+        "the Anonymous author of the Elliniki Nomarchia"
+      ],
+      "summary_as_taught": "Through the Greek communities abroad, the Enlightenment reaches the enslaved Greek world and becomes, between 1750 and 1821, a movement of its own: schools are founded, books printed, the sciences studied, all with the declared aim of enlightening the subjugated Greeks so that they may claim their liberation. Rigas Velestinlis translates and writes to make his countrymen sharers of Western thought, prints the great Charta of Greece and the New Political Constitution with its famous Thourios, and envisions a common uprising of all the Balkan peoples — until the Austrian authorities arrest him in Trieste and hand him to the Ottomans, who execute him in Belgrade on 24 June 1798. Adamantios Korais, rejecting revolutionary excesses, follows the 'middle road': metakenosis, pouring back into Greece the learning Western Europe had itself received from classical antiquity. Despite sharp quarrels with conservative circles, the chapter concludes that this ferment matured the idea of a national liberation that would rest on Greek forces alone.",
+      "quote": {
+        "text": "Έως πότε, ω Έλληνες, να πλανώμεθα τόσον αστοχάστως; Διατί να μην στρέψωμεν και μίαν φοράν τους οφθαλμούς μας εις τα απελθόντα, δια να καταλάβωμεν ευκολώτερα τα μέλλοντα;",
+        "translation_en": "How long, O Greeks, shall we wander so thoughtlessly? Why do we not turn our eyes, for once, to what has passed, so as to understand more easily what is to come?",
+        "locator": "sidebar «Έως πότε, ώ Έλληνες, να πλανώμεθα;», section 1δ — from the Elliniki Nomarchia, by an anonymous Greek"
+      },
+      "themes": [
+        "liberation",
+        "knowledge-quest"
+      ],
+      "emphasis": 4,
+      "framing_notes": "This is where the chapter comes home: the European ideas of section 1 are shown taking root among the 'enslaved Greeks', with liberation as the explicit purpose of enlightenment. Rigas's execution is reported factually, without martyr rhetoric — the emotional weight is carried instead by his pan-Balkan vision and by the anonymous Nomarchia's cry against waiting for foreign saviours, which foreshadows the self-reliance lesson of the Napoleon section. The book keeps the ideological spectrum honest: Korais's moderate 'middle road' and the conservative rejoinder of Athanasios Parios are both named before the conclusion that the ferment matured the idea of self-reliant national liberation.",
+      "source": {
+        "title": "Ιστορία του Μεσαιωνικού και του Νεότερου Κόσμου 565-1815 (Β΄ Γενικού Λυκείου) — 7. Από τη συνθήκη της Βεστφαλίας (1648) έως το συνέδριο της Βιέννης (1815), μέρος Α΄: Διαφωτισμός, βιομηχανική επανάσταση, Αμερικανική και Γαλλική επανάσταση",
+        "publisher": "Υπουργείο Παιδείας, Έρευνας και Θρησκευμάτων / Ινστιτούτο Εκπαιδευτικής Πολιτικής",
+        "year": 2026,
+        "grade": "Β' Λυκείου",
+        "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2698/Istoria_B-Lykeiou_html-apli/",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    }
+  ]
 }

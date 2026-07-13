@@ -117,7 +117,7 @@ def quote_in_text(quote, text):
     if _norm(quote) in nt:
         return True
     # split on omission markers AND on " / " (poetry hemistich/verse-line separator)
-    segs = [s for s in re.split(r"\[\s*(?:\.\.\.|…)\s*\]|…|\.\.\.|\s/+\s", quote) if len(_tokens(s)) >= 3]
+    segs = [s for s in re.split(r"\[\s*(?:\.\.\.|…)\s*\]|…|\.\.\.|\.\s+\.\s+\.(?:\s*\.)?|\s/+\s", quote) if len(_tokens(s)) >= 3]
     if not segs:
         return False
     return all(_segment_match(s, nt) for s in segs)

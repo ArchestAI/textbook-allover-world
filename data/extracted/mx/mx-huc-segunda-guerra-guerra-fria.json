@@ -1,402 +1,407 @@
 {
- "_note": "Historia Universal Contemporánea (Telebachillerato Comunitario, SEP), unit 'Analizas la crisis económica de 1929 y la trascendencia de la Segunda Guerra Mundial (II) / Explicas el proceso de desarrollo histórico de la Guerra Fría'; drafted by deepseek/deepseek-v4-flash, semantically audited and expanded by Claude (Tier-3).",
- "events": [
-  {
-   "id": "mx-atomic-bombs",
-   "country": "MX",
-   "subject": "world-history",
-   "title": {
-    "en": "The atomic bombs on Hiroshima and Nagasaki and the end of the war",
-    "local": "Las bombas atómicas sobre Hiroshima y Nagasaki y el fin de la guerra"
-   },
-   "date": {
-    "start": 1945,
-    "end": 1945,
-    "precision": "day",
-    "display": "6 y 9 de agosto – 2 de septiembre de 1945"
-   },
-   "location": [
-    "Hiroshima, Japan",
-    "Nagasaki, Japan"
-   ],
-   "actors": [
-    "United States",
-    "Japan",
-    "Robert Oppenheimer (in a 'Sabías que' box)"
-   ],
-   "summary_as_taught": "On August 6, 1945 the United States dropped the atomic bomb on Hiroshima — 90,000 dead, more than 40,000 wounded, everything burned in seconds — and a second bomb fell on Nagasaki, where the devastation was never exactly known but incredulity gave way to rage and despair. Japan surrendered officially on September 2, 1945; the implications of nuclear energy, the book notes, were beginning 'un proceso de gran complejidad'. The unit then counts the whole war's cost: a table of each nation's dead adding up to 57 million — six million of them European Jews — countless maimed, orphans and widows, and the open question of how much the human mind can bear after such a tragedy. Everything had to begin again almost from zero.",
-   "quote": {
-    "text": "El 6 de agosto de 1945, Estados Unidos lanzó la bomba atómica sobre Hiroshima, provocando la muerte de 90 mil personas e hiriendo a más de 40 mil. Todo ardió en segundos.",
-    "translation_en": "On August 6, 1945, the United States dropped the atomic bomb on Hiroshima, causing the death of 90 thousand people and wounding more than 40 thousand. Everything burned in seconds.",
-    "locator": "sección 'Rendición de las fuerzas del Eje y los tratados de paz'"
-   },
-   "themes": [
-    "never-again"
-   ],
-   "emphasis": 4,
-   "framing_notes": "The bombing is narrated at the victims' scale ('Todo ardió en segundos', Japanese rage and despair) with no discussion of the decision to drop it — Truman is never named here, and the Manhattan Project appears only in a 'Sabías que' technology box alongside Enigma and radar. Unusual: the war's end is taught not as victory but as accounting — the casualty table country by country, bread-ration cards, refugees, and rhetorical questions about human suffering. Yalta, Nuremberg and the four-sector division of Germany follow immediately as the seeds of the coming bipolar order.",
-   "alignment": {
-    "global_key": "atomic-bombings",
-    "wikidata": "Q488",
-    "also": [
-     "wwii"
-    ]
-   },
-   "source": {
-    "title": "Historia Universal Contemporánea (Telebachillerato Comunitario, SEP) — Analizas la crisis económica de 1929 y la trascendencia de la Segunda Guerra Mundial (II) / Explicas el proceso de desarrollo histórico de la Guerra Fría",
-    "publisher": "SEP",
-    "year": 2021,
-    "grade": "Telebachillerato",
-    "url": "https://libros.conaliteg.gob.mx/TB6HA.htm",
-    "kind": "official-textbook"
-   },
-   "status": "verified"
-  },
-  {
-   "id": "mx-un-bretton-woods",
-   "country": "MX",
-   "subject": "world-history",
-   "title": {
-    "en": "The United Nations and the international financial organizations",
-    "local": "La ONU y los organismos financieros internacionales"
-   },
-   "date": {
-    "start": 1944,
-    "end": 1949,
-    "precision": "year",
-    "display": "1944–1949"
-   },
-   "location": [
-    "New York, United States",
-    "Bretton Woods, United States"
-   ],
-   "actors": [
-    "Franklin D. Roosevelt",
-    "the 51 founding countries of the UN",
-    "IMF, World Bank, GATT, OAS"
-   ],
-   "summary_as_taught": "Out of anguished questions — how to achieve a permanent peace, how to balance the powers without new wars or nuclear disasters — the United Nations was founded under Roosevelt's tutelage, its charter signed by 51 countries in October 1945, and its 1948 Declaration of Human Rights renewed the principles proclaimed after the French Revolution. At Bretton Woods (1944) the IMF and World Bank were created to stabilize currencies and finance development, and the GATT (1948) to lower tariffs. But the unit teaches where the power settled: the IMF decided whether a country could devalue its currency, the World Bank's recommendations determined what it could spend on education and health, and needy countries sank ever deeper into debt, forced to cheapen their natural resources to pay. The benefits, the book concludes, went to the countries that controlled the organizations' policies.",
-   "quote": {
-    "text": "En lo básico, los organismos creados para regular los mercados, financiar el desarrollo y otorgar créditos a los países en vías de desarrollo tuvieron como fin activar la economía, pero los beneficios fueron mayores para los países que controlaban las políticas de los organismos financieros internacionales.",
-    "translation_en": "Fundamentally, the organizations created to regulate markets, finance development and grant credit to developing countries were meant to activate the economy, but the benefits were greater for the countries that controlled the policies of the international financial organizations.",
-    "locator": "sección 'Los organismos internacionales'"
-   },
-   "themes": [
-    "one-earth",
-    "critical-eye"
-   ],
-   "emphasis": 4,
-   "framing_notes": "The UN is taught with hope — the opening questions about permanent peace, the Human Rights Declaration, an activity asking students to survey gender equality in their own community for the UN's 2030 goals — while the financial institutions receive a detailed structural critique written from the debtor countries' side: conditionality, imposed budgets, deepening debt, citizens' anger at their own governments. GATT is said to favor those who bought US or European goods; the OAS appears as a regional body whose effectiveness, like the others', 'ha sido muy cuestionada'. No villains are named; the machinery itself is the subject.",
-   "source": {
-    "title": "Historia Universal Contemporánea (Telebachillerato Comunitario, SEP) — Analizas la crisis económica de 1929 y la trascendencia de la Segunda Guerra Mundial (II) / Explicas el proceso de desarrollo histórico de la Guerra Fría",
-    "publisher": "SEP",
-    "year": 2021,
-    "grade": "Telebachillerato",
-    "url": "https://libros.conaliteg.gob.mx/TB6HA.htm",
-    "kind": "official-textbook"
-   },
-   "status": "verified"
-  },
-  {
-   "id": "mx-cold-war-bipolar",
-   "country": "MX",
-   "subject": "world-history",
-   "title": {
-    "en": "The Cold War: a confrontation between blocs",
-    "local": "Guerra Fría: un enfrentamiento entre bloques"
-   },
-   "date": {
-    "start": 1945,
-    "end": 1989,
-    "precision": "era",
-    "display": "1945–1989"
-   },
-   "location": [
-    "United States",
-    "Soviet Union",
-    "worldwide"
-   ],
-   "actors": [
-    "United States",
-    "USSR",
-    "Harry Truman",
-    "NATO and the Warsaw Pact",
-    "Afghan Islamist guerrillas (Osama bin Laden)"
-   ],
-   "summary_as_taught": "'Paz imposible', 'paz de los cementerios' — with scholars' names for the period, the unit defines the Cold War as the competition between the USSR and the United States to alter the world balance of power without openly using force. Two ways of life, capitalism and socialism, hardened into NATO and the Warsaw Pact, fighting indirectly through allied countries under a 'zero-sum' logic, while the Truman Doctrine committed the US to 'support free peoples'. The arms race produced a war economy of nations 'arming themselves for peace', and whenever a movement threatened the equilibrium, the threat of nuclear weapons hung over humanity. Its late proxy war was Afghanistan: the Soviets invaded in 1979, the United States answered by backing the Islamist guerrillas led by Osama bin Laden, and Perestroika ended the fight in 1989.",
-   "quote": {
-    "text": "Ante el surgimiento de movimientos que pudieran afectarlo, la amenaza del uso de las armas nucleares se cernía sobre la humanidad.",
-    "translation_en": "Whenever movements arose that might upset it [the equilibrium], the threat of the use of nuclear weapons hung over humanity.",
-    "locator": "sección 'Guerra Fría: un enfrentamiento entre bloques'"
-   },
-   "themes": [
-    "power-hunger",
-    "critical-eye"
-   ],
-   "emphasis": 5,
-   "framing_notes": "Strikingly symmetrical: both superpowers expand, propagandize and militarize ('Ambas superpotencias usaban para sus fines la propaganda y el militarismo'), Gramsci is quoted to define a superpower, and a classroom activity has students role-play the US and Soviet governments and build arguments to defend or condemn each side. The Afghanistan chart notes matter-of-factly that the US armed the Islamist guerrillas led by Osama bin Laden. Divergence-watch (descriptive): Mexico teaches the Cold War from outside both blocs — neither side is 'ours' — unlike tellings from within either superpower.",
-   "alignment": {
-    "global_key": "cold-war",
-    "wikidata": "Q8683"
-   },
-   "source": {
-    "title": "Historia Universal Contemporánea (Telebachillerato Comunitario, SEP) — Analizas la crisis económica de 1929 y la trascendencia de la Segunda Guerra Mundial (II) / Explicas el proceso de desarrollo histórico de la Guerra Fría",
-    "publisher": "SEP",
-    "year": 2021,
-    "grade": "Telebachillerato",
-    "url": "https://libros.conaliteg.gob.mx/TB6HA.htm",
-    "kind": "official-textbook"
-   },
-   "status": "verified"
-  },
-  {
-   "id": "mx-korean-war",
-   "country": "MX",
-   "subject": "world-history",
-   "title": {
-    "en": "The Korean War",
-    "local": "Guerra de Corea"
-   },
-   "date": {
-    "start": 1950,
-    "end": 1953,
-    "precision": "year",
-    "display": "1950–1953"
-   },
-   "location": [
-    "Korean peninsula"
-   ],
-   "actors": [
-    "North Korea",
-    "South Korea",
-    "United Nations / United States (Gen. Douglas MacArthur)",
-    "China",
-    "USSR"
-   ],
-   "summary_as_taught": "Korea, held by Japan since 1910, was divided at the 38th parallel in 1945, and soon after the occupying Russian and American troops withdrew, civil war broke out in 1950. With the USSR conspicuously absent from the Security Council, the UN condemned the North as aggressor and sent forces under General MacArthur, who found the roads packed with families carrying their few belongings to safety. When the advance neared China, Chinese armies fell on the UN troops; MacArthur proposed bombing Chinese bases or using the atomic bomb, and was replaced. The war stalled into attrition — 'saltos cortos' against unimportant hills — until the armistice of July 1953 made Korea's division definitive; by 1963 more than three million dead were counted in the South alone.",
-   "quote": {
-    "text": "Era mucha la gente que huía de la guerra. Las carreteras estaban repletas de familias que llevaban sus pocas pertenencias a un lugar seguro.",
-    "translation_en": "Many people were fleeing the war. The roads were packed with families carrying their few belongings to a safe place.",
-    "locator": "sección 'Guerra de Corea'"
-   },
-   "themes": [],
-   "emphasis": 3,
-   "framing_notes": "Taught as the first armed test of the bipolar order, procedural in tone but interrupted by the human image of refugee-filled roads. The UN intervention is traced to the USSR's absence from the vote; MacArthur's willingness to use the atomic bomb is recorded without comment and his removal noted. Neither Korea is characterized beyond the initial condemnation of the North; the section closes on the human and economic costs rather than on winners.",
-   "alignment": {
-    "global_key": "korean-war",
-    "wikidata": "Q8683",
-    "also": [
-     "cold-war"
-    ]
-   },
-   "source": {
-    "title": "Historia Universal Contemporánea (Telebachillerato Comunitario, SEP) — Analizas la crisis económica de 1929 y la trascendencia de la Segunda Guerra Mundial (II) / Explicas el proceso de desarrollo histórico de la Guerra Fría",
-    "publisher": "SEP",
-    "year": 2021,
-    "grade": "Telebachillerato",
-    "url": "https://libros.conaliteg.gob.mx/TB6HA.htm",
-    "kind": "official-textbook"
-   },
-   "status": "verified"
-  },
-  {
-   "id": "mx-cuban-revolution-missile-crisis",
-   "country": "MX",
-   "subject": "world-history",
-   "title": {
-    "en": "The Cuban Revolution and the missile crisis",
-    "local": "Revolución Cubana y la crisis de los misiles"
-   },
-   "date": {
-    "start": 1952,
-    "end": 1962,
-    "precision": "year",
-    "display": "1952–1962"
-   },
-   "location": [
-    "Cuba",
-    "Bay of Pigs, Cuba"
-   ],
-   "actors": [
-    "Fidel Castro",
-    "Ernesto 'Che' Guevara",
-    "Camilo Cienfuegos",
-    "Fulgencio Batista",
-    "USSR",
-    "United States"
-   ],
-   "summary_as_taught": "Independent Cuba had become a playground of bars, casinos and cabarets for US tourists and marines — its rulers enriched, its society 'pocos ricos y muchos pobres inconformes'. The dictator Fulgencio Batista jailed the young lawyer Fidel Castro for 22 months; freed by popular pressure and convinced peaceful politics was impossible, Castro regrouped in Mexico, where Che Guevara and Camilo Cienfuegos joined him, and from 1956 a guerrilla war carried them to victory in early 1959 and to a socialist republic that nationalized schooling and expropriated US companies. When the Russians installed nuclear missiles on the island, the crossed threats between the superpowers made the world fear a third war — until the diplomats agreed: the missiles would leave, and the United States would no longer insist on invading Cuba.",
-   "quote": {
-    "text": "Los rusos instalaron en la isla misiles nucleares que amenazaban directamente a Estados Unidos de América. [...] Las amenazas cruzadas entre rusos y estadounidenses hicieron temer una tercera guerra, pero finalmente los diplomáticos de ambos países acordaron que los rusos retirarían los misiles y los estadounidenses ya no se empeñarían en invadir Cuba.",
-    "translation_en": "The Russians installed nuclear missiles on the island that directly threatened the United States of America. [...] The crossed threats between Russians and Americans raised fears of a third war, but in the end the diplomats of both countries agreed that the Russians would withdraw the missiles and the Americans would no longer insist on invading Cuba.",
-    "locator": "secciones 'Revolución Cubana' y 'La crisis de los misiles'"
-   },
-   "themes": [
-    "liberation"
-   ],
-   "emphasis": 4,
-   "framing_notes": "The revolution is told sympathetically — poverty against casinos, Batista's totalitarianism — and Mexico's own soil is part of the story: Castro's group trained and forged its alliances 'en tierra mexicana', and his figure is said to still travel the continent. Unique details: the book dates the missiles to 1961, folds the Bay of Pigs landing into the missile narrative, and calls the bay 'territorio de ellos [the US] en Cuba'; Kennedy's naval blockade is absent and the crisis is resolved by diplomats. A later section marks the 1962 crisis as 'el momento crucial' that began the Cold War's cooling.",
-   "alignment": {
-    "global_key": "cold-war",
-    "wikidata": "Q8683"
-   },
-   "source": {
-    "title": "Historia Universal Contemporánea (Telebachillerato Comunitario, SEP) — Analizas la crisis económica de 1929 y la trascendencia de la Segunda Guerra Mundial (II) / Explicas el proceso de desarrollo histórico de la Guerra Fría",
-    "publisher": "SEP",
-    "year": 2021,
-    "grade": "Telebachillerato",
-    "url": "https://libros.conaliteg.gob.mx/TB6HA.htm",
-    "kind": "official-textbook"
-   },
-   "status": "verified"
-  },
-  {
-   "id": "mx-vietnam-war",
-   "country": "MX",
-   "subject": "world-history",
-   "title": {
-    "en": "The Vietnam War",
-    "local": "Guerra de Vietnam"
-   },
-   "date": {
-    "start": 1946,
-    "end": 1975,
-    "precision": "year",
-    "display": "1946–1975"
-   },
-   "location": [
-    "Vietnam",
-    "Indochina"
-   ],
-   "actors": [
-    "Ho Chi Minh",
-    "France",
-    "United States",
-    "Ngo Dinh Diem",
-    "the Vietnamese people"
-   ],
-   "summary_as_taught": "France ruled Indochina in the conviction — quoted from Henri Moniot — that these 'peoples without history' had produced nothing durable before the arrival of the whites, while the Vietnamese quietly kept their food, dress, houses, language and religion. Ho Chi Minh's northern republic showed good will, but France declared war in 1946 with American money and arms, and after Geneva (1954), facing Ho Chi Minh's electoral triumph, the United States imposed a puppet government under Ngo Dinh Diem in the south. American troops arrived in 1965 expecting a quick victory; guerrilla tactics stretched the war while criticism grew over the killing of civilians and chemical weapons like napalm. The North's victory reunified a devastated country of orphans, poverty and poisoned fields — and in the United States a generation of young people, flowers in their uncombed hair, refused to enlist as their fathers and brothers had.",
-   "quote": {
-    "text": "La táctica de guerra de guerrillas alargó el conflicto, pero el gigante estadounidense se negaba a ceder.",
-    "translation_en": "The guerrilla-warfare tactic prolonged the conflict, but the American giant refused to give in.",
-    "locator": "sección 'Guerra de Vietnam'"
-   },
-   "themes": [
-    "liberation",
-    "critical-eye"
-   ],
-   "emphasis": 4,
-   "framing_notes": "An anticolonial telling: the war begins with French colonialism, not with US involvement; the book puts 'seguridad nacional' and 'apoyar al régimen democrático de Saigón' in scare quotes and calls Diem's regime a 'gobierno títere'. US defeat is explained by guerrilla resistance, civilian deaths, napalm and domestic opposition; Vietnamese losses are counted in devastated, unsowable fields and orphans. Unique: the 1960s American counterculture — mítines, flowers, drugs — enters world history here, as a consequence of this war.",
-   "alignment": {
-    "global_key": "cold-war",
-    "wikidata": "Q8683"
-   },
-   "source": {
-    "title": "Historia Universal Contemporánea (Telebachillerato Comunitario, SEP) — Analizas la crisis económica de 1929 y la trascendencia de la Segunda Guerra Mundial (II) / Explicas el proceso de desarrollo histórico de la Guerra Fría",
-    "publisher": "SEP",
-    "year": 2021,
-    "grade": "Telebachillerato",
-    "url": "https://libros.conaliteg.gob.mx/TB6HA.htm",
-    "kind": "official-textbook"
-   },
-   "status": "verified"
-  },
-  {
-   "id": "mx-arab-israeli-conflict",
-   "country": "MX",
-   "subject": "world-history",
-   "title": {
-    "en": "The Arab-Israeli conflict and the Palestinian question",
-    "local": "Conflicto árabe-israelí y la cuestión palestina"
-   },
-   "date": {
-    "start": 1948,
-    "end": 1987,
-    "precision": "year",
-    "display": "1948–1987 y continúa"
-   },
-   "location": [
-    "Palestine / Israel",
-    "Lebanon",
-    "Middle East"
-   ],
-   "actors": [
-    "Zionist movement (Theodor Herzl)",
-    "United Nations",
-    "Arab League",
-    "PLO / Yasser Arafat",
-    "Israel",
-    "Palestinian refugees"
-   ],
-   "summary_as_taught": "With the horror of the genocide fresh — and the Allies themselves questioned for having kept silent about the camps — the surviving Jews faced a terrible question: what was their nation, did they have a State? The declaration of Israel in 1948 opened what the book calls an interminable history of wars, terrorism and counter-terrorism: Israel occupied ever more territory, especially in 1956, 1967 and 1973; neighboring countries opened camps for Palestinian refugees; and the PLO was created in 1964 to support them and recover occupied land — 'Palestina es el suelo patrio del pueblo palestino árabe y es indivisible'. In Lebanon's civil war, after the PLO fighters were made to leave and the multinational forces withdrew, Israel seized the moment of Palestinian defenselessness: in September 1982 the refugee camps of Sabra and Chatila were attacked in a massacre. Since 1987, at a military disadvantage, the Palestinians fight the Intifada, the War of Stones — a conflict that keeps claiming more and more victims to this day.",
-   "quote": {
-    "text": "En septiembre de 1982 se atacó a estos campamentos perpetrando una masacre.",
-    "translation_en": "In September 1982 these camps were attacked, perpetrating a massacre.",
-    "locator": "sección 'Conflicto árabe-israelí'"
-   },
-   "themes": [
-    "uprooted"
-   ],
-   "emphasis": 4,
-   "framing_notes": "Framed from the refugees' side: displacement, the camps and the 1982 massacre carry the emotional weight, while terrorism is attributed plainly to 'ambos bandos' and Zionism is explained through the Holocaust and the survivors' homelessness. A figure caption names oil as the principal cause of Middle-East tension; the US appears pressing for Jewish immigration and selling arms. Divergence-watch (descriptive): here 1948 opens a story of Palestinian uprooting — a telling that would sit very differently beside an Israeli or US chapter on independence (pending extraction).",
-   "source": {
-    "title": "Historia Universal Contemporánea (Telebachillerato Comunitario, SEP) — Analizas la crisis económica de 1929 y la trascendencia de la Segunda Guerra Mundial (II) / Explicas el proceso de desarrollo histórico de la Guerra Fría",
-    "publisher": "SEP",
-    "year": 2021,
-    "grade": "Telebachillerato",
-    "url": "https://libros.conaliteg.gob.mx/TB6HA.htm",
-    "kind": "official-textbook"
-   },
-   "status": "verified"
-  },
-  {
-   "id": "mx-liberation-movements-nonaligned",
-   "country": "MX",
-   "subject": "world-history",
-   "title": {
-    "en": "National liberation movements, the Non-Aligned and the Third World",
-    "local": "Movimientos de liberación nacional, Países No Alineados y el Tercer Mundo"
-   },
-   "date": {
-    "start": 1955,
-    "end": 1979,
-    "precision": "decade",
-    "display": "décadas de 1950 a 1970"
-   },
-   "location": [
-    "Bandung, Indonesia",
-    "Latin America",
-    "Africa and Asia"
-   ],
-   "actors": [
-    "Rigoberta Menchú",
-    "Frantz Fanon",
-    "Eduardo Galeano",
-    "the governments of India, Egypt and Yugoslavia",
-    "workers, peasants and students of Latin America"
-   ],
-   "summary_as_taught": "The Cold War block opens with Rigoberta Menchú remembering those who died dreaming of a new relation with Indigenous peoples — one without genocide, torture or massacres — and asking whether the world even knows that of Guatemala's 200,000 dead and disappeared, more than 83% were Maya. After the war, Africa and Asia threw off European rule; at Bandung the new nations declared colonialism a violation of fundamental human rights — Fanon called decolonization 'una cuestión de dignidad del hombre' — and in 1961 the Non-Aligned Movement consolidated a 'Third World' that refused both blocs. In Latin America, the unit teaches, liberation meant something nearer home: economies dependent on foreign investment and US-owned monopolies, dictatorships trained and armed by the Americans, and movements of workers, peasants and students whose demands were answered mostly with repression, jail and torture, driving them to the guerrilla. Artists and intellectuals like Eduardo Galeano — 'somos las historias que vivimos' — kept their story alive.",
-   "quote": {
-    "text": "No sé si saben que se cometió Genocidio en mi país. No sé si ustedes saben que de 200 000 muertos y desaparecidos, más del 83% fueron Mayas, fueron indígenas.",
-    "translation_en": "I do not know if you know that Genocide was committed in my country. I do not know if you know that of the 200,000 dead and disappeared, more than 83% were Mayas, were indigenous people.",
-    "locator": "'Para iniciar, reflexiona' — discurso de Rigoberta Menchú, Cumbre de los Pueblos Indígenas de las Américas, 2001"
-   },
-   "themes": [
-    "liberation",
-    "one-earth",
-    "justice-cry"
-   ],
-   "emphasis": 4,
-   "framing_notes": "The block on the Cold War is deliberately opened not with Washington or Moscow but with an Indigenous Nobel laureate's genocide testimony, tying global decolonization to the survival of Indigenous peoples — a bridge to Mexico's own history. The United States is named as the hemisphere's dominating north (the book records the popular epithets 'gringos' and 'yanquis'), and state repression — jail, torture — is stated as the usual answer to social demands. Bandung and the Non-Aligned are taught warmly, consonant with Mexico's non-intervention tradition; Nehru, Nasser and Tito go unnamed, only 'the governments of India, Egypt and Yugoslavia'.",
-   "source": {
-    "title": "Historia Universal Contemporánea (Telebachillerato Comunitario, SEP) — Analizas la crisis económica de 1929 y la trascendencia de la Segunda Guerra Mundial (II) / Explicas el proceso de desarrollo histórico de la Guerra Fría",
-    "publisher": "SEP",
-    "year": 2021,
-    "grade": "Telebachillerato",
-    "url": "https://libros.conaliteg.gob.mx/TB6HA.htm",
-    "kind": "official-textbook"
-   },
-   "status": "verified"
-  }
- ]
+  "_note": "Historia Universal Contemporánea (Telebachillerato Comunitario, SEP), unit 'Analizas la crisis económica de 1929 y la trascendencia de la Segunda Guerra Mundial (II) / Explicas el proceso de desarrollo histórico de la Guerra Fría'; drafted by deepseek/deepseek-v4-flash, semantically audited and expanded by Claude (Tier-3).",
+  "events": [
+    {
+      "id": "mx-atomic-bombs",
+      "country": "MX",
+      "subject": "world-history",
+      "title": {
+        "en": "The atomic bombs on Hiroshima and Nagasaki and the end of the war",
+        "local": "Las bombas atómicas sobre Hiroshima y Nagasaki y el fin de la guerra"
+      },
+      "date": {
+        "start": 1945,
+        "end": 1945,
+        "precision": "day",
+        "display": "6 y 9 de agosto – 2 de septiembre de 1945"
+      },
+      "location": [
+        "Hiroshima, Japan",
+        "Nagasaki, Japan"
+      ],
+      "actors": [
+        "United States",
+        "Japan",
+        "Robert Oppenheimer (in a 'Sabías que' box)"
+      ],
+      "summary_as_taught": "On August 6, 1945 the United States dropped the atomic bomb on Hiroshima — 90,000 dead, more than 40,000 wounded, everything burned in seconds — and a second bomb fell on Nagasaki, where the devastation was never exactly known but incredulity gave way to rage and despair. Japan surrendered officially on September 2, 1945; the implications of nuclear energy, the book notes, were beginning 'un proceso de gran complejidad'. The unit then counts the whole war's cost: a table of each nation's dead adding up to 57 million — six million of them European Jews — countless maimed, orphans and widows, and the open question of how much the human mind can bear after such a tragedy. Everything had to begin again almost from zero.",
+      "quote": {
+        "text": "El 6 de agosto de 1945, Estados Unidos lanzó la bomba atómica sobre Hiroshima, provocando la muerte de 90 mil personas e hiriendo a más de 40 mil. Todo ardió en segundos.",
+        "translation_en": "On August 6, 1945, the United States dropped the atomic bomb on Hiroshima, causing the death of 90 thousand people and wounding more than 40 thousand. Everything burned in seconds.",
+        "locator": "sección 'Rendición de las fuerzas del Eje y los tratados de paz'"
+      },
+      "themes": [
+        "never-again"
+      ],
+      "emphasis": 4,
+      "framing_notes": "The bombing is narrated at the victims' scale ('Todo ardió en segundos', Japanese rage and despair) with no discussion of the decision to drop it — Truman is never named here, and the Manhattan Project appears only in a 'Sabías que' technology box alongside Enigma and radar. Unusual: the war's end is taught not as victory but as accounting — the casualty table country by country, bread-ration cards, refugees, and rhetorical questions about human suffering. Yalta, Nuremberg and the four-sector division of Germany follow immediately as the seeds of the coming bipolar order.",
+      "alignment": {
+        "global_key": "atomic-bombings",
+        "wikidata": "Q488",
+        "also": [
+          "wwii"
+        ]
+      },
+      "source": {
+        "title": "Historia Universal Contemporánea (Telebachillerato Comunitario, SEP) — Analizas la crisis económica de 1929 y la trascendencia de la Segunda Guerra Mundial (II) / Explicas el proceso de desarrollo histórico de la Guerra Fría",
+        "publisher": "SEP",
+        "year": 2021,
+        "grade": "Telebachillerato",
+        "url": "https://libros.conaliteg.gob.mx/TB6HA.htm",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "mx-un-bretton-woods",
+      "country": "MX",
+      "subject": "world-history",
+      "title": {
+        "en": "The United Nations and the international financial organizations",
+        "local": "La ONU y los organismos financieros internacionales"
+      },
+      "date": {
+        "start": 1944,
+        "end": 1949,
+        "precision": "year",
+        "display": "1944–1949"
+      },
+      "location": [
+        "New York, United States",
+        "Bretton Woods, United States"
+      ],
+      "actors": [
+        "Franklin D. Roosevelt",
+        "the 51 founding countries of the UN",
+        "IMF, World Bank, GATT, OAS"
+      ],
+      "summary_as_taught": "Out of anguished questions — how to achieve a permanent peace, how to balance the powers without new wars or nuclear disasters — the United Nations was founded under Roosevelt's tutelage, its charter signed by 51 countries in October 1945, and its 1948 Declaration of Human Rights renewed the principles proclaimed after the French Revolution. At Bretton Woods (1944) the IMF and World Bank were created to stabilize currencies and finance development, and the GATT (1948) to lower tariffs. But the unit teaches where the power settled: the IMF decided whether a country could devalue its currency, the World Bank's recommendations determined what it could spend on education and health, and needy countries sank ever deeper into debt, forced to cheapen their natural resources to pay. The benefits, the book concludes, went to the countries that controlled the organizations' policies.",
+      "quote": {
+        "text": "En lo básico, los organismos creados para regular los mercados, financiar el desarrollo y otorgar créditos a los países en vías de desarrollo tuvieron como fin activar la economía, pero los beneficios fueron mayores para los países que controlaban las políticas de los organismos financieros internacionales.",
+        "translation_en": "Fundamentally, the organizations created to regulate markets, finance development and grant credit to developing countries were meant to activate the economy, but the benefits were greater for the countries that controlled the policies of the international financial organizations.",
+        "locator": "sección 'Los organismos internacionales'"
+      },
+      "themes": [
+        "one-earth",
+        "critical-eye"
+      ],
+      "emphasis": 4,
+      "framing_notes": "The UN is taught with hope — the opening questions about permanent peace, the Human Rights Declaration, an activity asking students to survey gender equality in their own community for the UN's 2030 goals — while the financial institutions receive a detailed structural critique written from the debtor countries' side: conditionality, imposed budgets, deepening debt, citizens' anger at their own governments. GATT is said to favor those who bought US or European goods; the OAS appears as a regional body whose effectiveness, like the others', 'ha sido muy cuestionada'. No villains are named; the machinery itself is the subject.",
+      "source": {
+        "title": "Historia Universal Contemporánea (Telebachillerato Comunitario, SEP) — Analizas la crisis económica de 1929 y la trascendencia de la Segunda Guerra Mundial (II) / Explicas el proceso de desarrollo histórico de la Guerra Fría",
+        "publisher": "SEP",
+        "year": 2021,
+        "grade": "Telebachillerato",
+        "url": "https://libros.conaliteg.gob.mx/TB6HA.htm",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "mx-cold-war-bipolar",
+      "country": "MX",
+      "subject": "world-history",
+      "title": {
+        "en": "The Cold War: a confrontation between blocs",
+        "local": "Guerra Fría: un enfrentamiento entre bloques"
+      },
+      "date": {
+        "start": 1945,
+        "end": 1989,
+        "precision": "era",
+        "display": "1945–1989"
+      },
+      "location": [
+        "United States",
+        "Soviet Union",
+        "worldwide"
+      ],
+      "actors": [
+        "United States",
+        "USSR",
+        "Harry Truman",
+        "NATO and the Warsaw Pact",
+        "Afghan Islamist guerrillas (Osama bin Laden)"
+      ],
+      "summary_as_taught": "'Paz imposible', 'paz de los cementerios' — with scholars' names for the period, the unit defines the Cold War as the competition between the USSR and the United States to alter the world balance of power without openly using force. Two ways of life, capitalism and socialism, hardened into NATO and the Warsaw Pact, fighting indirectly through allied countries under a 'zero-sum' logic, while the Truman Doctrine committed the US to 'support free peoples'. The arms race produced a war economy of nations 'arming themselves for peace', and whenever a movement threatened the equilibrium, the threat of nuclear weapons hung over humanity. Its late proxy war was Afghanistan: the Soviets invaded in 1979, the United States answered by backing the Islamist guerrillas led by Osama bin Laden, and Perestroika ended the fight in 1989.",
+      "quote": {
+        "text": "Ante el surgimiento de movimientos que pudieran afectarlo, la amenaza del uso de las armas nucleares se cernía sobre la humanidad.",
+        "translation_en": "Whenever movements arose that might upset it [the equilibrium], the threat of the use of nuclear weapons hung over humanity.",
+        "locator": "sección 'Guerra Fría: un enfrentamiento entre bloques'"
+      },
+      "themes": [
+        "power-hunger",
+        "critical-eye"
+      ],
+      "emphasis": 5,
+      "framing_notes": "Strikingly symmetrical: both superpowers expand, propagandize and militarize ('Ambas superpotencias usaban para sus fines la propaganda y el militarismo'), Gramsci is quoted to define a superpower, and a classroom activity has students role-play the US and Soviet governments and build arguments to defend or condemn each side. The Afghanistan chart notes matter-of-factly that the US armed the Islamist guerrillas led by Osama bin Laden. Divergence-watch (descriptive): Mexico teaches the Cold War from outside both blocs — neither side is 'ours' — unlike tellings from within either superpower.",
+      "alignment": {
+        "global_key": "cold-war",
+        "wikidata": "Q8683"
+      },
+      "source": {
+        "title": "Historia Universal Contemporánea (Telebachillerato Comunitario, SEP) — Analizas la crisis económica de 1929 y la trascendencia de la Segunda Guerra Mundial (II) / Explicas el proceso de desarrollo histórico de la Guerra Fría",
+        "publisher": "SEP",
+        "year": 2021,
+        "grade": "Telebachillerato",
+        "url": "https://libros.conaliteg.gob.mx/TB6HA.htm",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "mx-korean-war",
+      "country": "MX",
+      "subject": "world-history",
+      "title": {
+        "en": "The Korean War",
+        "local": "Guerra de Corea"
+      },
+      "date": {
+        "start": 1950,
+        "end": 1953,
+        "precision": "year",
+        "display": "1950–1953"
+      },
+      "location": [
+        "Korean peninsula"
+      ],
+      "actors": [
+        "North Korea",
+        "South Korea",
+        "United Nations / United States (Gen. Douglas MacArthur)",
+        "China",
+        "USSR"
+      ],
+      "summary_as_taught": "Korea, held by Japan since 1910, was divided at the 38th parallel in 1945, and soon after the occupying Russian and American troops withdrew, civil war broke out in 1950. With the USSR conspicuously absent from the Security Council, the UN condemned the North as aggressor and sent forces under General MacArthur, who found the roads packed with families carrying their few belongings to safety. When the advance neared China, Chinese armies fell on the UN troops; MacArthur proposed bombing Chinese bases or using the atomic bomb, and was replaced. The war stalled into attrition — 'saltos cortos' against unimportant hills — until the armistice of July 1953 made Korea's division definitive; by 1963 more than three million dead were counted in the South alone.",
+      "quote": {
+        "text": "Era mucha la gente que huía de la guerra. Las carreteras estaban repletas de familias que llevaban sus pocas pertenencias a un lugar seguro.",
+        "translation_en": "Many people were fleeing the war. The roads were packed with families carrying their few belongings to a safe place.",
+        "locator": "sección 'Guerra de Corea'"
+      },
+      "themes": [],
+      "emphasis": 3,
+      "framing_notes": "Taught as the first armed test of the bipolar order, procedural in tone but interrupted by the human image of refugee-filled roads. The UN intervention is traced to the USSR's absence from the vote; MacArthur's willingness to use the atomic bomb is recorded without comment and his removal noted. Neither Korea is characterized beyond the initial condemnation of the North; the section closes on the human and economic costs rather than on winners.",
+      "alignment": {
+        "global_key": "korean-war",
+        "wikidata": "Q8683",
+        "also": [
+          "cold-war"
+        ]
+      },
+      "source": {
+        "title": "Historia Universal Contemporánea (Telebachillerato Comunitario, SEP) — Analizas la crisis económica de 1929 y la trascendencia de la Segunda Guerra Mundial (II) / Explicas el proceso de desarrollo histórico de la Guerra Fría",
+        "publisher": "SEP",
+        "year": 2021,
+        "grade": "Telebachillerato",
+        "url": "https://libros.conaliteg.gob.mx/TB6HA.htm",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "mx-cuban-revolution-missile-crisis",
+      "country": "MX",
+      "subject": "world-history",
+      "title": {
+        "en": "The Cuban Revolution and the missile crisis",
+        "local": "Revolución Cubana y la crisis de los misiles"
+      },
+      "date": {
+        "start": 1952,
+        "end": 1962,
+        "precision": "year",
+        "display": "1952–1962"
+      },
+      "location": [
+        "Cuba",
+        "Bay of Pigs, Cuba"
+      ],
+      "actors": [
+        "Fidel Castro",
+        "Ernesto 'Che' Guevara",
+        "Camilo Cienfuegos",
+        "Fulgencio Batista",
+        "USSR",
+        "United States"
+      ],
+      "summary_as_taught": "Independent Cuba had become a playground of bars, casinos and cabarets for US tourists and marines — its rulers enriched, its society 'pocos ricos y muchos pobres inconformes'. The dictator Fulgencio Batista jailed the young lawyer Fidel Castro for 22 months; freed by popular pressure and convinced peaceful politics was impossible, Castro regrouped in Mexico, where Che Guevara and Camilo Cienfuegos joined him, and from 1956 a guerrilla war carried them to victory in early 1959 and to a socialist republic that nationalized schooling and expropriated US companies. When the Russians installed nuclear missiles on the island, the crossed threats between the superpowers made the world fear a third war — until the diplomats agreed: the missiles would leave, and the United States would no longer insist on invading Cuba.",
+      "quote": {
+        "text": "Los rusos instalaron en la isla misiles nucleares que amenazaban directamente a Estados Unidos de América. [...] Las amenazas cruzadas entre rusos y estadounidenses hicieron temer una tercera guerra, pero finalmente los diplomáticos de ambos países acordaron que los rusos retirarían los misiles y los estadounidenses ya no se empeñarían en invadir Cuba.",
+        "translation_en": "The Russians installed nuclear missiles on the island that directly threatened the United States of America. [...] The crossed threats between Russians and Americans raised fears of a third war, but in the end the diplomats of both countries agreed that the Russians would withdraw the missiles and the Americans would no longer insist on invading Cuba.",
+        "locator": "secciones 'Revolución Cubana' y 'La crisis de los misiles'"
+      },
+      "themes": [
+        "liberation"
+      ],
+      "emphasis": 4,
+      "framing_notes": "The revolution is told sympathetically — poverty against casinos, Batista's totalitarianism — and Mexico's own soil is part of the story: Castro's group trained and forged its alliances 'en tierra mexicana', and his figure is said to still travel the continent. Unique details: the book dates the missiles to 1961, folds the Bay of Pigs landing into the missile narrative, and calls the bay 'territorio de ellos [the US] en Cuba'; Kennedy's naval blockade is absent and the crisis is resolved by diplomats. A later section marks the 1962 crisis as 'el momento crucial' that began the Cold War's cooling.",
+      "alignment": {
+        "global_key": "cold-war",
+        "wikidata": "Q8683"
+      },
+      "source": {
+        "title": "Historia Universal Contemporánea (Telebachillerato Comunitario, SEP) — Analizas la crisis económica de 1929 y la trascendencia de la Segunda Guerra Mundial (II) / Explicas el proceso de desarrollo histórico de la Guerra Fría",
+        "publisher": "SEP",
+        "year": 2021,
+        "grade": "Telebachillerato",
+        "url": "https://libros.conaliteg.gob.mx/TB6HA.htm",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "mx-vietnam-war",
+      "country": "MX",
+      "subject": "world-history",
+      "title": {
+        "en": "The Vietnam War",
+        "local": "Guerra de Vietnam"
+      },
+      "date": {
+        "start": 1946,
+        "end": 1975,
+        "precision": "year",
+        "display": "1946–1975"
+      },
+      "location": [
+        "Vietnam",
+        "Indochina"
+      ],
+      "actors": [
+        "Ho Chi Minh",
+        "France",
+        "United States",
+        "Ngo Dinh Diem",
+        "the Vietnamese people"
+      ],
+      "summary_as_taught": "France ruled Indochina in the conviction — quoted from Henri Moniot — that these 'peoples without history' had produced nothing durable before the arrival of the whites, while the Vietnamese quietly kept their food, dress, houses, language and religion. Ho Chi Minh's northern republic showed good will, but France declared war in 1946 with American money and arms, and after Geneva (1954), facing Ho Chi Minh's electoral triumph, the United States imposed a puppet government under Ngo Dinh Diem in the south. American troops arrived in 1965 expecting a quick victory; guerrilla tactics stretched the war while criticism grew over the killing of civilians and chemical weapons like napalm. The North's victory reunified a devastated country of orphans, poverty and poisoned fields — and in the United States a generation of young people, flowers in their uncombed hair, refused to enlist as their fathers and brothers had.",
+      "quote": {
+        "text": "La táctica de guerra de guerrillas alargó el conflicto, pero el gigante estadounidense se negaba a ceder.",
+        "translation_en": "The guerrilla-warfare tactic prolonged the conflict, but the American giant refused to give in.",
+        "locator": "sección 'Guerra de Vietnam'"
+      },
+      "themes": [
+        "liberation",
+        "critical-eye"
+      ],
+      "emphasis": 4,
+      "framing_notes": "An anticolonial telling: the war begins with French colonialism, not with US involvement; the book puts 'seguridad nacional' and 'apoyar al régimen democrático de Saigón' in scare quotes and calls Diem's regime a 'gobierno títere'. US defeat is explained by guerrilla resistance, civilian deaths, napalm and domestic opposition; Vietnamese losses are counted in devastated, unsowable fields and orphans. Unique: the 1960s American counterculture — mítines, flowers, drugs — enters world history here, as a consequence of this war.",
+      "alignment": {
+        "global_key": "cold-war",
+        "wikidata": "Q8683"
+      },
+      "source": {
+        "title": "Historia Universal Contemporánea (Telebachillerato Comunitario, SEP) — Analizas la crisis económica de 1929 y la trascendencia de la Segunda Guerra Mundial (II) / Explicas el proceso de desarrollo histórico de la Guerra Fría",
+        "publisher": "SEP",
+        "year": 2021,
+        "grade": "Telebachillerato",
+        "url": "https://libros.conaliteg.gob.mx/TB6HA.htm",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "mx-arab-israeli-conflict",
+      "country": "MX",
+      "subject": "world-history",
+      "title": {
+        "en": "The Arab-Israeli conflict and the Palestinian question",
+        "local": "Conflicto árabe-israelí y la cuestión palestina"
+      },
+      "date": {
+        "start": 1948,
+        "end": 1987,
+        "precision": "year",
+        "display": "1948–1987 y continúa"
+      },
+      "location": [
+        "Palestine / Israel",
+        "Lebanon",
+        "Middle East"
+      ],
+      "actors": [
+        "Zionist movement (Theodor Herzl)",
+        "United Nations",
+        "Arab League",
+        "PLO / Yasser Arafat",
+        "Israel",
+        "Palestinian refugees"
+      ],
+      "summary_as_taught": "With the horror of the genocide fresh — and the Allies themselves questioned for having kept silent about the camps — the surviving Jews faced a terrible question: what was their nation, did they have a State? The declaration of Israel in 1948 opened what the book calls an interminable history of wars, terrorism and counter-terrorism: Israel occupied ever more territory, especially in 1956, 1967 and 1973; neighboring countries opened camps for Palestinian refugees; and the PLO was created in 1964 to support them and recover occupied land — 'Palestina es el suelo patrio del pueblo palestino árabe y es indivisible'. In Lebanon's civil war, after the PLO fighters were made to leave and the multinational forces withdrew, Israel seized the moment of Palestinian defenselessness: in September 1982 the refugee camps of Sabra and Chatila were attacked in a massacre. Since 1987, at a military disadvantage, the Palestinians fight the Intifada, the War of Stones — a conflict that keeps claiming more and more victims to this day.",
+      "quote": {
+        "text": "En septiembre de 1982 se atacó a estos campamentos perpetrando una masacre.",
+        "translation_en": "In September 1982 these camps were attacked, perpetrating a massacre.",
+        "locator": "sección 'Conflicto árabe-israelí'"
+      },
+      "themes": [
+        "uprooted"
+      ],
+      "emphasis": 4,
+      "framing_notes": "Framed from the refugees' side: displacement, the camps and the 1982 massacre carry the emotional weight, while terrorism is attributed plainly to 'ambos bandos' and Zionism is explained through the Holocaust and the survivors' homelessness. A figure caption names oil as the principal cause of Middle-East tension; the US appears pressing for Jewish immigration and selling arms. Divergence-watch (descriptive): here 1948 opens a story of Palestinian uprooting — a telling that would sit very differently beside an Israeli or US chapter on independence (pending extraction).",
+      "source": {
+        "title": "Historia Universal Contemporánea (Telebachillerato Comunitario, SEP) — Analizas la crisis económica de 1929 y la trascendencia de la Segunda Guerra Mundial (II) / Explicas el proceso de desarrollo histórico de la Guerra Fría",
+        "publisher": "SEP",
+        "year": 2021,
+        "grade": "Telebachillerato",
+        "url": "https://libros.conaliteg.gob.mx/TB6HA.htm",
+        "kind": "official-textbook"
+      },
+      "status": "verified",
+      "alignment": {
+        "also": [
+          "six-day-war-1967"
+        ]
+      }
+    },
+    {
+      "id": "mx-liberation-movements-nonaligned",
+      "country": "MX",
+      "subject": "world-history",
+      "title": {
+        "en": "National liberation movements, the Non-Aligned and the Third World",
+        "local": "Movimientos de liberación nacional, Países No Alineados y el Tercer Mundo"
+      },
+      "date": {
+        "start": 1955,
+        "end": 1979,
+        "precision": "decade",
+        "display": "décadas de 1950 a 1970"
+      },
+      "location": [
+        "Bandung, Indonesia",
+        "Latin America",
+        "Africa and Asia"
+      ],
+      "actors": [
+        "Rigoberta Menchú",
+        "Frantz Fanon",
+        "Eduardo Galeano",
+        "the governments of India, Egypt and Yugoslavia",
+        "workers, peasants and students of Latin America"
+      ],
+      "summary_as_taught": "The Cold War block opens with Rigoberta Menchú remembering those who died dreaming of a new relation with Indigenous peoples — one without genocide, torture or massacres — and asking whether the world even knows that of Guatemala's 200,000 dead and disappeared, more than 83% were Maya. After the war, Africa and Asia threw off European rule; at Bandung the new nations declared colonialism a violation of fundamental human rights — Fanon called decolonization 'una cuestión de dignidad del hombre' — and in 1961 the Non-Aligned Movement consolidated a 'Third World' that refused both blocs. In Latin America, the unit teaches, liberation meant something nearer home: economies dependent on foreign investment and US-owned monopolies, dictatorships trained and armed by the Americans, and movements of workers, peasants and students whose demands were answered mostly with repression, jail and torture, driving them to the guerrilla. Artists and intellectuals like Eduardo Galeano — 'somos las historias que vivimos' — kept their story alive.",
+      "quote": {
+        "text": "No sé si saben que se cometió Genocidio en mi país. No sé si ustedes saben que de 200 000 muertos y desaparecidos, más del 83% fueron Mayas, fueron indígenas.",
+        "translation_en": "I do not know if you know that Genocide was committed in my country. I do not know if you know that of the 200,000 dead and disappeared, more than 83% were Mayas, were indigenous people.",
+        "locator": "'Para iniciar, reflexiona' — discurso de Rigoberta Menchú, Cumbre de los Pueblos Indígenas de las Américas, 2001"
+      },
+      "themes": [
+        "liberation",
+        "one-earth",
+        "justice-cry"
+      ],
+      "emphasis": 4,
+      "framing_notes": "The block on the Cold War is deliberately opened not with Washington or Moscow but with an Indigenous Nobel laureate's genocide testimony, tying global decolonization to the survival of Indigenous peoples — a bridge to Mexico's own history. The United States is named as the hemisphere's dominating north (the book records the popular epithets 'gringos' and 'yanquis'), and state repression — jail, torture — is stated as the usual answer to social demands. Bandung and the Non-Aligned are taught warmly, consonant with Mexico's non-intervention tradition; Nehru, Nasser and Tito go unnamed, only 'the governments of India, Egypt and Yugoslavia'.",
+      "source": {
+        "title": "Historia Universal Contemporánea (Telebachillerato Comunitario, SEP) — Analizas la crisis económica de 1929 y la trascendencia de la Segunda Guerra Mundial (II) / Explicas el proceso de desarrollo histórico de la Guerra Fría",
+        "publisher": "SEP",
+        "year": 2021,
+        "grade": "Telebachillerato",
+        "url": "https://libros.conaliteg.gob.mx/TB6HA.htm",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    }
+  ]
 }

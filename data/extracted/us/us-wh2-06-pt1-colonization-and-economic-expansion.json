@@ -1,0 +1,260 @@
+{
+ "_note": "Tier-3 audit of a deepseek draft (round 1 passed mechanically with 0 problems after one retry on a Roanoke quote near-miss). Fixed a schema slip shared with the pt3 sibling: all six events carried subject 'national-history' though this is the World History Vol. 2 book. One quote (French Ordonnance of 1627) was a single long primary-source sentence, both over the 350-char rubric cap and silently missing its final clause without an ellipsis marker — repaired using the corpus's explicit-omission-marker convention rather than a hard truncation. Two more quotes enriched to their full contiguous sentence pairs for added context (Roanoke, Jamestown). Themes corrected: dropped 'exploration' from the French Ordonnance event (a citizenship decree, not a voyage), dropped 'common-life' from the Jamestown event (this is about the legal construction of racial slavery, not ordinary daily life), swapped 'builders' to 'critical-eye' on New Amsterdam (the textbook's own framing is 'the often-forgotten role' of enslaved labor, a hidden-history-restored point, not a pride-in-craft one), and added 'critical-eye' to Roanoke (the chapter explicitly names European bias as the likely reason contemporaries dismissed the intermarriage evidence). Cross-references added to this lane's national-history siblings in us-hist-02 (grepped): us-encomienda-las-casas, us-roanoke-jamestown, us-plymouth-compact.",
+ "events": [
+  {
+   "id": "us-spanish-encomienda-las-casas",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "Spanish Encomienda System and Bartolome de las Casas"
+   },
+   "date": {
+    "start": 1502,
+    "end": 1542,
+    "precision": "year",
+    "display": "1502-1542"
+   },
+   "location": [
+    "Spanish Americas including Hispaniola, Cuba, Mexico"
+   ],
+   "actors": [
+    "Bartolome de las Casas",
+    "King Charles V",
+    "Spanish encomenderos",
+    "Christopher Columbus",
+    "Indigenous peoples"
+   ],
+   "summary_as_taught": "The Spanish encomienda system, established by 1502, granted conquerors the right to demand labor from Indigenous people in exchange for nominal Christian guidance, but quickly devolved into brutal exploitation. Bartolome de las Casas, a former encomendero, became the system's greatest critic, and his 1552 book denounced the Spanish as having 'fallen like ravening wolves' upon a defenseless people; he convinced King Charles V to pass the New Laws of 1542, which Spanish settlers violently resisted. The chapter sets Las Casas's outrage directly against Columbus's own 1492 journal, in which Columbus calmly notes that the people he encountered were unarmed and that 'with fifty men they can all be subjugated' — and it complicates both sources further, noting that Spain's rivals exaggerated the resulting 'black legend' for their own propaganda, and that even Las Casas treated Native Americans paternalistically rather than as equals.",
+   "quote": {
+    "text": "the Spaniards still do nothing save tear the natives to shreds, murder them and inflict upon them untold misery, suffering and distress, tormenting, harrying and persecuting them mercilessly.",
+    "locator": "p. 208"
+   },
+   "themes": [
+    "justice-cry",
+    "power-hunger"
+   ],
+   "emphasis": 5,
+   "framing_notes": "This is an unusually self-critical 'Dueling Voices' presentation: the textbook does not simply hand students Las Casas's condemnation as settled truth, it also prints Columbus's own calculating journal words beside it, then complicates the whole picture by naming the 'black legend' as partly propaganda AND noting Las Casas's own paternalism. Also taught in this lane's national-history book (us-encomienda-las-casas), which centers the same system through Las Casas's charge that Spaniards 'ruthlessly exploited' native labor.",
+   "source": {
+    "title": "World History, Volume 2: from 1400 (OpenStax) (Ch. 6 Pt. 1, pp. 205-217)",
+    "publisher": "OpenStax / Rice University",
+    "year": 2022,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-2",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-roanoke-lost-colony",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "The Lost Colony of Roanoke"
+   },
+   "date": {
+    "start": 1587,
+    "end": 1590,
+    "precision": "year",
+    "display": "1587-1590"
+   },
+   "location": [
+    "Roanoke Island, modern North Carolina"
+   ],
+   "actors": [
+    "John White",
+    "Manteo",
+    "Croatoan tribe"
+   ],
+   "summary_as_taught": "In 1587, about 150 English settlers led by John White established a colony on Roanoke Island. After White sailed to England for supplies, the Spanish Armada delayed his return; when he came back in 1590, the colony had vanished, leaving only the word 'Croatoan' carved into a tree. The textbook presents intermarriage with the local Native American population as the likely explanation, but notes contemporaries dismissed this possibility — probably, it suggests, because Europeans of the era found it impossible to believe their own people would willingly join a non-White society.",
+   "quote": {
+    "text": "The only clue White found was the word \"Croatoan\" carved into a tree. There are clear signs the settlers intermarried with the Native American population and joined their society, but Europeans of the era dismissed this possibility.",
+    "locator": "p. 210"
+   },
+   "themes": [
+    "exploration",
+    "critical-eye"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The textbook treats the 'lost colony' less as an unsolved whodunit and more as a case study in interpretive bias: it names the likely explanation (intermarriage) and then explains why generations of historians resisted it. Also taught in this lane's national-history book (us-roanoke-jamestown), which keeps the mystery framing without this chapter's explicit critique of why it was dismissed.",
+   "source": {
+    "title": "World History, Volume 2: from 1400 (OpenStax) (Ch. 6 Pt. 1, pp. 205-217)",
+    "publisher": "OpenStax / Rice University",
+    "year": 2022,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-2",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-jamestown-slavery-origins",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "Jamestown and the Origins of Racial Slavery"
+   },
+   "date": {
+    "start": 1607,
+    "end": 1680,
+    "precision": "year",
+    "display": "1607-1680s"
+   },
+   "location": [
+    "Jamestown, Virginia"
+   ],
+   "actors": [
+    "Virginia Company",
+    "Powhatan tribe",
+    "African captives",
+    "Virginia legislature"
+   ],
+   "summary_as_taught": "Founded in 1607 by the Virginia Company, Jamestown nearly collapsed during the 'starving time' of 1609-1610 before finding profit in tobacco. It relied first on European indentured servants and, from 1619, on Africans who initially had the same path to eventual freedom — until, by the mid-1600s, colonial law began binding Africans to lifelong, hereditary servitude instead. The textbook is explicit that this was a deliberate construction: faced with a growing, embittered underclass of poor White ex-servants who had risen against the colony's government in 1676, Virginia's elite extended new privileges to Whites while stripping Africans of freedom, manufacturing a racial division that had not previously existed.",
+   "quote": {
+    "text": "In this way, slavery became associated with African ancestry and racial divisions were created that had not existed before. Racism became the basis on which the colonial labor system was built.",
+    "locator": "p. 212"
+   },
+   "themes": [
+    "power-hunger"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The textbook treats racial slavery as an engineered political choice rather than an inevitable outcome, explicitly naming Bacon's Rebellion (1676) as the pressure that pushed Virginia's elite to divide poor Whites from enslaved Blacks by law. Also taught in this lane's national-history book as part of the broader Jamestown narrative (us-roanoke-jamestown's sibling unit); this world-history chapter gives the racial-construction argument itself more direct, standalone emphasis.",
+   "source": {
+    "title": "World History, Volume 2: from 1400 (OpenStax) (Ch. 6 Pt. 1, pp. 205-217)",
+    "publisher": "OpenStax / Rice University",
+    "year": 2022,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-2",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-plymouth-mayflower-compact",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "Plymouth Colony and the Mayflower Compact"
+   },
+   "date": {
+    "start": 1620,
+    "precision": "year",
+    "display": "1620"
+   },
+   "location": [
+    "Plymouth, modern Massachusetts"
+   ],
+   "actors": [
+    "William Bradford",
+    "Samoset",
+    "Tisquantum (Squanto)",
+    "Puritan Separatists"
+   ],
+   "summary_as_taught": "In 1620, Puritan Separatists aboard the Mayflower founded Plymouth Colony, signing the Mayflower Compact before landing to establish a government they hoped would reflect the will of the people as well as serve God and country. Roughly half the settlers died the first winter, and the colony survived only because Samoset and Tisquantum (Squanto) — the latter a Pawtuxet man who had been kidnapped into slavery in Spain and made his own way back via England — helped negotiate treaties and taught the colonists to grow corn. The textbook does not let the cooperation stand as the whole story: it notes plainly that the relationship 'quickly shifted to conflict as the colonizers began seizing Indigenous lands.'",
+   "quote": {
+    "text": "Before landing, their leaders signed the Mayflower Compact, a document that emphasized their desire to found a colony for \"the glory of God, and Advancement of the Christian Faith, and the Honour of our King and Country.\"",
+    "locator": "p. 212"
+   },
+   "themes": [
+    "popular-sovereignty",
+    "endurance"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The Mayflower Compact is taught as a foundational document for American self-government, but the textbook insists on Tisquantum's own remarkable, involuntary journey (kidnapped, enslaved, self-repatriated) and on the swift turn from cooperation to land seizure, resisting a purely celebratory frame. Also taught in this lane's national-history book (us-plymouth-compact) — a separate telling of the same founding.",
+   "source": {
+    "title": "World History, Volume 2: from 1400 (OpenStax) (Ch. 6 Pt. 1, pp. 205-217)",
+    "publisher": "OpenStax / Rice University",
+    "year": 2022,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-2",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-french-ordonnance-1627",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "French Colonization and the Ordonnance of 1627"
+   },
+   "date": {
+    "start": 1608,
+    "end": 1627,
+    "precision": "year",
+    "display": "1608-1627"
+   },
+   "location": [
+    "New France (Canada, Mississippi Valley)"
+   ],
+   "actors": [
+    "Samuel de Champlain",
+    "Cardinal Richelieu",
+    "Jesuit missionaries",
+    "Algonquin tribes",
+    "Iroquois tribes"
+   ],
+   "summary_as_taught": "French colonization, beginning with Samuel de Champlain's founding of Quebec in 1608, focused on the fur trade and alliance rather than displacement, in part because France sent too few settlers and priests to force change on Native peoples even if it wanted to. Cardinal Richelieu's 1627 Ordonnance declared that baptized Indians would be deemed 'natural Frenchmen' with full rights to live and inherit in France itself — not every Native American accepted the offer, but the gesture helped cement alliances, especially with Algonquin-speaking peoples armed by the French against rival Iroquoian nations. The chapter closes this alliance story with a caution: guns made Native warfare deadlier, overhunting depleted beaver and deer populations, and the fur trade left some Indigenous partners in debt and others addicted to alcohol sold by their own trading partners.",
+   "quote": {
+    "text": "The descendants of the French who are accustomed to this country [New France] ... shall be deemed and renowned natural Frenchmen, and as such may come to live in France when they want ... just as true French subjects, without being required to take letters of declaration of naturalization.",
+    "locator": "p. 216"
+   },
+   "themes": [
+    "tolerance"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The textbook presents French policy as relatively more inclusive than its rivals', but immediately qualifies the gesture ('not all Native Americans wanted to give up their traditional beliefs or become French') and closes the whole colonization narrative with the environmental and social costs even 'successful' trade partnerships carried — guns, depleted game, debt, and alcohol — a deliberately unromantic final note.",
+   "source": {
+    "title": "World History, Volume 2: from 1400 (OpenStax) (Ch. 6 Pt. 1, pp. 205-217)",
+    "publisher": "OpenStax / Rice University",
+    "year": 2022,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-2",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-new-amsterdam-wall-street",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "New Amsterdam and the Origins of Wall Street"
+   },
+   "date": {
+    "start": 1624,
+    "end": 1664,
+    "precision": "year",
+    "display": "1624-1664"
+   },
+   "location": [
+    "New Amsterdam (modern New York City)"
+   ],
+   "actors": [
+    "Dutch West India Company",
+    "enslaved Africans",
+    "English military expedition"
+   ],
+   "summary_as_taught": "Founded in 1624 by the Dutch West India Company, New Amsterdam became a thriving fur-trade center that also relied on enslaved African labor and extended an unusual degree of religious toleration, even to Jewish settlers who faced discrimination elsewhere in Europe. When conflict broke out with Native Americans who refused Dutch demands for payment, the Dutch forced enslaved Africans to build defensive fortifications along the city's northern boundary — the street that ran along them became Wall Street. The Dutch held off Indigenous attacks but surrendered without a fight to an English naval expedition in 1664, which renamed the colony New York.",
+   "quote": {
+    "text": "The street that ran along these fortifications was known as Wall Street; it later became a major economic center and the home of the New York Stock Exchange.",
+    "locator": "p. 215"
+   },
+   "themes": [
+    "critical-eye",
+    "tolerance"
+   ],
+   "emphasis": 2,
+   "framing_notes": "The textbook draws a direct, deliberate line from enslaved forced labor to one of the world's most famous financial addresses, explicitly framing it as 'the often-forgotten role of enslaved Africans in building New York's infrastructure' — a hidden-history-restored point rather than a builders'-pride one.",
+   "source": {
+    "title": "World History, Volume 2: from 1400 (OpenStax) (Ch. 6 Pt. 1, pp. 205-217)",
+    "publisher": "OpenStax / Rice University",
+    "year": 2022,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-2",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  }
+ ]
+}

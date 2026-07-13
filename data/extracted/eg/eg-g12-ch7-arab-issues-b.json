@@ -96,7 +96,10 @@
       },
       "status": "verified",
       "alignment": {
-        "global_key": "resource-sovereignty"
+        "global_key": "resource-sovereignty",
+        "also": [
+          "suez-crisis-1956"
+        ]
       }
     },
     {
@@ -148,7 +151,10 @@
         "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Secondry/Secondry3/Term1/StudentBook/History_Sec3.pdf",
         "kind": "official-textbook"
       },
-      "status": "verified"
+      "status": "verified",
+      "alignment": {
+        "global_key": "six-day-war-1967"
+      }
     },
     {
       "id": "eg-october-war-1973",

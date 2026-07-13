@@ -1,0 +1,375 @@
+{
+  "_note": "Tier-3 audit of a haiku-primary single-jurisdiction draft (state d, gap-drafted). All 5 drafted quotes were verbatim but ran 3-4 sentences (over the 2-sentence/350-char rule) — each trimmed to its most striking 1-2 adjacent sentences, several swapped for a more vivid nearby line; every locator re-verified against the source PDF (world-history-v1-openstax.pdf, offset PDF_0indexed-9=printed). Selection-bias check against this unit's own section headings (per state-d audit duty) found THREE completely un-drafted named subsections carrying real textbook weight — al-Kahina/Cross-Cultural Interaction, The Fatimids, and the Leo Africanus 'Timbuktu in the Sixteenth Century' primary-source box — restored as new events. See CONSOLIDATION-LEDGER.md.",
+  "events": [
+    {
+      "id": "us-gao-islamization",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "The Islamization of Songhai and the Rise of Gao"
+      },
+      "date": {
+        "start": 700,
+        "end": 1050,
+        "precision": "century",
+        "display": "7th–11th century"
+      },
+      "location": [
+        "Gao",
+        "Niger River",
+        "West Africa",
+        "Songhai region",
+        "Middle Niger"
+      ],
+      "actors": [
+        "Songhai peoples",
+        "Sorko",
+        "Gabibi farmers",
+        "Muslim traders",
+        "Za dynasty"
+      ],
+      "summary_as_taught": "Beginning in the seventh century, the Niger River region became home to distinct peoples—the Gabibi farmers, Sorko river warriors, and Gow hunters—who maintained a balanced, multi-use economy. By the ninth century, horse-riding Songhai speakers migrated into the region and gradually conquered these groups, establishing Songhai identity and a state centered first at Kukiya. As contact with Muslim traders at Gao increased, especially by the tenth century (when Arab travelers noted Gao's strategic importance on trans-Saharan trade routes), the Songhai rulers converted to Islam in the eleventh century. This conversion marked the beginning of the Gao imperial period and transformed it into a major terminus linking North African and West African commerce.",
+      "quote": {
+        "text": "As a result of their contacts with Muslim traders, the rulers of Songhai were exposed to Islam and converted in the eleventh century, making theirs one of the first West African states to do so. This conversion marks the beginning of the Gao imperial period.",
+        "locator": "p. 648"
+      },
+      "themes": [
+        "state-building"
+      ],
+      "emphasis": 4,
+      "framing_notes": "The textbook emphasizes the gradual, economically driven nature of Islamization — trade contacts led to conversion, not conquest — presenting commercial integration as preceding religious change in West African state formation.",
+      "source": {
+        "title": "World History Volume 1 (OpenStax) (pp. 647–660)",
+        "publisher": "OpenStax, Rice University",
+        "year": 2023,
+        "grade": "college",
+        "url": "https://openstax.org/details/books/world-history-volume-1",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-mali-annexes-gao",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "Mali's Annexation of Gao and the Trans-Saharan Trade"
+      },
+      "date": {
+        "start": 1325,
+        "precision": "year",
+        "display": "c. 1325 CE"
+      },
+      "location": [
+        "Gao",
+        "Mali Empire",
+        "Niger River",
+        "West Africa"
+      ],
+      "actors": [
+        "Mali Empire",
+        "Gao",
+        "Songhai",
+        "Ibn Battuta (explorer)"
+      ],
+      "summary_as_taught": "By the eleventh century, Gao had flourished as a trading city on the Niger River, controlling access to trans-Saharan trade routes. However, in 1325, during the golden age of the Mali Empire, Mali's expansion brought Gao under its control. For the next century, Mali rulers profited from Gao's wealth and collected taxes from its kings. The explorer Ibn Battuta, traveling from Timbuktu to Gao in 1353, described it as a great town on the Niger, one of the finest and most fertile cities of the Sudan, showing Gao's continued importance despite Mali's overlordship.",
+      "quote": {
+        "text": "When the explorer Ibn Battuta arrived at Gao from Timbuktu in 1353, he described it as a \"great town on the Nile [Niger], one of the finest, biggest, and most fertile cities of the Sudan.\"",
+        "locator": "p. 649"
+      },
+      "themes": [
+        "golden-age"
+      ],
+      "emphasis": 3,
+      "framing_notes": "The textbook presents Mali's annexation as an economic appropriation — Mali captures the profitable trade hub and taxes it, but Gao retains its prosperity and importance — using the literal phrase \"the golden age of imperial Mali\" for the era.",
+      "source": {
+        "title": "World History Volume 1 (OpenStax) (pp. 647–660)",
+        "publisher": "OpenStax, Rice University",
+        "year": 2023,
+        "grade": "college",
+        "url": "https://openstax.org/details/books/world-history-volume-1",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-sunni-ali-songhai",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "Sunni Ali and the Rise of the Songhai Empire"
+      },
+      "date": {
+        "start": 1430,
+        "end": 1468,
+        "precision": "decade",
+        "display": "1430s–1468 CE"
+      },
+      "location": [
+        "Songhai",
+        "Gao",
+        "Timbuktu",
+        "Mali",
+        "Middle Niger",
+        "West Africa"
+      ],
+      "actors": [
+        "Sunni Ali",
+        "Mali Empire",
+        "Tuareg nomads",
+        "Islamic scholars",
+        "Songhai peoples"
+      ],
+      "summary_as_taught": "In the 1430s, as Mali's power waned, Sunni Ali led the Songhai people in a rebellion against Mali's rule and established the Songhai Empire as an independent power centered at Gao. Sunni Ali was a brilliant military commander who marshaled massive cavalry forces and a fleet of war canoes to expand Songhai territory dramatically, conquering Timbuktu, Djenné, and most of the Niger floodplain. Though Sunni Ali was Muslim, he showed little respect for Islamic law and campaigned against Muslim rivals, drawing harsh condemnation from Arabic-writing historians even as Songhai oral tradition remembers him as a great military hero and empire-founder.",
+      "quote": {
+        "text": "In the History of the Sudan, al-Sadi characterized Sunni Ali as \"a great oppressor and notorious evil-doer\" and reported that he \"tyrannized the scholars and holy men, killing them, insulting them, and humiliating them.\"",
+        "locator": "p. 650"
+      },
+      "themes": [
+        "heroism",
+        "critical-eye"
+      ],
+      "emphasis": 5,
+      "framing_notes": "The textbook stages a direct contest between two verdicts on the same ruler: the Arabic chronicler al-Sadi's condemnation (quoted above) against Songhai oral tradition's memory of Sunni Ali as \"a great general and conquering hero.\" Neither verdict is endorsed as final — the chapter uses the gap itself to teach that the same historical figure is remembered differently depending on the source's position.",
+      "source": {
+        "title": "World History Volume 1 (OpenStax) (pp. 647–660)",
+        "publisher": "OpenStax, Rice University",
+        "year": 2023,
+        "grade": "college",
+        "url": "https://openstax.org/details/books/world-history-volume-1",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-timbuktu-leo-africanus",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "Timbuktu in the Sixteenth Century, Through Leo Africanus's Eyes"
+      },
+      "date": {
+        "start": 1500,
+        "end": 1526,
+        "precision": "century",
+        "display": "early 16th century (published 1526)"
+      },
+      "location": [
+        "Timbuktu",
+        "Songhai Empire"
+      ],
+      "actors": [
+        "Leo Africanus (al-Hasan ibn Muhammad al-Wazzan al-Zayyati)",
+        "Pope Leo X"
+      ],
+      "summary_as_taught": "The chapter's 'In Their Own Words' box presents Leo Africanus — born in Spain, educated in Fez, captured and enslaved by Christian pirates before being presented to Pope Leo X, who commissioned his 1526 survey of Africa — describing a wealthy, well-ordered Timbuktu: stone temples and palaces, numerous artisans and cloth merchants, canals fed by the flooding Niger, a magnificently organized royal court with thousands of horsemen, and a peaceable populace who walk the city at night playing music and dancing. His account also notes veiled women, abundant enslaved labor, and a king who sells war captives, even children, into the market.",
+      "quote": {
+        "text": "The people of Timbuktu are of a peaceful nature. They have a custom of almost continuously walking about the city in the evening (except for those that sell gold), between 10 pm and 1 am, playing musical instruments and dancing.",
+        "locator": "p. 651 (Leo Africanus, Description of Africa)"
+      },
+      "themes": [
+        "common-life",
+        "golden-age"
+      ],
+      "emphasis": 4,
+      "framing_notes": "The textbook presents this eyewitness account largely without comment, letting Leo Africanus's own words carry both the city's cosmopolitan wealth and its casual mention of domestic slavery ('The citizens have at their service many slaves, both men and women') side by side, in the same voice — the chapter's guiding questions ask what the account reveals about Timbuktu's economy, not about the enslaved people within it.",
+      "source": {
+        "title": "World History Volume 1 (OpenStax) (pp. 647–660)",
+        "publisher": "OpenStax, Rice University",
+        "year": 2023,
+        "grade": "college",
+        "url": "https://openstax.org/details/books/world-history-volume-1",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-al-kahina-berber-resistance",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "Al-Kahina, \"the Queen of the Berbers,\" Resists the Islamic Conquest of North Africa"
+      },
+      "date": {
+        "start": 698,
+        "end": 703,
+        "precision": "year",
+        "display": "698–703 CE"
+      },
+      "location": [
+        "Algeria",
+        "Tabarka, Tunisia",
+        "North Africa"
+      ],
+      "actors": [
+        "al-Kahina",
+        "indigenous Berber (Amazigh) coalition",
+        "Umayyad Islamic forces"
+      ],
+      "summary_as_taught": "After Byzantine Carthage fell to Umayyad armies in 698, Islamic forces turned toward al-Kahina, a Berber leader called \"the Queen of the Berbers\" and likely a Christian convert, who forged a coalition of indigenous African forces against the Islamic advance. Based in Algeria, she defeated an Islamic army sent from Egypt in 698 — but five years later a more determined Islamic force defeated her at Tabarka in Tunisia, clearing the way, with the help of Islamized Africans, for Arab control of North Africa by 709.",
+      "quote": {
+        "text": "With her power based in Algeria, al-Kahina roundly defeated an Islamic army sent from Egypt in 698, but five years later, a more determined Islamic vanguard bested her at Tabarka in Tunisia.",
+        "locator": "p. 651"
+      },
+      "themes": [
+        "women-rising"
+      ],
+      "emphasis": 3,
+      "framing_notes": "A named woman leader given her own military victory and eventual defeat in the textbook's own narrative voice, in a section otherwise organized around dynasties and trade empires. Her ultimate defeat is narrated as the clearing of the way for Arab control, not as a nation's own reckoning with loss — this is an outside-observer's account of a North African resistance, not al-Kahina's own tradition telling the story.",
+      "source": {
+        "title": "World History Volume 1 (OpenStax) (pp. 647–660)",
+        "publisher": "OpenStax, Rice University",
+        "year": 2023,
+        "grade": "college",
+        "url": "https://openstax.org/details/books/world-history-volume-1",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-fatimid-caliphate-cairo",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "The Fatimid Caliphate: A Shi'ite Rival Rises in Cairo"
+      },
+      "date": {
+        "start": 900,
+        "end": 1175,
+        "precision": "century",
+        "display": "10th century – 1170s"
+      },
+      "location": [
+        "Cairo, Egypt",
+        "Maghreb",
+        "Palestine",
+        "Syria",
+        "Arabian Peninsula"
+      ],
+      "actors": [
+        "Abdullah al-Mahdi Billah",
+        "Fatimid missionaries and rulers",
+        "Zirid emirs",
+        "Christian crusaders",
+        "Saladin"
+      ],
+      "summary_as_taught": "Beginning in the tenth century, Fatimid missionaries and armies — a Shi'ite dynasty independent of the Sunni Abbasid Caliphate — captured Muslim strongholds across the Maghreb and then Egypt, Palestine, Syria and parts of Arabia, establishing a rival caliphate in Cairo and building institutions of learning like the Al-Azhar Mosque. Having themselves experienced persecution as outsiders, the Fatimids ruled with religious tolerance toward Christians, Jews and Sunni Muslims. The caliphate weakened through Zirid rebellion, crusader incursions that briefly made Egypt a crusader protectorate, and internal power struggles, until the Kurdish general Saladin expelled the crusaders in 1169 and brought Egypt back into the Sunni Abbasid fold a few years later.",
+      "quote": {
+        "text": "Having experienced persecution and status as outsiders, the Fatimids were religiously tolerant and did not attempt to forcibly convert Christians, Jewish people, or Sunni Muslims.",
+        "locator": "p. 652"
+      },
+      "themes": [
+        "tolerance"
+      ],
+      "emphasis": 3,
+      "framing_notes": "The chapter frames Fatimid tolerance as flowing directly from their own experience of persecution and outsider status, a causal link it states rather than merely implies. Divergence-watch: Saladin's 1169 expulsion of the crusaders from Egypt, narrated here in a single clause as the Fatimid caliphate's endpoint, is the same Saladin whose decisive 1187 victory Egypt's own lane teaches at length and with pride as 'The Battle of Hattin and the Liberation of Jerusalem' (eg-battle-hattin, tagged to this project's crusades key) — this US world-history chapter carries Saladin's earlier, lower-profile Egyptian campaign that Egypt's own chapter does not cover.",
+      "alignment": {
+        "global_key": "crusades",
+        "also": [
+          "fatimid-caliphate"
+        ]
+      },
+      "source": {
+        "title": "World History Volume 1 (OpenStax) (pp. 647–660)",
+        "publisher": "OpenStax, Rice University",
+        "year": 2023,
+        "grade": "college",
+        "url": "https://openstax.org/details/books/world-history-volume-1",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-almoravid-reform-movement",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "The Almoravid Rise and Islamic Reformation in the Maghreb"
+      },
+      "date": {
+        "start": 1039,
+        "end": 1085,
+        "precision": "decade",
+        "display": "1039–1085 CE"
+      },
+      "location": [
+        "Sahara",
+        "Morocco",
+        "Maghreb",
+        "Spain (Al-Andalus)",
+        "West Africa"
+      ],
+      "actors": [
+        "Ibn Yasin",
+        "Almoravid movement",
+        "Sanhaja tribes",
+        "Marrakesh"
+      ],
+      "summary_as_taught": "In 1039, the Islamic jurist Ibn Yasin settled among the Sanhaja tribes of the Sahara to reform them according to strict Sunni Islamic law (Malikite interpretation). Over a decade, he rigorously trained the tribes, imposing severe discipline and punishing those who failed to meet his standards. When he was expelled for his harshness, Ibn Yasin formed the Almoravid movement ('those of the oneness') with followers from the Sanhaja. Beginning in 1052, the Almoravids launched military campaigns to conquer the entire Maghreb, capturing trans-Saharan trade routes and establishing their capital at Marrakesh in 1070. By 1085, they had extended their empire from the southern Sahara through North Africa into Spain, becoming a major Islamic power that spread Sunni Islam and Maliki legal doctrine.",
+      "quote": {
+        "text": "After more than a decade among the Djuddala, during which time he alienated several leading members of the tribe, Ibn Yasin himself was expelled. Under Ibn Yasin's direction the Almoravids became zealous reformers committed to imposing his version of Islam on the people of the Maghreb.",
+        "locator": "p. 652"
+      },
+      "themes": [
+        "reform"
+      ],
+      "emphasis": 4,
+      "framing_notes": "The textbook presents the Almoravids as a religiously driven reform movement, stricter and more militant than earlier West African Islam, contrasting them explicitly with the Fatimids' tolerance in the same section ('Unlike the Fatimids of Egypt, the Almoravids were intolerant of any other faith, including mystic Islamic Sufism and sects of Sunni Islam').",
+      "source": {
+        "title": "World History Volume 1 (OpenStax) (pp. 647–660)",
+        "publisher": "OpenStax, Rice University",
+        "year": 2023,
+        "grade": "college",
+        "url": "https://openstax.org/details/books/world-history-volume-1",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-almohad-reform-movement",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "The Almohad Rise and the Cosmopolitan Counter-Reformation"
+      },
+      "date": {
+        "start": 1130,
+        "end": 1160,
+        "precision": "decade",
+        "display": "1130–1160 CE"
+      },
+      "location": [
+        "Atlas Mountains",
+        "Maghreb",
+        "Morocco",
+        "Spain",
+        "Mediterranean coast"
+      ],
+      "actors": [
+        "Ibn Tumart",
+        "Almohad movement",
+        "Masmuda tribes",
+        "Almoravid Empire"
+      ],
+      "summary_as_taught": "Ibn Tumart, a Masmuda tribesman from the Atlas Mountains, launched a counter-movement against the rigid literalism of Almoravid Islam. Having studied Islamic jurisprudence across the Muslim world, Ibn Tumart developed a more cosmopolitan vision that rejected all existing schools of Islamic law as heretical, and was strict enough in enforcing his own version of the faith that he was said to have pulled his own sister off her horse for riding unveiled. His followers, the Almohads ('those of the oneness'), recruited Masmuda nomads who had escaped Almoravid control in the mountains. By 1130, Ibn Tumart's influence extended across the region; after his death that year, his successors captured Marrakesh in 1147 and gradually conquered the entire Maghreb and Muslim Spain by 1200. Though ultimately short-lived, the Almohads spread Islam and the Arabic language across North Africa.",
+      "quote": {
+        "text": "He once pulled his sister off the horse she was riding because she was not wearing a veil.",
+        "locator": "p. 654"
+      },
+      "themes": [
+        "reform"
+      ],
+      "emphasis": 4,
+      "framing_notes": "The textbook pairs Ibn Tumart's 'more cosmopolitan outlook' — his rejection of all existing legal schools as heretical, his broader education — with this single vivid anecdote of personal strictness toward his own family, letting the two sit side by side without resolving whether he is best understood as an intellectual reformer or a zealot.",
+      "source": {
+        "title": "World History Volume 1 (OpenStax) (pp. 647–660)",
+        "publisher": "OpenStax, Rice University",
+        "year": 2023,
+        "grade": "college",
+        "url": "https://openstax.org/details/books/world-history-volume-1",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    }
+  ]
+}

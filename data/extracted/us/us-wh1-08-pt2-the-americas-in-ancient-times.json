@@ -1,0 +1,222 @@
+{
+ "_note": "US World History Volume 1, Chapter 8 Part 2: Early Cultures and Civilizations in the Americas, OpenStax, extracted 2026-07-13, audited 2026-07-13. Gaze material: the US classroom teaching Mesoamerican/Andean pasts also taught from inside by the Mexico lane (Olmec, Teotihuacán, Maya).",
+ "events": [
+  {
+   "id": "us-olmec-civilization-mesoamerica-first",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "The Olmec: Mesoamerica's First Complex Civilization"
+   },
+   "date": {
+    "start": -1350,
+    "end": -400,
+    "precision": "era",
+    "display": "c. 1350–400 BCE"
+   },
+   "location": ["San Lorenzo", "La Venta", "Veracruz", "Mesoamerica"],
+   "actors": ["Olmec"],
+   "summary_as_taught": "The Olmec emerged as Mesoamerica's first complex civilization around 1200 BCE; construction at its founding center, San Lorenzo in modern Veracruz, stretches back to about 1350 BCE, where the Olmec built a large earthen platform, water reservoirs, drainage systems, and massive carved stone heads — some weighing fifty tons, carved from volcanic basalt sourced up to ninety miles away and transported by raft and roller. Scholars infer a highly organized society with a defined elite able to command large, likely free, labor forces. San Lorenzo declined in the tenth century BCE and La Venta rose in its place, becoming the dominant Olmec city by 900 BCE, covering nearly 500 acres and housing up to 18,000 people, its temples aligned north-south to link rulers to the supernatural — a design later adopted by the Maya. Olmec art depicted a pantheon including a dragon god, a were-jaguar, and the feathered serpent, and the culture's ball games and calendar spread widely enough that some scholars call the Olmec a 'mother culture' for later Mesoamerican states, though the textbook stresses the extent of that influence 'is a question we may never answer with certainty.' The civilization disappeared around 400 BCE as cultures like the Zapotec (at Monte Albán) and Teotihuacán began to rise in its wake.",
+   "quote": {
+    "text": "The massive stone heads and other sculptures, some weighing as much as fifty tons, were carved from volcanic basalt that came from as far as ninety miles away and was likely brought by raft for part of the way and on rollers over land.",
+    "locator": "Chapter 8, Section 8.2 (Olmec Culture), p. 324"
+   },
+   "themes": ["builders"],
+   "emphasis": 5,
+   "framing_notes": "The US textbook presents the Olmec as Mesoamerica's foundational civilization, emphasizing engineering feats (the basalt heads' ninety-mile transport) as proof of organizational sophistication, while repeatedly flagging the limits of the evidence ('we can only speculate,' 'a question we may never answer with certainty'). Divergence-watch: Mexico's own textbook (mx-olmec-mother-culture) teaches the Olmec with the same 'mother culture' framing and the same emphasis on monumental building, but adds what this US telling omits — the Nahuatl-derived name meaning ('people of the rubber country'), a claimed hieroglyphic writing tradition (900-650 BCE), and the name San Lorenzo Tenochtitlán for the founding city, tying the Olmec more directly into a continuous Mexican national story than the US chapter's more detached, comparative-civilizations framing.",
+   "source": {
+    "title": "World History Volume 1 (OpenStax) (pp. 323-325)",
+    "url": "https://openstax.org/details/books/world-history-volume-1",
+    "year": 2024,
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-teotihuacan-empire-trade-dominance",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "Teotihuacán: The Metropolis of Mesoamerica"
+   },
+   "date": {
+    "start": -400,
+    "end": 650,
+    "precision": "era",
+    "display": "c. 400 BCE–6th–7th centuries CE"
+   },
+   "location": ["Teotihuacán", "northeast of Mexico City", "Mesoamerica"],
+   "actors": ["Teotihuacanos", "Zapotec", "Maya"],
+   "summary_as_taught": "Teotihuacán, a massive city northeast of Mexico City, grew from a settlement founded around 400 BCE into one of the largest cities in the world by 300 CE, with about 100,000 people, and dominated Mesoamerican trade in obsidian, salt, cotton, cacao, and marine shells until its decline in the sixth-seventh centuries CE. The city was organized around the Avenue of the Dead, flanked by the Pyramid of the Sun (197 feet, c. 100 CE) and Pyramid of the Moon (141 feet, c. 250 CE), with the Citadel's Temple of Quetzalcoatl and elite apartment compounds decorated with frescoes of priests, gods, and warriors — some showing rulers in imported quetzal feathers from as far as Guatemala. Teotihuacán projected power through trade, military force, and diplomacy: sculptures at the Zapotec capital of Monte Albán show peaceful diplomatic contact, while evidence from Maya sites shows more forceful intervention, including a probable coup orchestrated at Tikal in 378 CE.",
+   "quote": {
+    "text": "By 300, the growing city had a population of about 100,000, making it one of the largest cities in the world at the time",
+    "locator": "Chapter 8, Section 8.2 (Complex Civilizations in Mesoamerica), p. 328"
+   },
+   "themes": ["builders", "taught-the-world"],
+   "emphasis": 4,
+   "framing_notes": "The textbook frames Teotihuacán as a classical Mesoamerican metropolis rivaling Old World cities in scale, projecting cultural and political influence outward onto neighboring civilizations (Zapotec, Maya) through trade, diplomacy, and force. Divergence-watch: Mexico's own textbook (mx-teotihuacan-great-city) gives a higher population estimate (125,000) and foregrounds the Nahuatl name Teotihuacan means — 'the place where men become gods,' a name the Aztecs themselves later gave the ruined city — a detail of retrospective national meaning-making this US chapter does not carry.",
+   "source": {
+    "title": "World History Volume 1 (OpenStax) (pp. 327-329)",
+    "url": "https://openstax.org/details/books/world-history-volume-1",
+    "year": 2024,
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-maya-civilization-writing-collapse",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "Maya Civilization: Writing, City-States, and the Classic Collapse"
+   },
+   "date": {
+    "start": -600,
+    "end": 900,
+    "precision": "era",
+    "display": "c. 600 BCE–900 CE (Classic period)"
+   },
+   "location": ["Central America", "Maya heartland", "Yucatán", "Tikal", "Palenque", "Calakmul"],
+   "actors": ["Maya"],
+   "summary_as_taught": "Evidence of urban development in the Maya heartland dates to before 600 BCE, and by 250 BCE powerful city-states had emerged; the Early Classic period (250-600 CE) saw major cities like Tikal, Calakmul, and El Mirador (100,000 people at its height). The Maya adapted Olmec-derived features — the were-jaguar, the ritual ball game, possibly the calendar system — but, unlike most Mesoamerican peoples, developed a phonetically based writing system that scholars have since decoded, letting historians read Maya political histories, ritual descriptions, battle records, and genealogies directly from stone monuments. During the Classic period (250-900 CE), some forty city-states, each ruled by a 'divine lord,' fought frequent wars for tribute and ritual purposes while rarely annexing each other outright; Maya religion centered on ancestor veneration, bloodletting rituals releasing a sacred essence called chu'ulel, and human sacrifice of war captives, including losers of the ritual ball game. Classic Maya civilization collapsed rapidly in the ninth century CE — the textbook weighs epidemic disease, invasion, natural disaster, internal revolt, and environmental degradation (deforestation-driven soil erosion under population pressure) as likely-combined causes — but Maya civilization was reborn in the Yucatán and endured into the sixteenth century and the Spanish arrival. A sidebar explicitly debunks the 2012 Hollywood 'Maya apocalypse' myth: the Maya Long Count's Great Cycle ending in 2012 CE would have simply started a new 5,125-year cycle, celebrated with festivities, not feared as the end of the world.",
+   "quote": {
+    "text": "One of the reasons we know so much about the Maya is that, unlike some other Mesoamerican civilizations, they created a writing system that scholars have been able to decode and read",
+    "locator": "Chapter 8, Section 8.2 (Maya Culture), p. 332"
+   },
+   "themes": ["knowledge-quest", "inner-war"],
+   "emphasis": 5,
+   "framing_notes": "The textbook credits the Maya's own writing system as the reason 'we know so much' about them, framing modern decipherment as a knowledge achievement in its own right, and treats the Classic collapse as a genuinely open, multi-causal historical question rather than a settled verdict. The Maya-on-Maya warfare among city-states sharing one language and culture is described in terms structurally similar to how the corpus's own Sengoku-era Japan material teaches an 'inner-war' among fragmented but related polities. Divergence-watch: Mexico's own textbook (mx-maya-civilization) foregrounds continuity instead of collapse — 'the only culture that survived all three horizons... until the arrival of the Spaniards in 1521' — where this US chapter's narrative arc centers on the ninth-century collapse and treats the post-Classic Yucatán 'rebirth' as a coda.",
+   "source": {
+    "title": "World History Volume 1 (OpenStax) (pp. 330-334)",
+    "url": "https://openstax.org/details/books/world-history-volume-1",
+    "year": 2024,
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-chavin-culture-andean-religion",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "The Chavín Culture: Religious and Artistic Unification in the Andes"
+   },
+   "date": {
+    "start": -900,
+    "end": -200,
+    "precision": "era",
+    "display": "c. 900–200 BCE"
+   },
+   "location": ["Andes Mountains", "Chavín de Huántar", "Peru", "Coastal and Andean Peru"],
+   "actors": ["Chavín people"],
+   "summary_as_taught": "Around 900 BCE, the Chavín culture expanded across the Andes region, opening what archaeologists call the Early Horizon; its distinctive pottery style, depicting people, deities, and animals in a flowing, balanced manner, spread throughout the region. The name comes from Chavín de Huántar, over ten thousand feet up in the Andes, whose temple complex — facing the rising sun and threaded with a maze of tunnels — held a large sculpture, El Lanzón ('great lance'), possibly the culture's chief deity, mixing human and animal features (flared nostrils, bared teeth, fangs, claws) meant to awe residents and visitors. The site itself was a religious rather than population center — only about 2,500 people by 200 BCE — but by around 400 BCE its religious and artistic influence had spread far across the Andes, whether by trade or warfare the textbook says is unclear, bringing with it innovations in textile-weaving and gold, silver, and copper metalworking. Beginning around 200 BCE, Chavín's influence waned amid rising regional warfare (evidenced by new defensive walls), and the region fragmented into the successor civilizations of the Moche, Nazca, and Tiwanaku.",
+   "quote": {
+    "text": "The site's importance lay in its role as a religious or ceremonial site, not as a population center. But by around 400 BCE, the Chavín religion and culture had spread far and wide across the Andes region.",
+    "locator": "Chapter 8, Section 8.2 (Early Cultures and Civilizations in South America), p. 334"
+   },
+   "themes": ["art-soul", "builders"],
+   "emphasis": 3,
+   "framing_notes": "The textbook presents Chavín as evidence of religious and artistic unification achieved without political conquest — a shared style and cult spreading across a vast, ecologically fragmented territory through means (trade or warfare) it explicitly declines to resolve. Its eventual fragmentation is attributed to rising regional warfare rather than any single collapse event.",
+   "source": {
+    "title": "World History Volume 1 (OpenStax) (pp. 333-335)",
+    "url": "https://openstax.org/details/books/world-history-volume-1",
+    "year": 2024,
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-moche-nazca-tiwanaku-andean-civilizations",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "The Moche, Nazca, and Tiwanaku: Andean Civilizations After Chavín"
+   },
+   "date": {
+    "start": -200,
+    "end": 1000,
+    "precision": "era",
+    "display": "c. 200 BCE–1000 CE"
+   },
+   "location": ["Peru", "northern Peru", "southern Peru", "Lake Titicaca", "Andes Mountains"],
+   "actors": ["Moche", "Nazca", "Tiwanaku"],
+   "summary_as_taught": "After Chavín's influence waned around 200 BCE, the Andes fragmented into distinct regional civilizations. The Moche, in northern Peru, built pyramid cities at Sipán, Moche, and Cerro Blanco atop sophisticated irrigation agriculture, formed a militaristic, politically organized state whose art depicts warriors, torture, and violence, and stratified society into divine kings, nobles, bureaucrats, and laboring commoners. Far south, the Nazca (also from c. 200 BCE) lived mostly in small villages sustained by river irrigation in an otherwise rainless desert, gathered for pilgrimage and fertility ritual at the ceremonial center Cahuachi, and etched the enormous Nazca Lines — geoglyphs of animals and geometric shapes up to 1,200 feet long — by clearing surface stone to reveal the different-colored ground beneath. The Tiwanaku, near Lake Titicaca, built large stone structures decorated with carved 'trophy heads' (possibly ancestors or gods of conquered peoples), supported perhaps 40,000 people and several satellite cities through canal-irrigated potato farming and llama caravans, and may have run a small colonial system reaching the Pacific coast and eastern Andes. The Moche and Nazca vanished by 500-600 CE and Tiwanaku by about 1000 CE, likely from environmental pressures (Tiwanaku possibly from Lake Titicaca flooding its farmland); their successors, the Wari and Chimor, in turn gave way — Chimor only in the 1400s, conquered by the rising Inca.",
+   "quote": {
+    "text": "The Moche civilization emerged in northern Peru and made major settlements with large pyramid-style architecture",
+    "locator": "Chapter 8, Section 8.2 (Early Cultures and Civilizations in South America), p. 335"
+   },
+   "themes": ["builders", "state-building"],
+   "emphasis": 4,
+   "framing_notes": "The textbook presents these three civilizations as parallel adaptations to distinct Andean ecologies — the Moche through military-bureaucratic statecraft, the Nazca through ritual/artistic expression in a village-based confederation, the Tiwanaku through highland irrigation and long-distance trade — and repeatedly attributes their disappearance to environmental vulnerability rather than conquest or war, up until Chimor's eventual conquest by the Inca closes the chapter's Andean narrative.",
+   "source": {
+    "title": "World History Volume 1 (OpenStax) (pp. 335-337)",
+    "url": "https://openstax.org/details/books/world-history-volume-1",
+    "year": 2024,
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-adena-hopewell-mound-builders-eastern-woodlands",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "Adena and Hopewell: Mound-Building Cultures of the Eastern Woodlands"
+   },
+   "date": {
+    "start": -1000,
+    "end": 400,
+    "precision": "era",
+    "display": "c. 1000 BCE (Adena)–4th century CE (Hopewell decline)"
+   },
+   "location": ["Ohio River valley", "Newark Ohio", "Eastern Woodlands"],
+   "actors": ["Adena people", "Hopewell people"],
+   "summary_as_taught": "North America's earliest complex societies emerged in the Ohio River valley around 1000 BCE, when mound-building became common in the Eastern Woodlands. The Adena culture, named for a mound excavated in Ohio in 1901, built burial mounds that grew over generations as more dead — decorated with red ocher and buried with jewelry, tools, shells, and smoking pipes — were added. Around 200 BCE the larger Hopewell tradition emerged and spread through a shared trade network: its namesake 130-acre Ohio earthwork encloses thirty-eight mounds, and a second Hopewell site near Newark, Ohio featured earthen enclosures and an observation circle precisely aligned to the moon's movement, likely used to predict lunar eclipses and seasonal events. Politically decentralized and 'mostly egalitarian,' with no powerful rulers but specialized roles for healers, clan leaders, and astronomical-ritual specialists, Hopewell communities buried their dead leaders together across kin groups and moved copper from Lake Superior, mica from the Appalachians, obsidian from the Rocky Mountains, and shells from the Gulf coast along river and village trade routes spanning much of the continent. The tradition declined in the fourth century CE, its mound-building and trade waning for reasons the textbook says are unclear, 'possibly' the breakdown of kin-group alliances over 'underlying religious issues.'",
+   "quote": {
+    "text": "Another Hopewell site located near Newark, Ohio, is equally impressive, with earthen enclosures, mounds, and an observation circle all organized to align with the movement of the moon and likely used to predict lunar eclipses and other seasonal events.",
+    "locator": "Chapter 8, Section 8.2 (Mound-Building Cultures in the Eastern Woodlands), p. 339"
+   },
+   "themes": ["builders", "knowledge-quest", "common-life"],
+   "emphasis": 4,
+   "framing_notes": "The textbook stresses that Hopewell achieved architectural, astronomical, and trade sophistication without centralized political hierarchy — 'decentralized and mostly egalitarian,' complexity without kings — framing this explicitly as a contrast to Old World and Mesoamerican civilizational models built around powerful rulers. The Newark observation circle's lunar alignment is presented as evidence of genuine astronomical knowledge, not merely ceremonial guesswork.",
+   "source": {
+    "title": "World History Volume 1 (OpenStax) (pp. 338-340)",
+    "url": "https://openstax.org/details/books/world-history-volume-1",
+    "year": 2024,
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-turtle-island-origin-story-eastern-woodlands",
+   "country": "US",
+   "subject": "literature",
+   "title": {
+    "en": "Turtle Island: An Eastern Woodlands Origin Story"
+   },
+   "date": {
+    "start": -1000,
+    "end": 1936,
+    "precision": "legendary",
+    "display": "Oral tradition of unknown antiquity; illustrated in a 1936 painting by Seneca artist Ernest Smith"
+   },
+   "location": ["Eastern Woodlands", "North America"],
+   "actors": ["Eastern Woodlands Indigenous peoples", "Sky Woman", "Ernest Smith"],
+   "summary_as_taught": "Because the Native American builders of the Eastern Woodlands' earthen mounds left no written explanation of their meaning, the textbook turns to a widespread oral origin story — preserved in numerous versions across the region's Indigenous groups — as one tool for understanding them. In it, the world is built from earth piled onto the shell of a great turtle, which grows to support all life; some versions open with a great flood after which animals dive to retrieve earth from below the water, others feature a woman with supernatural power who descends or falls from the heavens to create the world on the turtle's back. Across every version, the turtle itself symbolizes life. The textbook illustrates the story with Sky Woman, a 1936 oil painting by twentieth-century Seneca artist Ernest Smith, and speculates — without claiming proof — that the mounds' safety from river flooding may have reinforced this turtle-and-water symbolism for the people who built them.",
+   "quote": {
+    "text": "Some versions of the story begin with a great flood, after which animals work diligently to bring up earth from below the water to place on the turtle's back.",
+    "locator": "Chapter 8, Section 8.2 (Turtle Island, \"Beyond the Book\"), p. 340"
+   },
+   "themes": ["word-power"],
+   "emphasis": 3,
+   "framing_notes": "This is a 'Beyond the Book' sidebar treating an Indigenous oral tradition as primary evidence in its own right, presented on equal footing with archaeological interpretation rather than as folklore illustration — the textbook explicitly poses its own connective theory (mounds as flood refuges echoing the turtle-in-water story) as an open question for the reader ('why or why not?') rather than settled fact.",
+   "source": {
+    "title": "World History Volume 1 (OpenStax) (pp. 340-341)",
+    "url": "https://openstax.org/details/books/world-history-volume-1",
+    "year": 2024,
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  }
+ ]
+}

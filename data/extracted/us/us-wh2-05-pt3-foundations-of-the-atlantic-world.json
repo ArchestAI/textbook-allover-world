@@ -1,0 +1,340 @@
+{
+ "_note": "Tier-3 audit of a full deepseek draft (0 mechanical problems on round 0 — all 5 quotes were already genuinely verbatim, a clean batch compared to this unit's siblings). Fixed a schema slip: all five events carried subject 'national-history' though this is the World History Vol. 2 book (every sibling wh2 file uses 'world-history'). Theme corrections: dropped 'foreign-exploitation' from two events where it was a false-friend (that spirit is reserved for a homeland's own economy hollowed by foreign imports/finance — Egypt/Iran-style — not the transatlantic slave trade or the domestic legal category of chattel slavery). Added three events for real textbook-weighted content the draft skipped entirely: the mercantilism critics' Dueling Voices box (Hume and Adam Smith, printed against Thomas Mun), enslaved people's resilience and resistance (a distinct, dignity-centered passage the draft's horror-focused events left uncovered), and the chapter's own counter-narrative opening on Comanche adaptation and Indigenous diplomats traveling to Europe.",
+ "events": [
+  {
+   "id": "us-mercantilism-theory",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "The Rise of Mercantilism"
+   },
+   "date": {
+    "start": 1500,
+    "end": 1800,
+    "precision": "century",
+    "display": "16th-18th centuries"
+   },
+   "location": [
+    "Europe (France, England, Netherlands)"
+   ],
+   "actors": [
+    "European monarchs",
+    "merchants",
+    "Thomas Mun"
+   ],
+   "summary_as_taught": "The chapter explains mercantilism as the economic theory that drove European colonization: a nation's power depended on the gold and silver it held, so a favorable balance of trade — exporting more than it imported — was essential, and since the world's wealth was assumed finite, one nation's gain was necessarily another's loss. Colonies existed to supply raw materials cheaply and to buy the home country's finished goods in return, and governments used tariffs, import bans, and monopolies to enforce the system.",
+   "quote": {
+    "text": "The ordinary means therefore to increase our wealth and treasure is by Forraign Trade, wherein wee must ever observe this rule; to sell more to strangers yearly than wee consume of theirs in value.",
+    "locator": "p. 189"
+   },
+   "themes": [],
+   "emphasis": 3,
+   "framing_notes": "The textbook presents mercantilism analytically rather than endorsing it, and signals its skepticism early by quoting a defender (Thomas Mun) in his own 1664 words before turning to the theory's critics in the following pages.",
+   "source": {
+    "title": "World History, Volume 2: from 1400 (OpenStax) (Ch. 5 Pt. 3, pp. 180-204)",
+    "publisher": "OpenStax / Rice University",
+    "year": 2022,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-2",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-french-mercantilism-colbert",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "French Mercantilism under Louis XIV and Colbert"
+   },
+   "date": {
+    "start": 1661,
+    "end": 1683,
+    "precision": "decade",
+    "display": "c. 1661-1683"
+   },
+   "location": [
+    "France",
+    "Versailles"
+   ],
+   "actors": [
+    "Louis XIV",
+    "Jean-Baptiste Colbert"
+   ],
+   "summary_as_taught": "The chapter presents France as the prime example of mercantilist policy in action. Louis XIV, an absolute monarch who required his nobles to live at Versailles competing for his favor rather than plotting revolts at home, personally scrutinized state affairs down to troop movements and road building. His minister Colbert raised tariffs, banned some imports outright, granted manufacturing monopolies, enforced quality standards on French exports, and built a merchant marine to keep shipping profits — and a wartime fleet — in French hands.",
+   "quote": {
+    "text": "\"L'etat, c'est moi\" (\"I am the state\"), he once famously proclaimed.",
+    "locator": "p. 184"
+   },
+   "themes": [
+    "state-building"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The textbook uses France as the exemplar of mercantilism in action, drawing an explicit line from Louis XIV's absolute, unchecked authority to the degree of economic control only such a state could exert.",
+   "source": {
+    "title": "World History, Volume 2: from 1400 (OpenStax) (Ch. 5 Pt. 3, pp. 180-204)",
+    "publisher": "OpenStax / Rice University",
+    "year": 2022,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-2",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-mercantilism-critics-hume-smith",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "Mercantilism's critics: Hume and Adam Smith make the case for free trade"
+   },
+   "date": {
+    "start": 1752,
+    "end": 1776,
+    "precision": "year",
+    "display": "1752-1776"
+   },
+   "location": [
+    "Scotland",
+    "Britain",
+    "Europe"
+   ],
+   "actors": [
+    "David Hume",
+    "Adam Smith",
+    "Thomas Mun"
+   ],
+   "summary_as_taught": "Mercantilism had influential critics. The Scottish philosopher David Hume argued that flooding an economy with gold would simply raise prices until no one could afford anything, undercutting the premise that hoarding precious metals built lasting wealth. His countryman Adam Smith went further: trade was not zero-sum, and a nation prospered more by specializing in what it made best and trading for the rest than by trying to produce everything at home behind tariff walls. The textbook stages this as a direct debate, printing Thomas Mun's 1664 defense of mercantilism as \"the great Revenue of the King, the honour of the Kingdom\" beside Smith's 1776 attack on the whole system as a scheme serving merchants and manufacturers at consumers' expense.",
+   "quote": {
+    "text": "It cannot be very difficult to determine who have been the contrivers of this whole mercantile system; not the consumers, we may believe, whose interest has been entirely neglected; but the producers, whose interest has been so carefully attended to.",
+    "locator": "p. 190"
+   },
+   "themes": [
+    "critical-eye"
+   ],
+   "emphasis": 4,
+   "framing_notes": "This subsection ('Mercantilism and Its Critics') and its dedicated 'Dueling Voices' primary-source box, printing Mun and Smith against each other in their own words, were entirely absent from the original draft — restored here. The chapter does not resolve the debate for students; it hands them both sides and asks them to weigh which one holds up.",
+   "source": {
+    "title": "World History, Volume 2: from 1400 (OpenStax) (Ch. 5 Pt. 3, pp. 180-204)",
+    "publisher": "OpenStax / Rice University",
+    "year": 2022,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-2",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-triangular-trade-middle-passage",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "The Triangular Trade and the Middle Passage"
+   },
+   "date": {
+    "start": 1450,
+    "end": 1800,
+    "precision": "era",
+    "display": "15th-early 19th centuries"
+   },
+   "location": [
+    "Atlantic Ocean",
+    "West Africa",
+    "Caribbean",
+    "Europe"
+   ],
+   "actors": [
+    "European slave traders",
+    "African slave traders",
+    "enslaved Africans"
+   ],
+   "summary_as_taught": "The chapter describes the triangular trade linking Europe, Africa, and the Americas: European manufactured goods bought captives in Africa, those captives were shipped across the Atlantic on the Middle Passage to labor on plantations, and the crops they produced were shipped on to Europe. Roughly twelve million Africans were forcibly transported between the late fifteenth and early nineteenth centuries, and some two million died on the crossing itself — packed into holds with only inches of headroom, fed once a day, and, in the case of the ship Zong in 1781, thrown overboard alive by a captain exploiting an insurance policy that paid only for captives \"lost at sea.\"",
+   "quote": {
+    "text": "Realizing that the ship owner's insurance policy would pay for captives lost at sea but not for those who died of sickness, the captain ordered 132 enslaved people thrown overboard to drown.",
+    "locator": "p. 196"
+   },
+   "themes": [
+    "uprooted"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The textbook provides a stark account of the human toll, closing this subsection with the Zong massacre as its defining atrocity — chosen, evidently, because it makes the trade's cold economic logic (captives as insurable cargo) impossible to look away from.",
+   "source": {
+    "title": "World History, Volume 2: from 1400 (OpenStax) (Ch. 5 Pt. 3, pp. 180-204)",
+    "publisher": "OpenStax / Rice University",
+    "year": 2022,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-2",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-chattel-slavery-americas",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "Chattel Slavery in the Americas, contrasted with African slavery"
+   },
+   "date": {
+    "start": 1500,
+    "end": 1800,
+    "precision": "era",
+    "display": "16th-19th centuries"
+   },
+   "location": [
+    "Americas (Caribbean, Brazil, North America)",
+    "West Africa"
+   ],
+   "actors": [
+    "enslaved Africans",
+    "European slaveholders"
+   ],
+   "summary_as_taught": "The textbook is careful to distinguish slavery as practiced in many African societies — often temporary, tied to debt or war captivity, and compatible with marriage, property ownership, and eventual freedom — from what awaited Africans in the Americas: chattel slavery, in which a person was owned outright as property for life, with no legal rights, and passed that status to their children automatically. \"The life of an enslaved person was not comfortable or easy,\" the chapter notes of the African forms, \"but it was not often what we think of when we consider Atlantic plantation slavery.\"",
+   "quote": {
+    "text": "It was chattel slavery, in which one person is owned by another as a piece of property like an inanimate object.",
+    "locator": "p. 197"
+   },
+   "themes": [],
+   "emphasis": 4,
+   "framing_notes": "The chapter draws this distinction deliberately, to prevent students from flattening very different institutions into a single idea of 'slavery' — a comparative, definitional move rather than a narrative one, which is why no single spirit from the vocabulary attaches cleanly to it.",
+   "source": {
+    "title": "World History, Volume 2: from 1400 (OpenStax) (Ch. 5 Pt. 3, pp. 180-204)",
+    "publisher": "OpenStax / Rice University",
+    "year": 2022,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-2",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-enslaved-resistance-dignity-culture",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "Amid enslavement, dignity, culture, and resistance"
+   },
+   "date": {
+    "start": 1600,
+    "end": 1800,
+    "precision": "century",
+    "display": "17th-18th centuries"
+   },
+   "location": [
+    "Americas",
+    "Caribbean",
+    "Jamaica"
+   ],
+   "actors": [
+    "enslaved Africans",
+    "runaway communities (Jamaica)"
+   ],
+   "summary_as_taught": "Despite conditions built to strip them of humanity, enslaved people in the Americas built and preserved lives of their own: they married and raised children, formed new kin networks calling fellow laborers \"brother\" and \"aunt\" to replace the family torn from them, blended African religious practice with the Christianity forced on them, and kept African food, music, dance, and storytelling alive in new forms. Resistance took many shapes too — damaging tools, sabotaging machinery, burning cane fields, running away to hidden communities in the mountains of Jamaica, and, on several occasions, armed rebellion against slaveholders and overseers.",
+   "quote": {
+    "text": "Couples married and produced children, some of whom survived. They formed new kin networks, calling fellow laborers \"brother\" and \"aunt\" to replace the relatives from whom they had been taken.",
+    "locator": "p. 202"
+   },
+   "themes": [
+    "endurance",
+    "common-life"
+   ],
+   "emphasis": 4,
+   "framing_notes": "This passage was entirely absent from the original draft, whose five events were dominated by the trade's mechanics and horror — restored here as a deliberate, textbook-weighted counterweight the chapter itself provides: a full paragraph on culture-building and a full paragraph on active resistance, immediately following its most devastating material (the Zong massacre and the economics of sugar's brutality).",
+   "source": {
+    "title": "World History, Volume 2: from 1400 (OpenStax) (Ch. 5 Pt. 3, pp. 180-204)",
+    "publisher": "OpenStax / Rice University",
+    "year": 2022,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-2",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-sugar-economics-slavery",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "The Economics of Sugar and the Slave Trade"
+   },
+   "date": {
+    "start": 1600,
+    "end": 1800,
+    "precision": "century",
+    "display": "17th-18th centuries"
+   },
+   "location": [
+    "Caribbean",
+    "Brazil",
+    "Europe"
+   ],
+   "actors": [
+    "sugar planters",
+    "merchants",
+    "British Parliament",
+    "enslaved laborers"
+   ],
+   "summary_as_taught": "Sugar was the most valuable and most labor-intensive crop grown by enslaved people, and demand for it in Europe only grew: Barbados alone doubled its exports to England within fifty years around 1700. The trade in sugar and enslaved people together sustained entire industries — shipbuilders, dockworkers, bankers, insurers, bakers, and grocers all profited — and that wealth was easily converted into political power, with sugar planters winning seats in the House of Commons and buying their way into the House of Lords, lobbying successfully enough that the British navy began issuing sailors a daily ration of rum-based grog to keep sugar profits flowing.",
+   "quote": {
+    "text": "Sugar planters in Britain successfully lobbied Parliament to protect their interests, and many planters went into politics, holding seats in the House of Commons and, by using their wealth to purchase titles and estates, the House of Lords.",
+    "locator": "p. 204"
+   },
+   "themes": [
+    "power-hunger"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The textbook traces the slave economy's reach beyond the plantation itself into finance, shipping, and ultimately Parliament, presenting political capture by sugar wealth as the system's logical endpoint rather than an isolated abuse.",
+   "source": {
+    "title": "World History, Volume 2: from 1400 (OpenStax) (Ch. 5 Pt. 3, pp. 180-204)",
+    "publisher": "OpenStax / Rice University",
+    "year": 2022,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-2",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-comanche-horse-empire-indigenous-diplomacy",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "Indigenous adaptation and agency: the Comanche horse empire and diplomats to Europe"
+   },
+   "date": {
+    "start": 1500,
+    "end": 1700,
+    "precision": "century",
+    "display": "16th-17th centuries"
+   },
+   "location": [
+    "Great Plains",
+    "North America",
+    "Europe"
+   ],
+   "actors": [
+    "Comanche",
+    "Indigenous negotiators"
+   ],
+   "summary_as_taught": "Not every Indigenous response to colonization was collapse or violence: some peoples incorporated European material culture on their own terms to build power of their own. The Comanche, originally hunter-gatherers, adopted horses brought by Spanish conquistadors and within a few generations became an empire able to negotiate as equals with Spain, Britain, and France. Exchange also ran west to east: by the seventeenth century, dozens of Indigenous negotiators had traveled to Europe to appeal directly to monarchs for military and economic support, working to shape their own peoples' futures rather than simply enduring what was done to them.",
+   "quote": {
+    "text": "Within a few generations, the combination of horses and metal weaponry transformed the Comanche into an empire that negotiated as equals with the Spanish, the British, and the French.",
+    "locator": "p. 180"
+   },
+   "themes": [
+    "state-building"
+   ],
+   "emphasis": 3,
+   "framing_notes": "This is the chapter's own transition passage bridging the Columbian Exchange material into the mercantilist economy that follows, and it was entirely skipped by the original draft. Placed here, it deliberately complicates the catastrophe narrative of the preceding pages with a story of Indigenous agency and adaptation, before the chapter pivots to Europe's economic theory and the slave trade.",
+   "source": {
+    "title": "World History, Volume 2: from 1400 (OpenStax) (Ch. 5 Pt. 3, pp. 180-204)",
+    "publisher": "OpenStax / Rice University",
+    "year": 2022,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-2",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  }
+ ]
+}

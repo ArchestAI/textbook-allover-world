@@ -1,0 +1,334 @@
+{
+  "_note": "World History Volume 2, Chapter 7 Part 1 (Revolutions in Europe and North America), US jurisdiction. Covers 7.1 The Enlightenment and 7.2 The Exchange of Ideas in the Public Sphere. Single-jurisdiction draft (deepseek/haiku, unflagged) — audited against section headings for selection bias; section 7.2 (coffeehouses, salons, the Republic of Letters, academies) was entirely absent from the draft and has been restored here.",
+  "events": [
+    {
+      "id": "us-wh-enlightenment-locke-natural-rights",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "John Locke's Theory of Natural Rights and Popular Sovereignty"
+      },
+      "date": {
+        "start": 1690,
+        "precision": "year",
+        "display": "1690"
+      },
+      "location": [
+        "England"
+      ],
+      "actors": [
+        "John Locke"
+      ],
+      "summary_as_taught": "John Locke's influential work Two Treatises of Government, published in 1690, established the philosophical foundation for Enlightenment political thought. Locke argued that all people possess fundamental natural rights to life, liberty, and property, and that government should exist only by the consent of the governed, a principle called popular sovereignty. His ideas rejected the divine right of kings and promoted the view that individuals are born in a state of freedom and that political authority derives from social contract.",
+      "quote": {
+        "text": "all people are born in a state of freedom and that government should exist only by their consent, a principle called popular sovereignty.",
+        "locator": "OpenStax World History Volume 2, Section 7.1 \"Natural Rights\""
+      },
+      "themes": [
+        "popular-sovereignty",
+        "rule-of-law"
+      ],
+      "emphasis": 4,
+      "framing_notes": "This text teaches Locke as the intellectual father of modern democratic theory, though OpenStax notes that Locke himself paradoxically supported colonialism and slavery. The textbook emphasizes his influence on later revolutionary thought in America, France, and Haiti, as a theory that would be only partially realized in practice.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax)",
+        "publisher": "OpenStax / Rice University",
+        "year": 2020,
+        "url": "https://openstax.org/details/books/world-history-volume-2",
+        "kind": "commercial-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-wh-enlightenment-voltaire-tolerance",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "Voltaire's Campaign for Religious Toleration and Freedom of Expression"
+      },
+      "date": {
+        "start": 1750,
+        "end": 1760,
+        "precision": "decade",
+        "display": "c. 1750s"
+      },
+      "location": [
+        "France"
+      ],
+      "actors": [
+        "Voltaire (François-Marie d'Arouet)"
+      ],
+      "summary_as_taught": "Voltaire emerged as a vigorous advocate of intrinsic rights and freedoms during the French Enlightenment. As an outspoken critic of the Catholic Church, the aristocracy, and the French monarchy, he championed religious toleration, freedom of speech, and the innate utility of reason. Through works such as Treatise on Tolerance and Republican Ideas, and the satirical novel Candide, Voltaire mocked both established religion and secular government, advocating for individual liberty as central to human flourishing.",
+      "quote": {
+        "text": "An outspoken critic of the Catholic Church, the aristocracy, and the French monarchy, he was particularly focused on defending religious toleration, freedom of speech, and the innate utility of reason, which he did in such works as Treatise on Tolerance and Republican Ideas.",
+        "locator": "OpenStax World History Volume 2, Section 7.1 \"Natural Rights\""
+      },
+      "themes": [
+        "critical-eye",
+        "tolerance"
+      ],
+      "emphasis": 3,
+      "framing_notes": "The textbook presents Voltaire as an exemplar of Enlightenment critical thinking, attacking both religious authority and absolute monarchy. His principle of free expression is taught as foundational to later democratic thought, though he himself was an aristocrat who did not advocate for universal suffrage.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax)",
+        "publisher": "OpenStax / Rice University",
+        "year": 2020,
+        "url": "https://openstax.org/details/books/world-history-volume-2",
+        "kind": "commercial-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-wh-enlightenment-montesquieu-separation-powers",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "Montesquieu's Theory of the Separation of Powers"
+      },
+      "date": {
+        "start": 1748,
+        "precision": "year",
+        "display": "1748"
+      },
+      "location": [
+        "France"
+      ],
+      "actors": [
+        "Montesquieu (Charles-Louis de Secondat)"
+      ],
+      "summary_as_taught": "In his 1748 book The Spirit of the Laws, Montesquieu explored the relationship between laws and rights, articulating the principle that political liberty could be preserved by enforcing the separation of a state's legislative, executive, and judicial powers. This theory of checks and balances was intended to keep government authority from becoming tyrannical by dividing power among independent branches rather than concentrating it in the hands of a single ruler.",
+      "quote": {
+        "text": "Montesquieu was principally concerned with the concept of political liberty and enforcing the separation of a state's legislative, executive, and judicial powers as a means of keeping the government in check, which he discussed in his 1748 book The Spirit of the Laws.",
+        "locator": "OpenStax World History Volume 2, Section 7.1 \"Natural Rights\""
+      },
+      "themes": [
+        "rule-of-law"
+      ],
+      "emphasis": 4,
+      "framing_notes": "This text teaches Montesquieu's separation of powers as a key structural principle that would shape the U.S. Constitution and other democratic governments. The book emphasizes this as a theoretical achievement of Enlightenment political philosophy aimed at preventing tyranny — a check on power's abuse, not a claim that power derives from the people (that distinction is Rousseau and Locke's).",
+      "source": {
+        "title": "World History Volume 2 (OpenStax)",
+        "publisher": "OpenStax / Rice University",
+        "year": 2020,
+        "url": "https://openstax.org/details/books/world-history-volume-2",
+        "kind": "commercial-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-wh-enlightenment-rousseau-social-contract",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "Rousseau's Social Contract and the General Will"
+      },
+      "date": {
+        "start": 1762,
+        "precision": "year",
+        "display": "1762"
+      },
+      "location": [
+        "France"
+      ],
+      "actors": [
+        "Jean-Jacques Rousseau"
+      ],
+      "summary_as_taught": "Jean-Jacques Rousseau's influential treatise The Social Contract proposed a theory of government centered on the idea that individuals surrender their natural rights to the state in exchange for protection and participation in collective decisions. Rousseau introduced the concept of the general will—the collective wisdom of the people as a whole—arguing that a state could be legitimate only if guided by this general will rather than by the whims of an elite minority. He sought to reconcile individual freedom with community sovereignty.",
+      "quote": {
+        "text": "a concept by which a state can be legitimate only if it is guided by the will of the people as a whole, rather than the whims of an elite minority.",
+        "locator": "OpenStax World History Volume 2, Section 7.1 \"Natural Rights\""
+      },
+      "themes": [
+        "popular-sovereignty"
+      ],
+      "emphasis": 4,
+      "framing_notes": "Rousseau is presented as offering a more radical version of social contract theory than Locke, emphasizing the sovereignty of the people collectively rather than merely individual rights. His emphasis on the general will influenced democratic and revolutionary movements, though his ideas could also be interpreted to justify majority tyranny.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax)",
+        "publisher": "OpenStax / Rice University",
+        "year": 2020,
+        "url": "https://openstax.org/details/books/world-history-volume-2",
+        "kind": "commercial-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-wh-enlightenment-scientific-revolution-foundations",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "Scientific Revolution and Islamic Scholarship as Foundations of Enlightenment Thought"
+      },
+      "date": {
+        "start": 800,
+        "end": 1700,
+        "precision": "era",
+        "display": "9th–18th centuries"
+      },
+      "location": [
+        "Europe",
+        "Islamic World"
+      ],
+      "actors": [
+        "René Descartes",
+        "Francis Bacon",
+        "Muhammad ibn Musa al-Khwarizmi",
+        "Averroes"
+      ],
+      "summary_as_taught": "The Enlightenment emerged from intellectual foundations laid by the Scientific Revolution and centuries of Islamic scholarship. Medieval Muslim scholars in Al-Andalus and elsewhere preserved and translated Greek philosophical works, while Persian mathematicians like al-Khwarizmi and Omar Khayyam contributed to algebra and advanced mathematics. These cross-cultural networks of knowledge—including Indian contributions to trigonometry and the decimal system—provided the intellectual tools for Europe's scientific revolution. Thinkers like Descartes and Bacon developed systematic methods of reasoning (deductive and inductive) that became central to Enlightenment thought.",
+      "quote": {
+        "text": "The Enlightenment was thus a result of cross-cultural networks of scholarship and knowledge exchange that facilitated the growth of science.",
+        "locator": "OpenStax World History Volume 2, Section 7.1 \"The Authority of Reason\""
+      },
+      "themes": [
+        "knowledge-quest",
+        "taught-the-world"
+      ],
+      "emphasis": 3,
+      "framing_notes": "This unit teaches students that Enlightenment ideas did not arise solely from Europe, but depended on Islamic, Indian, and Persian intellectual traditions. The book emphasizes the global circulation of mathematical and philosophical knowledge, though it notes that Enlightenment ideas were 'more influential in Europe than elsewhere' due to European power. Unusually, the credit-giving here runs the opposite direction from the vocabulary's typical taught-the-world examples (a civilization's own book claiming it civilized others): this is the receiving civilization's book crediting others.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax)",
+        "publisher": "OpenStax / Rice University",
+        "year": 2020,
+        "url": "https://openstax.org/details/books/world-history-volume-2",
+        "kind": "commercial-textbook"
+      },
+      "status": "verified",
+      "alignment": {
+        "global_key": "enlightenment"
+      }
+    },
+    {
+      "id": "us-wh-enlightenment-exclusions",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "The Enlightenment's Unequal Promise: Women, Indigenous Peoples, and Slavery"
+      },
+      "date": {
+        "start": 1700,
+        "end": 1800,
+        "precision": "era",
+        "display": "18th century"
+      },
+      "location": [
+        "Europe",
+        "North America"
+      ],
+      "actors": [],
+      "summary_as_taught": "Despite its seemingly progressive vision of universal rights, the Enlightenment's benefits were narrowly distributed: the textbook stresses that the advance of Enlightenment ideals chiefly increased liberties for White men of the upper and middle classes in western Europe and what later became the United States, while women, the poor, and people of color were generally excluded from participating in it or benefiting from its ideals of equality. Rousseau argued women were naturally suited only to the domestic sphere, while Locke supported women's education even while insisting men retain leadership. Social-contract theorists justified the dispossession of Indigenous peoples, held to lack the capacity to reason, and Enlightenment lawyers used the same theory to defend slavery as either a justifiable consequence of conquest or a necessary protection for people supposedly incapable of self-government. The book notes that these contradictions nonetheless sit inside the foundational documents — the Declaration of Independence and the U.S. Constitution — that social contract theory helped produce.",
+      "quote": {
+        "text": "Enlightenment lawyers, moreover, used social contract theory to defend slavery, on the grounds that either it was a justifiable consequence of conquest or Black people were incapable of governing themselves without the protection of White owners.",
+        "locator": "OpenStax World History Volume 2, Section 7.1 \"Social Contract Theory\""
+      },
+      "themes": [
+        "critical-eye"
+      ],
+      "themes_proposed": [
+        "enlightenment-exclusions"
+      ],
+      "emphasis": 3,
+      "framing_notes": "The textbook interrupts its celebratory account of natural-rights philosophy to name, in the philosophers' own legal terms, who was left out — a self-examination rather than an outside imposition; it directly cites the reasoning ('a justifiable consequence of conquest,' incapacity to 'govern themselves') used to defend slavery under social-contract theory. Locke's and Rousseau's specific stances on women are given individually rather than treated as identical.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax)",
+        "publisher": "OpenStax / Rice University",
+        "year": 2020,
+        "url": "https://openstax.org/details/books/world-history-volume-2",
+        "kind": "commercial-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-wh-public-sphere-coffeehouses-salons",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "Coffeehouses and Salons: The Enlightenment's Public Sphere"
+      },
+      "date": {
+        "start": 1645,
+        "end": 1780,
+        "precision": "era",
+        "display": "1645–1780s"
+      },
+      "location": [
+        "Ottoman Empire",
+        "Venice",
+        "London",
+        "Paris"
+      ],
+      "actors": [
+        "Marie-Thérèse Geoffrin",
+        "Julie de Lespinasse",
+        "Suzanne Necker"
+      ],
+      "summary_as_taught": "Enlightenment ideas spread not only through books but through the new social spaces of the 'public sphere' — coffeehouses and salons beyond the control of church or state. The textbook traces coffee-drinking and the coffeehouse itself to Yemen in the 1400s and the Ottoman Empire's Tahtakale district in Istanbul, from which the practice spread to Venice (1645), London (1652, exceeding five hundred houses by 1708), and Paris; monarchs such as Charles II tried to suppress them as hotbeds of dissent but failed. In France, salons hosted in the homes of wealthy aristocrats were typically run by women such as Marie-Thérèse Geoffrin, Julie de Lespinasse, and Suzanne Necker, who decided who could attend and managed the flow of debate — a rare avenue to cultural leadership even as male philosophers doubted women's rationality. For the price of a cup of coffee, the book notes, even those who could not read or afford books could take part in the Enlightenment's exchange of ideas.",
+      "quote": {
+        "text": "For those who could not read or buy books, coffeehouse conversations thus allowed active participation in the intellectual culture of the Enlightenment.",
+        "locator": "OpenStax World History Volume 2, Section 7.2 \"Public Debate and Dissent\""
+      },
+      "themes": [
+        "knowledge-quest",
+        "common-life",
+        "women-rising"
+      ],
+      "emphasis": 4,
+      "framing_notes": "The chapter roots Europe's coffeehouse culture explicitly in the Islamic world's prior example rather than treating it as a European invention, tracing a specific transmission path (Yemen to Ottoman lands to Venice to London and Paris); it also flags that coffeehouse access was a male and largely leisured privilege, even as it frames the salons as a rare institution genuinely run by women. This entire section (7.2's opening) was absent from the draft, which covered only 7.1's philosophers — restored because the textbook gives it a dedicated heading, its own figure, and sustained treatment.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax)",
+        "publisher": "OpenStax / Rice University",
+        "year": 2020,
+        "url": "https://openstax.org/details/books/world-history-volume-2",
+        "kind": "commercial-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-wh-republic-of-letters-and-academies",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "The Republic of Letters and the Royal Academies of Science"
+      },
+      "date": {
+        "start": 1600,
+        "end": 1710,
+        "precision": "era",
+        "display": "17th–early 18th centuries"
+      },
+      "location": [
+        "England",
+        "France",
+        "Europe",
+        "Atlantic World"
+      ],
+      "actors": [
+        "Voltaire",
+        "Benjamin Franklin",
+        "Catherine the Great",
+        "Isaac Newton",
+        "Maria Winkelmann",
+        "Margaret Cavendish"
+      ],
+      "summary_as_taught": "Beyond coffeehouses and salons, ideas moved through the 'Republic of Letters,' a long-distance community of writers who corresponded and circulated pamphlets, newspapers, and books across Europe and the Atlantic rather than sharing one place — a society whose citizens, the book says, were bound not by geography but by ideas spread through print, engaging each other in theory as intellectual equals. Rising literacy fed this growth: rates in French cities climbed from roughly 30 percent for men and 14 percent for women in the late 1600s to 48 percent and 27 percent by the mid-1700s, though Latin or professional translators were still needed to bridge the community's many languages. Formal institutions ran on a different logic: universities and royal academies such as the Royal Society of London (chartered 1660, drawing on Francis Bacon's method, home to Isaac Newton) and the French Academy of Sciences (founded by Louis XIV in 1666) trained only privileged men and depended on royal funding rather than standing independent — yet the textbook notes that some noble women, including Maria Winkelmann of Germany and Margaret Cavendish, Duchess of Newcastle, still conducted scientific research despite being barred from formal membership.",
+      "quote": {
+        "text": "The Republic of Letters was a society whose citizens, rather than living in the same geographic area, like the citizens of a political republic, were united by ideas spread through print.",
+        "locator": "OpenStax World History Volume 2, Section 7.2 \"The Republic of Letters\""
+      },
+      "themes": [
+        "knowledge-quest",
+        "women-rising"
+      ],
+      "emphasis": 4,
+      "framing_notes": "The chapter treats the Republic of Letters as a genuine, if idealized, analogue to political citizenship, then contrasts it with the far narrower and state-dependent world of universities and royal academies; it names women's total exclusion from formal membership while still naming two who conducted research anyway — Winkelmann and Cavendish are the chapter's answer to that exclusion rather than a silence on the subject. Like the coffeehouses/salons material, this section (Republic of Letters through Academies) was entirely absent from the draft.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax)",
+        "publisher": "OpenStax / Rice University",
+        "year": 2020,
+        "url": "https://openstax.org/details/books/world-history-volume-2",
+        "kind": "commercial-textbook"
+      },
+      "status": "verified"
+    }
+  ]
+}

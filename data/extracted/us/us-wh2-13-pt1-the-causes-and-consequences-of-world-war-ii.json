@@ -1,0 +1,377 @@
+{
+  "_note": "World History Volume 2, Chapter 13 Part 1 (The Causes and Consequences of World War II), US jurisdiction. Merged from deepseek (CN jurisdiction) and haiku (US jurisdiction) dual drafts — see CONSOLIDATION-LEDGER for the diff. Covers the road to global war: Japan's war in China, fascist aggression in Ethiopia and Central Europe, Nazi persecution of Jews, the Nazi-Soviet Pact, the fall of western Europe, and Operation Barbarossa.",
+  "events": [
+    {
+      "id": "us-sino-japanese-war-escalates-1931-1937",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "The Sino-Japanese War Escalates: From Mukden to Marco Polo Bridge, 1931–1937"
+      },
+      "date": {
+        "start": 1931,
+        "end": 1937,
+        "precision": "year",
+        "display": "1931–1937"
+      },
+      "location": [
+        "Manchuria",
+        "Shanghai",
+        "Xi'an",
+        "Beijing"
+      ],
+      "actors": [
+        "Imperial Japanese Kwantung Army",
+        "Chiang Kai-shek",
+        "Mao Zedong",
+        "Guomindang"
+      ],
+      "summary_as_taught": "The textbook names the 1930s fight between Japan and China as the spark that made World War II a global war, tracing Japan's 1931 Mukden Incident (staged sabotage used to justify seizing Manchuria) through the 1933 Tanggu Truce that detached it economically from China. The 1936 Xian Incident — Manchurian forces taking Chiang Kai-shek prisoner and forcing him to suspend his civil war against Mao's Communists in favor of a united anti-Japanese front — set up the final spark: a July 1937 firefight at the Marco Polo Bridge near Beijing, after which Japan's advance pushed Guomindang forces back toward Shanghai and, ultimately, the capital at Nanjing.",
+      "quote": {
+        "text": "Chiang Kai-shek was taken prisoner in Xian, China, by Manchurian forces and forced to negotiate a cessation of the Civil War and the creation of the Second United Front—unifying the GMD and the CCP against Japan.",
+        "locator": "p. 523-536 (Ch. 13.1, \"Asia for Asians\")"
+      },
+      "themes": [
+        "power-hunger"
+      ],
+      "emphasis": 4,
+      "framing_notes": "This event continues, rather than repeats, the Manchuria narrative already audited in Ch. 12 Part 3 (us-japan-militarism-manchuria-1918-1933, which covers the Mukden Incident and Manchukuo's founding in fuller detail) — the new material here is the 1933–1937 escalation (Tanggu Truce, Xian Incident, Marco Polo Bridge) that this chapter frames specifically as WWII's opening act, in contrast to Ch. 12's frame of Japan's domestic turn to militarism. Divergence-watch: China's own textbooks (cn-918-incident, cn-xi-an-incident, cn-marco-polo-bridge-incident) narrate this same arc from inside at much greater length and centrality.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax)",
+        "url": "https://openstax.org/details/books/world-history-volume-2"
+      },
+      "status": "verified",
+      "alignment": {
+        "also": [
+          "wwii"
+        ]
+      }
+    },
+    {
+      "id": "us-rape-of-nanjing-1937",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "The Rape of Nanjing, 1937–1938"
+      },
+      "date": {
+        "start": 1937,
+        "end": 1938,
+        "precision": "day",
+        "display": "December 12, 1937 – late January 1938"
+      },
+      "location": [
+        "Nanjing",
+        "China"
+      ],
+      "actors": [
+        "Imperial Japanese Army",
+        "Chinese civilians and soldiers"
+      ],
+      "summary_as_taught": "After Chinese forces retreated from Nanjing having lost 250,000 troops defending Shanghai, Japanese troops entered the undefended capital on December 12, 1937, and unleashed a seven-week campaign of terror: foreign witnesses estimated twenty thousand women and girls raped, roughly thirty thousand surrendered soldiers executed, and up to twelve thousand civilians killed outright, though the textbook notes other historians count 300,000 dead and explains such wide discrepancies as a matter of which deaths investigators attribute to the event. It connects the atrocity forward to the postwar Tokyo War Crimes trials, and notes that even the Japanese sinking of the American gunboat USS Panay during the same campaign — for which Japan formally apologized and paid restitution — still left US public opinion 'undecided about entering any war.'",
+      "quote": {
+        "text": "On December 12, 1937, Chinese resistance at Nanjing ceased, and Japanese troops entered the defenseless city, commencing a terrifying seven-week reign of terror and plunder.",
+        "locator": "p. 523-536 (Ch. 13.1, \"Asia for Asians\")"
+      },
+      "themes": [
+        "never-again"
+      ],
+      "themes_proposed": [
+        "sexual-violence"
+      ],
+      "emphasis": 5,
+      "framing_notes": "The textbook is candid about historiographical uncertainty in casualty counts rather than presenting a single settled figure, and pairs the atrocity with the almost-forgotten USS Panay incident to underline how reluctant American opinion still was to act. Divergence-watch: China's own textbook (cn-nanking-massacre, global_key wwii) teaches this as a central national wound with its own primary sources and far greater emphasis; the US telling, while unflinching about the scale of violence, treats it as one link in the chain toward global war rather than a defining national memory.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax)",
+        "url": "https://openstax.org/details/books/world-history-volume-2"
+      },
+      "status": "verified",
+      "alignment": {
+        "global_key": "wwii",
+        "wikidata": "Q362"
+      }
+    },
+    {
+      "id": "us-italian-invasion-ethiopia-1935-1936",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "Italy's Invasion of Ethiopia and the League's Failure, 1935–1936"
+      },
+      "date": {
+        "start": 1935,
+        "end": 1936,
+        "precision": "year",
+        "display": "1935–1936"
+      },
+      "location": [
+        "Ethiopia",
+        "Addis Ababa"
+      ],
+      "actors": [
+        "Benito Mussolini",
+        "Ethiopia",
+        "League of Nations",
+        "Britain",
+        "France"
+      ],
+      "summary_as_taught": "When Mussolini's full invasion of Ethiopia began on October 3, 1935, the League of Nations formally declared Italy the aggressor and fifty-one member states approved sanctions — but Britain and France, unwilling to confront Mussolini directly, secretly undercut their own League by agreeing to let Italy absorb Ethiopia into a special economic zone. Italian forces took Addis Ababa in May 1936 and formally annexed the country soon after, a triumph that boosted Mussolini's domestic popularity, especially among Italian youth.",
+      "quote": {
+        "text": "When a full-scale Italian invasion of Ethiopia began on October 3 of that year, the League Council immediately declared Italy the aggressor, and fifty-one member nations approved sanctions against Italy.",
+        "locator": "p. 523-536 (Ch. 13.1, \"Peace in Our Time\")"
+      },
+      "themes": [
+        "power-hunger",
+        "critical-eye"
+      ],
+      "emphasis": 4,
+      "framing_notes": "The textbook is explicit that the League's own founding members sabotaged it from within — 'the British and French undermined the League in a secret agreement' — making this less a story of League weakness alone than of great-power hypocrisy. Divergence-watch: Ethiopia's own textbook (et-italian-invasion-and-battle-of-maychew, global_key wwii) teaches this as the opening of a national war of resistance with its own battles and leaders (see also et-patriotic-resistance-and-women-patriots); the US telling centers entirely on League diplomacy and never names an Ethiopian actor, battle, or leader.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax)",
+        "url": "https://openstax.org/details/books/world-history-volume-2"
+      },
+      "status": "verified",
+      "alignment": {
+        "also": [
+          "wwii"
+        ]
+      }
+    },
+    {
+      "id": "us-hitler-rearmament-appeasement-1933-1938",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "Rearmament, Annexation, and the Munich Pact, 1933–1938"
+      },
+      "date": {
+        "start": 1933,
+        "end": 1938,
+        "precision": "year",
+        "display": "1933–1938"
+      },
+      "location": [
+        "Germany",
+        "Rhineland",
+        "Austria",
+        "Sudetenland",
+        "Munich"
+      ],
+      "actors": [
+        "Adolf Hitler",
+        "Neville Chamberlain",
+        "Édouard Daladier",
+        "Benito Mussolini"
+      ],
+      "summary_as_taught": "Germany withdrew from the League in 1933, secretly began rearming in 1935 in defiance of Versailles, and reoccupied the demilitarized Rhineland in 1936 — each step met by British and French reluctance to confront a man some in Britain saw as merely 'a deeply patriotic German.' Hitler then annexed Austria in 1938 over a preempted referendum and turned to the ethnic-German Sudetenland of Czechoslovakia; at the September 1938 Munich Conference, Chamberlain, Daladier, and an ostensibly neutral Mussolini let Hitler absorb it, hoping appeasement would satisfy him. It did not: by spring 1939 Germany had swallowed the rest of Czechoslovakia, and the textbook notes the episode still lives on as the 'Munich Analogy,' invoked ever since — including, it says, against 'Putin's Russia' — as a warning against letting aggression go unopposed.",
+      "quote": {
+        "text": "Hitler seemed prepared for war. Instead, Chamberlain proposed to hold a general conference to address the crisis over the Sudetenland, and Hitler agreed.",
+        "locator": "p. 523-536 (Ch. 13.1, \"Peace in Our Time\")"
+      },
+      "themes": [
+        "power-hunger"
+      ],
+      "themes_proposed": [
+        "appeasement-failure"
+      ],
+      "emphasis": 5,
+      "framing_notes": "Merged the draft's narrower 'Munich Pact' event with the Rhineland and Austria steps that precede it in the same unbroken source narrative of escalating, unopposed violations. The textbook's own explicit reach into the present ('Putin's Russia') is a rare moment of the book breaking its historical frame to state a lesson directly.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax)",
+        "url": "https://openstax.org/details/books/world-history-volume-2"
+      },
+      "status": "verified",
+      "alignment": {
+        "also": [
+          "wwii"
+        ]
+      }
+    },
+    {
+      "id": "us-nazi-persecution-jews-1933-1939",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "Nazi Persecution of Jews and the Refugee Crisis, 1933–1939"
+      },
+      "date": {
+        "start": 1933,
+        "end": 1939,
+        "precision": "year",
+        "display": "1933–1939"
+      },
+      "location": [
+        "Germany",
+        "Dachau",
+        "Shanghai",
+        "Atlantic Ocean"
+      ],
+      "actors": [
+        "Nazi Party",
+        "Jewish people",
+        "Feng Shan Ho",
+        "Passengers of the MS St. Louis"
+      ],
+      "summary_as_taught": "Nazi persecution escalated by law: a 1933 civil-service ban, the Dachau camp opened the same year, and the 1935 Nuremberg Laws stripped citizenship, voting rights, and intermarriage from anyone with three Jewish grandparents regardless of religious practice. The November 1938 Kristallnacht pogrom — nearly every synagogue burned, ninety percent of Jewish businesses destroyed, thirty thousand men sent to camps — marked the shift from legal discrimination to open state violence, and triggered Britain's child-refugee Kindertransport even as a 32-nation conference and a US congressional bill both failed to open other doors; the textbook singles out Shanghai, kept open by a Chinese Nationalist diplomat issuing visas, and the doomed 'voyage of the damned' of the MS St. Louis, turned away by Cuba, the US, and Canada alike, as measures of the world's collective refusal.",
+      "quote": {
+        "text": "Two days of violent attacks on them in November 1938, ignited by the assassination of a German diplomat in Paris by a Polish Jewish man, became known as Kristallnacht, the “Night of Broken Glass.”",
+        "locator": "p. 523-536 (Ch. 13.1, \"Peace in Our Time\")"
+      },
+      "themes": [
+        "never-again"
+      ],
+      "emphasis": 5,
+      "framing_notes": "Merged the draft's separate Nuremberg/Dachau and Kristallnacht events into one continuous legal-to-violent escalation, matching the source's own structure. The textbook's emphasis falls as much on bystander nations' refusal of refugees as on Nazi actions themselves — naming Cuba, the US, Canada, and a 32-nation conference by name as having failed the MS St. Louis's passengers. Ledger candidate: alignment.wikidata Q2763 (the Holocaust) is already used independently by Mexico (mx-nazi-holocaust) and Greece (gr-holocaust-greek-jews-thessaloniki) — three lanes now teach it, meeting the corpus's usual two-country promotion bar for a registered key; worth registering a holocaust event key.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax)",
+        "url": "https://openstax.org/details/books/world-history-volume-2"
+      },
+      "status": "verified",
+      "alignment": {
+        "also": [
+          "wwii",
+          "holocaust"
+        ],
+        "wikidata": "Q2763"
+      }
+    },
+    {
+      "id": "us-nazi-soviet-pact-invasion-poland-1939",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "The Nazi-Soviet Pact and the Invasion of Poland, 1939"
+      },
+      "date": {
+        "start": 1939,
+        "precision": "day",
+        "display": "August 23 – September 1939"
+      },
+      "location": [
+        "Poland",
+        "Eastern Europe"
+      ],
+      "actors": [
+        "Adolf Hitler",
+        "Joseph Stalin",
+        "Poland",
+        "Britain",
+        "France"
+      ],
+      "summary_as_taught": "Each dictator had his own reason to deal: Stalin, aware of Hitler's own writings, wanted time to prepare; Hitler wanted to avoid World War I's two-front mistake. Their August 23, 1939 Nonaggression Pact secretly carved up eastern Europe, and Britain's answering mutual-defense pact with Poland proved no deterrent — Germany invaded on September 1 using the new blitzkrieg tactic against a Polish army still organized for head-on confrontation, Soviet forces struck from the east two weeks later, and Poland, the textbook says, 'essentially ceased to exist,' as Germany's Lebensraum ambitions — explicitly likened by the book to Manifest Destiny — targeted the ethnically mixed Polish Corridor.",
+      "quote": {
+        "text": "The result was the German-Soviet Nonaggression Pact of August 23, 1939. In this pact, Germany and the USSR agreed not to attack one another or to assist other nations in attacking the other.",
+        "locator": "p. 523-536 (Ch. 13.1, \"Peace in Our Time\")"
+      },
+      "themes": [
+        "power-hunger"
+      ],
+      "emphasis": 5,
+      "framing_notes": "The textbook draws an explicit, unusual comparison between Nazi Lebensraum ideology and America's own Manifest Destiny as instances of the same rationalizing logic — a rare moment of the US book naming its own national mythology as kin to the ideology it is condemning. Added the power-hunger theme the draft left empty; the pact's own framing as 'cynical' in the drafter's notes is squarely that spirit's cautionary-tale territory.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax)",
+        "url": "https://openstax.org/details/books/world-history-volume-2"
+      },
+      "status": "verified",
+      "alignment": {
+        "global_key": "wwii",
+        "wikidata": "Q362"
+      }
+    },
+    {
+      "id": "us-fall-of-western-europe-battle-of-britain-1940",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "The Fall of Western Europe and the Battle of Britain, 1940"
+      },
+      "date": {
+        "start": 1940,
+        "precision": "year",
+        "display": "1940"
+      },
+      "location": [
+        "Netherlands",
+        "Belgium",
+        "France",
+        "Dunkirk",
+        "Britain"
+      ],
+      "actors": [
+        "Winston Churchill",
+        "Philippe Pétain",
+        "Royal Air Force",
+        "Luftwaffe"
+      ],
+      "summary_as_taught": "Germany's May 1940 offensive bypassed the French Maginot Line through the Netherlands and Belgium and overran western Europe within weeks; the encircled British Expeditionary Force and Allied troops were pulled off the beach at Dunkirk by 'every British boat capable of crossing the Channel,' saving 200,000 men, while French prime minister Reynaud resigned rather than sign an armistice and WWI hero Marshal Pétain instead led a collaborationist government from Vichy. Hitler then tried to bomb Britain into submission through the fall of 1940; the outnumbered RAF, aided by early radar warning, held the skies, and when the Luftwaffe shifted from military to civilian targets like London it only gave Britain time to rebuild its aircraft production — a strategic failure that kept Britain in the war and, with growing US aid through Lend-Lease, left Hitler unable to force an invasion.",
+      "quote": {
+        "text": "Eventually, this culminated in the extraordinary evacuation across the English Channel of much of the BEF and thousands of French and other Allied forces between June 15 and 25 using every British boat capable of crossing the Channel.",
+        "locator": "p. 523-536 (Ch. 13.1, \"Sleeping Giants\")"
+      },
+      "themes": [
+        "endurance"
+      ],
+      "emphasis": 5,
+      "framing_notes": "The textbook credits both material factors (radar, US Lend-Lease aid) and improvisation (the makeshift Dunkirk flotilla) rather than framing British survival as simply heroic resolve — a fairly unsentimental account of how close-run the summer of 1940 was.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax)",
+        "url": "https://openstax.org/details/books/world-history-volume-2"
+      },
+      "status": "verified",
+      "alignment": {
+        "also": [
+          "wwii"
+        ]
+      }
+    },
+    {
+      "id": "us-operation-barbarossa-siege-leningrad-1941",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "Operation Barbarossa and the Siege of Leningrad, 1941"
+      },
+      "date": {
+        "start": 1941,
+        "end": 1942,
+        "precision": "year",
+        "display": "1941–1942"
+      },
+      "location": [
+        "Soviet Union",
+        "Leningrad",
+        "Moscow",
+        "Kyiv"
+      ],
+      "actors": [
+        "Adolf Hitler",
+        "Joseph Stalin",
+        "Wehrmacht",
+        "Red Army"
+      ],
+      "summary_as_taught": "Betraying his own pact with Stalin, Hitler launched the largest land invasion in history — over three million troops, with allies from Finland to Spain — on June 22, 1941; the Wehrmacht destroyed two thousand Soviet planes in two days, took Kyiv by August, and by November had lost the Soviets 2.5 to 3 million of their 4.5 million troops, standing at the gates of Leningrad and Moscow with Stalin reportedly probing for peace terms. But supply lines strained by the advance's own speed, disease, autumn mud, and then a winter so brutal that bread rations had to be chopped with axes stalled the drive; the 872-day siege of Leningrad alone killed roughly 1.5 million people, some reduced to cannibalism to survive, in one of history's longest and deadliest sieges. Churchill and Roosevelt's August 1941 Atlantic Charter, produced amid this expanding war, updated Wilson's Fourteen Points into a shared Anglo-American vision for the postwar world — though not yet one the Soviet Union had a hand in shaping.",
+      "quote": {
+        "text": "In early 1942, nearly 100,000 people in the city starved to death each month, and some of the remaining residents resorted to cannibalism to survive.",
+        "locator": "p. 523-536 (Ch. 13.1, \"Sleeping Giants\")"
+      },
+      "themes": [
+        "endurance",
+        "never-again"
+      ],
+      "themes_proposed": [
+        "eastern-front"
+      ],
+      "emphasis": 5,
+      "framing_notes": "Folded the Atlantic Charter into this event's close since the source treats it as a direct consequence of the war's expansion onto Soviet soil, not a separate storyline. This is the corpus's first sustained account of the Eastern Front's civilian catastrophe; the Battle of Stalingrad, the war's next Eastern Front turning point, is covered as the audit moves into Ch. 13 Part 2 — see the ledger for the eastern-front/stalingrad candidate key, gathering ET, GR, TR, and US (Ch. 27) events already in the corpus.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax)",
+        "url": "https://openstax.org/details/books/world-history-volume-2"
+      },
+      "status": "verified",
+      "alignment": {
+        "global_key": "wwii",
+        "wikidata": "Q362"
+      }
+    }
+  ]
+}

@@ -1,208 +1,211 @@
 {
- "_note": "Tarih 9 (MEB Ortaöğretim Ders Kitabı), Ünite 1-2: Tarih ve Zaman / İnsanlığın İlk Dönemleri (I), ogmmateryal.eba.gov.tr; drafted by deepseek/deepseek-v4-flash, audited 2026-06-13",
- "events": [
-  {
-   "id": "tr-gobeklitepe",
-   "country": "TR",
-   "subject": "national-history",
-   "title": {
-    "en": "Göbeklitepe: The World's First Temple",
-    "local": "Göbeklitepe: Dünyanın İlk Tapınağı"
-   },
-   "date": {
-    "start": -9600,
-    "precision": "era",
-    "display": "c. 9600 BCE (12,000 years ago)"
-   },
-   "location": [
-    "Şanlıurfa, Turkey"
-   ],
-   "actors": [
-    "Klaus Schmidt",
-    "early Neolithic hunter-gatherers"
-   ],
-   "summary_as_taught": "The unit presents Göbeklitepe, near Şanlıurfa, as a UNESCO World Heritage site whose excavations — begun in 1995 by archaeologist Klaus Schmidt — yielded findings that would change the history of humanity and civilization. The roughly 12,000-year-old structures are not dwellings: they served a religious and ritual purpose, built around twin T-shaped pillars each weighing at least 40-50 tons. With this discovery, the textbook teaches, the widespread view that humans built temples only after agriculture and settled life has been opened to debate.",
-   "quote": {
-    "text": "İnsanoğlunun, tarım ve yerleşik hayattan sonra tapınaklar yaptığı şeklindeki yaygın görüş, Göbeklitepe'nin keşfiyle tartışmaya açılmıştır.",
-    "translation_en": "The common view that humans built temples after agriculture and settled life has been opened to debate with the discovery of Göbeklitepe.",
-    "locator": "p. 58"
-   },
-   "themes": [
-    "builders",
-    "knowledge-quest"
-   ],
-   "emphasis": 4,
-   "framing_notes": "The textbook foregrounds Anatolia — Göbeklitepe with Çatalhöyük and Çayönü — as the stage of humanity's earliest settled life and earliest known religious architecture, stressing the UNESCO listing and, nearby, the claim that Anatolia is the homeland of grain. The discovery is presented confidently as data that change the history of civilization; pride in the deep Anatolian past is the dominant register.",
-   "source": {
-    "title": "Tarih 9 (MEB Ortaöğretim Ders Kitabı) — Tarih ve Zaman / İnsanlığın İlk Dönemleri (I) (pp. 58-59)",
-    "publisher": "MEB",
-    "year": 2023,
-    "grade": "9",
-    "url": "https://ogmmateryal.eba.gov.tr/panel/upload/pdf/wdbo0cludiq.pdf",
-    "kind": "official-textbook"
-   },
-   "status": "verified"
-  },
-  {
-   "id": "tr-writing-sumer",
-   "country": "TR",
-   "subject": "world-history",
-   "title": {
-    "en": "Invention of Writing and the Tablet Houses in Sumer",
-    "local": "Sümerlerde Yazının İcadı ve Tablet Evleri"
-   },
-   "date": {
-    "start": -3200,
-    "precision": "year",
-    "display": "c. 3200 BCE"
-   },
-   "location": [
-    "Uruk, Mesopotamia"
-   ],
-   "actors": [
-    "Sumerian priests and scribes"
-   ],
-   "summary_as_taught": "The textbook describes how the need to record temple economy transactions led to pictographic writing, which evolved into cuneiform. The first clay tablets were found in Uruk, containing grain and livestock accounts. Writing enabled the preservation and transmission of knowledge across generations. The Sumerians also established schools called 'Tablet House' where students learned by repeatedly writing the same syllables, treating the teacher as father and student as son.",
-   "quote": {
-    "text": "Sümerlerin kullandığı ilk yazılı kil tablet örneklerine Uruk kentinde rastlanmıştır. Bu tabletler, tahıl çuvalları ve büyükbaş hayvan listelerinden oluşan tapınağın muhasebe kayıtları şeklindedir.",
-    "translation_en": "The first examples of clay tablets used by the Sumerians were found in the city of Uruk. These tablets consist of temple accounting records of grain sacks and livestock lists.",
-    "locator": "p. 63"
-   },
-   "themes": [
-    "knowledge-quest"
-   ],
-   "emphasis": 4,
-   "framing_notes": "The invention of writing is treated as the dividing line between prehistory and the historical ages. The telling stresses economic-religious necessity (the temple economy) and dwells warmly on Sumerian schooling — teacher as 'father of the tablet house', pupil as its 'son' — while Turkish proverbs such as 'Söz uçar, yazı kalır' (the spoken word flies away, writing remains) drive home writing's power to carry knowledge across generations.",
-   "source": {
-    "title": "Tarih 9 (MEB Ortaöğretim Ders Kitabı) — Tarih ve Zaman / İnsanlığın İlk Dönemleri (I) (pp. 63-64)",
-    "publisher": "MEB",
-    "year": 2023,
-    "grade": "9",
-    "url": "https://ogmmateryal.eba.gov.tr/panel/upload/pdf/wdbo0cludiq.pdf",
-    "kind": "official-textbook"
-   },
-   "status": "verified"
-  },
-  {
-   "id": "tr-urkagina-laws",
-   "country": "TR",
-   "subject": "world-history",
-   "title": {
-    "en": "Laws of Urkagina: The First Written Laws in History",
-    "local": "Urkagina Yasaları: Tarihin İlk Yazılı Kanunları"
-   },
-   "date": {
-    "start": -2375,
-    "precision": "year",
-    "display": "c. 2375 BCE"
-   },
-   "location": [
-    "Sumer, Mesopotamia"
-   ],
-   "actors": [
-    "King Urkagina"
-   ],
-   "summary_as_taught": "The textbook records that the Sumerian king Urkagina issued the first written laws known to history in 2375 BCE. The statement appears in the unit's chronology and in its panel on Mesopotamian civilization, listed among Sumerian achievements such as cuneiform writing, ziggurat observatories and the near-exact calendar.",
-   "quote": {
-    "text": "Sümer Kralı Urkagina, MÖ 2375'te tarihte bilinen ilk yazılı kanunları çıkarmıştır.",
-    "translation_en": "Sumerian King Urkagina issued the first written laws known in history in 2375 BCE.",
-    "locator": "p. 68"
-   },
-   "themes": [],
-   "emphasis": 2,
-   "framing_notes": "A brief factual milestone: no content of the laws is given. It stands beside other Mesopotamian 'firsts' (writing, astronomy, the calendar) and beside Hammurabi's laws, offered as evidence of the region's pioneering role in written law.",
-   "source": {
-    "title": "Tarih 9 (MEB Ortaöğretim Ders Kitabı) — Tarih ve Zaman / İnsanlığın İlk Dönemleri (I) (p. 68)",
-    "publisher": "MEB",
-    "year": 2023,
-    "grade": "9",
-    "url": "https://ogmmateryal.eba.gov.tr/panel/upload/pdf/wdbo0cludiq.pdf",
-    "kind": "official-textbook"
-   },
-   "status": "verified"
-  },
-  {
-   "id": "tr-phoenician-alphabet",
-   "country": "TR",
-   "subject": "world-history",
-   "title": {
-    "en": "Phoenician Alphabet: The Spread of Writing",
-    "local": "Fenike Alfabesi: Yazının Yayılışı"
-   },
-   "date": {
-    "start": -1200,
-    "end": -150,
-    "precision": "century",
-    "display": "12th–2nd century BCE (Phoenician period)"
-   },
-   "location": [
-    "Eastern Mediterranean (Phoenicia)"
-   ],
-   "actors": [
-    "Phoenician merchants and sailors"
-   ],
-   "summary_as_taught": "The textbook presents the Phoenicians as the Mediterranean's first expert sailors and merchants, who planted trade colonies as far as Sicily, Sardinia and Spain and came to control world sea trade. Through these commercial activities they developed the Phoenician alphabet of 24 consonants in place of cuneiform and hieroglyphs, with Egyptian writing serving as its model. The Greeks and Romans then developed this alphabet further, forming today's Latin alphabet.",
-   "quote": {
-    "text": "Fenikeliler, çivi yazısı ve hiyeroglifin yerine Fenike alfabesini geliştirmiştir. Bu alfabeyi Yunanlılar ve Romalılar geliştirerek bugünkü Latin alfabesi oluşturulmuştur.",
-    "translation_en": "The Phoenicians developed the Phoenician alphabet in place of cuneiform and hieroglyphs. The Greeks and Romans developed this alphabet, forming today's Latin alphabet.",
-    "locator": "p. 69"
-   },
-   "themes": [],
-   "emphasis": 3,
-   "framing_notes": "The spread of writing is told as a story of trade: the alphabet appears among the achievements of the First Age's merchant peoples (Phoenicians, Assyrians, Lydians, Sogdians). The chain Egypt → Phoenicia → Greek/Roman → Latin alphabet is taught matter-of-factly, in line with the unit's recurring message that science and civilization are 'humanity's common product' to which every nation contributed.",
-   "source": {
-    "title": "Tarih 9 (MEB Ortaöğretim Ders Kitabı) — Tarih ve Zaman / İnsanlığın İlk Dönemleri (I) (pp. 69-70)",
-    "publisher": "MEB",
-    "year": 2023,
-    "grade": "9",
-    "url": "https://ogmmateryal.eba.gov.tr/panel/upload/pdf/wdbo0cludiq.pdf",
-    "kind": "official-textbook"
-   },
-   "status": "verified"
-  },
-  {
-   "id": "tr-jewish-exile",
-   "country": "TR",
-   "subject": "world-history",
-   "title": {
-    "en": "Jewish Exile and Diaspora",
-    "local": "Yahudi Sürgünleri ve Diaspora"
-   },
-   "date": {
-    "start": -587,
-    "end": 135,
-    "precision": "era",
-    "display": "587 BCE – 135 CE"
-   },
-   "location": [
-    "Jerusalem, Babylon, Roman Empire"
-   ],
-   "actors": [
-    "King Nebuchadnezzar II",
-    "Persian King Cyrus (Kiros)",
-    "Roman armies",
-    "Jewish people"
-   ],
-   "summary_as_taught": "Under the religious causes of migration, the textbook recounts that in 587 BCE Nebuchadnezzar II invaded the Kingdom of Judah, destroyed the Temple in Jerusalem and exiled most of the population; seventy years later the Persian king Cyrus took Babylon and allowed the exiles to return. After the failed revolts against Rome in 66-73 CE and 132-135 CE, the Jews were deported again and forbidden to return to Palestine, migrating in masses to the four corners of the world.",
-   "quote": {
-    "text": "MÖ 587 yılında Babil Hükümdarı II. Nabukadnezar, Yahuda Krallığı'nı istila ederek Kudüs Mabedi'ni tahrip etmiş ve nüfusun büyük bir kısmını sürgün etmiştir.",
-    "translation_en": "In 587 BCE, Babylonian ruler Nebuchadnezzar II invaded the Kingdom of Judah, destroyed the Temple in Jerusalem, and exiled a large part of the population.",
-    "locator": "p. 74"
-   },
-   "themes": [
-    "uprooted"
-   ],
-   "emphasis": 3,
-   "framing_notes": "Presented descriptively as an example of religiously driven migration, paired with the early Christians who fled Roman persecution to Cappadocia and Antakya. The telling is factual and sympathetic to the displaced, with no later history attached; the return permitted by Cyrus is noted, a moment of relief inside the exile story.",
-   "source": {
-    "title": "Tarih 9 (MEB Ortaöğretim Ders Kitabı) — Tarih ve Zaman / İnsanlığın İlk Dönemleri (I) (pp. 74-75)",
-    "publisher": "MEB",
-    "year": 2023,
-    "grade": "9",
-    "url": "https://ogmmateryal.eba.gov.tr/panel/upload/pdf/wdbo0cludiq.pdf",
-    "kind": "official-textbook"
-   },
-   "status": "verified"
-  }
- ]
+  "_note": "Tarih 9 (MEB Ortaöğretim Ders Kitabı), Ünite 1-2: Tarih ve Zaman / İnsanlığın İlk Dönemleri (I), ogmmateryal.eba.gov.tr; drafted by deepseek/deepseek-v4-flash, audited 2026-06-13",
+  "events": [
+    {
+      "id": "tr-gobeklitepe",
+      "country": "TR",
+      "subject": "national-history",
+      "title": {
+        "en": "Göbeklitepe: The World's First Temple",
+        "local": "Göbeklitepe: Dünyanın İlk Tapınağı"
+      },
+      "date": {
+        "start": -9600,
+        "precision": "era",
+        "display": "c. 9600 BCE (12,000 years ago)"
+      },
+      "location": [
+        "Şanlıurfa, Turkey"
+      ],
+      "actors": [
+        "Klaus Schmidt",
+        "early Neolithic hunter-gatherers"
+      ],
+      "summary_as_taught": "The unit presents Göbeklitepe, near Şanlıurfa, as a UNESCO World Heritage site whose excavations — begun in 1995 by archaeologist Klaus Schmidt — yielded findings that would change the history of humanity and civilization. The roughly 12,000-year-old structures are not dwellings: they served a religious and ritual purpose, built around twin T-shaped pillars each weighing at least 40-50 tons. With this discovery, the textbook teaches, the widespread view that humans built temples only after agriculture and settled life has been opened to debate.",
+      "quote": {
+        "text": "İnsanoğlunun, tarım ve yerleşik hayattan sonra tapınaklar yaptığı şeklindeki yaygın görüş, Göbeklitepe'nin keşfiyle tartışmaya açılmıştır.",
+        "translation_en": "The common view that humans built temples after agriculture and settled life has been opened to debate with the discovery of Göbeklitepe.",
+        "locator": "p. 58"
+      },
+      "themes": [
+        "builders",
+        "knowledge-quest"
+      ],
+      "emphasis": 4,
+      "framing_notes": "The textbook foregrounds Anatolia — Göbeklitepe with Çatalhöyük and Çayönü — as the stage of humanity's earliest settled life and earliest known religious architecture, stressing the UNESCO listing and, nearby, the claim that Anatolia is the homeland of grain. The discovery is presented confidently as data that change the history of civilization; pride in the deep Anatolian past is the dominant register.",
+      "source": {
+        "title": "Tarih 9 (MEB Ortaöğretim Ders Kitabı) — Tarih ve Zaman / İnsanlığın İlk Dönemleri (I) (pp. 58-59)",
+        "publisher": "MEB",
+        "year": 2023,
+        "grade": "9",
+        "url": "https://ogmmateryal.eba.gov.tr/panel/upload/pdf/wdbo0cludiq.pdf",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "tr-writing-sumer",
+      "country": "TR",
+      "subject": "world-history",
+      "title": {
+        "en": "Invention of Writing and the Tablet Houses in Sumer",
+        "local": "Sümerlerde Yazının İcadı ve Tablet Evleri"
+      },
+      "date": {
+        "start": -3200,
+        "precision": "year",
+        "display": "c. 3200 BCE"
+      },
+      "location": [
+        "Uruk, Mesopotamia"
+      ],
+      "actors": [
+        "Sumerian priests and scribes"
+      ],
+      "summary_as_taught": "The textbook describes how the need to record temple economy transactions led to pictographic writing, which evolved into cuneiform. The first clay tablets were found in Uruk, containing grain and livestock accounts. Writing enabled the preservation and transmission of knowledge across generations. The Sumerians also established schools called 'Tablet House' where students learned by repeatedly writing the same syllables, treating the teacher as father and student as son.",
+      "quote": {
+        "text": "Sümerlerin kullandığı ilk yazılı kil tablet örneklerine Uruk kentinde rastlanmıştır. Bu tabletler, tahıl çuvalları ve büyükbaş hayvan listelerinden oluşan tapınağın muhasebe kayıtları şeklindedir.",
+        "translation_en": "The first examples of clay tablets used by the Sumerians were found in the city of Uruk. These tablets consist of temple accounting records of grain sacks and livestock lists.",
+        "locator": "p. 63"
+      },
+      "themes": [
+        "knowledge-quest"
+      ],
+      "emphasis": 4,
+      "framing_notes": "The invention of writing is treated as the dividing line between prehistory and the historical ages. The telling stresses economic-religious necessity (the temple economy) and dwells warmly on Sumerian schooling — teacher as 'father of the tablet house', pupil as its 'son' — while Turkish proverbs such as 'Söz uçar, yazı kalır' (the spoken word flies away, writing remains) drive home writing's power to carry knowledge across generations.",
+      "source": {
+        "title": "Tarih 9 (MEB Ortaöğretim Ders Kitabı) — Tarih ve Zaman / İnsanlığın İlk Dönemleri (I) (pp. 63-64)",
+        "publisher": "MEB",
+        "year": 2023,
+        "grade": "9",
+        "url": "https://ogmmateryal.eba.gov.tr/panel/upload/pdf/wdbo0cludiq.pdf",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "tr-urkagina-laws",
+      "country": "TR",
+      "subject": "world-history",
+      "title": {
+        "en": "Laws of Urkagina: The First Written Laws in History",
+        "local": "Urkagina Yasaları: Tarihin İlk Yazılı Kanunları"
+      },
+      "date": {
+        "start": -2375,
+        "precision": "year",
+        "display": "c. 2375 BCE"
+      },
+      "location": [
+        "Sumer, Mesopotamia"
+      ],
+      "actors": [
+        "King Urkagina"
+      ],
+      "summary_as_taught": "The textbook records that the Sumerian king Urkagina issued the first written laws known to history in 2375 BCE. The statement appears in the unit's chronology and in its panel on Mesopotamian civilization, listed among Sumerian achievements such as cuneiform writing, ziggurat observatories and the near-exact calendar.",
+      "quote": {
+        "text": "Sümer Kralı Urkagina, MÖ 2375'te tarihte bilinen ilk yazılı kanunları çıkarmıştır.",
+        "translation_en": "Sumerian King Urkagina issued the first written laws known in history in 2375 BCE.",
+        "locator": "p. 68"
+      },
+      "themes": [],
+      "emphasis": 2,
+      "framing_notes": "A brief factual milestone: no content of the laws is given. It stands beside other Mesopotamian 'firsts' (writing, astronomy, the calendar) and beside Hammurabi's laws, offered as evidence of the region's pioneering role in written law.",
+      "source": {
+        "title": "Tarih 9 (MEB Ortaöğretim Ders Kitabı) — Tarih ve Zaman / İnsanlığın İlk Dönemleri (I) (p. 68)",
+        "publisher": "MEB",
+        "year": 2023,
+        "grade": "9",
+        "url": "https://ogmmateryal.eba.gov.tr/panel/upload/pdf/wdbo0cludiq.pdf",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "tr-phoenician-alphabet",
+      "country": "TR",
+      "subject": "world-history",
+      "title": {
+        "en": "Phoenician Alphabet: The Spread of Writing",
+        "local": "Fenike Alfabesi: Yazının Yayılışı"
+      },
+      "date": {
+        "start": -1200,
+        "end": -150,
+        "precision": "century",
+        "display": "12th–2nd century BCE (Phoenician period)"
+      },
+      "location": [
+        "Eastern Mediterranean (Phoenicia)"
+      ],
+      "actors": [
+        "Phoenician merchants and sailors"
+      ],
+      "summary_as_taught": "The textbook presents the Phoenicians as the Mediterranean's first expert sailors and merchants, who planted trade colonies as far as Sicily, Sardinia and Spain and came to control world sea trade. Through these commercial activities they developed the Phoenician alphabet of 24 consonants in place of cuneiform and hieroglyphs, with Egyptian writing serving as its model. The Greeks and Romans then developed this alphabet further, forming today's Latin alphabet.",
+      "quote": {
+        "text": "Fenikeliler, çivi yazısı ve hiyeroglifin yerine Fenike alfabesini geliştirmiştir. Bu alfabeyi Yunanlılar ve Romalılar geliştirerek bugünkü Latin alfabesi oluşturulmuştur.",
+        "translation_en": "The Phoenicians developed the Phoenician alphabet in place of cuneiform and hieroglyphs. The Greeks and Romans developed this alphabet, forming today's Latin alphabet.",
+        "locator": "p. 69"
+      },
+      "themes": [],
+      "emphasis": 3,
+      "framing_notes": "The spread of writing is told as a story of trade: the alphabet appears among the achievements of the First Age's merchant peoples (Phoenicians, Assyrians, Lydians, Sogdians). The chain Egypt → Phoenicia → Greek/Roman → Latin alphabet is taught matter-of-factly, in line with the unit's recurring message that science and civilization are 'humanity's common product' to which every nation contributed.",
+      "source": {
+        "title": "Tarih 9 (MEB Ortaöğretim Ders Kitabı) — Tarih ve Zaman / İnsanlığın İlk Dönemleri (I) (pp. 69-70)",
+        "publisher": "MEB",
+        "year": 2023,
+        "grade": "9",
+        "url": "https://ogmmateryal.eba.gov.tr/panel/upload/pdf/wdbo0cludiq.pdf",
+        "kind": "official-textbook"
+      },
+      "status": "verified",
+      "alignment": {
+        "global_key": "phoenician-alphabet"
+      }
+    },
+    {
+      "id": "tr-jewish-exile",
+      "country": "TR",
+      "subject": "world-history",
+      "title": {
+        "en": "Jewish Exile and Diaspora",
+        "local": "Yahudi Sürgünleri ve Diaspora"
+      },
+      "date": {
+        "start": -587,
+        "end": 135,
+        "precision": "era",
+        "display": "587 BCE – 135 CE"
+      },
+      "location": [
+        "Jerusalem, Babylon, Roman Empire"
+      ],
+      "actors": [
+        "King Nebuchadnezzar II",
+        "Persian King Cyrus (Kiros)",
+        "Roman armies",
+        "Jewish people"
+      ],
+      "summary_as_taught": "Under the religious causes of migration, the textbook recounts that in 587 BCE Nebuchadnezzar II invaded the Kingdom of Judah, destroyed the Temple in Jerusalem and exiled most of the population; seventy years later the Persian king Cyrus took Babylon and allowed the exiles to return. After the failed revolts against Rome in 66-73 CE and 132-135 CE, the Jews were deported again and forbidden to return to Palestine, migrating in masses to the four corners of the world.",
+      "quote": {
+        "text": "MÖ 587 yılında Babil Hükümdarı II. Nabukadnezar, Yahuda Krallığı'nı istila ederek Kudüs Mabedi'ni tahrip etmiş ve nüfusun büyük bir kısmını sürgün etmiştir.",
+        "translation_en": "In 587 BCE, Babylonian ruler Nebuchadnezzar II invaded the Kingdom of Judah, destroyed the Temple in Jerusalem, and exiled a large part of the population.",
+        "locator": "p. 74"
+      },
+      "themes": [
+        "uprooted"
+      ],
+      "emphasis": 3,
+      "framing_notes": "Presented descriptively as an example of religiously driven migration, paired with the early Christians who fled Roman persecution to Cappadocia and Antakya. The telling is factual and sympathetic to the displaced, with no later history attached; the return permitted by Cyrus is noted, a moment of relief inside the exile story.",
+      "source": {
+        "title": "Tarih 9 (MEB Ortaöğretim Ders Kitabı) — Tarih ve Zaman / İnsanlığın İlk Dönemleri (I) (pp. 74-75)",
+        "publisher": "MEB",
+        "year": 2023,
+        "grade": "9",
+        "url": "https://ogmmateryal.eba.gov.tr/panel/upload/pdf/wdbo0cludiq.pdf",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    }
+  ]
 }

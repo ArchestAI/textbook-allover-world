@@ -1,385 +1,388 @@
 {
- "events": [
-  {
-   "id": "cn-feudal-europe-lords-parliament",
-   "country": "CN",
-   "subject": "world-history",
-   "title": {
-    "en": "Feudal Western Europe: lords, manors, cities, and the birth of Parliament",
-    "local": "西欧封建社会：封君封臣、庄园、城市与议会的起源"
-   },
-   "date": {
-    "start": 500,
-    "end": 1500,
-    "precision": "era",
-    "display": "5th–15th centuries"
-   },
-   "location": [
-    "Western Europe",
-    "England",
-    "France"
-   ],
-   "actors": [
-    "Germanic peoples",
-    "kings",
-    "lords and vassals",
-    "serfs",
-    "burghers",
-    "the Catholic Church"
-   ],
-   "summary_as_taught": "Rome could still fend off surrounding tribes in the 2nd century, the textbook teaches, but by the 3rd century it was declining as Germanic peoples infiltrated its lands, and in the late 5th century they finally destroyed the Western Roman Empire, opening Europe's feudal age. On the ruins of Rome and the kingdoms the Germanic migrations left behind, western Europe built a society of lords and vassals — land granted for military service, sworn to in a personal oath of loyalty — and of manors worked by unfree serfs alongside free peasants, all under a manorial court. Kings began weak but grew stronger through the later Middle Ages: England's crown balanced baronial power that had forced King John to sign Magna Carta in 1215, and by 1295 a \"Model Parliament\" that seated knights and burgesses beside lords became the template for a body later split into Lords and Commons; France centralized through marriage and conquest, and Spain and Portugal emerged on the Iberian peninsula by the 15th century. From the 10th–11th centuries a revival of trade and crafts filled Western Europe with new cities, whose burghers bought or fought their way to self-government from the same lords who otherwise treated them as serfs; the Catholic Church, meanwhile, held vast estates, levied tithes, and ruled the era's spiritual life through a hierarchy from pope to parish priest, its discipline — the textbook notes plainly — a serious constraint on human development.",
-   "quote": {
-    "text": "我……效忠我的主人，爱其所爱，仇其所仇。主人凡践履协约，因我委身投附而善待于我，赐我以应得，则我的一言一行，一举一动，必将以他的意志为准则，绝无违背。",
-    "translation_en": "I... pledge loyalty to my lord, to love what he loves and hate what he hates. As long as my lord honors our covenant and treats me well because I have submitted to him, granting me what I deserve, then my every word and deed shall conform to his will, without deviation.",
-    "locator": "p. 15"
-   },
-   "themes": [
-    "duty-rules",
-    "common-life",
-    "popular-sovereignty"
-   ],
-   "emphasis": 4,
-   "framing_notes": "One sweeping arc compresses what the source text spends six pages on — the fall of Rome, the vassal's oath, the manor, and Parliament's slow birth — because this unit's 8-event budget must also reach Byzantium, the Arab world, Japan, Korea, India, Africa, and the Americas. A companion primary source (not directly quoted here) has a 1980s historian compare serfs favorably to slaves: unfree, but with land they could not be stripped of and dues that tended to fix rather than escalate. The chapter's own critical aside on the Church — that its discipline 'seriously constrained the development of human nature' — is a rare direct editorial judgment rather than a reported fact.",
-   "alignment": {
-    "global_key": "fall-of-western-rome"
-   },
-   "source": {
-    "title": "普通高中教科书 历史 必修 中外历史纲要（下） 人民教育出版社， 2019（pp. 21-39）",
-    "publisher": "人民教育出版社",
-    "year": 2019,
-    "grade": "高中必修",
-    "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec47ff37-71bf-4a88-b4da-f934d0cc40ea&catalogType=tchMaterial&subCatalog=tchMaterial",
-    "kind": "official-textbook"
-   },
-   "status": "verified"
-  },
-  {
-   "id": "cn-byzantium-russia-mongols",
-   "country": "CN",
-   "subject": "world-history",
-   "title": {
-    "en": "Byzantium's Code and fall; Russia under the Mongol yoke",
-    "local": "拜占庭的法典与陷落；俄罗斯与蒙古的统治"
-   },
-   "date": {
-    "start": 529,
-    "end": 1547,
-    "precision": "era",
-    "display": "6th century – 1547 CE"
-   },
-   "location": [
-    "Constantinople",
-    "Kiev",
-    "Moscow"
-   ],
-   "actors": [
-    "Emperor Justinian I",
-    "Sultan Mehmed II",
-    "Rurik and the Kievan princes",
-    "Ivan IV"
-   ],
-   "summary_as_taught": "Byzantium survived Rome's western collapse, and under Justinian in the 6th century it briefly reconquered North Africa and Italy while his jurists distilled centuries of Roman law into the Corpus Juris Civilis; Constantinople, the textbook notes, became medieval Europe's greatest city and a bridge between East and West. The empire's fortunes then declined — by the 7th century nomadic pressure and internal strife had cost it Syria and North Africa, and it never recovered its old extent before the rising Ottomans besieged and finally took Constantinople in 1453, sacking the city for three days until Sultan Mehmed ordered the killing and looting stopped. To the north, Byzantine culture shaped the Kievan Rus' founded by Norse princes in the 9th century — Slavic Cyrillic script and Orthodox Christianity both descend from it — until the Mongols took Kiev in 1240 and made Russia a tributary of the Golden Horde; resisting that rule, the Grand Duchy of Moscow gradually rose, and in 1547 Ivan IV was crowned tsar of a centralizing state that would soon expand into a realm spanning both Europe and Asia.",
-   "quote": {
-    "text": "劫掠继续了三天，没有一个兵士不靠夺得的战利品和奴隶而致富的。经过三天，苏丹穆罕默德用重惩威吓的办法，禁止继续抢劫和仍然没有停止的屠杀。所有的人都服从了他的命令。",
-    "translation_en": "The looting continued for three days, and there was no soldier who did not grow rich on captured plunder and slaves. After three days, Sultan Mehmed, by threatening severe punishment, ordered an end to the continued plundering and still-unceasing slaughter. Everyone obeyed his command.",
-    "locator": "p. 24"
-   },
-   "themes": [
-    "state-building"
-   ],
-   "emphasis": 4,
-   "framing_notes": "China's telling is a fifth voice on 1453, alongside Greece's catastrophe, Turkey's glorious conquest, Japan's 'city of many names,' and Iran's close of Europe's Middle Ages — here reported without moralizing, noting only that the Sultan himself ended the violence. Ivan IV's own 'oprichnina' (dividing the realm into crown lands policed by a loyal corps against the great boyars, which earned him the epithet 'Ivan the Terrible') is taught in the source in vivid detail but is compressed to a single clause here for space; it is a strong candidate for a fuller telling if this unit's event budget ever grows.",
-   "alignment": {
-    "global_key": "fall-of-constantinople",
-    "also": [
-     "mongol-invasions"
-    ]
-   },
-   "source": {
-    "title": "普通高中教科书 历史 必修 中外历史纲要（下） 人民教育出版社， 2019（pp. 21-39）",
-    "publisher": "人民教育出版社",
-    "year": 2019,
-    "grade": "高中必修",
-    "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec47ff37-71bf-4a88-b4da-f934d0cc40ea&catalogType=tchMaterial&subCatalog=tchMaterial",
-    "kind": "official-textbook"
-   },
-   "status": "verified"
-  },
-  {
-   "id": "cn-arab-empire-baghdad-bridge",
-   "country": "CN",
-   "subject": "world-history",
-   "title": {
-    "en": "The Arab Empire: Muhammad to the bridge of Baghdad",
-    "local": "阿拉伯帝国：从穆罕默德到巴格达的东西桥梁"
-   },
-   "date": {
-    "start": 610,
-    "end": 850,
-    "precision": "era",
-    "display": "7th–9th centuries"
-   },
-   "location": [
-    "Mecca",
-    "Medina",
-    "Baghdad",
-    "the Arabian Peninsula"
-   ],
-   "actors": [
-    "Muhammad",
-    "the Caliphs",
-    "Arab merchants and scholars"
-   ],
-   "summary_as_taught": "In the early 7th century Muhammad founded Islam among the feuding tribes of Arabia; his 622 migration to Medina, where he built a political base, let his power grow until the peninsula was largely unified by his death. From the mid-7th century Arab expansion conquered Syria, Mesopotamia, Iran, and North Africa, and by the mid-8th century had built an empire spanning Asia, Africa, and Europe, ruled at its height by a caliph who held political, military, and religious authority through ministers overseeing administration, finance, and religion — finance and taxation, the textbook notes, mattered most of all. Prosperity followed: Baghdad grew into one of the era's largest cities, and Arab merchants traded by land and sea from East Asia to Western Europe to East Africa. The chapter credits the empire with absorbing the learning of every people it touched — translating Persian, Indian, Greek, and Roman texts into a new synthesis — and with carrying Chinese papermaking and Indian numerals onward into Europe, casting Arab merchants and travelers as civilization's own bridge between East and West.",
-   "quote": {
-    "text": "巴格达城的码头，有好几英里长，那里停泊着几百艘各式各样的船只，有战舰和游艇，有中国大船……市场上有从中国运来的瓷器、丝绸和麝香；从印度和马来群岛运来的香料、矿物和染料；从中亚细亚突厥人的地区运来的红宝石、青金石、织造品和奴隶；从斯堪的纳维亚和俄罗斯运来的蜂蜜、黄蜡、毛皮和白奴；从非洲东部运来的象牙、金粉和黑奴。",
-    "translation_en": "The docks of Baghdad were several miles long, where hundreds of various vessels were moored, including warships, yachts, and great Chinese ships... In the market there were porcelain, silk, and musk from China; spices, minerals, and dyes from India and the Malay Archipelago; rubies, lapis lazuli, textiles, and slaves from the Turkic regions of Central Asia; honey, beeswax, furs, and white slaves from Scandinavia and Russia; ivory, gold dust, and black slaves from East Africa.",
-    "locator": "p. 23"
-   },
-   "themes": [
-    "state-building",
-    "taught-the-world"
-   ],
-   "emphasis": 5,
-   "framing_notes": "China's own paper reaching Europe 'via' the Arabs is this telling's quiet claim to a taught-the-world role of its own, alongside Greece's manuscripts and Egypt's algebra and clock — the civilizing credit is shared three ways here rather than claimed outright. The market inventory (Chinese ships and porcelain named first) reads as though composed with a Chinese reader's pride in mind, though it is a direct, faithfully rendered quotation from an American historian (Hitti), not an editorial addition.",
-   "alignment": {
-    "global_key": "rise-of-islam"
-   },
-   "source": {
-    "title": "普通高中教科书 历史 必修 中外历史纲要（下） 人民教育出版社， 2019（pp. 21-39）",
-    "publisher": "人民教育出版社",
-    "year": 2019,
-    "grade": "高中必修",
-    "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec47ff37-71bf-4a88-b4da-f934d0cc40ea&catalogType=tchMaterial&subCatalog=tchMaterial",
-    "kind": "official-textbook"
-   },
-   "status": "verified"
-  },
-  {
-   "id": "cn-japan-korea-chinese-model-imjin-war",
-   "country": "CN",
-   "subject": "world-history",
-   "title": {
-    "en": "Japan and Korea build centralized states on the Chinese model, to the Ming's rescue of Korea",
-    "local": "日本与朝鲜模仿中国建立中央集权国家，及明朝抗日援朝"
-   },
-   "date": {
-    "start": 646,
-    "end": 1598,
-    "precision": "era",
-    "display": "646 CE – 1598 CE"
-   },
-   "location": [
-    "Japan",
-    "Korea"
-   ],
-   "actors": [
-    "Emperor Kotoku",
-    "Minamoto no Yoritomo",
-    "Wang Geon",
-    "Yi Seong-gye",
-    "Deng Zilong",
-    "Yi Sun-sin",
-    "Toyotomi Hideyoshi"
-   ],
-   "summary_as_taught": "Chinese immigrants brought ironworking and rice cultivation to Japan around the Qin-Han period, the textbook teaches, and in 646 the Taika Reform built Japan a Chinese-style centralized state; by the 10th century that center weakened as manors spread and warrior bands grew powerful, until in 1192 Minamoto no Yoritomo founded the Kamakura shogunate, leaving the emperor's court a name without power while the shogun, bound to his samurai vassals, actually ruled — an order the Tokugawa shogunate later tried to preserve through two centuries of national seclusion. Korea's Silla kingdom likewise unified the peninsula in the late 7th century on the Chinese model; Wang Geon's Goryeo dynasty followed Tang institutions and the examination system from the 10th century, and Yi Seong-gye founded Joseon in the late 14th century. When Toyotomi Hideyoshi sent 200,000 troops against Korea at the close of the 16th century, Korea appealed to China, and Ming forces crossed to fight beside it; the Ming general Deng Zilong and Korea's own admiral Yi Sun-sin both died fighting, and after seven hard years the combined Chinese and Korean forces defeated the invasion.",
-   "quote": {
-    "text": "日本丰臣秀吉派20万大军侵略朝鲜。朝鲜请求中国支援，明朝派军队赴朝鲜作战。明朝大将邓子龙、朝鲜大将李舜臣在战斗中壮烈牺牲。经过7年的艰苦战斗，中朝军民取得抗击日本侵略的胜利。",
-    "translation_en": "Japan's Toyotomi Hideyoshi sent an army of 200,000 to invade Korea. Korea appealed to China for aid, and the Ming dynasty sent troops to fight in Korea. The Ming general Deng Zilong and Korea's general Yi Sun-sin both died heroically in battle. After seven years of hard fighting, the combined Chinese and Korean forces and people won the victory against the Japanese invasion.",
-    "locator": "p. 26"
-   },
-   "themes": [
-    "sacrifice",
-    "taught-the-world"
-   ],
-   "emphasis": 4,
-   "framing_notes": "The unit's own introduction brackets Japan and Korea together as states that 'imitated China' — a taught-the-world framing this chapter applies to its own neighbors rather than to itself observing others. The Imjin War is the one moment in this whole unit where China acts as a participant in medieval Asian history rather than a narrator of it; a sidebar on Vietnam's long tributary relationship with China (from Qin-Tang direct rule to Ming-era vassalage, ending only with 19th-century Western colonization) sits alongside this passage but is not narrated here for space. Divergence-watch: this is a natural companion to any future Japanese-language telling of the same Korea campaign, and to a Korean lane's own memory of Yi Sun-sin.",
-   "source": {
-    "title": "普通高中教科书 历史 必修 中外历史纲要（下） 人民教育出版社， 2019（pp. 21-39）",
-    "publisher": "人民教育出版社",
-    "year": 2019,
-    "grade": "高中必修",
-    "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec47ff37-71bf-4a88-b4da-f934d0cc40ea&catalogType=tchMaterial&subCatalog=tchMaterial",
-    "kind": "official-textbook"
-   },
-   "status": "verified"
-  },
-  {
-   "id": "cn-gupta-delhi-sultanate",
-   "country": "CN",
-   "subject": "world-history",
-   "title": {
-    "en": "The Gupta Empire and the Delhi Sultanate",
-    "local": "笈多帝国与德里苏丹国"
-   },
-   "date": {
-    "start": 320,
-    "end": 1300,
-    "precision": "era",
-    "display": "4th century – early 13th century CE"
-   },
-   "location": [
-    "the Ganges valley, India",
-    "Delhi"
-   ],
-   "actors": [
-    "the Gupta kings",
-    "Turkic conquerors",
-    "the Delhi Sultans"
-   ],
-   "summary_as_taught": "The Gupta Empire, rising in the middle Ganges in the early 4th century, conquered nearly all of North India after years of campaigning and enjoyed political stability and economic prosperity, though the king ruled the Ganges heartland directly while leaving vassal princes in place elsewhere, its writ never fully unified; under Gupta patronage, Hinduism emerged from Brahmanism and gradually became India's dominant religion. Turkic invaders arrived in the 11th century, and in the early 13th century they founded the Delhi Sultanate with Islam as the state religion — the sultan holding supreme executive, legislative, judicial, and military power, the realm divided into provinces whose governors he appointed and whose key posts went to Muslims.",
-   "quote": {
-    "text": "11世纪，突厥人入侵印度。13世纪初，突厥人在印度建立德里苏丹国，以伊斯兰教为国教。最高统治者称苏丹，握有最高行政、立法、司法和军事权力；地方划分为行省，行省总督由苏丹任命，重要职位由穆斯林担任。",
-    "translation_en": "In the 11th century, Turkic peoples invaded India. In the early 13th century, the Turks founded the Delhi Sultanate in India, with Islam as the state religion. The supreme ruler was called the Sultan, holding the highest executive, legislative, judicial, and military power; the realm was divided into provinces, whose governors were appointed by the Sultan, with important posts held by Muslims.",
-    "locator": "p. 24"
-   },
-   "themes": [
-    "state-building"
-   ],
-   "emphasis": 3,
-   "framing_notes": "The unit's own roadmap names only the Delhi Sultanate among India's medieval states, not Gupta — this event keeps Gupta as scene-setting and gives the quote and the fuller institutional detail to the Sultanate, matching the chapter's own emphasis.",
-   "source": {
-    "title": "普通高中教科书 历史 必修 中外历史纲要（下） 人民教育出版社， 2019（pp. 21-39）",
-    "publisher": "人民教育出版社",
-    "year": 2019,
-    "grade": "高中必修",
-    "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec47ff37-71bf-4a88-b4da-f934d0cc40ea&catalogType=tchMaterial&subCatalog=tchMaterial",
-    "kind": "official-textbook"
-   },
-   "status": "verified"
-  },
-  {
-   "id": "cn-africa-gold-kingdoms-mansa-musa",
-   "country": "CN",
-   "subject": "world-history",
-   "title": {
-    "en": "Africa's medieval kingdoms: Bantu farmers, Aksum, the Swahili coast, and Mansa Musa's gold",
-    "local": "中古非洲：班图农人、阿克苏姆、东非沿海与曼萨·穆萨的黄金"
-   },
-   "date": {
-    "start": 800,
-    "end": 1600,
-    "precision": "era",
-    "display": "8th–16th centuries"
-   },
-   "location": [
-    "West Africa (Ghana, Mali, Songhai)",
-    "East African coast",
-    "Great Zimbabwe"
-   ],
-   "actors": [
-    "Bantu peoples",
-    "Mansa Musa",
-    "the kings of Ghana, Mali, and Songhai"
-   ],
-   "summary_as_taught": "The textbook credits Bantu farmers with breeding sorghum, watermelon, and cotton and spreading agriculture, herding, and ironworking across sub-Saharan Africa by the 11th century, alongside the earlier rise and 4th-century peak of the Aksumite kingdom in the Ethiopian highlands and, from the 10th to 15th centuries, a string of trading city-states on the East African coast — Zanzibar, Mombasa, Mogadishu — that a 14th-century Moroccan traveler, Ibn Battuta, described as thriving on camel caravans, sturdy merchants, and a famous cloth trade. In West Africa, Ghana, Mali, and Songhai rose in succession from the 8th to 16th centuries by controlling the trans-Saharan gold and salt roads; Mali's best-known king, Mansa Musa, led a caravan of a hundred gold-laden camels to Mecca in 1324 and gave away so much gold in Cairo that its market price collapsed, while Timbuktu grew into a center of scholarship visited by lecturers from across the region. Songhai later conquered Mali, centralized power under officials the king appointed directly, and used slave labor and education to sustain its own 16th-century peak, and further south the Bantu state of Great Zimbabwe, built of dressed stone, reached its own height in the 14th–15th centuries.",
-   "quote": {
-    "text": "曼萨·穆萨（1312—1337年在位）是马里最为知名的国王。1324年，他带领一支庞大的商队前往麦加，其中100头骆驼驮着黄金。",
-    "translation_en": "Mansa Musa (reigned 1312–1337) was the most famous king of Mali. In 1324, he led a huge caravan to Mecca, with 100 camels carrying gold.",
-    "locator": "p. 28"
-   },
-   "themes": [
-    "builders",
-    "exploration"
-   ],
-   "emphasis": 4,
-   "framing_notes": "A sidebar elsewhere in the same lesson (not narrated here) credits two medieval Chinese travelers as the first to leave written records of Africa: the Tang-dynasty scholar Du Huan, who reached North Africa after being captured at the 751 Battle of Talas, and the Yuan-dynasty Wang Dayuan, who reached Morocco and the East African coast by sea — a detail no other country's textbook would think to include, and worth surfacing if this unit's budget allows a ninth event in a future pass.",
-   "source": {
-    "title": "普通高中教科书 历史 必修 中外历史纲要（下） 人民教育出版社， 2019（pp. 21-39）",
-    "publisher": "人民教育出版社",
-    "year": 2019,
-    "grade": "高中必修",
-    "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec47ff37-71bf-4a88-b4da-f934d0cc40ea&catalogType=tchMaterial&subCatalog=tchMaterial",
-    "kind": "official-textbook"
-   },
-   "status": "verified"
-  },
-  {
-   "id": "cn-maya-aztec-tenochtitlan",
-   "country": "CN",
-   "subject": "world-history",
-   "title": {
-    "en": "Maya and Aztec: pyramid cities and the floating gardens of Tenochtitlan",
-    "local": "玛雅与阿兹特克：金字塔城邦与特诺奇蒂特兰的浮动园地"
-   },
-   "date": {
-    "start": 400,
-    "end": 1521,
-    "precision": "era",
-    "display": "400 CE – early 16th century"
-   },
-   "location": [
-    "Yucatan peninsula",
-    "Tenochtitlan (Mexico City), Lake Texcoco"
-   ],
-   "actors": [
-    "the Maya",
-    "the Aztecs"
-   ],
-   "summary_as_taught": "The textbook opens the Americas with Indigenous peoples' independent invention of crops found nowhere else — potato, maize, tomato, peanut — the basis for the Maya, Aztec, and Inca civilizations that followed. On the Yucatan peninsula, Maya city-states built maize-farming societies ruled by clan chiefs, nobles, and priests, raised cities whose ceremonial centers could cover 15 square kilometers with hundreds of pyramid-temples, made fine pottery, devised a distinctive writing system, and kept a complex calendar using a base-20 counting system that included the concept of zero, before declining in the mid-15th century. The Aztecs rose in the Valley of Mexico in the 14th century and by the early 16th century ruled the whole valley and its peoples, some six million strong, under a ruling class that monopolized office and army command while conquered peoples paid tribute in grain, cloth, jewels, and eagles; their capital Tenochtitlan, an island city of some ten square kilometers and 200,000–300,000 people on Lake Texcoco, was reached by three causeways and threaded with aqueducts, canals, and bridges, its farmland expanded by \"floating gardens\" of lake-bottom mud piled on anchored rafts.",
-   "quote": {
-    "text": "印第安人从特斯科科湖中捞起淤泥，堆积在固定于水中的木排上，形成浮动园地。淤泥非常肥沃，耕种者甚至每年可以从他们的田园中获得7次收成。",
-    "translation_en": "The Indians scooped up mud from Lake Texcoco and piled it on rafts fixed in the water, forming floating gardens. The mud was so fertile that cultivators could obtain seven harvests per year from their fields.",
-    "locator": "p. 31"
-   },
-   "themes": [
-    "builders",
-    "common-life"
-   ],
-   "emphasis": 4,
-   "framing_notes": "The unit's own roadmap names only the Aztec and Inca among American empires, not the Maya, though the body text gives the Maya real space; this event keeps both, weighting the quote toward the Aztec chinampas as the source's most vivid single image.",
-   "source": {
-    "title": "普通高中教科书 历史 必修 中外历史纲要（下） 人民教育出版社， 2019（pp. 21-39）",
-    "publisher": "人民教育出版社",
-    "year": 2019,
-    "grade": "高中必修",
-    "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec47ff37-71bf-4a88-b4da-f934d0cc40ea&catalogType=tchMaterial&subCatalog=tchMaterial",
-    "kind": "official-textbook"
-   },
-   "status": "verified"
-  },
-  {
-   "id": "cn-inca-empire-roads-census",
-   "country": "CN",
-   "subject": "world-history",
-   "title": {
-    "en": "The Inca Empire: roads, census, and centralized rule",
-    "local": "印加帝国：道路、人口调查与中央集权"
-   },
-   "date": {
-    "start": 1200,
-    "end": 1533,
-    "precision": "era",
-    "display": "12th century – early 16th century"
-   },
-   "location": [
-    "Cusco",
-    "the Andes"
-   ],
-   "actors": [
-    "the Inca kings"
-   ],
-   "summary_as_taught": "Founded at Cusco in the 12th century, the Inca state rose through the 13th century and by the late 15th and early 16th centuries had become an empire of a million square kilometers and roughly six million people. Its hereditary king held executive, legislative, and military authority, and land, mines, and livestock all belonged to the state; the empire was divided into four provinces, each headed by a noble governor, with officials appointed below according to population. To tax and conscript its subjects the government compiled detailed census registers, built a road network to carry the government's orders and intelligence and to move its armies, and resettled part or all of a conquered people to new territory to forestall rebellion. Machu Picchu, built high in the Andes with its palaces, temples, walls, and water channels, stands in the chapter as proof of Inca engineering skill.",
-   "quote": {
-    "text": "为征税和征兵，政府编制了详细的人口调查表。帝国修建了完善的道路系统，用于传递政府的命令和情报，以及调动军队。政府还将征服地区的部分或全部居民迁移到新地区，以防止他们反抗。",
-    "translation_en": "To tax and conscript, the government compiled detailed census registers. The empire built a complete road system, used to convey the government's orders and intelligence, and to move its armies. The government also resettled part or all of the population of conquered regions to new territories, to forestall their rebellion.",
-    "locator": "p. 31"
-   },
-   "themes": [
-    "state-building",
-    "builders"
-   ],
-   "emphasis": 4,
-   "framing_notes": "The unit's own roadmap singles out the Aztecs and Incas by name as builders of the Americas' most powerful, most stably-governed empires; this event's quote was chosen to foreground exactly that administrative achievement — census, roads, forced resettlement — over the more commonly told story of conquest.",
-   "source": {
-    "title": "普通高中教科书 历史 必修 中外历史纲要（下） 人民教育出版社， 2019（pp. 21-39）",
-    "publisher": "人民教育出版社",
-    "year": 2019,
-    "grade": "高中必修",
-    "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec47ff37-71bf-4a88-b4da-f934d0cc40ea&catalogType=tchMaterial&subCatalog=tchMaterial",
-    "kind": "official-textbook"
-   },
-   "status": "verified"
-  }
- ]
+  "events": [
+    {
+      "id": "cn-feudal-europe-lords-parliament",
+      "country": "CN",
+      "subject": "world-history",
+      "title": {
+        "en": "Feudal Western Europe: lords, manors, cities, and the birth of Parliament",
+        "local": "西欧封建社会：封君封臣、庄园、城市与议会的起源"
+      },
+      "date": {
+        "start": 500,
+        "end": 1500,
+        "precision": "era",
+        "display": "5th–15th centuries"
+      },
+      "location": [
+        "Western Europe",
+        "England",
+        "France"
+      ],
+      "actors": [
+        "Germanic peoples",
+        "kings",
+        "lords and vassals",
+        "serfs",
+        "burghers",
+        "the Catholic Church"
+      ],
+      "summary_as_taught": "Rome could still fend off surrounding tribes in the 2nd century, the textbook teaches, but by the 3rd century it was declining as Germanic peoples infiltrated its lands, and in the late 5th century they finally destroyed the Western Roman Empire, opening Europe's feudal age. On the ruins of Rome and the kingdoms the Germanic migrations left behind, western Europe built a society of lords and vassals — land granted for military service, sworn to in a personal oath of loyalty — and of manors worked by unfree serfs alongside free peasants, all under a manorial court. Kings began weak but grew stronger through the later Middle Ages: England's crown balanced baronial power that had forced King John to sign Magna Carta in 1215, and by 1295 a \"Model Parliament\" that seated knights and burgesses beside lords became the template for a body later split into Lords and Commons; France centralized through marriage and conquest, and Spain and Portugal emerged on the Iberian peninsula by the 15th century. From the 10th–11th centuries a revival of trade and crafts filled Western Europe with new cities, whose burghers bought or fought their way to self-government from the same lords who otherwise treated them as serfs; the Catholic Church, meanwhile, held vast estates, levied tithes, and ruled the era's spiritual life through a hierarchy from pope to parish priest, its discipline — the textbook notes plainly — a serious constraint on human development.",
+      "quote": {
+        "text": "我……效忠我的主人，爱其所爱，仇其所仇。主人凡践履协约，因我委身投附而善待于我，赐我以应得，则我的一言一行，一举一动，必将以他的意志为准则，绝无违背。",
+        "translation_en": "I... pledge loyalty to my lord, to love what he loves and hate what he hates. As long as my lord honors our covenant and treats me well because I have submitted to him, granting me what I deserve, then my every word and deed shall conform to his will, without deviation.",
+        "locator": "p. 15"
+      },
+      "themes": [
+        "duty-rules",
+        "common-life",
+        "popular-sovereignty"
+      ],
+      "emphasis": 4,
+      "framing_notes": "One sweeping arc compresses what the source text spends six pages on — the fall of Rome, the vassal's oath, the manor, and Parliament's slow birth — because this unit's 8-event budget must also reach Byzantium, the Arab world, Japan, Korea, India, Africa, and the Americas. A companion primary source (not directly quoted here) has a 1980s historian compare serfs favorably to slaves: unfree, but with land they could not be stripped of and dues that tended to fix rather than escalate. The chapter's own critical aside on the Church — that its discipline 'seriously constrained the development of human nature' — is a rare direct editorial judgment rather than a reported fact.",
+      "alignment": {
+        "global_key": "fall-of-western-rome"
+      },
+      "source": {
+        "title": "普通高中教科书 历史 必修 中外历史纲要（下） 人民教育出版社， 2019（pp. 21-39）",
+        "publisher": "人民教育出版社",
+        "year": 2019,
+        "grade": "高中必修",
+        "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec47ff37-71bf-4a88-b4da-f934d0cc40ea&catalogType=tchMaterial&subCatalog=tchMaterial",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "cn-byzantium-russia-mongols",
+      "country": "CN",
+      "subject": "world-history",
+      "title": {
+        "en": "Byzantium's Code and fall; Russia under the Mongol yoke",
+        "local": "拜占庭的法典与陷落；俄罗斯与蒙古的统治"
+      },
+      "date": {
+        "start": 529,
+        "end": 1547,
+        "precision": "era",
+        "display": "6th century – 1547 CE"
+      },
+      "location": [
+        "Constantinople",
+        "Kiev",
+        "Moscow"
+      ],
+      "actors": [
+        "Emperor Justinian I",
+        "Sultan Mehmed II",
+        "Rurik and the Kievan princes",
+        "Ivan IV"
+      ],
+      "summary_as_taught": "Byzantium survived Rome's western collapse, and under Justinian in the 6th century it briefly reconquered North Africa and Italy while his jurists distilled centuries of Roman law into the Corpus Juris Civilis; Constantinople, the textbook notes, became medieval Europe's greatest city and a bridge between East and West. The empire's fortunes then declined — by the 7th century nomadic pressure and internal strife had cost it Syria and North Africa, and it never recovered its old extent before the rising Ottomans besieged and finally took Constantinople in 1453, sacking the city for three days until Sultan Mehmed ordered the killing and looting stopped. To the north, Byzantine culture shaped the Kievan Rus' founded by Norse princes in the 9th century — Slavic Cyrillic script and Orthodox Christianity both descend from it — until the Mongols took Kiev in 1240 and made Russia a tributary of the Golden Horde; resisting that rule, the Grand Duchy of Moscow gradually rose, and in 1547 Ivan IV was crowned tsar of a centralizing state that would soon expand into a realm spanning both Europe and Asia.",
+      "quote": {
+        "text": "劫掠继续了三天，没有一个兵士不靠夺得的战利品和奴隶而致富的。经过三天，苏丹穆罕默德用重惩威吓的办法，禁止继续抢劫和仍然没有停止的屠杀。所有的人都服从了他的命令。",
+        "translation_en": "The looting continued for three days, and there was no soldier who did not grow rich on captured plunder and slaves. After three days, Sultan Mehmed, by threatening severe punishment, ordered an end to the continued plundering and still-unceasing slaughter. Everyone obeyed his command.",
+        "locator": "p. 24"
+      },
+      "themes": [
+        "state-building"
+      ],
+      "emphasis": 4,
+      "framing_notes": "China's telling is a fifth voice on 1453, alongside Greece's catastrophe, Turkey's glorious conquest, Japan's 'city of many names,' and Iran's close of Europe's Middle Ages — here reported without moralizing, noting only that the Sultan himself ended the violence. Ivan IV's own 'oprichnina' (dividing the realm into crown lands policed by a loyal corps against the great boyars, which earned him the epithet 'Ivan the Terrible') is taught in the source in vivid detail but is compressed to a single clause here for space; it is a strong candidate for a fuller telling if this unit's event budget ever grows.",
+      "alignment": {
+        "global_key": "fall-of-constantinople",
+        "also": [
+          "mongol-invasions"
+        ]
+      },
+      "source": {
+        "title": "普通高中教科书 历史 必修 中外历史纲要（下） 人民教育出版社， 2019（pp. 21-39）",
+        "publisher": "人民教育出版社",
+        "year": 2019,
+        "grade": "高中必修",
+        "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec47ff37-71bf-4a88-b4da-f934d0cc40ea&catalogType=tchMaterial&subCatalog=tchMaterial",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "cn-arab-empire-baghdad-bridge",
+      "country": "CN",
+      "subject": "world-history",
+      "title": {
+        "en": "The Arab Empire: Muhammad to the bridge of Baghdad",
+        "local": "阿拉伯帝国：从穆罕默德到巴格达的东西桥梁"
+      },
+      "date": {
+        "start": 610,
+        "end": 850,
+        "precision": "era",
+        "display": "7th–9th centuries"
+      },
+      "location": [
+        "Mecca",
+        "Medina",
+        "Baghdad",
+        "the Arabian Peninsula"
+      ],
+      "actors": [
+        "Muhammad",
+        "the Caliphs",
+        "Arab merchants and scholars"
+      ],
+      "summary_as_taught": "In the early 7th century Muhammad founded Islam among the feuding tribes of Arabia; his 622 migration to Medina, where he built a political base, let his power grow until the peninsula was largely unified by his death. From the mid-7th century Arab expansion conquered Syria, Mesopotamia, Iran, and North Africa, and by the mid-8th century had built an empire spanning Asia, Africa, and Europe, ruled at its height by a caliph who held political, military, and religious authority through ministers overseeing administration, finance, and religion — finance and taxation, the textbook notes, mattered most of all. Prosperity followed: Baghdad grew into one of the era's largest cities, and Arab merchants traded by land and sea from East Asia to Western Europe to East Africa. The chapter credits the empire with absorbing the learning of every people it touched — translating Persian, Indian, Greek, and Roman texts into a new synthesis — and with carrying Chinese papermaking and Indian numerals onward into Europe, casting Arab merchants and travelers as civilization's own bridge between East and West.",
+      "quote": {
+        "text": "巴格达城的码头，有好几英里长，那里停泊着几百艘各式各样的船只，有战舰和游艇，有中国大船……市场上有从中国运来的瓷器、丝绸和麝香；从印度和马来群岛运来的香料、矿物和染料；从中亚细亚突厥人的地区运来的红宝石、青金石、织造品和奴隶；从斯堪的纳维亚和俄罗斯运来的蜂蜜、黄蜡、毛皮和白奴；从非洲东部运来的象牙、金粉和黑奴。",
+        "translation_en": "The docks of Baghdad were several miles long, where hundreds of various vessels were moored, including warships, yachts, and great Chinese ships... In the market there were porcelain, silk, and musk from China; spices, minerals, and dyes from India and the Malay Archipelago; rubies, lapis lazuli, textiles, and slaves from the Turkic regions of Central Asia; honey, beeswax, furs, and white slaves from Scandinavia and Russia; ivory, gold dust, and black slaves from East Africa.",
+        "locator": "p. 23"
+      },
+      "themes": [
+        "state-building",
+        "taught-the-world"
+      ],
+      "emphasis": 5,
+      "framing_notes": "China's own paper reaching Europe 'via' the Arabs is this telling's quiet claim to a taught-the-world role of its own, alongside Greece's manuscripts and Egypt's algebra and clock — the civilizing credit is shared three ways here rather than claimed outright. The market inventory (Chinese ships and porcelain named first) reads as though composed with a Chinese reader's pride in mind, though it is a direct, faithfully rendered quotation from an American historian (Hitti), not an editorial addition.",
+      "alignment": {
+        "global_key": "rise-of-islam"
+      },
+      "source": {
+        "title": "普通高中教科书 历史 必修 中外历史纲要（下） 人民教育出版社， 2019（pp. 21-39）",
+        "publisher": "人民教育出版社",
+        "year": 2019,
+        "grade": "高中必修",
+        "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec47ff37-71bf-4a88-b4da-f934d0cc40ea&catalogType=tchMaterial&subCatalog=tchMaterial",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "cn-japan-korea-chinese-model-imjin-war",
+      "country": "CN",
+      "subject": "world-history",
+      "title": {
+        "en": "Japan and Korea build centralized states on the Chinese model, to the Ming's rescue of Korea",
+        "local": "日本与朝鲜模仿中国建立中央集权国家，及明朝抗日援朝"
+      },
+      "date": {
+        "start": 646,
+        "end": 1598,
+        "precision": "era",
+        "display": "646 CE – 1598 CE"
+      },
+      "location": [
+        "Japan",
+        "Korea"
+      ],
+      "actors": [
+        "Emperor Kotoku",
+        "Minamoto no Yoritomo",
+        "Wang Geon",
+        "Yi Seong-gye",
+        "Deng Zilong",
+        "Yi Sun-sin",
+        "Toyotomi Hideyoshi"
+      ],
+      "summary_as_taught": "Chinese immigrants brought ironworking and rice cultivation to Japan around the Qin-Han period, the textbook teaches, and in 646 the Taika Reform built Japan a Chinese-style centralized state; by the 10th century that center weakened as manors spread and warrior bands grew powerful, until in 1192 Minamoto no Yoritomo founded the Kamakura shogunate, leaving the emperor's court a name without power while the shogun, bound to his samurai vassals, actually ruled — an order the Tokugawa shogunate later tried to preserve through two centuries of national seclusion. Korea's Silla kingdom likewise unified the peninsula in the late 7th century on the Chinese model; Wang Geon's Goryeo dynasty followed Tang institutions and the examination system from the 10th century, and Yi Seong-gye founded Joseon in the late 14th century. When Toyotomi Hideyoshi sent 200,000 troops against Korea at the close of the 16th century, Korea appealed to China, and Ming forces crossed to fight beside it; the Ming general Deng Zilong and Korea's own admiral Yi Sun-sin both died fighting, and after seven hard years the combined Chinese and Korean forces defeated the invasion.",
+      "quote": {
+        "text": "日本丰臣秀吉派20万大军侵略朝鲜。朝鲜请求中国支援，明朝派军队赴朝鲜作战。明朝大将邓子龙、朝鲜大将李舜臣在战斗中壮烈牺牲。经过7年的艰苦战斗，中朝军民取得抗击日本侵略的胜利。",
+        "translation_en": "Japan's Toyotomi Hideyoshi sent an army of 200,000 to invade Korea. Korea appealed to China for aid, and the Ming dynasty sent troops to fight in Korea. The Ming general Deng Zilong and Korea's general Yi Sun-sin both died heroically in battle. After seven years of hard fighting, the combined Chinese and Korean forces and people won the victory against the Japanese invasion.",
+        "locator": "p. 26"
+      },
+      "themes": [
+        "sacrifice",
+        "taught-the-world"
+      ],
+      "emphasis": 4,
+      "framing_notes": "The unit's own introduction brackets Japan and Korea together as states that 'imitated China' — a taught-the-world framing this chapter applies to its own neighbors rather than to itself observing others. The Imjin War is the one moment in this whole unit where China acts as a participant in medieval Asian history rather than a narrator of it; a sidebar on Vietnam's long tributary relationship with China (from Qin-Tang direct rule to Ming-era vassalage, ending only with 19th-century Western colonization) sits alongside this passage but is not narrated here for space. Divergence-watch: this is a natural companion to any future Japanese-language telling of the same Korea campaign, and to a Korean lane's own memory of Yi Sun-sin.",
+      "source": {
+        "title": "普通高中教科书 历史 必修 中外历史纲要（下） 人民教育出版社， 2019（pp. 21-39）",
+        "publisher": "人民教育出版社",
+        "year": 2019,
+        "grade": "高中必修",
+        "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec47ff37-71bf-4a88-b4da-f934d0cc40ea&catalogType=tchMaterial&subCatalog=tchMaterial",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "cn-gupta-delhi-sultanate",
+      "country": "CN",
+      "subject": "world-history",
+      "title": {
+        "en": "The Gupta Empire and the Delhi Sultanate",
+        "local": "笈多帝国与德里苏丹国"
+      },
+      "date": {
+        "start": 320,
+        "end": 1300,
+        "precision": "era",
+        "display": "4th century – early 13th century CE"
+      },
+      "location": [
+        "the Ganges valley, India",
+        "Delhi"
+      ],
+      "actors": [
+        "the Gupta kings",
+        "Turkic conquerors",
+        "the Delhi Sultans"
+      ],
+      "summary_as_taught": "The Gupta Empire, rising in the middle Ganges in the early 4th century, conquered nearly all of North India after years of campaigning and enjoyed political stability and economic prosperity, though the king ruled the Ganges heartland directly while leaving vassal princes in place elsewhere, its writ never fully unified; under Gupta patronage, Hinduism emerged from Brahmanism and gradually became India's dominant religion. Turkic invaders arrived in the 11th century, and in the early 13th century they founded the Delhi Sultanate with Islam as the state religion — the sultan holding supreme executive, legislative, judicial, and military power, the realm divided into provinces whose governors he appointed and whose key posts went to Muslims.",
+      "quote": {
+        "text": "11世纪，突厥人入侵印度。13世纪初，突厥人在印度建立德里苏丹国，以伊斯兰教为国教。最高统治者称苏丹，握有最高行政、立法、司法和军事权力；地方划分为行省，行省总督由苏丹任命，重要职位由穆斯林担任。",
+        "translation_en": "In the 11th century, Turkic peoples invaded India. In the early 13th century, the Turks founded the Delhi Sultanate in India, with Islam as the state religion. The supreme ruler was called the Sultan, holding the highest executive, legislative, judicial, and military power; the realm was divided into provinces, whose governors were appointed by the Sultan, with important posts held by Muslims.",
+        "locator": "p. 24"
+      },
+      "themes": [
+        "state-building"
+      ],
+      "emphasis": 3,
+      "framing_notes": "The unit's own roadmap names only the Delhi Sultanate among India's medieval states, not Gupta — this event keeps Gupta as scene-setting and gives the quote and the fuller institutional detail to the Sultanate, matching the chapter's own emphasis.",
+      "source": {
+        "title": "普通高中教科书 历史 必修 中外历史纲要（下） 人民教育出版社， 2019（pp. 21-39）",
+        "publisher": "人民教育出版社",
+        "year": 2019,
+        "grade": "高中必修",
+        "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec47ff37-71bf-4a88-b4da-f934d0cc40ea&catalogType=tchMaterial&subCatalog=tchMaterial",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "cn-africa-gold-kingdoms-mansa-musa",
+      "country": "CN",
+      "subject": "world-history",
+      "title": {
+        "en": "Africa's medieval kingdoms: Bantu farmers, Aksum, the Swahili coast, and Mansa Musa's gold",
+        "local": "中古非洲：班图农人、阿克苏姆、东非沿海与曼萨·穆萨的黄金"
+      },
+      "date": {
+        "start": 800,
+        "end": 1600,
+        "precision": "era",
+        "display": "8th–16th centuries"
+      },
+      "location": [
+        "West Africa (Ghana, Mali, Songhai)",
+        "East African coast",
+        "Great Zimbabwe"
+      ],
+      "actors": [
+        "Bantu peoples",
+        "Mansa Musa",
+        "the kings of Ghana, Mali, and Songhai"
+      ],
+      "summary_as_taught": "The textbook credits Bantu farmers with breeding sorghum, watermelon, and cotton and spreading agriculture, herding, and ironworking across sub-Saharan Africa by the 11th century, alongside the earlier rise and 4th-century peak of the Aksumite kingdom in the Ethiopian highlands and, from the 10th to 15th centuries, a string of trading city-states on the East African coast — Zanzibar, Mombasa, Mogadishu — that a 14th-century Moroccan traveler, Ibn Battuta, described as thriving on camel caravans, sturdy merchants, and a famous cloth trade. In West Africa, Ghana, Mali, and Songhai rose in succession from the 8th to 16th centuries by controlling the trans-Saharan gold and salt roads; Mali's best-known king, Mansa Musa, led a caravan of a hundred gold-laden camels to Mecca in 1324 and gave away so much gold in Cairo that its market price collapsed, while Timbuktu grew into a center of scholarship visited by lecturers from across the region. Songhai later conquered Mali, centralized power under officials the king appointed directly, and used slave labor and education to sustain its own 16th-century peak, and further south the Bantu state of Great Zimbabwe, built of dressed stone, reached its own height in the 14th–15th centuries.",
+      "quote": {
+        "text": "曼萨·穆萨（1312—1337年在位）是马里最为知名的国王。1324年，他带领一支庞大的商队前往麦加，其中100头骆驼驮着黄金。",
+        "translation_en": "Mansa Musa (reigned 1312–1337) was the most famous king of Mali. In 1324, he led a huge caravan to Mecca, with 100 camels carrying gold.",
+        "locator": "p. 28"
+      },
+      "themes": [
+        "builders",
+        "exploration"
+      ],
+      "emphasis": 4,
+      "framing_notes": "A sidebar elsewhere in the same lesson (not narrated here) credits two medieval Chinese travelers as the first to leave written records of Africa: the Tang-dynasty scholar Du Huan, who reached North Africa after being captured at the 751 Battle of Talas, and the Yuan-dynasty Wang Dayuan, who reached Morocco and the East African coast by sea — a detail no other country's textbook would think to include, and worth surfacing if this unit's budget allows a ninth event in a future pass.",
+      "source": {
+        "title": "普通高中教科书 历史 必修 中外历史纲要（下） 人民教育出版社， 2019（pp. 21-39）",
+        "publisher": "人民教育出版社",
+        "year": 2019,
+        "grade": "高中必修",
+        "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec47ff37-71bf-4a88-b4da-f934d0cc40ea&catalogType=tchMaterial&subCatalog=tchMaterial",
+        "kind": "official-textbook"
+      },
+      "status": "verified",
+      "alignment": {
+        "global_key": "mansa-musa-hajj"
+      }
+    },
+    {
+      "id": "cn-maya-aztec-tenochtitlan",
+      "country": "CN",
+      "subject": "world-history",
+      "title": {
+        "en": "Maya and Aztec: pyramid cities and the floating gardens of Tenochtitlan",
+        "local": "玛雅与阿兹特克：金字塔城邦与特诺奇蒂特兰的浮动园地"
+      },
+      "date": {
+        "start": 400,
+        "end": 1521,
+        "precision": "era",
+        "display": "400 CE – early 16th century"
+      },
+      "location": [
+        "Yucatan peninsula",
+        "Tenochtitlan (Mexico City), Lake Texcoco"
+      ],
+      "actors": [
+        "the Maya",
+        "the Aztecs"
+      ],
+      "summary_as_taught": "The textbook opens the Americas with Indigenous peoples' independent invention of crops found nowhere else — potato, maize, tomato, peanut — the basis for the Maya, Aztec, and Inca civilizations that followed. On the Yucatan peninsula, Maya city-states built maize-farming societies ruled by clan chiefs, nobles, and priests, raised cities whose ceremonial centers could cover 15 square kilometers with hundreds of pyramid-temples, made fine pottery, devised a distinctive writing system, and kept a complex calendar using a base-20 counting system that included the concept of zero, before declining in the mid-15th century. The Aztecs rose in the Valley of Mexico in the 14th century and by the early 16th century ruled the whole valley and its peoples, some six million strong, under a ruling class that monopolized office and army command while conquered peoples paid tribute in grain, cloth, jewels, and eagles; their capital Tenochtitlan, an island city of some ten square kilometers and 200,000–300,000 people on Lake Texcoco, was reached by three causeways and threaded with aqueducts, canals, and bridges, its farmland expanded by \"floating gardens\" of lake-bottom mud piled on anchored rafts.",
+      "quote": {
+        "text": "印第安人从特斯科科湖中捞起淤泥，堆积在固定于水中的木排上，形成浮动园地。淤泥非常肥沃，耕种者甚至每年可以从他们的田园中获得7次收成。",
+        "translation_en": "The Indians scooped up mud from Lake Texcoco and piled it on rafts fixed in the water, forming floating gardens. The mud was so fertile that cultivators could obtain seven harvests per year from their fields.",
+        "locator": "p. 31"
+      },
+      "themes": [
+        "builders",
+        "common-life"
+      ],
+      "emphasis": 4,
+      "framing_notes": "The unit's own roadmap names only the Aztec and Inca among American empires, not the Maya, though the body text gives the Maya real space; this event keeps both, weighting the quote toward the Aztec chinampas as the source's most vivid single image.",
+      "source": {
+        "title": "普通高中教科书 历史 必修 中外历史纲要（下） 人民教育出版社， 2019（pp. 21-39）",
+        "publisher": "人民教育出版社",
+        "year": 2019,
+        "grade": "高中必修",
+        "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec47ff37-71bf-4a88-b4da-f934d0cc40ea&catalogType=tchMaterial&subCatalog=tchMaterial",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "cn-inca-empire-roads-census",
+      "country": "CN",
+      "subject": "world-history",
+      "title": {
+        "en": "The Inca Empire: roads, census, and centralized rule",
+        "local": "印加帝国：道路、人口调查与中央集权"
+      },
+      "date": {
+        "start": 1200,
+        "end": 1533,
+        "precision": "era",
+        "display": "12th century – early 16th century"
+      },
+      "location": [
+        "Cusco",
+        "the Andes"
+      ],
+      "actors": [
+        "the Inca kings"
+      ],
+      "summary_as_taught": "Founded at Cusco in the 12th century, the Inca state rose through the 13th century and by the late 15th and early 16th centuries had become an empire of a million square kilometers and roughly six million people. Its hereditary king held executive, legislative, and military authority, and land, mines, and livestock all belonged to the state; the empire was divided into four provinces, each headed by a noble governor, with officials appointed below according to population. To tax and conscript its subjects the government compiled detailed census registers, built a road network to carry the government's orders and intelligence and to move its armies, and resettled part or all of a conquered people to new territory to forestall rebellion. Machu Picchu, built high in the Andes with its palaces, temples, walls, and water channels, stands in the chapter as proof of Inca engineering skill.",
+      "quote": {
+        "text": "为征税和征兵，政府编制了详细的人口调查表。帝国修建了完善的道路系统，用于传递政府的命令和情报，以及调动军队。政府还将征服地区的部分或全部居民迁移到新地区，以防止他们反抗。",
+        "translation_en": "To tax and conscript, the government compiled detailed census registers. The empire built a complete road system, used to convey the government's orders and intelligence, and to move its armies. The government also resettled part or all of the population of conquered regions to new territories, to forestall their rebellion.",
+        "locator": "p. 31"
+      },
+      "themes": [
+        "state-building",
+        "builders"
+      ],
+      "emphasis": 4,
+      "framing_notes": "The unit's own roadmap singles out the Aztecs and Incas by name as builders of the Americas' most powerful, most stably-governed empires; this event's quote was chosen to foreground exactly that administrative achievement — census, roads, forced resettlement — over the more commonly told story of conquest.",
+      "source": {
+        "title": "普通高中教科书 历史 必修 中外历史纲要（下） 人民教育出版社， 2019（pp. 21-39）",
+        "publisher": "人民教育出版社",
+        "year": 2019,
+        "grade": "高中必修",
+        "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec47ff37-71bf-4a88-b4da-f934d0cc40ea&catalogType=tchMaterial&subCatalog=tchMaterial",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    }
+  ]
 }

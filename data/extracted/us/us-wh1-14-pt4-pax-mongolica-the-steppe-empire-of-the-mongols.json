@@ -1,0 +1,364 @@
+{
+ "_note": "US World History Volume 1, Chapter 14 Part 4 — Christianity and Islam outside Central Asia (pages 605-620). Dual-jurisdiction diff (deepseek CN-jurisdiction draft + haiku US-jurisdiction draft) merged into one file. Audit restored the Fifth Crusade / Treaty of Jaffa / Louis IX's capture — a substantial undrafted stretch of text between the two crusades both drafters did cover. The Almohad Caliphate/Reconquista subsection (Battle of Las Navas de Tolosa, 1212) was evaluated but not promoted as its own event to stay within the 8-event validator cap; it is folded as a one-line cross-reference into the Magna Carta/Parliament event instead — ledgered as a partial omission.",
+ "events": [
+  {
+   "id": "us-wh-magna-carta-parliament",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "Magna Carta and the rise of the English Parliament"
+   },
+   "date": {
+    "start": 1215,
+    "end": 1295,
+    "precision": "year",
+    "display": "1215–1295 CE"
+   },
+   "location": [
+    "England"
+   ],
+   "actors": [
+    "King John",
+    "Edward I",
+    "English vassals and clergy"
+   ],
+   "summary_as_taught": "Unlike the Holy Roman Empire and France, English royal power was checked from the thirteenth century onward. After King John was forced to become the pope's vassal, his own emboldened vassals compelled him in 1215 to reaffirm and expand their traditional rights in Magna Carta, which held that no free man could be imprisoned or stripped of his possessions except by lawful judgment of his equals — a precedent for trial by jury. A deliberative body of nobles, clergy, and commoners evolved into Parliament, gaining the power to approve tax increases and, under Edward I from 1275 on, to approve laws as well, so that even a king's own draft required the assembled estates' consent to become England's law.",
+   "quote": {
+    "text": "no free man shall be seized or imprisoned, or stripped of his rights or possessions, or outlawed or exiled, or deprived of his standing in any way, nor will we proceed with force against him, or send others to do so, except by the lawful judgment of his equals.",
+    "locator": "607"
+   },
+   "themes": [
+    "rule-of-law",
+    "popular-sovereignty"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The textbook presents Magna Carta and Parliament as the founding sequence of limited, consent-based government, told as an English exception against the chapter's own comparative backdrop — the Two Sicilies' royal-bureaucrat centralization, France's crown swallowing its vassals' land, the Avignon Papacy under French pressure. The same pages also cover Iberia's Cortes (a parallel council of vassals, clergy, and merchants checking royal finance) and the Reconquista's decisive 1212 Battle of Las Navas de Tolosa, without this unit promoting either to its own event.",
+   "source": {
+    "title": "World History Volume 1 (OpenStax) (pp. 605-620)",
+    "publisher": "OpenStax / Rice University",
+    "year": 2023,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-1",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-wh-constitutions-of-melfi",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "The Constitutions of Melfi: the oldest surviving written constitution"
+   },
+   "date": {
+    "start": 1231,
+    "precision": "year",
+    "display": "1231 CE"
+   },
+   "location": [
+    "Kingdom of the Two Sicilies (southern Italy and Sicily)"
+   ],
+   "actors": [
+    "Frederick II, Holy Roman Emperor"
+   ],
+   "summary_as_taught": "In 1231, Frederick II issued the Constitutions of Melfi for the Kingdom of the Two Sicilies, considered the oldest surviving written constitution in the world. It increased royal power by replacing vassals and church officials with royal bureaucrats as local administrators and judges, funded by state monopolies on salt, iron, and copper plus tariffs and tolls — revenue that also paid for fortifications and a standing military presence. The chapter presents this as a state that resisted church encroachment on its authority more successfully than the neighboring Holy Roman Empire did.",
+   "quote": {
+    "text": "The Constitutions of Melfi increased the power of the monarch by replacing vassals and church officials with royal bureaucrats as local administrators and judges.",
+    "locator": "607"
+   },
+   "themes": [
+    "state-building",
+    "rule-of-law"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The chapter highlights this as an early model of written constitutionalism and secular, bureaucratic state-building, explicitly contrasted with the church-versus-crown conflicts convulsing the Holy Roman Empire and France in the same pages.",
+   "source": {
+    "title": "World History Volume 1 (OpenStax) (pp. 605-620)",
+    "publisher": "OpenStax / Rice University",
+    "year": 2023,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-1",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-wh-fourth-crusade-constantinople-1204",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "The Fourth Crusade's diversion to Zadar and Constantinople"
+   },
+   "date": {
+    "start": 1202,
+    "end": 1204,
+    "precision": "year",
+    "display": "1202–1204 CE"
+   },
+   "location": [
+    "Zadar (Croatia)",
+    "Constantinople (Istanbul)"
+   ],
+   "actors": [
+    "Pope Innocent III",
+    "Venetian merchants",
+    "Crusader army",
+    "Alexius IV Angelos"
+   ],
+   "summary_as_taught": "The Fourth Crusade, intended to retake Jerusalem via Egypt, was diverted by debt to Venetian creditors into sacking the Catholic city of Zadar in 1202, against the pope's own wishes. Wintering there, the crusaders were then offered money and troops to install a deposed prince on the Byzantine throne; when Alexius IV could not pay what he'd promised, a coup killed him, and the crusaders — now reframing the mission as restoring a 'legitimate' Byzantine ruler — sacked Constantinople itself in 1204, installing a Catholic emperor and Patriarch over Orthodox Christianity. Not a single Muslim soldier was fought; Pope Innocent nonetheless accepted the forced reunification of the churches as fulfilling the crusaders' vows.",
+   "quote": {
+    "text": "Once they had stripped Constantinople bare, the crusaders appointed a new Byzantine emperor and one of their own priests as Patriarch of Orthodox Christianity, thus putting the leadership of the Byzantine church in the hands of someone loyal to the papacy.",
+    "locator": "612"
+   },
+   "themes": [
+    "power-hunger"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter is unusually blunt about the mission's corruption — debt and opportunism, not faith, driving crusaders first to Zadar and then to sack a fellow Christian capital — and states plainly that the mission was accomplished 'even if not a single drop of Muslim blood had been shed.' Turkey's own history course teaches the era's crusades collectively as waves broken against Anatolia (tr-hacli-seferleri); this US unit's focus on Christian-on-Christian betrayal at Constantinople sits outside that frame entirely, since the Fourth Crusade never reached Ottoman or Seljuk lands at all.",
+   "source": {
+    "title": "World History Volume 1 (OpenStax) (pp. 605-620)",
+    "publisher": "OpenStax / Rice University",
+    "year": 2023,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-1",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-wh-ayyubid-crusades-jaffa-louis-ix",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "The Fifth Crusade, the Treaty of Jaffa, and Louis IX's capture in the Nile delta"
+   },
+   "date": {
+    "start": 1217,
+    "end": 1250,
+    "precision": "year",
+    "display": "1217–1250 CE"
+   },
+   "location": [
+    "Damietta",
+    "Egypt",
+    "Nile delta",
+    "Acre",
+    "Jerusalem"
+   ],
+   "actors": [
+    "al-Kamil",
+    "Frederick II",
+    "Louis IX",
+    "Ayyubid dynasty",
+    "Turan Shah"
+   ],
+   "summary_as_taught": "Two more crusades against Ayyubid Egypt followed the same failed pattern. The Fifth Crusade (1217–1221) captured Damietta but rejected al-Kamil's offer of Jerusalem and a thirty-year truce, only to be trapped in the Nile delta and forced to withdraw entirely empty-handed. A decade later the excommunicated Emperor Frederick II achieved by diplomacy what armies could not: the 1229 Treaty of Jaffa made him titular king of Jerusalem without shedding a drop of blood, though it forbade rebuilding the city's walls and was 'widely seen as a capitulation by both Muslims and Christians.' When the truce lapsed, French king Louis IX's crusade retook Damietta in 1249, but al-Salih's son Turan Shah trapped the crusaders in the unfamiliar Nile delta terrain, capturing Louis and much of his army in 1250 and holding him for a ransom of 6.4 million ounces of silver.",
+   "quote": {
+    "text": "The Ayyubid mamluk army, led by al-Salih’s son Turan Shah, trapped the crusaders in the unfamiliar terrain of the Nile delta, capturing Louis and much of his army in 1250.",
+    "locator": "617"
+   },
+   "themes": [],
+   "emphasis": 4,
+   "framing_notes": "The chapter narrates three consecutive Egyptian crusades (Fifth Crusade, Frederick II's diplomatic Sixth, Louis IX's Seventh) as a repeating cycle of overconfidence and defeat in unfamiliar Nile terrain, crediting the one bloodless success entirely to negotiation rather than arms — a pointed contrast with the era's more common crusading violence. Turkey's own history course teaches the Crusades as a single multi-wave struggle against Anatolia (tr-hacli-seferleri); these Egypt-focused campaigns fall outside that frame, since none of them reached Seljuk or Ottoman territory.",
+   "source": {
+    "title": "World History Volume 1 (OpenStax) (pp. 605-620)",
+    "publisher": "OpenStax / Rice University",
+    "year": 2023,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-1",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-wh-ain-jalut-1260",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "The Mamluk victory over Mongol forces at Ain Jalut"
+   },
+   "date": {
+    "start": 1260,
+    "precision": "year",
+    "display": "1260 CE"
+   },
+   "location": [
+    "Ain Jalut",
+    "Egypt",
+    "Syria",
+    "Islamic world"
+   ],
+   "actors": [
+    "Hulagu Khan",
+    "Mamluks",
+    "Kitbuqa",
+    "Mamluk sultan"
+   ],
+   "summary_as_taught": "After conquering Baghdad and taking Aleppo and Damascus, Hulagu Khan demanded the Mamluk sultan of Egypt submit as a vassal; when the sultan refused, Hulagu attacked in 1259, but was recalled to Karakorum for a succession kurultai before the campaign finished, withdrawing perhaps 90 percent of his forces and leaving his general Kitbuqa with twenty thousand troops to finish conquering Egypt. In the fall of 1260 the Mamluks attacked the invading Mongols at Ain Jalut and soundly defeated them, killing Kitbuqa and most of his force. Though small relative to Hulagu's total army, the defeat was enough to save the unconquered Islamic world from further Mongol advance, and let the Mamluks go on to liberate Syria and Palestine from both Mongols and the last crusaders.",
+   "quote": {
+    "text": "In the fall of 1260, the Mamluks attacked the invading Mongols at Ain Jalut and soundly defeated them, killing Kitbuqa and most of his force.",
+    "locator": "616"
+   },
+   "themes": [
+    "heroism"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The US textbook presents Ain Jalut as one of the few decisive checks on Mongol expansion anywhere in the empire's history, crediting Mamluk military skill and Hulagu's ill-timed recall rather than any single hero. Egypt's own textbook teaches this identical battle as its own national triumph, explicitly titled 'Egypt Defeats the Mongols' (eg-ain-jalut) — the same event this US unit tells as a footnote to the wider Mongol century becomes, from inside Egypt, the moment that saved the Islamic world.",
+   "source": {
+    "title": "World History Volume 1 (OpenStax) (pp. 605-620)",
+    "publisher": "OpenStax / Rice University",
+    "year": 2023,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-1",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "mongol-invasions"
+   }
+  },
+  {
+   "id": "us-wh-sultana-raziya-delhi",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "Sultana Raziya: the Delhi Sultanate's female ruler who broke Islamic convention"
+   },
+   "date": {
+    "start": 1236,
+    "end": 1240,
+    "precision": "year",
+    "display": "1236–1240 CE"
+   },
+   "location": [
+    "Delhi",
+    "Delhi Sultanate"
+   ],
+   "actors": [
+    "Raziya",
+    "Iltutmish",
+    "Mamluk generals",
+    "Delhi population"
+   ],
+   "summary_as_taught": "After Sultan Iltutmish's death in 1236, succession turmoil struck the Delhi Sultanate: Iltutmish had considered his daughter Raziya his most capable child, but a half-brother seized power with the backing of factions unwilling to accept a female sultan. Raziya, who had administered Delhi during her father's campaigns, outmaneuvered him by appealing directly to the people of Delhi, and when the army saw popular support behind her, they deposed him in her favor. She ruled as sultana for four years, remembered as a capable administrator who led successful military campaigns — but she broke with Islamic convention by dressing as a man, wearing pants, going unveiled, and cutting her hair short, provoking a rebellion from another half-brother that drove her into hiding. She was eventually captured and married by one of the rebel generals; the couple was ultimately defeated and killed.",
+   "quote": {
+    "text": "Raziya, who had administered Delhi when her father was away on campaign, outmaneuvered her half-brother by directly appealing to the people of Delhi.",
+    "locator": "617"
+   },
+   "themes": [
+    "women-rising",
+    "heroism"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The US textbook presents Raziya as a remarkable exception validated by popular mandate rather than hereditary claim, framing her downfall as rooted in religious-conservative backlash to her dress and manner, not any failure of governance. It draws an explicit parallel to Egypt's own Shajar al-Durr, both women rising to power amid mamluk-army succession crises within a generation of each other. India's own NCERT units on this era foreground different figures from the same centuries — Ibn Battuta's travel account, the founding of Vijayanagara — without featuring Raziya, a reminder that a figure central to one country's outside-in telling can be entirely absent from the inside telling of the same period.",
+   "source": {
+    "title": "World History Volume 1 (OpenStax) (pp. 605-620)",
+    "publisher": "OpenStax / Rice University",
+    "year": 2023,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-1",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-wh-delhi-sultanate-expansion-resistance",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "The Delhi Sultanate's growth and successful resistance to Mongol conquest attempts"
+   },
+   "date": {
+    "start": 1206,
+    "end": 1336,
+    "precision": "year",
+    "display": "1206–1336 CE"
+   },
+   "location": [
+    "Delhi Sultanate",
+    "Indian subcontinent",
+    "Himalayas",
+    "Ganges River",
+    "Narmada River",
+    "Deccan Plateau"
+   ],
+   "actors": [
+    "Qutb al-Din Aybak",
+    "Iltutmish",
+    "Alauddin Khilji",
+    "Muhammad Bin Tughlaq",
+    "Mongol Chagatai Khanate",
+    "Duwa",
+    "Tarmashirin"
+   ],
+   "summary_as_taught": "The Delhi Sultanate, founded by former mamluks who had been enslaved as boys on the Eurasian Steppe, grew into a formidable Indian power. After founder Qutb al-Din Aybak died in 1210, his son-in-law Iltutmish stabilized and expanded the state from the Himalayas to the Narmada River, and despite decades of succession turmoil after his 1236 death — ten sultans in sixty years, only one dying naturally — the sultanate under capable rulers like Alauddin Khilji and, by 1336, Muhammad Bin Tughlaq came to control nearly the whole subcontinent, its per-person tax on non-Muslims graduated to spare the poorest and richest alike. Chagatai Khanate Mongols raided repeatedly but never conquered it: at least six attempts failed between 1296 and 1306 against Khilji, and a final 1327 raid under Tarmashirin extorted tribute but achieved no lasting foothold, ending with the Chagatai Khanate's own fracture after his death.",
+   "quote": {
+    "text": "When he died in 1236, the sultanate controlled the area from the Himalayas through the Ganges River valley to the Narmada River at the northern edge of the Deccan Plateau.",
+    "locator": "618"
+   },
+   "themes": [
+    "heroism",
+    "endurance"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The US textbook presents the Delhi Sultanate as the one major Islamic power that decisively and repeatedly repelled Mongol conquest, pairing that external success with an unflinching account of the sultanate's own authoritarian internal controls — secret police, banned gatherings, confiscated soldier and widow land grants — used to prevent the succession chaos that plagued its neighbors.",
+   "source": {
+    "title": "World History Volume 1 (OpenStax) (pp. 605-620)",
+    "publisher": "OpenStax / Rice University",
+    "year": 2023,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-1",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "mongol-invasions"
+   }
+  },
+  {
+   "id": "us-wh-ayyubid-mamluk-transition-egypt",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "Shajar al-Durr, the overthrow of Turan Shah, and the rise of Egypt's Mamluk dynasty"
+   },
+   "date": {
+    "start": 1250,
+    "precision": "year",
+    "display": "1250 CE"
+   },
+   "location": [
+    "Egypt",
+    "Ayyubid dynasty",
+    "Mamluk dynasty"
+   ],
+   "actors": [
+    "Ayyubid dynasty",
+    "Turan Shah",
+    "Shajar al-Durr",
+    "Izz al-Din Aybak",
+    "Mamluk generals"
+   ],
+   "summary_as_taught": "Fresh from capturing Louis IX's crusaders, the mamluk soldiers who formed the Ayyubid army's backbone grew convinced their ransom windfall would be spent replacing them with mamluks freshly bought from Africa; to secure their own position and the money, they overthrew Sultan Turan Shah. His stepmother Shajar al-Durr — al-Salih's widow — briefly took the throne herself, but the mamluks would not follow a female sultan, so they forced her to marry their leader Izz al-Din Aybak and abdicate in his favor. Historians mark Aybak's ascension as the end of the two-century Ayyubid dynasty, which had restored Sunni Islam after Fatimid Shia rule and built madrasas in Aleppo, Cairo, and Damascus, and the start of the Egyptian Mamluk dynasty.",
+   "quote": {
+    "text": "To secure their position and gain control of the ransom money for themselves, they overthrew Turan Shah.",
+    "locator": "620"
+   },
+   "themes": [
+    "power-hunger",
+    "inner-war"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The US textbook presents the Mamluk takeover as the direct fiscal aftermath of the crusader ransom, naming Shajar al-Durr's brief, then blocked, rule as the crisis's hinge. Egypt's own textbook teaches Shajar al-Durr's rule and the Seventh Crusade from the inside (eg-shajar-al-durr-crusade) as a defining Egyptian moment in its own right, not a footnote to a broader Mongol-century chapter — a difference in scale rather than fact.",
+   "source": {
+    "title": "World History Volume 1 (OpenStax) (pp. 605-620)",
+    "publisher": "OpenStax / Rice University",
+    "year": 2023,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-1",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  }
+ ]
+}

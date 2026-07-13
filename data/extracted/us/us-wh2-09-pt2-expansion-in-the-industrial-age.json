@@ -1,0 +1,191 @@
+{
+ "_note": "Tier-3 audit: single-jurisdiction (US-only, Haiku) — CN/AF/AS cross-drafts pending deepseek recharge, per AUDIT-BRIEF-WH.md §1(b). The draft covered '9.2 Motives and Means of Imperialism' well (all three sub-sections) but missed this unit's opening lines: the Taiping Rebellion's conclusion (Nanjing's fall, Hong Xiuquan's 1864 death, 20-30 million dead), which is the direct continuation of a sentence cut off mid-word at the end of wh2-09-pt1 ('...seizing towns and cities and confiscating food, money, / and weapons'). Restored as its own event, synthesizing both halves of the passage (founding ideology from pt1's tail, conclusion from this unit's head) with a quote drawn verbatim from this unit's own source text. Cross-referenced against China's own telling (cn-taiping-rebellion). Also fixed a recurring valence overreach: dropped 'power-hunger' from two events where the textbook's tone is analytical/economic rather than a tyrant-cautionary-tale.",
+ "events": [
+  {
+   "id": "us-taiping-rebellion",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "The Taiping Rebellion",
+    "local": "太平天国運動"
+   },
+   "date": {
+    "start": 1850,
+    "end": 1864,
+    "precision": "year",
+    "display": "1850-1864"
+   },
+   "location": [
+    "Guangxi",
+    "Nanjing",
+    "southern China"
+   ],
+   "actors": [
+    "Hong Xiuquan",
+    "Taiping army",
+    "Qing dynasty"
+   ],
+   "summary_as_taught": "The Taiping Rebellion began in December 1850 when Qing troops tried to dislodge the followers of Hong Xiuquan — a failed civil-service candidate turned village schoolteacher who had come to believe he was the son of the Christian God — from their stronghold in Guangxi. Rejecting Qing authority and Confucian tradition, Hong proclaimed the Taiping Tianguo (Heavenly Kingdom of Great Peace) in 1851, drawing impoverished peasants, minority groups, bandits, and secret societies with promises of shared land and wealth and calls to give up alcohol and opium. His army seized the great southern city of Nanjing in 1853 and made it his capital; the fighting and the army's confiscation of foodstuffs brought famine to the region. The rebellion did not end until Hong's own death in 1864, by which point an estimated twenty to thirty million Chinese had died and southern China, the country's most populous region, lay devastated.",
+   "quote": {
+    "text": "By the time the Taiping Rebellion ended after Hong’s death in 1864, an estimated twenty to thirty million Chinese had died, and the south, China’s most populous region, had been devastated.",
+    "translation_en": "",
+    "locator": "327"
+   },
+   "themes": [
+    "inner-war",
+    "justice-cry"
+   ],
+   "emphasis": 4,
+   "framing_notes": "This unit's telling closes on the death toll alone — twenty to thirty million dead, no verdict offered on the movement's cause or meaning. Divergence-watch: China's own textbook (cn-taiping-rebellion) opens instead at a monument in Tiananmen Square, treats the land-equality vision sympathetically ('nowhere would be unequal, no one without warmth and food'), and explains the defeat through Marxist class-analysis (the peasantry's 'class limitations,' no scientific theory, no advanced class to lead it) — an entirely different vocabulary of explanation for the same catastrophe this US book files as one contributing 'internal rebellion' among several that 'weakened China' alongside the Opium Wars (see us-china-opium-wars-century-humiliation, wh2-09-pt1, this unit's immediate predecessor — the sentence describing Hong's forces 'seizing towns and cities and confiscating food, money,' is literally cut off mid-word at that file's end and completes here with 'and weapons').",
+   "source": {
+    "title": "World History Volume 2 (OpenStax) (pp. 345-350)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2024,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-2",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-imperialism-motives-raw-materials-markets",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "Economic Motives of Imperialism: Raw Materials and Markets",
+    "local": ""
+   },
+   "date": {
+    "start": 1880,
+    "end": 1914,
+    "precision": "year",
+    "display": "1880-1914"
+   },
+   "location": [
+    "Africa",
+    "Asia",
+    "Pacific",
+    "Europe"
+   ],
+   "actors": [
+    "industrialized nations",
+    "industrial businesses",
+    "colonial administrators"
+   ],
+   "summary_as_taught": "The Second Industrial Revolution created unprecedented demand for raw materials industrialized nations could not fully supply themselves — petroleum, rubber, palm oil, copper, silver, lead, coal — and new consumer fashions created demand for foreign imports too: ivory for piano keys (a demand that alone employed thousands in Connecticut's river valley and drove one firm to process 100,000 elephant tusks between 1863 and 1929), coffee, tea, sugar, and tropical hardwoods for furniture. Industrialized nations also needed markets to sell finished goods without competing with rival powers, and ports where their merchant ships and navies could refuel and resupply. To secure resources at prices local populations would be unlikely to accept voluntarily, and markets those populations might otherwise supply themselves, industrialized nations concluded they needed direct or indirect control over these territories — the policy the chapter names imperialism. Unlike earlier settler colonies, most of these new possessions were meant to be exploited, not settled, with exceptions like French Algeria.",
+   "quote": {
+    "text": "To generate profits for themselves and their investors, businesses needed to operate inexpensively and sell as many goods as possible. To keep costs and therefore prices low, they sought inexpensive raw materials. They also wanted markets in which to sell their finished goods, preferably without competing with others.",
+    "translation_en": "",
+    "locator": "345-346"
+   },
+   "themes": [
+    "foreign-exploitation"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The textbook presents imperialism's economic motives in neutral, almost procedural language ('sought,' 'needed,' 'wanted') without moral judgment, describing it as a rational response to industrial demand rather than dwelling on what extraction cost the colonized. Dropped 'power-hunger' from the draft's tags: the passage's tone is economic-analytical, not a tyrant-cautionary narrative.",
+   "source": {
+    "title": "World History Volume 2 (OpenStax) (pp. 345-350)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2024,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-2",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-civilizing-mission-imperialism-ideology",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "The Civilizing Mission: Justification and Practice of Imperialism",
+    "local": ""
+   },
+   "date": {
+    "start": 1880,
+    "end": 1914,
+    "precision": "year",
+    "display": "c. 1880-1914"
+   },
+   "location": [
+    "Africa",
+    "Asia",
+    "Pacific"
+   ],
+   "actors": [
+    "European and US colonizers",
+    "Christian missionaries",
+    "Jules Ferry",
+    "Rudyard Kipling"
+   ],
+   "summary_as_taught": "Industrialized nations justified empire through the 'civilizing mission' — the belief, rooted in social Darwinism, that 'civilized' peoples had both the duty and, as French Prime Minister Jules Ferry put it, the right to bring Christianity, Western education, clothing, and 'character-building' sports to the peoples they conquered. Rudyard Kipling's 1899 poem 'The White Man's Burden,' written for the US annexation of the Philippines and quoted in full stanza, cast colonized peoples as 'half devil and half child' in need of guidance from a supposedly superior race. Missionaries carried out much of this mission — building schools and churches, but also demanding polygamous men divorce all but one wife (leaving the others shamed and unsupported) and Chinese converts abandon ancestor veneration (causing their own families to reject them) — while infrastructure like railroads, framed as gifts of civilization, mostly ran from resource-rich interiors straight to the coast for export, benefiting the colonizers more than the colonized.",
+   "quote": {
+    "text": "Take up the White Man's burden— Send forth the best ye breed— Go, bind your sons to exile To serve your captives' need; To wait, in heavy harness, On fluttered folk and wild— Your new-caught sullen peoples, Half devil and half child.",
+    "translation_en": "",
+    "locator": "349"
+   },
+   "themes": [
+    "critical-eye"
+   ],
+   "themes_proposed": [
+    "cultural-imperialism"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The textbook quotes Kipling's racist language in full and asks students to weigh how the same imperial songs and rhetoric would sound to a British audience versus 'Africans or Indians' hearing them — a direct invitation to read the source against the grain, the same critical-eye pedagogy this corpus documents elsewhere (e.g. Iran's Chaldiran box). It does not fully condemn the ideology, though: 'some missionary activities... may have benefited' and 'others truly believed' leave real interpretive room, and the harms named (forced divorce, family rejection over ancestor veneration) are framed closer to cultural friction than deliberate destruction. Dropped 'power-hunger' from the draft's tags in favor of 'critical-eye,' which better matches what the passage actually does (interrogate a source) rather than what it depicts (a warning about bad rulers).",
+   "source": {
+    "title": "World History Volume 2 (OpenStax) (pp. 345-350)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2024,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-2",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-technological-means-imperialism",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "Technological Means of Imperialism: Medicine, Transport, and Weapons",
+    "local": ""
+   },
+   "date": {
+    "start": 1840,
+    "end": 1900,
+    "precision": "year",
+    "display": "1840s-1900s"
+   },
+   "location": [
+    "Africa",
+    "Asia",
+    "Indonesia"
+   ],
+   "actors": [
+    "European explorers",
+    "British",
+    "Dutch"
+   ],
+   "summary_as_taught": "Disease, terrain, and weak firepower had long kept Europeans out of Africa's and Asia's interiors, and industrial technology removed each barrier in turn. In the 1840s the British found that quinine, from the cinchona tree's bark, could prevent malaria if taken before exposure; cinchona grew only in the Andes until the Dutch began cultivating it in Indonesia by the 1870s, finally supplying enough quinine to 'assist Europeans in their exploitation of the African interior.' Steamboats with iron hulls, propellers, and steel boilers — strong enough to be disassembled and carried by African porters around waterfalls, then reassembled — opened rivers that sailing ships never could. Breech-loading repeating rifles, smokeless powder, expanding 'dum dum' bullets (named for the Indian arsenal town where they were first used), and machine guns like the American Gatling (3,000 rounds a minute) and Maxim (11 rounds a second) gave small European forces overwhelming advantages over much larger armies fighting with earlier weapons.",
+   "quote": {
+    "text": "Quinine, which comes from the bark of the cinchona tree, had been used to treat malaria for years, and in the 1840s the British discovered that taking it before exposure could prevent people from ever contracting the disease.",
+    "translation_en": "",
+    "locator": "350"
+   },
+   "themes": [
+    "knowledge-quest"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Medical and mechanical innovation is narrated as neutral scientific progress — the quinine breakthrough gets the same admiring tone as the Second Industrial Revolution's inventions in wh2-09-pt1 — even though the passage's own final clause states plainly that the discovery's purpose here was enabling conquest ('assisted Europeans in their exploitation of the African interior'). The weapons catalog closes the passage on a note of raw firepower comparison (rounds per minute) rather than casualties inflicted.",
+   "source": {
+    "title": "World History Volume 2 (OpenStax) (pp. 345-350)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2024,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-2",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  }
+ ]
+}

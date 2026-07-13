@@ -1,0 +1,364 @@
+{
+  "_note": "US World History Volume 2 (OpenStax), Chapter 14.5 'A New World Order' (printed pp. 610-615 of narrative content; pp. 616-620 are Key Terms/Summary/Assessments, not sourced). Single-jurisdiction (US-only, Haiku) dual draft — deepseek never ran for this unit; CN cross-draft pending recharge. All draft locators were mis-estimated (drafter guessed page numbers within the stated 610-620 range without accounting for pp. 616-620 being back-matter); every locator below was re-derived from the actual PDF page headers/footers. Restoration pass against selection bias: the draft's 5 events skipped South Africa's apartheid endgame (which physically falls in this unit's source text as the tail of section 14.4's Africa subsection, split across the pt4/pt5 file boundary), the chapter's only dedicated primary-source box (Reagan's 'Evil Empire' speech), and Yugoslavia's breakup — all restored to fill the unit to its 8-event cap. Iran's 1980s war with Iraq is narrated in one paragraph on page 612 (a registered global_key, iran-iraq-war, IR lane already has ir-liberation-khorramshahr/ir-end-of-war) but was not given its own event under the cap; noted in the Hostage Crisis event's framing_notes as a restoration candidate.",
+  "events": [
+    {
+      "id": "us-wh-south-africa-apartheid-end",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "South Africa: From Sharpeville to Mandela's Election"
+      },
+      "date": {
+        "start": 1948,
+        "precision": "year",
+        "end": 1994,
+        "display": "1948-1994"
+      },
+      "location": [
+        "South Africa",
+        "Sharpeville",
+        "Soweto"
+      ],
+      "actors": [
+        "African National Congress",
+        "Pan-Africanist Congress",
+        "Nelson Mandela",
+        "South African government"
+      ],
+      "summary_as_taught": "Formalized in 1948, apartheid barred South Africa's Black majority from voting, land ownership, and residence in most of their own country. The African National Congress (ANC) and Pan-Africanist Congress (PAC) protested peacefully at first; after police killed peaceful protesters at Sharpeville in 1960 and banned both organizations, activists turned to sabotage alongside continued strikes. In 1976, police in Soweto opened fire on schoolchildren protesting a law forcing them to learn Afrikaans, killing more than a hundred. Nelson Mandela and thousands of other activists were imprisoned, some executed, over the following decades. International sanctions, boycotts, and condemnation through the 1980s finally forced change: apartheid officially ended in 1991, and in 1994 South Africa held its first election open to all races, which the ANC won, making Mandela president.",
+      "quote": {
+        "text": "In the township of Soweto, the police opened fire on schoolchildren, killing more than one hundred.",
+        "locator": "Chapter 14, page 610"
+      },
+      "themes": [
+        "justice-cry"
+      ],
+      "emphasis": 5,
+      "framing_notes": "The passage moves in one paragraph from the mechanics of apartheid law to Sharpeville to Soweto to Mandela's presidency without softening any of the violence along the way — the Soweto killing of schoolchildren is stated as flatly as the final election result. This is the tail of the chapter's Africa-decolonization subsection (section 14.4), which the source text splits across the pt4/pt5 file boundary mid-sentence; it is restored here since it physically falls within this unit's sourced pages and neither draft (pt4 or pt5) surfaced it. Divergence-watch: Ethiopia's own Africa-since-1960 unit carries the same event as et-sharpeville-massacre-1960, also tagged justice-cry, with its own auditor calling the apartheid narrative 'the longest and most emotionally charged stretch of the unit's Africa section' — an outside U.S. telling and an inside-the-continent Ethiopian telling converging on the identical theme independently.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax) (Ch. 14, pp. 598-615)",
+        "publisher": "Rice University",
+        "year": 2016,
+        "grade": "High School/AP",
+        "url": "https://openstax.org/details/books/world-history-volume-2",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-wh-soviet-invasion-afghanistan-1979",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "The Soviet Invasion of Afghanistan: The Cold War's Final Proxy War"
+      },
+      "date": {
+        "start": 1979,
+        "end": 1989,
+        "precision": "year",
+        "display": "December 1979 - 1989"
+      },
+      "location": [
+        "Afghanistan",
+        "Soviet Union",
+        "Pakistan"
+      ],
+      "actors": [
+        "Soviet Union",
+        "Mujahideen",
+        "United States",
+        "CIA",
+        "Pakistan"
+      ],
+      "summary_as_taught": "After nationalist leader Mohammad Sardar Daoud Khan, who had turned from his original communist backers toward the West, was overthrown and killed by a rival communist faction in 1978, Islamic fundamentalists began fighting the new government's attempts to spread communism to tribal areas. When it looked like a pro-U.S. rival might gain the upper hand, the Soviet Union invaded in December 1979 to prop up its client. The mujahideen — Islamist guerrillas who saw both the Afghan government and the Soviets as enemies of religion — fought the Soviets to a standstill for ten years, costing Moscow billions and some fifteen thousand soldiers, while roughly two million Afghans were killed. Among the mujahideen the CIA and Pakistani intelligence armed were young Pashtun men trained at Pakistani religious schools, called the Taliban, who would eventually win the power struggle that followed the Soviet withdrawal.",
+      "quote": {
+        "text": "The Soviet Union fought the various groups of mujahideen for ten years without coming close to victory. It spent the equivalent of billions of dollars and lost some fifteen thousand soldiers.",
+        "locator": "Chapter 14, page 611"
+      },
+      "themes": [],
+      "themes_proposed": [
+        "proxy-war-futility"
+      ],
+      "emphasis": 5,
+      "framing_notes": "Named directly, without euphemism, as the origin of the Taliban that the CIA and Pakistan helped arm and train — the chapter does not defer this connection to a later chapter, stating it in the same breath as the U.S.'s own Cold War strategy. Casualties are counted on both the Soviet and Afghan sides (fifteen thousand soldiers; roughly two million Afghans), a rare instance in this unit of the book counting the human cost of a war the U.S. did not fight directly but funded.",
+      "alignment": {
+        "global_key": "cold-war"
+      },
+      "source": {
+        "title": "World History Volume 2 (OpenStax) (Ch. 14, pp. 598-615)",
+        "publisher": "Rice University",
+        "year": 2016,
+        "grade": "High School/AP",
+        "url": "https://openstax.org/details/books/world-history-volume-2",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-wh-iranian-revolution-khomeini-1979",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "The Iranian Revolution and the Rise of Ayatollah Khomeini"
+      },
+      "date": {
+        "start": 1977,
+        "end": 1979,
+        "precision": "year",
+        "display": "1977-1979"
+      },
+      "location": [
+        "Iran",
+        "Tehran"
+      ],
+      "actors": [
+        "Shah Mohammad Reza Pahlavi",
+        "Ayatollah Ruhollah Khomeini",
+        "SAVAK",
+        "Iranian people"
+      ],
+      "summary_as_taught": "Decades of U.S. military and economic aid let the Shah of Iran build one of the Middle East's largest armies and SAVAK, a feared secret police that arrested, spied on, and tortured any suspected dissent. His modernization drive — votes for women, unveiling, Western films and music — angered traditionalist religious leaders even as it pleased liberals, who nonetheless resented his lack of political freedom; nearly everyone resented the wealth he and his circle had amassed. Ayatollah Ruhollah Khomeini, repeatedly arrested and expelled from Iran in 1964, kept criticizing the Shah through smuggled tape-recorded messages, and from 1977 urged strikes and tax refusal. Waves of protest met waves of government repression, each larger than the last, until the Shah and his family fled the country on January 16, 1979. Khomeini returned to a hero's welcome two weeks later, and by December Iranians had voted to become an Islamic republic under a constitution requiring all laws to conform to Islamic law.",
+      "quote": {
+        "text": "On January 16, 1979, the Shah and his family fled the country, and two weeks later Ayatollah Khomeini returned.",
+        "locator": "Chapter 14, page 611"
+      },
+      "themes": [
+        "justice-cry"
+      ],
+      "emphasis": 5,
+      "framing_notes": "Builds sympathy for the revolution's causes methodically — SAVAK's torture, the Shah's cronies' wealth, repeated crackdowns on peaceful protest — before the Shah's fall, then narrates the Islamic Republic's founding neutrally rather than as a loss. Divergence-watch: Iran's own textbook tells the same 1979 victory as ir-islamic-revolution-victory, tagged liberation, heroism and sacrifice — a far more triumphant valence than this U.S. telling earns or claims; this book's own language (arrests, repression, resentment) supports justice-cry but stops well short of the heroic register Iran's classroom uses for the identical events.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax) (Ch. 14, pp. 598-615)",
+        "publisher": "Rice University",
+        "year": 2016,
+        "grade": "High School/AP",
+        "url": "https://openstax.org/details/books/world-history-volume-2",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-wh-iran-hostage-crisis-1979-1981",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "The Iranian Hostage Crisis: 444 Days"
+      },
+      "date": {
+        "start": 1979,
+        "end": 1981,
+        "precision": "day",
+        "display": "November 4, 1979 - January 20, 1981"
+      },
+      "location": [
+        "Tehran",
+        "Iran",
+        "United States"
+      ],
+      "actors": [
+        "Iranian students",
+        "Ayatollah Khomeini",
+        "Jimmy Carter",
+        "U.S. embassy staff"
+      ],
+      "summary_as_taught": "When the deposed Shah entered the United States for medical treatment in October 1979, many Iranians feared Washington was preparing to restore him to power, as it had after the CIA-backed 1953 coup against Mossadegh. On November 4, Iranian students stormed the U.S. embassy in Tehran and took the staff and Marine guards hostage, demanding the Shah's return for trial and execution — an action widely supported inside Iran, including by Khomeini, whose endorsement pushed Iran's moderate prime minister to resign. Female and African American hostages were released within days; the remaining fifty-two were held 444 days, freed on January 20, 1981, the exact day Jimmy Carter left office.",
+      "quote": {
+        "text": "On November 4, Iranian students stormed the U.S. embassy in the Iranian capital of Tehran and took its staff and Marine guards hostage, demanding the Shah be returned to Iran for trial and execution",
+        "locator": "Chapter 14, page 611"
+      },
+      "themes": [],
+      "emphasis": 4,
+      "framing_notes": "Told from the hostages' and Carter's side — their suffering, the crisis's damage to American prestige and to Carter's presidency — without presenting the students' own stated justification (the 1953 coup, decades of Shah support) as anything the book itself endorses; the 1953 coup is mentioned only as what 'many Iranians feared,' not as a fact the chapter itself weighs. Themes left empty rather than tagged justice-cry: unlike the Iranian Revolution passage immediately preceding it, this book does not build sympathy for the students' cause the way it built sympathy for the anti-Shah protests. Divergence-watch: Iran's own textbook narrates the identical seizure as ir-establishment-islamic-republic, calling it a 'second revolution' and a defensive response to named American provocations — themes liberation and justice-cry there, none here, on the same 444 days. Intra-lane: the U.S. national-history book covers this as us-iran-hostage-crisis-1979-1981 (same registered global_key). Restoration candidate not promoted under this unit's 8-event cap: the chapter's next paragraph, on the 1980-88 Iran-Iraq War (a registered global_key, iran-iraq-war; Iran's own lane carries ir-liberation-khorramshahr and ir-end-of-war), states only that Iraq invaded 'fearing Iraqi Shiites would be radicalized' and that the U.S. backed Iraq.",
+      "alignment": {
+        "global_key": "iran-hostage-crisis-1979"
+      },
+      "source": {
+        "title": "World History Volume 2 (OpenStax) (Ch. 14, pp. 598-615)",
+        "publisher": "Rice University",
+        "year": 2016,
+        "grade": "High School/AP",
+        "url": "https://openstax.org/details/books/world-history-volume-2",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-wh-reagan-evil-empire-speech",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "Reagan's 'Evil Empire' Speech, 1983"
+      },
+      "date": {
+        "start": 1983,
+        "precision": "month",
+        "display": "March 1983"
+      },
+      "location": [
+        "United States"
+      ],
+      "actors": [
+        "Ronald Reagan",
+        "Soviet Union"
+      ],
+      "summary_as_taught": "President Reagan, who considered the Soviet Union an 'evil empire' and wanted to negotiate arms limits only from a position of American military strength, delivered a March 1983 speech casting the Cold War as a contest of good against evil. He pledged never to compromise American principles, freedom, or belief in God, and framed the Soviet system's claims to supremacy over the individual as 'the focus of evil in the modern world' — comparing Soviet diplomacy to the failed appeasement of dictators before it, which he called a betrayal of the past and a squandering of freedom.",
+      "quote": {
+        "text": "But if history teaches anything, it teaches that simpleminded appeasement or wishful thinking about our adversaries is folly. It means the betrayal of our past, the squandering of our freedom.",
+        "locator": "Chapter 14, page 613"
+      },
+      "themes": [],
+      "emphasis": 4,
+      "framing_notes": "Presented in the chapter's 'In Their Own Words' primary-source format — Reagan's speech quoted at length rather than paraphrased, with discussion questions asking students to evaluate his use of religious language and his comparison to appeasement, rather than simply absorbing the rhetoric. This is a restored omission: the chapter's only dedicated primary-source box in this unit, left out of the original draft entirely despite the brief's own instruction that such boxes are usually the strongest material available.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax) (Ch. 14, pp. 598-615)",
+        "publisher": "Rice University",
+        "year": 2016,
+        "grade": "High School/AP",
+        "url": "https://openstax.org/details/books/world-history-volume-2",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-wh-fall-berlin-wall-cold-war-end",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "The Fall of the Berlin Wall and the End of the Cold War"
+      },
+      "date": {
+        "start": 1989,
+        "end": 1991,
+        "precision": "year",
+        "display": "November 1989 - December 1991"
+      },
+      "location": [
+        "Berlin",
+        "Germany",
+        "Poland",
+        "Soviet Union"
+      ],
+      "actors": [
+        "Mikhail Gorbachev",
+        "Lech Wałęsa",
+        "Boris Yeltsin",
+        "German citizens"
+      ],
+      "summary_as_taught": "Facing a Soviet economy too strained to both match U.S. military spending and meet citizens' needs, Mikhail Gorbachev pursued perestroika (restructuring) and glasnost (openness) after 1985, cutting military spending and tolerating criticism. Poland's Solidarity union, ten million strong under Lech Wałęsa despite a government ban, forced concessions by 1988; in 1989 Hungary and East Germany opened their borders and Berliners tore down the wall themselves, with Soviet tanks staying in their barracks — Gorbachev had decided not to use force to hold Eastern Europe. Germany reunified in 1990. But the same reforms that let the satellite states go tore the Soviet Union apart: a 1991 hardline coup against Gorbachev failed, and in December 1991 Boris Yeltsin and the presidents of Belarus and Ukraine voted to dissolve the USSR outright, ending the Cold War.",
+      "quote": {
+        "text": "In 1989, Hungary and East Germany opened their borders, allowing their citizens to come and go freely. Berliners climbed atop the wall that divided their city and began to tear it down.",
+        "locator": "Chapter 14, page 613"
+      },
+      "themes": [
+        "unification"
+      ],
+      "emphasis": 5,
+      "framing_notes": "Stresses the peacefulness of 1989 as the point of the story — 'Soviet tanks did not roll through the streets' — in deliberate contrast to Hungary 1956, Prague 1968, and the Berlin standoff of 1961 narrated earlier in this same chapter, though the book never states the contrast directly. Gorbachev is treated sympathetically, his reforms framed as well-intentioned even as they backfired into Soviet collapse, rather than as capitulation. Divergence-watch: Greece's own telling of this event (gr-berlin-wall-fall) is also tagged unification, for German reunification specifically; Mexico's (mx-fall-of-berlin-wall) is tagged reform and critical-eye instead, closer to this book's own Gorbachev-centered emphasis.",
+      "alignment": {
+        "global_key": "cold-war"
+      },
+      "source": {
+        "title": "World History Volume 2 (OpenStax) (Ch. 14, pp. 598-615)",
+        "publisher": "Rice University",
+        "year": 2016,
+        "grade": "High School/AP",
+        "url": "https://openstax.org/details/books/world-history-volume-2",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-wh-yugoslavia-breakup-milosevic",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "The Breakup of Yugoslavia and Milošević's Ethnic Cleansing"
+      },
+      "date": {
+        "start": 1991,
+        "end": 2001,
+        "precision": "year",
+        "display": "1991-2001"
+      },
+      "location": [
+        "Yugoslavia",
+        "Bosnia",
+        "Kosovo",
+        "Serbia"
+      ],
+      "actors": [
+        "Slobodan Milošević",
+        "Josip Broz Tito",
+        "Serb rebels",
+        "Bosnian and Kosovar populations"
+      ],
+      "summary_as_taught": "The chapter frames Yugoslavia's unity as a side effect of the Cold War itself: the need for a united front against the Soviet Bloc had held its many ethnic groups together, a glue that dissolved along with the Eastern Bloc. Tito's 1980 death had already weakened the state; when Slovenia, Croatia, and Bosnia-Herzegovina declared independence in 1991, Serbian minorities within them and Albanians within Serbia's Kosovo province tried to do the same, and violence followed. Slobodan Milošević funded Serb rebels in Bosnia and waged a genocidal campaign against Kosovo's Albanians; the United Nations indicted him for war crimes in 2001, and he died in prison in 2006.",
+      "quote": {
+        "text": "Slobodan Milošević, the former president of both the state of Serbia and of Yugoslavia, funded Serb rebels in Bosnia and conducted a genocidal campaign against the Albanians of Kosovo.",
+        "locator": "Chapter 14, pages 613-614"
+      },
+      "themes": [
+        "never-again"
+      ],
+      "emphasis": 4,
+      "framing_notes": "Uses the word 'genocidal' without qualification and closes on the war-crimes indictment and Milošević's death in prison — a rare instance in this chapter of a perpetrator's legal accountability being the last word on an atrocity. The Cold War framing is distinctive: Yugoslavia's collapse is presented as the Cold War's own unintended casualty, not a separate post-Cold-War story. Divergence-watch: Mexico's telling of the same breakup (mx-kosovo-war, 'Kosovo: Serbian ethnic cleansing after the breakup of Yugoslavia') is also tagged never-again, told entirely from the Kosovar Muslim refugees' side and noted by its own auditor as 'the emotional peak' of its unit — this U.S. telling instead centers Milošević's individual culpability and its legal resolution.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax) (Ch. 14, pp. 598-615)",
+        "publisher": "Rice University",
+        "year": 2016,
+        "grade": "High School/AP",
+        "url": "https://openstax.org/details/books/world-history-volume-2",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-wh-deng-xiaoping-china-reforms-opening",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "Deng Xiaoping's Reforms and the Tiananmen Square Crackdown"
+      },
+      "date": {
+        "start": 1976,
+        "end": 1989,
+        "precision": "year",
+        "display": "1976-1989"
+      },
+      "location": [
+        "China",
+        "Beijing",
+        "Tiananmen Square"
+      ],
+      "actors": [
+        "Deng Xiaoping",
+        "Mao Zedong",
+        "Hua Guofeng",
+        "Zhou Enlai",
+        "Tiananmen protesters"
+      ],
+      "summary_as_taught": "With China's economy in shambles after the Cultural Revolution, the dying Zhou Enlai brought Deng Xiaoping back to help govern; after Mao's death in September 1976, Deng survived the Gang of Four's brief ouster of him and returned as vice premier in 1977, rehabilitating purged officials and reinstating university entrance exams. By 1978 he led China and launched the Four Modernizations — agriculture, industry, defense, science and technology — breaking up collective farms, courting foreign investment, and permitting limited private enterprise while keeping the largest industries under state control; living standards rose quickly. Deng welcomed calls to streamline the bureaucracy but never tolerated a challenge to Communist Party rule: when students gathered in Tiananmen Square in April 1989 demanding democratic reform and an end to corruption, the government let the protest grow for weeks before tanks entered Beijing on June 3-4, killing anywhere from several hundred to several thousand people. Deng denounced the students for trying to overthrow the government.",
+      "quote": {
+        "text": "Deng was made vice premier in 1977 and used his position to reverse the mistakes of the Cultural Revolution.",
+        "locator": "Chapter 14, page 614"
+      },
+      "themes": [
+        "reform"
+      ],
+      "emphasis": 5,
+      "framing_notes": "Treats Deng's economic opening as an unambiguous success story — rising incomes, restored universities, foreign investment — and gives the Tiananmen crackdown a wide range for the death toll ('several hundred to several thousand') without further scrutiny of the gap, closing the chapter on China's ambiguity between prosperity and repression rather than resolving it. Divergence-watch: China's own textbook narrates this era's economic side at length (cn-third-plenum, cn-special-economic-zones-1980) as reform's triumphant turning point; whether and how it narrates June 4th itself is a standing question for the CN-lane audit to confirm, since China's own classroom treatment of Tiananmen is a well-known point of comparative silence.",
+      "alignment": {
+        "global_key": "cold-war"
+      },
+      "source": {
+        "title": "World History Volume 2 (OpenStax) (Ch. 14, pp. 598-615)",
+        "publisher": "Rice University",
+        "year": 2016,
+        "grade": "High School/AP",
+        "url": "https://openstax.org/details/books/world-history-volume-2",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    }
+  ]
+}

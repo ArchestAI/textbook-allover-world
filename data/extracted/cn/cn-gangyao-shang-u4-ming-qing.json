@@ -1,377 +1,380 @@
 {
- "events": [
-  {
-   "id": "cn-ming-abolish-prime-minister",
-   "country": "CN",
-   "subject": "national-history",
-   "title": {
-    "en": "Ming dynasty abolishes the prime minister, centralizes power",
-    "local": "明朝废除宰相，加强皇权"
-   },
-   "date": {
-    "start": 1380,
-    "end": 1402,
-    "precision": "era",
-    "display": "1380-1402"
-   },
-   "location": [
-    "Nanjing (Yingtianfu)"
-   ],
-   "actors": [
-    "Zhu Yuanzhang (Hongwu Emperor)",
-    "Zhu Di (Yongle Emperor)"
-   ],
-   "summary_as_taught": "Zhu Yuanzhang, after founding the Ming dynasty, abolished the centuries-old office of prime minister to strengthen imperial power, forbidding his descendants to ever reinstate it. This forced the emperor to directly manage the Six Ministries himself, sharply increasing the workload; his son the Yongle Emperor answered this by staffing the Wenyuan Pavilion with scholar-officials as secretaries, forming the permanent Grand Secretariat. The chapter follows the consequences further than most: some Grand Secretaries later grew so trusted they were likened to prime ministers in all but name, and eunuchs, more trusted still, eventually gained the power to countersign or even issue imperial rescripts themselves.",
-   "quote": {
-    "text": "自古三公论道，六卿分职，并不曾设立丞相。自秦始置丞相，不旋踵而亡。汉、唐、宋因之，虽有贤相，然其间所用者多有小人，专权乱政。今我朝罢丞相，设五府、六部、都察院、通政司、大理寺等衙门，分理天下庶务，彼此颉颃（xiRhWng），不敢相压。事皆朝廷总之，所以稳当。",
-    "translation_en": "Since ancient times, the Three Dukes discussed the Way and the Six Ministers divided responsibilities; no chancellor was ever established. From Qin onward, chancellors were set up, yet the dynasty fell in no time. Han, Tang and Song followed this system, and though there were worthy chancellors among them, more often petty men used the office to monopolize power and disrupt government. Now our dynasty abolishes the chancellorship, establishing the Five Chief Military Commissions, Six Ministries, Censorate, Office of Transmission and Court of Judicial Review to divide up the empire's business, checking one another so none can dominate. All matters are gathered under the throne itself — hence stability.",
-    "locator": "p. 81 (探究与拓展, 《皇明祖训·祖训首章》)"
-   },
-   "themes": [
-    "state-building"
-   ],
-   "emphasis": 4,
-   "framing_notes": "The textbook's own activity box pairs Zhu Yuanzhang's justification directly against Huang Zongxi's later verdict that 'Ming had no good government from the moment the Founding Emperor abolished the chancellorship' — the chapter poses the contradiction to students rather than resolving it, a rare instance of genuinely open debate about the wisdom of the dynasty's own founding act.",
-   "source": {
-    "title": "普通高中教科书 历史 必修 中外历史纲要（上）(pp. 77, 81)",
-    "publisher": "人民教育出版社",
-    "year": 2019,
-    "grade": "Grade 10 (compulsory)",
-    "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=aadd94cd-2d05-4716-aa25-dab70c9fc7a4&catalogType=tchMaterial&subCatalog=tchMaterial",
-    "kind": "official-textbook"
-   },
-   "status": "verified"
-  },
-  {
-   "id": "cn-zheng-he-voyages",
-   "country": "CN",
-   "subject": "national-history",
-   "title": {
-    "en": "Zheng He's seven voyages to the Western Oceans",
-    "local": "郑和下西洋"
-   },
-   "date": {
-    "start": 1405,
-    "end": 1433,
-    "precision": "era",
-    "display": "1405-1433"
-   },
-   "location": [
-    "Southeast Asia, Indian Ocean: Champa, Siam, Malacca, Java, Bengal, Hormuz, Aden, Mogadishu"
-   ],
-   "actors": [
-    "Zheng He (eunuch admiral)",
-    "Yongle Emperor"
-   ],
-   "summary_as_taught": "In the early 15th century, the Yongle Emperor dispatched the eunuch Zheng He on seven massive naval expeditions across the Western Oceans, reaching over thirty countries in Asia and Africa. The textbook stresses that these voyages were the largest in world maritime history at the time, far surpassing European voyages half a century later in scale, equipment and technology — but notes their main purpose was to 'display military might abroad and demonstrate the Central Kingdom's wealth and power,' placing a heavy financial burden on the state, and they were not sustained.",
-   "quote": {
-    "text": "郑和下西洋是世界历史上规模空前的远洋航行，在资金、装备、技术等方面大大领先于半个多世纪之后的欧洲远洋航海家的航行。",
-    "translation_en": "Zheng He's voyages to the Western Oceans were unprecedented in world history in scale, far ahead of the voyages of European navigators half a century later in funding, equipment and technology alike.",
-    "locator": "p. 78"
-   },
-   "themes": [
-    "exploration"
-   ],
-   "emphasis": 5,
-   "framing_notes": "'Exploration' fits precisely here — Zheng He is this theme's own canonical example. Dropped the drafter's added 'golden-age' tag on audit: this is a maritime-diplomatic feat, not a remembered peak of art or thought, and the theme shouldn't be stretched to cover it. The chapter is candid that the voyages were a projection of prestige rather than commerce and were abandoned once the cost became clear.",
-   "source": {
-    "title": "普通高中教科书 历史 必修 中外历史纲要（上）(pp. 78–79)",
-    "publisher": "人民教育出版社",
-    "year": 2019,
-    "grade": "Grade 10 (compulsory)",
-    "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=aadd94cd-2d05-4716-aa25-dab70c9fc7a4&catalogType=tchMaterial&subCatalog=tchMaterial",
-    "kind": "official-textbook"
-   },
-   "status": "verified"
-  },
-  {
-   "id": "cn-qi-jiguang-anti-wokou",
-   "country": "CN",
-   "subject": "national-history",
-   "title": {
-    "en": "Qi Jiguang defeats the Wokou; Europe's first coastal toeholds",
-    "local": "戚继光抗倭"
-   },
-   "date": {
-    "start": 1550,
-    "end": 1565,
-    "precision": "era",
-    "display": "c. 1550s-1560s"
-   },
-   "location": [
-    "Zhejiang, Fujian, Guangdong coastal regions",
-    "Macau",
-    "Taiwan"
-   ],
-   "actors": [
-    "Qi Jiguang",
-    "Yu Dayou",
-    "Japanese pirates (Wokou)"
-   ],
-   "summary_as_taught": "From the late Yuan dynasty, Japanese pirates ('Wokou') raided China's southeast coast; in the Ming, local pirates and smugglers colluded with them, and the court's own strict ban on overseas trade only deepened the smuggling and violence. Commander Qi Jiguang trained his own 'Qi family army' and won nine straight battles at Taizhou, Zhejiang, then joined general Yu Dayou to break the pirates in Fujian and Guangdong, stabilizing the coast and letting the court finally relax its trade ban. The textbook's own account pivots straight from this victory to a different kind of arrival on the same sea: Portuguese traders bribed their way into a lease at Macau in the mid-16th century, and soon after, the Dutch and Spanish seized the southern and northern halves of Taiwan — 'new problems for coastal defense' just kept changing shape.",
-   "quote": {
-    "text": "在抗倭斗争中，戚继光率领戚家军，在浙江台州九战九捷；在福建、广州与抗倭将领俞大猷合作，连续重创倭寇，东南沿海形势稳定下来，朝廷遂放松了对私人海外贸易的限制。",
-    "translation_en": "In the anti-Wokou struggle, Qi Jiguang led the Qi family army to nine consecutive victories at Taizhou, Zhejiang; cooperating with fellow anti-Wokou general Yu Dayou in Fujian and Guangzhou, they repeatedly dealt heavy blows to the pirates. The situation on the southeast coast stabilized, and the court subsequently relaxed its restrictions on private overseas trade.",
-    "locator": "p. 79"
-   },
-   "themes": [
-    "heroism"
-   ],
-   "emphasis": 4,
-   "framing_notes": "Dropped the drafter's 'sacrifice' tag on audit — Qi Jiguang won and lived on (1528-1588 per his own portrait caption); nothing here is a death or a sacrifice, so the theme was a mis-fit. 'Heroism' alone fits, and the text uses the explicit term 'national hero' (民族英雄). Folded in the Macau/Taiwan colonial toeholds on audit: the chapter's own 'learning focus' sidebar groups Zheng He, the Wokou and 'Western colonizers' together as one throughline ('倭寇和西方殖民者成为海防的新问题'), so this belongs with Qi Jiguang's story rather than standing alone.",
-   "source": {
-    "title": "普通高中教科书 历史 必修 中外历史纲要（上）(pp. 79–80)",
-    "publisher": "人民教育出版社",
-    "year": 2019,
-    "grade": "Grade 10 (compulsory)",
-    "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=aadd94cd-2d05-4716-aa25-dab70c9fc7a4&catalogType=tchMaterial&subCatalog=tchMaterial",
-    "kind": "official-textbook"
-   },
-   "status": "verified"
-  },
-  {
-   "id": "cn-ming-qing-dynastic-transition",
-   "country": "CN",
-   "subject": "national-history",
-   "title": {
-    "en": "Chongzhen's suicide and the Manchu conquest of Beijing",
-    "local": "明思宗自缢与清军入关"
-   },
-   "date": {
-    "start": 1644,
-    "end": 1662,
-    "precision": "era",
-    "display": "1644-1662"
-   },
-   "location": [
-    "Xi'an",
-    "Beijing",
-    "Shanhai Pass"
-   ],
-   "actors": [
-    "Li Zicheng",
-    "Emperor Chongzhen (Ming Sizong)",
-    "Dorgon"
-   ],
-   "summary_as_taught": "As Ming rule crumbled under political corruption, natural disasters and swelling peasant revolts, the rebel leader Li Zicheng founded his own Shun regime in Xi'an and marched straight on Beijing. The chapter narrates the end in one stark sentence: the capital fell, the Ming's last emperor hanged himself, and the dynasty was finished. The Qing prince-regent Dorgon then led his armies through Shanhai Pass, defeated Li Zicheng, and took Beijing as the new capital — though the chapter adds it took more than twenty further years of hard fighting to finish off the remaining rebel forces and Ming loyalists in the south.",
-   "quote": {
-    "text": "1644年，农民军首领李自成在西安建立大顺政权，随即攻占北京，明思宗自缢，明朝灭亡。",
-    "translation_en": "In 1644, the rebel leader Li Zicheng founded the Shun regime in Xi'an and immediately went on to capture Beijing; the Ming's last emperor hanged himself, and the Ming dynasty fell.",
-    "locator": "p. 80"
-   },
-   "themes": [],
-   "emphasis": 4,
-   "framing_notes": "Added on audit: the actual fall of Ming and Qing's entry through Shanhai Pass was uncovered by any of the drafted events. Notably neutral in register — unlike Wen Tianxiang's 'calm martyrdom' (元 unit) or Yue Fei's 'national hero' framing elsewhere in this corpus, Chongzhen's suicide is reported in one flat clause with no eulogizing language. The chapter's sympathy in this transition clearly lies with the incoming Qing's twenty-year pacification campaign, not with the fallen dynasty's last emperor — no theme tag applied for that reason, since the textbook itself doesn't attach an honoring spirit here the way it does elsewhere.",
-   "source": {
-    "title": "普通高中教科书 历史 必修 中外历史纲要（上）(p. 80)",
-    "publisher": "人民教育出版社",
-    "year": 2019,
-    "grade": "Grade 10 (compulsory)",
-    "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=aadd94cd-2d05-4716-aa25-dab70c9fc7a4&catalogType=tchMaterial&subCatalog=tchMaterial",
-    "kind": "official-textbook"
-   },
-   "status": "verified"
-  },
-  {
-   "id": "cn-qing-territorial-consolidation",
-   "country": "CN",
-   "subject": "national-history",
-   "title": {
-    "en": "Qing expansion and consolidation of borders under Kangxi, Yongzheng and Qianlong",
-    "local": "清朝前期疆域的奠定"
-   },
-   "date": {
-    "start": 1662,
-    "end": 1793,
-    "precision": "era",
-    "display": "1662-1793"
-   },
-   "location": [
-    "Taiwan",
-    "Northeast China (Amur River)",
-    "Mongolia",
-    "Xinjiang",
-    "Tibet",
-    "Southwest China"
-   ],
-   "actors": [
-    "Kangxi Emperor",
-    "Yongzheng Emperor",
-    "Qianlong Emperor",
-    "Zheng Chenggong (Koxinga)",
-    "Galdan",
-    "the Greater and Lesser Khoja brothers (Uyghur nobles)"
-   ],
-   "summary_as_taught": "During the Kangxi, Yongzheng and Qianlong reigns, the Qing expanded and consolidated its borders, laying what the chapter calls the foundation of modern China's territory. Key episodes: Zheng Chenggong expelled the Dutch from Taiwan in 1662, followed by direct Qing rule from 1684; the 1689 Treaty of Nerchinsk with Russia legally fixed a vast northeastern territory, including the Amur and Ussuri basins and Sakhalin, as Chinese; campaigns against the Dzungar Mongols under Galdan and his successors, and against the rebel Khoja brothers, secured Xinjiang; Tibet was brought into the order through the Dalai and Panchen Lamas' imperial titles, resident amban commissioners, and the Golden Urn lottery for confirming reincarnations; and the 'return the natives to civil rule' (gaitu guiliu) policy replaced hereditary tribal chieftains with rotating appointed officials in the southwest.",
-   "quote": {
-    "text": "1689年，两国签订《尼布楚条约》，从法律上确定黑龙江、乌苏里江流域包括库页岛在内的广大地区都是中国领土。",
-    "translation_en": "In 1689, the two countries signed the Treaty of Nerchinsk, which legally established that the vast region of the Heilongjiang and Ussuri river basins, including Sakhalin Island, was Chinese territory.",
-    "locator": "p. 83"
-   },
-   "themes": [
-    "unification",
-    "state-building"
-   ],
-   "emphasis": 5,
-   "framing_notes": "Corrected on audit: the draft's actor list garbled '大、小和卓兄弟' (the Greater and Lesser Khoja brothers, Uyghur nobles who led the Altishahr rebellion) into a nonsense name; fixed here. The chapter presents territorial consolidation as unambiguous inheritance — treaties, titles and administrative offices — with no mention of any contested claims or resistance beyond the specific rebellions it names as pacified.",
-   "source": {
-    "title": "普通高中教科书 历史 必修 中外历史纲要（上）(pp. 82–85)",
-    "publisher": "人民教育出版社",
-    "year": 2019,
-    "grade": "Grade 10 (compulsory)",
-    "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=aadd94cd-2d05-4716-aa25-dab70c9fc7a4&catalogType=tchMaterial&subCatalog=tchMaterial",
-    "kind": "official-textbook"
-   },
-   "status": "verified"
-  },
-  {
-   "id": "cn-qing-population-white-lotus",
-   "country": "CN",
-   "subject": "national-history",
-   "title": {
-    "en": "Population boom, resource strain, and the White Lotus rebellion",
-    "local": "统治危机的初显：人口膨胀与白莲教起义"
-   },
-   "date": {
-    "start": 1741,
-    "end": 1813,
-    "precision": "era",
-    "display": "1741-1813"
-   },
-   "location": [
-    "Sichuan",
-    "Hubei",
-    "Shaanxi",
-    "Beijing (Forbidden City)"
-   ],
-   "actors": [
-    "Jiaqing Emperor",
-    "White Lotus rebels",
-    "Tianli sect rebels"
-   ],
-   "summary_as_taught": "The chapter dates the first cracks in the Qing's own golden age to this point: population exploded from 140 million in 1741 to 410 million by 1840, straining resources just as official corruption and the gap between rich and poor deepened. From late in Qianlong's reign, peasant uprisings recurred, most led by the secret White Lotus religion; a ten-year White Lotus rebellion convulsed Sichuan, Hubei and Shaanxi, and late in Jiaqing's reign the Tianli sect, a White Lotus offshoot, actually fought its way into the Forbidden City itself. The chapter quotes Jiaqing's own empire-wide proclamation of self-blame after the palace attack, in which the emperor traces the crisis to years of neglect within his own court.",
-   "quote": {
-    "text": "猝于九月十五日，变生肘腋，祸起萧墙。",
-    "translation_en": "Suddenly, on the fifteenth day of the ninth month, calamity arose right at my elbow; disaster broke out from within my own walls.",
-    "locator": "p. 86 (史料阅读, 《清仁宗实录》)"
-   },
-   "themes": [],
-   "themes_proposed": [
-    "dynastic-decline"
-   ],
-   "emphasis": 4,
-   "framing_notes": "A rare self-critical moment from the very top: the chapter lets Jiaqing's own proclamation carry the weight of admitting crisis, rather than narrating imperial failure in the textbook's own voice — a technique also seen in this unit's Song-parallel centralization event and its own acknowledgment of institutional rigidity. Positioned as the pivot from '康乾盛世' triumph to the vulnerability that both this unit's closing paragraphs and the next unit's Opium War build on. 'Dynastic-decline' (golden age giving way to internal crisis before an external shock) reads as a strong candidate spirit likely to recur wherever a textbook narrates its own empire's peak-then-fall arc.",
-   "source": {
-    "title": "普通高中教科书 历史 必修 中外历史纲要（上）(pp. 85–86)",
-    "publisher": "人民教育出版社",
-    "year": 2019,
-    "grade": "Grade 10 (compulsory)",
-    "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=aadd94cd-2d05-4716-aa25-dab70c9fc7a4&catalogType=tchMaterial&subCatalog=tchMaterial",
-    "kind": "official-textbook"
-   },
-   "status": "verified"
-  },
-  {
-   "id": "cn-qing-closed-door-policy",
-   "country": "CN",
-   "subject": "national-history",
-   "title": {
-    "en": "The closed-door policy and Qianlong's answer to King George III",
-    "local": "闭关自守政策与乾隆敕谕英王"
-   },
-   "date": {
-    "start": 1757,
-    "end": 1793,
-    "precision": "era",
-    "display": "1757-1793"
-   },
-   "location": [
-    "Guangzhou (Canton)",
-    "Beijing",
-    "Macau"
-   ],
-   "actors": [
-    "Qianlong Emperor",
-    "Jiaqing Emperor",
-    "George III of Great Britain",
-    "the Thirteen Hongs merchants"
-   ],
-   "summary_as_taught": "As Britain and other Western powers pressed for expanded trade along the southeast coast, the Qing narrowed its designated treaty ports down to Guangzhou alone, routing all foreign trade through officially licensed 'Thirteen Hongs' merchants and tightly restricting both foreign traders' contact with the Chinese public and any private Chinese ship sailing abroad. British missions under Qianlong and Jiaqing asked for more ports and freer trade and were refused both times; the chapter quotes the emperor's reply to the British king nearly in full — that the Celestial Empire lacks for nothing and needs none of the outer barbarians' goods, granting only a little trade at Macau out of pure generosity. The chapter's own verdict follows in one blunt sentence: this closed-door policy could not answer a changed world, and China fell steadily further behind.",
-   "quote": {
-    "text": "天朝物产丰盈，无所不有，原不借外夷货物以通有无。特因天朝所产茶叶、瓷器、丝斤为西洋各国及尔国必需之物，是以加恩体恤，在澳门开设洋行，俾得日用有资，并沾余润。",
-    "translation_en": "The Celestial Empire possesses all things in abundance and lacks nothing; We have never had need of outer barbarians' goods to exchange for what We lack. It is only because the tea, porcelain and silk the Celestial Empire produces are necessities for every nation of the Western Ocean, including yours, that We have graciously granted a trading post at Macau, so that your daily needs may be supplied and you may share in the surplus profit.",
-    "locator": "p. 86 (探究与拓展, 敕谕英王)"
-   },
-   "themes": [],
-   "themes_proposed": [
-    "imperial-complacency"
-   ],
-   "emphasis": 5,
-   "framing_notes": "This is the textbook's own hinge to the next unit's Opium War narrative — this whole unit's own opening paragraph names exactly this complacency as the reason 'modern China fell behind and was beaten' (近代中国落后挨打). Notably the chapter lets the Qianlong-to-George-III edict speak almost entirely for itself, adding only one blunt editorial sentence afterward — unusually little softening for a passage that indicts the dynasty's own most celebrated emperor, architect of the very territorial consolidation this unit celebrates two events earlier.",
-   "source": {
-    "title": "普通高中教科书 历史 必修 中外历史纲要（上）(pp. 85–88)",
-    "publisher": "人民教育出版社",
-    "year": 2019,
-    "grade": "Grade 10 (compulsory)",
-    "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=aadd94cd-2d05-4716-aa25-dab70c9fc7a4&catalogType=tchMaterial&subCatalog=tchMaterial",
-    "kind": "official-textbook"
-   },
-   "status": "verified"
-  },
-  {
-   "id": "cn-ming-qing-economy-culture-innovation",
-   "country": "CN",
-   "subject": "national-history",
-   "title": {
-    "en": "Economic and cultural developments: commerce, thought, literature and science",
-    "local": "明至清中叶的经济与文化"
-   },
-   "date": {
-    "start": 1500,
-    "end": 1800,
-    "precision": "era",
-    "display": "16th-18th centuries"
-   },
-   "location": [
-    "Jiangnan region (Suzhou, Songjiang)",
-    "Anhui",
-    "Shanxi",
-    "Beijing"
-   ],
-   "actors": [
-    "Wang Shouren (Wang Yangming)",
-    "Li Zhi",
-    "Huang Zongxi",
-    "Gu Yanwu",
-    "Wang Fuzhi",
-    "Cao Xueqin",
-    "Li Shizhen",
-    "Xu Guangqi",
-    "Song Yingxing",
-    "Matteo Ricci"
-   ],
-   "summary_as_taught": "The textbook describes a period of vibrant economic and cultural change alongside stubborn continuity. New American crops boosted food production; commercial agriculture and handicraft workshops with free wage labor emerged, notably in silk weaving; long-distance trade, silver inflows, and merchant groups (Huizhou and Shanxi merchants) flourished. In thought, Wang Yangming's School of Mind, emphasizing innate moral knowledge, opened the way to individualist and rebellious ideas in Li Zhi's 'childlike mind' and to Huang Zongxi's, Gu Yanwu's and Wang Fuzhi's open attacks on autocratic monarchy itself. Literature produced the vernacular novel, from the Water Margin to Cao Xueqin's Dream of the Red Chamber; drama grew into Kunqu and then Peking opera. Li Shizhen's Compendium of Materia Medica, Xu Guangqi's Complete Treatise on Agriculture and Song Yingxing's Exploitation of the Works of Nature summed up traditional science, while Jesuits like Matteo Ricci introduced Western astronomy and mathematics in partnership with reform-minded officials. The chapter caps all this with a plain caveat: smallholder farming still dominated society, and an increasingly rigid autocracy still held back deeper transformation.",
-   "quote": {
-    "text": "机户出资，织工出力，相依为命久矣……浮食奇民，朝不谋夕，得业则生，失业则死……染坊罢而染工散者数千人，机户罢而织工散者又数千人，此皆自食其力之良民也。",
-    "translation_en": "Loom-owners provide the capital, weavers provide the labor; they have depended on each other this way for a long time... These drifting, propertyless people cannot plan from one day to the next: work means life, unemployment means death... When a dye-house closes, its dyers scatter by the thousand; when a loom-owner closes, its weavers scatter by the thousand — and every one of them is an honest person who lives by their own labor.",
-    "locator": "p. 89 (史料阅读, 《明神宗实录》)"
-   },
-   "themes": [
-    "golden-age",
-    "art-soul",
-    "knowledge-quest"
-   ],
-   "emphasis": 4,
-   "framing_notes": "The chapter is unusually self-qualifying here: it calls this labor arrangement 'capitalism's sprouts' and lets Dream of the Red Chamber be named a world-renowned peak of realist literature, yet closes by insisting the traditional smallholder economy still dominated and autocracy still throttled deeper change — golden-age pride and systemic critique in the same breath.",
-   "source": {
-    "title": "普通高中教科书 历史 必修 中外历史纲要（上）(pp. 88–93)",
-    "publisher": "人民教育出版社",
-    "year": 2019,
-    "grade": "Grade 10 (compulsory)",
-    "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=aadd94cd-2d05-4716-aa25-dab70c9fc7a4&catalogType=tchMaterial&subCatalog=tchMaterial",
-    "kind": "official-textbook"
-   },
-   "status": "verified"
-  }
- ]
+  "events": [
+    {
+      "id": "cn-ming-abolish-prime-minister",
+      "country": "CN",
+      "subject": "national-history",
+      "title": {
+        "en": "Ming dynasty abolishes the prime minister, centralizes power",
+        "local": "明朝废除宰相，加强皇权"
+      },
+      "date": {
+        "start": 1380,
+        "end": 1402,
+        "precision": "era",
+        "display": "1380-1402"
+      },
+      "location": [
+        "Nanjing (Yingtianfu)"
+      ],
+      "actors": [
+        "Zhu Yuanzhang (Hongwu Emperor)",
+        "Zhu Di (Yongle Emperor)"
+      ],
+      "summary_as_taught": "Zhu Yuanzhang, after founding the Ming dynasty, abolished the centuries-old office of prime minister to strengthen imperial power, forbidding his descendants to ever reinstate it. This forced the emperor to directly manage the Six Ministries himself, sharply increasing the workload; his son the Yongle Emperor answered this by staffing the Wenyuan Pavilion with scholar-officials as secretaries, forming the permanent Grand Secretariat. The chapter follows the consequences further than most: some Grand Secretaries later grew so trusted they were likened to prime ministers in all but name, and eunuchs, more trusted still, eventually gained the power to countersign or even issue imperial rescripts themselves.",
+      "quote": {
+        "text": "自古三公论道，六卿分职，并不曾设立丞相。自秦始置丞相，不旋踵而亡。汉、唐、宋因之，虽有贤相，然其间所用者多有小人，专权乱政。今我朝罢丞相，设五府、六部、都察院、通政司、大理寺等衙门，分理天下庶务，彼此颉颃（xiRhWng），不敢相压。事皆朝廷总之，所以稳当。",
+        "translation_en": "Since ancient times, the Three Dukes discussed the Way and the Six Ministers divided responsibilities; no chancellor was ever established. From Qin onward, chancellors were set up, yet the dynasty fell in no time. Han, Tang and Song followed this system, and though there were worthy chancellors among them, more often petty men used the office to monopolize power and disrupt government. Now our dynasty abolishes the chancellorship, establishing the Five Chief Military Commissions, Six Ministries, Censorate, Office of Transmission and Court of Judicial Review to divide up the empire's business, checking one another so none can dominate. All matters are gathered under the throne itself — hence stability.",
+        "locator": "p. 81 (探究与拓展, 《皇明祖训·祖训首章》)"
+      },
+      "themes": [
+        "state-building"
+      ],
+      "emphasis": 4,
+      "framing_notes": "The textbook's own activity box pairs Zhu Yuanzhang's justification directly against Huang Zongxi's later verdict that 'Ming had no good government from the moment the Founding Emperor abolished the chancellorship' — the chapter poses the contradiction to students rather than resolving it, a rare instance of genuinely open debate about the wisdom of the dynasty's own founding act.",
+      "source": {
+        "title": "普通高中教科书 历史 必修 中外历史纲要（上）(pp. 77, 81)",
+        "publisher": "人民教育出版社",
+        "year": 2019,
+        "grade": "Grade 10 (compulsory)",
+        "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=aadd94cd-2d05-4716-aa25-dab70c9fc7a4&catalogType=tchMaterial&subCatalog=tchMaterial",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "cn-zheng-he-voyages",
+      "country": "CN",
+      "subject": "national-history",
+      "title": {
+        "en": "Zheng He's seven voyages to the Western Oceans",
+        "local": "郑和下西洋"
+      },
+      "date": {
+        "start": 1405,
+        "end": 1433,
+        "precision": "era",
+        "display": "1405-1433"
+      },
+      "location": [
+        "Southeast Asia, Indian Ocean: Champa, Siam, Malacca, Java, Bengal, Hormuz, Aden, Mogadishu"
+      ],
+      "actors": [
+        "Zheng He (eunuch admiral)",
+        "Yongle Emperor"
+      ],
+      "summary_as_taught": "In the early 15th century, the Yongle Emperor dispatched the eunuch Zheng He on seven massive naval expeditions across the Western Oceans, reaching over thirty countries in Asia and Africa. The textbook stresses that these voyages were the largest in world maritime history at the time, far surpassing European voyages half a century later in scale, equipment and technology — but notes their main purpose was to 'display military might abroad and demonstrate the Central Kingdom's wealth and power,' placing a heavy financial burden on the state, and they were not sustained.",
+      "quote": {
+        "text": "郑和下西洋是世界历史上规模空前的远洋航行，在资金、装备、技术等方面大大领先于半个多世纪之后的欧洲远洋航海家的航行。",
+        "translation_en": "Zheng He's voyages to the Western Oceans were unprecedented in world history in scale, far ahead of the voyages of European navigators half a century later in funding, equipment and technology alike.",
+        "locator": "p. 78"
+      },
+      "themes": [
+        "exploration"
+      ],
+      "emphasis": 5,
+      "framing_notes": "'Exploration' fits precisely here — Zheng He is this theme's own canonical example. Dropped the drafter's added 'golden-age' tag on audit: this is a maritime-diplomatic feat, not a remembered peak of art or thought, and the theme shouldn't be stretched to cover it. The chapter is candid that the voyages were a projection of prestige rather than commerce and were abandoned once the cost became clear.",
+      "source": {
+        "title": "普通高中教科书 历史 必修 中外历史纲要（上）(pp. 78–79)",
+        "publisher": "人民教育出版社",
+        "year": 2019,
+        "grade": "Grade 10 (compulsory)",
+        "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=aadd94cd-2d05-4716-aa25-dab70c9fc7a4&catalogType=tchMaterial&subCatalog=tchMaterial",
+        "kind": "official-textbook"
+      },
+      "status": "verified",
+      "alignment": {
+        "global_key": "zheng-he-voyages"
+      }
+    },
+    {
+      "id": "cn-qi-jiguang-anti-wokou",
+      "country": "CN",
+      "subject": "national-history",
+      "title": {
+        "en": "Qi Jiguang defeats the Wokou; Europe's first coastal toeholds",
+        "local": "戚继光抗倭"
+      },
+      "date": {
+        "start": 1550,
+        "end": 1565,
+        "precision": "era",
+        "display": "c. 1550s-1560s"
+      },
+      "location": [
+        "Zhejiang, Fujian, Guangdong coastal regions",
+        "Macau",
+        "Taiwan"
+      ],
+      "actors": [
+        "Qi Jiguang",
+        "Yu Dayou",
+        "Japanese pirates (Wokou)"
+      ],
+      "summary_as_taught": "From the late Yuan dynasty, Japanese pirates ('Wokou') raided China's southeast coast; in the Ming, local pirates and smugglers colluded with them, and the court's own strict ban on overseas trade only deepened the smuggling and violence. Commander Qi Jiguang trained his own 'Qi family army' and won nine straight battles at Taizhou, Zhejiang, then joined general Yu Dayou to break the pirates in Fujian and Guangdong, stabilizing the coast and letting the court finally relax its trade ban. The textbook's own account pivots straight from this victory to a different kind of arrival on the same sea: Portuguese traders bribed their way into a lease at Macau in the mid-16th century, and soon after, the Dutch and Spanish seized the southern and northern halves of Taiwan — 'new problems for coastal defense' just kept changing shape.",
+      "quote": {
+        "text": "在抗倭斗争中，戚继光率领戚家军，在浙江台州九战九捷；在福建、广州与抗倭将领俞大猷合作，连续重创倭寇，东南沿海形势稳定下来，朝廷遂放松了对私人海外贸易的限制。",
+        "translation_en": "In the anti-Wokou struggle, Qi Jiguang led the Qi family army to nine consecutive victories at Taizhou, Zhejiang; cooperating with fellow anti-Wokou general Yu Dayou in Fujian and Guangzhou, they repeatedly dealt heavy blows to the pirates. The situation on the southeast coast stabilized, and the court subsequently relaxed its restrictions on private overseas trade.",
+        "locator": "p. 79"
+      },
+      "themes": [
+        "heroism"
+      ],
+      "emphasis": 4,
+      "framing_notes": "Dropped the drafter's 'sacrifice' tag on audit — Qi Jiguang won and lived on (1528-1588 per his own portrait caption); nothing here is a death or a sacrifice, so the theme was a mis-fit. 'Heroism' alone fits, and the text uses the explicit term 'national hero' (民族英雄). Folded in the Macau/Taiwan colonial toeholds on audit: the chapter's own 'learning focus' sidebar groups Zheng He, the Wokou and 'Western colonizers' together as one throughline ('倭寇和西方殖民者成为海防的新问题'), so this belongs with Qi Jiguang's story rather than standing alone.",
+      "source": {
+        "title": "普通高中教科书 历史 必修 中外历史纲要（上）(pp. 79–80)",
+        "publisher": "人民教育出版社",
+        "year": 2019,
+        "grade": "Grade 10 (compulsory)",
+        "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=aadd94cd-2d05-4716-aa25-dab70c9fc7a4&catalogType=tchMaterial&subCatalog=tchMaterial",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "cn-ming-qing-dynastic-transition",
+      "country": "CN",
+      "subject": "national-history",
+      "title": {
+        "en": "Chongzhen's suicide and the Manchu conquest of Beijing",
+        "local": "明思宗自缢与清军入关"
+      },
+      "date": {
+        "start": 1644,
+        "end": 1662,
+        "precision": "era",
+        "display": "1644-1662"
+      },
+      "location": [
+        "Xi'an",
+        "Beijing",
+        "Shanhai Pass"
+      ],
+      "actors": [
+        "Li Zicheng",
+        "Emperor Chongzhen (Ming Sizong)",
+        "Dorgon"
+      ],
+      "summary_as_taught": "As Ming rule crumbled under political corruption, natural disasters and swelling peasant revolts, the rebel leader Li Zicheng founded his own Shun regime in Xi'an and marched straight on Beijing. The chapter narrates the end in one stark sentence: the capital fell, the Ming's last emperor hanged himself, and the dynasty was finished. The Qing prince-regent Dorgon then led his armies through Shanhai Pass, defeated Li Zicheng, and took Beijing as the new capital — though the chapter adds it took more than twenty further years of hard fighting to finish off the remaining rebel forces and Ming loyalists in the south.",
+      "quote": {
+        "text": "1644年，农民军首领李自成在西安建立大顺政权，随即攻占北京，明思宗自缢，明朝灭亡。",
+        "translation_en": "In 1644, the rebel leader Li Zicheng founded the Shun regime in Xi'an and immediately went on to capture Beijing; the Ming's last emperor hanged himself, and the Ming dynasty fell.",
+        "locator": "p. 80"
+      },
+      "themes": [],
+      "emphasis": 4,
+      "framing_notes": "Added on audit: the actual fall of Ming and Qing's entry through Shanhai Pass was uncovered by any of the drafted events. Notably neutral in register — unlike Wen Tianxiang's 'calm martyrdom' (元 unit) or Yue Fei's 'national hero' framing elsewhere in this corpus, Chongzhen's suicide is reported in one flat clause with no eulogizing language. The chapter's sympathy in this transition clearly lies with the incoming Qing's twenty-year pacification campaign, not with the fallen dynasty's last emperor — no theme tag applied for that reason, since the textbook itself doesn't attach an honoring spirit here the way it does elsewhere.",
+      "source": {
+        "title": "普通高中教科书 历史 必修 中外历史纲要（上）(p. 80)",
+        "publisher": "人民教育出版社",
+        "year": 2019,
+        "grade": "Grade 10 (compulsory)",
+        "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=aadd94cd-2d05-4716-aa25-dab70c9fc7a4&catalogType=tchMaterial&subCatalog=tchMaterial",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "cn-qing-territorial-consolidation",
+      "country": "CN",
+      "subject": "national-history",
+      "title": {
+        "en": "Qing expansion and consolidation of borders under Kangxi, Yongzheng and Qianlong",
+        "local": "清朝前期疆域的奠定"
+      },
+      "date": {
+        "start": 1662,
+        "end": 1793,
+        "precision": "era",
+        "display": "1662-1793"
+      },
+      "location": [
+        "Taiwan",
+        "Northeast China (Amur River)",
+        "Mongolia",
+        "Xinjiang",
+        "Tibet",
+        "Southwest China"
+      ],
+      "actors": [
+        "Kangxi Emperor",
+        "Yongzheng Emperor",
+        "Qianlong Emperor",
+        "Zheng Chenggong (Koxinga)",
+        "Galdan",
+        "the Greater and Lesser Khoja brothers (Uyghur nobles)"
+      ],
+      "summary_as_taught": "During the Kangxi, Yongzheng and Qianlong reigns, the Qing expanded and consolidated its borders, laying what the chapter calls the foundation of modern China's territory. Key episodes: Zheng Chenggong expelled the Dutch from Taiwan in 1662, followed by direct Qing rule from 1684; the 1689 Treaty of Nerchinsk with Russia legally fixed a vast northeastern territory, including the Amur and Ussuri basins and Sakhalin, as Chinese; campaigns against the Dzungar Mongols under Galdan and his successors, and against the rebel Khoja brothers, secured Xinjiang; Tibet was brought into the order through the Dalai and Panchen Lamas' imperial titles, resident amban commissioners, and the Golden Urn lottery for confirming reincarnations; and the 'return the natives to civil rule' (gaitu guiliu) policy replaced hereditary tribal chieftains with rotating appointed officials in the southwest.",
+      "quote": {
+        "text": "1689年，两国签订《尼布楚条约》，从法律上确定黑龙江、乌苏里江流域包括库页岛在内的广大地区都是中国领土。",
+        "translation_en": "In 1689, the two countries signed the Treaty of Nerchinsk, which legally established that the vast region of the Heilongjiang and Ussuri river basins, including Sakhalin Island, was Chinese territory.",
+        "locator": "p. 83"
+      },
+      "themes": [
+        "unification",
+        "state-building"
+      ],
+      "emphasis": 5,
+      "framing_notes": "Corrected on audit: the draft's actor list garbled '大、小和卓兄弟' (the Greater and Lesser Khoja brothers, Uyghur nobles who led the Altishahr rebellion) into a nonsense name; fixed here. The chapter presents territorial consolidation as unambiguous inheritance — treaties, titles and administrative offices — with no mention of any contested claims or resistance beyond the specific rebellions it names as pacified.",
+      "source": {
+        "title": "普通高中教科书 历史 必修 中外历史纲要（上）(pp. 82–85)",
+        "publisher": "人民教育出版社",
+        "year": 2019,
+        "grade": "Grade 10 (compulsory)",
+        "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=aadd94cd-2d05-4716-aa25-dab70c9fc7a4&catalogType=tchMaterial&subCatalog=tchMaterial",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "cn-qing-population-white-lotus",
+      "country": "CN",
+      "subject": "national-history",
+      "title": {
+        "en": "Population boom, resource strain, and the White Lotus rebellion",
+        "local": "统治危机的初显：人口膨胀与白莲教起义"
+      },
+      "date": {
+        "start": 1741,
+        "end": 1813,
+        "precision": "era",
+        "display": "1741-1813"
+      },
+      "location": [
+        "Sichuan",
+        "Hubei",
+        "Shaanxi",
+        "Beijing (Forbidden City)"
+      ],
+      "actors": [
+        "Jiaqing Emperor",
+        "White Lotus rebels",
+        "Tianli sect rebels"
+      ],
+      "summary_as_taught": "The chapter dates the first cracks in the Qing's own golden age to this point: population exploded from 140 million in 1741 to 410 million by 1840, straining resources just as official corruption and the gap between rich and poor deepened. From late in Qianlong's reign, peasant uprisings recurred, most led by the secret White Lotus religion; a ten-year White Lotus rebellion convulsed Sichuan, Hubei and Shaanxi, and late in Jiaqing's reign the Tianli sect, a White Lotus offshoot, actually fought its way into the Forbidden City itself. The chapter quotes Jiaqing's own empire-wide proclamation of self-blame after the palace attack, in which the emperor traces the crisis to years of neglect within his own court.",
+      "quote": {
+        "text": "猝于九月十五日，变生肘腋，祸起萧墙。",
+        "translation_en": "Suddenly, on the fifteenth day of the ninth month, calamity arose right at my elbow; disaster broke out from within my own walls.",
+        "locator": "p. 86 (史料阅读, 《清仁宗实录》)"
+      },
+      "themes": [],
+      "themes_proposed": [
+        "dynastic-decline"
+      ],
+      "emphasis": 4,
+      "framing_notes": "A rare self-critical moment from the very top: the chapter lets Jiaqing's own proclamation carry the weight of admitting crisis, rather than narrating imperial failure in the textbook's own voice — a technique also seen in this unit's Song-parallel centralization event and its own acknowledgment of institutional rigidity. Positioned as the pivot from '康乾盛世' triumph to the vulnerability that both this unit's closing paragraphs and the next unit's Opium War build on. 'Dynastic-decline' (golden age giving way to internal crisis before an external shock) reads as a strong candidate spirit likely to recur wherever a textbook narrates its own empire's peak-then-fall arc.",
+      "source": {
+        "title": "普通高中教科书 历史 必修 中外历史纲要（上）(pp. 85–86)",
+        "publisher": "人民教育出版社",
+        "year": 2019,
+        "grade": "Grade 10 (compulsory)",
+        "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=aadd94cd-2d05-4716-aa25-dab70c9fc7a4&catalogType=tchMaterial&subCatalog=tchMaterial",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "cn-qing-closed-door-policy",
+      "country": "CN",
+      "subject": "national-history",
+      "title": {
+        "en": "The closed-door policy and Qianlong's answer to King George III",
+        "local": "闭关自守政策与乾隆敕谕英王"
+      },
+      "date": {
+        "start": 1757,
+        "end": 1793,
+        "precision": "era",
+        "display": "1757-1793"
+      },
+      "location": [
+        "Guangzhou (Canton)",
+        "Beijing",
+        "Macau"
+      ],
+      "actors": [
+        "Qianlong Emperor",
+        "Jiaqing Emperor",
+        "George III of Great Britain",
+        "the Thirteen Hongs merchants"
+      ],
+      "summary_as_taught": "As Britain and other Western powers pressed for expanded trade along the southeast coast, the Qing narrowed its designated treaty ports down to Guangzhou alone, routing all foreign trade through officially licensed 'Thirteen Hongs' merchants and tightly restricting both foreign traders' contact with the Chinese public and any private Chinese ship sailing abroad. British missions under Qianlong and Jiaqing asked for more ports and freer trade and were refused both times; the chapter quotes the emperor's reply to the British king nearly in full — that the Celestial Empire lacks for nothing and needs none of the outer barbarians' goods, granting only a little trade at Macau out of pure generosity. The chapter's own verdict follows in one blunt sentence: this closed-door policy could not answer a changed world, and China fell steadily further behind.",
+      "quote": {
+        "text": "天朝物产丰盈，无所不有，原不借外夷货物以通有无。特因天朝所产茶叶、瓷器、丝斤为西洋各国及尔国必需之物，是以加恩体恤，在澳门开设洋行，俾得日用有资，并沾余润。",
+        "translation_en": "The Celestial Empire possesses all things in abundance and lacks nothing; We have never had need of outer barbarians' goods to exchange for what We lack. It is only because the tea, porcelain and silk the Celestial Empire produces are necessities for every nation of the Western Ocean, including yours, that We have graciously granted a trading post at Macau, so that your daily needs may be supplied and you may share in the surplus profit.",
+        "locator": "p. 86 (探究与拓展, 敕谕英王)"
+      },
+      "themes": [],
+      "themes_proposed": [
+        "imperial-complacency"
+      ],
+      "emphasis": 5,
+      "framing_notes": "This is the textbook's own hinge to the next unit's Opium War narrative — this whole unit's own opening paragraph names exactly this complacency as the reason 'modern China fell behind and was beaten' (近代中国落后挨打). Notably the chapter lets the Qianlong-to-George-III edict speak almost entirely for itself, adding only one blunt editorial sentence afterward — unusually little softening for a passage that indicts the dynasty's own most celebrated emperor, architect of the very territorial consolidation this unit celebrates two events earlier.",
+      "source": {
+        "title": "普通高中教科书 历史 必修 中外历史纲要（上）(pp. 85–88)",
+        "publisher": "人民教育出版社",
+        "year": 2019,
+        "grade": "Grade 10 (compulsory)",
+        "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=aadd94cd-2d05-4716-aa25-dab70c9fc7a4&catalogType=tchMaterial&subCatalog=tchMaterial",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "cn-ming-qing-economy-culture-innovation",
+      "country": "CN",
+      "subject": "national-history",
+      "title": {
+        "en": "Economic and cultural developments: commerce, thought, literature and science",
+        "local": "明至清中叶的经济与文化"
+      },
+      "date": {
+        "start": 1500,
+        "end": 1800,
+        "precision": "era",
+        "display": "16th-18th centuries"
+      },
+      "location": [
+        "Jiangnan region (Suzhou, Songjiang)",
+        "Anhui",
+        "Shanxi",
+        "Beijing"
+      ],
+      "actors": [
+        "Wang Shouren (Wang Yangming)",
+        "Li Zhi",
+        "Huang Zongxi",
+        "Gu Yanwu",
+        "Wang Fuzhi",
+        "Cao Xueqin",
+        "Li Shizhen",
+        "Xu Guangqi",
+        "Song Yingxing",
+        "Matteo Ricci"
+      ],
+      "summary_as_taught": "The textbook describes a period of vibrant economic and cultural change alongside stubborn continuity. New American crops boosted food production; commercial agriculture and handicraft workshops with free wage labor emerged, notably in silk weaving; long-distance trade, silver inflows, and merchant groups (Huizhou and Shanxi merchants) flourished. In thought, Wang Yangming's School of Mind, emphasizing innate moral knowledge, opened the way to individualist and rebellious ideas in Li Zhi's 'childlike mind' and to Huang Zongxi's, Gu Yanwu's and Wang Fuzhi's open attacks on autocratic monarchy itself. Literature produced the vernacular novel, from the Water Margin to Cao Xueqin's Dream of the Red Chamber; drama grew into Kunqu and then Peking opera. Li Shizhen's Compendium of Materia Medica, Xu Guangqi's Complete Treatise on Agriculture and Song Yingxing's Exploitation of the Works of Nature summed up traditional science, while Jesuits like Matteo Ricci introduced Western astronomy and mathematics in partnership with reform-minded officials. The chapter caps all this with a plain caveat: smallholder farming still dominated society, and an increasingly rigid autocracy still held back deeper transformation.",
+      "quote": {
+        "text": "机户出资，织工出力，相依为命久矣……浮食奇民，朝不谋夕，得业则生，失业则死……染坊罢而染工散者数千人，机户罢而织工散者又数千人，此皆自食其力之良民也。",
+        "translation_en": "Loom-owners provide the capital, weavers provide the labor; they have depended on each other this way for a long time... These drifting, propertyless people cannot plan from one day to the next: work means life, unemployment means death... When a dye-house closes, its dyers scatter by the thousand; when a loom-owner closes, its weavers scatter by the thousand — and every one of them is an honest person who lives by their own labor.",
+        "locator": "p. 89 (史料阅读, 《明神宗实录》)"
+      },
+      "themes": [
+        "golden-age",
+        "art-soul",
+        "knowledge-quest"
+      ],
+      "emphasis": 4,
+      "framing_notes": "The chapter is unusually self-qualifying here: it calls this labor arrangement 'capitalism's sprouts' and lets Dream of the Red Chamber be named a world-renowned peak of realist literature, yet closes by insisting the traditional smallholder economy still dominated and autocracy still throttled deeper change — golden-age pride and systemic critique in the same breath.",
+      "source": {
+        "title": "普通高中教科书 历史 必修 中外历史纲要（上）(pp. 88–93)",
+        "publisher": "人民教育出版社",
+        "year": 2019,
+        "grade": "Grade 10 (compulsory)",
+        "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=aadd94cd-2d05-4716-aa25-dab70c9fc7a4&catalogType=tchMaterial&subCatalog=tchMaterial",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    }
+  ]
 }

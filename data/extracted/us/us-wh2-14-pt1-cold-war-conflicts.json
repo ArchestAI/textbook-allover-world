@@ -1,0 +1,384 @@
+{
+  "_note": "Tier-3 audit of single-jurisdiction (US/Haiku) draft — deepseek never ran for this unit (402 mid-run). Restored a major section-weighted omission: the source's entire 'Cold War Strategies' subsection (propaganda, espionage, the nuclear and space race — roughly 40% of the chapter's text) had no event at all in the sole draft; added three events to cover it. Stripped the theme 'one-earth' from all five original events — it was applied uniformly to Cold War rivalry/containment content that is thematically the opposite of 'trying to build peace among nations' (the vocabulary's own UN/League/Olympics examples); none of these events teach a spirit currently in schema/themes.md, so themes are left empty with themes_proposed candidates instead. Fixed a factual anachronism (Khrushchev listed as a Berlin Blockade actor; he was not Soviet premier in 1948-49, Stalin was) and restored curly quotation marks the draft had flattened to straight quotes.",
+  "events": [
+    {
+      "id": "us-wh-iron-curtain-soviet-sphere",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "The Iron Curtain: Soviet Division of Europe"
+      },
+      "date": {
+        "start": 1944,
+        "end": 1946,
+        "precision": "year",
+        "display": "1944–1946"
+      },
+      "location": [
+        "Eastern Europe",
+        "Europe",
+        "Fulton, Missouri",
+        "Soviet Union"
+      ],
+      "actors": [
+        "Joseph Stalin",
+        "Winston Churchill",
+        "Franklin D. Roosevelt",
+        "Harry S. Truman"
+      ],
+      "summary_as_taught": "As World War II ended, the Soviet Union consolidated control over Eastern Europe by installing pro-Soviet communist governments in Poland, Romania, Bulgaria, Czechoslovakia, and Hungary. Some of this had been agreed in advance: at the 1944 Moscow Conference (which Roosevelt did not attend), Churchill let Stalin take Romania and Bulgaria in exchange for British control of Greece — the same Percentages Agreement covered in Chapter 13. By 1946 Soviet domination of the region was complete, and in a March 5, 1946 speech in Fulton, Missouri, Winston Churchill declared that an 'iron curtain' had descended across Europe, cutting the continent in two. The chapter presents this image as the moment the West recognized how deep the postwar rift with Moscow had become.",
+      "quote": {
+        "text": "“an iron curtain” had cut Europe in two, trapping half the continent under Soviet domination.",
+        "locator": "Chapter 14, p. 572-573 (The Superpowers Divided / Postwar Goals)"
+      },
+      "themes": [],
+      "themes_proposed": [
+        "sphere-of-influence-power"
+      ],
+      "emphasis": 4,
+      "framing_notes": "The chapter frames Soviet consolidation in Eastern Europe as driven mainly by Stalin's fear of a third invasion from the west, while also naming, without softening, that Churchill himself had traded away Romania and Bulgaria at Moscow in 1944 — the same great-power dealmaking flagged in the Chapter 13 Yalta event. It does not weigh whether Stalin's buffer-zone logic was itself a legitimate security response, framing the division primarily from the Western vantage of a promise broken.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax)",
+        "publisher": "Rice University",
+        "year": 2016,
+        "grade": "High School/AP",
+        "url": "https://openstax.org/details/books/world-history-volume-2",
+        "kind": "official-textbook"
+      },
+      "status": "verified",
+      "alignment": {
+        "global_key": "cold-war",
+        "wikidata": "Q8683"
+      }
+    },
+    {
+      "id": "us-wh-truman-doctrine-greece-turkey",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "The Truman Doctrine: Containment of Soviet Expansion"
+      },
+      "date": {
+        "start": 1947,
+        "precision": "month",
+        "display": "March 12, 1947"
+      },
+      "location": [
+        "Greece",
+        "Turkey",
+        "United States",
+        "Soviet Union"
+      ],
+      "actors": [
+        "Harry S. Truman",
+        "George F. Kennan",
+        "Congress"
+      ],
+      "summary_as_taught": "In 1947, Britain announced it would no longer fund the Greek monarchy's fight against communist insurgents. Fearing that a communist Greece would tip neighboring Turkey — the gateway to Middle Eastern oil — into communism as well (a fear the chapter names 'the domino theory'), President Truman asked Congress for $400 million (about $5 billion today) in aid to Greece and Turkey. On March 12, 1947, Truman framed the request as the duty of the United States to oppose 'totalitarian regimes' and help 'free peoples' resist communist expansion — a pledge that became known as the Truman Doctrine and the basis of Cold War U.S. foreign policy. The chapter grounds this in diplomat George F. Kennan's containment theory, then adds its own correction: most evidence suggests Stalin was not directing the Greek communists at all, and only began covertly aiding them once Truman's own intervention made Greece a Cold War stake.",
+      "quote": {
+        "text": "The president’s pledge to help “free peoples” resist communist expansion, a promise that became known as the Truman Doctrine, formed the basis of U.S. foreign policy throughout the Cold War.",
+        "locator": "Chapter 14, p. 573-574 (The Truman Doctrine)"
+      },
+      "themes": [],
+      "themes_proposed": [
+        "containment-doctrine"
+      ],
+      "emphasis": 5,
+      "framing_notes": "Unusually for a textbook narrating its own country's founding doctrine, the chapter explicitly flags Truman's underlying assumption as mistaken — 'Truman was mistaken in assuming all communists acted under the direction of the Soviet Union' — and notes Stalin only got involved in Greece after the U.S. did. This self-correcting move complicates what could otherwise read as a purely vindicating account of containment.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax)",
+        "publisher": "Rice University",
+        "year": 2016,
+        "grade": "High School/AP",
+        "url": "https://openstax.org/details/books/world-history-volume-2",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-wh-marshall-plan-european-recovery",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "The Marshall Plan and Economic Recovery in Europe"
+      },
+      "date": {
+        "start": 1947,
+        "end": 1948,
+        "precision": "year",
+        "display": "1947–1948"
+      },
+      "location": [
+        "Europe",
+        "Western Europe",
+        "United States",
+        "Soviet Union"
+      ],
+      "actors": [
+        "George C. Marshall",
+        "Congress",
+        "Joseph Stalin"
+      ],
+      "summary_as_taught": "Recognizing that poverty made communism attractive to war-ravaged Europeans, Secretary of State George C. Marshall proposed in 1947 that the United States rebuild postwar Europe. Congress approved $12 billion (about $147 billion today) through the Economic Cooperation Act of 1948 — funds that both restored Europe's industry and, since materials were often bought from U.S. suppliers, protected the American economy from a postwar slump. Aid was offered to every European nation, including the Soviet Union and Germany, but Stalin refused it and barred Eastern Europe's communist states from accepting it, offering the Molotov Plan to Bulgaria, Czechoslovakia, Hungary, Poland, Romania, and the future East Germany instead.",
+      "quote": {
+        "text": "Realizing the attractions of communism to impoverished, war-ravaged Europeans, Congress approved the Economic Cooperation Act in 1948 to pump an eventual total of $12 billion into Europe's economy.",
+        "locator": "Chapter 14, p. 574 (The Marshall Plan)"
+      },
+      "themes": [],
+      "themes_proposed": [
+        "aid-as-strategy"
+      ],
+      "emphasis": 4,
+      "framing_notes": "The chapter presents the Marshall Plan's motives as inseparably mixed — humanitarian rebuilding, anti-communist strategy, and self-interested protection of the U.S. economy are named in the same breath rather than ranked. The offer's universality (extended even to the USSR) versus Stalin's closed, Eastern-Bloc-only Molotov Plan is used to illustrate the two systems' differing postures toward openness, without commentary on whether Stalin's refusal was itself a rational response to a plan administered by Washington.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax)",
+        "publisher": "Rice University",
+        "year": 2016,
+        "grade": "High School/AP",
+        "url": "https://openstax.org/details/books/world-history-volume-2",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-wh-berlin-airlift-blockade",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "The Berlin Blockade and Airlift: Testing Resolve"
+      },
+      "date": {
+        "start": 1948,
+        "end": 1949,
+        "precision": "month",
+        "display": "June 1948 – May 1949"
+      },
+      "location": [
+        "Berlin",
+        "West Berlin",
+        "Germany",
+        "Tempelhof Airport"
+      ],
+      "actors": [
+        "Joseph Stalin",
+        "Harry S. Truman",
+        "Soviet Union",
+        "United States",
+        "United Kingdom"
+      ],
+      "summary_as_taught": "When the U.S., Britain, and France moved in 1948 to unify their German occupation zones and introduce a shared currency, the Deutschemark, Stalin retaliated by cutting off every ground route into West Berlin — no food or fuel could reach the city by road, rail, or canal — hoping to starve the Western Allies out of their toehold inside Soviet-controlled territory. Rather than force the roads open, Britain and the United States chose to fly supplies in instead: for nearly a year, the Berlin Airlift kept the city fed, at its peak landing a British or American plane at Tempelhof every forty-five seconds. Unable to break Western resolve, the Soviets lifted the blockade in May 1949; two weeks later the Western zones became the new Federal Republic of Germany.",
+      "quote": {
+        "text": "For nearly a year, they carried out the Berlin Airlift, an extensive operation that at one point had a British or U.S. plane taking off from Berlin's Tempelhof Airport every forty-five seconds.",
+        "locator": "Chapter 14, p. 574-575 (Western and Eastern Blocs)"
+      },
+      "themes": [],
+      "themes_proposed": [
+        "cold-war-resolve"
+      ],
+      "emphasis": 4,
+      "framing_notes": "The chapter tells the blockade and airlift as a clean contrast: Soviet aggression (starving a city) answered by Western ingenuity and restraint (supplying it by air rather than forcing a confrontation on the ground) — a model for how Cold War crises could be 'won' without shots fired. It does not explore whether Western German unification and currency reform, undertaken without Soviet agreement, looked to Moscow like unilateral escalation rather than routine occupation policy.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax)",
+        "publisher": "Rice University",
+        "year": 2016,
+        "grade": "High School/AP",
+        "url": "https://openstax.org/details/books/world-history-volume-2",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-wh-nato-formation-western-bloc",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "NATO: The Western Military Alliance"
+      },
+      "date": {
+        "start": 1949,
+        "end": 1955,
+        "precision": "year",
+        "display": "1949 (Warsaw Pact response: 1955)"
+      },
+      "location": [
+        "North Atlantic",
+        "Western Europe",
+        "Europe"
+      ],
+      "actors": [
+        "United States",
+        "Canada",
+        "Belgium",
+        "France",
+        "Luxembourg",
+        "Netherlands",
+        "United Kingdom",
+        "Portugal",
+        "Italy",
+        "Denmark",
+        "Norway",
+        "Iceland"
+      ],
+      "summary_as_taught": "Building on the 1948 Treaty of Brussels among five Western European states, the United States and Canada joined in 1949 to found the North Atlantic Treaty Organization (NATO): an attack on one member would be treated as an attack on all. NATO anchored what the chapter calls the Western Bloc against the Soviet-led Eastern Bloc. When West Germany joined NATO in 1955, the Soviet Union answered by forming its own alliance of Eastern European communist states, the Warsaw Pact — hardening, in the chapter's words, the lines of the Iron Curtain into two opposing military blocs.",
+      "quote": {
+        "text": "NATO and the Warsaw Pact represented the nations on opposite sides of the Iron Curtain and hardened the lines that had been drawn between them.",
+        "locator": "Chapter 14, p. 575 (Western and Eastern Blocs)"
+      },
+      "themes": [],
+      "themes_proposed": [
+        "sphere-of-influence-power"
+      ],
+      "emphasis": 4,
+      "framing_notes": "NATO is taught as a purely defensive response to prior Soviet action, formed only after Soviet consolidation of Eastern Europe and the Berlin blockade; the Warsaw Pact is presented as the mirror-image reaction to West German rearmament rather than as a parallel defensive measure in its own right. The chapter does not consider whether Soviet leaders saw NATO's eastward reach, and especially a rearmed West Germany within it, as itself provocative.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax)",
+        "publisher": "Rice University",
+        "year": 2016,
+        "grade": "High School/AP",
+        "url": "https://openstax.org/details/books/world-history-volume-2",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-wh-cold-war-propaganda-cultural-rivalry",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "Cold War Propaganda and Cultural Rivalry"
+      },
+      "date": {
+        "start": 1948,
+        "end": 1959,
+        "precision": "decade",
+        "display": "1948–1959"
+      },
+      "location": [
+        "United States",
+        "Soviet Union",
+        "Eastern Europe",
+        "Moscow"
+      ],
+      "actors": [
+        "Richard Nixon",
+        "Nikita Khrushchev"
+      ],
+      "summary_as_taught": "Beyond diplomacy and money, the Cold War was fought through image-making: from 1950, U.S.-funded Radio Free Europe and Radio Liberty broadcast into the Eastern Bloc and USSR, and American-made cartoons like Make Mine Freedom warned domestic audiences against 'communism' (the chapter flags this and similar films' use of racist visual stereotyping), while Soviet cartoons like The Millionaire mocked American wealth. Soviet propaganda praised a classless society 'equally regardless of race or gender' and pointedly invoked American racial segregation — a message the chapter notes appealed to some African Americans and was in turn used by opponents of the U.S. civil rights movement to brand it as communist. Both sides also competed through Olympic medal counts, cultural exchanges (Soviet ballet touring the U.S., American jazz touring the Eastern Bloc), and staged technological showcases, epitomized by Nixon and Khrushchev's 1959 'Kitchen Debate' in Moscow.",
+      "quote": {
+        "text": "U.S. propaganda touted the benefits of capitalism and democracy and warned of the lack of freedom under communism. The Soviet Union boasted of the productivity of its citizens and ridiculed the softness of capitalists.",
+        "locator": "Chapter 14, p. 576-577 (Cold War Strategies / Cold War Propaganda)"
+      },
+      "themes": [],
+      "themes_proposed": [
+        "cold-war-resolve"
+      ],
+      "emphasis": 3,
+      "framing_notes": "The chapter is candid about the domestic side of this propaganda war: it flags that American Cold War cartoons carried racist imagery (the zoot-suited 'communism' salesman in Make Mine Freedom), and that Soviet propaganda's attacks on U.S. racial segregation had real purchase among African Americans and in the decolonizing world — a rare moment where the chapter lets a rival power's critique of the United States stand without immediate rebuttal.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax)",
+        "publisher": "Rice University",
+        "year": 2016,
+        "grade": "High School/AP",
+        "url": "https://openstax.org/details/books/world-history-volume-2",
+        "kind": "official-textbook"
+      },
+      "status": "verified",
+      "alignment": {
+        "global_key": "cold-war",
+        "wikidata": "Q8683"
+      }
+    },
+    {
+      "id": "us-wh-cia-kgb-espionage-covert-action",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "Espionage and Covert Action: The CIA and KGB"
+      },
+      "date": {
+        "start": 1947,
+        "end": 1961,
+        "precision": "era",
+        "display": "1947 (CIA founded) – 1961 and after"
+      },
+      "location": [
+        "United States",
+        "Soviet Union",
+        "Cuba",
+        "Vietnam"
+      ],
+      "actors": [
+        "Central Intelligence Agency",
+        "KGB",
+        "Fidel Castro"
+      ],
+      "summary_as_taught": "Alongside open diplomacy, both superpowers waged the Cold War covertly: the United States through the Central Intelligence Agency, founded in 1947, and the Soviet Union through the KGB. The chapter states plainly that both agencies did more than surveil each other — they plotted sabotage and assassination of people 'deemed enemies of their country,' trained foreign fighting forces, and worked to install friendly governments abroad. It offers two brief forward-looking examples: the CIA training Cuban insurgents against Fidel Castro's communist government in 1961, and the KGB backing Vietnamese communists fighting South Vietnam during the Vietnam War.",
+      "quote": {
+        "text": "Besides surveilling the other nation, these agencies also plotted, assisted in, and carried out acts of sabotage and the assassination of those deemed enemies of their country.",
+        "locator": "Chapter 14, p. 578 (Cold War Strategies)"
+      },
+      "themes": [],
+      "emphasis": 3,
+      "framing_notes": "The chapter states the CIA's and KGB's use of sabotage and assassination as symmetrical fact, without singling out either agency as more culpable — a notably even-handed admission for a U.S. textbook describing its own intelligence service. The Cuba and Vietnam mentions here are single-sentence previews; both episodes almost certainly receive fuller treatment later in Chapter 14 (ledger note: Vietnam is a recurring candidate for its own global_key across the US lane; Cuba/Bay of Pigs is not yet a registered key and may be worth flagging alongside it).",
+      "source": {
+        "title": "World History Volume 2 (OpenStax)",
+        "publisher": "Rice University",
+        "year": 2016,
+        "grade": "High School/AP",
+        "url": "https://openstax.org/details/books/world-history-volume-2",
+        "kind": "official-textbook"
+      },
+      "status": "verified",
+      "alignment": {
+        "global_key": "cold-war",
+        "wikidata": "Q8683"
+      }
+    },
+    {
+      "id": "us-wh-nuclear-arms-space-race",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "The Nuclear Arms Race and the Space Race"
+      },
+      "date": {
+        "start": 1949,
+        "end": 1969,
+        "precision": "decade",
+        "display": "1949–1969"
+      },
+      "location": [
+        "United States",
+        "Soviet Union",
+        "Eniwetok Atoll",
+        "Moscow"
+      ],
+      "actors": [
+        "Richard Nixon",
+        "Nikita Khrushchev",
+        "Dwight D. Eisenhower"
+      ],
+      "summary_as_taught": "The chapter frames the arms and space races as the Cold War's most dangerous but also most theatrical front. The Soviet Union ended the U.S. nuclear monopoly by testing an atomic bomb in 1949; the U.S. answered in 1952 with a hydrogen bomb tested at Eniwetok Atoll, a weapon a thousand times more powerful than the bomb dropped on Hiroshima, and both sides went on to build intercontinental ballistic missiles. Technological rivalry spilled into everyday consumer life too: at a 1959 Moscow exhibition, Vice President Nixon showed off a model American kitchen to Soviet premier Khrushchev, who needled back by asking if American gadgets also chewed and swallowed food for people. Weeks after that exchange, the 1957 launch of Sputnik had already stung American pride enough that Eisenhower created NASA the next year; the Soviets put the first human in space in 1961, and the U.S. answered with the moon landing in 1969.",
+      "quote": {
+        "text": "Khrushchev's response to the labor-saving gadgetry on display was to inquire whether American families also had machines to save them the effort of putting food in their mouths and swallowing it.",
+        "locator": "Chapter 14, p. 578-580 (Cold War Strategies)"
+      },
+      "themes": [],
+      "emphasis": 4,
+      "framing_notes": "The chapter treats the arms race with sober statistics (the H-bomb's power measured against Hiroshima directly recalls Chapter 13's atomic-bombings content) but shifts into a lighter, almost anecdotal register for the Space Race and the Kitchen Debate, letting Khrushchev's quip stand as the chapter's closing note on the whole rivalry — competition for prestige told with more narrative warmth than the mutual-assured-destruction stakes underneath it.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax)",
+        "publisher": "Rice University",
+        "year": 2016,
+        "grade": "High School/AP",
+        "url": "https://openstax.org/details/books/world-history-volume-2",
+        "kind": "official-textbook"
+      },
+      "status": "verified",
+      "alignment": {
+        "global_key": "cold-war",
+        "wikidata": "Q8683"
+      }
+    }
+  ]
+}

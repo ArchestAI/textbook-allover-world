@@ -1,0 +1,176 @@
+{
+ "_note": "Tier-3 audit of deepseek/deepseek-v4-flash draft (single-jurisdiction, state c). Same finding as us-wh2-01-pt1: this section ('Causation and Interpretation in History') is ~90%+ verbatim-identical to World History Volume 1's already-verified chapter (us-wh1-01-pt2) — same Pearl Harbor and Constantinople causation examples, same Carlyle/Tolstoy 'Dueling Voices' box, same 1960s social-history passage, only figure numbers differ. The drafter's Carlyle and Tolstoy quotes were split into two separate events even though they are one 'Dueling Voices' box; merged into one event here to match both the source's own pairing and the wh1-01 sibling's modeling. Every quote here was verbatim in the source but every locator was off by 1-2 pages from the draft's guess; all re-verified directly against the source PDF. Every event is cross-referenced to its wh1-01 sibling. See CONSOLIDATION-LEDGER.md.",
+ "events": [
+  {
+   "id": "us-wwii-entry-pearl-harbor",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "US Entry into World War II: A Causation Example",
+    "local": ""
+   },
+   "date": {
+    "start": 1941,
+    "precision": "year",
+    "display": "1941"
+   },
+   "location": [
+    "Pearl Harbor, Hawaii, United States"
+   ],
+   "actors": [
+    "Franklin D. Roosevelt",
+    "Imperial Japanese Navy"
+   ],
+   "summary_as_taught": "The textbook uses the US entry into World War II as a worked example of ranking historical causes: the immediate cause was Japan's attack on Pearl Harbor, but Roosevelt's wish to aid Britain and long-standing US-Japan tension over Pacific power were deeper, underlying causes. Students are asked to rank these causes by importance, the same exercise just practiced on a lighter, personal example (why the student is reading the textbook).",
+   "quote": {
+    "text": "In this case, the immediate cause was Japan's attack on the U.S. naval base at Pearl Harbor in Hawaii, but hostilities had been brewing for some time.",
+    "translation_en": "",
+    "locator": "p. 25"
+   },
+   "themes": [],
+   "emphasis": 3,
+   "framing_notes": "Presented neutrally as a causation-ranking exercise, not as a narrative of national trauma — the attack itself gets one clause, with no detail about the assault, the fleet, or the dead. Identical passage to Volume 1's us-pearl-harbor-causation (us-wh1-01-pt2), which notes this is a companion device to that chapter's separate Roosevelt-speech rhetoric event; Volume 2's chapter, unlike Volume 1, does not also carry a 'Day of Infamy' speech-analysis event.",
+   "alignment": {
+    "global_key": "wwii"
+   },
+   "source": {
+    "title": "World History Volume 2 (OpenStax) (pp. 24-32)",
+    "publisher": "OpenStax",
+    "year": 2023,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-2",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-conquest-constantinople-1453",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "Mehmed II's Conquest of Constantinople: A Causation Example",
+    "local": ""
+   },
+   "date": {
+    "start": 1453,
+    "precision": "year",
+    "display": "1453"
+   },
+   "location": [
+    "Constantinople (Istanbul)"
+   ],
+   "actors": [
+    "Mehmed II",
+    "Ottoman Empire"
+   ],
+   "summary_as_taught": "The textbook uses the 1453 siege of Constantinople as a second worked example of causation-ranking: Mehmed II's personal need to prove himself after mistreatment by his father, the city's strategic value at a crossroads of civilizations, and conquest as the Ottoman Empire's standing method of gaining wealth and people. It notes that historians who believe powerful leaders drive events would rank Mehmed's personal ambition first — presented as a live methodological disagreement, not a settled verdict.",
+   "quote": {
+    "text": "Mehmed II was the leader of the Ottoman Empire, the sultan. He had been badly treated by his father, and when he ascended the throne, he felt he had something to prove.",
+    "translation_en": "",
+    "locator": "p. 25"
+   },
+   "themes": [],
+   "emphasis": 3,
+   "framing_notes": "Presented as a neutral causation exercise, with no judgment on Mehmed or the Ottoman Empire and the siege's outcome simply assumed rather than narrated. Identical passage, word for word, to Volume 1's us-mehmed-constantinople-causation (us-wh1-01-pt2). Divergence-watch (as that sibling event notes): this is the same fall-of-constantinople event Turkey's textbooks narrate as triumph (tr-istanbul-fethi) and Greece's as civilizational loss (gr-fall-of-constantinople); both Volume 1 and Volume 2 of this US textbook strip the event down to a values-neutral exercise in ranking Mehmed's motives, telling neither the triumph nor the loss.",
+   "alignment": {
+    "global_key": "fall-of-constantinople"
+   },
+   "source": {
+    "title": "World History Volume 2 (OpenStax) (pp. 24-32)",
+    "publisher": "OpenStax",
+    "year": 2023,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-2",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-great-man-theory-debate",
+   "country": "US",
+   "subject": "historiography",
+   "title": {
+    "en": "The Great Man Theory vs. Tolstoy's Mass History",
+    "local": ""
+   },
+   "date": {
+    "start": 1840,
+    "end": 1860,
+    "precision": "decade",
+    "display": "1840–1860 (as dated by the textbook; War and Peace was actually completed in 1869)"
+   },
+   "location": [
+    "Edinburgh, Scotland",
+    "Russia"
+   ],
+   "actors": [
+    "Thomas Carlyle",
+    "Leo Tolstoy"
+   ],
+   "summary_as_taught": "The chapter's 'Dueling Voices' box sets the Scottish historian Thomas Carlyle, who argued in an 1840 lecture that all of history is at bottom the biography of 'Great Men' who are 'living light-fountains,' against the Russian novelist Leo Tolstoy, who argued in War and Peace that historical events are truly caused by the 'general mass of men,' not the will of any one hero, and compared abandoning the great-man view to abandoning the belief that the earth stood still while the planets moved around it. The textbook presents Carlyle's view as the older position that the chapter's following pages — Romanticism, social history, 1960s revisionism — steadily undercut.",
+   "quote": {
+    "text": "He is the living light-fountain, which it is good and pleasant to be near.",
+    "translation_en": "",
+    "locator": "p. 27"
+   },
+   "themes": [
+    "critical-eye"
+   ],
+   "emphasis": 3,
+   "framing_notes": "Carlyle's theory is presented first and set up to be revised by everything that follows, rather than endorsed. The textbook's own text dates Tolstoy's argument to 1860, though War and Peace was not completed until 1869 — reported here as the textbook states it, not corrected. Identical 'Dueling Voices' box to Volume 1's us-carlyle-tolstoy-debate (us-wh1-01-pt2), which uses the same Carlyle excerpt as its quote; this audit merges what the deepseek draft had split into two separate events (Carlyle-only and Tolstoy-only) back into one, matching both the source's own pairing and the Volume 1 sibling's modeling.",
+   "source": {
+    "title": "World History Volume 2 (OpenStax) (pp. 24-32)",
+    "publisher": "OpenStax",
+    "year": 2023,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-2",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-social-history-1960s",
+   "country": "US",
+   "subject": "historiography",
+   "title": {
+    "en": "Rise of Social History in the 1960s",
+    "local": ""
+   },
+   "date": {
+    "start": 1960,
+    "end": 1969,
+    "precision": "decade",
+    "display": "1960s"
+   },
+   "location": [
+    "United States, Western Europe"
+   ],
+   "actors": [
+    "Counterculture historians",
+    "Peter Berger",
+    "Thomas Luckmann"
+   ],
+   "summary_as_taught": "The counterculture of the 1960s led historians to challenge existing norms and focus on ordinary people, women, and minorities. The textbook describes the rise of social history and, via Berger and Luckmann's 1966 The Social Construction of Reality, the concept of social construction — the idea that class and gender distinctions are constructs people are taught to accept — as tools that broadened historical inquiry beyond elites, followed by Marxist, gender, and postcolonial lenses.",
+   "quote": {
+    "text": "The counterculture of the 1960s in the West deepened people's desire to challenge existing norms, such as the lack of rights for women and for racial minorities.",
+    "translation_en": "",
+    "locator": "p. 28"
+   },
+   "themes": [
+    "common-life",
+    "critical-eye"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Presented as a positive methodological shift that made history more inclusive, extending to a worked example applying six different interpretive lenses (progressive, intellectual, social, Marxist, gender, postcolonial) to the single case of colonial Latin America. Identical section to Volume 1's us-twentieth-century-historical-lenses (us-wh1-01-pt2), which quotes a later sentence from the same passage on revisionism; this audit keeps the drafter's original sentence on the 1960s counterculture itself as the more human, concrete quote of the two.",
+   "source": {
+    "title": "World History Volume 2 (OpenStax) (pp. 24-32)",
+    "publisher": "OpenStax",
+    "year": 2023,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-2",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  }
+ ]
+}

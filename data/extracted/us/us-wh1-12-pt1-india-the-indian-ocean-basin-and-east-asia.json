@@ -1,0 +1,339 @@
+{
+ "_note": "Tier-3 audit: single-jurisdiction (US-only) promotion — CN cross-draft pending deepseek recharge (unit flagged, no deepseek draft ran). This is the corpus's densest single unit (Delhi Sultanate's arrival, Hindu social order, Sui/Tang China, Wu Zetian, all in 15 printed pages); the 5-event draft, checked against the chapter's own section headings, omitted two textbook-weighted narrative moments outright — the Hindu caste/family/sati material (its own subsection, 'A Multicultural South Asia', with a named practice and real emotional weight) and Emperor Wuzong's persecution of Buddhism (a dramatic, quotable rupture in the chapter's otherwise cosmopolitan Tang narrative) — both restored as new events, bringing the total to 7 (within the 3-8 range). Four of the five drafted quotes were trimmed to the audit's 2-sentence/350-character ceiling (all had passed the validator's looser 600-char gate but exceeded the rubric). Locators corrected to page estimates proportional to each quote's position in the 487-501 printed range. See CONSOLIDATION-LEDGER.md.",
+ "events": [
+  {
+   "id": "us-harsha-buddhist-thanesar",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "Harsha Vardhana and Buddhist Thanesar: Model Kingdom in Decline",
+    "local": ""
+   },
+   "date": {
+    "start": 606,
+    "end": 647,
+    "precision": "year",
+    "display": "606–647 CE"
+   },
+   "location": [
+    "India",
+    "Thanesar",
+    "Northern India"
+   ],
+   "actors": [
+    "Harsha Vardhana",
+    "Bana (Indian poet)",
+    "Xuan Zang (Chinese Buddhist monk)",
+    "White Huns"
+   ],
+   "summary_as_taught": "After White Hun invasions fatally weakened the Gupta order, one of the more stable successor states was Thanesar under its Buddhist ruler Harsha Vardhana (606–647 CE), known chiefly through the accounts of the Indian poet Bana and the Chinese Buddhist pilgrim Xuan Zang. Both sources describe Buddhism as still deeply rooted around Thanesar despite decades of Gupta neglect that had left monasteries elsewhere in disrepair, and Xuan Zang judged Harsha's kingdom well run, wealthy, and justly administered — 'a model state' in the chapter's own words. That stability did not outlive Harsha: soon after his death, the Arab advance that had begun during his reign became, by the early eighth century, a wave sweeping across northern India.",
+   "quote": {
+    "text": "It was also clear, though, that Buddhism had declined as a result of Gupta neglect because its monasteries throughout India were in a state of disrepair. Still, Xuan Zang found Harsha's kingdom well run, wealthy, and justly administered.",
+    "locator": "p. 489"
+   },
+   "themes": [
+    "looking-inward"
+   ],
+   "themes_proposed": [
+    "buddhist-kingship"
+   ],
+   "emphasis": 3,
+   "framing_notes": "Sees Harsha's kingdom almost entirely through Xuan Zang's admiring outsider eyes rather than Harsha's own court records, and frames his death as the hinge between a last moment of stability and the Islamic advance that follows — a brief, elegiac interlude rather than a triumph in its own right.",
+   "source": {
+    "title": "World History Volume 1 (OpenStax) (pp. 487-501)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2023,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-1",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-muhammad-ghur-delhi-sultanate",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "Muhammad of Ghur and the Delhi Sultanate: Islamic Conquest of North India",
+    "local": ""
+   },
+   "date": {
+    "start": 1192,
+    "end": 1206,
+    "precision": "year",
+    "display": "1192 CE (Rajput defeat) – 1206 CE (Delhi Sultanate founding)"
+   },
+   "location": [
+    "India",
+    "Delhi",
+    "Northern India",
+    "Afghanistan"
+   ],
+   "actors": [
+    "Muhammad of Ghur",
+    "Rajputs",
+    "Turkic invaders",
+    "Hindu princes"
+   ],
+   "summary_as_taught": "A Persian ruler subject to the Ghaznavids, Muhammad of Ghur broke free and conquered his former lords' territory, then in 1192 defeated an army of some 100,000 Rajputs — 'Hindu India's most ferocious warriors' — in what the chapter calls one of the most violent engagements of his bloody career, before founding the Delhi Sultanate in 1206, which endured as the center of Islamic India for over three centuries. The chapter then pivots from conquest to coexistence: because the minority Muslim rulers never enforced cultural homogeneity, the conquest strengthened India's existing diversity rather than erasing it. Hindus received protected dhimmi status in exchange for the jizya tax, Hindu laborers building mosques left Hindu motifs in Islamic architecture, and by the fourteenth century Sultan Muhammad bin Tughluq personally celebrated Holi and permitted Hindu pilgrimage to the Ganges.",
+   "quote": {
+    "text": "In 1192, his forces defeated an army of some 100,000 Rajputs, considered Hindu India's most ferocious warriors, in one of the most violent engagements of his increasingly bloody career.",
+    "locator": "p. 490"
+   },
+   "themes": [
+    "tolerance"
+   ],
+   "themes_proposed": [
+    "conquest-then-coexistence"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Does not soften the conquest's violence or scale, but gives at least as much space to what followed it — protected status, shared architectural vocabulary, a Muslim sultan celebrating a Hindu festival — building toward the chapter's broader argument that minority Muslim rule entrenched rather than erased Indian cultural diversity.",
+   "source": {
+    "title": "World History Volume 1 (OpenStax) (pp. 487-501)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2023,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-1",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-hindu-caste-dharma-sati",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "The Hindu Social Order: Varna, Dharma, and the Practice of Sati",
+    "local": ""
+   },
+   "date": {
+    "start": 500,
+    "end": 1200,
+    "precision": "era",
+    "display": "early Middle Ages (Hindu social order as practiced)"
+   },
+   "location": [
+    "India"
+   ],
+   "actors": [
+    "Brahman priests",
+    "Kshatriya warriors",
+    "Hindu families",
+    "Widows"
+   ],
+   "summary_as_taught": "The chapter teaches the Hindu caste order as cosmic stakes, not mere social custom: adherence to dharma (one's proper caste role) was believed to keep the universe itself in balance, while failure risked chaos, with karma across lifetimes determining whether a soul rose toward a higher varna or fell. Beneath this framework, the chapter describes daily patriarchal family life — the extended household as the basic unit, cattle both sacred and essential to farming, women legally and socially subservient to fathers and husbands. It ends the section on its starkest note: a widow, especially from the Kshatriya caste, might respond to her husband's death by shaving her head, eating a single daily meal for the rest of her life, or in the most extreme case, mounting his funeral pyre in the act of ritual suicide called sati.",
+   "quote": {
+    "text": "A wealthier widow, particularly from the Kshatriya or warrior caste, might throw herself on her husband's funeral pyre in an act of ritual suicide known as sati.",
+    "locator": "p. 494"
+   },
+   "themes": [
+    "duty-rules"
+   ],
+   "themes_proposed": [
+    "cosmic-order-through-ritual",
+    "patriarchal-family-order"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Auditor-added: neither draft surfaced this subsection despite its own emotional and factual weight (sati is presented as a real, named practice, not a footnote) and despite the chapter itself giving it comparable space to the caste-origins material drafted elsewhere in this unit. The chapter does note the varna system's stabilizing function ('provided social support to their members... in an Indian society otherwise rocked by political upheaval, foreign invasion, and war'), but stops short of showing anyone contesting or evading the hierarchy. Divergence-watch: India's own current NCERT textbook (IN lane, in-varna-order-contested) teaches the same prescriptive order — including untouchability, with primary sources such as Fa Xian's account of untouchables sounding a clapper in the streets — but pairs every prescriptive rule with documented defiance: kings who were not true Kshatriyas, queens who kept their fathers' clan names, a chandala-born Bodhisattva who shames his own son for turning away an outcaste beggar in the Matanga Jataka. This US chapter's caste material, by contrast, describes the hierarchy without giving voice to anyone inside it who resisted it.",
+   "source": {
+    "title": "World History Volume 1 (OpenStax) (pp. 487-501)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2023,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-1",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-sui-grand-canal",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "Sui Dynasty and the Grand Canal: Engineering Feat and Fiscal Collapse",
+    "local": ""
+   },
+   "date": {
+    "start": 581,
+    "end": 618,
+    "precision": "year",
+    "display": "581–618 CE (Sui dynasty; Grand Canal completed 609 CE)"
+   },
+   "location": [
+    "China",
+    "Hangzhou",
+    "Beijing",
+    "Luoyang"
+   ],
+   "actors": [
+    "Yang Jian (Emperor Wen)",
+    "Yang Guang (Emperor Yang Di)",
+    "Li Yuan"
+   ],
+   "summary_as_taught": "General Yang Jian seized the Northern Wei throne from his own grandson, proclaimed himself Emperor Wen of a new Sui dynasty in 581, and reunified China through conquest and a centralized bureaucracy that rotated officials to prevent them from building regional power bases. His son Yang Di completed the Grand Canal in 609 — a 1,100-mile engineered waterway moving rice north and wheat south, built by as many as five million conscripted workers, an estimated two million of whom died in its construction. The chapter presents the canal as both triumph and catastrophe: it centralized and enriched the empire and outlived the dynasty as an indispensable transport spine used into the twentieth century, yet its cost in lives and taxes, compounded by Yellow River flooding and two failed invasions of Korea, provoked the revolt that toppled the Sui within a decade of the canal's completion.",
+   "quote": {
+    "text": "The Grand Canal was essential to the economic and administrative integration of the newly reunified Chinese empire under the Sui. The canal made it easier for goods to be transported and provided increased revenue by allowing the government to tax the products being shipped.",
+    "locator": "p. 497"
+   },
+   "themes": [
+    "builders"
+   ],
+   "themes_proposed": [
+    "megaproject-engineering"
+   ],
+   "emphasis": 5,
+   "framing_notes": "Gives the canal a rare multi-page 'Past Meets the Present' sidebar tracing it to today's working Hangzhou waterway, and states the death toll (two million) matter-of-factly beside the achievement rather than softening either side. Divergence-watch: China's own textbook (CN lane, cn-sui-grand-canal) reaches a strikingly similar two-sided verdict through a different device — quoting a Tang-dynasty poem that argues both that the canal did 'important work in consolidating unification' and that everyone blames it for Sui's fall — landing on the same balance of triumph-and-catastrophe this US chapter states in its own voice rather than a poet's.",
+   "source": {
+    "title": "World History Volume 1 (OpenStax) (pp. 487-501)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2023,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-1",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-tang-cosmopolitan-empire",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "Tang Dynasty: Cosmopolitan Empire and Silk Roads Exchange",
+    "local": ""
+   },
+   "date": {
+    "start": 618,
+    "end": 674,
+    "precision": "year",
+    "display": "618–674 CE (Tang founding to Arab contact)"
+   },
+   "location": [
+    "China",
+    "Chang'an",
+    "Silk Roads",
+    "Central Asia"
+   ],
+   "actors": [
+    "Li Yuan",
+    "Sasanian royal family",
+    "Merchants",
+    "Buddhist monks",
+    "Persian-Arab cultural figures"
+   ],
+   "summary_as_taught": "Founded by Li Yuan in 618 just as Islam was exploding out of Arabia, the Tang built a cosmopolitan empire the chapter compares directly to the great Islamic empires of the same period. When Arab conquest forced the Sasanian royal family to flee to the Tang court at Chang'an in 674, whole communities of Persian merchants followed, and their goods and musical styles became fashionable enough at court to spawn a Tang industry imitating Persian-Arab taste — a two-way cultural current, not a one-way import. Tang China's cities held sizable communities of Jews, Christians, Zoroastrians, Indian religious traditions, and Muslims side by side, while a massive military built partly around Turkic Uyghur cavalry pushed Tang control, at its height, across more territory than the entire contemporary Islamic world.",
+   "quote": {
+    "text": "In 674, for example, the advancing tide of Arab armies from the west forced members of the Sasanian royal family to flee to the safety of the Tang court at Chang'an, at the eastern terminus of the Silk Roads.",
+    "locator": "p. 499"
+   },
+   "themes": [
+    "one-earth"
+   ],
+   "themes_proposed": [
+    "cosmopolitan-exchange"
+   ],
+   "emphasis": 5,
+   "framing_notes": "Treats Tang cosmopolitanism as mutual formation rather than one-directional influence, and folds nomadic Uyghur cavalry into the empire's own military strength rather than treating steppe peoples as external threat — consistent with this chapter's recurring move (also seen in the ch.5 Steppes material) of crediting nomadic groups as active participants in empire, not merely obstacles to it.",
+   "alignment": {
+    "global_key": "silk-road"
+   },
+   "source": {
+    "title": "World History Volume 1 (OpenStax) (pp. 487-501)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2023,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-1",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-tang-buddhist-persecution-wuzong",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "Buddhism's Rise and Suppression Under the Tang: Pure Land, Chan, and Emperor Wuzong's Crackdown",
+    "local": ""
+   },
+   "date": {
+    "start": 845,
+    "precision": "year",
+    "display": "845 CE (Wuzong's persecution)"
+   },
+   "location": [
+    "China",
+    "Tang Empire"
+   ],
+   "actors": [
+    "Emperor Wuzong",
+    "Buddhist monks and nuns",
+    "Confucian and Daoist officials"
+   ],
+   "summary_as_taught": "Under Tang patronage, two forms of Mahayana Buddhism flourished in China: Pure Land, a devotional practice open to ordinary people through invoking the Buddha Amida's name rather than studying scripture, and the austere, meditation-centered Chan (known in Japan as Zen). The chapter then turns sharply: by the mid-ninth century the Tang state came to see hundreds of thousands of Buddhist monks and nuns as a threat to Confucian and Daoist authority, and under Emperor Wuzong that anxiety became open persecution — forty thousand temples and shrines destroyed, more than four thousand monasteries closed, hundreds of thousands of monks and nuns forcibly returned to lay life, and a deliberate state campaign to revive Confucian classical prose in Buddhism's place.",
+   "quote": {
+    "text": "Blatant persecution unfolded under Emperor Wuzong, resulting in the destruction of some forty thousand temples and shrines, the closure of more than four thousand monasteries, and the forced secularization of hundreds of thousands of Buddhist monks and nuns.",
+    "locator": "p. 501"
+   },
+   "themes": [],
+   "themes_proposed": [
+    "state-religious-suppression"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Auditor-added: this is the chapter's sharpest reversal — after pages establishing Tang China as a byword for cosmopolitan religious tolerance, the chapter names a state-directed destruction campaign with hard numbers, undercutting any simple 'golden age of tolerance' reading of the dynasty. Neither draft surfaced it, likely because it falls at the very end of the chapter excerpt (the text is cut off mid-sentence immediately after, continuing into Part 2), but it is a complete, self-contained, heavily quotable passage in its own right.",
+   "source": {
+    "title": "World History Volume 1 (OpenStax) (pp. 487-501)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2023,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-1",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-wu-zetian-empress",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "Wu Zetian: Empress and Female Dynast in Tang China",
+    "local": ""
+   },
+   "date": {
+    "start": 665,
+    "end": 705,
+    "precision": "year",
+    "display": "665–705 CE (Wu Zetian's power)"
+   },
+   "location": [
+    "China",
+    "Tang court"
+   ],
+   "actors": [
+    "Wu Zetian",
+    "Emperor Gaozong",
+    "Buddhist establishment"
+   ],
+   "summary_as_taught": "When an ailing Emperor Gaozong handed power to his second wife Wu Zetian in 665, she ruled first as regent after his 683 death, then in 690 took the unprecedented step of founding her own dynasty, the Wu Zhou, and three years later assumed the title 'Divine Empress Who Rules the Universe.' The chapter credits her as intelligent and competent, a devout Buddhist who declared it the state religion and commissioned biographies of famous women, but is equally direct that founding her own dynasty 'felt to many like usurpation' — resistance forced her abdication and the Tang's restoration. It frames her reign within a larger claim that Tang China was a comparative 'golden age' for women, crediting lingering contact with more gender-egalitarian nomadic steppe peoples as a possible cause.",
+   "quote": {
+    "text": "In 665, Emperor Gaozong, infirm and sickly, handed power to his second wife, Wu Zetian. Following Gaozong's death in 683, Wu ruled as empress dowager and regent for her son, though she held all the real power of the state.",
+    "locator": "p. 501"
+   },
+   "themes": [
+    "women-rising"
+   ],
+   "themes_proposed": [
+    "usurpation-and-restoration"
+   ],
+   "emphasis": 3,
+   "framing_notes": "Distinguishes competence from legitimacy explicitly — Wu is praised as a ruler but her dynasty-founding is named as the specific act that 'felt like usurpation,' framing her fall as resistance to that act rather than to her rule generally. Divergence-watch: China's own textbook (CN lane, cn-gangyao-shang-u2-sanguo-sui-tang) barely dwells on Wu Zetian's contested rule at all — she appears only in passing, credited with expanding the imperial examination system and pioneering a military exam, as one name among several Tang emperors who built the keju system. The gender-usurpation drama that anchors this US chapter's telling is almost entirely absent from that framing.",
+   "source": {
+    "title": "World History Volume 1 (OpenStax) (pp. 487-501)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2023,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-1",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  }
+ ]
+}

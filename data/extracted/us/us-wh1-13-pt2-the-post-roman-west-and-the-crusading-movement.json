@@ -1,0 +1,240 @@
+{
+  "_note": "Tier-3 audit: single-jurisdiction (US-only) promotion — CN/IR cross-drafts pending deepseek recharge, per AUDIT-BRIEF-WH.md §1(d). Draft was haiku-primary (gap-draft agent, no extractor field, unflagged), schema-clean, quotes verbatim on spot-check but consistently 3+ sentences / 300-550 chars — tightened all four to single vivid clauses (≤2 sentences, ≤300 chars) per house style, and re-derived every locator (the source .txt carries no inline page markers; estimated proportionally by word position against the printed 549-562 range and the section/subsection boundaries, corrected upward slightly for the seven intervening figures which displace text without adding words). Restored one section-weighted omission the draft dropped entirely: 'The Fatimid Caliphate' — a full, distinctly headed, twice-illustrated subsection (Shia rival caliphate, the imamate claim, al-Mahdi/al-Hakim, tolerance-with-limits) sitting alongside the Seljuk material as a coordinate 'existential threat,' structurally parallel to the very Seljuk-vs-Byzantium framing the other four events already carried. Dropped one questionable theme tag (Clermont's 'justice-cry', a valence stretch — Urban's call is not a story of the oppressed crying out but an institutional actor's calculated mobilization) and replaced it with 'critical-eye', grounded in the passage's own explicit source-skepticism about Urban's reconstructed speech. Manzikert's alignment left deliberately empty: no registered global_key exists yet for the battle (candidate only, see CONSOLIDATION-LEDGER.md, now with a THIRD sibling lane found beyond the two Turkish tellings the brief named — Greece's gr-battle-of-manzikert teaches the same battle as national catastrophe). Clermont tagged to the registered 'crusades' key: the passage explicitly frames this as the crusade's founding proclamation (it derives the word 'crusade' itself from this scene) rather than mere internal church scene-setting, consistent with how Greece's own crusade-proclamation event is tagged. See CONSOLIDATION-LEDGER.md for two additional global-key candidates surfaced here (fatimid-caliphate now has a second lane via Egypt; great-schism-1054 now has a second lane via Greece).",
+  "events": [
+    {
+      "id": "us-wh1-13-fatimid-caliphate",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "The Fatimid Caliphate: A Shia Rival to Baghdad"
+      },
+      "date": {
+        "start": 910,
+        "end": 1021,
+        "precision": "era",
+        "display": "910–1021 CE"
+      },
+      "location": [
+        "North Africa",
+        "Cairo, Egypt",
+        "Syria",
+        "Mecca",
+        "Arabian Peninsula"
+      ],
+      "actors": [
+        "Abu Muhammad Abdullah (al-Mahdi)",
+        "Caliph al-Hakim bi-Amr Allah",
+        "Fatimid Caliphate",
+        "Abbasid Caliphate"
+      ],
+      "summary_as_taught": "In the early tenth century the Shia leader Abu Muhammad Abdullah declared himself the rightful successor to Ali and, backed by Amazigh soldiers, founded the Fatimid Caliphate in North Africa in 910 — the first and only Shia caliphate, named for Muhammad's daughter Fatima. Fatimid caliphs claimed spiritual authority as imams as well as political rule, a claim the book says could lead to 'arbitrary (or eccentric) leadership': the founder took the apocalyptic title al-Mahdi, and Caliph al-Hakim bi-Amr Allah later intensified anti-Sunni preaching, restricted Christians and Jews, and was rumored to claim divinity before he vanished mysteriously at thirty-five. After conquering Egypt in 969 and pushing into Syria and Mecca, the Fatimids became, in the book's words, a 'powerful state and religious rival' that 'posed an existential threat to the Abbasids' — even as Christians and Jews continued to hold high administrative posts under Fatimid rule.",
+      "quote": {
+        "text": "Rumors persisted that he considered himself divine, and his sudden disappearance at age thirty-five added to his religious mystique.",
+        "translation_en": "",
+        "locator": "p. 553 (estimated; no inline page markers in source)"
+      },
+      "themes": [
+        "tolerance"
+      ],
+      "emphasis": 3,
+      "framing_notes": "The book treats the Fatimids as a mirror of the Seljuk threat it narrates next — another 'existential threat,' this time to the Abbasids rather than Byzantium — and centers religious ideology (the imamate claim) as the source of both the dynasty's legitimacy and its instability. It holds two contrasting details side by side without resolving the tension: al-Hakim's persecution of Christians and Jews and his cult of personal mystique, next to the plain statement that Christians and Jews 'occupied important administrative posts' under Fatimid rule generally. Divergence-watch: Egypt's own textbook narrates the actual 969 conquest as a negotiated, peaceful entry into Alexandria after the Egyptians 'asked for amnesty' (eg-fatimid-conquest-egypt) — a granular, local view this outside telling compresses into one clause, 'the Fatimids conquered Egypt.' Also taught, far more briefly, inside World History Volume 2's caliphate-fragmentation overview (us-caliphate-fragmentation-abbasid-mongols), which gives the whole Fatimid Caliphate one clause inside a three-caliphate summary.",
+      "source": {
+        "title": "World History Volume 1 (OpenStax) (pp. 549-562)",
+        "publisher": "OpenStax, Rice University",
+        "year": 2023,
+        "grade": "college",
+        "url": "https://openstax.org/details/books/world-history-volume-1",
+        "kind": "commercial-textbook"
+      },
+      "status": "verified",
+      "alignment": {
+        "global_key": "fatimid-caliphate"
+      }
+    },
+    {
+      "id": "us-wh1-13-seljuk-rise-anatolia",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "The Seljuk Rise and Takeover of Anatolia"
+      },
+      "date": {
+        "start": 1040,
+        "end": 1071,
+        "precision": "decade",
+        "display": "1040–1071 CE"
+      },
+      "location": [
+        "Anatolia",
+        "Syria",
+        "Persia",
+        "Mesopotamia",
+        "Byzantine Empire"
+      ],
+      "actors": [
+        "Seljuk Turks",
+        "Alp Arslan",
+        "Tughril",
+        "Byzantine Empire"
+      ],
+      "summary_as_taught": "The Seljuk Turks, an Oghuz Turkic confederation, converted to Islam and, under leaders like Tughril, built their own state within and beyond Abbasid domains through the eleventh century — taking the title 'sultan' rather than 'caliph' since they had no descent from Muhammad, while leaving the Abbasid caliph's position nominally intact. As strict Sunnis they pushed back the Shia Fatimids, took Jerusalem and Mecca, and built their legitimacy through mosques, madrasas, and patronage of scholars like al-Ghazali and Omar Khayyam. Under Alp Arslan they seized Anatolia from Byzantium outright, creating, in the book's words, an empire 'that extended from India to the Mediterranean' and posed 'an existential threat to Constantinople.' The book draws a direct line from this military success to Western perception: Seljuk victories over Christian states fueled claims of religious oppression back in Europe.",
+      "quote": {
+        "text": "The Seljuks’ success in fighting against Christian states fueled claims of religious oppression in western Europe.",
+        "translation_en": "",
+        "locator": "p. 555 (estimated; no inline page markers in source)"
+      },
+      "themes": [
+        "state-building"
+      ],
+      "emphasis": 4,
+      "framing_notes": "The passage frames Seljuk power as built on two legs: military conquest (Anatolia, Georgia's client kingdom, the Fatimids) and deliberate institution-building (mosques, madrasas, caravansaries, court patronage of scholars) that gave the new dynasty legitimacy despite being ethnic and religious outsiders to the caliphate they nominally served. The chapter's own throughline is explicit here — it names Seljuk victories over Christians as the direct source of 'claims of religious oppression in western Europe,' setting up the chapter's move to Manzikert and then Clermont. Turkey's own textbooks (tr-malazgirt-1071, tr-malazgirt-battle) narrate this same westward Seljuk advance from the inside as homeland-making, not as a threat generating a foreign narrative of oppression — a framing difference this US telling doesn't carry, since it centers Constantinople's and Europe's vantage point throughout.",
+      "source": {
+        "title": "World History Volume 1 (OpenStax) (pp. 549-562)",
+        "publisher": "OpenStax, Rice University",
+        "year": 2023,
+        "grade": "college",
+        "url": "https://openstax.org/details/books/world-history-volume-1",
+        "kind": "commercial-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-wh1-13-manzikert-1071",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "The Battle of Manzikert"
+      },
+      "date": {
+        "start": 1071,
+        "precision": "year",
+        "display": "1071 CE"
+      },
+      "location": [
+        "Manzikert",
+        "Anatolia",
+        "Byzantine territory"
+      ],
+      "actors": [
+        "Alp Arslan",
+        "Romanos IV Diogenes",
+        "Byzantine Empire",
+        "Seljuk Empire"
+      ],
+      "summary_as_taught": "Byzantine emperor Romanos IV Diogenes, who seized the throne in 1068 hoping to reverse losses to the Seljuks, marched to confront Alp Arslan near Manzikert in 1071 — only to be abandoned by mercenaries and betrayed by aristocratic rivals during the retreat. Rather than execute his royal captive, Alp Arslan chose calculated humiliation: he spared Romanos's life and released him after ransom and territorial concessions. The book insists the military defeat 'might not have been disastrous' on its own; it was the political aftermath — Romanos deposed and killed by his own aristocracy, twenty years of Byzantine disorder — that turned Manzikert into a genuine crisis. That crisis produced the appeal to Rome, from Romanos's successor Alexios I, that Pope Urban II would reframe as a call to crusade.",
+      "quote": {
+        "text": "Romanos was then captured by the Seljuks, and instead of executing him—the typical fate for one considered a dangerous foe—to humiliate him, Alp Arslan spared the emperor’s life and set him free, after he agreed to concede territory and pay a hefty ransom.",
+        "translation_en": "",
+        "locator": "p. 557 (estimated; no inline page markers in source)"
+      },
+      "themes": [
+        "defeat-reckoning"
+      ],
+      "emphasis": 4,
+      "framing_notes": "The passage frames Manzikert as less a military catastrophe than a political one: the book explicitly argues the defeat itself 'might not have been disastrous' and that it was the internal Byzantine crisis afterward — Romanos deposed and killed by his own aristocracy, twenty years of disorder — that mattered. Alp Arslan's mercy toward the captured Romanos is presented as calculated humiliation rather than chivalry. No registered global_key exists yet for this battle — ledgered as a candidate (see CONSOLIDATION-LEDGER.md). Divergence-watch, three sibling tellings: Turkey's 10th-grade book (tr-malazgirt-1071) frames 1071 as the victory that 'opened the gates of Anatolia' and began Seljuk homeland-making, centered on Oghuz settlement rather than battle drama; Turkey's 9th-grade book (tr-malazgirt-battle) narrates the same tactical battle heroically and specifies that Romanos was blinded by his own Byzantines on return (a detail this US telling omits, saying only 'deposed and killed'), framing Alp Arslan's mercy as chivalry rather than humiliation. Greece's own textbook (gr-battle-of-manzikert) teaches the same battle as the start of a national catastrophe — 'at least sixty cities were destroyed,' populations enslaved or driven to flight, 'the beginning of the Islamization of a great part of Asia Minor's population' — a scale of consequence this US telling, which stops at the Seljuks consolidating control over Anatolia, does not carry.",
+      "source": {
+        "title": "World History Volume 1 (OpenStax) (pp. 549-562)",
+        "publisher": "OpenStax, Rice University",
+        "year": 2023,
+        "grade": "college",
+        "url": "https://openstax.org/details/books/world-history-volume-1",
+        "kind": "commercial-textbook"
+      },
+      "status": "verified",
+      "alignment": {
+        "global_key": "battle-of-manzikert-1071"
+      }
+    },
+    {
+      "id": "us-wh1-13-great-schism-1054",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "The Great Schism Between Eastern and Western Christianity"
+      },
+      "date": {
+        "start": 1054,
+        "precision": "year",
+        "display": "1054 CE"
+      },
+      "location": [
+        "Constantinople",
+        "Rome",
+        "Christian churches"
+      ],
+      "actors": [
+        "Pope",
+        "Patriarch of Constantinople",
+        "Christian hierarchy"
+      ],
+      "summary_as_taught": "In 1054 a diplomatic mission from Rome to Constantinople broke down over a perceived slight rather than doctrine: the pope's chief envoy, feeling the patriarch was not cooperating with or even recognizing his embassy, excommunicated the patriarch and his followers, and the patriarch excommunicated the envoys right back. The book is careful to note the Great Schism 'was not the only cause' of the East-West split — reform-era tensions over clerical celibacy, the Latin/Greek language divide, and above all the pope's claim to supreme authority (which Constantinople accepted only as 'first among equals') had been building for decades. After 1054 the western church became known as the Catholic Church and the eastern as the Eastern Orthodox Church, with Rome hoping thereafter to reunite the two under papal authority — a hope that would color its dealings with Constantinople when the Crusades began four decades later.",
+      "quote": {
+        "text": "The pope’s chief representative felt the patriarch was not cooperating with or even recognizing the embassy, so he issued a letter excommunicating the patriarch and his followers. Soon after, the patriarch issued his own letter excommunicating the pope’s representatives.",
+        "translation_en": "",
+        "locator": "pp. 559-560 (estimated; no inline page markers in source)"
+      },
+      "themes": [],
+      "emphasis": 4,
+      "framing_notes": "The book frames 1054 less as a doctrinal rupture than a diplomatic one — mutual excommunications triggered by an envoy who 'felt' disrespected — while explicitly cautioning against overstating the date's importance ('not the only cause'). No registered global_key exists for the Schism yet; ledgered as a new candidate now that a second lane teaches it (see CONSOLIDATION-LEDGER.md). Divergence-watch: Greece's own textbook (gr-great-schism-1054) tells the same 1054 breakdown but names the two individuals responsible — Patriarch Michael Keroularios and Cardinal Humbert — as 'intransigent hierarchs' sharing blame, a personalized framing this US telling (which names neither 1054 negotiator) omits; the Greek unit also stresses that contemporaries barely noticed the Schism's significance until it was felt 'on the eve of the Fall of Constantinople' — a forward link to 1453 this US telling doesn't make, looking instead toward the Crusades.",
+      "source": {
+        "title": "World History Volume 1 (OpenStax) (pp. 549-562)",
+        "publisher": "OpenStax, Rice University",
+        "year": 2023,
+        "grade": "college",
+        "url": "https://openstax.org/details/books/world-history-volume-1",
+        "kind": "commercial-textbook"
+      },
+      "status": "verified",
+      "alignment": {
+        "global_key": "great-schism-1054"
+      }
+    },
+    {
+      "id": "us-wh1-13-clermont-crusade-call",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "The Council of Clermont and the Call to Crusade"
+      },
+      "date": {
+        "start": 1095,
+        "precision": "year",
+        "display": "1095 CE"
+      },
+      "location": [
+        "Clermont",
+        "France",
+        "Papal Council"
+      ],
+      "actors": [
+        "Pope Urban II",
+        "Byzantine Emperor Alexios I",
+        "Western Christian leaders"
+      ],
+      "summary_as_taught": "In 1095 Byzantine emperor Alexios I asked Pope Urban II for mercenaries against the Seljuks; Urban gave him something else. At the Council of Clermont, ostensibly convened about church reform, Urban called Christians of every rank to an 'armed pilgrimage' to free Jerusalem — 'an enormous relic, a gateway to heaven itself' in the popular imagination — from 'Turkic' control, a cause more Europeans could feel than Byzantium's remote troubles. The book stresses that Urban's original goal was defensive, to free the Holy Land's Christians from non-Christian rule, 'not a blanket endorsement of violence against Muslims' — limits that eased over time as later popes found repeated crusades useful against political rivals. Urban was also playing politics: he needed to outmaneuver a rival pope backed by the German emperor, and a successful call to arms would prove his authority over Christian Europe outstripped that of kings.",
+      "quote": {
+        "text": "Urban also issued a call for Christians from all walks of life to undertake an “armed pilgrimage” to liberate the Christian Holy Land... from “Turkic” control.",
+        "translation_en": "",
+        "locator": "p. 560 (estimated; no inline page markers in source)"
+      },
+      "themes": [
+        "critical-eye"
+      ],
+      "emphasis": 5,
+      "framing_notes": "The book is explicit that Urban's proclamation — not the later expeditions — is where the word 'crusade' itself originates ('the source of the word crusade'), so this event is tagged to the registered crusades key rather than left for the launch-of-the-expedition events in the sibling unit. The chapter also models source-skepticism about this very speech: 'We do not have an exact copy of Urban's speech in Clermont... We do not know how accurate any of these texts are' — the quoted 'armed pilgrimage' language itself comes from a later, uncertain reconstruction, which the book flags rather than presents as verbatim record. Divergence-watch: Greece's own textbook (gr-first-crusade-proclamation, also tagged crusades) goes further in source-criticism, explicitly rejecting the chroniclers' claim that Turkish atrocities caused the Crusades and centering papal power politics and land hunger instead — a rejection this US telling doesn't make, though both books name Urban's political rivalry with the German emperor's antipope as a motive.",
+      "alignment": {
+        "global_key": "crusades",
+        "wikidata": "Q12546"
+      },
+      "source": {
+        "title": "World History Volume 1 (OpenStax) (pp. 549-562)",
+        "publisher": "OpenStax, Rice University",
+        "year": 2023,
+        "grade": "college",
+        "url": "https://openstax.org/details/books/world-history-volume-1",
+        "kind": "commercial-textbook"
+      },
+      "status": "verified"
+    }
+  ]
+}

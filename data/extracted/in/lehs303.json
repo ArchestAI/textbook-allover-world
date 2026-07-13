@@ -1,287 +1,290 @@
 {
- "_note": "REAL EXTRACTION from NCERT 'Themes in Indian History' Part III, Theme Eleven: 'Mahatma Gandhi and the Nationalist Movement — Civil Disobedience and Beyond' (pp. 286-315, Reprint 2026-27; the file lehs303.pdf is Theme 11 in the rationalised edition, not Colonial Cities). Extracted 2026-06-12; quotes verbatim with page locators.",
- "events": [
-  {
-   "id": "in-gandhi-bhu-speech",
-   "country": "IN",
-   "subject": "national-history",
-   "title": {
-    "en": "1916, Banaras: an unknown man scolds the jewelled elite",
-    "local": "बनारस हिंदू विश्वविद्यालय में गांधीजी का भाषण"
-   },
-   "date": {
-    "start": 1915,
-    "end": 1916,
-    "precision": "year",
-    "display": "January 1915 – February 1916"
-   },
-   "location": [
-    "Banaras (Varanasi), United Provinces; back-story in South Africa"
-   ],
-   "actors": [
-    "Mohandas Karamchand Gandhi (Q1001)",
-    "Gopal Krishna Gokhale",
-    "Annie Besant",
-    "princes and philanthropists of the BHU audience"
-   ],
-   "summary_as_taught": "Gandhi returns from South Africa in 1915 — where, the chapter says, 'the making of the Mahatma' happened — spends a year travelling British India on Gokhale's advice, and then, at the gorgeous opening of the Banaras Hindu University, the relatively unknown invitee turns on the richly bedecked noblemen in the audience and asks where the millions of the poor are. The textbook reads the speech as a statement of intent: Indian nationalism was then a creation of lawyers, doctors and landlords, and this man had announced he would make it belong to the peasants instead.",
-   "quote": {
-    "text": "There is no salvation for India unless you strip yourself of this jewellery and hold it in trust for your countrymen in India.",
-    "translation_en": "",
-    "locator": "Gandhi at the BHU opening, February 1916, quoted p. 288"
-   },
-   "themes": [
-    "justice-cry"
-   ],
-   "emphasis": 4,
-   "framing_notes": "The chapter opens by ranking Gandhi with Garibaldi, Washington and Ho Chi Minh as nation-makers, then immediately qualifies the great-man frame: 'even great ones are made by history even as they make history.' The founding scene chosen is not a victory but a scolding — the nation's father introduced as the man who embarrassed its elite on behalf of the absent poor.",
-   "source": {
-    "title": "Themes in Indian History Part III, Theme Eleven: Mahatma Gandhi and the Nationalist Movement (pp. 286–289)",
-    "publisher": "NCERT",
-    "year": 2026,
-    "grade": "Class XII",
-    "url": "https://ncert.nic.in/textbook/pdf/lehs303.pdf",
-    "kind": "official-textbook"
-   },
-   "status": "verified"
-  },
-  {
-   "id": "in-non-cooperation-movement",
-   "country": "IN",
-   "subject": "national-history",
-   "title": {
-    "en": "Non-cooperation: the Raj shaken, then the movement called off at Chauri Chaura",
-    "local": "असहयोग आंदोलन"
-   },
-   "date": {
-    "start": 1919,
-    "end": 1922,
-    "precision": "year",
-    "display": "1919–1922"
-   },
-   "location": [
-    "all of British India; Amritsar (Jallianwala Bagh); Chauri Chaura, United Provinces"
-   ],
-   "actors": [
-    "Mahatma Gandhi (Q1001)",
-    "Khilafat leaders Muhammad Ali and Shaukat Ali",
-    "students, lawyers, workers, peasants",
-    "Justice C.N. Broomfield"
-   ],
-   "summary_as_taught": "After the Rowlatt Act and the Jallianwala Bagh massacre — more than four hundred killed when a British Brigadier ordered fire on a nationalist meeting — Gandhi calls for renouncing all voluntary association with the British Government, joining hands with the Khilafat Movement to bring Hindus and Muslims together. Students desert schools, lawyers desert courts, 396 strikes in 1921 alone, and 'the British Raj was shaken to its foundations for the first time since the Revolt of 1857.' Then peasants burn a police station at Chauri Chaura, constables die, and Gandhi calls the whole movement off rather than win by murder. Jailed for sedition, he hears the sentencing judge call him a great patriot of even saintly life.",
-   "quote": {
-    "text": "It would be impossible to ignore the fact that, in the eyes of millions of your countrymen, you are a great patriot and a leader. Even those who differ from you in politics look upon you as a man of high ideals and of even saintly life.",
-    "translation_en": "",
-    "locator": "Justice C.N. Broomfield pronouncing sentence on Gandhi, March 1922, quoted p. 291"
-   },
-   "themes": [
-    "liberation",
-    "duty-rules",
-    "interfaith-unity"
-   ],
-   "emphasis": 4,
-   "framing_notes": "The textbook stresses that ordinary people interpreted 'non-cooperate' in their own ways, 'in defiance of the local nationalist leadership' — agency from below, not just obedience to Gandhi. The moral centre is the calling-off: principle ranked above momentum. Notably, the most admiring voice quoted is the British judge sentencing him. Divergence-watch: British textbooks treat Jallianwala Bagh and the inter-war Raj far more briefly; Pakistan's books centre the Khilafat years as Muslim political awakening rather than Hindu-Muslim joint struggle.",
-   "alignment": {
-    "wikidata": "Q1479381",
-    "global_key": "gandhi-non-cooperation"
-   },
-   "source": {
-    "title": "Themes in Indian History Part III, Theme Eleven: Mahatma Gandhi and the Nationalist Movement (pp. 289–291)",
-    "publisher": "NCERT",
-    "year": 2026,
-    "grade": "Class XII",
-    "url": "https://ncert.nic.in/textbook/pdf/lehs303.pdf",
-    "kind": "official-textbook"
-   },
-   "status": "verified"
-  },
-  {
-   "id": "in-gandhi-as-mahatma",
-   "country": "IN",
-   "subject": "national-history",
-   "title": {
-    "en": "'Gandhi baba': the lawyer in a loincloth whom peasants saw as a saviour",
-    "local": "गांधी बाबा / महात्मा"
-   },
-   "date": {
-    "start": 1921,
-    "end": 1924,
-    "precision": "era",
-    "display": "early 1920s"
-   },
-   "location": [
-    "eastern United Provinces (Gorakhpur, Basti, Azamgarh); touring India"
-   ],
-   "actors": [
-    "Mahatma Gandhi (Q1001)",
-    "peasants of eastern UP",
-    "historian Shahid Amin (whose study the chapter teaches)"
-   ],
-   "summary_as_taught": "A merchant by caste and lawyer by profession, Gandhi shaved his head and wore a loincloth to identify with the poor, spun daily at the charkha to erase the line between mental and manual labour, and travelled among crowds of tens of thousands — some 'overcome with their love, were seen to be crying.' The textbook teaches, through Shahid Amin's study of local rumours, how peasants made Gandhi their own: boiling pans split for doubters, wheat turned to sesamum, brickbats stopped flying at his name. To the Indian peasant he appeared as a saviour who would restore dignity and autonomy to their lives.",
-   "quote": {
-    "text": "Some, overcome with their love, were seen to be crying.",
-    "translation_en": "",
-    "locator": "Hindi newspaper, Gorakhpur, on crowds at railway stations, February 1921, quoted p. 293"
-   },
-   "themes": [
-    "refusing-gold"
-   ],
-   "emphasis": 4,
-   "framing_notes": "Remarkable historiographic move for a school book: it teaches the miracle rumours as evidence of 'the mind of the people who believe in the rumours', not as fact — subaltern studies in the national curriculum. Gandhi's renunciation (loincloth, charkha, asceticism 'in opposition to the consumerist culture of the modern world') is presented as both genuine and 'shrewd use of symbols'. The charkha is called 'the most abiding image of Indian nationalism'.",
-   "source": {
-    "title": "Themes in Indian History Part III, Theme Eleven: Mahatma Gandhi and the Nationalist Movement (pp. 291–295)",
-    "publisher": "NCERT",
-    "year": 2026,
-    "grade": "Class XII",
-    "url": "https://ncert.nic.in/textbook/pdf/lehs303.pdf",
-    "kind": "official-textbook"
-   },
-   "status": "verified"
-  },
-  {
-   "id": "in-salt-march",
-   "country": "IN",
-   "subject": "national-history",
-   "title": {
-    "en": "The Salt March: a fistful of salt makes a criminal and shakes an empire",
-    "local": "नमक सत्याग्रह / दांडी यात्रा"
-   },
-   "date": {
-    "start": 1930,
-    "precision": "month",
-    "display": "12 March – 6 April 1930"
-   },
-   "location": [
-    "Sabarmati Ashram to Dandi, Gujarat; parallel marches across India"
-   ],
-   "actors": [
-    "Mahatma Gandhi (Q1001)",
-    "Kamaladevi Chattopadhyay and thousands of women satyagrahis",
-    "Viceroy Lord Irwin",
-    "nearly 60,000 arrested Indians"
-   ],
-   "summary_as_taught": "Gandhi picks the most universal grievance there is — the state monopoly that taxed salt at over 1,000 per cent and posted officers to destroy what nature made free — and walks three weeks from Sabarmati to the sea to break the law with a fistful of salt. The chapter, taught as a case study in sources, gives three reasons the march mattered: it brought Gandhi to world attention; it was the first nationalist action in which women participated in large numbers, after Kamaladevi Chattopadhyay persuaded Gandhi not to restrict it to men; and it forced on the British the realisation that their Raj would not last for ever. Time magazine, which had mocked his 'spindly frame', ended by saluting a Saint and Statesman.",
-   "quote": {
-    "text": "What if I and all the eminent leaders in Gujarat and in the rest of the country are arrested? This movement is based on the faith that when a whole nation is roused and on the march no leader is necessary.",
-    "translation_en": "",
-    "locator": "Gandhi at Dandi, 5 April 1930, quoted p. 298 (Source 4)"
-   },
-   "themes": [
-    "liberation",
-    "justice-cry",
-    "women-rising"
-   ],
-   "emphasis": 5,
-   "framing_notes": "The defining set-piece of the chapter, told through duelling sources: police spies reporting 'He is gathering more strength as he proceeds', confidential Home Department reports insisting nobody cared, and Time magazine changing its mind within a week — students are asked why the watchers could not see what was happening. The chapter also honestly teaches the aftermath's limits: the Gandhi-Irwin Pact criticised by radicals, and Ambedkar at the Round Table challenging Gandhi's claim to speak for the lowest castes (Sources 5 and 6 print both men's arguments). Divergence-watch: British curricula typically treat 1930 as one episode of imperial 'crisis management'; here it is the day the empire's end became visible.",
-   "alignment": {
-    "global_key": "national-liberation",
-    "wikidata": "Q239344"
-   },
-   "source": {
-    "title": "Themes in Indian History Part III, Theme Eleven: Mahatma Gandhi and the Nationalist Movement (pp. 295–302, 310–312)",
-    "publisher": "NCERT",
-    "year": 2026,
-    "grade": "Class XII",
-    "url": "https://ncert.nic.in/textbook/pdf/lehs303.pdf",
-    "kind": "official-textbook"
-   },
-   "status": "verified"
-  },
-  {
-   "id": "in-quit-india",
-   "country": "IN",
-   "subject": "national-history",
-   "title": {
-    "en": "Quit India: a leaderless mass rebellion in wartime",
-    "local": "भारत छोड़ो आंदोलन"
-   },
-   "date": {
-    "start": 1942,
-    "end": 1943,
-    "precision": "year",
-    "display": "August 1942 – 1943"
-   },
-   "location": [
-    "all-India; 'independent' governments in Satara (west) and Medinipur (east)"
-   ],
-   "actors": [
-    "Mahatma Gandhi (Q1001, jailed at once)",
-    "Jayaprakash Narayan and socialist underground",
-    "students who left college for jail",
-    "Satara prati sarkar volunteers"
-   ],
-   "summary_as_taught": "After the failure of the Cripps Mission, Gandhi launches his third great movement in August 1942 — and is jailed at once, so the rebellion runs without him: strikes, sabotage, underground socialists, whole districts proclaiming 'independent' governments, more than a year before the British suppress it. The textbook calls it 'genuinely a mass movement' that especially energised the young, who left their colleges in very large numbers to go to jail. It also notes the cost: while Congress leaders languished in prison, Jinnah's Muslim League patiently expanded into Punjab and Sind.",
-   "quote": {
-    "text": "It especially energised the young who, in very large numbers, left their colleges to go to jail.",
-    "translation_en": "",
-    "locator": "p. 303"
-   },
-   "themes": [
-    "liberation"
-   ],
-   "emphasis": 3,
-   "framing_notes": "Taught briskly, with a margin box honouring the Satara prati sarkar — a peasant-and-dalit parallel government that ran people's courts 'despite government repression and, in the later stages, Congress disapproval': the textbook again credits rebellion from below, even against Congress itself. The wartime three-way frame (Congress, League, Britain) quietly sets up the Partition chapter. Divergence-watch: British accounts of 1942 foreground the war against Japan; here the war is background to the prisons filling with students.",
-   "alignment": {
-    "global_key": "national-liberation",
-    "wikidata": "Q1992677"
-   },
-   "source": {
-    "title": "Themes in Indian History Part III, Theme Eleven: Mahatma Gandhi and the Nationalist Movement (pp. 302–304)",
-    "publisher": "NCERT",
-    "year": 2026,
-    "grade": "Class XII",
-    "url": "https://ncert.nic.in/textbook/pdf/lehs303.pdf",
-    "kind": "official-textbook"
-   },
-   "status": "verified"
-  },
-  {
-   "id": "in-gandhi-last-days-assassination",
-   "country": "IN",
-   "subject": "national-history",
-   "title": {
-    "en": "The last heroic days: freedom at an unacceptable price, and a martyr's death",
-    "local": "महात्मा गांधी की हत्या"
-   },
-   "date": {
-    "start": 1947,
-    "end": 1948,
-    "precision": "month",
-    "display": "15 August 1947 – 30 January 1948"
-   },
-   "location": [
-    "Calcutta; Delhi; riot-torn Bengal and Punjab districts"
-   ],
-   "actors": [
-    "Mahatma Gandhi (Q1001)",
-    "refugees of Partition",
-    "Nathuram Godse (the assassin)",
-    "Nehru and the Congress"
-   ],
-   "summary_as_taught": "On 15 August 1947 the Father of the Nation is not at the festivities: he is in Calcutta, fasting for twenty-four hours, because freedom has come 'at an unacceptable price, with a nation divided and Hindus and Muslims at each other's throats'. The chapter calls the months that follow his 'finest hour' — touring hospitals and refugee camps, facing down hecklers, insisting on the rights of Muslims in Delhi as he wished he could protect Hindus and Sikhs in Pakistan, hoping that 'at heart we shall ever be friends and brothers'. On 30 January 1948, at his daily prayer meeting, he is shot dead by Nathuram Godse. Time magazine, once his mocker, compares the martyrdom to Lincoln's: each killed by a bigot for believing human beings could be equal.",
-   "quote": {
-    "text": "The world knew that it had, in a sense too deep, too simple for the world to understand, connived at his (Gandhiji's) death as it had connived at Lincoln's.",
-    "translation_en": "",
-    "locator": "Time magazine on the assassination, quoted p. 306"
-   },
-   "themes": [
-    "martyrdom",
-    "sacrifice"
-   ],
-   "emphasis": 5,
-   "framing_notes": "The independence celebration itself is given barely a paragraph; Gandhi's grief and the assassination get the section title 'The Last Heroic Days'. The assassin is named once, identified only as 'a young man' and 'a bigoted Hindu' (in Time's words) — his organisation and ideology are not elaborated. The Congress resolution quoted ('India is a land of many religions and many races, and must remain so... a democratic secular State') is taught as the answer to the two-nation theory. Divergence-watch: Pakistan's textbooks teach August 1947 as fulfilment, not wound; the Partition violence itself is held for the next theme.",
-   "alignment": {
-    "wikidata": "Q3350154"
-   },
-   "source": {
-    "title": "Themes in Indian History Part III, Theme Eleven: Mahatma Gandhi and the Nationalist Movement (pp. 304–306)",
-    "publisher": "NCERT",
-    "year": 2026,
-    "grade": "Class XII",
-    "url": "https://ncert.nic.in/textbook/pdf/lehs303.pdf",
-    "kind": "official-textbook"
-   },
-   "status": "verified"
-  }
- ]
+  "_note": "REAL EXTRACTION from NCERT 'Themes in Indian History' Part III, Theme Eleven: 'Mahatma Gandhi and the Nationalist Movement — Civil Disobedience and Beyond' (pp. 286-315, Reprint 2026-27; the file lehs303.pdf is Theme 11 in the rationalised edition, not Colonial Cities). Extracted 2026-06-12; quotes verbatim with page locators.",
+  "events": [
+    {
+      "id": "in-gandhi-bhu-speech",
+      "country": "IN",
+      "subject": "national-history",
+      "title": {
+        "en": "1916, Banaras: an unknown man scolds the jewelled elite",
+        "local": "बनारस हिंदू विश्वविद्यालय में गांधीजी का भाषण"
+      },
+      "date": {
+        "start": 1915,
+        "end": 1916,
+        "precision": "year",
+        "display": "January 1915 – February 1916"
+      },
+      "location": [
+        "Banaras (Varanasi), United Provinces; back-story in South Africa"
+      ],
+      "actors": [
+        "Mohandas Karamchand Gandhi (Q1001)",
+        "Gopal Krishna Gokhale",
+        "Annie Besant",
+        "princes and philanthropists of the BHU audience"
+      ],
+      "summary_as_taught": "Gandhi returns from South Africa in 1915 — where, the chapter says, 'the making of the Mahatma' happened — spends a year travelling British India on Gokhale's advice, and then, at the gorgeous opening of the Banaras Hindu University, the relatively unknown invitee turns on the richly bedecked noblemen in the audience and asks where the millions of the poor are. The textbook reads the speech as a statement of intent: Indian nationalism was then a creation of lawyers, doctors and landlords, and this man had announced he would make it belong to the peasants instead.",
+      "quote": {
+        "text": "There is no salvation for India unless you strip yourself of this jewellery and hold it in trust for your countrymen in India.",
+        "translation_en": "",
+        "locator": "Gandhi at the BHU opening, February 1916, quoted p. 288"
+      },
+      "themes": [
+        "justice-cry"
+      ],
+      "emphasis": 4,
+      "framing_notes": "The chapter opens by ranking Gandhi with Garibaldi, Washington and Ho Chi Minh as nation-makers, then immediately qualifies the great-man frame: 'even great ones are made by history even as they make history.' The founding scene chosen is not a victory but a scolding — the nation's father introduced as the man who embarrassed its elite on behalf of the absent poor.",
+      "source": {
+        "title": "Themes in Indian History Part III, Theme Eleven: Mahatma Gandhi and the Nationalist Movement (pp. 286–289)",
+        "publisher": "NCERT",
+        "year": 2026,
+        "grade": "Class XII",
+        "url": "https://ncert.nic.in/textbook/pdf/lehs303.pdf",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "in-non-cooperation-movement",
+      "country": "IN",
+      "subject": "national-history",
+      "title": {
+        "en": "Non-cooperation: the Raj shaken, then the movement called off at Chauri Chaura",
+        "local": "असहयोग आंदोलन"
+      },
+      "date": {
+        "start": 1919,
+        "end": 1922,
+        "precision": "year",
+        "display": "1919–1922"
+      },
+      "location": [
+        "all of British India; Amritsar (Jallianwala Bagh); Chauri Chaura, United Provinces"
+      ],
+      "actors": [
+        "Mahatma Gandhi (Q1001)",
+        "Khilafat leaders Muhammad Ali and Shaukat Ali",
+        "students, lawyers, workers, peasants",
+        "Justice C.N. Broomfield"
+      ],
+      "summary_as_taught": "After the Rowlatt Act and the Jallianwala Bagh massacre — more than four hundred killed when a British Brigadier ordered fire on a nationalist meeting — Gandhi calls for renouncing all voluntary association with the British Government, joining hands with the Khilafat Movement to bring Hindus and Muslims together. Students desert schools, lawyers desert courts, 396 strikes in 1921 alone, and 'the British Raj was shaken to its foundations for the first time since the Revolt of 1857.' Then peasants burn a police station at Chauri Chaura, constables die, and Gandhi calls the whole movement off rather than win by murder. Jailed for sedition, he hears the sentencing judge call him a great patriot of even saintly life.",
+      "quote": {
+        "text": "It would be impossible to ignore the fact that, in the eyes of millions of your countrymen, you are a great patriot and a leader. Even those who differ from you in politics look upon you as a man of high ideals and of even saintly life.",
+        "translation_en": "",
+        "locator": "Justice C.N. Broomfield pronouncing sentence on Gandhi, March 1922, quoted p. 291"
+      },
+      "themes": [
+        "liberation",
+        "duty-rules",
+        "interfaith-unity"
+      ],
+      "emphasis": 4,
+      "framing_notes": "The textbook stresses that ordinary people interpreted 'non-cooperate' in their own ways, 'in defiance of the local nationalist leadership' — agency from below, not just obedience to Gandhi. The moral centre is the calling-off: principle ranked above momentum. Notably, the most admiring voice quoted is the British judge sentencing him. Divergence-watch: British textbooks treat Jallianwala Bagh and the inter-war Raj far more briefly; Pakistan's books centre the Khilafat years as Muslim political awakening rather than Hindu-Muslim joint struggle.",
+      "alignment": {
+        "wikidata": "Q1479381",
+        "global_key": "gandhi-non-cooperation"
+      },
+      "source": {
+        "title": "Themes in Indian History Part III, Theme Eleven: Mahatma Gandhi and the Nationalist Movement (pp. 289–291)",
+        "publisher": "NCERT",
+        "year": 2026,
+        "grade": "Class XII",
+        "url": "https://ncert.nic.in/textbook/pdf/lehs303.pdf",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "in-gandhi-as-mahatma",
+      "country": "IN",
+      "subject": "national-history",
+      "title": {
+        "en": "'Gandhi baba': the lawyer in a loincloth whom peasants saw as a saviour",
+        "local": "गांधी बाबा / महात्मा"
+      },
+      "date": {
+        "start": 1921,
+        "end": 1924,
+        "precision": "era",
+        "display": "early 1920s"
+      },
+      "location": [
+        "eastern United Provinces (Gorakhpur, Basti, Azamgarh); touring India"
+      ],
+      "actors": [
+        "Mahatma Gandhi (Q1001)",
+        "peasants of eastern UP",
+        "historian Shahid Amin (whose study the chapter teaches)"
+      ],
+      "summary_as_taught": "A merchant by caste and lawyer by profession, Gandhi shaved his head and wore a loincloth to identify with the poor, spun daily at the charkha to erase the line between mental and manual labour, and travelled among crowds of tens of thousands — some 'overcome with their love, were seen to be crying.' The textbook teaches, through Shahid Amin's study of local rumours, how peasants made Gandhi their own: boiling pans split for doubters, wheat turned to sesamum, brickbats stopped flying at his name. To the Indian peasant he appeared as a saviour who would restore dignity and autonomy to their lives.",
+      "quote": {
+        "text": "Some, overcome with their love, were seen to be crying.",
+        "translation_en": "",
+        "locator": "Hindi newspaper, Gorakhpur, on crowds at railway stations, February 1921, quoted p. 293"
+      },
+      "themes": [
+        "refusing-gold"
+      ],
+      "emphasis": 4,
+      "framing_notes": "Remarkable historiographic move for a school book: it teaches the miracle rumours as evidence of 'the mind of the people who believe in the rumours', not as fact — subaltern studies in the national curriculum. Gandhi's renunciation (loincloth, charkha, asceticism 'in opposition to the consumerist culture of the modern world') is presented as both genuine and 'shrewd use of symbols'. The charkha is called 'the most abiding image of Indian nationalism'.",
+      "source": {
+        "title": "Themes in Indian History Part III, Theme Eleven: Mahatma Gandhi and the Nationalist Movement (pp. 291–295)",
+        "publisher": "NCERT",
+        "year": 2026,
+        "grade": "Class XII",
+        "url": "https://ncert.nic.in/textbook/pdf/lehs303.pdf",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "in-salt-march",
+      "country": "IN",
+      "subject": "national-history",
+      "title": {
+        "en": "The Salt March: a fistful of salt makes a criminal and shakes an empire",
+        "local": "नमक सत्याग्रह / दांडी यात्रा"
+      },
+      "date": {
+        "start": 1930,
+        "precision": "month",
+        "display": "12 March – 6 April 1930"
+      },
+      "location": [
+        "Sabarmati Ashram to Dandi, Gujarat; parallel marches across India"
+      ],
+      "actors": [
+        "Mahatma Gandhi (Q1001)",
+        "Kamaladevi Chattopadhyay and thousands of women satyagrahis",
+        "Viceroy Lord Irwin",
+        "nearly 60,000 arrested Indians"
+      ],
+      "summary_as_taught": "Gandhi picks the most universal grievance there is — the state monopoly that taxed salt at over 1,000 per cent and posted officers to destroy what nature made free — and walks three weeks from Sabarmati to the sea to break the law with a fistful of salt. The chapter, taught as a case study in sources, gives three reasons the march mattered: it brought Gandhi to world attention; it was the first nationalist action in which women participated in large numbers, after Kamaladevi Chattopadhyay persuaded Gandhi not to restrict it to men; and it forced on the British the realisation that their Raj would not last for ever. Time magazine, which had mocked his 'spindly frame', ended by saluting a Saint and Statesman.",
+      "quote": {
+        "text": "What if I and all the eminent leaders in Gujarat and in the rest of the country are arrested? This movement is based on the faith that when a whole nation is roused and on the march no leader is necessary.",
+        "translation_en": "",
+        "locator": "Gandhi at Dandi, 5 April 1930, quoted p. 298 (Source 4)"
+      },
+      "themes": [
+        "liberation",
+        "justice-cry",
+        "women-rising"
+      ],
+      "emphasis": 5,
+      "framing_notes": "The defining set-piece of the chapter, told through duelling sources: police spies reporting 'He is gathering more strength as he proceeds', confidential Home Department reports insisting nobody cared, and Time magazine changing its mind within a week — students are asked why the watchers could not see what was happening. The chapter also honestly teaches the aftermath's limits: the Gandhi-Irwin Pact criticised by radicals, and Ambedkar at the Round Table challenging Gandhi's claim to speak for the lowest castes (Sources 5 and 6 print both men's arguments). Divergence-watch: British curricula typically treat 1930 as one episode of imperial 'crisis management'; here it is the day the empire's end became visible.",
+      "alignment": {
+        "global_key": "salt-march-1930",
+        "wikidata": "Q239344",
+        "also": [
+          "national-liberation"
+        ]
+      },
+      "source": {
+        "title": "Themes in Indian History Part III, Theme Eleven: Mahatma Gandhi and the Nationalist Movement (pp. 295–302, 310–312)",
+        "publisher": "NCERT",
+        "year": 2026,
+        "grade": "Class XII",
+        "url": "https://ncert.nic.in/textbook/pdf/lehs303.pdf",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "in-quit-india",
+      "country": "IN",
+      "subject": "national-history",
+      "title": {
+        "en": "Quit India: a leaderless mass rebellion in wartime",
+        "local": "भारत छोड़ो आंदोलन"
+      },
+      "date": {
+        "start": 1942,
+        "end": 1943,
+        "precision": "year",
+        "display": "August 1942 – 1943"
+      },
+      "location": [
+        "all-India; 'independent' governments in Satara (west) and Medinipur (east)"
+      ],
+      "actors": [
+        "Mahatma Gandhi (Q1001, jailed at once)",
+        "Jayaprakash Narayan and socialist underground",
+        "students who left college for jail",
+        "Satara prati sarkar volunteers"
+      ],
+      "summary_as_taught": "After the failure of the Cripps Mission, Gandhi launches his third great movement in August 1942 — and is jailed at once, so the rebellion runs without him: strikes, sabotage, underground socialists, whole districts proclaiming 'independent' governments, more than a year before the British suppress it. The textbook calls it 'genuinely a mass movement' that especially energised the young, who left their colleges in very large numbers to go to jail. It also notes the cost: while Congress leaders languished in prison, Jinnah's Muslim League patiently expanded into Punjab and Sind.",
+      "quote": {
+        "text": "It especially energised the young who, in very large numbers, left their colleges to go to jail.",
+        "translation_en": "",
+        "locator": "p. 303"
+      },
+      "themes": [
+        "liberation"
+      ],
+      "emphasis": 3,
+      "framing_notes": "Taught briskly, with a margin box honouring the Satara prati sarkar — a peasant-and-dalit parallel government that ran people's courts 'despite government repression and, in the later stages, Congress disapproval': the textbook again credits rebellion from below, even against Congress itself. The wartime three-way frame (Congress, League, Britain) quietly sets up the Partition chapter. Divergence-watch: British accounts of 1942 foreground the war against Japan; here the war is background to the prisons filling with students.",
+      "alignment": {
+        "global_key": "national-liberation",
+        "wikidata": "Q1992677"
+      },
+      "source": {
+        "title": "Themes in Indian History Part III, Theme Eleven: Mahatma Gandhi and the Nationalist Movement (pp. 302–304)",
+        "publisher": "NCERT",
+        "year": 2026,
+        "grade": "Class XII",
+        "url": "https://ncert.nic.in/textbook/pdf/lehs303.pdf",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "in-gandhi-last-days-assassination",
+      "country": "IN",
+      "subject": "national-history",
+      "title": {
+        "en": "The last heroic days: freedom at an unacceptable price, and a martyr's death",
+        "local": "महात्मा गांधी की हत्या"
+      },
+      "date": {
+        "start": 1947,
+        "end": 1948,
+        "precision": "month",
+        "display": "15 August 1947 – 30 January 1948"
+      },
+      "location": [
+        "Calcutta; Delhi; riot-torn Bengal and Punjab districts"
+      ],
+      "actors": [
+        "Mahatma Gandhi (Q1001)",
+        "refugees of Partition",
+        "Nathuram Godse (the assassin)",
+        "Nehru and the Congress"
+      ],
+      "summary_as_taught": "On 15 August 1947 the Father of the Nation is not at the festivities: he is in Calcutta, fasting for twenty-four hours, because freedom has come 'at an unacceptable price, with a nation divided and Hindus and Muslims at each other's throats'. The chapter calls the months that follow his 'finest hour' — touring hospitals and refugee camps, facing down hecklers, insisting on the rights of Muslims in Delhi as he wished he could protect Hindus and Sikhs in Pakistan, hoping that 'at heart we shall ever be friends and brothers'. On 30 January 1948, at his daily prayer meeting, he is shot dead by Nathuram Godse. Time magazine, once his mocker, compares the martyrdom to Lincoln's: each killed by a bigot for believing human beings could be equal.",
+      "quote": {
+        "text": "The world knew that it had, in a sense too deep, too simple for the world to understand, connived at his (Gandhiji's) death as it had connived at Lincoln's.",
+        "translation_en": "",
+        "locator": "Time magazine on the assassination, quoted p. 306"
+      },
+      "themes": [
+        "martyrdom",
+        "sacrifice"
+      ],
+      "emphasis": 5,
+      "framing_notes": "The independence celebration itself is given barely a paragraph; Gandhi's grief and the assassination get the section title 'The Last Heroic Days'. The assassin is named once, identified only as 'a young man' and 'a bigoted Hindu' (in Time's words) — his organisation and ideology are not elaborated. The Congress resolution quoted ('India is a land of many religions and many races, and must remain so... a democratic secular State') is taught as the answer to the two-nation theory. Divergence-watch: Pakistan's textbooks teach August 1947 as fulfilment, not wound; the Partition violence itself is held for the next theme.",
+      "alignment": {
+        "wikidata": "Q3350154"
+      },
+      "source": {
+        "title": "Themes in Indian History Part III, Theme Eleven: Mahatma Gandhi and the Nationalist Movement (pp. 304–306)",
+        "publisher": "NCERT",
+        "year": 2026,
+        "grade": "Class XII",
+        "url": "https://ncert.nic.in/textbook/pdf/lehs303.pdf",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    }
+  ]
 }

@@ -1,277 +1,283 @@
 {
- "_note": "From History Student Textbook Grade 11 (Ministry of Education, Ethiopia, 2023), Units 4-6 (pp. 120-157); drafted by deepseek/deepseek-v4-flash, audited.",
- "events": [
-  {
-   "id": "et-scientific-revolution-enlightenment",
-   "country": "ET",
-   "subject": "world-history",
-   "title": {
-    "en": "The Scientific Revolution and the Enlightenment",
-    "local": "The Scientific Revolution and the Enlightenment"
-   },
-   "date": {
-    "start": 1500,
-    "end": 1750,
-    "precision": "era",
-    "display": "c. 1500 – mid-1700s"
-   },
-   "location": [
-    "Europe",
-    "France",
-    "England",
-    "Italy"
-   ],
-   "actors": [
-    "Nicholas Copernicus",
-    "Galileo Galilei",
-    "Isaac Newton",
-    "John Locke",
-    "Voltaire",
-    "Montesquieu",
-    "the philosophes"
-   ],
-   "summary_as_taught": "The Scientific Revolution (roughly 1500-1700) was a new way of thinking about the natural world based on careful observation, experimentation and scientific reasoning. Copernicus formulated the heliocentric theory but his work was banned by the Catholic Church; Galileo's telescope showed the Earth was not the center of all motion, for which he was tried in Rome in 1633 and confined to his home; Newton later discovered the law of universal gravitation. These breakthroughs spurred the Enlightenment, or Age of Reason, centered in France, whose philosophes built their beliefs on reason, nature, happiness, progress and liberty. The textbook credits their ideas — Locke's natural rights, Montesquieu's separation of powers, Voltaire's freedom of thought — with shaping the U.S. and French rights documents and changing the political landscape of numerous societies.",
-   "quote": {
-    "text": "In 1633, Galileo stood before the court in Rome. At his trial, he was found guilty and was confined to his home.",
-    "translation_en": "In 1633, Galileo stood before the court in Rome. At his trial, he was found guilty and was confined to his home.",
-    "locator": "p. 121"
-   },
-   "themes": [
-    "knowledge-quest"
-   ],
-   "emphasis": 3,
-   "framing_notes": "Closes the world-history unit before the book turns to Africa. The clash between the new science and church authority is stressed (Copernicus banned, Galileo tried), but told matter-of-factly, without indignation. European thinkers are presented as universal milestones of human thought; a table maps each philosophe's idea to its impact on U.S. and French constitutional documents, and students are invited to read more about 'the brilliant works of the philosophers'. No Ethiopian or African connection is drawn.",
-   "source": {
-    "title": "History Student Textbook Grade 11 — Early Modern World (end), Peoples and States of Africa to 1500, and Africa and the Outside World 1500-1880s (Units 4-6) (pp. 120-157)",
-    "publisher": "Ministry of Education, Ethiopia",
-    "year": 2023,
-    "grade": "11",
-    "url": "https://elearn.moe.gov.et/storage/2023%20Text%20books/G11-History-STB-2023-web.pdf",
-    "kind": "official-textbook"
-   },
-   "status": "verified"
-  },
-  {
-   "id": "et-mamluk-egypt",
-   "country": "ET",
-   "subject": "world-history",
-   "title": {
-    "en": "Mamluk Egypt (1250–1517)",
-    "local": "Mamluk Egypt (1250–1517)"
-   },
-   "date": {
-    "start": 1250,
-    "end": 1517,
-    "precision": "year",
-    "display": "1250–1517"
-   },
-   "location": [
-    "Egypt",
-    "Nubia (present-day Sudan)"
-   ],
-   "actors": [
-    "Mamluks",
-    "al-Malik al-Salih",
-    "King Louis IX of France",
-    "Ottoman Turks"
-   ],
-   "summary_as_taught": "The Mamluks — an Arabic word meaning 'owned' or 'slave' — were originally Turkish slaves trained as soldiers who rose to high army and government posts before seizing control of Egypt in 1250. Their repeated victories over the Crusaders (capturing King Louis IX of France) and the Mongols gave them prestige and acceptance as champions of Islam, even though they were themselves outsiders. Mamluk rule brought economic prosperity through the Trans-Saharan and Spice trades, and architecture, craftsmanship and scholarship flourished; in 1275 they controlled Nubia and converted its people to Islam. Their actual rule ended when the Ottoman Turks took Egypt in 1516-17.",
-   "quote": {
-    "text": "Mamluke is an Arabic word meaning “owned” or “slave”. The Mamluks were trained as soldiers and rose to high army and government posts before they revolted and seized control of Egypt.",
-    "translation_en": "Mamluke is an Arabic word meaning \"owned\" or \"slave\". The Mamluks were trained as soldiers and rose to high army and government posts before they revolted and seized control of Egypt.",
-    "locator": "p. 129"
-   },
-   "themes": [
-    "golden-age"
-   ],
-   "emphasis": 3,
-   "framing_notes": "Opens the Africa unit's tour of 'centers of culture and civilization'. The lesson stresses how slave soldiers became champions of Islam against Crusaders and Mongols, and dwells on prosperity — architecture, craftsmanship, scholarship, even polo. The slave origin of the rulers is stated as a definition, without moral commentary; the Mamluk conversion of Nubia to Islam is likewise reported neutrally. Egypt is claimed for African history rather than treated as Middle Eastern.",
-   "source": {
-    "title": "History Student Textbook Grade 11 — Early Modern World (end), Peoples and States of Africa to 1500, and Africa and the Outside World 1500-1880s (Units 4-6) (pp. 120-157)",
-    "publisher": "Ministry of Education, Ethiopia",
-    "year": 2023,
-    "grade": "11",
-    "url": "https://elearn.moe.gov.et/storage/2023%20Text%20books/G11-History-STB-2023-web.pdf",
-    "kind": "official-textbook"
-   },
-   "status": "verified"
-  },
-  {
-   "id": "et-empire-of-mali",
-   "country": "ET",
-   "subject": "world-history",
-   "title": {
-    "en": "The Empire of Mali and Mansa Musa's Pilgrimage",
-    "local": "The Empire of Mali and Mansa Musa's Pilgrimage"
-   },
-   "date": {
-    "start": 1235,
-    "end": 1550,
-    "precision": "year",
-    "display": "c. 1235–1550"
-   },
-   "location": [
-    "Western Sudan (West Africa), over much of present-day Mali and Mauritania",
-    "Mecca"
-   ],
-   "actors": [
-    "Sundiata",
-    "Mansa Musa",
-    "griots (West African storytellers)"
-   ],
-   "summary_as_taught": "Much of what is known about the rise of Mali comes from West African griots, who passed down its history through song. After Ghana's collapse, Sundiata — the sole surviving son after a bitter defeat — crushed his enemies by 1235, won control of the gold trade routes, and founded the empire. Mali reached its height under Mansa Musa (r. 1312-1337), a devout Muslim whose 1324 pilgrimage to Mecca displayed the wealth and greatness of Mali to the rest of the world, distributing gold generously to the poor and establishing magnificent mosques in West Africa. After his death, weak kings, internal power struggle and attacks by the Berbers, Mossi, Tuareg and Songhai brought decline; Mali's kings held only nominal power until 1550.",
-   "quote": {
-    "text": "In 1324, Mansa Musa made a pilgrimage to Mecca on which he displayed the wealth and greatness of Mali to the rest of the world. Escorted by thousands of people, he carried huge amount of gold, which he generously distributed to the poor.",
-    "translation_en": "In 1324, Mansa Musa made a pilgrimage to Mecca on which he displayed the wealth and greatness of Mali to the rest of the world. Escorted by thousands of people, he carried huge amount of gold, which he generously distributed to the poor.",
-    "locator": "p. 133"
-   },
-   "themes": [
-    "golden-age",
-    "generosity"
-   ],
-   "emphasis": 3,
-   "framing_notes": "One of a chain of West African empires (Ghana, Mali, Songhai, Kanem-Bornu, Hausa) the unit presents as proof that 'Africa was one of the places in the ancient world where culture and civilization bloomed'. Oral tradition (the griots) is treated as a legitimate historical source. Mansa Musa's pilgrimage is the emotional centerpiece — wealth, piety and generosity shown to the world — supporting the unit's larger argument against the colonial image of an Africa without history. Students are asked to 'appreciate the leadership qualities of the kings of Mali'.",
-   "source": {
-    "title": "History Student Textbook Grade 11 — Early Modern World (end), Peoples and States of Africa to 1500, and Africa and the Outside World 1500-1880s (Units 4-6) (pp. 120-157)",
-    "publisher": "Ministry of Education, Ethiopia",
-    "year": 2023,
-    "grade": "11",
-    "url": "https://elearn.moe.gov.et/storage/2023%20Text%20books/G11-History-STB-2023-web.pdf",
-    "kind": "official-textbook"
-   },
-   "status": "verified"
-  },
-  {
-   "id": "et-swahili-coast",
-   "country": "ET",
-   "subject": "world-history",
-   "title": {
-    "en": "The Swahili Coast City-States (11th–15th centuries)",
-    "local": "The Swahili Coast City-States (11th–15th centuries)"
-   },
-   "date": {
-    "start": 1000,
-    "end": 1500,
-    "precision": "century",
-    "display": "11th–15th centuries"
-   },
-   "location": [
-    "East African coast from Somalia to Mozambique",
-    "Kilwa",
-    "Mombasa",
-    "Malindi"
-   ],
-   "actors": [
-    "Swahili (Bantu-speaking) people",
-    "Arab and Persian (Shirazi) settlers",
-    "Zheng He",
-    "Vasco da Gama"
-   ],
-   "summary_as_taught": "On the Zanj or Swahili Coast, Bantu-speaking Africans who migrated from the interior built maritime city-states — at least 37 substantial trading towns by the late medieval period, many quite wealthy, though never consolidated into a single political entity. Independent sultanates sharing the Swahili language and Islam reached their zenith between the 11th and 15th centuries, trading gold, ivory and other goods across the Indian Ocean for pottery, silks and glassware; Kilwa's outpost at Sofala linked the coast to gold-rich Great Zimbabwe. The textbook notes that inhabitants of Zanj were for centuries shipped as slaves by Arab traders around the Indian Ocean. The arrival of the Chinese admiral Zheng He's great fleets is called perhaps one of the most spectacular sights of the medieval coast, while Portuguese attempts to control Indian Ocean trade after Vasco da Gama's 1497-98 voyage brought decline.",
-   "quote": {
-    "text": "The prominent settlements on the Zanj coast included Shungwaya (Bur Gao), as well as Malindi, Gedi, and Mombasa. By the late medieval period, the area included at least 37 substantial Swahili trading towns, many of them quite wealthy.",
-    "translation_en": "The prominent settlements on the Zanj coast included Shungwaya (Bur Gao), as well as Malindi, Gedi, and Mombasa. By the late medieval period, the area included at least 37 substantial Swahili trading towns, many of them quite wealthy.",
-    "locator": "p. 139"
-   },
-   "themes": [
-    "exploration"
-   ],
-   "emphasis": 3,
-   "framing_notes": "Africa is shown as a full participant in Indian Ocean commerce reaching as far as China, with Swahili culture presented as a fusion of African, Arab and Indian Ocean peoples rather than a periphery. Unusually for the unit's celebratory tone, the Arab slave trade in Zanj people and slave revolts in Iraq are mentioned plainly. Zheng He's diplomatic fleets (and the giraffe sent to the Chinese emperor) are a set piece; the Portuguese appear as the agents of decline, foreshadowing the next unit on Africa and the outside world.",
-   "source": {
-    "title": "History Student Textbook Grade 11 — Early Modern World (end), Peoples and States of Africa to 1500, and Africa and the Outside World 1500-1880s (Units 4-6) (pp. 120-157)",
-    "publisher": "Ministry of Education, Ethiopia",
-    "year": 2023,
-    "grade": "11",
-    "url": "https://elearn.moe.gov.et/storage/2023%20Text%20books/G11-History-STB-2023-web.pdf",
-    "kind": "official-textbook"
-   },
-   "status": "verified"
-  },
-  {
-   "id": "et-great-zimbabwe",
-   "country": "ET",
-   "subject": "world-history",
-   "title": {
-    "en": "Great Zimbabwe: A Stone-Built Inland Empire (c. 900–1500)",
-    "local": "Great Zimbabwe: A Stone-Built Inland Empire (c. 900–1500)"
-   },
-   "date": {
-    "start": 900,
-    "end": 1500,
-    "precision": "century",
-    "display": "c. 900–1500"
-   },
-   "location": [
-    "South-central Africa, present-day Zimbabwe"
-   ],
-   "actors": [
-    "Shona people",
-    "Bantu-speaking peoples"
-   ],
-   "summary_as_taught": "Archaeological excavations in South-central Africa revealed looming stone-built walls, large palaces and cone-shaped towers — the capital of an advanced inland empire built by Bantu-speaking peoples, apparently the Shona, who settled the region between 900 and 1500 A.D. and brought iron, mining methods and improved farming. By about 1300 the capital had tapped nearby gold and built profitable commercial links with coastal cities such as Sofala and Kilwa; beads from India and porcelain from China show Great Zimbabwe was part of a trade network across the Indian Ocean. By about 1500 the civilization was in decline, attributed to overpopulation that over-exploited the environment, civil war and declining trade — but its stone ruins remain to this day as evidence of its former importance.",
-   "quote": {
-    "text": "Archaeological excavations in what is today South-central Africa revealed looming stone built walls, large palaces, and cone-shaped towers that were once part of a powerful and prosperous capital of an advanced inland empire.",
-    "translation_en": "Archaeological excavations in what is today South-central Africa revealed looming stone built walls, large palaces, and cone-shaped towers that were once part of a powerful and prosperous capital of an advanced inland empire.",
-    "locator": "p. 142"
-   },
-   "themes": [
-    "builders",
-    "golden-age"
-   ],
-   "emphasis": 4,
-   "framing_notes": "The unit's showcase of indigenous African achievement in the south: the lesson leads with the physical grandeur of the ruins ('advanced inland empire'), and the following unit calls the stone enclosures 'a memorial to this vibrant early Shona state'. Decline is explained by internal factors (environment, civil war, trade), not conquest — the Portuguese arrive only afterwards, 'pushing inland to find the region's source of gold'. The colonial-era controversy over who built Great Zimbabwe is not mentioned; African authorship is simply stated as fact.",
-   "source": {
-    "title": "History Student Textbook Grade 11 — Early Modern World (end), Peoples and States of Africa to 1500, and Africa and the Outside World 1500-1880s (Units 4-6) (pp. 120-157)",
-    "publisher": "Ministry of Education, Ethiopia",
-    "year": 2023,
-    "grade": "11",
-    "url": "https://elearn.moe.gov.et/storage/2023%20Text%20books/G11-History-STB-2023-web.pdf",
-    "kind": "official-textbook"
-   },
-   "status": "verified"
-  },
-  {
-   "id": "et-dark-continent-myth-refuted",
-   "country": "ET",
-   "subject": "world-history",
-   "title": {
-    "en": "Refuting the 'Dark Continent' Fabrication — Africa as Cradle of Man and Civilization",
-    "local": "Refuting the 'Dark Continent' Fabrication — Africa as Cradle of Man and Civilization"
-   },
-   "date": {
-    "start": 1875,
-    "end": 1900,
-    "precision": "era",
-    "display": "Late 19th century (colonial-era narrative, refuted by the unit)"
-   },
-   "location": [
-    "Africa"
-   ],
-   "actors": [
-    "European colonizers",
-    "African peoples, kingdoms and empires"
-   ],
-   "summary_as_taught": "The unit opens and closes with a direct argument: when European colonizers came to Africa in the last quarter of the 19th century, they fabricated a completely wrong approach to the continent and its people — a 'dark continent without history'. Against such notions, the unit marshals its evidence: Mamluk Egypt, Kush-Meroe and Aksum in north-east Africa, Ghana, Mali, Songhai and Kanem-Bornu in West Africa, Benin, Great Zimbabwe, the Swahili coast and the Hausa city-states. It concludes that the European narrative 'was proved to be sheer fabrication' — Africa is rather the cradle of man and hosted many centers of culture and civilization that enormously contributed to world civilization.",
-   "quote": {
-    "text": "When the European colonizers came to Africa in the last quart er of the 1 9th century, they fabricated a completely wrong approach to the continent of Africa and its people-dark continent without history.",
-    "translation_en": "When the European colonizers came to Africa in the last quarter of the 19th century, they fabricated a completely wrong approach to the continent of Africa and its people — dark continent without history.",
-    "locator": "p. 146"
-   },
-   "themes": [
-    "critical-eye"
-   ],
-   "emphasis": 4,
-   "framing_notes": "The moral frame of the whole unit, stated in its strongest language ('fabricated', 'sheer fabrication') in the unit summary. Every kingdom taught becomes evidence in a single argument restoring Africa's place in world history. Notably, the roll-call of African centers of civilization includes the kingdom of Aksum — quietly placing Ethiopia's own ancient state within the continent-wide story even though Aksum is taught in a separate unit. Descriptive of European historiography's failure rather than of colonial violence, which is left to the following unit.",
-   "source": {
-    "title": "History Student Textbook Grade 11 — Early Modern World (end), Peoples and States of Africa to 1500, and Africa and the Outside World 1500-1880s (Units 4-6) (pp. 120-157)",
-    "publisher": "Ministry of Education, Ethiopia",
-    "year": 2023,
-    "grade": "11",
-    "url": "https://elearn.moe.gov.et/storage/2023%20Text%20books/G11-History-STB-2023-web.pdf",
-    "kind": "official-textbook"
-   },
-   "status": "verified"
-  }
- ]
+  "_note": "From History Student Textbook Grade 11 (Ministry of Education, Ethiopia, 2023), Units 4-6 (pp. 120-157); drafted by deepseek/deepseek-v4-flash, audited.",
+  "events": [
+    {
+      "id": "et-scientific-revolution-enlightenment",
+      "country": "ET",
+      "subject": "world-history",
+      "title": {
+        "en": "The Scientific Revolution and the Enlightenment",
+        "local": "The Scientific Revolution and the Enlightenment"
+      },
+      "date": {
+        "start": 1500,
+        "end": 1750,
+        "precision": "era",
+        "display": "c. 1500 – mid-1700s"
+      },
+      "location": [
+        "Europe",
+        "France",
+        "England",
+        "Italy"
+      ],
+      "actors": [
+        "Nicholas Copernicus",
+        "Galileo Galilei",
+        "Isaac Newton",
+        "John Locke",
+        "Voltaire",
+        "Montesquieu",
+        "the philosophes"
+      ],
+      "summary_as_taught": "The Scientific Revolution (roughly 1500-1700) was a new way of thinking about the natural world based on careful observation, experimentation and scientific reasoning. Copernicus formulated the heliocentric theory but his work was banned by the Catholic Church; Galileo's telescope showed the Earth was not the center of all motion, for which he was tried in Rome in 1633 and confined to his home; Newton later discovered the law of universal gravitation. These breakthroughs spurred the Enlightenment, or Age of Reason, centered in France, whose philosophes built their beliefs on reason, nature, happiness, progress and liberty. The textbook credits their ideas — Locke's natural rights, Montesquieu's separation of powers, Voltaire's freedom of thought — with shaping the U.S. and French rights documents and changing the political landscape of numerous societies.",
+      "quote": {
+        "text": "In 1633, Galileo stood before the court in Rome. At his trial, he was found guilty and was confined to his home.",
+        "translation_en": "In 1633, Galileo stood before the court in Rome. At his trial, he was found guilty and was confined to his home.",
+        "locator": "p. 121"
+      },
+      "themes": [
+        "knowledge-quest"
+      ],
+      "emphasis": 3,
+      "framing_notes": "Closes the world-history unit before the book turns to Africa. The clash between the new science and church authority is stressed (Copernicus banned, Galileo tried), but told matter-of-factly, without indignation. European thinkers are presented as universal milestones of human thought; a table maps each philosophe's idea to its impact on U.S. and French constitutional documents, and students are invited to read more about 'the brilliant works of the philosophers'. No Ethiopian or African connection is drawn.",
+      "source": {
+        "title": "History Student Textbook Grade 11 — Early Modern World (end), Peoples and States of Africa to 1500, and Africa and the Outside World 1500-1880s (Units 4-6) (pp. 120-157)",
+        "publisher": "Ministry of Education, Ethiopia",
+        "year": 2023,
+        "grade": "11",
+        "url": "https://elearn.moe.gov.et/storage/2023%20Text%20books/G11-History-STB-2023-web.pdf",
+        "kind": "official-textbook"
+      },
+      "status": "verified",
+      "alignment": {
+        "global_key": "enlightenment"
+      }
+    },
+    {
+      "id": "et-mamluk-egypt",
+      "country": "ET",
+      "subject": "world-history",
+      "title": {
+        "en": "Mamluk Egypt (1250–1517)",
+        "local": "Mamluk Egypt (1250–1517)"
+      },
+      "date": {
+        "start": 1250,
+        "end": 1517,
+        "precision": "year",
+        "display": "1250–1517"
+      },
+      "location": [
+        "Egypt",
+        "Nubia (present-day Sudan)"
+      ],
+      "actors": [
+        "Mamluks",
+        "al-Malik al-Salih",
+        "King Louis IX of France",
+        "Ottoman Turks"
+      ],
+      "summary_as_taught": "The Mamluks — an Arabic word meaning 'owned' or 'slave' — were originally Turkish slaves trained as soldiers who rose to high army and government posts before seizing control of Egypt in 1250. Their repeated victories over the Crusaders (capturing King Louis IX of France) and the Mongols gave them prestige and acceptance as champions of Islam, even though they were themselves outsiders. Mamluk rule brought economic prosperity through the Trans-Saharan and Spice trades, and architecture, craftsmanship and scholarship flourished; in 1275 they controlled Nubia and converted its people to Islam. Their actual rule ended when the Ottoman Turks took Egypt in 1516-17.",
+      "quote": {
+        "text": "Mamluke is an Arabic word meaning “owned” or “slave”. The Mamluks were trained as soldiers and rose to high army and government posts before they revolted and seized control of Egypt.",
+        "translation_en": "Mamluke is an Arabic word meaning \"owned\" or \"slave\". The Mamluks were trained as soldiers and rose to high army and government posts before they revolted and seized control of Egypt.",
+        "locator": "p. 129"
+      },
+      "themes": [
+        "golden-age"
+      ],
+      "emphasis": 3,
+      "framing_notes": "Opens the Africa unit's tour of 'centers of culture and civilization'. The lesson stresses how slave soldiers became champions of Islam against Crusaders and Mongols, and dwells on prosperity — architecture, craftsmanship, scholarship, even polo. The slave origin of the rulers is stated as a definition, without moral commentary; the Mamluk conversion of Nubia to Islam is likewise reported neutrally. Egypt is claimed for African history rather than treated as Middle Eastern.",
+      "source": {
+        "title": "History Student Textbook Grade 11 — Early Modern World (end), Peoples and States of Africa to 1500, and Africa and the Outside World 1500-1880s (Units 4-6) (pp. 120-157)",
+        "publisher": "Ministry of Education, Ethiopia",
+        "year": 2023,
+        "grade": "11",
+        "url": "https://elearn.moe.gov.et/storage/2023%20Text%20books/G11-History-STB-2023-web.pdf",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "et-empire-of-mali",
+      "country": "ET",
+      "subject": "world-history",
+      "title": {
+        "en": "The Empire of Mali and Mansa Musa's Pilgrimage",
+        "local": "The Empire of Mali and Mansa Musa's Pilgrimage"
+      },
+      "date": {
+        "start": 1235,
+        "end": 1550,
+        "precision": "year",
+        "display": "c. 1235–1550"
+      },
+      "location": [
+        "Western Sudan (West Africa), over much of present-day Mali and Mauritania",
+        "Mecca"
+      ],
+      "actors": [
+        "Sundiata",
+        "Mansa Musa",
+        "griots (West African storytellers)"
+      ],
+      "summary_as_taught": "Much of what is known about the rise of Mali comes from West African griots, who passed down its history through song. After Ghana's collapse, Sundiata — the sole surviving son after a bitter defeat — crushed his enemies by 1235, won control of the gold trade routes, and founded the empire. Mali reached its height under Mansa Musa (r. 1312-1337), a devout Muslim whose 1324 pilgrimage to Mecca displayed the wealth and greatness of Mali to the rest of the world, distributing gold generously to the poor and establishing magnificent mosques in West Africa. After his death, weak kings, internal power struggle and attacks by the Berbers, Mossi, Tuareg and Songhai brought decline; Mali's kings held only nominal power until 1550.",
+      "quote": {
+        "text": "In 1324, Mansa Musa made a pilgrimage to Mecca on which he displayed the wealth and greatness of Mali to the rest of the world. Escorted by thousands of people, he carried huge amount of gold, which he generously distributed to the poor.",
+        "translation_en": "In 1324, Mansa Musa made a pilgrimage to Mecca on which he displayed the wealth and greatness of Mali to the rest of the world. Escorted by thousands of people, he carried huge amount of gold, which he generously distributed to the poor.",
+        "locator": "p. 133"
+      },
+      "themes": [
+        "golden-age",
+        "generosity"
+      ],
+      "emphasis": 3,
+      "framing_notes": "One of a chain of West African empires (Ghana, Mali, Songhai, Kanem-Bornu, Hausa) the unit presents as proof that 'Africa was one of the places in the ancient world where culture and civilization bloomed'. Oral tradition (the griots) is treated as a legitimate historical source. Mansa Musa's pilgrimage is the emotional centerpiece — wealth, piety and generosity shown to the world — supporting the unit's larger argument against the colonial image of an Africa without history. Students are asked to 'appreciate the leadership qualities of the kings of Mali'.",
+      "source": {
+        "title": "History Student Textbook Grade 11 — Early Modern World (end), Peoples and States of Africa to 1500, and Africa and the Outside World 1500-1880s (Units 4-6) (pp. 120-157)",
+        "publisher": "Ministry of Education, Ethiopia",
+        "year": 2023,
+        "grade": "11",
+        "url": "https://elearn.moe.gov.et/storage/2023%20Text%20books/G11-History-STB-2023-web.pdf",
+        "kind": "official-textbook"
+      },
+      "status": "verified",
+      "alignment": {
+        "global_key": "mansa-musa-hajj"
+      }
+    },
+    {
+      "id": "et-swahili-coast",
+      "country": "ET",
+      "subject": "world-history",
+      "title": {
+        "en": "The Swahili Coast City-States (11th–15th centuries)",
+        "local": "The Swahili Coast City-States (11th–15th centuries)"
+      },
+      "date": {
+        "start": 1000,
+        "end": 1500,
+        "precision": "century",
+        "display": "11th–15th centuries"
+      },
+      "location": [
+        "East African coast from Somalia to Mozambique",
+        "Kilwa",
+        "Mombasa",
+        "Malindi"
+      ],
+      "actors": [
+        "Swahili (Bantu-speaking) people",
+        "Arab and Persian (Shirazi) settlers",
+        "Zheng He",
+        "Vasco da Gama"
+      ],
+      "summary_as_taught": "On the Zanj or Swahili Coast, Bantu-speaking Africans who migrated from the interior built maritime city-states — at least 37 substantial trading towns by the late medieval period, many quite wealthy, though never consolidated into a single political entity. Independent sultanates sharing the Swahili language and Islam reached their zenith between the 11th and 15th centuries, trading gold, ivory and other goods across the Indian Ocean for pottery, silks and glassware; Kilwa's outpost at Sofala linked the coast to gold-rich Great Zimbabwe. The textbook notes that inhabitants of Zanj were for centuries shipped as slaves by Arab traders around the Indian Ocean. The arrival of the Chinese admiral Zheng He's great fleets is called perhaps one of the most spectacular sights of the medieval coast, while Portuguese attempts to control Indian Ocean trade after Vasco da Gama's 1497-98 voyage brought decline.",
+      "quote": {
+        "text": "The prominent settlements on the Zanj coast included Shungwaya (Bur Gao), as well as Malindi, Gedi, and Mombasa. By the late medieval period, the area included at least 37 substantial Swahili trading towns, many of them quite wealthy.",
+        "translation_en": "The prominent settlements on the Zanj coast included Shungwaya (Bur Gao), as well as Malindi, Gedi, and Mombasa. By the late medieval period, the area included at least 37 substantial Swahili trading towns, many of them quite wealthy.",
+        "locator": "p. 139"
+      },
+      "themes": [
+        "exploration"
+      ],
+      "emphasis": 3,
+      "framing_notes": "Africa is shown as a full participant in Indian Ocean commerce reaching as far as China, with Swahili culture presented as a fusion of African, Arab and Indian Ocean peoples rather than a periphery. Unusually for the unit's celebratory tone, the Arab slave trade in Zanj people and slave revolts in Iraq are mentioned plainly. Zheng He's diplomatic fleets (and the giraffe sent to the Chinese emperor) are a set piece; the Portuguese appear as the agents of decline, foreshadowing the next unit on Africa and the outside world.",
+      "source": {
+        "title": "History Student Textbook Grade 11 — Early Modern World (end), Peoples and States of Africa to 1500, and Africa and the Outside World 1500-1880s (Units 4-6) (pp. 120-157)",
+        "publisher": "Ministry of Education, Ethiopia",
+        "year": 2023,
+        "grade": "11",
+        "url": "https://elearn.moe.gov.et/storage/2023%20Text%20books/G11-History-STB-2023-web.pdf",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "et-great-zimbabwe",
+      "country": "ET",
+      "subject": "world-history",
+      "title": {
+        "en": "Great Zimbabwe: A Stone-Built Inland Empire (c. 900–1500)",
+        "local": "Great Zimbabwe: A Stone-Built Inland Empire (c. 900–1500)"
+      },
+      "date": {
+        "start": 900,
+        "end": 1500,
+        "precision": "century",
+        "display": "c. 900–1500"
+      },
+      "location": [
+        "South-central Africa, present-day Zimbabwe"
+      ],
+      "actors": [
+        "Shona people",
+        "Bantu-speaking peoples"
+      ],
+      "summary_as_taught": "Archaeological excavations in South-central Africa revealed looming stone-built walls, large palaces and cone-shaped towers — the capital of an advanced inland empire built by Bantu-speaking peoples, apparently the Shona, who settled the region between 900 and 1500 A.D. and brought iron, mining methods and improved farming. By about 1300 the capital had tapped nearby gold and built profitable commercial links with coastal cities such as Sofala and Kilwa; beads from India and porcelain from China show Great Zimbabwe was part of a trade network across the Indian Ocean. By about 1500 the civilization was in decline, attributed to overpopulation that over-exploited the environment, civil war and declining trade — but its stone ruins remain to this day as evidence of its former importance.",
+      "quote": {
+        "text": "Archaeological excavations in what is today South-central Africa revealed looming stone built walls, large palaces, and cone-shaped towers that were once part of a powerful and prosperous capital of an advanced inland empire.",
+        "translation_en": "Archaeological excavations in what is today South-central Africa revealed looming stone built walls, large palaces, and cone-shaped towers that were once part of a powerful and prosperous capital of an advanced inland empire.",
+        "locator": "p. 142"
+      },
+      "themes": [
+        "builders",
+        "golden-age"
+      ],
+      "emphasis": 4,
+      "framing_notes": "The unit's showcase of indigenous African achievement in the south: the lesson leads with the physical grandeur of the ruins ('advanced inland empire'), and the following unit calls the stone enclosures 'a memorial to this vibrant early Shona state'. Decline is explained by internal factors (environment, civil war, trade), not conquest — the Portuguese arrive only afterwards, 'pushing inland to find the region's source of gold'. The colonial-era controversy over who built Great Zimbabwe is not mentioned; African authorship is simply stated as fact.",
+      "source": {
+        "title": "History Student Textbook Grade 11 — Early Modern World (end), Peoples and States of Africa to 1500, and Africa and the Outside World 1500-1880s (Units 4-6) (pp. 120-157)",
+        "publisher": "Ministry of Education, Ethiopia",
+        "year": 2023,
+        "grade": "11",
+        "url": "https://elearn.moe.gov.et/storage/2023%20Text%20books/G11-History-STB-2023-web.pdf",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "et-dark-continent-myth-refuted",
+      "country": "ET",
+      "subject": "world-history",
+      "title": {
+        "en": "Refuting the 'Dark Continent' Fabrication — Africa as Cradle of Man and Civilization",
+        "local": "Refuting the 'Dark Continent' Fabrication — Africa as Cradle of Man and Civilization"
+      },
+      "date": {
+        "start": 1875,
+        "end": 1900,
+        "precision": "era",
+        "display": "Late 19th century (colonial-era narrative, refuted by the unit)"
+      },
+      "location": [
+        "Africa"
+      ],
+      "actors": [
+        "European colonizers",
+        "African peoples, kingdoms and empires"
+      ],
+      "summary_as_taught": "The unit opens and closes with a direct argument: when European colonizers came to Africa in the last quarter of the 19th century, they fabricated a completely wrong approach to the continent and its people — a 'dark continent without history'. Against such notions, the unit marshals its evidence: Mamluk Egypt, Kush-Meroe and Aksum in north-east Africa, Ghana, Mali, Songhai and Kanem-Bornu in West Africa, Benin, Great Zimbabwe, the Swahili coast and the Hausa city-states. It concludes that the European narrative 'was proved to be sheer fabrication' — Africa is rather the cradle of man and hosted many centers of culture and civilization that enormously contributed to world civilization.",
+      "quote": {
+        "text": "When the European colonizers came to Africa in the last quart er of the 1 9th century, they fabricated a completely wrong approach to the continent of Africa and its people-dark continent without history.",
+        "translation_en": "When the European colonizers came to Africa in the last quarter of the 19th century, they fabricated a completely wrong approach to the continent of Africa and its people — dark continent without history.",
+        "locator": "p. 146"
+      },
+      "themes": [
+        "critical-eye"
+      ],
+      "emphasis": 4,
+      "framing_notes": "The moral frame of the whole unit, stated in its strongest language ('fabricated', 'sheer fabrication') in the unit summary. Every kingdom taught becomes evidence in a single argument restoring Africa's place in world history. Notably, the roll-call of African centers of civilization includes the kingdom of Aksum — quietly placing Ethiopia's own ancient state within the continent-wide story even though Aksum is taught in a separate unit. Descriptive of European historiography's failure rather than of colonial violence, which is left to the following unit.",
+      "source": {
+        "title": "History Student Textbook Grade 11 — Early Modern World (end), Peoples and States of Africa to 1500, and Africa and the Outside World 1500-1880s (Units 4-6) (pp. 120-157)",
+        "publisher": "Ministry of Education, Ethiopia",
+        "year": 2023,
+        "grade": "11",
+        "url": "https://elearn.moe.gov.et/storage/2023%20Text%20books/G11-History-STB-2023-web.pdf",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    }
+  ]
 }

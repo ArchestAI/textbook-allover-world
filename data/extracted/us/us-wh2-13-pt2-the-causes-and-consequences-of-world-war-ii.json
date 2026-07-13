@@ -1,0 +1,378 @@
+{
+  "_note": "World History Volume 2, Chapter 13 Part 2 (The Causes and Consequences of World War II), US jurisdiction. Merged from deepseek (CN jurisdiction) and haiku (US jurisdiction) dual drafts — see CONSOLIDATION-LEDGER for the diff. Covers Pearl Harbor, the war's Mediterranean/Eastern/Pacific/South Asian theaters, the Holocaust, and the US, Axis, and occupied home fronts.",
+  "events": [
+    {
+      "id": "us-pearl-harbor-attack-1941",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "The Attack on Pearl Harbor, December 7, 1941"
+      },
+      "date": {
+        "start": 1941,
+        "precision": "day",
+        "display": "December 7, 1941"
+      },
+      "location": [
+        "Pearl Harbor",
+        "Hawaii",
+        "Philippines",
+        "Guam",
+        "Wake Island"
+      ],
+      "actors": [
+        "Japanese task force",
+        "U.S. Pacific Fleet",
+        "U.S. Congress"
+      ],
+      "summary_as_taught": "Early on December 7, 1941, a Japanese task force evaded detection and devastated the US fleet at Pearl Harbor, sinking or damaging eight battleships and roughly 300 aircraft, killing more than two thousand and wounding over a thousand, with near-simultaneous strikes on the Philippines, Guam, and Wake Island. Congress declared war on Japan the next day, and within days Germany and Italy declared war on the United States in turn, bringing the country into the European war as well as the Pacific one — China, the textbook notes, joined the Allies at this same moment but fought only in Asia.",
+      "quote": {
+        "text": "The following day, Congress voted unanimously to declare war on Japan. A few days later, following Germany’s and Italy’s declarations of war against the United States, the country entered the war in Europe as well on the side of the Allies.",
+        "locator": "p. 537-553 (Ch. 13.2, opening)"
+      },
+      "themes": [],
+      "emphasis": 5,
+      "framing_notes": "This unit's text opens mid-sentence, continuing directly from Ch. 13 Part 1's cutoff (the codebreaking warnings before the attack); the attack's specific casualty and damage figures live only in this unit's text, not Part 1's, so the quote and the fuller narrative are placed here.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax)",
+        "url": "https://openstax.org/details/books/world-history-volume-2"
+      },
+      "status": "verified",
+      "alignment": {
+        "global_key": "wwii",
+        "wikidata": "Q362"
+      }
+    },
+    {
+      "id": "us-mediterranean-north-africa-iran-1940-1943",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "The Mediterranean, North Africa, and the Allied Occupation of Iran, 1940–1943"
+      },
+      "date": {
+        "start": 1940,
+        "end": 1943,
+        "precision": "year",
+        "display": "1940–1943"
+      },
+      "location": [
+        "North Africa",
+        "Greece",
+        "Iran",
+        "Italy"
+      ],
+      "actors": [
+        "Erwin Rommel",
+        "Winston Churchill",
+        "Reza Shah",
+        "Mohammad Reza Pahlavi",
+        "Benito Mussolini"
+      ],
+      "summary_as_taught": "Mussolini's failed 1940 grabs at British Somaliland and Greece forced Hitler to divert Rommel's Afrika Korps to North Africa and delay Barbarossa to secure his southern flank; Churchill's insistence on an indirect North African strategy (over US General Marshall's preference for a direct European front) brought the Allies into Algeria, Morocco, and Tunisia by November 1942, saving Egypt and the Suez Canal and prompting the January 1943 Casablanca conference. The chapter treats the war's Middle Eastern oil politics as its own front: fearing Reza Shah's Iran would tilt toward Germany, British and Soviet forces jointly invaded in August 1941, crushing Iranian resistance within days, forcing Reza Shah to abdicate in favor of his son Mohammad Reza Pahlavi, and turning occupied Iran into a supply corridor for American aid to the Soviet Union until 1946. By late 1943, Mussolini's own defeats — in North Africa, Sicily, and under Allied bombing of Rome — led Italy's own Fascist Council to depose and arrest him; Germany rescued him to head a puppet 'Republic of Salò,' but Italian partisans executed him in April 1945, and the Allies met Stalin for the first time at the Tehran conference the same season, hosted in newly occupied Iran.",
+      "quote": {
+        "text": "Taking no chances, British and Soviet forces then invaded Iran in August 1941. Iranian resistence collapsed in a couple of days, and Reza Shah was forced to abdicate in favor of his son Mohammad Reza Pahlavi.",
+        "locator": "p. 537-553 (Ch. 13.2, \"Europe and Africa\")"
+      },
+      "themes": [
+        "power-hunger"
+      ],
+      "emphasis": 4,
+      "framing_notes": "The 1941 Allied invasion and forced abdication of Reza Shah is taught here purely through the strategic logic of the occupying powers (denying Germany access, securing a supply corridor) with no Iranian voice or perspective included. Iran's own textbook (see ir-tarikh3-rezashah-jang-jahani-dovom, covering Reza Shah's 1925–1941 rule) was checked for a matching 1941-invasion event in this pass but none was found extracted yet — worth a future cross-reference once that content lands; the source's own typo ('resistence') is reproduced verbatim per the quote-verbatim rule.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax)",
+        "url": "https://openstax.org/details/books/world-history-volume-2"
+      },
+      "status": "verified",
+      "alignment": {
+        "also": [
+          "wwii"
+        ]
+      }
+    },
+    {
+      "id": "us-battle-of-stalingrad-1942-1943",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "The Battle of Stalingrad, 1942–1943"
+      },
+      "date": {
+        "start": 1942,
+        "end": 1943,
+        "precision": "month",
+        "display": "July 1942 – January 1943"
+      },
+      "location": [
+        "Stalingrad",
+        "Soviet Union"
+      ],
+      "actors": [
+        "Friedrich Paulus",
+        "Joseph Stalin",
+        "German Sixth Army",
+        "Soviet Red Army"
+      ],
+      "summary_as_taught": "Chasing the Baku oil fields that could free Germany from dependence on Romanian and Soviet supplies, Hitler drove for Stalingrad in the summer of 1942; Stalin's Order No. 227 forbade any Soviet retreat ('Not one step backwards!'), and the two armies fought building by building for more than two months before a November 1942 Soviet counterattack encircled the German Sixth Army. Resupplied only by an inadequate airlift, Field Marshal Friedrich Paulus surrendered on January 31, 1943 in direct defiance of Hitler's orders, and the Soviets took nearly 100,000 prisoners; with total casualties near two million including many civilians, the textbook names this Hitler's first clear defeat and the turning point of the entire European war, after which Germany fought only defensively.",
+      "quote": {
+        "text": "The Battle of Stalingrad stopped the German advance into the Soviet Union. It was the first clear defeat for Hitler’s Germany and the turning point of the war in Europe, setting the Nazis on a defensive course for the remainder of the war.",
+        "locator": "p. 537-553 (Ch. 13.2, \"Europe and Africa\")"
+      },
+      "themes": [
+        "endurance"
+      ],
+      "emphasis": 5,
+      "framing_notes": "Kept endurance alone rather than the drafts' additional heroism/sacrifice tags — the passage's center is attrition, encirclement, and strategic reversal rather than an individually honored death or hero figure, and 'not one step backwards' reads as forced discipline under threat of execution for desertion, not the vocabulary's voluntary-sacrifice sense. Ledger candidate: this is the corpus's fullest single account yet of a specific Eastern Front battle; gather it with ET, GR, TR, and US-hist-27's own Eastern Front/Stalingrad mentions for a possible stalingrad/eastern-front key.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax)",
+        "url": "https://openstax.org/details/books/world-history-volume-2"
+      },
+      "status": "verified",
+      "alignment": {
+        "global_key": "wwii",
+        "wikidata": "Q362"
+      }
+    },
+    {
+      "id": "us-holocaust-einsatzgruppen-final-solution-1941-1945",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "The Holocaust: Einsatzgruppen, the Final Solution, and the Death Camps, 1941–1945"
+      },
+      "date": {
+        "start": 1941,
+        "end": 1945,
+        "precision": "year",
+        "display": "1941–1945"
+      },
+      "location": [
+        "Poland",
+        "Auschwitz",
+        "Warsaw",
+        "Soviet Union"
+      ],
+      "actors": [
+        "Otto Ohlendorf",
+        "Adolf Eichmann",
+        "Heinrich Himmler",
+        "Irena Sendler",
+        "Oskar Schindler"
+      ],
+      "summary_as_taught": "Goebbels's propaganda machine spent years conditioning Germans to see Jews as a threat before the 1939 invasion of Poland delivered the Nazis their largest target population; mobile Einsatzgruppen killing squads followed the German advance, and the textbook lets a convicted Einsatzgruppen commander, Otto Ohlendorf, describe the machinery of mass shooting in his own words at the Nuremberg trials. Ghettoization (Warsaw alone held 441,000 people) gave way after the January 1942 Wannsee Conference to the industrialized 'Final Solution': Auschwitz-Birkenau alone received 1.3 million people, 1.1 million of whom died there, mostly by gas; the genocide killed more than six million Jews and at least three million Roma, gay people, communists, socialists, and Jehovah's Witnesses. The chapter closes not on despair alone but on named acts of resistance and rescue — the crushed 1943 Warsaw ghetto uprising, and rescuers Irena Sendler, Oskar Schindler, a Greek mayor who refused to surrender his island's Jews, and a Bulgarian official who blocked a deportation order.",
+      "quote": {
+        "text": "The instructions were that in the Russian operational areas of the Einsatzgruppen the Jews, as well as the Soviet political commissars, were to be liquidated.",
+        "locator": "p. 537-553 (Ch. 13.2, \"The Holocaust\", Nuremberg Trial Proceedings excerpt)"
+      },
+      "themes": [
+        "never-again"
+      ],
+      "emphasis": 5,
+      "framing_notes": "Giving a convicted perpetrator's own courtroom testimony this much unmediated space, in a dry question-and-answer transcript format, is a deliberately unsettling choice — the horror is conveyed through the killer's calm procedural language rather than narrator commentary. Ledger candidate: alignment.wikidata Q2763 is already independently used by Mexico (mx-nazi-holocaust) and Greece (gr-holocaust-greek-jews-thessaloniki); with this book's Ch. 13 Part 1 event (us-nazi-persecution-jews-1933-1939) also using it, three lanes and two US-book chapters now converge on the same wikidata anchor — a strong case for registering a holocaust event key.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax)",
+        "url": "https://openstax.org/details/books/world-history-volume-2"
+      },
+      "status": "verified",
+      "alignment": {
+        "also": [
+          "wwii"
+        ],
+        "wikidata": "Q2763",
+        "global_key": "holocaust"
+      }
+    },
+    {
+      "id": "us-pacific-china-india-theaters-1941-1945",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "The Pacific, China, and South Asia at War, 1941–1945"
+      },
+      "date": {
+        "start": 1941,
+        "end": 1945,
+        "precision": "year",
+        "display": "1941–1945"
+      },
+      "location": [
+        "Philippines",
+        "Midway",
+        "Guadalcanal",
+        "China",
+        "India",
+        "Burma"
+      ],
+      "actors": [
+        "Douglas MacArthur",
+        "Chiang Kai-shek",
+        "Mohandas Gandhi",
+        "Subhas Chandra Bose"
+      ],
+      "summary_as_taught": "After US and Filipino forces surrendered the Philippines in April 1942, the sixty-mile Bataan Death March killed a quarter of some eighty thousand prisoners; June 1942's Battle of Midway then broke Japanese naval momentum for good, and a costly six-month island-hopping campaign through jungle terrain like Guadalcanal ground down Japan's overextended, resource-starved 'Greater East Asia Co-Prosperity Sphere,' which the textbook notes had begun exploiting the very colonies it claimed to liberate. China, having lost roughly 500,000 of its own troops fighting Japan since 1937 (against ten million Chinese dead overall), reclaimed all occupied territory by war's end and, the book says, 'emerged as a significant country in world affairs.' In India, Britain's failure to reward wartime loyalty with real autonomy fed both Gandhi's 1942 'Quit India' movement — whose leaders Britain jailed for the war's duration — and Subhas Chandra Bose's rival choice to raise a Japanese-backed Indian National Army against Britain, while a 1943 Bengal famine, worsened by wartime food diversion to Europe, killed hundreds of thousands and further fueled the independence cause.",
+      "quote": {
+        "text": "The resulting sixty-mile forced march to an internment camp led to the deaths of more than a quarter of the estimated eighty thousand Allied prisoners and became known as the Bataan Death March.",
+        "locator": "p. 537-553 (Ch. 13.2, \"East Asia and the Pacific\")"
+      },
+      "themes": [
+        "endurance",
+        "justice-cry"
+      ],
+      "emphasis": 5,
+      "framing_notes": "The textbook explicitly notes Japan's 'liberation' rhetoric in Asia was a replacement of one colonial master with another, not real independence — a rare moment of naming the gap between Japanese propaganda and Japanese practice. India's Quit India movement is also taught, independently and in greater depth, by India's own textbook (in-quit-india, global_key national-liberation) — this US telling gives it one sentence inside a broader Asian-theater survey, where India's own book gives it a dedicated event on 'a leaderless mass rebellion.' This event folds together several named subsections (East Asia and the Pacific; South and Southeast Asia) to fit within the unit's event cap; China's civil-war rivalry with Mao's Communists, audited separately in Ch. 12 Part 3 (us-china-civil-war-long-march-1920s-1930s), continues in the background of this same period but is not repeated here.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax)",
+        "url": "https://openstax.org/details/books/world-history-volume-2"
+      },
+      "status": "verified",
+      "alignment": {
+        "also": [
+          "wwii"
+        ]
+      }
+    },
+    {
+      "id": "us-total-war-home-fronts-1939-1945",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "Total War and the Home Fronts, 1939–1945"
+      },
+      "date": {
+        "start": 1939,
+        "end": 1945,
+        "precision": "year",
+        "display": "1939–1945"
+      },
+      "location": [
+        "Europe",
+        "United States",
+        "Soviet Union",
+        "Japan"
+      ],
+      "actors": [
+        "Josip Broz Tito",
+        "Vidkun Quisling",
+        "Civilian populations"
+      ],
+      "summary_as_taught": "The textbook defines total war as erasing the line between battlefield and home front: partisan resistance across occupied Europe drew brutal reprisals (Hitler's 'Night and Fog Decree,' the massacre of 2,700 Serbian civilians at Kragujevac) even as it tied down large occupying forces, like Tito's 650,000-strong Yugoslav resistance; rationing, forced labor (up to twelve million laborers deported to Germany), and famine (a quarter-million dead in occupied Greece alone) became universal wartime experiences on both Allied and Axis sides. Strategic bombing blurred civilian and military targets on every side — the February 1945 firebombing of Dresden by over a thousand British and US bombers killed more than 25,000 people, and 60,000 more died in Britain's own Blitz — while economies everywhere converted to full war production; in the United States alone unemployment fell from 15 percent to 1 percent as seventeen million new civilian jobs opened, with the country supplying half the world's war production and Lend-Lease aid reaching forty Allied nations.",
+      "quote": {
+        "text": "Total war, fought using all available resources with no restrictions on weapons or their targets, took the conflict to millions. The occupation of territory and the resulting resistance movements meant that homes, farms, and factories became minor battlefields.",
+        "locator": "p. 537-553 (Ch. 13.3, \"Life on the Home Fronts\")"
+      },
+      "themes": [
+        "common-life",
+        "endurance"
+      ],
+      "themes_proposed": [
+        "total-mobilization"
+      ],
+      "emphasis": 4,
+      "framing_notes": "The textbook treats Allied strategic bombing (Dresden) with the same unflinching casualty specificity it gives Axis atrocities against civilians, rather than softening its own side's conduct — Dresden and the Blitz are presented back to back as the same phenomenon of total war, not morally distinguished.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax)",
+        "url": "https://openstax.org/details/books/world-history-volume-2"
+      },
+      "status": "verified",
+      "alignment": {
+        "also": [
+          "wwii"
+        ]
+      }
+    },
+    {
+      "id": "us-japanese-american-internment-1942-1946",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "Japanese American Internment, 1942–1946"
+      },
+      "date": {
+        "start": 1942,
+        "end": 1946,
+        "precision": "year",
+        "display": "1942–1946"
+      },
+      "location": [
+        "United States",
+        "West Coast"
+      ],
+      "actors": [
+        "Franklin D. Roosevelt",
+        "Fred Korematsu",
+        "War Relocation Authority",
+        "U.S. Supreme Court"
+      ],
+      "summary_as_taught": "Pearl Harbor unleashed, in the textbook's words, 'a cascade of racist assumptions about the Japanese'; Executive Order 9066 (February 1942) let military commanders forcibly relocate tens of thousands of Japanese and Japanese American families, most of them US citizens, to ten camps where families were separated and homes and businesses were lost for good. The Supreme Court upheld the order in 1944, but decades later, in the early 1980s, federal courts overturned wartime convictions — including that of Fred Korematsu, arrested in 1942 for defying the order and vindicated forty years later — and in 1988 the government formally apologized and paid $20,000 in reparations to each survivor.",
+      "quote": {
+        "text": "I’ll never forget my government treating me like this. And I really hope that this will never happen to anybody else because of the way they look, if they look like the enemy of our country.",
+        "locator": "p. 537-553 (Ch. 13.3, \"Life on the Home Fronts\")"
+      },
+      "themes": [
+        "justice-cry",
+        "never-again"
+      ],
+      "emphasis": 4,
+      "framing_notes": "Also taught in the US national-history book as us-japanese-american-internment (Ch. 27 Part 1, \"Fighting the Good Fight in World War II\"); per the corpus's separate-books rule this is a distinct event, but the two tellings converge on the same closing move — letting Korematsu speak in his own words rather than narrating the injustice in the textbook's own voice — worth comparing directly once both are cross-linked.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax)",
+        "url": "https://openstax.org/details/books/world-history-volume-2"
+      },
+      "status": "verified",
+      "alignment": {
+        "global_key": "wwii",
+        "wikidata": "Q362"
+      }
+    },
+    {
+      "id": "us-women-mobilized-comfort-women-1939-1945",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "Women Mobilized for War — and the Comfort Women, 1939–1945"
+      },
+      "date": {
+        "start": 1939,
+        "end": 1945,
+        "precision": "year",
+        "display": "1939–1945"
+      },
+      "location": [
+        "Soviet Union",
+        "United States",
+        "Germany",
+        "Japan",
+        "Korea",
+        "China"
+      ],
+      "actors": [
+        "Lyudmila Pavlichenko",
+        "Night Witches",
+        "Rosie the Riveter",
+        "Korean and Chinese \"comfort women\"",
+        "Fred Korematsu"
+      ],
+      "summary_as_taught": "Women's wartime mobilization varied by regime: Nazi Germany initially resisted recruiting women before need overrode ideology, the Soviet Union reached 55 percent of its workforce and fielded 800,000 women in combat roles (sniper Lyudmila Pavlichenko credited with 309 kills; the all-female 'Night Witches' bomber unit), and six and a half million American women entered the labor force behind the 'Rosie the Riveter' image, alongside natalist reward schemes in both the USSR and Japan. The textbook does not soften the war's darkest chapter for women: the Japanese military's system of forced prostitution victimized perhaps 400,000 women, mostly Korean and Chinese, as 'comfort women,' a term the book places in quotation marks throughout — and it extends the story into the present, noting Japanese courts' repeated rejection of survivors' claims, a 2021 Seoul court ruling in their favor that Japan rejected, and Japanese textbooks' own continued silence on both the comfort women and forced Okinawan civilian suicides.",
+      "quote": {
+        "text": "Korean and Chinese women were the first to suffer, but the system spread wherever Japanese troops were, victimizing perhaps as many as 400,000 women from China, Korea, and elsewhere in the Greater East Asia Co-Prosperity Sphere.",
+        "locator": "p. 537-553 (Ch. 13.3, \"Women Mobilized for War\")"
+      },
+      "themes": [
+        "women-rising",
+        "justice-cry"
+      ],
+      "emphasis": 5,
+      "framing_notes": "Also taught, on the mobilization side only, in the US national-history book's us-rosie-the-riveter (Ch. 27 Part 1); this world-history telling is considerably broader, placing the American story inside a global comparison and adding the comfort-women history the national-history chapter does not cover at all. Notably self-critical of Japan specifically (not the US) for continued denial — the textbook names a sitting-adjacent former prime minister, Shinzo Abe, as still disputing survivors' accounts, and states plainly that Japanese state-approved textbooks 'largely ignore' the comfort women and downplay Okinawan forced suicides, a direct textbook-on-textbook critique unusual in this corpus.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax)",
+        "url": "https://openstax.org/details/books/world-history-volume-2"
+      },
+      "status": "verified",
+      "alignment": {
+        "also": [
+          "wwii"
+        ]
+      }
+    }
+  ]
+}

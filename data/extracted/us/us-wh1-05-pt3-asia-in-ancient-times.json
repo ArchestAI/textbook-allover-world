@@ -1,0 +1,155 @@
+{
+ "_note": "Tier-3 audit: single-jurisdiction (US-only) promotion — CN cross-draft pending deepseek recharge (unit flagged, no deepseek draft ran). Two quotes trimmed to the rubric's 2-sentence/350-character ceiling (Himiko: 381 chars/2 sentences to 188/1; Trung sisters: 568 chars/4 sentences to 176/2) — both were mechanically verbatim and would have passed the validator's 600-char gate, but exceeded the audit rubric. Locators corrected to page estimates proportional to each quote's position in the 185-200 printed range (the source .txt carries no inline page markers; the draft's 'p. 227-228' for the Trung sisters was impossible against this chapter's own page header and has been replaced). See CONSOLIDATION-LEDGER.md.",
+ "events": [
+  {
+   "id": "us-silla-unification-korea",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "Three Kingdoms of Korea and Silla's Unification under Queen Seondeok",
+    "local": ""
+   },
+   "date": {
+    "start": 313,
+    "end": 676,
+    "precision": "year",
+    "display": "313–676 CE (Three Kingdoms period; Silla unification 668–676)"
+   },
+   "location": [
+    "Korean Peninsula",
+    "Goguryeo",
+    "Baekje",
+    "Silla",
+    "Gyeongju"
+   ],
+   "actors": [
+    "Queen Seondeok",
+    "King Gwanggaeto",
+    "Goguryeo",
+    "Baekje",
+    "Silla",
+    "Tang dynasty"
+   ],
+   "summary_as_taught": "As Chinese power receded in the fourth century, Korea entered the Three Kingdoms period (313–668 CE), dominated by Goguryeo, Baekje, and Silla, each borrowing Chinese writing, bureaucratic models, and Buddhism while adapting them to build its own state. Goguryeo expanded furthest first, but it was Silla, the smallest of the three, that ultimately unified the peninsula — not through military strength but through the diplomacy of Queen Seondeok, who by the 640s had turned Goguryeo's hostility toward Tang China into a Silla-Tang alliance, her kingdom's ships ferrying Chinese armies to conquest. Once Baekje and Goguryeo fell, Seondeok's successors turned on their Tang allies and expelled them by 676, founding a unified Silla that endured to 892. Her reign also opened an unusual run of female rule in Silla — two more queens followed her — during which Korean artisans developed the distinctive green-glazed celadon ceramic that later became a hallmark export.",
+   "quote": {
+    "text": "By the 640s, the skillful diplomacy of Queen Seondeok of Silla (Figure 5.13) had leveraged the hostility between Goguryeo and the Chinese into the means for a Silla alliance with the Tang.",
+    "locator": "p. 189"
+   },
+   "themes": [
+    "women-rising"
+   ],
+   "themes_proposed": [
+    "strategic-diplomacy"
+   ],
+   "emphasis": 5,
+   "framing_notes": "Credits Seondeok's diplomacy, not conquest, as the hinge of Korean unification, and treats her opening a period of queenly rule as remarkable rather than incidental — the chapter names her two royal successors by title. Frames Korean adoption of Chinese models throughout as active borrowing for local ends ('copied models from China to wield power') rather than passive absorption.",
+   "source": {
+    "title": "World History Volume 1 (OpenStax) (pp. 185-200)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2023,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-1",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-yamato-queen-himiko",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "Yamato Era Japan and Queen Himiko's Dual Governance",
+    "local": ""
+   },
+   "date": {
+    "start": 220,
+    "end": 300,
+    "precision": "era",
+    "display": "c. 220–300 CE (Yamato era; Himiko's reign early third century)"
+   },
+   "location": [
+    "Japan",
+    "Yamato",
+    "Kyushu",
+    "Honshu"
+   ],
+   "actors": [
+    "Queen Himiko",
+    "Himiko's brother",
+    "Cao Wei (Han/Wei envoys)",
+    "Amaterasu (sun goddess)"
+   ],
+   "summary_as_taught": "Chinese envoy records — the only written source, since Japan itself had no script yet — describe a system of dual governance in the states that would become the Yamato era: power shared between a female ruler wielding spiritual authority and a male relative who handled administration. Queen Himiko, ruling in the early third century, staked her legitimacy on divination, elaborate burials, and sacred ritual rather than military command, and was recognized by the Chinese emperor as an ally with a golden seal in exchange for tribute. The chapter connects this female spiritual authority to older Jōmon-era goddess figurines and traces it forward into the Yamato period's veneration of Amaterasu, the sun goddess who became ancestor of the imperial line, and later to Empress Suiko, who used Buddhist piety to preserve women's political role into the seventh century.",
+   "quote": {
+    "text": "Among the notable rulers was Queen Himiko, who ruled in the early third century and, in return for paying tribute to the Chinese emperor, was recognized as an ally and given a golden seal.",
+    "locator": "p. 193"
+   },
+   "themes": [
+    "women-rising",
+    "looking-inward"
+   ],
+   "themes_proposed": [
+    "spiritual-authority"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Frames early Japanese women's power as resting on ritual and divination rather than bureaucracy or arms — mirrors and sorcery, not armies, are named as the tools of female rule — and reads Himiko's tribute to China as diplomatic recognition rather than submission, since the seal legitimized her among rival Japanese states. Draws an explicit line of continuity from Jōmon goddess figurines through Himiko to the later Amaterasu cult and Empress Suiko, presenting female spiritual authority as a durable thread in early Japanese religion rather than an isolated case.",
+   "source": {
+    "title": "World History Volume 1 (OpenStax) (pp. 185-200)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2023,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-1",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-trung-sisters-rebellion",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "Trung Trac and Trung Nhi: Vietnamese Sisters' Rebellion Against Han Rule",
+    "local": ""
+   },
+   "date": {
+    "start": 40,
+    "end": 43,
+    "precision": "year",
+    "display": "40–43 CE"
+   },
+   "location": [
+    "Vietnam",
+    "Red River delta"
+   ],
+   "actors": [
+    "Trung Trac",
+    "Trung Nhi",
+    "Han dynasty",
+    "Vietnamese generals"
+   ],
+   "summary_as_taught": "In 40 CE, two daughters of a Vietnamese general, Trung Trac and Trung Nhi, rose against Han rule of the Red River delta, rallying resistance from southern China to central Vietnam. The chapter is candid that the revolt failed — it was 'briefly victorious' before being 'squashed' — but insists the military outcome was not the point: images of the sisters riding elephants into battle became, and remain, a symbol of Vietnamese national identity, invoked against Chinese domination and, centuries later, against French colonial rule, and more recently used to argue for women's role in politics and the military.",
+   "quote": {
+    "text": "The uprising launched by these women rallied native resistance from southern China to central Vietnam (Figure 5.19). Briefly victorious, the Trung sisters' rebellion was eventually squashed.",
+    "locator": "p. 200"
+   },
+   "themes": [
+    "women-rising",
+    "liberation"
+   ],
+   "themes_proposed": [
+    "national-heroine-myth"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Explicitly values symbolic and cultural memory over the military record — the chapter states outright that the sisters' brief victory was crushed, then spends more space on the durability of their legend than on the defeat itself, calling their figure a touchstone against 'the Chinese and, much later, the French.' This is a case where the US textbook and the country whose history it is teaching may not diverge much in emphasis, since Vietnam's own commemorations similarly center the Trung sisters' symbolic legacy over the uprising's short military life; no Vietnamese-lane data exists yet in this corpus to confirm directly.",
+   "source": {
+    "title": "World History Volume 1 (OpenStax) (pp. 185-200)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2023,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-1",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  }
+ ]
+}

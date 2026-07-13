@@ -1,0 +1,238 @@
+{
+ "_note": "Tier-3 audit of a gap-drafted (deepseek-only) extraction. Quotes repaired: 3 of 5 draft quotes either exceeded the 3-sentence/350-char rubric cap or stitched non-adjacent sentences across a paragraph break — swapped for shorter, single-span verbatim quotes. Added a verbatim quote (the Shahnameh line) to the one event the draft left quote-less. Themes corrected: dropped 'inner-war' from Chaldiran (an inter-state war, not a civil war — mistagged), dropped 'reform' from the founding event (this is dynastic founding, not institutional remaking), left the coercive-conversion event's themes empty rather than force a vocabulary key onto it (proposed 'forced-conversion'), and split 'builders'/'art-soul' cleanly across the Isfahan-building event and the miniature-painting event instead of stacking both on one. IR-lane divergence-watch added for the founding, Chaldiran, and the Shi'ism-conversion events (grepped data/extracted/ir); TR-lane divergence-watch added for Chaldiran (grepped data/extracted/tr) — this matches global-events.json's own chaldiran-1514 note (Turkey teaches unification secured, Iran teaches a defeat examined critically) and confirms it from the third-party US telling.",
+ "events": [
+  {
+   "id": "us-ismail-founding-safavid-empire-1501",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "Shah Ismail's founding of the Safavid Empire and declaration of Shi'ism"
+   },
+   "date": {
+    "start": 1499,
+    "end": 1501,
+    "precision": "year",
+    "display": "1499-1501"
+   },
+   "location": [
+    "Tabriz",
+    "Iran",
+    "Azerbaijan",
+    "Caucasus"
+   ],
+   "actors": [
+    "Shah Ismail I",
+    "Qizilbash warriors",
+    "Safavid order",
+    "Shirvanshahs",
+    "Ottoman forces"
+   ],
+   "summary_as_taught": "After being sheltered by allies in exile, the twelve-year-old Ismail emerged in 1499 claiming to be the Mahdi and began rallying Qizilbash troops. He led a military campaign to victory, and in July 1501 entered the Shirvanshah capital of Tabriz and declared himself shah of all Iran. Although Ismail governed only Azerbaijan at first, he quickly established the eastern borders of modern Iran by 1511 and declared Twelver Shi'ism to be Iran's state religion.",
+   "quote": {
+    "text": "After being sheltered by allies, the twelve-year-old Ismail emerged from exile in 1499 claiming to be the Mahdi or messiah and began rallying the Qizilbash troops who had fought for his father and brother. They embarked on a military campaign, winning victory after victory until, in July 1501, Ismail entered the Shirvanshah capital of Tabriz and declared himself shah, or emperor, of all Iran.",
+    "locator": "p. 140"
+   },
+   "themes": [
+    "state-building"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The textbook teaches Ismail's founding as a transformative moment establishing a new Islamic empire, built on a claim to messianic and semidivine ancestry the text calls fictionalized. Divergence-watch: Iran's own Tarikh 2 textbook teaches this same founding as an act of unification and liberation — Ismail ending the Aq Qoyunlu-era disorder and achieving \"Iran's political and geographic unity\" (ir-safavid-establishment, themes: unification + liberation) — a homeland-restoring frame this US chapter does not use; this book instead centers a young claimant's rapid, almost improbable military rise.",
+   "source": {
+    "title": "World History, Volume 2: from 1400 (OpenStax) (Ch. 4 Pt. 3, pp. 138-154)",
+    "publisher": "OpenStax / Rice University",
+    "year": 2022,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-2",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-battle-chaldiran-1514-ottoman-safavid",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "Battle of Chaldiran: Ottoman-Safavid conflict and Ismail's defeat"
+   },
+   "date": {
+    "start": 1514,
+    "precision": "year",
+    "display": "1514"
+   },
+   "location": [
+    "Chaldiran",
+    "Tabriz",
+    "Ottoman-Safavid border"
+   ],
+   "actors": [
+    "Shah Ismail I",
+    "Selim I (Ottoman Sultan)",
+    "Qizilbash forces",
+    "Ottoman military"
+   ],
+   "summary_as_taught": "In response to Ismail's territorial advances into Ottoman lands and his recruitment of Shi'ite Muslims in Anatolia, Ottoman Sultan Selim I invaded Iranian Azerbaijan and laid waste to Tabriz in 1514. The loss of his capital to the enemy — and to a Sunni Muslim at that — was a huge blow to Shah Ismail's standing among his own armies, made all the worse because he had declared himself invincible on the strength of a fictionalized, semidivine ancestry. Ismail died a decade later, after which rival Qizilbash factions spent ten years fighting for dominance over his child heir.",
+   "quote": {
+    "text": "The loss of his capital Tabriz to the enemy—and to a Sunni Muslim at that—was a huge blow to Shah Ismail's standing among his own armies, made worse by the fact that he had declared himself invincible based on his fictionalized semidivine ancestry.",
+    "locator": "p. 141"
+   },
+   "themes": [
+    "defeat-reckoning"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The textbook teaches this as a turning point that exposed the limits of Ismail's authority, tying the military defeat directly to the collapse of his semidivine claim. Divergence-watch: this is the same battle Turkey's own Tarih 10 textbook teaches as a triumph — \"unification secured,\" Eastern Anatolia joining the empire and \"peace returning to Anatolia\" (tr-caldiran-savasi, theme: unification) — and Iran's own Tarikh 2 textbook teaches as a defeat, setting two contrasting eyewitness accounts (a skeptical Venetian traveler against a heroic Persian court chronicle) side by side for students to weigh (ir-chaldiran-battle, themes: defeat-reckoning + critical-eye). This third-party US telling lands closer to Iran's frame — a defeat that broke a claim to invincibility — without Iran's own critical-eye apparatus of comparing sources.",
+   "source": {
+    "title": "World History, Volume 2: from 1400 (OpenStax) (Ch. 4 Pt. 3, pp. 138-154)",
+    "publisher": "OpenStax / Rice University",
+    "year": 2022,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-2",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "chaldiran-1514"
+   }
+  },
+  {
+   "id": "us-safavid-shiism-state-religion-conversion",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "Safavid conversion to Shi'ism as state religion through coercion"
+   },
+   "date": {
+    "start": 1501,
+    "end": 1550,
+    "precision": "year",
+    "display": "Early 16th century"
+   },
+   "location": [
+    "Iran",
+    "Azerbaijan",
+    "Safavid Empire"
+   ],
+   "actors": [
+    "Shah Ismail I",
+    "Sunni Muslims",
+    "Shia scholars",
+    "Population of Iran"
+   ],
+   "summary_as_taught": "When Ismail crowned himself Shah in 1501, most of Iran's population was Sunni; declaring Twelver Shi'ism the state religion, he hoped to unify his Iranian subjects around an identity that set them apart from the Ottomans and Uzbeks. Historians generally agree the Safavids used coercion and force to carry this out: Sunni clerics and theologians were given the choice of conversion or exile, and Sunnis who resisted but remained in Iran faced death. Ismail brought in Shia scholars from Lebanon and Syria, built schools and shrines with state funds, and invited persecuted Shi'ites elsewhere to resettle in Iran under his protection.",
+   "quote": {
+    "text": "Sunni clerics and theologians were given the choice of conversion or exile. Sunnis who resisted conversion but remained in Iran faced death.",
+    "locator": "p. 147"
+   },
+   "themes": [],
+   "themes_proposed": [
+    "forced-conversion"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The textbook is explicit and unsoftened about coercion here — clerics exiled, resisters killed — attributing this consensus to historians rather than presenting it as settled textbook fact on its own authority. Divergence-watch: Iran's own Tarikh 2 textbook teaches this same declaration as an act of unification — drawing Shia communities into service of the new state and setting Iran apart from its Sunni neighbors (ir-safavid-establishment, themes: unification + liberation) — without foregrounding the coercion this US book states plainly. Two tellings of the identical policy, opposite emphasis: nation-building in Iran's own account, coercion in this one.",
+   "source": {
+    "title": "World History, Volume 2: from 1400 (OpenStax) (Ch. 4 Pt. 3, pp. 138-154)",
+    "publisher": "OpenStax / Rice University",
+    "year": 2022,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-2",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-abbas-isfahan-safavid-peak",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "Abbas I's reign and Isfahan: the height of Safavid power and culture"
+   },
+   "date": {
+    "start": 1588,
+    "end": 1629,
+    "precision": "year",
+    "display": "1588-1629"
+   },
+   "location": [
+    "Isfahan",
+    "Iran",
+    "Safavid Empire",
+    "Caspian Sea"
+   ],
+   "actors": [
+    "Shah Abbas I",
+    "Qizilbash factions",
+    "Ottoman Empire",
+    "Uzbek forces",
+    "Armenian Christians",
+    "Artisans and merchants"
+   ],
+   "summary_as_taught": "By the time Abbas I became shah in 1588, Iran was in chaos. He signed a peace treaty in 1590 ceding territory to the Ottomans, then focused on taming the Qizilbash and building an enslaved soldier corps of his own, modeled on the Ottoman Janissaries. With stability restored, Abbas moved his capital to Isfahan in 1598, building a showpiece city centered on the Naqsh-e Jahan (\"Exemplar of the World\") Square, and deliberately resettled Armenians, Jews, and other Caucasian peoples there — many of them displaced by his own war against the Ottomans.",
+   "quote": {
+    "text": "The city was built as a showpiece, with administrative buildings and public markets opening on the enormous Naqsh-e Jahan (\"Exemplar of the world\") Square.",
+    "locator": "p. 144"
+   },
+   "themes": [
+    "builders",
+    "state-building"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The textbook teaches Abbas as the ruler who restored Safavid power after near-collapse and built a new capital city as its monument — a masterpiece of Persian Islamic urban design still standing as a symbol of Iranian nationhood. It also notes, without dwelling on it, that many of the Caucasian peoples Abbas settled in his new capital had been displaced by his own wars — the city's cosmopolitan population and its wartime cause sit side by side unremarked.",
+   "source": {
+    "title": "World History, Volume 2: from 1400 (OpenStax) (Ch. 4 Pt. 3, pp. 138-154)",
+    "publisher": "OpenStax / Rice University",
+    "year": 2022,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-2",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-safavid-persian-art-miniature-illuminated-manuscripts",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "Safavid patronage of Persian art and illuminated manuscript painting"
+   },
+   "date": {
+    "start": 1500,
+    "end": 1650,
+    "precision": "century",
+    "display": "16th-17th centuries"
+   },
+   "location": [
+    "Tabriz",
+    "Herat",
+    "Isfahan",
+    "Safavid Empire",
+    "Iran"
+   ],
+   "actors": [
+    "Shah Tahmasp",
+    "Shah Abbas I",
+    "Persian artists",
+    "Ferdowsi",
+    "Miniaturists"
+   ],
+   "summary_as_taught": "During the Safavid era, Persian miniature painting reached its highest point. Shah Tahmasp established a royal painting workshop where masters worked with luxury materials like gold leaf and lapis lazuli, and their most famous achievement was an illustrated version of the Shahnameh — Iran's national epic, written by the poet Ferdowsi in the tenth century. Safavid miniature painting remains one of the most prized examples of visual art, and some of its ceramic artists were skilled and confident enough to fake a Chinese workshop stamp on their own porcelain to raise its price.",
+   "quote": {
+    "text": "One of the most famous achievements of Tahmasp's workshop was an illustrated version of the Shahnameh, the national epic of Iran written by the poet Ferdowsi in the tenth century. Safavid miniature painting remains one of the most prized examples of visual art.",
+    "locator": "p. 151"
+   },
+   "themes": [
+    "art-soul",
+    "word-power"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The textbook emphasizes that Safavid art was a central expression of Persian culture and identity, not mere decoration, anchoring this claim in the Shahnameh — the same epic Iran's own literature curriculum teaches as its foundational national poem. The chapter's own aside about counterfeit Chinese porcelain stamps is a rare wry touch, framing Safavid artisans as confident enough in their own skill to trade on a rival's reputation.",
+   "source": {
+    "title": "World History, Volume 2: from 1400 (OpenStax) (Ch. 4 Pt. 3, pp. 138-154)",
+    "publisher": "OpenStax / Rice University",
+    "year": 2022,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-2",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  }
+ ]
+}

@@ -1,0 +1,194 @@
+{
+ "_note": "Tier-3 audit: single-jurisdiction (US-only) promotion — CN cross-draft pending deepseek recharge (unit flagged, no deepseek draft ran). Restored one section-weighted passage the single draft omitted entirely: steppe women's horsemanship/archery and the folk origin of Mulan, a full paragraph with its own women-rising content the draft's three events never touched. Left out the 'China's New Silk Road' modern Belt-and-Road callout box as a separate event (folded into the Xiongnu event's framing instead) — it is a present-day epilogue, not a narrative moment of ancient history, and the chapter itself frames it as a discussion prompt rather than a taught event. Locators corrected to page estimates proportional to each quote's position in the 180-184 printed range. See CONSOLIDATION-LEDGER.md.",
+ "events": [
+  {
+   "id": "us-xiongnu-confederation",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "Rise of the Xiongnu Confederation and Silk Roads Control",
+    "local": ""
+   },
+   "date": {
+    "start": -209,
+    "precision": "year",
+    "display": "209 BCE (Modun's rise)"
+   },
+   "location": [
+    "Mongolia",
+    "Inner Asian Steppe"
+   ],
+   "actors": [
+    "Modun",
+    "Xiongnu khans",
+    "Xiongnu confederation"
+   ],
+   "summary_as_taught": "The Xiongnu became the dominant power of the Inner Asian Steppe from the third to first century BCE after forcing their rivals the Yuezhi to migrate west. Under leaders such as Modun, who seized power in 209 BCE, mounted Xiongnu armies commanded the Silk Roads, the trade routes carrying goods between China, central Asia, India, and the Middle East, and khans distributed raid prizes — silk, lacquerware, war captives — to loyal supporters in exchange for titles signifying spiritual and military supremacy. The chapter notes that although Chinese scribes labeled the Xiongnu and related peoples 'Hu' or 'barbarians,' the ethnic lines between steppe nomads and their agricultural neighbors were porous, and nomadic groups readily absorbed technologies and ideas from the civilizations they raided and traded with. A modern epilogue closes the section: China's 2013 Belt and Road Initiative is presented as a self-conscious 'New Silk Road,' with the chapter noting both its stated aims (integrating central Asia, securing Middle East oil) and the criticism it has drawn abroad over debt and human rights.",
+   "quote": {
+    "text": "Campaigns led by conquerors from the steppes—such as Modun, who came to power in 209 BCE—thus marked a turning point in the relationship between the Inner Asian Steppe, the rest of China, and the developing Silk Roads as arteries of exchange across the ancient world.",
+    "locator": "p. 183"
+   },
+   "themes": [
+    "exploration"
+   ],
+   "themes_proposed": [
+    "nomadic-confederation"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Frames the Xiongnu as commercial and political agents controlling a trade network, not merely raiders — the chapter explicitly pushes back on the Chinese-sourced 'barbarian' label by stressing porous ethnic lines and mutual technological borrowing. The chapter closes this section with a 'Past Meets the Present' box connecting the ancient Silk Roads directly to China's 21st-century Belt and Road Initiative, including Western, Indian, and Japanese criticism of it and the 2019 Kazakhstan protests over Uyghur treatment — an unusually direct bridge from ancient economic history to a live contemporary controversy.",
+   "alignment": {
+    "global_key": "silk-road"
+   },
+   "source": {
+    "title": "World History Volume 1 (OpenStax) (pp. 180-184)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2023,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-1",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-steppe-women-mulan-basis",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "Steppe Women Warriors and the Historical Basis of the Mulan Legend",
+    "local": ""
+   },
+   "date": {
+    "start": -300,
+    "end": 600,
+    "precision": "era",
+    "display": "steppe Iron Age through the emergence of the Mulan folktale (6th c. CE)"
+   },
+   "location": [
+    "Inner Asian Steppe"
+   ],
+   "actors": [
+    "Xiongnu women",
+    "Xianbei women",
+    "Turkic peoples"
+   ],
+   "summary_as_taught": "Compared with most ancient societies, the chapter teaches, steppe societies were unusually egalitarian: clan life muted the role and status differences between men and women that were sharper in Chinese cities and farming settlements. Recent archaeology of Xiongnu, Xianbei, and Turkic female skeletons shows evidence of horseback riding and archery skill, which the chapter identifies as the likely historical seed of the Mulan legend — folktales about a woman warrior that began circulating in Chinese society by the sixth century CE.",
+   "quote": {
+    "text": "Recent archaeological discoveries of female skeletons from the Xiongnu, Xianbei, and Turkic peoples of the steppes show evidence that women engaged in horseback riding and combat skills such as archery.",
+    "locator": "p. 183"
+   },
+   "themes": [
+    "women-rising"
+   ],
+   "themes_proposed": [
+    "steppe-gender-egalitarianism"
+   ],
+   "emphasis": 3,
+   "framing_notes": "Auditor-added: a self-contained paragraph with its own quotable claim and a named cultural legacy (Mulan) that the single draft's three events never surfaced, likely lost to event-count budget rather than to any selection bias — it carries no China- or US-sensitive content. The chapter draws a direct line from physical archaeological evidence to a specific, still-current story, which is unusual space to give a folklore-origins claim in a world-history textbook.",
+   "source": {
+    "title": "World History Volume 1 (OpenStax) (pp. 180-184)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2023,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-1",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-han-xiongnu-tribute",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "Han-Xiongnu Relations: Tribute, Trade, and Military Diplomacy",
+    "local": ""
+   },
+   "date": {
+    "start": -200,
+    "end": -50,
+    "precision": "century",
+    "display": "c. 200–50 BCE"
+   },
+   "location": [
+    "China",
+    "Mongolia",
+    "Silk Roads"
+   ],
+   "actors": [
+    "Han emperors",
+    "Xiongnu khans",
+    "Han generals",
+    "Southern Xiongnu",
+    "Northern Xiongnu"
+   ],
+   "summary_as_taught": "Relations between the Han dynasty and the Xiongnu shifted constantly between trading partnership and open war. Access to Chinese goods normally required the Xiongnu to accept tributary status and Chinese brides in exchange, but at other times the Xiongnu were militarily strong enough to force the opposite arrangement, extracting silk, rice, and cash from the Han as appeasement. Han military expeditions eventually gained control of the Silk Roads' eastern terminus, and internal Xiongnu civil war over succession pushed the weaker Southern Xiongnu into Han tributary status, sending princes as hostages to be educated at the Han capital. Over time hundreds of thousands of Xiongnu settled and assimilated within Han borders, and after the Han's collapse, Xiongnu-descended chiefs went on to found their own dynasties in northern China while still claiming legitimacy through ties to Han culture.",
+   "quote": {
+    "text": "At several points in their history, the Xiongnu were strong enough militarily to force the Chinese to adopt a policy of appeasement, exacting huge sums of silk, rice, and cash for peace.",
+    "locator": "p. 183"
+   },
+   "themes": [],
+   "themes_proposed": [
+    "diplomatic-exchange"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Refuses a simple conquest narrative in either direction — the chapter's own words 'complicated' and 'fluid' describe a relationship of mutual leverage, explicitly noting that tribute nominally owed by the Xiongnu sometimes ran the other way, functioning as a Chinese bribe for peace. Frames Chinese officials defecting to marry into Xiongnu families, and Xiongnu chiefs later claiming Han-style legitimacy, as ordinary cultural traffic rather than betrayal or appropriation.",
+   "source": {
+    "title": "World History Volume 1 (OpenStax) (pp. 180-184)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2023,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-1",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-xianbei-northern-wei",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "Xianbei and the Northern Wei Dynasty: Sinicization and Rebellion",
+    "local": ""
+   },
+   "date": {
+    "start": 386,
+    "end": 534,
+    "precision": "year",
+    "display": "386–534 CE"
+   },
+   "location": [
+    "China",
+    "Northern China",
+    "Manchuria",
+    "Luoyang"
+   ],
+   "actors": [
+    "Xianbei peoples",
+    "Tuoba clan",
+    "Xiaowen",
+    "Xianbei soldiers"
+   ],
+   "summary_as_taught": "After the Han's collapse, the Xianbei, a nomadic people originally from southern Manchuria, seized territory in northern China; a branch of them, the Tuoba clan, founded the Northern Wei dynasty (386–534 CE) and, under Emperor Xiaowen in the late fifth century, pursued deliberate Sinicization — arranging marriages between elite Xianbei families and educated Chinese, adopting Chinese court ritual and bureaucracy. The chapter frames this reform as its own undoing: the opulence of the sinicized capital alienated the Xianbei soldiers still holding the frontier garrisons, who rebelled in 524 CE, plunging the dynasty into civil war and the sack of Luoyang, even as the Xianbei themselves remained a major force in East Asian affairs into the Sui and Tang eras.",
+   "quote": {
+    "text": "Drawing on the wealth of Chinese farmers, a branch of the Xianbei known as the Tuoba clan founded the Northern Wei dynasty (386–534 CE).",
+    "locator": "p. 184"
+   },
+   "themes": [
+    "reform"
+   ],
+   "themes_proposed": [
+    "elite-soldier-alienation"
+   ],
+   "emphasis": 3,
+   "framing_notes": "Told as a cautionary arc rather than a triumph: cultural transformation bought court prestige at the price of the frontier garrisons' loyalty, and the same reform that remade the Xianbei elite as Chinese-style rulers is what tore the dynasty apart. The chapter treats gender and kinship (arranged intermarriage) explicitly as an instrument of statecraft rather than a private matter.",
+   "source": {
+    "title": "World History Volume 1 (OpenStax) (pp. 180-184)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2023,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-1",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  }
+ ]
+}

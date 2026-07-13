@@ -1,0 +1,224 @@
+{
+  "_note": "Tier-3 audit: single-jurisdiction (US-only) promotion — CN cross-draft pending deepseek recharge. Draft was haiku-primary (gap-draft agent, no extractor field, unflagged). Restored two section-weighted omissions the draft dropped entirely — 'Arabia on the Eve of Islam' (the Byzantine-Sasanian War backdrop) and 'The Religious Tradition of Islam' (Five Pillars/Hajj/Abrahamic-faiths framing) — together over half the section's text. Repaired one non-verbatim stitched quote (Muhammad's-revelation event skipped a sentence without an ellipsis marker) and one over-length/3-sentence quote (Constitution of Medina) by swapping to clean, fully verbatim excerpts from the same passages. Tagged constitution-of-medina and conquest-of-mecca-630 as registered global keys (both were only carrying the broader rise-of-islam key). Removed one imported-vocabulary term ('tawhid') never used by this textbook. Locators are proportional estimates against the printed 449-464 range; the source .txt carries no inline page markers. See CONSOLIDATION-LEDGER.md.",
+  "events": [
+    {
+      "id": "us-wh1-11-arabia-eve-of-islam",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "Arabia on the Eve of Islam: A Tapestry Beside Two Exhausted Empires"
+      },
+      "date": {
+        "start": 500,
+        "end": 628,
+        "precision": "era",
+        "display": "5th–7th centuries CE (Byzantine-Sasanian War 602–628 CE)"
+      },
+      "location": ["Arabian Peninsula", "Byzantine Empire", "Sasanian Persia", "Yemen (Himyar)", "Syria", "Iraq"],
+      "actors": ["Bedouin tribes", "Himyarite rulers", "Ghassanids", "Lakhmids", "Byzantine emperor Heraclius", "Sasanian king Khosrow II", "Byzantine emperor Phocas"],
+      "summary_as_taught": "The chapter opens its account of Arabia by rejecting the outsider's assumption that the peninsula was an empty 'backwater': alongside migratory, sometimes raiding Bedouin tribes, it describes a kingdom in Himyar whose rulers converted to Judaism, Christian monasteries near Mount Sinai, and the Byzantine- and Persian-aligned Arab buffer states of the Ghassanids and Lakhmids. Its real narrative engine, though, is the catastrophic 602–628 war between the Byzantine and Sasanian Persian empires — what historians call 'the last great war of antiquity' — which devastated both sides, emptied their treasuries, and left their southern border unwatched. The chapter draws the causal line explicitly: while the two great powers exhausted themselves and even alienated their own Arab allies, the tribes of western Arabia were, in those same years, being united for the first time in history under a man named Muhammad.",
+      "quote": {
+        "text": "‘The ruler can hardly afford to pay his troops,’ he said, ‘much less give money to such dogs as these.’",
+        "translation_en": "",
+        "locator": "p. 452 (quoting the Byzantine chronicler Theophanes)"
+      },
+      "themes": [],
+      "themes_proposed": ["exhausted-empires"],
+      "emphasis": 3,
+      "framing_notes": "Frames pre-Islamic Arabia geopolitically rather than morally — a 'tapestry of unique cultures' worth taking seriously on its own terms — in contrast to Iran's textbook, which paints the same period as the age of jahiliyyah, a darkened 'before' defined by tribal violence and the degradation of women, evidenced through the Qur'an and Nahj al-Balagha (see ir-jahiliyyah-society). The Theophanes anecdote — a eunuch driving away Arab guards as 'such dogs as these' — personalizes imperial neglect as a proximate trigger for Arab alienation from Byzantium, a granular detail absent from the insider tellings, which open their Islam narratives directly with Mecca and the Quraysh rather than with Byzantine-Sasanian imperial politics.",
+      "source": {
+        "title": "World History Volume 1 (OpenStax) (pp. 449-464)",
+        "publisher": "OpenStax, Rice University",
+        "year": 2023,
+        "grade": "college",
+        "url": "https://openstax.org/details/books/world-history-volume-1",
+        "kind": "commercial-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-wh1-11-muhammads-revelation",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "Muhammad's First Revelation and Early Preaching in Mecca"
+      },
+      "date": {
+        "start": 610,
+        "end": 622,
+        "precision": "decade",
+        "display": "610–622 CE"
+      },
+      "location": ["Mecca", "Arabia"],
+      "actors": ["Muhammad", "Khadija (Q160033)", "Gabriel (Jabril)"],
+      "summary_as_taught": "In 610 CE, the chapter recounts, the middle-aged merchant Muhammad withdrew to a cave near Mecca and received his first revelation through the angel Gabriel, returning home 'amazed and surprised' by what he had experienced. Despite having, in the chapter's words, 'much to lose' as a well-traveled and successful trader, he abandoned his comfortable merchant life to become a preacher — a decision that directly threatened his own Quraysh tribe's profits from managing the Kaaba as a shrine of idol worship. The chapter credits his wife Khadija — undisputed among Muslim sources as Islam's first convert — as his critical early support, quoting the earliest biographer Ibn Ishaq that she accepted his message and, through her, 'God lightened the burden of his prophet.' For the next twelve years his preaching met sustained resistance from the Quraysh.",
+      "quote": {
+        "text": "Khadija believed in him and accepted as true what he brought from God, helping him in his work . . . through her, God lightened the burden of his prophet.",
+        "translation_en": "",
+        "locator": "p. 457 (quoting the biographer Ibn Ishaq)"
+      },
+      "themes": ["refusing-gold"],
+      "emphasis": 5,
+      "framing_notes": "Presents the revelation as a costly personal choice — 'much to lose,' a 'financially stable and comfortable life' knowingly abandoned — before it becomes a religious or political movement, and gives Khadija's belief its own dedicated paragraph with a direct quotation from Ibn Ishaq, the earliest Muslim biographer. Frames the resistance Muhammad faced in economic terms specific to Mecca (the Quraysh's profit from the Kaaba's idol-shrine trade) rather than purely theological ones. Divergence-watch: Iran's telling of this same moment (ir-first-revelation) instead foregrounds the Qur'anic verses themselves ('Read, in the name of your Lord') printed in full as the event's own document — a scriptural center of gravity this US telling, which never quotes the Quran directly for this event, does not share.",
+      "alignment": {
+        "global_key": "rise-of-islam",
+        "wikidata": "Q432"
+      },
+      "source": {
+        "title": "World History Volume 1 (OpenStax) (pp. 449-464)",
+        "publisher": "OpenStax, Rice University",
+        "year": 2023,
+        "grade": "college",
+        "url": "https://openstax.org/details/books/world-history-volume-1",
+        "kind": "commercial-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-wh1-11-five-pillars-hajj",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "The Five Pillars of Islam and the Hajj to Abraham's Kaaba"
+      },
+      "date": {
+        "start": 610,
+        "end": 632,
+        "precision": "era",
+        "display": "7th century CE (practice ongoing)"
+      },
+      "location": ["Mecca", "Kaaba", "Arabia"],
+      "actors": ["Muhammad", "Abraham (Ibrahim)", "Ishmael (Ismail)", "Hagar"],
+      "summary_as_taught": "The chapter defines Islam's core practice through the Five Pillars: the shahada ('There is no god but Allah, and Muhammad is the messenger of God'), daily prayer toward Mecca, almsgiving, fasting during Ramadan, and the hajj pilgrimage. It roots all of this in the older figure of Abraham (Ibrahim), whom Islamic tradition credits with first settling Mecca and building the Kaaba with his son Ishmael — a lineage the chapter uses to place Islam alongside Judaism and Christianity as one of the 'Abrahamic faiths,' worshipping, in its own words, the same one God under different names. The hajj itself, the chapter explains, is not primarily about Muhammad at all but a five- to six-day reenactment of episodes from Abraham's life, 'the correction and perfection of monotheistic worship begun centuries earlier.'",
+      "quote": {
+        "text": "To embrace Islam as their religion, adherents must recognize the creed that “There is no god but Allah, and Muhammad is the messenger of God.”",
+        "translation_en": "",
+        "locator": "p. 454"
+      },
+      "themes": [],
+      "emphasis": 4,
+      "framing_notes": "Explains Islam throughout by comparison and continuity with Judaism and Christianity rather than on independent terms: Allah is glossed as simply the Arabic word for 'the one God' also used by Arabic-speaking Christians, and a dedicated 'The Past Meets the Present' box argues Muslims see their own scripture as a corrective of earlier revelations shared with Jews and Christians. The hajj is presented as a reenactment of Abraham's story rather than an unexplained ritual; the other pillars (prayer, fasting, almsgiving) are covered briefly and descriptively, without the extended narrative treatment given to the hajj specifically.",
+      "source": {
+        "title": "World History Volume 1 (OpenStax) (pp. 449-464)",
+        "publisher": "OpenStax, Rice University",
+        "year": 2023,
+        "grade": "college",
+        "url": "https://openstax.org/details/books/world-history-volume-1",
+        "kind": "commercial-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-wh1-11-hijra-medina",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "The Hijra: Muhammad's Emigration to Medina"
+      },
+      "date": {
+        "start": 622,
+        "precision": "year",
+        "display": "622 CE"
+      },
+      "location": ["Mecca", "Medina (Yathrib)", "Arabia"],
+      "actors": ["Muhammad", "Muslim community (ummah)", "people of Medina/Yathrib"],
+      "summary_as_taught": "In 622 CE, during his twelfth year of preaching, Muhammad and his persecuted followers emigrated from Mecca to Yathrib, later called Medina, 'the city' or 'the prophet's city.' This journey, called the Hijra or emigration, was a watershed moment: at Medina, Muhammad's community found welcome among other Arab tribes, including some practicing Judaism, and began building a new commonwealth. The Hijra holds such importance in Islamic history, the chapter notes, that the Islamic lunar calendar counts 622 CE as its first year — transforming Islam from a religion 'mostly confined to Mecca' into 'a larger community united by Muhammad that solidified its place in world history.'",
+      "quote": {
+        "text": "This hijra, meaning “emigration,” was a watershed moment for Muhammad’s early community. At a low ebb and without any certainty of survival, Islam now changed from a small religion mostly confined to Mecca to a larger community united by Muhammad that solidified its place in world history.",
+        "translation_en": "",
+        "locator": "p. 459"
+      },
+      "themes": ["state-building"],
+      "emphasis": 5,
+      "framing_notes": "Stresses the Hijra as the definitional turning point — the moment the Islamic calendar itself begins counting from. The chapter does mention, in passing, an earlier flight of some of Muhammad's followers across the Red Sea to the Christian Kingdom of Aksum ('sometimes referred to as the first hijra'), but treats it as a brief prelude folded into the Medina story rather than as a story in its own right — a hospitality Ethiopia's own textbook is expected to teach with pride as its national contribution to Islam's survival (do not conflate with this event). Divergence-watch: Iran's telling of this same Medina hijra (ir-hijra-medina) dwells on Ali sleeping in the Prophet's bed to mislead assassins, calling it 'fadakari' (self-sacrifice); this US account carries no such tactical or personal detail, reading the emigration as a collective transition rather than a planned escape.",
+      "alignment": {
+        "global_key": "rise-of-islam",
+        "wikidata": "Q432"
+      },
+      "source": {
+        "title": "World History Volume 1 (OpenStax) (pp. 449-464)",
+        "publisher": "OpenStax, Rice University",
+        "year": 2023,
+        "grade": "college",
+        "url": "https://openstax.org/details/books/world-history-volume-1",
+        "kind": "commercial-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-wh1-11-constitution-medina",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "The Constitution of Medina and the Early Islamic Commonwealth"
+      },
+      "date": {
+        "start": 622,
+        "end": 632,
+        "precision": "year",
+        "display": "622–632 CE"
+      },
+      "location": ["Medina", "Arabia"],
+      "actors": ["Muhammad", "Medina tribes", "Jewish Arabs (Banu Awf)", "Muslim community"],
+      "summary_as_taught": "In Medina, the chapter recounts, Muhammad and the mixed community of Muslim, polytheist, and Jewish Arab tribes drew up the Constitution of Medina to formalize their alliance for common defense, declaring that 'the believers and Muslims of Quraysh and Medina and those who join them . . . form one ummah to the exclusion of others.' The document extended explicit protection to the Jewish tribe of Banu Awf, guaranteeing that each community kept its own faith. The chapter frames this as evidence that Muhammad's earliest community was closer to a broad 'community of believers' open to other monotheists than to the exclusive Muslim identity that developed only in later centuries, and notes that later Muslim rulers looked back on it as a blueprint for religious toleration.",
+      "quote": {
+        "text": "are secure from the believers [the Muslims]. The Jews have their religion and the Muslims have theirs.",
+        "translation_en": "",
+        "locator": "p. 460 (quoting the Constitution of Medina)"
+      },
+      "themes": ["state-building", "tolerance"],
+      "emphasis": 4,
+      "framing_notes": "Frames the Constitution academically, through the lens of modern historians' debate over whether the earliest ummah was a narrowly 'Muslim' community or a broader 'community of believers' open to other monotheists — a historiographical caveat neither Egypt's nor Iran's textbook carries in the matching passage. Quotes the Jewish-toleration clause directly but does not connect it, as Egypt's does, to a discussion prompt on human-rights principles (see eg-constitution-medina), nor, as Iran's does, forward to the later expulsion of Medina's Jewish tribes for breaking the pact (see ir-constitution-medina) — this US telling stops at the founding document itself, without following its consequences.",
+      "alignment": {
+        "global_key": "constitution-of-medina",
+        "also": ["rise-of-islam"]
+      },
+      "source": {
+        "title": "World History Volume 1 (OpenStax) (pp. 449-464)",
+        "publisher": "OpenStax, Rice University",
+        "year": 2023,
+        "grade": "college",
+        "url": "https://openstax.org/details/books/world-history-volume-1",
+        "kind": "commercial-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-wh1-11-conquest-mecca",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "The Conquest of Mecca and Unification of Arabia"
+      },
+      "date": {
+        "start": 630,
+        "precision": "year",
+        "display": "630 CE"
+      },
+      "location": ["Mecca", "Arabia", "Kaaba"],
+      "actors": ["Muhammad", "Quraysh tribe", "Arab tribes of western Arabia"],
+      "summary_as_taught": "In 630 CE, after years of conflict, the Quraysh tribe of Mecca — once Muhammad's enemies — surrendered on the eve of battle without a final siege, and the city's population converted to Islam. Muhammad and his followers returned to Mecca, where he entered the Kaaba, still filled with the polytheist idols worshipped by the Arabs, and smashed them all, 'echoing a famous story about the biblical prophet Abraham.' With Mecca's conquest, the chapter concludes, Muhammad had succeeded in uniting the majority of the tribes of western Arabia under his leadership for the first time in history, before spending his final two years expanding the community until his death in 632.",
+      "quote": {
+        "text": "Muhammad and his followers were then able to return to Mecca, where he entered the holy sanctuary of the Kaaba, now filled with the polytheist idols worshipped by the Arabs, and smashed them all, echoing a famous story about the biblical prophet Abraham.",
+        "translation_en": "",
+        "locator": "p. 463"
+      },
+      "themes": ["unification"],
+      "emphasis": 4,
+      "framing_notes": "Presents the conquest purely as political and religious unification — Quraysh's surrender, mass conversion, Muhammad smashing the Kaaba's idols — and stops there. Notably absent is the mercy scene both Egypt's and Iran's textbooks make the emotional center of this same event: Egypt quotes the Prophet's amnesty directly ('اذهبوا فأنتم الطلقاء' — 'Go, you are free') as the moment that brought Arabia into Islam 'in crowds' (see eg-conquest-mecca-amnesty), and Iran frames the whole episode around the Prophet overlooking Quraysh's 'years of cruelty' (see ir-conquest-makkah). This US telling carries no forgiveness scene at all; unification and iconoclasm, not clemency, are what it stresses.",
+      "alignment": {
+        "global_key": "conquest-of-mecca-630",
+        "also": ["rise-of-islam"]
+      },
+      "source": {
+        "title": "World History Volume 1 (OpenStax) (pp. 449-464)",
+        "publisher": "OpenStax, Rice University",
+        "year": 2023,
+        "grade": "college",
+        "url": "https://openstax.org/details/books/world-history-volume-1",
+        "kind": "commercial-textbook"
+      },
+      "status": "verified"
+    }
+  ]
+}

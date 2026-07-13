@@ -1,0 +1,381 @@
+{
+  "_note": "World History Volume 2, Chapter 11 Part 3 (The War to End All Wars), US jurisdiction. Covers global WWI home-front, Ireland, and the Russian Revolution as taught in the US world-history textbook.",
+  "events": [
+    {
+      "id": "us-armenian-genocide-1915",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "The Armenian Genocide, 1915"
+      },
+      "date": {
+        "start": 1915,
+        "precision": "year",
+        "display": "1915"
+      },
+      "location": [
+        "Ottoman Empire",
+        "Van, Armenia"
+      ],
+      "actors": [
+        "Ottoman government",
+        "Armenian people",
+        "Jen Langley (descendant of survivors)"
+      ],
+      "summary_as_taught": "The chapter opens with the Armenian Genocide: over several months in 1915, approximately one million Armenians died from forced marches or execution by the Ottoman government, which never acknowledged the killings, and which the Turkish government still does not admit occurred today. Rather than narrate the atrocity through statistics alone, the textbook centers a first-person account by Jen Langley, an Armenian American descendant of a 1915 survivor, who writes that genocide scholar Gregory Stanton's framework names denial — not extermination — as the final stage of genocide, and that continued non-recognition keeps the harm alive in nonphysical form. The passage stresses the ongoing, generational weight of unacknowledged loss over the historical facts of the massacre itself.",
+      "quote": {
+        "text": "Being told again and again that our losses have not been profound and that the violence done to us is not worthy of the label “genocide” denies our humanity as a people and pushes our chance for collective healing onto an ever-receding horizon.",
+        "locator": "p. 453 (Ch. 11, \"The Past Meets the Present: The Armenian Genocide\")"
+      },
+      "themes": [
+        "never-again",
+        "uprooted"
+      ],
+      "themes_proposed": [
+        "historical-amnesia"
+      ],
+      "emphasis": 5,
+      "framing_notes": "The textbook opens the chapter with this atrocity rather than treating it as a footnote to the war, and hands the telling to a survivor's descendant rather than a neutral narrator — the chosen genre is testimony, not statistics. The passage's center of gravity is Turkey's continuing non-recognition, not the killing itself, framed through Stanton's genocide-studies model. Divergence-watch: Mexico's world-history book teaches the same event (mx-armenian-genocide) in a single sentence as a prologue to the Russian Revolution, naming it flatly 'the first genocide of the twentieth century' with no descendant testimony and no discussion of denial — the US telling is the only one in the corpus so far centered on memory and non-recognition rather than the killing.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax)",
+        "url": "https://openstax.org/details/books/world-history-volume-2"
+      },
+      "status": "verified",
+      "alignment": {
+        "also": [
+          "wwi"
+        ],
+        "global_key": "armenian-genocide-1915"
+      }
+    },
+    {
+      "id": "us-wwi-home-front-economy",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "Nations Remade for War: Home-Front Economies, 1914–1918"
+      },
+      "date": {
+        "start": 1914,
+        "end": 1918,
+        "precision": "year",
+        "display": "1914–1918"
+      },
+      "location": [
+        "Britain",
+        "France",
+        "Germany",
+        "Russia",
+        "United States"
+      ],
+      "actors": [
+        "British government",
+        "David Lloyd George",
+        "Bernard Baruch",
+        "War Industries Board"
+      ],
+      "summary_as_taught": "The war's length forced every combatant to reorganize its economy: Britain's 1915 'shell crisis' turned munitions shortages into a political fight over whether government or workers were to blame, destabilizing the Liberal government; the United States, entering in 1917, created the War Industries Board under Bernard Baruch to coordinate production, though it never gained the centralized control Britain achieved, a limitation the textbook notes foreshadowed the fuller government controls of World War II. Nations financed the war mostly through borrowing and printing money rather than taxation, driving inflation, and Britain's 'pals' battalions — friends and neighbors guaranteed places in the same unit — meant that a single battle could kill or wound nearly all the young men of one village, a practice ended after the 1916 Somme. Russia's underdeveloped railways and industry, unable to arm and feed its own army, is presented as an early sign of the strain that would break the tsarist state.",
+      "quote": {
+        "text": "While certainly an enticement to serve, this method of organizing units also meant that neighborhoods and villages might see nearly all their young men wounded or killed in the same engagement.",
+        "locator": "p. 453-472 (Ch. 11.4, \"Nations Remade for War\")"
+      },
+      "themes": [
+        "common-life"
+      ],
+      "emphasis": 4,
+      "framing_notes": "This whole named subsection — government-industry finance, war bonds, the 'pals' battalions, Russia's industrial strain — was not surfaced by the single-jurisdiction (US) draft at all, despite spanning roughly a third of the source text; restored here because the textbook gives it a dedicated heading and sustained treatment. The 'pals unit' detail is the section's most human moment: a recruiting device that let whole communities be wiped out together.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax)",
+        "url": "https://openstax.org/details/books/world-history-volume-2"
+      },
+      "status": "verified",
+      "alignment": {
+        "also": [
+          "wwi"
+        ]
+      }
+    },
+    {
+      "id": "us-women-wwi-mobilization-1914-1918",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "Women's Work and the Path to Suffrage, 1914–1918"
+      },
+      "date": {
+        "start": 1914,
+        "end": 1918,
+        "precision": "year",
+        "display": "1914–1918"
+      },
+      "location": [
+        "Britain",
+        "France",
+        "Germany",
+        "United States"
+      ],
+      "actors": [
+        "Women workers",
+        "Irène Joliot-Curie",
+        "Suffragists",
+        "Black women workers"
+      ],
+      "summary_as_taught": "As men left for the front, women across the combatant nations moved into munitions plants, nursing, ambulance driving, and farm labor (the Women's Land Army), gaining wages and independence the textbook frames as transformative. This new sense of independence became the political leverage for the vote: Britain enfranchised propertied women over thirty in 1918, Germany granted full adult female suffrage the same year, and the United States followed in 1920. The chapter is careful to note that these opportunities were unequally distributed — Black women in the US and Britain found their wartime roles far more restricted than white women's, even as demand for labor was acute.",
+      "quote": {
+        "text": "They were sometimes called “canaries” because of the yellow hue cast on their skin and clothes from the TNT they worked with daily. Women in France were also disproportionately engaged in the manufacture of arms and armaments.",
+        "locator": "p. 453-472 (Ch. 11.4, \"Women's Work\")"
+      },
+      "themes": [
+        "women-rising",
+        "common-life"
+      ],
+      "emphasis": 4,
+      "framing_notes": "The textbook draws a direct causal line from wartime labor to suffrage rights, and explicitly flags the racial limits of that story rather than leaving it implicit — Black women's wartime opportunities are described as 'similarly constrained' on both sides of the Atlantic.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax)",
+        "url": "https://openstax.org/details/books/world-history-volume-2"
+      },
+      "status": "verified",
+      "alignment": {
+        "also": [
+          "wwi"
+        ]
+      }
+    },
+    {
+      "id": "us-wwi-civilian-response-dissent",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "The Civilian Response: Censorship, Dissent, and Refugees, 1917–1918"
+      },
+      "date": {
+        "start": 1917,
+        "end": 1918,
+        "precision": "year",
+        "display": "1917–1918"
+      },
+      "location": [
+        "United States",
+        "Britain",
+        "Germany",
+        "France",
+        "Belgium"
+      ],
+      "actors": [
+        "Eugene V. Debs",
+        "Emma Goldman",
+        "U.S. Congress",
+        "Wilfred Owen",
+        "Käthe Kollwitz",
+        "U.S. Supreme Court"
+      ],
+      "summary_as_taught": "As shortages and casualties wore down morale, combatant governments turned to censorship and propaganda; the US Espionage Act (1917) and Sedition Act (1918) banned 'disloyal, profane, scurrilous, and abusive' anti-war speech, and though the textbook calls this a violation of First Amendment protections 'today,' the Supreme Court upheld it and roughly two thousand people were prosecuted, including Socialist leader Eugene Debs (ten years for questioning why working-class men should die in a war they had no voice in declaring) and anarchist Emma Goldman, deported to Russia in 1919. The chapter also credits war poets (Wilfred Owen, Siegfried Sassoon) and artist Käthe Kollwitz, who lost her own son in the fighting, with conveying the war's horror when direct political speech was criminalized. It closes the section with the war's civilian toll beyond the trenches: German zeppelin and Gotha-bomber raids on London, and more than three million refugees displaced across France and Belgium by the end of 1914 alone.",
+      "quote": {
+        "text": "Debs was sentenced to ten years (and served more than three) for comments he made against the war, such as questioning why working-class men had to lose their lives in a war they had no voice in declaring.",
+        "locator": "p. 453-472 (Ch. 11.4, \"The Civilian Response\")"
+      },
+      "themes": [
+        "justice-cry",
+        "critical-eye"
+      ],
+      "emphasis": 4,
+      "framing_notes": "This entire subsection — wartime speech suppression, Debs, Goldman, the war poets, refugees and aerial bombing of civilians — was absent from the single-jurisdiction draft; restored because the source gives it sustained, multi-page treatment under its own heading. Notable: the textbook explicitly names the Sedition Act a First Amendment violation from today's vantage point even while reporting the Supreme Court upheld it at the time — a rare moment of the US book applying retrospective critical judgment to its own government's wartime conduct, rather than only to other nations.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax)",
+        "url": "https://openstax.org/details/books/world-history-volume-2"
+      },
+      "status": "verified",
+      "alignment": {
+        "also": [
+          "wwi"
+        ]
+      }
+    },
+    {
+      "id": "us-easter-rising-1916",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "The Easter Rising, 1916"
+      },
+      "date": {
+        "start": 1916,
+        "precision": "day",
+        "display": "April 24–29, 1916"
+      },
+      "location": [
+        "Dublin",
+        "Ireland"
+      ],
+      "actors": [
+        "Irish Republican Brotherhood",
+        "Irish nationalists",
+        "British forces"
+      ],
+      "summary_as_taught": "With home rule tabled for the war's duration, the Irish Republican Brotherhood — hoping for German arms that never arrived — launched an uprising anyway, seizing key buildings in Dublin and proclaiming an Irish Republic on April 24, 1916. British forces crushed the rising within days at a cost of thousands of casualties, including many civilians, and executed many of its leaders. The textbook frames the harsh British reprisals, not the rising's military failure, as the turning point: the executions radicalized a new generation of Irish youth and set the course toward the post-war partition that created the Irish Free State.",
+      "quote": {
+        "text": "Irish nationalists announced the establishment of the Irish Republic and seized key buildings in Dublin. The British responded with military force, and the clashes between the two groups resulted in thousands of casualties, including many civilians.",
+        "locator": "p. 453-472 (Ch. 11.4, \"The Easter Rising\")"
+      },
+      "themes": [
+        "liberation",
+        "martyrdom"
+      ],
+      "emphasis": 4,
+      "framing_notes": "The textbook presents the Rising's executed leaders, not its brief military campaign, as the story's real engine — repression converting a failed rebellion into the seedbed of later independence. It leaves Irish partition unresolved rather than narrating the 1921 settlement, ending instead on the observation that the northern counties remain part of the United Kingdom.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax)",
+        "url": "https://openstax.org/details/books/world-history-volume-2"
+      },
+      "status": "verified",
+      "alignment": {
+        "also": [
+          "wwi"
+        ]
+      }
+    },
+    {
+      "id": "us-russian-revolution-1917",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "The Russian Revolution and the Rise of Lenin, 1917",
+        "local": "Peace, Land, and Bread"
+      },
+      "date": {
+        "start": 1917,
+        "precision": "month",
+        "display": "February–October 1917"
+      },
+      "location": [
+        "Russia",
+        "Petrograd"
+      ],
+      "actors": [
+        "Vladimir Lenin",
+        "Bolsheviks",
+        "Tsar Nicholas II",
+        "Alexander Kerensky",
+        "Petrograd Soviet"
+      ],
+      "summary_as_taught": "The textbook traces Russia's collapse back through 1905's 'Bloody Sunday' — troops firing on peaceful petitioners outside the Winter Palace — and the toothless Duma that followed, to explain why the war's strain (millions of casualties, food riots, Rasputin's hold over the court) finally broke tsarist rule in the February 1917 Revolution. When Kerensky's provisional government kept Russia in the war, it lost popular support to the Petrograd Soviet; Germany, hoping to knock Russia out of the war, helped the exiled Lenin return, and his Bolsheviks seized power from competing factions in the October Revolution on the promise of 'Peace, Land, Bread.' The textbook frames Lenin's triumph as a dramatic, contingent coup rather than an inevitable outcome of history, driven above all by the Bolsheviks' singular promise to end the war.",
+      "quote": {
+        "text": "Lenin’s arrival in Russia was like a lightning bolt. He quickly became the leader of the revolutionary cause, and the group he led, the Bolsheviks, challenged Kerensky’s provisional government.",
+        "locator": "p. 453-472 (Ch. 11.5, \"Peace, Land, and Bread\")"
+      },
+      "themes": [
+        "power-hunger",
+        "inner-war"
+      ],
+      "emphasis": 5,
+      "framing_notes": "The chapter's own language ('like a lightning bolt,' 'led a coup') stresses drama and contingency over ideological inevitability, and the ensuing 1918–1923 civil war between Red and White armies (mentioned in the same passage) is presented as the revolution's direct, bloody aftermath rather than a separate episode — hence tagging both power-hunger and inner-war. Themes aligned with the corpus's existing russian-revolution tellings (Greece and Mexico as power-hunger's cautionary tale, Japan as inner war) rather than the draft's original 'reform', which overstates the textbook's neutrality toward the takeover.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax)",
+        "url": "https://openstax.org/details/books/world-history-volume-2"
+      },
+      "status": "verified",
+      "alignment": {
+        "global_key": "russian-revolution",
+        "wikidata": "Q8729",
+        "also": [
+          "wwi"
+        ]
+      }
+    },
+    {
+      "id": "us-treaty-brest-litovsk-1918",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "The Treaty of Brest-Litovsk, 1918"
+      },
+      "date": {
+        "start": 1918,
+        "precision": "day",
+        "display": "March 3, 1918"
+      },
+      "location": [
+        "Brest-Litovsk",
+        "Poland",
+        "Ukraine",
+        "Finland",
+        "Baltic states"
+      ],
+      "actors": [
+        "Vladimir Lenin",
+        "Germany",
+        "Central Powers"
+      ],
+      "summary_as_taught": "To exit the war as quickly as possible and turn to consolidating Bolshevik power at home, Lenin accepted harsh terms from Germany: signed March 3, 1918, the Treaty of Brest-Litovsk ceded Russian territory in Poland, Ukraine, Finland, and the Baltic states, handing Germany new ports. The textbook presents this as a pragmatic sacrifice rather than a defeat for Lenin — buying the time and freedom from a two-front burden he needed to focus on building the new Soviet state — while noting it freed Germany to concentrate its remaining strength on the Western Front.",
+      "quote": {
+        "text": "Lenin’s goal was to end the fighting as quickly as possible, so he agreed to terms that were fairly advantageous for Germany and the Central powers. The Treaty of Brest-Litovsk was signed on March 3, 1918.",
+        "locator": "p. 453-472 (Ch. 11.5, \"Peace, Land, and Bread\")"
+      },
+      "themes": [
+        "power-hunger"
+      ],
+      "emphasis": 3,
+      "framing_notes": "The textbook frames the territorial losses as the price of Lenin's 'single-minded focus' on securing Bolshevik power over Russia's chaos, not as a national humiliation — the treaty is read through Lenin's calculation, not Russia's loss.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax)",
+        "url": "https://openstax.org/details/books/world-history-volume-2"
+      },
+      "status": "verified",
+      "alignment": {
+        "also": [
+          "wwi",
+          "russian-revolution"
+        ]
+      }
+    },
+    {
+      "id": "us-armistice-wwi-1918",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "The Armistice and the End of World War I, November 1918"
+      },
+      "date": {
+        "start": 1918,
+        "precision": "day",
+        "display": "November 11, 1918"
+      },
+      "location": [
+        "France",
+        "Germany",
+        "Belgium"
+      ],
+      "actors": [
+        "Germany",
+        "Allies",
+        "Wilhelm II",
+        "United States"
+      ],
+      "summary_as_taught": "By autumn 1918 Germany was collapsing under the weight of a massive Allied counteroffensive (the Meuse-Argonne, with hundreds of thousands of newly arrived US troops), a global influenza pandemic, and mutiny in its own navy and army; Wilhelm II abdicated on November 9, and at 11 a.m. on November 11 the guns fell silent. The textbook stresses that the Allies' decision to accept an armistice rather than demand outright surrender let Germany believe it had not truly been defeated militarily — a belief the book explicitly connects to Adolf Hitler's later exploitation of the 'stab in the back' myth. It closes on the war's staggering scale: more than 8.5 million soldiers dead, 21 million wounded, and millions of civilian casualties besides.",
+      "quote": {
+        "text": "At the appointed time, the guns fell silent. Men climbed out of their trenches and came from behind their batteries.",
+        "locator": "p. 453-472 (Ch. 11.5, \"The Final Year\")"
+      },
+      "themes": [
+        "endurance",
+        "never-again"
+      ],
+      "themes_proposed": [
+        "incomplete-victory"
+      ],
+      "emphasis": 5,
+      "framing_notes": "The textbook's real emphasis is not the armistice itself but its ambiguity — an explicit, forward-looking note that Germany's undefeated self-image 'was a point that later leaders such as Adolf Hitler exploited in the coming decade,' making this passage as much about WWII's seed as WWI's end.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax)",
+        "url": "https://openstax.org/details/books/world-history-volume-2"
+      },
+      "status": "verified",
+      "alignment": {
+        "also": [
+          "wwi"
+        ]
+      }
+    }
+  ]
+}

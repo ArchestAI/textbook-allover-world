@@ -1,0 +1,286 @@
+{
+ "_note": "Tier-3 audit of a gap-drafted (deepseek-only) extraction. Quotes repaired: 4 of 5 draft quotes stitched non-adjacent sentences or dropped a lead-in clause without marking it (not paraphrase, but not verbatim either) — all swapped for cleaner single-span quotes, preferring primary-source box material (the Genoese noblewoman's account of Hurrem Sultan) per the audit brief. One quote had the curly-double-quote-to-straight-single-quote nesting bug documented in CONSOLIDATION-LEDGER.md (devshirme's 'gathering'). Added a 6th event (Ottoman coffeehouse politics) for a chapter subsection with real weight — spies, a death-penalty ban, global culinary legacy — that the drafter skipped entirely. TR-lane divergence-watch cross-references added for Suleiman/millet/devshirme (grepped data/extracted/tr).",
+ "events": [
+  {
+   "id": "us-ottoman-fall-constantinople-1453",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "Ottoman conquest of Constantinople and establishment of Istanbul"
+   },
+   "date": {
+    "start": 1453,
+    "precision": "year",
+    "display": "1453"
+   },
+   "location": [
+    "Constantinople",
+    "Istanbul",
+    "Bosporus",
+    "Ottoman Empire"
+   ],
+   "actors": [
+    "Mehmed II (Ottoman Sultan)",
+    "Ottoman armies",
+    "Byzantine Empire",
+    "Gennadios II (Orthodox Patriarch)"
+   ],
+   "summary_as_taught": "In 1453, Ottoman armies conquered Constantinople, the ancient capital of the Byzantine Empire. The Ottomans transformed the city into Istanbul, their new capital, and established it as a major center of global trade and power. Sultan Mehmed II called for settlers from across the empire to repopulate the city, and within a century Istanbul became the largest city in Europe, with nearly half a million residents dominating trade between Europe and Asia.",
+   "quote": {
+    "text": "In 1453, the Ottomans conquered Constantinople. A century later, the city, then called Istanbul, was one of the largest in the world, occupying a prize position on the Bosporus, the sea passage between the Black Sea and the Mediterranean, and facilitating trade between the Silk Roads and Europe.",
+    "locator": "p. 124"
+   },
+   "themes": [
+    "state-building"
+   ],
+   "emphasis": 5,
+   "framing_notes": "This event is taught as a pivotal moment in world history, marking the end of the Byzantine Empire and the rise of Ottoman power as a global trading and military force. The textbook emphasizes Mehmed's deliberate decision to rebuild the city's population through settlement incentives rather than dwelling on the conquest's military drama or its cost to Constantinople's residents. Divergence-watch: this is the same 1453 conquest Greece's own lane teaches as catastrophe and the end of Byzantium and Turkey's teaches as a triumphant founding conquest (see the fall-of-constantinople key); this US world-history telling sits closer to Turkey's frame, centering imperial consolidation and trade over loss. Also taught in this book's own World History Vol. 1 (ch. 17, \"The Ottomans, the Mamluks, and the Ming\"), a separate telling not yet audited.",
+   "source": {
+    "title": "World History, Volume 2: from 1400 (OpenStax) (Ch. 4 Pt. 2, pp. 123-137)",
+    "publisher": "OpenStax / Rice University",
+    "year": 2022,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-2",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "fall-of-constantinople"
+   }
+  },
+  {
+   "id": "us-suleiman-magnificent-ottoman-expansion",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "Suleiman I: \"the Magnificent\" abroad, \"the Lawgiver\" at home"
+   },
+   "date": {
+    "start": 1520,
+    "end": 1566,
+    "precision": "year",
+    "display": "1520-1566"
+   },
+   "location": [
+    "Ottoman Empire",
+    "Balkans",
+    "Persia",
+    "North Africa",
+    "Arabian Peninsula",
+    "Vienna"
+   ],
+   "actors": [
+    "Sultan Suleiman I",
+    "Ottoman military",
+    "Safavid Iran",
+    "European states",
+    "Janissaries"
+   ],
+   "summary_as_taught": "Under Sultan Suleiman I in the sixteenth century, the Ottoman Empire reached its pinnacle: the most technologically advanced military in the Mediterranean world, conquering Serbia and Hungary and laying siege to Vienna in 1529. But to most Ottomans, Suleiman was not \"the Magnificent\" of the European chroniclers — he was \"the Lawgiver.\" Reviewing two and a half centuries of scattered, often contradictory decrees, he issued a single unified law code and had it publicized widely, so every subject knew they had the right to a fair hearing in court, winning him wide acclaim as a ruler who cared for his people.",
+   "quote": {
+    "text": "He also ordered the new law code to be publicized widely, so every Ottoman subject knew they had the right to have disputes heard in a court of law and judged fairly. These reforms won Suleiman wide acclaim and popularity as a ruler who cared about his people.",
+    "locator": "p. 134"
+   },
+   "themes": [
+    "state-building",
+    "rule-of-law"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The textbook teaches Suleiman through two names: \"the Magnificent\" to outsiders, earned by military dominance and imperial splendor, and \"the Lawgiver\" to his own subjects, earned by legal reform. Divergence-watch: Turkey's own Tarih 10 textbook uses \"Kanuni\" (the Lawgiver) as Süleyman's primary honorific — it appears ahead of any other title in the actor list of its own account of these same Balkan campaigns (tr-mohac-viyana-seferleri) — so the two lanes converge on \"lawgiver\" as the honored memory, where this US book frames it as the more surprising of his two reputations.",
+   "source": {
+    "title": "World History, Volume 2: from 1400 (OpenStax) (Ch. 4 Pt. 2, pp. 123-137)",
+    "publisher": "OpenStax / Rice University",
+    "year": 2022,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-2",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-ottoman-sultanate-of-women",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "The Sultanate of Women: female political power in the Ottoman court"
+   },
+   "date": {
+    "start": 1540,
+    "end": 1700,
+    "precision": "century",
+    "display": "16th-17th centuries"
+   },
+   "location": [
+    "Istanbul",
+    "Topkapi Palace",
+    "Ottoman Empire"
+   ],
+   "actors": [
+    "Hurrem Sultan",
+    "Suleiman I",
+    "Mothers and wives of sultans",
+    "Palace administrators",
+    "a Genoese noblewoman"
+   ],
+   "summary_as_taught": "Following the construction of Topkapi Palace, Ottoman sultans began residing there rather than in military encampments, and women re-entered public and political life. Suleiman I married Hurrem, a captive from Ruthenia who became one of the most influential women in Ottoman history and set a precedent for the powerful wives and mothers who followed her in what became known as the Sultanate of Women. The textbook illustrates this world through a primary-source account: a Genoese noblewoman, sent by her husband's delegation from Genoa, describes her audience with Hurrem Sultan in vivid, sensory detail — eunuch guards blazing with jewels, Persian tiles, and cedar floors scented with sandalwood.",
+   "quote": {
+    "text": "I was received by many eunuchs in splendid costume blazing with jewels, and carrying scimitars in their hands. They led me to an inner vestibule, where I was divested of my cloak and shoes and regaled with refreshments.",
+    "locator": "p. 129"
+   },
+   "themes": [
+    "women-rising"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The textbook presents this as a distinctive feature of Ottoman governance where women could exercise real political power through palace administration and patronage, contrasting it with European societies where women had fewer property and political rights. The chosen primary source (an \"In Their Own Words\" box) is an outside visitor's firsthand impression rather than an Ottoman voice, which frames the harem's power through its spectacle and hospitality rather than through Hurrem's own political actions, which the surrounding prose describes separately.",
+   "source": {
+    "title": "World History, Volume 2: from 1400 (OpenStax) (Ch. 4 Pt. 2, pp. 123-137)",
+    "publisher": "OpenStax / Rice University",
+    "year": 2022,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-2",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-ottoman-millet-system-tolerance",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "The millet system and Ottoman tolerance of religious minorities"
+   },
+   "date": {
+    "start": 1450,
+    "end": 1600,
+    "precision": "century",
+    "display": "15th-17th centuries"
+   },
+   "location": [
+    "Ottoman Empire",
+    "Balkans",
+    "Istanbul",
+    "Anatolia",
+    "Egypt"
+   ],
+   "actors": [
+    "Ottoman sultans",
+    "Orthodox Christians",
+    "Armenian Christians",
+    "Jewish people",
+    "Syriac Christians",
+    "Coptic Christians"
+   ],
+   "summary_as_taught": "To govern their religiously diverse empire, the Ottomans developed the millet system, organizing subjects by religious identity and allowing non-Muslims to govern their own communities under their own religious laws. Orthodox Christians, Armenians, and Jews each formed a millet with its own patriarch or leader and its own courts; Syriac and Coptic Christians later received their own millets too. This gave dhimmis a real degree of autonomy, though a dhimmi still had to appear in a sharia court for any legal or business matter involving a Muslim or the state itself.",
+   "quote": {
+    "text": "Millets were organized around religious identity: Orthodox Christians comprised one millet under the Orthodox patriarch in Istanbul, Armenian Christians were a second, and Jewish people a third. Other groups, such as the Syriac-speaking Christians and the Coptic Christians of Egypt, were later given their own millets.",
+    "locator": "p. 126"
+   },
+   "themes": [
+    "tolerance"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The textbook frames the millet system as Ottoman pragmatism and relative tolerance compared to European religious persecution, while also noting non-Muslims faced restrictions and taxation. Divergence-watch: Turkey's own Tarih 10 textbook teaches the same system through Fatih Mehmed's own ferman to the Bosnian Franciscans, sworn in God's name that no one would touch them or their churches, so that \"people lived in peace for centuries\" (tr-millet-sistemi-fatih-fermani, themes tolerance + generosity) — a warmer, more personalized framing built around a named sultan's sworn promise, where this US book describes the system institutionally, through courts and patriarchs rather than a ruler's own words.",
+   "source": {
+    "title": "World History, Volume 2: from 1400 (OpenStax) (Ch. 4 Pt. 2, pp. 123-137)",
+    "publisher": "OpenStax / Rice University",
+    "year": 2022,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-2",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-ottoman-devshirme-janissaries-system",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "The devshirme system and creation of the elite Janissary corps"
+   },
+   "date": {
+    "start": 1400,
+    "end": 1600,
+    "precision": "century",
+    "display": "15th-17th centuries"
+   },
+   "location": [
+    "Balkans",
+    "Caucasus",
+    "Ottoman Empire",
+    "Constantinople"
+   ],
+   "actors": [
+    "Ottoman sultans",
+    "Christian youth",
+    "Janissaries",
+    "Elite administrators",
+    "Palace school"
+   ],
+   "summary_as_taught": "The Ottomans created the devshirme, taking boys aged eight to ten from Christian villages in the Balkans and Caucasus, converting them to Islam, and training them for state and military service. Most became Janissaries, an elite corps of bodyguards fiercely loyal to and paid directly by the sultan; their training emphasized discipline, endurance, and loyalty above all else. A small number of the most intellectually gifted were instead sent to the palace school to become the empire's administrators — a self-perpetuating elite whose loyalty, cut off from family, ethnicity, and faction, ran only to the sultan and the system that raised them.",
+   "quote": {
+    "text": "The training was harsh and emphasized discipline, endurance, and loyalty to the sultan. Most became part of an elite corps of soldiers known as the Janissaries (from the Turkish words yeni cheri, meaning \"new soldier\").",
+    "locator": "p. 126"
+   },
+   "themes": [
+    "state-building"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The textbook presents this system as innovative state administration — designed to eliminate nepotism and ensure loyalty — while naming it plainly up front as \"the enslavement of youth for state and military service.\" Divergence-watch: Turkey's own Tarih 10 textbook teaches the same devshirme system as proof of Ottoman institutional superiority, a professional standing army centuries before Europe had one, describing the boys as \"placed with Turkish families\" to learn the language, faith, and customs before training (tr-janissary-corps, theme: reform) — without using the word \"enslavement\" anywhere. This US book leads with the coercive taking of children; Turkey's leads with administrative innovation.",
+   "source": {
+    "title": "World History, Volume 2: from 1400 (OpenStax) (Ch. 4 Pt. 2, pp. 123-137)",
+    "publisher": "OpenStax / Rice University",
+    "year": 2022,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-2",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-ottoman-coffeehouse-politics-bans",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "Ottoman coffeehouses: everyday politics, spies, and a sultan's death-penalty ban"
+   },
+   "date": {
+    "start": 1500,
+    "end": 1650,
+    "precision": "century",
+    "display": "16th-17th centuries"
+   },
+   "location": [
+    "Ottoman Empire",
+    "Istanbul",
+    "Arabia",
+    "Europe"
+   ],
+   "actors": [
+    "Sultan Suleiman I",
+    "Sultan Murad IV",
+    "Janissaries",
+    "Ottoman clerics",
+    "coffeehouse patrons"
+   ],
+   "summary_as_taught": "Coffee drinking, which began in Arabia and spread through the Islamic world, became central to Ottoman life once the first coffeehouses opened in Istanbul under Suleiman the Magnificent — spaces where men of every class gathered to do business, hear poetry, and debate politics. That same openness made coffeehouses a target of suspicion: the government planted spies to listen for dissent, some clerics tried and failed to ban coffee as an intoxicant, and in the seventeenth century Sultan Murad IV outlawed both coffeehouses and coffee, and later tobacco, punishing persistent drinkers and smokers with death. The chapter also credits the Ottomans as coffee's gateway into Europe and traces the empire's wider culinary legacy — sherbet, yogurt, kebab — into foods eaten worldwide today.",
+   "quote": {
+    "text": "In the seventeenth century, Sultan Murad IV, fearful that rebellion might be plotted in coffeehouses, banned them, and citizens who persisted in drinking coffee risked being sentenced to death.",
+    "locator": "p. 136"
+   },
+   "themes": [
+    "taught-the-world"
+   ],
+   "emphasis": 3,
+   "framing_notes": "This chapter subsection (plus two boxed features) was not surfaced by the original draft despite real textbook weight — restored here. The textbook treats food and coffee as serious political and cultural history: it lingers on the Janissaries' soup-bowl protest ritual, the government's spies inside coffeehouses, and the death penalty imposed on coffee and tobacco alike. It also frames the empire's culinary legacy in an explicitly globalizing register — sherbet to Italy and France, yogurt to Dannon, coffee to Europe — crediting the Ottomans as the conduit through which these foods reached the wider world.",
+   "source": {
+    "title": "World History, Volume 2: from 1400 (OpenStax) (Ch. 4 Pt. 2, pp. 123-137)",
+    "publisher": "OpenStax / Rice University",
+    "year": 2022,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-2",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  }
+ ]
+}

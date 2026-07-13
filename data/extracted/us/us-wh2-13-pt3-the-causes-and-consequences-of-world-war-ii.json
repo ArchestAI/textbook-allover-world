@@ -1,0 +1,403 @@
+{
+  "_note": "Tier-3 audit of single-jurisdiction (US/Haiku) draft — deepseek never ran for this unit (402 mid-run). Cross-checked against source pp. 554-570 by section heading: restored two section-weighted omissions the sole drafter missed (D-Day/liberation of Europe, and the dedicated 'Human Toll' casualty subsection), and broadened the Nuremberg-only event into the full 'Aftermath: Europe' scope (justice + reparations divide + displaced persons) since the source treats all three under one subsection. Trimmed two over-length quotes (Trinity Test description, Yalta) to the 2-sentence/350-char rubric and swapped the Hiroshima/Nagasaki quote for a more evocative survivor line. CN cross-draft pending deepseek recharge.",
+  "events": [
+    {
+      "id": "us-wh-manhattan-project-trinity-test",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "The Manhattan Project and the Trinity Test"
+      },
+      "date": {
+        "start": 1938,
+        "end": 1945,
+        "precision": "year",
+        "display": "1938–1945, Trinity Test: July 16, 1945"
+      },
+      "location": [
+        "Los Alamos",
+        "Oak Ridge",
+        "Hanford",
+        "Alamogordo",
+        "New Mexico",
+        "Tennessee",
+        "Washington State",
+        "United States"
+      ],
+      "actors": [
+        "Albert Einstein",
+        "Leo Szilard",
+        "Otto Hahn",
+        "Fritz Strassmann",
+        "Franklin D. Roosevelt",
+        "Harry S. Truman",
+        "J. Robert Oppenheimer",
+        "William L. Laurence"
+      ],
+      "summary_as_taught": "In December 1938, German physicists discovered nuclear fission, prompting Albert Einstein to warn President Roosevelt of Nazi atomic weapons development. The United States launched the Manhattan Project in August 1942, mobilizing 600,000 workers across sites including Los Alamos, Oak Ridge, and Hanford to race against Germany and Japan in building the world's first atomic bomb. On July 16, 1945, the Trinity Test successfully detonated the first nuclear weapon at Alamogordo, New Mexico, ushering humanity into the atomic age and forcing President Truman to decide whether to use this unprecedented weapon against Japan.",
+      "quote": {
+        "text": "It was as though the earth had opened and the skies split. One felt as though they had been privileged to witness the Birth of the World—to be present at the moment of Creation when the Lord Said: Let there be light.",
+        "locator": "Chapter 13, p. 554-556 (William L. Laurence, official historian of the Manhattan Project, on the Trinity Test)"
+      },
+      "themes": [
+        "knowledge-quest"
+      ],
+      "themes_proposed": [
+        "atomic-age-dilemma"
+      ],
+      "emphasis": 5,
+      "framing_notes": "The chapter frames the bomb's creation as a race against Germany and Japan won by scientific mobilization, giving Laurence's quasi-biblical eyewitness language ('the Birth of the World... Let there be light') the emotional climax of the section — awe rather than dread is the register at this stage; the moral reckoning is deferred to the following 'Hiroshima and Nagasaki' subsection. Divergence-watch: Japan's own lane (jp-nhk-nihonshi-07-taisho-showa-senzen, jp-kaisetsu-rekishisogo-kokusai-taishu-globalka) opens the same story already at the bomb's use, without this science-and-mobilization prelude.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax)",
+        "publisher": "Rice University",
+        "year": 2016,
+        "grade": "High School/AP",
+        "url": "https://openstax.org/details/books/world-history-volume-2",
+        "kind": "official-textbook"
+      },
+      "status": "verified",
+      "alignment": {
+        "global_key": "wwii",
+        "wikidata": "Q362"
+      }
+    },
+    {
+      "id": "us-wh-hiroshima-nagasaki-bombing-decision",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "The Atomic Bombings of Hiroshima and Nagasaki"
+      },
+      "date": {
+        "start": 1945,
+        "precision": "month",
+        "display": "August 6 and 9, 1945"
+      },
+      "location": [
+        "Hiroshima",
+        "Nagasaki",
+        "Japan",
+        "Pacific"
+      ],
+      "actors": [
+        "Harry S. Truman",
+        "Henry L. Stimson",
+        "George C. Marshall",
+        "Leo Szilard",
+        "Robert Oppenheimer"
+      ],
+      "summary_as_taught": "After Japan refused unconditional surrender despite Soviet entry into the war, President Truman authorized the use of atomic bombs against Japanese cities. On August 6, 1945, Little Boy destroyed Hiroshima instantly, killing more than 70,000 people outright and 100,000 in total once radiation deaths are counted; survivors recalled the blast burning victims' shadows into walls and concrete. Fat Man followed three days later at Nagasaki, killing 40,000 immediately and 70,000 in total. The chapter weighs several motives behind Truman's decision — invasion-casualty estimates of 500,000 to a million American lives, the desire to justify the Manhattan Project's expense, a wish to demonstrate American power to the Soviets, and, some historians suggest, anti-Asian sentiment — before Japan's surrender followed within days.",
+      "quote": {
+        "text": "Survivors referred to August 6 as “the day of two suns”; the blast was so bright that it burned the shadows of victims into walls and concrete.",
+        "locator": "Chapter 13, p. 562-564 (Dropping the Atomic Bomb)"
+      },
+      "themes": [
+        "never-again"
+      ],
+      "themes_proposed": [
+        "technological-superiority-strategy"
+      ],
+      "emphasis": 5,
+      "framing_notes": "The chapter is unusually candid about the multiplicity and messiness of Truman's motives — it lists strategic, financial, diplomatic, and possibly racial reasons side by side rather than settling on one — and quotes the Szilard petition's caution at length ('such attacks on Japan could not be justified... without seriously considering the moral responsibilities') alongside the Franck-committee-style scientific memo urging a demonstration first. Japanese civilian experience appears mainly through the single 'day of two suns' image; the chapter does not sustain survivor testimony the way Japan's own textbooks do. Also taught, independently, in U.S. History as us-atomic-bombing-hiroshima-nagasaki (which centers individual survivor accounts at greater length). Divergence-watch: Japan's lane (jp-pacific-war-defeat, jp-world-war-two-atomic-bomb) tells this from inside the defeat narrative, not the strategic-decision narrative this chapter foregrounds.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax)",
+        "publisher": "Rice University",
+        "year": 2016,
+        "grade": "High School/AP",
+        "url": "https://openstax.org/details/books/world-history-volume-2",
+        "kind": "official-textbook"
+      },
+      "status": "verified",
+      "alignment": {
+        "global_key": "atomic-bombings",
+        "wikidata": "Q488"
+      }
+    },
+    {
+      "id": "us-wh-yalta-conference-big-three",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "Carving Up Eastern Europe: The Percentages Agreement and Yalta"
+      },
+      "date": {
+        "start": 1944,
+        "end": 1945,
+        "precision": "year",
+        "display": "October 1944 – February 1945"
+      },
+      "location": [
+        "Yalta",
+        "Crimea",
+        "Soviet Union",
+        "Moscow"
+      ],
+      "actors": [
+        "Franklin D. Roosevelt",
+        "Winston Churchill",
+        "Joseph Stalin"
+      ],
+      "summary_as_taught": "Late in 1944, on a visit to Moscow, Churchill and Stalin secretly divided the Balkans into spheres of influence in the Percentages Agreement — Britain taking a 90 percent share of Greece, the Soviets 90 percent of Romania, and both splitting Hungary and Yugoslavia — a deal so awkward that Churchill urged Stalin to burn the paper afterward. Three months later, in February 1945, the Big Three met at Yalta in Soviet Crimea to plan the war's end: Roosevelt sought Soviet entry into the Pacific War and support for a new United Nations, Churchill pressed for free elections in Eastern Europe, and Stalin demanded a Soviet sphere of influence there, making his entry into the Pacific War conditional on U.S. recognition of Mongolian independence and Soviet interests in Manchuria's railways and Port Arthur — concessions agreed to without Chinese consent. The leaders adopted the Declaration on Liberated Europe promising restored governments and free elections, divided Germany and Berlin into occupation zones, and postponed the reparations question, with Roosevelt hoping the new United Nations could manage Soviet behavior afterward.",
+      "quote": {
+        "text": "Churchill thought Stalin should burn the document afterward because “it might be thought rather cynical if it seemed we had disposed of these issues, so fateful to millions of people, in such an offhand manner.”",
+        "locator": "Chapter 13, p. 556-557 (Victory in Europe and Plans for Peace)"
+      },
+      "themes": [
+        "one-earth"
+      ],
+      "themes_proposed": [
+        "great-power-dealmaking",
+        "deferred-reckoning"
+      ],
+      "emphasis": 4,
+      "framing_notes": "The chapter openly names the cynicism of the Percentages Agreement (Churchill's own words) and flags, in its own text, that the Manchuria concessions were 'agreed upon without Chinese representation or consent' — a self-critical detail, not softened. Also taught, independently, in U.S. History as us-yalta-conference. Divergence-watch: China's own lane (cn-yalta-un, 'The Yalta System and the founding of the United Nations') describes the identical settlement even-handedly but explicitly states it 'bears the clear mark of power politics' and 'seriously harmed the interests of some countries' — the same facts this US chapter reports neutrally, China's textbook names as a wound.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax)",
+        "publisher": "Rice University",
+        "year": 2016,
+        "grade": "High School/AP",
+        "url": "https://openstax.org/details/books/world-history-volume-2",
+        "kind": "official-textbook"
+      },
+      "status": "verified",
+      "alignment": {
+        "global_key": "wwii",
+        "wikidata": "Q362"
+      }
+    },
+    {
+      "id": "us-wh-dday-liberation-of-europe",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "D-Day and the Allied Drive to Victory in Europe"
+      },
+      "date": {
+        "start": 1944,
+        "end": 1945,
+        "precision": "day",
+        "display": "June 6, 1944 – May 8, 1945"
+      },
+      "location": [
+        "Normandy, France",
+        "Paris",
+        "Ardennes",
+        "Berlin, Germany",
+        "Auschwitz",
+        "Buchenwald",
+        "Dachau"
+      ],
+      "actors": [
+        "Dwight D. Eisenhower",
+        "Adolf Hitler",
+        "Eva Braun"
+      ],
+      "summary_as_taught": "After months of planning, the Allies launched the invasion of Normandy at 2 a.m. on June 6, 1944 — D-Day — with roughly 160,000 troops ashore within two days, breaking through German defenses and liberating Paris within two months. Eisenhower, so uncertain of success that he had written a resignation letter the night before in case the invasion failed, then raced Soviet forces toward Berlin from the west while Hitler gambled 200,000 troops and a thousand tanks on a final counteroffensive, the Battle of the Bulge, which achieved early surprise but exhausted Germany's last reserves. As Soviet troops liberated Auschwitz in January 1945 and American and British forces reached Buchenwald, Bergen-Belsen, and Dachau that April, Eisenhower toured the camps himself and arranged for American and British reporters to see them so the world would know of German atrocities. Hitler and Eva Braun, his wife of one day, committed suicide on April 30, 1945, and Germany's unconditional surrender followed within a week.",
+      "themes": [
+        "sacrifice",
+        "never-again"
+      ],
+      "emphasis": 5,
+      "framing_notes": "The chapter folds the discovery of the death camps directly into the military narrative of victory rather than treating it as a separate atrocity story — Eisenhower himself, already the protagonist of the D-Day narrative, is the one who 'arranges' press access to the camps, making Holocaust discovery part of the liberation story rather than its own reckoning. Also taught, independently and at greater length, in U.S. History as us-d-day-normandy and us-holocaust-liberation-dachau — this world-history telling compresses both into a single event.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax)",
+        "publisher": "Rice University",
+        "year": 2016,
+        "grade": "High School/AP",
+        "url": "https://openstax.org/details/books/world-history-volume-2",
+        "kind": "official-textbook"
+      },
+      "status": "verified",
+      "alignment": {
+        "global_key": "wwii",
+        "wikidata": "Q362"
+      }
+    },
+    {
+      "id": "us-wh-potsdam-conference-zones-reparations",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "The Potsdam Conference: Division of Germany and the Decision to Use the Bomb"
+      },
+      "date": {
+        "start": 1945,
+        "precision": "month",
+        "display": "July 17–August 2, 1945"
+      },
+      "location": [
+        "Potsdam",
+        "Berlin",
+        "Germany"
+      ],
+      "actors": [
+        "Harry S. Truman",
+        "Winston Churchill",
+        "Clement Attlee",
+        "Joseph Stalin"
+      ],
+      "summary_as_taught": "After Germany's surrender, the Big Three — now Truman in place of the deceased Roosevelt, and Britain's newly elected Attlee in place of Churchill — met at Potsdam to finalize occupation policy, dividing Germany and Berlin into four occupation zones under an Allied Control Council and agreeing to exchange western industrial production for eastern agricultural production, a plan that in practice let each zone drift toward its own interests. Truman, already suspicious of Roosevelt's concessions to Stalin, was informed at the conference of the Trinity Test's success and recorded in his July 25 diary his intention to strike only 'military objectives' rather than civilians. After issuing a demand for Japan's unconditional surrender, the Allies confirmed denazification, demilitarization, and reparations including forced labor, while postponing Poland's final borders.",
+      "quote": {
+        "text": "He and I are in accord. The target will be a purely military one and we will issue a warning statement asking the Japs to surrender and save lives.",
+        "locator": "Chapter 13, p. 560-561 (Truman's July 25, 1945 diary entry)"
+      },
+      "themes": [],
+      "themes_proposed": [
+        "occupation-governance"
+      ],
+      "emphasis": 4,
+      "framing_notes": "The chapter juxtaposes Truman's stated intent to spare civilians against the fact, reported two paragraphs later without comment, that Hiroshima and Nagasaki were 'both cities populated by civilians including women and children' — the contradiction is left for the reader to notice rather than stated outright. Truman is also drawn as more wary of Stalin than Roosevelt had been, setting up the reparations dispute (see the Aftermath: Europe event) as the seed of Cold War friction over Germany.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax)",
+        "publisher": "Rice University",
+        "year": 2016,
+        "grade": "High School/AP",
+        "url": "https://openstax.org/details/books/world-history-volume-2",
+        "kind": "official-textbook"
+      },
+      "status": "verified",
+      "alignment": {
+        "global_key": "wwii",
+        "wikidata": "Q362"
+      }
+    },
+    {
+      "id": "us-wh-human-toll-of-world-war-ii",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "The Human Toll of World War II"
+      },
+      "date": {
+        "start": 1945,
+        "precision": "year",
+        "display": "Reckoning made at war's end, 1945"
+      },
+      "location": [
+        "Germany",
+        "Japan",
+        "China",
+        "United States",
+        "United Kingdom",
+        "Soviet Union"
+      ],
+      "actors": [],
+      "summary_as_taught": "As the fighting ended, the chapter totals the war's cost country by country: Germany lost 5.5 million military dead and as many as three million civilians; Japan lost 2.1 million military and another million civilians; China's military deaths are estimated as high as four million alongside sixteen million civilian deaths; and the United States and United Kingdom lost 416,000 and 384,000, respectively. The Soviet Union suffered worst of all, with 8.8 to 10.7 million military deaths and more than thirteen million civilians killed by combat, starvation, or disease — a toll the chapter says arguably exceeded any single other country's.",
+      "themes": [
+        "endurance"
+      ],
+      "emphasis": 4,
+      "framing_notes": "By walking through casualties nation by nation rather than giving one global figure, the chapter foregrounds the Soviet Union's disproportionate sacrifice ('suffered more than any other single country') even though the war is remembered in U.S. classrooms chiefly through the Pacific theater and the bomb. China's sixteen million civilian dead — far exceeding American losses — receives a single clause, with no discussion of the Sino-Japanese theater that produced it. Divergence-watch: China's own lane dates the war's Asian outbreak to 7 July 1937, years before this chapter's 1939 frame (see data/global-events.json, wwii key note).",
+      "source": {
+        "title": "World History Volume 2 (OpenStax)",
+        "publisher": "Rice University",
+        "year": 2016,
+        "grade": "High School/AP",
+        "url": "https://openstax.org/details/books/world-history-volume-2",
+        "kind": "official-textbook"
+      },
+      "status": "verified",
+      "alignment": {
+        "global_key": "wwii",
+        "wikidata": "Q362"
+      }
+    },
+    {
+      "id": "us-wh-postwar-europe-justice-reparations-displacement",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "Postwar Europe: War-Crimes Justice, the Reparations Divide, and Mass Displacement"
+      },
+      "date": {
+        "start": 1945,
+        "end": 1946,
+        "precision": "year",
+        "display": "1945–1946"
+      },
+      "location": [
+        "Nuremberg, Germany",
+        "East Germany",
+        "Poland",
+        "British Mandate of Palestine"
+      ],
+      "actors": [
+        "Britain",
+        "Soviet Union",
+        "United States",
+        "Joseph Stalin"
+      ],
+      "summary_as_taught": "Victors' justice, economic retribution, and the fate of the displaced defined postwar Europe. In August 1945, Britain, the Soviet Union, and the United States created the International Military Tribunal; the Nuremberg Trials convicted nineteen of twenty-two indicted individuals, with sentences from fifteen years to death. Economically, the Soviets stripped their occupation zone of anything useful for rebuilding at home, leaving East Germany impoverished, while the Western Allies began rebuilding their own zones' industries — a divergence Stalin read as capitalist hostility. Millions of displaced people were forcibly repatriated, including Cossacks, Ukrainians, and Russians returned to the USSR under the controversial 'Operation Keelhaul' with the likelihood of harsh treatment, while 250,000 Jewish Holocaust survivors languished in displaced-persons camps because their home countries would not take them back; about 80,000 eventually reached the United States and more than 100,000 the British Mandate of Palestine.",
+      "quote": {
+        "text": "Efforts were also made to establish some measure of justice via war crimes trials. In August 1945, Britain, the Soviet Union, and the United States agreed to create the International Military Tribunal to try Germans accused of committing war crimes, crimes against peace, and crimes against humanity.",
+        "locator": "Chapter 13, p. 565-567 (The Aftermath: Europe)"
+      },
+      "themes": [
+        "rule-of-law",
+        "uprooted"
+      ],
+      "emphasis": 4,
+      "framing_notes": "The chapter treats justice, economic retribution, and displacement as one continuous postwar reckoning, but keeps its account of Operation Keelhaul and the stalled resettlement of Jewish survivors clinical and brief next to the fuller Nuremberg narrative — the same sentence that names the British Mandate of Palestine as a destination for Holocaust survivors does not connect that resettlement to the conflict it would help produce there three years later.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax)",
+        "publisher": "Rice University",
+        "year": 2016,
+        "grade": "High School/AP",
+        "url": "https://openstax.org/details/books/world-history-volume-2",
+        "kind": "official-textbook"
+      },
+      "status": "verified",
+      "alignment": {
+        "global_key": "wwii",
+        "wikidata": "Q362"
+      }
+    },
+    {
+      "id": "us-wh-occupation-japan-macarthur-democratization",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "The Allied Occupation of Japan: Demilitarization and Democratization"
+      },
+      "date": {
+        "start": 1945,
+        "end": 1952,
+        "precision": "year",
+        "display": "1945–1952"
+      },
+      "location": [
+        "Tokyo",
+        "Japan"
+      ],
+      "actors": [
+        "Douglas MacArthur",
+        "Emperor Hirohito",
+        "General Yoshijirō Umezu"
+      ],
+      "summary_as_taught": "Following Japan's surrender on September 2, 1945, General Douglas MacArthur, as Supreme Commander for the Allied Powers, oversaw a six-year occupation designed to demilitarize, democratize, and reform Japanese society — immediately repealing the Peace Preservation Law, disbanding the Special Police, and releasing political prisoners. On New Year's Day 1946, Emperor Hirohito publicly renounced his divinity, declaring that ties to the Japanese people rested on 'mutual trust' rather than 'legends and myths.' MacArthur's 1947 Constitution made the emperor a figurehead, vested sovereign power in an elected two-chamber Diet, guaranteed women's suffrage, and permanently barred Japan from waging war, while land reform turned tenant farmers into owners and unions gained new standing. The chapter credits the reforms' durability to Japanese society bending the imposed system to its own habits of mind rather than merely submitting to it.",
+      "quote": {
+        "text": "The Constitution imposed by MacArthur and his Government Section in 1947 was the sort of fundamental change no single group in Japan itself could have effected.",
+        "locator": "Chapter 13, p. 568-569 (The Aftermath: Japan)"
+      },
+      "themes": [
+        "reform",
+        "state-building"
+      ],
+      "emphasis": 4,
+      "framing_notes": "The chapter presents MacArthur's occupation as successful, imposed nation-building that Japanese society ultimately accepted and adapted — crediting both U.S. design and Japanese agency. It does not dwell on the occupation's suppression of the political left, nor on Japan's quiet rearmament that began during the Korean War. Divergence-watch: Japan's own lane teaches the same reforms from inside as jp-occupation-reforms and jp-constitution-enactment, and continues the story its own way through jp-cold-war-korean-war — the U.S. chapter's arc ends with successful democratization, while Japan's textbook carries the story forward into how the Korean War revived its economy.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax)",
+        "publisher": "Rice University",
+        "year": 2016,
+        "grade": "High School/AP",
+        "url": "https://openstax.org/details/books/world-history-volume-2",
+        "kind": "official-textbook"
+      },
+      "status": "verified",
+      "alignment": {
+        "global_key": "wwii",
+        "wikidata": "Q362"
+      }
+    }
+  ]
+}

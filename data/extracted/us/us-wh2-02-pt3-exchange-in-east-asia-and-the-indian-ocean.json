@@ -1,0 +1,385 @@
+{
+  "_note": "Tier-3 audit: dual-jurisdiction merge of deepseek (CN-jurisdiction) + Haiku (US-jurisdiction) drafts on this 19-page unit (sakoku, Ming-Qing transition, Joseon Korea). Both drafters converged on the same six passages but disagreed on Japan's split (deepseek: 1 merged event; haiku: 3 events, missing the Qing/Macartney close entirely). Kept the Qing-Macartney event (haiku dropped it) and re-merged Japan into one throughline (freeing room under the 8-event cap). Two textbook-weighted passages neither drafter surfaced were restored: the opening paragraphs on the Dutch conquest and depopulation of the Banda Islands (a full page of colonial violence, structurally the tail of pt2's spice-trade material), and the 'Dueling Voices' primary-source box pairing Chinese and Japanese conduct literature for women. One verbatim error caught and repaired (see us-ming-collapse-manchu-conquest). See CONSOLIDATION-LEDGER.md.",
+  "events": [
+    {
+      "id": "us-japan-three-unifiers",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "The Three Unifiers of Japan",
+        "local": "日本の三英傑"
+      },
+      "date": {
+        "start": 1560,
+        "end": 1603,
+        "precision": "year",
+        "display": "1560s–1603"
+      },
+      "location": [
+        "Japan (Honshu, Kyushu, etc.)"
+      ],
+      "actors": [
+        "Oda Nobunaga",
+        "Toyotomi Hideyoshi",
+        "Tokugawa Ieyasu",
+        "Ashikaga shoguns",
+        "daimyos",
+        "samurai"
+      ],
+      "summary_as_taught": "From incessant internal strife in the 1400s, powerful samurai called daimyos ruled their territories as independent kingdoms. Oda Nobunaga began uniting Japan, using European guns to defeat rivals. After his assassination, Toyotomi Hideyoshi completed unification and disarmed non-samurai. Tokugawa Ieyasu finally consolidated power after the Battle of Sekigahara (1600), becoming shogun and establishing the Tokugawa shogunate, which brought peace and prosperity.",
+      "quote": {
+        "text": "In 1575, at the Battle of Nagashino, he and his vassal Tokugawa Ieyasu used companies of samurai armed with European guns to defeat the warriors of the Takeda clan.",
+        "translation_en": "",
+        "locator": "58–59"
+      },
+      "themes": [
+        "inner-war",
+        "unification"
+      ],
+      "emphasis": 5,
+      "framing_notes": "The textbook presents Japan's unification as a positive outcome after chaos, emphasizing the role of new military technology (guns) and the consolidation of power under a strong central government. The three unifiers are portrayed as decisive leaders who ended violence.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax) (pp. 56-74)",
+        "publisher": "OpenStax, Rice University",
+        "year": 2024,
+        "grade": "college",
+        "url": "https://openstax.org/details/books/world-history-volume-2",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-japan-christianity-sakoku",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "Conversion, the Twenty-Six Martyrs, and Sakoku: Japan closes its doors",
+        "local": "キリシタン追放と鎖国"
+      },
+      "date": {
+        "start": 1543,
+        "end": 1639,
+        "precision": "year",
+        "display": "1543-1639"
+      },
+      "location": [
+        "Japan",
+        "Nagasaki",
+        "Kyushu",
+        "Dejima Island"
+      ],
+      "actors": [
+        "Portuguese merchants",
+        "Jesuit missionaries",
+        "Gaspar Vilela",
+        "Toyotomi Hideyoshi",
+        "Tokugawa Ieyasu",
+        "Twenty-Six Martyrs",
+        "Dutch merchants"
+      ],
+      "summary_as_taught": "Portuguese ships reached Japan in 1543 seeking trade and converts; Jesuit missionaries like Gaspar Vilela learned Japanese and won more than 100,000 converts by 1600, with Nagasaki becoming the most Christianized city in the country. Many daimyo tolerated or embraced Christianity chiefly to secure European guns, but the shogun Toyotomi Hideyoshi grew suspicious of the faith — alarmed after a shipwrecked Spanish captain in 1596 described how conversion had preceded conquest in the Americas — and had twenty-six Christians, mostly Japanese, crucified at Nagasaki in 1597; they are remembered as the Twenty-Six Martyrs of Japan. His successor Tokugawa Ieyasu outlawed Christianity outright in 1614 and, fearing conspiracies among Christian daimyo, closed Japan almost entirely to foreigners: the Portuguese were expelled by 1639, Japanese were forbidden to leave, and only the Dutch — confined to a walled compound on Dejima Island — were still allowed to trade. Even so, 'Dutch learning' kept a narrow channel of Western science and medicine open for the next two centuries.",
+      "quote": {
+        "text": "Japan is the country of the gods, but has been receiving false teachings from Christian countries. This cannot be tolerated any further.",
+        "translation_en": "",
+        "locator": "60"
+      },
+      "themes": [
+        "martyrdom"
+      ],
+      "themes_proposed": [
+        "turning-inward"
+      ],
+      "emphasis": 5,
+      "framing_notes": "The textbook frames Hideyoshi's and Ieyasu's fear of Christianity as a rational calculation about foreign conquest (citing Spain's American precedent explicitly), not intolerance for its own sake, and stresses that Dutch trade and 'Dutch learning' kept a narrow window open — sakoku reads here as guarded, not total, isolation. Note the convergent choice within this same unit: Ming China's Hongwu (tribute-only trade) and Qing China's Macartney refusal (see us-qing-consolidation-kangxi-macartney, this same file) make the identical 'shut the door on outsiders' decision this textbook narrates for Japan — three East Asian states, one impulse, told back to back.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax) (pp. 56-74)",
+        "publisher": "OpenStax, Rice University",
+        "year": 2024,
+        "grade": "college",
+        "url": "https://openstax.org/details/books/world-history-volume-2",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-dutch-banda-massacre",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "The Dutch conquest and depopulation of the Banda Islands",
+        "local": ""
+      },
+      "date": {
+        "start": 1609,
+        "end": 1621,
+        "precision": "year",
+        "display": "1609-1621"
+      },
+      "location": [
+        "Banda Islands, Indonesia"
+      ],
+      "actors": [
+        "Dutch East India Company",
+        "Bandanese",
+        "Japanese mercenaries"
+      ],
+      "summary_as_taught": "When Dutch negotiators were killed trying to establish a fortress in the Banda Islands in 1609, the Dutch East India Company returned in 1621 and forced a treaty on the Bandanese. When the islanders violated its terms, Dutch soldiers and Japanese mercenaries killed the community's leaders and burned their villages; survivors were forced to fell their own sago-palm food trees and plant nutmeg in their place. The land was redistributed to Dutch colonists and worked by enslaved Southeast Asians, indentured Europeans, and convict laborers, while on every island but Ambon, growing or selling cloves without Company permission carried the death penalty.",
+      "quote": {
+        "text": "When the Bandanese violated the treaty’s terms, Dutch soldiers and Japanese mercenaries killed many of the community’s most important leaders and burned their villages. The surviving islanders were forced to cut down sago palm trees, a valuable source of food, and plant spice trees in their place.",
+        "translation_en": "",
+        "locator": "56"
+      },
+      "themes": [],
+      "themes_proposed": [
+        "colonial-conquest"
+      ],
+      "emphasis": 3,
+      "framing_notes": "The textbook narrates this in the same clinical register as the rest of the trade-route material — the killing of the community's leaders sits beside sentences about nutmeg prices, with no editorializing about the violence. It is presented as background to why the Dutch spice monopoly ultimately failed (winds and seabirds spread the trees the Dutch tried to contain), not as a wound remembered by anyone; the Bandanese themselves have no voice in this telling.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax) (pp. 56-74)",
+        "publisher": "OpenStax, Rice University",
+        "year": 2024,
+        "grade": "college",
+        "url": "https://openstax.org/details/books/world-history-volume-2",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-zheng-he-tributary-voyages",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "Zheng He's Voyages and the Ming Turn Inward",
+        "local": "鄭和の航海"
+      },
+      "date": {
+        "start": 1405,
+        "end": 1433,
+        "precision": "year",
+        "display": "1405–1433"
+      },
+      "location": [
+        "Indian Ocean: China to East Africa, Arabia, India, Southeast Asia"
+      ],
+      "actors": [
+        "Zheng He",
+        "Yongle Emperor",
+        "Xuande Emperor",
+        "Ming court factions"
+      ],
+      "summary_as_taught": "Between 1405 and 1433 the Yongle emperor sent the palace eunuch Zheng He on seven massive tribute-gathering voyages across the Indian Ocean — the first fleet alone counted 317 ships and 27,000 sailors, soldiers, scholars, craftspeople, and fortune-tellers. The fleets traded silk and porcelain for goods like rhinoceros horn and ivory, carried foreign diplomats back to the Ming court, and once returned with a giraffe as tribute. After Yongle's death, court factions worried about the expense and the influence of outsiders; following Zheng He's own death his charts were destroyed and the fleet left to rot, ending China's era of state-sponsored ocean voyaging for centuries.",
+      "quote": {
+        "text": "The first fleet departed in 1405. It consisted of 317 ships and 27,000 people, including sailors, soldiers, scholars, craftspeople, and fortune-tellers.",
+        "translation_en": "",
+        "locator": "64"
+      },
+      "themes": [
+        "exploration",
+        "golden-age"
+      ],
+      "emphasis": 4,
+      "framing_notes": "The scale ('317 ships and 27,000 people') is offered without comparison to Europe, but this is the same admiral and decade taught from Malacca's vantage as us-malacca-zheng-he-ming-protection (this lane's wh2-02-pt2, the port that received Zheng He's protection) and from the Ming court's vantage again in wh1-17-pt2 as us-zheng-he-voyages (gifts of porcelain, silk, and tribute of exotic animals). China's own textbooks (cn-zheng-he-voyages, cn-zheng-he-maritime-peak, cn-zheng-he-voyages-liang-qichao) teach the same admiral as a national maritime hero; 'zheng-he-voyages' remains an unregistered candidate alignment key (data/global-events.json _candidates) with, after this unit, three separate US-side tellings alone.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax) (pp. 56-74)",
+        "publisher": "OpenStax, Rice University",
+        "year": 2024,
+        "grade": "college",
+        "url": "https://openstax.org/details/books/world-history-volume-2",
+        "kind": "official-textbook"
+      },
+      "status": "verified",
+      "alignment": {
+        "global_key": "zheng-he-voyages"
+      }
+    },
+    {
+      "id": "us-ming-collapse-manchu-conquest",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "The Collapse of the Ming and the Manchu Conquest",
+        "local": "明の滅亡と満洲の征服"
+      },
+      "date": {
+        "start": 1627,
+        "end": 1683,
+        "precision": "year",
+        "display": "1627–1683"
+      },
+      "location": [
+        "China; Beijing; Manchu homeland; Liaodong Peninsula"
+      ],
+      "actors": [
+        "Li Zicheng",
+        "Zhang Xianzhong",
+        "Wu Sangui",
+        "Nurhaci",
+        "Hong Taiji",
+        "Ming emperors",
+        "Manchu forces"
+      ],
+      "summary_as_taught": "The Ming dynasty faced internal crises: Little Ice Age crop failures, silver shortage, and government corruption. Rebellions by peasants and soldiers, most notably Li Zicheng's army, seized Beijing in 1644, and the last Ming emperor hanged himself. Li declared himself ruler but was soon defeated by Manchu forces under General Wu Sangui, who defected and let them through the Great Wall. The Manchus established the Qing dynasty, but full control of southern China took until 1683.",
+      "quote": {
+        "text": "In April 1644, Li Zicheng’s peasant army seized Beijing. In desperation, the last Ming emperor hanged himself in the palace garden after killing most of his family.",
+        "translation_en": "",
+        "locator": "68-69"
+      },
+      "themes": [
+        "inner-war",
+        "unification"
+      ],
+      "emphasis": 4,
+      "framing_notes": "The collapse is framed as environmental and administrative failure (Little Ice Age famine, an empty treasury, official corruption) rather than defeat by an external enemy, and the Manchu conquest as integration rather than rupture. QUOTE-REPAIR: the deepseek draft misquoted this scene as 'In despair, the last Ming emperor hanged himself' — the source reads 'In desperation'; corrected here.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax) (pp. 56-74)",
+        "publisher": "OpenStax, Rice University",
+        "year": 2024,
+        "grade": "college",
+        "url": "https://openstax.org/details/books/world-history-volume-2",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-qing-consolidation-kangxi-macartney",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "Qing Consolidation under Kangxi and the Macartney Refusal",
+        "local": "康熙帝と清朝の安定"
+      },
+      "date": {
+        "start": 1661,
+        "end": 1796,
+        "precision": "era",
+        "display": "1661–1796 (Kangxi through Qianlong)"
+      },
+      "location": [
+        "China; Beijing; Guangzhou; Taiwan; Tibet; Xinjiang"
+      ],
+      "actors": [
+        "Kangxi Emperor",
+        "Yongzheng Emperor",
+        "Qianlong Emperor",
+        "Jesuit missionaries",
+        "Lord George Macartney"
+      ],
+      "summary_as_taught": "The early Qing emperors proved effective rulers: Kangxi toured his new domain, co-administered with Han Chinese officials, and tolerated Christianity so long as Chinese converts kept venerating their ancestors. His successors Yongzheng and Qianlong secured Qing finances and pushed a Confucian revival, banning 'morally suspect' novels and prizing filial devotion. Like the Ming before them, the Qing kept contact with the outside world tightly controlled — after 1759 foreign traders could deal only through Guangzhou's official merchant guild — and when Britain's Lord Macartney arrived in 1793 seeking equal diplomatic relations, Qianlong received him as a vassal's envoy and refused: China, he said, already had everything it needed.",
+      "quote": {
+        "text": "Qianlong announced that he was willing to accept the British monarch as a vassal but did not consider him an equal. He also refused Britain’s request to establish a permanent embassy in China.",
+        "translation_en": "",
+        "locator": "72"
+      },
+      "themes": [
+        "state-building",
+        "tolerance"
+      ],
+      "emphasis": 4,
+      "framing_notes": "Qing tolerance of Christianity is shown as conditional and later revoked once the Vatican demanded Chinese converts abandon ancestor veneration — a limit the book notes without comment. The Macartney refusal ('China... already had everything it needed, and Britain had nothing of value to offer') is given the chapter's closing word on Qing foreign policy — the closed door that this lane's Opium War unit (us-wh2-06-pt2) will show Britain later breaking open by force.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax) (pp. 56-74)",
+        "publisher": "OpenStax, Rice University",
+        "year": 2024,
+        "grade": "college",
+        "url": "https://openstax.org/details/books/world-history-volume-2",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-korea-joseon-culture-sejong",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "Korea's Joseon Dynasty: Cultural and Scientific Achievements",
+        "local": "朝鮮王朝の文化的功績"
+      },
+      "date": {
+        "start": 1392,
+        "end": 1800,
+        "precision": "era",
+        "display": "1392–c. 1800"
+      },
+      "location": [
+        "Korea; Hall of Worthies"
+      ],
+      "actors": [
+        "Yi Seong-gye (King Taejo)",
+        "King Sejong",
+        "Jang Yeong-Sil",
+        "yangban",
+        "seonbi",
+        "Silhak scholars"
+      ],
+      "summary_as_taught": "After seizing power in 1392, Yi Seong-gye established the Joseon dynasty and embraced Confucianism, creating a rigid class system dominated by the yangban. Under King Sejong (r. 1418–1450), Korea experienced a golden age of science and invention: rain gauges, sundials, water clocks, astronomical observatories, and the development of hangul, the Korean alphabet, to promote literacy among commoners. Later, the Silhak movement promoted practical learning and social reform, emphasizing Korean identity and welfare of the people.",
+      "quote": {
+        "text": "Hangul, which Sejong introduced in 1446, was intended to be used by common people instead of the Chinese characters with which the elite yangban wrote.",
+        "translation_en": "",
+        "locator": "73–74"
+      },
+      "themes": [
+        "knowledge-quest",
+        "golden-age",
+        "reform"
+      ],
+      "emphasis": 4,
+      "framing_notes": "The textbook highlights Korea's cultural and scientific achievements as a source of national pride, particularly the invention of hangul and the scientific instruments developed under Sejong. The Silhak movement is presented as a reformist response to elite conflict and Chinese cultural dominance, reinforcing a distinct Korean identity.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax) (pp. 56-74)",
+        "publisher": "OpenStax, Rice University",
+        "year": 2024,
+        "grade": "college",
+        "url": "https://openstax.org/details/books/world-history-volume-2",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-dueling-voices-women-china-japan",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "Dueling Voices: prescribing women's conduct in Ming China and Tokugawa Japan",
+        "local": ""
+      },
+      "date": {
+        "start": 1500,
+        "end": 1699,
+        "precision": "era",
+        "display": "16th–17th century"
+      },
+      "location": [
+        "China",
+        "Japan"
+      ],
+      "actors": [
+        "Lü Kun",
+        "Kaibara Ekken"
+      ],
+      "summary_as_taught": "As Ming China and Tokugawa Japan grew wealthier and more socially fluid, both societies produced conduct literature policing elite women's behavior. The Chinese scholar Lü Kun's Models for the Inner Quarters warns that women 'in the inner quarters' had ceased to be 'governed by rites and laws,' whether coarse-mannered or extravagant; Japan's Kaibara Ekken's The Great Learning for Women instructs a wife to rise early, work constantly at weaving and sewing, and avoid luxury, since 'if the wife is evil and profligate, the house will be ruined.' The textbook presents the two texts side by side as a shared East Asian anxiety about women's conduct amid rapid commercial change.",
+      "quote": {
+        "text": "A woman must always be on the alert and keep a strict watch over her own conduct. In the morning she must rise early and at night go late to rest.",
+        "translation_en": "",
+        "locator": "67-68"
+      },
+      "themes": [
+        "critical-eye"
+      ],
+      "themes_proposed": [
+        "women-conduct-literature"
+      ],
+      "emphasis": 2,
+      "framing_notes": "A 'Dueling Voices' primary-source box explicitly pairs a Chinese and a Japanese text so students compare them directly — the same critical-eye pedagogy the book uses elsewhere for contested episodes (e.g. Iran's Chaldiran box, ir-chaldiran / chaldiran-1514). Both texts are prescriptive rather than descriptive: neither claims to report how women actually behaved, only how male scholars believed they should.",
+      "source": {
+        "title": "World History Volume 2 (OpenStax) (pp. 56-74)",
+        "publisher": "OpenStax, Rice University",
+        "year": 2024,
+        "grade": "college",
+        "url": "https://openstax.org/details/books/world-history-volume-2",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    }
+  ]
+}

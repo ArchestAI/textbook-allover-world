@@ -45,6 +45,8 @@ must be a spirit several countries actually teach.
 | `rule-of-law` | Law set above rulers, carved to last | Hammurabi's stele as taught in Cairo and Beijing · Magna Carta in China's own civics |
 | `popular-sovereignty` | Power answers to the people | Duke Shao's "damming the people's mouths" warning (CN) · Athens' ostracism as China teaches it · Egypt's 1805 popular installation of a governor |
 | `ethnic-fusion` | Peoples merging into one nation, honored | 民族交融 across China's dynastic units · Mexico's mestizaje |
+| `maat-justice` | The scale that weighs every heart — justice as cosmic order | Ma'at from Horemheb's edict to the vizier's charge and the afterlife judgment (EG) · the pharaoh as guarantor of order as the US book teaches it |
+| `guardians-of-memory` | Saving the records when the world would burn them | the Palace Museum and Beijing Library foundings, Alexandria's Museum as China teaches it (CN) · Timbuktu's manuscript rescuers, 2012 (US telling) |
 
 ## Usage rules
 1. Tag the spirit **the textbook itself attaches** to the event, not the one we think fits.

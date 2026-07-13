@@ -1,0 +1,253 @@
+{
+ "_note": "US World History Volume 1, Chapter 9 Part 3: North Africa's Mediterranean and Trans-Saharan Connections, OpenStax, extracted 2026-07-13, audited 2026-07-13 (draft was deepseek, mechanically clean; semantic audit added 3 events for major omitted sections — Carthage/Amazigh peoples, the Cleopatra primary-source box, and the Vandal/Islamic conquests — and cross-referenced Cleopatra against this same book's ch.7 telling and the EG lane).",
+ "events": [
+  {
+   "id": "us-carthage-phoenicians-amazigh-republic",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "Carthage: Phoenician Trade, the Amazigh Peoples, and a Praised Republic"
+   },
+   "date": {
+    "start": -1000,
+    "end": -300,
+    "precision": "era",
+    "display": "c. 1000–300 BCE"
+   },
+   "location": ["Carthage", "Tunisia", "Maghreb", "Mediterranean"],
+   "actors": ["Phoenicians", "Amazigh (Berber) peoples", "Aristotle"],
+   "summary_as_taught": "Phoenician traders from the Levant founded a Mediterranean-wide network of coastal settlements beginning in the tenth century BCE, crowned in 814 BCE by Carthage, whose position on the Tunisian coast let it dominate western Mediterranean trade; by 300 BCE it controlled dozens of coastal towns across a thousand miles of coastline, and its republican government — a mix of monarchy, aristocracy, and democracy after an early transition from kingship — was praised by Aristotle as a model constitution. The Maghreb's indigenous peoples, dismissively lumped by Carthaginians, Greeks, and Romans under the term 'Berber' (from a word meaning 'barbarian'), were in fact a wide range of distinct societies — the Mauri, Massylii, Garamantes (who built their own urban civilization in the Libyan Fezzan) and others who called themselves Amazigh, or Imazighen; over centuries some adopted Carthaginian language and customs, even founding their own Carthage-influenced states like Mauretania, while Carthage moved from paying them tribute to subjugating them after 480 BCE.",
+   "quote": {
+    "text": "The Carthaginian republic was singled out for praise by the Greek philosopher Aristotle, who considered it the perfect balance between monarchy, aristocracy, and democracy.",
+    "locator": "Chapter 9, Section 9.4 (North Africa and Egypt), p. 396"
+   },
+   "themes": ["critical-eye", "state-building"],
+   "emphasis": 4,
+   "framing_notes": "The textbook explicitly corrects its own field's terminology in a footnote, naming 'Berber' as a term many indigenous North Africans reject in favor of Amazigh/Imazighen, and commits to using the preferred term going forward — a rare moment of the book auditing its own vocabulary rather than the past's. Divergence-watch: the Greek lane's own telling of this era (gr-first-punic-war) picks up the story once Rome enters, narrated from the Sicilian-Greek vantage point rather than Carthage's own founding and government, which only this chapter covers.",
+   "source": {
+    "title": "World History Volume 1 (OpenStax) (pp. 394-397)",
+    "url": "https://openstax.org/details/books/world-history-volume-1",
+    "year": 2024,
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-second-punic-war",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "Hannibal's Invasion of Italy and the Second Punic War"
+   },
+   "date": {
+    "start": -218,
+    "end": -202,
+    "precision": "year",
+    "display": "218–202 BCE"
+   },
+   "location": ["Italy", "North Africa", "Spain"],
+   "actors": ["Hannibal Barca", "Scipio Africanus", "Carthaginian army", "Roman Republic"],
+   "summary_as_taught": "In the Second (Hannibalic) Punic War, the Carthaginian general Hannibal Barca invaded Italy with tens of thousands of soldiers and dozens of war elephants and, for over a decade, crushed Roman armies at Trebia, Lake Trasimene, and Cannae — one of history's most lethal single days of battle — without ever forcing a decisive victory. The deadlock broke only when the Roman general Scipio carried the war to Carthage itself, pulling Hannibal back to defend North Africa, where Rome finally won at Zama in 202 BCE, earning Scipio the name 'Africanus'; five decades later, urged on by Cato the Censor, Rome returned to raze Carthage entirely in the Third Punic War (149-146 BCE), making the province's new capital nearby Tunis.",
+   "quote": {
+    "text": "For over a decade, Hannibal terrorized the Romans, destroying their armies at Trebia (218 BCE), Lake Trasimene (217 BCE), and, in one of the most lethal battle days in history, the village of Cannae in 216 BCE.",
+    "locator": "Chapter 9, Section 9.4 (North Africa and Egypt), p. 398"
+   },
+   "themes": ["heroism"],
+   "emphasis": 4,
+   "framing_notes": "The textbook presents Hannibal as a formidable commander whose tactical brilliance nonetheless could not translate into strategic victory, narrating the war through battles and Roman response without moral framing of either side. Divergence-watch: the Greek lane's own account (gr-first-punic-war) covers the earlier First Punic War from Sicily's Greek cities; this US chapter skips straight to the more famous Hannibalic war.",
+   "source": {
+    "title": "World History Volume 1 (OpenStax) (pp. 397-398)",
+    "url": "https://openstax.org/details/books/world-history-volume-1",
+    "year": 2024,
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-roman-breadbasket",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "The Breadbasket of Rome: Agricultural Development of North Africa"
+   },
+   "date": {
+    "start": -146,
+    "end": 400,
+    "precision": "era",
+    "display": "c. 146 BCE–4th century CE"
+   },
+   "location": ["North Africa (Maghreb)"],
+   "actors": ["Roman administrators", "indigenous farmers"],
+   "summary_as_taught": "After Rome destroyed Carthage in 146 BCE and absorbed North Africa, it demanded far more from the Maghreb's interior than Carthage ever had: within decades, Roman-developed farms were producing hundreds of thousands of gallons of olive oil and millions of tons of wheat a year to feed the capital, earning the region the nickname 'the breadbasket of Rome.' This intensified agriculture brought individual land ownership, large seasonal nomad migrations to the coastal plains for work, and Roman limes — fortified frontier lines — built to manage the resulting movement of people and livestock and protect crops, while old Phoenician coastal cities found new life as shipping hubs for produce bound for Rome.",
+   "quote": {
+    "text": "This bounty earned North Africa the nickname \"the breadbasket of Rome.\"",
+    "locator": "Chapter 9, Section 9.4 (North Africa and Egypt), p. 399"
+   },
+   "themes": [],
+   "emphasis": 3,
+   "framing_notes": "The textbook describes Roman agricultural intensification in neutral, structural terms — production figures, land tenure, frontier administration — without editorializing about its effect on indigenous North Africans beyond noting the new controls (limes, land ownership) it required.",
+   "source": {
+    "title": "World History Volume 1 (OpenStax) (p. 399)",
+    "url": "https://openstax.org/details/books/world-history-volume-1",
+    "year": 2024,
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-museum-alexandria",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "The Museum of Alexandria: Center of Hellenistic Learning"
+   },
+   "date": {
+    "start": -300,
+    "end": -100,
+    "precision": "era",
+    "display": "c. 3rd–1st century BCE"
+   },
+   "location": ["Alexandria, Egypt"],
+   "actors": ["Ptolemy I", "Eratosthenes", "scholars of the Museum"],
+   "summary_as_taught": "After Alexander's death, his general Ptolemy took Egypt, styled his dynasty as pharaohs to claim legitimacy, and built a cosmopolitan capital at Alexandria that drew Greek and Jewish settlers alongside Egyptians. Its intellectual centerpiece was the Museon or Museum of Alexandria, home to the ancient world's largest library — some 700,000 scrolls — plus anatomy and astronomy laboratories that made it, in the textbook's telling, the successor to Athens's Academy as the center of ancient learning: it was there that scholars fixed the canonical text of Homer's Iliad and that Eratosthenes calculated Earth's circumference to within a few percent of the true figure. Ptolemy cemented his religious legitimacy by seizing Alexander's body for an Alexandria tomb, declaring him a god, and creating the syncretic deity Serapis — fusing Osiris, Apis, Zeus, and Helios — to give Greek and Egyptian subjects common devotional ground.",
+   "quote": {
+    "text": "It was at the Museon, for example, that the canonical versions of Homer's Iliad were identified, and that Eratosthenes developed his geographic understanding of the earth and estimated its circumference as between 24,500 and 29,000 miles (today we know it is 24,900 miles).",
+    "locator": "Chapter 9, Section 9.4 (North Africa and Egypt), p. 401"
+   },
+   "themes": ["golden-age", "knowledge-quest"],
+   "emphasis": 4,
+   "framing_notes": "The textbook narrates the Museum with evident admiration, explicitly framing it as displacing Athens as the ancient world's intellectual capital, while also treating Ptolemaic religious policy (Alexander's cult, Serapis) as a calculated legitimacy strategy rather than sincere piety alone.",
+   "source": {
+    "title": "World History Volume 1 (OpenStax) (pp. 399-401)",
+    "url": "https://openstax.org/details/books/world-history-volume-1",
+    "year": 2024,
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-cleopatra",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "Cleopatra VII: The Last Pharaoh"
+   },
+   "date": {
+    "start": -69,
+    "end": -30,
+    "precision": "year",
+    "display": "69–30 BCE"
+   },
+   "location": ["Alexandria, Egypt"],
+   "actors": ["Cleopatra VII", "Julius Caesar", "Marc Antony", "Octavian"],
+   "summary_as_taught": "Cleopatra VII, the last Ptolemaic ruler, spoke over a dozen languages and was the only Greek ruler of Egypt fluent in Egyptian itself; politically ambitious and determined to preserve Egyptian autonomy against Rome, she allied first with Julius Caesar (bearing him a son, Caesarion) and, after Caesar's assassination, with Marc Antony, whose escalating rivalry with Octavian erupted into civil war. Defeated at the naval Battle of Actium in 31 BCE, Antony and Cleopatra fled to Egypt; when Octavian invaded in 30 BCE, both died by suicide, ending the Ptolemaic dynasty and opening the era of Roman Egypt.",
+   "quote": {
+    "text": "A brilliant politician with a strong character, Cleopatra spoke upward of a dozen languages and was the only Greek ruler of Egypt fluent in Egyptian.",
+    "locator": "Chapter 9, Section 9.4 (North Africa and Egypt), p. 402"
+   },
+   "themes": ["women-rising"],
+   "emphasis": 4,
+   "framing_notes": "The textbook frames Cleopatra's relationships with Caesar and Antony as calculated statecraft rather than romance, crediting her linguistic range and intelligence directly. Intra-lane note: this book's chapter 7 (us-roman-cleopatra-popular-culture-race-debate) treats Cleopatra only as a modern historiographical debate over race and popular culture, without this political narrative; the two are complementary, not duplicate, tellings within the same book. Divergence-watch: Egypt's own lane (eg-cleopatra-death) narrates the same reign and death from inside, as the definitive end of an independent Egyptian political order — a loss of sovereignty this US telling frames more as the conclusion of a Hellenistic dynasty than as an Egyptian national rupture.",
+   "source": {
+    "title": "World History Volume 1 (OpenStax) (pp. 401-402)",
+    "url": "https://openstax.org/details/books/world-history-volume-1",
+    "year": 2024,
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-ancient-perspectives-on-cleopatra",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "Ancient Perspectives on Cleopatra: Roman Poets and Later Historians"
+   },
+   "date": {
+    "start": -30,
+    "end": 100,
+    "precision": "era",
+    "display": "Roman accounts written from shortly after 30 BCE (Propertius, Horace) to the 1st-2nd centuries CE (Cassius Dio, Plutarch)"
+   },
+   "location": ["Rome", "Alexandria"],
+   "actors": ["Cleopatra VII", "Propertius", "Horace", "Cassius Dio", "Plutarch"],
+   "summary_as_taught": "Opening with the question 'Can we ever know history with certainty?', the textbook prints four ancient descriptions of Cleopatra side by side to show how differently — and how unreliably — a single figure can be remembered. The Roman poets Propertius and Horace, writing in Cleopatra's own defeated generation, savage her in openly hostile, propagandistic terms (Propertius calls her a 'whore' who threatened Rome itself; Horace calls her a 'maddened queen' and 'deadly monster'), while the later historian Cassius Dio and the biographer Plutarch, writing over a century afterward, give a more admiring account of her calculated self-presentation to Caesar and the legendary persuasive charm of her voice, which she could 'turn to whatever language she pleased.'",
+   "quote": {
+    "text": "There was sweetness also in the tones of her voice; and her tongue, like an instrument of many strings, she could readily turn to whatever language she pleased.",
+    "locator": "Chapter 9, Section 9.4 (Ancient Perspectives on Cleopatra, \"The Past Meets the Present\"), p. 404, Plutarch, Life of Antony XXVII"
+   },
+   "themes": ["critical-eye"],
+   "emphasis": 4,
+   "framing_notes": "This 'Past Meets the Present' box is built explicitly as a source-criticism exercise rather than a biography — the textbook notes that Cleopatra was 'the source of endless ancient propaganda and character assassinations' and asks students to weigh contemporary Roman hostility (Propertius, Horace, writing in the immediate aftermath of Rome's victory) against later, more sympathetic accounts (Dio, Plutarch) written generations removed from the events. It pairs directly with this same chapter's own narrative Cleopatra entry (us-cleopatra) and with chapter 7's Cleopatra-in-popular-culture entry (us-roman-cleopatra-popular-culture-race-debate) — across this one book, Cleopatra is used three separate times to teach three different lessons: politics, historiography, and modern memory.",
+   "source": {
+    "title": "World History Volume 1 (OpenStax) (pp. 402-404)",
+    "url": "https://openstax.org/details/books/world-history-volume-1",
+    "year": 2024,
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-vandal-byzantine-islamic-conquest-north-africa",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "The Vandal Kingdom, Byzantine Reconquest, and the Islamic Conquest of North Africa"
+   },
+   "date": {
+    "start": 430,
+    "end": 709,
+    "precision": "era",
+    "display": "c. 430–709 CE"
+   },
+   "location": ["Carthage", "North Africa", "Egypt"],
+   "actors": ["Genseric", "Bonifacius", "Belisarius", "Gelimer"],
+   "summary_as_taught": "As the Western Roman Empire weakened, the Germanic Vandals — pushed west across Europe by the Huns — were invited into North Africa around 430 CE by Bonifacius, Rome's own governor, to help him break from imperial control; under their king Genseric they instead broke their peace treaty and seized Carthage outright in 439. Vandal rule lasted until 534, when Byzantine general Belisarius reconquered the Maghreb and forced King Gelimer's surrender; less than a century later, Islamic armies advancing from the east conquered Byzantine Egypt in 642 and, using it as a forward base, took the last Byzantine strongholds including Carthage, completing the conquest of all North Africa by 709.",
+   "quote": {
+    "text": "Around 430, under their leader Genseric, they were invited by Bonifacius, Rome's governor in North Africa, to help him establish himself as a ruler independent of Rome.",
+    "locator": "Chapter 9, Section 9.4 (North Africa and Egypt), p. 405"
+   },
+   "themes": [],
+   "emphasis": 3,
+   "framing_notes": "The textbook narrates four successive changes of power (Vandal, Byzantine, Islamic) in North Africa in brisk, compressed, non-editorial terms, treating each as a straightforward transfer of control rather than lingering on any single conquest's human cost — a marked contrast to the more detailed, human-scale treatment given to Hannibal's war or Cleopatra's fall earlier in the same chapter.",
+   "source": {
+    "title": "World History Volume 1 (OpenStax) (pp. 404-405)",
+    "url": "https://openstax.org/details/books/world-history-volume-1",
+    "year": 2024,
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-camel-trade",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "The Camel and the Expansion of Trans-Saharan Trade"
+   },
+   "date": {
+    "start": -900,
+    "end": 500,
+    "precision": "era",
+    "display": "c. 9th century BCE (earliest oasis-to-oasis trade)–5th century CE (camel caravans widespread)"
+   },
+   "location": ["Sahara", "North Africa", "West Africa"],
+   "actors": ["Sanhaja", "Tuareg", "Haratin", "Roman legions"],
+   "summary_as_taught": "Trans-Saharan trade began as early as the ninth century BCE as a fragile, point-to-point relay between oases rather than direct desert crossings, carrying salt — prized as a literal currency in salt-poor agricultural regions south of the Sahara — and only gradually gold and copper from West Africa. Rome, needing a way to patrol its new North African frontier where horses failed, adopted the Arabian dromedary camel for border duty; from there its use spread slowly to North African nomads, and by the fifth century CE the camel — able to carry 300 pounds some 15-18 miles a day and go ten days without water on its splayed, sand-suited feet — had transformed the trade into full-scale, regular long-distance caravans run chiefly by the Sanhaja and Tuareg, feeding new trade towns like Sijilmasa, Gao, and Kano, even as smaller peoples like the Haratin who worked the oases remained subordinate to the nomads who controlled them.",
+   "quote": {
+    "text": "The introduction of the dromedary camel originally from Arabia into North Africa revolutionized the trans-Saharan trade, but its adoption across the region was slow.",
+    "locator": "Chapter 9, Section 9.4 (North African and Trans-Saharan Trade), p. 408"
+   },
+   "themes": ["exploration"],
+   "emphasis": 3,
+   "framing_notes": "The textbook credits the camel's specific biology (fat and water storage, splayed feet) as the direct technological cause of a trade transformation, while also noting who actually controlled that trade at every tier — Roman military use, nomadic Sanhaja/Tuareg caravan operators, and subordinated oasis peoples like the Haratin — rather than presenting Saharan trade as a uniform African achievement.",
+   "source": {
+    "title": "World History Volume 1 (OpenStax) (pp. 406-409)",
+    "url": "https://openstax.org/details/books/world-history-volume-1",
+    "year": 2024,
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  }
+ ]
+}
