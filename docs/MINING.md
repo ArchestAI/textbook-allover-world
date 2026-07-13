@@ -131,6 +131,22 @@ scripts/
   verify_wikidata.py  batch-verifies proposed Q-ids / coordinates via wbgetentities
 ```
 
+## 4½. Status (v1, 2026-07-13) & pending
+
+v1 landed 2026-07-13 covering the nine lanes as of that morning (1,432 events):
+`figures.json` (3,466 canonical figures, 324 cross-lane; Q-ids verified via Wikidata,
+1,240 unverifiable haiku proposals dropped), `places.json` (1,151 places, 650 geocoded,
+138 coords replaced from Wikidata P625), `stance/*.json` (all 1,432 events tagged against
+vocabulary v1 — 863 uphold, 501 condemn, 906 advocate; every batch passed the mechanical
+gate). Viz: `viz/values.html`, `viz/figures.html`, `viz/atlas.html`, linked from the
+timeline header; `build_viz_data.py` packs the layer into `data.js`.
+
+**Pending:** the US lane (359 events, landed mid-pass by a concurrent session) needs the
+full mining backfill — actor/location normalization batches plus stance tagging against
+vocabulary v1 (`mine_dump.py` regenerates work files; the gate scripts are lane-agnostic).
+A spot-audit pass over the inline-tagged batches (see FIELD-NOTES 2026-07-13) is also
+worth scheduling before `status: audited`.
+
 ## 5. What the viz gets
 
 - **Country × values profile** — each lane's upheld/condemned fingerprint, but rendered
