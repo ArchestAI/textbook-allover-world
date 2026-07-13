@@ -1,0 +1,238 @@
+{
+ "_note": "Tier-3 audit: verified against source pp. 165-175. Normalized locators to 'p. NN'. Extended the Abigail Adams quote to include the letter's famous closing line ('Remember, all men would be tyrants if they could') — the drafter had cut it off one sentence early. Trimmed the Jefferson 'Notes on Virginia' quote (was 550 chars, well over the ≤350-char audit rule) to its sharpest clause via an omission marker, keeping the shocking 'extermination of the one or the other race' line. Retagged the slavery-contradiction event: dropped 'never-again' (that spirit fits mass-atrocity memory, not this intellectual/moral contradiction) and added 'critical-eye', since the chapter's own move — quoting Jefferson's racism at length to expose the Revolution's hypocrisy — is exactly that spirit (also evidenced already in India's NCERT and Thucydides' self-criticism).",
+ "events": [
+  {
+   "id": "us-republican-government",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "From Monarchy to Republic: The Rise of Republicanism",
+    "local": "From Monarchy to Republic: The Rise of Republicanism"
+   },
+   "date": {
+    "start": 1776,
+    "precision": "year",
+    "display": "1776 (Common Sense published); 1776–1790"
+   },
+   "location": [
+    "American colonies/United States"
+   ],
+   "actors": [
+    "Thomas Paine",
+    "American revolutionaries",
+    "James Madison",
+    "George Washington"
+   ],
+   "summary_as_taught": "After breaking from monarchy, Americans turned to republicanism as an alternative. Radical pamphleteer Thomas Paine's Common Sense advocated a republic without a king. Republicanism was distinguished from democracy; many elite revolutionaries feared majority rule as mob rule. James Madison warned that democracies are turbulent and incompatible with property rights. The republic required virtuous citizens, and leaders like Washington modeled themselves on Roman aristocrat Cincinnatus. The Society of the Cincinnati, founded in 1783, institutionalized this aristocratic ideal.",
+   "quote": {
+    "text": "Democracies have ever been spectacles of turbulence and contention; have ever been found incompatible with personal security or the rights of property; and have in general been as short in their lives as they have been violent in their deaths.",
+    "translation_en": "",
+    "locator": "p. 167"
+   },
+   "themes": [
+    "state-building"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The textbook emphasizes that the founders were wary of democracy and favored a republic controlled by property-holding elites. It highlights the contradiction between revolutionary ideals of liberty and the preservation of traditional hierarchies.",
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 165–175)",
+    "publisher": "OpenStax / Rice University",
+    "year": 2019,
+    "grade": "College-level",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-women-challenge-coverture",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "Women Challenge Coverture and Demand Rights",
+    "local": "Women Challenge Coverture and Demand Rights"
+   },
+   "date": {
+    "start": 1776,
+    "end": 1790,
+    "precision": "year",
+    "display": "1776–1790"
+   },
+   "location": [
+    "Massachusetts",
+    "United States"
+   ],
+   "actors": [
+    "Abigail Adams",
+    "John Adams",
+    "Mercy Otis Warren",
+    "Judith Sargent Murray"
+   ],
+   "summary_as_taught": "Under coverture, married women had no legal or economic status independent of their husbands. Abigail Adams famously wrote to John Adams in 1776, urging him to 'remember the ladies' and not put unlimited power in husbands, warning that all men would be tyrants if they could. John Adams responded dismissively. Other women like Mercy Otis Warren published anti-British works and a history of the Revolution, while Judith Sargent Murray advocated for women's economic independence and equal education. The Revolution created republican motherhood, which assigned women the role of raising virtuous citizens, and opened some educational opportunities.",
+   "quote": {
+    "text": "Do not put such unlimited power in the husbands. Remember, all men would be tyrants if they could.",
+    "translation_en": "",
+    "locator": "p. 170"
+   },
+   "themes": [
+    "women-rising",
+    "justice-cry"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The textbook presents women's activism as a radical but limited challenge. It notes that all three advocates came from privileged, literate backgrounds, and that coverture remained unchanged. The concept of republican motherhood is introduced as both expanding women's role and confining them to the domestic sphere.",
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 165–175)",
+    "publisher": "OpenStax / Rice University",
+    "year": 2019,
+    "grade": "College-level",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-slavery-contradiction",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "Slavery and the Contradiction of Liberty",
+    "local": "Slavery and the Contradiction of Liberty"
+   },
+   "date": {
+    "start": 1773,
+    "end": 1790,
+    "precision": "year",
+    "display": "1773–1790"
+   },
+   "location": [
+    "Virginia",
+    "Massachusetts",
+    "Northern states"
+   ],
+   "actors": [
+    "Thomas Jefferson",
+    "Phillis Wheatley",
+    "Benjamin Rush",
+    "Pennsylvania Abolition Society",
+    "New York Manumission Society"
+   ],
+   "summary_as_taught": "The chapter highlights the glaring contradiction between the Declaration's 'all men are created equal' and the reality of slavery. Despite penning the Declaration, Thomas Jefferson enslaved over a hundred people, believed Black people were inferior, and advocated for emancipation only if followed by removal. Phillis Wheatley, an enslaved poet, achieved literacy and fame but was dismissed by Jefferson. The Revolution generated some antislavery sentiment, with private manumissions and abolition societies forming in the North, but slavery persisted, with over 36,000 still enslaved in the North by 1800.",
+   "quote": {
+    "text": "Deep rooted prejudices entertained by the whites... will divide us into parties, and produce convulsions which will probably never end but in the extermination of the one or the other race.",
+    "translation_en": "",
+    "locator": "p. 173"
+   },
+   "themes": [
+    "justice-cry",
+    "critical-eye"
+   ],
+   "emphasis": 5,
+   "framing_notes": "This is the emotional peak of the chapter. The textbook underscores the hypocrisy of the revolutionary generation by quoting Jefferson's own racism at length rather than summarizing it, and presents the failure of Northern abolition. The tone is critical and aimed at exposing the limitations of the Revolution.",
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 165–175)",
+    "publisher": "OpenStax / Rice University",
+    "year": 2019,
+    "grade": "College-level",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-native-american-dispossession",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "Native American Dispossession and the Northwest Indian War",
+    "local": "Native American Dispossession and the Northwest Indian War"
+   },
+   "date": {
+    "start": 1783,
+    "end": 1795,
+    "precision": "year",
+    "display": "1783 (Treaty of Paris) – 1795 (Treaty of Greenville)"
+   },
+   "location": [
+    "Ohio River Valley",
+    "Great Lakes region",
+    "Northwest Territory"
+   ],
+   "actors": [
+    "Joseph Brant",
+    "Western Confederacy",
+    "Mohawk",
+    "Shawnee",
+    "Miami",
+    "Delaware",
+    "U.S. government"
+   ],
+   "summary_as_taught": "The 1783 Treaty of Paris ignored Native claims, transferring British-held lands to the U.S. Native groups, many of whom had fought with the British, were seen as enemies. The massacre of ninety-six Christian Delawares in 1782, mostly women and children, exemplifies racial hatred. After the war, Mohawk leader Joseph Brant formed the Western Confederacy to resist U.S. expansion. The resulting Northwest Indian War ended with the Treaty of Greenville (1795), ceding Ohio land to the United States.",
+   "quote": {
+    "text": "the American massacre of ninety-six Christian Delawares in 1782. Most of the dead were women and children.",
+    "translation_en": "",
+    "locator": "p. 175"
+   },
+   "themes": [
+    "uprooted",
+    "never-again"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The textbook presents Native dispossession as a brutal consequence of the Revolution. It notes that few Natives sided with the revolutionaries because they were viewed as enemies to be destroyed. The massacre is presented as a fact, with a tone of condemnation.",
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 165–175)",
+    "publisher": "OpenStax / Rice University",
+    "year": 2019,
+    "grade": "College-level",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-religious-freedom",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "Establishing Religious Freedom",
+    "local": "Establishing Religious Freedom"
+   },
+   "date": {
+    "start": 1786,
+    "end": 1790,
+    "precision": "year",
+    "display": "1786 (Virginia Statute) – 1790 (Pennsylvania removes test)"
+   },
+   "location": [
+    "Virginia",
+    "Pennsylvania",
+    "New England"
+   ],
+   "actors": [
+    "Virginia lawmakers",
+    "Pennsylvania legislature",
+    "Congregational Church"
+   ],
+   "summary_as_taught": "After the Revolution, states reconsidered the relationship between religion and government. Virginia passed the Statute for Religious Freedom in 1786, ending the established Church of England and guaranteeing religious liberty. Pennsylvania removed a constitutional test that required officeholders to believe in the New Testament, thereby allowing Jews to hold office. However, New England states like Massachusetts, Connecticut, and New Hampshire continued to require public support of Protestant Christian churches.",
+   "quote": {
+    "text": "Virginia’s lawmakers approved the Virginia Statute for Religious Freedom, which ended the Church of England’s hold and allowed religious liberty.",
+    "translation_en": "",
+    "locator": "p. 175"
+   },
+   "themes": [
+    "tolerance",
+    "reform"
+   ],
+   "emphasis": 2,
+   "framing_notes": "The textbook presents the move toward religious freedom as part of the revolutionary impulse, but notes that it was uneven, with New England resisting full separation. The spirit is one of gradual progress.",
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 165–175)",
+    "publisher": "OpenStax / Rice University",
+    "year": 2019,
+    "grade": "College-level",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  }
+ ]
+}

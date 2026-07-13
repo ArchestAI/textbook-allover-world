@@ -1,0 +1,182 @@
+{
+  "_note": "REAL EXTRACTION from U.S. History (OpenStax, Rice University), Ch.11 \"A Nation on the Move: Westward Expansion, 1800-1860\" Part 1 of 2 (secs 11.1-11.3, printed pp. 275-287), drafted by deepseek/deepseek-v4-flash, audited 2026-07-13",
+  "events": [
+    {
+      "id": "us-lewis-clark-expedition",
+      "country": "US",
+      "subject": "national-history",
+      "title": {
+        "en": "Lewis and Clark Expedition (Corps of Discovery)",
+        "local": "Lewis and Clark Expedition (Corps of Discovery)"
+      },
+      "date": {
+        "start": 1804,
+        "end": 1806,
+        "precision": "year",
+        "display": "1804–1806"
+      },
+      "location": [
+        "From St. Louis to the Pacific Ocean (Missouri River, Rocky Mountains, Oregon coast)"
+      ],
+      "actors": [
+        "Meriwether Lewis",
+        "William Clark",
+        "Sacagawea",
+        "Toussaint Charbonneau",
+        "Thomas Jefferson"
+      ],
+      "summary_as_taught": "President Jefferson commissioned the Corps of Discovery to explore the newly purchased Louisiana Territory, find a river route to the Pacific, and assert U.S. claims against Britain and Spain. The expedition mapped the land, collected scientific specimens, and relied on Sacagawea as interpreter and diplomat with the Shoshone. Though they found no all-water route, they paved the way for the American fur trade and solidified U.S. claims to Oregon.",
+      "quote": {
+        "text": "The presence of a young woman and her infant convinced many groups that the expedition was not a war party and meant no harm.",
+        "locator": "p. 277"
+      },
+      "themes": [
+        "exploration",
+        "knowledge-quest"
+      ],
+      "emphasis": 4,
+      "framing_notes": "The textbook frames the expedition as a necessary step in U.S. expansion and scientific inquiry, emphasizing Jefferson's commercial and diplomatic goals. It corrects the romantic myth of Sacagawea as guide, noting she was a kidnapped teenager who served as interpreter and diplomat rather than pathfinder, and it records the killing of two Blackfeet men as a hostile encounter rather than omitting it.",
+      "source": {
+        "title": "U.S. History (OpenStax) (pp. 275-287)",
+        "publisher": "OpenStax, Rice University",
+        "year": 2014,
+        "grade": "college",
+        "url": "https://openstax.org/details/books/us-history",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-adams-onis-treaty",
+      "country": "US",
+      "subject": "national-history",
+      "title": {
+        "en": "Adams-Onís Treaty (1819): Cession of Florida",
+        "local": "Adams-Onís Treaty (1819): Cession of Florida"
+      },
+      "date": {
+        "start": 1819,
+        "precision": "year",
+        "display": "1819"
+      },
+      "location": [
+        "Florida, Sabine River boundary between U.S. and Mexico"
+      ],
+      "actors": [
+        "John Quincy Adams",
+        "Andrew Jackson",
+        "Luís de Onís",
+        "Spanish government"
+      ],
+      "summary_as_taught": "After Andrew Jackson invaded Spanish Florida to punish Creek and Seminole raiders, the U.S. and Spain negotiated the Adams-Onís Treaty: Spain ceded Florida and set the boundary with Mexico at the Sabine River, while the U.S. gave up its claim to Texas and forgave $5 million in Spanish debt. The treaty enraged American expansionists who believed Texas belonged to the Louisiana Purchase, spawning unauthorized 'filibuster' expeditions like James Long's short-lived Republic of Texas.",
+      "quote": {
+        "text": "In March 1818, General Andrew Jackson, frustrated by his inability to punish Creek and Seminole raiders, pursued them across the international border into Spanish Florida.",
+        "locator": "p. 278"
+      },
+      "themes": [],
+      "emphasis": 2,
+      "framing_notes": "The treaty is presented as a pragmatic solution to border conflict provoked by Jackson's unauthorized military aggression; the textbook does not soften that this began as an invasion. It notes that expansionists criticized Adams for conceding Texas, seeding the resentment that filibusters like Long would act on.",
+      "source": {
+        "title": "U.S. History (OpenStax) (pp. 275-287)",
+        "publisher": "OpenStax, Rice University",
+        "year": 2014,
+        "grade": "college",
+        "url": "https://openstax.org/details/books/us-history",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-missouri-crisis",
+      "country": "US",
+      "subject": "national-history",
+      "title": {
+        "en": "The Missouri Crisis and Compromise (1819–1820)",
+        "local": "The Missouri Crisis and Compromise (1819–1820)"
+      },
+      "date": {
+        "start": 1819,
+        "end": 1820,
+        "precision": "year",
+        "display": "1819–1820"
+      },
+      "location": [
+        "Missouri Territory, U.S. Capitol"
+      ],
+      "actors": [
+        "James Tallmadge",
+        "Thomas Jefferson",
+        "Henry Clay",
+        "U.S. Congress"
+      ],
+      "summary_as_taught": "Missouri's application for statehood ignited a fierce debate over slavery in the territories. The Tallmadge Amendment, which would have gradually abolished slavery in Missouri, split Congress along sectional rather than party lines and was narrowly rejected. The Missouri Compromise of 1820 admitted Maine as a free state and Missouri as a slave state and drew a line across the rest of the Louisiana Territory separating future free and slave states. Thomas Jefferson, fearing for the Union, called the crisis 'a fire bell in the night.'",
+      "quote": {
+        "text": "this momentous question [over slavery in Missouri], like a fire bell in the night, awakened and filled me with terror. I considered it at once as the knell of the Union.",
+        "locator": "p. 282"
+      },
+      "themes": [],
+      "emphasis": 4,
+      "framing_notes": "The textbook stresses that the debate split along sectional, not party, lines — 'most disturbing for the unity of the young nation' — and reads it as a rehearsal for the Civil War four decades early. It marks the moment proslavery argument shifted from calling slavery 'a necessary evil' to calling it 'a positive good,' a hardening the chapter treats as a consequential turn.",
+      "source": {
+        "title": "U.S. History (OpenStax) (pp. 275-287)",
+        "publisher": "OpenStax, Rice University",
+        "year": 2014,
+        "grade": "college",
+        "url": "https://openstax.org/details/books/us-history",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-texas-independence",
+      "country": "US",
+      "subject": "national-history",
+      "title": {
+        "en": "Texas War for Independence and the Lone Star Republic",
+        "local": "Texas War for Independence and the Lone Star Republic"
+      },
+      "date": {
+        "start": 1835,
+        "end": 1836,
+        "precision": "year",
+        "display": "1835–1836"
+      },
+      "location": [
+        "Texas, especially San Antonio (Alamo) and San Jacinto River"
+      ],
+      "actors": [
+        "Sam Houston",
+        "William B. Travis",
+        "James Bowie",
+        "Davy Crockett",
+        "Antonio López de Santa Anna",
+        "Stephen F. Austin"
+      ],
+      "summary_as_taught": "American settlers in Texas, invited in by Mexico but chafing under its 1829 abolition of slavery and Santa Anna's centralizing rule, revolted in 1835. After the Alamo fell in March 1836 with nearly all its defenders killed, Sam Houston's army caught Santa Anna's camp by surprise at San Jacinto weeks later, routing it with cries of 'Remember the Alamo!' Texas won its independence as the Lone Star Republic and voted at once for annexation to the United States, though slaveholding politics in Washington delayed recognition for a year and annexation for nearly a decade.",
+      "quote": {
+        "text": "the seven hundred men descended on a sleeping force nearly twice their number with cries of “Remember the Alamo!”",
+        "locator": "p. 286"
+      },
+      "themes": [
+        "heroism",
+        "sacrifice"
+      ],
+      "emphasis": 5,
+      "framing_notes": "The Alamo is taught as a heroic last stand and San Jacinto as its swift vindication — the textbook adopts the Texan side's own rallying cry as its section heading. But it does not let the mythology stand alone: it names slavery as the settlers' 'greatest source of discontent' with Mexican rule, calls Bowie 'a land speculator and slave trader,' and records that Anglo-Texans 'treated both Tejano and Native American residents with utter contempt' after the war, including an 1839 program the book itself calls 'ethnic cleansing.' Divergence-watch: Mexico's own textbooks (Historia de México II) teach this same war as a defining national wound — 'the deepest wound' of the era, an amputation of more than half the country's territory, with the executed Irish soldiers of the Batallón de San Patricio and the boy cadets of Chapultepec as its martyrs (see mx-texas-annexation-war, which covers the fuller 1836–48 arc through the Treaty of Guadalupe Hidalgo). Same war, opposite center of gravity: one book's founding heroism is the other's founding grief.",
+      "source": {
+        "title": "U.S. History (OpenStax) (pp. 275-287)",
+        "publisher": "OpenStax, Rice University",
+        "year": 2014,
+        "grade": "college",
+        "url": "https://openstax.org/details/books/us-history",
+        "kind": "official-textbook"
+      },
+      "status": "verified",
+      "alignment": {
+        "also": [
+          "mexican-american-war"
+        ]
+      }
+    }
+  ]
+}

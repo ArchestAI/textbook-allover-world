@@ -1,0 +1,277 @@
+{
+ "_note": "Tier-3 audit: verified against source pp. 176-192. Normalized locators to 'p. NN'. Swapped the Shays' Rebellion quote (a flat casualty count) for the farmers' own grievance line the chapter builds to ('a new form of seemingly corrupt and self-serving government had replaced them') — more moving, and the chapter's real point. Trimmed the Great Compromise quote (was 392 chars) to its operative clause. Swapped the ratification event's flat framing-sentence quote for Hamilton's vivid Federalist-side attack on direct democracy, avoiding a near-duplicate of the Madison 'spectacles of turbulence' quote already used in the pt1 file for the same Federalist No. 10 material. Retagged: dropped 'inner-war' from Shays' Rebellion (a farmers' tax revolt crushed within weeks isn't the civil-war-scale conflict that key is reserved for) and dropped 'reform' from the Articles of Confederation event (a first founding document, not a remaking of an existing order). Replaced 'power-hunger'/'justice-cry' on the three-fifths compromise with 'critical-eye' — the chapter's own framing is a moral audit of the bargain, not a story of a tyrant seeking power or a protagonist crying out against injustice.",
+ "events": [
+  {
+   "id": "us-state-constitutions",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "Debating Democracy: The First State Constitutions (1776–1784)",
+    "local": "Debating Democracy: The First State Constitutions"
+   },
+   "date": {
+    "start": 1776,
+    "end": 1784,
+    "precision": "decade",
+    "display": "1776–1784"
+   },
+   "location": [
+    "Original thirteen states: Pennsylvania, Massachusetts, Maryland, South Carolina, etc."
+   ],
+   "actors": [
+    "John Adams",
+    "Pennsylvania legislators",
+    "Massachusetts lawmakers",
+    "Conservative Whigs"
+   ],
+   "summary_as_taught": "After declaring independence, the former colonies wrote state constitutions reflecting different degrees of democracy. Pennsylvania's 1776 constitution eliminated property qualifications for voting and created a unicameral legislature, shocking conservative Whigs like John Adams, who called it 'so democratical that it must produce confusion and every evil work.' Other states, such as Maryland and South Carolina, restricted office-holding to the wealthy. John Adams helped draft the 1780 Massachusetts constitution, which created a strong governor and property requirements for voting and office, aiming to check democratic excess. These state-level experiments revealed the central tension of the era: how much majority rule could a republic tolerate?",
+   "quote": {
+    "text": "John Adams reacted with horror to the 1776 Pennsylvania constitution, declaring that it was “so democratical that it must produce confusion and every evil work.”",
+    "translation_en": "",
+    "locator": "p. 178"
+   },
+   "themes": [
+    "state-building",
+    "reform"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The chapter presents state constitutions as laboratories for republican governance, highlighting the tension between democratic and aristocratic impulses. It emphasizes that even among revolutionaries, fear of majority rule was widespread.",
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 176–192)",
+    "publisher": "OpenStax / Rice University",
+    "year": 2024,
+    "grade": "college-level",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-articles-confederation",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "The Articles of Confederation: A 'League of Friendship' and Its Weaknesses",
+    "local": "The Articles of Confederation"
+   },
+   "date": {
+    "start": 1777,
+    "end": 1787,
+    "precision": "decade",
+    "display": "1777–1787"
+   },
+   "location": [
+    "United States (original thirteen states, plus western territories)"
+   ],
+   "actors": [
+    "Continental Congress",
+    "Alexander Hamilton",
+    "James Madison",
+    "Robert Morris",
+    "Rhode Island legislators"
+   ],
+   "summary_as_taught": "The Articles of Confederation, adopted in 1781 after years of debate, created a weak national government that was little more than a 'league of friendship' among sovereign states. Congress lacked the power to tax, regulate commerce, or enforce its laws; each state had one vote, and amendments required unanimous consent. Nationalists like Hamilton and Madison unsuccessfully pushed for a 5% import tax to address the national debt, but Rhode Island vetoed it. Despite these weaknesses, the Confederation Congress achieved a lasting success with the land ordinances of 1784, 1785, and 1787, which established an orderly system for surveying, selling, and settling western lands, and prohibited slavery north of the Ohio River. The grid pattern from these ordinances remains visible across the American landscape.",
+   "quote": {
+    "text": "The land ordinances proved to be the great triumph of the Confederation Congress.",
+    "translation_en": "",
+    "locator": "p. 183"
+   },
+   "themes": [
+    "state-building"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter highlights the structural flaws of the Articles as a prelude to the Constitution, but also credits the land ordinances as a major achievement that shaped American expansion. It notes the deep suspicion of national authority stemming from British colonial rule.",
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 176–192)",
+    "publisher": "OpenStax / Rice University",
+    "year": 2024,
+    "grade": "college-level",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-shays-rebellion",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "Shays' Rebellion (1786–1787): The Uprising That Forged a Nation",
+    "local": "Shays' Rebellion"
+   },
+   "date": {
+    "start": 1786,
+    "end": 1787,
+    "precision": "year",
+    "display": "1786–1787"
+   },
+   "location": [
+    "Western Massachusetts, especially Springfield"
+   ],
+   "actors": [
+    "Daniel Shays",
+    "Job Shattuck",
+    "Massachusetts farmers and veterans",
+    "Governor James Bowdoin",
+    "Boston merchants"
+   ],
+   "summary_as_taught": "After the Revolution, indebted Massachusetts farmers—many of them war veterans—faced high taxes, worthless paper money, and threat of foreclosure. When the state legislature ignored their petitions, they closed courthouses to prevent seizure of their land. Led by former Continental Army Captain Daniel Shays, the rebels attempted to seize the federal armory in Springfield in January 1787. The state militia, funded by wealthy Boston merchants, defeated them. Although only eighteen died, Shays' Rebellion terrified property owners and convinced George Washington to leave retirement to lead a convention to strengthen the national government. The uprising confirmed Federalist fears that the republic was descending into anarchy and that a more powerful central government was essential for stability.",
+   "quote": {
+    "text": "the revolutionaries had routed the British, but a new form of seemingly corrupt and self-serving government had replaced them.",
+    "translation_en": "",
+    "locator": "p. 184"
+   },
+   "themes": [
+    "justice-cry",
+    "reform"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter presents Shays' Rebellion as the pivotal crisis that demonstrated the weakness of the Articles and spurred the push for a new constitution. It emphasizes the economic hardships of farmers — to the indebted, the situation felt 'hauntingly familiar' to the corruption they had just fought a revolution against — and the fear of anarchy among elites. The rebellion is taught as a catalyst for national reform, not as a purely democratic uprising.",
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 176–192)",
+    "publisher": "OpenStax / Rice University",
+    "year": 2024,
+    "grade": "college-level",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-constitutional-convention",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "The Constitutional Convention and the Great Compromise (1787)",
+    "local": "The Constitutional Convention and the Great Compromise"
+   },
+   "date": {
+    "start": 1787,
+    "precision": "year",
+    "display": "May–September 1787"
+   },
+   "location": [
+    "Philadelphia, Pennsylvania"
+   ],
+   "actors": [
+    "James Madison",
+    "William Paterson",
+    "Roger Sherman",
+    "George Washington",
+    "Alexander Hamilton",
+    "Robert Yates",
+    "John Lansing"
+   ],
+   "summary_as_taught": "In May 1787, delegates from twelve states (Rhode Island refused) met in Philadelphia to amend the Articles of Confederation but quickly decided to draft a new government. James Madison's Virginia Plan proposed a strong national government with proportional representation in both houses, alarming small states. William Paterson countered with the New Jersey Plan, which gave each state equal representation in a unicameral legislature. Roger Sherman's Connecticut Compromise (Great Compromise) broke the deadlock: an upper house (Senate) with equal state representation and a lower house (House of Representatives) with proportional representation based on population. The compromise also created a separate executive and judiciary, and established the Electoral College to elect the president, further insulating the government from direct popular control.",
+   "quote": {
+    "text": "His Connecticut Compromise, also known as the Great Compromise, outlined a different bicameral legislature in which the upper house, the Senate, would have equal representation for all states; each state would be represented by two senators chosen by the state legislatures.",
+    "translation_en": "",
+    "locator": "p. 186"
+   },
+   "themes": [
+    "state-building",
+    "reform",
+    "unification"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter frames the Constitutional Convention as a pragmatic response to the failures of the Articles, highlighting the compromises necessary to unite large and small states. It also notes the deep divisions over slavery and democracy. The secret proceedings and Madison's notes are emphasized as a unique record.",
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 176–192)",
+    "publisher": "OpenStax / Rice University",
+    "year": 2024,
+    "grade": "college-level",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-three-fifths-compromise",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "The Three-Fifths Compromise: Counting Enslaved People for Representation and Taxation",
+    "local": "The Three-Fifths Compromise"
+   },
+   "date": {
+    "start": 1787,
+    "precision": "year",
+    "display": "1787"
+   },
+   "location": [
+    "Philadelphia, Pennsylvania (Constitutional Convention)"
+   ],
+   "actors": [
+    "Gouverneur Morris",
+    "Delegates from South Carolina and Georgia",
+    "Northern delegates"
+   ],
+   "summary_as_taught": "At the Constitutional Convention, the question of whether enslaved people should be counted for representation and taxation sparked fierce debate. Slaveholding states wanted enslaved people counted fully for representation (to increase their power) but not for taxation; some northerners opposed counting them at all. The compromise, adopted from a 1783 precedent, counted three-fifths of enslaved people for both representation and direct taxes. This gave the South extra political power in the House without a federal income tax. The Constitution also allowed the Atlantic slave trade to continue until 1808 and included a fugitive slave clause. The chapter notes that the three-fifths compromise extended the influence of slavery in the national government for decades.",
+   "quote": {
+    "text": "Under the three-fifths compromise in the 1787 Constitution, three out of every five enslaved people would be counted when determining a state's population.",
+    "translation_en": "",
+    "locator": "p. 187"
+   },
+   "themes": [
+    "critical-eye"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter presents the three-fifths compromise as a morally fraught bargain that prioritized political unity over human rights. It highlights the persistence of slavery in the founding documents and notes that it gave disproportionate power to slave states, a tension that would eventually lead to civil war.",
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 176–192)",
+    "publisher": "OpenStax / Rice University",
+    "year": 2024,
+    "grade": "college-level",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-ratification-federalist-papers",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "Ratification of the Constitution: Federalists vs. Anti-Federalists (1787–1790)",
+    "local": "Ratification of the Constitution"
+   },
+   "date": {
+    "start": 1787,
+    "end": 1790,
+    "precision": "decade",
+    "display": "1787–1790"
+   },
+   "location": [
+    "United States (state ratifying conventions, especially New York, Massachusetts, Virginia, Rhode Island)"
+   ],
+   "actors": [
+    "Alexander Hamilton",
+    "James Madison",
+    "John Jay",
+    "Melancton Smith",
+    "Anti-Federalists"
+   ],
+   "summary_as_taught": "The draft Constitution faced intense opposition; most Americans initially opposed it. Anti-Federalists argued it created a centralized government that would destroy state sovereignty and elite rule, and they demanded a bill of rights. Federalists, led by Hamilton, Madison, and Jay, responded with The Federalist Papers, a series of essays defending the Constitution. At New York's ratifying convention, Hamilton attacked pure democracy directly in rebuttal to Anti-Federalist Melancton Smith. The Constitution narrowly won ratification: New York voted 30–27, Massachusetts 187–168, and Virginia 89–79. Rhode Island finally ratified 34–32 in 1790. The close votes reflected deep divisions over the nature of the American republic, with the Anti-Federalist fear of concentrated power echoing the revolutionary struggle against Britain.",
+   "quote": {
+    "text": "Their very character was tyranny; their figure deformity: When they assembled, the field of debate presented an ungovernable mob, not only incapable of deliberation, but prepared for every enormity.",
+    "translation_en": "",
+    "locator": "p. 189"
+   },
+   "themes": [
+    "popular-sovereignty",
+    "critical-eye"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter frames the ratification debate as a foundational moment of American political thought, emphasizing the clash between Federalist and Anti-Federalist visions. It highlights the Anti-Federalist concerns about centralized power and the absence of a bill of rights, which led to the later adoption of the Bill of Rights. Hamilton's own words are used to show just how hostile leading Federalists were to direct democracy.",
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 176–192)",
+    "publisher": "OpenStax / Rice University",
+    "year": 2024,
+    "grade": "college-level",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  }
+ ]
+}

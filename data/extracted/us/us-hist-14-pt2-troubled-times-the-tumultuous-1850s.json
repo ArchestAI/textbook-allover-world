@@ -1,0 +1,253 @@
+{
+ "_note": "REAL EXTRACTION from OpenStax U.S. History ch.14.2-14.4 (pp.370-386); Tier-1 draft (deepseek) failed validation on 2 quotes (near-miss curly-quote and mid-quote-attribution splices) after 5 rounds; Tier-3 (Claude) repaired both quotes verbatim from source and audited themes/framing 2026-07-13.",
+ "events": [
+  {
+   "id": "us-kansas-nebraska-act-1854",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "The Kansas-Nebraska Act and the rise of the Republican Party",
+    "local": "The Kansas-Nebraska Act and the rise of the Republican Party"
+   },
+   "date": {
+    "start": 1854,
+    "precision": "year",
+    "display": "1854"
+   },
+   "location": [
+    "Washington, D.C.; Kansas and Nebraska territories"
+   ],
+   "actors": [
+    "Stephen A. Douglas",
+    "Franklin Pierce",
+    "Congress"
+   ],
+   "summary_as_taught": "In 1854, Senator Stephen Douglas introduced the Kansas-Nebraska Act, which created two territories—Kansas and Nebraska—and applied popular sovereignty to decide the slavery question. The act repealed the Missouri Compromise's 36°30' line, angering northerners and leading to the formation of the Republican Party, a new political organization committed to preventing the expansion of slavery. The act passed narrowly, dividing Democrats along sectional lines and weakening the Whigs, and set the stage for violent conflict in Kansas.",
+   "quote": {
+    "text": "Douglas hoped his bill would increase his political capital and provide a step forward on his quest for the presidency.",
+    "locator": "371"
+   },
+   "themes": [],
+   "emphasis": 4,
+   "framing_notes": "The textbook frames the act as a political miscalculation by Douglas that shattered the existing party system and intensified sectional strife. It emphasizes the role of popular sovereignty as a failed compromise and highlights the emergence of the Republican Party as a purely northern organization.",
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 370-386)",
+    "publisher": "Rice University",
+    "year": 2019,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-bleeding-kansas-1856",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "Bleeding Kansas: the sack of Lawrence and the Pottawatomie massacre",
+    "local": "Bleeding Kansas: the sack of Lawrence and the Pottawatomie massacre"
+   },
+   "date": {
+    "start": 1855,
+    "end": 1856,
+    "precision": "year",
+    "display": "1855–1856"
+   },
+   "location": [
+    "Lawrence, Kansas; Pottawatomie Creek, Kansas"
+   ],
+   "actors": [
+    "John Brown",
+    "Samuel Jones",
+    "Free-Soil settlers",
+    "border ruffians"
+   ],
+   "summary_as_taught": "In 1855–1856, pro- and antislavery forces clashed violently in Kansas after the Kansas-Nebraska Act. Proslavery 'border ruffians' from Missouri fraudulently elected a proslavery legislature, while the New England Emigrant Aid Society funded antislavery settlers. In May 1856, a proslavery posse sacked the Free-Soil town of Lawrence, destroying newspaper presses and the Free State Hotel. The next day, radical abolitionist John Brown and his sons retaliated by hacking five proslavery settlers to death near Pottawatomie Creek, sparking a guerilla war that left over 150 dead and earned the territory the name 'Bleeding Kansas.'",
+   "quote": {
+    "text": "God had raised him up on purpose to break the jaws of the wicked.",
+    "locator": "374"
+   },
+   "themes": [
+    "inner-war"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The textbook presents the violence as a direct consequence of popular sovereignty and a precursor to the Civil War. It treats John Brown as a polarizing figure—a religious zealot whose actions escalated the conflict—and notes that his use of violence marked a departure from pacifist abolitionism. The sacking of Lawrence is depicted as an unprovoked act of intimidation, while the Pottawatomie massacre is described matter-of-factly as brutal retaliation.",
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 370-386)",
+    "publisher": "Rice University",
+    "year": 2019,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-dred-scott-1857",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "The Dred Scott decision: the Supreme Court rules against freedom",
+    "local": "The Dred Scott decision: the Supreme Court rules against freedom"
+   },
+   "date": {
+    "start": 1857,
+    "precision": "year",
+    "display": "1857"
+   },
+   "location": [
+    "U.S. Supreme Court, Washington, D.C."
+   ],
+   "actors": [
+    "Dred Scott",
+    "Roger Taney",
+    "John Sanford"
+   ],
+   "summary_as_taught": "In 1857, the Supreme Court under Chief Justice Roger Taney ruled in Dred Scott v. Sandford that Dred Scott, an enslaved man who had lived in free territories, remained enslaved because Black people could never be U.S. citizens and Congress had no power to prohibit slavery in the territories. The decision declared the Missouri Compromise unconstitutional and effectively invalidated popular sovereignty, infuriating northern Republicans who saw it as proof of a 'Slave Power' conspiracy reaching the highest court. The ruling deepened the national crisis over slavery.",
+   "quote": {
+    "text": "A free negro of the African race, whose ancestors were brought to this country and sold as slaves, is not a \"citizen\" within the meaning of the Constitution of the United States.",
+    "locator": "377"
+   },
+   "themes": [
+    "justice-cry"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The textbook frames the Dred Scott decision as a monumental proslavery ruling that went beyond the specific case to strip all Black people of citizenship and deny federal authority over slavery. It emphasizes the reaction of Republicans who saw the court as complicit in the Slave Power agenda. The decision is taught as a major step toward disunion, highlighting the failure of legal and political solutions.",
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 370-386)",
+    "publisher": "Rice University",
+    "year": 2019,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-lincoln-douglas-debates-1858",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "The Lincoln-Douglas debates: the 'House Divided' speech",
+    "local": "The Lincoln-Douglas debates: the 'House Divided' speech"
+   },
+   "date": {
+    "start": 1858,
+    "precision": "year",
+    "display": "1858"
+   },
+   "location": [
+    "Illinois (Ottawa, Freeport, and other debate sites)"
+   ],
+   "actors": [
+    "Abraham Lincoln",
+    "Stephen A. Douglas"
+   ],
+   "summary_as_taught": "In 1858, Abraham Lincoln and Stephen Douglas held seven debates during their Illinois Senate race, drawing huge crowds and national attention. Lincoln articulated the Republican position in his 'House Divided' speech, warning that the nation could not survive half slave and half free, and arguing that the Dred Scott decision and Kansas-Nebraska Act were part of a plot to nationalize slavery. Douglas countered by accusing Republicans of promoting racial equality and defended popular sovereignty through his Freeport Doctrine, which alienated southern Democrats and deepened the party's sectional split.",
+   "quote": {
+    "text": "A house divided against itself cannot stand. I believe this government cannot endure permanently half Slave and half Free.",
+    "locator": "381"
+   },
+   "themes": [],
+   "emphasis": 4,
+   "framing_notes": "The textbook presents the debates as a turning point that launched Lincoln into national prominence and sharpened the moral and political argument over slavery. It highlights Lincoln's position that slavery was morally wrong while acknowledging the racial attitudes of the time. Douglas's Freeport Doctrine is shown as a politically damaging stance that cost him southern support.",
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 370-386)",
+    "publisher": "Rice University",
+    "year": 2019,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-john-brown-harpers-ferry-1859",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "John Brown's raid on Harpers Ferry",
+    "local": "John Brown's raid on Harpers Ferry"
+   },
+   "date": {
+    "start": 1859,
+    "precision": "year",
+    "display": "October 1859"
+   },
+   "location": [
+    "Harpers Ferry, Virginia (now West Virginia)"
+   ],
+   "actors": [
+    "John Brown",
+    "Frederick Douglass",
+    "Robert E. Lee"
+   ],
+   "summary_as_taught": "In October 1859, radical abolitionist John Brown led a raid on the federal arsenal at Harpers Ferry, hoping to seize weapons and spark a massive slave uprising. The plan failed; few enslaved people rallied, and federal troops under Colonel Robert E. Lee captured Brown and his followers. Brown was tried for treason and hanged on December 2, 1859. The raid terrified southerners, who viewed Brown as a terrorist, while many northern abolitionists hailed him as a martyr, deepening the sectional divide.",
+   "quote": {
+    "text": "To him, slavery appeared an unacceptable evil that must be purged from the land, and like his Puritan forebears, he believed in using the sword to defeat the ungodly.",
+    "locator": "383"
+   },
+   "themes": [
+    "martyrdom",
+    "heroism"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The textbook presents John Brown's raid as the emotional peak of the chapter, highlighting the extreme reactions it provoked in both North and South. It emphasizes that Brown's use of violence alienated pacifist abolitionists but made him a martyr to many. The event is taught as a catalyst that made secession seem inevitable to southern Fire-Eaters.",
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 370-386)",
+    "publisher": "Rice University",
+    "year": 2019,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-election-1860-secession",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "The election of 1860 and the secession of southern states",
+    "local": "The election of 1860 and the secession of southern states"
+   },
+   "date": {
+    "start": 1860,
+    "end": 1861,
+    "precision": "year",
+    "display": "1860–1861"
+   },
+   "location": [
+    "United States (nationwide; secession conventions in South Carolina and other southern states)"
+   ],
+   "actors": [
+    "Abraham Lincoln",
+    "Stephen A. Douglas",
+    "John Breckinridge",
+    "John Bell",
+    "Fire-Eaters",
+    "Mary Boykin Chesnut"
+   ],
+   "summary_as_taught": "The 1860 presidential election saw the Democratic Party split into northern and southern factions, allowing Republican Abraham Lincoln to win with only 40% of the popular vote but a majority in the Electoral College. Southern Fire-Eaters, refusing to accept a Republican president, led South Carolina to secede from the Union in December 1860, followed by other southern states. The election and secession crisis ended decades of political compromise and set the nation on the path to civil war.",
+   "quote": {
+    "text": "Now that the Black radical Republicans have the power ... I suppose they will Brown us all.",
+    "locator": "386"
+   },
+   "themes": [
+    "inner-war"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The textbook emphasizes that Lincoln's election, despite his moderate stance, was the trigger for secession. It highlights the fragmentation of the Democratic Party and the rise of the Republican Party as a purely northern organization. The quote from Mary Chesnut illustrates the fear and defiance of southerners. The chapter ends with the sense that compromise has failed and war is imminent.",
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 370-386)",
+    "publisher": "Rice University",
+    "year": 2019,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  }
+ ]
+}

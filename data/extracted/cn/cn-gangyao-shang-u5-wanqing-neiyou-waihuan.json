@@ -1,352 +1,355 @@
 {
- "events": [
-  {
-   "id": "cn-first-opium-war",
-   "country": "CN",
-   "subject": "national-history",
-   "title": {
-    "en": "Lin Zexu's Destruction of Opium at Humen and the Opium War",
-    "local": "虎门销烟与鸦片战争"
-   },
-   "date": {
-    "start": 1839,
-    "end": 1842,
-    "precision": "year",
-    "display": "1839–1842"
-   },
-   "location": [
-    "Humen, Guangdong",
-    "Nanjing",
-    "coastal China"
-   ],
-   "actors": [
-    "Lin Zexu (林则徐)",
-    "Emperor Daoguang",
-    "British opium merchants",
-    "British Expeditionary Force under George Elliot (懿律)"
-   ],
-   "summary_as_taught": "Facing rampant British opium smuggling that was draining silver from the country, the Daoguang Emperor sent Lin Zexu to Guangzhou as Imperial Commissioner; Lin confiscated over 20,000 chests of opium from British and American traders and publicly destroyed them on Humen beach in June 1839, declaring the Qing government's resolve to prohibit the drug. Britain answered by declaring war, and after two years of fighting the Qing was forced to sign the 1842 Treaty of Nanjing — ceding Hong Kong Island, paying an indemnity, and opening five treaty ports. The chapter names this China's 'first unequal treaty' and the point at which the Opium War 'became the beginning of China's modern history,' the start of its slide toward semi-colonial, semi-feudal status.",
-   "quote": {
-    "text": "鸦片贩卖者腐化了、降低了和毁坏了不幸福的人底精神生活，而且还毒杀了他们的身体。",
-    "translation_en": "The opium dealers corrupted, degraded and destroyed the spiritual life of the unfortunate people, and also poisoned their bodies.",
-    "locator": "p. 98"
-   },
-   "themes": [
-    "foreign-exploitation",
-    "defeat-reckoning",
-    "unequal-treaty"
-   ],
-   "emphasis": 5,
-   "framing_notes": "The chapter honors Lin Zexu and the 'open-eyed' scholars (Lin, Wei Yuan, Xu Jishe) who first sought Western knowledge, while stressing the Qing court's blindness — the Daoguang Emperor still did not know where Britain was even after the treaty was signed. Divergence-watch: Japan's own NHK world-history course (jp-opium-war, data/extracted/jp/jp-nhk-sekaishi-05-kakumei-sangyo.json) teaches this same war with nearly identical facts (Lin Zexu, Humen, the Treaty of Nanjing) but centers the death of the Qing tribute order and pointedly places Meiji Japan's own later treaty impositions on Korea/Ryukyu in the same imperialist lineage — a self-critical framing this chapter has no occasion to mirror.",
-   "source": {
-    "title": "普通高中教科书 历史 必修 中外历史纲要（上）人民教育出版社 统编版 2019年12月第1版 (pp. 96-101)",
-    "publisher": "人民教育出版社 (People's Education Press)",
-    "year": 2019,
-    "grade": "Senior High School Compulsory",
-    "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=aadd94cd-2d05-4716-aa25-dab70c9fc7a4&catalogType=tchMaterial&subCatalog=tchMaterial",
-    "kind": "official-textbook"
-   },
-   "status": "verified"
-  },
-  {
-   "id": "cn-second-opium-war",
-   "country": "CN",
-   "subject": "national-history",
-   "title": {
-    "en": "The Second Opium War and the Burning of the Yuanmingyuan",
-    "local": "第二次鸦片战争"
-   },
-   "date": {
-    "start": 1856,
-    "end": 1860,
-    "precision": "year",
-    "display": "1856–1860"
-   },
-   "location": [
-    "Guangzhou",
-    "Dagu forts and Tianjin",
-    "Yuanmingyuan and Beijing",
-    "lands north of the Heilongjiang / east of the Ussuri"
-   ],
-   "actors": [
-    "Ye Mingchen (叶名琛)",
-    "Harry Parkes (巴夏礼)",
-    "Anglo-French expeditionary force",
-    "Russian Empire",
-    "ordinary people of Guangzhou, Tianjin and Beijing"
-   ],
-   "summary_as_taught": "Still unable to legalize the opium trade, Britain and France used the 'Arrow incident' — a boarded, expired-registry smuggling ship — as pretext to invade again in 1856, with the United States and Russia posing as mediators; after Chinese forces and ordinary townspeople resisted at Dagu and elsewhere, an Anglo-French army occupied Tianjin in 1860, then looted and burned the Yuanmingyuan before entering Beijing and forcing the Beijing Convention. Through the Tianjin and Beijing treaties Britain and France won ceded territory, indemnities, more treaty ports, inland-river navigation, and the legalization of opium imports as 'foreign medicine'; Russia used the crisis to force its own Beijing treaty confirming the earlier Aigun treaty, seizing over a million square kilometers of Chinese territory north of the Heilongjiang and east of the Ussuri. The chapter singles out spontaneous local resistance — militia at Guangzhou, workers abandoning foreign employers, townspeople near Tianjin and Beijing — quoting Engels that this was 'a people's war to defend the survival of the Chinese nation,' even as it concludes that the unequal-treaty system these wars built pushed China from an independent state toward semi-colonial, semi-feudal status.",
-   "quote": {
-    "text": "这是一场维护中华民族生存的人民战争。",
-    "translation_en": "This is a people's war to defend the survival of the Chinese nation.",
-    "locator": "p. 99"
-   },
-   "themes": [
-    "foreign-exploitation",
-    "common-life",
-    "unequal-treaty"
-   ],
-   "emphasis": 5,
-   "framing_notes": "Added via coverage-diff adjudication (see report): the primary draft covered only the First Opium War and stopped at the Treaty of Nanjing, silently omitting this second war even though the chapter gives it comparable space (a full page-and-a-half, two sidebars, two foreign-authority quotes — Engels here, Marx on the Guangzhou killings nearby). The chapter treats Russia's simultaneous land seizure with the same weight as Britain and France's treaty terms, not as a footnote. It also credits ordinary people, not the state, with the era's only unforced resistance — a notable contrast with the court's passivity in both opium wars.",
-   "source": {
-    "title": "普通高中教科书 历史 必修 中外历史纲要（上）人民教育出版社 统编版 2019年12月第1版 (pp. 96-101)",
-    "publisher": "人民教育出版社 (People's Education Press)",
-    "year": 2019,
-    "grade": "Senior High School Compulsory",
-    "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=aadd94cd-2d05-4716-aa25-dab70c9fc7a4&catalogType=tchMaterial&subCatalog=tchMaterial",
-    "kind": "official-textbook"
-   },
-   "status": "verified"
-  },
-  {
-   "id": "cn-taiping-rebellion",
-   "country": "CN",
-   "subject": "national-history",
-   "title": {
-    "en": "Taiping Heavenly Kingdom Movement",
-    "local": "太平天国运动"
-   },
-   "date": {
-    "start": 1851,
-    "end": 1864,
-    "precision": "year",
-    "display": "1851–1864"
-   },
-   "location": [
-    "Guangxi (Jintian)",
-    "Nanjing (Tianjing)",
-    "central and southern China"
-   ],
-   "actors": [
-    "Hong Xiuquan",
-    "Yang Xiuqing",
-    "Feng Yunshan",
-    "Shi Dakai",
-    "Hong Rengan",
-    "Zeng Guofan"
-   ],
-   "summary_as_taught": "The lesson opens at the Monument to the People's Heroes in Tiananmen Square, pointing to its relief carving of the Jintian Uprising: the largest peasant rebellion in modern Chinese history. Hong Xiuquan, repeatedly failed at the imperial examinations, absorbed ideas from a Christian tract and preached 'worshipping God'; with Feng Yunshan he gathered poor peasants in Guangxi and rose at Jintian village in 1851, proclaiming the Taiping Heavenly Kingdom and capturing Nanjing as its capital in 1853. The movement's Land System of the Heavenly Dynasty promised fields, food, clothing and money shared so that 'nowhere would be unequal, no one without warmth and food' — an ideal the chapter treats sympathetically even as it explains the fall to internal strife, corruption, and Zeng Guofan's Qing-allied Xiang Army in 1864. The chapter attributes the defeat to the peasantry's inescapable 'class limitations': no scientific theory, no advanced class to lead it.",
-   "quote": {
-    "text": "有田同耕，有饭同食，有衣同穿，有钱同使，无处不均匀，无人不饱暖也。",
-    "translation_en": "There will be fields to till together, food to eat together, clothes to wear together, money to spend together; nowhere will there be inequality, no one will be without warmth and food.",
-    "locator": "p. 104"
-   },
-   "themes": [
-    "inner-war",
-    "justice-cry"
-   ],
-   "emphasis": 5,
-   "framing_notes": "The chapter treats the Taiping land-equality vision sympathetically as an authentic peasant hope for a just order, while explicitly attributing its failure to Marxist historical-materialist categories — the peasantry's 'class limitations,' lack of scientific theory, lack of an advanced class's leadership — the same causal grammar the book reapplies to the Self-Strengthening Movement and the Hundred Days' Reform later in this unit. It also notes, almost in passing, that the Qing's reliance on Zeng Guofan's regional Xiang Army to defeat Taiping shifted real power from the central court to Han regional officials, a consequence that outlives the rebellion itself.",
-   "source": {
-    "title": "普通高中教科书 历史 必修 中外历史纲要（上）人民教育出版社 统编版 2019年12月第1版 (pp. 102-104)",
-    "publisher": "人民教育出版社 (People's Education Press)",
-    "year": 2019,
-    "grade": "Senior High School Compulsory",
-    "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=aadd94cd-2d05-4716-aa25-dab70c9fc7a4&catalogType=tchMaterial&subCatalog=tchMaterial",
-    "kind": "official-textbook"
-   },
-   "status": "verified"
-  },
-  {
-   "id": "cn-self-strengthening-movement",
-   "country": "CN",
-   "subject": "national-history",
-   "title": {
-    "en": "The Self-Strengthening (Yangwu) Movement",
-    "local": "洋务运动"
-   },
-   "date": {
-    "start": 1861,
-    "end": 1895,
-    "precision": "era",
-    "display": "1861–1895"
-   },
-   "location": [
-    "Beijing",
-    "Shanghai",
-    "Fuzhou",
-    "Tianjin",
-    "coastal China"
-   ],
-   "actors": [
-    "Prince Gong (Yixin)",
-    "Zeng Guofan",
-    "Li Hongzhang",
-    "Zuo Zongtang",
-    "Zhang Zhidong"
-   ],
-   "summary_as_taught": "After the Opium Wars, some Qing officials recognized the West's superior ships and guns and launched reforms under the slogans 'self-strengthening' (ziqiang) and 'seeking wealth' (qiufu). They established government military industries (the Jiangnan Arsenal, Fuzhou Shipyard, Tianjin Machine Bureau), government-supervised civil enterprises (the China Merchants' Steam Navigation Company), schools for translators and military officers, and a modern navy — the Beiyang Fleet. The chapter frames it as an early attempt at modernization within the feudal framework: the Yangwu faction never intended to change imperial rule, only to graft new technology onto it, so the movement's failure was 'inevitable.' The 1894–95 defeat by Japan is presented as the proof.",
-   "quote": {
-    "text": "况今日和议既成，中外贸易，有无交通，购买外洋器物，尤属名正言顺。购成之后，访募覃思之士，智巧之匠，始而演习，继而试造，不过一二年，火轮船必为中外官民通行之物，可以剿发逆，可以勤远略。",
-    "translation_en": "Now that peace negotiations have been concluded and trade between China and foreign countries is open, purchasing foreign equipment is perfectly legitimate. After purchase, we should recruit deep-thinking scholars and skilled artisans to first practice and then try to manufacture, so that within a year or two, steamships will be in common use among officials and civilians here and abroad; they can be used to suppress the rebels and to extend our distant influence.",
-    "locator": "p. 104"
-   },
-   "themes": [
-    "reform",
-    "builders"
-   ],
-   "emphasis": 4,
-   "framing_notes": "The chapter positions Yangwu as the ruling class's own 'self-rescue' (自救), structurally parallel to — and contrasted with — the peasant-led Taiping movement just before it in the unit: same era, a different class, the same eventual verdict of built-in failure ('modernization without changing the system'). Zeng Guofan's own memorial, quoted here, states the movement's dual purpose bluntly: new ships could 'suppress the rebels' (i.e., Taiping) as readily as 'extend our distant influence' against foreign powers — self-strengthening aimed inward and outward at once.",
-   "source": {
-    "title": "普通高中教科书 历史 必修 中外历史纲要（上）人民教育出版社 统编版 2019年12月第1版 (pp. 104-105)",
-    "publisher": "人民教育出版社 (People's Education Press)",
-    "year": 2019,
-    "grade": "Senior High School Compulsory",
-    "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=aadd94cd-2d05-4716-aa25-dab70c9fc7a4&catalogType=tchMaterial&subCatalog=tchMaterial",
-    "kind": "official-textbook"
-   },
-   "status": "verified"
-  },
-  {
-   "id": "cn-sino-japanese-war-1894",
-   "country": "CN",
-   "subject": "national-history",
-   "title": {
-    "en": "The Sino-Japanese War of 1894–1895 and the Treaty of Shimonoseki",
-    "local": "甲午中日战争与《马关条约》"
-   },
-   "date": {
-    "start": 1894,
-    "end": 1895,
-    "precision": "year",
-    "display": "1894–1895"
-   },
-   "location": [
-    "Korea (Joseon)",
-    "Yellow Sea",
-    "Port Arthur (Lüshun)",
-    "Weihaiwei",
-    "Shimonoseki"
-   ],
-   "actors": [
-    "Deng Shichang (邓世昌)",
-    "Lin Yongsheng (林永升)",
-    "Li Hongzhang (李鸿章)"
-   ],
-   "summary_as_taught": "Japan, having strengthened itself through the Meiji Restoration, took advantage of a peasant uprising in Korea to send troops and ambushed Qing transport ships at Fengdao, opening the war in 1894. In the Battle of the Yellow Sea, Deng Shichang of the Zhiyuan and Lin Yongsheng of the Jingyuan fought to the end and went down with their ships, but Li Hongzhang's order to 'avoid battle and preserve the fleet' surrendered the initiative, and the Beiyang Fleet was destroyed at its Weihaiwei base in early 1895. The 1895 Treaty of Shimonoseki forced China to recognize Korean independence, cede Taiwan, the Penghu Islands and the Liaodong Peninsula, pay an indemnity of 200 million taels, and open four more treaty ports; the chapter states plainly that this defeat 'proved the bankruptcy of the Self-Strengthening Movement.' It adds that Taiwanese volunteers and Qing troops under Liu Yongfu fought on against the Japanese occupation for months after the treaty, refusing to submit.",
-   "quote": {
-    "text": "甲午中日战争的失败，证明了洋务运动的破产。",
-    "translation_en": "The defeat in the Sino-Japanese War of 1894–1895 proved the bankruptcy of the Self-Strengthening Movement.",
-    "locator": "p. 107"
-   },
-   "themes": [
-    "defeat-reckoning",
-    "heroism"
-   ],
-   "emphasis": 5,
-   "framing_notes": "The chapter praises the individual heroism of officers like Deng Shichang and Lin Yongsheng but frames the war chiefly as a verdict on Yangwu's whole strategy — that technology without institutional change cannot save a feudal state. Divergence-watch: Japan's own NHK broadcast course (jp-sino-japanese-war, data/extracted/jp/jp-nhk-nihonshi-06-bakumatsu-meiji.json) teaches the identical war almost as a structural case study — 'no battle scenes,' the victory dispatched in a single sentence — and instead dwells on the humiliation Japan itself suffered days later in the Triple Intervention over Liaodong. Where this chapter's emotional peak is heroic death in defeat, Japan's is a stolen victory; both books use a 'defeat-reckoning' register, aimed at two different defeats in the same war.",
-   "source": {
-    "title": "普通高中教科书 历史 必修 中外历史纲要（上）人民教育出版社 统编版 2019年12月第1版 (pp. 105-108)",
-    "publisher": "人民教育出版社 (People's Education Press)",
-    "year": 2019,
-    "grade": "Senior High School Compulsory",
-    "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=aadd94cd-2d05-4716-aa25-dab70c9fc7a4&catalogType=tchMaterial&subCatalog=tchMaterial",
-    "kind": "official-textbook"
-   },
-   "status": "verified"
-  },
-  {
-   "id": "cn-hundred-days-reform",
-   "country": "CN",
-   "subject": "national-history",
-   "title": {
-    "en": "The Hundred Days' Reform (Wuxu Reform)",
-    "local": "戊戌变法"
-   },
-   "date": {
-    "start": 1898,
-    "end": 1898,
-    "precision": "day",
-    "display": "11 June – 21 September 1898 (百日维新)"
-   },
-   "location": [
-    "Beijing"
-   ],
-   "actors": [
-    "Kang Youwei",
-    "Liang Qichao",
-    "Emperor Guangxu",
-    "Empress Dowager Cixi",
-    "Tan Sitong",
-    "Yang Rui",
-    "Liu Guangdi",
-    "Lin Xu",
-    "Yang Shenxiu",
-    "Kang Guangren (the Six Gentlemen of Wuxu)"
-   ],
-   "summary_as_taught": "Responding to the national crisis after the Sino-Japanese War, reformist scholars Kang Youwei and Liang Qichao argued for institutional change, their case built on Kang's reinterpretations of Confucian classics. With Emperor Guangxu's backing, the 'Hundred Days' Reform' issued over a hundred decrees from June 1898 covering politics, the economy, the military and education. Conservative forces led by Empress Dowager Cixi staged a coup that September, imprisoning Guangxu and executing six reform leaders — remembered as the 'Six Gentlemen of Wuxu' — at Caishikou; nearly every reform decree was rescinded except the new Imperial University. The chapter credits the movement with spreading new ideas and shaking the old bureaucracy, but says it was doomed by the conservatives' strength and the reformers' lack of a reliable social base, organization, or real power beyond a monarch who did not fully control the state.",
-   "quote": {
-    "text": "嗣后中外大小诸臣，自王公以及士庶，各宜努力向上，发愤为雄，以圣贤义理之学，植其根本，又须博采西学之切于时务者，实力讲求，以救空疏迂谬之弊。",
-    "translation_en": "Henceforth, all officials, great and small, at home and abroad, from princes down to the common people, should each strive to improve, exert themselves to become strong, take the sagely teachings as the foundation, and also extensively adopt Western learning that is practical for current affairs, earnestly studying it to remedy the shortcomings of empty verbiage and stubborn error.",
-    "locator": "p. 110"
-   },
-   "themes": [
-    "reform",
-    "martyrdom"
-   ],
-   "emphasis": 5,
-   "framing_notes": "The chapter frames Wuxu as a patriotic reform effort undone from within, giving real weight to the martyrdom of the Six Gentlemen. As with Taiping and Yangwu earlier in the unit, the explanation for failure is structural (no social base, no organization, dependence on a powerless emperor) rather than a simple morality tale — the unit's recurring analytic frame of 'genuine effort, structural doom' applied to a third social class in succession (peasants, then officials, then scholar-reformers).",
-   "source": {
-    "title": "普通高中教科书 历史 必修 中外历史纲要（上）人民教育出版社 统编版 2019年12月第1版 (pp. 109-110)",
-    "publisher": "人民教育出版社 (People's Education Press)",
-    "year": 2019,
-    "grade": "Senior High School Compulsory",
-    "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=aadd94cd-2d05-4716-aa25-dab70c9fc7a4&catalogType=tchMaterial&subCatalog=tchMaterial",
-    "kind": "official-textbook"
-   },
-   "status": "verified"
-  },
-  {
-   "id": "cn-boxer-protocol",
-   "country": "CN",
-   "subject": "national-history",
-   "title": {
-    "en": "The Boxer Uprising, the Eight-Power Allied Invasion, and the Xinchou Treaty (Boxer Protocol)",
-    "local": "义和团运动与八国联军侵华、《辛丑条约》"
-   },
-   "date": {
-    "start": 1900,
-    "end": 1901,
-    "precision": "year",
-    "display": "1900–1901"
-   },
-   "location": [
-    "Shandong",
-    "Zhili (Hebei)",
-    "Beijing",
-    "Tianjin"
-   ],
-   "actors": [
-    "Boxers (Yihetuan)",
-    "Empress Dowager Cixi",
-    "Eight-Nation Alliance (UK, US, France, Germany, Russia, Japan, Austria-Hungary, Italy)",
-    "Luo Rongguang",
-    "Li Hongzhang",
-    "Prince Qing (Yikuang)"
-   ],
-   "summary_as_taught": "As foreign partition loomed, the Boxers rose in Shandong and Zhili under the banner 'Support the Qing, destroy the foreign,' attacking missionaries and Chinese Christians until eight powers landed an expeditionary force; the Qing court first tried to use the movement, then turned on it once Beijing fell in August 1900 and the court fled west. The 1901 Xinchou Treaty (Boxer Protocol) imposed a 450-million-tael indemnity, razed the Dagu forts, planted foreign garrisons along the rail line to the sea, and banned anti-foreign societies — the chapter calls it the treaty that completed China's fall into semi-colonial, semi-feudal status. Yet it also credits the Boxers' fearless spirit of sacrifice with teaching the powers that no nation had 'the intellect or the army to rule this quarter of the world's people,' so that partitioning China was, in the end, judged 'an inferior strategy.' One sidebar traces a single monument across the century: raised to atone for a German diplomat's killing during the uprising, the memorial was renamed the 'Monument to the Triumph of Justice' when Germany lost WWI in 1918, then the 'Monument for the Defense of Peace' in 1952 — the same stone recording humiliation, reversal, and finally peace.",
-   "quote": {
-    "text": "量中华之物力，结与国之欢心。",
-    "translation_en": "Use all of China's resources to please the foreign powers.",
-    "locator": "p. 113"
-   },
-   "themes": [
-    "heroism",
-    "defeat-reckoning",
-    "never-again",
-    "unequal-treaty"
-   ],
-   "emphasis": 5,
-   "framing_notes": "The chapter portrays the Boxers as both patriotic and, in its own words, marked by 'obvious blind xenophobia' — praised for courage, faulted for indiscriminate violence. The imperial edict's quoted line is the bitterest single sentence in the unit, a court instructing its negotiators to spend without limit to placate the invaders. The Von Ketteler memorial's three renamings (humiliation → 'triumph of justice' → 'defense of peace') is the chapter's own clearest illustration of a wound revisited and reinterpreted across decades, worth the coordinator's eye as a compact, moving artifact of memory in motion.",
-   "source": {
-    "title": "普通高中教科书 历史 必修 中外历史纲要（上）人民教育出版社 统编版 2019年12月第1版 (pp. 110-114)",
-    "publisher": "人民教育出版社 (People's Education Press)",
-    "year": 2019,
-    "grade": "Senior High School Compulsory",
-    "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=aadd94cd-2d05-4716-aa25-dab70c9fc7a4&catalogType=tchMaterial&subCatalog=tchMaterial",
-    "kind": "official-textbook"
-   },
-   "status": "verified"
-  }
- ]
+  "events": [
+    {
+      "id": "cn-first-opium-war",
+      "country": "CN",
+      "subject": "national-history",
+      "title": {
+        "en": "Lin Zexu's Destruction of Opium at Humen and the Opium War",
+        "local": "虎门销烟与鸦片战争"
+      },
+      "date": {
+        "start": 1839,
+        "end": 1842,
+        "precision": "year",
+        "display": "1839–1842"
+      },
+      "location": [
+        "Humen, Guangdong",
+        "Nanjing",
+        "coastal China"
+      ],
+      "actors": [
+        "Lin Zexu (林则徐)",
+        "Emperor Daoguang",
+        "British opium merchants",
+        "British Expeditionary Force under George Elliot (懿律)"
+      ],
+      "summary_as_taught": "Facing rampant British opium smuggling that was draining silver from the country, the Daoguang Emperor sent Lin Zexu to Guangzhou as Imperial Commissioner; Lin confiscated over 20,000 chests of opium from British and American traders and publicly destroyed them on Humen beach in June 1839, declaring the Qing government's resolve to prohibit the drug. Britain answered by declaring war, and after two years of fighting the Qing was forced to sign the 1842 Treaty of Nanjing — ceding Hong Kong Island, paying an indemnity, and opening five treaty ports. The chapter names this China's 'first unequal treaty' and the point at which the Opium War 'became the beginning of China's modern history,' the start of its slide toward semi-colonial, semi-feudal status.",
+      "quote": {
+        "text": "鸦片贩卖者腐化了、降低了和毁坏了不幸福的人底精神生活，而且还毒杀了他们的身体。",
+        "translation_en": "The opium dealers corrupted, degraded and destroyed the spiritual life of the unfortunate people, and also poisoned their bodies.",
+        "locator": "p. 98"
+      },
+      "themes": [
+        "foreign-exploitation",
+        "defeat-reckoning",
+        "unequal-treaty"
+      ],
+      "emphasis": 5,
+      "framing_notes": "The chapter honors Lin Zexu and the 'open-eyed' scholars (Lin, Wei Yuan, Xu Jishe) who first sought Western knowledge, while stressing the Qing court's blindness — the Daoguang Emperor still did not know where Britain was even after the treaty was signed. Divergence-watch: Japan's own NHK world-history course (jp-opium-war, data/extracted/jp/jp-nhk-sekaishi-05-kakumei-sangyo.json) teaches this same war with nearly identical facts (Lin Zexu, Humen, the Treaty of Nanjing) but centers the death of the Qing tribute order and pointedly places Meiji Japan's own later treaty impositions on Korea/Ryukyu in the same imperialist lineage — a self-critical framing this chapter has no occasion to mirror.",
+      "source": {
+        "title": "普通高中教科书 历史 必修 中外历史纲要（上）人民教育出版社 统编版 2019年12月第1版 (pp. 96-101)",
+        "publisher": "人民教育出版社 (People's Education Press)",
+        "year": 2019,
+        "grade": "Senior High School Compulsory",
+        "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=aadd94cd-2d05-4716-aa25-dab70c9fc7a4&catalogType=tchMaterial&subCatalog=tchMaterial",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "cn-second-opium-war",
+      "country": "CN",
+      "subject": "national-history",
+      "title": {
+        "en": "The Second Opium War and the Burning of the Yuanmingyuan",
+        "local": "第二次鸦片战争"
+      },
+      "date": {
+        "start": 1856,
+        "end": 1860,
+        "precision": "year",
+        "display": "1856–1860"
+      },
+      "location": [
+        "Guangzhou",
+        "Dagu forts and Tianjin",
+        "Yuanmingyuan and Beijing",
+        "lands north of the Heilongjiang / east of the Ussuri"
+      ],
+      "actors": [
+        "Ye Mingchen (叶名琛)",
+        "Harry Parkes (巴夏礼)",
+        "Anglo-French expeditionary force",
+        "Russian Empire",
+        "ordinary people of Guangzhou, Tianjin and Beijing"
+      ],
+      "summary_as_taught": "Still unable to legalize the opium trade, Britain and France used the 'Arrow incident' — a boarded, expired-registry smuggling ship — as pretext to invade again in 1856, with the United States and Russia posing as mediators; after Chinese forces and ordinary townspeople resisted at Dagu and elsewhere, an Anglo-French army occupied Tianjin in 1860, then looted and burned the Yuanmingyuan before entering Beijing and forcing the Beijing Convention. Through the Tianjin and Beijing treaties Britain and France won ceded territory, indemnities, more treaty ports, inland-river navigation, and the legalization of opium imports as 'foreign medicine'; Russia used the crisis to force its own Beijing treaty confirming the earlier Aigun treaty, seizing over a million square kilometers of Chinese territory north of the Heilongjiang and east of the Ussuri. The chapter singles out spontaneous local resistance — militia at Guangzhou, workers abandoning foreign employers, townspeople near Tianjin and Beijing — quoting Engels that this was 'a people's war to defend the survival of the Chinese nation,' even as it concludes that the unequal-treaty system these wars built pushed China from an independent state toward semi-colonial, semi-feudal status.",
+      "quote": {
+        "text": "这是一场维护中华民族生存的人民战争。",
+        "translation_en": "This is a people's war to defend the survival of the Chinese nation.",
+        "locator": "p. 99"
+      },
+      "themes": [
+        "foreign-exploitation",
+        "common-life",
+        "unequal-treaty"
+      ],
+      "emphasis": 5,
+      "framing_notes": "Added via coverage-diff adjudication (see report): the primary draft covered only the First Opium War and stopped at the Treaty of Nanjing, silently omitting this second war even though the chapter gives it comparable space (a full page-and-a-half, two sidebars, two foreign-authority quotes — Engels here, Marx on the Guangzhou killings nearby). The chapter treats Russia's simultaneous land seizure with the same weight as Britain and France's treaty terms, not as a footnote. It also credits ordinary people, not the state, with the era's only unforced resistance — a notable contrast with the court's passivity in both opium wars.",
+      "source": {
+        "title": "普通高中教科书 历史 必修 中外历史纲要（上）人民教育出版社 统编版 2019年12月第1版 (pp. 96-101)",
+        "publisher": "人民教育出版社 (People's Education Press)",
+        "year": 2019,
+        "grade": "Senior High School Compulsory",
+        "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=aadd94cd-2d05-4716-aa25-dab70c9fc7a4&catalogType=tchMaterial&subCatalog=tchMaterial",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "cn-taiping-rebellion",
+      "country": "CN",
+      "subject": "national-history",
+      "title": {
+        "en": "Taiping Heavenly Kingdom Movement",
+        "local": "太平天国运动"
+      },
+      "date": {
+        "start": 1851,
+        "end": 1864,
+        "precision": "year",
+        "display": "1851–1864"
+      },
+      "location": [
+        "Guangxi (Jintian)",
+        "Nanjing (Tianjing)",
+        "central and southern China"
+      ],
+      "actors": [
+        "Hong Xiuquan",
+        "Yang Xiuqing",
+        "Feng Yunshan",
+        "Shi Dakai",
+        "Hong Rengan",
+        "Zeng Guofan"
+      ],
+      "summary_as_taught": "The lesson opens at the Monument to the People's Heroes in Tiananmen Square, pointing to its relief carving of the Jintian Uprising: the largest peasant rebellion in modern Chinese history. Hong Xiuquan, repeatedly failed at the imperial examinations, absorbed ideas from a Christian tract and preached 'worshipping God'; with Feng Yunshan he gathered poor peasants in Guangxi and rose at Jintian village in 1851, proclaiming the Taiping Heavenly Kingdom and capturing Nanjing as its capital in 1853. The movement's Land System of the Heavenly Dynasty promised fields, food, clothing and money shared so that 'nowhere would be unequal, no one without warmth and food' — an ideal the chapter treats sympathetically even as it explains the fall to internal strife, corruption, and Zeng Guofan's Qing-allied Xiang Army in 1864. The chapter attributes the defeat to the peasantry's inescapable 'class limitations': no scientific theory, no advanced class to lead it.",
+      "quote": {
+        "text": "有田同耕，有饭同食，有衣同穿，有钱同使，无处不均匀，无人不饱暖也。",
+        "translation_en": "There will be fields to till together, food to eat together, clothes to wear together, money to spend together; nowhere will there be inequality, no one will be without warmth and food.",
+        "locator": "p. 104"
+      },
+      "themes": [
+        "inner-war",
+        "justice-cry"
+      ],
+      "emphasis": 5,
+      "framing_notes": "The chapter treats the Taiping land-equality vision sympathetically as an authentic peasant hope for a just order, while explicitly attributing its failure to Marxist historical-materialist categories — the peasantry's 'class limitations,' lack of scientific theory, lack of an advanced class's leadership — the same causal grammar the book reapplies to the Self-Strengthening Movement and the Hundred Days' Reform later in this unit. It also notes, almost in passing, that the Qing's reliance on Zeng Guofan's regional Xiang Army to defeat Taiping shifted real power from the central court to Han regional officials, a consequence that outlives the rebellion itself.",
+      "source": {
+        "title": "普通高中教科书 历史 必修 中外历史纲要（上）人民教育出版社 统编版 2019年12月第1版 (pp. 102-104)",
+        "publisher": "人民教育出版社 (People's Education Press)",
+        "year": 2019,
+        "grade": "Senior High School Compulsory",
+        "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=aadd94cd-2d05-4716-aa25-dab70c9fc7a4&catalogType=tchMaterial&subCatalog=tchMaterial",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "cn-self-strengthening-movement",
+      "country": "CN",
+      "subject": "national-history",
+      "title": {
+        "en": "The Self-Strengthening (Yangwu) Movement",
+        "local": "洋务运动"
+      },
+      "date": {
+        "start": 1861,
+        "end": 1895,
+        "precision": "era",
+        "display": "1861–1895"
+      },
+      "location": [
+        "Beijing",
+        "Shanghai",
+        "Fuzhou",
+        "Tianjin",
+        "coastal China"
+      ],
+      "actors": [
+        "Prince Gong (Yixin)",
+        "Zeng Guofan",
+        "Li Hongzhang",
+        "Zuo Zongtang",
+        "Zhang Zhidong"
+      ],
+      "summary_as_taught": "After the Opium Wars, some Qing officials recognized the West's superior ships and guns and launched reforms under the slogans 'self-strengthening' (ziqiang) and 'seeking wealth' (qiufu). They established government military industries (the Jiangnan Arsenal, Fuzhou Shipyard, Tianjin Machine Bureau), government-supervised civil enterprises (the China Merchants' Steam Navigation Company), schools for translators and military officers, and a modern navy — the Beiyang Fleet. The chapter frames it as an early attempt at modernization within the feudal framework: the Yangwu faction never intended to change imperial rule, only to graft new technology onto it, so the movement's failure was 'inevitable.' The 1894–95 defeat by Japan is presented as the proof.",
+      "quote": {
+        "text": "况今日和议既成，中外贸易，有无交通，购买外洋器物，尤属名正言顺。购成之后，访募覃思之士，智巧之匠，始而演习，继而试造，不过一二年，火轮船必为中外官民通行之物，可以剿发逆，可以勤远略。",
+        "translation_en": "Now that peace negotiations have been concluded and trade between China and foreign countries is open, purchasing foreign equipment is perfectly legitimate. After purchase, we should recruit deep-thinking scholars and skilled artisans to first practice and then try to manufacture, so that within a year or two, steamships will be in common use among officials and civilians here and abroad; they can be used to suppress the rebels and to extend our distant influence.",
+        "locator": "p. 104"
+      },
+      "themes": [
+        "reform",
+        "builders"
+      ],
+      "emphasis": 4,
+      "framing_notes": "The chapter positions Yangwu as the ruling class's own 'self-rescue' (自救), structurally parallel to — and contrasted with — the peasant-led Taiping movement just before it in the unit: same era, a different class, the same eventual verdict of built-in failure ('modernization without changing the system'). Zeng Guofan's own memorial, quoted here, states the movement's dual purpose bluntly: new ships could 'suppress the rebels' (i.e., Taiping) as readily as 'extend our distant influence' against foreign powers — self-strengthening aimed inward and outward at once.",
+      "source": {
+        "title": "普通高中教科书 历史 必修 中外历史纲要（上）人民教育出版社 统编版 2019年12月第1版 (pp. 104-105)",
+        "publisher": "人民教育出版社 (People's Education Press)",
+        "year": 2019,
+        "grade": "Senior High School Compulsory",
+        "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=aadd94cd-2d05-4716-aa25-dab70c9fc7a4&catalogType=tchMaterial&subCatalog=tchMaterial",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "cn-sino-japanese-war-1894",
+      "country": "CN",
+      "subject": "national-history",
+      "title": {
+        "en": "The Sino-Japanese War of 1894–1895 and the Treaty of Shimonoseki",
+        "local": "甲午中日战争与《马关条约》"
+      },
+      "date": {
+        "start": 1894,
+        "end": 1895,
+        "precision": "year",
+        "display": "1894–1895"
+      },
+      "location": [
+        "Korea (Joseon)",
+        "Yellow Sea",
+        "Port Arthur (Lüshun)",
+        "Weihaiwei",
+        "Shimonoseki"
+      ],
+      "actors": [
+        "Deng Shichang (邓世昌)",
+        "Lin Yongsheng (林永升)",
+        "Li Hongzhang (李鸿章)"
+      ],
+      "summary_as_taught": "Japan, having strengthened itself through the Meiji Restoration, took advantage of a peasant uprising in Korea to send troops and ambushed Qing transport ships at Fengdao, opening the war in 1894. In the Battle of the Yellow Sea, Deng Shichang of the Zhiyuan and Lin Yongsheng of the Jingyuan fought to the end and went down with their ships, but Li Hongzhang's order to 'avoid battle and preserve the fleet' surrendered the initiative, and the Beiyang Fleet was destroyed at its Weihaiwei base in early 1895. The 1895 Treaty of Shimonoseki forced China to recognize Korean independence, cede Taiwan, the Penghu Islands and the Liaodong Peninsula, pay an indemnity of 200 million taels, and open four more treaty ports; the chapter states plainly that this defeat 'proved the bankruptcy of the Self-Strengthening Movement.' It adds that Taiwanese volunteers and Qing troops under Liu Yongfu fought on against the Japanese occupation for months after the treaty, refusing to submit.",
+      "quote": {
+        "text": "甲午中日战争的失败，证明了洋务运动的破产。",
+        "translation_en": "The defeat in the Sino-Japanese War of 1894–1895 proved the bankruptcy of the Self-Strengthening Movement.",
+        "locator": "p. 107"
+      },
+      "themes": [
+        "defeat-reckoning",
+        "heroism"
+      ],
+      "emphasis": 5,
+      "framing_notes": "The chapter praises the individual heroism of officers like Deng Shichang and Lin Yongsheng but frames the war chiefly as a verdict on Yangwu's whole strategy — that technology without institutional change cannot save a feudal state. Divergence-watch: Japan's own NHK broadcast course (jp-sino-japanese-war, data/extracted/jp/jp-nhk-nihonshi-06-bakumatsu-meiji.json) teaches the identical war almost as a structural case study — 'no battle scenes,' the victory dispatched in a single sentence — and instead dwells on the humiliation Japan itself suffered days later in the Triple Intervention over Liaodong. Where this chapter's emotional peak is heroic death in defeat, Japan's is a stolen victory; both books use a 'defeat-reckoning' register, aimed at two different defeats in the same war.",
+      "source": {
+        "title": "普通高中教科书 历史 必修 中外历史纲要（上）人民教育出版社 统编版 2019年12月第1版 (pp. 105-108)",
+        "publisher": "人民教育出版社 (People's Education Press)",
+        "year": 2019,
+        "grade": "Senior High School Compulsory",
+        "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=aadd94cd-2d05-4716-aa25-dab70c9fc7a4&catalogType=tchMaterial&subCatalog=tchMaterial",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "cn-hundred-days-reform",
+      "country": "CN",
+      "subject": "national-history",
+      "title": {
+        "en": "The Hundred Days' Reform (Wuxu Reform)",
+        "local": "戊戌变法"
+      },
+      "date": {
+        "start": 1898,
+        "end": 1898,
+        "precision": "day",
+        "display": "11 June – 21 September 1898 (百日维新)"
+      },
+      "location": [
+        "Beijing"
+      ],
+      "actors": [
+        "Kang Youwei",
+        "Liang Qichao",
+        "Emperor Guangxu",
+        "Empress Dowager Cixi",
+        "Tan Sitong",
+        "Yang Rui",
+        "Liu Guangdi",
+        "Lin Xu",
+        "Yang Shenxiu",
+        "Kang Guangren (the Six Gentlemen of Wuxu)"
+      ],
+      "summary_as_taught": "Responding to the national crisis after the Sino-Japanese War, reformist scholars Kang Youwei and Liang Qichao argued for institutional change, their case built on Kang's reinterpretations of Confucian classics. With Emperor Guangxu's backing, the 'Hundred Days' Reform' issued over a hundred decrees from June 1898 covering politics, the economy, the military and education. Conservative forces led by Empress Dowager Cixi staged a coup that September, imprisoning Guangxu and executing six reform leaders — remembered as the 'Six Gentlemen of Wuxu' — at Caishikou; nearly every reform decree was rescinded except the new Imperial University. The chapter credits the movement with spreading new ideas and shaking the old bureaucracy, but says it was doomed by the conservatives' strength and the reformers' lack of a reliable social base, organization, or real power beyond a monarch who did not fully control the state.",
+      "quote": {
+        "text": "嗣后中外大小诸臣，自王公以及士庶，各宜努力向上，发愤为雄，以圣贤义理之学，植其根本，又须博采西学之切于时务者，实力讲求，以救空疏迂谬之弊。",
+        "translation_en": "Henceforth, all officials, great and small, at home and abroad, from princes down to the common people, should each strive to improve, exert themselves to become strong, take the sagely teachings as the foundation, and also extensively adopt Western learning that is practical for current affairs, earnestly studying it to remedy the shortcomings of empty verbiage and stubborn error.",
+        "locator": "p. 110"
+      },
+      "themes": [
+        "reform",
+        "martyrdom"
+      ],
+      "emphasis": 5,
+      "framing_notes": "The chapter frames Wuxu as a patriotic reform effort undone from within, giving real weight to the martyrdom of the Six Gentlemen. As with Taiping and Yangwu earlier in the unit, the explanation for failure is structural (no social base, no organization, dependence on a powerless emperor) rather than a simple morality tale — the unit's recurring analytic frame of 'genuine effort, structural doom' applied to a third social class in succession (peasants, then officials, then scholar-reformers).",
+      "source": {
+        "title": "普通高中教科书 历史 必修 中外历史纲要（上）人民教育出版社 统编版 2019年12月第1版 (pp. 109-110)",
+        "publisher": "人民教育出版社 (People's Education Press)",
+        "year": 2019,
+        "grade": "Senior High School Compulsory",
+        "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=aadd94cd-2d05-4716-aa25-dab70c9fc7a4&catalogType=tchMaterial&subCatalog=tchMaterial",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "cn-boxer-protocol",
+      "country": "CN",
+      "subject": "national-history",
+      "title": {
+        "en": "The Boxer Uprising, the Eight-Power Allied Invasion, and the Xinchou Treaty (Boxer Protocol)",
+        "local": "义和团运动与八国联军侵华、《辛丑条约》"
+      },
+      "date": {
+        "start": 1900,
+        "end": 1901,
+        "precision": "year",
+        "display": "1900–1901"
+      },
+      "location": [
+        "Shandong",
+        "Zhili (Hebei)",
+        "Beijing",
+        "Tianjin"
+      ],
+      "actors": [
+        "Boxers (Yihetuan)",
+        "Empress Dowager Cixi",
+        "Eight-Nation Alliance (UK, US, France, Germany, Russia, Japan, Austria-Hungary, Italy)",
+        "Luo Rongguang",
+        "Li Hongzhang",
+        "Prince Qing (Yikuang)"
+      ],
+      "summary_as_taught": "As foreign partition loomed, the Boxers rose in Shandong and Zhili under the banner 'Support the Qing, destroy the foreign,' attacking missionaries and Chinese Christians until eight powers landed an expeditionary force; the Qing court first tried to use the movement, then turned on it once Beijing fell in August 1900 and the court fled west. The 1901 Xinchou Treaty (Boxer Protocol) imposed a 450-million-tael indemnity, razed the Dagu forts, planted foreign garrisons along the rail line to the sea, and banned anti-foreign societies — the chapter calls it the treaty that completed China's fall into semi-colonial, semi-feudal status. Yet it also credits the Boxers' fearless spirit of sacrifice with teaching the powers that no nation had 'the intellect or the army to rule this quarter of the world's people,' so that partitioning China was, in the end, judged 'an inferior strategy.' One sidebar traces a single monument across the century: raised to atone for a German diplomat's killing during the uprising, the memorial was renamed the 'Monument to the Triumph of Justice' when Germany lost WWI in 1918, then the 'Monument for the Defense of Peace' in 1952 — the same stone recording humiliation, reversal, and finally peace.",
+      "quote": {
+        "text": "量中华之物力，结与国之欢心。",
+        "translation_en": "Use all of China's resources to please the foreign powers.",
+        "locator": "p. 113"
+      },
+      "themes": [
+        "heroism",
+        "defeat-reckoning",
+        "never-again",
+        "unequal-treaty"
+      ],
+      "emphasis": 5,
+      "framing_notes": "The chapter portrays the Boxers as both patriotic and, in its own words, marked by 'obvious blind xenophobia' — praised for courage, faulted for indiscriminate violence. The imperial edict's quoted line is the bitterest single sentence in the unit, a court instructing its negotiators to spend without limit to placate the invaders. The Von Ketteler memorial's three renamings (humiliation → 'triumph of justice' → 'defense of peace') is the chapter's own clearest illustration of a wound revisited and reinterpreted across decades, worth the coordinator's eye as a compact, moving artifact of memory in motion.",
+      "source": {
+        "title": "普通高中教科书 历史 必修 中外历史纲要（上）人民教育出版社 统编版 2019年12月第1版 (pp. 110-114)",
+        "publisher": "人民教育出版社 (People's Education Press)",
+        "year": 2019,
+        "grade": "Senior High School Compulsory",
+        "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=aadd94cd-2d05-4716-aa25-dab70c9fc7a4&catalogType=tchMaterial&subCatalog=tchMaterial",
+        "kind": "official-textbook"
+      },
+      "status": "verified",
+      "alignment": {
+        "global_key": "boxer-rebellion-1900"
+      }
+    }
+  ]
 }

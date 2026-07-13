@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>One Earth — the world as nine textbooks draw it</title>
+<style>
+  :root {
+    --bg: #121110;
+    --bg-soft: #1a1816;
+    --ink: #e9e2d4;
+    --ink-dim: #9b9183;
+    --ink-faint: #5e574d;
+    --gold: #c9a86a;
+    --line: #2c2925;
+    --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: var(--bg); color: var(--ink); font-family: var(--serif); line-height: 1.65; }
+  a { color: var(--gold); text-decoration: none; }
+
+  .top {
+    max-width: 1200px; margin: 0 auto; padding: 34px 28px 0;
+    display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 8px;
+    font-size: 13px; letter-spacing: .18em; text-transform: uppercase; color: var(--ink-dim);
+  }
+  .top .mark b { color: var(--ink); font-weight: 400; }
+  .top .mark .accent { color: var(--gold); }
+  .top nav a { border-bottom: 1px dotted var(--gold); padding-bottom: 1px; margin-left: 18px; }
+
+  main { max-width: 1200px; margin: 0 auto; padding: 40px 28px 90px; }
+  h1 { text-align: center; font-size: 34px; font-weight: 400; line-height: 1.3; }
+  .sub { text-align: center; font-style: italic; color: var(--ink-dim); font-size: 16.5px; max-width: 760px; margin: 14px auto 0; line-height: 1.8; }
+  .statline { text-align: center; color: var(--ink-faint); font-size: 13px; margin-top: 10px; letter-spacing: .05em; }
+
+  .legend { display: flex; flex-wrap: wrap; gap: 8px 18px; justify-content: center; margin: 26px 0 8px; }
+  .legend button {
+    background: none; border: none; color: var(--ink-dim); font-family: var(--serif); font-size: 13.5px;
+    cursor: pointer; padding: 3px 6px; letter-spacing: .04em; opacity: .95;
+  }
+  .legend button i { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 6px; vertical-align: baseline; }
+  .legend button.dim { opacity: .3; }
+
+  #mapwrap { position: relative; overflow-x: auto; }
+  svg { display: block; margin: 0 auto; }
+  .graticule { stroke: var(--line); stroke-width: .5; fill: none; }
+  .dot { cursor: pointer; }
+  .dot:hover { stroke: var(--ink); stroke-width: 1; }
+
+  #panel {
+    max-width: 760px; margin: 26px auto 0; background: var(--bg-soft); border: 1px solid var(--line);
+    border-radius: 8px; padding: 22px 26px; display: none;
+  }
+  #panel.on { display: block; }
+  #panel h2 { font-weight: 400; font-size: 22px; }
+  #panel .p-meta { color: var(--ink-faint); font-size: 12.5px; margin-top: 2px; letter-spacing: .04em; }
+  #panel .p-names { color: var(--ink-dim); font-size: 14px; font-style: italic; margin-top: 6px; }
+  #panel .p-lane { margin-top: 12px; }
+  #panel .p-lane .cc { font-size: 11.5px; letter-spacing: .18em; }
+  #panel .p-lane a { color: var(--ink-dim); border-bottom: 1px dotted var(--ink-faint); margin-right: 10px; font-size: 13.5px; }
+  #panel .p-lane a:hover { color: var(--gold); border-bottom-color: var(--gold); }
+
+  footer { text-align: center; color: var(--ink-faint); font-size: 13px; padding: 10px 0 60px; }
+  footer .one-earth { letter-spacing: .3em; text-transform: uppercase; color: var(--ink-dim); margin-bottom: 8px; }
+</style>
+</head>
+<body>
+
+<div class="top">
+  <div class="mark"><b>One <span class="accent">Earth</span></b> · atlas</div>
+  <nav>
+    <a href="index.html">timeline</a><a href="tellings.html">tellings</a><a href="values.html">values</a><a href="figures.html">figures</a>
+  </nav>
+</div>
+
+<main>
+  <h1>The world as the textbooks draw it</h1>
+  <p class="sub">No basemap — every dot is a place where a taught event happened, colored by the country
+    whose book teaches it. The continents emerge from the curricula themselves: each lane's history
+    clusters on its homeland, and the places everyone teaches glow where the dots overlap.</p>
+  <div class="statline" id="stat"></div>
+  <div class="legend" id="legend"></div>
+  <div id="mapwrap"></div>
+  <div id="panel"></div>
+</main>
+
+<footer>
+  <div class="one-earth">No one country · One earth</div>
+  <div>Coordinates verified against Wikidata where the place is taught by two or more countries; model-proposed elsewhere.</div>
+</footer>
+
+<script src="data.js"></script>
+<script>
+(function () {
+  const D = window.WORLD;
+  const places = ((D.mined && D.mined.places) || []).filter(p => p.lat != null);
+  const cinfo = Object.fromEntries(D.countries.map(c => [c.code, c]));
+  const evById = Object.fromEntries(D.events.map(e => [e.id, e]));
+  const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+
+  const W = 1140, H = 600, PAD = 10;
+  const px = lon => PAD + (lon + 180) / 360 * (W - 2 * PAD);
+  const py = lat => PAD + (78 - lat) / 140 * (H - 2 * PAD);   // clamp view to 78N..62S
+
+  const hidden = new Set();
+  const statEl = document.getElementById('stat');
+  const panel = document.getElementById('panel');
+
+  function render() {
+    let dots = [];
+    for (const p of places) {
+      const lanes = D.countries.filter(c => p.events[c.code] && !hidden.has(c.code));
+      for (const c of lanes) {
+        const n = p.events[c.code].length;
+        dots.push({ p, c, n, multi: lanes.length });
+      }
+    }
+    // draw multi-lane places last so shared places sit on top
+    dots.sort((a, b) => a.multi - b.multi || a.n - b.n);
+
+    const grat = [];
+    for (let lon = -180; lon <= 180; lon += 30) grat.push(`<line class="graticule" x1="${px(lon)}" y1="${py(78)}" x2="${px(lon)}" y2="${py(-62)}"/>`);
+    for (let lat = -60; lat <= 75; lat += 30) grat.push(`<line class="graticule" x1="${px(-180)}" y1="${py(lat)}" x2="${px(180)}" y2="${py(lat)}"/>`);
+    grat.push(`<line class="graticule" x1="${px(-180)}" y1="${py(0)}" x2="${px(180)}" y2="${py(0)}" style="stroke:#3a352e"/>`);
+
+    const svg = `<svg viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="World map of taught events">
+      ${grat.join('')}
+      ${dots.map((d, i) => {
+        const r = Math.min(9, 2.2 + Math.sqrt(d.n) * 1.4);
+        return `<circle class="dot" data-i="${i}" cx="${px(d.p.lon).toFixed(1)}" cy="${py(d.p.lat).toFixed(1)}" r="${r.toFixed(1)}"
+          fill="${d.c.color}" fill-opacity="${d.multi > 1 ? .85 : .55}">
+          <title>${esc(d.p.canonical_en)} — ${esc(d.c.name)}, ${d.n} event${d.n > 1 ? 's' : ''}</title>
+        </circle>`;
+      }).join('')}
+    </svg>`;
+    document.getElementById('mapwrap').innerHTML = svg;
+    statEl.textContent = `${places.length} geocoded places · ${places.filter(p => p.lanes >= 2).length} taught by two or more countries — click a dot`;
+
+    document.querySelectorAll('.dot').forEach(el => el.addEventListener('click', () => {
+      const d = dots[+el.dataset.i];
+      showPanel(d.p);
+    }));
+  }
+
+  function showPanel(p) {
+    const names = (p.ancient_names && p.ancient_names.length) ? `also known as ${p.ancient_names.join(', ')}` : '';
+    panel.innerHTML = `
+      <h2>${esc(p.canonical_en)}</h2>
+      <div class="p-meta">${esc(p.kind)}${p.modern_country ? ' · ' + esc((cinfo[p.modern_country] || { name: p.modern_country }).name) : ''}${p.wikidata ? ' · <a href="https://www.wikidata.org/wiki/' + esc(p.wikidata) + '" target="_blank" rel="noopener">' + esc(p.wikidata) + '</a>' : ''}</div>
+      ${names ? `<div class="p-names">${esc(names)}</div>` : ''}
+      ${D.countries.filter(c => p.events[c.code]).map(c => `
+        <div class="p-lane">
+          <span class="cc" style="color:${c.color}">${esc(c.name)}</span><br>
+          ${p.events[c.code].slice(0, 6).map(id => {
+            const e = evById[id];
+            const t = e ? e.title.en : id;
+            return `<a href="index.html#e=${encodeURIComponent(id)}">${esc(t.length > 60 ? t.slice(0, 58) + '…' : t)}</a>`;
+          }).join('')}
+        </div>`).join('')}
+    `;
+    panel.classList.add('on');
+    panel.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+  }
+
+  const legend = document.getElementById('legend');
+  legend.innerHTML = D.countries.map(c =>
+    `<button data-cc="${esc(c.code)}"><i style="background:${c.color}"></i>${esc(c.name)}</button>`).join('');
+  legend.querySelectorAll('button').forEach(b => b.onclick = () => {
+    const cc = b.dataset.cc;
+    if (hidden.has(cc)) hidden.delete(cc); else hidden.add(cc);
+    b.classList.toggle('dim', hidden.has(cc));
+    render();
+  });
+
+  if (!places.length) {
+    statEl.textContent = 'The places registry has not been built yet — run scripts/consolidate_mined.py --build then scripts/build_viz_data.py.';
+  } else {
+    render();
+  }
+})();
+</script>
+</body>
+</html>

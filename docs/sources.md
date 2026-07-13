@@ -55,6 +55,11 @@
 - No national curriculum; HMH, McGraw Hill, Savvas dominate. AP classics: The American Pageant, Give Me Liberty!
 - Free: **OpenStax** US History + World History (CC-licensed full textbooks) — openstax.org/details/books/us-history ; CA H-SS Framework PDF; Texas TEKS; AP CEDs.
 - Literature proxy: Common Core ELA + Appendix B exemplar texts.
+- **Acquired 2026-07-13**: OpenStax *U.S. History* full PDF (987 pp, 130 MiB, assets CDN,
+  byte-complete) → `data/sources/us/` — 61 curated units, lane extracted & verified same
+  day. NOTE: license is **CC BY-NC-SA 4.0**, not plain CC BY (see `RIGHTS.md` §USA).
+  Standards layer (CA Framework / TEKS framing) and World History remain unacquired —
+  candidates for a later enrichment pass, Japan-style.
 
 ### Egypt
 - State-published, free PDFs yearly: studentbooks.moe.gov.eg (geo/bot-blocks abroad but live). التاريخ for الثانوية العامة. Literature inside اللغة العربية books.

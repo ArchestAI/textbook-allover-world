@@ -1,0 +1,215 @@
+{
+ "_note": "REAL EXTRACTION from U.S. History (OpenStax, Rice University), Ch.9 \"Industrial Transformation in the North, 1800-1850\" Part 2 of 2 (secs 9.2-9.4, printed pp. 230-246), drafted by deepseek/deepseek-v4-flash, audited 2026-07-13",
+ "events": [
+  {
+   "id": "us-panic-1819",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "The Panic of 1819",
+    "local": "The Panic of 1819"
+   },
+   "date": {
+    "start": 1819,
+    "precision": "year",
+    "display": "1819"
+   },
+   "location": [
+    "United States (especially Philadelphia, Ohio, and the West)"
+   ],
+   "actors": [
+    "farmers",
+    "land speculators",
+    "state banks",
+    "Second Bank of the United States",
+    "Congress"
+   ],
+   "summary_as_taught": "The first major economic depression in the United States resulted from land and commodity speculation, reckless paper-money banking, and the end of wartime demand. When cotton and wheat prices fell by as much as 75 percent, farmers defaulted, banks seized property they could not resell, and factories cut wages or closed; three-quarters of Philadelphia's workforce went unemployed. The panic ended by 1823 after Congress passed relief laws, and the chapter reads the recovery itself as evidence of 'the vibrant and resilient nature of the American people.'",
+   "quote": {
+    "text": "So terrified were bankers that customers would demand gold and silver that an irate bank employee in Ohio stabbed a customer who had the audacity to ask for specie in exchange for the banknotes he held.",
+    "locator": "pp. 232-233"
+   },
+   "themes": [
+    "endurance"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter presents the Panic of 1819 as a hard-won lesson that led to relief laws and a recovery that 'provided ample evidence of the vibrant and resilient nature of the American people.' It makes no mention of the panic's effect on enslaved people or Native Americans, whose dispossession continued regardless of the boom-bust cycle.",
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 230-246)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2014,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-erie-canal",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "The Erie Canal",
+    "local": "The Erie Canal"
+   },
+   "date": {
+    "start": 1817,
+    "end": 1825,
+    "precision": "decade",
+    "display": "1817–1825"
+   },
+   "location": [
+    "New York State: from the Hudson River to Lake Erie"
+   ],
+   "actors": [
+    "New York State",
+    "canal builders",
+    "John C. Calhoun (quoted)"
+   ],
+   "summary_as_taught": "Chartered in 1817 and opened in 1825, the 363-mile Erie Canal linked New York City to the Great Lakes and the Mississippi River Valley. It dramatically cut shipping costs and travel time, soon carrying $15 million worth of goods a year, and inspired other canal projects across the country. The chapter frames it as a triumph of progress and internal improvement, part of a broader ambition to 'bind the Republic together.'",
+   "quote": {
+    "text": "Let us . . . bind the Republic together with a perfect system of roads and canals.",
+    "locator": "John C. Calhoun, quoted p. 236"
+   },
+   "themes": [
+    "builders",
+    "unification"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The Erie Canal is taught as a symbol of American progress and federal/state cooperation. The chapter itself invites a skeptical eye — asking why an 1837 painting chose to portray the heavily commercial canal in a pastoral, natural setting — a small self-aware note about romanticizing 'improvement.'",
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 230-246)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2014,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-morse-telegraph",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "Samuel Morse and the Telegraph",
+    "local": "Samuel Morse and the Telegraph"
+   },
+   "date": {
+    "start": 1844,
+    "precision": "year",
+    "display": "1844"
+   },
+   "location": [
+    "Washington, D.C., to Baltimore, Maryland"
+   ],
+   "actors": [
+    "Samuel Morse"
+   ],
+   "summary_as_taught": "Samuel Morse, a painter turned inventor, developed a method of sending electric pulses over a wire, using what became known as Morse code. In 1843 Congress funded a telegraph line between Washington, D.C. and Baltimore, and in 1844 Morse sent the first message on it. The chapter places the telegraph among a broader 'frenzy of entrepreneurship and invention' — Whitney's gin, Fulton's steamship, McCormick's reaper — that made the early republic feel like 'a laboratory of innovation.'",
+   "quote": {
+    "text": "Improved communication systems fostered the development of business, economics, and politics by allowing for dissemination of news at a speed previously unknown.",
+    "locator": "p. 235"
+   },
+   "themes": [
+    "knowledge-quest"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The telegraph is presented as one thread in a chapter-wide celebration of American inventive genius; Morse's turn from painting to invention is noted approvingly, without dwelling on labor or environmental costs the way the mill sections do.",
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 230-246)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2014,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-industrial-elite",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "The Rise of the Industrial Capitalist Elite",
+    "local": "The Rise of the Industrial Capitalist Elite"
+   },
+   "date": {
+    "start": 1800,
+    "end": 1850,
+    "precision": "era",
+    "display": "Early 1800s–1850"
+   },
+   "location": [
+    "Boston, New York, Philadelphia, and other Northern cities"
+   ],
+   "actors": [
+    "Junius Spencer Morgan",
+    "Peter Cooper",
+    "northern business elite",
+    "manufacturers"
+   ],
+   "summary_as_taught": "A new industrial capitalist elite emerged in the North: old merchant families who expanded into banking, insurance, and factories, alongside self-made manufacturers like Peter Cooper who rose from humble origins. The old elite forged ties through marriage, exclusive clubs, and chambers of commerce and largely excluded the self-made men, who built their own institutions instead — Cooper founding the tuition-free Cooper Union, admission 'based solely on ability; race, sex, and family connections had no place.'",
+   "quote": {
+    "text": "Merit, not wealth, mattered most according to Cooper, and admission to the school was based solely on ability; race, sex, and family connections had no place.",
+    "locator": "p. 241"
+   },
+   "themes": [],
+   "themes_proposed": [
+    "meritocracy"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The chapter distinguishes inherited wealth from self-made fortune, and notes that Cooper and men like him were excluded from the older elite's social clubs; it also flags that most northern elites had ties to the cotton trade and were strong supporters of slavery, complicating any simple celebration of northern 'progress.'",
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 230-246)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2014,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-feejee-mermaid",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "P. T. Barnum and the Feejee Mermaid",
+    "local": "P. T. Barnum and the Feejee Mermaid"
+   },
+   "date": {
+    "start": 1841,
+    "end": 1850,
+    "precision": "decade",
+    "display": "1840s"
+   },
+   "location": [
+    "New York City (American Museum)"
+   ],
+   "actors": [
+    "P. T. Barnum",
+    "working-class audiences"
+   ],
+   "summary_as_taught": "P. T. Barnum's American Museum, opened in 1841, drew millions with fantastical human and animal oddities that were almost all hoaxes, including the 'Feejee Mermaid' — in truth a half-monkey, half-fish stitched together and presented as proof of real mermaids. The chapter uses Barnum's popularity to illustrate the working class's own festive culture of escape from factory drudgery, distinct from the middle class's temperance and self-improvement.",
+   "quote": {
+    "text": "In truth, the mermaid was a half-monkey, half-fish stitched together.",
+    "locator": "p. 243"
+   },
+   "themes": [
+    "common-life"
+   ],
+   "emphasis": 2,
+   "framing_notes": "The Feejee Mermaid is used to illustrate working-class leisure culture in explicit contrast to middle-class values of temperance and self-improvement described just before it — the chapter treats the hoax with amusement, not judgment.",
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 230-246)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2014,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  }
+ ]
+}

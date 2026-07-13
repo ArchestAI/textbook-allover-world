@@ -1,0 +1,282 @@
+{
+ "_note": "REAL EXTRACTION from OpenStax U.S. History ch.16.3-16.4 (pp.424-442); drafted by deepseek/deepseek-v4-flash, audited (Claude) 2026-07-13; 2 quotes trimmed to ≤350 chars/≤2 sentences, 1 quote (15th Amendment/suffrage split) repaired — draft had silently dropped a mid-quote attribution clause (“he argued.”), masked by the validator's page-break shingle tolerance.",
+ "events": [
+  {
+   "id": "us-radical-reconstruction-acts",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "Radical Reconstruction and the Military Districts",
+    "local": "Radical Reconstruction and the Military Districts"
+   },
+   "date": {
+    "start": 1867,
+    "precision": "year",
+    "display": "1867"
+   },
+   "location": [
+    "Ten southern states (except Tennessee), divided into five military districts"
+   ],
+   "actors": [
+    "Radical Republicans (Charles Sumner, Thaddeus Stevens)",
+    "President Andrew Johnson",
+    "Union generals and 20,000 federal troops",
+    "freed people"
+   ],
+   "summary_as_taught": "Congress passed the Military Reconstruction Act of 1867, which divided ten southern states into five military districts under martial law. Union generals commanded each district, tasked with protecting freed people and overseeing voter registration. The act required new state constitutions and ratification of the Fourteenth Amendment before states could rejoin the Union. This represented a dramatic expansion of federal power to remake Southern society and protect Black rights.",
+   "quote": {
+    "text": "The 1867 Military Reconstruction Act, which encompassed the vision of Radical Republicans, set a new direction for Reconstruction in the South.",
+    "translation_en": "",
+    "locator": "425"
+   },
+   "themes": [
+    "state-building",
+    "justice-cry"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The textbook emphasizes that Radical Republicans had a more expansive vision for remaking the South, and the acts were a direct response to presidential obstruction and White violence. It highlights the federal government's military intervention to enforce civil rights.",
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 424-442)",
+    "publisher": "OpenStax / Rice University",
+    "year": 2019,
+    "grade": "12",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-impeachment-johnson",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "The Impeachment of President Andrew Johnson",
+    "local": "The Impeachment of President Andrew Johnson"
+   },
+   "date": {
+    "start": 1868,
+    "precision": "year",
+    "display": "1868"
+   },
+   "location": [
+    "Washington, DC"
+   ],
+   "actors": [
+    "President Andrew Johnson",
+    "Radical Republicans in Congress",
+    "Secretary of War Edwin Stanton",
+    "General Ulysses S. Grant",
+    "Senate (35-19 acquittal)"
+   ],
+   "summary_as_taught": "President Johnson's violation of the Tenure of Office Act by removing Secretary of War Stanton without Senate approval led the House to impeach him—the first presidential impeachment in American history. The Senate trial ended with acquittal by one vote, but Johnson was effectively silenced. Radical Republicans continued their Reconstruction program unchecked.",
+   "quote": {
+    "text": "The attempt to place the White population under the domination of persons of color in the South has impaired, if not destroyed, the kindly relations that had previously existed between them",
+    "translation_en": "",
+    "locator": "428"
+   },
+   "themes": [
+    "power-hunger",
+    "justice-cry"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The textbook portrays Johnson as a racist, stubborn president whose actions provoked a constitutional crisis. It frames the impeachment as a critical moment where Congress asserted its authority over the executive to protect Reconstruction.",
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 424-442)",
+    "publisher": "OpenStax / Rice University",
+    "year": 2019,
+    "grade": "12",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-fifteenth-amendment-womens-suffrage-split",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "The Fifteenth Amendment and the Split with Women's Suffrage",
+    "local": "The Fifteenth Amendment and the Split with Women's Suffrage"
+   },
+   "date": {
+    "start": 1869,
+    "end": 1870,
+    "precision": "year",
+    "display": "1869-1870"
+   },
+   "location": [
+    "United States (national)",
+    "Wyoming Territory (1869 women's suffrage)"
+   ],
+   "actors": [
+    "Radical Republicans",
+    "Susan B. Anthony",
+    "Elizabeth Cady Stanton",
+    "Frederick Douglass",
+    "National Woman Suffrage Association (NWSA)",
+    "American Equal Rights Association (AERA)"
+   ],
+   "summary_as_taught": "The Fifteenth Amendment, ratified in 1870, granted Black men the right to vote but excluded women, leaving loopholes like literacy tests and poll taxes. This caused a bitter split in the civil rights movement: Stanton and Anthony formed the National Woman Suffrage Association to demand immediate action, while Frederick Douglass argued that Black male suffrage was an urgent necessity. Women gained the vote in western territories like Wyoming starting in 1869.",
+   "quote": {
+    "text": "The government of this country loves women ... They are the sisters, mothers, wives and daughters of our rulers; but the negro is loathed.",
+    "translation_en": "",
+    "locator": "431"
+   },
+   "themes": [
+    "liberation",
+    "women-rising",
+    "justice-cry"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The textbook treats the Fifteenth Amendment as a milestone that was also a profound disappointment for women. It details the strategic debates and the formation of NWSA, highlighting the painful fracture between allies in the fight for rights.",
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 424-442)",
+    "publisher": "OpenStax / Rice University",
+    "year": 2019,
+    "grade": "12",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-black-political-achievements",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "Black Political Achievements During Reconstruction",
+    "local": "Black Political Achievements During Reconstruction"
+   },
+   "date": {
+    "start": 1867,
+    "end": 1876,
+    "precision": "era",
+    "display": "1867-1876"
+   },
+   "location": [
+    "Southern states, especially Mississippi"
+   ],
+   "actors": [
+    "Hiram Revels",
+    "Blanche K. Bruce",
+    "Union Leagues",
+    "thousands of Black local officials (school board commissioners, county commissioners, sheriffs, etc.)"
+   ],
+   "summary_as_taught": "The ratification of the Fifteenth Amendment and Union League activism led to a wave of Black political participation. Hiram Revels became the first African American U.S. Senator in 1870, and Blanche K. Bruce the second, both from Mississippi. Thousands of Black men held local offices across the South. Reconstruction governments invested in infrastructure, public education, hospitals, and social services, funded by land taxes that angered White landowners.",
+   "quote": {
+    "text": "When the Vice-President uttered the words, 'The Senator elect will now advance and take the oath,' a pin might have been heard drop.",
+    "translation_en": "",
+    "locator": "433"
+   },
+   "themes": [
+    "liberation",
+    "state-building",
+    "justice-cry"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The textbook celebrates Black political achievements as a dramatic expansion of democracy, while noting the intense scrutiny and hostility they faced. It emphasizes the transformative impact of Black officeholders on Southern governance.",
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 424-442)",
+    "publisher": "OpenStax / Rice University",
+    "year": 2019,
+    "grade": "12",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-klan-terror-colfax-massacre",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "White Terror: The Ku Klux Klan and the Colfax Massacre",
+    "local": "White Terror: The Ku Klux Klan and the Colfax Massacre"
+   },
+   "date": {
+    "start": 1866,
+    "end": 1873,
+    "precision": "year",
+    "display": "1866-1873"
+   },
+   "location": [
+    "Southern states, especially Colfax, Louisiana"
+   ],
+   "actors": [
+    "Ku Klux Klan (Nathan Bedford Forrest)",
+    "Red Shirts",
+    "White League",
+    "Abram Colby",
+    "freed people",
+    "President Grant",
+    "Congress (Enforcement Acts)"
+   ],
+   "summary_as_taught": "Paramilitary white supremacist groups, especially the Ku Klux Klan, used terror to suppress Black voting and undermine Reconstruction. In the Colfax Massacre of 1873, as many as 150 Black Republicans were killed by armed Democrats. The Klan targeted Black officials, burned schools, and assassinated politicians. Congress passed the Enforcement Acts (1870-1871) to combat the Klan, and President Grant suspended habeas corpus in South Carolina, but federal efforts waned after 1872.",
+   "quote": {
+    "text": "On the 29th of October, they came to my house and broke my door open, took me out of my bed and took me to the woods and whipped me three hours or more and left me in the woods for dead.",
+    "translation_en": "",
+    "locator": "436"
+   },
+   "themes": [
+    "power-hunger",
+    "never-again"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The textbook presents the Klan and related groups as a violent counterrevolution that successfully destroyed Reconstruction. It uses primary sources like Abram Colby's testimony to convey the brutality. The Colfax Massacre is a key event illustrating the lengths to which white supremacists would go.",
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 424-442)",
+    "publisher": "OpenStax / Rice University",
+    "year": 2019,
+    "grade": "12",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-compromise-1877-end-reconstruction",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "The Compromise of 1877 and the End of Reconstruction",
+    "local": "The Compromise of 1877 and the End of Reconstruction"
+   },
+   "date": {
+    "start": 1877,
+    "precision": "year",
+    "display": "1877"
+   },
+   "location": [
+    "Washington, DC, and the South"
+   ],
+   "actors": [
+    "Rutherford B. Hayes",
+    "Samuel Tilden",
+    "Electoral Commission",
+    "Redeemers (Southern Democrats)",
+    "Congress"
+   ],
+   "summary_as_taught": "The contested presidential election of 1876 between Republican Rutherford B. Hayes and Democrat Samuel Tilden was resolved by the Compromise of 1877: Hayes became president after agreeing to withdraw all remaining federal troops from the South. This effectively ended Reconstruction, allowing Democrats to regain control of state governments and enforce white supremacy. The 'Solid South' emerged as a Democratic bloc that lasted for generations.",
+   "quote": {
+    "text": "The sense that the South had been unfairly sacrificed to northern vice and Black vengeance, despite a wealth of evidence to the contrary, persisted for many decades.",
+    "translation_en": "",
+    "locator": "441"
+   },
+   "themes": [
+    "defeat-reckoning",
+    "power-hunger"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The textbook frames the Compromise of 1877 as a tragic abandonment of Reconstruction ideals. It stresses that the withdrawal of troops allowed the 'Redeemer' governments to impose a racist social order that would last nearly a century.",
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 424-442)",
+    "publisher": "OpenStax / Rice University",
+    "year": 2019,
+    "grade": "12",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  }
+ ]
+}

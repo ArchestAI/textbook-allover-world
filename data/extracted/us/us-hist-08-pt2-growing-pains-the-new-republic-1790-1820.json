@@ -1,0 +1,268 @@
+{
+ "_note": "REAL EXTRACTION from U.S. History (OpenStax, Rice University), Ch.8 \"Growing Pains: The New Republic, 1790-1820\" Part 2 of 2 (secs 8.3-8.4, printed pp. 205-220), drafted by deepseek/deepseek-v4-flash, audited 2026-07-13",
+ "events": [
+  {
+   "id": "us-xyz-affair",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "The XYZ Affair",
+    "local": "The XYZ Affair"
+   },
+   "date": {
+    "start": 1797,
+    "end": 1798,
+    "precision": "year",
+    "display": "1797–1798"
+   },
+   "location": [
+    "France",
+    "United States"
+   ],
+   "actors": [
+    "John Adams",
+    "Charles-Maurice de Talleyrand",
+    "American envoys",
+    "French emissaries (X, Y, Z)"
+   ],
+   "summary_as_taught": "President Adams sought a diplomatic solution to French seizures of American ships. French minister Talleyrand's emissaries demanded a bribe and loans before negotiations could even begin. When Adams released the envoys' letters revealing the demands, the public was outraged, turning opinion decisively against France and vindicating the Federalists' suspicions.",
+   "quote": {
+    "text": "News of the attempt to extract a bribe, known as the XYZ affair because the French emissaries were referred to as X, Y, and Z in letters that President Adams released to Congress, outraged the American public and turned public opinion decidedly against France.",
+    "locator": "p. 206"
+   },
+   "themes": [],
+   "emphasis": 3,
+   "framing_notes": "The chapter presents this as a turning point in public opinion, validating Federalist concerns about France; it is told as vindication rather than triumph, a diplomatic embarrassment absorbed rather than a victory won.",
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 205-220)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2014,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-alien-sedition-acts",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "The Alien and Sedition Acts",
+    "local": "The Alien and Sedition Acts"
+   },
+   "date": {
+    "start": 1798,
+    "precision": "year",
+    "display": "1798"
+   },
+   "location": [
+    "United States"
+   ],
+   "actors": [
+    "Congress",
+    "John Adams",
+    "Democratic-Republicans",
+    "Matthew Lyon"
+   ],
+   "summary_as_taught": "During the Quasi-War with France, Congress passed the Alien and Sedition Acts to increase national security. The Sedition Act imposed harsh penalties for speaking or writing against the government; twenty-five Democratic-Republicans were indicted, ten convicted, including Congressman Matthew Lyon. These acts raised constitutional questions about a free press and led Jefferson and Madison to write the Virginia and Kentucky Resolutions arguing for states' rights and nullification.",
+   "quote": {
+    "text": "The Sedition Act imposed harsh penalties—up to five years’ imprisonment and a massive fine of $5,000 in 1790 dollars—on those convicted of speaking or writing “in a scandalous or malicious” manner against the government of the United States.",
+    "locator": "p. 207"
+   },
+   "themes": [
+    "justice-cry"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter emphasizes the constitutional conflict over press freedom and the punishment of a sitting congressman for his words, then follows the states'-rights argument the acts provoked (nullification) forward into later chapters. It does not soften the Federalists' overreach.",
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 205-220)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2014,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-revolution-1800",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "The Revolution of 1800 and the Presidency of Thomas Jefferson",
+    "local": "The Revolution of 1800 and the Presidency of Thomas Jefferson"
+   },
+   "date": {
+    "start": 1800,
+    "precision": "year",
+    "display": "1800"
+   },
+   "location": [
+    "United States"
+   ],
+   "actors": [
+    "Thomas Jefferson",
+    "John Adams",
+    "Democratic-Republicans",
+    "Federalists"
+   ],
+   "summary_as_taught": "The election of 1800 marked the first peaceful transfer of power from one party to another in American history. Jefferson's victory calmed fears of violent reactions and set an important precedent. Jefferson reversed Federalist policies, promoting agriculture, limiting federal government, and cutting taxes and the military; his vision of an 'empire of liberty' of land-owning White yeoman farmers became his lasting legacy.",
+   "quote": {
+    "text": "The Revolution of 1800 refers to the first transfer of power from one party to another in American history, when the presidency passed to Democratic-Republican Thomas Jefferson in the 1800 election.",
+    "locator": "p. 208"
+   },
+   "themes": [
+    "popular-sovereignty"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter highlights the peaceful transition as a key precedent, but also notes the limits of Jefferson's democracy: participatory only for White yeoman farmers, never extended to women or non-White men.",
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 205-220)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2014,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-marbury-v-madison",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "Marbury v. Madison and Judicial Review",
+    "local": "Marbury v. Madison and Judicial Review"
+   },
+   "date": {
+    "start": 1803,
+    "precision": "year",
+    "display": "1803"
+   },
+   "location": [
+    "United States Supreme Court"
+   ],
+   "actors": [
+    "William Marbury",
+    "James Madison",
+    "John Marshall"
+   ],
+   "summary_as_taught": "In Marbury v. Madison, Chief Justice John Marshall established the principle of judicial review. He ruled that while Marbury had a right to his commission, the Supreme Court could not grant it because the law giving the Court that power was unconstitutional. This strengthened the Court by asserting its power to review acts of Congress and the president.",
+   "quote": {
+    "text": "Thus, Marshall established the principle of judicial review, which strengthened the court by asserting its power to review (and possibly nullify) the actions of Congress and the president.",
+    "locator": "p. 210"
+   },
+   "themes": [
+    "rule-of-law"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter presents this as a key moment in establishing the judiciary's power, with a dry aside that Jefferson was displeased but Marbury never got his commission either — the law, not either man, wins the episode.",
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 205-220)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2014,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-louisiana-purchase",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "The Louisiana Purchase",
+    "local": "The Louisiana Purchase"
+   },
+   "date": {
+    "start": 1803,
+    "precision": "year",
+    "display": "1803"
+   },
+   "location": [
+    "Louisiana Territory",
+    "New Orleans",
+    "United States"
+   ],
+   "actors": [
+    "Thomas Jefferson",
+    "Robert Livingston",
+    "James Monroe",
+    "Napoleon Bonaparte",
+    "Toussaint Louverture"
+   ],
+   "summary_as_taught": "Jefferson's greatest triumph, the Louisiana Purchase in 1803, doubled the size of the United States for $15 million. The purchase came about because Napoleon, after losing Haiti to a successful slave revolution, abandoned his American empire. The acquisition enhanced Jefferson's vision of an agrarian republic and led to the Lewis and Clark Expedition. Despite constitutional qualms, the purchase was widely popular and helped Jefferson win reelection.",
+   "quote": {
+    "text": "Perhaps the greatest real estate deal in American history, the Louisiana Purchase greatly enhanced the Jeffersonian vision of the United States as an agrarian republic in which yeomen farmers worked the land.",
+    "locator": "p. 211"
+   },
+   "themes": [
+    "exploration"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter highlights the opportunistic nature of the purchase — made possible by the Haitian Revolution defeating Napoleon's American ambitions — and directly notes that it threatened to entrench slavery further even as it is celebrated as a triumph.",
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 205-220)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2014,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-war-of-1812",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "The War of 1812 and the Birth of the National Anthem",
+    "local": "The War of 1812 and the Birth of the National Anthem"
+   },
+   "date": {
+    "start": 1812,
+    "end": 1815,
+    "precision": "year",
+    "display": "1812–1815"
+   },
+   "location": [
+    "United States",
+    "Canada",
+    "Chesapeake Bay",
+    "Baltimore",
+    "New Orleans"
+   ],
+   "actors": [
+    "James Madison",
+    "Henry Clay",
+    "John C. Calhoun",
+    "Tecumseh",
+    "William Henry Harrison",
+    "Andrew Jackson",
+    "Francis Scott Key"
+   ],
+   "summary_as_taught": "The War of 1812, often called the Second War of Independence, was caused by British impressment of American sailors and British support for Native American resistance. After early defeats, the British burned Washington, D.C.; the defense of Fort McHenry against Baltimore's bombardment inspired Francis Scott Key to write 'The Star-Spangled Banner.' The war ended with the Treaty of Ghent, but the Battle of New Orleans — fought after the treaty was signed — made Andrew Jackson a national hero.",
+   "quote": {
+    "text": "Oh, say, can you see, by the dawn’s early light, / What so proudly we hailed at the twilight’s last gleaming?",
+    "locator": "p. 215"
+   },
+   "themes": [
+    "heroism",
+    "endurance"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter treats the war as a formative national experience despite the burning of Washington, spotlighting Fort McHenry's survival and the anthem it inspired. It also notes the war's unpopularity in New England and the Hartford Convention, which it says 'forever discredited the Federalist Party.'",
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 205-220)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2014,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  }
+ ]
+}

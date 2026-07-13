@@ -1,0 +1,325 @@
+{
+ "_note": "REAL EXTRACTION from OpenStax U.S. History ch.17.3-17.5 (pp.452-470); drafted by deepseek/deepseek-v4-flash, audited (Claude) 2026-07-13; 2 quotes trimmed to ≤350 chars/≤2 sentences; added 1 event (us-hispanic-dispossession-southwest) the Tier-1 draft omitted despite comparable textbook weight to the Chinese Exclusion Act it did surface.",
+ "events": [
+  {
+   "id": "us-california-gold-rush",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "The California Gold Rush and the Transformation of the West",
+    "local": "The California Gold Rush and the Transformation of the West"
+   },
+   "date": {
+    "start": 1848,
+    "end": 1855,
+    "precision": "year",
+    "display": "1848–1855 (peak years of the California Gold Rush)"
+   },
+   "location": [
+    "Coloma, California",
+    "Sierra Nevada foothills",
+    "California"
+   ],
+   "actors": [
+    "Forty-Niners (individual prospectors)",
+    "John Sutter",
+    "Native American peoples of California"
+   ],
+   "summary_as_taught": "The discovery of gold at Sutter’s Mill in 1848 triggered a disordered rush of prospectors seeking quick riches, followed by saloonkeepers, prostitutes, store owners, and criminals. The influx led to a massive loss of life for Native Americans in California that some scholars view as a genocide. By the 1860s, individual efforts gave way to large-scale corporate mining, which brought urban stability to places like Denver but turned miners into wage laborers facing dangerous conditions.",
+   "quote": {
+    "text": "The discovery of gold at Sutter’s Mill in Coloma, California, set a pattern for such strikes that was repeated again and again for the next decade, in what collectively became known as the California Gold Rush.",
+    "translation_en": "",
+    "locator": "452"
+   },
+   "themes": [
+    "exploration",
+    "critical-eye"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The textbook presents the Gold Rush as a chaotic, disorderly event driven by greed, with a sharp critique of its impact on Native Americans, explicitly mentioning the scholarly view of genocide. The transition from individual prospectors to corporate mining is framed as a loss of opportunity for the common person.",
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 452–455)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2019,
+    "grade": "College / AP",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-cattle-kingdom",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "The Cattle Kingdom and the End of the Open Range",
+    "local": "The Cattle Kingdom and the End of the Open Range"
+   },
+   "date": {
+    "start": 1865,
+    "end": 1885,
+    "precision": "year",
+    "display": "1865–1885 (era of long cattle drives)"
+   },
+   "location": [
+    "Texas",
+    "Chisholm Trail (Texas to Kansas)",
+    "Abilene, Dodge City, Wichita, Kansas"
+   ],
+   "actors": [
+    "cowboys (many Hispanic and African American)",
+    "Joseph G. McCoy",
+    "Eastern businessmen",
+    "Joseph Glidden (inventor of barbed wire)"
+   ],
+   "summary_as_taught": "After the Civil War, millions of longhorn steers roamed Texas. The completion of the transcontinental railroad made it profitable to round up cattle and ship them east. The Chisholm Trail became the route to Kansas railheads. Cowboys, about one-third Hispanic or African American, worked long hours in difficult conditions. The invention of barbed wire in 1873 ended the open range, allowing large ranchers to fence off land—often illegally—and driving small ranchers and cowboys out of business. The song “Don’t Fence Me In” captured the loss of the free-range ethos.",
+   "quote": {
+    "text": "Oh, give me land, lots of land, under starry skies above / Don't fence me in / Let me ride thru the wide-open country that I love / Don't fence me in...",
+    "translation_en": "",
+    "locator": "458"
+   },
+   "themes": [
+    "common-life"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The textbook debunks the romantic cowboy myth by emphasizing the hard, dirty work and the multicultural origins of cowboy culture. The end of the open range is presented as a loss for ordinary workers and a victory for corporate interests, with barbed wire as a symbol of enclosure and dispossession of Native lands.",
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 456–458)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2019,
+    "grade": "College / AP",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-sand-creek-massacre",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "The Sand Creek Massacre (1864)",
+    "local": "The Sand Creek Massacre (1864)"
+   },
+   "date": {
+    "start": 1864,
+    "precision": "day",
+    "display": "November 29, 1864"
+   },
+   "location": [
+    "Sand Creek, Colorado Territory"
+   ],
+   "actors": [
+    "Colonel John Chivington",
+    "Black Kettle (Cheyenne leader)",
+    "Cheyenne and Arapaho people",
+    "Colorado militia"
+   ],
+   "summary_as_taught": "In a vicious raid, Colonel John Chivington led a militia attack on a Cheyenne camp whose leader Black Kettle had already negotiated peace and was flying both the American flag and a white flag of surrender. Chivington’s troops murdered close to one hundred people, mostly women and children, and mutilated the bodies. Chivington later proudly displayed about one hundred Native American scalps. Subsequent U.S. Army investigations condemned the tactics, but the massacre fueled further violence and highlighted a growing divide between eastern and western views on Indian affairs.",
+   "quote": {
+    "text": "The camp was flying both the American flag and the white flag of surrender when Chivington’s troops murdered close to one hundred people, the majority of them women and children, and mutilated the bodies in what became known as the Sand Creek Massacre.",
+    "translation_en": "",
+    "locator": "462"
+   },
+   "themes": [
+    "never-again",
+    "critical-eye"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The textbook presents this as a clear atrocity, emphasizing the betrayal of a peaceful settlement and the mutilation of bodies. It serves as a central example of settler violence against Native Americans and is part of the chapter's broader critique of westward expansion. The textbook includes a link to the Sand Creek Massacre National Historic Site for deeper reflection.",
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 462–463)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2019,
+    "grade": "College / AP",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-battle-little-bighorn",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "The Battle of Little Bighorn (1876)",
+    "local": "The Battle of Little Bighorn (1876)"
+   },
+   "date": {
+    "start": 1876,
+    "precision": "day",
+    "display": "June 25–26, 1876"
+   },
+   "location": [
+    "Little Bighorn River, Montana Territory"
+   ],
+   "actors": [
+    "Lieutenant Colonel George Armstrong Custer",
+    "Sitting Bull (Hunkpapa Lakota chief)",
+    "Lakota, Cheyenne, and Arapaho warriors",
+    "U.S. 7th Cavalry"
+   ],
+   "summary_as_taught": "Following the discovery of gold in the Black Hills, white prospectors illegally invaded Sioux lands. When the Lakota refused to sell, the U.S. government ordered them onto reservations. In the spring of 1876, the army prepared to force compliance. At the Little Bighorn River, Colonel Custer—driven by personal ambition—foolishly attacked what he thought was a small encampment but found nearly three thousand warriors. Custer and 262 of his men were killed in the single greatest loss of U.S. troops to a Native American force. Despite this victory, Native American resistance ultimately failed to halt American expansion.",
+   "quote": {
+    "text": "The warriors—nearly three thousand in strength—surrounded and killed Custer and 262 of his men and support units, in the single greatest loss of U.S. troops to a Native American force in the era of westward expansion.",
+    "translation_en": "",
+    "locator": "464"
+   },
+   "themes": [
+    "heroism",
+    "defeat-reckoning"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The textbook frames the battle as a Native American victory but also emphasizes Custer's foolishness and the ultimate failure of Native resistance. The account is critical of U.S. policy—the invasion of sacred land and the broken treaty—while also noting that the Lakota did not follow up with further battles. The event is used to illustrate both Native military prowess and the tragic inevitability of displacement.",
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 463–464)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2019,
+    "grade": "College / AP",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-wounded-knee-massacre",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "The Wounded Knee Massacre (1890)",
+    "local": "The Wounded Knee Massacre (1890)"
+   },
+   "date": {
+    "start": 1890,
+    "precision": "day",
+    "display": "December 29, 1890"
+   },
+   "location": [
+    "Wounded Knee Creek, South Dakota"
+   ],
+   "actors": [
+    "Bigfoot (Lakota leader)",
+    "U.S. 7th Cavalry",
+    "Captain Edward Godfrey",
+    "Lakota Ghost Dancers"
+   ],
+   "summary_as_taught": "The final episode of the Indian Wars occurred at Wounded Knee. Frightened after the death of Sitting Bull, a group of Lakota Ghost Dancers led by Bigfoot fled. When the 7th Cavalry caught them, the Lakotas prepared to surrender. An accidental rifle discharge by a young Lakota man led U.S. soldiers to fire indiscriminately, massacring between 150 and 300 men, women, and children. The U.S. troops suffered twenty-five fatalities, some from their own crossfire. Captain Godfrey recalled that the firing was unaimed and rapid, leaving no living thing before them. The United States awarded twenty Medals of Honor to the soldiers involved.",
+   "quote": {
+    "text": "I don’t believe they saw their sights. They fired rapidly but it seemed to me only a few seconds till there was not a living thing before us; warriors, squaws, children, ponies, and dogs . . . went down before that unaimed fire.",
+    "translation_en": "",
+    "locator": "465"
+   },
+   "themes": [
+    "never-again",
+    "critical-eye"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The textbook presents Wounded Knee as a brutal and tragic massacre, emphasizing the indiscriminate killing of non-combatants and the fact that soldiers were awarded Medals of Honor for the action. This event closes the narrative of the Indian Wars with a clear moral condemnation, leading into the policy of Americanization (forced assimilation).",
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 464–465)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2019,
+    "grade": "College / AP",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-chinese-exclusion-act",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "Chinese Immigration and the Chinese Exclusion Act (1882)",
+    "local": "Chinese Immigration and the Chinese Exclusion Act (1882)"
+   },
+   "date": {
+    "start": 1849,
+    "end": 1882,
+    "precision": "year",
+    "display": "1849–1882 (arrival of Chinese immigrants and passage of Exclusion Act)"
+   },
+   "location": [
+    "California",
+    "Western United States"
+   ],
+   "actors": [
+    "Chinese immigrants",
+    "White American settlers",
+    "U.S. Congress",
+    "anti-coolie clubs"
+   ],
+   "summary_as_taught": "Chinese immigrants came to the United States in large numbers during the Gold Rush, and by 1880 over 300,000 lived in the U.S., mostly in California. They built the transcontinental railroad and worked menial jobs, but faced harsh discrimination and violence. Prohibited from naturalization since 1790, they were taxed specially and forced into segregated districts. In 1882, the U.S. Congress passed the Chinese Exclusion Act, forbidding further Chinese immigration for ten years—the first federal law to restrict immigration based on ethnicity. The ban was extended repeatedly until 1943.",
+   "quote": {
+    "text": "The new California constitution of 1879 denied naturalized Chinese citizens the right to vote or hold state employment. Additionally, in 1882, the U.S. Congress passed the Chinese Exclusion Act, which forbade further Chinese immigration into the United States for ten years.",
+    "translation_en": "",
+    "locator": "468"
+   },
+   "themes": [
+    "justice-cry"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The textbook emphasizes the racist motivations behind the Chinese Exclusion Act and the violence Chinese immigrants faced, such as the Rock Springs riot. It also notes the irony that Chinese laborers helped build the railroads but were then excluded. The narrative is critical of U.S. policy and highlights the immigrants' agency through benevolent associations.",
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 467–469)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2019,
+    "grade": "College / AP",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "themes_proposed": [
+    "immigrant-exclusion"
+   ]
+  },
+  {
+   "id": "us-hispanic-dispossession-southwest",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "Broken Promises: Hispanic Dispossession in the Southwest",
+    "local": "Broken Promises: Hispanic Dispossession in the Southwest"
+   },
+   "date": {
+    "start": 1848,
+    "end": 1890,
+    "precision": "era",
+    "display": "1848–c.1890s"
+   },
+   "location": [
+    "California",
+    "New Mexico",
+    "Texas",
+    "American Southwest"
+   ],
+   "actors": [
+    "Californios",
+    "Hispanic Americans",
+    "Las Gorras Blancas (the White Caps)",
+    "White settlers"
+   ],
+   "summary_as_taught": "The Treaty of Guadalupe Hidalgo (1848) promised U.S. citizenship and protection of property, language, and religion to the nearly seventy-five thousand Hispanics living in the annexed Southwest, and about 90 percent chose to stay. The textbook shows those guarantees failing quickly: Californios lost their land to White settlers “by force if necessary,” and Hispanic landowners who fought back in court were often bankrupted by the process before it concluded. “Sunday Laws” and “Greaser Laws” then criminalized Hispanic cultural life and unemployment. In 1889–1890, several hundred New Mexicans organized as Las Gorras Blancas (the White Caps), burning fences and crops to resist further seizures before some turned to electoral politics and others were captured and imprisoned.",
+   "quote": {
+    "text": "Despite promises made in the treaty, these Californios—as they came to be known—quickly lost their land to White settlers who simply displaced the rightful landowners, by force if necessary.",
+    "translation_en": "",
+    "locator": "469"
+   },
+   "themes": [
+    "uprooted",
+    "justice-cry"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The textbook draws an explicit parallel between Hispanic, Native American, and Chinese dispossession, closing the chapter by naming all three groups as casualties of “the White settlers' relentless push west.” It gives real space (a full subsection) to Hispanic land loss and to organized resistance (Las Gorras Blancas), material a Tier-1 pass had skipped in favor of the Chinese Exclusion Act, a comparably weighted subsection in the same section. Divergence-watch: Mexico's own textbooks teach the 1846–48 war and its aftermath from the conquered side (see alignment note in ledger — no registered global_key yet for the Mexican-American War/Treaty of Guadalupe Hidalgo); this event is the U.S. book's telling of what came after the treaty, without the war narrative itself.",
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 469–470)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2019,
+    "grade": "College / AP",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  }
+ ]
+}

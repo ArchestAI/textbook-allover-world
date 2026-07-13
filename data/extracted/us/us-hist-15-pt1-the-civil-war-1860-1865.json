@@ -1,0 +1,269 @@
+{
+  "_note": "REAL EXTRACTION from OpenStax U.S. History ch.15.1-15.2 (pp.387-396); drafted by deepseek/deepseek-v4-flash, audited (Claude) 2026-07-13.",
+  "events": [
+    {
+      "id": "us-lincoln-election-secession",
+      "country": "US",
+      "subject": "national-history",
+      "title": {
+        "en": "Election of Abraham Lincoln and the Secession of the Deep South",
+        "local": "Election of Abraham Lincoln and the Secession of the Deep South"
+      },
+      "date": {
+        "start": 1860,
+        "end": 1861,
+        "precision": "month",
+        "display": "November 1860 – February 1861"
+      },
+      "location": [
+        "Washington, DC; South Carolina, Mississippi, Florida, Alabama, Georgia, Louisiana, Texas"
+      ],
+      "actors": [
+        "Abraham Lincoln",
+        "Fire-Eaters",
+        "Southern state legislatures"
+      ],
+      "summary_as_taught": "Lincoln's election in November 1860, on a Republican platform opposing slavery's expansion, triggered the secession of seven Deep South states, beginning with South Carolina on December 20, 1860. The chapter frames secession as a direct response to the perceived threat to slavery, with southern leaders believing the new administration would use violent abolitionist tactics. The Crittenden Compromise, which would have permanently protected slavery, was rejected by both Republicans and southerners, making compromise impossible.",
+      "quote": {
+        "text": "I have no purpose, directly or indirectly, to interfere with the institution of slavery in the States where it exists. I believe I have no lawful right to do so, and I have no inclination to do so.",
+        "translation_en": "",
+        "locator": "390"
+      },
+      "themes": [
+        "inner-war"
+      ],
+      "emphasis": 5,
+      "framing_notes": "The textbook stresses that Lincoln's election was the spark, not the cause, emphasizing decades of widening sectional divisions. The discussion of Crittenden's compromise shows that moderate solutions were attempted but failed, reinforcing the inevitability of conflict.",
+      "source": {
+        "title": "U.S. History (OpenStax) (pp. 388–390)",
+        "publisher": "OpenStax, Rice University",
+        "year": 2019,
+        "grade": "college",
+        "url": "https://openstax.org/details/books/us-history",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-confederate-states-creation",
+      "country": "US",
+      "subject": "national-history",
+      "title": {
+        "en": "Creation of the Confederate States of America",
+        "local": "Creation of the Confederate States of America"
+      },
+      "date": {
+        "start": 1861,
+        "precision": "month",
+        "display": "February 1861"
+      },
+      "location": [
+        "Montgomery, Alabama; Richmond, Virginia"
+      ],
+      "actors": [
+        "Jefferson Davis",
+        "Alexander Stephens",
+        "Confederate convention delegates"
+      ],
+      "summary_as_taught": "In February 1861, delegates from the seven seceded states met in Montgomery, Alabama, to draft a constitution for the Confederate States of America. The Confederate Constitution closely followed the U.S. Constitution but explicitly protected racial slavery, declaring in Article One, Section Nine that no law impairing the right of property in enslaved people could be passed. Jefferson Davis was chosen as provisional president, and the Confederacy hoped to gain international recognition.",
+      "quote": {
+        "text": "No . . . law impairing or denying the right of property in negro slaves shall be passed.",
+        "translation_en": "",
+        "locator": "389"
+      },
+      "themes": [
+        "inner-war",
+        "state-building"
+      ],
+      "emphasis": 4,
+      "framing_notes": "The chapter emphasizes that the Confederacy's raison d'être was the defense and perpetuation of slavery, contrasting this with the Union's initial war goal of preserving the nation. The rapid formation of the CSA shows southern determination and organization.",
+      "source": {
+        "title": "U.S. History (OpenStax) (pp. 389–390)",
+        "publisher": "OpenStax, Rice University",
+        "year": 2019,
+        "grade": "college",
+        "url": "https://openstax.org/details/books/us-history",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-fort-sumter",
+      "country": "US",
+      "subject": "national-history",
+      "title": {
+        "en": "Attack on Fort Sumter",
+        "local": "Attack on Fort Sumter"
+      },
+      "date": {
+        "start": 1861,
+        "end": 1861,
+        "precision": "day",
+        "display": "April 12–14, 1861"
+      },
+      "location": [
+        "Fort Sumter, Charleston Harbor, South Carolina"
+      ],
+      "actors": [
+        "Confederate forces",
+        "Union garrison",
+        "Jefferson Davis",
+        "Abraham Lincoln"
+      ],
+      "summary_as_taught": "The standoff at Fort Sumter in Charleston Harbor became the crisis that ignited war. As the Union garrison ran low on supplies, Lincoln announced he would resupply the fort, deliberately placing the decision for war on the Confederates. On April 12, 1861, Confederate forces bombarded the fort, and after 34 hours, the Union surrendered. This attack prompted Lincoln to call for 75,000 volunteers, leading four more states to secede and join the Confederacy.",
+      "quote": {
+        "text": "President Lincoln let it be known to Confederate leaders that he planned to resupply the Union forces. His strategy was clear: The decision to start the war would rest squarely on the Confederates, not on the Union.",
+        "translation_en": "",
+        "locator": "391"
+      },
+      "themes": [
+        "inner-war"
+      ],
+      "emphasis": 5,
+      "framing_notes": "The textbook presents Fort Sumter as a deliberate trap by Lincoln to force the Confederacy to fire first, making them the aggressors. The subsequent secession of Virginia, Arkansas, Tennessee, and North Carolina is portrayed as a response to Lincoln's call for troops.",
+      "source": {
+        "title": "U.S. History (OpenStax) (pp. 391–392)",
+        "publisher": "OpenStax, Rice University",
+        "year": 2019,
+        "grade": "college",
+        "url": "https://openstax.org/details/books/us-history",
+        "kind": "official-textbook"
+      },
+      "status": "verified",
+      "alignment": {
+        "global_key": "american-civil-war"
+      }
+    },
+    {
+      "id": "us-first-bull-run",
+      "country": "US",
+      "subject": "national-history",
+      "title": {
+        "en": "First Battle of Bull Run (First Manassas)",
+        "local": "First Battle of Bull Run (First Manassas)"
+      },
+      "date": {
+        "start": 1861,
+        "precision": "day",
+        "display": "July 21, 1861"
+      },
+      "location": [
+        "Manassas, Virginia, along Bull Run Creek"
+      ],
+      "actors": [
+        "Union Army of the Potomac",
+        "Confederate forces under P.G.T. Beauregard",
+        "Thomas 'Stonewall' Jackson"
+      ],
+      "summary_as_taught": "The first major battle of the Civil War occurred near Manassas, Virginia, only thirty miles from Washington. Many Northern civilians picnicked nearby, expecting a quick Union victory. Instead, Confederate forces repelled the Union attack and counterattacked, routing the Union army. The battle shattered the illusion of a short war and introduced the nation to the brutality of the conflict.",
+      "quote": {
+        "text": "So great was the belief that this would be a climactic Union victory that many Washington socialites and politicians brought picnic lunches to a nearby area, hoping to witness history unfolding before them.",
+        "translation_en": "",
+        "locator": "393"
+      },
+      "themes": [
+        "inner-war"
+      ],
+      "emphasis": 4,
+      "framing_notes": "The textbook uses this battle to illustrate the naivety of both sides about the war's duration and cost. The romanticized view of war is contrasted with the reality of the carnage that followed.",
+      "source": {
+        "title": "U.S. History (OpenStax) (pp. 393–394)",
+        "publisher": "OpenStax, Rice University",
+        "year": 2019,
+        "grade": "college",
+        "url": "https://openstax.org/details/books/us-history",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-seven-days-antietam",
+      "country": "US",
+      "subject": "national-history",
+      "title": {
+        "en": "The Seven Days Battles and the Battle of Antietam",
+        "local": "The Seven Days Battles and the Battle of Antietam"
+      },
+      "date": {
+        "start": 1862,
+        "end": 1862,
+        "precision": "month",
+        "display": "June–September 1862"
+      },
+      "location": [
+        "Near Richmond, Virginia; Second Bull Run, Virginia; Sharpsburg, Maryland"
+      ],
+      "actors": [
+        "George B. McClellan",
+        "Robert E. Lee",
+        "Thomas 'Stonewall' Jackson",
+        "Ambrose E. Burnside"
+      ],
+      "summary_as_taught": "In the summer of 1862, General Robert E. Lee's Confederate forces successfully defended Richmond during the Seven Days Battles (June 25–July 1), inflicting heavy casualties on McClellan's Union army. Lee then moved north, defeating Union forces at the Second Battle of Bull Run in August and invading Maryland. At Antietam Creek on September 17, 1862, the single bloodiest day of the war occurred, with over 8,000 killed or wounded. Lee withdrew, but McClellan's caution prevented a decisive Union victory, leading Lincoln to replace him.",
+      "quote": {
+        "text": "The ensuing one-day battle on September 17, 1862, led to a tremendous loss of life. Although there are varying opinions about the total number of deaths, eight thousand soldiers were killed or wounded, more than on any other single day of combat.",
+        "translation_en": "",
+        "locator": "395"
+      },
+      "themes": [
+        "inner-war",
+        "never-again"
+      ],
+      "emphasis": 4,
+      "framing_notes": "The textbook emphasizes the staggering human cost and the indecisive nature of these battles, highlighting McClellan's excessive caution as a major factor. The battle of Antietam is noted for its horrific toll, and the chapter connects this to the broader theme of loss.",
+      "source": {
+        "title": "U.S. History (OpenStax) (pp. 395–396)",
+        "publisher": "OpenStax, Rice University",
+        "year": 2019,
+        "grade": "college",
+        "url": "https://openstax.org/details/books/us-history",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-shiloh-new-orleans",
+      "country": "US",
+      "subject": "national-history",
+      "title": {
+        "en": "Union Victories at Shiloh and New Orleans",
+        "local": "Union Victories at Shiloh and New Orleans"
+      },
+      "date": {
+        "start": 1862,
+        "end": 1862,
+        "precision": "month",
+        "display": "April–June 1862"
+      },
+      "location": [
+        "Pittsburg Landing, Tennessee; New Orleans, Louisiana; Memphis, Tennessee"
+      ],
+      "actors": [
+        "Ulysses S. Grant",
+        "William Tecumseh Sherman",
+        "Albert Sidney Johnston",
+        "David Farragut"
+      ],
+      "summary_as_taught": "While the eastern theater stagnated, the Union army under Ulysses S. Grant achieved success in the West. At the Battle of Shiloh on April 6–7, 1862, Grant's forces repelled a surprise Confederate attack after being reinforced, securing Union control of Tennessee. In April, Admiral David Farragut captured New Orleans, the Confederacy's largest city and a key port. By June, Memphis had fallen, giving the Union control of much of the Mississippi River and splitting the Confederacy.",
+      "quote": {
+        "text": "Union general William Tecumseh Sherman tried to rally the Union forces as Grant, who had been convalescing from an injured leg when the attack began and was unable to walk without crutches, called for reinforcements and tried to mount a defense.",
+        "translation_en": "",
+        "locator": "396"
+      },
+      "themes": [
+        "inner-war"
+      ],
+      "emphasis": 4,
+      "framing_notes": "The textbook contrasts the success of the western campaign with the stalemate in Virginia, highlighting Grant's determination and the strategic importance of the Mississippi River. The fall of New Orleans is presented as a major blow to the Confederacy.",
+      "source": {
+        "title": "U.S. History (OpenStax) (pp. 396)",
+        "publisher": "OpenStax, Rice University",
+        "year": 2019,
+        "grade": "college",
+        "url": "https://openstax.org/details/books/us-history",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    }
+  ]
+}

@@ -23,6 +23,7 @@
 | Iran | OERP / MoE · chap.sch.ir | GREEN | 1970 Act art. 7 quotation right; no US copyright relations (Circular 38a: "None") |
 | Egypt | MoETE · studentbooks.moe.gov.eg (own CDN) | YELLOW | Law 82/2002 art. 171 (quotation/teaching exception) |
 | China | PEP / MoE · basic.smartedu.cn | YELLOW | PRC Copyright Law art. 24(2) appropriate quotation |
+| USA | OpenStax / Rice University · openstax.org | GREEN | 17 U.S.C. §107 fair use; facts free per *Feist* (1991) — the home statute of the whole corpus's posture |
 
 ## Cross-cutting rules the research produced
 
@@ -175,6 +176,21 @@
 - **Access note (2026-07-10):** smartedu detail pages now require login (403 to
   anonymous fetch); ministry catalog JSON still open; GitHub mirror still live;
   jc.pep.com.cn bot-blocked (405), not confirmed dead.
+
+### USA — GREEN (added 2026-07-13)
+- **Terms found:** OpenStax *U.S. History* is openly licensed — but **CC BY-NC-SA 4.0,
+  not plain CC BY** (this original-cohort OpenStax title kept NC+SA; confirmed on the
+  book details page and the PDF's own copyright page, printed p.iv). Attribution line
+  requested: "Access for free at openstax.org."
+- **Licensing mechanics (the one subtlety):** we deliberately do NOT rely on the CC
+  license for the published dataset — leaning on NC-SA for quotes would import NC/SA
+  obligations into our CC BY data layer. As in every other lane, statute is operative:
+  17 U.S.C. §107 fair use for short attributed quotes; the facts layer free per *Feist
+  v. Rural*, 499 U.S. 340 (1991). The CC license governs acquisition and any
+  redistribution of the book itself, which we never do.
+- **Why GREEN anyway:** explicitly permissive source + the strongest statutory backstop
+  in the corpus; no geo-fence, no mirrors, no OCR. The attribution courtesy is kept in
+  event citations regardless.
 
 ## Link-check results (2026-07-10)
 

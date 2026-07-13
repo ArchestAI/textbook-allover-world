@@ -1,0 +1,335 @@
+{
+ "_note": "Tier-3 audit repaired 3 quote-verbatim failures (nested curly-double-quotes inside the source's own quoted material were rendered as straight single quotes by the drafter, e.g. “Day of the Rope.” became 'Day of the Rope.' — a different glyph, not a paraphrase — so quote_in_text's normalizer never matched). Repaired by re-copying the exact bytes with escaped double quotes. Semantic audit also retagged two theme mismatches (defeat-reckoning on a labor-dispute loss; golden-age on a consumer-retail story) and dropped an unevidenced martyrdom tag from the Molly Maguires half of a combined event, reserving martyrdom for Haymarket where the source text itself uses the word. Verified against source; promoted.",
+ "attempts": [
+  {
+   "round": 0,
+   "usage": {
+    "prompt_tokens": 13053,
+    "completion_tokens": 3567,
+    "total_tokens": 16620,
+    "prompt_tokens_details": {
+     "cached_tokens": 5504
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 1237
+    },
+    "prompt_cache_hit_tokens": 5504,
+    "prompt_cache_miss_tokens": 7549
+   },
+   "secs": 29.8,
+   "problems": [
+    "us-molly-maguires-railroad-strike: quote.text is NOT verbatim in the source — copy it exactly or drop the quote"
+   ]
+  },
+  {
+   "round": 1,
+   "usage": {
+    "prompt_tokens": 13096,
+    "completion_tokens": 6204,
+    "total_tokens": 19300,
+    "prompt_tokens_details": {
+     "cached_tokens": 12928
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 3362
+    },
+    "prompt_cache_hit_tokens": 12928,
+    "prompt_cache_miss_tokens": 168
+   },
+   "secs": 49.9,
+   "problems": [
+    "us-molly-maguires: quote.text is NOT verbatim in the source — copy it exactly or drop the quote"
+   ]
+  },
+  {
+   "round": 2,
+   "usage": {
+    "prompt_tokens": 13091,
+    "completion_tokens": 4356,
+    "total_tokens": 17447,
+    "prompt_tokens_details": {
+     "cached_tokens": 13056
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 1737
+    },
+    "prompt_cache_hit_tokens": 13056,
+    "prompt_cache_miss_tokens": 35
+   },
+   "secs": 40.1,
+   "problems": [
+    "us-great-railroad-strike: quote.text is NOT verbatim in the source — copy it exactly or drop the quote",
+    "us-consumer-culture: quote.text is NOT verbatim in the source — copy it exactly or drop the quote"
+   ]
+  },
+  {
+   "round": 3,
+   "usage": {
+    "prompt_tokens": 13118,
+    "completion_tokens": 6572,
+    "total_tokens": 19690,
+    "prompt_tokens_details": {
+     "cached_tokens": 13056
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 3656
+    },
+    "prompt_cache_hit_tokens": 13056,
+    "prompt_cache_miss_tokens": 62
+   },
+   "secs": 44.8,
+   "problems": [
+    "us-molly-maguires: quote.text is NOT verbatim in the source — copy it exactly or drop the quote"
+   ]
+  },
+  {
+   "round": 4,
+   "usage": {
+    "prompt_tokens": 13091,
+    "completion_tokens": 3261,
+    "total_tokens": 16352,
+    "prompt_tokens_details": {
+     "cached_tokens": 13056
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 811
+    },
+    "prompt_cache_hit_tokens": 13056,
+    "prompt_cache_miss_tokens": 35
+   },
+   "secs": 28.4,
+   "problems": [
+    "us-working-class-life: quote.text is NOT verbatim in the source — copy it exactly or drop the quote",
+    "us-molly-maguires: quote.text is NOT verbatim in the source — copy it exactly or drop the quote",
+    "us-haymarket-affair: quote.text is NOT verbatim in the source — copy it exactly or drop the quote"
+   ]
+  }
+ ],
+ "events": [
+  {
+   "id": "us-working-class-life",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "Working-Class Life in Industrial America",
+    "local": "Working-Class Life in Industrial America"
+   },
+   "date": {
+    "start": 1870,
+    "end": 1900,
+    "precision": "decade",
+    "display": "1870–1900"
+   },
+   "location": [
+    "Industrial cities of the United States: Pittsburgh, Chicago, New York, etc."
+   ],
+   "actors": [
+    "factory workers",
+    "women and children laborers",
+    "Frederick Taylor"
+   ],
+   "summary_as_taught": "The chapter describes the paradox of industrial growth: rising standards of living for some, but harsh conditions for workers. Factory wages averaged twenty cents per hour, with sixty-hour weeks and dangerous conditions. Scientific management split tasks into repetitive segments, making workers 'cogs in a well-oiled machine.' Women and children were hired for lower wages, with women's work seen as a necessity, not empowerment. Child labor tripled from 1870 to 1900.",
+   "quote": {
+    "text": "The laborer has now more comforts than the landlord had a few generations ago.",
+    "translation_en": "",
+    "locator": "p. 483"
+   },
+   "themes": [
+    "common-life"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The textbook juxtaposes Carnegie's optimistic view with the reality of low wages, long hours, and dehumanizing work. It highlights the growing gap between rich and poor, and the exploitation of women and children.",
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 483–498)",
+    "publisher": "Rice University",
+    "year": 2019,
+    "grade": "College",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-molly-maguires",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "The Molly Maguires and the Great Railroad Strike of 1877",
+    "local": "The Molly Maguires and the Great Railroad Strike of 1877"
+   },
+   "date": {
+    "start": 1875,
+    "end": 1877,
+    "precision": "year",
+    "display": "1875–1877"
+   },
+   "location": [
+    "Eastern Pennsylvania coal mines; Pittsburgh, Pennsylvania; nationwide railroad lines"
+   ],
+   "actors": [
+    "Molly Maguires",
+    "mine owners",
+    "Pinkerton detectives",
+    "President Rutherford B. Hayes"
+   ],
+   "summary_as_taught": "The Molly Maguires, a secret Irish miners' organization, used violence to protest conditions. Owners hired detectives, leading to convictions and hangings at a public 'Day of the Rope' in 1877. That same year, the Great Railroad Strike began in West Virginia over pay cuts, spreading nationwide. In Pittsburgh, militia killed twenty strikers, sparking a riot. President Hayes sent federal troops to restore order. The strikes ended with no gains, and labor gained a reputation for violence that weakened public sympathy.",
+   "quote": {
+    "text": "All were convicted and ten were hanged in 1877, at a public \"Day of the Rope.\"",
+    "translation_en": "",
+    "locator": "p. 485"
+   },
+   "themes": [
+    "justice-cry"
+   ],
+   "themes_proposed": [
+    "futile-protest"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The textbook frames the Molly Maguires as a futile, violent protest that backfired into mass hangings, while the Railroad Strike is shown as a massive but unsuccessful uprising crushed by militia and federal troops. Neither is framed as heroic sacrifice — the lesson drawn is that unorganized violence only invites escalated state force, not that the dead were martyrs (contrast the Haymarket affair below, where the textbook itself uses the word 'martyrs').",
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 483–498)",
+    "publisher": "Rice University",
+    "year": 2019,
+    "grade": "College",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-haymarket-affair",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "The Haymarket Affair and the Decline of the Knights of Labor",
+    "local": "The Haymarket Affair and the Decline of the Knights of Labor"
+   },
+   "date": {
+    "start": 1886,
+    "precision": "year",
+    "display": "May 4, 1886"
+   },
+   "location": [
+    "Haymarket Square, Chicago, Illinois"
+   ],
+   "actors": [
+    "Knights of Labor",
+    "Terence V. Powderly",
+    "anarchist protesters",
+    "Chicago police"
+   ],
+   "summary_as_taught": "In 1886, a strike for the eight-hour workday led to a death at a Chicago plant. The next day, anarchists held a peaceful protest at Haymarket Square. Police arrived to disperse the crowd, a bomb was thrown, and police fired. Seven anarchists were arrested and sentenced to death. Though the Knights of Labor had no involvement, they were blamed, and membership plummeted from 700,000 to 100,000. The event dealt a harsh blow to the labor movement.",
+   "quote": {
+    "text": "The New York Times, after the events played out, reported on it with the headline \"Rioting and Bloodshed in the Streets of Chicago: Police Mowed Down with Dynamite.\"",
+    "translation_en": "",
+    "locator": "p. 489"
+   },
+   "themes": [
+    "martyrdom",
+    "justice-cry",
+    "critical-eye"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The Haymarket affair is taught as a turning point: a peaceful protest turned violent by a bomb, used to crush the labor movement. The textbook notes the press exaggerated the chaos, and that the hanged organizers were considered martyrs by labor activists. The chapter's own discussion prompt asks students to assess whether the Times article's account is evidenced and how more sympathetic coverage might have changed public response — the textbook teaching source-skepticism about the press, not just narrating the event.",
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 483–498)",
+    "publisher": "Rice University",
+    "year": 2019,
+    "grade": "College",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-homestead-pullman-strikes",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "The Homestead and Pullman Strikes: Labor's Defeats at the End of the Century",
+    "local": "The Homestead and Pullman Strikes: Labor's Defeats at the End of the Century"
+   },
+   "date": {
+    "start": 1892,
+    "end": 1894,
+    "precision": "year",
+    "display": "1892–1894"
+   },
+   "location": [
+    "Homestead, Pennsylvania; Pullman, Illinois; nationwide railroads"
+   ],
+   "actors": [
+    "Henry C. Frick",
+    "Andrew Carnegie",
+    "Pinkerton detectives",
+    "Eugene V. Debs",
+    "President Grover Cleveland"
+   ],
+   "summary_as_taught": "At Homestead in 1892, Carnegie Steel manager Frick locked out union workers and hired Pinkertons, leading to a gunfight that killed nine. The Pennsylvania militia broke the strike, and the union was defeated. In 1894, the Pullman Strike began when George Pullman cut wages but not rents. Eugene Debs called a nationwide boycott, halting trains. President Cleveland sent federal troops, citing mail delivery, and Debs was arrested. Both strikes ended with no gains, further crushing the labor movement for decades.",
+   "quote": {
+    "text": "When the union contract was up for renewal in 1892, Carnegie—long a champion of living wages for his employees—had left for Scotland and trusted Frick—noted for his strong anti-union stance—to manage the negotiations.",
+    "translation_en": "",
+    "locator": "p. 491"
+   },
+   "themes": [
+    "justice-cry",
+    "power-hunger"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The textbook highlights the irony of Carnegie, who wrote about wealth and workers, leaving the ruthless Frick in charge. The Pullman strike is presented as a nationwide crisis that prompted federal intervention. The events are taught as final blows to nineteenth-century labor organizing, setting back union efforts until the 1930s.",
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 483–498)",
+    "publisher": "Rice University",
+    "year": 2019,
+    "grade": "College",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-consumer-culture",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "The Rise of a New American Consumer Culture",
+    "local": "The Rise of a New American Consumer Culture"
+   },
+   "date": {
+    "start": 1870,
+    "end": 1900,
+    "precision": "decade",
+    "display": "1870–1900"
+   },
+   "location": [
+    "Urban department stores (Macy's, Marshall Field's); rural mail-order catalogs (Sears, Roebuck & Co.)"
+   ],
+   "actors": [
+    "Aaron Montgomery Ward",
+    "Richard Sears",
+    "L. Frank Baum",
+    "American consumers"
+   ],
+   "summary_as_taught": "Industrialization enabled a consumer culture with department stores, chain stores, and mail-order catalogs. Sears distributed over 300,000 catalogs annually by 1897, offering farmers access to goods previously limited to the wealthy. Advertising spending reached nearly $100 million annually by 1900. Buying on credit became common for items like sewing machines, allowing even low-wage workers to aspire to a middle-class lifestyle, though debt risked their finances.",
+   "quote": {
+    "text": "Sears in particular understood that farmers and rural Americans sought alternatives to the higher prices and credit purchases they were forced to endure at small-town country stores.",
+    "translation_en": "",
+    "locator": "p. 494"
+   },
+   "themes": [
+    "common-life"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The chapter presents consumer culture as a double-edged sword: it democratized access to goods but also tied workers to debt. The focus is on how advertising, credit, and mass production transformed daily life for ordinary and rural Americans, not just city elites. It is taught as a new era of abundance, with a cautionary note on the perils of credit.",
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 483–498)",
+    "publisher": "Rice University",
+    "year": 2019,
+    "grade": "College",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  }
+ ]
+}

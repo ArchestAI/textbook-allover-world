@@ -1,0 +1,320 @@
+{
+ "_note": "Tier-3 audit: dual-jurisdiction merge of deepseek (CN-jurisdiction) draft + Haiku (US-jurisdiction) .dual draft, cross-checked against source. Three events found by both drafters were merged (best-of-both fields); Yalta and Okinawa restored from the CN-jurisdiction draft (dropped by the US-jurisdiction draft, which folded Okinawa into a broader island-hopping event); the general Pacific island-hopping campaign restored from the US-jurisdiction draft. The auditor added one event — wartime anti-Japanese racism (Bataan, kamikaze, dehumanizing propaganda) — a textbook-weighted passage neither drafter surfaced, and the highest-value JP-lane divergence-watch item in this unit besides the bomb itself. See CONSOLIDATION-LEDGER.md.",
+ "events": [
+  {
+   "id": "us-d-day-normandy",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "D-Day: The Invasion of Normandy",
+    "local": ""
+   },
+   "date": {
+    "start": 1944,
+    "precision": "day",
+    "display": "June 6, 1944"
+   },
+   "location": [
+    "Normandy, France"
+   ],
+   "actors": [
+    "Allied forces (British, Canadian, American)",
+    "Nazi Germany",
+    "Dwight D. Eisenhower"
+   ],
+   "summary_as_taught": "On June 6, 1944, the long-delayed second front became real: some twenty-four thousand British, Canadian, and American troops waded ashore along fifty miles of the Normandy coast under fire from cliffs above, into barbed wire and mines, with well over a million more to follow. More than ten thousand Allied soldiers were killed or wounded in the assault, but the beachheads held; Paris was liberated by August 20, and German forces were pulled from the eastern front just as Soviet troops finished the fight at Stalingrad, which the chapter calls the war's actual turning point in Europe.",
+   "quote": {
+    "text": "On June 6, 1944, the second front became a reality when Allied forces stormed the beaches of northern France on D-day. Beginning at 6:30 a.m., some twenty-four thousand British, Canadian, and American troops waded ashore along a fifty-mile piece of the Normandy coast.",
+    "locator": "p. 752"
+   },
+   "themes": [
+    "sacrifice",
+    "endurance"
+   ],
+   "emphasis": 5,
+   "framing_notes": "Told through cost and scale together — casualty count, troop numbers, coastline length — as the necessary and successful direct assault on 'Fortress Europe,' while crediting the Soviet victory at Stalingrad, not D-Day itself, as the war's real hinge in Europe.",
+   "alignment": {
+    "global_key": "wwii",
+    "wikidata": "Q362"
+   },
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 749-760)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2014,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-holocaust-liberation-dachau",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "Confronting the Holocaust: The Liberation of Dachau",
+    "local": ""
+   },
+   "date": {
+    "start": 1945,
+    "precision": "month",
+    "display": "April 1945"
+   },
+   "location": [
+    "Dachau, Germany",
+    "camps across Nazi-controlled Europe"
+   ],
+   "actors": [
+    "U.S. 45th Infantry Division",
+    "Felix L. Sparks",
+    "Nazi regime",
+    "camp prisoners (Jews, Roma, gay men and lesbians, Jehovah's Witnesses, political prisoners)"
+   ],
+   "summary_as_taught": "The Holocaust had begun as early as 1933 with Dachau, the first of more than forty thousand camps; six extermination camps built in Poland between 1941 and 1945 killed most new arrivals with poison gas on arrival, and some eleven million people died in the camp system in total, the majority Jewish alongside Roma, gay men and lesbians, Jehovah's Witnesses, and political prisoners. The chapter carries this not as summary but as first-person testimony: a full 'My Story' excerpt from Felix L. Sparks of the liberating 45th Infantry Division, hardened combat veterans who nonetheless could not comprehend what they found — boxcars of corpses, a crematorium and gas chamber, bodies in every stage of decomposition.",
+   "quote": {
+    "text": "Dante’s Inferno seemed pale compared to the real hell of Dachau. A row of small cement structures near the prison entrance contained a coal-fired crematorium, a gas chamber, and rooms piled high with naked and emaciated corpses.",
+    "locator": "p. 754"
+   },
+   "themes": [
+    "never-again"
+   ],
+   "emphasis": 5,
+   "framing_notes": "Chooses eyewitness testimony over narration for its emotional register, letting a soldier's own words ('Dante's Inferno seemed pale') carry the moral weight rather than authorial commentary.",
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 749-760)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2014,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-yalta-conference",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "The Yalta Conference",
+    "local": ""
+   },
+   "date": {
+    "start": 1945,
+    "precision": "month",
+    "display": "February 1945"
+   },
+   "location": [
+    "Yalta, Soviet Union"
+   ],
+   "actors": [
+    "Franklin D. Roosevelt",
+    "Winston Churchill",
+    "Joseph Stalin"
+   ],
+   "summary_as_taught": "At the Big Three's last meeting together, in February 1945, a visibly sick Roosevelt and a Stalin whose armies were already closing on Berlin struck compromises that strengthened the Soviet position in Eastern Europe — chiefly, letting the Soviet-installed Polish government stand until elections were held. In exchange, Stalin reaffirmed he would join the war against Japan and bring the Soviet Union into the new United Nations; Roosevelt did not live to see the follow-up conference, dying two months later.",
+   "quote": {
+    "text": "The last time the Big Three met was in early February 1945 at Yalta in the Soviet Union. Roosevelt was sick, and Stalin’s armies were pushing the German army back towards Berlin from the east.",
+    "locator": "p. 754"
+   },
+   "themes": [
+    "one-earth",
+    "state-building"
+   ],
+   "emphasis": 3,
+   "framing_notes": "Presents Yalta's concessions as compromises extracted by circumstance (Roosevelt's health, Stalin's battlefield position) rather than diplomatic failure, while quietly flagging the seeds of postwar friction over Poland — restored here from the CN-jurisdiction draft; the US-jurisdiction draft did not surface this conference as its own event.",
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 749-760)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2014,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-anti-japanese-racism-pacific-war",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "Wartime Anti-Japanese Racism and the Bataan Death March",
+    "local": ""
+   },
+   "date": {
+    "start": 1942,
+    "end": 1945,
+    "precision": "era",
+    "display": "1942-1945"
+   },
+   "location": [
+    "Bataan and Corregidor, Philippines",
+    "United States (home front)"
+   ],
+   "actors": [
+    "Admiral William Halsey",
+    "American wartime propagandists",
+    "Japanese and American prisoners of war"
+   ],
+   "summary_as_taught": "The chapter names the racial dimension of the Pacific War directly: wartime propaganda drew Japanese soldiers as 'uncivilized and barbaric, sometimes even inhuman,' unlike the German enemy, and Admiral Halsey told Americans to 'Kill Japs! Kill Japs! Kill more Japs!' It grounds that hatred in real atrocity — the Bataan Death March, in which as many as 650 Americans and 10,000 Filipinos died — and later attributes late-war kamikaze attacks to the same propaganda lens of 'irrational' Japanese martial values, without endorsing that reading itself.",
+   "quote": {
+    "text": "Admiral William Halsey spoke for many Americans when he urged them to “Kill Japs! Kill Japs! Kill more Japs!” Stories of the dispiriting defeats at Bataan and the Japanese capture of the Philippines at Corregidor in 1942 revealed the Japanese cruelty and mistreatment of Americans.",
+    "locator": "p. 756"
+   },
+   "themes": [
+    "critical-eye"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Added by the auditor: neither draft surfaced this passage, though the chapter gives it real weight and it is the clearest place in this unit where the US telling names its own wartime racism by name rather than softening it. Divergence-watch: this is the mirror image of Japan's own Pacific War chapters, which teach the same years as a losing war of shrinking productive capacity ending in Midway, Saipan, and the bombs (jp-pacific-war-defeat) — dehumanizing hatred on one side of the Pacific, reckoned defeat on the other, with almost no shared vocabulary between the two tellings.",
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 749-760)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2014,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-pacific-island-hopping-campaign",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "Island Hopping: The Pacific Campaign, 1942-1945",
+    "local": ""
+   },
+   "date": {
+    "start": 1942,
+    "end": 1945,
+    "precision": "era",
+    "display": "1942-1945"
+   },
+   "location": [
+    "Coral Sea",
+    "Midway",
+    "Guadalcanal",
+    "New Guinea",
+    "Saipan",
+    "Iwo Jima"
+   ],
+   "actors": [
+    "General Douglas MacArthur",
+    "U.S. Navy and Army",
+    "Japanese forces"
+   ],
+   "summary_as_taught": "After Japan's sweep through the Pacific threatened Australia by February 1942, the Allies turned the tide at Coral Sea and Midway — Japan's first naval defeat since the nineteenth century — then pursued an 'island hopping' strategy under MacArthur that bypassed strongly held but strategically unimportant islands, aiming instead for bases close enough to bring American airpower against Japan itself. By February 1945 the advance had reached Iwo Jima, the last stepping stone before the war's bloodiest island battle.",
+   "quote": {
+    "text": "In the Pacific, MacArthur and the Allied forces pursued an island hopping strategy that bypassed certain island strongholds held by the Japanese that were of little or no strategic value.",
+    "locator": "p. 757"
+   },
+   "themes": [
+    "endurance"
+   ],
+   "emphasis": 3,
+   "framing_notes": "Frames island-hopping as calculated economy of force — selective engagement to save lives and time rather than a battle-by-battle grind — restored here from the US-jurisdiction draft; the CN-jurisdiction draft treated only Okinawa from this broader campaign as its own event.",
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 749-760)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2014,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-battle-of-okinawa",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "The Battle of Okinawa",
+    "local": ""
+   },
+   "date": {
+    "start": 1945,
+    "end": 1945,
+    "precision": "month",
+    "display": "April-July 1945"
+   },
+   "location": [
+    "Okinawa, Japan"
+   ],
+   "actors": [
+    "U.S. forces",
+    "Japanese forces",
+    "Okinawan civilians"
+   ],
+   "summary_as_taught": "Called by the chapter 'the hardest fought and bloodiest battle of the Pacific theater,' Okinawa raged from April into July 1945 and cost seventeen thousand American dead, thirty-six thousand wounded, over 100,000 Japanese troops, and as many as 150,000 civilians — a toll the chapter uses to explain the fear driving the invasion-casualty estimates (as high as 250,000 Americans) that would shape the decision to use the atomic bomb rather than invade the home islands.",
+   "quote": {
+    "text": "The battle raged from April 1945 well into July 1945; the island was finally secured at the cost of seventeen thousand American soldiers killed and thirty-six thousand wounded. Japanese forces lost over 100,000 troops.",
+    "locator": "p. 757"
+   },
+   "themes": [
+    "sacrifice",
+    "endurance"
+   ],
+   "emphasis": 5,
+   "framing_notes": "Given standalone weight and superlative language ('hardest fought and bloodiest') distinct from the rest of the island-hopping campaign, and explicitly wired into the atomic-bomb decision that follows — restored here from the CN-jurisdiction draft, which treated it as its own event; the US-jurisdiction draft folded the same casualty figures into the broader island-hopping narrative.",
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 749-760)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2014,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-atomic-bombing-hiroshima-nagasaki",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "The Atomic Bombing of Hiroshima and Nagasaki",
+    "local": ""
+   },
+   "date": {
+    "start": 1945,
+    "end": 1945,
+    "precision": "day",
+    "display": "August 6 and 9, 1945"
+   },
+   "location": [
+    "Hiroshima, Japan",
+    "Nagasaki, Japan"
+   ],
+   "actors": [
+    "Harry S. Truman",
+    "Manhattan Project scientists",
+    "crew of the Enola Gay",
+    "Hiroshima and Nagasaki civilians"
+   ],
+   "summary_as_taught": "The Enola Gay dropped 'Little Boy' on Hiroshima at 8:15 a.m. on August 6, 1945; survivors recalled a bright light, then being blown across the room as heat melted stone and ignited fire through the city — one man watched his mother and brother burn to death, a woman found her own mother's body crumble to ash when she touched it. Roughly seventy thousand died in the blast, a similar number later of radiation; when Japan did not surrender, 'Fat Man' fell on Nagasaki three days later. The chapter refuses a single verdict on why: it weighs the feared cost of a home-island invasion (as many as 250,000 American dead) against the unanswered question of why Nagasaki was bombed so soon after Hiroshima, against the theory that the second bomb was a message to Stalin, and against historians who argue that by 1945 no particular reason was needed at all.",
+   "quote": {
+    "text": "One man later recalled watching his mother and brother burn to death as fire consumed their home. A female survivor, a child at the time of the attack, remembered finding the body of her mother, which had been reduced to ashes and fell apart as she touched it.",
+    "locator": "p. 758"
+   },
+   "themes": [
+    "never-again"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter's most deliberately unresolved moment: military-necessity, Cold-War-signaling, and moral-exhaustion explanations are all laid out and none is endorsed, while the human register — individual survivors' memories, not casualty tables alone — is given the most vivid prose in the unit. Divergence-watch: this is the sixth country in the corpus to teach 6/9 August 1945, and the only one to narrate it from the deploying side; Japan's own telling (jp-pacific-war-defeat) folds the bombs into a longer story of national defeat and endurance rather than a debated policy choice.",
+   "alignment": {
+    "global_key": "atomic-bombings",
+    "wikidata": "Q488",
+    "also": [
+     "wwii"
+    ]
+   },
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 749-760)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2014,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  }
+ ]
+}

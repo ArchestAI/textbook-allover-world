@@ -1,0 +1,287 @@
+{
+  "_note": "Tier-3 audit: verified against source pp. 139-164. Fixed a non-verbatim quote on Saratoga (drafter had truncated the chapter's sentence and inserted a false full stop — mechanically it just squeaked past the fuzzy-match gate, but it isn't a real excerpt; swapped for the vivid, fully verbatim 'surrounded by a sea of colonial militias' line). Dropped the unevidenced 'heroism' tag from Lexington and Concord — the chapter's own framing stresses ambiguity ('it remains unclear who fired that shot'), not hero-worship. Swapped 'justice-cry' for 'popular-sovereignty' on the Declaration of Independence — the chapter's own quoted text is about government deriving 'just Powers from the Consent of the Governed,' which is a cleaner match than a prophetic-injustice narrative. Tagged alignment.global_key='national-liberation' on the four events that carry the 'rising against a foreign ruler' arc (Common Sense's ideological spark, Lexington and Concord's opening shot, the Declaration itself, and Yorktown/Treaty of Paris's consummation) — the same spirit already registered for Greece 1821 and Mexico 1810, and the U.S. case that predates both.",
+  "events": [
+    {
+      "id": "us-lexington-concord",
+      "country": "US",
+      "subject": "national-history",
+      "title": {
+        "en": "The Battles of Lexington and Concord",
+        "local": "The Battles of Lexington and Concord"
+      },
+      "date": {
+        "start": 1775,
+        "precision": "day",
+        "display": "April 19, 1775"
+      },
+      "location": [
+        "Lexington and Concord, Massachusetts"
+      ],
+      "actors": [
+        "Massachusetts militiamen (minutemen)",
+        "British troops under General Thomas Gage"
+      ],
+      "summary_as_taught": "The chapter presents the outbreak of fighting as the result of British efforts to disarm Massachusetts insurgents. On April 19, 1775, British troops marched to seize munitions in Concord and were met by colonial militias at Lexington and Concord, resulting in skirmishes. The British retreated to Boston under continuous ambush. The event is immortalized as the 'shot heard round the world,' marking the beginning of the American Revolution.",
+      "quote": {
+        "text": "The famous confrontation is the basis for Emerson’s “Concord Hymn” (1836), which begins with the description of the “shot heard round the world.” Although propagandists on both sides pointed fingers, it remains unclear who fired that shot.",
+        "translation_en": "",
+        "locator": "p. 143"
+      },
+      "themes": [],
+      "emphasis": 5,
+      "framing_notes": "Taught as the dramatic start of the war, with genuine ambiguity about who fired first — the chapter does not hand either side a clean hero's narrative. It uses the phrase 'shot heard round the world' to signal the event's global significance. The Patriot perspective is still dominant in vocabulary: the militias are 'minutemen' and the British are 'troops.'",
+      "source": {
+        "title": "U.S. History (OpenStax) (pp. 139-164)",
+        "publisher": "OpenStax / Rice University",
+        "year": 2019,
+        "grade": "college/high school",
+        "url": "https://openstax.org/details/books/us-history",
+        "kind": "official-textbook"
+      },
+      "status": "verified",
+      "alignment": {
+        "global_key": "american-revolution",
+        "also": [
+          "national-liberation"
+        ]
+      }
+    },
+    {
+      "id": "us-common-sense",
+      "country": "US",
+      "subject": "national-history",
+      "title": {
+        "en": "Thomas Paine's Common Sense",
+        "local": "Thomas Paine's Common Sense"
+      },
+      "date": {
+        "start": 1776,
+        "precision": "month",
+        "display": "January 1776"
+      },
+      "location": [
+        "Philadelphia, Pennsylvania (published)"
+      ],
+      "actors": [
+        "Thomas Paine"
+      ],
+      "summary_as_taught": "The chapter presents Common Sense as a radical pamphlet that shifted colonial grievances from Parliament to the monarchy, arguing for American independence and a republican form of government. Written in plain language for ordinary people, it was immensely popular and helped sway public opinion toward independence. Paine's rejection of monarchy and advocacy for popular sovereignty were central.",
+      "quote": {
+        "text": "Paine’s pamphlet rejected the monarchy, calling King George III a “royal brute” and questioning the right of an island (England) to rule over America.",
+        "translation_en": "",
+        "locator": "p. 145"
+      },
+      "themes": [
+        "word-power",
+        "liberation"
+      ],
+      "emphasis": 3,
+      "framing_notes": "The chapter highlights the pamphlet's radical content and its role in building support for independence. It notes Paine's immigrant background and his use of simple language. The chapter also connects Common Sense to the larger Enlightenment ideas of republicanism.",
+      "source": {
+        "title": "U.S. History (OpenStax) (pp. 139-164)",
+        "publisher": "OpenStax / Rice University",
+        "year": 2019,
+        "grade": "college/high school",
+        "url": "https://openstax.org/details/books/us-history",
+        "kind": "official-textbook"
+      },
+      "status": "verified",
+      "alignment": {
+        "global_key": "american-revolution",
+        "also": [
+          "national-liberation"
+        ]
+      }
+    },
+    {
+      "id": "us-declaration-independence",
+      "country": "US",
+      "subject": "national-history",
+      "title": {
+        "en": "The Declaration of Independence",
+        "local": "The Declaration of Independence"
+      },
+      "date": {
+        "start": 1776,
+        "precision": "day",
+        "display": "July 4, 1776"
+      },
+      "location": [
+        "Philadelphia, Pennsylvania"
+      ],
+      "actors": [
+        "Thomas Jefferson",
+        "John Adams",
+        "Benjamin Franklin",
+        "Continental Congress"
+      ],
+      "summary_as_taught": "The chapter frames the Declaration as the culmination of colonial grievances and the articulation of Enlightenment principles of universal human rights. It notes the contradiction of slavery and the exclusion of women and Native peoples. The document is presented as a foundation for American government and a global inspiration for independence movements.",
+      "quote": {
+        "text": "We hold these Truths to be self-evident, that all Men are created equal, that they are endowed by their Creator with certain unalienable Rights, that among these are Life, Liberty, and the pursuit of Happiness.",
+        "translation_en": "",
+        "locator": "p. 147"
+      },
+      "themes": [
+        "liberation",
+        "popular-sovereignty"
+      ],
+      "emphasis": 5,
+      "framing_notes": "The chapter highlights the global impact of the Declaration and its role in American 'civil religion'. It also critically notes the fundamental contradiction of slavery, setting up future struggles for equality. This balanced framing is characteristic of the OpenStax approach.",
+      "source": {
+        "title": "U.S. History (OpenStax) (pp. 139-164)",
+        "publisher": "OpenStax / Rice University",
+        "year": 2019,
+        "grade": "college/high school",
+        "url": "https://openstax.org/details/books/us-history",
+        "kind": "official-textbook"
+      },
+      "status": "verified",
+      "alignment": {
+        "global_key": "american-revolution",
+        "also": [
+          "national-liberation"
+        ]
+      }
+    },
+    {
+      "id": "us-battle-saratoga",
+      "country": "US",
+      "subject": "national-history",
+      "title": {
+        "en": "The Battle of Saratoga",
+        "local": "The Battle of Saratoga"
+      },
+      "date": {
+        "start": 1777,
+        "precision": "month",
+        "display": "October 1777"
+      },
+      "location": [
+        "Saratoga, New York"
+      ],
+      "actors": [
+        "General John Burgoyne (British)",
+        "Continental Army",
+        "colonial militias"
+      ],
+      "summary_as_taught": "The chapter presents Saratoga as the major turning point of the war. The British plan to isolate New England failed when Burgoyne's army was surrounded and surrendered. This victory convinced France to enter the war as an American ally, providing crucial military and financial support that changed the course of the conflict.",
+      "quote": {
+        "text": "Burgoyne’s army found themselves surrounded by a sea of colonial militias in Saratoga, New York.",
+        "translation_en": "",
+        "locator": "p. 153"
+      },
+      "themes": [
+        "liberation"
+      ],
+      "emphasis": 4,
+      "framing_notes": "Taught as a decisive victory that brought foreign aid. The chapter also notes the earlier failures and the complexity of British strategy. The French alliance is highlighted as a key factor, with France 'still smarting from their defeat by Britain in the Seven Years' War.'",
+      "source": {
+        "title": "U.S. History (OpenStax) (pp. 139-164)",
+        "publisher": "OpenStax / Rice University",
+        "year": 2019,
+        "grade": "college/high school",
+        "url": "https://openstax.org/details/books/us-history",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-valley-forge",
+      "country": "US",
+      "subject": "national-history",
+      "title": {
+        "en": "Valley Forge: The Winter of 1777-1778",
+        "local": "Valley Forge: The Winter of 1777-1778"
+      },
+      "date": {
+        "start": 1777,
+        "end": 1778,
+        "precision": "season",
+        "display": "Winter 1777–1778"
+      },
+      "location": [
+        "Valley Forge, Pennsylvania"
+      ],
+      "actors": [
+        "George Washington",
+        "Continental Army",
+        "Friedrich Wilhelm von Steuben"
+      ],
+      "summary_as_taught": "The chapter describes Valley Forge as a low point for the American forces, with severe shortages of food, clothing, and supplies, leading to thousands of deaths and desertions. However, the arrival of Baron von Steuben transformed the army through rigorous training, turning it into a professional force capable of defeating the British. Washington's leadership and the soldiers' endurance are emphasized.",
+      "quote": {
+        "text": "For some days past, there has been little less than a famine in camp. A part of the army has been a week without any kind of flesh & the rest three or four days.",
+        "translation_en": "",
+        "locator": "p. 152"
+      },
+      "themes": [
+        "endurance",
+        "sacrifice"
+      ],
+      "emphasis": 4,
+      "framing_notes": "Valley Forge is taught as a story of suffering and transformation, highlighting the resilience of the Continental Army and the importance of European military expertise (von Steuben). The chapter includes Washington's own words to convey the desperation and his praise for the soldiers.",
+      "source": {
+        "title": "U.S. History (OpenStax) (pp. 139-164)",
+        "publisher": "OpenStax / Rice University",
+        "year": 2019,
+        "grade": "college/high school",
+        "url": "https://openstax.org/details/books/us-history",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-yorktown-treaty",
+      "country": "US",
+      "subject": "national-history",
+      "title": {
+        "en": "Victory at Yorktown and the Treaty of Paris",
+        "local": "Victory at Yorktown and the Treaty of Paris"
+      },
+      "date": {
+        "start": 1781,
+        "end": 1783,
+        "precision": "year",
+        "display": "October 1781 – September 1783"
+      },
+      "location": [
+        "Yorktown, Virginia",
+        "Paris, France"
+      ],
+      "actors": [
+        "George Washington",
+        "Marquis de Lafayette",
+        "Comte de Rochambeau",
+        "Lord Cornwallis",
+        "Benjamin Franklin",
+        "John Adams",
+        "John Jay"
+      ],
+      "summary_as_taught": "The chapter describes the combined French and American forces trapping Cornwallis at Yorktown, leading to his surrender in October 1781. This defeat effectively ended major combat. The Treaty of Paris in 1783 recognized U.S. independence, set the nation's boundaries, and addressed other issues. Washington's resignation and return to civilian life are noted as a model of republican virtue.",
+      "quote": {
+        "text": "Tradition says that during the surrender of his troops, the British band played “The World Turned Upside Down,” a song that befitted the Empire’s unexpected reversal of fortune.",
+        "translation_en": "",
+        "locator": "p. 158"
+      },
+      "themes": [
+        "liberation"
+      ],
+      "emphasis": 5,
+      "framing_notes": "The chapter presents Yorktown as the decisive military victory, aided by French support, and the Treaty of Paris as the formal recognition of independence. It emphasizes Washington's virtuous return to private life. The fate of Loyalists, enslaved people, and Native Americans is also discussed in the context of the war's aftermath.",
+      "source": {
+        "title": "U.S. History (OpenStax) (pp. 139-164)",
+        "publisher": "OpenStax / Rice University",
+        "year": 2019,
+        "grade": "college/high school",
+        "url": "https://openstax.org/details/books/us-history",
+        "kind": "official-textbook"
+      },
+      "status": "verified",
+      "alignment": {
+        "global_key": "american-revolution",
+        "also": [
+          "national-liberation"
+        ]
+      }
+    }
+  ]
+}

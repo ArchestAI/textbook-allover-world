@@ -10,13 +10,17 @@
 > rules, scripts, gotchas, consolidation checklist). This file is the roadmap; the playbook
 > is the how-to.
 >
-> **Status (2026-07-10):** NINE lanes complete & verified — India, Greece, Turkey,
-> Ethiopia, Japan, Mexico, Iran, Egypt, China. **1,432 events, all verified-real, zero
-> samples left.** 47 alignment keys + 38-theme vocabulary. Live divergence threads:
-> 1453 (GR/TR/JP/IR) · Greco-Persian wars (both shores) · the Mongol century (IR/TR/JP/CN)
-> · atomic bombings (5 lanes) · silk-road (3 shores) · korean-war (3 lanes) ·
-> alexander-conquests (4 lanes) · nakba-1948 + october-war-1973. Open-sourcing pass
-> begun 2026-07-10 (see docs/OPEN-SOURCING.md); current per-lane detail in PLAYBOOK §10.
+> **Status (2026-07-13):** TEN lanes complete & verified — India, Greece, Turkey,
+> Ethiopia, Japan, Mexico, Iran, Egypt, China, United States. **1,791 events, all
+> verified-real, zero samples.** 55 alignment keys + 38-theme vocabulary. Live
+> divergence threads: 1453 (GR/TR/JP/IR) · Greco-Persian wars (both shores) · the
+> Mongol century (IR/TR/JP/CN) · **atomic bombings (6 lanes — now incl. the dropper's
+> own telling)** · korean-war (4 lanes) · silk-road (3 shores) · alexander-conquests
+> (4 lanes) · nakba-1948 + october-war-1973 + camp-david (EG/US) · the US↔MX pair
+> (mexican-american-war, spanish-american-war-1898) · the US↔CN pair
+> (boxer-rebellion-1900, american-revolution/civil-war/civil-rights as taught by both)
+> · iran-hostage-crisis (both sides of the same doors). Open-sourcing pass items 1–6
+> done (docs/OPEN-SOURCING.md); per-lane detail in PLAYBOOK §10.
 
 ## Phases
 

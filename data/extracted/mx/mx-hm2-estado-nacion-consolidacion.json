@@ -1,226 +1,229 @@
 {
- "_note": "REAL EXTRACTION from «Historia de México II» (Telebachillerato Comunitario, SEP 2021), Bloques I-II (ideologías del estado-nación y dificultades para consolidar a México como país, pp. 39-69), drafted by deepseek/deepseek-v4-flash, audited 2026-07-02",
- "events": [
-  {
-   "id": "mx-first-empire-1822",
-   "country": "MX",
-   "subject": "national-history",
-   "title": {
-    "en": "First Mexican Empire of Agustín de Iturbide",
-    "local": "Primer Imperio Mexicano de Agustín de Iturbide"
-   },
-   "date": {
-    "start": 1822,
-    "end": 1823,
-    "precision": "year",
-    "display": "1822–1823"
-   },
-   "location": [
-    "Mexico City, Mexico"
-   ],
-   "actors": [
-    "Agustín de Iturbide",
-    "Pío Marcha",
-    "Congress"
-   ],
-   "summary_as_taught": "Once Spain refused to recognize independence, the Bourbon option collapsed, and sergeant Pío Marcha's barracks demonstration pushed Congress to proclaim Iturbide emperor in July 1822 — though with fewer powers than he had held as regent. Facing conspiracies by the old insurgents, Iturbide dissolved Congress and replaced it with a hand-picked Junta; Santa Anna rose against the empire, and the emperor's own troops signed the Plan de Casa Mata demanding Congress back. Iturbide abdicated in March 1823 and was soon exiled and shot. The republic followed: a ruling triumvirate, then the federal Constitution of 1824 and Guadalupe Victoria as first president.",
-   "quote": {
-    "text": "Iturbide disolvió el Congreso sustituyéndolo por una Junta Nacional Constituyente, aunque sus miembros eran prácticamente los mismos.",
-    "translation_en": "Iturbide dissolved Congress, replacing it with a National Constituent Junta, although its members were practically the same.",
-    "locator": "p. 43"
-   },
-   "themes": [
-    "power-hunger"
-   ],
-   "emphasis": 4,
-   "framing_notes": "The chapter treats the First Empire as the ephemeral first answer to the question of what nation Mexico should be, with monarchist, Bourbonist and republican projects in open competition. It quietly undercuts the imperial project — the emperor had fewer powers than the regent, and his replacement Junta held 'practically the same' members — and moves briskly to the republic as the outcome, reporting Iturbide's exile and execution in half a sentence rather than vilifying him.",
-   "source": {
-    "title": "Historia de México II (Telebachillerato Comunitario, SEP) — Describes las ideologías que formaron a México como estado-nación / Defines las dificultades internas y externas para consolidar a México como país (pp. 39-69)",
-    "publisher": "SEP",
-    "year": 2021,
-    "grade": "Telebachillerato",
-    "url": "https://libros.conaliteg.gob.mx/TB4HA.htm",
-    "kind": "official-textbook"
-   },
-   "status": "verified"
-  },
-  {
-   "id": "mx-texas-annexation-war",
-   "country": "MX",
-   "subject": "national-history",
-   "title": {
-    "en": "Texas Independence and War with the United States",
-    "local": "Independencia de Texas y Guerra con Estados Unidos"
-   },
-   "date": {
-    "start": 1836,
-    "end": 1848,
-    "precision": "year",
-    "display": "1836–1848"
-   },
-   "location": [
-    "Texas, United States, Mexico"
-   ],
-   "actors": [
-    "Antonio López de Santa Anna",
-    "James K. Polk",
-    "Sam Houston"
-   ],
-   "summary_as_taught": "Texas, settled by Anglo-American colonists who ignored the conditions of Catholic faith and no slavery, declared independence in 1836; a careless Santa Anna was taken prisoner at San Jacinto and, to regain his freedom, signed a secret treaty leaving Texas independent. After the United States annexed Texas in 1845 and Mexico refused to sell New Mexico and California, President Polk had war declared on grounds the book flatly calls false — 'American blood on American soil' that was not yet American. The invaders won battle after battle, hanged the Irish soldiers of the Batallón de San Patricio who had crossed to the Mexican side, defeated the young military-college cadets who fought valiantly at Chapultepec, and raised their flag over Mexico City. By the Treaty of Guadalupe Hidalgo in 1848, an exhausted Mexico lost more than half its territory for 15 million pesos.",
-   "quote": {
-    "text": "Santa Anna, con un ejército de seis mil hombres mal preparados y con armas deficientes, combatió a los rebeldes y pudo tomar los fuertes de Goliad y el Álamo... un descuido de Santa Anna ocasionaron que, poco después, los sediciosos pudieran sorprenderlo y tomarlo prisionero en San Jacinto.",
-    "translation_en": "Santa Anna, with an army of six thousand poorly prepared men and deficient weapons, fought the rebels and was able to take the forts of Goliad and the Alamo... a carelessness of Santa Anna caused the rebels to surprise him and take him prisoner at San Jacinto.",
-    "locator": "pp. 50-53"
-   },
-   "themes": [
-    "defeat-reckoning",
-    "sacrifice"
-   ],
-   "emphasis": 5,
-   "framing_notes": "The deepest wound in the block. The book lists the causes of Texas's separation (including the settlers' insistence on keeping slavery, prohibited in Mexico), quotes Riva Palacio blaming Santa Anna personally for the loss, and explicitly labels Polk's stated casus belli false. Sympathy goes to the San Patricio Irishmen executed by the US Army and to the cadets at Chapultepec. Divergence-watch: the war is taught as a defining national amputation — the litany of lost states (Arizona, California, Nevada, Utah...) recurs through the unit — while US textbooks typically treat the same war briefly.",
-   "source": {
-    "title": "Historia de México II (Telebachillerato Comunitario, SEP) — Describes las ideologías que formaron a México como estado-nación / Defines las dificultades internas y externas para consolidar a México como país (pp. 39-69)",
-    "publisher": "SEP",
-    "year": 2021,
-    "grade": "Telebachillerato",
-    "url": "https://libros.conaliteg.gob.mx/TB4HA.htm",
-    "kind": "official-textbook"
-   },
-   "status": "verified"
-  },
-  {
-   "id": "mx-reform-war",
-   "country": "MX",
-   "subject": "national-history",
-   "title": {
-    "en": "The Reform War (War of the Three Years)",
-    "local": "Guerra de Reforma (Guerra de los Tres Años)"
-   },
-   "date": {
-    "start": 1858,
-    "end": 1860,
-    "precision": "year",
-    "display": "1858–1860"
-   },
-   "location": [
-    "Mexico"
-   ],
-   "actors": [
-    "Benito Juárez",
-    "Félix Zuloaga",
-    "Miguel Miramón",
-    "Conservatives",
-    "Liberals"
-   ],
-   "summary_as_taught": "The liberal Constitution of 1857, which absorbed the Juárez, Lerdo, Iglesias and Lafragua laws, provoked the Church — which threatened excommunication — and the conservative general Zuloaga answered with the Plan de Tacubaya. President Comonfort disowned his own constitution and jailed Benito Juárez; freed weeks later, Juárez assumed the presidency as the constitution provided, and Mexico found itself with two presidents at once. From January 1858 to December 1860 the liberal and conservative factions 'fought without truce,' each seeking foreign backing through costly treaties — Mon-Almonte with Spain, the unratified McLane-Ocampo with the United States. During the war Juárez issued the Leyes de Reforma from Veracruz, nationalizing Church property and creating civil marriage and the civil registry, and after Miramón's defeat at Calpulalpan he entered Mexico City in triumph.",
-   "quote": {
-    "text": "Durante los siguientes tres años, México se vio envuelto en una guerra que se prolongó de enero de 1858 a diciembre de 1860, llamada Guerra de Reforma o Guerra de los Tres Años. México estaba dividido y las facciones liberal y conservadora peleaban sin tregua.",
-    "translation_en": "During the following three years, Mexico was involved in a war that lasted from January 1858 to December 1860, called the Reform War or War of the Three Years. Mexico was divided and the liberal and conservative factions fought without truce.",
-    "locator": "p. 49"
-   },
-   "themes": [
-    "inner-war",
-    "reform"
-   ],
-   "emphasis": 5,
-   "framing_notes": "Taught as the bitterest of the internal wars: the stress falls on a country split down the middle, to the point of two simultaneous presidents. The treatment is notably even-handed on foreign entanglement — both sides are shown mortgaging the country for recognition and money. The Reform Laws are presented as a plain dated list, letting the secularization program speak for itself, and the liberal victory closes the arc without triumphal language.",
-   "source": {
-    "title": "Historia de México II (Telebachillerato Comunitario, SEP) — Describes las ideologías que formaron a México como estado-nación / Defines las dificultades internas y externas para consolidar a México como país (pp. 39-69)",
-    "publisher": "SEP",
-    "year": 2021,
-    "grade": "Telebachillerato",
-    "url": "https://libros.conaliteg.gob.mx/TB4HA.htm",
-    "kind": "official-textbook"
-   },
-   "status": "verified"
-  },
-  {
-   "id": "mx-french-intervention",
-   "country": "MX",
-   "subject": "national-history",
-   "title": {
-    "en": "French Intervention and the Second Mexican Empire",
-    "local": "Intervención Francesa y Segundo Imperio Mexicano"
-   },
-   "date": {
-    "start": 1862,
-    "end": 1867,
-    "precision": "year",
-    "display": "1862–1867"
-   },
-   "location": [
-    "Mexico (Puebla, Mexico City, Querétaro)"
-   ],
-   "actors": [
-    "Ignacio Zaragoza",
-    "Benito Juárez",
-    "Napoleon III",
-    "Maximilian of Habsburg"
-   ],
-   "summary_as_taught": "When England and Spain saw that Napoleon III meant to keep Mexico for his empire, they withdrew, and France invaded alone — only to be defeated by General Ignacio Zaragoza at Puebla on May 5, 1862. A year later thirty thousand French soldiers took Puebla despite the heroic resistance of General González Ortega and entered the capital, where monarchists welcomed them; with conservative support, an Assembly of Notables offered the crown to Maximilian of Habsburg. Juárez never surrendered, moving his republican government from San Luis Potosí to Saltillo to Paso del Norte. Maximilian's own liberal reforms alienated his conservative patrons, and when US pressure and a looming war with Prussia made Napoleon III withdraw his troops, the republicans defeated the empire in 1867: Maximilian was captured and shot alongside Miramón and Mejía.",
-   "quote": {
-    "text": "El ejército francés, dirigido por el conde Lorencez, invadió el país y fue derrotado por el general Ignacio Zaragoza el 5 de mayo de 1862 en Puebla.",
-    "translation_en": "The French army, led by Count Lorencez, invaded the country and was defeated by General Ignacio Zaragoza on May 5, 1862 in Puebla.",
-    "locator": "p. 56"
-   },
-   "themes": [
-    "liberation",
-    "heroism"
-   ],
-   "emphasis": 4,
-   "framing_notes": "The Cinco de Mayo victory at Puebla is the heroic beat, but the chapter is equally interested in who invited the empire in: conservatives and monarchists collaborate at every step, so the republican triumph doubles as a victory over the internal rival. The block's recurring Krauze epigraph calls this generation's fight 'the second Independence.' Maximilian's execution is stated without ceremony, as the closing line of foreign intervention.",
-   "source": {
-    "title": "Historia de México II (Telebachillerato Comunitario, SEP) — Describes las ideologías que formaron a México como estado-nación / Defines las dificultades internas y externas para consolidar a México como país (pp. 39-69)",
-    "publisher": "SEP",
-    "year": 2021,
-    "grade": "Telebachillerato",
-    "url": "https://libros.conaliteg.gob.mx/TB4HA.htm",
-    "kind": "official-textbook"
-   },
-   "status": "verified"
-  },
-  {
-   "id": "mx-juarez-consolidation",
-   "country": "MX",
-   "subject": "national-history",
-   "title": {
-    "en": "Consolidation of the Federal Republic under Benito Juárez",
-    "local": "Consolidación de la República Federal bajo Benito Juárez"
-   },
-   "date": {
-    "start": 1867,
-    "end": 1872,
-    "precision": "year",
-    "display": "1867–1872"
-   },
-   "location": [
-    "Mexico City, Mexico"
-   ],
-   "actors": [
-    "Benito Juárez"
-   ],
-   "summary_as_taught": "Entering Mexico City in July 1867, Juárez marked the final triumph of the liberal republic and won election overwhelmingly over Porfirio Díaz. He reordered the administration and public finances, tripled the number of elementary schools, and — governing a Catholic country — treated Church authorities with tolerance while favoring a national church and, when that failed, the introduction of Protestantism. But peace eluded him: standing again in 1871 after nearly fifteen years in power, he won what the book, citing Enrique Krauze, calls the murkiest of his victories, and Porfirio Díaz rose against him with the Plan de la Noria. Juárez died in office on July 18, 1872, with the revolt still unresolved.",
-   "quote": {
-    "text": "Juárez marcó el triunfo final de la república liberal al entrar en la ciudad de México en julio de 1867. Convocó a elecciones y ganó contundentemente contra su único contendiente: Porfirio Díaz.",
-    "translation_en": "Juárez marked the final triumph of the liberal republic by entering Mexico City in July 1867. He called elections and won overwhelmingly against his only opponent: Porfirio Díaz.",
-    "locator": "p. 39"
-   },
-   "themes": [
-    "unification",
-    "reform",
-    "critical-eye"
-   ],
-   "emphasis": 4,
-   "framing_notes": "Juárez is the block's destination — the introduction credits him with consolidating the modern Mexican State — yet the chapter deliberately gives the last word to historian Enrique Krauze, who describes him governing 'without the Constitution' under permanent emergency powers and manipulating the 1871 election. The founding hero and his critique are taught side by side, an explicit invitation to judge the powerful.",
-   "source": {
-    "title": "Historia de México II (Telebachillerato Comunitario, SEP) — Describes las ideologías que formaron a México como estado-nación / Defines las dificultades internas y externas para consolidar a México como país (pp. 39-69)",
-    "publisher": "SEP",
-    "year": 2021,
-    "grade": "Telebachillerato",
-    "url": "https://libros.conaliteg.gob.mx/TB4HA.htm",
-    "kind": "official-textbook"
-   },
-   "status": "verified"
-  }
- ]
+  "_note": "REAL EXTRACTION from «Historia de México II» (Telebachillerato Comunitario, SEP 2021), Bloques I-II (ideologías del estado-nación y dificultades para consolidar a México como país, pp. 39-69), drafted by deepseek/deepseek-v4-flash, audited 2026-07-02",
+  "events": [
+    {
+      "id": "mx-first-empire-1822",
+      "country": "MX",
+      "subject": "national-history",
+      "title": {
+        "en": "First Mexican Empire of Agustín de Iturbide",
+        "local": "Primer Imperio Mexicano de Agustín de Iturbide"
+      },
+      "date": {
+        "start": 1822,
+        "end": 1823,
+        "precision": "year",
+        "display": "1822–1823"
+      },
+      "location": [
+        "Mexico City, Mexico"
+      ],
+      "actors": [
+        "Agustín de Iturbide",
+        "Pío Marcha",
+        "Congress"
+      ],
+      "summary_as_taught": "Once Spain refused to recognize independence, the Bourbon option collapsed, and sergeant Pío Marcha's barracks demonstration pushed Congress to proclaim Iturbide emperor in July 1822 — though with fewer powers than he had held as regent. Facing conspiracies by the old insurgents, Iturbide dissolved Congress and replaced it with a hand-picked Junta; Santa Anna rose against the empire, and the emperor's own troops signed the Plan de Casa Mata demanding Congress back. Iturbide abdicated in March 1823 and was soon exiled and shot. The republic followed: a ruling triumvirate, then the federal Constitution of 1824 and Guadalupe Victoria as first president.",
+      "quote": {
+        "text": "Iturbide disolvió el Congreso sustituyéndolo por una Junta Nacional Constituyente, aunque sus miembros eran prácticamente los mismos.",
+        "translation_en": "Iturbide dissolved Congress, replacing it with a National Constituent Junta, although its members were practically the same.",
+        "locator": "p. 43"
+      },
+      "themes": [
+        "power-hunger"
+      ],
+      "emphasis": 4,
+      "framing_notes": "The chapter treats the First Empire as the ephemeral first answer to the question of what nation Mexico should be, with monarchist, Bourbonist and republican projects in open competition. It quietly undercuts the imperial project — the emperor had fewer powers than the regent, and his replacement Junta held 'practically the same' members — and moves briskly to the republic as the outcome, reporting Iturbide's exile and execution in half a sentence rather than vilifying him.",
+      "source": {
+        "title": "Historia de México II (Telebachillerato Comunitario, SEP) — Describes las ideologías que formaron a México como estado-nación / Defines las dificultades internas y externas para consolidar a México como país (pp. 39-69)",
+        "publisher": "SEP",
+        "year": 2021,
+        "grade": "Telebachillerato",
+        "url": "https://libros.conaliteg.gob.mx/TB4HA.htm",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "mx-texas-annexation-war",
+      "country": "MX",
+      "subject": "national-history",
+      "title": {
+        "en": "Texas Independence and War with the United States",
+        "local": "Independencia de Texas y Guerra con Estados Unidos"
+      },
+      "date": {
+        "start": 1836,
+        "end": 1848,
+        "precision": "year",
+        "display": "1836–1848"
+      },
+      "location": [
+        "Texas, United States, Mexico"
+      ],
+      "actors": [
+        "Antonio López de Santa Anna",
+        "James K. Polk",
+        "Sam Houston"
+      ],
+      "summary_as_taught": "Texas, settled by Anglo-American colonists who ignored the conditions of Catholic faith and no slavery, declared independence in 1836; a careless Santa Anna was taken prisoner at San Jacinto and, to regain his freedom, signed a secret treaty leaving Texas independent. After the United States annexed Texas in 1845 and Mexico refused to sell New Mexico and California, President Polk had war declared on grounds the book flatly calls false — 'American blood on American soil' that was not yet American. The invaders won battle after battle, hanged the Irish soldiers of the Batallón de San Patricio who had crossed to the Mexican side, defeated the young military-college cadets who fought valiantly at Chapultepec, and raised their flag over Mexico City. By the Treaty of Guadalupe Hidalgo in 1848, an exhausted Mexico lost more than half its territory for 15 million pesos.",
+      "quote": {
+        "text": "Santa Anna, con un ejército de seis mil hombres mal preparados y con armas deficientes, combatió a los rebeldes y pudo tomar los fuertes de Goliad y el Álamo... un descuido de Santa Anna ocasionaron que, poco después, los sediciosos pudieran sorprenderlo y tomarlo prisionero en San Jacinto.",
+        "translation_en": "Santa Anna, with an army of six thousand poorly prepared men and deficient weapons, fought the rebels and was able to take the forts of Goliad and the Alamo... a carelessness of Santa Anna caused the rebels to surprise him and take him prisoner at San Jacinto.",
+        "locator": "pp. 50-53"
+      },
+      "themes": [
+        "defeat-reckoning",
+        "sacrifice"
+      ],
+      "emphasis": 5,
+      "framing_notes": "The deepest wound in the block. The book lists the causes of Texas's separation (including the settlers' insistence on keeping slavery, prohibited in Mexico), quotes Riva Palacio blaming Santa Anna personally for the loss, and explicitly labels Polk's stated casus belli false. Sympathy goes to the San Patricio Irishmen executed by the US Army and to the cadets at Chapultepec. Divergence-watch: the war is taught as a defining national amputation — the litany of lost states (Arizona, California, Nevada, Utah...) recurs through the unit — while US textbooks typically treat the same war briefly.",
+      "source": {
+        "title": "Historia de México II (Telebachillerato Comunitario, SEP) — Describes las ideologías que formaron a México como estado-nación / Defines las dificultades internas y externas para consolidar a México como país (pp. 39-69)",
+        "publisher": "SEP",
+        "year": 2021,
+        "grade": "Telebachillerato",
+        "url": "https://libros.conaliteg.gob.mx/TB4HA.htm",
+        "kind": "official-textbook"
+      },
+      "status": "verified",
+      "alignment": {
+        "global_key": "mexican-american-war"
+      }
+    },
+    {
+      "id": "mx-reform-war",
+      "country": "MX",
+      "subject": "national-history",
+      "title": {
+        "en": "The Reform War (War of the Three Years)",
+        "local": "Guerra de Reforma (Guerra de los Tres Años)"
+      },
+      "date": {
+        "start": 1858,
+        "end": 1860,
+        "precision": "year",
+        "display": "1858–1860"
+      },
+      "location": [
+        "Mexico"
+      ],
+      "actors": [
+        "Benito Juárez",
+        "Félix Zuloaga",
+        "Miguel Miramón",
+        "Conservatives",
+        "Liberals"
+      ],
+      "summary_as_taught": "The liberal Constitution of 1857, which absorbed the Juárez, Lerdo, Iglesias and Lafragua laws, provoked the Church — which threatened excommunication — and the conservative general Zuloaga answered with the Plan de Tacubaya. President Comonfort disowned his own constitution and jailed Benito Juárez; freed weeks later, Juárez assumed the presidency as the constitution provided, and Mexico found itself with two presidents at once. From January 1858 to December 1860 the liberal and conservative factions 'fought without truce,' each seeking foreign backing through costly treaties — Mon-Almonte with Spain, the unratified McLane-Ocampo with the United States. During the war Juárez issued the Leyes de Reforma from Veracruz, nationalizing Church property and creating civil marriage and the civil registry, and after Miramón's defeat at Calpulalpan he entered Mexico City in triumph.",
+      "quote": {
+        "text": "Durante los siguientes tres años, México se vio envuelto en una guerra que se prolongó de enero de 1858 a diciembre de 1860, llamada Guerra de Reforma o Guerra de los Tres Años. México estaba dividido y las facciones liberal y conservadora peleaban sin tregua.",
+        "translation_en": "During the following three years, Mexico was involved in a war that lasted from January 1858 to December 1860, called the Reform War or War of the Three Years. Mexico was divided and the liberal and conservative factions fought without truce.",
+        "locator": "p. 49"
+      },
+      "themes": [
+        "inner-war",
+        "reform"
+      ],
+      "emphasis": 5,
+      "framing_notes": "Taught as the bitterest of the internal wars: the stress falls on a country split down the middle, to the point of two simultaneous presidents. The treatment is notably even-handed on foreign entanglement — both sides are shown mortgaging the country for recognition and money. The Reform Laws are presented as a plain dated list, letting the secularization program speak for itself, and the liberal victory closes the arc without triumphal language.",
+      "source": {
+        "title": "Historia de México II (Telebachillerato Comunitario, SEP) — Describes las ideologías que formaron a México como estado-nación / Defines las dificultades internas y externas para consolidar a México como país (pp. 39-69)",
+        "publisher": "SEP",
+        "year": 2021,
+        "grade": "Telebachillerato",
+        "url": "https://libros.conaliteg.gob.mx/TB4HA.htm",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "mx-french-intervention",
+      "country": "MX",
+      "subject": "national-history",
+      "title": {
+        "en": "French Intervention and the Second Mexican Empire",
+        "local": "Intervención Francesa y Segundo Imperio Mexicano"
+      },
+      "date": {
+        "start": 1862,
+        "end": 1867,
+        "precision": "year",
+        "display": "1862–1867"
+      },
+      "location": [
+        "Mexico (Puebla, Mexico City, Querétaro)"
+      ],
+      "actors": [
+        "Ignacio Zaragoza",
+        "Benito Juárez",
+        "Napoleon III",
+        "Maximilian of Habsburg"
+      ],
+      "summary_as_taught": "When England and Spain saw that Napoleon III meant to keep Mexico for his empire, they withdrew, and France invaded alone — only to be defeated by General Ignacio Zaragoza at Puebla on May 5, 1862. A year later thirty thousand French soldiers took Puebla despite the heroic resistance of General González Ortega and entered the capital, where monarchists welcomed them; with conservative support, an Assembly of Notables offered the crown to Maximilian of Habsburg. Juárez never surrendered, moving his republican government from San Luis Potosí to Saltillo to Paso del Norte. Maximilian's own liberal reforms alienated his conservative patrons, and when US pressure and a looming war with Prussia made Napoleon III withdraw his troops, the republicans defeated the empire in 1867: Maximilian was captured and shot alongside Miramón and Mejía.",
+      "quote": {
+        "text": "El ejército francés, dirigido por el conde Lorencez, invadió el país y fue derrotado por el general Ignacio Zaragoza el 5 de mayo de 1862 en Puebla.",
+        "translation_en": "The French army, led by Count Lorencez, invaded the country and was defeated by General Ignacio Zaragoza on May 5, 1862 in Puebla.",
+        "locator": "p. 56"
+      },
+      "themes": [
+        "liberation",
+        "heroism"
+      ],
+      "emphasis": 4,
+      "framing_notes": "The Cinco de Mayo victory at Puebla is the heroic beat, but the chapter is equally interested in who invited the empire in: conservatives and monarchists collaborate at every step, so the republican triumph doubles as a victory over the internal rival. The block's recurring Krauze epigraph calls this generation's fight 'the second Independence.' Maximilian's execution is stated without ceremony, as the closing line of foreign intervention.",
+      "source": {
+        "title": "Historia de México II (Telebachillerato Comunitario, SEP) — Describes las ideologías que formaron a México como estado-nación / Defines las dificultades internas y externas para consolidar a México como país (pp. 39-69)",
+        "publisher": "SEP",
+        "year": 2021,
+        "grade": "Telebachillerato",
+        "url": "https://libros.conaliteg.gob.mx/TB4HA.htm",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "mx-juarez-consolidation",
+      "country": "MX",
+      "subject": "national-history",
+      "title": {
+        "en": "Consolidation of the Federal Republic under Benito Juárez",
+        "local": "Consolidación de la República Federal bajo Benito Juárez"
+      },
+      "date": {
+        "start": 1867,
+        "end": 1872,
+        "precision": "year",
+        "display": "1867–1872"
+      },
+      "location": [
+        "Mexico City, Mexico"
+      ],
+      "actors": [
+        "Benito Juárez"
+      ],
+      "summary_as_taught": "Entering Mexico City in July 1867, Juárez marked the final triumph of the liberal republic and won election overwhelmingly over Porfirio Díaz. He reordered the administration and public finances, tripled the number of elementary schools, and — governing a Catholic country — treated Church authorities with tolerance while favoring a national church and, when that failed, the introduction of Protestantism. But peace eluded him: standing again in 1871 after nearly fifteen years in power, he won what the book, citing Enrique Krauze, calls the murkiest of his victories, and Porfirio Díaz rose against him with the Plan de la Noria. Juárez died in office on July 18, 1872, with the revolt still unresolved.",
+      "quote": {
+        "text": "Juárez marcó el triunfo final de la república liberal al entrar en la ciudad de México en julio de 1867. Convocó a elecciones y ganó contundentemente contra su único contendiente: Porfirio Díaz.",
+        "translation_en": "Juárez marked the final triumph of the liberal republic by entering Mexico City in July 1867. He called elections and won overwhelmingly against his only opponent: Porfirio Díaz.",
+        "locator": "p. 39"
+      },
+      "themes": [
+        "unification",
+        "reform",
+        "critical-eye"
+      ],
+      "emphasis": 4,
+      "framing_notes": "Juárez is the block's destination — the introduction credits him with consolidating the modern Mexican State — yet the chapter deliberately gives the last word to historian Enrique Krauze, who describes him governing 'without the Constitution' under permanent emergency powers and manipulating the 1871 election. The founding hero and his critique are taught side by side, an explicit invitation to judge the powerful.",
+      "source": {
+        "title": "Historia de México II (Telebachillerato Comunitario, SEP) — Describes las ideologías que formaron a México como estado-nación / Defines las dificultades internas y externas para consolidar a México como país (pp. 39-69)",
+        "publisher": "SEP",
+        "year": 2021,
+        "grade": "Telebachillerato",
+        "url": "https://libros.conaliteg.gob.mx/TB4HA.htm",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    }
+  ]
 }

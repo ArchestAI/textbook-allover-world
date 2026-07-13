@@ -1,0 +1,256 @@
+{
+ "_note": "Tier-3 audit: verified against source pp. 95-110. Quotes verbatim as drafted; fixed date.precision on the Edwards sermon (exact date given, was tagged 'year'). Themes left as drafted (Franklin/knowledge-quest) — no forced tags added to the Stono Rebellion, NY Conspiracy Trials, Byrd diary, or Great Awakening events, since the chapter's own framing there is documentary/ambivalent rather than attaching a shared-spirit narrative.",
+ "events": [
+  {
+   "id": "us-stono-rebellion",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "The Stono Rebellion (1739)",
+    "local": "The Stono Rebellion (1739)"
+   },
+   "date": {
+    "start": 1739,
+    "precision": "month",
+    "display": "September 1739"
+   },
+   "location": [
+    "South Carolina"
+   ],
+   "actors": [
+    "Jemmy",
+    "enslaved Africans",
+    "White colonists",
+    "militia"
+   ],
+   "summary_as_taught": "The textbook presents the Stono Rebellion as a notable uprising led by a literate Angolan named Jemmy, who led a large group of captive Africans in an armed insurrection against White colonists. The militia suppressed the rebellion after a battle, and the remaining rebels were executed or sold. In response, South Carolina passed the Negro Act of 1740, imposing new limits on enslaved people's behavior.",
+   "quote": {
+    "text": "A literate Angolan named Jemmy led a large group of captive Africans in an armed insurrection against White colonists.",
+    "translation_en": "",
+    "locator": "p. 96"
+   },
+   "themes": [],
+   "emphasis": 4,
+   "framing_notes": "The textbook presents the Stono Rebellion as an example of enslaved resistance but focuses on the harsh response and the resulting slave code. It does not glorify the rebellion nor condemn it; it highlights the fear and violence.",
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 95-110)",
+    "publisher": "OpenStax",
+    "year": 2019,
+    "grade": "College/AP",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-new-york-conspiracy-trials-1741",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "The New York Conspiracy Trials of 1741",
+    "local": "The New York Conspiracy Trials of 1741"
+   },
+   "date": {
+    "start": 1741,
+    "precision": "year",
+    "display": "1741"
+   },
+   "location": [
+    "New York City"
+   ],
+   "actors": [
+    "enslaved New Yorkers",
+    "White residents",
+    "British authorities"
+   ],
+   "summary_as_taught": "The textbook describes how a series of fires in New York City in 1741 led to rumors of a massive slave revolt, resulting in the arrest of nearly two hundred enslaved people. After quick trials, seventeen people were executed, including thirteen Black men burned at the stake, and seventy were sold to the West Indies. The textbook notes that little evidence existed for the conspiracy and illustrates the racial divide and panic among White people.",
+   "quote": {
+    "text": "Little evidence exists to prove that an elaborate conspiracy, like the one White New Yorkers imagined, actually existed.",
+    "translation_en": "",
+    "locator": "p. 97"
+   },
+   "themes": [],
+   "emphasis": 3,
+   "framing_notes": "The textbook emphasizes the racial hysteria and the violence inflicted on the enslaved, questioning the legitimacy of the conspiracy claims.",
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 95-110)",
+    "publisher": "OpenStax",
+    "year": 2019,
+    "grade": "College/AP",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-consumer-revolution-gentry",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "The Consumer Revolution and the Colonial Gentry",
+    "local": "The Consumer Revolution and the Colonial Gentry"
+   },
+   "date": {
+    "start": 1700,
+    "end": 1750,
+    "precision": "era",
+    "display": "Early 18th century"
+   },
+   "location": [
+    "British American colonies, especially Virginia"
+   ],
+   "actors": [
+    "William Byrd II",
+    "colonial gentry",
+    "consumers"
+   ],
+   "summary_as_taught": "The textbook describes how the consumer revolution linked the colonies to Great Britain through increased availability of goods. The colonial gentry modeled themselves on the English aristocracy, building mansions and purchasing goods to display status. The diary of William Byrd II provides a glimpse into the life of a wealthy planter and enslaver, including his daily routines and his treatment of enslaved people.",
+   "quote": {
+    "text": "About 7 o’clock the negro boy [or Betty] that ran away was brought home. My wife against my will caused little Jenny to be burned with a hot iron, for which I quarreled with her.",
+    "translation_en": "",
+    "locator": "p. 99"
+   },
+   "themes": [],
+   "emphasis": 3,
+   "framing_notes": "The textbook uses the diary to show the casual brutality of slavery alongside the refinement of the gentry, highlighting the contradiction.",
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 95-110)",
+    "publisher": "OpenStax",
+    "year": 2019,
+    "grade": "College/AP",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-great-awakening-edwards",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "Jonathan Edwards and the First Great Awakening",
+    "local": "Jonathan Edwards and the First Great Awakening"
+   },
+   "date": {
+    "start": 1741,
+    "precision": "day",
+    "display": "July 8, 1741 (sermon)"
+   },
+   "location": [
+    "Northampton, Massachusetts",
+    "Connecticut River Valley"
+   ],
+   "actors": [
+    "Jonathan Edwards",
+    "George Whitefield",
+    "New Lights",
+    "Old Lights"
+   ],
+   "summary_as_taught": "The textbook presents the Great Awakening as an outburst of Protestant revivalism that rejected sterile worship for emotional religiosity. Jonathan Edwards' famous sermon 'Sinners in the Hands of an Angry God' used vivid depictions of hell to enliven religious practice. The revival spread along the Connecticut River Valley.",
+   "quote": {
+    "text": "The wrath of God burns against them [sinners], their damnation don’t slumber, the pit is prepared, the fire is made ready, the furnace is now hot, ready to receive them, the flames do now rage and glow.",
+    "translation_en": "",
+    "locator": "p. 101"
+   },
+   "themes": [],
+   "emphasis": 4,
+   "framing_notes": "The textbook presents the Great Awakening as a cultural movement that strengthened connections to Britain and caused splits between New Lights and Old Lights. It highlights both the emotional fervor and the excesses.",
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 95-110)",
+    "publisher": "OpenStax",
+    "year": 2019,
+    "grade": "College/AP",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-franklin-enlightenment",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "Benjamin Franklin and the Enlightenment in America",
+    "local": "Benjamin Franklin and the Enlightenment in America"
+   },
+   "date": {
+    "start": 1706,
+    "end": 1750,
+    "precision": "era",
+    "display": "1706–1750s"
+   },
+   "location": [
+    "Philadelphia, Pennsylvania"
+   ],
+   "actors": [
+    "Benjamin Franklin"
+   ],
+   "summary_as_taught": "The textbook presents Franklin as the embodiment of the Enlightenment in British America. A deist and Freemason, he founded institutions such as the Library Company of Philadelphia, the American Philosophical Society, the University of Pennsylvania, and Pennsylvania Hospital. His scientific experiments on electricity and invention of the lightning rod exemplified Enlightenment principles. His autobiography laid the foundation for the American Dream.",
+   "quote": {
+    "text": "Early to bed, early to rise, makes a man healthy, wealthy, and wise.",
+    "translation_en": "",
+    "locator": "p. 103"
+   },
+   "themes": [
+    "knowledge-quest"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The textbook portrays Franklin as a model of self-improvement and Enlightenment ideals, emphasizing his contributions to science, education, and civic life.",
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 95-110)",
+    "publisher": "OpenStax",
+    "year": 2019,
+    "grade": "College/AP",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-french-and-indian-war-victory",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "The French and Indian War (Seven Years' War) and British Mastery",
+    "local": "The French and Indian War (Seven Years' War) and British Mastery"
+   },
+   "date": {
+    "start": 1754,
+    "end": 1763,
+    "precision": "year",
+    "display": "1754–1763"
+   },
+   "location": [
+    "North America",
+    "especially Pennsylvania",
+    "Quebec",
+    "Montreal"
+   ],
+   "actors": [
+    "George Washington",
+    "William Pitt",
+    "General Edward Braddock",
+    "British and French forces",
+    "Native allies"
+   ],
+   "summary_as_taught": "The textbook describes the French and Indian War as the decisive contest between Britain and France in America. It began with George Washington's attack on French soldiers in 1754. After early British defeats, William Pitt's leadership turned the tide. The British took Quebec in 1759 and Montreal in 1760. The Treaty of Paris (1763) ended New France and gave Britain mastery over North America. Colonists celebrated their identity as British subjects, but the war debt led to later tensions.",
+   "quote": {
+    "text": "British colonists joyously celebrated, singing the refrain of “Rule, Britannia! / Britannia, rule the waves! / Britons never, never, never shall be slaves!”",
+    "translation_en": "",
+    "locator": "p. 110"
+   },
+   "themes": [],
+   "emphasis": 5,
+   "framing_notes": "The textbook presents the war as a triumph that strengthened colonial ties to Britain, but also sowed seeds of future conflict due to war debt. It is the climax of the chapter, emphasizing the global reach of the British Empire.",
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 95-110)",
+    "publisher": "OpenStax",
+    "year": 2019,
+    "grade": "College/AP",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  }
+ ]
+}

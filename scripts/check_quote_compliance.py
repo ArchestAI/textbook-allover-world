@@ -39,7 +39,7 @@ ABBREVS = re.compile(
     r"\b(?:St|Mr|Mrs|Dr|Prof|Hz|ca|cf|e\.g|i\.e|etc|vs|vb|bkz|σ|σσ|pp?)\.|"
     r"\b(?:a|d)\.\s?C\.|"                      # Spanish a.C./d.C. eras
     r"\b[A-Za-z]\.(?=\s+\S|[\d٠-٩۰-۹])|"       # single-letter initials/abbrevs: Harry S. Truman, r.1451, b. Ubey
-    r"\b(?:XC|XL|L?X{0,3})(?:IX|IV|V?I{0,3})\.(?=\s*[A-ZÇĞİÖŞÜ])|"  # Turkish ordinal rulers: II. Mehmed
+    r"\b(?=[IVXLC])(?:XC|XL|L?X{0,3})(?:IX|IV|V?I{0,3})\.(?=\s*[A-ZÇĞİÖŞÜ])|"  # Turkish ordinal rulers: II. Mehmed (lookahead keeps the numeral non-empty, else a bare period before any capital is eaten)
     r"(?:^|\s)[‎‏]?[\d٠-٩۰-۹]{1,2}[‎‏]?\.(?=\s)"  # numbered-list markers: 1. / ٢. / ۳.
 )
 # closing quotes/brackets that may trail the final terminator (」』«»”’）…)

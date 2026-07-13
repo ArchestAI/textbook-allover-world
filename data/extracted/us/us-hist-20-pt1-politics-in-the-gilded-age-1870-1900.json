@@ -1,0 +1,371 @@
+{
+ "_note": "Tier-3 audit repaired 2 quote-verbatim failures (Compromise of 1877's 'The Great Betrayal'/'stand-off' and the Wizard of Oz's 'American fairy tale' — in both cases the source's nested curly-double-quotes were rendered as straight single quotes by the drafter, the same glyph-substitution bug seen across this whole Gilded Age cluster: five separate quote failures across four units, all nested-quotation-mark substitutions, never a paraphrase). Semantic audit also removed a mismatched resource-sovereignty tag (that spirit is reserved for reclaiming a resource from FOREIGN hands — Mexico's oil, Iran's oil, Egypt's canal — not a domestic gold-vs-silver policy fight) and a mismatched sacrifice tag on the Garfield assassination (he did not choose to die for a cause; the closer spirit is that reform followed from his death, not that his death was an honored sacrifice). Verified against source; promoted.",
+ "attempts": [
+  {
+   "round": 0,
+   "usage": {
+    "prompt_tokens": 13682,
+    "completion_tokens": 2857,
+    "total_tokens": 16539,
+    "prompt_tokens_details": {
+     "cached_tokens": 5504
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 538
+    },
+    "prompt_cache_hit_tokens": 5504,
+    "prompt_cache_miss_tokens": 8178
+   },
+   "secs": 21.0,
+   "problems": [
+    "us-compromise-1877: quote.text is NOT verbatim in the source — copy it exactly or drop the quote",
+    "us-garfield-assassination-pendleton: quote.text is NOT verbatim in the source — copy it exactly or drop the quote"
+   ]
+  },
+  {
+   "round": 1,
+   "usage": {
+    "prompt_tokens": 13750,
+    "completion_tokens": 5169,
+    "total_tokens": 18919,
+    "prompt_tokens_details": {
+     "cached_tokens": 13568
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 2781
+    },
+    "prompt_cache_hit_tokens": 13568,
+    "prompt_cache_miss_tokens": 182
+   },
+   "secs": 58.4,
+   "problems": [
+    "us-garfield-assassination-pendleton: quote.text is NOT verbatim in the source — copy it exactly or drop the quote"
+   ]
+  },
+  {
+   "round": 2,
+   "usage": {
+    "prompt_tokens": 13724,
+    "completion_tokens": 2956,
+    "total_tokens": 16680,
+    "prompt_tokens_details": {
+     "cached_tokens": 13568
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 401
+    },
+    "prompt_cache_hit_tokens": 13568,
+    "prompt_cache_miss_tokens": 156
+   },
+   "secs": 24.5,
+   "problems": [
+    "us-election-1876-compromise-1877: quote.text is NOT verbatim in the source — copy it exactly or drop the quote"
+   ]
+  },
+  {
+   "round": 3,
+   "usage": {
+    "prompt_tokens": 13724,
+    "completion_tokens": 6519,
+    "total_tokens": 20243,
+    "prompt_tokens_details": {
+     "cached_tokens": 13568
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 4047
+    },
+    "prompt_cache_hit_tokens": 13568,
+    "prompt_cache_miss_tokens": 156
+   },
+   "secs": 56.3,
+   "problems": [
+    "us-pendleton-act: quote.text is NOT verbatim in the source — copy it exactly or drop the quote"
+   ]
+  },
+  {
+   "round": 4,
+   "usage": {
+    "prompt_tokens": 13719,
+    "completion_tokens": 7083,
+    "total_tokens": 20802,
+    "prompt_tokens_details": {
+     "cached_tokens": 13568
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 4460
+    },
+    "prompt_cache_hit_tokens": 13568,
+    "prompt_cache_miss_tokens": 151
+   },
+   "secs": 52.0,
+   "problems": [
+    "us-compromise-1877: quote.text is NOT verbatim in the source — copy it exactly or drop the quote",
+    "us-wizard-oz-allegory: quote.text is NOT verbatim in the source — copy it exactly or drop the quote"
+   ]
+  }
+ ],
+ "events": [
+  {
+   "id": "us-compromise-1877",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "The Compromise of 1877: End of Reconstruction",
+    "local": "The Compromise of 1877: End of Reconstruction"
+   },
+   "date": {
+    "start": 1877,
+    "precision": "year",
+    "display": "1877"
+   },
+   "location": [
+    "United States (South: Florida, Louisiana, South Carolina)",
+    "Washington D.C."
+   ],
+   "actors": [
+    "Rutherford B. Hayes",
+    "Samuel J. Tilden",
+    "Southern Democrats",
+    "Roscoe Conkling"
+   ],
+   "summary_as_taught": "The disputed 1876 election led to a backroom deal: Republican Hayes got the presidency in exchange for withdrawing federal troops from the South, ending Reconstruction. African Americans called it 'The Great Betrayal,' and the compromise exposed the willingness of both parties to avoid a stand-off.",
+   "quote": {
+    "text": "Although unpopular among the voting electorate, especially among African Americans who referred to it as \"The Great Betrayal,\" the compromise exposed the willingness of the two major political parties to avoid a \"stand-off\" via a southern Democrat filibuster, which would have greatly prolonged the final decision regarding the election.",
+    "translation_en": "",
+    "locator": "p. 534"
+   },
+   "themes": [
+    "defeat-reckoning"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The textbook emphasizes the deal as a compromise that ended Reconstruction and allowed Southern 'home rule', but also notes the betrayal felt by African Americans. It stresses the willingness of parties to avoid stand-off, highlighting the lack of public outrage due to low expectations of government.",
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 529-542)",
+    "publisher": "OpenStax",
+    "year": 2019,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-garfield-assassination",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "The Assassination of President James Garfield",
+    "local": "The Assassination of President James Garfield"
+   },
+   "date": {
+    "start": 1881,
+    "precision": "day",
+    "display": "July 2, 1881"
+   },
+   "location": [
+    "Washington, D.C."
+   ],
+   "actors": [
+    "James A. Garfield",
+    "Charles Guiteau",
+    "Chester A. Arthur"
+   ],
+   "summary_as_taught": "Just months into his presidency, Garfield was shot by Charles Guiteau, a disappointed office-seeker. The assassination, blamed on the spoils system, spurred demands for civil service reform. Guiteau famously said, 'The doctors killed Garfield, I just shot him,' highlighting the medical malpractice that actually caused death.",
+   "quote": {
+    "text": "The doctors killed Garfield, I just shot him.",
+    "translation_en": "",
+    "locator": "p. 538"
+   },
+   "themes": [
+    "reform"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The textbook highlights the irony that the spoils system created the assassin, and that the assassination led to the Pendleton Act. It includes Guiteau's deluded belief and the fact that medical treatment, not the bullet, killed Garfield. Garfield did not choose to die for a cause, so 'sacrifice' (honored, chosen death) does not fit; the spirit here is that his death became the occasion for institutional reform.",
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 529-542)",
+    "publisher": "OpenStax",
+    "year": 2019,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-pendleton-act",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "Pendleton Civil Service Act (1883)",
+    "local": "Pendleton Civil Service Act (1883)"
+   },
+   "date": {
+    "start": 1883,
+    "precision": "year",
+    "display": "1883"
+   },
+   "location": [
+    "Washington, D.C."
+   ],
+   "actors": [
+    "Chester A. Arthur",
+    "Reformers"
+   ],
+   "summary_as_taught": "In response to Garfield's assassination, President Arthur signed the Pendleton Act, creating the Civil Service Commission and establishing competitive exams for about 10% of federal jobs. This was the first significant antipatronage legislation, and future presidents could enlarge the list but never shrink it.",
+   "quote": {
+    "text": "This law created the Civil Service Commission, which listed all government patronage jobs and then set aside approximately 10 percent of the list as appointments to be determined through a competitive civil service examination process.",
+    "translation_en": "",
+    "locator": "p. 539"
+   },
+   "themes": [
+    "reform",
+    "state-building"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The textbook notes that Arthur, a former Stalwart, surprisingly championed this reform. The law's provision that the list could only be expanded ensured its longevity.",
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 529-542)",
+    "publisher": "OpenStax",
+    "year": 2019,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-wizard-oz-allegory",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "L. Frank Baum's The Wizard of Oz as Populist Allegory",
+    "local": "L. Frank Baum's The Wizard of Oz as Populist Allegory"
+   },
+   "date": {
+    "start": 1900,
+    "precision": "year",
+    "display": "1900"
+   },
+   "location": [
+    "South Dakota",
+    "Kansas"
+   ],
+   "actors": [
+    "L. Frank Baum",
+    "Populist farmers"
+   ],
+   "summary_as_taught": "The chapter opens by suggesting that Baum's tale may be an allegory for the plight of farmers and the Populist movement. Dorothy's search for help mirrors farmers looking to Washington, which proved 'meek rather than magical.'",
+   "quote": {
+    "text": "Whether he intended the story to act as an allegory for the plight of farmers and workers in late nineteenth-century America, or whether he simply wanted to write an \"American fairy tale\" set in the heartland, Populists looked for answers much like Dorothy did.",
+    "translation_en": "",
+    "locator": "p. 529"
+   },
+   "themes": [
+    "common-life",
+    "word-power"
+   ],
+   "themes_proposed": [
+    "folklore-as-politics"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The textbook uses this cultural reference to introduce the populist movement, but notes the debate over intent. It sets a thematic stage for the chapter. This is a story doing double duty as national folklore and political allegory — closer to word-power (the story as national soul) than to justice-cry, since Oz itself is not a protest but a coded reflection of farmers' hopes and disappointments.",
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 529-542)",
+    "publisher": "OpenStax",
+    "year": 2019,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-gold-silver-debate",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "The Gold Standard vs Bimetallism Debate",
+    "local": "The Gold Standard vs Bimetallism Debate"
+   },
+   "date": {
+    "start": 1873,
+    "end": 1896,
+    "precision": "era",
+    "display": "1873–1896"
+   },
+   "location": [
+    "United States"
+   ],
+   "actors": [
+    "Farmers",
+    "Businessmen",
+    "Grover Cleveland"
+   ],
+   "summary_as_taught": "The chapter highlights the monetary policy debate as the most relevant issue for working-class Americans and farmers. The government's commitment to the gold standard after demonetizing silver in 1873 benefited big business but pushed farmers into deeper debt, leading to widespread demands for bimetallism.",
+   "quote": {
+    "text": "Although political corruption, the spoils system, and the question of tariff rates were popular discussions of the day, none were more relevant to working-class Americans and farmers than the issue of the nation's monetary policy and the ongoing debate of gold versus silver (Figure 20.11).",
+    "translation_en": "",
+    "locator": "p. 541"
+   },
+   "themes": [
+    "common-life"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The textbook presents the gold standard as a policy that helped business and hurt farmers, and notes the ineffectiveness of the Sherman Silver Purchase Act in alleviating debt. 'resource-sovereignty' does not fit: that spirit is reclaiming a resource from FOREIGN hands (Mexico's oil, Iran's oil, Egypt's canal), while this is a purely domestic monetary-policy fight between American farmers and American finance.",
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 529-542)",
+    "publisher": "OpenStax",
+    "year": 2019,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-populist-movement-rise",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "The Rise of the Populist Movement",
+    "local": "The Rise of the Populist Movement"
+   },
+   "date": {
+    "start": 1870,
+    "end": 1896,
+    "precision": "era",
+    "display": "1870s–1890s"
+   },
+   "location": [
+    "Midwest and South"
+   ],
+   "actors": [
+    "Farmers",
+    "Workers",
+    "Grassroots reformers"
+   ],
+   "summary_as_taught": "Frustrated by corrupt politics, weak presidents, and economic hardship, farmers and workers organized into a grassroots reform movement that eventually became the Populist Party, calling for federal reforms including monetary expansion and railroad regulation. This movement was later eclipsed by the larger Progressive movement.",
+   "quote": {
+    "text": "Out of the frustration wrought by war and presidential political impotence, as well as an overwhelming pace of industrial change, farmers and workers formed a new grassroots reform movement that, at the end of the century, was eclipsed by an even larger, mostly middle-class, Progressive movement.",
+    "translation_en": "",
+    "locator": "p. 530"
+   },
+   "themes": [
+    "popular-sovereignty",
+    "reform",
+    "common-life"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The textbook presents this movement as a response to weak government and corruption, setting the stage for the Progressive era. It emphasizes the grassroots nature and the shift to middle-class progressivism.",
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 529-542)",
+    "publisher": "OpenStax",
+    "year": 2019,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  }
+ ]
+}

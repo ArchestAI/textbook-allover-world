@@ -1,0 +1,268 @@
+{
+ "_note": "Tier-3 audit: verified against source pp. 111-121. Swapped the repeal event's quote (was 3 sentences/416 chars, over the audit's ≤2-sentence/≤350-char rule though mechanically valid) for a clean single-sentence excerpt on the Declaratory Act's assertion of supremacy — the sharper, more consequential line the chapter itself builds to ('seeds of trouble'). Fixed source.title page range (111-121, matching the chapter header) — draft had 113-121. All other quotes verified verbatim.",
+ "events": [
+  {
+   "id": "us-pontiacs-rebellion-proclamation-1763",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "Pontiac's Rebellion and the Proclamation of 1763",
+    "local": "Pontiac's Rebellion and the Proclamation of 1763"
+   },
+   "date": {
+    "start": 1763,
+    "end": 1766,
+    "precision": "year",
+    "display": "1763–1766"
+   },
+   "location": [
+    "Great Lakes region",
+    "Ohio Valley",
+    "Pennsylvania frontier"
+   ],
+   "actors": [
+    "Pontiac (Ottawa war chief)",
+    "Neolin (Delaware prophet)",
+    "Paxton Boys",
+    "Conestoga tribe",
+    "Jeffrey Amherst"
+   ],
+   "summary_as_taught": "The chapter presents Pontiac's Rebellion as a broad-based Native American coalition against British encroachment after the French and Indian War, marked by horrific violence on both sides. The conflict and the racial hatred it generated prompted the British Proclamation of 1763, which forbade settlement west of the Appalachians, angering colonists. The chapter also describes the Paxton Boys' massacre of peaceful Conestoga and Benjamin Franklin's condemnation.",
+   "quote": {
+    "text": "You will do well to inoculate the Indians by means of blankets, as well as every other method that can serve to extirpate this execrable race.",
+    "translation_en": "",
+    "locator": "p. 114"
+   },
+   "themes": [],
+   "emphasis": 4,
+   "framing_notes": "The chapter frames Pontiac's Rebellion as a race war, emphasizing that both sides saw the other as needing eradication. The Proclamation of 1763 is presented as a British attempt to prevent further conflict but is resented by colonists eager for western lands. The Paxton Boys massacre is included to illustrate frontier brutality and the failure of justice.",
+   "source": {
+    "title": "U.S. History (OpenStax), Chapter 5, pp. 111-121",
+    "publisher": "OpenStax / Rice University",
+    "year": 2019,
+    "grade": "college / AP",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-sugar-act-currency-act-1764",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "Sugar Act and Currency Act of 1764",
+    "local": "Sugar Act and Currency Act of 1764"
+   },
+   "date": {
+    "start": 1764,
+    "precision": "year",
+    "display": "1764"
+   },
+   "location": [
+    "American colonies",
+    "New England"
+   ],
+   "actors": [
+    "George Grenville",
+    "Parliament",
+    "colonial merchants and smugglers"
+   ],
+   "summary_as_taught": "The chapter describes the Sugar Act as lowering duties on molasses but intensifying enforcement, including trials in vice-admiralty courts without juries. The Currency Act prohibited colonies from printing paper money, requiring payment in gold and silver. Colonists saw these as attacks on their rights, particularly trial by jury.",
+   "quote": {
+    "text": "To deprive defendants of a jury, they contended, meant reducing liberty-loving British subjects to political slavery.",
+    "translation_en": "",
+    "locator": "p. 116"
+   },
+   "themes": [
+    "rule-of-law"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The textbook presents these acts as logical imperial reforms to regulate trade and stabilize the economy, but notes that colonists perceived them as infringements on their rights, especially trial by jury. The chapter stresses that these measures, though not as provocative as the Stamp Act, sowed early distrust.",
+   "source": {
+    "title": "U.S. History (OpenStax), Chapter 5, pp. 111-121",
+    "publisher": "OpenStax / Rice University",
+    "year": 2019,
+    "grade": "college / AP",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-stamp-act-1765",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "The Stamp Act and the Quartering Act of 1765",
+    "local": "The Stamp Act and the Quartering Act of 1765"
+   },
+   "date": {
+    "start": 1765,
+    "precision": "year",
+    "display": "1765"
+   },
+   "location": [
+    "American colonies",
+    "Boston",
+    "Virginia"
+   ],
+   "actors": [
+    "George Grenville",
+    "Parliament",
+    "Patrick Henry",
+    "James Otis",
+    "Andrew Oliver",
+    "Thomas Hutchinson"
+   ],
+   "summary_as_taught": "The Stamp Act imposed a direct tax on printed materials, sparking the first major colonial protest. The chapter highlights James Otis's 'Taxation without representation is tyranny' and Patrick Henry's Virginia Resolutions denouncing the act. The Quartering Act required colonists to house and feed British soldiers, adding to tensions.",
+   "quote": {
+    "text": "In the Virginia House of Burgesses, firebrand and slaveholder Patrick Henry introduced the Virginia Stamp Act Resolutions, which denounced the Stamp Act and the British crown in language so strong that some conservative Virginians accused him of treason.",
+    "translation_en": "",
+    "locator": "p. 119"
+   },
+   "themes": [
+    "popular-sovereignty"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter presents the Stamp Act as the trigger for unified colonial protest, emphasizing the constitutional principle of no taxation without representation. It notes the irony that different colonies found common cause. The violent protests against stamp distributors are included without condemnation, as part of the defense of liberty.",
+   "source": {
+    "title": "U.S. History (OpenStax), Chapter 5, pp. 111-121",
+    "publisher": "OpenStax / Rice University",
+    "year": 2019,
+    "grade": "college / AP",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-stamp-act-congress-1765",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "The Stamp Act Congress and Declaration of Rights and Grievances",
+    "local": "The Stamp Act Congress and Declaration of Rights and Grievances"
+   },
+   "date": {
+    "start": 1765,
+    "precision": "year",
+    "display": "1765"
+   },
+   "location": [
+    "New York City"
+   ],
+   "actors": [
+    "representatives from nine colonies",
+    "declaration authors"
+   ],
+   "summary_as_taught": "The chapter describes the first intercolonial political gathering, the Stamp Act Congress, where delegates from nine colonies met and drafted a Declaration of Rights and Grievances, asserting that taxation without representation and trials without juries were unconstitutional. This marked a unified colonial political front.",
+   "quote": {
+    "text": "They drafted a rebuttal to the Stamp Act, making clear that they desired only to protect their liberty as loyal subjects of the Crown.",
+    "translation_en": "",
+    "locator": "p. 119"
+   },
+   "themes": [
+    "rule-of-law"
+   ],
+   "emphasis": 4,
+   "framing_notes": "This event is framed as a milestone of colonial unity and a constitutional argument. The textbook notes that the congress represented only the political elite (White, landowning men) and that their goal was to protect their liberty within the British Empire, not to seek independence.",
+   "source": {
+    "title": "U.S. History (OpenStax), Chapter 5, pp. 111-121",
+    "publisher": "OpenStax / Rice University",
+    "year": 2019,
+    "grade": "college / AP",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-sons-daughters-liberty-1765-1766",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "Sons and Daughters of Liberty: Popular Protest and Boycotts",
+    "local": "Sons and Daughters of Liberty: Popular Protest and Boycotts"
+   },
+   "date": {
+    "start": 1765,
+    "end": 1766,
+    "precision": "year",
+    "display": "1765–1766"
+   },
+   "location": [
+    "Boston",
+    "across colonies"
+   ],
+   "actors": [
+    "Sons of Liberty (artisans, shopkeepers)",
+    "Daughters of Liberty (women)",
+    "Andrew Oliver",
+    "Thomas Hutchinson"
+   ],
+   "summary_as_taught": "The chapter describes the violent protests of the Sons of Liberty, who targeted stamp distributors, and the non-importation movement led by the Daughters of Liberty, who boycotted British goods and produced homespun cloth. These groups, though different in methods and class, cooperated to resist the Stamp Act.",
+   "quote": {
+    "text": "18 Daughters of Liberty, young ladies of good reputation, assembled at the house of Doctor Ephraim Bowen, in this town. . . . There they exhibited a fine example of industry, by spinning from sunrise until dark, and displayed a spirit for saving their sinking country rarely to be found among persons of more age and experience.",
+    "translation_en": "",
+    "locator": "p. 120"
+   },
+   "themes": [
+    "women-rising"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter presents these popular protests as a crucial part of the resistance, emphasizing the cross-class and cross-gender nature of the movement. It notes that the elites (like John Adams) supported the goals even if they condemned the violence. The Daughters of Liberty are given significant credit for broadening the protest.",
+   "source": {
+    "title": "U.S. History (OpenStax), Chapter 5, pp. 111-121",
+    "publisher": "OpenStax / Rice University",
+    "year": 2019,
+    "grade": "college / AP",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-stamp-act-repeal-declaratory-act-1766",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "Repeal of the Stamp Act and the Declaratory Act",
+    "local": "Repeal of the Stamp Act and the Declaratory Act"
+   },
+   "date": {
+    "start": 1766,
+    "precision": "year",
+    "display": "1766"
+   },
+   "location": [
+    "London",
+    "American colonies"
+   ],
+   "actors": [
+    "Lord Rockingham",
+    "George III",
+    "Parliament",
+    "John Hancock"
+   ],
+   "summary_as_taught": "The chapter describes how British merchants pressured for repeal due to colonial boycotts, leading to the repeal of the Stamp Act in March 1766. However, Parliament simultaneously passed the Declaratory Act, asserting its supreme authority over the colonies, which set the stage for future conflicts.",
+   "quote": {
+    "text": "This stated in no uncertain terms that Parliament’s power was supreme and that any laws the colonies may have passed to govern and tax themselves were null and void if they ran counter to parliamentary law.",
+    "translation_en": "",
+    "locator": "p. 121"
+   },
+   "themes": [],
+   "emphasis": 3,
+   "framing_notes": "The chapter frames the repeal as a short-term colonial victory but notes that the Declaratory Act maintained Parliament's supremacy, which would later fuel further conflict. The celebration of 'British liberty' is emphasized alongside the ominous fine print.",
+   "source": {
+    "title": "U.S. History (OpenStax), Chapter 5, pp. 111-121",
+    "publisher": "OpenStax / Rice University",
+    "year": 2019,
+    "grade": "college / AP",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  }
+ ]
+}

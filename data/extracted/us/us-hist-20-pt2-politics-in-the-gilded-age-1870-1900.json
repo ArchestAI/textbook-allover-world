@@ -1,0 +1,245 @@
+{
+ "_note": "LLM-DRAFT extraction by deepseek/deepseek-v4-flash; mechanically validated (quotes verbatim, vocab, schema). PENDING semantic audit before status 'verified'.",
+ "extractor": {
+  "provider": "deepseek",
+  "model": "deepseek-v4-flash",
+  "attempts": [
+   {
+    "round": 0,
+    "usage": {
+     "prompt_tokens": 11444,
+     "completion_tokens": 5517,
+     "total_tokens": 16961,
+     "prompt_tokens_details": {
+      "cached_tokens": 5504
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 3254
+     },
+     "prompt_cache_hit_tokens": 5504,
+     "prompt_cache_miss_tokens": 5940
+    },
+    "secs": 41.2,
+    "problems": []
+   }
+  ]
+ },
+ "events": [
+  {
+   "id": "us-farmers-alliance",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "Farmers' Alliance and the Subtreasury Plan",
+    "local": "Farmers' Alliance and the Subtreasury Plan"
+   },
+   "date": {
+    "start": 1886,
+    "end": 1890,
+    "precision": "year",
+    "display": "1886–1890"
+   },
+   "location": [
+    "Texas, Oklahoma, and across the South and Northwest"
+   ],
+   "actors": [
+    "Dr. Charles Macune",
+    "Tom Watson",
+    "Mary Elizabeth Lease"
+   ],
+   "summary_as_taught": "Facing overproduction, high tariffs, and deflation, farmers organized the Farmers' Alliance in the mid-1880s. The Alliance proposed a subtreasury plan where the government would store crops and lend farmers money, allowing them to wait for higher prices. The movement included African American and white farmers and gave women prominent roles. Mary Elizabeth Lease famously urged farmers to 'raise less corn and more hell!'",
+   "quote": {
+    "text": "raise less corn and more hell!",
+    "translation_en": "",
+    "locator": "p. 546"
+   },
+   "themes": [
+    "reform",
+    "justice-cry",
+    "women-rising"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The textbook emphasizes the creative subtreasury plan as a key solution ignored by the federal government, and highlights the interracial and gender-inclusive nature of the Alliance, naming Mary Elizabeth Lease as a prominent spokeswoman quoted directly.",
+   "source": {
+    "title": "U.S. History (OpenStax) (Chapter 20, pp. 543–556)",
+    "publisher": "OpenStax / Rice University",
+    "year": 2024,
+    "grade": "College / High School",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-populist-party-omaha",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "Populist Party and the Omaha Platform",
+    "local": "Populist Party and the Omaha Platform"
+   },
+   "date": {
+    "start": 1891,
+    "end": 1892,
+    "precision": "year",
+    "display": "1891–1892"
+   },
+   "location": [
+    "Omaha, Nebraska"
+   ],
+   "actors": [
+    "Ignatius Donnelly",
+    "James B. Weaver"
+   ],
+   "summary_as_taught": "In 1891, the Farmers' Alliance formed the Populist Party. At their 1892 Omaha convention, they adopted the Omaha Platform, which condemned railroad owners, bankers, and big businessmen as a conspiracy, and called for government control of railroads, a federal income tax, direct election of senators, and the subtreasury plan. James B. Weaver ran for president and polled over a million votes.",
+   "quote": {
+    "text": "The platform statement vilified railroad owners, bankers, and big businessmen as all being part of a widespread conspiracy to control farmers.",
+    "translation_en": "",
+    "locator": "p. 548"
+   },
+   "themes": [
+    "reform",
+    "popular-sovereignty"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The chapter presents the Populist Party as a logical outgrowth of farmer frustration but notes its eventual decline due to aligning with Democrats. The Omaha Platform's demands (direct election of senators, government control of railroads, a federal income tax) are about returning power to ordinary voters, closer to popular-sovereignty than to the personal-cost framing of justice-cry.",
+   "source": {
+    "title": "U.S. History (OpenStax) (Chapter 20, pp. 543–556)",
+    "publisher": "OpenStax / Rice University",
+    "year": 2024,
+    "grade": "College / High School",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-depression-1893-coxey",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "Depression of 1893 and Coxey's Army",
+    "local": "Depression of 1893 and Coxey's Army"
+   },
+   "date": {
+    "start": 1893,
+    "end": 1894,
+    "precision": "year",
+    "display": "1893–1894"
+   },
+   "location": [
+    "Ohio to Washington, DC"
+   ],
+   "actors": [
+    "Jacob Coxey"
+   ],
+   "summary_as_taught": "The Depression of 1893 was the worst economic depression in American history to that point, with unemployment reaching 19% nationally and over 43% in Michigan. In 1894, Jacob Coxey led a march of unemployed workers from Ohio to Washington, DC, to demand federal public works programs. The government ignored their plea, and Coxey was arrested for trespassing on Capitol grass.",
+   "quote": {
+    "text": "From the original one hundred protesters, the march grew five hundred strong as others joined along the route to the nation’s capital.",
+    "translation_en": "",
+    "locator": "p. 550"
+   },
+   "themes": [
+    "endurance",
+    "justice-cry"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter uses Coxey's Army to illustrate the government's failure to address the depression, and suggests it influenced L. Frank Baum's Wizard of Oz allegory.",
+   "source": {
+    "title": "U.S. History (OpenStax) (Chapter 20, pp. 543–556)",
+    "publisher": "OpenStax / Rice University",
+    "year": 2024,
+    "grade": "College / High School",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-pullman-strike-1894",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "Pullman Strike of 1894",
+    "local": "Pullman Strike of 1894"
+   },
+   "date": {
+    "start": 1894,
+    "precision": "year",
+    "display": "1894"
+   },
+   "location": [
+    "Pullman, Illinois (company town)"
+   ],
+   "actors": [
+    "George Pullman",
+    "Eugene V. Debs",
+    "President Grover Cleveland"
+   ],
+   "summary_as_taught": "In 1894, George Pullman fired workers and cut wages in his company town. Workers struck, and Eugene Debs led the American Railway Union in a boycott of trains with Pullman cars, crippling the nation's rail system. President Cleveland used federal troops and a court injunction to break the strike, citing mail delivery. Debs was jailed, and the union was destroyed.",
+   "quote": {
+    "text": "The American Railway Union was destroyed, leaving workers even less empowered than before, and Debs was in prison, contemplating alternatives to a capitalist-based national economy.",
+    "translation_en": "",
+    "locator": "p. 552"
+   },
+   "themes": [
+    "justice-cry",
+    "power-hunger",
+    "reform"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter presents the strike as a turning point, showing government siding with capital, and Debs turning to socialism.",
+   "source": {
+    "title": "U.S. History (OpenStax) (Chapter 20, pp. 543–556)",
+    "publisher": "OpenStax / Rice University",
+    "year": 2024,
+    "grade": "College / High School",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-election-1896-bryan",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "Election of 1896 and Bryan's 'Cross of Gold' Speech",
+    "local": "Election of 1896 and Bryan's 'Cross of Gold' Speech"
+   },
+   "date": {
+    "start": 1896,
+    "precision": "year",
+    "display": "1896"
+   },
+   "location": [
+    "Chicago (Democratic convention); nationwide campaign"
+   ],
+   "actors": [
+    "William Jennings Bryan",
+    "William McKinley"
+   ],
+   "summary_as_taught": "The 1896 election pitted Republican William McKinley (gold standard) against Democrat William Jennings Bryan (silver standard). Bryan's 'Cross of Gold' speech at the Democratic convention defended silver and working people. The Populist Party endorsed Bryan, hoping for victory. McKinley won with 7.1 million votes to Bryan's 6.5 million in the highest turnout election to date. Bryan's defeat marked the decline of the Populist Party.",
+   "quote": {
+    "text": "You shall not press down upon the brow of labor this crown of thorns; you shall not crucify mankind upon a cross of gold.",
+    "translation_en": "",
+    "locator": "p. 554"
+   },
+   "themes": [
+    "reform",
+    "justice-cry"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter highlights Bryan's speech as a powerful moment but notes the Populists' tactical error in merging with Democrats, leading to their decline. Also mentions later gold discoveries and the Spanish-American War reducing populist urgency.",
+   "source": {
+    "title": "U.S. History (OpenStax) (Chapter 20, pp. 543–556)",
+    "publisher": "OpenStax / Rice University",
+    "year": 2024,
+    "grade": "College / High School",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  }
+ ]
+}

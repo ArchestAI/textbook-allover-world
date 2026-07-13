@@ -1,0 +1,232 @@
+{
+ "_note": "REAL EXTRACTION from U.S. History (OpenStax, Rice University), Ch.10 \"Jacksonian Democracy, 1820-1840\" (secs 10.1-10.5, printed pp. 247-274), drafted by deepseek/deepseek-v4-flash (failed draft; 3 quotes QUOTE-REPAIRed against source), audited 2026-07-13",
+ "events": [
+  {
+   "id": "us-democracy-rise-1824",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "The Rise of Mass Democracy and the Election of 1824",
+    "local": "The Rise of Mass Democracy and the Election of 1824"
+   },
+   "date": {
+    "start": 1824,
+    "end": 1828,
+    "precision": "year",
+    "display": "1824–1828"
+   },
+   "location": [
+    "United States",
+    "Washington D.C."
+   ],
+   "actors": [
+    "John Quincy Adams",
+    "Andrew Jackson",
+    "Henry Clay",
+    "John C. Calhoun",
+    "Martin Van Buren"
+   ],
+   "summary_as_taught": "The decline of the old Federalist deference to pedigree and the elimination of property qualifications for voting fed a new democratic spirit. The crowded election of 1824 — five candidates, none with an electoral majority — was decided in the House of Representatives, where Speaker Henry Clay's support delivered the presidency to John Quincy Adams over Jackson, who had won the popular vote. When Adams then made Clay secretary of state, Jackson's supporters branded it a 'corrupt bargain' and vowed revenge.",
+   "quote": {
+    "text": "Everywhere, Jackson supporters vowed revenge against the anti-majoritarian result of 1824.",
+    "locator": "p. 250"
+   },
+   "themes": [
+    "popular-sovereignty",
+    "reform"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The textbook frames the expansion of suffrage and party politics as a genuine democratic advance for White men, while presenting the 1824 outcome itself as a betrayal of majority rule by political elites — the 'corrupt bargain' language is the book's own. It notes plainly that Black people, women, and Native Americans remained excluded from this democracy.",
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 247-274)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2014,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-nullification-crisis",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "The Nullification Crisis and the Tariff of 1828",
+    "local": "The Nullification Crisis and the Tariff of 1828"
+   },
+   "date": {
+    "start": 1828,
+    "end": 1833,
+    "precision": "year",
+    "display": "1828–1833"
+   },
+   "location": [
+    "South Carolina",
+    "Washington D.C."
+   ],
+   "actors": [
+    "John C. Calhoun",
+    "Andrew Jackson",
+    "Robert Hayne",
+    "Henry Clay"
+   ],
+   "summary_as_taught": "Southern resentment over protective tariffs, especially the 1828 'Tariff of Abominations,' led Vice President Calhoun to argue anonymously that individual states could nullify federal law that harmed a regional minority. As South Carolina moved to nullify the tariffs outright, President Jackson declared 'the union shall be preserved' and backed the Force Bill's threat of federal troops; the Compromise Tariff of 1833 defused the standoff just short of armed conflict, but the underlying sectional divide over slavery and federal power remained.",
+   "quote": {
+    "text": "The union shall be preserved,",
+    "locator": "p. 261"
+   },
+   "themes": [],
+   "emphasis": 4,
+   "framing_notes": "The textbook presents nullification as an aggrieved minority of wealthy slaveholders asserting a right against a democratic majority, tying the tariff dispute directly to southern fears that the federal government might next move against slavery itself. Jackson, a slaveholder himself, is nonetheless cast as the Union's defender in this episode — a tension the chapter leaves for the reader to notice rather than resolving.",
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 247-274)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2014,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-bank-war",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "The Bank War: Jackson's Veto of the Second Bank of the United States",
+    "local": "The Bank War: Jackson's Veto of the Second Bank of the United States"
+   },
+   "date": {
+    "start": 1832,
+    "end": 1836,
+    "precision": "year",
+    "display": "1832–1836"
+   },
+   "location": [
+    "Philadelphia",
+    "Washington D.C."
+   ],
+   "actors": [
+    "Andrew Jackson",
+    "Nicholas Biddle",
+    "Henry Clay",
+    "Thomas Hart Benton",
+    "Martin Van Buren"
+   ],
+   "summary_as_taught": "President Jackson saw the Second Bank of the United States as a tool of the wealthy and an anti-democratic force, and in 1832 vetoed Congress's early bid to re-charter it. Senator Thomas Hart Benton charged that the bank served only 'to make the rich richer, and the poor poorer.' Jackson's removal of federal deposits and his Specie Circular helped trigger the Panic of 1837, but cemented his image as a champion of ordinary Americans against a 'monster bank.'",
+   "quote": {
+    "text": "to make the rich richer, and the poor poorer.",
+    "locator": "p. 258"
+   },
+   "themes": [
+    "popular-sovereignty",
+    "reform"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The textbook frames the Bank War as Jackson skillfully channeling popular resentment of elite financial privilege into a democratic crusade, and presents the veto as a victory for the common man even while noting the economic turmoil — the Panic of 1837 — that followed from the policies that dismantled the bank.",
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 247-274)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2014,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-trail-of-tears",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "Indian Removal and the Trail of Tears",
+    "local": "Indian Removal and the Trail of Tears"
+   },
+   "date": {
+    "start": 1830,
+    "end": 1838,
+    "precision": "year",
+    "display": "1830–1838"
+   },
+   "location": [
+    "Southeastern United States",
+    "Oklahoma",
+    "Georgia",
+    "North Carolina",
+    "Tennessee"
+   ],
+   "actors": [
+    "Andrew Jackson",
+    "Cherokee Nation",
+    "John Marshall",
+    "Samuel Worcester",
+    "Black Hawk"
+   ],
+   "summary_as_taught": "The 1830 Indian Removal Act authorized the forced relocation of the Five Civilized Tribes from the Southeast to land west of the Mississippi. The Cherokee fought removal in the courts, winning recognition of tribal sovereignty in Worcester v. Georgia — a ruling the Supreme Court had no power to enforce. President Jackson pressed forward regardless, and some fifteen thousand Cherokee were marched west on the Trail of Tears, which the textbook says caused as many as four thousand deaths; the Creek, Choctaw, Chickasaw, and Seminole were also compelled to go, and the Sauk's 1832 attempt to reclaim ancestral land ended in the Bad Axe Massacre.",
+   "quote": {
+    "text": "It gives me pleasure to announce to Congress that the benevolent policy of the Government, steadily pursued for nearly thirty years, in relation to the removal of the Native Americans beyond the White settlements is approaching to a happy consummation.",
+    "locator": "p. 262"
+   },
+   "themes": [
+    "uprooted",
+    "justice-cry",
+    "endurance"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The textbook explicitly names Jackson's policy 'ethnic cleansing' and uses the Trail of Tears as its central example of 'the tyranny of the majority' — the chapter's closing thesis about American democracy. It juxtaposes Jackson's own words announcing removal as a 'benevolent policy' against the death toll that followed, and credits the Cherokee's own legal fight (Cherokee Nation v. Georgia, Worcester v. Georgia) as a resistance the Court could recognize but not enforce.",
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 247-274)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2014,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-1840-election",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "The 1840 Presidential Election and the Log Cabin Campaign",
+    "local": "The 1840 Presidential Election and the Log Cabin Campaign"
+   },
+   "date": {
+    "start": 1840,
+    "precision": "year",
+    "display": "1840"
+   },
+   "location": [
+    "United States"
+   ],
+   "actors": [
+    "William Henry Harrison",
+    "John Tyler",
+    "Martin Van Buren",
+    "Whig Party",
+    "Democratic Party"
+   ],
+   "summary_as_taught": "The 1840 election marked the culmination of the democratic revolution the chapter has traced. The Whigs, having mocked William Henry Harrison as a man who would be content in a log cabin with hard cider, turned the insult into a campaign image — a war hero and 'man of the people,' despite his genuinely privileged Virginia background. Mass rallies, songs, and free-flowing 'booze' at Tippecanoe Clubs drove turnout to nearly 80 percent, and Harrison won what the textbook calls 'the first modern election.'",
+   "quote": {
+    "text": "Give him a barrel of hard [alcoholic] cider and settle a pension of two thousand a year on him, and take my word for it, he will sit the remainder of his days in his log cabin.",
+    "locator": "p. 270"
+   },
+   "themes": [
+    "popular-sovereignty"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The textbook presents 1840 as proof that the democratic style Jackson pioneered had become the only way to win — even the wealthier Whigs had to campaign as champions of the common man. It notes, almost wryly, that Harrison's log-cabin image was itself a fabrication, a piece of stagecraft democracy now required.",
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 247-274)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2014,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  }
+ ]
+}

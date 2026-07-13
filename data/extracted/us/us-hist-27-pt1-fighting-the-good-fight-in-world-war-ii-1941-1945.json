@@ -1,0 +1,341 @@
+{
+ "_note": "Tier-3 audit: dual-jurisdiction merge of deepseek (CN-jurisdiction) draft + Haiku (US-jurisdiction) .dual draft, cross-checked against source. Both drafts promoted the following, with best-of-both fields; two events restored from single-source drafts on textbook weight (Atlantic Charter from deepseek; Zoot Suit Riots and Tuskegee Airmen from Haiku); Navajo/Comanche code talkers added by the auditor — a textbook-weighted passage ('MOBILIZING A NATION') neither drafter surfaced. See CONSOLIDATION-LEDGER.md for the full diff.",
+ "events": [
+  {
+   "id": "us-atlantic-charter",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "The Atlantic Charter",
+    "local": ""
+   },
+   "date": {
+    "start": 1941,
+    "precision": "month",
+    "display": "August 1941"
+   },
+   "location": [
+    "off the coast of Newfoundland, Canada"
+   ],
+   "actors": [
+    "Franklin D. Roosevelt",
+    "Winston Churchill"
+   ],
+   "summary_as_taught": "Meeting off Newfoundland in August 1941 — four months before Pearl Harbor — Roosevelt and Churchill drafted the Atlantic Charter, pledging that neither power sought territory from the war, that all peoples had the right of self-determination, and that trade barriers and the use of force to settle disputes should end. The chapter presents it as the moral blueprint for the coming alliance and, later, for Roosevelt's vision of an 'empire-free' postwar world — the document against which Yalta and the United Nations would be measured.",
+   "quote": {
+    "text": "The charter stated that the United States and Britain sought no territory from the conflict. It proclaimed that citizens of all countries should be given the right of self-determination, self-government should be restored in places where it had been eliminated, and trade barriers should be lowered.",
+    "locator": "p. 736"
+   },
+   "themes": [
+    "one-earth"
+   ],
+   "emphasis": 3,
+   "framing_notes": "Presented as a foundational document of Anglo-American idealism — self-determination, no territorial ambition, postwar disarmament — with no mention of how its promises sat against Britain's and France's own colonial empires, a tension the chapter leaves for students to notice on their own.",
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 731-748)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2014,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-pearl-harbor-attack",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "The Attack on Pearl Harbor",
+    "local": ""
+   },
+   "date": {
+    "start": 1941,
+    "precision": "day",
+    "display": "December 7, 1941"
+   },
+   "location": [
+    "Pearl Harbor, Hawaii"
+   ],
+   "actors": [
+    "Imperial Japanese Navy",
+    "United States Pacific Fleet",
+    "Franklin D. Roosevelt"
+   ],
+   "summary_as_taught": "At 7:48 a.m. on December 7, 1941, Japanese carrier aircraft struck the U.S. Pacific fleet at anchor in Pearl Harbor without warning, hitting all eight battleships and sinking four, destroying nearly two hundred aircraft, and killing twenty-four hundred servicemen — while Japanese diplomats were still negotiating in Washington. The chapter frames the attack as the blow that shattered a decade of American reluctance to engage the world's wars: Roosevelt's 'date which will live in infamy' turned incredulity into 'fiery anger' and produced a declaration of war within a day, ending isolationism overnight.",
+   "quote": {
+    "text": "Then, at 7:48 a.m. on Sunday, December 7, the Japanese attacked the U.S. Pacific fleet at anchor in Pearl Harbor, Hawaii. They launched two waves of attacks from six aircraft carriers that had snuck into the central Pacific without being detected.",
+    "locator": "p. 737"
+   },
+   "themes": [],
+   "emphasis": 5,
+   "framing_notes": "Told as the decisive rupture — treachery mid-negotiation, minimal Japanese losses against heavy American ones — that manufactured instant national unity. Divergence-watch: Japan's own textbooks date the same attack '8 December 1941,' the date on the Japan side of the international date line, and open their Pacific War narrative from oil-embargo pressure and a short-war gamble rather than from a surprise strike.",
+   "alignment": {
+    "global_key": "wwii",
+    "wikidata": "Q362"
+   },
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 731-748)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2014,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-tuskegee-airmen",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "The Tuskegee Airmen",
+    "local": ""
+   },
+   "date": {
+    "start": 1941,
+    "end": 1945,
+    "precision": "era",
+    "display": "1941-1945"
+   },
+   "location": [
+    "Tuskegee, Alabama"
+   ],
+   "actors": [
+    "Tuskegee Institute",
+    "Eleanor Roosevelt",
+    "African American pilots",
+    "U.S. Department of War"
+   ],
+   "summary_as_taught": "The Tuskegee Institute's civilian pilot-training program became the Army's proving ground for Black combat aviators, who were otherwise funneled into segregated support roles. The chapter singles out a single symbolic act to carry the story: Eleanor Roosevelt, visiting in 1941, insisted on flying with a Black pilot to force the military to take the unit's skill seriously — and when the Tuskegee Airmen finally reached combat, the chapter says, they served 'with distinction.'",
+   "quote": {
+    "text": "To encourage the military to give the airmen a chance to serve in actual combat, she insisted on taking a ride in a plane flown by an African American pilot to demonstrate the Tuskegee Airmen's skill.",
+    "locator": "p. 739"
+   },
+   "themes": [
+    "heroism",
+    "justice-cry"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Framed around Eleanor Roosevelt's personal intervention as the hinge that won the airmen a combat chance, then their performance as vindication — restored here from the US-jurisdiction draft; the CN-jurisdiction draft did not surface this passage.",
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 731-748)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2014,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-navajo-code-talkers",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "The Navajo and Comanche Code Talkers",
+    "local": ""
+   },
+   "date": {
+    "start": 1941,
+    "end": 1945,
+    "precision": "era",
+    "display": "1941-1945"
+   },
+   "location": [
+    "Pacific theater: Guadalcanal, Iwo Jima, Peleliu, Tarawa"
+   ],
+   "actors": [
+    "Navajo Marines",
+    "Comanche code talkers"
+   ],
+   "summary_as_taught": "Among the forty-four thousand Native Americans who served in every theater of the war, Navajo Marines built a communications code from their own language that Japanese cryptographers never broke, carrying it through the battles of Guadalcanal, Iwo Jima, Peleliu, and Tarawa; a smaller corps of Comanche code talkers did the same in Europe. The chapter places this next to internment and segregation elsewhere in the same pages — a story of a marginalized people's decisive, unrepayable contribution to the same war that dispossessed others.",
+   "quote": {
+    "text": "Navajo marines served in communications units, exchanging information over radios using codes based on their native language, which the Japanese were unable to comprehend or to crack. They became known as code talkers and participated in the battles of Guadalcanal, Iwo Jima, Peleliu, and Tarawa.",
+    "locator": "p. 739"
+   },
+   "themes": [
+    "heroism"
+   ],
+   "emphasis": 3,
+   "framing_notes": "Added by the auditor: a self-contained, named passage ('code talkers') with real textbook weight that neither draft surfaced — likely lost to both models' event-count budget rather than to any jurisdictional bias, since it carries no China- or US-sensitive content.",
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 731-748)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2014,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-rosie-the-riveter",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "Rosie the Riveter and Women in the Wartime Workforce",
+    "local": ""
+   },
+   "date": {
+    "start": 1942,
+    "end": 1945,
+    "precision": "era",
+    "display": "1942-1945"
+   },
+   "location": [
+    "United States defense plants and shipyards"
+   ],
+   "actors": [
+    "Rosie the Riveter (composite figure)",
+    "Norman Rockwell",
+    "Eleanor Roosevelt",
+    "women defense workers"
+   ],
+   "summary_as_taught": "With men gone to war, women moved into jobs 'previously thought of as exclusive to men,' becoming a majority of aircraft-industry workers by 1943; the government's 'Rosie the Riveter' campaign, most famously rendered by Norman Rockwell, sold the shift as compatible with femininity — factories offered makeup lessons, and cosmetics were never rationed. The chapter does not let the uplift stand alone: women earned less than men for the same work, African American women moved only into the lower-paying jobs White women left behind, and by 1944 a third of working mothers in defense industries carried 'double-day' shifts with too little childcare, despite Eleanor Roosevelt's push for federal centers.",
+   "quote": {
+    "text": "In particular, World War II led many to take jobs in defense plants and factories around the country. For many women, these jobs provided unprecedented opportunities to move into occupations previously thought of as exclusive to men, especially the aircraft industry, where a majority of workers were composed of women by 1943.",
+    "locator": "p. 742"
+   },
+   "themes": [
+    "women-rising"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Balances opportunity against its limits (wage gap, racial tiering of factory jobs, absent childcare) rather than telling a pure uplift story; both drafts converged on this passage independently.",
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 731-748)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2014,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-double-v-campaign",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "The Double V Campaign",
+    "local": ""
+   },
+   "date": {
+    "start": 1942,
+    "precision": "year",
+    "display": "1942"
+   },
+   "location": [
+    "United States"
+   ],
+   "actors": [
+    "Pittsburgh Courier",
+    "A. Philip Randolph",
+    "James Farmer",
+    "Congress of Racial Equality (CORE)"
+   ],
+   "summary_as_taught": "Launched in 1942 by the Pittsburgh Courier, the nation's largest Black newspaper, the Double V campaign asked African Americans to fight for two victories at once: over fascism abroad and over racism at home. The chapter traces its practical edge — A. Philip Randolph's threatened March on Washington won Executive Order 8802 and a Fair Employment Practices Committee, while James Farmer's new Congress of Racial Equality staged sit-ins to desegregate Washington, DC, reasoning that a nation denouncing Germany and Japan for abusing human rights owed the world, and itself, a cleaner record. It notes the campaign's limits too: the FEPC could force companies to hire Black workers, but not to place them in skilled, well-paid jobs.",
+   "quote": {
+    "text": "The campaign called upon African Americans to accomplish the two “Vs”: victory over America’s foreign enemies and victory over racism in the United States.",
+    "locator": "p. 746"
+   },
+   "themes": [
+    "justice-cry"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Presented as strategic and moral at once: African Americans using the war's own stated ideals as leverage against domestic racism, seeding what the chapter calls the postwar civil rights movement.",
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 731-748)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2014,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-zoot-suit-riots",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "The Zoot Suit Riots",
+    "local": ""
+   },
+   "date": {
+    "start": 1943,
+    "precision": "month",
+    "display": "Summer 1943"
+   },
+   "location": [
+    "Los Angeles, California"
+   ],
+   "actors": [
+    "Mexican American youths",
+    "White sailors and civilians"
+   ],
+   "summary_as_taught": "As Mexican agricultural laborers filled California's fields under the new bracero program, their sons in East Los Angeles's barrios adopted the cloth-heavy zoot suit — itself a violation of wartime fabric rationing — and were denounced as unpatriotic even though some 350,000 Mexican Americans served in uniform. In the summer of 1943, carloads of White sailors, encouraged by White civilians, stripped and beat zoot-suiters; young Mexican Americans retaliated, and the response escalated into a citywide spree of sailors and civilians attacking Mexican Americans in bars, streets, and theaters, injuring more than a hundred people.",
+   "quote": {
+    "text": "In the summer of 1943, “zoot-suit riots” occurred in Los Angeles when carloads of White sailors, encouraged by other White civilians, stripped and beat a group of young men wearing the distinctive form of dress.",
+    "locator": "p. 747"
+   },
+   "themes": [
+    "justice-cry"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Frames the violence as White-initiated, not a two-sided brawl, and stresses Mexican American service rates against the era's slander of disloyalty — restored here from the US-jurisdiction draft; the CN-jurisdiction draft did not surface this passage.",
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 731-748)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2014,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-japanese-american-internment",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "Japanese American Internment",
+    "local": ""
+   },
+   "date": {
+    "start": 1942,
+    "precision": "day",
+    "display": "February 19, 1942 (Executive Order 9066)"
+   },
+   "location": [
+    "West Coast removal zones: Washington, Oregon, California, parts of Arizona",
+    "Camps in California, Arizona, Colorado, Utah, Idaho, Wyoming, Arkansas"
+   ],
+   "actors": [
+    "Franklin D. Roosevelt",
+    "Lt. General John L. DeWitt",
+    "Japanese Americans (120,000 interned)"
+   ],
+   "summary_as_taught": "Executive Order 9066, signed February 19, 1942, gave the army power to remove anyone from designated 'military areas'; General John L. DeWitt used it to force some 127,000 Japanese and Japanese Americans — roughly 90 percent of all people of Japanese ancestry in the country, two-thirds of them U.S.-born citizens — into camps in the interior, where families were separated and most possessions had to be abandoned. The chapter's verdict is unusually blunt: a government study had already found little danger of disloyalty, no interned Japanese American was ever convicted of sabotage or espionage, and a 1945 Harper's essay is quoted calling the episode 'America's worst wartime mistake' — even as thirty-three thousand Japanese Americans served in uniform, the 442nd Regimental Combat Team becoming the most decorated unit in U.S. military history for its size.",
+   "quote": {
+    "text": "Those who were sent to the camps reported that the experience was deeply traumatic. Families were sometimes separated.",
+    "locator": "p. 748"
+   },
+   "themes": [
+    "uprooted",
+    "justice-cry"
+   ],
+   "emphasis": 5,
+   "framing_notes": "Told as self-indictment rather than justification, contrasting the absence of any sabotage conviction with the scale of the removal, and noting that Japanese residents of Hawaii — nearer the attack — were not interned, while German and Italian internment happened on a far smaller scale. Divergence-watch: this is the US telling of its own wartime treatment of a Japanese-descended minority, distinct from (and largely unmirrored by) Japan's own Pacific War chapters, which center Japanese civilian and combatant suffering rather than the diaspora abroad.",
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 731-748)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2014,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  }
+ ]
+}

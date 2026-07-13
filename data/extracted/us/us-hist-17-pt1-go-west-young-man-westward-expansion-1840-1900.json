@@ -1,0 +1,225 @@
+{
+ "_note": "REAL EXTRACTION from OpenStax U.S. History ch.17.1-17.2 (pp.443-451); drafted by deepseek/deepseek-v4-flash, audited (Claude) 2026-07-13.",
+ "events": [
+  {
+   "id": "us-manifest-destiny-coined",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "The Concept of Manifest Destiny",
+    "local": "Manifest Destiny"
+   },
+   "date": {
+    "start": 1845,
+    "precision": "year",
+    "display": "1845"
+   },
+   "location": [
+    "United States"
+   ],
+   "actors": [
+    "John O'Sullivan",
+    "Horace Greeley",
+    "American settlers"
+   ],
+   "summary_as_taught": "The textbook introduces Manifest Destiny as a belief that Americans had a divine right and duty to settle the West with Protestant democratic values. The phrase was coined by magazine editor John O'Sullivan in 1845, who wrote that it was America's manifest destiny to overspread the continent. This concept justified westward expansion and the displacement of Native Americans and Hispanics, though the textbook notes that the reality was more complex and encourages critical reflection.",
+   "quote": {
+    "text": "it was our manifest destiny to overspread the continent allotted by Providence for the free development of our multiplying millions.",
+    "translation_en": "",
+    "locator": "443"
+   },
+   "themes": [
+    "exploration",
+    "critical-eye"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The textbook presents Manifest Destiny as both a philosophical justification and a rationalization for conquest. It includes a 'Defining American' box that asks readers to consider the quote's resonance and the marginalization of Native peoples and other groups.",
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 443-451)",
+    "publisher": "OpenStax / Rice University",
+    "year": 2014,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-homestead-pacific-railway-acts",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "Federal Government Assistance for Westward Expansion",
+    "local": "Homestead Act and Pacific Railway Act"
+   },
+   "date": {
+    "start": 1862,
+    "precision": "year",
+    "display": "1862"
+   },
+   "location": [
+    "United States"
+   ],
+   "actors": [
+    "Abraham Lincoln",
+    "U.S. Congress",
+    "Union Pacific Railroad",
+    "Central Pacific Railroad"
+   ],
+   "summary_as_taught": "In 1862, Congress passed the Homestead Act, which granted 160 acres of land to any head of household who improved it for five years. The Pacific Railway Act commissioned the Union Pacific and Central Pacific railroads to build the first transcontinental railroad, completed in 1869. These acts were intended to encourage westward expansion and a 'free soil' mentality, though the textbook notes that the truly poor could not afford to move.",
+   "quote": {
+    "text": "The Homestead Act allowed any head of household, or individual over the age of twenty-one—including unmarried women—to receive a parcel of 160 acres for only a nominal filing fee.",
+    "translation_en": "",
+    "locator": "445"
+   },
+   "themes": [
+    "exploration"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The textbook highlights Lincoln's motivation to prevent the expansion of slavery. It also notes that the acts benefited railroad companies hugely, creating a profit motive. The completion of the transcontinental railroad at Promontory Point in 1869 is emphasized as a transformative event.",
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 443-451)",
+    "publisher": "OpenStax / Rice University",
+    "year": 2014,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-transcontinental-railroad-1869",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "Completion of the First Transcontinental Railroad",
+    "local": "Transcontinental Railroad"
+   },
+   "date": {
+    "start": 1869,
+    "precision": "year",
+    "display": "1869"
+   },
+   "location": [
+    "Promontory, Utah"
+   ],
+   "actors": [
+    "Union Pacific Railroad",
+    "Central Pacific Railroad",
+    "Chinese and Irish laborers"
+   ],
+   "summary_as_taught": "In spring 1869, the Union Pacific and Central Pacific railroads connected their tracks at Promontory, Utah, marking completion of the nation's first transcontinental railroad. The textbook notes that this dramatically reduced travel time from months to a week and opened up the West for settlement and commerce.",
+   "quote": {
+    "text": "The completion of the first transcontinental railroad dramatically changed the tenor of travel in the country, as people were able to complete in a week a route that had previously taken months.",
+    "translation_en": "",
+    "locator": "446"
+   },
+   "themes": [
+    "builders",
+    "exploration"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The railroad is presented as a feat of engineering and a driver of settlement. The textbook mentions the land grants and profits for the companies, but does not delve deeply into the labor conditions of the Chinese and Irish workers, though they are implicitly included.",
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 443-451)",
+    "publisher": "OpenStax / Rice University",
+    "year": 2014,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-exodusters-west",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "African American Migration West: The Exodusters",
+    "local": "Exodusters"
+   },
+   "date": {
+    "start": 1879,
+    "end": 1880,
+    "precision": "year",
+    "display": "1879-1880"
+   },
+   "location": [
+    "Kansas",
+    "Kentucky",
+    "Tennessee",
+    "Louisiana",
+    "Mississippi",
+    "Texas"
+   ],
+   "actors": [
+    "African American migrants",
+    "Buffalo Soldiers"
+   ],
+   "summary_as_taught": "After the Civil War, thousands of African Americans migrated west to escape racism and find economic opportunities. They were called 'exodusters,' referencing the biblical flight from Egypt. Over twenty-five thousand arrived in Kansas in 1879-1880 alone. Many became farmers, cowboys, or 'Buffalo Soldiers' in the U.S. Army, protecting settlers.",
+   "quote": {
+    "text": "They were known as exodusters, referencing the biblical flight from Egypt, because they fled the racism of the South, with most of them headed to Kansas from Kentucky, Tennessee, Louisiana, Mississippi, and Texas.",
+    "translation_en": "",
+    "locator": "448"
+   },
+   "themes": [
+    "liberation"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The textbook highlights African American contribution to westward expansion, noting that over 500,000 Black people lived west of the Mississippi by 1890. The term 'Buffalo Soldiers' is explained. The portrayal is positive, emphasizing their role in building the West.",
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 443-451)",
+    "publisher": "OpenStax / Rice University",
+    "year": 2014,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-pioneer-wife-hardship",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "Hardships of Frontier Women",
+    "local": "Pioneer Wives"
+   },
+   "date": {
+    "start": 1870,
+    "end": 1900,
+    "precision": "decade",
+    "display": "1870s-1890s"
+   },
+   "location": [
+    "Great Plains",
+    "Midwest"
+   ],
+   "actors": [
+    "Pioneer women",
+    "Mary Carpenter"
+   ],
+   "summary_as_taught": "Women faced immense hardships on the frontier, including childbirth without medical aid, and long hours of domestic and farm labor. The textbook notes that by 1900, a typical farm wife spent nine hours a day on chores and two hours on barn work. One wife wrote in 1879, 'It is a weary, monotonous round of cooking and washing and mending and as a result the insane asylum is a third filled with wives of farmers.' However, the chapter also notes that frontier life empowered women, leading to earlier voting rights in western states.",
+   "quote": {
+    "text": "It is a weary, monotonous round of cooking and washing and mending and as a result the insane asylum is a third filled with wives of farmers.",
+    "translation_en": "",
+    "locator": "451"
+   },
+   "themes": [
+    "women-rising",
+    "endurance"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The textbook balances the grim reality with the eventual empowerment of women. It connects pioneer women's contributions to the early suffrage movement in western states. The quote from Mary Carpenter shows a resilient attitude.",
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 443-451)",
+    "publisher": "OpenStax / Rice University",
+    "year": 2014,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  }
+ ]
+}

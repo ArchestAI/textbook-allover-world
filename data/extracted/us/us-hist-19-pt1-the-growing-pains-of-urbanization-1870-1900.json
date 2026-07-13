@@ -1,0 +1,331 @@
+{
+ "_note": "LLM-DRAFT extraction by deepseek/deepseek-v4-flash; mechanically validated (quotes verbatim, vocab, schema). PENDING semantic audit before status 'verified'.",
+ "extractor": {
+  "provider": "deepseek",
+  "model": "deepseek-v4-flash",
+  "attempts": [
+   {
+    "round": 0,
+    "usage": {
+     "prompt_tokens": 13073,
+     "completion_tokens": 8308,
+     "total_tokens": 21381,
+     "prompt_tokens_details": {
+      "cached_tokens": 5504
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 5849
+     },
+     "prompt_cache_hit_tokens": 5504,
+     "prompt_cache_miss_tokens": 7569
+    },
+    "secs": 66.8,
+    "problems": [
+     "us-new-immigration-ellis-island: quote.text is NOT verbatim in the source — copy it exactly or drop the quote"
+    ]
+   },
+   {
+    "round": 1,
+    "usage": {
+     "prompt_tokens": 13115,
+     "completion_tokens": 3638,
+     "total_tokens": 16753,
+     "prompt_tokens_details": {
+      "cached_tokens": 13056
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 884
+     },
+     "prompt_cache_hit_tokens": 13056,
+     "prompt_cache_miss_tokens": 59
+    },
+    "secs": 29.2,
+    "problems": []
+   }
+  ]
+ },
+ "events": [
+  {
+   "id": "us-sadie-frowne-arrival",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "Sadie Frowne and the Immigrant Experience",
+    "local": "Sadie Frowne and the Immigrant Experience"
+   },
+   "date": {
+    "start": 1880,
+    "precision": "decade",
+    "display": "c. 1880s–1890s"
+   },
+   "location": [
+    "New York City",
+    "Lower East Side"
+   ],
+   "actors": [
+    "Sadie Frowne",
+    "immigrants from southern and eastern Europe"
+   ],
+   "summary_as_taught": "The chapter opens with the story of thirteen-year-old Polish immigrant Sadie Frowne, who arrived in New York with her mother and saw the Statue of Liberty as a symbol of hope. After her mother died, she worked in factories and slowly assimilated into urban life. Her story represents millions of immigrants who came seeking opportunity but faced low wages, overcrowding, and disease.",
+   "quote": {
+    "text": "We saw the big woman with spikes on her head.",
+    "translation_en": "",
+    "locator": "499"
+   },
+   "themes": [
+    "common-life"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter uses a personal narrative to humanize statistics, emphasizing both the promise and harsh reality of urban life for immigrants. The quote is from Sadie Frowne's first memory of the Statue of Liberty.",
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 499–511)",
+    "publisher": "OpenStax / Rice University",
+    "year": 2014,
+    "grade": "11–12",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-urbanization-technologies",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "Technological Innovations Fuel Urban Growth",
+    "local": "Technological Innovations Fuel Urban Growth"
+   },
+   "date": {
+    "start": 1880,
+    "end": 1897,
+    "precision": "year",
+    "display": "1880–1897"
+   },
+   "location": [
+    "New York City",
+    "Chicago",
+    "Boston",
+    "Richmond",
+    "San Francisco"
+   ],
+   "actors": [
+    "Thomas Edison",
+    "Nikola Tesla",
+    "Frank Sprague",
+    "Elisha Otis"
+   ],
+   "summary_as_taught": "Electric lighting, the telephone, electric trolleys, and skyscrapers transformed American cities. Edison's light bulb (1880) and Tesla's AC power allowed factories to run 24/7, drawing workers to cities. Sprague's electric trolley (1887) and Otis's electric elevator (1889) enabled urban expansion upward and outward. These innovations solved problems of transportation and space but also created new challenges of congestion and inequality.",
+   "quote": {
+    "text": "The cities, following the factories that drew people there, stayed open all the time.",
+    "translation_en": "",
+    "locator": "p. 501"
+   },
+   "themes": [
+    "builders",
+    "knowledge-quest"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The chapter presents technological progress as both a solution and a cause of urban problems. It emphasizes how innovations enabled cities to grow but also exacerbated class divides and living conditions. Divergence-watch: same electricity/communications wave China's world-history chapter frames as the (US-led) Second Industrial Revolution — see also chapter 18's alignment note.",
+   "alignment": {
+    "also": ["industrial-revolution"]
+   },
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 499–511)",
+    "publisher": "OpenStax / Rice University",
+    "year": 2014,
+    "grade": "11–12",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-jacob-riis-photography",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "Jacob Riis Exposes Slum Conditions",
+    "local": "Jacob Riis Exposes Slum Conditions"
+   },
+   "date": {
+    "start": 1890,
+    "precision": "year",
+    "display": "1890"
+   },
+   "location": [
+    "New York City",
+    "Lower East Side"
+   ],
+   "actors": [
+    "Jacob Riis"
+   ],
+   "summary_as_taught": "Jacob Riis, a Danish immigrant turned police reporter, documented the squalid living conditions of New York's tenements in his 1890 book 'How the Other Half Lives.' Using photography, he shocked middle-class Americans and spurred reform. His work led to new state legislation curbing tenement abuses, though his racial stereotypes reflected the era's prejudices.",
+   "quote": {
+    "text": "Riis found New York to be the most densely populated city in the world, with as many as eight hundred residents per square acre in the Lower East Side working-class slums.",
+    "translation_en": "",
+    "locator": "p. 506"
+   },
+   "themes": [
+    "justice-cry"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter highlights Riis's role as a reformer who used media to expose injustice, but also notes his racial biases. This balanced treatment shows how the textbook teaches both the impact and the limitations of historical figures.",
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 499–511)",
+    "publisher": "OpenStax / Rice University",
+    "year": 2014,
+    "grade": "11–12",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-settlement-house-movement",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "Jane Addams and the Settlement House Movement",
+    "local": "Jane Addams and the Settlement House Movement"
+   },
+   "date": {
+    "start": 1889,
+    "end": 1895,
+    "precision": "year",
+    "display": "1889–1895"
+   },
+   "location": [
+    "Chicago",
+    "New York City"
+   ],
+   "actors": [
+    "Jane Addams",
+    "Lillian Wald",
+    "Florence Kelley",
+    "Julia Lathrop"
+   ],
+   "summary_as_taught": "Jane Addams founded Hull House in Chicago in 1889, part of a broader settlement house movement that provided daycare, classes, libraries, and health care to the urban poor. Led primarily by women, these secular institutions offered employment for college graduates in social work and became a foundation for later progressive reforms, including child labor laws and the Children's Bureau.",
+   "quote": {
+    "text": "Life in the Settlement discovers above all what has been called 'the extraordinary pliability of human nature,' and it seems impossible to set any bounds to the moral capabilities which might unfold under ideal civic and educational conditions.",
+    "translation_en": "",
+    "locator": "p. 508"
+   },
+   "themes": [
+    "women-rising",
+    "reform"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter emphasizes women's leadership in social reform and frames the settlement house movement as a precursor to the welfare state. It notes tensions between college-educated reformers and the immigrant women they aimed to help.",
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 499–511)",
+    "publisher": "OpenStax / Rice University",
+    "year": 2014,
+    "grade": "11–12",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-great-migration",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "The African American Great Migration",
+    "local": "The African American Great Migration"
+   },
+   "date": {
+    "start": 1865,
+    "end": 1900,
+    "precision": "decade",
+    "display": "c. 1865–1900 (early phase)"
+   },
+   "location": [
+    "Southern United States",
+    "Northeast",
+    "Upper Midwest",
+    "New York",
+    "Chicago",
+    "Philadelphia",
+    "St. Louis",
+    "Detroit",
+    "Pittsburgh",
+    "Cleveland",
+    "Indianapolis"
+   ],
+   "actors": [
+    "African American migrants",
+    "Ku Klux Klan",
+    "Pullman porters"
+   ],
+   "summary_as_taught": "Nearly two million African Americans fled the rural South between the end of the Civil War and the Great Depression, driven by racial violence, lynchings, and lack of economic opportunity. They moved primarily to northern and midwestern cities, where they found industrial jobs but faced continued discrimination, overcrowded housing, and competition with European immigrants. Despite this, they gained greater educational opportunities and personal freedoms.",
+   "quote": {
+    "text": "According to researchers at the Tuskegee Institute, there were thirty-five hundred racially motivated lynchings and other murders committed in the South between 1865 and 1900.",
+    "translation_en": "",
+    "locator": "p. 509"
+   },
+   "themes": [
+    "endurance",
+    "common-life"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter presents the Great Migration as a search for freedom from violence and second-class citizenship, while acknowledging that racism persisted in the North. It balances the economic gains with the social and psychological costs. 'Liberation' (throwing off a foreign ruler) does not fit this internal migration; the closer spirits are endurance under racial terror and the common, largely undocumented life of ordinary migrants.",
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 499–511)",
+    "publisher": "OpenStax / Rice University",
+    "year": 2014,
+    "grade": "11–12",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-new-immigration-ellis-island",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "The New Immigration and Ellis Island",
+    "local": "The New Immigration and Ellis Island"
+   },
+   "date": {
+    "start": 1892,
+    "end": 1910,
+    "precision": "year",
+    "display": "1892–1910"
+   },
+   "location": [
+    "Ellis Island, New York",
+    "New York City",
+    "Chicago",
+    "Boston"
+   ],
+   "actors": [
+    "Southern and eastern European immigrants",
+    "Dillingham Commission",
+    "Reverend Josiah Strong",
+    "American Protective Association"
+   ],
+   "summary_as_taught": "From the 1880s, new immigrants from southern and eastern Europe—Italians, Greeks, Slavs—arrived in massive numbers, peaking at over nine million between 1900 and 1910. Ellis Island opened in 1892 to process them. Unlike earlier northern European immigrants, they often remained in port cities, forming ethnic enclaves. Their visible differences—language, religion, customs—sparked nativist backlash, leading to the American Protective Association and eventually restrictive immigration laws.",
+   "quote": {
+    "text": "Doctors or nurses inspected the immigrants upon arrival, looking for any signs of infectious diseases.",
+    "translation_en": "",
+    "locator": "p. 509"
+   },
+   "themes": [
+    "common-life"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter contrasts the 'old' and 'new' immigration, highlighting how the latter faced discrimination. It includes a table showing the shift in origins and discusses the Dillingham Commission's role in codifying prejudice. The textbook presents the immigrant experience as one of hope tempered by hardship and prejudice.",
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 499–511)",
+    "publisher": "OpenStax / Rice University",
+    "year": 2014,
+    "grade": "11–12",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  }
+ ]
+}

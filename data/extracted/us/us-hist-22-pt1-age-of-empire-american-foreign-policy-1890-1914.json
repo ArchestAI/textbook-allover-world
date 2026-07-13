@@ -1,0 +1,212 @@
+{
+  "events": [
+    {
+      "id": "us-mahan-seapower-1890",
+      "country": "US",
+      "subject": "national-history",
+      "title": {
+        "en": "Alfred Thayer Mahan's The Influence of Sea Power upon History",
+        "local": "Alfred Thayer Mahan's The Influence of Sea Power upon History"
+      },
+      "date": {
+        "start": 1890,
+        "precision": "year",
+        "display": "1890"
+      },
+      "location": [
+        "United States"
+      ],
+      "actors": [
+        "Alfred Thayer Mahan"
+      ],
+      "summary_as_taught": "Mahan's 1890 work argued that a strong navy, a network of naval bases, and a Central American canal were essential for the United States to become a world power. His ideas directly influenced the Naval Act of 1890 and the buildup of the U.S. Navy, which by 1898 ranked among the top five globally.",
+      "themes": [],
+      "emphasis": 4,
+      "framing_notes": "The textbook presents Mahan as a practical strategist whose call for naval expansion and coaling stations was heeded by the government. It emphasizes the importance of naval power for overseas empire.",
+      "source": {
+        "title": "U.S. History (OpenStax) (pp. 587-599)",
+        "publisher": "OpenStax/Rice University",
+        "year": 2019,
+        "grade": "college",
+        "url": "https://openstax.org/details/books/us-history",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-turner-frontier-thesis-1893",
+      "country": "US",
+      "subject": "national-history",
+      "title": {
+        "en": "Frederick Jackson Turner's Frontier Thesis",
+        "local": "Frederick Jackson Turner's Frontier Thesis"
+      },
+      "date": {
+        "start": 1893,
+        "precision": "year",
+        "display": "1893"
+      },
+      "location": [
+        "Chicago, Illinois"
+      ],
+      "actors": [
+        "Frederick Jackson Turner"
+      ],
+      "summary_as_taught": "At the Chicago World's Columbian Exposition in 1893, Turner argued that the American frontier had shaped democracy and national character, but the frontier was now closed. His thesis spurred advocates of overseas expansion as a new frontier, though later historians criticized it as deeply flawed and racist.",
+      "quote": {
+        "text": "for nearly three centuries the dominant fact in American life has been expansion.",
+        "locator": "p. 591"
+      },
+      "themes": [
+        "critical-eye"
+      ],
+      "emphasis": 4,
+      "framing_notes": "The textbook presents Turner's thesis as influential yet controversial, using it to explain the ideological roots of American imperialism. It explicitly critiques the thesis for its racism and disregard for indigenous peoples — the textbook's own retrospective judgment, not merely a report of the 1893 argument.",
+      "source": {
+        "title": "U.S. History (OpenStax) (pp. 587-599)",
+        "publisher": "OpenStax/Rice University",
+        "year": 2019,
+        "grade": "college",
+        "url": "https://openstax.org/details/books/us-history",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-spanish-american-war-1898",
+      "country": "US",
+      "subject": "national-history",
+      "title": {
+        "en": "The Spanish-American War",
+        "local": "The Spanish-American War"
+      },
+      "date": {
+        "start": 1898,
+        "end": 1898,
+        "precision": "year",
+        "display": "1898"
+      },
+      "location": [
+        "Cuba",
+        "Philippines",
+        "Puerto Rico",
+        "Guam"
+      ],
+      "actors": [
+        "President William McKinley",
+        "Theodore Roosevelt",
+        "Commodore George Dewey",
+        "General Valeriano Weyler",
+        "José Martí",
+        "William Randolph Hearst",
+        "Joseph Pulitzer"
+      ],
+      "summary_as_taught": "Sparked by the explosion of the USS Maine in Havana harbor, which yellow journalists blamed on Spain, the war lasted ten weeks. The United States won decisive victories in Cuba and the Philippines. The Treaty of Paris gave the U.S. control of Puerto Rico, Guam, and the Philippines, and Cuba became a protectorate. The war marked the emergence of the United States as a global empire.",
+      "quote": {
+        "text": "a splendid little war",
+        "locator": "p. 593"
+      },
+      "themes": [
+        "liberation",
+        "martyrdom"
+      ],
+      "emphasis": 5,
+      "framing_notes": "The textbook emphasizes the role of yellow journalism in drumming up war fever ('Remember the Maine!' after 250 sailors died in the still-unexplained explosion), the swift military victory, and the domestic controversy over empire — it names the Anti-Imperialist League (Jane Addams, Mark Twain, Andrew Carnegie among its members) and the racial attitudes that foreclosed Philippine independence. Divergence-watch (descriptive): Mexico's own textbook teaches this same war (mx-spanish-american-war) as one more episode of US expansion — 'premeditated,' with the Monroe Doctrine as 'pretext' — where this chapter frames 1898 chiefly around freeing Cuba from Spain; both books agree Cuba's liberation came at a price (Guantánamo, the Platt Amendment right of intervention).",
+      "source": {
+        "title": "U.S. History (OpenStax) (pp. 587-599)",
+        "publisher": "OpenStax/Rice University",
+        "year": 2019,
+        "grade": "college",
+        "url": "https://openstax.org/details/books/us-history",
+        "kind": "official-textbook"
+      },
+      "status": "verified",
+      "alignment": {
+        "global_key": "spanish-american-war-1898"
+      }
+    },
+    {
+      "id": "us-hawaii-annexation-1898",
+      "country": "US",
+      "subject": "national-history",
+      "title": {
+        "en": "The Annexation of Hawaii",
+        "local": "The Annexation of Hawaii"
+      },
+      "date": {
+        "start": 1898,
+        "precision": "year",
+        "display": "1898"
+      },
+      "location": [
+        "Hawaiian Islands"
+      ],
+      "actors": [
+        "Queen Liliuokalani",
+        "John Stevens",
+        "American sugar planters"
+      ],
+      "summary_as_taught": "American businessmen in Hawaii's sugar industry, backed by the U.S. minister, staged an armed revolt against Queen Liliuokalani in 1893. After political wrangling, the United States annexed Hawaii in 1898 during the Spanish-American War, granting it territorial status in 1900.",
+      "quote": {
+        "text": "worried businessmen worked with the American minister to Hawaii, John Stevens, to stage a quick, armed revolt to counter her efforts and seize the islands as an American protectorate.",
+        "locator": "p. 592"
+      },
+      "themes": [
+        "women-rising"
+      ],
+      "emphasis": 3,
+      "framing_notes": "The textbook presents Hawaii as an example of economic interests driving imperialism, with the queen as a nationalist figure who 'tapped into a strong anti-American resentment among native Hawaiians' before being deposed. It highlights the strategic importance of naval coaling stations.",
+      "source": {
+        "title": "U.S. History (OpenStax) (pp. 587-599)",
+        "publisher": "OpenStax/Rice University",
+        "year": 2019,
+        "grade": "college",
+        "url": "https://openstax.org/details/books/us-history",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-philippine-american-war-1899",
+      "country": "US",
+      "subject": "national-history",
+      "title": {
+        "en": "The Philippine-American War",
+        "local": "The Philippine-American War"
+      },
+      "date": {
+        "start": 1899,
+        "end": 1902,
+        "precision": "year",
+        "display": "1899–1902"
+      },
+      "location": [
+        "Philippines"
+      ],
+      "actors": [
+        "Emilio Aguinaldo",
+        "William Howard Taft",
+        "President William McKinley"
+      ],
+      "summary_as_taught": "After the Treaty of Paris transferred the Philippines to the United States, Filipino rebels led by Emilio Aguinaldo fought a three-year war for independence. Over 4,000 American and 20,000 Filipino combatants died, with civilian deaths estimated as high as 250,000. The U.S. captured Aguinaldo and established civil government under Taft, who implemented reforms. The Philippines remained under American rule until 1946.",
+      "quote": {
+        "text": "our little brown brothers",
+        "locator": "p. 597"
+      },
+      "themes": [
+        "liberation"
+      ],
+      "emphasis": 4,
+      "framing_notes": "The textbook presents the war as a brutal conflict largely forgotten in American memory, a 'cautionary tale about the costs of empire.' It highlights racial paternalism (Taft's phrase quoted here verbatim) and the anti-imperialist opposition at home. Divergence-watch (descriptive): Mexico's textbook covers the same occupation as part of a single 1898 narrative, quoting McKinley's own words that the U.S. 'has the duty to educate the Filipinos and make them progress and become Christianized' — this chapter shows the same paternalism from inside, this time as something the book itself calls out as costly and largely erased from American memory.",
+      "source": {
+        "title": "U.S. History (OpenStax) (pp. 587-599)",
+        "publisher": "OpenStax/Rice University",
+        "year": 2019,
+        "grade": "college",
+        "url": "https://openstax.org/details/books/us-history",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    }
+  ]
+}

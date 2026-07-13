@@ -1,0 +1,277 @@
+{
+ "events": [
+  {
+   "id": "us-roanoke-jamestown",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "The First English Colonies: Roanoke and Jamestown",
+    "local": "The First English Colonies: Roanoke and Jamestown"
+   },
+   "date": {
+    "start": 1584,
+    "end": 1607,
+    "precision": "era",
+    "display": "1584–1607"
+   },
+   "location": [
+    "Roanoke Island (present-day North Carolina)",
+    "Jamestown (present-day Virginia)"
+   ],
+   "actors": [
+    "Sir Walter Raleigh",
+    "John White",
+    "George Percy",
+    "Virginia Company",
+    "English settlers"
+   ],
+   "summary_as_taught": "England's first attempt at colonization, the Roanoke colony (1584), ended mysteriously when all 117 settlers vanished, leaving only the word 'Croatoan' carved on a fence — still remembered as 'the lost colony.' The first permanent English settlement, Jamestown (1607), was established by the Virginia Company with settlers who were largely younger sons of elite families expecting instant wealth rather than labor. George Percy's own account describes men dying of 'mere famine' and being 'trailed out of their Cabins like Dogs to be buried,' with only 38 of the original 144 surviving the first winter.",
+   "quote": {
+    "text": "Our men were destroyed with cruel diseases, as Swellings, Fluxes, Burning Fevers, and by wars, and some departed suddenly, but for the most part they died of mere famine.",
+    "translation_en": "",
+    "locator": "p. 44 (George Percy)"
+   },
+   "themes": [
+    "endurance"
+   ],
+   "emphasis": 5,
+   "framing_notes": "Stresses the gap between colonists' fantasies of instant wealth and the brutal reality of famine and disease, in contrast with Spanish success. Percy's account frames the local Croatans as a feared threat rather than a source of help — 'if it had not pleased God to have put a terror in the Savages' hearts, we had all perished' — the survival is credited to divine mercy and native restraint, not native assistance.",
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 42–44)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2019,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-plymouth-compact",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "Plymouth and the Mayflower Compact",
+    "local": "Plymouth and the Mayflower Compact"
+   },
+   "date": {
+    "start": 1620,
+    "precision": "year",
+    "display": "1620"
+   },
+   "location": [
+    "Plymouth, Massachusetts"
+   ],
+   "actors": [
+    "William Bradford",
+    "Pilgrims (Separatists)"
+   ],
+   "summary_as_taught": "In 1620, a group of English Separatists known as Pilgrims, led by William Bradford, crossed the Atlantic on the Mayflower and founded Plymouth, the first English settlement in New England. Before landing, they signed the Mayflower Compact, a written agreement to cooperate in self-government. The textbook offers, rather than asserts, one interpretation — that the compact's cooperative, inclusive nature makes it an early expression of democratic spirit — while noting Plymouth's iconic place in American national memory as a founding story.",
+   "quote": {
+    "text": "Some interpret this 1620 document as an expression of democratic spirit because of the cooperative and inclusive nature of the agreement to live and work together.",
+    "translation_en": "",
+    "locator": "p. 45"
+   },
+   "themes": [
+    "popular-sovereignty"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The democratic reading is explicitly hedged — 'some interpret' — rather than presented as settled fact, a small but real difference from how the Compact is sometimes taught as an unambiguous birth of American democracy. The Pilgrims' separatism from the Church of England is named plainly alongside the founding-myth material.",
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 44–46)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2019,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-french-champlain",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "French Exploration and Samuel de Champlain",
+    "local": "French Exploration and Samuel de Champlain"
+   },
+   "date": {
+    "start": 1608,
+    "precision": "year",
+    "display": "1608"
+   },
+   "location": [
+    "Quebec",
+    "St. Lawrence River",
+    "Great Lakes region"
+   ],
+   "actors": [
+    "Samuel de Champlain",
+    "Jacques Cartier",
+    "Huron confederacy",
+    "Algonquins",
+    "Iroquois"
+   ],
+   "summary_as_taught": "France entered the Atlantic World through Jacques Cartier's voyages, but it was Samuel de Champlain who founded the first lasting French settlement at Quebec in 1608. The textbook singles out Champlain for fostering 'especially good relationships with native peoples' — unlike other imperial powers, it notes — forming alliances with the Huron and Algonquins and fighting alongside them against the Iroquois. French colonization stayed commercially oriented around the fur trade, run through native hunters, rather than the labor-extraction model of Spanish colonies.",
+   "quote": {
+    "text": "Champlain made an alliance with the Huron confederacy and the Algonquins and agreed to fight with them against their enemy, the Iroquois.",
+    "translation_en": "",
+    "locator": "p. 46"
+   },
+   "themes": [
+    "exploration"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The textbook draws an explicit contrast with Spanish and English colonization by naming French relations with native peoples as unusually cooperative — a comparative claim it makes about itself, not left for the reader to infer.",
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 46–47)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2019,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-dutch-new-netherlands",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "Dutch Colonization and New Netherlands",
+    "local": "Dutch Colonization and New Netherlands"
+   },
+   "date": {
+    "start": 1609,
+    "end": 1621,
+    "precision": "decade",
+    "display": "1609–1621"
+   },
+   "location": [
+    "New York Harbor",
+    "Hudson River",
+    "Manhattan Island",
+    "Fort Orange (Albany)",
+    "Caribbean islands"
+   ],
+   "actors": [
+    "Henry Hudson",
+    "Dutch East India Company",
+    "Dutch West India Company",
+    "Algonquian peoples",
+    "Iroquois peoples"
+   ],
+   "summary_as_taught": "In 1609, English captain Henry Hudson, sailing for the Dutch East India Company, explored New York Harbor and the river now bearing his name while searching for a northwest passage to Asia; the region's abundant beaver pelts gave the Dutch a reason to claim it as New Netherlands instead. Headquartered at New Amsterdam on Manhattan, the Dutch West India Company (chartered 1621) built a fur-trading network with Algonquian and Iroquois peoples reaching up the Hudson Valley, while also colonizing several Caribbean islands — making the Dutch, by the mid-1600s, a commercially powerful rival to Spain.",
+   "quote": {
+    "text": "The Dutch named their colony New Netherlands, and it served as a fur-trading outpost for the expanding and powerful Dutch West India Company.",
+    "translation_en": "",
+    "locator": "p. 47"
+   },
+   "themes": [
+    "exploration"
+   ],
+   "emphasis": 3,
+   "framing_notes": "Frames Dutch colonization as commercial rather than religious or territorial in motive — a corporate, trade-first model the text contrasts implicitly with Spain's crown-and-cross project earlier in the chapter.",
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 47–48)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2019,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-encomienda-las-casas",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "The Encomienda System and Bartolomé de Las Casas",
+    "local": "The Encomienda System and Bartolomé de Las Casas"
+   },
+   "date": {
+    "start": 1515,
+    "end": 1542,
+    "precision": "era",
+    "display": "1515–1542"
+   },
+   "location": [
+    "Spanish West Indies",
+    "Hispaniola"
+   ],
+   "actors": [
+    "Bartolomé de Las Casas",
+    "Spanish encomenderos",
+    "Native peoples"
+   ],
+   "summary_as_taught": "Spain's encomienda system granted conquistadors legal rights to native labor in exchange for nominally 'civilizing' them into Christianity, but in practice, the text says, Spaniards 'ruthlessly exploited' the arrangement, treating native people as 'little more than beasts of burden.' Bartolomé de Las Casas, a Dominican friar who had himself held enslaved people and an encomienda, reversed his views after witnessing the brutality, freed his own slaves in 1515, and lobbied for the New Laws to abolish the system. His writings fed the 'Black Legend' of Spanish cruelty — which the textbook itself then reframes as a story about historiography: England and Spain's other rivals seized on Las Casas's account to cast their own colonization as more humane, even though, the text states plainly, 'all European colonizers... shared a disregard for Native peoples.'",
+   "quote": {
+    "text": "Into and among these gentle sheep, endowed by their Maker and Creator with all the qualities aforesaid, did creep the Spaniards, who no sooner had knowledge of these people than they became like fierce wolves and tigers and lions who have gone many days without food or nourishment.",
+    "translation_en": "",
+    "locator": "p. 49 (Bartolomé de Las Casas)"
+   },
+   "themes": [
+    "justice-cry",
+    "critical-eye"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Las Casas is presented as a genuine moral reversal — enslaver turned advocate — rather than a simple hero. The textbook's sharpest move is source-critical: it explicitly teaches how the Black Legend was weaponized by Spain's rivals for their own propaganda, then undercuts that same rivalry by insisting no European power was innocent, refusing students an easy villain.",
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 48–49)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2019,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-columbian-exchange",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "The Columbian Exchange: Sugar, Tobacco, and Disease",
+    "local": "The Columbian Exchange: Sugar, Tobacco, and Disease"
+   },
+   "date": {
+    "start": 1493,
+    "precision": "era",
+    "display": "1493–1650"
+   },
+   "location": [
+    "The Americas",
+    "Europe",
+    "Africa"
+   ],
+   "actors": [
+    "Christopher Columbus",
+    "European colonists",
+    "Native peoples",
+    "African enslaved people"
+   ],
+   "summary_as_taught": "The textbook names and defines the Columbian Exchange directly: the two-way transatlantic transfer of plants, animals, and diseases that remade both worlds. Sugar, it argues, 'carried the same economic importance as oil does today' and drove the plantation system; tobacco and chocolate followed it into global commerce, each crossing from ritual native use to European commodity. The starkest reversal of the exchange, however, is biological rather than commercial: Old World diseases — smallpox, measles, chickenpox — to which Native peoples had no immunity 'decimat[ed] some populations and wholly destroy[ed] others,' with the text noting some Native communities read mass death itself as a hostile act requiring retaliation.",
+   "quote": {
+    "text": "Of all the commodities in the Atlantic World, sugar proved to be the most important. Indeed, sugar carried the same economic importance as oil does today.",
+    "translation_en": "",
+    "locator": "p. 51"
+   },
+   "themes": [],
+   "emphasis": 5,
+   "framing_notes": "Balances a commercial narrative (sugar as the era's oil) against an unflinching demographic one (disease as mass death, not incidental backdrop) without resolving them into a single verdict. Also credits the exchange with a quieter intellectual shift: European reliance moving from scriptural authority toward observation of the natural world — a change the text calls one of early globalization's major outcomes.",
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 50–52)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2019,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "columbian-exchange"
+   }
+  }
+ ]
+}

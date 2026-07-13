@@ -1,0 +1,229 @@
+{
+  "events": [
+    {
+      "id": "us-open-door-notes",
+      "country": "US",
+      "subject": "national-history",
+      "title": {
+        "en": "Open Door Notes Open China to American Trade",
+        "local": "Open Door Notes Open China to American Trade"
+      },
+      "date": {
+        "start": 1899,
+        "precision": "year",
+        "display": "1899"
+      },
+      "location": [
+        "China",
+        "United States"
+      ],
+      "actors": [
+        "Secretary of State John Hay",
+        "American businessmen",
+        "European powers",
+        "Japan"
+      ],
+      "summary_as_taught": "Secretary of State John Hay issued the Open Door notes in 1899, proposing that all foreign powers with spheres of influence in China maintain equal trade access. The notes were a bold move to secure the vast China market for American goods, favoring the United States because its industries produced higher-quality goods more efficiently. Despite mixed responses from other nations, Hay declared them official policy, and American goods flooded China. The principle later justified U.S. intervention in the Boxer Rebellion and remained a cornerstone of American policy until China's communist revolution in 1949.",
+      "quote": {
+        "text": "Free trade in China would give American businesses the ultimate advantage, as American companies were producing higher-quality goods than other countries, and were doing so more efficiently and less expensively.",
+        "translation_en": "",
+        "locator": "602"
+      },
+      "themes": [],
+      "themes_proposed": [
+        "economic-imperialism"
+      ],
+      "emphasis": 4,
+      "framing_notes": "The textbook presents the Open Door policy as a diplomatic success that expanded American influence without territorial entanglements, emphasizing the economic motives and the advantage it gave the United States. It also notes the irony of using force (the Boxer intervention) to maintain the open door. Divergence-watch (descriptive): China's own textbook teaches this same decade from the receiving end (cn-boxer-protocol) — the 1901 Boxer Protocol's 450-million-tael indemnity and the 'treaty that completed China's fall into semi-colonial, semi-feudal status' go unmentioned here, where the American telling stops at 'preserving the Chinese government and territorial integrity.'",
+      "source": {
+        "title": "U.S. History (OpenStax) (pp. 600-612)",
+        "publisher": "OpenStax / Rice University",
+        "year": 2019,
+        "grade": "college",
+        "url": "https://openstax.org/details/books/us-history",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-boxer-rebellion",
+      "country": "US",
+      "subject": "national-history",
+      "title": {
+        "en": "Boxer Rebellion Suppressed with U.S. Troops",
+        "local": "Boxer Rebellion Suppressed with U.S. Troops"
+      },
+      "date": {
+        "start": 1900,
+        "precision": "year",
+        "display": "1900"
+      },
+      "location": [
+        "China"
+      ],
+      "actors": [
+        "Righteous and Harmonious Fists (Boxers)",
+        "United States",
+        "Great Britain",
+        "Germany"
+      ],
+      "summary_as_taught": "In 1900, Chinese insurgents known as the Boxers fought to expel all Western influences. The United States, together with Great Britain and Germany, sent over two thousand troops to suppress the rebellion. This military action signaled American commitment to preserving China's territorial integrity and the Open Door policy, though it contradicted anti-imperialist sentiments at home. The rebellion reinforced the U.S. role as a Pacific power committed to protecting its economic interests.",
+      "quote": {
+        "text": "a group of Chinese insurgents, the Righteous and Harmonious Fists—also known as the Boxer Rebellion (1899)—fought to expel all western nations and their influences from China.",
+        "translation_en": "",
+        "locator": "603"
+      },
+      "themes": [],
+      "themes_proposed": [
+        "military-intervention"
+      ],
+      "emphasis": 3,
+      "framing_notes": "The textbook presents the Boxer intervention as a necessary defense of American trade interests and the Open Door principle, without critically examining the colonial context that sparked the rebellion. Divergence-watch (descriptive): the same episode is China's own cn-boxer-protocol, taught with the themes heroism, defeat-reckoning and unequal-treaty — the Boxers' 'fearless spirit of sacrifice,' the razed Dagu forts, and the 450-million-tael indemnity that followed are entirely absent from this telling, which treats the intervention as routine and its aftermath as settled by the troop deployment itself.",
+      "source": {
+        "title": "U.S. History (OpenStax) (pp. 600-612)",
+        "publisher": "OpenStax / Rice University",
+        "year": 2019,
+        "grade": "college",
+        "url": "https://openstax.org/details/books/us-history",
+        "kind": "official-textbook"
+      },
+      "status": "verified",
+      "alignment": {
+        "global_key": "boxer-rebellion-1900"
+      }
+    },
+    {
+      "id": "us-panama-canal",
+      "country": "US",
+      "subject": "national-history",
+      "title": {
+        "en": "Roosevelt Supports Panamanian Revolution to Build Canal",
+        "local": "Roosevelt Supports Panamanian Revolution to Build Canal"
+      },
+      "date": {
+        "start": 1903,
+        "end": 1914,
+        "precision": "year",
+        "display": "1903-1914"
+      },
+      "location": [
+        "Panama",
+        "Colombia",
+        "United States"
+      ],
+      "actors": [
+        "President Theodore Roosevelt",
+        "Panamanian revolutionaries",
+        "Colombia"
+      ],
+      "summary_as_taught": "After Colombia rejected a treaty to lease land for a canal, President Roosevelt maneuvered to support a Panamanian revolution. He sent warships to block Colombian troops, recognized the new nation of Panama within a week, and negotiated a lease for the canal zone. Construction began in 1904 and was completed in 1914, using lock-system engineering and new mosquito-control measures to reduce disease. Roosevelt personally visited the site, becoming the first sitting president to travel abroad, and the canal became a symbol of American engineering prowess and imperial reach.",
+      "quote": {
+        "text": "He traveled to Panama where he visited the construction site, taking a turn at the steam shovel and removing dirt.",
+        "translation_en": "",
+        "locator": "607"
+      },
+      "themes": [
+        "builders"
+      ],
+      "emphasis": 5,
+      "framing_notes": "The textbook portrays Roosevelt's actions as decisive and effective, downplaying the coercive and imperial nature of the intervention — the steam-shovel photo-op is presented with unqualified 'can-do' celebration, not as a cautionary tale, so the power-hunger theme (reserved for episodes the textbook itself frames as a warning) is not used here despite the coercion involved.",
+      "source": {
+        "title": "U.S. History (OpenStax) (pp. 600-612)",
+        "publisher": "OpenStax / Rice University",
+        "year": 2019,
+        "grade": "college",
+        "url": "https://openstax.org/details/books/us-history",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-roosevelt-corollary",
+      "country": "US",
+      "subject": "national-history",
+      "title": {
+        "en": "Roosevelt Corollary Declares U.S. Police Power in Hemisphere",
+        "local": "Roosevelt Corollary Declares U.S. Police Power in Hemisphere"
+      },
+      "date": {
+        "start": 1904,
+        "precision": "year",
+        "display": "1904"
+      },
+      "location": [
+        "Western Hemisphere",
+        "Latin America"
+      ],
+      "actors": [
+        "President Theodore Roosevelt",
+        "Latin American nations",
+        "European powers"
+      ],
+      "summary_as_taught": "In 1904, Roosevelt announced the Roosevelt Corollary to the Monroe Doctrine, asserting the right of the United States to intervene in Latin America to correct 'chronic wrongdoing' or instability. The corollary transformed the Monroe Doctrine from a policy of noninterference into a justification for American imperialism. It was immediately applied to establish protectorates over Cuba and Panama and to manage the Dominican Republic's customs. The policy strained relations with Latin America and was used by later presidents to justify interventions in Haiti, Nicaragua, and elsewhere.",
+      "quote": {
+        "text": "...the adherence of the United States to the Monroe Doctrine may force the United States, however, reluctantly, in flagrant cases of such wrongdoing or impotence, to the exercise of an international police power.",
+        "translation_en": "",
+        "locator": "609"
+      },
+      "themes": [],
+      "emphasis": 5,
+      "framing_notes": "The textbook presents the Roosevelt Corollary with its own language as a key shift in U.S. foreign policy, noting both the rationale and the long-term consequences of American interventionism — 'strained relations,' a dozen-plus military interventions in the next twenty years, and the later Good Neighbor Policy that renounced it. The quote from Roosevelt's own speech captures the paternalistic, self-justifying tone.",
+      "source": {
+        "title": "U.S. History (OpenStax) (pp. 600-612)",
+        "publisher": "OpenStax / Rice University",
+        "year": 2019,
+        "grade": "college",
+        "url": "https://openstax.org/details/books/us-history",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-dollar-diplomacy",
+      "country": "US",
+      "subject": "national-history",
+      "title": {
+        "en": "Taft’s Dollar Diplomacy Substitutes Dollars for Bullets",
+        "local": "Taft’s Dollar Diplomacy Substitutes Dollars for Bullets"
+      },
+      "date": {
+        "start": 1909,
+        "end": 1913,
+        "precision": "year",
+        "display": "1909-1913"
+      },
+      "location": [
+        "Central America",
+        "Nicaragua",
+        "China",
+        "Japan"
+      ],
+      "actors": [
+        "President William Howard Taft",
+        "American businessmen",
+        "Nicaragua"
+      ],
+      "summary_as_taught": "President Taft announced a policy to 'substitute dollars for bullets,' using American economic might to influence foreign affairs. He paid off Central American debts to European nations, making them indebted to the United States, and when Nicaragua resisted, he sent warships to force agreement. In Asia, Taft tried to expand the Open Door policy into Manchuria, but met resistance from Russia and Japan. His policies created nationalist resentment in Central America and heightened tensions with Japan, while failing to achieve a stable balance of power.",
+      "quote": {
+        "text": "“substitute dollars for bullets”",
+        "translation_en": "",
+        "locator": "610"
+      },
+      "themes": [],
+      "themes_proposed": [
+        "economic-coercion"
+      ],
+      "emphasis": 3,
+      "framing_notes": "The textbook presents dollar diplomacy as a less aggressive but still coercive approach, highlighting its mixed results and the unintended consequences in both Latin America and Asia. The quote is short but emblematic.",
+      "source": {
+        "title": "U.S. History (OpenStax) (pp. 600-612)",
+        "publisher": "OpenStax / Rice University",
+        "year": 2019,
+        "grade": "college",
+        "url": "https://openstax.org/details/books/us-history",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    }
+  ]
+}

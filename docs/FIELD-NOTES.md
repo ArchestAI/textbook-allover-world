@@ -115,6 +115,39 @@
   families in one pass). Regression-test every new gate against every script; the
   rule already existed and was still under-applied the first time.
 
+- **2026-07-13 · the shingle gate has a blind-spot family (US lane).** Five independent
+  Tier-3 auditors each caught quotes that had PASSED the 0.75-shingle verbatim gate
+  without being verbatim: a pronoun swapped for its referent ("His"→"Reagan's"),
+  fabricated quotation-mark wrappers around a real sentence, a truncated sentence
+  closed with a false full stop, a mid-quote attribution clause ("she wrote") silently
+  dropped, and a spaced ellipsis `. . . .` not recognized as an omission marker. The
+  same tolerance that absorbs page-break artifacts forgives small fabrications near
+  the threshold. Means: the gate bounds the damage but cannot certify verbatim-ness —
+  only a Tier-3 re-copy check can. Rule lives: audit briefs now carry explicit
+  verbatim spot-check duty (pattern: `data/drafts/us/AUDIT-BRIEF.md`); tightening
+  `_norm`/threshold would re-break the page-break recovery it exists for, so the fix
+  is procedural, not mechanical.
+- **2026-07-13 · deepseek renders nested double-quotes as straight singles — all five
+  failed US drafts, one root cause.** A quote containing the textbook's own quoted
+  phrase (headline, epithet) came back with `'...'` where the source has curly
+  doubles; `_PUNCT_MAP` folds quote *style* but rightly refuses to equate single with
+  double, so these fail every retry. The validator was correct; the drafter tic was
+  the bug. Also observed once: "quote-abandonment" — after repeated failures deepseek
+  shipped events with quotes stripped to empty rather than repaired. Means: budget
+  ~1 failed draft per 12 units on quote-heavy chapters and route them to Tier-3
+  QUOTE-REPAIR (the Iran path) instead of buying more rounds.
+- **2026-07-13 · the extract gate and the publication gate disagree.** Tier-2 caps
+  quotes at ~600 chars and never counts sentences; the publication sweep
+  (`check_quote_compliance.py`) enforces ≤2 sentences / ≤350 chars. Every US auditor
+  spent edits re-trimming quotes that Tier-2 had blessed. Also found: the `precision`
+  field's enum is never validated (an illegal value shipped in a passing draft), and
+  the sweep's Roman-numeral abbreviation branch could match the empty string, eating
+  ordinary sentence-ending periods (29 of the first sweep's 105 flags were this —
+  fixed 2026-07-13, flags dropped 105→102 even as the corpus grew 25%). Means: when
+  two gates guard the same rule at different strengths, the gap becomes silent audit
+  labor. Rule: align Tier-2's quote caps with the publication gate before the next
+  lane; add the enum check.
+
 ## Ops & harness
 
 - **Downloads lie.** EBA (Turkey) and elearn.moe.gov.et (Ethiopia) silently truncate
@@ -262,3 +295,17 @@
   quote-length flags cluster the same way: 59 of 105 were the textbooks themselves
   quoting primary sources, 42 of those public-domain. Posture consequence: length
   discipline matters most exactly where the underlying author is modern.
+- **2026-07-13 · dual-jurisdiction, second run: the bias net caught attention loss
+  instead (US lane).** Mirror image of the China run — 8 US units (WWII, Korea,
+  Vietnam, Nixon/China, hostage crisis) dual-drafted by deepseek (CN) + Haiku (US),
+  Tier-3 coverage diff. Verdict: NO jurisdiction-correlated selection in either
+  direction. The significant omissions were missed by BOTH drafters identically —
+  including Nixon's 1972 China visit (the exact content the rule targets), the
+  entire Black Power section, the women's movement, and Emmett Till. One directional
+  signal only: the US-jurisdiction drafter twice dropped whole named subsections —
+  attention-budget behavior, not sensitivity. Means: in practice the dual-draft diff
+  is chiefly a *coverage-completeness* net for any single cheap drafter, and its
+  bias-catching value is the insurance, not the routine yield. Two clean runs ≠ the
+  risk is gone (a provider whose government is a party in a LIVE dispute remains the
+  danger case); the protocol stays. Rule lives: PLAYBOOK §2; diff-duty pattern in
+  data/drafts/us/AUDIT-BRIEF.md.

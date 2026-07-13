@@ -1,0 +1,248 @@
+{
+ "_note": "LLM-DRAFT extraction by deepseek/deepseek-v4-flash; mechanically validated (quotes verbatim, vocab, schema). PENDING semantic audit before status 'verified'.",
+ "extractor": {
+  "provider": "deepseek",
+  "model": "deepseek-v4-flash",
+  "attempts": [
+   {
+    "round": 0,
+    "usage": {
+     "prompt_tokens": 13256,
+     "completion_tokens": 5505,
+     "total_tokens": 18761,
+     "prompt_tokens_details": {
+      "cached_tokens": 5504
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 3172
+     },
+     "prompt_cache_hit_tokens": 5504,
+     "prompt_cache_miss_tokens": 7752
+    },
+    "secs": 50.7,
+    "problems": []
+   }
+  ]
+ },
+ "events": [
+  {
+   "id": "us-worlds-fair-1893",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "The World's Columbian Exposition Introduces the Electric Age",
+    "local": "The World's Columbian Exposition Introduces the Electric Age"
+   },
+   "date": {
+    "start": 1893,
+    "precision": "year",
+    "display": "1893"
+   },
+   "location": [
+    "Chicago, Illinois"
+   ],
+   "actors": [
+    "President Grover Cleveland",
+    "General Electric",
+    "Westinghouse Electric Company"
+   ],
+   "summary_as_taught": "The Chicago World's Fair of 1893, commemorating the four hundredth anniversary of Columbus's voyage, was a potent symbol of the Industrial Age. President Cleveland pressed a button to start the machinery and electricity, showcasing alternating current and neon lights. The fair captured the excitement and optimism of the machine age, even as the nation spiraled into a severe depression, laying groundwork for the labor movement.",
+   "quote": {
+    "text": "\"The electric age was ushered into being in this last decade of the nineteenth century today when President Cleveland, by pressing a button, started the mighty machinery, rushing waters and revolving wheels in the World's Columbian exhibition.\"",
+    "translation_en": "",
+    "locator": "p. 471"
+   },
+   "themes": [
+    "knowledge-quest"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter opens with the fair as a symbol of technological optimism, but immediately contrasts it with the economic depression and labor unrest, setting up a tension between progress and its costs. Divergence-watch: China's world-history chapter on the Second Industrial Revolution names the United States (with Germany) as the wave's leading country, but frames electricity/steel as a capitalist-system-level shift; this US telling stays at the level of the individual inventor and the marvel of the machine.",
+   "alignment": {
+    "also": ["industrial-revolution"]
+   },
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 471-482)",
+    "publisher": "OpenStax / Rice University",
+    "year": 2021,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-telephone-patent-1876",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "Alexander Graham Bell Patents the Telephone",
+    "local": "Alexander Graham Bell Patents the Telephone"
+   },
+   "date": {
+    "start": 1876,
+    "precision": "year",
+    "display": "1876"
+   },
+   "location": [
+    "United States"
+   ],
+   "actors": [
+    "Alexander Graham Bell",
+    "Thomas Edison",
+    "Western Union",
+    "American Telephone and Telegraph Company"
+   ],
+   "summary_as_taught": "Alexander Graham Bell patented the telephone in 1876 and, with financiers, created the National Bell Telephone Company. Western Union initially declined Bell's invention but later commissioned Edison to improve it, then sold Edison's version to Bell. The Bell Company became AT&T, and by 1900 over 1.35 million telephones were in use, ending rural isolation and connecting the nation.",
+   "quote": {
+    "text": "Quickly and inexorably, technology was bringing the country into closer contact, changing forever the rural isolation that had defined America since its beginnings.",
+    "translation_en": "",
+    "locator": "p. 476"
+   },
+   "themes": [
+    "knowledge-quest"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The telephone is presented as a transformative communication technology, with emphasis on the business battles and the eventual monopoly of AT&T, reflecting broader themes of corporate consolidation.",
+   "alignment": {
+    "also": ["industrial-revolution"]
+   },
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 471-482)",
+    "publisher": "OpenStax / Rice University",
+    "year": 2021,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-edison-light-bulb-1879",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "Thomas Edison Invents the Incandescent Light Bulb and Battles Westinghouse",
+    "local": "Thomas Edison Invents the Incandescent Light Bulb and Battles Westinghouse"
+   },
+   "date": {
+    "start": 1879,
+    "end": 1882,
+    "precision": "year",
+    "display": "1879 (invention); 1882 (Edison Electric Illuminating Company)"
+   },
+   "location": [
+    "Menlo Park, New Jersey",
+    "New York City"
+   ],
+   "actors": [
+    "Thomas Edison",
+    "J. P. Morgan",
+    "George Westinghouse"
+   ],
+   "summary_as_taught": "Edison invented the practical incandescent light bulb in 1879 after testing thousands of materials. With J.P. Morgan's backing, he created the Edison Electric Illuminating Company in 1882, supplying DC current to New York City. George Westinghouse later promoted AC current, which could travel farther, leading to a public relations battle. Edison's company eventually merged into General Electric.",
+   "quote": {
+    "text": "He allegedly explored over six thousand different materials for the filament, before stumbling upon carbonized cotton thread as the ideal substance.",
+    "translation_en": "",
+    "locator": "p. 477"
+   },
+   "themes": [
+    "knowledge-quest"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Edison is portrayed as the quintessential inventor, but the narrative also highlights the business and legal battles over AC vs. DC, underscoring the commercial exploitation of inventions.",
+   "alignment": {
+    "also": ["industrial-revolution"]
+   },
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 471-482)",
+    "publisher": "OpenStax / Rice University",
+    "year": 2021,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-carnegie-gospel-of-wealth",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "Andrew Carnegie Promotes Philanthropy in The Gospel of Wealth",
+    "local": "Andrew Carnegie Promotes Philanthropy in The Gospel of Wealth"
+   },
+   "date": {
+    "start": 1889,
+    "precision": "year",
+    "display": "1889 (publication)"
+   },
+   "location": [
+    "Pittsburgh, Pennsylvania"
+   ],
+   "actors": [
+    "Andrew Carnegie"
+   ],
+   "summary_as_taught": "Andrew Carnegie, a Scottish immigrant who rose from poverty to dominate the steel industry, wrote The Gospel of Wealth in 1889. He argued that the wealthy had a moral duty to use their fortunes for the public good, funding libraries, hospitals, and colleges. Carnegie's rags-to-riches story and his philanthropy served as a model for industrialists, though his business practices were often harsh.",
+   "quote": {
+    "text": "\"Poor and restricted are our opportunities in this life; narrow our horizon; our best work most imperfect; but rich men should be thankful for one inestimable boon.\"",
+    "translation_en": "",
+    "locator": "p. 480"
+   },
+   "themes": [
+    "generosity"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter presents Carnegie as a complex figure: a ruthless businessman who also championed philanthropy. The Gospel of Wealth is quoted at length, emphasizing the ideal of giving back, though the text also notes his exploitative labor practices (later in the chapter).",
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 471-482)",
+    "publisher": "OpenStax / Rice University",
+    "year": 2021,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-rockefeller-standard-oil",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "John D. Rockefeller Builds the Standard Oil Monopoly",
+    "local": "John D. Rockefeller Builds the Standard Oil Monopoly"
+   },
+   "date": {
+    "start": 1870,
+    "end": 1882,
+    "precision": "year",
+    "display": "1870 (Standard Oil founded); 1882 (trust created)"
+   },
+   "location": [
+    "Cleveland, Ohio"
+   ],
+   "actors": [
+    "John D. Rockefeller"
+   ],
+   "summary_as_taught": "John D. Rockefeller used horizontal and vertical integration to create the Standard Oil Company, which by 1879 controlled 95% of U.S. oil refining. He secured discounted freight rates from railroads, drove competitors out of business, and formed a trust in 1882 to manage his holdings. Critics called it the most grasping monopoly in history, but Rockefeller lowered kerosene prices by 80%.",
+   "quote": {
+    "text": "\"When the nineteenth century shall have passed into history, the impartial eyes of the reviewers will be amazed to find that the U.S. . . . tolerated the presence of the most gigantic, the most cruel, impudent, pitiless and grasping monopoly that ever fastened itself upon a country.\"",
+    "translation_en": "",
+    "locator": "p. 481"
+   },
+   "themes": [
+    "power-hunger"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Rockefeller is portrayed as a ruthless monopolist, but the text also notes that his efficiency lowered prices. The chapter uses the term 'robber baron' and includes contemporary criticism, framing the monopoly as a cautionary tale about unchecked corporate power.",
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 471-482)",
+    "publisher": "OpenStax / Rice University",
+    "year": 2021,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  }
+ ]
+}

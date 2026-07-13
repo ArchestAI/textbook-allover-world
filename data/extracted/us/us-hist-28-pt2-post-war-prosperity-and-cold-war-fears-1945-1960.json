@@ -1,0 +1,373 @@
+{
+  "_note": "Tier-3 audit: dual-jurisdiction merge of deepseek (CN-jurisdiction) draft + Haiku (US-jurisdiction) .dual draft, cross-checked against source. Suburbanization/Levittown, Montgomery, and the Eisenhower/New Look presidency were found by both drafters and merged; Rock and Roll and the Hollywood Blacklist restored from the CN-jurisdiction draft (the US-jurisdiction draft did not surface either); Brown v. Board and the Little Rock Nine, split into two events by the US-jurisdiction draft, were re-merged (matching the CN-jurisdiction draft's single event) to fit the 3-8 event cap. The auditor added two events from an entirely uncovered section ('Early Victories' — Jackie Robinson, the Morgan/Shelley/Sweatt cases) and the Emmett Till murder, both textbook-weighted passages neither drafter surfaced. See CONSOLIDATION-LEDGER.md.",
+  "events": [
+    {
+      "id": "us-eisenhower-presidency-new-look",
+      "country": "US",
+      "subject": "national-history",
+      "title": {
+        "en": "The Eisenhower Presidency and the New Look",
+        "local": ""
+      },
+      "date": {
+        "start": 1952,
+        "end": 1961,
+        "precision": "era",
+        "display": "1952-1961"
+      },
+      "location": [
+        "United States"
+      ],
+      "actors": [
+        "Dwight D. Eisenhower",
+        "Adlai Stevenson",
+        "Richard M. Nixon",
+        "John Foster Dulles"
+      ],
+      "summary_as_taught": "Elected in 1952 on a promise to end the Korean War, Eisenhower governed as a nonpartisan moderate — balancing the budget while expanding Social Security, disliking McCarthy's tactics without confronting him, avoiding new wars in Indochina, Hungary, and Suez alike. His 'New Look' traded conventional forces for a nuclear arsenal built around 'massive retaliation,' so devastating an attacker could never respond, some called it Mutually Assured Destruction; the chapter closes his story with his own 1961 farewell warning about the 'military-industrial complex' he himself had helped build, and the civil-defense pamphlets and Sputnik-driven science funding that kept ordinary Americans living inside that same nuclear anxiety.",
+      "quote": {
+        "text": "He maintained high levels of defense spending but, in his farewell speech in 1961, warned about the growth of the military-industrial complex, the matrix of relationships between officials in the Department of Defense and executives in the defense industry who all benefited from increases in defense spending.",
+        "locator": "p. 773"
+      },
+      "themes": [
+        "power-hunger"
+      ],
+      "emphasis": 4,
+      "framing_notes": "Uses Eisenhower's own farewell warning as the chapter's verdict on his era, letting the man who built the security state supply its critique. Found by both drafts independently and merged here.",
+      "alignment": {
+        "global_key": "cold-war",
+        "wikidata": "Q8683"
+      },
+      "source": {
+        "title": "U.S. History (OpenStax) (pp. 772-790)",
+        "publisher": "OpenStax, Rice University",
+        "year": 2014,
+        "grade": "college",
+        "url": "https://openstax.org/details/books/us-history",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-suburbanization-levittown",
+      "country": "US",
+      "subject": "national-history",
+      "title": {
+        "en": "Suburbanization and Levittown",
+        "local": ""
+      },
+      "date": {
+        "start": 1947,
+        "end": 1960,
+        "precision": "era",
+        "display": "1947-1960"
+      },
+      "location": [
+        "Levittown, New York",
+        "New Jersey and Pennsylvania",
+        "suburbs nationwide"
+      ],
+      "actors": [
+        "William Levitt",
+        "GI Bill beneficiaries",
+        "suburban families"
+      ],
+      "summary_as_taught": "A postwar housing shortage, GI Bill mortgages, and William Levitt's prefabricated construction — houses built and painted in a day — turned homeownership from 43.6 percent of Americans in 1940 to almost 62 percent by 1960; Levittown's $8,000 houses sold a thousand in a single day, and the suburbs grew 46 percent in the 1950s alone, dragging highways, second cars, and drive-through culture behind them. The chapter names the cost directly: neighborhoods enforced conformity down to clothesline rules, and Levitt wrote restrictive covenants into his contracts to keep his communities White.",
+      "quote": {
+        "text": "Levittown homes were similar in other ways as well; most were owned by White families. Levitt used restrictive language in his agreements with potential homeowners to ensure that only White people would live in his communities.",
+        "locator": "p. 777"
+      },
+      "themes": [
+        "common-life",
+        "builders"
+      ],
+      "emphasis": 4,
+      "framing_notes": "Tells the American Dream and its racial exclusion as one continuous story rather than two, naming Levitt's covenants as plainly as his $8,000 price tag. Found by both drafts independently and merged here.",
+      "source": {
+        "title": "U.S. History (OpenStax) (pp. 772-790)",
+        "publisher": "OpenStax, Rice University",
+        "year": 2014,
+        "grade": "college",
+        "url": "https://openstax.org/details/books/us-history",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-rock-and-roll",
+      "country": "US",
+      "subject": "national-history",
+      "title": {
+        "en": "Rock and Roll and Youth Rebellion",
+        "local": ""
+      },
+      "date": {
+        "start": 1954,
+        "end": 1956,
+        "precision": "era",
+        "display": "1954-1956"
+      },
+      "location": [
+        "Cleveland, Ohio",
+        "New York",
+        "United States (national radio and television)"
+      ],
+      "actors": [
+        "Sister Rosetta Tharpe",
+        "Alan Freed",
+        "Bill Haley and His Comets",
+        "Elvis Presley",
+        "Chuck Berry"
+      ],
+      "summary_as_taught": "Rhythm and blues made by Black artists — Sister Rosetta Tharpe's 'Strange Things Happening Everyday' and Ike Turner's band's 'Rocket 88' both claim the title of first rock and roll record — crossed into White teen culture once disc jockey Alan Freed named the genre and Bill Haley's 'Rock Around the Clock' gave it an anthem in 1954. The chapter reads the music two ways at once: a genuine crossing of the color line, as White teens sought out Chuck Berry and Little Richard, and a source of adult alarm strong enough that television cameras kept Elvis Presley's hips off screen even as more than two-thirds of 1956 radio airplay was rock and roll.",
+      "quote": {
+        "text": "When Elvis Presley appeared on The Ed Sullivan Show, a popular television variety program, the camera deliberately focused on his torso and did not show his swiveling hips or legs shaking in time to the music.",
+        "locator": "p. 781"
+      },
+      "themes": [
+        "art-soul"
+      ],
+      "emphasis": 3,
+      "framing_notes": "Credits Black originators by name before their White popularizers, treating commercial crossover as both appropriation and genuine boundary-crossing at once. Restored from the CN-jurisdiction draft; the US-jurisdiction draft did not surface this passage.",
+      "source": {
+        "title": "U.S. History (OpenStax) (pp. 772-790)",
+        "publisher": "OpenStax, Rice University",
+        "year": 2014,
+        "grade": "college",
+        "url": "https://openstax.org/details/books/us-history",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-hollywood-blacklist",
+      "country": "US",
+      "subject": "national-history",
+      "title": {
+        "en": "The Hollywood Blacklist and HUAC",
+        "local": ""
+      },
+      "date": {
+        "start": 1947,
+        "end": 1950,
+        "precision": "era",
+        "display": "1947-1950s"
+      },
+      "location": [
+        "Hollywood, California",
+        "Washington, D.C."
+      ],
+      "actors": [
+        "House Un-American Activities Committee (HUAC)",
+        "the Hollywood Ten",
+        "Bertolt Brecht",
+        "Edward Dmytryk"
+      ],
+      "summary_as_taught": "When HUAC called eleven 'unfriendly witnesses' to testify on Communism in the film industry in October 1947, only playwright Bertolt Brecht answered; the other ten refused, were cited for contempt, and within a day studio executives barred the 'Hollywood Ten' from work until they swore they were not Communists. More than three hundred actors, writers, directors, and musicians eventually landed on the industry blacklist — some never worked again, others wrote or directed under assumed names for years.",
+      "quote": {
+        "text": "When eleven “unfriendly witnesses” were called to testify before Congress about Communism in the film industry in October 1947, only playwright Bertolt Brecht answered questions.",
+        "locator": "p. 782"
+      },
+      "themes": [
+        "justice-cry"
+      ],
+      "emphasis": 3,
+      "framing_notes": "Presented plainly as a chilling effect on free expression rather than a security success — the chapter does not linger on whether any of the accused were actually Communists. Restored from the CN-jurisdiction draft; the US-jurisdiction draft did not surface this passage.",
+      "source": {
+        "title": "U.S. History (OpenStax) (pp. 772-790)",
+        "publisher": "OpenStax, Rice University",
+        "year": 2014,
+        "grade": "college",
+        "url": "https://openstax.org/details/books/us-history",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-early-civil-rights-victories",
+      "country": "US",
+      "subject": "national-history",
+      "title": {
+        "en": "Early Postwar Civil Rights Victories",
+        "local": ""
+      },
+      "date": {
+        "start": 1944,
+        "end": 1950,
+        "precision": "era",
+        "display": "1944-1950"
+      },
+      "location": [
+        "Virginia",
+        "Texas",
+        "Brooklyn, New York",
+        "London, United Kingdom (1948 Olympics)"
+      ],
+      "actors": [
+        "Irene Morgan",
+        "Heman Marion Sweatt",
+        "Thurgood Marshall",
+        "Jackie Robinson",
+        "Alice Coachman"
+      ],
+      "summary_as_taught": "Before Brown, the chapter tracks a string of narrower wins that African Americans built through courts and stadiums alike: Irene Morgan's 1946 Supreme Court victory over Virginia's bus segregation, followed by the interracial 'Journey of Reconciliation' testing it; Shelley v. Kraemer (1948) barring courts from enforcing racial housing covenants; and Sweatt v. Painter (1950), where the Court rejected a hastily built separate Black law school as no substitute for the University of Texas's own. Outside the courts, Jackie Robinson broke Major League Baseball's color line at first base for the Brooklyn Dodgers on April 15, 1947, and Alice Coachman became the first Black woman to win Olympic gold in 1948 — symbolic cracks, the chapter says plainly, in a still-standing wall.",
+      "quote": {
+        "text": "On April 15, 1947, Jackie Robinson started for the Brooklyn Dodgers, playing first base. He was the first African American to play baseball in the National League, breaking the color barrier.",
+        "locator": "p. 785"
+      },
+      "themes": [
+        "justice-cry",
+        "heroism"
+      ],
+      "emphasis": 4,
+      "framing_notes": "Added by the auditor: neither draft surfaced this named section ('Early Victories'), though it is the direct legal and cultural runway to Brown v. Board two pages later and the chapter itself calls these wins 'mere cracks in the wall of segregation' rather than the finished story.",
+      "source": {
+        "title": "U.S. History (OpenStax) (pp. 772-790)",
+        "publisher": "OpenStax, Rice University",
+        "year": 2014,
+        "grade": "college",
+        "url": "https://openstax.org/details/books/us-history",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-brown-v-board-little-rock",
+      "country": "US",
+      "subject": "national-history",
+      "title": {
+        "en": "Brown v. Board of Education and the Little Rock Crisis",
+        "local": ""
+      },
+      "date": {
+        "start": 1954,
+        "end": 1959,
+        "precision": "era",
+        "display": "1954-1959"
+      },
+      "location": [
+        "Topeka, Kansas",
+        "Little Rock, Arkansas"
+      ],
+      "actors": [
+        "Thurgood Marshall",
+        "Earl Warren",
+        "the Little Rock Nine",
+        "Elizabeth Eckford",
+        "Orval Faubus",
+        "Dwight D. Eisenhower"
+      ],
+      "summary_as_taught": "Using sociological evidence from Kenneth Clark and Gunnar Myrdal, NAACP counsel Thurgood Marshall persuaded a unanimous Supreme Court in 1954 that segregated schools made Black children feel inferior even where facilities were equal, overturning Plessy v. Ferguson — but 'all deliberate speed' proved slow, and it took Arkansas Governor Orval Faubus calling out the National Guard against nine Black teenagers, fifteen-year-old Elizabeth Eckford turned away alone into a threatening White crowd, before Eisenhower federalized the Guard and sent the 101st Airborne to walk the Little Rock Nine to class — the first federal troops protecting Black rights in the South since Reconstruction. Marshall himself, reflecting decades later, is quoted refusing any easy ending: the courts alone were never the 'final solution.'",
+      "quote": {
+        "text": "Be aware of that myth, that everything is going to be all right. Don’t give in.",
+        "locator": "p. 787"
+      },
+      "themes": [
+        "justice-cry",
+        "rule-of-law",
+        "sacrifice"
+      ],
+      "emphasis": 5,
+      "framing_notes": "Runs the legal victory and the years of enforced defiance it took to make it real as one continuous story, closing on Marshall's own later warning against the myth that the fight had been won — restored to a single event here (matching the CN-jurisdiction draft's original scope) after the US-jurisdiction draft split it in two, to keep this unit within the 3-8 event cap; no material from either draft was dropped, only recombined.",
+      "source": {
+        "title": "U.S. History (OpenStax) (pp. 772-790)",
+        "publisher": "OpenStax, Rice University",
+        "year": 2014,
+        "grade": "college",
+        "url": "https://openstax.org/details/books/us-history",
+        "kind": "official-textbook"
+      },
+      "status": "verified",
+      "alignment": {
+        "global_key": "us-civil-rights-movement"
+      }
+    },
+    {
+      "id": "us-emmett-till-murder",
+      "country": "US",
+      "subject": "national-history",
+      "title": {
+        "en": "The Murder of Emmett Till",
+        "local": ""
+      },
+      "date": {
+        "start": 1955,
+        "precision": "month",
+        "display": "August 1955"
+      },
+      "location": [
+        "Money, Mississippi"
+      ],
+      "actors": [
+        "Emmett Till",
+        "Mamie Till (Till's mother)"
+      ],
+      "summary_as_taught": "A fourteen-year-old from Chicago visiting relatives in Mississippi, Emmett Till was abducted at night days after a remark to a White woman in a store; his beaten and mutilated body was pulled from a river three days later. The chapter gives his mother's choice its own weight: she insisted on an open casket 'to reveal the brutality of southern racism,' and the murder of a child guilty of nothing more than a casual remark, followed by the acquittal of the two men who admitted killing him, seized the nation's attention in a way the chapter directly credits with moving Rosa Parks toward the stand she would take four months later.",
+      "quote": {
+        "text": "Till’s mother insisted on an open-casket funeral; she wished to use her son’s body to reveal the brutality of southern racism. The murder of a child who had been guilty of no more than a casual remark captured the nation’s attention, as did the acquittal of the two men who admitted killing him.",
+        "locator": "p. 788"
+      },
+      "themes": [
+        "martyrdom",
+        "justice-cry"
+      ],
+      "emphasis": 5,
+      "framing_notes": "Added by the auditor: both drafts mentioned Till only in passing as Montgomery's backstory, but the chapter gives his mother's decision and its national effect its own paragraph and its most emotionally direct language in this unit — exactly the kind of textbook-weighted, moving material the audit brief asks to be surfaced on its own rather than folded into an adjacent event.",
+      "source": {
+        "title": "U.S. History (OpenStax) (pp. 772-790)",
+        "publisher": "OpenStax, Rice University",
+        "year": 2014,
+        "grade": "college",
+        "url": "https://openstax.org/details/books/us-history",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-montgomery-bus-boycott",
+      "country": "US",
+      "subject": "national-history",
+      "title": {
+        "en": "The Montgomery Bus Boycott",
+        "local": ""
+      },
+      "date": {
+        "start": 1955,
+        "end": 1956,
+        "precision": "era",
+        "display": "December 1955 - December 1956"
+      },
+      "location": [
+        "Montgomery, Alabama"
+      ],
+      "actors": [
+        "Rosa Parks",
+        "Martin Luther King Jr.",
+        "Women's Political Council"
+      ],
+      "summary_as_taught": "When NAACP member Rosa Parks was arrested on December 1, 1955, for refusing to give up her bus seat, the Women's Political Council organized a boycott that kept forty thousand Black riders off Montgomery's buses on its very first day and, sustained by carpools, discounted Black-owned taxis, and walking, held for 381 days under a young minister named Martin Luther King Jr. The chapter credits the Women's Political Council's organizing as much as the ministers who rallied their congregations, and closes on the courts, not just the crowds: an Alabama federal court and then the Supreme Court itself ruled the segregation ordinance unconstitutional.",
+      "quote": {
+        "text": "On December 1, 1955, Rosa Parks refused to give her seat to a White man, and the Montgomery police arrested her.",
+        "locator": "p. 790"
+      },
+      "themes": [
+        "justice-cry",
+        "endurance"
+      ],
+      "emphasis": 5,
+      "framing_notes": "Names Parks as a deliberate NAACP actor rather than a spontaneous tired woman, and credits the Women's Political Council's organizing infrastructure over individual heroism alone. Found by both drafts independently and merged here.",
+      "source": {
+        "title": "U.S. History (OpenStax) (pp. 772-790)",
+        "publisher": "OpenStax, Rice University",
+        "year": 2014,
+        "grade": "college",
+        "url": "https://openstax.org/details/books/us-history",
+        "kind": "official-textbook"
+      },
+      "status": "verified",
+      "alignment": {
+        "global_key": "us-civil-rights-movement"
+      }
+    }
+  ]
+}

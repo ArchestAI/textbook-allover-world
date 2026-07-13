@@ -1,368 +1,371 @@
 {
- "events": [
-  {
-   "id": "cn-berlin-crises-blockade-to-wall",
-   "country": "CN",
-   "subject": "world-history",
-   "title": {
-    "en": "The Berlin Crises: From Blockade to Wall (1948–1961)",
-    "local": "柏林危机：从封锁到柏林墙"
-   },
-   "date": {
-    "start": 1948,
-    "end": 1961,
-    "precision": "era",
-    "display": "1948–1961 (First and Second Berlin Crises)"
-   },
-   "location": [
-    "Berlin, Germany",
-    "West Berlin",
-    "East Germany"
-   ],
-   "actors": [
-    "United States",
-    "Soviet Union",
-    "United Kingdom",
-    "France",
-    "East Germany (GDR)"
-   ],
-   "summary_as_taught": "In June 1948 the Western powers reformed the currency in their occupation zones, and the Soviet Union retaliated by blockading West Berlin, cutting off its water, land and electricity; the United States answered with an airlift, and the textbook calls this the first serious US-Soviet confrontation of the Cold War, one that made Germany's division unavoidable. A decade later the Soviet Union again demanded the Western powers leave Berlin, triggering the Second Berlin Crisis; in August 1961 East Germany built a 154-kilometer barrier of wire and concrete around West Berlin — the Berlin Wall. American armored units faced Soviet tanks at the new wall, but both sides avoided direct combat. The chapter presents both crises as expressions of one underlying conflict: national interests and ideologies incompatible enough to turn wartime allies into Cold War adversaries.",
-   "quote": {
-    "text": "1961年8月12—13日，东德在西柏林周围拉起一道全长约154千米的路障和铁丝网，后来改建成水泥墙。这就是“柏林墙”。",
-    "translation_en": "On August 12–13, 1961, East Germany erected a barrier of roadblocks and barbed wire, about 154 kilometers long, around West Berlin, which was later rebuilt into a concrete wall. This was the 'Berlin Wall.'",
-    "locator": "p. 111"
-   },
-   "themes": [],
-   "emphasis": 4,
-   "framing_notes": "The two crises are presented as bookends of one story — Germany's Cold War division — with the underlying analysis (clashing national interests and ideologies turning allies into adversaries) given once, before either crisis is narrated. Both sides are shown avoiding direct combat at the Wall, a restraint the chapter notes without editorializing on it. This event merges what the coverage-diff flagged as a haiku-only 1961 Wall entry into deepseek's original 1948 Blockade event, since the textbook itself treats them as one continuous Berlin story (First and Second Berlin Crises), rather than adding a thirteenth event past the validator's 8-event ceiling.",
-   "alignment": {
-    "global_key": "cold-war"
-   },
-   "source": {
-    "title": "普通高中教科书 历史 必修 中外历史纲要（下） — Outline of Chinese and World History, Vol. II (World History) (pp. 114-138)",
-    "publisher": "人民教育出版社 (People's Education Press)",
-    "year": 2019,
-    "grade": "Grade 10 (senior high, compulsory)",
-    "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec47ff37-71bf-4a88-b4da-f934d0cc40ea&catalogType=tchMaterial&subCatalog=tchMaterial",
-    "kind": "official-textbook"
-   },
-   "status": "verified"
-  },
-  {
-   "id": "cn-cuban-missile-crisis",
-   "country": "CN",
-   "subject": "world-history",
-   "title": {
-    "en": "Cuban Missile Crisis",
-    "local": "古巴导弹危机"
-   },
-   "date": {
-    "start": 1962,
-    "precision": "month",
-    "display": "October 1962"
-   },
-   "location": [
-    "Cuba",
-    "Soviet Union",
-    "United States"
-   ],
-   "actors": [
-    "John F. Kennedy",
-    "Nikita Khrushchev"
-   ],
-   "summary_as_taught": "In October 1962, the US accused the Soviet Union of deploying missiles in Cuba, triggering the most dangerous crisis of the Cold War. The US imposed a naval 'quarantine' and both superpowers stood at the brink of nuclear war. Through secret negotiations the crisis was resolved without either side firing a shot — the textbook's example of superpowers who, despite irreconcilable class antagonism, could still find common ground to avert war.",
-   "quote": {
-    "text": "1962年10月，美国指责苏联在古巴部署导弹，苏联否认，古巴导弹危机爆发。",
-    "translation_en": "In October 1962, the United States accused the Soviet Union of deploying missiles in Cuba, the Soviet Union denied it, and the Cuban Missile Crisis erupted.",
-    "locator": "p. 112"
-   },
-   "themes": [],
-   "emphasis": 5,
-   "framing_notes": "Presented as the moment of highest nuclear risk in the Cold War, but resolved through restraint and secret diplomacy rather than victory or defeat — the textbook quotes Khrushchev's own memoirs to make the point that Kennedy and he 'found common ground' despite irreconcilable class antagonism.",
-   "alignment": {
-    "global_key": "cold-war"
-   },
-   "source": {
-    "title": "普通高中教科书 历史 必修 中外历史纲要（下） — Outline of Chinese and World History, Vol. II (World History) (pp. 114-138)",
-    "publisher": "人民教育出版社 (People's Education Press)",
-    "year": 2019,
-    "grade": "Grade 10 (senior high, compulsory)",
-    "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec47ff37-71bf-4a88-b4da-f934d0cc40ea&catalogType=tchMaterial&subCatalog=tchMaterial",
-    "kind": "official-textbook"
-   },
-   "status": "verified"
-  },
-  {
-   "id": "cn-us-civil-rights",
-   "country": "CN",
-   "subject": "world-history",
-   "title": {
-    "en": "The US Civil Rights Movement and the 1964 Civil Rights Act",
-    "local": "美国黑人民权运动与1964年民权法"
-   },
-   "date": {
-    "start": 1955,
-    "end": 1964,
-    "precision": "decade",
-    "display": "1955–1964 (from the Montgomery bus boycott to the Civil Rights Act)"
-   },
-   "location": [
-    "United States"
-   ],
-   "actors": [
-    "Rosa Parks",
-    "Martin Luther King Jr.",
-    "US Congress"
-   ],
-   "summary_as_taught": "The textbook describes the long persistence of racial discrimination in the US — segregation in public places, literacy tests used to strip Black voters of the franchise — despite slavery's abolition after the Civil War. It highlights Rosa Parks' 1955 refusal to give up her bus seat, which sparked the Montgomery boycott, and Martin Luther King's 1963 'I Have a Dream' speech before 250,000 people, as the movement that finally forced Congress to pass the 1964 Civil Rights Act outlawing segregation and discrimination. The chapter files this alongside the era's other social movements — women's rights, anti-Vietnam War protest — as pressure that reshaped capitalist societies without overturning the property relations beneath their inequality.",
-   "quote": {
-    "text": "美国1964年民权法规定：任何人均有权在公共场所或地方享有自由，不得因种族、肤色、宗教或出身国籍受到任何形式的歧视或隔离",
-    "translation_en": "The US Civil Rights Act of 1964 stipulates: All persons shall be entitled to the full and equal enjoyment of the goods, services, facilities, and privileges of any place of public accommodation, without discrimination or segregation on the ground of race, color, religion, or national origin.",
-    "locator": "p. 118"
-   },
-   "themes": [
-    "justice-cry"
-   ],
-   "emphasis": 4,
-   "framing_notes": "Presented as a successful social struggle that forced real legal change, but explicitly framed as one of several post-war movements (alongside women's rights and anti-war protest) that pressured capitalist states without touching the underlying property relations the chapter blames for persistent inequality.",
-   "source": {
-    "title": "普通高中教科书 历史 必修 中外历史纲要（下） — Outline of Chinese and World History, Vol. II (World History) (pp. 114-138)",
-    "publisher": "人民教育出版社 (People's Education Press)",
-    "year": 2019,
-    "grade": "Grade 10 (senior high, compulsory)",
-    "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec47ff37-71bf-4a88-b4da-f934d0cc40ea&catalogType=tchMaterial&subCatalog=tchMaterial",
-    "kind": "official-textbook"
-   },
-   "status": "verified"
-  },
-  {
-   "id": "cn-prague-spring-1968",
-   "country": "CN",
-   "subject": "world-history",
-   "title": {
-    "en": "The Prague Spring, Crushed",
-    "local": "布拉格之春"
-   },
-   "date": {
-    "start": 1968,
-    "precision": "year",
-    "display": "1968"
-   },
-   "location": [
-    "Prague, Czechoslovakia",
-    "Czechoslovakia"
-   ],
-   "actors": [
-    "Communist Party of Czechoslovakia",
-    "Soviet Union",
-    "Warsaw Pact"
-   ],
-   "summary_as_taught": "In 1968 the Czechoslovak Communist Party issued an Action Program calling for greater socialist democracy, reform of the party's own leadership structure, a planned market economy, and an independent foreign policy — a reform movement that came to be called the 'Prague Spring.' The Soviet Union could not tolerate it: Warsaw Pact forces invaded and occupied Czechoslovakia, strangling the reform. The chapter places this within its wider verdict on Eastern Europe: none of the bloc's reform attempts broke free of the Soviet model before the system's own crisis arrived in the 1980s.",
-   "quote": {
-    "text": "1968年，捷克斯洛伐克共产党提出改革的《行动纲领》，主张发扬社会主义民主，改革党的领导体制，建设有计划的市场经济体制，独立制定对外政策等。这场改革运动被称为“布拉格之春”。苏联对此不能容忍，出兵占领了捷克斯洛伐克，扼杀了改革。",
-    "translation_en": "In 1968, the Communist Party of Czechoslovakia put forward a reform 'Action Program,' advocating the promotion of socialist democracy, reform of the Party's leadership system, the building of a planned market economy, and an independent foreign policy, among other things. This reform movement came to be called the 'Prague Spring.' The Soviet Union could not tolerate this, and sent troops to occupy Czechoslovakia, strangling the reform.",
-    "locator": "p. 123"
-   },
-   "themes": [
-    "thwarted-reform"
-   ],
-   "emphasis": 3,
-   "framing_notes": "Named explicitly as the 'Prague Spring' and illustrated with a photo of Soviet tanks entering Prague — the only Warsaw Pact military intervention this chapter narrates by name. By contrast, the 1956 Hungarian uprising against Soviet control, a comparable Eastern-bloc crisis just twelve years earlier, is not named anywhere in this unit: 'Hungary' appears only inside economic and membership lists (the Warsaw Pact map, a 1968–73 growth statistic, the roster of 1989–92 transitions), never as a 1956 event of its own. Divergence-watch: the silence is total — no euphemism stands in for it either.",
-   "alignment": {
-    "global_key": "cold-war"
-   },
-   "source": {
-    "title": "普通高中教科书 历史 必修 中外历史纲要（下） — Outline of Chinese and World History, Vol. II (World History) (pp. 114-138)",
-    "publisher": "人民教育出版社 (People's Education Press)",
-    "year": 2019,
-    "grade": "Grade 10 (senior high, compulsory)",
-    "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec47ff37-71bf-4a88-b4da-f934d0cc40ea&catalogType=tchMaterial&subCatalog=tchMaterial",
-    "kind": "official-textbook"
-   },
-   "status": "verified"
-  },
-  {
-   "id": "cn-soviet-collapse",
-   "country": "CN",
-   "subject": "world-history",
-   "title": {
-    "en": "Soviet Development, Reform, and Collapse (1956–1991)",
-    "local": "苏联的发展、改革与解体"
-   },
-   "date": {
-    "start": 1956,
-    "end": 1991,
-    "precision": "era",
-    "display": "1956–1991"
-   },
-   "location": [
-    "Soviet Union"
-   ],
-   "actors": [
-    "Nikita Khrushchev",
-    "Leonid Brezhnev",
-    "Mikhail Gorbachev",
-    "Boris Yeltsin",
-    "Communist Party of the Soviet Union"
-   ],
-   "summary_as_taught": "After Stalin's death, Khrushchev's leadership tried to reform the old system — rehabilitating victims of false charges, stressing collective leadership, and injecting some market elements into agriculture and industry — achievements crowned by Sputnik, the world's first satellite, in 1957, though they never broke the planned-economy model. Khrushchev's 1956 secret report on Stalin's 'cult of personality' shattered the old reverence but, the textbook notes, never gave a full and scientific accounting of Stalin's merits and faults, leaving serious after-effects. Brezhnev's later 'new economic mechanism' amounted to patching, not structural change, and stagnation set in. When Gorbachev's economic reforms from 1985 achieved little, he pivoted to the political system — abandoning the Communist Party's leading role, adopting a multi-party system, discarding Marxist guidance — unleashing an ideological confusion and nationalist separatism that neither he nor a failed August 1991 coup could contain; the Soviet Union dissolved on 26 December 1991, and with it the Cold War and the bipolar order both ended.",
-   "quote": {
-    "text": "苏联解体，两极格局崩溃，持续近半个世纪的冷战随之结束。",
-    "translation_en": "The Soviet Union disintegrated, the bipolar structure collapsed, and the Cold War that had lasted nearly half a century came to an end.",
-    "locator": "p. 113"
-   },
-   "themes": [],
-   "themes_proposed": [
-    "reform-unravels"
-   ],
-   "emphasis": 5,
-   "framing_notes": "The chapter tells this story twice — once (quoted here) as the Cold War's own ending in the international-order lesson, once with fuller domestic detail (Khrushchev to Gorbachev) in the socialist-countries lesson — and both times frames the collapse as resulting from abandoning Party leadership and socialist direction under Western 'peaceful evolution' pressure, not merely personal error. Proposed theme: 'reform-unravels' — a reform that spirals past its own control and dissolves the very system it meant to save; distinct from 'thwarted-reform' (crushed by an outside force before it could act) because here nothing external stops it.",
-   "alignment": {
-    "global_key": "cold-war"
-   },
-   "source": {
-    "title": "普通高中教科书 历史 必修 中外历史纲要（下） — Outline of Chinese and World History, Vol. II (World History) (pp. 114-138)",
-    "publisher": "人民教育出版社 (People's Education Press)",
-    "year": 2019,
-    "grade": "Grade 10 (senior high, compulsory)",
-    "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec47ff37-71bf-4a88-b4da-f934d0cc40ea&catalogType=tchMaterial&subCatalog=tchMaterial",
-    "kind": "official-textbook"
-   },
-   "status": "verified"
-  },
-  {
-   "id": "cn-reform-and-opening",
-   "country": "CN",
-   "subject": "world-history",
-   "title": {
-    "en": "China's Reform and Opening-Up (1978–2021)",
-    "local": "中国的改革开放"
-   },
-   "date": {
-    "start": 1978,
-    "end": 2021,
-    "precision": "era",
-    "display": "1978–2021 (from the Third Plenary Session to the first centenary goal)"
-   },
-   "location": [
-    "China"
-   ],
-   "actors": [
-    "Deng Xiaoping",
-    "Xi Jinping",
-    "Chinese Communist Party"
-   ],
-   "summary_as_taught": "At the end of 1978 the Communist Party held the Third Plenary Session of its Eleventh Central Committee and made the great decision for reform and opening-up; starting from rural reform, China went on to build a socialist market economy. By 2018, the textbook reports, China's GDP had passed 90 trillion yuan, holding second place in the world and contributing nearly 30% of global growth, with grain output reaching 657.9 billion kilograms and rapid gains in high-speed rail, roads, ports and innovation. In 2021 Xi Jinping declared that China had achieved its first centenary goal and fully built a moderately prosperous society, and was advancing toward the second centenary goal of a fully developed socialist modern country. The textbook presents this success as proof of socialism's own vitality, placed directly against the Soviet Union's collapse narrated earlier in the same two lessons.",
-   "quote": {
-    "text": "1978 年底，中国共产党召开十一届三中全会，作出改革开放的伟大决策。",
-    "translation_en": "At the end of 1978, the Chinese Communist Party convened the Third Plenary Session of the 11th Central Committee and made the great decision of reform and opening-up.",
-    "locator": "p. 124"
-   },
-   "themes": [
-    "reform"
-   ],
-   "emphasis": 5,
-   "framing_notes": "This is the two-lesson sequence's celebratory climax, framed explicitly against the Soviet and Eastern European collapse narrated moments earlier — reform that succeeded, beside reform that failed. Success is measured almost entirely in economic and infrastructure statistics (GDP rank, growth contribution, grain output, high-speed rail) rather than individual stories; a companion event in the xb1 institutions volume (cn-1978-third-plenum) covers the same 1978 decision from the domestic-governance angle with its own quote.",
-   "source": {
-    "title": "普通高中教科书 历史 必修 中外历史纲要（下） — Outline of Chinese and World History, Vol. II (World History) (pp. 114-138)",
-    "publisher": "人民教育出版社 (People's Education Press)",
-    "year": 2019,
-    "grade": "Grade 10 (senior high, compulsory)",
-    "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec47ff37-71bf-4a88-b4da-f934d0cc40ea&catalogType=tchMaterial&subCatalog=tchMaterial",
-    "kind": "official-textbook"
-   },
-   "status": "verified"
-  },
-  {
-   "id": "cn-indian-independence",
-   "country": "CN",
-   "subject": "world-history",
-   "title": {
-    "en": "Indian Independence and the Partition of India",
-    "local": "印度独立与印巴分治"
-   },
-   "date": {
-    "start": 1947,
-    "precision": "year",
-    "display": "1947"
-   },
-   "location": [
-    "India",
-    "Pakistan"
-   ],
-   "actors": [
-    "Mahatma Gandhi",
-    "Jawaharlal Nehru",
-    "Muhammad Ali Jinnah",
-    "British Empire"
-   ],
-   "summary_as_taught": "The textbook describes the rise of the Indian independence movement under Gandhi and Nehru's Congress and Jinnah's Muslim League, with soldiers' and workers' struggles rising up everywhere. Under pressure from this widespread resistance, Britain agreed to independence in 1947, but partition created India and Pakistan as separate dominions; both became republics in the 1950s. A British viceroy's aide is quoted comparing 1947 India to a burning, ammunition-laden ship that had to be put out before the fire reached the magazine — the textbook's chosen illustration of imperial urgency.",
-   "quote": {
-    "text": "1947 年3 月的印度是一艘舱中满载弹药而在大洋中着火的船。",
-    "translation_en": "India in March 1947 was a ship loaded with ammunition on fire in the ocean.",
-    "locator": "p. 126"
-   },
-   "themes": [
-    "liberation"
-   ],
-   "emphasis": 4,
-   "framing_notes": "Emphasizes popular resistance (named as 'soldiers and workers' struggles', not only elite politics) and British desperation via the ship-on-fire quote, presenting independence as the movement's achievement rather than a gift. Divergence-watch: unlike India's own textbook, which closes this story with Gandhi's January 1948 assassination as a martyr's death, this chapter does not mention it at all — the story ends at 1947 independence and 1950s republican status for both states.",
-   "source": {
-    "title": "普通高中教科书 历史 必修 中外历史纲要（下） — Outline of Chinese and World History, Vol. II (World History) (pp. 114-138)",
-    "publisher": "人民教育出版社 (People's Education Press)",
-    "year": 2019,
-    "grade": "Grade 10 (senior high, compulsory)",
-    "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec47ff37-71bf-4a88-b4da-f934d0cc40ea&catalogType=tchMaterial&subCatalog=tchMaterial",
-    "kind": "official-textbook"
-   },
-   "status": "verified"
-  },
-  {
-   "id": "cn-algeria-independence",
-   "country": "CN",
-   "subject": "world-history",
-   "title": {
-    "en": "Algeria's War of Independence (1954–1962)",
-    "local": "阿尔及利亚独立战争"
-   },
-   "date": {
-    "start": 1954,
-    "end": 1962,
-    "precision": "year",
-    "display": "1954–1962"
-   },
-   "location": [
-    "Algeria",
-    "France"
-   ],
-   "actors": [
-    "National Liberation Front (FLN)",
-    "France",
-    "Charles de Gaulle"
-   ],
-   "summary_as_taught": "In 1954 Algeria's National Liberation Front took up arms against French colonial rule. France paid a heavy price in lives and resources for the long war, fueling an anti-war movement at home and destabilizing French politics until de Gaulle's government was forced to change course. A primary-source excerpt in the chapter shows the settlement's actual terms — full sovereignty for Algeria, but with France keeping mining rights and a fifteen-year lease on the Mers el-Kébir naval base — and in 1962 Algeria became independent.",
-   "quote": {
-    "text": "1954年，阿尔及利亚成立民族解放阵线，领导民族解放军与法国殖民者进行了艰苦卓绝的武装斗争。法国付出了沉重的人力、物力代价，导致国内反战运动高涨，政局不稳，戴高乐政府不得不调整对阿尔及利亚的殖民政策。1962年，阿尔及利亚独立。",
-    "translation_en": "In 1954, Algeria formed the National Liberation Front, which led the National Liberation Army in an arduous armed struggle against the French colonizers. France paid a heavy price in manpower and material, leading to a surge in the domestic anti-war movement and political instability; the de Gaulle government had no choice but to adjust its colonial policy toward Algeria. In 1962, Algeria became independent.",
-    "locator": "p. 127"
-   },
-   "themes": [
-    "liberation"
-   ],
-   "emphasis": 4,
-   "framing_notes": "Unlike Egypt's own textbook, which centers Cairo's material and diplomatic backing of the FLN as a causal thread running through Egypt's own 1956 crisis, China's chapter tells Algeria's independence as a bilateral France-Algeria story — armed struggle, French cost, de Gaulle's negotiated withdrawal — without mentioning Arab or wider Third-World support. The accompanying primary source (the 1962 exchange of letters) is included mainly to show that full sovereignty still left France with mining rights and the Mers el-Kébir lease, a detail the chapter presents without comment.",
-   "alignment": {
-    "global_key": "national-liberation"
-   },
-   "source": {
-    "title": "普通高中教科书 历史 必修 中外历史纲要（下） — Outline of Chinese and World History, Vol. II (World History) (pp. 114-138)",
-    "publisher": "人民教育出版社 (People's Education Press)",
-    "year": 2019,
-    "grade": "Grade 10 (senior high, compulsory)",
-    "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec47ff37-71bf-4a88-b4da-f934d0cc40ea&catalogType=tchMaterial&subCatalog=tchMaterial",
-    "kind": "official-textbook"
-   },
-   "status": "verified"
-  }
- ]
+  "events": [
+    {
+      "id": "cn-berlin-crises-blockade-to-wall",
+      "country": "CN",
+      "subject": "world-history",
+      "title": {
+        "en": "The Berlin Crises: From Blockade to Wall (1948–1961)",
+        "local": "柏林危机：从封锁到柏林墙"
+      },
+      "date": {
+        "start": 1948,
+        "end": 1961,
+        "precision": "era",
+        "display": "1948–1961 (First and Second Berlin Crises)"
+      },
+      "location": [
+        "Berlin, Germany",
+        "West Berlin",
+        "East Germany"
+      ],
+      "actors": [
+        "United States",
+        "Soviet Union",
+        "United Kingdom",
+        "France",
+        "East Germany (GDR)"
+      ],
+      "summary_as_taught": "In June 1948 the Western powers reformed the currency in their occupation zones, and the Soviet Union retaliated by blockading West Berlin, cutting off its water, land and electricity; the United States answered with an airlift, and the textbook calls this the first serious US-Soviet confrontation of the Cold War, one that made Germany's division unavoidable. A decade later the Soviet Union again demanded the Western powers leave Berlin, triggering the Second Berlin Crisis; in August 1961 East Germany built a 154-kilometer barrier of wire and concrete around West Berlin — the Berlin Wall. American armored units faced Soviet tanks at the new wall, but both sides avoided direct combat. The chapter presents both crises as expressions of one underlying conflict: national interests and ideologies incompatible enough to turn wartime allies into Cold War adversaries.",
+      "quote": {
+        "text": "1961年8月12—13日，东德在西柏林周围拉起一道全长约154千米的路障和铁丝网，后来改建成水泥墙。这就是“柏林墙”。",
+        "translation_en": "On August 12–13, 1961, East Germany erected a barrier of roadblocks and barbed wire, about 154 kilometers long, around West Berlin, which was later rebuilt into a concrete wall. This was the 'Berlin Wall.'",
+        "locator": "p. 111"
+      },
+      "themes": [],
+      "emphasis": 4,
+      "framing_notes": "The two crises are presented as bookends of one story — Germany's Cold War division — with the underlying analysis (clashing national interests and ideologies turning allies into adversaries) given once, before either crisis is narrated. Both sides are shown avoiding direct combat at the Wall, a restraint the chapter notes without editorializing on it. This event merges what the coverage-diff flagged as a haiku-only 1961 Wall entry into deepseek's original 1948 Blockade event, since the textbook itself treats them as one continuous Berlin story (First and Second Berlin Crises), rather than adding a thirteenth event past the validator's 8-event ceiling.",
+      "alignment": {
+        "global_key": "cold-war"
+      },
+      "source": {
+        "title": "普通高中教科书 历史 必修 中外历史纲要（下） — Outline of Chinese and World History, Vol. II (World History) (pp. 114-138)",
+        "publisher": "人民教育出版社 (People's Education Press)",
+        "year": 2019,
+        "grade": "Grade 10 (senior high, compulsory)",
+        "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec47ff37-71bf-4a88-b4da-f934d0cc40ea&catalogType=tchMaterial&subCatalog=tchMaterial",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "cn-cuban-missile-crisis",
+      "country": "CN",
+      "subject": "world-history",
+      "title": {
+        "en": "Cuban Missile Crisis",
+        "local": "古巴导弹危机"
+      },
+      "date": {
+        "start": 1962,
+        "precision": "month",
+        "display": "October 1962"
+      },
+      "location": [
+        "Cuba",
+        "Soviet Union",
+        "United States"
+      ],
+      "actors": [
+        "John F. Kennedy",
+        "Nikita Khrushchev"
+      ],
+      "summary_as_taught": "In October 1962, the US accused the Soviet Union of deploying missiles in Cuba, triggering the most dangerous crisis of the Cold War. The US imposed a naval 'quarantine' and both superpowers stood at the brink of nuclear war. Through secret negotiations the crisis was resolved without either side firing a shot — the textbook's example of superpowers who, despite irreconcilable class antagonism, could still find common ground to avert war.",
+      "quote": {
+        "text": "1962年10月，美国指责苏联在古巴部署导弹，苏联否认，古巴导弹危机爆发。",
+        "translation_en": "In October 1962, the United States accused the Soviet Union of deploying missiles in Cuba, the Soviet Union denied it, and the Cuban Missile Crisis erupted.",
+        "locator": "p. 112"
+      },
+      "themes": [],
+      "emphasis": 5,
+      "framing_notes": "Presented as the moment of highest nuclear risk in the Cold War, but resolved through restraint and secret diplomacy rather than victory or defeat — the textbook quotes Khrushchev's own memoirs to make the point that Kennedy and he 'found common ground' despite irreconcilable class antagonism.",
+      "alignment": {
+        "global_key": "cold-war"
+      },
+      "source": {
+        "title": "普通高中教科书 历史 必修 中外历史纲要（下） — Outline of Chinese and World History, Vol. II (World History) (pp. 114-138)",
+        "publisher": "人民教育出版社 (People's Education Press)",
+        "year": 2019,
+        "grade": "Grade 10 (senior high, compulsory)",
+        "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec47ff37-71bf-4a88-b4da-f934d0cc40ea&catalogType=tchMaterial&subCatalog=tchMaterial",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "cn-us-civil-rights",
+      "country": "CN",
+      "subject": "world-history",
+      "title": {
+        "en": "The US Civil Rights Movement and the 1964 Civil Rights Act",
+        "local": "美国黑人民权运动与1964年民权法"
+      },
+      "date": {
+        "start": 1955,
+        "end": 1964,
+        "precision": "decade",
+        "display": "1955–1964 (from the Montgomery bus boycott to the Civil Rights Act)"
+      },
+      "location": [
+        "United States"
+      ],
+      "actors": [
+        "Rosa Parks",
+        "Martin Luther King Jr.",
+        "US Congress"
+      ],
+      "summary_as_taught": "The textbook describes the long persistence of racial discrimination in the US — segregation in public places, literacy tests used to strip Black voters of the franchise — despite slavery's abolition after the Civil War. It highlights Rosa Parks' 1955 refusal to give up her bus seat, which sparked the Montgomery boycott, and Martin Luther King's 1963 'I Have a Dream' speech before 250,000 people, as the movement that finally forced Congress to pass the 1964 Civil Rights Act outlawing segregation and discrimination. The chapter files this alongside the era's other social movements — women's rights, anti-Vietnam War protest — as pressure that reshaped capitalist societies without overturning the property relations beneath their inequality.",
+      "quote": {
+        "text": "美国1964年民权法规定：任何人均有权在公共场所或地方享有自由，不得因种族、肤色、宗教或出身国籍受到任何形式的歧视或隔离",
+        "translation_en": "The US Civil Rights Act of 1964 stipulates: All persons shall be entitled to the full and equal enjoyment of the goods, services, facilities, and privileges of any place of public accommodation, without discrimination or segregation on the ground of race, color, religion, or national origin.",
+        "locator": "p. 118"
+      },
+      "themes": [
+        "justice-cry"
+      ],
+      "emphasis": 4,
+      "framing_notes": "Presented as a successful social struggle that forced real legal change, but explicitly framed as one of several post-war movements (alongside women's rights and anti-war protest) that pressured capitalist states without touching the underlying property relations the chapter blames for persistent inequality.",
+      "source": {
+        "title": "普通高中教科书 历史 必修 中外历史纲要（下） — Outline of Chinese and World History, Vol. II (World History) (pp. 114-138)",
+        "publisher": "人民教育出版社 (People's Education Press)",
+        "year": 2019,
+        "grade": "Grade 10 (senior high, compulsory)",
+        "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec47ff37-71bf-4a88-b4da-f934d0cc40ea&catalogType=tchMaterial&subCatalog=tchMaterial",
+        "kind": "official-textbook"
+      },
+      "status": "verified",
+      "alignment": {
+        "global_key": "us-civil-rights-movement"
+      }
+    },
+    {
+      "id": "cn-prague-spring-1968",
+      "country": "CN",
+      "subject": "world-history",
+      "title": {
+        "en": "The Prague Spring, Crushed",
+        "local": "布拉格之春"
+      },
+      "date": {
+        "start": 1968,
+        "precision": "year",
+        "display": "1968"
+      },
+      "location": [
+        "Prague, Czechoslovakia",
+        "Czechoslovakia"
+      ],
+      "actors": [
+        "Communist Party of Czechoslovakia",
+        "Soviet Union",
+        "Warsaw Pact"
+      ],
+      "summary_as_taught": "In 1968 the Czechoslovak Communist Party issued an Action Program calling for greater socialist democracy, reform of the party's own leadership structure, a planned market economy, and an independent foreign policy — a reform movement that came to be called the 'Prague Spring.' The Soviet Union could not tolerate it: Warsaw Pact forces invaded and occupied Czechoslovakia, strangling the reform. The chapter places this within its wider verdict on Eastern Europe: none of the bloc's reform attempts broke free of the Soviet model before the system's own crisis arrived in the 1980s.",
+      "quote": {
+        "text": "1968年，捷克斯洛伐克共产党提出改革的《行动纲领》，主张发扬社会主义民主，改革党的领导体制，建设有计划的市场经济体制，独立制定对外政策等。这场改革运动被称为“布拉格之春”。苏联对此不能容忍，出兵占领了捷克斯洛伐克，扼杀了改革。",
+        "translation_en": "In 1968, the Communist Party of Czechoslovakia put forward a reform 'Action Program,' advocating the promotion of socialist democracy, reform of the Party's leadership system, the building of a planned market economy, and an independent foreign policy, among other things. This reform movement came to be called the 'Prague Spring.' The Soviet Union could not tolerate this, and sent troops to occupy Czechoslovakia, strangling the reform.",
+        "locator": "p. 123"
+      },
+      "themes": [
+        "thwarted-reform"
+      ],
+      "emphasis": 3,
+      "framing_notes": "Named explicitly as the 'Prague Spring' and illustrated with a photo of Soviet tanks entering Prague — the only Warsaw Pact military intervention this chapter narrates by name. By contrast, the 1956 Hungarian uprising against Soviet control, a comparable Eastern-bloc crisis just twelve years earlier, is not named anywhere in this unit: 'Hungary' appears only inside economic and membership lists (the Warsaw Pact map, a 1968–73 growth statistic, the roster of 1989–92 transitions), never as a 1956 event of its own. Divergence-watch: the silence is total — no euphemism stands in for it either.",
+      "alignment": {
+        "global_key": "cold-war"
+      },
+      "source": {
+        "title": "普通高中教科书 历史 必修 中外历史纲要（下） — Outline of Chinese and World History, Vol. II (World History) (pp. 114-138)",
+        "publisher": "人民教育出版社 (People's Education Press)",
+        "year": 2019,
+        "grade": "Grade 10 (senior high, compulsory)",
+        "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec47ff37-71bf-4a88-b4da-f934d0cc40ea&catalogType=tchMaterial&subCatalog=tchMaterial",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "cn-soviet-collapse",
+      "country": "CN",
+      "subject": "world-history",
+      "title": {
+        "en": "Soviet Development, Reform, and Collapse (1956–1991)",
+        "local": "苏联的发展、改革与解体"
+      },
+      "date": {
+        "start": 1956,
+        "end": 1991,
+        "precision": "era",
+        "display": "1956–1991"
+      },
+      "location": [
+        "Soviet Union"
+      ],
+      "actors": [
+        "Nikita Khrushchev",
+        "Leonid Brezhnev",
+        "Mikhail Gorbachev",
+        "Boris Yeltsin",
+        "Communist Party of the Soviet Union"
+      ],
+      "summary_as_taught": "After Stalin's death, Khrushchev's leadership tried to reform the old system — rehabilitating victims of false charges, stressing collective leadership, and injecting some market elements into agriculture and industry — achievements crowned by Sputnik, the world's first satellite, in 1957, though they never broke the planned-economy model. Khrushchev's 1956 secret report on Stalin's 'cult of personality' shattered the old reverence but, the textbook notes, never gave a full and scientific accounting of Stalin's merits and faults, leaving serious after-effects. Brezhnev's later 'new economic mechanism' amounted to patching, not structural change, and stagnation set in. When Gorbachev's economic reforms from 1985 achieved little, he pivoted to the political system — abandoning the Communist Party's leading role, adopting a multi-party system, discarding Marxist guidance — unleashing an ideological confusion and nationalist separatism that neither he nor a failed August 1991 coup could contain; the Soviet Union dissolved on 26 December 1991, and with it the Cold War and the bipolar order both ended.",
+      "quote": {
+        "text": "苏联解体，两极格局崩溃，持续近半个世纪的冷战随之结束。",
+        "translation_en": "The Soviet Union disintegrated, the bipolar structure collapsed, and the Cold War that had lasted nearly half a century came to an end.",
+        "locator": "p. 113"
+      },
+      "themes": [],
+      "themes_proposed": [
+        "reform-unravels"
+      ],
+      "emphasis": 5,
+      "framing_notes": "The chapter tells this story twice — once (quoted here) as the Cold War's own ending in the international-order lesson, once with fuller domestic detail (Khrushchev to Gorbachev) in the socialist-countries lesson — and both times frames the collapse as resulting from abandoning Party leadership and socialist direction under Western 'peaceful evolution' pressure, not merely personal error. Proposed theme: 'reform-unravels' — a reform that spirals past its own control and dissolves the very system it meant to save; distinct from 'thwarted-reform' (crushed by an outside force before it could act) because here nothing external stops it.",
+      "alignment": {
+        "global_key": "cold-war"
+      },
+      "source": {
+        "title": "普通高中教科书 历史 必修 中外历史纲要（下） — Outline of Chinese and World History, Vol. II (World History) (pp. 114-138)",
+        "publisher": "人民教育出版社 (People's Education Press)",
+        "year": 2019,
+        "grade": "Grade 10 (senior high, compulsory)",
+        "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec47ff37-71bf-4a88-b4da-f934d0cc40ea&catalogType=tchMaterial&subCatalog=tchMaterial",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "cn-reform-and-opening",
+      "country": "CN",
+      "subject": "world-history",
+      "title": {
+        "en": "China's Reform and Opening-Up (1978–2021)",
+        "local": "中国的改革开放"
+      },
+      "date": {
+        "start": 1978,
+        "end": 2021,
+        "precision": "era",
+        "display": "1978–2021 (from the Third Plenary Session to the first centenary goal)"
+      },
+      "location": [
+        "China"
+      ],
+      "actors": [
+        "Deng Xiaoping",
+        "Xi Jinping",
+        "Chinese Communist Party"
+      ],
+      "summary_as_taught": "At the end of 1978 the Communist Party held the Third Plenary Session of its Eleventh Central Committee and made the great decision for reform and opening-up; starting from rural reform, China went on to build a socialist market economy. By 2018, the textbook reports, China's GDP had passed 90 trillion yuan, holding second place in the world and contributing nearly 30% of global growth, with grain output reaching 657.9 billion kilograms and rapid gains in high-speed rail, roads, ports and innovation. In 2021 Xi Jinping declared that China had achieved its first centenary goal and fully built a moderately prosperous society, and was advancing toward the second centenary goal of a fully developed socialist modern country. The textbook presents this success as proof of socialism's own vitality, placed directly against the Soviet Union's collapse narrated earlier in the same two lessons.",
+      "quote": {
+        "text": "1978 年底，中国共产党召开十一届三中全会，作出改革开放的伟大决策。",
+        "translation_en": "At the end of 1978, the Chinese Communist Party convened the Third Plenary Session of the 11th Central Committee and made the great decision of reform and opening-up.",
+        "locator": "p. 124"
+      },
+      "themes": [
+        "reform"
+      ],
+      "emphasis": 5,
+      "framing_notes": "This is the two-lesson sequence's celebratory climax, framed explicitly against the Soviet and Eastern European collapse narrated moments earlier — reform that succeeded, beside reform that failed. Success is measured almost entirely in economic and infrastructure statistics (GDP rank, growth contribution, grain output, high-speed rail) rather than individual stories; a companion event in the xb1 institutions volume (cn-1978-third-plenum) covers the same 1978 decision from the domestic-governance angle with its own quote.",
+      "source": {
+        "title": "普通高中教科书 历史 必修 中外历史纲要（下） — Outline of Chinese and World History, Vol. II (World History) (pp. 114-138)",
+        "publisher": "人民教育出版社 (People's Education Press)",
+        "year": 2019,
+        "grade": "Grade 10 (senior high, compulsory)",
+        "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec47ff37-71bf-4a88-b4da-f934d0cc40ea&catalogType=tchMaterial&subCatalog=tchMaterial",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "cn-indian-independence",
+      "country": "CN",
+      "subject": "world-history",
+      "title": {
+        "en": "Indian Independence and the Partition of India",
+        "local": "印度独立与印巴分治"
+      },
+      "date": {
+        "start": 1947,
+        "precision": "year",
+        "display": "1947"
+      },
+      "location": [
+        "India",
+        "Pakistan"
+      ],
+      "actors": [
+        "Mahatma Gandhi",
+        "Jawaharlal Nehru",
+        "Muhammad Ali Jinnah",
+        "British Empire"
+      ],
+      "summary_as_taught": "The textbook describes the rise of the Indian independence movement under Gandhi and Nehru's Congress and Jinnah's Muslim League, with soldiers' and workers' struggles rising up everywhere. Under pressure from this widespread resistance, Britain agreed to independence in 1947, but partition created India and Pakistan as separate dominions; both became republics in the 1950s. A British viceroy's aide is quoted comparing 1947 India to a burning, ammunition-laden ship that had to be put out before the fire reached the magazine — the textbook's chosen illustration of imperial urgency.",
+      "quote": {
+        "text": "1947 年3 月的印度是一艘舱中满载弹药而在大洋中着火的船。",
+        "translation_en": "India in March 1947 was a ship loaded with ammunition on fire in the ocean.",
+        "locator": "p. 126"
+      },
+      "themes": [
+        "liberation"
+      ],
+      "emphasis": 4,
+      "framing_notes": "Emphasizes popular resistance (named as 'soldiers and workers' struggles', not only elite politics) and British desperation via the ship-on-fire quote, presenting independence as the movement's achievement rather than a gift. Divergence-watch: unlike India's own textbook, which closes this story with Gandhi's January 1948 assassination as a martyr's death, this chapter does not mention it at all — the story ends at 1947 independence and 1950s republican status for both states.",
+      "source": {
+        "title": "普通高中教科书 历史 必修 中外历史纲要（下） — Outline of Chinese and World History, Vol. II (World History) (pp. 114-138)",
+        "publisher": "人民教育出版社 (People's Education Press)",
+        "year": 2019,
+        "grade": "Grade 10 (senior high, compulsory)",
+        "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec47ff37-71bf-4a88-b4da-f934d0cc40ea&catalogType=tchMaterial&subCatalog=tchMaterial",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "cn-algeria-independence",
+      "country": "CN",
+      "subject": "world-history",
+      "title": {
+        "en": "Algeria's War of Independence (1954–1962)",
+        "local": "阿尔及利亚独立战争"
+      },
+      "date": {
+        "start": 1954,
+        "end": 1962,
+        "precision": "year",
+        "display": "1954–1962"
+      },
+      "location": [
+        "Algeria",
+        "France"
+      ],
+      "actors": [
+        "National Liberation Front (FLN)",
+        "France",
+        "Charles de Gaulle"
+      ],
+      "summary_as_taught": "In 1954 Algeria's National Liberation Front took up arms against French colonial rule. France paid a heavy price in lives and resources for the long war, fueling an anti-war movement at home and destabilizing French politics until de Gaulle's government was forced to change course. A primary-source excerpt in the chapter shows the settlement's actual terms — full sovereignty for Algeria, but with France keeping mining rights and a fifteen-year lease on the Mers el-Kébir naval base — and in 1962 Algeria became independent.",
+      "quote": {
+        "text": "1954年，阿尔及利亚成立民族解放阵线，领导民族解放军与法国殖民者进行了艰苦卓绝的武装斗争。法国付出了沉重的人力、物力代价，导致国内反战运动高涨，政局不稳，戴高乐政府不得不调整对阿尔及利亚的殖民政策。1962年，阿尔及利亚独立。",
+        "translation_en": "In 1954, Algeria formed the National Liberation Front, which led the National Liberation Army in an arduous armed struggle against the French colonizers. France paid a heavy price in manpower and material, leading to a surge in the domestic anti-war movement and political instability; the de Gaulle government had no choice but to adjust its colonial policy toward Algeria. In 1962, Algeria became independent.",
+        "locator": "p. 127"
+      },
+      "themes": [
+        "liberation"
+      ],
+      "emphasis": 4,
+      "framing_notes": "Unlike Egypt's own textbook, which centers Cairo's material and diplomatic backing of the FLN as a causal thread running through Egypt's own 1956 crisis, China's chapter tells Algeria's independence as a bilateral France-Algeria story — armed struggle, French cost, de Gaulle's negotiated withdrawal — without mentioning Arab or wider Third-World support. The accompanying primary source (the 1962 exchange of letters) is included mainly to show that full sovereignty still left France with mining rights and the Mers el-Kébir lease, a detail the chapter presents without comment.",
+      "alignment": {
+        "global_key": "national-liberation"
+      },
+      "source": {
+        "title": "普通高中教科书 历史 必修 中外历史纲要（下） — Outline of Chinese and World History, Vol. II (World History) (pp. 114-138)",
+        "publisher": "人民教育出版社 (People's Education Press)",
+        "year": 2019,
+        "grade": "Grade 10 (senior high, compulsory)",
+        "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec47ff37-71bf-4a88-b4da-f934d0cc40ea&catalogType=tchMaterial&subCatalog=tchMaterial",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    }
+  ]
 }

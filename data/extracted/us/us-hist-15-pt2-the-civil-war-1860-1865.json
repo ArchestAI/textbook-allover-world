@@ -1,0 +1,248 @@
+{
+  "_note": "REAL EXTRACTION from OpenStax U.S. History ch.15.3-15.4 (pp.397-414); drafted by deepseek/deepseek-v4-flash, audited (Claude) 2026-07-13.",
+  "events": [
+    {
+      "id": "us-emancipation-proclamation",
+      "country": "US",
+      "subject": "national-history",
+      "title": {
+        "en": "Emancipation Proclamation",
+        "local": "Emancipation Proclamation"
+      },
+      "date": {
+        "start": 1863,
+        "precision": "day",
+        "display": "January 1, 1863"
+      },
+      "location": [
+        "United States (rebellious states except those occupied by Union army)"
+      ],
+      "actors": [
+        "President Abraham Lincoln",
+        "Confederate states",
+        "enslaved African Americans",
+        "abolitionists"
+      ],
+      "summary_as_taught": "The textbook presents Lincoln's cautious evolution from prioritizing Union preservation to embracing emancipation as a war aim. The Proclamation, issued after Antietam, declared slaves in rebellious states free but excluded border slave states and Union-occupied areas, reflecting Lincoln's legal strategy. It elevated emancipation as a Union objective, caused euphoria among enslaved people, and deepened Northern divisions, sparking racist backlash including the New York Draft Riots.",
+      "quote": {
+        "text": "That on the first day of January, in the year of our Lord one thousand eight hundred and sixty-three, all persons held as slaves within any State or designated part of a State, the people whereof shall then be in rebellion against the United States, shall be then, thenceforward, and forever free.",
+        "translation_en": "",
+        "locator": "405"
+      },
+      "themes": [
+        "liberation",
+        "justice-cry"
+      ],
+      "emphasis": 5,
+      "framing_notes": "The textbook stresses Lincoln's pragmatism and the Proclamation's limited immediate effect (it freed no one where it could not be enforced), but highlights its symbolic importance as a turning point that redefined the war as a fight against slavery. It also emphasizes Northern division and the racist backlash, particularly the Draft Riots.",
+      "source": {
+        "title": "U.S. History (OpenStax) (pp. 397-414)",
+        "publisher": "Rice University / OpenStax",
+        "year": 2019,
+        "grade": "college / AP",
+        "url": "https://openstax.org/details/books/us-history",
+        "kind": "official-textbook"
+      },
+      "status": "verified",
+      "alignment": {
+        "global_key": "american-civil-war"
+      }
+    },
+    {
+      "id": "us-gettysburg-vicksburg",
+      "country": "US",
+      "subject": "national-history",
+      "title": {
+        "en": "Gettysburg and Vicksburg: The Turning Tide",
+        "local": "Gettysburg and Vicksburg: The Turning Tide"
+      },
+      "date": {
+        "start": 1863,
+        "end": 1863,
+        "precision": "day",
+        "display": "July 1-4, 1863"
+      },
+      "location": [
+        "Gettysburg, Pennsylvania",
+        "Vicksburg, Mississippi"
+      ],
+      "actors": [
+        "General Robert E. Lee",
+        "General Ulysses S. Grant",
+        "General George Meade",
+        "President Abraham Lincoln",
+        "Union and Confederate soldiers"
+      ],
+      "summary_as_taught": "The textbook presents the twin Union victories at Gettysburg and Vicksburg on the same day as the war's decisive turning point. Vicksburg's fall after a siege gave the Union control of the Mississippi, splitting the Confederacy. Gettysburg, the largest battle in North America, ended Lee's invasion of the North with staggering casualties. The textbook then describes Lincoln's Gettysburg Address, which redefined the war's purpose as a 'new birth of freedom' and a test of whether a nation 'conceived in Liberty' can endure.",
+      "quote": {
+        "text": "Four score and seven years ago our fathers brought forth on this continent, a new nation, conceived in Liberty, and dedicated to the proposition that all men are created equal.",
+        "translation_en": "",
+        "locator": "408"
+      },
+      "themes": [
+        "sacrifice",
+        "inner-war"
+      ],
+      "emphasis": 5,
+      "framing_notes": "The chapter treats these as the climactic military events, but the emotional peak is the Gettysburg Address, which is analyzed as a foundational text. The textbook includes the full text and prompts students to interpret 'a new birth of freedom'.",
+      "source": {
+        "title": "U.S. History (OpenStax) (pp. 397-414)",
+        "publisher": "Rice University / OpenStax",
+        "year": 2019,
+        "grade": "college / AP",
+        "url": "https://openstax.org/details/books/us-history",
+        "kind": "official-textbook"
+      },
+      "status": "verified",
+      "alignment": {
+        "global_key": "american-civil-war"
+      }
+    },
+    {
+      "id": "us-nyc-draft-riots",
+      "country": "US",
+      "subject": "national-history",
+      "title": {
+        "en": "New York City Draft Riots",
+        "local": "New York City Draft Riots"
+      },
+      "date": {
+        "start": 1863,
+        "end": 1863,
+        "precision": "day",
+        "display": "July 13-16, 1863"
+      },
+      "location": [
+        "New York City"
+      ],
+      "actors": [
+        "White mobs",
+        "Irish working-class",
+        "African American residents",
+        "federal troops",
+        "President Abraham Lincoln"
+      ],
+      "summary_as_taught": "The textbook presents the Draft Riots as an eruption of White racism and class resentment against the Emancipation Proclamation and the draft. Mobs attacked African Americans and their institutions, including an orphanage, killing over 100 people. The riots ended when federal troops arrived, but they revealed deep Northern division over the war's goals and racial equality.",
+      "quote": {
+        "text": "More than one hundred people died, approximately one thousand were left injured, and about one-fifth of the city’s African American population fled New York in fear.",
+        "translation_en": "",
+        "locator": "406"
+      },
+      "themes": [
+        "inner-war"
+      ],
+      "emphasis": 4,
+      "framing_notes": "The textbook uses this event to complicate the narrative of a unified North fighting for freedom, showing that racism was widespread in the North. It also links the riots to the draft and class tensions.",
+      "source": {
+        "title": "U.S. History (OpenStax) (pp. 397-414)",
+        "publisher": "Rice University / OpenStax",
+        "year": 2019,
+        "grade": "college / AP",
+        "url": "https://openstax.org/details/books/us-history",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-african-american-soldiers",
+      "country": "US",
+      "subject": "national-history",
+      "title": {
+        "en": "African American Soldiers and the Fort Pillow Massacre",
+        "local": "African American Soldiers and the Fort Pillow Massacre"
+      },
+      "date": {
+        "start": 1863,
+        "end": 1864,
+        "precision": "year",
+        "display": "1863-1864"
+      },
+      "location": [
+        "Fort Wagner, South Carolina",
+        "Fort Pillow, Tennessee"
+      ],
+      "actors": [
+        "Fifty-Fourth Massachusetts Regiment",
+        "formerly enslaved soldiers",
+        "General Nathan Bedford Forrest",
+        "Confederate troops",
+        "African American soldiers"
+      ],
+      "summary_as_taught": "The textbook describes the enlistment of over 190,000 African American men as Union soldiers, many formerly enslaved, who fought for liberation despite discrimination in pay and assignments. It highlights the heroism of the Fifty-Fourth Massachusetts at Fort Wagner. It then contrasts this with the Fort Pillow Massacre in April 1864, where Confederate forces under Nathan Bedford Forrest executed African American soldiers after they surrendered, an atrocity that outraged the North and ended prisoner exchanges.",
+      "quote": {
+        "text": "When given the opportunity to serve, many Black regiments did so heroically. One such regiment, the Fifty-Fourth Regiment of Massachusetts Volunteers, distinguished itself at Fort Wagner in South Carolina by fighting valiantly against an entrenched Confederate position.",
+        "translation_en": "",
+        "locator": "410"
+      },
+      "themes": [
+        "heroism",
+        "martyrdom",
+        "justice-cry"
+      ],
+      "emphasis": 4,
+      "framing_notes": "The textbook emphasizes both the valor and the injustice faced by Black soldiers. The Fort Pillow massacre is presented as a war crime that hardened Northern resolve and highlighted the Confederacy's commitment to slavery and white supremacy.",
+      "source": {
+        "title": "U.S. History (OpenStax) (pp. 397-414)",
+        "publisher": "Rice University / OpenStax",
+        "year": 2019,
+        "grade": "college / AP",
+        "url": "https://openstax.org/details/books/us-history",
+        "kind": "official-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-sherman-march-appomattox",
+      "country": "US",
+      "subject": "national-history",
+      "title": {
+        "en": "Sherman's March to the Sea and the Surrender at Appomattox",
+        "local": "Sherman's March to the Sea and the Surrender at Appomattox"
+      },
+      "date": {
+        "start": 1864,
+        "end": 1865,
+        "precision": "month",
+        "display": "September 1864 - April 9, 1865"
+      },
+      "location": [
+        "Atlanta, Georgia",
+        "Savannah, Georgia",
+        "South Carolina",
+        "Appomattox Court House, Virginia"
+      ],
+      "actors": [
+        "General William Tecumseh Sherman",
+        "General Ulysses S. Grant",
+        "General Robert E. Lee",
+        "Union army",
+        "Confederate army",
+        "Dolly Sumner Lunt"
+      ],
+      "summary_as_taught": "The textbook describes the Union's final campaigns under Grant and Sherman, employing total war to break the Confederacy's will. The fall of Atlanta in September 1864 boosted Lincoln's reelection. Sherman's March to the Sea destroyed a swath of the South, burning homes and confiscating resources. The chapter includes a firsthand account from a Georgia widow highlighting the devastation. Finally, Lee's surrender to Grant at Appomattox on April 9, 1865, ended the war after four years and over 600,000 deaths.",
+      "quote": {
+        "text": "Alas! little did I think while trying to save my house from plunder and fire that they were forcing my boys [slaves] from home at the point of the bayonet.",
+        "translation_en": "",
+        "locator": "412"
+      },
+      "themes": [
+        "inner-war",
+        "defeat-reckoning"
+      ],
+      "emphasis": 5,
+      "framing_notes": "The textbook presents total war as a necessary but harsh strategy. The personal account from a Southern woman humanizes the destruction. The ending emphasizes the enormous human cost and the challenges of reconciliation ahead.",
+      "source": {
+        "title": "U.S. History (OpenStax) (pp. 397-414)",
+        "publisher": "Rice University / OpenStax",
+        "year": 2019,
+        "grade": "college / AP",
+        "url": "https://openstax.org/details/books/us-history",
+        "kind": "official-textbook"
+      },
+      "status": "verified",
+      "alignment": {
+        "global_key": "american-civil-war"
+      }
+    }
+  ]
+}

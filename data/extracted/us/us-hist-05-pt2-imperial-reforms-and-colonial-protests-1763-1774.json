@@ -1,0 +1,224 @@
+{
+ "_note": "Tier-3 audit: verified against source pp. 122-138. Normalized locators to 'p. NN' for corpus consistency. Trimmed the Townshend quote (was 498 chars, over the ≤350-char audit rule) to its sharpest clause. Added a verbatim quote to the Boston Tea Party event, which the drafter had left quote-less. Retagged themes twice: dropped 'reform' from the Townshend event (externally imposed taxes, not colonists remaking themselves) in favor of 'popular-sovereignty' (the event is literally the Massachusetts Circular's taxation-without-representation argument); dropped 'justice-cry' from the Boston Massacre (the chapter gives both sides, including John Adams defending the soldiers — not a clean standing-against-injustice story) and dropped 'heroism'/'sacrifice' from the Tea Party (no one died, no named hero — the chapter's own framing is ambivalent, noting not all Patriots supported it); swapped 'defeat-reckoning' on the Coercive Acts (colonists are the ones being punished, not reckoning with their own defeat) for 'rule-of-law', which the chapter itself names verbatim ('the time-honored rule of law').",
+ "events": [
+  {
+   "id": "us-townshend-acts",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "The Townshend Acts and Colonial Non-Importation",
+    "local": "The Townshend Acts and Colonial Non-Importation"
+   },
+   "date": {
+    "start": 1767,
+    "end": 1770,
+    "precision": "year",
+    "display": "1767–1770"
+   },
+   "location": [
+    "American colonies, especially Boston, New York, Philadelphia"
+   ],
+   "actors": [
+    "Charles Townshend",
+    "John Dickinson",
+    "Samuel Adams",
+    "Daughters of Liberty",
+    "Sons of Liberty",
+    "colonial merchants"
+   ],
+   "summary_as_taught": "In 1767, Parliament passed the Townshend Acts, placing duties on imported goods like tea, paper, and glass. Colonists saw this as another assault on their liberty and organized boycotts. Samuel Adams wrote the Massachusetts Circular urging unified protest, and the Daughters of Liberty promoted homespun cloth. The boycott hurt British trade, leading to partial repeal in 1770, but the tea tax remained, setting the stage for further conflict.",
+   "quote": {
+    "text": "the acts made there, imposing duties on the people of this province, with the sole and express purpose of raising a revenue, are infringements of their natural and constitutional rights; because, as they are not represented in the Parliament, his Majesty’s Commons in Britain, by those acts, grant their property without their consent.",
+    "translation_en": "",
+    "locator": "p. 125"
+   },
+   "themes": [
+    "popular-sovereignty"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter emphasizes the colonists' continued loyalty and deference to Parliament even while protesting, and highlights the role of women and ordinary merchants in the boycott. The partial repeal is seen as a victory for colonial unity, though the humble, deferential tone of Adams's own letter is stressed as a sign the colonists still saw themselves as loyal subjects.",
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 122-138)",
+    "publisher": "OpenStax / Rice University",
+    "year": 2014,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-boston-massacre",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "The Boston Massacre",
+    "local": "The Boston Massacre"
+   },
+   "date": {
+    "start": 1770,
+    "precision": "day",
+    "display": "March 5, 1770"
+   },
+   "location": [
+    "Boston, Massachusetts"
+   ],
+   "actors": [
+    "Crispus Attucks",
+    "British soldiers",
+    "Paul Revere",
+    "John Adams",
+    "Sons of Liberty"
+   ],
+   "summary_as_taught": "On March 5, 1770, a crowd of Bostonians confronted British soldiers guarding the customs house. After being pelted with snowballs and rocks, the soldiers fired into the crowd, killing five, including Crispus Attucks, a man of Wampanoag and African descent. The Sons of Liberty used the event as propaganda, while John Adams defended the soldiers in court, arguing the mob was at fault. The incident intensified colonial resentment.",
+   "quote": {
+    "text": "Facts are stubborn things; and whatever may be our wishes, our inclinations, or the dictates of our passions, they cannot alter the state of facts and evidence: nor is the law less stable than the fact; if an assault was made to endanger their lives, the law is clear, they had a right to kill in their own defense.",
+    "translation_en": "",
+    "locator": "p. 129"
+   },
+   "themes": [
+    "martyrdom"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter presents both perspectives: the massacre as a symbol of British tyranny and as a chaotic brawl. It highlights the role of propaganda in shaping memory, noting Paul Revere's engraving that cast the victims as martyrs. Crispus Attucks is identified as the first casualty of the war for independence, but the chapter also gives real weight to John Adams's defense of the soldiers — a deliberately two-sided telling.",
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 122-138)",
+    "publisher": "OpenStax / Rice University",
+    "year": 2014,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-boston-tea-party",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "The Destruction of the Tea: Boston Tea Party",
+    "local": "The Destruction of the Tea: Boston Tea Party"
+   },
+   "date": {
+    "start": 1773,
+    "precision": "day",
+    "display": "December 16, 1773"
+   },
+   "location": [
+    "Boston Harbor, Massachusetts"
+   ],
+   "actors": [
+    "Samuel Adams",
+    "Sons of Liberty",
+    "Thomas Hutchinson",
+    "British East India Company"
+   ],
+   "summary_as_taught": "The Tea Act of 1773 gave the British East India Company a monopoly and lowered tea prices, but colonists saw it as a trick to get them to accept Parliament's right to tax. In Boston, royal governor Thomas Hutchinson insisted the tea be unloaded. On December 16, the Sons of Liberty, some disguised as Mohawks, dumped 342 chests of tea into the harbor. This act of destruction shocked many but also galvanized colonial resistance.",
+   "quote": {
+    "text": "Protected by a crowd of spectators, they systematically dumped all the tea into the harbor, destroying goods worth almost $1 million in today’s dollars, a very significant loss.",
+    "translation_en": "",
+    "locator": "p. 133"
+   },
+   "themes": [],
+   "emphasis": 5,
+   "framing_notes": "The chapter emphasizes the symbolic importance of tea as the last remaining Townshend duty, and frames the destruction as a deliberate act of political theater. It notes that not all colonists — not even all Patriots — supported it, and that people on both sides of the Atlantic were shocked by the wholesale destruction of property. A deliberately ambivalent telling, not a triumphal one.",
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 122-138)",
+    "publisher": "OpenStax / Rice University",
+    "year": 2014,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-coercive-acts",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "The Coercive Acts (Intolerable Acts)",
+    "local": "The Coercive Acts (Intolerable Acts)"
+   },
+   "date": {
+    "start": 1774,
+    "precision": "year",
+    "display": "1774"
+   },
+   "location": [
+    "Massachusetts, Quebec, all colonies"
+   ],
+   "actors": [
+    "Lord North",
+    "King George III",
+    "Parliament"
+   ],
+   "summary_as_taught": "In response to the Boston Tea Party, Parliament passed four Coercive Acts in 1774: the Boston Port Act shut down the harbor, the Massachusetts Government Act placed the colony under royal control, the Administration of Justice Act allowed trials of royal officials to be moved, and the Quartering Act allowed troops in occupied buildings. The Quebec Act, passed simultaneously, expanded Quebec and granted religious tolerance to Catholics, alarming Protestant colonists. American Patriots renamed these the Intolerable Acts, which united the colonies against Britain.",
+   "quote": {
+    "text": "The Americans have tarred and feathered your subjects, plundered your merchants, burnt your ships, denied all obedience to your laws and authority; yet so clement and so long forbearing has our conduct been that it is incumbent on us now to take a different course. Whatever may be the consequences, we must risk something; if we do not, all is over.",
+    "translation_en": "",
+    "locator": "p. 134"
+   },
+   "themes": [
+    "unification",
+    "rule-of-law"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter highlights how the acts, intended to punish Massachusetts, instead galvanized the other colonies. It singles out the Administration of Justice Act as especially infuriating to John Adams and others who 'emphasized the time-honored rule of law,' seeing it as striking at fair and equitable justice. The Quebec Act's expansion and religious tolerance is presented as a particular grievance for New England Protestants.",
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 122-138)",
+    "publisher": "OpenStax / Rice University",
+    "year": 2014,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-first-continental-congress",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "The First Continental Congress",
+    "local": "The First Continental Congress"
+   },
+   "date": {
+    "start": 1774,
+    "end": 1774,
+    "precision": "month",
+    "display": "September 5 – October 26, 1774"
+   },
+   "location": [
+    "Philadelphia, Pennsylvania"
+   ],
+   "actors": [
+    "delegates from twelve colonies",
+    "Joseph Galloway",
+    "Paul Revere",
+    "Suffolk Resolves"
+   ],
+   "summary_as_taught": "In 1774, following the Intolerable Acts, twelve colonies sent representatives to Philadelphia for the First Continental Congress. They debated responses, with Joseph Galloway urging conciliation and radicals pushing for separation. The Congress adopted the Suffolk Resolves, demanding repeal of the repressive acts and organizing a boycott. They also created the Continental Association to enforce non-importation, and agreed to meet again. Though still professing loyalty to the king, they began to form a de facto government.",
+   "quote": {
+    "text": "They cast themselves as virtuous defenders of liberty against a corrupt Parliament.",
+    "translation_en": "",
+    "locator": "p. 138"
+   },
+   "themes": [
+    "state-building",
+    "unification"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter emphasizes the Congress as a turning point where colonists moved from protest to self-governance, though still identifying as British subjects. The ban on horse races, cockfights, theater, and elaborate funerals is presented as an attempt to define American virtue against British corruption.",
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 122-138)",
+    "publisher": "OpenStax / Rice University",
+    "year": 2014,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  }
+ ]
+}

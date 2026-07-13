@@ -1,0 +1,370 @@
+{
+ "_note": "Tier-3 audit: dual-jurisdiction merge of deepseek (CN-jurisdiction) draft + Haiku (US-jurisdiction) .dual draft, cross-checked against source. Korean War, Berlin Blockade/Airlift, and the Red Scare/McCarthyism were found by both drafters and merged; the CN-jurisdiction draft's single broad 'containment' event was re-split (matching the US-jurisdiction draft's finer granularity, then partly re-merged to fit the 3-8 event cap) into a Kennan/containment/Truman-Doctrine event plus a separate Marshall Plan event, since the chapter gives each its own named, boxed treatment. The GI Bill and Truman's Fair Deal/civil-rights record were restored from the CN-jurisdiction draft (the US-jurisdiction draft did not surface either). The auditor added one event — Japanese Americans' hostile postwar homecoming — a textbook-weighted, named passage ('The Return of the Japanese') that neither drafter surfaced. See CONSOLIDATION-LEDGER.md.",
+ "events": [
+  {
+   "id": "us-gi-bill",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "The GI Bill of Rights",
+    "local": ""
+   },
+   "date": {
+    "start": 1944,
+    "precision": "year",
+    "display": "1944 (Servicemen's Readjustment Act)"
+   },
+   "location": [
+    "United States"
+   ],
+   "actors": [
+    "Franklin D. Roosevelt",
+    "Congress",
+    "returning veterans"
+   ],
+   "summary_as_taught": "Passed before the war even ended, the Servicemen's Readjustment Act paid returning veterans a year of unemployment compensation, college or vocational tuition plus a living stipend, and low-interest loans for homes and small businesses — pushing college-degree rates among American men from 5.5 to 7.3 percent in a decade and building the era's skilled middle class. The chapter is careful to name who the bill left out: Black veterans could use their education benefits only at schools that admitted Black students, roughly nine thousand service members discharged for being gay or lesbian were ineligible outright, and benefits for some Mexican American veterans in Texas were denied or delayed.",
+   "quote": {
+    "text": "African American veterans could use their educational benefits only to attend schools that accepted Black students. The approximately nine thousand servicemen and women who were dishonorably discharged because they were gay or lesbian were ineligible for GI Bill benefits.",
+    "locator": "p. 763"
+   },
+   "themes": [
+    "state-building",
+    "reform"
+   ],
+   "emphasis": 4,
+   "framing_notes": "A success story told with its exclusions attached rather than omitted — the same balance the chapter keeps throughout this unit between prosperity and who was denied a share of it. Restored from the CN-jurisdiction draft; the US-jurisdiction draft did not surface this passage.",
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 761-771)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2014,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-japanese-american-postwar-return",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "The Return of the Japanese",
+    "local": ""
+   },
+   "date": {
+    "start": 1945,
+    "precision": "year",
+    "display": "1945"
+   },
+   "location": [
+    "West Coast: Washington, Oregon, California"
+   ],
+   "actors": [
+    "Japanese American families"
+   ],
+   "summary_as_taught": "When Roosevelt ended forced relocation in December 1944 and Japanese Americans were free to go home starting January 1945, many found neighbors still calling them disloyal and dangerous, feelings the chapter traces directly to wartime propaganda's 'horrific accounts' of Japanese brutality and officers' claims that the Japanese were 'inherently savage.' Homes had been vandalized and farms destroyed, 'friends' who had kept possessions for safekeeping had sold them, and reopened businesses were sometimes boycotted by former customers — enough hostility that many families chose to resettle elsewhere rather than return.",
+   "quote": {
+    "text": "Many homes had been vandalized and farms destroyed. When Japanese Americans reopened their businesses, former customers sometimes boycotted them.",
+    "locator": "p. 763"
+   },
+   "themes": [
+    "uprooted",
+    "justice-cry"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Added by the auditor: neither draft surfaced this named passage, though it directly continues the internment story from the previous unit (ch. 27) into its aftermath and carries real textbook weight of its own. Divergence-watch: this is the second half of a story largely unmirrored in Japan's own textbooks, which do not follow the diaspora abroad; it also complicates any simple 'wartime injustice, postwar redress' arc by showing the hostility continuing well past the camps' closing.",
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 761-771)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2014,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-fair-deal-civil-rights",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "Truman's Fair Deal and Civil Rights",
+    "local": ""
+   },
+   "date": {
+    "start": 1945,
+    "end": 1953,
+    "precision": "era",
+    "display": "1945-1953"
+   },
+   "location": [
+    "United States"
+   ],
+   "actors": [
+    "Harry S. Truman",
+    "NAACP",
+    "Congress"
+   ],
+   "summary_as_taught": "Truman's 'Fair Deal' proposed a federal minimum wage, expanded Social Security, public housing, and national healthcare, and reached explicitly toward Black Americans: he became the first president to address the NAACP, created a Presidential Committee on Civil Rights by executive order, and desegregated the armed forces in 1948 over military objections. A Congress dominated by Republicans and southern Democrats blocked the more 'radical' pieces — national healthcare (defeated by a $1.5 million American Medical Association campaign branding it socialized medicine), a federal anti-lynching law, and a permanent Fair Employment Practices Committee — while passing the union-limiting Taft-Hartley Act over his veto.",
+   "quote": {
+    "text": "He wanted the Fair Deal to include Americans of color and became the first president to address the National Association for the Advancement of Colored People (NAACP).",
+    "locator": "p. 764"
+   },
+   "themes": [
+    "reform",
+    "justice-cry"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Presents Truman as reaching further on civil rights than his Congress would follow, with anti-Communist fear (the socialized-medicine attack) doing real work to defeat his most ambitious domestic proposal. Restored from the CN-jurisdiction draft; the US-jurisdiction draft did not surface this passage.",
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 761-771)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2014,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-containment-truman-doctrine",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "Containment and the Truman Doctrine",
+    "local": ""
+   },
+   "date": {
+    "start": 1946,
+    "end": 1947,
+    "precision": "year",
+    "display": "1946-1947"
+   },
+   "location": [
+    "United States",
+    "Soviet Union",
+    "Greece",
+    "Turkey"
+   ],
+   "actors": [
+    "Harry S. Truman",
+    "George Kennan",
+    "Winston Churchill",
+    "Joseph Stalin"
+   ],
+   "summary_as_taught": "George Kennan's 1946 'Long Telegram' argued the Soviet Union could not accept peaceful coexistence and had to be contained rather than confronted — a strategy that, filtered through the Eisenhower-era 'domino theory,' shaped U.S. policy for thirty years, alongside Churchill's 'Iron Curtain' speech and a National Security Act that built the CIA, the Air Force, and eventually the Department of Defense. Its first real test came in Greece: when Britain could no longer afford to prop up the government fighting Greek Communists, Truman went to Congress in March 1947 with the doctrine that bears his name, pledging aid to 'free peoples' resisting Communist takeover anywhere — words the chapter quotes at length as a direct primary source.",
+   "quote": {
+    "text": "At the present moment in world history nearly every nation must choose between alternative ways of life. The choice is too often not a free one.",
+    "locator": "p. 766"
+   },
+   "themes": [
+    "state-building"
+   ],
+   "emphasis": 5,
+   "framing_notes": "Rebuilds the CN-jurisdiction draft's single broad 'containment' event at the US-jurisdiction draft's level of detail (Kennan's telegram carried through to Truman's own words to Congress), then re-merges it with the Truman Doctrine sub-event the US-jurisdiction draft split out, to keep this unit within the 3-8 event cap; nothing from either draft was dropped, only recombined.",
+   "alignment": {
+    "global_key": "cold-war",
+    "wikidata": "Q8683"
+   },
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 761-771)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2014,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-marshall-plan",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "The Marshall Plan",
+    "local": ""
+   },
+   "date": {
+    "start": 1948,
+    "end": 1951,
+    "precision": "year",
+    "display": "April 1948 - 1951"
+   },
+   "location": [
+    "Western Europe",
+    "France",
+    "Italy"
+   ],
+   "actors": [
+    "George C. Marshall",
+    "Harry S. Truman",
+    "Joseph Stalin"
+   ],
+   "summary_as_taught": "With Western Europe's factories, transit, and power stations still ruined and Communism gaining ground in France and Italy, Truman and Secretary of State George C. Marshall won Congress over to the European Recovery Program: $13 billion in aid between 1948 and 1951, conditioned on European nations cooperating with each other to receive it. Stalin called it bribery and forbade Eastern Europe from taking any; the chapter follows Marshall himself to Oslo in 1953, the only soldier ever awarded the Nobel Peace Prize, and quotes his acceptance speech at length — a man who supervised military cemeteries speaking of 'the cost of war in human lives' as his reason for building the peace instead.",
+   "quote": {
+    "text": "The cost of war in human lives is constantly spread before me, written neatly in many ledgers whose columns are gravestones. I am deeply moved to find some means or method of avoiding another calamity of war.",
+    "locator": "p. 767"
+   },
+   "themes": [
+    "one-earth"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Names Truman's motives as economic, political, and humanitarian all at once rather than picking one, and gives Marshall's own 'My Story' Nobel address the emotional close — restored at its own weight from the US-jurisdiction draft's split; the CN-jurisdiction draft folded it into a single containment paragraph.",
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 761-771)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2014,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-berlin-blockade-airlift",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "The Berlin Blockade and Airlift",
+    "local": ""
+   },
+   "date": {
+    "start": 1948,
+    "end": 1949,
+    "precision": "year",
+    "display": "June 1948 - May 1949"
+   },
+   "location": [
+    "Berlin, Germany"
+   ],
+   "actors": [
+    "Joseph Stalin",
+    "Harry S. Truman",
+    "United States, Britain, and France"
+   ],
+   "summary_as_taught": "When the Western Allies moved to unify their occupation zones and introduced the Deutsche Mark, Stalin cut off all land and water routes into West Berlin in June 1948, hoping to starve the city into submission. The West answered by air instead of by force: a year and roughly two million tons of supplies later, on May 12, 1949, the Soviets lifted the blockade, and within months two German states — a Western-aligned Federal Republic and a Soviet-aligned Democratic Republic — stood where one had been, with NATO formed in between to formalize the new alliance.",
+   "quote": {
+    "text": "Unwilling to abandon Berlin, the United States, Great Britain, and France began to deliver all needed supplies to West Berlin by air.",
+    "locator": "p. 768"
+   },
+   "themes": [
+    "endurance",
+    "one-earth"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Framed as containment's first clean win — Western resolve outlasting a Soviet blockade without a shot fired — with the birth of two Germanys and NATO presented as its direct, stabilizing consequence. Found by both drafts independently and merged here.",
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 761-771)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2014,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-korean-war",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "The Korean War",
+    "local": ""
+   },
+   "date": {
+    "start": 1950,
+    "end": 1953,
+    "precision": "year",
+    "display": "June 1950 - July 1953"
+   },
+   "location": [
+    "Korean peninsula",
+    "Pusan",
+    "Inchon",
+    "Chosin Reservoir",
+    "Seoul"
+   ],
+   "actors": [
+    "Kim Il Sung",
+    "Harry S. Truman",
+    "Douglas MacArthur",
+    "Mao Zedong",
+    "Zhou Enlai",
+    "United Nations forces"
+   ],
+   "summary_as_taught": "When North Korea crossed the 38th parallel on June 25, 1950, the chapter frames it as containment's first Asian test, backed by a UN resolution the Soviets could not veto because they were boycotting the Security Council over China's seat. MacArthur's landing at Inchon reversed the invasion and pushed toward the Chinese border, until Zhou Enlai's armies struck back and drove UN forces from the Chosin Reservoir; when MacArthur pressed for nuclear strikes on China, Truman refused, relieved him for insubordination in April 1951 despite a hero's welcome home, and let the war grind into a stalemate the armistice of July 1953 finally froze near the original border — at a cost the chapter puts at five million dead, most of them Korean civilians.",
+   "quote": {
+    "text": "The Joint Chiefs of Staff agreed, calling the escalation MacArthur had called for “the wrong war, at the wrong place, at the wrong time, and with the wrong enemy.”",
+    "locator": "p. 770"
+   },
+   "themes": [
+    "endurance"
+   ],
+   "emphasis": 5,
+   "framing_notes": "Centers the MacArthur-Truman clash over escalation as the story's moral core — civilian control of the military asserted at real political cost — while naming the war's human toll in full rather than closing on the armistice line alone. Found by both drafts independently and merged here. This is a fourth telling alongside China's (抗美援朝 and Yang Gensi's sacrifice), Japan's (the war next door that revived its own economy), and Mexico's (filed as a distant Cold War episode) — three genuinely non-overlapping distances from the same war.",
+   "alignment": {
+    "global_key": "korean-war",
+    "also": [
+     "cold-war"
+    ]
+   },
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 761-771)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2014,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-second-red-scare-mccarthyism",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "The Second Red Scare and McCarthyism",
+    "local": ""
+   },
+   "date": {
+    "start": 1947,
+    "end": 1954,
+    "precision": "era",
+    "display": "1947-1954"
+   },
+   "location": [
+    "United States"
+   ],
+   "actors": [
+    "Joseph McCarthy",
+    "House Committee on Un-American Activities (HUAC)",
+    "Julius and Ethel Rosenberg",
+    "Klaus Fuchs"
+   ],
+   "summary_as_taught": "Real espionage — Klaus Fuchs's conviction, the Rosenbergs' 1953 execution despite thin evidence against Ethel — fed loyalty boards, an empowered FBI, and HUAC's blacklist of more than three hundred entertainers, several named by the chapter. Senator Joseph McCarthy rode the fear furthest, accusing the State Department and then other agencies of harboring Communists until the televised Army-McCarthy hearings of 1954 let the public watch his 'intimidation and innuendo' firsthand and the Senate censured him that December. The chapter singles out one 'particularly heinous' strand as its own: the hunt for gay men and lesbians in government, likened by Arthur Miller to the old witch hunts, built on the theory that they were 'morally weak' and blackmail-prone.",
+   "quote": {
+    "text": "One particularly heinous aspect of the hunt for Communists in the United States, likened by playwright Arthur Miller to the witch hunts of old, was its effort to root out gay men and lesbians employed by the government.",
+    "locator": "p. 771"
+   },
+   "themes": [
+    "justice-cry",
+    "critical-eye"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Distinguishes real security breaches from McCarthy's evidence-free accusations rather than treating the whole era as undifferentiated panic, and uses its strongest language ('heinous,' 'witch hunts') for the Lavender Scare specifically. Found by both drafts independently (as 'Second Red Scare' and 'McCarthyism') and merged here.",
+   "alignment": {
+    "global_key": "cold-war",
+    "wikidata": "Q8683"
+   },
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 761-771)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2014,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  }
+ ]
+}

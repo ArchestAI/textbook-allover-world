@@ -291,9 +291,31 @@ viz/       index.html (reads data.js) · data.js (generated — never hand-edit)
 
 ---
 
-## 10. Status & next (updated 2026-07-10)
+## 10. Status & next (updated 2026-07-13)
 
-**Nine lanes. 1,432 events. Zero samples.** (2026-07-10: the queued Iran
+**Ten lanes. 1,791 events. Zero samples.** The United States landed 2026-07-13: 359
+events from 61 units of OpenStax *U.S. History* (987 pp, born-digital — easiest text
+lane yet) — the first openly-licensed lane (CC BY-NC-SA 4.0; posture deliberately rides
+§107 fair use + Feist instead, to keep SA out of our CC BY dataset — see RIGHTS.md) and
+the **second full run of the §2 jurisdiction-diversity rule, in mirror image**: 8 modern
+units dual-extracted (deepseek CN + Haiku US), Tier-3 diff verdict = no jurisdictional
+bias either direction; every major omission was missed by BOTH drafters (incl.
+Nixon-in-China, the rule's exact target content) — the diff's practical yield is
+attention-budget recovery (FIELD-NOTES 2026-07-13). Registry: **55 keys** (+8, five
+fulfilling pending partners: american-revolution, american-civil-war,
+us-civil-rights-movement — all with China's own tellings — iran-hostage-crisis-1979
+(both sides of the same embassy doors), camp-david-accords-1978 (EG); plus
+mexican-american-war, spanish-american-war-1898, boxer-rebellion-1900 — the US↔MX and
+US↔CN divergence pairs, with the 450M-tael indemnity absent from the US telling as
+first-class omission data). korean-war is now four books; **atomic-bombings is six —
+the dropper's own telling, quoted through survivor testimony**. Themes hold at 38 (all
+US spirit candidates are 1-lane so far: historical-amnesia, immigrant-exclusion,
+self-emancipation). Validator: the shingle gate's blind-spot family mapped (5 auditor
+findings, one FIELD-NOTES entry); compliance sweep's Roman-numeral zero-width bug fixed
+(flags 105→102 while the corpus grew 25%); Tier-2/T0 quote-cap mismatch queued for a
+patch before the next lane.
+
+Superseded status — Nine lanes / 1,432 events (2026-07-10): (the queued Iran
 women-of-Mashruteh sidebar landed as `ir-women-of-mashruteh` — render-checked against
 the page image per the §6 RTL rules; and the taste quiz was re-validated at 9 lanes:
 every lane recovered by its ideal player, EG softest at 60% bleeding to GR/IR — the

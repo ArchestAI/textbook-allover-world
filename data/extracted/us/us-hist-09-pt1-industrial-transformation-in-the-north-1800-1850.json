@@ -1,0 +1,209 @@
+{
+ "_note": "REAL EXTRACTION from U.S. History (OpenStax, Rice University), Ch.9 \"Industrial Transformation in the North, 1800-1850\" Part 1 of 2 (sec 9.1, printed pp. 221-229), drafted by deepseek/deepseek-v4-flash, audited 2026-07-13",
+ "events": [
+  {
+   "id": "us-slater-mill",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "Samuel Slater and the First Water-Powered Cotton Mill",
+    "local": "Samuel Slater and the First Water-Powered Cotton Mill"
+   },
+   "date": {
+    "start": 1793,
+    "precision": "year",
+    "display": "1793"
+   },
+   "location": [
+    "Pawtucket, Rhode Island"
+   ],
+   "actors": [
+    "Samuel Slater",
+    "Moses Brown"
+   ],
+   "summary_as_taught": "Samuel Slater, a British mechanic who memorized the designs of advanced textile machines despite Britain's ban on their export, partnered with American merchants to build the first successful water-powered cotton mill in the United States. This mill marked the beginning of industrial manufacturing in New England, centralizing production and replacing artisan handicraft with mechanized wage labor. Slater's 'Rhode Island system' hired whole families and paid the father in company credit rather than cash.",
+   "quote": {
+    "text": "Slater’s knowledge of both technology and mill organization made him the founder of the first truly successful cotton mill in the United States.",
+    "locator": "p. 224"
+   },
+   "themes": [
+    "builders",
+    "knowledge-quest"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The chapter presents Slater as a founder figure who smuggled industrial knowledge out of Britain, emphasizing the shift to centralized factory production. The Rhode Island system's family-based labor and company-store credit are noted matter-of-factly, not critically assessed.",
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 221-229)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2014,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-boston-associates-lowell",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "The Boston Associates and the Creation of Lowell",
+    "local": "The Boston Associates and the Creation of Lowell"
+   },
+   "date": {
+    "start": 1814,
+    "end": 1821,
+    "precision": "year",
+    "display": "1814–1821"
+   },
+   "location": [
+    "Waltham, Massachusetts",
+    "Lowell, Massachusetts"
+   ],
+   "actors": [
+    "Francis Cabot Lowell",
+    "Boston Associates"
+   ],
+   "summary_as_taught": "Following the War of 1812, wealthy merchant Francis Cabot Lowell and the Boston Associates founded the Boston Manufacturing Company, building large textile mills in Waltham and later the company town of Lowell. Unlike Slater's smaller family-based system, Lowell's mills employed hundreds of young women from rural New England, housed in company boarding houses under strict moral rules meant to reassure anxious parents. This model became the standard for New England industrialization, with work mechanized, specialized, and deskilled.",
+   "quote": {
+    "text": "All persons employed by the Company must devote themselves assiduously to their duty during working-hours.",
+    "locator": "p. 225"
+   },
+   "themes": [
+    "builders"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter highlights the scale and paternalistic control of the Boston Associates' system, contrasting it with Slater's smaller mills. The strict boarding-house rules are framed as a deliberate effort to guard young women's 'virtue' and avoid the vices associated with industrial cities, while the mechanization and deskilling of labor are noted as transformative rather than praised or condemned.",
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 221-229)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2014,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-lowell-mill-girls-strike",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "The Lowell Mill Girls' Strike and Labor Organizing",
+    "local": "The Lowell Mill Girls' Strike and Labor Organizing"
+   },
+   "date": {
+    "start": 1836,
+    "precision": "year",
+    "display": "1836"
+   },
+   "location": [
+    "Lowell, Massachusetts"
+   ],
+   "actors": [
+    "Lowell Factory Girls Association",
+    "female mill workers"
+   ],
+   "summary_as_taught": "In response to proposed rent increases in the company boarding houses, female textile workers in Lowell formed the Lowell Factory Girls Association and organized a 'turn-out,' or strike, in 1836 — one of several such protests through the 1820s and 1830s against wage cuts and long hours. Though strikes were rarely successful, the chapter presents these actions, and the later Lowell Female Labor Reform Association's fight against the twelve-hour day, as the beginnings of the American labor movement.",
+   "quote": {
+    "text": "When management proposed rent increases for those living in company boarding houses, female textile workers in Lowell responded by forming the Lowell Factory Girls Association—its constitution is shown in image (b)—in 1836 and organizing a 'turn-out' or strike.",
+    "locator": "p. 227"
+   },
+   "themes": [
+    "women-rising",
+    "justice-cry"
+   ],
+   "emphasis": 5,
+   "framing_notes": "This is the emotional peak of the section: young women workers organizing collectively, first for a strike and later a lasting labor-reform association. The chapter notes the limited success of strikes and the constraints these women faced, but presents their organizing as foundational to the American labor movement rather than a footnote to it.",
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 221-229)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2014,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-skidmore-workingmens-party",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "Thomas Skidmore and the Working Men's Party",
+    "local": "Thomas Skidmore and the Working Men's Party"
+   },
+   "date": {
+    "start": 1829,
+    "end": 1832,
+    "precision": "year",
+    "display": "1829–1832"
+   },
+   "location": [
+    "New York City"
+   ],
+   "actors": [
+    "Thomas Skidmore"
+   ],
+   "summary_as_taught": "Thomas Skidmore organized the Working Men's Party in New York, a radical protest against the exploitation of workers and growing inequality. Drawing on Thomas Paine and the American Revolution, he argued that inequality originated in inheritance laws, and his 1829 treatise 'The Rights of Man to Property' called for abolishing inheritance and redistributing property, extending voting and property rights to all regardless of sex or race. Though Skidmore died of cholera in 1832, New York abolished imprisonment for debt that same year.",
+   "quote": {
+    "text": "Skidmore took his cue from Thomas Paine and the American Revolution to challenge the growing inequity in the United States.",
+    "locator": "p. 228"
+   },
+   "themes": [
+    "justice-cry"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The chapter presents Skidmore as a radical figure who pushed for profound economic and political change, tracing his radicalism back to the Revolution itself, but notes his influence was limited and that labor activism waned in later decades as immigration divided the workforce.",
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 221-229)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2014,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-five-points-slum",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "Five Points: Urban Poverty and Inequality",
+    "local": "Five Points: Urban Poverty and Inequality"
+   },
+   "date": {
+    "start": 1827,
+    "end": 1830,
+    "precision": "decade",
+    "display": "c. 1827–1830s"
+   },
+   "location": [
+    "New York City"
+   ],
+   "actors": [
+    "working-class immigrants and freed people"
+   ],
+   "summary_as_taught": "The Five Points neighborhood in New York City, depicted in a painting by George Catlin that opens the chapter, began as a settlement for formerly enslaved people and had become a slum by the 1830s, home to a mix of recent immigrants, freed people, and low-wage day laborers largely bypassed by the new economy's benefits. The chapter uses this image to frame its opening argument: that industrialization and the market revolution came at a human price.",
+   "quote": {
+    "text": "By the 1830s, the area had become a slum, home to widespread poverty, crime, and disease.",
+    "locator": "p. 221"
+   },
+   "themes": [
+    "common-life"
+   ],
+   "emphasis": 3,
+   "framing_notes": "Five Points is presented as a visual anchor for the chapter's opening argument about industrialization's costs, setting a tone of ambivalence about 'progress' that the rest of the chapter's labor-and-inequality material will bear out.",
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 221-229)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2014,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  }
+ ]
+}

@@ -1,0 +1,228 @@
+{
+ "_note": "REAL EXTRACTION from OpenStax U.S. History ch.16.1-16.2 (pp.415-423); drafted by deepseek/deepseek-v4-flash, audited (Claude) 2026-07-13; 1 quote (Juneteenth order) repaired — draft had wrapped an already-curly-quoted passage in an extraneous pair of straight single-quotes, invisible to the validator's shingle-coverage tolerance.",
+ "events": [
+  {
+   "id": "us-ten-percent-plan",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "Lincoln's Ten Percent Plan and the Wade-Davis Bill",
+    "local": "Lincoln's Ten Percent Plan and the Wade-Davis Bill"
+   },
+   "date": {
+    "start": 1863,
+    "end": 1864,
+    "precision": "year",
+    "display": "December 1863 – July 1864"
+   },
+   "location": [
+    "Washington, D.C.; the former Confederate states"
+   ],
+   "actors": [
+    "Abraham Lincoln",
+    "Radical Republicans",
+    "Benjamin Wade",
+    "Henry Winter Davis"
+   ],
+   "summary_as_taught": "In December 1863, President Lincoln proposed the ten percent plan, a lenient framework for restoring the Union that offered a general pardon to all Southerners except high-ranking Confederate leaders, required only 10% of the 1860 voting population to swear future allegiance, and allowed states to write new constitutions after emancipation. Radical Republicans in Congress, led by Benjamin Wade and Henry Winter Davis, countered with the Wade-Davis Bill demanding an ironclad oath that most Southerners could not take. Lincoln pocket-vetoed the bill, setting the stage for a bitter struggle over Reconstruction's direction.",
+   "quote": {
+    "text": "The ten percent plan gave a general pardon to all Southerners except high-ranking Confederate government and military leaders; required 10 percent of the 1860 voting population in the former rebel states to take a binding oath of future allegiance to the United States and the emancipation of the enslaved",
+    "locator": "416",
+    "translation_en": ""
+   },
+   "themes": [
+    "reform",
+    "state-building"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter presents Lincoln's plan as generous and aimed at quick reunion, but emphasizes that Radical Republicans saw it as too lenient and insufficient for guaranteeing civil rights. The conflict between President and Congress is framed as the central political drama of early Reconstruction.",
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 415-423)",
+    "publisher": "OpenStax / Rice University",
+    "year": 2019,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-thirteenth-amendment",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "The Thirteenth Amendment: Abolishing Slavery",
+    "local": "The Thirteenth Amendment: Abolishing Slavery"
+   },
+   "date": {
+    "start": 1864,
+    "end": 1865,
+    "precision": "year",
+    "display": "April 1864 – December 1865"
+   },
+   "location": [
+    "Washington, D.C.; the United States"
+   ],
+   "actors": [
+    "Abraham Lincoln",
+    "Radical Republicans",
+    "Congress",
+    "state legislatures"
+   ],
+   "summary_as_taught": "The Republican Party made abolition of slavery a top priority in its 1864 platform, and in 1864–1865 Congress passed a proposed constitutional amendment that permanently abolished slavery. The Thirteenth Amendment was ratified in December 1865, becoming the first amendment added to the Constitution since 1804 and overturning a centuries-old practice. The chapter notes that Lincoln never saw its final ratification due to his assassination.",
+   "quote": {
+    "text": "In December 1865, the Thirteenth Amendment was officially ratified and added to the Constitution. The first amendment added to the Constitution since 1804, it overturned a centuries-old practice by permanently abolishing slavery.",
+    "locator": "417",
+    "translation_en": ""
+   },
+   "themes": [
+    "liberation",
+    "reform"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The amendment is presented as a crowning achievement of the Civil War and the Republican Party, but the chapter also emphasizes that legal slavery continued for some time after, as news traveled slowly or was withheld, setting up the Juneteenth story.",
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 415-423)",
+    "publisher": "OpenStax / Rice University",
+    "year": 2019,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-lincoln-assassination",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "The Assassination of Abraham Lincoln",
+    "local": "The Assassination of Abraham Lincoln"
+   },
+   "date": {
+    "start": 1865,
+    "end": 1865,
+    "precision": "day",
+    "display": "April 14–15, 1865"
+   },
+   "location": [
+    "Ford's Theater, Washington, D.C."
+   ],
+   "actors": [
+    "Abraham Lincoln",
+    "John Wilkes Booth",
+    "Andrew Johnson",
+    "William Seward"
+   ],
+   "summary_as_taught": "On April 14, 1865, five days after the surrender of Confederate forces, Confederate supporter and actor John Wilkes Booth shot President Lincoln while he attended a play at Ford's Theater. Lincoln died the next day, becoming a martyr in the North. Booth’s act was part of a larger conspiracy to eliminate the heads of the Union government; one associate attacked Secretary of State Seward, and another abandoned the planned assassination of Vice President Johnson. The assassination deepened Northern fears of an unrepentant Confederacy and was exploited by Radical Republicans in the ensuing political battles.",
+   "quote": {
+    "text": "Booth had steadfastly defended the Confederacy and White supremacy, and his act was part of a larger conspiracy to eliminate the heads of the Union government and keep the Confederate fight going.",
+    "locator": "418",
+    "translation_en": ""
+   },
+   "themes": [
+    "martyrdom"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter presents Lincoln's death as a transformative event that earned him immediate martyrdom and fueled Northern hysteria and fear. It is framed as a shock that radicalized Northern opinion and gave Radical Republicans leverage, rather than as a Southern tragedy. Booth's motivation is explicitly linked to White supremacy and the Confederate cause.",
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 415-423)",
+    "publisher": "OpenStax / Rice University",
+    "year": 2019,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-juneteenth",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "Juneteenth: The Delayed End of Slavery in Texas",
+    "local": "Juneteenth: The Delayed End of Slavery in Texas"
+   },
+   "date": {
+    "start": 1865,
+    "end": 1865,
+    "precision": "day",
+    "display": "June 19, 1865"
+   },
+   "location": [
+    "Galveston, Texas"
+   ],
+   "actors": [
+    "Major General Gordon Granger",
+    "newly freed African Americans",
+    "former slaveholders"
+   ],
+   "summary_as_taught": "On June 19, 1865, Major General Gordon Granger arrived in Galveston, Texas, to assert Union control and announced that all slaves were free. This order, General Order No. 3, was met with resistance; some slaveholders deliberately withheld the news, and freed people who sought to leave were often captured or killed. Despite ongoing discrimination and segregation, newly freed Texans began organizing annual celebrations starting in 1866. The date, later known as Juneteenth, became the most popular annual celebration of the end of slavery.",
+   "quote": {
+    "text": "\"The people of Texas are informed that, in accordance with a proclamation from the Executive of the United States, all slaves are free. This involves an absolute equality of personal rights and rights of property between former masters and slaves, and the connection heretofore existing between them becomes that between employer and hired labor.\"",
+    "locator": "419",
+    "translation_en": ""
+   },
+   "themes": [
+    "liberation",
+    "endurance"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter uses Juneteenth to illustrate that emancipation was not instantaneous or universally accepted; the delayed news and violent resistance highlight the challenges freed people faced. The celebration itself is presented as a resilient tradition that emerged despite ongoing oppression.",
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 415-423)",
+    "publisher": "OpenStax / Rice University",
+    "year": 2019,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-black-codes-and-1866-civil-rights-act",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "Black Codes and the Civil Rights Act of 1866",
+    "local": "Black Codes and the Civil Rights Act of 1866"
+   },
+   "date": {
+    "start": 1865,
+    "end": 1866,
+    "precision": "year",
+    "display": "1865–1866"
+   },
+   "location": [
+    "Southern states; Washington, D.C."
+   ],
+   "actors": [
+    "Southern state legislatures",
+    "President Andrew Johnson",
+    "Congress (Radical Republicans)",
+    "freed African Americans"
+   ],
+   "summary_as_taught": "In 1865 and 1866, southern states passed Black codes designed to maintain the social and economic structure of slavery by depriving freed people of the right to vote, serve on juries, own weapons, or rent land, and by forcing them into labor contracts that tied them to the land. Congress responded by extending the Freedmen's Bureau and passing the Civil Rights Act of 1866, which established African American citizenship and gave the federal government power to intervene in state affairs to protect rights. President Johnson vetoed the bill, but Congress overrode his veto. Despite the law, the Black codes persisted and laid the groundwork for Jim Crow segregation.",
+   "quote": {
+    "text": "The laws codified White supremacy by restricting the civic participation of freed enslaved people—depriving them of the right to vote, the right to serve on juries, the right to own or carry weapons, and, in some cases, even the right to rent or lease land.",
+    "locator": "421",
+    "translation_en": ""
+   },
+   "themes": [
+    "justice-cry",
+    "thwarted-reform"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter emphasizes that the Black codes were an intentional effort by Southern white elites to perpetuate racial hierarchy and economic exploitation. The passage of the Civil Rights Act over Johnson's veto is presented as a major victory for Radical Republicans, but the chapter notes that the codes endured, leading to later Jim Crow laws. The conflict between President Johnson and Congress is a central theme.",
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 415-423)",
+    "publisher": "OpenStax / Rice University",
+    "year": 2019,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  }
+ ]
+}

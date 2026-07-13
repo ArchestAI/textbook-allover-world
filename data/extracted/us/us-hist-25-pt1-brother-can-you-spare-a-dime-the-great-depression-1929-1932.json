@@ -1,0 +1,227 @@
+{
+ "events": [
+  {
+   "id": "us-great-crash-1929",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "The Great Crash: Black Tuesday, October 29, 1929",
+    "local": "The Great Crash: Black Tuesday, October 29, 1929"
+   },
+   "date": {
+    "start": 1929,
+    "precision": "day",
+    "display": "October 29, 1929"
+   },
+   "location": [
+    "New York Stock Exchange, Wall Street, New York City"
+   ],
+   "actors": [
+    "Herbert Hoover",
+    "stock speculators",
+    "banks (Chase National, National City, J.P. Morgan, etc.)",
+    "average investors"
+   ],
+   "summary_as_taught": "On Black Tuesday, October 29, 1929, the stock market lost over $14 billion in a single day, triggered by panic selling. The crash is presented as a tipping point that exposed underlying weaknesses in the American economy, including speculative buying on margin, misguided Federal Reserve policies, and poor income distribution. The event shattered the optimism of the 1920s and initiated a downward spiral into the Great Depression.",
+   "quote": {
+    "text": "No one even heard the opening bell on Wall Street that day, as shouts of \"Sell! Sell!\" drowned it out. In the first three minutes alone, nearly three million shares of stock, accounting for $2 million of wealth, changed hands.",
+    "translation_en": "",
+    "locator": "p. 676"
+   },
+   "themes": [
+    "critical-eye"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The crash is portrayed as the dramatic trigger but not the sole cause; the chapter stresses underlying economic weakness and the psychology of public confidence, explicitly teaching students to look past the single dramatic day to the systemic rot beneath it. The vivid description of Black Tuesday (parrot, fistfights) makes it the emotional peak. Hoover's assurances are contrasted with the reality.",
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 673-682)",
+    "publisher": "OpenStax Rice University",
+    "year": 2023,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-hoover-failed-response",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "Hoover's Response: Individualism and Limited Government",
+    "local": "Hoover's Response: Individualism and Limited Government"
+   },
+   "date": {
+    "start": 1929,
+    "end": 1932,
+    "precision": "decade",
+    "display": "1929-1932"
+   },
+   "location": [
+    "United States"
+   ],
+   "actors": [
+    "Herbert Hoover",
+    "American people"
+   ],
+   "summary_as_taught": "Hoover entered office with a humanitarian record and progressive plans, but the stock market crash derailed his presidency. He adhered to a philosophy of American individualism, believing that private charity and state governments should handle relief, not the federal government. Despite some reforms like the Federal Farm Board and Veterans Administration, his reluctance to intervene more aggressively during the deepening depression defined his legacy. The chapter emphasizes that Hoover's moderate policies were insufficient to stem the crisis.",
+   "quote": {
+    "text": "I have no fears for the future of our country. It is bright with hope.",
+    "translation_en": "",
+    "locator": "p. 673"
+   },
+   "themes": [],
+   "emphasis": 4,
+   "framing_notes": "The chapter presents Hoover as a well-meaning but ultimately failed leader, contrasting his humanitarian past with his inability to act during the Depression. The textbook notes that Hoover's belief in free enterprise and individualism prevented him from implementing direct federal relief, a decision that had severe consequences.",
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 673-682)",
+    "publisher": "OpenStax Rice University",
+    "year": 2023,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-underlying-causes",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "Underlying Causes of the Great Depression",
+    "local": "Underlying Causes of the Great Depression"
+   },
+   "date": {
+    "start": 1920,
+    "end": 1930,
+    "precision": "decade",
+    "display": "1920s"
+   },
+   "location": [
+    "United States",
+    "Europe"
+   ],
+   "actors": [
+    "Federal Reserve",
+    "American banks",
+    "European allies",
+    "wealthy investors",
+    "the working class"
+   ],
+   "summary_as_taught": "The stock market crash was the trigger, but the Great Depression was caused by deeper problems: the Federal Reserve's low interest rates and easy credit, international debt cycles after WWI, poor income distribution (80% of families had no savings), and a psychology of overconfidence. The chapter teaches that the economy was fundamentally weak, and the crash exposed these vulnerabilities.",
+   "quote": {
+    "text": "Eighty percent of American families had virtually no savings, and only one-half to 1 percent of Americans controlled over a third of the wealth.",
+    "translation_en": "",
+    "locator": "p. 677"
+   },
+   "themes": [
+    "critical-eye"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The textbook explicitly states that the crash did not cause the Depression alone; it emphasizes structural economic issues. The section 'Causes of the Crash' lists international woes, income distribution, and public confidence. This framing encourages students to look beyond the surface event to systemic problems.",
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 673-682)",
+    "publisher": "OpenStax Rice University",
+    "year": 2023,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-human-toll-depression",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "The Human Toll: Poverty, Homelessness, and Broken Families",
+    "local": "The Human Toll: Poverty, Homelessness, and Broken Families"
+   },
+   "date": {
+    "start": 1929,
+    "end": 1932,
+    "precision": "decade",
+    "display": "1929-1932"
+   },
+   "location": [
+    "United States cities and rural areas"
+   ],
+   "actors": [
+    "unemployed men",
+    "women workers",
+    "children vagrants",
+    "African Americans",
+    "farmers"
+   ],
+   "summary_as_taught": "The Great Depression devastated American families: unemployment tripled to 4.5 million by 1930, banks failed, and shantytowns ('Hoovervilles') appeared. Women faced discrimination but entered the workforce in increasing numbers. African Americans experienced unemployment at double the white rate. Farmers lost 750,000 farms. Children dropped out of school and became vagrants. The chapter portrays widespread suffering and the inadequacy of private charity.",
+   "quote": {
+    "text": "Men who lost their jobs didn't stand on street corners begging; they disappeared. They might be found keeping warm by a trashcan bonfire or picking through garbage at dawn, but mostly, they stayed out of public view.",
+    "translation_en": "",
+    "locator": "p. 679"
+   },
+   "themes": [
+    "endurance",
+    "common-life"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The textbook focuses extensively on the social impact, describing the humiliation and desperation of ordinary people. It highlights the disproportionate suffering of minorities, women, children, and farmers. The section 'The New Reality for Americans' is the emotional core, showing the human cost of the economic collapse.",
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 673-682)",
+    "publisher": "OpenStax Rice University",
+    "year": 2023,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-failure-relief",
+   "country": "US",
+   "subject": "national-history",
+   "title": {
+    "en": "The Failure of Private Charity and the Deserving Poor",
+    "local": "The Failure of Private Charity and the Deserving Poor"
+   },
+   "date": {
+    "start": 1929,
+    "end": 1932,
+    "precision": "decade",
+    "display": "1929-1932"
+   },
+   "location": [
+    "New York City",
+    "Detroit",
+    "other cities"
+   ],
+   "actors": [
+    "private charities",
+    "local governments",
+    "New York City police",
+    "schoolteachers",
+    "Franklin D. Roosevelt (as NY governor)"
+   ],
+   "summary_as_taught": "With the federal government refusing direct relief, Americans turned to private charities and local governments, which were overwhelmed. In New York City, police donated 1% of salaries to a food fund; schoolteachers contributed $250,000 per month. But these efforts reached only a fraction of those in need. The chapter frames this as a systemic failure: no infrastructure existed to support the elderly, unemployed, or 'deserving poor,' whose numbers were unprecedented.",
+   "quote": {
+    "text": "In New York City in 1932, family allowances were $2.39 per week, and only one-half of the families who qualified actually received them.",
+    "translation_en": "",
+    "locator": "p. 681"
+   },
+   "themes": [
+    "endurance",
+    "generosity"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The textbook emphasizes the inadequacy of private relief and the lack of government action. It contrasts Hoover's insistence on private charity with the scale of the crisis. The heroic efforts of police and teachers are noted with real warmth but shown as insufficient. This leads into the need for New Deal reforms.",
+   "source": {
+    "title": "U.S. History (OpenStax) (pp. 673-682)",
+    "publisher": "OpenStax Rice University",
+    "year": 2023,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/us-history",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  }
+ ]
+}
