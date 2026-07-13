@@ -334,6 +334,49 @@
     "kind": "commercial-textbook"
    },
    "status": "verified"
+  },
+  {
+   "id": "us-tang-block-printing-diamond-sutra",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "Tang Block-Printing and the Diamond Sutra: Spreading Scripture from Elites to the Masses",
+    "local": ""
+   },
+   "date": {
+    "start": 868,
+    "precision": "year",
+    "display": "868 CE (Diamond Sutra, world's first block-printed book)"
+   },
+   "location": [
+    "Tang China"
+   ],
+   "actors": [
+    "Chinese artisans",
+    "Buddhist scribes"
+   ],
+   "summary_as_taught": "Tang China produced the world's first block-printing process, invented by Chinese artisans who carved a text's mirror image into a wood block, inked it, and pressed it onto paper — a technique first put to major use spreading Buddhist scripture, exemplified by the Diamond Sutra of 868, the world's first block-printed book. Before this, sacred texts were hand-copied by scribes, a scarcity that kept them mostly in elite hands; block-printing changed that balance, making scripture and other writing far more accessible and carrying Buddhist ideas from the elite down to ordinary people. The chapter treats the innovation as a direct outgrowth of Buddhism's mass popularity under the Tang, and notes the technique remained China's dominant method for transferring images onto paper until the end of the nineteenth century.",
+   "quote": {
+    "text": "China's artisans, however, devised a way to carve the mirror-image of a text into a block of wood, add ink, and then press the block onto paper. Scriptures and other forms of writing now became more accessible, spreading ideas from the elites to the masses.",
+    "locator": "p. 499"
+   },
+   "themes": [
+    "knowledge-quest"
+   ],
+   "themes_proposed": [
+    "print-democratization"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Frames a technological innovation as a social outcome of Buddhism's popular appeal under the Tang rather than a court-sponsored curiosity — literacy and scripture access moving from 'elites to the masses' is presented as social change, not just an engineering note. Auditor-added (xcheck pass): the deepseek draft caught this passage independently (quoting the Diamond Sutra figure caption) where neither the original single-jurisdiction promotion nor this unit's other four already-covered draft events touched it; the chapter gives it its own captioned figure (12.11) alongside a full paragraph of explanation, so it is restored here with a body-text quote rather than the figure caption.",
+   "source": {
+    "title": "World History Volume 1 (OpenStax) (pp. 487-501)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2023,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-1",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
   }
  ]
 }

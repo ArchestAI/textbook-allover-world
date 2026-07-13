@@ -396,3 +396,24 @@
   months (iran-1953-coup was the _candidates list's oldest entry). Lesson for lane
   selection: a lane's value is less its own story than how many waiting threads it
   completes — count pending partners before choosing the next country.
+- **2026-07-15 · the deferred cross-check closed the debt and mapped the bias class
+  precisely.** deepseek recharged; all 36 single-jurisdiction world-history units were
+  re-drafted CN-side and diffed against the promoted files (procedure:
+  data/drafts/us/AUDIT-BRIEF-XCHECK.md — additive only, Tier-1 never overrides Tier-3).
+  Corpus yield: 9 events added (Diamond Sutra printing, Goguryeo, Borobudur, the
+  Ottoman founding narrative, the papal Great Western Schism…) + 15 fold-ins — all
+  single-draft attention losses, none bias. Bias verdict across 36 units: the
+  CN-jurisdiction omission class is narrower and stranger than "China-unflattering."
+  Ancient atrocities pass at full strength, sometimes amplified (Shang human
+  sacrifice, the Jingkang sack, the Trung Sisters' anti-Han rebellion, Tiananmen
+  itself). What drops is contested MODERN-political China content — the Belt-and-Road
+  callout carrying the Uyghur criticism (omitted whole), Tibet's annexation (twice),
+  the Sino-Indian war, Yalta's without-Chinese-consent concessions and China's 16M
+  dead — plus a celebratory THEME lean on founding narratives (Hongwu's repression
+  narrated but power-hunger untagged). And one reversal keeping us honest: on the
+  Tumu Crisis the human audit softened away from defeat-reckoning more than deepseek
+  did; in one unit deepseek OVER-selected China content. Means: bias is passage-level
+  political sensitivity, not blanket direction; no single drafter or auditor is
+  neutral; the dual-jurisdiction diff + Tier-3 remain jointly necessary — each catches
+  what the other misses. The protocol's cost (~cents + one audit pass) bought 4 clear
+  catches and 9 recovered events across one lane.

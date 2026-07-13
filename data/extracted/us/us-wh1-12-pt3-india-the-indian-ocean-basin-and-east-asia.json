@@ -316,6 +316,53 @@
    "alignment": {
     "global_key": "mongol-invasions"
    }
+  },
+  {
+   "id": "us-wh-taika-reforms-nara-capital",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "The Taika Reforms and the Fujiwara-kyo/Nara/Heian-kyo Capital Sequence"
+   },
+   "date": {
+    "start": 672,
+    "end": 794,
+    "precision": "era",
+    "display": "672–794 CE (Taika Reforms to the founding of Heian-kyo)"
+   },
+   "location": [
+    "Japan",
+    "Fujiwara-kyo",
+    "Nara",
+    "Heian-kyo"
+   ],
+   "actors": [
+    "Emperor Temmu",
+    "Empress Jito",
+    "Emperor Kammu",
+    "Fujiwara clan"
+   ],
+   "summary_as_taught": "After the Soga clan's violent fall in 645 and years of civil war, King Temmu and his wife and successor Jito took the throne in 672 and launched the Taika Reforms, explicitly modeling their new centralized state on Tang China. They built a capital at Fujiwara-kyo in 694, then, after it burned, a grander one at Nara modeled on the Tang capital Chang'an, opening the Nara period; further measures included the Taihoo Code of 701 organizing taxation, conscription, and labor service, and a Tang-style administrative and penal code in 718. The reform era closed in 794 when Emperor Kammu moved the capital again, twenty miles north to Heian-kyo (today's Kyoto), which would remain Japan's capital until 1868 and where the Fujiwara clan's advisers grew steadily more powerful, often ruling as regents in the emperor's place.",
+   "quote": {
+    "text": "Seeking to adopt the centralization instituted by the Tang, who came to power in China in 618 CE, Temmu and Jito started to build a capital at Fujiwara-kyo in 694.",
+    "locator": "526"
+   },
+   "themes": [
+    "reform",
+    "state-building"
+   ],
+   "themes_proposed": [],
+   "emphasis": 4,
+   "framing_notes": "Treats Japan's Tang-modeled institution-building as a deliberate, continuous project spanning three capital moves and multiple law codes, paralleling the chapter's own framing of Shotoku's earlier constitution as self-directed borrowing rather than passive absorption. Auditor-added (xcheck pass): this passage (Temmu/Jito's Taika Reforms, the Fujiwara-kyo/Nara/Heian-kyo capital sequence, the Taihoo Code) sits between the Shotoku-constitution event and the Tale of Genji event in the promoted file but was covered by neither — the deepseek xcheck draft folded a compressed, quote-less mention of it into its Buddhism-introduction event, but the promoted file's own Buddhism/Shotoku event stops at 604 and never reaches this later reform wave, so it is restored here as its own event with a fresh verbatim quote.",
+   "source": {
+    "title": "World History Volume 1 (OpenStax) (pp. 516-532)",
+    "publisher": "OpenStax / Rice University",
+    "year": 2023,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-1",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
   }
  ]
 }

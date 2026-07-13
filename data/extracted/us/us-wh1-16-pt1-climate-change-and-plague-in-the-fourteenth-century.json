@@ -182,6 +182,95 @@
         "kind": "commercial-textbook"
       },
       "status": "verified"
+    },
+    {
+      "id": "us-historical-climatology-little-ice-age",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "How historians reconstruct climate history, and the Little Ice Age's causes and long-term effects"
+      },
+      "date": {
+        "start": 1300,
+        "end": 1400,
+        "precision": "century",
+        "display": "14th century"
+      },
+      "location": [
+        "Northern Hemisphere",
+        "Afro-Eurasia"
+      ],
+      "actors": [
+        "historians",
+        "paleo-scientists",
+        "historical climatologists"
+      ],
+      "summary_as_taught": "Before narrating the Great Famine itself, the chapter opens section 16.2 by teaching the method: cross-disciplinary collaboration between historians and paleo-scientists — reading crop-yield and weather records alongside tree rings and ice-core data — lets scholars reconstruct climates traditional written sources barely describe. It then explains the Little Ice Age's likely causes (shifting ocean circulation, changes in Earth's orbit, and volcanic eruptions that veiled the sun with sulfate particles) and its measurable scale, an overall 0.6°C mean temperature drop that nonetheless triggered catastrophic crop failures under premodern agriculture. The chapter also traces the era's longer-tail effects beyond the immediate famine: deforestation as more wood was burned for heat, and the eventual early adoption of coal.",
+      "quote": {
+        "text": "Cross-disciplinary collaboration between historians and paleo-scientists has yielded vital information about environmental change in the premodern world.",
+        "translation_en": null,
+        "locator": "p. 672"
+      },
+      "themes": [
+        "knowledge-quest"
+      ],
+      "emphasis": 3,
+      "framing_notes": "This is the chapter's own methodological throat-clearing, distinct from the human-toll narrative already captured in us-great-famine-1315: it models historical climatology as a discipline (tree rings, ice cores, tax records) before turning to the famine's death toll, and explicitly draws the line from a modest-sounding 0.6°C shift to catastrophic subsistence-agriculture failure — the same causal move the chapter's later COVID-19 'Past Meets the Present' box (section 16.2, audited separately in pt2) makes for modern climate change. Restored via xcheck coverage diff against the deepseek re-draft's own us-little-ice-age-14c event, which the original single-jurisdiction promotion had folded entirely into the famine narrative.",
+      "source": {
+        "title": "World History Volume 1 (OpenStax) (pp. 661-678)",
+        "publisher": "OpenStax / Rice University",
+        "year": null,
+        "grade": "High School",
+        "url": "https://openstax.org/details/books/world-history-volume-1",
+        "kind": "commercial-textbook"
+      },
+      "status": "verified"
+    },
+    {
+      "id": "us-papal-crisis-great-western-schism",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "Boniface VIII, the Avignon papacy, and the Great Western Schism: Europe's crisis of religious authority"
+      },
+      "date": {
+        "start": 1303,
+        "end": 1417,
+        "precision": "year",
+        "display": "1303–1417"
+      },
+      "location": [
+        "Rome",
+        "Avignon, France",
+        "Constance"
+      ],
+      "actors": [
+        "Pope Boniface VIII",
+        "King Philip IV of France",
+        "Pope Gregory XI",
+        "Council of Constance"
+      ],
+      "summary_as_taught": "As famine and plague struck, the chapter teaches, the European Church's own authority was simultaneously unraveling. Pope Boniface VIII's dispute with King Philip IV of France over taxing the clergy escalated into Philip's attempted kidnapping of the pope in 1303, after which a series of popes settled in Avignon — a move that tarnished papal spiritual prestige even though the papacy kept its formal autonomy. When Pope Gregory XI finally returned the papal court to Rome in 1377, unresolved disputes over legitimacy produced three simultaneous popes, the Great Western Schism (1378-1417), only resolved when the Council of Constance (1414-1418) persuaded two of the three to resign. The chapter pairs this narrative with the English satirical poem The Land of Cockaigne, which mocks clerical gluttony ('a fair abbey for monks... walls made of pies filled with fish and rich meats') at a moment of mass hunger, as evidence of how far the clergy's public reputation had fallen.",
+      "quote": {
+        "text": "Although Pope Gregory XI brought the papal court back to Rome in 1377, continuing disagreements between church factions about papal legitimacy led to the simultaneous appointment of three popes and inaugurated a period known as the Great Western Schism (1378–1417).",
+        "translation_en": null,
+        "locator": "p. 671"
+      },
+      "themes": [],
+      "themes_proposed": [
+        "authority-erosion"
+      ],
+      "emphasis": 3,
+      "framing_notes": "A section-weighted omission from the original single-jurisdiction promotion: the entire 'Europe in the Early Fourteenth Century' subsection on the papacy's collapsing credibility (Boniface VIII/Philip IV, Avignon, the Schism, the Land of Cockaigne satire) went undrafted even though it sits on the same pages as the Great Famine material already promoted. Restored via xcheck coverage diff against the deepseek re-draft's own us-great-western-schism event. No existing vocabulary key cleanly fits an internal leadership-legitimacy crisis inside a religious institution (not a war, not a defeat, not a reform); left themeless rather than force 'inner-war' or 'defeat-reckoning' onto an episode that is neither armed conflict nor military loss. Note for the consolidator: this same unit's pages also narrate the Hundred Years' War and the Holy Roman Empire's elective-monarchy structure (Golden Bull, 1356) in comparable detail, but neither the promoted file nor the xcheck draft turned that material into its own event, so it is left unaddressed here per this pass's coverage-diff scope (diffing against the xcheck draft's own events, not an independent re-read of the source).",
+      "source": {
+        "title": "World History Volume 1 (OpenStax) (pp. 661-678)",
+        "publisher": "OpenStax / Rice University",
+        "year": null,
+        "grade": "High School",
+        "url": "https://openstax.org/details/books/world-history-volume-1",
+        "kind": "commercial-textbook"
+      },
+      "status": "verified"
     }
   ]
 }

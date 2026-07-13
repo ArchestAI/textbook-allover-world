@@ -150,6 +150,102 @@
     "kind": "commercial-textbook"
    },
    "status": "verified"
+  },
+  {
+   "id": "us-goguryeo-gwanggaeto-expansion",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "Goguryeo's Rise Under King Gwanggaeto and the Adoption of Chinese Script",
+    "local": ""
+   },
+   "date": {
+    "start": 375,
+    "end": 414,
+    "precision": "era",
+    "display": "late 4th century – 414 CE (Gwanggaeto's reign and memorial stele)"
+   },
+   "location": [
+    "Korean Peninsula",
+    "Goguryeo",
+    "Baekje"
+   ],
+   "actors": [
+    "King Gwanggaeto",
+    "Goguryeo",
+    "Baekje",
+    "Wa (Japan)"
+   ],
+   "summary_as_taught": "Emerging from struggles against northern rivals such as the Khitan and Xianbei, Goguryeo rose to be Korea's most militarily formidable state. In the late fourth century King Gwanggaeto drove his armies southward against Baekje and its Japanese-allied forces, the Wa, reducing the third kingdom, Silla, to a vassal by the early fifth century. Goguryeo's elites paired this conquest with cultural borrowing from China: a 414 CE stone stele recording Gwanggaeto's own achievements after his death is the earliest dated evidence of Chinese script use in Korea, and Goguryeo tomb murals of dancers, feasts, and mythical creatures such as the phoenix attest to a rich courtly life. The spread of Chinese literacy also opened careers to commoners as scribes, while Buddhist learning inspired new art, culminating centuries later in the renowned Seokguram Grotto.",
+   "quote": {
+    "text": "In the late fourth century, under the leadership of King Gwanggaeto, this kingdom drove southward in a series of expansionist wars against its main rival, the Korean kingdom of Baekje and its allies from Japan, the Wa.",
+    "locator": "p. 188"
+   },
+   "themes": [
+    "builders",
+    "state-building"
+   ],
+   "themes_proposed": [],
+   "emphasis": 4,
+   "framing_notes": "Told as an achievement narrative — Goguryeo's territorial expansion under a single named king coincides with its adoption of Chinese script (the 414 CE Gwanggaeto memorial stele) and courtly mural art, framed as parallel military and cultural growth. The textbook credits diplomacy alongside conquest, and treats writing and education, not just war, as sources of legitimacy — literacy is explicitly called a path for commoners excluded from aristocratic rank to rise as court scribes. Auditor-added (xcheck pass): this Gwanggaeto/Goguryeo narrative and the Seokguram Grotto sit in the same 'Ancient Korea' section as the promoted Silla/Seondeok event but cover a distinct earlier passage (Goguryeo's own expansion and cultural borrowing) that this unit's existing events did not touch; restored from the source after the xcheck draft's own version of this event failed mechanical verbatim quote validation across multiple rounds.",
+   "source": {
+    "title": "World History Volume 1 (OpenStax) (pp. 185-200)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2023,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-1",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-borobudur-shailendra-monument",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "Borobudur and Srivijaya: Buddhist Piety as Political and Commercial Legitimacy in Southeast Asia",
+    "local": ""
+   },
+   "date": {
+    "start": 775,
+    "end": 860,
+    "precision": "era",
+    "display": "775–860 CE (Shailendra dynasty)"
+   },
+   "location": [
+    "Central Java",
+    "Indonesia",
+    "Borobudur",
+    "Sumatra"
+   ],
+   "actors": [
+    "Shailendra Kings",
+    "Srivijaya rulers",
+    "Buddhist pilgrims"
+   ],
+   "summary_as_taught": "Southeast Asia's trade-post kingdoms staked their legitimacy on religious patronage as much as conquest: in the kingdom of Srivijaya, rulers styling themselves 'Lord of the Mountains' promoted Buddhism to secure trade across the Malaccan Straits and Indian Ocean, while nearby in Java the Shailendra Kings (775–860 CE) went further, raising Borobudur, the world's largest Buddhist monument, over a hundred feet high and covered in intricate relief art. Pilgrims traveled from across Southeast Asia to leave offerings of clay tablets and pots, and the wreck of a ninth-century ship found nearby shows Borobudur's builders were linked to trade networks reaching Islamic and Arabic cultures in the Middle East, not just Buddhist South Asia. The chapter frames this piety-and-commerce strategy — opening ports to the wider world while presenting a pious face to subjects — as the shared formula behind Southeast Asian state-building in this era.",
+   "quote": {
+    "text": "Wreckage from a nearby ship dated to the ninth century shows that the people of Borobudur were engaged in commerce that connected them to Islamic and Arabic cultures in the Middle East.",
+    "locator": "p. 198"
+   },
+   "themes": [
+    "builders",
+    "exploration"
+   ],
+   "themes_proposed": [
+    "piety-legitimacy"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Frames Borobudur's scale ('the world's largest Buddhist monument') as proof of Southeast Asian participation in a global religious and commercial network, not an isolated local achievement — the ninth-century shipwreck evidence is offered as material proof of that reach into the Islamic Middle East. The chapter frames Southeast Asian rulers' Buddhist piety explicitly as a legitimacy strategy tied to opening ports for trade, not devotion alone. Auditor-added (xcheck pass): this Southeast Asia/Java narrative sits outside the Korea-Japan-Vietnam scope of this unit's three promoted events and was unsurfaced by both; the xcheck draft's own attempt at this event ('us-borobudur-srivijaya') failed mechanical verbatim quote validation across every extraction round and was dropped from its final output entirely, so this event was rebuilt fresh from the source passage.",
+   "source": {
+    "title": "World History Volume 1 (OpenStax) (pp. 185-200)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2023,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-1",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
   }
  ]
 }

@@ -2,6 +2,55 @@
   "_note": "US WORLD HISTORY VOLUME 1, CHAPTER 17 PART 1: The Ottomans, the Mamluks, and the Ming — audited and promoted from the single US-jurisdiction (Haiku) draft; deepseek never drafted this unit (402 mid-run). Tier-3 audit 2026-07-13. The draft's 'us-hong-wu-ming-1368' event was deleted in full: none of its content (Zhu Yuanzhang's monkhood, the Red Turbans, the abolition of slavery, etc.) appears anywhere in this chapter section's source text — the drafter imported outside knowledge wholesale. Section 17.2 (this book's Part 2) is titled 'From the Mamluks to Ming China' and is where any real Ming material belongs; see that unit instead. Two section-weighted omissions restored: the Ottoman timar system and 'The Renaissance' subsection, both entirely absent from the original draft despite substantial textbook space.",
   "events": [
     {
+      "id": "us-ottoman-rise-beylik-to-empire",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "From beylik to empire: Osman, Orhan, and Murad I build the Ottoman state, c. 1300–1389"
+      },
+      "date": {
+        "start": 1300,
+        "end": 1389,
+        "precision": "era",
+        "display": "c. 1300–1389"
+      },
+      "location": [
+        "Northwestern Anatolia",
+        "Bursa",
+        "Gallipoli",
+        "Edirne",
+        "Kosovo"
+      ],
+      "actors": [
+        "Osman I",
+        "Orhan I",
+        "Murad I",
+        "Ottoman ghazis",
+        "European Orthodox Christian peasants"
+      ],
+      "summary_as_taught": "After the Mongols crushed the Seljuks at the Battle of Köse Dağ in 1243, the Sultanate of Rum splintered into small beyliks; one, led by Osman, grew into the Ottoman state. The Ottomans saw themselves as ghazis, warriors for Islam, and expanded from the power vacuum left by the Crusaders' 1204 sack of Constantinople, taking Bursa as their first capital. Osman's son Orhan I pushed into Europe, seizing Gallipoli in 1354, and Orhan's son Murad I founded a new capital at Edirne in 1362, inviting Anatolian Turks to settle conquered European land. The chapter stresses that Ottoman rule was often preferred by the conquered: Orthodox Christian peasants kept their faith undisturbed in exchange for the jizya tax, and many saw the tolerant, lightly-taxing Ottomans as better overlords than the Roman Catholic soldiers who had previously attacked Byzantium. Murad I died winning the Battle of Kosovo in 1389, which made Serbia, the last major Orthodox Christian state, an Ottoman vassal.",
+      "quote": {
+        "text": "The European peasants who came under Ottoman control did not necessarily resent their new masters; the majority were Orthodox Christians, and they were allowed to practice their faith without interference so long as they paid the special tax, the jizya, and recognized their status as Ottoman subjects.",
+        "translation_en": null,
+        "locator": "p. 701"
+      },
+      "themes": [
+        "tolerance",
+        "state-building"
+      ],
+      "emphasis": 4,
+      "framing_notes": "A major section-weighted omission from the original single-jurisdiction promotion: the promoted file's earliest event previously began with Timur's 1400s invasion, skipping the entire founding narrative of the Ottoman state itself (Osman through Murad I, roughly the chapter's first two pages). Restored via xcheck coverage diff against the deepseek re-draft's own us-ottoman-rise event; that draft's quote had silently prefixed the sentence with an unverbatim 'Although' not present in the source, corrected here to the exact text. The chapter frames early Ottoman success as won as much by administrative pragmatism and religious tolerance as by conquest — a framing this same chapter later echoes almost exactly in the timar system's own tolerance record. Note for the consolidator: the immediately preceding Seljuk background (Battle of Manzikert 1071, the Sultanate of Rum) and the 1396 Battle of Nicopolis crusade were also passed over by both drafters and remain unaddressed, outside this pass's coverage-diff scope.",
+      "source": {
+        "title": "World History Volume 1 (OpenStax) (pp. 697-719)",
+        "publisher": "OpenStax / Rice University",
+        "year": null,
+        "grade": "High School",
+        "url": "https://openstax.org/details/books/world-history-volume-1",
+        "kind": "commercial-textbook"
+      },
+      "status": "verified"
+    },
+    {
       "id": "us-timur-battle-ankara-1402",
       "country": "US",
       "subject": "world-history",

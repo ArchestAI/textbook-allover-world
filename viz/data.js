@@ -87761,6 +87761,106 @@ window.WORLD = {
    "status": "verified"
   },
   {
+   "id": "us-goguryeo-gwanggaeto-expansion",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "Goguryeo's Rise Under King Gwanggaeto and the Adoption of Chinese Script",
+    "local": ""
+   },
+   "date": {
+    "start": 375,
+    "end": 414,
+    "precision": "era",
+    "display": "late 4th century – 414 CE (Gwanggaeto's reign and memorial stele)"
+   },
+   "location": [
+    "Korean Peninsula",
+    "Goguryeo",
+    "Baekje"
+   ],
+   "actors": [
+    "King Gwanggaeto",
+    "Goguryeo",
+    "Baekje",
+    "Wa (Japan)"
+   ],
+   "summary_as_taught": "Emerging from struggles against northern rivals such as the Khitan and Xianbei, Goguryeo rose to be Korea's most militarily formidable state. In the late fourth century King Gwanggaeto drove his armies southward against Baekje and its Japanese-allied forces, the Wa, reducing the third kingdom, Silla, to a vassal by the early fifth century. Goguryeo's elites paired this conquest with cultural borrowing from China: a 414 CE stone stele recording Gwanggaeto's own achievements after his death is the earliest dated evidence of Chinese script use in Korea, and Goguryeo tomb murals of dancers, feasts, and mythical creatures such as the phoenix attest to a rich courtly life. The spread of Chinese literacy also opened careers to commoners as scribes, while Buddhist learning inspired new art, culminating centuries later in the renowned Seokguram Grotto.",
+   "quote": {
+    "text": "In the late fourth century, under the leadership of King Gwanggaeto, this kingdom drove southward in a series of expansionist wars against its main rival, the Korean kingdom of Baekje and its allies from Japan, the Wa.",
+    "locator": "p. 188"
+   },
+   "themes": [
+    "builders",
+    "state-building"
+   ],
+   "themes_proposed": [],
+   "emphasis": 4,
+   "framing_notes": "Told as an achievement narrative — Goguryeo's territorial expansion under a single named king coincides with its adoption of Chinese script (the 414 CE Gwanggaeto memorial stele) and courtly mural art, framed as parallel military and cultural growth. The textbook credits diplomacy alongside conquest, and treats writing and education, not just war, as sources of legitimacy — literacy is explicitly called a path for commoners excluded from aristocratic rank to rise as court scribes. Auditor-added (xcheck pass): this Gwanggaeto/Goguryeo narrative and the Seokguram Grotto sit in the same 'Ancient Korea' section as the promoted Silla/Seondeok event but cover a distinct earlier passage (Goguryeo's own expansion and cultural borrowing) that this unit's existing events did not touch; restored from the source after the xcheck draft's own version of this event failed mechanical verbatim quote validation across multiple rounds.",
+   "source": {
+    "title": "World History Volume 1 (OpenStax) (pp. 185-200)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2023,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-1",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "about": [
+    "CN",
+    "JP"
+   ]
+  },
+  {
+   "id": "us-borobudur-shailendra-monument",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "Borobudur and Srivijaya: Buddhist Piety as Political and Commercial Legitimacy in Southeast Asia",
+    "local": ""
+   },
+   "date": {
+    "start": 775,
+    "end": 860,
+    "precision": "era",
+    "display": "775–860 CE (Shailendra dynasty)"
+   },
+   "location": [
+    "Central Java",
+    "Indonesia",
+    "Borobudur",
+    "Sumatra"
+   ],
+   "actors": [
+    "Shailendra Kings",
+    "Srivijaya rulers",
+    "Buddhist pilgrims"
+   ],
+   "summary_as_taught": "Southeast Asia's trade-post kingdoms staked their legitimacy on religious patronage as much as conquest: in the kingdom of Srivijaya, rulers styling themselves 'Lord of the Mountains' promoted Buddhism to secure trade across the Malaccan Straits and Indian Ocean, while nearby in Java the Shailendra Kings (775–860 CE) went further, raising Borobudur, the world's largest Buddhist monument, over a hundred feet high and covered in intricate relief art. Pilgrims traveled from across Southeast Asia to leave offerings of clay tablets and pots, and the wreck of a ninth-century ship found nearby shows Borobudur's builders were linked to trade networks reaching Islamic and Arabic cultures in the Middle East, not just Buddhist South Asia. The chapter frames this piety-and-commerce strategy — opening ports to the wider world while presenting a pious face to subjects — as the shared formula behind Southeast Asian state-building in this era.",
+   "quote": {
+    "text": "Wreckage from a nearby ship dated to the ninth century shows that the people of Borobudur were engaged in commerce that connected them to Islamic and Arabic cultures in the Middle East.",
+    "locator": "p. 198"
+   },
+   "themes": [
+    "builders",
+    "exploration"
+   ],
+   "themes_proposed": [
+    "piety-legitimacy"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Frames Borobudur's scale ('the world's largest Buddhist monument') as proof of Southeast Asian participation in a global religious and commercial network, not an isolated local achievement — the ninth-century shipwreck evidence is offered as material proof of that reach into the Islamic Middle East. The chapter frames Southeast Asian rulers' Buddhist piety explicitly as a legitimacy strategy tied to opening ports for trade, not devotion alone. Auditor-added (xcheck pass): this Southeast Asia/Java narrative sits outside the Korea-Japan-Vietnam scope of this unit's three promoted events and was unsurfaced by both; the xcheck draft's own attempt at this event ('us-borobudur-srivijaya') failed mechanical verbatim quote validation across every extraction round and was dropped from its final output entirely, so this event was rebuilt fresh from the source passage.",
+   "source": {
+    "title": "World History Volume 1 (OpenStax) (pp. 185-200)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2023,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-1",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
    "id": "us-harappan-indus-valley",
    "country": "US",
    "subject": "world-history",
@@ -93283,6 +93383,52 @@ window.WORLD = {
    ]
   },
   {
+   "id": "us-tang-block-printing-diamond-sutra",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "Tang Block-Printing and the Diamond Sutra: Spreading Scripture from Elites to the Masses",
+    "local": ""
+   },
+   "date": {
+    "start": 868,
+    "precision": "year",
+    "display": "868 CE (Diamond Sutra, world's first block-printed book)"
+   },
+   "location": [
+    "Tang China"
+   ],
+   "actors": [
+    "Chinese artisans",
+    "Buddhist scribes"
+   ],
+   "summary_as_taught": "Tang China produced the world's first block-printing process, invented by Chinese artisans who carved a text's mirror image into a wood block, inked it, and pressed it onto paper — a technique first put to major use spreading Buddhist scripture, exemplified by the Diamond Sutra of 868, the world's first block-printed book. Before this, sacred texts were hand-copied by scribes, a scarcity that kept them mostly in elite hands; block-printing changed that balance, making scripture and other writing far more accessible and carrying Buddhist ideas from the elite down to ordinary people. The chapter treats the innovation as a direct outgrowth of Buddhism's mass popularity under the Tang, and notes the technique remained China's dominant method for transferring images onto paper until the end of the nineteenth century.",
+   "quote": {
+    "text": "China's artisans, however, devised a way to carve the mirror-image of a text into a block of wood, add ink, and then press the block onto paper. Scriptures and other forms of writing now became more accessible, spreading ideas from the elites to the masses.",
+    "locator": "p. 499"
+   },
+   "themes": [
+    "knowledge-quest"
+   ],
+   "themes_proposed": [
+    "print-democratization"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Frames a technological innovation as a social outcome of Buddhism's popular appeal under the Tang rather than a court-sponsored curiosity — literacy and scripture access moving from 'elites to the masses' is presented as social change, not just an engineering note. Auditor-added (xcheck pass): the deepseek draft caught this passage independently (quoting the Diamond Sutra figure caption) where neither the original single-jurisdiction promotion nor this unit's other four already-covered draft events touched it; the chapter gives it its own captioned figure (12.11) alongside a full paragraph of explanation, so it is restored here with a body-text quote rather than the figure caption.",
+   "source": {
+    "title": "World History Volume 1 (OpenStax) (pp. 487-501)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2023,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-1",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
+  },
+  {
    "id": "us-wh-silk-roads-trade",
    "country": "US",
    "subject": "world-history",
@@ -93519,6 +93665,57 @@ window.WORLD = {
    ],
    "emphasis": 4,
    "framing_notes": "The US textbook teaches the Chola golden age as proof that trade wealth funds art: the monopoly on the Palk Strait chokepoint generated the revenue that paid for temples and literature. The Chola are presented as Hindu maritime traders whose commercial success rivaled the Muslim and Buddhist trading powers of the Indian Ocean world discussed elsewhere in the chapter, and their 1025 naval strike on Srivijaya's Palembang is told as a straightforward assertion of that power, without dwelling on Srivijaya's side of the loss.",
+   "source": {
+    "title": "World History Volume 1 (OpenStax) (pp. 502-515)",
+    "publisher": "OpenStax / Rice University",
+    "year": 2023,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-1",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "about": [
+    "IN"
+   ]
+  },
+  {
+   "id": "us-wh-srivijaya-malacca-chola-raid",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "Srivijaya's Command of the Malacca Strait and Its Fall to a Chola Naval Raid"
+   },
+   "date": {
+    "start": 650,
+    "end": 1025,
+    "precision": "era",
+    "display": "c. 650–1025 CE (Srivijaya's rise and the Chola raid)"
+   },
+   "location": [
+    "Palembang",
+    "Sumatra",
+    "Strait of Malacca",
+    "Indonesia"
+   ],
+   "actors": [
+    "Srivijaya rulers",
+    "Chola dynasty",
+    "Rajendra I",
+    "Buddhist and Hindu traders from India"
+   ],
+   "summary_as_taught": "From around 650 CE, the kingdom of Srivijaya profited by taxing the lucrative maritime trade passing through the Strait of Malacca, and by the tenth century it controlled all trade moving between the Indian Ocean and China. Heavily shaped by Buddhist and Hindu traders from India — the chapter points to a seventh- or eighth-century Buddha statue in the Amaravati style still standing at its capital, Palembang — Srivijaya's dominance provoked its own undoing: alarmed by high taxes and piracy, the rival Chola dynasty of South India launched a naval expedition in 1025 that crushed Palembang and Srivijaya's other major ports, permanently weakening its grip on trade. Though it partly recovered, Srivijaya was eclipsed by the thirteenth century by the rising port of Malacca.",
+   "quote": {
+    "text": "For a time, Srivijaya, with its capital at Palembang, controlled most of Southeast Asia's waterborne trade.",
+    "locator": "510"
+   },
+   "themes": [
+    "exploration"
+   ],
+   "themes_proposed": [
+    "trade-monopoly-vulnerability"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter frames Srivijaya as a cautionary parallel to the Chola's own choke-point strategy — the same lesson about controlling straits that this unit's Chola event describes the Chola profiting from — but where that event narrates the 1025 raid from the victor's side, this passage gives Srivijaya's own rise, its Buddhist/Hindu religious culture, and its ultimate eclipse by Malacca. Auditor-added (xcheck pass): the promoted Chola event already narrates the 1025 raid from the Chola's perspective without dwelling on 'Srivijaya's side of the loss' (its own framing_notes said as much); this event restores that missing side using the chapter's own dedicated Srivijaya paragraphs and figure (12.21).",
    "source": {
     "title": "World History Volume 1 (OpenStax) (pp. 502-515)",
     "publisher": "OpenStax / Rice University",
@@ -93858,6 +94055,56 @@ window.WORLD = {
    },
    "about": [
     "CN",
+    "JP"
+   ]
+  },
+  {
+   "id": "us-wh-taika-reforms-nara-capital",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "The Taika Reforms and the Fujiwara-kyo/Nara/Heian-kyo Capital Sequence"
+   },
+   "date": {
+    "start": 672,
+    "end": 794,
+    "precision": "era",
+    "display": "672–794 CE (Taika Reforms to the founding of Heian-kyo)"
+   },
+   "location": [
+    "Japan",
+    "Fujiwara-kyo",
+    "Nara",
+    "Heian-kyo"
+   ],
+   "actors": [
+    "Emperor Temmu",
+    "Empress Jito",
+    "Emperor Kammu",
+    "Fujiwara clan"
+   ],
+   "summary_as_taught": "After the Soga clan's violent fall in 645 and years of civil war, King Temmu and his wife and successor Jito took the throne in 672 and launched the Taika Reforms, explicitly modeling their new centralized state on Tang China. They built a capital at Fujiwara-kyo in 694, then, after it burned, a grander one at Nara modeled on the Tang capital Chang'an, opening the Nara period; further measures included the Taihoo Code of 701 organizing taxation, conscription, and labor service, and a Tang-style administrative and penal code in 718. The reform era closed in 794 when Emperor Kammu moved the capital again, twenty miles north to Heian-kyo (today's Kyoto), which would remain Japan's capital until 1868 and where the Fujiwara clan's advisers grew steadily more powerful, often ruling as regents in the emperor's place.",
+   "quote": {
+    "text": "Seeking to adopt the centralization instituted by the Tang, who came to power in China in 618 CE, Temmu and Jito started to build a capital at Fujiwara-kyo in 694.",
+    "locator": "526"
+   },
+   "themes": [
+    "reform",
+    "state-building"
+   ],
+   "themes_proposed": [],
+   "emphasis": 4,
+   "framing_notes": "Treats Japan's Tang-modeled institution-building as a deliberate, continuous project spanning three capital moves and multiple law codes, paralleling the chapter's own framing of Shotoku's earlier constitution as self-directed borrowing rather than passive absorption. Auditor-added (xcheck pass): this passage (Temmu/Jito's Taika Reforms, the Fujiwara-kyo/Nara/Heian-kyo capital sequence, the Taihoo Code) sits between the Shotoku-constitution event and the Tale of Genji event in the promoted file but was covered by neither — the deepseek xcheck draft folded a compressed, quote-less mention of it into its Buddhism-introduction event, but the promoted file's own Buddhism/Shotoku event stops at 604 and never reaches this later reform wave, so it is restored here as its own event with a fresh verbatim quote.",
+   "source": {
+    "title": "World History Volume 1 (OpenStax) (pp. 516-532)",
+    "publisher": "OpenStax / Rice University",
+    "year": 2023,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-1",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "about": [
     "JP"
    ]
   },
@@ -97328,6 +97575,95 @@ window.WORLD = {
    ]
   },
   {
+   "id": "us-historical-climatology-little-ice-age",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "How historians reconstruct climate history, and the Little Ice Age's causes and long-term effects"
+   },
+   "date": {
+    "start": 1300,
+    "end": 1400,
+    "precision": "century",
+    "display": "14th century"
+   },
+   "location": [
+    "Northern Hemisphere",
+    "Afro-Eurasia"
+   ],
+   "actors": [
+    "historians",
+    "paleo-scientists",
+    "historical climatologists"
+   ],
+   "summary_as_taught": "Before narrating the Great Famine itself, the chapter opens section 16.2 by teaching the method: cross-disciplinary collaboration between historians and paleo-scientists — reading crop-yield and weather records alongside tree rings and ice-core data — lets scholars reconstruct climates traditional written sources barely describe. It then explains the Little Ice Age's likely causes (shifting ocean circulation, changes in Earth's orbit, and volcanic eruptions that veiled the sun with sulfate particles) and its measurable scale, an overall 0.6°C mean temperature drop that nonetheless triggered catastrophic crop failures under premodern agriculture. The chapter also traces the era's longer-tail effects beyond the immediate famine: deforestation as more wood was burned for heat, and the eventual early adoption of coal.",
+   "quote": {
+    "text": "Cross-disciplinary collaboration between historians and paleo-scientists has yielded vital information about environmental change in the premodern world.",
+    "translation_en": null,
+    "locator": "p. 672"
+   },
+   "themes": [
+    "knowledge-quest"
+   ],
+   "emphasis": 3,
+   "framing_notes": "This is the chapter's own methodological throat-clearing, distinct from the human-toll narrative already captured in us-great-famine-1315: it models historical climatology as a discipline (tree rings, ice cores, tax records) before turning to the famine's death toll, and explicitly draws the line from a modest-sounding 0.6°C shift to catastrophic subsistence-agriculture failure — the same causal move the chapter's later COVID-19 'Past Meets the Present' box (section 16.2, audited separately in pt2) makes for modern climate change. Restored via xcheck coverage diff against the deepseek re-draft's own us-little-ice-age-14c event, which the original single-jurisdiction promotion had folded entirely into the famine narrative.",
+   "source": {
+    "title": "World History Volume 1 (OpenStax) (pp. 661-678)",
+    "publisher": "OpenStax / Rice University",
+    "year": null,
+    "grade": "High School",
+    "url": "https://openstax.org/details/books/world-history-volume-1",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-papal-crisis-great-western-schism",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "Boniface VIII, the Avignon papacy, and the Great Western Schism: Europe's crisis of religious authority"
+   },
+   "date": {
+    "start": 1303,
+    "end": 1417,
+    "precision": "year",
+    "display": "1303–1417"
+   },
+   "location": [
+    "Rome",
+    "Avignon, France",
+    "Constance"
+   ],
+   "actors": [
+    "Pope Boniface VIII",
+    "King Philip IV of France",
+    "Pope Gregory XI",
+    "Council of Constance"
+   ],
+   "summary_as_taught": "As famine and plague struck, the chapter teaches, the European Church's own authority was simultaneously unraveling. Pope Boniface VIII's dispute with King Philip IV of France over taxing the clergy escalated into Philip's attempted kidnapping of the pope in 1303, after which a series of popes settled in Avignon — a move that tarnished papal spiritual prestige even though the papacy kept its formal autonomy. When Pope Gregory XI finally returned the papal court to Rome in 1377, unresolved disputes over legitimacy produced three simultaneous popes, the Great Western Schism (1378-1417), only resolved when the Council of Constance (1414-1418) persuaded two of the three to resign. The chapter pairs this narrative with the English satirical poem The Land of Cockaigne, which mocks clerical gluttony ('a fair abbey for monks... walls made of pies filled with fish and rich meats') at a moment of mass hunger, as evidence of how far the clergy's public reputation had fallen.",
+   "quote": {
+    "text": "Although Pope Gregory XI brought the papal court back to Rome in 1377, continuing disagreements between church factions about papal legitimacy led to the simultaneous appointment of three popes and inaugurated a period known as the Great Western Schism (1378–1417).",
+    "translation_en": null,
+    "locator": "p. 671"
+   },
+   "themes": [],
+   "themes_proposed": [
+    "authority-erosion"
+   ],
+   "emphasis": 3,
+   "framing_notes": "A section-weighted omission from the original single-jurisdiction promotion: the entire 'Europe in the Early Fourteenth Century' subsection on the papacy's collapsing credibility (Boniface VIII/Philip IV, Avignon, the Schism, the Land of Cockaigne satire) went undrafted even though it sits on the same pages as the Great Famine material already promoted. Restored via xcheck coverage diff against the deepseek re-draft's own us-great-western-schism event. No existing vocabulary key cleanly fits an internal leadership-legitimacy crisis inside a religious institution (not a war, not a defeat, not a reform); left themeless rather than force 'inner-war' or 'defeat-reckoning' onto an episode that is neither armed conflict nor military loss. Note for the consolidator: this same unit's pages also narrate the Hundred Years' War and the Holy Roman Empire's elective-monarchy structure (Golden Bull, 1356) in comparable detail, but neither the promoted file nor the xcheck draft turned that material into its own event, so it is left unaddressed here per this pass's coverage-diff scope (diffing against the xcheck draft's own events, not an independent re-read of the source).",
+   "source": {
+    "title": "World History Volume 1 (OpenStax) (pp. 661-678)",
+    "publisher": "OpenStax / Rice University",
+    "year": null,
+    "grade": "High School",
+    "url": "https://openstax.org/details/books/world-history-volume-1",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
    "id": "us-black-death-pandemic",
    "country": "US",
    "subject": "world-history",
@@ -97545,6 +97881,105 @@ window.WORLD = {
     "kind": "commercial-textbook"
    },
    "status": "verified"
+  },
+  {
+   "id": "us-black-death-origins-dueling-voices",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "Dueling Voices on the Black Death's origins: Philip Ziegler's Central Asia vs. Monica Green's genetic revision"
+   },
+   "date": {
+    "start": 1338,
+    "end": 1349,
+    "precision": "era",
+    "display": "1330s–1340s (contested origins)"
+   },
+   "location": [
+    "Issyk-Kul, Central Asia",
+    "Song China",
+    "Mongol Empire"
+   ],
+   "actors": [
+    "Philip Ziegler",
+    "Monica H. Green",
+    "historians"
+   ],
+   "summary_as_taught": "A 'Dueling Voices' primary-source box sets two historians against each other on where the Black Death began. Medievalist Philip Ziegler points to an abnormally high death rate near Lake Issyk-Kul in 1338-1339, memorialized on gravestones, as evidence the plague's cradle was Central Asia, spreading east to China and west to the Crimea within eight years. Medical historian Monica H. Green counters with genetic evidence from recovered Yersinia pestis genomes, arguing the disease is older than the traditional narrative and was already active amid the Mongol conquests of the thirteenth century, including the sieges of Song China — one of four 'explosive proliferations' of the bacterium rather than a single westward march of rats. The textbook asks students directly to weigh what sources and assumptions shaped each historian's conclusions.",
+   "quote": {
+    "text": "It is about documenting humans doing what humans do.",
+    "translation_en": null,
+    "locator": "p. 681 (Monica H. Green, \"The Four Black Deaths\")"
+   },
+   "themes": [
+    "critical-eye"
+   ],
+   "emphasis": 3,
+   "framing_notes": "A section-weighted omission from the original single-jurisdiction promotion: the entire 'Dueling Voices' historiography box (Ziegler vs. Green) went undrafted even though it sits between two events the promoted file does cover (the plague's origin/spread mechanics and the China/Yuan material). Restored via xcheck coverage diff against the deepseek re-draft's own us-black-death-origins-debate event; the xcheck draft's own locator (p. 682) was one page off — verified against the source PDF at p. 681. Notable for this lane's own Mongol-conquest throughline: Green's argument explicitly names 'the sieges in Song China and western Asia [by the Mongols] in the thirteenth century' as the plague's deeper root, tying this chapter back to this same US lane's wh1-14 unit on the Mongol steppe empire — a cross-chapter link the textbook itself doesn't draw out loud.",
+   "source": {
+    "title": "World History Volume 1 (OpenStax) (pp. 679-696)",
+    "publisher": "OpenStax / Rice University",
+    "year": null,
+    "grade": "High School",
+    "url": "https://openstax.org/details/books/world-history-volume-1",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
+  },
+  {
+   "id": "us-ottoman-rise-beylik-to-empire",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "From beylik to empire: Osman, Orhan, and Murad I build the Ottoman state, c. 1300–1389"
+   },
+   "date": {
+    "start": 1300,
+    "end": 1389,
+    "precision": "era",
+    "display": "c. 1300–1389"
+   },
+   "location": [
+    "Northwestern Anatolia",
+    "Bursa",
+    "Gallipoli",
+    "Edirne",
+    "Kosovo"
+   ],
+   "actors": [
+    "Osman I",
+    "Orhan I",
+    "Murad I",
+    "Ottoman ghazis",
+    "European Orthodox Christian peasants"
+   ],
+   "summary_as_taught": "After the Mongols crushed the Seljuks at the Battle of Köse Dağ in 1243, the Sultanate of Rum splintered into small beyliks; one, led by Osman, grew into the Ottoman state. The Ottomans saw themselves as ghazis, warriors for Islam, and expanded from the power vacuum left by the Crusaders' 1204 sack of Constantinople, taking Bursa as their first capital. Osman's son Orhan I pushed into Europe, seizing Gallipoli in 1354, and Orhan's son Murad I founded a new capital at Edirne in 1362, inviting Anatolian Turks to settle conquered European land. The chapter stresses that Ottoman rule was often preferred by the conquered: Orthodox Christian peasants kept their faith undisturbed in exchange for the jizya tax, and many saw the tolerant, lightly-taxing Ottomans as better overlords than the Roman Catholic soldiers who had previously attacked Byzantium. Murad I died winning the Battle of Kosovo in 1389, which made Serbia, the last major Orthodox Christian state, an Ottoman vassal.",
+   "quote": {
+    "text": "The European peasants who came under Ottoman control did not necessarily resent their new masters; the majority were Orthodox Christians, and they were allowed to practice their faith without interference so long as they paid the special tax, the jizya, and recognized their status as Ottoman subjects.",
+    "translation_en": null,
+    "locator": "p. 701"
+   },
+   "themes": [
+    "tolerance",
+    "state-building"
+   ],
+   "emphasis": 4,
+   "framing_notes": "A major section-weighted omission from the original single-jurisdiction promotion: the promoted file's earliest event previously began with Timur's 1400s invasion, skipping the entire founding narrative of the Ottoman state itself (Osman through Murad I, roughly the chapter's first two pages). Restored via xcheck coverage diff against the deepseek re-draft's own us-ottoman-rise event; that draft's quote had silently prefixed the sentence with an unverbatim 'Although' not present in the source, corrected here to the exact text. The chapter frames early Ottoman success as won as much by administrative pragmatism and religious tolerance as by conquest — a framing this same chapter later echoes almost exactly in the timar system's own tolerance record. Note for the consolidator: the immediately preceding Seljuk background (Battle of Manzikert 1071, the Sultanate of Rum) and the 1396 Battle of Nicopolis crusade were also passed over by both drafters and remain unaddressed, outside this pass's coverage-diff scope.",
+   "source": {
+    "title": "World History Volume 1 (OpenStax) (pp. 697-719)",
+    "publisher": "OpenStax / Rice University",
+    "year": null,
+    "grade": "High School",
+    "url": "https://openstax.org/details/books/world-history-volume-1",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "about": [
+    "TR"
+   ]
   },
   {
    "id": "us-timur-battle-ankara-1402",
@@ -103521,7 +103956,7 @@ window.WORLD = {
    "actors": [
     "Jean-Jacques Rousseau"
    ],
-   "summary_as_taught": "Jean-Jacques Rousseau's influential treatise The Social Contract proposed a theory of government centered on the idea that individuals surrender their natural rights to the state in exchange for protection and participation in collective decisions. Rousseau introduced the concept of the general will—the collective wisdom of the people as a whole—arguing that a state could be legitimate only if guided by this general will rather than by the whims of an elite minority. He sought to reconcile individual freedom with community sovereignty.",
+   "summary_as_taught": "Jean-Jacques Rousseau's influential treatise The Social Contract proposed a theory of government centered on the idea that individuals surrender their natural rights to the state in exchange for protection and participation in collective decisions. Rousseau introduced the concept of the general will—the collective wisdom of the people as a whole—arguing that a state could be legitimate only if guided by this general will rather than by the whims of an elite minority. He sought to reconcile individual freedom with community sovereignty. The chapter's broader 'Social Contract Theory' section adds that when a state fails to maintain the general will or protect natural rights, citizens may in turn withdraw their social and moral obligations to it — and stresses that the theory is not the same as democracy: absolute rulers like Frederick the Great of Prussia and Catherine the Great of Russia embraced it too, becoming known as 'enlightened despots' who claimed to derive their power from the social contract while keeping it fully in their own hands.",
    "quote": {
     "text": "a concept by which a state can be legitimate only if it is guided by the will of the people as a whole, rather than the whims of an elite minority.",
     "locator": "OpenStax World History Volume 2, Section 7.1 \"Natural Rights\""
@@ -103530,7 +103965,7 @@ window.WORLD = {
     "popular-sovereignty"
    ],
    "emphasis": 4,
-   "framing_notes": "Rousseau is presented as offering a more radical version of social contract theory than Locke, emphasizing the sovereignty of the people collectively rather than merely individual rights. His emphasis on the general will influenced democratic and revolutionary movements, though his ideas could also be interpreted to justify majority tyranny.",
+   "framing_notes": "Rousseau is presented as offering a more radical version of social contract theory than Locke, emphasizing the sovereignty of the people collectively rather than merely individual rights. His emphasis on the general will influenced democratic and revolutionary movements, though his ideas could also be interpreted to justify majority tyranny. XCHECK fold (2026-07-15): broadened to also carry the source's 'Social Contract Theory' subsection, entirely absent from the original draft — its built-in right of resistance (a state that fails the general will loses its claim on citizens' obligations) and its co-optation by enlightened despots, who claimed the same contract's legitimacy while ceding no real power, a pointed irony the chapter leaves for the reader to notice.",
    "source": {
     "title": "World History Volume 2 (OpenStax)",
     "publisher": "OpenStax / Rice University",
@@ -103563,7 +103998,7 @@ window.WORLD = {
     "Muhammad ibn Musa al-Khwarizmi",
     "Averroes"
    ],
-   "summary_as_taught": "The Enlightenment emerged from intellectual foundations laid by the Scientific Revolution and centuries of Islamic scholarship. Medieval Muslim scholars in Al-Andalus and elsewhere preserved and translated Greek philosophical works, while Persian mathematicians like al-Khwarizmi and Omar Khayyam contributed to algebra and advanced mathematics. These cross-cultural networks of knowledge—including Indian contributions to trigonometry and the decimal system—provided the intellectual tools for Europe's scientific revolution. Thinkers like Descartes and Bacon developed systematic methods of reasoning (deductive and inductive) that became central to Enlightenment thought.",
+   "summary_as_taught": "The Enlightenment emerged from intellectual foundations laid by the Scientific Revolution and centuries of Islamic scholarship. Medieval Muslim scholars in Al-Andalus and elsewhere preserved and translated Greek philosophical works, while Persian mathematicians like al-Khwarizmi and Omar Khayyam contributed to algebra and advanced mathematics. These cross-cultural networks of knowledge—including Indian contributions to trigonometry and the decimal system—provided the intellectual tools for Europe's scientific revolution. Thinkers like Descartes and Bacon developed systematic methods of reasoning (deductive and inductive) that became central to Enlightenment thought. The chapter frames the exchange as running both ways: having drawn on outside traditions, 'Enlightenment thinkers in Europe created a new synthesis of knowledge that later spread to the rest of the world, where colonial subjects added their own interpretations and put these ideas to their own uses' — a claim the chapter's own opening image of Toussaint Louverture is designed to illustrate.",
    "quote": {
     "text": "The Enlightenment was thus a result of cross-cultural networks of scholarship and knowledge exchange that facilitated the growth of science.",
     "locator": "OpenStax World History Volume 2, Section 7.1 \"The Authority of Reason\""
@@ -103573,7 +104008,7 @@ window.WORLD = {
     "taught-the-world"
    ],
    "emphasis": 3,
-   "framing_notes": "This unit teaches students that Enlightenment ideas did not arise solely from Europe, but depended on Islamic, Indian, and Persian intellectual traditions. The book emphasizes the global circulation of mathematical and philosophical knowledge, though it notes that Enlightenment ideas were 'more influential in Europe than elsewhere' due to European power. Unusually, the credit-giving here runs the opposite direction from the vocabulary's typical taught-the-world examples (a civilization's own book claiming it civilized others): this is the receiving civilization's book crediting others.",
+   "framing_notes": "This unit teaches students that Enlightenment ideas did not arise solely from Europe, but depended on Islamic, Indian, and Persian intellectual traditions. The book emphasizes the global circulation of mathematical and philosophical knowledge, though it notes that Enlightenment ideas were 'more influential in Europe than elsewhere' due to European power. Unusually, the credit-giving here runs the opposite direction from the vocabulary's typical taught-the-world examples (a civilization's own book claiming it civilized others): this is the receiving civilization's book crediting others. XCHECK fold (2026-07-15): broadened to also carry the chapter's outbound claim — that Europe's synthesis then spread outward and was reinterpreted by 'colonial subjects,' the sentence immediately preceding the section's China/Ottoman-cosmopolitanism aside — since the original draft's coverage of this paragraph stopped at the inbound (Islamic/Indian/Persian) direction only.",
    "source": {
     "title": "World History Volume 2 (OpenStax)",
     "publisher": "OpenStax / Rice University",
@@ -107143,7 +107578,7 @@ window.WORLD = {
    "actors": [
     "Chinese, Japanese, and Indian indentured laborers"
    ],
-   "summary_as_taught": "Poverty and the Taiping Rebellion's twenty million dead drove Chinese emigration worldwide; Japanese depression drove families to send sons and daughters abroad under government-brokered labor contracts; some 3.5 million Indians worked as indentured laborers on sugar plantations from Africa to the Caribbean to Fiji. The chapter's own 'Indians in Fiji' feature traces an unusual outcome: because too few Indian migrants arrived at first to form separate communities, and because men greatly outnumbered women, different castes were forced to live together and intermarry — dissolving the caste system entirely and producing a new common language now spoken by Indigenous Fijians too.",
+   "summary_as_taught": "Poverty and the Taiping Rebellion's twenty million dead drove Chinese emigration worldwide; Japanese depression drove families to send sons and daughters abroad under government-brokered labor contracts; some 3.5 million Indians worked as indentured laborers on sugar plantations from Africa to the Caribbean to Fiji. The chapter's own 'Indians in Fiji' feature traces an unusual outcome: because too few Indian migrants arrived at first to form separate communities, and because men greatly outnumbered women, different castes were forced to live together and intermarry — dissolving the caste system entirely and producing a new common language now spoken by Indigenous Fijians too. Japan's own government-brokered emigration reached its furthest point in a 1908 agreement sending contract laborers to Brazil's coffee plantations after the U.S. capped Japanese entry in 1907; many who meant only to earn money and return home instead fell into debt bondage and stayed, so that Brazil and Peru now hold the largest Japanese populations outside Japan itself.",
    "quote": {
     "text": "Because there were not enough Indians in the early years to form separate communities, they were forced to live together, which weakened adherence to the caste system. The skewed sex ratio also meant that members of different castes had to intermarry, which destroyed the caste system entirely.",
     "translation_en": "",
@@ -107153,7 +107588,7 @@ window.WORLD = {
     "common-life"
    ],
    "emphasis": 4,
-   "framing_notes": "Neither drafter surfaced this section despite the chapter devoting a full 'IN THEIR OWN WORDS'-style feature to it; restored as a textbook-weighted omission. The chapter is candid that this same forced intimacy later curdled into resentment — it names the 1987 and 2000 Fijian coups aimed at stripping Indo-Fijians of political rights, closing on a note that reconciliation has only recently taken hold.",
+   "framing_notes": "Neither drafter surfaced this section despite the chapter devoting a full 'IN THEIR OWN WORDS'-style feature to it; restored as a textbook-weighted omission. The chapter is candid that this same forced intimacy later curdled into resentment — it names the 1987 and 2000 Fijian coups aimed at stripping Indo-Fijians of political rights, closing on a note that reconciliation has only recently taken hold. XCHECK fold (2026-07-13): the CN cross-draft surfaced the 1908 Japan-Brazil labor agreement as its own event, with real specific detail (the debt-bondage outcome, the 1907 U.S.-Japan cap that redirected the flow, the twenty-first-century population count); folded into this event's summary above since the promoted file was already at the 8-event cap.",
    "source": {
     "title": "World History, Volume 2: from 1400 (OpenStax) (pp. 405–424)",
     "publisher": "OpenStax, Rice University",
@@ -107232,7 +107667,7 @@ window.WORLD = {
     "Samuel Gompers",
     "American Federation of Labor"
    ],
-   "summary_as_taught": "Samuel Gompers founded the American Federation of Labor in 1886, at first open only to skilled White male workers. Gompers preferred to avoid strikes because American employers, unlike Britain's legally recognized unions, routinely called in police, private detectives, or the military against strikers, and union leaders could be jailed — a structural asymmetry the chapter draws explicitly against Britain's own path to legal union recognition.",
+   "summary_as_taught": "Samuel Gompers founded the American Federation of Labor in 1886, at first open only to skilled White male workers. Gompers preferred to avoid strikes because American employers, unlike Britain's legally recognized unions, routinely called in police, private detectives, or the military against strikers, and union leaders could be jailed — a structural asymmetry the chapter draws explicitly against Britain's own path to legal union recognition. The chapter's very next paragraph supplies the proof: when Pullman employees struck in 1894, more than 100,000 railroad workers refused to handle Pullman cars, halting rail traffic and the U.S. mail; strikers burned buildings and attacked the African American replacement workers hired by the railroads, and the U.S. Army was sent in to break the strike by force, a pattern the chapter says many other strikes shared.",
    "quote": {
     "text": "Even if he had favored strikes, it would have been difficult for members to use them. Employers routinely called in the police, private detectives, or the military to disperse striking employees, and union leaders could be jailed.",
     "translation_en": "",
@@ -107242,7 +107677,7 @@ window.WORLD = {
     "justice-cry"
    ],
    "emphasis": 3,
-   "framing_notes": "The chapter frames American labor organizing as structurally more dangerous than Britain's — legal recognition in Britain (1871 unions, 1875 strikes) versus routine state violence against American strikers — using this contrast, not moralizing language, to make its point.",
+   "framing_notes": "The chapter frames American labor organizing as structurally more dangerous than Britain's — legal recognition in Britain (1871 unions, 1875 strikes) versus routine state violence against American strikers — using this contrast, not moralizing language, to make its point. XCHECK fold (2026-07-13): the CN cross-draft surfaced the Pullman Strike as its own event; the promoted file was already at the 8-event cap, so its content is folded into this event's summary above rather than added separately. This world-history telling sits alongside a fuller, separately sourced account in this project's U.S. National History extension (us-hist-20-pt2's 'us-pullman-strike-1894').",
    "source": {
     "title": "World History, Volume 2: from 1400 (OpenStax) (pp. 405–424)",
     "publisher": "OpenStax, Rice University",
@@ -107318,7 +107753,7 @@ window.WORLD = {
     "Mikhail Bakunin",
     "Russian Social Democratic Labor Party"
    ],
-   "summary_as_taught": "Utopian socialists like Saint-Simon and Fourier gave way by mid-century to Marx and Engels's 'scientific socialism,' published as The Communist Manifesto in 1848: history as a struggle between the bourgeoisie who owned factories and mines and the proletariat who worked them, ending in revolution and a classless society. Socialist and anarchist parties spread across Germany, France, and Russia through the following decades — Bakunin's anarchism split from Marx's International Workingmen's Association in 1872 over the role of government — and the chapter traces the thread forward to its endpoint: the Bolshevik faction of Russia's Social Democratic Labor Party seizing power in 1917.",
+   "summary_as_taught": "Utopian socialists like Saint-Simon and Fourier gave way by mid-century to Marx and Engels's 'scientific socialism,' published as The Communist Manifesto in 1848: history as a struggle between the bourgeoisie who owned factories and mines and the proletariat who worked them, ending in revolution and a classless society. Socialist and anarchist parties spread across Germany, France, and Russia through the following decades — chief among them the German Social Democratic Party, founded in 1875, which pursued its goals of shorter working hours and stronger unions through the ballot box, winning seats in the German parliament rather than through revolution — and Bakunin's anarchism, which split from Marx's International Workingmen's Association in 1872 over the role of government. The chapter traces the thread forward to its endpoint: the Bolshevik faction of Russia's Social Democratic Labor Party seizing power in 1917.",
    "quote": {
     "text": "Most Russian socialist groups that took a more orthodox Marxist approach became members of the Russian Social Democratic Labor Party when it formed in 1898. The Bolshevik faction of this party, which advocated revolution, gained control of the Russian government in 1917.",
     "translation_en": "",
@@ -107328,7 +107763,7 @@ window.WORLD = {
     "justice-cry"
    ],
    "emphasis": 4,
-   "framing_notes": "This event's center of gravity is the pan-European rise of socialist and anarchist thought from 1848 onward, not the 1917 revolution itself — the Bolshevik seizure of power appears only as the chapter's closing sentence, the endpoint the whole ideological narrative has been building toward. Tagged 'also' rather than the primary alignment key for that reason.",
+   "framing_notes": "This event's center of gravity is the pan-European rise of socialist and anarchist thought from 1848 onward, not the 1917 revolution itself — the Bolshevik seizure of power appears only as the chapter's closing sentence, the endpoint the whole ideological narrative has been building toward. Tagged 'also' rather than the primary alignment key for that reason. XCHECK fold (2026-07-13): the CN cross-draft surfaced the German Social Democratic Party's 1875 founding as its own event, framed as a model of peaceful, democratic socialism contrasted with Russia's revolutionary parties; folded into this event's summary above (its specific facts — 1875, parliamentary seats, shorter-hours goal — were previously compressed into the general 'spread across Germany, France, and Russia' line) since the promoted file was already at the 8-event cap.",
    "source": {
     "title": "World History, Volume 2: from 1400 (OpenStax) (pp. 405–424)",
     "publisher": "OpenStax, Rice University",
@@ -107370,7 +107805,7 @@ window.WORLD = {
     "Prussia",
     "France"
    ],
-   "summary_as_taught": "France declared war on Prussia in 1870 over a dispute about the Spanish throne; within months Paris was besieged and Napoléon III captured. The peace forced France to pay a large indemnity, cover the occupation's cost, and cede Alsace and Lorraine — territory that would change hands repeatedly over the next seventy years. The treaty was signed in the Hall of Mirrors at Versailles, cementing Prussia's leadership of a newly unified German Empire.",
+   "summary_as_taught": "France declared war on Prussia in 1870 over a dispute about the Spanish throne; within months Paris was besieged and Napoléon III captured. The peace forced France to pay a large indemnity, cover the occupation's cost, and cede Alsace and Lorraine — territory that would change hands repeatedly over the next seventy years. The treaty was signed in the Hall of Mirrors at Versailles, cementing Prussia's leadership of a newly unified German Empire. This 'long peace' after 1815's Concert of Europe had kept wars like this one short and localized, but Bismarck spent the following decades building alliances to box in France and Russia — Germany with Austria-Hungary and Italy in the Triple Alliance, against a Franco-Russian pact of 1894 joined by Britain in the 1907 Triple Entente — dividing Europe into the two armed blocs that would go to war together in 1914.",
    "quote": {
     "text": "This was a humiliating defeat for France, though it paved the way for the unification of the German Empire.",
     "translation_en": "",
@@ -107380,7 +107815,7 @@ window.WORLD = {
     "defeat-reckoning"
    ],
    "emphasis": 4,
-   "framing_notes": "The chapter names Alsace-Lorraine's repeated changing of hands as a preview of the century's coming instability, setting this 1871 humiliation up as backstory the reader will need for 1914 — a grievance planted decades before the war it helps cause.",
+   "framing_notes": "The chapter names Alsace-Lorraine's repeated changing of hands as a preview of the century's coming instability, setting this 1871 humiliation up as backstory the reader will need for 1914 — a grievance planted decades before the war it helps cause. XCHECK fold (2026-07-13): the CN cross-draft surfaced the alliance-bloc system ('The Long Peace,' Triple Alliance/Triple Entente) as its own event; folded into this event's summary above, since it is the direct sequel the chapter itself draws from this war's outcome, and the promoted file was already at the 8-event cap.",
    "source": {
     "title": "World History, Volume 2: from 1400 (OpenStax) (pp. 425–441)",
     "publisher": "OpenStax, Rice University",
@@ -107413,7 +107848,7 @@ window.WORLD = {
     "Admiral Alfred von Tirpitz",
     "Britain"
    ],
-   "summary_as_taught": "Kaiser Wilhelm II, determined to challenge British naval supremacy, backed Admiral Tirpitz's ambitious German battleship program. Britain answered in 1906 with the HMS Dreadnought — ten 12-inch guns on rotatable turrets, steam-turbine speed, unmatched by any existing warship. Germany tried to keep pace but, the chapter states flatly, never once matched British fleet numbers before or during the war.",
+   "summary_as_taught": "Kaiser Wilhelm II, determined to challenge British naval supremacy, backed Admiral Tirpitz's ambitious German battleship program. Britain answered in 1906 with the HMS Dreadnought — ten 12-inch guns on rotatable turrets, steam-turbine speed, unmatched by any existing warship. Germany tried to keep pace but, the chapter states flatly, never once matched British fleet numbers before or during the war. This same colonial-rivalry pressure produced two Moroccan crises: in 1905 Wilhelm backed Moroccan independence hoping to split Britain and France apart, which instead pushed them closer together, and in 1911 Germany sent a gunboat to the port of Agadir during a French-German railway dispute, intending — the chapter says — to frighten Britain into abandoning its French alliance; France and Germany settled the immediate dispute with a territorial trade in the French Congo, but Britain came away more convinced than ever that Germany threatened its own colonial position.",
    "quote": {
     "text": "What made this ship different was its ten 12-inch guns, some of them mounted on rotatable turrets, and its faster speed, powered by steam turbines.",
     "translation_en": "",
@@ -107421,7 +107856,7 @@ window.WORLD = {
    },
    "themes": [],
    "emphasis": 4,
-   "framing_notes": "The chapter poses its own review question about whether Germany's fear of naval inferiority was justified by the numbers, then supplies a chart showing it was not — Britain never lost its lead — framing German anxiety as disproportionate to the actual threat.",
+   "framing_notes": "The chapter poses its own review question about whether Germany's fear of naval inferiority was justified by the numbers, then supplies a chart showing it was not — Britain never lost its lead — framing German anxiety as disproportionate to the actual threat. XCHECK fold (2026-07-13): the CN cross-draft surfaced the two Moroccan Crises as their own event; folded into this event's summary above, since both belong to the same 'colonial rivalry hardens the alliance blocs' section of the chapter, and the promoted file was already at the 8-event cap.",
    "source": {
     "title": "World History, Volume 2: from 1400 (OpenStax) (pp. 425–441)",
     "publisher": "OpenStax, Rice University",
@@ -107642,7 +108077,7 @@ window.WORLD = {
     "King Albert of Belgium",
     "Father Eugène Dupiéreux"
    ],
-   "summary_as_taught": "When Belgium's king refused to let German armies cross to France, Germany invaded anyway, besieging Liège and burning more than a thousand buildings, including Louvain's university library. The chapter includes an eyewitness diary of the burning, ending in the execution of a priest, Father Eugène Dupiéreux, who was found carrying a note comparing the German burning of Louvain's library to the ancient burning of the Library of Alexandria. Hundreds of civilians died; the 'Rape of Belgium' became the Allies' clearest propaganda case that Germany had broken the norms of war.",
+   "summary_as_taught": "When Belgium's king refused to let German armies cross to France, Germany invaded anyway, besieging Liège and burning more than a thousand buildings, including Louvain's university library. The chapter includes an eyewitness diary of the burning, ending in the execution of a priest, Father Eugène Dupiéreux, who was found carrying a note comparing the German burning of Louvain's library to the ancient burning of the Library of Alexandria. Hundreds of civilians died; the 'Rape of Belgium' became the Allies' clearest propaganda case that Germany had broken the norms of war. German units pushed south from Belgium into northern France that same month, but French troops — reinforced at one point by reserves ferried to the front in commandeered Paris taxicabs — halted the advance at the Battle of the Marne in September 1914; the week-long battle, fought close enough that Parisians could hear it and some 800,000 fled the city, ended German hopes for a quick war and opened the trench stalemate that lasted years.",
    "quote": {
     "text": "After the burning of the Library and the University, the barbarians can no longer have a word to say against Khalif Omar for burning the Library at Alexandria. And all in the name of German culture!",
     "translation_en": "",
@@ -107652,7 +108087,7 @@ window.WORLD = {
     "martyrdom"
    ],
    "emphasis": 5,
-   "framing_notes": "The chapter's own primary source draws a striking cross-cultural comparison — a Belgian eyewitness invoking the caliph Umar's (here spelled 'Khalif Omar') legendary burning of the Library of Alexandria to shame the Germans as worse than the barbarism European tradition assigns to that older story. Father Dupiéreux's calm request for absolution before his execution, granted by a priest brought to the scene, is the chapter's most human moment in this unit.",
+   "framing_notes": "The chapter's own primary source draws a striking cross-cultural comparison — a Belgian eyewitness invoking the caliph Umar's (here spelled 'Khalif Omar') legendary burning of the Library of Alexandria to shame the Germans as worse than the barbarism European tradition assigns to that older story. Father Dupiéreux's calm request for absolution before his execution, granted by a priest brought to the scene, is the chapter's most human moment in this unit. XCHECK fold (2026-07-13): the CN cross-draft surfaced the Battle of the Marne as its own event; folded into this event's summary above as the direct chronological sequel (German units pushing on from Belgium into France), since the promoted file was already at the 8-event cap.",
    "source": {
     "title": "World History, Volume 2: from 1400 (OpenStax) (pp. 425–441)",
     "publisher": "OpenStax, Rice University",
@@ -107689,7 +108124,7 @@ window.WORLD = {
     "Germany",
     "China"
    ],
-   "summary_as_taught": "Emboldened by its 1904–1905 victory over Russia, Japan sided with the Allies and besieged Germany's colonial port of Qingdao on the Chinese coast, taking it after two months in November 1914. The Allies initially refused China's offer of combat troops — Japan, hoping to be Asia's unquestioned military power, blocked it — so from 1916 roughly 130,000 Chinese laborers went to Europe instead, to dig trenches and repair equipment but never to fight.",
+   "summary_as_taught": "Emboldened by its 1904–1905 victory over Russia, Japan sided with the Allies and besieged Germany's colonial port of Qingdao on the Chinese coast, taking it after two months in November 1914. The Allies initially refused China's offer of combat troops — Japan, hoping to be Asia's unquestioned military power, blocked it — so from 1916 roughly 130,000 Chinese laborers went to Europe instead, to dig trenches and repair equipment but never to fight. The same 'World at War' section covers the war's other early fronts: in the east, Germany routed a poorly supplied, poorly commanded Russian army at the Battle of Tannenberg in August 1914, taking more than 90,000 prisoners and inflicting 50,000 more casualties for fewer than 20,000 of its own, a defeat so total the Russian commanding general committed suicide.",
    "quote": {
     "text": "The Japanese Empire, emboldened by its success against Russia less than a decade earlier in the Russo-Japanese War (1904–1905), saw the opportunity to increase its standing in the world and sided with the Allies.",
     "translation_en": "",
@@ -107697,7 +108132,7 @@ window.WORLD = {
    },
    "themes": [],
    "emphasis": 3,
-   "framing_notes": "The chapter names Japan's own veto of Chinese combat troops as the reason China's contribution was confined to labor rather than arms — a detail that complicates any simple Allies-versus-Central-Powers reading of the war in Asia, since it shows one Allied power actively limiting another's participation. Divergence-watch (descriptive): the chapter notes China hoped its wartime contribution would buy 'leverage in treaty negotiations after the war,' but does not say here what became of that hope; China's own textbook (cn-may-fourth-movement) teaches the answer as the wound that follows — the 1919 Paris Peace Conference gave Germany's Shandong rights to Japan instead, which the Chinese lane calls the trigger for the 4 May 1919 protests and 'China's first full national awakening since the Opium War.'",
+   "framing_notes": "The chapter names Japan's own veto of Chinese combat troops as the reason China's contribution was confined to labor rather than arms — a detail that complicates any simple Allies-versus-Central-Powers reading of the war in Asia, since it shows one Allied power actively limiting another's participation. Divergence-watch (descriptive): the chapter notes China hoped its wartime contribution would buy 'leverage in treaty negotiations after the war,' but does not say here what became of that hope; China's own textbook (cn-may-fourth-movement) teaches the answer as the wound that follows — the 1919 Paris Peace Conference gave Germany's Shandong rights to Japan instead, which the Chinese lane calls the trigger for the 4 May 1919 protests and 'China's first full national awakening since the Opium War.' XCHECK fold (2026-07-13): the CN cross-draft surfaced the Battle of Tannenberg as its own event; folded into this event's summary above as the nearest-neighbor passage in the same 'World at War' survey section, since the promoted file was already at the 8-event cap. Notably, the CN-jurisdiction draft's own event selection skipped this Japan/Qingdao/Chinese-laborers passage entirely — the same Eurocentric gap this event was originally restored to fill in the single-jurisdiction Haiku draft — see this unit's bias-read ledger entry.",
    "source": {
     "title": "World History, Volume 2: from 1400 (OpenStax) (pp. 425–441)",
     "publisher": "OpenStax, Rice University",
@@ -107779,7 +108214,7 @@ window.WORLD = {
     "Germany",
     "General Erich von Falkenhayn"
    ],
-   "summary_as_taught": "Germany deliberately chose Verdun for its cultural weight to France, intending — in General Falkenhayn's own words — to 'bleed' the French army white by forcing it to defend a symbol at any cost. The battle raged ten months along a single supply road; France held, at a cost of roughly 450,000 casualties to Germany's 300,000.",
+   "summary_as_taught": "Germany deliberately chose Verdun for its cultural weight to France, intending — in General Falkenhayn's own words — to 'bleed' the French army white by forcing it to defend a symbol at any cost. The battle raged ten months along a single supply road; France held, at a cost of roughly 450,000 casualties to Germany's 300,000. Britain and Germany fought a parallel battle of attrition that same year along the Somme River: British infantry charges beginning July 1, 1916 cost tens of thousands of lives on the first day alone, and by the time commanders called off the offensive in November, having advanced only a handful of miles against a German line that never broke, combined casualties from both sides totaled roughly a million.",
    "quote": {
     "text": "The Germans intended this battle to take out as many French troops as possible, to make “France bleed,” as German General Erich von Falkenhayn stated.",
     "translation_en": "",
@@ -107789,7 +108224,7 @@ window.WORLD = {
     "endurance"
    ],
    "emphasis": 5,
-   "framing_notes": "The chapter names Verdun's strategy as attrition for its own sake — killing, not ground, was the German objective — presenting it as the starkest example in the unit of total war's logic taken to its conclusion.",
+   "framing_notes": "The chapter names Verdun's strategy as attrition for its own sake — killing, not ground, was the German objective — presenting it as the starkest example in the unit of total war's logic taken to its conclusion. XCHECK fold (2026-07-13): the CN cross-draft surfaced the Battle of the Somme as its own event; folded into this event's summary above, since the chapter itself narrates the two battles back to back as the war's paired examples of attrition, and the promoted file was already at the 8-event cap.",
    "source": {
     "title": "World History, Volume 2: from 1400 (OpenStax) (pp. 442–452)",
     "publisher": "OpenStax, Rice University",
@@ -107822,7 +108257,7 @@ window.WORLD = {
    "actors": [
     "Siegfried Sassoon"
    ],
-   "summary_as_taught": "The chapter presents Siegfried Sassoon, a British officer-poet, as its 'A Poet's View of War' primary source: his poem 'Counter-Attack' walks the reader through a trench full of the dead, a sudden bombardment, and a soldier's death mid-battle, ending with the attack's failure. It is offered as literary evidence for what the technology described earlier in the chapter — machine guns, artillery, gas — actually did to a human body and mind.",
+   "summary_as_taught": "The chapter presents Siegfried Sassoon, a British officer-poet, as its 'A Poet's View of War' primary source: his poem 'Counter-Attack' walks the reader through a trench full of the dead, a sudden bombardment, and a soldier's death mid-battle, ending with the attack's failure. It is offered as literary evidence for what the technology described earlier in the chapter — machine guns, artillery, gas — actually did to a human body and mind. The chapter pairs this bleakness with one rare exception: at Christmas 1914, German and British soldiers along the front sang carols across no-man's-land, then climbed out of their trenches to meet and trade cigarettes, candy, and souvenirs — a moment the chapter says 'displays the humanity that could still be seen in the war,' and one commanders on both sides moved swiftly to forbid from ever happening again.",
    "quote": {
     "text": "Down, and down, and down, he sank and drowned, Bleeding to death. The counter-attack had failed.",
     "translation_en": "",
@@ -107832,7 +108267,7 @@ window.WORLD = {
     "word-power"
    ],
    "emphasis": 4,
-   "framing_notes": "Neither drafter surfaced this full poem despite the chapter devoting an entire boxed feature to it — the only literary primary source in this unit and the chapter's most visceral single passage. Restored as a textbook-weighted omission.",
+   "framing_notes": "Neither drafter surfaced this full poem despite the chapter devoting an entire boxed feature to it — the only literary primary source in this unit and the chapter's most visceral single passage. Restored as a textbook-weighted omission. XCHECK fold (2026-07-13): the CN cross-draft surfaced the 1914 Christmas Truce as its own event; folded into this event's summary above as the chapter's other close-up look at ordinary soldiers' inner lives amid the war's horror, since the promoted file was already at the 8-event cap.",
    "source": {
     "title": "World History, Volume 2: from 1400 (OpenStax) (pp. 442–452)",
     "publisher": "OpenStax, Rice University",
@@ -108599,10 +109034,11 @@ window.WORLD = {
     "France",
     "Belgium",
     "Weimar Republic",
+    "United States",
     "Adolf Hitler",
     "Nazi Party"
    ],
-   "summary_as_taught": "When Germany defaulted on reparations in 1922, French and Belgian troops occupied the Ruhr Valley; Germany's response — printing money to cover the shortfall — spiraled into hyperinflation so severe people carried wheelbarrows of cash to buy bread, wiping out the middle class's savings and, with them, its support for the Weimar Republic. The textbook frames this economic collapse as the opening for extremism: Adolf Hitler, a war veteran who blamed Germany's defeat on the unfounded 'stab-in-the-back' myth, rose through the Nazi Party in these years, attempted the failed 1923 Beer Hall Putsch, and used his subsequent prison sentence to write Mein Kampf, outlining goals — German unification and eastward Lebensraum — that found a receptive audience amid the wreckage.",
+   "summary_as_taught": "When Germany defaulted on reparations in 1922, French and Belgian troops occupied the Ruhr Valley; Germany's response — printing money to cover the shortfall — spiraled into hyperinflation so severe people carried wheelbarrows of cash to buy bread, wiping out the middle class's savings and, with them, its support for the Weimar Republic. In 1924 the United States brokered the Dawes Plan, lowering Germany's installment payments and arranging US bank loans to stabilize the currency, then the 1929 Young Plan stretched reparations across fifty-nine years — a fix the textbook describes as a debt-recycling loop in which US banks funded Germany so it could pay Britain and France, who used that money to repay their own war debts to the United States, a cycle the Great Depression collapsed after Germany had paid only about an eighth of the total. The textbook frames the underlying economic collapse as the opening for extremism: Adolf Hitler, a war veteran who blamed Germany's defeat on the unfounded 'stab-in-the-back' myth, rose through the Nazi Party in these years, attempted the failed 1923 Beer Hall Putsch, and used his subsequent prison sentence to write Mein Kampf, outlining goals — German unification and eastward Lebensraum — that found a receptive audience amid the wreckage.",
    "quote": {
     "text": "The government had to print ever-larger denominations of bills, and people took wheelbarrows of cash to the store to buy a loaf of bread. Holding a job seemed ludicrous when pay could not keep up with a rate of inflation that increased by the day.",
     "locator": "p. 473-490 (Ch. 12.1, \"Germany and Reparations\")"
@@ -108614,7 +109050,7 @@ window.WORLD = {
     "democratic-crisis"
    ],
    "emphasis": 4,
-   "framing_notes": "The textbook draws an explicit causal line from the treaty's reparations, to hyperinflation, to the destruction of middle-class faith in democracy, to Hitler's opening — economic collapse is presented as the precondition for extremism, not a separate story.",
+   "framing_notes": "The textbook draws an explicit causal line from the treaty's reparations, to hyperinflation, to the destruction of middle-class faith in democracy, to Hitler's opening — economic collapse is presented as the precondition for extremism, not a separate story. XCHECK FOLD (2026-07-15): folded in the Dawes Plan/Young Plan debt-recycling paragraph (source p. ~478-479), a distinct textbook-weighted sub-narrative the original single-jurisdiction draft skipped entirely; the promoted file was already at the 8-event cap so this is added to the closest existing event rather than as its own.",
    "source": {
     "title": "World History Volume 2 (OpenStax)",
     "url": "https://openstax.org/details/books/world-history-volume-2"
@@ -109208,13 +109644,13 @@ window.WORLD = {
    "country": "US",
    "subject": "world-history",
    "title": {
-    "en": "The Amritsar Massacre and Gandhi's Rise, 1919–1921"
+    "en": "The Amritsar Massacre, Gandhi's Rise, and the Salt March, 1919–1930"
    },
    "date": {
     "start": 1919,
-    "end": 1921,
+    "end": 1930,
     "precision": "year",
-    "display": "1919–1921"
+    "display": "1919–1930"
    },
    "location": [
     "Amritsar",
@@ -109226,17 +109662,18 @@ window.WORLD = {
     "Mohandas Gandhi",
     "Indian National Congress"
    ],
-   "summary_as_taught": "Indians who hoped their wartime military service would win them greater rights instead faced the Rowlatt Act's indefinite detention powers; when they gathered to protest in a walled square in Amritsar in April 1919, the British Indian Army opened fire on the trapped crowd, killing hundreds and wounding over a thousand. Britain's only response was minor voting-eligibility reforms, which failed to satisfy nationalists; the Indian National Congress turned to nonviolent disobedience and boycotts, and lawyer Mohandas Gandhi — advocating civil disobedience, traditional dress, and renunciation of possessions — became its head in 1921, turning it, the textbook says, into 'the party of the masses.'",
+   "summary_as_taught": "Indians who hoped their wartime military service would win them greater rights instead faced the Rowlatt Act's indefinite detention powers; when they gathered to protest in a walled square in Amritsar in April 1919, the British Indian Army opened fire on the trapped crowd, killing hundreds and wounding over a thousand. Britain's only response was minor voting-eligibility reforms, which failed to satisfy nationalists; the Indian National Congress turned to nonviolent disobedience and boycotts, and lawyer Mohandas Gandhi — advocating civil disobedience, traditional dress, and renunciation of possessions — became its head in 1921, turning it, the textbook says, into 'the party of the masses.' The same section carries the story forward to March 12, 1930, when Gandhi began the Salt March, leading followers on a two-hundred-mile, twenty-four-day trek to the Arabian Sea to collect salt from seawater in defiance of the British monopoly and tax on it — a deliberately law-breaking act of civil disobedience against a colonial rule Indians could not legally gather their own salt under.",
    "quote": {
     "text": "Then, on April 13, the British Indian Army opened fire on the protestors, who had little chance of escape from the closed-in space. Hundreds were killed and more than a thousand wounded.",
     "locator": "p. 491-504 (Ch. 12.4, \"An Independent India\")"
    },
    "themes": [
     "justice-cry",
-    "martyrdom"
+    "martyrdom",
+    "liberation"
    ],
    "emphasis": 4,
-   "framing_notes": "This is the same real-world arc India's own textbook teaches as its Non-cooperation Movement (in-non-cooperation-movement, global_key gandhi-non-cooperation) — the US telling covers the Amritsar trigger and Gandhi's 1921 ascent to Congress leadership but stops short of the campaign's own end (Chauri Chaura, called off in 1922), which is outside this unit's text. Distinct from the later Salt March (1930), which the source treats as a separate campaign in a later section of this chapter.",
+   "framing_notes": "This is the same real-world arc India's own textbook teaches as its Non-cooperation Movement (in-non-cooperation-movement, global_key gandhi-non-cooperation) — the US telling covers the Amritsar trigger and Gandhi's 1921 ascent to Congress leadership but stops short of the campaign's own end (Chauri Chaura, called off in 1922), which is outside this unit's text. XCHECK CORRECTION (2026-07-15): an earlier note here called the Salt March 'a separate campaign in a later section of this chapter, outside this unit's text' — that was wrong; the source text (p. 503-504, same \"An Independent India\" heading) runs directly from Gandhi's 1921 Congress leadership into the March 1930 Salt March before the unit's excerpt cuts off mid-sentence. Folded the Salt March in above (promoted file was at the 8-event cap) rather than splitting it into its own event.",
    "source": {
     "title": "World History Volume 2 (OpenStax)",
     "url": "https://openstax.org/details/books/world-history-volume-2"
@@ -110778,7 +111215,7 @@ window.WORLD = {
    "country": "US",
    "subject": "world-history",
    "title": {
-    "en": "The Allied Occupation of Japan: Demilitarization and Democratization"
+    "en": "Japan's Surrender and the Allied Occupation: Demilitarization and Democratization"
    },
    "date": {
     "start": 1945,
@@ -110788,14 +111225,16 @@ window.WORLD = {
    },
    "location": [
     "Tokyo",
-    "Japan"
+    "Japan",
+    "Manchukuo"
    ],
    "actors": [
     "Douglas MacArthur",
     "Emperor Hirohito",
-    "General Yoshijirō Umezu"
+    "General Yoshijirō Umezu",
+    "Soviet Union"
    ],
-   "summary_as_taught": "Following Japan's surrender on September 2, 1945, General Douglas MacArthur, as Supreme Commander for the Allied Powers, oversaw a six-year occupation designed to demilitarize, democratize, and reform Japanese society — immediately repealing the Peace Preservation Law, disbanding the Special Police, and releasing political prisoners. On New Year's Day 1946, Emperor Hirohito publicly renounced his divinity, declaring that ties to the Japanese people rested on 'mutual trust' rather than 'legends and myths.' MacArthur's 1947 Constitution made the emperor a figurehead, vested sovereign power in an elected two-chamber Diet, guaranteed women's suffrage, and permanently barred Japan from waging war, while land reform turned tenant farmers into owners and unions gained new standing. The chapter credits the reforms' durability to Japanese society bending the imposed system to its own habits of mind rather than merely submitting to it.",
+   "summary_as_taught": "On August 10, 1945, in the wake of the atomic attacks and the Soviet Union's invasion of Manchukuo, Hirohito informed his Privy Council he would accept the Potsdam Declaration's unconditional-surrender terms; he then delivered the first public broadcast any Japanese emperor had made, on August 15, telling his people to bear defeat, and General Yoshijirō Umezu signed the formal surrender document aboard the USS Missouri in Tokyo Bay on September 2, 1945. General Douglas MacArthur, as Supreme Commander for the Allied Powers, then oversaw a six-year occupation designed to demilitarize, democratize, and reform Japanese society — immediately repealing the Peace Preservation Law, disbanding the Special Police, and releasing political prisoners. On New Year's Day 1946, Emperor Hirohito publicly renounced his divinity, declaring that ties to the Japanese people rested on 'mutual trust' rather than 'legends and myths.' MacArthur's 1947 Constitution made the emperor a figurehead, vested sovereign power in an elected two-chamber Diet, guaranteed women's suffrage, and permanently barred Japan from waging war, while land reform turned tenant farmers into owners and unions gained new standing. The chapter credits the reforms' durability to Japanese society bending the imposed system to its own habits of mind rather than merely submitting to it.",
    "quote": {
     "text": "The Constitution imposed by MacArthur and his Government Section in 1947 was the sort of fundamental change no single group in Japan itself could have effected.",
     "locator": "Chapter 13, p. 568-569 (The Aftermath: Japan)"
@@ -110805,7 +111244,7 @@ window.WORLD = {
     "state-building"
    ],
    "emphasis": 4,
-   "framing_notes": "The chapter presents MacArthur's occupation as successful, imposed nation-building that Japanese society ultimately accepted and adapted — crediting both U.S. design and Japanese agency. It does not dwell on the occupation's suppression of the political left, nor on Japan's quiet rearmament that began during the Korean War. Divergence-watch: Japan's own lane teaches the same reforms from inside as jp-occupation-reforms and jp-constitution-enactment, and continues the story its own way through jp-cold-war-korean-war — the U.S. chapter's arc ends with successful democratization, while Japan's textbook carries the story forward into how the Korean War revived its economy.",
+   "framing_notes": "The chapter presents MacArthur's occupation as successful, imposed nation-building that Japanese society ultimately accepted and adapted — crediting both U.S. design and Japanese agency. It does not dwell on the occupation's suppression of the political left, nor on Japan's quiet rearmament that began during the Korean War. Divergence-watch: Japan's own lane teaches the same reforms from inside as jp-occupation-reforms and jp-constitution-enactment, and continues the story its own way through jp-cold-war-korean-war — the U.S. chapter's arc ends with successful democratization, while Japan's textbook carries the story forward into how the Korean War revived its economy. XCHECK FOLD (2026-07-15): folded in the Aug 10 Privy Council decision, the Aug 15 broadcast, and — the notable catch — the source's own naming of the Soviet Union's invasion of Manchukuo (not the atomic bombs alone) as a co-cause of the surrender decision (source p. ~564, \"The Aftermath: Japan\"), which the original single-jurisdiction draft had skipped entirely, jumping straight to September 2; promoted file was already at the 8-event cap so this is folded into the closest existing event rather than split out.",
    "source": {
     "title": "World History Volume 2 (OpenStax)",
     "publisher": "Rice University",
@@ -112275,7 +112714,7 @@ window.WORLD = {
     "Kikuyu people",
     "United Kingdom"
    ],
-   "summary_as_taught": "As Britain's African colonies pushed for independence after Ghana's 1957 breakthrough under Kwame Nkrumah, Kenya split over method. Jomo Kenyatta's Kenya African Union sought a peaceful path; the Mau Mau, a Kikuyu nationalist movement founded in 1952, chose violence, killing White and Black Kenyans alike, including Africans loyal to the British administration. Britain answered with internment camps, forced village resettlement, and killings of its own by government forces, largely ending the uprising by 1956. The chapter sets Kenyatta's 1952 speech to the Kenya African Union directly against a Mau Mau warrior's oath from the same period as a paired primary source, asking students to weigh the two visions of liberation against each other. Kenya won its independence in 1963, with Kenyatta as prime minister.",
+   "summary_as_taught": "As Britain's African colonies pushed for independence after Ghana's 1957 breakthrough under Kwame Nkrumah, Kenya split over method. Jomo Kenyatta's Kenya African Union sought a peaceful path; the Mau Mau, a Kikuyu nationalist movement founded in 1952, chose violence, killing White and Black Kenyans alike, including Africans loyal to the British administration. Britain answered with internment camps, forced village resettlement, and killings of its own by government forces, largely ending the uprising by 1956. The chapter sets Kenyatta's 1952 speech to the Kenya African Union directly against a Mau Mau warrior's oath from the same period as a paired primary source, asking students to weigh the two visions of liberation against each other. Kenya won its independence in 1963, with Kenyatta as prime minister. The chapter draws an explicit causal line from Kenya to the Belgian Congo: after Congo's chaotic June 1960 independence produced an army mutiny, White-resident militias, and Katanga's secession, Prime Minister Patrice Lamumba's appeal to the UN and then the U.S. went unanswered, so he turned to the Soviet Union — a move that branded him a communist in Western eyes and let Colonel Mobutu place him under house arrest; he was then killed by Katangese troops 'with the knowledge and support of the CIA.' The chapter states that British leaders, alarmed by both Kenya's and Congo's violence, moved quickly afterward to liberate their remaining African colonies.",
    "quote": {
     "text": "True democracy has no colour distinction. It does not choose between black and white.",
     "locator": "Chapter 14, page 607"
@@ -112285,7 +112724,7 @@ window.WORLD = {
     "critical-eye"
    ],
    "emphasis": 4,
-   "framing_notes": "This is the chapter's single richest primary-source feature in the entire unit — a dedicated 'Dueling Voices' box pairing Kenyatta's own words against the Mau Mau oath verbatim, with discussion questions ('What parts of the Mau Mau oath would Jomo Kenyatta dislike?') that invite students to judge the tactics, not just witness them. The chapter does not resolve the tension itself: Kenyatta is not straightforwardly heroized over the Mau Mau, nor are the Mau Mau simply condemned — British counter-insurgency violence (internment camps, forced resettlement, killings) is given equal narrative weight. This is the largest restored section-weighted omission in the unit: the draft covered zero events from 'Decolonization in Africa in the Shadow of the Cold War,' despite it being one of the section's four named subsections and one of its four explicit learning objectives, and despite this specific passage carrying the unit's only dedicated primary-source box. Ghana's 1957 independence under Nkrumah, narrated in the same subsection just before Kenya, is folded into this summary rather than given its own event given its comparatively brief, single-paragraph treatment; the Belgian Congo's Lumumba (whose 1961 assassination the chapter says had 'the knowledge and support of the CIA') and Rhodesia/Zimbabwe's civil war follow this passage and are not yet promoted — candidates for a future pass if this unit's event budget is revisited.",
+   "framing_notes": "This is the chapter's single richest primary-source feature in the entire unit — a dedicated 'Dueling Voices' box pairing Kenyatta's own words against the Mau Mau oath verbatim, with discussion questions ('What parts of the Mau Mau oath would Jomo Kenyatta dislike?') that invite students to judge the tactics, not just witness them. The chapter does not resolve the tension itself: Kenyatta is not straightforwardly heroized over the Mau Mau, nor are the Mau Mau simply condemned — British counter-insurgency violence (internment camps, forced resettlement, killings) is given equal narrative weight. This is the largest restored section-weighted omission in the unit: the draft covered zero events from 'Decolonization in Africa in the Shadow of the Cold War,' despite it being one of the section's four named subsections and one of its four explicit learning objectives, and despite this specific passage carrying the unit's only dedicated primary-source box. Ghana's 1957 independence under Nkrumah, narrated in the same subsection just before Kenya, is folded into this summary rather than given its own event given its comparatively brief, single-paragraph treatment. XCHECK 2026-07-15: the Congo Crisis/Lumumba assassination (previously noted here as a restoration candidate) has now been folded into this event's summary too, at the unit's 8-event cap — the deepseek cross-draft independently surfaced it as its own 4-actor, dedicated-paragraph event (Congo's 1960 independence, the Force Publique mutiny, Katanga's secession, Lamumba's turn to the USSR, and his CIA-linked killing), confirming it as genuinely textbook-weighted rather than marginal. Rhodesia/Zimbabwe's civil war, which follows the Congo passage in the source, remains un-promoted — a candidate for a future pass if this unit's event budget is revisited.",
    "source": {
     "title": "World History Volume 2 (OpenStax) (Ch. 14, pp. 598-609)",
     "publisher": "Rice University",

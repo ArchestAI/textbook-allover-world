@@ -215,6 +215,50 @@
         "kind": "commercial-textbook"
       },
       "status": "verified"
+    },
+    {
+      "id": "us-black-death-origins-dueling-voices",
+      "country": "US",
+      "subject": "world-history",
+      "title": {
+        "en": "Dueling Voices on the Black Death's origins: Philip Ziegler's Central Asia vs. Monica Green's genetic revision"
+      },
+      "date": {
+        "start": 1338,
+        "end": 1349,
+        "precision": "era",
+        "display": "1330s–1340s (contested origins)"
+      },
+      "location": [
+        "Issyk-Kul, Central Asia",
+        "Song China",
+        "Mongol Empire"
+      ],
+      "actors": [
+        "Philip Ziegler",
+        "Monica H. Green",
+        "historians"
+      ],
+      "summary_as_taught": "A 'Dueling Voices' primary-source box sets two historians against each other on where the Black Death began. Medievalist Philip Ziegler points to an abnormally high death rate near Lake Issyk-Kul in 1338-1339, memorialized on gravestones, as evidence the plague's cradle was Central Asia, spreading east to China and west to the Crimea within eight years. Medical historian Monica H. Green counters with genetic evidence from recovered Yersinia pestis genomes, arguing the disease is older than the traditional narrative and was already active amid the Mongol conquests of the thirteenth century, including the sieges of Song China — one of four 'explosive proliferations' of the bacterium rather than a single westward march of rats. The textbook asks students directly to weigh what sources and assumptions shaped each historian's conclusions.",
+      "quote": {
+        "text": "It is about documenting humans doing what humans do.",
+        "translation_en": null,
+        "locator": "p. 681 (Monica H. Green, \"The Four Black Deaths\")"
+      },
+      "themes": [
+        "critical-eye"
+      ],
+      "emphasis": 3,
+      "framing_notes": "A section-weighted omission from the original single-jurisdiction promotion: the entire 'Dueling Voices' historiography box (Ziegler vs. Green) went undrafted even though it sits between two events the promoted file does cover (the plague's origin/spread mechanics and the China/Yuan material). Restored via xcheck coverage diff against the deepseek re-draft's own us-black-death-origins-debate event; the xcheck draft's own locator (p. 682) was one page off — verified against the source PDF at p. 681. Notable for this lane's own Mongol-conquest throughline: Green's argument explicitly names 'the sieges in Song China and western Asia [by the Mongols] in the thirteenth century' as the plague's deeper root, tying this chapter back to this same US lane's wh1-14 unit on the Mongol steppe empire — a cross-chapter link the textbook itself doesn't draw out loud.",
+      "source": {
+        "title": "World History Volume 1 (OpenStax) (pp. 679-696)",
+        "publisher": "OpenStax / Rice University",
+        "year": null,
+        "grade": "High School",
+        "url": "https://openstax.org/details/books/world-history-volume-1",
+        "kind": "commercial-textbook"
+      },
+      "status": "verified"
     }
   ]
 }

@@ -308,10 +308,12 @@ mexican-independence-war, mansa-musa, aksum-christianization, great-schism…); 
 russian-revolution key backfilled across SEVEN lanes. Themes: **40** (+2 promoted:
 maat-justice EG+US, guardians-of-memory CN+US). Gaze index 388→704 cross-gaze events —
 the US now looks outward. Validator: spaced-ellipsis omission fixed in both gates;
-schema-enum pass (subject/precision) queued. STANDING DEBT: 31 flagged world-history
-units carry single-jurisdiction (US-only) drafts — re-draft with a CN-jurisdiction
-provider and coverage-diff when deepseek is recharged (ledger lines mark each).
-kimi AND deepseek are now both dead — no live cheap API; recharge before any new lane.
+schema-enum pass (subject/precision) queued. DEBT CLOSED 2026-07-15: deepseek
+recharged; all 36 single-jurisdiction units re-drafted CN-side + coverage-diffed
+(9 events added → **2,428 total**, 15 folds, 4 bias catches — the omission class
+mapped precisely: contested modern-political China content drops while ancient
+atrocities pass at full strength; FIELD-NOTES 2026-07-15). kimi remains suspended;
+deepseek is live again.
 
 Superseded — Ten lanes / 1,791 events (2026-07-13): **national-history only.** The United States landed 2026-07-13: 359
 events from 61 units of OpenStax *U.S. History* (987 pp, born-digital — easiest text

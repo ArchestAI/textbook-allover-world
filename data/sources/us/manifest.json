@@ -348,14 +348,14 @@
   }
  ],
  "extraction_status": {
-  "updated": "2026-07-14",
-  "summary": "Complete & Tier-3 verified, all three books: U.S. History (61 units, 359 events, 2026-07-13) + World History Vols. 1-2 (92 units, 628 events, 2026-07-14) = 987 events. World-history run survived deepseek 402 mid-fleet (32 units deepseek-drafted, 45 flagged units Haiku-dual, 29 Haiku gap-drafted); 15-agent audit fleet; jurisdiction rule's first confirmed catch (Opium Wars omission, FIELD-NOTES 2026-07-14). Ledger: data/drafts/us/CONSOLIDATION-LEDGER.md.",
+  "updated": "2026-07-15",
+  "summary": "Complete & Tier-3 verified, all three books: U.S. History (61 units, 359 events, 2026-07-13) + World History Vols. 1-2 (92 units, 628 events, 2026-07-14) = 996 events (after the 2026-07-15 cross-check pass). World-history run survived deepseek 402 mid-fleet (32 units deepseek-drafted, 45 flagged units Haiku-dual, 29 Haiku gap-drafted); 15-agent audit fleet; jurisdiction rule's first confirmed catch (Opium Wars omission, FIELD-NOTES 2026-07-14). Ledger: data/drafts/us/CONSOLIDATION-LEDGER.md.",
   "known_issues": [
    "deepseek tic: nested double-quotes rendered as straight singles — root cause of all 5 failed drafts (FIELD-NOTES 2026-07-13); repaired at audit.",
    "pypdf content-stream-order quirk on this born-digital multi-column PDF: sidebar box titles sometimes extract after their body text — cosmetic, no sentence-level corruption found.",
    "Draft page locators drifted in early chapters (printed = PDF-index minus 15); audited files carry corrected printed pages.",
    "Omissions recorded as data: none by the book; drafter omissions (Hispanic dispossession in the West, Early Civil Rights Victories section) restored at audit.",
-   "STANDING DEBT: 31 flagged world-history units promoted from single-jurisdiction (US/Haiku-only) drafts — deepseek died before cross-drafting them. Re-draft with a CN-jurisdiction provider + coverage-diff when recharged; each affected unit's ledger line is marked."
+   "DEBT CLOSED 2026-07-15: all 36 single-jurisdiction units re-drafted CN-side (recharged deepseek) and coverage-diffed — 9 events added, 15 folds, 4 jurisdiction-bias catches documented (FIELD-NOTES 2026-07-15); 36 XCHECK CLOSED ledger lines."
   ]
  }
 }
