@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>One Earth — the same faces in nine mirrors</title>
+<style>
+  :root {
+    --bg: #121110;
+    --bg-soft: #1a1816;
+    --ink: #e9e2d4;
+    --ink-dim: #9b9183;
+    --ink-faint: #5e574d;
+    --gold: #c9a86a;
+    --line: #2c2925;
+    --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: var(--bg); color: var(--ink); font-family: var(--serif); line-height: 1.65; }
+  a { color: var(--gold); text-decoration: none; }
+
+  .top {
+    max-width: 980px; margin: 0 auto; padding: 34px 28px 0;
+    display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 8px;
+    font-size: 13px; letter-spacing: .18em; text-transform: uppercase; color: var(--ink-dim);
+  }
+  .top .mark b { color: var(--ink); font-weight: 400; }
+  .top .mark .accent { color: var(--gold); }
+  .top nav a { border-bottom: 1px dotted var(--gold); padding-bottom: 1px; margin-left: 18px; }
+
+  main { max-width: 980px; margin: 0 auto; padding: 44px 28px 90px; }
+  h1 { text-align: center; font-size: 36px; font-weight: 400; line-height: 1.3; }
+  .sub { text-align: center; font-style: italic; color: var(--ink-dim); font-size: 17px; max-width: 740px; margin: 16px auto 0; line-height: 1.8; }
+  .statline { text-align: center; color: var(--ink-faint); font-size: 13px; margin-top: 12px; letter-spacing: .05em; }
+
+  .controls { display: flex; flex-wrap: wrap; gap: 10px 16px; justify-content: center; margin-top: 30px; align-items: center; }
+  .controls button {
+    background: none; border: 1px solid var(--line); border-radius: 20px; color: var(--ink-dim);
+    font-family: var(--serif); font-size: 13px; padding: 5px 14px; cursor: pointer; letter-spacing: .08em;
+  }
+  .controls button.on { border-color: var(--gold); color: var(--gold); }
+  .controls input {
+    background: var(--bg-soft); border: 1px solid var(--line); border-radius: 20px; color: var(--ink);
+    font-family: var(--serif); font-size: 14px; padding: 6px 16px; width: 220px; outline: none;
+  }
+  .controls input:focus { border-color: var(--gold); }
+
+  /* the wall: most-shared faces */
+  .wall { margin-top: 46px; text-align: center; }
+  .wall h2 { font-weight: 400; font-size: 14px; letter-spacing: .24em; text-transform: uppercase; color: var(--gold); }
+  .wall .names { margin-top: 18px; display: flex; flex-wrap: wrap; gap: 6px 26px; justify-content: center; }
+  .wall .names a { color: var(--ink); font-size: 22px; border-bottom: 1px dotted transparent; }
+  .wall .names a:hover { border-bottom-color: var(--gold); }
+  .wall .names .n-lanes { color: var(--ink-faint); font-size: 13px; margin-left: 6px; }
+
+  .list { margin-top: 50px; }
+  article.fig { border-top: 1px solid var(--line); padding: 26px 0 30px; }
+  .f-head { display: flex; align-items: baseline; flex-wrap: wrap; gap: 8px 14px; }
+  .f-name { font-size: 25px; font-weight: 400; }
+  .f-kind { color: var(--ink-faint); font-size: 12.5px; letter-spacing: .16em; text-transform: uppercase; }
+  .f-dots i { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 5px; vertical-align: baseline; }
+  .f-wd { color: var(--ink-faint); font-size: 12px; }
+  .f-wd a { border-bottom: 1px dotted var(--gold); }
+  .forms { margin-top: 12px; display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 8px 24px; }
+  .form-row { font-size: 15px; }
+  .form-row .cc { font-size: 11.5px; letter-spacing: .18em; margin-right: 10px; }
+  .form-row .sf { color: var(--ink); }
+  .form-row .evs { margin-left: 8px; color: var(--ink-faint); font-size: 12.5px; }
+  .form-row .evs a { color: var(--ink-dim); border-bottom: 1px dotted var(--ink-faint); margin-right: 6px; }
+  .form-row .evs a:hover { color: var(--gold); border-bottom-color: var(--gold); }
+
+  .more { text-align: center; margin-top: 34px; }
+  .more button { background: none; border: 1px solid var(--line); border-radius: 20px; color: var(--ink-dim); font-family: var(--serif); font-size: 14px; padding: 8px 26px; cursor: pointer; }
+  .more button:hover { border-color: var(--gold); color: var(--gold); }
+
+  footer { text-align: center; color: var(--ink-faint); font-size: 13px; padding: 10px 0 60px; }
+  footer .one-earth { letter-spacing: .3em; text-transform: uppercase; color: var(--ink-dim); margin-bottom: 8px; }
+</style>
+</head>
+<body>
+
+<div class="top">
+  <div class="mark"><b>One <span class="accent">Earth</span></b> · figures</div>
+  <nav>
+    <a href="index.html">timeline</a><a href="tellings.html">tellings</a><a href="values.html">values</a><a href="atlas.html">atlas</a>
+  </nav>
+</div>
+
+<main>
+  <h1>The same faces, in nine mirrors</h1>
+  <p class="sub">Every person, people, and power named by the nine curricula, resolved across
+    languages and scripts — and shown under every name a classroom gives them.
+    Nobody agreed on this list; it emerged from what each country chooses to teach.</p>
+  <div class="statline" id="stat"></div>
+
+  <div class="controls">
+    <button data-kind="person" class="on">people</button>
+    <button data-kind="state">states &amp; empires</button>
+    <button data-kind="people">peoples</button>
+    <button data-kind="org">institutions</button>
+    <button data-kind="all">everything</button>
+    <input id="q" type="search" placeholder="search a name…">
+  </div>
+
+  <div class="wall" id="wall"></div>
+  <div class="list" id="list"></div>
+  <div class="more" id="more"></div>
+</main>
+
+<footer>
+  <div class="one-earth">No one country · One earth</div>
+  <div>Derived from the verified corpus — names normalized by machine, cross-lane identities checked against Wikidata.</div>
+</footer>
+
+<script src="data.js"></script>
+<script>
+(function () {
+  const D = window.WORLD;
+  const figures = (D.mined && D.mined.figures) || [];
+  const cinfo = Object.fromEntries(D.countries.map(c => [c.code, c]));
+  const events = Object.fromEntries(D.events.map(e => [e.id, e]));
+  const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+
+  const KIND_GROUPS = {
+    person: f => f.kind === 'person' || f.kind === 'deity',
+    state:  f => f.kind === 'state' || f.kind === 'dynasty',
+    people: f => f.kind === 'people',
+    org:    f => f.kind === 'org',
+    all:    f => true,
+  };
+  let kind = 'person', query = '', shown = 40;
+
+  const statEl = document.getElementById('stat');
+  const wallEl = document.getElementById('wall');
+  const listEl = document.getElementById('list');
+  const moreEl = document.getElementById('more');
+
+  function matches(f) {
+    if (!KIND_GROUPS[kind](f)) return false;
+    if (!query) return true;
+    const q = query.toLowerCase();
+    if (f.canonical_en.toLowerCase().includes(q)) return true;
+    return Object.values(f.surface_forms).some(arr => arr.some(s => s.toLowerCase().includes(q)));
+  }
+
+  function laneDots(f) {
+    return D.countries.filter(c => f.events[c.code])
+      .map(c => `<i style="background:${c.color}" title="${esc(c.name)}"></i>`).join('');
+  }
+
+  function evLinks(f, cc) {
+    return (f.events[cc] || []).slice(0, 4).map(id => {
+      const e = events[id];
+      const t = e ? (e.title.en || id) : id;
+      return `<a href="index.html#e=${encodeURIComponent(id)}" title="${esc(t)}">${esc(shortTitle(t))}</a>`;
+    }).join('');
+  }
+  function shortTitle(t) { return t.length > 42 ? t.slice(0, 40) + '…' : t; }
+
+  function render() {
+    const pool = figures.filter(matches).sort((a, b) => b.lanes - a.lanes || b.mentions - a.mentions || a.canonical_en.localeCompare(b.canonical_en));
+    const multi = pool.filter(f => f.lanes >= 2);
+    statEl.textContent = `${multi.length} ${kind === 'all' ? 'names' : kind === 'person' ? 'people' : kind} taught in more than one country · ${pool.length} shown in total`;
+
+    // wall: the most shared (>= 4 lanes)
+    const wallFigs = pool.filter(f => f.lanes >= 4);
+    wallEl.innerHTML = wallFigs.length ? `
+      <h2>Taught in four countries or more</h2>
+      <div class="names">${wallFigs.map(f =>
+        `<a href="#f=${esc(f.id)}" data-id="${esc(f.id)}">${esc(f.canonical_en)}<span class="n-lanes">${f.lanes}</span></a>`).join('')}</div>` : '';
+
+    const slice = pool.slice(0, shown);
+    listEl.innerHTML = slice.map(f => `
+      <article class="fig" id="f-${esc(f.id)}">
+        <div class="f-head">
+          <span class="f-name">${esc(f.canonical_en)}</span>
+          <span class="f-dots">${laneDots(f)}</span>
+          <span class="f-kind">${esc(f.kind)}</span>
+          ${f.wikidata ? `<span class="f-wd"><a href="https://www.wikidata.org/wiki/${esc(f.wikidata)}" target="_blank" rel="noopener">${esc(f.wikidata)}</a></span>` : ''}
+        </div>
+        <div class="forms">
+          ${D.countries.filter(c => f.events[c.code]).map(c => `
+            <div class="form-row">
+              <span class="cc" style="color:${c.color}">${esc(c.code)}</span>
+              <span class="sf">${esc((f.surface_forms[c.code] || []).join(' · '))}</span>
+              <span class="evs">${evLinks(f, c.code)}</span>
+            </div>`).join('')}
+        </div>
+      </article>`).join('');
+
+    moreEl.innerHTML = pool.length > shown
+      ? `<button id="moreBtn">show ${Math.min(40, pool.length - shown)} more of ${pool.length - shown}</button>` : '';
+    const btn = document.getElementById('moreBtn');
+    if (btn) btn.onclick = () => { shown += 40; render(); };
+
+    wallEl.querySelectorAll('a[data-id]').forEach(a => a.onclick = ev => {
+      ev.preventDefault();
+      const id = a.dataset.id;
+      const target = document.getElementById('f-' + id);
+      if (target) target.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      else { shown = 4000; render(); const t2 = document.getElementById('f-' + id); if (t2) t2.scrollIntoView({ block: 'center' }); }
+    });
+  }
+
+  document.querySelectorAll('.controls button').forEach(b => b.onclick = () => {
+    document.querySelectorAll('.controls button').forEach(x => x.classList.remove('on'));
+    b.classList.add('on');
+    kind = b.dataset.kind; shown = 40; render();
+    window.scrollTo({ top: 0 });
+  });
+  document.getElementById('q').oninput = e => { query = e.target.value.trim(); shown = 40; render(); };
+
+  if (!figures.length) {
+    listEl.innerHTML = '<p class="sub">The figures registry has not been built yet — run scripts/consolidate_mined.py --build then scripts/build_viz_data.py.</p>';
+  } else {
+    render();
+  }
+})();
+</script>
+</body>
+</html>

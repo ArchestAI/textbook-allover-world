@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>One Earth — what the heart is taught</title>
+<style>
+  :root {
+    --bg: #121110;
+    --bg-soft: #1a1816;
+    --ink: #e9e2d4;
+    --ink-dim: #9b9183;
+    --ink-faint: #5e574d;
+    --gold: #c9a86a;
+    --condemn: #b05f52;
+    --line: #2c2925;
+    --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: var(--bg); color: var(--ink); font-family: var(--serif); line-height: 1.65; }
+  a { color: var(--gold); text-decoration: none; }
+
+  .top {
+    max-width: 980px; margin: 0 auto; padding: 34px 28px 0;
+    display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 8px;
+    font-size: 13px; letter-spacing: .18em; text-transform: uppercase; color: var(--ink-dim);
+  }
+  .top .mark b { color: var(--ink); font-weight: 400; }
+  .top .mark .accent { color: var(--gold); }
+  .top nav a { border-bottom: 1px dotted var(--gold); padding-bottom: 1px; margin-left: 18px; }
+
+  main { max-width: 980px; margin: 0 auto; padding: 44px 28px 90px; }
+  h1 { text-align: center; font-size: 36px; font-weight: 400; line-height: 1.3; }
+  .sub { text-align: center; font-style: italic; color: var(--ink-dim); font-size: 17px; max-width: 760px; margin: 16px auto 0; line-height: 1.8; }
+  .statline { text-align: center; color: var(--ink-faint); font-size: 13px; margin-top: 12px; letter-spacing: .05em; }
+
+  h2.group { font-weight: 400; font-size: 14px; letter-spacing: .24em; text-transform: uppercase; color: var(--gold); margin: 64px 0 4px; text-align: center; }
+  .group-sub { text-align: center; color: var(--ink-faint); font-size: 13.5px; font-style: italic; margin-bottom: 26px; }
+
+  article.value { border-top: 1px solid var(--line); padding: 24px 0; }
+  .v-head { display: flex; align-items: baseline; gap: 16px; flex-wrap: wrap; cursor: pointer; }
+  .v-name { font-size: 23px; }
+  .v-name.vice { color: var(--condemn); }
+  .v-valence { font-size: 11.5px; letter-spacing: .2em; text-transform: uppercase; color: var(--ink-faint); }
+  .v-def { color: var(--ink-dim); font-size: 15px; font-style: italic; flex-basis: 100%; }
+  .v-lanes { display: flex; gap: 5px; align-items: center; }
+  .v-lanes i { display: inline-block; border-radius: 50%; }
+  .v-count { color: var(--ink-faint); font-size: 12.5px; }
+  .v-body { display: none; margin-top: 18px; }
+  article.value.open .v-body { display: block; }
+  .exemplar { margin: 14px 0 0 4px; padding-left: 18px; border-left: 2px solid var(--line); }
+  .exemplar .x-cc { font-size: 11.5px; letter-spacing: .2em; }
+  .exemplar .x-line { font-size: 17px; font-style: italic; line-height: 1.7; margin-top: 2px; }
+  .exemplar .x-ev { font-size: 12.5px; margin-top: 3px; }
+  .exemplar .x-ev a { color: var(--ink-dim); border-bottom: 1px dotted var(--ink-faint); }
+  .exemplar .x-ev a:hover { color: var(--gold); border-bottom-color: var(--gold); }
+
+  section.profile { border-top: 1px solid var(--line); padding: 30px 0 34px; }
+  .p-name { font-size: 15px; letter-spacing: .26em; text-transform: uppercase; }
+  .p-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 26px; margin-top: 16px; }
+  @media (max-width: 700px) { .p-cols { grid-template-columns: 1fr; } }
+  .p-col h3 { font-weight: 400; font-size: 12.5px; letter-spacing: .2em; text-transform: uppercase; color: var(--ink-faint); }
+  .p-col.up h3 { color: var(--gold); }
+  .p-col.down h3 { color: var(--condemn); }
+  .p-item { margin-top: 12px; }
+  .p-key { font-size: 18.5px; }
+  .p-bar { height: 3px; background: var(--line); border-radius: 2px; margin-top: 5px; max-width: 320px; }
+  .p-bar i { display: block; height: 3px; border-radius: 2px; }
+  .p-quote { color: var(--ink-dim); font-size: 14px; font-style: italic; margin-top: 6px; max-width: 420px; line-height: 1.6; }
+  .p-quote a { color: var(--ink-faint); border-bottom: 1px dotted var(--ink-faint); font-style: normal; font-size: 12px; margin-left: 6px; }
+
+  footer { text-align: center; color: var(--ink-faint); font-size: 13px; padding: 10px 0 60px; }
+  footer .one-earth { letter-spacing: .3em; text-transform: uppercase; color: var(--ink-dim); margin-bottom: 8px; }
+</style>
+</head>
+<body>
+
+<div class="top">
+  <div class="mark"><b>One <span class="accent">Earth</span></b> · values</div>
+  <nav>
+    <a href="index.html">timeline</a><a href="tellings.html">tellings</a><a href="figures.html">figures</a><a href="atlas.html">atlas</a>
+  </nav>
+</div>
+
+<main>
+  <h1>What the heart is taught</h1>
+  <p class="sub">Every event was read again and asked two questions: what does this telling
+    admire, and what does it condemn? The answers were tagged against one small shared
+    vocabulary — the smallest common denominator of nine moral educations. What emerges is
+    below: first the values themselves, then each country's loudest lessons.</p>
+  <div class="statline" id="stat"></div>
+
+  <h2 class="group">The common denominator</h2>
+  <div class="group-sub">every value, ordered by how many of the nine curricula teach it — click one to hear each country say it</div>
+  <div id="vals"></div>
+
+  <h2 class="group">Nine moral educations</h2>
+  <div class="group-sub">each lane's loudest virtues and condemnations, relative to the other eight — with the sentence that carries them</div>
+  <div id="profiles"></div>
+</main>
+
+<footer>
+  <div class="one-earth">No one country · One earth</div>
+  <div>Stances are the tellings' own — tagged only where the textbook's language carries them, never inferred from the event itself.</div>
+</footer>
+
+<script src="data.js"></script>
+<script>
+(function () {
+  const D = window.WORLD;
+  const M = D.mined || {};
+  const stance = M.stance || {};
+  const vocab = M.values || {};
+  const cinfo = Object.fromEntries(D.countries.map(c => [c.code, c]));
+  const evById = Object.fromEntries(D.events.map(e => [e.id, e]));
+  const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  const statEl = document.getElementById('stat');
+  const valsEl = document.getElementById('vals');
+  const profEl = document.getElementById('profiles');
+
+  if (!Object.keys(stance).length) {
+    statEl.textContent = 'The stance layer has not been built yet — run scripts/consolidate_stance.py --build then scripts/build_viz_data.py.';
+    return;
+  }
+
+  // ---- aggregate: per value key -> per lane -> {w: emphasis-weighted, evs: [ids]} ----
+  const agg = {};   // key -> cc -> {w, evs}
+  const laneTotals = {}; // cc -> total stance weight (for shares)
+  let tagged = 0;
+  for (const [eid, s] of Object.entries(stance)) {
+    const e = evById[eid];
+    if (!e) continue;
+    const cc = e.country, w = (e.emphasis || 2);
+    const keys = [...(s.u || []), ...(s.c || [])];
+    if (keys.length) tagged++;
+    for (const k of keys) {
+      (agg[k] = agg[k] || {});
+      (agg[k][cc] = agg[k][cc] || { w: 0, evs: [] });
+      agg[k][cc].w += w;
+      agg[k][cc].evs.push(eid);
+      laneTotals[cc] = (laneTotals[cc] || 0) + w;
+    }
+  }
+  statEl.textContent = `${tagged} of ${D.events.length} tellings carry a stance · ${Object.keys(vocab).length} shared values · 9 lanes`;
+
+  // ---- section 1: the common denominator ----
+  function exemplar(k, cc) {
+    // highest-emphasis event in this lane carrying k, preferring ones with an advocates line
+    const pool = (agg[k][cc].evs).map(id => ({ id, e: evById[id], s: stance[id] }))
+      .sort((a, b) => ((b.s.a ? 1 : 0) - (a.s.a ? 1 : 0)) || ((b.e.emphasis || 0) - (a.e.emphasis || 0)));
+    return pool[0];
+  }
+  const order = Object.keys(vocab).map(k => ({
+    k, lanes: Object.keys(agg[k] || {}).length,
+    n: Object.values(agg[k] || {}).reduce((s, v) => s + v.evs.length, 0),
+  })).sort((a, b) => b.lanes - a.lanes || b.n - a.n);
+
+  valsEl.innerHTML = order.map(({ k, lanes, n }) => {
+    const v = vocab[k];
+    const laneDots = D.countries.map(c => {
+      const cell = (agg[k] || {})[c.code];
+      const size = cell ? Math.min(14, 5 + Math.sqrt(cell.w)) : 4;
+      const bg = cell ? c.color : 'transparent';
+      const bd = cell ? c.color : 'var(--line)';
+      return `<i title="${esc(c.name)}${cell ? ' · ' + cell.evs.length + ' events' : ' · not evidenced'}" style="width:${size}px;height:${size}px;background:${bg};border:1px solid ${bd}"></i>`;
+    }).join('');
+    return `
+    <article class="value" data-k="${esc(k)}">
+      <div class="v-head">
+        <span class="v-name ${v.valence}">${esc(k)}</span>
+        <span class="v-valence">${v.valence === 'virtue' ? 'upheld' : 'condemned'}</span>
+        <span class="v-lanes">${laneDots}</span>
+        <span class="v-count">${lanes} lanes · ${n} events</span>
+        <span class="v-def">${esc(v.def)}</span>
+      </div>
+      <div class="v-body"></div>
+    </article>`;
+  }).join('');
+
+  valsEl.querySelectorAll('article.value').forEach(art => {
+    art.querySelector('.v-head').onclick = () => {
+      const k = art.dataset.k;
+      const body = art.querySelector('.v-body');
+      if (!art.classList.contains('open') && !body.innerHTML) {
+        body.innerHTML = D.countries.filter(c => (agg[k] || {})[c.code]).map(c => {
+          const x = exemplar(k, c.code);
+          const line = x.s.a || (x.e.quote && (x.e.quote.translation_en || x.e.quote.text)) || x.e.summary_as_taught;
+          return `<div class="exemplar" style="border-left-color:${c.color}">
+            <div class="x-cc" style="color:${c.color}">${esc(c.name)}</div>
+            <div class="x-line">${esc(trim(line, 220))}</div>
+            <div class="x-ev"><a href="index.html#e=${encodeURIComponent(x.id)}">${esc(x.e.title.en)}</a></div>
+          </div>`;
+        }).join('');
+      }
+      art.classList.toggle('open');
+    };
+  });
+
+  function trim(s, n) { s = String(s || ''); return s.length > n ? s.slice(0, n - 1) + '…' : s; }
+
+  // ---- section 2: per-lane profiles (share z-scored across lanes) ----
+  const keys = Object.keys(vocab);
+  const share = {}; // k -> cc -> share of lane's stance weight
+  for (const k of keys) {
+    share[k] = {};
+    for (const c of D.countries) {
+      const cell = (agg[k] || {})[c.code];
+      share[k][c.code] = cell ? cell.w / laneTotals[c.code] : 0;
+    }
+  }
+  const z = {}; // k -> cc -> z-score
+  for (const k of keys) {
+    const vals = D.countries.map(c => share[k][c.code]);
+    const mean = vals.reduce((a, b) => a + b, 0) / vals.length;
+    const sd = Math.sqrt(vals.reduce((s, v) => s + (v - mean) ** 2, 0) / vals.length) || 1;
+    z[k] = {};
+    for (const c of D.countries) z[k][c.code] = (share[k][c.code] - mean) / sd;
+  }
+
+  profEl.innerHTML = D.countries.map(c => {
+    const cc = c.code;
+    const ranked = keys.filter(k => (agg[k] || {})[cc] && agg[k][cc].evs.length >= 2)
+      .sort((a, b) => z[b][cc] - z[a][cc]);
+    const ups = ranked.filter(k => vocab[k].valence === 'virtue').slice(0, 3);
+    const downs = ranked.filter(k => vocab[k].valence === 'vice').slice(0, 3);
+    const item = (k, color) => {
+      const x = exemplar(k, cc);
+      const line = x.s.a || trim(x.e.summary_as_taught, 150);
+      const width = Math.min(100, Math.max(8, 30 + z[k][cc] * 25));
+      return `<div class="p-item">
+        <div class="p-key">${esc(k)}</div>
+        <div class="p-bar"><i style="width:${width}%;background:${color}"></i></div>
+        <div class="p-quote">“${esc(trim(line, 170))}”<a href="index.html#e=${encodeURIComponent(x.id)}">${esc(trim(x.e.title.en, 40))}</a></div>
+      </div>`;
+    };
+    return `<section class="profile">
+      <div class="p-name" style="color:${c.color}">${esc(c.name)} <span style="color:var(--ink-faint);letter-spacing:0;text-transform:none;font-size:13px;margin-left:8px">${esc(c.name_local || '')}</span></div>
+      <div class="p-cols">
+        <div class="p-col up"><h3>teaches the heart to admire</h3>${ups.map(k => item(k, 'var(--gold)')).join('')}</div>
+        <div class="p-col down"><h3>teaches the heart to refuse</h3>${downs.map(k => item(k, 'var(--condemn)')).join('')}</div>
+      </div>
+    </section>`;
+  }).join('');
+})();
+</script>
+</body>
+</html>

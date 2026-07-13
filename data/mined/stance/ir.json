@@ -1,0 +1,1048 @@
+{
+ "meta": {
+  "generated": "2026-07-13",
+  "model": "sonnet fleet + gate",
+  "vocab_version": 1,
+  "status": "tagged"
+ },
+ "events": {
+  "ir-15khordad-uprising": {
+   "upholds": [
+    "self-sacrifice"
+   ],
+   "condemns": [
+    "tyranny",
+    "atrocity",
+    "foreign-domination"
+   ],
+   "advocates": "The Shah's bloody suppression of the 1963 protests exposed his subservience to America and Israel and turned a reform movement into a revolution against the monarchy."
+  },
+  "ir-1919-agreement": {
+   "upholds": [
+    "liberation"
+   ],
+   "condemns": [
+    "foreign-domination",
+    "betrayal",
+    "corruption"
+   ],
+   "advocates": "Foreign powers try to control Iran by bribing its own leaders, and only sustained public pressure can defeat such schemes."
+  },
+  "ir-1921-coup": {
+   "upholds": [],
+   "condemns": [
+    "foreign-domination",
+    "tyranny"
+   ],
+   "advocates": "The 1921 coup that brought Reza Khan to power was engineered by Britain to serve its own interests, not a natural Iranian political development."
+  },
+  "ir-28mordad-coup": {
+   "upholds": [
+    "self-sacrifice"
+   ],
+   "condemns": [
+    "foreign-domination",
+    "betrayal",
+    "tyranny"
+   ],
+   "advocates": "The 1953 coup that crushed Iran's democracy was a foreign-orchestrated betrayal by outside powers and their internal collaborators, aimed at securing Iran's oil."
+  },
+  "ir-abbasid-revolution": {
+   "upholds": [],
+   "condemns": [
+    "betrayal"
+   ]
+  },
+  "ir-alexander-invasion-persepolis-fall": {
+   "upholds": [
+    "liberation"
+   ],
+   "condemns": [
+    "foreign-domination",
+    "atrocity"
+   ],
+   "advocates": "Alexander was no liberator but a plunderer who burned Persepolis and ruled Iran with cruelty — a foreign occupation Iranians never stopped resisting."
+  },
+  "ir-ali-caliphate-battles": {
+   "upholds": [
+    "justice-cry"
+   ],
+   "condemns": [
+    "betrayal"
+   ],
+   "advocates": "Not a wood-chip's worth of superiority — equal shares for Arab and non-Arab, slave and free."
+  },
+  "ir-amir-kabir-reforms": {
+   "upholds": [
+    "reform"
+   ],
+   "condemns": []
+  },
+  "ir-ancient-education": {
+   "upholds": [
+    "knowledge-quest"
+   ],
+   "condemns": []
+  },
+  "ir-apadana-plunder": {
+   "upholds": [],
+   "condemns": [
+    "foreign-domination",
+    "atrocity"
+   ],
+   "advocates": "Our heritage was plundered and smashed by foreign excavators who prized their own convenience over what belonged to us."
+  },
+  "ir-ardabil-carpet": {
+   "upholds": [
+    "builders"
+   ],
+   "condemns": [],
+   "advocates": "Iran's carpet-weaving art, elevated by the state, produced masterpieces the whole world recognizes."
+  },
+  "ir-aryan-migration-name-of-iran": {
+   "upholds": [
+    "national-unity"
+   ],
+   "condemns": [],
+   "advocates": "The very name 'Iran' means the land of the noble and free, and the nation was born when threatened tribes united into the first Aryan state."
+  },
+  "ir-aryan-tripartite-division": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ir-athenian-democracy": {
+   "upholds": [
+    "popular-sovereignty"
+   ],
+   "condemns": [
+    "oppression"
+   ],
+   "advocates": "Athens gave the world democracy and philosophy, but its vote belonged only to native-born men — women, slaves and foreigners, the majority of the city, had no political voice."
+  },
+  "ir-avestan-calendar": {
+   "upholds": [
+    "knowledge-quest"
+   ],
+   "condemns": []
+  },
+  "ir-barmakid-downfall": {
+   "upholds": [],
+   "condemns": [
+    "betrayal"
+   ],
+   "advocates": "Even the men who ran the empire could be erased overnight at one man's word."
+  },
+  "ir-battle-badr": {
+   "upholds": [
+    "justice-cry"
+   ],
+   "condemns": [],
+   "advocates": "Permission to fight belongs to those wronged and driven from their homes."
+  },
+  "ir-bisotun-inscription": {
+   "upholds": [
+    "knowledge-quest"
+   ],
+   "condemns": []
+  },
+  "ir-buddha-enlightenment": {
+   "upholds": [
+    "justice-cry"
+   ],
+   "condemns": [
+    "oppression"
+   ],
+   "advocates": "Buddhism arose as a revolt against Brahmin superstition and the crushing caste rituals that kept ordinary people down."
+  },
+  "ir-carrhae": {
+   "upholds": [],
+   "condemns": [
+    "foreign-domination"
+   ]
+  },
+  "ir-chaldiran-battle": {
+   "upholds": [
+    "self-sacrifice"
+   ],
+   "condemns": []
+  },
+  "ir-chaldiran-ottoman-rivalry": {
+   "upholds": [],
+   "condemns": [
+    "persecution"
+   ],
+   "advocates": "The Ottomans pursued and massacred Shiites for their faith on the road to Chaldiran."
+  },
+  "ir-code-of-hammurabi": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ir-conquest-makkah": {
+   "upholds": [
+    "mercy"
+   ],
+   "condemns": [],
+   "advocates": "The conqueror who did not avenge — mercy, not arms, was the triumph."
+  },
+  "ir-conquest-peace-treaties": {
+   "upholds": [
+    "just-rule",
+    "tolerance"
+   ],
+   "condemns": []
+  },
+  "ir-conquest-sham-egypt": {
+   "upholds": [
+    "tolerance",
+    "mercy"
+   ],
+   "condemns": [],
+   "advocates": "Judge the claim of tolerance from the treaty's own text — accept it or reject it."
+  },
+  "ir-constantine-christianity": {
+   "upholds": [
+    "tolerance"
+   ],
+   "condemns": [
+    "persecution"
+   ],
+   "advocates": "Christianity triumphed over persecution and polytheism to become Rome's faith, reshaping Roman morals and culture around belief in one God."
+  },
+  "ir-constitution-medina": {
+   "upholds": [
+    "tolerance",
+    "national-unity"
+   ],
+   "condemns": [],
+   "advocates": "One community with rights written down — a constitution before the word existed."
+  },
+  "ir-constitutional-movement-start": {
+   "upholds": [
+    "liberation",
+    "justice-cry"
+   ],
+   "condemns": [
+    "tyranny",
+    "foreign-domination"
+   ],
+   "advocates": "A people united by faith and reason can end despotism and foreign domination and win freedom, justice, and independence for themselves."
+  },
+  "ir-critical-method-masudi": {
+   "upholds": [
+    "knowledge-quest"
+   ],
+   "condemns": [],
+   "advocates": "Believe a report only from a truthful teller — and only when reason testifies it is true."
+  },
+  "ir-crusades-capture-jerusalem": {
+   "upholds": [],
+   "condemns": [
+    "atrocity"
+   ]
+  },
+  "ir-cuneiform-decipherment": {
+   "upholds": [
+    "knowledge-quest"
+   ],
+   "condemns": [],
+   "advocates": "Only science — even foreign science, embraced with gratitude — could finally tell Iran's true history apart from legend."
+  },
+  "ir-cyrus-cylinder-human-rights": {
+   "upholds": [
+    "mercy",
+    "tolerance"
+   ],
+   "condemns": [
+    "atrocity"
+   ],
+   "advocates": "Cyrus proved a conqueror could rule with mercy, freeing slaves and letting every people worship as they chose — a standard for human rights the world still honors."
+  },
+  "ir-dandanqan-seljuk-rise": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "Neglect your people and they will open the gates to your enemy."
+  },
+  "ir-darius-justice": {
+   "upholds": [
+    "just-rule",
+    "integrity"
+   ],
+   "condemns": [],
+   "advocates": "The ideal Persian king ruled by truth and justice, bound even his own power by law, and harmed neither the weak nor the strong."
+  },
+  "ir-economic-decline-crafts": {
+   "upholds": [],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "A flood of foreign, especially British, goods ruined Iran's own craft industries."
+  },
+  "ir-egypt-nile-civilization": {
+   "upholds": [
+    "builders"
+   ],
+   "condemns": [
+    "oppression"
+   ],
+   "advocates": "Ancient Egypt built enduring wonders, but its splendor rested on a pharaoh's unquestioned divine authority and the forced, unpaid labor of the common people."
+  },
+  "ir-elamite-unification": {
+   "upholds": [
+    "national-unity",
+    "builders",
+    "women-rising"
+   ],
+   "condemns": [],
+   "advocates": "Elam shows that Iranians have always rebuilt after conquest, uniting scattered rulers into one kingdom, raising lasting monuments, and giving women real standing in public life."
+  },
+  "ir-end-of-war": {
+   "upholds": [],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "Iran held firm through eight years of war against Saddam and his American backers, losing not an inch of territory, ending the war vindicated."
+  },
+  "ir-end-of-zand-dynasty": {
+   "upholds": [],
+   "condemns": [
+    "disunity",
+    "betrayal"
+   ],
+   "advocates": "Dynastic infighting and betrayal from within can destroy even a brave and beloved ruler faster than any foreign enemy."
+  },
+  "ir-establishment-islamic-republic": {
+   "upholds": [
+    "popular-sovereignty"
+   ],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "The Islamic Republic was founded through direct popular votes, and the embassy seizure was a justified response to America's continuing hostility toward the revolution."
+  },
+  "ir-fall-constantinople": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ir-fatimid-cairo-al-azhar": {
+   "upholds": [
+    "knowledge-quest"
+   ],
+   "condemns": []
+  },
+  "ir-first-caliphs-consolidation": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ir-first-revelation": {
+   "upholds": [
+    "knowledge-quest"
+   ],
+   "condemns": [],
+   "advocates": "Islam's first word was a command: Read."
+  },
+  "ir-geographical-discoveries-conquest": {
+   "upholds": [],
+   "condemns": [
+    "foreign-domination",
+    "atrocity"
+   ],
+   "advocates": "European colonization of the Americas brought plunder, death, and the destruction of native civilizations, and deserves condemnation, not celebration."
+  },
+  "ir-germanic-invasions": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ir-ghadir-khumm": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "The Prophet's most important testament named Ali — remember Ghadir."
+  },
+  "ir-ghazan-conversion": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ir-ghazan-reforms": {
+   "upholds": [
+    "reform"
+   ],
+   "condemns": []
+  },
+  "ir-ghaznavid-mahmud-india": {
+   "upholds": [],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "Jihad as pretext, plunder as motive — the book says it plainly."
+  },
+  "ir-gosans-oral-literature": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ir-great-famine": {
+   "upholds": [],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "Britain and Russia's wartime seizure of Iran's grain, not nature, caused the famine that ravaged the Iranian people."
+  },
+  "ir-greco-persian-wars-marathon": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ir-herodotus-historiography": {
+   "upholds": [
+    "knowledge-quest"
+   ],
+   "condemns": []
+  },
+  "ir-hijra-calendar-epoch": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ir-hijra-habasha": {
+   "upholds": [
+    "just-rule",
+    "mercy"
+   ],
+   "condemns": []
+  },
+  "ir-hijra-medina": {
+   "upholds": [
+    "self-sacrifice"
+   ],
+   "condemns": []
+  },
+  "ir-imam-hussein-karbala-uprising": {
+   "upholds": [
+    "self-sacrifice",
+    "justice-cry"
+   ],
+   "condemns": [
+    "tyranny"
+   ],
+   "advocates": "Hussein's stand stripped tyranny of its claim to religion — and saved the faith itself."
+  },
+  "ir-imam-reza-martyrdom": {
+   "upholds": [],
+   "condemns": [
+    "betrayal",
+    "tyranny"
+   ]
+  },
+  "ir-indus-valley-civilization": {
+   "upholds": [
+    "builders",
+    "openness"
+   ],
+   "condemns": []
+  },
+  "ir-iranian-uprisings-two-centuries": {
+   "upholds": [
+    "justice-cry",
+    "liberation"
+   ],
+   "condemns": [
+    "oppression"
+   ],
+   "advocates": "Every rising was crushed — and every one loosened the grip, until Iran ruled itself again."
+  },
+  "ir-islamic-historiography": {
+   "upholds": [
+    "knowledge-quest"
+   ],
+   "condemns": []
+  },
+  "ir-islamic-revolution-victory": {
+   "upholds": [
+    "liberation",
+    "national-unity"
+   ],
+   "condemns": [
+    "tyranny",
+    "foreign-domination"
+   ],
+   "advocates": "The 1979 revolution was won by peaceful mass mobilization and unity, not armed force, overthrowing a foreign-backed dictatorship."
+  },
+  "ir-islamization-gradual": {
+   "upholds": [],
+   "condemns": [
+    "oppression"
+   ],
+   "advocates": "Iranians chose Islam over centuries — drawn by brotherhood and equality, and despite their Arab rulers."
+  },
+  "ir-jahiliyyah-society": {
+   "upholds": [],
+   "condemns": [
+    "oppression"
+   ],
+   "advocates": "Jahiliyyah means not illiteracy but harshness — vengeance in place of reason and forbearance."
+  },
+  "ir-joan-of-arc": {
+   "upholds": [
+    "women-rising"
+   ],
+   "condemns": []
+  },
+  "ir-jundi-shapur": {
+   "upholds": [
+    "knowledge-quest",
+    "openness"
+   ],
+   "condemns": [],
+   "advocates": "Iran's openness to outside knowledge built a world-class university where physicians of many nations worked side by side and where thinkers persecuted elsewhere found refuge."
+  },
+  "ir-karim-khan-zand-just-rule": {
+   "upholds": [
+    "just-rule",
+    "tolerance",
+    "integrity"
+   ],
+   "condemns": [],
+   "advocates": "A ruler who restrains his own ambition, refuses a grandiose title, and treats even religious minorities fairly earns a nation's lasting affection."
+  },
+  "ir-liberation-khorramshahr": {
+   "upholds": [
+    "liberation"
+   ],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "Liberating Khorramshahr from Ba'athist occupation was the triumphant, redemptive peak of Iran's Sacred Defense."
+  },
+  "ir-mahmud-library-burning": {
+   "upholds": [],
+   "condemns": [
+    "suppression-of-knowledge",
+    "persecution"
+   ],
+   "advocates": "This is what befalls learning when zealotry serves power."
+  },
+  "ir-mani-execution": {
+   "upholds": [],
+   "condemns": [
+    "persecution"
+   ],
+   "advocates": "Official religion could be deadly for dissenters: Mani was imprisoned and executed, and his followers hunted down, for teaching a rival faith."
+  },
+  "ir-maritime-trade": {
+   "upholds": [
+    "openness"
+   ],
+   "condemns": []
+  },
+  "ir-mazdak-movement": {
+   "upholds": [
+    "justice-cry"
+   ],
+   "condemns": [
+    "tyranny"
+   ],
+   "advocates": "Mazdak preached that all people deserved an equal share of society's wealth — a movement crushed not by honest debate but by a staged trial ending in his execution."
+  },
+  "ir-migration-protests": {
+   "upholds": [
+    "justice-cry",
+    "popular-sovereignty"
+   ],
+   "condemns": [
+    "tyranny"
+   ],
+   "advocates": "When a government reneges on justice and answers protest with violence, the people's demand for a house of justice and a parliament cannot be stopped."
+  },
+  "ir-mko-terror-campaign": {
+   "upholds": [
+    "self-sacrifice"
+   ],
+   "condemns": [
+    "betrayal",
+    "atrocity"
+   ],
+   "advocates": "The MKO, acting as traitors in Saddam's service, waged a terror campaign that martyred Iran's revolutionary leaders and ordinary citizens alike."
+  },
+  "ir-modern-historiography": {
+   "upholds": [
+    "knowledge-quest"
+   ],
+   "condemns": []
+  },
+  "ir-mongol-invasion": {
+   "upholds": [],
+   "condemns": [
+    "atrocity",
+    "foreign-domination"
+   ],
+   "advocates": "The invasion brought only harm — conquest without culture leaves nothing but ruin."
+  },
+  "ir-nader-shah-rise-and-fall": {
+   "upholds": [
+    "national-unity"
+   ],
+   "condemns": [
+    "tyranny",
+    "disunity"
+   ],
+   "advocates": "A great unifier who turns into an endlessly warring, cruel tyrant leaves his country's unity in ruins the moment he is gone."
+  },
+  "ir-naqsh-e-jahan-square": {
+   "upholds": [
+    "builders"
+   ],
+   "condemns": [],
+   "advocates": "Iran's architectural achievements rank among the world's greatest, a pride now certified by outside recognition too."
+  },
+  "ir-naseruddin-shah-assassination": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ir-naseruddin-shah-travels": {
+   "upholds": [
+    "knowledge-quest"
+   ],
+   "condemns": [
+    "tyranny"
+   ],
+   "advocates": "Wonder at foreign scientific progress means little if a ruler's fear of losing his own unchecked power keeps real reform only skin deep."
+  },
+  "ir-naus-affair": {
+   "upholds": [],
+   "condemns": [
+    "foreign-domination",
+    "tyranny"
+   ],
+   "advocates": "Resentment at foreign control of the nation's finances, sparked by an insult to the sacred, helped ignite the fight against despotism."
+  },
+  "ir-negative-balance-policy": {
+   "upholds": [
+    "popular-sovereignty"
+   ],
+   "condemns": [],
+   "advocates": "Iran's own parliament, not foreign powers or compliant ministers, should control decisions over the nation's oil.",
+   "values_proposed": [
+    "resource-sovereignty"
+   ]
+  },
+  "ir-nizam-almulk-admin": {
+   "upholds": [
+    "reform"
+   ],
+   "condemns": []
+  },
+  "ir-nouri-execution": {
+   "upholds": [
+    "self-sacrifice",
+    "integrity"
+   ],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "A principled man who would rather die than seek refuge with a foreigner becomes, in his martyrdom, a symbol of the nation's tragic subjection to the West."
+  },
+  "ir-occupation-resistance": {
+   "upholds": [
+    "liberation"
+   ],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "Ordinary Iranians and their tribal leaders, blessed by religious authority, defended the nation against foreign occupiers when the government could not."
+  },
+  "ir-oil-discovery-darcy": {
+   "upholds": [],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "Iran's oil wealth was signed away for a pittance and became an instrument of foreign, not national, power."
+  },
+  "ir-oil-nationalization-30tir": {
+   "upholds": [
+    "liberation",
+    "popular-sovereignty",
+    "justice-cry"
+   ],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "Popular uprising, embodied in 30 Tir, can force even a monarch to bow to the nation's will in defense of its sovereign rights."
+  },
+  "ir-oil-nationalization-law": {
+   "upholds": [
+    "liberation",
+    "national-unity"
+   ],
+   "condemns": [],
+   "advocates": "Nationalizing Iran's oil was its own chapter in a worldwide anti-colonial victory, won by uniting nationalist, religious, and popular forces."
+  },
+  "ir-palestine-nakba": {
+   "upholds": [],
+   "condemns": [
+    "foreign-domination",
+    "atrocity",
+    "oppression"
+   ],
+   "advocates": "The 1948 founding of Israel was an engineered colonial dispossession of the Palestinian people, not a rebirth."
+  },
+  "ir-parliament-bombardment": {
+   "upholds": [],
+   "condemns": [
+    "tyranny",
+    "foreign-domination"
+   ],
+   "advocates": "With Russian backing and British silence, the shah shelled parliament and crushed the constitutional government."
+  },
+  "ir-parliament-established": {
+   "upholds": [
+    "popular-sovereignty"
+   ],
+   "condemns": [],
+   "advocates": "Winning a government answerable to law and to the people is a cause for citywide celebration."
+  },
+  "ir-persepolis": {
+   "upholds": [
+    "builders",
+    "openness"
+   ],
+   "condemns": [],
+   "advocates": "Persepolis, the ancient world's greatest architectural masterpiece, was raised by the hands and materials of many nations, fused by Iranian art into something new."
+  },
+  "ir-pre-aryan-civilizations": {
+   "upholds": [
+    "builders"
+   ],
+   "condemns": []
+  },
+  "ir-prehistoric-tools-kashaf-rud": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ir-qajar-rise-agha-mohammad": {
+   "upholds": [
+    "national-unity"
+   ],
+   "condemns": [
+    "tyranny"
+   ],
+   "advocates": "A ruler who reunifies a broken country through cruelty is still, rightly, remembered unkindly by history."
+  },
+  "ir-qanat-system": {
+   "upholds": [
+    "builders",
+    "knowledge-quest"
+   ],
+   "condemns": [],
+   "advocates": "The qanat proves Iranian ingenuity solved one of civilization's hardest problems — bringing water to the desert — and gave that invention to the world."
+  },
+  "ir-qin-shi-huangdi-unification": {
+   "upholds": [
+    "national-unity",
+    "builders"
+   ],
+   "condemns": [
+    "oppression",
+    "suppression-of-knowledge"
+   ],
+   "advocates": "Unification and monumental building came at a brutal human cost — forced-labor deaths and the burning of Confucian learning — though China's tradition of merit and knowledge outlasted the tyrant who tried to erase it."
+  },
+  "ir-reformation-luther": {
+   "upholds": [
+    "reform"
+   ],
+   "condemns": [],
+   "advocates": "Independent study of scripture and reasoned conviction can justify breaking with a corrupt religious order, whatever the cost to unity."
+  },
+  "ir-religious-tolerance": {
+   "upholds": [
+    "tolerance",
+    "mercy"
+   ],
+   "condemns": [
+    "atrocity"
+   ],
+   "advocates": "From Cyrus onward, Iran's kings pioneered religious tolerance and mercy toward the conquered, in an age when massacre and plunder were the conqueror's normal practice."
+  },
+  "ir-renaissance-humanism": {
+   "upholds": [
+    "knowledge-quest"
+   ],
+   "condemns": [],
+   "advocates": "Confidence in human worth and ability — built in part on knowledge preserved by Muslim scholars — is what drove Europe's rebirth."
+  },
+  "ir-revolutionary-institutions": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "Imam Khomeini single-handedly built a coherent, comprehensive web of institutions to secure and serve the revolution.",
+   "values_proposed": [
+    "state-building"
+   ]
+  },
+  "ir-reza-shah-repression": {
+   "upholds": [],
+   "condemns": [
+    "foreign-domination",
+    "tyranny",
+    "persecution"
+   ],
+   "advocates": "Reza Shah's modernization was in truth a foreign-serving assault on Iranians' Islamic identity, enforced through persecution and violence."
+  },
+  "ir-russian-revolution": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ir-russo-iranian-wars-treaties": {
+   "upholds": [],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "Russia's advance cost Iran its Caucasian provinces, a humiliation that recurred for decades after."
+  },
+  "ir-safavid-establishment": {
+   "upholds": [
+    "national-unity"
+   ],
+   "condemns": [],
+   "advocates": "Choosing a distinct faith to unify the people and set the nation apart let a fractured Iran become one under Safavid rule."
+  },
+  "ir-saffarid-yaqub": {
+   "upholds": [
+    "liberation",
+    "justice-cry"
+   ],
+   "condemns": [],
+   "advocates": "Legitimacy flows from the people and the sword drawn from under a prayer rug — not from the caliph's diploma."
+  },
+  "ir-samanid-persian-literature": {
+   "upholds": [
+    "national-unity"
+   ],
+   "condemns": [],
+   "advocates": "Thirty years of toil brought Persia back to life through the Persian tongue."
+  },
+  "ir-saqifa-abubakr": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "Judge for yourself whether Saqifa's criteria were sufficient — and hold the disagreement while laboring for unity."
+  },
+  "ir-sarbadar-uprising": {
+   "upholds": [
+    "self-sacrifice",
+    "liberation"
+   ],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "A people who would rather die than accept disgrace can rise up and throw off an oppressor's rule."
+  },
+  "ir-sargon-empire": {
+   "upholds": [
+    "national-unity"
+   ],
+   "condemns": []
+  },
+  "ir-sasanian-fall": {
+   "upholds": [],
+   "condemns": [
+    "disunity",
+    "oppression"
+   ],
+   "advocates": "A state that devours itself and rests on inequality finds no one willing to defend it."
+  },
+  "ir-sasanian-sealings-return": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "Studying and reclaiming Iran's cultural heritage is what let Iranians survive foreign invasions with their identity intact, and is a duty owed to the nation.",
+   "values_proposed": [
+    "cultural-pride"
+   ]
+  },
+  "ir-sassanian-administration": {
+   "upholds": [
+    "knowledge-quest"
+   ],
+   "condemns": []
+  },
+  "ir-sassanian-military": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ir-sassanid-class-system": {
+   "upholds": [
+    "reform"
+   ],
+   "condemns": [
+    "oppression"
+   ],
+   "advocates": "The Sasanian class system treated noble blood as inherently superior, until Mazdak's movement for equality forced the king to rein in the nobility's power."
+  },
+  "ir-scientific-archaeology": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ir-scientific-flourishing": {
+   "upholds": [
+    "knowledge-quest",
+    "tolerance"
+   ],
+   "condemns": [],
+   "advocates": "Give scholars protection and tolerance, and a golden age follows."
+  },
+  "ir-scylax-voyage": {
+   "upholds": [
+    "builders",
+    "openness"
+   ],
+   "condemns": []
+  },
+  "ir-shah-abbas-liberation": {
+   "upholds": [
+    "liberation",
+    "builders"
+   ],
+   "condemns": [],
+   "advocates": "A strong ruler who drives out foreign occupiers and builds a magnificent capital earns his people's lasting pride."
+  },
+  "ir-silk-road-parthian": {
+   "upholds": [
+    "openness"
+   ],
+   "condemns": []
+  },
+  "ir-sources-islamic-historiography": {
+   "upholds": [
+    "knowledge-quest"
+   ],
+   "condemns": [],
+   "advocates": "A historian, like a judge, may pronounce nothing without evidence."
+  },
+  "ir-spartacus-revolt": {
+   "upholds": [
+    "justice-cry"
+   ],
+   "condemns": [
+    "oppression"
+   ],
+   "advocates": "Rome's slavery was so vast and the gap between rich and poor so wide that the enslaved rose in armed revolt under Spartacus."
+  },
+  "ir-tabas-raid": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "Divine providence, not mere chance, foiled the American raid at Tabas."
+  },
+  "ir-tabriz-resistance": {
+   "upholds": [
+    "self-sacrifice",
+    "popular-sovereignty"
+   ],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "Ordinary fighters, backed by the clergy's moral authority, held out for months to defend constitutional government against a shah propped up by foreign powers."
+  },
+  "ir-timurid-herat-flourishing": {
+   "upholds": [
+    "builders",
+    "women-rising"
+   ],
+   "condemns": [],
+   "advocates": "Even after conquest's trauma, a people's art, learning, and culture — including a woman's own patronage — can flourish and endure."
+  },
+  "ir-tobacco-protest": {
+   "upholds": [
+    "justice-cry"
+   ],
+   "condemns": [
+    "foreign-domination",
+    "tyranny"
+   ],
+   "advocates": "When a ruler sells the nation's economy to foreigners, the people and their religious leaders have both the right and the power to force it undone."
+  },
+  "ir-translation-movement": {
+   "upholds": [
+    "knowledge-quest",
+    "openness"
+   ],
+   "condemns": []
+  },
+  "ir-trojan-war-excavation": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ir-umayyad-establishment-peace-treaty": {
+   "upholds": [
+    "mercy"
+   ],
+   "condemns": [
+    "betrayal",
+    "corruption"
+   ]
+  },
+  "ir-umayyad-rule-character-coercion": {
+   "upholds": [],
+   "condemns": [
+    "tyranny",
+    "oppression"
+   ],
+   "advocates": "When caliphate becomes kingship — sword, bribe, heredity, ethnic rank — the deviation, not the faith, is on trial."
+  },
+  "ir-uthman-assassination-ali-caliphate": {
+   "upholds": [
+    "justice-cry"
+   ],
+   "condemns": [
+    "corruption"
+   ]
+  },
+  "ir-women-ancient-iran": {
+   "upholds": [
+    "women-rising"
+   ],
+   "condemns": [],
+   "advocates": "Pre-Islamic Iran treated women with striking fairness — equal pay, property rights, legal standing and even reigning queens."
+  },
+  "ir-women-of-mashruteh": {
+   "upholds": [
+    "women-rising",
+    "popular-sovereignty"
+   ],
+   "condemns": [],
+   "advocates": "Iranian women's wise action — demanding a finished constitution and funding the nation's own bank — kept the constitutional cause rooted in Irano-Islamic identity and free of foreign hands.",
+   "values_proposed": [
+    "resource-sovereignty"
+   ]
+  },
+  "ir-ww1-outbreak": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ir-wwii-iran-occupation": {
+   "upholds": [
+    "self-sacrifice"
+   ],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "Iran was an innocent, neutral victim invaded on a pretext by the Allies, and its brief naval resistance at Abadan is honored as martyrdom."
+  },
+  "ir-year-of-elephant": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ir-zain-taybadi-refusal": {
+   "upholds": [
+    "integrity",
+    "just-rule"
+   ],
+   "condemns": [],
+   "advocates": "A ruler's power lasts only as long as he heeds counsel toward justice, and even the humblest dervish may hold the truth a conqueror needs to hear."
+  },
+  "ir-zoroaster-teachings": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ir-zoroastrian-official": {
+   "upholds": [],
+   "condemns": [
+    "persecution"
+   ],
+   "advocates": "Once Zoroastrianism became Sasanian Iran's state religion, its own clergy grew powerful enough to bring trouble on Manichaeans, Christians and other believers who had once lived in peace."
+  }
+ }
+}

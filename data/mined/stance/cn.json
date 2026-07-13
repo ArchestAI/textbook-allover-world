@@ -1,0 +1,1842 @@
+{
+ "meta": {
+  "generated": "2026-07-13",
+  "model": "sonnet fleet + gate",
+  "vocab_version": 1,
+  "status": "tagged"
+ },
+ "events": {
+  "cn-1954-constitution": {
+   "upholds": [],
+   "condemns": []
+  },
+  "cn-1954-constitution-legal-system": {
+   "upholds": [
+    "just-rule"
+   ],
+   "condemns": []
+  },
+  "cn-1978-third-plenum": {
+   "upholds": [
+    "reform"
+   ],
+   "condemns": [
+    "stagnation"
+   ],
+   "advocates": "Correcting the Party's own past errors and turning to reform and opening-up was the key move for national rejuvenation."
+  },
+  "cn-1997-asian-financial-crisis": {
+   "upholds": [],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "Speculative attacks by international financiers on vulnerable economies show how deepening globalization has widened the world's rich-poor gap and made crises more frequent and far-reaching."
+  },
+  "cn-2020-civil-code": {
+   "upholds": [
+    "just-rule"
+   ],
+   "condemns": []
+  },
+  "cn-918-incident": {
+   "upholds": [],
+   "condemns": [
+    "foreign-domination"
+   ]
+  },
+  "cn-abolition-keju": {
+   "upholds": [
+    "reform"
+   ],
+   "condemns": []
+  },
+  "cn-africa-gold-kingdoms-mansa-musa": {
+   "upholds": [
+    "builders"
+   ],
+   "condemns": []
+  },
+  "cn-africa-resistance-egypt-sudan-ethiopia": {
+   "upholds": [
+    "liberation"
+   ],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "United resistance under decisive leadership could defeat imperial conquest, as Ethiopia proved at Adwa, even where Egypt's and Sudan's efforts failed."
+  },
+  "cn-agriculture-class-state-origin": {
+   "upholds": [],
+   "condemns": []
+  },
+  "cn-agriculture-first-revolution": {
+   "upholds": [],
+   "condemns": []
+  },
+  "cn-alexander-conquers-persia": {
+   "upholds": [],
+   "condemns": []
+  },
+  "cn-alexander-hellenistic": {
+   "upholds": [
+    "openness"
+   ],
+   "condemns": [
+    "atrocity"
+   ],
+   "advocates": "War's destruction and cultural fusion are two faces of the same event — conquest can be a violent but real bridge between worlds."
+  },
+  "cn-alexandria-museum-origins": {
+   "upholds": [
+    "knowledge-quest"
+   ],
+   "condemns": [],
+   "advocates": "The pursuit and preservation of knowledge through museums is a shared human legacy, not any single civilization's sole achievement."
+  },
+  "cn-algeria-independence": {
+   "upholds": [
+    "liberation"
+   ],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "Algeria's armed struggle, at heavy cost to France as well, ended French colonial rule."
+  },
+  "cn-american-civil-war": {
+   "upholds": [
+    "national-unity",
+    "liberation"
+   ],
+   "condemns": [
+    "oppression"
+   ],
+   "advocates": "The Union's victory preserved the nation and ended slavery, but equal citizenship for Black Americans remained unfulfilled amid ongoing discrimination."
+  },
+  "cn-american-culture": {
+   "upholds": [],
+   "condemns": [
+    "oppression"
+   ]
+  },
+  "cn-american-revolution": {
+   "upholds": [
+    "liberation",
+    "popular-sovereignty"
+   ],
+   "condemns": [
+    "oppression"
+   ],
+   "advocates": "The American Revolution won popular sovereignty and a landmark constitution, but its promise did not yet extend to enslaved people, women, or Native Americans."
+  },
+  "cn-an-lushan-rebellion": {
+   "upholds": [],
+   "condemns": [
+    "disunity"
+   ],
+   "advocates": "When the center indulges itself and the regions arm themselves, the golden age ends."
+  },
+  "cn-ancient-agriculture-system": {
+   "upholds": [
+    "builders"
+   ],
+   "condemns": [],
+   "advocates": "State investment in waterworks and infrastructure was a driving force behind agricultural progress."
+  },
+  "cn-ancient-egypt-culture": {
+   "upholds": [
+    "self-sacrifice"
+   ],
+   "condemns": [],
+   "advocates": "A mother's sacrifice and a family's harmony deserve to be remembered and honored."
+  },
+  "cn-ancient-egypt-nile-pharaoh": {
+   "upholds": [
+    "builders"
+   ],
+   "condemns": []
+  },
+  "cn-ancient-india-caste-zero": {
+   "upholds": [
+    "knowledge-quest"
+   ],
+   "condemns": [],
+   "advocates": "Ancient India's invention of zero and positional notation is one of its proudest gifts to the world."
+  },
+  "cn-arab-empire-baghdad-bridge": {
+   "upholds": [
+    "openness",
+    "knowledge-quest"
+   ],
+   "condemns": [],
+   "advocates": "Civilizations grow great by absorbing the learning of every people they touch."
+  },
+  "cn-arabic-suspension-poems": {
+   "upholds": [],
+   "condemns": []
+  },
+  "cn-artemisinin-tu-youyou": {
+   "upholds": [
+    "knowledge-quest",
+    "one-earth"
+   ],
+   "condemns": [],
+   "advocates": "Chinese medical science, rooted in ancient wisdom and confirmed by the Nobel Prize, has given the world a life-saving weapon against malaria."
+  },
+  "cn-athenian-democracy": {
+   "upholds": [
+    "popular-sovereignty"
+   ],
+   "condemns": [],
+   "advocates": "A sound political order needs mechanisms to check any single politician's rising power."
+  },
+  "cn-athens-sparta-socrates-death": {
+   "upholds": [],
+   "condemns": [
+    "oppression",
+    "suppression-of-knowledge"
+   ],
+   "advocates": "Even a celebrated democracy carries real exclusions and injustices worth confronting honestly."
+  },
+  "cn-barefoot-doctors-rural": {
+   "upholds": [
+    "self-sacrifice"
+   ],
+   "condemns": []
+  },
+  "cn-beijing-library-founding": {
+   "upholds": [
+    "knowledge-quest"
+   ],
+   "condemns": [],
+   "advocates": "Libraries carry the duty of preserving humanity's written heritage across generations."
+  },
+  "cn-berlin-conference-africa": {
+   "upholds": [],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "The Berlin Conference was naked imperial land-grabbing dressed up as diplomacy."
+  },
+  "cn-berlin-crises-blockade-to-wall": {
+   "upholds": [],
+   "condemns": []
+  },
+  "cn-boxer-protocol": {
+   "upholds": [
+    "self-sacrifice"
+   ],
+   "condemns": [
+    "foreign-domination",
+    "persecution"
+   ],
+   "advocates": "Even in crushing defeat, the Boxers' fierce resistance convinced the powers that China was too vast for any one of them to rule alone."
+  },
+  "cn-bretton-woods-institutions": {
+   "upholds": [],
+   "condemns": []
+  },
+  "cn-britain-urbanization-1851": {
+   "upholds": [],
+   "condemns": []
+  },
+  "cn-british-civil-service": {
+   "upholds": [
+    "reform"
+   ],
+   "condemns": [
+    "corruption"
+   ]
+  },
+  "cn-british-plunder-india": {
+   "upholds": [],
+   "condemns": [
+    "foreign-domination"
+   ]
+  },
+  "cn-british-revolution": {
+   "upholds": [],
+   "condemns": []
+  },
+  "cn-buddhism-sinicization": {
+   "upholds": [
+    "openness"
+   ],
+   "condemns": [],
+   "advocates": "A foreign faith, absorbed rather than resisted, enriched Chinese culture."
+  },
+  "cn-byzantium-russia-mongols": {
+   "upholds": [],
+   "condemns": []
+  },
+  "cn-cai-yuanpei-peking-university-reform": {
+   "upholds": [
+    "knowledge-quest",
+    "reform"
+   ],
+   "condemns": [],
+   "advocates": "A university exists to seek knowledge, not to manufacture officials or wealth."
+  },
+  "cn-capitalism-expands-1861-1871": {
+   "upholds": [
+    "national-unity",
+    "reform"
+   ],
+   "condemns": [
+    "tyranny"
+   ],
+   "advocates": "Capitalism spread along different national roads — Russian reform, Italian and German unification by war, Japanese restoration — each achieving real change while leaving old or new power structures intact behind a changed facade."
+  },
+  "cn-ccp-cadre-system-1949": {
+   "upholds": [],
+   "condemns": []
+  },
+  "cn-ccp-soviet-republic-1931": {
+   "upholds": [],
+   "condemns": []
+  },
+  "cn-chen-zhenlong-sweet-potato": {
+   "upholds": [],
+   "condemns": []
+  },
+  "cn-cheng-zhu-neo-confucianism": {
+   "upholds": [
+    "knowledge-quest"
+   ],
+   "condemns": []
+  },
+  "cn-china-currency-evolution": {
+   "upholds": [
+    "builders"
+   ],
+   "condemns": []
+  },
+  "cn-china-high-speed-rail": {
+   "upholds": [
+    "builders"
+   ],
+   "condemns": []
+  },
+  "cn-china-joins-world-heritage-convention": {
+   "upholds": [
+    "one-earth"
+   ],
+   "condemns": []
+  },
+  "cn-china-joins-wto": {
+   "upholds": [
+    "reform",
+    "one-earth"
+   ],
+   "condemns": [],
+   "advocates": "WTO membership was the triumphant vindication of decades of reform, giving China a stronger hand in shaping the rules of globalization."
+  },
+  "cn-chinese-coolies-america-oceania": {
+   "upholds": [],
+   "condemns": [
+    "oppression",
+    "foreign-domination"
+   ]
+  },
+  "cn-chinese-culture-east-asia": {
+   "upholds": [
+    "knowledge-quest"
+   ],
+   "condemns": [],
+   "advocates": "Chinese learning and institutions shaped and elevated civilizations across East Asia."
+  },
+  "cn-code-of-hammurabi": {
+   "upholds": [],
+   "condemns": []
+  },
+  "cn-colonial-america-population-change": {
+   "upholds": [],
+   "condemns": [
+    "foreign-domination",
+    "atrocity"
+   ],
+   "advocates": "Not victory or defeat, but the painful birth of a mixed people."
+  },
+  "cn-columbian-exchange-population-species": {
+   "upholds": [],
+   "condemns": []
+  },
+  "cn-columbus-reaches-americas-1492": {
+   "upholds": [],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "Read the conqueror's own diary — the plan for conversion and possession is in his hand."
+  },
+  "cn-communist-manifesto": {
+   "upholds": [
+    "justice-cry"
+   ],
+   "condemns": [],
+   "advocates": "The Communist Manifesto declared that capitalism inevitably produces the class conflict — its own 'gravediggers' — that will destroy it."
+  },
+  "cn-community-shared-future": {
+   "upholds": [
+    "one-earth",
+    "openness"
+   ],
+   "condemns": [],
+   "advocates": "China calls on all nations to build a shared human future of lasting peace, openness and common prosperity, rejecting Cold War thinking and power politics."
+  },
+  "cn-computer-ai-revolution": {
+   "upholds": [],
+   "condemns": []
+  },
+  "cn-confucius-laozi-hundred-schools": {
+   "upholds": [
+    "knowledge-quest"
+   ],
+   "condemns": [],
+   "advocates": "The Hundred Schools of Thought was China's first great intellectual liberation and remains the wellspring of its thought and culture."
+  },
+  "cn-confucius-ren-li": {
+   "upholds": [
+    "just-rule"
+   ],
+   "condemns": [],
+   "advocates": "Rulers should govern by virtue and attend to the people's feelings rather than rule by force."
+  },
+  "cn-consolidating-new-regime": {
+   "upholds": [
+    "reform",
+    "justice-cry"
+   ],
+   "condemns": [
+    "oppression"
+   ],
+   "advocates": "Land reform freed hundreds of millions of peasants from feudal exploitation while the new state defeated economic sabotage."
+  },
+  "cn-core-values-spiritual-civilization": {
+   "upholds": [
+    "self-sacrifice"
+   ],
+   "condemns": [],
+   "advocates": "Ordinary people who sacrifice comfort and career for country and community are what make abstract socialist values real."
+  },
+  "cn-covid-huoshenshan-2020": {
+   "upholds": [
+    "builders",
+    "one-earth"
+   ],
+   "condemns": [],
+   "advocates": "China's speed and mass mobilization against COVID-19 won world respect and offered effective experience to humanity's fight against epidemics."
+  },
+  "cn-crossing-yangtze-campaign": {
+   "upholds": [
+    "popular-sovereignty"
+   ],
+   "condemns": [],
+   "advocates": "The Kuomintang fell not to arms but to its own failure to serve the people, who withdrew their support."
+  },
+  "cn-cuban-missile-crisis": {
+   "upholds": [
+    "one-earth"
+   ],
+   "condemns": [],
+   "advocates": "Even ideological adversaries can find common ground to step back from nuclear war."
+  },
+  "cn-cultural-revolution": {
+   "upholds": [],
+   "condemns": [
+    "tyranny",
+    "disunity"
+   ],
+   "advocates": "The Cultural Revolution was not progress but a decade of chaos wrongly launched and exploited by a power-hungry faction."
+  },
+  "cn-cuneiform-gilgamesh": {
+   "upholds": [
+    "knowledge-quest"
+   ],
+   "condemns": []
+  },
+  "cn-daze-village-uprising": {
+   "upholds": [
+    "justice-cry"
+   ],
+   "condemns": [
+    "tyranny"
+   ],
+   "advocates": "Rule by the same violence that conquered will lose what conquest won."
+  },
+  "cn-diaz-da-gama-cape-route": {
+   "upholds": [],
+   "condemns": []
+  },
+  "cn-dutch-east-india-company": {
+   "upholds": [],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "Chartered trading companies wielding sovereign powers were instruments of colonial plunder, not admirable commercial pioneers."
+  },
+  "cn-early-labor-movement": {
+   "upholds": [
+    "justice-cry"
+   ],
+   "condemns": [
+    "oppression"
+   ],
+   "advocates": "Industrial capitalism's abuses drove workers to organize and revolt, but without a scientific theory to guide them, their movements could not yet succeed."
+  },
+  "cn-early-republic-economy": {
+   "upholds": [
+    "reform"
+   ],
+   "condemns": []
+  },
+  "cn-eastern-main-battlefield": {
+   "upholds": [],
+   "condemns": []
+  },
+  "cn-economic-globalization": {
+   "upholds": [
+    "one-earth"
+   ],
+   "condemns": [],
+   "advocates": "In an interdependent world, cooperation and shared benefit, not isolation, is the correct response to globalization."
+  },
+  "cn-enclosure-movement": {
+   "upholds": [],
+   "condemns": [
+    "oppression"
+   ]
+  },
+  "cn-enlightenment": {
+   "upholds": [
+    "knowledge-quest",
+    "liberation",
+    "popular-sovereignty"
+   ],
+   "condemns": [],
+   "advocates": "Enlightenment reason broke feudal despotism's grip and became the intellectual weapon of colonized peoples seeking independence."
+  },
+  "cn-eurasian-nomadic-migrations": {
+   "upholds": [
+    "national-unity"
+   ],
+   "condemns": [],
+   "advocates": "Even a conqueror learned that a state without law is no state at all."
+  },
+  "cn-factory-system-industrial-revolution": {
+   "upholds": [
+    "justice-cry"
+   ],
+   "condemns": [
+    "oppression"
+   ],
+   "advocates": "Industrialization brought real progress but exacted a human cost that provoked workers to organize and fight for their rights — a fight still honored each May Day."
+  },
+  "cn-fangminzhikou": {
+   "upholds": [
+    "popular-sovereignty"
+   ],
+   "condemns": [],
+   "advocates": "A ruler who silences the people's voice courts a danger greater than a river bursting its dam."
+  },
+  "cn-fascism-rise": {
+   "upholds": [],
+   "condemns": [
+    "tyranny",
+    "foreign-domination"
+   ],
+   "advocates": "Fascism married dictatorship at home to naked aggression abroad, and the democracies' appeasement only fed it."
+  },
+  "cn-feudal-europe-lords-parliament": {
+   "upholds": [
+    "popular-sovereignty"
+   ],
+   "condemns": [
+    "stagnation"
+   ]
+  },
+  "cn-first-opium-war": {
+   "upholds": [
+    "knowledge-quest"
+   ],
+   "condemns": [
+    "foreign-domination",
+    "stagnation"
+   ],
+   "advocates": "Britain's opium trade poisoned China's people and wealth, and the forced Treaty of Nanjing began China's slide into semi-colonial subjugation."
+  },
+  "cn-first-united-front": {
+   "upholds": [
+    "national-unity"
+   ],
+   "condemns": [
+    "tyranny",
+    "atrocity"
+   ],
+   "advocates": "The Kuomintang's coup against its own Communist allies shattered the revolutionary united front and taught the Party it could rely only on itself."
+  },
+  "cn-five-principles-bandung": {
+   "upholds": [
+    "one-earth"
+   ],
+   "condemns": [],
+   "advocates": "China's diplomacy built peaceful cooperation among newly independent nations through mutual respect, not domination."
+  },
+  "cn-five-principles-bandung-breakthrough": {
+   "upholds": [
+    "one-earth"
+   ],
+   "condemns": []
+  },
+  "cn-food-security-achievement": {
+   "upholds": [
+    "builders",
+    "one-earth"
+   ],
+   "condemns": []
+  },
+  "cn-founding-of-ccp": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "The Party's founding, however small at the time, is remembered as the moment that gave China's suffering people real hope and direction."
+  },
+  "cn-founding-prc": {
+   "upholds": [
+    "liberation"
+   ],
+   "condemns": [
+    "oppression",
+    "foreign-domination"
+   ],
+   "advocates": "A century of foreign and feudal oppression ended when the Chinese people finally stood up."
+  },
+  "cn-four-inventions": {
+   "upholds": [
+    "knowledge-quest"
+   ],
+   "condemns": [],
+   "advocates": "China's inventions unlocked the modern world — Marx himself said so."
+  },
+  "cn-french-revolution": {
+   "upholds": [
+    "popular-sovereignty"
+   ],
+   "condemns": [],
+   "advocates": "The French Revolution's principles of liberty, equality, and popular sovereignty replaced Europe's feudal order, outweighing Napoleon's later dictatorship in the balance of history."
+  },
+  "cn-gandhi-nonviolence": {
+   "upholds": [
+    "liberation"
+   ],
+   "condemns": [
+    "foreign-domination",
+    "atrocity"
+   ],
+   "advocates": "Refusing to cooperate with an unjust ruler, even at the cost of one's own freedom, is itself a moral duty."
+  },
+  "cn-gaokao-restoration-post-crc": {
+   "upholds": [
+    "reform"
+   ],
+   "condemns": []
+  },
+  "cn-global-challenges": {
+   "upholds": [
+    "one-earth"
+   ],
+   "condemns": []
+  },
+  "cn-global-trade-triangle-silver-china": {
+   "upholds": [],
+   "condemns": [
+    "oppression"
+   ]
+  },
+  "cn-great-leap-adjustment": {
+   "upholds": [],
+   "condemns": []
+  },
+  "cn-greek-three-philosophers": {
+   "upholds": [
+    "knowledge-quest"
+   ],
+   "condemns": [],
+   "advocates": "Reason, systematically pursued, can explain the natural world, ethics, and even the nature of art itself."
+  },
+  "cn-gupta-delhi-sultanate": {
+   "upholds": [],
+   "condemns": []
+  },
+  "cn-hammurabi-law-code": {
+   "upholds": [],
+   "condemns": []
+  },
+  "cn-han-heroic-legacy": {
+   "upholds": [
+    "self-sacrifice"
+   ],
+   "condemns": [],
+   "advocates": "Devotion to family and country — jiaguo qinghuai — is the spirit to carry from the Han heroes."
+  },
+  "cn-han-wudi-silk-road": {
+   "upholds": [
+    "national-unity",
+    "openness"
+   ],
+   "condemns": []
+  },
+  "cn-he-zun-earliest-china": {
+   "upholds": [],
+   "condemns": [],
+   "values_proposed": [
+    "national-continuity"
+   ]
+  },
+  "cn-household-registration-mutual-surveillance": {
+   "upholds": [],
+   "condemns": []
+  },
+  "cn-hua-tuo-anesthesia": {
+   "upholds": [
+    "knowledge-quest"
+   ],
+   "condemns": []
+  },
+  "cn-huanghuagang-uprising": {
+   "upholds": [
+    "self-sacrifice"
+   ],
+   "condemns": [],
+   "advocates": "Personal love and duty to the nation were one and the same for the revolutionaries who died before Wuchang."
+  },
+  "cn-hundred-days-reform": {
+   "upholds": [
+    "reform",
+    "self-sacrifice"
+   ],
+   "condemns": [
+    "tyranny"
+   ],
+   "advocates": "A genuine reform effort, however well-intentioned, could still be crushed by a conservative power it never controlled."
+  },
+  "cn-hundred-schools-han-orthodoxy": {
+   "upholds": [
+    "knowledge-quest"
+   ],
+   "condemns": [],
+   "advocates": "The Hundred Schools era was the dazzling, founding wellspring of all later Chinese thought and culture."
+  },
+  "cn-inca-empire-roads-census": {
+   "upholds": [
+    "builders"
+   ],
+   "condemns": []
+  },
+  "cn-indian-independence": {
+   "upholds": [
+    "liberation"
+   ],
+   "condemns": [],
+   "advocates": "India's independence was won by its own people's sustained resistance, not handed down as a gift."
+  },
+  "cn-indian-national-movement-1908": {
+   "upholds": [
+    "liberation",
+    "justice-cry"
+   ],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "Mass strikes by ordinary workers, not petitions alone, forced the colonial rulers to listen."
+  },
+  "cn-indo-european-migrations": {
+   "upholds": [],
+   "condemns": []
+  },
+  "cn-industrial-achievements-and-return-to-world": {
+   "upholds": [
+    "builders",
+    "knowledge-quest"
+   ],
+   "condemns": []
+  },
+  "cn-industrial-revolution-begins": {
+   "upholds": [],
+   "condemns": []
+  },
+  "cn-industrial-revolution-social-impact": {
+   "upholds": [],
+   "condemns": [
+    "oppression"
+   ]
+  },
+  "cn-iron-plow-spread": {
+   "upholds": [
+    "builders"
+   ],
+   "condemns": []
+  },
+  "cn-japan-korea-chinese-model-imjin-war": {
+   "upholds": [
+    "self-sacrifice"
+   ],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "Neighbors built on shared learning stood together against invasion."
+  },
+  "cn-jinggangshan-road": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "The revolutionary base's endurance proved the Communist Party's strength against what the chapter calls a bankrupt ruling class."
+  },
+  "cn-jingkang-yuefei": {
+   "upholds": [
+    "self-sacrifice"
+   ],
+   "condemns": [
+    "betrayal"
+   ],
+   "advocates": "The nation deserves Yue Fei's loyalty even when the court does not."
+  },
+  "cn-jingzhang-railway": {
+   "upholds": [
+    "builders"
+   ],
+   "condemns": [],
+   "advocates": "Chinese engineers proved they could build a great railway without relying on foreign expertise."
+  },
+  "cn-keju-creation": {
+   "upholds": [
+    "reform",
+    "justice-cry"
+   ],
+   "condemns": [],
+   "advocates": "Selecting scholars without regard to family background stabilized the state for thirteen centuries."
+  },
+  "cn-keju-system": {
+   "upholds": [
+    "reform",
+    "justice-cry"
+   ],
+   "condemns": [],
+   "advocates": "Office should be open to talent, not birth."
+  },
+  "cn-kmt-tutelage-1928-1948": {
+   "upholds": [],
+   "condemns": [
+    "tyranny"
+   ],
+   "advocates": "The KMT's 'political tutelage' was, in the textbook's own words, dictatorship dressed in constitutional government's clothing."
+  },
+  "cn-korean-war": {
+   "upholds": [
+    "self-sacrifice"
+   ],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "China's intervention in Korea proved that Western powers could no longer bully Eastern nations at gunpoint."
+  },
+  "cn-labor-organization-forms": {
+   "upholds": [],
+   "condemns": []
+  },
+  "cn-latin-american-colonization": {
+   "upholds": [],
+   "condemns": [
+    "foreign-domination",
+    "oppression"
+   ]
+  },
+  "cn-latin-american-independence-wars": {
+   "upholds": [
+    "liberation"
+   ],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "Latin America's peoples threw off centuries of European domination through hard-fought independence struggles inspired by Enlightenment ideas and America's own example."
+  },
+  "cn-liangzhu-world-heritage-2019": {
+   "upholds": [
+    "one-earth"
+   ],
+   "condemns": [],
+   "advocates": "Reform-era China has become an important force protecting humanity's shared cultural heritage, as befits a great civilization's global responsibility."
+  },
+  "cn-long-march": {
+   "upholds": [
+    "self-sacrifice"
+   ],
+   "condemns": [],
+   "advocates": "The Long March's sacrifice and endurance forged an unbreakable revolutionary spirit that still guides China today."
+  },
+  "cn-magellan-circumnavigation-1519-1522": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "A human first, bought with maggots and rat urine — and the pioneers were also the first colonizers."
+  },
+  "cn-magna-carta": {
+   "upholds": [
+    "just-rule"
+   ],
+   "condemns": []
+  },
+  "cn-maize-sweet-potato-ming-qing-china": {
+   "upholds": [],
+   "condemns": []
+  },
+  "cn-manchester-cellars-1793": {
+   "upholds": [],
+   "condemns": [
+    "oppression"
+   ]
+  },
+  "cn-marco-polo-bridge-incident": {
+   "upholds": [
+    "national-unity"
+   ],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "Only a nation resisting as one could survive Japan's invasion."
+  },
+  "cn-may-fourth-movement": {
+   "upholds": [
+    "justice-cry"
+   ],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "When students, workers, and merchants act together, even a government under diplomatic pressure can be forced to listen."
+  },
+  "cn-maya-aztec-tenochtitlan": {
+   "upholds": [
+    "builders"
+   ],
+   "condemns": []
+  },
+  "cn-mesoamerican-andean-cultures": {
+   "upholds": [
+    "builders",
+    "knowledge-quest"
+   ],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "The Americas' civilizations could have rivaled any other — conquest cut them short."
+  },
+  "cn-mesopotamian-flood-myth": {
+   "upholds": [],
+   "condemns": [],
+   "values_proposed": [
+    "shared-humanity"
+   ]
+  },
+  "cn-mexican-revolution-1917-constitution": {
+   "upholds": [
+    "justice-cry"
+   ],
+   "condemns": [
+    "tyranny",
+    "foreign-domination"
+   ],
+   "advocates": "A nation's land and resources belong to its own people, not to a dictator or to foreign interests."
+  },
+  "cn-ming-abolish-chancellorship-institution": {
+   "upholds": [],
+   "condemns": []
+  },
+  "cn-ming-abolish-prime-minister": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "Was concentrating all power in the throne stability or ruin? The book lets Huang Zongxi and the emperor argue it out."
+  },
+  "cn-ming-qing-dynastic-transition": {
+   "upholds": [],
+   "condemns": []
+  },
+  "cn-ming-qing-economy-culture-innovation": {
+   "upholds": [
+    "knowledge-quest"
+   ],
+   "condemns": [
+    "stagnation"
+   ],
+   "advocates": "Brilliance flourished — and autocracy still throttled the deeper change."
+  },
+  "cn-ming-qing-merchant-groups": {
+   "upholds": [
+    "mercy",
+    "builders"
+   ],
+   "condemns": []
+  },
+  "cn-ming-qing-tax-reform": {
+   "upholds": [
+    "reform"
+   ],
+   "condemns": []
+  },
+  "cn-modern-agricultural-mechanization": {
+   "upholds": [],
+   "condemns": []
+  },
+  "cn-modern-transformation": {
+   "upholds": [
+    "reform",
+    "knowledge-quest"
+   ],
+   "condemns": [],
+   "advocates": "Confronted by Western power, Chinese thinkers moved from technical borrowing to science and democracy, and finally to Marxism as the path to national salvation."
+  },
+  "cn-mongol-west": {
+   "upholds": [
+    "openness"
+   ],
+   "condemns": [],
+   "advocates": "Even conquest's roads carried exchange — destruction and connection in one motion."
+  },
+  "cn-nanjing-government": {
+   "upholds": [],
+   "condemns": [
+    "atrocity",
+    "foreign-domination"
+   ],
+   "advocates": "Japan's brutal killing of Chinese negotiators at Jinan shows how far imperial powers would go to block China's unification."
+  },
+  "cn-nanking-massacre": {
+   "upholds": [],
+   "condemns": [
+    "atrocity"
+   ],
+   "advocates": "The Nanjing Massacre's scale and cruelty, attested by Chinese and foreign witnesses alike, must never be forgotten."
+  },
+  "cn-napoleonic-reconstruction": {
+   "upholds": [
+    "liberation",
+    "national-unity"
+   ],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "Napoleon's conquests, oppressive to those he ruled, scattered seeds of democracy and national independence across Europe that outlasted his own fall."
+  },
+  "cn-national-strength": {
+   "upholds": [
+    "builders",
+    "reform"
+   ],
+   "condemns": [],
+   "advocates": "China's economic, infrastructure and technological achievements are evidence of the superiority of its socialist system."
+  },
+  "cn-new-china-clean-house-diplomacy": {
+   "upholds": [
+    "liberation"
+   ],
+   "condemns": [
+    "foreign-domination"
+   ]
+  },
+  "cn-new-culture-movement": {
+   "upholds": [
+    "reform",
+    "knowledge-quest"
+   ],
+   "condemns": [
+    "stagnation"
+   ],
+   "advocates": "Political revolution alone could not free China's mind — only a direct assault on old thought and dogma could open the way to democracy and science."
+  },
+  "cn-new-era": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "The Chinese nation's leap from standing up, to growing rich, to growing strong is now an irreversible historical process.",
+   "values_proposed": [
+    "national-rejuvenation"
+   ]
+  },
+  "cn-new-routes-food-exchange": {
+   "upholds": [
+    "openness"
+   ],
+   "condemns": []
+  },
+  "cn-nine-rank-system": {
+   "upholds": [],
+   "condemns": [
+    "oppression"
+   ],
+   "advocates": "A selection system judged by birth alone blocks the state's own eyes and ears."
+  },
+  "cn-northeast-plague-wu-liande": {
+   "upholds": [
+    "one-earth"
+   ],
+   "condemns": [],
+   "advocates": "China proved it could help the world set shared rules to fight disease, not just receive foreign medicine."
+  },
+  "cn-october-revolution": {
+   "upholds": [],
+   "condemns": [
+    "tyranny"
+   ],
+   "advocates": "The October Revolution broke capitalism's monopoly on the world order and gave colonial liberation struggles everywhere a great boost."
+  },
+  "cn-one-country-two-systems": {
+   "upholds": [
+    "national-unity"
+   ],
+   "condemns": [],
+   "advocates": "'One country, two systems' is a great creation of Chinese socialism that peacefully achieved the reunification of the motherland."
+  },
+  "cn-palace-museum-founding": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "China's museums preserve and display the continuity of Chinese civilization across dynasties and regimes.",
+   "values_proposed": [
+    "cultural-pride"
+   ]
+  },
+  "cn-papal-meridian-conquest-toll": {
+   "upholds": [],
+   "condemns": [
+    "foreign-domination",
+    "atrocity"
+   ],
+   "advocates": "The world was carved by a pope's pen — and capitalism dawned on buried native peoples."
+  },
+  "cn-paris-agreement": {
+   "upholds": [
+    "one-earth"
+   ],
+   "condemns": []
+  },
+  "cn-paris-commune": {
+   "upholds": [
+    "self-sacrifice",
+    "popular-sovereignty",
+    "justice-cry"
+   ],
+   "condemns": [],
+   "advocates": "The Paris Commune's short-lived worker government was the proletariat's first great attempt to seize and hold power, and its martyred last stand enriched the world's revolutionary tradition."
+  },
+  "cn-peace-development-era-theme": {
+   "upholds": [
+    "one-earth"
+   ],
+   "condemns": [],
+   "advocates": "Peace and development, not confrontation, are the defining tasks of our era."
+  },
+  "cn-persian-empire-darius-satraps": {
+   "upholds": [],
+   "condemns": []
+  },
+  "cn-pomegranate-seeds-ethnic-unity": {
+   "upholds": [
+    "national-unity",
+    "tolerance"
+   ],
+   "condemns": [],
+   "advocates": "China's many ethnic groups belong together, like the seeds of a pomegranate, in one unified nation."
+  },
+  "cn-post-cold-war-multipolarization": {
+   "upholds": [],
+   "condemns": []
+  },
+  "cn-prague-spring-1968": {
+   "upholds": [],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "Soviet military force crushed Czechoslovakia's genuine reform movement, and no Eastern Bloc reform broke free of the Soviet model until the system's own collapse."
+  },
+  "cn-prc-civil-service": {
+   "upholds": [
+    "reform"
+   ],
+   "condemns": []
+  },
+  "cn-printed-book-revolution": {
+   "upholds": [
+    "knowledge-quest"
+   ],
+   "condemns": [],
+   "advocates": "When books no longer belong to the few, all peoples advance."
+  },
+  "cn-qi-jiguang-anti-wokou": {
+   "upholds": [],
+   "condemns": [
+    "foreign-domination"
+   ]
+  },
+  "cn-qin-centralization": {
+   "upholds": [
+    "national-unity"
+   ],
+   "condemns": [],
+   "advocates": "A unified, centrally governed realm spared the people generations of war."
+  },
+  "cn-qin-unification-221": {
+   "upholds": [
+    "national-unity"
+   ],
+   "condemns": [],
+   "advocates": "Unification of a fragmented land under one strong central state was a great and necessary historical achievement."
+  },
+  "cn-qing-closed-door-policy": {
+   "upholds": [],
+   "condemns": [
+    "stagnation"
+   ]
+  },
+  "cn-qing-frontier-nerchinsk-1689": {
+   "upholds": [],
+   "condemns": []
+  },
+  "cn-qing-population-white-lotus": {
+   "upholds": [],
+   "condemns": []
+  },
+  "cn-qing-territorial-consolidation": {
+   "upholds": [
+    "national-unity"
+   ],
+   "condemns": []
+  },
+  "cn-qinghai-tibet-railway": {
+   "upholds": [
+    "builders"
+   ],
+   "condemns": [],
+   "advocates": "China's willingness to overcome extraordinary difficulty to build the Qinghai-Tibet Railway shows what national determination can achieve."
+  },
+  "cn-reform-and-opening": {
+   "upholds": [
+    "reform",
+    "builders"
+   ],
+   "condemns": [],
+   "advocates": "Reform and opening-up's success — set directly against the Soviet Union's collapse — proves the vitality of China's socialist system."
+  },
+  "cn-reformation-luther-95-theses": {
+   "upholds": [
+    "reform"
+   ],
+   "condemns": [
+    "corruption"
+   ]
+  },
+  "cn-refugees-modern-world": {
+   "upholds": [
+    "mercy"
+   ],
+   "condemns": []
+  },
+  "cn-religious-ethics-western-instruction": {
+   "upholds": [],
+   "condemns": [
+    "persecution",
+    "suppression-of-knowledge"
+   ],
+   "advocates": "Instruction that tolerates no dissent ends at the stake."
+  },
+  "cn-renaissance": {
+   "upholds": [
+    "knowledge-quest"
+   ],
+   "condemns": []
+  },
+  "cn-republic-1912-provisional-constitution": {
+   "upholds": [
+    "popular-sovereignty",
+    "just-rule"
+   ],
+   "condemns": [],
+   "advocates": "The Provisional Constitution existed to make sure no single man could seize the throne the revolution had just overthrown."
+  },
+  "cn-republican-civil-service-1912-1929": {
+   "upholds": [],
+   "condemns": [
+    "corruption"
+   ],
+   "advocates": "Good laws on paper meant little when cronyism and factional appointment were never actually stamped out."
+  },
+  "cn-ricci-jesuits-west-learning": {
+   "upholds": [
+    "knowledge-quest",
+    "openness"
+   ],
+   "condemns": [],
+   "advocates": "Cross-cultural exchange conducted with mutual respect and curiosity benefited both civilizations, in contrast to the forced opening that followed two centuries later."
+  },
+  "cn-rome-principate-augustus": {
+   "upholds": [],
+   "condemns": [
+    "tyranny"
+   ],
+   "advocates": "Watch how power gathers, by degrees, into one man's hands."
+  },
+  "cn-rome-republic-empire-peace": {
+   "upholds": [
+    "liberation"
+   ],
+   "condemns": [
+    "oppression"
+   ],
+   "advocates": "Rome's peace and prosperity were real, but they were built atop a slave system whose brutality bred repeated revolt."
+  },
+  "cn-sanskrit-vedas-culture": {
+   "upholds": [
+    "justice-cry"
+   ],
+   "condemns": [],
+   "advocates": "Social inequality under caste bred a religious movement preaching the equality of all beings, and it won wide support."
+  },
+  "cn-schistosomiasis-yujiang-mao": {
+   "upholds": [],
+   "condemns": []
+  },
+  "cn-second-industrial-revolution": {
+   "upholds": [],
+   "condemns": []
+  },
+  "cn-second-opium-war": {
+   "upholds": [
+    "liberation"
+   ],
+   "condemns": [
+    "foreign-domination",
+    "atrocity"
+   ],
+   "advocates": "Foreign powers stripped China of territory and sovereignty and burned its imperial heritage, while ordinary people, not the passive court, mounted the era's only real resistance."
+  },
+  "cn-self-strengthening-movement": {
+   "upholds": [
+    "reform",
+    "builders"
+   ],
+   "condemns": [
+    "stagnation"
+   ],
+   "advocates": "Grafting Western technology onto the old imperial order without changing the order itself was a half-measure exposed as inadequate by defeat at Japan's hands."
+  },
+  "cn-shang-yang-reform": {
+   "upholds": [
+    "reform"
+   ],
+   "condemns": [],
+   "advocates": "Bold, sweeping reform transformed a weak frontier state into a dominant power."
+  },
+  "cn-silk-road-cultural-exchange": {
+   "upholds": [
+    "openness",
+    "knowledge-quest"
+   ],
+   "condemns": [],
+   "advocates": "Exchange, not isolation, carried civilizations forward — in both directions."
+  },
+  "cn-silk-road-trade": {
+   "upholds": [
+    "openness"
+   ],
+   "condemns": []
+  },
+  "cn-sino-japanese-war-1894": {
+   "upholds": [
+    "self-sacrifice"
+   ],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "Individual heroism could not make up for a reform that changed technology but not the state's rotten institutions."
+  },
+  "cn-social-informatization-culture-diversity": {
+   "upholds": [
+    "tolerance",
+    "openness"
+   ],
+   "condemns": [],
+   "advocates": "Cultural diversity is humanity's shared heritage, and nations should protect their own traditions while embracing the world's variety — harmony without uniformity."
+  },
+  "cn-social-relief-elder-care": {
+   "upholds": [
+    "mercy",
+    "just-rule"
+   ],
+   "condemns": [],
+   "advocates": "Relief for the poor is the beginning of benevolent government."
+  },
+  "cn-socialist-system": {
+   "upholds": [],
+   "condemns": []
+  },
+  "cn-song-centralization": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "Design against every contingency — and know that over-caution too has a price."
+  },
+  "cn-song-dynasty-jiaozi": {
+   "upholds": [],
+   "condemns": []
+  },
+  "cn-song-economic-social-shift": {
+   "upholds": [
+    "justice-cry"
+   ],
+   "condemns": []
+  },
+  "cn-soviet-collapse": {
+   "upholds": [],
+   "condemns": [
+    "stagnation",
+    "disunity"
+   ],
+   "advocates": "Abandoning the Communist Party's leadership and socialist direction, not outside attack, is what destroyed the Soviet Union."
+  },
+  "cn-soviet-industrialization": {
+   "upholds": [
+    "builders"
+   ],
+   "condemns": [
+    "oppression"
+   ],
+   "advocates": "Rapid industrialization built real Soviet strength, but its coercion and neglect of ordinary life were flaws China's own leaders later learned from."
+  },
+  "cn-space-deep-sea-achievements": {
+   "upholds": [
+    "builders"
+   ],
+   "condemns": []
+  },
+  "cn-special-economic-zones-1980": {
+   "upholds": [
+    "reform",
+    "openness"
+   ],
+   "condemns": []
+  },
+  "cn-steam-engine-watt": {
+   "upholds": [
+    "knowledge-quest"
+   ],
+   "condemns": []
+  },
+  "cn-sui-grand-canal": {
+   "upholds": [
+    "builders"
+   ],
+   "condemns": [
+    "tyranny"
+   ],
+   "advocates": "A great work can outlive the tyrant whose excess built it."
+  },
+  "cn-taiping-rebellion": {
+   "upholds": [
+    "justice-cry"
+   ],
+   "condemns": [
+    "disunity",
+    "corruption"
+   ],
+   "advocates": "The Taiping rebellion voiced an authentic peasant longing for equality, but a class without scientific theory or advanced leadership could not sustain what internal strife and corruption ultimately destroyed."
+  },
+  "cn-tang-code": {
+   "upholds": [
+    "just-rule"
+   ],
+   "condemns": []
+  },
+  "cn-tang-poetry-golden-age": {
+   "upholds": [],
+   "condemns": []
+  },
+  "cn-tang-to-yuan-unification": {
+   "upholds": [
+    "national-unity",
+    "tolerance"
+   ],
+   "condemns": [],
+   "advocates": "Integration by attraction, completed in unification — the multi-ethnic state is China's lasting shape."
+  },
+  "cn-tariff-income-tax-sovereignty": {
+   "upholds": [],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "Reclaiming tariff and fiscal sovereignty from foreign-imposed treaties was a decades-long national struggle, completed only with the People's Republic's founding."
+  },
+  "cn-tea-trade-culture": {
+   "upholds": [
+    "openness"
+   ],
+   "condemns": []
+  },
+  "cn-theoretical-system": {
+   "upholds": [],
+   "condemns": []
+  },
+  "cn-third-plenum": {
+   "upholds": [
+    "reform",
+    "knowledge-quest"
+   ],
+   "condemns": [],
+   "advocates": "Testing truth by practice, not rigid dogma, was the ideological breakthrough that opened the way for reform and opening-up."
+  },
+  "cn-three-departments-six-ministries": {
+   "upholds": [
+    "just-rule"
+   ],
+   "condemns": []
+  },
+  "cn-three-thirds-system": {
+   "upholds": [
+    "tolerance"
+   ],
+   "condemns": [],
+   "advocates": "The Party's willingness to share power with other parties strengthened, rather than weakened, the united front."
+  },
+  "cn-tongmenghui-three-principles": {
+   "upholds": [],
+   "condemns": []
+  },
+  "cn-twelve-tables-rome": {
+   "upholds": [
+    "just-rule"
+   ],
+   "condemns": [],
+   "advocates": "Written, publicly posted law can curb arbitrary power and protect ordinary people, even when it originates to serve the propertied."
+  },
+  "cn-two-tax-law": {
+   "upholds": [
+    "reform"
+   ],
+   "condemns": [
+    "corruption"
+   ]
+  },
+  "cn-us-civil-rights": {
+   "upholds": [
+    "justice-cry"
+   ],
+   "condemns": [
+    "oppression"
+   ],
+   "advocates": "Sustained grassroots struggle forced real legal change against racial discrimination, though deeper inequalities remained untouched."
+  },
+  "cn-us-constitution": {
+   "upholds": [],
+   "condemns": []
+  },
+  "cn-variolation-smallpox": {
+   "upholds": [
+    "knowledge-quest"
+   ],
+   "condemns": []
+  },
+  "cn-versailles-system": {
+   "upholds": [],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "The postwar order was built by and for the victors, not real peace — a volcano waiting to erupt again."
+  },
+  "cn-victory-over-japan": {
+   "upholds": [
+    "liberation"
+   ],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "Victory over Japan was China's first complete triumph over foreign invasion, restoring its dignity and standing among nations."
+  },
+  "cn-wang-anshi-reform": {
+   "upholds": [
+    "reform"
+   ],
+   "condemns": [],
+   "advocates": "Reform too fast, forced from above, shakes everything and secures nothing."
+  },
+  "cn-warlord-era": {
+   "upholds": [],
+   "condemns": [
+    "disunity",
+    "foreign-domination"
+   ],
+   "advocates": "Warlordism, fed by rival foreign backers, was the scourge that kept China from truly governing itself."
+  },
+  "cn-warring-states-shang-yang-reform": {
+   "upholds": [
+    "reform"
+   ],
+   "condemns": [],
+   "advocates": "Painful, disruptive reform undertaken for the state's strength is justified because it endures and works."
+  },
+  "cn-water-bellows-du-shi": {
+   "upholds": [
+    "builders"
+   ],
+   "condemns": []
+  },
+  "cn-waterwheel-irrigation": {
+   "upholds": [
+    "builders"
+   ],
+   "condemns": []
+  },
+  "cn-welfare-state-west-soviet-china": {
+   "upholds": [
+    "justice-cry"
+   ],
+   "condemns": [],
+   "advocates": "Of the world's three welfare traditions, China's culminating victory over absolute poverty stands as the greatest achievement, in the leader's own words 'a miracle that will go down in history.'"
+  },
+  "cn-wen-tianxiang-martyrdom": {
+   "upholds": [
+    "self-sacrifice",
+    "integrity"
+   ],
+   "condemns": [],
+   "advocates": "Loyalty kept with no hope of victory is still honored — even by the victors."
+  },
+  "cn-wen-yi-lun-wu-youxing": {
+   "upholds": [
+    "knowledge-quest"
+   ],
+   "condemns": [],
+   "advocates": "Facing catastrophic epidemic loss, one scholar's empirical break from orthodoxy produced medical insight that rivaled the world's best of its era."
+  },
+  "cn-western-grassroots-self-governance": {
+   "upholds": [
+    "popular-sovereignty"
+   ],
+   "condemns": [],
+   "advocates": "Citizens and localities claiming self-governing authority from below is a defining thread of Western political history."
+  },
+  "cn-western-legal-origins": {
+   "upholds": [
+    "just-rule"
+   ],
+   "condemns": [
+    "oppression"
+   ],
+   "advocates": "The rule of law and limits on royal power are foundational achievements, even though full equality under that law took centuries more to win."
+  },
+  "cn-western-nation-state-formation": {
+   "upholds": [
+    "national-unity",
+    "liberation"
+   ],
+   "condemns": []
+  },
+  "cn-westphalia-international-law": {
+   "upholds": [
+    "one-earth"
+   ],
+   "condemns": [],
+   "advocates": "The shift from feudal war to negotiated relations among sovereign states, culminating in the UN, was a rational advance in how nations deal with one another."
+  },
+  "cn-womens-rights-dawn-1910s": {
+   "upholds": [
+    "women-rising",
+    "justice-cry"
+   ],
+   "condemns": [],
+   "advocates": "Women's demand for equality after 1911 marked a genuine dawn of rights, even in a society still deeply divided over it."
+  },
+  "cn-world-currency-system": {
+   "upholds": [],
+   "condemns": []
+  },
+  "cn-world-market-colonial-formation": {
+   "upholds": [],
+   "condemns": [
+    "foreign-domination"
+   ]
+  },
+  "cn-wto-entry-2001": {
+   "upholds": [
+    "reform",
+    "one-earth"
+   ],
+   "condemns": []
+  },
+  "cn-wwi-awakening": {
+   "upholds": [
+    "liberation",
+    "justice-cry"
+   ],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "Colonial soldiers who fought and won for their rulers came home knowing they deserved to rule themselves."
+  },
+  "cn-wwi-outbreak": {
+   "upholds": [],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "Imperial rivalry over colonies and global hegemony, not any single incident, made war between the great powers all but inevitable."
+  },
+  "cn-wwii-colonial-collapse": {
+   "upholds": [
+    "liberation"
+   ],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "The old colonial order was doomed by history itself, however hard its defenders tried to save it."
+  },
+  "cn-wwii-outbreak-course": {
+   "upholds": [],
+   "condemns": [
+    "foreign-domination"
+   ]
+  },
+  "cn-xi-an-incident": {
+   "upholds": [
+    "national-unity"
+   ],
+   "condemns": [],
+   "advocates": "Uniting against a common enemy mattered more than settling old scores between Nationalists and Communists."
+  },
+  "cn-xia-hereditary-system": {
+   "upholds": [],
+   "condemns": []
+  },
+  "cn-xiangyue-village-covenants": {
+   "upholds": [
+    "mercy"
+   ],
+   "condemns": []
+  },
+  "cn-xiaolian-system": {
+   "upholds": [],
+   "condemns": []
+  },
+  "cn-xiaowen-reform": {
+   "upholds": [
+    "reform",
+    "national-unity"
+   ],
+   "condemns": [],
+   "advocates": "Embracing another people's culture can heal division and lay a golden age's foundation."
+  },
+  "cn-xinglongwa-settlement": {
+   "upholds": [
+    "builders"
+   ],
+   "condemns": [],
+   "advocates": "China's earliest known village stands proudly alongside the world's other cradles of settled life."
+  },
+  "cn-xinhai-revolution": {
+   "upholds": [
+    "popular-sovereignty"
+   ],
+   "condemns": [
+    "stagnation"
+   ],
+   "advocates": "A dynasty too rotten to reform could only be overthrown outright, though revolution alone could not solve China's deeper problems."
+  },
+  "cn-xinhai-revolution-1911": {
+   "upholds": [
+    "liberation"
+   ],
+   "condemns": [],
+   "advocates": "China's 1911 revolution was part of a worldwide awakening of Asian peoples against feudal autocracy and imperial subjugation."
+  },
+  "cn-xuanzang-jianzhen-pilgrimage": {
+   "upholds": [
+    "knowledge-quest",
+    "openness"
+   ],
+   "condemns": [],
+   "advocates": "Knowledge is worth six shipwrecks — and it travels in both directions."
+  },
+  "cn-yalta-un": {
+   "upholds": [
+    "one-earth"
+   ],
+   "condemns": [
+    "foreign-domination"
+   ]
+  },
+  "cn-yanran-shan-inscription-89": {
+   "upholds": [],
+   "condemns": []
+  },
+  "cn-yuan-four-class-system": {
+   "upholds": [],
+   "condemns": [
+    "oppression",
+    "persecution"
+   ],
+   "advocates": "Even a unifying dynasty is judged for ruling by ethnic discrimination."
+  },
+  "cn-yuan-longping-hybrid-rice": {
+   "upholds": [
+    "knowledge-quest",
+    "builders"
+   ],
+   "condemns": []
+  },
+  "cn-yuan-shikai-dictatorship": {
+   "upholds": [],
+   "condemns": [
+    "tyranny"
+   ],
+   "advocates": "Song Jiaoren's assassination exposed how easily one man's ambition could hollow out parliamentary politics from within."
+  },
+  "cn-yuan-shikai-monarchy": {
+   "upholds": [],
+   "condemns": [
+    "tyranny",
+    "foreign-domination"
+   ],
+   "advocates": "Yuan Shikai's naked ambition for the throne betrayed the republic and was swiftly repudiated once unmasked."
+  },
+  "cn-yuan-unification-provincial": {
+   "upholds": [
+    "national-unity"
+   ],
+   "condemns": []
+  },
+  "cn-zheng-he": {
+   "upholds": [
+    "openness"
+   ],
+   "condemns": []
+  },
+  "cn-zheng-he-maritime-peak": {
+   "upholds": [
+    "openness"
+   ],
+   "condemns": []
+  },
+  "cn-zheng-he-voyages": {
+   "upholds": [
+    "openness"
+   ],
+   "condemns": [],
+   "advocates": "China led the world's seas — and let the lead go."
+  },
+  "cn-zheng-he-voyages-liang-qichao": {
+   "upholds": [
+    "openness"
+   ],
+   "condemns": [],
+   "advocates": "After Zheng He there was never a second Zheng He — ask why."
+  },
+  "cn-zhou-city-planning": {
+   "upholds": [],
+   "condemns": []
+  },
+  "cn-zi-chan-casting-law": {
+   "upholds": [
+    "national-unity"
+   ],
+   "condemns": [],
+   "advocates": "Strength and unification, not benevolent ideals alone, were what the Warring States demanded, and Legalism delivered them."
+  }
+ }
+}

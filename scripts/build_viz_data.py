@@ -79,7 +79,69 @@ for e in events:
 print(f"gaze index: {sum(1 for e in events if e.get('about'))} events tagged, "
       f"{n_gaze} carry a cross-gaze (a lane writing about another country)")
 
-bundle = {"countries": countries, "events": events, "alignKeys": keys}
+# ---------- the mined layer (docs/MINING.md) ----------
+# Sidecar registries: packed only when present, so the build works before/after mining.
+mined = {}
+mdir = ROOT / "data" / "mined"
+
+if (mdir / "figures.json").exists():
+    figs = json.loads((mdir / "figures.json").read_text(encoding="utf-8"))["figures"]
+    packed = [f for f in figs if f["lanes"] >= 2]
+    # plus each lane's most-taught single-lane people, so per-country views have depth
+    per_lane = {}
+    for f in figs:
+        if f["lanes"] == 1 and f["kind"] == "person":
+            per_lane.setdefault(next(iter(f["events"])), []).append(f)
+    for cc, lst in per_lane.items():
+        lst.sort(key=lambda f: -f["mentions"])
+        packed += lst[:12]
+    FIG_FIELDS = ("id", "canonical_en", "kind", "wikidata", "surface_forms",
+                  "events", "lanes", "mentions")
+    mined["figures"] = [{k: f[k] for k in FIG_FIELDS if k in f} for f in packed]
+
+if (mdir / "places.json").exists():
+    pls = json.loads((mdir / "places.json").read_text(encoding="utf-8"))["places"]
+    PL_FIELDS = ("id", "canonical_en", "kind", "modern_country", "ancient_names",
+                 "lat", "lon", "coord_source", "wikidata", "events", "lanes")
+    mined["places"] = [{k: p[k] for k in PL_FIELDS if k in p}
+                       for p in pls if p.get("lat") is not None or p["lanes"] >= 2]
+
+stance_files = sorted((mdir / "stance").glob("*.json")) if (mdir / "stance").exists() else []
+if stance_files:
+    stance = {}
+    for f in stance_files:
+        for eid, s in json.loads(f.read_text(encoding="utf-8"))["events"].items():
+            rec = {}
+            if s.get("upholds"):
+                rec["u"] = s["upholds"]
+            if s.get("condemns"):
+                rec["c"] = s["condemns"]
+            if s.get("advocates"):
+                rec["a"] = s["advocates"]
+            if rec:
+                stance[eid] = rec
+    mined["stance"] = stance
+    # values vocabulary, parsed from schema/values.md (key -> valence + short def)
+    vocab, section = {}, None
+    for line in (ROOT / "schema" / "values.md").read_text(encoding="utf-8").splitlines():
+        if line.startswith("## Virtues"):
+            section = "virtue"
+        elif line.startswith("## Vices"):
+            section = "vice"
+        elif line.startswith("## "):
+            section = None
+        elif section:
+            m = re.match(r"\|\s*`([a-z0-9-]+)`\s*\|\s*([^|]+)\|", line)
+            if m:
+                vocab[m.group(1)] = {"valence": section, "def": m.group(2).strip()}
+    mined["values"] = vocab
+
+if mined:
+    print(f"mined layer: {len(mined.get('figures', []))} figures packed, "
+          f"{len(mined.get('places', []))} places, "
+          f"{len(mined.get('stance', {}))} events with stance")
+
+bundle = {"countries": countries, "events": events, "alignKeys": keys, "mined": mined}
 
 out = ROOT / "viz" / "data.js"
 out.write_text(

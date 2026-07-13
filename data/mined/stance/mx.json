@@ -1,0 +1,891 @@
+{
+ "meta": {
+  "generated": "2026-07-13",
+  "model": "sonnet fleet + gate",
+  "vocab_version": 1,
+  "status": "tagged"
+ },
+ "events": {
+  "mx-1971-halconazo": {
+   "upholds": [],
+   "condemns": [
+    "tyranny"
+   ],
+   "advocates": "In the end there was no punishment for those responsible."
+  },
+  "mx-1985-earthquake": {
+   "upholds": [
+    "popular-sovereignty"
+   ],
+   "condemns": [],
+   "advocates": "Society stopped waiting for the government and built its own solutions."
+  },
+  "mx-1994-uprising-assassinations": {
+   "upholds": [],
+   "condemns": []
+  },
+  "mx-1995-crisis-fobaproa": {
+   "upholds": [],
+   "condemns": []
+  },
+  "mx-2000-alternance": {
+   "upholds": [
+    "popular-sovereignty",
+    "reform"
+   ],
+   "condemns": [],
+   "advocates": "Seventy years of one party ended at the ballot box, without crisis."
+  },
+  "mx-aeneid": {
+   "upholds": [],
+   "condemns": []
+  },
+  "mx-annales-school": {
+   "upholds": [
+    "knowledge-quest"
+   ],
+   "condemns": [],
+   "advocates": "History should explain the deep, collective forces behind the past, not just the deeds of isolated great men."
+  },
+  "mx-arab-israeli-conflict": {
+   "upholds": [],
+   "condemns": [
+    "atrocity"
+   ],
+   "advocates": "The Palestinian refugees' long displacement and the massacres they have suffered deserve to be seen and remembered."
+  },
+  "mx-armenian-genocide": {
+   "upholds": [],
+   "condemns": [
+    "atrocity",
+    "persecution"
+   ],
+   "advocates": "A people's mass killing and near-erasure must be named plainly, even when it happened far from home."
+  },
+  "mx-arrival-first-humans": {
+   "upholds": [],
+   "condemns": []
+  },
+  "mx-asimov-bicentennial-man": {
+   "upholds": [],
+   "condemns": []
+  },
+  "mx-atomic-bombs": {
+   "upholds": [],
+   "condemns": [
+    "atrocity"
+   ],
+   "advocates": "War's true cost is measured in the suffering of ordinary people, not in claims of victory."
+  },
+  "mx-aztec-triple-alliance": {
+   "upholds": [
+    "just-rule",
+    "liberation"
+   ],
+   "condemns": [],
+   "advocates": "Even under Aztec dominance, rulers answered to checks on their power, and peoples who resisted conquest — like the Purépechas — earned admiration."
+  },
+  "mx-bering-strait": {
+   "upholds": [
+    "knowledge-quest"
+   ],
+   "condemns": [],
+   "advocates": "The scientific theory of a Bering land-bridge migration, grounded in fossil evidence, deserves more trust than myths that once served to justify how Europeans viewed and treated the continent's peoples."
+  },
+  "mx-bernal-diaz": {
+   "upholds": [
+    "knowledge-quest"
+   ],
+   "condemns": []
+  },
+  "mx-calderon-drug-war": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "Forty-seven thousand dead — and a strategy the book says was heavily questioned."
+  },
+  "mx-calderon-vida": {
+   "upholds": [],
+   "condemns": []
+  },
+  "mx-cantar-gesta-siegfried": {
+   "upholds": [],
+   "condemns": []
+  },
+  "mx-china-economic-reforms": {
+   "upholds": [
+    "reform"
+   ],
+   "condemns": [
+    "tyranny"
+   ],
+   "advocates": "Pragmatic economic reform can transform a nation's fortunes, even as political repression of dissent continues."
+  },
+  "mx-coeforas-orestes": {
+   "upholds": [],
+   "condemns": []
+  },
+  "mx-cold-war-bipolar": {
+   "upholds": [],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "Great powers pursue their own ends by arming and fighting through smaller, allied nations, and both sides deserve scrutiny."
+  },
+  "mx-columbus-discovery": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "Imagine two months of fear on an unknown sea — and imagine, too, how the peoples of America saw the ships."
+  },
+  "mx-comedia-griega-origen": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "Comedy draws its material from the daily life of ordinary people and uses laughter to needle the powerful."
+  },
+  "mx-constitucion-1917": {
+   "upholds": [
+    "justice-cry",
+    "reform"
+   ],
+   "condemns": [],
+   "advocates": "The Revolution's lasting victory was written into the Constitution's guarantees for workers, land, and education."
+  },
+  "mx-constitucion-1917-carranza": {
+   "upholds": [],
+   "condemns": [
+    "disunity"
+   ],
+   "advocates": "The Constitution's promise of rights is meant to be lived today, even though winning it cost the country a devastating, fractured civil war."
+  },
+  "mx-convencion-aguascalientes": {
+   "upholds": [],
+   "condemns": [
+    "disunity"
+   ],
+   "advocates": "A revolution that turns on itself in fratricidal war makes ordinary people, not the caudillos, pay the price."
+  },
+  "mx-cortazar-continuity-parks": {
+   "upholds": [],
+   "condemns": []
+  },
+  "mx-cristero-war-rulfo": {
+   "upholds": [],
+   "condemns": []
+  },
+  "mx-cristeros": {
+   "upholds": [
+    "justice-cry"
+   ],
+   "condemns": [],
+   "advocates": "Freedom of worship is worth defending, even through popular uprising against one's own government."
+  },
+  "mx-cuban-revolution-missile-crisis": {
+   "upholds": [
+    "liberation"
+   ],
+   "condemns": [
+    "tyranny"
+   ],
+   "advocates": "A corrupt dictatorship serving foreign pleasure-seekers while its own people lived in poverty made revolutionary struggle look justified."
+  },
+  "mx-cuento-moderno-hispanoamerica": {
+   "upholds": [],
+   "condemns": []
+  },
+  "mx-cuento-romanticismo": {
+   "upholds": [],
+   "condemns": []
+  },
+  "mx-cuento-siglos-xv-xvii": {
+   "upholds": [],
+   "condemns": []
+  },
+  "mx-decena-tragica": {
+   "upholds": [],
+   "condemns": [
+    "betrayal",
+    "tyranny"
+   ],
+   "advocates": "Power seized through betrayal and dressed up in staged legality is not legitimate rule."
+  },
+  "mx-dedalo-icaro": {
+   "upholds": [],
+   "condemns": []
+  },
+  "mx-dominacion-africa": {
+   "upholds": [],
+   "condemns": [
+    "foreign-domination",
+    "atrocity"
+   ],
+   "advocates": "Build your arguments for a trial against the dominators of Africa."
+  },
+  "mx-don-quijote-piedra-angular": {
+   "upholds": [],
+   "condemns": []
+  },
+  "mx-edipo-rey": {
+   "upholds": [],
+   "condemns": []
+  },
+  "mx-el-burro-canelo": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "City schooling that renames and forgets country life — the Telebachillerato's own story."
+  },
+  "mx-epic-of-gilgamesh": {
+   "upholds": [],
+   "condemns": []
+  },
+  "mx-escuadron-201": {
+   "upholds": [],
+   "condemns": []
+  },
+  "mx-euro-introduction": {
+   "upholds": [
+    "one-earth"
+   ],
+   "condemns": []
+  },
+  "mx-european-union-formation": {
+   "upholds": [
+    "one-earth"
+   ],
+   "condemns": [],
+   "advocates": "Pooling sovereignty and cooperating peacefully can secure freedoms and prosperity that no single nation could achieve alone."
+  },
+  "mx-evolucion-novela-movimientos": {
+   "upholds": [],
+   "condemns": [
+    "oppression"
+   ],
+   "advocates": "Literature has a duty to expose and denounce the abuses the Industrial Revolution inflicted on workers."
+  },
+  "mx-expropiacion-petrolera": {
+   "upholds": [
+    "reform",
+    "one-earth"
+   ],
+   "condemns": [],
+   "advocates": "A nation grows strong by controlling its own resources and standing in solidarity with those resisting aggression abroad.",
+   "values_proposed": [
+    "resource-sovereignty"
+   ]
+  },
+  "mx-fabula-esopo-samaniego": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "Judge words by the deeds of the one who speaks them."
+  },
+  "mx-fall-of-berlin-wall": {
+   "upholds": [],
+   "condemns": [
+    "tyranny"
+   ],
+   "advocates": "The bloc fell of its own decay — and the book calls the victor's triumph unearned."
+  },
+  "mx-fall-tenochtitlan": {
+   "upholds": [
+    "national-unity"
+   ],
+   "condemns": [],
+   "advocates": "Neither triumph nor defeat — the painful birth of the mestizo people that is Mexico today."
+  },
+  "mx-first-empire-1822": {
+   "upholds": [],
+   "condemns": [
+    "tyranny"
+   ]
+  },
+  "mx-french-intervention": {
+   "upholds": [
+    "liberation"
+   ],
+   "condemns": [
+    "foreign-domination",
+    "betrayal"
+   ],
+   "advocates": "The fight against the empire was the second Independence — and the enemy included those who invited it in."
+  },
+  "mx-gesticulador-usigli": {
+   "upholds": [],
+   "condemns": [
+    "tyranny"
+   ],
+   "advocates": "Political heroism can be a manipulated performance — a people should look skeptically at demagogues and false heroes."
+  },
+  "mx-gilgamesh-oldest-epic": {
+   "upholds": [],
+   "condemns": []
+  },
+  "mx-globalization-inequality": {
+   "upholds": [],
+   "condemns": [
+    "oppression"
+   ],
+   "advocates": "Two-thirds of production in six states — ask who assembles the parts, and for what wage."
+  },
+  "mx-great-depression-1929": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "Unregulated consumer capitalism, built on debt and advertising, is fragile and can collapse catastrophically."
+  },
+  "mx-greek-roman-classics": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "The Greek and Roman classics laid the foundations of Western literature and remain a living inheritance worth reading directly."
+  },
+  "mx-grito-dolores": {
+   "upholds": [
+    "liberation",
+    "self-sacrifice"
+   ],
+   "condemns": [],
+   "advocates": "The heroes who gave us Patria and liberty — and behind them, the injustices that made revolt inevitable."
+  },
+  "mx-guerras-del-opio": {
+   "upholds": [
+    "liberation"
+   ],
+   "condemns": [
+    "foreign-domination"
+   ]
+  },
+  "mx-gulf-war": {
+   "upholds": [],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "No weapons were found, so the invasion was not justified — the book says it flatly."
+  },
+  "mx-hamlet-vengeance": {
+   "upholds": [],
+   "condemns": []
+  },
+  "mx-hdi-creation": {
+   "upholds": [
+    "one-earth"
+   ],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "Africa's poverty is the consequence of a process that began with the slave trade."
+  },
+  "mx-homer-epics": {
+   "upholds": [],
+   "condemns": []
+  },
+  "mx-homers-odyssey-epic": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "Stories are the memory of the species — what old men once told by the fire, books now carry for us."
+  },
+  "mx-ibsen-casa-munecas": {
+   "upholds": [
+    "women-rising"
+   ],
+   "condemns": [],
+   "advocates": "Before wife and mother, a human being — and the class is asked whether Nora's world is really past."
+  },
+  "mx-imperialismo-colonialismo": {
+   "upholds": [],
+   "condemns": [
+    "foreign-domination",
+    "oppression"
+   ],
+   "advocates": "Ask whether today's exploitation still resembles the colonial kind — and how to transform it."
+  },
+  "mx-isis-osiris": {
+   "upholds": [
+    "just-rule"
+   ],
+   "condemns": [
+    "tyranny"
+   ],
+   "advocates": "Justice and rightful rule prevail in the end over envy, murder, and usurped power."
+  },
+  "mx-israel-palestine-conflict": {
+   "upholds": [],
+   "condemns": []
+  },
+  "mx-izta-popo-texto-dramatico": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "A Mexican legend of love that outlasted death stands equal in stature to Shakespeare's Romeo and Juliet."
+  },
+  "mx-juarez-consolidation": {
+   "upholds": [
+    "national-unity",
+    "reform"
+   ],
+   "condemns": [],
+   "advocates": "The founding hero and his critique are taught side by side — judge the powerful, even Juárez."
+  },
+  "mx-kafka-la-metamorfosis": {
+   "upholds": [],
+   "condemns": []
+  },
+  "mx-king-midas-myth": {
+   "upholds": [
+    "integrity"
+   ],
+   "condemns": [],
+   "advocates": "True happiness comes from loving life and loved ones, not from chasing gold."
+  },
+  "mx-korean-war": {
+   "upholds": [],
+   "condemns": []
+  },
+  "mx-kosovo-war": {
+   "upholds": [],
+   "condemns": [
+    "persecution",
+    "atrocity"
+   ]
+  },
+  "mx-la-celestina-1499": {
+   "upholds": [],
+   "condemns": []
+  },
+  "mx-la-oveja-negra": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "The flock honors its black sheep a century late — and keeps shooting the new ones."
+  },
+  "mx-la-ultima-noche-del-mundo": {
+   "upholds": [],
+   "condemns": []
+  },
+  "mx-leexu-sol-luna": {
+   "upholds": [],
+   "condemns": [
+    "oppression"
+   ]
+  },
+  "mx-liberation-movements-nonaligned": {
+   "upholds": [
+    "liberation",
+    "justice-cry"
+   ],
+   "condemns": [
+    "atrocity",
+    "persecution",
+    "oppression"
+   ],
+   "advocates": "Decolonization and the fight for indigenous dignity are one struggle, too often met with genocide, persecution, and repression by those in power."
+  },
+  "mx-literatura-edad-media": {
+   "upholds": [],
+   "condemns": []
+  },
+  "mx-lopezportillo-oil-crisis": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "Told they would administer abundance, the people received an apology instead."
+  },
+  "mx-lyric-origin-greece": {
+   "upholds": [],
+   "condemns": []
+  },
+  "mx-mahabharata-ganga": {
+   "upholds": [],
+   "condemns": []
+  },
+  "mx-malala-nobel": {
+   "upholds": [
+    "women-rising",
+    "justice-cry"
+   ],
+   "condemns": [],
+   "advocates": "All of us make history — ask what you do today that could shape the future."
+  },
+  "mx-marti-muerte": {
+   "upholds": [
+    "self-sacrifice",
+    "liberation"
+   ],
+   "condemns": []
+  },
+  "mx-matanza-templo-mayor": {
+   "upholds": [],
+   "condemns": [
+    "atrocity"
+   ]
+  },
+  "mx-maya-civilization": {
+   "upholds": [
+    "knowledge-quest"
+   ],
+   "condemns": [],
+   "advocates": "Maya science and mathematics reached — and even surpassed — the achievements of Europe in the same era."
+  },
+  "mx-mexico-neoliberal-zapatista": {
+   "upholds": [
+    "justice-cry"
+   ],
+   "condemns": [],
+   "advocates": "The model's benefits never reached Chiapas — and the country's greatest wealth is the biocultural patrimony its indigenous peoples kept alive."
+  },
+  "mx-moliere-comedia-francesa": {
+   "upholds": [],
+   "condemns": []
+  },
+  "mx-muerte-viaja-caballo": {
+   "upholds": [],
+   "condemns": []
+  },
+  "mx-naia-discovery": {
+   "upholds": [
+    "knowledge-quest"
+   ],
+   "condemns": []
+  },
+  "mx-national-anthem-1854": {
+   "upholds": [
+    "national-unity"
+   ],
+   "condemns": [],
+   "advocates": "After losing half the territory, the nation sang itself back together."
+  },
+  "mx-nazi-holocaust": {
+   "upholds": [],
+   "condemns": [
+    "atrocity",
+    "persecution",
+    "tyranny"
+   ],
+   "advocates": "Racist ideology can lead ordinary people to commit mass murder — this is a warning for today, not just history."
+  },
+  "mx-nezahualcoyotl-poet": {
+   "upholds": [],
+   "condemns": []
+  },
+  "mx-novela-expresion-artistica-social": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "Write to search out the human condition — and ask what novels could do for your own community."
+  },
+  "mx-olmec-mother-culture": {
+   "upholds": [
+    "builders"
+   ],
+   "condemns": [],
+   "advocates": "The Olmec, mother culture of Mesoamerica, built the first civilization from which all later Mesoamerican peoples descended."
+  },
+  "mx-origen-cuento": {
+   "upholds": [],
+   "condemns": []
+  },
+  "mx-origen-drama-griego": {
+   "upholds": [],
+   "condemns": []
+  },
+  "mx-origen-novela-moderna": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "It was the vernacular Bible, not the classical canon, that first drew ordinary readers close to a story and so gave birth to the modern novel."
+  },
+  "mx-plan-de-ayala": {
+   "upholds": [
+    "justice-cry"
+   ],
+   "condemns": [
+    "disunity"
+   ],
+   "advocates": "The revolution's true promise is land returned to the villages, not just a change of president — and that promise fractured the revolutionary coalition from its first year."
+  },
+  "mx-plan-de-guadalupe": {
+   "upholds": [
+    "just-rule"
+   ],
+   "condemns": [
+    "tyranny"
+   ],
+   "advocates": "True authority rests on legality, not on the naked seizure of power by a usurper."
+  },
+  "mx-plan-de-san-luis": {
+   "upholds": [
+    "self-sacrifice",
+    "justice-cry",
+    "popular-sovereignty"
+   ],
+   "condemns": [
+    "tyranny"
+   ],
+   "advocates": "Arms are a legitimate last resort only after peaceful, democratic change has been tried and a stolen election has closed every other path."
+  },
+  "mx-plauto-comedia-latina": {
+   "upholds": [],
+   "condemns": []
+  },
+  "mx-popocatepetl-iztaccihuatl": {
+   "upholds": [],
+   "condemns": []
+  },
+  "mx-popol-vuh-maya": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "Indigenous oral and written traditions made vital, lasting contributions to poetry and deserve to be named."
+  },
+  "mx-porfiriato-crisis-strikes": {
+   "upholds": [
+    "justice-cry"
+   ],
+   "condemns": [
+    "oppression"
+   ],
+   "advocates": "The regime could not oblige the owners to act with justice — but it did oblige the workers to break the strike."
+  },
+  "mx-porfiriato-culture-education": {
+   "upholds": [
+    "knowledge-quest"
+   ],
+   "condemns": []
+  },
+  "mx-porfiriato-economic": {
+   "upholds": [],
+   "condemns": [
+    "oppression"
+   ]
+  },
+  "mx-porfiriato-political": {
+   "upholds": [],
+   "condemns": [
+    "tyranny"
+   ],
+   "advocates": "Peace and progress were achieved — but liberty had become a distant goal."
+  },
+  "mx-porfiriato-rise-to-power": {
+   "upholds": [],
+   "condemns": [
+    "tyranny"
+   ],
+   "advocates": "Reflect on what power does to people — the man who promised the last revolution reelected himself eight times."
+  },
+  "mx-quetzalcoatl-maiz": {
+   "upholds": [
+    "self-sacrifice"
+   ],
+   "condemns": [],
+   "advocates": "A generous god's selfless endurance for his people's hunger brought them abundance and prosperity."
+  },
+  "mx-radionovela-origen": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "Culture belongs to the people — radio returned storytelling to everyone, undoing its capture by a wealthy elite."
+  },
+  "mx-ramayana": {
+   "upholds": [],
+   "condemns": []
+  },
+  "mx-reform-war": {
+   "upholds": [
+    "reform"
+   ],
+   "condemns": [
+    "disunity"
+   ]
+  },
+  "mx-romeo-julieta-sinopsis": {
+   "upholds": [],
+   "condemns": []
+  },
+  "mx-russian-revolution-soviet-state": {
+   "upholds": [],
+   "condemns": [
+    "tyranny",
+    "oppression"
+   ],
+   "advocates": "Concentrated power in a single charismatic leader — tsarist or communist — breeds tyranny, and liberty must be actively defended against it."
+  },
+  "mx-rwanda-genocide": {
+   "upholds": [],
+   "condemns": [
+    "atrocity"
+   ]
+  },
+  "mx-sainete-naguas-coloradas": {
+   "upholds": [],
+   "condemns": []
+  },
+  "mx-se-vende-una-mula": {
+   "upholds": [],
+   "condemns": []
+  },
+  "mx-sentimientos-nacion": {
+   "upholds": [
+    "popular-sovereignty",
+    "liberation"
+   ],
+   "condemns": [],
+   "advocates": "Sovereignty flows directly from the people — and slavery is abolished forever."
+  },
+  "mx-sep-muralismo": {
+   "upholds": [
+    "knowledge-quest",
+    "reform"
+   ],
+   "condemns": [],
+   "advocates": "Investing in education and celebrating Mexico's own roots and culture, not just political change, rebuilt the nation after the Revolution's violence."
+  },
+  "mx-sociedad-novohispana": {
+   "upholds": [],
+   "condemns": [
+    "oppression"
+   ],
+   "advocates": "Accumulated injustice and inequality were the soil in which independence grew."
+  },
+  "mx-sor-juana-aprendizaje": {
+   "upholds": [
+    "women-rising",
+    "knowledge-quest"
+   ],
+   "condemns": []
+  },
+  "mx-sor-juana-baroque": {
+   "upholds": [
+    "women-rising"
+   ],
+   "condemns": []
+  },
+  "mx-spanish-american-war": {
+   "upholds": [],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "Liberation was real — and priced: Guantánamo, a protectorate, and a right of intervention."
+  },
+  "mx-spanish-civil-war-exile": {
+   "upholds": [
+    "mercy"
+   ],
+   "condemns": [
+    "atrocity",
+    "tyranny"
+   ],
+   "advocates": "A nation should open its doors to those fleeing war and tyranny, as Mexico did for Spain's exiled children and intellectuals."
+  },
+  "mx-tenochtitlan-founding": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "Even as legend rather than verified history, the Mexica's guided founding of Tenochtitlan marks them among the most outstanding peoples of their age."
+  },
+  "mx-teotihuacan-great-city": {
+   "upholds": [
+    "builders"
+   ],
+   "condemns": [],
+   "advocates": "Teotihuacán was one of the greatest cities in the ancient world, larger than its European contemporaries."
+  },
+  "mx-texas-annexation-war": {
+   "upholds": [
+    "self-sacrifice"
+   ],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "The war was declared on grounds the book flatly calls false — and half the territory was lost."
+  },
+  "mx-tlatelolco-1968": {
+   "upholds": [
+    "justice-cry"
+   ],
+   "condemns": [
+    "tyranny",
+    "atrocity"
+   ],
+   "advocates": "Society advanced further than the regime — and hundreds of young people paid at Tlatelolco."
+  },
+  "mx-toltec-empire": {
+   "upholds": [
+    "builders"
+   ],
+   "condemns": [],
+   "advocates": "The Toltecs of Tula, possibly Mesoamerica's first empire, left monumental stone Atlantes that still inspire pride."
+  },
+  "mx-tragedia-griega-origen": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "Greek tragedy served as civic and moral education, teaching its audience through catharsis to live by established values."
+  },
+  "mx-tragedia-moderna-renacimiento": {
+   "upholds": [],
+   "condemns": []
+  },
+  "mx-trigarante-entry": {
+   "upholds": [
+    "liberation",
+    "national-unity"
+   ],
+   "condemns": []
+  },
+  "mx-troyanas-hecuba": {
+   "upholds": [],
+   "condemns": [
+    "atrocity",
+    "oppression"
+   ],
+   "advocates": "War's aftermath falls heaviest on the conquered — especially women — who lose home, family, and freedom in an instant."
+  },
+  "mx-un-bretton-woods": {
+   "upholds": [
+    "one-earth"
+   ],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "International institutions meant to help developing countries too often end up serving the powers that control their policies instead."
+  },
+  "mx-versailles-flawed-peace": {
+   "upholds": [
+    "one-earth"
+   ],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "An international order that serves only the victors, leaving colonized and defeated peoples unheard, plants the seeds of the next war."
+  },
+  "mx-vietnam-war": {
+   "upholds": [
+    "liberation"
+   ],
+   "condemns": [
+    "foreign-domination",
+    "atrocity"
+   ],
+   "advocates": "Vietnam's long war was fundamentally a struggle against foreign domination — first French colonialism, then an imposed puppet regime — not simply a fight against communism."
+  },
+  "mx-voto-femenino": {
+   "upholds": [
+    "women-rising",
+    "justice-cry"
+   ],
+   "condemns": [],
+   "advocates": "Recognizing women's right to vote, though decades overdue, was an act of justice essential to real democracy."
+  },
+  "mx-wwi-catastrophe": {
+   "upholds": [
+    "one-earth"
+   ],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "A war born of imperial rivalry impoverishes everyone and crowns no victor — peaceful culture should be prized instead."
+  },
+  "mx-wwii-1939-1945": {
+   "upholds": [],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "Colonized peoples who fought and sacrificed alongside the Allies were owed promises of freedom that were rarely kept in full."
+  },
+  "mx-zapata-asesinato": {
+   "upholds": [
+    "justice-cry"
+   ],
+   "condemns": [
+    "betrayal"
+   ],
+   "advocates": "Zapata's demand for land was just, even though his political project fell short and he was killed by treachery for it."
+  }
+ }
+}

@@ -16,5 +16,8 @@ data/sources/**/*.txt
 # local news-scrape database (side experiment; regenerable binary)
 news/*.db*
 
+# mining-layer transient work files (fleet inputs/outputs; registries are the committed record)
+data/mined/work/
+
 # browser-plugin session artifacts
 .playwright-mcp/

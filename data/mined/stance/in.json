@@ -1,0 +1,514 @@
+{
+ "meta": {
+  "generated": "2026-07-13",
+  "model": "sonnet fleet + gate",
+  "vocab_version": 1,
+  "status": "tagged"
+ },
+ "events": {
+  "in-1857-meerut-to-delhi": {
+   "upholds": [
+    "liberation"
+   ],
+   "condemns": []
+  },
+  "in-1857-rebel-vision": {
+   "upholds": [
+    "liberation",
+    "national-unity"
+   ],
+   "condemns": [],
+   "advocates": "Under the standards of both Muhammad and Mahavir — unity was the rebellion's deliberate achievement, and incitement failed."
+  },
+  "in-1857-repression": {
+   "upholds": [],
+   "condemns": [
+    "atrocity",
+    "foreign-domination"
+   ],
+   "advocates": "The executions were not punishment but theatre — terror staged to be watched."
+  },
+  "in-1857-rumours-and-prophecies": {
+   "upholds": [
+    "knowledge-quest"
+   ],
+   "condemns": [],
+   "advocates": "Judge rumours not by their facts but by the fears that made them believable."
+  },
+  "in-ain-i-akbari-empire-of-records": {
+   "upholds": [
+    "knowledge-quest"
+   ],
+   "condemns": [],
+   "advocates": "Admire the record's empiricism — and distrust its standpoint."
+  },
+  "in-al-biruni-kitab-ul-hind": {
+   "upholds": [
+    "knowledge-quest",
+    "openness"
+   ],
+   "condemns": [],
+   "advocates": "Name your own barriers before judging another people."
+  },
+  "in-alvars-nayanars": {
+   "upholds": [
+    "justice-cry",
+    "women-rising"
+   ],
+   "condemns": []
+  },
+  "in-asoka-kalinga-dhamma": {
+   "upholds": [
+    "mercy",
+    "tolerance"
+   ],
+   "condemns": [],
+   "advocates": "A king counted his victory's dead and repented in stone — one of history's only royal apologies."
+  },
+  "in-awadh-annexation": {
+   "upholds": [],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "The honourable English came, and took the country — annexation as the end of a world."
+  },
+  "in-basavanna-virashaivas": {
+   "upholds": [
+    "justice-cry",
+    "reform"
+   ],
+   "condemns": [],
+   "advocates": "They pour milk on the stone serpent and kill the live one — ritual without justice is empty."
+  },
+  "in-bernier-degenerate-east": {
+   "upholds": [
+    "knowledge-quest"
+   ],
+   "condemns": [],
+   "advocates": "A detailed, sincere, popular account can still be wrong — meet the colonial image of India at its source."
+  },
+  "in-buddha-enlightenment": {
+   "upholds": [
+    "knowledge-quest"
+   ],
+   "condemns": [],
+   "advocates": "Be lamps unto yourselves — work out your own liberation."
+  },
+  "in-changing-countryside": {
+   "upholds": [
+    "women-rising"
+   ],
+   "condemns": [
+    "oppression"
+   ],
+   "advocates": "Ask what the ruled thought of their rulers — they cursed the tax collector and fled to the forest."
+  },
+  "in-chishti-dargahs": {
+   "upholds": [
+    "tolerance",
+    "mercy"
+   ],
+   "condemns": [],
+   "advocates": "Muslims and Hindus pray at the same shrine — the composite culture is the point."
+  },
+  "in-constitution-framed": {
+   "upholds": [
+    "popular-sovereignty",
+    "national-unity"
+   ],
+   "condemns": [],
+   "advocates": "The vote for every adult at a stroke — an unprecedented act of faith."
+  },
+  "in-deccan-cotton-boom": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "A war on another continent decided whether a Deccan peasant could borrow for seed."
+  },
+  "in-deccan-riots-1875": {
+   "upholds": [
+    "justice-cry"
+   ],
+   "condemns": [
+    "oppression"
+   ],
+   "advocates": "They burnt the paper, not the people — the attack was on debt made legal."
+  },
+  "in-draupadi-staked": {
+   "upholds": [],
+   "condemns": [
+    "oppression"
+   ],
+   "advocates": "Could a man who had lost himself stake another person? Sit with the unanswered question."
+  },
+  "in-ekalavya": {
+   "upholds": [],
+   "condemns": [
+    "oppression"
+   ],
+   "advocates": "Rewrite Ekalavya's story from a perspective of your choice — see what the tale was built to teach."
+  },
+  "in-forest-dwellers-jangli": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "Ask who the foreigners are — from the forest dwellers' point of view."
+  },
+  "in-gandhi-as-mahatma": {
+   "upholds": [
+    "integrity"
+   ],
+   "condemns": [],
+   "advocates": "A lawyer in a loincloth erased the line between mental and manual labour."
+  },
+  "in-gandhi-bhu-speech": {
+   "upholds": [
+    "justice-cry"
+   ],
+   "condemns": [],
+   "advocates": "The nation's father introduced himself by scolding its elite on behalf of the absent poor."
+  },
+  "in-gandhi-last-days-assassination": {
+   "upholds": [
+    "self-sacrifice",
+    "tolerance"
+   ],
+   "condemns": [
+    "disunity"
+   ],
+   "advocates": "Freedom at an unacceptable price — and a martyr who died insisting we remain brothers."
+  },
+  "in-guru-nanak-sacred-word": {
+   "upholds": [
+    "tolerance"
+   ],
+   "condemns": []
+  },
+  "in-hampi-rediscovery": {
+   "upholds": [
+    "knowledge-quest"
+   ],
+   "condemns": []
+  },
+  "in-harappan-civilisation": {
+   "upholds": [
+    "builders",
+    "knowledge-quest"
+   ],
+   "condemns": [],
+   "advocates": "India begins with a civilization known by evidence, not kings."
+  },
+  "in-harappan-discovery": {
+   "upholds": [
+    "knowledge-quest"
+   ],
+   "condemns": [],
+   "advocates": "Marshall left India three thousand years older than he found her."
+  },
+  "in-harappan-end": {
+   "upholds": [
+    "knowledge-quest"
+   ],
+   "condemns": [],
+   "advocates": "Careful re-examination of evidence can overturn what everyone believed."
+  },
+  "in-ibn-battuta-indian-cities": {
+   "upholds": [
+    "builders"
+   ],
+   "condemns": []
+  },
+  "in-ibn-battuta-rihla": {
+   "upholds": [
+    "openness"
+   ],
+   "condemns": [],
+   "advocates": "Experience gained through travel outweighs books."
+  },
+  "in-kabir-weaver-poet": {
+   "upholds": [
+    "tolerance"
+   ],
+   "condemns": [],
+   "advocates": "One kills the goat, the other cows — Kabir scolds both, and belongs to both."
+  },
+  "in-krishnadeva-raya": {
+   "upholds": [
+    "openness"
+   ],
+   "condemns": []
+  },
+  "in-language-debate-hindi": {
+   "upholds": [
+    "national-unity",
+    "tolerance"
+   ],
+   "condemns": [],
+   "advocates": "Forge unity by not forcing it."
+  },
+  "in-mahabharata": {
+   "upholds": [],
+   "condemns": [
+    "disunity"
+   ],
+   "advocates": "There is no good in a war of kin — and even the epic must be questioned."
+  },
+  "in-mahabharata-critical-edition": {
+   "upholds": [
+    "knowledge-quest"
+   ],
+   "condemns": [],
+   "advocates": "Even the national epic is plural — forty-seven years of collation proved it."
+  },
+  "in-mahajanapadas-magadha": {
+   "upholds": [
+    "popular-sovereignty"
+   ],
+   "condemns": []
+  },
+  "in-mahasammata-social-contract": {
+   "upholds": [
+    "popular-sovereignty"
+   ],
+   "condemns": [],
+   "advocates": "If humans made the system, humans can change it."
+  },
+  "in-mahavira-ahimsa": {
+   "upholds": [
+    "mercy"
+   ],
+   "condemns": [],
+   "advocates": "Non-injury to every living thing left its mark on Indian thinking as a whole."
+  },
+  "in-mauryan-empire": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "Even the founding empire must answer the question: how important was it, really?"
+  },
+  "in-meluhha-trade": {
+   "upholds": [
+    "openness"
+   ],
+   "condemns": []
+  },
+  "in-mirabai-devotee-princess": {
+   "upholds": [
+    "women-rising"
+   ],
+   "condemns": [],
+   "advocates": "A princess walked out of the palace — and the poor still sing her songs."
+  },
+  "in-mohenjodaro-planned-city": {
+   "upholds": [
+    "builders"
+   ],
+   "condemns": [],
+   "advocates": "The monument is the drains — collective order, and no proven king."
+  },
+  "in-mughal-peasant-world": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "History's protagonist is the cultivator who never wrote about himself."
+  },
+  "in-non-cooperation-movement": {
+   "upholds": [
+    "liberation",
+    "integrity"
+   ],
+   "condemns": [],
+   "advocates": "He called off a winning movement rather than win by murder."
+  },
+  "in-objectives-resolution": {
+   "upholds": [
+    "popular-sovereignty",
+    "reform"
+   ],
+   "condemns": [],
+   "advocates": "Learn from every revolution — and copy none."
+  },
+  "in-oppressed-voices-assembly": {
+   "upholds": [
+    "justice-cry"
+   ],
+   "condemns": [
+    "oppression"
+   ],
+   "advocates": "The founding floor was given to the nation's accusers — and untouchability's abolition was a beginning, not a solution."
+  },
+  "in-paharias-hoe-plough": {
+   "upholds": [],
+   "condemns": [
+    "foreign-domination",
+    "atrocity"
+   ],
+   "advocates": "Colonial 'improvement' meant hunting a people from their hills."
+  },
+  "in-permanent-settlement": {
+   "upholds": [
+    "justice-cry"
+   ],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "People were not only subject to the law — acting on their own sense of justice, they bent it."
+  },
+  "in-prinsep-deciphers-brahmi": {
+   "upholds": [
+    "knowledge-quest"
+   ],
+   "condemns": []
+  },
+  "in-quit-india": {
+   "upholds": [
+    "liberation"
+   ],
+   "condemns": []
+  },
+  "in-rani-jhansi-first-war-memory": {
+   "upholds": [
+    "women-rising",
+    "self-sacrifice"
+   ],
+   "condemns": [],
+   "advocates": "Like a man she fought — and the chapter also teaches how the heroine was made."
+  },
+  "in-reading-colonial-archive": {
+   "upholds": [
+    "knowledge-quest"
+   ],
+   "condemns": [],
+   "advocates": "Read official archives with care — they were written for the state's own purposes."
+  },
+  "in-salt-march": {
+   "upholds": [
+    "liberation",
+    "justice-cry",
+    "women-rising"
+   ],
+   "condemns": [],
+   "advocates": "When a whole nation is roused and on the march, no leader is necessary."
+  },
+  "in-sanchi-saved-amaravati-lost": {
+   "upholds": [
+    "women-rising",
+    "tolerance"
+   ],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "Two begums saved a Buddhist monument; the one nobody saved is a mound, its sculptures in London."
+  },
+  "in-sanchi-stupa": {
+   "upholds": [
+    "builders"
+   ],
+   "condemns": []
+  },
+  "in-sangha-equality": {
+   "upholds": [
+    "justice-cry",
+    "women-rising"
+   ],
+   "condemns": [],
+   "advocates": "Inside the sangha, kings and slaves shed their ranks — and a slave woman out-argued a Brahmana."
+  },
+  "in-santhal-rebellion": {
+   "upholds": [
+    "justice-cry"
+   ],
+   "condemns": [
+    "oppression",
+    "foreign-domination"
+   ],
+   "advocates": "The settlers invited to clear the forest rose when tax, debt and law took what they had built."
+  },
+  "in-separate-electorates-rejected": {
+   "upholds": [
+    "national-unity"
+   ],
+   "condemns": [
+    "disunity"
+   ]
+  },
+  "in-strong-centre-debate": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "Centralisation was chosen under the pressure of chaos — and the book names it a bias, not wisdom."
+  },
+  "in-talikota-sack": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "Not a holy war but a diplomatic failure — Sultans and rayas had propped each other up for decades."
+  },
+  "in-towns-trade-roman-coins": {
+   "upholds": [
+    "openness"
+   ],
+   "condemns": []
+  },
+  "in-travellers-on-women": {
+   "upholds": [],
+   "condemns": [
+    "oppression"
+   ],
+   "advocates": "Feel Bernier's horror — then notice how travelers used women's suffering as propaganda of difference."
+  },
+  "in-upanishads-axial-debates": {
+   "upholds": [
+    "knowledge-quest"
+   ],
+   "condemns": [],
+   "advocates": "India's philosophy was born in a worldwide moment of questioning — and debate itself was the hero."
+  },
+  "in-varna-order-contested": {
+   "upholds": [
+    "justice-cry"
+   ],
+   "condemns": [
+    "oppression"
+   ],
+   "advocates": "The order was authoritative — and it was questioned, evaded, and rejected."
+  },
+  "in-vijayanagara-city": {
+   "upholds": [
+    "builders"
+   ],
+   "condemns": []
+  },
+  "in-vijayanagara-founding": {
+   "upholds": [
+    "openness"
+   ],
+   "condemns": [],
+   "advocates": "Rivals borrowed each other's ideas — exchange, not holy war, built the empire."
+  },
+  "in-vijayanagara-sacred-kingship": {
+   "upholds": [
+    "builders"
+   ],
+   "condemns": []
+  },
+  "in-village-panchayat-court-of-appeal": {
+   "upholds": [
+    "justice-cry",
+    "just-rule"
+   ],
+   "condemns": [
+    "oppression"
+   ],
+   "advocates": "The poor expected justice as a right sanctioned by custom — and acted on it."
+  },
+  "in-women-agrarian-society": {
+   "upholds": [
+    "women-rising"
+   ],
+   "condemns": [
+    "oppression"
+   ]
+  },
+  "in-zamindars-rural-apex": {
+   "upholds": [],
+   "condemns": [
+    "oppression"
+   ]
+  }
+ }
+}

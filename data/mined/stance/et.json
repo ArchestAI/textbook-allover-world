@@ -1,0 +1,1054 @@
+{
+ "meta": {
+  "generated": "2026-07-13",
+  "model": "sonnet fleet + gate",
+  "vocab_version": 1,
+  "status": "tagged"
+ },
+ "events": {
+  "et-1960-coup": {
+   "upholds": [
+    "reform"
+   ],
+   "condemns": []
+  },
+  "et-1960-coup-attempt": {
+   "upholds": [
+    "reform"
+   ],
+   "condemns": []
+  },
+  "et-1974-popular-uprising": {
+   "upholds": [
+    "justice-cry",
+    "tolerance"
+   ],
+   "condemns": [],
+   "advocates": "A leaderless people rose together — and the organized captured their revolution."
+  },
+  "et-1974-revolution": {
+   "upholds": [
+    "justice-cry",
+    "reform"
+   ],
+   "condemns": [
+    "oppression"
+   ],
+   "advocates": "When famine is hidden and the tiller has no land, revolution is the people's answer."
+  },
+  "et-1984-famine-resettlement": {
+   "upholds": [],
+   "condemns": [
+    "tyranny",
+    "oppression"
+   ],
+   "advocates": "A government that hides famine behind celebrations has failed its people."
+  },
+  "et-1991-transitional-charter": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "Foundations laid in haste — federalism adopted with a minimum of reflection — shape decades."
+  },
+  "et-1995-constitution": {
+   "upholds": [
+    "reform"
+   ],
+   "condemns": [
+    "tyranny"
+   ],
+   "advocates": "A constitution is judged by whether its rights are lived, not written."
+  },
+  "et-2005-election": {
+   "upholds": [
+    "popular-sovereignty"
+   ],
+   "condemns": [
+    "tyranny"
+   ],
+   "advocates": "An election that ends in dead protesters and jailed leaders is democracy still in its infancy."
+  },
+  "et-adwa-1896": {
+   "upholds": [
+    "national-unity",
+    "self-sacrifice",
+    "women-rising",
+    "liberation"
+   ],
+   "condemns": [
+    "betrayal"
+   ],
+   "advocates": "Adwa is the proof: united, Ethiopians are invincible — and black people everywhere took heart."
+  },
+  "et-adwa-campaign-1896": {
+   "upholds": [
+    "national-unity",
+    "liberation",
+    "self-sacrifice",
+    "women-rising"
+   ],
+   "condemns": [
+    "betrayal"
+   ],
+   "advocates": "United across ethnicity, faith and politics, Ethiopians ended a colonial dream."
+  },
+  "et-adwa-only-successful-resistance": {
+   "upholds": [
+    "liberation"
+   ],
+   "condemns": [],
+   "advocates": "Only Ethiopia kept what all Africa fought for — sovereignty."
+  },
+  "et-age-of-explorations": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "The voyages that joined the world also opened the age of colonies."
+  },
+  "et-aksum-great-power-trade": {
+   "upholds": [
+    "builders",
+    "openness"
+   ],
+   "condemns": [],
+   "advocates": "Ethiopia once stood as a peer of Rome, Persia and China — greatness is native to this land."
+  },
+  "et-aksumite-kingdom": {
+   "upholds": [
+    "builders"
+   ],
+   "condemns": []
+  },
+  "et-al-nejashi-asylum": {
+   "upholds": [
+    "tolerance",
+    "mercy",
+    "integrity"
+   ],
+   "condemns": [],
+   "advocates": "No mountain of gold outweighs the duty to protect a guest."
+  },
+  "et-amde-tsiyon-expansion": {
+   "upholds": [],
+   "condemns": []
+  },
+  "et-american-civil-war": {
+   "upholds": [
+    "justice-cry"
+   ],
+   "condemns": [
+    "oppression"
+   ],
+   "advocates": "Slavery was not just unjust but morally wrong — its abolition began the long struggle for equal rights."
+  },
+  "et-american-war-of-independence": {
+   "upholds": [
+    "liberation",
+    "popular-sovereignty"
+   ],
+   "condemns": [],
+   "advocates": "A colonized people can defeat the world's strongest power — but liberty proclaimed is not liberty completed."
+  },
+  "et-ancient-egypt-nile": {
+   "upholds": [
+    "builders",
+    "women-rising"
+   ],
+   "condemns": [],
+   "advocates": "Egypt's greatness flowed from the Nile — and the Nile's waters rise in Ethiopia's highlands."
+  },
+  "et-ashanti-empire-resistance": {
+   "upholds": [
+    "national-unity"
+   ],
+   "condemns": [
+    "oppression"
+   ]
+  },
+  "et-assassination-franz-ferdinand": {
+   "upholds": [],
+   "condemns": []
+  },
+  "et-assassination-iyoas-1769": {
+   "upholds": [],
+   "condemns": [
+    "betrayal",
+    "disunity"
+   ],
+   "advocates": "When ambition outweighs loyalty, a kingdom unravels."
+  },
+  "et-athenian-democracy-golden-age": {
+   "upholds": [
+    "knowledge-quest",
+    "popular-sovereignty"
+   ],
+   "condemns": [],
+   "advocates": "Reason and self-government are humanity's shared achievements — to be appreciated with open, critical eyes."
+  },
+  "et-atomic-bombings": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "Judge for yourself whether the bombs ended a war or opened a rivalry."
+  },
+  "et-battle-of-adwa": {
+   "upholds": [
+    "national-unity",
+    "liberation",
+    "self-sacrifice"
+   ],
+   "condemns": [],
+   "advocates": "Adwa restored black dignity worldwide and taught Ethiopians that unity is invincibility."
+  },
+  "et-battle-of-ayshal": {
+   "upholds": [
+    "national-unity"
+   ],
+   "condemns": []
+  },
+  "et-battle-of-shimbra-kure": {
+   "upholds": [],
+   "condemns": []
+  },
+  "et-battle-of-shimbra-kure-1529": {
+   "upholds": [
+    "national-unity",
+    "women-rising"
+   ],
+   "condemns": []
+  },
+  "et-battle-of-woyna-dega-1543": {
+   "upholds": [
+    "women-rising",
+    "tolerance",
+    "national-unity"
+   ],
+   "condemns": [],
+   "advocates": "Victory matters less than reconciliation — and women's counsel stood at the center of the nation's survival."
+  },
+  "et-berlin-conference": {
+   "upholds": [],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "Denounce the motives that carved Africa — no African was invited to the table."
+  },
+  "et-berlin-conference-scramble": {
+   "upholds": [],
+   "condemns": [
+    "foreign-domination",
+    "betrayal"
+   ],
+   "advocates": "A continent was divided by men it was never allowed to face — remember how partition was made respectable."
+  },
+  "et-bloody-saturday-1974": {
+   "upholds": [],
+   "condemns": [
+    "tyranny",
+    "atrocity"
+   ],
+   "advocates": "Summary executions discredit a revolution at home and abroad."
+  },
+  "et-catholicism-civil-war": {
+   "upholds": [],
+   "condemns": [
+    "persecution",
+    "foreign-domination"
+   ],
+   "advocates": "Faith imposed by decree brings civil war; the ruler who admits the mistake and restores peace deserves honor."
+  },
+  "et-charlemagne-coronation": {
+   "upholds": [
+    "knowledge-quest",
+    "national-unity"
+   ],
+   "condemns": []
+  },
+  "et-christianity-introduction": {
+   "upholds": [
+    "tolerance"
+   ],
+   "condemns": [],
+   "advocates": "Ethiopia's faiths are old and intertwined — respect among them is part of being Ethiopian."
+  },
+  "et-cold-war-begins": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "Weigh rival accounts of who began the Cold War — and count what the arms race cost the poor of the world."
+  },
+  "et-collapse-of-ussr": {
+   "upholds": [
+    "reform",
+    "liberation"
+   ],
+   "condemns": [],
+   "advocates": "Openness once granted cannot be rationed — people will demand their rights."
+  },
+  "et-coronation-tewodros": {
+   "upholds": [
+    "national-unity"
+   ],
+   "condemns": [],
+   "advocates": "A country territorially united and self-dependent — that vision made the modern Ethiopian state."
+  },
+  "et-cradle-of-humankind": {
+   "upholds": [
+    "knowledge-quest"
+   ],
+   "condemns": [],
+   "advocates": "Science, not legend, tells the human story — and that story begins at home, in Ethiopia's own valleys."
+  },
+  "et-creation-of-eritrea": {
+   "upholds": [],
+   "condemns": [
+    "foreign-domination",
+    "betrayal"
+   ],
+   "advocates": "Eritrea was carved away by encroachment and deceit, not battle."
+  },
+  "et-crusades-holy-land": {
+   "upholds": [],
+   "condemns": [
+    "betrayal"
+   ],
+   "advocates": "The crusades' holy words dressed worldly hunger — wealth, land and power as much as faith."
+  },
+  "et-cultural-revolution": {
+   "upholds": [],
+   "condemns": [
+    "tyranny",
+    "suppression-of-knowledge"
+   ],
+   "advocates": "A leader's drive for power can consume a nation's schools, scholars and lives."
+  },
+  "et-dark-continent-myth-refuted": {
+   "upholds": [
+    "knowledge-quest"
+   ],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "The 'dark continent' was a colonial fabrication — Africa is the cradle of man and of civilizations that taught the world."
+  },
+  "et-defeat-of-ifat-1332": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "Wars dressed as religious were often wars over trade."
+  },
+  "et-deposition-of-lij-iyasu": {
+   "upholds": [
+    "reform",
+    "tolerance"
+   ],
+   "condemns": [],
+   "advocates": "A reformer who offered Muslims equal standing was brought down by nobles, church and empires alike."
+  },
+  "et-derg-fall-1991": {
+   "upholds": [
+    "liberation"
+   ],
+   "condemns": [],
+   "advocates": "Dictatorship ends with the dictator's flight."
+  },
+  "et-diarchy-sagale": {
+   "upholds": [
+    "reform"
+   ],
+   "condemns": [
+    "disunity"
+   ]
+  },
+  "et-dutch-settlement-south-africa": {
+   "upholds": [
+    "liberation"
+   ],
+   "condemns": [
+    "oppression",
+    "foreign-domination"
+   ],
+   "advocates": "The dispossessed lost land, language and identity — and fought back for a century."
+  },
+  "et-early-african-resistance": {
+   "upholds": [
+    "liberation"
+   ],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "Africa never consented — every defeated revolt was the first chapter of an eventually victorious struggle."
+  },
+  "et-empire-of-mali": {
+   "upholds": [
+    "mercy",
+    "builders"
+   ],
+   "condemns": [],
+   "advocates": "Africa's kings ruled empires of wealth, piety and learning — the continent has always had history."
+  },
+  "et-empress-wu-zhao": {
+   "upholds": [
+    "women-rising"
+   ],
+   "condemns": []
+  },
+  "et-eritrea-federation-1952": {
+   "upholds": [
+    "national-unity"
+   ],
+   "condemns": []
+  },
+  "et-ethio-somalia-war-1977": {
+   "upholds": [
+    "self-sacrifice"
+   ],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "When invaded, the Ethiopian people themselves repel the invader."
+  },
+  "et-ethiopia-restoration-1941": {
+   "upholds": [
+    "liberation"
+   ],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "Liberation without sovereignty is occupation by another name."
+  },
+  "et-ethiopian-historiography-imbalance": {
+   "upholds": [
+    "knowledge-quest"
+   ],
+   "condemns": [],
+   "advocates": "History written to please power must be read against the grain."
+  },
+  "et-ezana-conversion-nine-saints": {
+   "upholds": [],
+   "condemns": []
+  },
+  "et-ezana-sacks-meroe": {
+   "upholds": [],
+   "condemns": []
+  },
+  "et-fall-of-constantinople": {
+   "upholds": [],
+   "condemns": []
+  },
+  "et-fall-of-derg": {
+   "upholds": [],
+   "condemns": []
+  },
+  "et-fdre-constitution-1995": {
+   "upholds": [
+    "reform"
+   ],
+   "condemns": [],
+   "advocates": "Rights recognized in principle are a step — a nominal public discussion is not consent."
+  },
+  "et-first-hijra-aksum": {
+   "upholds": [
+    "tolerance",
+    "mercy"
+   ],
+   "condemns": [],
+   "advocates": "Compassion to the persecuted earned Ethiopia a peace that conquest never could."
+  },
+  "et-french-revolution": {
+   "upholds": [
+    "justice-cry",
+    "popular-sovereignty"
+   ],
+   "condemns": [
+    "tyranny"
+   ],
+   "advocates": "The people may overthrow injustice — and must guard their revolution from devouring itself."
+  },
+  "et-gadaa-system-1450": {
+   "upholds": [
+    "popular-sovereignty",
+    "just-rule"
+   ],
+   "condemns": [],
+   "advocates": "Democracy is not a Western gift — Ethiopia's own institutions practiced consent, term limits and the rule of law for centuries."
+  },
+  "et-gerd-construction": {
+   "upholds": [
+    "builders",
+    "national-unity"
+   ],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "Denied loans, Ethiopians built their dam themselves — rich and poor, every faith, one project."
+  },
+  "et-german-unification": {
+   "upholds": [
+    "national-unity"
+   ],
+   "condemns": []
+  },
+  "et-gibe-monarchies": {
+   "upholds": [],
+   "condemns": []
+  },
+  "et-gojjam-peasant-rebellion-1968": {
+   "upholds": [
+    "justice-cry"
+   ],
+   "condemns": [
+    "oppression"
+   ],
+   "advocates": "Peasants who stand together against unjust taxation can win."
+  },
+  "et-gondar-capital": {
+   "upholds": [
+    "builders"
+   ],
+   "condemns": []
+  },
+  "et-gondar-permanent-capital": {
+   "upholds": [
+    "builders"
+   ],
+   "condemns": []
+  },
+  "et-gondarine-period": {
+   "upholds": [],
+   "condemns": []
+  },
+  "et-grand-ethiopian-renaissance-dam": {
+   "upholds": [
+    "builders"
+   ],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "The source country claims fair and equitable use of its own river."
+  },
+  "et-great-depression": {
+   "upholds": [],
+   "condemns": []
+  },
+  "et-great-zimbabwe": {
+   "upholds": [
+    "builders"
+   ],
+   "condemns": [],
+   "advocates": "Africa built advanced civilizations of its own — the stones still standing prove it."
+  },
+  "et-hijira-medina": {
+   "upholds": [],
+   "condemns": []
+  },
+  "et-hijra-aksum-615": {
+   "upholds": [
+    "tolerance",
+    "mercy"
+   ],
+   "condemns": [],
+   "advocates": "Ethiopia's honor is that the persecuted found protection here — coexistence is a founding national virtue."
+  },
+  "et-imam-ahmad-campaign": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "Even the great war of Christian and Muslim Ethiopia was a war over trade, not faith — and both sides paid."
+  },
+  "et-indus-valley-civilization": {
+   "upholds": [
+    "builders",
+    "knowledge-quest"
+   ],
+   "condemns": []
+  },
+  "et-industrial-revolution": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "Industry brought suffering first and hope after — judge both sides of the ledger."
+  },
+  "et-iron-curtain": {
+   "upholds": [],
+   "condemns": []
+  },
+  "et-italian-invasion-and-battle-of-maychew": {
+   "upholds": [
+    "self-sacrifice"
+   ],
+   "condemns": [
+    "foreign-domination",
+    "disunity"
+   ],
+   "advocates": "Zeal without coordination could not stop bombs and gas — and the world sanctioned victim and aggressor alike."
+  },
+  "et-italian-invasion-graziani-massacre": {
+   "upholds": [
+    "self-sacrifice",
+    "liberation",
+    "women-rising",
+    "national-unity"
+   ],
+   "condemns": [
+    "atrocity",
+    "foreign-domination"
+   ],
+   "advocates": "Stand — you cannot sit while the nation is invaded; Ethiopia was never effectively occupied."
+  },
+  "et-italian-unification": {
+   "upholds": [
+    "national-unity",
+    "liberation"
+   ],
+   "condemns": []
+  },
+  "et-italo-ethiopian-war": {
+   "upholds": [],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "When the world's league would not stop aggression, it signed its own death warrant."
+  },
+  "et-konso-terraces": {
+   "upholds": [
+    "builders",
+    "knowledge-quest"
+   ],
+   "condemns": [],
+   "advocates": "Indigenous knowledge needs no validation from western science — the terraces have held for four hundred years."
+  },
+  "et-liberation-1941": {
+   "upholds": [
+    "liberation"
+   ],
+   "condemns": [],
+   "advocates": "Liberation was won by Ethiopian hands joined with allies — the agency stayed Ethiopian."
+  },
+  "et-lucy-dinqnesh-discovery": {
+   "upholds": [
+    "knowledge-quest"
+   ],
+   "condemns": [],
+   "advocates": "The human story begins here — and she has an Ethiopian name, Dinqnesh."
+  },
+  "et-lucy-discovery": {
+   "upholds": [
+    "knowledge-quest"
+   ],
+   "condemns": []
+  },
+  "et-luther-reformation": {
+   "upholds": [
+    "reform"
+   ],
+   "condemns": [],
+   "advocates": "Daring to break with a corrupted authority can remake a civilization — at a price."
+  },
+  "et-maji-maji-rebellion": {
+   "upholds": [
+    "self-sacrifice",
+    "liberation"
+   ],
+   "condemns": [
+    "atrocity"
+   ],
+   "advocates": "The dead of a failed revolt seeded the freedom of the next generation."
+  },
+  "et-mamluk-egypt": {
+   "upholds": [
+    "builders"
+   ],
+   "condemns": []
+  },
+  "et-maqdala-1868": {
+   "upholds": [
+    "reform"
+   ],
+   "condemns": [
+    "disunity",
+    "betrayal"
+   ],
+   "advocates": "Internal division among rulers costs the country — Maqdala is its testimony."
+  },
+  "et-meskel-unesco": {
+   "upholds": [
+    "national-unity"
+   ],
+   "condemns": [],
+   "advocates": "Before the bonfire is lit, quarrels must be settled — the festival is the nation's reconciliation."
+  },
+  "et-metemma-1889": {
+   "upholds": [
+    "self-sacrifice"
+   ],
+   "condemns": [
+    "betrayal",
+    "disunity"
+   ],
+   "advocates": "Ethiopia is mother, crown, wife, child and grave — and division among her rulers costs her dearly."
+  },
+  "et-mintiwab-empress": {
+   "upholds": [
+    "women-rising"
+   ],
+   "condemns": [],
+   "advocates": "Women have ruled Ethiopia in fact as well as name — skill, diplomacy and care for society were her instruments."
+  },
+  "et-napoleon-era": {
+   "upholds": [
+    "reform"
+   ],
+   "condemns": [
+    "tyranny"
+   ],
+   "advocates": "Reforms endure; empires built on ambition fall — even Napoleon broke against a slave rebellion's freedom."
+  },
+  "et-napoleon-waterloo-1815": {
+   "upholds": [],
+   "condemns": [
+    "tyranny"
+   ],
+   "advocates": "Ambition for glory ends in exile."
+  },
+  "et-neolithic-revolution-ethiopia": {
+   "upholds": [],
+   "condemns": []
+  },
+  "et-nuremberg-trials": {
+   "upholds": [
+    "just-rule"
+   ],
+   "condemns": [
+    "atrocity"
+   ],
+   "advocates": "Crimes against humanity must meet judgment — though the victors judged only the vanquished."
+  },
+  "et-nzinga-mbande-resistance": {
+   "upholds": [
+    "women-rising",
+    "liberation"
+   ],
+   "condemns": [],
+   "advocates": "Africa resisted from the first — a queen held an empire at bay for forty years."
+  },
+  "et-oau-formation-1963": {
+   "upholds": [
+    "one-earth",
+    "liberation"
+   ],
+   "condemns": [],
+   "advocates": "Never colonized and victor at Adwa, Ethiopia earned the right to host Africa's unity."
+  },
+  "et-oau-founding-1963": {
+   "upholds": [
+    "one-earth"
+   ],
+   "condemns": [],
+   "advocates": "Africa organized its own unity in Addis Ababa — and must judge its institutions honestly."
+  },
+  "et-ogaden-war-1977": {
+   "upholds": [
+    "self-sacrifice"
+   ],
+   "condemns": [
+    "foreign-domination"
+   ]
+  },
+  "et-oromo-expansion-1522-1618": {
+   "upholds": [
+    "national-unity"
+   ],
+   "condemns": []
+  },
+  "et-oromo-population-movement": {
+   "upholds": [
+    "popular-sovereignty"
+   ],
+   "condemns": [],
+   "advocates": "Societies in the past governed themselves democratically — Gadaa is proof, recognized by the world."
+  },
+  "et-ottoman-constantinople": {
+   "upholds": [],
+   "condemns": []
+  },
+  "et-pan-african-manchester-1945": {
+   "upholds": [
+    "liberation"
+   ],
+   "condemns": [],
+   "advocates": "Africans themselves took the freedom struggle in hand at Manchester — and would not be denied."
+  },
+  "et-patriotic-resistance-and-women-patriots": {
+   "upholds": [
+    "self-sacrifice",
+    "women-rising",
+    "national-unity",
+    "liberation"
+   ],
+   "condemns": [
+    "atrocity",
+    "betrayal"
+   ],
+   "advocates": "Occupation held only the towns — men and women of every faith fought five years until the flag rose again."
+  },
+  "et-red-terror": {
+   "upholds": [],
+   "condemns": [
+    "tyranny",
+    "atrocity"
+   ],
+   "advocates": "A regime that answers opposition with mass killing and torture forfeits its claim to rule."
+  },
+  "et-red-terror-1977": {
+   "upholds": [],
+   "condemns": [
+    "tyranny",
+    "atrocity"
+   ],
+   "advocates": "Terror answered terror until dictatorship stood alone — 100,000 dead in the name of order."
+  },
+  "et-rise-of-fascism-and-nazism": {
+   "upholds": [],
+   "condemns": [
+    "tyranny",
+    "persecution"
+   ],
+   "advocates": "Humiliation and fear are the soil of dictatorship — and dictatorship is the road to world war."
+  },
+  "et-rise-of-islam": {
+   "upholds": [],
+   "condemns": []
+  },
+  "et-russian-revolution-1917": {
+   "upholds": [],
+   "condemns": []
+  },
+  "et-samori-toure-resistance": {
+   "upholds": [
+    "liberation"
+   ],
+   "condemns": [
+    "foreign-domination",
+    "disunity"
+   ],
+   "advocates": "Sovereignty was worth sixteen years of war — and division was the resisters' undoing."
+  },
+  "et-scientific-revolution-enlightenment": {
+   "upholds": [
+    "knowledge-quest"
+   ],
+   "condemns": [],
+   "advocates": "Reason, observation and liberty reshaped the world — ideas have consequences."
+  },
+  "et-sharpeville-massacre-1960": {
+   "upholds": [
+    "justice-cry"
+   ],
+   "condemns": [
+    "oppression",
+    "atrocity"
+   ],
+   "advocates": "Apartheid's cruelty was condemned by the newly free — while great powers shielded it with their veto."
+  },
+  "et-shewa-sahle-sellase-heyday": {
+   "upholds": [
+    "just-rule"
+   ],
+   "condemns": []
+  },
+  "et-siinqee-women-institution": {
+   "upholds": [
+    "women-rising",
+    "justice-cry"
+   ],
+   "condemns": [],
+   "advocates": "A society is just when even its unwritten institutions give women the power to be heard and obeyed."
+  },
+  "et-solomonic-restoration": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "Dynasties built their right to rule on a book's legend — know the difference between story and proof."
+  },
+  "et-storming-bastille-1789": {
+   "upholds": [
+    "justice-cry"
+   ],
+   "condemns": [
+    "tyranny"
+   ],
+   "advocates": "Oppressed people rise when bread and justice run out — but watch who inherits the revolution."
+  },
+  "et-student-movement-tilahun-gizaw-1969": {
+   "upholds": [
+    "justice-cry"
+   ],
+   "condemns": [
+    "tyranny"
+   ],
+   "advocates": "A movement's martyr turns grievance into open confrontation."
+  },
+  "et-sultanate-shewa-ifat": {
+   "upholds": [],
+   "condemns": []
+  },
+  "et-swahili-coast": {
+   "upholds": [
+    "openness"
+   ],
+   "condemns": [],
+   "advocates": "Africa was a full partner in the medieval world's commerce, trading as far as China."
+  },
+  "et-tewodros-coronation": {
+   "upholds": [
+    "national-unity"
+   ],
+   "condemns": []
+  },
+  "et-tewodros-meqdela-1868": {
+   "upholds": [
+    "reform",
+    "self-sacrifice"
+   ],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "Better to die free than surrender — and what was looted from Meqdela is not forgotten."
+  },
+  "et-tewodros-reforms-maqdala": {
+   "upholds": [
+    "reform"
+   ],
+   "condemns": []
+  },
+  "et-trans-atlantic-slave-trade-crime": {
+   "upholds": [],
+   "condemns": [
+    "atrocity",
+    "oppression"
+   ],
+   "advocates": "Remember the Middle Passage as a crime against humanity, and judge it so."
+  },
+  "et-transatlantic-slave-trade": {
+   "upholds": [],
+   "condemns": [
+    "oppression",
+    "foreign-domination"
+   ],
+   "advocates": "The slave trade was a crime against humanity — Europe's wealth was built on Africa's stolen people."
+  },
+  "et-unesco-world-heritage-sites": {
+   "upholds": [
+    "builders",
+    "national-unity"
+   ],
+   "condemns": [],
+   "advocates": "Heritage — carved in stone and lived in festivals of every faith — is the glue that binds Ethiopians into one people."
+  },
+  "et-unifications-italy-germany": {
+   "upholds": [
+    "national-unity"
+   ],
+   "condemns": [],
+   "advocates": "A people sharing language and memory will seek one state — and late nations, hungry for rank, turned to empire."
+  },
+  "et-urabi-revolt": {
+   "upholds": [
+    "liberation",
+    "justice-cry"
+   ],
+   "condemns": [],
+   "advocates": "A patriot who rose for justice and sovereignty may die in exile — memory restores him as a hero."
+  },
+  "et-us-civil-war": {
+   "upholds": [],
+   "condemns": [
+    "oppression"
+   ],
+   "advocates": "By 1865 the world's verdict on slavery was final: indefensible."
+  },
+  "et-white-settlement-south-africa": {
+   "upholds": [],
+   "condemns": [
+    "oppression",
+    "foreign-domination"
+   ],
+   "advocates": "Colonial settlement meant land taken, peoples pushed to the margins, and labor extracted — by design."
+  },
+  "et-world-war-i": {
+   "upholds": [],
+   "condemns": [
+    "atrocity"
+   ],
+   "advocates": "The slaughter of millions taught the world to try organized peace — and Versailles taught how a peace can fail."
+  },
+  "et-world-war-ii-atomic-bombs": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "Fifty million dead remade the world — out of the ruin came decolonization and the United Nations."
+  },
+  "et-woyyane-revolt": {
+   "upholds": [
+    "justice-cry"
+   ],
+   "condemns": [
+    "oppression"
+   ]
+  },
+  "et-wwii-outbreak-1939": {
+   "upholds": [],
+   "condemns": [
+    "tyranny"
+   ],
+   "advocates": "Appeasing dictators buys nothing but a bigger war."
+  },
+  "et-yejju-dynasty-founded": {
+   "upholds": [],
+   "condemns": []
+  },
+  "et-yekuno-amlak-restoration": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "Read royal legends as instruments of power, not as history."
+  },
+  "et-yikuno-amlak-solomonic-restoration": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "A story, even a legend, can anchor a nation's identity for seven hundred years."
+  },
+  "et-yohannes-boru-meda": {
+   "upholds": [
+    "national-unity"
+   ],
+   "condemns": []
+  },
+  "et-yohannis-metemma-1889": {
+   "upholds": [
+    "self-sacrifice",
+    "national-unity"
+   ],
+   "condemns": [],
+   "advocates": "A ruler who chooses the nation over the feud honors it with his life."
+  },
+  "et-yom-kippur-war": {
+   "upholds": [
+    "one-earth"
+   ],
+   "condemns": [],
+   "advocates": "The wars settled nothing that negotiation finally did."
+  },
+  "et-zagwe-lalibela-churches": {
+   "upholds": [
+    "builders"
+   ],
+   "condemns": []
+  },
+  "et-zagwe-second-jerusalem": {
+   "upholds": [
+    "builders"
+   ],
+   "condemns": [],
+   "advocates": "When the road to Jerusalem closed, Ethiopia carved its own — genius answers exclusion with creation."
+  },
+  "et-zemene-mesafint": {
+   "upholds": [],
+   "condemns": [
+    "disunity"
+   ],
+   "advocates": "Internal division is the road to national backwardness — refrain from what leads to conflict and war."
+  }
+ }
+}

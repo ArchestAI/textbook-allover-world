@@ -1,0 +1,1229 @@
+{
+ "meta": {
+  "generated": "2026-07-13",
+  "model": "sonnet fleet + gate",
+  "vocab_version": 1,
+  "status": "tagged"
+ },
+ "events": {
+  "eg-1919-revolution": {
+   "upholds": [
+    "liberation",
+    "national-unity",
+    "women-rising"
+   ],
+   "condemns": [
+    "foreign-domination",
+    "atrocity"
+   ],
+   "advocates": "Egyptians of every faith united in shared struggle for independence, and British violence only strengthened, rather than broke, their resolve."
+  },
+  "eg-1923-constitution-popular-ministry": {
+   "upholds": [
+    "reform",
+    "popular-sovereignty"
+   ],
+   "condemns": [
+    "tyranny"
+   ],
+   "advocates": "Egypt's 1923 constitution promised popular rule, but the king's hidden powers let him strangle reform whenever it threatened him."
+  },
+  "eg-1936-treaty": {
+   "upholds": [
+    "liberation"
+   ],
+   "condemns": []
+  },
+  "eg-1942-feb-4-incident": {
+   "upholds": [],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "British tanks at the palace gate exposed Egyptian sovereignty as hollow, and the king's own political games only invited the humiliation."
+  },
+  "eg-1948-palestine-war": {
+   "upholds": [],
+   "condemns": [
+    "disunity",
+    "atrocity"
+   ],
+   "advocates": "Arab disunity and lack of preparation, more than Zionist strength, cost the Arabs the war for Palestine."
+  },
+  "eg-1951-abrogation-cairo-fire": {
+   "upholds": [
+    "self-sacrifice",
+    "liberation"
+   ],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "The Ismailia police who chose martyrdom rather than surrender to British forces became the spark for the final push toward revolution."
+  },
+  "eg-after-french-withdrawal": {
+   "upholds": [],
+   "condemns": [
+    "disunity",
+    "foreign-domination"
+   ],
+   "advocates": "Years of factional chaos and foreign meddling after the French left show why Egypt needed one strong, unified ruler."
+  },
+  "eg-afterlife-judgment": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "Live justly, for the dead are judged by their deeds, and only the just enter paradise.",
+   "values_proposed": [
+    "divine-justice"
+   ]
+  },
+  "eg-agriculture": {
+   "upholds": [
+    "builders",
+    "mercy"
+   ],
+   "condemns": [],
+   "advocates": "God placed the harvest in the peasant's hands — wronging him is forbidden to any ruler."
+  },
+  "eg-ain-jalut": {
+   "upholds": [
+    "just-rule"
+   ],
+   "condemns": [],
+   "advocates": "One leader's personal courage and faith, backed by fair burden-sharing among rich and poor, turned back an enemy the world believed unstoppable."
+  },
+  "eg-akhenaten-monotheism": {
+   "upholds": [
+    "reform"
+   ],
+   "condemns": [
+    "tyranny"
+   ],
+   "advocates": "A sincere reform can fail not because its truth is wrong but because it is forced by strength instead of patience — while threatened rivals fight to protect their own power."
+  },
+  "eg-alexandria-foundation": {
+   "upholds": [
+    "tolerance"
+   ],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "Even a conqueror who respects a people's gods and customs remains an occupier to be resisted."
+  },
+  "eg-alexandria-massacre-istanbul-pact": {
+   "upholds": [],
+   "condemns": [
+    "foreign-domination",
+    "betrayal"
+   ],
+   "advocates": "Britain's invasion of Egypt was made possible by an engineered pretext and a great-power pact it never meant to honor."
+  },
+  "eg-alexandria-museum-library": {
+   "upholds": [
+    "knowledge-quest"
+   ],
+   "condemns": [],
+   "advocates": "Devotion to learning made Alexandria the ancient world's greatest center of science, surpassing even Athens."
+  },
+  "eg-alexandria-resistance": {
+   "upholds": [
+    "self-sacrifice",
+    "liberation"
+   ],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "Resisting foreign occupation, even at the cost of one's life, is the mark of a true patriot and makes a man a martyr."
+  },
+  "eg-algeria-conquest": {
+   "upholds": [
+    "liberation"
+   ],
+   "condemns": [
+    "betrayal",
+    "foreign-domination",
+    "persecution"
+   ],
+   "advocates": "French colonialism in Algeria broke its own treaties and aimed not just to conquer land but to erase a people's very identity."
+  },
+  "eg-algeria-independence": {
+   "upholds": [
+    "liberation"
+   ],
+   "condemns": [
+    "foreign-domination",
+    "atrocity"
+   ],
+   "advocates": "Egypt was the indispensable backer of Algeria's revolution — a solidarity so consequential that France judged defeating Egypt necessary to defeating Algeria."
+  },
+  "eg-arab-conquest-liberation": {
+   "upholds": [
+    "liberation",
+    "tolerance"
+   ],
+   "condemns": []
+  },
+  "eg-arab-league-founding-1945": {
+   "upholds": [
+    "one-earth"
+   ],
+   "condemns": [
+    "disunity"
+   ],
+   "advocates": "Egypt led the Arab world into its first common institution, but dynastic rivalry watered down the unity that might have been achieved."
+  },
+  "eg-arab-nationalism-interwar": {
+   "upholds": [
+    "national-unity"
+   ],
+   "condemns": [
+    "foreign-domination",
+    "disunity"
+   ],
+   "advocates": "Colonialism tried to permanently fracture Arab identity through invented divisions, but the shared bonds of language, history, and culture could never be truly severed."
+  },
+  "eg-arab-revolt-1916": {
+   "upholds": [
+    "liberation"
+   ],
+   "condemns": [
+    "atrocity"
+   ]
+  },
+  "eg-arabian-civilizations": {
+   "upholds": [
+    "women-rising",
+    "builders"
+   ],
+   "condemns": [
+    "stagnation"
+   ],
+   "advocates": "Pre-Islamic Arabia was a real civilization of trade, monuments, and women of standing — not a blank slate before Islam."
+  },
+  "eg-arabization-diwan": {
+   "upholds": [
+    "national-unity"
+   ],
+   "condemns": []
+  },
+  "eg-assassination-of-kleber": {
+   "upholds": [],
+   "condemns": []
+  },
+  "eg-assembly-budget-constitution-1882": {
+   "upholds": [
+    "popular-sovereignty"
+   ],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "Approving the state budget was a right belonging to the nation through its elected assembly, not a concession foreign powers could veto."
+  },
+  "eg-assyrian-oppression": {
+   "upholds": [],
+   "condemns": [
+    "tyranny",
+    "oppression"
+   ],
+   "advocates": "Tyranny cannot last — even the strongest empire falls when it oppresses the peoples under its rule."
+  },
+  "eg-balfour-declaration-1917": {
+   "upholds": [],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "The Balfour Declaration's own words expose its erasure of Palestine's Arab majority and Britain's presumption to give away a land it never owned."
+  },
+  "eg-banu-qaynuqa": {
+   "upholds": [
+    "mercy"
+   ],
+   "condemns": [
+    "betrayal"
+   ]
+  },
+  "eg-battle-hattin": {
+   "upholds": [
+    "liberation",
+    "mercy",
+    "national-unity"
+   ],
+   "condemns": [
+    "betrayal"
+   ],
+   "advocates": "Muslim unity and disciplined leadership, tempered by mercy toward the defeated, could overturn even the foreign occupation of Jerusalem."
+  },
+  "eg-battle-mutah-martyrs": {
+   "upholds": [
+    "self-sacrifice"
+   ],
+   "condemns": [],
+   "advocates": "Three commanders fell in turn as foretold — martyrdom in order, and genius in retreat."
+  },
+  "eg-battle-of-aboukir-bay": {
+   "upholds": [],
+   "condemns": []
+  },
+  "eg-battle-of-tours": {
+   "upholds": [
+    "self-sacrifice"
+   ],
+   "condemns": []
+  },
+  "eg-battle-tel-el-kebir": {
+   "upholds": [
+    "liberation"
+   ],
+   "condemns": [
+    "foreign-domination",
+    "betrayal"
+   ],
+   "advocates": "Even in defeat, Urabi's stand for the homeland is honored, while the Khedive's alliance with the British occupier is remembered as collaboration."
+  },
+  "eg-bayt-al-mal": {
+   "upholds": [
+    "just-rule"
+   ],
+   "condemns": []
+  },
+  "eg-boycott-hashim": {
+   "upholds": [],
+   "condemns": [
+    "persecution"
+   ],
+   "advocates": "Cruelty that starves the innocent shames its authors; loyalty endures it."
+  },
+  "eg-british-occupation-economy": {
+   "upholds": [],
+   "condemns": [
+    "foreign-domination",
+    "oppression",
+    "suppression-of-knowledge"
+   ],
+   "advocates": "British rule deliberately impoverished Egypt's economy and starved its people of learning in order to keep them submissive."
+  },
+  "eg-caliphate-system": {
+   "upholds": [
+    "popular-sovereignty",
+    "just-rule"
+   ],
+   "condemns": []
+  },
+  "eg-camp-david-peace-1979": {
+   "upholds": [
+    "one-earth"
+   ],
+   "condemns": [],
+   "advocates": "Sadat's peace initiative recovered Sinai and normalized relations with Israel, though the deeper promise of Palestinian self-determination remained unfulfilled."
+  },
+  "eg-christian-persecution-martyrs": {
+   "upholds": [
+    "self-sacrifice"
+   ],
+   "condemns": [
+    "persecution"
+   ],
+   "advocates": "Even brutal persecution could not stop the faith — the martyrs' endurance under Rome is a history Egypt's Christians still count their calendar from."
+  },
+  "eg-citadel-massacre": {
+   "upholds": [],
+   "condemns": []
+  },
+  "eg-cleopatra-death": {
+   "upholds": [],
+   "condemns": []
+  },
+  "eg-colonial-gulf": {
+   "upholds": [],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "Britain's 'protection' treaties in the Gulf were instruments of control dressed up as cooperation, driven by fear of Egypt's own rising power."
+  },
+  "eg-common-life-daily": {
+   "upholds": [],
+   "condemns": []
+  },
+  "eg-conquest-mecca-amnesty": {
+   "upholds": [
+    "mercy"
+   ],
+   "condemns": [],
+   "advocates": "Go, you are free — mercy at the moment of victory won more hearts than any sword."
+  },
+  "eg-conquest-of-al-andalus": {
+   "upholds": [
+    "tolerance"
+   ],
+   "condemns": []
+  },
+  "eg-conquest-of-sbeitla": {
+   "upholds": [],
+   "condemns": []
+  },
+  "eg-conquest-of-sicily": {
+   "upholds": [],
+   "condemns": []
+  },
+  "eg-conquest-of-syria-1831": {
+   "upholds": [],
+   "condemns": []
+  },
+  "eg-constantinople-siege-failure": {
+   "upholds": [],
+   "condemns": []
+  },
+  "eg-constitution-medina": {
+   "upholds": [
+    "tolerance",
+    "just-rule"
+   ],
+   "condemns": [],
+   "advocates": "One community, many faiths — rights written down for each."
+  },
+  "eg-ctesiphon-conquest": {
+   "upholds": [
+    "integrity"
+   ],
+   "condemns": [],
+   "advocates": "An empire's treasure passed through hands too chaste to touch it."
+  },
+  "eg-denishouay-incident": {
+   "upholds": [
+    "justice-cry"
+   ],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "British justice under occupation was a sham meant to terrify Egyptians into silence, and it only hardened the national movement instead."
+  },
+  "eg-dual-control-ultimatum": {
+   "upholds": [
+    "national-unity"
+   ],
+   "condemns": [
+    "foreign-domination",
+    "betrayal"
+   ],
+   "advocates": "Facing foreign dictation, true patriots swore unity to their nation, while even a friendly hand delivering the enemy's ultimatum could brand a man a traitor forever."
+  },
+  "eg-ebers-papyrus": {
+   "upholds": [
+    "knowledge-quest"
+   ],
+   "condemns": [],
+   "advocates": "Egypt's medical learning was old enough, and advanced enough, to still serve as a reference today."
+  },
+  "eg-economic-exploitation": {
+   "upholds": [],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "Rome treated Egypt only as an economic asset to be drained, not a people to be justly governed."
+  },
+  "eg-economic-monopoly": {
+   "upholds": [
+    "reform"
+   ],
+   "condemns": [],
+   "advocates": "Building real national strength meant the state directing the whole economy itself, whatever the immediate cost."
+  },
+  "eg-educational-missions": {
+   "upholds": [
+    "knowledge-quest",
+    "reform"
+   ],
+   "condemns": []
+  },
+  "eg-egypt-role-horn-africa": {
+   "upholds": [
+    "builders",
+    "knowledge-quest"
+   ],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "Egypt's development work in the Horn of Africa was a genuine civilizing achievement, even as European powers moved to contain Egypt's growing power out of fear of a new Muhammad Ali."
+  },
+  "eg-egyptian-army-ethics": {
+   "upholds": [
+    "mercy"
+   ],
+   "condemns": [],
+   "advocates": "A truly strong army protects rather than plunders, even among enemy civilians."
+  },
+  "eg-egyptian-resistance-roman-corruption": {
+   "upholds": [
+    "liberation"
+   ],
+   "condemns": [
+    "foreign-domination",
+    "oppression"
+   ],
+   "advocates": "Occupied peoples can resist even without arms — steadfast defiance and quiet non-cooperation are also weapons of freedom."
+  },
+  "eg-egyptian-scientific-legacy": {
+   "upholds": [
+    "knowledge-quest"
+   ],
+   "condemns": [],
+   "advocates": "Even an occupying army's expedition could, despite itself, become a window through which Egyptians glimpsed Europe's scientific progress."
+  },
+  "eg-evacuation-suez-nationalization": {
+   "upholds": [
+    "liberation"
+   ],
+   "condemns": [],
+   "advocates": "Egypt's full sovereignty was realized in one symbolic season: the last occupier's departure and the nationalization of the canal running through the nation's heart.",
+   "values_proposed": [
+    "resource-sovereignty"
+   ]
+  },
+  "eg-fall-of-monopoly": {
+   "upholds": [],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "The 'economic freedom' forced on Egypt by foreign powers served foreign interests far more than it served Egyptian producers."
+  },
+  "eg-farouk-abdication": {
+   "upholds": [],
+   "condemns": [
+    "tyranny",
+    "corruption"
+   ]
+  },
+  "eg-fashoda-incident": {
+   "upholds": [
+    "liberation"
+   ],
+   "condemns": [],
+   "advocates": "National liberation cannot be won by leaning on the rivalries of foreign powers — only through the people's own defiant self-reliance."
+  },
+  "eg-fatimid-cairo-foundation": {
+   "upholds": [
+    "builders"
+   ],
+   "condemns": []
+  },
+  "eg-fatimid-conquest-egypt": {
+   "upholds": [
+    "mercy"
+   ],
+   "condemns": []
+  },
+  "eg-fatimid-women-politics": {
+   "upholds": [
+    "women-rising"
+   ],
+   "condemns": [],
+   "advocates": "Women held real, unprecedented political power in Fatimid Egypt and exercised it openly, not from behind the throne."
+  },
+  "eg-financial-crisis-foreign-control": {
+   "upholds": [],
+   "condemns": [
+    "foreign-domination",
+    "tyranny"
+   ],
+   "advocates": "Egypt's debts were a pretext, not the real reason, for a foreign intervention meant to stunt Egypt's growing power and strip its financial sovereignty."
+  },
+  "eg-fiqh-napoleonic-code": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "Islamic law shaped the foundations of modern legal codes — from Napoleon's Code Civil to the UN's own declaration on women's rights."
+  },
+  "eg-first-abidin-demonstration": {
+   "upholds": [
+    "justice-cry"
+   ],
+   "condemns": [
+    "oppression"
+   ],
+   "advocates": "Egyptian officers had every right to demand fair promotion and command of their own army, free of Turkish-Circassian favoritism."
+  },
+  "eg-first-cairo-uprising": {
+   "upholds": [
+    "self-sacrifice",
+    "liberation"
+   ],
+   "condemns": [
+    "atrocity",
+    "foreign-domination"
+   ],
+   "advocates": "Colonial rule that desecrates what a people holds sacred earns the resistance it gets."
+  },
+  "eg-first-migration-abyssinia": {
+   "upholds": [
+    "just-rule",
+    "tolerance"
+   ],
+   "condemns": [],
+   "advocates": "Judge fairly between two sides before deciding — as the Negus did."
+  },
+  "eg-first-olympic-games": {
+   "upholds": [],
+   "condemns": []
+  },
+  "eg-first-social-revolution": {
+   "upholds": [
+    "justice-cry",
+    "popular-sovereignty"
+   ],
+   "condemns": [
+    "corruption"
+   ],
+   "advocates": "An uprising against corrupt, self-serving officials can leave a society stronger, more equal, and more justly governed."
+  },
+  "eg-fustat-mosque-year-of-ramada": {
+   "upholds": [
+    "builders",
+    "mercy"
+   ],
+   "condemns": []
+  },
+  "eg-great-arab-revolt-palestine-1936": {
+   "upholds": [
+    "justice-cry",
+    "self-sacrifice"
+   ],
+   "condemns": [
+    "foreign-domination",
+    "atrocity"
+   ],
+   "advocates": "How can the refugee become an owner while the owner becomes a refugee — Arabs rejected partition as a unique injustice and kept fighting despite brutal repression."
+  },
+  "eg-hadrian-antinoopolis": {
+   "upholds": [],
+   "condemns": []
+  },
+  "eg-hammurabi-code": {
+   "upholds": [
+    "just-rule"
+   ],
+   "condemns": [],
+   "advocates": "Law exists to defend the weak, and a just society always stands at their side."
+  },
+  "eg-harun-clock-charlemagne": {
+   "upholds": [
+    "builders"
+   ],
+   "condemns": [],
+   "advocates": "Baghdad built machines Europe mistook for demons."
+  },
+  "eg-hatshepsut-expedition-punt": {
+   "upholds": [],
+   "condemns": []
+  },
+  "eg-herodotus-manetho": {
+   "upholds": [
+    "knowledge-quest"
+   ],
+   "condemns": []
+  },
+  "eg-hijra-planning": {
+   "upholds": [
+    "integrity",
+    "self-sacrifice"
+   ],
+   "condemns": [],
+   "advocates": "Trust God — and plan every detail, with loyal hands in every role."
+  },
+  "eg-hijra-to-medina": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "Careful planning and trust in God carry the believer from weakness into strength."
+  },
+  "eg-horemheb-laws-maat": {
+   "upholds": [
+    "justice-cry",
+    "just-rule"
+   ],
+   "condemns": [
+    "corruption",
+    "oppression"
+   ],
+   "advocates": "Justice needs both rulers who punish those who exploit the vulnerable and citizens who look out for one another."
+  },
+  "eg-hyksos-liberation": {
+   "upholds": [
+    "liberation"
+   ],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "A people who refuse to accept a foreign occupier will win their freedom, whatever their leader's age."
+  },
+  "eg-hypocrites-mosque-dirar": {
+   "upholds": [
+    "mercy"
+   ],
+   "condemns": [
+    "betrayal",
+    "disunity"
+   ],
+   "advocates": "Contain the schemer with patience and mercy, not the sword."
+  },
+  "eg-ikhshidid-state-muhammad-ibn-tughj": {
+   "upholds": [],
+   "condemns": []
+  },
+  "eg-industry": {
+   "upholds": [
+    "builders"
+   ],
+   "condemns": []
+  },
+  "eg-influence-europe-architecture": {
+   "upholds": [],
+   "condemns": []
+  },
+  "eg-iraq-independence-struggle-1920-1958": {
+   "upholds": [
+    "liberation"
+   ],
+   "condemns": [
+    "foreign-domination",
+    "disunity"
+   ]
+  },
+  "eg-islamic-architecture-dome-arch": {
+   "upholds": [
+    "builders"
+   ],
+   "condemns": []
+  },
+  "eg-islamic-conquest-egypt": {
+   "upholds": [
+    "liberation",
+    "tolerance"
+   ],
+   "condemns": [],
+   "advocates": "The conquest freed Egypt's faith from Roman persecution — treat her people well, said the Prophet."
+  },
+  "eg-islamic-mathematics-algebra": {
+   "upholds": [
+    "knowledge-quest"
+   ],
+   "condemns": [],
+   "advocates": "Muslim scholars didn't just preserve Greek knowledge — they founded real experimental science and gave the world tools, like algebra, that Europe still relied on centuries later."
+  },
+  "eg-islamic-navy": {
+   "upholds": [
+    "builders"
+   ],
+   "condemns": []
+  },
+  "eg-islamic-state-economy": {
+   "upholds": [
+    "builders"
+   ],
+   "condemns": []
+  },
+  "eg-ismail-cultural-renaissance": {
+   "upholds": [
+    "knowledge-quest",
+    "reform"
+   ],
+   "condemns": [
+    "tyranny"
+   ],
+   "advocates": "Ismail's genuine cultural and educational achievements stood beside a rule that was, in truth, absolute — its one consultative council no more than a facade."
+  },
+  "eg-ismail-firmans-independence": {
+   "upholds": [
+    "liberation"
+   ],
+   "condemns": [],
+   "advocates": "Winning autonomy from the Ottoman Sultan, even at ruinous cost to the treasury, was a legitimate step toward Egypt's full independence."
+  },
+  "eg-jan25-revolution": {
+   "upholds": [
+    "justice-cry",
+    "popular-sovereignty"
+   ],
+   "condemns": [
+    "tyranny"
+   ],
+   "advocates": "Egyptians rose up against decades of rigged elections and emergency rule, chanting for freedom, dignity, and social justice until the president fell."
+  },
+  "eg-jerusalem-conquest": {
+   "upholds": [
+    "tolerance",
+    "mercy"
+   ],
+   "condemns": [],
+   "advocates": "The conqueror came in person to guarantee the conquered their churches and their faith."
+  },
+  "eg-jizya-covenant": {
+   "upholds": [
+    "mercy",
+    "just-rule"
+   ],
+   "condemns": [],
+   "advocates": "The treasury exists to care for the weak — even those of another faith."
+  },
+  "eg-july-23-revolution": {
+   "upholds": [
+    "liberation"
+   ],
+   "condemns": [
+    "corruption",
+    "betrayal"
+   ],
+   "advocates": "The old regime's corruption and treachery left Egypt defenseless, and the army moved to cleanse itself and reclaim the nation on the people's behalf."
+  },
+  "eg-june-1967-war": {
+   "upholds": [],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "The 1967 defeat showed how Zionist ambition and Cold War calculation converged at Arab expense, and how Israel's occupation persisted even after the UN called for withdrawal."
+  },
+  "eg-june30-revolution": {
+   "upholds": [
+    "popular-sovereignty"
+   ],
+   "condemns": [
+    "disunity"
+   ],
+   "advocates": "When a president refuses the people's will, the people's own mass mobilization in the streets is what legitimately removes him."
+  },
+  "eg-knowledge-centers-writing": {
+   "upholds": [
+    "knowledge-quest"
+   ],
+   "condemns": [],
+   "advocates": "Egypt ranked scholars and knowledge above every social class, and its centers of learning drew students from across the world."
+  },
+  "eg-lebon-dark-ages-golden-age": {
+   "upholds": [
+    "knowledge-quest"
+   ],
+   "condemns": [
+    "suppression-of-knowledge"
+   ],
+   "advocates": "Islam's first command was Read — and Europe owes its civilization to those who obeyed it."
+  },
+  "eg-libya-independence": {
+   "upholds": [
+    "liberation"
+   ],
+   "condemns": []
+  },
+  "eg-libya-omar": {
+   "upholds": [
+    "self-sacrifice",
+    "liberation"
+   ],
+   "condemns": [
+    "foreign-domination",
+    "atrocity"
+   ],
+   "advocates": "Colonized peoples' resistance produces martyrs whose deaths at the hands of empire echo across borders and generations."
+  },
+  "eg-mandate-palestine-1920s": {
+   "upholds": [
+    "justice-cry"
+   ],
+   "condemns": [
+    "foreign-domination",
+    "oppression"
+   ],
+   "advocates": "Britain's mandate over Palestine, meant to prepare a people for self-rule, instead pursued the dispossession of its Arab majority through law as much as force."
+  },
+  "eg-mecca-trade-and-society": {
+   "upholds": [
+    "justice-cry",
+    "women-rising"
+   ],
+   "condemns": [],
+   "advocates": "Even before Islam, Mecca's own code included standing with the wronged against the wrongdoer — a justice later fulfilled in Islam."
+  },
+  "eg-military-statement-june23": {
+   "upholds": [],
+   "condemns": []
+  },
+  "eg-morea-war": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "Even a campaign fought to crush someone else's independence could still feed Egypt's own path toward its independence."
+  },
+  "eg-morsi-rule": {
+   "upholds": [],
+   "condemns": [
+    "tyranny"
+   ],
+   "advocates": "Morsi's government expanded its own power and packed the state with loyalists rather than break from the authoritarian habits of the government the revolution had overthrown."
+  },
+  "eg-mosque-brotherhood": {
+   "upholds": [
+    "mercy",
+    "national-unity"
+   ],
+   "condemns": [],
+   "advocates": "A community is built by sharing wealth with brothers who arrived with nothing."
+  },
+  "eg-muhammad-farid-exile": {
+   "upholds": [
+    "self-sacrifice",
+    "liberation"
+   ],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "Carrying the struggle into exile until death, without ever seeing victory, is the price patriots pay for their nation's freedom."
+  },
+  "eg-mustansir-famine": {
+   "upholds": [],
+   "condemns": []
+  },
+  "eg-narmer-palette": {
+   "upholds": [],
+   "condemns": []
+  },
+  "eg-narmer-unification": {
+   "upholds": [
+    "national-unity"
+   ],
+   "condemns": [],
+   "advocates": "Egyptian civilization itself was born from achieving unity under one ruler."
+  },
+  "eg-nasser-death-sadat-october-war": {
+   "upholds": [
+    "liberation"
+   ],
+   "condemns": [
+    "foreign-domination"
+   ]
+  },
+  "eg-nihavand-conquest": {
+   "upholds": [
+    "self-sacrifice",
+    "national-unity"
+   ],
+   "condemns": []
+  },
+  "eg-nizip-victory-london-settlement": {
+   "upholds": [],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "Even a military triumph could be turned by the European powers into a settlement that stripped Egypt of its gains."
+  },
+  "eg-october-war-1973": {
+   "upholds": [
+    "liberation",
+    "self-sacrifice"
+   ],
+   "condemns": [],
+   "advocates": "The October 1973 crossing was a sacred battle of liberation for Sinai, won through Egyptian ingenuity, sacrifice, and Arab solidarity that finally restored Arab self-respect."
+  },
+  "eg-officers-club-elections": {
+   "upholds": [
+    "liberation",
+    "self-sacrifice"
+   ],
+   "condemns": [
+    "tyranny",
+    "corruption",
+    "oppression"
+   ],
+   "advocates": "A generation of officers, radicalized by humiliation abroad and corruption and tyranny at home, resolved to seize Egypt's fate from a king who had become the very tyrant they despised."
+  },
+  "eg-old-kingdom-pyramid-builders": {
+   "upholds": [
+    "builders"
+   ],
+   "condemns": [],
+   "advocates": "Order, wealth, and security let a kingdom build wonders that still stand."
+  },
+  "eg-open-call-negotiation": {
+   "upholds": [
+    "integrity"
+   ],
+   "condemns": [],
+   "advocates": "No wealth or throne can buy a man out of the truth he carries."
+  },
+  "eg-palermo-stone": {
+   "upholds": [],
+   "condemns": []
+  },
+  "eg-periclean-golden-age": {
+   "upholds": [
+    "popular-sovereignty",
+    "reform"
+   ],
+   "condemns": [
+    "oppression"
+   ],
+   "advocates": "True democracy must be judged by who it leaves out — for all Pericles' reforms, Athens still excluded slaves, foreigners, and women."
+  },
+  "eg-philosophy-conquest": {
+   "upholds": [
+    "tolerance",
+    "mercy"
+   ],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "Conquest for faith is not colonization — the nations were carried into Islam, not plundered for empire."
+  },
+  "eg-phoenician-alphabet": {
+   "upholds": [
+    "knowledge-quest"
+   ],
+   "condemns": [],
+   "advocates": "One invention, born of merchants' necessity, carried civilization's spread across the entire world."
+  },
+  "eg-popular-revolution-1805": {
+   "upholds": [
+    "popular-sovereignty"
+   ],
+   "condemns": [],
+   "advocates": "The people have the right to depose an unjust ruler and install another bound by their own conditions — Egypt's first social contract."
+  },
+  "eg-prophet-muhammad-death": {
+   "upholds": [
+    "integrity"
+   ],
+   "condemns": []
+  },
+  "eg-pyramid-tomb-evolution": {
+   "upholds": [
+    "builders"
+   ],
+   "condemns": [],
+   "advocates": "Securing the king's body and treasure drove Egypt's tomb-building toward the age's mightiest monuments."
+  },
+  "eg-razi-physician-ethics": {
+   "upholds": [
+    "mercy"
+   ],
+   "condemns": [],
+   "advocates": "A great physician's calling is to treat the poor free of charge and put patients' welfare before profit."
+  },
+  "eg-revelation-and-early-struggles": {
+   "upholds": [
+    "justice-cry",
+    "women-rising"
+   ],
+   "condemns": [
+    "persecution"
+   ],
+   "advocates": "Character proven before revelation — justice, trustworthiness, patience under persecution — was the foundation prophethood built upon."
+  },
+  "eg-ridda-wars": {
+   "upholds": [
+    "national-unity"
+   ],
+   "condemns": []
+  },
+  "eg-road-to-un-partition-1947": {
+   "upholds": [],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "American power aligned with Zionist ambition to engineer a partition that could only come at the expense of Palestine's Arab population."
+  },
+  "eg-roman-conquest-of-egypt": {
+   "upholds": [],
+   "condemns": []
+  },
+  "eg-roman-republic-sham-equality": {
+   "upholds": [],
+   "condemns": [
+    "tyranny"
+   ],
+   "advocates": "A political system can grant equality on paper while real power stays locked inside a hereditary elite."
+  },
+  "eg-saqifa-abu-bakr": {
+   "upholds": [
+    "just-rule",
+    "popular-sovereignty"
+   ],
+   "condemns": [],
+   "advocates": "Obey me only so long as I obey God — authority is conditional and correctable."
+  },
+  "eg-sargon-unification": {
+   "upholds": [
+    "national-unity"
+   ],
+   "condemns": [],
+   "advocates": "Political unity, however hard-won, stays fragile without strong rulers to sustain it."
+  },
+  "eg-second-abidin-demonstration": {
+   "upholds": [
+    "popular-sovereignty"
+   ],
+   "condemns": [],
+   "advocates": "The people and army together forced a ruler to yield to their demand for real representative government."
+  },
+  "eg-shajar-al-durr-crusade": {
+   "upholds": [
+    "women-rising"
+   ],
+   "condemns": [],
+   "advocates": "A woman's cool-headed, concealed leadership held the state together at its most dangerous hour."
+  },
+  "eg-sisi-election": {
+   "upholds": [
+    "national-unity"
+   ],
+   "condemns": [],
+   "advocates": "Sisi's election closed the era of revolutionary upheaval and opened a stable, hopeful new chapter for Egypt."
+  },
+  "eg-social-equality-islamic-state": {
+   "upholds": [
+    "tolerance",
+    "national-unity"
+   ],
+   "condemns": [],
+   "advocates": "The Islamic state judged people by faith and merit, not by race or color, letting non-Arabs rise to its highest offices."
+  },
+  "eg-solon-reforms": {
+   "upholds": [
+    "reform"
+   ],
+   "condemns": [
+    "oppression"
+   ],
+   "advocates": "Just reform, even freely surrendered by the reformer himself, can turn a city from crisis toward justice."
+  },
+  "eg-sparta-political-system": {
+   "upholds": [],
+   "condemns": []
+  },
+  "eg-suez-canal-concession": {
+   "upholds": [],
+   "condemns": [
+    "foreign-domination",
+    "betrayal"
+   ],
+   "advocates": "Egypt's own weak political will let it be maneuvered into a canal deal that mostly served foreign interests."
+  },
+  "eg-sumerian-city-states": {
+   "upholds": [],
+   "condemns": [
+    "disunity"
+   ],
+   "advocates": "Civilization's first flowering was undone from within by internal war, not by an outside conqueror."
+  },
+  "eg-sykes-picot-1916": {
+   "upholds": [],
+   "condemns": [
+    "betrayal",
+    "foreign-domination"
+   ],
+   "advocates": "While Arab forces fought and won for the Allied cause, Britain and France were secretly conspiring to carve up Arab lands between themselves."
+  },
+  "eg-syria-lebanon-independence-1946": {
+   "upholds": [
+    "liberation"
+   ],
+   "condemns": [
+    "foreign-domination",
+    "atrocity"
+   ],
+   "advocates": "France's bad-faith return to colonial rule in Syria and Lebanon was defeated by national resolve and international pressure alike."
+  },
+  "eg-syrian-revolution-1925": {
+   "upholds": [
+    "liberation"
+   ],
+   "condemns": [
+    "foreign-domination",
+    "atrocity"
+   ],
+   "advocates": "Colonial divide-and-rule and brutal suppression could not extinguish Syrians' demand for genuine independence."
+  },
+  "eg-trade-spread-islam": {
+   "upholds": [
+    "integrity",
+    "openness"
+   ],
+   "condemns": [],
+   "advocates": "Faith traveled on honest dealing and marriage, not armies."
+  },
+  "eg-tripartite-aggression-1956": {
+   "upholds": [
+    "self-sacrifice"
+   ],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "Egypt turned back the tripartite invasion through popular resistance at Port Said and through the invaders' own isolation and instability.",
+   "values_proposed": [
+    "resource-sovereignty"
+   ]
+  },
+  "eg-tulunid-state-ahmad-ibn-tulun": {
+   "upholds": [
+    "tolerance",
+    "just-rule"
+   ],
+   "condemns": [],
+   "advocates": "A ruler proves his legitimacy by protecting and compensating all his subjects, including those of other faiths, at his own expense."
+  },
+  "eg-tunisia-morocco-independence": {
+   "upholds": [
+    "liberation",
+    "national-unity"
+   ],
+   "condemns": [
+    "foreign-domination",
+    "disunity"
+   ],
+   "advocates": "France's strategy of dividing Arab from Berber ultimately failed, and both Tunisia and Morocco won independence through sustained national and international pressure."
+  },
+  "eg-umar-accountability": {
+   "upholds": [
+    "integrity",
+    "just-rule"
+   ],
+   "condemns": [],
+   "advocates": "A ruler may take nothing through his position — not even sweets."
+  },
+  "eg-umar-prayer-holy-sepulchre": {
+   "upholds": [
+    "tolerance",
+    "integrity"
+   ],
+   "condemns": [],
+   "advocates": "Umar refused to pray in the church so that no Muslim after him could take it."
+  },
+  "eg-urabi-revolt-failure": {
+   "upholds": [
+    "liberation"
+   ],
+   "condemns": [
+    "disunity",
+    "foreign-domination"
+   ],
+   "advocates": "The revolt fell not to British strength alone but to internal Egyptian division and great-power hostility to any national revolution."
+  },
+  "eg-vizier-charge-justice": {
+   "upholds": [
+    "just-rule"
+   ],
+   "condemns": [],
+   "advocates": "A judge who favors the powerful over the stranger commits tyranny against God."
+  },
+  "eg-women-ancient-egypt": {
+   "upholds": [
+    "women-rising"
+   ],
+   "condemns": [],
+   "advocates": "Ancient Egyptian women held real standing — as rulers, resistance figures, professionals, and property owners."
+  },
+  "eg-women-role-islamic-society": {
+   "upholds": [
+    "women-rising"
+   ],
+   "condemns": [],
+   "advocates": "Women are the equal halves of men — in war, scholarship, charity and rule."
+  },
+  "eg-ziryab-etiquette-europe": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "A single brilliant Muslim could singlehandedly civilize and educate the West in the everyday arts of living."
+  }
+ }
+}
