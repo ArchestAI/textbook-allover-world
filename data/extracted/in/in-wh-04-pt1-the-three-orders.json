@@ -1,0 +1,234 @@
+{
+ "_note": "Tier-3 audited (Claude); title.local set equal to title.en (English-medium NCERT book); locators reformatted to 'p. N'; forced theme tag removed from in-crusades-trade (empty > forced).",
+ "events": [
+  {
+   "id": "in-feudalism",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "The Emergence of Feudalism in Western Europe",
+    "local": "The Emergence of Feudalism in Western Europe"
+   },
+   "date": {
+    "start": 800,
+    "end": 1100,
+    "precision": "century",
+    "display": "9th–11th centuries"
+   },
+   "location": [
+    "Western and central Europe"
+   ],
+   "actors": [
+    "Lords of the manor",
+    "peasants (serfs)",
+    "kings",
+    "the Catholic Church"
+   ],
+   "summary_as_taught": "After the collapse of the Roman Empire, tribes adapted Roman institutions with customary rules, leading to a system called feudalism. This system was based on agricultural production around castles and manor houses, where lords held land cultivated by serfs who owed loyalty, goods, and services. Lords in turn pledged loyalty to greater lords and kings, and the Church supported this order, owning land itself and guiding people's behavior for the afterlife.",
+   "quote": {
+    "text": "Feudalism was marked by agricultural production around castles and ‘manor houses’, where lords of the manor possessed land that was cultivated by peasants (serfs) who pledged them loyalty, goods and services.",
+    "translation_en": "",
+    "locator": "p. 79"
+   },
+   "themes": [
+    "state-building"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter presents feudalism as a combination of Roman and tribal elements, emphasizing the role of the Church in maintaining social order. No positive or negative judgment is given, but the system is described as a natural adaptation to post-Roman conditions.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 78-85)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs103.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "in-crusades-trade",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "The Crusades and the Expansion of Mediterranean Trade",
+    "local": "The Crusades and the Expansion of Mediterranean Trade"
+   },
+   "date": {
+    "start": 1096,
+    "end": 1291,
+    "precision": "era",
+    "display": "11th–13th centuries"
+   },
+   "location": [
+    "Mediterranean basin, especially Venice and Genoa"
+   ],
+   "actors": [
+    "European kings",
+    "crusaders",
+    "Venetian and Genoese merchants"
+   ],
+   "summary_as_taught": "From the twelfth century, Mediterranean trade expanded through the commercial activities of Venice and Genoa. The Crusades, motivated by religious zeal and the lure of wealth, reinforced links between Europe and the eastern Mediterranean. Trade fairs and Baltic Sea commerce also grew, stimulated by population increase and the flow of goods from the Islamic world.",
+   "quote": {
+    "text": "Attracted by the lure of wealth in these areas, and inspired by the idea of freeing ‘holy places’ associated with Christ from Muslims, European kings reinforced links across the Mediterranean during the ‘crusades’.",
+    "translation_en": "",
+    "locator": "p. 79"
+   },
+   "themes": [],
+   "emphasis": 3,
+   "framing_notes": "The chapter frames the Crusades as a mix of economic and religious motives, emphasizing their role in connecting Europe with broader trading networks. The perspective is more about economic change than military conflict.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 78-85)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs103.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "crusades"
+   }
+  },
+  {
+   "id": "in-renaissance",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "The Renaissance: A New Look at Life and the World",
+    "local": "The Renaissance: A New Look at Life and the World"
+   },
+   "date": {
+    "start": 1300,
+    "end": 1500,
+    "precision": "century",
+    "display": "14th–15th centuries"
+   },
+   "location": [
+    "North Italian towns (e.g., Florence, Venice)"
+   ],
+   "actors": [
+    "Wealthy patrons",
+    "sculptors",
+    "painters",
+    "writers"
+   ],
+   "summary_as_taught": "From the fourteenth century, the Renaissance in north Italian towns marked a shift in attitudes: the wealthy became less concerned with life after death and more with the wonders of life itself. Influenced by Islamic art and Greek ideas coming via Byzantine trade, artists and writers became interested in humanity and the discovery of the world, leading to an explosion of creativity and scholarship.",
+   "quote": {
+    "text": "And from the fourteenth century (in what is called the ‘Renaissance’), especially in north Italian towns, the wealthy became less concerned with life after death and more with the wonders of life itself.",
+    "translation_en": "",
+    "locator": "p. 80"
+   },
+   "themes": [
+    "golden-age",
+    "knowledge-quest"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The textbook attributes the Renaissance partly to Islamic and Byzantine influences, presenting it as a break from medieval religiosity. The emphasis is on intellectual and artistic curiosity rather than political or economic changes.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 78-85)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs103.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "renaissance"
+   }
+  },
+  {
+   "id": "in-voyages-of-discovery",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "Voyages of Discovery: Columbus and da Gama Reach the Americas and India",
+    "local": "Voyages of Discovery: Columbus and da Gama Reach the Americas and India"
+   },
+   "date": {
+    "start": 1492,
+    "end": 1498,
+    "precision": "year",
+    "display": "1492–1498"
+   },
+   "location": [
+    "West Indies (Caribbean)",
+    "Calicut (Kozhikode), India",
+    "West African coast"
+   ],
+   "actors": [
+    "Christopher Columbus",
+    "Vasco da Gama",
+    "Spanish and Portuguese explorers"
+   ],
+   "summary_as_taught": "By the end of the fifteenth century, European voyages of discovery intensified. Columbus, seeking a western route to India, reached the West Indies in 1492. Vasco da Gama sailed around Africa to India in 1498, opening direct sea routes. These journeys were driven by demand for spices and the desire to find new lands, and they initiated sustained contact between Europe, Africa, Asia, and the Americas.",
+   "quote": {
+    "text": "Columbus attempted to find a western route to India and in 1492 reached the islands which the Europeans called the West Indies.",
+    "translation_en": "",
+    "locator": "p. 80"
+   },
+   "themes": [
+    "exploration"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter presents these voyages as part of a broader pattern of expanding horizons, but also notes the aggressive and monopolistic behavior of Europeans, e.g., the Portuguese attempt to establish monopolies in the Indian Ocean. The perspective is balanced, acknowledging both curiosity and force.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 78-85)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs103.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "columbian-exchange"
+   }
+  },
+  {
+   "id": "in-diseases-devastation-americas",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "European Diseases Devastate Indigenous Populations in the Americas",
+    "local": "European Diseases Devastate Indigenous Populations in the Americas"
+   },
+   "date": {
+    "start": 1492,
+    "end": 1600,
+    "precision": "era",
+    "display": "1492–c. 1600"
+   },
+   "location": [
+    "Americas"
+   ],
+   "actors": [
+    "European explorers and colonists",
+    "indigenous peoples"
+   ],
+   "summary_as_taught": "Alongside exploration and conquest, European diseases such as smallpox and measles devastated indigenous populations in the Americas. The chapter highlights that over 90 per cent of people in some areas died by the end of the sixteenth century, a demographic catastrophe that fundamentally changed the region. The diseases were an unintended but devastating consequence of contact.",
+   "quote": {
+    "text": "At the same time the diseases the Europeans brought devastated the populations, leading to the death of over 90 per cent of the people in some areas by the end of the sixteenth century.",
+    "translation_en": "",
+    "locator": "p. 82"
+   },
+   "themes": [
+    "endurance"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter presents this as a tragic outcome of encounter, noting that enemies of the Aztecs sometimes used Europeans to challenge Aztec power, but the primary impact was demographic collapse. No explicit moral judgment, but the scale of death is emphasized.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 78-85)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs103.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "columbian-exchange"
+   }
+  }
+ ]
+}

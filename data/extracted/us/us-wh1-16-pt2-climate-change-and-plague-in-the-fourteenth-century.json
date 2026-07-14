@@ -50,7 +50,8 @@
       },
       "status": "verified",
       "alignment": {
-        "wikidata": "Q12548"
+        "wikidata": "Q12548",
+        "global_key": "black-death"
       }
     },
     {
@@ -109,7 +110,10 @@
         "url": "https://openstax.org/details/books/world-history-volume-1",
         "kind": "commercial-textbook"
       },
-      "status": "verified"
+      "status": "verified",
+      "alignment": {
+        "global_key": "black-death"
+      }
     },
     {
       "id": "us-black-death-asia",
@@ -163,7 +167,10 @@
         "url": "https://openstax.org/details/books/world-history-volume-1",
         "kind": "commercial-textbook"
       },
-      "status": "verified"
+      "status": "verified",
+      "alignment": {
+        "global_key": "black-death"
+      }
     },
     {
       "id": "us-feudalism-decline-peasant-rebellion",

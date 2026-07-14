@@ -14,8 +14,17 @@
     "precision": "era",
     "display": "Prehistory through 1000 BCE"
    },
-   "location": ["Africa", "Sahara", "Kalahari", "Congo rainforest", "Sahel", "Nile River"],
-   "actors": ["African peoples"],
+   "location": [
+    "Africa",
+    "Sahara",
+    "Kalahari",
+    "Congo rainforest",
+    "Sahel",
+    "Nile River"
+   ],
+   "actors": [
+    "African peoples"
+   ],
    "summary_as_taught": "Africa's more than eleven million square miles span deserts, rainforest, savanna, and Mediterranean climate, and the textbook treats this diversity as the key that unlocks the continent's early history: well-watered zones like the savanna and coastal fringes fostered settled communities, while arid transitional belts like the Sahel favored seminomadic herding. The Nile's predictable floods let Egyptian civilization build cities and leave a written record in hieroglyphs, while the Congo's tropical rainforest — the world's second-largest — produced societies whose moist climate preserved no such written record, only oral tradition; the Sahara itself was a lush, cattle-herding monsoon landscape after the last Ice Age before a great drying between 6000 and 2500 BCE turned it into the world's largest desert, where today over three-quarters of the population lives in oases covering just 0.02 percent of its land.",
    "quote": {
     "text": "The Nile River and its predictable flood patterns allowed Egyptian civilization to flourish for centuries. [...] The Congo, however, flows through a tropical region, where dense forests created a very different kind of society, and the moist environment did not allow for recorded history but rather oral stories passed down through generations.",
@@ -45,15 +54,32 @@
     "precision": "era",
     "display": "Practices attested from c. 5500 BCE rock art through 20th-century ethnography"
    },
-   "location": ["Cameroon", "Gabon", "northern Congo", "Kalahari Desert", "South Africa"],
-   "actors": ["Baka people", "San people", "Cagn", "Hei-tusi", "Jengi", "Kamba"],
+   "location": [
+    "Cameroon",
+    "Gabon",
+    "northern Congo",
+    "Kalahari Desert",
+    "South Africa"
+   ],
+   "actors": [
+    "Baka people",
+    "San people",
+    "Cagn",
+    "Hei-tusi",
+    "Jengi",
+    "Kamba"
+   ],
    "summary_as_taught": "The textbook profiles two African hunter-gatherer peoples as living examples of a stage of human society: the rainforest-dwelling Baka of Central Africa, who build and abandon single-family huts within a week to follow food, hunt with poison-tipped arrows, and practice animism centered on Kamba the creator and Jengi, protector of the forest they depend on; and the San of the Kalahari, seminomadic and polytheistic, whose entire pantheon — the supreme hunt-god Cagn, the hero-god Hei-tusi, and lesser predator and trickster spirits — exists to serve the hunt that their arid environment makes essential. The San's central ritual, the trance or 'curing' dance, has a shaman hunt a 'power animal' like an antelope for its spiritually potent fat, then dance all night around a fire of clapping women until entering a trance believed to grant healing or out-of-body power — a practice depicted in San rock art and invoked especially 'at times of great social stress.'",
    "quote": {
     "text": "The hunt is a key part of San society, and all the San gods have jobs related to it. The supreme deity Cagn ensures a successful hunt, often by protecting the San hunters from animals or people who could endanger the hunt.",
     "locator": "Chapter 9, Section 9.1 (Types of Ancient African Societies), p. 376"
    },
-   "themes": ["common-life"],
-   "themes_proposed": ["animist-cosmology"],
+   "themes": [
+    "common-life"
+   ],
+   "themes_proposed": [
+    "animist-cosmology"
+   ],
    "emphasis": 3,
    "framing_notes": "The textbook treats Baka and San spiritual life with ethnographic specificity rather than as generic 'primitive religion' — naming specific deities, rituals, and social structures (including gendered divisions of labor) and tying religious practice directly to the demands of each people's environment (forest protection for the Baka, hunting success for the San). It generalizes briefly to shared features of pre-Judaic, pre-Christian, pre-Islamic African religions — polytheism, a distant supreme being, ancestor veneration — before returning to San specifics.",
    "source": {
@@ -77,8 +103,18 @@
     "precision": "era",
     "display": "c. 9000–1000 BCE"
    },
-   "location": ["Africa", "Nile River", "Eastern Sahara", "Niger River", "West Africa"],
-   "actors": ["Nilo-Saharan peoples", "Niger-Congo peoples", "Egyptians"],
+   "location": [
+    "Africa",
+    "Nile River",
+    "Eastern Sahara",
+    "Niger River",
+    "West Africa"
+   ],
+   "actors": [
+    "Nilo-Saharan peoples",
+    "Niger-Congo peoples",
+    "Egyptians"
+   ],
    "summary_as_taught": "The textbook holds that African agriculture arose independently in three places, resisting a single-origin story: along the Nile after 7000 BCE (wheat, barley, sheep, goats, cattle, likely from southwest Asia, that 'put Egypt on the path to greatness'); in the eastern Sahara from about 9000 BCE, where Nilo-Saharan peoples domesticated sorghum, pearl millet, and cattle during a millennia-long wet phase that had turned the Sahara into lakes and grassland since 11,000 BCE; and in the Niger River bend of West Africa, where Niger-Congo peoples domesticated yams, oil palm, and a uniquely African rice by 3000 BCE. Bronze technology, arriving in Egypt from the Near East just before 3000 BCE and spreading south and west, then deepened farming's impact — ox-drawn bronze plows could turn soil that wooden tools could only scratch.",
    "quote": {
     "text": "During this period, monsoon-like weather conditions prevailed, drenching the region of the Sahara and creating lakes and a lush landscape covered in grasses and acacia forests that was home to countless varieties of wildlife.",
@@ -93,7 +129,10 @@
     "year": 2024,
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "alignment": {
+    "global_key": "neolithic-revolution"
+   }
   },
   {
    "id": "us-iron-age-africa-independent-development",
@@ -108,14 +147,26 @@
     "precision": "era",
     "display": "c. 1500 BCE (discovery)–500 BCE (Nok culture)"
    },
-   "location": ["Central Africa", "Chad", "Central African Republic", "South Sudan", "Nigeria"],
-   "actors": ["African ironworkers", "Nok culture", "Bantu"],
+   "location": [
+    "Central Africa",
+    "Chad",
+    "Central African Republic",
+    "South Sudan",
+    "Nigeria"
+   ],
+   "actors": [
+    "African ironworkers",
+    "Nok culture",
+    "Bantu"
+   ],
    "summary_as_taught": "Historians long assumed ironworking spread to Africa from Egypt or from Turkey (long credited as its origin around 1500 BCE); the textbook reports that the current scholarly consensus instead has iron smelting developed independently in Central Africa — modern Chad, the Central African Republic, and South Sudan — around the same era, possibly discovered as a byproduct of firing ceramics, and preexisting Egypt's own iron use by centuries. The technology spread west, reaching the Nok culture of West Africa by 500 BCE, who used it first for jewelry and then for farm tools and weapons; iron axes and plows then let people clear rainforest, dig deeper irrigation furrows, and open migration corridors between previously isolated regions — advances that, carried by migrating Bantu speakers, spread ironworking, new languages, and Neolithic-style domestication together across equatorial and southern Africa.",
    "quote": {
     "text": "However, new evidence suggests that the discovery of iron metallurgy happened in Central Africa—modern Chad, the Central African Republic, and South Sudan—around the same time, likely as a by-product of firing ceramics.",
     "locator": "Chapter 9, Section 9.2 (The Iron Age in Africa, \"Beyond the Book\"), p. 380"
    },
-   "themes": ["critical-eye"],
+   "themes": [
+    "critical-eye"
+   ],
    "emphasis": 4,
    "framing_notes": "This 'Beyond the Book' box is explicitly built as a corrective to an older, Eurocentric-diffusionist assumption ('for many years, modern historians assumed... The prevailing consensus now, however...'), modeling revision of received wisdom in light of new evidence rather than presenting settled fact.",
    "source": {
@@ -139,14 +190,30 @@
     "precision": "era",
     "display": "c. 3000 BCE–500 CE"
    },
-   "location": ["West and Central Africa", "Nigeria", "Cameroon", "Great Lakes region", "Zambezi valley", "South Africa"],
-   "actors": ["Bantu speakers", "proto-Bantu", "Urewe culture", "San", "Khoekhoe"],
+   "location": [
+    "West and Central Africa",
+    "Nigeria",
+    "Cameroon",
+    "Great Lakes region",
+    "Zambezi valley",
+    "South Africa"
+   ],
+   "actors": [
+    "Bantu speakers",
+    "proto-Bantu",
+    "Urewe culture",
+    "San",
+    "Khoekhoe"
+   ],
    "summary_as_taught": "'Bantu' is a linguist's label — from ntu ('people') plus the plural ba- — for a Niger-Congo language subfamily of over four hundred languages descended from a single proto-Bantu tongue spoken by Neolithic farmers between modern Nigeria and Cameroon. The textbook explicitly revises an older model of the Bantu migrations (recent, violent conquest) in favor of a slower, thousands-of-years, multi-wave spread beginning around 3000-2000 BCE, in which small farming groups integrated and intermarried into the hunter-gatherer communities they met; an eastern stream reached the iron-smelting Urewe culture of the Great Lakes around 1500 BCE and pushed south through Malawi and Mozambique by the seventh century, while a slower western stream moved down the coast into Congo and the Zambezi valley, the two converging there and covering the continent's tropical rainforest by the sixth century and its southern savanna soon after. Contact with peoples already living in these regions — including the San and the Khoekhoe — was, the textbook stresses, 'complex,' mixing genuine cultural exchange (Bantu languages borrowed cattle-herding vocabulary, and even the click sounds, of Khoisan speakers) with eventual displacement of San and Khoekhoe communities as Iron Age farmers came to dominate.",
    "quote": {
     "text": "It is generally accepted today that the original proto-Bantu speakers emerged and lived in the area between modern-day Nigeria and Cameroon in West and Central Africa.",
     "locator": "Chapter 9, Section 9.2 (The Bantu Migrations), p. 381"
    },
-   "themes": ["exploration", "ethnic-fusion"],
+   "themes": [
+    "exploration",
+    "ethnic-fusion"
+   ],
    "emphasis": 5,
    "framing_notes": "The textbook is unusually explicit about revising its own field's older, more violent 'conquest' model of Bantu expansion into one of gradual integration and intermarriage, while still not romanticizing the outcome — it names actual displacement of San and Khoekhoe peoples alongside the genuine linguistic and cultural borrowing (cattle vocabulary, click consonants) that resulted. Note: this narrative crosses the chapter-file boundary between Part 1 and Part 2 of the sourced chapter; its concluding paragraphs on assimilation and displacement are drawn from the opening lines of the Part 2 source file, which is this same section's direct continuation (9.2 ends and 9.3, on Kush, begins only after this material).",
    "source": {

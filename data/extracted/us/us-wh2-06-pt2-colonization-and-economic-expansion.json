@@ -143,7 +143,10 @@
     "url": "https://openstax.org/details/books/world-history-volume-2",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "alignment": {
+    "global_key": "first-opium-war"
+   }
   },
   {
    "id": "us-second-opium-war",
@@ -191,7 +194,10 @@
     "url": "https://openstax.org/details/books/world-history-volume-2",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "alignment": {
+    "global_key": "second-opium-war"
+   }
   },
   {
    "id": "us-indian-mutiny-1857",

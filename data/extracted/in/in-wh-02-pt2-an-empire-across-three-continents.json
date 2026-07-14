@@ -1,0 +1,288 @@
+{
+ "_note": "Tier-3 audited (Claude). title.local set equal to title.en on all events (fixing fabricated Hindi translations — English-medium NCERT book, per rubric); source.year 2022->2026 and en-dash 'pp. 44–57' normalized to hyphen 'pp. 44-57' across the board. Forced themes removed: 'power-hunger'+'defeat-reckoning' dropped from in-third-century-crisis (India narrates Rome's crisis as a third party, not its own remembered defeat — empty beats forced); 'women-rising' dropped from in-roman-women-family (no woman is shown leading; candidate 'law-versus-lived-reality' logged in themes_proposed instead); 'endurance' swapped for 'common-life' on in-roman-slavery-labour; 'builders' dropped from in-roman-olive-oil-trade; 'liberation' dropped from in-late-antiquity-transformation (the conquered were not throwing off a ruler, they were being conquered by one). Quote on in-roman-slavery-labour trimmed from 3 to 2 sentences (rubric cap). Section-heading completeness check: the 'Social Hierarchies' section (Tacitus's classes, the late aristocracy, and Roman law/Ambrose confronting emperors) had zero event coverage -- authored in-roman-law-checks-emperors to close it.",
+ "events": [
+  {
+   "id": "in-third-century-crisis",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "The Third-Century Crisis",
+    "local": "The Third-Century Crisis"
+   },
+   "date": {
+    "start": 233,
+    "end": 280,
+    "precision": "era",
+    "display": "233–280 CE"
+   },
+   "location": [
+    "Roman frontiers: Rhine, Danube, Euphrates; Iran"
+   ],
+   "actors": [
+    "Shapur I",
+    "the Alamanni",
+    "the Franks",
+    "the Goths",
+    "Roman emperors (25 in 47 years)"
+   ],
+   "summary_as_taught": "The textbook describes how the Roman Empire faced internal strains from the 230s, fighting on multiple fronts simultaneously. A new Sasanian dynasty in Iran rapidly expanded, with Shapur I claiming annihilation of a Roman army of 60,000 and capturing Antioch. Germanic tribal confederacies invaded the Rhine and Danube frontiers, leading to repeated invasions and forced abandonment of territory. The rapid succession of 25 emperors in 47 years is presented as a symptom of the empire's strains.",
+   "quote": {
+    "text": "In a famous rock inscription cut in three languages, Shapur I, the Iranian ruler, claimed he had annihilated a Roman army of 60,000 and even captured the eastern capital of Antioch.",
+    "translation_en": "",
+    "locator": "p. 44"
+   },
+   "themes": [],
+   "emphasis": 4,
+   "framing_notes": "The chapter frames the crisis as the first major sign of internal strain, emphasizing military defeats and political instability. Shapur I's claim is presented as a famous inscription, highlighting external threat. Divergence-watch: this is Rome's crisis narrated from the losing side — Shapur I's own rock inscription is quoted as an enemy's boast, not a national triumph. Iran's own textbook can be expected to teach this same moment as a golden-age victory (new-key candidate: shapur-i-vs-rome) — a clean divergence pair once checked against Iran's Sasanian-era chapter.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 44-57)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs102.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "in-roman-women-family",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "Roman Women and Family",
+    "local": "Roman Women and Family"
+   },
+   "date": {
+    "start": -100,
+    "end": 400,
+    "precision": "era",
+    "display": "1st century BCE – 4th century CE"
+   },
+   "location": [
+    "Roman Empire",
+    "North Africa"
+   ],
+   "actors": [
+    "Augustine of Hippo",
+    "Roman women",
+    "fathers"
+   ],
+   "summary_as_taught": "The textbook discusses the nuclear family, marriage where wives retained property rights, ease of divorce, and the age gap. It notes that women could own property independently and were legal entities separate from their husbands. However, it also recounts Augustine's description of his mother being beaten by his father, indicating domestic violence was common. Fathers had extensive control over children, including the power to expose unwanted infants.",
+   "quote": {
+    "text": "Augustine, the great Catholic bishop who spent most of his life in North Africa, tells us that his mother was regularly beaten by his father and that most other wives in the small town where he grew up had similar bruises to show!",
+    "translation_en": "",
+    "locator": "p. 45"
+   },
+   "themes": [],
+   "emphasis": 3,
+   "framing_notes": "The section presents a nuanced view: legal independence vs. social reality of domination. The quote from Augustine is used as evidence of normalised domestic violence.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 44-57)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs102.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "themes_proposed": [
+    "law-versus-lived-reality"
+   ]
+  },
+  {
+   "id": "in-roman-olive-oil-trade",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "Economic Expansion and the Olive Oil Trade",
+    "local": "Economic Expansion and the Olive Oil Trade"
+   },
+   "date": {
+    "start": 100,
+    "end": 200,
+    "precision": "era",
+    "display": "1st–2nd centuries CE"
+   },
+   "location": [
+    "Spain",
+    "North Africa",
+    "Italy",
+    "Mediterranean"
+   ],
+   "actors": [
+    "Spanish olive growers",
+    "North African producers",
+    "archaeologists"
+   ],
+   "summary_as_taught": "The textbook describes a sophisticated economic infrastructure with harbours, mines, and factories. Wine, olive oil, and wheat were traded in huge quantities, with Spanish olive oil reaching a peak in 140–160 CE. Archaeologists study amphorae (like Dressel 20) to map trade networks, showing competition among regions. The Spanish success was later overtaken by North African, then Eastern producers.",
+   "quote": {
+    "text": "Monte Testaccio in Rome is said to contain the remnants of over 50 million vessels!",
+    "translation_en": "",
+    "locator": "p. 46"
+   },
+   "themes": [
+    "knowledge-quest"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The chapter highlights how archaeological evidence (amphorae) reconstructs economic history, a 'detective' work. It shows competition and regional prosperity fluctuations.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 44-57)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs102.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "in-roman-slavery-labour",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "Slavery and Labour Control in the Roman Empire",
+    "local": "Slavery and Labour Control in the Roman Empire"
+   },
+   "date": {
+    "start": 100,
+    "end": 400,
+    "precision": "era",
+    "display": "1st–4th centuries CE"
+   },
+   "location": [
+    "Roman Empire",
+    "Alexandria",
+    "Egypt"
+   ],
+   "actors": [
+    "Lucius Pedanius Secundus",
+    "Tacitus",
+    "Columella",
+    "Pliny the Elder",
+    "Augustine",
+    "slaves",
+    "wage labourers"
+   ],
+   "summary_as_taught": "The textbook explains that slavery was deeply rooted and not challenged by Christianity. It describes the brutal treatment of slaves, including the execution of all slaves in a household when one murdered the master (the Pedanius Secundus case). Techniques of labour control included gang labour, branding, debt bondage, and strict supervision. The text notes that free wage labour was also used, especially when cheaper.",
+   "quote": {
+    "text": "After the murder, ancient custom required that every slave residing under the same roof must be executed. But a crowd gathered, eager to save so many innocent lives; and rioting began.",
+    "translation_en": "",
+    "locator": "p. 49"
+   },
+   "themes": [
+    "justice-cry",
+    "common-life"
+   ],
+   "emphasis": 5,
+   "framing_notes": "This is the emotional peak: a vivid account of mass execution of slaves and popular resistance. The textbook presents the incident to illustrate both the harshness of slave law and the compassion of ordinary people.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 44-57)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs102.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "in-late-antiquity-transformation",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "Late Antiquity: Diocletian, Constantine, and the Rise of Islam",
+    "local": "Late Antiquity: Diocletian, Constantine, and the Rise of Islam"
+   },
+   "date": {
+    "start": 284,
+    "end": 642,
+    "precision": "era",
+    "display": "284–642 CE"
+   },
+   "location": [
+    "Roman Empire",
+    "Constantinople",
+    "Near East",
+    "Arabia"
+   ],
+   "actors": [
+    "Diocletian",
+    "Constantine",
+    "Justinian",
+    "Muhammad",
+    "Arabs",
+    "Sasanians"
+   ],
+   "summary_as_taught": "The textbook covers Diocletian's reorganization (abandoning territories, fortifying frontiers), Constantine's innovations (gold solidus, new capital at Constantinople, conversion to Christianity), and the Christianization of the empire. It describes the prosperity of the East, the fragmentation of the West, and finally the expansion of Islam in the 630s–640s, which conquered large parts of the eastern Roman and Sasanian empires.",
+   "quote": {
+    "text": "The expansion of Islam from its beginnings in Arabia has been called 'the greatest political revolution ever to occur in the history of the ancient world'.",
+    "translation_en": "",
+    "locator": "p. 55"
+   },
+   "themes": [
+    "reform",
+    "golden-age"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter ends with Islam's rise as the final major blow, emphasizing its revolutionary impact. The quote is from a historian, framing it as the greatest political revolution. The chapter presents this as a pivotal transformation leading to the medieval world. This closes the chapter with Islam's expansion narrated from the receiving empire's own historiography — a sixth angle on the registered rise-of-islam thread (Turkey's inside-the-faith telling, Ethiopia's hijra-refuge pride, Japan's expansion-and-jizya, Iran's revelation-to-conquest arc): here the empire that lost the provinces calls it, via a Western historian, 'the greatest political revolution ever to occur in the history of the ancient world.' (alignment-suggestion: also=[\"rise-of-islam\"]).",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 44-57)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs102.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "fall-of-western-rome"
+   }
+  },
+  {
+   "id": "in-roman-law-checks-emperors",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "Roman Law as a Check on Even the Emperor",
+    "local": "Roman Law as a Check on Even the Emperor"
+   },
+   "date": {
+    "start": 300,
+    "end": 400,
+    "precision": "era",
+    "display": "4th century CE"
+   },
+   "location": [
+    "Roman Empire",
+    "Milan (Ambrose)"
+   ],
+   "actors": [
+    "Tacitus (historian)",
+    "Bishop Ambrose",
+    "Roman emperors",
+    "the humiliores (lower classes)"
+   ],
+   "summary_as_taught": "The chapter maps Roman society's hierarchy from Tacitus's account — senators, equestrians, respectable clients, the 'unkempt' lower orders, and slaves — through to the late empire's merged aristocracy, which by then drew half its families from Africa and the East. Despite the era's authoritarian rule, ready to meet protest with violence, the book stresses that a strong tradition of Roman law had emerged by the fourth century, one that genuinely constrained even the most powerful rulers. It offers Bishop Ambrose confronting emperors over their harsh treatment of civilians as proof the law was more than a formality.",
+   "quote": {
+    "text": "Emperors were not free to do whatever they liked, and the law was actively used to protect civil rights. That is why in the later fourth century it was possible for powerful bishops like Ambrose to confront equally powerful emperors when they were excessively harsh or repressive in their handling of the civilian population.",
+    "translation_en": "",
+    "locator": "p. 53"
+   },
+   "themes": [
+    "rule-of-law",
+    "justice-cry"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The book treats 'criticism' — historians and intellectuals denouncing corruption, bishops confronting emperors — as 'a remarkable feature of the classical world', an aside that pushes against a simple picture of untrammeled imperial power. This is the same rule-of-law spirit China's own textbook attaches to Hammurabi's stele and Egypt attaches to its own legislative memory — a third lane for that theme (already promoted, no new promotion needed). Author-added event: the 'Social Hierarchies' section had zero event coverage in the draft (section-heading completeness check).",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 44-57)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs102.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  }
+ ]
+}

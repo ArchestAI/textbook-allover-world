@@ -1,0 +1,327 @@
+{
+ "_note": "Tier-3 audited. Source-block normalized to the pre-2022 manifest convention; two authored events added (Inca civilisation, voyages-of-exploration motives) after a section-heading completeness check found 'The Incas of Peru' and 'Voyages of Exploration by Europeans' had no dedicated event.",
+ "events": [
+  {
+   "id": "in-arawak-lucayos",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "The Arawak Lucayos and Columbus's First Contact (1492)",
+    "local": "अरावक लुकायोस और कोलंबस का पहला संपर्क"
+   },
+   "date": {
+    "start": 1492,
+    "precision": "year",
+    "display": "12 October 1492"
+   },
+   "location": [
+    "Guanahani, Bahamas (Caribbean)"
+   ],
+   "actors": [
+    "Christopher Columbus",
+    "Arawak Lucayos"
+   ],
+   "summary_as_taught": "The Arawak Lucayos were generous people who welcomed Columbus and shared their possessions freely. They were skilled boat-builders, living by hunting, fishing and agriculture. Within twenty-five years of contact, the Arawaks were nearly extinct due to Spanish brutality, forced labour and diseases like smallpox. The chapter uses their fate to illustrate the tragic consequences of European encounter.",
+   "quote": {
+    "text": "They are so ingenuous and free with all they have, that no one would believe it who has not seen of it, anything they possess, if it be asked of them, they never say no, on the contrary, they invite you to share it and show as much love as if their hearts went with it.",
+    "translation_en": "",
+    "locator": "p. 175"
+   },
+   "themes": [
+    "generosity",
+    "defeat-reckoning"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Emphasizes the contrast between Arawak generosity and Spanish greed. Highlights the rapid demographic collapse due to disease and violence. The chapter uses Columbus's own log to show the initial peaceful contact, then quickly moves to destruction. This theme was removed from the current (post-2022 'rationalisation') edition of the book; extracted from the archived pre-2022 edition as curricular-omission data.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI, pre-2022 edition) (pp. 168-184)",
+    "publisher": "NCERT",
+    "year": 2020,
+    "grade": "Class XI",
+    "url": "https://web.archive.org/web/20200615215721/http://ncert.nic.in/textbook/pdf/kehs1dd.zip",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "columbian-exchange"
+   }
+  },
+  {
+   "id": "in-aztec-empire",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "The Aztec Empire: Tenochtitlan and Chinampas",
+    "local": "एज़्टेक साम्राज्य: तेनोच्तितलान और चिनम्पास"
+   },
+   "date": {
+    "start": 1325,
+    "precision": "year",
+    "display": "1325 (founding of Tenochtitlan)"
+   },
+   "location": [
+    "Tenochtitlan, Lake Mexico (Central America)"
+   ],
+   "actors": [
+    "Aztec people",
+    "Montezuma"
+   ],
+   "summary_as_taught": "The Aztecs built their capital Tenochtitlan on artificial islands (chinampas) in Lake Mexico, with canals and monumental architecture. The city was five times larger than Madrid with 100,000 inhabitants. Aztec society was hierarchical, with schools for all children, and the empire relied on tribute from conquered peoples. The chapter notes the empire's strain before Spanish arrival.",
+   "quote": {
+    "text": "These great towns and buildings rising from the water all made of stone, seemed like an enchanted vision from the tale of Amadis.",
+    "translation_en": "",
+    "locator": "p. 177"
+   },
+   "themes": [
+    "builders",
+    "golden-age"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter presents Aztec achievements in urban planning, agriculture, and education with admiration. It also mentions the empire's hierarchical structure and the discontent among subject peoples, setting up the later conquest. This theme was removed from the current (post-2022 'rationalisation') edition of the book; extracted from the archived pre-2022 edition as curricular-omission data.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI, pre-2022 edition) (pp. 168-184)",
+    "publisher": "NCERT",
+    "year": 2020,
+    "grade": "Class XI",
+    "url": "https://web.archive.org/web/20200615215721/http://ncert.nic.in/textbook/pdf/kehs1dd.zip",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "in-cortes-conquest",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "Cortes and the Fall of Tenochtitlan (1519–1521)",
+    "local": "कोर्टेस और तेनोच्तितलान का पतन"
+   },
+   "date": {
+    "start": 1519,
+    "end": 1521,
+    "precision": "year",
+    "display": "1519–1521"
+   },
+   "location": [
+    "Tenochtitlan, Mexico"
+   ],
+   "actors": [
+    "Hernan Cortes",
+    "Montezuma",
+    "Dona Marina (Malinche)",
+    "Cuatemoc"
+   ],
+   "summary_as_taught": "Cortes conquered Mexico ruthlessly, exploiting alliances with discontent tribes like the Tlaxcalans. Montezuma welcomed Cortes, believing him a god, but was taken hostage. After a Spanish massacre during a festival, the Aztecs rebelled and drove the Spanish out during the Night of Tears. Smallpox devastated the Aztecs, and after a siege, Cuatemoc surrendered in 1521.",
+   "quote": {
+    "text": "It was as though Tenochtitlan had given shelter to a monster. The people of Tenochtitlan felt as if everyone had eaten stupefying mushrooms... as if they had seen something astonishing.",
+    "translation_en": "",
+    "locator": "p. 178"
+   },
+   "themes": [
+    "power-hunger",
+    "defeat-reckoning"
+   ],
+   "emphasis": 5,
+   "framing_notes": "This is the emotional peak of the chapter, highlighting Spanish treachery and Aztec terror. The chapter includes both Spanish and indigenous perspectives, emphasizing the role of Dona Marina as interpreter (and the negative term 'Malinche'). The conquest is presented as a tragic, brutal event. Divergence-watch: this is the same event Mexico's own textbooks teach as the conquest-of-mexico key (catastrophe and the birth of a mestizo nation, Cuauhtemoc the hero) — India's telling shares Mexico's sympathy for the Aztecs but lacks Mexico's national-founding frame. This theme was removed from the current (post-2022 'rationalisation') edition of the book; extracted from the archived pre-2022 edition as curricular-omission data.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI, pre-2022 edition) (pp. 168-184)",
+    "publisher": "NCERT",
+    "year": 2020,
+    "grade": "Class XI",
+    "url": "https://web.archive.org/web/20200615215721/http://ncert.nic.in/textbook/pdf/kehs1dd.zip",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "conquest-of-mexico"
+   }
+  },
+  {
+   "id": "in-pizarro-inca",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "Pizarro, Atahualpa, and the Fall of the Inca Empire (1532)",
+    "local": "पिज़ारो, अटाहुल्पा और इंका साम्राज्य का पतन"
+   },
+   "date": {
+    "start": 1532,
+    "precision": "year",
+    "display": "1532 (capture of Atahualpa)"
+   },
+   "location": [
+    "Cajamarca, Peru"
+   ],
+   "actors": [
+    "Francisco Pizarro",
+    "Atahualpa"
+   ],
+   "summary_as_taught": "Pizarro captured the Inca king Atahualpa after a trap and demanded ransom. Atahualpa offered a roomful of gold, the most extravagant ransom in history, but Pizarro executed him anyway. The Spanish then looted and enslaved the Incas, causing uprisings. The chapter notes the Incas' magnificent architecture and roads, but emphasizes the greed and brutality of the conquerors.",
+   "quote": {
+    "text": "The king offered a roomful of gold as ransom for his release – the most extravagant ransom recorded in history – but Pizarro did not honour his promise.",
+    "translation_en": "",
+    "locator": "p. 180"
+   },
+   "themes": [
+    "power-hunger",
+    "foreign-exploitation"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter contrasts Inca civilization with Spanish greed. It highlights the Inca's advanced agriculture and architecture, but also the vulnerability of their centralized system. The treachery and exploitation are clearly condemned. This theme was removed from the current (post-2022 'rationalisation') edition of the book; extracted from the archived pre-2022 edition as curricular-omission data.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI, pre-2022 edition) (pp. 168-184)",
+    "publisher": "NCERT",
+    "year": 2020,
+    "grade": "Class XI",
+    "url": "https://web.archive.org/web/20200615215721/http://ncert.nic.in/textbook/pdf/kehs1dd.zip",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "conquest-of-peru"
+   }
+  },
+  {
+   "id": "in-african-slavery-brazil",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "The African Slave Trade to Brazil (c. 1550–1888)",
+    "local": "ब्राज़ील में अफ़्रीकी दास व्यापार"
+   },
+   "date": {
+    "start": 1550,
+    "end": 1888,
+    "precision": "era",
+    "display": "c. 1550 – 1888 (abolition in Brazil)"
+   },
+   "location": [
+    "Brazil",
+    "West Africa",
+    "Atlantic Ocean"
+   ],
+   "actors": [
+    "African slaves",
+    "Portuguese settlers",
+    "Jesuits (Antonio Vieira)",
+    "Olaudah Equiano"
+   ],
+   "summary_as_taught": "When native Americans resisted enslavement, Europeans turned to Africa. Over 3.6 million African slaves were imported into Brazil, half of all slaves to the Americas. Conditions were horrific, and Jesuits like Antonio Vieira criticized slavery. The chapter includes debates on African slavery, noting that slaves in Africa were treated differently than in the Americas. The slave trade is presented as a brutal consequence of European colonization.",
+   "quote": {
+    "text": "There is no greater curse on a home or family than to be unjustly supported by the sweat of others!",
+    "translation_en": "",
+    "locator": "p. 182"
+   },
+   "themes": [
+    "justice-cry",
+    "foreign-exploitation"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter connects the slave trade to capitalist expansion. It includes criticism from Jesuits and the debate over African slavery. The quote from Vieira underscores moral condemnation. The chapter also mentions the scale and longevity of the slave trade. This theme was removed from the current (post-2022 'rationalisation') edition of the book; extracted from the archived pre-2022 edition as curricular-omission data.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI, pre-2022 edition) (pp. 168-184)",
+    "publisher": "NCERT",
+    "year": 2020,
+    "grade": "Class XI",
+    "url": "https://web.archive.org/web/20200615215721/http://ncert.nic.in/textbook/pdf/kehs1dd.zip",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "atlantic-slave-trade"
+   }
+  },
+  {
+   "id": "in-inca-civilisation",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "The Inca Empire: Roads, Terraces, and the Quipu",
+    "local": "इंका साम्राज्य: सड़कें, सीढ़ीदार खेत और किपु"
+   },
+   "date": {
+    "start": 1200,
+    "end": 1525,
+    "precision": "era",
+    "display": "12th century – early 16th century (before the Spanish conquest)"
+   },
+   "location": [
+    "Cuzco, Peru",
+    "Andes mountains (Ecuador to Chile)"
+   ],
+   "actors": [
+    "Manco Capac",
+    "Inca rulers",
+    "Quechua-speaking peoples"
+   ],
+   "summary_as_taught": "The largest indigenous civilisation of South America, the Inca empire stretched 3,000 miles from Ecuador to Chile, ruled from Cuzco by a king regarded as the highest authority, with conquered peoples absorbed and required to speak Quechua. The Incas were magnificent builders — roads through the mountains, dry-stone forts whose blocks needed no mortar — and terraced the Andean hillsides to master difficult soil. They had no system of writing, keeping records instead on the knotted cords of the quipu, which some scholars suggest concealed a hidden code. The chapter closes this admiring account with a counter-note: the Chilean poet Pablo Neruda's poem is quoted to remind readers of the forced labour behind the empire's wonders.",
+   "quote": {
+    "text": "However, there are some like the Chilean poet Neruda, who thought of the hours of hard work that thousands of people must have been forced to put in.",
+    "translation_en": "",
+    "locator": "p. 173"
+   },
+   "themes": [
+    "builders",
+    "critical-eye"
+   ],
+   "emphasis": 3,
+   "framing_notes": "AUTHORED by the Tier-3 auditor: the draft's five events all clustered on the Caribbean/Aztec/conquest narrative and left the chapter's own 'The Incas of Peru' section (Cuzco, roads, quipu, the Neruda poem) with no dedicated event — a section-heading completeness gap. The chapter admires Inca engineering and terracing, treats the quipu as a possible hidden code rather than mere accounting, then interrupts its own admiration with Neruda's 'The Heights of Machu Picchu' — a rare moment where the textbook lets literature complicate a history of monuments. This theme was removed from the current (post-2022 'rationalisation') edition of the book; extracted from the archived pre-2022 edition as curricular-omission data.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI, pre-2022 edition) (pp. 168-184)",
+    "publisher": "NCERT",
+    "year": 2020,
+    "grade": "Class XI",
+    "url": "https://web.archive.org/web/20200615215721/http://ncert.nic.in/textbook/pdf/kehs1dd.zip",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "in-iberian-voyages-motives",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "Why Spain and Portugal Led the Voyages of Exploration",
+    "local": "स्पेन और पुर्तगाल अन्वेषण की यात्राओं में अग्रणी क्यों थे"
+   },
+   "date": {
+    "start": 1415,
+    "end": 1492,
+    "precision": "era",
+    "display": "15th century (before Columbus)"
+   },
+   "location": [
+    "Iberian Peninsula (Portugal and Spain)",
+    "Atlantic Ocean",
+    "West Africa"
+   ],
+   "actors": [
+    "Prince Henry the Navigator",
+    "Spanish and Portuguese rulers",
+    "Italian and Iberian sailors"
+   ],
+   "summary_as_taught": "Portugal and Spain led Europe's fifteenth-century voyages of exploration, helped by larger ships, the magnetic compass, and printed geographic works like Ptolemy's Geography. The textbook explains their drive through three motives: economic (a shortage of gold and silver after a European trade decline), religious (missionary zeal inherited from the Crusades), and political (capitulaciones — contracts granting conquerors sovereignty and titles over lands they conquered). Portugal's Prince Henry the Navigator organised the coasting of West Africa, opening a maritime path that would soon reach the Americas. In an aside, the chapter also notes that Arabs, Chinese, Indians, Polynesians and Vikings had earlier navigated vast oceans — quietly complicating the old 'voyages of discovery' framing.",
+   "quote": {
+    "text": "What produced such a passion for gold and treasure and for glory and titles? One may find the answers in a combination of three motives: economic, religious and political.",
+    "translation_en": "",
+    "locator": "p. 174"
+   },
+   "themes": [
+    "exploration",
+    "knowledge-quest",
+    "critical-eye"
+   ],
+   "emphasis": 3,
+   "framing_notes": "AUTHORED by the Tier-3 auditor: the chapter's own causal section explaining Iberian primacy in ocean exploration ('Voyages of Exploration by Europeans') had no dedicated event in the draft, which moved straight from the Inca/Aztec cultural descriptions to Columbus's landfall. The chapter frames exploration as a calculated response to economic, religious and political pressures, not personal daring alone, and quietly undercuts the 'voyages of discovery' label by noting non-European sailors reached distant oceans earlier. This theme was removed from the current (post-2022 'rationalisation') edition of the book; extracted from the archived pre-2022 edition as curricular-omission data.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI, pre-2022 edition) (pp. 168-184)",
+    "publisher": "NCERT",
+    "year": 2020,
+    "grade": "Class XI",
+    "url": "https://web.archive.org/web/20200615215721/http://ncert.nic.in/textbook/pdf/kehs1dd.zip",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  }
+ ]
+}

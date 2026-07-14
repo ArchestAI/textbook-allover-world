@@ -11,18 +11,31 @@
 > is the how-to.
 >
 > **Status (2026-07-14):** TEN lanes complete & verified — India, Greece, Turkey,
-> Ethiopia, Japan, Mexico, Iran, Egypt, China, United States (now with BOTH its
-> national story and world history — OpenStax U.S. History + World History Vols. 1-2).
-> **2,419 events, all verified-real, zero samples.** 78 alignment keys + 40-theme
-> vocabulary; gaze index 704 cross-gaze events — every lane both tells and is told. Live
+> Ethiopia, Japan, Mexico, Iran, Egypt, China, United States. India and the US now
+> carry BOTH their national story and world history (NCERT Class XI Themes in World
+> History — **including the four 2022-rationalisation-deleted themes, extracted from
+> the pre-2022 archive** — and OpenStax U.S. History + World History Vols. 1-2).
+> **2,562 events, all verified-real, zero samples.** 108 alignment keys + 45-theme
+> vocabulary; gaze index 762 cross-gaze events — every lane both tells and is told. Live
 > divergence threads: 1453 (GR/TR/JP/IR) · Greco-Persian wars (both shores) · the
-> Mongol century (IR/TR/JP/CN) · **atomic bombings (6 lanes — now incl. the dropper's
-> own telling)** · korean-war (4 lanes) · silk-road (3 shores) · alexander-conquests
-> (4 lanes) · nakba-1948 + october-war-1973 + camp-david (EG/US) · the US↔MX pair
+> Mongol century (IR/TR/JP/CN + IN) · **atomic bombings (7 lanes — the dropper's own
+> telling beside the bombed's)** · korean-war (5 lanes) · silk-road (3 shores) ·
+> alexander-conquests (5 lanes — India adds the Beas, where he stopped) ·
+> **epic-of-gilgamesh (5 lanes — the first epic on five shores)** · the China-modern
+> set as taught by CN/IN/US/ET/MX (opium wars, may-fourth, long-march, prc-founding,
+> cultural-revolution ×4 lanes, and **tiananmen-1989 — taught by IN/US/MX, absent
+> from CN's current books: the first registry key whose note records a present-day
+> omission**) · translation-movement (4 claims on one House of Wisdom) ·
+> atlantic-slave-trade (4 lanes; ET names it a crime against humanity) ·
+> trail-of-tears (US+JP+IN) · human-origins (ET's Lucy + IN's Olduvai/Laetoli + US) ·
+> nakba-1948 + october-war-1973 + camp-david (EG/US) · the US↔MX pair
 > (mexican-american-war, spanish-american-war-1898) · the US↔CN pair
 > (boxer-rebellion-1900, american-revolution/civil-war/civil-rights as taught by both)
-> · iran-hostage-crisis (both sides of the same doors). Open-sourcing pass items 1–6
-> done (docs/OPEN-SOURCING.md); per-lane detail in PLAYBOOK §10.
+> · iran-hostage-crisis (both sides of the same doors). New spirits: crushed-dissent
+> (Peterloo · Gwangju · Tiananmen · the Athens Polytechnic · Kent State — three
+> continents of the same gunfire), sacred-land, cradle-of-humankind, flood-memory,
+> ideology-versus-expertise. Open-sourcing pass items 1–6 done
+> (docs/OPEN-SOURCING.md); per-lane detail in PLAYBOOK §10.
 
 ## Phases
 

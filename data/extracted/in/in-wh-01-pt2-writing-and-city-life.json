@@ -1,0 +1,267 @@
+{
+ "_note": "Tier-3 audited (Claude). title.local set equal to title.en on all events (fixing fabricated Hindi translations — this is the English-medium NCERT book, per rubric); source.year 2022->2026 across the board. Forced theme 'golden-age' dropped from in-mari-trading-town (trade-based prosperity is not the 'remembered peak of art & thought' spirit); candidate 'commerce-over-conquest' logged in themes_proposed instead. Section-heading completeness check: the 'Excavating Mesopotamian Towns' insert (Abu Salabikh dig methodology) had zero event coverage between the Mari and Gilgamesh events -- authored in-abu-salabikh-excavation-detective-work to close it.",
+ "events": [
+  {
+   "id": "in-mari-trading-town",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "The Trading Town of Mari",
+    "local": "The Trading Town of Mari"
+   },
+   "date": {
+    "start": -2000,
+    "end": -1760,
+    "precision": "decade",
+    "display": "c. 2000-1760 BCE"
+   },
+   "location": [
+    "Mari on the Euphrates, present-day Syria"
+   ],
+   "actors": [
+    "King Zimrilim",
+    "Amorites",
+    "merchants",
+    "officers"
+   ],
+   "summary_as_taught": "Mari, located on the Euphrates, prospered as a trading town, serving as a hub for goods like wood, copper, tin, and wine. The palace of King Zimrilim was a sprawling structure with 260 rooms, housing administration and production. Mari exemplifies an urban centre thriving on trade, not military strength.",
+   "quote": {
+    "text": "Located on the Euphrates in a prime position for trade – in wood, copper, tin, oil, wine, and various other goods that were carried in boats along the Euphrates – between the south and the mineral-rich uplands of Turkey, Syria and Lebanon, Mari is a good example of an urban centre prospering on trade.",
+    "translation_en": "",
+    "locator": "p. 22"
+   },
+   "themes": [
+    "builders"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Taught as an example of urban prosperity based on trade, not agriculture. The palace plan is given in detail, emphasizing organization and luxury.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 21-28)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs101.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "themes_proposed": [
+    "commerce-over-conquest"
+   ]
+  },
+  {
+   "id": "in-gilgamesh-uruk-wall",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "Gilgamesh's Consolation in Uruk's City Wall",
+    "local": "Gilgamesh's Consolation in Uruk's City Wall"
+   },
+   "date": {
+    "start": -2700,
+    "end": -2500,
+    "precision": "decade",
+    "display": "c. 2700-2500 BCE (traditional date)"
+   },
+   "location": [
+    "Uruk, southern Mesopotamia"
+   ],
+   "actors": [
+    "Gilgamesh"
+   ],
+   "summary_as_taught": "The Epic of Gilgamesh ends with the hero returning to his city Uruk after failing to find immortality. He finds consolation in admiring the city wall he built, highlighting the Mesopotamian pride in urban life over tribal lineage.",
+   "quote": {
+    "text": "Gilgamesh does not say that even though he will die his sons will outlive him, as a tribal hero would have done. He takes consolation in the city that his people had built.",
+    "translation_en": "",
+    "locator": "p. 23"
+   },
+   "themes": [
+    "heroism",
+    "builders"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter uses the epic to show the value of city life. This is a poignant narrative moment.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 21-28)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs101.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "epic-of-gilgamesh"
+   }
+  },
+  {
+   "id": "in-mesopotamia-math-legacy",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "The Legacy of Mesopotamian Mathematics and Time Reckoning",
+    "local": "The Legacy of Mesopotamian Mathematics and Time Reckoning"
+   },
+   "date": {
+    "start": -1800,
+    "precision": "decade",
+    "display": "c. 1800 BCE"
+   },
+   "location": [
+    "Mesopotamia"
+   ],
+   "actors": [
+    "Mesopotamian scholars and scribes"
+   ],
+   "summary_as_taught": "Mesopotamia's scholarly tradition produced the first known multiplication and square-root tables around 1800 BCE, with astonishing accuracy. The division of time into 12 months, 24 hours, and 60 minutes originates from here, transmitted through successors of Alexander to the Roman world, Islam, and medieval Europe.",
+   "quote": {
+    "text": "The division of the year into 12 months according to the revolution of the moon around the earth, the division of the month into four weeks, the day into 24 hours, and the hour into 60 minutes – all that we take for granted in our daily lives – has come to us from the Mesopotamians.",
+    "translation_en": "",
+    "locator": "p. 24"
+   },
+   "themes": [
+    "knowledge-quest",
+    "taught-the-world"
+   ],
+   "emphasis": 5,
+   "framing_notes": "Emphasizes intellectual legacy as 'perhaps the greatest legacy'. Taught as foundational to world science.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 21-28)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs101.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "in-assurbanipal-library",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "Assurbanipal's Library: Preserving Mesopotamian Texts",
+    "local": "Assurbanipal's Library: Preserving Mesopotamian Texts"
+   },
+   "date": {
+    "start": -668,
+    "end": -627,
+    "precision": "year",
+    "display": "668-627 BCE"
+   },
+   "location": [
+    "Nineveh, Assyria"
+   ],
+   "actors": [
+    "Assurbanipal",
+    "scribes"
+   ],
+   "summary_as_taught": "King Assurbanipal of Assyria assembled a vast library at Nineveh, collecting tablets on history, epics, and science. He sent scribes to find old tablets, made copies, and catalogued them. The library contained about 30,000 tablets grouped by subject, preserving the cuneiform tradition for future generations.",
+   "quote": {
+    "text": "I, Assurbanipal, king of the universe, king of Assyria, on whom the gods bestowed vast intelligence, who could acquire the recondite details of scholarly erudition, I wrote down on tablets the wisdom of the gods … And I checked and collated the tablets.",
+    "translation_en": "",
+    "locator": "p. 26"
+   },
+   "themes": [
+    "guardians-of-memory",
+    "knowledge-quest"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Taught as an early library and cataloguing system. The chapter highlights Assurbanipal's efforts to preserve ancient texts. This is the same guardians-of-memory spirit CN and US tellings attach to the Palace Museum/Beijing Library and to Timbuktu's 2012 manuscript rescuers — Assurbanipal's Nineveh library becomes a third, much older lane for that theme, and a forerunner of the Hellenistic Library of Alexandria (GR/EG) centuries later.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 21-28)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs101.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "in-nabonidus-archaeology",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "Nabonidus: The Last King of Babylon as an Early Archaeologist",
+    "local": "Nabonidus: The Last King of Babylon as an Early Archaeologist"
+   },
+   "date": {
+    "start": -556,
+    "end": -539,
+    "precision": "year",
+    "display": "556-539 BCE (reign)"
+   },
+   "location": [
+    "Babylon, Ur, southern Mesopotamia"
+   ],
+   "actors": [
+    "Nabonidus",
+    "his daughter (priestess)",
+    "skilled craftsmen"
+   ],
+   "summary_as_taught": "Nabonidus, last ruler of independent Babylon, showed reverence for ancient traditions. He found a stele from around 1150 BCE to understand the dress of a priestess, dressing his daughter accordingly. He also restored a broken statue of King Sargon of Akkad (c. 2370 BCE), replacing its head. These acts demonstrate early archaeological thinking.",
+   "quote": {
+    "text": "Because for a very long time the office of High Priestess had been forgotten, her characteristic features nowhere indicated, I bethought myself day after day …",
+    "translation_en": "",
+    "locator": "p. 27"
+   },
+   "themes": [
+    "guardians-of-memory",
+    "knowledge-quest"
+   ],
+   "emphasis": 3,
+   "framing_notes": "Described as an early archaeologist. Shows reverence for the past and effort to restore ancient artifacts. Nabonidus's restoration reaches back to Sargon of Akkad (c. 2370 BCE) — the same empire-builder Egypt and Iran's own books remember under the registered sargon-akkad key — a second-order memory of that first empire, preserved by a much later Mesopotamian king's own reverence for the past.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 21-28)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs101.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "in-abu-salabikh-excavation-detective-work",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "Reading a Small Town from Its Dirt: Excavating Abu Salabikh",
+    "local": "Reading a Small Town from Its Dirt: Excavating Abu Salabikh"
+   },
+   "date": {
+    "start": -2500,
+    "precision": "era",
+    "display": "c. 2500 BCE (site); excavated in modern archaeology"
+   },
+   "location": [
+    "Abu Salabikh, southern Mesopotamia"
+   ],
+   "actors": [
+    "archaeologists",
+    "inhabitants of Abu Salabikh (unnamed)"
+   ],
+   "summary_as_taught": "The chapter turns to a small, ordinary town, Abu Salabikh, to show how archaeologists reconstruct daily life without grand ruins to guide them. By scraping soil surfaces to trace wall outlines, sieving tons of earth for plant and animal remains, and even reading room floors for clues to which rooms were roofed, excavators built a detailed picture of a community of under 10,000 people. Small details became evidence of a full life: fish bones swept into kitchens, dung-fuel residues marking hearths, and the teeth of young pigs roaming the streets — one burial even included pork, provisioning the dead for the afterlife.",
+   "quote": {
+    "text": "Because they found the teeth of very young pigs on the streets, archaeologists concluded that pigs must have roamed freely here as in any other Mesopotamian town. In fact, one house burial contained some pig bones – the dead person must have been given some pork for his nourishment in the afterlife!",
+    "translation_en": "",
+    "locator": "p. 22"
+   },
+   "themes": [
+    "knowledge-quest",
+    "common-life"
+   ],
+   "emphasis": 3,
+   "framing_notes": "A methodological interlude, presented as an insert box beside the Mari narrative, that shows archaeology as forensic reconstruction rather than treasure-hunting — the chapter's recurring insistence that ordinary people are as knowable as kings, given patient technique. Author-added event: the 'Excavating Mesopotamian Towns' heading had no event in the draft (section-heading completeness check).",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 21-28)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs101.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  }
+ ]
+}

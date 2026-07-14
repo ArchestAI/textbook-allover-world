@@ -12,6 +12,7 @@ fable_session.txt
 data/sources/**/*.pdf
 data/sources/**/*.html
 data/sources/**/*.txt
+data/sources/**/*.zip
 
 # local news-scrape database (side experiment; regenerable binary)
 news/*.db*

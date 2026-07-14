@@ -98,7 +98,10 @@
     "url": "https://openstax.org/details/books/world-history-volume-2",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "alignment": {
+    "global_key": "atlantic-slave-trade"
+   }
   },
   {
    "id": "us-treaty-tordesillas-1494-world-division",
@@ -241,7 +244,10 @@
     "url": "https://openstax.org/details/books/world-history-volume-2",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "alignment": {
+    "global_key": "conquest-of-peru"
+   }
   },
   {
    "id": "us-columbian-exchange-disease-plants-animals",
@@ -320,7 +326,8 @@
     "locator": "p. 176"
    },
    "themes": [
-    "women-rising"
+    "women-rising",
+    "sacred-land"
    ],
    "themes_proposed": [
     "third-gender-respected"

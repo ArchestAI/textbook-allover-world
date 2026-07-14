@@ -1,0 +1,269 @@
+{
+ "_note": "Tier-3 audited (Claude). title.local set equal to title.en on all events (fixing fabricated Hindi translations — English-medium NCERT book, per rubric); source.year 2022->2026 across the board. Forced theme 'common-life' dropped from in-roman-urbanization-elites (event is about elites/administration, not ordinary people). Section-heading completeness check: this unit's header lists 4 sections (Introduction; Timeline II; chapter opening; The Early Empire) but ALL 5 draft events came from 'The Early Empire' alone — the 'Introduction' essay (Alexander's campaigns to the Mongols) had zero coverage -- authored in-alexander-reaches-the-beas to close it; the drier 'chapter opening' (historians' source-types discussion) was judged lower narrative weight and left uncovered (enrichment backlog, not added — 8-event cap headroom was available but not spent on it).",
+ "events": [
+  {
+   "id": "in-principate-augustus",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "Establishment of the Principate under Augustus (27 BCE)",
+    "local": "Establishment of the Principate under Augustus (27 BCE)"
+   },
+   "date": {
+    "start": -27,
+    "precision": "year",
+    "display": "27 BCE"
+   },
+   "location": [
+    "Rome, Roman Empire"
+   ],
+   "actors": [
+    "Augustus (Octavian)",
+    "the Senate"
+   ],
+   "summary_as_taught": "Augustus established the regime called the 'Principate' in 27 BCE, making him the first Roman emperor. Although he was the sole ruler, the fiction was maintained that he was only the 'leading citizen' out of respect for the Senate, which represented the aristocracy. This system formed the basis of the early empire.",
+   "quote": {
+    "text": "The regime established by Augustus, the first emperor, in 27 BCE was called the 'Principate'.",
+    "translation_en": "",
+    "locator": "p. 33"
+   },
+   "themes": [
+    "state-building"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter emphasizes the political structure of the Principate as a clever fiction that allowed Augustus to consolidate power while maintaining the appearance of the Republic. This is a key narrative moment in Roman political history.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 30-43)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs102.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "augustus-principate"
+   }
+  },
+  {
+   "id": "in-roman-professional-army",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "The Roman Professional Army",
+    "local": "The Roman Professional Army"
+   },
+   "date": {
+    "start": -27,
+    "end": 200,
+    "precision": "era",
+    "display": "First two centuries CE"
+   },
+   "location": [
+    "Roman Empire"
+   ],
+   "actors": [
+    "Roman soldiers",
+    "generals",
+    "emperors"
+   ],
+   "summary_as_taught": "The Roman army was a paid professional force, a distinctive feature of the empire. Soldiers served a minimum of 25 years and had the power to determine the fate of emperors through mutinies. The army, along with the emperor and the aristocracy, was one of the three main players in Roman political history.",
+   "quote": {
+    "text": "Unlike the army of its rival in the Persian empire, which was a conscripted army, the Romans had a paid professional army where soldiers had to put in a minimum of 25 years of service.",
+    "translation_en": "",
+    "locator": "p. 34"
+   },
+   "themes": [
+    "duty-rules"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The chapter highlights the professional army as a key institution that could make or break emperors. It contrasts Roman practice with the Persian conscript army.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 30-43)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs102.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "in-roman-urbanization-elites",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "Urbanisation and the Role of Provincial Elites",
+    "local": "Urbanisation and the Role of Provincial Elites"
+   },
+   "date": {
+    "start": -27,
+    "end": 200,
+    "precision": "era",
+    "display": "First two centuries CE"
+   },
+   "location": [
+    "Roman Empire, especially provinces"
+   ],
+   "actors": [
+    "provincial upper classes",
+    "Roman state",
+    "emperor Gallienus"
+   ],
+   "summary_as_taught": "The Roman Empire was administered through cities, which were the bedrock of the imperial system. Local upper classes collaborated with Rome to govern their territories and raise taxes. Over time, provincial elites became more powerful, and by the third century under Gallienus, senators were excluded from military command, reflecting a shift in power from Italy to the provinces.",
+   "quote": {
+    "text": "The great urban centres that lined the shores of the Mediterranean (Carthage, Alexandria, Antioch were the biggest among them) were the true bedrock of the imperial system.",
+    "translation_en": "",
+    "locator": "p. 35"
+   },
+   "themes": [
+    "state-building"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter stresses the urban-based administration and the collaboration of provincial elites as crucial for managing the vast empire. It also notes the decline of Italy and rise of new elites.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 30-43)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs102.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "in-augustan-peace-trajan",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "The Augustan Peace and Trajan's Campaign",
+    "local": "The Augustan Peace and Trajan's Campaign"
+   },
+   "date": {
+    "start": -27,
+    "end": 117,
+    "precision": "era",
+    "display": "27 BCE – 117 CE"
+   },
+   "location": [
+    "Roman Empire, especially Euphrates region"
+   ],
+   "actors": [
+    "Augustus",
+    "Trajan",
+    "Alexander the Great (referenced)"
+   ],
+   "summary_as_taught": "The 'Augustan age' ushered in peace after decades of internal strife and military conquest. The empire became so vast that further expansion was deemed unnecessary. The only major campaign of expansion in the early empire was Trajan's occupation of territory across the Euphrates (113-117 CE), which was abandoned by his successors. There is a story of Trajan dreaming of conquering India.",
+   "quote": {
+    "text": "The 'Augustan age' is remembered for the peace it ushered in after decades of internal strife and centuries of military conquest.",
+    "translation_en": "",
+    "locator": "p. 34"
+   },
+   "themes": [
+    "golden-age"
+   ],
+   "emphasis": 3,
+   "framing_notes": "This event contrasts the peace of the early empire with later instability. Trajan's ambition is noted but ultimately futile. Trajan's wish that he 'were as young as Alexander' (quoted from Cassius Dio in a sidebar) threads this event back to Alexander's own campaign, which this chapter's own introduction shows halting at India's river Beas three centuries earlier — Rome's ambition measuring itself against the same horizon (see in-alexander-reaches-the-beas).",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 30-43)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs102.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "in-urban-rural-divide",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "Urban-Rural Divide in the Roman Empire",
+    "local": "Urban-Rural Divide in the Roman Empire"
+   },
+   "date": {
+    "start": 100,
+    "end": 200,
+    "precision": "era",
+    "display": "2nd century CE"
+   },
+   "location": [
+    "Roman provinces"
+   ],
+   "actors": [
+    "city-dwellers",
+    "peasants",
+    "Galen"
+   ],
+   "summary_as_taught": "Roman cities collected and stored grain, leaving peasants with insufficient food, leading to malnutrition and disease. The doctor Galen reported that city-dwellers carried off all the wheat, barley, beans and lentils, forcing peasants to eat twigs and roots in spring. This illustrates the privileged position of cities and the exploitation of the countryside.",
+   "quote": {
+    "text": "The city-dwellers, as it was their custom to collect and store enough grain for the whole of the next year immediately after the harvest, carried off all the wheat, barley, beans and lentils, and left to the peasants various kinds of pulse...",
+    "translation_en": "",
+    "locator": "p. 36"
+   },
+   "themes": [
+    "common-life",
+    "justice-cry"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The chapter uses Galen's account to highlight the stark inequality between urban and rural populations, a social dimension often overlooked.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 30-43)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs102.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "in-alexander-reaches-the-beas",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "Alexander's Campaign Halts at the Beas",
+    "local": "Alexander's Campaign Halts at the Beas"
+   },
+   "date": {
+    "start": -335,
+    "end": -323,
+    "precision": "era",
+    "display": "late 4th century BCE"
+   },
+   "location": [
+    "the Beas river (Hyphasis), Punjab",
+    "North Africa, West Asia and Iran (campaign route)"
+   ],
+   "actors": [
+    "Alexander of Macedon",
+    "his soldiers",
+    "Greeks who stayed behind"
+   ],
+   "summary_as_taught": "Alexander, ruler of Macedon, launched a series of campaigns in the late fourth century BCE that conquered parts of North Africa, West Asia and Iran, reaching as far as the Beas — where his own soldiers finally refused to march further east. His troops turned back, though many Greeks remained behind, and the conquered lands became 'Hellenised': Greek language and ideas spread widely and endured for nearly three centuries, even after Alexander's empire broke apart politically within years of his death. The book cautions that calling this era simply 'Hellenistic' overlooks how much older Iranian culture remained just as important across the same region.",
+   "quote": {
+    "text": "Here, his soldiers refused to proceed further east. Alexander's troops retreated, though many Greeks stayed behind.",
+    "translation_en": "",
+    "locator": "p. 30"
+   },
+   "themes": [
+    "taught-the-world"
+   ],
+   "emphasis": 4,
+   "framing_notes": "India's own telling of Alexander's conquests is distinctive: the frontier where the conquest itself stopped is the Beas, inside the subcontinent — different from Greece's 'ecumenical campaign', Iran's 'Persepolis burning', China's 'culture carried east on the roads conquest opened', and Egypt's namesake city (alignment-suggestion: existing key alexander-conquests would gain a sixth telling here). Author-added event: the chapter's own 'Introduction' essay (Alexander through the Mongols) had zero event coverage though the draft's 5 events densely covered only 'The Early Empire' section (section-heading completeness check).",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 30-43)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs102.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "alexander-conquests"
+   }
+  }
+ ]
+}

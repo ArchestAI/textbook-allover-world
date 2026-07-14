@@ -112,7 +112,8 @@
     "locator": "p. 94"
    },
    "themes": [
-    "word-power"
+    "word-power",
+    "flood-memory"
    ],
    "emphasis": 4,
    "framing_notes": "A direct, deliberately paired 'In Their Own Words' primary-source comparison — the chapter's clearest illustration of its Egypt/Mesopotamia contrast thesis, letting each civilization's own ancient poetry make the case rather than the textbook's narration.",
@@ -124,7 +125,12 @@
     "url": "https://openstax.org/details/books/world-history-volume-1",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "alignment": {
+    "also": [
+     "epic-of-gilgamesh"
+    ]
+   }
   },
   {
    "id": "us-pyramid-building-age",

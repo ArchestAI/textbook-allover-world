@@ -417,3 +417,29 @@
   neutral; the dual-jurisdiction diff + Tier-3 remain jointly necessary — each catches
   what the other misses. The protocol's cost (~cents + one audit pass) bought 4 clear
   catches and 9 recovered events across one lane.
+- **2026-07-14 · extracting the deletion itself: the pre-2022 archive as a source.**
+  India's world-history subject (NCERT Class XI) covered the 2022 rationalisation cuts
+  by downloading the archived pre-2022 whole-book edition and extracting the four
+  deleted themes as first-class `in-whp-*` units — the omission is no longer only a
+  manifest note; its content is in the corpus, marked as deleted curriculum. Two traps
+  met on the way: (a) **news-memory undercounts** — coverage names three deleted
+  chapters; the book's own prelims revealed a fourth (*From the Beginning of Time*,
+  the human-origins chapter — the current edition now opens at Mesopotamia with no
+  deep-time chapter at all). Ground truth came from diffing the two editions' printed
+  contents pages, never from reports. (b) **slot-renumbering** — today's kehs104.pdf
+  holds a surviving theme while pre-2022 kehs104.pdf held a deleted one; every file
+  was matched to its theme by reading its own page 1, never by URL slot. Means: any
+  "rationalised"/revised curriculum is extractable at both states, and the diff is the
+  data. Rules live: `data/sources/in/manifest.json` omissions_note; PLAYBOOK §9.2.
+- **2026-07-14 · alignment debt compounds silently between consolidations.** The IN
+  world-history consolidation minted 30 keys — but several were 3-4-lane threads
+  complete and untagged *before* India arrived: cultural-revolution (CN+US+ET all
+  taught it, zero tags), black-death (US ×3 + GR), epic-of-gilgamesh (GR+MX+CN+US),
+  augustus-principate (US+GR+CN), first-fitna (US+IR), trail-of-tears (US+JP).
+  Each consolidation had checked the NEW lane against the registry; nobody re-swept
+  the old lanes against each other, so pairwise overlap among existing lanes
+  accumulated as invisible debt. Fix is now habit: the §4 alignment step runs a
+  topic-keyword sweep over titles+summaries of ALL lanes, not new-lane-vs-registry
+  only. Same sweep let tiananmen-1989 enter as a key whose registry note records a
+  present-day omission as part of the thread (IN/US/MX teach it; CN's current books
+  do not — the readme's whitewashing principle, now legible in the registry itself).

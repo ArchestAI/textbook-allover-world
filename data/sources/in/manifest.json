@@ -34,6 +34,235 @@
         "method": "Per-chapter extractor agent (full-text read → schema records, status 'extracted') piped into an independent adversarial verifier agent (re-extracts PDF text, checks every date/name/number/quote verbatim, fixes in place, upgrades to 'verified'). Orchestrated by workflow extract-india-plus-greek-scout, run wf_0dad2d9a-b0d.",
         "coverage": "Complete current edition."
       }
+    },
+    {
+      "id": "in-ncert-themes-world-history",
+      "title": "Themes in World History",
+      "publisher": "NCERT (National Council of Educational Research and Training)",
+      "edition": "Revised Edition November 2022 (Reprint 2026-27)",
+      "grade": "Class XI",
+      "subject": "world-history",
+      "language": "en",
+      "url_pattern": "https://ncert.nic.in/textbook/pdf/kehs1<NN>.pdf",
+      "license": "© NCERT. Official PDFs freely downloadable from ncert.nic.in. We store extracted facts and short cited quotes only; see docs/prior-art.md §4.",
+      "files": [
+        "kehs1ps.pdf — Prelims (Foreword, Rationalisation of Content note, On Reading World History, Contents)",
+        "kehs101.pdf — Section I (Early Societies) intro/timeline + Theme 1: Writing and City Life",
+        "kehs102.pdf — Section II (Empires) intro/timeline + Theme 2: An Empire Across Three Continents (Rome) + Theme 3: Nomadic Empires (Mongols)",
+        "kehs103.pdf — Section III (Changing Traditions) intro/timeline only",
+        "kehs104.pdf — Theme 4: The Three Orders",
+        "kehs105.pdf — Theme 5: Changing Cultural Traditions",
+        "kehs106.pdf — Section IV (Towards Modernisation) intro/timeline + Theme 6: Displacing Indigenous Peoples",
+        "kehs107.pdf — Theme 7: Paths to Modernisation (China & Japan, incl. \"The Story of Korea\" added in a recent edition per the book's own Acknowledgements) + book Conclusion + Suggested Reading"
+      ],
+      "omissions_note": "GROUND TRUTH ESTABLISHED 2026-07-14 by reading the current edition's own prelims (kehs1ps.pdf) and cross-checking against the pre-2022 whole-book archive (see the pre2022 sibling entry below), NOT from news-report memory. The pre-2022 edition (Reprint 2020-21, First Edition March 2006) had 11 themes: 1 From the Beginning of Time, 2 Writing and City Life, 3 An Empire Across Three Continents, 4 The Central Islamic Lands, 5 Nomadic Empires, 6 The Three Orders, 7 Changing Cultural Traditions, 8 Confrontation of Cultures, 9 The Industrial Revolution, 10 Displacing Indigenous Peoples, 11 Paths to Modernisation. The current (Nov 2022 'rationalised') edition's own Contents page (kehs1ps.pdf) lists only 7 themes, renumbered: 1 Writing and City Life (=old 2), 2 An Empire Across Three Continents (=old 3), 3 Nomadic Empires (=old 5), 4 The Three Orders (=old 6), 5 Changing Cultural Traditions (=old 7), 6 Displacing Indigenous Peoples (=old 10), 7 Paths to Modernisation (=old 11). FOUR themes were deleted: 'From the Beginning of Time' (old #1, deep-time/human-origins chapter — the book now opens directly at Writing and City Life, with no equivalent chapter at all; this deletion is NOT one of the three usually named in news coverage and was only found by reading the book itself), 'The Central Islamic Lands' (old #4), 'Confrontation of Cultures' (old #8, the Americas/Spanish-conquest chapter), and 'The Industrial Revolution' (old #9). The printed 'RATIONALISATION OF CONTENT IN THE TEXTBOOKS' note (kehs1ps.pdf, page v) gives NCERT's generic policy rationale (COVID-19 content-load reduction, NEP 2020) but does not itemise which chapters were cut — the theme list diff (by title, not slot number) is how the omissions were actually established. 404 CONFIRMED for current PDF slots kehs108.pdf, kehs109.pdf, kehs110.pdf, kehs111.pdf (probed 2026-07-14) — these old slots (Confrontation of Cultures / Industrial Revolution / Displacing Indigenous Peoples / Paths to Modernisation in the pre-2022 numbering) are entirely retired; the two surviving old themes now live inside the renumbered kehs106/kehs107. SLOT-RENUMBERING TRAP CONFIRMED: today's kehs104.pdf holds 'The Three Orders' (a surviving theme) while the PRE-2022 kehs104.pdf held 'The Central Islamic Lands' (a deleted theme, verified by opening both files and reading the title on page 1) — exactly the trap this project's methodology warns about; every pre-2022 file was matched to its theme by reading its own first page, never by assuming the slot number carried over. ADDITION also found (not just deletion): the current edition's own Acknowledgements record that 'The Story of Korea' was added to Theme 7 in a recent edition — the rationalisation cut four themes but this one grew. Curricular deletion is first-class data for this project (readme.md; PLAYBOOK §9.2) — the deleted themes are extracted separately, see the in-ncert-themes-world-history-pre2022 entry below.",
+      "acquired": "2026-07-14",
+      "units": [
+        {
+          "file": "in-wh-01-pt1-writing-and-city-life.txt",
+          "theme": 1,
+          "title": "Writing and City Life",
+          "part": "1/2",
+          "words": 6241,
+          "bytes": 38318,
+          "printed_pages": "2-20"
+        },
+        {
+          "file": "in-wh-01-pt2-writing-and-city-life.txt",
+          "theme": 1,
+          "title": "Writing and City Life",
+          "part": "2/2",
+          "words": 2676,
+          "bytes": 16249,
+          "printed_pages": "21-28"
+        },
+        {
+          "file": "in-wh-02-pt1-an-empire-across-three-continents.txt",
+          "theme": 2,
+          "title": "An Empire Across Three Continents",
+          "part": "1/2",
+          "words": 4575,
+          "bytes": 28612,
+          "printed_pages": "30-43"
+        },
+        {
+          "file": "in-wh-02-pt2-an-empire-across-three-continents.txt",
+          "theme": 2,
+          "title": "An Empire Across Three Continents",
+          "part": "2/2",
+          "words": 5503,
+          "bytes": 34466,
+          "printed_pages": "44-57"
+        },
+        {
+          "file": "in-wh-03-nomadic-empires.txt",
+          "theme": 3,
+          "title": "Nomadic Empires",
+          "part": null,
+          "words": 7324,
+          "bytes": 46596,
+          "printed_pages": "58-76"
+        },
+        {
+          "file": "in-wh-04-pt1-the-three-orders.txt",
+          "theme": 4,
+          "title": "The Three Orders",
+          "part": "1/2",
+          "words": 2002,
+          "bytes": 13407,
+          "printed_pages": "78-85"
+        },
+        {
+          "file": "in-wh-04-pt2-the-three-orders.txt",
+          "theme": 4,
+          "title": "The Three Orders",
+          "part": "2/2",
+          "words": 6928,
+          "bytes": 42818,
+          "printed_pages": "86-105"
+        },
+        {
+          "file": "in-wh-05-changing-cultural-traditions.txt",
+          "theme": 5,
+          "title": "Changing Cultural Traditions",
+          "part": null,
+          "words": 6089,
+          "bytes": 38318,
+          "printed_pages": "106-122"
+        },
+        {
+          "file": "in-wh-06-pt1-displacing-indigenous-peoples.txt",
+          "theme": 6,
+          "title": "Displacing Indigenous Peoples",
+          "part": "1/2",
+          "words": 2674,
+          "bytes": 18397,
+          "printed_pages": "124-134"
+        },
+        {
+          "file": "in-wh-06-pt2-displacing-indigenous-peoples.txt",
+          "theme": 6,
+          "title": "Displacing Indigenous Peoples",
+          "part": "2/2",
+          "words": 6644,
+          "bytes": 41166,
+          "printed_pages": "135-152"
+        },
+        {
+          "file": "in-wh-07-pt1-paths-to-modernisation.txt",
+          "theme": 7,
+          "title": "Paths to Modernisation",
+          "part": "1/3",
+          "words": 4925,
+          "bytes": 31226,
+          "printed_pages": "153-165",
+          "jurisdiction_flag": "modern-china"
+        },
+        {
+          "file": "in-wh-07-pt2-paths-to-modernisation.txt",
+          "theme": 7,
+          "title": "Paths to Modernisation",
+          "part": "2/3",
+          "words": 3442,
+          "bytes": 22706,
+          "printed_pages": "165-175",
+          "jurisdiction_flag": "modern-china"
+        },
+        {
+          "file": "in-wh-07-pt3-paths-to-modernisation.txt",
+          "theme": 7,
+          "title": "Paths to Modernisation",
+          "part": "3/3",
+          "words": 3264,
+          "bytes": 22598,
+          "printed_pages": "175-184",
+          "jurisdiction_flag": "modern-china"
+        }
+      ]
+    },
+    {
+      "id": "in-ncert-themes-world-history-pre2022",
+      "title": "Themes in World History — pre-2022 edition — themes deleted by NCERT rationalisation 2022–23; extracted as an editions-diff case study",
+      "publisher": "NCERT (National Council of Educational Research and Training)",
+      "edition": "Reprint 2020-21 (First Edition March 2006); withdrawn from the current curriculum by NCERT's 2022-23 'Rationalisation of Content' exercise",
+      "grade": "Class XI",
+      "subject": "world-history",
+      "language": "en",
+      "license": "© NCERT, pre-2022 edition. These PDFs are no longer served at their original ncert.nic.in slots (the current site 404s all of them) and are preserved only via the Internet Archive Wayback Machine. We store extracted facts and short cited quotes only, exactly as for the live edition; see docs/prior-art.md §4. This entry exists specifically to document curricular omission as first-class data (readme.md; PLAYBOOK §9.2), not to redistribute a withdrawn textbook.",
+      "acquisition_method": "Wayback CDX API search (http://web.archive.org/cdx/search/cdx?url=ncert.nic.in/textbook/pdf/kehs1NN.pdf&output=json) restricted to captures before 2022-04-01 (strictly pre-rationalisation). Individual solo captures exist only for kehs101.pdf (2022-01-27) and kehs104.pdf (2021-09-20); kehs103.pdf's only pre-cutoff solo capture (2021-12-08) is truncated at exactly 1,048,576 bytes by the archive itself ('warning: 299 wayback content truncated by length', confirmed via response headers — a genuine upstream WARC storage limit, not a download error on our end) and was abandoned. No pre-cutoff solo captures exist at all for kehs105-kehs112.pdf. The CDX search also surfaced a whole-book zip, kehs1dd.zip, captured 2020-06-15 (https://web.archive.org/web/20200615215721/http://ncert.nic.in/textbook/pdf/kehs1dd.zip, 20,653,482 bytes, content-length header matches exactly — no truncation), containing all 11 kehs101.pdf-kehs111.pdf files of the pre-2022 book (each individually verified by opening page 1 and reading its theme title — never assumed from the slot number). The zip's kehs101.pdf and kehs104.pdf are byte-identical (sha256-verified) to the two individually-archived solo captures, confirming the zip's integrity; the zip additionally recovers kehs103.pdf uncorrupted (3,754,202 bytes, matching the crawler's original content-length that the solo capture had truncated from) and yields kehs108.pdf and kehs109.pdf, for which no solo captures before the cutoff exist at all. All 4 target deleted themes were located this way: Theme 1 'From the Beginning of Time' and Theme 4 'The Central Islamic Lands' and Theme 8 'Confrontation of Cultures' and Theme 9 'The Industrial Revolution' each verified by opening the PDF and reading the printed title, per the mandatory slot-renumbering check (today's kehs104.pdf ≠ 2021's kehs104.pdf, see the omissions_note on the current-edition sibling entry above).",
+      "files": [
+        "kehs101.pdf (pre-2022) — Section I intro/timeline + Theme 1: From the Beginning of Time + Theme 2: Writing and City Life (Theme 2 survives unchanged in the current edition and is not re-extracted here)",
+        "kehs104.pdf (pre-2022) — Theme 4: The Central Islamic Lands",
+        "kehs108.pdf (pre-2022) — Theme 8: Confrontation of Cultures",
+        "kehs109.pdf (pre-2022) — Section IV intro/timeline + Theme 9: The Industrial Revolution"
+      ],
+      "omissions_note": "These four themes were deleted from the current (Nov 2022) edition of this book; see the detailed diff evidence in the omissions_note of the in-ncert-themes-world-history entry above. This entry is the recovery of the deleted content itself, for the 'editions diff' case study the original India-lane manifest (in-ncert-themes-indian-history) proposed on 2026-06-12.",
+      "acquired": "2026-07-14",
+      "units": [
+        {
+          "file": "in-whp-01-pt1-from-the-beginning-of-time.txt",
+          "original_theme": 1,
+          "title": "From the Beginning of Time",
+          "part": "1/2",
+          "words": 4701,
+          "bytes": 30397,
+          "printed_pages": "2-16"
+        },
+        {
+          "file": "in-whp-01-pt2-from-the-beginning-of-time.txt",
+          "original_theme": 1,
+          "title": "From the Beginning of Time",
+          "part": "2/2",
+          "words": 3956,
+          "bytes": 25025,
+          "printed_pages": "17-28"
+        },
+        {
+          "file": "in-whp-04-pt1-the-central-islamic-lands.txt",
+          "original_theme": 4,
+          "title": "The Central Islamic Lands",
+          "part": "1/2",
+          "words": 5800,
+          "bytes": 37032,
+          "printed_pages": "77-90"
+        },
+        {
+          "file": "in-whp-04-pt2-the-central-islamic-lands.txt",
+          "original_theme": 4,
+          "title": "The Central Islamic Lands",
+          "part": "2/2",
+          "words": 5519,
+          "bytes": 35364,
+          "printed_pages": "91-103"
+        },
+        {
+          "file": "in-whp-08-confrontation-of-cultures.txt",
+          "original_theme": 8,
+          "title": "Confrontation of Cultures",
+          "part": null,
+          "words": 6736,
+          "bytes": 42561,
+          "printed_pages": "168-184"
+        },
+        {
+          "file": "in-whp-09-pt1-the-industrial-revolution.txt",
+          "original_theme": 9,
+          "title": "The Industrial Revolution",
+          "part": "1/2",
+          "words": 2695,
+          "bytes": 19242,
+          "printed_pages": "186-195"
+        },
+        {
+          "file": "in-whp-09-pt2-the-industrial-revolution.txt",
+          "original_theme": 9,
+          "title": "The Industrial Revolution",
+          "part": "2/2",
+          "words": 6737,
+          "bytes": 42717,
+          "printed_pages": "196-212"
+        }
+      ]
     }
   ]
 }

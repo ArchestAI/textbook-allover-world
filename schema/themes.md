@@ -47,6 +47,11 @@ must be a spirit several countries actually teach.
 | `ethnic-fusion` | Peoples merging into one nation, honored | 民族交融 across China's dynastic units · Mexico's mestizaje |
 | `maat-justice` | The scale that weighs every heart — justice as cosmic order | Ma'at from Horemheb's edict to the vizier's charge and the afterlife judgment (EG) · the pharaoh as guarantor of order as the US book teaches it |
 | `guardians-of-memory` | Saving the records when the world would burn them | the Palace Museum and Beijing Library foundings, Alexandria's Museum as China teaches it (CN) · Timbuktu's manuscript rescuers, 2012 (US telling) |
+| `flood-memory` | The flood that nearly ended us, remembered | Gilgamesh's deluge traced to Noah and the Greeks (CN) · the Bible-driven hunt for the flood tablet (IN) · the Nile and Gilgamesh's dueling flood hymns (US) |
+| `sacred-land` | Land as sacred and unownable, against land as property | Chief Seattle's letter as India quotes it · 'how can one buy the sparkle of the water?' (IN) · Indigenous cosmologies where power lives in the land itself (US) |
+| `cradle-of-humankind` | Humanity has one birthplace, and it is here | Lucy/Dinqnesh, 'you are marvelous' (ET) · Olduvai and the Laetoli footprints (IN) |
+| `crushed-dissent` | The state turns its guns on its own protesting young | Peterloo 1819, Gwangju 1980, Tiananmen 1989 (IN) · the Athens Polytechnic tank (GR) · Kent State (US) |
+| `ideology-versus-expertise` | When ideology overrides knowledge, the nation pays | 'Socialist Man' against the experts (IN on the Cultural Revolution) · the gaokao suspended ten years, education 'back on the right track' (CN) |
 
 ## Usage rules
 1. Tag the spirit **the textbook itself attaches** to the event, not the one we think fits.
@@ -89,3 +94,13 @@ CN watch-list proposals recorded in event files: national-rejuvenation ×3,
 guardians-of-memory ×4, conquest-crossroads, civilizational-continuity, ethnic-fusion
 precursors, wronged-loyalist, healers-calling, class-liberation ×2, reform-unravels,
 sham-transition, and others.
+2026-07-14 — India's world-history subject landed (NCERT Class XI, incl. the four
+rationalisation-deleted themes from the pre-2022 books): promoted `flood-memory`
+(IN + CN mesopotamian-flood-myth + US nile-gilgamesh comparison), `sacred-land`
+(IN ×3 + US indigenous-worldviews), `cradle-of-humankind` (IN Olduvai/origins-debate +
+ET Lucy ×3), `crushed-dissent` (IN Peterloo/Gwangju/Tiananmen + GR polytechnic-uprising +
+US kent-state — three continents of the same gunfire), `ideology-versus-expertise`
+(IN cultural-revolution + CN gaokao-restoration); partners backfilled the same day.
+Still-watching (1 country, kept in IN event files' themes_proposed):
+commerce-over-conquest, law-versus-lived-reality, ordained-hierarchy,
+civil-military-imbalance, civilizational-anxiety.

@@ -123,7 +123,12 @@ Then:
 - [ ] Register the country in `data/countries.json` (code, name, name_local, color) — this sets
       lane order and must exist before build.
 - [ ] Add new **alignment keys** to `data/global-events.json`; tag the same key on *every*
-      country that teaches the event/spirit (both sides of a divergence).
+      country that teaches the event/spirit (both sides of a divergence). Run the candidate
+      hunt as a **topic-keyword sweep over titles+summaries of ALL lanes**, not just
+      new-lane-vs-registry — pairwise overlap between older lanes accumulates as silent
+      debt otherwise (FIELD-NOTES 2026-07-14: cultural-revolution sat taught-by-four,
+      tagged-by-none). Verify every Q-id via the API; check `also` for events whose
+      primary key is taken.
 - [ ] **Grow the theme vocabulary if warranted** (see §7).
 - [ ] Screenshot via headless Chrome (see §5) and eyeball density/labels.
 - [ ] Update `PLAN.md` status + this country's `manifest.json` (incl. any omissions found).
@@ -293,7 +298,38 @@ viz/       index.html (reads data.js) · data.js (generated — never hand-edit)
 
 ## 10. Status & next (updated 2026-07-14)
 
-**Ten lanes. 2,419 events. Zero samples.** The US lane grew its world-history subject
+**Ten lanes. 2,562 events. India tells the world's story too — including the chapters
+its curriculum deleted.** The India lane grew its world-history subject 2026-07-14:
+NCERT Class XI *Themes in World History*, 20 units, 134 events — among them the FOUR
+themes the 2022 'rationalisation' cut (From the Beginning of Time, The Central Islamic
+Lands, Confrontation of Cultures, The Industrial Revolution), extracted from the
+archived pre-2022 edition as first-class `in-whp-*` units: the omission's own content
+is now in the corpus. Ground-truthing lessons (news-memory names 3 deleted chapters;
+the book's contents pages prove 4; slot-renumbering trap kehs104≠kehs104) are in the
+manifest omissions_note + FIELD-NOTES 2026-07-14. Registry: **108 keys** (+30 in one
+consolidation): the China-modern set (first/second-opium-war, taiping, may-fourth,
+long-march, prc-founding-1949, cultural-revolution — FOUR lanes taught it untagged —
+and tiananmen-1989, whose note records that IN/US/MX teach it while CN's current books
+omit it); the deep-past set (epic-of-gilgamesh ×5 lanes, cuneiform-writing,
+neolithic-revolution, paleolithic-cave-art, human-origins — ET's Lucy joins IN's
+Olduvai/Laetoli); the Islamic-civilization set (first-fitna-656, abbasid-revolution,
+translation-movement ×4 lanes, ibn-sina-canon, shahnama-firdausi — India teaching
+Iran's epic — seljuk-rise with IR+TR both teaching Dandanqan, abd-al-malik-reforms);
+Europe/Americas (black-death, augustus-principate, printing-revolution — CN's chain
+Cai Lun→Bi Sheng→Gutenberg — perry-expedition-1853, genghis-unification-1206,
+conquest-of-peru, atlantic-slave-trade — ET names it a crime against humanity, JP
+teaches Europe's prosperity as Africa's devastation — trail-of-tears taught by
+US+JP+IN, california-gold-rush, pontiac-rebellion). Several were 3-4-lane threads
+sitting complete-but-untagged from earlier lanes — the §4 alignment step is now a
+keyword sweep across ALL lanes, not new-lane-vs-registry (FIELD-NOTES 2026-07-14).
+Themes: **45** (+5 promoted: flood-memory IN+CN+US · sacred-land IN+US ·
+cradle-of-humankind IN+ET · crushed-dissent — Peterloo, Gwangju, Tiananmen, the
+Athens Polytechnic, Kent State: three continents of the same gunfire · and
+ideology-versus-expertise IN+CN). Gaze index 762 cross-gaze events. Compliance: 0
+citation failures; the one new-file quote flag (Peterloo, 364 chars) trimmed with an
+omission marker and re-validated.
+
+Superseded — Ten lanes / 2,419 events (2026-07-14): The US lane grew its world-history subject
 2026-07-14: OpenStax World History Vols. 1–2 (1,514 pp, 92 units, 628 events — the lane
 now totals 987 across three books). The run survived deepseek dying mid-fleet (402,
 again): 32 units drafted before death, 45 flagged units covered by their Haiku dual

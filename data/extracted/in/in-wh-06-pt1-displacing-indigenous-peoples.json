@@ -1,0 +1,173 @@
+{
+ "_note": "REAL EXTRACTION from NCERT 'Themes in World History' (Class XI), Theme 6: Displacing Indigenous Peoples — Section IV's introduction and Timeline IV front matter, c.1700-2000 (pp. 124-134). Extracted 2026-07-14 (deepseek Tier-1 draft; Tier-3 audited — the draft's 'in-trail-of-tears' timeline entry was folded into the fuller narrative version in pt2 to avoid a duplicate IN record of the same event; one authored addition, in-juan-santos-atahualpa-revolt, restoring a skipped Americas timeline entry); quotes verbatim with printed-page locators.",
+ "events": [
+  {
+   "id": "in-native-worldview",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "The Native American Worldview on Land and Nature",
+    "local": "The Native American Worldview on Land and Nature"
+   },
+   "date": {
+    "start": 1700,
+    "end": 1900,
+    "precision": "era",
+    "display": "18th–19th century"
+   },
+   "location": [
+    "North America"
+   ],
+   "actors": [
+    "Native American peoples"
+   ],
+   "summary_as_taught": "The textbook contrasts European and Native American attitudes toward land and nature. European settlers treated land as a commodity to be bought and sold, while Native Americans saw it as something that could not be owned. The natives asked, 'If you do not own the freshness of the air and the sparkle of the water, how can one buy them?' This clash of worldviews is presented as a central theme in the displacement of indigenous peoples.",
+   "quote": {
+    "text": "‘If you do not own the freshness of the air and the sparkle of the water, how can one buy them?’",
+    "translation_en": "",
+    "locator": "p. 125"
+   },
+   "themes": [
+    "sacred-land"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The textbook stresses the alternative notion of civilisation held by Native Americans, presenting it as a legitimate worldview rather than a primitive one. It uses the quote to illustrate the fundamental difference in attitudes toward property and nature, making the clash of worldviews a key narrative.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 124-134)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs106.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "in-pontiac-rebellion",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "Chief Pontiac's Rebellion against the British",
+    "local": "Chief Pontiac's Rebellion against the British"
+   },
+   "date": {
+    "start": 1763,
+    "precision": "year",
+    "display": "1763"
+   },
+   "location": [
+    "Great Lakes region, North America"
+   ],
+   "actors": [
+    "Chief Pontiac",
+    "Ottawa tribe",
+    "British forces"
+   ],
+   "summary_as_taught": "Chief Pontiac of the Ottawa tribe led a protest and uprising against British control after the French and Indian War. The rebellion united several tribes in an effort to resist British expansion and the displacement of Native peoples from their lands. The timeline entry notes this as a significant act of indigenous resistance.",
+   "quote": {
+    "text": "Chief Pontiac of the Ottawa tribe leads protest against the British (1763)",
+    "translation_en": "",
+    "locator": "Timeline, p. 129"
+   },
+   "themes": [
+    "heroism"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The rebellion is presented as a protest against British encroachment, highlighting Native American agency and resistance. The timeline format provides a concise factual record without extensive commentary.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 124-134)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs106.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "pontiac-rebellion"
+   }
+  },
+  {
+   "id": "in-juan-santos-atahualpa-revolt",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "Juan Santos Atahualpa Leads a Native Uprising in Peru",
+    "local": "Juan Santos Atahualpa Leads a Native Uprising in Peru"
+   },
+   "date": {
+    "start": 1742,
+    "precision": "year",
+    "display": "1742"
+   },
+   "location": [
+    "Peru"
+   ],
+   "actors": [
+    "Juan Santos (Atahualpa II)",
+    "Native peoples of Peru"
+   ],
+   "summary_as_taught": "The timeline records Juan Santos, who took the name Atahualpa II after the last Inca ruler, leading Peru's native peoples in an unsuccessful revolt against Spanish colonial rule in 1742. It stands as the Americas timeline's earliest entry of indigenous resistance to European settlement, two decades before Chief Pontiac's protest in North America.",
+   "quote": {
+    "text": "Juan Santos, also called Atahualpa II, leads Native Americans of Peru in unsuccessful revolt (1742)",
+    "translation_en": "",
+    "locator": "Timeline, p. 129"
+   },
+   "themes": [
+    "heroism"
+   ],
+   "emphasis": 2,
+   "framing_notes": "A bare timeline entry, like the Pontiac line beside it, giving no narrative detail beyond the leader's adopted Inca name, the year, and the outcome ('unsuccessful'). Section-completeness addition: the draft extracted Pontiac's protest from this same Americas timeline block but skipped this earlier, geographically distinct entry.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 124-134)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs106.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "in-waitangi-maori-wars",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "Treaty of Waitangi and Maori Uprisings",
+    "local": "Treaty of Waitangi and Maori Uprisings"
+   },
+   "date": {
+    "start": 1840,
+    "end": 1888,
+    "precision": "decade",
+    "display": "1840–1888 (Treaty signed 1840; uprisings 1844–1888)"
+   },
+   "location": [
+    "New Zealand"
+   ],
+   "actors": [
+    "British Crown",
+    "Maori chiefs",
+    "Maori people"
+   ],
+   "summary_as_taught": "In 1840, the British and Maori chiefs signed the Treaty of Waitangi, which aimed to establish British law while guaranteeing Maori land rights. However, disagreements over the treaty's interpretation and implementation led to a series of Maori uprisings from 1844 to 1888 as Maori resisted land confiscations and loss of sovereignty.",
+   "quote": {
+    "text": "British and Maoris in New Zealand sign Treaty of Waitangi (1840). This was followed by a series of Maori uprisings (1844-88)",
+    "translation_en": "",
+    "locator": "Timeline, p. 130"
+   },
+   "themes": [],
+   "emphasis": 4,
+   "framing_notes": "The timeline states the treaty and subsequent uprisings as a bare linked sequence — signature, then conflict — without characterising either side; it does not frame the treaty as protection extended nor the uprisings as liberation achieved, so no stronger reading is drawn here than the two plain facts.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 124-134)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs106.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  }
+ ]
+}

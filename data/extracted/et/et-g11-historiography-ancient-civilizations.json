@@ -79,7 +79,8 @@
     "locator": "p. 19"
    },
    "themes": [
-    "knowledge-quest"
+    "knowledge-quest",
+    "cradle-of-humankind"
    ],
    "emphasis": 5,
    "framing_notes": "Human evolution is taught as both world science and national endowment: Ethiopian fossil sites are named at every evolutionary stage, more often than those of any other country, so the 'cradle of humankind' claim lands close to home. The creationist view is stated neutrally in a few sentences and not argued against, while the scientific view receives the rest of the lesson, credited to the efforts of scholars in the newly emergent disciplines of archaeology and anthropology. The famous 1974 Hadar find is listed simply as Australopithecus afarensis, without the name Lucy/Dinkinesh used elsewhere in the curriculum.",
@@ -91,7 +92,10 @@
     "url": "https://elearn.moe.gov.et/storage/2023%20Text%20books/G11-History-STB-2023-web.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "alignment": {
+    "global_key": "human-origins"
+   }
   },
   {
    "id": "et-neolithic-revolution-ethiopia",
@@ -135,7 +139,10 @@
     "url": "https://elearn.moe.gov.et/storage/2023%20Text%20books/G11-History-STB-2023-web.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "alignment": {
+    "global_key": "neolithic-revolution"
+   }
   },
   {
    "id": "et-ezana-sacks-meroe",

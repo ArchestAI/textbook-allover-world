@@ -337,7 +337,13 @@
     "url": "https://openstax.org/details/books/world-history-volume-2",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "alignment": {
+    "global_key": "first-opium-war",
+    "also": [
+     "second-opium-war"
+    ]
+   }
   },
   {
    "id": "us-latin-america-export-economies",

@@ -1,0 +1,357 @@
+{
+ "_note": "Tier-3 audited. Fixed a Peterloo actor misattribution (Ned Ludd led a separate protest movement, Luddism, not Peterloo itself). Two authored events added ('Why Britain?' causal section, and the human-cost narrative the pt1 Introduction explicitly previews) after a section-heading completeness check.",
+ "events": [
+  {
+   "id": "in-darby-iron-revolution",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "The Darby Family and the Iron Revolution",
+    "local": "डार्बी परिवार और लोहे की क्रांति"
+   },
+   "date": {
+    "start": 1709,
+    "end": 1779,
+    "precision": "era",
+    "display": "1709–1779"
+   },
+   "location": [
+    "Coalbrookdale, Shropshire, England"
+   ],
+   "actors": [
+    "Abraham Darby I (1677-1717)",
+    "Abraham Darby II (1711-68)",
+    "Abraham Darby III (1750-91)",
+    "Henry Cort (1740-1823)",
+    "John Wilkinson (1728-1808)"
+   ],
+   "summary_as_taught": "The British iron industry was transformed by the Darby family across three generations. Abraham Darby I invented a blast furnace using coke in 1709, solving the charcoal problem. His descendants and others like Henry Cort refined the process, enabling mass production of iron. In 1779, the third Darby built the world's first iron bridge at Coalbrookdale, symbolising the new age of iron.",
+   "quote": {
+    "text": "In 1779, the third Darby (1750-91) built the first iron bridge in the world, in Coalbrookdale, spanning the river Severn.",
+    "translation_en": "",
+    "locator": "p. 198"
+   },
+   "themes": [
+    "knowledge-quest",
+    "builders"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter highlights the Darby family's ingenuity and persistence despite limited formal education. It stresses the piecemeal nature of innovation and the shift from charcoal to coke, presenting iron as a foundation for industrial growth. Softened: the social and environmental costs of iron mining are not mentioned here (they appear later, see in-industrial-revolution-human-cost). Alignment candidate: industrial-revolution (existing key, currently taught by GR/TR/ET) — this unit would be a fourth telling, notably richer in technical/human detail than the others. This theme was removed from the current (post-2022 'rationalisation') edition of the book; extracted from the archived pre-2022 edition as curricular-omission data.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI, pre-2022 edition) (pp. 196-212)",
+    "publisher": "NCERT",
+    "year": 2020,
+    "grade": "Class XI",
+    "url": "https://web.archive.org/web/20200615215721/http://ncert.nic.in/textbook/pdf/kehs1dd.zip",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "in-cotton-textile-inventions",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "The Cotton Textile Inventions: From Spinners to Factories",
+    "local": "सूती वस्त्र उद्योग में आविष्कार"
+   },
+   "date": {
+    "start": 1733,
+    "end": 1787,
+    "precision": "era",
+    "display": "1733–1787"
+   },
+   "location": [
+    "Lancashire and Yorkshire, England"
+   ],
+   "actors": [
+    "John Kay (1704-64)",
+    "James Hargreaves (1720-78)",
+    "Richard Arkwright (1732-92)",
+    "Samuel Crompton (1753-1827)",
+    "Edmund Cartwright (1743-1823)"
+   ],
+   "summary_as_taught": "A series of inventions in cotton spinning and weaving closed the gap between yarn supply and fabric demand, shifting production from homes to factories. The flying shuttle, spinning jenny, water frame, mule, and powerloom increased efficiency massively. The industry relied on imported raw cotton and exported cloth, reinforcing colonial ties and employing many women and children.",
+   "quote": {
+    "text": "Till the early eighteenth century, spinning had been so slow and laborious that 10 spinners (mostly women, hence the word ‘spinster’) were required to supply sufficient yarn to keep a single weaver busy.",
+    "translation_en": "",
+    "locator": "p. 199"
+   },
+   "themes": [
+    "knowledge-quest",
+    "builders"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter emphasizes the inventors' varied backgrounds (barber, wig-maker, clergy aspirant) to show that formal science was not essential. It also notes the dark side: heavy reliance on women and children, and the colonial context of raw cotton. Softened: the role of slavery in cotton supply is not discussed. Alignment candidate: industrial-revolution (existing key). This theme was removed from the current (post-2022 'rationalisation') edition of the book; extracted from the archived pre-2022 edition as curricular-omission data.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI, pre-2022 edition) (pp. 196-212)",
+    "publisher": "NCERT",
+    "year": 2020,
+    "grade": "Class XI",
+    "url": "https://web.archive.org/web/20200615215721/http://ncert.nic.in/textbook/pdf/kehs1dd.zip",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "in-watt-steam-engine",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "James Watt and the Steam Engine",
+    "local": "जेम्स वॉट और भाप का इंजन"
+   },
+   "date": {
+    "start": 1769,
+    "end": 1800,
+    "precision": "decade",
+    "display": "1769–c. 1800"
+   },
+   "location": [
+    "Birmingham, England (Soho Foundry)"
+   ],
+   "actors": [
+    "James Watt (1736-1819)",
+    "Matthew Boulton (1728-1809)"
+   ],
+   "summary_as_taught": "James Watt, backed by Matthew Boulton, transformed the steam engine from a mere pump into a 'prime mover' that could power factory machinery. His invention at the Soho Foundry in 1775 marked the beginning of steam's dominance. By 1840, British steam engines generated over 70% of European horsepower, enabling widespread mechanisation.",
+   "quote": {
+    "text": "Watt’s invention converted the steam engine from being a mere pump into a ‘prime mover’ capable of providing energy to power machines in factories.",
+    "translation_en": "",
+    "locator": "p. 201"
+   },
+   "themes": [
+    "knowledge-quest"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter stresses Watt's mechanical bent and the role of Boulton's financial backing. It notes that Watt also invented the horsepower unit. Softened: the environmental impact of coal burning is not mentioned. Alignment candidate: industrial-revolution (existing key). This theme was removed from the current (post-2022 'rationalisation') edition of the book; extracted from the archived pre-2022 edition as curricular-omission data.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI, pre-2022 edition) (pp. 196-212)",
+    "publisher": "NCERT",
+    "year": 2020,
+    "grade": "Class XI",
+    "url": "https://web.archive.org/web/20200615215721/http://ncert.nic.in/textbook/pdf/kehs1dd.zip",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "industrial-revolution"
+   }
+  },
+  {
+   "id": "in-railway-mania",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "The Coming of the Railways",
+    "local": "रेलवे का आगमन"
+   },
+   "date": {
+    "start": 1814,
+    "end": 1850,
+    "precision": "era",
+    "display": "1814–1850"
+   },
+   "location": [
+    "Stockton, Darlington, Liverpool, Manchester, and across England"
+   ],
+   "actors": [
+    "George Stephenson (1781-1848)",
+    "Richard Trevithick (1771-1833)",
+    "James Brindley (1716-72)"
+   ],
+   "summary_as_taught": "Railways emerged as a revolutionary transport, combining iron tracks and steam locomotives. George Stephenson's 'Blutcher' (1814) and the opening of the Stockton-Darlington line (1825) initiated a transport revolution. Canal building preceded railways but faced limitations. By 1850, most of England was connected by rail, boosting industry and passenger travel.",
+   "quote": {
+    "text": "In 1814, the railway engineer George Stephenson (1781-1848) constructed a locomotive, called ‘The Blutcher’, that could pull a weight of 30 tons up a hill at 4 mph.",
+    "translation_en": "",
+    "locator": "p. 202"
+   },
+   "themes": [
+    "builders"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The chapter presents railways as a second stage of industrialisation, solving the problems of canals. It highlights the rapid expansion during 'mania' periods and the vast use of coal and iron. Softened: displacement of communities and environmental damage are not discussed. Alignment candidate: industrial-revolution (existing key). This theme was removed from the current (post-2022 'rationalisation') edition of the book; extracted from the archived pre-2022 edition as curricular-omission data.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI, pre-2022 edition) (pp. 196-212)",
+    "publisher": "NCERT",
+    "year": 2020,
+    "grade": "Class XI",
+    "url": "https://web.archive.org/web/20200615215721/http://ncert.nic.in/textbook/pdf/kehs1dd.zip",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "in-peterloo-massacre",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "The Peterloo Massacre and Working-Class Protest",
+    "local": "पीटरलू नरसंहार और मजदूर वर्ग का विरोध"
+   },
+   "date": {
+    "start": 1819,
+    "precision": "year",
+    "display": "August 1819"
+   },
+   "location": [
+    "St Peter’s Fields, Manchester, England"
+   ],
+   "actors": [
+    "St Peter's Fields demonstrators (80,000)",
+    "British Parliament"
+   ],
+   "summary_as_taught": "On August 16, 1819, 80,000 peaceful protesters gathered at St Peter's Fields in Manchester to demand democratic rights. They were brutally suppressed by local militia in what became known as the Peterloo Massacre. The government passed the Six Acts to restrict protest. The event shocked public opinion and eventually led to some reforms, including the repeal of the Combination Acts.",
+   "quote": {
+    "text": "In August 1819, 80,000 people gathered peacefully at St Peter’s Fields in Manchester to claim democratic rights [...] They were suppressed brutally in what became known as the Peterloo* Massacre and the rights they demanded were denied by the Six Acts, passed by Parliament the same year.",
+    "translation_en": "",
+    "locator": "p. 209"
+   },
+   "themes": [
+    "justice-cry",
+    "crushed-dissent"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter uses Peterloo as the emotional peak of its narrative on protest. It links the massacre to the broader context of Luddism, food riots, and the fight for the vote — but Luddism (1811-17), led by 'General Ned Ludd', is the chapter's own name for a SEPARATE protest movement in the same 'Protest Movements' section, not a participant in Peterloo itself; the draft's actors list conflated the two, and has been fixed here (Ned Ludd removed from this event's actors). The government's repression is condemned, but the chapter notes eventual gains like the repeal of Combination Acts. Unique: the chapter explicitly states that the name 'Peterloo' was coined to rhyme with Waterloo, highlighting the ironic contrast. This theme was removed from the current (post-2022 'rationalisation') edition of the book; extracted from the archived pre-2022 edition as curricular-omission data.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI, pre-2022 edition) (pp. 196-212)",
+    "publisher": "NCERT",
+    "year": 2020,
+    "grade": "Class XI",
+    "url": "https://web.archive.org/web/20200615215721/http://ncert.nic.in/textbook/pdf/kehs1dd.zip",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "in-great-exhibition-1851",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "The Great Exhibition of 1851",
+    "local": "1851 का महान प्रदर्शनी"
+   },
+   "date": {
+    "start": 1851,
+    "precision": "year",
+    "display": "1851"
+   },
+   "location": [
+    "Crystal Palace, Hyde Park, London, England"
+   ],
+   "actors": [
+    "Visitors from Britain and abroad",
+    "British industrialists and planners"
+   ],
+   "summary_as_taught": "The Great Exhibition of 1851, held in the specially constructed Crystal Palace, showcased the achievements of British industry to the world. It was a moment of national pride and a display of technological progress. At that time, half of Britain's population lived in towns, and the exhibition marked the culmination of the first industrial revolution.",
+   "quote": {
+    "text": "In 1851, visitors thronged the Great Exhibition at the specially constructed Crystal Palace in London to view the achievements of British industry.",
+    "translation_en": "",
+    "locator": "p. 211"
+   },
+   "themes": [
+    "builders",
+    "golden-age"
+   ],
+   "emphasis": 2,
+   "framing_notes": "The chapter presents the Great Exhibition as a symbol of British industrial prowess, but immediately notes the demographic shift to urban living. It does not dwell on the exhibition's imperial context or hidden inequalities. The event serves as a closing bracket for the industrial revolution narrative. Alignment candidate: industrial-revolution (existing key). This theme was removed from the current (post-2022 'rationalisation') edition of the book; extracted from the archived pre-2022 edition as curricular-omission data.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI, pre-2022 edition) (pp. 196-212)",
+    "publisher": "NCERT",
+    "year": 2020,
+    "grade": "Class XI",
+    "url": "https://web.archive.org/web/20200615215721/http://ncert.nic.in/textbook/pdf/kehs1dd.zip",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "in-why-britain-agricultural-revolution",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "Why Britain? Political Stability, Banks, and the Agricultural Revolution",
+    "local": "ब्रिटेन ही क्यों? राजनीतिक स्थिरता, बैंक और कृषि क्रांति"
+   },
+   "date": {
+    "start": 1694,
+    "end": 1780,
+    "precision": "era",
+    "display": "1694–1780s (preconditions for industrialisation)"
+   },
+   "location": [
+    "Britain (England, Wales, Scotland)"
+   ],
+   "actors": [
+    "English landlords",
+    "landless farmers",
+    "Bank of England"
+   ],
+   "summary_as_taught": "The chapter asks directly: why Britain? It answers with political and economic groundwork laid before the machines arrived — a kingdom unified since the seventeenth century under common laws and currency, wages that created buyers for manufactured goods, and a financial system centred on the Bank of England (founded 1694) with hundreds of provincial banks by the 1820s. The eighteenth-century 'agricultural revolution' let big landlords enclose common village lands into large estates, raising food output but forcing landless farmers and graziers off the land and into the towns looking for work. This displaced rural population, the chapter argues, became the labour force industrial Britain needed.",
+   "quote": {
+    "text": "This forced landless farmers, and those who had lived by grazing animals on the common lands, to search for jobs elsewhere. Most of them went to nearby towns.",
+    "translation_en": "",
+    "locator": "p. 197"
+   },
+   "themes": [],
+   "emphasis": 3,
+   "framing_notes": "AUTHORED by the Tier-3 auditor: the draft's six events covered Coal/Cotton/Steam/Rail/Protest/Exhibition but skipped the chapter's own titled 'Why Britain?' section, its causal argument for British priority. It quietly foreshadows the 'Protest Movements' section later in this same unit, where enclosure returns as one cause of rural hardship and unrest (see in-peterloo-massacre). No theme in the current vocabulary fits this dry structural-causation passage well; left empty rather than forced. This theme was removed from the current (post-2022 'rationalisation') edition of the book; extracted from the archived pre-2022 edition as curricular-omission data.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI, pre-2022 edition) (pp. 196-212)",
+    "publisher": "NCERT",
+    "year": 2020,
+    "grade": "Class XI",
+    "url": "https://web.archive.org/web/20200615215721/http://ncert.nic.in/textbook/pdf/kehs1dd.zip",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "in-industrial-revolution-human-cost",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "The Human Cost: Workers, Women, and Children in Industrial Britain",
+    "local": "मानवीय कीमत: औद्योगिक ब्रिटेन में मज़दूर, महिलाएँ और बच्चे"
+   },
+   "date": {
+    "start": 1780,
+    "end": 1850,
+    "precision": "era",
+    "display": "1780s–1850s"
+   },
+   "location": [
+    "English industrial towns (Manchester, Birmingham, Derby)"
+   ],
+   "actors": [
+    "factory workers",
+    "women workers",
+    "child labourers"
+   ],
+   "summary_as_taught": "Industrialisation brought a massive negative human cost alongside its wealth: broken families, degraded cities, and appalling factory conditions. An 1842 survey found workers' average lifespan lower than any other social group in the new industrial cities — just 15 years in Birmingham, 17 in Manchester, 21 in Derby — with half of children failing to survive past age five, mostly from cholera, typhoid and tuberculosis born of polluted water and air. Women and children were preferred by industrialists as cheaper labour less likely to protest; children as young as nine worked long hours in factories and mines, some catching their hair or crushing their hands in machinery, others dying when they fell asleep from exhaustion at the machines. Writers of the age — Dickens's fictional 'Coketown', the poet Edward Carpenter's smoke-choked city — gave this suffering its most lasting images.",
+   "quote": {
+    "text": "There was, at the same time, a massive negative human cost. This was evident in broken families, new addresses, degraded cities and appalling working conditions in factories.",
+    "translation_en": "",
+    "locator": "p. 205"
+   },
+   "themes": [
+    "common-life",
+    "justice-cry"
+   ],
+   "emphasis": 5,
+   "framing_notes": "AUTHORED by the Tier-3 auditor: this is the substance behind pt1's Introduction, which explicitly promises to show 'the plight of the labouring poor, especially of children' — a promise the draft's six events (all technology/protest-focused) never actually delivered on. The chapter marshals cold statistics (lifespan, child mortality) alongside literary testimony (Dickens, Carpenter, D.H. Lawrence) to make the cost vivid rather than abstract — one of the few places in the unit where fiction, not data, teaches the history. Alignment candidate: industrial-revolution (existing key); this event is the fullest 'human cost' telling the corpus currently has for that key. This theme was removed from the current (post-2022 'rationalisation') edition of the book; extracted from the archived pre-2022 edition as curricular-omission data.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI, pre-2022 edition) (pp. 196-212)",
+    "publisher": "NCERT",
+    "year": 2020,
+    "grade": "Class XI",
+    "url": "https://web.archive.org/web/20200615215721/http://ncert.nic.in/textbook/pdf/kehs1dd.zip",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "industrial-revolution"
+   }
+  }
+ ]
+}

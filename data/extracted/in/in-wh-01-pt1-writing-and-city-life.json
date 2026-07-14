@@ -1,0 +1,273 @@
+{
+ "_note": "Tier-3 audited (Claude). title.local set equal to title.en (English-medium NCERT book); source block reformatted to spec (dropped inline 'Theme 1' tag, year 2022->2026); forced theme 'golden-age' replaced with 'state-building' on in-mesopotamia-earliest-cities (city-kingship formation, not an art/thought peak); 'word-power' dropped from in-mesopotamia-development-of-writing (clerical/accounting writing, not literary spirit); 'knowledge-quest' swapped for 'builders' on in-mesopotamia-seal-urban-artefact; quote on that event trimmed from 3 to 2 sentences (rubric cap); summary on in-ur-life-in-an-early-city trimmed from 6 to 5 sentences. Section-heading completeness check: the chapter's opening 'Mesopotamia and its Geography' passage (Genesis/Flood-tablet/archaeology's own 19th-c. motives) had zero event coverage though the draft's 5 events densely covered every later section (Significance of Urbanism / Movement of Goods sections also thin but lower narrative weight, left as enrichment backlog) -- authored in-mesopotamia-flood-myth-archaeology to close that gap.",
+ "events": [
+  {
+   "id": "in-mesopotamia-earliest-cities",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "The Emergence of the Earliest Cities in Southern Mesopotamia",
+    "local": "The Emergence of the Earliest Cities in Southern Mesopotamia"
+   },
+   "date": {
+    "start": -5000,
+    "end": -3000,
+    "precision": "era",
+    "display": "c. 5000–3000 BCE"
+   },
+   "location": [
+    "Southern Mesopotamia (present-day Iraq): Uruk, Ur, and other settlements between the Euphrates and Tigris rivers"
+   ],
+   "actors": [
+    "early settlers (origins unknown)",
+    "temple priests",
+    "war leaders / kings"
+   ],
+   "summary_as_taught": "Settlements began in southern Mesopotamia from around 5000 BCE. The earliest cities emerged from these villages, often centred on temples that became the main urban institutions. Uruk grew to 250 hectares by 3000 BCE, with a defensive wall, and many smaller villages were deserted as the population shifted. A cycle of conflict over land and water led to the rise of successful war leaders who became kings, offering booty to gods, organising trade, and commanding labour for monumental construction.",
+   "quote": {
+    "text": "At Uruk, one of the earliest temple towns, we find depictions of armed heroes and their victims, and careful archaeological surveys have shown that around 3000 BCE, when Uruk grew to the enormous extent of 250 hectares – twice as large as Mohenjo-daro would be in later centuries – dozens of small villages were deserted.",
+    "translation_en": "",
+    "locator": "p. 15"
+   },
+   "themes": [
+    "builders",
+    "state-building"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter presents the rise of cities as a complex process involving temples, conflict, and leadership, not simply agricultural surplus. The comparison to Mohenjo-daro gives Indian students a familiar reference point. The origin of settlers is noted as unknown, avoiding any single ethnic narrative.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 2-20)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs101.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "in-mesopotamia-development-of-writing",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "The Development of Writing in Mesopotamia",
+    "local": "The Development of Writing in Mesopotamia"
+   },
+   "date": {
+    "start": -3200,
+    "end": -2600,
+    "precision": "era",
+    "display": "c. 3200–2600 BCE"
+   },
+   "location": [
+    "Uruk, southern Mesopotamia"
+   ],
+   "actors": [
+    "Sumerian scribes",
+    "temple administrators"
+   ],
+   "summary_as_taught": "Writing began around 3200 BCE in Uruk when society needed to keep records of transactions in the growing urban economy. The earliest tablets were picture-like signs and numbers, listing goods like oxen, fish, and bread loaves. By 2600 BCE, the script became cuneiform (wedge-shaped) and the language was Sumerian. Writing was then used not only for records but also for dictionaries, legal documents, royal inscriptions, and literature. It was a skilled craft requiring hundreds of signs, and very few people could read and write.",
+   "quote": {
+    "text": "The first Mesopotamian tablets, written around 3200 BCE, contained picture-like signs and numbers. These were about 5,000 lists of oxen, fish, bread loaves, etc. – lists of goods that were brought into or distributed from the temples of Uruk, a city in the south.",
+    "translation_en": "",
+    "locator": "p. 11"
+   },
+   "themes": [
+    "knowledge-quest"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter highlights the practical origin of writing in accounting, not in religious or royal display. The emphasis on the large number of tablets and the long duration of cuneiform (over 2,000 years) stresses Mesopotamia's contribution to recorded history. The comparison with contemporary India (page 12) notes that we know more about Mesopotamia because of the clay tablet abundance.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 2-20)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs101.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "cuneiform-writing"
+   }
+  },
+  {
+   "id": "in-enmerkar-epic-origin-of-writing",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "The Enmerkar Epic: The Legendary Invention of Writing for Trade",
+    "local": "The Enmerkar Epic: The Legendary Invention of Writing for Trade"
+   },
+   "date": {
+    "start": -3000,
+    "precision": "legendary",
+    "display": "Legendary, set c. 3000 BCE"
+   },
+   "location": [
+    "Uruk and Aratta (mythical land beyond the mountains)"
+   ],
+   "actors": [
+    "Enmerkar (early ruler of Uruk)",
+    "the messenger of Uruk",
+    "the ruler of Aratta"
+   ],
+   "summary_as_taught": "A Sumerian epic poem tells how Enmerkar, a ruler of Uruk, wanted lapis lazuli and precious metals from the distant land of Aratta. His messenger grew 'weary of mouth' from repeating messages. So Enmerkar formed a clay tablet and wrote the words down – for the first time. The poem presents this as the origin of writing, linking it to kingship and long-distance trade. In Mesopotamian understanding, writing was a sign of the superiority of their urban culture.",
+   "quote": {
+    "text": "Then, 'Enmerkar formed a clay tablet in his hand, and he wrote the words down. In those days, there had been no writing down of words on clay.'",
+    "translation_en": "",
+    "locator": "p. 13"
+   },
+   "themes": [
+    "word-power",
+    "exploration"
+   ],
+   "emphasis": 4,
+   "framing_notes": "This mythical story is used to show how Mesopotamians themselves understood the connection between kingship, trade, and writing. The textbook notes that it should not be taken as literal truth, but as a cultural memory. The poem is presented as evidence of the value placed on literacy and urban superiority.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 2-20)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs101.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "cuneiform-writing"
+   }
+  },
+  {
+   "id": "in-ur-life-in-an-early-city",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "Life in Ur: An Early Mesopotamian City",
+    "local": "Life in Ur: An Early Mesopotamian City"
+   },
+   "date": {
+    "start": -2000,
+    "precision": "era",
+    "display": "c. 2000 BCE"
+   },
+   "location": [
+    "Ur, southern Mesopotamia"
+   ],
+   "actors": [
+    "ordinary inhabitants of Ur",
+    "kings and queens of Ur (royal burials)",
+    "craftspeople",
+    "traders"
+   ],
+   "summary_as_taught": "The city of Ur, excavated in the 1930s, reveals details of ordinary life. Narrow, winding streets and irregular house plots show a lack of town planning, unlike contemporary Mohenjo-daro. Houses had inner courtyards with drainpipes to channel rainwater, but household refuse was swept into the streets, raising street levels. The nuclear family was the norm, with the father as head, and marriage involved an exchange of gifts with the bride's consent. A few rich royal burials contrast with commoner graves, showing a vast gap between the elite and ordinary people.",
+   "quote": {
+    "text": "Narrow winding streets and the irregular shapes of house plots also indicate an absence of town planning. There were no street drains of the kind we find in contemporary Mohenjo-daro.",
+    "translation_en": "",
+    "locator": "p. 18"
+   },
+   "themes": [
+    "common-life",
+    "builders"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter deliberately compares Ur to Mohenjo-daro, emphasizing that Mesopotamia lacked the advanced drainage of the Indus cities. This is a moment of national pride (for India) even within a world history textbook. The description of superstitions (omen tablets, lucky and unlucky thresholds) adds a human touch.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 2-20)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs101.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "in-mesopotamia-seal-urban-artefact",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "The Cylinder Seal: An Urban Artefact of Mesopotamia",
+    "local": "The Cylinder Seal: An Urban Artefact of Mesopotamia"
+   },
+   "date": {
+    "start": -3200,
+    "end": -1000,
+    "precision": "era",
+    "display": "c. 3200–1000 BCE"
+   },
+   "location": [
+    "Mesopotamia, especially southern cities"
+   ],
+   "actors": [
+    "seal carvers",
+    "city dwellers (owners)"
+   ],
+   "summary_as_taught": "Instead of stamped seals like those of the Indus, Mesopotamians used cylindrical stone seals carved with intricate scenes and sometimes writing. When rolled over wet clay, they left a continuous picture that identified the owner or authenticated documents and packages. The seal was the mark of a city dweller's role in public life, requiring skilled craftsmen and materials imported from afar.",
+   "quote": {
+    "text": "When rolled on a letter written on a clay tablet, it became a mark of authenticity. So the seal was the mark of a city dweller's role in public life.",
+    "translation_en": "",
+    "locator": "p. 17"
+   },
+   "themes": [
+    "builders",
+    "art-soul"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The chapter distinguishes Mesopotamian seals from Indian ones, again inviting comparison. The emphasis on the seal as an urban artefact ties together trade, craft specialization, and record-keeping—key themes of the chapter.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 2-20)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs101.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "in-mesopotamia-flood-myth-archaeology",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "Digging for the Flood: How the Bible Drew Europe to Mesopotamia",
+    "local": "Digging for the Flood: How the Bible Drew Europe to Mesopotamia"
+   },
+   "date": {
+    "start": 1840,
+    "end": 1965,
+    "precision": "era",
+    "display": "1840s-1960s (archaeological search)"
+   },
+   "location": [
+    "Mesopotamia (present-day Iraq)",
+    "London (British Museum)"
+   ],
+   "actors": [
+    "European travellers and scholars",
+    "the British Museum",
+    "biblical archaeologists"
+   ],
+   "summary_as_taught": "European interest in Mesopotamia grew out of the Bible: the Book of Genesis names 'Shimar' — Sumer — as a land of brick-built cities, and travellers looked on the region as a kind of ancestral land. When archaeology began in the 1840s, the aim was often to prove the Old Testament's literal truth — in 1873 a British newspaper even funded a British Museum expedition to hunt for a tablet telling the story of the Flood, a story Mesopotamia's own tradition told too, of a man named Ziusudra or Utnapishtim. By the 1960s scholars had concluded these were not literal histories but ways of remembering real change, and the discipline turned instead toward reconstructing the lives of ordinary people — the turn that shapes most of what follows in this chapter.",
+   "quote": {
+    "text": "In 1873, a British newspaper funded an expedition of the British Museum to search for a tablet narrating the story of the Flood, mentioned in the Bible.",
+    "translation_en": "",
+    "locator": "p. 9"
+   },
+   "themes": [
+    "critical-eye",
+    "knowledge-quest",
+    "flood-memory"
+   ],
+   "emphasis": 3,
+   "framing_notes": "A rare moment where the chapter is candid about archaeology's own origins — a search shaped by Christian scriptural interest, not neutral curiosity — before pivoting, by the 1960s, to the social history that fills the rest of the theme. Author-added event: this section (\"Mesopotamia and its Geography\"/the Flood sidebar) had no event in the draft though it carries real narrative weight (section-heading completeness check).",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 2-20)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs101.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  }
+ ]
+}

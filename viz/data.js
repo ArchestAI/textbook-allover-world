@@ -1924,6 +1924,9 @@ window.WORLD = {
     "kind": "official-textbook"
    },
    "status": "verified",
+   "alignment": {
+    "global_key": "first-opium-war"
+   },
    "about": [
     "CN"
    ]
@@ -1977,6 +1980,9 @@ window.WORLD = {
     "kind": "official-textbook"
    },
    "status": "verified",
+   "alignment": {
+    "global_key": "second-opium-war"
+   },
    "about": [
     "CN"
    ]
@@ -2029,6 +2035,9 @@ window.WORLD = {
     "kind": "official-textbook"
    },
    "status": "verified",
+   "alignment": {
+    "global_key": "taiping-rebellion"
+   },
    "about": [
     "CN"
    ]
@@ -2646,7 +2655,8 @@ window.WORLD = {
    "alignment": {
     "also": [
      "wwi"
-    ]
+    ],
+    "global_key": "may-fourth-1919"
    },
    "source": {
     "title": "普通高中教科书 历史 必修 中外历史纲要（上）人民教育出版社 统编版 2019年12月第1版 (pp. 128-130)",
@@ -2920,7 +2930,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=aadd94cd-2d05-4716-aa25-dab70c9fc7a4&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "alignment": {
+    "global_key": "long-march"
+   }
   },
   {
    "id": "cn-918-incident",
@@ -3309,7 +3322,10 @@ window.WORLD = {
    "emphasis": 5,
    "framing_notes": "The chapter stresses the breadth of the coalition seated at the CPPCC (democratic parties, minorities, overseas Chinese, the army) alongside Communist Party leadership, presenting the new state as a broad united front rather than a single-party proclamation. The phrase 'stood up' (站立起来了) recurs across this unit as shorthand for the founding's meaning.",
    "alignment": {
-    "global_key": "national-liberation"
+    "global_key": "national-liberation",
+    "also": [
+     "prc-founding-1949"
+    ]
    },
    "source": {
     "title": "普通高中教科书 历史 必修 中外历史纲要（上）— Outline of Chinese and World History, Vol. I (Chinese history, compulsory), 人民教育出版社 统编版 2019年12月第1版, Unit 9 第26课 (pp. 171–173)",
@@ -3618,6 +3634,9 @@ window.WORLD = {
     "kind": "official-textbook"
    },
    "status": "verified",
+   "alignment": {
+    "global_key": "cultural-revolution"
+   },
    "about": [
     "CN"
    ]
@@ -3758,7 +3777,8 @@ window.WORLD = {
     "locator": "p. 4"
    },
    "themes": [
-    "word-power"
+    "word-power",
+    "flood-memory"
    ],
    "emphasis": 3,
    "framing_notes": "A rare moment where the chapter traces one story's journey across three ancient peoples — Sumerian, Hebrew, Greek — rather than treating each civilization in isolation, quietly making the case, through mythology, for the shared humanity the unit's own introduction claims for the earliest civilizations.",
@@ -4698,7 +4718,13 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec47ff37-71bf-4a88-b4da-f934d0cc40ea&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "alignment": {
+    "global_key": "columbian-exchange"
+   },
+   "about": [
+    "MX"
+   ]
   },
   {
    "id": "cn-global-trade-triangle-silver-china",
@@ -4838,8 +4864,12 @@ window.WORLD = {
     "kind": "official-textbook"
    },
    "status": "verified",
+   "alignment": {
+    "global_key": "columbian-exchange"
+   },
    "about": [
-    "CN"
+    "CN",
+    "MX"
    ]
   },
   {
@@ -5366,7 +5396,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec47ff37-71bf-4a88-b4da-f934d0cc40ea&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "alignment": {
+    "global_key": "industrial-revolution"
+   }
   },
   {
    "id": "cn-second-industrial-revolution",
@@ -7371,7 +7404,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=7786158e-01d7-4544-a358-5759664c78ea&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "alignment": {
+    "global_key": "augustus-principate"
+   }
   },
   {
    "id": "cn-magna-carta",
@@ -11526,7 +11562,13 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=f2442c65-9148-47ee-9d57-37e6f801fdb4&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "alignment": {
+    "global_key": "cuneiform-writing",
+    "also": [
+     "epic-of-gilgamesh"
+    ]
+   }
   },
   {
    "id": "cn-hammurabi-law-code",
@@ -12687,6 +12729,9 @@ window.WORLD = {
     "kind": "official-textbook"
    },
    "status": "verified",
+   "alignment": {
+    "global_key": "printing-revolution"
+   },
    "about": [
     "CN"
    ]
@@ -12763,7 +12808,8 @@ window.WORLD = {
     "locator": "p. 82"
    },
    "themes": [
-    "endurance"
+    "endurance",
+    "ideology-versus-expertise"
    ],
    "emphasis": 4,
    "framing_notes": "Divergence-watch / sensitive-era framing, recorded descriptively per the manifest's known_issues: the decade of disrupted schooling is named plainly ('受到很大破坏', 'suffered great damage') but not elaborated — no years-lost figure, no individual accounts, no stated cause — before the chapter pivots immediately to restoration and then to the graduate-growth statistic as its real point of emphasis. This is the same 'interruption named, then fast pivot to recovery and achievement' pattern the manifest records for this book series' flagship volume (纲要上's fuller Cultural Revolution section, which pairs the 1981 official verdict with an adjoining 'achievements' section) — here compressed to two sentences because this elective volume's subject is cultural transmission, not political history.",
@@ -12776,6 +12822,9 @@ window.WORLD = {
     "kind": "official-textbook"
    },
    "status": "verified",
+   "alignment": {
+    "global_key": "cultural-revolution"
+   },
    "about": [
     "CN"
    ]
@@ -16714,7 +16763,10 @@ window.WORLD = {
     "url": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Secondry/Secondry2/Term1/StudentBook/History_Sec2_Tr1.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "alignment": {
+    "global_key": "abd-al-malik-reforms"
+   }
   },
   {
    "id": "eg-islamic-navy",
@@ -22380,7 +22432,10 @@ window.WORLD = {
     "url": "https://elearn.moe.gov.et/storage/2023%20Text%20books/G11-History-STB-2023-web.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "alignment": {
+    "global_key": "atlantic-slave-trade"
+   }
   },
   {
    "id": "et-yikuno-amlak-solomonic-restoration",
@@ -23526,7 +23581,8 @@ window.WORLD = {
     "locator": "p. 58"
    },
    "themes": [
-    "knowledge-quest"
+    "knowledge-quest",
+    "cradle-of-humankind"
    ],
    "emphasis": 4,
    "framing_notes": "Stresses the Horn as the cradle of man and the Hadar find as 'the ultimate proof', and records the Ethiopian preference for the name Dinqnesh over the foreign nickname Lucy. The same introduction moves straight from deep time to Ethiopia as a 'mosaic of peoples' whose Christians and Muslims made common fronts 'in defending the sovereignty of the country from repeated but unsuccessful foreign aggressions' — the discovery heads a long continuity narrative. Unique in opening national history with paleoanthropology rather than kings or wars.",
@@ -23539,6 +23595,9 @@ window.WORLD = {
     "kind": "official-textbook"
    },
    "status": "verified",
+   "alignment": {
+    "global_key": "human-origins"
+   },
    "about": [
     "ET"
    ]
@@ -23823,7 +23882,8 @@ window.WORLD = {
     "locator": "p. 19"
    },
    "themes": [
-    "knowledge-quest"
+    "knowledge-quest",
+    "cradle-of-humankind"
    ],
    "emphasis": 5,
    "framing_notes": "Human evolution is taught as both world science and national endowment: Ethiopian fossil sites are named at every evolutionary stage, more often than those of any other country, so the 'cradle of humankind' claim lands close to home. The creationist view is stated neutrally in a few sentences and not argued against, while the scientific view receives the rest of the lesson, credited to the efforts of scholars in the newly emergent disciplines of archaeology and anthropology. The famous 1974 Hadar find is listed simply as Australopithecus afarensis, without the name Lucy/Dinkinesh used elsewhere in the curriculum.",
@@ -23836,6 +23896,9 @@ window.WORLD = {
     "kind": "official-textbook"
    },
    "status": "verified",
+   "alignment": {
+    "global_key": "human-origins"
+   },
    "about": [
     "ET"
    ]
@@ -23883,6 +23946,9 @@ window.WORLD = {
     "kind": "official-textbook"
    },
    "status": "verified",
+   "alignment": {
+    "global_key": "neolithic-revolution"
+   },
    "about": [
     "ET"
    ]
@@ -26490,6 +26556,9 @@ window.WORLD = {
     "kind": "official-textbook"
    },
    "status": "verified",
+   "alignment": {
+    "global_key": "cultural-revolution"
+   },
    "about": [
     "CN"
    ]
@@ -27051,7 +27120,8 @@ window.WORLD = {
     "locator": "p. 18"
    },
    "themes": [
-    "knowledge-quest"
+    "knowledge-quest",
+    "cradle-of-humankind"
    ],
    "emphasis": 4,
    "framing_notes": "A proud national moment: the dual name 'Lucy (Dinkinesh)' joins the Western and Ethiopian names, the unit declares Ethiopia 'proved' to be the land of these discoveries and notes the sites 'have continued to attract archaeologists', and the unit on Ethiopia and the Horn opens by calling the region 'the cradle of humankind and civilizations'. Distinctively, the book presents the creationist and evolutionist accounts side by side as 'two major opposing theories', adding that many people across the globe hold the creationist view even though the evolutionist one dominates science.",
@@ -27064,6 +27134,9 @@ window.WORLD = {
     "kind": "official-textbook"
    },
    "status": "verified",
+   "alignment": {
+    "global_key": "human-origins"
+   },
    "about": [
     "ET"
    ]
@@ -27541,7 +27614,10 @@ window.WORLD = {
     "url": "https://elearn.moe.gov.et/storage/Text%20book%20new/History/19.%20History%20Grade%209%20Student%20TextBook%20%20Final%20Submission%20(1).pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "alignment": {
+    "global_key": "atlantic-slave-trade"
+   }
   },
   {
    "id": "et-dutch-settlement-south-africa",
@@ -27771,7 +27847,10 @@ window.WORLD = {
     "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2696/Istoria_A-Lykeiou_html-apli/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "alignment": {
+    "global_key": "epic-of-gilgamesh"
+   }
   },
   {
    "id": "gr-egyptian-pyramids",
@@ -30064,7 +30143,10 @@ window.WORLD = {
     "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2696/Istoria_A-Lykeiou_html-apli/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "alignment": {
+    "global_key": "augustus-principate"
+   }
   },
   {
    "id": "gr-ara-pacis",
@@ -32200,7 +32282,10 @@ window.WORLD = {
     "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2698/Istoria_B-Lykeiou_html-apli/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "alignment": {
+    "global_key": "black-death"
+   }
   },
   {
    "id": "gr-iconoclasm-council-787",
@@ -32334,6 +32419,9 @@ window.WORLD = {
     "kind": "official-textbook"
    },
    "status": "verified",
+   "alignment": {
+    "global_key": "translation-movement"
+   },
    "about": [
     "GR"
    ]
@@ -32765,7 +32853,10 @@ window.WORLD = {
     "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2698/Istoria_B-Lykeiou_html-apli/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "alignment": {
+    "global_key": "renaissance"
+   }
   },
   {
    "id": "gr-renaissance-greek-scholars",
@@ -32859,7 +32950,10 @@ window.WORLD = {
     "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2698/Istoria_B-Lykeiou_html-apli/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "alignment": {
+    "global_key": "printing-revolution"
+   }
   },
   {
    "id": "gr-new-world-discovery",
@@ -35974,7 +36068,8 @@ window.WORLD = {
    "themes": [
     "justice-cry",
     "martyrdom",
-    "sacrifice"
+    "sacrifice",
+    "crushed-dissent"
    ],
    "emphasis": 4,
    "framing_notes": "The textbook places the uprising at the peak of a broad catalogue of resistance to the junta — politicians, the failed Navy mutiny of May 1973, Panagoulis's assassination attempt, exiles abroad — with students 'in the front line' of the anti-dictatorship struggle. The violence of the suppression is stated plainly (deaths, arrests, torture), though no death toll is given; the emotional weight is carried by the photograph of the tank and its caption. The chapter pointedly notes that the first free elections of the Metapolitefsi were held on 17 November 1974, exactly on the first anniversary of the uprising.",
@@ -37596,6 +37691,6201 @@ window.WORLD = {
    "status": "verified",
    "about": [
     "GR"
+   ]
+  },
+  {
+   "id": "in-mesopotamia-earliest-cities",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "The Emergence of the Earliest Cities in Southern Mesopotamia",
+    "local": "The Emergence of the Earliest Cities in Southern Mesopotamia"
+   },
+   "date": {
+    "start": -5000,
+    "end": -3000,
+    "precision": "era",
+    "display": "c. 5000–3000 BCE"
+   },
+   "location": [
+    "Southern Mesopotamia (present-day Iraq): Uruk, Ur, and other settlements between the Euphrates and Tigris rivers"
+   ],
+   "actors": [
+    "early settlers (origins unknown)",
+    "temple priests",
+    "war leaders / kings"
+   ],
+   "summary_as_taught": "Settlements began in southern Mesopotamia from around 5000 BCE. The earliest cities emerged from these villages, often centred on temples that became the main urban institutions. Uruk grew to 250 hectares by 3000 BCE, with a defensive wall, and many smaller villages were deserted as the population shifted. A cycle of conflict over land and water led to the rise of successful war leaders who became kings, offering booty to gods, organising trade, and commanding labour for monumental construction.",
+   "quote": {
+    "text": "At Uruk, one of the earliest temple towns, we find depictions of armed heroes and their victims, and careful archaeological surveys have shown that around 3000 BCE, when Uruk grew to the enormous extent of 250 hectares – twice as large as Mohenjo-daro would be in later centuries – dozens of small villages were deserted.",
+    "translation_en": "",
+    "locator": "p. 15"
+   },
+   "themes": [
+    "builders",
+    "state-building"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter presents the rise of cities as a complex process involving temples, conflict, and leadership, not simply agricultural surplus. The comparison to Mohenjo-daro gives Indian students a familiar reference point. The origin of settlers is noted as unknown, avoiding any single ethnic narrative.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 2-20)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs101.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "in-mesopotamia-development-of-writing",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "The Development of Writing in Mesopotamia",
+    "local": "The Development of Writing in Mesopotamia"
+   },
+   "date": {
+    "start": -3200,
+    "end": -2600,
+    "precision": "era",
+    "display": "c. 3200–2600 BCE"
+   },
+   "location": [
+    "Uruk, southern Mesopotamia"
+   ],
+   "actors": [
+    "Sumerian scribes",
+    "temple administrators"
+   ],
+   "summary_as_taught": "Writing began around 3200 BCE in Uruk when society needed to keep records of transactions in the growing urban economy. The earliest tablets were picture-like signs and numbers, listing goods like oxen, fish, and bread loaves. By 2600 BCE, the script became cuneiform (wedge-shaped) and the language was Sumerian. Writing was then used not only for records but also for dictionaries, legal documents, royal inscriptions, and literature. It was a skilled craft requiring hundreds of signs, and very few people could read and write.",
+   "quote": {
+    "text": "The first Mesopotamian tablets, written around 3200 BCE, contained picture-like signs and numbers. These were about 5,000 lists of oxen, fish, bread loaves, etc. – lists of goods that were brought into or distributed from the temples of Uruk, a city in the south.",
+    "translation_en": "",
+    "locator": "p. 11"
+   },
+   "themes": [
+    "knowledge-quest"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter highlights the practical origin of writing in accounting, not in religious or royal display. The emphasis on the large number of tablets and the long duration of cuneiform (over 2,000 years) stresses Mesopotamia's contribution to recorded history. The comparison with contemporary India (page 12) notes that we know more about Mesopotamia because of the clay tablet abundance.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 2-20)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs101.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "cuneiform-writing"
+   }
+  },
+  {
+   "id": "in-enmerkar-epic-origin-of-writing",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "The Enmerkar Epic: The Legendary Invention of Writing for Trade",
+    "local": "The Enmerkar Epic: The Legendary Invention of Writing for Trade"
+   },
+   "date": {
+    "start": -3000,
+    "precision": "legendary",
+    "display": "Legendary, set c. 3000 BCE"
+   },
+   "location": [
+    "Uruk and Aratta (mythical land beyond the mountains)"
+   ],
+   "actors": [
+    "Enmerkar (early ruler of Uruk)",
+    "the messenger of Uruk",
+    "the ruler of Aratta"
+   ],
+   "summary_as_taught": "A Sumerian epic poem tells how Enmerkar, a ruler of Uruk, wanted lapis lazuli and precious metals from the distant land of Aratta. His messenger grew 'weary of mouth' from repeating messages. So Enmerkar formed a clay tablet and wrote the words down – for the first time. The poem presents this as the origin of writing, linking it to kingship and long-distance trade. In Mesopotamian understanding, writing was a sign of the superiority of their urban culture.",
+   "quote": {
+    "text": "Then, 'Enmerkar formed a clay tablet in his hand, and he wrote the words down. In those days, there had been no writing down of words on clay.'",
+    "translation_en": "",
+    "locator": "p. 13"
+   },
+   "themes": [
+    "word-power",
+    "exploration"
+   ],
+   "emphasis": 4,
+   "framing_notes": "This mythical story is used to show how Mesopotamians themselves understood the connection between kingship, trade, and writing. The textbook notes that it should not be taken as literal truth, but as a cultural memory. The poem is presented as evidence of the value placed on literacy and urban superiority.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 2-20)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs101.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "cuneiform-writing"
+   }
+  },
+  {
+   "id": "in-ur-life-in-an-early-city",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "Life in Ur: An Early Mesopotamian City",
+    "local": "Life in Ur: An Early Mesopotamian City"
+   },
+   "date": {
+    "start": -2000,
+    "precision": "era",
+    "display": "c. 2000 BCE"
+   },
+   "location": [
+    "Ur, southern Mesopotamia"
+   ],
+   "actors": [
+    "ordinary inhabitants of Ur",
+    "kings and queens of Ur (royal burials)",
+    "craftspeople",
+    "traders"
+   ],
+   "summary_as_taught": "The city of Ur, excavated in the 1930s, reveals details of ordinary life. Narrow, winding streets and irregular house plots show a lack of town planning, unlike contemporary Mohenjo-daro. Houses had inner courtyards with drainpipes to channel rainwater, but household refuse was swept into the streets, raising street levels. The nuclear family was the norm, with the father as head, and marriage involved an exchange of gifts with the bride's consent. A few rich royal burials contrast with commoner graves, showing a vast gap between the elite and ordinary people.",
+   "quote": {
+    "text": "Narrow winding streets and the irregular shapes of house plots also indicate an absence of town planning. There were no street drains of the kind we find in contemporary Mohenjo-daro.",
+    "translation_en": "",
+    "locator": "p. 18"
+   },
+   "themes": [
+    "common-life",
+    "builders"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter deliberately compares Ur to Mohenjo-daro, emphasizing that Mesopotamia lacked the advanced drainage of the Indus cities. This is a moment of national pride (for India) even within a world history textbook. The description of superstitions (omen tablets, lucky and unlucky thresholds) adds a human touch.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 2-20)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs101.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "in-mesopotamia-seal-urban-artefact",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "The Cylinder Seal: An Urban Artefact of Mesopotamia",
+    "local": "The Cylinder Seal: An Urban Artefact of Mesopotamia"
+   },
+   "date": {
+    "start": -3200,
+    "end": -1000,
+    "precision": "era",
+    "display": "c. 3200–1000 BCE"
+   },
+   "location": [
+    "Mesopotamia, especially southern cities"
+   ],
+   "actors": [
+    "seal carvers",
+    "city dwellers (owners)"
+   ],
+   "summary_as_taught": "Instead of stamped seals like those of the Indus, Mesopotamians used cylindrical stone seals carved with intricate scenes and sometimes writing. When rolled over wet clay, they left a continuous picture that identified the owner or authenticated documents and packages. The seal was the mark of a city dweller's role in public life, requiring skilled craftsmen and materials imported from afar.",
+   "quote": {
+    "text": "When rolled on a letter written on a clay tablet, it became a mark of authenticity. So the seal was the mark of a city dweller's role in public life.",
+    "translation_en": "",
+    "locator": "p. 17"
+   },
+   "themes": [
+    "builders",
+    "art-soul"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The chapter distinguishes Mesopotamian seals from Indian ones, again inviting comparison. The emphasis on the seal as an urban artefact ties together trade, craft specialization, and record-keeping—key themes of the chapter.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 2-20)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs101.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "in-mesopotamia-flood-myth-archaeology",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "Digging for the Flood: How the Bible Drew Europe to Mesopotamia",
+    "local": "Digging for the Flood: How the Bible Drew Europe to Mesopotamia"
+   },
+   "date": {
+    "start": 1840,
+    "end": 1965,
+    "precision": "era",
+    "display": "1840s-1960s (archaeological search)"
+   },
+   "location": [
+    "Mesopotamia (present-day Iraq)",
+    "London (British Museum)"
+   ],
+   "actors": [
+    "European travellers and scholars",
+    "the British Museum",
+    "biblical archaeologists"
+   ],
+   "summary_as_taught": "European interest in Mesopotamia grew out of the Bible: the Book of Genesis names 'Shimar' — Sumer — as a land of brick-built cities, and travellers looked on the region as a kind of ancestral land. When archaeology began in the 1840s, the aim was often to prove the Old Testament's literal truth — in 1873 a British newspaper even funded a British Museum expedition to hunt for a tablet telling the story of the Flood, a story Mesopotamia's own tradition told too, of a man named Ziusudra or Utnapishtim. By the 1960s scholars had concluded these were not literal histories but ways of remembering real change, and the discipline turned instead toward reconstructing the lives of ordinary people — the turn that shapes most of what follows in this chapter.",
+   "quote": {
+    "text": "In 1873, a British newspaper funded an expedition of the British Museum to search for a tablet narrating the story of the Flood, mentioned in the Bible.",
+    "translation_en": "",
+    "locator": "p. 9"
+   },
+   "themes": [
+    "critical-eye",
+    "knowledge-quest",
+    "flood-memory"
+   ],
+   "emphasis": 3,
+   "framing_notes": "A rare moment where the chapter is candid about archaeology's own origins — a search shaped by Christian scriptural interest, not neutral curiosity — before pivoting, by the 1960s, to the social history that fills the rest of the theme. Author-added event: this section (\"Mesopotamia and its Geography\"/the Flood sidebar) had no event in the draft though it carries real narrative weight (section-heading completeness check).",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 2-20)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs101.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "in-mari-trading-town",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "The Trading Town of Mari",
+    "local": "The Trading Town of Mari"
+   },
+   "date": {
+    "start": -2000,
+    "end": -1760,
+    "precision": "decade",
+    "display": "c. 2000-1760 BCE"
+   },
+   "location": [
+    "Mari on the Euphrates, present-day Syria"
+   ],
+   "actors": [
+    "King Zimrilim",
+    "Amorites",
+    "merchants",
+    "officers"
+   ],
+   "summary_as_taught": "Mari, located on the Euphrates, prospered as a trading town, serving as a hub for goods like wood, copper, tin, and wine. The palace of King Zimrilim was a sprawling structure with 260 rooms, housing administration and production. Mari exemplifies an urban centre thriving on trade, not military strength.",
+   "quote": {
+    "text": "Located on the Euphrates in a prime position for trade – in wood, copper, tin, oil, wine, and various other goods that were carried in boats along the Euphrates – between the south and the mineral-rich uplands of Turkey, Syria and Lebanon, Mari is a good example of an urban centre prospering on trade.",
+    "translation_en": "",
+    "locator": "p. 22"
+   },
+   "themes": [
+    "builders"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Taught as an example of urban prosperity based on trade, not agriculture. The palace plan is given in detail, emphasizing organization and luxury.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 21-28)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs101.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "themes_proposed": [
+    "commerce-over-conquest"
+   ]
+  },
+  {
+   "id": "in-gilgamesh-uruk-wall",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "Gilgamesh's Consolation in Uruk's City Wall",
+    "local": "Gilgamesh's Consolation in Uruk's City Wall"
+   },
+   "date": {
+    "start": -2700,
+    "end": -2500,
+    "precision": "decade",
+    "display": "c. 2700-2500 BCE (traditional date)"
+   },
+   "location": [
+    "Uruk, southern Mesopotamia"
+   ],
+   "actors": [
+    "Gilgamesh"
+   ],
+   "summary_as_taught": "The Epic of Gilgamesh ends with the hero returning to his city Uruk after failing to find immortality. He finds consolation in admiring the city wall he built, highlighting the Mesopotamian pride in urban life over tribal lineage.",
+   "quote": {
+    "text": "Gilgamesh does not say that even though he will die his sons will outlive him, as a tribal hero would have done. He takes consolation in the city that his people had built.",
+    "translation_en": "",
+    "locator": "p. 23"
+   },
+   "themes": [
+    "heroism",
+    "builders"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter uses the epic to show the value of city life. This is a poignant narrative moment.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 21-28)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs101.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "epic-of-gilgamesh"
+   }
+  },
+  {
+   "id": "in-mesopotamia-math-legacy",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "The Legacy of Mesopotamian Mathematics and Time Reckoning",
+    "local": "The Legacy of Mesopotamian Mathematics and Time Reckoning"
+   },
+   "date": {
+    "start": -1800,
+    "precision": "decade",
+    "display": "c. 1800 BCE"
+   },
+   "location": [
+    "Mesopotamia"
+   ],
+   "actors": [
+    "Mesopotamian scholars and scribes"
+   ],
+   "summary_as_taught": "Mesopotamia's scholarly tradition produced the first known multiplication and square-root tables around 1800 BCE, with astonishing accuracy. The division of time into 12 months, 24 hours, and 60 minutes originates from here, transmitted through successors of Alexander to the Roman world, Islam, and medieval Europe.",
+   "quote": {
+    "text": "The division of the year into 12 months according to the revolution of the moon around the earth, the division of the month into four weeks, the day into 24 hours, and the hour into 60 minutes – all that we take for granted in our daily lives – has come to us from the Mesopotamians.",
+    "translation_en": "",
+    "locator": "p. 24"
+   },
+   "themes": [
+    "knowledge-quest",
+    "taught-the-world"
+   ],
+   "emphasis": 5,
+   "framing_notes": "Emphasizes intellectual legacy as 'perhaps the greatest legacy'. Taught as foundational to world science.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 21-28)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs101.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "in-assurbanipal-library",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "Assurbanipal's Library: Preserving Mesopotamian Texts",
+    "local": "Assurbanipal's Library: Preserving Mesopotamian Texts"
+   },
+   "date": {
+    "start": -668,
+    "end": -627,
+    "precision": "year",
+    "display": "668-627 BCE"
+   },
+   "location": [
+    "Nineveh, Assyria"
+   ],
+   "actors": [
+    "Assurbanipal",
+    "scribes"
+   ],
+   "summary_as_taught": "King Assurbanipal of Assyria assembled a vast library at Nineveh, collecting tablets on history, epics, and science. He sent scribes to find old tablets, made copies, and catalogued them. The library contained about 30,000 tablets grouped by subject, preserving the cuneiform tradition for future generations.",
+   "quote": {
+    "text": "I, Assurbanipal, king of the universe, king of Assyria, on whom the gods bestowed vast intelligence, who could acquire the recondite details of scholarly erudition, I wrote down on tablets the wisdom of the gods … And I checked and collated the tablets.",
+    "translation_en": "",
+    "locator": "p. 26"
+   },
+   "themes": [
+    "guardians-of-memory",
+    "knowledge-quest"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Taught as an early library and cataloguing system. The chapter highlights Assurbanipal's efforts to preserve ancient texts. This is the same guardians-of-memory spirit CN and US tellings attach to the Palace Museum/Beijing Library and to Timbuktu's 2012 manuscript rescuers — Assurbanipal's Nineveh library becomes a third, much older lane for that theme, and a forerunner of the Hellenistic Library of Alexandria (GR/EG) centuries later.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 21-28)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs101.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "in-nabonidus-archaeology",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "Nabonidus: The Last King of Babylon as an Early Archaeologist",
+    "local": "Nabonidus: The Last King of Babylon as an Early Archaeologist"
+   },
+   "date": {
+    "start": -556,
+    "end": -539,
+    "precision": "year",
+    "display": "556-539 BCE (reign)"
+   },
+   "location": [
+    "Babylon, Ur, southern Mesopotamia"
+   ],
+   "actors": [
+    "Nabonidus",
+    "his daughter (priestess)",
+    "skilled craftsmen"
+   ],
+   "summary_as_taught": "Nabonidus, last ruler of independent Babylon, showed reverence for ancient traditions. He found a stele from around 1150 BCE to understand the dress of a priestess, dressing his daughter accordingly. He also restored a broken statue of King Sargon of Akkad (c. 2370 BCE), replacing its head. These acts demonstrate early archaeological thinking.",
+   "quote": {
+    "text": "Because for a very long time the office of High Priestess had been forgotten, her characteristic features nowhere indicated, I bethought myself day after day …",
+    "translation_en": "",
+    "locator": "p. 27"
+   },
+   "themes": [
+    "guardians-of-memory",
+    "knowledge-quest"
+   ],
+   "emphasis": 3,
+   "framing_notes": "Described as an early archaeologist. Shows reverence for the past and effort to restore ancient artifacts. Nabonidus's restoration reaches back to Sargon of Akkad (c. 2370 BCE) — the same empire-builder Egypt and Iran's own books remember under the registered sargon-akkad key — a second-order memory of that first empire, preserved by a much later Mesopotamian king's own reverence for the past.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 21-28)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs101.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "in-abu-salabikh-excavation-detective-work",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "Reading a Small Town from Its Dirt: Excavating Abu Salabikh",
+    "local": "Reading a Small Town from Its Dirt: Excavating Abu Salabikh"
+   },
+   "date": {
+    "start": -2500,
+    "precision": "era",
+    "display": "c. 2500 BCE (site); excavated in modern archaeology"
+   },
+   "location": [
+    "Abu Salabikh, southern Mesopotamia"
+   ],
+   "actors": [
+    "archaeologists",
+    "inhabitants of Abu Salabikh (unnamed)"
+   ],
+   "summary_as_taught": "The chapter turns to a small, ordinary town, Abu Salabikh, to show how archaeologists reconstruct daily life without grand ruins to guide them. By scraping soil surfaces to trace wall outlines, sieving tons of earth for plant and animal remains, and even reading room floors for clues to which rooms were roofed, excavators built a detailed picture of a community of under 10,000 people. Small details became evidence of a full life: fish bones swept into kitchens, dung-fuel residues marking hearths, and the teeth of young pigs roaming the streets — one burial even included pork, provisioning the dead for the afterlife.",
+   "quote": {
+    "text": "Because they found the teeth of very young pigs on the streets, archaeologists concluded that pigs must have roamed freely here as in any other Mesopotamian town. In fact, one house burial contained some pig bones – the dead person must have been given some pork for his nourishment in the afterlife!",
+    "translation_en": "",
+    "locator": "p. 22"
+   },
+   "themes": [
+    "knowledge-quest",
+    "common-life"
+   ],
+   "emphasis": 3,
+   "framing_notes": "A methodological interlude, presented as an insert box beside the Mari narrative, that shows archaeology as forensic reconstruction rather than treasure-hunting — the chapter's recurring insistence that ordinary people are as knowable as kings, given patient technique. Author-added event: the 'Excavating Mesopotamian Towns' heading had no event in the draft (section-heading completeness check).",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 21-28)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs101.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "in-principate-augustus",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "Establishment of the Principate under Augustus (27 BCE)",
+    "local": "Establishment of the Principate under Augustus (27 BCE)"
+   },
+   "date": {
+    "start": -27,
+    "precision": "year",
+    "display": "27 BCE"
+   },
+   "location": [
+    "Rome, Roman Empire"
+   ],
+   "actors": [
+    "Augustus (Octavian)",
+    "the Senate"
+   ],
+   "summary_as_taught": "Augustus established the regime called the 'Principate' in 27 BCE, making him the first Roman emperor. Although he was the sole ruler, the fiction was maintained that he was only the 'leading citizen' out of respect for the Senate, which represented the aristocracy. This system formed the basis of the early empire.",
+   "quote": {
+    "text": "The regime established by Augustus, the first emperor, in 27 BCE was called the 'Principate'.",
+    "translation_en": "",
+    "locator": "p. 33"
+   },
+   "themes": [
+    "state-building"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter emphasizes the political structure of the Principate as a clever fiction that allowed Augustus to consolidate power while maintaining the appearance of the Republic. This is a key narrative moment in Roman political history.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 30-43)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs102.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "augustus-principate"
+   }
+  },
+  {
+   "id": "in-roman-professional-army",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "The Roman Professional Army",
+    "local": "The Roman Professional Army"
+   },
+   "date": {
+    "start": -27,
+    "end": 200,
+    "precision": "era",
+    "display": "First two centuries CE"
+   },
+   "location": [
+    "Roman Empire"
+   ],
+   "actors": [
+    "Roman soldiers",
+    "generals",
+    "emperors"
+   ],
+   "summary_as_taught": "The Roman army was a paid professional force, a distinctive feature of the empire. Soldiers served a minimum of 25 years and had the power to determine the fate of emperors through mutinies. The army, along with the emperor and the aristocracy, was one of the three main players in Roman political history.",
+   "quote": {
+    "text": "Unlike the army of its rival in the Persian empire, which was a conscripted army, the Romans had a paid professional army where soldiers had to put in a minimum of 25 years of service.",
+    "translation_en": "",
+    "locator": "p. 34"
+   },
+   "themes": [
+    "duty-rules"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The chapter highlights the professional army as a key institution that could make or break emperors. It contrasts Roman practice with the Persian conscript army.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 30-43)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs102.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "in-roman-urbanization-elites",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "Urbanisation and the Role of Provincial Elites",
+    "local": "Urbanisation and the Role of Provincial Elites"
+   },
+   "date": {
+    "start": -27,
+    "end": 200,
+    "precision": "era",
+    "display": "First two centuries CE"
+   },
+   "location": [
+    "Roman Empire, especially provinces"
+   ],
+   "actors": [
+    "provincial upper classes",
+    "Roman state",
+    "emperor Gallienus"
+   ],
+   "summary_as_taught": "The Roman Empire was administered through cities, which were the bedrock of the imperial system. Local upper classes collaborated with Rome to govern their territories and raise taxes. Over time, provincial elites became more powerful, and by the third century under Gallienus, senators were excluded from military command, reflecting a shift in power from Italy to the provinces.",
+   "quote": {
+    "text": "The great urban centres that lined the shores of the Mediterranean (Carthage, Alexandria, Antioch were the biggest among them) were the true bedrock of the imperial system.",
+    "translation_en": "",
+    "locator": "p. 35"
+   },
+   "themes": [
+    "state-building"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter stresses the urban-based administration and the collaboration of provincial elites as crucial for managing the vast empire. It also notes the decline of Italy and rise of new elites.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 30-43)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs102.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "in-augustan-peace-trajan",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "The Augustan Peace and Trajan's Campaign",
+    "local": "The Augustan Peace and Trajan's Campaign"
+   },
+   "date": {
+    "start": -27,
+    "end": 117,
+    "precision": "era",
+    "display": "27 BCE – 117 CE"
+   },
+   "location": [
+    "Roman Empire, especially Euphrates region"
+   ],
+   "actors": [
+    "Augustus",
+    "Trajan",
+    "Alexander the Great (referenced)"
+   ],
+   "summary_as_taught": "The 'Augustan age' ushered in peace after decades of internal strife and military conquest. The empire became so vast that further expansion was deemed unnecessary. The only major campaign of expansion in the early empire was Trajan's occupation of territory across the Euphrates (113-117 CE), which was abandoned by his successors. There is a story of Trajan dreaming of conquering India.",
+   "quote": {
+    "text": "The 'Augustan age' is remembered for the peace it ushered in after decades of internal strife and centuries of military conquest.",
+    "translation_en": "",
+    "locator": "p. 34"
+   },
+   "themes": [
+    "golden-age"
+   ],
+   "emphasis": 3,
+   "framing_notes": "This event contrasts the peace of the early empire with later instability. Trajan's ambition is noted but ultimately futile. Trajan's wish that he 'were as young as Alexander' (quoted from Cassius Dio in a sidebar) threads this event back to Alexander's own campaign, which this chapter's own introduction shows halting at India's river Beas three centuries earlier — Rome's ambition measuring itself against the same horizon (see in-alexander-reaches-the-beas).",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 30-43)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs102.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "in-urban-rural-divide",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "Urban-Rural Divide in the Roman Empire",
+    "local": "Urban-Rural Divide in the Roman Empire"
+   },
+   "date": {
+    "start": 100,
+    "end": 200,
+    "precision": "era",
+    "display": "2nd century CE"
+   },
+   "location": [
+    "Roman provinces"
+   ],
+   "actors": [
+    "city-dwellers",
+    "peasants",
+    "Galen"
+   ],
+   "summary_as_taught": "Roman cities collected and stored grain, leaving peasants with insufficient food, leading to malnutrition and disease. The doctor Galen reported that city-dwellers carried off all the wheat, barley, beans and lentils, forcing peasants to eat twigs and roots in spring. This illustrates the privileged position of cities and the exploitation of the countryside.",
+   "quote": {
+    "text": "The city-dwellers, as it was their custom to collect and store enough grain for the whole of the next year immediately after the harvest, carried off all the wheat, barley, beans and lentils, and left to the peasants various kinds of pulse...",
+    "translation_en": "",
+    "locator": "p. 36"
+   },
+   "themes": [
+    "common-life",
+    "justice-cry"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The chapter uses Galen's account to highlight the stark inequality between urban and rural populations, a social dimension often overlooked.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 30-43)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs102.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "in-alexander-reaches-the-beas",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "Alexander's Campaign Halts at the Beas",
+    "local": "Alexander's Campaign Halts at the Beas"
+   },
+   "date": {
+    "start": -335,
+    "end": -323,
+    "precision": "era",
+    "display": "late 4th century BCE"
+   },
+   "location": [
+    "the Beas river (Hyphasis), Punjab",
+    "North Africa, West Asia and Iran (campaign route)"
+   ],
+   "actors": [
+    "Alexander of Macedon",
+    "his soldiers",
+    "Greeks who stayed behind"
+   ],
+   "summary_as_taught": "Alexander, ruler of Macedon, launched a series of campaigns in the late fourth century BCE that conquered parts of North Africa, West Asia and Iran, reaching as far as the Beas — where his own soldiers finally refused to march further east. His troops turned back, though many Greeks remained behind, and the conquered lands became 'Hellenised': Greek language and ideas spread widely and endured for nearly three centuries, even after Alexander's empire broke apart politically within years of his death. The book cautions that calling this era simply 'Hellenistic' overlooks how much older Iranian culture remained just as important across the same region.",
+   "quote": {
+    "text": "Here, his soldiers refused to proceed further east. Alexander's troops retreated, though many Greeks stayed behind.",
+    "translation_en": "",
+    "locator": "p. 30"
+   },
+   "themes": [
+    "taught-the-world"
+   ],
+   "emphasis": 4,
+   "framing_notes": "India's own telling of Alexander's conquests is distinctive: the frontier where the conquest itself stopped is the Beas, inside the subcontinent — different from Greece's 'ecumenical campaign', Iran's 'Persepolis burning', China's 'culture carried east on the roads conquest opened', and Egypt's namesake city (alignment-suggestion: existing key alexander-conquests would gain a sixth telling here). Author-added event: the chapter's own 'Introduction' essay (Alexander through the Mongols) had zero event coverage though the draft's 5 events densely covered only 'The Early Empire' section (section-heading completeness check).",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 30-43)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs102.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "alexander-conquests"
+   },
+   "about": [
+    "GR",
+    "IR"
+   ]
+  },
+  {
+   "id": "in-third-century-crisis",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "The Third-Century Crisis",
+    "local": "The Third-Century Crisis"
+   },
+   "date": {
+    "start": 233,
+    "end": 280,
+    "precision": "era",
+    "display": "233–280 CE"
+   },
+   "location": [
+    "Roman frontiers: Rhine, Danube, Euphrates; Iran"
+   ],
+   "actors": [
+    "Shapur I",
+    "the Alamanni",
+    "the Franks",
+    "the Goths",
+    "Roman emperors (25 in 47 years)"
+   ],
+   "summary_as_taught": "The textbook describes how the Roman Empire faced internal strains from the 230s, fighting on multiple fronts simultaneously. A new Sasanian dynasty in Iran rapidly expanded, with Shapur I claiming annihilation of a Roman army of 60,000 and capturing Antioch. Germanic tribal confederacies invaded the Rhine and Danube frontiers, leading to repeated invasions and forced abandonment of territory. The rapid succession of 25 emperors in 47 years is presented as a symptom of the empire's strains.",
+   "quote": {
+    "text": "In a famous rock inscription cut in three languages, Shapur I, the Iranian ruler, claimed he had annihilated a Roman army of 60,000 and even captured the eastern capital of Antioch.",
+    "translation_en": "",
+    "locator": "p. 44"
+   },
+   "themes": [],
+   "emphasis": 4,
+   "framing_notes": "The chapter frames the crisis as the first major sign of internal strain, emphasizing military defeats and political instability. Shapur I's claim is presented as a famous inscription, highlighting external threat. Divergence-watch: this is Rome's crisis narrated from the losing side — Shapur I's own rock inscription is quoted as an enemy's boast, not a national triumph. Iran's own textbook can be expected to teach this same moment as a golden-age victory (new-key candidate: shapur-i-vs-rome) — a clean divergence pair once checked against Iran's Sasanian-era chapter.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 44-57)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs102.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "about": [
+    "IR"
+   ]
+  },
+  {
+   "id": "in-roman-women-family",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "Roman Women and Family",
+    "local": "Roman Women and Family"
+   },
+   "date": {
+    "start": -100,
+    "end": 400,
+    "precision": "era",
+    "display": "1st century BCE – 4th century CE"
+   },
+   "location": [
+    "Roman Empire",
+    "North Africa"
+   ],
+   "actors": [
+    "Augustine of Hippo",
+    "Roman women",
+    "fathers"
+   ],
+   "summary_as_taught": "The textbook discusses the nuclear family, marriage where wives retained property rights, ease of divorce, and the age gap. It notes that women could own property independently and were legal entities separate from their husbands. However, it also recounts Augustine's description of his mother being beaten by his father, indicating domestic violence was common. Fathers had extensive control over children, including the power to expose unwanted infants.",
+   "quote": {
+    "text": "Augustine, the great Catholic bishop who spent most of his life in North Africa, tells us that his mother was regularly beaten by his father and that most other wives in the small town where he grew up had similar bruises to show!",
+    "translation_en": "",
+    "locator": "p. 45"
+   },
+   "themes": [],
+   "emphasis": 3,
+   "framing_notes": "The section presents a nuanced view: legal independence vs. social reality of domination. The quote from Augustine is used as evidence of normalised domestic violence.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 44-57)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs102.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "themes_proposed": [
+    "law-versus-lived-reality"
+   ]
+  },
+  {
+   "id": "in-roman-olive-oil-trade",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "Economic Expansion and the Olive Oil Trade",
+    "local": "Economic Expansion and the Olive Oil Trade"
+   },
+   "date": {
+    "start": 100,
+    "end": 200,
+    "precision": "era",
+    "display": "1st–2nd centuries CE"
+   },
+   "location": [
+    "Spain",
+    "North Africa",
+    "Italy",
+    "Mediterranean"
+   ],
+   "actors": [
+    "Spanish olive growers",
+    "North African producers",
+    "archaeologists"
+   ],
+   "summary_as_taught": "The textbook describes a sophisticated economic infrastructure with harbours, mines, and factories. Wine, olive oil, and wheat were traded in huge quantities, with Spanish olive oil reaching a peak in 140–160 CE. Archaeologists study amphorae (like Dressel 20) to map trade networks, showing competition among regions. The Spanish success was later overtaken by North African, then Eastern producers.",
+   "quote": {
+    "text": "Monte Testaccio in Rome is said to contain the remnants of over 50 million vessels!",
+    "translation_en": "",
+    "locator": "p. 46"
+   },
+   "themes": [
+    "knowledge-quest"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The chapter highlights how archaeological evidence (amphorae) reconstructs economic history, a 'detective' work. It shows competition and regional prosperity fluctuations.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 44-57)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs102.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "in-roman-slavery-labour",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "Slavery and Labour Control in the Roman Empire",
+    "local": "Slavery and Labour Control in the Roman Empire"
+   },
+   "date": {
+    "start": 100,
+    "end": 400,
+    "precision": "era",
+    "display": "1st–4th centuries CE"
+   },
+   "location": [
+    "Roman Empire",
+    "Alexandria",
+    "Egypt"
+   ],
+   "actors": [
+    "Lucius Pedanius Secundus",
+    "Tacitus",
+    "Columella",
+    "Pliny the Elder",
+    "Augustine",
+    "slaves",
+    "wage labourers"
+   ],
+   "summary_as_taught": "The textbook explains that slavery was deeply rooted and not challenged by Christianity. It describes the brutal treatment of slaves, including the execution of all slaves in a household when one murdered the master (the Pedanius Secundus case). Techniques of labour control included gang labour, branding, debt bondage, and strict supervision. The text notes that free wage labour was also used, especially when cheaper.",
+   "quote": {
+    "text": "After the murder, ancient custom required that every slave residing under the same roof must be executed. But a crowd gathered, eager to save so many innocent lives; and rioting began.",
+    "translation_en": "",
+    "locator": "p. 49"
+   },
+   "themes": [
+    "justice-cry",
+    "common-life"
+   ],
+   "emphasis": 5,
+   "framing_notes": "This is the emotional peak: a vivid account of mass execution of slaves and popular resistance. The textbook presents the incident to illustrate both the harshness of slave law and the compassion of ordinary people.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 44-57)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs102.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "about": [
+    "EG"
+   ]
+  },
+  {
+   "id": "in-late-antiquity-transformation",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "Late Antiquity: Diocletian, Constantine, and the Rise of Islam",
+    "local": "Late Antiquity: Diocletian, Constantine, and the Rise of Islam"
+   },
+   "date": {
+    "start": 284,
+    "end": 642,
+    "precision": "era",
+    "display": "284–642 CE"
+   },
+   "location": [
+    "Roman Empire",
+    "Constantinople",
+    "Near East",
+    "Arabia"
+   ],
+   "actors": [
+    "Diocletian",
+    "Constantine",
+    "Justinian",
+    "Muhammad",
+    "Arabs",
+    "Sasanians"
+   ],
+   "summary_as_taught": "The textbook covers Diocletian's reorganization (abandoning territories, fortifying frontiers), Constantine's innovations (gold solidus, new capital at Constantinople, conversion to Christianity), and the Christianization of the empire. It describes the prosperity of the East, the fragmentation of the West, and finally the expansion of Islam in the 630s–640s, which conquered large parts of the eastern Roman and Sasanian empires.",
+   "quote": {
+    "text": "The expansion of Islam from its beginnings in Arabia has been called 'the greatest political revolution ever to occur in the history of the ancient world'.",
+    "translation_en": "",
+    "locator": "p. 55"
+   },
+   "themes": [
+    "reform",
+    "golden-age"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter ends with Islam's rise as the final major blow, emphasizing its revolutionary impact. The quote is from a historian, framing it as the greatest political revolution. The chapter presents this as a pivotal transformation leading to the medieval world. This closes the chapter with Islam's expansion narrated from the receiving empire's own historiography — a sixth angle on the registered rise-of-islam thread (Turkey's inside-the-faith telling, Ethiopia's hijra-refuge pride, Japan's expansion-and-jizya, Iran's revelation-to-conquest arc): here the empire that lost the provinces calls it, via a Western historian, 'the greatest political revolution ever to occur in the history of the ancient world.' (alignment-suggestion: also=[\"rise-of-islam\"]).",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 44-57)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs102.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "fall-of-western-rome"
+   },
+   "about": [
+    "IR",
+    "TR"
+   ]
+  },
+  {
+   "id": "in-roman-law-checks-emperors",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "Roman Law as a Check on Even the Emperor",
+    "local": "Roman Law as a Check on Even the Emperor"
+   },
+   "date": {
+    "start": 300,
+    "end": 400,
+    "precision": "era",
+    "display": "4th century CE"
+   },
+   "location": [
+    "Roman Empire",
+    "Milan (Ambrose)"
+   ],
+   "actors": [
+    "Tacitus (historian)",
+    "Bishop Ambrose",
+    "Roman emperors",
+    "the humiliores (lower classes)"
+   ],
+   "summary_as_taught": "The chapter maps Roman society's hierarchy from Tacitus's account — senators, equestrians, respectable clients, the 'unkempt' lower orders, and slaves — through to the late empire's merged aristocracy, which by then drew half its families from Africa and the East. Despite the era's authoritarian rule, ready to meet protest with violence, the book stresses that a strong tradition of Roman law had emerged by the fourth century, one that genuinely constrained even the most powerful rulers. It offers Bishop Ambrose confronting emperors over their harsh treatment of civilians as proof the law was more than a formality.",
+   "quote": {
+    "text": "Emperors were not free to do whatever they liked, and the law was actively used to protect civil rights. That is why in the later fourth century it was possible for powerful bishops like Ambrose to confront equally powerful emperors when they were excessively harsh or repressive in their handling of the civilian population.",
+    "translation_en": "",
+    "locator": "p. 53"
+   },
+   "themes": [
+    "rule-of-law",
+    "justice-cry"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The book treats 'criticism' — historians and intellectuals denouncing corruption, bishops confronting emperors — as 'a remarkable feature of the classical world', an aside that pushes against a simple picture of untrammeled imperial power. This is the same rule-of-law spirit China's own textbook attaches to Hammurabi's stele and Egypt attaches to its own legislative memory — a third lane for that theme (already promoted, no new promotion needed). Author-added event: the 'Social Hierarchies' section had zero event coverage in the draft (section-heading completeness check).",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 44-57)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs102.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "in-genghis-khan-unification-1206",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "Genghis Khan unites the Mongol tribes and is proclaimed Universal Ruler",
+    "local": "Genghis Khan unites the Mongol tribes and is proclaimed Universal Ruler"
+   },
+   "date": {
+    "start": 1206,
+    "precision": "year",
+    "display": "1206 CE"
+   },
+   "location": [
+    "Onon River region, present-day Mongolia"
+   ],
+   "actors": [
+    "Genghis Khan (Temujin)",
+    "Yesugei",
+    "Oelun-eke",
+    "Boghurchu",
+    "Jamuqa",
+    "Tughril/Ong Khan"
+   ],
+   "summary_as_taught": "After a childhood of hardship, enslavement and the murder of his father, Temujin forged alliances, defeated rivals like the Tatars and the Naiman, and by 1206 had united the Mongol tribes. At a quriltai (assembly of chieftains), he was proclaimed Genghis Khan, meaning 'Oceanic Khan' or 'Universal Ruler'. This moment marks the founding of the Mongol empire and the beginning of a new political and military order.",
+   "quote": {
+    "text": "he was proclaimed the ‘Great Khan of the Mongols’ (Qa’an) with the title Genghis Khan, the ‘Oceanic Khan’ or ‘Universal Ruler’.",
+    "translation_en": "",
+    "locator": "p. 63"
+   },
+   "themes": [
+    "heroism",
+    "unification"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter presents Genghis Khan as a leader who overcame extreme adversity to unite a fragmented people. The narrative emphasizes his military and diplomatic skill, and the quriltai as a legitimate political institution. The focus is on the personal story of Temujin's rise, which is typical of heroic origin stories.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 58-76)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs102.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "genghis-unification-1206"
+   }
+  },
+  {
+   "id": "in-mongol-military-reorganization",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "Genghis Khan reorganises the army into decimal units",
+    "local": "Genghis Khan reorganises the army into decimal units"
+   },
+   "date": {
+    "start": 1203,
+    "end": 1206,
+    "precision": "year",
+    "display": "c. 1203–1206 CE"
+   },
+   "location": [
+    "Mongolian steppes"
+   ],
+   "actors": [
+    "Genghis Khan",
+    "noyan (commanders)",
+    "bondsmen (naukar)"
+   ],
+   "summary_as_taught": "To erase old tribal loyalties and create a unified fighting force, Genghis Khan reorganized his army into decimal units of 10s, 100s, 1,000s and 10,000s (tuman). He broke up existing clans and distributed their members into new units, punishing any who tried to leave. This system integrated diverse groups and gave them a new identity under Genghis Khan, while creating a new aristocracy loyal to him personally.",
+   "quote": {
+    "text": "Genghis Khan worked to systematically erase the old tribal identities of the different groups who joined his confederacy. His army was organised according to the old steppe system of decimal units: in divisions of 10s, 100s, 1,000s and [notionally] 10,000 soldiers.",
+    "translation_en": "",
+    "locator": "p. 65"
+   },
+   "themes": [
+    "state-building",
+    "duty-rules"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter treats this military reorganization as a key innovation that enabled Mongol success. It highlights the erasure of tribal divisions and the creation of a meritocratic aristocracy. The decimal system is presented as both effective and harsh, reflecting the ruthlessness required for empire-building.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 58-76)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs102.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "genghis-unification-1206"
+   }
+  },
+  {
+   "id": "in-capture-of-bukhara-1220",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "Capture of Bukhara: Genghis Khan's message of terror",
+    "local": "Capture of Bukhara: Genghis Khan's message of terror"
+   },
+   "date": {
+    "start": 1220,
+    "precision": "year",
+    "display": "1220 CE"
+   },
+   "location": [
+    "Bukhara, Transoxiana (present-day Uzbekistan)"
+   ],
+   "actors": [
+    "Genghis Khan",
+    "Juwaini (chronicler)",
+    "residents of Bukhara"
+   ],
+   "summary_as_taught": "In 1220, Genghis Khan captured Bukhara after a siege. According to the Persian chronicler Juwaini, Genghis Khan assembled the city's rich residents in the festival ground and declared himself the 'punishment of God' for their sins. The city was plundered and many were killed. The account sums up the Mongol conquests: 'They came, they [mined the walls], they burnt, they slew, they plundered and they departed.'",
+   "quote": {
+    "text": "‘O people know that you have committed great sins, and that the great ones among you have committed these sins. If you ask me what proof I have for these words, I say it is because I am the punishment of God.",
+    "translation_en": "",
+    "locator": "p. 60"
+   },
+   "themes": [
+    "power-hunger"
+   ],
+   "emphasis": 5,
+   "framing_notes": "This event is the emotional peak of the chapter's depiction of Mongol destructiveness. The quote is dramatic and memorable. The textbook presents it as an example of how Genghis Khan justified his conquests as divine punishment, and it also illustrates the terror he inspired. The chapter later questions the reliability of such accounts, but here it uses the episode effectively.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 58-76)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs102.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "mongol-invasions"
+   }
+  },
+  {
+   "id": "in-yasa-legal-code",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "The Yasa: Genghis Khan's 'legal code' as a symbol of Mongol identity",
+    "local": "The Yasa: Genghis Khan's 'legal code' as a symbol of Mongol identity"
+   },
+   "date": {
+    "start": 1206,
+    "end": 1300,
+    "precision": "era",
+    "display": "13th century"
+   },
+   "location": [
+    "Mongol Empire"
+   ],
+   "actors": [
+    "Genghis Khan",
+    "David Ayalon (scholar)",
+    "Hafiz-i Tanish (chronicler)"
+   ],
+   "summary_as_taught": "Genghis Khan was said to have promulgated a law code, the yasa, at the quriltai of 1206. Originally meaning 'decree' or 'order', the term later evolved to signify the sacred legal code of Genghis Khan. The textbook explains that the yasa helped the Mongol minority preserve their identity among conquered sedentary peoples, and it was invoked even centuries later, as when the sixteenth-century ruler 'Abdullah Khan performed Muslim prayers 'according to the yasa of Genghis Khan'.",
+   "quote": {
+    "text": "The yasa was in all probability a compilation of the customary traditions of the Mongol tribes but in referring to it as Genghis Khan’s code of law, the Mongol people also laid claim to a ‘lawgiver’ like Moses and Solomon, whose authoritative code could be imposed on their subjects.",
+    "translation_en": "",
+    "locator": "p. 71"
+   },
+   "themes": [
+    "state-building",
+    "rule-of-law"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter treats the yasa as a crucial tool for Mongol cohesion and legitimacy. It shows how the memory of Genghis Khan was selectively used by later rulers. The evolution of the yasa's meaning is presented as a historical problem, encouraging critical thinking about sources. This is a good example of the textbook's historiographical approach.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 58-76)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs102.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "in-ghazan-khan-speech",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "Ghazan Khan's speech: protecting the peasantry",
+    "local": "Ghazan Khan's speech: protecting the peasantry"
+   },
+   "date": {
+    "start": 1295,
+    "end": 1304,
+    "precision": "year",
+    "display": "c. 1295–1304 CE"
+   },
+   "location": [
+    "Il-Khanid Iran"
+   ],
+   "actors": [
+    "Ghazan Khan",
+    "Rashiduddin (wazir)"
+   ],
+   "summary_as_taught": "Ghazan Khan, the first Il-Khanid ruler to convert to Islam, delivered a speech to Mongol commanders warning them not to oppress the peasantry. 'If you insult the peasantry, take their oxen and seed and trample their crops into the ground, what will you do in the future?' he asked. The chapter notes that this speech, probably drafted by his Persian wazir Rashiduddin, represents a shift from nomadic predation to sedentary statecraft.",
+   "quote": {
+    "text": "‘If you insult the peasantry, take their oxen and seed and trample their crops into the ground, what will you do in the future? … The obedient peasantry must be distinguished from the peasantry who are rebels.’",
+    "translation_en": "",
+    "locator": "p. 69"
+   },
+   "themes": [
+    "reform"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter uses this speech to highlight the tension between nomadic traditions and the demands of ruling settled societies. It shows how the Mongols adapted, with administrators like Rashiduddin influencing policy. The speech is presented as a turning point toward more stable rule, though the textbook also notes that it was a 'sedentary' sentiment that would have made Genghis Khan shudder.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 58-76)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs102.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "about": [
+    "IR"
+   ]
+  },
+  {
+   "id": "in-modern-mongolia-genghis-khan-icon",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "Genghis Khan as a national icon in modern Mongolia",
+    "local": "Genghis Khan as a national icon in modern Mongolia"
+   },
+   "date": {
+    "start": 1990,
+    "end": 2020,
+    "precision": "era",
+    "display": "Late 20th–early 21st century"
+   },
+   "location": [
+    "Mongolia"
+   ],
+   "actors": [
+    "Mongolian people",
+    "Soviet Union (historical context)"
+   ],
+   "summary_as_taught": "After decades of Soviet control, the independent Republic of Mongolia has seized upon Genghis Khan as a great national hero, publicly venerated with pride. The textbook states that 'at a crucial juncture in the history of Mongolia, Genghis Khan has once again appeared as an iconic figure… mobilising memories of a great past in the forging of national identity that can carry the nation into the future.'",
+   "quote": {
+    "text": "Today, after decades of Soviet control, the country of Mongolia is recreating its identity as an independent nation. It has seized upon Genghis Khan as a great national hero who is publicly venerated and whose achievements are recounted with pride.",
+    "translation_en": "",
+    "locator": "p. 75"
+   },
+   "themes": [
+    "heroism"
+   ],
+   "emphasis": 3,
+   "framing_notes": "This concluding section brings the historical narrative to the present, showing how the past is used for nation-building. The textbook is positive about this revival, presenting Genghis Khan as a unifying symbol. It also hints at the constructed nature of national memory, but does not critically examine it.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 58-76)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs102.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "in-mongol-historiography-bartold",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "How we know the Mongols: Bartold's scholarship censored under Stalin",
+    "local": "How we know the Mongols: Bartold's scholarship censored under Stalin"
+   },
+   "date": {
+    "start": 1924,
+    "end": 1963,
+    "precision": "era",
+    "display": "1920s–1960s"
+   },
+   "location": [
+    "Soviet Union (Central Asian studies)"
+   ],
+   "actors": [
+    "Vasily Vladimirovich Bartold (scholar)",
+    "Boris Yakovlevich Vladimirtsov (scholar)"
+   ],
+   "summary_as_taught": "The chapter opens by asking how we know about the Mongols at all, noting that nomads themselves 'produced no literature' and that most surviving accounts come from often-hostile city-based chroniclers of many backgrounds and languages. It surveys the historiography: Tsarist-era survey scholarship, then Soviet Marxist historians who read the Mongols through a tribal-to-feudal evolutionary scheme. It singles out the scholar Bartold, whose sympathetic assessment of Genghis Khan's achievements ran afoul of the Stalinist regime's suspicion of regional nationalism; his research was suppressed for decades and only published, in nine volumes, during the more liberal Khrushchev era of the 1960s.",
+   "quote": {
+    "text": "At a time when the Stalinist regime was extremely wary of regional nationalism, Bartold’s sympathetic and positive assessment of the career and achievements of the Mongols under Genghis Khan and his successors got him into trouble with the censors.",
+    "translation_en": "",
+    "locator": "p. 59"
+   },
+   "themes": [
+    "critical-eye"
+   ],
+   "emphasis": 3,
+   "framing_notes": "Unusual for the opening of a chapter that will go on to narrate a conqueror's story, this section turns reflexive: it interrogates how we know about the Mongols before saying what they did, naming the biases of hostile city-based chroniclers and tracing how 20th-century Soviet politics itself shaped (and briefly suppressed) the scholarship the chapter relies on. Bartold's persecution is told approvingly, as scholarly integrity outlasting censorship.",
+   "themes_proposed": [],
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 58-76)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs102.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "in-feudalism",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "The Emergence of Feudalism in Western Europe",
+    "local": "The Emergence of Feudalism in Western Europe"
+   },
+   "date": {
+    "start": 800,
+    "end": 1100,
+    "precision": "century",
+    "display": "9th–11th centuries"
+   },
+   "location": [
+    "Western and central Europe"
+   ],
+   "actors": [
+    "Lords of the manor",
+    "peasants (serfs)",
+    "kings",
+    "the Catholic Church"
+   ],
+   "summary_as_taught": "After the collapse of the Roman Empire, tribes adapted Roman institutions with customary rules, leading to a system called feudalism. This system was based on agricultural production around castles and manor houses, where lords held land cultivated by serfs who owed loyalty, goods, and services. Lords in turn pledged loyalty to greater lords and kings, and the Church supported this order, owning land itself and guiding people's behavior for the afterlife.",
+   "quote": {
+    "text": "Feudalism was marked by agricultural production around castles and ‘manor houses’, where lords of the manor possessed land that was cultivated by peasants (serfs) who pledged them loyalty, goods and services.",
+    "translation_en": "",
+    "locator": "p. 79"
+   },
+   "themes": [
+    "state-building"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter presents feudalism as a combination of Roman and tribal elements, emphasizing the role of the Church in maintaining social order. No positive or negative judgment is given, but the system is described as a natural adaptation to post-Roman conditions.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 78-85)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs103.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "in-crusades-trade",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "The Crusades and the Expansion of Mediterranean Trade",
+    "local": "The Crusades and the Expansion of Mediterranean Trade"
+   },
+   "date": {
+    "start": 1096,
+    "end": 1291,
+    "precision": "era",
+    "display": "11th–13th centuries"
+   },
+   "location": [
+    "Mediterranean basin, especially Venice and Genoa"
+   ],
+   "actors": [
+    "European kings",
+    "crusaders",
+    "Venetian and Genoese merchants"
+   ],
+   "summary_as_taught": "From the twelfth century, Mediterranean trade expanded through the commercial activities of Venice and Genoa. The Crusades, motivated by religious zeal and the lure of wealth, reinforced links between Europe and the eastern Mediterranean. Trade fairs and Baltic Sea commerce also grew, stimulated by population increase and the flow of goods from the Islamic world.",
+   "quote": {
+    "text": "Attracted by the lure of wealth in these areas, and inspired by the idea of freeing ‘holy places’ associated with Christ from Muslims, European kings reinforced links across the Mediterranean during the ‘crusades’.",
+    "translation_en": "",
+    "locator": "p. 79"
+   },
+   "themes": [],
+   "emphasis": 3,
+   "framing_notes": "The chapter frames the Crusades as a mix of economic and religious motives, emphasizing their role in connecting Europe with broader trading networks. The perspective is more about economic change than military conflict.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 78-85)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs103.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "crusades"
+   }
+  },
+  {
+   "id": "in-renaissance",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "The Renaissance: A New Look at Life and the World",
+    "local": "The Renaissance: A New Look at Life and the World"
+   },
+   "date": {
+    "start": 1300,
+    "end": 1500,
+    "precision": "century",
+    "display": "14th–15th centuries"
+   },
+   "location": [
+    "North Italian towns (e.g., Florence, Venice)"
+   ],
+   "actors": [
+    "Wealthy patrons",
+    "sculptors",
+    "painters",
+    "writers"
+   ],
+   "summary_as_taught": "From the fourteenth century, the Renaissance in north Italian towns marked a shift in attitudes: the wealthy became less concerned with life after death and more with the wonders of life itself. Influenced by Islamic art and Greek ideas coming via Byzantine trade, artists and writers became interested in humanity and the discovery of the world, leading to an explosion of creativity and scholarship.",
+   "quote": {
+    "text": "And from the fourteenth century (in what is called the ‘Renaissance’), especially in north Italian towns, the wealthy became less concerned with life after death and more with the wonders of life itself.",
+    "translation_en": "",
+    "locator": "p. 80"
+   },
+   "themes": [
+    "golden-age",
+    "knowledge-quest"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The textbook attributes the Renaissance partly to Islamic and Byzantine influences, presenting it as a break from medieval religiosity. The emphasis is on intellectual and artistic curiosity rather than political or economic changes.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 78-85)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs103.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "renaissance"
+   }
+  },
+  {
+   "id": "in-voyages-of-discovery",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "Voyages of Discovery: Columbus and da Gama Reach the Americas and India",
+    "local": "Voyages of Discovery: Columbus and da Gama Reach the Americas and India"
+   },
+   "date": {
+    "start": 1492,
+    "end": 1498,
+    "precision": "year",
+    "display": "1492–1498"
+   },
+   "location": [
+    "West Indies (Caribbean)",
+    "Calicut (Kozhikode), India",
+    "West African coast"
+   ],
+   "actors": [
+    "Christopher Columbus",
+    "Vasco da Gama",
+    "Spanish and Portuguese explorers"
+   ],
+   "summary_as_taught": "By the end of the fifteenth century, European voyages of discovery intensified. Columbus, seeking a western route to India, reached the West Indies in 1492. Vasco da Gama sailed around Africa to India in 1498, opening direct sea routes. These journeys were driven by demand for spices and the desire to find new lands, and they initiated sustained contact between Europe, Africa, Asia, and the Americas.",
+   "quote": {
+    "text": "Columbus attempted to find a western route to India and in 1492 reached the islands which the Europeans called the West Indies.",
+    "translation_en": "",
+    "locator": "p. 80"
+   },
+   "themes": [
+    "exploration"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter presents these voyages as part of a broader pattern of expanding horizons, but also notes the aggressive and monopolistic behavior of Europeans, e.g., the Portuguese attempt to establish monopolies in the Indian Ocean. The perspective is balanced, acknowledging both curiosity and force.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 78-85)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs103.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "columbian-exchange"
+   },
+   "about": [
+    "IN",
+    "MX"
+   ]
+  },
+  {
+   "id": "in-diseases-devastation-americas",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "European Diseases Devastate Indigenous Populations in the Americas",
+    "local": "European Diseases Devastate Indigenous Populations in the Americas"
+   },
+   "date": {
+    "start": 1492,
+    "end": 1600,
+    "precision": "era",
+    "display": "1492–c. 1600"
+   },
+   "location": [
+    "Americas"
+   ],
+   "actors": [
+    "European explorers and colonists",
+    "indigenous peoples"
+   ],
+   "summary_as_taught": "Alongside exploration and conquest, European diseases such as smallpox and measles devastated indigenous populations in the Americas. The chapter highlights that over 90 per cent of people in some areas died by the end of the sixteenth century, a demographic catastrophe that fundamentally changed the region. The diseases were an unintended but devastating consequence of contact.",
+   "quote": {
+    "text": "At the same time the diseases the Europeans brought devastated the populations, leading to the death of over 90 per cent of the people in some areas by the end of the sixteenth century.",
+    "translation_en": "",
+    "locator": "p. 82"
+   },
+   "themes": [
+    "endurance"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter presents this as a tragic outcome of encounter, noting that enemies of the Aztecs sometimes used Europeans to challenge Aztec power, but the primary impact was demographic collapse. No explicit moral judgment, but the scale of death is emphasized.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 78-85)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs103.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "columbian-exchange"
+   },
+   "about": [
+    "MX"
+   ]
+  },
+  {
+   "id": "in-three-orders-ideology",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "The ideology of the three orders: clergy, nobility, and peasantry",
+    "local": "The ideology of the three orders: clergy, nobility, and peasantry"
+   },
+   "date": {
+    "start": 900,
+    "end": 1200,
+    "precision": "era",
+    "display": "10th–12th centuries"
+   },
+   "location": [
+    "France",
+    "Western Europe"
+   ],
+   "actors": [
+    "the clergy",
+    "the nobility",
+    "the peasantry",
+    "Abbess Hildegard of Bingen"
+   ],
+   "summary_as_taught": "French priests developed the concept that society was divided into three orders: those who pray (clergy), those who fight (nobility), and those who work (peasantry). This ideology, reinforced by church teachings, presented social hierarchy as divine will. Abbess Hildegard of Bingen argued that distinctions among people were necessary to prevent chaos, yet all were loved by God.",
+   "quote": {
+    "text": "Who would think of herding his entire cattle in one stable – cows, donkeys, sheep, goats, without difference? Therefore it is necessary to establish difference among human beings, so that they do not destroy each other …",
+    "translation_en": "",
+    "locator": "p. 88"
+   },
+   "themes": [],
+   "emphasis": 4,
+   "framing_notes": "The chapter presents the three orders as a stable medieval worldview, but also shows how it was challenged by economic and social changes. The ideology is taught as a framework for understanding feudal society, with the Hildegard quote used to illustrate the religious justification of inequality.",
+   "themes_proposed": [
+    "ordained-hierarchy"
+   ],
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 86-105)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs104.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "in-norman-conquest-1066",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "1066: The Norman Conquest introduces feudalism to England",
+    "local": "1066: The Norman Conquest introduces feudalism to England"
+   },
+   "date": {
+    "start": 1066,
+    "precision": "year",
+    "display": "1066"
+   },
+   "location": [
+    "England"
+   ],
+   "actors": [
+    "William, Duke of Normandy",
+    "the Saxon king of England",
+    "Norman nobles",
+    "Anglo-Saxon peasants"
+   ],
+   "summary_as_taught": "In the eleventh century, William, Duke of Normandy, crossed the English Channel and defeated the Saxon king of England. He then mapped the land and distributed it to 180 Norman nobles, who became the king's chief tenants. This established feudalism in England, with Anglo-Saxon peasants reduced to tenants of various landholders.",
+   "quote": {
+    "text": "William I had the land mapped, and distributed it in sections to 180 Norman nobles who had migrated with him.",
+    "translation_en": "",
+    "locator": "p. 93"
+   },
+   "themes": [
+    "state-building"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The chapter presents the Norman Conquest as a pivotal event that introduced feudalism to England. It notes that after this, France and England were often at war. The emphasis is on the systematic reorganization of land and society.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 86-105)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs104.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "in-third-order-peasants-serfs",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "The Third Order: free peasants and unfree serfs",
+    "local": "The Third Order: free peasants and unfree serfs"
+   },
+   "date": {
+    "start": 900,
+    "end": 1300,
+    "precision": "era",
+    "display": "9th–13th centuries"
+   },
+   "location": [
+    "Western Europe (France, England)"
+   ],
+   "actors": [
+    "free peasants",
+    "serfs",
+    "lords of the manor"
+   ],
+   "summary_as_taught": "Beneath the clergy and the nobility, the chapter turns to the peasantry — 'the vast majority of people' who sustained the first two orders — and draws out two distinct conditions. Free peasants held their farms as tenants, owing the lord military service and several days each week of unpaid labour ('labour-rent'), and paid a royal tax (the taille) from which clergy and nobles were exempt. Serfs were bound more tightly still: unwaged, unable to leave the estate without the lord's permission, and dependent on his monopolies over the mill, oven and wine-press for the basics of daily life — even needing his consent, on payment of a fee, to marry.",
+   "quote": {
+    "text": "Serfs could use only their lord’s mill to grind their flour, his oven to bake their bread, and his wine-presses to distil wine and beer.",
+    "translation_en": "",
+    "locator": "p. 92"
+   },
+   "themes": [
+    "common-life"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter draws a careful legal distinction rather than a single oppression narrative: free peasants owed defined, limited obligations, while serfs' total dependence on the lord's monopolies is itemised almost as an inventory of unfreedom. This granular, documentary approach (citing Marc Bloch's village-level scholarship earlier in the chapter) is characteristic of the unit's socioeconomic-historian method.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 86-105)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs104.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "in-cathedral-building-suger",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "12th-century cathedral-building: Abbot Suger and the Abbey of St Denis",
+    "local": "12th-century cathedral-building: Abbot Suger and the Abbey of St Denis"
+   },
+   "date": {
+    "start": 1140,
+    "end": 1151,
+    "precision": "year",
+    "display": "c. 1140–1151"
+   },
+   "location": [
+    "St Denis, near Paris",
+    "France"
+   ],
+   "actors": [
+    "Abbot Suger",
+    "craftsmen",
+    "stonemasons",
+    "goldsmiths"
+   ],
+   "summary_as_taught": "From the twelfth century, large cathedrals were built in France, with the Abbey of St Denis a notable example. Abbot Suger oversaw its expansion, describing how the church was enlarged and adorned with stained-glass windows made by master craftsmen from many regions. Cathedrals became centres of pilgrimage and community life, and their stained glass narrated Bible stories that illiterate people could 'read'.",
+   "quote": {
+    "text": "We also caused to be painted, by the exquisite hands of many masters from different regions, a splendid variety of new windows…",
+    "translation_en": "",
+    "locator": "p. 96"
+   },
+   "themes": [
+    "builders",
+    "art-soul"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter highlights cathedral-building as a collaborative effort involving all social classes, with Abbot Suger's account providing a vivid first-person perspective. The stained glass is noted for its role in teaching biblical stories to illiterate people.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 86-105)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs104.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "in-black-death-1347",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "The Black Death (1347–1350): devastation and social change",
+    "local": "The Black Death (1347–1350): devastation and social change"
+   },
+   "date": {
+    "start": 1347,
+    "end": 1350,
+    "precision": "year",
+    "display": "1347–1350"
+   },
+   "location": [
+    "Western Europe"
+   ],
+   "actors": [
+    "Giovanni Boccaccio",
+    "the European population"
+   ],
+   "summary_as_taught": "The bubonic plague, known as the Black Death, struck Western Europe between 1347 and 1350, killing an estimated 20% of the population. Cities and monasteries were hit hardest. The catastrophe caused immense social dislocation: labour shortages led to higher wages, agricultural prices dropped, and feudal relations were strained. The plague is described through Boccaccio's eyewitness account of mass death and burial.",
+   "quote": {
+    "text": "How many valiant men, how many fair ladies, (had) breakfast with their kinfolk and the same night supped with their ancestors in the next world! The condition of the people was pitiable to behold.",
+    "translation_en": "",
+    "locator": "p. 98"
+   },
+   "themes": [
+    "endurance"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The Black Death is presented as a turning point that accelerated the decline of feudalism. The chapter stresses both the human tragedy and the economic consequences, using Boccaccio's dramatic quote to evoke the horror. It notes that population declined from 73 million to 45 million.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 86-105)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs104.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "black-death"
+   }
+  },
+  {
+   "id": "in-peasant-revolt-1381",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "The Peasants' Revolt of 1381 in England",
+    "local": "The Peasants' Revolt of 1381 in England"
+   },
+   "date": {
+    "start": 1381,
+    "precision": "year",
+    "display": "1381"
+   },
+   "location": [
+    "England",
+    "Flanders",
+    "France"
+   ],
+   "actors": [
+    "English peasants",
+    "French peasants",
+    "Flemish peasants"
+   ],
+   "summary_as_taught": "After the Black Death, lords tried to revive labour services, sparking violent peasant revolts across Europe. In 1323 in Flanders, 1358 in France, and 1381 in England, peasants rose up. Though crushed, these revolts were intense in regions that had prospered earlier. The chapter argues that the peasant opposition prevented the full restoration of old feudal privileges.",
+   "quote": {
+    "text": "Though these rebellions were ruthlessly crushed, it is significant that they occurred with the most violent intensity in those areas which had experienced the prosperity of the economic expansion – a sign that peasants were attempting to protect the gains they had made in previous centuries.",
+    "translation_en": "",
+    "locator": "p. 99"
+   },
+   "themes": [
+    "justice-cry"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter presents peasant revolts as a defensive reaction to noble attempts to reverse economic gains. It emphasizes that even in defeat, the revolts ensured feudalism could not be reimposed entirely, showing the agency of the lower orders.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 86-105)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs104.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "in-new-monarchies",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "The rise of new monarchies in the fifteenth and sixteenth centuries",
+    "local": "The rise of new monarchies in the fifteenth and sixteenth centuries"
+   },
+   "date": {
+    "start": 1461,
+    "end": 1559,
+    "precision": "decade",
+    "display": "1461–1559"
+   },
+   "location": [
+    "France",
+    "Spain",
+    "England",
+    "Austria",
+    "Portugal"
+   ],
+   "actors": [
+    "Louis XI of France",
+    "Henry VII of England",
+    "Ferdinand and Isabella of Spain",
+    "Maximilian of Austria"
+   ],
+   "summary_as_taught": "In the fifteenth and sixteenth centuries, European kings strengthened their military and financial power, creating what historians call 'new monarchies'. They raised standing armies, established permanent bureaucracies, and national taxation. By dispensing with feudal levies and using gunpowder, they overcame aristocratic resistance and centralized authority.",
+   "quote": {
+    "text": "Rulers dispensed with the system of feudal levies for their armies and introduced professionally trained infantry equipped with guns and siege artillery [...] directly under their control.",
+    "translation_en": "",
+    "locator": "p. 101"
+   },
+   "themes": [
+    "state-building"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter presents the rise of new monarchies as the political culmination of the social and economic changes discussed earlier. It notes that the nobility survived by transforming into loyalists, and that monarchs relied on non-aristocratic money from merchants and bankers. The contrasting paths of France and England are highlighted.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 86-105)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs104.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "in-italian-city-states-revival",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "Revival of Italian City-States and Urban Culture",
+    "local": "Revival of Italian City-States and Urban Culture"
+   },
+   "date": {
+    "start": 1300,
+    "end": 1500,
+    "precision": "century",
+    "display": "14th–15th centuries"
+   },
+   "location": [
+    "Italian towns: Florence, Venice, Genoa, Rome"
+   ],
+   "actors": [
+    "Cardinal Gasparo Contarini",
+    "merchants",
+    "bankers",
+    "citizens"
+   ],
+   "summary_as_taught": "After the fall of the Roman Empire, Italian towns revived through trade with the Byzantine Empire and Islamic countries, becoming independent city-states. Unlike feudal Europe, these towns had active citizen participation, with merchants and bankers governing. The idea of citizenship struck root, even under despots. This urban culture set the stage for the Renaissance.",
+   "quote": {
+    "text": "to come to the institution of our Venetian commonwealth, the whole authority of the city…is in that council, into which all the gentlemen of the City being once past the age of 25 years are admitted.",
+    "translation_en": "",
+    "locator": "p. 108"
+   },
+   "themes": [
+    "golden-age"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter stresses the unique political and social environment of Italian city-states, emphasizing citizen participation and the pride of townspeople. It also highlights the role of commerce and the absence of strong feudal lords or clergy dominance.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 106-122)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs105.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "renaissance"
+   }
+  },
+  {
+   "id": "in-humanism-petrarch",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "Petrarch and the Birth of Humanism",
+    "local": "Petrarch and the Birth of Humanism"
+   },
+   "date": {
+    "start": 1341,
+    "precision": "year",
+    "display": "1341 (Petrarch crowned Poet Laureate); broader 14th century"
+   },
+   "location": [
+    "Florence",
+    "Padua",
+    "Rome"
+   ],
+   "actors": [
+    "Francesco Petrarch",
+    "Giovanni Pico della Mirandola"
+   ],
+   "summary_as_taught": "Petrarch stressed the importance of a close reading of ancient authors, seeing antiquity as a distinctive civilisation. This educational programme, later labelled 'humanism', emphasized skills developed through discussion and debate. Humanist subjects were introduced in universities, focusing on grammar, rhetoric, poetry, history, and moral philosophy, not drawn from religion.",
+   "quote": {
+    "text": "For [Plato and Aristotle] it was certain that, for the attainment of the knowledge of truth they were always seeking for themselves, nothing is better than to attend as often as possible the exercise of debate.",
+    "translation_en": "",
+    "locator": "p. 109"
+   },
+   "themes": [
+    "knowledge-quest"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter presents humanism as a revolutionary break from medieval church-dominated thought. It highlights the importance of classical texts and the role of debate, but also notes that humanists later exaggerated the 'darkness' of the Middle Ages.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 106-122)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs105.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "renaissance"
+   }
+  },
+  {
+   "id": "in-artists-realism",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "Artists and Realism: The New Artistic Culture",
+    "local": "Artists and Realism: The New Artistic Culture"
+   },
+   "date": {
+    "start": 1400,
+    "end": 1600,
+    "precision": "century",
+    "display": "15th–16th centuries"
+   },
+   "location": [
+    "Italy: Florence, Rome"
+   ],
+   "actors": [
+    "Donatello",
+    "Michelangelo Buonarroti",
+    "Leonardo da Vinci",
+    "Albrecht Durer",
+    "Andreas Vesalius"
+   ],
+   "summary_as_taught": "Artists were inspired by Roman remains and studied anatomy and geometry to achieve lifelike realism. They dissected bodies, studied perspective and light, and used oil paint. The chapter emphasizes that the work of artists like Leonardo and Michelangelo combined science and art, leading to a new 'realism' that continued until the nineteenth century.",
+   "quote": {
+    "text": "'Art' is embedded in nature; he who can extract it, has it… Moreover, you may demonstrate much of your work by geometry.",
+    "translation_en": "",
+    "locator": "p. 111"
+   },
+   "themes": [
+    "art-soul",
+    "knowledge-quest"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter highlights the scientific basis of Renaissance art (anatomy, geometry, physics) and the influence of Chinese and Persian art via the Mongols. It also notes that artists became known individually, not just as guild members.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 106-122)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs105.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "renaissance"
+   }
+  },
+  {
+   "id": "in-printing-revolution-gutenberg",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "The Printing Revolution: Gutenberg's Press",
+    "local": "The Printing Revolution: Gutenberg's Press"
+   },
+   "date": {
+    "start": 1455,
+    "precision": "year",
+    "display": "1455"
+   },
+   "location": [
+    "Mainz, Germany"
+   ],
+   "actors": [
+    "Johannes Gutenberg"
+   ],
+   "summary_as_taught": "The invention of printing was the greatest revolution of the sixteenth century, with Europeans indebted to Chinese technology and Mongol intermediaries. In 1455, Gutenberg printed 150 copies of the Bible. Printed books allowed ideas to travel rapidly, enabling humanist culture to spread across Europe and developing the reading habit.",
+   "quote": {
+    "text": "This was because of the greatest revolution of the sixteenth century – the mastery of the technology of printing.",
+    "translation_en": "",
+    "locator": "p. 113"
+   },
+   "themes": [],
+   "emphasis": 5,
+   "framing_notes": "The chapter credits Chinese and Mongol influences for printing technology, but focuses on its European impact. It stresses how printing enabled the spread of humanist ideas and made books accessible to many, a key factor in the Renaissance's expansion.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 106-122)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs105.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "printing-revolution"
+   }
+  },
+  {
+   "id": "in-women-aspirations-renaissance",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "Women's Aspirations in the Renaissance: Cassandra Fedele and Isabella d'Este",
+    "local": "Women's Aspirations in the Renaissance: Cassandra Fedele and Isabella d'Este"
+   },
+   "date": {
+    "start": 1400,
+    "end": 1600,
+    "precision": "century",
+    "display": "15th–16th centuries"
+   },
+   "location": [
+    "Venice, Mantua"
+   ],
+   "actors": [
+    "Cassandra Fedele",
+    "Isabella d'Este",
+    "Balthasar Castiglione"
+   ],
+   "summary_as_taught": "The new ideal of individuality largely excluded women, but a few women like Cassandra Fedele questioned this. She argued that women should embrace humanist studies despite no reward or dignity. Isabella d'Este ruled Mantua and her court was famed for intellectual brilliance. Women's writings criticized the republic for limiting freedom to men's desires.",
+   "quote": {
+    "text": "'Even though the study of letters promises and offers no reward for women and no dignity', wrote the Venetian Cassandra Fedele (1465-1558), 'every woman ought to seek and embrace these studies.'",
+    "translation_en": "",
+    "locator": "p. 115"
+   },
+   "themes": [
+    "women-rising"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The chapter acknowledges the limited public role of women but highlights exceptions. It includes both women's own voices (Fedele) and a male perspective (Castiglione). The treatment is balanced, noting that in merchant families women had more public roles.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 106-122)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs105.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "renaissance"
+   }
+  },
+  {
+   "id": "in-protestant-reformation",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "The Protestant Reformation: Luther's Break with Rome",
+    "local": "The Protestant Reformation: Luther's Break with Rome"
+   },
+   "date": {
+    "start": 1517,
+    "end": 1525,
+    "precision": "year",
+    "display": "1517 (Luther's campaign) to the 1525 peasant uprising"
+   },
+   "location": [
+    "Wittenberg, Germany",
+    "Switzerland"
+   ],
+   "actors": [
+    "Martin Luther",
+    "Ulrich Zwingli",
+    "Jean Calvin",
+    "William Tyndale"
+   ],
+   "summary_as_taught": "In 1517, the German monk Martin Luther launched a campaign against the Catholic Church, arguing that a person did not need priests to establish contact with God and that faith alone could guide a believer to heaven. This movement, the Protestant Reformation, broke the German and Swiss churches from Rome's authority, carried further by Zwingli and Calvin, while more radical reformers fused salvation with an end to feudal oppression, appealing to peasants. The chapter notes Luther himself called on German rulers to suppress the resulting peasants' rebellion, which they crushed in 1525, even as the Catholic Church began to reform itself from within, founding the Jesuits in 1540.",
+   "quote": {
+    "text": "In 1517, a young German monk called Martin Luther (1483-1546) launched a campaign against the Catholic Church and argued that a person did not need priests to establish contact with God.",
+    "translation_en": "",
+    "locator": "p. 116"
+   },
+   "themes": [
+    "reform"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter roots the Reformation in humanist textual criticism — scholars exposed the 'Donation of Constantine', the document underpinning clerical power, as a forgery — and in the printed vernacular Bible letting ordinary Christians judge Church practice like the sale of indulgences for themselves. It notes Luther opposed the radical Peasants' War his ideas helped inspire, and treats the Catholic Church's own internal reform (the Jesuits) as a parallel response, without dwelling on the era's violence.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 106-122)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs105.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "protestant-reformation"
+   }
+  },
+  {
+   "id": "in-copernican-revolution",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "The Copernican Revolution: A Sun-Centred Universe",
+    "local": "The Copernican Revolution: A Sun-Centred Universe"
+   },
+   "date": {
+    "start": 1543,
+    "precision": "year",
+    "display": "1543 (publication of De revolutionibus)"
+   },
+   "location": [
+    "Poland, Germany, Italy"
+   ],
+   "actors": [
+    "Nicolaus Copernicus",
+    "Johannes Kepler",
+    "Galileo Galilei",
+    "Isaac Newton"
+   ],
+   "summary_as_taught": "Copernicus asserted that the planets, including Earth, rotate around the sun, contradicting the Church's geocentric view. This sparked the Scientific Revolution. Kepler showed elliptical orbits, Galileo confirmed through observation and experiment, and Newton formulated gravitation. The chapter notes that Galileo remarked the Bible does not say much on how the heavens work.",
+   "quote": {
+    "text": "Galileo once remarked that the Bible that lights the road to heaven does not say much on how the heavens work.",
+    "translation_en": "",
+    "locator": "p. 118"
+   },
+   "themes": [
+    "knowledge-quest",
+    "critical-eye"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter presents this as a turning point where knowledge based on observation and experiment replaced belief. It emphasizes the courage of scientists like Copernicus and the gradual acceptance of heliocentrism. The debt to Arab scholars is also noted.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 106-122)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs105.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "in-native-worldview",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "The Native American Worldview on Land and Nature",
+    "local": "The Native American Worldview on Land and Nature"
+   },
+   "date": {
+    "start": 1700,
+    "end": 1900,
+    "precision": "era",
+    "display": "18th–19th century"
+   },
+   "location": [
+    "North America"
+   ],
+   "actors": [
+    "Native American peoples"
+   ],
+   "summary_as_taught": "The textbook contrasts European and Native American attitudes toward land and nature. European settlers treated land as a commodity to be bought and sold, while Native Americans saw it as something that could not be owned. The natives asked, 'If you do not own the freshness of the air and the sparkle of the water, how can one buy them?' This clash of worldviews is presented as a central theme in the displacement of indigenous peoples.",
+   "quote": {
+    "text": "‘If you do not own the freshness of the air and the sparkle of the water, how can one buy them?’",
+    "translation_en": "",
+    "locator": "p. 125"
+   },
+   "themes": [
+    "sacred-land"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The textbook stresses the alternative notion of civilisation held by Native Americans, presenting it as a legitimate worldview rather than a primitive one. It uses the quote to illustrate the fundamental difference in attitudes toward property and nature, making the clash of worldviews a key narrative.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 124-134)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs106.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "in-pontiac-rebellion",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "Chief Pontiac's Rebellion against the British",
+    "local": "Chief Pontiac's Rebellion against the British"
+   },
+   "date": {
+    "start": 1763,
+    "precision": "year",
+    "display": "1763"
+   },
+   "location": [
+    "Great Lakes region, North America"
+   ],
+   "actors": [
+    "Chief Pontiac",
+    "Ottawa tribe",
+    "British forces"
+   ],
+   "summary_as_taught": "Chief Pontiac of the Ottawa tribe led a protest and uprising against British control after the French and Indian War. The rebellion united several tribes in an effort to resist British expansion and the displacement of Native peoples from their lands. The timeline entry notes this as a significant act of indigenous resistance.",
+   "quote": {
+    "text": "Chief Pontiac of the Ottawa tribe leads protest against the British (1763)",
+    "translation_en": "",
+    "locator": "Timeline, p. 129"
+   },
+   "themes": [
+    "heroism"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The rebellion is presented as a protest against British encroachment, highlighting Native American agency and resistance. The timeline format provides a concise factual record without extensive commentary.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 124-134)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs106.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "pontiac-rebellion"
+   }
+  },
+  {
+   "id": "in-juan-santos-atahualpa-revolt",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "Juan Santos Atahualpa Leads a Native Uprising in Peru",
+    "local": "Juan Santos Atahualpa Leads a Native Uprising in Peru"
+   },
+   "date": {
+    "start": 1742,
+    "precision": "year",
+    "display": "1742"
+   },
+   "location": [
+    "Peru"
+   ],
+   "actors": [
+    "Juan Santos (Atahualpa II)",
+    "Native peoples of Peru"
+   ],
+   "summary_as_taught": "The timeline records Juan Santos, who took the name Atahualpa II after the last Inca ruler, leading Peru's native peoples in an unsuccessful revolt against Spanish colonial rule in 1742. It stands as the Americas timeline's earliest entry of indigenous resistance to European settlement, two decades before Chief Pontiac's protest in North America.",
+   "quote": {
+    "text": "Juan Santos, also called Atahualpa II, leads Native Americans of Peru in unsuccessful revolt (1742)",
+    "translation_en": "",
+    "locator": "Timeline, p. 129"
+   },
+   "themes": [
+    "heroism"
+   ],
+   "emphasis": 2,
+   "framing_notes": "A bare timeline entry, like the Pontiac line beside it, giving no narrative detail beyond the leader's adopted Inca name, the year, and the outcome ('unsuccessful'). Section-completeness addition: the draft extracted Pontiac's protest from this same Americas timeline block but skipped this earlier, geographically distinct entry.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 124-134)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs106.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "in-waitangi-maori-wars",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "Treaty of Waitangi and Maori Uprisings",
+    "local": "Treaty of Waitangi and Maori Uprisings"
+   },
+   "date": {
+    "start": 1840,
+    "end": 1888,
+    "precision": "decade",
+    "display": "1840–1888 (Treaty signed 1840; uprisings 1844–1888)"
+   },
+   "location": [
+    "New Zealand"
+   ],
+   "actors": [
+    "British Crown",
+    "Maori chiefs",
+    "Maori people"
+   ],
+   "summary_as_taught": "In 1840, the British and Maori chiefs signed the Treaty of Waitangi, which aimed to establish British law while guaranteeing Maori land rights. However, disagreements over the treaty's interpretation and implementation led to a series of Maori uprisings from 1844 to 1888 as Maori resisted land confiscations and loss of sovereignty.",
+   "quote": {
+    "text": "British and Maoris in New Zealand sign Treaty of Waitangi (1840). This was followed by a series of Maori uprisings (1844-88)",
+    "translation_en": "",
+    "locator": "Timeline, p. 130"
+   },
+   "themes": [],
+   "emphasis": 4,
+   "framing_notes": "The timeline states the treaty and subsequent uprisings as a bare linked sequence — signature, then conflict — without characterising either side; it does not frame the treaty as protection extended nor the uprisings as liberation achieved, so no stronger reading is drawn here than the two plain facts.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 124-134)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs106.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "in-first-encounters",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "First Encounters and Mutual Perceptions",
+    "local": "First Encounters and Mutual Perceptions"
+   },
+   "date": {
+    "start": 1600,
+    "end": 1800,
+    "precision": "century",
+    "display": "17th–18th centuries"
+   },
+   "location": [
+    "North America (eastern coast, Mississippi region)"
+   ],
+   "actors": [
+    "European traders (French, Dutch, English, Spanish)",
+    "Native American tribes (Hopi, Winnebago, Cherokee, etc.)"
+   ],
+   "summary_as_taught": "The chapter describes the initial encounters between European traders and Native Americans, highlighting their fundamentally different worldviews: natives saw exchange as gift-giving and friendship, while Europeans viewed goods as commodities for profit. Mutual perceptions were shaped by misunderstanding; Europeans considered natives 'uncivilised' or 'noble savages', while natives were puzzled by European greed and destruction of nature. The Hopi story of 'turtles across the land' illustrates how natives interpreted the Spanish arrival through their own prophetic traditions.",
+   "quote": {
+    "text": "At sunset on the day before America [that is, before the Europeans reached there and gave the continent this name], diversity lay at every hand.",
+    "translation_en": "",
+    "locator": "p. 137"
+   },
+   "themes": [
+    "critical-eye"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The chapter uses a quote from William Macleish to emphasise the rich diversity of native cultures before European arrival. It stresses the different economic and spiritual relationships to land and trade, contrasting native sustainability with European commercial greed. The Hopi narrative is presented from native perspective, showing how they made sense of the encounter through sacred stories.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 135-152)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs106.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "in-mutual-perceptions-jefferson",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "Mutual Perceptions: Rousseau's 'Noble Savage' and Jefferson's Justification",
+    "local": "Mutual Perceptions: Rousseau's 'Noble Savage' and Jefferson's Justification"
+   },
+   "date": {
+    "start": 1750,
+    "end": 1809,
+    "precision": "era",
+    "display": "late 18th century (Jefferson's presidency 1801–09)"
+   },
+   "location": [
+    "North America"
+   ],
+   "actors": [
+    "Jean-Jacques Rousseau",
+    "William Wordsworth",
+    "Washington Irving",
+    "Thomas Jefferson"
+   ],
+   "summary_as_taught": "The chapter contrasts European perceptions of Native Americans: philosophers like Rousseau romanticised them as the 'noble savage', untouched by civilisation's corruptions, while the poet Wordsworth (who, like Rousseau, had never met a native American) wrote of their supposedly limited imagination. Washington Irving, who had actually lived among native people, described them instead as sharp-witted mimics of the whites who patronised them. The chapter then quotes President Thomas Jefferson's own verdict — that natives' failure to be 'civilised' had 'justified extermination' — words it notes 'would lead to a public outcry today'.",
+   "quote": {
+    "text": "This unfortunate race which we have been taking so much pains to civilise… have justified extermination.",
+    "translation_en": "",
+    "locator": "p. 138"
+   },
+   "themes": [
+    "critical-eye"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter juxtaposes two European voices who never met a native American (Rousseau, Wordsworth) against one who had (Irving), and lets Jefferson's own words stand largely without further comment beyond noting they would provoke outcry today — the closest the chapter comes to explicit judgment. It also notes that native folk tales mocking European greed went unrecognised as social commentary for a long time, since they were told as imaginary stories.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 135-152)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs106.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "in-trail-of-tears",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "The Trail of Tears (Cherokee Removal)",
+    "local": "The Trail of Tears (Cherokee Removal)"
+   },
+   "date": {
+    "start": 1838,
+    "end": 1839,
+    "precision": "year",
+    "display": "1838–1839"
+   },
+   "location": [
+    "Georgia to Oklahoma (Great American Desert), USA"
+   ],
+   "actors": [
+    "Cherokee tribe",
+    "President Andrew Jackson",
+    "Chief Justice John Marshall",
+    "US Army"
+   ],
+   "summary_as_taught": "The chapter recounts the forced removal of the Cherokee people despite a Supreme Court ruling in their favour. In 1832, Chief Justice John Marshall declared the Cherokee a 'distinct community' with sovereignty over their territory, but President Andrew Jackson refused to honour the judgment and ordered the army to evict them. Of the 15,000 Cherokees forced to march westward, over a quarter died along the 'Trail of Tears'. The text condemns this as a clear injustice, showing how even natives who adopted European ways (like the Cherokee learning English) were not granted equal rights.",
+   "quote": {
+    "text": "Of the 15,000 people thus forced to go, over a quarter died along the 'Trail of Tears'.",
+    "translation_en": "",
+    "locator": "p. 143"
+   },
+   "themes": [
+    "justice-cry",
+    "defeat-reckoning"
+   ],
+   "emphasis": 5,
+   "framing_notes": "This is the emotional peak of the North American narrative, highlighting the betrayal of legal principles (Marshall's ruling) by executive power (Jackson). The chapter emphasises that the Cherokee had assimilated more than any other tribe, yet were still treated as inferior. It illustrates the hypocrisy of American democracy which championed rights for white men while denying them to natives. This same event is capsuled tersely in the chapter's own front-matter timeline (Theme 6, pt1); this fuller narrative version is kept as the single IN record.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 135-152)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs106.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "trail-of-tears"
+   }
+  },
+  {
+   "id": "in-chief-seattle-letter",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "Chief Seattle's Letter (1854)",
+    "local": "Chief Seattle's Letter (1854)"
+   },
+   "date": {
+    "start": 1854,
+    "precision": "year",
+    "display": "1854"
+   },
+   "location": [
+    "Washington Territory, USA"
+   ],
+   "actors": [
+    "Chief Seattle (Suquamish leader)",
+    "President Franklin Pierce (implied)"
+   ],
+   "summary_as_taught": "In 1854, President Pierce asked Chief Seattle to sign a treaty ceding tribal lands to the US government. Chief Seattle's reply, quoted at length in the chapter, is a powerful statement of the native worldview: land cannot be bought or sold; it is sacred, connected to ancestors and the spirit world. The letter contrasts native reverence for nature with the European concept of land as property. It is presented as a classic expression of indigenous philosophy and a critique of colonial greed.",
+   "quote": {
+    "text": "How can you buy or sell the sky, the warmth of the land? The idea is strange to us.",
+    "translation_en": "",
+    "locator": "p. 144"
+   },
+   "themes": [
+    "sacred-land"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter uses this famous letter as the centrepiece of native resistance to land alienation. It stresses the spiritual connection to land and the incomprehensibility of European property concepts. Chief Seattle is portrayed as a wise leader articulating a fundamentally different relationship to the earth. The letter is also noted for its poetic language and later influence on environmental movements.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 135-152)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs106.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "in-gold-rush-frontier",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "The Gold Rush and the Closing of the American Frontier",
+    "local": "The Gold Rush and the Closing of the American Frontier"
+   },
+   "date": {
+    "start": 1848,
+    "end": 1892,
+    "precision": "era",
+    "display": "1848–1892"
+   },
+   "location": [
+    "California and western USA"
+   ],
+   "actors": [
+    "European immigrants",
+    "Chinese labourers",
+    "Andrew Carnegie",
+    "American industrialists"
+   ],
+   "summary_as_taught": "The discovery of gold in California in 1848 triggered a massive influx of settlers and the rapid industrialisation of the USA. Railways were built (completed by 1870) using Chinese labour, and large-scale agriculture expanded. By 1890, the bison were almost exterminated, ending the native hunting way of life. The 'frontier'—the westward-moving line of settlement—was declared closed in 1892. The chapter notes that the USA, once a colony itself, soon became an imperial power, colonising Hawaii and the Philippines. It quotes Andrew Carnegie's boast: 'The Republic thunders on at the speed of an express'.",
+   "quote": {
+    "text": "The old nations creep on at a snail’s pace’ said Andrew Carnegie, ... ‘the Republic thunders on at the speed of an express’.",
+    "translation_en": "",
+    "locator": "p. 149"
+   },
+   "themes": [],
+   "emphasis": 4,
+   "framing_notes": "The chapter presents the Gold Rush as a transformative but destructive force: it brought economic growth and technological progress, but at the cost of native lives and lands. The extermination of the bison and the closing of the frontier are linked directly to the dispossession of indigenous peoples. The tone is critical of the capitalist expansion and its human toll.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 135-152)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs106.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "california-gold-rush"
+   },
+   "about": [
+    "CN",
+    "IN"
+   ]
+  },
+  {
+   "id": "in-australian-colonisation",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "British Colonisation of Australia and Its Impact on Aborigines",
+    "local": "British Colonisation of Australia and Its Impact on Aborigines"
+   },
+   "date": {
+    "start": 1770,
+    "end": 1900,
+    "precision": "era",
+    "display": "1770–1900"
+   },
+   "location": [
+    "Australia (especially Sydney area, later entire continent)"
+   ],
+   "actors": [
+    "Captain James Cook",
+    "British convicts and settlers",
+    "Daruk people and other Aboriginal groups",
+    "Chinese labourers"
+   ],
+   "summary_as_taught": "The chapter describes the British colonisation of Australia beginning with Captain Cook's landing in 1770 and the establishment of a penal colony in Sydney in 1788. The impact on Aboriginal people was devastating: they suffered from diseases, loss of land, and violent conflict. The settlers treated the land as terra nullius (nobody's land), ignoring native occupation and sacred sites. The text includes a vivid description of how the Daruk people viewed the strange behaviour of the British—cutting trees unnecessarily, building structures—and why they avoided the settlement. By the early 20th century, nearly 90% of the native population had died.",
+   "quote": {
+    "text": "The arrival of a thousand hungry mouths, followed by hundreds more, put unprecedented pressure on local food resources.",
+    "translation_en": "",
+    "locator": "p. 150"
+   },
+   "themes": [
+    "defeat-reckoning",
+    "critical-eye",
+    "sacred-land"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter draws parallels between the colonisation of Australia and the Americas, but emphasises Australia's unique aspect: it began as a penal colony, not as a settlement of religious refugees. The narrative stresses the incomprehension of the Aboriginal people regarding European land use and the profound disruption of their world. The terra nullius doctrine is highlighted as a legal fiction used to justify dispossession.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 135-152)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs106.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
+  },
+  {
+   "id": "in-winds-of-change",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "The Winds of Change: Indigenous Rights Movements in North America and Australia",
+    "local": "The Winds of Change: Indigenous Rights Movements in North America and Australia"
+   },
+   "date": {
+    "start": 1928,
+    "end": 1999,
+    "precision": "era",
+    "display": "1928–1999"
+   },
+   "location": [
+    "USA, Canada, Australia"
+   ],
+   "actors": [
+    "Lewis Meriam",
+    "American Indian activists",
+    "Canadian First Nations",
+    "Australian Aboriginal activists",
+    "Oodgeroo Noonuccal",
+    "Judith Wright",
+    "Henry Reynolds"
+   ],
+   "summary_as_taught": "The chapter concludes with the gradual recognition of indigenous rights from the late 1920s to the 1990s. In the USA, the Meriam Report (1928) exposed poor conditions on reservations, leading to the Indian Reorganisation Act (1934). In Canada, the 1969 rejection of aboriginal rights sparked a well-organised native opposition, culminating in the Constitution Act (1982) recognising treaty rights. In Australia, the 1968 lecture 'The Great Australian Silence' condemned historical neglect; the 1992 Mabo decision overturned terra nullius, and the 1999 National Sorry Day apologised for the stolen generations. The chapter ends with a sense of cautious optimism, noting that native peoples today assert their cultural and land rights more effectively than in the 1880s.",
+   "quote": {
+    "text": "They hadn't told me the land I loved / Was taken out of your hands.",
+    "translation_en": "",
+    "locator": "p. 151"
+   },
+   "themes": [
+    "reform",
+    "justice-cry",
+    "never-again"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter emphasises that the change came from both grassroots activism and a shift in historical consciousness: historians and the public began to acknowledge past wrongs. It notes the irony that democratic rights, once denied to natives, had origins in native governance (citing Thomas Paine). The poem by Judith Wright is used to express the pain of separation and the belated recognition of stolen land. The chapter stops short of claiming full justice, but treats these reforms as significant victories.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 135-152)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs106.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "about": [
+    "IN"
+   ]
+  },
+  {
+   "id": "in-tokugawa-political-economy",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "The Tokugawa Order: Shoguns, Daimyo, and a Merchant City Rising",
+    "local": "The Tokugawa Order: Shoguns, Daimyo, and a Merchant City Rising"
+   },
+   "date": {
+    "start": 1603,
+    "precision": "era",
+    "end": 1867,
+    "display": "1603-1867"
+   },
+   "location": [
+    "Edo (modern Tokyo)",
+    "Osaka",
+    "Kyoto",
+    "Japan"
+   ],
+   "actors": [
+    "Tokugawa shoguns",
+    "daimyo (domain lords)",
+    "samurai",
+    "merchants"
+   ],
+   "summary_as_taught": "For over two and a half centuries the Tokugawa shoguns ruled Japan in the emperor's name, dividing the country into more than 250 domains and compelling their daimyo lords to spend long periods at the capital, Edo, so none could build a rival base of power. Disarming the peasantry, fixing the samurai alone as sword-bearers, and surveying the land for a stable tax base brought peace after a century of war. By the mid-seventeenth century Edo had become the world's most populous city, and a vibrant merchant culture grew alongside it — reading became so popular that a book could be rented in Edo for the price of a bowl of noodles. The textbook credits this reservoir of commercial sophistication, literacy and administrative order with laying the groundwork for Japan's rapid modernisation after 1868.",
+   "quote": {
+    "text": "The shogun exercised power over the domainal lords, ordering them to stay at the capital Edo (modern Tokyo) for long periods so that they would not pose a threat.",
+    "locator": "p. 156"
+   },
+   "themes": [
+    "state-building",
+    "common-life"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Told as backstory rather than a discrete crisis: the chapter frames Tokugawa Japan's political stability, urban growth and print culture as pre-modern strengths that Meiji reformers built on, complicating any simple 'feudal versus modern' before-and-after story. A caption elsewhere in the chapter notes that scholars now doubt Japan was ever truly 'closed', since it kept trade and knowledge ties through the Dutch and the Chinese even under Tokugawa rule.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 153-165)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs107.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "about": [
+    "JP"
+   ]
+  },
+  {
+   "id": "in-perry-expedition-1853",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "Commodore Perry's Expedition Forces Japan to Open",
+    "local": "Commodore Perry's Expedition Forces Japan to Open"
+   },
+   "date": {
+    "start": 1853,
+    "precision": "year",
+    "end": 1854,
+    "display": "1853-1854"
+   },
+   "location": [
+    "Edo Bay (Tokyo Bay)",
+    "Japan"
+   ],
+   "actors": [
+    "Commodore Matthew Perry",
+    "Tokugawa shogunate",
+    "Emperor"
+   ],
+   "summary_as_taught": "In 1853 the USA sent Commodore Matthew Perry to demand a treaty permitting trade and diplomatic relations, since Japan lay on the route to a Chinese market the USA coveted and its Pacific whalers needed a place to refuel; Japan agreed the following year. Perry's 'black ships' became a lasting symbol of this forced 'opening', and news that Britain had already defeated China stoked a real fear that Japan might be made a colony next. The shock re-emergence of the emperor as a political figure that followed set in motion the movement that would remove the shogun in 1868.",
+   "quote": {
+    "text": "What the Japanese called 'black ships' (tar was used to seal the joints of the wood) are depicted in paintings and cartoons showing the strange foreigners and their habits. This became a powerful symbol of Japan's 'opening'.",
+    "locator": "p. 158"
+   },
+   "themes": [
+    "unequal-treaty"
+   ],
+   "emphasis": 3,
+   "framing_notes": "Taught as the external shock that forced Japan to confront Western power, with China's defeat by Britain named explicitly as the cautionary example driving Japanese anxiety. The textbook itself flags that this 'opening' narrative is now questioned by scholars, since Japan kept trade and knowledge contacts through the Dutch and Chinese even before Perry.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 153-165)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs107.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "perry-expedition-1853"
+   },
+   "about": [
+    "JP"
+   ]
+  },
+  {
+   "id": "in-meiji-restoration-1868",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "The Meiji Restoration: Building a Rich Country and Strong Army",
+    "local": "The Meiji Restoration: Building a Rich Country and Strong Army"
+   },
+   "date": {
+    "start": 1868,
+    "precision": "year",
+    "display": "1868"
+   },
+   "location": [
+    "Tokyo (formerly Edo), Japan"
+   ],
+   "actors": [
+    "Emperor Meiji",
+    "Meiji oligarchs",
+    "samurai class"
+   ],
+   "summary_as_taught": "In 1868 a movement forcibly removed the shogun and restored the emperor to Edo, renamed Tokyo. The new government launched the policy of 'fukoku kyohei' (rich country, strong army), reasoning that without economic and military strength Japan would be subjugated like India, and set about turning subjects into citizens with a shared national identity. Officials built an 'emperor system' in which the Emperor was revered as a descendant of the Sun Goddess yet also presented as the leader of westernisation, wearing Western military dress and issuing the edicts that created Japan's modern institutions.",
+   "quote": {
+    "text": "The government launched a policy with the slogan 'fukoku kyohei' (rich country, strong army). They realised that they needed to develop their economy and build a strong army, otherwise they would face the prospect of being subjugated like India.",
+    "locator": "p. 158"
+   },
+   "themes": [
+    "reform",
+    "state-building",
+    "unification"
+   ],
+   "emphasis": 5,
+   "framing_notes": "Presented as the decisive break that saved Japan from colonisation, with the fear of India's fate named as an explicit motivation. The textbook stresses the paradox at the centre of the Restoration: traditional imperial reverence was mobilised to drive a thoroughly modern, western-facing state-building project.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 153-165)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs107.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "meiji-restoration"
+   },
+   "about": [
+    "JP"
+   ]
+  },
+  {
+   "id": "in-fukuzawa-yukichi-westernisation",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "Fukuzawa Yukichi and the Call to 'Expel Asia'",
+    "local": "Fukuzawa Yukichi and the Call to 'Expel Asia'"
+   },
+   "date": {
+    "start": 1872,
+    "precision": "era",
+    "end": 1876,
+    "display": "1872-1876 (publication of 'An Encouragement to Learning')"
+   },
+   "location": [
+    "Tokyo, Japan"
+   ],
+   "actors": [
+    "Fukuzawa Yukichi"
+   ],
+   "summary_as_taught": "Fukuzawa Yukichi, a leading Meiji intellectual, argued Japan must 'expel Asia' — shedding its 'Asian' characteristics to join the West, which he held to be civilisation's highest point. In 'The Encouragement to Learning' he was scathing about Japanese learning, insisting that modern factories and institutions were not enough without the cultural essence of Western civilisation itself. His egalitarian maxim helped frame the case for a new kind of citizen, though later intellectuals such as Miyake Setsurei and Ueki Emori pushed back, arguing for national pride built on indigenous values or on liberal democracy rather than the military.",
+   "quote": {
+    "text": "Heaven did not create men above men, nor set men below men.",
+    "locator": "p. 162"
+   },
+   "themes": [
+    "knowledge-quest",
+    "reform"
+   ],
+   "emphasis": 3,
+   "framing_notes": "Presented as one pole of a genuine Meiji-era debate over Westernisation and tradition, not a settled consensus: the chapter immediately sets Fukuzawa's total embrace of the West against the next generation's calls for indigenous pride and liberal democracy.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 153-165)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs107.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "about": [
+    "JP"
+   ]
+  },
+  {
+   "id": "in-tanaka-shozo-pollution-protest",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "Tanaka Shozo Leads First Anti-Pollution Agitation",
+    "local": "Tanaka Shozo Leads First Anti-Pollution Agitation"
+   },
+   "date": {
+    "start": 1897,
+    "precision": "year",
+    "display": "1897"
+   },
+   "location": [
+    "Ashio Copper Mine, Watarase River basin, Japan"
+   ],
+   "actors": [
+    "Tanaka Shozo",
+    "800 villagers"
+   ],
+   "summary_as_taught": "Tanaka Shozo, a self-taught farmer's son elected to the first House of Representatives, launched Japan's first agitation against industrial pollution in 1897. The Ashio Mine had ruined 100 square miles of farmland and affected a thousand families along the Watarase river; Tanaka led 800 villagers in a mass protest that forced the government to act, and by 1904 harvests were normal again.",
+   "quote": {
+    "text": "Tanaka Shozo, elected to the first House of Representatives, launched the first agitation against industrial pollution in 1897 with 800 villagers in a mass protest forcing the government to take action.",
+    "locator": "p. 161"
+   },
+   "themes": [
+    "justice-cry",
+    "common-life"
+   ],
+   "emphasis": 3,
+   "framing_notes": "Taught as an early example of citizen activism against the costs of rapid industrialisation, showing that the environmental price of the Meiji economic miracle was recognised and contested from its very beginning, not only in the 1960s-70s movements the chapter covers later.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 153-165)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs107.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "about": [
+    "JP"
+   ]
+  },
+  {
+   "id": "in-japan-military-independence-1890",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "The Meiji Constitution's Blind Spot: A Military Beyond Civilian Control",
+    "local": "The Meiji Constitution's Blind Spot: A Military Beyond Civilian Control"
+   },
+   "date": {
+    "start": 1889,
+    "precision": "era",
+    "end": 1931,
+    "display": "1889-1931"
+   },
+   "location": [
+    "Japan"
+   ],
+   "actors": [
+    "Meiji oligarchs",
+    "Imperial Japanese Army and Navy",
+    "the Diet"
+   ],
+   "summary_as_taught": "The Meiji constitution created a Diet with only limited powers and a restricted franchise, while the emperor stood as commander of the armed forces. From 1890 this was read to mean the army and navy answered to no civilian government, and in 1899 the prime minister ruled that only serving generals and admirals could become ministers — handing the military an effective veto over any cabinet. Popularly elected prime ministers still formed cabinets between 1918 and 1931, but afterwards power passed to 'national unity' cabinets that crossed party lines. The textbook presents this military independence, fed by the fear that Japan stood at the mercy of the Western powers, as the institutional root that let the army silence opposition to expansion and to the taxes that funded it.",
+   "quote": {
+    "text": "This strengthening of the military, together with the expansion of Japan's colonial empire, was connected with the fear that Japan was at the mercy of the Western powers. This fear was used to silence opposition to military expansion and to higher taxes to fund the armed forces.",
+    "locator": "p. 161"
+   },
+   "themes": [
+    "power-hunger"
+   ],
+   "emphasis": 4,
+   "framing_notes": "A structural, cautionary account: the chapter traces how a single constitutional clause — the military's direct line to the emperor — outlasted party politics and eventually swallowed it, directly foreshadowing the 1930s-40s wars covered later in the chapter under 'Overcoming Modernity'.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 153-165)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs107.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "themes_proposed": [
+    "civil-military-imbalance"
+   ],
+   "about": [
+    "JP"
+   ]
+  },
+  {
+   "id": "in-overcoming-modernity-symposium",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "The 'Overcoming Modernity' Symposium (1943)",
+    "local": "The 'Overcoming Modernity' Symposium (1943)"
+   },
+   "date": {
+    "start": 1943,
+    "precision": "year",
+    "display": "1943"
+   },
+   "location": [
+    "Tokyo, Japan"
+   ],
+   "actors": [
+    "Moroi Saburo",
+    "Nishitani Keiji"
+   ],
+   "summary_as_taught": "In 1943, with Japan's wars in China and the Pacific in full course, an influential symposium debated how Japan could combat the West while remaining modern. The musician Moroi Saburo asked how to rescue music from mere sensory stimulation and restore it as an art of the spirit, without simply rejecting Western instruments. The philosopher Nishitani Keiji argued that Japan's 'moral energy' had let it escape colonisation and that it was now Japan's duty to build a new world order, a Greater East Asia integrating science and religion.",
+   "quote": {
+    "text": "A musician, Moroi Saburo, posed the question of how to rescue music from the art of sensory stimulation and restore it to an art of the spirit.",
+    "locator": "p. 164"
+   },
+   "themes": [
+    "art-soul"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Presented as a serious intellectual dilemma rather than mere wartime propaganda: the textbook takes the symposium's philosophical stakes at face value even while it sits inside a chapter that has just described the repression, imprisonment of dissidents and aggressive wars the same state-centred nationalism produced.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 153-165)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs107.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "themes_proposed": [
+    "civilizational-anxiety"
+   ],
+   "about": [
+    "JP"
+   ]
+  },
+  {
+   "id": "in-postwar-economic-miracle-and-environmental-movement",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "Defeat, the Atomic Bomb Debate, and Japan's Post-War 'Miracle'",
+    "local": "Defeat, the Atomic Bomb Debate, and Japan's Post-War 'Miracle'"
+   },
+   "date": {
+    "start": 1945,
+    "precision": "era",
+    "end": 1970,
+    "display": "1945-1970s"
+   },
+   "location": [
+    "Hiroshima",
+    "Nagasaki",
+    "Japan"
+   ],
+   "actors": [
+    "Japanese government",
+    "US Occupation authorities",
+    "grass-roots pressure groups",
+    "Minamata victims"
+   ],
+   "summary_as_taught": "Japan's colonial empire ended in defeat by the Allied forces; the textbook sets out both sides of the enduring debate over Hiroshima and Nagasaki — that the atomic bombs shortened the war, and that their destruction and suffering were unnecessary. Under the US-led Occupation (1945-47) Japan was demilitarised, adopted Article 9's 'no war clause', and held 1946 elections in which women voted for the first time. The rapid rebuilding that followed was called a post-war 'miracle', but the book insists it was rooted in Japan's own long tradition of popular struggle rather than gifted solely by the Occupation — aided also by US support and by demand from the Korean and Vietnamese wars. Yet the same industrial drive that built the 1964 Tokyo Olympics and the Shinkansen also poisoned Minamata and the air, until grass-roots pressure groups forced the strict environmental laws Japan has today.",
+   "quote": {
+    "text": "Cadmium poisoning, which led to a painful disease, was an early indicator, followed by mercury poisoning in Minamata in the 1960s and problems caused by air pollution in the early 1970s.",
+    "locator": "p. 165"
+   },
+   "themes": [
+    "never-again",
+    "endurance",
+    "justice-cry"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Taught as a dual narrative that resists a single clean 'miracle' story: the chapter gives space to both justifications and condemnations of the atomic bombings, then to both the economic triumph and the environmental cost of the recovery that followed it — crediting long historical tradition, not only American tutelage, for post-war democratisation.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 153-165)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs107.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "also": [
+     "atomic-bombings"
+    ]
+   },
+   "about": [
+    "JP"
+   ]
+  },
+  {
+   "id": "in-opium-war",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "The Opium War and the Triangular Trade",
+    "local": "The Opium War and the Triangular Trade"
+   },
+   "date": {
+    "start": 1839,
+    "precision": "year",
+    "end": 1842,
+    "display": "1839-1842 (First Opium War)"
+   },
+   "location": [
+    "China, mainly Canton",
+    "the maritime route via India",
+    "Britain"
+   ],
+   "actors": [
+    "British East India Company",
+    "Qing dynasty",
+    "Chinese tea, silk and porcelain producers"
+   ],
+   "summary_as_taught": "Unable to sell enough Western goods in China, the East India Company found a new export instead: opium grown in India. Selling it for Chinese silver and using that silver to buy tea, silk and porcelain for Britain created a 'triangular trade' between Britain, India and China. When Britain used force to expand this trade, it won the First Opium War (1839-42), undermining the Qing dynasty and strengthening Chinese demands for reform. Chinese thinkers measured their own danger against other colonised examples — Poland's partition became so well known it entered the language as a verb, 'to Poland us' — and Liang Qichao pointed to India, 'destroyed by a non-country that is the East India Company'.",
+   "quote": {
+    "text": "Britain used force to expand its lucrative trade in opium leading to the first Opium War (1839-42). This undermined the ruling Qing dynasty and strengthened demands for reform and change.",
+    "locator": "p. 166"
+   },
+   "themes": [
+    "foreign-exploitation",
+    "unequal-treaty"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Framed as the starting point of modern Chinese history and, pointedly, of an Indian textbook naming India's own East India Company as the instrument of another country's forced addiction — a rare moment where the book's 'we' and the perpetrator overlap. Qing reformers Kang Youwei and Liang Qichao are credited with a serious response — a modern administrative system, army, education and local assemblies — that nonetheless could not outrun Confucianism's resistance to new ideas or halt the 1905 abolition of the centuries-old examination system.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 165-175)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs107.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "first-opium-war"
+   },
+   "about": [
+    "CN",
+    "IN"
+   ]
+  },
+  {
+   "id": "in-sun-yat-sen-republic-1911",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "Sun Yat-sen and the 1911 Republic: the Three Principles",
+    "local": "Sun Yat-sen and the 1911 Republic: the Three Principles"
+   },
+   "date": {
+    "start": 1911,
+    "precision": "year",
+    "display": "1911"
+   },
+   "location": [
+    "China"
+   ],
+   "actors": [
+    "Sun Yat-sen",
+    "Guomindang"
+   ],
+   "summary_as_taught": "The Manchu empire was overthrown and a republic established in 1911 under Sun Yat-sen, unanimously regarded as the founder of modern China. Born poor and educated in missionary schools, Sun built his programme around Three Principles: nationalism (overthrowing the Manchu 'foreign dynasty' and other imperialists), democracy, and a socialism that would regulate capital and equalise landholdings. The Guomindang that carried his ideas forward never achieved the third principle, since it ignored the peasantry and leaned on military order instead of addressing rising inequality.",
+   "quote": {
+    "text": "The Manchu empire was overthrown and a republic established in 1911 under Sun Yat-sen (1866-1925) who is unanimously regarded as the founder of modern China.",
+    "locator": "p. 167"
+   },
+   "themes": [
+    "reform",
+    "liberation"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Presented through Sun Yat-sen's own biography and the Three Principles rather than through the military uprising itself, and honest about the programme's failure: the book states plainly that regulating capital and equalising land 'was never carried out' — an unusually direct verdict on the republic's founding promise.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 165-175)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs107.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "xinhai-1911"
+   },
+   "about": [
+    "CN"
+   ]
+  },
+  {
+   "id": "in-may-fourth-movement",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "The May Fourth Movement (1919): a Generation Turns Against Tradition",
+    "local": "The May Fourth Movement (1919): a Generation Turns Against Tradition"
+   },
+   "date": {
+    "start": 1919,
+    "precision": "year",
+    "display": "4 May 1919"
+   },
+   "location": [
+    "Beijing, China"
+   ],
+   "actors": [
+    "Chinese students and intellectuals"
+   ],
+   "summary_as_taught": "On 4 May 1919, an angry demonstration in Beijing protested the post-war peace conference's decision not to return Chinese territories seized by Japan, despite China having fought on the winning side. The protest grew into a movement that galvanised a generation to attack tradition and call for saving China through modern science, democracy and nationalism. Revolutionaries demanded driving out the foreigners controlling the country's resources, ending foot-binding and the subordination of women, and pursuing economic development to end poverty.",
+   "quote": {
+    "text": "It galvanised a whole generation to attack tradition and to call for saving China through modern science, democracy and nationalism.",
+    "locator": "p. 168"
+   },
+   "themes": [
+    "liberation",
+    "reform"
+   ],
+   "emphasis": 5,
+   "framing_notes": "Treated as the crucial turning point where reformist ideas became a mass movement, contrasted with the earlier, narrower reformism of Kang Youwei and Liang Qichao and setting the stage for the republican and communist movements that follow.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 165-175)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs107.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "may-fourth-1919"
+   },
+   "about": [
+    "CN"
+   ]
+  },
+  {
+   "id": "in-long-march",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "The Long March (1934-35): the Communists' Epic Retreat",
+    "local": "The Long March (1934-35): the Communists' Epic Retreat"
+   },
+   "date": {
+    "start": 1934,
+    "precision": "year",
+    "end": 1935,
+    "display": "1934-35"
+   },
+   "location": [
+    "From Jiangxi to Yanan (Shaanxi), about 6,000 miles across China"
+   ],
+   "actors": [
+    "Mao Zedong",
+    "Chinese Communist Party",
+    "Red Army"
+   ],
+   "summary_as_taught": "Blockaded by the Guomindang, the communists abandoned their Jiangxi base — where Mao had organised a peasants' council and, unusually for the era, supported rural women's associations and a new marriage law banning arranged marriages — and undertook the Long March, 6,000 gruelling miles to a new base in Yanan. There they developed a programme to end warlordism, carry out land reforms and fight foreign imperialism, winning a strong social base that would carry the Party to power in 1949.",
+   "quote": {
+    "text": "This led them to go on what came to be called the Long March (1934-35), 6,000 gruelling and difficult miles to Shanxi.",
+    "locator": "p. 172"
+   },
+   "themes": [
+    "endurance",
+    "heroism"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Presented as the pivotal survival that let the CCP outlast the Guomindang and win popular support, with Mao's turn to the peasantry — and his 1930 Xunwu survey of everyday exploitation — credited as the strategic innovation that made it possible.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 165-175)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs107.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "long-march"
+   },
+   "about": [
+    "CN"
+   ]
+  },
+  {
+   "id": "in-establishment-prc",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "Establishment of the People's Republic of China (1949)",
+    "local": "Establishment of the People's Republic of China (1949)"
+   },
+   "date": {
+    "start": 1949,
+    "precision": "year",
+    "display": "1 October 1949"
+   },
+   "location": [
+    "Beijing, China"
+   ],
+   "actors": [
+    "Mao Zedong",
+    "Chinese Communist Party"
+   ],
+   "summary_as_taught": "In 1949, after defeating the Guomindang, the Chinese Communist Party established the People's Republic of China on the principles of 'New Democracy' — an alliance of all social classes, distinct from the Soviet Union's 'dictatorship of the proletariat'. The new government gradually took control of the economy and ended private land ownership, then launched the Great Leap Forward in 1958 to industrialise rapidly through backyard steel furnaces and 26,000 rural communes. Mass organisations for farmers, women and students aimed to build a 'socialist man', though by 1953-54 leaders such as Liu Shaoqi and Deng Xiaoping were already pushing to correct an inefficient commune system and unusable backyard steel.",
+   "quote": {
+    "text": "The Peoples Republic of China government was established in 1949. It was based on the principles of the 'New Democracy', an alliance of all social classes, unlike the 'dictatorship of the proletariat' that the Soviet Union said it had established.",
+    "locator": "p. 172"
+   },
+   "themes": [
+    "state-building",
+    "reform"
+   ],
+   "emphasis": 5,
+   "framing_notes": "Explains the PRC's founding as a deliberately distinct path from the Soviet model, built on mass mobilisation, while candidly noting the Great Leap Forward's practical failures — the unusable steel, the need to modify communes — inside the same sentence that celebrates their ambition.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 165-175)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs107.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "prc-founding-1949"
+   },
+   "about": [
+    "CN"
+   ]
+  },
+  {
+   "id": "in-china-cultural-revolution-1965",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "The Cultural Revolution: 'Socialist Man' Against Expertise",
+    "local": "The Cultural Revolution: 'Socialist Man' Against Expertise"
+   },
+   "date": {
+    "start": 1965,
+    "precision": "era",
+    "end": 1978,
+    "display": "1965-1978 ('Conflicting Visions')"
+   },
+   "location": [
+    "China"
+   ],
+   "actors": [
+    "Mao Zedong",
+    "Red Guards",
+    "Liu Shaoqi",
+    "Deng Xiaoping"
+   ],
+   "summary_as_taught": "The conflict between Maoists wanting to create a 'Socialist Man' and those who objected to his emphasis on ideology over expertise culminated in Mao launching the Great Proletarian Cultural Revolution in 1965 to counter his critics. Red Guards, mainly students and the army, campaigned against 'old culture, old customs and old habits', sending students and professionals to the countryside while denunciations and slogans replaced rational debate. The Cultural Revolution began a period of turmoil that weakened the Party and severely disrupted the economy and education; only from the late 1960s, and more firmly after 1975, did the Party turn back toward social discipline and industrial growth.",
+   "quote": {
+    "text": "The Cultural Revolution began a period of turmoil, weakened the Party and severely disrupted the economy and educational system.",
+    "locator": "p. 173"
+   },
+   "themes": [
+    "power-hunger",
+    "ideology-versus-expertise"
+   ],
+   "emphasis": 5,
+   "framing_notes": "Taught candidly as internal Party turmoil that damaged the country rather than as triumph: the chapter names the economic and educational disruption directly, and credits the eventual course correction to pragmatists like Deng Xiaoping who had already been pushing back on Mao's methods since the 1950s.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 165-175)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs107.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "cultural-revolution"
+   },
+   "about": [
+    "CN"
+   ]
+  },
+  {
+   "id": "in-tiananmen-1989",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "Tiananmen Square Protests and Suppression (1989)",
+    "local": "Tiananmen Square Protests and Suppression (1989)"
+   },
+   "date": {
+    "start": 1989,
+    "precision": "year",
+    "display": "June 1989"
+   },
+   "location": [
+    "Tiananmen Square, Beijing, China"
+   ],
+   "actors": [
+    "Student demonstrators",
+    "Chinese Communist Party",
+    "People's Liberation Army"
+   ],
+   "summary_as_taught": "On the 70th anniversary of the May Fourth movement in 1989, many intellectuals called for greater openness and an end to 'ossified dogmas' — echoing a wall poster from December 1978 that had already argued 'without Democracy the other modernisations would come to nothing'. Student demonstrators at Tiananmen Square in Beijing were brutally repressed, and this was strongly condemned around the world.",
+   "quote": {
+    "text": "Student demonstrators at Tiananmen Square in Beijing were brutally repressed. This was strongly condemned around the world.",
+    "locator": "p. 174"
+   },
+   "themes": [
+    "justice-cry",
+    "crushed-dissent"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Notably direct for a foreign textbook: it names the repression as brutal and records the world's condemnation without qualification, presented as the moment the reform era's economic opening met a hard limit on political liberalisation.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 165-175)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs107.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "tiananmen-1989"
+   },
+   "about": [
+    "CN"
+   ]
+  },
+  {
+   "id": "in-taiwan-story",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "The Retreat to Taiwan and the Republic of China",
+    "local": "The Retreat to Taiwan and the Republic of China"
+   },
+   "date": {
+    "start": 1949,
+    "precision": "year",
+    "display": "1949 onwards"
+   },
+   "location": [
+    "Taiwan"
+   ],
+   "actors": [
+    "Chiang Kai-shek",
+    "Guomindang (GMD)"
+   ],
+   "summary_as_taught": "Defeated by the CCP, Chiang Kai-shek fled to Taiwan in 1949 with over US$300 million in gold reserves and crates of art treasures, establishing the Republic of China on an island Japan had ceded after its own 1894-95 war with China. The GMD government was repressive at first — it had already killed a generation of local leaders after February 1947's demonstrations — but its land reforms and economic modernisation gave Taiwan the second-highest GNP in Asia by 1973, and after Chiang's death in 1975 the island transformed into a democracy once martial law lifted in 1987. The question of reunification remains contentious even as cross-strait trade and travel have grown.",
+   "quote": {
+    "text": "Chiang Kai-shek, defeated by the CCP fled in 1949 to Taiwan with over US$300 million in gold reserves and crates of priceless art treasures and established the Republic of China.",
+    "locator": "p. 174"
+   },
+   "themes": [
+    "state-building",
+    "defeat-reckoning"
+   ],
+   "emphasis": 3,
+   "framing_notes": "Gives Taiwan an unusually full, independent narrative arc of its own — from repression through economic success to democratisation — while still noting Beijing's official position that Taiwan is part of China; no equivalent account of Taiwan's own post-1949 road has yet turned up in the China lane's own textbooks.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 165-175)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs107.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
+  },
+  {
+   "id": "in-korea-japanese-annexation",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "Japanese Annexation of Korea and Independence Movement",
+    "local": "Japanese Annexation of Korea and Independence Movement"
+   },
+   "date": {
+    "start": 1910,
+    "precision": "era",
+    "end": 1945,
+    "display": "1910-1945"
+   },
+   "location": [
+    "Korea"
+   ],
+   "actors": [
+    "Korean independence activists",
+    "Japanese colonial authorities"
+   ],
+   "summary_as_taught": "Imperial Japan annexed Korea in 1910, ending the 500-year Joseon Dynasty and suppressing Korean culture through forced assimilation. Koreans resisted throughout: demonstrating against colonial rule, setting up a provisional government, and sending delegations to the Cairo, Yalta and Potsdam conferences. Japan's colonial rule ended after 35 years with its 1945 defeat, but the textbook credits Korea's own independence activists, inside and outside the country, with securing that independence rather than treating it as simply handed over.",
+   "quote": {
+    "text": "Desiring independence, Koreans around the country demonstrated against the colonial rule, set up a provisional government and sent delegations to appeal to foreign leaders at international meetings, such as the Cairo, Yalta and Potsdam conferences.",
+    "locator": "p. 175"
+   },
+   "themes": [
+    "liberation"
+   ],
+   "emphasis": 3,
+   "framing_notes": "Emphasises Korean agency in winning independence rather than crediting Japan's defeat alone, then immediately notes the 'temporary' division at the 38th parallel that hardened into permanence by 1948 — a loss folded into the same story as the liberation it followed.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 175-184)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs107.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "about": [
+    "JP"
+   ]
+  },
+  {
+   "id": "in-korean-war",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "The Korean War (1950-1953)",
+    "local": "The Korean War (1950-1953)"
+   },
+   "date": {
+    "start": 1950,
+    "precision": "year",
+    "end": 1953,
+    "display": "June 1950-July 1953"
+   },
+   "location": [
+    "Korean Peninsula"
+   ],
+   "actors": [
+    "South Korea",
+    "North Korea",
+    "United Nations forces",
+    "communist China",
+    "USA"
+   ],
+   "summary_as_taught": "The Korean War broke out in June 1950 and became, in the textbook's own words, 'a vintage proxy war of the Cold War era' — South Korea backed by US-led UN forces, North Korea by communist China. The 1953 armistice left Korea divided, its industrial facilities destroyed, prices soaring from wartime inflation, and both economic development and democratisation delayed for years; South Korea was left dependent on US economic assistance.",
+   "quote": {
+    "text": "In June 1950, the Korean War broke out. With South Korea receiving support from the US-led United Nations forces and North Korea receiving support from communist China, it developed into a vintage proxy war of the Cold War era.",
+    "locator": "p. 176"
+   },
+   "themes": [
+    "inner-war",
+    "endurance"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Frames the war less as a story of victory or defeat than as a shared national catastrophe that cost Korea years of development on both the economic and democratic fronts — the human and institutional bill is given more weight than the battlefield.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 175-184)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs107.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "korean-war"
+   },
+   "about": [
+    "CN"
+   ]
+  },
+  {
+   "id": "in-april-revolution-1960",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "April Revolution and Park Chung-hee's Coup",
+    "local": "April Revolution and Park Chung-hee's Coup"
+   },
+   "date": {
+    "start": 1960,
+    "precision": "year",
+    "end": 1961,
+    "display": "1960-1961"
+   },
+   "location": [
+    "South Korea"
+   ],
+   "actors": [
+    "Syngman Rhee",
+    "citizens",
+    "General Park Chung-hee",
+    "military"
+   ],
+   "summary_as_taught": "In April 1960 citizens protested a rigged election and forced President Syngman Rhee, who had twice extended his rule through illegal amendments, to resign — the April Revolution. The Democratic Party government that followed could not meet citizens' demands amid internal division, and in May 1961 the military, led by General Park Chung-hee, overthrew it in a coup.",
+   "quote": {
+    "text": "In April 1960, citizens protested against a rigged election in what is known as the April Revolution and Rhee was forced to resign.",
+    "locator": "p. 176"
+   },
+   "themes": [
+    "popular-sovereignty"
+   ],
+   "emphasis": 3,
+   "framing_notes": "Shows an early democratic victory undone within a year by internal disarray and a military takeover, setting up the book's central tension between Korea's democratic aspirations and the authoritarian industrialisation that followed.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 175-184)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs107.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "in-park-industrialisation",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "Rapid Industrialisation under Park Chung-hee",
+    "local": "Rapid Industrialisation under Park Chung-hee"
+   },
+   "date": {
+    "start": 1963,
+    "precision": "era",
+    "end": 1979,
+    "display": "1963-1979 (Park's presidency)"
+   },
+   "location": [
+    "South Korea"
+   ],
+   "actors": [
+    "President Park Chung-hee",
+    "industrialists",
+    "workers",
+    "rural population"
+   ],
+   "summary_as_taught": "Elected president in 1963, Park Chung-hee drove startling growth through a state-led, export-oriented policy that shifted Korea from light industry to heavy and chemical industry over the 1960s-70s, while the 1970 Saemaul (New Village) Movement mobilised rural Koreans to modernise agriculture and their own communities. That growth became the foundation of Park's own power: he revised the constitution for a third term in 1971, then in 1972 imposed the Yusin Constitution giving himself near-total authority and suspending democracy 'in pursuit of economic development'. Amid a second oil-price crisis and continual protest against Yusin emergency measures, Park was assassinated in October 1979.",
+   "quote": {
+    "text": "In 1970, the New Village (Saemaul) Movement was introduced to encourage and mobilise the rural population and modernise the agricultural sector.",
+    "locator": "p. 177"
+   },
+   "themes": [
+    "reform",
+    "state-building",
+    "power-hunger"
+   ],
+   "emphasis": 5,
+   "framing_notes": "Credits Korea's growth to strong leadership, education and a capable workforce, but is explicit that this success came through the suspension of democracy — the Saemaul Movement is held up as a model still shared with developing countries, even as the Yusin Constitution is described in terms of near-absolute presidential power.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 175-184)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs107.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "about": [
+    "IN"
+   ]
+  },
+  {
+   "id": "in-gwangju-democratisation-1980",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "The Gwangju Democratisation Movement (1980)",
+    "local": "The Gwangju Democratisation Movement (1980)"
+   },
+   "date": {
+    "start": 1979,
+    "precision": "year",
+    "end": 1980,
+    "display": "1979-1980"
+   },
+   "location": [
+    "Gwangju, South Korea"
+   ],
+   "actors": [
+    "students",
+    "citizens",
+    "military faction under Chun Doo-hwan"
+   ],
+   "summary_as_taught": "After Park Chung-hee's assassination, another military coup brought General Chun Doo-hwan to power in December 1979. In May 1980, students and citizens across South Korea protested for democracy; Chun's military faction answered by imposing martial law nationwide. In the city of Gwangju in particular, protesters refused to back down and demanded martial law be lifted — the Gwangju Democratisation Movement — but the military brutally suppressed it, and Chun became president that year through an indirect election under the Yusin Constitution.",
+   "quote": {
+    "text": "The military faction suppressed the democracy movement by implementing martial law across the country. In the city of Gwangju, in particular, students and citizens did not back down and demanded that martial law be ended.",
+    "locator": "p. 178"
+   },
+   "themes": [
+    "justice-cry",
+    "crushed-dissent"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Presents Gwangju as a moment of popular refusal crushed by force, immediately followed by the coup leader's own installation as president — the suppression and the seizure of power are told back to back, without softening either.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 175-184)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs107.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "in-korea-june-democracy-1987",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "The June Democracy Movement (1987): Direct Elections Won",
+    "local": "The June Democracy Movement (1987): Direct Elections Won"
+   },
+   "date": {
+    "start": 1987,
+    "precision": "year",
+    "display": "1987"
+   },
+   "location": [
+    "South Korea"
+   ],
+   "actors": [
+    "students",
+    "middle-class citizens",
+    "Chun administration"
+   ],
+   "summary_as_taught": "Economic growth under Chun Doo-hwan had raised education, urbanisation and media reach, sharpening citizens' awareness of their political rights and their demand for direct presidential elections. When the Chun government's cover-up of a university student's death by torture came to light in May 1987, students and — for the first time — the middle class together launched the June Democracy Movement. The breadth of this coalition forced the Chun administration to accept a constitutional revision allowing direct elections, which the textbook calls the start of 'a new chapter of Korean democracy'.",
+   "quote": {
+    "text": "In May 1987, the Chun administration's minimisation of inquiries into the death-by-torture of a university student was made known, making citizens begin participate in a large-scale struggle for democratisation. The June Democracy Movement that followed had participation not only by students, but the middle class as well.",
+    "locator": "p. 178"
+   },
+   "themes": [
+    "popular-sovereignty",
+    "reform"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Told as the direct sequel to Gwangju, seven years on: this time the broader coalition of students and middle class succeeds where Gwangju's had been crushed, and the book credits the victory to citizens' own political maturity rather than to any concession freely offered by the regime.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 175-184)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs107.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "in-korea-imf-crisis-democracy",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "The 1997 IMF Crisis and Candlelight Protests of 2016",
+    "local": "The 1997 IMF Crisis and Candlelight Protests of 2016"
+   },
+   "date": {
+    "start": 1997,
+    "precision": "year",
+    "end": 2017,
+    "display": "1997-2017"
+   },
+   "location": [
+    "South Korea"
+   ],
+   "actors": [
+    "citizens",
+    "International Monetary Fund",
+    "President Kim Dae-jung",
+    "President Park Geun-hye"
+   ],
+   "summary_as_taught": "Korea's 1997 foreign currency crisis was met with IMF emergency support and a citizen-led Gold Collection Movement to repay foreign loans; peaceful transfers of power followed in 1997, 2008 and 2012, the last electing Park Geun-hye as Korea's first female president. When it emerged in 2016 that Park had let a friend secretly manage government affairs, nationwide candlelight protests — conducted, the book stresses, entirely within the boundaries of democratic law — led to her impeachment and removal in March 2017. The chapter's own verdict is that Korean democracy owes a debt to economic development, but that citizens' political awareness, not growth alone, drove it forward.",
+   "quote": {
+    "text": "The candlelight protests of 2016, led by citizens who peacefully demonstrated for the president's resignation within the boundaries of democratic law and systems, show the maturity of the Korean democracy.",
+    "locator": "p. 180"
+   },
+   "themes": [
+    "endurance",
+    "popular-sovereignty"
+   ],
+   "emphasis": 3,
+   "framing_notes": "Closes Korea's story on a note of democratic maturity: peaceful, lawful protest removing a sitting president is held up as proof of how far Korea's institutions have come since the martial law of Gwangju and the coups that preceded it.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 175-184)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs107.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "in-neanderthal-discovery-1856",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "Discovery of the Neanderthal Skull and the Birth of Palaeoanthropology",
+    "local": "Discovery of the Neanderthal Skull and the Birth of Palaeoanthropology"
+   },
+   "date": {
+    "start": 1856,
+    "precision": "year",
+    "display": "August 1856"
+   },
+   "location": [
+    "Neander valley, near Dusseldorf, Germany"
+   ],
+   "actors": [
+    "Carl Fuhlrott",
+    "Herman Schaaffhausen"
+   ],
+   "summary_as_taught": "In August 1856, workmen quarrying limestone in the Neander valley found a skull and skeletal fragments. The remains were handed to schoolmaster Carl Fuhlrott, who realized they were not from a modern human. He sent a plaster cast to Professor Herman Schaaffhausen, and together they published a paper claiming the skull represented an extinct form of human. At the time, most scholars rejected this view, declaring the skull belonged to a person of more recent times — a reluctance the chapter traces to belief in the Old Testament account of Creation.",
+   "quote": {
+    "text": "they did not belong to a modern human",
+    "locator": "p. 10"
+   },
+   "themes": [
+    "knowledge-quest",
+    "critical-eye"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter uses this story to illustrate early resistance to evolutionary ideas, tying scholarly rejection to religious belief in Creation, and frames the discovery as a landmark in the study of human origins. This theme was removed from the current (post-2022 'rationalisation') edition of the book; extracted from the archived pre-2022 edition as curricular-omission data.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI, pre-2022 edition) (pp. 2–16)",
+    "publisher": "NCERT",
+    "year": 2020,
+    "grade": "Class XI",
+    "url": "https://web.archive.org/web/20200615215721/http://ncert.nic.in/textbook/pdf/kehs1dd.zip",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "human-origins"
+   }
+  },
+  {
+   "id": "in-darwin-origin-of-species-1859",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "Darwin's On the Origin of Species Sparks the Study of Evolution",
+    "local": "Darwin's On the Origin of Species Sparks the Study of Evolution"
+   },
+   "date": {
+    "start": 1859,
+    "precision": "day",
+    "display": "24 November 1859"
+   },
+   "location": [
+    "England"
+   ],
+   "actors": [
+    "Charles Darwin"
+   ],
+   "summary_as_taught": "On 24 November 1859, Charles Darwin published On the Origin of Species, arguing that humans had evolved from animals over a long time. All 1,250 copies of the first print were sold out the same day. The textbook presents this as a landmark that changed the study of human evolution.",
+   "quote": {
+    "text": "All 1,250 copies of the first print were sold out the same day.",
+    "locator": "p. 10"
+   },
+   "themes": [
+    "knowledge-quest"
+   ],
+   "emphasis": 3,
+   "framing_notes": "Darwin's publication is mentioned briefly as a turning point, emphasizing its immediate impact and the overwhelming public interest, right beside the Neanderthal story of scholarly resistance — the chapter pairs a moment of rejection with a moment of eager reception. This theme was removed from the current (post-2022 'rationalisation') edition of the book; extracted from the archived pre-2022 edition as curricular-omission data.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI, pre-2022 edition) (pp. 2–16)",
+    "publisher": "NCERT",
+    "year": 2020,
+    "grade": "Class XI",
+    "url": "https://web.archive.org/web/20200615215721/http://ncert.nic.in/textbook/pdf/kehs1dd.zip",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "also": [
+     "human-origins"
+    ]
+   }
+  },
+  {
+   "id": "in-australopithecus-discovery-1959",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "Mary Leakey Discovers Australopithecus at Olduvai Gorge (1959)",
+    "local": "Mary Leakey Discovers Australopithecus at Olduvai Gorge (1959)"
+   },
+   "date": {
+    "start": 1959,
+    "precision": "day",
+    "display": "17 July 1959"
+   },
+   "location": [
+    "Olduvai Gorge, Tanzania"
+   ],
+   "actors": [
+    "Mary Leakey",
+    "Louis Leakey"
+   ],
+   "summary_as_taught": "After 23 years of searching, Mary Leakey found the teeth of an early human ancestor at Olduvai Gorge on 17 July 1959. Her husband Louis, who was ill that day, described how Mary rushed back shouting that she had finally found 'him' — 'the one we've been looking for 23 years'. The discovery of Australopithecus pushed back the known timeline of human existence and made Olduvai world-famous.",
+   "quote": {
+    "text": "I've got him! I've got him!",
+    "locator": "p. 13"
+   },
+   "themes": [
+    "exploration",
+    "knowledge-quest",
+    "cradle-of-humankind"
+   ],
+   "emphasis": 5,
+   "framing_notes": "This is the emotional peak of the chapter — a dramatic, personal account of scientific discovery. The textbook uses a first-person narrative from Louis Leakey to make the moment vivid and human. It stresses persistence (23 years of searching) and the excitement of finding 'the man we've been looking for.' This theme was removed from the current (post-2022 'rationalisation') edition of the book; extracted from the archived pre-2022 edition as curricular-omission data.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI, pre-2022 edition) (pp. 2–16)",
+    "publisher": "NCERT",
+    "year": 2020,
+    "grade": "Class XI",
+    "url": "https://web.archive.org/web/20200615215721/http://ncert.nic.in/textbook/pdf/kehs1dd.zip",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "human-origins"
+   }
+  },
+  {
+   "id": "in-laetoli-footprints-3-6mya",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "Laetoli Footprints: Evidence of Bipedalism 3.6 Million Years Ago",
+    "local": "Laetoli Footprints: Evidence of Bipedalism 3.6 Million Years Ago"
+   },
+   "date": {
+    "start": -3600000,
+    "precision": "era",
+    "display": "3.6 mya"
+   },
+   "location": [
+    "Laetoli, Tanzania"
+   ],
+   "actors": [
+    "early hominids (Australopithecus)"
+   ],
+   "summary_as_taught": "Fossilised hominid footprints at Laetoli, Tanzania provide indirect evidence of bipedalism as early as 3.6 mya. The chapter explains that this development freed hands for carrying objects and using tools, and was part of a positive feedback mechanism that gradually made upright walking more efficient.",
+   "quote": {
+    "text": "There is indirect evidence of bipedalism as early as 3.6 mya. This comes from the fossilised hominid footprints at Laetoli, Tanzania",
+    "locator": "p. 13"
+   },
+   "themes": [
+    "knowledge-quest"
+   ],
+   "emphasis": 3,
+   "framing_notes": "This event is used to illustrate the positive feedback mechanism and the importance of fossil evidence. It is presented as a key piece of data in reconstructing early human behaviour. This theme was removed from the current (post-2022 'rationalisation') edition of the book; extracted from the archived pre-2022 edition as curricular-omission data.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI, pre-2022 edition) (pp. 2–16)",
+    "publisher": "NCERT",
+    "year": 2020,
+    "grade": "Class XI",
+    "url": "https://web.archive.org/web/20200615215721/http://ncert.nic.in/textbook/pdf/kehs1dd.zip",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "human-origins"
+   }
+  },
+  {
+   "id": "in-modern-human-origins-debate",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "Debate on the Origin of Modern Humans: Replacement vs Regional Continuity",
+    "local": "Debate on the Origin of Modern Humans: Replacement vs Regional Continuity"
+   },
+   "date": {
+    "start": -195000,
+    "end": -35000,
+    "precision": "era",
+    "display": "195,000 – 35,000 years ago"
+   },
+   "location": [
+    "Africa",
+    "Asia",
+    "Europe",
+    "Australia"
+   ],
+   "actors": [
+    "archaic Homo sapiens",
+    "modern humans"
+   ],
+   "summary_as_taught": "The textbook presents two competing models for the origin of modern humans: the regional continuity model (multiple regions of origin) and the replacement model (a single origin in Africa). It notes that the earliest fossils of modern humans come from Africa (Omo Kibish, 195,000 years ago) and that genetic and anatomical evidence supports the replacement model. The physical differences among modern humans are attributed to later adaptation.",
+   "quote": {
+    "text": "The issue of the place of origin of modern humans has been much debated. Two totally divergent views have been expounded, one advocating the regional continuity model (with multiple regions of origin), the other the replacement model (with a single origin in Africa).",
+    "locator": "p. 15"
+   },
+   "themes": [
+    "knowledge-quest",
+    "critical-eye",
+    "cradle-of-humankind"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter presents both models neutrally, highlighting the ongoing debate. It emphasizes scientific reasoning and the use of evidence (fossils, genetics) to choose between theories, teaching students that scientific knowledge is provisional and debated. This theme was removed from the current (post-2022 'rationalisation') edition of the book; extracted from the archived pre-2022 edition as curricular-omission data.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI, pre-2022 edition) (pp. 2–16)",
+    "publisher": "NCERT",
+    "year": 2020,
+    "grade": "Class XI",
+    "url": "https://web.archive.org/web/20200615215721/http://ncert.nic.in/textbook/pdf/kehs1dd.zip",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "human-origins"
+   }
+  },
+  {
+   "id": "in-early-tool-making",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "Earliest Stone Tool Making",
+    "local": "Earliest Stone Tool Making"
+   },
+   "date": {
+    "start": -2600000,
+    "end": -2500000,
+    "precision": "era",
+    "display": "2.6–2.5 million years ago"
+   },
+   "location": [
+    "Ethiopia",
+    "Kenya (Olduvai Gorge)"
+   ],
+   "actors": [
+    "Australopithecus (likely earliest tool makers)",
+    "early hominids"
+   ],
+   "summary_as_taught": "The earliest evidence for the making and use of stone tools comes from sites in Ethiopia and Kenya, dated to about 2.6–2.5 million years ago. The chapter presents the tools as part of the human journey, emphasizing that tool making required a skilled use of hands and complex organisational skills beyond those of apes. It notes that we do not know whether men, women, or both made tools, and suggests that women may have been tool makers to obtain food for themselves and their children.",
+   "quote": {
+    "text": "The earliest evidence for the making and use of stone tools comes from sites in Ethiopia and Kenya (see Map 1).",
+    "locator": "p. 19"
+   },
+   "themes": [],
+   "emphasis": 4,
+   "framing_notes": "The textbook stresses the uniqueness of human tool-making abilities and the uncertainty about gender roles. It presents tool making as a key development in human evolution, but avoids claiming a single origin story. This theme was removed from the current (post-2022 'rationalisation') edition of the book; extracted from the archived pre-2022 edition as curricular-omission data.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI, pre-2022 edition) (pp. 17–28)",
+    "publisher": "NCERT",
+    "year": 2020,
+    "grade": "Class XI",
+    "url": "https://web.archive.org/web/20200615215721/http://ncert.nic.in/textbook/pdf/kehs1dd.zip",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "about": [
+    "ET"
+   ]
+  },
+  {
+   "id": "in-controlled-use-of-fire",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "Controlled Use of Fire and Hearths",
+    "local": "Controlled Use of Fire and Hearths"
+   },
+   "date": {
+    "start": -1400000,
+    "end": -125000,
+    "precision": "era",
+    "display": "1.4 million to 125,000 years ago"
+   },
+   "location": [
+    "Chesowanja (Kenya)",
+    "Swartkrans (South Africa)",
+    "Lazaret cave (southern France)",
+    "Terra Amata (southern France)"
+   ],
+   "actors": [
+    "early Homo (Homo erectus, archaic Homo sapiens)"
+   ],
+   "summary_as_taught": "Evidence of baked clay and burnt bone from Chesowanja (Kenya) and Swartkrans (South Africa) dated between 1.4 and 1 million years ago may suggest the controlled use of fire, but it could also result from natural bushfires. Clear evidence of deliberate hearths appears much later, around 125,000 years ago at sites such as Lazaret cave in southern France, where a shelter with two hearths was built. The textbook emphasizes the advantages of fire: warmth, light, cooking, hardening wood, and scaring away dangerous animals.",
+   "quote": {
+    "text": "Hearths, on the other hand, are indications of the controlled use of fire. This had several advantages – fire provided warmth and light inside caves, and could be used for cooking.",
+    "locator": "p. 19"
+   },
+   "themes": [],
+   "emphasis": 4,
+   "framing_notes": "The textbook is cautious about the earliest evidence, distinguishing between possible natural fires and deliberate hearths. It highlights the transformative impact of fire on human life, but acknowledges uncertainty about when it was first controlled. This theme was removed from the current (post-2022 'rationalisation') edition of the book; extracted from the archived pre-2022 edition as curricular-omission data.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI, pre-2022 edition) (pp. 17–28)",
+    "publisher": "NCERT",
+    "year": 2020,
+    "grade": "Class XI",
+    "url": "https://web.archive.org/web/20200615215721/http://ncert.nic.in/textbook/pdf/kehs1dd.zip",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "in-language-and-cave-art",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "Development of Language and Cave Art",
+    "local": "Development of Language and Cave Art"
+   },
+   "date": {
+    "start": -40000,
+    "end": -35000,
+    "precision": "era",
+    "display": "40,000–35,000 years ago"
+   },
+   "location": [
+    "Caves of Lascaux and Chauvet (France)",
+    "Altamira (Spain)"
+   ],
+   "actors": [
+    "Homo sapiens (modern humans)"
+   ],
+   "summary_as_taught": "The textbook suggests that spoken language developed around the same time as art, roughly 40,000–35,000 years ago, and that both are media for communication. Hundreds of paintings of animals — bison, horses, deer, mammoths, and more — have been discovered in caves across France and Spain. The paintings raise many questions: why some animals and not others, why men are depicted individually but women only in groups, and why paintings appear where sound carries well. Explanations include ritual and magic for successful hunting, or caves as meeting places for sharing hunting knowledge.",
+   "quote": {
+    "text": "The development of spoken language has been seen as closely connected with art, since both are media for communication.",
+    "locator": "p. 21"
+   },
+   "themes": [
+    "art-soul",
+    "knowledge-quest"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The textbook connects language and art as parallel human achievements. It presents cave paintings as a mystery, with more questions than answers, encouraging critical thinking about interpretation. This theme was removed from the current (post-2022 'rationalisation') edition of the book; extracted from the archived pre-2022 edition as curricular-omission data.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI, pre-2022 edition) (pp. 17–28)",
+    "publisher": "NCERT",
+    "year": 2020,
+    "grade": "Class XI",
+    "url": "https://web.archive.org/web/20200615215721/http://ncert.nic.in/textbook/pdf/kehs1dd.zip",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "paleolithic-cave-art"
+   }
+  },
+  {
+   "id": "in-altamira-discovery",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "Discovery of Altamira Cave Paintings (1879)",
+    "local": "Discovery of Altamira Cave Paintings (1879)"
+   },
+   "date": {
+    "start": 1879,
+    "precision": "month",
+    "display": "November 1879"
+   },
+   "location": [
+    "Altamira cave, northern Spain"
+   ],
+   "actors": [
+    "Maria (the discoverer's daughter)",
+    "Marcelino Sanz de Sautuola (father, amateur archaeologist)",
+    "European archaeologists (skeptical community)"
+   ],
+   "summary_as_taught": "In November 1879, Marcelino Sanz de Sautuola's young daughter Maria noticed paintings on the ceiling of Altamira cave while her father was digging the floor. She exclaimed 'Look, Papa, oxen!' and her father realized the paintings were ancient, made with a paste rather than ordinary paint. He published a booklet the following year, but for almost two decades European archaeologists dismissed the findings because they seemed too good to be ancient.",
+   "quote": {
+    "text": "'Look, Papa, oxen!'",
+    "locator": "p. 22"
+   },
+   "themes": [
+    "knowledge-quest",
+    "critical-eye"
+   ],
+   "emphasis": 5,
+   "framing_notes": "This event is a human-interest story highlighting the role of a child in a major archaeological discovery. The textbook emphasizes the initial rejection by experts — echoing the chapter's earlier Neanderthal story — teaching that scientific consensus can be slow to accept new evidence. This theme was removed from the current (post-2022 'rationalisation') edition of the book; extracted from the archived pre-2022 edition as curricular-omission data.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI, pre-2022 edition) (pp. 17–28)",
+    "publisher": "NCERT",
+    "year": 2020,
+    "grade": "Class XI",
+    "url": "https://web.archive.org/web/20200615215721/http://ncert.nic.in/textbook/pdf/kehs1dd.zip",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "paleolithic-cave-art"
+   }
+  },
+  {
+   "id": "in-kung-san-first-contact-1870",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "A Pastoralist's 1870 Account of First Contact with the !Kung San",
+    "local": "A Pastoralist's 1870 Account of First Contact with the !Kung San"
+   },
+   "date": {
+    "start": 1870,
+    "precision": "year",
+    "display": "1870 (recorded pastoralist account)"
+   },
+   "location": [
+    "Kalahari desert"
+   ],
+   "actors": [
+    "an unnamed member of a neighbouring African pastoral group",
+    "the !Kung San"
+   ],
+   "summary_as_taught": "The chapter presents a neighbouring pastoralist's own account of first encountering the !Kung San, a hunter-gatherer society of the Kalahari desert, around 1870: strange footprints in the sand, villages that emptied at the sight of strangers, people who fled and hid out of fear. Reading that fear as weakness, the pastoralists moved to rule the San without any killing or fighting. The chapter uses this ethnographic source to raise its recurring question — whether such present-day or recent encounters can illuminate the deeper, undocumented past relations between hunter-gatherers and neighbouring peoples.",
+   "quote": {
+    "text": "We said: 'Oh, this is good; these people are afraid of us, they are weak and we can easily rule over them.' So we just ruled them.",
+    "locator": "p. 23"
+   },
+   "themes": [],
+   "emphasis": 3,
+   "framing_notes": "The chapter presents this primary ethnographic account matter-of-factly, without editorial comment on the domination it describes, as evidence for its methodological question of whether present-day hunter-gatherer encounters can be used to interpret the archaeological past. This theme was removed from the current (post-2022 'rationalisation') edition of the book; extracted from the archived pre-2022 edition as curricular-omission data.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI, pre-2022 edition) (pp. 17–28)",
+    "publisher": "NCERT",
+    "year": 2020,
+    "grade": "Class XI",
+    "url": "https://web.archive.org/web/20200615215721/http://ncert.nic.in/textbook/pdf/kehs1dd.zip",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "in-shift-to-farming",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "Shift from Foraging to Farming",
+    "local": "Shift from Foraging to Farming"
+   },
+   "date": {
+    "start": -8000,
+    "end": -2500,
+    "precision": "era",
+    "display": "c. 10,000–4,500 years ago"
+   },
+   "location": [
+    "Fertile Crescent (Mediterranean coast to Zagros mountains, Iran)"
+   ],
+   "actors": [
+    "early human communities in Southwest Asia"
+   ],
+   "summary_as_taught": "Between 10,000 and 4,500 years ago, people in different parts of the world learned to domesticate plants and animals, leading to farming and pastoralism. This shift was a major turning point in human history, triggered by the end of the last ice age, warmer and wetter conditions, and the growth of wild grasses and animal populations. In the Fertile Crescent, permanent villages with mud-brick houses, pottery, and new stone tools appeared. The textbook presents this transformation as the foundation for later urban civilizations.",
+   "quote": {
+    "text": "For several million years, humans lived by hunting wild animals and gathering wild plants. Then, between 10,000 and 4,500 years ago, people in different parts of the world learnt to domesticate certain plants and animals.",
+    "locator": "p. 25"
+   },
+   "themes": [
+    "builders"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The textbook frames the agricultural revolution as a turning point driven by environmental change and human innovation. It notes that the shift was gradual and likely involved a combination of factors, including population pressure and knowledge of wild species. This theme was removed from the current (post-2022 'rationalisation') edition of the book; extracted from the archived pre-2022 edition as curricular-omission data.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI, pre-2022 edition) (pp. 17–28)",
+    "publisher": "NCERT",
+    "year": 2020,
+    "grade": "Class XI",
+    "url": "https://web.archive.org/web/20200615215721/http://ncert.nic.in/textbook/pdf/kehs1dd.zip",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "neolithic-revolution"
+   },
+   "about": [
+    "IR"
+   ]
+  },
+  {
+   "id": "in-hijra-622",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "The Hijra: Muhammad's migration to Medina and the beginning of the Islamic calendar",
+    "local": "The Hijra: Muhammad's migration to Medina and the beginning of the Islamic calendar"
+   },
+   "date": {
+    "start": 622,
+    "precision": "year",
+    "display": "622 CE (1 AH)"
+   },
+   "location": [
+    "Mecca",
+    "Medina",
+    "Arabian Peninsula"
+   ],
+   "actors": [
+    "Prophet Muhammad",
+    "his followers",
+    "the people of Medina"
+   ],
+   "summary_as_taught": "Muhammad's journey from Mecca to Medina in 622 CE was a turning point in the history of Islam. In Medina, he created a political order that gave his followers protection and resolved the city's ongoing civil strife. The umma was converted into a wider community including polytheists and Jews, and the year of his arrival marked the beginning of the Muslim calendar.",
+   "quote": {
+    "text": "Muhammad's journey from Mecca (hijra) was a turning point in the history of Islam, with the year of his arrival in Medina marking the beginning of the Muslim calendar.",
+    "locator": "p. 79"
+   },
+   "themes": [
+    "state-building"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter presents the Hijra as the foundational event of the Islamic state, emphasizing political community-building over purely religious narrative. The establishment of the calendar is highlighted as a lasting legacy. This theme was removed from the current (post-2022 'rationalisation') edition of the book; extracted from the archived pre-2022 edition as curricular-omission data.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI, pre-2022 edition) (pp. 77–90)",
+    "publisher": "NCERT",
+    "year": 2020,
+    "grade": "Class XI",
+    "url": "https://web.archive.org/web/20200615215721/http://ncert.nic.in/textbook/pdf/kehs1dd.zip",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "rise-of-islam"
+   }
+  },
+  {
+   "id": "in-caliphate-expansion",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "The Caliphate and the Expansion of the Arab-Islamic State",
+    "local": "The Caliphate and the Expansion of the Arab-Islamic State"
+   },
+   "date": {
+    "start": 632,
+    "end": 661,
+    "precision": "era",
+    "display": "632–661 CE (Rashidun Caliphate)"
+   },
+   "location": [
+    "Medina",
+    "Syria",
+    "Iraq",
+    "Iran",
+    "Egypt",
+    "Central Asia"
+   ],
+   "actors": [
+    "Caliph Abu Bakr",
+    "Caliph Umar",
+    "Caliph Uthman",
+    "Byzantine Empire",
+    "Sasanian Empire"
+   ],
+   "summary_as_taught": "After Muhammad's death, the institution of the caliphate was created, with the leader of the community becoming the Prophet's deputy. The first four caliphs suppressed revolts and launched campaigns of expansion; within a decade the Arab-Islamic state controlled the vast territory between the Nile and the Oxus, bringing Syria, Iraq, Iran and Egypt under Muslim rule. Booty and taxes funded the new administration, while non-Muslims kept their property and religious practice as protected subjects (dhimmis) on payment of taxes.",
+   "quote": {
+    "text": "Jews and Christians were declared protected subjects of the state (dhimmis) and given a large measure of autonomy in the conduct of their communal affairs.",
+    "locator": "p. 82"
+   },
+   "themes": [
+    "state-building"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter stresses both the speed of expansion and the state's fiscal reliance on booty and taxes. The dhimmi system is presented as a feature of tolerance built into the new state's administration. This theme was removed from the current (post-2022 'rationalisation') edition of the book; extracted from the archived pre-2022 edition as curricular-omission data.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI, pre-2022 edition) (pp. 77–90)",
+    "publisher": "NCERT",
+    "year": 2020,
+    "grade": "Class XI",
+    "url": "https://web.archive.org/web/20200615215721/http://ncert.nic.in/textbook/pdf/kehs1dd.zip",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "rise-of-islam"
+   },
+   "about": [
+    "EG",
+    "GR",
+    "IR"
+   ]
+  },
+  {
+   "id": "in-first-fitna-656-661",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "The First Fitna: Civil War After Uthman's Assassination and the Founding of the Umayyad Dynasty",
+    "local": "The First Fitna: Civil War After Uthman's Assassination and the Founding of the Umayyad Dynasty"
+   },
+   "date": {
+    "start": 656,
+    "end": 661,
+    "precision": "era",
+    "display": "656–661 CE"
+   },
+   "location": [
+    "Medina",
+    "Kufa",
+    "Siffin (northern Mesopotamia)"
+   ],
+   "actors": [
+    "Caliph Uthman",
+    "Caliph Ali",
+    "Aisha (Muhammad's wife)",
+    "Muawiya",
+    "Kharjis"
+   ],
+   "summary_as_taught": "Opposition from Iraq, Egypt and Medina led to the assassination of the third caliph, Uthman, in 656; Ali became the fourth caliph but faced two wars from those representing the Meccan aristocracy — defeating Aisha's army at the Battle of the Camel (657), then fighting Muawiya to a truce at Siffin that split his own followers, some of whom (the Kharjis) abandoned him. Ali was assassinated by a Kharji in a mosque at Kufa; his followers then transferred allegiance to his son Hussain, while Muawiya made himself caliph in 661, founding the Umayyad dynasty.",
+   "quote": {
+    "text": "Soon after, Ali was assassinated by a Kharji in a mosque at Kufa. After his death, his followers paid allegiance to his son, Hussain, and his descendants.",
+    "locator": "p. 83"
+   },
+   "themes": [
+    "inner-war"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter narrates the Rashidun succession crisis analytically — Uthman's assassination, Ali's wars against Aisha's and Muawiya's factions, and the Kharijite schism — as the origin of lasting divisions in the umma, without naming the later Sunni-Shia theological split or dwelling on Hussain's own fate (Karbala lies beyond this chapter's scope). This theme was removed from the current (post-2022 'rationalisation') edition of the book; extracted from the archived pre-2022 edition as curricular-omission data.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI, pre-2022 edition) (pp. 77–90)",
+    "publisher": "NCERT",
+    "year": 2020,
+    "grade": "Class XI",
+    "url": "https://web.archive.org/web/20200615215721/http://ncert.nic.in/textbook/pdf/kehs1dd.zip",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "first-fitna-656"
+   }
+  },
+  {
+   "id": "in-abd-al-malik-reforms",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "Abd al-Malik's Reforms: Arabic administration, Islamic coinage, and the Dome of the Rock",
+    "local": "Abd al-Malik's Reforms: Arabic administration, Islamic coinage, and the Dome of the Rock"
+   },
+   "date": {
+    "start": 685,
+    "end": 705,
+    "precision": "era",
+    "display": "685–705 CE"
+   },
+   "location": [
+    "Damascus",
+    "Jerusalem"
+   ],
+   "actors": [
+    "Caliph Abd al-Malik"
+   ],
+   "summary_as_taught": "The Umayyad caliph Abd al-Malik strengthened Arab-Islamic identity by adopting Arabic as the language of administration, introducing an epigraphic coinage that replaced Byzantine and Iranian symbols, and building the Dome of the Rock in Jerusalem — the earliest major work of Islamic architecture. These measures centralized the state and created lasting symbols of Muslim presence.",
+   "quote": {
+    "text": "The Dome of the Rock, built over a rocky mound by Abd al-Malik, is the earliest major work of Islamic architecture.",
+    "locator": "p. 84"
+   },
+   "themes": [
+    "builders",
+    "reform"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter emphasizes cultural and administrative innovations as tools of state consolidation. The Dome of the Rock is presented both as a religious monument and a political statement of Muslim presence in Jerusalem. This theme was removed from the current (post-2022 'rationalisation') edition of the book; extracted from the archived pre-2022 edition as curricular-omission data.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI, pre-2022 edition) (pp. 77–90)",
+    "publisher": "NCERT",
+    "year": 2020,
+    "grade": "Class XI",
+    "url": "https://web.archive.org/web/20200615215721/http://ncert.nic.in/textbook/pdf/kehs1dd.zip",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "abd-al-malik-reforms"
+   }
+  },
+  {
+   "id": "in-abbasid-revolution",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "The Abbasid Revolution and the Shift of Power to Baghdad",
+    "local": "The Abbasid Revolution and the Shift of Power to Baghdad"
+   },
+   "date": {
+    "start": 750,
+    "precision": "year",
+    "display": "750 CE"
+   },
+   "location": [
+    "Khurasan",
+    "Zab River",
+    "Baghdad"
+   ],
+   "actors": [
+    "Abu Muslim",
+    "Marwan (the last Umayyad caliph)",
+    "Abbasid family",
+    "Iranian mawali"
+   ],
+   "summary_as_taught": "A well-organized movement (dawa) in Khurasan brought down the Umayyad dynasty in 750. The Abbasids, descendants of the Prophet's uncle, promised a restoration of original Islam and gained support from Arabs and Iranians disillusioned with Umayyad rule. Under the Abbasids, the capital moved to Baghdad, Iranian culture gained prominence, and the army and bureaucracy were reorganized on non-tribal lines.",
+   "quote": {
+    "text": "The revolution led not only to a change of dynasty but changes in the political structure and culture of Islam.",
+    "locator": "p. 84"
+   },
+   "themes": [
+    "state-building"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The revolution is presented as a transformative event that ended Arab exclusivity and integrated Iranian elements. The textbook notes the irony that the Abbasids, who came to power opposing monarchy, soon reestablished it. This theme was removed from the current (post-2022 'rationalisation') edition of the book; extracted from the archived pre-2022 edition as curricular-omission data.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI, pre-2022 edition) (pp. 77–90)",
+    "publisher": "NCERT",
+    "year": 2020,
+    "grade": "Class XI",
+    "url": "https://web.archive.org/web/20200615215721/http://ncert.nic.in/textbook/pdf/kehs1dd.zip",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "abbasid-revolution"
+   },
+   "about": [
+    "IR"
+   ]
+  },
+  {
+   "id": "in-fatimid-cairo",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "Fatimid Conquest of Egypt and the Founding of Cairo",
+    "local": "Fatimid Conquest of Egypt and the Founding of Cairo"
+   },
+   "date": {
+    "start": 969,
+    "precision": "year",
+    "display": "969 CE"
+   },
+   "location": [
+    "North Africa",
+    "Fustat",
+    "Cairo (Qahira)"
+   ],
+   "actors": [
+    "Fatimid dynasty (Ismaili Shia)"
+   ],
+   "summary_as_taught": "The Fatimids, a Shiite dynasty claiming descent from the Prophet's daughter Fatima, conquered Egypt in 969 and established a rival caliphate. They replaced the old capital Fustat with a new city, Qahira (Cairo), founded on the day of the rise of the planet Mars. This marked the political fragmentation of the Islamic world into competing centers, kept together less by any single political order than by shared economic and cultural patterns.",
+   "quote": {
+    "text": "The old capital of Egypt, Fustat, was replaced by a new city, Qahira (Cairo), founded on the day of the rise of the planet Mars (Mirrikh, also called al-Qahir).",
+    "locator": "p. 86"
+   },
+   "themes": [
+    "state-building"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The chapter uses the Fatimid example to illustrate the disintegration of the Abbasid caliphate and the rise of regional powers. The founding of Cairo is presented as a dynastic and astrological event with lasting significance. This theme was removed from the current (post-2022 'rationalisation') edition of the book; extracted from the archived pre-2022 edition as curricular-omission data.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI, pre-2022 edition) (pp. 77–90)",
+    "publisher": "NCERT",
+    "year": 2020,
+    "grade": "Class XI",
+    "url": "https://web.archive.org/web/20200615215721/http://ncert.nic.in/textbook/pdf/kehs1dd.zip",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "fatimid-caliphate"
+   },
+   "about": [
+    "EG"
+   ]
+  },
+  {
+   "id": "in-seljuk-sultan-title-1055",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "Turkish Sultanates Rise: the Caliph Grants Tughril Beg the Title of Sultan (1055)",
+    "local": "Turkish Sultanates Rise: the Caliph Grants Tughril Beg the Title of Sultan (1055)"
+   },
+   "date": {
+    "start": 1055,
+    "precision": "year",
+    "display": "1055 CE"
+   },
+   "location": [
+    "Baghdad",
+    "Khurasan",
+    "Nishapur"
+   ],
+   "actors": [
+    "Tughril Beg",
+    "Chaghri Beg",
+    "Caliph al-Qaim",
+    "Mahmud of Ghazni"
+   ],
+   "summary_as_taught": "By the mid-eleventh century, Turkish nomads from the Central Asian steppes had risen from slave-soldiers to sultans. Mahmud of Ghazni built a military dynasty stretching into Khurasan and Afghanistan (one of his generals was an Indian named Tilak), while the Saljuq brothers Tughril and Chaghri Beg conquered Khurasan and restored Baghdad to Sunni rule in 1055. The caliph al-Qaim rewarded Tughril Beg with the newly separate title of Sultan, splitting religious from political authority; under his nephew Alp Arsalan the Saljuq empire expanded into Anatolia (modern Turkey).",
+   "quote": {
+    "text": "The caliph, al-Qaim, conferred on Tughril Beg the title of Sultan in a move that marked the separation of religious and political authority.",
+    "locator": "p. 87"
+   },
+   "themes": [
+    "state-building"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter frames the Turkish sultanates as a natural third stage of central Islamic civilisation (after Arab and Iranian ascendancy), stressing military skill and loyalty over ethnicity; it notes an Indian general (Tilak) served under Mahmud of Ghazni, but stops short of narrating Mahmud's raids into India itself here — a notable omission given India's own history chapters cover them, and given other lanes (e.g. Iran's own textbook) narrate Mahmud far more darkly. This theme was removed from the current (post-2022 'rationalisation') edition of the book; extracted from the archived pre-2022 edition as curricular-omission data.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI, pre-2022 edition) (pp. 77–90)",
+    "publisher": "NCERT",
+    "year": 2020,
+    "grade": "Class XI",
+    "url": "https://web.archive.org/web/20200615215721/http://ncert.nic.in/textbook/pdf/kehs1dd.zip",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "seljuk-rise"
+   },
+   "about": [
+    "TR"
+   ]
+  },
+  {
+   "id": "in-salah-al-din-crusades",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "Salah al-Din's Recapture of Jerusalem and a Muslim Memoirist's Frankish Neighbours",
+    "local": "Salah al-Din's Recapture of Jerusalem and a Muslim Memoirist's Frankish Neighbours"
+   },
+   "date": {
+    "start": 1187,
+    "precision": "year",
+    "display": "1187 CE"
+   },
+   "location": [
+    "Jerusalem",
+    "Syria",
+    "Egypt",
+    "Antioch"
+   ],
+   "actors": [
+    "Salah al-Din (Saladin)",
+    "Usama ibn Munqidh (twelfth-century Syrian Muslim memoirist)"
+   ],
+   "summary_as_taught": "Salah al-Din created an Egypto-Syrian empire, called for jihad against the Crusaders, and recaptured Jerusalem in 1187 nearly a century after the First Crusade's bloodshed — his treatment of the city's Christians was recorded as humane, in contrast to the earlier Frankish slaughter of Muslims and Jews. The chapter also preserves a Syrian Muslim's own memoir of everyday relations with settled Franks: Usama ibn Munqidh recalls being saved from a hostile Frankish crowd by a knight who was his friend's friend, ending simply, 'So the effect of that meal that I had was to save me from death.'",
+   "quote": {
+    "text": "So the effect of that meal that I had was to save me from death.",
+    "locator": "p. 90"
+   },
+   "themes": [
+    "tolerance"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter gives a balanced account, noting the brutality of the First Crusade alongside Salah al-Din's clemency, then humanizes the whole era through Usama ibn Munqidh's memoir — a personal anecdote of danger and unlikely rescue that complicates the 'clash of civilisations' framing with everyday coexistence. This theme was removed from the current (post-2022 'rationalisation') edition of the book; extracted from the archived pre-2022 edition as curricular-omission data.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI, pre-2022 edition) (pp. 77–90)",
+    "publisher": "NCERT",
+    "year": 2020,
+    "grade": "Class XI",
+    "url": "https://web.archive.org/web/20200615215721/http://ncert.nic.in/textbook/pdf/kehs1dd.zip",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "crusades"
+   },
+   "about": [
+    "EG"
+   ]
+  },
+  {
+   "id": "in-agrarian-taxation-iqta",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "Land, Taxes, and the Birth of the Iqta System in the Islamic Economy",
+    "local": "Land, Taxes, and the Birth of the Iqta System in the Islamic Economy"
+   },
+   "date": {
+    "start": 900,
+    "end": 999,
+    "precision": "century",
+    "display": "10th century CE onward"
+   },
+   "location": [
+    "Iraq",
+    "Iran",
+    "Nile valley (Egypt)"
+   ],
+   "actors": [
+    "the caliphate's officials",
+    "Muslim and non-Muslim peasants"
+   ],
+   "summary_as_taught": "Conquered land mostly stayed with its existing owners, taxed at kharaj (up to half the produce) while Muslim-held land paid the lighter ushr (a tenth) — an incentive so effective that mass conversion to Islam began eroding state revenue, forcing the caliphs to standardize taxation. The state also invested in irrigation, dams, and new crops (cotton, oranges, bananas, even brinjal) that were exported as far as Europe. From the tenth century, officials began to be paid by assignment of agricultural revenue from a territory — the iqta — reorganizing how the empire funded itself.",
+   "quote": {
+    "text": "From the tenth century onwards, the state authorised its officials to claim their salaries from agricultural revenues from territories, called iqtas (revenue assignments).",
+    "locator": "p. 91"
+   },
+   "themes": [
+    "state-building"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The chapter treats fiscal and agrarian administration matter-of-factly, using the conversion-driven tax shortfall as an illustration of how religious and economic incentives interacted, without moralising, and frames the iqta as an administrative innovation. This theme was removed from the current (post-2022 'rationalisation') edition of the book; extracted from the archived pre-2022 edition as curricular-omission data.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI, pre-2022 edition) (pp. 91–103)",
+    "publisher": "NCERT",
+    "year": 2020,
+    "grade": "Class XI",
+    "url": "https://web.archive.org/web/20200615215721/http://ncert.nic.in/textbook/pdf/kehs1dd.zip",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "about": [
+    "EG",
+    "IR"
+   ]
+  },
+  {
+   "id": "in-islamic-urban-civilization",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "The rise of Islamic urban civilization: Baghdad and the network of cities",
+    "local": "The rise of Islamic urban civilization: Baghdad and the network of cities"
+   },
+   "date": {
+    "start": 750,
+    "end": 1000,
+    "precision": "era",
+    "display": "8th–10th centuries"
+   },
+   "location": [
+    "Baghdad",
+    "Kufa",
+    "Basra",
+    "Fustat",
+    "Cairo",
+    "Damascus",
+    "Isfahan",
+    "Samarqand"
+   ],
+   "actors": [
+    "Abbasid caliphs",
+    "Arab soldiers (jund)",
+    "administrators (ayan)",
+    "merchants (tujjar)"
+   ],
+   "summary_as_taught": "The chapter describes the phenomenal growth of cities in the Islamic world, with Baghdad reaching a population of around one million within half a century of its founding as the Abbasid capital. A vast urban network linked towns, supported by agricultural expansion and long-distance trade. The city's heart featured a congregational mosque and a central marketplace, while outer quarters housed ordinary citizens, soldiers, and the poor, each with its own mosque, bath, and market. This urban order reflected political unification and economic dynamism.",
+   "quote": {
+    "text": "At the heart of the city were two building complexes radiating cultural and economic power: the congregational mosque (masjid al-jami), big enough to be seen from a distance, and the central marketplace (suq), with shops in a row, merchants' lodgings (fanduq) and the office of the money-changer.",
+    "locator": "p. 92"
+   },
+   "themes": [
+    "golden-age",
+    "builders"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Stresses the planned layout and cosmopolitan nature of Islamic cities, linking urban growth to political stability and agricultural prosperity. The presentation is positive, highlighting advanced infrastructure and social organization. This theme was removed from the current (post-2022 'rationalisation') edition of the book; extracted from the archived pre-2022 edition as curricular-omission data.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI, pre-2022 edition) (pp. 91–103)",
+    "publisher": "NCERT",
+    "year": 2020,
+    "grade": "Class XI",
+    "url": "https://web.archive.org/web/20200615215721/http://ncert.nic.in/textbook/pdf/kehs1dd.zip",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "about": [
+    "EG",
+    "IR"
+   ]
+  },
+  {
+   "id": "in-paper-geniza",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "Paper from China and the Geniza discovery: writing and record-keeping in medieval Islam",
+    "local": "Paper from China and the Geniza discovery: writing and record-keeping in medieval Islam"
+   },
+   "date": {
+    "start": 751,
+    "end": 1896,
+    "precision": "era",
+    "display": "751 (paper) to 1896 (Geniza discovery)"
+   },
+   "location": [
+    "Samarqand",
+    "Baghdad",
+    "Fustat (Cairo)"
+   ],
+   "actors": [
+    "Muslim governor of Samarqand",
+    "Chinese prisoners",
+    "Abd al-Latif",
+    "Goitein",
+    "Amitav Ghosh"
+   ],
+   "summary_as_taught": "The chapter relates how paper-making came to the Islamic world when the Muslim governor of Samarqand captured Chinese prisoners skilled in paper manufacture in 751. Paper soon replaced papyrus and spurred the writing of commercial and personal documents. In 1896, a huge collection of medieval Jewish documents, the Geniza, was discovered in a sealed room of the Ben Ezra synagogue in Fustat, containing over a quarter of a million manuscripts from the 8th to 13th centuries. These include personal letters, contracts, and laundry lists, providing rich insights into medieval Mediterranean life.",
+   "quote": {
+    "text": "In 751, the Muslim governor of Samarqand took 20,000 Chinese invaders as prisoners, some of whom were good at making paper.",
+    "locator": "p. 93"
+   },
+   "themes": [
+    "knowledge-quest",
+    "exploration"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Emphasizes the transfer of technology from China and the value of written records for history. The Geniza is presented as a unique source that reveals advanced business techniques and everyday life, highlighting the cosmopolitan and literate character of Islamic civilization. This theme was removed from the current (post-2022 'rationalisation') edition of the book; extracted from the archived pre-2022 edition as curricular-omission data.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI, pre-2022 edition) (pp. 91–103)",
+    "publisher": "NCERT",
+    "year": 2020,
+    "grade": "Class XI",
+    "url": "https://web.archive.org/web/20200615215721/http://ncert.nic.in/textbook/pdf/kehs1dd.zip",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "about": [
+    "CN",
+    "EG"
+   ]
+  },
+  {
+   "id": "in-sharia-formation",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "The formulation of Islamic law: sharia and the four schools of jurisprudence",
+    "local": "The formulation of Islamic law: sharia and the four schools of jurisprudence"
+   },
+   "date": {
+    "start": 750,
+    "end": 900,
+    "precision": "era",
+    "display": "8th–9th centuries"
+   },
+   "location": [
+    "Baghdad",
+    "Medina",
+    "various urban centers"
+   ],
+   "actors": [
+    "ulama (religious scholars)"
+   ],
+   "summary_as_taught": "The chapter explains how Islamic law (sharia) was developed by religious scholars who derived guidance from the Quran and the Prophet's model behavior (sunna). They also used reasoning (qiyas) to address new situations arising from urbanization. Disagreements on interpretation led to four main schools of law (mazhab): Maliki, Hanafi, Shafii, and Hanbali, each named after a leading jurist. The sharia provided rules for rituals and social affairs, though customary law remained strong in the countryside.",
+   "quote": {
+    "text": "In framing Islamic law, jurists also made use of reasoning (qiyas) since not everything was apparent in the Quran or hadith and life had become increasingly complex with urbanisation.",
+    "locator": "p. 95"
+   },
+   "themes": [
+    "duty-rules",
+    "rule-of-law"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The section presents law as a dynamic system adapting to society. It notes the role of reason and the coexistence of sharia with customary laws, suggesting a realistic view of legal pluralism. The four schools are named without deep evaluation, but the Hanbali school is noted as 'the most conservative'. This theme was removed from the current (post-2022 'rationalisation') edition of the book; extracted from the archived pre-2022 edition as curricular-omission data.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI, pre-2022 edition) (pp. 91–103)",
+    "publisher": "NCERT",
+    "year": 2020,
+    "grade": "Class XI",
+    "url": "https://web.archive.org/web/20200615215721/http://ncert.nic.in/textbook/pdf/kehs1dd.zip",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "in-sufi-mysticism",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "Sufism: asceticism, love for God, and the path of mysticism",
+    "local": "Sufism: asceticism, love for God, and the path of mysticism"
+   },
+   "date": {
+    "start": 750,
+    "end": 900,
+    "precision": "era",
+    "display": "8th–9th centuries"
+   },
+   "location": [
+    "Basra",
+    "Baghdad",
+    "Egypt"
+   ],
+   "actors": [
+    "Rabia of Basra",
+    "Bayazid Bistami",
+    "Dhulnun Misri"
+   ],
+   "summary_as_taught": "The chapter describes Sufism as a movement among religious-minded Muslims who sought a deeper, personal knowledge of God through asceticism and mysticism. Figures like Rabia of Basra preached intense love for God (ishq), Bayazid Bistami taught the submersion of the self (fana), and Dhulnun Misri declared he learned true Islam from an old woman and a water carrier. Sufis used music (sama) to induce ecstasy, and their open attitude challenged orthodox Islam.",
+   "quote": {
+    "text": "Dhulnun Misri (d. 861), whose grave can still be seen near the Pyramids in Egypt, declared before the Abbasid caliph, al-Mutawakkil, that he 'learnt true Islam from an old woman, and true chivalry from a water carrier'.",
+    "locator": "p. 97"
+   },
+   "themes": [
+    "looking-inward",
+    "word-power"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Presents Sufism as an alternative, more personal and inclusive form of Islamic spirituality that attracted followers across social boundaries. The quote about learning from an old woman and a water carrier is used to highlight the humility and anti-institutional spirit of early Sufis. The chapter notes that Sufism 'posed a challenge to orthodox Islam'. This theme was removed from the current (post-2022 'rationalisation') edition of the book; extracted from the archived pre-2022 edition as curricular-omission data.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI, pre-2022 edition) (pp. 91–103)",
+    "publisher": "NCERT",
+    "year": 2020,
+    "grade": "Class XI",
+    "url": "https://web.archive.org/web/20200615215721/http://ncert.nic.in/textbook/pdf/kehs1dd.zip",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "about": [
+    "EG"
+   ]
+  },
+  {
+   "id": "in-translation-movement",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "The translation movement: Greek science and philosophy in the Islamic world",
+    "local": "The translation movement: Greek science and philosophy in the Islamic world"
+   },
+   "date": {
+    "start": 750,
+    "end": 850,
+    "precision": "era",
+    "display": "8th–9th centuries (Bayt al-Hikma under al-Mamun)"
+   },
+   "location": [
+    "Baghdad (Bayt al-Hikma)"
+   ],
+   "actors": [
+    "Caliph al-Mamun",
+    "Christian scholars (translators)"
+   ],
+   "summary_as_taught": "The Umayyad and Abbasid caliphs commissioned the translation of Greek, Syriac, and Indian works into Arabic by Christian scholars. Under al-Mamun, the Bayt al-Hikma (House of Wisdom) in Baghdad became an organized center for translation, bringing the works of Aristotle, Euclid's Elements, and Ptolemy's Almagest to Arabic-reading scholars — work that later reached Europe and rekindled interest there in philosophy and science.",
+   "quote": {
+    "text": "The works of Aristotle, the Elements of Euclid and Ptolemy's Almagest were brought to the attention of Arabic-reading scholars.",
+    "locator": "p. 97"
+   },
+   "themes": [
+    "knowledge-quest",
+    "taught-the-world"
+   ],
+   "emphasis": 5,
+   "framing_notes": "Stresses the role of Islamic civilization as a conduit and preserver of classical knowledge. The chapter emphasizes that this translation movement 'kindled interest in philosophy and science' in Europe, presenting it as a key contribution to world civilization with a tone of pride in intellectual achievement. This theme was removed from the current (post-2022 'rationalisation') edition of the book; extracted from the archived pre-2022 edition as curricular-omission data.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI, pre-2022 edition) (pp. 91–103)",
+    "publisher": "NCERT",
+    "year": 2020,
+    "grade": "Class XI",
+    "url": "https://web.archive.org/web/20200615215721/http://ncert.nic.in/textbook/pdf/kehs1dd.zip",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "translation-movement"
+   },
+   "about": [
+    "GR"
+   ]
+  },
+  {
+   "id": "in-ibn-sina-canon-medicine",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "Ibn Sina's Canon of Medicine and Umar Khayyam's Deathbed Toothpick",
+    "local": "Ibn Sina's Canon of Medicine and Umar Khayyam's Deathbed Toothpick"
+   },
+   "date": {
+    "start": 980,
+    "end": 1037,
+    "precision": "era",
+    "display": "980–1037 CE (Ibn Sina's lifetime)"
+   },
+   "location": [
+    "central Islamic lands"
+   ],
+   "actors": [
+    "Ibn Sina (Avicenna)",
+    "Umar Khayyam"
+   ],
+   "summary_as_taught": "Ibn Sina (980–1037), a doctor and philosopher who doubted bodily resurrection on the Day of Judgement — a view theologians strongly opposed — wrote the million-word Canon of Medicine (al-Qanun fil Tibb), listing 760 drugs and drawing on his own hospital experiments; it became a standard European medical textbook under the Latin name Avicenna. The chapter closes the story with a small, human detail: the poet-astronomer Umar Khayyam was reportedly reading the Canon just before his own death, his gold toothpick left between its pages on the chapter on metaphysics.",
+   "quote": {
+    "text": "Just before his death, the scientist and poet Umar Khayyam was said to be reading the Canon. His gold toothpick was found between two pages of the chapter on metaphysics.",
+    "locator": "p. 98"
+   },
+   "themes": [
+    "knowledge-quest"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter treats Ibn Sina's medical daring (doubting bodily resurrection) as intellectually significant despite theological backlash, and closes on an intimate, almost literary detail — Umar Khayyam reading the Canon on his deathbed — that humanizes the era's scholarship. This theme was removed from the current (post-2022 'rationalisation') edition of the book; extracted from the archived pre-2022 edition as curricular-omission data.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI, pre-2022 edition) (pp. 91–103)",
+    "publisher": "NCERT",
+    "year": 2020,
+    "grade": "Class XI",
+    "url": "https://web.archive.org/web/20200615215721/http://ncert.nic.in/textbook/pdf/kehs1dd.zip",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "ibn-sina-canon"
+   }
+  },
+  {
+   "id": "in-shahnama-firdausi",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "Firdausi's Shahnama: Thirty Years to Write Persian's National Epic",
+    "local": "Firdausi's Shahnama: Thirty Years to Write Persian's National Epic"
+   },
+   "date": {
+    "start": 990,
+    "end": 1020,
+    "precision": "era",
+    "display": "c. 990–1020 CE (30 years to complete; Firdausi d. 1020)"
+   },
+   "location": [
+    "Ghazni"
+   ],
+   "actors": [
+    "Firdausi",
+    "Mahmud of Ghazni (patron)"
+   ],
+   "summary_as_taught": "At the turn of the eleventh century Ghazni became the great centre of Persian literary life, its ruler Mahmud of Ghazni gathering poets to compose anthologies and epic verse. The greatest of them, Firdausi, spent thirty years completing the Shahnama (Book of Kings) — 50,000 couplets retelling Iran's legends from Creation to the Arab conquest — which the chapter calls a masterpiece of Islamic literature; it adds that Ghaznavid patronage of Persian culture is why Persian later became the language of administration and culture in India.",
+   "quote": {
+    "text": "The most outstanding was Firdausi (d. 1020), who took 30 years to complete the Shahnama (Book of Kings), an epic of 50,000 couplets which has become a masterpiece of Islamic literature.",
+    "locator": "p. 99"
+   },
+   "themes": [
+    "word-power"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter frames Firdausi's epic as a pinnacle of Perso-Islamic culture under Ghaznavid patronage, and draws an explicit throughline to India ('Persian later became the language of administration and culture in India') — bridging this deleted world-history chapter back to the book's own national history. This theme was removed from the current (post-2022 'rationalisation') edition of the book; extracted from the archived pre-2022 edition as curricular-omission data.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI, pre-2022 edition) (pp. 91–103)",
+    "publisher": "NCERT",
+    "year": 2020,
+    "grade": "Class XI",
+    "url": "https://web.archive.org/web/20200615215721/http://ncert.nic.in/textbook/pdf/kehs1dd.zip",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "shahnama-firdausi"
+   },
+   "about": [
+    "IR"
+   ]
+  },
+  {
+   "id": "in-arawak-lucayos",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "The Arawak Lucayos and Columbus's First Contact (1492)",
+    "local": "अरावक लुकायोस और कोलंबस का पहला संपर्क"
+   },
+   "date": {
+    "start": 1492,
+    "precision": "year",
+    "display": "12 October 1492"
+   },
+   "location": [
+    "Guanahani, Bahamas (Caribbean)"
+   ],
+   "actors": [
+    "Christopher Columbus",
+    "Arawak Lucayos"
+   ],
+   "summary_as_taught": "The Arawak Lucayos were generous people who welcomed Columbus and shared their possessions freely. They were skilled boat-builders, living by hunting, fishing and agriculture. Within twenty-five years of contact, the Arawaks were nearly extinct due to Spanish brutality, forced labour and diseases like smallpox. The chapter uses their fate to illustrate the tragic consequences of European encounter.",
+   "quote": {
+    "text": "They are so ingenuous and free with all they have, that no one would believe it who has not seen of it, anything they possess, if it be asked of them, they never say no, on the contrary, they invite you to share it and show as much love as if their hearts went with it.",
+    "translation_en": "",
+    "locator": "p. 175"
+   },
+   "themes": [
+    "generosity",
+    "defeat-reckoning"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Emphasizes the contrast between Arawak generosity and Spanish greed. Highlights the rapid demographic collapse due to disease and violence. The chapter uses Columbus's own log to show the initial peaceful contact, then quickly moves to destruction. This theme was removed from the current (post-2022 'rationalisation') edition of the book; extracted from the archived pre-2022 edition as curricular-omission data.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI, pre-2022 edition) (pp. 168-184)",
+    "publisher": "NCERT",
+    "year": 2020,
+    "grade": "Class XI",
+    "url": "https://web.archive.org/web/20200615215721/http://ncert.nic.in/textbook/pdf/kehs1dd.zip",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "columbian-exchange"
+   },
+   "about": [
+    "MX"
+   ]
+  },
+  {
+   "id": "in-aztec-empire",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "The Aztec Empire: Tenochtitlan and Chinampas",
+    "local": "एज़्टेक साम्राज्य: तेनोच्तितलान और चिनम्पास"
+   },
+   "date": {
+    "start": 1325,
+    "precision": "year",
+    "display": "1325 (founding of Tenochtitlan)"
+   },
+   "location": [
+    "Tenochtitlan, Lake Mexico (Central America)"
+   ],
+   "actors": [
+    "Aztec people",
+    "Montezuma"
+   ],
+   "summary_as_taught": "The Aztecs built their capital Tenochtitlan on artificial islands (chinampas) in Lake Mexico, with canals and monumental architecture. The city was five times larger than Madrid with 100,000 inhabitants. Aztec society was hierarchical, with schools for all children, and the empire relied on tribute from conquered peoples. The chapter notes the empire's strain before Spanish arrival.",
+   "quote": {
+    "text": "These great towns and buildings rising from the water all made of stone, seemed like an enchanted vision from the tale of Amadis.",
+    "translation_en": "",
+    "locator": "p. 177"
+   },
+   "themes": [
+    "builders",
+    "golden-age"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter presents Aztec achievements in urban planning, agriculture, and education with admiration. It also mentions the empire's hierarchical structure and the discontent among subject peoples, setting up the later conquest. This theme was removed from the current (post-2022 'rationalisation') edition of the book; extracted from the archived pre-2022 edition as curricular-omission data.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI, pre-2022 edition) (pp. 168-184)",
+    "publisher": "NCERT",
+    "year": 2020,
+    "grade": "Class XI",
+    "url": "https://web.archive.org/web/20200615215721/http://ncert.nic.in/textbook/pdf/kehs1dd.zip",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "about": [
+    "CN",
+    "MX"
+   ]
+  },
+  {
+   "id": "in-cortes-conquest",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "Cortes and the Fall of Tenochtitlan (1519–1521)",
+    "local": "कोर्टेस और तेनोच्तितलान का पतन"
+   },
+   "date": {
+    "start": 1519,
+    "end": 1521,
+    "precision": "year",
+    "display": "1519–1521"
+   },
+   "location": [
+    "Tenochtitlan, Mexico"
+   ],
+   "actors": [
+    "Hernan Cortes",
+    "Montezuma",
+    "Dona Marina (Malinche)",
+    "Cuatemoc"
+   ],
+   "summary_as_taught": "Cortes conquered Mexico ruthlessly, exploiting alliances with discontent tribes like the Tlaxcalans. Montezuma welcomed Cortes, believing him a god, but was taken hostage. After a Spanish massacre during a festival, the Aztecs rebelled and drove the Spanish out during the Night of Tears. Smallpox devastated the Aztecs, and after a siege, Cuatemoc surrendered in 1521.",
+   "quote": {
+    "text": "It was as though Tenochtitlan had given shelter to a monster. The people of Tenochtitlan felt as if everyone had eaten stupefying mushrooms... as if they had seen something astonishing.",
+    "translation_en": "",
+    "locator": "p. 178"
+   },
+   "themes": [
+    "power-hunger",
+    "defeat-reckoning"
+   ],
+   "emphasis": 5,
+   "framing_notes": "This is the emotional peak of the chapter, highlighting Spanish treachery and Aztec terror. The chapter includes both Spanish and indigenous perspectives, emphasizing the role of Dona Marina as interpreter (and the negative term 'Malinche'). The conquest is presented as a tragic, brutal event. Divergence-watch: this is the same event Mexico's own textbooks teach as the conquest-of-mexico key (catastrophe and the birth of a mestizo nation, Cuauhtemoc the hero) — India's telling shares Mexico's sympathy for the Aztecs but lacks Mexico's national-founding frame. This theme was removed from the current (post-2022 'rationalisation') edition of the book; extracted from the archived pre-2022 edition as curricular-omission data.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI, pre-2022 edition) (pp. 168-184)",
+    "publisher": "NCERT",
+    "year": 2020,
+    "grade": "Class XI",
+    "url": "https://web.archive.org/web/20200615215721/http://ncert.nic.in/textbook/pdf/kehs1dd.zip",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "conquest-of-mexico"
+   },
+   "about": [
+    "MX"
+   ]
+  },
+  {
+   "id": "in-pizarro-inca",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "Pizarro, Atahualpa, and the Fall of the Inca Empire (1532)",
+    "local": "पिज़ारो, अटाहुल्पा और इंका साम्राज्य का पतन"
+   },
+   "date": {
+    "start": 1532,
+    "precision": "year",
+    "display": "1532 (capture of Atahualpa)"
+   },
+   "location": [
+    "Cajamarca, Peru"
+   ],
+   "actors": [
+    "Francisco Pizarro",
+    "Atahualpa"
+   ],
+   "summary_as_taught": "Pizarro captured the Inca king Atahualpa after a trap and demanded ransom. Atahualpa offered a roomful of gold, the most extravagant ransom in history, but Pizarro executed him anyway. The Spanish then looted and enslaved the Incas, causing uprisings. The chapter notes the Incas' magnificent architecture and roads, but emphasizes the greed and brutality of the conquerors.",
+   "quote": {
+    "text": "The king offered a roomful of gold as ransom for his release – the most extravagant ransom recorded in history – but Pizarro did not honour his promise.",
+    "translation_en": "",
+    "locator": "p. 180"
+   },
+   "themes": [
+    "power-hunger",
+    "foreign-exploitation"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter contrasts Inca civilization with Spanish greed. It highlights the Inca's advanced agriculture and architecture, but also the vulnerability of their centralized system. The treachery and exploitation are clearly condemned. This theme was removed from the current (post-2022 'rationalisation') edition of the book; extracted from the archived pre-2022 edition as curricular-omission data.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI, pre-2022 edition) (pp. 168-184)",
+    "publisher": "NCERT",
+    "year": 2020,
+    "grade": "Class XI",
+    "url": "https://web.archive.org/web/20200615215721/http://ncert.nic.in/textbook/pdf/kehs1dd.zip",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "conquest-of-peru"
+   }
+  },
+  {
+   "id": "in-african-slavery-brazil",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "The African Slave Trade to Brazil (c. 1550–1888)",
+    "local": "ब्राज़ील में अफ़्रीकी दास व्यापार"
+   },
+   "date": {
+    "start": 1550,
+    "end": 1888,
+    "precision": "era",
+    "display": "c. 1550 – 1888 (abolition in Brazil)"
+   },
+   "location": [
+    "Brazil",
+    "West Africa",
+    "Atlantic Ocean"
+   ],
+   "actors": [
+    "African slaves",
+    "Portuguese settlers",
+    "Jesuits (Antonio Vieira)",
+    "Olaudah Equiano"
+   ],
+   "summary_as_taught": "When native Americans resisted enslavement, Europeans turned to Africa. Over 3.6 million African slaves were imported into Brazil, half of all slaves to the Americas. Conditions were horrific, and Jesuits like Antonio Vieira criticized slavery. The chapter includes debates on African slavery, noting that slaves in Africa were treated differently than in the Americas. The slave trade is presented as a brutal consequence of European colonization.",
+   "quote": {
+    "text": "There is no greater curse on a home or family than to be unjustly supported by the sweat of others!",
+    "translation_en": "",
+    "locator": "p. 182"
+   },
+   "themes": [
+    "justice-cry",
+    "foreign-exploitation"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter connects the slave trade to capitalist expansion. It includes criticism from Jesuits and the debate over African slavery. The quote from Vieira underscores moral condemnation. The chapter also mentions the scale and longevity of the slave trade. This theme was removed from the current (post-2022 'rationalisation') edition of the book; extracted from the archived pre-2022 edition as curricular-omission data.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI, pre-2022 edition) (pp. 168-184)",
+    "publisher": "NCERT",
+    "year": 2020,
+    "grade": "Class XI",
+    "url": "https://web.archive.org/web/20200615215721/http://ncert.nic.in/textbook/pdf/kehs1dd.zip",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "atlantic-slave-trade"
+   }
+  },
+  {
+   "id": "in-inca-civilisation",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "The Inca Empire: Roads, Terraces, and the Quipu",
+    "local": "इंका साम्राज्य: सड़कें, सीढ़ीदार खेत और किपु"
+   },
+   "date": {
+    "start": 1200,
+    "end": 1525,
+    "precision": "era",
+    "display": "12th century – early 16th century (before the Spanish conquest)"
+   },
+   "location": [
+    "Cuzco, Peru",
+    "Andes mountains (Ecuador to Chile)"
+   ],
+   "actors": [
+    "Manco Capac",
+    "Inca rulers",
+    "Quechua-speaking peoples"
+   ],
+   "summary_as_taught": "The largest indigenous civilisation of South America, the Inca empire stretched 3,000 miles from Ecuador to Chile, ruled from Cuzco by a king regarded as the highest authority, with conquered peoples absorbed and required to speak Quechua. The Incas were magnificent builders — roads through the mountains, dry-stone forts whose blocks needed no mortar — and terraced the Andean hillsides to master difficult soil. They had no system of writing, keeping records instead on the knotted cords of the quipu, which some scholars suggest concealed a hidden code. The chapter closes this admiring account with a counter-note: the Chilean poet Pablo Neruda's poem is quoted to remind readers of the forced labour behind the empire's wonders.",
+   "quote": {
+    "text": "However, there are some like the Chilean poet Neruda, who thought of the hours of hard work that thousands of people must have been forced to put in.",
+    "translation_en": "",
+    "locator": "p. 173"
+   },
+   "themes": [
+    "builders",
+    "critical-eye"
+   ],
+   "emphasis": 3,
+   "framing_notes": "AUTHORED by the Tier-3 auditor: the draft's five events all clustered on the Caribbean/Aztec/conquest narrative and left the chapter's own 'The Incas of Peru' section (Cuzco, roads, quipu, the Neruda poem) with no dedicated event — a section-heading completeness gap. The chapter admires Inca engineering and terracing, treats the quipu as a possible hidden code rather than mere accounting, then interrupts its own admiration with Neruda's 'The Heights of Machu Picchu' — a rare moment where the textbook lets literature complicate a history of monuments. This theme was removed from the current (post-2022 'rationalisation') edition of the book; extracted from the archived pre-2022 edition as curricular-omission data.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI, pre-2022 edition) (pp. 168-184)",
+    "publisher": "NCERT",
+    "year": 2020,
+    "grade": "Class XI",
+    "url": "https://web.archive.org/web/20200615215721/http://ncert.nic.in/textbook/pdf/kehs1dd.zip",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "in-iberian-voyages-motives",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "Why Spain and Portugal Led the Voyages of Exploration",
+    "local": "स्पेन और पुर्तगाल अन्वेषण की यात्राओं में अग्रणी क्यों थे"
+   },
+   "date": {
+    "start": 1415,
+    "end": 1492,
+    "precision": "era",
+    "display": "15th century (before Columbus)"
+   },
+   "location": [
+    "Iberian Peninsula (Portugal and Spain)",
+    "Atlantic Ocean",
+    "West Africa"
+   ],
+   "actors": [
+    "Prince Henry the Navigator",
+    "Spanish and Portuguese rulers",
+    "Italian and Iberian sailors"
+   ],
+   "summary_as_taught": "Portugal and Spain led Europe's fifteenth-century voyages of exploration, helped by larger ships, the magnetic compass, and printed geographic works like Ptolemy's Geography. The textbook explains their drive through three motives: economic (a shortage of gold and silver after a European trade decline), religious (missionary zeal inherited from the Crusades), and political (capitulaciones — contracts granting conquerors sovereignty and titles over lands they conquered). Portugal's Prince Henry the Navigator organised the coasting of West Africa, opening a maritime path that would soon reach the Americas. In an aside, the chapter also notes that Arabs, Chinese, Indians, Polynesians and Vikings had earlier navigated vast oceans — quietly complicating the old 'voyages of discovery' framing.",
+   "quote": {
+    "text": "What produced such a passion for gold and treasure and for glory and titles? One may find the answers in a combination of three motives: economic, religious and political.",
+    "translation_en": "",
+    "locator": "p. 174"
+   },
+   "themes": [
+    "exploration",
+    "knowledge-quest",
+    "critical-eye"
+   ],
+   "emphasis": 3,
+   "framing_notes": "AUTHORED by the Tier-3 auditor: the chapter's own causal section explaining Iberian primacy in ocean exploration ('Voyages of Exploration by Europeans') had no dedicated event in the draft, which moved straight from the Inca/Aztec cultural descriptions to Columbus's landfall. The chapter frames exploration as a calculated response to economic, religious and political pressures, not personal daring alone, and quietly undercuts the 'voyages of discovery' label by noting non-European sailors reached distant oceans earlier. This theme was removed from the current (post-2022 'rationalisation') edition of the book; extracted from the archived pre-2022 edition as curricular-omission data.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI, pre-2022 edition) (pp. 168-184)",
+    "publisher": "NCERT",
+    "year": 2020,
+    "grade": "Class XI",
+    "url": "https://web.archive.org/web/20200615215721/http://ncert.nic.in/textbook/pdf/kehs1dd.zip",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "in-industrial-revolution-britain",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "The Industrial Revolution in Britain: Pioneering Industrialisation and Its Human Costs",
+    "local": "ब्रिटेन में औद्योगिक क्रांति: औद्योगीकरण की अग्रणी भूमिका और इसकी मानवीय लागत"
+   },
+   "date": {
+    "start": 1760,
+    "end": 1850,
+    "precision": "era",
+    "display": "1760–1850 (first phase)"
+   },
+   "location": [
+    "Britain"
+   ],
+   "actors": [
+    "British industrialists",
+    "labouring poor",
+    "children"
+   ],
+   "summary_as_taught": "Britain was the world's first industrial nation, developing coal and cotton textile industries in the first phase and railways in the second. The textbook emphasises the human and material costs: the plight of the labouring poor, especially children, environmental degradation, and epidemics of cholera and tuberculosis. Historians now question earlier ideas that British industrialisation was the model for others – each country drew on experiences differently.",
+   "quote": {
+    "text": "In Theme 9 you will read about the human and material costs incurred by Britain on its industrialisation – the plight of the labouring poor, especially of children, environmental degradation and the consequent epidemics of cholera and tuberculosis.",
+    "translation_en": "",
+    "locator": "p. 187"
+   },
+   "themes": [
+    "endurance",
+    "critical-eye"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The textbook presents Britain's industrialisation as a pioneering but deeply flawed path, highlighting social and environmental costs. It stresses that the British model was not universal; other nations industrialised differently. This framing subtly critiques Western-centric narratives; the promise made here is delivered in full in the companion unit (in-whp-09-pt2), where child labour, women's factory work and the Peterloo Massacre are covered as dedicated events. This theme was removed from the current (post-2022 'rationalisation') edition of the book; extracted from the archived pre-2022 edition as curricular-omission data.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI, pre-2022 edition) (pp. 186-195)",
+    "publisher": "NCERT",
+    "year": 2020,
+    "grade": "Class XI",
+    "url": "https://web.archive.org/web/20200615215721/http://ncert.nic.in/textbook/pdf/kehs1dd.zip",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "industrial-revolution"
+   },
+   "about": [
+    "IN"
+   ]
+  },
+  {
+   "id": "in-colonisation-native-resistance",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "European Colonisation and Native American/Australian Resistance",
+    "local": "यूरोपीय उपनिवेशवाद और मूल निवासियों का प्रतिरोध"
+   },
+   "date": {
+    "start": 1492,
+    "end": 1900,
+    "precision": "era",
+    "display": "16th–19th centuries"
+   },
+   "location": [
+    "Americas",
+    "Australia"
+   ],
+   "actors": [
+    "European settlers",
+    "Native Americans",
+    "Aboriginal Australians",
+    "Chief Pontiac",
+    "Juan Santos"
+   ],
+   "summary_as_taught": "European colonisation of the Americas and Australia began before the Industrial Revolution but accelerated after it. Settlers commodified land and water, while native peoples saw them as sacred and not ownable. The natives resisted cultural genocide, with uprisings like Stono Slave Rebellion (1739), Pontiac's War (1763), and the Maori uprisings (1844–88) named in the unit's own timeline. The textbook contrasts native and European notions of civilisation, asking: 'If you do not own the freshness of the air and the sparkle of the water, how can one buy them?'",
+   "quote": {
+    "text": "But the natives, who appeared uncivilised to European Americans, asked, ‘If you do not own the freshness of the air and the sparkle of the water, how can one buy them?’",
+    "translation_en": "",
+    "locator": "p. 188"
+   },
+   "themes": [
+    "justice-cry",
+    "endurance"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The textbook gives voice to native peoples, presenting their worldview as a valid alternative to Western capitalism. It criticises the notion of a 'mainstream' culture imposed by settlers. The selection of events in this same unit's timeline (Stono Rebellion, Pontiac, Maori uprisings) reinforces resistance as a central theme. This theme was removed from the current (post-2022 'rationalisation') edition of the book; extracted from the archived pre-2022 edition as curricular-omission data.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI, pre-2022 edition) (pp. 186-195)",
+    "publisher": "NCERT",
+    "year": 2020,
+    "grade": "Class XI",
+    "url": "https://web.archive.org/web/20200615215721/http://ncert.nic.in/textbook/pdf/kehs1dd.zip",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "in-japan-modernisation",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "Japan's Path to Modernisation: Avoiding Colonisation and Achieving Universal Education",
+    "local": "जापान का आधुनिकीकरण: उपनिवेशीकरण से बचना और सार्वभौमिक शिक्षा प्राप्त करना"
+   },
+   "date": {
+    "start": 1868,
+    "end": 1910,
+    "precision": "era",
+    "display": "1868–1910 (Meiji period)"
+   },
+   "location": [
+    "Japan"
+   ],
+   "actors": [
+    "Japanese state",
+    "Meiji reformers",
+    "students"
+   ],
+   "summary_as_taught": "Japan succeeded in remaining free of colonial control and achieved rapid economic and industrial progress. By 1910, tuition fees for primary school had largely ended and enrolment became universal. The textbook presents Japan's modernisation as a deliberate process with tensions between democracy and militarism, ethnic nationalism and civic nation-building, and tradition versus westernisation. The post-WWII economic 'miracle' built on earlier gains.",
+   "quote": {
+    "text": "Did you know, for instance, that by 1910 tuition fees for studying at a primary school had more or less ended and enrolment had become universal?",
+    "translation_en": "",
+    "locator": "p. 189"
+   },
+   "themes": [
+    "reform",
+    "state-building"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Japan is held up as a successful non-Western moderniser that retained sovereignty. The textbook highlights education as key, and notes internal tensions rather than presenting a uniform success story. This serves as a contrast to European colonial paths. This theme was removed from the current (post-2022 'rationalisation') edition of the book; extracted from the archived pre-2022 edition as curricular-omission data.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI, pre-2022 edition) (pp. 186-195)",
+    "publisher": "NCERT",
+    "year": 2020,
+    "grade": "Class XI",
+    "url": "https://web.archive.org/web/20200615215721/http://ncert.nic.in/textbook/pdf/kehs1dd.zip",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "meiji-restoration"
+   },
+   "about": [
+    "JP"
+   ]
+  },
+  {
+   "id": "in-china-revolution",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "China's Communist Revolution: Peasant Mobilisation, Land Reforms, and Economic Transformation",
+    "local": "चीन की साम्यवादी क्रांति: किसानों को संगठित करना, भूमि सुधार और आर्थिक परिवर्तन"
+   },
+   "date": {
+    "start": 1921,
+    "end": 1949,
+    "precision": "era",
+    "display": "1921–1949 (revolutionary period)"
+   },
+   "location": [
+    "China"
+   ],
+   "actors": [
+    "Chinese Communist Party",
+    "peasants",
+    "Nationalists"
+   ],
+   "summary_as_taught": "The Chinese Communist Party, drawing strength from peasant mobilisation, confronted imperial powers and the Nationalist elite. By 1949, it overthrew foreign imperialism and the Nationalists. In power, it reduced inequalities, spread education, and raised political awareness. However, single-party rule and state repression led to dissatisfaction after the mid-1960s. The Party reinvented itself by embracing market principles, transforming China into an economic powerhouse.",
+   "quote": {
+    "text": "Its egalitarian ideology, stress on land reforms and awareness of women’s problems helped it overthrow foreign imperialism and the Nationalists in 1949.",
+    "translation_en": "",
+    "locator": "p. 190"
+   },
+   "themes": [
+    "liberation",
+    "reform"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The textbook gives a balanced view: it praises the Communist Party's achievements in land reform, education, and anti-imperialism but also notes later repression and economic reinvention. This nuanced treatment reflects India's non-aligned stance and critical perspective on single-party states. This theme was removed from the current (post-2022 'rationalisation') edition of the book; extracted from the archived pre-2022 edition as curricular-omission data.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI, pre-2022 edition) (pp. 186-195)",
+    "publisher": "NCERT",
+    "year": 2020,
+    "grade": "Class XI",
+    "url": "https://web.archive.org/web/20200615215721/http://ncert.nic.in/textbook/pdf/kehs1dd.zip",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
+  },
+  {
+   "id": "in-nationalism-debate",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "Civic vs. Ethnic Nationalism: Contested Visions of Nationhood",
+    "local": "नागरिक बनाम जातीय राष्ट्रवाद: राष्ट्रत्व की प्रतिस्पर्धी दृष्टियाँ"
+   },
+   "date": {
+    "start": 1789,
+    "end": 2000,
+    "precision": "era",
+    "display": "Late 18th–20th centuries"
+   },
+   "location": [
+    "Europe",
+    "India",
+    "China",
+    "Japan"
+   ],
+   "actors": [
+    "French revolutionaries",
+    "German nationalists",
+    "Indian nationalists",
+    "Chinese communists"
+   ],
+   "summary_as_taught": "Nationalism is a modern concept based on popular sovereignty. The textbook distinguishes civic nationalism (common citizenship regardless of ethnicity) from ethnic/religious nationalism (based on shared language, religion, or traditions). It notes that most Western countries today define nationhood civically, but Germany had a long 'troubling career' of ethnic nationalism since the 1806 reaction to French occupation. The tension between these ideologies has played out in India, China, and Japan as well.",
+   "quote": {
+    "text": "All nationalisms are doctrines of popular sovereignty. Nationalist movements believe that political power should rest with the people and this is what makes nationalism a modern concept.",
+    "translation_en": "",
+    "locator": "p. 189"
+   },
+   "themes": [
+    "popular-sovereignty",
+    "critical-eye"
+   ],
+   "emphasis": 3,
+   "framing_notes": "This conceptual event is drawn from the textbook's explicit discussion of nationalism types. It teaches students to analyse nationalism critically, recognising both inclusive and exclusionary forms — this is why 'critical-eye' replaces the draft's 'justice-cry' tag, which overstated a purely expository passage as a cry against injustice. The mention of Germany's ethnic nationalism as 'troubling' reflects a post-WWII perspective, and the inclusion of India highlights its relevance. This theme was removed from the current (post-2022 'rationalisation') edition of the book; extracted from the archived pre-2022 edition as curricular-omission data.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI, pre-2022 edition) (pp. 186-195)",
+    "publisher": "NCERT",
+    "year": 2020,
+    "grade": "Class XI",
+    "url": "https://web.archive.org/web/20200615215721/http://ncert.nic.in/textbook/pdf/kehs1dd.zip",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "about": [
+    "CN",
+    "IN",
+    "JP"
+   ]
+  },
+  {
+   "id": "in-timeline-opium-trade-china",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "The Timeline Records: British Opium Exports from India to China Expand",
+    "local": "समयरेखा: भारत से चीन को ब्रिटिश अफ़ीम निर्यात में वृद्धि"
+   },
+   "date": {
+    "start": 1780,
+    "end": 1800,
+    "precision": "era",
+    "display": "late 18th century"
+   },
+   "location": [
+    "India (British-controlled)",
+    "China"
+   ],
+   "actors": [
+    "British East India Company"
+   ],
+   "summary_as_taught": "The book's world timeline for Asia records, in a single unglossed line, that British opium exports from India to China 'expand dramatically' in the late eighteenth century — one entry in a long column tracking Asia's early-modern history, between a Japanese scholar's 1758 dictionary and Java's 1825 revolt against the Dutch. The trade's later consequences are left for the reader to already know; the timeline names India's own colonial economy as opium's source, without further comment.",
+   "quote": {
+    "text": "British export of opium* from India to China expands dramatically",
+    "translation_en": "",
+    "locator": "p. 192"
+   },
+   "themes": [
+    "foreign-exploitation"
+   ],
+   "emphasis": 3,
+   "framing_notes": "AUTHORED by the Tier-3 auditor: the draft's five events all came from the Introduction and left the entire 'Timeline IV' table — roughly half this unit's text — with no event at all, a first-section-bias failure. This entry is a new-key candidate (opium-wars, evidence already strong in the China and US lanes per data/global-events.json's candidate list); India's own textbook here names itself, not just China, as party to the trade — a producer-country angle neither the China nor the US lane currently carries. This theme was removed from the current (post-2022 'rationalisation') edition of the book; extracted from the archived pre-2022 edition as curricular-omission data.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI, pre-2022 edition) (pp. 186-195)",
+    "publisher": "NCERT",
+    "year": 2020,
+    "grade": "Class XI",
+    "url": "https://web.archive.org/web/20200615215721/http://ncert.nic.in/textbook/pdf/kehs1dd.zip",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "also": [
+     "first-opium-war"
+    ]
+   },
+   "about": [
+    "CN",
+    "IN"
+   ]
+  },
+  {
+   "id": "in-timeline-atomic-bombings-1945",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "The Timeline Records the Atomic Bombings of Hiroshima and Nagasaki (1945)",
+    "local": "समयरेखा: हिरोशिमा और नागासाकी पर परमाणु बम (1945)"
+   },
+   "date": {
+    "start": 1945,
+    "precision": "year",
+    "display": "1945"
+   },
+   "location": [
+    "Hiroshima, Japan",
+    "Nagasaki, Japan"
+   ],
+   "actors": [
+    "United States armed forces",
+    "Japanese civilians"
+   ],
+   "summary_as_taught": "The world timeline marks 1945 with the atomic bombings: the USA drops atom bombs on the Japanese cities of Hiroshima and Nagasaki, killing approximately 120,000 civilians outright, with many more to die later from radiation. The same timeline row closes with the formation of the People's Republic of China in 1949 — two hinge-events of Asia's twentieth century recorded side by side, without further commentary.",
+   "quote": {
+    "text": "USA drops atom bombs on Japanese cities of Hiroshima and Nagasaki* (1945) killing approximately 120,000 civilians. Many more were to die later through the effects of radiation.",
+    "translation_en": "",
+    "locator": "p. 194"
+   },
+   "themes": [
+    "endurance",
+    "never-again"
+   ],
+   "emphasis": 4,
+   "framing_notes": "AUTHORED by the Tier-3 auditor, from the Timeline IV table the draft's five Introduction-only events left uncovered (see in-timeline-opium-trade-china for the same gap). This event joins the existing atomic-bombings global key (Q488) as a seventh telling: unlike Japan's own chapters or the US's own textbook — which gives the moment to survivor testimony — India's telling here is a single unglossed timeline line, the same fire seen from a much greater distance. This theme was removed from the current (post-2022 'rationalisation') edition of the book; extracted from the archived pre-2022 edition as curricular-omission data.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI, pre-2022 edition) (pp. 186-195)",
+    "publisher": "NCERT",
+    "year": 2020,
+    "grade": "Class XI",
+    "url": "https://web.archive.org/web/20200615215721/http://ncert.nic.in/textbook/pdf/kehs1dd.zip",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "atomic-bombings"
+   },
+   "about": [
+    "JP"
+   ]
+  },
+  {
+   "id": "in-timeline-tiananmen-1989",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "The Timeline Notes: 1989 Democracy Protests in Tiananmen Square",
+    "local": "समयरेखा: 1989 के तियानआनमेन चौक लोकतंत्र प्रदर्शन"
+   },
+   "date": {
+    "start": 1989,
+    "precision": "year",
+    "display": "1989"
+   },
+   "location": [
+    "Tiananmen Square, Beijing, China"
+   ],
+   "actors": [
+    "Chinese pro-democracy demonstrators"
+   ],
+   "summary_as_taught": "Amid a long column of twentieth-century Asian history — Iran's revolution, the Gulf War — the book's timeline records a single line: mass demonstrations for democracy filled Tiananmen Square, Beijing, in 1989. No outcome and no suppression is given; the entry sits between the Shah's overthrow and the Gulf War as one fact among many, left for the reader to complete.",
+   "quote": {
+    "text": "Mass demonstrations for democracy in Tiananmen Square, Beijing, China (1989)",
+    "translation_en": "",
+    "locator": "p. 195"
+   },
+   "themes": [
+    "justice-cry"
+   ],
+   "emphasis": 2,
+   "framing_notes": "AUTHORED by the Tier-3 auditor, from the same Timeline IV gap (see in-timeline-opium-trade-china). Divergence-watch, directly verified against the China lane's own extracted corpus: China's own textbook covers 1989 only once, dating Jiang Zemin's rise 'after the Fourth Plenum of the 13th Congress in 1989' — the sole appearance of that year in that unit — without naming the Tiananmen Square protests or their suppression under any name (cn-gangyao-shang-u10-gaige-kaifang.json). India's book records the protest itself but stops short of the suppression that followed the same year. New-key candidate: tiananmen-1989 (kind: event), partner: China's own lane by omission. This theme was removed from the current (post-2022 'rationalisation') edition of the book; extracted from the archived pre-2022 edition as curricular-omission data.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI, pre-2022 edition) (pp. 186-195)",
+    "publisher": "NCERT",
+    "year": 2020,
+    "grade": "Class XI",
+    "url": "https://web.archive.org/web/20200615215721/http://ncert.nic.in/textbook/pdf/kehs1dd.zip",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "tiananmen-1989"
+   },
+   "about": [
+    "CN"
+   ]
+  },
+  {
+   "id": "in-darby-iron-revolution",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "The Darby Family and the Iron Revolution",
+    "local": "डार्बी परिवार और लोहे की क्रांति"
+   },
+   "date": {
+    "start": 1709,
+    "end": 1779,
+    "precision": "era",
+    "display": "1709–1779"
+   },
+   "location": [
+    "Coalbrookdale, Shropshire, England"
+   ],
+   "actors": [
+    "Abraham Darby I (1677-1717)",
+    "Abraham Darby II (1711-68)",
+    "Abraham Darby III (1750-91)",
+    "Henry Cort (1740-1823)",
+    "John Wilkinson (1728-1808)"
+   ],
+   "summary_as_taught": "The British iron industry was transformed by the Darby family across three generations. Abraham Darby I invented a blast furnace using coke in 1709, solving the charcoal problem. His descendants and others like Henry Cort refined the process, enabling mass production of iron. In 1779, the third Darby built the world's first iron bridge at Coalbrookdale, symbolising the new age of iron.",
+   "quote": {
+    "text": "In 1779, the third Darby (1750-91) built the first iron bridge in the world, in Coalbrookdale, spanning the river Severn.",
+    "translation_en": "",
+    "locator": "p. 198"
+   },
+   "themes": [
+    "knowledge-quest",
+    "builders"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter highlights the Darby family's ingenuity and persistence despite limited formal education. It stresses the piecemeal nature of innovation and the shift from charcoal to coke, presenting iron as a foundation for industrial growth. Softened: the social and environmental costs of iron mining are not mentioned here (they appear later, see in-industrial-revolution-human-cost). Alignment candidate: industrial-revolution (existing key, currently taught by GR/TR/ET) — this unit would be a fourth telling, notably richer in technical/human detail than the others. This theme was removed from the current (post-2022 'rationalisation') edition of the book; extracted from the archived pre-2022 edition as curricular-omission data.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI, pre-2022 edition) (pp. 196-212)",
+    "publisher": "NCERT",
+    "year": 2020,
+    "grade": "Class XI",
+    "url": "https://web.archive.org/web/20200615215721/http://ncert.nic.in/textbook/pdf/kehs1dd.zip",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "in-cotton-textile-inventions",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "The Cotton Textile Inventions: From Spinners to Factories",
+    "local": "सूती वस्त्र उद्योग में आविष्कार"
+   },
+   "date": {
+    "start": 1733,
+    "end": 1787,
+    "precision": "era",
+    "display": "1733–1787"
+   },
+   "location": [
+    "Lancashire and Yorkshire, England"
+   ],
+   "actors": [
+    "John Kay (1704-64)",
+    "James Hargreaves (1720-78)",
+    "Richard Arkwright (1732-92)",
+    "Samuel Crompton (1753-1827)",
+    "Edmund Cartwright (1743-1823)"
+   ],
+   "summary_as_taught": "A series of inventions in cotton spinning and weaving closed the gap between yarn supply and fabric demand, shifting production from homes to factories. The flying shuttle, spinning jenny, water frame, mule, and powerloom increased efficiency massively. The industry relied on imported raw cotton and exported cloth, reinforcing colonial ties and employing many women and children.",
+   "quote": {
+    "text": "Till the early eighteenth century, spinning had been so slow and laborious that 10 spinners (mostly women, hence the word ‘spinster’) were required to supply sufficient yarn to keep a single weaver busy.",
+    "translation_en": "",
+    "locator": "p. 199"
+   },
+   "themes": [
+    "knowledge-quest",
+    "builders"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter emphasizes the inventors' varied backgrounds (barber, wig-maker, clergy aspirant) to show that formal science was not essential. It also notes the dark side: heavy reliance on women and children, and the colonial context of raw cotton. Softened: the role of slavery in cotton supply is not discussed. Alignment candidate: industrial-revolution (existing key). This theme was removed from the current (post-2022 'rationalisation') edition of the book; extracted from the archived pre-2022 edition as curricular-omission data.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI, pre-2022 edition) (pp. 196-212)",
+    "publisher": "NCERT",
+    "year": 2020,
+    "grade": "Class XI",
+    "url": "https://web.archive.org/web/20200615215721/http://ncert.nic.in/textbook/pdf/kehs1dd.zip",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "in-watt-steam-engine",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "James Watt and the Steam Engine",
+    "local": "जेम्स वॉट और भाप का इंजन"
+   },
+   "date": {
+    "start": 1769,
+    "end": 1800,
+    "precision": "decade",
+    "display": "1769–c. 1800"
+   },
+   "location": [
+    "Birmingham, England (Soho Foundry)"
+   ],
+   "actors": [
+    "James Watt (1736-1819)",
+    "Matthew Boulton (1728-1809)"
+   ],
+   "summary_as_taught": "James Watt, backed by Matthew Boulton, transformed the steam engine from a mere pump into a 'prime mover' that could power factory machinery. His invention at the Soho Foundry in 1775 marked the beginning of steam's dominance. By 1840, British steam engines generated over 70% of European horsepower, enabling widespread mechanisation.",
+   "quote": {
+    "text": "Watt’s invention converted the steam engine from being a mere pump into a ‘prime mover’ capable of providing energy to power machines in factories.",
+    "translation_en": "",
+    "locator": "p. 201"
+   },
+   "themes": [
+    "knowledge-quest"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter stresses Watt's mechanical bent and the role of Boulton's financial backing. It notes that Watt also invented the horsepower unit. Softened: the environmental impact of coal burning is not mentioned. Alignment candidate: industrial-revolution (existing key). This theme was removed from the current (post-2022 'rationalisation') edition of the book; extracted from the archived pre-2022 edition as curricular-omission data.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI, pre-2022 edition) (pp. 196-212)",
+    "publisher": "NCERT",
+    "year": 2020,
+    "grade": "Class XI",
+    "url": "https://web.archive.org/web/20200615215721/http://ncert.nic.in/textbook/pdf/kehs1dd.zip",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "industrial-revolution"
+   }
+  },
+  {
+   "id": "in-railway-mania",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "The Coming of the Railways",
+    "local": "रेलवे का आगमन"
+   },
+   "date": {
+    "start": 1814,
+    "end": 1850,
+    "precision": "era",
+    "display": "1814–1850"
+   },
+   "location": [
+    "Stockton, Darlington, Liverpool, Manchester, and across England"
+   ],
+   "actors": [
+    "George Stephenson (1781-1848)",
+    "Richard Trevithick (1771-1833)",
+    "James Brindley (1716-72)"
+   ],
+   "summary_as_taught": "Railways emerged as a revolutionary transport, combining iron tracks and steam locomotives. George Stephenson's 'Blutcher' (1814) and the opening of the Stockton-Darlington line (1825) initiated a transport revolution. Canal building preceded railways but faced limitations. By 1850, most of England was connected by rail, boosting industry and passenger travel.",
+   "quote": {
+    "text": "In 1814, the railway engineer George Stephenson (1781-1848) constructed a locomotive, called ‘The Blutcher’, that could pull a weight of 30 tons up a hill at 4 mph.",
+    "translation_en": "",
+    "locator": "p. 202"
+   },
+   "themes": [
+    "builders"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The chapter presents railways as a second stage of industrialisation, solving the problems of canals. It highlights the rapid expansion during 'mania' periods and the vast use of coal and iron. Softened: displacement of communities and environmental damage are not discussed. Alignment candidate: industrial-revolution (existing key). This theme was removed from the current (post-2022 'rationalisation') edition of the book; extracted from the archived pre-2022 edition as curricular-omission data.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI, pre-2022 edition) (pp. 196-212)",
+    "publisher": "NCERT",
+    "year": 2020,
+    "grade": "Class XI",
+    "url": "https://web.archive.org/web/20200615215721/http://ncert.nic.in/textbook/pdf/kehs1dd.zip",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "in-peterloo-massacre",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "The Peterloo Massacre and Working-Class Protest",
+    "local": "पीटरलू नरसंहार और मजदूर वर्ग का विरोध"
+   },
+   "date": {
+    "start": 1819,
+    "precision": "year",
+    "display": "August 1819"
+   },
+   "location": [
+    "St Peter’s Fields, Manchester, England"
+   ],
+   "actors": [
+    "St Peter's Fields demonstrators (80,000)",
+    "British Parliament"
+   ],
+   "summary_as_taught": "On August 16, 1819, 80,000 peaceful protesters gathered at St Peter's Fields in Manchester to demand democratic rights. They were brutally suppressed by local militia in what became known as the Peterloo Massacre. The government passed the Six Acts to restrict protest. The event shocked public opinion and eventually led to some reforms, including the repeal of the Combination Acts.",
+   "quote": {
+    "text": "In August 1819, 80,000 people gathered peacefully at St Peter’s Fields in Manchester to claim democratic rights [...] They were suppressed brutally in what became known as the Peterloo* Massacre and the rights they demanded were denied by the Six Acts, passed by Parliament the same year.",
+    "translation_en": "",
+    "locator": "p. 209"
+   },
+   "themes": [
+    "justice-cry",
+    "crushed-dissent"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter uses Peterloo as the emotional peak of its narrative on protest. It links the massacre to the broader context of Luddism, food riots, and the fight for the vote — but Luddism (1811-17), led by 'General Ned Ludd', is the chapter's own name for a SEPARATE protest movement in the same 'Protest Movements' section, not a participant in Peterloo itself; the draft's actors list conflated the two, and has been fixed here (Ned Ludd removed from this event's actors). The government's repression is condemned, but the chapter notes eventual gains like the repeal of Combination Acts. Unique: the chapter explicitly states that the name 'Peterloo' was coined to rhyme with Waterloo, highlighting the ironic contrast. This theme was removed from the current (post-2022 'rationalisation') edition of the book; extracted from the archived pre-2022 edition as curricular-omission data.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI, pre-2022 edition) (pp. 196-212)",
+    "publisher": "NCERT",
+    "year": 2020,
+    "grade": "Class XI",
+    "url": "https://web.archive.org/web/20200615215721/http://ncert.nic.in/textbook/pdf/kehs1dd.zip",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "in-great-exhibition-1851",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "The Great Exhibition of 1851",
+    "local": "1851 का महान प्रदर्शनी"
+   },
+   "date": {
+    "start": 1851,
+    "precision": "year",
+    "display": "1851"
+   },
+   "location": [
+    "Crystal Palace, Hyde Park, London, England"
+   ],
+   "actors": [
+    "Visitors from Britain and abroad",
+    "British industrialists and planners"
+   ],
+   "summary_as_taught": "The Great Exhibition of 1851, held in the specially constructed Crystal Palace, showcased the achievements of British industry to the world. It was a moment of national pride and a display of technological progress. At that time, half of Britain's population lived in towns, and the exhibition marked the culmination of the first industrial revolution.",
+   "quote": {
+    "text": "In 1851, visitors thronged the Great Exhibition at the specially constructed Crystal Palace in London to view the achievements of British industry.",
+    "translation_en": "",
+    "locator": "p. 211"
+   },
+   "themes": [
+    "builders",
+    "golden-age"
+   ],
+   "emphasis": 2,
+   "framing_notes": "The chapter presents the Great Exhibition as a symbol of British industrial prowess, but immediately notes the demographic shift to urban living. It does not dwell on the exhibition's imperial context or hidden inequalities. The event serves as a closing bracket for the industrial revolution narrative. Alignment candidate: industrial-revolution (existing key). This theme was removed from the current (post-2022 'rationalisation') edition of the book; extracted from the archived pre-2022 edition as curricular-omission data.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI, pre-2022 edition) (pp. 196-212)",
+    "publisher": "NCERT",
+    "year": 2020,
+    "grade": "Class XI",
+    "url": "https://web.archive.org/web/20200615215721/http://ncert.nic.in/textbook/pdf/kehs1dd.zip",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "about": [
+    "IN"
+   ]
+  },
+  {
+   "id": "in-why-britain-agricultural-revolution",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "Why Britain? Political Stability, Banks, and the Agricultural Revolution",
+    "local": "ब्रिटेन ही क्यों? राजनीतिक स्थिरता, बैंक और कृषि क्रांति"
+   },
+   "date": {
+    "start": 1694,
+    "end": 1780,
+    "precision": "era",
+    "display": "1694–1780s (preconditions for industrialisation)"
+   },
+   "location": [
+    "Britain (England, Wales, Scotland)"
+   ],
+   "actors": [
+    "English landlords",
+    "landless farmers",
+    "Bank of England"
+   ],
+   "summary_as_taught": "The chapter asks directly: why Britain? It answers with political and economic groundwork laid before the machines arrived — a kingdom unified since the seventeenth century under common laws and currency, wages that created buyers for manufactured goods, and a financial system centred on the Bank of England (founded 1694) with hundreds of provincial banks by the 1820s. The eighteenth-century 'agricultural revolution' let big landlords enclose common village lands into large estates, raising food output but forcing landless farmers and graziers off the land and into the towns looking for work. This displaced rural population, the chapter argues, became the labour force industrial Britain needed.",
+   "quote": {
+    "text": "This forced landless farmers, and those who had lived by grazing animals on the common lands, to search for jobs elsewhere. Most of them went to nearby towns.",
+    "translation_en": "",
+    "locator": "p. 197"
+   },
+   "themes": [],
+   "emphasis": 3,
+   "framing_notes": "AUTHORED by the Tier-3 auditor: the draft's six events covered Coal/Cotton/Steam/Rail/Protest/Exhibition but skipped the chapter's own titled 'Why Britain?' section, its causal argument for British priority. It quietly foreshadows the 'Protest Movements' section later in this same unit, where enclosure returns as one cause of rural hardship and unrest (see in-peterloo-massacre). No theme in the current vocabulary fits this dry structural-causation passage well; left empty rather than forced. This theme was removed from the current (post-2022 'rationalisation') edition of the book; extracted from the archived pre-2022 edition as curricular-omission data.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI, pre-2022 edition) (pp. 196-212)",
+    "publisher": "NCERT",
+    "year": 2020,
+    "grade": "Class XI",
+    "url": "https://web.archive.org/web/20200615215721/http://ncert.nic.in/textbook/pdf/kehs1dd.zip",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "in-industrial-revolution-human-cost",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "The Human Cost: Workers, Women, and Children in Industrial Britain",
+    "local": "मानवीय कीमत: औद्योगिक ब्रिटेन में मज़दूर, महिलाएँ और बच्चे"
+   },
+   "date": {
+    "start": 1780,
+    "end": 1850,
+    "precision": "era",
+    "display": "1780s–1850s"
+   },
+   "location": [
+    "English industrial towns (Manchester, Birmingham, Derby)"
+   ],
+   "actors": [
+    "factory workers",
+    "women workers",
+    "child labourers"
+   ],
+   "summary_as_taught": "Industrialisation brought a massive negative human cost alongside its wealth: broken families, degraded cities, and appalling factory conditions. An 1842 survey found workers' average lifespan lower than any other social group in the new industrial cities — just 15 years in Birmingham, 17 in Manchester, 21 in Derby — with half of children failing to survive past age five, mostly from cholera, typhoid and tuberculosis born of polluted water and air. Women and children were preferred by industrialists as cheaper labour less likely to protest; children as young as nine worked long hours in factories and mines, some catching their hair or crushing their hands in machinery, others dying when they fell asleep from exhaustion at the machines. Writers of the age — Dickens's fictional 'Coketown', the poet Edward Carpenter's smoke-choked city — gave this suffering its most lasting images.",
+   "quote": {
+    "text": "There was, at the same time, a massive negative human cost. This was evident in broken families, new addresses, degraded cities and appalling working conditions in factories.",
+    "translation_en": "",
+    "locator": "p. 205"
+   },
+   "themes": [
+    "common-life",
+    "justice-cry"
+   ],
+   "emphasis": 5,
+   "framing_notes": "AUTHORED by the Tier-3 auditor: this is the substance behind pt1's Introduction, which explicitly promises to show 'the plight of the labouring poor, especially of children' — a promise the draft's six events (all technology/protest-focused) never actually delivered on. The chapter marshals cold statistics (lifespan, child mortality) alongside literary testimony (Dickens, Carpenter, D.H. Lawrence) to make the cost vivid rather than abstract — one of the few places in the unit where fiction, not data, teaches the history. Alignment candidate: industrial-revolution (existing key); this event is the fullest 'human cost' telling the corpus currently has for that key. This theme was removed from the current (post-2022 'rationalisation') edition of the book; extracted from the archived pre-2022 edition as curricular-omission data.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI, pre-2022 edition) (pp. 196-212)",
+    "publisher": "NCERT",
+    "year": 2020,
+    "grade": "Class XI",
+    "url": "https://web.archive.org/web/20200615215721/http://ncert.nic.in/textbook/pdf/kehs1dd.zip",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "industrial-revolution"
+   },
+   "about": [
+    "IN"
    ]
   },
   {
@@ -41718,6 +48008,11 @@ window.WORLD = {
     "kind": "official-textbook"
    },
    "status": "verified",
+   "alignment": {
+    "also": [
+     "shahnama-firdausi"
+    ]
+   },
    "about": [
     "IR"
    ]
@@ -43275,7 +49570,10 @@ window.WORLD = {
     "url": "http://chap.sch.ir/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "alignment": {
+    "global_key": "translation-movement"
+   }
   },
   {
    "id": "ir-imam-reza-martyrdom",
@@ -43455,6 +49753,9 @@ window.WORLD = {
     "kind": "official-textbook"
    },
    "status": "verified",
+   "alignment": {
+    "global_key": "seljuk-rise"
+   },
    "about": [
     "TR"
    ]
@@ -43849,6 +50150,9 @@ window.WORLD = {
     "kind": "official-textbook"
    },
    "status": "verified",
+   "alignment": {
+    "global_key": "shahnama-firdausi"
+   },
    "about": [
     "IR"
    ]
@@ -43903,6 +50207,11 @@ window.WORLD = {
     "kind": "official-textbook"
    },
    "status": "verified",
+   "alignment": {
+    "also": [
+     "ibn-sina-canon"
+    ]
+   },
    "about": [
     "IR"
    ]
@@ -44381,6 +50690,9 @@ window.WORLD = {
     "kind": "official-textbook"
    },
    "status": "verified",
+   "alignment": {
+    "global_key": "first-fitna-656"
+   },
    "about": [
     "EG"
    ]
@@ -45346,7 +51658,13 @@ window.WORLD = {
     "url": "http://chap.sch.ir/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "alignment": {
+    "global_key": "columbian-exchange"
+   },
+   "about": [
+    "MX"
+   ]
   },
   {
    "id": "ir-reformation-luther",
@@ -50132,7 +56450,10 @@ window.WORLD = {
     "url": "https://www.mext.go.jp/content/20220802-mxt_kyoiku02-100002620_03.pdf",
     "kind": "curriculum-standard"
    },
-   "status": "verified"
+   "status": "verified",
+   "alignment": {
+    "global_key": "atlantic-slave-trade"
+   }
   },
   {
    "id": "jp-industrial-atlantic-revolutions",
@@ -52107,6 +58428,9 @@ window.WORLD = {
     "kind": "broadcast-course"
    },
    "status": "verified",
+   "alignment": {
+    "global_key": "perry-expedition-1853"
+   },
    "about": [
     "JP"
    ]
@@ -54253,7 +60577,10 @@ window.WORLD = {
     "url": "https://web.archive.org/web/20201003054117/https://www.nhk.or.jp/kokokoza/tv/sekaishi/archive/20_sekaishi_20.pdf",
     "kind": "broadcast-course"
    },
-   "status": "verified"
+   "status": "verified",
+   "alignment": {
+    "global_key": "atlantic-slave-trade"
+   }
   },
   {
    "id": "jp-africa-partition",
@@ -54656,7 +60983,10 @@ window.WORLD = {
     "url": "https://web.archive.org/web/20210313173415/https://www.nhk.or.jp/kokokoza/tv/sekaishi/archive/20_sekaishi_27.pdf",
     "kind": "broadcast-course"
    },
-   "status": "verified"
+   "status": "verified",
+   "alignment": {
+    "global_key": "trail-of-tears"
+   }
   },
   {
    "id": "jp-nanboku-senso",
@@ -58093,6 +64423,12 @@ window.WORLD = {
     "kind": "official-textbook"
    },
    "status": "verified",
+   "alignment": {
+    "also": [
+     "cultural-revolution",
+     "tiananmen-1989"
+    ]
+   },
    "about": [
     "CN"
    ]
@@ -60042,7 +66378,10 @@ window.WORLD = {
     "url": "https://libros.conaliteg.gob.mx/TB3LA.htm",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "alignment": {
+    "global_key": "epic-of-gilgamesh"
+   }
   },
   {
    "id": "mx-mahabharata-ganga",
@@ -60570,7 +66909,10 @@ window.WORLD = {
     "url": "https://libros.conaliteg.gob.mx/TB3LA.htm",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "alignment": {
+    "global_key": "epic-of-gilgamesh"
+   }
   },
   {
    "id": "mx-greek-roman-classics",
@@ -68236,7 +74578,10 @@ window.WORLD = {
     "url": "https://ogmmateryal.eba.gov.tr/panel/upload/pdf/wdbo0cludiq.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "alignment": {
+    "global_key": "translation-movement"
+   }
   },
   {
    "id": "tr-mass-conversion-960",
@@ -68324,6 +74669,9 @@ window.WORLD = {
     "kind": "official-textbook"
    },
    "status": "verified",
+   "alignment": {
+    "global_key": "seljuk-rise"
+   },
    "about": [
     "TR"
    ]
@@ -70449,7 +76797,10 @@ window.WORLD = {
     "url": "https://openstax.org/details/books/us-history",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "alignment": {
+    "global_key": "pontiac-rebellion"
+   }
   },
   {
    "id": "us-sugar-act-currency-act-1764",
@@ -72794,6 +79145,9 @@ window.WORLD = {
     "kind": "official-textbook"
    },
    "status": "verified",
+   "alignment": {
+    "global_key": "trail-of-tears"
+   },
    "about": [
     "IN"
    ]
@@ -73122,6 +79476,9 @@ window.WORLD = {
     "kind": "official-textbook"
    },
    "status": "verified",
+   "alignment": {
+    "global_key": "california-gold-rush"
+   },
    "about": [
     "CN"
    ]
@@ -75988,7 +82345,10 @@ window.WORLD = {
     "url": "https://openstax.org/details/books/us-history",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "alignment": {
+    "global_key": "california-gold-rush"
+   }
   },
   {
    "id": "us-cattle-kingdom",
@@ -83202,7 +89562,8 @@ window.WORLD = {
     "locator": "839"
    },
    "themes": [
-    "defeat-reckoning"
+    "defeat-reckoning",
+    "crushed-dissent"
    ],
    "emphasis": 5,
    "framing_notes": "Kent State gets the fuller narrative treatment — named students, an iconic photograph — while Jackson State, a Black college where police (not Guardsmen) opened fire on a women's dormitory, receives barely two sentences, a real imbalance the chapter itself does not remark on even as it records both death tolls.",
@@ -85007,6 +91368,9 @@ window.WORLD = {
     "kind": "official-textbook"
    },
    "status": "verified",
+   "alignment": {
+    "global_key": "human-origins"
+   },
    "about": [
     "ET"
    ]
@@ -85049,7 +91413,10 @@ window.WORLD = {
     "url": "https://openstax.org/details/books/world-history-volume-1",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "alignment": {
+    "global_key": "human-origins"
+   }
   },
   {
    "id": "us-out-of-africa-migration",
@@ -85133,7 +91500,10 @@ window.WORLD = {
     "url": "https://openstax.org/details/books/world-history-volume-1",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "alignment": {
+    "global_key": "human-origins"
+   }
   },
   {
    "id": "us-stone-tool-technology",
@@ -85225,7 +91595,10 @@ window.WORLD = {
     "url": "https://openstax.org/details/books/world-history-volume-1",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "alignment": {
+    "global_key": "paleolithic-cave-art"
+   }
   },
   {
    "id": "us-ice-age-migration",
@@ -85352,6 +91725,9 @@ window.WORLD = {
     "kind": "official-textbook"
    },
    "status": "verified",
+   "alignment": {
+    "global_key": "neolithic-revolution"
+   },
    "about": [
     "CN"
    ]
@@ -85616,7 +91992,10 @@ window.WORLD = {
     "url": "https://openstax.org/details/books/world-history-volume-1",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "alignment": {
+    "global_key": "cuneiform-writing"
+   }
   },
   {
    "id": "us-royal-tombs-ur",
@@ -85912,7 +92291,8 @@ window.WORLD = {
     "locator": "p. 94"
    },
    "themes": [
-    "word-power"
+    "word-power",
+    "flood-memory"
    ],
    "emphasis": 4,
    "framing_notes": "A direct, deliberately paired 'In Their Own Words' primary-source comparison — the chapter's clearest illustration of its Egypt/Mesopotamia contrast thesis, letting each civilization's own ancient poetry make the case rather than the textbook's narration.",
@@ -85925,6 +92305,11 @@ window.WORLD = {
     "kind": "official-textbook"
    },
    "status": "verified",
+   "alignment": {
+    "also": [
+     "epic-of-gilgamesh"
+    ]
+   },
    "about": [
     "EG"
    ]
@@ -89472,7 +95857,10 @@ window.WORLD = {
     "url": "https://openstax.org/details/books/world-history-volume-1",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "alignment": {
+    "global_key": "augustus-principate"
+   }
   },
   {
    "id": "us-julio-claudian-succession",
@@ -90446,7 +96834,10 @@ window.WORLD = {
     "year": 2024,
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "alignment": {
+    "global_key": "neolithic-revolution"
+   }
   },
   {
    "id": "us-olmec-civilization-mesoamerica-first",
@@ -91143,6 +97534,9 @@ window.WORLD = {
     "kind": "official-textbook"
    },
    "status": "verified",
+   "alignment": {
+    "global_key": "neolithic-revolution"
+   },
    "about": [
     "EG"
    ]
@@ -92933,7 +99327,10 @@ window.WORLD = {
     "url": "https://openstax.org/details/books/world-history-volume-1",
     "kind": "commercial-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "alignment": {
+    "global_key": "first-fitna-656"
+   }
   },
   {
    "id": "us-wh1-11-sunni-shia-karbala",
@@ -93023,7 +99420,10 @@ window.WORLD = {
     "url": "https://openstax.org/details/books/world-history-volume-1",
     "kind": "commercial-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "alignment": {
+    "global_key": "abbasid-revolution"
+   }
   },
   {
    "id": "us-harsha-buddhist-thanesar",
@@ -93424,6 +99824,9 @@ window.WORLD = {
     "kind": "commercial-textbook"
    },
    "status": "verified",
+   "alignment": {
+    "global_key": "printing-revolution"
+   },
    "about": [
     "CN"
    ]
@@ -94567,6 +100970,9 @@ window.WORLD = {
     "kind": "commercial-textbook"
    },
    "status": "verified",
+   "alignment": {
+    "global_key": "seljuk-rise"
+   },
    "about": [
     "GR",
     "IR",
@@ -95327,7 +101733,10 @@ window.WORLD = {
     "url": "https://openstax.org/details/books/world-history-volume-1",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "alignment": {
+    "global_key": "genghis-unification-1206"
+   }
   },
   {
    "id": "us-wh-rise-temujin-chinggis-khan",
@@ -95374,7 +101783,10 @@ window.WORLD = {
     "url": "https://openstax.org/details/books/world-history-volume-1",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "alignment": {
+    "global_key": "genghis-unification-1206"
+   }
   },
   {
    "id": "us-wh-baljuna-covenant-mongol-unification",
@@ -95421,7 +101833,10 @@ window.WORLD = {
     "url": "https://openstax.org/details/books/world-history-volume-1",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "alignment": {
+    "global_key": "genghis-unification-1206"
+   }
   },
   {
    "id": "us-wh-chinggis-khan-kurultai-1206",
@@ -97712,7 +104127,8 @@ window.WORLD = {
    },
    "status": "verified",
    "alignment": {
-    "wikidata": "Q12548"
+    "wikidata": "Q12548",
+    "global_key": "black-death"
    }
   },
   {
@@ -97771,7 +104187,10 @@ window.WORLD = {
     "url": "https://openstax.org/details/books/world-history-volume-1",
     "kind": "commercial-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "alignment": {
+    "global_key": "black-death"
+   }
   },
   {
    "id": "us-black-death-asia",
@@ -97826,6 +104245,9 @@ window.WORLD = {
     "kind": "commercial-textbook"
    },
    "status": "verified",
+   "alignment": {
+    "global_key": "black-death"
+   },
    "about": [
     "CN",
     "EG"
@@ -101006,7 +107428,10 @@ window.WORLD = {
     "url": "https://openstax.org/details/books/world-history-volume-2",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "alignment": {
+    "global_key": "atlantic-slave-trade"
+   }
   },
   {
    "id": "us-suleiman-ottoman-siege-vienna",
@@ -102302,7 +108727,10 @@ window.WORLD = {
     "url": "https://openstax.org/details/books/world-history-volume-2",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "alignment": {
+    "global_key": "atlantic-slave-trade"
+   }
   },
   {
    "id": "us-treaty-tordesillas-1494-world-division",
@@ -102448,7 +108876,10 @@ window.WORLD = {
     "url": "https://openstax.org/details/books/world-history-volume-2",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "alignment": {
+    "global_key": "conquest-of-peru"
+   }
   },
   {
    "id": "us-columbian-exchange-disease-plants-animals",
@@ -102530,7 +108961,8 @@ window.WORLD = {
     "locator": "p. 176"
    },
    "themes": [
-    "women-rising"
+    "women-rising",
+    "sacred-land"
    ],
    "themes_proposed": [
     "third-gender-respected"
@@ -103343,6 +109775,9 @@ window.WORLD = {
     "kind": "official-textbook"
    },
    "status": "verified",
+   "alignment": {
+    "global_key": "first-opium-war"
+   },
    "about": [
     "CN",
     "IN"
@@ -103395,6 +109830,9 @@ window.WORLD = {
     "kind": "official-textbook"
    },
    "status": "verified",
+   "alignment": {
+    "global_key": "second-opium-war"
+   },
    "about": [
     "CN"
    ]
@@ -103690,6 +110128,9 @@ window.WORLD = {
     "kind": "official-textbook"
    },
    "status": "verified",
+   "alignment": {
+    "global_key": "industrial-revolution"
+   },
    "about": [
     "IN"
    ]
@@ -105867,6 +112308,12 @@ window.WORLD = {
     "kind": "official-textbook"
    },
    "status": "verified",
+   "alignment": {
+    "global_key": "first-opium-war",
+    "also": [
+     "second-opium-war"
+    ]
+   },
    "about": [
     "CN"
    ]
@@ -105963,6 +112410,9 @@ window.WORLD = {
     "kind": "official-textbook"
    },
    "status": "verified",
+   "alignment": {
+    "global_key": "taiping-rebellion"
+   },
    "about": [
     "CN"
    ]
@@ -109924,7 +116374,8 @@ window.WORLD = {
    "alignment": {
     "also": [
      "wwii"
-    ]
+    ],
+    "global_key": "long-march"
    },
    "about": [
     "CN"
@@ -111691,7 +118142,10 @@ window.WORLD = {
    "status": "verified",
    "alignment": {
     "global_key": "cold-war",
-    "wikidata": "Q8683"
+    "wikidata": "Q8683",
+    "also": [
+     "prc-founding-1949"
+    ]
    },
    "about": [
     "CN"
@@ -111992,6 +118446,9 @@ window.WORLD = {
     "kind": "official-textbook"
    },
    "status": "verified",
+   "alignment": {
+    "global_key": "cultural-revolution"
+   },
    "about": [
     "CN"
    ]
@@ -113088,7 +119545,11 @@ window.WORLD = {
    "emphasis": 5,
    "framing_notes": "Treats Deng's economic opening as an unambiguous success story — rising incomes, restored universities, foreign investment — and gives the Tiananmen crackdown a wide range for the death toll ('several hundred to several thousand') without further scrutiny of the gap, closing the chapter on China's ambiguity between prosperity and repression rather than resolving it. Divergence-watch: China's own textbook narrates this era's economic side at length (cn-third-plenum, cn-special-economic-zones-1980) as reform's triumphant turning point; whether and how it narrates June 4th itself is a standing question for the CN-lane audit to confirm, since China's own classroom treatment of Tiananmen is a well-known point of comparative silence.",
    "alignment": {
-    "global_key": "cold-war"
+    "global_key": "cold-war",
+    "also": [
+     "cultural-revolution",
+     "tiananmen-1989"
+    ]
    },
    "source": {
     "title": "World History Volume 2 (OpenStax) (Ch. 14, pp. 598-615)",
@@ -114688,6 +121149,216 @@ window.WORLD = {
    "kind": "event",
    "title": "The Phoenician alphabet",
    "note": "Egypt, Greece, Turkey, and the US all teach the merchants' letters that became everyone's — four classrooms crediting the same small coast with the tool this sentence is written in."
+  },
+  {
+   "key": "first-opium-war",
+   "kind": "event",
+   "wikidata": "Q191282",
+   "title": "First Opium War, 1839-42",
+   "note": "Three books, three vantage points: China teaches Lin Zexu burning the confiscated opium at Humen and the resolve it declared; the US book follows the trade imbalance to the Treaty of Nanjing; India's chapter names what the others don't center — the opium was grown in India, middle leg of a triangular trade that paid for Britain's tea."
+  },
+  {
+   "key": "second-opium-war",
+   "kind": "event",
+   "wikidata": "Q418151",
+   "title": "Second Opium War, 1856-60",
+   "note": "China teaches the burning of the Yuanmingyuan — the wound made visible and kept; the US book records the Convention of Beijing and the treaty system widening."
+  },
+  {
+   "key": "taiping-rebellion",
+   "kind": "event",
+   "wikidata": "Q192408",
+   "title": "Taiping Rebellion, 1851-64",
+   "note": "The deadliest civil war of the nineteenth century, taught by China inside its century of struggle and by the US book as world history."
+  },
+  {
+   "key": "may-fourth-1919",
+   "kind": "event",
+   "wikidata": "Q279790",
+   "title": "May Fourth Movement, 1919",
+   "note": "China teaches its national awakening — students turning a betrayal at Versailles into a movement. India teaches the same day as a generation turning against tradition itself."
+  },
+  {
+   "key": "long-march",
+   "kind": "event",
+   "wikidata": "Q46333",
+   "title": "The Long March, 1934-35",
+   "note": "China teaches survival, victory, and the Long March spirit; the US book maps the strategy of Mao's retreat; India tells the communists' epic — the retreat that saved a revolution."
+  },
+  {
+   "key": "prc-founding-1949",
+   "kind": "event",
+   "wikidata": "Q10872057",
+   "title": "Founding of the People's Republic of China, 1949",
+   "note": "1 October 1949 from three shores: China's own founding moment (the centerpiece of its national-liberation thread), the US book's Cold-War 'loss of China', and India's account of a new republic rising next door."
+  },
+  {
+   "key": "cultural-revolution",
+   "kind": "event",
+   "wikidata": "Q8690",
+   "title": "The Cultural Revolution, 1966-76",
+   "note": "Four books teach it, none gently. China's own: launched against a feared capitalist restoration, 'smash everything', the damage conceded in spare sentences. The US: Red Guards and the Little Red Book. Ethiopia: zeal recaptured, rivals removed. India: ideology set against expertise, and the price."
+  },
+  {
+   "key": "tiananmen-1989",
+   "kind": "event",
+   "wikidata": "Q99717",
+   "title": "Tiananmen Square, 1989",
+   "note": "India teaches the protests and their suppression twice over — in narrative and again in its timeline; the US and Mexican books teach the crackdown inside Deng's reform era. China's current textbooks do not teach the event; the omission is part of the record."
+  },
+  {
+   "key": "perry-expedition-1853",
+   "kind": "event",
+   "wikidata": "Q7169780",
+   "title": "Perry's black ships, 1853",
+   "note": "Japan teaches the black ships arriving at its own shore and the treaty ports that followed; India teaches the same expedition as the shove that toppled a 250-year order."
+  },
+  {
+   "key": "genghis-unification-1206",
+   "kind": "event",
+   "wikidata": "Q12557",
+   "title": "Temujin unites the Mongols, 1206",
+   "note": "The US book follows the boy — enslaved, his wife stolen, sworn to Jamukha and then against him; India follows the statesman — the decimal army, a confederation proclaimed at the Onon. Both end at the same kurultai, with the same title: Universal Ruler."
+  },
+  {
+   "key": "first-fitna-656",
+   "kind": "event",
+   "wikidata": "Q1417059",
+   "title": "The First Fitna, 656-661",
+   "note": "Islam's first civil war in three registers: the US book's Battle of the Camel with Aisha leading; Iran's account of Uthman's turning and the people's oath to Ali; India's arc from assassination through Siffin to the Umayyads."
+  },
+  {
+   "key": "black-death",
+   "kind": "event",
+   "wikidata": "Q42005",
+   "title": "The Black Death, 1346-53",
+   "note": "Greece teaches the plague as feudalism's crisis; India as devastation that remade labour and wages; the US book gives it three tellings — Asia, Europe, and the historians' duel over where it began."
+  },
+  {
+   "key": "epic-of-gilgamesh",
+   "kind": "event",
+   "wikidata": "Q8272",
+   "title": "The Epic of Gilgamesh",
+   "note": "The first epic, taught on five shores: Greece and Mexico as the birth of literature; China alongside the cuneiform that carried it; the US in a duel of flood stories; India in a single image — a king consoled by the wall his city built."
+  },
+  {
+   "key": "cuneiform-writing",
+   "kind": "event",
+   "wikidata": "Q401",
+   "title": "The invention of writing in Mesopotamia",
+   "note": "Writing itself: the US teaches Sumer's path from tokens to tablets; China pairs the script with the epic it preserved; India retells the legend of Enmerkar — words first written because a messenger's mouth grew weary."
+  },
+  {
+   "key": "augustus-principate",
+   "kind": "event",
+   "wikidata": "Q206414",
+   "title": "Augustus establishes the Principate, 27 BCE",
+   "note": "Greece names the trick — monarchy concealed behind republican titles; China teaches the republic's fall; the US the empire's founding; India the professional army and the long peace that followed."
+  },
+  {
+   "key": "abbasid-revolution",
+   "kind": "event",
+   "wikidata": "Q5933860",
+   "title": "The Abbasid Revolution, 750",
+   "note": "The US book teaches the revolution and the founding of Baghdad; India the caliphate's centre of gravity shifting east."
+  },
+  {
+   "key": "translation-movement",
+   "kind": "event",
+   "wikidata": "Q33018",
+   "title": "The House of Wisdom and the translation movement",
+   "note": "Four books, each claiming a different debt: Greece — they preserved our books; Iran — science flowered in Baghdad; Turkey — the institution itself; India — Greek philosophy carried into Arabic."
+  },
+  {
+   "key": "ibn-sina-canon",
+   "kind": "event",
+   "wikidata": "Q466060",
+   "title": "Ibn Sina and the Canon of Medicine",
+   "note": "India teaches the Canon of Medicine (and Khayyam's deathbed toothpick); Iran parades Ibn Sina among the giants of its golden age and asks students whether the name is deserved."
+  },
+  {
+   "key": "shahnama-firdausi",
+   "kind": "event",
+   "wikidata": "Q8279",
+   "title": "Firdausi's Shahnama",
+   "note": "Iran's most cherished story — the epic that saved Persian — taught also in India: thirty years to write, and the language lived."
+  },
+  {
+   "key": "seljuk-rise",
+   "kind": "event",
+   "wikidata": "Q3708094",
+   "title": "The rise of the Seljuks, 1040-1071",
+   "note": "Iran and Turkey both teach Dandanqan (1040) — the same battle from opposite ends of its consequence; India the caliph handing Tughril Beg the sultan's title (1055); the US book the road on to Anatolia."
+  },
+  {
+   "key": "abd-al-malik-reforms",
+   "kind": "event",
+   "wikidata": "Q36788",
+   "title": "Abd al-Malik's reforms",
+   "note": "Egypt teaches the Arabization of the diwans; India the same caliph's Islamic coinage, Arabic administration, and the Dome of the Rock."
+  },
+  {
+   "key": "trail-of-tears",
+   "kind": "event",
+   "wikidata": "Q750448",
+   "title": "The Trail of Tears, 1838-39",
+   "note": "America's removal of the Cherokee, taught by three countries: the US book with Worcester v. Georgia and the ruling Jackson would not enforce; Japan inside Manifest Destiny's westward march; India as the archetype of a continent's displacement."
+  },
+  {
+   "key": "california-gold-rush",
+   "kind": "event",
+   "wikidata": "Q17550",
+   "title": "The California Gold Rush, 1848",
+   "note": "The US teaches the rush that transformed the West; India teaches the same rush as the frontier's closing act over native land."
+  },
+  {
+   "key": "pontiac-rebellion",
+   "kind": "event",
+   "wikidata": "Q179077",
+   "title": "Pontiac's War, 1763",
+   "note": "The US pairs the uprising with the Proclamation Line it forced; India teaches Pontiac as a great native confederation against the British."
+  },
+  {
+   "key": "conquest-of-peru",
+   "kind": "event",
+   "wikidata": "Q636771",
+   "title": "The conquest of the Inca Empire, 1532",
+   "note": "Pizarro and Atahualpa at Cajamarca, taught by the US and India — ambush, ransom, and an empire of roads and quipus ended."
+  },
+  {
+   "key": "atlantic-slave-trade",
+   "kind": "event",
+   "wikidata": "Q10701282",
+   "title": "The Atlantic slave trade",
+   "note": "Four books, one crime: Ethiopia names it a crime against humanity; Japan teaches Europe's prosperity as Africa's devastation; the US traces it from Portugal's first voyages through Equiano's own words; India follows it to Brazil's plantations."
+  },
+  {
+   "key": "neolithic-revolution",
+   "kind": "event",
+   "wikidata": "Q180548",
+   "title": "The Neolithic Revolution",
+   "note": "Farming's invention taught as many inventions: the US book in the Fertile Crescent, in Africa, and again — independently — in the Americas; Ethiopia through its own enset and teff; India as the long shift from foraging."
+  },
+  {
+   "key": "paleolithic-cave-art",
+   "kind": "event",
+   "wikidata": "Q214334",
+   "title": "Paleolithic cave art",
+   "note": "The US teaches painted caves and Venus figurines; India teaches Altamira through the five-year-old who looked up from the cave floor and said 'Look, Papa, oxen!'"
+  },
+  {
+   "key": "human-origins",
+   "kind": "event",
+   "wikidata": "Q83944",
+   "title": "Human origins: the fossil record",
+   "note": "The deep-time thread. Ethiopia teaches Lucy — Dinqnesh, 'you are marvelous' — as the Horn's own daughter; the US teaches her discovery and Homo erectus caring for its weak; India teaches the Neanderthal skull of 1856, Olduvai 1959, Laetoli's footprints, and the debate over where we all began."
+  },
+  {
+   "key": "printing-revolution",
+   "kind": "event",
+   "wikidata": "Q144334",
+   "title": "The printed book",
+   "note": "China traces one chain from Cai Lun through Bi Sheng to Gutenberg; the US teaches the Diamond Sutra; Greece and India teach Gutenberg's press — and what cheap books did to authority everywhere."
   }
  ],
  "mined": {

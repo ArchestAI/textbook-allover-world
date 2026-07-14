@@ -1,0 +1,326 @@
+{
+ "_note": "REAL EXTRACTION from NCERT 'Themes in World History' (Class XI), Theme 5: Changing Cultural Traditions — the revival of Italian city-states, humanism, Renaissance art, the printing press, the Protestant Reformation, and the Scientific Revolution (pp. 106-122). Extracted 2026-07-14 (deepseek Tier-1 draft; Tier-3 audited — one authored addition, in-protestant-reformation, filling a section the draft had dropped after repeated quote failures); quotes verbatim with printed-page locators.",
+ "events": [
+  {
+   "id": "in-italian-city-states-revival",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "Revival of Italian City-States and Urban Culture",
+    "local": "Revival of Italian City-States and Urban Culture"
+   },
+   "date": {
+    "start": 1300,
+    "end": 1500,
+    "precision": "century",
+    "display": "14th–15th centuries"
+   },
+   "location": [
+    "Italian towns: Florence, Venice, Genoa, Rome"
+   ],
+   "actors": [
+    "Cardinal Gasparo Contarini",
+    "merchants",
+    "bankers",
+    "citizens"
+   ],
+   "summary_as_taught": "After the fall of the Roman Empire, Italian towns revived through trade with the Byzantine Empire and Islamic countries, becoming independent city-states. Unlike feudal Europe, these towns had active citizen participation, with merchants and bankers governing. The idea of citizenship struck root, even under despots. This urban culture set the stage for the Renaissance.",
+   "quote": {
+    "text": "to come to the institution of our Venetian commonwealth, the whole authority of the city…is in that council, into which all the gentlemen of the City being once past the age of 25 years are admitted.",
+    "translation_en": "",
+    "locator": "p. 108"
+   },
+   "themes": [
+    "golden-age"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter stresses the unique political and social environment of Italian city-states, emphasizing citizen participation and the pride of townspeople. It also highlights the role of commerce and the absence of strong feudal lords or clergy dominance.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 106-122)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs105.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "renaissance"
+   }
+  },
+  {
+   "id": "in-humanism-petrarch",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "Petrarch and the Birth of Humanism",
+    "local": "Petrarch and the Birth of Humanism"
+   },
+   "date": {
+    "start": 1341,
+    "precision": "year",
+    "display": "1341 (Petrarch crowned Poet Laureate); broader 14th century"
+   },
+   "location": [
+    "Florence",
+    "Padua",
+    "Rome"
+   ],
+   "actors": [
+    "Francesco Petrarch",
+    "Giovanni Pico della Mirandola"
+   ],
+   "summary_as_taught": "Petrarch stressed the importance of a close reading of ancient authors, seeing antiquity as a distinctive civilisation. This educational programme, later labelled 'humanism', emphasized skills developed through discussion and debate. Humanist subjects were introduced in universities, focusing on grammar, rhetoric, poetry, history, and moral philosophy, not drawn from religion.",
+   "quote": {
+    "text": "For [Plato and Aristotle] it was certain that, for the attainment of the knowledge of truth they were always seeking for themselves, nothing is better than to attend as often as possible the exercise of debate.",
+    "translation_en": "",
+    "locator": "p. 109"
+   },
+   "themes": [
+    "knowledge-quest"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter presents humanism as a revolutionary break from medieval church-dominated thought. It highlights the importance of classical texts and the role of debate, but also notes that humanists later exaggerated the 'darkness' of the Middle Ages.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 106-122)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs105.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "renaissance"
+   }
+  },
+  {
+   "id": "in-artists-realism",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "Artists and Realism: The New Artistic Culture",
+    "local": "Artists and Realism: The New Artistic Culture"
+   },
+   "date": {
+    "start": 1400,
+    "end": 1600,
+    "precision": "century",
+    "display": "15th–16th centuries"
+   },
+   "location": [
+    "Italy: Florence, Rome"
+   ],
+   "actors": [
+    "Donatello",
+    "Michelangelo Buonarroti",
+    "Leonardo da Vinci",
+    "Albrecht Durer",
+    "Andreas Vesalius"
+   ],
+   "summary_as_taught": "Artists were inspired by Roman remains and studied anatomy and geometry to achieve lifelike realism. They dissected bodies, studied perspective and light, and used oil paint. The chapter emphasizes that the work of artists like Leonardo and Michelangelo combined science and art, leading to a new 'realism' that continued until the nineteenth century.",
+   "quote": {
+    "text": "'Art' is embedded in nature; he who can extract it, has it… Moreover, you may demonstrate much of your work by geometry.",
+    "translation_en": "",
+    "locator": "p. 111"
+   },
+   "themes": [
+    "art-soul",
+    "knowledge-quest"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter highlights the scientific basis of Renaissance art (anatomy, geometry, physics) and the influence of Chinese and Persian art via the Mongols. It also notes that artists became known individually, not just as guild members.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 106-122)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs105.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "renaissance"
+   }
+  },
+  {
+   "id": "in-printing-revolution-gutenberg",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "The Printing Revolution: Gutenberg's Press",
+    "local": "The Printing Revolution: Gutenberg's Press"
+   },
+   "date": {
+    "start": 1455,
+    "precision": "year",
+    "display": "1455"
+   },
+   "location": [
+    "Mainz, Germany"
+   ],
+   "actors": [
+    "Johannes Gutenberg"
+   ],
+   "summary_as_taught": "The invention of printing was the greatest revolution of the sixteenth century, with Europeans indebted to Chinese technology and Mongol intermediaries. In 1455, Gutenberg printed 150 copies of the Bible. Printed books allowed ideas to travel rapidly, enabling humanist culture to spread across Europe and developing the reading habit.",
+   "quote": {
+    "text": "This was because of the greatest revolution of the sixteenth century – the mastery of the technology of printing.",
+    "translation_en": "",
+    "locator": "p. 113"
+   },
+   "themes": [],
+   "emphasis": 5,
+   "framing_notes": "The chapter credits Chinese and Mongol influences for printing technology, but focuses on its European impact. It stresses how printing enabled the spread of humanist ideas and made books accessible to many, a key factor in the Renaissance's expansion.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 106-122)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs105.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "printing-revolution"
+   }
+  },
+  {
+   "id": "in-women-aspirations-renaissance",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "Women's Aspirations in the Renaissance: Cassandra Fedele and Isabella d'Este",
+    "local": "Women's Aspirations in the Renaissance: Cassandra Fedele and Isabella d'Este"
+   },
+   "date": {
+    "start": 1400,
+    "end": 1600,
+    "precision": "century",
+    "display": "15th–16th centuries"
+   },
+   "location": [
+    "Venice, Mantua"
+   ],
+   "actors": [
+    "Cassandra Fedele",
+    "Isabella d'Este",
+    "Balthasar Castiglione"
+   ],
+   "summary_as_taught": "The new ideal of individuality largely excluded women, but a few women like Cassandra Fedele questioned this. She argued that women should embrace humanist studies despite no reward or dignity. Isabella d'Este ruled Mantua and her court was famed for intellectual brilliance. Women's writings criticized the republic for limiting freedom to men's desires.",
+   "quote": {
+    "text": "'Even though the study of letters promises and offers no reward for women and no dignity', wrote the Venetian Cassandra Fedele (1465-1558), 'every woman ought to seek and embrace these studies.'",
+    "translation_en": "",
+    "locator": "p. 115"
+   },
+   "themes": [
+    "women-rising"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The chapter acknowledges the limited public role of women but highlights exceptions. It includes both women's own voices (Fedele) and a male perspective (Castiglione). The treatment is balanced, noting that in merchant families women had more public roles.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 106-122)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs105.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "renaissance"
+   }
+  },
+  {
+   "id": "in-protestant-reformation",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "The Protestant Reformation: Luther's Break with Rome",
+    "local": "The Protestant Reformation: Luther's Break with Rome"
+   },
+   "date": {
+    "start": 1517,
+    "end": 1525,
+    "precision": "year",
+    "display": "1517 (Luther's campaign) to the 1525 peasant uprising"
+   },
+   "location": [
+    "Wittenberg, Germany",
+    "Switzerland"
+   ],
+   "actors": [
+    "Martin Luther",
+    "Ulrich Zwingli",
+    "Jean Calvin",
+    "William Tyndale"
+   ],
+   "summary_as_taught": "In 1517, the German monk Martin Luther launched a campaign against the Catholic Church, arguing that a person did not need priests to establish contact with God and that faith alone could guide a believer to heaven. This movement, the Protestant Reformation, broke the German and Swiss churches from Rome's authority, carried further by Zwingli and Calvin, while more radical reformers fused salvation with an end to feudal oppression, appealing to peasants. The chapter notes Luther himself called on German rulers to suppress the resulting peasants' rebellion, which they crushed in 1525, even as the Catholic Church began to reform itself from within, founding the Jesuits in 1540.",
+   "quote": {
+    "text": "In 1517, a young German monk called Martin Luther (1483-1546) launched a campaign against the Catholic Church and argued that a person did not need priests to establish contact with God.",
+    "translation_en": "",
+    "locator": "p. 116"
+   },
+   "themes": [
+    "reform"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter roots the Reformation in humanist textual criticism — scholars exposed the 'Donation of Constantine', the document underpinning clerical power, as a forgery — and in the printed vernacular Bible letting ordinary Christians judge Church practice like the sale of indulgences for themselves. It notes Luther opposed the radical Peasants' War his ideas helped inspire, and treats the Catholic Church's own internal reform (the Jesuits) as a parallel response, without dwelling on the era's violence.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 106-122)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs105.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "protestant-reformation"
+   }
+  },
+  {
+   "id": "in-copernican-revolution",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "The Copernican Revolution: A Sun-Centred Universe",
+    "local": "The Copernican Revolution: A Sun-Centred Universe"
+   },
+   "date": {
+    "start": 1543,
+    "precision": "year",
+    "display": "1543 (publication of De revolutionibus)"
+   },
+   "location": [
+    "Poland, Germany, Italy"
+   ],
+   "actors": [
+    "Nicolaus Copernicus",
+    "Johannes Kepler",
+    "Galileo Galilei",
+    "Isaac Newton"
+   ],
+   "summary_as_taught": "Copernicus asserted that the planets, including Earth, rotate around the sun, contradicting the Church's geocentric view. This sparked the Scientific Revolution. Kepler showed elliptical orbits, Galileo confirmed through observation and experiment, and Newton formulated gravitation. The chapter notes that Galileo remarked the Bible does not say much on how the heavens work.",
+   "quote": {
+    "text": "Galileo once remarked that the Bible that lights the road to heaven does not say much on how the heavens work.",
+    "translation_en": "",
+    "locator": "p. 118"
+   },
+   "themes": [
+    "knowledge-quest",
+    "critical-eye"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter presents this as a turning point where knowledge based on observation and experiment replaced belief. It emphasizes the courage of scientists like Copernicus and the gradual acceptance of heliocentrism. The debt to Arab scholars is also noted.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 106-122)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs105.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  }
+ ]
+}

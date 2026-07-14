@@ -1,0 +1,320 @@
+{
+ "_note": "Tier-3 audited (Claude); title.local set equal to title.en; new event in-third-order-peasants-serfs authored to cover the unrepresented 'Third Order: Peasants, Free and Unfree' section; forced/mistagged themes removed (duty-rules from three-orders-ideology, never-again from black-death); quote fixes: cathedral-suger trimmed under the 350-char cap (kept the stained-glass segment), new-monarchies restored the silently-dropped '(see Theme 3)' cross-reference as an explicit [...] omission marker; actor fix: dropped 'Harold Godwinson' from norman-conquest-1066 (never named in the unit text, replaced with 'the Saxon king of England').",
+ "events": [
+  {
+   "id": "in-three-orders-ideology",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "The ideology of the three orders: clergy, nobility, and peasantry",
+    "local": "The ideology of the three orders: clergy, nobility, and peasantry"
+   },
+   "date": {
+    "start": 900,
+    "end": 1200,
+    "precision": "era",
+    "display": "10th–12th centuries"
+   },
+   "location": [
+    "France",
+    "Western Europe"
+   ],
+   "actors": [
+    "the clergy",
+    "the nobility",
+    "the peasantry",
+    "Abbess Hildegard of Bingen"
+   ],
+   "summary_as_taught": "French priests developed the concept that society was divided into three orders: those who pray (clergy), those who fight (nobility), and those who work (peasantry). This ideology, reinforced by church teachings, presented social hierarchy as divine will. Abbess Hildegard of Bingen argued that distinctions among people were necessary to prevent chaos, yet all were loved by God.",
+   "quote": {
+    "text": "Who would think of herding his entire cattle in one stable – cows, donkeys, sheep, goats, without difference? Therefore it is necessary to establish difference among human beings, so that they do not destroy each other …",
+    "translation_en": "",
+    "locator": "p. 88"
+   },
+   "themes": [],
+   "emphasis": 4,
+   "framing_notes": "The chapter presents the three orders as a stable medieval worldview, but also shows how it was challenged by economic and social changes. The ideology is taught as a framework for understanding feudal society, with the Hildegard quote used to illustrate the religious justification of inequality.",
+   "themes_proposed": [
+    "ordained-hierarchy"
+   ],
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 86-105)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs104.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "in-norman-conquest-1066",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "1066: The Norman Conquest introduces feudalism to England",
+    "local": "1066: The Norman Conquest introduces feudalism to England"
+   },
+   "date": {
+    "start": 1066,
+    "precision": "year",
+    "display": "1066"
+   },
+   "location": [
+    "England"
+   ],
+   "actors": [
+    "William, Duke of Normandy",
+    "the Saxon king of England",
+    "Norman nobles",
+    "Anglo-Saxon peasants"
+   ],
+   "summary_as_taught": "In the eleventh century, William, Duke of Normandy, crossed the English Channel and defeated the Saxon king of England. He then mapped the land and distributed it to 180 Norman nobles, who became the king's chief tenants. This established feudalism in England, with Anglo-Saxon peasants reduced to tenants of various landholders.",
+   "quote": {
+    "text": "William I had the land mapped, and distributed it in sections to 180 Norman nobles who had migrated with him.",
+    "translation_en": "",
+    "locator": "p. 93"
+   },
+   "themes": [
+    "state-building"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The chapter presents the Norman Conquest as a pivotal event that introduced feudalism to England. It notes that after this, France and England were often at war. The emphasis is on the systematic reorganization of land and society.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 86-105)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs104.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "in-third-order-peasants-serfs",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "The Third Order: free peasants and unfree serfs",
+    "local": "The Third Order: free peasants and unfree serfs"
+   },
+   "date": {
+    "start": 900,
+    "end": 1300,
+    "precision": "era",
+    "display": "9th–13th centuries"
+   },
+   "location": [
+    "Western Europe (France, England)"
+   ],
+   "actors": [
+    "free peasants",
+    "serfs",
+    "lords of the manor"
+   ],
+   "summary_as_taught": "Beneath the clergy and the nobility, the chapter turns to the peasantry — 'the vast majority of people' who sustained the first two orders — and draws out two distinct conditions. Free peasants held their farms as tenants, owing the lord military service and several days each week of unpaid labour ('labour-rent'), and paid a royal tax (the taille) from which clergy and nobles were exempt. Serfs were bound more tightly still: unwaged, unable to leave the estate without the lord's permission, and dependent on his monopolies over the mill, oven and wine-press for the basics of daily life — even needing his consent, on payment of a fee, to marry.",
+   "quote": {
+    "text": "Serfs could use only their lord’s mill to grind their flour, his oven to bake their bread, and his wine-presses to distil wine and beer.",
+    "translation_en": "",
+    "locator": "p. 92"
+   },
+   "themes": [
+    "common-life"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter draws a careful legal distinction rather than a single oppression narrative: free peasants owed defined, limited obligations, while serfs' total dependence on the lord's monopolies is itemised almost as an inventory of unfreedom. This granular, documentary approach (citing Marc Bloch's village-level scholarship earlier in the chapter) is characteristic of the unit's socioeconomic-historian method.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 86-105)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs104.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "in-cathedral-building-suger",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "12th-century cathedral-building: Abbot Suger and the Abbey of St Denis",
+    "local": "12th-century cathedral-building: Abbot Suger and the Abbey of St Denis"
+   },
+   "date": {
+    "start": 1140,
+    "end": 1151,
+    "precision": "year",
+    "display": "c. 1140–1151"
+   },
+   "location": [
+    "St Denis, near Paris",
+    "France"
+   ],
+   "actors": [
+    "Abbot Suger",
+    "craftsmen",
+    "stonemasons",
+    "goldsmiths"
+   ],
+   "summary_as_taught": "From the twelfth century, large cathedrals were built in France, with the Abbey of St Denis a notable example. Abbot Suger oversaw its expansion, describing how the church was enlarged and adorned with stained-glass windows made by master craftsmen from many regions. Cathedrals became centres of pilgrimage and community life, and their stained glass narrated Bible stories that illiterate people could 'read'.",
+   "quote": {
+    "text": "We also caused to be painted, by the exquisite hands of many masters from different regions, a splendid variety of new windows…",
+    "translation_en": "",
+    "locator": "p. 96"
+   },
+   "themes": [
+    "builders",
+    "art-soul"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter highlights cathedral-building as a collaborative effort involving all social classes, with Abbot Suger's account providing a vivid first-person perspective. The stained glass is noted for its role in teaching biblical stories to illiterate people.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 86-105)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs104.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "in-black-death-1347",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "The Black Death (1347–1350): devastation and social change",
+    "local": "The Black Death (1347–1350): devastation and social change"
+   },
+   "date": {
+    "start": 1347,
+    "end": 1350,
+    "precision": "year",
+    "display": "1347–1350"
+   },
+   "location": [
+    "Western Europe"
+   ],
+   "actors": [
+    "Giovanni Boccaccio",
+    "the European population"
+   ],
+   "summary_as_taught": "The bubonic plague, known as the Black Death, struck Western Europe between 1347 and 1350, killing an estimated 20% of the population. Cities and monasteries were hit hardest. The catastrophe caused immense social dislocation: labour shortages led to higher wages, agricultural prices dropped, and feudal relations were strained. The plague is described through Boccaccio's eyewitness account of mass death and burial.",
+   "quote": {
+    "text": "How many valiant men, how many fair ladies, (had) breakfast with their kinfolk and the same night supped with their ancestors in the next world! The condition of the people was pitiable to behold.",
+    "translation_en": "",
+    "locator": "p. 98"
+   },
+   "themes": [
+    "endurance"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The Black Death is presented as a turning point that accelerated the decline of feudalism. The chapter stresses both the human tragedy and the economic consequences, using Boccaccio's dramatic quote to evoke the horror. It notes that population declined from 73 million to 45 million.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 86-105)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs104.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "black-death"
+   }
+  },
+  {
+   "id": "in-peasant-revolt-1381",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "The Peasants' Revolt of 1381 in England",
+    "local": "The Peasants' Revolt of 1381 in England"
+   },
+   "date": {
+    "start": 1381,
+    "precision": "year",
+    "display": "1381"
+   },
+   "location": [
+    "England",
+    "Flanders",
+    "France"
+   ],
+   "actors": [
+    "English peasants",
+    "French peasants",
+    "Flemish peasants"
+   ],
+   "summary_as_taught": "After the Black Death, lords tried to revive labour services, sparking violent peasant revolts across Europe. In 1323 in Flanders, 1358 in France, and 1381 in England, peasants rose up. Though crushed, these revolts were intense in regions that had prospered earlier. The chapter argues that the peasant opposition prevented the full restoration of old feudal privileges.",
+   "quote": {
+    "text": "Though these rebellions were ruthlessly crushed, it is significant that they occurred with the most violent intensity in those areas which had experienced the prosperity of the economic expansion – a sign that peasants were attempting to protect the gains they had made in previous centuries.",
+    "translation_en": "",
+    "locator": "p. 99"
+   },
+   "themes": [
+    "justice-cry"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter presents peasant revolts as a defensive reaction to noble attempts to reverse economic gains. It emphasizes that even in defeat, the revolts ensured feudalism could not be reimposed entirely, showing the agency of the lower orders.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 86-105)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs104.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "in-new-monarchies",
+   "country": "IN",
+   "subject": "world-history",
+   "title": {
+    "en": "The rise of new monarchies in the fifteenth and sixteenth centuries",
+    "local": "The rise of new monarchies in the fifteenth and sixteenth centuries"
+   },
+   "date": {
+    "start": 1461,
+    "end": 1559,
+    "precision": "decade",
+    "display": "1461–1559"
+   },
+   "location": [
+    "France",
+    "Spain",
+    "England",
+    "Austria",
+    "Portugal"
+   ],
+   "actors": [
+    "Louis XI of France",
+    "Henry VII of England",
+    "Ferdinand and Isabella of Spain",
+    "Maximilian of Austria"
+   ],
+   "summary_as_taught": "In the fifteenth and sixteenth centuries, European kings strengthened their military and financial power, creating what historians call 'new monarchies'. They raised standing armies, established permanent bureaucracies, and national taxation. By dispensing with feudal levies and using gunpowder, they overcame aristocratic resistance and centralized authority.",
+   "quote": {
+    "text": "Rulers dispensed with the system of feudal levies for their armies and introduced professionally trained infantry equipped with guns and siege artillery [...] directly under their control.",
+    "translation_en": "",
+    "locator": "p. 101"
+   },
+   "themes": [
+    "state-building"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter presents the rise of new monarchies as the political culmination of the social and economic changes discussed earlier. It notes that the nobility survived by transforming into loyalists, and that monarchs relied on non-aristocratic money from merchants and bankers. The contrasting paths of France and England are highlighted.",
+   "source": {
+    "title": "Themes in World History (NCERT Class XI) (pp. 86-105)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XI",
+    "url": "https://ncert.nic.in/textbook/pdf/kehs104.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  }
+ ]
+}

@@ -47,7 +47,10 @@
       "status": "verified",
       "alignment": {
         "global_key": "cold-war",
-        "wikidata": "Q8683"
+        "wikidata": "Q8683",
+        "also": [
+          "prc-founding-1949"
+        ]
       }
     },
     {
@@ -338,7 +341,10 @@
         "url": "https://openstax.org/details/books/world-history-volume-2",
         "kind": "official-textbook"
       },
-      "status": "verified"
+      "status": "verified",
+      "alignment": {
+        "global_key": "cultural-revolution"
+      }
     }
   ]
 }

@@ -194,7 +194,10 @@
     "url": "http://chap.sch.ir/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "alignment": {
+    "global_key": "shahnama-firdausi"
+   }
   },
   {
    "id": "ir-scientific-flourishing",
@@ -245,7 +248,12 @@
     "url": "http://chap.sch.ir/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "alignment": {
+    "also": [
+     "ibn-sina-canon"
+    ]
+   }
   },
   {
    "id": "ir-maritime-trade",
