@@ -39,8 +39,11 @@
    "emphasis": 5,
    "framing_notes": "Emphasizes internal decay — shortages, bureaucratization, corrupt socialist leaders, the questioning generation of 1968 — as the cause of collapse; Reagan, NATO and Western pressure are absent. Unique: the section 'Fin del mundo bipolar' immediately undercuts the victor, calling the US triumph 'poco merecido' and framing its interventions to 'implant democracies' as pretexts for predominance, then poses rhetorical questions inviting students to doubt the unipolar order. Human detail (the toilet-paper joke, the bread lines) carries the emotional weight.",
    "alignment": {
-    "global_key": "cold-war",
-    "wikidata": "Q8683"
+    "global_key": "berlin-wall",
+    "wikidata": "Q8683",
+    "also": [
+     "cold-war"
+    ]
    },
    "source": {
     "title": "Historia Universal Contemporánea (Telebachillerato Comunitario, SEP) — Reflexionas acerca de los procesos históricos actuales en el entorno mundial (I)",
@@ -97,7 +100,10 @@
     "url": "https://libros.conaliteg.gob.mx/TB6HA.htm",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "alignment": {
+    "global_key": "gulf-war-1991"
+   }
   },
   {
    "id": "mx-china-economic-reforms",
@@ -282,7 +288,10 @@
     "url": "https://libros.conaliteg.gob.mx/TB6HA.htm",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "alignment": {
+    "global_key": "european-union"
+   }
   }
  ]
 }

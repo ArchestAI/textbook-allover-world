@@ -1,0 +1,288 @@
+{
+ "_note": "LLM-DRAFT extraction by deepseek/deepseek-v4-flash; mechanically validated (quotes verbatim, vocab, schema). Tier-3 audited by Claude (A5, 2026-07-15): the drafter had dropped ALL quotes from every event to dodge a length-validator failure on one event, rather than trimming it — auditor added a verbatim, length-compliant quote to all 5 events, drawn from the chapter's own embedded documents (Bismarck's 1899 memoir, Cristina Belgiojoso's 1848 Revue des Deux Mondes piece, Jessie White Mario's eyewitness account, Bismarck's 1862 'iron and blood' speech, Pashko Vasa's Albanian poem). Removed two outside-knowledge injections not grounded in the chapter text: a specific 'January 18, 1871' proclamation date (chapter only ever says '1871') and a named 'Treaty of Turin' / 'Rome (negotiations)' detail the chapter never states (dropped the fabricated Rome location from event 2). Subject reclassified world-history for the Italian-unification, German-unification and unification-limits events (Italy's and Germany's own nation-building, even though this French textbook narrates its diplomatic angle on them) — Napoleon III's own policy and the Nice/Savoy annexation stay national-history (France's own story). Theme fixes: dropped mistagged 'taught-the-world' (event 1 has no clear thematic fit — left empty rather than forced), swapped 'state-building' for 'critical-eye' (event 2 — the textbook's own point is document-criticism of a stage-managed plebiscite, not institution-building), dropped 'state-building' as an over-tag on event 4 (unification alone is the textbook's own emphasis). Added themes_proposed 'irredentism' on event 5 for the frustrated-minorities thread. Actors anglicized (Camillo Benso, Count of Cavour; Victor Emmanuel II). source.kind corrected to commercial-textbook. Divergence-watch: Napoleon III's Mexican intervention (taught by Mexico as 'French Intervention and the Second Mexican Empire') is absent from this chapter's Europe-only telling of his reign; Italian and German unification are each also taught by Greece, the US and Ethiopia with no shared alignment key registered yet — flagged for consolidation. status: verified.",
+ "extractor": {
+  "provider": "deepseek",
+  "model": "deepseek-v4-flash",
+  "attempts": [
+   {
+    "round": 0,
+    "usage": {
+     "prompt_tokens": 14599,
+     "completion_tokens": 4350,
+     "total_tokens": 18949,
+     "prompt_tokens_details": {
+      "cached_tokens": 256
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 1031
+     },
+     "prompt_cache_hit_tokens": 256,
+     "prompt_cache_miss_tokens": 14343
+    },
+    "secs": 33.8,
+    "problems": [
+     "fr-italian-unification: quote too long (644 chars, max 350) — trim it",
+     "fr-limits-unification: theme 'nationalism' is not in schema/themes.md vocabulary",
+     "fr-limits-unification: theme 'frustration' is not in schema/themes.md vocabulary"
+    ]
+   },
+   {
+    "round": 1,
+    "usage": {
+     "prompt_tokens": 14677,
+     "completion_tokens": 2713,
+     "total_tokens": 17390,
+     "prompt_tokens_details": {
+      "cached_tokens": 14592
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 346
+     },
+     "prompt_cache_hit_tokens": 14592,
+     "prompt_cache_miss_tokens": 85
+    },
+    "secs": 21.8,
+    "problems": []
+   }
+  ]
+ },
+ "events": [
+  {
+   "id": "fr-napoleon-iii-nationalities",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "Napoleon III and the Principle of Nationalities (1852-1870)",
+    "local": "Napoléon III et le jeu des nationalités en Europe (1852-1870)"
+   },
+   "date": {
+    "start": 1852,
+    "end": 1870,
+    "precision": "year",
+    "display": "1852–1870"
+   },
+   "location": [
+    "France",
+    "Europe (Crimea, Italy, Romania, etc.)"
+   ],
+   "actors": [
+    "Napoleon III",
+    "Count Walewski",
+    "Italian nationalists",
+    "Romanian nationalists"
+   ],
+   "summary_as_taught": "Napoleon III revived the French revolutionary principle of self-determination to bolster his domestic popularity and assert French power in Europe. He hosted nationalist exiles in Paris, supported uprisings in Italy and Romania, and organized the Congress of Paris in 1856 to reposition France as the arbiter of Europe. However, his policy ultimately backfired when German and Italian unification produced states that eclipsed France.",
+   "quote": {
+    "text": "Je n'en avais aucun doute : une guerre entre la France et l'Allemagne était nécessaire avant que la construction d'une Allemagne unie ne soit possible.",
+    "translation_en": "I had no doubt: a war between France and Germany was necessary before the construction of a united Germany could be possible.",
+    "locator": "Cours — Napoléon III et le jeu des nationalités en Europe (1852-1870) — https://www.lelivrescolaire.fr/page/6760084 (Doc. 4, manuel p. 142)"
+   },
+   "themes": [],
+   "emphasis": 4,
+   "framing_notes": "The textbook presents Napoleon III's support for nationalities as a double-edged sword: it initially enhanced French prestige but eventually led to French isolation and the loss of Alsace-Lorraine. The emphasis is on French agency and miscalculation — the chosen document is Bismarck's own retrospective admission that a Franco-German war was already inevitable. Divergence-watch: this Europe-only account of Napoleon III's nationalities policy omits his contemporaneous, costlier intervention in Mexico (1862-1867), which Mexico's own textbook records as the 'French Intervention and the Second Mexican Empire.'",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 5 — La France et la construction de nouveaux États (pp. 138-151)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "1re",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-nice-savoie-annexation",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "The Annexation of Nice and Savoy to France (1858-1860)",
+    "local": "Le rattachement de Nice et de la Savoie à la France (1858-1860)"
+   },
+   "date": {
+    "start": 1858,
+    "end": 1860,
+    "precision": "year",
+    "display": "1858–1860"
+   },
+   "location": [
+    "Nice",
+    "Savoy",
+    "Kingdom of Piedmont-Sardinia"
+   ],
+   "actors": [
+    "Napoleon III",
+    "Victor Emmanuel II",
+    "Camillo Benso, Count of Cavour",
+    "Residents of Nice and Savoy"
+   ],
+   "summary_as_taught": "In exchange for French military support against Austria in Italy, Napoleon III obtained the duchies of Savoy and Nice from Piedmont-Sardinia. A plebiscite was held in April 1860, but it was tightly controlled by the authorities; though the vote approved annexation overwhelmingly, contemporary accounts indicate significant opposition. The transfer was finalized by treaty on March 24, 1860.",
+   "quote": {
+    "text": "À cet instant, les Savoyards ne désiraient pas l'union avec la France. À la place, ils étaient attachés à leur maison royale.",
+    "translation_en": "At that moment, the Savoyards did not want union with France. Instead, they were attached to their royal house.",
+    "locator": "Point de passage — Le rattachement de Nice et de la Savoie à la France (1858-1860) — https://www.lelivrescolaire.fr/page/6760120 (Doc. 4, manuel p. 144)"
+   },
+   "themes": [
+    "critical-eye"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The textbook critically examines the plebiscite, presenting evidence from a British journalist (Jessie White Mario) and a local petition (the commune of Sciez, which asked to join Switzerland instead) showing that many Savoyards and Niçois did not want union with France. The framing — and the accompanying 'Bac: Analyse de documents' exercise — teaches the annexation as a top-down decision by elites, not a true popular will, more than it teaches the annexation itself.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 5 — La France et la construction de nouveaux États (pp. 138-151)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "1re",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "also": [
+     "italian-unification"
+    ]
+   }
+  },
+  {
+   "id": "fr-italian-unification-risorgimento",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "Italian Unification (Risorgimento) with French Support (1858-1870)",
+    "local": "L'unité italienne grâce à la France ? (1858-1870)"
+   },
+   "date": {
+    "start": 1858,
+    "end": 1870,
+    "precision": "era",
+    "display": "1858–1870"
+   },
+   "location": [
+    "Italy",
+    "France",
+    "Austria (Lombardy-Venetia)"
+   ],
+   "actors": [
+    "Napoleon III",
+    "Victor Emmanuel II",
+    "Camillo Benso, Count of Cavour",
+    "Giuseppe Garibaldi",
+    "Pope Pius IX"
+   ],
+   "summary_as_taught": "The Kingdom of Piedmont-Sardinia, led by Victor Emmanuel II and Cavour, spearheaded Italian unification. France's military aid in 1859 (victory at Magenta) helped defeat Austria, earning Nice and Savoy as a reward. Garibaldi's expedition in the South brought Naples, and after the French withdrew in 1870 due to the Franco-Prussian war, Rome was annexed and became the capital. The textbook notes that unification occurred partly thanks to France but also without it.",
+   "quote": {
+    "text": "[Les républicains unitaires] déclaraient que l'Italie ne pouvait se régénérer que par un élan unanime des peuples italiens qui briseraient résolument avec leur passé, pour commencer une existence nouvelle sur ces nouvelles bases : la liberté, l'indépendance et l'unité […].",
+    "translation_en": "[The unitary republicans] declared that Italy could be regenerated only by a unanimous surge of the Italian peoples who would resolutely break with their past, to begin a new existence on these new foundations: liberty, independence and unity […].",
+    "locator": "Cours — Napoléon III et le jeu des nationalités en Europe (1852-1870) — https://www.lelivrescolaire.fr/page/6760084 (Doc. 1, manuel p. 142)"
+   },
+   "themes": [
+    "unification"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The French role is presented as decisive but not exclusive — the section title itself asks 'thanks to France?'. The textbook highlights that Italy's unification was a long process with multiple actors, including Garibaldi's popular movement and, from 1866, unity achieved without French help. The quoted witness is Cristina Belgiojoso, an Italian princess and exiled activist, giving the chapter's only first-person Italian voice on the movement. Divergence-watch: Italian unification is also taught (untagged so far) by Greece, the US and Ethiopia — a candidate for a shared alignment key.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 5 — La France et la construction de nouveaux États (pp. 138-151)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "1re",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "italian-unification"
+   }
+  },
+  {
+   "id": "fr-german-unification-bismarck",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "Bismarck and the Proclamation of the Second German Empire (1862-1871)",
+    "local": "Bismarck et la proclamation du IIᵉ Reich (1862-1871)"
+   },
+   "date": {
+    "start": 1862,
+    "end": 1871,
+    "precision": "year",
+    "display": "1862–1871"
+   },
+   "location": [
+    "Berlin (Prussia)",
+    "Versailles, France (proclamation)"
+   ],
+   "actors": [
+    "Otto von Bismarck",
+    "King Wilhelm I of Prussia (later Emperor Wilhelm I)"
+   ],
+   "summary_as_taught": "Bismarck, appointed chancellor of Prussia in 1862, pursued a policy of 'blood and iron' to achieve German unification under Prussian leadership. Through a series of wars (against Denmark, Austria, and France) he unified the German states. The German Empire was proclaimed in 1871 in the Hall of Mirrors at Versailles, simultaneously humiliating France and establishing Germany as the dominant continental power.",
+   "quote": {
+    "text": "Ce n'est pas par des discours et des votes à la majorité que les questions majeures de notre temps vont être résolues – cela a été le gros échec de 1848 et 1849 – mais par le fer et par le sang.",
+    "translation_en": "It is not by speeches and majority votes that the great questions of our time will be resolved — that was the great failure of 1848 and 1849 — but by iron and blood.",
+    "locator": "Point de passage — Bismarck et la proclamation du IIᵉ Reich (1862-1871) — https://www.lelivrescolaire.fr/page/6760159 (Doc. 3, manuel p. 148)"
+   },
+   "themes": [
+    "unification"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The textbook treats this as a turning point that reshaped European geopolitics. Bismarck's careful diplomacy and military strategy are highlighted, as is the humiliation of France at the very site of the ceremony. The famous 'blood and iron' speech is the chapter's centerpiece document. Divergence-watch: German unification is also taught (untagged so far) by Greece, the US and Ethiopia — a candidate for a shared alignment key.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 5 — La France et la construction de nouveaux États (pp. 138-151)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "1re",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "german-unification-1871"
+   }
+  },
+  {
+   "id": "fr-limits-unification",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "The Limits of Nation-State Building in Europe (1860s-1871)",
+    "local": "Les limites des processus d'unification"
+   },
+   "date": {
+    "start": 1860,
+    "end": 1871,
+    "precision": "era",
+    "display": "1860s–1871"
+   },
+   "location": [
+    "Europe (particularly Central, Eastern, and Southern Europe)"
+   ],
+   "actors": [
+    "Nationalist movements (e.g., Albanians, Hungarians, Slavs)",
+    "Austro-Hungarian Empire (Franz Joseph I)",
+    "German and Italian nationalists",
+    "the French Third Republic (isolated, seeking Revanche)"
+   ],
+   "summary_as_taught": "The new nation-states were often built through war and left old dynasties displaced, creating lasting grievances. Many linguistic and ethnic groups remained divided among borders, leading to frustrated nationalist movements (e.g., Pangermanism, hopes for South Slav unity). In France, the loss of Alsace-Lorraine bred a spirit of 'Revanche' that isolated the new French Republic in a monarchical Europe. The Austro-Hungarian Compromise of 1867 was an attempt to manage, not resolve, these tensions.",
+   "quote": {
+    "text": "Mais vous êtes tous frères, mes pauvres. […] Réveillez-vous, Albanais, de votre torpeur !",
+    "translation_en": "But you are all brothers, my poor ones. […] Awaken, Albanians, from your torpor!",
+    "locator": "Cours — Les limites des processus d'unification — https://www.lelivrescolaire.fr/page/6760204 (Doc. 2, manuel p. 150)"
+   },
+   "themes": [
+    "defeat-reckoning"
+   ],
+   "themes_proposed": [
+    "irredentism"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter emphasizes the incomplete and often violent nature of unification, highlighting how it fostered radical nationalism and contributed to future conflicts. The French perspective is especially clear in the discussion of 'Revanche'; the quoted Albanian poem voices the wider, non-French half of this lesson — peoples whose national awakening produced no state of their own.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 5 — La France et la construction de nouveaux États (pp. 138-151)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "1re",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  }
+ ]
+}

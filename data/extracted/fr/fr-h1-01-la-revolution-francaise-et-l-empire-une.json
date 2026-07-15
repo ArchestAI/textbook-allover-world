@@ -1,0 +1,372 @@
+{
+ "_note": "LLM-DRAFT extraction by minimax/minimax-m3; mechanically validated (quotes verbatim, vocab, schema). Tier-3 audited by Claude (A4, 2026-07-15): split the merged opening event (1789-1791, Estates-General through the Declaration of Rights) into two -- 'Estates-General/Bastille' and 'the night of 4 August + Declaration of Rights' -- matching the chapter's own two labelled subsections and cross-checked against an independent second fleet draft of this same chapter, which had independently made the identical split (surfaced the Declaration of Rights as its own event; no other coverage gap found between the two drafts -- the Code-Civil/Empire and fall-of-Empire events matched in substance). Wrote a SEVENTH, wholly new event (fr-proclamation-republique-terreur) that neither draft had: the entire 'Cours 2 -- La décennie révolutionnaire' section -- the actual proclamation of the First Republic (21 Sept 1792), the Terror as a system of government, the Vendée civil war, Thermidor, and the Directoire -- was untouched by either of the two independent 5-event drafts; grounded fresh in the unit text (this goes beyond the fold-in the fleet-duplicate directly surfaced, but is squarely 'genuinely chapter-taught' content the primary lacked). Two quotes silently truncated a mid-sentence semicolon into an invented period (Louis XVI trial: 'usurpation ;' rewritten as 'usurpation.') -- restored verbatim with an omission marker. Corrected location for the new Declaration-of-Rights event: the Assembly was still sitting at Versailles in August 1789 (it did not move to Paris until the October Days). Actors: 'Napoleon' spelled without the French accent throughout (English exonym), matching the already-unaccented spelling the drafter used in titles. source.kind corrected to commercial-textbook (driver default 'official-textbook' was wrong for this lane); grade normalized to 'Premiere'. alignment.global_key='french-revolution' (verified in data/global-events.json, Q6534, 'The French Revolution & Napoleon') added to the Estates-General/Bastille event and the Code-Civil/Empire event, mirroring Ethiopia's own pairing of the two facets (et-french-revolution + et-napoleon-era) under the same key. Themes and framing_notes otherwise held -- this file was clean of the minimax over-tagging pattern seen elsewhere in the batch. All seven events set status: verified.",
+ "extractor": {
+  "provider": "minimax",
+  "model": "minimax-m3",
+  "attempts": [
+   {
+    "round": 0,
+    "usage": {
+     "total_tokens": 48573,
+     "total_characters": 0,
+     "prompt_tokens": 16573,
+     "completion_tokens": 32000,
+     "prompt_tokens_details": {
+      "cached_tokens": 128
+     }
+    },
+    "secs": 315.0,
+    "problems": [
+     "output was not valid JSON: Expecting value: line 1 column 1 (char 0)"
+    ]
+   },
+   {
+    "round": 1,
+    "usage": {
+     "total_tokens": 47872,
+     "total_characters": 0,
+     "prompt_tokens": 16613,
+     "completion_tokens": 31259,
+     "completion_tokens_details": {
+      "reasoning_tokens": 28068
+     },
+     "prompt_tokens_details": {
+      "cached_tokens": 128
+     }
+    },
+    "secs": 1222.2,
+    "problems": []
+   }
+  ]
+ },
+ "events": [
+  {
+   "id": "fr-etats-generaux-bastille-1789",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "1789: the Estates-General become a National Assembly, and the Bastille falls",
+    "local": "1789 : des états généraux à l'Assemblée nationale, la prise de la Bastille"
+   },
+   "date": {
+    "start": 1789,
+    "precision": "month",
+    "display": "January–14 July 1789"
+   },
+   "location": [
+    "Versailles",
+    "Paris"
+   ],
+   "actors": [
+    "Louis XVI",
+    "the deputies of the Third Estate",
+    "the Parisian crowd"
+   ],
+   "summary_as_taught": "Facing a public debt crisis and a fragilizing 'society of orders', Louis XVI convenes the Estates-General in January 1789; the deputies of the three orders meet at Versailles from May, each carrying their constituents' grievances, but the Third Estate — 96% of the population — is repeatedly outvoted. On 17 June its deputies proclaim themselves a National Assembly, joined by some clergy and nobles; on 20 June they swear the Tennis Court Oath not to disperse until France has a Constitution. When Louis XVI answers with troops, Paris rises: on 14 July the crowd takes the Bastille. The chapter is careful to note the Bastille does not itself begin the revolutionary process — it is a symbol of royal arbitrariness whose date became famous regardless.",
+   "quote": {
+    "text": "Que soit formée aux états [généraux] une Constitution de nature à mettre en sûreté sous la protection du roi et des lois les personnes et biens des habitants des campagnes.",
+    "translation_en": "That a Constitution be formed at the Estates-General of a kind to place under the protection of the king and the laws the persons and property of country dwellers.",
+    "locator": "Cours — Nation et politique au début de la Révolution (1789-1791) — Doc. 1 Un cahier de doléances — https://www.lelivrescolaire.fr/page/6544733, manuel p. 28"
+   },
+   "themes": [
+    "popular-sovereignty"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter's opening image (Lallemand's Prise de la Bastille) and quiz both anchor the chapter's cover story here, but the running text itself relativizes the day: 'même si elle ne marque pas le début du processus révolutionnaire, la date devient immédiatement célèbre' — the textbook correcting the popular myth even as it reproduces the image on its own opening page. The cahier de doléances excerpted (Doc. 1, from Arbigny) foregrounds tax equality and the demand for a written Constitution as the grievance driving events, ahead of violence.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 1 — La Révolution française et l'Empire : une nouvelle conception de la nation (pp. 24-42)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "Première",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "french-revolution",
+    "wikidata": "Q6534"
+   }
+  },
+  {
+   "id": "fr-declaration-droits-homme-1789",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "August 1789: the night of 4 August and the Declaration of the Rights of Man and Citizen",
+    "local": "Août 1789 : la nuit du 4 août et la Déclaration des droits de l'homme et du citoyen"
+   },
+   "date": {
+    "start": 1789,
+    "precision": "month",
+    "display": "4–26 August 1789"
+   },
+   "location": [
+    "Versailles"
+   ],
+   "actors": [
+    "the deputies of the National Assembly"
+   ],
+   "summary_as_taught": "In the weeks after the Bastille, the National Assembly dismantles the legal architecture of the old order and lays down the new one. On the night of 4 August 1789 the deputies abolish the privileges of clergy, nobility and towns; on 26 August they vote the Declaration of the Rights of Man and Citizen, enshrining individual liberty and the equality of citizens before the law. From this the Assembly builds a parliamentary monarchy — sovereignty now exercised in the people's name rather than by divine right, legislative power to the Assembly, executive power left to the king — plus new departments, unified weights and measures, a common civil-registry system, and freedom of worship. The chapter immediately qualifies the achievement: suffrage is restricted to propertied men despite women's involvement in the Revolution, and its own next section is titled 'the unfindable national unity' — the poorest French are excluded from an Assembly dominated by the bourgeoisie, and the Feuillant/Jacobin split is already opening by 1791.",
+   "quote": {
+    "text": "La nuit du 4 août, les députés abolissent les privilèges. Le 26 août, ils votent la Déclaration des droits de l'homme et du citoyen, qui consacre les principes de liberté individuelle et d'égalité des citoyens devant la loi.",
+    "translation_en": "On the night of 4 August, the deputies abolish the privileges. On 26 August, they vote the Declaration of the Rights of Man and Citizen, enshrining the principles of individual liberty and the equality of citizens before the law.",
+    "locator": "Cours — Nation et politique au début de la Révolution (1789-1791) — https://www.lelivrescolaire.fr/page/6544733, manuel p. 28"
+   },
+   "themes": [
+    "popular-sovereignty",
+    "rule-of-law"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter's own subtitle moves 'De l'absolutisme à la souveraineté nationale' here — this is where it locates the actual regime change, distinct from the Bastille's symbolism. The textbook is candid about the new nation's limits in the same breath it proclaims rights: censitaire male suffrage 'malgré l'implication des femmes dans la Révolution', and a following subsection explicitly titled 'L'introuvable unité nationale' that catalogues class exclusion and the Feuillant/Jacobin split.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 1 — La Révolution française et l'Empire : une nouvelle conception de la nation (pp. 24-42)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "Première",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-madame-roland-women",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "Madame Roland: a woman of the Revolution",
+    "local": "Madame Roland : une femme en révolution"
+   },
+   "date": {
+    "start": 1789,
+    "end": 1793,
+    "precision": "year",
+    "display": "1789–1793"
+   },
+   "location": [
+    "Paris",
+    "Versailles"
+   ],
+   "actors": [
+    "Madame Roland (Manon Roland, 1754–1793)",
+    "Jacques-Pierre Brissot",
+    "Olympe de Gouges",
+    "Théroigne de Méricourt",
+    "working-class Parisian women"
+   ],
+   "summary_as_taught": "The textbook devotes an entire Point de passage to bourgeois women who engaged the Revolution through salons, journalism and public demonstrations — Madame Roland co-writing her minister-husband's speeches and running a Gironde salon, Olympe de Gouges defending herself at her 1793 trial, working-class women marching on Versailles in October 1789 with pikes in hand. Yet the National Assembly institutes a censitaire suffrage reserved to men despite women's involvement. The chapter explicitly notes that women are 'often hidden in texts' but 'well present in images' — a striking admission of erasure by the very textbook writing them back in. Madame Roland is guillotined on 8 November 1793 after the fall of the Girondins.",
+   "quote": {
+    "text": "placée hors du cercle et près d'une table, je travaillais des mains, ou faisais des lettres, tandis que l'on délibérait ; mais eussé‑je expédié dix missives, ce qui m'arrivait quelquefois, je ne perdais pas un mot de ce qui se débitait, et il m'arrivait de me mordre les lèvres pour ne pas dire le mien.",
+    "translation_en": "placed outside the circle and near a table, I worked with my hands, or wrote letters, while the deliberation went on; but even though I dispatched ten notes, as sometimes happened, I did not miss a word of what was said, and I would bite my lips to keep from saying my own.",
+    "locator": "Point de passage 1 — Madame Roland : une femme en révolution — https://www.lelivrescolaire.fr/page/6544755, manuel p. 30"
+   },
+   "themes": [
+    "women-rising"
+   ],
+   "emphasis": 4,
+   "framing_notes": "A Point de passage devoted to a single woman is unusual for a French lycée history chapter. The framing is twofold: tribute to bourgeois women's political agency, and a quiet acknowledgement of their official erasure — a sub-text that asks students to notice what the Republic excluded. The October Days and Olympe de Gouges extend the story across class lines, but the chapter's protagonist remains a bourgeois woman.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 1 — La Révolution française et l'Empire : une nouvelle conception de la nation (pp. 24-42)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "Première",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-louis-xvi-execution",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "December 1792 – January 1793: the trial and execution of Louis XVI",
+    "local": "Le procès de Louis XVI (décembre 1792 – janvier 1793)"
+   },
+   "date": {
+    "start": 1792,
+    "end": 1793,
+    "precision": "month",
+    "display": "December 1792 – January 1793"
+   },
+   "location": [
+    "Paris — the Temple prison, the Convention, the Place de la Révolution"
+   ],
+   "actors": [
+    "Louis XVI (Louis Capet)",
+    "Saint-Just",
+    "Maximilien Robespierre",
+    "Charles-Henri Sanson"
+   ],
+   "summary_as_taught": "The chapter gives a dedicated Point de passage to the king's trial. Discredited since his flight to Varennes in June 1791 and the storming of the Tuileries on 10 August 1792, Louis XVI — now 'citizen Louis Capet' — is tried by the Convention itself on thirty-three charges, defended by three lawyers. On 16 November 1792 Saint-Just argues that the very fact of being a king is the crime. Louis is convicted and guillotined on 21 January 1793; the executioner Sanson reports that the king mounted the scaffold 'with a coolness and firmness that astonished us all'. The chapter frames the trial as a 'rupture' in the Revolution and a trigger for continental war.",
+   "quote": {
+    "text": "Le procès doit être fait à un roi, non point pour les crimes de son administration, mais pour celui d'avoir été roi, car rien au monde ne peut légitimer cette usurpation […].",
+    "translation_en": "The trial must be made of a king, not for the crimes of his administration, but for that of having been a king, since nothing in the world can legitimize this usurpation [...].",
+    "locator": "Point de passage 2 — Le procès de Louis XVI (décembre 1792 - janvier 1793) — Doc. 2 La royauté est un crime (Saint-Just) — https://www.lelivrescolaire.fr/page/6544779, manuel p. 36"
+   },
+   "themes": [
+    "popular-sovereignty",
+    "rule-of-law"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter's emotional peak. Saint-Just's doctrine — that kingship itself is the crime — is given at length; the king's dignified death is also given at length through Sanson's letter. Two opposed framings are held together: regicide as rupture, and Louis's composure as quasi-martyrdom. Britain declares war a month later, opening the conflict that becomes the Revolution's external crisis.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 1 — La Révolution française et l'Empire : une nouvelle conception de la nation (pp. 24-42)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "Première",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-proclamation-republique-terreur",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "September 1792 – 1795: the Republic proclaimed, the Terror, and Thermidor",
+    "local": "Septembre 1792 – 1795 : la proclamation de la République, la Terreur et Thermidor"
+   },
+   "date": {
+    "start": 1792,
+    "end": 1795,
+    "precision": "year",
+    "display": "September 1792–1795"
+   },
+   "location": [
+    "Paris",
+    "Valmy",
+    "Vendée"
+   ],
+   "actors": [
+    "the Convention",
+    "the Montagnards (Robespierre, Danton, Marat)",
+    "the Girondins (Brissot, Roland)",
+    "the sans-culottes"
+   ],
+   "summary_as_taught": "With war declared against Austria and Prussia in April 1792 and the monarchy suspended after the Tuileries fell that August, the French victory at Valmy on 20 September steadies the Revolution — the Republic is proclaimed the very next day. The new Convention splits between Girondins and Montagnards while hundreds of suspected counter-revolutionaries are massacred in Paris that September. After Louis XVI's execution and Britain's declaration of war, the Montagnards install what would later be called the Terror: an emergency government leaning on the sans-culottes that represses suspected enemies of the Revolution in Paris and crushes the royalist rising in the Vendée. A coup against Robespierre on 9-10 Thermidor Year II (27 July 1794) ends the Terror; the bourgeois Thermidorian reaction that follows installs the Directoire (1795-1799), a censitaire five-director regime fighting both royalist and Jacobin movements until Bonaparte's own coup ends it.",
+   "quote": {
+    "text": "La victoire française à Valmy (20 septembre 1792) renforce la Révolution : la République est proclamée le lendemain.",
+    "translation_en": "The French victory at Valmy (20 September 1792) strengthens the Revolution: the Republic is proclaimed the following day.",
+    "locator": "Cours — La décennie révolutionnaire (1789-1799) — https://www.lelivrescolaire.fr/page/6544778, manuel p. 34"
+   },
+   "themes": [
+    "inner-war"
+   ],
+   "emphasis": 5,
+   "framing_notes": "This is the largest single gap in event coverage for this chapter: neither the original draft nor an independently-drafted second fleet pass selected any event from this whole section, even though it covers the actual proclamation of the First Republic — arguably the chapter's single most consequential date — plus the Terror as a system of government, the Vendée civil war, Thermidor, and the Directoire. The chapter's own treatment is compressed and matter-of-fact next to its treatment of the Bastille or the Declaration of Rights: 'La Terreur' gets one paragraph, presented as flowing directly from external war and internal division rather than dwelt on for its own sake. Robespierre is introduced via a 'Repères' sidebar as 'l'Incorruptible', whose 'intransigeance' 'soulève de fortes résistances' — the chapter lets the guillotine's logic complete its own circle (his 1794 execution) without extended comment.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 1 — La Révolution française et l'Empire : une nouvelle conception de la nation (pp. 24-42)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "Première",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-code-civil-empire",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "1804: the Code Civil and the proclamation of the Empire",
+    "local": "1804 – Le Code civil et l'Empire"
+   },
+   "date": {
+    "start": 1799,
+    "end": 1804,
+    "precision": "year",
+    "display": "1799–1804"
+   },
+   "location": [
+    "Paris",
+    "France",
+    "continental Europe"
+   ],
+   "actors": [
+    "Napoleon Bonaparte (Napoleon I)",
+    "Jean-Étienne-Marie Portalis",
+    "Bigot de Préameneu"
+   ],
+   "summary_as_taught": "On 18 Brumaire (9 November 1799) Bonaparte ends the Directoire; he becomes First Consul, then consul for life in 1802, and Emperor of the French in 1804 after a plebiscite. The same year he promulgates the Civil Code, replacing the patchwork of regional customary laws with a single written code that guarantees property, freedom of conscience, equality of inheritance and the legal uniformity of the territory — 'L'uniformité est un genre de perfection', Portalis writes. The Code anchors the Revolutionary settlement: property and conscience are protected, while political liberties are curtailed. Diffused across annexed and sister republics, it is, in Bigot de Préameneu's 1807 phrase, becoming the 'common law of Europe'.",
+   "quote": {
+    "text": "Le Code civil était la loi particulière des Français : elle est devenue la loi commune des peuples d'une partie de l'Europe.",
+    "translation_en": "The Civil Code was the particular law of the French: it has become the common law of the peoples of a part of Europe.",
+    "locator": "Point de passage 3 — 1804 - Le Code civil — Doc. 4 Évolutions et diffusions du Code civil (Bigot de Préameneu) — https://www.lelivrescolaire.fr/page/6544781, manuel p. 40"
+   },
+   "themes": [
+    "unification",
+    "rule-of-law",
+    "state-building",
+    "taught-the-world"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter frames the Code Civil as the keystone of the Revolution's national unification — a 'great French law' handed to Europe. The Constitution of Year XII is reproduced, including the Emperor's oath to respect equality of rights and the freedom of cults. The Concordat with Rome, the founding of the Banque de France and the creation of the prefectures are taught alongside the Code as the institutional architecture of the new order. France-as-teacher-of-law to Europe is explicit in Bigot de Préameneu's discourse.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 1 — La Révolution française et l'Empire : une nouvelle conception de la nation (pp. 24-42)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "Première",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "wikidata": "Q6534",
+    "also": [
+     "french-revolution"
+    ]
+   }
+  },
+  {
+   "id": "fr-1812-1815-end-empire",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "1812–1815: the Russian campaign and the fall of the Empire",
+    "local": "1812-1815 : la campagne de Russie et la chute de l'Empire"
+   },
+   "date": {
+    "start": 1812,
+    "end": 1815,
+    "precision": "year",
+    "display": "1812–1815"
+   },
+   "location": [
+    "Russia",
+    "Leipzig",
+    "Paris",
+    "Elba",
+    "Waterloo",
+    "Saint Helena"
+   ],
+   "actors": [
+    "Napoleon Bonaparte",
+    "Germaine de Staël",
+    "the Sixth Coalition"
+   ],
+   "summary_as_taught": "From Trafalgar in 1805 to the Tilsit peace of 1807, France has dominated the continent — but at the cost of guerrilla resistance in Spain, a continental blockade, and a nationalism that the chapter notes 'strengthens national feeling' in the occupied territories. In 1812 Napoleon leads more than 600,000 men into Russia, takes Moscow and retreats in winter through devastating losses. A new European coalition enters Paris in 1814; Napoleon is exiled to Elba, escapes for the Hundred Days, and is finally defeated at Waterloo on 18 June 1815. The chapter closes by quoting Madame de Staël: the armies beyond the Rhine no longer defended the nation, only 'the ambition of a single man' — and their defeats could themselves be 'a happiness for France'.",
+   "quote": {
+    "text": "Elles ne défendaient plus les intérêts de la nation, elles ne servaient que l'ambition d'un seul homme. Il n'y avait rien en cela qui pût réveiller l'amour de la patrie ; et loin de souhaiter alors le triomphe de ses troupes, étrangères en grande partie, on pouvait considérer leurs défaites comme un bonheur même pour la France.",
+    "translation_en": "They no longer defended the interests of the nation, they served only the ambition of a single man. There was nothing in this to reawaken love of country; and far from wishing the triumph of his troops, largely foreign, one could consider their defeats as a happiness even for France.",
+    "locator": "Cours — L'Empire et l'Europe : une nation conquérante (1799-1815) — Doc. 2 Critiquer Napoléon (Germaine de Staël) — https://www.lelivrescolaire.fr/page/6544789, manuel p. 42"
+   },
+   "themes": [
+    "defeat-reckoning",
+    "power-hunger"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter's framing of defeat is unusual: it lets an internal critic (Madame de Staël) voice the case that the Empire had ceased to embody the nation — a caution against personal power that closes the period. Napoleon's exile to Saint Helena (death 1821) is noted in the Repères; the chapter ends on 1815. A 'Décentrement' sidebar connects the period to the Ottoman janissary revolt and Mahmud II's 1826 destruction of the corps — a small opening to world history. Divergence-watch: compare to Ethiopia's and Turkey's own tellings of the French Revolution/Napoleon era under the same global_key — this chapter's ending note on the janissaries is itself a small bridge toward Turkey's telling of the same reforms from the other side.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 1 — La Révolution française et l'Empire : une nouvelle conception de la nation (pp. 24-42)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "Première",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  }
+ ]
+}

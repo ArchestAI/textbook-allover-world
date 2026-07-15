@@ -1,0 +1,308 @@
+{
+ "_note": "LLM-DRAFT extraction by minimax/minimax-m3; mechanically validated (quotes verbatim, vocab, schema). Tier-3 audited (A2, 2026-07-15): source.kind fixed to commercial-textbook, grade normalized to '2de'; actor fixes — 'François I'→'Francis I of France', 'Henri IV'→'Henry IV of France', 'Anne d'Autriche'→'Anne of Austria', dropped stray 'the' before Huguenots; corrected a hallucinated actor identity (Versailles event's letter-writer was misnamed 'Louise Élisabeth d'Orléans', a different/later Orléans princess — fixed to the actual author, Élisabeth Charlotte du Palatinat); trimmed martyrdom (St Bartholomew) and justice-cry (Fronde) as mistagged, added critical-eye (Colbert, the chapter's own juxtaposed contradicting sources); widened the Fronde event's date range 1648-1653→1589-1694 to match its own summary/quote scope (the quote is Fénelon's 1694 letter). All 6 events are France's own national story — subject correctly left as national-history throughout.",
+ "extractor": {
+  "provider": "minimax",
+  "model": "minimax-m3",
+  "attempts": [
+   {
+    "round": 0,
+    "usage": {
+     "total_tokens": 53208,
+     "total_characters": 0,
+     "prompt_tokens": 17939,
+     "completion_tokens": 35269,
+     "prompt_tokens_details": {
+      "cached_tokens": 114
+     }
+    },
+    "secs": 292.8,
+    "problems": [
+     "fr-edict-of-nantes: quote.text is NOT verbatim in the source — copy it exactly or drop the quote"
+    ]
+   },
+   {
+    "round": 1,
+    "usage": {
+     "total_tokens": 48408,
+     "total_characters": 0,
+     "prompt_tokens": 17981,
+     "completion_tokens": 30427,
+     "completion_tokens_details": {
+      "reasoning_tokens": 26701
+     },
+     "prompt_tokens_details": {
+      "cached_tokens": 128
+     }
+    },
+    "secs": 584.0,
+    "problems": []
+   }
+  ]
+ },
+ "events": [
+  {
+   "id": "fr-st-bartholomew-massacre",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "The Saint-Bartholomew's Day Massacre",
+    "local": "Le massacre de la Saint-Barthélemy"
+   },
+   "date": {
+    "start": 1572,
+    "precision": "day",
+    "display": "24 août 1572"
+   },
+   "location": [
+    "Paris (initial killings)",
+    "then the whole kingdom"
+   ],
+   "actors": [
+    "Catherine de Médicis",
+    "Duc de Guise",
+    "Gaspard de Coligny",
+    "Huguenots"
+   ],
+   "summary_as_taught": "On 24 August 1572 Admiral Gaspard de Coligny, chief of the Protestant faction, is assassinated; the same day the Guise organise the massacre of the Huguenots with the complicity of the royal guards and the urban militia. The killings spread across the kingdom, killing at least 10,000. The chapter places Catherine de Médicis' 1561 letter — admitting that 'cautery' had only multiplied the evil — as the lead document of the section, the policy of religious conciliation that the massacre then sweeps away. Catherine's own role in the massacre is explicitly flagged as 'still difficult to establish', a small but real historiographical hedge.",
+   "quote": {
+    "text": "Nous avons, durant vingt ou trente ans, essayé le cautère 1 pour arracher la contagion de ce mal d'entre nous, et nous avons vu par expérience que cette violence n'a servi qu'à le croître et le multiplier.",
+    "translation_en": "For twenty or thirty years, we have tried the cautery to root out the contagion of this evil among us, and we have seen by experience that this violence has only served to increase and multiply it.",
+    "locator": "Cours — L'État à l'épreuve des conflits religieux — https://www.lelivrescolaire.fr/page/6451002, manuel p. 152"
+   },
+   "themes": [
+    "inner-war"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter's emotional peak of horror — at least 10,000 dead, kingdom-wide. The lead document is the 1561 letter on the failure of 'cautery', setting up the irony that the policy of religious moderation failed and the chapter then teaches the descent into massacre. Catherine's responsibility is acknowledged as a live historiographical question rather than settled. The chapter closes the religious-wars section by noting the monarchy emerges 'renforcée' (strengthened) — the killing is absorbed into a state-affirmation arc. Trimmed 'martyrdom' at audit: the chapter narrates the massacre statistically (a death toll), not as a commemorated martyrdom with named honorees.",
+   "source": {
+    "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 5 — L'affirmation de l'État dans le royaume de France (pp. 148-166)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "2de",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-edict-of-nantes-revocation",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "The Edict of Nantes (1598) and its Revocation (1685)",
+    "local": "L'édit de Nantes et l'édit de Fontainebleau"
+   },
+   "date": {
+    "start": 1598,
+    "end": 1685,
+    "precision": "year",
+    "display": "avril 1598 – 1685"
+   },
+   "location": [
+    "whole kingdom (edict)",
+    "southwest France (dragonnades)"
+   ],
+   "actors": [
+    "Henry IV of France",
+    "Louis XIV",
+    "Huguenots"
+   ],
+   "summary_as_taught": "On 30 April 1598 Henri IV promulgates the Edict of Nantes, ending 36 years of religious wars and granting the Huguenots freedom of conscience, limited freedom of worship, places of safety, and access to universities. Almost a century later, after dragonnades persecutions in the south and southwest since 1681, Louis XIV signs the Edict of Fontainebleau: the Edict of Nantes is 'perpetually and irrevocably' revoked, Reformed worship forbidden, ministers ordered to leave the kingdom within fifteen days, Protestant schools banned. The chapter frames the revocation as the closing of tolerance under the imperative of Catholic unity associated with absolute monarchy.",
+   "quote": {
+    "text": "avons par ce présent édit perpétuel et irrévocable, supprimé et révoqué, l'édit du Roi notredit aïeul, donné à Nantes au mois d'avril 1598",
+    "translation_en": "by this present perpetual and irrevocable edict, have suppressed and revoked the edict of the King our said grandfather, given at Nantes in the month of April 1598",
+    "locator": "Point de passage — L'édit de Nantes et sa révocation — https://www.lelivrescolaire.fr/page/6451003, manuel p. 154"
+   },
+   "themes": [
+    "tolerance"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter frames the Edict of Nantes as Henri IV's wise restoration of royal authority, and the revocation as the logical endpoint of absolutist logic — one king, one faith. The quiz at the end makes the causal link explicit: the king revoked the edict 'to impose Catholic faith, associated with royal absolutism, throughout the kingdom'. Notably absent from the framing: the Huguenot diaspora after 1685 and the revocation's central place in French Protestant memory. The chapter is internally inconsistent on the exact day of the 1598 edict — cours 1 gives '13 avril 1598', the point de passage gives '30 avril 1598' — recorded here as framing.",
+   "source": {
+    "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 5 — L'affirmation de l'État dans le royaume de France (pp. 148-166)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "2de",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-villers-cotterets-ordinance",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "The Ordinance of Villers-Cotterêts (1539)",
+    "local": "L'ordonnance de Villers-Cotterêts"
+   },
+   "date": {
+    "start": 1539,
+    "precision": "day",
+    "display": "25 août 1539"
+   },
+   "location": [
+    "Villers-Cotterêts"
+   ],
+   "actors": [
+    "Francis I of France"
+   ],
+   "summary_as_taught": "Composed of 192 articles and promulgated on 25 August 1539, the Ordinance of Villers-Cotterêts obliges religious authorities to keep parish registers and imposes French in all official acts, judgments and procedures of the sovereign courts. The chapter frames it as an essential step in the administrative construction and centralisation of the state. Articles 110 and 111 have never been repealed — the ordinance remains, the chapter teaches, the oldest legislative text still in force in France.",
+   "quote": {
+    "text": "L'ordonnance de 1539 […] n'a pas cessé d'être une loi de l'État ; une partie de ses dispositions a été insérée dans les ordonnances postérieures, et notamment celles de 1667 et de 1670.",
+    "translation_en": "The ordinance of 1539 [...] has never ceased to be a law of the State; part of its provisions has been inserted into later ordinances, notably those of 1667 and 1670.",
+    "locator": "Point de passage — 1539 - L'ordonnance de Villers-Cotterêts — https://www.lelivrescolaire.fr/page/6451272, manuel p. 162"
+   },
+   "themes": [
+    "state-building"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter underlines two practical effects — parish registers as a documentary infrastructure (whose value to historians is later picked up in the 'défi à l'oral') and French as the language of official acts, against the patois still spoken in the provinces (illustrated by an Auvergne schoolmaster's deliberation in Occitan, 1555). The ordinance is taught as the cornerstone of a long administrative unification, with continuity shown into the ordinances of 1667 and 1670. The challenge question at the end ('La langue de la République est le français') pushes the link forward to the Constitution of the Fifth Republic.",
+   "source": {
+    "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 5 — L'affirmation de l'État dans le royaume de France (pp. 148-166)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "2de",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-versailles-sun-king",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "Versailles and the Court of the Sun King",
+    "local": "Versailles et la société de cour"
+   },
+   "date": {
+    "start": 1662,
+    "end": 1682,
+    "precision": "year",
+    "display": "1662–1682"
+   },
+   "location": [
+    "Versailles"
+   ],
+   "actors": [
+    "Louis XIV",
+    "Élisabeth Charlotte du Palatinat (Princess Palatine)",
+    "Louis de Saint-Simon"
+   ],
+   "summary_as_taught": "From 1662 Louis XIV launches the construction of the palace and gardens of Versailles on the site of his father Louis XIII's modest hunting lodge; the court settles there permanently in 1682 with the organs of government installed. The architecture becomes the radiant symbol of absolute monarchy and the place of a court society minutely regulated by protocol and etiquette. After the troubled Fronde, the chapter teaches, the goal is to subject the nobility to royal authority — every moment of the day, from the king's lever to his coucher, becomes a stage on which presence is reward and absence disgrace.",
+   "quote": {
+    "text": "D'abord je suis allée à Versailles, où nous étions occupés toute la journée.",
+    "translation_en": "First I went to Versailles, where we were occupied the whole day long.",
+    "locator": "Point de passage — Versailles, le « Roi-Soleil » et la société de cour — https://www.lelivrescolaire.fr/page/6451314, manuel p. 164"
+   },
+   "themes": [
+    "state-building"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter's symbolic peak of absolutism — Versailles as theatre. The Nocret painting at the chapter opening (the royal family portrayed as Olympian gods) is read explicitly as 'royal propaganda'. The Saint-Simon document on assiduity makes the mechanism explicit: the king himself distinguishes and remembers who is present and who is absent. Notably softened: the cost to public finances, which the same chapter later confronts via Fénelon's 1694 letter in cours 4. The European imitation effect ('all princes wanted to imitate') is taught as evidence of Versailles's radiance rather than of French extravagance. Audit correction: the letter's author is named only 'la princesse Palatine' in the source (Doc. 1); the drafter had supplied an incorrect specific identity (a later, unrelated Orléans princess) — corrected here to the actual letter-writer, Louis XIV's sister-in-law Élisabeth Charlotte du Palatinat, known as 'Madame' or Liselotte.",
+   "source": {
+    "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 5 — L'affirmation de l'État dans le royaume de France (pp. 148-166)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "2de",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-compagnie-des-indes-colbert",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "Colbert's Compagnie des Indes (1664) and the mercantilist policy",
+    "local": "La Compagnie des Indes orientales et la politique mercantiliste de Colbert"
+   },
+   "date": {
+    "start": 1664,
+    "precision": "year",
+    "display": "1664"
+   },
+   "location": [
+    "Paris (foundation)",
+    "Indian Ocean and East Asia (Compagnie des Indes)",
+    "Marseille and Sète (Compagnie du Levant)"
+   ],
+   "actors": [
+    "Jean-Baptiste Colbert",
+    "Louis XIV",
+    "François Charpentier"
+   ],
+   "summary_as_taught": "In 1664 Jean-Baptiste Colbert, one of Louis XIV's principal ministers, founds the Compagnie des Indes orientales with a monopoly over trade in the Indian Ocean and East Asia, followed in 1670 by the Compagnie du Levant between Marseille, Sète and the ports of the Ottoman Empire. The aim is mercantilist: to favour exports and draw precious metals into the kingdom. The chapter juxtaposes the promise (Charpentier 1664: 'no commerce in the world is richer than that of the East Indies') with the limits — the Compagnie du Levant, an Arrêt du Conseil of 1704 records, 'never established any trading post or warehouse in the Levant, never had ships or boats'.",
+   "quote": {
+    "text": "Entre tous les commerces qui se font dans toutes les parties du monde, il n'y en a point de plus riche ni de plus considérable que celui des Indes Orientales.",
+    "translation_en": "Of all the trades carried on in every part of the world, there is none richer or more considerable than that of the East Indies.",
+    "locator": "Point de passage — La politique maritime et mercantiliste de Colbert — https://www.lelivrescolaire.fr/page/6451308, manuel p. 163"
+   },
+   "themes": [
+    "state-building",
+    "critical-eye"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The chapter presents Colbert's companies in mercantilist terms (favourable balance of trade, inflow of precious metals). The Arrêt du Conseil of 1704 — cited by the chapter itself — quietly undermines the success narrative by showing that the Compagnie du Levant never established a single comptoir. Added 'critical-eye' at audit: the point de passage deliberately pairs Charpentier's 1664 promotional boast with the 1704 official arrêt exposing its failure, teaching students to weigh contradicting primary sources against each other. The first French colonial empire (New France, the Antilles, Indian comptoirs), taught in cours 2, is dismantled after the Seven Years' War and the 1763 Treaty of Paris. The chapter also frames Lorient and Marseille as the ports that benefit most, and notes the English rival (East India Company) in the challenge question.",
+   "source": {
+    "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 5 — L'affirmation de l'État dans le royaume de France (pp. 148-166)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "2de",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-fronde-and-contestation",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "The Fronde and the Contestation of Absolutism",
+    "local": "La Fronde et la contestation de l'absolutisme"
+   },
+   "date": {
+    "start": 1589,
+    "end": 1694,
+    "precision": "era",
+    "display": "1589–1694 (Fronde: 1648–1653)"
+   },
+   "location": [
+    "Paris (parlementary and princely Fronde)",
+    "whole kingdom"
+   ],
+   "actors": [
+    "Parlement de Paris",
+    "Anne of Austria",
+    "Jules Mazarin",
+    "Louis II de Bourbon (le Grand Condé)",
+    "Anne Marie Louise d'Orléans (la Grande Mademoiselle)",
+    "François Fénelon"
+   ],
+   "summary_as_taught": "From May 1648 to March 1649 the Parlement de Paris demands the suppression of intendants and lettres de cachet; in 1650 opens the Fronde des princes, with the great nobles — Condé, the Grande Mademoiselle — opposing the regent Anne of Austria and her minister Mazarin, who is forced into two exiles by a flood of pamphlets (the mazarinades). The Fronde ends with a return to absolutist principles from 1653. The chapter extends this tradition of contestation across the century: monarchomaques asserting that resistance to a tyrant king is legitimate, regicides of Henri III (1589) and Henri IV (1610), and Fénelon's 1694 letter accusing Louis XIV of having made the French name 'odious' and France 'a great desolate hospital'.",
+   "quote": {
+    "text": "On a rendu votre nom odieux, et toute la nation française insupportable à tous nos voisins.",
+    "translation_en": "Your name has been made odious, and the whole French nation unbearable to all our neighbours.",
+    "locator": "Cours — La monarchie absolue, un modèle politique en question — https://www.lelivrescolaire.fr/page/6451320, manuel p. 166"
+   },
+   "themes": [
+    "inner-war",
+    "popular-sovereignty"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter teaches that absolutism was contested from within the realm (Fronde, monarchomaques, parlements) and from outside (clandestine Dutch and allied gazettes during the Nine Years' War describing the burning of the Palatinate). The Fronde is presented paradoxically as a defeat that confirms absolutism: 'a return to absolutist principles from 1653'. The framing of its outcome is therefore absorption — the state metabolises the challenge. The chapter closes with the 1709 Great Winter graphic-novel reference, reinforcing the message of late-Louis-XIV fragility that Fénelon's letter had already articulated in 1694. Date range widened at audit to 1589–1694: the drafter had scoped the event to the Fronde alone (1648–1653), but the summary and the quoted document (Fénelon, 1694) span the full century of contestation the chapter itself narrates, from the 1589/1610 regicides through the monarchomaques to Fénelon's letter. Trimmed 'justice-cry': this is a political-theory and power-sharing contest (fits 'popular-sovereignty'), not an individual's moral cry against injustice at personal cost.",
+   "source": {
+    "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 5 — L'affirmation de l'État dans le royaume de France (pp. 148-166)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "2de",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  }
+ ]
+}

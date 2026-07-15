@@ -1,0 +1,292 @@
+{
+ "_note": "LLM-DRAFT extraction by deepseek/deepseek-v4-flash; mechanically validated (quotes verbatim, vocab, schema). Tier-3 audited (A2, 2026-07-15): source.kind fixed to commercial-textbook; subject correctly left world-history throughout (this is British/American history, not France's own story). Locators fixed on all 5 events — the drafter dropped the 'manuel p. N' page suffix everywhere despite the source headers showing it, and used non-canonical numbered section names ('Cours 1', 'Point de passage 1/2') where the real headings carry no numeral. Quote fix: fr-habeas-corpus capitalized mid-source ('l'Habeas'→'L'Habeas', sentence-initial in the source). Trimmed reform (first-english-revolution: a regicide+brief republic reads as rupture, not reform), justice-cry (habeas-corpus: institutional not personal-cost), word-power (voltaire: political prose, not a national epic). Date precision upgraded to the day where the source gives one (30 Jan 1649; 27 May 1679). Added alignment.global_key american-revolution to fr-american-declaration. Flagged in report, not in-file: fr-glorious-revolution/fr-first-english-revolution pair with CN's untagged cn-british-revolution — global-events.json already lists 'english-revolution-1688' as a candidate awaiting a second lane.",
+ "extractor": {
+  "provider": "deepseek",
+  "model": "deepseek-v4-flash",
+  "attempts": [
+   {
+    "round": 0,
+    "usage": {
+     "prompt_tokens": 15021,
+     "completion_tokens": 4767,
+     "total_tokens": 19788,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 1348
+     },
+     "prompt_cache_hit_tokens": 384,
+     "prompt_cache_miss_tokens": 14637
+    },
+    "secs": 36.7,
+    "problems": [
+     "fr-glorious-revolution: quote is 3 sentences (max 2) — keep the most striking 2, or bridge with an omission marker [...]",
+     "fr-habeas-corpus: quote too long (572 chars, max 350) — trim it"
+    ]
+   },
+   {
+    "round": 1,
+    "usage": {
+     "prompt_tokens": 15090,
+     "completion_tokens": 7363,
+     "total_tokens": 22453,
+     "prompt_tokens_details": {
+      "cached_tokens": 14976
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 4797
+     },
+     "prompt_cache_hit_tokens": 14976,
+     "prompt_cache_miss_tokens": 114
+    },
+    "secs": 55.7,
+    "problems": [
+     "fr-glorious-revolution: quote too long (547 chars, max 350) — trim it"
+    ]
+   },
+   {
+    "round": 2,
+    "usage": {
+     "prompt_tokens": 15056,
+     "completion_tokens": 7108,
+     "total_tokens": 22164,
+     "prompt_tokens_details": {
+      "cached_tokens": 14976
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 4481
+     },
+     "prompt_cache_hit_tokens": 14976,
+     "prompt_cache_miss_tokens": 80
+    },
+    "secs": 56.0,
+    "problems": []
+   }
+  ]
+ },
+ "events": [
+  {
+   "id": "fr-first-english-revolution",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "The First English Revolution and the Execution of Charles I (1649)",
+    "local": "La première révolution anglaise et l'exécution de Charles Ier"
+   },
+   "date": {
+    "start": 1649,
+    "precision": "day",
+    "display": "30 January 1649"
+   },
+   "location": [
+    "England"
+   ],
+   "actors": [
+    "Charles I",
+    "Oliver Cromwell"
+   ],
+   "summary_as_taught": "The chapter explains that Charles I's absolutist intentions led to civil war. In 1648, a High Court of Justice condemned him to death for shedding his subjects' blood, and he was beheaded on January 30, 1649. The monarchy was then briefly replaced by a republic under Cromwell.",
+   "quote": {
+    "text": "En 1648, une Haute Cour de justice le condamne à la peine capitale, pour avoir versé le sang de ses sujets.",
+    "translation_en": "In 1648, a High Court of Justice condemned him to the death penalty, for having shed the blood of his subjects.",
+    "locator": "Cours — En Angleterre, la mise en place d’une monarchie parlementaire — https://www.lelivrescolaire.fr/page/6480784 (manuel p. 178)"
+   },
+   "themes": [
+    "popular-sovereignty"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The execution is presented as a decisive step against royal absolutism, framing the king's death as a judicial act by the people's representatives. Trimmed 'reform' at audit: a regicide and a brief, soon-reversed republic reads as revolutionary rupture rather than the deliberate institutional remaking the theme's vocabulary describes.",
+   "source": {
+    "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 6 — Le modèle britannique et son influence (pp. 174-185)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "2de",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "also": [
+     "english-revolution-1688"
+    ]
+   }
+  },
+  {
+   "id": "fr-habeas-corpus",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "The Habeas Corpus Act (1679)",
+    "local": "L’Habeas Corpus Act (1679)"
+   },
+   "date": {
+    "start": 1679,
+    "precision": "day",
+    "display": "27 May 1679"
+   },
+   "location": [
+    "England"
+   ],
+   "actors": [
+    "Parliament",
+    "Charles II"
+   ],
+   "summary_as_taught": "The chapter presents the Habeas Corpus Act as a response to tensions between Catholics and Protestants, designed to prevent arbitrary imprisonment by requiring that prisoners be brought before a court within three days.",
+   "quote": {
+    "text": "L'Habeas Corpus interdit d'emprisonner qui que ce soit sans motif sérieux",
+    "translation_en": "Habeas Corpus forbids imprisoning anyone without serious cause.",
+    "locator": "Point de passage — 1679 et 1689 - L’Habeas Corpus et le Bill of Rights, le refus de l’arbitraire royal — https://www.lelivrescolaire.fr/page/6482750 (manuel p. 180)"
+   },
+   "themes": [
+    "rule-of-law"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The act is taught as a foundational text limiting the Crown's arbitrary power, emphasizing individual freedoms. Trimmed 'justice-cry' at audit: this is a legislative/institutional check, not an individual's moral cry against injustice — the chapter's Doc. 4 (Algernon Sidney, beheaded for asserting the right to resist tyranny) would be the stronger fit for that theme, but it is not part of this drafted event.",
+   "source": {
+    "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 6 — Le modèle britannique et son influence (pp. 174-185)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "2de",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-glorious-revolution",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "The Glorious Revolution and the Bill of Rights (1688-1689)",
+    "local": "La Glorieuse Révolution et le Bill of Rights (1688-1689)"
+   },
+   "date": {
+    "start": 1688,
+    "end": 1689,
+    "precision": "year",
+    "display": "1688-1689"
+   },
+   "location": [
+    "England"
+   ],
+   "actors": [
+    "James II",
+    "William III",
+    "Mary II",
+    "Parliament"
+   ],
+   "summary_as_taught": "The chapter describes how James II's perceived pro-Catholic policies led to his overthrow by William of Orange in a nearly bloodless revolution. The new monarchs accepted the Bill of Rights in 1689, establishing a parliamentary monarchy and limiting royal powers.",
+   "quote": {
+    "text": "Que le prétendu pouvoir de l'autorité royale de suspendre les lois ou l'exécution des lois sans le consentement du Parlement est illégal",
+    "translation_en": "That the pretended power of the royal authority to suspend laws or the execution of laws without the consent of Parliament is illegal.",
+    "locator": "Point de passage — 1679 et 1689 - L’Habeas Corpus et le Bill of Rights, le refus de l’arbitraire royal — https://www.lelivrescolaire.fr/page/6482750 (manuel p. 180)"
+   },
+   "themes": [
+    "reform",
+    "rule-of-law"
+   ],
+   "emphasis": 5,
+   "framing_notes": "This event is the chapter's climax, presented as the foundation of the British parliamentary system and a model for Enlightenment thinkers. Alignment candidate (not yet a registered key, so left untagged): CN's own textbook teaches 'the English Bourgeois Revolution and the Glorious Revolution' (id cn-british-revolution, 1640-1688) with no partner lane yet — data/global-events.json's _candidates list already flags 'english-revolution-1688' as awaiting a second lane; this event and fr-first-english-revolution would fulfill it. See audit report.",
+   "source": {
+    "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 6 — Le modèle britannique et son influence (pp. 174-185)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "2de",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "english-revolution-1688"
+   }
+  },
+  {
+   "id": "fr-voltaire-lettres-anglaises",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "Voltaire's English Exile and the Publication of the Lettres philosophiques (1726-1734)",
+    "local": "Voltaire et la publication des Lettres anglaises (1726-1733)"
+   },
+   "date": {
+    "start": 1726,
+    "end": 1734,
+    "precision": "year",
+    "display": "1726-1734"
+   },
+   "location": [
+    "England",
+    "France"
+   ],
+   "actors": [
+    "Voltaire",
+    "Isaac Newton"
+   ],
+   "summary_as_taught": "Voltaire, exiled after a conflict with a noble, spent three years in England and was impressed by its political liberties and scientific achievements. He published the Lettres anglaises in 1734, praising British institutions and Newton's work, but the book was censored in France.",
+   "quote": {
+    "text": "La nation anglaise est la seule de la Terre qui soit parvenue à régler le pouvoir des rois en leur résistant, et qui, d'efforts en efforts, ait enfin établi ce gouvernement sage où le prince tout-puissant pour faire du bien a les mains liées pour faire du mal",
+    "translation_en": "The English nation is the only one on Earth that has succeeded in regulating the power of kings by resisting them, and that, through repeated efforts, has finally established this wise government where the prince, all-powerful to do good, has his hands tied to do evil.",
+    "locator": "Point de passage — Voltaire et la publication des Lettres anglaises (1726-1733) — https://www.lelivrescolaire.fr/page/6487124 (manuel p. 184)"
+   },
+   "themes": [
+    "golden-age"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter uses Voltaire to show how the British model directly influenced French Enlightenment thinkers, with censorship highlighting the contrast between French absolutism and British liberties. Trimmed 'word-power' at audit: this is political-philosophical prose admiring a foreign government, not the 'epic/poem as national soul' the theme describes. Theme candidate for themes_proposed: a spirit around admiring and importing a neighbour's liberty despite censorship at home (see audit report) has no vocabulary key yet.",
+   "source": {
+    "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 6 — Le modèle britannique et son influence (pp. 174-185)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "2de",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-american-declaration",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "The American Declaration of Independence (1776)",
+    "local": "La Déclaration d'indépendance américaine (1776)"
+   },
+   "date": {
+    "start": 1776,
+    "precision": "day",
+    "display": "July 4, 1776"
+   },
+   "location": [
+    "Philadelphia, Pennsylvania"
+   ],
+   "actors": [
+    "Thomas Jefferson",
+    "Continental Congress"
+   ],
+   "summary_as_taught": "The chapter presents the Declaration of Independence as the culmination of Enlightenment-inspired resistance to British rule. The American colonists, influenced by British parliamentary ideas, declared their independence and established a new republic.",
+   "quote": {
+    "text": "Dans les Treize Colonies nord‑américaines, cette réflexion nourrit un désir d'indépendance, qui se cristallise en 1776 : la guerre civile débouche sur la naissance d'un nouveau pays, les États‑Unis d'Amérique.",
+    "translation_en": "In the Thirteen North American Colonies, this reflection nourished a desire for independence, which crystallized in 1776: the civil war led to the birth of a new country, the United States of America.",
+    "locator": "Ouverture — Le modèle britannique et son influence — https://www.lelivrescolaire.fr/page/6462235 (manuel p. 174)"
+   },
+   "themes": [
+    "liberation"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter frames the American Revolution as an extension of the British model, emphasizing the role of Enlightenment ideas rather than colonial grievances. Trimmed 'reform' at audit: 'liberation' already covers this precisely; the war is not a remaking of an existing order but a break from it. Notable wording: the chapter's own introduction calls the war 'la guerre civile' (the civil war) in this passage, while the chapter's interactive timeline elsewhere labels the same conflict 'Guerre d'Indépendance américaine' — an internal terminology wobble, recorded as taught. This event overlaps in ground (though not in exact quote) with fr-american-revolution-causes and fr-american-revolution-war, drafted independently from Part 2 of this chapter — see audit report.",
+   "alignment": {
+    "global_key": "american-revolution"
+   },
+   "source": {
+    "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 6 — Le modèle britannique et son influence (pp. 174-185)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "2de",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  }
+ ]
+}

@@ -20,6 +20,15 @@ import argparse, http.client, json, os, pathlib, re, sys, time, urllib.request
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 
+# Tier-2 quote caps come from the T0 publication gate so the two can never drift
+# again (FIELD-NOTES 2026-07-13: 600-char Tier-2 vs 350-char T0 turned the gap
+# into silent audit labor — auditors re-trimmed quotes Tier-2 had blessed).
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+from check_quote_compliance import count_sentences, MAX_SENTENCES, MAX_CHARS
+
+PRECISION_ENUM = {"day", "month", "year", "decade", "century", "era", "legendary"}
+SUBJECT_ENUM = {"national-history", "world-history", "literature"}  # schema/event.schema.json
+
 PROVIDERS = {
     # stream=True: SSE keeps bytes flowing during long generations — the plain request
     # died with IncompleteRead ~20KB in when the connection idled (first seen Egypt 2026-07-06)
@@ -28,6 +37,13 @@ PROVIDERS = {
     "deepseek": {"base": "https://api.deepseek.com/v1", "key_env": "DEEPSEEK_API_KEY", "model": "deepseek-v4-flash", "temperature": 0.2, "stream": True, "max_tokens": 16000},
     "kimi":     {"base": "https://api.moonshot.cn/v1",  "key_env": "KIMI_API_KEY", "model": "kimi-k2.6", "temperature": 1, "max_tokens": 32000},  # k2.6: temperature must be 1; reasoning eats the output budget
     "custom":   {"base": os.environ.get("LLM_BASE_URL", ""), "key_env": "LLM_API_KEY", "model": os.environ.get("LLM_MODEL", ""), "temperature": 0.2},
+    # minimax-m3 via the CLIProxyAPI JP relay (flat-rate MiniMax coding plan; see
+    # ~/cc/fand/API_USAGE.md). Quirks: embeds <think>...</think> inside message content
+    # (stripped in run_extraction) and spends tokens thinking first → 32k budget like kimi.
+    # Jurisdiction: CN (Shanghai) — same class as deepseek for the §2 diversity rule.
+    # max_tokens 40k: French units drove reasoning to exactly the 32k cap (fr-h1-01
+    # round-0 truncated mid-<think>, completion_tokens=32000; round-1 passed at 31,259)
+    "minimax":  {"base": "https://studyhuyu.com/llm/v1", "key_env": "MINIMAX_PROXY_KEY", "model": "minimax-m3", "temperature": 1, "stream": True, "max_tokens": 40000},
 }
 
 # ---------------- source text ----------------
@@ -165,6 +181,10 @@ def validate(events, source_text, country, ignore_ids=()):
             probs.append(f"{eid}: date.start must be an integer (astronomical year, 480 BCE = -480)")
         if "end" in d and not isinstance(d["end"], int):
             probs.append(f"{eid}: date.end must be an integer")
+        if d.get("precision") is not None and d["precision"] not in PRECISION_ENUM:
+            probs.append(f"{eid}: date.precision '{d['precision']}' invalid — use one of {'|'.join(sorted(PRECISION_ENUM))}")
+        if e.get("subject") is not None and e["subject"] not in SUBJECT_ENUM:
+            probs.append(f"{eid}: subject '{e['subject']}' invalid — use one of {'|'.join(sorted(SUBJECT_ENUM))}")
         for t in e.get("themes", []):
             if t not in themes_vocab:
                 probs.append(f"{eid}: theme '{t}' is not in schema/themes.md vocabulary")
@@ -188,8 +208,12 @@ def validate(events, source_text, country, ignore_ids=()):
                 probs.append(f"{eid}: quote too short to verify — use a full clause or drop the quote")
             elif not quote_in_text(q["text"], source_text):
                 probs.append(f"{eid}: quote.text is NOT verbatim in the source — copy it exactly or drop the quote")
-            if q.get("text") and len(q["text"]) > 600:
-                probs.append(f"{eid}: quote too long (max ~2 sentences)")
+            if q.get("text"):
+                ns = count_sentences(q["text"])
+                if ns > MAX_SENTENCES:
+                    probs.append(f"{eid}: quote is {ns} sentences (max {MAX_SENTENCES}) — keep the most striking {MAX_SENTENCES}, or bridge with an omission marker [...]")
+                if len(q["text"]) > MAX_CHARS:
+                    probs.append(f"{eid}: quote too long ({len(q['text'])} chars, max {MAX_CHARS}) — trim it")
         s = e.get("summary_as_taught", "")
         if s and len(s) < 80:
             probs.append(f"{eid}: summary_as_taught too short to carry the textbook's framing")
@@ -200,15 +224,16 @@ def validate(events, source_text, country, ignore_ids=()):
     return probs
 
 # ---------------- prompting ----------------
-def build_prompt(chapter_text, country, source_title, source_url, source_kind="official-textbook"):
+def build_prompt(chapter_text, country, source_title, source_url, source_kind="official-textbook", locator_hint=None):
     themes_md = (ROOT / "schema" / "themes.md").read_text()
     gold = (ROOT / "data" / "extracted" / "in" / "lehs1-ch1.json").read_text()
+    locator_rule = locator_hint or 'the PRINTED page number that appears in the page\'s own header/footer text — NOT the "PDF PAGE N" marker number'
     system = f"""You are an extraction engine for a project comparing how countries teach history.
 From ONE textbook chapter you produce 3-6 event records as JSON. You report the TEXTBOOK'S framing, neutrally — not your own knowledge, not your own opinions.
 
 HARD RULES (mechanically checked; violations are returned to you to fix):
 - Output: a single JSON object {{"events": [...]}}. No prose, no markdown fences.
-- Each event: id ("{country.lower()}-<slug>", new/unique), country "{country}", subject, title {{en, local}}, date {{start: int astronomical year (480 BCE = -480), end?: int, precision: day|month|year|decade|century|era|legendary, display: string}}, location [], actors [], summary_as_taught (2-5 sentences, the chapter's own framing, written to move the reader the way the chapter does), quote {{text: VERBATIM passage from the chapter, max 2 sentences, the most human/striking one; translation_en if not English; locator: the PRINTED page number that appears in the page's own header/footer text — NOT the "PDF PAGE N" marker number}}, themes [only keys from the vocabulary below, only when the textbook itself attaches that spirit; may be empty], emphasis 1-5, framing_notes (what is stressed/softened/omitted/unique — descriptive, never accusatory), source {{title: "{source_title} (pp. x-y)", publisher, year, grade, url: "{source_url}", kind: "{source_kind}"}}, status "extracted".
+- Each event: id ("{country.lower()}-<slug>", new/unique), country "{country}", subject ("national-history" if the event is the country's own story, "world-history" if the wider world's, "literature" for literary corpora), title {{en, local}}, date {{start: int astronomical year (480 BCE = -480), end?: int, precision: day|month|year|decade|century|era|legendary, display: string}}, location [], actors [], summary_as_taught (2-5 sentences, the chapter's own framing, written to move the reader the way the chapter does), quote {{text: VERBATIM passage from the chapter, max 2 sentences, the most human/striking one; translation_en if not English; locator: {locator_rule}}}, themes [only keys from the vocabulary below, only when the textbook itself attaches that spirit; may be empty], emphasis 1-5, framing_notes (what is stressed/softened/omitted/unique — descriptive, never accusatory), source {{title: "{source_title} (pp. x-y)", publisher, year, grade, url: "{source_url}", kind: "{source_kind}"}}, status "extracted".
 - Quotes MUST appear verbatim in the chapter text (whitespace differences are tolerated, wording is not). Copy quotation marks exactly as printed («» or " " — never substitute '). A quote must be a full clause (4+ words). If you cannot reproduce a passage exactly, OMIT the quote field — a missing quote is fine, an altered one is not.
 - WRITE IN ENGLISH: summary_as_taught, framing_notes, actors, location and title.en are ALWAYS English (transliterate names), whatever the source language. Native script belongs ONLY in title.local, quote.text and quote.locator; quote.translation_en is REQUIRED whenever the source is not English.
 - Cover what the chapter itself emphasizes — including institutions, systems and structures (a constitution, a library, an economic order), not only famous individuals. If the chapter's own objectives name a topic, it deserves an event.
@@ -300,12 +325,13 @@ def run_extraction(args):
     cfg = PROVIDERS[args.provider]
     model = args.model or cfg["model"]
     text = load_source_text(args)
-    system, user = build_prompt(text, args.country, args.source_title, args.source_url, args.source_kind)
+    system, user = build_prompt(text, args.country, args.source_title, args.source_url, args.source_kind, args.locator_hint)
     feedback, attempts = None, []
     for round_n in range(args.retries + 1):
         content, usage, dt = call_llm(cfg, model, system, user, feedback)
         try:
-            cleaned = re.sub(r"^```(?:json)?\s*|\s*```$", "", content.strip())  # some models fence even in JSON mode
+            cleaned = re.sub(r"<think>.*?</think>", "", content, flags=re.S)  # minimax-m3 embeds reasoning in content
+            cleaned = re.sub(r"^```(?:json)?\s*|\s*```$", "", cleaned.strip())  # some models fence even in JSON mode
             events = json.loads(cleaned).get("events", [])
         except json.JSONDecodeError as ex:
             feedback = [f"output was not valid JSON: {ex}"]
@@ -342,6 +368,9 @@ def run_validate_only(args):
     ids = [e["id"] for e in data["events"]]
     probs = validate(data["events"], text, data["events"][0]["country"], ignore_ids=ids)
     probs = [p for p in probs if "status must be" not in p]  # allow verified files here
+    # the 3-8 range is a Tier-1 DRAFT-shape heuristic; audited files legitimately
+    # exceed it when dual-unit folds add verified events (fr-ht-04/05/09, 2026-07-15)
+    probs = [p for p in probs if "expected 3-8 events" not in p]
     print(f"{args.validate_only}: {len(data['events'])} events, {len(probs)} problems")
     for p in probs:
         print("   -", p)
@@ -357,6 +386,7 @@ def main():
     ap.add_argument("--source-title", default="")
     ap.add_argument("--source-url", default="")
     ap.add_argument("--source-kind", default="official-textbook", help="source.kind enum value for extracted events")
+    ap.add_argument("--locator-hint", help="override the quote.locator instruction (web lanes: section title + URL instead of printed page)")
     ap.add_argument("--out")
     ap.add_argument("--retries", type=int, default=2)
     ap.add_argument("--validate-only", help="validate an existing extraction json against --pdf and exit")

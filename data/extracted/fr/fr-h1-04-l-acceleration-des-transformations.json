@@ -1,0 +1,303 @@
+{
+ "_note": "LLM-DRAFT extraction by minimax/minimax-m3; mechanically validated (quotes verbatim, vocab, schema). Tier-3 audited by Claude (A4, 2026-07-15): source.title chapter name corrected -- the draft added 'en France' to the chapter title, but neither the file's own header line nor the in-book title carries it ('Ch. 4 -- L'accélération des transformations économiques et sociales', no suffix); page range normalized to the chapter-wide (pp. 112-130) used elsewhere in the corpus (the draft had given each event a different narrow, event-local range instead). Theme fixes (minimax over-tags, per the standing brief): fr-cobden-chevalier-treaty's 'one-earth' dropped -- a bilateral tariff treaty isn't the peace-among-nations spirit that key names (UN/League/EEC-class institution-building), it's domestic economic reform, so 'reform' alone stands; fr-pereire-credit-mobilier's 'power-hunger' dropped -- the Pereire story is a speculation-boom-bust cautionary tale, not a political-power/tyranny one, so themes is now empty with 'financial-hubris' recorded in themes_proposed; fr-canuts-revolts-lyon's 'sacrifice' swapped for 'crushed-dissent' -- soldiers firing on strikers is the state-guns-on-protesters spirit (already registered, IN/GR/US), not the chosen-honored-death spirit 'sacrifice' names. fr-1864-droit-de-greve's quote had the same false-period-for-semicolon truncation found elsewhere in this batch (source: 'apprendre à lire ; nous qui, faute...') -- rebuilt as two verbatim segments joined by the source's own bracket-ellipsis style, now under the 350-char cap. Actors Anglicized: 'Napoléon III' -> 'Napoleon III' (x2), 'préfet de la Seine' -> 'Prefect of the Seine'. source.kind corrected to commercial-textbook (was official-textbook); grade normalized to 'Premiere'. No registered global_key match found for any of these five (industrial-revolution's registered note is Britain-as-external-shock for GR/TR/ET, a different angle than France's own industrializing-state story). All five events set status: verified.",
+ "extractor": {
+  "provider": "minimax",
+  "model": "minimax-m3",
+  "attempts": [
+   {
+    "round": 0,
+    "usage": {
+     "total_tokens": 55382,
+     "total_characters": 0,
+     "prompt_tokens": 15382,
+     "completion_tokens": 40000,
+     "prompt_tokens_details": {
+      "cached_tokens": 114
+     }
+    },
+    "secs": 335.0,
+    "problems": [
+     "output was not valid JSON: Expecting value: line 1 column 1 (char 0)"
+    ]
+   },
+   {
+    "round": 1,
+    "usage": {
+     "total_tokens": 48991,
+     "total_characters": 0,
+     "prompt_tokens": 15422,
+     "completion_tokens": 33569,
+     "completion_tokens_details": {
+      "reasoning_tokens": 29527
+     },
+     "prompt_tokens_details": {
+      "cached_tokens": 128
+     }
+    },
+    "secs": 313.3,
+    "problems": [
+     "fr-first-industrialisation: missing required field 'source'",
+     "fr-first-industrialisation: quote too long (360 chars, max 350) — trim it",
+     "fr-rural-exodus: missing required field 'source'",
+     "fr-haussmann-paris: missing required field 'source'",
+     "fr-haussmann-paris: quote too long (517 chars, max 350) — trim it",
+     "fr-second-empire-modernisation: missing required field 'source'",
+     "fr-second-empire-modernisation: quote too long (490 chars, max 350) — trim it",
+     "fr-pereire-credit-mobilier: missing required field 'source'",
+     "fr-pereire-credit-mobilier: quote is 3 sentences (max 2) — keep the most striking 2, or bridge with an omission marker [...]",
+     "fr-loi-ollivier-1864: quote too long (477 chars, max 350) — trim it"
+    ]
+   },
+   {
+    "round": 2,
+    "usage": {
+     "total_tokens": 55596,
+     "total_characters": 0,
+     "prompt_tokens": 15596,
+     "completion_tokens": 40000
+    },
+    "secs": 397.1,
+    "problems": [
+     "output was not valid JSON: Expecting value: line 1 column 1 (char 0)"
+    ]
+   },
+   {
+    "round": 3,
+    "usage": {
+     "total_tokens": 29921,
+     "total_characters": 0,
+     "prompt_tokens": 15422,
+     "completion_tokens": 14499,
+     "prompt_tokens_details": {
+      "cached_tokens": 114
+     }
+    },
+    "secs": 116.7,
+    "problems": []
+   }
+  ]
+ },
+ "events": [
+  {
+   "id": "fr-haussmann-paris",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "The Haussmann transformation of Paris",
+    "local": "Le Paris haussmannien"
+   },
+   "date": {
+    "start": 1853,
+    "end": 1870,
+    "precision": "era",
+    "display": "1853-1870"
+   },
+   "location": [
+    "Paris, France"
+   ],
+   "actors": [
+    "Napoleon III",
+    "Baron Haussmann (Prefect of the Seine)"
+   ],
+   "summary_as_taught": "Between 1853 and 1870, on Napoleon's instructions, the Seine prefect Baron Haussmann reshapes Paris: broad boulevards pierced through the medieval city, housing built to a new architectural standard, collective networks (water, gas, sewers) modernised, the periphery annexed in 1860. The chapter teaches this as a triple project — sanitary (the cholera epidemic of 1849 is the explicit trigger), modernising, and political: 'faciliter l'intervention armée dans les quartiers ouvriers'. The same lines that let air and light in also let troops in. The 1855 Universal Exposition's Palais de l'Industrie, shown in the ouverture, is the visual counterpart of this 'France moderne'.",
+   "quote": {
+    "text": "L'empereur était pressé de me montrer une carte de Paris, sur laquelle on voyait tracées par lui‑même, en bleu, en rouge, en jaune et en vert, suivant leur degré d'urgence, les différentes voies nouvelles qu'il se proposait de faire exécuter.",
+    "translation_en": "The Emperor was eager to show me a map of Paris, on which could be seen traced by his own hand, in blue, red, yellow and green, according to their degree of urgency, the various new roads he proposed to have built.",
+    "locator": "Point de passage 1 — Le Paris haussmannien : la transformation d'une ville — Doc. 3 Une décision politique (Haussmann, Mémoires) — https://www.lelivrescolaire.fr/page/6683270, manuel p. 122"
+   },
+   "themes": [
+    "builders",
+    "state-building"
+   ],
+   "emphasis": 5,
+   "framing_notes": "Taught as a unified political-sanitary-modern project of the Second Empire, with the political/security dimension made explicit ('faciliter l'intervention armée dans les quartiers ouvriers'). The 1849 cholera epidemic is the sanitary trigger. A modern parallel excursion to Sarkozy's 2008 'Grand Paris' frames Haussmann's work as part of a long French tradition of top-down capital planning.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 4 — L'accélération des transformations économiques et sociales (pp. 112-130)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "Première",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-cobden-chevalier-treaty",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "The Cobden-Chevalier treaty: France opens to free trade",
+    "local": "Le traité de libre‑échange Cobden‑Chevalier"
+   },
+   "date": {
+    "start": 1860,
+    "precision": "year",
+    "display": "1860"
+   },
+   "location": [
+    "France",
+    "United Kingdom"
+   ],
+   "actors": [
+    "Napoleon III",
+    "Michel Chevalier",
+    "Richard Cobden"
+   ],
+   "summary_as_taught": "On 5 January 1860, Napoleon III writes to his minister Fould laying out the doctrine: 'multiplier les moyens d'échange pour rendre le commerce florissant'. The chapter frames the Cobden-Chevalier treaty of 1860 — negotiated by Michel Chevalier, the Saint-Simonian economist who became Napoleon's adviser — as the political-economy counterpart to the railways and the steelworks. Free trade with England abolishes customs duties on food products and is taught as a deliberate break with the protectionism of French industrialists, who are described as opposed. The treaty is set on the chapter's interactive timeline between the construction of the railway network (1857) and the start of the Haussmann works.",
+   "quote": {
+    "text": "Depuis longtemps, on proclame cette vérité qu'il faut multiplier les moyens d'échange pour rendre le commerce florissant, que sans concurrence, l'industrie reste stationnaire et conserve des prix élevés qui s'opposent aux progrès de consommation.",
+    "translation_en": "For a long time this truth has been proclaimed: that the means of exchange must be multiplied to make commerce flourish, that without competition industry remains stationary and keeps high prices that stand in the way of progress in consumption.",
+    "locator": "Cours — L'État impérial, acteur de la modernisation du pays — Doc. 1 La politique économique du Second Empire vue par Napoléon III — https://www.lelivrescolaire.fr/page/6692385, manuel p. 124"
+   },
+   "themes": [
+    "reform"
+   ],
+   "themes_proposed": [
+    "free-trade-doctrine"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Framed as a top-down imperial decision driven by Michel Chevalier, a Saint-Simonian influenced by the American model. The chapter sets the doctrine in the emperor's own words. A 'Décentrement' box at the end of Cours 2 (on Meiji Japan) makes the modernisation parallel explicit: an empire opening to the world under external pressure.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 4 — L'accélération des transformations économiques et sociales (pp. 112-130)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "Première",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-pereire-credit-mobilier",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "The Pereire brothers and the rise and fall of the Crédit mobilier",
+    "local": "Les frères Pereire et le Crédit mobilier"
+   },
+   "date": {
+    "start": 1852,
+    "end": 1867,
+    "precision": "era",
+    "display": "1852-1867"
+   },
+   "location": [
+    "Paris, France",
+    "Arcachon, France"
+   ],
+   "actors": [
+    "Émile Pereire",
+    "Isaac Pereire"
+   ],
+   "summary_as_taught": "In 1852 the Pereire brothers found the Crédit mobilier, an investment bank that finances railways, mines, shipping, real estate and a winter city at Arcachon (where Napoleon III visits in 1863). Their shares touch 1,982.50 francs in March 1856; by October 1867 they have collapsed. The chapter reads the rise and fall as a parable: 'il avait dû faire du Crédit mobilier une société de spéculation', and the 'audace heureuse' of the early years gives way to 'déconfiture et débâcle'. A 'différenciation' Point de passage uses the Pereire case to show what Second Empire modernisation looked like in the hands of private capital — its scale, its risk, and the way the same network that built the Paris–Saint-Germain railway also ended in a 'tollé général' against the brothers.",
+   "quote": {
+    "text": "Pour faire face à tant d'entreprises réunies, les frères Pereire avaient dû faire du Crédit mobilier une société de spéculation. Tout parut d'abord réussir à ces spéculateurs, par leur audace heureuse et leur activité fiévreuse et dévorante.",
+    "translation_en": "To meet the demands of so many combined enterprises, the Pereire brothers had been obliged to turn the Crédit mobilier into a speculative company. At first everything seemed to succeed for these speculators, thanks to their fortunate boldness and their feverish, devouring activity.",
+    "locator": "Point de passage 2 — Les frères Pereire, acteurs de la modernisation économique — Doc. 5 La faillite du Crédit mobilier (Maurice Aycard) — https://www.lelivrescolaire.fr/page/6692422, manuel p. 126"
+   },
+   "themes": [],
+   "themes_proposed": [
+    "financial-hubris"
+   ],
+   "emphasis": 4,
+   "framing_notes": "A cautionary tale: the same financial energy that built the railways and the Crédit foncier is shown turning into a 'société de spéculation' and ending in 'tollé général'. The Pereire — both of them treated as a single 'individualité' in Maurice Aycard's 1867 history — are used pedagogically to show how Second Empire modernisation mixed state direction with private speculation. The chapter cites a portrait that calls Émile Pereire 'un virtuose en affaires' and then quotes the same historian describing the crash: a deliberate frame of rise-and-fall. No existing theme key fits precisely — this is a speculative boom-bust story, not the political power-seeking that 'power-hunger' names (the draft's original tag, dropped on audit); 'financial-hubris' recorded above as a candidate.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 4 — L'accélération des transformations économiques et sociales (pp. 112-130)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "Première",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-canuts-revolts-lyon",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "The canuts revolts of Lyon (1831 and 1834)",
+    "local": "Les révoltes des canuts lyonnais"
+   },
+   "date": {
+    "start": 1831,
+    "end": 1834,
+    "precision": "era",
+    "display": "1831 and 1834"
+   },
+   "location": [
+    "Lyon, France"
+   ],
+   "actors": [
+    "the canuts (Lyon silk artisans)",
+    "the French army",
+    "the National Guard"
+   ],
+   "summary_as_taught": "In 1831 and again in 1834, the canuts of Lyon — silk artisans protesting the prices set by merchants — leave their looms and barricade the city. The army and the National Guard fire on the crowds; several hundred are killed each time. The chapter uses the two canuts revolts as the opening picture of an entire century of working-class revolt: the strikes of the 1860s, the 1862 worker delegation to the London Exhibition, the 1864 right to strike — all are framed as answers to a repression that began with the Le Chapelier law of 1791 and the Napoleonic Penal Code of 1810. The print shown in Doc. 1 is titled 'Horrible massacre à Lyon' (1834), part of the republican print tradition the textbook is teaching from.",
+   "quote": {
+    "text": "En 1831 puis 1834, la grève des canuts lyonnais (artisans de la soie), qui réclament un accord sur les prix de production, se transforme en bataille urbaine. L'armée et la Garde nationale tirent sur les manifestants, faisant plusieurs centaines de morts chaque fois.",
+    "translation_en": "In 1831 and then 1834, the strike of the Lyon canuts (silk artisans), who demanded an agreement on production prices, turned into an urban battle. The army and the National Guard fired on the demonstrators, causing several hundred deaths each time.",
+    "locator": "Point de passage 3 — 25 mai 1864 - Le droit de grève répond à l'une des attentes du mouvement ouvrier — Doc. 1 La grève des canuts — https://www.lelivrescolaire.fr/page/6726995, manuel p. 130"
+   },
+   "themes": [
+    "crushed-dissent",
+    "justice-cry"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The two canuts revolts are not taught as a freestanding event but as the violent preface to the 1864 law — the textbook's working-class martyrology that makes the May 1864 vote legible. They are placed in the same Point de passage as the 1864 vote itself, in reverse chronological order, so the reader encounters 1831, 1834 and then 1864 in a single arc. Theme note: swapped the draft's 'sacrifice' (a chosen, honored death) for 'crushed-dissent' (the state turning its guns on its own protesting people) — the textbook's own framing is repression, not martyrdom; alongside fr-june-days-1848 (Ch.3) this gives France two instances of a spirit already registered from India (Peterloo), Greece (the Athens Polytechnic) and the US (Kent State).",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 4 — L'accélération des transformations économiques et sociales (pp. 112-130)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "Première",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-1864-droit-de-greve",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "25 May 1864: the right to strike (loi Ollivier)",
+    "local": "La loi du 25 mai 1864 sur le droit de grève"
+   },
+   "date": {
+    "start": 1864,
+    "precision": "day",
+    "display": "25 May 1864"
+   },
+   "location": [
+    "Paris, France"
+   ],
+   "actors": [
+    "Émile Ollivier (député)",
+    "the sixty signatories of the Manifeste des Soixante (17 February 1864)",
+    "the worker delegation sent to the London Exhibition of 1862"
+   ],
+   "summary_as_taught": "On 25 May 1864, the deputy Émile Ollivier — republican, close to the Emperor — has a law passed that authorises workers' coalitions. The chapter teaches the moment as the first legal recognition of the right to strike since the Le Chapelier law of 1791 and the Napoleonic Penal Code, by setting side by side Article 414 of the 1849 law (six days to three months in prison for any collective work-stoppage) and Article 414 of the 1864 law (six days to three years only when the stoppage is accompanied by violence, threats or fraud). It is also a limited victory: the right of assembly is not yet recognised, and the republican opposition denounces the advance as insufficient. The chapter's emotional peak.",
+   "quote": {
+    "text": "Nous qui n'avons d'autre propriété que nos bras, nous qui subissons tous les jours les conditions légitimes ou arbitraires du capital […]. Nous qui, dans un pays où nous avons le droit de nommer les députés, n'avons pas toujours le droit d'apprendre à lire […].",
+    "translation_en": "We who have no property but our arms, we who every day undergo the lawful or arbitrary conditions of capital [...]. We who, in a country where we have the right to name the deputies, do not always have the right to learn to read [...].",
+    "locator": "Point de passage 3 — 25 mai 1864 - Le droit de grève répond à l'une des attentes du mouvement ouvrier — Doc. 3 Des revendications croissantes (Manifeste des Soixante) — https://www.lelivrescolaire.fr/page/6726995, manuel p. 130"
+   },
+   "themes": [
+    "justice-cry",
+    "reform",
+    "popular-sovereignty"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter's emotional peak is constructed by visual juxtaposition: the old Article 414 (criminalising any collective work-stoppage) and the new one (criminalising only violent, threatening or fraudulent stoppages) face each other on the same page. The textbook is explicit that this is a 'véritable avancée sociale' but 'reste néanmoins limitée' — the right of assembly is not yet recognised. The chapter teaches a measured, dialectical reading: a real gain within an unfinished liberation. The Manifeste des Soixante (17 February 1864), signed by sixty workers and published in L'Opinion nationale, is the immediate literary monument of the moment and the source of the chosen quote. Quote note: the draft's quote silently replaced the source's mid-sentence semicolon ('apprendre à lire ; nous qui, faute de...') with an invented full stop; rebuilt here as two verbatim segments joined with the source's own bracket-ellipsis punctuation, trimmed under the 350-char cap in the process.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 4 — L'accélération des transformations économiques et sociales (pp. 112-130)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "Première",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  }
+ ]
+}

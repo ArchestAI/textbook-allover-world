@@ -13,6 +13,8 @@ data/sources/**/*.pdf
 data/sources/**/*.html
 data/sources/**/*.txt
 data/sources/**/*.zip
+# raw web-acquisition artifacts (API JSON dumps, fetch scripts' page caches) — same rationale
+data/sources/**/raw/
 
 # local news-scrape database (side experiment; regenerable binary)
 news/*.db*
@@ -22,3 +24,4 @@ data/mined/work/
 
 # browser-plugin session artifacts
 .playwright-mcp/
+data/drafts/

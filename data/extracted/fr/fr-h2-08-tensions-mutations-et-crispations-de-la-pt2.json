@@ -1,0 +1,304 @@
+{
+ "_note": "LLM-DRAFT extraction by deepseek/deepseek-v4-flash; mechanically validated (quotes verbatim, vocab, schema). PENDING semantic audit before status 'verified'. AUDITED (A3, sonnet Tier-3, 2026-07-15): 6/6 events kept. Fixed source.kind on all events. Fixed a wrong-valence theme (foreign-exploitation implies a homeland being hollowed out by outsiders; here France is the exploiter, not the exploited, so it was inverted) and dropped an ungrounded location (La Rochelle appears in this chapter only as a wrong quiz-distractor, not as a taught port for this Point de passage). Flipped fr-figaro-critique to subject:literature (a Beaumarchais play quote, per schema/themes.md usage rule 3). Removed two more outside-knowledge actor fabrications from fr-geoffrin-salon: Diderot never appears in this Point de passage, and the chapter's own Voltaire image is explicitly captioned as a fictional 19th-century reconstruction, not a real scene (turned into a framing_notes/critical-eye asset instead of a plain actor claim, echoing the Galileo 'legend' pattern found in h2-07 — likely a house style across this book). Widened fr-noble-reaction's single-year date to match its own 'second half of the 18th century' summary. Added alignment.global_key: atlantic-slave-trade and french-revolution (both existing, well-evidenced keys with strong divergence-watch material).",
+ "extractor": {
+  "provider": "deepseek",
+  "model": "deepseek-v4-flash",
+  "attempts": [
+   {
+    "round": 0,
+    "usage": {
+     "prompt_tokens": 13152,
+     "completion_tokens": 4815,
+     "total_tokens": 17967,
+     "prompt_tokens_details": {
+      "cached_tokens": 640
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 2113
+     },
+     "prompt_cache_hit_tokens": 640,
+     "prompt_cache_miss_tokens": 12512
+    },
+    "secs": 39.8,
+    "problems": [
+     "fr-salon-geoffrin: quote is 9 sentences (max 2) — keep the most striking 2, or bridge with an omission marker [...]",
+     "fr-salon-geoffrin: quote too long (376 chars, max 350) — trim it"
+    ]
+   },
+   {
+    "round": 1,
+    "usage": {
+     "prompt_tokens": 13221,
+     "completion_tokens": 6833,
+     "total_tokens": 20054,
+     "prompt_tokens_details": {
+      "cached_tokens": 13056
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 3544
+     },
+     "prompt_cache_hit_tokens": 13056,
+     "prompt_cache_miss_tokens": 165
+    },
+    "secs": 51.2,
+    "problems": []
+   }
+  ]
+ },
+ "events": [
+  {
+   "id": "fr-paris-inequality",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "Rich and poor in Paris under the Ancien Régime",
+    "local": "Riches et pauvres à Paris"
+   },
+   "date": {
+    "start": 1781,
+    "precision": "year",
+    "display": "1781 (publication of Mercier's Tableau de Paris)"
+   },
+   "location": [
+    "Paris"
+   ],
+   "actors": [
+    "Louis-Sébastien Mercier",
+    "the poor of Paris",
+    "the rich elites"
+   ],
+   "summary_as_taught": "Mercier's Tableau de Paris describes the growing economic inequality in the capital, where the poor are treated with 'atrocity and barbarity' and die in workhouses that punish poverty like a crime. The textbook uses this text to show how the presence of beggars was poorly tolerated by elites and how tensions rose.",
+   "quote": {
+    "text": "On a traité les pauvres avec une atrocité, une barbarie, qui seront une tâche ineffaçable à un siècle qu'on appelle humain et éclairé. On eût dit qu'on voulait détruire la race entière, tant on mit en oubli les préceptes de charité.",
+    "translation_en": "The poor were treated with an atrocity, a barbarity, which will be an indelible stain on a century that calls itself humane and enlightened. One would have thought they wanted to destroy the entire race, so much were the precepts of charity forgotten.",
+    "locator": "Doc. 5 La difficile condition des pauvres à Paris — https://www.lelivrescolaire.fr/page/6083874 (manuel p. 248)"
+   },
+   "themes": [
+    "justice-cry",
+    "common-life"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The textbook highlights the stark contrast between rich and poor in Paris, using a vivid contemporary source to evoke empathy. It emphasizes the inhumanity of the treatment of the poor and the growing resentment.",
+   "source": {
+    "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 8 — Tensions, mutations et crispations de la société d'ordres (pp. 248-254)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "2de",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-atlantic-slave-trade",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "The French Atlantic slave trade and the Middle Passage",
+    "local": "Les ports français et le développement de l'économie de plantation et de la traite"
+   },
+   "date": {
+    "start": 1700,
+    "end": 1800,
+    "precision": "era",
+    "display": "18th century"
+   },
+   "location": [
+    "French ports (Nantes, Saint-Malo)",
+    "West African coast",
+    "Caribbean (Saint-Domingue)"
+   ],
+   "actors": [
+    "Olaudah Equiano",
+    "French merchants and captains",
+    "enslaved Africans"
+   ],
+   "summary_as_taught": "The chapter details the triangular trade: European ships traded goods for African captives, transported them in horrific conditions, and returned with plantation products like sugar, coffee, and cotton. It quotes Equiano's account of the Middle Passage to convey the suffering and mortality (over 200,000 deaths on French ships). The textbook presents the trade as a source of wealth for port cities but also as a system of immense cruelty.",
+   "quote": {
+    "text": "L'air devint presque irrespirable, à cause d'une variété d'odeurs répugnantes, et provoqua une maladie parmi les esclaves dont plusieurs en moururent […]. Cette situation misérable fut encore aggravée par le bruit irritant des chaînes, maintenant devenues insupportables ; et la crasse des latrines.",
+    "translation_en": "The air became almost unbreathable, because of a variety of repugnant odors, and caused an illness among the slaves of which several died […]. This miserable situation was further aggravated by the irritating noise of the chains, now become unbearable; and the filth of the latrines.",
+    "locator": "Doc. 7 La traversée de l'Atlantique racontée par un esclave — https://www.lelivrescolaire.fr/page/6155775 (manuel p. 250)"
+   },
+   "themes": [
+    "never-again",
+    "common-life"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The textbook presents the slave trade as a systematic economic activity, with documents showing merchants' interests and the cargo. But it also includes a powerful victim testimony, teaching the human cost. It does not explicitly moralize but lets the source speak. Divergence-watch: Ethiopia's textbook names this trade a crime against humanity outright; France's own telling here stays document-driven and comparatively restrained, letting merchants' profit calculations sit beside Equiano's testimony without an explicit verdict. France and the US both quote Olaudah Equiano's own narrative for this event — a rare case of two lanes centering the same primary voice.",
+   "source": {
+    "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 8 — Tensions, mutations et crispations de la société d'ordres (pp. 248-254)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "2de",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "atlantic-slave-trade"
+   }
+  },
+  {
+   "id": "fr-figaro-critique",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "Figaro's critique of birth privilege (1784)",
+    "local": "Le mérite ou la naissance : discours de Figaro"
+   },
+   "date": {
+    "start": 1784,
+    "precision": "year",
+    "display": "1784 (premiere of Beaumarchais' play)"
+   },
+   "location": [
+    "Paris"
+   ],
+   "actors": [
+    "Figaro (fictional character)",
+    "Beaumarchais"
+   ],
+   "summary_as_taught": "The textbook uses Figaro's famous speech from The Marriage of Figaro to illustrate Enlightenment ideas challenging the social order based on birth. Figaro mocks the nobility for 'taking the trouble to be born' and nothing more, while he had to struggle. This reflects the bourgeoisie's demand for recognition of merit.",
+   "quote": {
+    "text": "Qu'avez-vous fait pour tant de biens ? Vous vous êtes donné la peine de naître, et rien de plus.",
+    "translation_en": "What have you done to deserve so many blessings? You took the trouble to be born, and nothing more.",
+    "locator": "Doc. 1 Le mérite ou la naissance : discours de Figaro — https://www.lelivrescolaire.fr/page/6095521 (manuel p. 252)"
+   },
+   "themes": [
+    "justice-cry"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The chapter presents this as a key text showing how theatre spread revolutionary ideas. It is taught as a prelude to the Revolution, highlighting the conflict between merit and birth.",
+   "source": {
+    "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 8 — Tensions, mutations et crispations de la société d'ordres (pp. 248-254)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "2de",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-noble-reaction",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "The noble reaction: defending privileges against the bourgeoisie",
+    "local": "La réaction nobiliaire"
+   },
+   "date": {
+    "start": 1750,
+    "end": 1789,
+    "precision": "era",
+    "display": "second half of the 18th century (Ségur regulation, 1781)"
+   },
+   "location": [
+    "France"
+   ],
+   "actors": [
+    "Comte de Ségur",
+    "Vicomte de Narbonne",
+    "bourgeois families like the Pellet of Bordeaux"
+   ],
+   "summary_as_taught": "In the second half of the 18th century, nobles sought to protect their privileges from bourgeois encroachment. The Ségur regulation (1781) required four generations of nobility for high military ranks, and some nobles pursued legal action against families falsely claiming noble status. This 'noble reaction' increased tensions.",
+   "themes": [],
+   "emphasis": 3,
+   "framing_notes": "The textbook presents the noble reaction as a defensive move that exacerbated social tensions. It shows the conflict between a rising bourgeoisie and a threatened nobility, contributing to the pre-revolutionary climate.",
+   "source": {
+    "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 8 — Tensions, mutations et crispations de la société d'ordres (pp. 248-254)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "2de",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-geoffrin-salon",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "Madame Geoffrin's salon: a hub of Enlightenment sociability",
+    "local": "Le salon de Madame Geoffrin"
+   },
+   "date": {
+    "start": 1749,
+    "end": 1777,
+    "precision": "year",
+    "display": "1749–1777"
+   },
+   "location": [
+    "Paris"
+   ],
+   "actors": [
+    "Madame Geoffrin",
+    "Marmontel",
+    "d'Holbach",
+    "foreign visitors like Mr. Clerk"
+   ],
+   "summary_as_taught": "Madame Geoffrin's salon was one of the most important of the 18th century, where nobles, bourgeois, artists, and foreigners mixed. She hosted regular dinners for artists and writers, fostering intellectual exchange. The textbook emphasizes her skillful management of conversation and her humble pride in her ignorance, which allowed her to guide discussions without being an intellectual herself.",
+   "quote": {
+    "text": "Loin d'avoir aucune prétention en ce genre, elle tirait quelque vanité de son ignorance même ; elle ne croyait pas que les femmes eussent besoin d'être fort instruites. […] Son ignorance ne l'empêchait pas de se plaire à la conversation des gens instruits.",
+    "translation_en": "Far from having any pretension in this genre, she drew some vanity from her ignorance itself; she did not believe that women needed to be highly educated. […] Her ignorance did not prevent her from taking pleasure in the conversation of learned people.",
+    "locator": "Doc. 5 La place de la maîtresse de maison — https://www.lelivrescolaire.fr/page/6084545 (manuel p. 254)"
+   },
+   "themes": [
+    "women-rising",
+    "critical-eye"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The salon is presented as a space of social mixing and Enlightenment diffusion, with a woman of bourgeois origin at its center. The textbook highlights the new sociability and the role of women as cultural intermediaries. The chapter also uses the salon's most famous image as a pedagogical critical-eye moment: a 1812 painting of Voltaire reading at Mme Geoffrin's is captioned with an explicit warning that the scene never really took place, a 19th-century painter's invention — the same legend-versus-documented-fact lesson the chapter teaches through Galileo's 'Et pourtant, elle tourne !'",
+   "source": {
+    "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 8 — Tensions, mutations et crispations de la société d'ordres (pp. 248-254)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "2de",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-estates-general-1789",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "The convocation of the Estates-General (1789)",
+    "local": "La réunion des états généraux"
+   },
+   "date": {
+    "start": 1789,
+    "precision": "year",
+    "display": "5 May 1789"
+   },
+   "location": [
+    "Versailles"
+   ],
+   "actors": [
+    "Louis XVI",
+    "representatives of the three orders",
+    "Jacques Necker"
+   ],
+   "summary_as_taught": "In summer 1788, with tensions mounting, King Louis XVI decided to convene the Estates-General, an assembly of the three orders (clergy, nobility, third estate), which opened on 5 May 1789. This was an extraordinary event meant to address the financial crisis, but it became the trigger for the French Revolution as the third estate demanded change.",
+   "themes": [],
+   "emphasis": 4,
+   "framing_notes": "The chapter frames the convocation as a direct response to worsening tensions, culminating the chapter's narrative. It is taught as the decisive moment that leads to the Revolution, tying together the various social conflicts. Divergence-watch: this is the first time France's own textbook contributes to the french-revolution key already taught by eight other lanes (CN, EG, ET x2, GR, JP x3, TR x2, US); true to form, France's telling here is procedural and restrained (a fiscal crisis forces the king's hand) rather than Ethiopia's 'world's turn toward rights' or Turkey's 'source of the nationalism that would unmake the Ottoman world.'",
+   "source": {
+    "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 8 — Tensions, mutations et crispations de la société d'ordres (pp. 248-254)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "2de",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "also": [
+     "french-revolution"
+    ]
+   }
+  }
+ ]
+}

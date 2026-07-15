@@ -1,0 +1,302 @@
+{
+ "_note": "LLM-DRAFT extraction by deepseek/deepseek-v4-flash; mechanically validated (quotes verbatim, vocab, schema). PENDING semantic audit before status 'verified'. AUDITED (A6, sonnet Tier-3, 2026-07-15): 6/6 events kept, 0 dropped. Fixed source.kind (official-textbook -> commercial-textbook, driver default was wrong for this lane). Flipped subject world-history<->national-history on 2 events per per-event judgment (sarajevo-outbreak, russian-revolutions: neither centers French actors/agency). Removed 3 actor-fabrications not present anywhere in the unit text (Hindenburg on Tannenberg; Haig and Falkenhayn on the Somme) -- outside-knowledge leakage into the actors field, which the verbatim gate can't catch since it only checks quotes. Removed Joffre from sarajevo-outbreak (belongs to the next event, not this one). Anglicized/translated French actor and location phrases (Guillaume II->Wilhelm II, Nicolas II->Nicholas II, Trotski->Trotsky, army/government descriptor phrases). Tagged alignment.global_key=wwi on 5/6 events and russian-revolution (Q8729, matching CN/ET/GR/IR/JP/MX/US's existing use of that key) on russian-revolutions. Added a divergence-watch note to fr-dardanelles contrasting Turkey's honored-sacrifice framing of Gallipoli with this chapter's own 'greatest failure of the Entente' framing. All 6 quotes were already verbatim and correctly sourced -- no quote fixes needed in this unit.",
+ "extractor": {
+  "provider": "deepseek",
+  "model": "deepseek-v4-flash",
+  "attempts": [
+   {
+    "round": 0,
+    "usage": {
+     "prompt_tokens": 17101,
+     "completion_tokens": 10019,
+     "total_tokens": 27120,
+     "prompt_tokens_details": {
+      "cached_tokens": 17024
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 6578
+     },
+     "prompt_cache_hit_tokens": 17024,
+     "prompt_cache_miss_tokens": 77
+    },
+    "secs": 109.8,
+    "problems": []
+   }
+  ]
+ },
+ "events": [
+  {
+   "id": "fr-sarajevo-outbreak",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "The Assassination at Sarajevo and the Outbreak of the Great War",
+    "local": "L'attentat de Sarajevo et le déclenchement de la Grande Guerre"
+   },
+   "date": {
+    "start": 1914,
+    "precision": "month",
+    "display": "Juin-août 1914"
+   },
+   "location": [
+    "Sarajevo",
+    "Europe (Belgium, France, Germany, Austria-Hungary, Russia)"
+   ],
+   "actors": [
+    "Gavrilo Princip",
+    "Franz Ferdinand of Austria",
+    "the European governments"
+   ],
+   "summary_as_taught": "The chapter opens with the assassination of Archduke Franz Ferdinand by Serbian nationalist Gavrilo Princip on June 28, 1914. The system of alliances and the bellicose mood in Europe quickly led to a diplomatic escalation, and by early August Europe was at war. The chapter notes that the war became a world war through colonial troops and multiple fronts.",
+   "quote": {
+    "text": "Le 28 juin 1914, l'héritier du trône d'Autriche‑Hongrie François‑Ferdinand et son épouse sont assassinés à Sarajevo par un nationaliste serbe, Gavrilo Prinzip.",
+    "translation_en": "On June 28, 1914, the heir to the throne of Austria-Hungary, Franz Ferdinand, and his wife are assassinated in Sarajevo by a Serbian nationalist, Gavrilo Princip.",
+    "locator": "Ouverture — Un embrasement mondial et ses grandes étapes — https://www.lelivrescolaire.fr/page/7035871 (manuel p. 252)"
+   },
+   "themes": [],
+   "emphasis": 4,
+   "framing_notes": "The chapter frames the assassination as the spark but emphasizes the underlying tensions and alliance systems. It also notes the globalization of the war from the start through colonial involvement.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 9 — Un embrasement mondial et ses grandes étapes",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "1re",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "wwi",
+    "wikidata": "Q361"
+   }
+  },
+  {
+   "id": "fr-tannenberg-marne",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "The Battles of Tannenberg and the Marne (August-September 1914)",
+    "local": "Les batailles de Tannenberg et de la Marne (août-septembre 1914)"
+   },
+   "date": {
+    "start": 1914,
+    "end": 1914,
+    "precision": "month",
+    "display": "Août-septembre 1914"
+   },
+   "location": [
+    "Tannenberg (East Prussia)",
+    "Marne (France)"
+   ],
+   "actors": [
+    "Joseph Joffre",
+    "the French, German, and Russian armies"
+   ],
+   "summary_as_taught": "The chapter highlights these two battles as representative of the first phase of the war. At Tannenberg, the Germans halted the Russian army, and at the Marne, the French counter-attack saved Paris and stabilized the front. These battles marked the end of the war of movement and the beginning of trench warfare.",
+   "quote": {
+    "text": "À la suite de ces deux batailles, le front se stabilise, les armées s'enterrent dans des tranchées : c'est le début de la guerre de position.",
+    "translation_en": "Following these two battles, the front stabilizes, the armies dig into trenches: it is the beginning of trench warfare.",
+    "locator": "Cours — L'embrasement de l'Europe (1914) — https://www.lelivrescolaire.fr/page/7035930 (manuel p. 256)"
+   },
+   "themes": [],
+   "emphasis": 4,
+   "framing_notes": "The chapter presents these battles as decisive in setting the stalemate. It also mentions the violence against civilians during the German advance in Belgium.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 9 — Un embrasement mondial et ses grandes étapes",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "1re",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "wwi"
+   }
+  },
+  {
+   "id": "fr-dardanelles",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "The Dardanelles Campaign (1915)",
+    "local": "L'offensive des Dardanelles (1915)"
+   },
+   "date": {
+    "start": 1915,
+    "end": 1916,
+    "precision": "month",
+    "display": "Avril 1915 – janvier 1916"
+   },
+   "location": [
+    "Dardanelles (strait)",
+    "Gallipoli (peninsula)"
+   ],
+   "actors": [
+    "Winston Churchill",
+    "French and British colonial troops",
+    "the Ottoman Empire"
+   ],
+   "summary_as_taught": "In 1915, British and French forces, including many colonial troops, landed at Gallipoli to threaten Constantinople. The campaign failed and was one of the great defeats of the Entente. The chapter emphasizes the global nature of the conflict through the participation of ANZAC, Indian, and African troops.",
+   "quote": {
+    "text": "Les Dardanelles sont l'un des plus grands échecs de l'Entente durant la Grande Guerre.",
+    "translation_en": "The Dardanelles are one of the greatest failures of the Entente during the Great War.",
+    "locator": "Point de passage — 1915 - L'offensive des Dardanelles — https://www.lelivrescolaire.fr/page/7041742 (manuel p. 259)"
+   },
+   "themes": [],
+   "emphasis": 3,
+   "framing_notes": "The chapter highlights the colonial dimension and the importance of this battle in the national memory of Australia and New Zealand. Divergence-watch: Turkey's own textbook teaches the same campaign (Çanakkale) as a glorious defence of Istanbul and tags it with the honored-sacrifice spirit; this French telling instead frames Gallipoli as one of the Entente's greatest defeats, with the colonial-troops angle as its throughline rather than martial virtue.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 9 — Un embrasement mondial et ses grandes étapes",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "1re",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "wwi"
+   }
+  },
+  {
+   "id": "fr-somme",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "The Battle of the Somme (1916)",
+    "local": "La bataille de la Somme (1916)"
+   },
+   "date": {
+    "start": 1916,
+    "end": 1916,
+    "precision": "month",
+    "display": "1er juillet – 18 novembre 1916"
+   },
+   "location": [
+    "Somme (France)"
+   ],
+   "actors": [
+    "French, British, and German soldiers",
+    "Joseph Joffre"
+   ],
+   "summary_as_taught": "The chapter describes the Somme as the deadliest battle of the war. Starting on July 1, 1916, the offensive resulted in tens of thousands of deaths in the first day alone. Despite heavy losses, the front did not break. The battle exemplifies the industrial scale of death and the terrible conditions of trench warfare.",
+   "quote": {
+    "text": "Dès les premiers combats, les morts se comptent par dizaines de milliers.",
+    "translation_en": "From the first combats, the dead number in the tens of thousands.",
+    "locator": "Point de passage — 1916 - La Somme, bataille la plus meurtrière de la guerre — https://www.lelivrescolaire.fr/page/7036009 (manuel p. 264)"
+   },
+   "themes": [
+    "endurance",
+    "never-again"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter uses personal accounts from Ernst Jünger and Louis Barthas to convey the horror. It emphasizes the destructive impact on the landscape and soldiers' humanity.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 9 — Un embrasement mondial et ses grandes étapes",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "1re",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "wwi"
+   }
+  },
+  {
+   "id": "fr-russian-revolutions",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "The Russian Revolutions and the End of the Eastern Front (1917-1918)",
+    "local": "Les révolutions russes et la fin de la guerre à l'Est (1917-1918)"
+   },
+   "date": {
+    "start": 1917,
+    "end": 1918,
+    "precision": "month",
+    "display": "Février 1917 – mars 1918"
+   },
+   "location": [
+    "Russia (Petrograd, Brest-Litovsk)"
+   ],
+   "actors": [
+    "Nicholas II",
+    "Lenin",
+    "Trotsky",
+    "the Bolsheviks",
+    "the soviets"
+   ],
+   "summary_as_taught": "The February Revolution forced the abdication of the Tsar, but the provisional government continued the war. In October, Lenin and the Bolsheviks seized power and signed the Treaty of Brest-Litovsk with Germany, ending the war in the East. The chapter presents the Russian revolutions as a turning point that allowed Germany to focus on the Western Front.",
+   "quote": {
+    "text": "Lénine, un socialiste révolutionnaire exilé en Suisse, rentre en Russie et organise la révolution du 25 octobre qui amène les bolcheviks au pouvoir.",
+    "translation_en": "Lenin, a revolutionary socialist exiled in Switzerland, returns to Russia and organizes the revolution of October 25 that brings the Bolsheviks to power.",
+    "locator": "Cours — Vers la fin de la guerre — https://www.lelivrescolaire.fr/page/7036030 (manuel p. 268)"
+   },
+   "themes": [],
+   "emphasis": 4,
+   "framing_notes": "The chapter presents this as a key development that allowed Germany to focus on the Western Front.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 9 — Un embrasement mondial et ses grandes étapes",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "1re",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "russian-revolution",
+    "wikidata": "Q8729"
+   }
+  },
+  {
+   "id": "fr-kaiserschlacht-armistice",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "The Last German Offensive and the Armistice (Spring-Autumn 1918)",
+    "local": "La Kaiserschlacht et l'armistice (printemps-automne 1918)"
+   },
+   "date": {
+    "start": 1918,
+    "end": 1918,
+    "precision": "month",
+    "display": "21 mars – 11 novembre 1918"
+   },
+   "location": [
+    "Western Front (France, Belgium)",
+    "Rethondes"
+   ],
+   "actors": [
+    "Erich Ludendorff",
+    "Ferdinand Foch",
+    "Wilhelm II",
+    "American, French, British, and German soldiers"
+   ],
+   "summary_as_taught": "In March 1918, the German army launched the Kaiserschlacht offensive, pushing to within 60 km of Paris. However, with fresh American troops, the Allies counter-attacked. Germany's allies collapsed, the Kaiser abdicated, and the armistice was signed on November 11, 1918. The chapter ends with the cessation of hostilities.",
+   "quote": {
+    "text": "C'est à Rethondes, dans son wagon de commandement, que Foch signe avec les Allemands l'armistice le 11 novembre 1918.",
+    "translation_en": "It is at Rethondes, in his command wagon, that Foch signs the armistice with the Germans on November 11, 1918.",
+    "locator": "Cours — Vers la fin de la guerre — https://www.lelivrescolaire.fr/page/7036030 (manuel p. 268)"
+   },
+   "themes": [],
+   "emphasis": 5,
+   "framing_notes": "The chapter emphasizes the role of American troops and the armistice as the end of the fighting.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 9 — Un embrasement mondial et ses grandes étapes",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "1re",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "wwi"
+   }
+  }
+ ]
+}

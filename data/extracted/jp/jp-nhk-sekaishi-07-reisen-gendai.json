@@ -34,8 +34,11 @@
    "emphasis": 3,
    "framing_notes": "Source register: an NHK broadcast-course study memo (世界史 第35回「冷戦とその終結」, 監修・講師: 中嶋毅) — a professor's compressed narrative for TV learners, not a textbook page and not a curriculum prescription. The crisis gets one sentence and a boldfaced keyword; no missiles are described and no Kennedy or Khrushchev named — the actors are simply 両国首脳, 'the two countries' leaders,' and the resolution is credited to negotiation. The lesson's real arc runs from the Wall to Malta: confrontation as a system that imposed crushing economic burdens on both camps until Gorbachev's reforms and the 1989 revolutions ended it and the USSR itself dissolved in 1991, with globalization and the WTO as the sequel — including its shadow side of poverty, debt, and the soil of new conflicts and terrorism. Study prompts ask students to trace the two camps on a map and to think about the post-Cold-War world from examples close to their own lives.",
    "alignment": {
-    "global_key": "cold-war",
-    "wikidata": "Q8683"
+    "global_key": "cuban-missile-crisis",
+    "wikidata": "Q8683",
+    "also": [
+     "cold-war"
+    ]
    },
    "source": {
     "title": "NHK高校講座 世界史 学習メモ (監修: 本村凌二) 第35回「冷戦とその終結」（監修・講師: 中嶋毅）",
@@ -221,7 +224,10 @@
     "url": "https://web.archive.org/web/20210414025639/https://www.nhk.or.jp/kokokoza/tv/sekaishi/archive/20_sekaishi_37.pdf",
     "kind": "broadcast-course"
    },
-   "status": "verified"
+   "status": "verified",
+   "alignment": {
+    "global_key": "apartheid-end-1994"
+   }
   }
  ]
 }

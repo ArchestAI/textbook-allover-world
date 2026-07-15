@@ -1,0 +1,278 @@
+{
+ "country": "FR",
+ "license_notes": "GREEN — Creative Commons, as stated by the publisher itself in its CGU (https://www.lelivrescolaire.fr/informations/conditions-d-utilisation, section 2 «Notre production intellectuelle est sous licence Creative Commons», checked 2026-07-15): «Les contenus produits spécifiquement par lelivrescolaire.fr sont sous licence Creative Commons BY-SA-NC.» EXACT-VARIANT CAVEAT: the CGU names the license ‘BY-SA-NC’ (= CC BY-NC-SA, the variant docs/sources.md expected) but the very next sentence links to https://creativecommons.org/licenses/by-nc/4.0/ (CC BY-NC 4.0, no SA) — an internal inconsistency on the publisher's own site; we record both and conservatively treat the content as BY-NC-SA (the stricter reading). The site footer's ‘Licence d'utilisation’ link points generically to the French Wikipedia article on CC licenses, no version pinned. SCOPE LIMIT (their CGU, same section): the CC license covers content produced BY lelivrescolaire.fr; «Les autres contenus du livre papier et du livre numérique» (third-party documents the manual reproduces: historians' texts, memoirs, press excerpts, photos) remain under conventional copyright. LICENSING MECHANICS (same posture as the US/OpenStax lane): we deliberately do NOT rely on the CC license for the published dataset — our dataset ships CC BY 4.0 and leaning on NC/SA would import those obligations. The operative statutory basis is the French short-quotation right, art. L122-5 3°a Code de la propriete intellectuelle (courtes citations justified by the critical/scientific character of the incorporating work, with author+source named) plus facts-not-protectable; local full-text working copies (data/sources/fr/chapters/, data/sources/fr/raw/, both gitignored, never redistributed) are text-and-data-mining working copies under art. L122-5-3 CPI on lawfully accessible works, doubly covered by the CC license for the publisher's own prose. ACQUISITION: the books' web readers are publicly readable without any account; content fetched from the site's own public GraphQL API (api.lelivrescolaire.fr/graph, robots.txt Allow: /), ~1 req/s, no lock bypassed, no account created. Premium-locked pages were excluded at TOC level via the API's own premium flag (see coverage_notes). GREEN because: publisher-declared open license on its own content + full public readability of the teaching text + the statutory quotation backstop; the third-party-documents caveat is handled downstream by the courtes-citations rule every lane already follows.",
+ "rights_checked": "2026-07-15",
+ "acquisition_route": "www.lelivrescolaire.fr is a Webflow marketing shell; the manual readers at /manuels/<uri> are a React SPA hydrated from the public GraphQL API at https://api.lelivrescolaire.fr/graph (POST {query, variables}; also GET /graph-cached). Book TOCs fetched via books(ids:){chapters{pages{slug premium valid thematicName ...}}}; page content via pages(slugs:){hits{contentMd layouts children{uuid contentMd}}}. contentMd is a custom XML-ish markup (cards/headers/stamps/tooltips/tricks); reading order recovered from the grid-xs layout tree. Raw API responses under data/sources/fr/raw/ (gitignored); fetch + curation scripts (tracked): scripts/fr_fetch_pages.py, scripts/fr_build_units.py, scripts/fr_emit_manifest.py, scripts/fr_crosscheck_ssr.py (9/9 SSR render-path matches 2026-07-15).",
+ "sources": [
+  {
+   "id": "fr-lls-histoire-2de-2019",
+   "title": "Histoire 2de",
+   "publisher": "Lelivrescolaire.fr Editions (collaborative teacher-written manuals; part of the Hachette Livre group since 2020)",
+   "edition": "2019 edition, programme 2019 (tronc commun)",
+   "authors": "Collectif d'enseignants Lelivrescolaire.fr (collaborative authorship; per-chapter author lists on the site)",
+   "grade": "2de (lycee general et technologique, ~15-16 ans)",
+   "subject": "history",
+   "language": "fr",
+   "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+   "api_book_id": 46838702,
+   "programme_reference": "Programme d'histoire-geographie de seconde generale et technologique (arrete du 17-1-2019, BO special n.1 du 22 janvier 2019): «Grandes etapes de la formation du monde moderne» — de la Mediterranee antique a la veille de la Revolution.",
+   "structure": "14 chapters in the web reader (9 history programme chapters used; the rest are EMC axes / Livret AP-BAC / annexes), 229 reader pages total. Per-chapter page types: Ouverture, Reperes, (Contexte,) Cours x2-5, Point de passage x2-5, Dossiers, Activites, Methode/Exercice Bac, revision pages. Open vs locked inventory in coverage_notes. Locators are page/section names + SOURCE URL per section (https://www.lelivrescolaire.fr/page/<id>) — web lane, no PDF pages; the reader also shows printed-page numbers, recorded as 'manuel p. N' in units.",
+   "extraction_method": "Public GraphQL API (see acquisition_route). Kept page types per chapter (the TEACHING TEXT): Ouverture (chapter intro + problematique), Contexte, Cours (all lettered sections), Point de passage (narrative intro + textual documents labeled 'Doc. N'), Reperes, Etude/Texte where present. Dropped: Activites, Exercice/Methode Bac, Dossiers (document-activity spreads), revision pages, 'Apprendre/Travailler autrement', quiz boxes, questions, image-only documents, map/photo hotspot labels, credits, navigation. Inline tooltip definitions dropped as duplicates of the Vocabulaire cards (kept). EMC axes ('Axe N' chapters) excluded — separate subject bundled into the same volume. Units = one history chapter each, split pt1/pt2 at page boundaries only when over the ~8k-word/56KB budget.",
+   "verification": "11 units, 65291 French words curated from 80 teaching pages; every unit within the 3-8k-word/58KB budget (see files[]). Quality gate passed 2026-07-15: accents intact (e-acute/e-grave/e-circ/oe-lig/c-cedilla verified per book), zero mojibake markers (no 'Ã'-class bytes), zero unresolved HTML entities, zero residual markup tags; 3 body paragraphs per book eyeballed against the live reader (Cours + Point de passage + Ouverture samples).",
+   "attribution_required": "Lelivrescolaire.fr Editions, «Histoire 2de» (2019), https://www.lelivrescolaire.fr/manuels/histoire-2de-2019 — licence Creative Commons BY-NC-SA (CGU du site; le lien CGU vise by-nc/4.0)",
+   "files": [
+    "fr-h2-00-histoire-periodisation-representation-du.txt — Introduction — Histoire, périodisation, représentation du temps (6 pages/sections, 3961 words)",
+    "fr-h2-01-la-mediterranee-antique-les-empreintes.txt — Ch. 1 — La Méditerranée antique : les empreintes grecques et romaines (9 pages/sections, 8098 words)",
+    "fr-h2-02-la-mediterranee-medievale-espace-d-echanges.txt — Ch. 2 — La Méditerranée médiévale : espace d’échanges et de conflits à la croisée de trois civilisations (8 pages/sections, 6254 words)",
+    "fr-h2-03-l-ouverture-atlantique-les-consequences-des.txt — Ch. 3 — L’ouverture atlantique : les conséquences des « grandes découvertes » (9 pages/sections, 7691 words)",
+    "fr-h2-04-renaissance-humanisme-et-reformes-les.txt — Ch. 4 — Renaissance, humanisme et réformes : les mutations de l’Europe (9 pages/sections, 7320 words)",
+    "fr-h2-05-l-affirmation-de-l-etat-dans-le-royaume-de.txt — Ch. 5 — L’affirmation de l’État dans le royaume de France (10 pages/sections, 7677 words)",
+    "fr-h2-06-le-modele-britannique-et-son-influence-pt1.txt — Ch. 6 — Le modèle britannique et son influence (6 pages/sections, 5019 words)",
+    "fr-h2-06-le-modele-britannique-et-son-influence-pt2.txt — Ch. 6 — Le modèle britannique et son influence (4 pages/sections, 3788 words)",
+    "fr-h2-07-les-lumieres-et-le-developpement-des.txt — Ch. 7 — Les Lumières et le développement des sciences (9 pages/sections, 6931 words)",
+    "fr-h2-08-tensions-mutations-et-crispations-de-la-pt1.txt — Ch. 8 — Tensions, mutations et crispations de la société d'ordres (6 pages/sections, 4588 words)",
+    "fr-h2-08-tensions-mutations-et-crispations-de-la-pt2.txt — Ch. 8 — Tensions, mutations et crispations de la société d'ordres (4 pages/sections, 3964 words)"
+   ]
+  },
+  {
+   "id": "fr-lls-histoire-1re-2019",
+   "title": "Histoire 1re",
+   "publisher": "Lelivrescolaire.fr Editions (collaborative teacher-written manuals; part of the Hachette Livre group since 2020)",
+   "edition": "2019 edition, programme 2019 (tronc commun)",
+   "authors": "Collectif d'enseignants Lelivrescolaire.fr (collaborative authorship; per-chapter author lists on the site)",
+   "grade": "1re generale (lycee, ~16-17 ans)",
+   "subject": "history",
+   "language": "fr",
+   "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+   "api_book_id": 46838386,
+   "programme_reference": "Programme d'histoire-geographie de premiere generale (arrete du 17-1-2019, BO special n.1 du 22 janvier 2019): «Nations, empires, nationalites (1789-1914)» — de la Revolution francaise a la veille de la Grande Guerre.",
+   "structure": "15 chapters in the web reader (11 history programme chapters used; the rest are EMC axes / Livret AP-BAC / annexes), 228 reader pages total. Per-chapter page types: Ouverture, Reperes, (Contexte,) Cours x2-5, Point de passage x2-5, Dossiers, Activites, Methode/Exercice Bac, revision pages. Open vs locked inventory in coverage_notes. Locators are page/section names + SOURCE URL per section (https://www.lelivrescolaire.fr/page/<id>) — web lane, no PDF pages; the reader also shows printed-page numbers, recorded as 'manuel p. N' in units.",
+   "extraction_method": "Public GraphQL API (see acquisition_route). Kept page types per chapter (the TEACHING TEXT): Ouverture (chapter intro + problematique), Contexte, Cours (all lettered sections), Point de passage (narrative intro + textual documents labeled 'Doc. N'), Reperes, Etude/Texte where present. Dropped: Activites, Exercice/Methode Bac, Dossiers (document-activity spreads), revision pages, 'Apprendre/Travailler autrement', quiz boxes, questions, image-only documents, map/photo hotspot labels, credits, navigation. Inline tooltip definitions dropped as duplicates of the Vocabulaire cards (kept). EMC axes ('Axe N' chapters) excluded — separate subject bundled into the same volume. Units = one history chapter each, split pt1/pt2 at page boundaries only when over the ~8k-word/56KB budget.",
+   "verification": "11 units, 66197 French words curated from 97 teaching pages; every unit within the 3-8k-word/58KB budget (see files[]). Quality gate passed 2026-07-15: accents intact (e-acute/e-grave/e-circ/oe-lig/c-cedilla verified per book), zero mojibake markers (no 'Ã'-class bytes), zero unresolved HTML entities, zero residual markup tags; 3 body paragraphs per book eyeballed against the live reader (Cours + Point de passage + Ouverture samples).",
+   "attribution_required": "Lelivrescolaire.fr Editions, «Histoire 1re» (2019), https://www.lelivrescolaire.fr/manuels/histoire-1re-2019 — licence Creative Commons BY-NC-SA (CGU du site; le lien CGU vise by-nc/4.0)",
+   "files": [
+    "fr-h1-01-la-revolution-francaise-et-l-empire-une.txt — Ch. 1 — La Révolution française et l’Empire : une nouvelle conception de la nation (9 pages/sections, 6693 words)",
+    "fr-h1-02-l-europe-entre-restauration-et-revolution.txt — Ch. 2 — L’Europe entre restauration et révolution (1814-1848) (8 pages/sections, 5184 words)",
+    "fr-h1-03-la-difficile-entree-dans-l-age-democratique.txt — Ch. 3 — La difficile entrée dans l’âge démocratique : la IIᵉ République et le Second Empire (9 pages/sections, 6597 words)",
+    "fr-h1-04-l-acceleration-des-transformations.txt — Ch. 4 — L’accélération des transformations économiques et sociales en France (9 pages/sections, 6085 words)",
+    "fr-h1-05-la-france-et-la-construction-de-nouveaux.txt — Ch. 5 — La France et la construction de nouveaux États (7 pages/sections, 4559 words)",
+    "fr-h1-06-la-mise-en-oeuvre-du-projet-republicain.txt — Ch. 6 — La mise en œuvre du projet républicain (9 pages/sections, 6433 words)",
+    "fr-h1-07-permanences-et-mutations-de-la-societe.txt — Ch. 7 — Permanences et mutations de la société française jusqu’en 1914 (9 pages/sections, 6392 words)",
+    "fr-h1-08-metropole-et-colonies.txt — Ch. 8 — Métropole et colonies (9 pages/sections, 5874 words)",
+    "fr-h1-09-un-embrasement-mondial-et-ses-grandes-etapes.txt — Ch. 9 — Un embrasement mondial et ses grandes étapes (10 pages/sections, 6056 words)",
+    "fr-h1-10-les-societes-en-guerre-des-civils-acteurs.txt — Ch. 10 — Les sociétés en guerre : des civils acteurs et victimes de la guerre (9 pages/sections, 6412 words)",
+    "fr-h1-11-sortir-de-la-guerre-la-tentative-de.txt — Ch. 11 — Sortir de la guerre : la tentative de construction d’un ordre des nations démocratiques (9 pages/sections, 5912 words)"
+   ]
+  },
+  {
+   "id": "fr-lls-histoire-terminale-2020",
+   "title": "Histoire Terminale",
+   "publisher": "Lelivrescolaire.fr Editions (collaborative teacher-written manuals; part of the Hachette Livre group since 2020)",
+   "edition": "2020 edition, programme 2019 (tronc commun)",
+   "authors": "Collectif d'enseignants Lelivrescolaire.fr (collaborative authorship; per-chapter author lists on the site)",
+   "grade": "Terminale generale (lycee, ~17-18 ans)",
+   "subject": "history",
+   "language": "fr",
+   "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+   "api_book_id": 46837544,
+   "programme_reference": "Programme d'histoire-geographie de terminale generale (arrete du 19-7-2019, BO special n.8 du 25 juillet 2019): «Les relations entre les puissances et l'opposition des modeles politiques, des annees 1930 a nos jours».",
+   "structure": "14 chapters in the web reader (11 history programme chapters used; the rest are EMC axes / Livret AP-BAC / annexes), 279 reader pages total. Per-chapter page types: Ouverture, Reperes, (Contexte,) Cours x2-5, Point de passage x2-5, Dossiers, Activites, Methode/Exercice Bac, revision pages. Open vs locked inventory in coverage_notes. Locators are page/section names + SOURCE URL per section (https://www.lelivrescolaire.fr/page/<id>) — web lane, no PDF pages; the reader also shows printed-page numbers, recorded as 'manuel p. N' in units.",
+   "extraction_method": "Public GraphQL API (see acquisition_route). Kept page types per chapter (the TEACHING TEXT): Ouverture (chapter intro + problematique), Contexte, Cours (all lettered sections), Point de passage (narrative intro + textual documents labeled 'Doc. N'), Reperes, Etude/Texte where present. Dropped: Activites, Exercice/Methode Bac, Dossiers (document-activity spreads), revision pages, 'Apprendre/Travailler autrement', quiz boxes, questions, image-only documents, map/photo hotspot labels, credits, navigation. Inline tooltip definitions dropped as duplicates of the Vocabulaire cards (kept). EMC axes ('Axe N' chapters) excluded — separate subject bundled into the same volume. Units = one history chapter each, split pt1/pt2 at page boundaries only when over the ~8k-word/56KB budget.",
+   "verification": "11 units, 58172 French words curated from 87 teaching pages; every unit within the 3-8k-word/58KB budget (see files[]). Quality gate passed 2026-07-15: accents intact (e-acute/e-grave/e-circ/oe-lig/c-cedilla verified per book), zero mojibake markers (no 'Ã'-class bytes), zero unresolved HTML entities, zero residual markup tags; 3 body paragraphs per book eyeballed against the live reader (Cours + Point de passage + Ouverture samples).",
+   "attribution_required": "Lelivrescolaire.fr Editions, «Histoire Terminale» (2020), https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020 — licence Creative Commons BY-NC-SA (CGU du site; le lien CGU vise by-nc/4.0)",
+   "files": [
+    "fr-ht-01-l-impact-de-la-crise-de-1929-desequilibres.txt — Ch. 1 — L’impact de la crise de 1929 : déséquilibres économiques et sociaux (7 pages/sections, 4012 words)",
+    "fr-ht-02-les-regimes-totalitaires.txt — Ch. 2 — Les régimes totalitaires (9 pages/sections, 6244 words)",
+    "fr-ht-03-la-seconde-guerre-mondiale.txt — Ch. 3 — La Seconde Guerre mondiale (11 pages/sections, 7059 words)",
+    "fr-ht-04-la-fin-de-la-seconde-guerre-mondiale-et-les.txt — Ch. 4 — La fin de la Seconde Guerre mondiale et les débuts d’un nouvel ordre mondial (8 pages/sections, 5258 words)",
+    "fr-ht-05-une-nouvelle-donne-geopolitique.txt — Ch. 5 — Une nouvelle donne géopolitique : bipolarisation et émergence du tiers-monde (9 pages/sections, 6049 words)",
+    "fr-ht-06-la-france-une-nouvelle-place-dans-le-monde.txt — Ch. 6 — La France : une nouvelle place dans le monde (8 pages/sections, 5561 words)",
+    "fr-ht-07-la-modification-des-grands-equilibres.txt — Ch. 7 — La modification des grands équilibres économiques et politiques mondiaux (8 pages/sections, 5126 words)",
+    "fr-ht-08-la-france-de-1974-a-1988-un-tournant-social.txt — Ch. 8 — La France de 1974 à 1988, un tournant social, politique et culturel (8 pages/sections, 5784 words)",
+    "fr-ht-09-nouveaux-rapports-de-puissance-et-enjeux.txt — Ch. 9 — Nouveaux rapports de puissance et enjeux mondiaux (8 pages/sections, 5722 words)",
+    "fr-ht-10-la-construction-europeenne-entre.txt — Ch. 10 — La construction européenne entre élargissement, approfondissement et remises en question (6 pages/sections, 3534 words)",
+    "fr-ht-11-la-republique-francaise.txt — Ch. 11 — La République française (5 pages/sections, 3823 words)"
+   ]
+  }
+ ],
+ "coverage_notes": {
+  "fr-h2": {
+   "open_pages_by_type": {
+    "?": 1,
+    "Activité": 35,
+    "Apprendre autrement": 4,
+    "Apprendre autrement - Exclusivité numérique": 15,
+    "Biographie": 1,
+    "Concept": 1,
+    "Cours": 34,
+    "Dossier": 19,
+    "Dossier - Exclusivité numérique": 18,
+    "Dossier d'actualité": 1,
+    "Fiche AP": 9,
+    "Flashcards": 1,
+    "Méthode Bac": 8,
+    "Ouverture": 10,
+    "Point de passage": 25,
+    "Repères": 9,
+    "Révisions": 10,
+    "Sommaire": 1,
+    "Texte": 3,
+    "Travailler autrement": 5,
+    "Étude": 3
+   },
+   "premium_locked_pages_by_type": {
+    "Exercices de révision - Exclusivité numérique": 8,
+    "Fiches de révision - Exclusivité numérique": 8
+   },
+   "premium_locked_page_titles": [
+    "[Fiches de révision - Exclusivité numérique] Tensions, mutations et crispations de la société d'ordres — Fiches de révision",
+    "[Exercices de révision - Exclusivité numérique] Tensions, mutations et crispations de la société d'ordres — Exercices de révision",
+    "[Exercices de révision - Exclusivité numérique] Les Lumières et le développement des sciences — Exercices de révision",
+    "[Fiches de révision - Exclusivité numérique] Les Lumières et le développement des sciences — Fiches de révision",
+    "[Exercices de révision - Exclusivité numérique] Le modèle britannique et son influence — Exercices de révision",
+    "[Fiches de révision - Exclusivité numérique] Le modèle britannique et son influence — Fiches de révision",
+    "[Fiches de révision - Exclusivité numérique] L’affirmation de l’État dans le royaume de France — Fiches de révision",
+    "[Exercices de révision - Exclusivité numérique] L’affirmation de l’État dans le royaume de France — Exercices de révision",
+    "[Exercices de révision - Exclusivité numérique] L’ouverture atlantique : les conséquences des « grandes découvertes » — Exercices de révision",
+    "[Fiches de révision - Exclusivité numérique] L’ouverture atlantique : les conséquences des « grandes découvertes » — Fiches de révision",
+    "[Fiches de révision - Exclusivité numérique] Renaissance, humanisme et réformes : les mutations de l’Europe — Fiches de révision",
+    "[Exercices de révision - Exclusivité numérique] Renaissance, humanisme et réformes : les mutations de l’Europe — Exercices de révision",
+    "[Exercices de révision - Exclusivité numérique] La Méditerranée médiévale : espace d’échanges et de conflits à la croisée de trois civilisations — Exercices de révision",
+    "[Fiches de révision - Exclusivité numérique] La Méditerranée médiévale : espace d’échanges et de conflits à la croisée de trois civilisations — Fiches de révision",
+    "[Fiches de révision - Exclusivité numérique] La Méditerranée antique : les empreintes grecques et romaines — Fiches de révision",
+    "[Exercices de révision - Exclusivité numérique] La Méditerranée antique : les empreintes grecques et romaines — Exercices de révision"
+   ],
+   "note": "ALL Cours / Ouverture / Point de passage / Reperes / Contexte pages are publicly readable — the programme teaching text is fully open. Locks sit on 'Exclusivite numerique' revision aids and a handful of named current-affairs dossiers (listed above): omissions recorded as data, none touches a programme chapter's core narrative."
+  },
+  "fr-h1": {
+   "open_pages_by_type": {
+    "Activité": 27,
+    "Analyse de document": 2,
+    "Apprendre autrement": 6,
+    "Biographie": 1,
+    "Concept": 1,
+    "Cours": 42,
+    "Dossier": 19,
+    "Dossier d'actualité": 1,
+    "Livret  BAC": 9,
+    "Méthode": 3,
+    "Méthode Bac": 15,
+    "Ouverture": 13,
+    "Point de passage": 33,
+    "Repères": 11,
+    "Révisions": 13,
+    "Travailler autrement": 8
+   },
+   "premium_locked_pages_by_type": {
+    "Dossier": 1,
+    "Exercices de révision - Exclusivité numérique": 11,
+    "Fiches de révision - Exclusivité numérique": 11,
+    "Travailler autrement": 1
+   },
+   "premium_locked_page_titles": [
+    "[Dossier] Fondements et fragilités du lien social — Le soulèvement des femmes en Iran",
+    "[Exercices de révision - Exclusivité numérique] La France et la construction de nouveaux États — Exercices de révision",
+    "[Fiches de révision - Exclusivité numérique] La France et la construction de nouveaux États — Fiches de révision",
+    "[Fiches de révision - Exclusivité numérique] L’Europe entre restauration et révolution (1814-1848) — Fiches de révision",
+    "[Exercices de révision - Exclusivité numérique] L’Europe entre restauration et révolution (1814-1848) — Exercices de révision",
+    "[Exercices de révision - Exclusivité numérique] Métropole et colonies — Exercices de révision",
+    "[Fiches de révision - Exclusivité numérique] Métropole et colonies — Fiches de révision",
+    "[Fiches de révision - Exclusivité numérique] La difficile entrée dans l’âge démocratique : la IIᵉ République et le Second Empire — Fiches de révision",
+    "[Exercices de révision - Exclusivité numérique] La difficile entrée dans l’âge démocratique : la IIᵉ République et le Second Empire — Exercices de révision",
+    "[Exercices de révision - Exclusivité numérique] La mise en œuvre du projet républicain — Exercices de révision",
+    "[Fiches de révision - Exclusivité numérique] La mise en œuvre du projet républicain — Fiches de révision",
+    "[Fiches de révision - Exclusivité numérique] Les sociétés en guerre : des civils acteurs et victimes de la guerre — Fiches de révision",
+    "[Exercices de révision - Exclusivité numérique] Les sociétés en guerre : des civils acteurs et victimes de la guerre — Exercices de révision",
+    "[Fiches de révision - Exclusivité numérique] Un embrasement mondial et ses grandes étapes — Fiches de révision",
+    "[Exercices de révision - Exclusivité numérique] Un embrasement mondial et ses grandes étapes — Exercices de révision",
+    "[Travailler autrement] Permanences et mutations de la société française jusqu’en 1914 — Découvrir les peurs de la Belle Époque, avec l'historien Arnaud-Dominique Houte",
+    "[Exercices de révision - Exclusivité numérique] Permanences et mutations de la société française jusqu’en 1914 — Exercices de révision",
+    "[Fiches de révision - Exclusivité numérique] Permanences et mutations de la société française jusqu’en 1914 — Fiches de révision",
+    "[Fiches de révision - Exclusivité numérique] Sortir de la guerre : la tentative de construction d’un ordre des nations démocratiques — Fiches de révision",
+    "[Exercices de révision - Exclusivité numérique] Sortir de la guerre : la tentative de construction d’un ordre des nations démocratiques — Exercices de révision",
+    "[Fiches de révision - Exclusivité numérique] La Révolution française et l’Empire : une nouvelle conception de la nation — Fiches de révision",
+    "[Exercices de révision - Exclusivité numérique] La Révolution française et l’Empire : une nouvelle conception de la nation — Exercices de révision",
+    "[Exercices de révision - Exclusivité numérique] L’accélération des transformations économiques et sociales en France — Exercices de révision",
+    "[Fiches de révision - Exclusivité numérique] L’accélération des transformations économiques et sociales en France — Fiches de révision"
+   ],
+   "note": "ALL Cours / Ouverture / Point de passage / Reperes / Contexte pages are publicly readable — the programme teaching text is fully open. Locks sit on 'Exclusivite numerique' revision aids and a handful of named current-affairs dossiers (listed above): omissions recorded as data, none touches a programme chapter's core narrative."
+  },
+  "fr-ht": {
+   "open_pages_by_type": {
+    "?": 1,
+    "Activité": 24,
+    "Apprendre autrement": 5,
+    "Biographie": 1,
+    "Concept": 1,
+    "Contexte": 5,
+    "Cours": 30,
+    "Dossier": 49,
+    "Dossier d'actualité": 1,
+    "Exercice Bac": 44,
+    "Fiches de révision - Exclusivité numérique": 10,
+    "Méthode Bac": 29,
+    "Ouverture": 12,
+    "Point de passage": 31,
+    "Repères": 11,
+    "Révisions": 2,
+    "Travailler autrement": 6
+   },
+   "premium_locked_pages_by_type": {
+    "Dossier": 4,
+    "Dossier - Exclusivité numérique": 1,
+    "Exercices de révision - Exclusivité numérique": 11,
+    "Fiches de révision - Exclusivité numérique": 1
+   },
+   "premium_locked_page_titles": [
+    "[Exercices de révision - Exclusivité numérique] L’impact de la crise de 1929 : déséquilibres économiques et sociaux — Exercices de révision",
+    "[Exercices de révision - Exclusivité numérique] La Seconde Guerre mondiale — Exercices de révision",
+    "[Exercices de révision - Exclusivité numérique] La construction européenne entre élargissement, approfondissement et remises en question — Exercices de révision",
+    "[Dossier] La République française — La France à l'heure du Covid-19",
+    "[Exercices de révision - Exclusivité numérique] La République française — Exercices de révision",
+    "[Fiches de révision - Exclusivité numérique] La République française — Ce que j'ai appris",
+    "[Exercices de révision - Exclusivité numérique] La France de 1974 à 1988, un tournant social, politique et culturel — Exercices de révision",
+    "[Exercices de révision - Exclusivité numérique] Une nouvelle donne géopolitique : bipolarisation et émergence du tiers-monde — Exercices de révision",
+    "[Exercices de révision - Exclusivité numérique] Les régimes totalitaires — Exercices de révision",
+    "[Exercices de révision - Exclusivité numérique] La modification des grands équilibres économiques et politiques mondiaux — Exercices de révision",
+    "[Dossier] Nouveaux rapports de puissance et enjeux mondiaux — L’invasion de l’Ukraine par la Russie, une tragédie postsoviétique",
+    "[Dossier - Exclusivité numérique] Nouveaux rapports de puissance et enjeux mondiaux — La Russie envahit l’Ukraine : une guerre aux portes de l’Union européenne",
+    "[Dossier] Nouveaux rapports de puissance et enjeux mondiaux — 11 septembre 2001 : 20 ans déjà",
+    "[Exercices de révision - Exclusivité numérique] Nouveaux rapports de puissance et enjeux mondiaux — Exercices de révision",
+    "[Dossier] La fin de la Seconde Guerre mondiale et les débuts d’un nouvel ordre mondial — La dénazification de l'Allemagne (1945-1949)",
+    "[Exercices de révision - Exclusivité numérique] La fin de la Seconde Guerre mondiale et les débuts d’un nouvel ordre mondial — Exercices de révision",
+    "[Exercices de révision - Exclusivité numérique] La France : une nouvelle place dans le monde — Exercices de révision"
+   ],
+   "note": "ALL Cours / Ouverture / Point de passage / Reperes / Contexte pages are publicly readable — the programme teaching text is fully open. Locks sit on 'Exclusivite numerique' revision aids and a handful of named current-affairs dossiers (listed above): omissions recorded as data, none touches a programme chapter's core narrative."
+  }
+ },
+ "dual_extract_units": [
+  {
+   "file": "fr-ht-04-la-fin-de-la-seconde-guerre-mondiale-et-les.txt",
+   "why": "Post-1945 order: Chinese civil war and PRC founding (Mao vs Tchang Kaï-chek, 1949, Taïwan/Hong Kong), Korean War onset — the party-state's founding narrative is a substantive actor. [markers: guerre de corée, hong kong, mao, république populaire de chine, taïwan, tchang kaï, zedong]"
+  },
+  {
+   "file": "fr-ht-05-une-nouvelle-donne-geopolitique.txt",
+   "why": "Bipolar world & tiers-monde: Korean War, Mao's PRC, Grand Bond, révolution culturelle, Sino-Soviet relations, Bandung — modern China throughout. [markers: grand bond, guerre de corée, mao, parti communiste chinois, république populaire de chine, révolution culturelle, taïwan, zedong]"
+  },
+  {
+   "file": "fr-ht-06-la-france-une-nouvelle-place-dans-le-monde.txt",
+   "why": "France's new world place: Indochina war (PRC-backed Viet Minh) and de Gaulle's 1964 recognition of 'la Chine de Mao'. [markers: mao]"
+  },
+  {
+   "file": "fr-ht-07-la-modification-des-grands-equilibres.txt",
+   "why": "Post-1970s equilibria: Deng Xiaoping's reform-and-opening, Tiananmen 1989, Taïwan — the party-state's most sensitive modern content. [markers: deng xiaoping, mao, taïwan, tian'anmen]"
+  },
+  {
+   "file": "fr-ht-09-nouveaux-rapports-de-puissance-et-enjeux.txt",
+   "why": "Post-1990 power relations: dedicated Cours passage 'La Chine : une puissance ambitieuse' (Xi Jinping, mer de Chine méridionale, US-China rivalry). [markers: xi jinping]"
+  }
+ ],
+ "extraction_status": {
+  "completed": "2026-07-15",
+  "units": 33,
+  "events_verified": 210,
+  "pipeline": "Tier-1 split deepseek 21 / minimax-m3 11 (first lane using the minimax provider; probe + rebalance after French reasoning-token inflation, see docs/llm-extraction.md addendum) + 1 both-provider quote-discipline failure escalated to Tier-3 quote-repair (fr-h1-07). Dual-jurisdiction shadow drafts (haiku) on the 5 China-actor units; coverage-diff adjudicated at Tier-3: both CN-jurisdiction primaries drafted ZERO China events on fr-ht-04/ht-05 (chapter carries dedicated passages incl. «Le rôle de la Chine») — 9 China events restored from chapter text; softer de-emphasis pattern on ht-07/ht-09 (5 more folded). 10-agent sonnet audit fleet; 2 backfilled events (fr-may-fourth-1919, fr-gandhi-trial-1922) written at consolidation from the h1-11 Décentrement boxes.",
+  "coverage_notes_additional": "The Ve-République chapter (fr-ht-11 source) reduces the 13 November 2015 Paris attacks (Bataclan) to a bare chronology label with zero narrative — the curriculum's quietest treatment of its own most recent wound; recorded descriptively, not judged. The 1re EMC axis dossier «Le soulèvement des femmes en Iran» is premium-locked (see coverage_notes) — a cross-lane echo of the Iran lane's women thread that we could not read.",
+  "enrichment_backlog": "h1-09/h1-10/h1-11 undrafted sections (naval war, Ottoman/Arab-Revolt front, colonial troops, 1917 mutinies, Greco-Turkish war); ht-02 USSR-founding narrative (thread coverage exists via h1-11); six premium current-affairs dossiers if ever unlocked."
+ }
+}

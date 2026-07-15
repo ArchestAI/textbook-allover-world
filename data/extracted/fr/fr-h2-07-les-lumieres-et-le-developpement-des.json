@@ -1,0 +1,394 @@
+{
+ "_note": "LLM-DRAFT extraction by minimax/minimax-m3; mechanically validated (quotes verbatim, vocab, schema). PENDING semantic audit before status 'verified'. AUDITED (A3, sonnet Tier-3, 2026-07-15): 6/6 events kept. Fixed source.kind (official-textbook -> commercial-textbook, driver default was wrong for this lane) on all events. Trimmed over-tagged themes (state-building off academies event, critical-eye off Buffon, builders off Newcomen — none matched the vocabulary's evidenced examples); added themes_proposed candidates (science-in-service-of-power, science-under-power, engineering-ingenuity). Removed two outside-knowledge fabrications not taught by this chapter: Voltaire as Émilie du Châtelet's Cirey partner (the chapter's own quiz treats 'friends of Voltaire' as the WRONG answer — the correct one is her international scientist network) and Laura Bassi as a co-actor of Émilie's Point de passage (Bassi is a separate, unconnected Repères sidebar two pages earlier); also dropped Buffon's Montbard/Philadelphia locations, neither named in this unit text. Added alignment.global_key for 3 events under 'enlightenment' (Galileo, Émilie, Encyclopédie — ET's own enlightenment-key event explicitly bundles the Galileo/Copernicus narrative the same way) and 1 under 'industrial-revolution' (Newcomen).",
+ "extractor": {
+  "provider": "minimax",
+  "model": "minimax-m3",
+  "attempts": [
+   {
+    "round": 0,
+    "usage": {
+     "total_tokens": 56529,
+     "total_characters": 0,
+     "prompt_tokens": 16529,
+     "completion_tokens": 40000,
+     "prompt_tokens_details": {
+      "cached_tokens": 16528
+     }
+    },
+    "secs": 328.4,
+    "problems": [
+     "output was not valid JSON: Unterminated string starting at: line 1 column 20578 (char 20577)"
+    ]
+   },
+   {
+    "round": 1,
+    "usage": {
+     "total_tokens": 32565,
+     "total_characters": 0,
+     "prompt_tokens": 16574,
+     "completion_tokens": 15991,
+     "prompt_tokens_details": {
+      "cached_tokens": 128
+     }
+    },
+    "secs": 130.8,
+    "problems": [
+     "fr-newcomen-steam-engine-1712: quote too long (378 chars, max 350) — trim it"
+    ]
+   },
+   {
+    "round": 2,
+    "usage": {
+     "total_tokens": 31497,
+     "total_characters": 0,
+     "prompt_tokens": 16573,
+     "completion_tokens": 14924,
+     "completion_tokens_details": {
+      "reasoning_tokens": 10975
+     },
+     "prompt_tokens_details": {
+      "cached_tokens": 128
+     }
+    },
+    "secs": 141.6,
+    "problems": [
+     "fr-newcomen-steam-engine-1712: quote.text is NOT verbatim in the source — copy it exactly or drop the quote"
+    ]
+   },
+   {
+    "round": 3,
+    "usage": {
+     "total_tokens": 29128,
+     "total_characters": 0,
+     "prompt_tokens": 16575,
+     "completion_tokens": 12553,
+     "prompt_tokens_details": {
+      "cached_tokens": 16574
+     }
+    },
+    "secs": 689.7,
+    "problems": [
+     "fr-newcomen-steam-engine-1712: quote too long (520 chars, max 350) — trim it"
+    ]
+   },
+   {
+    "round": 4,
+    "usage": {
+     "total_tokens": 48409,
+     "total_characters": 0,
+     "prompt_tokens": 16573,
+     "completion_tokens": 31836
+    },
+    "secs": 390.3,
+    "problems": []
+   }
+  ]
+ },
+ "events": [
+  {
+   "id": "fr-galileo-trial-1633",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "Galileo's trial before the Holy Office, the symbol of the seventeenth-century scientific rupture",
+    "local": "Le procès de Galilée devant le Saint-Office, symbole de la rupture scientifique du XVIIe siècle"
+   },
+   "date": {
+    "start": 1633,
+    "precision": "year",
+    "display": "22 June 1633"
+   },
+   "location": [
+    "Rome (trial at the Holy Office)",
+    "Padua and Florence (where Galileo worked)"
+   ],
+   "actors": [
+    "Galileo Galilei (1564-1642)",
+    "the Holy Office (Roman Inquisition)",
+    "the Catholic Church",
+    "Nicolas Copernicus (1473-1543), cited as Galileo's forerunner"
+   ],
+   "summary_as_taught": "Galileo is presented as the symbol of the seventeenth-century scientific rupture. With the improvement of the astronomical telescope, he made observations — most famously the three small bright stars near Jupiter on the night of 7 January 1610 — that profoundly disrupted the conception of the Universe and confirmed the heliocentrism of Copernicus. The chapter devotes a full Point de passage to him, framing his condemnation as the dramatic clash between observation, reason and the literal reading of the Bible. On 22 June 1633 the Saint-Office declares him 'highly suspect of heresy' for holding that the Sun is at the centre of the world and motionless and that the Earth is not at the centre and moves; he must publicly abjure and his Dialogue is banned.",
+   "quote": {
+    "text": "J'abjure et maudis d'un cœur sincère et d'une foi non feinte mes erreurs.",
+    "translation_en": "I abjure and curse, with a sincere heart and unfeigned faith, my errors.",
+    "locator": "Point de passage 1 — Galilée, symbole de la rupture scientifique du XVIIe siècle — https://www.lelivrescolaire.fr/page/6527474, manuel p. 214"
+   },
+   "themes": [
+    "critical-eye",
+    "knowledge-quest"
+   ],
+   "emphasis": 5,
+   "framing_notes": "Galileo is the chapter's emotional peak — one of only three figures to receive a full Point de passage feature, with primary-source extracts from Le Messager des étoiles and the Acts of the trial. The chapter includes the legendary 'E pur si muove' ('Et pourtant, elle tourne !') as a quiz answer, presenting it as legend rather than documented fact. The science-versus-religion narrative is also softened in the same chapter: a Cours 1 passage notes that 'recent research underlines the profound continuity between religion and science. Scientists remain almost all deeply believing. The religious orders, like the Jesuits, are moreover among the principal actors of the Scientific Revolution.' Galileo's rupture with Rome is therefore taught alongside a longer history of religious engagement with science.",
+   "source": {
+    "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 7 — Les Lumières et le développement des sciences (pp. 208-224)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "2nde (French 10th grade, tronc commun)",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "enlightenment"
+   }
+  },
+  {
+   "id": "fr-academies-of-science-1662-1666",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "The founding of the Royal Society (1662) and the Académie royale des sciences (1666)",
+    "local": "La fondation de la Royal Society (1662) et de l'Académie royale des sciences (1666)"
+   },
+   "date": {
+    "start": 1662,
+    "end": 1666,
+    "precision": "year",
+    "display": "1662–1666"
+   },
+   "location": [
+    "London (Royal Society, founded 1662)",
+    "Paris (Académie royale des sciences, founded 1666)",
+    "Stockholm (Queen Christina's court)",
+    "The Dutch Republic (Christian Huygens)"
+   ],
+   "actors": [
+    "the Royal Society of London",
+    "Jean-Baptiste Colbert (founder of the Académie royale)",
+    "Louis XIV",
+    "Christian Huygens (Dutch astronomer)",
+    "Queen Christina of Sweden",
+    "René Descartes (French mathematician-philosopher)"
+   ],
+   "summary_as_taught": "As experimental method takes hold in the seventeenth century — repeated observation, hypothesis and induction — academies are founded across Europe to promote and publish it. In 1662 the Royal Society is established in London; in 1666 Jean-Baptiste Colbert creates the Académie royale des sciences in Paris. The textbook presents these as nodes in a Europe-wide network: Queen Christina of Sweden turns her court into a major scientific hub and invites Descartes; Louis XIV grants the Dutch astronomer Christian Huygens an annual grant of 6,000 livres and lodgings. Science, the chapter explains, also serves royal glory: 'the progress of technical and scientific knowledge also serves to exalt the royal figure' and to attract the most renowned talents of European science.",
+   "quote": {
+    "text": "En 1666, Louis XIV accorde par exemple à l'astronome hollandais Christian Huygens une gratification annuelle de 6 000 livres ainsi qu'un logement.",
+    "translation_en": "In 1666, Louis XIV for example granted the Dutch astronomer Christian Huygens an annual gratuity of 6,000 livres as well as lodging.",
+    "locator": "Cours 1 — Le développement d'un esprit scientifique au XVIIe siècle — https://www.lelivrescolaire.fr/page/6522983, manuel p. 212"
+   },
+   "themes": [
+    "knowledge-quest"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The academies section explicitly links science to royal magnificence — 'exalter la figure royale' — rather than to a pure republic of letters. France's Académie is named in the same breath as the English Royal Society, placing France at the centre of a Europe-wide map that also includes Sweden (Christina's court) and the Dutch Republic (Huygens). The chapter closes with a 'Décentrement' sidebar noting that the same Scientific Revolution reached Tokugawa Japan in compressed form through the Dutch trading post of Dejima and the 'Rangaku' (Dutch Studies) movement — a comparative aside, not a parallel narrative.",
+   "source": {
+    "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 7 — Les Lumières et le développement des sciences (pp. 208-224)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "2nde (French 10th grade, tronc commun)",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "themes_proposed": [
+    "science-in-service-of-power"
+   ]
+  },
+  {
+   "id": "fr-emilie-du-chatelet",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "Émilie du Châtelet, woman of science in the age of the Enlightenment",
+    "local": "Émilie du Châtelet, femme de science au siècle des Lumières"
+   },
+   "date": {
+    "start": 1706,
+    "end": 1749,
+    "precision": "era",
+    "display": "1706–1749 (her lifetime)"
+   },
+   "location": [
+    "Paris",
+    "Cirey (Lorraine, château where she hosted European scientists)",
+    "European correspondence networks"
+   ],
+   "actors": [
+    "Émilie du Châtelet, marquise du Châtelet (1706-1749)",
+    "Francesco Algarotti (Italian Newtonian, guest at Cirey in 1735)",
+    "Isaac Newton (whose Principia she translated and annotated)",
+    "Mme de Graffigny (correspondent)"
+   ],
+   "summary_as_taught": "The chapter devotes a full Point de passage to Émilie du Châtelet, presenting her as 'a figure essential to the Enlightenment' who translated and enriched Newton's Principia, published her own Institutions de physique in 1740, and worked to make contemporary science accessible. At Cirey she hosted European scientists such as the Italian Francesco Algarotti; a 1738 letter from Mme de Graffigny records her reading an English Latin mathematical treatise aloud 'in French', without halting on the calculations. The textbook closes her portrait with her own striking words on why women, 'excluded by their condition from every kind of glory', have only study left to console them for all the exclusions and dependencies to which their state condemns them. Émilie's story is framed as a representative 'spirit of the Enlightenment' — wide-ranging, experimental, internationally networked, and acting as a translator between Newton and the French public.",
+   "quote": {
+    "text": "il ne lui reste que l'étude pour la consoler de toutes les exclusions et de toutes les dépendances auxquelles elle se trouve condamnée par état.",
+    "translation_en": "she has only study left to console her for all the exclusions and all the dependencies to which her condition condemns her.",
+    "locator": "Point de passage 2 — Émilie du Châtelet, femme de science — https://www.lelivrescolaire.fr/page/6528822, manuel p. 218"
+   },
+   "themes": [
+    "women-rising",
+    "knowledge-quest"
+   ],
+   "emphasis": 5,
+   "framing_notes": "Giving Émilie du Châtelet a full Point de passage is a notable placement for a woman in a French lycée history textbook, and the chapter further underlines this framing by highlighting other women of science: Laura Bassi (first woman to hold a university physics chair, admitted to the Bologna academy in 1732), Angélique du Coudray (obstetric machine, 1759), Eva Ekeblad (first woman admitted to the Royal Swedish Academy of Sciences, potato cultivation), Maria Sibylla Merian (entomology in Surinam, 1699), and Marie Le Masson Le Golft (natural history by utility). Émilie's own reflection on women's exclusion is quoted directly — a pedagogical choice that lets her speak for herself rather than being labelled by the textbook.",
+   "source": {
+    "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 7 — Les Lumières et le développement des sciences (pp. 208-224)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "2nde (French 10th grade, tronc commun)",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "enlightenment"
+   }
+  },
+  {
+   "id": "fr-encyclopedie-1751",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "The Encyclopédie of Diderot and d'Alembert (1751–1772), the unparalleled synthesis",
+    "local": "L'Encyclopédie de Diderot et d'Alembert (1751-1772), la synthèse inégalée"
+   },
+   "date": {
+    "start": 1751,
+    "end": 1772,
+    "precision": "year",
+    "display": "1751–1772"
+   },
+   "location": [
+    "Paris (seat of the enterprise)",
+    "European cities of the scientific press (London, Amsterdam, Leipzig, Rotterdam, Venice)",
+    "Provincial France (Nîmes, Lyon, Montpellier, Bordeaux)",
+    "London (Garraway's and Child's cafés)"
+   ],
+   "actors": [
+    "Denis Diderot",
+    "Jean le Rond d'Alembert",
+    "Bernard le Bovier de Fontenelle (earlier vulgariser of Descartes and Copernicus)",
+    "Laura Bassi (Bologna)",
+    "the women who hosted the Parisian salons"
+   ],
+   "summary_as_taught": "The chapter presents the Encyclopédie as 'the most accomplished enterprise' of eighteenth-century encyclopedism and 'an unparalleled synthesis' of the scientific and technical knowledge of the age, published in Paris from 1751 to 1772 under Diderot and d'Alembert. It sits within a broader diffusion movement: scientific journals such as the Journal des savants in Paris and the Royal Society's Philosophical Transactions in London, a specialised scientific press in Amsterdam, Leipzig, Rotterdam and Venice, scientific cafés in London where the Garraway's specialises in physics and the Child's in astronomy, provincial academies founded at Nîmes (1685), Lyon (1700), Montpellier (1706) and Bordeaux (1713), private courses in the cities sometimes open to women, and the women-run salons where scientific questions are discussed. The textbook emphasises that the public widens from scholars to 'amateurs', and that women are 'spectators, sometimes actors' of the production and diffusion of knowledge.",
+   "quote": {
+    "text": "elle constitue une synthèse inégalée des connaissances scientifiques et techniques de l'époque.",
+    "translation_en": "it constitutes an unparalleled synthesis of the scientific and technical knowledge of the age.",
+    "locator": "Cours 2 — De nouvelles modalités de production et de diffusion des savoirs — https://www.lelivrescolaire.fr/page/6528181, manuel p. 216"
+   },
+   "themes": [
+    "knowledge-quest"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The Encyclopédie is framed as a French national achievement (national-history) within a European story: the surrounding scientific press of London, Amsterdam, Leipzig, Rotterdam and Venice, the English cafés and the French provincial academies are all part of the same diffusion movement. The chapter's closing 'Écho des temps' notes the continuity between Enlightenment vulgarisation and contemporary scientific mediation (museums, journalists, YouTubers such as Léo Grasset of 'Dirty Biology') — a present-day bridge. Women are repeatedly presented as 'spectatrices, parfois actrices' and as hosts of salons, an explicit framing of female scientific agency running through this section. Divergence-watch: France's Enlightenment/science chapter surfaces this spirit through three separate figures/events (Galileo's rupture, Émilie du Châtelet, and this Encyclopédie) — richer multi-angle coverage of the same global_key than the single-event tellings currently in Ethiopia, China, Greece and the US.",
+   "source": {
+    "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 7 — Les Lumières et le développement des sciences (pp. 208-224)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "2nde (French 10th grade, tronc commun)",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "enlightenment"
+   }
+  },
+  {
+   "id": "fr-buffon-age-of-earth",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "Buffon calculates the long history of the Earth",
+    "local": "Buffon calcule la longue histoire de la Terre"
+   },
+   "date": {
+    "start": 1749,
+    "end": 1788,
+    "precision": "year",
+    "display": "1749–1788 (publication of the Histoire naturelle)"
+   },
+   "location": [
+    "Paris (Jardin du Roi, ancestor of the future Muséum)",
+    "Surinam (Maria Sibylla Merian, 1699)"
+   ],
+   "actors": [
+    "Georges-Louis Leclerc, comte de Buffon",
+    "Carl von Linné (Swedish naturalist, parallel classification work)",
+    "Maria Sibylla Merian (entomologist)",
+    "Marie Le Masson Le Golft (naturalist of utility)",
+    "Joseph Priestley and Antoine Lavoisier (chemists)",
+    "Benjamin Franklin (electricity)",
+    "Angélique du Coudray (obstetrician)",
+    "Louis XV (founder of the Académie de chirurgie, 1731)"
+   ],
+   "summary_as_taught": "The chapter's third Cours opens with the rise of natural history as a new discipline of the Enlightenment. Buffon's monumental Histoire naturelle, published 1749-1788 in 36 volumes, makes him a founder of ethology; the Swede Carl von Linné sets out a systematic binomial classification of species. The chapter's most striking passage concerns the age of the Earth: Buffon calculates it at three million years, then — 'fearing condemnation by the Church' — reduces the figure to 72,832 years, and presents successive epochs from the formation of the planets to the appearance of animals and humans. Other new fields appear in the same chapter: chemistry frees itself from alchemy (Priestley discovers carbon dioxide, Lavoisier understands air as a mixture of gases); electricity becomes a public science when Franklin flies his kite in 1752 and invents the lightning rod; surgery and obstetrics advance with the founding of the Académie de chirurgie in 1731 and with Angélique du Coudray taking her obstetric machine across France from 1759.",
+   "quote": {
+    "text": "Craignant d'être condamné par l'Église, il réduit ce temps à 72 832 ans.",
+    "translation_en": "Fearing condemnation by the Church, he reduces this time to 72,832 years.",
+    "locator": "Cours 3 — L'élargissement des champs du savoir au temps des Lumières — https://www.lelivrescolaire.fr/page/6529625, manuel p. 220"
+   },
+   "themes": [
+    "knowledge-quest"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The Buffon passage is the textbook's clearest dramatisation of science under religious pressure — and notably Buffon bows. The chapter also notes that Linné 'considers species have never changed', with Lamarck and Darwin shown as later correctors, embedding evolutionary thought within an Enlightenment genealogy rather than as a 19th-century rupture. The Jardin du Roi (founded 1635) is taught as the ancestor of the revolutionary Muséum national d'histoire naturelle (founded 1793 under the Convention), connecting Enlightenment science to Revolutionary institution-building; a 'Prolongement numérique' sidebar invites students to consult the Museum's herbarium online.",
+   "source": {
+    "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 7 — Les Lumières et le développement des sciences (pp. 208-224)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "2nde (French 10th grade, tronc commun)",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "themes_proposed": [
+    "science-under-power"
+   ]
+  },
+  {
+   "id": "fr-newcomen-steam-engine-1712",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "Thomas Newcomen's steam engine (1712) and the beginnings of industrialisation",
+    "local": "La machine à vapeur de Thomas Newcomen (1712) et les débuts de l'industrialisation"
+   },
+   "date": {
+    "start": 1712,
+    "precision": "year",
+    "display": "1712"
+   },
+   "location": [
+    "England (Staffordshire, Warwickshire, Cornwall, Flintshire — counties named in the 1716 gazette)",
+    "London (Sword Blade Coffee House, Birchin Lane)",
+    "Paris (machine introduced by John May and Meyer)",
+    "the kingdom of France (privilege for fifty years)"
+   ],
+   "actors": [
+    "Thomas Newcomen (1663-1729)",
+    "the British Parliament (granted the patent)",
+    "James Watt (1769 improvement)",
+    "John Kay (flying shuttle, 1733)",
+    "John May and Meyer (introducers of the machine to France)",
+    "the Académie des sciences (1726 technical examination)"
+   ],
+   "summary_as_taught": "The chapter's third Point de passage is devoted to the British inventor Thomas Newcomen and his 'fire pump' or 'atmospheric engine' of 1712. The textbook teaches concrete technical data — the machine pumps water from mines at a depth of 45 metres, at a rate of 500 litres per minute — and a rapid diffusion across Europe: advertised from the Sword Blade Coffee House in London in August 1716, examined by the Académie des sciences in 1726, installed in Paris under a fifty-year privilege. Newcomen's pump paves the way for James Watt's 1769 improvements and the textile innovations of John Kay's flying shuttle (1733); together they mark the start of the first industrialisation, with English demand for manufactured goods rising 42% between 1750 and 1800 and the first factories transforming the landscape.",
+   "quote": {
+    "text": "La machine permet de puiser l'eau dans les mines, à 45 mètres de profondeur et à raison de 500 litres par minute.",
+    "translation_en": "The machine allows water to be drawn from the mines, from a depth of 45 metres, at a rate of 500 litres per minute.",
+    "locator": "Point de passage 3 — 1712 - Thomas Newcomen met au point une machine à vapeur — https://www.lelivrescolaire.fr/page/6543756, manuel p. 224"
+   },
+   "themes": [],
+   "emphasis": 4,
+   "framing_notes": "The chapter ends with the steam engine, treating it as the hinge between Enlightenment science and industrial transformation. The diffusion story explicitly includes France — 'John May and Meyer are the first to introduce the machine to France' — letting a French textbook frame an English invention as something France then imported, examined by the Académie des sciences, and adapted under a fifty-year privilege. The surrounding Cours 4 places Newcomen within a broader story of agricultural innovation (Tull's seed drill, the potato promoted by Eva Ekeblad, the first French Agricultural Society at Rennes in 1757) and of the new corps of state engineers (Ponts et Chaussées, founded 1716), embedding the steam engine in a technocratic optimism. The closing 'Histoire et fiction' sidebar uses Greg Keyes's uchronia L'Âge de la déraison to invite students to imagine an alternate seventeenth century in which Newton's alchemical research produces weapons of war — an inventive closing flourish that asks students to think counterfactually about how fragile the actual course of the Scientific Revolution was. Divergence-watch: Greece, Turkey and Ethiopia teach Britain's industrial machines as the moment the world's power balance tipped against them; France instead narrates active reception — its own institutions testing, examining and re-exporting the English invention under a fifty-year privilege.",
+   "source": {
+    "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 7 — Les Lumières et le développement des sciences (pp. 208-224)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "2nde (French 10th grade, tronc commun)",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "themes_proposed": [
+    "engineering-ingenuity"
+   ],
+   "alignment": {
+    "global_key": "industrial-revolution"
+   }
+  }
+ ]
+}

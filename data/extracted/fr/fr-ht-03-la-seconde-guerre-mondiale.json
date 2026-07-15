@@ -1,0 +1,288 @@
+{
+ "_note": "LLM-DRAFT extraction by deepseek/deepseek-v4-flash; mechanically validated (quotes verbatim, vocab, schema). AUDITED (A7, sonnet Tier-3, 2026-07-15): 5/5 events kept, 0 dropped. Fixed source.kind on all 5. SYSTEMATIC finding: all 5 drafted events carried subject='national-history' uniformly, regardless of content -- the drafter appears to have defaulted the whole unit rather than judging per event (echoes A6's same finding on fr-h1-09/h1-11, per that file's own audit note). Applying the same per-event test used there ('does this event center French actors/agency') and this chapter's own section structure (the first three points de passage sit under 'Une guerre-monde'/'Violences de guerre et crimes de masse', world-history Cours sections with zero French actors; only the last two sit under 'La France dans la guerre'), flipped 3 of 5 to world-history: fr-normandie-bagration (Churchill/Allied/Soviet operation, no French actors named), fr-hiroshima-nagasaki (Truman/US-Japan), fr-front-est-guerre-aneantissement (Hitler/Wehrmacht/Einsatzgruppen/Soviet, no French actors). Kept national-history on fr-juin-1940-continuer-arreter and fr-de-gaulle-france-libre, which do center Petain/de Gaulle/French civilians. Theme corrections: fr-normandie-bagration's 'heroism' contradicted the drafter's OWN framing_notes ('not on individual heroism or civilian suffering') -- dropped; its 'one-earth' also dropped (that key is about peace-building institutions, not a wartime military alliance) -- themes now empty, which is correct here, not a gap. fr-hiroshima-nagasaki's 'power-hunger' dropped (the theme means tyrants seeking power; a wartime US president ending a war with a terror weapon is a different, harder story this vocabulary doesn't yet have a key for -- left unforced). fr-front-est-guerre-aneantissement's 'martyrdom' swapped for nothing extra (kept 'never-again' alone) -- same failure class as fr-ht-02's fr-kristallnacht in this agent's other unit: the drafter reaches for 'martyrdom' (a death held up as a banner) whenever the passage is Nazi violence against civilians, when the correct read is usually 'never-again' (horror remembered) or no theme at all -- 3 instances of this exact substitution across this agent's 16-event batch, worth a note in FIELD-NOTES. Outside-knowledge leak fixed on fr-hiroshima-nagasaki's summary: 'while acknowledging the tragic civilian toll' conflated Truman's own (minimizing) quoted claim with the textbook's OWN corrective footnote (100,000-160,000 dead) -- rewritten to show the chapter's actual move (quote the justification, footnote the real toll) rather than flattening it into Truman acknowledging harm he explicitly minimizes in the same breath. Added Wilhelm Keitel (the quote's author/signatory) to fr-front-est-guerre-aneantissement's actors, missing from the draft. Location fixes: dropped an unsupported 'Baltic states' and 'Balkans' pairing on two events where the text names only what it names (Balkans IS in the Keitel quote itself, kept there; dropped from Normandy/Bagration where nothing in the text supports it). Alignment: fr-normandie-bagration -> global_key=wwii (matches us-wh-dday-liberation-of-europe); fr-hiroshima-nagasaki -> global_key=atomic-bombings, NOT wwii (matches us-wh-hiroshima-nagasaki-bombing-decision's own choice of the more specific key -- this becomes the atomic-bombings registry note's 7th classroom); fr-front-est-guerre-aneantissement -> global_key=holocaust + also=[wwii] (matches us-holocaust-einsatzgruppen-final-solution-1941-1945 exactly -- the registry's own holocaust note already names 'Einsatzgruppen' as core content, so this is a clean, confident 4th-classroom addition, not a stretch). Note for the report: this chapter's own Holocaust-machinery section (Wannsee, the six death camps, the 5.7M victim count -- 'Cours 2, Violences de guerre et crimes de masse', manuel p.106-107) has NO drafted event at all in this unit; the 3-6-events-per-chapter sampling design means this is expected, not a bug, but it is a real content gap worth a consolidation-step look. All 5 quotes verified verbatim against the unit text; no quote text altered.",
+ "extractor": {
+  "provider": "deepseek",
+  "model": "deepseek-v4-flash",
+  "attempts": [
+   {
+    "round": 0,
+    "usage": {
+     "prompt_tokens": 18997,
+     "completion_tokens": 9675,
+     "total_tokens": 28672,
+     "prompt_tokens_details": {
+      "cached_tokens": 256
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 6000
+     },
+     "prompt_cache_hit_tokens": 256,
+     "prompt_cache_miss_tokens": 18741
+    },
+    "secs": 73.8,
+    "problems": [
+     "fr-front-est-guerre-anéantissement: id must match xx-slug-format",
+     "fr-juin-1940-continuer-arreter: quote is 4 sentences (max 2) — keep the most striking 2, or bridge with an omission marker [...]",
+     "fr-de-gaulle-france-libre: quote too long (412 chars, max 350) — trim it"
+    ]
+   },
+   {
+    "round": 1,
+    "usage": {
+     "prompt_tokens": 19096,
+     "completion_tokens": 6757,
+     "total_tokens": 25853,
+     "prompt_tokens_details": {
+      "cached_tokens": 18944
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 3577
+     },
+     "prompt_cache_hit_tokens": 18944,
+     "prompt_cache_miss_tokens": 152
+    },
+    "secs": 50.8,
+    "problems": []
+   }
+  ]
+ },
+ "events": [
+  {
+   "id": "fr-normandie-bagration",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "June 1944: The Normandy Landing and Operation Bagration",
+    "local": "Juin 1944 : le débarquement en Normandie et l'opération Bagration"
+   },
+   "date": {
+    "start": 1944,
+    "precision": "month",
+    "display": "Juin 1944"
+   },
+   "location": [
+    "Normandy, France",
+    "Eastern Front",
+    "Pas-de-Calais, France"
+   ],
+   "actors": [
+    "Winston Churchill",
+    "Allied forces",
+    "German forces"
+   ],
+   "summary_as_taught": "In June 1944, the Allies launched a massive coordinated offensive on two fronts: the Normandy landings (Operation Overlord) in the west and Operation Bagration in the east. The chapter emphasizes the immense logistical effort and the deception campaign that misled the Germans about the landing site. This two-front assault trapped the German army and marked a decisive turning point in the war.",
+   "quote": {
+    "text": "La concentration des forces d'assaut – 176 000 hommes, 20 000 véhicules et plusieurs milliers de tonnes d'approvisionnements, le tout à transporter dans les deux premiers jours – constituait en elle-même une tâche prodigieuse.",
+    "translation_en": "The concentration of assault forces – 176,000 men, 20,000 vehicles and several thousand tons of supplies, all to be transported within the first two days – was in itself a prodigious task.",
+    "locator": "Point de passage — Juin 1944 : le débarquement en Normandie et l'opération Bagration — Doc. 2 La préparation de l'opération Overlord — https://www.lelivrescolaire.fr/page/11710291 — manuel p. 100"
+   },
+   "themes": [],
+   "emphasis": 4,
+   "framing_notes": "The textbook highlights Allied coordination and technological prowess while also including a pro-German newspaper excerpt that downplays Soviet advances. The focus is on military strategy and the turning of the tide, not on individual heroism or civilian suffering.",
+   "alignment": {
+    "global_key": "wwii"
+   },
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 3 — La Seconde Guerre mondiale",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-hiroshima-nagasaki",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "August 6 and 9, 1945: The Atomic Bombings of Hiroshima and Nagasaki",
+    "local": "6 et 9 août 1945 : les bombardements nucléaires d'Hiroshima et de Nagasaki"
+   },
+   "date": {
+    "start": 1945,
+    "end": 1945,
+    "precision": "day",
+    "display": "6 et 9 août 1945"
+   },
+   "location": [
+    "Hiroshima, Japan",
+    "Nagasaki, Japan"
+   ],
+   "actors": [
+    "Harry S. Truman",
+    "the United States",
+    "Japanese civilians in Hiroshima and Nagasaki"
+   ],
+   "summary_as_taught": "The United States dropped atomic bombs on Hiroshima and Nagasaki to force Japan's surrender, killing roughly 250,000 people. The chapter presents President Truman's own radio address justifying the bombing — his claim that Hiroshima was struck as a 'military base' to spare civilians — set directly against a footnote giving the actual toll (100,000-160,000 dead at Hiroshima alone). It closes with a 1947 French officer's reflection on the atomic bomb as the shape of wars to come.",
+   "quote": {
+    "text": "Le monde aura noté que la première bombe atomique fut larguée sur Hiroshima, une base militaire. Nous voulions éviter, autant que possible, de tuer des civils.",
+    "translation_en": "The world will have noted that the first atomic bomb was dropped on Hiroshima, a military base. We wanted to avoid, as much as possible, killing civilians.",
+    "locator": "Point de passage — 6 et 9 août 1945 : les bombardements nucléaires d'Hiroshima et de Nagasaki — Doc. 2 Le président américain justifie l'utilisation de la bombe atomique — https://www.lelivrescolaire.fr/page/11751777 — manuel p. 102"
+   },
+   "themes": [
+    "never-again"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter includes Truman's justification and a later article predicting future nuclear warfare, but does not include Japanese perspectives or debates about the necessity of the bombings. The civilian suffering is mentioned in a footnote (100,000-160,000 deaths). Divergence-watch: this is a third-party telling of the atomic-bombings thread — neither the dropper's own account (the US book gives its page to Hiroshima/Nagasaki survivors) nor the target's (Japan's own textbooks center defeat, the bomb, and what was rebuilt from it); this French telling instead centers the decision-maker's self-justification and lets its own footnote quietly supply the toll Truman's speech omits.",
+   "alignment": {
+    "global_key": "atomic-bombings"
+   },
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 3 — La Seconde Guerre mondiale",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-front-est-guerre-aneantissement",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "The Eastern Front and the War of Annihilation",
+    "local": "Le front de l'Est et la guerre d'anéantissement"
+   },
+   "date": {
+    "start": 1941,
+    "end": 1945,
+    "precision": "year",
+    "display": "1941-1945"
+   },
+   "location": [
+    "Soviet Union",
+    "the Balkans"
+   ],
+   "actors": [
+    "Adolf Hitler",
+    "Wilhelm Keitel",
+    "Einsatzgruppen",
+    "Wehrmacht",
+    "Soviet Army",
+    "Jewish civilians"
+   ],
+   "summary_as_taught": "The German invasion of the Soviet Union in June 1941 opened a brutal theater where ideological warfare and mass murder of civilians, especially Jews, became systematic. The chapter emphasizes the deliberate brutality of the Nazi regime, including the activities of the Einsatzgruppen and the order to fight without restraint. This front exemplifies the concept of a 'war of annihilation'.",
+   "quote": {
+    "text": "Ce combat n'a plus rien à voir avec la conduite chevaleresque du soldat ou avec les conventions de Genève. Si cette lutte contre les bandes de l'Est et dans les Balkans n'est pas menée avec les moyens les plus brutaux dans le proche avenir, les forces disponibles seront insuffisantes pour liquider cette peste.",
+    "translation_en": "This combat no longer has anything to do with the chivalrous conduct of the soldier or with the Geneva Conventions. If this struggle against the bands in the East and the Balkans is not waged with the most brutal means in the near future, the available forces will be insufficient to liquidate this plague.",
+    "locator": "Point de passage — Le front de l'Est et la guerre d'anéantissement — Doc. 2 Anéantir l'adversaire (ordre du maréchal Keitel) — https://www.lelivrescolaire.fr/page/11808306 — manuel p. 108"
+   },
+   "themes": [
+    "never-again"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The textbook focuses on Nazi ideology and orders that dehumanized the enemy, but does not detail Soviet war crimes or the broader context of the Eastern Front beyond the Nazi perspective. The quote from Keitel is chosen to illustrate the official policy of brutality.",
+   "alignment": {
+    "global_key": "holocaust",
+    "also": [
+     "wwii"
+    ]
+   },
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 3 — La Seconde Guerre mondiale",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-juin-1940-continuer-arreter",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "June 1940 in France: To Continue or to Stop the War",
+    "local": "Juin 1940 en France : continuer ou arrêter la guerre"
+   },
+   "date": {
+    "start": 1940,
+    "precision": "month",
+    "display": "Juin 1940"
+   },
+   "location": [
+    "France (Paris; the roads of the exodus)",
+    "London, United Kingdom"
+   ],
+   "actors": [
+    "Philippe Pétain",
+    "Charles de Gaulle",
+    "the French government",
+    "French civilians fleeing south (the exodus)"
+   ],
+   "summary_as_taught": "In June 1940, France faced a catastrophic defeat by Germany. Marshal Pétain, the new head of government, sought an armistice, arguing it was the only way to preserve national unity and protect the French people. General de Gaulle, from London, called for continued resistance, insisting that the war was not over and that France could still win with its empire and British support. The chapter presents this as a decisive moment of choice.",
+   "quote": {
+    "text": "Rien n'est perdu pour la France. Les mêmes moyens qui nous ont vaincus peuvent faire venir un jour la victoire.",
+    "translation_en": "Nothing is lost for France. The same means that have defeated us can one day bring victory.",
+    "locator": "Point de passage — Juin 1940 en France : continuer ou arrêter la guerre — Doc. 2 Continuer le combat (Charles de Gaulle, discours radiodiffusé sur la BBC, 18 juin 1940) — https://www.lelivrescolaire.fr/page/11828910 — manuel p. 114"
+   },
+   "themes": [
+    "defeat-reckoning",
+    "heroism"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The textbook presents both sides of the argument without explicit judgment, including Pétain's explanation and de Gaulle's defiance. The emotional peak is de Gaulle's 'Rien n'est perdu' speech. The chapter also describes the exodus of civilians, humanizing the experience of defeat. Divergence-watch: the US book's own telling of this same June 1940 moment (us-fall-of-western-europe-battle-of-britain-1940) names Pétain's government 'collaborationist' in a single flat clause with no room for his stated reasoning — where this chapter stages an even-handed dilemma between two legitimate voices, the outside telling arrives with the verdict already attached.",
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 3 — La Seconde Guerre mondiale",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-de-gaulle-france-libre",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "De Gaulle and Free France",
+    "local": "De Gaulle et la France libre"
+   },
+   "date": {
+    "start": 1940,
+    "end": 1944,
+    "precision": "month",
+    "display": "Juin 1940 - Août 1944"
+   },
+   "location": [
+    "London, United Kingdom",
+    "Brazzaville, French Equatorial Africa",
+    "French colonial empire"
+   ],
+   "actors": [
+    "Charles de Gaulle",
+    "Free French forces",
+    "Winston Churchill",
+    "Harold Nicolson"
+   ],
+   "summary_as_taught": "General de Gaulle established Free France in London to continue the war and reclaim French sovereignty. He gained Churchill's support, unified disparate resistance movements, and built a political structure that eventually became the provisional government. The chapter highlights his determination and the gradual recognition of his leadership.",
+   "quote": {
+    "text": "Nous étions perplexes dans un premier temps et hésitants ; il nous a fallu deux ans pour comprendre de Gaulle. Notre préjugé démocratique contre les soldats-politiciens nous a conduits à souhaiter que le général de Gaulle se cantonnerait à des problèmes purement militaires et qu'il n'aspirerait pas à un rôle de dirigeant politique.",
+    "translation_en": "We were perplexed at first and hesitant; it took us two years to understand de Gaulle. Our democratic prejudice against soldier-politicians led us to wish that General de Gaulle would confine himself to purely military problems and that he would not aspire to a political leadership role.",
+    "locator": "Point de passage — De Gaulle et la France libre — Doc. 4 Un regard britannique sur de Gaulle (Harold Nicolson, The Spectator, 14 août 1942) — https://www.lelivrescolaire.fr/page/11829302 — manuel p. 116"
+   },
+   "themes": [
+    "heroism",
+    "unification"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The textbook uses a British diplomat's account to validate de Gaulle's political role, portraying him as indispensable. It emphasizes the unification of the resistance (through Jean Moulin and the CNR) and the reestablishment of republican authority. The colonial empire's support is mentioned but not critically examined.",
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 3 — La Seconde Guerre mondiale",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  }
+ ]
+}

@@ -1,282 +1,285 @@
 {
-  "_note": "Tier-3 audit: single-jurisdiction (US-only) promotion — CN cross-draft pending deepseek recharge. Draft was haiku-primary (gap-draft agent, no extractor field, unflagged). Restored two section-weighted omissions the draft dropped entirely — governance of conquered peoples / the Pact of Umar (a full primary-source box the draft never touched) and the Sunni-Shia sect formation / Karbala passage (entirely absent from the draft despite being globally significant) — together roughly a third of the section's text. Rewrote all four surviving summaries to carry the book's own framing (e.g. the conquest event now leads with the book's own correction that 'Arab-Muslim conquests' is a misleading label) rather than generic recitation, and removed forward-imported synthesis (a Sunni/Shia naming claim on the 632 succession event that the book itself doesn't make until its Abbasid-era Sect Formation section, now its own event). Fixed all four inherited quote locators, which were wrong in every case (verified page-exact against the source PDF, world-history-v1-openstax.pdf, via direct text extraction — not proportional estimation) and swapped the conquest event's quote for the book's own reframing sentence. Retagged the 632 succession event from the too-broad 'rise-of-islam' key to the exact-match registered 'saqifa-succession' key. See CONSOLIDATION-LEDGER.md.",
-  "events": [
-    {
-      "id": "us-wh1-11-abu-bakr-succession",
-      "country": "US",
-      "subject": "world-history",
-      "title": {
-        "en": "Abu Bakr's Succession: the Caliph Question"
-      },
-      "date": {
-        "start": 632,
-        "precision": "year",
-        "display": "632 CE"
-      },
-      "location": [
-        "Medina",
-        "Arabia"
-      ],
-      "actors": [
-        "Muhammad",
-        "Abu Bakr",
-        "Ali ibn Abi Talib",
-        "tribal leaders",
-        "Muhammad's wives"
-      ],
-      "summary_as_taught": "When Muhammad died in 632 CE with no hereditary heir recognized in Arab tribal custom, two claimants emerged: his young son-in-law Ali, who believed Muhammad had named him successor, and the elder, well-respected Abu Bakr. Tribal leaders settled the question through popular acclamation, choosing Abu Bakr as the first caliph over those who favored Ali's bloodline. The book treats the dispute gently rather than as crisis or triumph: Ali “likely aggrieved... although he accepted it,” and some of Muhammad's wives “felt slighted”—loose ends the book flags as carrying “longer-term implications for the unity of the ummah” rather than resolving them.",
-      "quote": {
-        "text": "In the end, Abu Bakr was chosen to be the first successor to Muhammad, the caliph or religious and political leader of the Muslim community. This was accomplished through popular acclamation by tribal leaders, who ultimately won out over those who favored the lineage of Ali.",
-        "locator": "p. 465"
-      },
-      "themes": [],
-      "emphasis": 4,
-      "framing_notes": "The book frames the succession as an institutional puzzle rather than a founding triumph or an injustice: with no hereditary claim in Arab custom, “popular acclamation” settles the question, and dissent (Ali's, and some of Muhammad's wives') is noted but undramatized. It does not name the meeting “Saqifa” or describe the Ansar-Muhajirun negotiation. Divergence-watch: Egypt's textbook (eg-saqifa-abu-bakr) calls the same meeting ‘a nation's fate decided in a few hours’ and reads it as a founding constituent assembly; Iran's (ir-saqifa-abubakr) opens instead on Ali washing the Prophet's body while the caliphate is settled without him, and closes by asking students whether the criteria used were adequate at all. The US telling takes neither the founding-consensus view nor the unresolved-question view, presenting the outcome as a workable compromise with acknowledged but unweighed costs.",
-      "source": {
-        "title": "World History Volume 1 (OpenStax) (pp. 465-486)",
-        "publisher": "OpenStax, Rice University",
-        "year": 2023,
-        "grade": "college",
-        "url": "https://openstax.org/details/books/world-history-volume-1",
-        "kind": "commercial-textbook"
-      },
-      "status": "verified",
-      "alignment": {
-        "global_key": "saqifa-succession"
-      }
-    },
-    {
-      "id": "us-wh1-11-arab-conquests-persia-byzantine",
-      "country": "US",
-      "subject": "world-history",
-      "title": {
-        "en": "Conquering Persia and the Byzantine Empire"
-      },
-      "date": {
-        "start": 634,
-        "end": 651,
-        "precision": "era",
-        "display": "634–651 CE"
-      },
-      "location": [
-        "Syria",
-        "Iraq",
-        "Persia",
-        "Egypt",
-        "Byzantine Empire"
-      ],
-      "actors": [
-        "Arab-Muslim armies",
-        "Rashidun caliphs",
-        "Heraclius",
-        "Yazdegerd III",
-        "Boran"
-      ],
-      "summary_as_taught": "Starting in 634, Arab-Muslim armies under the Rashidun caliphs broke both great powers of late antiquity: victory at Yarmuk (636) drove the Byzantines from Greater Syria, and victory at Qadisiyya ended sustained Persian resistance, though the vast, fractured Sasanian realm took years longer to fully subdue—its puppet child-king Yazdegerd III fled for his life until his own people killed him in 651, and the collapse briefly put a woman, Boran, on the Sasanian throne. The book pushes back on its own label for the era: ‘Arab-Muslim conquests’ is ‘somewhat misleading,’ since apart from major battles like Yarmuk and Qadisiyya, most territory changed hands through negotiated peace agreements rather than war. By the 650s the caliphate stretching from Spain to the Indus was, the book states, ‘the largest empire the world had yet seen.’",
-      "quote": {
-        "text": "Calling these events the “Arab-Muslim conquests” is somewhat misleading, however. While the first years of expansion did see several major battles, including Yarmuk and Qadisiyya, most of the territory came under Islamic control through peace agreements.",
-        "locator": "p. 468"
-      },
-      "themes": [],
-      "emphasis": 5,
-      "framing_notes": "The book leads with battles and territorial scale, then pivots to correct itself—insisting most territory actually changed hands by treaty, not war. Divergence-watch: Iran's own textbook narrates this same conquest of Iran (ir-conquest-peace-treaties, sharing the rise-of-islam key) with the opposite emphasis from the start—'the chapter's own centerpiece is not the fighting but the peace treaties that followed it,' dwelling on treaty terms protecting Sasanian farmers' land and daily life (theme: common-life) while the fall of the Sasanian throne itself is 'narrated briskly and without lament.' The US book reaches the same treaty-not-war point only as a correction to its own opening frame.",
-      "source": {
-        "title": "World History Volume 1 (OpenStax) (pp. 465-486)",
-        "publisher": "OpenStax, Rice University",
-        "year": 2023,
-        "grade": "college",
-        "url": "https://openstax.org/details/books/world-history-volume-1",
-        "kind": "commercial-textbook"
-      },
-      "status": "verified",
-      "alignment": {
-        "global_key": "rise-of-islam"
-      }
-    },
-    {
-      "id": "us-wh1-11-pact-of-umar",
-      "country": "US",
-      "subject": "world-history",
-      "title": {
-        "en": "Governing the Conquered: People of the Book and the Pact of Umar"
-      },
-      "date": {
-        "start": 634,
-        "end": 659,
-        "precision": "era",
-        "display": "634–659 CE (Sophronius & Ishoyahb's letters); Pact of Umar traditionally attrib. Caliph Umar, r. 634–644, document possibly later"
-      },
-      "location": [
-        "Jerusalem",
-        "Merv",
-        "Islamic caliphate"
-      ],
-      "actors": [
-        "Sophronius of Jerusalem",
-        "Ishoyahb III of Adiabene",
-        "Umar ibn al-Khattab",
-        "Christian communities (ahl al-kitab)"
-      ],
-      "summary_as_taught": "Non-Muslim subjects—called ahl al-kitab, People of the Book—could keep their faith and property under Arab-Muslim rule by paying tax, a status the book calls ‘an improvement’ on how Byzantine and Persian rule had treated religious minorities. Two Christian patriarchs give the book its most personal evidence of how conquest actually felt: Jerusalem's Sophronius mourns it as God's punishment for Christian sin, while the Nestorian Ishoyahb III praises the Arabs for defending Christianity and scolds the people of Merv for abandoning their faith rather than give up ‘half of their possessions.’ This arrangement was eventually written down in the Pact of Umar, a document—traditionally credited to Caliph Umar but perhaps centuries later—that itemizes exactly what Christian communities could and could not do, down to dress, burial, and displaying crosses.",
-      "quote": {
-        "text": "We shall not build, in our cities or in their neighborhood, new monasteries, Churches, convents, or monks' cells, nor shall we repair, by day or by night, such of them as fall in ruins or are situated in the quarters of the Muslims.",
-        "locator": "p. 480"
-      },
-      "themes": [
-        "tolerance"
-      ],
-      "emphasis": 4,
-      "framing_notes": "The book pairs an analytical claim (jizya-for-protection was often an ‘improvement’ on prior treatment of religious minorities) with two contradictory eyewitness voices it declines to referee—Sophronius's grief and Ishoyahb's praise are printed back to back as a 'Dueling Voices' exercise, with the book asking students why the two accounts differ rather than telling them. The Pact of Umar itself is presented as a legal-institutional document, its author and date both flagged as uncertain, its terms reproduced in full rather than summarized.",
-      "source": {
-        "title": "World History Volume 1 (OpenStax) (pp. 465-486)",
-        "publisher": "OpenStax, Rice University",
-        "year": 2023,
-        "grade": "college",
-        "url": "https://openstax.org/details/books/world-history-volume-1",
-        "kind": "commercial-textbook"
-      },
-      "status": "verified"
-    },
-    {
-      "id": "us-wh1-11-first-fitna-umayyads",
-      "country": "US",
-      "subject": "world-history",
-      "title": {
-        "en": "The First Islamic Civil War and the Rise of the Umayyads"
-      },
-      "date": {
-        "start": 656,
-        "end": 661,
-        "precision": "era",
-        "display": "656–661 CE"
-      },
-      "location": [
-        "Medina",
-        "Iraq",
-        "Syria",
-        "Islamic caliphate"
-      ],
-      "actors": [
-        "Ali ibn Abi Talib",
-        "Uthman",
-        "Mu'awiya ibn Abi Sufyan",
-        "Aisha"
-      ],
-      "summary_as_taught": "In 656, the murder of the third caliph Uthman—and his successor Ali's inability to bring the killers to justice—triggered what the book calls the first Islamic civil war: Uthman's own clan, the Umayya, rose against Ali, and Aisha, Muhammad's widow, took a leading role opposing Ali at the Battle of the Camel. Ali's 661 murder ‘deepened the divide between his supporters and other Muslims,’ and Mu'awiya, leading the Umayya, founded Islam's first hereditary dynasty, moving the capital from Medina to Damascus. The book calls Mu'awiya ‘a particularly shrewd politician’ whose nepotism left a mixed legacy, and notes a second civil war followed in the 680s-690s before further conquest slowed and stopped.",
-      "quote": {
-        "text": "The rule of the “rightly guided,” despite their name, did not escape challenge and controversy. The reign of the fourth caliph, Ali ibn Abi Talib, resulted in the first Islamic civil war, which proved devastating for the long-term unity of the new religion.",
-        "locator": "p. 470"
-      },
-      "themes": [
-        "inner-war"
-      ],
-      "emphasis": 5,
-      "framing_notes": "The book keeps a studied neutrality: Uthman's killers go unnamed, Ali is not centered as a wronged or righteous figure, and Mu'awiya's dynasty-founding is narrated as savvy institution-building rather than usurpation. Divergence-watch: Iran's textbook narrates the same years as three wars ‘imposed’ on a just imam by oath-breakers (ir-ali-caliphate-battles, themes inner-war/justice-cry/martyrdom), ending in Ali's martyrdom, and casts Mu'awiya's rise as bought loyalty and fraud (ir-umayyad-establishment-peace-treaty)—the same civil war read as a tragedy of betrayed justice rather than a contested succession settled by force.",
-      "source": {
-        "title": "World History Volume 1 (OpenStax) (pp. 465-486)",
-        "publisher": "OpenStax, Rice University",
-        "year": 2023,
-        "grade": "college",
-        "url": "https://openstax.org/details/books/world-history-volume-1",
-        "kind": "commercial-textbook"
-      },
-      "status": "verified",
-      "alignment": {
-        "global_key": "first-fitna-656"
-      }
-    },
-    {
-      "id": "us-wh1-11-sunni-shia-karbala",
-      "country": "US",
-      "subject": "world-history",
-      "title": {
-        "en": "Sect Formation: the Sunni-Shia Divide and Karbala"
-      },
-      "date": {
-        "start": 680,
-        "end": 750,
-        "precision": "era",
-        "display": "680–750 CE"
-      },
-      "location": [
-        "Karbala",
-        "Islamic caliphate"
-      ],
-      "actors": [
-        "Husayn ibn Ali",
-        "Ali ibn Abi Talib",
-        "Fatima",
-        "Abu Bakr",
-        "the ulama"
-      ],
-      "summary_as_taught": "It was under Abbasid rule, the book explains, that clearer sects crystallized within Islam: the Sunni, who take their name from the sunna and accepted Abu Bakr as the community's first leader, and the Shia—‘the followers of Ali’—who believed Muhammad's own family should have led. Tensions escalated through the first civil war and, as the second began, ‘the massacre of a large portion of Muhammad's family, including his grandson Husayn ibn Ali, at Karbala,’ an event whose commemoration ‘remains a major feature’ of Shia Islam. The Shia came to see the Prophet's family, through his daughter Fatima and her children, as carriers of divine authority (the imam), while on the Sunni side a scholarly class, the ulama, gradually took over from the caliph the power to interpret Islamic law. The book adds that the divide was ‘not complete’ in this period: the early Shia initially supported the Abbasids' own claim to rule, since the dynasty required its caliph be of the Prophet's family.",
-      "quote": {
-        "text": "Tensions between the two groups continued to escalate through the first Islamic civil war, fought between the caliph Ali and the Umayyad ruler Mu‘awiya, and escalated with the massacre of a large portion of Muhammad’s family, including his grandson Husayn ibn Ali, at Karbala as the second Islamic civil war was beginning.",
-        "locator": "p. 478"
-      },
-      "themes": [
-        "martyrdom"
-      ],
-      "emphasis": 4,
-      "framing_notes": "The book narrates Karbala in a single subordinate clause within a broader sentence about escalating tension, then moves quickly to its consequence (Shia veneration of the Prophet's family) rather than dwelling on the massacre itself. It also stresses, unusually, that the Sunni-Shia split was 'not complete' in the medieval period and that early Shia and Abbasids were briefly allied. No global_key exists yet for Karbala; Iran's own textbook (ir-imam-hussein-karbala-uprising, themes martyrdom/justice-cry/sacrifice/heroism) gives the same massacre a full, dedicated, reverent event of its own—a stark contrast in weight to this one clause here.",
-      "source": {
-        "title": "World History Volume 1 (OpenStax) (pp. 465-486)",
-        "publisher": "OpenStax, Rice University",
-        "year": 2023,
-        "grade": "college",
-        "url": "https://openstax.org/details/books/world-history-volume-1",
-        "kind": "commercial-textbook"
-      },
-      "status": "verified",
-      "alignment": {
-        "global_key": "karbala-680"
-      }
-    },
-    {
-      "id": "us-wh1-11-abbasid-revolution-baghdad",
-      "country": "US",
-      "subject": "world-history",
-      "title": {
-        "en": "The Abbasid Revolution and the Founding of Baghdad"
-      },
-      "date": {
-        "start": 750,
-        "precision": "year",
-        "display": "750 CE"
-      },
-      "location": [
-        "Khurasan",
-        "Baghdad",
-        "Iraq"
-      ],
-      "actors": [
-        "Abbasid family",
-        "Khurasan revolutionaries",
-        "Umayyad dynasty"
-      ],
-      "summary_as_taught": "Khurasan's mixed-ethnicity Muslims, marginalized under the late Umayyads, became ‘a hotbed of revolutionary activity’ backing the claim of Muhammad's family to the caliphate; in 749 the Abbasids, descended from the Prophet's uncle, rose against the Umayyads and overthrew Islam's first dynasty within a year. The Abbasids then reoriented the Islamic world away from Arabia, founding Baghdad—a planned city on the Tigris built to capitalize on a century and a half of accumulated wealth—as their capital, and Persian language and culture came to shape the court as trade shifted east along the Silk Roads. Under Abbasid patronage the Greco-Arabic Translation Movement, aided by Chinese papermaking, preserved and expanded Greek and Persian learning in Arabic, and Baghdad became known, the book says, as the ‘house of wisdom.’",
-      "quote": {
-        "text": "In 749, after several years of growing dissatisfaction, they rose in rebellion against the Umayyads, overthrowing Islam’s first dynasty within a year and establishing themselves as the new rulers of the Middle East.",
-        "locator": "p. 475"
-      },
-      "themes": [
-        "state-building",
-        "golden-age"
-      ],
-      "emphasis": 5,
-      "framing_notes": "The book frames the Abbasid transition purely as administrative and cultural achievement—Baghdad's founding, Persian influence at court, the translation movement, the 'house of wisdom'—without naming the revolution's own general or dwelling on its aftermath of purges. Divergence-watch: Iran's textbook (ir-abbasid-revolution, no global_key registered either) narrates these same years through Khurasan's own agency, crediting the general Abu Muslim Khorasani by name and admiring the daʿwa's secrecy as craft ('the Abbasid missionaries' propaganda was very cunning and calculated'), then treats Caliph al-Mansur's execution of Abu Muslim and of the Iranian translator Ibn al-Muqaffa as the ruthless, unremarked price of power (theme: power-hunger). The US book carries the ledger of achievement and omits the ledger of blood.",
-      "source": {
-        "title": "World History Volume 1 (OpenStax) (pp. 465-486)",
-        "publisher": "OpenStax, Rice University",
-        "year": 2023,
-        "grade": "college",
-        "url": "https://openstax.org/details/books/world-history-volume-1",
-        "kind": "commercial-textbook"
-      },
-      "status": "verified",
-      "alignment": {
-        "global_key": "abbasid-revolution"
-      }
-    }
-  ]
+ "_note": "Tier-3 audit: single-jurisdiction (US-only) promotion — CN cross-draft pending deepseek recharge. Draft was haiku-primary (gap-draft agent, no extractor field, unflagged). Restored two section-weighted omissions the draft dropped entirely — governance of conquered peoples / the Pact of Umar (a full primary-source box the draft never touched) and the Sunni-Shia sect formation / Karbala passage (entirely absent from the draft despite being globally significant) — together roughly a third of the section's text. Rewrote all four surviving summaries to carry the book's own framing (e.g. the conquest event now leads with the book's own correction that 'Arab-Muslim conquests' is a misleading label) rather than generic recitation, and removed forward-imported synthesis (a Sunni/Shia naming claim on the 632 succession event that the book itself doesn't make until its Abbasid-era Sect Formation section, now its own event). Fixed all four inherited quote locators, which were wrong in every case (verified page-exact against the source PDF, world-history-v1-openstax.pdf, via direct text extraction — not proportional estimation) and swapped the conquest event's quote for the book's own reframing sentence. Retagged the 632 succession event from the too-broad 'rise-of-islam' key to the exact-match registered 'saqifa-succession' key. See CONSOLIDATION-LEDGER.md.",
+ "events": [
+  {
+   "id": "us-wh1-11-abu-bakr-succession",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "Abu Bakr's Succession: the Caliph Question"
+   },
+   "date": {
+    "start": 632,
+    "precision": "year",
+    "display": "632 CE"
+   },
+   "location": [
+    "Medina",
+    "Arabia"
+   ],
+   "actors": [
+    "Muhammad",
+    "Abu Bakr",
+    "Ali ibn Abi Talib",
+    "tribal leaders",
+    "Muhammad's wives"
+   ],
+   "summary_as_taught": "When Muhammad died in 632 CE with no hereditary heir recognized in Arab tribal custom, two claimants emerged: his young son-in-law Ali, who believed Muhammad had named him successor, and the elder, well-respected Abu Bakr. Tribal leaders settled the question through popular acclamation, choosing Abu Bakr as the first caliph over those who favored Ali's bloodline. The book treats the dispute gently rather than as crisis or triumph: Ali “likely aggrieved... although he accepted it,” and some of Muhammad's wives “felt slighted”—loose ends the book flags as carrying “longer-term implications for the unity of the ummah” rather than resolving them.",
+   "quote": {
+    "text": "In the end, Abu Bakr was chosen to be the first successor to Muhammad, the caliph or religious and political leader of the Muslim community. This was accomplished through popular acclamation by tribal leaders, who ultimately won out over those who favored the lineage of Ali.",
+    "locator": "p. 465"
+   },
+   "themes": [],
+   "emphasis": 4,
+   "framing_notes": "The book frames the succession as an institutional puzzle rather than a founding triumph or an injustice: with no hereditary claim in Arab custom, “popular acclamation” settles the question, and dissent (Ali's, and some of Muhammad's wives') is noted but undramatized. It does not name the meeting “Saqifa” or describe the Ansar-Muhajirun negotiation. Divergence-watch: Egypt's textbook (eg-saqifa-abu-bakr) calls the same meeting ‘a nation's fate decided in a few hours’ and reads it as a founding constituent assembly; Iran's (ir-saqifa-abubakr) opens instead on Ali washing the Prophet's body while the caliphate is settled without him, and closes by asking students whether the criteria used were adequate at all. The US telling takes neither the founding-consensus view nor the unresolved-question view, presenting the outcome as a workable compromise with acknowledged but unweighed costs.",
+   "source": {
+    "title": "World History Volume 1 (OpenStax) (pp. 465-486)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2023,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-1",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "saqifa-succession"
+   }
+  },
+  {
+   "id": "us-wh1-11-arab-conquests-persia-byzantine",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "Conquering Persia and the Byzantine Empire"
+   },
+   "date": {
+    "start": 634,
+    "end": 651,
+    "precision": "era",
+    "display": "634–651 CE"
+   },
+   "location": [
+    "Syria",
+    "Iraq",
+    "Persia",
+    "Egypt",
+    "Byzantine Empire"
+   ],
+   "actors": [
+    "Arab-Muslim armies",
+    "Rashidun caliphs",
+    "Heraclius",
+    "Yazdegerd III",
+    "Boran"
+   ],
+   "summary_as_taught": "Starting in 634, Arab-Muslim armies under the Rashidun caliphs broke both great powers of late antiquity: victory at Yarmuk (636) drove the Byzantines from Greater Syria, and victory at Qadisiyya ended sustained Persian resistance, though the vast, fractured Sasanian realm took years longer to fully subdue—its puppet child-king Yazdegerd III fled for his life until his own people killed him in 651, and the collapse briefly put a woman, Boran, on the Sasanian throne. The book pushes back on its own label for the era: ‘Arab-Muslim conquests’ is ‘somewhat misleading,’ since apart from major battles like Yarmuk and Qadisiyya, most territory changed hands through negotiated peace agreements rather than war. By the 650s the caliphate stretching from Spain to the Indus was, the book states, ‘the largest empire the world had yet seen.’",
+   "quote": {
+    "text": "Calling these events the “Arab-Muslim conquests” is somewhat misleading, however. While the first years of expansion did see several major battles, including Yarmuk and Qadisiyya, most of the territory came under Islamic control through peace agreements.",
+    "locator": "p. 468"
+   },
+   "themes": [],
+   "emphasis": 5,
+   "framing_notes": "The book leads with battles and territorial scale, then pivots to correct itself—insisting most territory actually changed hands by treaty, not war. Divergence-watch: Iran's own textbook narrates this same conquest of Iran (ir-conquest-peace-treaties, sharing the rise-of-islam key) with the opposite emphasis from the start—'the chapter's own centerpiece is not the fighting but the peace treaties that followed it,' dwelling on treaty terms protecting Sasanian farmers' land and daily life (theme: common-life) while the fall of the Sasanian throne itself is 'narrated briskly and without lament.' The US book reaches the same treaty-not-war point only as a correction to its own opening frame.",
+   "source": {
+    "title": "World History Volume 1 (OpenStax) (pp. 465-486)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2023,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-1",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "rise-of-islam"
+   }
+  },
+  {
+   "id": "us-wh1-11-pact-of-umar",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "Governing the Conquered: People of the Book and the Pact of Umar"
+   },
+   "date": {
+    "start": 634,
+    "end": 659,
+    "precision": "era",
+    "display": "634–659 CE (Sophronius & Ishoyahb's letters); Pact of Umar traditionally attrib. Caliph Umar, r. 634–644, document possibly later"
+   },
+   "location": [
+    "Jerusalem",
+    "Merv",
+    "Islamic caliphate"
+   ],
+   "actors": [
+    "Sophronius of Jerusalem",
+    "Ishoyahb III of Adiabene",
+    "Umar ibn al-Khattab",
+    "Christian communities (ahl al-kitab)"
+   ],
+   "summary_as_taught": "Non-Muslim subjects—called ahl al-kitab, People of the Book—could keep their faith and property under Arab-Muslim rule by paying tax, a status the book calls ‘an improvement’ on how Byzantine and Persian rule had treated religious minorities. Two Christian patriarchs give the book its most personal evidence of how conquest actually felt: Jerusalem's Sophronius mourns it as God's punishment for Christian sin, while the Nestorian Ishoyahb III praises the Arabs for defending Christianity and scolds the people of Merv for abandoning their faith rather than give up ‘half of their possessions.’ This arrangement was eventually written down in the Pact of Umar, a document—traditionally credited to Caliph Umar but perhaps centuries later—that itemizes exactly what Christian communities could and could not do, down to dress, burial, and displaying crosses.",
+   "quote": {
+    "text": "We shall not build, in our cities or in their neighborhood, new monasteries, Churches, convents, or monks' cells, nor shall we repair, by day or by night, such of them as fall in ruins or are situated in the quarters of the Muslims.",
+    "locator": "p. 480"
+   },
+   "themes": [
+    "tolerance"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The book pairs an analytical claim (jizya-for-protection was often an ‘improvement’ on prior treatment of religious minorities) with two contradictory eyewitness voices it declines to referee—Sophronius's grief and Ishoyahb's praise are printed back to back as a 'Dueling Voices' exercise, with the book asking students why the two accounts differ rather than telling them. The Pact of Umar itself is presented as a legal-institutional document, its author and date both flagged as uncertain, its terms reproduced in full rather than summarized.",
+   "source": {
+    "title": "World History Volume 1 (OpenStax) (pp. 465-486)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2023,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-1",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "pact-of-umar"
+   }
+  },
+  {
+   "id": "us-wh1-11-first-fitna-umayyads",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "The First Islamic Civil War and the Rise of the Umayyads"
+   },
+   "date": {
+    "start": 656,
+    "end": 661,
+    "precision": "era",
+    "display": "656–661 CE"
+   },
+   "location": [
+    "Medina",
+    "Iraq",
+    "Syria",
+    "Islamic caliphate"
+   ],
+   "actors": [
+    "Ali ibn Abi Talib",
+    "Uthman",
+    "Mu'awiya ibn Abi Sufyan",
+    "Aisha"
+   ],
+   "summary_as_taught": "In 656, the murder of the third caliph Uthman—and his successor Ali's inability to bring the killers to justice—triggered what the book calls the first Islamic civil war: Uthman's own clan, the Umayya, rose against Ali, and Aisha, Muhammad's widow, took a leading role opposing Ali at the Battle of the Camel. Ali's 661 murder ‘deepened the divide between his supporters and other Muslims,’ and Mu'awiya, leading the Umayya, founded Islam's first hereditary dynasty, moving the capital from Medina to Damascus. The book calls Mu'awiya ‘a particularly shrewd politician’ whose nepotism left a mixed legacy, and notes a second civil war followed in the 680s-690s before further conquest slowed and stopped.",
+   "quote": {
+    "text": "The rule of the “rightly guided,” despite their name, did not escape challenge and controversy. The reign of the fourth caliph, Ali ibn Abi Talib, resulted in the first Islamic civil war, which proved devastating for the long-term unity of the new religion.",
+    "locator": "p. 470"
+   },
+   "themes": [
+    "inner-war"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The book keeps a studied neutrality: Uthman's killers go unnamed, Ali is not centered as a wronged or righteous figure, and Mu'awiya's dynasty-founding is narrated as savvy institution-building rather than usurpation. Divergence-watch: Iran's textbook narrates the same years as three wars ‘imposed’ on a just imam by oath-breakers (ir-ali-caliphate-battles, themes inner-war/justice-cry/martyrdom), ending in Ali's martyrdom, and casts Mu'awiya's rise as bought loyalty and fraud (ir-umayyad-establishment-peace-treaty)—the same civil war read as a tragedy of betrayed justice rather than a contested succession settled by force.",
+   "source": {
+    "title": "World History Volume 1 (OpenStax) (pp. 465-486)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2023,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-1",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "first-fitna-656"
+   }
+  },
+  {
+   "id": "us-wh1-11-sunni-shia-karbala",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "Sect Formation: the Sunni-Shia Divide and Karbala"
+   },
+   "date": {
+    "start": 680,
+    "end": 750,
+    "precision": "era",
+    "display": "680–750 CE"
+   },
+   "location": [
+    "Karbala",
+    "Islamic caliphate"
+   ],
+   "actors": [
+    "Husayn ibn Ali",
+    "Ali ibn Abi Talib",
+    "Fatima",
+    "Abu Bakr",
+    "the ulama"
+   ],
+   "summary_as_taught": "It was under Abbasid rule, the book explains, that clearer sects crystallized within Islam: the Sunni, who take their name from the sunna and accepted Abu Bakr as the community's first leader, and the Shia—‘the followers of Ali’—who believed Muhammad's own family should have led. Tensions escalated through the first civil war and, as the second began, ‘the massacre of a large portion of Muhammad's family, including his grandson Husayn ibn Ali, at Karbala,’ an event whose commemoration ‘remains a major feature’ of Shia Islam. The Shia came to see the Prophet's family, through his daughter Fatima and her children, as carriers of divine authority (the imam), while on the Sunni side a scholarly class, the ulama, gradually took over from the caliph the power to interpret Islamic law. The book adds that the divide was ‘not complete’ in this period: the early Shia initially supported the Abbasids' own claim to rule, since the dynasty required its caliph be of the Prophet's family.",
+   "quote": {
+    "text": "Tensions between the two groups continued to escalate through the first Islamic civil war, fought between the caliph Ali and the Umayyad ruler Mu‘awiya, and escalated with the massacre of a large portion of Muhammad’s family, including his grandson Husayn ibn Ali, at Karbala as the second Islamic civil war was beginning.",
+    "locator": "p. 478"
+   },
+   "themes": [
+    "martyrdom"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The book narrates Karbala in a single subordinate clause within a broader sentence about escalating tension, then moves quickly to its consequence (Shia veneration of the Prophet's family) rather than dwelling on the massacre itself. It also stresses, unusually, that the Sunni-Shia split was 'not complete' in the medieval period and that early Shia and Abbasids were briefly allied. No global_key exists yet for Karbala; Iran's own textbook (ir-imam-hussein-karbala-uprising, themes martyrdom/justice-cry/sacrifice/heroism) gives the same massacre a full, dedicated, reverent event of its own—a stark contrast in weight to this one clause here.",
+   "source": {
+    "title": "World History Volume 1 (OpenStax) (pp. 465-486)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2023,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-1",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "karbala-680"
+   }
+  },
+  {
+   "id": "us-wh1-11-abbasid-revolution-baghdad",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "The Abbasid Revolution and the Founding of Baghdad"
+   },
+   "date": {
+    "start": 750,
+    "precision": "year",
+    "display": "750 CE"
+   },
+   "location": [
+    "Khurasan",
+    "Baghdad",
+    "Iraq"
+   ],
+   "actors": [
+    "Abbasid family",
+    "Khurasan revolutionaries",
+    "Umayyad dynasty"
+   ],
+   "summary_as_taught": "Khurasan's mixed-ethnicity Muslims, marginalized under the late Umayyads, became ‘a hotbed of revolutionary activity’ backing the claim of Muhammad's family to the caliphate; in 749 the Abbasids, descended from the Prophet's uncle, rose against the Umayyads and overthrew Islam's first dynasty within a year. The Abbasids then reoriented the Islamic world away from Arabia, founding Baghdad—a planned city on the Tigris built to capitalize on a century and a half of accumulated wealth—as their capital, and Persian language and culture came to shape the court as trade shifted east along the Silk Roads. Under Abbasid patronage the Greco-Arabic Translation Movement, aided by Chinese papermaking, preserved and expanded Greek and Persian learning in Arabic, and Baghdad became known, the book says, as the ‘house of wisdom.’",
+   "quote": {
+    "text": "In 749, after several years of growing dissatisfaction, they rose in rebellion against the Umayyads, overthrowing Islam’s first dynasty within a year and establishing themselves as the new rulers of the Middle East.",
+    "locator": "p. 475"
+   },
+   "themes": [
+    "state-building",
+    "golden-age"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The book frames the Abbasid transition purely as administrative and cultural achievement—Baghdad's founding, Persian influence at court, the translation movement, the 'house of wisdom'—without naming the revolution's own general or dwelling on its aftermath of purges. Divergence-watch: Iran's textbook (ir-abbasid-revolution, no global_key registered either) narrates these same years through Khurasan's own agency, crediting the general Abu Muslim Khorasani by name and admiring the daʿwa's secrecy as craft ('the Abbasid missionaries' propaganda was very cunning and calculated'), then treats Caliph al-Mansur's execution of Abu Muslim and of the Iranian translator Ibn al-Muqaffa as the ruthless, unremarked price of power (theme: power-hunger). The US book carries the ledger of achievement and omits the ledger of blood.",
+   "source": {
+    "title": "World History Volume 1 (OpenStax) (pp. 465-486)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2023,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-1",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "abbasid-revolution"
+   }
+  }
+ ]
 }

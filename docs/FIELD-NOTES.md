@@ -91,6 +91,29 @@
   simply absent); the section-heading completeness check is the countermeasure and is
   now permanent audit-brief boilerplate.
 
+- **2026-07-15 · minimax-m3 onboarded — and its reasoning budget is language-dependent.**
+  Held-out lehs102: round-0 zero-problem pass against a stricter gate than the old
+  baselines faced (first provider ever to one-shot it). French units: reasoning
+  inflated ~30%, hitting the 32k output cap exactly (completion_tokens=32000,
+  truncated mid-`<think>`) with 5–20 min rounds. Fix: 40k budget, fleet rebalanced
+  22 deepseek / 11 minimax, cross-provider fallback (each provider rescued one unit
+  the other failed). Quirks codified in extract_llm.py: `<think>` embedded in message
+  content (stripped pre-parse), temperature pinned 1. Jurisdiction: CN (Shanghai) —
+  adds nothing to the §2 diversity rule. Full comparison: docs/llm-extraction.md
+  2026-07-15 addendum.
+- **2026-07-15 · the jurisdiction rule's cleanest result yet — and its softer sibling.**
+  France Terminale: BOTH CN-jurisdiction drafters chose ZERO China events in
+  back-to-back units (deepseek on ht-04, minimax on ht-05 — the latter with a
+  dedicated «Le rôle de la Chine» subsection); Tier-3 confirmed the passages genuinely
+  taught and restored 9 events from chapter text. On ht-07/ht-09 the pattern is
+  de-emphasis, not omission: Tiananmen folded quoteless into a composite, Belt-and-Road
+  compressed to one clause under its own chapter heading. Matches the omission-class
+  map from 2026-07-15 (contested modern-political China content drops). Honesty note:
+  the haiku shadows were China-focused BY DESIGN, so the evidence is
+  chapter-vs-primary adjudication, not shadow symmetry. Same lane, same day: both
+  providers loop for whole retry budgets on long humane quotes they can't bear to trim
+  (h1-06, h1-07 — the first both-provider FAIL; the Iran quote-repair path landed it).
+
 ## The validator (Tier 2)
 
 - **Empirical thresholds beat designed ones.** Shingle-coverage 0.75 was *measured*, not
@@ -191,6 +214,30 @@
   (two "national-history" slips in world-history units) and `precision` (07-13 finding)
   — a schema-enum pass belongs in the validator before the next lane.
 
+- **2026-07-15 · the verbatim gate's gray zone is now a family portrait — a WARN tier is the fix.**
+  New members caught by FR auditors, all passing the shingle gate: word-INSERTION
+  ("liberté de" added mid-quote), semicolon→period conversion, silent mid-quote splice
+  with no omission marker, footnote-reference digits breaking/passing matches by
+  position, and the grafted-quote class — Gandhi's 1922 testimony verbatim-in-UNIT
+  attached to a Russian-civil-war event (the gate checks the whole unit, not the
+  locator's section). Proposed fix, queued: exact-substring pass = OK; shingle-only
+  pass = WARN recorded for Tier-3; locality check of quote position against the
+  locator's section markers. Same tier should flag a file whose drafter deleted EVERY
+  quote to dodge one failure — legal per schema today, observed on fr-h1-05.
+- **2026-07-15 · the gate's abbreviation whitelist met the textbook's own apparatus.**
+  "(doc. 3)" inline citations counted as sentence terminators → false 3-sentence
+  rejections that fueled Tier-1 cap-fighting retry loops. Fixed in
+  check_quote_compliance ABBREVS (digit-lookahead), regression-checked corpus-wide.
+  The caps themselves proved their worth the same day: aligning Tier-2 with T0
+  (350 chars / 2 sentences) moved the failure from silent audit labor to visible
+  draft-time retries — FR is the first lane to land with ZERO T0 quote flags.
+- **2026-07-15 · fabrication via the chapter's own wrong answers.** Drafters harvested
+  real-world-true facts from MCQ DISTRACTORS ("which of these is NOT...") into
+  actors/location — Voltaire placed at Cirey, La Rochelle as a slave port, all real,
+  all explicitly false-in-chapter. Invisible to the quote gate by construction
+  (non-quote fields). Tier-3-only catch; audit rule now: verify actors/location
+  against the chapter's narrative, not against the world.
+
 ## Ops & harness
 
 - **Downloads lie.** EBA (Turkey) and elearn.moe.gov.et (Ethiopia) silently truncate
@@ -267,6 +314,18 @@
   passes must treat the corpus as a moving target.** Rule: registries record which lanes they cover
   (vocab_version/meta), and a lane landing later gets its own backfill pass rather than invalidating
   the layer. US mining backfill is the pending item in docs/MINING.md.
+
+- **2026-07-15 · brief-drift: agents invent their own filenames.** Two independent
+  haiku agents saved shadow drafts under SHORT slugs (fr-ht-04.haiku.json) where the
+  brief said <unit-slug>, and minted junk id prefixes (cn-*); the probe draft made the
+  same short-slug choice — which silently defeated the driver's SKIP check (one unit
+  re-drafted; resumability keys on the exact filename). Rule: briefs pin EXACT output
+  filenames and id prefixes; drivers derive skip-keys from the same pinned string.
+  Same lane's ops wins: the Tier-1 fleet master was killed mid-run by the harness and
+  relaunched with zero loss (SKIP-resumable driver, third confirmation), and Stage-0's
+  Python urllib died 187× with IncompleteRead where `curl --compressed` sailed through
+  identical requests — the fetcher's curl backend + resume loop recovered 268/268
+  pages (scripts/fr_fetch_pages.py).
 
 ## Data & meaning
 
@@ -443,3 +502,25 @@
   only. Same sweep let tiananmen-1989 enter as a key whose registry note records a
   present-day omission as part of the thread (IN/US/MX teach it; CN's current books
   do not — the readme's whitewashing principle, now legible in the registry itself).
+
+- **2026-07-15 · the paywall follows recency, not the programme.** Lelivrescolaire
+  serves the entire lycée history programme free; every locked dossier is current
+  affairs — Ukraine (×2), Covid, 9/11-at-20, dénazification, «Le soulèvement des
+  femmes en Iran». The recent past is the monetized product; the deep past is a
+  loss-leader. Bonus rights find: the CGU names «licence Creative Commons BY-SA-NC»
+  while linking creativecommons.org/licenses/by-nc/4.0/ — an on-site
+  self-contradiction, recorded verbatim in the FR manifest (our posture rides
+  art. L122-5 3°a courtes citations either way). And the quietest omission of the
+  lane: the Ve-République chapter reduces the 13 November 2015 Paris attacks to a
+  bare chronology label, zero narrative — omission-as-data extends to a curriculum's
+  own most recent wound.
+- **2026-07-15 · broad process keys were hiding seven-lane threads.** berlin-wall sat
+  inside cold-war in six lanes; cuban-missile-crisis in five; vietnam-war in four —
+  complete-but-invisible because a PROCESS key held the specific moments. Refines the
+  2026-07-14 sweep rule: the §4 alignment sweep must also look INSIDE broad keys
+  (cold-war, wwii, wwi) for specific-moment clusters that deserve their own key
+  (fixed by making the moment primary and the process an `also`). The inverse debt
+  appeared the same day: alignment-key CROWDING — five FR events carried
+  french-revolution as primary across three agents' independent work; thinned to two
+  primaries (the full telling + the historiography case-study) with the rest demoted
+  to `also`. Both are now consolidation checks.

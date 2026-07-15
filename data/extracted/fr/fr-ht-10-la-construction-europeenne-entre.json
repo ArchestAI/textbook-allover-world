@@ -1,0 +1,264 @@
+{
+ "_note": "LLM-DRAFT extraction by deepseek/deepseek-v4-flash; mechanically validated (quotes verbatim, vocab, schema). Tier-3 audited by Claude (A10, 2026-07-15): source.kind corrected to commercial-textbook (driver default 'official-textbook' was wrong for this lane) on all 5 events; source.publisher was already correctly 'Lelivrescolaire.fr'. Locator page-number fix on 2 events: the drafter had extrapolated finer page numbers than the section header actually states for multi-page 'Cours' sections — fr-eastern-enlargement-2004's locator corrected p.337→p.336 and fr-brexit's p.345→p.344, both now matching exactly what their shared section headers state ('Cours — Une Union européenne transformée (manuel p. 336)' and 'Cours — Forces et faiblesses de l’Union européenne (manuel p. 344)'); no other events in this file had the issue. Theme trims (three mistags dropped, none replaced): fr-euro-introduction and fr-brexit both carried 'defeat-reckoning' — that theme is for military/political defeat and national humiliation (post-1945 Japan, France 1940, Ottoman partition), not economic-policy criticism or a member state's own democratic exit; dropped from both. fr-euro-introduction's 'reform' also dropped (the event centers a currency-adoption chronology and a completeness critique, not a self-remaking narrative). fr-eastern-enlargement-2004's 'liberation' dropped (the chapter frames 2004 accession as unification/opportunity, not a throwing-off-a-ruler story — the 1989-91 liberation from Soviet influence is a different, earlier event this chapter doesn't itself narrate). fr-brexit now carries empty themes with 'sovereignty-reclaimed' recorded in themes_proposed (a genuine one-lane candidate). fr-eastern-enlargement-2004: removed unsupported specific member-state names (Poland/Czech Republic/Hungary) from location — the chapter's own text says only 'dix pays d'Europe de l'Est' — and reworded the summary to drop an added '(Copenhagen criteria)' label the chapter itself never uses, keeping only the criteria it actually states. fr-brexit: date.display corrected 'January 31, 2020' → 'February 1, 2020' to match the chapter's own stated date ('le 1er février 2020') and resolve an internal inconsistency with the event's own summary_as_taught (which already said 'February 1'); this is a genuine, harmless cross-lane divergence, recorded in framing_notes. Added divergence-watch lines to fr-maastricht-treaty (vs. Mexico's and the US's warmer-key EU-formation tellings) and fr-brexit (vs. the US's date). No global_key set on any event — 'european-union' (or similar) is not yet a registered key despite four lanes (FR, GR, MX, US) teaching adjacent facets of the same institution's founding; candidates and partner ids recorded in the audit report, not the file, per instructions. All 5 events set status: verified.",
+ "extractor": {
+  "provider": "deepseek",
+  "model": "deepseek-v4-flash",
+  "attempts": [
+   {
+    "round": 0,
+    "usage": {
+     "prompt_tokens": 12648,
+     "completion_tokens": 4068,
+     "total_tokens": 16716,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 1004
+     },
+     "prompt_cache_hit_tokens": 384,
+     "prompt_cache_miss_tokens": 12264
+    },
+    "secs": 32.5,
+    "problems": []
+   }
+  ]
+ },
+ "events": [
+  {
+   "id": "fr-maastricht-treaty",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "The Maastricht Treaty: From CEE to European Union (1993)",
+    "local": "Le traité de Maastricht : de la CEE à l'Union européenne"
+   },
+   "date": {
+    "start": 1993,
+    "precision": "year",
+    "display": "November 1993 (entry into force of the Maastricht Treaty, signed 1992)"
+   },
+   "location": [
+    "Maastricht, Netherlands",
+    "European Union institutions"
+   ],
+   "actors": [
+    "François Mitterrand",
+    "Helmut Kohl",
+    "Jacques Delors",
+    "Member States of the European Communities"
+   ],
+   "summary_as_taught": "The textbook presents the Maastricht Treaty as the founding moment of the European Union, transforming the CEE into a political union with new competences in foreign policy, justice, and home affairs. It highlights the creation of European citizenship, the reinforcement of the European Parliament, and the introduction of a 'Europe of citizens'. The treaty also sparked debates between federalists and sovereignists, with narrow approval in referendums and opt-outs by some states like the UK.",
+   "quote": {
+    "text": "En novembre 1993, les communautés européennes (CEE, Euratom, etc.) fusionnent en une « Union européenne », par l'entrée en vigueur du traité de Maastricht (signé en 1992).",
+    "translation_en": "In November 1993, the European communities (EEC, Euratom, etc.) merge into a 'European Union', by the entry into force of the Maastricht Treaty (signed in 1992).",
+    "locator": "Cours — Une Union européenne transformée — https://www.lelivrescolaire.fr/page/13120462 (manuel p. 336)"
+   },
+   "themes": [
+    "unification",
+    "state-building"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The treaty is presented as the most advanced regional integration in the world, emphasizing both its achievements and the controversies it generated: federalism vs. sovereignty, opt-outs, and referendums. The role of French and German leaders is stressed, as well as the institutional innovations. Divergence-watch: Mexico's and the US's own EU-formation events anchor on this same Maastricht moment but in a warmer key — Mexico calls the Union one that 'freed its citizens from restrictions' with no mention of the federalist/sovereignist rift this chapter leads with; the US telling folds the same moment into a longer 1951-2020 arc built around de Gaulle's own 1963 veto speech against British EEC entry.",
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 10 — La construction européenne entre élargissement, approfondissement et remises en question (pp. 336-337)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "european-union"
+   }
+  },
+  {
+   "id": "fr-channel-tunnel",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "The Channel Tunnel: A Franco-British Project for European Integration",
+    "local": "Le tunnel sous la Manche"
+   },
+   "date": {
+    "start": 1986,
+    "end": 1994,
+    "precision": "year",
+    "display": "1986 (agreement) – 1994 (inauguration)"
+   },
+   "location": [
+    "Coquelles, France",
+    "Folkestone, UK",
+    "English Channel"
+   ],
+   "actors": [
+    "François Mitterrand",
+    "Queen Elizabeth II",
+    "Jacques Delors",
+    "British and French governments"
+   ],
+   "summary_as_taught": "The textbook presents the Channel Tunnel as a concrete symbol of European integration, linking the UK to the continent. It emphasizes the long history of the project, the difficult political negotiations, and the EU's financial support. The tunnel is described as a crucial transport link that boosted trade, tourism, and cultural ties between the UK and Europe, carrying millions of passengers and goods annually.",
+   "quote": {
+    "text": "Le tunnel sous la Manche a permis le développement de nouveaux marchés et modèles commerciaux désormais indispensables à notre vie quotidienne.",
+    "translation_en": "The Channel Tunnel has enabled the development of new markets and business models that are now essential to our daily lives.",
+    "locator": "Point de passage — Le tunnel sous la Manche — https://www.lelivrescolaire.fr/page/14032132 (Doc. 3, rapport de Peter Arnold, 2018; manuel p. 340)"
+   },
+   "themes": [
+    "builders",
+    "unification"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The tunnel is presented as a successful example of European cooperation, highlighting its economic and cultural benefits. The role of EU support is noted, and the event is framed as a contribution to integration rather than a mere infrastructure project.",
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 10 — La construction européenne entre élargissement, approfondissement et remises en question (pp. 340-341)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-euro-introduction",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "The Euro: Adoption, Circulation, and Debates (1999-2002)",
+    "local": "L'euro : genèse, mise en place et débats"
+   },
+   "date": {
+    "start": 1999,
+    "end": 2002,
+    "precision": "year",
+    "display": "January 1999 (virtual adoption) – January 1, 2002 (physical circulation)"
+   },
+   "location": [
+    "European Union (Eurozone)"
+   ],
+   "actors": [
+    "European Central Bank",
+    "Member States",
+    "Jean Quatremer (journalist)",
+    "Marine Le Pen"
+   ],
+   "summary_as_taught": "The textbook presents the euro as a major step in European integration, planned by the Maastricht Treaty, adopted in 1999, and put into circulation in 2002. It facilitated trade and symbolized unity, but the 2009 economic crisis exposed weaknesses: divergent economies, lack of fiscal union, and sovereign debt crises. The chapter includes debates about the euro's incompleteness, German dominance, and calls for withdrawal by nationalist politicians like Marine Le Pen, while Estonia's adoption in 2011 is shown as a sign of confidence.",
+   "quote": {
+    "text": "Les pères fondateurs savaient qu'ils faisaient œuvre incomplète en créant une monnaie sans État.",
+    "translation_en": "The founding fathers knew they were doing incomplete work by creating a currency without a state.",
+    "locator": "Point de passage — L’euro : genèse, mise en place et débats — https://www.lelivrescolaire.fr/page/14032310 (Doc. 3, Jean Quatremer, 2019; manuel p. 342)"
+   },
+   "themes": [
+    "unification"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The euro is presented as both a success and an unfinished project. The textbook highlights the economic benefits but also the political tensions, especially the German role and the austerity policies during the crisis. The inclusion of Marine Le Pen's quote shows the rise of euroscepticism.",
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 10 — La construction européenne entre élargissement, approfondissement et remises en question (pp. 342-343)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "themes_proposed": [],
+   "alignment": {
+    "global_key": "european-union"
+   }
+  },
+  {
+   "id": "fr-eastern-enlargement-2004",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "The Great Eastern Enlargement of 2004",
+    "local": "Le grand élargissement de 2004"
+   },
+   "date": {
+    "start": 2004,
+    "precision": "year",
+    "display": "May 1, 2004 (accession of 10 countries)"
+   },
+   "location": [
+    "European Union (10 new member states, mostly Central and Eastern Europe)"
+   ],
+   "actors": [
+    "Candidate countries from Central and Eastern Europe",
+    "European Union member states"
+   ],
+   "summary_as_taught": "The textbook presents the 2004 enlargement as a historic opportunity to unify Europe after the Cold War, expanding the EU to ten new member states, mostly from Eastern Europe. It highlights the 1993 accession criteria — the acquis communautaire, democracy, and a market economy — and financial transition measures for new entrants. The enlargement continued with Bulgaria and Romania in 2007 and Croatia in 2013, reaching 28 members. However, it also led to debates about dilution of the EU and the limits of further enlargement.",
+   "quote": {
+    "text": "C'est une opportunité historique pour unifier le continent européen dans un même ensemble démocratique et agrandir le marché intérieur.",
+    "translation_en": "It is a historic opportunity to unify the European continent in a single democratic entity and expand the internal market.",
+    "locator": "Cours — Une Union européenne transformée — https://www.lelivrescolaire.fr/page/13120462 (manuel p. 336)"
+   },
+   "themes": [
+    "unification"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The enlargement is framed positively as a reunification of Europe, but the textbook also notes the challenges: economic disparities, the need for institutional reforms (Treaty of Nice), and criticisms from those who saw it as a 'free trade zone' too large.",
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 10 — La construction européenne entre élargissement, approfondissement et remises en question (pp. 337-338)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "european-union"
+   }
+  },
+  {
+   "id": "fr-brexit",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "Brexit: The UK's Withdrawal from the European Union (2016-2020)",
+    "local": "Le Brexit"
+   },
+   "date": {
+    "start": 2016,
+    "end": 2020,
+    "precision": "year",
+    "display": "June 23, 2016 (referendum) – February 1, 2020 (formal exit, as the chapter dates it)"
+   },
+   "location": [
+    "United Kingdom",
+    "European Union"
+   ],
+   "actors": [
+    "British voters",
+    "UK government",
+    "European Union institutions"
+   ],
+   "summary_as_taught": "The textbook presents Brexit as a historic decision where British citizens voted to leave the EU, leading to long and complex negotiations and the UK's departure on February 1, 2020. It is described as an unprecedented situation that tested the EU's unity. The chapter notes that some feared Brexit would weaken the EU, while others saw it as a challenge to overcome. The event is set in the context of rising nationalism and euroscepticism.",
+   "quote": {
+    "text": "En 2016, les Britanniques décident par référendum dʼengager le processus de retrait de lʼUE : cʼest le Brexit.",
+    "translation_en": "In 2016, the British decide by referendum to begin the process of withdrawing from the EU: this is Brexit.",
+    "locator": "Cours — Forces et faiblesses de l’Union européenne — https://www.lelivrescolaire.fr/page/14032218 (manuel p. 344)"
+   },
+   "themes": [],
+   "emphasis": 4,
+   "framing_notes": "Brexit is presented as a major crisis and a symptom of deeper divisions within the EU. The textbook emphasizes the EU's solidarity during negotiations and the uncertainty it created. The event is used to illustrate the challenges of European integration. Divergence-watch: this chapter dates the UK's exit '1er février 2020' (Central European reckoning of the 31 January 2020, 23:00 GMT deadline), while the US OpenStax telling of the same withdrawal states 'January 31, 2020' — the same instant, two calendar dates, unremarked by either book. No existing theme captures Brexit's own spirit — a member state reclaiming sovereignty by leaving, distinct from 'liberation' (foreign rule) or a military 'defeat' — so it is recorded in themes_proposed instead of forced onto an existing key.",
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 10 — La construction européenne entre élargissement, approfondissement et remises en question (p. 345)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "themes_proposed": [
+    "sovereignty-reclaimed"
+   ],
+   "alignment": {
+    "global_key": "european-union"
+   }
+  }
+ ]
+}

@@ -44,7 +44,10 @@
     "url": "https://openstax.org/details/books/us-history",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "alignment": {
+    "global_key": "september-11-2001"
+   }
   },
   {
    "id": "us-war-in-afghanistan",
@@ -87,7 +90,12 @@
     "url": "https://openstax.org/details/books/us-history",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "alignment": {
+    "also": [
+     "september-11-2001"
+    ]
+   }
   },
   {
    "id": "us-invasion-of-iraq",
@@ -180,7 +188,12 @@
     "url": "https://openstax.org/details/books/us-history",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "alignment": {
+    "also": [
+     "september-11-2001"
+    ]
+   }
   },
   {
    "id": "us-hurricane-katrina",

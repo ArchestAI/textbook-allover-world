@@ -1,0 +1,352 @@
+{
+ "_note": "LLM-DRAFT extraction by deepseek/deepseek-v4-flash; mechanically validated (quotes verbatim, vocab, schema). Tier-3 audited (A2, 2026-07-15): subject flipped national-history→world-history on all 6 events (this is European Renaissance/Reformation history, not France's own story); source.kind fixed to commercial-textbook; trimmed knowledge-quest (gutenberg) and tolerance (council-trent) as mistagged; added alignment.global_key printing-revolution (gutenberg), protestant-reformation (luther), renaissance (renaissance-art, with a divergence-watch note on the shared Greek-refugee-scholars parentage claim). Council of Trent quote reconfirmed verbatim after 3 drafter retry rounds.",
+ "extractor": {
+  "provider": "deepseek",
+  "model": "deepseek-v4-flash",
+  "attempts": [
+   {
+    "round": 0,
+    "usage": {
+     "prompt_tokens": 19138,
+     "completion_tokens": 5244,
+     "total_tokens": 24382,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 1930
+     },
+     "prompt_cache_hit_tokens": 384,
+     "prompt_cache_miss_tokens": 18754
+    },
+    "secs": 42.9,
+    "problems": [
+     "fr-luther-95-theses: quote too long (395 chars, max 350) — trim it",
+     "fr-concile-trente: quote.text is NOT verbatim in the source — copy it exactly or drop the quote"
+    ]
+   },
+   {
+    "round": 1,
+    "usage": {
+     "prompt_tokens": 19200,
+     "completion_tokens": 8607,
+     "total_tokens": 27807,
+     "prompt_tokens_details": {
+      "cached_tokens": 19072
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 5739
+     },
+     "prompt_cache_hit_tokens": 19072,
+     "prompt_cache_miss_tokens": 128
+    },
+    "secs": 66.6,
+    "problems": [
+     "fr-concile-trente: quote.text is NOT verbatim in the source — copy it exactly or drop the quote"
+    ]
+   },
+   {
+    "round": 2,
+    "usage": {
+     "prompt_tokens": 19176,
+     "completion_tokens": 7060,
+     "total_tokens": 26236,
+     "prompt_tokens_details": {
+      "cached_tokens": 19072
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 4202
+     },
+     "prompt_cache_hit_tokens": 19072,
+     "prompt_cache_miss_tokens": 104
+    },
+    "secs": 59.0,
+    "problems": [
+     "fr-council-trent: quote.text is NOT verbatim in the source — copy it exactly or drop the quote"
+    ]
+   },
+   {
+    "round": 3,
+    "usage": {
+     "prompt_tokens": 19175,
+     "completion_tokens": 8705,
+     "total_tokens": 27880,
+     "prompt_tokens_details": {
+      "cached_tokens": 19072
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 4939
+     },
+     "prompt_cache_hit_tokens": 19072,
+     "prompt_cache_miss_tokens": 103
+    },
+    "secs": 66.0,
+    "problems": []
+   }
+  ]
+ },
+ "events": [
+  {
+   "id": "fr-gutenberg-printing",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "Gutenberg invents the printing press with movable type",
+    "local": "Invention de l'imprimerie (Gutenberg)"
+   },
+   "date": {
+    "start": 1455,
+    "precision": "year",
+    "display": "vers 1455"
+   },
+   "location": [
+    "Mainz, Saint Empire romain germanique"
+   ],
+   "actors": [
+    "Johannes Gutenberg"
+   ],
+   "summary_as_taught": "Around 1455, the German goldsmith Johannes Gutenberg invented movable type and the printing press, allowing books to be reproduced in large numbers at lower cost. This technological breakthrough transformed the circulation of ideas and became a key driver of the Renaissance and Reformation. The textbook presents it as a major technical progress, though it notes that many innovations were refinements rather than wholly new inventions.",
+   "quote": {
+    "text": "L'invention de l'imprimerie permet de reproduire les livres en un très grand nombre d'exemplaires, ce qui diminue leur prix.",
+    "translation_en": "The invention of printing made it possible to reproduce books in very large numbers, which reduced their price.",
+    "locator": "Cours — La circulation des nouvelles idées — https://www.lelivrescolaire.fr/page/6401642 (manuel p. 132)"
+   },
+   "themes": [],
+   "emphasis": 4,
+   "framing_notes": "The printing press is presented as a technical progress that greatly facilitated the spread of ideas, but the textbook also relativizes its impact by noting that early printed books were mainly religious and that manuscripts continued. The invention is placed in the context of a broader 'period of cultural and artistic effervescence'.",
+   "alignment": {
+    "global_key": "printing-revolution"
+   },
+   "source": {
+    "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 4 — Renaissance, humanisme et réformes : les mutations de l’Europe (pp. 120-143)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "2de",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-sistine-chapel",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "Michelangelo paints the ceiling of the Sistine Chapel",
+    "local": "1508 - Michel-Ange peint la chapelle Sixtine"
+   },
+   "date": {
+    "start": 1508,
+    "end": 1512,
+    "precision": "year",
+    "display": "1508-1512"
+   },
+   "location": [
+    "Rome, Vatican"
+   ],
+   "actors": [
+    "Michel-Ange (Michelangelo Buonarroti)",
+    "Pape Jules II"
+   ],
+   "summary_as_taught": "In 1508, Pope Julius II commissioned the Florentine artist Michelangelo to paint the ceiling of the Sistine Chapel in Rome. Initially a sculptor, Michelangelo reluctantly took on the painting project and worked from 1508 to 1512, creating nine scenes from the Book of Genesis. The work became a masterpiece of Renaissance art, demonstrating new techniques such as foreshortening and a humanist vision of man's relationship with God. The textbook highlights the difficult conditions, including financial disputes and papal demands.",
+   "quote": {
+    "text": "Quand j'eus placé la statue sur la façade de San-Petronio et que je fus de retour à Rome, le pape Jules ne voulut encore pas que je fisse sa sépulture, et il m'employa à peindre la voûte de Sixte.",
+    "translation_en": "When I had placed the statue on the facade of San Petronio and returned to Rome, Pope Julius still did not want me to make his tomb, and he employed me to paint the vault of the Sistine Chapel.",
+    "locator": "Point de passage — 1508 - Michel-Ange peint la chapelle Sixtine — https://www.lelivrescolaire.fr/page/6400354 (Doc. 3, manuel p. 130)"
+   },
+   "themes": [
+    "art-soul",
+    "builders"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The event is presented as a showcase of Renaissance artistic achievement and the patronage system. The textbook focuses on the negotiation between artist and pope, Michelangelo's reluctance, and the scale of the work. The artistic result is celebrated, but the process is shown as fraught with difficulties.",
+   "source": {
+    "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 4 — Renaissance, humanisme et réformes : les mutations de l’Europe (pp. 120-143)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "2de",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-erasmus-humanist",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "Erasmus, prince of the humanists",
+    "local": "Érasme, prince des humanistes"
+   },
+   "date": {
+    "start": 1467,
+    "end": 1536,
+    "precision": "era",
+    "display": "1467-1536"
+   },
+   "location": [
+    "Rotterdam, Pays-Bas; voyages à travers l'Europe"
+   ],
+   "actors": [
+    "Érasme (Didier Erasmus de Rotterdam)"
+   ],
+   "summary_as_taught": "Erasmus of Rotterdam embodied the humanist ideal: a scholar dedicated to ancient languages, translating texts, and promoting education. He maintained a vast correspondence with intellectuals across Europe, forming the 'Republic of Letters'. He called for a return to the sources of Christianity and criticized clergy abuses, but opposed Luther's schism, advocating for peace and unity. The textbook presents him as a model humanist who valued tolerance, learning, and religious reform without division.",
+   "quote": {
+    "text": "Je voudrais que toutes les plus humbles des femmes lisent les Évangiles, lisent les épîtres de saint Paul.",
+    "translation_en": "I would like all the humblest women to read the Gospels, to read the epistles of Saint Paul.",
+    "locator": "Point de passage — Érasme, prince des humanistes — https://www.lelivrescolaire.fr/page/6403428 (Doc. 5, manuel p. 134)"
+   },
+   "themes": [
+    "tolerance",
+    "word-power"
+   ],
+   "emphasis": 5,
+   "framing_notes": "Erasmus is presented as the ideal humanist: peaceful, learned, and critical of the Church but opposed to violent rupture. The textbook emphasizes his desire to make the Bible accessible to all, including women and non-scholars. His pacifism and dedication to education are highlighted as core humanist values.",
+   "source": {
+    "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 4 — Renaissance, humanisme et réformes : les mutations de l’Europe (pp. 120-143)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "2de",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-luther-95-theses",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "Martin Luther posts his 95 Theses",
+    "local": "1517 - Luther ouvre le temps des réformes"
+   },
+   "date": {
+    "start": 1517,
+    "precision": "year",
+    "display": "31 octobre 1517"
+   },
+   "location": [
+    "Wittenberg, Saint Empire romain germanique"
+   ],
+   "actors": [
+    "Martin Luther",
+    "Albrecht, archevêque de Mayence"
+   ],
+   "summary_as_taught": "In 1517, the German monk Martin Luther wrote to Archbishop Albrecht of Mainz to denounce the sale of indulgences, possibly posting his 95 Theses on the door of the Wittenberg castle church. He criticized the Church's practice of selling indulgences to finance the construction of St. Peter's Basilica in Rome. Excommunicated in 1520 and outlawed by Charles V in 1522, Luther's ideas spread rapidly, leading to the Protestant Reformation. The textbook emphasizes his challenge to Church corruption and the printing press's role in disseminating his ideas.",
+   "quote": {
+    "text": "On porte par tout le pays, au nom de votre grâce et seigneurie, l'indulgence papale pour la construction de la cathédrale de Saint-Pierre de Rome.",
+    "translation_en": "Throughout the country, in the name of your grace and lordship, the papal indulgence is being carried for the construction of St. Peter's Cathedral in Rome.",
+    "locator": "Point de passage — 1517 - Luther ouvre le temps des réformes — https://www.lelivrescolaire.fr/page/6408798 (Doc. 1, manuel p. 138)"
+   },
+   "themes": [
+    "reform",
+    "justice-cry"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The event is presented as a turning point that shattered the unity of Western Christendom. The textbook highlights the financial corruption of the Church and Luther's desire for a return to scripture. It also notes the rapid radicalization of the movement and the role of the printing press in spreading the theses.",
+   "alignment": {
+    "global_key": "protestant-reformation"
+   },
+   "source": {
+    "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 4 — Renaissance, humanisme et réformes : les mutations de l’Europe (pp. 120-143)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "2de",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-council-trent",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "The Council of Trent and the Catholic Counter-Reformation",
+    "local": "Le concile de Trente"
+   },
+   "date": {
+    "start": 1545,
+    "end": 1563,
+    "precision": "year",
+    "display": "1545-1563"
+   },
+   "location": [
+    "Trente, Italie"
+   ],
+   "actors": [
+    "Pape Paul III",
+    "concile de Trente"
+   ],
+   "summary_as_taught": "In response to the Protestant Reformation, the Catholic Church convened the Council of Trent from 1545 to 1563. It reaffirmed key Catholic doctrines: the authority of the Vulgate Bible, the seven sacraments, and the hierarchical structure of the clergy. The Council also promoted education through catechism and new orders like the Jesuits to combat Protestantism. The textbook presents it as the Catholic Counter-Reformation that reaffirmed core beliefs while initiating internal reforms.",
+   "quote": {
+    "text": "On doit avoir et garder, surtout dans les églises, les images du Christ, de la Vierge Marie mère de Dieu et des autres saints, et leur rendre l'honneur et la vénération qui leur sont dus.",
+    "translation_en": "One must have and keep, especially in churches, images of Christ, of the Virgin Mary Mother of God, and of other saints, and give them the honor and veneration that is due to them.",
+    "locator": "Cours — Réformes et Contre-Réforme — https://www.lelivrescolaire.fr/page/6404428 (Doc. 2, manuel p. 136)"
+   },
+   "themes": [
+    "reform"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The textbook presents the Council of Trent as a defensive response to Protestantism, reaffirming Catholic identity and practices. It emphasizes the reaffirmation of tradition and the role of art (baroque) in promoting Catholicism. Trimmed 'tolerance' at audit: Trent itself is a doctrinal reassertion, not a tolerance measure — the chapter's tolerance outcomes (Peace of Augsburg, Edict of Nantes) belong to the wars' resolution, not to Trent. The measures of tolerance are mentioned as outcomes of the religious conflicts.",
+   "source": {
+    "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 4 — Renaissance, humanisme et réformes : les mutations de l’Europe (pp. 120-143)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "2de",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-renaissance-art",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "Artistic Renaissance in Florence and the courts",
+    "local": "Une période d'effervescence culturelle et artistique"
+   },
+   "date": {
+    "start": 1450,
+    "end": 1550,
+    "precision": "era",
+    "display": "milieu du XVe - milieu du XVIe siècle"
+   },
+   "location": [
+    "Florence, Milan, Rome; France, Anvers, etc."
+   ],
+   "actors": [
+    "Sandro Botticelli",
+    "Léonard de Vinci",
+    "Michel-Ange",
+    "les Médicis",
+    "Francis I of France"
+   ],
+   "summary_as_taught": "Florence and other Italian cities were cradles of the Renaissance, where economic prosperity allowed wealthy merchants and princes to finance artists. Artists like Botticelli, Leonardo, and Michelangelo created works that placed man at the center, using perspective and new techniques. The textbook highlights the renewal of classical themes, the development of portraiture, and the rise of the artist as a recognized intellectual figure. This cultural effervescence spread to the courts of northern Europe and France.",
+   "quote": {
+    "text": "Entre le milieu du XV e siècle et le milieu du XVI e siècle, l'Europe connaît une période d'effervescence culturelle et artistique au cours de laquelle les intellectuels cherchent à établir un nouveau lien avec l'Antiquité et placent l'homme au centre de leurs réflexions.",
+    "translation_en": "Between the middle of the 15th century and the middle of the 16th century, Europe experienced a period of cultural and artistic effervescence during which intellectuals sought to establish a new link with Antiquity and placed man at the center of their reflections.",
+    "locator": "Ouverture — Renaissance, humanisme et réformes : les mutations de l’Europe — https://www.lelivrescolaire.fr/page/6392004 (manuel p. 120)"
+   },
+   "themes": [
+    "golden-age",
+    "art-soul"
+   ],
+   "emphasis": 4,
+   "framing_notes": "This event serves as an overarching theme for the chapter. The textbook presents the Renaissance as a rebirth of classical culture, with an emphasis on humanism and artistic innovation. It highlights the patronage system and the new status of artists. The event includes the role of women artists and intellectuals, but mentions them briefly. Divergence-watch: the chapter's own Cours 1 credits the 'return to ancient sources' partly to Greek intellectuals fleeing west after the 1453 Ottoman capture of Constantinople — the same parentage claim Greece's own textbook makes for the Renaissance (registry key 'renaissance').",
+   "alignment": {
+    "global_key": "renaissance"
+   },
+   "source": {
+    "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 4 — Renaissance, humanisme et réformes : les mutations de l’Europe (pp. 120-143)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "2de",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  }
+ ]
+}

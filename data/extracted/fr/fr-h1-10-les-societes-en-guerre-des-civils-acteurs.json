@@ -1,0 +1,329 @@
+{
+ "_note": "LLM-DRAFT extraction by minimax/minimax-m3; mechanically validated (quotes verbatim, vocab, schema). PENDING semantic audit before status 'verified'. AUDITED (A6, sonnet Tier-3, 2026-07-15): 6/6 events kept, 0 dropped. Fixed source.kind (official-textbook -> commercial-textbook). Alignment: armenian-genocide-1915 (Q80034) matched exactly -- FR joins US and MX teaching this event; wwi tagged on the other 5 home-front events, matching the corpus convention (US's comparable 'Americans and the Great War' unit tags wwi across nearly all its home-front/propaganda/mobilization events too). Theme fixes: armenian-genocide-1915 martyrdom->uprooted (matching the US partner event's theme pair never-again+uprooted; martyrdom's own examples are named individual heroes, a mismatch for mass civilian death); marie-curie dropped 'heroism' (3rd theme was the weakest-grounded of three, no hero-language in the source, kept knowledge-quest+women-rising); war-economy-dirigisme dropped BOTH state-building and builders (neither fits -- war economy is not nation-founding or physical monument-building; proposed 'total-war-mobilization' as a themes_proposed candidate instead); propagande dropped power-hunger (about individual tyrants seeking power, not systemic wartime censorship practiced by democracies too -- kept critical-eye, which fits well). Quote fix: marie-curie-petite-curie's quote had silently dropped the source's own internal '[…]' omission marker, falsely presenting an elided passage as one continuous unbroken sentence -- restored the marker verbatim from source. Locators harmonized to the '(manuel p. N)' parenthetical format used elsewhere in the lane (this file used a bare dash before the page number).",
+ "extractor": {
+  "provider": "minimax",
+  "model": "minimax-m3",
+  "attempts": [
+   {
+    "round": 0,
+    "usage": {
+     "total_tokens": 39900,
+     "total_characters": 0,
+     "prompt_tokens": 16018,
+     "completion_tokens": 23882,
+     "completion_tokens_details": {
+      "reasoning_tokens": 19241
+     },
+     "prompt_tokens_details": {
+      "cached_tokens": 128
+     }
+    },
+    "secs": 327.1,
+    "problems": []
+   }
+  ]
+ },
+ "events": [
+  {
+   "id": "fr-armenian-genocide-1915",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "The Armenian Genocide: the first large-scale genocide of the 20th century",
+    "local": "Le génocide des Arméniens"
+   },
+   "date": {
+    "start": 1915,
+    "end": 1916,
+    "precision": "year",
+    "display": "1915-1916"
+   },
+   "location": [
+    "Eastern Anatolia (Ottoman Empire)",
+    "Deportation routes to Aleppo and the Euphrate valley",
+    "Constantinople"
+   ],
+   "actors": [
+    "Armenian civilian population of the Ottoman Empire (around 2.5 million in 1914)",
+    "Talaat Pasha (Ottoman Minister of the Interior)",
+    "Young Turk leadership",
+    "Kurdish and Ottoman paramilitary forces",
+    "Henry Morgenthau (US Ambassador to Constantinople, 1916)",
+    "Viscount Bryce (British chair of the committee that collected Armenian testimony)"
+   ],
+   "summary_as_taught": "The chapter opens its treatment of civilians as victims with the destruction of a Christian minority inside the Ottoman Empire. Of roughly 2.5 million Armenians living in the empire in 1914, around 1.2 million were killed from 1915 in mass deportations and executions ordered by the Young Turk leadership, framed by the textbook as 'one of the first large-scale genocides of the 20th century.' Two telegrams from Talaat Pasha to the Young Turk party leadership in Aleppo are reproduced verbatim: 'An end must be put to their existence, however criminal the measures, without regard for age or sex.' A woman's testimony collected by Viscount Bryce describes children under fifteen being thrown into the Euphrate and shot as they tried to swim. A closing 'History and memory' box then traces a century of diplomatic non-recognition — Uruguay 1965, United States 1984, European Union 1987, France 2001, Germany 2016 — with the United Kingdom and Israel still refusing the term and Turkey actively contesting it.",
+   "quote": {
+    "text": "« Le gouvernement a décidé de détruire tous les Arméniens résidant en Turquie. Il faut mettre fin à leur existence, aussi criminelles que soient les mesures à prendre. »",
+    "translation_en": "The government has decided to destroy all Armenians residing in Turkey. An end must be put to their existence, however criminal the measures to be taken.",
+    "locator": "Point de passage — Le génocide des Arméniens — https://www.lelivrescolaire.fr/page/7125996 (manuel p. 286)"
+   },
+   "themes": [
+    "never-again",
+    "uprooted"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The Armenian Genocide is positioned as the chapter's opening example of civilian victimhood — singled out in the introductory timeline, then treated in two separate sections (Cours 1 and Point de passage 1). It is the only event given length outside Europe. The framing is openly commemorative: 'premier génocide à grande échelle du XXe siècle,' followed by a century-long recognition timeline in which France's official recognition (January 2001) is presented as a moment of national choice. The chapter does not adjudicate Turkey's denial but presents it as the reason the term remains contested. The Bryce report excerpt is the chapter's emotional peak — the longest unbroken witness testimony anywhere in the chapter. A 1895 British Punch cartoon is used to show that European powers had known about Ottoman persecution of Armenians for decades and chose not to intervene for economic reasons, framing the genocide as a problem of indifference as much as of violence.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 10 — Les sociétés en guerre : des civils acteurs et victimes de la guerre (pp. 280-298)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "1re (première)",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "armenian-genocide-1915",
+    "wikidata": "Q80034"
+   }
+  },
+  {
+   "id": "fr-civilian-occupation-northern-france",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "Civilian life under German occupation: requisitions, humiliation, and forced labour",
+    "local": "Les civils dans les territoires occupés"
+   },
+   "date": {
+    "start": 1914,
+    "end": 1918,
+    "precision": "era",
+    "display": "1914-1918"
+   },
+   "location": [
+    "Northern France (ten occupied departments)",
+    "Sedan",
+    "Lille",
+    "Belgium"
+   ],
+   "actors": [
+    "Yves Congar (13-year-old schoolboy in Sedan, later the Catholic theologian)",
+    "Léon Trulin (young Lillois executed 7 November 1915 for espionage)",
+    "German occupation forces"
+   ],
+   "summary_as_taught": "After the front stabilised, ten French departments — more than two million people — lived under German occupation for the entire war. The chapter teaches this through three lenses: arbitrary repression (Léon Trulin, shot for passing intelligence to the British via the Netherlands), systematic pillage (food, iron and materials requisitioned to feed the German war effort), and forced labour (civilians deported to camps in East Prussia as hostages, or compelled to work for the occupier under threat of imprisonment). The chapter's most personal document is the wartime journal of Yves Congar, then thirteen, recording the monotony of occupied Sedan — 'a monotonous life, repeating itself every day, continual vexations, insufficient food, no news for three years, weary of always hearing the same noise, the cannon, seeing nothing but Boches, always Boches.' Food was rationed, and civilians survived thanks to aid from neutral countries.",
+   "quote": {
+    "text": "Une vie monotone, se répétant tous les jours, des vexations continuelles, une nourriture insuffisante, sans nouvelles depuis trois ans, las d'entendre toujours le même bruit, le canon, ne voyant que des Boches, toujours des Boches.",
+    "translation_en": "A monotonous life, repeating itself every day, continual vexations, insufficient food, no news for three years, weary of always hearing the same noise, the cannon, seeing nothing but Boches, always Boches.",
+    "locator": "Cours — Les civils, des victimes du conflit — https://www.lelivrescolaire.fr/page/7125995 (manuel p. 284)"
+   },
+   "themes": [
+    "endurance",
+    "common-life"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The Congar journal is the chapter's most personal document — chosen to teach occupation from inside an occupied child's voice. Léon Trulin is presented in a 'Repères' sidebar as both spy and symbol: the price civilians paid for small acts of resistance. The chapter also notes — a rare instance of self-criticism — that French and British propaganda 'exaggerated' German atrocities to 'assimilate the Germans to barbarians,' flagging how propaganda distorts the civilian-victim narrative even as it reports it. A 1914 Louis Raemaekers poster is reproduced to show how the occupation was used to incite hatred of the enemy.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 10 — Les sociétés en guerre : des civils acteurs et victimes de la guerre (pp. 280-298)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "1re (première)",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "wwi"
+   }
+  },
+  {
+   "id": "fr-marie-curie-petite-curie",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "Marie Curie and the Petite Curie: a double Nobel laureate on the Western Front",
+    "local": "Marie Curie, une scientifique engagée dans la Grande Guerre"
+   },
+   "date": {
+    "start": 1914,
+    "end": 1918,
+    "precision": "era",
+    "display": "1914-1918"
+   },
+   "location": [
+    "Western Front (France and Belgium)",
+    "Paris (Curie's logistics base and radiology schools)"
+   ],
+   "actors": [
+    "Marie Curie (Polish-born French physicist, double Nobel laureate — physics 1903, chemistry 1911)",
+    "French army medical service",
+    "M. Vaillant and M. Carpentier (radiology collaborators)"
+   ],
+   "summary_as_taught": "The chapter treats Marie Curie's war as a story of personal mobilisation. Already world-famous for two Nobel prizes, Curie obtained authorisation from the army high command in 1914 to create a fleet of converted ambulances — the 'Petite Curie' — fitted out as mobile radiology units that could X-ray wounded soldiers directly behind the lines. She travelled constantly to hospitals, recruited and trained the first generation of radiological assistants, and helped replace fragile glass plates with sensitised paper, allowing a radiograph in as little as four seconds. In her 1921 memoir La Radiologie et la Guerre she describes the founding impulse: 'Having wished, like so many others, to put myself at the service of national defence... I almost immediately turned to radiology, striving to contribute to organising radiological services notoriously insufficient at the start of the war.' The chapter pairs her with the British chemist Martha Whiteley — who tested mustard gas on her own arm — as the model of the patriotic wartime scientist, and notes the wartime development of radiology and maxillo-facial surgery as one of the war's medical legacies.",
+   "quote": {
+    "text": "Ayant voulu, comme tant d'autres, me mettre au service de la Défense nationale […], je me suis presque aussitôt orientée du côté de la radiologie, m'efforçant de contribuer à l'organisation des services radiologiques notoirement insuffisants au début de la guerre.",
+    "translation_en": "Having wished, like so many others, to put myself at the service of national defence [...], I almost immediately turned to radiology, striving to contribute to organising radiological services that were notoriously insufficient at the start of the war.",
+    "locator": "Point de passage — Marie Curie, une scientifique engagée dans la Grande Guerre — https://www.lelivrescolaire.fr/page/7126008 (manuel p. 290)"
+   },
+   "themes": [
+    "knowledge-quest",
+    "women-rising"
+   ],
+   "emphasis": 5,
+   "framing_notes": "Marie Curie occupies her own 'Point de passage' — given the same weight as the Armenian Genocide and the Midinettes strike. The framing is not 'science during the war' in the abstract, but Curie as moral exemplar: a woman, a foreigner, a double Nobel laureate, who chooses to roll up her sleeves for France. A 'Décentrement' sidebar in the same chapter (on Zewditou, empress of Ethiopia 1916-1930) places Curie's war in implicit dialogue with another rare woman leader of the same years. Curie is used by the textbook as a hinge between the 'civilians as victims' section and the 'civilians as economic and scientific actors' section that follows.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 10 — Les sociétés en guerre : des civils acteurs et victimes de la guerre (pp. 280-298)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "1re (première)",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "wwi"
+   }
+  },
+  {
+   "id": "fr-war-economy-dirigisme",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "The war economy: loans, factory conversion and the rise of dirigisme",
+    "local": "La mobilisation économique et scientifique des pays belligérants"
+   },
+   "date": {
+    "start": 1914,
+    "end": 1918,
+    "precision": "era",
+    "display": "1914-1918"
+   },
+   "location": [
+    "France (Renault, Citroën, shell factories)",
+    "Britain",
+    "Germany",
+    "United States (Europe's main supplier and creditor)"
+   ],
+   "actors": [
+    "Louis Renault (converted his automobile factories to tanks and aero-engines)",
+    "André Citroën (retooled his Paris quai de Javel factory for shells — 40,000 shells a day by 1918, inspired by Ford)",
+    "French state (night shifts, 14-hour day, recall of skilled workers from the front)",
+    "American banks and suppliers"
+   ],
+   "summary_as_taught": "Total war required total production. The chapter teaches the economic transformation through three movements: the shortage of cash (states turned to national loans and monetary inflation, with the United States becoming Europe's main supplier and creditor); the conversion of peacetime industry (Renault to tanks and aero-engines, Citroën to shells, with France manufacturing six million bullets a day by 1918); and the rise of state dirigisme — the French government generalised night shifts, lengthened the working day to fourteen hours, called skilled workers back from the front, and funded strategic industries. The chapter makes an explicit point about legacy: 'this experience of dirigisme left, after the war, deep traces in the economic policies of most states.'",
+   "quote": {
+    "text": "En 1918, la France fabrique six millions de balles par jour.",
+    "translation_en": "In 1918, France was producing six million bullets a day.",
+    "locator": "Cours — La mobilisation économique et scientifique des pays belligérants — https://www.lelivrescolaire.fr/page/7126004 (manuel p. 288)"
+   },
+   "themes": [],
+   "emphasis": 3,
+   "framing_notes": "This is the chapter's structural event — the moment when the textbook shifts from civilians as victims to civilians as economic actors. The phrase 'économie de guerre' is introduced here, and dirigisme is taught as a war-born innovation whose post-1918 legacy shaped European economies for the rest of the century. Renault and Citroën are framed as evidence that 'civilian' industrialists became central to the war machine; their factories are presented as a second front. The unit also covers wartime science (chemistry, physics, medical advances) and reports the death of roughly 12 million horses and mules, framing the war as the threshold of mechanised industrial warfare.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 10 — Les sociétés en guerre : des civils acteurs et victimes de la guerre (pp. 280-298)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "1re (première)",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "themes_proposed": [
+    "total-war-mobilization"
+   ],
+   "alignment": {
+    "global_key": "wwi"
+   }
+  },
+  {
+   "id": "fr-propagande-bourrage-de-crane",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "Propaganda, censorship and the 'bourrage de crâne'",
+    "local": "Propagande et censure"
+   },
+   "date": {
+    "start": 1914,
+    "end": 1918,
+    "precision": "era",
+    "display": "1914-1918"
+   },
+   "location": [
+    "France (Paris, army postal control)",
+    "Germany",
+    "Occupied territories (German-controlled press in French)"
+   ],
+   "actors": [
+    "French government censors nicknamed 'Anastasie'",
+    "Section cinématographique de l'armée",
+    "Maurice and Jeanne Maréchal (founders of Le Canard enchaîné, 10 September 1915)",
+    "Patrick Eveno (historian of the French press, interviewed for the digital extension)"
+   ],
+   "summary_as_taught": "The chapter's third 'Cours' treats propaganda as the third pillar of total war, after civilian victimhood and economic mobilisation. It distinguishes the early 'bourrage de crâne' — French newspapers in August 1914 claiming that German bullets 'passed through flesh without tearing anything,' that 80% of shells failed to explode, that soldiers now 'laughed at machine-gun fire' — from longer-term hate propaganda (the Germans as 'beasts' or 'barbarians' in the Entente press; 'God punish England' as a German slogan). The home front was managed through the press (the French decree of 2 August 1914 suspended press freedom; censors could blank entire columns), through multisupport imagery (posters, postcards, cinema, militarist toys for children) and through military postal control, which read soldiers' letters and destroyed or censored any containing sensitive or pacifist content. In September 1915, amid this silence, Le Canard enchaîné was founded to denounce the lies.",
+   "quote": {
+    "text": "« Les balles allemandes ne sont pas dangereuses : elles traversent les chairs de part en part sans faire aucune déchirure. »",
+    "translation_en": "German bullets are not dangerous: they pass through flesh from side to side without making any tear.",
+    "locator": "Cours — Propagande et censure — https://www.lelivrescolaire.fr/page/7126010 (manuel p. 292)"
+   },
+   "themes": [
+    "critical-eye"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter's distinctive teaching is that democracies — not only authoritarian states — suppressed press freedom and waged information warfare. French press freedom is suspended by decree on 2 August 1914 and not formally restored during the war. The vocabulary box defines propaganda neutrally ('techniques of persuasion aiming to spread an idea or doctrine in public opinion') rather than as inherently false; the false dimension is concentrated in the specific term 'bourrage de crâne.' The founding of Le Canard enchaîné is presented as a small but symbolic act of journalistic resistance — a thread the textbook will pick up again in later chapters on 20th-century press history. Children's toys and games are explicitly listed as a propaganda vector, signalling that the mobilisation of minds reaches into the most ordinary objects of domestic life.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 10 — Les sociétés en guerre : des civils acteurs et victimes de la guerre (pp. 280-298)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "1re (première)",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "wwi"
+   }
+  },
+  {
+   "id": "fr-midinettes-strike-1917",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "The 1917 Midinettes strike: Parisian seamstresses demand pay, peace and dignity",
+    "local": "La grève des midinettes"
+   },
+   "date": {
+    "start": 1917,
+    "end": 1917,
+    "precision": "month",
+    "display": "May-June 1917"
+   },
+   "location": [
+    "Paris (couture and textile workshops)",
+    "Other French cities (the strike inspired copycat movements, including by gendarmes in the Basque Country)"
+   ],
+   "actors": [
+    "Midinettes (young Parisian seamstresses in the couture workshops)",
+    "Feminist activists who joined the movement",
+    "L'Ouest-Éclair and La Gazette de Biarritz-Bayonne (press coverage)",
+    "Jean Mauris (lyricist of Les Tourneuses d'obus, 1917)"
+   ],
+   "summary_as_taught": "In May 1917, Parisian textile workers — nicknamed the midinettes — went on strike for wage increases and better working conditions, then escalated their movement with pacifist slogans that voiced the exhaustion of a war now in its fourth year. Feminist activists joined the strike to push political demands. The midinettes won after several weeks, and L'Ouest-Éclair called it 'incontestably a victory of feminism... above all a workers' victory.' The chapter pairs this strike with earlier 1916 actions (the women of the Dion-Bouton factories, who wrote 'we refuse to be a burden to our husbands when they return, if they return') to show that the midinettes' victory was the culmination of a longer female strike wave. The closing comparison is the chapter's quiet political sting: women obtained the vote in Britain (February 1918), Germany and Austria (November 1918) — but in France, not until 1944.",
+   "quote": {
+    "text": "Il ne faut pas médire des midinettes. Il n'est pas d'un bon esprit de les taxer de frivolité parce qu'elles travaillent dans les robes, qu'elles sont jeunes et jolies et qu'elles se parent d'un bouquet en riant, joyeuses, à la vie.",
+    "translation_en": "One must not speak ill of the midinettes. It shows no good spirit to tax them with frivolity just because they work on dresses, are young and pretty, and adorn themselves with a nosegay, laughing, joyful, facing life.",
+    "locator": "Point de passage — Les grèves de 1917 : la grève des midinettes — https://www.lelivrescolaire.fr/page/7126014 (manuel p. 296)"
+   },
+   "themes": [
+    "women-rising",
+    "justice-cry",
+    "common-life"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The midinettes strike is given its own 'Point de passage' — the only such treatment given to a labour event in the chapter. The textbook frames it as the moment when the 'army of the rear' — the women workers — began to make political claims of their own, including pacifist ones. The 1917 song Les Tourneuses d'obus ('We are not useless / We are not shirkers, / Our arms are in the oil / We are tough at the job') is used as a counterpoint to the official press line. The closing comparison of voting rights (Britain and Germany 1918, France 1944) is the chapter's quietest but sharpest political observation: the country whose civilians paid the heaviest occupation price was also the slowest to translate women's wartime contribution into political rights. A small 'Bac méthode' sidebar turns the L'Ouest-Éclair article into an exam exercise — a hint that this event is also exam-relevant.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 10 — Les sociétés en guerre : des civils acteurs et victimes de la guerre (pp. 280-298)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "1re (première)",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "wwi"
+   }
+  }
+ ]
+}

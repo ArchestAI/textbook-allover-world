@@ -41,7 +41,10 @@
     "url": "https://openstax.org/details/books/us-history",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "alignment": {
+    "global_key": "great-depression"
+   }
   },
   {
    "id": "us-hoover-failed-response",
@@ -127,7 +130,12 @@
     "url": "https://openstax.org/details/books/us-history",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "alignment": {
+    "also": [
+     "great-depression"
+    ]
+   }
   },
   {
    "id": "us-human-toll-depression",
@@ -173,7 +181,12 @@
     "url": "https://openstax.org/details/books/us-history",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "alignment": {
+    "also": [
+     "great-depression"
+    ]
+   }
   },
   {
    "id": "us-failure-relief",

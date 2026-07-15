@@ -1,0 +1,286 @@
+{
+ "_note": "LLM-DRAFT extraction by minimax/minimax-m3; Tier-3 audited by Claude (France Tier-3 fleet, agent A9, 2026-07-15). Not a dual unit — no coverage-diff duty. Mechanical fixes: source.kind -> commercial-textbook (all 6 events; the minimax drafter used the wrong default here too, same as agent A8 found on ht-05). Meaning-level fix: fr-grands-projets-culture's quote silently skipped a middle sentence ('L'État travaille en partenariat avec les collectivités locales.') without an omission marker — the two remaining fragments are each independently verbatim and shingle-matched, so Tier-2 passed it; repaired by inserting '[...]' at the elision point (FIELD-NOTES candidate: a quote that drops one full sentence from the *middle* of a paragraph, leaving both flanking fragments independently verbatim, can pass the shingle-coverage gate undetected). No theme trims were needed in this unit — unlike the 'minimax over-tags' pattern flagged in the brief and confirmed on ht-05, this draft's themes were all well-attached on inspection (women-rising/fr-loi-veil-1975, justice-cry/fr-abolition-peine-mort-1981, builders+art-soul/fr-grands-projets-culture, crushed-dissent/fr-mort-malik-oussekine-1986, knowledge-quest+endurance/fr-decouverte-vih-1983); fr-alternance-cohabitation's empty themes were left empty. No alignment keys applied — this chapter is French national history proper (loi Veil, death-penalty abolition, the AIDS epidemic in France, cohabitation, Oussekine) with no matching event-kind key in the registry; report flags soft cross-lane partners (the US lane teaches its own abortion-rights and AIDS-epidemic content) for future theme-level, not event-level, comparison. All events re-verified against data/sources/fr/chapters/fr-ht-08*.txt.",
+ "extractor": {
+  "provider": "minimax",
+  "model": "minimax-m3",
+  "attempts": [
+   {
+    "round": 0,
+    "usage": {
+     "total_tokens": 36854,
+     "total_characters": 0,
+     "prompt_tokens": 15150,
+     "completion_tokens": 21704,
+     "prompt_tokens_details": {
+      "cached_tokens": 114
+     }
+    },
+    "secs": 192.2,
+    "problems": []
+   }
+  ]
+ },
+ "events": [
+  {
+   "id": "fr-alternance-cohabitation",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "The first alternation: from Giscard to Mitterrand and the 1986 cohabitation",
+    "local": "De Giscard à Mitterrand : l'alternance et la première cohabitation"
+   },
+   "date": {
+    "start": 1974,
+    "end": 1988,
+    "precision": "era",
+    "display": "1974-1988 (cohabitation 1986-1988)"
+   },
+   "location": [
+    "Élysée Palace and Matignon, Paris",
+    "Assemblée nationale, Paris"
+   ],
+   "actors": [
+    "Valéry Giscard d'Estaing (president 1974-1981)",
+    "François Mitterrand (president 1981-1995)",
+    "Jacques Chirac (Prime Minister 1974-1976 and 1986-1988)",
+    "Raymond Barre (Prime Minister 1976-1981)"
+   ],
+   "summary_as_taught": "The chapter opens by framing 1974-1988 as a French political turning point: a liberal-right president, Giscard d'Estaing (1974-1981), and the first left-wing president of the Fifth Republic, François Mitterrand (1981-1988). Both opened their septennats with major social and cultural reforms before being forced, in the wake of the 1973 and 1979 oil shocks, to put economic concerns first. The period's structural novelty is the 'cohabitation' of 1986-1988, when a socialist president had to govern with a right-wing Prime Minister (Chirac) — described in the textbook as 'a situation unprecedented in the history of the Fifth Republic.' The chapter presents this as a stress test of republican institutions that the country survived.",
+   "quote": {
+    "text": "François Mitterrand choisit comme Premier ministre le chef de la majorité, Jacques Chirac : c'est la cohabitation, une situation inédite dans l'histoire de la Ve République.",
+    "translation_en": "François Mitterrand chose as Prime Minister the leader of the majority, Jacques Chirac: it was cohabitation, a situation unprecedented in the history of the Fifth Republic.",
+    "locator": "Cours — 1974-1988 : les évolutions politiques — https://www.lelivrescolaire.fr/page/12844068 — manuel p. 268"
+   },
+   "themes": [],
+   "emphasis": 4,
+   "framing_notes": "The chapter's own frame. The textbook presents cohabitation as evidence of the Fifth Republic's institutional resilience rather than as a crisis; it describes Mitterrand as keeping the presidential powers he had previously opposed ('républican monarchy'). The 'turning point' is therefore not only about reforms but about the maturation of the V Republic's institutions under economic stress. The chapter also notes that Mitterrand is 'réélu en avril 1988' — the chapter ends with the alternation re-stabilised, not with cohabitation still in place.",
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 8 — La France de 1974 à 1988, un tournant social, politique et culturel (pp. 264-272)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-loi-veil-1975",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "1975: the Veil Law legalizes abortion",
+    "local": "1975 : la loi Veil légalise l'avortement"
+   },
+   "date": {
+    "start": 1975,
+    "precision": "day",
+    "display": "17 January 1975 (promulgation); 20 December 1974 (adoption); 26 November 1974 (Veil's speech)"
+   },
+   "location": [
+    "Assemblée nationale, Paris"
+   ],
+   "actors": [
+    "Simone Veil (Minister of Health)",
+    "Anne Sylvestre (singer)",
+    "the 343 signatories of the 1971 Manifesto",
+    "Françoise Giroud (Secretary of State for the Condition of Women)"
+   ],
+   "summary_as_taught": "After the failure of a 1973 bill and the 1971 Manifesto of 343 women publicly admitting to illegal abortions, the new Health Minister Simone Veil was asked by Giscard d'Estaing to prepare a law legalizing voluntary termination of pregnancy. On 26 November 1974, addressing an almost entirely male Assembly, Veil argued the law would 'control' abortion rather than encourage it. The text was adopted on 20 December 1974 (277 for, 192 against) and promulgated on 17 January 1975; the provisional law was confirmed by a second law in 1980. The chapter presents this as a 'longue marche' (long march) — the Neuwirth contraception law, the first major MLF demonstration, the Manifesto of 343, the 1973 bill's rejection, the Veil Law, and its later extensions to minors and to Social Security reimbursement.",
+   "quote": {
+    "text": "Je voudrais tout d'abord vous faire partager ma conviction de femme — je m'excuse de le faire devant cette assemblée presque exclusivement composée d'hommes : aucune femme ne recourt de gaieté de cœur à l'avortement. Il suffit d'écouter les femmes.",
+    "translation_en": "First of all, I would like to share with you my conviction as a woman — I apologize for doing so before this assembly almost exclusively composed of men: no woman resorts to abortion lightheartedly. You only have to listen to women.",
+    "locator": "Point de passage — 1975 : la légalisation de l'interruption volontaire de grossesse — https://www.lelivrescolaire.fr/page/12844067 — manuel p. 274"
+   },
+   "themes": [
+    "women-rising"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The Veil Law is one of the chapter's three explicit 'points de passage' (passage points). The textbook simultaneously quotes the Manifeste des 343 and Anne Sylvestre's 1974 song 'Non, tu n'as pas de nom,' foregrounding women's voices. The 'conviction de femme' passage is a striking rhetorical gesture: a minister addresses a male assembly and grounds her argument in the testimony of women. Notable framing choice: the chapter does not give extended coverage to the Catholic opposition that dominated the public debate — recorded as a framing decision, not adjudicated.",
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 8 — La France de 1974 à 1988, un tournant social, politique et culturel (pp. 274-275)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-abolition-peine-mort-1981",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "1981: Robert Badinter abolishes the death penalty",
+    "local": "1981 : Robert Badinter abolit la peine de mort"
+   },
+   "date": {
+    "start": 1981,
+    "precision": "day",
+    "display": "9 October 1981 (vote); 17 September 1981 (Badinter's speech)"
+   },
+   "location": [
+    "Assemblée nationale, Paris"
+   ],
+   "actors": [
+    "Robert Badinter (lawyer, then Minister of Justice)",
+    "François Mitterrand (president)",
+    "Pascal Clément (UDF deputy, opposition speaker)",
+    "Victor Hugo and Albert Camus (cited by Badinter)"
+   ],
+   "summary_as_taught": "After several executions in 1976 and the trial of a child-killer reignited the public debate, the abolitionist lawyer Robert Badinter led the campaign. Abolition figured in Mitterrand's 110 propositions; on 17 September 1981, as Minister of Justice, Badinter asked the Assembly to abolish capital punishment. The law was voted on 9 October 1981. The textbook prints both Badinter's speech and a counter-speech by UDF deputy Pascal Clément, then leaves the reader to weigh the two arguments. The chapter reads this as the moment France, 'one of the last countries' in Western Europe, caught up with the abolitionist movement that Hugo and Camus had long defended.",
+   "quote": {
+    "text": "Demain, grâce à vous, la justice française ne sera plus une justice qui tue. Demain, grâce à vous, il n'y aura plus, pour notre honte commune, d'exécutions furtives, à l'aube, sous le dais noir, dans les prisons françaises.",
+    "translation_en": "Tomorrow, thanks to you, French justice will no longer be a justice that kills. Tomorrow, thanks to you, there will no longer be, for our common shame, furtive executions, at dawn, under the black canopy, in the French prisons.",
+    "locator": "Point de passage — 1981 : l'abolition de la peine de mort — https://www.lelivrescolaire.fr/page/12321341 — manuel p. 276"
+   },
+   "themes": [
+    "justice-cry"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter's second explicit 'point de passage.' The 'Demain' triplet — a deliberate echo of revolutionary discourse — is the rhetorical climax of Badinter's speech. The textbook's structural choice is significant: it prints both the pro- and anti-abolition speeches in full, modelling democratic deliberation rather than presenting abolition as obvious. References to Hugo and Camus anchor the moment in a long French literary-republican lineage the chapter does not otherwise dwell on. Notable framing: the chapter presents France as 'one of the last' Western European countries to abolish — a moment of catching up, not of leading.",
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 8 — La France de 1974 à 1988, un tournant social, politique et culturel (pp. 276-277)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-decouverte-vih-1983",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "1983: Barré-Sinoussi and Montagnier identify the AIDS virus at the Institut Pasteur",
+    "local": "1983 : la découverte du virus du sida à l'Institut Pasteur"
+   },
+   "date": {
+    "start": 1983,
+    "precision": "year",
+    "display": "1983 (discovery); 1985 (blood-donor screening); 24 June 1987 (national plan)"
+   },
+   "location": [
+    "Institut Pasteur, Paris",
+    "Assemblée nationale, Paris"
+   ],
+   "actors": [
+    "Françoise Barré-Sinoussi (virologist, Nobel Prize 2008)",
+    "Luc Montagnier (virologist)",
+    "Jean-Marie Le Pen (FN president)",
+    "Jean-Paul Aron (intellectual, first public figure to declare his HIV status in 1987)",
+    "Michelle Barzach (Minister of Health, presented the 1987 plan)"
+   ],
+   "summary_as_taught": "The third explicit 'point de passage' of the chapter. The first AIDS cases were reported in the United States in 1981; in 1983, at the Institut Pasteur, the researchers Françoise Barré-Sinoussi and Luc Montagnier identified the virus (HIV). 'The feat was global,' the textbook notes. The disease initially struck homosexual men, who organized alone or through associations to alert a hostile public opinion. In May 1987, Jean-Marie Le Pen called AIDS patients 'sidaïques' and proposed confining them. The state response came slowly: blood-donor screening from 1985, anonymous and free screening in each department, authorised condom advertising, a 100-million-franc research supplement, and a national plan presented on 24 June 1987 by the Minister of Health. In 1987, the intellectual Jean-Paul Aron became the first public figure to declare his illness — the chapter reads this moment as the disease losing its 'diabolization' (se dédiabolise).",
+   "quote": {
+    "text": "On est en 1983. Derrière les murs de l'Institut Pasteur, les chercheurs Françoise Barré-Sinoussi et Luc Montagnier viennent d'identifier le virus du sida.",
+    "translation_en": "It is 1983. Behind the walls of the Institut Pasteur, the researchers Françoise Barré-Sinoussi and Luc Montagnier have just identified the AIDS virus.",
+    "locator": "Point de passage — L'épidémie du SIDA en France — https://www.lelivrescolaire.fr/page/12844303 — manuel p. 278"
+   },
+   "themes": [
+    "knowledge-quest",
+    "endurance"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter frames Pasteur as a French national scientific triumph ('the feat was global'), foregrounding the 2008 Nobel awarded to Barré-Sinoussi. It also teaches a difficult civic story: homosexuals had to fight a hostile public opinion largely alone, while Le Pen called for confinement. Aron's 1987 declaration is taught as a turning point in the public visibility of the disease. The chapter does not address the contaminated-blood scandal of the same period — a notable omission in a French AIDS history, recorded here as a framing choice rather than adjudicated.",
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 8 — La France de 1974 à 1988, un tournant social, politique et culturel (pp. 278-281)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-grands-projets-culture",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "Mitterrand's 'grands projets' and Jack Lang's new cultural policy",
+    "local": "Les « chantiers du président » et la politique culturelle de Jack Lang"
+   },
+   "date": {
+    "start": 1977,
+    "end": 1995,
+    "precision": "era",
+    "display": "1977 (Centre Pompidou) – 1990s (Louvre pyramid, Opéra Bastille completed)"
+   },
+   "location": [
+    "Paris (Centre Pompidou / Beaubourg, Musée d'Orsay, Opéra Bastille, Louvre, Bibliothèque nationale de France, La Villette / Cité des sciences)",
+    "La Défense (Grande Arche)"
+   ],
+   "actors": [
+    "Valéry Giscard d'Estaing (president 1974-1981)",
+    "François Mitterrand (president 1981-1995)",
+    "Jack Lang (Minister of Culture 1981-1986)"
+   ],
+   "summary_as_taught": "The chapter teaches cultural policy as presidential signature-work. Giscard inaugurated the Centre Pompidou (1977) and launched the projects of the musée d'Orsay, the Cité de la musique and the Cité des sciences at La Villette. Mitterrand completed these and added his own 'chantiers du président' — the Opéra Bastille, the Grande Arche de la Défense, the Bibliothèque nationale de France and the Louvre pyramid. The arrival of Jack Lang at the Ministry of Culture in 1981 doubled its budget 'immediately.' Lang's 'politique culturelle' is taught as a paradigm shift: state support for industrial cinema and for individual artists, partnership with local authorities, subsidies for new art forms including the fête de la Musique (1982) and bande dessinée. The audiovisual sector was liberalised in parallel: the ORTF was dismantled in 1974, free radios authorised in October 1981, a Haute Autorité de la communication audiovisuelle created in 1982, Canal+ launched in 1984, TF1 privatised in 1987.",
+   "quote": {
+    "text": "Jack Lang développe une nouvelle politique culturelle en soutenant à la fois des industries culturelles, comme le cinéma, et des artistes individuels. [...] Il subventionne toutes les formes de création artistique et soutient des formes nouvelles de culture comme les musiques populaires (fête de la Musique en 1982) et la bande dessinée.",
+    "translation_en": "Jack Lang developed a new cultural policy by supporting both cultural industries, such as cinema, and individual artists. He subsidised all forms of artistic creation and supported new forms of culture such as popular music (the fête de la Musique in 1982) and comics.",
+    "locator": "Cours — Les mutations culturelles de la société française — https://www.lelivrescolaire.fr/page/12134945 — manuel p. 282"
+   },
+   "themes": [
+    "builders",
+    "art-soul"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter presents presidential cultural policy as a quasi-monarchical signature act — Giscard and Mitterrand each shaping the Paris skyline. The fête de la Musique is taught as a model of state-led popular culture. The chapter does not interrogate the cost or the political function of these grands projets, nor the social effects of the simultaneous privatisation of TF1. The 'culture jeune' section is also notable: it treats cassette tapes, Walkmans, CDs, video games (Space Invaders, Pac-Man, Donkey Kong, the Nintendo NES) and personal computers as a single national phenomenon, with little attention to the digital divide that the same period was producing. Quote repaired: the draft's quote silently skipped the middle sentence ('L'État travaille en partenariat avec les collectivités locales.') without an omission marker; restored with '[...]' at the elision point (see file _note).",
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 8 — La France de 1974 à 1988, un tournant social, politique et culturel (pp. 282-289)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-mort-malik-oussekine-1986",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "1986: Malik Oussekine is killed by police during the student protests against the Devaquet law",
+    "local": "1986 : la mort de Malik Oussekine"
+   },
+   "date": {
+    "start": 1986,
+    "precision": "year",
+    "display": "1986"
+   },
+   "location": [
+    "Paris (student demonstrations against the Devaquet project)"
+   ],
+   "actors": [
+    "Malik Oussekine (student, killed by police)",
+    "the student movement against the Devaquet law"
+   ],
+   "summary_as_taught": "In 1986, the right-wing government sought to repeal the 1984 Savary law reforming the universities and to introduce university autonomy and entry selection through the Devaquet project. A strong student mobilisation forced the government to withdraw the bill — but a young man, Malik Oussekine, was killed by the police. The textbook names him. The chapter frames the moment as the tragic coda to a period of educational massification and reform (loi Haby 1975, the 80% baccalaureate goal, the 1981 ZEP, the 1984 Savary law) — and as a striking example of the limits of state-driven reform when it outruns public consent.",
+   "quote": {
+    "text": "Le projet est abandonné après une forte mobilisation des étudiants et la mort d'un jeune homme, Malik Oussekine, tué par la police.",
+    "translation_en": "The bill was withdrawn after a strong student mobilisation and the death of a young man, Malik Oussekine, killed by the police.",
+    "locator": "Cours — Les mutations culturelles de la société française — https://www.lelivrescolaire.fr/page/12134945 — manuel p. 282"
+   },
+   "themes": [
+    "crushed-dissent"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The textbook names Malik Oussekine and prints the cause of his death — a choice the chapter does not extend to many other named victims of the period. The mention is brief, in a paragraph otherwise devoted to mass education (loi Haby 1975, ZEP 1981, the 80% baccalaureate goal, the loi Savary). The Devaquet law is described only by its substance, not its parliamentary trajectory. The chapter does not address the subsequent trials, the Désiré-Foundation report, or the place of Oussekine in French collective memory (a public garden in Paris now bears his name) — recorded as framing, not as a judgement.",
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 8 — La France de 1974 à 1988, un tournant social, politique et culturel (p. 282)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  }
+ ]
+}

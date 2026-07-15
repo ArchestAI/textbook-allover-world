@@ -1,0 +1,390 @@
+{
+ "_note": "LLM-DRAFT extraction by deepseek/deepseek-v4-flash; FAILED mechanical validation after 3 rounds (two quotes never cleared the verbatim/length gate: a 458-char Creusot quote, a 4-sentence immigration quote) — kept as data/drafts/fr/*.failed.json per PLAYBOOK §6 escalation path, sent to Tier-3 with explicit QUOTE-REPAIR duty (no regular passing draft exists for this unit). Tier-3 audited by Claude (A5, 2026-07-15): re-verified all 6 drafted quotes against the source myself, byte for byte. Two needed real repair. The Creusot quote's vivid 'regimented, housed, numbered, watched' clause crosses an inline footnote-reference digit ('enrégimentés¹,') that pushes its verbatim shingle-coverage just under threshold at that length — rather than include a bare footnote numeral in a public-facing quote, it was swapped for a different, cleanly verbatim sentence from the SAME document: Dumay's declaration of socialist duty to expose 'l'organisation tyrannique de cette grande compagnie.' The immigration quote (Zola's Germinal excerpt, four exclamation-terminated clauses) was trimmed to its first two. The other four quotes (Belle Époque, Expositions, Fourmies, Women) were already genuinely verbatim once re-checked — the Fourmies quote also crosses a footnote digit ('Le Temps¹ «'), but is long enough that the validator's own page-break shingle-tolerance (designed for exactly this artifact class) legitimately covers it, so it was left as the drafter had it. Added a 7th event, Jean Jaurès and the organizing labor movement (Cours 2 Section 2), which none of the 6 drafted events touched despite the chapter giving Jaurès his own dedicated biography box, his own 1906 campaign-speech document, and a poignant end (assassinated days before WWI). Removed one outside-knowledge injection: 'Gustave Eiffel' as an actor on the Expositions event (only 'la tour Eiffel' is named in the chapter; the humans this chapter actually names are M. Hénard, the engineer whose OWN moving-sidewalk plan the fair rejected, and M. Noirot, who brought the Senegal exhibit) — swapped in. Softened the Belle Époque event's opening claim from 'France experienced' to the chapter's own 'the whole of Europe experienced,' since that specific sentence is continent-wide, not France-specific. Noted in framing_notes that the chapter's own Aigues-Mortes account explicitly reframes the 1893 killings as economically/politically motivated violence using nationality as a pretext, not spontaneous racism — a critical-eye moment the drafted summary had flattened into a plain 'massacre.' Theme fixes: Creusot dropped 'reform' (a national-project vocabulary item, not a company-town fit); Expositions swapped 'exploration' for 'critical-eye' (the chapter's own 'zoos humains' framing is source-critique, not discovery); the immigration event dropped both 'foreign-exploitation' and 'uprooted' (neither fits a receiving-country xenophobia story) for 'critical-eye', with themes_proposed 'immigrant-exclusion' — the SAME candidate name already sitting 1-lane in the US corpus (us-chinese-exclusion-act), now a 2-lane match ready for promotion review; Fourmies dropped 'never-again' (a scale mismatch against that key's genocide/mass-catastrophe examples). source.kind corrected to commercial-textbook; source.title given the chapter's page range. status: verified.",
+ "extractor": {
+  "provider": "deepseek",
+  "model": "deepseek-v4-flash",
+  "attempts": [
+   {
+    "round": 0,
+    "usage": {
+     "prompt_tokens": 17585,
+     "completion_tokens": 6798,
+     "total_tokens": 24383,
+     "prompt_tokens_details": {
+      "cached_tokens": 17536
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 3336
+     },
+     "prompt_cache_hit_tokens": 17536,
+     "prompt_cache_miss_tokens": 49
+    },
+    "secs": 107.0,
+    "problems": [
+     "fr-creusot-schneider: quote.text is NOT verbatim in the source — copy it exactly or drop the quote"
+    ]
+   },
+   {
+    "round": 1,
+    "usage": {
+     "prompt_tokens": 17625,
+     "completion_tokens": 6750,
+     "total_tokens": 24375,
+     "prompt_tokens_details": {
+      "cached_tokens": 17536
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 2965
+     },
+     "prompt_cache_hit_tokens": 17536,
+     "prompt_cache_miss_tokens": 89
+    },
+    "secs": 68.0,
+    "problems": [
+     "fr-creusot-schneider: quote.text is NOT verbatim in the source — copy it exactly or drop the quote"
+    ]
+   },
+   {
+    "round": 2,
+    "usage": {
+     "prompt_tokens": 17625,
+     "completion_tokens": 4867,
+     "total_tokens": 22492,
+     "prompt_tokens_details": {
+      "cached_tokens": 17536
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 1159
+     },
+     "prompt_cache_hit_tokens": 17536,
+     "prompt_cache_miss_tokens": 89
+    },
+    "secs": 204.7,
+    "problems": [
+     "fr-creusot-schneider: quote too long (458 chars, max 350) — trim it",
+     "fr-immigration-xenophobia: quote is 4 sentences (max 2) — keep the most striking 2, or bridge with an omission marker [...]"
+    ]
+   }
+  ]
+ },
+ "events": [
+  {
+   "id": "fr-belle-epoque-progress",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "The Belle Époque and faith in progress",
+    "local": "La Belle Époque et la croyance au progrès"
+   },
+   "date": {
+    "start": 1870,
+    "end": 1914,
+    "precision": "era",
+    "display": "1870-1914 (Belle Époque)"
+   },
+   "location": [
+    "France"
+   ],
+   "actors": [
+    "Jules Verne",
+    "Louis Pasteur",
+    "Auguste Comte"
+   ],
+   "summary_as_taught": "Between 1870 and 1914, the whole of Europe experienced a wave of technological, industrial, cultural and social modernisation, and France's own daily life was transformed by it. Contemporaries praised science and industry, believing in 'progress' as a force for happiness. Inventions multiplied (Edison's lamp, plastics, hydroelectricity, the automobile, cinema) and daily life was transformed by new means of transport, communication and leisure. The term 'Belle Époque' was coined after World War I to describe this period, though the chapter notes it obscures social struggles and inequalities.",
+   "quote": {
+    "text": "Les contemporains font l'éloge de la science et de l'industrie, censées apporter le bonheur au monde.",
+    "translation_en": "Contemporaries praise science and industry, which are supposed to bring happiness to the world.",
+    "locator": "Cours — Progrès, innovations, inventions — https://www.lelivrescolaire.fr/page/6894294 (manuel p. 198)"
+   },
+   "themes": [
+    "golden-age",
+    "knowledge-quest"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter presents the Belle Époque as a period of great optimism and innovation, but immediately tempers it by noting that the term hides difficulties and violence. The emphasis is on technological progress as a shared national pride, but social inequality is also highlighted. A 'Décentrement' sidebar uses the 1999 comic The League of Extraordinary Gentlemen (Nemo's Nautilus vs. Jekyll/Hyde and Griffin) to teach that progress was never taught as unambiguously positive even in period fiction.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 7 — Permanences et mutations de la société française jusqu'en 1914 (pp. 194-212)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "1re",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-expositions-universelles",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "The Universal Exhibitions of 1889 and 1900",
+    "local": "Les Expositions universelles de 1889 et 1900"
+   },
+   "date": {
+    "start": 1889,
+    "end": 1900,
+    "precision": "year",
+    "display": "1889 and 1900"
+   },
+   "location": [
+    "Paris",
+    "France"
+   ],
+   "actors": [
+    "Georges Darien",
+    "Adolphe Démy",
+    "M. Noirot (brought the Senegal exhibit)"
+   ],
+   "summary_as_taught": "Paris hosted Universal Exhibitions in 1889 and 1900 to showcase France's technological prowess and colonial expansion. The 1889 exhibition gave Paris the Eiffel Tower, while 1900 introduced electricity, the Pont Alexandre III, and the metro. These events attracted tens of millions of visitors and served as platforms for international rivalry and economic success. However, they also featured 'human zoos' displaying colonised peoples, revealing the racist and imperialist underpinnings of the era.",
+   "quote": {
+    "text": "L'Exposition sert aussi à montrer l'étendue de l'empire colonial. Les indigènes sont exposés aux regards curieux des Européens, comme dans de véritables zoos humains.",
+    "translation_en": "The Exhibition also serves to show the extent of the colonial empire. The natives are exposed to the curious gaze of Europeans, as in real human zoos.",
+    "locator": "Point de passage — Les Expositions universelles de 1889 et 1900 — https://www.lelivrescolaire.fr/page/6894333 (Doc. 2, manuel p. 200)"
+   },
+   "themes": [
+    "golden-age",
+    "critical-eye"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter emphasizes both the grandeur and the dark side of these exhibitions — the document heading itself is titled 'Zoos humains et village nègre', a stark, unromanticized label the textbook applies in its own voice before quoting the era's own newspaper coverage. The refusal of Germany, Italy, Britain, Russia and several other states to participate in 1889 (over the revolutionary centenary) is also recorded. An anarchist witness (Darien) and a supportive historian (Démy) are set side by side, giving contrasting readings of the same spectacle.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 7 — Permanences et mutations de la société française jusqu'en 1914 (pp. 194-212)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "1re",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-jaures-labor-organizing",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "Jean Jaurès and the Organizing Labor Movement",
+    "local": "Jean Jaurès et l'organisation du monde ouvrier"
+   },
+   "date": {
+    "start": 1890,
+    "end": 1914,
+    "precision": "era",
+    "display": "1890s-1914"
+   },
+   "location": [
+    "France"
+   ],
+   "actors": [
+    "Jean Jaurès",
+    "the Confédération Générale du Travail (CGT)",
+    "socialist and workers' deputies"
+   ],
+   "summary_as_taught": "As unions — legal since 1884 — multiplied and wages slowly improved through struggle, legislation, and paternalist employers, the 1890s saw the first elected worker-representative deputies, who supported strikes and criticized the government. Jean Jaurès, a philosophy professor elected as a republican deputy in 1885 who became a socialist after the 1892 Carmaux miners' strike, founded the newspaper L'Humanité in 1904 and helped found the SFIO, uniting France's socialist movements. Unions federated into the CGT in 1895, and strikes multiplied even as an economic downturn drove up unemployment and precarity. Jaurès opposed the coming war and was assassinated by a nationalist just days before World War I began.",
+   "quote": {
+    "text": "J'appartiens, vous le savez, à ce grand parti socialiste qui a uni toutes ses forces pour hâter l'émancipation complète des prolétaires et l'avènement d'une société plus harmonieuse et plus juste, où le travail sera souverain.",
+    "translation_en": "I belong, as you know, to this great socialist party which has united all its forces to hasten the complete emancipation of the proletariat and the advent of a more harmonious and more just society, where labor will be sovereign.",
+    "locator": "Cours — Un monde du travail qui évolue — https://www.lelivrescolaire.fr/page/6894386 (Doc. 3, manuel p. 204)"
+   },
+   "themes": [
+    "justice-cry",
+    "common-life"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Jaurès receives the chapter's most poignant coda: after a life spent building the socialist and union movement (deputy since 1885, L'Humanité's founder, Dreyfus's defender, the SFIO's architect), he opposed the coming war and was assassinated by a nationalist just days before it began — a quiet, devastating close to the chapter's broader theme that the Republic's own contradictions carried real human cost. He is one of only two named individuals in this chapter (with Jules Verne) to receive a dedicated biography box.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 7 — Permanences et mutations de la société française jusqu'en 1914 (pp. 194-212)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "1re",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-creusot-schneider",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "Le Creusot and the paternalism of the Schneider family",
+    "local": "Le Creusot et le paternalisme de la famille Schneider"
+   },
+   "date": {
+    "start": 1836,
+    "end": 1900,
+    "precision": "era",
+    "display": "1836-1900 (height of company town)"
+   },
+   "location": [
+    "Le Creusot",
+    "Saône-et-Loire, Burgundy, France"
+   ],
+   "actors": [
+    "Eugène Schneider",
+    "Adolphe Schneider",
+    "Jean-Baptiste Dumay"
+   ],
+   "summary_as_taught": "The Schneider brothers built a massive steelworks in Le Creusot, turning a small village into a town of 30,000 by 1900. They were archetypal paternalist employers: they provided housing, gardens, and schools, but also tightly controlled workers' lives. While some praised the company's achievements, socialist critics like Jean-Baptiste Dumay called it an 'industrial prison' where workers were regimented and surveilled even in their private lives.",
+   "quote": {
+    "text": "Nous croirions manquer à notre devoir de socialiste si, dans un moment où la question sociale passionne tout le monde, nous ne venions pas dévoiler au public l'organisation tyrannique de cette grande compagnie.",
+    "translation_en": "We would think we had failed our duty as socialists if, at a time when the social question grips everyone, we did not come forward to reveal to the public the tyrannical organization of this great company.",
+    "locator": "Point de passage — Le Creusot et la famille Schneider — https://www.lelivrescolaire.fr/page/6894458 (Doc. 3, manuel p. 206)"
+   },
+   "themes": [
+    "justice-cry"
+   ],
+   "themes_proposed": [
+    "industrial-paternalism"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter presents both sides: the positive image of paternalist capitalism (housing, gardens, schools built by the company) via Vadot's 1875 account, and Dumay's harsher 1891 critique of social control and surveillance 'not only in their productive functions but in their private, intimate life.' Dumay himself began as a Creusot worker at 13, was expelled at 18 for organizing a strike, spent years in exile, and returned as an elected deputy in 1889 — his own arc dramatizes the tension he describes.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 7 — Permanences et mutations de la société française jusqu'en 1914 (pp. 194-212)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "1re",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-fourmies-fusillade",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "The Fourmies massacre (1 May 1891)",
+    "local": "La fusillade de Fourmies (1er mai 1891)"
+   },
+   "date": {
+    "start": 1891,
+    "month": 5,
+    "day": 1,
+    "precision": "day",
+    "display": "1 May 1891"
+   },
+   "location": [
+    "Fourmies",
+    "Nord, France"
+   ],
+   "actors": [
+    "Maria Blondeau",
+    "Paul Lafargue",
+    "Séverine (Caroline Rémy)",
+    "Georges Clemenceau"
+   ],
+   "summary_as_taught": "On 1 May 1891, workers in Fourmies, a textile town in northern France, demonstrated for an eight-hour workday. The army fired on the crowd without warning, killing ten people, eight of whom were under 21. The event became a symbol of state repression against the labour movement and revealed the contradictions of the Third Republic, which proclaimed liberty and equality while violently suppressing workers. Journalist Séverine condemned the press's dismissal of the female victims as loose-living, and Clemenceau called it a 'monstrous disproportion' between the protest and the repression.",
+   "quote": {
+    "text": "On lit dans Le Temps « qu'au premier rang, et parmi les morts, il y avait, on peut bien le dire maintenant, des femmes de mœurs fort légères ».",
+    "translation_en": "One reads in Le Temps 'that in the front row, and among the dead, there were, one may now say, women of very loose morals.'",
+    "locator": "Point de passage — 1er mai 1891 - La fusillade de Fourmies — https://www.lelivrescolaire.fr/page/6894500 (Doc. 3, manuel p. 208)"
+   },
+   "themes": [
+    "justice-cry",
+    "martyrdom"
+   ],
+   "emphasis": 5,
+   "framing_notes": "This is the emotional peak of the chapter — one of only two events starred (⋆) on the opening timeline (with the 1900 Exposition otherwise unstarred, Fourmies stands out alongside inventions and CGT founding as the chapter's chosen turning points). The event is taught as a shocking revelation of the Republic's double standards. The inclusion of Séverine's feminist critique (a female journalist mocking Le Temps's cruelty toward the dead) and Clemenceau's condemnation shows multiple perspectives. Maria Blondeau died holding a hawthorn branch, since 1 May was traditionally also a spring festival — a detail the chapter's own image caption preserves.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 7 — Permanences et mutations de la société française jusqu'en 1914 (pp. 194-212)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "1re",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-immigration-xenophobia",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "Immigration and xenophobia in the Third Republic",
+    "local": "L'immigration et la xénophobie sous la Troisième République"
+   },
+   "date": {
+    "start": 1870,
+    "end": 1914,
+    "precision": "era",
+    "display": "1870-1914"
+   },
+   "location": [
+    "France",
+    "especially Lille, Marseille, and mining regions"
+   ],
+   "actors": [
+    "Marie Curie",
+    "General Mac-Mahon",
+    "Italian workers",
+    "Belgian miners"
+   ],
+   "summary_as_taught": "France experienced a surge of immigration, mainly from Belgium, Italy, Germany and Spain, driven by economic crises and demographic transitions. Immigrants were essential to the economy, particularly in mining and industry, but they faced suspicion, xenophobia, and violence. In 1893, French salt-workers at Aigues-Mortes killed several Italian workers — the chapter is careful to note this is not read simply as sudden racism, but as violence over jobs and politics for which nationality served as the justification. The 1912 law forcing 'nomads' to carry anthropometric cards illustrates the same drift from suspicion toward control. Integration was possible, as shown by figures like Marie Curie, but discrimination was widespread.",
+   "quote": {
+    "text": "À mort, les Borains ! pas d'étrangers chez nous !",
+    "translation_en": "Death to the Borains! No foreigners in our midst!",
+    "locator": "Cours — L'immigration et la place des étrangers — https://www.lelivrescolaire.fr/page/6894544 (Doc. 2, manuel p. 210)"
+   },
+   "themes": [
+    "critical-eye",
+    "immigrant-exclusion"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The chapter treats immigration as both a labour necessity and a source of conflict, and explicitly historicizes the concept itself: 'immigration' as a category is dated to France's first specific census of foreigners in 1891. Its Aigues-Mortes 'Repères' box models source-criticism directly for students, overturning the 'sudden racism' reading in favor of economic and political motive with nationality as pretext. The Zola quote (Germinal, a novel, not a period newspaper) vividly captures mob hostility toward foreign miners — an unusual choice of a literary rather than documentary source for this cours. Divergence-watch: the themes_proposed candidate 'immigrant-exclusion' matches the same free-form tag already on the US lane's Chinese Exclusion Act event (us-chinese-exclusion-act) — a genuine 2-country candidate now.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 7 — Permanences et mutations de la société française jusqu'en 1914 (pp. 194-212)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "1re",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-women-struggles",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "Women's struggles and discriminations in the Belle Époque",
+    "local": "Les femmes, entre luttes et discriminations"
+   },
+   "date": {
+    "start": 1870,
+    "end": 1914,
+    "precision": "era",
+    "display": "1870-1914"
+   },
+   "location": [
+    "France"
+   ],
+   "actors": [
+    "Hubertine Auclert",
+    "Jeanne Chauvin",
+    "Madeleine Pelletier",
+    "Louise Victoire Daubié"
+   ],
+   "summary_as_taught": "Women were essential workers in fields, factories and homes, but faced entrenched legal and social discrimination. The Napoleonic Civil Code placed them under male authority, and until 1907 they could not vote, be elected, or control their own wages. Educational reforms like the Camille Sée law (1880) opened secondary schooling for girls, but curricula reinforced domestic roles. Feminist movements grew, inspired by British and American suffragettes, with figures like Hubertine Auclert organising tax strikes and Madeleine Pelletier pushing for political equality inside socialist parties.",
+   "quote": {
+    "text": "Ne pas parler trop haut, ne pas faire de grands gestes, ne pas accaparer l'attention des gens […].",
+    "translation_en": "Not to speak too loudly, not to make grand gestures, not to monopolise people's attention...",
+    "locator": "Cours — Les femmes, entre luttes et discriminations — https://www.lelivrescolaire.fr/page/6894559 (Doc. 2, manuel p. 212)"
+   },
+   "themes": [
+    "women-rising",
+    "justice-cry"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter presents women's condition as a key contradiction of the Republic: the proclamation of universal suffrage excluded half the population. It highlights both the slow progress (more women in education and professions) and the persistent patriarchal structures. The quote from a moral instruction manual for girls illustrates the gendered expectations girls were taught even as women like Auclert campaigned ('Si nous ne comptons pas, pourquoi nous compte-t-on ?' — 'if we don't count, why are we counted [in the census]?'). A closing 'Écho des temps' box explicitly draws a line from this era's feminism to #MeToo (2017) and the Women's March (2018) — the chapter's most direct present-day connection anywhere.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 7 — Permanences et mutations de la société française jusqu'en 1914 (pp. 194-212)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "1re",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  }
+ ]
+}

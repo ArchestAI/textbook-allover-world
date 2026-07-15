@@ -1,0 +1,286 @@
+{
+ "_note": "LLM-DRAFT extraction by deepseek/deepseek-v4-flash; mechanically validated (quotes verbatim, vocab, schema). Tier-3 audited by Claude (A4, 2026-07-15): fixed a false-period truncation in the Sedan quote (source has 'la III e République le 4 septembre 1870.' as a mid-sentence continuation after 'Mais, quelques semaines après,' -- the draft silently started the quote at a lower-cased word; added a leading omission marker). Actors: 'Government provisional' -> 'the Provisional Government' (x2); dropped 'National Guard' from the June Days actors (not named in that specific passage -- the passage names only Cavaignac and 'l'armée'; 'Garde nationale' IS named in the h1-04 canuts passage, kept there); 'Louis-Napoléon' -> 'Louis-Napoleon' in actors (x2) to match the already-unaccented English form used in this file's own titles. fr-coup-detat-1851 date range extended to 1851-1852 (the summary already narrates the Dec-1852 plebiscite restoring the Empire; the stored date range now matches). All locators normalized from '(manuel p. N)' to the corpus's '..., manuel p. N' comma style; source.title gained the chapter's full page range (pp. 82-102), absent in the draft. source.kind corrected to commercial-textbook (was official-textbook); grade normalized to 'Premiere'. No alignment.global_key match found in data/global-events.json for this chapter's six events (checked french-revolution, atlantic-slave-trade -- see report for why abolition-1848 doesn't fit the latter's trade/crime framing, and candidate new keys). Themes and framing_notes otherwise held. All six events set status: verified.",
+ "extractor": {
+  "provider": "deepseek",
+  "model": "deepseek-v4-flash",
+  "attempts": [
+   {
+    "round": 0,
+    "usage": {
+     "prompt_tokens": 17884,
+     "completion_tokens": 5739,
+     "total_tokens": 23623,
+     "prompt_tokens_details": {
+      "cached_tokens": 17792
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 2377
+     },
+     "prompt_cache_hit_tokens": 17792,
+     "prompt_cache_miss_tokens": 92
+    },
+    "secs": 107.8,
+    "problems": []
+   }
+  ]
+ },
+ "events": [
+  {
+   "id": "fr-february-revolution-1848",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "The February Revolution of 1848 and the Proclamation of the Second Republic",
+    "local": "La révolution de février 1848 et la proclamation de la IIᵉ République"
+   },
+   "date": {
+    "start": 1848,
+    "end": 1848,
+    "precision": "day",
+    "display": "24 February 1848"
+   },
+   "location": [
+    "Paris, France"
+   ],
+   "actors": [
+    "Louis-Philippe I",
+    "Parisian crowd",
+    "Alphonse de Lamartine",
+    "Alexandre Ledru-Rollin",
+    "the Provisional Government"
+   ],
+   "summary_as_taught": "The revolution of February 1848 overthrew King Louis-Philippe and led to the proclamation of the Second Republic, instituting universal male suffrage and abolishing censorship. This marked the beginning of a democratic experiment, with the planting of liberty trees and a surge in political debate.",
+   "quote": {
+    "text": "La révolution de février 1848 entraîne la proclamation de la II e République et l'instauration du suffrage universel masculin.",
+    "translation_en": "The revolution of February 1848 leads to the proclamation of the Second Republic and the establishment of universal male suffrage.",
+    "locator": "Ouverture — La difficile entrée dans l'âge démocratique : la IIᵉ République et le Second Empire — https://www.lelivrescolaire.fr/page/6436548, manuel p. 82"
+   },
+   "themes": [
+    "popular-sovereignty"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter presents this as a hopeful beginning, emphasizing the rapid establishment of democratic institutions like universal suffrage and press freedom, but also foreshadows tensions.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 3 — La difficile entrée dans l'âge démocratique : la IIᵉ République et le Second Empire (pp. 82-102)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "Première",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-abolition-slavery-1848",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "Abolition of Slavery by the Second Republic",
+    "local": "Abolition de l'esclavage par la IIᵉ République"
+   },
+   "date": {
+    "start": 1848,
+    "precision": "day",
+    "display": "27 April 1848"
+   },
+   "location": [
+    "France and its colonies"
+   ],
+   "actors": [
+    "Victor Schœlcher",
+    "the Provisional Government"
+   ],
+   "summary_as_taught": "The decree abolishing slavery was signed on 27 April 1848, granting freedom and citizenship to former slaves. However, strict controls remained to appease colonists, and the full realization of equality was incomplete.",
+   "quote": {
+    "text": "Préparé par Victor Schœlcher, le décret abolissant l'esclavage au nom des principes de liberté, d'égalité et de fraternité est signé par le gouvernement provisoire le 27 avril 1848.",
+    "translation_en": "Prepared by Victor Schœlcher, the decree abolishing slavery in the name of the principles of liberty, equality and fraternity is signed by the provisional government on 27 April 1848.",
+    "locator": "Cours — Les ambitions de la IIᵉ République (fév. - juin 1848) — https://www.lelivrescolaire.fr/page/6594968, manuel p. 86"
+   },
+   "themes": [
+    "justice-cry",
+    "liberation"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Taught as a high point of republican ideals, but the textbook notes the limitations: continued control over former slaves and the exclusion of women from political rights. Note for alignment: this is the abolition act itself, distinct in angle from the registered atlantic-slave-trade key (which anchors the trade/crime framing taught by ET/JP/US/IN) — no partner key for the 1848 abolition currently exists; see report.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 3 — La difficile entrée dans l'âge démocratique : la IIᵉ République et le Second Empire (pp. 82-102)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "Première",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-june-days-1848",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "The June Days: Crushing of the Parisian Workers' Uprising",
+    "local": "Les journées de juin : écrasement de l'insurrection ouvrière parisienne"
+   },
+   "date": {
+    "start": 1848,
+    "end": 1848,
+    "precision": "day",
+    "display": "23–26 June 1848"
+   },
+   "location": [
+    "Paris, France"
+   ],
+   "actors": [
+    "Eugène Cavaignac",
+    "Parisian insurgent workers"
+   ],
+   "summary_as_taught": "After the dissolution of the National Workshops, workers erected 400 barricades. The government under Cavaignac carried out a violent repression: hundreds killed on the barricades, thousands executed or imprisoned. This broke the link between the Republic and the workers, and led to a conservative turn.",
+   "quote": {
+    "text": "Le 21 juin, un décret pris par la Commission exécutive, sans consultation de l'Assemblée, prépare la dissolution des Ateliers nationaux. En réaction, 400 barricades sont dressées dans Paris le 23 juin.",
+    "translation_en": "On 21 June, a decree issued by the Executive Commission, without consulting the Assembly, prepares the dissolution of the National Workshops. In reaction, 400 barricades are erected in Paris on 23 June.",
+    "locator": "Cours — Tensions sociales et agonie de la IIᵉ République (juin 1848 - décembre 1851) — https://www.lelivrescolaire.fr/page/6595023, manuel p. 94"
+   },
+   "themes": [
+    "inner-war",
+    "crushed-dissent"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The textbook presents this as the tragic turning point: the Republic turned against its own people, leading to the rise of conservatism and ultimately the authoritarian Empire. Divergence-watch / theme note: this and fr-canuts-revolts-lyon (Ch.4) are the same crushed-dissent spirit already registered from Peterloo (1819, taught by India), the Athens Polytechnic (Greece) and Kent State (US) — France offers two more instances of the state firing on its own protesting people, worth folding into the theme's evidence list at consolidation.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 3 — La difficile entrée dans l'âge démocratique : la IIᵉ République et le Second Empire (pp. 82-102)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "Première",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-election-louis-napoleon-1848",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "Election of Louis-Napoleon Bonaparte as President of the Republic",
+    "local": "Élection de Louis-Napoléon Bonaparte à la présidence de la République"
+   },
+   "date": {
+    "start": 1848,
+    "precision": "day",
+    "display": "10 December 1848"
+   },
+   "location": [
+    "France"
+   ],
+   "actors": [
+    "Louis-Napoleon Bonaparte",
+    "Eugène Cavaignac",
+    "French voters"
+   ],
+   "summary_as_taught": "Louis-Napoleon Bonaparte, nephew of Napoleon I, was elected president with 74% of the vote. His name brought him prestige, and he rallied conservatives and liberals. Despite his lack of political experience, he won a landslide victory, beginning his rise to authoritarian power.",
+   "quote": {
+    "text": "L'élection du 10 décembre 1848 est un triomphe pour Bonaparte, qui obtient 74 % des voix.",
+    "translation_en": "The election of 10 December 1848 is a triumph for Bonaparte, who obtains 74% of the votes.",
+    "locator": "Cours — Tensions sociales et agonie de la IIᵉ République (juin 1848 - décembre 1851) — https://www.lelivrescolaire.fr/page/6595023, manuel p. 94"
+   },
+   "themes": [
+    "popular-sovereignty"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The textbook presents this as a paradox: the democratic election of a man who would destroy the Republic. It highlights the role of the Napoleonic legend and the rural distrust of urban radicalism.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 3 — La difficile entrée dans l'âge démocratique : la IIᵉ République et le Second Empire (pp. 82-102)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "Première",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-coup-detat-1851",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "The Coup d'État of 2 December 1851 and the Restoration of the Empire",
+    "local": "Le coup d'État du 2 décembre 1851"
+   },
+   "date": {
+    "start": 1851,
+    "end": 1852,
+    "precision": "day",
+    "display": "2 December 1851 – 2 December 1852"
+   },
+   "location": [
+    "Paris, France"
+   ],
+   "actors": [
+    "Louis-Napoleon Bonaparte",
+    "the French Army"
+   ],
+   "summary_as_taught": "Unable to be re-elected due to constitutional limits, Louis-Napoleon dissolved the Assembly and seized power. The coup was followed a year later, to the day, by a plebiscite that approved the restoration of the Empire: he was proclaimed Emperor Napoleon III on 2 December 1852. This established a personal, authoritarian regime known as 'césarisme démocratique'.",
+   "quote": {
+    "text": "Le 2 décembre 1851, la Constitution l'empêchant d'être réélu président, Louis‑Napoléon Bonaparte dissout l'Assemblée nationale.",
+    "translation_en": "On 2 December 1851, the Constitution preventing him from being re-elected president, Louis‑Napoléon Bonaparte dissolves the National Assembly.",
+    "locator": "Cours — Le Second Empire : un régime autoritaire — https://www.lelivrescolaire.fr/page/6436625, manuel p. 98"
+   },
+   "themes": [
+    "power-hunger"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter emphasizes the symbolic date (anniversary of Napoleon I's coronation and of Austerlitz — 'Le 2 décembre, date clé de la dynastie napoléonienne') and describes the regime as a 'césarisme démocratique' that combined authoritarian rule with universal suffrage and plebiscites.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 3 — La difficile entrée dans l'âge démocratique : la IIᵉ République et le Second Empire (pp. 82-102)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "Première",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-fall-second-empire-1870",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "The Fall of the Second Empire and Proclamation of the Third Republic",
+    "local": "La chute du Second Empire et la proclamation de la IIIᵉ République"
+   },
+   "date": {
+    "start": 1870,
+    "precision": "day",
+    "display": "4 September 1870"
+   },
+   "location": [
+    "Sedan, France",
+    "Paris, France"
+   ],
+   "actors": [
+    "Napoleon III",
+    "Prussian Army",
+    "French people"
+   ],
+   "summary_as_taught": "After the French defeat at Sedan, Napoleon III was captured. The Third Republic was proclaimed on 4 September 1870, ending the Second Empire. The Empire, despite liberalization, fell due to military defeat.",
+   "quote": {
+    "text": "[...] la défaite française de Sedan entraîne la déchéance de l'empereur, prisonnier des Prussiens, et la proclamation de la III e République le 4 septembre 1870.",
+    "translation_en": "[...] the French defeat at Sedan leads to the fall of the emperor, prisoner of the Prussians, and the proclamation of the Third Republic on 4 September 1870.",
+    "locator": "Cours — Le Second Empire, de la répression des oppositions à la libéralisation — https://www.lelivrescolaire.fr/page/6595046, manuel p. 102"
+   },
+   "themes": [
+    "defeat-reckoning"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter ends abruptly with the fall, emphasizing that the regime did not survive defeat. It does not dwell on the defeat itself but uses it to conclude the narrative of the Empire. No registered global_key exists yet for the Franco-Prussian War / Sedan — the US book teaches the war's other consequence (German unification under Bismarck, us-wh-german-unification-bismarck-prussia-1871) as a candidate future partner; see report.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 3 — La difficile entrée dans l'âge démocratique : la IIᵉ République et le Second Empire (pp. 82-102)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "Première",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  }
+ ]
+}

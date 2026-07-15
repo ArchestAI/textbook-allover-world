@@ -296,10 +296,51 @@ viz/       index.html (reads data.js) · data.js (generated — never hand-edit)
 
 ---
 
-## 10. Status & next (updated 2026-07-14)
+## 10. Status & next (updated 2026-07-15)
 
-**Ten lanes. 2,562 events. India tells the world's story too — including the chapters
-its curriculum deleted.** The India lane grew its world-history subject 2026-07-14:
+**Eleven lanes. 2,772 events. France lands in bleu de France — and the registry
+learned that process keys were hiding seven-lane threads.** The France lane landed
+2026-07-15 in one session: Lelivrescolaire.fr Histoire 2de/1re/Terminale (the first
+web-native lane — GraphQL API, per-section URL locators via the new `--locator-hint`;
+33 units, 210 events, the first lane ever to land with ZERO T0 quote flags). Pipeline
+firsts: minimax-m3 joined the provider pool (round-0 pass on the held-out eval;
+language-dependent reasoning inflation on French → 40k budget, 22/11 split with
+cross-provider fallback — each provider rescued a unit the other failed, and one
+both-provider failure landed via the Iran quote-repair path). The §2 jurisdiction rule
+scored its cleanest result: both CN-jurisdiction drafters chose ZERO China events in
+back-to-back Terminale units (one with a dedicated «Le rôle de la Chine» subsection) —
+9 events restored from chapter text, plus a softer de-emphasis pattern (quoteless
+Tiananmen, BRI-as-clause) on two more units (FIELD-NOTES 2026-07-15). Registry: **130
+keys** (+22 in one consolidation): the process-key excavation (berlin-wall ×6 lanes,
+cuban-missile-crisis ×5, vietnam-war ×4 — all previously invisible inside cold-war;
+§4 sweep now looks INSIDE broad keys), the big-fanout set (great-depression ×6,
+european-union ×4 incl. the US event whose framing_notes begged for the key,
+september-11-2001, italian- + german-unification-1871 ×5, apartheid-end-1994,
+rwandan-genocide-1994, gulf-war-1991), the FR-anchored set (treaty-of-tordesillas,
+english-revolution-1688 — CN teaches 1640-1688 as one arc, edict-of-milan with GR+IR
+both teaching Constantine, roman-republic-founding, pact-of-umar — FR and US quote
+overlapping clauses of the same document, spanish-civil-war, soviet-great-terror,
+iranian-revolution-1979, great-leap-forward — CN's 'adjustment' vs FR/US 'famine',
+three-orders-society — IN teaches the ideology's invention, FR the society that lived
+it, and marriage-equality, a spirit: same year, statute vs court). Backfilled at
+consolidation from h1-11's Décentrement boxes: fr-may-fourth-1919 (the treaty-host's
+own telling — 3rd lane) and fr-gandhi-trial-1922. french-revolution crowding thinned
+5→2 primaries (new debt shape: an owning lane over-tagging its crown jewel). Themes:
+**49** (+4: ordained-hierarchy — IN teaches the three-orders ideology's birth, FR its
+long life · colonial-extraction ×3 lanes · immigrant-exclusion — Chinese Exclusion
+Act meets Aigues-Mortes · reform-unravels — perestroika told by CN+FR); themes.md
+gained a usage-notes section (martyrdom≠never-again, 3 mis-tags in one batch). Gaze
+index 809. Validator: Tier-2 quote caps now IMPORT the T0 gate's (350/2-sent — the
+07-13 drift debt closed); precision+subject enums enforced (8 legacy values
+normalized); "(doc. N)" false-terminator fixed; the verbatim gate's gray-zone family
+(insertion/splice/graft/footnote-digit) is mapped with a WARN-tier fix queued
+(FIELD-NOTES 2026-07-15). Coverage note of the lane: the paywall follows recency
+(the whole programme free; every locked dossier is current affairs), and the
+Ve-République chapter gives the Bataclan attacks one bare timeline label — recorded,
+not judged.
+
+Superseded — Ten lanes / 2,562 events (2026-07-14): India tells the world's story too — including the chapters
+its curriculum deleted. The India lane grew its world-history subject 2026-07-14:
 NCERT Class XI *Themes in World History*, 20 units, 134 events — among them the FOUR
 themes the 2022 'rationalisation' cut (From the Beginning of Time, The Central Islamic
 Lands, Confrontation of Cultures, The Industrial Revolution), extracted from the

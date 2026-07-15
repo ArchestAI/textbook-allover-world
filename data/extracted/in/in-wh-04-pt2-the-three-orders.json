@@ -31,12 +31,11 @@
     "translation_en": "",
     "locator": "p. 88"
    },
-   "themes": [],
-   "emphasis": 4,
-   "framing_notes": "The chapter presents the three orders as a stable medieval worldview, but also shows how it was challenged by economic and social changes. The ideology is taught as a framework for understanding feudal society, with the Hildegard quote used to illustrate the religious justification of inequality.",
-   "themes_proposed": [
+   "themes": [
     "ordained-hierarchy"
    ],
+   "emphasis": 4,
+   "framing_notes": "The chapter presents the three orders as a stable medieval worldview, but also shows how it was challenged by economic and social changes. The ideology is taught as a framework for understanding feudal society, with the Hildegard quote used to illustrate the religious justification of inequality.",
    "source": {
     "title": "Themes in World History (NCERT Class XI) (pp. 86-105)",
     "publisher": "NCERT",
@@ -45,7 +44,10 @@
     "url": "https://ncert.nic.in/textbook/pdf/kehs104.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "alignment": {
+    "global_key": "three-orders-society"
+   }
   },
   {
    "id": "in-norman-conquest-1066",

@@ -312,7 +312,10 @@
     "url": "https://openstax.org/details/books/us-history",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "alignment": {
+    "global_key": "english-revolution-1688"
+   }
   },
   {
    "id": "us-locke-two-treatises",
@@ -354,7 +357,12 @@
     "url": "https://openstax.org/details/books/us-history",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "alignment": {
+    "also": [
+     "english-revolution-1688"
+    ]
+   }
   }
  ]
 }

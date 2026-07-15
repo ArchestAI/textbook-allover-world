@@ -1,0 +1,291 @@
+{
+ "_note": "LLM-DRAFT extraction by deepseek/deepseek-v4-flash; mechanically validated (quotes verbatim, vocab, schema). PENDING semantic audit before status 'verified'. AUDITED (A3, sonnet Tier-3, 2026-07-15): 6/6 events kept. Fixed source.kind on all events. SYSTEMATIC fix: every locator in this deepseek-drafted file was missing 'manuel p. N' even though the source section headers show it (contrast the minimax-drafted h2-07 file, which included it consistently) — added the page number to all 6 quote.locator fields. Trimmed over-tagged/wrong-valence themes on 4/6 events (duty-rules, sacrifice+defeat-reckoning, reform+justice-cry, builders+knowledge-quest all didn't match the vocabulary's evidenced examples); reassigned fr-va-nu-pieds-revolt to crushed-dissent (a state's army sent to crush its own protesting subjects — the same spirit as Peterloo/Gwangju/Tiananmen/Kent State, just two centuries earlier and economic rather than political in cause) and fr-lyon-silk-industry to state-building (Colbert's ordonnances literally build a new regulatory institution, the Grande Fabrique). Added themes_proposed ordained-hierarchy on fr-societe-orders — PROMOTION-READY: India's in-three-orders-ideology (in-wh-04-pt2-the-three-orders.json) already proposed this exact spirit for the SAME three-orders concept (India teaches its medieval French origin, France teaches its Ancien-Régime persistence) — 2-country evidence now exists, see report.",
+ "extractor": {
+  "provider": "deepseek",
+  "model": "deepseek-v4-flash",
+  "attempts": [
+   {
+    "round": 0,
+    "usage": {
+     "prompt_tokens": 14261,
+     "completion_tokens": 3810,
+     "total_tokens": 18071,
+     "prompt_tokens_details": {
+      "cached_tokens": 14208
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 467
+     },
+     "prompt_cache_hit_tokens": 14208,
+     "prompt_cache_miss_tokens": 53
+    },
+    "secs": 88.2,
+    "problems": []
+   }
+  ]
+ },
+ "events": [
+  {
+   "id": "fr-societe-orders",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "The Three Orders: a divinely sanctioned hierarchy",
+    "local": "La société d'Ancien Régime : une société d'ordres"
+   },
+   "date": {
+    "start": 1610,
+    "end": 1789,
+    "precision": "era",
+    "display": "1610–1789"
+   },
+   "location": [
+    "Kingdom of France"
+   ],
+   "actors": [
+    "Charles Loyseau",
+    "the clergy",
+    "the nobility",
+    "the Third Estate"
+   ],
+   "summary_as_taught": "The textbook explains how French society was legally divided into three orders: clergy, nobility, and Third Estate, each with specific functions and privileges. This tripartite structure was inherited from the Middle Ages and justified as necessary for harmony in a God-created society. The clergy and nobility, about 2% of the population, held most wealth and privileges, while the Third Estate bore the tax burden. The text emphasizes that social dignity was based on birth, not merit.",
+   "quote": {
+    "text": "Il faut qu'il y ait de l'Ordre en toutes choses, et pour la bienséance, et pour la direction de celles-ci. [...] Car nous ne pourrions pas vivre ensemble en égalité de condition, ainsi il faut par nécessité, que les uns commandent, et que les autres obéissent.",
+    "translation_en": "There must be Order in all things, both for propriety and for their direction. [...] For we could not live together in equality of condition, thus it is necessary that some command and others obey.",
+    "locator": "Cours — La société d'Ancien Régime : une société d'ordres — Doc. 1 — https://www.lelivrescolaire.fr/page/6085164, manuel p. 238"
+   },
+   "themes": [
+    "ordained-hierarchy"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter presents the society of orders as a rigid, inherited structure that is increasingly challenged. The justification by Loyseau is quoted to show the ideological foundation, but the overall narrative points to the tensions and eventual criticism of privilege.",
+   "source": {
+    "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 8 — Tensions, mutations et crispations de la société d'ordres",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "2de",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "three-orders-society"
+   }
+  },
+  {
+   "id": "fr-va-nu-pieds-revolt",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "The Revolt of the Va Nu-pieds (1639)",
+    "local": "1639 — La révolte des Va Nu‑pieds"
+   },
+   "date": {
+    "start": 1639,
+    "precision": "year",
+    "display": "1639"
+   },
+   "location": [
+    "Normandy"
+   ],
+   "actors": [
+    "Jean Nu-pieds (unknown leader)",
+    "Colonel Gassion",
+    "Louis XIII"
+   ],
+   "summary_as_taught": "In 1639, Norman peasants and workers, known as Va Nu-pieds, revolted against the imposition of the gabelle (salt tax). The rebellion spread across the region, fueled by misery from plague, drought, and heavy taxation. The royal army under Colonel Gassion brutally suppressed the revolt, killing hundreds, including several of the revolt's leaders, in the fighting and its aftermath. The chapter uses this event to illustrate the explosive mix of fiscal pressure and popular suffering.",
+   "quote": {
+    "text": "Le colonel Gassion fut commandé de prendre les meilleures troupes de l'armée de Picardie, et s'avancer pour dissiper ces factions, châtier leurs auteurs et remettre au devoir les villes qui fomenteraient la rébellion.",
+    "translation_en": "Colonel Gassion was ordered to take the best troops from the army of Picardy and advance to disperse these factions, punish their authors, and bring back to duty the towns that fomented rebellion.",
+    "locator": "Point de passage — 1639 : La révolte des Va Nu-pieds — Doc. 6 — https://www.lelivrescolaire.fr/page/6070978, manuel p. 244"
+   },
+   "themes": [
+    "crushed-dissent"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter emphasizes both the causes (fiscal pressure, misery) and the brutal repression. It connects to modern protests with the 'Bonnets Rouges' echo. The revolt is presented as a typical peasant uprising crushed by royal power.",
+   "source": {
+    "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 8 — Tensions, mutations et crispations de la société d'ordres",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "2de",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-bourgeoisie-rise",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "The rise of the bourgeoisie and the challenge to privilege",
+    "local": "La montée en puissance de la bourgeoisie"
+   },
+   "date": {
+    "start": 1660,
+    "end": 1789,
+    "precision": "era",
+    "display": "c. 1660–1789"
+   },
+   "location": [
+    "French cities, especially Bordeaux, Lyon, Paris"
+   ],
+   "actors": [
+    "the Bonnaffé family",
+    "the bourgeoisie of commerce"
+   ],
+   "summary_as_taught": "The economic expansion of the 17th and 18th centuries enriched a bourgeois class of merchants, financiers, and manufacturers. They adopted aristocratic lifestyles but were denied noble privileges, creating frustration. The chapter notes that despite purchasing offices to gain nobility, they were often scorned by the old nobility, fueling tensions that challenged the society of orders.",
+   "quote": {
+    "text": "La haute bourgeoisie mène une existence très aisée, voire luxueuse, qui ressemble beaucoup au mode de vie des nobles ; mais elle n'en a pas les privilèges.",
+    "translation_en": "The upper bourgeoisie leads a very comfortable, even luxurious existence, much like that of the nobles; but it does not have their privileges.",
+    "locator": "Cours — L'essor des villes — 3. La montée en puissance de la bourgeoisie — https://www.lelivrescolaire.fr/page/6095519, manuel p. 246"
+   },
+   "themes": [],
+   "emphasis": 4,
+   "framing_notes": "The chapter emphasizes the contradiction between economic reality and legal status. The bourgeoisie's desire for recognition is a key driver of the tensions that lead to revolution.",
+   "source": {
+    "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 8 — Tensions, mutations et crispations de la société d'ordres",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "2de",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "themes_proposed": [
+    "wealth-without-rank"
+   ]
+  },
+  {
+   "id": "fr-lyon-silk-industry",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "The Grande Fabrique: Lyon's silk industry",
+    "local": "La Grande fabrique de soie à Lyon en 1667"
+   },
+   "date": {
+    "start": 1667,
+    "end": 1789,
+    "precision": "era",
+    "display": "1667–late 18th century"
+   },
+   "location": [
+    "Lyon"
+   ],
+   "actors": [
+    "Colbert",
+    "silk workers (tisserands)"
+   ],
+   "summary_as_taught": "Under Colbert's direction in 1667, Lyon's silk industry was reorganized into the Grande Fabrique, centralizing production and setting quality standards. The industry boomed, and by the end of the 18th century, over half of Lyon's active population worked in silk. This example illustrates the economic dynamism and manufacturing growth of the period.",
+   "quote": {
+    "text": "À la fin du XVIIIe siècle, plus de la moitié de la population active de la ville travaille dans la soie.",
+    "translation_en": "At the end of the 18th century, more than half of the city's working population worked in silk.",
+    "locator": "Cours — L'essor des villes — Repères — https://www.lelivrescolaire.fr/page/6095519, manuel p. 246"
+   },
+   "themes": [
+    "state-building"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The focus is on the state-organized economic development and its impact on urban society. It also shows the concentration of wealth in cities.",
+   "source": {
+    "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 8 — Tensions, mutations et crispations de la société d'ordres",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "2de",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-urban-inequalities",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "Urban growth and deepening inequalities",
+    "local": "Des inégalités urbaines accrues"
+   },
+   "date": {
+    "start": 1660,
+    "end": 1789,
+    "precision": "era",
+    "display": "1660–1789"
+   },
+   "location": [
+    "Paris, Bordeaux, Marseille, Nantes, Le Havre, La Rochelle"
+   ],
+   "actors": [
+    "Elisabeth Vigée-Lebrun",
+    "aristocrats",
+    "bourgeois",
+    "poor"
+   ],
+   "summary_as_taught": "Cities grew rapidly due to population increase and economic expansion. However, inequality deepened: the elite — aristocrats and wealthy bourgeois alike — dominated cultural life in salons and promenades, while the poor, including many beggars, were increasingly marginalized and confined to hospices. The chapter highlights the contrast between the glittering social life of the elite and the misery of the urban poor.",
+   "quote": {
+    "text": "Les mendiants et les errants, de plus en plus nombreux, inquiètent la société. Ils sont fréquemment enfermés dans des hospices.",
+    "translation_en": "Beggars and vagrants, increasingly numerous, worry society. They are frequently confined in hospices.",
+    "locator": "Cours — L'essor des villes — 2. Des inégalités urbaines accrues — https://www.lelivrescolaire.fr/page/6095519, manuel p. 246"
+   },
+   "themes": [
+    "common-life"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter uses the urban setting to show the growing gap between rich and poor, a key tension that destabilizes the old order.",
+   "source": {
+    "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 8 — Tensions, mutations et crispations de la société d'ordres",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "2de",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-peasant-life",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "Rural life and the unequal benefits of agricultural progress",
+    "local": "Des campagnes en mutation"
+   },
+   "date": {
+    "start": 1660,
+    "end": 1789,
+    "precision": "era",
+    "display": "1660–1789"
+   },
+   "location": [
+    "French countryside"
+   ],
+   "actors": [
+    "peasants",
+    "laboureurs",
+    "Turgot"
+   ],
+   "summary_as_taught": "About 80% of French people lived in the countryside, where life was organized around family and parish. Agricultural techniques were rudimentary, yields low, and peasants vulnerable to famines and epidemics. The chapter details the burdens of seigneurial dues and royal taxes, often taking more than half of production. Gradual improvements in the 18th century — new tools, crops, and hygiene — benefited mainly wealthy laboureurs, leaving small peasants in precarious conditions.",
+   "quote": {
+    "text": "Au total, même si la situation est variable selon les régions, plus de la moitié de la production des paysans peut leur être enlevée par ces prélèvements.",
+    "translation_en": "In total, even if the situation varies by region, more than half of the peasants' production can be taken from them by these levies.",
+    "locator": "Cours — Le monde des campagnes en mutation — 1. Les structures villageoises — https://www.lelivrescolaire.fr/page/6085669, manuel p. 242"
+   },
+   "themes": [
+    "endurance",
+    "common-life"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter presents rural life as harsh but slowly improving, while highlighting the structural inequalities that persisted.",
+   "source": {
+    "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 8 — Tensions, mutations et crispations de la société d'ordres",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "2de",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  }
+ ]
+}

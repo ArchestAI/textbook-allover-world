@@ -1,0 +1,383 @@
+{
+ "_note": "LLM-DRAFT extraction by minimax/minimax-m3; mechanically validated (quotes verbatim, vocab, schema). A parallel deepseek attempt on this chapter failed validation and was kept only as a coverage cross-check (both fr-h1-06*.failed/draft.json now deleted post-audit). Tier-3 audited by Claude (A5, 2026-07-15): the cross-check showed the failed deepseek draft had independently selected the Wallon Amendment (30 Jan 1875, the Republic's constitutional founding by ONE VOTE) where the successful minimax draft chose Dreyfus instead -- both are genuinely, richly taught in the chapter, so the auditor wrote the Wallon Amendment as a new grounded event, plus a second new event covering an entire lesson subsection the drafter never sampled (Cours 3 Section 3, 'Les Francaises privees de droits politiques' -- French women's exclusion from the vote, including the textbook's own New Zealand comparison box) -- bringing the unit to 8 events (schema cap; both new events verbatim-quoted and validated like the rest). Removed two outside-knowledge injections not grounded in the chapter text: 'Pope Pius X' in the 1905-separation event's actors (this pope is never named anywhere in the chapter -- dropped) and Dreyfus's rank 'Captain' (the chapter only ever calls him an 'officier d'artillerie' -- reworded to match). Fixed a misattribution: the black drapery belongs to the Arc de Triomphe, not the coffin, per Doc. 2's own title. Theme fixes: swapped 'builders' for 'state-building' on the Ferry school laws (an institution-building project, not a construction one) and for 'heroism' on Hugo's funeral (Hugo as worshipped hero, not the Pantheon as a built object); dropped 'rule-of-law' from the 1905 law as a stretch against the vocabulary's own ancient-law-code examples, keeping state-building + tolerance. Added quotes to events that had none (Dreyfus Affair had none at all; extended the Ferry-laws quote to two sentences for texture). Recorded in framing_notes that this chapter's own Dreyfus Affair account never names Zola or 'J'accuse' -- a genuine textbook omission, not an extraction gap (per the project's 'omissions are data' rule). source.kind corrected to commercial-textbook; grade normalized to '1re'; source.title given the chapter's page range. status: verified.",
+ "extractor": {
+  "provider": "minimax",
+  "model": "minimax-m3",
+  "attempts": [
+   {
+    "round": 0,
+    "usage": {
+     "total_tokens": 37781,
+     "total_characters": 0,
+     "prompt_tokens": 16062,
+     "completion_tokens": 21719,
+     "completion_tokens_details": {
+      "reasoning_tokens": 18171
+     },
+     "prompt_tokens_details": {
+      "cached_tokens": 128
+     }
+    },
+    "secs": 439.0,
+    "problems": []
+   }
+  ]
+ },
+ "events": [
+  {
+   "id": "fr-commune-paris-1871",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "The Paris Commune and the Bloody Week",
+    "local": "La Commune de Paris et la Semaine sanglante"
+   },
+   "date": {
+    "start": 1871,
+    "end": 1871,
+    "precision": "month",
+    "display": "March-May 1871"
+   },
+   "location": [
+    "Paris"
+   ],
+   "actors": [
+    "the Communards of Paris",
+    "Adolphe Thiers and the Versailles government",
+    "the French Army"
+   ],
+   "summary_as_taught": "After the defeat of Sedan and the proclamation of the Republic on 4 September 1870, monarchists win the February 1871 elections. Thiers is named head of the executive and signs peace with Prussia. In March 1871 Parisians revolt, proclaiming the Commune to defend the Republic and social measures. In May the army crushes the revolt in the Bloody Week. The chapter teaches the Commune as both a defence of the Republic and a founding rupture between the Republic and the working world - a trauma the Republic must later heal through the unity policies taught later in the chapter.",
+   "quote": {
+    "text": "À quand enfin la République / De la justice et du travail ?",
+    "translation_en": "When, at last, the Republic / Of justice and of work?",
+    "locator": "Cours — L'instauration de la République et de la démocratie parlementaire (1870-1875) — https://www.lelivrescolaire.fr/page/6800853 (Doc. 1, manuel p. 168)"
+   },
+   "themes": [
+    "inner-war",
+    "common-life"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The Commune is taught as both a defence of the Republic AND a 'rupture entre la République et le monde ouvrier' - a founding trauma the Republic must later overcome. It is one of only three events starred (★) on the chapter's own opening timeline, alongside the Boulangist crisis and the outbreak of WWI. Clément's revolutionary song (the workers' lament quoted here) is paired with a painting of the Versaillais entering Paris, showing both sides of the repression. Louise Michel becomes the chapter's later witness to this rupture when she returns from New Caledonia for triumphal lecture tours until her death in 1905. The Commune is also implicitly taught through the chapter's later insistence on union rights and free, secular schooling - the Republic's response to 1871.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 6 — La mise en œuvre du projet républicain (pp. 164-184)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "1re",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-amendement-wallon-1875",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "The Wallon Amendment: the Republic Wins by One Vote (1875)",
+    "local": "L'amendement Wallon (30 janvier 1875)"
+   },
+   "date": {
+    "start": 1875,
+    "precision": "day",
+    "display": "30 January 1875"
+   },
+   "location": [
+    "France"
+   ],
+   "actors": [
+    "Wallon (deputy)",
+    "the National Assembly",
+    "Adolphe Thiers",
+    "Marshal Mac-Mahon",
+    "the comte de Chambord"
+   ],
+   "summary_as_taught": "After the monarchist restoration collapsed — the comte de Chambord's refusal to accept the tricolor flag doomed the reunification of the rival royalist factions — the Assembly drifted through what the chapter calls 'the time of uncertainties' under the conservative caretakers Thiers and then Mac-Mahon. On 30 January 1875, the deputy Wallon secured passage, by a single vote, of an amendment that for the first time wrote the word 'Republic' into law; several constitutional laws followed. Republicans did not win a parliamentary majority in the Assembly until 1877, nor in the Senate until 1879, when Mac-Mahon's resignation let the Republic finally take hold.",
+   "quote": {
+    "text": "Le 30 janvier 1875, le député Wallon parvient à faire voter, à une voix près, un amendement dans lequel figure le mot République.",
+    "translation_en": "On 30 January 1875, the deputy Wallon succeeded in passing, by a single vote, an amendment in which the word Republic appeared.",
+    "locator": "Cours — L'instauration de la République et de la démocratie parlementaire (1870-1875) — https://www.lelivrescolaire.fr/page/6800853 (manuel p. 168)"
+   },
+   "themes": [
+    "state-building"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The chapter's own section title calls 1871-1879 'the time of uncertainties,' and treats the Republic's actual constitutional birth — won by a single vote — in just two sentences, less textual space than it gives the Commune or the school laws. The near-failure is set up by the comte de Chambord's refusal to recognize the tricolor flag, which wrecked the planned Orléanist-Legitimist royalist reunification. Divergence-watch: this founding-by-one-vote is a strikingly unheroic, contingent origin story compared to how other republics narrate a revolutionary rupture or a declared independence as their founding moment.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 6 — La mise en œuvre du projet républicain (pp. 164-184)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "1re",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-louise-michel-vierge-rouge",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "Louise Michel, 'the Red Virgin'",
+    "local": "Louise Michel, la Vierge rouge"
+   },
+   "date": {
+    "start": 1871,
+    "end": 1905,
+    "precision": "era",
+    "display": "1871-1905"
+   },
+   "location": [
+    "Montmartre, Paris",
+    "New Caledonia (penal colony)"
+   ],
+   "actors": [
+    "Louise Michel",
+    "Georges Clemenceau"
+   ],
+   "summary_as_taught": "Louise Michel, an illegitimate daughter of a notable and a servant, schoolteacher under the Second Empire, becomes a figurehead of the Commune, fighting alongside the Montmartre battalions with a lignard's uniform and a garde national's uniform in her bag. Sentenced to deportation in New Caledonia after the Bloody Week, she maintains a correspondence with Clemenceau and returns only after the 1880 amnesty. The chapter frames her, through both her 1886 memoir and 1898 testimony, as a triple present-day symbol - feminism, anarchism, democracy - a woman who refuses hierarchy and stands up at personal cost.",
+   "quote": {
+    "text": "Que le peuple se mette donc debout, il y a assez longtemps qu'on fouette le vieux lion pour qu'il casse la muselière.",
+    "translation_en": "Let the people stand up, it has been long enough that the old lion has been whipped for it to break its muzzle.",
+    "locator": "Point de passage — Louise Michel pendant la Commune de Paris — https://www.lelivrescolaire.fr/page/6800879 (Doc. 1, manuel p. 170)"
+   },
+   "themes": [
+    "women-rising",
+    "justice-cry"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Michel is the chapter's only dedicated individual biography and one of only two women named (with Augustine Fouillée). She is explicitly framed as a present-day symbol - 'aujourd'hui, elle est un symbole du féminisme, de l'anarchisme et de la démocratie' - showing how the Republic teaches its own repressed dissenters as part of its heritage. The chapter also records that women of the Commune - cantinières and ambulancières such as Marie Schmid, Madame Lachaise, Madame Victorine Rouchy - picked up rifles from the dead on the battlefield, an early republican teaching of women combatants rarely preserved in school histories.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 6 — La mise en œuvre du projet républicain (pp. 164-184)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "1re",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-ferry-school-laws-1881",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "Jules Ferry's school laws and the 'Black Hussars' of the Republic",
+    "local": "Les lois scolaires de Jules Ferry et les hussards noirs de la République"
+   },
+   "date": {
+    "start": 1881,
+    "end": 1882,
+    "precision": "year",
+    "display": "1881-1882"
+   },
+   "location": [
+    "France (every hamlet within 3 km of a school)"
+   ],
+   "actors": [
+    "Jules Ferry",
+    "Édouard Herriot",
+    "the republican schoolteachers (instituteurs)",
+    "Irénée Carré"
+   ],
+   "summary_as_taught": "Jules Ferry refuses that any pupil walk more than 3 km to school, so schools are built even in isolated hamlets. In 1881 the school becomes free; in 1882 it becomes obligatory and secular. The teacher becomes a soldier of the Republic, what Péguy will call the hussards noirs - young, austere, civil-uniformed agents of national unification. The chapter pairs this with linguistic unification through the méthode directe of Irénée Carré (intended to combat regional languages though applied gently), Ernest Renan's 1882 Sorbonne definition of the nation as 'the will to keep alive the inheritance received,' and Lavisse's patriotic school history textbook - the Republic's pedagogical triptych for making French people.",
+   "quote": {
+    "text": "Nos jeunes maîtres étaient beaux comme des hussards noirs. Sveltes, sévères, sanglés, sérieux et un peu tremblants de leur précoce, de leur soudaine omnipotence.",
+    "translation_en": "Our young teachers were handsome like Black Hussars. Slender, austere, buttoned-up, serious, and a little trembling at their precocious, sudden omnipotence.",
+    "locator": "Cours — Le projet d'unification de la nation — https://www.lelivrescolaire.fr/page/6800968 (Doc. 2, manuel p. 174)"
+   },
+   "themes": [
+    "state-building",
+    "common-life"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The republican schoolteacher is the chapter's most concrete hero figure - not a general or a politician but a young teacher in a black uniform, civil but quasi-military, 'un uniforme militaire encore plus sévère ... étant en uniforme civique.' The chapter is careful to note that social reproduction dominates despite Herriot's trajectory (son of a sous-officier, mayor of Lyon in 1905), and that the suppression of regional languages was applied 'très souple' - acknowledging limits without abandoning the unifying claim. The École libre des sciences politiques (1872) is taught in a sidebar as the elite complement to the popular school, with present-day critiques of grandes écoles elitism noted - the chapter's rare concession to contemporary political debate.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 6 — La mise en œuvre du projet républicain (pp. 164-184)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "1re",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-victor-hugo-pantheon-1885",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "Victor Hugo's funeral and transfer to the Panthéon (1885)",
+    "local": "Les funérailles nationales de Victor Hugo et son transfert au Panthéon"
+   },
+   "date": {
+    "start": 1885,
+    "precision": "month",
+    "display": "22 May - 1 June 1885"
+   },
+   "location": [
+    "Arc de Triomphe",
+    "Champs-Élysées",
+    "Panthéon",
+    "Paris"
+   ],
+   "actors": [
+    "Victor Hugo",
+    "Émile Augier (Académie française)",
+    "more than a million Parisians"
+   ],
+   "summary_as_taught": "As the Republic struggles with economic difficulties in 1885, Victor Hugo dies on 22 May. The government organises unprecedented national funerals: the coffin lies beneath a black-draped Arc de Triomphe, surrounded by a crowd of more than a million people; the cortege stretches several kilometres to the Panthéon - a former church transformed by law into the burial place of the Republic's great figures. The chapter frames Hugo's transfer as an act of national unification in a difficult hour: he is celebrated as 'le roi des poètes,' the sovereign poet, and the Republic renders him sovereign honours.",
+   "quote": {
+    "text": "Au souverain poète, la France rend aujourd'hui les honneurs souverains.",
+    "translation_en": "To the sovereign poet, France today renders sovereign honours.",
+    "locator": "Point de passage — Les funérailles nationales de Victor Hugo en 1885 — https://www.lelivrescolaire.fr/page/6800980 (Doc. 5, manuel p. 176)"
+   },
+   "themes": [
+    "word-power",
+    "heroism"
+   ],
+   "emphasis": 5,
+   "framing_notes": "This is the chapter's emotional peak - the only event where more than a million people are named, and the only one where Hugo's utopian republican poetry from Les Châtiments (1853) is quoted at length: 'Ô République universelle, / Tu n'es encore que l'étincelle, / Demain tu seras le soleil !' The transformation of the Panthéon from church to republican temple is taught as a paradigmatic gesture: the Republic absorbs religious architecture into its own symbolic order. The chapter does not hide that the spectacle was contested even by mourners - the abbé Mugnier's eyewitness account calls it 'trop bruyant, trop profane,' with a 'grossier et lourd parfum de foire' - an honest admission that the Republic's sacred-making could read as profane to some. Hugo's request to be transported in the corbillard des pauvres is honoured, giving the sovereign funeral a democratic accent.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 6 — La mise en œuvre du projet républicain (pp. 164-184)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "1re",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-1905-separation",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "The 1905 law of separation of Churches and State",
+    "local": "La loi de séparation des Églises et de l'État (9 décembre 1905)"
+   },
+   "date": {
+    "start": 1905,
+    "precision": "month",
+    "display": "9 December 1905"
+   },
+   "location": [
+    "Chambre des députés, Paris",
+    "churches and presbyteries across France"
+   ],
+   "actors": [
+    "Émile Combes (président du Conseil)",
+    "Ferdinand Buisson (député)",
+    "Joseph Thierry (député, opposition)"
+   ],
+   "summary_as_taught": "Since 1801 the Napoleonic Concordat had the state paying Catholic clergy. The Republic makes laïcité a foundational value, and after fierce debate - 320 amendments, a vote of 341 against 233 - the law is promulgated on 9 December 1905. Article 1 guarantees freedom of conscience and the free exercise of worships under restrictions of public order only; Article 2 states that the Republic 'ne reconnaît, ne salarie, ni ne subventionne aucun culte.' The chapter frames the law as both a constitutional achievement and the continuation of a pedagogical project - Buisson argues that making a republican requires teaching citizens to think for themselves, the opposite of making a Catholic.",
+   "quote": {
+    "text": "Le premier devoir d'une République est de faire des républicains ; et l'on ne fait pas un républicain comme on fait un catholique.",
+    "translation_en": "The first duty of a Republic is to make republicans; and one does not make a republican as one makes a Catholic.",
+    "locator": "Point de passage — 1905 - La loi de séparation des Églises et de l'État — https://www.lelivrescolaire.fr/page/6801007 (Doc. 2, manuel p. 184)"
+   },
+   "themes": [
+    "state-building",
+    "tolerance"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The 1905 law is the culminating political act of the chapter's narrative arc - laïcité moves from the school curriculum (1882) to constitutional principle (1905), and from there to the entire relation between state and religion. The chapter includes opposition voices (the Catholic deputy Joseph Thierry warning of new divisions) without endorsing them, and acknowledges that implementation triggered violence during the inventories of church property in early 1906. The Republic does not crush the Church but redefines the relation: it stops paying it, ending the financial tie that had structured French religious life since 1801. A Voltaire-led caricature shows Combes about to sever the link between Pope and Marianne while a drunken monk sleeps below - the chapter lets the image carry the republican joke without endorsing its anticlerical edge.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 6 — La mise en œuvre du projet républicain (pp. 164-184)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "1re",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-women-suffrage-exclusion",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "French Women, Excluded from Political Rights",
+    "local": "Les Françaises privées de droits politiques"
+   },
+   "date": {
+    "start": 1880,
+    "end": 1914,
+    "precision": "era",
+    "display": "1880-1914"
+   },
+   "location": [
+    "France"
+   ],
+   "actors": [
+    "French republican lawmakers (opposed to women's suffrage)",
+    "Union française pour le suffrage des femmes (1909)",
+    "La Fronde (newspaper, run entirely by women)",
+    "left-wing political parties"
+   ],
+   "summary_as_taught": "Republicans feared that women, often seen as under the Church's influence, might vote in ways that endangered secularism or favored a return of reactionary currents to power — so Frenchwomen remained excluded from political rights even as other freedoms expanded. New associational and press freedoms nonetheless let the suffragist movement organize: 112 associations and 44 suffragist newspapers appeared between 1880 and 1914, including La Fronde, written and run entirely by women. The demand intensified after 1900, but the Assembly never made it a priority; only left-wing parties took a clear pro-suffrage position.",
+   "quote": {
+    "text": "Le vote des femmes effraie. Les républicains considèrent qu'elles sont souvent sous l'influence de l'Église, et que leur vote pourrait mettre en danger la laïcité républicaine et favoriser le retour de courants réactionnaires au pouvoir.",
+    "translation_en": "Women's suffrage is frightening. Republicans believe that women are often under the Church's influence, and that their vote could endanger republican secularism and favor the return of reactionary currents to power.",
+    "locator": "Cours — L'affirmation des libertés fondamentales — https://www.lelivrescolaire.fr/page/6800988 (manuel p. 180)"
+   },
+   "themes": [
+    "women-rising",
+    "critical-eye"
+   ],
+   "emphasis": 4,
+   "framing_notes": "This entire numbered subsection ('3 Les Françaises privées de droits politiques') is the chapter's own self-check on the 'age of liberties' it has just celebrated — the section right before it is literally titled 'De véritables libertés ?' (real freedoms?). The textbook deliberately decenters the French story here: a full comparative sidebar on New Zealand, the first country to grant women the vote (1893), profiles suffragist Kate Sheppard's 270-metre petition and names her a heroine on the $10 note — implicitly measuring France's much slower timeline (women voted only in 1944) against a country that moved decades earlier. Divergence-watch: a strong candidate for a shared alignment key with any lane that teaches its own women's-suffrage story.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 6 — La mise en œuvre du projet républicain (pp. 164-184)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "1re",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-dreyfus-affair",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "The Dreyfus Affair",
+    "local": "L'affaire Dreyfus"
+   },
+   "date": {
+    "start": 1894,
+    "end": 1906,
+    "precision": "era",
+    "display": "1894-1906"
+   },
+   "location": [
+    "France (army, press, parliament)"
+   ],
+   "actors": [
+    "Alfred Dreyfus",
+    "the journalists and politicians who defended him",
+    "Pierre Waldeck-Rousseau"
+   ],
+   "summary_as_taught": "In 1894 Alfred Dreyfus, a Jewish artillery officer from Alsace who had taken French nationality after the loss of 1871, is accused of espionage for Germany. In a France where antisemitism runs deep, the investigation is falsified, the press convicts him, and he is exiled. It takes twelve years for journalists and politicians to prove his innocence; in 1906 the judgment is annulled and he is named chevalier of the Légion d'honneur. The chapter frames the Affair as a decisive test of the Republic's claim to justice over prejudice.",
+   "quote": {
+    "text": "Pour les « dreyfusards », la défense de Dreyfus devient en effet une façon de soutenir les valeurs laïques et républicaines, face à une partie de l'opinion conservatrice et antisémite. Les « antidreyfusards », eux, défendent une France traditionnelle et nationaliste.",
+    "translation_en": "For the 'Dreyfusards,' defending Dreyfus became a way of upholding secular and republican values against a conservative and antisemitic segment of opinion. The 'anti-Dreyfusards,' for their part, defended a traditional, nationalist France.",
+    "locator": "Cours — La République contestée et en débat — https://www.lelivrescolaire.fr/page/6800993 (manuel p. 182)"
+   },
+   "themes": [
+    "justice-cry"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The Affair is treated briefly but explicitly as one of the Republic's three 'contestation' currents, alongside revolutionary syndicalism and Catholic reaction. The chapter's most striking pedagogical choice is giving Dreyfus a fuller biographical arc than most characters: he is remobilised during WWI and dies in 1935 - a quiet reminder that the Affair's protagonist outlived the Republic that had wronged him. The chapter pairs the Affair with the antisemitic slogans of Émile Keller ('le régime impie et persécuteur') to teach that the Republic faced not just political opponents but an active ideological current of Catholic-nationalist antisemitism. Notably, this chapter's own account never names Émile Zola or 'J'accuse' at all — the defence is described only as 'plusieurs journalistes et hommes politiques,' an omission worth recording as-is rather than silently filling in from outside knowledge.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 6 — La mise en œuvre du projet républicain (pp. 164-184)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "1re",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  }
+ ]
+}

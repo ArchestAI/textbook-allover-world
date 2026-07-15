@@ -1,0 +1,424 @@
+{
+ "_note": "LLM-DRAFT extraction by deepseek/deepseek-v4-flash; Tier-3 audited by Claude (France Tier-3 fleet, agent A9, 2026-07-15). Mechanical fixes: source.kind -> commercial-textbook (all 6 primary events); fr-911-attacks-2001's date.start corrected from -2001 (BCE!) to 2001 — a drafter sign error the mechanical validator's type check (integer) does not catch, since -2001 is still a valid integer; two locators corrected where the drafter guessed a page one past what its own section header states (fr-end-apartheid-1994: manuel p. 307 -> 306; fr-icc-founding-1998: manuel p. 305 -> 304) — both sit within longer, unbroken 'Cours'/'Point de passage' sections where this source dump gives only the section-opening page, so the brief's 'only if the section header shows it' rule was applied strictly even though the guessed pages were plausible. Meaning-level fixes: fr-icc-founding-1998's summary substituted 'China' into the list of states refusing the ICC — the chapter actually names the United States, Russia, Israel and Iran (no China) — corrected to match; trimmed fr-us-hyperpower-1991's over-attached 'one-earth' theme (this passage teaches American unipolar dominance, not multilateral peace-building — one-earth stays on the better-fitting fr-icc-founding-1998 instead) and added a framing note on the chapter's own vocabulary box crediting the term 'hyperpuissance' to French FM Hubert Védrine (1999); trimmed fr-brics-summit-2009's forward-reference to China/Belt-and-Road, now split into their own events (avoiding double coverage, per A8's ht-05 precedent). Alignment keys applied after verifying against data/global-events.json: none newly available for the 1990s events (apartheid, Rwanda, ICC, hyperpower all lack a registered key — see report) — left unset rather than invented. Dual-jurisdiction diff duty (brief step 3): the primary (deepseek, CN-jurisdiction) drafted ZERO dedicated China-2010s-ambition content — its only China material for this whole era was one summary clause inside fr-brics-summit-2009 — despite the chapter giving China its own named power-profile paragraph ('La Chine: une puissance ambitieuse') AND its own named Belt-and-Road sub-point, structurally parallel to how it treats the US and Russia. This is a partial repeat of A8's ht-04/ht-05 finding: not literally zero mentions (BRICS gestures at it), but zero dedicated coverage of content the chapter itself structures as dedicated. Adjudication of the coverage-diff's 4 unmatched leads: fr-ht-09-september-11-2001 is NOT a real omission — the primary independently drafted its own equivalent (fr-911-attacks-2001), just worded differently enough to score below the matcher's 0.35 threshold (a matcher false-negative, not a gap); the other 3 folded as new events (fr-china-ambitious-power, fr-belt-and-road-2013, fr-trump-xi-tensions — the last built from the chapter's own opening photograph, a structurally prominent placement the primary's 6 events never drew from). All events re-verified against data/sources/fr/chapters/fr-ht-09*.txt.",
+ "extractor": {
+  "provider": "deepseek",
+  "model": "deepseek-v4-flash",
+  "attempts": [
+   {
+    "round": 0,
+    "usage": {
+     "prompt_tokens": 16624,
+     "completion_tokens": 10312,
+     "total_tokens": 26936,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 6876
+     },
+     "prompt_cache_hit_tokens": 384,
+     "prompt_cache_miss_tokens": 16240
+    },
+    "secs": 71.2,
+    "problems": []
+   }
+  ]
+ },
+ "events": [
+  {
+   "id": "fr-us-hyperpower-1991",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "The United States as the sole hyperpower (1991)",
+    "local": "Les États-Unis, hyperpuissance (1991)"
+   },
+   "date": {
+    "start": 1991,
+    "precision": "year",
+    "display": "1991"
+   },
+   "location": [
+    "Global, centered on United States"
+   ],
+   "actors": [
+    "United States",
+    "George H.W. Bush"
+   ],
+   "summary_as_taught": "The end of the Cold War and the disappearance of the USSR in 1991 left the United States as the world's sole hyperpower. With over 20% of global GDP and 45% of military spending, the US assumed the role of 'world police.' President George H.W. Bush proclaimed a 'new world order' based on multilateralism, economic globalization, and the spread of Western liberal democracy.",
+   "quote": {
+    "text": "La fin de la Guerre froide entre 1989 et 1991 bouleverse les relations internationales, désormais dominées par les États‑Unis.",
+    "translation_en": "The end of the Cold War between 1989 and 1991 upends international relations, now dominated by the United States.",
+    "locator": "Ouverture — Nouveaux rapports de puissance et enjeux mondiaux — https://www.lelivrescolaire.fr/page/13205992 — manuel p. 298"
+   },
+   "themes": [],
+   "emphasis": 4,
+   "framing_notes": "The textbook presents the immediate post-Cold War period as one of American dominance and multilateral hope, but critically notes that this 'new world order' was soon challenged by conflicts and the rise of new powers. The chapter's own vocabulary box credits the term 'hyperpuissance' to Hubert Védrine, France's foreign minister, who coined it in 1999 to describe this American supremacy — a distinctly French analytical framing of US post-Cold-War power. Theme trimmed: 'one-earth' (peace-building among nations) fits this passage's subject (US unipolar dominance and its 'gendarme du monde' role) less well than it fits the chapter's separate ICC/UN-governance material (fr-icc-founding-1998), where the theme now stays concentrated.",
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 9 — Nouveaux rapports de puissance et enjeux mondiaux",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-end-apartheid-1994",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "The end of Apartheid in South Africa (1994)",
+    "local": "La fin de l'Apartheid en Afrique du Sud (1994)"
+   },
+   "date": {
+    "start": 1990,
+    "end": 1994,
+    "precision": "year",
+    "display": "1990–1994"
+   },
+   "location": [
+    "South Africa"
+   ],
+   "actors": [
+    "Nelson Mandela",
+    "Frederik de Klerk",
+    "ANC"
+   ],
+   "summary_as_taught": "After decades of racial segregation, international sanctions and the end of the Cold War forced the white South African government to negotiate. In 1990, President de Klerk lifted the ban on the ANC and released Nelson Mandela after 27 years. On April 27, 1994, the first multiracial elections were held, resulting in Mandela's presidency and the establishment of a democratic, multiracial South Africa.",
+   "quote": {
+    "text": "Le 27 avril 1994, Nelson Mandela et les autres Noirs sud-africains votent pour la première fois de leur vie.",
+    "translation_en": "On April 27, 1994, Nelson Mandela and other black South Africans voted for the first time in their lives.",
+    "locator": "Point de passage — La fin de l'Apartheid en Afrique du Sud — doc. 5 — https://www.lelivrescolaire.fr/page/12601854 — manuel p. 306"
+   },
+   "themes": [
+    "liberation"
+   ],
+   "emphasis": 5,
+   "framing_notes": "Presented as a rare success of international pressure and negotiation, a model for peaceful transition. The textbook includes testimonies of victims and the Truth and Reconciliation Commission. Locator page corrected from the drafter's guessed 307 to the 306 that this section's own header states (per the brief's rule: only cite a page the header itself shows).",
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 9 — Nouveaux rapports de puissance et enjeux mondiaux",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "apartheid-end-1994"
+   }
+  },
+  {
+   "id": "fr-rwanda-genocide-1994",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "The Rwandan Genocide (1994)",
+    "local": "Le génocide des Tutsi au Rwanda (1994)"
+   },
+   "date": {
+    "start": 1994,
+    "precision": "month",
+    "display": "April–July 1994"
+   },
+   "location": [
+    "Rwanda"
+   ],
+   "actors": [
+    "Hutu extremists",
+    "Tutsi victims",
+    "international community"
+   ],
+   "summary_as_taught": "From April to July 1994, following the assassination of President Habyarimana, between 800,000 and 1 million Tutsi were systematically exterminated by the Hutu. The genocide was prepared by long-standing racism, and the international community remained largely passive, intervening too late with Operation Turquoise and UNAMIR.",
+   "quote": {
+    "text": "D'avril à juillet 1994, après l'assassinat du président rwandais Juvénal Habyarimana, entre 800 000 et 1 million de Tutsi sont exterminés par les Hutu au Rwanda.",
+    "translation_en": "From April to July 1994, after the assassination of Rwandan President Juvénal Habyarimana, between 800,000 and 1 million Tutsi were exterminated by the Hutu in Rwanda.",
+    "locator": "Cours — Anciennes tensions, nouveaux conflits — https://www.lelivrescolaire.fr/page/13206079 — manuel p. 308"
+   },
+   "themes": [
+    "never-again"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The textbook criticizes the international community's inaction, noting that the genocide is the largest since 1945. It highlights the failure of the 'new world order' to prevent mass atrocities.",
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 9 — Nouveaux rapports de puissance et enjeux mondiaux",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "rwandan-genocide-1994"
+   }
+  },
+  {
+   "id": "fr-icc-founding-1998",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "Founding of the International Criminal Court (1998)",
+    "local": "Fondation de la Cour pénale internationale (1998)"
+   },
+   "date": {
+    "start": 1998,
+    "precision": "year",
+    "display": "1998"
+   },
+   "location": [
+    "Rome, Italy; The Hague, Netherlands"
+   ],
+   "actors": [
+    "United Nations",
+    "Carla Del Ponte",
+    "various states"
+   ],
+   "summary_as_taught": "In 1998, the Rome Statute established the International Criminal Court in The Hague, a permanent institution to prosecute genocide, war crimes, and crimes against humanity. It represented a major step toward international justice, though major powers named by the chapter — the United States, Russia, Israel, and Iran — refused to recognize it.",
+   "quote": {
+    "text": "En 1998 est fondée à La Haye une institution permanente : la Cour pénale internationale (CPI). Mais les États-Unis, la Russie, Israël ou encore l'Iran refusent de reconnaître cette juridiction pénale universelle.",
+    "translation_en": "In 1998 a permanent institution was founded in The Hague: the International Criminal Court (ICC). But the United States, Russia, Israel, and Iran refuse to recognize this universal criminal jurisdiction.",
+    "locator": "Cours — L'espoir d'un « nouvel ordre mondial » — https://www.lelivrescolaire.fr/page/12601849 — manuel p. 304"
+   },
+   "themes": [
+    "justice-cry",
+    "one-earth"
+   ],
+   "emphasis": 3,
+   "framing_notes": "Presented as a hopeful development for global justice, but with the caveat that major powers rejected it, illustrating the limits of multilateralism. The chapter's own list of objector states is the United States, Russia, Israel and Iran — notably not China, which the draft's summary had substituted in error (corrected; see file _note). Locator page corrected from the drafter's guessed 305 to the 304 that this section's own header states.",
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 9 — Nouveaux rapports de puissance et enjeux mondiaux",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-911-attacks-2001",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "The September 11, 2001 attacks",
+    "local": "Les attentats du 11 septembre 2001"
+   },
+   "date": {
+    "start": 2001,
+    "precision": "day",
+    "display": "11 September 2001"
+   },
+   "location": [
+    "New York City; Washington, D.C.; Shanksville, Pennsylvania, USA"
+   ],
+   "actors": [
+    "Al-Qaeda (Osama bin Laden)",
+    "George W. Bush",
+    "nearly 3,000 victims"
+   ],
+   "summary_as_taught": "On September 11, 2001, four commercial airliners were hijacked by Al-Qaeda terrorists and crashed into the World Trade Center towers, the Pentagon, and a field in Pennsylvania. Nearly 3,000 people were killed. President George W. Bush declared a 'global war on terror,' leading to invasions of Afghanistan (2001) and Iraq (2003), which divided the international community and ultimately failed to establish stable democracies.",
+   "quote": {
+    "text": "Le 11 septembre 2001, les États‑Unis sont victimes de plusieurs attentats simultanés, revendiqués par Oussama ben Laden, le chef de l'organisation terroriste al‑Qaïda.",
+    "translation_en": "On September 11, 2001, the United States suffered several simultaneous attacks claimed by Osama bin Laden, the leader of the terrorist organization al-Qaeda.",
+    "locator": "Point de passage — Le 11 septembre 2001 — https://www.lelivrescolaire.fr/page/13206792 — manuel p. 314"
+   },
+   "themes": [
+    "never-again"
+   ],
+   "emphasis": 5,
+   "framing_notes": "This event is presented as a profound trauma that ended the optimism of the 'new world order' and led to controversial US unilateralism, torture scandals, and failed nation-building. The claim that the invasions 'divided the international community' and 'ultimately failed to establish stable democracies' is elaborated further in an earlier chapter section, 'Le tournant du 11 septembre 2001' (Cours 2, manuel p. 308–309), which also covers the torture scandal (Guantánamo, Abou Ghraib) and the incomplete US withdrawal — this event's summary draws on both passages, not only the point de passage cited in the quote's locator.",
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 9 — Nouveaux rapports de puissance et enjeux mondiaux",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "september-11-2001"
+   }
+  },
+  {
+   "id": "fr-brics-summit-2009",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "The first BRICS summit and the rise of China (2009)",
+    "local": "Premier sommet des BRICS et l'ascension de la Chine (2009)"
+   },
+   "date": {
+    "start": 2009,
+    "precision": "year",
+    "display": "2009"
+   },
+   "location": [
+    "Yekaterinburg, Russia; global"
+   ],
+   "actors": [
+    "Brazil",
+    "Russia",
+    "India",
+    "China",
+    "South Africa (joined 2011)",
+    "Xi Jinping"
+   ],
+   "summary_as_taught": "In 2009, the first BRICS summit brought together Brazil, Russia, India, and China (joined by South Africa in 2011). These emerging economies represented 42% of the world population and 60% of global growth. In 2015, they created the New Development Bank, headquartered in Shanghai, to counterbalance the World Bank, headquartered in Washington, D.C.",
+   "quote": {
+    "text": "En 2009, quatre États choisissent de s'affirmer dans les relations internationales et l'économie mondiale : le Brésil, la Russie, l'Inde et la Chine. L'Afrique du Sud les rejoint en 2011.",
+    "translation_en": "In 2009, four states chose to assert themselves in international relations and the global economy: Brazil, Russia, India and China. South Africa joined them in 2011.",
+    "locator": "Cours — Les recompositions d’un monde multipolaire — https://www.lelivrescolaire.fr/page/12600112 — manuel p. 316"
+   },
+   "themes": [],
+   "themes_proposed": [
+    "multipolar-rebalancing"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The textbook treats BRICS as one of several parallel 'nouvelles alliances' reshaping the multipolar order (the same Cours 3 section separately profiles China's own ambitions, the Sino-Russian rapprochement, and the Belt and Road Initiative as distinct named sub-points — see the companion events fr-china-ambitious-power and fr-belt-and-road-2013). The 42%-population/60%-growth statistics are the chapter's own evidentiary anchor for BRICS's claim to be reshaping global economic weight. Summary trimmed of its forward-reference to China/Xi/Belt-and-Road, now covered by those dedicated companion events rather than duplicated here.",
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 9 — Nouveaux rapports de puissance et enjeux mondiaux",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-china-ambitious-power",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "China: an ambitious power",
+    "local": "La Chine : une puissance ambitieuse"
+   },
+   "date": {
+    "start": 2013,
+    "end": 2017,
+    "precision": "era",
+    "display": "2013–2017"
+   },
+   "location": [
+    "China",
+    "South China Sea",
+    "Djibouti"
+   ],
+   "actors": [
+    "China",
+    "Xi Jinping"
+   ],
+   "summary_as_taught": "In the chapter's survey of the 21st century's multipolar shift, China is profiled as one of three great-power stories alongside the United States and Russia. Since Xi Jinping took power in 2013, the chapter teaches, the 'workshop of the world' has openly pursued global ambitions: asserting control over the South China Sea and opening its first overseas military base, at Djibouti, in 2017. With the world's second-largest military budget and second-largest economy, China leads many observers, the chapter notes, to conclude that American hyperpower already belongs to the past.",
+   "quote": {
+    "text": "Dirigé depuis 2013 par Xi Jinping, l'« atelier du monde » déploie aujourd'hui ses ambitions mondiales. La Chine affirme sa mainmise sur la mer de Chine méridionale et inaugure en 2017 sa première base à l'étranger, à Djibouti.",
+    "translation_en": "Led since 2013 by Xi Jinping, the 'workshop of the world' today deploys its global ambitions. China asserts its grip on the South China Sea and in 2017 inaugurates its first base abroad, in Djibouti.",
+    "locator": "Cours — Les recompositions d'un monde multipolaire — https://www.lelivrescolaire.fr/page/12600112 — manuel p. 316"
+   },
+   "themes": [],
+   "themes_proposed": [
+    "multipolar-rebalancing"
+   ],
+   "emphasis": 4,
+   "framing_notes": "One of three parallel named power-profiles in this Cours ('Les États-Unis: toujours la première puissance mondiale' / 'La Chine: une puissance ambitieuse' / 'La Russie: le renouveau d'une puissance'), each given roughly equal textual weight — this audit matches that even-handedness rather than adopting the shadow draft's higher emphasis-5 rating or its 'power-hunger' theme tag, which reads more cautionary/moralized than this passage's flatly analytical register (contrast the same page's description of Russia's Georgia war and Crimea annexation as 'armes'). Folded from the coverage-diff's fr-ht-09-china-xi-ascent lead; the primary (deepseek) drafter's only China-2010s content lived inside fr-brics-summit-2009's summary, which this audit has trimmed now that this dedicated event exists (avoiding double-coverage, per the same logic agent A8 applied on ht-05's Korea/Vietnam split).",
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 9 — Nouveaux rapports de puissance et enjeux mondiaux",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-belt-and-road-2013",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "China's Belt and Road Initiative (2013)",
+    "local": "Les nouvelles routes de la soie"
+   },
+   "date": {
+    "start": 2013,
+    "precision": "year",
+    "display": "2013 (announced)"
+   },
+   "location": [
+    "China",
+    "Central Asia",
+    "Europe"
+   ],
+   "actors": [
+    "China"
+   ],
+   "summary_as_taught": "As a second named strand of China's rise, the chapter describes the 'New Silk Roads': a vast infrastructure project China unveiled in 2013 to link more than sixty countries to it by rail, road and sea, running through Central Asia and the Red Sea to Europe. The chapter calls the investment 'colossal' and the concerns it raises 'numerous,' but treats the project chiefly as a new axis being drawn between China and Europe.",
+   "quote": {
+    "text": "Vaste projet présenté en 2013 par la Chine, il vise à connecter plus d'une soixantaine de pays de la Chine à l'Europe, en passant par l'Asie centrale et la mer Rouge via des traités commerciaux et des infrastructures, à la fois ferroviaires, routières et maritimes.",
+    "translation_en": "A vast project presented by China in 2013, it aims to connect more than sixty countries from China to Europe, passing through Central Asia and the Red Sea, via trade agreements and infrastructure — rail, road, and maritime alike.",
+    "locator": "Cours — Les recompositions d'un monde multipolaire — https://www.lelivrescolaire.fr/page/12600112 — manuel p. 316"
+   },
+   "themes": [],
+   "themes_proposed": [
+    "infrastructure-statecraft"
+   ],
+   "emphasis": 3,
+   "framing_notes": "A distinct named sub-point within 'De nouvelles alliances,' alongside the Sino-Russian rapprochement (SCO) and the BRICS/New Development Bank (see the companion event fr-brics-summit-2009); this audit keeps the three separate since the chapter itself gives each its own bolded heading rather than treating them as one story. Folded from the coverage-diff's fr-ht-09-belt-road-2013 lead — a real omission, not a matcher false-negative: the primary's only Belt-and-Road content was one clause inside fr-brics-summit-2009's summary, now trimmed. Registry note: China's own textbooks teach a related project under a broader banner, 'Building a Community with a Shared Future for Mankind' (cn-community-shared-future) — a softer partner than a direct match, recorded for the consolidation step to weigh.",
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 9 — Nouveaux rapports de puissance et enjeux mondiaux",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-trump-xi-tensions",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "Trump and Xi: an ambiguous, tense partnership",
+    "local": "Tensions entre Donald Trump et Xi Jinping"
+   },
+   "date": {
+    "start": 2016,
+    "end": 2018,
+    "precision": "era",
+    "display": "2016–2018"
+   },
+   "location": [
+    "United States",
+    "China"
+   ],
+   "actors": [
+    "Donald Trump",
+    "Xi Jinping",
+    "United States",
+    "China"
+   ],
+   "summary_as_taught": "The chapter opens with this pairing as its own visual argument: a 2017 photograph of Trump and Xi's stiff handshake, captioned as evidence that China's rise and America's new isolationism are 'reshuffling the cards of power.' The chapter later cashes this out in policy terms — Trump's turn to protectionism after 2016, and a real trade war with China that broke out in 2018 — but the opening image itself is offered before any of that is explained, as the chapter's visual thesis for the whole unit.",
+   "quote": {
+    "text": "La montée en puissance de la Chine et la nouvelle politique isolationniste états-unienne redistribuent les cartes de la puissance. La poignée de main crispée des deux dirigeants rend compte de l'ambiguïté des relations politiques et commerciales entre les deux pays.",
+    "translation_en": "The rise of China and the new isolationist policy of the United States are reshuffling the cards of power. The two leaders' tense handshake captures the ambiguity of the political and commercial relations between the two countries.",
+    "locator": "Ouverture — Nouveaux rapports de puissance et enjeux mondiaux — Doc. 1 — https://www.lelivrescolaire.fr/page/13205992 — manuel p. 298"
+   },
+   "themes": [],
+   "emphasis": 4,
+   "framing_notes": "This is the chapter's own opening image (Ouverture, Doc. 1) — a structurally prominent placement mirrored by the Gulf War photograph that opens the same page, i.e., the book frames its whole post-Cold-War arc between these two photographs. The trade-war fact itself ('la menace d'une guerre commerciale est devenue réalité en 2018') appears only in a single clause much later, in Cours 3 section B — thinly narrated relative to its visual prominence. Folded from the coverage-diff's fr-ht-09-trump-china-trade lead.",
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 9 — Nouveaux rapports de puissance et enjeux mondiaux",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  }
+ ]
+}

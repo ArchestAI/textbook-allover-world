@@ -1,0 +1,293 @@
+{
+ "_note": "LLM-DRAFT extraction by minimax/minimax-m3; mechanically validated (quotes verbatim, vocab, schema). PENDING semantic audit before status 'verified'.",
+ "extractor": {
+  "provider": "minimax",
+  "model": "minimax-m3",
+  "attempts": [
+   {
+    "round": 0,
+    "usage": {
+     "total_tokens": 42688,
+     "total_characters": 0,
+     "prompt_tokens": 20136,
+     "completion_tokens": 22552,
+     "prompt_tokens_details": {
+      "cached_tokens": 114
+     }
+    },
+    "secs": 232.8,
+    "problems": []
+   }
+  ]
+ },
+ "events": [
+  {
+   "id": "in-prinsep-piyadassi",
+   "country": "IN",
+   "subject": "national-history",
+   "title": {
+    "en": "1838: James Prinsep deciphers Brahmi and finds Piyadassi-Asoka",
+    "local": "प्रिन्सेप और प्रियदर्शी"
+   },
+   "date": {
+    "start": 1838,
+    "precision": "year",
+    "display": "1838"
+   },
+   "location": [
+    "Calcutta (Bengal Asiatic Society); inscriptions and coins from across the subcontinent"
+   ],
+   "actors": [
+    "James Prinsep",
+    "Indian pandits who assisted him",
+    "Piyadassi / Asoka (revealed through the decipherment)"
+   ],
+   "summary_as_taught": "The chapter opens not with a king but with a decipherment. In the 1830s, James Prinsep, an officer in the East India Company's mint, decoded Brahmi and Kharosthi — the scripts of the earliest inscriptions and coins. He found that most mentioned a king called Piyadassi ('pleasant to behold'), and that some also named Asoka, a ruler already known from Buddhist texts. The decipherment gave a new direction to early Indian political history: by the early decades of the twentieth century, the broad contours of dynastic lineages were in place. The textbook frames this as a foundational moment — a continent's past made readable — and then returns to it twice (in Section 7, on how Brahmi and Kharosthi were actually deciphered) to make the lesson explicit.",
+   "quote": {
+    "text": "He found that most of these mentioned a king referred to as Piyadassi – meaning \"pleasant to behold\"; there were a few inscriptions which also referred to the king as Asoka, one of the most famous rulers known from Buddhist texts.",
+    "translation_en": "",
+    "locator": "p. 28"
+   },
+   "themes": [
+    "knowledge-quest",
+    "critical-eye"
+   ],
+   "emphasis": 4,
+   "framing_notes": "A chapter about ancient India begins in 1838 with a colonial officer's discovery. The narrative elevates Prinsep as the hero of reading, supported by unnamed 'Indian pandits' — a quiet nod to the collaborative work of decipherment. The textbook softens the colonial context to focus on the work of reconstruction itself: epigraphy as a tool that 'gave a new direction' to historical inquiry. This is the chapter's first explicit teaching of how to read sources against themselves, returned to in Section 7 with the full mechanics of the decipherment.",
+   "source": {
+    "title": "Themes in Indian History Part I, Theme Two: Kings, Farmers and Towns (pp. 28-29, 46-47, 51)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XII",
+    "url": "https://ncert.nic.in/textbook/pdf/lehs102.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "extracted"
+  },
+  {
+   "id": "in-magadha-rise",
+   "country": "IN",
+   "subject": "national-history",
+   "title": {
+    "en": "The rise of Magadha: iron, elephants and the Ganga",
+    "local": "मगध का उत्कर्ष"
+   },
+   "date": {
+    "start": -600,
+    "end": -400,
+    "precision": "era",
+    "display": "c. 600–400 BCE"
+   },
+   "location": [
+    "Magadha (present-day Bihar); iron mines of present-day Jharkhand; Rajagaha (Rajgir) and Pataliputra (Patna)"
+   ],
+   "actors": [
+    "Bimbisara",
+    "Ajatasattu",
+    "Mahapadma Nanda",
+    "the Magadhan ministers"
+   ],
+   "summary_as_taught": "The sixth century BCE is taught as a major turning point: sixteen mahajanapadas emerged, with iron tools, coinage, cities, and new systems of thought. Between the sixth and fourth centuries BCE, Magadha became the most powerful of them. Modern historians attribute this to agricultural productivity, accessible iron mines, the region's elephants, and the Ganga's cheap communications. Early Buddhist and Jaina writers instead attribute it to the ruthlessly ambitious policies of kings — Bimbisara, Ajatasattu, Mahapadma Nanda — and their ministers. The capital moved from fortified Rajagaha ('house of the king') in the hills to Pataliputra on the Ganga, a river-crossing city that would become the seat of India's first empire.",
+   "quote": {
+    "text": "Magadha was a region where agriculture was especially productive. Besides, iron mines (in present-day Jharkhand) were accessible and provided resources for tools and weapons.",
+    "translation_en": "",
+    "locator": "p. 31"
+   },
+   "themes": [
+    "state-building",
+    "builders"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter explicitly sets two explanations against each other: structural (modern historians: iron, rivers, elephants) and personal (early writers: ruthless kings). It is one of the textbook's clearest moments of teaching historical method — that the same past can be told two ways. The capital relocation Rajagaha → Pataliputra is taught as both geographic and political: from a fortified hill settlement to a river-crossing metropolis. The text also flags that mahajanapadas included both monarchies and ganas/sanghas (oligarchies), with the Buddha and Mahavira both born into ganas — a quiet reminder that kingship was not the only political form.",
+   "source": {
+    "title": "Themes in Indian History Part I, Theme Two: Kings, Farmers and Towns (pp. 29-32)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XII",
+    "url": "https://ncert.nic.in/textbook/pdf/lehs102.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "extracted"
+  },
+  {
+   "id": "in-asoka-kalinga",
+   "country": "IN",
+   "subject": "national-history",
+   "title": {
+    "en": "Asoka conquers Kalinga — and repents",
+    "local": "अशोक और कलिंग"
+   },
+   "date": {
+    "start": -261,
+    "precision": "year",
+    "display": "c. 261 BCE (8th regnal year)"
+   },
+   "location": [
+    "Kalinga (present-day coastal Odisha); Asokan inscriptions across the subcontinent, from Afghanistan to Andhra Pradesh"
+   ],
+   "actors": [
+    "Asoka (Devanampiya Piyadassi)",
+    "the people of Kalinga"
+   ],
+   "summary_as_taught": "In the eighth year of his reign, Asoka conquered Kalinga: a hundred and fifty thousand were deported, a hundred thousand killed, and many more died. After that, the inscription says, he was 'devoted to an intense study of Dhamma, to the love of Dhamma, and to instructing (the people) in Dhamma.' This is the chapter's emotional peak: a king who inscribed his own anguish and his own 'repentance' on stone, then sent dhamma-mahamattas through the empire to spread a simple message — respect for elders, generosity to Brahmanas and renouncers, kindness to slaves and servants, and respect for religions other than one's own. The textbook notes that the anguish inscription is missing from Kalinga itself — perhaps the conquest was 'too painful in the region' to address directly — and that twentieth-century nationalists saw Asoka as 'an inspiring figure' precisely because his message was 'very different from that of most other rulers.'",
+   "quote": {
+    "text": "One hundred and fifty thousand men were deported, a hundred thousand were killed, and many more died.",
+    "translation_en": "",
+    "locator": "p. 48 (Source 11)"
+   },
+   "themes": [
+    "tolerance",
+    "reform"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter's most quoted moment, and the only place where it explicitly teaches the 'change in his attitude towards warfare.' The dhamma's respect for other religions is taught explicitly as tolerance. The textbook is unusually empathetic here, and unusually layered methodologically: the Kalinga inscription is read for what it says, and then re-read for where it is NOT found. The 'never-again / horror-remembered-as-a-vow' spirit (Hiroshima, Holocaust) is close but not quite the textbook's emphasis — proposed as a candidate in themes_proposed. Note: the same event also teaches the early nationalist reading of Asoka, so the framing itself is part of the historical record.",
+   "themes_proposed": [
+    "conquerors-remorse",
+    "war-turned-peace"
+   ],
+   "source": {
+    "title": "Themes in Indian History Part I, Theme Two: Kings, Farmers and Towns (pp. 32-35, 48)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XII",
+    "url": "https://ncert.nic.in/textbook/pdf/lehs102.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "extracted"
+  },
+  {
+   "id": "in-samudragupta-prashasti",
+   "country": "IN",
+   "subject": "national-history",
+   "title": {
+    "en": "Samudragupta's Prayaga Prashasti: a king made divine in poetry",
+    "local": "समुद्रगुप्त का प्रयाग प्रशस्ति"
+   },
+   "date": {
+    "start": 335,
+    "end": 375,
+    "precision": "century",
+    "display": "c. 335–375 CE"
+   },
+   "location": [
+    "Prayaga (Allahabad); the Gupta court"
+   ],
+   "actors": [
+    "Samudragupta",
+    "Harishena (court poet)"
+   ],
+   "summary_as_taught": "By the fourth century, larger states emerged on the samanta system — local lords who offered homage and military support, and could become kings if their ruler weakened. Rulers needed a new kind of claim to status: divine identification. The Prayaga Prashasti, composed in Sanskrit by the court poet Harishena, is the textbook's central example. It does not record what Samudragupta did; it tells him who he is — without an antagonist on earth, a being whose qualities 'wiped off the fame of other kings with the soles of (his) feet,' equal to Kubera, Varuna, Indra and Yama. The chapter teaches that prashastis were treasured as works of poetry rather than as literal accounts — a foundational lesson in reading royal praise against itself.",
+   "quote": {
+    "text": "He was without an antagonist on earth; he, by the overflowing of the multitude of (his) many good qualities adorned by hundreds of good actions, has wiped off the fame of other kings with the soles of (his) feet",
+    "translation_en": "",
+    "locator": "p. 37 (Source 4)"
+   },
+   "themes": [
+    "word-power",
+    "critical-eye",
+    "power-hunger"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The textbook uses Samudragupta to teach that prashasti literature is a separate genre from history — composed to be 'treasured as works of poetry.' It is the chapter's most explicit lesson in source-criticism, in the same line as its discussion of Prinsep. The `power-hunger` tag is attached because the chapter frames divine claims as a strategy for projecting status: 'one means of claiming high status was to identify with a variety of deities.' The Kushanas (c. first century BCE – first century CE) are the chapter's earlier example of the same strategy, with colossal statues at Mat near Mathura and the title devaputra ('son of god').",
+   "source": {
+    "title": "Themes in Indian History Part I, Theme Two: Kings, Farmers and Towns (pp. 36-37)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XII",
+    "url": "https://ncert.nic.in/textbook/pdf/lehs102.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "extracted"
+  },
+  {
+   "id": "in-prabhavati-gupta-danguna",
+   "country": "IN",
+   "subject": "national-history",
+   "title": {
+    "en": "Queen Prabhavati Gupta donates the village of Danguna",
+    "local": "प्रभावती गुप्ता और दांगुणा"
+   },
+   "date": {
+    "start": 400,
+    "end": 415,
+    "precision": "century",
+    "display": "early 5th century CE"
+   },
+   "location": [
+    "Danguna village, in the Vakataka realm (Deccan)"
+   ],
+   "actors": [
+    "Prabhavati Gupta (daughter of Chandragupta II, married into the Vakataka ruling family)",
+    "Acharya Chanalasvamin (the recipient)",
+    "Chakradasa (the engraver)"
+   ],
+   "summary_as_taught": "Prabhavati Gupta, daughter of Chandragupta II, married into the Vakataka ruling family of the Deccan. According to Sanskrit legal texts, women were not supposed to have independent access to land. Yet her copper-plate inscription commands the gramakutumbinas (village householder-peasants), Brahmanas and others of Danguna: she has donated the village to the teacher Chanalasvamin, with all the rights of an agrahara — exempt from soldiers, policemen, royal officers, taxes, salt-digging and the supply of flowers and milk. The chapter teaches this as evidence that queens were 'one of the few known from early Indian history' to hold such access, and that the provisions of legal texts were 'not uniformly implemented.'",
+   "quote": {
+    "text": "Be it known to you that on the twelfth (lunar day) of the bright (fortnight) of Karttika, we have, in order to increase our religious merit donated this village with the pouring out of water, to the Acharya (teacher) Chanalasvamin",
+    "translation_en": "",
+    "locator": "p. 41 (Source 8)"
+   },
+   "themes": [
+    "women-rising",
+    "generosity",
+    "state-building"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter picks Prabhavati Gupta precisely because she is the exception that proves the rule: her queenship 'was therefore exceptional' and the inscription shows that legal norms about women and land were 'not uniformly implemented.' She is one of the textbook's clearest examples of `women-rising` — a rare early-Indian queen with autonomous command over an entire village. The land-grant system is also taught as an unresolved historiographic debate: some historians see it as a strategy to extend agriculture to new areas, others as evidence that kings were losing control to samantas and trying to win allies by granting land — a thematic cousin of `thwarted-reform`.",
+   "source": {
+    "title": "Themes in Indian History Part I, Theme Two: Kings, Farmers and Towns (pp. 40-41)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XII",
+    "url": "https://ncert.nic.in/textbook/pdf/lehs102.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "extracted"
+  },
+  {
+   "id": "in-periplus-trade",
+   "country": "IN",
+   "subject": "national-history",
+   "title": {
+    "en": "Pepper, pearls and gold: India across the seas in the Periplus of the Erythraean Sea",
+    "local": "पेरिप्लस और भारतीय व्यापार"
+   },
+   "date": {
+    "start": 1,
+    "end": 100,
+    "precision": "century",
+    "display": "c. 1st century CE"
+   },
+   "location": [
+    "Malabar coast (present-day Kerala); Kodumanal (Tamil Nadu); the Arabian Sea, Red Sea and Roman Mediterranean"
+   ],
+   "actors": [
+    "the anonymous Greek sailor (author of the Periplus)",
+    "Indian seafarers and merchants",
+    "Roman traders",
+    "Tamil bead-makers of Kodumanal"
+   ],
+   "summary_as_taught": "From the sixth century BCE, land and river routes criss-crossed the subcontinent and reached out across the Arabian Sea to East Africa, West Asia, and through the Bay of Bengal to Southeast Asia and China. The chapter's most vivid window onto this is a Greek sailor's Periplus of the Erythraean Sea, c. 1st century CE. Large ships came to the Malabar coast for pepper and malabathrum; in exchange they brought coin, topaz, antimony, coral, glass, copper, tin and lead. India exported fine pearls, ivory, silk cloth, transparent stones, diamonds, sapphires and tortoise shell. Coin hoards — punch-marked, Indo-Greek, Shaka, Kushana, Yaudheya, Gupta — show that these networks were not confined by political boundaries; south India was not part of the Roman Empire, 'but there were close connections through trade.'",
+   "quote": {
+    "text": "They (i.e. traders from abroad) send large ships to these market-towns on account of the great quantity and bulk of pepper and malabathrum (possibly cinnamon, produced in these regions).",
+    "translation_en": "",
+    "locator": "p. 44 (Source 9)"
+   },
+   "themes": [
+    "exploration",
+    "one-earth"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter uses a foreign text (the Periplus) to teach that India was deeply connected to the wider world long before the modern era — networks 'not confined within political boundaries.' Roman coin hoards in south India are taught as material evidence of trade that the political map could not capture. The Periplus's own list is teaching by enumeration: a chapter on kings and farmers ends with a chapter on a globalized ancient economy. The textbook notes that finds of gold coins taper off after c. sixth century CE and offers competing explanations (collapse of the Western Roman Empire vs. coins still in circulation but not hoarded), modelling the historian's habit of weighing competing readings of the same evidence.",
+   "source": {
+    "title": "Themes in Indian History Part I, Theme Two: Kings, Farmers and Towns (pp. 42-45)",
+    "publisher": "NCERT",
+    "year": 2026,
+    "grade": "Class XII",
+    "url": "https://ncert.nic.in/textbook/pdf/lehs102.pdf",
+    "kind": "official-textbook"
+   },
+   "status": "extracted"
+  }
+ ]
+}

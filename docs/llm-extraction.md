@@ -107,6 +107,44 @@ k2.6 fences JSON even with response_format; reasoning eats max_tokens; the .ai v
 Moonshot endpoints take different keys; DeepSeek prompt-caching makes retry rounds
 nearly free on input.
 
+## Eval addendum (2026-07-15): minimax-m3 on the same held-out lehs102
+
+Third provider wired: `--provider minimax` = MiniMax M3 behind the user's CLIProxyAPI
+JP relay (flat-rate MiniMax coding plan → marginal cost ≈ 0; see ~/cc/fand/API_USAGE.md).
+Same held-out test, run against the 2026-07-15 STRICTER validator (T0-aligned
+350-char/2-sentence quote caps + precision/subject enums — deepseek/kimi baselines
+predate these gates).
+
+| | minimax-m3 |
+|---|---|
+| rounds to pass validator | **1 (round 0, zero problems)** |
+| latency / round | ~4 min (reasoning model) |
+| tokens / round | ~43k |
+| quote discipline | excellent — chose the chapter's most human line (Kalinga casualties) one-shot |
+| event selection | 5/6 of gold + 1 legitimate extra (Samudragupta prashasti, the source-criticism lesson); missed gold's standalone "Mauryan Empire weighed" historiographic event |
+| framing notes | near-kimi ("a chapter about ancient India begins in 1838 with a colonial officer's discovery"); no outside-knowledge injection |
+| theme tagging | mild over-tagging (opposite of kimi's under-tagging); used themes_proposed correctly |
+
+Quirks (codified in the script): embeds `<think>...</think>` INSIDE message content —
+run_extraction strips it before JSON parse; needs 32k max_tokens (thinking spends
+first); temperature pinned 1. Jurisdiction: **CN (Shanghai) — same class as deepseek**,
+so it contributes nothing to the §2 jurisdiction-diversity rule; flagged units still
+need a non-CN drafter (haiku).
+
+**Updated recommendation:** minimax-m3 is kimi-class quality at ~2× kimi's speed and
+~zero marginal cost — it replaces the suspended kimi as the quality option, and can
+take bulk Tier-1 work alongside deepseek (deepseek stays the latency workhorse:
+30s vs 4min per round).
+
+**French outcome (same day, full lane):** quality held in French (probe fr-h1-01: all
+three Points de passage incl. Madame Roland, correct valence on 1812; ht-11 audited
+with zero fabrications) — but reasoning inflated ~30%, hitting the 32k cap exactly
+(round-0 truncated mid-`<think>`) with 5–20 min rounds. Fixes: max_tokens 40k, fleet
+share rebalanced to 11/33 units, cross-provider fallback both directions (minimax
+rescued fr-h1-06 after deepseek burned 5 rounds; deepseek rescued fr-ht-02; both
+failed fr-h1-07 → Tier-3 quote-repair). Verdict stands: bulk-capable in any language
+tested, budget latency for it.
+
 ## Status
 
 - [x] Driver + validator implemented and battle-tested on real API runs

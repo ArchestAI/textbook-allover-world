@@ -1,0 +1,309 @@
+{
+ "_note": "LLM-DRAFT extraction by deepseek/deepseek-v4-flash; mechanically validated (quotes verbatim, vocab, schema). Tier-3 audited by Claude (A1, 2026-07-15): ALL SIX locators were missing 'manuel p. N' despite the source header showing it -- fixed for all 6; actors translated to English (French monarch names anglicized: Jean II -> John II, Isabelle -> Isabella, Charles Quint -> Charles V); fr-conquest-tenochtitlan-1521's summary dropped an unattested 'prolonged siege' detail (outside knowledge, not in this passage) and now grounds itself in the textbook's own 60-90%-mortality 'choc microbien' framing; fr-silver-circulation-16c's summary corrected to not claim African mine labor (not stated in this specific passage; that detail belongs to the chapter's separate sugar-economy passage) and to note the uneven European benefit the text itself flags; alignment keys added (columbian-exchange x2, conquest-of-mexico, atlantic-slave-trade -- verified against data/global-events.json; conquest-of-mexico's own registry note anticipated 'the Spanish telling' as the second voice -- France's arrives first, a third-party European telling); colonial-extraction themes_proposed added (3rd-country evidence after EG and CN -- promotion-ready, see report). source.kind corrected to commercial-textbook. status: verified.",
+ "extractor": {
+  "provider": "deepseek",
+  "model": "deepseek-v4-flash",
+  "attempts": [
+   {
+    "round": 0,
+    "usage": {
+     "prompt_tokens": 19781,
+     "completion_tokens": 10439,
+     "total_tokens": 30220,
+     "prompt_tokens_details": {
+      "cached_tokens": 19712
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 7025
+     },
+     "prompt_cache_hit_tokens": 19712,
+     "prompt_cache_miss_tokens": 69
+    },
+    "secs": 98.4,
+    "problems": []
+   }
+  ]
+ },
+ "events": [
+  {
+   "id": "fr-christophe-colomb-1492",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "Christopher Columbus reaches America",
+    "local": "Christophe Colomb atteint l'Amérique"
+   },
+   "date": {
+    "start": 1492,
+    "precision": "year",
+    "display": "1492"
+   },
+   "location": [
+    "Caraïbes (Amérique)"
+   ],
+   "actors": [
+    "Christopher Columbus",
+    "Ferdinand of Aragon",
+    "Isabella of Castile"
+   ],
+   "summary_as_taught": "The textbook presents Christophe Colomb as a Genoese navigator who sought to reach the Indies by sailing west. After being rejected by the King of Portugal, his project was financed by the Spanish monarchs Ferdinand and Isabella. In 1492, he reached America, though he remained convinced until his death that he had found a new route to Asia.",
+   "quote": {
+    "text": "D'origine génoise, Christophe Colomb est un navigateur qui se donne comme objectif le plan d'atteindre les Indes par l'ouest.",
+    "translation_en": "Of Genoese origin, Christopher Columbus is a navigator who sets himself the goal of reaching the Indies by the west.",
+    "locator": "Cours — Navigations et explorations européennes — Repères Christophe Colomb — https://www.lelivrescolaire.fr/page/6408053, manuel p. 96"
+   },
+   "themes": [
+    "exploration"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The textbook presents Columbus as determined and supported by Spain, but it also notes that he never realized he had discovered a new continent. The discovery is framed as part of a broader European expansion rather than a heroic individual act.",
+   "source": {
+    "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 3 — L’ouverture atlantique : les conséquences des « grandes découvertes » (pp. 92-113)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "2de",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "columbian-exchange"
+   }
+  },
+  {
+   "id": "fr-treaty-tordesillas-1494",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "Treaty of Tordesillas (1494)",
+    "local": "Traité de Tordesillas (1494)"
+   },
+   "date": {
+    "start": 1494,
+    "precision": "year",
+    "display": "1494"
+   },
+   "location": [
+    "Tordesillas, Espagne (ligne méridienne dans l'océan Atlantique)"
+   ],
+   "actors": [
+    "Ferdinand II of Aragon",
+    "Isabella I of Castile",
+    "John II of Portugal"
+   ],
+   "summary_as_taught": "In 1494, Spain and Portugal signed the Treaty of Tordesillas, dividing the newly discovered lands outside Europe along a meridian 370 leagues west of the Cape Verde islands. The treaty gave Portugal the right to claim Brazil and Spain the rest of the Americas, ignoring the inhabitants and other European powers.",
+   "quote": {
+    "text": "tout ce qui a été découvert jusqu'à présent et se découvrirait à l'avenir par ledit seigneur roi de Portugal et ses vaisseaux, soit îles soit terres fermes, […] que tout cela soit et appartienne audit seigneur de Portugal",
+    "translation_en": "everything that has been discovered up to now and will be discovered in the future by the said lord king of Portugal and his vessels, whether islands or mainlands, […] that all of it be and belong to the said lord of Portugal",
+    "locator": "Cours — Navigations et explorations européennes — Doc. 3 Le traité de Tordesillas (1494) — https://www.lelivrescolaire.fr/page/6408053, manuel p. 96"
+   },
+   "themes": [
+    "power-hunger"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The textbook presents the treaty as a competitive division of the world between two powers, with no consideration for the indigenous peoples. It highlights the arbitrariness and the exclusion of other European nations.",
+   "source": {
+    "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 3 — L’ouverture atlantique : les conséquences des « grandes découvertes » (pp. 92-113)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "2de",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "treaty-of-tordesillas"
+   }
+  },
+  {
+   "id": "fr-conquest-tenochtitlan-1521",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "Conquest of Tenochtitlan by Cortés (1521)",
+    "local": "Conquête de Tenochtitlan par Cortès (1521)"
+   },
+   "date": {
+    "start": 1521,
+    "precision": "year",
+    "display": "1521"
+   },
+   "location": [
+    "Tenochtitlan (Mexico)"
+   ],
+   "actors": [
+    "Hernán Cortés",
+    "Moctezuma II",
+    "La Malinche",
+    "Spanish conquistadors",
+    "Tlaxcalan allies"
+   ],
+   "summary_as_taught": "In 1521, Hernán Cortés conquered the Aztec capital Tenochtitlan as Spanish conquistadors pushed from their Caribbean and coastal footholds into the interior. The textbook attributes the Spanish victory not to any inherent superiority but to horses and firearms, indigenous political divisions, and above all a 'microbial shock': over two centuries, between 60% and 90% of Amerindians died of diseases the Europeans brought, so the conquistadors fought populations already devastated. The fall of Tenochtitlan marked a major step in Spanish colonization of the Americas.",
+   "quote": {
+    "text": "Hernán Cortès conquiert en 1521 la capitale aztèque de Tenochtitlan (Mexique)",
+    "translation_en": "Hernán Cortés conquered in 1521 the Aztec capital of Tenochtitlan (Mexico)",
+    "locator": "Cours — Des conquêtes aux premiers empires européens — https://www.lelivrescolaire.fr/page/6437256, manuel p. 98"
+   },
+   "themes": [
+    "power-hunger"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The textbook stresses the destructiveness of the conquest, the role of disease, and the collaboration of indigenous allies. It does not glorify Cortés but presents the event as a violent takeover with devastating consequences for the native population.",
+   "source": {
+    "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 3 — L’ouverture atlantique : les conséquences des « grandes découvertes » (pp. 92-113)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "2de",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "conquest-of-mexico",
+    "wikidata": "Q170314"
+   }
+  },
+  {
+   "id": "fr-valladolid-controversy-1550",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "The Valladolid Controversy (1550)",
+    "local": "La controverse de Valladolid (1550)"
+   },
+   "date": {
+    "start": 1550,
+    "end": 1551,
+    "precision": "year",
+    "display": "1550-1551"
+   },
+   "location": [
+    "Valladolid, Espagne"
+   ],
+   "actors": [
+    "Bartolomé de Las Casas",
+    "Juan Ginés de Sepúlveda",
+    "Charles V"
+   ],
+   "summary_as_taught": "In 1550-1551, at Valladolid, a formal debate took place to determine the proper treatment of indigenous Americans. Las Casas argued that Indians were rational humans capable of receiving Christianity peacefully, while Sepúlveda argued they were barbarians and needed to be subjugated. The debate concluded that Indians had souls and should not be enslaved, but in practice, forced labor continued.",
+   "quote": {
+    "text": "Les Indiens ont d'aussi bons entendements, des esprits aussi perspicaces, aussi capables et dociles pour n'importe quelle science morale et doctrine spéculative.",
+    "translation_en": "The Indians have as good understandings, as perspicacious minds, as capable and docile for any moral science and speculative doctrine.",
+    "locator": "Point de passage — Bartolomé de Las Casas et la controverse de Valladolid (1550) — Doc. 3 — https://www.lelivrescolaire.fr/page/6438530, manuel p. 100"
+   },
+   "themes": [
+    "justice-cry",
+    "tolerance"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The textbook highlights this as a key intellectual moment where the humanity of Amerindians was officially recognized, but it also notes the gap between theory and practice, as violence and exploitation continued.",
+   "source": {
+    "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 3 — L’ouverture atlantique : les conséquences des « grandes découvertes » (pp. 92-113)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "2de",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-sugar-economy-slave-trade",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "The birth of the sugar economy and slavery in Brazil and the Caribbean",
+    "local": "La naissance de l'économie sucrière et de l'esclavage au Brésil et dans les îles caribéennes"
+   },
+   "date": {
+    "start": 1500,
+    "end": 1600,
+    "precision": "era",
+    "display": "XVIe-XVIIe siècle"
+   },
+   "location": [
+    "Brésil",
+    "îles caribéennes",
+    "Afrique (fournisseurs d'esclaves)"
+   ],
+   "actors": [
+    "European colonists",
+    "enslaved Africans",
+    "Portuguese and Spanish merchants"
+   ],
+   "summary_as_taught": "The demand for sugar in Europe led to the establishment of sugar plantations in Brazil and the Caribbean. After the decimation of the indigenous population, African slaves were imported in massive numbers. Working conditions were brutal, with high mortality requiring constant new shipments. This system formalized the Atlantic slave trade, deporting about 13 million Africans to the Americas between the 16th and 19th centuries.",
+   "quote": {
+    "text": "Le travail est insupportable, les serviteurs toujours à l'ouvrage, et par conséquent de nombreux esclaves en meurent.",
+    "translation_en": "The work is unbearable, the servants always at work, and consequently many slaves die of it.",
+    "locator": "Point de passage — Au Brésil et dans les îles caribéennes, la naissance de l'économie sucrière et de l'esclavage — Doc. 5 — https://www.lelivrescolaire.fr/page/6441743, manuel p. 106"
+   },
+   "themes": [
+    "uprooted"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The textbook strongly emphasizes the suffering and death of slaves, presenting the sugar economy as a predatory system. It connects the economy to the slave trade and shows the systemic nature of exploitation.",
+   "source": {
+    "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 3 — L’ouverture atlantique : les conséquences des « grandes découvertes » (pp. 92-113)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "2de",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "atlantic-slave-trade",
+    "wikidata": "Q10701282"
+   }
+  },
+  {
+   "id": "fr-silver-circulation-16c",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "Gold and silver from the Americas to Europe (16th century)",
+    "local": "L'or et l'argent des Amériques à l'Europe (XVIe siècle)"
+   },
+   "date": {
+    "start": 1530,
+    "end": 1600,
+    "precision": "era",
+    "display": "XVIe siècle"
+   },
+   "location": [
+    "Mines du Mexique et du Pérou (Potosí)",
+    "Séville",
+    "Europe",
+    "Asie"
+   ],
+   "actors": [
+    "Amerindian miners",
+    "Spanish merchants",
+    "English privateers"
+   ],
+   "summary_as_taught": "Huge amounts of silver and gold were extracted from American mines under dangerous, often fatal forced-labor conditions -- the textbook's imagery highlights the toxic mercury used to process the ore at Santo Domingo. The precious metals were shipped to Spain, causing inflation across Europe, and much of the silver then flowed onward to Asia to purchase spices, silk, and porcelain. This circulation built a global trade network, but its benefits were uneven even within Europe, and the extraction itself caused immense suffering.",
+   "quote": {
+    "text": "Tout est plus cher en Espagne qu'en Italie, et en Italie qu'en France, et même les services et travaux qui nécessitent de la main-d'oeuvre",
+    "translation_en": "Everything is more expensive in Spain than in Italy, and in Italy than in France, and even the services and works that require labor",
+    "locator": "Point de passage — L'or et l'argent des Amériques à l'Europe — Doc. 4 — https://www.lelivrescolaire.fr/page/6445493, manuel p. 112"
+   },
+   "themes": [
+    "colonial-extraction"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The textbook emphasizes the economic impact, the inflation in Europe, and the long-distance trade. It does not romanticize the riches but connects them to the suffering of workers and the systemic exploitation.",
+   "source": {
+    "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 3 — L’ouverture atlantique : les conséquences des « grandes découvertes » (pp. 92-113)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "2de",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "columbian-exchange"
+   }
+  }
+ ]
+}

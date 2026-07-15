@@ -1,363 +1,375 @@
 {
-  "_note": "US World History Volume 2 (OpenStax), Chapter 14.4 'Global Tensions and Decolonization' (printed pp. 598-609). Single-jurisdiction (US-only, Haiku) dual draft — deepseek never ran for this unit; CN cross-draft pending recharge. The source's four named subsections (Tensions in Europe / Tensions in Latin America / Tensions in Asia / Decolonization in Africa in the Shadow of the Cold War) and four explicit learning objectives drove a restoration pass against selection bias: the 5-event draft covered only Latin America (Bay of Pigs, Missile Crisis), partial Europe (Berlin Wall only) and partial Asia (Vietnam only), leaving all of Africa unrepresented despite it being a full named subsection with the unit's only dedicated primary-source box. Restored to the 8-event cap: Hungarian Uprising 1956, Cambodian Genocide, and Kenya's decolonization. Guatemala 1954, Chile 1973 and the Sino-Soviet Split were drafted then cut to fit the cap (validator-enforced 3-8 events/unit) and are noted as restoration candidates inside neighboring events' framing_notes rather than silently dropped.",
-  "events": [
-    {
-      "id": "us-wh-hungarian-uprising-1956",
-      "country": "US",
-      "subject": "world-history",
-      "title": {
-        "en": "The Hungarian Uprising, 1956"
-      },
-      "date": {
-        "start": 1956,
-        "precision": "month",
-        "display": "October 23 - November 10, 1956"
-      },
-      "location": [
-        "Budapest",
-        "Hungary"
-      ],
-      "actors": [
-        "Imre Nagy",
-        "Nikita Khrushchev",
-        "Ernő Gerő",
-        "János Kádár",
-        "Hungarian students",
-        "Soviet Army"
-      ],
-      "summary_as_taught": "Inspired by Poland's success in winning reforms from Moscow, Hungarian students marched in Budapest on October 23, 1956, demanding the removal of Soviet troops and Stalinist symbols. When state security police fired on protesters, an uprising began; the old leadership fled and the reformer Imre Nagy became prime minister. On November 1, Nagy declared Hungary neutral and out of the Warsaw Pact — a step further than Poland's Gomułka had dared. Three days later Soviet forces invaded. By the time the uprising ended on November 10, about 2,500 Hungarians had been killed, 200,000 had fled the country, and Nagy himself was later tried and executed. The United States, despite earlier rhetoric of \"rolling back\" communism, did not intervene, a restraint Khrushchev later mocked.",
-      "quote": {
-        "text": "The uprising came to an end on November 10 after about 2,500 Hungarians had been killed, and the communist government was reestablished under János Kádár.",
-        "locator": "Chapter 14, page 599"
-      },
-      "themes": [
-        "thwarted-reform"
-      ],
-      "emphasis": 4,
-      "framing_notes": "The chapter treats Hungary as the harsher twin of Poland's 1956 story: Gomułka's more modest reforms survive because Moscow judges them containable, while Nagy's declaration of neutrality crosses a line Moscow will not tolerate. The U.S.'s own non-intervention is noted candidly, including Khrushchev's mockery of it, rather than smoothed over. Divergence-watch: China's own world-history unit on this same Cold War period (cn-prague-spring-1968) names and illustrates the 1968 Prague Spring by name — the only Warsaw Pact intervention it narrates — while its own auditor found 'Hungary' does not appear anywhere in that unit as a 1956 event; the two textbooks' silences and inclusions run in opposite directions on the two Soviet interventions twelve years apart. Also compare Czechoslovakia 1968, narrated later in this same page range as a near-identical pattern (reform leader replaced, Brezhnev Doctrine invoked) that this unit does cover, briefly, in the paragraph immediately following the Berlin standoff.",
-      "alignment": {
-        "global_key": "cold-war"
-      },
-      "source": {
-        "title": "World History Volume 2 (OpenStax) (Ch. 14, pp. 598-609)",
-        "publisher": "Rice University",
-        "year": 2016,
-        "grade": "High School/AP",
-        "url": "https://openstax.org/details/books/world-history-volume-2",
-        "kind": "official-textbook"
-      },
-      "status": "verified"
-    },
-    {
-      "id": "us-wh-berlin-wall-division-cold-war-symbol",
-      "country": "US",
-      "subject": "world-history",
-      "title": {
-        "en": "The Berlin Wall and the 1961 Tank Standoff"
-      },
-      "date": {
-        "start": 1961,
-        "precision": "month",
-        "display": "August-October 1961"
-      },
-      "location": [
-        "Berlin",
-        "East Berlin",
-        "West Berlin",
-        "Germany"
-      ],
-      "actors": [
-        "Nikita Khrushchev",
-        "East German troops",
-        "John F. Kennedy",
-        "Soviet Union",
-        "United States"
-      ],
-      "summary_as_taught": "Khrushchev, angered that West Berlin's prosperity and openness let East Germans escape the Eastern Bloc, twice demanded (1958, 1961) that the Western Allies leave the city. On the night of August 12-13, 1961, East German troops erected a barbed-wire fence, soon replaced with cement walls, sealing the border. On October 22, a dispute over the free movement of U.S. officials escalated when the U.S. began testing Soviet compliance by driving cars, sometimes escorted by tanks, across the line. On October 27 the USSR answered with tanks of its own at the Checkpoint Charlie crossing; American and Soviet tanks aimed their guns at one another for days until Kennedy and Khrushchev quietly agreed to withdraw simultaneously.",
-      "quote": {
-        "text": "On the evening of August 12–13, 1961, East German troops erected a barbed wire fence to divide the western part of Berlin from the eastern.",
-        "locator": "Chapter 14, page 599"
-      },
-      "themes": [],
-      "emphasis": 4,
-      "framing_notes": "The wall is framed as an admission of communist failure — a barrier built to stop flight, not entry — and the chapter does not present the East German/Soviet case (that West Berlin was a capitalist enclave inside their territory) except to note the 'prosperity' that provoked the crisis. The tank standoff is told as a near-miss defused by quiet diplomacy rather than victory for either side. Divergence-watch: China's unit narrates the same years as 'The Berlin Crises: From Blockade to Wall (1948-1961)' (cn-berlin-crises-blockade-to-wall); Mexico and Greece both carry the wall's 1989 fall (mx-fall-of-berlin-wall, gr-berlin-wall-fall) as its own event, distinct from this 1961 construction/standoff moment.",
-      "alignment": {
-        "global_key": "cold-war"
-      },
-      "source": {
-        "title": "World History Volume 2 (OpenStax) (Ch. 14, pp. 598-609)",
-        "publisher": "Rice University",
-        "year": 2016,
-        "grade": "High School/AP",
-        "url": "https://openstax.org/details/books/world-history-volume-2",
-        "kind": "official-textbook"
-      },
-      "status": "verified"
-    },
-    {
-      "id": "us-wh-bay-of-pigs-invasion-cuba",
-      "country": "US",
-      "subject": "world-history",
-      "title": {
-        "en": "The Bay of Pigs Invasion: CIA-Backed Attempt to Overthrow Castro"
-      },
-      "date": {
-        "start": 1961,
-        "precision": "month",
-        "display": "April 17-20, 1961"
-      },
-      "location": [
-        "Cuba",
-        "Bay of Pigs"
-      ],
-      "actors": [
-        "Fidel Castro",
-        "CIA",
-        "John F. Kennedy",
-        "Cuban exiles",
-        "Democratic Revolutionary Front"
-      ],
-      "summary_as_taught": "Following the Cuban Revolution of 1959 and Castro's turn toward communism — nationalizing U.S.-owned companies and appointing communists like Che Guevara to government posts — the CIA trained Cuban exiles in Florida to invade and spark a popular uprising against him. On the night of April 17, 1961, roughly 1,500 exiles landed at the Bay of Pigs. The invasion collapsed within three days: the exiles overcame a local militia but could not withstand the Cuban Army, and promised U.S. air support never arrived. The U.S. was humiliated, and rather than weakening Castro, the failed invasion likely strengthened Cuban nationalism and pushed Castro to seek Soviet protection.",
-      "quote": {
-        "text": "On the night of April 17, 1961, the long-awaited Bay of Pigs invasion began, named for the spot where the invaders were to come ashore. It ended in disaster.",
-        "locator": "Chapter 14, page 602"
-      },
-      "themes": [],
-      "themes_proposed": [
-        "covert-operation-failure"
-      ],
-      "emphasis": 4,
-      "framing_notes": "Presented as a strategic and moral failure — the chapter analyzes what went wrong (faulty assumptions about a popular uprising, uncoordinated air support, underestimated Cuban resolve) without defending the underlying premise that the U.S. had the right to overthrow Cuba's government. Immediately preceding this passage, the chapter tells an unusually candid version of the 1954 CIA-backed coup that installed Colonel Carlos Castillo Armas in Guatemala — naming the United Fruit Company's lobbying and the Dulles brothers' ties to it, and stating outright that Árbenz's communist threat was probably not real — the same playbook that worked there and failed here (not promoted as its own event under the unit's 8-event cap; a restoration candidate for a future pass). Intra-lane note: the U.S. national-history book (U.S. History) tells this event fused with the Missile Crisis as one continuous 1961-62 arc (see us-cuba-bay-of-pigs-missile-crisis); this world-history book narrates them as two separate episodes with their own distinct dynamics.",
-      "alignment": {
-        "global_key": "cold-war"
-      },
-      "source": {
-        "title": "World History Volume 2 (OpenStax) (Ch. 14, pp. 598-609)",
-        "publisher": "Rice University",
-        "year": 2016,
-        "grade": "High School/AP",
-        "url": "https://openstax.org/details/books/world-history-volume-2",
-        "kind": "official-textbook"
-      },
-      "status": "verified"
-    },
-    {
-      "id": "us-wh-cuban-missile-crisis-nuclear-brink",
-      "country": "US",
-      "subject": "world-history",
-      "title": {
-        "en": "The Cuban Missile Crisis: Nuclear Standoff Between Superpowers"
-      },
-      "date": {
-        "start": 1962,
-        "precision": "month",
-        "display": "October 22 - November 20, 1962"
-      },
-      "location": [
-        "Cuba",
-        "Moscow",
-        "Washington",
-        "Turkey"
-      ],
-      "actors": [
-        "John F. Kennedy",
-        "Nikita Khrushchev",
-        "Fidel Castro",
-        "U.S. Navy",
-        "Soviet technicians"
-      ],
-      "summary_as_taught": "In fall 1962, U.S. surveillance detected Soviet nuclear missiles being installed in Cuba, aimed at the United States. Kennedy rejected a military invasion, fearing Soviet retaliation against Berlin, and instead ordered a naval 'quarantine' around Cuba — avoiding the legal term 'blockade,' which international law treats as an act of war. For ten days the world feared nuclear war: a U.S. U-2 was shot down over Cuba and its pilot killed, another U-2 strayed over Soviet territory, and a U.S. depth charge forced a Soviet submarine crew — cut off from any news of the surface crisis and believing war had begun — to a vote on launching a nuclear torpedo that one dissenting officer's refusal alone prevented. Khrushchev ultimately traded the Cuban missiles for a secret U.S. withdrawal of its own missiles from Turkey, and a Washington-Moscow hotline followed.",
-      "quote": {
-        "text": "For ten days people pondered the possibility of nuclear war as the incident, which came to be known as the Cuban Missile Crisis, dragged on.",
-        "locator": "Chapter 14, page 603"
-      },
-      "themes": [],
-      "emphasis": 5,
-      "framing_notes": "Kennedy is framed as restrained and deliberate, choosing negotiation over invasion; the chapter names the U.S. missiles in Turkey as the quid pro quo but only after building the drama around the Soviet missiles 'aimed at the United States,' without dwelling on the symmetry. The submarine near-launch is included as its own moment of dread, distinct from Kennedy's decisions. It also notes the crisis's effect inside the communist world: Khrushchev's climbdown weakened his position at home (he was ousted two years later) and strengthened Mao's case that Moscow had gone soft (China and the USSR had split by this point over Khrushchev's de-Stalinization and his refusal to arm China with nuclear weapons — the chapter's own next section, 'The Sino-Soviet Split,' not separately promoted here under the unit's 8-event cap). Divergence-watch: China, Japan, and Mexico all carry their own Cuban Missile Crisis events (cn-cuban-missile-crisis, jp-cuban-missile-crisis, mx-cuban-revolution-missile-crisis), all with empty themes rather than a heroic framing — the shared instinct across lanes is to let the ten days of dread speak without an added moral. Intra-lane: fused with the Bay of Pigs in the national-history book's us-cuba-bay-of-pigs-missile-crisis. The chapter's closing Latin America paragraphs, also not separately promoted here, cover a 1965 U.S. troop landing in the Dominican Republic and a 1973 CIA-backed coup that killed Salvador Allende and installed Augusto Pinochet in Chile — both restoration candidates for a future pass.",
-      "alignment": {
-        "global_key": "cold-war"
-      },
-      "source": {
-        "title": "World History Volume 2 (OpenStax) (Ch. 14, pp. 598-609)",
-        "publisher": "Rice University",
-        "year": 2016,
-        "grade": "High School/AP",
-        "url": "https://openstax.org/details/books/world-history-volume-2",
-        "kind": "official-textbook"
-      },
-      "status": "verified"
-    },
-    {
-      "id": "us-wh-gulf-of-tonkin-escalation-vietnam",
-      "country": "US",
-      "subject": "world-history",
-      "title": {
-        "en": "The Gulf of Tonkin Incident and U.S. Escalation in Vietnam"
-      },
-      "date": {
-        "start": 1964,
-        "precision": "month",
-        "display": "August 1964"
-      },
-      "location": [
-        "Vietnam",
-        "Gulf of Tonkin",
-        "South Vietnam",
-        "North Vietnam"
-      ],
-      "actors": [
-        "Lyndon B. Johnson",
-        "U.S. military",
-        "Congress",
-        "North Vietnam"
-      ],
-      "summary_as_taught": "After South Vietnamese generals assassinated Ngo Dinh Diem in 1963 without producing a stable government, U.S. destroyers in the Gulf of Tonkin reported a North Vietnamese torpedo attack in early August 1964 based on one crew member's sonar reading. Despite no corroborating evidence and the incident probably not having occurred, Congress passed the Gulf of Tonkin Resolution on August 7, 1964, authorizing Johnson to retaliate and defend U.S. forces without a formal declaration of war. In 1965 Johnson committed ground troops and began bombing the North; Australian, New Zealand, Filipino and South Korean troops joined the fighting, which escalated into one of the most divisive conflicts in U.S. history.",
-      "quote": {
-        "text": "Despite the fact that there was no other evidence to support the claim and the incident most likely did not take place, Congress passed the Gulf of Tonkin Resolution on August 7, 1964.",
-        "locator": "Chapter 14, page 604"
-      },
-      "themes": [],
-      "emphasis": 4,
-      "framing_notes": "The chapter states outright, in its own narrative voice rather than as a later-revealed controversy, that the triggering incident 'most likely did not take place' — an unusually blunt admission for the resolution that authorized the war's escalation. Intra-lane: the national-history book covers the same resolution as us-gulf-of-tonkin-1964; this world-history telling folds it into a wider Cold War-in-Asia narrative that opens with the Diem assassination, which the national-history version treats separately.",
-      "alignment": {
-        "global_key": "cold-war"
-      },
-      "source": {
-        "title": "World History Volume 2 (OpenStax) (Ch. 14, pp. 598-609)",
-        "publisher": "Rice University",
-        "year": 2016,
-        "grade": "High School/AP",
-        "url": "https://openstax.org/details/books/world-history-volume-2",
-        "kind": "official-textbook"
-      },
-      "status": "verified"
-    },
-    {
-      "id": "us-wh-tet-offensive-vietnam-turning-point",
-      "country": "US",
-      "subject": "world-history",
-      "title": {
-        "en": "The Tet Offensive and the My Lai Massacre"
-      },
-      "date": {
-        "start": 1968,
-        "precision": "month",
-        "end": 1969,
-        "display": "January 1968 - 1969 (revelation)"
-      },
-      "location": [
-        "South Vietnam",
-        "My Lai"
-      ],
-      "actors": [
-        "Viet Cong",
-        "North Vietnam",
-        "U.S. military",
-        "American public"
-      ],
-      "summary_as_taught": "In early 1968, the Viet Cong launched coordinated attacks on cities and military installations across South Vietnam during the Tet lunar new year holiday. Although North Vietnamese officials later admitted the Viet Cong suffered serious losses, the offensive's initial appearance — that the U.S. and South Vietnam were no closer to victory than ever — punctured official claims of progress and hardened American opposition to the war. That opposition intensified further after the 1969 revelation that U.S. troops had massacred unarmed peasants in the village of My Lai the year before.",
-      "quote": {
-        "text": "Their opposition grew even more intense following the revelation in 1969 that U.S. troops had massacred unarmed peasants in the village of My Lai the year before.",
-        "locator": "Chapter 14, page 605"
-      },
-      "themes": [],
-      "emphasis": 4,
-      "framing_notes": "Frames Tet as a military defeat for the Viet Cong but a political and psychological turning point against the war at home, and does not soften My Lai — it is named directly as a massacre of unarmed peasants, not an 'incident.' Intra-lane: the national-history book's us-tet-offensive-1968 covers the same events from inside the American home front (Johnson's declining to seek reelection); this telling stays with the battlefield and the war's own credibility gap.",
-      "source": {
-        "title": "World History Volume 2 (OpenStax) (Ch. 14, pp. 598-609)",
-        "publisher": "Rice University",
-        "year": 2016,
-        "grade": "High School/AP",
-        "url": "https://openstax.org/details/books/world-history-volume-2",
-        "kind": "official-textbook"
-      },
-      "status": "verified"
-    },
-    {
-      "id": "us-wh-cambodian-genocide-khmer-rouge",
-      "country": "US",
-      "subject": "world-history",
-      "title": {
-        "en": "Genocide in Cambodia Under the Khmer Rouge"
-      },
-      "date": {
-        "start": 1975,
-        "precision": "year",
-        "end": 1978,
-        "display": "1975-1978"
-      },
-      "location": [
-        "Cambodia"
-      ],
-      "actors": [
-        "Pol Pot",
-        "Khmer Rouge",
-        "Prince Sihanouk",
-        "Lon Nol",
-        "Vietnam"
-      ],
-      "summary_as_taught": "Neutral through most of the Vietnam War, Cambodia fell into its own nightmare after Prince Sihanouk was deposed by General Lon Nol in 1970 and allied with the communist Khmer Rouge; in 1975 the Khmer Rouge overthrew Lon Nol's government. Under Pol Pot, an admirer of Mao, the Khmer Rouge tried to rebuild Cambodia as a perfect communist state: seizing property, forcing city-dwellers into the countryside to labor on collective farms, and executing those who could not work. A deliberate extermination campaign targeted professionals, intellectuals (defined broadly enough to include anyone who wore glasses), Christians, Muslims, Buddhist monks, and ethnic Chinese, Thai, and Vietnamese. By the time Vietnam's 1978 invasion ended the killing, some three million people — about a quarter of Cambodia's population — had died.",
-      "quote": {
-        "text": "By the time the killing ended with the invasion of Cambodia by Vietnam in 1978, some three million people, approximately one-quarter of Cambodia's population, had died.",
-        "locator": "Chapter 14, page 606"
-      },
-      "themes": [
-        "never-again"
-      ],
-      "emphasis": 5,
-      "framing_notes": "The chapter states the death toll and fraction of the population without euphemism, and names who was targeted and why (class, profession, faith, ethnicity) — a genocide taught with unusual specificity for a two-paragraph passage. It is framed as the Vietnam War's spillover nightmare, arriving just as 'peace came to Vietnam,' rather than as an isolated atrocity. This is a restored section-weighted omission: the draft's Asia coverage stopped at the Tet Offensive/My Lai and did not reach this passage, despite it being one of the highest-emphasis moral episodes in the entire unit.",
-      "source": {
-        "title": "World History Volume 2 (OpenStax) (Ch. 14, pp. 598-609)",
-        "publisher": "Rice University",
-        "year": 2016,
-        "grade": "High School/AP",
-        "url": "https://openstax.org/details/books/world-history-volume-2",
-        "kind": "official-textbook"
-      },
-      "status": "verified"
-    },
-    {
-      "id": "us-wh-kenya-mau-mau-decolonization",
-      "country": "US",
-      "subject": "world-history",
-      "title": {
-        "en": "Kenya's Decolonization: Kenyatta, the Mau Mau, and Two Paths to Independence"
-      },
-      "date": {
-        "start": 1952,
-        "precision": "year",
-        "end": 1963,
-        "display": "1952-1963"
-      },
-      "location": [
-        "Kenya"
-      ],
-      "actors": [
-        "Jomo Kenyatta",
-        "Mau Mau",
-        "Kikuyu people",
-        "United Kingdom"
-      ],
-      "summary_as_taught": "As Britain's African colonies pushed for independence after Ghana's 1957 breakthrough under Kwame Nkrumah, Kenya split over method. Jomo Kenyatta's Kenya African Union sought a peaceful path; the Mau Mau, a Kikuyu nationalist movement founded in 1952, chose violence, killing White and Black Kenyans alike, including Africans loyal to the British administration. Britain answered with internment camps, forced village resettlement, and killings of its own by government forces, largely ending the uprising by 1956. The chapter sets Kenyatta's 1952 speech to the Kenya African Union directly against a Mau Mau warrior's oath from the same period as a paired primary source, asking students to weigh the two visions of liberation against each other. Kenya won its independence in 1963, with Kenyatta as prime minister. The chapter draws an explicit causal line from Kenya to the Belgian Congo: after Congo's chaotic June 1960 independence produced an army mutiny, White-resident militias, and Katanga's secession, Prime Minister Patrice Lamumba's appeal to the UN and then the U.S. went unanswered, so he turned to the Soviet Union — a move that branded him a communist in Western eyes and let Colonel Mobutu place him under house arrest; he was then killed by Katangese troops 'with the knowledge and support of the CIA.' The chapter states that British leaders, alarmed by both Kenya's and Congo's violence, moved quickly afterward to liberate their remaining African colonies.",
-      "quote": {
-        "text": "True democracy has no colour distinction. It does not choose between black and white.",
-        "locator": "Chapter 14, page 607"
-      },
-      "themes": [
-        "liberation",
-        "critical-eye"
-      ],
-      "emphasis": 4,
-      "framing_notes": "This is the chapter's single richest primary-source feature in the entire unit — a dedicated 'Dueling Voices' box pairing Kenyatta's own words against the Mau Mau oath verbatim, with discussion questions ('What parts of the Mau Mau oath would Jomo Kenyatta dislike?') that invite students to judge the tactics, not just witness them. The chapter does not resolve the tension itself: Kenyatta is not straightforwardly heroized over the Mau Mau, nor are the Mau Mau simply condemned — British counter-insurgency violence (internment camps, forced resettlement, killings) is given equal narrative weight. This is the largest restored section-weighted omission in the unit: the draft covered zero events from 'Decolonization in Africa in the Shadow of the Cold War,' despite it being one of the section's four named subsections and one of its four explicit learning objectives, and despite this specific passage carrying the unit's only dedicated primary-source box. Ghana's 1957 independence under Nkrumah, narrated in the same subsection just before Kenya, is folded into this summary rather than given its own event given its comparatively brief, single-paragraph treatment. XCHECK 2026-07-15: the Congo Crisis/Lumumba assassination (previously noted here as a restoration candidate) has now been folded into this event's summary too, at the unit's 8-event cap — the deepseek cross-draft independently surfaced it as its own 4-actor, dedicated-paragraph event (Congo's 1960 independence, the Force Publique mutiny, Katanga's secession, Lamumba's turn to the USSR, and his CIA-linked killing), confirming it as genuinely textbook-weighted rather than marginal. Rhodesia/Zimbabwe's civil war, which follows the Congo passage in the source, remains un-promoted — a candidate for a future pass if this unit's event budget is revisited.",
-      "source": {
-        "title": "World History Volume 2 (OpenStax) (Ch. 14, pp. 598-609)",
-        "publisher": "Rice University",
-        "year": 2016,
-        "grade": "High School/AP",
-        "url": "https://openstax.org/details/books/world-history-volume-2",
-        "kind": "official-textbook"
-      },
-      "status": "verified"
-    }
-  ]
+ "_note": "US World History Volume 2 (OpenStax), Chapter 14.4 'Global Tensions and Decolonization' (printed pp. 598-609). Single-jurisdiction (US-only, Haiku) dual draft — deepseek never ran for this unit; CN cross-draft pending recharge. The source's four named subsections (Tensions in Europe / Tensions in Latin America / Tensions in Asia / Decolonization in Africa in the Shadow of the Cold War) and four explicit learning objectives drove a restoration pass against selection bias: the 5-event draft covered only Latin America (Bay of Pigs, Missile Crisis), partial Europe (Berlin Wall only) and partial Asia (Vietnam only), leaving all of Africa unrepresented despite it being a full named subsection with the unit's only dedicated primary-source box. Restored to the 8-event cap: Hungarian Uprising 1956, Cambodian Genocide, and Kenya's decolonization. Guatemala 1954, Chile 1973 and the Sino-Soviet Split were drafted then cut to fit the cap (validator-enforced 3-8 events/unit) and are noted as restoration candidates inside neighboring events' framing_notes rather than silently dropped.",
+ "events": [
+  {
+   "id": "us-wh-hungarian-uprising-1956",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "The Hungarian Uprising, 1956"
+   },
+   "date": {
+    "start": 1956,
+    "precision": "month",
+    "display": "October 23 - November 10, 1956"
+   },
+   "location": [
+    "Budapest",
+    "Hungary"
+   ],
+   "actors": [
+    "Imre Nagy",
+    "Nikita Khrushchev",
+    "Ernő Gerő",
+    "János Kádár",
+    "Hungarian students",
+    "Soviet Army"
+   ],
+   "summary_as_taught": "Inspired by Poland's success in winning reforms from Moscow, Hungarian students marched in Budapest on October 23, 1956, demanding the removal of Soviet troops and Stalinist symbols. When state security police fired on protesters, an uprising began; the old leadership fled and the reformer Imre Nagy became prime minister. On November 1, Nagy declared Hungary neutral and out of the Warsaw Pact — a step further than Poland's Gomułka had dared. Three days later Soviet forces invaded. By the time the uprising ended on November 10, about 2,500 Hungarians had been killed, 200,000 had fled the country, and Nagy himself was later tried and executed. The United States, despite earlier rhetoric of \"rolling back\" communism, did not intervene, a restraint Khrushchev later mocked.",
+   "quote": {
+    "text": "The uprising came to an end on November 10 after about 2,500 Hungarians had been killed, and the communist government was reestablished under János Kádár.",
+    "locator": "Chapter 14, page 599"
+   },
+   "themes": [
+    "thwarted-reform"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter treats Hungary as the harsher twin of Poland's 1956 story: Gomułka's more modest reforms survive because Moscow judges them containable, while Nagy's declaration of neutrality crosses a line Moscow will not tolerate. The U.S.'s own non-intervention is noted candidly, including Khrushchev's mockery of it, rather than smoothed over. Divergence-watch: China's own world-history unit on this same Cold War period (cn-prague-spring-1968) names and illustrates the 1968 Prague Spring by name — the only Warsaw Pact intervention it narrates — while its own auditor found 'Hungary' does not appear anywhere in that unit as a 1956 event; the two textbooks' silences and inclusions run in opposite directions on the two Soviet interventions twelve years apart. Also compare Czechoslovakia 1968, narrated later in this same page range as a near-identical pattern (reform leader replaced, Brezhnev Doctrine invoked) that this unit does cover, briefly, in the paragraph immediately following the Berlin standoff.",
+   "alignment": {
+    "global_key": "cold-war"
+   },
+   "source": {
+    "title": "World History Volume 2 (OpenStax) (Ch. 14, pp. 598-609)",
+    "publisher": "Rice University",
+    "year": 2016,
+    "grade": "High School/AP",
+    "url": "https://openstax.org/details/books/world-history-volume-2",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-wh-berlin-wall-division-cold-war-symbol",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "The Berlin Wall and the 1961 Tank Standoff"
+   },
+   "date": {
+    "start": 1961,
+    "precision": "month",
+    "display": "August-October 1961"
+   },
+   "location": [
+    "Berlin",
+    "East Berlin",
+    "West Berlin",
+    "Germany"
+   ],
+   "actors": [
+    "Nikita Khrushchev",
+    "East German troops",
+    "John F. Kennedy",
+    "Soviet Union",
+    "United States"
+   ],
+   "summary_as_taught": "Khrushchev, angered that West Berlin's prosperity and openness let East Germans escape the Eastern Bloc, twice demanded (1958, 1961) that the Western Allies leave the city. On the night of August 12-13, 1961, East German troops erected a barbed-wire fence, soon replaced with cement walls, sealing the border. On October 22, a dispute over the free movement of U.S. officials escalated when the U.S. began testing Soviet compliance by driving cars, sometimes escorted by tanks, across the line. On October 27 the USSR answered with tanks of its own at the Checkpoint Charlie crossing; American and Soviet tanks aimed their guns at one another for days until Kennedy and Khrushchev quietly agreed to withdraw simultaneously.",
+   "quote": {
+    "text": "On the evening of August 12–13, 1961, East German troops erected a barbed wire fence to divide the western part of Berlin from the eastern.",
+    "locator": "Chapter 14, page 599"
+   },
+   "themes": [],
+   "emphasis": 4,
+   "framing_notes": "The wall is framed as an admission of communist failure — a barrier built to stop flight, not entry — and the chapter does not present the East German/Soviet case (that West Berlin was a capitalist enclave inside their territory) except to note the 'prosperity' that provoked the crisis. The tank standoff is told as a near-miss defused by quiet diplomacy rather than victory for either side. Divergence-watch: China's unit narrates the same years as 'The Berlin Crises: From Blockade to Wall (1948-1961)' (cn-berlin-crises-blockade-to-wall); Mexico and Greece both carry the wall's 1989 fall (mx-fall-of-berlin-wall, gr-berlin-wall-fall) as its own event, distinct from this 1961 construction/standoff moment.",
+   "alignment": {
+    "global_key": "berlin-wall",
+    "also": [
+     "cold-war"
+    ]
+   },
+   "source": {
+    "title": "World History Volume 2 (OpenStax) (Ch. 14, pp. 598-609)",
+    "publisher": "Rice University",
+    "year": 2016,
+    "grade": "High School/AP",
+    "url": "https://openstax.org/details/books/world-history-volume-2",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-wh-bay-of-pigs-invasion-cuba",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "The Bay of Pigs Invasion: CIA-Backed Attempt to Overthrow Castro"
+   },
+   "date": {
+    "start": 1961,
+    "precision": "month",
+    "display": "April 17-20, 1961"
+   },
+   "location": [
+    "Cuba",
+    "Bay of Pigs"
+   ],
+   "actors": [
+    "Fidel Castro",
+    "CIA",
+    "John F. Kennedy",
+    "Cuban exiles",
+    "Democratic Revolutionary Front"
+   ],
+   "summary_as_taught": "Following the Cuban Revolution of 1959 and Castro's turn toward communism — nationalizing U.S.-owned companies and appointing communists like Che Guevara to government posts — the CIA trained Cuban exiles in Florida to invade and spark a popular uprising against him. On the night of April 17, 1961, roughly 1,500 exiles landed at the Bay of Pigs. The invasion collapsed within three days: the exiles overcame a local militia but could not withstand the Cuban Army, and promised U.S. air support never arrived. The U.S. was humiliated, and rather than weakening Castro, the failed invasion likely strengthened Cuban nationalism and pushed Castro to seek Soviet protection.",
+   "quote": {
+    "text": "On the night of April 17, 1961, the long-awaited Bay of Pigs invasion began, named for the spot where the invaders were to come ashore. It ended in disaster.",
+    "locator": "Chapter 14, page 602"
+   },
+   "themes": [],
+   "themes_proposed": [
+    "covert-operation-failure"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Presented as a strategic and moral failure — the chapter analyzes what went wrong (faulty assumptions about a popular uprising, uncoordinated air support, underestimated Cuban resolve) without defending the underlying premise that the U.S. had the right to overthrow Cuba's government. Immediately preceding this passage, the chapter tells an unusually candid version of the 1954 CIA-backed coup that installed Colonel Carlos Castillo Armas in Guatemala — naming the United Fruit Company's lobbying and the Dulles brothers' ties to it, and stating outright that Árbenz's communist threat was probably not real — the same playbook that worked there and failed here (not promoted as its own event under the unit's 8-event cap; a restoration candidate for a future pass). Intra-lane note: the U.S. national-history book (U.S. History) tells this event fused with the Missile Crisis as one continuous 1961-62 arc (see us-cuba-bay-of-pigs-missile-crisis); this world-history book narrates them as two separate episodes with their own distinct dynamics.",
+   "alignment": {
+    "global_key": "cold-war"
+   },
+   "source": {
+    "title": "World History Volume 2 (OpenStax) (Ch. 14, pp. 598-609)",
+    "publisher": "Rice University",
+    "year": 2016,
+    "grade": "High School/AP",
+    "url": "https://openstax.org/details/books/world-history-volume-2",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-wh-cuban-missile-crisis-nuclear-brink",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "The Cuban Missile Crisis: Nuclear Standoff Between Superpowers"
+   },
+   "date": {
+    "start": 1962,
+    "precision": "month",
+    "display": "October 22 - November 20, 1962"
+   },
+   "location": [
+    "Cuba",
+    "Moscow",
+    "Washington",
+    "Turkey"
+   ],
+   "actors": [
+    "John F. Kennedy",
+    "Nikita Khrushchev",
+    "Fidel Castro",
+    "U.S. Navy",
+    "Soviet technicians"
+   ],
+   "summary_as_taught": "In fall 1962, U.S. surveillance detected Soviet nuclear missiles being installed in Cuba, aimed at the United States. Kennedy rejected a military invasion, fearing Soviet retaliation against Berlin, and instead ordered a naval 'quarantine' around Cuba — avoiding the legal term 'blockade,' which international law treats as an act of war. For ten days the world feared nuclear war: a U.S. U-2 was shot down over Cuba and its pilot killed, another U-2 strayed over Soviet territory, and a U.S. depth charge forced a Soviet submarine crew — cut off from any news of the surface crisis and believing war had begun — to a vote on launching a nuclear torpedo that one dissenting officer's refusal alone prevented. Khrushchev ultimately traded the Cuban missiles for a secret U.S. withdrawal of its own missiles from Turkey, and a Washington-Moscow hotline followed.",
+   "quote": {
+    "text": "For ten days people pondered the possibility of nuclear war as the incident, which came to be known as the Cuban Missile Crisis, dragged on.",
+    "locator": "Chapter 14, page 603"
+   },
+   "themes": [],
+   "emphasis": 5,
+   "framing_notes": "Kennedy is framed as restrained and deliberate, choosing negotiation over invasion; the chapter names the U.S. missiles in Turkey as the quid pro quo but only after building the drama around the Soviet missiles 'aimed at the United States,' without dwelling on the symmetry. The submarine near-launch is included as its own moment of dread, distinct from Kennedy's decisions. It also notes the crisis's effect inside the communist world: Khrushchev's climbdown weakened his position at home (he was ousted two years later) and strengthened Mao's case that Moscow had gone soft (China and the USSR had split by this point over Khrushchev's de-Stalinization and his refusal to arm China with nuclear weapons — the chapter's own next section, 'The Sino-Soviet Split,' not separately promoted here under the unit's 8-event cap). Divergence-watch: China, Japan, and Mexico all carry their own Cuban Missile Crisis events (cn-cuban-missile-crisis, jp-cuban-missile-crisis, mx-cuban-revolution-missile-crisis), all with empty themes rather than a heroic framing — the shared instinct across lanes is to let the ten days of dread speak without an added moral. Intra-lane: fused with the Bay of Pigs in the national-history book's us-cuba-bay-of-pigs-missile-crisis. The chapter's closing Latin America paragraphs, also not separately promoted here, cover a 1965 U.S. troop landing in the Dominican Republic and a 1973 CIA-backed coup that killed Salvador Allende and installed Augusto Pinochet in Chile — both restoration candidates for a future pass.",
+   "alignment": {
+    "global_key": "cuban-missile-crisis",
+    "also": [
+     "cold-war"
+    ]
+   },
+   "source": {
+    "title": "World History Volume 2 (OpenStax) (Ch. 14, pp. 598-609)",
+    "publisher": "Rice University",
+    "year": 2016,
+    "grade": "High School/AP",
+    "url": "https://openstax.org/details/books/world-history-volume-2",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-wh-gulf-of-tonkin-escalation-vietnam",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "The Gulf of Tonkin Incident and U.S. Escalation in Vietnam"
+   },
+   "date": {
+    "start": 1964,
+    "precision": "month",
+    "display": "August 1964"
+   },
+   "location": [
+    "Vietnam",
+    "Gulf of Tonkin",
+    "South Vietnam",
+    "North Vietnam"
+   ],
+   "actors": [
+    "Lyndon B. Johnson",
+    "U.S. military",
+    "Congress",
+    "North Vietnam"
+   ],
+   "summary_as_taught": "After South Vietnamese generals assassinated Ngo Dinh Diem in 1963 without producing a stable government, U.S. destroyers in the Gulf of Tonkin reported a North Vietnamese torpedo attack in early August 1964 based on one crew member's sonar reading. Despite no corroborating evidence and the incident probably not having occurred, Congress passed the Gulf of Tonkin Resolution on August 7, 1964, authorizing Johnson to retaliate and defend U.S. forces without a formal declaration of war. In 1965 Johnson committed ground troops and began bombing the North; Australian, New Zealand, Filipino and South Korean troops joined the fighting, which escalated into one of the most divisive conflicts in U.S. history.",
+   "quote": {
+    "text": "Despite the fact that there was no other evidence to support the claim and the incident most likely did not take place, Congress passed the Gulf of Tonkin Resolution on August 7, 1964.",
+    "locator": "Chapter 14, page 604"
+   },
+   "themes": [],
+   "emphasis": 4,
+   "framing_notes": "The chapter states outright, in its own narrative voice rather than as a later-revealed controversy, that the triggering incident 'most likely did not take place' — an unusually blunt admission for the resolution that authorized the war's escalation. Intra-lane: the national-history book covers the same resolution as us-gulf-of-tonkin-1964; this world-history telling folds it into a wider Cold War-in-Asia narrative that opens with the Diem assassination, which the national-history version treats separately.",
+   "alignment": {
+    "global_key": "vietnam-war",
+    "also": [
+     "cold-war"
+    ]
+   },
+   "source": {
+    "title": "World History Volume 2 (OpenStax) (Ch. 14, pp. 598-609)",
+    "publisher": "Rice University",
+    "year": 2016,
+    "grade": "High School/AP",
+    "url": "https://openstax.org/details/books/world-history-volume-2",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-wh-tet-offensive-vietnam-turning-point",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "The Tet Offensive and the My Lai Massacre"
+   },
+   "date": {
+    "start": 1968,
+    "precision": "month",
+    "end": 1969,
+    "display": "January 1968 - 1969 (revelation)"
+   },
+   "location": [
+    "South Vietnam",
+    "My Lai"
+   ],
+   "actors": [
+    "Viet Cong",
+    "North Vietnam",
+    "U.S. military",
+    "American public"
+   ],
+   "summary_as_taught": "In early 1968, the Viet Cong launched coordinated attacks on cities and military installations across South Vietnam during the Tet lunar new year holiday. Although North Vietnamese officials later admitted the Viet Cong suffered serious losses, the offensive's initial appearance — that the U.S. and South Vietnam were no closer to victory than ever — punctured official claims of progress and hardened American opposition to the war. That opposition intensified further after the 1969 revelation that U.S. troops had massacred unarmed peasants in the village of My Lai the year before.",
+   "quote": {
+    "text": "Their opposition grew even more intense following the revelation in 1969 that U.S. troops had massacred unarmed peasants in the village of My Lai the year before.",
+    "locator": "Chapter 14, page 605"
+   },
+   "themes": [],
+   "emphasis": 4,
+   "framing_notes": "Frames Tet as a military defeat for the Viet Cong but a political and psychological turning point against the war at home, and does not soften My Lai — it is named directly as a massacre of unarmed peasants, not an 'incident.' Intra-lane: the national-history book's us-tet-offensive-1968 covers the same events from inside the American home front (Johnson's declining to seek reelection); this telling stays with the battlefield and the war's own credibility gap.",
+   "source": {
+    "title": "World History Volume 2 (OpenStax) (Ch. 14, pp. 598-609)",
+    "publisher": "Rice University",
+    "year": 2016,
+    "grade": "High School/AP",
+    "url": "https://openstax.org/details/books/world-history-volume-2",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "vietnam-war"
+   }
+  },
+  {
+   "id": "us-wh-cambodian-genocide-khmer-rouge",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "Genocide in Cambodia Under the Khmer Rouge"
+   },
+   "date": {
+    "start": 1975,
+    "precision": "year",
+    "end": 1978,
+    "display": "1975-1978"
+   },
+   "location": [
+    "Cambodia"
+   ],
+   "actors": [
+    "Pol Pot",
+    "Khmer Rouge",
+    "Prince Sihanouk",
+    "Lon Nol",
+    "Vietnam"
+   ],
+   "summary_as_taught": "Neutral through most of the Vietnam War, Cambodia fell into its own nightmare after Prince Sihanouk was deposed by General Lon Nol in 1970 and allied with the communist Khmer Rouge; in 1975 the Khmer Rouge overthrew Lon Nol's government. Under Pol Pot, an admirer of Mao, the Khmer Rouge tried to rebuild Cambodia as a perfect communist state: seizing property, forcing city-dwellers into the countryside to labor on collective farms, and executing those who could not work. A deliberate extermination campaign targeted professionals, intellectuals (defined broadly enough to include anyone who wore glasses), Christians, Muslims, Buddhist monks, and ethnic Chinese, Thai, and Vietnamese. By the time Vietnam's 1978 invasion ended the killing, some three million people — about a quarter of Cambodia's population — had died.",
+   "quote": {
+    "text": "By the time the killing ended with the invasion of Cambodia by Vietnam in 1978, some three million people, approximately one-quarter of Cambodia's population, had died.",
+    "locator": "Chapter 14, page 606"
+   },
+   "themes": [
+    "never-again"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter states the death toll and fraction of the population without euphemism, and names who was targeted and why (class, profession, faith, ethnicity) — a genocide taught with unusual specificity for a two-paragraph passage. It is framed as the Vietnam War's spillover nightmare, arriving just as 'peace came to Vietnam,' rather than as an isolated atrocity. This is a restored section-weighted omission: the draft's Asia coverage stopped at the Tet Offensive/My Lai and did not reach this passage, despite it being one of the highest-emphasis moral episodes in the entire unit.",
+   "source": {
+    "title": "World History Volume 2 (OpenStax) (Ch. 14, pp. 598-609)",
+    "publisher": "Rice University",
+    "year": 2016,
+    "grade": "High School/AP",
+    "url": "https://openstax.org/details/books/world-history-volume-2",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-wh-kenya-mau-mau-decolonization",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "Kenya's Decolonization: Kenyatta, the Mau Mau, and Two Paths to Independence"
+   },
+   "date": {
+    "start": 1952,
+    "precision": "year",
+    "end": 1963,
+    "display": "1952-1963"
+   },
+   "location": [
+    "Kenya"
+   ],
+   "actors": [
+    "Jomo Kenyatta",
+    "Mau Mau",
+    "Kikuyu people",
+    "United Kingdom"
+   ],
+   "summary_as_taught": "As Britain's African colonies pushed for independence after Ghana's 1957 breakthrough under Kwame Nkrumah, Kenya split over method. Jomo Kenyatta's Kenya African Union sought a peaceful path; the Mau Mau, a Kikuyu nationalist movement founded in 1952, chose violence, killing White and Black Kenyans alike, including Africans loyal to the British administration. Britain answered with internment camps, forced village resettlement, and killings of its own by government forces, largely ending the uprising by 1956. The chapter sets Kenyatta's 1952 speech to the Kenya African Union directly against a Mau Mau warrior's oath from the same period as a paired primary source, asking students to weigh the two visions of liberation against each other. Kenya won its independence in 1963, with Kenyatta as prime minister. The chapter draws an explicit causal line from Kenya to the Belgian Congo: after Congo's chaotic June 1960 independence produced an army mutiny, White-resident militias, and Katanga's secession, Prime Minister Patrice Lamumba's appeal to the UN and then the U.S. went unanswered, so he turned to the Soviet Union — a move that branded him a communist in Western eyes and let Colonel Mobutu place him under house arrest; he was then killed by Katangese troops 'with the knowledge and support of the CIA.' The chapter states that British leaders, alarmed by both Kenya's and Congo's violence, moved quickly afterward to liberate their remaining African colonies.",
+   "quote": {
+    "text": "True democracy has no colour distinction. It does not choose between black and white.",
+    "locator": "Chapter 14, page 607"
+   },
+   "themes": [
+    "liberation",
+    "critical-eye"
+   ],
+   "emphasis": 4,
+   "framing_notes": "This is the chapter's single richest primary-source feature in the entire unit — a dedicated 'Dueling Voices' box pairing Kenyatta's own words against the Mau Mau oath verbatim, with discussion questions ('What parts of the Mau Mau oath would Jomo Kenyatta dislike?') that invite students to judge the tactics, not just witness them. The chapter does not resolve the tension itself: Kenyatta is not straightforwardly heroized over the Mau Mau, nor are the Mau Mau simply condemned — British counter-insurgency violence (internment camps, forced resettlement, killings) is given equal narrative weight. This is the largest restored section-weighted omission in the unit: the draft covered zero events from 'Decolonization in Africa in the Shadow of the Cold War,' despite it being one of the section's four named subsections and one of its four explicit learning objectives, and despite this specific passage carrying the unit's only dedicated primary-source box. Ghana's 1957 independence under Nkrumah, narrated in the same subsection just before Kenya, is folded into this summary rather than given its own event given its comparatively brief, single-paragraph treatment. XCHECK 2026-07-15: the Congo Crisis/Lumumba assassination (previously noted here as a restoration candidate) has now been folded into this event's summary too, at the unit's 8-event cap — the deepseek cross-draft independently surfaced it as its own 4-actor, dedicated-paragraph event (Congo's 1960 independence, the Force Publique mutiny, Katanga's secession, Lamumba's turn to the USSR, and his CIA-linked killing), confirming it as genuinely textbook-weighted rather than marginal. Rhodesia/Zimbabwe's civil war, which follows the Congo passage in the source, remains un-promoted — a candidate for a future pass if this unit's event budget is revisited.",
+   "source": {
+    "title": "World History Volume 2 (OpenStax) (Ch. 14, pp. 598-609)",
+    "publisher": "Rice University",
+    "year": 2016,
+    "grade": "High School/AP",
+    "url": "https://openstax.org/details/books/world-history-volume-2",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  }
+ ]
 }

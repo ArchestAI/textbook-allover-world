@@ -1,0 +1,410 @@
+{
+ "_note": "LLM-DRAFT extraction by deepseek/deepseek-v4-flash; Tier-3 audited by Claude (France Tier-3 fleet, agent A9, 2026-07-15). Mechanical fixes: source.kind -> commercial-textbook (all 5 primary events); locator page numbers added to all 5 (deepseek omitted 'manuel p. N' throughout this unit, unlike its own ht-09 draft in the same batch, which included them consistently — a same-provider inconsistency worth noting for FIELD-NOTES). Meaning-level fixes: trimmed two over-attached themes (fr-first-oil-shock's 'resource-sovereignty'/'foreign-exploitation' — the chapter frames the 1973 oil embargo as a weapon used against the West, not as the reclaiming-pride narrative that theme's other examples carry; fr-iranian-revolution's 'power-hunger'/'liberation' — the chapter's register here is geopolitical-analytical, not a cautionary tale, and the Shah was not literally a 'foreign ruler'); retitled/refocused fr-reagan-thatcher-neoliberalism onto the chapter's own designated point de passage (Reagan + Deng specifically — Thatcher is Cours-1 background, not part of this case study's documents) and trimmed its 'state-building' theme (contradicts Reagan's own quoted 'le gouvernement est le problème'); trimmed fr-gorbachev-fall-of-berlin-wall's summary of its forward-reference to the 1991 dissolution, now its own event. Alignment keys applied after verifying against data/global-events.json: cold-war (fr-gorbachev-fall-of-berlin-wall, fr-1989-turning-point, new fr-ussr-dissolution-1991 — matching the precedent already set by mx-fall-of-berlin-wall and us-berlin-wall-fall, both tagged cold-war for the same real-world arc), tiananmen-1989 (new fr-tiananmen-1989). Dual-jurisdiction diff duty (brief step 3): unlike agent A8's clean zero-coverage catch on ht-04/ht-05, this unit's primary (deepseek, CN-jurisdiction) did NOT omit China outright — it wove a Tiananmen sentence into the composite fr-1989-turning-point event — but gave it no dedicated quote, theme, or alignment key, unlike every other 1989 thread in the same chapter. Adjudication of the coverage-diff's 2 unmatched leads: both folded as new events (fr-tiananmen-1989, reframed onto the chapter's own Doc. 3 tank-man caption and tagged with the corpus's existing tiananmen-1989 key; fr-ussr-dissolution-1991, split out from the primary's Berlin-Wall event rather than duplicated). All events re-verified against data/sources/fr/chapters/fr-ht-07*.txt.",
+ "extractor": {
+  "provider": "deepseek",
+  "model": "deepseek-v4-flash",
+  "attempts": [
+   {
+    "round": 0,
+    "usage": {
+     "prompt_tokens": 15482,
+     "completion_tokens": 3978,
+     "total_tokens": 19460,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 544
+     },
+     "prompt_cache_hit_tokens": 384,
+     "prompt_cache_miss_tokens": 15098
+    },
+    "secs": 32.2,
+    "problems": [
+     "fr-oil-shock-1973: quote.text is NOT verbatim in the source — copy it exactly or drop the quote"
+    ]
+   },
+   {
+    "round": 1,
+    "usage": {
+     "prompt_tokens": 15523,
+     "completion_tokens": 8111,
+     "total_tokens": 23634,
+     "prompt_tokens_details": {
+      "cached_tokens": 15488
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 4534
+     },
+     "prompt_cache_hit_tokens": 15488,
+     "prompt_cache_miss_tokens": 35
+    },
+    "secs": 109.5,
+    "problems": [
+     "fr-berlin-wall-fall: quote is 3 sentences (max 2) — keep the most striking 2, or bridge with an omission marker [...]"
+    ]
+   },
+   {
+    "round": 2,
+    "usage": {
+     "prompt_tokens": 15530,
+     "completion_tokens": 6473,
+     "total_tokens": 22003,
+     "prompt_tokens_details": {
+      "cached_tokens": 15488
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 2445
+     },
+     "prompt_cache_hit_tokens": 15488,
+     "prompt_cache_miss_tokens": 42
+    },
+    "secs": 49.1,
+    "problems": [
+     "fr-reagan-deng-capitalism: quote.text is NOT verbatim in the source — copy it exactly or drop the quote"
+    ]
+   },
+   {
+    "round": 3,
+    "usage": {
+     "prompt_tokens": 15523,
+     "completion_tokens": 3356,
+     "total_tokens": 18879,
+     "prompt_tokens_details": {
+      "cached_tokens": 15488
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 563
+     },
+     "prompt_cache_hit_tokens": 15488,
+     "prompt_cache_miss_tokens": 35
+    },
+    "secs": 145.9,
+    "problems": []
+   }
+  ]
+ },
+ "events": [
+  {
+   "id": "fr-first-oil-shock",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "The first oil shock (1973)",
+    "local": "Le premier choc pétrolier"
+   },
+   "date": {
+    "start": 1973,
+    "precision": "year",
+    "display": "1973"
+   },
+   "location": [
+    "Middle East",
+    "Europe",
+    "United States",
+    "Japan"
+   ],
+   "actors": [
+    "OPEC",
+    "Arab oil-producing countries",
+    "industrialized nations"
+   ],
+   "summary_as_taught": "In 1973, the Yom Kippur War triggered an oil embargo by Arab members of OPEC, quadrupling oil prices. This caused a global economic crisis, ending the post-war boom (Trente Glorieuses) and leading to stagflation, unemployment, and deindustrialization in Western countries.",
+   "quote": {
+    "text": "En 1973, un choc pétrolier dû à la guerre du Kippour entraîne une crise économique mondiale.",
+    "translation_en": "In 1973, an oil shock due to the Yom Kippur War brings about a global economic crisis.",
+    "locator": "Contexte — Les relations internationales de 1970 à 1991 — https://www.lelivrescolaire.fr/page/11285206 — manuel p. 238"
+   },
+   "themes": [],
+   "emphasis": 4,
+   "framing_notes": "The textbook presents the oil shock as OPEC using oil as a deliberate weapon (« l'arme pétrolière ») against industrialized nations — the consequences are framed as a crisis FOR the West, introducing the term 'stagflation' and marking the end of the postwar growth era. Divergence-watch: this differs in valence from how oil-producing nations' own textbooks teach their era's resource nationalizations (e.g. Iran's 1951 Mosaddegh nationalization, tagged resource-sovereignty) as a reclaiming of stolen wealth — here the same kind of act (producer states 'reprennent en main' their own production) is taught from the receiving end, as a hostile shock, not a pride narrative. Themes trimmed for this reason (see file _note).",
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 7 — La modification des grands équilibres économiques et politiques mondiaux",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "themes_proposed": [
+    "oil-weapon"
+   ]
+  },
+  {
+   "id": "fr-iranian-revolution",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "The Iranian Revolution and the second oil shock (1979)",
+    "local": "La révolution iranienne et le deuxième choc pétrolier"
+   },
+   "date": {
+    "start": 1979,
+    "precision": "year",
+    "display": "1979"
+   },
+   "location": [
+    "Iran"
+   ],
+   "actors": [
+    "Ayatollah Khomeini",
+    "Shah Mohammad Reza Pahlavi"
+   ],
+   "summary_as_taught": "A popular revolution overthrew the Shah in 1979, leading to the establishment of an Islamic Republic under Ayatollah Khomeini. This caused a second oil shock, deepened the global economic crisis, and marked the rise of political Islam on the international stage, with a violent rejection of the Western model.",
+   "quote": {
+    "text": "En Iran, une révolution porte au pouvoir l'ayatollah Khomeini, qui rompt avec les États-Unis et rejette le modèle occidental.",
+    "translation_en": "In Iran, a revolution brings Ayatollah Khomeini to power, who breaks with the United States and rejects the Western model.",
+    "locator": "Contexte — Les relations internationales de 1970 à 1991 — https://www.lelivrescolaire.fr/page/11285206 — manuel p. 238"
+   },
+   "themes": [],
+   "emphasis": 4,
+   "framing_notes": "The revolution is presented as a geopolitical turning point: it destabilizes the Middle East, triggers a second oil shock, and introduces a new ideological actor rejecting the Western model. The textbook's register here is analytical rather than moralizing, and the Shah is not framed as a 'foreign' ruler being thrown off (he was Iran's own monarch, US-aligned) — themes trimmed accordingly (see file _note). The chapter does not delve into the revolution's internal dynamics (clergy vs. left, the referendum) beyond Khomeini's rise. Registry note: a solid partner exists in Iran's own telling (ir-islamic-revolution-victory) and a related but distinct US event covers only the later hostage crisis (already keyed iran-hostage-crisis-1979) — no key yet covers the revolution itself; see report.",
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 7 — La modification des grands équilibres économiques et politiques mondiaux",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "iranian-revolution-1979"
+   }
+  },
+  {
+   "id": "fr-reagan-thatcher-neoliberalism",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "Reagan and Deng Xiaoping: two architects of a new capitalism",
+    "local": "Ronald Reagan et Deng Xiaoping : deux acteurs majeurs d'un nouveau capitalisme"
+   },
+   "date": {
+    "start": 1978,
+    "end": 1981,
+    "precision": "year",
+    "display": "1978–1981"
+   },
+   "location": [
+    "United States",
+    "United Kingdom"
+   ],
+   "actors": [
+    "Ronald Reagan",
+    "Margaret Thatcher",
+    "Deng Xiaoping"
+   ],
+   "summary_as_taught": "This chapter's first 'point de passage' pairs Ronald Reagan and Deng Xiaoping as two leaders who, almost simultaneously, remade their countries' economic systems. Reagan's 1981 inaugural address blamed government itself for the crisis and promised to shrink federal power, taxes, and regulation. Deng, launching China's Four Modernizations from 1978, opened special economic zones to foreign investment while keeping the Communist Party in full political control — a 'socialist market economy' the chapter treats as capitalism's other face. A retrospective document notes Reagan's reforms cut inflation from 12% to 2% but more than doubled the federal debt — a fiscal price the chapter does not resolve.",
+   "quote": {
+    "text": "Le gouvernement n'est pas la solution de cette crise-là : le gouvernement est le problème.",
+    "translation_en": "Government is not the solution to this crisis; government is the problem.",
+    "locator": "Point de passage 1 — Ronald Reagan et Deng Xiaoping : deux acteurs majeurs d'un nouveau capitalisme — https://www.lelivrescolaire.fr/page/11286184 — manuel p. 242"
+   },
+   "themes": [
+    "reform"
+   ],
+   "emphasis": 5,
+   "framing_notes": "This is one of only two 'points de passage' formally designated in this chapter (the other is 1989), signalling its structural importance. The textbook explicitly pairs a capitalist superpower liberalizing further and a communist one opening to markets while keeping one-party rule — 'à mi-chemin entre communisme et capitalisme.' Margaret Thatcher's parallel 1979 turn in the UK is named in the chapter's main narrative (Cours 1) as the same 'tournant néolibéral,' though she is not part of this specific point de passage's own documents — retitled and refocused accordingly (see file _note). Divergence-watch: this telling filters Deng's reforms through a critical Chinese-émigré memoirist (Jung Chang, describing dazzling banquets for foreign investors beside primitive local housing) rather than state triumphalism — worth comparing with how China's own textbooks narrate the same Four Modernizations.",
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 7 — La modification des grands équilibres économiques et politiques mondiaux",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-gorbachev-fall-of-berlin-wall",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "Gorbachev's reforms and the fall of the Berlin Wall (1989)",
+    "local": "Les réformes de Gorbatchev et la chute du mur de Berlin"
+   },
+   "date": {
+    "start": 1985,
+    "end": 1989,
+    "precision": "year",
+    "display": "1985–1989"
+   },
+   "location": [
+    "USSR",
+    "East Germany",
+    "Berlin"
+   ],
+   "actors": [
+    "Mikhail Gorbachev",
+    "East German citizens"
+   ],
+   "summary_as_taught": "Gorbachev's perestroika and glasnost aimed to reform the USSR without abandoning communism. In November 1989, the opening of the Berlin Wall — quickly torn down by jubilant crowds — became the physical end of the 'Iron Curtain.' The fall of communist regimes across Eastern Europe followed in short order, and German reunification was sealed within a year, on 3 October 1990.",
+   "quote": {
+    "text": "Le 9 novembre 1989, [...] la frontière qui sépare Berlin-Est et Berlin-Ouest est ouverte. Des milliers de Berlinois s'élancent rapidement sur le mur de Berlin pour le détruire physiquement dans une ambiance de liesse populaire.",
+    "translation_en": "On November 9, 1989, the border separating East and West Berlin is opened. Thousands of Berliners quickly rush onto the Berlin Wall to physically destroy it in an atmosphere of popular jubilation.",
+    "locator": "Cours 3 — L'effondrement du bloc de l'Est — https://www.lelivrescolaire.fr/page/13104859 — manuel p. 250"
+   },
+   "themes": [
+    "liberation",
+    "reform"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The fall of the Wall is presented as a joyful, spontaneous event. Gorbachev is portrayed as a reformer who unintentionally triggered the collapse. The chapter notes the peaceful nature of most transitions, except Romania. The quote is taken from the main text. Summary trimmed of its forward-reference to the 1991 Soviet dissolution, which this audit split into its own event (fr-ussr-dissolution-1991) to keep each event to its own dated beat.",
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 7 — La modification des grands équilibres économiques et politiques mondiaux",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "berlin-wall",
+    "also": [
+     "cold-war"
+    ]
+   }
+  },
+  {
+   "id": "fr-1989-turning-point",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "1989: the year the world changed",
+    "local": "L'année 1989 dans le monde"
+   },
+   "date": {
+    "start": 1989,
+    "precision": "year",
+    "display": "1989"
+   },
+   "location": [
+    "Worldwide: Berlin, Beijing, Kabul, etc."
+   ],
+   "actors": [
+    "Chinese protesters",
+    "Soviet troops",
+    "Francis Fukuyama"
+   ],
+   "summary_as_taught": "1989 is presented as a pivotal year: the fall of the Berlin Wall ended the Cold War; the Tiananmen Square protests were brutally repressed; the Soviet withdrawal from Afghanistan left the country devastated. Fukuyama's 'End of History' thesis is cited: the triumph of liberal democracy seemed universal.",
+   "quote": {
+    "text": "Ce à quoi nous assistons n'est peut-être pas seulement la fin de la Guerre froide, mais la fin de l'histoire tout court : autrement dit, le point final de l'évolution idéologique de l'humanité, et l'universalisation de la démocratie libérale occidentale comme forme finale du gouvernement humain.",
+    "translation_en": "What we may be witnessing is not just the end of the Cold War, but the end of history as such: that is, the end point of mankind's ideological evolution and the universalization of Western liberal democracy as the final form of human government.",
+    "locator": "Point de passage 2 — L'année 1989 dans le monde — https://www.lelivrescolaire.fr/page/11293008 — manuel p. 252"
+   },
+   "themes": [
+    "liberation",
+    "never-again"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter uses 1989 to ask students whether the world really changed. It contrasts the joyful fall of communism in Europe with the violent repression in China and the ongoing conflicts in Afghanistan. The Fukuyama quote is presented as a contemporary interpretation, not necessarily endorsed. This point de passage juxtaposes four sources (Aleksievitch's oral history of the USSR's end, the Tiananmen tank-man photograph, Thatcher's Strasbourg speech, and Fukuyama's essay) to let students weigh whether 1989 truly was, in Fukuyama's phrase, history's endpoint. The Tiananmen material is developed as its own companion event (fr-tiananmen-1989), given the weight the chapter and the wider corpus already give it.",
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 7 — La modification des grands équilibres économiques et politiques mondiaux",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "cold-war",
+    "also": [
+     "berlin-wall"
+    ]
+   }
+  },
+  {
+   "id": "fr-tiananmen-1989",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "Tiananmen Square, 1989",
+    "local": "La place Tian'anmen, 1989"
+   },
+   "date": {
+    "start": 1989,
+    "precision": "year",
+    "display": "1989"
+   },
+   "location": [
+    "Beijing, China"
+   ],
+   "actors": [
+    "Chinese students",
+    "Chinese government",
+    "Deng Xiaoping"
+   ],
+   "summary_as_taught": "The chapter's second point de passage places China alongside Europe's velvet revolutions to ask whether 1989 really was a hinge year for the whole world. In Beijing, student protesters occupying Tiananmen Square called for democratic reforms and denounced corruption; the government answered with tanks, famously halted for a moment by a single unarmed man. Elsewhere in the same chapter, the textbook ties the crackdown directly to Deng Xiaoping's own bargain: economic opening without political liberalization. Where communism fell in Europe that year, in China it held — by force.",
+   "quote": {
+    "text": "Un homme s'oppose seul aux chars qui viennent réprimer les manifestations en cours sur l'immense place Tian'anmen de Pékin. Ces manifestants réclament des réformes démocratiques et dénoncent la corruption.",
+    "translation_en": "A man alone confronts the tanks that have come to suppress the demonstrations under way on Beijing's vast Tiananmen Square. These demonstrators are demanding democratic reforms and denouncing corruption.",
+    "locator": "Point de passage 2 — L'année 1989 dans le monde — Doc. 3 — https://www.lelivrescolaire.fr/page/11293008 — manuel p. 252"
+   },
+   "themes": [
+    "crushed-dissent"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Presented in direct counterpoint to the joyful, successful liberalization the same point de passage narrates in Europe — the chapter's organizing question is whether 1989 changed 'the world' or only part of it. A separate passage in Cours 2 (manuel p. 244) makes the Deng linkage explicit: 'la Chine ne se démocratise pas, comme le montrent les violentes répressions des manifestations étudiantes en 1989.' Divergence-watch: the corpus's tiananmen-1989 thread already carries India's and the US/Mexican books' tellings of the crackdown, and records that China's own current textbooks do not teach the event at all — France's telling, like the others, keeps it in the record. Folded from the coverage-diff's fr-ht-07-tiananmen-1989 lead: the primary (deepseek) drafter did not omit China entirely here — it wove a Tiananmen sentence into the composite fr-1989-turning-point event — but gave it no dedicated quote or event of its own, unlike Europe's fall of communism (its own full Cours 3) or Fukuyama's thesis (its own quote in the same point de passage). This is a softer version of the jurisdiction-bias pattern agent A8 found on ht-04/ht-05 (there, the CN-jurisdiction primary drafted zero China events outright): here coverage is thin and undedicated rather than absent.",
+   "alignment": {
+    "global_key": "tiananmen-1989"
+   },
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 7 — La modification des grands équilibres économiques et politiques mondiaux",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-ussr-dissolution-1991",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "The end of the Soviet Union (December 1991)",
+    "local": "La fin de l'Union soviétique"
+   },
+   "date": {
+    "start": 1991,
+    "precision": "year",
+    "display": "1991 (coup in August; dissolution 25–26 December)"
+   },
+   "location": [
+    "Moscow, USSR"
+   ],
+   "actors": [
+    "Mikhail Gorbachev",
+    "the Soviet Union"
+   ],
+   "summary_as_taught": "The chapter closes its account of the Eastern Bloc's collapse with the USSR's own end. In August 1991 a coup attempt nearly removed Gorbachev from power; with his reform project having failed, he resigned live on television on 25 December 1991, an event the textbook says 'surprised many Soviets.' The next day the Soviet Union officially ceased to exist, replaced by fifteen new states. The chapter frames this as the final act of a chain Gorbachev himself set in motion with perestroika and glasnost six years earlier.",
+   "quote": {
+    "text": "Gorbatchev démissionne le 25 décembre 1991 en direct à la télévision, ce qui surprend beaucoup les Soviétiques. Le jour suivant, l'URSS cesse officiellement d'exister et quinze nouveaux États apparaissent sur la scène internationale.",
+    "translation_en": "Gorbachev resigns live on television on 25 December 1991, which surprises many Soviets. The following day, the USSR officially ceases to exist and fifteen new states appear on the international scene.",
+    "locator": "Cours 3 — L'effondrement du bloc de l'Est — https://www.lelivrescolaire.fr/page/13104859 — manuel p. 250"
+   },
+   "themes": [
+    "reform-unravels"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Closes the chapter's 'Cours 3' arc that opened with Gorbachev's arrival in 1985 (see the companion event fr-gorbachev-fall-of-berlin-wall); this audit splits the two rather than merging them — the primary's original summary had folded a passing mention of 1991 into its Berlin-Wall narrative, trimmed here so each event keeps its own dated beat. Folded from the coverage-diff's fr-ht-07-ussr-dissolution-1991 lead. Registry note: this pairs closely with China's own textbooks' 'Soviet Development, Reform, and Collapse' account (cn-soviet-collapse), which already proposes the same 'reform-unravels' theme candidate for a Khrushchev-to-Gorbachev reform arc ending in collapse — a second, concrete data point toward promoting that spirit.",
+   "alignment": {
+    "global_key": "cold-war"
+   },
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 7 — La modification des grands équilibres économiques et politiques mondiaux",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  }
+ ]
+}

@@ -1,0 +1,321 @@
+{
+ "_note": "LLM-DRAFT extraction by deepseek/deepseek-v4-flash; mechanically validated (quotes verbatim, vocab, schema). AUDITED (A7, sonnet Tier-3, 2026-07-15): 6/6 events kept, 0 dropped. Fixed source.kind (official-textbook -> commercial-textbook) on all 6. Fixed a name-anglicization miss (Staline -> Stalin, Viatcheslav Molotov -> Vyacheslav Molotov) and translated remaining French actor/location phrases. Rewrote all 6 quote.locator fields to the real '### ' section heading + doc sub-title + URL + manuel page. Three theme corrections (a genuine drafter failure class, not just mild over-tagging): fr-kristallnacht's 'martyrdom' swapped for 'uprooted' (no single death is held up as a banner here; the chapter's own close is 'des milliers de Juifs allemands preferent fuir le pays' -- flight, not martyrdom); fr-spanish-civil-war-interventions's 'ideology-versus-expertise' dropped outright (that key names ideology overriding a society's OWN experts/knowledge-institutions domestically -- IN's Cultural Revolution, CN's gaokao suspension -- not a foreign ideological proxy war; no replacement forced); fr-molotov-ribbentrop-pact's 'one-earth' dropped (that key is peace-BUILDING -- UN, League of Nations, EEC -- and this pact is the opposite, the act that finally crushes the peace efforts the same chapter describes a page earlier, e.g. the Franco-Soviet 'main tendue' treaty; 'power-hunger' added in its place). Fixed one outside-knowledge leak in fr-mussolini-march-on-rome's summary ('forcing the king to appoint him' -- no king is named anywhere in this chapter's telling; the text says only 'fait pression sur le pouvoir en place... nomme legalement', so the summary now mirrors that). Fixed one in fr-molotov-ribbentrop-pact ('dividing Eastern Europe into spheres of influence' -- the cited passage's secret clauses specifically divide Poland, not a broader Eastern Europe; narrowed accordingly). Bumped fr-molotov-ribbentrop-pact emphasis 4->5 (it is the direct trigger the chapter's own Cours 3 arc builds to, and the same pact recurs as ht-03's own scene-setter). Alignment: fr-molotov-ribbentrop-pact tagged global_key=wwii (matches us-nazi-soviet-pact-invasion-poland-1939); fr-mussolini-march-on-rome and fr-hitler-chancellor tagged also=[wwii] (matches us-rise-of-fascism-italy-spain-1922-1939 and us-hitler-nazi-consolidation-1930-1934/us-hitler-rearmament-appeasement-1933-1938, which use the same 'also' pattern rather than a dedicated key for origin/rise events); fr-spanish-civil-war-interventions given alignment.wikidata=Q10859 (verified via the Wikidata API: 'Spanish Civil War') matching MX's own untagged mx-spanish-civil-war-exile -- both lanes now teach this event with the same verified anchor but no registry key yet (flagged in the report). fr-great-terror left unaligned: MX's russian-revolution-tagged event narratively bundles 'Lenin's promise to Stalin's terror' into one record, but that key's own registry scope is 1917-1922 (Q8729, 'The Russian Revolution') and this FR event is a distinct 1937-38 episode -- tagging it would overload the key rather than match it; a dedicated 'great-terror' key is proposed in the report instead, evidenced by FR + US's own untagged us-collectivization-holodomor-terror-1928-1938 + arguably MX. This unit's draft was ALSO attempted a second, richer time by the Tier-1 drafter and abandoned after quote-fidelity failures across 5 rounds (data/drafts/fr/fr-ht-02-les-regimes-totalitaires.failed.json, left in place, not deleted) -- its lead event, the USSR's 1917 founding and Lenin-to-Stalin succession (section A of this same chapter's Cours 1, manuel p.60), is absent from BOTH the promoted draft and this verified file; see the audit report for detail, this is a real content gap, not something this auditor's non-dual-unit mandate covers adding. All 6 quotes verified verbatim against the unit text; no quote text altered.",
+ "extractor": {
+  "provider": "deepseek",
+  "model": "deepseek-v4-flash",
+  "attempts": [
+   {
+    "round": 0,
+    "usage": {
+     "prompt_tokens": 17685,
+     "completion_tokens": 3996,
+     "total_tokens": 21681,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 650
+     },
+     "prompt_cache_hit_tokens": 384,
+     "prompt_cache_miss_tokens": 17301
+    },
+    "secs": 30.3,
+    "problems": []
+   }
+  ]
+ },
+ "events": [
+  {
+   "id": "fr-great-terror",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "The Great Terror in the USSR (1937-1938)",
+    "local": "La Grande Terreur en URSS (1937-1938)"
+   },
+   "date": {
+    "start": 1937,
+    "end": 1938,
+    "precision": "year",
+    "display": "1937-1938"
+   },
+   "location": [
+    "USSR"
+   ],
+   "actors": [
+    "Joseph Stalin",
+    "NKVD",
+    "Alexandra Petrovna Nikolaieva"
+   ],
+   "summary_as_taught": "In July 1937, Stalin ordered the NKVD to arrest people based on quotas across regions, leading to a state massacre. At least 700,000 people were executed between August 1937 and November 1938, making it the largest state massacre in peacetime Europe. The chapter highlights the secrecy, bureaucratic dehumanization, and the fate of ordinary victims like the 74-year-old flower seller Alexandra Petrovna Nikolaieva, executed for spreading rumors.",
+   "quote": {
+    "text": "Jusqu'à ce qu'on ait terminé cette opération, sachez que celle-ci est absolument secrète, un secret d'État.",
+    "translation_en": "Until this operation is finished, know that it is absolutely secret, a state secret.",
+    "locator": "Point de passage — 1937-1938 : la Grande Terreur en URSS — Doc. 1 Maintenir le secret — https://www.lelivrescolaire.fr/page/12880577 — manuel p. 66"
+   },
+   "themes": [
+    "never-again",
+    "power-hunger"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter emphasizes the scale and systematic nature of the terror, using primary sources to show bureaucratic planning and the dehumanization of victims. It presents this as a cautionary tale of totalitarian extremism. Divergence-watch: Mexico's own book folds this same terror into one continuous arc running from Lenin's 1917 promise to Stalin's purges (tagged to the registry's russian-revolution key), softened by distance ('the book concedes... an epoch of terror'); this chapter instead isolates 1937-38 as its own dedicated case study with a named victim (the flower seller Nikolaieva) and calls it, in its own words, 'the greatest state massacre committed in peacetime in Europe' — no other lane's telling reaches for that specific superlative.",
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 2 — Les régimes totalitaires (pp. 66-67)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "soviet-great-terror"
+   }
+  },
+  {
+   "id": "fr-kristallnacht",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "Kristallnacht (9-10 November 1938)",
+    "local": "La nuit de Cristal (9-10 novembre 1938)"
+   },
+   "date": {
+    "start": 1938,
+    "month": 11,
+    "day": 9,
+    "precision": "day",
+    "display": "9-10 novembre 1938"
+   },
+   "location": [
+    "Germany",
+    "Austria",
+    "Sudetenland"
+   ],
+   "actors": [
+    "Adolf Hitler",
+    "NSDAP",
+    "German civilian population",
+    "German and Austrian Jews"
+   ],
+   "summary_as_taught": "On the nights of 9 and 10 November 1938, the Nazi regime orchestrated a wave of violence against Jews across Germany, Austria, and the annexed Sudetenland. Synagogues were burned, shops looted, and about 30,000 Jews were arrested and sent to concentration camps. The chapter presents this as a radicalization of Nazi antisemitic policy, marking a turning point where persecution escalated into systematic violence.",
+   "quote": {
+    "text": "On évalue ce soir à 35 000 le nombre des arrestations effectuées à travers l'Allemagne, dont 8 000 à Berlin.",
+    "translation_en": "This evening, the number of arrests throughout Germany is estimated at 35,000, including 8,000 in Berlin.",
+    "locator": "Point de passage — 9-10 novembre 1938 : la nuit de Cristal — Doc. 5 La nuit de Cristal vue de France — https://www.lelivrescolaire.fr/page/12880442 — manuel p. 68"
+   },
+   "themes": [
+    "never-again",
+    "uprooted"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter uses testimonies (Marie Kahle, Hertha Nathorff) to convey the human impact, and a French newspaper (Le Figaro) for the international reaction. It stresses the complicity of ordinary Germans — 'friends of the Jews' were themselves denounced — and notes that thousands of German Jews chose to flee the country after this night, the chapter's first large-scale teaching of exile under the regime.",
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 2 — Les régimes totalitaires (pp. 68-69)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-spanish-civil-war-interventions",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "Foreign Interventions in the Spanish Civil War (1936-1938)",
+    "local": "Les interventions étrangères dans la guerre civile espagnole (1936-1938)"
+   },
+   "date": {
+    "start": 1936,
+    "end": 1938,
+    "precision": "year",
+    "display": "1936-1938"
+   },
+   "location": [
+    "Spain"
+   ],
+   "actors": [
+    "Francisco Franco",
+    "Adolf Hitler",
+    "Benito Mussolini",
+    "International Brigades",
+    "Joseph Stalin"
+   ],
+   "summary_as_taught": "The Spanish Civil War began as a local conflict between nationalist rebels led by Franco and the republican government, but quickly became an international ideological battleground. Nazi Germany and Fascist Italy sent troops, aircraft, and weapons to support Franco, including the bombing of Guernica. The Soviet Union provided aid to the republicans, while Western democracies pursued a policy of non-intervention. The chapter presents this as a precursor to the broader European conflict.",
+   "quote": {
+    "text": "L'Espagne est méditerranéenne et la Méditerranée est notre mer, l'avenir de l'Italie.",
+    "translation_en": "Spain is Mediterranean and the Mediterranean is our sea, the future of Italy.",
+    "locator": "Point de passage — 1936-1938 : les interventions étrangères dans la guerre civile espagnole — Doc. 2 L'intervention des fascistes — https://www.lelivrescolaire.fr/page/12880597 — manuel p. 78"
+   },
+   "themes": [
+    "never-again"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter emphasizes the ideological dimension and the failure of democratic powers to intervene, allowing fascist forces to prevail. It highlights the human cost and the internationalization of the conflict.",
+   "alignment": {
+    "wikidata": "Q10859",
+    "global_key": "spanish-civil-war"
+   },
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 2 — Les régimes totalitaires (pp. 78-79)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-mussolini-march-on-rome",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "Mussolini's March on Rome and the Rise of Fascism (1922)",
+    "local": "La marche sur Rome et l'avènement du fascisme (1922)"
+   },
+   "date": {
+    "start": 1922,
+    "month": 10,
+    "day": 28,
+    "precision": "day",
+    "display": "28 octobre 1922"
+   },
+   "location": [
+    "Rome, Italy"
+   ],
+   "actors": [
+    "Benito Mussolini",
+    "Blackshirts"
+   ],
+   "summary_as_taught": "On 28 October 1922, Mussolini organizes a paramilitary march on Rome, pressuring the authorities into legally appointing him head of government. This event marks the beginning of fascist rule in Italy. The chapter explains how Mussolini exploited post-WWI territorial frustrations and economic crisis, used Blackshirt violence to crush socialist and communist opposition, and gradually dismantled democracy between 1925 and 1926 with the 'fascistissime' laws.",
+   "quote": {
+    "text": "Mussolini mise sur l'action directe pour s'emparer du pouvoir.",
+    "translation_en": "Mussolini relies on direct action to seize power.",
+    "locator": "Cours — Aux origines des régimes totalitaires — B L'Italie fasciste — https://www.lelivrescolaire.fr/page/11981342 — manuel p. 60"
+   },
+   "themes": [
+    "power-hunger"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter stresses the legal facade and the use of violence, presenting the march as a symbolic event that allowed Mussolini to be legally appointed. It contrasts the initial pluralism with later dictatorship.",
+   "alignment": {
+    "also": [
+     "wwii"
+    ]
+   },
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 2 — Les régimes totalitaires (pp. 60-61)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-hitler-chancellor",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "Hitler Appointed Chancellor and the Establishment of Nazi Dictatorship (1933)",
+    "local": "Hitler nommé chancelier et la mise en place de la dictature nazie (1933)"
+   },
+   "date": {
+    "start": 1933,
+    "month": 1,
+    "day": 30,
+    "precision": "day",
+    "display": "30 janvier 1933"
+   },
+   "location": [
+    "Berlin, Germany"
+   ],
+   "actors": [
+    "Adolf Hitler",
+    "Paul von Hindenburg",
+    "NSDAP"
+   ],
+   "summary_as_taught": "On 30 January 1933, Hitler was legally appointed Chancellor by President Hindenburg. The chapter details how the Nazis then swiftly dismantled democracy: the Reichstag fire on 27 February was used to ban the Communist Party, and on 24 March the Enabling Act gave Hitler dictatorial powers. By July 1933, the NSDAP was the only legal party. The presentation emphasizes the legal path to power and the speed of the transformation.",
+   "quote": {
+    "text": "Le 24 mars, les pleins pouvoirs sont confiés à Hitler et, dès juillet 1933, le NSDAP devient le seul parti officiel.",
+    "translation_en": "On 24 March, full powers are entrusted to Hitler and, from July 1933, the NSDAP becomes the only official party.",
+    "locator": "Cours — Aux origines des régimes totalitaires — C L'Allemagne nazie — https://www.lelivrescolaire.fr/page/11981342 — manuel p. 60"
+   },
+   "themes": [
+    "power-hunger"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter highlights the irony of the Nazis using democratic means to destroy democracy. It presents this as a cautionary tale about the fragility of democratic institutions.",
+   "alignment": {
+    "also": [
+     "wwii"
+    ]
+   },
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 2 — Les régimes totalitaires (pp. 62-63)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-molotov-ribbentrop-pact",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "The Molotov-Ribbentrop Pact and the Invasion of Poland (1939)",
+    "local": "Le pacte germano-soviétique et l'invasion de la Pologne (1939)"
+   },
+   "date": {
+    "start": 1939,
+    "month": 8,
+    "day": 23,
+    "precision": "day",
+    "display": "23 août 1939 (pacte) ; 1er septembre 1939 (invasion)"
+   },
+   "location": [
+    "Moscow, USSR",
+    "Poland",
+    "Europe"
+   ],
+   "actors": [
+    "Joachim von Ribbentrop",
+    "Vyacheslav Molotov",
+    "Adolf Hitler",
+    "Joseph Stalin"
+   ],
+   "summary_as_taught": "On 23 August 1939, Nazi Germany and the Soviet Union signed a non-aggression pact, the Molotov-Ribbentrop Pact, with secret clauses dividing Poland between them. This freed Hitler to invade Poland on 1 September 1939 without fear of Soviet intervention, and France and the United Kingdom declared war on Germany two days later. The chapter presents the pact as the cynical culmination of the totalitarian regimes' disruption of the European order.",
+   "quote": {
+    "text": "Le 23 août 1939, les deux puissances signent un pacte de non-agression censé durer dix ans et, dans des clauses secrètes, se partagent la Pologne.",
+    "translation_en": "On 23 August 1939, the two powers sign a non-aggression pact supposed to last ten years and, in secret clauses, divide Poland.",
+    "locator": "Cours — Le bouleversement de l'équilibre européen — Le pacte Ribbentrop-Molotov — https://www.lelivrescolaire.fr/page/12893335 — manuel p. 76"
+   },
+   "themes": [
+    "never-again",
+    "power-hunger"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter underscores the duplicity of the pact and its direct role in starting the war. It shows how the totalitarian regimes' ambitions ultimately crushed the peace.",
+   "alignment": {
+    "global_key": "wwii"
+   },
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 2 — Les régimes totalitaires (pp. 76-77)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  }
+ ]
+}

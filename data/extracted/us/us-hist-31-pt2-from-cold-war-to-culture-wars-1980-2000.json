@@ -84,8 +84,11 @@
    "emphasis": 5,
    "framing_notes": "The textbook treats the end of the Cold War as a peaceful victory for American-led democracy, emphasizing Bush's measured response and the role of grassroots movements. It downplays any direct US role in causing the collapse, focusing instead on internal Soviet reforms.",
    "alignment": {
-    "global_key": "cold-war",
-    "wikidata": "Q8683"
+    "global_key": "berlin-wall",
+    "wikidata": "Q8683",
+    "also": [
+     "cold-war"
+    ]
    },
    "source": {
     "title": "U.S. History (OpenStax) (pp. 864-882)",
@@ -140,7 +143,10 @@
     "url": "https://openstax.org/details/books/us-history",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "alignment": {
+    "global_key": "gulf-war-1991"
+   }
   },
   {
    "id": "us-oklahoma-city-bombing",

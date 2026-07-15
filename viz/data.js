@@ -60,6 +60,12 @@ window.WORLD = {
    "name": "United States",
    "name_local": "",
    "color": "#3d5a80"
+  },
+  {
+   "code": "FR",
+   "name": "France",
+   "name_local": "France",
+   "color": "#318ce7"
   }
  ],
  "events": [
@@ -3584,6 +3590,9 @@ window.WORLD = {
     "kind": "official-textbook"
    },
    "status": "verified",
+   "alignment": {
+    "global_key": "great-leap-forward"
+   },
    "about": [
     "CN"
    ]
@@ -4560,9 +4569,7 @@ window.WORLD = {
     "locator": "p. 36"
    },
    "themes": [
-    "exploration"
-   ],
-   "themes_proposed": [
+    "exploration",
     "colonial-extraction"
    ],
    "emphasis": 5,
@@ -4758,8 +4765,7 @@ window.WORLD = {
     "translation_en": "According to statistics, from 1586 to 1630, nearly 15 million taels of silver were imported from Nagasaki, Japan, into Macau; from 1557 to 1644, about 100 million taels of silver flowed into Macau, most of which flowed into mainland China.",
     "locator": "p. 41"
    },
-   "themes": [],
-   "themes_proposed": [
+   "themes": [
     "colonial-extraction"
    ],
    "emphasis": 4,
@@ -4806,8 +4812,7 @@ window.WORLD = {
     "translation_en": "The Spanish colonizers massacred countless Indigenous people on the islands where they landed, causing great catastrophe. They seized Indigenous people's wives and children, enslaving and abusing them. Entire islands were utterly destroyed, left desolate.",
     "locator": "p. 42"
    },
-   "themes": [],
-   "themes_proposed": [
+   "themes": [
     "colonial-extraction"
    ],
    "emphasis": 4,
@@ -4820,7 +4825,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec47ff37-71bf-4a88-b4da-f934d0cc40ea&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "alignment": {
+    "global_key": "treaty-of-tordesillas"
+   }
   },
   {
    "id": "cn-maize-sweet-potato-ming-qing-china",
@@ -5066,7 +5074,10 @@ window.WORLD = {
     "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec47ff37-71bf-4a88-b4da-f934d0cc40ea&catalogType=tchMaterial&subCatalog=tchMaterial",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "alignment": {
+    "global_key": "english-revolution-1688"
+   }
   },
   {
    "id": "cn-american-revolution",
@@ -5258,7 +5269,9 @@ window.WORLD = {
    "status": "verified",
    "alignment": {
     "also": [
-     "meiji-restoration"
+     "meiji-restoration",
+     "italian-unification",
+     "german-unification-1871"
     ]
    },
    "about": [
@@ -6482,7 +6495,10 @@ window.WORLD = {
    "emphasis": 4,
    "framing_notes": "The two crises are presented as bookends of one story — Germany's Cold War division — with the underlying analysis (clashing national interests and ideologies turning allies into adversaries) given once, before either crisis is narrated. Both sides are shown avoiding direct combat at the Wall, a restraint the chapter notes without editorializing on it. This event merges what the coverage-diff flagged as a haiku-only 1961 Wall entry into deepseek's original 1948 Blockade event, since the textbook itself treats them as one continuous Berlin story (First and Second Berlin Crises), rather than adding a thirteenth event past the validator's 8-event ceiling.",
    "alignment": {
-    "global_key": "cold-war"
+    "global_key": "berlin-wall",
+    "also": [
+     "cold-war"
+    ]
    },
    "source": {
     "title": "普通高中教科书 历史 必修 中外历史纲要（下） — Outline of Chinese and World History, Vol. II (World History) (pp. 114-138)",
@@ -6526,7 +6542,10 @@ window.WORLD = {
    "emphasis": 5,
    "framing_notes": "Presented as the moment of highest nuclear risk in the Cold War, but resolved through restraint and secret diplomacy rather than victory or defeat — the textbook quotes Khrushchev's own memoirs to make the point that Kennedy and he 'found common ground' despite irreconcilable class antagonism.",
    "alignment": {
-    "global_key": "cold-war"
+    "global_key": "cuban-missile-crisis",
+    "also": [
+     "cold-war"
+    ]
    },
    "source": {
     "title": "普通高中教科书 历史 必修 中外历史纲要（下） — Outline of Chinese and World History, Vol. II (World History) (pp. 114-138)",
@@ -6660,8 +6679,7 @@ window.WORLD = {
     "translation_en": "The Soviet Union disintegrated, the bipolar structure collapsed, and the Cold War that had lasted nearly half a century came to an end.",
     "locator": "p. 113"
    },
-   "themes": [],
-   "themes_proposed": [
+   "themes": [
     "reform-unravels"
    ],
    "emphasis": 5,
@@ -14509,8 +14527,7 @@ window.WORLD = {
     "translation_en": "The Western historian (Eders Bell) says that the Roman history of Egypt is a sad story of short-sighted exploitation, that inevitably ends in economic and social collapse.",
     "locator": "p. 124"
    },
-   "themes": [],
-   "themes_proposed": [
+   "themes": [
     "colonial-extraction"
    ],
    "emphasis": 5,
@@ -20828,7 +20845,13 @@ window.WORLD = {
     "url": "https://elearn.moe.gov.et/storage/Text%20book%20new/History/20_History_Grade_10_Students_TextBook_final_version_JULY_2022.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "alignment": {
+    "also": [
+     "italian-unification",
+     "german-unification-1871"
+    ]
+   }
   },
   {
    "id": "et-american-civil-war",
@@ -22085,7 +22108,10 @@ window.WORLD = {
     "url": "https://elearn.moe.gov.et/storage/Text%20book%20new/History/20_History_Grade_10_Students_TextBook_final_version_JULY_2022.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "alignment": {
+    "global_key": "great-depression"
+   }
   },
   {
    "id": "et-rise-of-fascism-and-nazism",
@@ -24697,7 +24723,10 @@ window.WORLD = {
     "url": "https://elearn.moe.gov.et/storage/2023%20Text%20books/Grade%2012/G12-History-STB-2023-web.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "alignment": {
+    "global_key": "italian-unification"
+   }
   },
   {
    "id": "et-german-unification",
@@ -24742,7 +24771,10 @@ window.WORLD = {
     "url": "https://elearn.moe.gov.et/storage/2023%20Text%20books/Grade%2012/G12-History-STB-2023-web.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "alignment": {
+    "global_key": "german-unification-1871"
+   }
   },
   {
    "id": "et-us-civil-war",
@@ -27723,6 +27755,9746 @@ window.WORLD = {
    ]
   },
   {
+   "id": "fr-etats-generaux-bastille-1789",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "1789: the Estates-General become a National Assembly, and the Bastille falls",
+    "local": "1789 : des états généraux à l'Assemblée nationale, la prise de la Bastille"
+   },
+   "date": {
+    "start": 1789,
+    "precision": "month",
+    "display": "January–14 July 1789"
+   },
+   "location": [
+    "Versailles",
+    "Paris"
+   ],
+   "actors": [
+    "Louis XVI",
+    "the deputies of the Third Estate",
+    "the Parisian crowd"
+   ],
+   "summary_as_taught": "Facing a public debt crisis and a fragilizing 'society of orders', Louis XVI convenes the Estates-General in January 1789; the deputies of the three orders meet at Versailles from May, each carrying their constituents' grievances, but the Third Estate — 96% of the population — is repeatedly outvoted. On 17 June its deputies proclaim themselves a National Assembly, joined by some clergy and nobles; on 20 June they swear the Tennis Court Oath not to disperse until France has a Constitution. When Louis XVI answers with troops, Paris rises: on 14 July the crowd takes the Bastille. The chapter is careful to note the Bastille does not itself begin the revolutionary process — it is a symbol of royal arbitrariness whose date became famous regardless.",
+   "quote": {
+    "text": "Que soit formée aux états [généraux] une Constitution de nature à mettre en sûreté sous la protection du roi et des lois les personnes et biens des habitants des campagnes.",
+    "translation_en": "That a Constitution be formed at the Estates-General of a kind to place under the protection of the king and the laws the persons and property of country dwellers.",
+    "locator": "Cours — Nation et politique au début de la Révolution (1789-1791) — Doc. 1 Un cahier de doléances — https://www.lelivrescolaire.fr/page/6544733, manuel p. 28"
+   },
+   "themes": [
+    "popular-sovereignty"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter's opening image (Lallemand's Prise de la Bastille) and quiz both anchor the chapter's cover story here, but the running text itself relativizes the day: 'même si elle ne marque pas le début du processus révolutionnaire, la date devient immédiatement célèbre' — the textbook correcting the popular myth even as it reproduces the image on its own opening page. The cahier de doléances excerpted (Doc. 1, from Arbigny) foregrounds tax equality and the demand for a written Constitution as the grievance driving events, ahead of violence.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 1 — La Révolution française et l'Empire : une nouvelle conception de la nation (pp. 24-42)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "Première",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "french-revolution",
+    "wikidata": "Q6534"
+   }
+  },
+  {
+   "id": "fr-declaration-droits-homme-1789",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "August 1789: the night of 4 August and the Declaration of the Rights of Man and Citizen",
+    "local": "Août 1789 : la nuit du 4 août et la Déclaration des droits de l'homme et du citoyen"
+   },
+   "date": {
+    "start": 1789,
+    "precision": "month",
+    "display": "4–26 August 1789"
+   },
+   "location": [
+    "Versailles"
+   ],
+   "actors": [
+    "the deputies of the National Assembly"
+   ],
+   "summary_as_taught": "In the weeks after the Bastille, the National Assembly dismantles the legal architecture of the old order and lays down the new one. On the night of 4 August 1789 the deputies abolish the privileges of clergy, nobility and towns; on 26 August they vote the Declaration of the Rights of Man and Citizen, enshrining individual liberty and the equality of citizens before the law. From this the Assembly builds a parliamentary monarchy — sovereignty now exercised in the people's name rather than by divine right, legislative power to the Assembly, executive power left to the king — plus new departments, unified weights and measures, a common civil-registry system, and freedom of worship. The chapter immediately qualifies the achievement: suffrage is restricted to propertied men despite women's involvement in the Revolution, and its own next section is titled 'the unfindable national unity' — the poorest French are excluded from an Assembly dominated by the bourgeoisie, and the Feuillant/Jacobin split is already opening by 1791.",
+   "quote": {
+    "text": "La nuit du 4 août, les députés abolissent les privilèges. Le 26 août, ils votent la Déclaration des droits de l'homme et du citoyen, qui consacre les principes de liberté individuelle et d'égalité des citoyens devant la loi.",
+    "translation_en": "On the night of 4 August, the deputies abolish the privileges. On 26 August, they vote the Declaration of the Rights of Man and Citizen, enshrining the principles of individual liberty and the equality of citizens before the law.",
+    "locator": "Cours — Nation et politique au début de la Révolution (1789-1791) — https://www.lelivrescolaire.fr/page/6544733, manuel p. 28"
+   },
+   "themes": [
+    "popular-sovereignty",
+    "rule-of-law"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter's own subtitle moves 'De l'absolutisme à la souveraineté nationale' here — this is where it locates the actual regime change, distinct from the Bastille's symbolism. The textbook is candid about the new nation's limits in the same breath it proclaims rights: censitaire male suffrage 'malgré l'implication des femmes dans la Révolution', and a following subsection explicitly titled 'L'introuvable unité nationale' that catalogues class exclusion and the Feuillant/Jacobin split.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 1 — La Révolution française et l'Empire : une nouvelle conception de la nation (pp. 24-42)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "Première",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-madame-roland-women",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "Madame Roland: a woman of the Revolution",
+    "local": "Madame Roland : une femme en révolution"
+   },
+   "date": {
+    "start": 1789,
+    "end": 1793,
+    "precision": "year",
+    "display": "1789–1793"
+   },
+   "location": [
+    "Paris",
+    "Versailles"
+   ],
+   "actors": [
+    "Madame Roland (Manon Roland, 1754–1793)",
+    "Jacques-Pierre Brissot",
+    "Olympe de Gouges",
+    "Théroigne de Méricourt",
+    "working-class Parisian women"
+   ],
+   "summary_as_taught": "The textbook devotes an entire Point de passage to bourgeois women who engaged the Revolution through salons, journalism and public demonstrations — Madame Roland co-writing her minister-husband's speeches and running a Gironde salon, Olympe de Gouges defending herself at her 1793 trial, working-class women marching on Versailles in October 1789 with pikes in hand. Yet the National Assembly institutes a censitaire suffrage reserved to men despite women's involvement. The chapter explicitly notes that women are 'often hidden in texts' but 'well present in images' — a striking admission of erasure by the very textbook writing them back in. Madame Roland is guillotined on 8 November 1793 after the fall of the Girondins.",
+   "quote": {
+    "text": "placée hors du cercle et près d'une table, je travaillais des mains, ou faisais des lettres, tandis que l'on délibérait ; mais eussé‑je expédié dix missives, ce qui m'arrivait quelquefois, je ne perdais pas un mot de ce qui se débitait, et il m'arrivait de me mordre les lèvres pour ne pas dire le mien.",
+    "translation_en": "placed outside the circle and near a table, I worked with my hands, or wrote letters, while the deliberation went on; but even though I dispatched ten notes, as sometimes happened, I did not miss a word of what was said, and I would bite my lips to keep from saying my own.",
+    "locator": "Point de passage 1 — Madame Roland : une femme en révolution — https://www.lelivrescolaire.fr/page/6544755, manuel p. 30"
+   },
+   "themes": [
+    "women-rising"
+   ],
+   "emphasis": 4,
+   "framing_notes": "A Point de passage devoted to a single woman is unusual for a French lycée history chapter. The framing is twofold: tribute to bourgeois women's political agency, and a quiet acknowledgement of their official erasure — a sub-text that asks students to notice what the Republic excluded. The October Days and Olympe de Gouges extend the story across class lines, but the chapter's protagonist remains a bourgeois woman.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 1 — La Révolution française et l'Empire : une nouvelle conception de la nation (pp. 24-42)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "Première",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-louis-xvi-execution",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "December 1792 – January 1793: the trial and execution of Louis XVI",
+    "local": "Le procès de Louis XVI (décembre 1792 – janvier 1793)"
+   },
+   "date": {
+    "start": 1792,
+    "end": 1793,
+    "precision": "month",
+    "display": "December 1792 – January 1793"
+   },
+   "location": [
+    "Paris — the Temple prison, the Convention, the Place de la Révolution"
+   ],
+   "actors": [
+    "Louis XVI (Louis Capet)",
+    "Saint-Just",
+    "Maximilien Robespierre",
+    "Charles-Henri Sanson"
+   ],
+   "summary_as_taught": "The chapter gives a dedicated Point de passage to the king's trial. Discredited since his flight to Varennes in June 1791 and the storming of the Tuileries on 10 August 1792, Louis XVI — now 'citizen Louis Capet' — is tried by the Convention itself on thirty-three charges, defended by three lawyers. On 16 November 1792 Saint-Just argues that the very fact of being a king is the crime. Louis is convicted and guillotined on 21 January 1793; the executioner Sanson reports that the king mounted the scaffold 'with a coolness and firmness that astonished us all'. The chapter frames the trial as a 'rupture' in the Revolution and a trigger for continental war.",
+   "quote": {
+    "text": "Le procès doit être fait à un roi, non point pour les crimes de son administration, mais pour celui d'avoir été roi, car rien au monde ne peut légitimer cette usurpation […].",
+    "translation_en": "The trial must be made of a king, not for the crimes of his administration, but for that of having been a king, since nothing in the world can legitimize this usurpation [...].",
+    "locator": "Point de passage 2 — Le procès de Louis XVI (décembre 1792 - janvier 1793) — Doc. 2 La royauté est un crime (Saint-Just) — https://www.lelivrescolaire.fr/page/6544779, manuel p. 36"
+   },
+   "themes": [
+    "popular-sovereignty",
+    "rule-of-law"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter's emotional peak. Saint-Just's doctrine — that kingship itself is the crime — is given at length; the king's dignified death is also given at length through Sanson's letter. Two opposed framings are held together: regicide as rupture, and Louis's composure as quasi-martyrdom. Britain declares war a month later, opening the conflict that becomes the Revolution's external crisis.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 1 — La Révolution française et l'Empire : une nouvelle conception de la nation (pp. 24-42)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "Première",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-proclamation-republique-terreur",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "September 1792 – 1795: the Republic proclaimed, the Terror, and Thermidor",
+    "local": "Septembre 1792 – 1795 : la proclamation de la République, la Terreur et Thermidor"
+   },
+   "date": {
+    "start": 1792,
+    "end": 1795,
+    "precision": "year",
+    "display": "September 1792–1795"
+   },
+   "location": [
+    "Paris",
+    "Valmy",
+    "Vendée"
+   ],
+   "actors": [
+    "the Convention",
+    "the Montagnards (Robespierre, Danton, Marat)",
+    "the Girondins (Brissot, Roland)",
+    "the sans-culottes"
+   ],
+   "summary_as_taught": "With war declared against Austria and Prussia in April 1792 and the monarchy suspended after the Tuileries fell that August, the French victory at Valmy on 20 September steadies the Revolution — the Republic is proclaimed the very next day. The new Convention splits between Girondins and Montagnards while hundreds of suspected counter-revolutionaries are massacred in Paris that September. After Louis XVI's execution and Britain's declaration of war, the Montagnards install what would later be called the Terror: an emergency government leaning on the sans-culottes that represses suspected enemies of the Revolution in Paris and crushes the royalist rising in the Vendée. A coup against Robespierre on 9-10 Thermidor Year II (27 July 1794) ends the Terror; the bourgeois Thermidorian reaction that follows installs the Directoire (1795-1799), a censitaire five-director regime fighting both royalist and Jacobin movements until Bonaparte's own coup ends it.",
+   "quote": {
+    "text": "La victoire française à Valmy (20 septembre 1792) renforce la Révolution : la République est proclamée le lendemain.",
+    "translation_en": "The French victory at Valmy (20 September 1792) strengthens the Revolution: the Republic is proclaimed the following day.",
+    "locator": "Cours — La décennie révolutionnaire (1789-1799) — https://www.lelivrescolaire.fr/page/6544778, manuel p. 34"
+   },
+   "themes": [
+    "inner-war"
+   ],
+   "emphasis": 5,
+   "framing_notes": "This is the largest single gap in event coverage for this chapter: neither the original draft nor an independently-drafted second fleet pass selected any event from this whole section, even though it covers the actual proclamation of the First Republic — arguably the chapter's single most consequential date — plus the Terror as a system of government, the Vendée civil war, Thermidor, and the Directoire. The chapter's own treatment is compressed and matter-of-fact next to its treatment of the Bastille or the Declaration of Rights: 'La Terreur' gets one paragraph, presented as flowing directly from external war and internal division rather than dwelt on for its own sake. Robespierre is introduced via a 'Repères' sidebar as 'l'Incorruptible', whose 'intransigeance' 'soulève de fortes résistances' — the chapter lets the guillotine's logic complete its own circle (his 1794 execution) without extended comment.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 1 — La Révolution française et l'Empire : une nouvelle conception de la nation (pp. 24-42)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "Première",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-code-civil-empire",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "1804: the Code Civil and the proclamation of the Empire",
+    "local": "1804 – Le Code civil et l'Empire"
+   },
+   "date": {
+    "start": 1799,
+    "end": 1804,
+    "precision": "year",
+    "display": "1799–1804"
+   },
+   "location": [
+    "Paris",
+    "France",
+    "continental Europe"
+   ],
+   "actors": [
+    "Napoleon Bonaparte (Napoleon I)",
+    "Jean-Étienne-Marie Portalis",
+    "Bigot de Préameneu"
+   ],
+   "summary_as_taught": "On 18 Brumaire (9 November 1799) Bonaparte ends the Directoire; he becomes First Consul, then consul for life in 1802, and Emperor of the French in 1804 after a plebiscite. The same year he promulgates the Civil Code, replacing the patchwork of regional customary laws with a single written code that guarantees property, freedom of conscience, equality of inheritance and the legal uniformity of the territory — 'L'uniformité est un genre de perfection', Portalis writes. The Code anchors the Revolutionary settlement: property and conscience are protected, while political liberties are curtailed. Diffused across annexed and sister republics, it is, in Bigot de Préameneu's 1807 phrase, becoming the 'common law of Europe'.",
+   "quote": {
+    "text": "Le Code civil était la loi particulière des Français : elle est devenue la loi commune des peuples d'une partie de l'Europe.",
+    "translation_en": "The Civil Code was the particular law of the French: it has become the common law of the peoples of a part of Europe.",
+    "locator": "Point de passage 3 — 1804 - Le Code civil — Doc. 4 Évolutions et diffusions du Code civil (Bigot de Préameneu) — https://www.lelivrescolaire.fr/page/6544781, manuel p. 40"
+   },
+   "themes": [
+    "unification",
+    "rule-of-law",
+    "state-building",
+    "taught-the-world"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter frames the Code Civil as the keystone of the Revolution's national unification — a 'great French law' handed to Europe. The Constitution of Year XII is reproduced, including the Emperor's oath to respect equality of rights and the freedom of cults. The Concordat with Rome, the founding of the Banque de France and the creation of the prefectures are taught alongside the Code as the institutional architecture of the new order. France-as-teacher-of-law to Europe is explicit in Bigot de Préameneu's discourse.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 1 — La Révolution française et l'Empire : une nouvelle conception de la nation (pp. 24-42)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "Première",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "wikidata": "Q6534",
+    "also": [
+     "french-revolution"
+    ]
+   }
+  },
+  {
+   "id": "fr-1812-1815-end-empire",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "1812–1815: the Russian campaign and the fall of the Empire",
+    "local": "1812-1815 : la campagne de Russie et la chute de l'Empire"
+   },
+   "date": {
+    "start": 1812,
+    "end": 1815,
+    "precision": "year",
+    "display": "1812–1815"
+   },
+   "location": [
+    "Russia",
+    "Leipzig",
+    "Paris",
+    "Elba",
+    "Waterloo",
+    "Saint Helena"
+   ],
+   "actors": [
+    "Napoleon Bonaparte",
+    "Germaine de Staël",
+    "the Sixth Coalition"
+   ],
+   "summary_as_taught": "From Trafalgar in 1805 to the Tilsit peace of 1807, France has dominated the continent — but at the cost of guerrilla resistance in Spain, a continental blockade, and a nationalism that the chapter notes 'strengthens national feeling' in the occupied territories. In 1812 Napoleon leads more than 600,000 men into Russia, takes Moscow and retreats in winter through devastating losses. A new European coalition enters Paris in 1814; Napoleon is exiled to Elba, escapes for the Hundred Days, and is finally defeated at Waterloo on 18 June 1815. The chapter closes by quoting Madame de Staël: the armies beyond the Rhine no longer defended the nation, only 'the ambition of a single man' — and their defeats could themselves be 'a happiness for France'.",
+   "quote": {
+    "text": "Elles ne défendaient plus les intérêts de la nation, elles ne servaient que l'ambition d'un seul homme. Il n'y avait rien en cela qui pût réveiller l'amour de la patrie ; et loin de souhaiter alors le triomphe de ses troupes, étrangères en grande partie, on pouvait considérer leurs défaites comme un bonheur même pour la France.",
+    "translation_en": "They no longer defended the interests of the nation, they served only the ambition of a single man. There was nothing in this to reawaken love of country; and far from wishing the triumph of his troops, largely foreign, one could consider their defeats as a happiness even for France.",
+    "locator": "Cours — L'Empire et l'Europe : une nation conquérante (1799-1815) — Doc. 2 Critiquer Napoléon (Germaine de Staël) — https://www.lelivrescolaire.fr/page/6544789, manuel p. 42"
+   },
+   "themes": [
+    "defeat-reckoning",
+    "power-hunger"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter's framing of defeat is unusual: it lets an internal critic (Madame de Staël) voice the case that the Empire had ceased to embody the nation — a caution against personal power that closes the period. Napoleon's exile to Saint Helena (death 1821) is noted in the Repères; the chapter ends on 1815. A 'Décentrement' sidebar connects the period to the Ottoman janissary revolt and Mahmud II's 1826 destruction of the corps — a small opening to world history. Divergence-watch: compare to Ethiopia's and Turkey's own tellings of the French Revolution/Napoleon era under the same global_key — this chapter's ending note on the janissaries is itself a small bridge toward Turkey's telling of the same reforms from the other side.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 1 — La Révolution française et l'Empire : une nouvelle conception de la nation (pp. 24-42)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "Première",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-congres-vienne",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "The Congress of Vienna and the Metternich System",
+    "local": "Le congrès de Vienne et le système Metternich"
+   },
+   "date": {
+    "start": 1814,
+    "end": 1815,
+    "precision": "year",
+    "display": "1814–1815"
+   },
+   "location": [
+    "Vienna",
+    "Europe"
+   ],
+   "actors": [
+    "Klemens von Metternich",
+    "Charles Maurice de Talleyrand",
+    "Great Powers (Austria, Prussia, Russia, United Kingdom)"
+   ],
+   "summary_as_taught": "After Napoleon's fall, European powers met at the Congress of Vienna to restore monarchies and establish a balance of power through multilateral diplomacy, the 'Concert of Europe'. Metternich championed conservation of existing institutions against revolutionary ideas, but national and liberal aspirations were ignored, leading to later tensions.",
+   "quote": {
+    "text": "L'idée de souveraineté comprend celle du droit suprême et de la puissance suprême. Le droit sans la puissance est une chimère 1 , et la puissance sans le droit est un abus.",
+    "translation_en": "The idea of sovereignty includes that of supreme right and supreme power. Right without power is a chimera, and power without right is an abuse.",
+    "locator": "Point de passage 1 — Le système Metternich : maintenir l'équilibre européen — Doc. 5 La souveraineté des peuples selon Metternich — https://www.lelivrescolaire.fr/page/6576403, manuel p. 62"
+   },
+   "themes": [
+    "one-earth"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter presents the Congress as a dual achievement: it created a long peace through multilateralism, but at the cost of suppressing national self-determination. Metternich's conservative ideology is quoted directly, showing his view that popular sovereignty is impossible. Divergence-watch: this is the settlement that follows directly on Napoleon's fall (see fr-1812-1815-end-empire, Ch.1) — France appears here only as a defeated party represented by Talleyrand's diplomacy, a striking change of vantage from the chapter that precedes it.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 2 — L'Europe entre restauration et révolution (1814-1848) (pp. 56-70)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "Première",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "wikidata": "Q6534",
+    "also": [
+     "french-revolution"
+    ]
+   }
+  },
+  {
+   "id": "fr-chios-massacre",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "The Chios Massacre and Greek War of Independence",
+    "local": "Les massacres de Chios : la lutte pour l'indépendance de la Grèce"
+   },
+   "date": {
+    "start": 1821,
+    "end": 1832,
+    "precision": "decade",
+    "display": "1821–1832 (Independence 1827)"
+   },
+   "location": [
+    "Chios (Greek island)",
+    "Greece",
+    "Ottoman Empire"
+   ],
+   "actors": [
+    "Greek revolutionaries",
+    "Ottoman forces",
+    "Philhellenes (Lord Byron, Eugène Delacroix, Victor Hugo)",
+    "Benjamin Constant"
+   ],
+   "summary_as_taught": "The Greek revolt against Ottoman rule in 1821 led to a brutal repression, notably the 1822 massacre on Chios where tens of thousands were killed. This atrocity galvanized European public opinion through Romantic art and literature, turning the Greek cause into a European crusade. After intervention by Great Powers, Greece achieved independence in 1827.",
+   "quote": {
+    "text": "Les Turcs ont passé là. Tout est ruine et deuil.",
+    "translation_en": "The Turks passed there. All is ruin and mourning.",
+    "locator": "Point de passage 2 — Les massacres de Chios : la lutte pour l'indépendance de la Grèce — Doc. 1 La désolation de Chios (Victor Hugo) — https://www.lelivrescolaire.fr/page/6576423, manuel p. 64"
+   },
+   "themes": [
+    "liberation",
+    "word-power"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter makes the emotional peak the Chios massacre, using Hugo's poem and Delacroix's painting to emphasize suffering and Western solidarity. Greek voices are present (Kolokotronis), but the narrative centers on how European intellectuals made the cause their own. The 'massacre' is described as a turning point in international opinion. Divergence-watch: Greece teaches this same war as its own birth through martyrs (Chios, Messolonghi); Turkey teaches the same years as the 'Yunan isyanı', a rebellion that dismembered an order. France's telling adds a third vantage — the outside sympathizer's, not the combatant's.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 2 — L'Europe entre restauration et révolution (1814-1848) (pp. 56-70)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "Première",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "greek-1821",
+    "wikidata": "Q182062"
+   },
+   "about": [
+    "GR",
+    "TR"
+   ]
+  },
+  {
+   "id": "fr-trois-glorieuses",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "The July Revolution: The Three Glorious Days",
+    "local": "Les Trois Glorieuses (juillet 1830)"
+   },
+   "date": {
+    "start": 1830,
+    "precision": "day",
+    "display": "27-29 juillet 1830"
+   },
+   "location": [
+    "Paris",
+    "France"
+   ],
+   "actors": [
+    "Charles X",
+    "Louis-Philippe I",
+    "Parisian people",
+    "Deputies (Eusèbe Salverte)",
+    "Lady Aylmer"
+   ],
+   "summary_as_taught": "King Charles X's reactionary ordinances of July 25, 1830, provoked three days of uprising in Paris (27-29 July). The people erected barricades and fought royal troops, forcing Charles to abdicate. The revolution was quickly co-opted by liberal deputies who placed Louis-Philippe on the throne as a constitutional monarch, disappointing republicans.",
+   "quote": {
+    "text": "Le jeudi, à midi, le drapeau tricolore fut hissé sur les Tuileries. Le palais, que la garde suisse avait bravement défendu, fut occupé sans qu'il s'y commît aucun dégât.",
+    "translation_en": "On Thursday, at noon, the tricolor flag was hoisted over the Tuileries. The palace, which the Swiss Guard had bravely defended, was occupied without any damage being done.",
+    "locator": "Point de passage 3 — Juillet 1830 - Les Trois Glorieuses — Doc. 2 Le témoignage d'une Britannique (Lady Aylmer) — https://www.lelivrescolaire.fr/page/6576445, manuel p. 68"
+   },
+   "themes": [
+    "popular-sovereignty",
+    "liberation"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter highlights the popular nature of the revolution but notes it was 'recovered' by the bourgeoisie, leading to a monarchy that maintained property-based suffrage. The contrast between popular sacrifice and political outcome is stressed.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 2 — L'Europe entre restauration et révolution (1814-1848) (pp. 56-70)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "Première",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-1848-revolution",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "The February Revolution of 1848 and the Second Republic",
+    "local": "La révolution de février 1848 et la IIe République"
+   },
+   "date": {
+    "start": 1848,
+    "precision": "month",
+    "display": "février 1848"
+   },
+   "location": [
+    "Paris",
+    "France"
+   ],
+   "actors": [
+    "Louis-Philippe I",
+    "Alphonse de Lamartine",
+    "Parisian workers and students",
+    "Feminist activists (Marie d'Agoult, Société pour l'émancipation des femmes)"
+   ],
+   "summary_as_taught": "Economic crisis and exclusion from political life due to census suffrage fueled a revolutionary movement in Paris. After the king's repression (fusillade du boulevard des Capucines) and his abdication, republicans proclaimed the Second Republic, introducing universal male suffrage. The revolution also saw feminist demands for rights and equality.",
+   "quote": {
+    "text": "Qu'entendons-nous par la réalisation de nos droits ? D'abord l'indépendance de nos personnes, assurée par le plus large système d'instruction primaire égale obligatoire et gratuite pour les deux sexes.",
+    "translation_en": "What do we mean by the realization of our rights? First, the independence of our persons, assured by the broadest system of primary education equal, compulsory and free for both sexes.",
+    "locator": "Cours — 1848, une flambée révolutionnaire en Europe — Doc. 1 Les revendications féministes en France (Société pour l'émancipation des femmes, mars 1848) — https://www.lelivrescolaire.fr/page/6576484, manuel p. 70"
+   },
+   "themes": [
+    "justice-cry",
+    "women-rising"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter emphasizes social and political grievances, including feminist voices often absent from traditional accounts. The rapid overthrow of the monarchy is contrasted with later disappointments (the June Days are not covered here — see the dedicated Ch.3 chapter, fr-june-days-1848). Tocqueville's 'wind of revolution' warning sets the tone.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 2 — L'Europe entre restauration et révolution (1814-1848) (pp. 56-70)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "Première",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-printemps-peuples",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "The Spring of Peoples (1848 Revolutions across Europe)",
+    "local": "Le Printemps des peuples (1848)"
+   },
+   "date": {
+    "start": 1848,
+    "precision": "year",
+    "display": "1848"
+   },
+   "location": [
+    "Europe (Austria, Prussia, Italy, Czech lands, Hungary, Poland, Romania)"
+   ],
+   "actors": [
+    "Revolutionary peoples and leaders",
+    "François-Joseph I (Austria)",
+    "Giuseppe Mazzini",
+    "Lajos Kossuth"
+   ],
+   "summary_as_taught": "The French February Revolution sparked a chain of uprisings across Europe demanding liberal constitutions, national unification, and independence. In the Austrian Empire, the revolutions forced Metternich's exile. However, conservative forces regrouped and by 1849 most insurrections were bloodily suppressed, except in France where the republic survived albeit briefly.",
+   "quote": null,
+   "themes": [
+    "liberation",
+    "unification"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The chapter presents the 1848 revolutions as a contagious wave ('contagion révolutionnaire') but emphasizes their failure: 'les révolutions aboutissent à quelques changements de régime, mais sont le plus souvent réprimées.' The geopolitical scope is broad, covering Central and Eastern Europe. No registered global_key exists yet for the 1848 wave itself (distinct from the Vienna settlement) — see report for cross-lane candidates.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 2 — L'Europe entre restauration et révolution (1814-1848) (pp. 56-70)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "Première",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-february-revolution-1848",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "The February Revolution of 1848 and the Proclamation of the Second Republic",
+    "local": "La révolution de février 1848 et la proclamation de la IIᵉ République"
+   },
+   "date": {
+    "start": 1848,
+    "end": 1848,
+    "precision": "day",
+    "display": "24 February 1848"
+   },
+   "location": [
+    "Paris, France"
+   ],
+   "actors": [
+    "Louis-Philippe I",
+    "Parisian crowd",
+    "Alphonse de Lamartine",
+    "Alexandre Ledru-Rollin",
+    "the Provisional Government"
+   ],
+   "summary_as_taught": "The revolution of February 1848 overthrew King Louis-Philippe and led to the proclamation of the Second Republic, instituting universal male suffrage and abolishing censorship. This marked the beginning of a democratic experiment, with the planting of liberty trees and a surge in political debate.",
+   "quote": {
+    "text": "La révolution de février 1848 entraîne la proclamation de la II e République et l'instauration du suffrage universel masculin.",
+    "translation_en": "The revolution of February 1848 leads to the proclamation of the Second Republic and the establishment of universal male suffrage.",
+    "locator": "Ouverture — La difficile entrée dans l'âge démocratique : la IIᵉ République et le Second Empire — https://www.lelivrescolaire.fr/page/6436548, manuel p. 82"
+   },
+   "themes": [
+    "popular-sovereignty"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter presents this as a hopeful beginning, emphasizing the rapid establishment of democratic institutions like universal suffrage and press freedom, but also foreshadows tensions.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 3 — La difficile entrée dans l'âge démocratique : la IIᵉ République et le Second Empire (pp. 82-102)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "Première",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-abolition-slavery-1848",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "Abolition of Slavery by the Second Republic",
+    "local": "Abolition de l'esclavage par la IIᵉ République"
+   },
+   "date": {
+    "start": 1848,
+    "precision": "day",
+    "display": "27 April 1848"
+   },
+   "location": [
+    "France and its colonies"
+   ],
+   "actors": [
+    "Victor Schœlcher",
+    "the Provisional Government"
+   ],
+   "summary_as_taught": "The decree abolishing slavery was signed on 27 April 1848, granting freedom and citizenship to former slaves. However, strict controls remained to appease colonists, and the full realization of equality was incomplete.",
+   "quote": {
+    "text": "Préparé par Victor Schœlcher, le décret abolissant l'esclavage au nom des principes de liberté, d'égalité et de fraternité est signé par le gouvernement provisoire le 27 avril 1848.",
+    "translation_en": "Prepared by Victor Schœlcher, the decree abolishing slavery in the name of the principles of liberty, equality and fraternity is signed by the provisional government on 27 April 1848.",
+    "locator": "Cours — Les ambitions de la IIᵉ République (fév. - juin 1848) — https://www.lelivrescolaire.fr/page/6594968, manuel p. 86"
+   },
+   "themes": [
+    "justice-cry",
+    "liberation"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Taught as a high point of republican ideals, but the textbook notes the limitations: continued control over former slaves and the exclusion of women from political rights. Note for alignment: this is the abolition act itself, distinct in angle from the registered atlantic-slave-trade key (which anchors the trade/crime framing taught by ET/JP/US/IN) — no partner key for the 1848 abolition currently exists; see report.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 3 — La difficile entrée dans l'âge démocratique : la IIᵉ République et le Second Empire (pp. 82-102)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "Première",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-june-days-1848",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "The June Days: Crushing of the Parisian Workers' Uprising",
+    "local": "Les journées de juin : écrasement de l'insurrection ouvrière parisienne"
+   },
+   "date": {
+    "start": 1848,
+    "end": 1848,
+    "precision": "day",
+    "display": "23–26 June 1848"
+   },
+   "location": [
+    "Paris, France"
+   ],
+   "actors": [
+    "Eugène Cavaignac",
+    "Parisian insurgent workers"
+   ],
+   "summary_as_taught": "After the dissolution of the National Workshops, workers erected 400 barricades. The government under Cavaignac carried out a violent repression: hundreds killed on the barricades, thousands executed or imprisoned. This broke the link between the Republic and the workers, and led to a conservative turn.",
+   "quote": {
+    "text": "Le 21 juin, un décret pris par la Commission exécutive, sans consultation de l'Assemblée, prépare la dissolution des Ateliers nationaux. En réaction, 400 barricades sont dressées dans Paris le 23 juin.",
+    "translation_en": "On 21 June, a decree issued by the Executive Commission, without consulting the Assembly, prepares the dissolution of the National Workshops. In reaction, 400 barricades are erected in Paris on 23 June.",
+    "locator": "Cours — Tensions sociales et agonie de la IIᵉ République (juin 1848 - décembre 1851) — https://www.lelivrescolaire.fr/page/6595023, manuel p. 94"
+   },
+   "themes": [
+    "inner-war",
+    "crushed-dissent"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The textbook presents this as the tragic turning point: the Republic turned against its own people, leading to the rise of conservatism and ultimately the authoritarian Empire. Divergence-watch / theme note: this and fr-canuts-revolts-lyon (Ch.4) are the same crushed-dissent spirit already registered from Peterloo (1819, taught by India), the Athens Polytechnic (Greece) and Kent State (US) — France offers two more instances of the state firing on its own protesting people, worth folding into the theme's evidence list at consolidation.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 3 — La difficile entrée dans l'âge démocratique : la IIᵉ République et le Second Empire (pp. 82-102)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "Première",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-election-louis-napoleon-1848",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "Election of Louis-Napoleon Bonaparte as President of the Republic",
+    "local": "Élection de Louis-Napoléon Bonaparte à la présidence de la République"
+   },
+   "date": {
+    "start": 1848,
+    "precision": "day",
+    "display": "10 December 1848"
+   },
+   "location": [
+    "France"
+   ],
+   "actors": [
+    "Louis-Napoleon Bonaparte",
+    "Eugène Cavaignac",
+    "French voters"
+   ],
+   "summary_as_taught": "Louis-Napoleon Bonaparte, nephew of Napoleon I, was elected president with 74% of the vote. His name brought him prestige, and he rallied conservatives and liberals. Despite his lack of political experience, he won a landslide victory, beginning his rise to authoritarian power.",
+   "quote": {
+    "text": "L'élection du 10 décembre 1848 est un triomphe pour Bonaparte, qui obtient 74 % des voix.",
+    "translation_en": "The election of 10 December 1848 is a triumph for Bonaparte, who obtains 74% of the votes.",
+    "locator": "Cours — Tensions sociales et agonie de la IIᵉ République (juin 1848 - décembre 1851) — https://www.lelivrescolaire.fr/page/6595023, manuel p. 94"
+   },
+   "themes": [
+    "popular-sovereignty"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The textbook presents this as a paradox: the democratic election of a man who would destroy the Republic. It highlights the role of the Napoleonic legend and the rural distrust of urban radicalism.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 3 — La difficile entrée dans l'âge démocratique : la IIᵉ République et le Second Empire (pp. 82-102)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "Première",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-coup-detat-1851",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "The Coup d'État of 2 December 1851 and the Restoration of the Empire",
+    "local": "Le coup d'État du 2 décembre 1851"
+   },
+   "date": {
+    "start": 1851,
+    "end": 1852,
+    "precision": "day",
+    "display": "2 December 1851 – 2 December 1852"
+   },
+   "location": [
+    "Paris, France"
+   ],
+   "actors": [
+    "Louis-Napoleon Bonaparte",
+    "the French Army"
+   ],
+   "summary_as_taught": "Unable to be re-elected due to constitutional limits, Louis-Napoleon dissolved the Assembly and seized power. The coup was followed a year later, to the day, by a plebiscite that approved the restoration of the Empire: he was proclaimed Emperor Napoleon III on 2 December 1852. This established a personal, authoritarian regime known as 'césarisme démocratique'.",
+   "quote": {
+    "text": "Le 2 décembre 1851, la Constitution l'empêchant d'être réélu président, Louis‑Napoléon Bonaparte dissout l'Assemblée nationale.",
+    "translation_en": "On 2 December 1851, the Constitution preventing him from being re-elected president, Louis‑Napoléon Bonaparte dissolves the National Assembly.",
+    "locator": "Cours — Le Second Empire : un régime autoritaire — https://www.lelivrescolaire.fr/page/6436625, manuel p. 98"
+   },
+   "themes": [
+    "power-hunger"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter emphasizes the symbolic date (anniversary of Napoleon I's coronation and of Austerlitz — 'Le 2 décembre, date clé de la dynastie napoléonienne') and describes the regime as a 'césarisme démocratique' that combined authoritarian rule with universal suffrage and plebiscites.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 3 — La difficile entrée dans l'âge démocratique : la IIᵉ République et le Second Empire (pp. 82-102)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "Première",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-fall-second-empire-1870",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "The Fall of the Second Empire and Proclamation of the Third Republic",
+    "local": "La chute du Second Empire et la proclamation de la IIIᵉ République"
+   },
+   "date": {
+    "start": 1870,
+    "precision": "day",
+    "display": "4 September 1870"
+   },
+   "location": [
+    "Sedan, France",
+    "Paris, France"
+   ],
+   "actors": [
+    "Napoleon III",
+    "Prussian Army",
+    "French people"
+   ],
+   "summary_as_taught": "After the French defeat at Sedan, Napoleon III was captured. The Third Republic was proclaimed on 4 September 1870, ending the Second Empire. The Empire, despite liberalization, fell due to military defeat.",
+   "quote": {
+    "text": "[...] la défaite française de Sedan entraîne la déchéance de l'empereur, prisonnier des Prussiens, et la proclamation de la III e République le 4 septembre 1870.",
+    "translation_en": "[...] the French defeat at Sedan leads to the fall of the emperor, prisoner of the Prussians, and the proclamation of the Third Republic on 4 September 1870.",
+    "locator": "Cours — Le Second Empire, de la répression des oppositions à la libéralisation — https://www.lelivrescolaire.fr/page/6595046, manuel p. 102"
+   },
+   "themes": [
+    "defeat-reckoning"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter ends abruptly with the fall, emphasizing that the regime did not survive defeat. It does not dwell on the defeat itself but uses it to conclude the narrative of the Empire. No registered global_key exists yet for the Franco-Prussian War / Sedan — the US book teaches the war's other consequence (German unification under Bismarck, us-wh-german-unification-bismarck-prussia-1871) as a candidate future partner; see report.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 3 — La difficile entrée dans l'âge démocratique : la IIᵉ République et le Second Empire (pp. 82-102)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "Première",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-haussmann-paris",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "The Haussmann transformation of Paris",
+    "local": "Le Paris haussmannien"
+   },
+   "date": {
+    "start": 1853,
+    "end": 1870,
+    "precision": "era",
+    "display": "1853-1870"
+   },
+   "location": [
+    "Paris, France"
+   ],
+   "actors": [
+    "Napoleon III",
+    "Baron Haussmann (Prefect of the Seine)"
+   ],
+   "summary_as_taught": "Between 1853 and 1870, on Napoleon's instructions, the Seine prefect Baron Haussmann reshapes Paris: broad boulevards pierced through the medieval city, housing built to a new architectural standard, collective networks (water, gas, sewers) modernised, the periphery annexed in 1860. The chapter teaches this as a triple project — sanitary (the cholera epidemic of 1849 is the explicit trigger), modernising, and political: 'faciliter l'intervention armée dans les quartiers ouvriers'. The same lines that let air and light in also let troops in. The 1855 Universal Exposition's Palais de l'Industrie, shown in the ouverture, is the visual counterpart of this 'France moderne'.",
+   "quote": {
+    "text": "L'empereur était pressé de me montrer une carte de Paris, sur laquelle on voyait tracées par lui‑même, en bleu, en rouge, en jaune et en vert, suivant leur degré d'urgence, les différentes voies nouvelles qu'il se proposait de faire exécuter.",
+    "translation_en": "The Emperor was eager to show me a map of Paris, on which could be seen traced by his own hand, in blue, red, yellow and green, according to their degree of urgency, the various new roads he proposed to have built.",
+    "locator": "Point de passage 1 — Le Paris haussmannien : la transformation d'une ville — Doc. 3 Une décision politique (Haussmann, Mémoires) — https://www.lelivrescolaire.fr/page/6683270, manuel p. 122"
+   },
+   "themes": [
+    "builders",
+    "state-building"
+   ],
+   "emphasis": 5,
+   "framing_notes": "Taught as a unified political-sanitary-modern project of the Second Empire, with the political/security dimension made explicit ('faciliter l'intervention armée dans les quartiers ouvriers'). The 1849 cholera epidemic is the sanitary trigger. A modern parallel excursion to Sarkozy's 2008 'Grand Paris' frames Haussmann's work as part of a long French tradition of top-down capital planning.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 4 — L'accélération des transformations économiques et sociales (pp. 112-130)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "Première",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-cobden-chevalier-treaty",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "The Cobden-Chevalier treaty: France opens to free trade",
+    "local": "Le traité de libre‑échange Cobden‑Chevalier"
+   },
+   "date": {
+    "start": 1860,
+    "precision": "year",
+    "display": "1860"
+   },
+   "location": [
+    "France",
+    "United Kingdom"
+   ],
+   "actors": [
+    "Napoleon III",
+    "Michel Chevalier",
+    "Richard Cobden"
+   ],
+   "summary_as_taught": "On 5 January 1860, Napoleon III writes to his minister Fould laying out the doctrine: 'multiplier les moyens d'échange pour rendre le commerce florissant'. The chapter frames the Cobden-Chevalier treaty of 1860 — negotiated by Michel Chevalier, the Saint-Simonian economist who became Napoleon's adviser — as the political-economy counterpart to the railways and the steelworks. Free trade with England abolishes customs duties on food products and is taught as a deliberate break with the protectionism of French industrialists, who are described as opposed. The treaty is set on the chapter's interactive timeline between the construction of the railway network (1857) and the start of the Haussmann works.",
+   "quote": {
+    "text": "Depuis longtemps, on proclame cette vérité qu'il faut multiplier les moyens d'échange pour rendre le commerce florissant, que sans concurrence, l'industrie reste stationnaire et conserve des prix élevés qui s'opposent aux progrès de consommation.",
+    "translation_en": "For a long time this truth has been proclaimed: that the means of exchange must be multiplied to make commerce flourish, that without competition industry remains stationary and keeps high prices that stand in the way of progress in consumption.",
+    "locator": "Cours — L'État impérial, acteur de la modernisation du pays — Doc. 1 La politique économique du Second Empire vue par Napoléon III — https://www.lelivrescolaire.fr/page/6692385, manuel p. 124"
+   },
+   "themes": [
+    "reform"
+   ],
+   "themes_proposed": [
+    "free-trade-doctrine"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Framed as a top-down imperial decision driven by Michel Chevalier, a Saint-Simonian influenced by the American model. The chapter sets the doctrine in the emperor's own words. A 'Décentrement' box at the end of Cours 2 (on Meiji Japan) makes the modernisation parallel explicit: an empire opening to the world under external pressure.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 4 — L'accélération des transformations économiques et sociales (pp. 112-130)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "Première",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-pereire-credit-mobilier",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "The Pereire brothers and the rise and fall of the Crédit mobilier",
+    "local": "Les frères Pereire et le Crédit mobilier"
+   },
+   "date": {
+    "start": 1852,
+    "end": 1867,
+    "precision": "era",
+    "display": "1852-1867"
+   },
+   "location": [
+    "Paris, France",
+    "Arcachon, France"
+   ],
+   "actors": [
+    "Émile Pereire",
+    "Isaac Pereire"
+   ],
+   "summary_as_taught": "In 1852 the Pereire brothers found the Crédit mobilier, an investment bank that finances railways, mines, shipping, real estate and a winter city at Arcachon (where Napoleon III visits in 1863). Their shares touch 1,982.50 francs in March 1856; by October 1867 they have collapsed. The chapter reads the rise and fall as a parable: 'il avait dû faire du Crédit mobilier une société de spéculation', and the 'audace heureuse' of the early years gives way to 'déconfiture et débâcle'. A 'différenciation' Point de passage uses the Pereire case to show what Second Empire modernisation looked like in the hands of private capital — its scale, its risk, and the way the same network that built the Paris–Saint-Germain railway also ended in a 'tollé général' against the brothers.",
+   "quote": {
+    "text": "Pour faire face à tant d'entreprises réunies, les frères Pereire avaient dû faire du Crédit mobilier une société de spéculation. Tout parut d'abord réussir à ces spéculateurs, par leur audace heureuse et leur activité fiévreuse et dévorante.",
+    "translation_en": "To meet the demands of so many combined enterprises, the Pereire brothers had been obliged to turn the Crédit mobilier into a speculative company. At first everything seemed to succeed for these speculators, thanks to their fortunate boldness and their feverish, devouring activity.",
+    "locator": "Point de passage 2 — Les frères Pereire, acteurs de la modernisation économique — Doc. 5 La faillite du Crédit mobilier (Maurice Aycard) — https://www.lelivrescolaire.fr/page/6692422, manuel p. 126"
+   },
+   "themes": [],
+   "themes_proposed": [
+    "financial-hubris"
+   ],
+   "emphasis": 4,
+   "framing_notes": "A cautionary tale: the same financial energy that built the railways and the Crédit foncier is shown turning into a 'société de spéculation' and ending in 'tollé général'. The Pereire — both of them treated as a single 'individualité' in Maurice Aycard's 1867 history — are used pedagogically to show how Second Empire modernisation mixed state direction with private speculation. The chapter cites a portrait that calls Émile Pereire 'un virtuose en affaires' and then quotes the same historian describing the crash: a deliberate frame of rise-and-fall. No existing theme key fits precisely — this is a speculative boom-bust story, not the political power-seeking that 'power-hunger' names (the draft's original tag, dropped on audit); 'financial-hubris' recorded above as a candidate.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 4 — L'accélération des transformations économiques et sociales (pp. 112-130)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "Première",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-canuts-revolts-lyon",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "The canuts revolts of Lyon (1831 and 1834)",
+    "local": "Les révoltes des canuts lyonnais"
+   },
+   "date": {
+    "start": 1831,
+    "end": 1834,
+    "precision": "era",
+    "display": "1831 and 1834"
+   },
+   "location": [
+    "Lyon, France"
+   ],
+   "actors": [
+    "the canuts (Lyon silk artisans)",
+    "the French army",
+    "the National Guard"
+   ],
+   "summary_as_taught": "In 1831 and again in 1834, the canuts of Lyon — silk artisans protesting the prices set by merchants — leave their looms and barricade the city. The army and the National Guard fire on the crowds; several hundred are killed each time. The chapter uses the two canuts revolts as the opening picture of an entire century of working-class revolt: the strikes of the 1860s, the 1862 worker delegation to the London Exhibition, the 1864 right to strike — all are framed as answers to a repression that began with the Le Chapelier law of 1791 and the Napoleonic Penal Code of 1810. The print shown in Doc. 1 is titled 'Horrible massacre à Lyon' (1834), part of the republican print tradition the textbook is teaching from.",
+   "quote": {
+    "text": "En 1831 puis 1834, la grève des canuts lyonnais (artisans de la soie), qui réclament un accord sur les prix de production, se transforme en bataille urbaine. L'armée et la Garde nationale tirent sur les manifestants, faisant plusieurs centaines de morts chaque fois.",
+    "translation_en": "In 1831 and then 1834, the strike of the Lyon canuts (silk artisans), who demanded an agreement on production prices, turned into an urban battle. The army and the National Guard fired on the demonstrators, causing several hundred deaths each time.",
+    "locator": "Point de passage 3 — 25 mai 1864 - Le droit de grève répond à l'une des attentes du mouvement ouvrier — Doc. 1 La grève des canuts — https://www.lelivrescolaire.fr/page/6726995, manuel p. 130"
+   },
+   "themes": [
+    "crushed-dissent",
+    "justice-cry"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The two canuts revolts are not taught as a freestanding event but as the violent preface to the 1864 law — the textbook's working-class martyrology that makes the May 1864 vote legible. They are placed in the same Point de passage as the 1864 vote itself, in reverse chronological order, so the reader encounters 1831, 1834 and then 1864 in a single arc. Theme note: swapped the draft's 'sacrifice' (a chosen, honored death) for 'crushed-dissent' (the state turning its guns on its own protesting people) — the textbook's own framing is repression, not martyrdom; alongside fr-june-days-1848 (Ch.3) this gives France two instances of a spirit already registered from India (Peterloo), Greece (the Athens Polytechnic) and the US (Kent State).",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 4 — L'accélération des transformations économiques et sociales (pp. 112-130)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "Première",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-1864-droit-de-greve",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "25 May 1864: the right to strike (loi Ollivier)",
+    "local": "La loi du 25 mai 1864 sur le droit de grève"
+   },
+   "date": {
+    "start": 1864,
+    "precision": "day",
+    "display": "25 May 1864"
+   },
+   "location": [
+    "Paris, France"
+   ],
+   "actors": [
+    "Émile Ollivier (député)",
+    "the sixty signatories of the Manifeste des Soixante (17 February 1864)",
+    "the worker delegation sent to the London Exhibition of 1862"
+   ],
+   "summary_as_taught": "On 25 May 1864, the deputy Émile Ollivier — republican, close to the Emperor — has a law passed that authorises workers' coalitions. The chapter teaches the moment as the first legal recognition of the right to strike since the Le Chapelier law of 1791 and the Napoleonic Penal Code, by setting side by side Article 414 of the 1849 law (six days to three months in prison for any collective work-stoppage) and Article 414 of the 1864 law (six days to three years only when the stoppage is accompanied by violence, threats or fraud). It is also a limited victory: the right of assembly is not yet recognised, and the republican opposition denounces the advance as insufficient. The chapter's emotional peak.",
+   "quote": {
+    "text": "Nous qui n'avons d'autre propriété que nos bras, nous qui subissons tous les jours les conditions légitimes ou arbitraires du capital […]. Nous qui, dans un pays où nous avons le droit de nommer les députés, n'avons pas toujours le droit d'apprendre à lire […].",
+    "translation_en": "We who have no property but our arms, we who every day undergo the lawful or arbitrary conditions of capital [...]. We who, in a country where we have the right to name the deputies, do not always have the right to learn to read [...].",
+    "locator": "Point de passage 3 — 25 mai 1864 - Le droit de grève répond à l'une des attentes du mouvement ouvrier — Doc. 3 Des revendications croissantes (Manifeste des Soixante) — https://www.lelivrescolaire.fr/page/6726995, manuel p. 130"
+   },
+   "themes": [
+    "justice-cry",
+    "reform",
+    "popular-sovereignty"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter's emotional peak is constructed by visual juxtaposition: the old Article 414 (criminalising any collective work-stoppage) and the new one (criminalising only violent, threatening or fraudulent stoppages) face each other on the same page. The textbook is explicit that this is a 'véritable avancée sociale' but 'reste néanmoins limitée' — the right of assembly is not yet recognised. The chapter teaches a measured, dialectical reading: a real gain within an unfinished liberation. The Manifeste des Soixante (17 February 1864), signed by sixty workers and published in L'Opinion nationale, is the immediate literary monument of the moment and the source of the chosen quote. Quote note: the draft's quote silently replaced the source's mid-sentence semicolon ('apprendre à lire ; nous qui, faute de...') with an invented full stop; rebuilt here as two verbatim segments joined with the source's own bracket-ellipsis punctuation, trimmed under the 350-char cap in the process.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 4 — L'accélération des transformations économiques et sociales (pp. 112-130)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "Première",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-napoleon-iii-nationalities",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "Napoleon III and the Principle of Nationalities (1852-1870)",
+    "local": "Napoléon III et le jeu des nationalités en Europe (1852-1870)"
+   },
+   "date": {
+    "start": 1852,
+    "end": 1870,
+    "precision": "year",
+    "display": "1852–1870"
+   },
+   "location": [
+    "France",
+    "Europe (Crimea, Italy, Romania, etc.)"
+   ],
+   "actors": [
+    "Napoleon III",
+    "Count Walewski",
+    "Italian nationalists",
+    "Romanian nationalists"
+   ],
+   "summary_as_taught": "Napoleon III revived the French revolutionary principle of self-determination to bolster his domestic popularity and assert French power in Europe. He hosted nationalist exiles in Paris, supported uprisings in Italy and Romania, and organized the Congress of Paris in 1856 to reposition France as the arbiter of Europe. However, his policy ultimately backfired when German and Italian unification produced states that eclipsed France.",
+   "quote": {
+    "text": "Je n'en avais aucun doute : une guerre entre la France et l'Allemagne était nécessaire avant que la construction d'une Allemagne unie ne soit possible.",
+    "translation_en": "I had no doubt: a war between France and Germany was necessary before the construction of a united Germany could be possible.",
+    "locator": "Cours — Napoléon III et le jeu des nationalités en Europe (1852-1870) — https://www.lelivrescolaire.fr/page/6760084 (Doc. 4, manuel p. 142)"
+   },
+   "themes": [],
+   "emphasis": 4,
+   "framing_notes": "The textbook presents Napoleon III's support for nationalities as a double-edged sword: it initially enhanced French prestige but eventually led to French isolation and the loss of Alsace-Lorraine. The emphasis is on French agency and miscalculation — the chosen document is Bismarck's own retrospective admission that a Franco-German war was already inevitable. Divergence-watch: this Europe-only account of Napoleon III's nationalities policy omits his contemporaneous, costlier intervention in Mexico (1862-1867), which Mexico's own textbook records as the 'French Intervention and the Second Mexican Empire.'",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 5 — La France et la construction de nouveaux États (pp. 138-151)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "1re",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-nice-savoie-annexation",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "The Annexation of Nice and Savoy to France (1858-1860)",
+    "local": "Le rattachement de Nice et de la Savoie à la France (1858-1860)"
+   },
+   "date": {
+    "start": 1858,
+    "end": 1860,
+    "precision": "year",
+    "display": "1858–1860"
+   },
+   "location": [
+    "Nice",
+    "Savoy",
+    "Kingdom of Piedmont-Sardinia"
+   ],
+   "actors": [
+    "Napoleon III",
+    "Victor Emmanuel II",
+    "Camillo Benso, Count of Cavour",
+    "Residents of Nice and Savoy"
+   ],
+   "summary_as_taught": "In exchange for French military support against Austria in Italy, Napoleon III obtained the duchies of Savoy and Nice from Piedmont-Sardinia. A plebiscite was held in April 1860, but it was tightly controlled by the authorities; though the vote approved annexation overwhelmingly, contemporary accounts indicate significant opposition. The transfer was finalized by treaty on March 24, 1860.",
+   "quote": {
+    "text": "À cet instant, les Savoyards ne désiraient pas l'union avec la France. À la place, ils étaient attachés à leur maison royale.",
+    "translation_en": "At that moment, the Savoyards did not want union with France. Instead, they were attached to their royal house.",
+    "locator": "Point de passage — Le rattachement de Nice et de la Savoie à la France (1858-1860) — https://www.lelivrescolaire.fr/page/6760120 (Doc. 4, manuel p. 144)"
+   },
+   "themes": [
+    "critical-eye"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The textbook critically examines the plebiscite, presenting evidence from a British journalist (Jessie White Mario) and a local petition (the commune of Sciez, which asked to join Switzerland instead) showing that many Savoyards and Niçois did not want union with France. The framing — and the accompanying 'Bac: Analyse de documents' exercise — teaches the annexation as a top-down decision by elites, not a true popular will, more than it teaches the annexation itself.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 5 — La France et la construction de nouveaux États (pp. 138-151)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "1re",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "also": [
+     "italian-unification"
+    ]
+   }
+  },
+  {
+   "id": "fr-italian-unification-risorgimento",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "Italian Unification (Risorgimento) with French Support (1858-1870)",
+    "local": "L'unité italienne grâce à la France ? (1858-1870)"
+   },
+   "date": {
+    "start": 1858,
+    "end": 1870,
+    "precision": "era",
+    "display": "1858–1870"
+   },
+   "location": [
+    "Italy",
+    "France",
+    "Austria (Lombardy-Venetia)"
+   ],
+   "actors": [
+    "Napoleon III",
+    "Victor Emmanuel II",
+    "Camillo Benso, Count of Cavour",
+    "Giuseppe Garibaldi",
+    "Pope Pius IX"
+   ],
+   "summary_as_taught": "The Kingdom of Piedmont-Sardinia, led by Victor Emmanuel II and Cavour, spearheaded Italian unification. France's military aid in 1859 (victory at Magenta) helped defeat Austria, earning Nice and Savoy as a reward. Garibaldi's expedition in the South brought Naples, and after the French withdrew in 1870 due to the Franco-Prussian war, Rome was annexed and became the capital. The textbook notes that unification occurred partly thanks to France but also without it.",
+   "quote": {
+    "text": "[Les républicains unitaires] déclaraient que l'Italie ne pouvait se régénérer que par un élan unanime des peuples italiens qui briseraient résolument avec leur passé, pour commencer une existence nouvelle sur ces nouvelles bases : la liberté, l'indépendance et l'unité […].",
+    "translation_en": "[The unitary republicans] declared that Italy could be regenerated only by a unanimous surge of the Italian peoples who would resolutely break with their past, to begin a new existence on these new foundations: liberty, independence and unity […].",
+    "locator": "Cours — Napoléon III et le jeu des nationalités en Europe (1852-1870) — https://www.lelivrescolaire.fr/page/6760084 (Doc. 1, manuel p. 142)"
+   },
+   "themes": [
+    "unification"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The French role is presented as decisive but not exclusive — the section title itself asks 'thanks to France?'. The textbook highlights that Italy's unification was a long process with multiple actors, including Garibaldi's popular movement and, from 1866, unity achieved without French help. The quoted witness is Cristina Belgiojoso, an Italian princess and exiled activist, giving the chapter's only first-person Italian voice on the movement. Divergence-watch: Italian unification is also taught (untagged so far) by Greece, the US and Ethiopia — a candidate for a shared alignment key.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 5 — La France et la construction de nouveaux États (pp. 138-151)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "1re",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "italian-unification"
+   }
+  },
+  {
+   "id": "fr-german-unification-bismarck",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "Bismarck and the Proclamation of the Second German Empire (1862-1871)",
+    "local": "Bismarck et la proclamation du IIᵉ Reich (1862-1871)"
+   },
+   "date": {
+    "start": 1862,
+    "end": 1871,
+    "precision": "year",
+    "display": "1862–1871"
+   },
+   "location": [
+    "Berlin (Prussia)",
+    "Versailles, France (proclamation)"
+   ],
+   "actors": [
+    "Otto von Bismarck",
+    "King Wilhelm I of Prussia (later Emperor Wilhelm I)"
+   ],
+   "summary_as_taught": "Bismarck, appointed chancellor of Prussia in 1862, pursued a policy of 'blood and iron' to achieve German unification under Prussian leadership. Through a series of wars (against Denmark, Austria, and France) he unified the German states. The German Empire was proclaimed in 1871 in the Hall of Mirrors at Versailles, simultaneously humiliating France and establishing Germany as the dominant continental power.",
+   "quote": {
+    "text": "Ce n'est pas par des discours et des votes à la majorité que les questions majeures de notre temps vont être résolues – cela a été le gros échec de 1848 et 1849 – mais par le fer et par le sang.",
+    "translation_en": "It is not by speeches and majority votes that the great questions of our time will be resolved — that was the great failure of 1848 and 1849 — but by iron and blood.",
+    "locator": "Point de passage — Bismarck et la proclamation du IIᵉ Reich (1862-1871) — https://www.lelivrescolaire.fr/page/6760159 (Doc. 3, manuel p. 148)"
+   },
+   "themes": [
+    "unification"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The textbook treats this as a turning point that reshaped European geopolitics. Bismarck's careful diplomacy and military strategy are highlighted, as is the humiliation of France at the very site of the ceremony. The famous 'blood and iron' speech is the chapter's centerpiece document. Divergence-watch: German unification is also taught (untagged so far) by Greece, the US and Ethiopia — a candidate for a shared alignment key.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 5 — La France et la construction de nouveaux États (pp. 138-151)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "1re",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "german-unification-1871"
+   }
+  },
+  {
+   "id": "fr-limits-unification",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "The Limits of Nation-State Building in Europe (1860s-1871)",
+    "local": "Les limites des processus d'unification"
+   },
+   "date": {
+    "start": 1860,
+    "end": 1871,
+    "precision": "era",
+    "display": "1860s–1871"
+   },
+   "location": [
+    "Europe (particularly Central, Eastern, and Southern Europe)"
+   ],
+   "actors": [
+    "Nationalist movements (e.g., Albanians, Hungarians, Slavs)",
+    "Austro-Hungarian Empire (Franz Joseph I)",
+    "German and Italian nationalists",
+    "the French Third Republic (isolated, seeking Revanche)"
+   ],
+   "summary_as_taught": "The new nation-states were often built through war and left old dynasties displaced, creating lasting grievances. Many linguistic and ethnic groups remained divided among borders, leading to frustrated nationalist movements (e.g., Pangermanism, hopes for South Slav unity). In France, the loss of Alsace-Lorraine bred a spirit of 'Revanche' that isolated the new French Republic in a monarchical Europe. The Austro-Hungarian Compromise of 1867 was an attempt to manage, not resolve, these tensions.",
+   "quote": {
+    "text": "Mais vous êtes tous frères, mes pauvres. […] Réveillez-vous, Albanais, de votre torpeur !",
+    "translation_en": "But you are all brothers, my poor ones. […] Awaken, Albanians, from your torpor!",
+    "locator": "Cours — Les limites des processus d'unification — https://www.lelivrescolaire.fr/page/6760204 (Doc. 2, manuel p. 150)"
+   },
+   "themes": [
+    "defeat-reckoning"
+   ],
+   "themes_proposed": [
+    "irredentism"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter emphasizes the incomplete and often violent nature of unification, highlighting how it fostered radical nationalism and contributed to future conflicts. The French perspective is especially clear in the discussion of 'Revanche'; the quoted Albanian poem voices the wider, non-French half of this lesson — peoples whose national awakening produced no state of their own.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 5 — La France et la construction de nouveaux États (pp. 138-151)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "1re",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-commune-paris-1871",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "The Paris Commune and the Bloody Week",
+    "local": "La Commune de Paris et la Semaine sanglante"
+   },
+   "date": {
+    "start": 1871,
+    "end": 1871,
+    "precision": "month",
+    "display": "March-May 1871"
+   },
+   "location": [
+    "Paris"
+   ],
+   "actors": [
+    "the Communards of Paris",
+    "Adolphe Thiers and the Versailles government",
+    "the French Army"
+   ],
+   "summary_as_taught": "After the defeat of Sedan and the proclamation of the Republic on 4 September 1870, monarchists win the February 1871 elections. Thiers is named head of the executive and signs peace with Prussia. In March 1871 Parisians revolt, proclaiming the Commune to defend the Republic and social measures. In May the army crushes the revolt in the Bloody Week. The chapter teaches the Commune as both a defence of the Republic and a founding rupture between the Republic and the working world - a trauma the Republic must later heal through the unity policies taught later in the chapter.",
+   "quote": {
+    "text": "À quand enfin la République / De la justice et du travail ?",
+    "translation_en": "When, at last, the Republic / Of justice and of work?",
+    "locator": "Cours — L'instauration de la République et de la démocratie parlementaire (1870-1875) — https://www.lelivrescolaire.fr/page/6800853 (Doc. 1, manuel p. 168)"
+   },
+   "themes": [
+    "inner-war",
+    "common-life"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The Commune is taught as both a defence of the Republic AND a 'rupture entre la République et le monde ouvrier' - a founding trauma the Republic must later overcome. It is one of only three events starred (★) on the chapter's own opening timeline, alongside the Boulangist crisis and the outbreak of WWI. Clément's revolutionary song (the workers' lament quoted here) is paired with a painting of the Versaillais entering Paris, showing both sides of the repression. Louise Michel becomes the chapter's later witness to this rupture when she returns from New Caledonia for triumphal lecture tours until her death in 1905. The Commune is also implicitly taught through the chapter's later insistence on union rights and free, secular schooling - the Republic's response to 1871.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 6 — La mise en œuvre du projet républicain (pp. 164-184)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "1re",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-amendement-wallon-1875",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "The Wallon Amendment: the Republic Wins by One Vote (1875)",
+    "local": "L'amendement Wallon (30 janvier 1875)"
+   },
+   "date": {
+    "start": 1875,
+    "precision": "day",
+    "display": "30 January 1875"
+   },
+   "location": [
+    "France"
+   ],
+   "actors": [
+    "Wallon (deputy)",
+    "the National Assembly",
+    "Adolphe Thiers",
+    "Marshal Mac-Mahon",
+    "the comte de Chambord"
+   ],
+   "summary_as_taught": "After the monarchist restoration collapsed — the comte de Chambord's refusal to accept the tricolor flag doomed the reunification of the rival royalist factions — the Assembly drifted through what the chapter calls 'the time of uncertainties' under the conservative caretakers Thiers and then Mac-Mahon. On 30 January 1875, the deputy Wallon secured passage, by a single vote, of an amendment that for the first time wrote the word 'Republic' into law; several constitutional laws followed. Republicans did not win a parliamentary majority in the Assembly until 1877, nor in the Senate until 1879, when Mac-Mahon's resignation let the Republic finally take hold.",
+   "quote": {
+    "text": "Le 30 janvier 1875, le député Wallon parvient à faire voter, à une voix près, un amendement dans lequel figure le mot République.",
+    "translation_en": "On 30 January 1875, the deputy Wallon succeeded in passing, by a single vote, an amendment in which the word Republic appeared.",
+    "locator": "Cours — L'instauration de la République et de la démocratie parlementaire (1870-1875) — https://www.lelivrescolaire.fr/page/6800853 (manuel p. 168)"
+   },
+   "themes": [
+    "state-building"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The chapter's own section title calls 1871-1879 'the time of uncertainties,' and treats the Republic's actual constitutional birth — won by a single vote — in just two sentences, less textual space than it gives the Commune or the school laws. The near-failure is set up by the comte de Chambord's refusal to recognize the tricolor flag, which wrecked the planned Orléanist-Legitimist royalist reunification. Divergence-watch: this founding-by-one-vote is a strikingly unheroic, contingent origin story compared to how other republics narrate a revolutionary rupture or a declared independence as their founding moment.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 6 — La mise en œuvre du projet républicain (pp. 164-184)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "1re",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-louise-michel-vierge-rouge",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "Louise Michel, 'the Red Virgin'",
+    "local": "Louise Michel, la Vierge rouge"
+   },
+   "date": {
+    "start": 1871,
+    "end": 1905,
+    "precision": "era",
+    "display": "1871-1905"
+   },
+   "location": [
+    "Montmartre, Paris",
+    "New Caledonia (penal colony)"
+   ],
+   "actors": [
+    "Louise Michel",
+    "Georges Clemenceau"
+   ],
+   "summary_as_taught": "Louise Michel, an illegitimate daughter of a notable and a servant, schoolteacher under the Second Empire, becomes a figurehead of the Commune, fighting alongside the Montmartre battalions with a lignard's uniform and a garde national's uniform in her bag. Sentenced to deportation in New Caledonia after the Bloody Week, she maintains a correspondence with Clemenceau and returns only after the 1880 amnesty. The chapter frames her, through both her 1886 memoir and 1898 testimony, as a triple present-day symbol - feminism, anarchism, democracy - a woman who refuses hierarchy and stands up at personal cost.",
+   "quote": {
+    "text": "Que le peuple se mette donc debout, il y a assez longtemps qu'on fouette le vieux lion pour qu'il casse la muselière.",
+    "translation_en": "Let the people stand up, it has been long enough that the old lion has been whipped for it to break its muzzle.",
+    "locator": "Point de passage — Louise Michel pendant la Commune de Paris — https://www.lelivrescolaire.fr/page/6800879 (Doc. 1, manuel p. 170)"
+   },
+   "themes": [
+    "women-rising",
+    "justice-cry"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Michel is the chapter's only dedicated individual biography and one of only two women named (with Augustine Fouillée). She is explicitly framed as a present-day symbol - 'aujourd'hui, elle est un symbole du féminisme, de l'anarchisme et de la démocratie' - showing how the Republic teaches its own repressed dissenters as part of its heritage. The chapter also records that women of the Commune - cantinières and ambulancières such as Marie Schmid, Madame Lachaise, Madame Victorine Rouchy - picked up rifles from the dead on the battlefield, an early republican teaching of women combatants rarely preserved in school histories.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 6 — La mise en œuvre du projet républicain (pp. 164-184)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "1re",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-ferry-school-laws-1881",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "Jules Ferry's school laws and the 'Black Hussars' of the Republic",
+    "local": "Les lois scolaires de Jules Ferry et les hussards noirs de la République"
+   },
+   "date": {
+    "start": 1881,
+    "end": 1882,
+    "precision": "year",
+    "display": "1881-1882"
+   },
+   "location": [
+    "France (every hamlet within 3 km of a school)"
+   ],
+   "actors": [
+    "Jules Ferry",
+    "Édouard Herriot",
+    "the republican schoolteachers (instituteurs)",
+    "Irénée Carré"
+   ],
+   "summary_as_taught": "Jules Ferry refuses that any pupil walk more than 3 km to school, so schools are built even in isolated hamlets. In 1881 the school becomes free; in 1882 it becomes obligatory and secular. The teacher becomes a soldier of the Republic, what Péguy will call the hussards noirs - young, austere, civil-uniformed agents of national unification. The chapter pairs this with linguistic unification through the méthode directe of Irénée Carré (intended to combat regional languages though applied gently), Ernest Renan's 1882 Sorbonne definition of the nation as 'the will to keep alive the inheritance received,' and Lavisse's patriotic school history textbook - the Republic's pedagogical triptych for making French people.",
+   "quote": {
+    "text": "Nos jeunes maîtres étaient beaux comme des hussards noirs. Sveltes, sévères, sanglés, sérieux et un peu tremblants de leur précoce, de leur soudaine omnipotence.",
+    "translation_en": "Our young teachers were handsome like Black Hussars. Slender, austere, buttoned-up, serious, and a little trembling at their precocious, sudden omnipotence.",
+    "locator": "Cours — Le projet d'unification de la nation — https://www.lelivrescolaire.fr/page/6800968 (Doc. 2, manuel p. 174)"
+   },
+   "themes": [
+    "state-building",
+    "common-life"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The republican schoolteacher is the chapter's most concrete hero figure - not a general or a politician but a young teacher in a black uniform, civil but quasi-military, 'un uniforme militaire encore plus sévère ... étant en uniforme civique.' The chapter is careful to note that social reproduction dominates despite Herriot's trajectory (son of a sous-officier, mayor of Lyon in 1905), and that the suppression of regional languages was applied 'très souple' - acknowledging limits without abandoning the unifying claim. The École libre des sciences politiques (1872) is taught in a sidebar as the elite complement to the popular school, with present-day critiques of grandes écoles elitism noted - the chapter's rare concession to contemporary political debate.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 6 — La mise en œuvre du projet républicain (pp. 164-184)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "1re",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-victor-hugo-pantheon-1885",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "Victor Hugo's funeral and transfer to the Panthéon (1885)",
+    "local": "Les funérailles nationales de Victor Hugo et son transfert au Panthéon"
+   },
+   "date": {
+    "start": 1885,
+    "precision": "month",
+    "display": "22 May - 1 June 1885"
+   },
+   "location": [
+    "Arc de Triomphe",
+    "Champs-Élysées",
+    "Panthéon",
+    "Paris"
+   ],
+   "actors": [
+    "Victor Hugo",
+    "Émile Augier (Académie française)",
+    "more than a million Parisians"
+   ],
+   "summary_as_taught": "As the Republic struggles with economic difficulties in 1885, Victor Hugo dies on 22 May. The government organises unprecedented national funerals: the coffin lies beneath a black-draped Arc de Triomphe, surrounded by a crowd of more than a million people; the cortege stretches several kilometres to the Panthéon - a former church transformed by law into the burial place of the Republic's great figures. The chapter frames Hugo's transfer as an act of national unification in a difficult hour: he is celebrated as 'le roi des poètes,' the sovereign poet, and the Republic renders him sovereign honours.",
+   "quote": {
+    "text": "Au souverain poète, la France rend aujourd'hui les honneurs souverains.",
+    "translation_en": "To the sovereign poet, France today renders sovereign honours.",
+    "locator": "Point de passage — Les funérailles nationales de Victor Hugo en 1885 — https://www.lelivrescolaire.fr/page/6800980 (Doc. 5, manuel p. 176)"
+   },
+   "themes": [
+    "word-power",
+    "heroism"
+   ],
+   "emphasis": 5,
+   "framing_notes": "This is the chapter's emotional peak - the only event where more than a million people are named, and the only one where Hugo's utopian republican poetry from Les Châtiments (1853) is quoted at length: 'Ô République universelle, / Tu n'es encore que l'étincelle, / Demain tu seras le soleil !' The transformation of the Panthéon from church to republican temple is taught as a paradigmatic gesture: the Republic absorbs religious architecture into its own symbolic order. The chapter does not hide that the spectacle was contested even by mourners - the abbé Mugnier's eyewitness account calls it 'trop bruyant, trop profane,' with a 'grossier et lourd parfum de foire' - an honest admission that the Republic's sacred-making could read as profane to some. Hugo's request to be transported in the corbillard des pauvres is honoured, giving the sovereign funeral a democratic accent.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 6 — La mise en œuvre du projet républicain (pp. 164-184)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "1re",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-1905-separation",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "The 1905 law of separation of Churches and State",
+    "local": "La loi de séparation des Églises et de l'État (9 décembre 1905)"
+   },
+   "date": {
+    "start": 1905,
+    "precision": "month",
+    "display": "9 December 1905"
+   },
+   "location": [
+    "Chambre des députés, Paris",
+    "churches and presbyteries across France"
+   ],
+   "actors": [
+    "Émile Combes (président du Conseil)",
+    "Ferdinand Buisson (député)",
+    "Joseph Thierry (député, opposition)"
+   ],
+   "summary_as_taught": "Since 1801 the Napoleonic Concordat had the state paying Catholic clergy. The Republic makes laïcité a foundational value, and after fierce debate - 320 amendments, a vote of 341 against 233 - the law is promulgated on 9 December 1905. Article 1 guarantees freedom of conscience and the free exercise of worships under restrictions of public order only; Article 2 states that the Republic 'ne reconnaît, ne salarie, ni ne subventionne aucun culte.' The chapter frames the law as both a constitutional achievement and the continuation of a pedagogical project - Buisson argues that making a republican requires teaching citizens to think for themselves, the opposite of making a Catholic.",
+   "quote": {
+    "text": "Le premier devoir d'une République est de faire des républicains ; et l'on ne fait pas un républicain comme on fait un catholique.",
+    "translation_en": "The first duty of a Republic is to make republicans; and one does not make a republican as one makes a Catholic.",
+    "locator": "Point de passage — 1905 - La loi de séparation des Églises et de l'État — https://www.lelivrescolaire.fr/page/6801007 (Doc. 2, manuel p. 184)"
+   },
+   "themes": [
+    "state-building",
+    "tolerance"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The 1905 law is the culminating political act of the chapter's narrative arc - laïcité moves from the school curriculum (1882) to constitutional principle (1905), and from there to the entire relation between state and religion. The chapter includes opposition voices (the Catholic deputy Joseph Thierry warning of new divisions) without endorsing them, and acknowledges that implementation triggered violence during the inventories of church property in early 1906. The Republic does not crush the Church but redefines the relation: it stops paying it, ending the financial tie that had structured French religious life since 1801. A Voltaire-led caricature shows Combes about to sever the link between Pope and Marianne while a drunken monk sleeps below - the chapter lets the image carry the republican joke without endorsing its anticlerical edge.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 6 — La mise en œuvre du projet républicain (pp. 164-184)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "1re",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-women-suffrage-exclusion",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "French Women, Excluded from Political Rights",
+    "local": "Les Françaises privées de droits politiques"
+   },
+   "date": {
+    "start": 1880,
+    "end": 1914,
+    "precision": "era",
+    "display": "1880-1914"
+   },
+   "location": [
+    "France"
+   ],
+   "actors": [
+    "French republican lawmakers (opposed to women's suffrage)",
+    "Union française pour le suffrage des femmes (1909)",
+    "La Fronde (newspaper, run entirely by women)",
+    "left-wing political parties"
+   ],
+   "summary_as_taught": "Republicans feared that women, often seen as under the Church's influence, might vote in ways that endangered secularism or favored a return of reactionary currents to power — so Frenchwomen remained excluded from political rights even as other freedoms expanded. New associational and press freedoms nonetheless let the suffragist movement organize: 112 associations and 44 suffragist newspapers appeared between 1880 and 1914, including La Fronde, written and run entirely by women. The demand intensified after 1900, but the Assembly never made it a priority; only left-wing parties took a clear pro-suffrage position.",
+   "quote": {
+    "text": "Le vote des femmes effraie. Les républicains considèrent qu'elles sont souvent sous l'influence de l'Église, et que leur vote pourrait mettre en danger la laïcité républicaine et favoriser le retour de courants réactionnaires au pouvoir.",
+    "translation_en": "Women's suffrage is frightening. Republicans believe that women are often under the Church's influence, and that their vote could endanger republican secularism and favor the return of reactionary currents to power.",
+    "locator": "Cours — L'affirmation des libertés fondamentales — https://www.lelivrescolaire.fr/page/6800988 (manuel p. 180)"
+   },
+   "themes": [
+    "women-rising",
+    "critical-eye"
+   ],
+   "emphasis": 4,
+   "framing_notes": "This entire numbered subsection ('3 Les Françaises privées de droits politiques') is the chapter's own self-check on the 'age of liberties' it has just celebrated — the section right before it is literally titled 'De véritables libertés ?' (real freedoms?). The textbook deliberately decenters the French story here: a full comparative sidebar on New Zealand, the first country to grant women the vote (1893), profiles suffragist Kate Sheppard's 270-metre petition and names her a heroine on the $10 note — implicitly measuring France's much slower timeline (women voted only in 1944) against a country that moved decades earlier. Divergence-watch: a strong candidate for a shared alignment key with any lane that teaches its own women's-suffrage story.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 6 — La mise en œuvre du projet républicain (pp. 164-184)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "1re",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-dreyfus-affair",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "The Dreyfus Affair",
+    "local": "L'affaire Dreyfus"
+   },
+   "date": {
+    "start": 1894,
+    "end": 1906,
+    "precision": "era",
+    "display": "1894-1906"
+   },
+   "location": [
+    "France (army, press, parliament)"
+   ],
+   "actors": [
+    "Alfred Dreyfus",
+    "the journalists and politicians who defended him",
+    "Pierre Waldeck-Rousseau"
+   ],
+   "summary_as_taught": "In 1894 Alfred Dreyfus, a Jewish artillery officer from Alsace who had taken French nationality after the loss of 1871, is accused of espionage for Germany. In a France where antisemitism runs deep, the investigation is falsified, the press convicts him, and he is exiled. It takes twelve years for journalists and politicians to prove his innocence; in 1906 the judgment is annulled and he is named chevalier of the Légion d'honneur. The chapter frames the Affair as a decisive test of the Republic's claim to justice over prejudice.",
+   "quote": {
+    "text": "Pour les « dreyfusards », la défense de Dreyfus devient en effet une façon de soutenir les valeurs laïques et républicaines, face à une partie de l'opinion conservatrice et antisémite. Les « antidreyfusards », eux, défendent une France traditionnelle et nationaliste.",
+    "translation_en": "For the 'Dreyfusards,' defending Dreyfus became a way of upholding secular and republican values against a conservative and antisemitic segment of opinion. The 'anti-Dreyfusards,' for their part, defended a traditional, nationalist France.",
+    "locator": "Cours — La République contestée et en débat — https://www.lelivrescolaire.fr/page/6800993 (manuel p. 182)"
+   },
+   "themes": [
+    "justice-cry"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The Affair is treated briefly but explicitly as one of the Republic's three 'contestation' currents, alongside revolutionary syndicalism and Catholic reaction. The chapter's most striking pedagogical choice is giving Dreyfus a fuller biographical arc than most characters: he is remobilised during WWI and dies in 1935 - a quiet reminder that the Affair's protagonist outlived the Republic that had wronged him. The chapter pairs the Affair with the antisemitic slogans of Émile Keller ('le régime impie et persécuteur') to teach that the Republic faced not just political opponents but an active ideological current of Catholic-nationalist antisemitism. Notably, this chapter's own account never names Émile Zola or 'J'accuse' at all — the defence is described only as 'plusieurs journalistes et hommes politiques,' an omission worth recording as-is rather than silently filling in from outside knowledge.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 6 — La mise en œuvre du projet républicain (pp. 164-184)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "1re",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-belle-epoque-progress",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "The Belle Époque and faith in progress",
+    "local": "La Belle Époque et la croyance au progrès"
+   },
+   "date": {
+    "start": 1870,
+    "end": 1914,
+    "precision": "era",
+    "display": "1870-1914 (Belle Époque)"
+   },
+   "location": [
+    "France"
+   ],
+   "actors": [
+    "Jules Verne",
+    "Louis Pasteur",
+    "Auguste Comte"
+   ],
+   "summary_as_taught": "Between 1870 and 1914, the whole of Europe experienced a wave of technological, industrial, cultural and social modernisation, and France's own daily life was transformed by it. Contemporaries praised science and industry, believing in 'progress' as a force for happiness. Inventions multiplied (Edison's lamp, plastics, hydroelectricity, the automobile, cinema) and daily life was transformed by new means of transport, communication and leisure. The term 'Belle Époque' was coined after World War I to describe this period, though the chapter notes it obscures social struggles and inequalities.",
+   "quote": {
+    "text": "Les contemporains font l'éloge de la science et de l'industrie, censées apporter le bonheur au monde.",
+    "translation_en": "Contemporaries praise science and industry, which are supposed to bring happiness to the world.",
+    "locator": "Cours — Progrès, innovations, inventions — https://www.lelivrescolaire.fr/page/6894294 (manuel p. 198)"
+   },
+   "themes": [
+    "golden-age",
+    "knowledge-quest"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter presents the Belle Époque as a period of great optimism and innovation, but immediately tempers it by noting that the term hides difficulties and violence. The emphasis is on technological progress as a shared national pride, but social inequality is also highlighted. A 'Décentrement' sidebar uses the 1999 comic The League of Extraordinary Gentlemen (Nemo's Nautilus vs. Jekyll/Hyde and Griffin) to teach that progress was never taught as unambiguously positive even in period fiction.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 7 — Permanences et mutations de la société française jusqu'en 1914 (pp. 194-212)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "1re",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-expositions-universelles",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "The Universal Exhibitions of 1889 and 1900",
+    "local": "Les Expositions universelles de 1889 et 1900"
+   },
+   "date": {
+    "start": 1889,
+    "end": 1900,
+    "precision": "year",
+    "display": "1889 and 1900"
+   },
+   "location": [
+    "Paris",
+    "France"
+   ],
+   "actors": [
+    "Georges Darien",
+    "Adolphe Démy",
+    "M. Noirot (brought the Senegal exhibit)"
+   ],
+   "summary_as_taught": "Paris hosted Universal Exhibitions in 1889 and 1900 to showcase France's technological prowess and colonial expansion. The 1889 exhibition gave Paris the Eiffel Tower, while 1900 introduced electricity, the Pont Alexandre III, and the metro. These events attracted tens of millions of visitors and served as platforms for international rivalry and economic success. However, they also featured 'human zoos' displaying colonised peoples, revealing the racist and imperialist underpinnings of the era.",
+   "quote": {
+    "text": "L'Exposition sert aussi à montrer l'étendue de l'empire colonial. Les indigènes sont exposés aux regards curieux des Européens, comme dans de véritables zoos humains.",
+    "translation_en": "The Exhibition also serves to show the extent of the colonial empire. The natives are exposed to the curious gaze of Europeans, as in real human zoos.",
+    "locator": "Point de passage — Les Expositions universelles de 1889 et 1900 — https://www.lelivrescolaire.fr/page/6894333 (Doc. 2, manuel p. 200)"
+   },
+   "themes": [
+    "golden-age",
+    "critical-eye"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter emphasizes both the grandeur and the dark side of these exhibitions — the document heading itself is titled 'Zoos humains et village nègre', a stark, unromanticized label the textbook applies in its own voice before quoting the era's own newspaper coverage. The refusal of Germany, Italy, Britain, Russia and several other states to participate in 1889 (over the revolutionary centenary) is also recorded. An anarchist witness (Darien) and a supportive historian (Démy) are set side by side, giving contrasting readings of the same spectacle.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 7 — Permanences et mutations de la société française jusqu'en 1914 (pp. 194-212)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "1re",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-jaures-labor-organizing",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "Jean Jaurès and the Organizing Labor Movement",
+    "local": "Jean Jaurès et l'organisation du monde ouvrier"
+   },
+   "date": {
+    "start": 1890,
+    "end": 1914,
+    "precision": "era",
+    "display": "1890s-1914"
+   },
+   "location": [
+    "France"
+   ],
+   "actors": [
+    "Jean Jaurès",
+    "the Confédération Générale du Travail (CGT)",
+    "socialist and workers' deputies"
+   ],
+   "summary_as_taught": "As unions — legal since 1884 — multiplied and wages slowly improved through struggle, legislation, and paternalist employers, the 1890s saw the first elected worker-representative deputies, who supported strikes and criticized the government. Jean Jaurès, a philosophy professor elected as a republican deputy in 1885 who became a socialist after the 1892 Carmaux miners' strike, founded the newspaper L'Humanité in 1904 and helped found the SFIO, uniting France's socialist movements. Unions federated into the CGT in 1895, and strikes multiplied even as an economic downturn drove up unemployment and precarity. Jaurès opposed the coming war and was assassinated by a nationalist just days before World War I began.",
+   "quote": {
+    "text": "J'appartiens, vous le savez, à ce grand parti socialiste qui a uni toutes ses forces pour hâter l'émancipation complète des prolétaires et l'avènement d'une société plus harmonieuse et plus juste, où le travail sera souverain.",
+    "translation_en": "I belong, as you know, to this great socialist party which has united all its forces to hasten the complete emancipation of the proletariat and the advent of a more harmonious and more just society, where labor will be sovereign.",
+    "locator": "Cours — Un monde du travail qui évolue — https://www.lelivrescolaire.fr/page/6894386 (Doc. 3, manuel p. 204)"
+   },
+   "themes": [
+    "justice-cry",
+    "common-life"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Jaurès receives the chapter's most poignant coda: after a life spent building the socialist and union movement (deputy since 1885, L'Humanité's founder, Dreyfus's defender, the SFIO's architect), he opposed the coming war and was assassinated by a nationalist just days before it began — a quiet, devastating close to the chapter's broader theme that the Republic's own contradictions carried real human cost. He is one of only two named individuals in this chapter (with Jules Verne) to receive a dedicated biography box.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 7 — Permanences et mutations de la société française jusqu'en 1914 (pp. 194-212)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "1re",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-creusot-schneider",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "Le Creusot and the paternalism of the Schneider family",
+    "local": "Le Creusot et le paternalisme de la famille Schneider"
+   },
+   "date": {
+    "start": 1836,
+    "end": 1900,
+    "precision": "era",
+    "display": "1836-1900 (height of company town)"
+   },
+   "location": [
+    "Le Creusot",
+    "Saône-et-Loire, Burgundy, France"
+   ],
+   "actors": [
+    "Eugène Schneider",
+    "Adolphe Schneider",
+    "Jean-Baptiste Dumay"
+   ],
+   "summary_as_taught": "The Schneider brothers built a massive steelworks in Le Creusot, turning a small village into a town of 30,000 by 1900. They were archetypal paternalist employers: they provided housing, gardens, and schools, but also tightly controlled workers' lives. While some praised the company's achievements, socialist critics like Jean-Baptiste Dumay called it an 'industrial prison' where workers were regimented and surveilled even in their private lives.",
+   "quote": {
+    "text": "Nous croirions manquer à notre devoir de socialiste si, dans un moment où la question sociale passionne tout le monde, nous ne venions pas dévoiler au public l'organisation tyrannique de cette grande compagnie.",
+    "translation_en": "We would think we had failed our duty as socialists if, at a time when the social question grips everyone, we did not come forward to reveal to the public the tyrannical organization of this great company.",
+    "locator": "Point de passage — Le Creusot et la famille Schneider — https://www.lelivrescolaire.fr/page/6894458 (Doc. 3, manuel p. 206)"
+   },
+   "themes": [
+    "justice-cry"
+   ],
+   "themes_proposed": [
+    "industrial-paternalism"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter presents both sides: the positive image of paternalist capitalism (housing, gardens, schools built by the company) via Vadot's 1875 account, and Dumay's harsher 1891 critique of social control and surveillance 'not only in their productive functions but in their private, intimate life.' Dumay himself began as a Creusot worker at 13, was expelled at 18 for organizing a strike, spent years in exile, and returned as an elected deputy in 1889 — his own arc dramatizes the tension he describes.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 7 — Permanences et mutations de la société française jusqu'en 1914 (pp. 194-212)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "1re",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-fourmies-fusillade",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "The Fourmies massacre (1 May 1891)",
+    "local": "La fusillade de Fourmies (1er mai 1891)"
+   },
+   "date": {
+    "start": 1891,
+    "month": 5,
+    "day": 1,
+    "precision": "day",
+    "display": "1 May 1891"
+   },
+   "location": [
+    "Fourmies",
+    "Nord, France"
+   ],
+   "actors": [
+    "Maria Blondeau",
+    "Paul Lafargue",
+    "Séverine (Caroline Rémy)",
+    "Georges Clemenceau"
+   ],
+   "summary_as_taught": "On 1 May 1891, workers in Fourmies, a textile town in northern France, demonstrated for an eight-hour workday. The army fired on the crowd without warning, killing ten people, eight of whom were under 21. The event became a symbol of state repression against the labour movement and revealed the contradictions of the Third Republic, which proclaimed liberty and equality while violently suppressing workers. Journalist Séverine condemned the press's dismissal of the female victims as loose-living, and Clemenceau called it a 'monstrous disproportion' between the protest and the repression.",
+   "quote": {
+    "text": "On lit dans Le Temps « qu'au premier rang, et parmi les morts, il y avait, on peut bien le dire maintenant, des femmes de mœurs fort légères ».",
+    "translation_en": "One reads in Le Temps 'that in the front row, and among the dead, there were, one may now say, women of very loose morals.'",
+    "locator": "Point de passage — 1er mai 1891 - La fusillade de Fourmies — https://www.lelivrescolaire.fr/page/6894500 (Doc. 3, manuel p. 208)"
+   },
+   "themes": [
+    "justice-cry",
+    "martyrdom"
+   ],
+   "emphasis": 5,
+   "framing_notes": "This is the emotional peak of the chapter — one of only two events starred (⋆) on the opening timeline (with the 1900 Exposition otherwise unstarred, Fourmies stands out alongside inventions and CGT founding as the chapter's chosen turning points). The event is taught as a shocking revelation of the Republic's double standards. The inclusion of Séverine's feminist critique (a female journalist mocking Le Temps's cruelty toward the dead) and Clemenceau's condemnation shows multiple perspectives. Maria Blondeau died holding a hawthorn branch, since 1 May was traditionally also a spring festival — a detail the chapter's own image caption preserves.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 7 — Permanences et mutations de la société française jusqu'en 1914 (pp. 194-212)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "1re",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-immigration-xenophobia",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "Immigration and xenophobia in the Third Republic",
+    "local": "L'immigration et la xénophobie sous la Troisième République"
+   },
+   "date": {
+    "start": 1870,
+    "end": 1914,
+    "precision": "era",
+    "display": "1870-1914"
+   },
+   "location": [
+    "France",
+    "especially Lille, Marseille, and mining regions"
+   ],
+   "actors": [
+    "Marie Curie",
+    "General Mac-Mahon",
+    "Italian workers",
+    "Belgian miners"
+   ],
+   "summary_as_taught": "France experienced a surge of immigration, mainly from Belgium, Italy, Germany and Spain, driven by economic crises and demographic transitions. Immigrants were essential to the economy, particularly in mining and industry, but they faced suspicion, xenophobia, and violence. In 1893, French salt-workers at Aigues-Mortes killed several Italian workers — the chapter is careful to note this is not read simply as sudden racism, but as violence over jobs and politics for which nationality served as the justification. The 1912 law forcing 'nomads' to carry anthropometric cards illustrates the same drift from suspicion toward control. Integration was possible, as shown by figures like Marie Curie, but discrimination was widespread.",
+   "quote": {
+    "text": "À mort, les Borains ! pas d'étrangers chez nous !",
+    "translation_en": "Death to the Borains! No foreigners in our midst!",
+    "locator": "Cours — L'immigration et la place des étrangers — https://www.lelivrescolaire.fr/page/6894544 (Doc. 2, manuel p. 210)"
+   },
+   "themes": [
+    "critical-eye",
+    "immigrant-exclusion"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The chapter treats immigration as both a labour necessity and a source of conflict, and explicitly historicizes the concept itself: 'immigration' as a category is dated to France's first specific census of foreigners in 1891. Its Aigues-Mortes 'Repères' box models source-criticism directly for students, overturning the 'sudden racism' reading in favor of economic and political motive with nationality as pretext. The Zola quote (Germinal, a novel, not a period newspaper) vividly captures mob hostility toward foreign miners — an unusual choice of a literary rather than documentary source for this cours. Divergence-watch: the themes_proposed candidate 'immigrant-exclusion' matches the same free-form tag already on the US lane's Chinese Exclusion Act event (us-chinese-exclusion-act) — a genuine 2-country candidate now.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 7 — Permanences et mutations de la société française jusqu'en 1914 (pp. 194-212)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "1re",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-women-struggles",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "Women's struggles and discriminations in the Belle Époque",
+    "local": "Les femmes, entre luttes et discriminations"
+   },
+   "date": {
+    "start": 1870,
+    "end": 1914,
+    "precision": "era",
+    "display": "1870-1914"
+   },
+   "location": [
+    "France"
+   ],
+   "actors": [
+    "Hubertine Auclert",
+    "Jeanne Chauvin",
+    "Madeleine Pelletier",
+    "Louise Victoire Daubié"
+   ],
+   "summary_as_taught": "Women were essential workers in fields, factories and homes, but faced entrenched legal and social discrimination. The Napoleonic Civil Code placed them under male authority, and until 1907 they could not vote, be elected, or control their own wages. Educational reforms like the Camille Sée law (1880) opened secondary schooling for girls, but curricula reinforced domestic roles. Feminist movements grew, inspired by British and American suffragettes, with figures like Hubertine Auclert organising tax strikes and Madeleine Pelletier pushing for political equality inside socialist parties.",
+   "quote": {
+    "text": "Ne pas parler trop haut, ne pas faire de grands gestes, ne pas accaparer l'attention des gens […].",
+    "translation_en": "Not to speak too loudly, not to make grand gestures, not to monopolise people's attention...",
+    "locator": "Cours — Les femmes, entre luttes et discriminations — https://www.lelivrescolaire.fr/page/6894559 (Doc. 2, manuel p. 212)"
+   },
+   "themes": [
+    "women-rising",
+    "justice-cry"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter presents women's condition as a key contradiction of the Republic: the proclamation of universal suffrage excluded half the population. It highlights both the slow progress (more women in education and professions) and the persistent patriarchal structures. The quote from a moral instruction manual for girls illustrates the gendered expectations girls were taught even as women like Auclert campaigned ('Si nous ne comptons pas, pourquoi nous compte-t-on ?' — 'if we don't count, why are we counted [in the census]?'). A closing 'Écho des temps' box explicitly draws a line from this era's feminism to #MeToo (2017) and the Women's March (2018) — the chapter's most direct present-day connection anywhere.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 7 — Permanences et mutations de la société française jusqu'en 1914 (pp. 194-212)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "1re",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-ferry-clemenceau-debate",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "The Republican Debate on Colonial Expansion (Ferry vs. Clemenceau, 1885)",
+    "local": "Le débat républicain sur l'expansion coloniale (Ferry contre Clemenceau, 1885)"
+   },
+   "date": {
+    "start": 1885,
+    "precision": "day",
+    "display": "30 July 1885"
+   },
+   "location": [
+    "Chamber of Deputies, Paris"
+   ],
+   "actors": [
+    "Jules Ferry",
+    "Georges Clemenceau"
+   ],
+   "summary_as_taught": "The textbook presents the 1885 parliamentary debate as a foundational moment of France's colonial policy. Jules Ferry justified expansion with economic needs, national grandeur, and a 'civilizing mission,' while Clemenceau condemned it as a violation of the rights of 'inferior races.' The chapter highlights how this debate shaped republican colonialism, balancing ideology and power.",
+   "quote": {
+    "text": "Les races supérieures ont sur les races inférieures un droit qu'elles exercent et ce droit, par une transformation particulière, est en même temps un devoir de civilisation. […] Je ne veux pas juger au fond la thèse qui a été apportée ici et qui n'est autre chose que la proclamation de la primauté de la force sur le droit.",
+    "translation_en": "Superior races have over inferior races a right that they exercise, and this right, by a particular transformation, is at the same time a duty of civilization. [...] I do not wish to judge the substance of the thesis presented here, which is nothing other than the proclamation of the primacy of force over right.",
+    "locator": "Cours — Les conquêtes coloniales (1870-1914) — https://www.lelivrescolaire.fr/page/6990724 (Doc. 2, manuel p. 226)"
+   },
+   "themes": [
+    "justice-cry"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter frames the debate as a split within republicans, not as a critique of colonialism itself. Clemenceau's speech is the chapter's ONLY document here — Ferry's 'superior races' doctrine survives solely as Clemenceau's own paraphrase, on his way to rejecting it as 'nothing other than the primacy of force over right.' The narrative emphasizes that colonial expansion ultimately prevailed regardless.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 8 — Métropole et colonies (pp. 222-240)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "1re",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-berlin-conference",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "The Berlin Conference and the Partition of Africa (1884-1885)",
+    "local": "La conférence de Berlin et le partage de l'Afrique (1884-1885)"
+   },
+   "date": {
+    "start": 1884,
+    "end": 1885,
+    "precision": "year",
+    "display": "1884-1885"
+   },
+   "location": [
+    "Berlin, Germany"
+   ],
+   "actors": [
+    "European colonial powers"
+   ],
+   "summary_as_taught": "The textbook treats the Berlin Conference as the moment when European powers formalized the scramble for Africa. France participated in defining rules for colonization, resulting in the near-complete partitioning of the continent by 1914. The chapter emphasizes that this was a competitive process driven by powers still barely familiar with the continent they were dividing.",
+   "quote": {
+    "text": "Lors de la conférence de Berlin (1885), ces puissances définissent les règles de partage du continent africain, presque entièrement colonisé en 1914.",
+    "translation_en": "At the Berlin Conference (1885), these powers defined the rules for sharing the African continent, almost entirely colonized by 1914.",
+    "locator": "Cours — Les conquêtes coloniales (1870-1914) — https://www.lelivrescolaire.fr/page/6990724 (manuel p. 226)"
+   },
+   "themes": [],
+   "emphasis": 3,
+   "framing_notes": "The textbook presents the conference as a European affair driven by 'convoitises' (covetousness) for a continent it calls 'encore mal connue' (still little known) — the focus is on the diplomatic mechanism of partition, with no African party mentioned as present or consulted.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 8 — Métropole et colonies (pp. 222-240)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "1re",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-fashoda-crisis",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "The Fashoda Crisis (1898): A Franco-British Imperial Confrontation",
+    "local": "La crise de Fachoda (1898) : une confrontation impériale franco-britannique"
+   },
+   "date": {
+    "start": 1898,
+    "precision": "month",
+    "display": "September 1898"
+   },
+   "location": [
+    "Fashoda, Sudan"
+   ],
+   "actors": [
+    "Commandant Marchand",
+    "Herbert Kitchener",
+    "French government",
+    "British government"
+   ],
+   "summary_as_taught": "The chapter presents Fashoda as the peak of Franco-British imperial rivalry: Britain's Cairo-to-Cape railway ambition met France's own Dakar-to-Djibouti axis. French and British expeditions met in Sudan in September 1898, each claiming territory, leading to a crisis that nearly caused war and brought public opinion on both sides of the Channel to a fever pitch. The French government ultimately recalled Marchand, a humiliation that underscored Britain's dominance in Africa and fueled French resentment.",
+   "quote": {
+    "text": "Les Anglais, comme des gens rencontrés au coin d'un bois, nous cherchèrent la première querelle venue.",
+    "translation_en": "The English, like people met at the corner of a wood, picked with us the first quarrel that came along.",
+    "locator": "Point de passage — 1898 - Fachoda, le choc des impérialismes — https://www.lelivrescolaire.fr/page/6990733 (Doc. 4, manuel p. 228)"
+   },
+   "themes": [
+    "defeat-reckoning"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter uses contemporary sources to show the war scare and public anger on both sides — including a German rector's hope that France and Germany's 'two great Germanic races' might one day unite against 'the Anglo-Saxon races,' printed in the very same French press excerpt. It emphasizes France's diplomatic isolation and the need for allies, subtly linking to the alliances that would follow.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 8 — Métropole et colonies (pp. 222-240)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "1re",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-code-indigenat",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "The Code de l'Indigénat (1887): Legal Discrimination in the Colonies",
+    "local": "Le Code de l'indigénat (1887) : une discrimination légale dans les colonies"
+   },
+   "date": {
+    "start": 1887,
+    "precision": "year",
+    "display": "1887 (extended to all colonies)"
+   },
+   "location": [
+    "French colonies (Algeria, Africa, Indochina)"
+   ],
+   "actors": [
+    "Charles Depincé (defender)",
+    "Émile Larcher (critic)",
+    "French colonial administrators",
+    "indigenous populations"
+   ],
+   "summary_as_taught": "The textbook describes the Code de l'indigénat as a key tool of colonial domination that allowed administrators to punish 'natives' without trial for a list of 27 special infractions (from failing to pay taxes on time to disrespecting an official). It was justified as necessary for security but created a dual legal system, not abolished until 1946. The chapter stages an actual 1912 exchange between a defender, Charles Depincé, and a critic, Émile Larcher, in the same journal.",
+   "quote": {
+    "text": "On inscrit au fronton de nos monuments la devise républicaine liberté, égalité, fraternité. Mais on leur inflige l'internement, on les frappe de peines disciplinaires, on leur fait payer de lourds impôts.",
+    "translation_en": "We inscribe on the pediment of our monuments the republican motto liberty, equality, fraternity. But we subject them to internment, we strike them with disciplinary punishments, we make them pay heavy taxes.",
+    "locator": "Point de passage — 1887 - Le Code de l'indigénat est généralisé à toutes les colonies — https://www.lelivrescolaire.fr/page/6990753 (Doc. 4, manuel p. 232)"
+   },
+   "themes": [
+    "justice-cry"
+   ],
+   "emphasis": 5,
+   "framing_notes": "This is the chapter's most heavily documented topic (five separate primary sources: the actual 1875 Algiers infraction list, Depincé's defense, Larcher's rebuttal, and a petition from 51 French colonists themselves protesting the Code's abuses in Madagascar). Depincé's own argument is that conquest itself, not racial difference, grounds France's 'incontestable right' to rule as it sees fit — a claim Larcher answers by pointing directly at the gap between the Republic's own motto and its colonial practice.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 8 — Métropole et colonies (pp. 222-240)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "1re",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-saigon-colonial-city",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "Saïgon: A Model Colonial City (1859-1914)",
+    "local": "Saïgon, ville coloniale (1859-1914)"
+   },
+   "date": {
+    "start": 1859,
+    "end": 1914,
+    "precision": "decade",
+    "display": "1859-1914"
+   },
+   "location": [
+    "Saïgon, Cochinchina (southern Vietnam)"
+   ],
+   "actors": [
+    "French colonists",
+    "indigenous Vietnamese",
+    "Chinese residents of Saigon",
+    "Monseigneur Colombert (bishop)"
+   ],
+   "summary_as_taught": "Saïgon is presented as the 'pearl of the Far East,' a showcase of French colonial power. The chapter describes its architecture, such as the cathedral modeled on Notre-Dame de Paris, and its social segregation. It highlights the city's economic role and the exoticism that fascinated Europeans, while also noting the underlying domination.",
+   "quote": {
+    "text": "C'était une nuit de Saïgon, étincelante d'étoiles, chaude comme un jour d'été occidental. […] Européens, Français surtout, coudoyant l'indigène avec une insolence bienveillante de conquérants.",
+    "translation_en": "It was a night in Saigon, sparkling with stars, warm as a Western summer day. [...] Europeans, French above all, rubbing shoulders with the native with the benevolent insolence of conquerors.",
+    "locator": "Point de passage — Saïgon, ville coloniale — https://www.lelivrescolaire.fr/page/6990794 (Doc. 2, manuel p. 238)"
+   },
+   "themes": [
+    "critical-eye"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter uses a Goncourt Prize-winning novel (Claude Farrère's Les Civilisés, 1905) to evoke the atmosphere of Saïgon, but its own chosen excerpt is double-edged — 'the benevolent insolence of conquerors' is close to self-indictment. The bishop's 1880 inauguration speech for the cathedral is paired alongside it to show the religious register of the same 'civilizing' claim: only 24,000 Europeans lived across all of Annam, Tonkin and Cochinchina by 1913, concentrated in Saïgon and Hanoï.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 8 — Métropole et colonies (pp. 222-240)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "1re",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
+  },
+  {
+   "id": "fr-madagascar-conquest",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "The Conquest of Madagascar and the Exile of Queen Ranavalona III (1883-1917)",
+    "local": "La conquête de Madagascar et l'exil de la reine Ranavalona III (1883-1917)"
+   },
+   "date": {
+    "start": 1883,
+    "end": 1917,
+    "precision": "year",
+    "display": "1883-1917"
+   },
+   "location": [
+    "Madagascar",
+    "Réunion",
+    "Algiers"
+   ],
+   "actors": [
+    "Queen Ranavalona III",
+    "General Gallieni"
+   ],
+   "summary_as_taught": "The chapter describes Madagascar's conquest as a violent process — among the examples the chapter gives of colonization producing 'massacres' and 'forced population displacement' — met with fierce local resistance. Queen Ranavalona III, the last sovereign, took the throne in 1883 while her country was already fighting the French; deposed in 1895 once Madagascar became a French colony under General Gallieni, she was exiled first to Réunion, then to Algiers, where she died in 1917. Her remains were only repatriated to Madagascar in 1938.",
+   "quote": {
+    "text": "La reine, déchue en 1895, est contrainte à l'exil à La Réunion, puis à Alger où elle meurt en 1917.",
+    "translation_en": "The queen, deposed in 1895, was forced into exile in Réunion, then in Algiers, where she died in 1917.",
+    "locator": "Cours — La colonisation contestée — https://www.lelivrescolaire.fr/page/6990806 (Repères, manuel p. 240)"
+   },
+   "themes": [],
+   "emphasis": 4,
+   "framing_notes": "The chapter focuses on the French perspective of conquest, but the queen's decades-long exile and the 1938 repatriation of her remains are recorded factually, without further comment — a quiet acknowledgment left for the reader to weigh. General Gallieni's own 1899 'association' speech to the Malagasy elsewhere in the chapter ('we call on all Malagasy to help us in the work of civilization and colonization') dates from after her deposition, addressed to the population she had ruled.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 8 — Métropole et colonies (pp. 222-240)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "1re",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-colonisation-contestee-resistances",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "Colonization Contested: Resistance at Home and in the Colonies",
+    "local": "La colonisation contestée"
+   },
+   "date": {
+    "start": 1871,
+    "end": 1911,
+    "precision": "era",
+    "display": "1871-1911"
+   },
+   "location": [
+    "France",
+    "Algeria",
+    "Dahomey",
+    "New Caledonia",
+    "Tunisia"
+   ],
+   "actors": [
+    "Béhanzin (King of Dahomey)",
+    "Samory Touré",
+    "Hubertine Auclert",
+    "the Jeunes Algériens movement",
+    "the Socialist International"
+   ],
+   "summary_as_taught": "Colonization faced opposition on multiple fronts. In the colonies, local sovereigns like King Béhanzin of Dahomey and Samory Touré in West Africa fought French troops to a temporary standstill, while rural uprisings against forced labor, taxation, and land seizure — the 1871 el-Mokrani revolt in Algeria and the 1871 Kanak revolt in New Caledonia among them — were suppressed. In the metropole, liberal economists questioned the cost of empire, socialists condemned imperialism as capitalism's 'highest stage,' and 'indigénophile' writers denounced colonial violence and racism. A new generation of colonized elites, educated in French schools, organized reformist movements like the Jeunes Algériens demanding equal rights; when reform failed, nationalist movements demanding independence grew, forcing Tunisia under a state of siege by 1911.",
+   "quote": {
+    "text": "Pourquoi les arabes, qui représentent par leur nombre le dixième des habitants de la France, n'auraient‑ils pas leur place au Parlement ? […] Leur exclusion politique, en les rabaissant socialement, les écrase économiquement.",
+    "translation_en": "Why should Arabs, who by their numbers represent a tenth of France's population, not have their place in Parliament? [...] Their political exclusion, by lowering them socially, crushes them economically.",
+    "locator": "Cours — La colonisation contestée — https://www.lelivrescolaire.fr/page/6990806 (Doc. 2, manuel p. 240)"
+   },
+   "themes": [
+    "justice-cry",
+    "liberation"
+   ],
+   "emphasis": 4,
+   "framing_notes": "This is the chapter's fullest airing of colonized and metropolitan opposition together — armed resistance, rural uprisings, socialist and liberal-economist critique, and the first stirrings of colonized nationalism are given their own numbered lesson, distinct from the more triumphal register of the chapter's first three lessons. The quoted author, Hubertine Auclert, is the same suffragist who organized France's 1880 tax strike for women's votes (taught in this book's Ch. 7) — here turning her advocacy toward Algerians' exclusion from Parliament, a notable throughline between two of this textbook's own justice movements. Divergence-watch: Béhanzin's and Samory Touré's resistance wars are, naturally, founding national narratives in their own countries' books; this chapter frames them only as 'temporary' setbacks for France.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 8 — Métropole et colonies (pp. 222-240)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "1re",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-sarajevo-outbreak",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "The Assassination at Sarajevo and the Outbreak of the Great War",
+    "local": "L'attentat de Sarajevo et le déclenchement de la Grande Guerre"
+   },
+   "date": {
+    "start": 1914,
+    "precision": "month",
+    "display": "Juin-août 1914"
+   },
+   "location": [
+    "Sarajevo",
+    "Europe (Belgium, France, Germany, Austria-Hungary, Russia)"
+   ],
+   "actors": [
+    "Gavrilo Princip",
+    "Franz Ferdinand of Austria",
+    "the European governments"
+   ],
+   "summary_as_taught": "The chapter opens with the assassination of Archduke Franz Ferdinand by Serbian nationalist Gavrilo Princip on June 28, 1914. The system of alliances and the bellicose mood in Europe quickly led to a diplomatic escalation, and by early August Europe was at war. The chapter notes that the war became a world war through colonial troops and multiple fronts.",
+   "quote": {
+    "text": "Le 28 juin 1914, l'héritier du trône d'Autriche‑Hongrie François‑Ferdinand et son épouse sont assassinés à Sarajevo par un nationaliste serbe, Gavrilo Prinzip.",
+    "translation_en": "On June 28, 1914, the heir to the throne of Austria-Hungary, Franz Ferdinand, and his wife are assassinated in Sarajevo by a Serbian nationalist, Gavrilo Princip.",
+    "locator": "Ouverture — Un embrasement mondial et ses grandes étapes — https://www.lelivrescolaire.fr/page/7035871 (manuel p. 252)"
+   },
+   "themes": [],
+   "emphasis": 4,
+   "framing_notes": "The chapter frames the assassination as the spark but emphasizes the underlying tensions and alliance systems. It also notes the globalization of the war from the start through colonial involvement.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 9 — Un embrasement mondial et ses grandes étapes",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "1re",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "wwi",
+    "wikidata": "Q361"
+   }
+  },
+  {
+   "id": "fr-tannenberg-marne",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "The Battles of Tannenberg and the Marne (August-September 1914)",
+    "local": "Les batailles de Tannenberg et de la Marne (août-septembre 1914)"
+   },
+   "date": {
+    "start": 1914,
+    "end": 1914,
+    "precision": "month",
+    "display": "Août-septembre 1914"
+   },
+   "location": [
+    "Tannenberg (East Prussia)",
+    "Marne (France)"
+   ],
+   "actors": [
+    "Joseph Joffre",
+    "the French, German, and Russian armies"
+   ],
+   "summary_as_taught": "The chapter highlights these two battles as representative of the first phase of the war. At Tannenberg, the Germans halted the Russian army, and at the Marne, the French counter-attack saved Paris and stabilized the front. These battles marked the end of the war of movement and the beginning of trench warfare.",
+   "quote": {
+    "text": "À la suite de ces deux batailles, le front se stabilise, les armées s'enterrent dans des tranchées : c'est le début de la guerre de position.",
+    "translation_en": "Following these two battles, the front stabilizes, the armies dig into trenches: it is the beginning of trench warfare.",
+    "locator": "Cours — L'embrasement de l'Europe (1914) — https://www.lelivrescolaire.fr/page/7035930 (manuel p. 256)"
+   },
+   "themes": [],
+   "emphasis": 4,
+   "framing_notes": "The chapter presents these battles as decisive in setting the stalemate. It also mentions the violence against civilians during the German advance in Belgium.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 9 — Un embrasement mondial et ses grandes étapes",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "1re",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "wwi"
+   }
+  },
+  {
+   "id": "fr-dardanelles",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "The Dardanelles Campaign (1915)",
+    "local": "L'offensive des Dardanelles (1915)"
+   },
+   "date": {
+    "start": 1915,
+    "end": 1916,
+    "precision": "month",
+    "display": "Avril 1915 – janvier 1916"
+   },
+   "location": [
+    "Dardanelles (strait)",
+    "Gallipoli (peninsula)"
+   ],
+   "actors": [
+    "Winston Churchill",
+    "French and British colonial troops",
+    "the Ottoman Empire"
+   ],
+   "summary_as_taught": "In 1915, British and French forces, including many colonial troops, landed at Gallipoli to threaten Constantinople. The campaign failed and was one of the great defeats of the Entente. The chapter emphasizes the global nature of the conflict through the participation of ANZAC, Indian, and African troops.",
+   "quote": {
+    "text": "Les Dardanelles sont l'un des plus grands échecs de l'Entente durant la Grande Guerre.",
+    "translation_en": "The Dardanelles are one of the greatest failures of the Entente during the Great War.",
+    "locator": "Point de passage — 1915 - L'offensive des Dardanelles — https://www.lelivrescolaire.fr/page/7041742 (manuel p. 259)"
+   },
+   "themes": [],
+   "emphasis": 3,
+   "framing_notes": "The chapter highlights the colonial dimension and the importance of this battle in the national memory of Australia and New Zealand. Divergence-watch: Turkey's own textbook teaches the same campaign (Çanakkale) as a glorious defence of Istanbul and tags it with the honored-sacrifice spirit; this French telling instead frames Gallipoli as one of the Entente's greatest defeats, with the colonial-troops angle as its throughline rather than martial virtue.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 9 — Un embrasement mondial et ses grandes étapes",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "1re",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "wwi"
+   },
+   "about": [
+    "TR"
+   ]
+  },
+  {
+   "id": "fr-somme",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "The Battle of the Somme (1916)",
+    "local": "La bataille de la Somme (1916)"
+   },
+   "date": {
+    "start": 1916,
+    "end": 1916,
+    "precision": "month",
+    "display": "1er juillet – 18 novembre 1916"
+   },
+   "location": [
+    "Somme (France)"
+   ],
+   "actors": [
+    "French, British, and German soldiers",
+    "Joseph Joffre"
+   ],
+   "summary_as_taught": "The chapter describes the Somme as the deadliest battle of the war. Starting on July 1, 1916, the offensive resulted in tens of thousands of deaths in the first day alone. Despite heavy losses, the front did not break. The battle exemplifies the industrial scale of death and the terrible conditions of trench warfare.",
+   "quote": {
+    "text": "Dès les premiers combats, les morts se comptent par dizaines de milliers.",
+    "translation_en": "From the first combats, the dead number in the tens of thousands.",
+    "locator": "Point de passage — 1916 - La Somme, bataille la plus meurtrière de la guerre — https://www.lelivrescolaire.fr/page/7036009 (manuel p. 264)"
+   },
+   "themes": [
+    "endurance",
+    "never-again"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter uses personal accounts from Ernst Jünger and Louis Barthas to convey the horror. It emphasizes the destructive impact on the landscape and soldiers' humanity.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 9 — Un embrasement mondial et ses grandes étapes",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "1re",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "wwi"
+   }
+  },
+  {
+   "id": "fr-russian-revolutions",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "The Russian Revolutions and the End of the Eastern Front (1917-1918)",
+    "local": "Les révolutions russes et la fin de la guerre à l'Est (1917-1918)"
+   },
+   "date": {
+    "start": 1917,
+    "end": 1918,
+    "precision": "month",
+    "display": "Février 1917 – mars 1918"
+   },
+   "location": [
+    "Russia (Petrograd, Brest-Litovsk)"
+   ],
+   "actors": [
+    "Nicholas II",
+    "Lenin",
+    "Trotsky",
+    "the Bolsheviks",
+    "the soviets"
+   ],
+   "summary_as_taught": "The February Revolution forced the abdication of the Tsar, but the provisional government continued the war. In October, Lenin and the Bolsheviks seized power and signed the Treaty of Brest-Litovsk with Germany, ending the war in the East. The chapter presents the Russian revolutions as a turning point that allowed Germany to focus on the Western Front.",
+   "quote": {
+    "text": "Lénine, un socialiste révolutionnaire exilé en Suisse, rentre en Russie et organise la révolution du 25 octobre qui amène les bolcheviks au pouvoir.",
+    "translation_en": "Lenin, a revolutionary socialist exiled in Switzerland, returns to Russia and organizes the revolution of October 25 that brings the Bolsheviks to power.",
+    "locator": "Cours — Vers la fin de la guerre — https://www.lelivrescolaire.fr/page/7036030 (manuel p. 268)"
+   },
+   "themes": [],
+   "emphasis": 4,
+   "framing_notes": "The chapter presents this as a key development that allowed Germany to focus on the Western Front.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 9 — Un embrasement mondial et ses grandes étapes",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "1re",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "russian-revolution",
+    "wikidata": "Q8729"
+   }
+  },
+  {
+   "id": "fr-kaiserschlacht-armistice",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "The Last German Offensive and the Armistice (Spring-Autumn 1918)",
+    "local": "La Kaiserschlacht et l'armistice (printemps-automne 1918)"
+   },
+   "date": {
+    "start": 1918,
+    "end": 1918,
+    "precision": "month",
+    "display": "21 mars – 11 novembre 1918"
+   },
+   "location": [
+    "Western Front (France, Belgium)",
+    "Rethondes"
+   ],
+   "actors": [
+    "Erich Ludendorff",
+    "Ferdinand Foch",
+    "Wilhelm II",
+    "American, French, British, and German soldiers"
+   ],
+   "summary_as_taught": "In March 1918, the German army launched the Kaiserschlacht offensive, pushing to within 60 km of Paris. However, with fresh American troops, the Allies counter-attacked. Germany's allies collapsed, the Kaiser abdicated, and the armistice was signed on November 11, 1918. The chapter ends with the cessation of hostilities.",
+   "quote": {
+    "text": "C'est à Rethondes, dans son wagon de commandement, que Foch signe avec les Allemands l'armistice le 11 novembre 1918.",
+    "translation_en": "It is at Rethondes, in his command wagon, that Foch signs the armistice with the Germans on November 11, 1918.",
+    "locator": "Cours — Vers la fin de la guerre — https://www.lelivrescolaire.fr/page/7036030 (manuel p. 268)"
+   },
+   "themes": [],
+   "emphasis": 5,
+   "framing_notes": "The chapter emphasizes the role of American troops and the armistice as the end of the fighting.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 9 — Un embrasement mondial et ses grandes étapes",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "1re",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "wwi"
+   }
+  },
+  {
+   "id": "fr-armenian-genocide-1915",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "The Armenian Genocide: the first large-scale genocide of the 20th century",
+    "local": "Le génocide des Arméniens"
+   },
+   "date": {
+    "start": 1915,
+    "end": 1916,
+    "precision": "year",
+    "display": "1915-1916"
+   },
+   "location": [
+    "Eastern Anatolia (Ottoman Empire)",
+    "Deportation routes to Aleppo and the Euphrate valley",
+    "Constantinople"
+   ],
+   "actors": [
+    "Armenian civilian population of the Ottoman Empire (around 2.5 million in 1914)",
+    "Talaat Pasha (Ottoman Minister of the Interior)",
+    "Young Turk leadership",
+    "Kurdish and Ottoman paramilitary forces",
+    "Henry Morgenthau (US Ambassador to Constantinople, 1916)",
+    "Viscount Bryce (British chair of the committee that collected Armenian testimony)"
+   ],
+   "summary_as_taught": "The chapter opens its treatment of civilians as victims with the destruction of a Christian minority inside the Ottoman Empire. Of roughly 2.5 million Armenians living in the empire in 1914, around 1.2 million were killed from 1915 in mass deportations and executions ordered by the Young Turk leadership, framed by the textbook as 'one of the first large-scale genocides of the 20th century.' Two telegrams from Talaat Pasha to the Young Turk party leadership in Aleppo are reproduced verbatim: 'An end must be put to their existence, however criminal the measures, without regard for age or sex.' A woman's testimony collected by Viscount Bryce describes children under fifteen being thrown into the Euphrate and shot as they tried to swim. A closing 'History and memory' box then traces a century of diplomatic non-recognition — Uruguay 1965, United States 1984, European Union 1987, France 2001, Germany 2016 — with the United Kingdom and Israel still refusing the term and Turkey actively contesting it.",
+   "quote": {
+    "text": "« Le gouvernement a décidé de détruire tous les Arméniens résidant en Turquie. Il faut mettre fin à leur existence, aussi criminelles que soient les mesures à prendre. »",
+    "translation_en": "The government has decided to destroy all Armenians residing in Turkey. An end must be put to their existence, however criminal the measures to be taken.",
+    "locator": "Point de passage — Le génocide des Arméniens — https://www.lelivrescolaire.fr/page/7125996 (manuel p. 286)"
+   },
+   "themes": [
+    "never-again",
+    "uprooted"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The Armenian Genocide is positioned as the chapter's opening example of civilian victimhood — singled out in the introductory timeline, then treated in two separate sections (Cours 1 and Point de passage 1). It is the only event given length outside Europe. The framing is openly commemorative: 'premier génocide à grande échelle du XXe siècle,' followed by a century-long recognition timeline in which France's official recognition (January 2001) is presented as a moment of national choice. The chapter does not adjudicate Turkey's denial but presents it as the reason the term remains contested. The Bryce report excerpt is the chapter's emotional peak — the longest unbroken witness testimony anywhere in the chapter. A 1895 British Punch cartoon is used to show that European powers had known about Ottoman persecution of Armenians for decades and chose not to intervene for economic reasons, framing the genocide as a problem of indifference as much as of violence.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 10 — Les sociétés en guerre : des civils acteurs et victimes de la guerre (pp. 280-298)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "1re (première)",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "armenian-genocide-1915",
+    "wikidata": "Q80034"
+   },
+   "about": [
+    "TR"
+   ]
+  },
+  {
+   "id": "fr-civilian-occupation-northern-france",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "Civilian life under German occupation: requisitions, humiliation, and forced labour",
+    "local": "Les civils dans les territoires occupés"
+   },
+   "date": {
+    "start": 1914,
+    "end": 1918,
+    "precision": "era",
+    "display": "1914-1918"
+   },
+   "location": [
+    "Northern France (ten occupied departments)",
+    "Sedan",
+    "Lille",
+    "Belgium"
+   ],
+   "actors": [
+    "Yves Congar (13-year-old schoolboy in Sedan, later the Catholic theologian)",
+    "Léon Trulin (young Lillois executed 7 November 1915 for espionage)",
+    "German occupation forces"
+   ],
+   "summary_as_taught": "After the front stabilised, ten French departments — more than two million people — lived under German occupation for the entire war. The chapter teaches this through three lenses: arbitrary repression (Léon Trulin, shot for passing intelligence to the British via the Netherlands), systematic pillage (food, iron and materials requisitioned to feed the German war effort), and forced labour (civilians deported to camps in East Prussia as hostages, or compelled to work for the occupier under threat of imprisonment). The chapter's most personal document is the wartime journal of Yves Congar, then thirteen, recording the monotony of occupied Sedan — 'a monotonous life, repeating itself every day, continual vexations, insufficient food, no news for three years, weary of always hearing the same noise, the cannon, seeing nothing but Boches, always Boches.' Food was rationed, and civilians survived thanks to aid from neutral countries.",
+   "quote": {
+    "text": "Une vie monotone, se répétant tous les jours, des vexations continuelles, une nourriture insuffisante, sans nouvelles depuis trois ans, las d'entendre toujours le même bruit, le canon, ne voyant que des Boches, toujours des Boches.",
+    "translation_en": "A monotonous life, repeating itself every day, continual vexations, insufficient food, no news for three years, weary of always hearing the same noise, the cannon, seeing nothing but Boches, always Boches.",
+    "locator": "Cours — Les civils, des victimes du conflit — https://www.lelivrescolaire.fr/page/7125995 (manuel p. 284)"
+   },
+   "themes": [
+    "endurance",
+    "common-life"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The Congar journal is the chapter's most personal document — chosen to teach occupation from inside an occupied child's voice. Léon Trulin is presented in a 'Repères' sidebar as both spy and symbol: the price civilians paid for small acts of resistance. The chapter also notes — a rare instance of self-criticism — that French and British propaganda 'exaggerated' German atrocities to 'assimilate the Germans to barbarians,' flagging how propaganda distorts the civilian-victim narrative even as it reports it. A 1914 Louis Raemaekers poster is reproduced to show how the occupation was used to incite hatred of the enemy.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 10 — Les sociétés en guerre : des civils acteurs et victimes de la guerre (pp. 280-298)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "1re (première)",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "wwi"
+   }
+  },
+  {
+   "id": "fr-marie-curie-petite-curie",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "Marie Curie and the Petite Curie: a double Nobel laureate on the Western Front",
+    "local": "Marie Curie, une scientifique engagée dans la Grande Guerre"
+   },
+   "date": {
+    "start": 1914,
+    "end": 1918,
+    "precision": "era",
+    "display": "1914-1918"
+   },
+   "location": [
+    "Western Front (France and Belgium)",
+    "Paris (Curie's logistics base and radiology schools)"
+   ],
+   "actors": [
+    "Marie Curie (Polish-born French physicist, double Nobel laureate — physics 1903, chemistry 1911)",
+    "French army medical service",
+    "M. Vaillant and M. Carpentier (radiology collaborators)"
+   ],
+   "summary_as_taught": "The chapter treats Marie Curie's war as a story of personal mobilisation. Already world-famous for two Nobel prizes, Curie obtained authorisation from the army high command in 1914 to create a fleet of converted ambulances — the 'Petite Curie' — fitted out as mobile radiology units that could X-ray wounded soldiers directly behind the lines. She travelled constantly to hospitals, recruited and trained the first generation of radiological assistants, and helped replace fragile glass plates with sensitised paper, allowing a radiograph in as little as four seconds. In her 1921 memoir La Radiologie et la Guerre she describes the founding impulse: 'Having wished, like so many others, to put myself at the service of national defence... I almost immediately turned to radiology, striving to contribute to organising radiological services notoriously insufficient at the start of the war.' The chapter pairs her with the British chemist Martha Whiteley — who tested mustard gas on her own arm — as the model of the patriotic wartime scientist, and notes the wartime development of radiology and maxillo-facial surgery as one of the war's medical legacies.",
+   "quote": {
+    "text": "Ayant voulu, comme tant d'autres, me mettre au service de la Défense nationale […], je me suis presque aussitôt orientée du côté de la radiologie, m'efforçant de contribuer à l'organisation des services radiologiques notoirement insuffisants au début de la guerre.",
+    "translation_en": "Having wished, like so many others, to put myself at the service of national defence [...], I almost immediately turned to radiology, striving to contribute to organising radiological services that were notoriously insufficient at the start of the war.",
+    "locator": "Point de passage — Marie Curie, une scientifique engagée dans la Grande Guerre — https://www.lelivrescolaire.fr/page/7126008 (manuel p. 290)"
+   },
+   "themes": [
+    "knowledge-quest",
+    "women-rising"
+   ],
+   "emphasis": 5,
+   "framing_notes": "Marie Curie occupies her own 'Point de passage' — given the same weight as the Armenian Genocide and the Midinettes strike. The framing is not 'science during the war' in the abstract, but Curie as moral exemplar: a woman, a foreigner, a double Nobel laureate, who chooses to roll up her sleeves for France. A 'Décentrement' sidebar in the same chapter (on Zewditou, empress of Ethiopia 1916-1930) places Curie's war in implicit dialogue with another rare woman leader of the same years. Curie is used by the textbook as a hinge between the 'civilians as victims' section and the 'civilians as economic and scientific actors' section that follows.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 10 — Les sociétés en guerre : des civils acteurs et victimes de la guerre (pp. 280-298)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "1re (première)",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "wwi"
+   }
+  },
+  {
+   "id": "fr-war-economy-dirigisme",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "The war economy: loans, factory conversion and the rise of dirigisme",
+    "local": "La mobilisation économique et scientifique des pays belligérants"
+   },
+   "date": {
+    "start": 1914,
+    "end": 1918,
+    "precision": "era",
+    "display": "1914-1918"
+   },
+   "location": [
+    "France (Renault, Citroën, shell factories)",
+    "Britain",
+    "Germany",
+    "United States (Europe's main supplier and creditor)"
+   ],
+   "actors": [
+    "Louis Renault (converted his automobile factories to tanks and aero-engines)",
+    "André Citroën (retooled his Paris quai de Javel factory for shells — 40,000 shells a day by 1918, inspired by Ford)",
+    "French state (night shifts, 14-hour day, recall of skilled workers from the front)",
+    "American banks and suppliers"
+   ],
+   "summary_as_taught": "Total war required total production. The chapter teaches the economic transformation through three movements: the shortage of cash (states turned to national loans and monetary inflation, with the United States becoming Europe's main supplier and creditor); the conversion of peacetime industry (Renault to tanks and aero-engines, Citroën to shells, with France manufacturing six million bullets a day by 1918); and the rise of state dirigisme — the French government generalised night shifts, lengthened the working day to fourteen hours, called skilled workers back from the front, and funded strategic industries. The chapter makes an explicit point about legacy: 'this experience of dirigisme left, after the war, deep traces in the economic policies of most states.'",
+   "quote": {
+    "text": "En 1918, la France fabrique six millions de balles par jour.",
+    "translation_en": "In 1918, France was producing six million bullets a day.",
+    "locator": "Cours — La mobilisation économique et scientifique des pays belligérants — https://www.lelivrescolaire.fr/page/7126004 (manuel p. 288)"
+   },
+   "themes": [],
+   "emphasis": 3,
+   "framing_notes": "This is the chapter's structural event — the moment when the textbook shifts from civilians as victims to civilians as economic actors. The phrase 'économie de guerre' is introduced here, and dirigisme is taught as a war-born innovation whose post-1918 legacy shaped European economies for the rest of the century. Renault and Citroën are framed as evidence that 'civilian' industrialists became central to the war machine; their factories are presented as a second front. The unit also covers wartime science (chemistry, physics, medical advances) and reports the death of roughly 12 million horses and mules, framing the war as the threshold of mechanised industrial warfare.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 10 — Les sociétés en guerre : des civils acteurs et victimes de la guerre (pp. 280-298)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "1re (première)",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "themes_proposed": [
+    "total-war-mobilization"
+   ],
+   "alignment": {
+    "global_key": "wwi"
+   }
+  },
+  {
+   "id": "fr-propagande-bourrage-de-crane",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "Propaganda, censorship and the 'bourrage de crâne'",
+    "local": "Propagande et censure"
+   },
+   "date": {
+    "start": 1914,
+    "end": 1918,
+    "precision": "era",
+    "display": "1914-1918"
+   },
+   "location": [
+    "France (Paris, army postal control)",
+    "Germany",
+    "Occupied territories (German-controlled press in French)"
+   ],
+   "actors": [
+    "French government censors nicknamed 'Anastasie'",
+    "Section cinématographique de l'armée",
+    "Maurice and Jeanne Maréchal (founders of Le Canard enchaîné, 10 September 1915)",
+    "Patrick Eveno (historian of the French press, interviewed for the digital extension)"
+   ],
+   "summary_as_taught": "The chapter's third 'Cours' treats propaganda as the third pillar of total war, after civilian victimhood and economic mobilisation. It distinguishes the early 'bourrage de crâne' — French newspapers in August 1914 claiming that German bullets 'passed through flesh without tearing anything,' that 80% of shells failed to explode, that soldiers now 'laughed at machine-gun fire' — from longer-term hate propaganda (the Germans as 'beasts' or 'barbarians' in the Entente press; 'God punish England' as a German slogan). The home front was managed through the press (the French decree of 2 August 1914 suspended press freedom; censors could blank entire columns), through multisupport imagery (posters, postcards, cinema, militarist toys for children) and through military postal control, which read soldiers' letters and destroyed or censored any containing sensitive or pacifist content. In September 1915, amid this silence, Le Canard enchaîné was founded to denounce the lies.",
+   "quote": {
+    "text": "« Les balles allemandes ne sont pas dangereuses : elles traversent les chairs de part en part sans faire aucune déchirure. »",
+    "translation_en": "German bullets are not dangerous: they pass through flesh from side to side without making any tear.",
+    "locator": "Cours — Propagande et censure — https://www.lelivrescolaire.fr/page/7126010 (manuel p. 292)"
+   },
+   "themes": [
+    "critical-eye"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter's distinctive teaching is that democracies — not only authoritarian states — suppressed press freedom and waged information warfare. French press freedom is suspended by decree on 2 August 1914 and not formally restored during the war. The vocabulary box defines propaganda neutrally ('techniques of persuasion aiming to spread an idea or doctrine in public opinion') rather than as inherently false; the false dimension is concentrated in the specific term 'bourrage de crâne.' The founding of Le Canard enchaîné is presented as a small but symbolic act of journalistic resistance — a thread the textbook will pick up again in later chapters on 20th-century press history. Children's toys and games are explicitly listed as a propaganda vector, signalling that the mobilisation of minds reaches into the most ordinary objects of domestic life.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 10 — Les sociétés en guerre : des civils acteurs et victimes de la guerre (pp. 280-298)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "1re (première)",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "wwi"
+   }
+  },
+  {
+   "id": "fr-midinettes-strike-1917",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "The 1917 Midinettes strike: Parisian seamstresses demand pay, peace and dignity",
+    "local": "La grève des midinettes"
+   },
+   "date": {
+    "start": 1917,
+    "end": 1917,
+    "precision": "month",
+    "display": "May-June 1917"
+   },
+   "location": [
+    "Paris (couture and textile workshops)",
+    "Other French cities (the strike inspired copycat movements, including by gendarmes in the Basque Country)"
+   ],
+   "actors": [
+    "Midinettes (young Parisian seamstresses in the couture workshops)",
+    "Feminist activists who joined the movement",
+    "L'Ouest-Éclair and La Gazette de Biarritz-Bayonne (press coverage)",
+    "Jean Mauris (lyricist of Les Tourneuses d'obus, 1917)"
+   ],
+   "summary_as_taught": "In May 1917, Parisian textile workers — nicknamed the midinettes — went on strike for wage increases and better working conditions, then escalated their movement with pacifist slogans that voiced the exhaustion of a war now in its fourth year. Feminist activists joined the strike to push political demands. The midinettes won after several weeks, and L'Ouest-Éclair called it 'incontestably a victory of feminism... above all a workers' victory.' The chapter pairs this strike with earlier 1916 actions (the women of the Dion-Bouton factories, who wrote 'we refuse to be a burden to our husbands when they return, if they return') to show that the midinettes' victory was the culmination of a longer female strike wave. The closing comparison is the chapter's quiet political sting: women obtained the vote in Britain (February 1918), Germany and Austria (November 1918) — but in France, not until 1944.",
+   "quote": {
+    "text": "Il ne faut pas médire des midinettes. Il n'est pas d'un bon esprit de les taxer de frivolité parce qu'elles travaillent dans les robes, qu'elles sont jeunes et jolies et qu'elles se parent d'un bouquet en riant, joyeuses, à la vie.",
+    "translation_en": "One must not speak ill of the midinettes. It shows no good spirit to tax them with frivolity just because they work on dresses, are young and pretty, and adorn themselves with a nosegay, laughing, joyful, facing life.",
+    "locator": "Point de passage — Les grèves de 1917 : la grève des midinettes — https://www.lelivrescolaire.fr/page/7126014 (manuel p. 296)"
+   },
+   "themes": [
+    "women-rising",
+    "justice-cry",
+    "common-life"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The midinettes strike is given its own 'Point de passage' — the only such treatment given to a labour event in the chapter. The textbook frames it as the moment when the 'army of the rear' — the women workers — began to make political claims of their own, including pacifist ones. The 1917 song Les Tourneuses d'obus ('We are not useless / We are not shirkers, / Our arms are in the oil / We are tough at the job') is used as a counterpoint to the official press line. The closing comparison of voting rights (Britain and Germany 1918, France 1944) is the chapter's quietest but sharpest political observation: the country whose civilians paid the heaviest occupation price was also the slowest to translate women's wartime contribution into political rights. A small 'Bac méthode' sidebar turns the L'Ouest-Éclair article into an exam exercise — a hint that this event is also exam-relevant.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 10 — Les sociétés en guerre : des civils acteurs et victimes de la guerre (pp. 280-298)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "1re (première)",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "wwi"
+   }
+  },
+  {
+   "id": "fr-traite-de-versailles",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "The Signing of the Treaty of Versailles",
+    "local": "Signature du traité de Versailles"
+   },
+   "date": {
+    "start": 1919,
+    "precision": "day",
+    "display": "28 June 1919"
+   },
+   "location": [
+    "Versailles, France"
+   ],
+   "actors": [
+    "Allied and Associated Powers",
+    "Germany"
+   ],
+   "summary_as_taught": "The Treaty of Versailles, signed on 28 June 1919 in the Hall of Mirrors, imposed severe conditions on Germany, including territorial losses, military restrictions, and reparations of 132 billion gold marks. Germany was forced to accept sole responsibility for the war under Article 231. The treaty was negotiated by the victors without German participation, sowing deep resentment.",
+   "quote": {
+    "text": "Les gouvernements alliés et associés déclarent et l'Allemagne reconnaît que l'Allemagne et ses alliés sont responsables, pour les avoir causés, de toutes les pertes et de tous les dommages subis par les gouvernements alliés et associés et leurs nationaux en conséquence de la guerre.",
+    "translation_en": "The Allied and Associated Governments declare and Germany acknowledges that Germany and her allies are responsible, for having caused them, for all losses and damages suffered by the Allied and Associated Governments and their nationals as a consequence of the war.",
+    "locator": "Point de passage 1 — 1919‑1923 - Les traités de paix — https://www.lelivrescolaire.fr/page/7110326 (manuel p. 314)"
+   },
+   "themes": [
+    "one-earth"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter presents the treaty as a 'diktat' that humiliated Germany, but also as an attempt to establish a lasting peace through the League of Nations. The quote emphasizes the war-guilt clause as a source of later tensions.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 11 — Sortir de la guerre : la tentative de construction d’un ordre des nations démocratiques (pp. 306-323)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "1re",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "wwi"
+   }
+  },
+  {
+   "id": "fr-societe-des-nations",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "Creation of the League of Nations",
+    "local": "Création de la Société des Nations"
+   },
+   "date": {
+    "start": 1920,
+    "precision": "year",
+    "display": "1920 (first assembly)"
+   },
+   "location": [
+    "Geneva, Switzerland"
+   ],
+   "actors": [
+    "Woodrow Wilson",
+    "Allied powers",
+    "Member states"
+   ],
+   "summary_as_taught": "The League of Nations was created by the Treaty of Versailles in 1919 and began operations in 1920, with the goal of maintaining peace through collective security and disarmament. Its Covenant required members to submit disputes to arbitration and to break relations with any state that resorted to war. However, the United States never joined, and the League lacked enforcement power.",
+   "quote": {
+    "text": "Les membres de la Société s'engagent à respecter et à maintenir contre toute agression extérieure l'intégrité territoriale et l'indépendance politique présente de tous les membres de la Société.",
+    "translation_en": "The Members of the League undertake to respect and preserve as against external aggression the territorial integrity and existing political independence of all Members of the League.",
+    "locator": "Cours 2 — De la guerre à la paix (1919‑1923) — https://www.lelivrescolaire.fr/page/7087553 (manuel p. 312)"
+   },
+   "themes": [
+    "one-earth"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter highlights the League as a pioneering international institution but notes its failures, particularly the absence of the US and its inability to prevent future conflicts. The spirit of 'one-earth' is tempered by the reality of power politics.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 11 — Sortir de la guerre : la tentative de construction d’un ordre des nations démocratiques (pp. 306-323)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "1re",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "wwi"
+   }
+  },
+  {
+   "id": "fr-soldat-inconnu",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "Burial of the Unknown Soldier",
+    "local": "Inhumation du soldat inconnu"
+   },
+   "date": {
+    "start": 1920,
+    "precision": "day",
+    "display": "11 November 1920"
+   },
+   "location": [
+    "Arc de Triomphe, Paris"
+   ],
+   "actors": [
+    "French government",
+    "Henry de Jouvenel",
+    "Unknown Soldier"
+   ],
+   "summary_as_taught": "On 11 November 1920, the body of an unidentified French soldier was buried under the Arc de Triomphe to honor the millions of war dead. The choice of location was politically contested: the left preferred the Panthéon, while the right and army favored the Arc de Triomphe. The tomb became a major lieu de mémoire, symbolizing national sacrifice and grief.",
+   "quote": {
+    "text": "C'est lui, l'inconnu, l'anonyme, le simple soldat, qui donne tout son sens à l'Arc de triomphe.",
+    "translation_en": "It is he, the unknown, the anonymous, the simple soldier, who gives all its meaning to the Arc de Triomphe.",
+    "locator": "Point de passage 2 — 1920 - Le soldat inconnu et les enjeux mémoriels — https://www.lelivrescolaire.fr/page/7123254 (manuel p. 318)"
+   },
+   "themes": [
+    "heroism",
+    "sacrifice",
+    "never-again"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter presents this as a deeply emotional national moment, emphasizing the political debate over the location and the universal significance of honoring the anonymous soldier. It is taught as the centerpiece of post-war memory.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 11 — Sortir de la guerre : la tentative de construction d’un ordre des nations démocratiques (pp. 306-323)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "1re",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "wwi"
+   }
+  },
+  {
+   "id": "fr-bilan-guerre",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "Human and Material Toll of the War",
+    "local": "Le bilan humain et matériel de la guerre"
+   },
+   "date": {
+    "start": 1914,
+    "end": 1919,
+    "precision": "era",
+    "display": "1914–1919 (incl. the Spanish flu)"
+   },
+   "location": [
+    "Europe, especially France, Germany, Russia"
+   ],
+   "actors": [
+    "10 million dead soldiers",
+    "21 million wounded",
+    "civilian victims",
+    "Spanish flu pandemic"
+   ],
+   "summary_as_taught": "The war caused almost 10 million military deaths and 21 million wounded. The Spanish flu of 1918-1919 killed 25 to 40 million globally. Landscapes were devastated: the 'zone rouge' in France contained unexploded shells and toxic chemicals, requiring centuries to clear. The physical and psychological scars, including 'gueules cassées' and post-traumatic stress, shaped post-war societies.",
+   "quote": {
+    "text": "Sur les 25 malades, 17 moururent : horrible mortalité.",
+    "translation_en": "Of the 25 patients, 17 died: horrible mortality.",
+    "locator": "Cours 1 — Le bilan humain et matériel de la guerre — https://www.lelivrescolaire.fr/page/7074409 (manuel p. 310)"
+   },
+   "themes": [
+    "never-again",
+    "endurance"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter stresses the unprecedented scale of death and destruction, using statistics and personal testimony. The zone rouge is a lasting physical reminder. The Spanish flu is included as a global catastrophe that compounded the war's toll.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 11 — Sortir de la guerre : la tentative de construction d’un ordre des nations démocratiques (pp. 306-323)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "1re",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "wwi"
+   }
+  },
+  {
+   "id": "fr-nansen-passport",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "The Nansen Passport for Refugees",
+    "local": "Le passeport Nansen"
+   },
+   "date": {
+    "start": 1922,
+    "precision": "year",
+    "display": "1922"
+   },
+   "location": [
+    "Geneva, Switzerland; Europe"
+   ],
+   "actors": [
+    "Fridtjof Nansen",
+    "High Commission for Refugees",
+    "refugees from Russian and Ottoman empires"
+   ],
+   "summary_as_taught": "In 1922, the Nansen passport, a certificate of identity, was created for the stateless refugees fleeing the Russian and Ottoman empires. About 450,000 such passports were issued. The initiative was led by Fridtjof Nansen of Norway, appointed by the League of Nations. The passport allowed refugees to travel and resettle, but the problem of statelessness persisted.",
+   "quote": {
+    "text": "Ils constituent les débris humains de la catastrophe européenne, qui ont été recueillis par d'autres pays que le leur.",
+    "translation_en": "They constitute the human debris of the European catastrophe, who have been taken in by countries other than their own.",
+    "locator": "Point de passage 3 — 1922 ‑ Le passeport Nansen et la question des apatrides — https://www.lelivrescolaire.fr/page/7249067 (manuel p. 322)"
+   },
+   "themes": [
+    "one-earth",
+    "uprooted"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter frames the Nansen passport as a humanitarian breakthrough, but also highlights the stigma and hardship faced by refugees. It is taught as an early international response to statelessness, with lasting relevance.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 11 — Sortir de la guerre : la tentative de construction d’un ordre des nations démocratiques (pp. 306-323)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "1re",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "wwi"
+   },
+   "about": [
+    "TR"
+   ]
+  },
+  {
+   "id": "fr-guerre-civile-russe",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "Russian Civil War and Creation of the USSR",
+    "local": "Guerre civile russe et création de l'URSS"
+   },
+   "date": {
+    "start": 1917,
+    "end": 1922,
+    "precision": "era",
+    "display": "1917–1922"
+   },
+   "location": [
+    "Russia, former Russian Empire"
+   ],
+   "actors": [
+    "Bolsheviks (Reds)",
+    "White Army",
+    "Entente powers",
+    "Lenin"
+   ],
+   "summary_as_taught": "The Russian Revolution of 1917 led to a civil war between the Bolshevik Red Army and the White forces, backed by the Entente. The war ended in 1922 with Bolshevik victory and the creation of the USSR. It caused millions of deaths and a wave of Russian exiles. The Bolshevik revolution inspired revolutionary movements across Europe, such as the Spartacist uprising in Germany, but most failed.",
+   "quote": {
+    "text": "La guerre s'achève en 1922 sur la victoire des bolcheviks et la création de l'URSS (Union des Républiques Socialistes Soviétiques). Elle laisse derrière elle plusieurs millions de morts, et 800 000 Russes blancs fuient le pays.",
+    "translation_en": "The war ends in 1922 with the Bolshevik victory and the creation of the USSR (Union of Soviet Socialist Republics). It leaves behind several million dead, and 800,000 White Russians flee the country.",
+    "locator": "Cours 4 — De nouvelles tensions et conflictualités — https://www.lelivrescolaire.fr/page/7249035 (manuel p. 320)"
+   },
+   "themes": [
+    "inner-war"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter traces the Russian Civil War as a direct continuation of the 1917 revolutions -- the Red Army against the Entente-backed Whites -- ending in 1922 with the Bolsheviks' victory, the USSR's founding, and 800,000 White Russian exiles. It is then paired with a wider European red scare: Béla Kun's short-lived Hungarian regime succeeds where the German Spartacists and Finnish Reds are crushed. The chapter frames 1917-1922 as the moment Europe began to live in fear of the 'spectre du communisme.'",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 11 — Sortir de la guerre : la tentative de construction d’un ordre des nations démocratiques (pp. 306-323)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "1re",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "russian-revolution",
+    "wikidata": "Q8729"
+   }
+  },
+  {
+   "id": "fr-may-fourth-1919",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "4 May 1919: Chinese students rise on Tian'anmen against the Versailles betrayal",
+    "local": "Le 4 mai 1919 : les étudiants chinois se soulèvent place Tian'anmen"
+   },
+   "date": {
+    "start": 1919,
+    "precision": "day",
+    "display": "4 May 1919"
+   },
+   "location": [
+    "Beijing"
+   ],
+   "actors": [
+    "Chinese students",
+    "Republic of China",
+    "Japan",
+    "Entente powers"
+   ],
+   "summary_as_taught": "In a 'Décentrement' box the chapter steps outside Europe: the young Republic of China had entered the war beside the Entente in 1917 and sent 200,000 workers to Europe, on the promise of recovering the Shandong peninsula and Qingdao from Germany. The Treaty of Versailles hands them to Japan instead. On 4 May 1919, three thousand students gather on Tian'anmen square before the old imperial palace, protesting the Entente's decision, denouncing Japanese imperialism in Asia, and demanding the modernization of the Chinese state.",
+   "quote": {
+    "text": "En réaction, 3 000 étudiants chinois se rassemblent le 4 mai 1919 sur la place Tian'anmen, face à l'ancien palais impérial de Pékin.",
+    "translation_en": "In reaction, 3,000 Chinese students gathered on 4 May 1919 on Tian'anmen square, facing the old imperial palace of Beijing.",
+    "locator": "Cours — De nouvelles tensions et conflictualités (Décentrement), manuel p. 320 — https://www.lelivrescolaire.fr/page/7249035"
+   },
+   "themes": [],
+   "emphasis": 2,
+   "framing_notes": "Taught in a deliberate 'de-centering' box: France — the treaty's host — teaches Versailles as a promise broken to an ally, seeding protest in Beijing. Divergence-watch: China teaches the same day as its national awakening; India teaches it as a generation turning against tradition itself.",
+   "alignment": {
+    "global_key": "may-fourth-1919"
+   },
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 11 — Sortir de la guerre : la tentative de construction d’un ordre des nations démocratiques (pp. 306-323)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "1re",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "about": [
+    "CN",
+    "JP"
+   ]
+  },
+  {
+   "id": "fr-gandhi-trial-1922",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "Gandhi's 1922 trial: the empire indicted from the dock",
+    "local": "Le plaidoyer de Gandhi à son procès d'Ahmedabad, 1922"
+   },
+   "date": {
+    "start": 1922,
+    "precision": "day",
+    "display": "18 March 1922"
+   },
+   "location": [
+    "Ahmedabad"
+   ],
+   "actors": [
+    "Mohandas Gandhi",
+    "British Raj"
+   ],
+   "summary_as_taught": "The same section lets Gandhi speak at length from his 1922 trial at Ahmedabad: India's loyalty in the war — soldiers given in the hope of equal rank within the Empire — answered by the Rowlatt Acts, the horrors of Punjab beginning with the Jallianwala Bagh massacre, and orders that made people crawl on their bellies. He concludes, reluctantly, that association with Great Britain had left India more powerless than ever.",
+   "quote": {
+    "text": "J'en arrivai à contrecœur à la conclusion que notre association avec la Grande‑Bretagne avait, au point de vue politique et économique, rendu l'Inde plus impuissante que jamais.",
+    "translation_en": "I reluctantly came to the conclusion that our association with Great Britain had, politically and economically, rendered India more powerless than ever.",
+    "locator": "Cours — De nouvelles tensions et conflictualités (Décentrement), manuel p. 320 — https://www.lelivrescolaire.fr/page/7249035"
+   },
+   "themes": [
+    "justice-cry"
+   ],
+   "emphasis": 2,
+   "framing_notes": "The French chapter gives the floor to the colonized's own indictment — including Amritsar (379 dead, in the book's own footnote) — within a chapter about exiting the war. Divergence-watch: India teaches non-cooperation as its national epic; France teaches it as the war's imperial reckoning arriving.",
+   "alignment": {
+    "global_key": "gandhi-non-cooperation"
+   },
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 11 — Sortir de la guerre : la tentative de construction d’un ordre des nations démocratiques (pp. 306-323)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "1re",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "about": [
+    "IN"
+   ]
+  },
+  {
+   "id": "fr-invention-ecriture",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "The invention of writing",
+    "local": "L'invention de l'écriture"
+   },
+   "date": {
+    "start": -4000,
+    "end": -3001,
+    "precision": "era",
+    "display": "IVe millénaire av. J.-C."
+   },
+   "location": [
+    "Mésopotamie"
+   ],
+   "actors": [
+    "the Sumerians",
+    "the Mesopotamians"
+   ],
+   "summary_as_taught": "The invention of writing in Mesopotamia around the 4th millennium BCE is taught as the event that ends prehistory and begins Antiquity. The textbook emphasizes that this date is not absolute, as writing developed over millennia and archaeology now reveals the history of pre-literate societies. This cut-off is used for convenience but is increasingly questioned by new discoveries.",
+   "quote": {
+    "text": "L'invention de l'écriture entraîne l'apparition de sources qui permettent aux historiens d'étudier plus précisément les sociétés humaines. C'est la fin de la préhistoire et le début de l'Antiquité.",
+    "translation_en": "The invention of writing led to the appearance of sources that allowed historians to study human societies more precisely. It is the end of prehistory and the beginning of Antiquity.",
+    "locator": "Repères — Les grandes coupures historiques — https://www.lelivrescolaire.fr/page/6815513 — manuel p. 22"
+   },
+   "themes": [
+    "knowledge-quest",
+    "critical-eye"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The textbook presents this date as the traditional start of history but immediately critiques it by noting the gradual development of writing and the growing knowledge of pre-literate societies through archaeology. This critical perspective is a recurring theme.",
+   "source": {
+    "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Introduction — Histoire, périodisation, représentation du temps (pp. 20-31)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "2de",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "cuneiform-writing",
+    "wikidata": "Q401"
+   }
+  },
+  {
+   "id": "fr-fin-empire-romain",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "The end of the Western Roman Empire (476)",
+    "local": "La fin de l'Empire romain d'Occident (476)"
+   },
+   "date": {
+    "start": 476,
+    "precision": "year",
+    "display": "476"
+   },
+   "location": [
+    "Rome",
+    "Occident"
+   ],
+   "actors": [
+    "the last Roman emperor (Romulus Augustulus)",
+    "Odoacer"
+   ],
+   "summary_as_taught": "The deposition of the last Roman emperor in 476 is taught as the end of Antiquity and the beginning of the Middle Ages. The textbook notes that this cut is questioned because the Eastern Roman Empire survived until 1453 and the barbarian kingdoms retained much Roman heritage.",
+   "quote": {
+    "text": "La déposition du dernier empereur de Rome marque la fin de l'Empire romain en Occident. Cette date est souvent considérée comme la fin de l'Antiquité et le début du Moyen Âge.",
+    "translation_en": "The deposition of the last Roman emperor marks the end of the Roman Empire in the West. This date is often considered the end of Antiquity and the beginning of the Middle Ages.",
+    "locator": "Repères — Les grandes coupures historiques — https://www.lelivrescolaire.fr/page/6815513 — manuel p. 22"
+   },
+   "themes": [
+    "critical-eye"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Presented as a major cut, but immediately softened by noting the continuity of the Eastern Empire and the persistence of Roman culture. Not taught as a defeat but as a transition.",
+   "source": {
+    "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Introduction — Histoire, périodisation, représentation du temps (pp. 20-31)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "2de",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "fall-of-western-rome",
+    "wikidata": "Q608613"
+   }
+  },
+  {
+   "id": "fr-bapteme-clovis",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "The baptism of Clovis (496)",
+    "local": "Le baptême de Clovis (496)"
+   },
+   "date": {
+    "start": 496,
+    "precision": "year",
+    "display": "496"
+   },
+   "location": [
+    "Royaume des Francs",
+    "Reims"
+   ],
+   "actors": [
+    "Clovis"
+   ],
+   "summary_as_taught": "Clovis, king of the Franks, is baptized as the first Frankish king to convert to Catholicism, which becomes the dominant religion of the medieval West. He is often considered the first king of France, but the textbook notes that his conversion did not instantly convert his people and that the kingdom of France took centuries to form.",
+   "quote": {
+    "text": "Clovis, roi des Francs, est le premier roi à se convertir au catholicisme, qui va être la religion dominante en Occident pendant toute la période médiévale.",
+    "translation_en": "Clovis, king of the Franks, is the first king to convert to Catholicism, which will be the dominant religion in the West throughout the medieval period.",
+    "locator": "Repères — Les grandes coupures historiques — https://www.lelivrescolaire.fr/page/6815513 — manuel p. 22"
+   },
+   "themes": [
+    "unification",
+    "critical-eye"
+   ],
+   "emphasis": 3,
+   "framing_notes": "Clovis is presented as a founding figure, but the textbook immediately relativizes his importance by noting that he remained attached to the Roman Empire and that his conversion did not lead to immediate nation-building.",
+   "source": {
+    "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Introduction — Histoire, périodisation, représentation du temps (pp. 20-31)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "2de",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-chute-constantinople",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "The fall of Constantinople (1453)",
+    "local": "La prise de Constantinople (1453)"
+   },
+   "date": {
+    "start": 1453,
+    "precision": "year",
+    "display": "1453"
+   },
+   "location": [
+    "Constantinople (Istanbul)"
+   ],
+   "actors": [
+    "the Ottomans",
+    "Sultan Mehmed II",
+    "Byzantine Emperor Constantine XI"
+   ],
+   "summary_as_taught": "The capture of Constantinople by the Ottoman Turks in 1453 is taught as a major geopolitical rupture that ended the Byzantine Empire after 1,000 years. The textbook stresses that many Byzantine scholars and artists fled to Italy, playing a key role in the Renaissance.",
+   "quote": {
+    "text": "La prise de Constantinople par les Ottomans est une rupture géopolitique majeure, qui met fin à un Empire byzantin existant depuis 1 000 ans.",
+    "translation_en": "The capture of Constantinople by the Ottomans is a major geopolitical rupture, which ends a Byzantine Empire that had existed for 1,000 years.",
+    "locator": "Repères — Les grandes coupures historiques — https://www.lelivrescolaire.fr/page/6815513 — manuel p. 22"
+   },
+   "themes": [
+    "guardians-of-memory",
+    "critical-eye"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The event is framed as a rupture, but the textbook notes that contemporaries did not see it as such and that the empire was already weakened for centuries. The emphasis on cultural transmission to Italy is a positive legacy.",
+   "source": {
+    "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Introduction — Histoire, périodisation, représentation du temps (pp. 20-31)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "2de",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "fall-of-constantinople",
+    "wikidata": "Q46755"
+   },
+   "about": [
+    "GR",
+    "TR"
+   ]
+  },
+  {
+   "id": "fr-decouverte-amerique",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "The discovery of America (1492)",
+    "local": "La découverte de l'Amérique (1492)"
+   },
+   "date": {
+    "start": 1492,
+    "precision": "year",
+    "display": "1492"
+   },
+   "location": [
+    "Amérique",
+    "Europe"
+   ],
+   "actors": [
+    "Christopher Columbus",
+    "the Native Americans"
+   ],
+   "summary_as_taught": "Christopher Columbus's 1492 voyage to the Americas is taught as the start of a first globalization and often marks the end of the Middle Ages and the beginning of the early modern period. The textbook critiques this European-centric view, noting that millions of indigenous people already lived there and that the majority of Europeans were unaffected.",
+   "quote": {
+    "text": "La découverte de l'Amérique entraîne le début d'une première mondialisation.",
+    "translation_en": "The discovery of America led to the start of a first globalization.",
+    "locator": "Repères — Les grandes coupures historiques — https://www.lelivrescolaire.fr/page/6815513 — manuel p. 22"
+   },
+   "themes": [
+    "exploration",
+    "critical-eye"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The textbook presents this as a key cut but immediately offers a critique from the indigenous perspective and notes the limited impact on rural Europe. The term 'discovery' is problematized.",
+   "source": {
+    "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Introduction — Histoire, périodisation, représentation du temps (pp. 20-31)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "2de",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "columbian-exchange"
+   },
+   "about": [
+    "MX"
+   ]
+  },
+  {
+   "id": "fr-revolution-francaise",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "The French Revolution (1789)",
+    "local": "La Révolution française (1789)"
+   },
+   "date": {
+    "start": 1789,
+    "precision": "year",
+    "display": "1789"
+   },
+   "location": [
+    "France",
+    "Paris",
+    "Versailles"
+   ],
+   "actors": [
+    "the French revolutionaries",
+    "Louis XVI",
+    "the people"
+   ],
+   "summary_as_taught": "The French Revolution of 1789 is taught as the event that ends the early modern period and begins the contemporary era in France. It abolished privileges and challenged absolute monarchy. The textbook notes that the revolution did not immediately establish a lasting republic—monarchy was restored in the 19th century, and the stable Republic only came in 1870.",
+   "quote": {
+    "text": "La Révolution française entraîne l'abolition des privilèges et une remise en cause profonde de la monarchie absolue.",
+    "translation_en": "The French Revolution led to the abolition of privileges and a profound challenge to absolute monarchy.",
+    "locator": "Repères — Les grandes coupures historiques — https://www.lelivrescolaire.fr/page/6815513 — manuel p. 22"
+   },
+   "themes": [
+    "reform",
+    "critical-eye"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The revolution is presented as a major rupture, but the textbook emphasizes the continuity of political instability and the long road to a stable republic. It also notes that preceding revolutions in England and America had already contested monarchy.",
+   "source": {
+    "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Introduction — Histoire, périodisation, représentation du temps (pp. 20-31)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "2de",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "french-revolution",
+    "wikidata": "Q6534"
+   }
+  },
+  {
+   "id": "fr-colonisation-grecque",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "Greek colonization and the birth of the Greek alphabet",
+    "local": "La colonisation grecque et la naissance de l'alphabet grec"
+   },
+   "date": {
+    "start": -800,
+    "precision": "century",
+    "display": "VIIIe siècle av. J.-C."
+   },
+   "location": [
+    "Méditerranée, de l'Espagne à la mer Noire",
+    "Île de Pithécusses (Italie)"
+   ],
+   "actors": [
+    "Greek city-states",
+    "Homer (legendary figure)",
+    "Phoenicians"
+   ],
+   "summary_as_taught": "Au VIIIe siècle av. J.-C., les cités grecques commencent à fonder des colonies dans toute la Méditerranée. La culture grecque, dont les textes d'Homère sont l'un des fleurons, se forge au contact des autres populations. L'alphabet grec, dérivé de l'alphabet phénicien, apparaît à cette époque.",
+   "quote": {
+    "text": "L'Iliade raconte les dernières années de la guerre de Troie et l'Odyssée le difficile retour du héros grec Ulysse dans son île d'Ithaque à la fin de la guerre. Ces deux épopées sont connues dans toute la Méditerranée antique.",
+    "translation_en": "The Iliad recounts the final years of the Trojan War, and the Odyssey the difficult return of the Greek hero Ulysses to his island of Ithaca at the war's end. These two epics were known throughout the ancient Mediterranean.",
+    "locator": "Cours — L'hégémonie athénienne sur le monde grec — Repères Homère — https://www.lelivrescolaire.fr/page/6357964, manuel p. 40"
+   },
+   "themes": [
+    "exploration",
+    "word-power"
+   ],
+   "emphasis": 3,
+   "framing_notes": "Le chapitre présente la colonisation comme un mouvement pacifique d'expansion culturelle, insistant sur les échanges et l'emprunt de l'alphabet phénicien. Le rôle d'Homère est présenté comme fondateur de la culture grecque commune.",
+   "source": {
+    "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 1 — La Méditerranée antique : les empreintes grecques et romaines (pp. 36-54)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "Seconde",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "about": [
+    "GR"
+   ]
+  },
+  {
+   "id": "fr-athenes-hegemonie",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "Athenian hegemony and the Delian League",
+    "local": "L'hégémonie athénienne et la Ligue de Délos"
+   },
+   "date": {
+    "start": -479,
+    "end": -454,
+    "precision": "year",
+    "display": "479-454 av. J.-C."
+   },
+   "location": [
+    "Mer Égée",
+    "Délos",
+    "Athènes"
+   ],
+   "actors": [
+    "Athens",
+    "Pericles",
+    "the allied Greek city-states",
+    "Alcibiades"
+   ],
+   "summary_as_taught": "Après les guerres médiques, Athènes crée la Ligue de Délos, une coalition de cités grecques sous son hégémonie. En 454 av. J.-C., le trésor de la ligue est transféré à Athènes, qui centralise le pouvoir et impose son modèle, transformant la ligue en un véritable empire athénien.",
+   "quote": {
+    "text": "Nous ne sommes pas libres de régler, comme on établit le budget, l'extension que devra prendre notre empire.",
+    "translation_en": "We are not free to decide, as one draws up a budget, how far our empire should extend.",
+    "locator": "Cours — L'hégémonie athénienne sur le monde grec — Doc. 3 Un empire condamné à s'agrandir ? (Thucydide) — https://www.lelivrescolaire.fr/page/6357964, manuel p. 40"
+   },
+   "themes": [
+    "power-hunger"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Le chapitre montre comment l'hégémonie se transforme en empire par la centralisation du pouvoir et la répression des révoltes. La citation d'Alcibiade illustre la logique impérialiste d'Athènes.",
+   "source": {
+    "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 1 — La Méditerranée antique : les empreintes grecques et romaines (pp. 36-54)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "Seconde",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "about": [
+    "GR"
+   ]
+  },
+  {
+   "id": "fr-pericles-democratie",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "Pericles and the apogee of Athenian democracy",
+    "local": "Périclès et l'apogée de la démocratie athénienne"
+   },
+   "date": {
+    "start": -443,
+    "end": -429,
+    "precision": "year",
+    "display": "443-429 av. J.-C."
+   },
+   "location": [
+    "Athènes"
+   ],
+   "actors": [
+    "Pericles",
+    "Aspasia",
+    "Thucydides",
+    "Plutarch"
+   ],
+   "summary_as_taught": "Périclès, réélu quinze fois stratège, domine Athènes pendant plus de 30 ans. Il réforme la démocratie en faveur des plus pauvres, entreprend de grands travaux sur l'Acropole, et pousse Athènes dans la guerre du Péloponnèse. Le chapitre le présente comme un dirigeant à la fois respecté et démagogique.",
+   "quote": {
+    "text": "Théoriquement, le peuple était souverain, mais en fait l'État était gouverné par le premier citoyen de la cité.",
+    "translation_en": "In theory the people were sovereign, but in fact the state was governed by the city's first citizen.",
+    "locator": "Point de passage 1 — Périclès et l'apogée de la démocratie athénienne — Doc. 4 Périclès et l'exercice du pouvoir (Thucydide) — https://www.lelivrescolaire.fr/page/6359296, manuel p. 46"
+   },
+   "themes": [
+    "golden-age"
+   ],
+   "emphasis": 5,
+   "framing_notes": "Le chapitre met en avant le génie politique de Périclès mais n'occulte ni sa démagogie ni la guerre qu'il provoque. Il souligne aussi le rôle d'Aspasie, malgré les préjugés de l'époque.",
+   "source": {
+    "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 1 — La Méditerranée antique : les empreintes grecques et romaines (pp. 36-54)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "Seconde",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "periclean-golden-age"
+   },
+   "about": [
+    "GR"
+   ]
+  },
+  {
+   "id": "fr-republique-romaine",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "The Roman Republic: refusal of monarchy and the SPQR",
+    "local": "La République romaine : le refus de la monarchie et le SPQR"
+   },
+   "date": {
+    "start": -509,
+    "end": -27,
+    "precision": "era",
+    "display": "509-27 av. J.-C."
+   },
+   "location": [
+    "Rome",
+    "Italie"
+   ],
+   "actors": [
+    "Romulus (legendary)",
+    "Tarquinius Superbus",
+    "Roman citizens",
+    "the Senate"
+   ],
+   "summary_as_taught": "Après l'expulsion du dernier roi en 509 av. J.-C., Rome établit une République où le pouvoir appartient théoriquement au peuple, mais est en réalité oligarchique. Les magistrats sont élus pour un an, et le Sénat, composé des citoyens les plus riches, exerce une influence majeure. La peur du retour à la monarchie est un trait durable.",
+   "quote": {
+    "text": "Pendant toute la période républicaine, être soupçonné d'aspirer à devenir roi ou tyran est une grave accusation.",
+    "translation_en": "Throughout the republican period, being suspected of aspiring to become king or tyrant was a serious accusation.",
+    "locator": "Cours — La Res Publica Romana — 1 Le refus de la Monarchie — https://www.lelivrescolaire.fr/page/6359320, manuel p. 48"
+   },
+   "themes": [
+    "popular-sovereignty"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Le chapitre insiste sur la mémoire traumatique de la monarchie et sur le caractère oligarchique de la République, malgré l'idéal de la chose publique. Le SPQR est présenté comme un symbole durable.",
+   "source": {
+    "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 1 — La Méditerranée antique : les empreintes grecques et romaines (pp. 36-54)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "Seconde",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "roman-republic-founding"
+   }
+  },
+  {
+   "id": "fr-auguste-empire",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "Augustus and the birth of the Roman Empire",
+    "local": "Auguste et la naissance de l'Empire romain"
+   },
+   "date": {
+    "start": -27,
+    "end": 14,
+    "precision": "year",
+    "display": "27 av. J.-C. – 14 apr. J.-C."
+   },
+   "location": [
+    "Rome",
+    "Égypte",
+    "Méditerranée"
+   ],
+   "actors": [
+    "Octavian (Augustus)",
+    "Mark Antony",
+    "Cleopatra",
+    "the Senate"
+   ],
+   "summary_as_taught": "Octave sort vainqueur de la guerre civile, devient Auguste en 27 av. J.-C., et invente le principat : il conserve les institutions républicaines tout en concentrant les pouvoirs. Il établit la paix romaine, embellit Rome et assure la stabilité de l'empire.",
+   "quote": {
+    "text": "La beauté de Rome ne répondait point à la majesté de l'empire : elle était exposée aux inondations et aux incendies. Il l'embellit tellement, qu'il se vanta avec raison d'avoir trouvé une ville de briques et d'en avoir laissé une de marbre.",
+    "translation_en": "Rome's beauty did not match the majesty of the empire: it was exposed to floods and fires. He so embellished it that he rightly boasted of having found a city of brick and left one of marble.",
+    "locator": "Point de passage 2 — Auguste et la naissance d'un nouveau régime politique — Doc. 1 L'ascension politique d'Auguste (Suétone) — https://www.lelivrescolaire.fr/page/6359322, manuel p. 50"
+   },
+   "themes": [
+    "state-building"
+   ],
+   "emphasis": 5,
+   "framing_notes": "Le chapitre met en avant l'habileté d'Auguste à maintenir les apparences républicaines tout en instaurant un pouvoir personnel. Le parallèle avec l'échec de César est souligné. La transformation de Rome est présentée comme un acte fondateur.",
+   "source": {
+    "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 1 — La Méditerranée antique : les empreintes grecques et romaines (pp. 36-54)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "Seconde",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "augustus-principate",
+    "wikidata": "Q206414"
+   }
+  },
+  {
+   "id": "fr-constantin-christianisation",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "Constantine and the Christianization of the Roman Empire",
+    "local": "Constantin et la christianisation de l'Empire romain"
+   },
+   "date": {
+    "start": 306,
+    "end": 337,
+    "precision": "year",
+    "display": "306-337 apr. J.-C."
+   },
+   "location": [
+    "Empire romain",
+    "Constantinople (Istanbul)",
+    "Milan"
+   ],
+   "actors": [
+    "Constantine I",
+    "Licinius",
+    "Sozomen",
+    "Zosimus"
+   ],
+   "summary_as_taught": "Constantin devient empereur en 306, se convertit au christianisme après la bataille du pont Milvius, et promulgue l'édit de Milan en 313 qui accorde la liberté de culte. Il fonde Constantinople en 330, créant une nouvelle capitale pour l'empire. Sa conversion sur son lit de mort marque le début de la christianisation de l'empire.",
+   "quote": {
+    "text": "donner aux chrétiens comme à tous la liberté et la possibilité de suivre la religion de leur choix.",
+    "translation_en": "to give Christians, as to everyone, the freedom and the possibility to follow the religion of their choice.",
+    "locator": "Point de passage 3 — Constantin et la christianisation de l'Empire romain — Doc. 6 L'édit de Milan (313) — https://www.lelivrescolaire.fr/page/6359328, manuel p. 54"
+   },
+   "themes": [
+    "tolerance"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Le chapitre présente Constantin comme un empereur réformateur et stabilisateur, mais aussi comme un homme politique pragmatique. Les sources divergentes (Sozomène et Zosime) sont confrontées, montrant la pluralité des récits.",
+   "source": {
+    "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 1 — La Méditerranée antique : les empreintes grecques et romaines (pp. 36-54)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "Seconde",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "edict-of-milan"
+   },
+   "about": [
+    "TR"
+   ]
+  },
+  {
+   "id": "fr-fourth-crusade-constantinople-1204",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "The Fourth Crusade sacks Constantinople (1204)",
+    "local": "La quatrième croisade et la prise de Constantinople (1204)"
+   },
+   "date": {
+    "start": 1204,
+    "precision": "year",
+    "display": "1204"
+   },
+   "location": [
+    "Constantinople (Istanbul today)",
+    "the Republic of Venice"
+   ],
+   "actors": [
+    "Latin crusaders",
+    "the Republic of Venice (whose commercial rivalry redirected the crusade)",
+    "Byzantine Greeks (the defeated Eastern Roman Empire)"
+   ],
+   "summary_as_taught": "In 1204, a crusade preached to retake Jerusalem from the Muslims was redirected by the Venetians toward their commercial rival Constantinople. The Latin crusaders conquered the Christian city and founded the Latin Empire of Constantinople (1204-1261). The chapter frames this as the moment that 'permanently widened the gap' between the Latin and Greek Christianities — two branches of the same faith could no longer be reconciled.",
+   "quote": {
+    "text": "Les Vénitiens parviennent à réorienter la croisade vers Constantinople, ville rivale, et les croisés la conquièrent en 1204. Ils fondent alors l'Empire latin de Constantinople.",
+    "translation_en": "The Venetians managed to redirect the crusade toward Constantinople, a rival city, and the crusaders conquered it in 1204. They then founded the Latin Empire of Constantinople.",
+    "locator": "Cours 1 — La diversité des sociétés méditerranéennes — Repères « La quatrième croisade (1204) » — https://www.lelivrescolaire.fr/page/6387814, manuel p. 68"
+   },
+   "themes": [],
+   "emphasis": 4,
+   "framing_notes": "The chapter frames this as the structural climax of East-West Christian alienation: a crusade preached for Jerusalem was turned by Venice against a Christian rival. The word 'betrayal' is absent; the event is taught as a political-commercial-religious collision. The textbook's neutral framing leaves students to draw their own conclusions about this Christian-on-Christian violence.",
+   "source": {
+    "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 2 — La Méditerranée médiévale : espace d’échanges et de conflits à la croisée de trois civilisations (pp. 64-86)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "Seconde (2nde)",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "crusades",
+    "wikidata": "Q12546"
+   },
+   "about": [
+    "GR",
+    "TR"
+   ]
+  },
+  {
+   "id": "fr-saladin-reconquers-jerusalem-1187",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "Saladin reconquers Jerusalem from the Latins (1187)",
+    "local": "Saladin reprend Jérusalem aux Latins (1187)"
+   },
+   "date": {
+    "start": 1187,
+    "precision": "year",
+    "display": "1187"
+   },
+   "location": [
+    "Egypt",
+    "Syria",
+    "Jerusalem (al-Quds)",
+    "the Latin Crusader states (Kingdom of Jerusalem)"
+   ],
+   "actors": [
+    "Saladin (1137-1193), son of a Kurdish military officer who became sultan of Egypt and Syria",
+    "the Fatimid caliphate of Cairo (ended by Saladin in 1169)",
+    "the Latin Crusader states of the Levant"
+   ],
+   "summary_as_taught": "Saladin — son of a Kurdish military officer, not born to rule — took Egypt in 1169, ending the Fatimid caliphate. He progressively reconquered Syria from the Latin Crusaders, taking Jerusalem in 1187. He then faced the Third Crusade (1189-1192), keeping Jerusalem but losing Acre. After his death in 1193 his empire was divided among his family. The textbook frames the reconquest of Jerusalem as the trigger for the Third Crusade and the high-water mark of Muslim recovery of the Latin East.",
+   "quote": {
+    "text": "Il reconquiert progressivement la Syrie aux dépends des Latins, jusqu'à leur reprendre Jérusalem en 1187. Il affronte en 1189-1192 la troisième croisade, parvenant à conserver Jérusalem, mais perdant Acre.",
+    "translation_en": "He progressively reconquered Syria from the Latins, until taking Jerusalem back from them in 1187. He confronted the Third Crusade in 1189-1192, managing to keep Jerusalem but losing Acre.",
+    "locator": "Cours 2 — Violences et affrontements — Repères « Saladin (1137-1193) » — https://www.lelivrescolaire.fr/page/6387894, manuel p. 70"
+   },
+   "themes": [
+    "liberation"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Saladin is one of the very few individuals given a dedicated biographical box in the chapter. The framing is biographical and neutral — no moral judgment about the taking of Jerusalem. The 'liberation' spirit fits because the chapter uses the verb 'reconquiert' (reconquers), framing the event as Muslim recovery of territory held by foreign Latin rulers.",
+   "source": {
+    "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 2 — La Méditerranée médiévale : espace d’échanges et de conflits à la croisée de trois civilisations (pp. 64-86)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "Seconde (2nde)",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "crusades",
+    "wikidata": "Q12546"
+   },
+   "about": [
+    "EG"
+   ]
+  },
+  {
+   "id": "fr-bernard-clairvaux-second-crusade-1146",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "Bernard de Clairvaux preaches the failed Second Crusade (1146-1149)",
+    "local": "Bernard de Clairvaux et la deuxième croisade (1146-1149)"
+   },
+   "date": {
+    "start": 1146,
+    "end": 1149,
+    "precision": "year",
+    "display": "1146-1149"
+   },
+   "location": [
+    "Clairvaux (Champagne, where Bernard was abbot)",
+    "Western Europe (where Bernard preached the crusade)",
+    "Damascus (the failed target of the crusade)"
+   ],
+   "actors": [
+    "Bernard de Clairvaux (1090-1153), Cistercian monk and abbot of Clairvaux",
+    "Pope Eugene III (who called the crusade after the fall of Edessa in 1144)",
+    "the Latin crusaders who responded to Bernard’s preaching"
+   ],
+   "summary_as_taught": "When the Muslims took Edessa in 1144, the Latin East lost its first great city. Pope Eugene III called a new crusade, and Bernard de Clairvaux — Cistercian monk, advisor to popes and kings — was chosen to preach it across Western Europe. Bernard justified killing as a Christian duty ('Whether death is suffered or given, it is always a death for Christ'). The crusade ended in failure at Damascus, but the chapter uses the entire episode as a teaching moment about the political, religious and human complexity of a crusade — armies march, fail, but also interact with the populations they encounter.",
+   "quote": {
+    "text": "Que la mort soit subie, qu’elle soit donnée, c’est toujours une mort pour le Christ : elle n’a rien de criminel, elle est très glorieuse. [...] Mais, pour le moment, il vaut mieux que les païens soient tués.",
+    "translation_en": "Whether death is suffered or given, it is always a death for Christ: it is nothing criminal, it is very glorious. [...] But, for the moment, it is better that the pagans be killed.",
+    "locator": "Point de passage 1 — Bernard de Clairvaux et la deuxième croisade (1146-1149) — https://www.lelivrescolaire.fr/page/6387913, manuel p. 72"
+   },
+   "themes": [],
+   "emphasis": 5,
+   "framing_notes": "The chapter devotes an entire 'point de passage' to Bernard and the Second Crusade — a complete narrative arc: motivation (Edessa falls), preaching (Bernard tours Europe), justification (killing is 'glorious'), failure (siege of Damascus lifted). The Bernard quote is striking for the textbook's willingness to show how the medieval church explicitly justified killing. The chapter does not pass moral judgment on Bernard. It pairs his preaching with the Muslim chronicler Ibn al-Qalanisi's account of the failed siege, giving students two perspectives on the same event.",
+   "source": {
+    "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 2 — La Méditerranée médiévale : espace d’échanges et de conflits à la croisée de trois civilisations (pp. 64-86)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "Seconde (2nde)",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "themes_proposed": [
+    "holy-war-justified"
+   ],
+   "alignment": {
+    "global_key": "crusades",
+    "wikidata": "Q12546"
+   }
+  },
+  {
+   "id": "fr-pact-of-umar-dhimmis",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "The Pact of Umar: Christians and Jews as dhimmis in Islamic lands",
+    "local": "Le « Pacte d’Umar » et le statut de dhimmi"
+   },
+   "date": {
+    "start": 600,
+    "precision": "century",
+    "display": "early 7th century (recorded by al-Turtūshī in 1122)"
+   },
+   "location": [
+    "the caliphate’s conquered territories — Syria, Egypt, the Maghreb, al-Andalus"
+   ],
+   "actors": [
+    "Muslim rulers (the conquering caliphate)",
+    "Christian communities (Eastern churches, Copts, etc.)",
+    "Jewish communities of the Islamic world",
+    "Abū Bakr al-Turtūshī (1052-1126), the Andalusian jurist who recorded the pact"
+   ],
+   "summary_as_taught": "Christians and Jews living under Islamic rule could keep their religion and be protected, in exchange for submission to a set of restrictive conditions laid out in the Pact of Umar — recorded by the Andalusian jurist al-Turtūshī in 1122 but attributed to the early 7th century: no new churches or monasteries, no public worship, distinctive clothing, no weapons, deference to Muslims, and payment of the jizya tax. The chapter presents this neutrally as the legal framework that allowed Christian and Jewish minorities to remain in their homelands long after Muslim conquest. It notes that Muslims did not become a majority in the Islamic world until the 12th-13th centuries, implicitly justifying the system as a tool of minority-to-majority governance.",
+   "quote": {
+    "text": "Nous [les chrétiens] ne construirons plus ni couvents ni églises. Nous ne réparerons point ceux de ces édifices qui tomberaient en ruine.",
+    "translation_en": "We [the Christians] shall build no more monasteries or churches. Nor shall we repair those of these buildings that fall into ruin.",
+    "locator": "Cours 1 — La diversité des sociétés méditerranéennes — Doc. 4 « Le statut des chrétiens et des juifs en terre d’Islam » — https://www.lelivrescolaire.fr/page/6387814, manuel p. 68"
+   },
+   "themes": [
+    "tolerance"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The chapter frames the dhimmi status neutrally — neither as tolerance nor as persecution. The teaching is structural rather than moral: the chapter's purpose is to show how a multi-confessional Mediterranean worked in practice. The Pact of Umar is presented as the legal document that defined this status. Notable: the chapter uses the restrictive clauses verbatim from al-Turtūshī's 12th-century version, which gives a strong impression of subordination rather than protection.",
+   "source": {
+    "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 2 — La Méditerranée médiévale : espace d’échanges et de conflits à la croisée de trois civilisations (pp. 64-86)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "Seconde (2nde)",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "pact-of-umar"
+   },
+   "about": [
+    "EG"
+   ]
+  },
+  {
+   "id": "fr-venice-maritime-power",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "Venice: a thalassocracy built on trade and immigration",
+    "local": "Venise, grande puissance maritime et commerciale"
+   },
+   "date": {
+    "start": 1200,
+    "end": 1500,
+    "precision": "era",
+    "display": "13th-15th century"
+   },
+   "location": [
+    "the Venetian lagoon (the city itself)",
+    "the Mediterranean (especially the eastern routes)",
+    "Morea / Peloponnese (origin of the campo dei Mori immigrants)",
+    "Crete and Cyprus (Venetian territorial conquests)"
+   ],
+   "actors": [
+    "the doges and patricians of Venice",
+    "Venetian merchants and sailors",
+    "the Byzantine emperors (who granted Venice its first trading privileges in the 11th century)",
+    "Greek immigrants from Morea (the three brothers of the campo dei Mori)"
+   ],
+   "summary_as_taught": "Built on sandy islands in a lagoon, Venice became one of the greatest commercial ports of the Latin West from the 13th century onward. It received Byzantine commercial privileges in the 11th century and imposed itself as the indispensable intermediary between all the Mediterranean shores. The chapter presents Venice as both a commercial powerhouse (a thalassocracy with its own fleet, arsenal, and territorial conquests including Crete and Cyprus) and a cosmopolitan port — illustrated by the campo dei Mori: three brothers from Byzantine Morea who settled in Venice in the 12th century, became rich, and were memorialized two centuries later with statues still showing them in turbans to mark their Eastern origin.",
+   "quote": {
+    "text": "Ici, toute chose qui existe et que l’on souhaiterait acheter se trouve, c’est l’une des choses les plus merveilleuses de Venise. De là, on accède au pont du Rialto, qui fut construit en 1458 et qui est une prouesse avec ses boutiques qui, parce qu’elles sont bien placées, se louent à prix d’or.",
+    "translation_en": "Here, every thing that exists and that one might wish to buy is to be found; it is one of the most marvelous things about Venice. From there, one reaches the Rialto bridge, which was built in 1458 and is a marvel with its shops which, because they are well located, rent at the price of gold.",
+    "locator": "Point de passage 2 — Venise, grande puissance maritime et commerciale — https://www.lelivrescolaire.fr/page/6387958, manuel p. 78"
+   },
+   "themes": [
+    "tolerance"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter gives Venice its own 'point de passage' — equal status to the Second Crusade — and an entire set of questions to test students' understanding. The framing is structural: Venice as a model of Latin commercial power and a thalassocracy. The campo dei Mori anecdote teaches ethnic and religious integration in a way rarely seen in medieval European textbooks: immigrants from Byzantium became Venetian patricians and were honored by their neighbors. The chapter presents Venice as a cosmopolitan success story built on migration and trade.",
+   "source": {
+    "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 2 — La Méditerranée médiévale : espace d’échanges et de conflits à la croisée de trois civilisations (pp. 64-86)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "Seconde (2nde)",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "about": [
+    "GR"
+   ]
+  },
+  {
+   "id": "fr-arabic-knowledge-to-the-west",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "Arabic knowledge flows west: Ibn Sina, al-Khwarizmi and the Latin translators",
+    "local": "Les savoirs arabes parviennent à l’Occident latin"
+   },
+   "date": {
+    "start": 1100,
+    "end": 1300,
+    "precision": "era",
+    "display": "12th-13th century"
+   },
+   "location": [
+    "al-Andalus / Toledo (where major Latin translations were made)",
+    "Sicily (a Norman-ruled translation centre)",
+    "Baghdad (where the Arabic originals had been produced)"
+   ],
+   "actors": [
+    "Ibn Sina / Avicenne (980-1037), Persian physician and philosopher, author of the Canon of Medicine",
+    "al-Khwarizmi (9th century), mathematician whose name gave us 'algorithm'",
+    "Adelard of Bath (12th century), English philosopher who defended learning from Arab teachers",
+    "Robert of Ketton, Hermann the Dalmatian and Peter of Toledo (Latin translators at Toledo)",
+    "Peter the Venerable (1092-1156), abbot of Cluny who commissioned the first Latin translation of the Qur'an (c. 1142)"
+   ],
+   "summary_as_taught": "From the 12th century onward, Latin scholars rediscovered ancient authors through their Arabic translations. The compass and paper — Chinese inventions — reached the Latins via the Muslims around 1200. Ibn Sina's Canon of Medicine was translated into Latin at the end of the 12th century and remained in use into the 20th century. The chapter uses Adélard of Bath's dialogue — 'I, with reason as my guide, have learned things from my Arab teachers' — to show how this transfer forced Latin scholars to rethink their own traditions. Even Pierre le Vénérable's translation of the Qur'an (c. 1142) is taught as part of this same movement of textual transfer across the Mediterranean.",
+   "quote": {
+    "text": "Moi, avec la raison pour guide, j’ai appris des choses de mes professeurs arabes. Nous devons d’abord suivre la raison, puis l’autorité ensuite.",
+    "translation_en": "I, with reason as my guide, have learned things from my Arab teachers. We must follow reason first, and authority afterwards.",
+    "locator": "Cours 4 — La circulation des hommes et des idées — Doc. 3 « Les Occidentaux à l’écoute des savoirs arabes » — https://www.lelivrescolaire.fr/page/6387992, manuel p. 82"
+   },
+   "themes": [
+    "knowledge-quest"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter teaches knowledge transfer as a structural Mediterranean phenomenon, not as a one-off event. Ibn Sina is one of the few individuals given a biographical 'Repères' box. The chapter's framing reverses the modern assumption that medieval Europe was intellectually closed: it explicitly says the Latins 'rediscover' antiquity through Arabic intermediaries, and that the discoveries of al-Khwarizmi and Ibn Sina 'profoundly influenced Western science and technique'. The Adélard quote captures the spirit of intellectual openness the chapter wants to teach — but notably, France's textbook is teaching students to honor the Islamic world's contribution to European knowledge, rather than claiming credit for itself.",
+   "source": {
+    "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 2 — La Méditerranée médiévale : espace d’échanges et de conflits à la croisée de trois civilisations (pp. 64-86)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "Seconde (2nde)",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "also": [
+     "ibn-sina-canon"
+    ]
+   },
+   "about": [
+    "IR"
+   ]
+  },
+  {
+   "id": "fr-christophe-colomb-1492",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "Christopher Columbus reaches America",
+    "local": "Christophe Colomb atteint l'Amérique"
+   },
+   "date": {
+    "start": 1492,
+    "precision": "year",
+    "display": "1492"
+   },
+   "location": [
+    "Caraïbes (Amérique)"
+   ],
+   "actors": [
+    "Christopher Columbus",
+    "Ferdinand of Aragon",
+    "Isabella of Castile"
+   ],
+   "summary_as_taught": "The textbook presents Christophe Colomb as a Genoese navigator who sought to reach the Indies by sailing west. After being rejected by the King of Portugal, his project was financed by the Spanish monarchs Ferdinand and Isabella. In 1492, he reached America, though he remained convinced until his death that he had found a new route to Asia.",
+   "quote": {
+    "text": "D'origine génoise, Christophe Colomb est un navigateur qui se donne comme objectif le plan d'atteindre les Indes par l'ouest.",
+    "translation_en": "Of Genoese origin, Christopher Columbus is a navigator who sets himself the goal of reaching the Indies by the west.",
+    "locator": "Cours — Navigations et explorations européennes — Repères Christophe Colomb — https://www.lelivrescolaire.fr/page/6408053, manuel p. 96"
+   },
+   "themes": [
+    "exploration"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The textbook presents Columbus as determined and supported by Spain, but it also notes that he never realized he had discovered a new continent. The discovery is framed as part of a broader European expansion rather than a heroic individual act.",
+   "source": {
+    "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 3 — L’ouverture atlantique : les conséquences des « grandes découvertes » (pp. 92-113)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "2de",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "columbian-exchange"
+   },
+   "about": [
+    "MX"
+   ]
+  },
+  {
+   "id": "fr-treaty-tordesillas-1494",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "Treaty of Tordesillas (1494)",
+    "local": "Traité de Tordesillas (1494)"
+   },
+   "date": {
+    "start": 1494,
+    "precision": "year",
+    "display": "1494"
+   },
+   "location": [
+    "Tordesillas, Espagne (ligne méridienne dans l'océan Atlantique)"
+   ],
+   "actors": [
+    "Ferdinand II of Aragon",
+    "Isabella I of Castile",
+    "John II of Portugal"
+   ],
+   "summary_as_taught": "In 1494, Spain and Portugal signed the Treaty of Tordesillas, dividing the newly discovered lands outside Europe along a meridian 370 leagues west of the Cape Verde islands. The treaty gave Portugal the right to claim Brazil and Spain the rest of the Americas, ignoring the inhabitants and other European powers.",
+   "quote": {
+    "text": "tout ce qui a été découvert jusqu'à présent et se découvrirait à l'avenir par ledit seigneur roi de Portugal et ses vaisseaux, soit îles soit terres fermes, […] que tout cela soit et appartienne audit seigneur de Portugal",
+    "translation_en": "everything that has been discovered up to now and will be discovered in the future by the said lord king of Portugal and his vessels, whether islands or mainlands, […] that all of it be and belong to the said lord of Portugal",
+    "locator": "Cours — Navigations et explorations européennes — Doc. 3 Le traité de Tordesillas (1494) — https://www.lelivrescolaire.fr/page/6408053, manuel p. 96"
+   },
+   "themes": [
+    "power-hunger"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The textbook presents the treaty as a competitive division of the world between two powers, with no consideration for the indigenous peoples. It highlights the arbitrariness and the exclusion of other European nations.",
+   "source": {
+    "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 3 — L’ouverture atlantique : les conséquences des « grandes découvertes » (pp. 92-113)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "2de",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "treaty-of-tordesillas"
+   }
+  },
+  {
+   "id": "fr-conquest-tenochtitlan-1521",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "Conquest of Tenochtitlan by Cortés (1521)",
+    "local": "Conquête de Tenochtitlan par Cortès (1521)"
+   },
+   "date": {
+    "start": 1521,
+    "precision": "year",
+    "display": "1521"
+   },
+   "location": [
+    "Tenochtitlan (Mexico)"
+   ],
+   "actors": [
+    "Hernán Cortés",
+    "Moctezuma II",
+    "La Malinche",
+    "Spanish conquistadors",
+    "Tlaxcalan allies"
+   ],
+   "summary_as_taught": "In 1521, Hernán Cortés conquered the Aztec capital Tenochtitlan as Spanish conquistadors pushed from their Caribbean and coastal footholds into the interior. The textbook attributes the Spanish victory not to any inherent superiority but to horses and firearms, indigenous political divisions, and above all a 'microbial shock': over two centuries, between 60% and 90% of Amerindians died of diseases the Europeans brought, so the conquistadors fought populations already devastated. The fall of Tenochtitlan marked a major step in Spanish colonization of the Americas.",
+   "quote": {
+    "text": "Hernán Cortès conquiert en 1521 la capitale aztèque de Tenochtitlan (Mexique)",
+    "translation_en": "Hernán Cortés conquered in 1521 the Aztec capital of Tenochtitlan (Mexico)",
+    "locator": "Cours — Des conquêtes aux premiers empires européens — https://www.lelivrescolaire.fr/page/6437256, manuel p. 98"
+   },
+   "themes": [
+    "power-hunger"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The textbook stresses the destructiveness of the conquest, the role of disease, and the collaboration of indigenous allies. It does not glorify Cortés but presents the event as a violent takeover with devastating consequences for the native population.",
+   "source": {
+    "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 3 — L’ouverture atlantique : les conséquences des « grandes découvertes » (pp. 92-113)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "2de",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "conquest-of-mexico",
+    "wikidata": "Q170314"
+   },
+   "about": [
+    "MX"
+   ]
+  },
+  {
+   "id": "fr-valladolid-controversy-1550",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "The Valladolid Controversy (1550)",
+    "local": "La controverse de Valladolid (1550)"
+   },
+   "date": {
+    "start": 1550,
+    "end": 1551,
+    "precision": "year",
+    "display": "1550-1551"
+   },
+   "location": [
+    "Valladolid, Espagne"
+   ],
+   "actors": [
+    "Bartolomé de Las Casas",
+    "Juan Ginés de Sepúlveda",
+    "Charles V"
+   ],
+   "summary_as_taught": "In 1550-1551, at Valladolid, a formal debate took place to determine the proper treatment of indigenous Americans. Las Casas argued that Indians were rational humans capable of receiving Christianity peacefully, while Sepúlveda argued they were barbarians and needed to be subjugated. The debate concluded that Indians had souls and should not be enslaved, but in practice, forced labor continued.",
+   "quote": {
+    "text": "Les Indiens ont d'aussi bons entendements, des esprits aussi perspicaces, aussi capables et dociles pour n'importe quelle science morale et doctrine spéculative.",
+    "translation_en": "The Indians have as good understandings, as perspicacious minds, as capable and docile for any moral science and speculative doctrine.",
+    "locator": "Point de passage — Bartolomé de Las Casas et la controverse de Valladolid (1550) — Doc. 3 — https://www.lelivrescolaire.fr/page/6438530, manuel p. 100"
+   },
+   "themes": [
+    "justice-cry",
+    "tolerance"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The textbook highlights this as a key intellectual moment where the humanity of Amerindians was officially recognized, but it also notes the gap between theory and practice, as violence and exploitation continued.",
+   "source": {
+    "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 3 — L’ouverture atlantique : les conséquences des « grandes découvertes » (pp. 92-113)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "2de",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-sugar-economy-slave-trade",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "The birth of the sugar economy and slavery in Brazil and the Caribbean",
+    "local": "La naissance de l'économie sucrière et de l'esclavage au Brésil et dans les îles caribéennes"
+   },
+   "date": {
+    "start": 1500,
+    "end": 1600,
+    "precision": "era",
+    "display": "XVIe-XVIIe siècle"
+   },
+   "location": [
+    "Brésil",
+    "îles caribéennes",
+    "Afrique (fournisseurs d'esclaves)"
+   ],
+   "actors": [
+    "European colonists",
+    "enslaved Africans",
+    "Portuguese and Spanish merchants"
+   ],
+   "summary_as_taught": "The demand for sugar in Europe led to the establishment of sugar plantations in Brazil and the Caribbean. After the decimation of the indigenous population, African slaves were imported in massive numbers. Working conditions were brutal, with high mortality requiring constant new shipments. This system formalized the Atlantic slave trade, deporting about 13 million Africans to the Americas between the 16th and 19th centuries.",
+   "quote": {
+    "text": "Le travail est insupportable, les serviteurs toujours à l'ouvrage, et par conséquent de nombreux esclaves en meurent.",
+    "translation_en": "The work is unbearable, the servants always at work, and consequently many slaves die of it.",
+    "locator": "Point de passage — Au Brésil et dans les îles caribéennes, la naissance de l'économie sucrière et de l'esclavage — Doc. 5 — https://www.lelivrescolaire.fr/page/6441743, manuel p. 106"
+   },
+   "themes": [
+    "uprooted"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The textbook strongly emphasizes the suffering and death of slaves, presenting the sugar economy as a predatory system. It connects the economy to the slave trade and shows the systemic nature of exploitation.",
+   "source": {
+    "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 3 — L’ouverture atlantique : les conséquences des « grandes découvertes » (pp. 92-113)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "2de",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "atlantic-slave-trade",
+    "wikidata": "Q10701282"
+   }
+  },
+  {
+   "id": "fr-silver-circulation-16c",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "Gold and silver from the Americas to Europe (16th century)",
+    "local": "L'or et l'argent des Amériques à l'Europe (XVIe siècle)"
+   },
+   "date": {
+    "start": 1530,
+    "end": 1600,
+    "precision": "era",
+    "display": "XVIe siècle"
+   },
+   "location": [
+    "Mines du Mexique et du Pérou (Potosí)",
+    "Séville",
+    "Europe",
+    "Asie"
+   ],
+   "actors": [
+    "Amerindian miners",
+    "Spanish merchants",
+    "English privateers"
+   ],
+   "summary_as_taught": "Huge amounts of silver and gold were extracted from American mines under dangerous, often fatal forced-labor conditions -- the textbook's imagery highlights the toxic mercury used to process the ore at Santo Domingo. The precious metals were shipped to Spain, causing inflation across Europe, and much of the silver then flowed onward to Asia to purchase spices, silk, and porcelain. This circulation built a global trade network, but its benefits were uneven even within Europe, and the extraction itself caused immense suffering.",
+   "quote": {
+    "text": "Tout est plus cher en Espagne qu'en Italie, et en Italie qu'en France, et même les services et travaux qui nécessitent de la main-d'oeuvre",
+    "translation_en": "Everything is more expensive in Spain than in Italy, and in Italy than in France, and even the services and works that require labor",
+    "locator": "Point de passage — L'or et l'argent des Amériques à l'Europe — Doc. 4 — https://www.lelivrescolaire.fr/page/6445493, manuel p. 112"
+   },
+   "themes": [
+    "colonial-extraction"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The textbook emphasizes the economic impact, the inflation in Europe, and the long-distance trade. It does not romanticize the riches but connects them to the suffering of workers and the systemic exploitation.",
+   "source": {
+    "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 3 — L’ouverture atlantique : les conséquences des « grandes découvertes » (pp. 92-113)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "2de",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "columbian-exchange"
+   },
+   "about": [
+    "IN",
+    "MX"
+   ]
+  },
+  {
+   "id": "fr-gutenberg-printing",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "Gutenberg invents the printing press with movable type",
+    "local": "Invention de l'imprimerie (Gutenberg)"
+   },
+   "date": {
+    "start": 1455,
+    "precision": "year",
+    "display": "vers 1455"
+   },
+   "location": [
+    "Mainz, Saint Empire romain germanique"
+   ],
+   "actors": [
+    "Johannes Gutenberg"
+   ],
+   "summary_as_taught": "Around 1455, the German goldsmith Johannes Gutenberg invented movable type and the printing press, allowing books to be reproduced in large numbers at lower cost. This technological breakthrough transformed the circulation of ideas and became a key driver of the Renaissance and Reformation. The textbook presents it as a major technical progress, though it notes that many innovations were refinements rather than wholly new inventions.",
+   "quote": {
+    "text": "L'invention de l'imprimerie permet de reproduire les livres en un très grand nombre d'exemplaires, ce qui diminue leur prix.",
+    "translation_en": "The invention of printing made it possible to reproduce books in very large numbers, which reduced their price.",
+    "locator": "Cours — La circulation des nouvelles idées — https://www.lelivrescolaire.fr/page/6401642 (manuel p. 132)"
+   },
+   "themes": [],
+   "emphasis": 4,
+   "framing_notes": "The printing press is presented as a technical progress that greatly facilitated the spread of ideas, but the textbook also relativizes its impact by noting that early printed books were mainly religious and that manuscripts continued. The invention is placed in the context of a broader 'period of cultural and artistic effervescence'.",
+   "alignment": {
+    "global_key": "printing-revolution"
+   },
+   "source": {
+    "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 4 — Renaissance, humanisme et réformes : les mutations de l’Europe (pp. 120-143)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "2de",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-sistine-chapel",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "Michelangelo paints the ceiling of the Sistine Chapel",
+    "local": "1508 - Michel-Ange peint la chapelle Sixtine"
+   },
+   "date": {
+    "start": 1508,
+    "end": 1512,
+    "precision": "year",
+    "display": "1508-1512"
+   },
+   "location": [
+    "Rome, Vatican"
+   ],
+   "actors": [
+    "Michel-Ange (Michelangelo Buonarroti)",
+    "Pape Jules II"
+   ],
+   "summary_as_taught": "In 1508, Pope Julius II commissioned the Florentine artist Michelangelo to paint the ceiling of the Sistine Chapel in Rome. Initially a sculptor, Michelangelo reluctantly took on the painting project and worked from 1508 to 1512, creating nine scenes from the Book of Genesis. The work became a masterpiece of Renaissance art, demonstrating new techniques such as foreshortening and a humanist vision of man's relationship with God. The textbook highlights the difficult conditions, including financial disputes and papal demands.",
+   "quote": {
+    "text": "Quand j'eus placé la statue sur la façade de San-Petronio et que je fus de retour à Rome, le pape Jules ne voulut encore pas que je fisse sa sépulture, et il m'employa à peindre la voûte de Sixte.",
+    "translation_en": "When I had placed the statue on the facade of San Petronio and returned to Rome, Pope Julius still did not want me to make his tomb, and he employed me to paint the vault of the Sistine Chapel.",
+    "locator": "Point de passage — 1508 - Michel-Ange peint la chapelle Sixtine — https://www.lelivrescolaire.fr/page/6400354 (Doc. 3, manuel p. 130)"
+   },
+   "themes": [
+    "art-soul",
+    "builders"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The event is presented as a showcase of Renaissance artistic achievement and the patronage system. The textbook focuses on the negotiation between artist and pope, Michelangelo's reluctance, and the scale of the work. The artistic result is celebrated, but the process is shown as fraught with difficulties.",
+   "source": {
+    "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 4 — Renaissance, humanisme et réformes : les mutations de l’Europe (pp. 120-143)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "2de",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-erasmus-humanist",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "Erasmus, prince of the humanists",
+    "local": "Érasme, prince des humanistes"
+   },
+   "date": {
+    "start": 1467,
+    "end": 1536,
+    "precision": "era",
+    "display": "1467-1536"
+   },
+   "location": [
+    "Rotterdam, Pays-Bas; voyages à travers l'Europe"
+   ],
+   "actors": [
+    "Érasme (Didier Erasmus de Rotterdam)"
+   ],
+   "summary_as_taught": "Erasmus of Rotterdam embodied the humanist ideal: a scholar dedicated to ancient languages, translating texts, and promoting education. He maintained a vast correspondence with intellectuals across Europe, forming the 'Republic of Letters'. He called for a return to the sources of Christianity and criticized clergy abuses, but opposed Luther's schism, advocating for peace and unity. The textbook presents him as a model humanist who valued tolerance, learning, and religious reform without division.",
+   "quote": {
+    "text": "Je voudrais que toutes les plus humbles des femmes lisent les Évangiles, lisent les épîtres de saint Paul.",
+    "translation_en": "I would like all the humblest women to read the Gospels, to read the epistles of Saint Paul.",
+    "locator": "Point de passage — Érasme, prince des humanistes — https://www.lelivrescolaire.fr/page/6403428 (Doc. 5, manuel p. 134)"
+   },
+   "themes": [
+    "tolerance",
+    "word-power"
+   ],
+   "emphasis": 5,
+   "framing_notes": "Erasmus is presented as the ideal humanist: peaceful, learned, and critical of the Church but opposed to violent rupture. The textbook emphasizes his desire to make the Bible accessible to all, including women and non-scholars. His pacifism and dedication to education are highlighted as core humanist values.",
+   "source": {
+    "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 4 — Renaissance, humanisme et réformes : les mutations de l’Europe (pp. 120-143)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "2de",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-luther-95-theses",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "Martin Luther posts his 95 Theses",
+    "local": "1517 - Luther ouvre le temps des réformes"
+   },
+   "date": {
+    "start": 1517,
+    "precision": "year",
+    "display": "31 octobre 1517"
+   },
+   "location": [
+    "Wittenberg, Saint Empire romain germanique"
+   ],
+   "actors": [
+    "Martin Luther",
+    "Albrecht, archevêque de Mayence"
+   ],
+   "summary_as_taught": "In 1517, the German monk Martin Luther wrote to Archbishop Albrecht of Mainz to denounce the sale of indulgences, possibly posting his 95 Theses on the door of the Wittenberg castle church. He criticized the Church's practice of selling indulgences to finance the construction of St. Peter's Basilica in Rome. Excommunicated in 1520 and outlawed by Charles V in 1522, Luther's ideas spread rapidly, leading to the Protestant Reformation. The textbook emphasizes his challenge to Church corruption and the printing press's role in disseminating his ideas.",
+   "quote": {
+    "text": "On porte par tout le pays, au nom de votre grâce et seigneurie, l'indulgence papale pour la construction de la cathédrale de Saint-Pierre de Rome.",
+    "translation_en": "Throughout the country, in the name of your grace and lordship, the papal indulgence is being carried for the construction of St. Peter's Cathedral in Rome.",
+    "locator": "Point de passage — 1517 - Luther ouvre le temps des réformes — https://www.lelivrescolaire.fr/page/6408798 (Doc. 1, manuel p. 138)"
+   },
+   "themes": [
+    "reform",
+    "justice-cry"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The event is presented as a turning point that shattered the unity of Western Christendom. The textbook highlights the financial corruption of the Church and Luther's desire for a return to scripture. It also notes the rapid radicalization of the movement and the role of the printing press in spreading the theses.",
+   "alignment": {
+    "global_key": "protestant-reformation"
+   },
+   "source": {
+    "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 4 — Renaissance, humanisme et réformes : les mutations de l’Europe (pp. 120-143)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "2de",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-council-trent",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "The Council of Trent and the Catholic Counter-Reformation",
+    "local": "Le concile de Trente"
+   },
+   "date": {
+    "start": 1545,
+    "end": 1563,
+    "precision": "year",
+    "display": "1545-1563"
+   },
+   "location": [
+    "Trente, Italie"
+   ],
+   "actors": [
+    "Pape Paul III",
+    "concile de Trente"
+   ],
+   "summary_as_taught": "In response to the Protestant Reformation, the Catholic Church convened the Council of Trent from 1545 to 1563. It reaffirmed key Catholic doctrines: the authority of the Vulgate Bible, the seven sacraments, and the hierarchical structure of the clergy. The Council also promoted education through catechism and new orders like the Jesuits to combat Protestantism. The textbook presents it as the Catholic Counter-Reformation that reaffirmed core beliefs while initiating internal reforms.",
+   "quote": {
+    "text": "On doit avoir et garder, surtout dans les églises, les images du Christ, de la Vierge Marie mère de Dieu et des autres saints, et leur rendre l'honneur et la vénération qui leur sont dus.",
+    "translation_en": "One must have and keep, especially in churches, images of Christ, of the Virgin Mary Mother of God, and of other saints, and give them the honor and veneration that is due to them.",
+    "locator": "Cours — Réformes et Contre-Réforme — https://www.lelivrescolaire.fr/page/6404428 (Doc. 2, manuel p. 136)"
+   },
+   "themes": [
+    "reform"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The textbook presents the Council of Trent as a defensive response to Protestantism, reaffirming Catholic identity and practices. It emphasizes the reaffirmation of tradition and the role of art (baroque) in promoting Catholicism. Trimmed 'tolerance' at audit: Trent itself is a doctrinal reassertion, not a tolerance measure — the chapter's tolerance outcomes (Peace of Augsburg, Edict of Nantes) belong to the wars' resolution, not to Trent. The measures of tolerance are mentioned as outcomes of the religious conflicts.",
+   "source": {
+    "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 4 — Renaissance, humanisme et réformes : les mutations de l’Europe (pp. 120-143)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "2de",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-renaissance-art",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "Artistic Renaissance in Florence and the courts",
+    "local": "Une période d'effervescence culturelle et artistique"
+   },
+   "date": {
+    "start": 1450,
+    "end": 1550,
+    "precision": "era",
+    "display": "milieu du XVe - milieu du XVIe siècle"
+   },
+   "location": [
+    "Florence, Milan, Rome; France, Anvers, etc."
+   ],
+   "actors": [
+    "Sandro Botticelli",
+    "Léonard de Vinci",
+    "Michel-Ange",
+    "les Médicis",
+    "Francis I of France"
+   ],
+   "summary_as_taught": "Florence and other Italian cities were cradles of the Renaissance, where economic prosperity allowed wealthy merchants and princes to finance artists. Artists like Botticelli, Leonardo, and Michelangelo created works that placed man at the center, using perspective and new techniques. The textbook highlights the renewal of classical themes, the development of portraiture, and the rise of the artist as a recognized intellectual figure. This cultural effervescence spread to the courts of northern Europe and France.",
+   "quote": {
+    "text": "Entre le milieu du XV e siècle et le milieu du XVI e siècle, l'Europe connaît une période d'effervescence culturelle et artistique au cours de laquelle les intellectuels cherchent à établir un nouveau lien avec l'Antiquité et placent l'homme au centre de leurs réflexions.",
+    "translation_en": "Between the middle of the 15th century and the middle of the 16th century, Europe experienced a period of cultural and artistic effervescence during which intellectuals sought to establish a new link with Antiquity and placed man at the center of their reflections.",
+    "locator": "Ouverture — Renaissance, humanisme et réformes : les mutations de l’Europe — https://www.lelivrescolaire.fr/page/6392004 (manuel p. 120)"
+   },
+   "themes": [
+    "golden-age",
+    "art-soul"
+   ],
+   "emphasis": 4,
+   "framing_notes": "This event serves as an overarching theme for the chapter. The textbook presents the Renaissance as a rebirth of classical culture, with an emphasis on humanism and artistic innovation. It highlights the patronage system and the new status of artists. The event includes the role of women artists and intellectuals, but mentions them briefly. Divergence-watch: the chapter's own Cours 1 credits the 'return to ancient sources' partly to Greek intellectuals fleeing west after the 1453 Ottoman capture of Constantinople — the same parentage claim Greece's own textbook makes for the Renaissance (registry key 'renaissance').",
+   "alignment": {
+    "global_key": "renaissance"
+   },
+   "source": {
+    "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 4 — Renaissance, humanisme et réformes : les mutations de l’Europe (pp. 120-143)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "2de",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-st-bartholomew-massacre",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "The Saint-Bartholomew's Day Massacre",
+    "local": "Le massacre de la Saint-Barthélemy"
+   },
+   "date": {
+    "start": 1572,
+    "precision": "day",
+    "display": "24 août 1572"
+   },
+   "location": [
+    "Paris (initial killings)",
+    "then the whole kingdom"
+   ],
+   "actors": [
+    "Catherine de Médicis",
+    "Duc de Guise",
+    "Gaspard de Coligny",
+    "Huguenots"
+   ],
+   "summary_as_taught": "On 24 August 1572 Admiral Gaspard de Coligny, chief of the Protestant faction, is assassinated; the same day the Guise organise the massacre of the Huguenots with the complicity of the royal guards and the urban militia. The killings spread across the kingdom, killing at least 10,000. The chapter places Catherine de Médicis' 1561 letter — admitting that 'cautery' had only multiplied the evil — as the lead document of the section, the policy of religious conciliation that the massacre then sweeps away. Catherine's own role in the massacre is explicitly flagged as 'still difficult to establish', a small but real historiographical hedge.",
+   "quote": {
+    "text": "Nous avons, durant vingt ou trente ans, essayé le cautère 1 pour arracher la contagion de ce mal d'entre nous, et nous avons vu par expérience que cette violence n'a servi qu'à le croître et le multiplier.",
+    "translation_en": "For twenty or thirty years, we have tried the cautery to root out the contagion of this evil among us, and we have seen by experience that this violence has only served to increase and multiply it.",
+    "locator": "Cours — L'État à l'épreuve des conflits religieux — https://www.lelivrescolaire.fr/page/6451002, manuel p. 152"
+   },
+   "themes": [
+    "inner-war"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter's emotional peak of horror — at least 10,000 dead, kingdom-wide. The lead document is the 1561 letter on the failure of 'cautery', setting up the irony that the policy of religious moderation failed and the chapter then teaches the descent into massacre. Catherine's responsibility is acknowledged as a live historiographical question rather than settled. The chapter closes the religious-wars section by noting the monarchy emerges 'renforcée' (strengthened) — the killing is absorbed into a state-affirmation arc. Trimmed 'martyrdom' at audit: the chapter narrates the massacre statistically (a death toll), not as a commemorated martyrdom with named honorees.",
+   "source": {
+    "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 5 — L'affirmation de l'État dans le royaume de France (pp. 148-166)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "2de",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-edict-of-nantes-revocation",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "The Edict of Nantes (1598) and its Revocation (1685)",
+    "local": "L'édit de Nantes et l'édit de Fontainebleau"
+   },
+   "date": {
+    "start": 1598,
+    "end": 1685,
+    "precision": "year",
+    "display": "avril 1598 – 1685"
+   },
+   "location": [
+    "whole kingdom (edict)",
+    "southwest France (dragonnades)"
+   ],
+   "actors": [
+    "Henry IV of France",
+    "Louis XIV",
+    "Huguenots"
+   ],
+   "summary_as_taught": "On 30 April 1598 Henri IV promulgates the Edict of Nantes, ending 36 years of religious wars and granting the Huguenots freedom of conscience, limited freedom of worship, places of safety, and access to universities. Almost a century later, after dragonnades persecutions in the south and southwest since 1681, Louis XIV signs the Edict of Fontainebleau: the Edict of Nantes is 'perpetually and irrevocably' revoked, Reformed worship forbidden, ministers ordered to leave the kingdom within fifteen days, Protestant schools banned. The chapter frames the revocation as the closing of tolerance under the imperative of Catholic unity associated with absolute monarchy.",
+   "quote": {
+    "text": "avons par ce présent édit perpétuel et irrévocable, supprimé et révoqué, l'édit du Roi notredit aïeul, donné à Nantes au mois d'avril 1598",
+    "translation_en": "by this present perpetual and irrevocable edict, have suppressed and revoked the edict of the King our said grandfather, given at Nantes in the month of April 1598",
+    "locator": "Point de passage — L'édit de Nantes et sa révocation — https://www.lelivrescolaire.fr/page/6451003, manuel p. 154"
+   },
+   "themes": [
+    "tolerance"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter frames the Edict of Nantes as Henri IV's wise restoration of royal authority, and the revocation as the logical endpoint of absolutist logic — one king, one faith. The quiz at the end makes the causal link explicit: the king revoked the edict 'to impose Catholic faith, associated with royal absolutism, throughout the kingdom'. Notably absent from the framing: the Huguenot diaspora after 1685 and the revocation's central place in French Protestant memory. The chapter is internally inconsistent on the exact day of the 1598 edict — cours 1 gives '13 avril 1598', the point de passage gives '30 avril 1598' — recorded here as framing.",
+   "source": {
+    "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 5 — L'affirmation de l'État dans le royaume de France (pp. 148-166)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "2de",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-villers-cotterets-ordinance",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "The Ordinance of Villers-Cotterêts (1539)",
+    "local": "L'ordonnance de Villers-Cotterêts"
+   },
+   "date": {
+    "start": 1539,
+    "precision": "day",
+    "display": "25 août 1539"
+   },
+   "location": [
+    "Villers-Cotterêts"
+   ],
+   "actors": [
+    "Francis I of France"
+   ],
+   "summary_as_taught": "Composed of 192 articles and promulgated on 25 August 1539, the Ordinance of Villers-Cotterêts obliges religious authorities to keep parish registers and imposes French in all official acts, judgments and procedures of the sovereign courts. The chapter frames it as an essential step in the administrative construction and centralisation of the state. Articles 110 and 111 have never been repealed — the ordinance remains, the chapter teaches, the oldest legislative text still in force in France.",
+   "quote": {
+    "text": "L'ordonnance de 1539 […] n'a pas cessé d'être une loi de l'État ; une partie de ses dispositions a été insérée dans les ordonnances postérieures, et notamment celles de 1667 et de 1670.",
+    "translation_en": "The ordinance of 1539 [...] has never ceased to be a law of the State; part of its provisions has been inserted into later ordinances, notably those of 1667 and 1670.",
+    "locator": "Point de passage — 1539 - L'ordonnance de Villers-Cotterêts — https://www.lelivrescolaire.fr/page/6451272, manuel p. 162"
+   },
+   "themes": [
+    "state-building"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter underlines two practical effects — parish registers as a documentary infrastructure (whose value to historians is later picked up in the 'défi à l'oral') and French as the language of official acts, against the patois still spoken in the provinces (illustrated by an Auvergne schoolmaster's deliberation in Occitan, 1555). The ordinance is taught as the cornerstone of a long administrative unification, with continuity shown into the ordinances of 1667 and 1670. The challenge question at the end ('La langue de la République est le français') pushes the link forward to the Constitution of the Fifth Republic.",
+   "source": {
+    "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 5 — L'affirmation de l'État dans le royaume de France (pp. 148-166)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "2de",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-versailles-sun-king",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "Versailles and the Court of the Sun King",
+    "local": "Versailles et la société de cour"
+   },
+   "date": {
+    "start": 1662,
+    "end": 1682,
+    "precision": "year",
+    "display": "1662–1682"
+   },
+   "location": [
+    "Versailles"
+   ],
+   "actors": [
+    "Louis XIV",
+    "Élisabeth Charlotte du Palatinat (Princess Palatine)",
+    "Louis de Saint-Simon"
+   ],
+   "summary_as_taught": "From 1662 Louis XIV launches the construction of the palace and gardens of Versailles on the site of his father Louis XIII's modest hunting lodge; the court settles there permanently in 1682 with the organs of government installed. The architecture becomes the radiant symbol of absolute monarchy and the place of a court society minutely regulated by protocol and etiquette. After the troubled Fronde, the chapter teaches, the goal is to subject the nobility to royal authority — every moment of the day, from the king's lever to his coucher, becomes a stage on which presence is reward and absence disgrace.",
+   "quote": {
+    "text": "D'abord je suis allée à Versailles, où nous étions occupés toute la journée.",
+    "translation_en": "First I went to Versailles, where we were occupied the whole day long.",
+    "locator": "Point de passage — Versailles, le « Roi-Soleil » et la société de cour — https://www.lelivrescolaire.fr/page/6451314, manuel p. 164"
+   },
+   "themes": [
+    "state-building"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter's symbolic peak of absolutism — Versailles as theatre. The Nocret painting at the chapter opening (the royal family portrayed as Olympian gods) is read explicitly as 'royal propaganda'. The Saint-Simon document on assiduity makes the mechanism explicit: the king himself distinguishes and remembers who is present and who is absent. Notably softened: the cost to public finances, which the same chapter later confronts via Fénelon's 1694 letter in cours 4. The European imitation effect ('all princes wanted to imitate') is taught as evidence of Versailles's radiance rather than of French extravagance. Audit correction: the letter's author is named only 'la princesse Palatine' in the source (Doc. 1); the drafter had supplied an incorrect specific identity (a later, unrelated Orléans princess) — corrected here to the actual letter-writer, Louis XIV's sister-in-law Élisabeth Charlotte du Palatinat, known as 'Madame' or Liselotte.",
+   "source": {
+    "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 5 — L'affirmation de l'État dans le royaume de France (pp. 148-166)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "2de",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-compagnie-des-indes-colbert",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "Colbert's Compagnie des Indes (1664) and the mercantilist policy",
+    "local": "La Compagnie des Indes orientales et la politique mercantiliste de Colbert"
+   },
+   "date": {
+    "start": 1664,
+    "precision": "year",
+    "display": "1664"
+   },
+   "location": [
+    "Paris (foundation)",
+    "Indian Ocean and East Asia (Compagnie des Indes)",
+    "Marseille and Sète (Compagnie du Levant)"
+   ],
+   "actors": [
+    "Jean-Baptiste Colbert",
+    "Louis XIV",
+    "François Charpentier"
+   ],
+   "summary_as_taught": "In 1664 Jean-Baptiste Colbert, one of Louis XIV's principal ministers, founds the Compagnie des Indes orientales with a monopoly over trade in the Indian Ocean and East Asia, followed in 1670 by the Compagnie du Levant between Marseille, Sète and the ports of the Ottoman Empire. The aim is mercantilist: to favour exports and draw precious metals into the kingdom. The chapter juxtaposes the promise (Charpentier 1664: 'no commerce in the world is richer than that of the East Indies') with the limits — the Compagnie du Levant, an Arrêt du Conseil of 1704 records, 'never established any trading post or warehouse in the Levant, never had ships or boats'.",
+   "quote": {
+    "text": "Entre tous les commerces qui se font dans toutes les parties du monde, il n'y en a point de plus riche ni de plus considérable que celui des Indes Orientales.",
+    "translation_en": "Of all the trades carried on in every part of the world, there is none richer or more considerable than that of the East Indies.",
+    "locator": "Point de passage — La politique maritime et mercantiliste de Colbert — https://www.lelivrescolaire.fr/page/6451308, manuel p. 163"
+   },
+   "themes": [
+    "state-building",
+    "critical-eye"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The chapter presents Colbert's companies in mercantilist terms (favourable balance of trade, inflow of precious metals). The Arrêt du Conseil of 1704 — cited by the chapter itself — quietly undermines the success narrative by showing that the Compagnie du Levant never established a single comptoir. Added 'critical-eye' at audit: the point de passage deliberately pairs Charpentier's 1664 promotional boast with the 1704 official arrêt exposing its failure, teaching students to weigh contradicting primary sources against each other. The first French colonial empire (New France, the Antilles, Indian comptoirs), taught in cours 2, is dismantled after the Seven Years' War and the 1763 Treaty of Paris. The chapter also frames Lorient and Marseille as the ports that benefit most, and notes the English rival (East India Company) in the challenge question.",
+   "source": {
+    "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 5 — L'affirmation de l'État dans le royaume de France (pp. 148-166)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "2de",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "about": [
+    "IN"
+   ]
+  },
+  {
+   "id": "fr-fronde-and-contestation",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "The Fronde and the Contestation of Absolutism",
+    "local": "La Fronde et la contestation de l'absolutisme"
+   },
+   "date": {
+    "start": 1589,
+    "end": 1694,
+    "precision": "era",
+    "display": "1589–1694 (Fronde: 1648–1653)"
+   },
+   "location": [
+    "Paris (parlementary and princely Fronde)",
+    "whole kingdom"
+   ],
+   "actors": [
+    "Parlement de Paris",
+    "Anne of Austria",
+    "Jules Mazarin",
+    "Louis II de Bourbon (le Grand Condé)",
+    "Anne Marie Louise d'Orléans (la Grande Mademoiselle)",
+    "François Fénelon"
+   ],
+   "summary_as_taught": "From May 1648 to March 1649 the Parlement de Paris demands the suppression of intendants and lettres de cachet; in 1650 opens the Fronde des princes, with the great nobles — Condé, the Grande Mademoiselle — opposing the regent Anne of Austria and her minister Mazarin, who is forced into two exiles by a flood of pamphlets (the mazarinades). The Fronde ends with a return to absolutist principles from 1653. The chapter extends this tradition of contestation across the century: monarchomaques asserting that resistance to a tyrant king is legitimate, regicides of Henri III (1589) and Henri IV (1610), and Fénelon's 1694 letter accusing Louis XIV of having made the French name 'odious' and France 'a great desolate hospital'.",
+   "quote": {
+    "text": "On a rendu votre nom odieux, et toute la nation française insupportable à tous nos voisins.",
+    "translation_en": "Your name has been made odious, and the whole French nation unbearable to all our neighbours.",
+    "locator": "Cours — La monarchie absolue, un modèle politique en question — https://www.lelivrescolaire.fr/page/6451320, manuel p. 166"
+   },
+   "themes": [
+    "inner-war",
+    "popular-sovereignty"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter teaches that absolutism was contested from within the realm (Fronde, monarchomaques, parlements) and from outside (clandestine Dutch and allied gazettes during the Nine Years' War describing the burning of the Palatinate). The Fronde is presented paradoxically as a defeat that confirms absolutism: 'a return to absolutist principles from 1653'. The framing of its outcome is therefore absorption — the state metabolises the challenge. The chapter closes with the 1709 Great Winter graphic-novel reference, reinforcing the message of late-Louis-XIV fragility that Fénelon's letter had already articulated in 1694. Date range widened at audit to 1589–1694: the drafter had scoped the event to the Fronde alone (1648–1653), but the summary and the quoted document (Fénelon, 1694) span the full century of contestation the chapter itself narrates, from the 1589/1610 regicides through the monarchomaques to Fénelon's letter. Trimmed 'justice-cry': this is a political-theory and power-sharing contest (fits 'popular-sovereignty'), not an individual's moral cry against injustice at personal cost.",
+   "source": {
+    "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 5 — L'affirmation de l'État dans le royaume de France (pp. 148-166)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "2de",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-first-english-revolution",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "The First English Revolution and the Execution of Charles I (1649)",
+    "local": "La première révolution anglaise et l'exécution de Charles Ier"
+   },
+   "date": {
+    "start": 1649,
+    "precision": "day",
+    "display": "30 January 1649"
+   },
+   "location": [
+    "England"
+   ],
+   "actors": [
+    "Charles I",
+    "Oliver Cromwell"
+   ],
+   "summary_as_taught": "The chapter explains that Charles I's absolutist intentions led to civil war. In 1648, a High Court of Justice condemned him to death for shedding his subjects' blood, and he was beheaded on January 30, 1649. The monarchy was then briefly replaced by a republic under Cromwell.",
+   "quote": {
+    "text": "En 1648, une Haute Cour de justice le condamne à la peine capitale, pour avoir versé le sang de ses sujets.",
+    "translation_en": "In 1648, a High Court of Justice condemned him to the death penalty, for having shed the blood of his subjects.",
+    "locator": "Cours — En Angleterre, la mise en place d’une monarchie parlementaire — https://www.lelivrescolaire.fr/page/6480784 (manuel p. 178)"
+   },
+   "themes": [
+    "popular-sovereignty"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The execution is presented as a decisive step against royal absolutism, framing the king's death as a judicial act by the people's representatives. Trimmed 'reform' at audit: a regicide and a brief, soon-reversed republic reads as revolutionary rupture rather than the deliberate institutional remaking the theme's vocabulary describes.",
+   "source": {
+    "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 6 — Le modèle britannique et son influence (pp. 174-185)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "2de",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "also": [
+     "english-revolution-1688"
+    ]
+   }
+  },
+  {
+   "id": "fr-habeas-corpus",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "The Habeas Corpus Act (1679)",
+    "local": "L’Habeas Corpus Act (1679)"
+   },
+   "date": {
+    "start": 1679,
+    "precision": "day",
+    "display": "27 May 1679"
+   },
+   "location": [
+    "England"
+   ],
+   "actors": [
+    "Parliament",
+    "Charles II"
+   ],
+   "summary_as_taught": "The chapter presents the Habeas Corpus Act as a response to tensions between Catholics and Protestants, designed to prevent arbitrary imprisonment by requiring that prisoners be brought before a court within three days.",
+   "quote": {
+    "text": "L'Habeas Corpus interdit d'emprisonner qui que ce soit sans motif sérieux",
+    "translation_en": "Habeas Corpus forbids imprisoning anyone without serious cause.",
+    "locator": "Point de passage — 1679 et 1689 - L’Habeas Corpus et le Bill of Rights, le refus de l’arbitraire royal — https://www.lelivrescolaire.fr/page/6482750 (manuel p. 180)"
+   },
+   "themes": [
+    "rule-of-law"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The act is taught as a foundational text limiting the Crown's arbitrary power, emphasizing individual freedoms. Trimmed 'justice-cry' at audit: this is a legislative/institutional check, not an individual's moral cry against injustice — the chapter's Doc. 4 (Algernon Sidney, beheaded for asserting the right to resist tyranny) would be the stronger fit for that theme, but it is not part of this drafted event.",
+   "source": {
+    "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 6 — Le modèle britannique et son influence (pp. 174-185)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "2de",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-glorious-revolution",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "The Glorious Revolution and the Bill of Rights (1688-1689)",
+    "local": "La Glorieuse Révolution et le Bill of Rights (1688-1689)"
+   },
+   "date": {
+    "start": 1688,
+    "end": 1689,
+    "precision": "year",
+    "display": "1688-1689"
+   },
+   "location": [
+    "England"
+   ],
+   "actors": [
+    "James II",
+    "William III",
+    "Mary II",
+    "Parliament"
+   ],
+   "summary_as_taught": "The chapter describes how James II's perceived pro-Catholic policies led to his overthrow by William of Orange in a nearly bloodless revolution. The new monarchs accepted the Bill of Rights in 1689, establishing a parliamentary monarchy and limiting royal powers.",
+   "quote": {
+    "text": "Que le prétendu pouvoir de l'autorité royale de suspendre les lois ou l'exécution des lois sans le consentement du Parlement est illégal",
+    "translation_en": "That the pretended power of the royal authority to suspend laws or the execution of laws without the consent of Parliament is illegal.",
+    "locator": "Point de passage — 1679 et 1689 - L’Habeas Corpus et le Bill of Rights, le refus de l’arbitraire royal — https://www.lelivrescolaire.fr/page/6482750 (manuel p. 180)"
+   },
+   "themes": [
+    "reform",
+    "rule-of-law"
+   ],
+   "emphasis": 5,
+   "framing_notes": "This event is the chapter's climax, presented as the foundation of the British parliamentary system and a model for Enlightenment thinkers. Alignment candidate (not yet a registered key, so left untagged): CN's own textbook teaches 'the English Bourgeois Revolution and the Glorious Revolution' (id cn-british-revolution, 1640-1688) with no partner lane yet — data/global-events.json's _candidates list already flags 'english-revolution-1688' as awaiting a second lane; this event and fr-first-english-revolution would fulfill it. See audit report.",
+   "source": {
+    "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 6 — Le modèle britannique et son influence (pp. 174-185)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "2de",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "english-revolution-1688"
+   }
+  },
+  {
+   "id": "fr-voltaire-lettres-anglaises",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "Voltaire's English Exile and the Publication of the Lettres philosophiques (1726-1734)",
+    "local": "Voltaire et la publication des Lettres anglaises (1726-1733)"
+   },
+   "date": {
+    "start": 1726,
+    "end": 1734,
+    "precision": "year",
+    "display": "1726-1734"
+   },
+   "location": [
+    "England",
+    "France"
+   ],
+   "actors": [
+    "Voltaire",
+    "Isaac Newton"
+   ],
+   "summary_as_taught": "Voltaire, exiled after a conflict with a noble, spent three years in England and was impressed by its political liberties and scientific achievements. He published the Lettres anglaises in 1734, praising British institutions and Newton's work, but the book was censored in France.",
+   "quote": {
+    "text": "La nation anglaise est la seule de la Terre qui soit parvenue à régler le pouvoir des rois en leur résistant, et qui, d'efforts en efforts, ait enfin établi ce gouvernement sage où le prince tout-puissant pour faire du bien a les mains liées pour faire du mal",
+    "translation_en": "The English nation is the only one on Earth that has succeeded in regulating the power of kings by resisting them, and that, through repeated efforts, has finally established this wise government where the prince, all-powerful to do good, has his hands tied to do evil.",
+    "locator": "Point de passage — Voltaire et la publication des Lettres anglaises (1726-1733) — https://www.lelivrescolaire.fr/page/6487124 (manuel p. 184)"
+   },
+   "themes": [
+    "golden-age"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter uses Voltaire to show how the British model directly influenced French Enlightenment thinkers, with censorship highlighting the contrast between French absolutism and British liberties. Trimmed 'word-power' at audit: this is political-philosophical prose admiring a foreign government, not the 'epic/poem as national soul' the theme describes. Theme candidate for themes_proposed: a spirit around admiring and importing a neighbour's liberty despite censorship at home (see audit report) has no vocabulary key yet.",
+   "source": {
+    "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 6 — Le modèle britannique et son influence (pp. 174-185)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "2de",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-american-declaration",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "The American Declaration of Independence (1776)",
+    "local": "La Déclaration d'indépendance américaine (1776)"
+   },
+   "date": {
+    "start": 1776,
+    "precision": "day",
+    "display": "July 4, 1776"
+   },
+   "location": [
+    "Philadelphia, Pennsylvania"
+   ],
+   "actors": [
+    "Thomas Jefferson",
+    "Continental Congress"
+   ],
+   "summary_as_taught": "The chapter presents the Declaration of Independence as the culmination of Enlightenment-inspired resistance to British rule. The American colonists, influenced by British parliamentary ideas, declared their independence and established a new republic.",
+   "quote": {
+    "text": "Dans les Treize Colonies nord‑américaines, cette réflexion nourrit un désir d'indépendance, qui se cristallise en 1776 : la guerre civile débouche sur la naissance d'un nouveau pays, les États‑Unis d'Amérique.",
+    "translation_en": "In the Thirteen North American Colonies, this reflection nourished a desire for independence, which crystallized in 1776: the civil war led to the birth of a new country, the United States of America.",
+    "locator": "Ouverture — Le modèle britannique et son influence — https://www.lelivrescolaire.fr/page/6462235 (manuel p. 174)"
+   },
+   "themes": [
+    "liberation"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter frames the American Revolution as an extension of the British model, emphasizing the role of Enlightenment ideas rather than colonial grievances. Trimmed 'reform' at audit: 'liberation' already covers this precisely; the war is not a remaking of an existing order but a break from it. Notable wording: the chapter's own introduction calls the war 'la guerre civile' (the civil war) in this passage, while the chapter's interactive timeline elsewhere labels the same conflict 'Guerre d'Indépendance américaine' — an internal terminology wobble, recorded as taught. This event overlaps in ground (though not in exact quote) with fr-american-revolution-causes and fr-american-revolution-war, drafted independently from Part 2 of this chapter — see audit report.",
+   "alignment": {
+    "global_key": "american-revolution"
+   },
+   "source": {
+    "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 6 — Le modèle britannique et son influence (pp. 174-185)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "2de",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-british-industrialisation",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "The British Industrial Revolution and Enclosures",
+    "local": "L'essor industriel et le mouvement des enclosures"
+   },
+   "date": {
+    "start": 1650,
+    "end": 1800,
+    "precision": "decade",
+    "display": "1650s–18th century"
+   },
+   "location": [
+    "Great Britain"
+   ],
+   "actors": [
+    "Adam Smith",
+    "Stuart kings"
+   ],
+   "summary_as_taught": "The chapter presents the early industrialisation of Britain as a result of demographic growth, urbanisation, and royal policies, leading to new manufacturing methods in metallurgy and textiles. It highlights the acceleration of enclosures starting in the 1650s, which transformed common lands into pastures for sheep, disrupted peasant communities, and spurred rural exodus. Adam Smith's theory of the division of labour is introduced as a key intellectual contribution.",
+   "quote": {
+    "text": "Ces dix ouvriers pouvaient faire entre eux plus de quarante huit milliers d'épingles dans une journée ; donc, chaque ouvrier, faisant une dixième partie de ce produit, peut être considéré comme faisant dans sa journée quatre mille huit cents épingles.",
+    "translation_en": "These ten workers could make among them more than forty-eight thousand pins in a day; thus each worker, making a tenth part of this product, can be considered as making four thousand eight hundred pins in his day.",
+    "locator": "Cours — L'essor de la puissance britannique — https://www.lelivrescolaire.fr/page/6485754 (manuel p. 188), Doc. 1 Le développement de l'industrie"
+   },
+   "themes": [],
+   "emphasis": 4,
+   "framing_notes": "The textbook frames the Industrial Revolution as a British phenomenon linked to enclosures and early manufacturing, without emphasizing social costs beyond rural resistance. Adam Smith is presented as a key figure, but the chapter does not glorify industrialisation; it is a factual account.",
+   "source": {
+    "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 6 — Le modèle britannique et son influence (pp. 188-198)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "2de",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "about": [
+    "IN"
+   ]
+  },
+  {
+   "id": "fr-british-colonial-slave-trade",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "British Colonial Empire and the Atlantic Slave Trade",
+    "local": "Grand commerce, traite et afflux de nouveaux produits"
+   },
+   "date": {
+    "start": 1600,
+    "end": 1807,
+    "precision": "decade",
+    "display": "17th–18th centuries"
+   },
+   "location": [
+    "Great Britain",
+    "Americas",
+    "Africa"
+   ],
+   "actors": [
+    "British East India Company",
+    "James Dore"
+   ],
+   "summary_as_taught": "The chapter details Britain's colonial expansion through chartered companies like the East India Company, the Seven Years' War with France, and the acquisition of territories worldwide. It emphasises the growth of trade in colonial goods (tea, coffee, tobacco, chocolate) and the central role of Britain in the Atlantic slave trade, responsible for nearly 50% of it. The abolitionist movement is presented as a powerful reaction that eventually led, the chapter says, to the abolition of slavery in 1807.",
+   "quote": {
+    "text": "Vous êtes des hommes […] respectez l'humanité ! Si vous êtes plus puissants que vos voisins, cela doit‑il vous autoriser à les priver de leurs droits ?",
+    "translation_en": "You are men […] respect humanity! If you are more powerful than your neighbours, does that authorise you to deprive them of their rights?",
+    "locator": "Cours — L'essor de la puissance britannique — https://www.lelivrescolaire.fr/page/6485754 (manuel p. 188), Doc. 4 Un pasteur condamne la traite négrière"
+   },
+   "themes": [
+    "justice-cry"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The textbook treats the slave trade factually but includes a strong moral condemnation through the sermon of James Dore, highlighting the contradiction between British love of liberty and the practice of slavery. The abolitionist movement is presented as a noble cause, but the event is framed as British history, not French. Trimmed 'power-hunger' at audit: that theme is about individual tyrants craving power, not a nation's economic exploitation via slavery; 'justice-cry' alone matches Dore's sermon well (aligns with how ET/US/IN tag their own atlantic-slave-trade events). Precision note: the chapter's own wording says 'l'abolition de l'esclavage en 1807' (abolition of slavery) — the summary here matches that; in fact Britain's 1807 Act abolished only the trade, slavery itself continuing until 1833, but that correction is outside-knowledge the chapter itself does not make, so it is recorded here rather than silently fixed into the summary.",
+   "alignment": {
+    "global_key": "atlantic-slave-trade"
+   },
+   "source": {
+    "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 6 — Le modèle britannique et son influence (pp. 188-189)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "2de",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "about": [
+    "IN"
+   ]
+  },
+  {
+   "id": "fr-american-revolution-causes",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "Causes of the American Revolution and the Declaration of Independence",
+    "local": "Causes et formes de la révolte"
+   },
+   "date": {
+    "start": 1773,
+    "end": 1776,
+    "precision": "year",
+    "display": "1773–1776"
+   },
+   "location": [
+    "Boston",
+    "Philadelphia"
+   ],
+   "actors": [
+    "George III",
+    "Thomas Jefferson"
+   ],
+   "summary_as_taught": "The chapter attributes the American Revolution to British taxation without representation, including the Sugar Act, Stamp Act, and Tea Act, which colonists saw as unjust. Acts of resistance culminated in the Boston Tea Party in 1773. After failed conciliation, the Continental Congress adopted the Declaration of Independence on July 4, 1776, drafted mainly by Thomas Jefferson, influenced by English political philosophy.",
+   "quote": {
+    "text": "Le point de non‑retour est atteint avec la Boston Tea Party (16 décembre 1773), au cours de laquelle 342 caisses de thé appartenant à la Compagnie anglaise des Indes sont jetées à la mer.",
+    "translation_en": "The point of no return is reached with the Boston Tea Party (December 16, 1773), during which 342 chests of tea belonging to the English East India Company are thrown into the sea.",
+    "locator": "Cours — La Révolution américaine — https://www.lelivrescolaire.fr/page/6489423 (manuel p. 190)"
+   },
+   "themes": [
+    "liberation"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The textbook frames the American Revolution as a fight for liberty against British tyranny, emphasizing the colonists' initial loyalty and gradual radicalization. Jefferson is presented as the main author, and the Declaration's philosophical roots in English thought are stressed. Overlaps in ground with fr-american-declaration (Part 1 of this chapter, drafted independently from the Ouverture) — see audit report.",
+   "alignment": {
+    "global_key": "american-revolution"
+   },
+   "source": {
+    "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 6 — Le modèle britannique et son influence (pp. 190-191)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "2de",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-american-revolution-war",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "The American War of Independence and French Intervention",
+    "local": "La guerre d'Indépendance"
+   },
+   "date": {
+    "start": 1775,
+    "end": 1783,
+    "precision": "year",
+    "display": "1775–1783"
+   },
+   "location": [
+    "North America",
+    "France"
+   ],
+   "actors": [
+    "George Washington",
+    "La Fayette",
+    "Beaumarchais",
+    "Louis XVI"
+   ],
+   "summary_as_taught": "The chapter describes the military conflict: the British army of professional soldiers and mercenaries against the smaller, poorly equipped American army led by George Washington. After the American victory at Saratoga (1777), France entered the war as an official ally, providing crucial military and financial support. The war ended with the Treaty of Paris (1783), recognising American independence.",
+   "quote": {
+    "text": "La cargaison de ce vaisseau qui vous est destinée consiste en 4 000 fusils, 80 barils de poudre, 8 000 paires de souliers, 3 000 couvertures de laine ; plus quelques officiers de génie et d'artillerie dont un baron allemand, je crois que vous pourrez en faire un général.",
+    "translation_en": "The cargo of this vessel destined for you consists of 4,000 rifles, 80 barrels of powder, 8,000 pairs of shoes, 3,000 wool blankets; plus some engineering and artillery officers including a German baron, I think you can make him a general.",
+    "locator": "Cours — La Révolution américaine — https://www.lelivrescolaire.fr/page/6489423 (manuel p. 190), Doc. 2 Beaumarchais et le trafic d'armes"
+   },
+   "themes": [
+    "liberation",
+    "heroism"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The textbook highlights French involvement as decisive, naming individuals like La Fayette and Beaumarchais. Washington is portrayed as a charismatic leader. The war is presented as a successful rebellion with significant French support, which also had financial consequences for France. Subject judgment call: left as world-history since the war's protagonists and setting (Washington, the British army, the colonies) are the centre of the telling, even though France's own agency (Beaumarchais's arms-smuggling, Louis XVI's alliance decision) is substantial enough that a 'national-history' reading is defensible too.",
+   "alignment": {
+    "global_key": "american-revolution"
+   },
+   "source": {
+    "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 6 — Le modèle britannique et son influence (pp. 190-193)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "2de",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-us-constitution",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "The Founding of the United States Constitution",
+    "local": "La naissance d'un nouveau régime"
+   },
+   "date": {
+    "start": 1787,
+    "end": 1791,
+    "precision": "year",
+    "display": "1787–1791"
+   },
+   "location": [
+    "Philadelphia"
+   ],
+   "actors": [
+    "James Madison",
+    "Thomas Jefferson",
+    "Mercy Otis Warren"
+   ],
+   "summary_as_taught": "The chapter explains the drafting of the US Constitution by 55 delegates, including James Madison, drawing on British legal tradition and Enlightenment thinkers. It established a federal state with separation of powers and a Bill of Rights guaranteeing universal values. However, the textbook critically notes the incomplete democracy: slavery persisted, women were excluded, and poor whites could not vote, making it an oligarchy.",
+   "quote": {
+    "text": "Il n'y a pas de sécurité dans le système proposé ni pour la liberté de conscience, ni pour la presse.",
+    "translation_en": "There is no security in the proposed system either for freedom of conscience or for the press.",
+    "locator": "Cours — La naissance d'un nouveau régime — https://www.lelivrescolaire.fr/page/6506398 (manuel p. 196), Doc. 1 Une Constitution critiquée"
+   },
+   "themes": [
+    "state-building",
+    "critical-eye"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The textbook presents the Constitution as a groundbreaking document with universal values, but it explicitly points out its hypocrisies: slavery, women's disenfranchisement, and property requirements. This critical framing is notable for a French textbook, emphasizing the gap between ideals and reality — swapped 'justice-cry' for 'critical-eye' at audit, since the chapter's own move (juxtaposing Mercy Otis Warren's contemporary critique and Jefferson's own racist writing right after the Constitution's founding narrative) is exactly the 'question the powerful' pattern the latter theme describes. Quote fix at audit: the drafted quote had silently inserted 'liberté de' before 'la presse' — the source's own (elliptical) wording is 'ni pour la liberté de conscience, ni pour la presse', without repeating 'liberté de'; corrected to the exact source wording, translation adjusted to match.",
+   "source": {
+    "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 6 — Le modèle britannique et son influence (pp. 196-197)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "2de",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-george-washington",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "George Washington, First President of the United States",
+    "local": "George Washington, premier président des États-Unis d'Amérique"
+   },
+   "date": {
+    "start": 1789,
+    "end": 1797,
+    "precision": "year",
+    "display": "1789–1797"
+   },
+   "location": [
+    "United States"
+   ],
+   "actors": [
+    "George Washington",
+    "Alexander Hamilton"
+   ],
+   "summary_as_taught": "The chapter portrays George Washington as a national hero who led the Continental Army to victory, presided over the Constitutional Convention, and became the first president. He established new practices of government: creating a cabinet, signing the Bank Bill, proclaiming Thanksgiving, and delivering a Farewell Address advocating neutrality in foreign affairs and checks on political power.",
+   "quote": {
+    "text": "Notre vraie politique est de rester détachés de toute alliance permanente avec quelque partie du monde que ce soit.",
+    "translation_en": "Our true policy is to remain detached from any permanent alliance with any part of the world.",
+    "locator": "Point de passage — George Washington, premier président des États-Unis d’Amérique — https://www.lelivrescolaire.fr/page/6528840 (manuel p. 198), Doc. 5 Le testament politique de Washington"
+   },
+   "themes": [
+    "heroism",
+    "state-building"
+   ],
+   "emphasis": 5,
+   "framing_notes": "Washington is presented as a founding hero who shaped the presidency and set precedents. The chapter includes his Farewell Address as a key text advocating for limited foreign entanglements and a balanced government. The textbook does not critically assess Washington's slaveholding, focusing instead on his institutional legacy.",
+   "source": {
+    "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 6 — Le modèle britannique et son influence (pp. 198-199)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "2de",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-galileo-trial-1633",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "Galileo's trial before the Holy Office, the symbol of the seventeenth-century scientific rupture",
+    "local": "Le procès de Galilée devant le Saint-Office, symbole de la rupture scientifique du XVIIe siècle"
+   },
+   "date": {
+    "start": 1633,
+    "precision": "year",
+    "display": "22 June 1633"
+   },
+   "location": [
+    "Rome (trial at the Holy Office)",
+    "Padua and Florence (where Galileo worked)"
+   ],
+   "actors": [
+    "Galileo Galilei (1564-1642)",
+    "the Holy Office (Roman Inquisition)",
+    "the Catholic Church",
+    "Nicolas Copernicus (1473-1543), cited as Galileo's forerunner"
+   ],
+   "summary_as_taught": "Galileo is presented as the symbol of the seventeenth-century scientific rupture. With the improvement of the astronomical telescope, he made observations — most famously the three small bright stars near Jupiter on the night of 7 January 1610 — that profoundly disrupted the conception of the Universe and confirmed the heliocentrism of Copernicus. The chapter devotes a full Point de passage to him, framing his condemnation as the dramatic clash between observation, reason and the literal reading of the Bible. On 22 June 1633 the Saint-Office declares him 'highly suspect of heresy' for holding that the Sun is at the centre of the world and motionless and that the Earth is not at the centre and moves; he must publicly abjure and his Dialogue is banned.",
+   "quote": {
+    "text": "J'abjure et maudis d'un cœur sincère et d'une foi non feinte mes erreurs.",
+    "translation_en": "I abjure and curse, with a sincere heart and unfeigned faith, my errors.",
+    "locator": "Point de passage 1 — Galilée, symbole de la rupture scientifique du XVIIe siècle — https://www.lelivrescolaire.fr/page/6527474, manuel p. 214"
+   },
+   "themes": [
+    "critical-eye",
+    "knowledge-quest"
+   ],
+   "emphasis": 5,
+   "framing_notes": "Galileo is the chapter's emotional peak — one of only three figures to receive a full Point de passage feature, with primary-source extracts from Le Messager des étoiles and the Acts of the trial. The chapter includes the legendary 'E pur si muove' ('Et pourtant, elle tourne !') as a quiz answer, presenting it as legend rather than documented fact. The science-versus-religion narrative is also softened in the same chapter: a Cours 1 passage notes that 'recent research underlines the profound continuity between religion and science. Scientists remain almost all deeply believing. The religious orders, like the Jesuits, are moreover among the principal actors of the Scientific Revolution.' Galileo's rupture with Rome is therefore taught alongside a longer history of religious engagement with science.",
+   "source": {
+    "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 7 — Les Lumières et le développement des sciences (pp. 208-224)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "2nde (French 10th grade, tronc commun)",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "enlightenment"
+   }
+  },
+  {
+   "id": "fr-academies-of-science-1662-1666",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "The founding of the Royal Society (1662) and the Académie royale des sciences (1666)",
+    "local": "La fondation de la Royal Society (1662) et de l'Académie royale des sciences (1666)"
+   },
+   "date": {
+    "start": 1662,
+    "end": 1666,
+    "precision": "year",
+    "display": "1662–1666"
+   },
+   "location": [
+    "London (Royal Society, founded 1662)",
+    "Paris (Académie royale des sciences, founded 1666)",
+    "Stockholm (Queen Christina's court)",
+    "The Dutch Republic (Christian Huygens)"
+   ],
+   "actors": [
+    "the Royal Society of London",
+    "Jean-Baptiste Colbert (founder of the Académie royale)",
+    "Louis XIV",
+    "Christian Huygens (Dutch astronomer)",
+    "Queen Christina of Sweden",
+    "René Descartes (French mathematician-philosopher)"
+   ],
+   "summary_as_taught": "As experimental method takes hold in the seventeenth century — repeated observation, hypothesis and induction — academies are founded across Europe to promote and publish it. In 1662 the Royal Society is established in London; in 1666 Jean-Baptiste Colbert creates the Académie royale des sciences in Paris. The textbook presents these as nodes in a Europe-wide network: Queen Christina of Sweden turns her court into a major scientific hub and invites Descartes; Louis XIV grants the Dutch astronomer Christian Huygens an annual grant of 6,000 livres and lodgings. Science, the chapter explains, also serves royal glory: 'the progress of technical and scientific knowledge also serves to exalt the royal figure' and to attract the most renowned talents of European science.",
+   "quote": {
+    "text": "En 1666, Louis XIV accorde par exemple à l'astronome hollandais Christian Huygens une gratification annuelle de 6 000 livres ainsi qu'un logement.",
+    "translation_en": "In 1666, Louis XIV for example granted the Dutch astronomer Christian Huygens an annual gratuity of 6,000 livres as well as lodging.",
+    "locator": "Cours 1 — Le développement d'un esprit scientifique au XVIIe siècle — https://www.lelivrescolaire.fr/page/6522983, manuel p. 212"
+   },
+   "themes": [
+    "knowledge-quest"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The academies section explicitly links science to royal magnificence — 'exalter la figure royale' — rather than to a pure republic of letters. France's Académie is named in the same breath as the English Royal Society, placing France at the centre of a Europe-wide map that also includes Sweden (Christina's court) and the Dutch Republic (Huygens). The chapter closes with a 'Décentrement' sidebar noting that the same Scientific Revolution reached Tokugawa Japan in compressed form through the Dutch trading post of Dejima and the 'Rangaku' (Dutch Studies) movement — a comparative aside, not a parallel narrative.",
+   "source": {
+    "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 7 — Les Lumières et le développement des sciences (pp. 208-224)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "2nde (French 10th grade, tronc commun)",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "themes_proposed": [
+    "science-in-service-of-power"
+   ]
+  },
+  {
+   "id": "fr-emilie-du-chatelet",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "Émilie du Châtelet, woman of science in the age of the Enlightenment",
+    "local": "Émilie du Châtelet, femme de science au siècle des Lumières"
+   },
+   "date": {
+    "start": 1706,
+    "end": 1749,
+    "precision": "era",
+    "display": "1706–1749 (her lifetime)"
+   },
+   "location": [
+    "Paris",
+    "Cirey (Lorraine, château where she hosted European scientists)",
+    "European correspondence networks"
+   ],
+   "actors": [
+    "Émilie du Châtelet, marquise du Châtelet (1706-1749)",
+    "Francesco Algarotti (Italian Newtonian, guest at Cirey in 1735)",
+    "Isaac Newton (whose Principia she translated and annotated)",
+    "Mme de Graffigny (correspondent)"
+   ],
+   "summary_as_taught": "The chapter devotes a full Point de passage to Émilie du Châtelet, presenting her as 'a figure essential to the Enlightenment' who translated and enriched Newton's Principia, published her own Institutions de physique in 1740, and worked to make contemporary science accessible. At Cirey she hosted European scientists such as the Italian Francesco Algarotti; a 1738 letter from Mme de Graffigny records her reading an English Latin mathematical treatise aloud 'in French', without halting on the calculations. The textbook closes her portrait with her own striking words on why women, 'excluded by their condition from every kind of glory', have only study left to console them for all the exclusions and dependencies to which their state condemns them. Émilie's story is framed as a representative 'spirit of the Enlightenment' — wide-ranging, experimental, internationally networked, and acting as a translator between Newton and the French public.",
+   "quote": {
+    "text": "il ne lui reste que l'étude pour la consoler de toutes les exclusions et de toutes les dépendances auxquelles elle se trouve condamnée par état.",
+    "translation_en": "she has only study left to console her for all the exclusions and all the dependencies to which her condition condemns her.",
+    "locator": "Point de passage 2 — Émilie du Châtelet, femme de science — https://www.lelivrescolaire.fr/page/6528822, manuel p. 218"
+   },
+   "themes": [
+    "women-rising",
+    "knowledge-quest"
+   ],
+   "emphasis": 5,
+   "framing_notes": "Giving Émilie du Châtelet a full Point de passage is a notable placement for a woman in a French lycée history textbook, and the chapter further underlines this framing by highlighting other women of science: Laura Bassi (first woman to hold a university physics chair, admitted to the Bologna academy in 1732), Angélique du Coudray (obstetric machine, 1759), Eva Ekeblad (first woman admitted to the Royal Swedish Academy of Sciences, potato cultivation), Maria Sibylla Merian (entomology in Surinam, 1699), and Marie Le Masson Le Golft (natural history by utility). Émilie's own reflection on women's exclusion is quoted directly — a pedagogical choice that lets her speak for herself rather than being labelled by the textbook.",
+   "source": {
+    "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 7 — Les Lumières et le développement des sciences (pp. 208-224)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "2nde (French 10th grade, tronc commun)",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "enlightenment"
+   }
+  },
+  {
+   "id": "fr-encyclopedie-1751",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "The Encyclopédie of Diderot and d'Alembert (1751–1772), the unparalleled synthesis",
+    "local": "L'Encyclopédie de Diderot et d'Alembert (1751-1772), la synthèse inégalée"
+   },
+   "date": {
+    "start": 1751,
+    "end": 1772,
+    "precision": "year",
+    "display": "1751–1772"
+   },
+   "location": [
+    "Paris (seat of the enterprise)",
+    "European cities of the scientific press (London, Amsterdam, Leipzig, Rotterdam, Venice)",
+    "Provincial France (Nîmes, Lyon, Montpellier, Bordeaux)",
+    "London (Garraway's and Child's cafés)"
+   ],
+   "actors": [
+    "Denis Diderot",
+    "Jean le Rond d'Alembert",
+    "Bernard le Bovier de Fontenelle (earlier vulgariser of Descartes and Copernicus)",
+    "Laura Bassi (Bologna)",
+    "the women who hosted the Parisian salons"
+   ],
+   "summary_as_taught": "The chapter presents the Encyclopédie as 'the most accomplished enterprise' of eighteenth-century encyclopedism and 'an unparalleled synthesis' of the scientific and technical knowledge of the age, published in Paris from 1751 to 1772 under Diderot and d'Alembert. It sits within a broader diffusion movement: scientific journals such as the Journal des savants in Paris and the Royal Society's Philosophical Transactions in London, a specialised scientific press in Amsterdam, Leipzig, Rotterdam and Venice, scientific cafés in London where the Garraway's specialises in physics and the Child's in astronomy, provincial academies founded at Nîmes (1685), Lyon (1700), Montpellier (1706) and Bordeaux (1713), private courses in the cities sometimes open to women, and the women-run salons where scientific questions are discussed. The textbook emphasises that the public widens from scholars to 'amateurs', and that women are 'spectators, sometimes actors' of the production and diffusion of knowledge.",
+   "quote": {
+    "text": "elle constitue une synthèse inégalée des connaissances scientifiques et techniques de l'époque.",
+    "translation_en": "it constitutes an unparalleled synthesis of the scientific and technical knowledge of the age.",
+    "locator": "Cours 2 — De nouvelles modalités de production et de diffusion des savoirs — https://www.lelivrescolaire.fr/page/6528181, manuel p. 216"
+   },
+   "themes": [
+    "knowledge-quest"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The Encyclopédie is framed as a French national achievement (national-history) within a European story: the surrounding scientific press of London, Amsterdam, Leipzig, Rotterdam and Venice, the English cafés and the French provincial academies are all part of the same diffusion movement. The chapter's closing 'Écho des temps' notes the continuity between Enlightenment vulgarisation and contemporary scientific mediation (museums, journalists, YouTubers such as Léo Grasset of 'Dirty Biology') — a present-day bridge. Women are repeatedly presented as 'spectatrices, parfois actrices' and as hosts of salons, an explicit framing of female scientific agency running through this section. Divergence-watch: France's Enlightenment/science chapter surfaces this spirit through three separate figures/events (Galileo's rupture, Émilie du Châtelet, and this Encyclopédie) — richer multi-angle coverage of the same global_key than the single-event tellings currently in Ethiopia, China, Greece and the US.",
+   "source": {
+    "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 7 — Les Lumières et le développement des sciences (pp. 208-224)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "2nde (French 10th grade, tronc commun)",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "enlightenment"
+   }
+  },
+  {
+   "id": "fr-buffon-age-of-earth",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "Buffon calculates the long history of the Earth",
+    "local": "Buffon calcule la longue histoire de la Terre"
+   },
+   "date": {
+    "start": 1749,
+    "end": 1788,
+    "precision": "year",
+    "display": "1749–1788 (publication of the Histoire naturelle)"
+   },
+   "location": [
+    "Paris (Jardin du Roi, ancestor of the future Muséum)",
+    "Surinam (Maria Sibylla Merian, 1699)"
+   ],
+   "actors": [
+    "Georges-Louis Leclerc, comte de Buffon",
+    "Carl von Linné (Swedish naturalist, parallel classification work)",
+    "Maria Sibylla Merian (entomologist)",
+    "Marie Le Masson Le Golft (naturalist of utility)",
+    "Joseph Priestley and Antoine Lavoisier (chemists)",
+    "Benjamin Franklin (electricity)",
+    "Angélique du Coudray (obstetrician)",
+    "Louis XV (founder of the Académie de chirurgie, 1731)"
+   ],
+   "summary_as_taught": "The chapter's third Cours opens with the rise of natural history as a new discipline of the Enlightenment. Buffon's monumental Histoire naturelle, published 1749-1788 in 36 volumes, makes him a founder of ethology; the Swede Carl von Linné sets out a systematic binomial classification of species. The chapter's most striking passage concerns the age of the Earth: Buffon calculates it at three million years, then — 'fearing condemnation by the Church' — reduces the figure to 72,832 years, and presents successive epochs from the formation of the planets to the appearance of animals and humans. Other new fields appear in the same chapter: chemistry frees itself from alchemy (Priestley discovers carbon dioxide, Lavoisier understands air as a mixture of gases); electricity becomes a public science when Franklin flies his kite in 1752 and invents the lightning rod; surgery and obstetrics advance with the founding of the Académie de chirurgie in 1731 and with Angélique du Coudray taking her obstetric machine across France from 1759.",
+   "quote": {
+    "text": "Craignant d'être condamné par l'Église, il réduit ce temps à 72 832 ans.",
+    "translation_en": "Fearing condemnation by the Church, he reduces this time to 72,832 years.",
+    "locator": "Cours 3 — L'élargissement des champs du savoir au temps des Lumières — https://www.lelivrescolaire.fr/page/6529625, manuel p. 220"
+   },
+   "themes": [
+    "knowledge-quest"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The Buffon passage is the textbook's clearest dramatisation of science under religious pressure — and notably Buffon bows. The chapter also notes that Linné 'considers species have never changed', with Lamarck and Darwin shown as later correctors, embedding evolutionary thought within an Enlightenment genealogy rather than as a 19th-century rupture. The Jardin du Roi (founded 1635) is taught as the ancestor of the revolutionary Muséum national d'histoire naturelle (founded 1793 under the Convention), connecting Enlightenment science to Revolutionary institution-building; a 'Prolongement numérique' sidebar invites students to consult the Museum's herbarium online.",
+   "source": {
+    "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 7 — Les Lumières et le développement des sciences (pp. 208-224)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "2nde (French 10th grade, tronc commun)",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "themes_proposed": [
+    "science-under-power"
+   ]
+  },
+  {
+   "id": "fr-newcomen-steam-engine-1712",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "Thomas Newcomen's steam engine (1712) and the beginnings of industrialisation",
+    "local": "La machine à vapeur de Thomas Newcomen (1712) et les débuts de l'industrialisation"
+   },
+   "date": {
+    "start": 1712,
+    "precision": "year",
+    "display": "1712"
+   },
+   "location": [
+    "England (Staffordshire, Warwickshire, Cornwall, Flintshire — counties named in the 1716 gazette)",
+    "London (Sword Blade Coffee House, Birchin Lane)",
+    "Paris (machine introduced by John May and Meyer)",
+    "the kingdom of France (privilege for fifty years)"
+   ],
+   "actors": [
+    "Thomas Newcomen (1663-1729)",
+    "the British Parliament (granted the patent)",
+    "James Watt (1769 improvement)",
+    "John Kay (flying shuttle, 1733)",
+    "John May and Meyer (introducers of the machine to France)",
+    "the Académie des sciences (1726 technical examination)"
+   ],
+   "summary_as_taught": "The chapter's third Point de passage is devoted to the British inventor Thomas Newcomen and his 'fire pump' or 'atmospheric engine' of 1712. The textbook teaches concrete technical data — the machine pumps water from mines at a depth of 45 metres, at a rate of 500 litres per minute — and a rapid diffusion across Europe: advertised from the Sword Blade Coffee House in London in August 1716, examined by the Académie des sciences in 1726, installed in Paris under a fifty-year privilege. Newcomen's pump paves the way for James Watt's 1769 improvements and the textile innovations of John Kay's flying shuttle (1733); together they mark the start of the first industrialisation, with English demand for manufactured goods rising 42% between 1750 and 1800 and the first factories transforming the landscape.",
+   "quote": {
+    "text": "La machine permet de puiser l'eau dans les mines, à 45 mètres de profondeur et à raison de 500 litres par minute.",
+    "translation_en": "The machine allows water to be drawn from the mines, from a depth of 45 metres, at a rate of 500 litres per minute.",
+    "locator": "Point de passage 3 — 1712 - Thomas Newcomen met au point une machine à vapeur — https://www.lelivrescolaire.fr/page/6543756, manuel p. 224"
+   },
+   "themes": [],
+   "emphasis": 4,
+   "framing_notes": "The chapter ends with the steam engine, treating it as the hinge between Enlightenment science and industrial transformation. The diffusion story explicitly includes France — 'John May and Meyer are the first to introduce the machine to France' — letting a French textbook frame an English invention as something France then imported, examined by the Académie des sciences, and adapted under a fifty-year privilege. The surrounding Cours 4 places Newcomen within a broader story of agricultural innovation (Tull's seed drill, the potato promoted by Eva Ekeblad, the first French Agricultural Society at Rennes in 1757) and of the new corps of state engineers (Ponts et Chaussées, founded 1716), embedding the steam engine in a technocratic optimism. The closing 'Histoire et fiction' sidebar uses Greg Keyes's uchronia L'Âge de la déraison to invite students to imagine an alternate seventeenth century in which Newton's alchemical research produces weapons of war — an inventive closing flourish that asks students to think counterfactually about how fragile the actual course of the Scientific Revolution was. Divergence-watch: Greece, Turkey and Ethiopia teach Britain's industrial machines as the moment the world's power balance tipped against them; France instead narrates active reception — its own institutions testing, examining and re-exporting the English invention under a fifty-year privilege.",
+   "source": {
+    "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 7 — Les Lumières et le développement des sciences (pp. 208-224)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "2nde (French 10th grade, tronc commun)",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "themes_proposed": [
+    "engineering-ingenuity"
+   ],
+   "alignment": {
+    "global_key": "industrial-revolution"
+   },
+   "about": [
+    "IN"
+   ]
+  },
+  {
+   "id": "fr-societe-orders",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "The Three Orders: a divinely sanctioned hierarchy",
+    "local": "La société d'Ancien Régime : une société d'ordres"
+   },
+   "date": {
+    "start": 1610,
+    "end": 1789,
+    "precision": "era",
+    "display": "1610–1789"
+   },
+   "location": [
+    "Kingdom of France"
+   ],
+   "actors": [
+    "Charles Loyseau",
+    "the clergy",
+    "the nobility",
+    "the Third Estate"
+   ],
+   "summary_as_taught": "The textbook explains how French society was legally divided into three orders: clergy, nobility, and Third Estate, each with specific functions and privileges. This tripartite structure was inherited from the Middle Ages and justified as necessary for harmony in a God-created society. The clergy and nobility, about 2% of the population, held most wealth and privileges, while the Third Estate bore the tax burden. The text emphasizes that social dignity was based on birth, not merit.",
+   "quote": {
+    "text": "Il faut qu'il y ait de l'Ordre en toutes choses, et pour la bienséance, et pour la direction de celles-ci. [...] Car nous ne pourrions pas vivre ensemble en égalité de condition, ainsi il faut par nécessité, que les uns commandent, et que les autres obéissent.",
+    "translation_en": "There must be Order in all things, both for propriety and for their direction. [...] For we could not live together in equality of condition, thus it is necessary that some command and others obey.",
+    "locator": "Cours — La société d'Ancien Régime : une société d'ordres — Doc. 1 — https://www.lelivrescolaire.fr/page/6085164, manuel p. 238"
+   },
+   "themes": [
+    "ordained-hierarchy"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter presents the society of orders as a rigid, inherited structure that is increasingly challenged. The justification by Loyseau is quoted to show the ideological foundation, but the overall narrative points to the tensions and eventual criticism of privilege.",
+   "source": {
+    "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 8 — Tensions, mutations et crispations de la société d'ordres",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "2de",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "three-orders-society"
+   }
+  },
+  {
+   "id": "fr-va-nu-pieds-revolt",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "The Revolt of the Va Nu-pieds (1639)",
+    "local": "1639 — La révolte des Va Nu‑pieds"
+   },
+   "date": {
+    "start": 1639,
+    "precision": "year",
+    "display": "1639"
+   },
+   "location": [
+    "Normandy"
+   ],
+   "actors": [
+    "Jean Nu-pieds (unknown leader)",
+    "Colonel Gassion",
+    "Louis XIII"
+   ],
+   "summary_as_taught": "In 1639, Norman peasants and workers, known as Va Nu-pieds, revolted against the imposition of the gabelle (salt tax). The rebellion spread across the region, fueled by misery from plague, drought, and heavy taxation. The royal army under Colonel Gassion brutally suppressed the revolt, killing hundreds, including several of the revolt's leaders, in the fighting and its aftermath. The chapter uses this event to illustrate the explosive mix of fiscal pressure and popular suffering.",
+   "quote": {
+    "text": "Le colonel Gassion fut commandé de prendre les meilleures troupes de l'armée de Picardie, et s'avancer pour dissiper ces factions, châtier leurs auteurs et remettre au devoir les villes qui fomenteraient la rébellion.",
+    "translation_en": "Colonel Gassion was ordered to take the best troops from the army of Picardy and advance to disperse these factions, punish their authors, and bring back to duty the towns that fomented rebellion.",
+    "locator": "Point de passage — 1639 : La révolte des Va Nu-pieds — Doc. 6 — https://www.lelivrescolaire.fr/page/6070978, manuel p. 244"
+   },
+   "themes": [
+    "crushed-dissent"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter emphasizes both the causes (fiscal pressure, misery) and the brutal repression. It connects to modern protests with the 'Bonnets Rouges' echo. The revolt is presented as a typical peasant uprising crushed by royal power.",
+   "source": {
+    "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 8 — Tensions, mutations et crispations de la société d'ordres",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "2de",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-bourgeoisie-rise",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "The rise of the bourgeoisie and the challenge to privilege",
+    "local": "La montée en puissance de la bourgeoisie"
+   },
+   "date": {
+    "start": 1660,
+    "end": 1789,
+    "precision": "era",
+    "display": "c. 1660–1789"
+   },
+   "location": [
+    "French cities, especially Bordeaux, Lyon, Paris"
+   ],
+   "actors": [
+    "the Bonnaffé family",
+    "the bourgeoisie of commerce"
+   ],
+   "summary_as_taught": "The economic expansion of the 17th and 18th centuries enriched a bourgeois class of merchants, financiers, and manufacturers. They adopted aristocratic lifestyles but were denied noble privileges, creating frustration. The chapter notes that despite purchasing offices to gain nobility, they were often scorned by the old nobility, fueling tensions that challenged the society of orders.",
+   "quote": {
+    "text": "La haute bourgeoisie mène une existence très aisée, voire luxueuse, qui ressemble beaucoup au mode de vie des nobles ; mais elle n'en a pas les privilèges.",
+    "translation_en": "The upper bourgeoisie leads a very comfortable, even luxurious existence, much like that of the nobles; but it does not have their privileges.",
+    "locator": "Cours — L'essor des villes — 3. La montée en puissance de la bourgeoisie — https://www.lelivrescolaire.fr/page/6095519, manuel p. 246"
+   },
+   "themes": [],
+   "emphasis": 4,
+   "framing_notes": "The chapter emphasizes the contradiction between economic reality and legal status. The bourgeoisie's desire for recognition is a key driver of the tensions that lead to revolution.",
+   "source": {
+    "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 8 — Tensions, mutations et crispations de la société d'ordres",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "2de",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "themes_proposed": [
+    "wealth-without-rank"
+   ]
+  },
+  {
+   "id": "fr-lyon-silk-industry",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "The Grande Fabrique: Lyon's silk industry",
+    "local": "La Grande fabrique de soie à Lyon en 1667"
+   },
+   "date": {
+    "start": 1667,
+    "end": 1789,
+    "precision": "era",
+    "display": "1667–late 18th century"
+   },
+   "location": [
+    "Lyon"
+   ],
+   "actors": [
+    "Colbert",
+    "silk workers (tisserands)"
+   ],
+   "summary_as_taught": "Under Colbert's direction in 1667, Lyon's silk industry was reorganized into the Grande Fabrique, centralizing production and setting quality standards. The industry boomed, and by the end of the 18th century, over half of Lyon's active population worked in silk. This example illustrates the economic dynamism and manufacturing growth of the period.",
+   "quote": {
+    "text": "À la fin du XVIIIe siècle, plus de la moitié de la population active de la ville travaille dans la soie.",
+    "translation_en": "At the end of the 18th century, more than half of the city's working population worked in silk.",
+    "locator": "Cours — L'essor des villes — Repères — https://www.lelivrescolaire.fr/page/6095519, manuel p. 246"
+   },
+   "themes": [
+    "state-building"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The focus is on the state-organized economic development and its impact on urban society. It also shows the concentration of wealth in cities.",
+   "source": {
+    "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 8 — Tensions, mutations et crispations de la société d'ordres",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "2de",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "about": [
+    "IN"
+   ]
+  },
+  {
+   "id": "fr-urban-inequalities",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "Urban growth and deepening inequalities",
+    "local": "Des inégalités urbaines accrues"
+   },
+   "date": {
+    "start": 1660,
+    "end": 1789,
+    "precision": "era",
+    "display": "1660–1789"
+   },
+   "location": [
+    "Paris, Bordeaux, Marseille, Nantes, Le Havre, La Rochelle"
+   ],
+   "actors": [
+    "Elisabeth Vigée-Lebrun",
+    "aristocrats",
+    "bourgeois",
+    "poor"
+   ],
+   "summary_as_taught": "Cities grew rapidly due to population increase and economic expansion. However, inequality deepened: the elite — aristocrats and wealthy bourgeois alike — dominated cultural life in salons and promenades, while the poor, including many beggars, were increasingly marginalized and confined to hospices. The chapter highlights the contrast between the glittering social life of the elite and the misery of the urban poor.",
+   "quote": {
+    "text": "Les mendiants et les errants, de plus en plus nombreux, inquiètent la société. Ils sont fréquemment enfermés dans des hospices.",
+    "translation_en": "Beggars and vagrants, increasingly numerous, worry society. They are frequently confined in hospices.",
+    "locator": "Cours — L'essor des villes — 2. Des inégalités urbaines accrues — https://www.lelivrescolaire.fr/page/6095519, manuel p. 246"
+   },
+   "themes": [
+    "common-life"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter uses the urban setting to show the growing gap between rich and poor, a key tension that destabilizes the old order.",
+   "source": {
+    "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 8 — Tensions, mutations et crispations de la société d'ordres",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "2de",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-peasant-life",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "Rural life and the unequal benefits of agricultural progress",
+    "local": "Des campagnes en mutation"
+   },
+   "date": {
+    "start": 1660,
+    "end": 1789,
+    "precision": "era",
+    "display": "1660–1789"
+   },
+   "location": [
+    "French countryside"
+   ],
+   "actors": [
+    "peasants",
+    "laboureurs",
+    "Turgot"
+   ],
+   "summary_as_taught": "About 80% of French people lived in the countryside, where life was organized around family and parish. Agricultural techniques were rudimentary, yields low, and peasants vulnerable to famines and epidemics. The chapter details the burdens of seigneurial dues and royal taxes, often taking more than half of production. Gradual improvements in the 18th century — new tools, crops, and hygiene — benefited mainly wealthy laboureurs, leaving small peasants in precarious conditions.",
+   "quote": {
+    "text": "Au total, même si la situation est variable selon les régions, plus de la moitié de la production des paysans peut leur être enlevée par ces prélèvements.",
+    "translation_en": "In total, even if the situation varies by region, more than half of the peasants' production can be taken from them by these levies.",
+    "locator": "Cours — Le monde des campagnes en mutation — 1. Les structures villageoises — https://www.lelivrescolaire.fr/page/6085669, manuel p. 242"
+   },
+   "themes": [
+    "endurance",
+    "common-life"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter presents rural life as harsh but slowly improving, while highlighting the structural inequalities that persisted.",
+   "source": {
+    "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 8 — Tensions, mutations et crispations de la société d'ordres",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "2de",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-paris-inequality",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "Rich and poor in Paris under the Ancien Régime",
+    "local": "Riches et pauvres à Paris"
+   },
+   "date": {
+    "start": 1781,
+    "precision": "year",
+    "display": "1781 (publication of Mercier's Tableau de Paris)"
+   },
+   "location": [
+    "Paris"
+   ],
+   "actors": [
+    "Louis-Sébastien Mercier",
+    "the poor of Paris",
+    "the rich elites"
+   ],
+   "summary_as_taught": "Mercier's Tableau de Paris describes the growing economic inequality in the capital, where the poor are treated with 'atrocity and barbarity' and die in workhouses that punish poverty like a crime. The textbook uses this text to show how the presence of beggars was poorly tolerated by elites and how tensions rose.",
+   "quote": {
+    "text": "On a traité les pauvres avec une atrocité, une barbarie, qui seront une tâche ineffaçable à un siècle qu'on appelle humain et éclairé. On eût dit qu'on voulait détruire la race entière, tant on mit en oubli les préceptes de charité.",
+    "translation_en": "The poor were treated with an atrocity, a barbarity, which will be an indelible stain on a century that calls itself humane and enlightened. One would have thought they wanted to destroy the entire race, so much were the precepts of charity forgotten.",
+    "locator": "Doc. 5 La difficile condition des pauvres à Paris — https://www.lelivrescolaire.fr/page/6083874 (manuel p. 248)"
+   },
+   "themes": [
+    "justice-cry",
+    "common-life"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The textbook highlights the stark contrast between rich and poor in Paris, using a vivid contemporary source to evoke empathy. It emphasizes the inhumanity of the treatment of the poor and the growing resentment.",
+   "source": {
+    "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 8 — Tensions, mutations et crispations de la société d'ordres (pp. 248-254)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "2de",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-atlantic-slave-trade",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "The French Atlantic slave trade and the Middle Passage",
+    "local": "Les ports français et le développement de l'économie de plantation et de la traite"
+   },
+   "date": {
+    "start": 1700,
+    "end": 1800,
+    "precision": "era",
+    "display": "18th century"
+   },
+   "location": [
+    "French ports (Nantes, Saint-Malo)",
+    "West African coast",
+    "Caribbean (Saint-Domingue)"
+   ],
+   "actors": [
+    "Olaudah Equiano",
+    "French merchants and captains",
+    "enslaved Africans"
+   ],
+   "summary_as_taught": "The chapter details the triangular trade: European ships traded goods for African captives, transported them in horrific conditions, and returned with plantation products like sugar, coffee, and cotton. It quotes Equiano's account of the Middle Passage to convey the suffering and mortality (over 200,000 deaths on French ships). The textbook presents the trade as a source of wealth for port cities but also as a system of immense cruelty.",
+   "quote": {
+    "text": "L'air devint presque irrespirable, à cause d'une variété d'odeurs répugnantes, et provoqua une maladie parmi les esclaves dont plusieurs en moururent […]. Cette situation misérable fut encore aggravée par le bruit irritant des chaînes, maintenant devenues insupportables ; et la crasse des latrines.",
+    "translation_en": "The air became almost unbreathable, because of a variety of repugnant odors, and caused an illness among the slaves of which several died […]. This miserable situation was further aggravated by the irritating noise of the chains, now become unbearable; and the filth of the latrines.",
+    "locator": "Doc. 7 La traversée de l'Atlantique racontée par un esclave — https://www.lelivrescolaire.fr/page/6155775 (manuel p. 250)"
+   },
+   "themes": [
+    "never-again",
+    "common-life"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The textbook presents the slave trade as a systematic economic activity, with documents showing merchants' interests and the cargo. But it also includes a powerful victim testimony, teaching the human cost. It does not explicitly moralize but lets the source speak. Divergence-watch: Ethiopia's textbook names this trade a crime against humanity outright; France's own telling here stays document-driven and comparatively restrained, letting merchants' profit calculations sit beside Equiano's testimony without an explicit verdict. France and the US both quote Olaudah Equiano's own narrative for this event — a rare case of two lanes centering the same primary voice.",
+   "source": {
+    "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 8 — Tensions, mutations et crispations de la société d'ordres (pp. 248-254)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "2de",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "atlantic-slave-trade"
+   }
+  },
+  {
+   "id": "fr-figaro-critique",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "Figaro's critique of birth privilege (1784)",
+    "local": "Le mérite ou la naissance : discours de Figaro"
+   },
+   "date": {
+    "start": 1784,
+    "precision": "year",
+    "display": "1784 (premiere of Beaumarchais' play)"
+   },
+   "location": [
+    "Paris"
+   ],
+   "actors": [
+    "Figaro (fictional character)",
+    "Beaumarchais"
+   ],
+   "summary_as_taught": "The textbook uses Figaro's famous speech from The Marriage of Figaro to illustrate Enlightenment ideas challenging the social order based on birth. Figaro mocks the nobility for 'taking the trouble to be born' and nothing more, while he had to struggle. This reflects the bourgeoisie's demand for recognition of merit.",
+   "quote": {
+    "text": "Qu'avez-vous fait pour tant de biens ? Vous vous êtes donné la peine de naître, et rien de plus.",
+    "translation_en": "What have you done to deserve so many blessings? You took the trouble to be born, and nothing more.",
+    "locator": "Doc. 1 Le mérite ou la naissance : discours de Figaro — https://www.lelivrescolaire.fr/page/6095521 (manuel p. 252)"
+   },
+   "themes": [
+    "justice-cry"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The chapter presents this as a key text showing how theatre spread revolutionary ideas. It is taught as a prelude to the Revolution, highlighting the conflict between merit and birth.",
+   "source": {
+    "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 8 — Tensions, mutations et crispations de la société d'ordres (pp. 248-254)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "2de",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-noble-reaction",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "The noble reaction: defending privileges against the bourgeoisie",
+    "local": "La réaction nobiliaire"
+   },
+   "date": {
+    "start": 1750,
+    "end": 1789,
+    "precision": "era",
+    "display": "second half of the 18th century (Ségur regulation, 1781)"
+   },
+   "location": [
+    "France"
+   ],
+   "actors": [
+    "Comte de Ségur",
+    "Vicomte de Narbonne",
+    "bourgeois families like the Pellet of Bordeaux"
+   ],
+   "summary_as_taught": "In the second half of the 18th century, nobles sought to protect their privileges from bourgeois encroachment. The Ségur regulation (1781) required four generations of nobility for high military ranks, and some nobles pursued legal action against families falsely claiming noble status. This 'noble reaction' increased tensions.",
+   "themes": [],
+   "emphasis": 3,
+   "framing_notes": "The textbook presents the noble reaction as a defensive move that exacerbated social tensions. It shows the conflict between a rising bourgeoisie and a threatened nobility, contributing to the pre-revolutionary climate.",
+   "source": {
+    "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 8 — Tensions, mutations et crispations de la société d'ordres (pp. 248-254)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "2de",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-geoffrin-salon",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "Madame Geoffrin's salon: a hub of Enlightenment sociability",
+    "local": "Le salon de Madame Geoffrin"
+   },
+   "date": {
+    "start": 1749,
+    "end": 1777,
+    "precision": "year",
+    "display": "1749–1777"
+   },
+   "location": [
+    "Paris"
+   ],
+   "actors": [
+    "Madame Geoffrin",
+    "Marmontel",
+    "d'Holbach",
+    "foreign visitors like Mr. Clerk"
+   ],
+   "summary_as_taught": "Madame Geoffrin's salon was one of the most important of the 18th century, where nobles, bourgeois, artists, and foreigners mixed. She hosted regular dinners for artists and writers, fostering intellectual exchange. The textbook emphasizes her skillful management of conversation and her humble pride in her ignorance, which allowed her to guide discussions without being an intellectual herself.",
+   "quote": {
+    "text": "Loin d'avoir aucune prétention en ce genre, elle tirait quelque vanité de son ignorance même ; elle ne croyait pas que les femmes eussent besoin d'être fort instruites. […] Son ignorance ne l'empêchait pas de se plaire à la conversation des gens instruits.",
+    "translation_en": "Far from having any pretension in this genre, she drew some vanity from her ignorance itself; she did not believe that women needed to be highly educated. […] Her ignorance did not prevent her from taking pleasure in the conversation of learned people.",
+    "locator": "Doc. 5 La place de la maîtresse de maison — https://www.lelivrescolaire.fr/page/6084545 (manuel p. 254)"
+   },
+   "themes": [
+    "women-rising",
+    "critical-eye"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The salon is presented as a space of social mixing and Enlightenment diffusion, with a woman of bourgeois origin at its center. The textbook highlights the new sociability and the role of women as cultural intermediaries. The chapter also uses the salon's most famous image as a pedagogical critical-eye moment: a 1812 painting of Voltaire reading at Mme Geoffrin's is captioned with an explicit warning that the scene never really took place, a 19th-century painter's invention — the same legend-versus-documented-fact lesson the chapter teaches through Galileo's 'Et pourtant, elle tourne !'",
+   "source": {
+    "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 8 — Tensions, mutations et crispations de la société d'ordres (pp. 248-254)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "2de",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-estates-general-1789",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "The convocation of the Estates-General (1789)",
+    "local": "La réunion des états généraux"
+   },
+   "date": {
+    "start": 1789,
+    "precision": "year",
+    "display": "5 May 1789"
+   },
+   "location": [
+    "Versailles"
+   ],
+   "actors": [
+    "Louis XVI",
+    "representatives of the three orders",
+    "Jacques Necker"
+   ],
+   "summary_as_taught": "In summer 1788, with tensions mounting, King Louis XVI decided to convene the Estates-General, an assembly of the three orders (clergy, nobility, third estate), which opened on 5 May 1789. This was an extraordinary event meant to address the financial crisis, but it became the trigger for the French Revolution as the third estate demanded change.",
+   "themes": [],
+   "emphasis": 4,
+   "framing_notes": "The chapter frames the convocation as a direct response to worsening tensions, culminating the chapter's narrative. It is taught as the decisive moment that leads to the Revolution, tying together the various social conflicts. Divergence-watch: this is the first time France's own textbook contributes to the french-revolution key already taught by eight other lanes (CN, EG, ET x2, GR, JP x3, TR x2, US); true to form, France's telling here is procedural and restrained (a fiscal crisis forces the king's hand) rather than Ethiopia's 'world's turn toward rights' or Turkey's 'source of the nationalism that would unmake the Ottoman world.'",
+   "source": {
+    "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 8 — Tensions, mutations et crispations de la société d'ordres (pp. 248-254)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "2de",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "also": [
+     "french-revolution"
+    ]
+   }
+  },
+  {
+   "id": "fr-wall-street-crash-1929",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "The Wall Street Crash of 1929",
+    "local": "Le krach de Wall Street en 1929"
+   },
+   "date": {
+    "start": 1929,
+    "end": 1929,
+    "precision": "day",
+    "display": "24-29 octobre 1929"
+   },
+   "location": [
+    "New York, United States"
+   ],
+   "actors": [
+    "stock market investors",
+    "banks",
+    "the Federal Reserve"
+   ],
+   "summary_as_taught": "The chapter presents the October 1929 Wall Street crash as the trigger of the Great Depression. On 'Black Thursday' (24 October), thirteen million shares are put up for sale, and 'Black Tuesday' (29 October) brings a general collapse. The crash destroys the credit system on which the American economy rested.",
+   "quote": {
+    "text": "100 $ pour acheter cette voiture, besoin d'argent, tout perdu sur le marché boursier.",
+    "translation_en": "$100 to buy this car, need money, lost everything on the stock market.",
+    "locator": "Ouverture — L'impact de la crise de 1929 : déséquilibres économiques et sociaux — Doc. 1 Le krach de Wall Street — https://www.lelivrescolaire.fr/page/11109588 — manuel p. 26"
+   },
+   "themes": [],
+   "emphasis": 4,
+   "framing_notes": "The chapter presents the crash as a sudden, unexpected event, stressing the panic and the destruction of credit. It foregrounds the speculative mechanisms and the Fed's role.",
+   "alignment": {
+    "also": [
+     "wwii"
+    ],
+    "global_key": "great-depression"
+   },
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 1 — L'impact de la crise de 1929 : déséquilibres économiques et sociaux (pp. 26-41)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-great-depression-unemployment",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "Mass unemployment and the Dust Bowl in the 1930s",
+    "local": "Chômage de masse et Dust Bowl dans les années 1930"
+   },
+   "date": {
+    "start": 1929,
+    "end": 1933,
+    "precision": "era",
+    "display": "1929-1933"
+   },
+   "location": [
+    "United States",
+    "Europe"
+   ],
+   "actors": [
+    "the unemployed",
+    "farmers of the southern plains (Oklahoma, Texas, Kansas)"
+   ],
+   "summary_as_taught": "The financial crisis turns into a generalized economic crisis. In the United States, unemployment rises from 8.7% in 1930 to 38% in 1933. To offset their losses, farmers over-plow their land, triggering the Dust Bowl: dust storms destroy crops and drive thousands of families from their homes. In Europe, millions of workers suddenly find themselves out of work.",
+   "quote": {
+    "text": "En Europe, les prix flambent et des millions de travailleurs se retrouvent soudainement au chômage.",
+    "translation_en": "In Europe, prices soar and millions of workers suddenly find themselves unemployed.",
+    "locator": "Ouverture — L'impact de la crise de 1929 : déséquilibres économiques et sociaux — Doc. 2 Image interactive Le chômage en Europe — https://www.lelivrescolaire.fr/page/11109588 — manuel p. 26"
+   },
+   "themes": [
+    "endurance"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter stresses the scale of unemployment and social suffering, in both the United States and Europe. The Dust Bowl is presented as a direct consequence of the poor farming practices the crisis provoked.",
+   "alignment": {
+    "also": [
+     "wwii"
+    ]
+   },
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 1 — L'impact de la crise de 1929 : déséquilibres économiques et sociaux (pp. 26-41)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-crisis-latin-america",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "Consequences of the 1929 crisis in Latin America",
+    "local": "Les conséquences de la crise de 1929 en Amérique latine"
+   },
+   "date": {
+    "start": 1930,
+    "end": 1934,
+    "precision": "era",
+    "display": "1930-1934"
+   },
+   "location": [
+    "Latin America (Chile, Argentina, Brazil, etc.)"
+   ],
+   "actors": [
+    "Chilean Minister of Foreign Affairs",
+    "Federico Pinedo",
+    "José Félix Uriburu"
+   ],
+   "summary_as_taught": "The 1929 crisis deepens Latin America's economic troubles, already strained by falling commodity prices. Trade collapses, unemployment appears, and living conditions worsen. Popular discontent leads to political instability and the rise of authoritarian regimes, as in Brazil.",
+   "quote": {
+    "text": "Le continent américain n'a jamais connu une crise commerciale, économique et financière comme celle qui ne fait que se développer depuis plus d'un an, conséquence de la crise économique mondiale.",
+    "translation_en": "The American continent has never known a commercial, economic and financial crisis like the one that has been developing for more than a year, a consequence of the global economic crisis.",
+    "locator": "Point de passage — Les conséquences de la crise de 1929 en Amérique latine — Doc. 3 La crise vue par le ministre des Affaires étrangères chilien — https://www.lelivrescolaire.fr/page/11110191 — manuel p. 32"
+   },
+   "themes": [],
+   "emphasis": 3,
+   "framing_notes": "The chapter underlines Latin America's dependence on raw-material exports and the vulnerability that follows from it. It shows how the crisis favored political instability and authoritarian regimes.",
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 1 — L'impact de la crise de 1929 : déséquilibres économiques et sociaux (pp. 26-41)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "also": [
+     "great-depression"
+    ]
+   }
+  },
+  {
+   "id": "fr-new-deal-1933",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "The New Deal: Franklin D. Roosevelt's policy to overcome the Great Depression",
+    "local": "Le New Deal: la politique de Franklin D. Roosevelt pour sortir de la Grande Dépression"
+   },
+   "date": {
+    "start": 1933,
+    "precision": "year",
+    "display": "1933 et années suivantes"
+   },
+   "location": [
+    "United States"
+   ],
+   "actors": [
+    "Franklin D. Roosevelt",
+    "John Maynard Keynes",
+    "Calvin Baldwin"
+   ],
+   "summary_as_taught": "Elected in 1932, Roosevelt launches the New Deal, a sweeping interventionist recovery program. He multiplies major public works to employ the unemployed, regulates banks and financial markets, and supports agriculture. The New Deal breaks with liberal economic doctrine and increases federal social-welfare spending by 160% between 1932 and 1933.",
+   "quote": {
+    "text": "Notre première tâche, la plus importante, est de remettre les gens au travail. Ce n'est pas un problème insoluble si nous nous y attelons avec sagesse et courage.",
+    "translation_en": "Our first task, the most important, is to put people back to work. It is not an unsolvable problem if we tackle it with wisdom and courage.",
+    "locator": "Point de passage — 1933 : un nouveau président des États-Unis, F. D. Roosevelt, pour une nouvelle politique économique, le New Deal — Doc. 1 Le discours d'investiture de Roosevelt — https://www.lelivrescolaire.fr/page/11110761 — manuel p. 38"
+   },
+   "themes": [
+    "reform",
+    "state-building"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter presents the New Deal as an innovative, decisive response, though its effects remain modest. It stresses the state's expanded role and the banking reforms (Glass-Steagall Act, SEC), while noting the program's limits.",
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 1 — L'impact de la crise de 1929 : déséquilibres économiques et sociaux (pp. 26-41)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "also": [
+     "great-depression"
+    ]
+   }
+  },
+  {
+   "id": "fr-matignon-accords-1936",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "The Matignon Accords (June 1936): social reforms of the Popular Front",
+    "local": "Les accords Matignon (juin 1936) : les réformes sociales du Front populaire"
+   },
+   "date": {
+    "start": 1936,
+    "precision": "month",
+    "display": "Juin 1936"
+   },
+   "location": [
+    "Paris, France"
+   ],
+   "actors": [
+    "Popular Front",
+    "General Confederation of Labour (CGT)",
+    "employers",
+    "Rosalie Schuller"
+   ],
+   "summary_as_taught": "After the Popular Front's victory in the May 1936 elections, a wave of strikes and factory occupations shakes France. On the night of 7-8 June, the Matignon Accords are signed: they establish trade-union freedoms, raise wages by 7 to 15%, and institute worker delegates. Shortly after, the Léon Blum government introduces the 40-hour week and the first paid holidays.",
+   "quote": {
+    "text": "Un homme est entré dans l'atelier, c'était un socialiste, non, plutôt un communiste. Il a dit « allez, on arrête les bécanes ! »",
+    "translation_en": "A man came into the workshop, he was a socialist, no, rather a communist. He said 'come on, let's stop the machines!'",
+    "locator": "Point de passage — Juin 1936 : les accords Matignon — Doc. 3 Trois millions de grévistes — https://www.lelivrescolaire.fr/page/11110553 — manuel p. 40"
+   },
+   "themes": [
+    "justice-cry",
+    "reform"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter foregrounds the historic character of the Matignon Accords and the Popular Front's social reforms (paid leave, the 40-hour week). It stresses the role of strikes and factory occupations, and gives voice to a female worker, Rosalie Schuller, who recounts her own experience.",
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 1 — L'impact de la crise de 1929 : déséquilibres économiques et sociaux (pp. 26-41)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-great-terror",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "The Great Terror in the USSR (1937-1938)",
+    "local": "La Grande Terreur en URSS (1937-1938)"
+   },
+   "date": {
+    "start": 1937,
+    "end": 1938,
+    "precision": "year",
+    "display": "1937-1938"
+   },
+   "location": [
+    "USSR"
+   ],
+   "actors": [
+    "Joseph Stalin",
+    "NKVD",
+    "Alexandra Petrovna Nikolaieva"
+   ],
+   "summary_as_taught": "In July 1937, Stalin ordered the NKVD to arrest people based on quotas across regions, leading to a state massacre. At least 700,000 people were executed between August 1937 and November 1938, making it the largest state massacre in peacetime Europe. The chapter highlights the secrecy, bureaucratic dehumanization, and the fate of ordinary victims like the 74-year-old flower seller Alexandra Petrovna Nikolaieva, executed for spreading rumors.",
+   "quote": {
+    "text": "Jusqu'à ce qu'on ait terminé cette opération, sachez que celle-ci est absolument secrète, un secret d'État.",
+    "translation_en": "Until this operation is finished, know that it is absolutely secret, a state secret.",
+    "locator": "Point de passage — 1937-1938 : la Grande Terreur en URSS — Doc. 1 Maintenir le secret — https://www.lelivrescolaire.fr/page/12880577 — manuel p. 66"
+   },
+   "themes": [
+    "never-again",
+    "power-hunger"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter emphasizes the scale and systematic nature of the terror, using primary sources to show bureaucratic planning and the dehumanization of victims. It presents this as a cautionary tale of totalitarian extremism. Divergence-watch: Mexico's own book folds this same terror into one continuous arc running from Lenin's 1917 promise to Stalin's purges (tagged to the registry's russian-revolution key), softened by distance ('the book concedes... an epoch of terror'); this chapter instead isolates 1937-38 as its own dedicated case study with a named victim (the flower seller Nikolaieva) and calls it, in its own words, 'the greatest state massacre committed in peacetime in Europe' — no other lane's telling reaches for that specific superlative.",
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 2 — Les régimes totalitaires (pp. 66-67)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "soviet-great-terror"
+   }
+  },
+  {
+   "id": "fr-kristallnacht",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "Kristallnacht (9-10 November 1938)",
+    "local": "La nuit de Cristal (9-10 novembre 1938)"
+   },
+   "date": {
+    "start": 1938,
+    "month": 11,
+    "day": 9,
+    "precision": "day",
+    "display": "9-10 novembre 1938"
+   },
+   "location": [
+    "Germany",
+    "Austria",
+    "Sudetenland"
+   ],
+   "actors": [
+    "Adolf Hitler",
+    "NSDAP",
+    "German civilian population",
+    "German and Austrian Jews"
+   ],
+   "summary_as_taught": "On the nights of 9 and 10 November 1938, the Nazi regime orchestrated a wave of violence against Jews across Germany, Austria, and the annexed Sudetenland. Synagogues were burned, shops looted, and about 30,000 Jews were arrested and sent to concentration camps. The chapter presents this as a radicalization of Nazi antisemitic policy, marking a turning point where persecution escalated into systematic violence.",
+   "quote": {
+    "text": "On évalue ce soir à 35 000 le nombre des arrestations effectuées à travers l'Allemagne, dont 8 000 à Berlin.",
+    "translation_en": "This evening, the number of arrests throughout Germany is estimated at 35,000, including 8,000 in Berlin.",
+    "locator": "Point de passage — 9-10 novembre 1938 : la nuit de Cristal — Doc. 5 La nuit de Cristal vue de France — https://www.lelivrescolaire.fr/page/12880442 — manuel p. 68"
+   },
+   "themes": [
+    "never-again",
+    "uprooted"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter uses testimonies (Marie Kahle, Hertha Nathorff) to convey the human impact, and a French newspaper (Le Figaro) for the international reaction. It stresses the complicity of ordinary Germans — 'friends of the Jews' were themselves denounced — and notes that thousands of German Jews chose to flee the country after this night, the chapter's first large-scale teaching of exile under the regime.",
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 2 — Les régimes totalitaires (pp. 68-69)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-spanish-civil-war-interventions",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "Foreign Interventions in the Spanish Civil War (1936-1938)",
+    "local": "Les interventions étrangères dans la guerre civile espagnole (1936-1938)"
+   },
+   "date": {
+    "start": 1936,
+    "end": 1938,
+    "precision": "year",
+    "display": "1936-1938"
+   },
+   "location": [
+    "Spain"
+   ],
+   "actors": [
+    "Francisco Franco",
+    "Adolf Hitler",
+    "Benito Mussolini",
+    "International Brigades",
+    "Joseph Stalin"
+   ],
+   "summary_as_taught": "The Spanish Civil War began as a local conflict between nationalist rebels led by Franco and the republican government, but quickly became an international ideological battleground. Nazi Germany and Fascist Italy sent troops, aircraft, and weapons to support Franco, including the bombing of Guernica. The Soviet Union provided aid to the republicans, while Western democracies pursued a policy of non-intervention. The chapter presents this as a precursor to the broader European conflict.",
+   "quote": {
+    "text": "L'Espagne est méditerranéenne et la Méditerranée est notre mer, l'avenir de l'Italie.",
+    "translation_en": "Spain is Mediterranean and the Mediterranean is our sea, the future of Italy.",
+    "locator": "Point de passage — 1936-1938 : les interventions étrangères dans la guerre civile espagnole — Doc. 2 L'intervention des fascistes — https://www.lelivrescolaire.fr/page/12880597 — manuel p. 78"
+   },
+   "themes": [
+    "never-again"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter emphasizes the ideological dimension and the failure of democratic powers to intervene, allowing fascist forces to prevail. It highlights the human cost and the internationalization of the conflict.",
+   "alignment": {
+    "wikidata": "Q10859",
+    "global_key": "spanish-civil-war"
+   },
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 2 — Les régimes totalitaires (pp. 78-79)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-mussolini-march-on-rome",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "Mussolini's March on Rome and the Rise of Fascism (1922)",
+    "local": "La marche sur Rome et l'avènement du fascisme (1922)"
+   },
+   "date": {
+    "start": 1922,
+    "month": 10,
+    "day": 28,
+    "precision": "day",
+    "display": "28 octobre 1922"
+   },
+   "location": [
+    "Rome, Italy"
+   ],
+   "actors": [
+    "Benito Mussolini",
+    "Blackshirts"
+   ],
+   "summary_as_taught": "On 28 October 1922, Mussolini organizes a paramilitary march on Rome, pressuring the authorities into legally appointing him head of government. This event marks the beginning of fascist rule in Italy. The chapter explains how Mussolini exploited post-WWI territorial frustrations and economic crisis, used Blackshirt violence to crush socialist and communist opposition, and gradually dismantled democracy between 1925 and 1926 with the 'fascistissime' laws.",
+   "quote": {
+    "text": "Mussolini mise sur l'action directe pour s'emparer du pouvoir.",
+    "translation_en": "Mussolini relies on direct action to seize power.",
+    "locator": "Cours — Aux origines des régimes totalitaires — B L'Italie fasciste — https://www.lelivrescolaire.fr/page/11981342 — manuel p. 60"
+   },
+   "themes": [
+    "power-hunger"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter stresses the legal facade and the use of violence, presenting the march as a symbolic event that allowed Mussolini to be legally appointed. It contrasts the initial pluralism with later dictatorship.",
+   "alignment": {
+    "also": [
+     "wwii"
+    ]
+   },
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 2 — Les régimes totalitaires (pp. 60-61)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-hitler-chancellor",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "Hitler Appointed Chancellor and the Establishment of Nazi Dictatorship (1933)",
+    "local": "Hitler nommé chancelier et la mise en place de la dictature nazie (1933)"
+   },
+   "date": {
+    "start": 1933,
+    "month": 1,
+    "day": 30,
+    "precision": "day",
+    "display": "30 janvier 1933"
+   },
+   "location": [
+    "Berlin, Germany"
+   ],
+   "actors": [
+    "Adolf Hitler",
+    "Paul von Hindenburg",
+    "NSDAP"
+   ],
+   "summary_as_taught": "On 30 January 1933, Hitler was legally appointed Chancellor by President Hindenburg. The chapter details how the Nazis then swiftly dismantled democracy: the Reichstag fire on 27 February was used to ban the Communist Party, and on 24 March the Enabling Act gave Hitler dictatorial powers. By July 1933, the NSDAP was the only legal party. The presentation emphasizes the legal path to power and the speed of the transformation.",
+   "quote": {
+    "text": "Le 24 mars, les pleins pouvoirs sont confiés à Hitler et, dès juillet 1933, le NSDAP devient le seul parti officiel.",
+    "translation_en": "On 24 March, full powers are entrusted to Hitler and, from July 1933, the NSDAP becomes the only official party.",
+    "locator": "Cours — Aux origines des régimes totalitaires — C L'Allemagne nazie — https://www.lelivrescolaire.fr/page/11981342 — manuel p. 60"
+   },
+   "themes": [
+    "power-hunger"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter highlights the irony of the Nazis using democratic means to destroy democracy. It presents this as a cautionary tale about the fragility of democratic institutions.",
+   "alignment": {
+    "also": [
+     "wwii"
+    ]
+   },
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 2 — Les régimes totalitaires (pp. 62-63)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-molotov-ribbentrop-pact",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "The Molotov-Ribbentrop Pact and the Invasion of Poland (1939)",
+    "local": "Le pacte germano-soviétique et l'invasion de la Pologne (1939)"
+   },
+   "date": {
+    "start": 1939,
+    "month": 8,
+    "day": 23,
+    "precision": "day",
+    "display": "23 août 1939 (pacte) ; 1er septembre 1939 (invasion)"
+   },
+   "location": [
+    "Moscow, USSR",
+    "Poland",
+    "Europe"
+   ],
+   "actors": [
+    "Joachim von Ribbentrop",
+    "Vyacheslav Molotov",
+    "Adolf Hitler",
+    "Joseph Stalin"
+   ],
+   "summary_as_taught": "On 23 August 1939, Nazi Germany and the Soviet Union signed a non-aggression pact, the Molotov-Ribbentrop Pact, with secret clauses dividing Poland between them. This freed Hitler to invade Poland on 1 September 1939 without fear of Soviet intervention, and France and the United Kingdom declared war on Germany two days later. The chapter presents the pact as the cynical culmination of the totalitarian regimes' disruption of the European order.",
+   "quote": {
+    "text": "Le 23 août 1939, les deux puissances signent un pacte de non-agression censé durer dix ans et, dans des clauses secrètes, se partagent la Pologne.",
+    "translation_en": "On 23 August 1939, the two powers sign a non-aggression pact supposed to last ten years and, in secret clauses, divide Poland.",
+    "locator": "Cours — Le bouleversement de l'équilibre européen — Le pacte Ribbentrop-Molotov — https://www.lelivrescolaire.fr/page/12893335 — manuel p. 76"
+   },
+   "themes": [
+    "never-again",
+    "power-hunger"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter underscores the duplicity of the pact and its direct role in starting the war. It shows how the totalitarian regimes' ambitions ultimately crushed the peace.",
+   "alignment": {
+    "global_key": "wwii"
+   },
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 2 — Les régimes totalitaires (pp. 76-77)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-normandie-bagration",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "June 1944: The Normandy Landing and Operation Bagration",
+    "local": "Juin 1944 : le débarquement en Normandie et l'opération Bagration"
+   },
+   "date": {
+    "start": 1944,
+    "precision": "month",
+    "display": "Juin 1944"
+   },
+   "location": [
+    "Normandy, France",
+    "Eastern Front",
+    "Pas-de-Calais, France"
+   ],
+   "actors": [
+    "Winston Churchill",
+    "Allied forces",
+    "German forces"
+   ],
+   "summary_as_taught": "In June 1944, the Allies launched a massive coordinated offensive on two fronts: the Normandy landings (Operation Overlord) in the west and Operation Bagration in the east. The chapter emphasizes the immense logistical effort and the deception campaign that misled the Germans about the landing site. This two-front assault trapped the German army and marked a decisive turning point in the war.",
+   "quote": {
+    "text": "La concentration des forces d'assaut – 176 000 hommes, 20 000 véhicules et plusieurs milliers de tonnes d'approvisionnements, le tout à transporter dans les deux premiers jours – constituait en elle-même une tâche prodigieuse.",
+    "translation_en": "The concentration of assault forces – 176,000 men, 20,000 vehicles and several thousand tons of supplies, all to be transported within the first two days – was in itself a prodigious task.",
+    "locator": "Point de passage — Juin 1944 : le débarquement en Normandie et l'opération Bagration — Doc. 2 La préparation de l'opération Overlord — https://www.lelivrescolaire.fr/page/11710291 — manuel p. 100"
+   },
+   "themes": [],
+   "emphasis": 4,
+   "framing_notes": "The textbook highlights Allied coordination and technological prowess while also including a pro-German newspaper excerpt that downplays Soviet advances. The focus is on military strategy and the turning of the tide, not on individual heroism or civilian suffering.",
+   "alignment": {
+    "global_key": "wwii"
+   },
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 3 — La Seconde Guerre mondiale",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-hiroshima-nagasaki",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "August 6 and 9, 1945: The Atomic Bombings of Hiroshima and Nagasaki",
+    "local": "6 et 9 août 1945 : les bombardements nucléaires d'Hiroshima et de Nagasaki"
+   },
+   "date": {
+    "start": 1945,
+    "end": 1945,
+    "precision": "day",
+    "display": "6 et 9 août 1945"
+   },
+   "location": [
+    "Hiroshima, Japan",
+    "Nagasaki, Japan"
+   ],
+   "actors": [
+    "Harry S. Truman",
+    "the United States",
+    "Japanese civilians in Hiroshima and Nagasaki"
+   ],
+   "summary_as_taught": "The United States dropped atomic bombs on Hiroshima and Nagasaki to force Japan's surrender, killing roughly 250,000 people. The chapter presents President Truman's own radio address justifying the bombing — his claim that Hiroshima was struck as a 'military base' to spare civilians — set directly against a footnote giving the actual toll (100,000-160,000 dead at Hiroshima alone). It closes with a 1947 French officer's reflection on the atomic bomb as the shape of wars to come.",
+   "quote": {
+    "text": "Le monde aura noté que la première bombe atomique fut larguée sur Hiroshima, une base militaire. Nous voulions éviter, autant que possible, de tuer des civils.",
+    "translation_en": "The world will have noted that the first atomic bomb was dropped on Hiroshima, a military base. We wanted to avoid, as much as possible, killing civilians.",
+    "locator": "Point de passage — 6 et 9 août 1945 : les bombardements nucléaires d'Hiroshima et de Nagasaki — Doc. 2 Le président américain justifie l'utilisation de la bombe atomique — https://www.lelivrescolaire.fr/page/11751777 — manuel p. 102"
+   },
+   "themes": [
+    "never-again"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter includes Truman's justification and a later article predicting future nuclear warfare, but does not include Japanese perspectives or debates about the necessity of the bombings. The civilian suffering is mentioned in a footnote (100,000-160,000 deaths). Divergence-watch: this is a third-party telling of the atomic-bombings thread — neither the dropper's own account (the US book gives its page to Hiroshima/Nagasaki survivors) nor the target's (Japan's own textbooks center defeat, the bomb, and what was rebuilt from it); this French telling instead centers the decision-maker's self-justification and lets its own footnote quietly supply the toll Truman's speech omits.",
+   "alignment": {
+    "global_key": "atomic-bombings"
+   },
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 3 — La Seconde Guerre mondiale",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "about": [
+    "JP"
+   ]
+  },
+  {
+   "id": "fr-front-est-guerre-aneantissement",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "The Eastern Front and the War of Annihilation",
+    "local": "Le front de l'Est et la guerre d'anéantissement"
+   },
+   "date": {
+    "start": 1941,
+    "end": 1945,
+    "precision": "year",
+    "display": "1941-1945"
+   },
+   "location": [
+    "Soviet Union",
+    "the Balkans"
+   ],
+   "actors": [
+    "Adolf Hitler",
+    "Wilhelm Keitel",
+    "Einsatzgruppen",
+    "Wehrmacht",
+    "Soviet Army",
+    "Jewish civilians"
+   ],
+   "summary_as_taught": "The German invasion of the Soviet Union in June 1941 opened a brutal theater where ideological warfare and mass murder of civilians, especially Jews, became systematic. The chapter emphasizes the deliberate brutality of the Nazi regime, including the activities of the Einsatzgruppen and the order to fight without restraint. This front exemplifies the concept of a 'war of annihilation'.",
+   "quote": {
+    "text": "Ce combat n'a plus rien à voir avec la conduite chevaleresque du soldat ou avec les conventions de Genève. Si cette lutte contre les bandes de l'Est et dans les Balkans n'est pas menée avec les moyens les plus brutaux dans le proche avenir, les forces disponibles seront insuffisantes pour liquider cette peste.",
+    "translation_en": "This combat no longer has anything to do with the chivalrous conduct of the soldier or with the Geneva Conventions. If this struggle against the bands in the East and the Balkans is not waged with the most brutal means in the near future, the available forces will be insufficient to liquidate this plague.",
+    "locator": "Point de passage — Le front de l'Est et la guerre d'anéantissement — Doc. 2 Anéantir l'adversaire (ordre du maréchal Keitel) — https://www.lelivrescolaire.fr/page/11808306 — manuel p. 108"
+   },
+   "themes": [
+    "never-again"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The textbook focuses on Nazi ideology and orders that dehumanized the enemy, but does not detail Soviet war crimes or the broader context of the Eastern Front beyond the Nazi perspective. The quote from Keitel is chosen to illustrate the official policy of brutality.",
+   "alignment": {
+    "global_key": "holocaust",
+    "also": [
+     "wwii"
+    ]
+   },
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 3 — La Seconde Guerre mondiale",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-juin-1940-continuer-arreter",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "June 1940 in France: To Continue or to Stop the War",
+    "local": "Juin 1940 en France : continuer ou arrêter la guerre"
+   },
+   "date": {
+    "start": 1940,
+    "precision": "month",
+    "display": "Juin 1940"
+   },
+   "location": [
+    "France (Paris; the roads of the exodus)",
+    "London, United Kingdom"
+   ],
+   "actors": [
+    "Philippe Pétain",
+    "Charles de Gaulle",
+    "the French government",
+    "French civilians fleeing south (the exodus)"
+   ],
+   "summary_as_taught": "In June 1940, France faced a catastrophic defeat by Germany. Marshal Pétain, the new head of government, sought an armistice, arguing it was the only way to preserve national unity and protect the French people. General de Gaulle, from London, called for continued resistance, insisting that the war was not over and that France could still win with its empire and British support. The chapter presents this as a decisive moment of choice.",
+   "quote": {
+    "text": "Rien n'est perdu pour la France. Les mêmes moyens qui nous ont vaincus peuvent faire venir un jour la victoire.",
+    "translation_en": "Nothing is lost for France. The same means that have defeated us can one day bring victory.",
+    "locator": "Point de passage — Juin 1940 en France : continuer ou arrêter la guerre — Doc. 2 Continuer le combat (Charles de Gaulle, discours radiodiffusé sur la BBC, 18 juin 1940) — https://www.lelivrescolaire.fr/page/11828910 — manuel p. 114"
+   },
+   "themes": [
+    "defeat-reckoning",
+    "heroism"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The textbook presents both sides of the argument without explicit judgment, including Pétain's explanation and de Gaulle's defiance. The emotional peak is de Gaulle's 'Rien n'est perdu' speech. The chapter also describes the exodus of civilians, humanizing the experience of defeat. Divergence-watch: the US book's own telling of this same June 1940 moment (us-fall-of-western-europe-battle-of-britain-1940) names Pétain's government 'collaborationist' in a single flat clause with no room for his stated reasoning — where this chapter stages an even-handed dilemma between two legitimate voices, the outside telling arrives with the verdict already attached.",
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 3 — La Seconde Guerre mondiale",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-de-gaulle-france-libre",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "De Gaulle and Free France",
+    "local": "De Gaulle et la France libre"
+   },
+   "date": {
+    "start": 1940,
+    "end": 1944,
+    "precision": "month",
+    "display": "Juin 1940 - Août 1944"
+   },
+   "location": [
+    "London, United Kingdom",
+    "Brazzaville, French Equatorial Africa",
+    "French colonial empire"
+   ],
+   "actors": [
+    "Charles de Gaulle",
+    "Free French forces",
+    "Winston Churchill",
+    "Harold Nicolson"
+   ],
+   "summary_as_taught": "General de Gaulle established Free France in London to continue the war and reclaim French sovereignty. He gained Churchill's support, unified disparate resistance movements, and built a political structure that eventually became the provisional government. The chapter highlights his determination and the gradual recognition of his leadership.",
+   "quote": {
+    "text": "Nous étions perplexes dans un premier temps et hésitants ; il nous a fallu deux ans pour comprendre de Gaulle. Notre préjugé démocratique contre les soldats-politiciens nous a conduits à souhaiter que le général de Gaulle se cantonnerait à des problèmes purement militaires et qu'il n'aspirerait pas à un rôle de dirigeant politique.",
+    "translation_en": "We were perplexed at first and hesitant; it took us two years to understand de Gaulle. Our democratic prejudice against soldier-politicians led us to wish that General de Gaulle would confine himself to purely military problems and that he would not aspire to a political leadership role.",
+    "locator": "Point de passage — De Gaulle et la France libre — Doc. 4 Un regard britannique sur de Gaulle (Harold Nicolson, The Spectator, 14 août 1942) — https://www.lelivrescolaire.fr/page/11829302 — manuel p. 116"
+   },
+   "themes": [
+    "heroism",
+    "unification"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The textbook uses a British diplomat's account to validate de Gaulle's political role, portraying him as indispensable. It emphasizes the unification of the resistance (through Jean Moulin and the CNR) and the reestablishment of republican authority. The colonial empire's support is mentioned but not critically examined.",
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 3 — La Seconde Guerre mondiale",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-bilan-humain",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "The Human and Material Toll of the War",
+    "local": "Le bilan humain et matériel"
+   },
+   "date": {
+    "start": 1945,
+    "precision": "year",
+    "display": "1945"
+   },
+   "location": [
+    "Europe",
+    "Asia",
+    "Worldwide"
+   ],
+   "actors": [
+    "civilians",
+    "soldiers",
+    "displaced persons",
+    "survivors of concentration camps"
+   ],
+   "summary_as_taught": "The chapter opens with the staggering human and material losses of the Second World War: 50 to 70 million dead, half of them civilians, including six million Jews systematically murdered. Cities like Berlin, Hiroshima, and Warsaw lie in ruins; economies are shattered; millions of displaced people traverse the continent. The trauma of the camps and the atomic bomb shape the post-war world.",
+   "quote": {
+    "text": "La Seconde Guerre mondiale est le conflit le plus meurtrier de l'histoire avec 50 à 70 millions de morts, dont la moitié de civils.",
+    "translation_en": "The Second World War is the deadliest conflict in history with 50 to 70 million dead, half of them civilians.",
+    "locator": "Cours — Après la guerre, reconstruire le monde — https://www.lelivrescolaire.fr/page/12297266 — manuel p. 136"
+   },
+   "themes": [
+    "never-again",
+    "endurance"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter immediately establishes the unprecedented scale of the catastrophe, stressing both the deliberate genocide of European Jews and the indiscriminate bombing of civilians. The tone is one of horror and solemnity, setting the stage for the necessity of rebuilding and a new international order.",
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 4 — La fin de la Seconde Guerre mondiale et les débuts d’un nouvel ordre mondial",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "wwii"
+   }
+  },
+  {
+   "id": "fr-nuremberg-trial",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "The Nuremberg Trial (1945-1946)",
+    "local": "Le procès de Nuremberg"
+   },
+   "date": {
+    "start": 1945,
+    "end": 1946,
+    "precision": "year",
+    "display": "November 1945 – October 1946"
+   },
+   "location": [
+    "Nuremberg, Germany"
+   ],
+   "actors": [
+    "Nazi leaders",
+    "Allied judges",
+    "International Military Tribunal"
+   ],
+   "summary_as_taught": "The Nuremberg Trial is the first international tribunal to judge crimes of war and crimes against humanity. For the first time, the concepts of genocide and crime against humanity are legally defined and applied. Of the 22 Nazi leaders judged, 12 are sentenced to death, 3 acquitted, and the rest imprisoned. The trial marks a historic effort to establish international justice.",
+   "quote": {
+    "text": "Les notions de génocide et de crime contre l'humanité sont utilisées pour la première fois.",
+    "translation_en": "The concepts of genocide and crime against humanity are used for the first time.",
+    "locator": "Cours — Après la guerre, reconstruire le monde — Juger les crimes de guerre — https://www.lelivrescolaire.fr/page/12297266 — manuel p. 136"
+   },
+   "themes": [
+    "never-again",
+    "rule-of-law"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter presents Nuremberg as a foundational moment for international law, emphasizing the novelty of the charges and the symbolic importance of judging the perpetrators. It notes the difficulty of denazification and the escape of some criminals, adding a note of imperfection.",
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 4 — La fin de la Seconde Guerre mondiale et les débuts d’un nouvel ordre mondial",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-cnr-program",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "The Program of the National Council of the Resistance (15 March 1944)",
+    "local": "Le programme du CNR (15 mars 1944)"
+   },
+   "date": {
+    "start": 1944,
+    "month": 3,
+    "day": 15,
+    "precision": "day",
+    "display": "15 March 1944"
+   },
+   "location": [
+    "France"
+   ],
+   "actors": [
+    "Conseil national de la Résistance",
+    "Charles de Gaulle",
+    "French resistance fighters"
+   ],
+   "summary_as_taught": "In occupied France, the CNR adopts a program for the post-war republic, calling for economic democracy, the return to the nation of major means of production, a comprehensive social security system, and the extension of rights to colonial populations. The program is presented as a blueprint for a socially just and democratic France, inspired by the spirit of the resistance.",
+   "quote": {
+    "text": "Et pour tous les survivants, ce fut une joie immense que d'apprendre que l'avant-garde combattante de la France, la Résistance, s'était mise d'accord pour un plan d'action bien défini, le programme du CNR.",
+    "translation_en": "And for all the survivors, it was immense joy to learn that the fighting vanguard of France, the Resistance, had agreed on a well-defined action plan, the CNR program.",
+    "locator": "Point de passage — 15 mars 1944 : le programme du CNR — https://www.lelivrescolaire.fr/page/12297698 — manuel p. 144"
+   },
+   "themes": [
+    "reform",
+    "state-building"
+   ],
+   "emphasis": 4,
+   "framing_notes": "This French national history event is taught as a proud moment of unity and ambition, where the Resistance prepared a transformative social agenda. The chapter includes a critical voice (Pierre Kaldor) suggesting the program was betrayed after the war, adding nuance.",
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 4 — La fin de la Seconde Guerre mondiale et les débuts d’un nouvel ordre mondial",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-coup-de-prague",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "The Coup de Prague (25 February 1948)",
+    "local": "Le « coup de Prague » (25 février 1948)"
+   },
+   "date": {
+    "start": 1948,
+    "month": 2,
+    "day": 25,
+    "precision": "day",
+    "display": "25 February 1948"
+   },
+   "location": [
+    "Prague, Czechoslovakia"
+   ],
+   "actors": [
+    "Klement Gottwald",
+    "Edvard Beneš",
+    "Milada Horáková",
+    "Czechoslovak Communist Party",
+    "Soviet Union"
+   ],
+   "summary_as_taught": "In Czechoslovakia, the Communist Party, already dominant, accelerates its takeover by appointing communists to head police stations and carrying out mass arrests. President Beneš is forced to accept a communist-dominated government, marking the end of democracy and the start of a Soviet satellite state. The chapter presents this as a brutal suppression of democratic forces, epitomized by the execution of Milada Horáková.",
+   "quote": {
+    "text": "Vendredi soir, j'ai assisté à un service en l'honneur de la mémoire du Dr Milada Horakova, avocate, membre du Parlement et présidente de l'Association nationale des femmes en Tchécoslovaquie. Elle s'est noblement battue pour la liberté, les droits de l'homme et la justice.",
+    "translation_en": "Friday evening, I attended a service in memory of Dr. Milada Horakova, lawyer, member of Parliament and president of the National Association of Women in Czechoslovakia. She fought nobly for freedom, human rights and justice.",
+    "locator": "Point de passage — 25 février 1948 : le « coup de Prague » — https://www.lelivrescolaire.fr/page/11706289 — manuel p. 152"
+   },
+   "themes": [
+    "crushed-dissent",
+    "power-hunger"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter frames the coup as a decisive step in the Cold War, highlighting the Soviet-backed communist seizure of power and the suppression of dissent. The inclusion of Eleanor Roosevelt's speech gives a Western, human-rights perspective.",
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 4 — La fin de la Seconde Guerre mondiale et les débuts d’un nouvel ordre mondial",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-creation-israel",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "The Birth of the State of Israel (14 May 1948)",
+    "local": "La naissance de l'État d'Israël (14 mai 1948)"
+   },
+   "date": {
+    "start": 1948,
+    "month": 5,
+    "day": 14,
+    "precision": "day",
+    "display": "14 May 1948"
+   },
+   "location": [
+    "Palestine",
+    "Tel Aviv",
+    "Middle East"
+   ],
+   "actors": [
+    "David Ben-Gurion",
+    "Golda Meir",
+    "Palestinian Arabs",
+    "United Nations",
+    "neighboring Arab states"
+   ],
+   "summary_as_taught": "Following the UN partition plan and the end of the British mandate, David Ben-Gurion proclaims the independence of the State of Israel. The chapter presents this as both a fulfillment of Zionist aspirations and the immediate cause of war with Arab neighbors and the displacement of hundreds of thousands of Palestinians, as evoked by Mahmoud Darwich's poem.",
+   "quote": {
+    "text": "Inscris\nQue je suis Arabe\nQue tu as raflé les vignes de mes pères\nEt la terre que je cultivais [...]\nTu nous as tout pris hormis [...]\nLes rochers que voici\nMais votre gouvernement va les saisir aussi",
+    "translation_en": "Write down / I am an Arab / You have plundered the vineyards of my fathers / And the land I used to cultivate [...] / You have taken everything from us except [...] / These rocks here / But your government will seize them too.",
+    "locator": "Point de passage — 1948 : la naissance de l’État d’Israël — https://www.lelivrescolaire.fr/page/11706292 — manuel p. 154"
+   },
+   "themes": [
+    "liberation",
+    "uprooted"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter is balanced, presenting both the Jewish narrative of national liberation and the Palestinian narrative of exodus (Nakba). The inclusion of Darwich's poem gives voice to Palestinian suffering, a rare nuance in French textbooks of this period.",
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 4 — La fin de la Seconde Guerre mondiale et les débuts d’un nouvel ordre mondial",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "nakba-1948"
+   }
+  },
+  {
+   "id": "fr-china-wwii-death-toll",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "China's Place in the War's Death Toll",
+    "local": "La Chine dans le bilan des morts de la guerre"
+   },
+   "date": {
+    "start": 1939,
+    "end": 1945,
+    "precision": "era",
+    "display": "1939–1945"
+   },
+   "location": [
+    "China"
+   ],
+   "actors": [
+    "China"
+   ],
+   "summary_as_taught": "The chapter's own reckoning of the war's cost is a country-by-country death-toll table, and it lists China at between 6 and 20 million dead — a range wider than any other country's in the table, reflecting how uncertain the accounting remains. Placed beside the USSR's 24.6 million and Germany's 6 million, China's line records a catastrophe the chapter otherwise leaves unnarrated: no prose passage in this chapter recounts the war in China itself, only this single row of figures.",
+   "quote": {
+    "text": "Chine\nentre 6 000 000 et 20 000 000",
+    "translation_en": "China: between 6,000,000 and 20,000,000 [dead].",
+    "locator": "Repères — La fin de la Seconde Guerre mondiale et les débuts d'un nouvel ordre mondial — Doc. 1 Un bilan humain très lourd — https://www.lelivrescolaire.fr/page/12296714 — manuel p. 134"
+   },
+   "themes": [],
+   "themes_proposed": [
+    "war-toll-comparison"
+   ],
+   "emphasis": 2,
+   "framing_notes": "This is the chapter's only mention of China's wartime toll — a single line in a comparative table, with no accompanying narrative (contrast the chapter's extended prose on the Holocaust, the atomic bomb, and European refugee flows). The estimate's breadth (a 14-million-person range) is left unremarked. Divergence-watch: China's own textbooks narrate this same war (against Japan) as beginning in 1937, not 1939, and as the central national ordeal of the 20th century — a scale of attention this one-line entry does not carry here. Folded from the coverage-diff's cn-ht-04-wartime-casualties lead after the primary (deepseek, CN-jurisdiction) drafter surfaced zero China content in this chapter despite five distinct China passages.",
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 4 — La fin de la Seconde Guerre mondiale et les débuts d’un nouvel ordre mondial",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
+  },
+  {
+   "id": "fr-china-manchuria-formosa-1945",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "China Recovers Manchuria and Formosa",
+    "local": "La Chine récupère la Mandchourie et Formose"
+   },
+   "date": {
+    "start": 1945,
+    "precision": "year",
+    "display": "1945"
+   },
+   "location": [
+    "Manchuria",
+    "Taiwan (Formosa)"
+   ],
+   "actors": [
+    "China"
+   ],
+   "summary_as_taught": "Among the border changes that follow the war — Poland's annexation of German territory authorized by the USSR without consulting the Allies, the USSR's own 700,000 km² of gains — the chapter notes in the same breath that China recovers Manchuria and Formosa (Taiwan), territories lost earlier to Japan. The sentence is given no further elaboration: no date, no negotiation, no dissenting claim is mentioned.",
+   "quote": {
+    "text": "La Chine récupère la Mandchourie et Formose.",
+    "translation_en": "China recovers Manchuria and Formosa.",
+    "locator": "Cours — Après la guerre, reconstruire le monde — Reconstruire l'Europe — https://www.lelivrescolaire.fr/page/12297266 — manuel p. 136"
+   },
+   "themes": [],
+   "emphasis": 2,
+   "framing_notes": "One clause among several in a paragraph about postwar border changes; China's restoration sits beside — and is given identical flat, declarative weight as — the USSR authorizing Poland's annexation of German land 'sans même demander leur accord aux Alliés.' The chapter does not distinguish a negotiated restitution from a unilateral annexation; both are reported in the same register. Folded from the coverage-diff's cn-ht-04-territorial-restoration lead; the shadow draft's framing of this as 'historical justice' and 'not conquest but restitution' is interpretive language the text itself does not use, so this summary stays with the chapter's own flat register instead.",
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 4 — La fin de la Seconde Guerre mondiale et les débuts d’un nouvel ordre mondial",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
+  },
+  {
+   "id": "fr-prc-founding-1949",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "Mao Proclaims the People's Republic of China; the Nationalist Government Retreats to Taiwan",
+    "local": "Mao Zedong proclame la République populaire de Chine"
+   },
+   "date": {
+    "start": 1949,
+    "precision": "year",
+    "display": "1949"
+   },
+   "location": [
+    "Beijing",
+    "Taiwan"
+   ],
+   "actors": [
+    "Mao Zedong",
+    "Chiang Kai-shek",
+    "Chinese Communist Party",
+    "Kuomintang"
+   ],
+   "summary_as_taught": "Among the new regimes the chapter lists as installing themselves after the war, it records that Mao Zedong proclaims the People's Republic of China in 1949, while the official government under Chiang Kai-shek and the Nationalist Party retreats to Taiwan. The sentence sits alongside equally brief notices of Czechoslovakia, Poland and Korea being reborn and Germany splitting into two states — one clause among several new geopolitical facts, not a narrated turning point in its own right. The chapter's earlier pages had already noted, without further comment, that several countries including China faced civil wars 'between communists and non-communists' in the immediate postwar chaos.",
+   "quote": {
+    "text": "Mao Zedong proclame ainsi la naissance de la République populaire de Chine en 1949 tandis que le gouvernement officiel, mené par Tchang Kaï-chek et le Parti nationaliste, se réfugie à Taïwan.",
+    "translation_en": "Mao Zedong thus proclaims the birth of the People's Republic of China in 1949, while the official government, led by Chiang Kai-shek and the Nationalist Party, takes refuge in Taiwan.",
+    "locator": "Cours — Un nouvel ordre mondial — Un paysage géopolitique redessiné — https://www.lelivrescolaire.fr/page/12297270 — manuel p. 142"
+   },
+   "themes": [],
+   "emphasis": 3,
+   "framing_notes": "One sentence within a list of postwar states reborn or transformed (Czechoslovakia, Poland, Korea, divided Germany); the founding of the PRC and the Nationalist retreat get no dedicated treatment, no biography box (unlike Ho Chi Minh two paragraphs later), and no acknowledgment that the resulting division remains unresolved. Folded from the coverage-diff's cn-ht-04-prc-proclamation lead — the shadow proposed emphasis 5 for this single unelaborated sentence, which this audit reduces to 3 to match the chapter's own weighting; the shadow's separate cn-ht-04-postwar-civil-war lead (the earlier one-clause mention pairing China with Greece) is folded in here rather than as its own event, since both sentences describe the same 1945-49 civil war and a second event would double-count it.",
+   "alignment": {
+    "global_key": "prc-founding-1949"
+   },
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 4 — La fin de la Seconde Guerre mondiale et les débuts d’un nouvel ordre mondial",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
+  },
+  {
+   "id": "fr-un-security-council-veto-1945",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "The UN Security Council's Veto Powers, and France's Narrow Inclusion",
+    "local": "Le droit de veto au Conseil de sécurité de l'ONU"
+   },
+   "date": {
+    "start": 1945,
+    "precision": "year",
+    "display": "1945"
+   },
+   "location": [
+    "San Francisco"
+   ],
+   "actors": [
+    "Soviet Union",
+    "United States",
+    "United Kingdom",
+    "China",
+    "France",
+    "Winston Churchill"
+   ],
+   "summary_as_taught": "To avoid repeating the League of Nations' unanimity trap, the chapter explains, the UN's founders gave permanent Security Council seats and veto power to the war's four great victors — the USSR, the United States, the United Kingdom and China — with France added as a fifth almost as an afterthought: the chapter states plainly that France obtained this right only narrowly, thanks to Churchill's advocacy. China's seat is not singled out or explained beyond its place in the list of four; the chapter's own dramatic emphasis falls on France's near-miss, not on any of the other members' inclusion.",
+   "quote": {
+    "text": "Pour éviter cela, il est décidé que les quatre grands vainqueurs de la guerre – URSS, États-Unis, Royaume-Uni et Chine – sont membres permanents du Conseil de sécurité et ont un droit de veto. La France obtient de justesse ce droit grâce à Churchill.",
+    "translation_en": "To avoid this, it is decided that the four great victors of the war — the USSR, the United States, the United Kingdom and China — are permanent members of the Security Council with a right of veto. France narrowly obtains this right thanks to Churchill.",
+    "locator": "Cours — Un nouvel ordre mondial — Favoriser une paix durable grâce à l'ONU — https://www.lelivrescolaire.fr/page/12297270 — manuel p. 142"
+   },
+   "themes": [
+    "one-earth"
+   ],
+   "emphasis": 3,
+   "framing_notes": "Adjudicated from the coverage-diff's cn-ht-04-un-permanent-seat lead: the shadow draft framed China's Security Council seat as reflecting 'recognition of its civilisational weight and wartime sacrifice' — language invented beyond the text, which names China only as one of four victors in a single list and gives its own narrative emphasis to France's precarious fifth seat instead. Folded here as a properly-scoped event about the UN's veto structure rather than a China-centric one; rejected the shadow's specific framing while keeping the underlying omission (the whole UN-founding passage was absent from the primary's five events).",
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 4 — La fin de la Seconde Guerre mondiale et les débuts d’un nouvel ordre mondial",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
+  },
+  {
+   "id": "fr-berlin-wall-1961",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "The Berlin Wall (August 1961)",
+    "local": "Le mur de Berlin (août 1961)"
+   },
+   "date": {
+    "start": 1961,
+    "precision": "month",
+    "display": "August 1961"
+   },
+   "location": [
+    "Berlin (Germany)"
+   ],
+   "actors": [
+    "the German Democratic Republic (East Germany)",
+    "the Soviet Union",
+    "West Berliners"
+   ],
+   "summary_as_taught": "The chapter opens with an August 1966 photograph: the Berlin Wall seen from the Reichstag, a single city cut in half. The textbook teaches that on 13 August 1961 the GDR sealed off West Berlin — a literal divider of Germany and, in the chapter's telling, a literal divider of the world. The Wall is the image by which the bipolarization of the planet becomes visible, recurring in the introduction, the chronology and Lesson 1 as the standing symbol of everything that follows.",
+   "quote": {
+    "text": "Coupant la ville en deux, le mur devient un véritable symbole de la bipolarisation du monde.",
+    "translation_en": "Cutting the city in two, the wall becomes a true symbol of the bipolarization of the world.",
+    "locator": "Ouverture — Une nouvelle donne géopolitique : bipolarisation et émergence du tiers-monde — https://www.lelivrescolaire.fr/page/5791333 — manuel p. 166"
+   },
+   "themes": [],
+   "emphasis": 3,
+   "framing_notes": "The Wall is the chapter's opening image and recurring symbol — taught not as German history but as the world's mirror. The textbook never tells the reader whether the Wall is just or unjust; it teaches that this single structure makes the bipolar world visible. Anchored in the opening photograph, the chronology and Lesson 1, it functions more as cosmography than as biography. A French textbook opens Cold War history with a German landscape that frames the world elsewhere.",
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 5 — Une nouvelle donne géopolitique : bipolarisation et émergence du tiers-monde (pp. 166-190)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "berlin-wall"
+   }
+  },
+  {
+   "id": "fr-cuban-missile-crisis-1962",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "1962: The Cuban Missile Crisis",
+    "local": "1962 : la crise des missiles de Cuba"
+   },
+   "date": {
+    "start": 1962,
+    "precision": "month",
+    "display": "October 1962"
+   },
+   "location": [
+    "Cuba",
+    "Washington, D.C. (USA)",
+    "Moscow (USSR)"
+   ],
+   "actors": [
+    "John F. Kennedy",
+    "Nikita Khrushchev",
+    "Fidel Castro",
+    "Robert F. Kennedy"
+   ],
+   "summary_as_taught": "In October 1962, American U-2 planes photograph Soviet missile bases under construction in Cuba. For twelve days the United States and the USSR teeter on the edge of nuclear war — the chapter calls it the apogee of Cold War tensions and the moment the world came closest to open nuclear conflict. Robert Kennedy's memoir records the ExComm's fear in staccato questions; relief comes when Soviet ships halt at the blockade line. Khrushchev withdraws the missiles in exchange for a US no-invasion pledge, and the chapter teaches Détente as beginning here.",
+   "quote": {
+    "text": "Le monde était-il au bord de l'holocauste ?",
+    "translation_en": "Was the world on the brink of holocaust?",
+    "locator": "Point de passage — 1962 : la crise des missiles de Cuba — https://www.lelivrescolaire.fr/page/5788892 — manuel p. 174"
+   },
+   "themes": [
+    "never-again"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter treats the Crisis as the emotional peak of the Cold War — its 'apogée' — and as the gateway to Détente. Robert Kennedy's memoir (Doc. 3) is given the most space and the most human voices, edging the textbook's prose toward memoir-level subjectivity. The Cuban side is barely heard: Castro's view is filtered entirely through American and Soviet sources, and the Soviet declaration (Doc. 2) is given in the formal Cold War rhetorical register. No policy error is admitted on either side.",
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 5 — Une nouvelle donne géopolitique : bipolarisation et émergence du tiers-monde (pp. 166-190)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "cuban-missile-crisis"
+   }
+  },
+  {
+   "id": "fr-decolonization-wave-1945-1962",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "The Wave of Decolonisation (1945–1962)",
+    "local": "L'émancipation des colonies européennes"
+   },
+   "date": {
+    "start": 1945,
+    "end": 1962,
+    "precision": "era",
+    "display": "1945–1962"
+   },
+   "location": [
+    "India and Pakistan",
+    "French Algeria",
+    "Dutch East Indies (Indonesia)",
+    "French Indochina (Vietnam)",
+    "Sub-Saharan Africa (1960)"
+   ],
+   "actors": [
+    "Jawaharlal Nehru",
+    "Gamal Abdel Nasser",
+    "Ho Chi Minh",
+    "European colonial powers",
+    "Algerian FLN and other independence movements"
+   ],
+   "summary_as_taught": "Between 1945 and the early 1960s the European empires dissolve. Where the metropole accepts the inevitable — British India in 1947, much of black Africa in 1960 — independence is negotiated; where it digs in — Dutch East Indies (1945-49), British Malaya and Kenya, French Indochina and especially French Algeria (1954-62) — it is fought. The new states inherit borders drawn by colonial administrations, deep social fractures and religious or ethnic divisions; the textbook singles out India and Pakistan tearing each other apart in 1947 'dans une guerre particulièrement sanglante, menant à des transferts de population massifs entre les deux pays.' The metropoles, meanwhile, retain close ties: the British through the Commonwealth, the French through what is later denounced as 'Françafrique.'",
+   "quote": {
+    "text": "Les nouveaux États sont divisés par des désaccords profonds, qui aboutissent parfois à des conflits ouverts. C'est le cas de l'Inde (à majorité hindoue) et du Pakistan (à majorité musulmane), qui s'affrontent en 1947 dans une guerre particulièrement sanglante, menant à des transferts de population massifs entre les deux pays.",
+    "translation_en": "The new States are divided by deep disagreements, which sometimes lead to open conflicts. This is the case of India (with a Hindu majority) and Pakistan (with a Muslim majority), who clashed in 1947 in a particularly bloody war, leading to massive transfers of population between the two countries.",
+    "locator": "Cours — De nouveaux acteurs : décolonisation et émergence du tiers-monde — https://www.lelivrescolaire.fr/page/5782829 — manuel p. 180"
+   },
+   "themes": [
+    "liberation",
+    "inner-war"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter universalises decolonisation — Dutch, British and French empires taught together, French Algeria given one line among many wars. The new states' inheritance of colonial borders and divisions is emphasised more than their freedom struggles; India-Pakistan 1947 is the chapter's emblem of new states that could not escape their colonial past. French Algeria receives less space than Indochina or Vietnam, unusual for a French textbook — the chapter's framing keeps decolonisation global rather than national.",
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 5 — Une nouvelle donne géopolitique : bipolarisation et émergence du tiers-monde (pp. 166-190)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "about": [
+    "EG",
+    "IN"
+   ]
+  },
+  {
+   "id": "fr-bandung-non-aligned-1955",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "Bandung (1955) and the Birth of the Non-Aligned Movement",
+    "local": "Bandung (1955) et le mouvement des non-alignés"
+   },
+   "date": {
+    "start": 1955,
+    "end": 1961,
+    "precision": "era",
+    "display": "1955–1961"
+   },
+   "location": [
+    "Bandung (Indonesia)",
+    "Belgrade (Yugoslavia)"
+   ],
+   "actors": [
+    "Jawaharlal Nehru",
+    "Josip Broz Tito",
+    "Gamal Abdel Nasser",
+    "Sukarno"
+   ],
+   "summary_as_taught": "In April 1955, twenty-nine Asian and African states gather at Bandung, Indonesia. The textbook presents this as the founding moment of a Third World that refuses to choose between Washington and Moscow — 'Deux voies se dégagent', the Bandung-Belgrade non-aligned movement and the pan-Arab movement around Nasser's Egypt. The movement captures the optimism of decolonisation but does not hold together: Cuba and Yugoslavia, both communist, join; the new states remain poor and dependent on the very superpowers they wished to escape. Bandung is taught as both an opening and an early disappointment.",
+   "quote": {
+    "text": "Deux voies se dégagent : d'une part la construction d'un « mouvement des non-alignés », qui refusent de prendre parti dans la guerre froide ; de l'autre l'émergence d'un mouvement panarabe, autour du président égyptien Nasser, qui nationalise le canal de Suez en 1956.",
+    "translation_en": "Two paths emerge: on the one hand the construction of a \"non-aligned movement\", which refuses to take sides in the Cold War; on the other the emergence of a pan-Arab movement around the Egyptian president Nasser, who nationalises the Suez Canal in 1956.",
+    "locator": "Contexte — 1945-1970 : le monde au cœur de la Guerre froide — https://www.lelivrescolaire.fr/page/5788102 — manuel p. 170"
+   },
+   "themes": [],
+   "emphasis": 3,
+   "framing_notes": "Bandung is taught as the founding and the disappointment of the Third World in a single stroke. The two-voices framing — non-alignment vs pan-Arabism — gives Cairo and Belgrade equal weight; the sub-Saharan African states' role is underexplored (the 1960 independence of 17 African countries is itemised in the chronology but not narrated). Cuba and Yugoslavia joining the non-aligned is taught as evidence of the movement's incoherence rather than its inclusivity.",
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 5 — Une nouvelle donne géopolitique : bipolarisation et émergence du tiers-monde (pp. 166-190)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "bandung-non-aligned"
+   },
+   "about": [
+    "EG",
+    "IN"
+   ]
+  },
+  {
+   "id": "fr-indochina-vietnam-wars",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "The Indochina and Vietnam Wars",
+    "local": "Les guerres d'Indochine et du Vietnam"
+   },
+   "date": {
+    "start": 1946,
+    "end": 1975,
+    "precision": "era",
+    "display": "1946–1975"
+   },
+   "location": [
+    "Vietnam",
+    "Laos",
+    "Cambodia"
+   ],
+   "actors": [
+    "Ho Chi Minh",
+    "Richard Nixon",
+    "the Viet Minh and Viet Cong",
+    "United States military",
+    "French Expeditionary Corps"
+   ],
+   "summary_as_taught": "For France the war begins in Indochina and ends at Geneva in 1954; for the United States it begins when American advisors are sent to South Vietnam and intensifies into a ground war from 1965 to 1973. The chapter teaches both as Cold War wars-by-proxy — a South Vietnam supported by the United States against a North Vietnam supported by China and the USSR — and as wars of national liberation. Ho Chi Minh frames his side in 1954 as nine years of shared suffering for peace, unity, independence and democracy; Richard Nixon, defending withdrawal in 1971, frames the American side as the refusal to 'abandonner nos amis.' The war ends with the fall of Saigon in 1975.",
+   "quote": {
+    "text": "C'est pour défendre la paix, l'unité, l'indépendance et la démocratie que, durant neuf longues années, notre peuple, notre armée, nos cadres et notre gouvernement ont, d'un même cœur, enduré de nombreuses souffrances [...]",
+    "translation_en": "It is to defend peace, unity, independence and democracy that, for nine long years, our people, our army, our cadres and our government have, with one heart, endured many sufferings [...]",
+    "locator": "Point de passage — Les guerres d'Indochine et du Vietnam — https://www.lelivrescolaire.fr/page/5782846 — manuel p. 182"
+   },
+   "themes": [
+    "endurance"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter teaches the Indochina/Vietnam wars from a French starting point — the 1954 Geneva Accords — but quickly shifts to a Cold War proxy-war framing. Ho Chi Minh and Nixon each get direct speech — equal-time diplomacy — and the Warsaw Pact anti-American declaration (Doc. 3) is given full space. Vietnam is taught less as a Vietnamese story than as a four-power Cold War chess game with Vietnamese lives; the war's cost to civilians (Nick Ut's napalm photograph, 8 June 1972) is shown visually but not analysed in prose. A later passage in the same chapter (Cours 3, p. 186) restates the war in starker proxy-war terms — 'les communistes nord-vietnamiens bénéficient du soutien matériel de la Chine et de l'URSS, tandis que l'armée américaine intervient directement aux côtés du Sud-Vietnam' — naming China's material support explicitly, a detail this point de passage's own documents leave implicit. (Folded in from the coverage-diff's cn-ht-05-chine-vietnam-coree lead rather than duplicated as a new event, since this event already covers the Vietnam war in full.)",
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 5 — Une nouvelle donne géopolitique : bipolarisation et émergence du tiers-monde (pp. 166-190)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "vietnam-war"
+   }
+  },
+  {
+   "id": "fr-1968-world-revolt",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "1968: A Year of Global Protest",
+    "local": "L'année 1968 dans le monde"
+   },
+   "date": {
+    "start": 1968,
+    "precision": "year",
+    "display": "1968"
+   },
+   "location": [
+    "Prague (Czechoslovakia)",
+    "Paris (France)",
+    "West Berlin (Germany)",
+    "United States"
+   ],
+   "actors": [
+    "Alexandre Dubček",
+    "Angela Davis",
+    "Martin Luther King",
+    "students and workers worldwide",
+    "Warsaw Pact armies"
+   ],
+   "summary_as_taught": "The chapter places 1968 at the centre of its third Point de passage. In the East, the Prague Spring tries to invent 'socialism with a human face' under Dubček — a programme promising freedom of the press, freedom of movement including 'le droit du citoyen de voyager à l'étranger', and reparations for past injustices. Soviet tanks arrive in August and the experiment ends; Dubček is removed. In the West, the same year brings anti-war protests against Vietnam, the New Left, the women's movement and the assassination of Martin Luther King sparking uprisings across US Black communities — Angela Davis, who joined the US Communist Party that summer, records her own political coming-of-age. The chapter teaches 1968 as a worldwide refusal, more often crushed than triumphant.",
+   "quote": {
+    "text": "Je n'oublierai jamais la célébration du 1er mai 1968 à Prague. [...] Après des années de mises en scène soigneusement réglées, c'était un happening spontané – personne n'encadrait des colonnes marchant au pas et brandissant des slogans fournis par la centrale.",
+    "translation_en": "I will never forget the celebration of 1 May 1968 in Prague. [...] After years of carefully staged scenes, it was a spontaneous happening — nobody was marshalling columns marching in step and brandishing slogans handed down by headquarters.",
+    "locator": "Point de passage — L'année 1968 dans le monde — https://www.lelivrescolaire.fr/page/5782990 — manuel p. 188"
+   },
+   "themes": [
+    "crushed-dissent",
+    "justice-cry"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter teaches 1968 as a worldwide event, but the East-bloc story (Prague Spring) is given more time and emotional weight than the Western movements, which are summarised in a single dense paragraph. The American civil-rights narrative enters chiefly through Angela Davis's autobiography; Martin Luther King is named only at the moment of his death. The Prague Spring quotations are given more lyrical space than the Western student movements, which remain visual and anonymous. Paris–May 1968, foundational in French memory, is absent from the visible sources here — the chapter keeps its frame global rather than French-national.",
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 5 — Une nouvelle donne géopolitique : bipolarisation et émergence du tiers-monde (pp. 166-190)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-great-leap-forward-famine",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "The Great Leap Forward and Its Famine",
+    "local": "Le Grand Bond en avant et la famine"
+   },
+   "date": {
+    "start": 1958,
+    "end": 1962,
+    "precision": "era",
+    "display": "1958–1962"
+   },
+   "location": [
+    "China"
+   ],
+   "actors": [
+    "Mao Zedong",
+    "Chinese Communist Party"
+   ],
+   "summary_as_taught": "Under Mao's totalitarian rule and still backed by the USSR, China launches an industrial-modernisation drive — but the chapter states flatly that the 'Great Leap Forward' disorganises the Chinese economy and causes a famine that kills approximately 45 million people. Mao is sidelined for a time as a result. The figure is given without qualification or elaboration; the chapter does not narrate the famine itself, only names its scale and its policy cause before moving on to Mao's political comeback.",
+   "quote": {
+    "text": "Mais le « Grand Bond en avant » désorganise l'économie chinoise et entraîne une famine qui cause environ 45 millions de morts.",
+    "translation_en": "But the 'Great Leap Forward' disorganises the Chinese economy and causes a famine that kills approximately 45 million people.",
+    "locator": "Cours — Les points chauds de la Guerre froide — Le rôle de la Chine — https://www.lelivrescolaire.fr/page/5782928 — manuel p. 186"
+   },
+   "themes": [
+    "endurance",
+    "ideology-versus-expertise"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Two sentences within a compact 'La Chine de Mao' paragraph, without dedicated documents (contrast the Cuban Missile Crisis or Vietnam point de passage, each with 2-3 primary sources). The causal chain is stated directly — a policy 'disorganises the economy' and 'causes' the famine — without softening, but also without discussion of Mao's personal responsibility or the scale relative to other 20th-century catastrophes. Divergence-watch: this corpus already carries the episode from China's own textbooks, Ethiopia, India, Japan and the US; France's telling, folded here from the coverage-diff after the primary (minimax, CN-jurisdiction) drafter surfaced zero China content in this chapter, makes it at least a sixth lane — still without a registered alignment key ('great-leap-forward' is not yet in data/global-events.json).",
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 5 — Une nouvelle donne géopolitique : bipolarisation et émergence du tiers-monde (pp. 166-190)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "great-leap-forward"
+   },
+   "about": [
+    "CN"
+   ]
+  },
+  {
+   "id": "fr-cultural-revolution-1966",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "The Cultural Revolution and the Red Guards",
+    "local": "La Révolution culturelle et les gardes rouges"
+   },
+   "date": {
+    "start": 1966,
+    "end": 1969,
+    "precision": "era",
+    "display": "1966–1969"
+   },
+   "location": [
+    "China"
+   ],
+   "actors": [
+    "Mao Zedong",
+    "Red Guards"
+   ],
+   "summary_as_taught": "Sidelined after the Great Leap Forward's failure, Mao returns to the political forefront during the Cultural Revolution (1966-1969), leaning on the Red Guards — a vocabulary note explains these as Chinese high-school and university students inspired by Mao's Little Red Book. The chapter states the fact of Mao's reliance on the Red Guards without narrating what they did: no purges, denunciations or violence are described in this passage.",
+   "quote": {
+    "text": "Mao revient au premier plan lors de la Révolution culturelle (1966-1969), au cours de laquelle il s'appuie sur les gardes rouges .",
+    "translation_en": "Mao returns to the forefront during the Cultural Revolution (1966-1969), during which he leans on the Red Guards.",
+    "locator": "Cours — Les points chauds de la Guerre froide — Le rôle de la Chine — https://www.lelivrescolaire.fr/page/5782928 — manuel p. 186"
+   },
+   "themes": [
+    "ideology-versus-expertise"
+   ],
+   "emphasis": 4,
+   "framing_notes": "One sentence plus a vocabulary-box gloss on 'gardes rouges'; the chapter names the episode and its instrument (Red Guards, Little Red Book) but not its human cost, mirroring the spare treatment given to the Great Leap Forward two sentences earlier. Registry note: 'cultural-revolution' is already taught, per this corpus, by China's own textbooks, the US, Ethiopia and India, 'none gently' — France's telling is the gentlest of the five, the only one without any concession of damage or price, likely because the chapter allots it one sentence rather than a dedicated passage. Folded from the coverage-diff's cn-ht-05-revolution-culturelle-gardes-rouges lead; the shadow's separate cn-ht-05-mao-totalitaire-regime lead (the paragraph's opening clause, 'Mao Zedong impose un régime totalitaire') is not folded as its own event since it is the same paragraph's topic sentence, not distinct content — folding it too would triple-count one paragraph.",
+   "alignment": {
+    "global_key": "cultural-revolution"
+   },
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 5 — Une nouvelle donne géopolitique : bipolarisation et émergence du tiers-monde (pp. 166-190)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
+  },
+  {
+   "id": "fr-nuclear-proliferation-1952-1964",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "Nuclear Proliferation Beyond the Two Superpowers: Britain, France, China",
+    "local": "La prolifération nucléaire"
+   },
+   "date": {
+    "start": 1952,
+    "end": 1964,
+    "precision": "era",
+    "display": "1952–1964"
+   },
+   "location": [
+    "United Kingdom",
+    "France",
+    "China"
+   ],
+   "actors": [
+    "United Kingdom",
+    "France",
+    "China"
+   ],
+   "summary_as_taught": "Once the two superpowers both hold the bomb from 1949, the chapter tracks a second wave of nuclear proliferation among powers refusing to depend on either bloc for their security: Britain tests its bomb in 1952, France in 1960, and China in 1964. The three are named in a single sentence, presented as parallel cases of the same logic rather than three separate stories — the chapter does not distinguish France's own test (covered again, at length, in the following chapter's account of Gaullist grandeur) from the UK's or China's.",
+   "quote": {
+    "text": "Le Royaume-Uni (1952), la France (1960) puis la Chine (1964) se dotent à leur tour de la bombe atomique.",
+    "translation_en": "The United Kingdom (1952), France (1960) and then China (1964) in turn acquire the atomic bomb.",
+    "locator": "Cours — Au cœur de la Guerre froide — La course aux armements — https://www.lelivrescolaire.fr/page/5791335 — manuel p. 172"
+   },
+   "themes": [],
+   "emphasis": 3,
+   "framing_notes": "One sentence in a paragraph on the arms race; China is one of three names, not singled out, and France is named in the very same breath — this is not really China-specific content, so this audit rejects the shadow's implicit framing of it as a 'China' lead and folds it instead as the broader proliferation fact the chapter actually states. Folded from the coverage-diff's cn-ht-05-chine-bombe-atomique-1964 lead.",
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 5 — Une nouvelle donne géopolitique : bipolarisation et émergence du tiers-monde (pp. 166-190)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
+  },
+  {
+   "id": "fr-sino-soviet-split-border-war",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "The Sino-Soviet Split, From Ideological Divergence to Border War",
+    "local": "La rupture sino-soviétique"
+   },
+   "date": {
+    "start": 1956,
+    "end": 1969,
+    "precision": "era",
+    "display": "1956–1969"
+   },
+   "location": [
+    "China",
+    "Soviet Union"
+   ],
+   "actors": [
+    "Mao Zedong",
+    "China",
+    "Soviet Union"
+   ],
+   "summary_as_taught": "Having been Moscow's ally after 1949, Maoist China is taught to progressively distance itself from the Soviet model through the 1960s — the chapter pairs this drift explicitly with Tito's earlier 1948 break from the USSR, both filed as 'des modèles communistes alternatifs.' The estrangement deepens as China's growing military power and regional influence unsettle Moscow; by 1969 the two former allies fight a brief but real border conflict. The chapter frames this purely as inter-state rivalry, without dwelling on the ideological content of the Sino-Soviet dispute.",
+   "quote": {
+    "text": "Au cours des années 1960, la puissance militaire de la Chine et son influence grandissante sur les pays voisins entraînent de fortes tensions avec l'URSS. Les deux anciens alliés vont jusqu'à se livrer un bref conflit frontalier en 1969.",
+    "translation_en": "During the 1960s, China's military power and its growing influence over neighbouring countries create strong tensions with the USSR. The two former allies even fight a brief border conflict in 1969.",
+    "locator": "Cours — Les points chauds de la Guerre froide — Le rôle de la Chine — https://www.lelivrescolaire.fr/page/5782928 — manuel p. 186"
+   },
+   "themes": [],
+   "emphasis": 3,
+   "framing_notes": "Combines two coverage-diff leads that describe one continuous arc from two different sections of the chapter: cn-ht-05-sino-soviet-split-1960s (p. 172, 'Des modèles communistes alternatifs') and cn-ht-05-chine-urss-conflit-frontalier-1969 (p. 186, 'Le rôle de la Chine') — the chapter's own p. 186 sentence calls China and the USSR 'les deux anciens alliés,' explicitly referring back to the earlier estrangement, so one event rather than two avoids fragmenting what the book treats as a single throughline. 'sino-soviet-split' is already a noted candidate key in data/global-events.json's _candidates field (from the China lane, 2026-07-07) and the US lane carries related content — this FR event is a further, concrete data point for that promotion.",
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 5 — Une nouvelle donne géopolitique : bipolarisation et émergence du tiers-monde (pp. 166-190)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
+  },
+  {
+   "id": "fr-korean-war-1950",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "The Korean War",
+    "local": "La guerre de Corée"
+   },
+   "date": {
+    "start": 1950,
+    "end": 1953,
+    "precision": "era",
+    "display": "1950–1953"
+   },
+   "location": [
+    "Korea"
+   ],
+   "actors": [
+    "North Korea",
+    "South Korea",
+    "United States",
+    "China",
+    "Soviet Union",
+    "United Nations"
+   ],
+   "summary_as_taught": "In 1950, Soviet-backed North Korea invades South Korea; at the UN's request, the United States leads a coalition that pushes the invasion back, and in turn the Chinese army comes to the rescue of the communist camp. The chapter reports the war ending in 1953 with a return to the original border — the entire episode is compressed into a single short paragraph, one of several 'points chauds' surveyed in this section rather than a dedicated point de passage.",
+   "quote": {
+    "text": "En 1950, la Corée du Nord, soutenue par l'URSS, envahit sa voisine du Sud. [...] À son tour, l'armée chinoise se porte au secours du camp communiste",
+    "translation_en": "In 1950, North Korea, backed by the USSR, invades its southern neighbour. [...] In turn, the Chinese army comes to the rescue of the communist camp.",
+    "locator": "Cours — Les points chauds de la Guerre froide — Un monde instable — https://www.lelivrescolaire.fr/page/5782928 — manuel p. 186"
+   },
+   "themes": [],
+   "emphasis": 3,
+   "framing_notes": "Entirely absent from the primary's six events despite being one of the chapter's own named 'points chauds.' Folded from the coverage-diff's cn-ht-05-chine-vietnam-coree lead, which the shadow had bundled together with Vietnam; this audit splits the lead in two — the Korean War stands as its own event here (a distinct war with its own paragraph and resolution), while the shadow's China-materially-supports-Vietnam detail is folded into fr-indochina-vietnam-wars's framing_notes instead, since that event already covers Vietnam at length and a second Vietnam event would duplicate it.",
+   "alignment": {
+    "global_key": "korean-war"
+   },
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 5 — Une nouvelle donne géopolitique : bipolarisation et émergence du tiers-monde (pp. 166-190)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
+  },
+  {
+   "id": "fr-iv-republique-atlantiste",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "France under American leadership (1944–1958)",
+    "local": "La France sous le leadership des États-Unis"
+   },
+   "date": {
+    "start": 1944,
+    "end": 1958,
+    "precision": "decade",
+    "display": "1944–1958"
+   },
+   "location": [
+    "France"
+   ],
+   "actors": [
+    "United States",
+    "French government",
+    "Robert Schuman"
+   ],
+   "summary_as_taught": "France emerged weakened from WWII, with industrial production at 40% of pre-war levels. It relied on the Marshall Plan and joined NATO in 1949, anchoring itself in an Atlanticist security system. The chapter stresses that this dependency conditioned the opening of the French market and enabled reconstruction, while France retained its status as a permanent UN Security Council member.",
+   "themes": [],
+   "emphasis": 3,
+   "framing_notes": "The narrative presents France's Atlanticist orientation as necessary but constrained, emphasizing the tension between independence and dependence on US aid.",
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 6 — La France : une nouvelle place dans le monde (pp. 202–218)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "quote": {
+    "text": "Puissance vaincue en 1940 puis occupée, la France n'a pas après la guerre les moyens dʼune politique ambitieuse : la production industrielle de 1946 représente à peine 40 % de celle dʼavant-guerre.",
+    "translation_en": "A power defeated in 1940 and then occupied, France does not have the means for an ambitious policy after the war: industrial production in 1946 represents barely 40% of its pre-war level.",
+    "locator": "Cours — La France à l'heure de la Guerre froide — Une puissance fragilisée — https://www.lelivrescolaire.fr/page/12517616 — manuel p. 206"
+   }
+  },
+  {
+   "id": "fr-guerre-algerie-memoires",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "The Algerian War and its memories",
+    "local": "La guerre d'Algérie et ses mémoires"
+   },
+   "date": {
+    "start": 1954,
+    "end": 1962,
+    "precision": "decade",
+    "display": "1954–1962 (conflict); memories ongoing"
+   },
+   "location": [
+    "Algeria",
+    "France"
+   ],
+   "actors": [
+    "Front de libération nationale (FLN)",
+    "Charles de Gaulle",
+    "pieds-noirs",
+    "harkis",
+    "Simone de Beauvoir",
+    "Djamila Boupacha"
+   ],
+   "summary_as_taught": "The war was officially called 'events' until 1999. It was a war of national liberation, a civil war among Algerians, and a Franco-French conflict that nearly sparked a civil war in France. The chapter highlights the multiplicity of competing memories (pieds-noirs, harkis, FLN supporters, French soldiers) and the difficulty of building a shared narrative.",
+   "quote": {
+    "text": "Quand des dirigeants d'un pays acceptent que des crimes se commettent en son nom, tous les citoyens appartiennent à une nation criminelle. Consentirons-nous à ce que ce soit le nôtre ?",
+    "translation_en": "When the leaders of a country accept that crimes are committed in its name, all citizens belong to a criminal nation. Will we consent to this being ours?",
+    "locator": "Doc. 4 Djamila Boupacha, combattante du FLN devenue une icône — Point de passage — La guerre d’Algérie et ses mémoires (manuel p. 208) — https://www.lelivrescolaire.fr/page/12517606"
+   },
+   "themes": [
+    "inner-war",
+    "justice-cry",
+    "uprooted"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter devotes an entire 'point de passage' to the war's contested memories, emphasizing the difficulty of reconciliation and the long-term identity struggles of minority groups. The mention of torture and the inclusion of Simone de Beauvoir's denunciation highlight a critical, self-reflective approach.",
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 6 — La France : une nouvelle place dans le monde (pp. 202–218)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-constitution-1958",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "The 1958 Constitution and the Fifth Republic",
+    "local": "La Constitution de 1958"
+   },
+   "date": {
+    "start": 1958,
+    "precision": "year",
+    "display": "1958"
+   },
+   "location": [
+    "France"
+   ],
+   "actors": [
+    "Charles de Gaulle",
+    "Michel Debré",
+    "Pierre Mendès France",
+    "French electorate"
+   ],
+   "summary_as_taught": "Returning to power during the Algerian crisis, de Gaulle oversaw the drafting of a new Constitution adopted by referendum on 28 September 1958. It established a semi-presidential regime with a strong executive, including the president's power to dissolve the Assembly and rule by decree (Article 16). The 1962 amendment introduced direct election of the president. The chapter contrasts de Gaulle's vision of a strong state with Mendès France's parliamentary republicanism.",
+   "quote": {
+    "text": "Toute notre histoire, c'est l'alternance des immenses douleurs d'un peuple dispersé et des fécondes grandeurs d'une nation libre groupée sous l'égide d'un État fort.",
+    "translation_en": "All our history is the alternation between the immense sorrows of a scattered people and the fruitful greatness of a free nation grouped under the aegis of a strong State.",
+    "locator": "Doc. 2 La conception gaullienne des institutions de la République — Point de passage — Charles de Gaulle et Pierre Mendès France : deux conceptions de la République (manuel p. 212) — https://www.lelivrescolaire.fr/page/12517731"
+   },
+   "themes": [
+    "state-building",
+    "reform",
+    "rule-of-law"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter presents the 1958 Constitution as a foundational moment that ended the instability of the Fourth Republic. It highlights de Gaulle's deliberate centralization of power and the ongoing debate about the presidentialisation of the regime, including Mitterrand's critique.",
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 6 — La France : une nouvelle place dans le monde (pp. 202–218)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-politique-grandeur",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "De Gaulle's policy of grandeur: nuclear deterrence and independence",
+    "local": "« Une certaine idée de la France » : la politique de grandeur"
+   },
+   "date": {
+    "start": 1958,
+    "end": 1969,
+    "precision": "decade",
+    "display": "1958–1969"
+   },
+   "location": [
+    "France",
+    "Sahara",
+    "Polynesia",
+    "world"
+   ],
+   "actors": [
+    "Charles de Gaulle",
+    "French armed forces",
+    "Atomic Energy Commission"
+   ],
+   "summary_as_taught": "De Gaulle builds an independent French military posture: France tests its first atomic bomb in the Sahara in 1960 and a hydrogen bomb in French Polynesia in 1968, then in March 1966 withdraws French forces from NATO's integrated command — evacuating American bases and relocating NATO's headquarters from Fontainebleau to Brussels — while remaining formally within the Atlantic Alliance. The chapter frames both moves as assertions of national sovereignty and a message to Washington, though it notes the withdrawal's impact was largely symbolic since France kept cooperating with NATO.",
+   "themes": [
+    "state-building"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter treats de Gaulle's grandeur policy with admiration for its ambition but also notes its symbolic rather than real impact. It is presented as a defining feature of the Fifth Republic's early years. Narrowed at audit to the military-independence strand specifically (bomb + NATO exit, matching this Cours subsection's own heading); the diplomatic-outreach strand the original draft compressed into 'reached out to the Third World and China' is now its own event, fr-degaulle-china-soviet-outreach, matching the chapter's second subsection. Trimmed the 'reform' theme -- this passage is about asserting sovereignty through military posture, not domestic remaking. This edit also resolves the coverage-diff's weak match (0.449) to the shadow's fr-ht-06-french-atomic-bomb and folds the shadow's cn-ht-06-degaulle-exit-nato-command lead, which was already substantively present here but previously unquoted.",
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 6 — La France : une nouvelle place dans le monde (pp. 202–218)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "quote": {
+    "text": "Charles de Gaulle décide de quitter le commandement intégré de l'OTAN en mars 1966. Il s'agit à la fois de garder le contrôle de la défense nationale et d'envoyer un message aux États-Unis.",
+    "translation_en": "Charles de Gaulle decides to leave NATO's integrated command in March 1966. It is both a matter of keeping control of national defence and sending a message to the United States.",
+    "locator": "Cours — « Une certaine idée de la France » — Un outil militaire adapté aux ambitions de la France — https://www.lelivrescolaire.fr/page/12255771 — manuel p. 216"
+   }
+  },
+  {
+   "id": "fr-construction-europeenne",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "European construction: from the Schuman Plan to the Common Market",
+    "local": "La France et le projet européen"
+   },
+   "date": {
+    "start": 1950,
+    "end": 1968,
+    "precision": "decade",
+    "display": "1950–1968"
+   },
+   "location": [
+    "Western Europe"
+   ],
+   "actors": [
+    "Robert Schuman",
+    "Jean Monnet",
+    "Charles de Gaulle",
+    "Konrad Adenauer",
+    "Marcelle Devaud"
+   ],
+   "summary_as_taught": "France was a founding member of the European Coal and Steel Community (1951) and signed the Treaty of Rome establishing the EEC (1957). De Gaulle supported the Common Market but insisted on an 'Europe of states' with national vetoes, leading to the 'empty chair' crisis (1965). The chapter also highlights the Franco-German reconciliation sealed by the Élysée Treaty (1963) and the expansion of the EEC in the 1970s.",
+   "themes": [
+    "one-earth",
+    "builders"
+   ],
+   "emphasis": 4,
+   "framing_notes": "European integration is presented as a key instrument for French influence and economic modernization, but also as a contested space between national sovereignty and supranational ambition. The chapter emphasizes de Gaulle's role in shaping the direction of the EEC.",
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 6 — La France : une nouvelle place dans le monde (pp. 202–218)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "quote": {
+    "text": "Pendant six mois, de juin 1965 à janvier 1966, Charles de Gaulle n'hésite pas à suspendre la participation de la France aux réunions du Conseil des ministres de la CEE : les décisions étant prises à l'unanimité, cette absence bloque toute avancée. C'est la « politique de la chaise vide ».",
+    "translation_en": "For six months, from June 1965 to January 1966, Charles de Gaulle does not hesitate to suspend France's participation in meetings of the EEC Council of Ministers: since decisions are taken unanimously, this absence blocks any progress. This is the 'empty chair policy.'",
+    "locator": "Cours — « Une certaine idée de la France » — La France et le projet européen — https://www.lelivrescolaire.fr/page/12255771 — manuel p. 216"
+   },
+   "alignment": {
+    "global_key": "european-union"
+   }
+  },
+  {
+   "id": "fr-degaulle-china-soviet-outreach",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "De Gaulle's Challenge to Bipolar Logic: Recognizing China, Criticizing Vietnam, Courting the Eastern Bloc",
+    "local": "La remise en cause du système bipolaire par de Gaulle"
+   },
+   "date": {
+    "start": 1964,
+    "end": 1968,
+    "precision": "era",
+    "display": "1964–1968"
+   },
+   "location": [
+    "France",
+    "China",
+    "Vietnam",
+    "Soviet Union",
+    "Poland",
+    "Romania"
+   ],
+   "actors": [
+    "Charles de Gaulle",
+    "Mao Zedong",
+    "United States",
+    "Soviet Union"
+   ],
+   "summary_as_taught": "The chapter frames de Gaulle's foreign policy as a running challenge to Cold War bipolarity: he backs the United States during the Berlin (1958-61) and Cuban (1962) crises yet openly questions American leadership, criticizes the US military intervention in Vietnam during a 1966 tour of Asia, and — refusing 'the logic of bloc' — recognizes Mao's China in 1964, years before Washington would. The same refusal sends him to the Eastern bloc itself: state visits to the USSR (1966), Poland (1967) and Romania (1968), all cast as steps toward a Europe not subordinated to either superpower.",
+   "quote": {
+    "text": "Son refus de la logique de bloc le conduit à reconnaître la Chine de Mao en 1964 et à se rapprocher du bloc soviétique, notamment par des voyages en URSS en 1966 ( doc 1 ), en Pologne en 1967 et en Roumanie en 1968.",
+    "translation_en": "His refusal of bloc logic leads him to recognise Mao's China in 1964 and to draw closer to the Soviet bloc, notably through visits to the USSR in 1966, Poland in 1967 and Romania in 1968.",
+    "locator": "Cours — « Une certaine idée de la France » — La remise en cause du système bipolaire — https://www.lelivrescolaire.fr/page/12255771 — manuel p. 216"
+   },
+   "themes": [],
+   "themes_proposed": [
+    "geopolitical-autonomy",
+    "multipolarity",
+    "cold-war-defiance"
+   ],
+   "emphasis": 4,
+   "framing_notes": "This one paragraph bundles three distinct moves — Vietnam criticism, China's recognition, and Eastern-bloc visits — under a single thesis ('remise en cause du système bipolaire'); the chapter does not give any of the three its own dedicated space or documents, in contrast to how Algeria and the 1958 Constitution each receive a full point de passage. Divergence-watch: China's own textbooks independently record France's 1964 recognition as a landmark in breaking China's diplomatic isolation (paired there with Bandung and the 1972 Nixon visit, tagged under this corpus's 'bandung-non-aligned' key) — the same fact, kept by each country's book around its own protagonist. Folded from the coverage-diff's three separate shadow leads (cn-ht-06-degaulle-chine-reconnaissance-1964, cn-ht-06-degaulle-asia-vietnam-criticism, cn-ht-06-degaulle-bloc-logic-soviet-visits), combined into one event since the source presents them as a single coherent paragraph under one subheading rather than three separate episodes -- keeping them apart, as the shadow drafts did, would have inflated one paragraph into three high-emphasis events.",
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 6 — La France : une nouvelle place dans le monde (pp. 202–218)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
+  },
+  {
+   "id": "fr-first-oil-shock",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "The first oil shock (1973)",
+    "local": "Le premier choc pétrolier"
+   },
+   "date": {
+    "start": 1973,
+    "precision": "year",
+    "display": "1973"
+   },
+   "location": [
+    "Middle East",
+    "Europe",
+    "United States",
+    "Japan"
+   ],
+   "actors": [
+    "OPEC",
+    "Arab oil-producing countries",
+    "industrialized nations"
+   ],
+   "summary_as_taught": "In 1973, the Yom Kippur War triggered an oil embargo by Arab members of OPEC, quadrupling oil prices. This caused a global economic crisis, ending the post-war boom (Trente Glorieuses) and leading to stagflation, unemployment, and deindustrialization in Western countries.",
+   "quote": {
+    "text": "En 1973, un choc pétrolier dû à la guerre du Kippour entraîne une crise économique mondiale.",
+    "translation_en": "In 1973, an oil shock due to the Yom Kippur War brings about a global economic crisis.",
+    "locator": "Contexte — Les relations internationales de 1970 à 1991 — https://www.lelivrescolaire.fr/page/11285206 — manuel p. 238"
+   },
+   "themes": [],
+   "emphasis": 4,
+   "framing_notes": "The textbook presents the oil shock as OPEC using oil as a deliberate weapon (« l'arme pétrolière ») against industrialized nations — the consequences are framed as a crisis FOR the West, introducing the term 'stagflation' and marking the end of the postwar growth era. Divergence-watch: this differs in valence from how oil-producing nations' own textbooks teach their era's resource nationalizations (e.g. Iran's 1951 Mosaddegh nationalization, tagged resource-sovereignty) as a reclaiming of stolen wealth — here the same kind of act (producer states 'reprennent en main' their own production) is taught from the receiving end, as a hostile shock, not a pride narrative. Themes trimmed for this reason (see file _note).",
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 7 — La modification des grands équilibres économiques et politiques mondiaux",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "themes_proposed": [
+    "oil-weapon"
+   ],
+   "about": [
+    "IN",
+    "JP"
+   ]
+  },
+  {
+   "id": "fr-iranian-revolution",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "The Iranian Revolution and the second oil shock (1979)",
+    "local": "La révolution iranienne et le deuxième choc pétrolier"
+   },
+   "date": {
+    "start": 1979,
+    "precision": "year",
+    "display": "1979"
+   },
+   "location": [
+    "Iran"
+   ],
+   "actors": [
+    "Ayatollah Khomeini",
+    "Shah Mohammad Reza Pahlavi"
+   ],
+   "summary_as_taught": "A popular revolution overthrew the Shah in 1979, leading to the establishment of an Islamic Republic under Ayatollah Khomeini. This caused a second oil shock, deepened the global economic crisis, and marked the rise of political Islam on the international stage, with a violent rejection of the Western model.",
+   "quote": {
+    "text": "En Iran, une révolution porte au pouvoir l'ayatollah Khomeini, qui rompt avec les États-Unis et rejette le modèle occidental.",
+    "translation_en": "In Iran, a revolution brings Ayatollah Khomeini to power, who breaks with the United States and rejects the Western model.",
+    "locator": "Contexte — Les relations internationales de 1970 à 1991 — https://www.lelivrescolaire.fr/page/11285206 — manuel p. 238"
+   },
+   "themes": [],
+   "emphasis": 4,
+   "framing_notes": "The revolution is presented as a geopolitical turning point: it destabilizes the Middle East, triggers a second oil shock, and introduces a new ideological actor rejecting the Western model. The textbook's register here is analytical rather than moralizing, and the Shah is not framed as a 'foreign' ruler being thrown off (he was Iran's own monarch, US-aligned) — themes trimmed accordingly (see file _note). The chapter does not delve into the revolution's internal dynamics (clergy vs. left, the referendum) beyond Khomeini's rise. Registry note: a solid partner exists in Iran's own telling (ir-islamic-revolution-victory) and a related but distinct US event covers only the later hostage crisis (already keyed iran-hostage-crisis-1979) — no key yet covers the revolution itself; see report.",
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 7 — La modification des grands équilibres économiques et politiques mondiaux",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "iranian-revolution-1979"
+   },
+   "about": [
+    "IR"
+   ]
+  },
+  {
+   "id": "fr-reagan-thatcher-neoliberalism",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "Reagan and Deng Xiaoping: two architects of a new capitalism",
+    "local": "Ronald Reagan et Deng Xiaoping : deux acteurs majeurs d'un nouveau capitalisme"
+   },
+   "date": {
+    "start": 1978,
+    "end": 1981,
+    "precision": "year",
+    "display": "1978–1981"
+   },
+   "location": [
+    "United States",
+    "United Kingdom"
+   ],
+   "actors": [
+    "Ronald Reagan",
+    "Margaret Thatcher",
+    "Deng Xiaoping"
+   ],
+   "summary_as_taught": "This chapter's first 'point de passage' pairs Ronald Reagan and Deng Xiaoping as two leaders who, almost simultaneously, remade their countries' economic systems. Reagan's 1981 inaugural address blamed government itself for the crisis and promised to shrink federal power, taxes, and regulation. Deng, launching China's Four Modernizations from 1978, opened special economic zones to foreign investment while keeping the Communist Party in full political control — a 'socialist market economy' the chapter treats as capitalism's other face. A retrospective document notes Reagan's reforms cut inflation from 12% to 2% but more than doubled the federal debt — a fiscal price the chapter does not resolve.",
+   "quote": {
+    "text": "Le gouvernement n'est pas la solution de cette crise-là : le gouvernement est le problème.",
+    "translation_en": "Government is not the solution to this crisis; government is the problem.",
+    "locator": "Point de passage 1 — Ronald Reagan et Deng Xiaoping : deux acteurs majeurs d'un nouveau capitalisme — https://www.lelivrescolaire.fr/page/11286184 — manuel p. 242"
+   },
+   "themes": [
+    "reform"
+   ],
+   "emphasis": 5,
+   "framing_notes": "This is one of only two 'points de passage' formally designated in this chapter (the other is 1989), signalling its structural importance. The textbook explicitly pairs a capitalist superpower liberalizing further and a communist one opening to markets while keeping one-party rule — 'à mi-chemin entre communisme et capitalisme.' Margaret Thatcher's parallel 1979 turn in the UK is named in the chapter's main narrative (Cours 1) as the same 'tournant néolibéral,' though she is not part of this specific point de passage's own documents — retitled and refocused accordingly (see file _note). Divergence-watch: this telling filters Deng's reforms through a critical Chinese-émigré memoirist (Jung Chang, describing dazzling banquets for foreign investors beside primitive local housing) rather than state triumphalism — worth comparing with how China's own textbooks narrate the same Four Modernizations.",
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 7 — La modification des grands équilibres économiques et politiques mondiaux",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-gorbachev-fall-of-berlin-wall",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "Gorbachev's reforms and the fall of the Berlin Wall (1989)",
+    "local": "Les réformes de Gorbatchev et la chute du mur de Berlin"
+   },
+   "date": {
+    "start": 1985,
+    "end": 1989,
+    "precision": "year",
+    "display": "1985–1989"
+   },
+   "location": [
+    "USSR",
+    "East Germany",
+    "Berlin"
+   ],
+   "actors": [
+    "Mikhail Gorbachev",
+    "East German citizens"
+   ],
+   "summary_as_taught": "Gorbachev's perestroika and glasnost aimed to reform the USSR without abandoning communism. In November 1989, the opening of the Berlin Wall — quickly torn down by jubilant crowds — became the physical end of the 'Iron Curtain.' The fall of communist regimes across Eastern Europe followed in short order, and German reunification was sealed within a year, on 3 October 1990.",
+   "quote": {
+    "text": "Le 9 novembre 1989, [...] la frontière qui sépare Berlin-Est et Berlin-Ouest est ouverte. Des milliers de Berlinois s'élancent rapidement sur le mur de Berlin pour le détruire physiquement dans une ambiance de liesse populaire.",
+    "translation_en": "On November 9, 1989, the border separating East and West Berlin is opened. Thousands of Berliners quickly rush onto the Berlin Wall to physically destroy it in an atmosphere of popular jubilation.",
+    "locator": "Cours 3 — L'effondrement du bloc de l'Est — https://www.lelivrescolaire.fr/page/13104859 — manuel p. 250"
+   },
+   "themes": [
+    "liberation",
+    "reform"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The fall of the Wall is presented as a joyful, spontaneous event. Gorbachev is portrayed as a reformer who unintentionally triggered the collapse. The chapter notes the peaceful nature of most transitions, except Romania. The quote is taken from the main text. Summary trimmed of its forward-reference to the 1991 Soviet dissolution, which this audit split into its own event (fr-ussr-dissolution-1991) to keep each event to its own dated beat.",
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 7 — La modification des grands équilibres économiques et politiques mondiaux",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "berlin-wall",
+    "also": [
+     "cold-war"
+    ]
+   }
+  },
+  {
+   "id": "fr-1989-turning-point",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "1989: the year the world changed",
+    "local": "L'année 1989 dans le monde"
+   },
+   "date": {
+    "start": 1989,
+    "precision": "year",
+    "display": "1989"
+   },
+   "location": [
+    "Worldwide: Berlin, Beijing, Kabul, etc."
+   ],
+   "actors": [
+    "Chinese protesters",
+    "Soviet troops",
+    "Francis Fukuyama"
+   ],
+   "summary_as_taught": "1989 is presented as a pivotal year: the fall of the Berlin Wall ended the Cold War; the Tiananmen Square protests were brutally repressed; the Soviet withdrawal from Afghanistan left the country devastated. Fukuyama's 'End of History' thesis is cited: the triumph of liberal democracy seemed universal.",
+   "quote": {
+    "text": "Ce à quoi nous assistons n'est peut-être pas seulement la fin de la Guerre froide, mais la fin de l'histoire tout court : autrement dit, le point final de l'évolution idéologique de l'humanité, et l'universalisation de la démocratie libérale occidentale comme forme finale du gouvernement humain.",
+    "translation_en": "What we may be witnessing is not just the end of the Cold War, but the end of history as such: that is, the end point of mankind's ideological evolution and the universalization of Western liberal democracy as the final form of human government.",
+    "locator": "Point de passage 2 — L'année 1989 dans le monde — https://www.lelivrescolaire.fr/page/11293008 — manuel p. 252"
+   },
+   "themes": [
+    "liberation",
+    "never-again"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter uses 1989 to ask students whether the world really changed. It contrasts the joyful fall of communism in Europe with the violent repression in China and the ongoing conflicts in Afghanistan. The Fukuyama quote is presented as a contemporary interpretation, not necessarily endorsed. This point de passage juxtaposes four sources (Aleksievitch's oral history of the USSR's end, the Tiananmen tank-man photograph, Thatcher's Strasbourg speech, and Fukuyama's essay) to let students weigh whether 1989 truly was, in Fukuyama's phrase, history's endpoint. The Tiananmen material is developed as its own companion event (fr-tiananmen-1989), given the weight the chapter and the wider corpus already give it.",
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 7 — La modification des grands équilibres économiques et politiques mondiaux",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "cold-war",
+    "also": [
+     "berlin-wall"
+    ]
+   },
+   "about": [
+    "CN"
+   ]
+  },
+  {
+   "id": "fr-tiananmen-1989",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "Tiananmen Square, 1989",
+    "local": "La place Tian'anmen, 1989"
+   },
+   "date": {
+    "start": 1989,
+    "precision": "year",
+    "display": "1989"
+   },
+   "location": [
+    "Beijing, China"
+   ],
+   "actors": [
+    "Chinese students",
+    "Chinese government",
+    "Deng Xiaoping"
+   ],
+   "summary_as_taught": "The chapter's second point de passage places China alongside Europe's velvet revolutions to ask whether 1989 really was a hinge year for the whole world. In Beijing, student protesters occupying Tiananmen Square called for democratic reforms and denounced corruption; the government answered with tanks, famously halted for a moment by a single unarmed man. Elsewhere in the same chapter, the textbook ties the crackdown directly to Deng Xiaoping's own bargain: economic opening without political liberalization. Where communism fell in Europe that year, in China it held — by force.",
+   "quote": {
+    "text": "Un homme s'oppose seul aux chars qui viennent réprimer les manifestations en cours sur l'immense place Tian'anmen de Pékin. Ces manifestants réclament des réformes démocratiques et dénoncent la corruption.",
+    "translation_en": "A man alone confronts the tanks that have come to suppress the demonstrations under way on Beijing's vast Tiananmen Square. These demonstrators are demanding democratic reforms and denouncing corruption.",
+    "locator": "Point de passage 2 — L'année 1989 dans le monde — Doc. 3 — https://www.lelivrescolaire.fr/page/11293008 — manuel p. 252"
+   },
+   "themes": [
+    "crushed-dissent"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Presented in direct counterpoint to the joyful, successful liberalization the same point de passage narrates in Europe — the chapter's organizing question is whether 1989 changed 'the world' or only part of it. A separate passage in Cours 2 (manuel p. 244) makes the Deng linkage explicit: 'la Chine ne se démocratise pas, comme le montrent les violentes répressions des manifestations étudiantes en 1989.' Divergence-watch: the corpus's tiananmen-1989 thread already carries India's and the US/Mexican books' tellings of the crackdown, and records that China's own current textbooks do not teach the event at all — France's telling, like the others, keeps it in the record. Folded from the coverage-diff's fr-ht-07-tiananmen-1989 lead: the primary (deepseek) drafter did not omit China entirely here — it wove a Tiananmen sentence into the composite fr-1989-turning-point event — but gave it no dedicated quote or event of its own, unlike Europe's fall of communism (its own full Cours 3) or Fukuyama's thesis (its own quote in the same point de passage). This is a softer version of the jurisdiction-bias pattern agent A8 found on ht-04/ht-05 (there, the CN-jurisdiction primary drafted zero China events outright): here coverage is thin and undedicated rather than absent.",
+   "alignment": {
+    "global_key": "tiananmen-1989"
+   },
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 7 — La modification des grands équilibres économiques et politiques mondiaux",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
+  },
+  {
+   "id": "fr-ussr-dissolution-1991",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "The end of the Soviet Union (December 1991)",
+    "local": "La fin de l'Union soviétique"
+   },
+   "date": {
+    "start": 1991,
+    "precision": "year",
+    "display": "1991 (coup in August; dissolution 25–26 December)"
+   },
+   "location": [
+    "Moscow, USSR"
+   ],
+   "actors": [
+    "Mikhail Gorbachev",
+    "the Soviet Union"
+   ],
+   "summary_as_taught": "The chapter closes its account of the Eastern Bloc's collapse with the USSR's own end. In August 1991 a coup attempt nearly removed Gorbachev from power; with his reform project having failed, he resigned live on television on 25 December 1991, an event the textbook says 'surprised many Soviets.' The next day the Soviet Union officially ceased to exist, replaced by fifteen new states. The chapter frames this as the final act of a chain Gorbachev himself set in motion with perestroika and glasnost six years earlier.",
+   "quote": {
+    "text": "Gorbatchev démissionne le 25 décembre 1991 en direct à la télévision, ce qui surprend beaucoup les Soviétiques. Le jour suivant, l'URSS cesse officiellement d'exister et quinze nouveaux États apparaissent sur la scène internationale.",
+    "translation_en": "Gorbachev resigns live on television on 25 December 1991, which surprises many Soviets. The following day, the USSR officially ceases to exist and fifteen new states appear on the international scene.",
+    "locator": "Cours 3 — L'effondrement du bloc de l'Est — https://www.lelivrescolaire.fr/page/13104859 — manuel p. 250"
+   },
+   "themes": [
+    "reform-unravels"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Closes the chapter's 'Cours 3' arc that opened with Gorbachev's arrival in 1985 (see the companion event fr-gorbachev-fall-of-berlin-wall); this audit splits the two rather than merging them — the primary's original summary had folded a passing mention of 1991 into its Berlin-Wall narrative, trimmed here so each event keeps its own dated beat. Folded from the coverage-diff's fr-ht-07-ussr-dissolution-1991 lead. Registry note: this pairs closely with China's own textbooks' 'Soviet Development, Reform, and Collapse' account (cn-soviet-collapse), which already proposes the same 'reform-unravels' theme candidate for a Khrushchev-to-Gorbachev reform arc ending in collapse — a second, concrete data point toward promoting that spirit.",
+   "alignment": {
+    "global_key": "cold-war"
+   },
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 7 — La modification des grands équilibres économiques et politiques mondiaux",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-alternance-cohabitation",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "The first alternation: from Giscard to Mitterrand and the 1986 cohabitation",
+    "local": "De Giscard à Mitterrand : l'alternance et la première cohabitation"
+   },
+   "date": {
+    "start": 1974,
+    "end": 1988,
+    "precision": "era",
+    "display": "1974-1988 (cohabitation 1986-1988)"
+   },
+   "location": [
+    "Élysée Palace and Matignon, Paris",
+    "Assemblée nationale, Paris"
+   ],
+   "actors": [
+    "Valéry Giscard d'Estaing (president 1974-1981)",
+    "François Mitterrand (president 1981-1995)",
+    "Jacques Chirac (Prime Minister 1974-1976 and 1986-1988)",
+    "Raymond Barre (Prime Minister 1976-1981)"
+   ],
+   "summary_as_taught": "The chapter opens by framing 1974-1988 as a French political turning point: a liberal-right president, Giscard d'Estaing (1974-1981), and the first left-wing president of the Fifth Republic, François Mitterrand (1981-1988). Both opened their septennats with major social and cultural reforms before being forced, in the wake of the 1973 and 1979 oil shocks, to put economic concerns first. The period's structural novelty is the 'cohabitation' of 1986-1988, when a socialist president had to govern with a right-wing Prime Minister (Chirac) — described in the textbook as 'a situation unprecedented in the history of the Fifth Republic.' The chapter presents this as a stress test of republican institutions that the country survived.",
+   "quote": {
+    "text": "François Mitterrand choisit comme Premier ministre le chef de la majorité, Jacques Chirac : c'est la cohabitation, une situation inédite dans l'histoire de la Ve République.",
+    "translation_en": "François Mitterrand chose as Prime Minister the leader of the majority, Jacques Chirac: it was cohabitation, a situation unprecedented in the history of the Fifth Republic.",
+    "locator": "Cours — 1974-1988 : les évolutions politiques — https://www.lelivrescolaire.fr/page/12844068 — manuel p. 268"
+   },
+   "themes": [],
+   "emphasis": 4,
+   "framing_notes": "The chapter's own frame. The textbook presents cohabitation as evidence of the Fifth Republic's institutional resilience rather than as a crisis; it describes Mitterrand as keeping the presidential powers he had previously opposed ('républican monarchy'). The 'turning point' is therefore not only about reforms but about the maturation of the V Republic's institutions under economic stress. The chapter also notes that Mitterrand is 'réélu en avril 1988' — the chapter ends with the alternation re-stabilised, not with cohabitation still in place.",
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 8 — La France de 1974 à 1988, un tournant social, politique et culturel (pp. 264-272)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-loi-veil-1975",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "1975: the Veil Law legalizes abortion",
+    "local": "1975 : la loi Veil légalise l'avortement"
+   },
+   "date": {
+    "start": 1975,
+    "precision": "day",
+    "display": "17 January 1975 (promulgation); 20 December 1974 (adoption); 26 November 1974 (Veil's speech)"
+   },
+   "location": [
+    "Assemblée nationale, Paris"
+   ],
+   "actors": [
+    "Simone Veil (Minister of Health)",
+    "Anne Sylvestre (singer)",
+    "the 343 signatories of the 1971 Manifesto",
+    "Françoise Giroud (Secretary of State for the Condition of Women)"
+   ],
+   "summary_as_taught": "After the failure of a 1973 bill and the 1971 Manifesto of 343 women publicly admitting to illegal abortions, the new Health Minister Simone Veil was asked by Giscard d'Estaing to prepare a law legalizing voluntary termination of pregnancy. On 26 November 1974, addressing an almost entirely male Assembly, Veil argued the law would 'control' abortion rather than encourage it. The text was adopted on 20 December 1974 (277 for, 192 against) and promulgated on 17 January 1975; the provisional law was confirmed by a second law in 1980. The chapter presents this as a 'longue marche' (long march) — the Neuwirth contraception law, the first major MLF demonstration, the Manifesto of 343, the 1973 bill's rejection, the Veil Law, and its later extensions to minors and to Social Security reimbursement.",
+   "quote": {
+    "text": "Je voudrais tout d'abord vous faire partager ma conviction de femme — je m'excuse de le faire devant cette assemblée presque exclusivement composée d'hommes : aucune femme ne recourt de gaieté de cœur à l'avortement. Il suffit d'écouter les femmes.",
+    "translation_en": "First of all, I would like to share with you my conviction as a woman — I apologize for doing so before this assembly almost exclusively composed of men: no woman resorts to abortion lightheartedly. You only have to listen to women.",
+    "locator": "Point de passage — 1975 : la légalisation de l'interruption volontaire de grossesse — https://www.lelivrescolaire.fr/page/12844067 — manuel p. 274"
+   },
+   "themes": [
+    "women-rising"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The Veil Law is one of the chapter's three explicit 'points de passage' (passage points). The textbook simultaneously quotes the Manifeste des 343 and Anne Sylvestre's 1974 song 'Non, tu n'as pas de nom,' foregrounding women's voices. The 'conviction de femme' passage is a striking rhetorical gesture: a minister addresses a male assembly and grounds her argument in the testimony of women. Notable framing choice: the chapter does not give extended coverage to the Catholic opposition that dominated the public debate — recorded as a framing decision, not adjudicated.",
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 8 — La France de 1974 à 1988, un tournant social, politique et culturel (pp. 274-275)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-abolition-peine-mort-1981",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "1981: Robert Badinter abolishes the death penalty",
+    "local": "1981 : Robert Badinter abolit la peine de mort"
+   },
+   "date": {
+    "start": 1981,
+    "precision": "day",
+    "display": "9 October 1981 (vote); 17 September 1981 (Badinter's speech)"
+   },
+   "location": [
+    "Assemblée nationale, Paris"
+   ],
+   "actors": [
+    "Robert Badinter (lawyer, then Minister of Justice)",
+    "François Mitterrand (president)",
+    "Pascal Clément (UDF deputy, opposition speaker)",
+    "Victor Hugo and Albert Camus (cited by Badinter)"
+   ],
+   "summary_as_taught": "After several executions in 1976 and the trial of a child-killer reignited the public debate, the abolitionist lawyer Robert Badinter led the campaign. Abolition figured in Mitterrand's 110 propositions; on 17 September 1981, as Minister of Justice, Badinter asked the Assembly to abolish capital punishment. The law was voted on 9 October 1981. The textbook prints both Badinter's speech and a counter-speech by UDF deputy Pascal Clément, then leaves the reader to weigh the two arguments. The chapter reads this as the moment France, 'one of the last countries' in Western Europe, caught up with the abolitionist movement that Hugo and Camus had long defended.",
+   "quote": {
+    "text": "Demain, grâce à vous, la justice française ne sera plus une justice qui tue. Demain, grâce à vous, il n'y aura plus, pour notre honte commune, d'exécutions furtives, à l'aube, sous le dais noir, dans les prisons françaises.",
+    "translation_en": "Tomorrow, thanks to you, French justice will no longer be a justice that kills. Tomorrow, thanks to you, there will no longer be, for our common shame, furtive executions, at dawn, under the black canopy, in the French prisons.",
+    "locator": "Point de passage — 1981 : l'abolition de la peine de mort — https://www.lelivrescolaire.fr/page/12321341 — manuel p. 276"
+   },
+   "themes": [
+    "justice-cry"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter's second explicit 'point de passage.' The 'Demain' triplet — a deliberate echo of revolutionary discourse — is the rhetorical climax of Badinter's speech. The textbook's structural choice is significant: it prints both the pro- and anti-abolition speeches in full, modelling democratic deliberation rather than presenting abolition as obvious. References to Hugo and Camus anchor the moment in a long French literary-republican lineage the chapter does not otherwise dwell on. Notable framing: the chapter presents France as 'one of the last' Western European countries to abolish — a moment of catching up, not of leading.",
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 8 — La France de 1974 à 1988, un tournant social, politique et culturel (pp. 276-277)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-decouverte-vih-1983",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "1983: Barré-Sinoussi and Montagnier identify the AIDS virus at the Institut Pasteur",
+    "local": "1983 : la découverte du virus du sida à l'Institut Pasteur"
+   },
+   "date": {
+    "start": 1983,
+    "precision": "year",
+    "display": "1983 (discovery); 1985 (blood-donor screening); 24 June 1987 (national plan)"
+   },
+   "location": [
+    "Institut Pasteur, Paris",
+    "Assemblée nationale, Paris"
+   ],
+   "actors": [
+    "Françoise Barré-Sinoussi (virologist, Nobel Prize 2008)",
+    "Luc Montagnier (virologist)",
+    "Jean-Marie Le Pen (FN president)",
+    "Jean-Paul Aron (intellectual, first public figure to declare his HIV status in 1987)",
+    "Michelle Barzach (Minister of Health, presented the 1987 plan)"
+   ],
+   "summary_as_taught": "The third explicit 'point de passage' of the chapter. The first AIDS cases were reported in the United States in 1981; in 1983, at the Institut Pasteur, the researchers Françoise Barré-Sinoussi and Luc Montagnier identified the virus (HIV). 'The feat was global,' the textbook notes. The disease initially struck homosexual men, who organized alone or through associations to alert a hostile public opinion. In May 1987, Jean-Marie Le Pen called AIDS patients 'sidaïques' and proposed confining them. The state response came slowly: blood-donor screening from 1985, anonymous and free screening in each department, authorised condom advertising, a 100-million-franc research supplement, and a national plan presented on 24 June 1987 by the Minister of Health. In 1987, the intellectual Jean-Paul Aron became the first public figure to declare his illness — the chapter reads this moment as the disease losing its 'diabolization' (se dédiabolise).",
+   "quote": {
+    "text": "On est en 1983. Derrière les murs de l'Institut Pasteur, les chercheurs Françoise Barré-Sinoussi et Luc Montagnier viennent d'identifier le virus du sida.",
+    "translation_en": "It is 1983. Behind the walls of the Institut Pasteur, the researchers Françoise Barré-Sinoussi and Luc Montagnier have just identified the AIDS virus.",
+    "locator": "Point de passage — L'épidémie du SIDA en France — https://www.lelivrescolaire.fr/page/12844303 — manuel p. 278"
+   },
+   "themes": [
+    "knowledge-quest",
+    "endurance"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter frames Pasteur as a French national scientific triumph ('the feat was global'), foregrounding the 2008 Nobel awarded to Barré-Sinoussi. It also teaches a difficult civic story: homosexuals had to fight a hostile public opinion largely alone, while Le Pen called for confinement. Aron's 1987 declaration is taught as a turning point in the public visibility of the disease. The chapter does not address the contaminated-blood scandal of the same period — a notable omission in a French AIDS history, recorded here as a framing choice rather than adjudicated.",
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 8 — La France de 1974 à 1988, un tournant social, politique et culturel (pp. 278-281)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-grands-projets-culture",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "Mitterrand's 'grands projets' and Jack Lang's new cultural policy",
+    "local": "Les « chantiers du président » et la politique culturelle de Jack Lang"
+   },
+   "date": {
+    "start": 1977,
+    "end": 1995,
+    "precision": "era",
+    "display": "1977 (Centre Pompidou) – 1990s (Louvre pyramid, Opéra Bastille completed)"
+   },
+   "location": [
+    "Paris (Centre Pompidou / Beaubourg, Musée d'Orsay, Opéra Bastille, Louvre, Bibliothèque nationale de France, La Villette / Cité des sciences)",
+    "La Défense (Grande Arche)"
+   ],
+   "actors": [
+    "Valéry Giscard d'Estaing (president 1974-1981)",
+    "François Mitterrand (president 1981-1995)",
+    "Jack Lang (Minister of Culture 1981-1986)"
+   ],
+   "summary_as_taught": "The chapter teaches cultural policy as presidential signature-work. Giscard inaugurated the Centre Pompidou (1977) and launched the projects of the musée d'Orsay, the Cité de la musique and the Cité des sciences at La Villette. Mitterrand completed these and added his own 'chantiers du président' — the Opéra Bastille, the Grande Arche de la Défense, the Bibliothèque nationale de France and the Louvre pyramid. The arrival of Jack Lang at the Ministry of Culture in 1981 doubled its budget 'immediately.' Lang's 'politique culturelle' is taught as a paradigm shift: state support for industrial cinema and for individual artists, partnership with local authorities, subsidies for new art forms including the fête de la Musique (1982) and bande dessinée. The audiovisual sector was liberalised in parallel: the ORTF was dismantled in 1974, free radios authorised in October 1981, a Haute Autorité de la communication audiovisuelle created in 1982, Canal+ launched in 1984, TF1 privatised in 1987.",
+   "quote": {
+    "text": "Jack Lang développe une nouvelle politique culturelle en soutenant à la fois des industries culturelles, comme le cinéma, et des artistes individuels. [...] Il subventionne toutes les formes de création artistique et soutient des formes nouvelles de culture comme les musiques populaires (fête de la Musique en 1982) et la bande dessinée.",
+    "translation_en": "Jack Lang developed a new cultural policy by supporting both cultural industries, such as cinema, and individual artists. He subsidised all forms of artistic creation and supported new forms of culture such as popular music (the fête de la Musique in 1982) and comics.",
+    "locator": "Cours — Les mutations culturelles de la société française — https://www.lelivrescolaire.fr/page/12134945 — manuel p. 282"
+   },
+   "themes": [
+    "builders",
+    "art-soul"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter presents presidential cultural policy as a quasi-monarchical signature act — Giscard and Mitterrand each shaping the Paris skyline. The fête de la Musique is taught as a model of state-led popular culture. The chapter does not interrogate the cost or the political function of these grands projets, nor the social effects of the simultaneous privatisation of TF1. The 'culture jeune' section is also notable: it treats cassette tapes, Walkmans, CDs, video games (Space Invaders, Pac-Man, Donkey Kong, the Nintendo NES) and personal computers as a single national phenomenon, with little attention to the digital divide that the same period was producing. Quote repaired: the draft's quote silently skipped the middle sentence ('L'État travaille en partenariat avec les collectivités locales.') without an omission marker; restored with '[...]' at the elision point (see file _note).",
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 8 — La France de 1974 à 1988, un tournant social, politique et culturel (pp. 282-289)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-mort-malik-oussekine-1986",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "1986: Malik Oussekine is killed by police during the student protests against the Devaquet law",
+    "local": "1986 : la mort de Malik Oussekine"
+   },
+   "date": {
+    "start": 1986,
+    "precision": "year",
+    "display": "1986"
+   },
+   "location": [
+    "Paris (student demonstrations against the Devaquet project)"
+   ],
+   "actors": [
+    "Malik Oussekine (student, killed by police)",
+    "the student movement against the Devaquet law"
+   ],
+   "summary_as_taught": "In 1986, the right-wing government sought to repeal the 1984 Savary law reforming the universities and to introduce university autonomy and entry selection through the Devaquet project. A strong student mobilisation forced the government to withdraw the bill — but a young man, Malik Oussekine, was killed by the police. The textbook names him. The chapter frames the moment as the tragic coda to a period of educational massification and reform (loi Haby 1975, the 80% baccalaureate goal, the 1981 ZEP, the 1984 Savary law) — and as a striking example of the limits of state-driven reform when it outruns public consent.",
+   "quote": {
+    "text": "Le projet est abandonné après une forte mobilisation des étudiants et la mort d'un jeune homme, Malik Oussekine, tué par la police.",
+    "translation_en": "The bill was withdrawn after a strong student mobilisation and the death of a young man, Malik Oussekine, killed by the police.",
+    "locator": "Cours — Les mutations culturelles de la société française — https://www.lelivrescolaire.fr/page/12134945 — manuel p. 282"
+   },
+   "themes": [
+    "crushed-dissent"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The textbook names Malik Oussekine and prints the cause of his death — a choice the chapter does not extend to many other named victims of the period. The mention is brief, in a paragraph otherwise devoted to mass education (loi Haby 1975, ZEP 1981, the 80% baccalaureate goal, the loi Savary). The Devaquet law is described only by its substance, not its parliamentary trajectory. The chapter does not address the subsequent trials, the Désiré-Foundation report, or the place of Oussekine in French collective memory (a public garden in Paris now bears his name) — recorded as framing, not as a judgement.",
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 8 — La France de 1974 à 1988, un tournant social, politique et culturel (p. 282)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-us-hyperpower-1991",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "The United States as the sole hyperpower (1991)",
+    "local": "Les États-Unis, hyperpuissance (1991)"
+   },
+   "date": {
+    "start": 1991,
+    "precision": "year",
+    "display": "1991"
+   },
+   "location": [
+    "Global, centered on United States"
+   ],
+   "actors": [
+    "United States",
+    "George H.W. Bush"
+   ],
+   "summary_as_taught": "The end of the Cold War and the disappearance of the USSR in 1991 left the United States as the world's sole hyperpower. With over 20% of global GDP and 45% of military spending, the US assumed the role of 'world police.' President George H.W. Bush proclaimed a 'new world order' based on multilateralism, economic globalization, and the spread of Western liberal democracy.",
+   "quote": {
+    "text": "La fin de la Guerre froide entre 1989 et 1991 bouleverse les relations internationales, désormais dominées par les États‑Unis.",
+    "translation_en": "The end of the Cold War between 1989 and 1991 upends international relations, now dominated by the United States.",
+    "locator": "Ouverture — Nouveaux rapports de puissance et enjeux mondiaux — https://www.lelivrescolaire.fr/page/13205992 — manuel p. 298"
+   },
+   "themes": [],
+   "emphasis": 4,
+   "framing_notes": "The textbook presents the immediate post-Cold War period as one of American dominance and multilateral hope, but critically notes that this 'new world order' was soon challenged by conflicts and the rise of new powers. The chapter's own vocabulary box credits the term 'hyperpuissance' to Hubert Védrine, France's foreign minister, who coined it in 1999 to describe this American supremacy — a distinctly French analytical framing of US post-Cold-War power. Theme trimmed: 'one-earth' (peace-building among nations) fits this passage's subject (US unipolar dominance and its 'gendarme du monde' role) less well than it fits the chapter's separate ICC/UN-governance material (fr-icc-founding-1998), where the theme now stays concentrated.",
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 9 — Nouveaux rapports de puissance et enjeux mondiaux",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-end-apartheid-1994",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "The end of Apartheid in South Africa (1994)",
+    "local": "La fin de l'Apartheid en Afrique du Sud (1994)"
+   },
+   "date": {
+    "start": 1990,
+    "end": 1994,
+    "precision": "year",
+    "display": "1990–1994"
+   },
+   "location": [
+    "South Africa"
+   ],
+   "actors": [
+    "Nelson Mandela",
+    "Frederik de Klerk",
+    "ANC"
+   ],
+   "summary_as_taught": "After decades of racial segregation, international sanctions and the end of the Cold War forced the white South African government to negotiate. In 1990, President de Klerk lifted the ban on the ANC and released Nelson Mandela after 27 years. On April 27, 1994, the first multiracial elections were held, resulting in Mandela's presidency and the establishment of a democratic, multiracial South Africa.",
+   "quote": {
+    "text": "Le 27 avril 1994, Nelson Mandela et les autres Noirs sud-africains votent pour la première fois de leur vie.",
+    "translation_en": "On April 27, 1994, Nelson Mandela and other black South Africans voted for the first time in their lives.",
+    "locator": "Point de passage — La fin de l'Apartheid en Afrique du Sud — doc. 5 — https://www.lelivrescolaire.fr/page/12601854 — manuel p. 306"
+   },
+   "themes": [
+    "liberation"
+   ],
+   "emphasis": 5,
+   "framing_notes": "Presented as a rare success of international pressure and negotiation, a model for peaceful transition. The textbook includes testimonies of victims and the Truth and Reconciliation Commission. Locator page corrected from the drafter's guessed 307 to the 306 that this section's own header states (per the brief's rule: only cite a page the header itself shows).",
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 9 — Nouveaux rapports de puissance et enjeux mondiaux",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "apartheid-end-1994"
+   }
+  },
+  {
+   "id": "fr-rwanda-genocide-1994",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "The Rwandan Genocide (1994)",
+    "local": "Le génocide des Tutsi au Rwanda (1994)"
+   },
+   "date": {
+    "start": 1994,
+    "precision": "month",
+    "display": "April–July 1994"
+   },
+   "location": [
+    "Rwanda"
+   ],
+   "actors": [
+    "Hutu extremists",
+    "Tutsi victims",
+    "international community"
+   ],
+   "summary_as_taught": "From April to July 1994, following the assassination of President Habyarimana, between 800,000 and 1 million Tutsi were systematically exterminated by the Hutu. The genocide was prepared by long-standing racism, and the international community remained largely passive, intervening too late with Operation Turquoise and UNAMIR.",
+   "quote": {
+    "text": "D'avril à juillet 1994, après l'assassinat du président rwandais Juvénal Habyarimana, entre 800 000 et 1 million de Tutsi sont exterminés par les Hutu au Rwanda.",
+    "translation_en": "From April to July 1994, after the assassination of Rwandan President Juvénal Habyarimana, between 800,000 and 1 million Tutsi were exterminated by the Hutu in Rwanda.",
+    "locator": "Cours — Anciennes tensions, nouveaux conflits — https://www.lelivrescolaire.fr/page/13206079 — manuel p. 308"
+   },
+   "themes": [
+    "never-again"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The textbook criticizes the international community's inaction, noting that the genocide is the largest since 1945. It highlights the failure of the 'new world order' to prevent mass atrocities.",
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 9 — Nouveaux rapports de puissance et enjeux mondiaux",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "rwandan-genocide-1994"
+   }
+  },
+  {
+   "id": "fr-icc-founding-1998",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "Founding of the International Criminal Court (1998)",
+    "local": "Fondation de la Cour pénale internationale (1998)"
+   },
+   "date": {
+    "start": 1998,
+    "precision": "year",
+    "display": "1998"
+   },
+   "location": [
+    "Rome, Italy; The Hague, Netherlands"
+   ],
+   "actors": [
+    "United Nations",
+    "Carla Del Ponte",
+    "various states"
+   ],
+   "summary_as_taught": "In 1998, the Rome Statute established the International Criminal Court in The Hague, a permanent institution to prosecute genocide, war crimes, and crimes against humanity. It represented a major step toward international justice, though major powers named by the chapter — the United States, Russia, Israel, and Iran — refused to recognize it.",
+   "quote": {
+    "text": "En 1998 est fondée à La Haye une institution permanente : la Cour pénale internationale (CPI). Mais les États-Unis, la Russie, Israël ou encore l'Iran refusent de reconnaître cette juridiction pénale universelle.",
+    "translation_en": "In 1998 a permanent institution was founded in The Hague: the International Criminal Court (ICC). But the United States, Russia, Israel, and Iran refuse to recognize this universal criminal jurisdiction.",
+    "locator": "Cours — L'espoir d'un « nouvel ordre mondial » — https://www.lelivrescolaire.fr/page/12601849 — manuel p. 304"
+   },
+   "themes": [
+    "justice-cry",
+    "one-earth"
+   ],
+   "emphasis": 3,
+   "framing_notes": "Presented as a hopeful development for global justice, but with the caveat that major powers rejected it, illustrating the limits of multilateralism. The chapter's own list of objector states is the United States, Russia, Israel and Iran — notably not China, which the draft's summary had substituted in error (corrected; see file _note). Locator page corrected from the drafter's guessed 305 to the 304 that this section's own header states.",
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 9 — Nouveaux rapports de puissance et enjeux mondiaux",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-911-attacks-2001",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "The September 11, 2001 attacks",
+    "local": "Les attentats du 11 septembre 2001"
+   },
+   "date": {
+    "start": 2001,
+    "precision": "day",
+    "display": "11 September 2001"
+   },
+   "location": [
+    "New York City; Washington, D.C.; Shanksville, Pennsylvania, USA"
+   ],
+   "actors": [
+    "Al-Qaeda (Osama bin Laden)",
+    "George W. Bush",
+    "nearly 3,000 victims"
+   ],
+   "summary_as_taught": "On September 11, 2001, four commercial airliners were hijacked by Al-Qaeda terrorists and crashed into the World Trade Center towers, the Pentagon, and a field in Pennsylvania. Nearly 3,000 people were killed. President George W. Bush declared a 'global war on terror,' leading to invasions of Afghanistan (2001) and Iraq (2003), which divided the international community and ultimately failed to establish stable democracies.",
+   "quote": {
+    "text": "Le 11 septembre 2001, les États‑Unis sont victimes de plusieurs attentats simultanés, revendiqués par Oussama ben Laden, le chef de l'organisation terroriste al‑Qaïda.",
+    "translation_en": "On September 11, 2001, the United States suffered several simultaneous attacks claimed by Osama bin Laden, the leader of the terrorist organization al-Qaeda.",
+    "locator": "Point de passage — Le 11 septembre 2001 — https://www.lelivrescolaire.fr/page/13206792 — manuel p. 314"
+   },
+   "themes": [
+    "never-again"
+   ],
+   "emphasis": 5,
+   "framing_notes": "This event is presented as a profound trauma that ended the optimism of the 'new world order' and led to controversial US unilateralism, torture scandals, and failed nation-building. The claim that the invasions 'divided the international community' and 'ultimately failed to establish stable democracies' is elaborated further in an earlier chapter section, 'Le tournant du 11 septembre 2001' (Cours 2, manuel p. 308–309), which also covers the torture scandal (Guantánamo, Abou Ghraib) and the incomplete US withdrawal — this event's summary draws on both passages, not only the point de passage cited in the quote's locator.",
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 9 — Nouveaux rapports de puissance et enjeux mondiaux",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "september-11-2001"
+   }
+  },
+  {
+   "id": "fr-brics-summit-2009",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "The first BRICS summit and the rise of China (2009)",
+    "local": "Premier sommet des BRICS et l'ascension de la Chine (2009)"
+   },
+   "date": {
+    "start": 2009,
+    "precision": "year",
+    "display": "2009"
+   },
+   "location": [
+    "Yekaterinburg, Russia; global"
+   ],
+   "actors": [
+    "Brazil",
+    "Russia",
+    "India",
+    "China",
+    "South Africa (joined 2011)",
+    "Xi Jinping"
+   ],
+   "summary_as_taught": "In 2009, the first BRICS summit brought together Brazil, Russia, India, and China (joined by South Africa in 2011). These emerging economies represented 42% of the world population and 60% of global growth. In 2015, they created the New Development Bank, headquartered in Shanghai, to counterbalance the World Bank, headquartered in Washington, D.C.",
+   "quote": {
+    "text": "En 2009, quatre États choisissent de s'affirmer dans les relations internationales et l'économie mondiale : le Brésil, la Russie, l'Inde et la Chine. L'Afrique du Sud les rejoint en 2011.",
+    "translation_en": "In 2009, four states chose to assert themselves in international relations and the global economy: Brazil, Russia, India and China. South Africa joined them in 2011.",
+    "locator": "Cours — Les recompositions d’un monde multipolaire — https://www.lelivrescolaire.fr/page/12600112 — manuel p. 316"
+   },
+   "themes": [],
+   "themes_proposed": [
+    "multipolar-rebalancing"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The textbook treats BRICS as one of several parallel 'nouvelles alliances' reshaping the multipolar order (the same Cours 3 section separately profiles China's own ambitions, the Sino-Russian rapprochement, and the Belt and Road Initiative as distinct named sub-points — see the companion events fr-china-ambitious-power and fr-belt-and-road-2013). The 42%-population/60%-growth statistics are the chapter's own evidentiary anchor for BRICS's claim to be reshaping global economic weight. Summary trimmed of its forward-reference to China/Xi/Belt-and-Road, now covered by those dedicated companion events rather than duplicated here.",
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 9 — Nouveaux rapports de puissance et enjeux mondiaux",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "about": [
+    "CN",
+    "IN"
+   ]
+  },
+  {
+   "id": "fr-china-ambitious-power",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "China: an ambitious power",
+    "local": "La Chine : une puissance ambitieuse"
+   },
+   "date": {
+    "start": 2013,
+    "end": 2017,
+    "precision": "era",
+    "display": "2013–2017"
+   },
+   "location": [
+    "China",
+    "South China Sea",
+    "Djibouti"
+   ],
+   "actors": [
+    "China",
+    "Xi Jinping"
+   ],
+   "summary_as_taught": "In the chapter's survey of the 21st century's multipolar shift, China is profiled as one of three great-power stories alongside the United States and Russia. Since Xi Jinping took power in 2013, the chapter teaches, the 'workshop of the world' has openly pursued global ambitions: asserting control over the South China Sea and opening its first overseas military base, at Djibouti, in 2017. With the world's second-largest military budget and second-largest economy, China leads many observers, the chapter notes, to conclude that American hyperpower already belongs to the past.",
+   "quote": {
+    "text": "Dirigé depuis 2013 par Xi Jinping, l'« atelier du monde » déploie aujourd'hui ses ambitions mondiales. La Chine affirme sa mainmise sur la mer de Chine méridionale et inaugure en 2017 sa première base à l'étranger, à Djibouti.",
+    "translation_en": "Led since 2013 by Xi Jinping, the 'workshop of the world' today deploys its global ambitions. China asserts its grip on the South China Sea and in 2017 inaugurates its first base abroad, in Djibouti.",
+    "locator": "Cours — Les recompositions d'un monde multipolaire — https://www.lelivrescolaire.fr/page/12600112 — manuel p. 316"
+   },
+   "themes": [],
+   "themes_proposed": [
+    "multipolar-rebalancing"
+   ],
+   "emphasis": 4,
+   "framing_notes": "One of three parallel named power-profiles in this Cours ('Les États-Unis: toujours la première puissance mondiale' / 'La Chine: une puissance ambitieuse' / 'La Russie: le renouveau d'une puissance'), each given roughly equal textual weight — this audit matches that even-handedness rather than adopting the shadow draft's higher emphasis-5 rating or its 'power-hunger' theme tag, which reads more cautionary/moralized than this passage's flatly analytical register (contrast the same page's description of Russia's Georgia war and Crimea annexation as 'armes'). Folded from the coverage-diff's fr-ht-09-china-xi-ascent lead; the primary (deepseek) drafter's only China-2010s content lived inside fr-brics-summit-2009's summary, which this audit has trimmed now that this dedicated event exists (avoiding double-coverage, per the same logic agent A8 applied on ht-05's Korea/Vietnam split).",
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 9 — Nouveaux rapports de puissance et enjeux mondiaux",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
+  },
+  {
+   "id": "fr-belt-and-road-2013",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "China's Belt and Road Initiative (2013)",
+    "local": "Les nouvelles routes de la soie"
+   },
+   "date": {
+    "start": 2013,
+    "precision": "year",
+    "display": "2013 (announced)"
+   },
+   "location": [
+    "China",
+    "Central Asia",
+    "Europe"
+   ],
+   "actors": [
+    "China"
+   ],
+   "summary_as_taught": "As a second named strand of China's rise, the chapter describes the 'New Silk Roads': a vast infrastructure project China unveiled in 2013 to link more than sixty countries to it by rail, road and sea, running through Central Asia and the Red Sea to Europe. The chapter calls the investment 'colossal' and the concerns it raises 'numerous,' but treats the project chiefly as a new axis being drawn between China and Europe.",
+   "quote": {
+    "text": "Vaste projet présenté en 2013 par la Chine, il vise à connecter plus d'une soixantaine de pays de la Chine à l'Europe, en passant par l'Asie centrale et la mer Rouge via des traités commerciaux et des infrastructures, à la fois ferroviaires, routières et maritimes.",
+    "translation_en": "A vast project presented by China in 2013, it aims to connect more than sixty countries from China to Europe, passing through Central Asia and the Red Sea, via trade agreements and infrastructure — rail, road, and maritime alike.",
+    "locator": "Cours — Les recompositions d'un monde multipolaire — https://www.lelivrescolaire.fr/page/12600112 — manuel p. 316"
+   },
+   "themes": [],
+   "themes_proposed": [
+    "infrastructure-statecraft"
+   ],
+   "emphasis": 3,
+   "framing_notes": "A distinct named sub-point within 'De nouvelles alliances,' alongside the Sino-Russian rapprochement (SCO) and the BRICS/New Development Bank (see the companion event fr-brics-summit-2009); this audit keeps the three separate since the chapter itself gives each its own bolded heading rather than treating them as one story. Folded from the coverage-diff's fr-ht-09-belt-road-2013 lead — a real omission, not a matcher false-negative: the primary's only Belt-and-Road content was one clause inside fr-brics-summit-2009's summary, now trimmed. Registry note: China's own textbooks teach a related project under a broader banner, 'Building a Community with a Shared Future for Mankind' (cn-community-shared-future) — a softer partner than a direct match, recorded for the consolidation step to weigh.",
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 9 — Nouveaux rapports de puissance et enjeux mondiaux",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
+  },
+  {
+   "id": "fr-trump-xi-tensions",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "Trump and Xi: an ambiguous, tense partnership",
+    "local": "Tensions entre Donald Trump et Xi Jinping"
+   },
+   "date": {
+    "start": 2016,
+    "end": 2018,
+    "precision": "era",
+    "display": "2016–2018"
+   },
+   "location": [
+    "United States",
+    "China"
+   ],
+   "actors": [
+    "Donald Trump",
+    "Xi Jinping",
+    "United States",
+    "China"
+   ],
+   "summary_as_taught": "The chapter opens with this pairing as its own visual argument: a 2017 photograph of Trump and Xi's stiff handshake, captioned as evidence that China's rise and America's new isolationism are 'reshuffling the cards of power.' The chapter later cashes this out in policy terms — Trump's turn to protectionism after 2016, and a real trade war with China that broke out in 2018 — but the opening image itself is offered before any of that is explained, as the chapter's visual thesis for the whole unit.",
+   "quote": {
+    "text": "La montée en puissance de la Chine et la nouvelle politique isolationniste états-unienne redistribuent les cartes de la puissance. La poignée de main crispée des deux dirigeants rend compte de l'ambiguïté des relations politiques et commerciales entre les deux pays.",
+    "translation_en": "The rise of China and the new isolationist policy of the United States are reshuffling the cards of power. The two leaders' tense handshake captures the ambiguity of the political and commercial relations between the two countries.",
+    "locator": "Ouverture — Nouveaux rapports de puissance et enjeux mondiaux — Doc. 1 — https://www.lelivrescolaire.fr/page/13205992 — manuel p. 298"
+   },
+   "themes": [],
+   "emphasis": 4,
+   "framing_notes": "This is the chapter's own opening image (Ouverture, Doc. 1) — a structurally prominent placement mirrored by the Gulf War photograph that opens the same page, i.e., the book frames its whole post-Cold-War arc between these two photographs. The trade-war fact itself ('la menace d'une guerre commerciale est devenue réalité en 2018') appears only in a single clause much later, in Cours 3 section B — thinly narrated relative to its visual prominence. Folded from the coverage-diff's fr-ht-09-trump-china-trade lead.",
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 9 — Nouveaux rapports de puissance et enjeux mondiaux",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
+  },
+  {
+   "id": "fr-maastricht-treaty",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "The Maastricht Treaty: From CEE to European Union (1993)",
+    "local": "Le traité de Maastricht : de la CEE à l'Union européenne"
+   },
+   "date": {
+    "start": 1993,
+    "precision": "year",
+    "display": "November 1993 (entry into force of the Maastricht Treaty, signed 1992)"
+   },
+   "location": [
+    "Maastricht, Netherlands",
+    "European Union institutions"
+   ],
+   "actors": [
+    "François Mitterrand",
+    "Helmut Kohl",
+    "Jacques Delors",
+    "Member States of the European Communities"
+   ],
+   "summary_as_taught": "The textbook presents the Maastricht Treaty as the founding moment of the European Union, transforming the CEE into a political union with new competences in foreign policy, justice, and home affairs. It highlights the creation of European citizenship, the reinforcement of the European Parliament, and the introduction of a 'Europe of citizens'. The treaty also sparked debates between federalists and sovereignists, with narrow approval in referendums and opt-outs by some states like the UK.",
+   "quote": {
+    "text": "En novembre 1993, les communautés européennes (CEE, Euratom, etc.) fusionnent en une « Union européenne », par l'entrée en vigueur du traité de Maastricht (signé en 1992).",
+    "translation_en": "In November 1993, the European communities (EEC, Euratom, etc.) merge into a 'European Union', by the entry into force of the Maastricht Treaty (signed in 1992).",
+    "locator": "Cours — Une Union européenne transformée — https://www.lelivrescolaire.fr/page/13120462 (manuel p. 336)"
+   },
+   "themes": [
+    "unification",
+    "state-building"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The treaty is presented as the most advanced regional integration in the world, emphasizing both its achievements and the controversies it generated: federalism vs. sovereignty, opt-outs, and referendums. The role of French and German leaders is stressed, as well as the institutional innovations. Divergence-watch: Mexico's and the US's own EU-formation events anchor on this same Maastricht moment but in a warmer key — Mexico calls the Union one that 'freed its citizens from restrictions' with no mention of the federalist/sovereignist rift this chapter leads with; the US telling folds the same moment into a longer 1951-2020 arc built around de Gaulle's own 1963 veto speech against British EEC entry.",
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 10 — La construction européenne entre élargissement, approfondissement et remises en question (pp. 336-337)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "european-union"
+   }
+  },
+  {
+   "id": "fr-channel-tunnel",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "The Channel Tunnel: A Franco-British Project for European Integration",
+    "local": "Le tunnel sous la Manche"
+   },
+   "date": {
+    "start": 1986,
+    "end": 1994,
+    "precision": "year",
+    "display": "1986 (agreement) – 1994 (inauguration)"
+   },
+   "location": [
+    "Coquelles, France",
+    "Folkestone, UK",
+    "English Channel"
+   ],
+   "actors": [
+    "François Mitterrand",
+    "Queen Elizabeth II",
+    "Jacques Delors",
+    "British and French governments"
+   ],
+   "summary_as_taught": "The textbook presents the Channel Tunnel as a concrete symbol of European integration, linking the UK to the continent. It emphasizes the long history of the project, the difficult political negotiations, and the EU's financial support. The tunnel is described as a crucial transport link that boosted trade, tourism, and cultural ties between the UK and Europe, carrying millions of passengers and goods annually.",
+   "quote": {
+    "text": "Le tunnel sous la Manche a permis le développement de nouveaux marchés et modèles commerciaux désormais indispensables à notre vie quotidienne.",
+    "translation_en": "The Channel Tunnel has enabled the development of new markets and business models that are now essential to our daily lives.",
+    "locator": "Point de passage — Le tunnel sous la Manche — https://www.lelivrescolaire.fr/page/14032132 (Doc. 3, rapport de Peter Arnold, 2018; manuel p. 340)"
+   },
+   "themes": [
+    "builders",
+    "unification"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The tunnel is presented as a successful example of European cooperation, highlighting its economic and cultural benefits. The role of EU support is noted, and the event is framed as a contribution to integration rather than a mere infrastructure project.",
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 10 — La construction européenne entre élargissement, approfondissement et remises en question (pp. 340-341)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-euro-introduction",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "The Euro: Adoption, Circulation, and Debates (1999-2002)",
+    "local": "L'euro : genèse, mise en place et débats"
+   },
+   "date": {
+    "start": 1999,
+    "end": 2002,
+    "precision": "year",
+    "display": "January 1999 (virtual adoption) – January 1, 2002 (physical circulation)"
+   },
+   "location": [
+    "European Union (Eurozone)"
+   ],
+   "actors": [
+    "European Central Bank",
+    "Member States",
+    "Jean Quatremer (journalist)",
+    "Marine Le Pen"
+   ],
+   "summary_as_taught": "The textbook presents the euro as a major step in European integration, planned by the Maastricht Treaty, adopted in 1999, and put into circulation in 2002. It facilitated trade and symbolized unity, but the 2009 economic crisis exposed weaknesses: divergent economies, lack of fiscal union, and sovereign debt crises. The chapter includes debates about the euro's incompleteness, German dominance, and calls for withdrawal by nationalist politicians like Marine Le Pen, while Estonia's adoption in 2011 is shown as a sign of confidence.",
+   "quote": {
+    "text": "Les pères fondateurs savaient qu'ils faisaient œuvre incomplète en créant une monnaie sans État.",
+    "translation_en": "The founding fathers knew they were doing incomplete work by creating a currency without a state.",
+    "locator": "Point de passage — L’euro : genèse, mise en place et débats — https://www.lelivrescolaire.fr/page/14032310 (Doc. 3, Jean Quatremer, 2019; manuel p. 342)"
+   },
+   "themes": [
+    "unification"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The euro is presented as both a success and an unfinished project. The textbook highlights the economic benefits but also the political tensions, especially the German role and the austerity policies during the crisis. The inclusion of Marine Le Pen's quote shows the rise of euroscepticism.",
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 10 — La construction européenne entre élargissement, approfondissement et remises en question (pp. 342-343)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "themes_proposed": [],
+   "alignment": {
+    "global_key": "european-union"
+   }
+  },
+  {
+   "id": "fr-eastern-enlargement-2004",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "The Great Eastern Enlargement of 2004",
+    "local": "Le grand élargissement de 2004"
+   },
+   "date": {
+    "start": 2004,
+    "precision": "year",
+    "display": "May 1, 2004 (accession of 10 countries)"
+   },
+   "location": [
+    "European Union (10 new member states, mostly Central and Eastern Europe)"
+   ],
+   "actors": [
+    "Candidate countries from Central and Eastern Europe",
+    "European Union member states"
+   ],
+   "summary_as_taught": "The textbook presents the 2004 enlargement as a historic opportunity to unify Europe after the Cold War, expanding the EU to ten new member states, mostly from Eastern Europe. It highlights the 1993 accession criteria — the acquis communautaire, democracy, and a market economy — and financial transition measures for new entrants. The enlargement continued with Bulgaria and Romania in 2007 and Croatia in 2013, reaching 28 members. However, it also led to debates about dilution of the EU and the limits of further enlargement.",
+   "quote": {
+    "text": "C'est une opportunité historique pour unifier le continent européen dans un même ensemble démocratique et agrandir le marché intérieur.",
+    "translation_en": "It is a historic opportunity to unify the European continent in a single democratic entity and expand the internal market.",
+    "locator": "Cours — Une Union européenne transformée — https://www.lelivrescolaire.fr/page/13120462 (manuel p. 336)"
+   },
+   "themes": [
+    "unification"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The enlargement is framed positively as a reunification of Europe, but the textbook also notes the challenges: economic disparities, the need for institutional reforms (Treaty of Nice), and criticisms from those who saw it as a 'free trade zone' too large.",
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 10 — La construction européenne entre élargissement, approfondissement et remises en question (pp. 337-338)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "european-union"
+   }
+  },
+  {
+   "id": "fr-brexit",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "Brexit: The UK's Withdrawal from the European Union (2016-2020)",
+    "local": "Le Brexit"
+   },
+   "date": {
+    "start": 2016,
+    "end": 2020,
+    "precision": "year",
+    "display": "June 23, 2016 (referendum) – February 1, 2020 (formal exit, as the chapter dates it)"
+   },
+   "location": [
+    "United Kingdom",
+    "European Union"
+   ],
+   "actors": [
+    "British voters",
+    "UK government",
+    "European Union institutions"
+   ],
+   "summary_as_taught": "The textbook presents Brexit as a historic decision where British citizens voted to leave the EU, leading to long and complex negotiations and the UK's departure on February 1, 2020. It is described as an unprecedented situation that tested the EU's unity. The chapter notes that some feared Brexit would weaken the EU, while others saw it as a challenge to overcome. The event is set in the context of rising nationalism and euroscepticism.",
+   "quote": {
+    "text": "En 2016, les Britanniques décident par référendum dʼengager le processus de retrait de lʼUE : cʼest le Brexit.",
+    "translation_en": "In 2016, the British decide by referendum to begin the process of withdrawing from the EU: this is Brexit.",
+    "locator": "Cours — Forces et faiblesses de l’Union européenne — https://www.lelivrescolaire.fr/page/14032218 (manuel p. 344)"
+   },
+   "themes": [],
+   "emphasis": 4,
+   "framing_notes": "Brexit is presented as a major crisis and a symptom of deeper divisions within the EU. The textbook emphasizes the EU's solidarity during negotiations and the uncertainty it created. The event is used to illustrate the challenges of European integration. Divergence-watch: this chapter dates the UK's exit '1er février 2020' (Central European reckoning of the 31 January 2020, 23:00 GMT deadline), while the US OpenStax telling of the same withdrawal states 'January 31, 2020' — the same instant, two calendar dates, unremarked by either book. No existing theme captures Brexit's own spirit — a member state reclaiming sovereignty by leaving, distinct from 'liberation' (foreign rule) or a military 'defeat' — so it is recorded in themes_proposed instead of forced onto an existing key.",
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 10 — La construction européenne entre élargissement, approfondissement et remises en question (p. 345)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "themes_proposed": [
+    "sovereignty-reclaimed"
+   ],
+   "alignment": {
+    "global_key": "european-union"
+   }
+  },
+  {
+   "id": "fr-v-republic-1958",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "Founding of the Vth Republic: a long-lasting 'monarchical republic'",
+    "local": "Naissance de la Ve République"
+   },
+   "date": {
+    "start": 1958,
+    "precision": "day",
+    "display": "28 September 1958"
+   },
+   "location": [
+    "France"
+   ],
+   "actors": [
+    "Charles de Gaulle",
+    "the French people (via referendum)"
+   ],
+   "summary_as_taught": "The chapter opens with a founding act: the 28 September 1958 referendum that established the Vth Republic, still in force 60 years later. The textbook underlines its longevity and its peculiar character — France's attachment to republican principles, human rights and popular sovereignty, paired with a pre-eminence of executive power that earns it the qualifier 'monarchical republic'. From the outset, the Republic is presented as a regime that must continually evolve to keep pace with French society.",
+   "quote": {
+    "text": "au point d'être souvent qualifiée de « république monarchique »",
+    "translation_en": "to the point of often being called a 'monarchical republic'",
+    "locator": "Ouverture — La République française — https://www.lelivrescolaire.fr/page/13290739, manuel p. 360"
+   },
+   "themes": [
+    "reform",
+    "state-building"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The textbook frames the Vth Republic as a paradox: republican in principle, executive-heavy in practice. The 'monarchical republic' label is taught as a recurring characterisation, signalling both continuity with strong-executive French traditions and the unresolved tension between democracy and authority. Notably absent from this opening: any account of the Algerian crisis that triggered the founding moment.",
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 11 — La République française (pp. 360–370)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-loi-defferre-1982",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "The 1982 Defferre laws: France discovers decentralization",
+    "local": "Les lois Defferre (1982)"
+   },
+   "date": {
+    "start": 1982,
+    "precision": "year",
+    "display": "1982"
+   },
+   "location": [
+    "France — regions, départements, communes"
+   ],
+   "actors": [
+    "Gaston Defferre (interior minister) and the Mauroy government",
+    "the préfets",
+    "newly elected regional, departmental and municipal councils"
+   ],
+   "summary_as_taught": "The textbook teaches that until 1982 the Vth Republic was a centralised state, with all decisions flowing from Paris via the préfets. The 1982 Defferre law is presented as a turning point: powers and budgets were transferred from the préfets to elected regional, departmental and municipal councils, opening the way to a 'republic of proximities'. Decentralisation is then inscribed in the Constitution in 2003, expanded by the January 2015 regional reform (22→13 regions), and again extended by the 2019 Engagement et proximité law.",
+   "quote": {
+    "text": "En 1982, la loi Defferre lance la décentralisation en transférant une partie des pouvoirs et des budgets des préfets aux conseils régionaux, départementaux et aux communes.",
+    "translation_en": "In 1982 the Defferre law launched decentralisation by transferring part of the préfets' powers and budgets to the regional, departmental and municipal councils.",
+    "locator": "Cours — Un régime qui s'adapte aux évolutions de la société — https://www.lelivrescolaire.fr/page/13291692, manuel p. 368"
+   },
+   "themes": [
+    "reform",
+    "state-building"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Decentralisation is framed as a continuous, multi-decade project rather than a single reform. The textbook gives considerable space to pushback: Le Monde's 2001 headline 'L'État annonce, les collectivités paient' teaches students that a 'recentralisation' phase followed in the late 1990s and 2000s, with préfets' powers strengthened again. The unresolved tension between the centre and the régions — explicitly framed as 'des États dans l'État?' — is presented as ongoing.",
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 11 — La République française (pp. 360–370)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-parity-law-2000",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "The 2000 parity law: women enter representative politics",
+    "local": "Loi sur la parité du 6 juin 2000"
+   },
+   "date": {
+    "start": 1996,
+    "end": 2000,
+    "precision": "year",
+    "display": "1996 – 6 June 2000"
+   },
+   "location": [
+    "France — Assemblée nationale, Sénat, political parties"
+   ],
+   "actors": [
+    "Édith Cresson, Simone Veil and eight other signatories of the 1996 'Manifeste des dix'",
+    "feminist movements",
+    "the Jospin government (1997–2002)",
+    "Françoise Gaspard (parity theorist and politician)"
+   ],
+   "summary_as_taught": "The chapter traces a twenty-year campaign for parity: from the 1944 ordinance that finally gave French women the vote and the right to stand for election, through the 1996 'Manifeste des dix' demanding quotas and constitutional positive discrimination, to the 1999 constitutional revision and finally the 6 June 2000 law obliging parties to field equal numbers of men and women in elections. Parity is taught as a 'révélateur' — making visible the persistence of male domination in public life and the unequal sharing of domestic labour. A follow-up law of 4 August 2014 extends parity across all sectors of social life.",
+   "quote": {
+    "text": "Et s'il faut modifier la Constitution pour introduire des discriminations positives, nous y sommes favorables, comme l'est, nous en sommes persuadées, la majorité de nos concitoyens.",
+    "translation_en": "And if the Constitution must be modified to introduce positive discrimination, we are in favour, as we are convinced the majority of our fellow citizens are too.",
+    "locator": "Point de passage — La parité : du principe aux applications — https://www.lelivrescolaire.fr/page/13292516, manuel p. 370"
+   },
+   "themes": [
+    "women-rising"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter teaches parity as both a constitutional accomplishment and an unfinished project: women still earn 24% less than men in France, and post-2017 MeToo struggles centre on sexual violence, harassment and feminicide. The textbook frames parity as 'revealing' rather than resolving male domination — a careful, non-triumphalist framing — and closes the section with an art-world coda (the Arles photography festival) to show parity extending beyond electoral politics into culture. Divergence-watch: Mexico's own telling of its 1953 women's-suffrage law (mx-voto-femenino) credits two male presidents by name as the reform's agents ('an act of eminent justice') and names no suffragists; this French chapter does the opposite, opening with the ten women who signed the 1996 manifesto and naming two of them.",
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 11 — La République française (pp. 360–370)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-mariage-pour-tous-2013",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "May 2013: 'Mariage pour tous' opens marriage to same-sex couples",
+    "local": "Le mariage pour tous (loi Taubira, 2013)"
+   },
+   "date": {
+    "start": 2013,
+    "precision": "day",
+    "display": "17 May 2013"
+   },
+   "location": [
+    "France — Assemblée nationale, La Réunion (first same-sex marriage, 14 June 2013)"
+   ],
+   "actors": [
+    "Christiane Taubira (Minister of Justice, 2012–2016)",
+    "LGBTI+ citizen movements",
+    "the Hollande government"
+   ],
+   "summary_as_taught": "The chapter opens its equality section with the photograph of the first same-sex marriage in La Réunion on 14 June 2013 — Richard Bouhet's image is placed alongside the headline as Document 2. After years of national debate, on 17 May 2013 the Assemblée nationale adopted the law authorising same-sex couples to marry. The textbook frames this as the culmination of a two-decade arc: the 1999 PACS under Jospin as a first contractual opening for same-sex couples, and the 2013 Taubira law as a full extension of the founding republican promise of equality.",
+   "quote": {
+    "text": "En mai 2013 est votée la loi Taubira, ouvrant aux personnes de même sexe la possibilité de se marier.",
+    "translation_en": "In May 2013 the Taubira law was passed, opening marriage to same-sex couples.",
+    "locator": "Cours — Un régime qui s'adapte aux évolutions de la société — https://www.lelivrescolaire.fr/page/13291692, manuel p. 368"
+   },
+   "themes": [
+    "tolerance"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The marriage equality event is the chapter's emotional peak: paired with the Bouhet photograph, given a place in the opening timeline, and taught as a measure of how the Republic 'adapts to social evolutions'. The textbook frames it as extending the founding republican promise of equality to citizens previously excluded. The chapter's opening timeline also places the 2016 'Nuit debout' movement and the November 2015 Bataclan attacks nearby, but — unlike this event — neither is narrated anywhere in the running text; they appear only as bare labels on the interactive frise, left for the student to already know.",
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 11 — La République française (pp. 360–370)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "marriage-equality"
+   }
+  },
+  {
+   "id": "fr-regional-reform-2015",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "January 2015: France redraws its map — 22 regions become 13",
+    "local": "La nouvelle carte des régions (2015)"
+   },
+   "date": {
+    "start": 2015,
+    "precision": "month",
+    "display": "January 2015"
+   },
+   "location": [
+    "France — metropolitan regions (Auvergne-Rhône-Alpes, Grand Est, etc.)"
+   ],
+   "actors": [
+    "the Hollande government",
+    "the new regional councils"
+   ],
+   "summary_as_taught": "In January 2015 a law grouped French metropolitan regions from 22 down to 13 — 'un énième découpage du pays' — in order to give the new regions the demographic and economic weight of comparable European territories. The textbook, citing a Le Monde article by Benoit Hopquin, frames the reform as an everyday 'trame des pages d'histoire': a routine redrawing that, within a year, had begun to 'bouleverser jusqu'au paysage institutionnel de la France'. Auvergne-Rhône-Alpes now outweighs Catalonia in Europe, Grand Est matches Ireland.",
+   "quote": {
+    "text": "Il est de simples réformes qui sont la trame des pages d'histoire.",
+    "translation_en": "There are simple reforms that are the very thread of history's pages.",
+    "locator": "Point de passage — L'approfondissement de la décentralisation — https://www.lelivrescolaire.fr/page/13291579, manuel p. 366"
+   },
+   "themes": [
+    "reform",
+    "state-building"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The chapter presents regional consolidation through the eyes of Le Monde journalist Benoit Hopquin: routine administrative acts can redraw a nation's institutional landscape. The reform is taught as still unfolding at the time of writing, with the new regions 'bouleversant' (overturning) the old political map — an unusual framing of decentralisation as generational change rather than technical adjustment. Taught alongside rival voices (Marie-Christine Steckel-Assouère on the unclear 'mille-feuille territorial').",
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 11 — La République française (pp. 360–370)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-gilets-jaunes-2018",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "November 2018–2020: the Gilets Jaunes movement shakes the Vth Republic",
+    "local": "Le mouvement des Gilets jaunes (2018–2020)"
+   },
+   "date": {
+    "start": 2018,
+    "end": 2020,
+    "precision": "month",
+    "display": "November 2018 – 2020"
+   },
+   "location": [
+    "France — roundabouts and cities nationwide, especially peripheral and rural areas"
+   ],
+   "actors": [
+    "the Gilets jaunes movement (named for the yellow high-visibility vest worn by protesters)",
+    "the Macron government",
+    "police forces"
+   ],
+   "summary_as_taught": "In November 2018 ordinary citizens wearing yellow high-visibility vests protested nationwide, demanding fairer taxation and the renovation of political institutions. The textbook places this among the four great social movements that 'profondément marqué' the Republic — alongside the 1994 student protests, the 1995 strikes against pension reform, and the 2016 movement against the loi Travail. The chapter is unusually candid: since 2007, no social movement has succeeded in extracting a government climbdown, and the 2017–2020 cycle is further marked, the textbook writes, by a 'durcissement de la répression policière'.",
+   "quote": {
+    "text": "Ces mouvements sociaux et citoyens ont profondément marqué l'histoire de la V e République et font partie intégrante de la vie politique républicaine.",
+    "translation_en": "These social and civic movements have profoundly marked the history of the Vth Republic and are an integral part of republican political life.",
+    "locator": "Cours — Un régime qui s'adapte aux évolutions de la société — https://www.lelivrescolaire.fr/page/13291692, manuel p. 368"
+   },
+   "themes": [
+    "common-life",
+    "justice-cry"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The Gilets jaunes and the broader 2017–2020 social cycle are taught with notable restraint: the chapter recognises the depth of citizen discontent but also notes that no recent movement has forced a government retreat — and explicitly mentions a 'hardening of police repression'. This is the textbook's most candid passage on the gap between the citizen and the executive-dominated regime it earlier described as 'monarchical', a tension presented without resolution.",
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 11 — La République française (pp. 360–370)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
    "id": "gr-sumerian-urban",
    "country": "GR",
    "subject": "world-history",
@@ -29788,7 +39560,10 @@ window.WORLD = {
     "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2696/Istoria_A-Lykeiou_html-apli/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "alignment": {
+    "global_key": "roman-republic-founding"
+   }
   },
   {
    "id": "gr-first-punic-war",
@@ -30896,6 +40671,9 @@ window.WORLD = {
     "kind": "official-textbook"
    },
    "status": "verified",
+   "alignment": {
+    "global_key": "edict-of-milan"
+   },
    "about": [
     "GR",
     "TR"
@@ -33903,7 +43681,10 @@ window.WORLD = {
     "url": "http://ebooks.edu.gr/ebooks/v/html/8547/5307/Istoria_G-Lykeiou_html-apli/index1_7.html",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "alignment": {
+    "global_key": "italian-unification"
+   }
   },
   {
    "id": "gr-german-unification-versailles-1871",
@@ -33950,7 +43731,10 @@ window.WORLD = {
     "url": "http://ebooks.edu.gr/ebooks/v/html/8547/5307/Istoria_G-Lykeiou_html-apli/index1_7.html",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "alignment": {
+    "global_key": "german-unification-1871"
+   }
   },
   {
    "id": "gr-american-civil-war-lincoln-1861",
@@ -35165,7 +44949,10 @@ window.WORLD = {
     "url": "http://ebooks.edu.gr/ebooks/v/html/8547/5307/Istoria_G-Lykeiou_html-apli/index4_3.html",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "alignment": {
+    "global_key": "great-depression"
+   }
   },
   {
    "id": "gr-hitler-rise",
@@ -35990,7 +45777,10 @@ window.WORLD = {
     "url": "http://ebooks.edu.gr/ebooks/v/html/8547/5307/Istoria_G-Lykeiou_html-apli/index6_5.html",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "alignment": {
+    "global_key": "european-union"
+   }
   },
   {
    "id": "gr-greece-eec-association",
@@ -36032,6 +45822,9 @@ window.WORLD = {
     "kind": "official-textbook"
    },
    "status": "verified",
+   "alignment": {
+    "global_key": "european-union"
+   },
    "about": [
     "GR"
    ]
@@ -36360,7 +46153,10 @@ window.WORLD = {
    },
    "status": "verified",
    "alignment": {
-    "global_key": "cold-war"
+    "global_key": "berlin-wall",
+    "also": [
+     "cold-war"
+    ]
    }
   },
   {
@@ -37413,7 +47209,10 @@ window.WORLD = {
     "url": "http://ebooks.edu.gr/ebooks/v/html/8547/5307/Istoria_G-Lykeiou_html-apli/index_epil.html",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "alignment": {
+    "global_key": "september-11-2001"
+   }
   },
   {
    "id": "gr-philiki-etaireia",
@@ -39365,12 +49164,11 @@ window.WORLD = {
     "translation_en": "",
     "locator": "p. 88"
    },
-   "themes": [],
-   "emphasis": 4,
-   "framing_notes": "The chapter presents the three orders as a stable medieval worldview, but also shows how it was challenged by economic and social changes. The ideology is taught as a framework for understanding feudal society, with the Hildegard quote used to illustrate the religious justification of inequality.",
-   "themes_proposed": [
+   "themes": [
     "ordained-hierarchy"
    ],
+   "emphasis": 4,
+   "framing_notes": "The chapter presents the three orders as a stable medieval worldview, but also shows how it was challenged by economic and social changes. The ideology is taught as a framework for understanding feudal society, with the Hildegard quote used to illustrate the religious justification of inequality.",
    "source": {
     "title": "Themes in World History (NCERT Class XI) (pp. 86-105)",
     "publisher": "NCERT",
@@ -39379,7 +49177,10 @@ window.WORLD = {
     "url": "https://ncert.nic.in/textbook/pdf/kehs104.pdf",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "alignment": {
+    "global_key": "three-orders-society"
+   }
   },
   {
    "id": "in-norman-conquest-1066",
@@ -49292,7 +59093,10 @@ window.WORLD = {
     "url": "http://chap.sch.ir/",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "alignment": {
+    "global_key": "edict-of-milan"
+   }
   },
   {
    "id": "ir-cuneiform-decipherment",
@@ -52198,6 +62002,9 @@ window.WORLD = {
     "kind": "official-textbook"
    },
    "status": "verified",
+   "alignment": {
+    "global_key": "iranian-revolution-1979"
+   },
    "about": [
     "IR"
    ]
@@ -52251,7 +62058,8 @@ window.WORLD = {
    "status": "verified",
    "alignment": {
     "also": [
-     "iran-hostage-crisis-1979"
+     "iran-hostage-crisis-1979",
+     "iranian-revolution-1979"
     ]
    },
    "about": [
@@ -55830,6 +65638,9 @@ window.WORLD = {
     "kind": "curriculum-standard"
    },
    "status": "verified",
+   "alignment": {
+    "global_key": "great-depression"
+   },
    "about": [
     "CN",
     "JP"
@@ -60942,7 +70753,10 @@ window.WORLD = {
     "url": "https://web.archive.org/web/20210414005217/https://www.nhk.or.jp/kokokoza/tv/sekaishi/archive/20_sekaishi_26.pdf",
     "kind": "broadcast-course"
    },
-   "status": "verified"
+   "status": "verified",
+   "alignment": {
+    "global_key": "german-unification-1871"
+   }
   },
   {
    "id": "jp-trail-of-tears",
@@ -61491,8 +71305,11 @@ window.WORLD = {
    "emphasis": 3,
    "framing_notes": "Source register: an NHK broadcast-course study memo (世界史 第35回「冷戦とその終結」, 監修・講師: 中嶋毅) — a professor's compressed narrative for TV learners, not a textbook page and not a curriculum prescription. The crisis gets one sentence and a boldfaced keyword; no missiles are described and no Kennedy or Khrushchev named — the actors are simply 両国首脳, 'the two countries' leaders,' and the resolution is credited to negotiation. The lesson's real arc runs from the Wall to Malta: confrontation as a system that imposed crushing economic burdens on both camps until Gorbachev's reforms and the 1989 revolutions ended it and the USSR itself dissolved in 1991, with globalization and the WTO as the sequel — including its shadow side of poverty, debt, and the soil of new conflicts and terrorism. Study prompts ask students to trace the two camps on a map and to think about the post-Cold-War world from examples close to their own lives.",
    "alignment": {
-    "global_key": "cold-war",
-    "wikidata": "Q8683"
+    "global_key": "cuban-missile-crisis",
+    "wikidata": "Q8683",
+    "also": [
+     "cold-war"
+    ]
    },
    "source": {
     "title": "NHK高校講座 世界史 学習メモ (監修: 本村凌二) 第35回「冷戦とその終結」（監修・講師: 中嶋毅）",
@@ -61684,7 +71501,10 @@ window.WORLD = {
     "url": "https://web.archive.org/web/20210414025639/https://www.nhk.or.jp/kokokoza/tv/sekaishi/archive/20_sekaishi_37.pdf",
     "kind": "broadcast-course"
    },
-   "status": "verified"
+   "status": "verified",
+   "alignment": {
+    "global_key": "apartheid-end-1994"
+   }
   },
   {
    "id": "jp-kojiki-nihonshoki-compilation",
@@ -64317,8 +74137,11 @@ window.WORLD = {
    "emphasis": 5,
    "framing_notes": "Emphasizes internal decay — shortages, bureaucratization, corrupt socialist leaders, the questioning generation of 1968 — as the cause of collapse; Reagan, NATO and Western pressure are absent. Unique: the section 'Fin del mundo bipolar' immediately undercuts the victor, calling the US triumph 'poco merecido' and framing its interventions to 'implant democracies' as pretexts for predominance, then poses rhetorical questions inviting students to doubt the unipolar order. Human detail (the toilet-paper joke, the bread lines) carries the emotional weight.",
    "alignment": {
-    "global_key": "cold-war",
-    "wikidata": "Q8683"
+    "global_key": "berlin-wall",
+    "wikidata": "Q8683",
+    "also": [
+     "cold-war"
+    ]
    },
    "source": {
     "title": "Historia Universal Contemporánea (Telebachillerato Comunitario, SEP) — Reflexionas acerca de los procesos históricos actuales en el entorno mundial (I)",
@@ -64376,6 +74199,9 @@ window.WORLD = {
     "kind": "official-textbook"
    },
    "status": "verified",
+   "alignment": {
+    "global_key": "gulf-war-1991"
+   },
    "about": [
     "IR"
    ]
@@ -64566,12 +74392,15 @@ window.WORLD = {
     "url": "https://libros.conaliteg.gob.mx/TB6HA.htm",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "alignment": {
+    "global_key": "european-union"
+   }
   },
   {
    "id": "mx-imperialismo-colonialismo",
    "country": "MX",
-   "subject": "universal-history",
+   "subject": "world-history",
    "title": {
     "en": "Imperialism and colonialism: Europe divides the world",
     "local": "Imperialismo y colonialismo: el reparto europeo del mundo"
@@ -64617,7 +74446,7 @@ window.WORLD = {
   {
    "id": "mx-guerras-del-opio",
    "country": "MX",
-   "subject": "universal-history",
+   "subject": "world-history",
    "title": {
     "en": "The Opium Wars: Western penetration of China and the nationalist awakening",
     "local": "Guerra del opio: la penetración occidental en China y el despertar nacionalista"
@@ -64667,7 +74496,7 @@ window.WORLD = {
   {
    "id": "mx-spanish-american-war",
    "country": "MX",
-   "subject": "universal-history",
+   "subject": "world-history",
    "title": {
     "en": "The Spanish-American War: US intervention in Cuba and the Philippines",
     "local": "Guerra hispanoamericana: la intervención de Estados Unidos en Cuba y Filipinas"
@@ -64717,7 +74546,7 @@ window.WORLD = {
   {
    "id": "mx-dominacion-africa",
    "country": "MX",
-   "subject": "universal-history",
+   "subject": "world-history",
    "title": {
     "en": "The domination of Africa: a partition without the Africans",
     "local": "Dominación de África: un reparto sin los africanos"
@@ -64761,7 +74590,7 @@ window.WORLD = {
   {
    "id": "mx-wwi-catastrophe",
    "country": "MX",
-   "subject": "universal-history",
+   "subject": "world-history",
    "title": {
     "en": "World War I: the great war that no one won",
     "local": "Primera Guerra Mundial: la gran guerra que nadie ganó"
@@ -64809,7 +74638,7 @@ window.WORLD = {
   {
    "id": "mx-versailles-flawed-peace",
    "country": "MX",
-   "subject": "universal-history",
+   "subject": "world-history",
    "title": {
     "en": "The Peace of Versailles and the League of Nations: an unstable peace",
     "local": "Paz de Versalles y Liga de las Naciones: una paz inestable"
@@ -64895,7 +74724,10 @@ window.WORLD = {
     "url": "https://libros.conaliteg.gob.mx/TB6HA.htm",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "alignment": {
+    "global_key": "european-union"
+   }
   },
   {
    "id": "mx-hdi-creation",
@@ -64978,7 +74810,10 @@ window.WORLD = {
     "url": "https://libros.conaliteg.gob.mx/TB6HA.htm",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "alignment": {
+    "global_key": "rwandan-genocide-1994"
+   }
   },
   {
    "id": "mx-kosovo-war",
@@ -65281,7 +75116,8 @@ window.WORLD = {
    "emphasis": 4,
    "framing_notes": "The war itself is compressed — Guernica, foreign meddling, Franco's totalitarian victory — while Mexico's asylum is told with visible pride and in the first person ('Nuestro país abrió sus puertas'); the follow-up activity even sends students to historical novels about the Falange era. Cárdenas's welcome, the Mexique children and the Casa de España→Colegio de México lineage make this the bloque's one moment where Mexico steps into world history as a protagonist, and a generous one.",
    "alignment": {
-    "wikidata": "Q10859"
+    "wikidata": "Q10859",
+    "global_key": "spanish-civil-war"
    },
    "source": {
     "title": "Historia Universal Contemporánea (Telebachillerato Comunitario, SEP) — Comprendes el movimiento de la Revolución Rusa y de los gobiernos totalitarios en el devenir mundial / Analizas la crisis económica de 1929 y la trascendencia de la Segunda Guerra Mundial (I)",
@@ -65337,7 +75173,10 @@ window.WORLD = {
     "url": "https://libros.conaliteg.gob.mx/TB6HA.htm",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "alignment": {
+    "global_key": "great-depression"
+   }
   },
   {
    "id": "mx-wwii-1939-1945",
@@ -65639,8 +75478,11 @@ window.WORLD = {
    "emphasis": 4,
    "framing_notes": "The revolution is told sympathetically — poverty against casinos, Batista's totalitarianism — and Mexico's own soil is part of the story: Castro's group trained and forged its alliances 'en tierra mexicana', and his figure is said to still travel the continent. Unique details: the book dates the missiles to 1961, folds the Bay of Pigs landing into the missile narrative, and calls the bay 'territorio de ellos [the US] en Cuba'; Kennedy's naval blockade is absent and the crisis is resolved by diplomats. A later section marks the 1962 crisis as 'el momento crucial' that began the Cold War's cooling.",
    "alignment": {
-    "global_key": "cold-war",
-    "wikidata": "Q8683"
+    "global_key": "cuban-missile-crisis",
+    "wikidata": "Q8683",
+    "also": [
+     "cold-war"
+    ]
    },
    "source": {
     "title": "Historia Universal Contemporánea (Telebachillerato Comunitario, SEP) — Analizas la crisis económica de 1929 y la trascendencia de la Segunda Guerra Mundial (II) / Explicas el proceso de desarrollo histórico de la Guerra Fría",
@@ -65690,8 +75532,11 @@ window.WORLD = {
    "emphasis": 4,
    "framing_notes": "An anticolonial telling: the war begins with French colonialism, not with US involvement; the book puts 'seguridad nacional' and 'apoyar al régimen democrático de Saigón' in scare quotes and calls Diem's regime a 'gobierno títere'. US defeat is explained by guerrilla resistance, civilian deaths, napalm and domestic opposition; Vietnamese losses are counted in devastated, unsowable fields and orphans. Unique: the 1960s American counterculture — mítines, flowers, drugs — enters world history here, as a consequence of this war.",
    "alignment": {
-    "global_key": "cold-war",
-    "wikidata": "Q8683"
+    "global_key": "vietnam-war",
+    "wikidata": "Q8683",
+    "also": [
+     "cold-war"
+    ]
    },
    "source": {
     "title": "Historia Universal Contemporánea (Telebachillerato Comunitario, SEP) — Analizas la crisis económica de 1929 y la trascendencia de la Segunda Guerra Mundial (II) / Explicas el proceso de desarrollo histórico de la Guerra Fría",
@@ -76456,7 +86301,10 @@ window.WORLD = {
     "url": "https://openstax.org/details/books/us-history",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "alignment": {
+    "global_key": "english-revolution-1688"
+   }
   },
   {
    "id": "us-locke-two-treatises",
@@ -76498,7 +86346,12 @@ window.WORLD = {
     "url": "https://openstax.org/details/books/us-history",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "alignment": {
+    "also": [
+     "english-revolution-1688"
+    ]
+   }
   },
   {
    "id": "us-stono-rebellion",
@@ -82559,7 +92412,8 @@ window.WORLD = {
     "locator": "468"
    },
    "themes": [
-    "justice-cry"
+    "justice-cry",
+    "immigrant-exclusion"
    ],
    "emphasis": 4,
    "framing_notes": "The textbook emphasizes the racist motivations behind the Chinese Exclusion Act and the violence Chinese immigrants faced, such as the Rock Springs riot. It also notes the irony that Chinese laborers helped build the railroads but were then excluded. The narrative is critical of U.S. policy and highlights the immigrants' agency through benevolent associations.",
@@ -82572,9 +92426,6 @@ window.WORLD = {
     "kind": "official-textbook"
    },
    "status": "verified",
-   "themes_proposed": [
-    "immigrant-exclusion"
-   ],
    "about": [
     "CN"
    ]
@@ -86125,7 +95976,10 @@ window.WORLD = {
     "url": "https://openstax.org/details/books/us-history",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "alignment": {
+    "global_key": "great-depression"
+   }
   },
   {
    "id": "us-hoover-failed-response",
@@ -86211,7 +96065,12 @@ window.WORLD = {
     "url": "https://openstax.org/details/books/us-history",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "alignment": {
+    "also": [
+     "great-depression"
+    ]
+   }
   },
   {
    "id": "us-human-toll-depression",
@@ -86257,7 +96116,12 @@ window.WORLD = {
     "url": "https://openstax.org/details/books/us-history",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "alignment": {
+    "also": [
+     "great-depression"
+    ]
+   }
   },
   {
    "id": "us-failure-relief",
@@ -88508,7 +98372,10 @@ window.WORLD = {
    "emphasis": 5,
    "framing_notes": "The Bay of Pigs is named a 'disaster' without excuse-making; the Missile Crisis, by contrast, is framed as Kennedy's finest hour, his 'steely performance.' The secret Turkey missile trade is disclosed but described as kept from the public at the time — the chapter shows the private deal, not only the public victory.",
    "alignment": {
-    "global_key": "cold-war"
+    "global_key": "cuban-missile-crisis",
+    "also": [
+     "cold-war"
+    ]
    },
    "source": {
     "title": "U.S. History (OpenStax) (Ch. 29, pp. 791-804)",
@@ -89618,7 +99485,12 @@ window.WORLD = {
     "url": "https://openstax.org/details/books/us-history",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "alignment": {
+    "also": [
+     "vietnam-war"
+    ]
+   }
   },
   {
    "id": "us-paris-accords-fall-of-saigon-1973-1975",
@@ -90118,8 +99990,11 @@ window.WORLD = {
    "emphasis": 5,
    "framing_notes": "The textbook treats the end of the Cold War as a peaceful victory for American-led democracy, emphasizing Bush's measured response and the role of grassroots movements. It downplays any direct US role in causing the collapse, focusing instead on internal Soviet reforms.",
    "alignment": {
-    "global_key": "cold-war",
-    "wikidata": "Q8683"
+    "global_key": "berlin-wall",
+    "wikidata": "Q8683",
+    "also": [
+     "cold-war"
+    ]
    },
    "source": {
     "title": "U.S. History (OpenStax) (pp. 864-882)",
@@ -90175,6 +100050,9 @@ window.WORLD = {
     "kind": "official-textbook"
    },
    "status": "verified",
+   "alignment": {
+    "global_key": "gulf-war-1991"
+   },
    "about": [
     "IR"
    ]
@@ -90353,7 +100231,10 @@ window.WORLD = {
     "url": "https://openstax.org/details/books/us-history",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "alignment": {
+    "global_key": "september-11-2001"
+   }
   },
   {
    "id": "us-war-in-afghanistan",
@@ -90396,7 +100277,12 @@ window.WORLD = {
     "url": "https://openstax.org/details/books/us-history",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "alignment": {
+    "also": [
+     "september-11-2001"
+    ]
+   }
   },
   {
    "id": "us-invasion-of-iraq",
@@ -90489,7 +100375,12 @@ window.WORLD = {
     "url": "https://openstax.org/details/books/us-history",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "alignment": {
+    "also": [
+     "september-11-2001"
+    ]
+   }
   },
   {
    "id": "us-hurricane-katrina",
@@ -90676,7 +100567,10 @@ window.WORLD = {
     "url": "https://openstax.org/details/books/us-history",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "alignment": {
+    "global_key": "marriage-equality"
+   }
   },
   {
    "id": "us-kyoto-protocol-denial",
@@ -95389,7 +105283,10 @@ window.WORLD = {
     "url": "https://openstax.org/details/books/world-history-volume-1",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "alignment": {
+    "global_key": "roman-republic-founding"
+   }
   },
   {
    "id": "us-roman-republic-institutions",
@@ -98273,7 +108170,10 @@ window.WORLD = {
     "url": "https://openstax.org/details/books/world-history-volume-1",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "alignment": {
+    "global_key": "edict-of-milan"
+   }
   },
   {
    "id": "us-constantinople-founded-330",
@@ -99282,7 +109182,10 @@ window.WORLD = {
     "url": "https://openstax.org/details/books/world-history-volume-1",
     "kind": "commercial-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "alignment": {
+    "global_key": "pact-of-umar"
+   }
   },
   {
    "id": "us-wh1-11-first-fitna-umayyads",
@@ -105533,7 +115436,7 @@ window.WORLD = {
   {
    "id": "us-great-man-theory-debate",
    "country": "US",
-   "subject": "historiography",
+   "subject": "world-history",
    "title": {
     "en": "The Great Man Theory vs. Tolstoy's Mass History",
     "local": ""
@@ -105576,7 +115479,7 @@ window.WORLD = {
   {
    "id": "us-social-history-1960s",
    "country": "US",
-   "subject": "historiography",
+   "subject": "world-history",
    "title": {
     "en": "Rise of Social History in the 1960s",
     "local": ""
@@ -107579,6 +117482,11 @@ window.WORLD = {
     "kind": "official-textbook"
    },
    "status": "verified",
+   "alignment": {
+    "also": [
+     "pact-of-umar"
+    ]
+   },
    "about": [
     "TR"
    ]
@@ -108777,7 +118685,10 @@ window.WORLD = {
     "url": "https://openstax.org/details/books/world-history-volume-2",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "alignment": {
+    "global_key": "treaty-of-tordesillas"
+   }
   },
   {
    "id": "us-cortes-conquest-aztec-mexico-1519-1521",
@@ -111096,7 +121007,10 @@ window.WORLD = {
     "url": "https://openstax.org/details/books/world-history-volume-2",
     "kind": "commercial-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "alignment": {
+    "global_key": "italian-unification"
+   }
   },
   {
    "id": "us-wh-german-unification-bismarck-prussia-1871",
@@ -111137,7 +121051,10 @@ window.WORLD = {
     "url": "https://openstax.org/details/books/world-history-volume-2",
     "kind": "commercial-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "alignment": {
+    "global_key": "german-unification-1871"
+   }
   },
   {
    "id": "us-wh-liberalism-john-stuart-mill-individual-rights-1859",
@@ -114274,7 +124191,12 @@ window.WORLD = {
     "url": "https://openstax.org/details/books/world-history-volume-2",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "alignment": {
+    "also": [
+     "german-unification-1871"
+    ]
+   }
   },
   {
    "id": "us-wh2-dreadnought-naval-race-1906",
@@ -115747,7 +125669,10 @@ window.WORLD = {
     "title": "World History Volume 2 (OpenStax)",
     "url": "https://openstax.org/details/books/world-history-volume-2"
    },
-   "status": "verified"
+   "status": "verified",
+   "alignment": {
+    "global_key": "soviet-great-terror"
+   }
   },
   {
    "id": "us-great-depression-crash-1929",
@@ -115892,7 +125817,8 @@ window.WORLD = {
    "status": "verified",
    "alignment": {
     "also": [
-     "wwii"
+     "wwii",
+     "spanish-civil-war"
     ]
    }
   },
@@ -118308,7 +128234,10 @@ window.WORLD = {
     "url": "https://openstax.org/details/books/world-history-volume-2",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "alignment": {
+    "global_key": "vietnam-war"
+   }
   },
   {
    "id": "us-wh-diem-ngo-dinh-south-vietnam-dictatorship",
@@ -118353,7 +128282,10 @@ window.WORLD = {
     "url": "https://openstax.org/details/books/world-history-volume-2",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "alignment": {
+    "global_key": "vietnam-war"
+   }
   },
   {
    "id": "us-wh-great-leap-forward-famine",
@@ -118400,6 +128332,9 @@ window.WORLD = {
     "kind": "official-textbook"
    },
    "status": "verified",
+   "alignment": {
+    "global_key": "great-leap-forward"
+   },
    "about": [
     "CN"
    ]
@@ -118912,7 +128847,10 @@ window.WORLD = {
    "emphasis": 4,
    "framing_notes": "The wall is framed as an admission of communist failure — a barrier built to stop flight, not entry — and the chapter does not present the East German/Soviet case (that West Berlin was a capitalist enclave inside their territory) except to note the 'prosperity' that provoked the crisis. The tank standoff is told as a near-miss defused by quiet diplomacy rather than victory for either side. Divergence-watch: China's unit narrates the same years as 'The Berlin Crises: From Blockade to Wall (1948-1961)' (cn-berlin-crises-blockade-to-wall); Mexico and Greece both carry the wall's 1989 fall (mx-fall-of-berlin-wall, gr-berlin-wall-fall) as its own event, distinct from this 1961 construction/standoff moment.",
    "alignment": {
-    "global_key": "cold-war"
+    "global_key": "berlin-wall",
+    "also": [
+     "cold-war"
+    ]
    },
    "source": {
     "title": "World History Volume 2 (OpenStax) (Ch. 14, pp. 598-609)",
@@ -119005,7 +128943,10 @@ window.WORLD = {
    "emphasis": 5,
    "framing_notes": "Kennedy is framed as restrained and deliberate, choosing negotiation over invasion; the chapter names the U.S. missiles in Turkey as the quid pro quo but only after building the drama around the Soviet missiles 'aimed at the United States,' without dwelling on the symmetry. The submarine near-launch is included as its own moment of dread, distinct from Kennedy's decisions. It also notes the crisis's effect inside the communist world: Khrushchev's climbdown weakened his position at home (he was ousted two years later) and strengthened Mao's case that Moscow had gone soft (China and the USSR had split by this point over Khrushchev's de-Stalinization and his refusal to arm China with nuclear weapons — the chapter's own next section, 'The Sino-Soviet Split,' not separately promoted here under the unit's 8-event cap). Divergence-watch: China, Japan, and Mexico all carry their own Cuban Missile Crisis events (cn-cuban-missile-crisis, jp-cuban-missile-crisis, mx-cuban-revolution-missile-crisis), all with empty themes rather than a heroic framing — the shared instinct across lanes is to let the ten days of dread speak without an added moral. Intra-lane: fused with the Bay of Pigs in the national-history book's us-cuba-bay-of-pigs-missile-crisis. The chapter's closing Latin America paragraphs, also not separately promoted here, cover a 1965 U.S. troop landing in the Dominican Republic and a 1973 CIA-backed coup that killed Salvador Allende and installed Augusto Pinochet in Chile — both restoration candidates for a future pass.",
    "alignment": {
-    "global_key": "cold-war"
+    "global_key": "cuban-missile-crisis",
+    "also": [
+     "cold-war"
+    ]
    },
    "source": {
     "title": "World History Volume 2 (OpenStax) (Ch. 14, pp. 598-609)",
@@ -119053,7 +128994,10 @@ window.WORLD = {
    "emphasis": 4,
    "framing_notes": "The chapter states outright, in its own narrative voice rather than as a later-revealed controversy, that the triggering incident 'most likely did not take place' — an unusually blunt admission for the resolution that authorized the war's escalation. Intra-lane: the national-history book covers the same resolution as us-gulf-of-tonkin-1964; this world-history telling folds it into a wider Cold War-in-Asia narrative that opens with the Diem assassination, which the national-history version treats separately.",
    "alignment": {
-    "global_key": "cold-war"
+    "global_key": "vietnam-war",
+    "also": [
+     "cold-war"
+    ]
    },
    "source": {
     "title": "World History Volume 2 (OpenStax) (Ch. 14, pp. 598-609)",
@@ -119104,7 +129048,10 @@ window.WORLD = {
     "url": "https://openstax.org/details/books/world-history-volume-2",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "alignment": {
+    "global_key": "vietnam-war"
+   }
   },
   {
    "id": "us-wh-cambodian-genocide-khmer-rouge",
@@ -119234,7 +129181,10 @@ window.WORLD = {
     "url": "https://openstax.org/details/books/world-history-volume-2",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "alignment": {
+    "global_key": "apartheid-end-1994"
+   }
   },
   {
    "id": "us-wh-soviet-invasion-afghanistan-1979",
@@ -119327,6 +129277,9 @@ window.WORLD = {
     "kind": "official-textbook"
    },
    "status": "verified",
+   "alignment": {
+    "global_key": "iranian-revolution-1979"
+   },
    "about": [
     "IR"
    ]
@@ -119452,7 +129405,10 @@ window.WORLD = {
    "emphasis": 5,
    "framing_notes": "Stresses the peacefulness of 1989 as the point of the story — 'Soviet tanks did not roll through the streets' — in deliberate contrast to Hungary 1956, Prague 1968, and the Berlin standoff of 1961 narrated earlier in this same chapter, though the book never states the contrast directly. Gorbachev is treated sympathetically, his reforms framed as well-intentioned even as they backfired into Soviet collapse, rather than as capitulation. Divergence-watch: Greece's own telling of this event (gr-berlin-wall-fall) is also tagged unification, for German reunification specifically; Mexico's (mx-fall-of-berlin-wall) is tagged reform and critical-eye instead, closer to this book's own Gorbachev-centered emphasis.",
    "alignment": {
-    "global_key": "cold-war"
+    "global_key": "berlin-wall",
+    "also": [
+     "cold-war"
+    ]
    },
    "source": {
     "title": "World History Volume 2 (OpenStax) (Ch. 14, pp. 598-615)",
@@ -119612,7 +129568,10 @@ window.WORLD = {
     "url": "https://openstax.org/details/books/world-history-volume-2",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "alignment": {
+    "global_key": "european-union"
+   }
   },
   {
    "id": "us-wh-nafta-implementation",
@@ -120340,7 +130299,10 @@ window.WORLD = {
     "url": "https://openstax.org/details/books/world-history-volume-2",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "alignment": {
+    "global_key": "september-11-2001"
+   }
   },
   {
    "id": "us-wh-iraq-war-2003-wmd",
@@ -120607,7 +130569,10 @@ window.WORLD = {
     "url": "https://openstax.org/details/books/world-history-volume-2",
     "kind": "official-textbook"
    },
-   "status": "verified"
+   "status": "verified",
+   "alignment": {
+    "global_key": "rwandan-genocide-1994"
+   }
   },
   {
    "id": "us-wh-global-north-south-resource-curse",
@@ -121359,6 +131324,159 @@ window.WORLD = {
    "wikidata": "Q144334",
    "title": "The printed book",
    "note": "China traces one chain from Cai Lun through Bi Sheng to Gutenberg; the US teaches the Diamond Sutra; Greece and India teach Gutenberg's press — and what cheap books did to authority everywhere."
+  },
+  {
+   "key": "european-union",
+   "kind": "event",
+   "wikidata": "Q458",
+   "title": "The European Union",
+   "note": "France teaches the construction it co-led — Maastricht, the euro, the 2004 enlargement, Brexit's rupture; Greece teaches the community it petitioned to join; Mexico and the US teach, from outside, a new kind of power invented in treaty rooms."
+  },
+  {
+   "key": "september-11-2001",
+   "kind": "event",
+   "wikidata": "Q10806",
+   "title": "September 11, 2001",
+   "note": "Three books teach the same morning: the US as its own wound and the wars that followed; France as the day the post-Cold-War order cracked; Greece as terror arriving at the center of the world."
+  },
+  {
+   "key": "berlin-wall",
+   "kind": "event",
+   "wikidata": "Q5086",
+   "title": "The Berlin Wall",
+   "note": "Raised in one telling and torn down in six. China teaches the blockade that hardened into a wall; France teaches the night it rose in 1961 and the night it opened; the US, Mexico and Greece teach the fall as the Cold War's ending made visible."
+  },
+  {
+   "key": "great-leap-forward",
+   "kind": "event",
+   "wikidata": "Q58715",
+   "title": "The Great Leap Forward",
+   "note": "France and the US teach the famine and its tens of millions of dead. China's own book teaches 'serious setbacks' and the adjustment that followed. The distance between those tellings is part of the record."
+  },
+  {
+   "key": "vietnam-war",
+   "kind": "event",
+   "wikidata": "Q8740",
+   "title": "The Vietnam War",
+   "note": "The US teaches escalation, Tet, and a war that undid a presidency; France teaches a war that began in its own lost Indochina; Mexico teaches the Cold War turned hot in the third world."
+  },
+  {
+   "key": "cuban-missile-crisis",
+   "kind": "event",
+   "wikidata": "Q128160",
+   "title": "The Cuban Missile Crisis, 1962",
+   "note": "Five books hold their breath through the same thirteen days — the US at the brink it chose, Mexico closest to the missiles, China and Japan watching the superpowers, France reading bipolarity at its peak."
+  },
+  {
+   "key": "italian-unification",
+   "kind": "event",
+   "wikidata": "Q51122",
+   "title": "The Unification of Italy",
+   "note": "Italy is made in four books: the US teaches Mazzini's dream and Garibaldi's thousand; Greece watches Rome fall to the new kingdom in 1871; Ethiopia files it among the unifications that made new powers; France teaches the price it charged — Nice and Savoie."
+  },
+  {
+   "key": "german-unification-1871",
+   "kind": "event",
+   "wikidata": "Q154705",
+   "title": "The Unification of Germany, 1871",
+   "note": "Bismarck's empire is proclaimed at Versailles in five tellings — Greece names the hall, France the humiliation that would fester into 1914, Japan reaches it through the Grimms' dictionary of one language, Ethiopia and the US through blood and iron."
+  },
+  {
+   "key": "gulf-war-1991",
+   "kind": "event",
+   "wikidata": "Q37643",
+   "title": "The Gulf War, 1991",
+   "note": "Mexico and the US teach the same hundred hours — one as the world's first televised coalition war, the other as the superpower moment after the Wall."
+  },
+  {
+   "key": "apartheid-end-1994",
+   "kind": "event",
+   "wikidata": "Q11409",
+   "title": "The End of Apartheid, 1994",
+   "note": "Three books teach the queue to the ballot box: the US inside its human-rights arc, Japan as the century's late justice, France as the world event of 1994. Mandela's name is the same in all of them."
+  },
+  {
+   "key": "great-depression",
+   "kind": "event",
+   "wikidata": "Q8698",
+   "title": "The Great Depression",
+   "note": "One crash, six ledgers: the US teaches its own broken decade; France teaches the crisis that reached it late and stayed; Greece, Mexico, Ethiopia and Japan teach what happens to the periphery when the center fails — in Japan's book, the road that led to war."
+  },
+  {
+   "key": "rwandan-genocide-1994",
+   "kind": "event",
+   "wikidata": "Q131297",
+   "title": "The Genocide against the Tutsi, 1994",
+   "note": "Three books teach the hundred days the world looked away — the US and Mexico as the era's moral failure, France naming it among the disorders of the new world order."
+  },
+  {
+   "key": "treaty-of-tordesillas",
+   "kind": "event",
+   "wikidata": "Q180897",
+   "title": "The Treaty of Tordesillas, 1494",
+   "note": "A world divided by a meridian none of its peoples drew: the US and France teach the pope's line as the charter of empire; China teaches the toll of the conquests that line licensed."
+  },
+  {
+   "key": "english-revolution-1688",
+   "kind": "event",
+   "wikidata": "Q189508",
+   "title": "The English Revolutions, 1640–1688",
+   "note": "France and the US teach 1688 as the bloodless founding of parliamentary liberty; China teaches one long bourgeois revolution from 1640 to 1688 — same island, different arc."
+  },
+  {
+   "key": "spanish-civil-war",
+   "kind": "event",
+   "wikidata": "Q10859",
+   "title": "The Spanish Civil War",
+   "note": "France teaches the war next door that Europe's democracies watched with folded hands; Mexico teaches the republic it sheltered — the exiles who arrived carrying Spain in suitcases."
+  },
+  {
+   "key": "soviet-great-terror",
+   "kind": "event",
+   "wikidata": "Q187650",
+   "title": "The Great Terror",
+   "note": "France teaches the Moscow trials as totalitarianism perfecting itself; the US teaches the purges alongside collectivization and the Holodomor — the state devouring its own."
+  },
+  {
+   "key": "pact-of-umar",
+   "kind": "event",
+   "wikidata": "Q17001895",
+   "title": "The Pact of Umar",
+   "note": "France and the US quote overlapping clauses of the same document — protection and constraint in one text; both books use it to teach how conquerors and conquered learned to live in one city."
+  },
+  {
+   "key": "roman-republic-founding",
+   "kind": "event",
+   "wikidata": "Q17167",
+   "title": "The Roman Republic Is Founded",
+   "note": "Three books expel the same king: Greece and France teach the republic's invention as the ancestor of their own; the US teaches the model its founders kept in their pockets."
+  },
+  {
+   "key": "edict-of-milan",
+   "kind": "event",
+   "wikidata": "Q180764",
+   "title": "Constantine and the Edict of Milan, 313",
+   "note": "Four books teach the empire changing gods — Greece and Iran both teach Constantine's turn, France teaches christianisation as the ancient world's hinge, the US teaches the conversion of 312 and what it legalized."
+  },
+  {
+   "key": "iranian-revolution-1979",
+   "kind": "event",
+   "wikidata": "Q126065",
+   "title": "The Iranian Revolution, 1979",
+   "note": "Iran teaches its own victory — the Republic founded on faith; the US and France teach the year the region's order overturned. Distinct from the hostage-crisis thread: the revolution itself, not the embassy."
+  },
+  {
+   "key": "three-orders-society",
+   "kind": "event",
+   "wikidata": "Q657326",
+   "title": "A Society of Three Orders",
+   "note": "India teaches the French priests who invented the idea — those who pray, fight, and work; France teaches the society that lived inside it until 1789. The ideology's birth and its long life, told from two continents."
+  },
+  {
+   "key": "marriage-equality",
+   "kind": "spirit",
+   "title": "Marriage Equality",
+   "note": "Two books reach the same year from different roads: France legislates le mariage pour tous in May 2013; a month later the US Supreme Court strikes down DOMA. Different mechanisms, one widening of the word 'family'."
   }
  ],
  "mined": {

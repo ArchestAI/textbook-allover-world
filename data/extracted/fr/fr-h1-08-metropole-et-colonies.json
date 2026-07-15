@@ -1,0 +1,331 @@
+{
+ "_note": "LLM-DRAFT extraction by deepseek/deepseek-v4-flash; mechanically validated (quotes verbatim, vocab, schema) on the first round — the cleanest FR draft of the batch. Tier-3 audited by Claude (A5, 2026-07-15): the biggest fix was the Ferry-Clemenceau debate event — its lone quote showed ONLY the pro-colonial 'races supérieures' doctrine (itself relayed inside Clemenceau's OWN 30 July 1885 speech, the chapter's sole document here, not a separate Ferry text), silently dropping Clemenceau's immediate rebuttal that follows in the SAME document; extended the quote to include his 'primauté de la force sur le droit' line so the 'debate' the title promises is actually visible. Swapped three other quotes for material later/elsewhere in the SAME cited document that better serves the event: Fashoda (the drier 'on sait le reste' line, for the vivid 'coin d'un bois' simile on English bad faith), Code de l'indigénat (Depincé's pro-Code sentence, which cuts off before completing its own logic within the 2-sentence budget, for Larcher's self-contained liberty-equality-fraternity rebuttal), and Madagascar (Gallieni's 1899 'association' speech — a LATER, unrelated governance document — for the chapter's own Repères sentence on Queen Ranavalona III's actual deposition and exile, which the drafter's summary described but never quoted; the Gallieni line is kept as framing_notes color, correctly re-dated). Extended the Saigon quote with the passage's own sharper line on colonial hierarchy ('l'indigène' met with the 'insolence bienveillante de conquérants'). Removed outside-knowledge insertions: 'Portugal' as a named Berlin Conference power (the chapter only ever says 'ces puissances') and invented first names 'Jean-Baptiste' Marchand / 'Horatio' Kitchener (the chapter names neither; it does give 'Herbert' Kitchener, now used). Added a 7th event, Colonization Contested (Cours 4), entirely unsampled by the drafter despite being the chapter's own dedicated lesson on resistance — Béhanzin and Samory Touré's armed resistance, the 1871 el-Mokrani and Kanak revolts, metropolitan liberal/socialist opposition, and Hubertine Auclert's 1900 pamphlet demanding Algerians a place in Parliament (the SAME Auclert who organized France's 1880 women's tax strike, taught in this book's Ch. 7 — a throughline worth noting). Theme fixes: dropped 'power-hunger' from Fashoda for 'defeat-reckoning' (a humiliation-remembered story, not a tyrant warning); dropped 'heroism' from Madagascar (unclear whose heroism, given the event is now anchored on the queen's exile), leaving it themeless rather than forced. source.kind corrected to commercial-textbook; source.title given the chapter's page range; date display fields anglicized; Ferry-Clemenceau's precision corrected from 'year' to 'day' (the exact date is given). status: verified.",
+ "extractor": {
+  "provider": "deepseek",
+  "model": "deepseek-v4-flash",
+  "attempts": [
+   {
+    "round": 0,
+    "usage": {
+     "prompt_tokens": 16910,
+     "completion_tokens": 7999,
+     "total_tokens": 24909,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 4721
+     },
+     "prompt_cache_hit_tokens": 384,
+     "prompt_cache_miss_tokens": 16526
+    },
+    "secs": 62.8,
+    "problems": []
+   }
+  ]
+ },
+ "events": [
+  {
+   "id": "fr-ferry-clemenceau-debate",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "The Republican Debate on Colonial Expansion (Ferry vs. Clemenceau, 1885)",
+    "local": "Le débat républicain sur l'expansion coloniale (Ferry contre Clemenceau, 1885)"
+   },
+   "date": {
+    "start": 1885,
+    "precision": "day",
+    "display": "30 July 1885"
+   },
+   "location": [
+    "Chamber of Deputies, Paris"
+   ],
+   "actors": [
+    "Jules Ferry",
+    "Georges Clemenceau"
+   ],
+   "summary_as_taught": "The textbook presents the 1885 parliamentary debate as a foundational moment of France's colonial policy. Jules Ferry justified expansion with economic needs, national grandeur, and a 'civilizing mission,' while Clemenceau condemned it as a violation of the rights of 'inferior races.' The chapter highlights how this debate shaped republican colonialism, balancing ideology and power.",
+   "quote": {
+    "text": "Les races supérieures ont sur les races inférieures un droit qu'elles exercent et ce droit, par une transformation particulière, est en même temps un devoir de civilisation. […] Je ne veux pas juger au fond la thèse qui a été apportée ici et qui n'est autre chose que la proclamation de la primauté de la force sur le droit.",
+    "translation_en": "Superior races have over inferior races a right that they exercise, and this right, by a particular transformation, is at the same time a duty of civilization. [...] I do not wish to judge the substance of the thesis presented here, which is nothing other than the proclamation of the primacy of force over right.",
+    "locator": "Cours — Les conquêtes coloniales (1870-1914) — https://www.lelivrescolaire.fr/page/6990724 (Doc. 2, manuel p. 226)"
+   },
+   "themes": [
+    "justice-cry"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter frames the debate as a split within republicans, not as a critique of colonialism itself. Clemenceau's speech is the chapter's ONLY document here — Ferry's 'superior races' doctrine survives solely as Clemenceau's own paraphrase, on his way to rejecting it as 'nothing other than the primacy of force over right.' The narrative emphasizes that colonial expansion ultimately prevailed regardless.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 8 — Métropole et colonies (pp. 222-240)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "1re",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-berlin-conference",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "The Berlin Conference and the Partition of Africa (1884-1885)",
+    "local": "La conférence de Berlin et le partage de l'Afrique (1884-1885)"
+   },
+   "date": {
+    "start": 1884,
+    "end": 1885,
+    "precision": "year",
+    "display": "1884-1885"
+   },
+   "location": [
+    "Berlin, Germany"
+   ],
+   "actors": [
+    "European colonial powers"
+   ],
+   "summary_as_taught": "The textbook treats the Berlin Conference as the moment when European powers formalized the scramble for Africa. France participated in defining rules for colonization, resulting in the near-complete partitioning of the continent by 1914. The chapter emphasizes that this was a competitive process driven by powers still barely familiar with the continent they were dividing.",
+   "quote": {
+    "text": "Lors de la conférence de Berlin (1885), ces puissances définissent les règles de partage du continent africain, presque entièrement colonisé en 1914.",
+    "translation_en": "At the Berlin Conference (1885), these powers defined the rules for sharing the African continent, almost entirely colonized by 1914.",
+    "locator": "Cours — Les conquêtes coloniales (1870-1914) — https://www.lelivrescolaire.fr/page/6990724 (manuel p. 226)"
+   },
+   "themes": [],
+   "emphasis": 3,
+   "framing_notes": "The textbook presents the conference as a European affair driven by 'convoitises' (covetousness) for a continent it calls 'encore mal connue' (still little known) — the focus is on the diplomatic mechanism of partition, with no African party mentioned as present or consulted.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 8 — Métropole et colonies (pp. 222-240)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "1re",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-fashoda-crisis",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "The Fashoda Crisis (1898): A Franco-British Imperial Confrontation",
+    "local": "La crise de Fachoda (1898) : une confrontation impériale franco-britannique"
+   },
+   "date": {
+    "start": 1898,
+    "precision": "month",
+    "display": "September 1898"
+   },
+   "location": [
+    "Fashoda, Sudan"
+   ],
+   "actors": [
+    "Commandant Marchand",
+    "Herbert Kitchener",
+    "French government",
+    "British government"
+   ],
+   "summary_as_taught": "The chapter presents Fashoda as the peak of Franco-British imperial rivalry: Britain's Cairo-to-Cape railway ambition met France's own Dakar-to-Djibouti axis. French and British expeditions met in Sudan in September 1898, each claiming territory, leading to a crisis that nearly caused war and brought public opinion on both sides of the Channel to a fever pitch. The French government ultimately recalled Marchand, a humiliation that underscored Britain's dominance in Africa and fueled French resentment.",
+   "quote": {
+    "text": "Les Anglais, comme des gens rencontrés au coin d'un bois, nous cherchèrent la première querelle venue.",
+    "translation_en": "The English, like people met at the corner of a wood, picked with us the first quarrel that came along.",
+    "locator": "Point de passage — 1898 - Fachoda, le choc des impérialismes — https://www.lelivrescolaire.fr/page/6990733 (Doc. 4, manuel p. 228)"
+   },
+   "themes": [
+    "defeat-reckoning"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter uses contemporary sources to show the war scare and public anger on both sides — including a German rector's hope that France and Germany's 'two great Germanic races' might one day unite against 'the Anglo-Saxon races,' printed in the very same French press excerpt. It emphasizes France's diplomatic isolation and the need for allies, subtly linking to the alliances that would follow.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 8 — Métropole et colonies (pp. 222-240)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "1re",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-code-indigenat",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "The Code de l'Indigénat (1887): Legal Discrimination in the Colonies",
+    "local": "Le Code de l'indigénat (1887) : une discrimination légale dans les colonies"
+   },
+   "date": {
+    "start": 1887,
+    "precision": "year",
+    "display": "1887 (extended to all colonies)"
+   },
+   "location": [
+    "French colonies (Algeria, Africa, Indochina)"
+   ],
+   "actors": [
+    "Charles Depincé (defender)",
+    "Émile Larcher (critic)",
+    "French colonial administrators",
+    "indigenous populations"
+   ],
+   "summary_as_taught": "The textbook describes the Code de l'indigénat as a key tool of colonial domination that allowed administrators to punish 'natives' without trial for a list of 27 special infractions (from failing to pay taxes on time to disrespecting an official). It was justified as necessary for security but created a dual legal system, not abolished until 1946. The chapter stages an actual 1912 exchange between a defender, Charles Depincé, and a critic, Émile Larcher, in the same journal.",
+   "quote": {
+    "text": "On inscrit au fronton de nos monuments la devise républicaine liberté, égalité, fraternité. Mais on leur inflige l'internement, on les frappe de peines disciplinaires, on leur fait payer de lourds impôts.",
+    "translation_en": "We inscribe on the pediment of our monuments the republican motto liberty, equality, fraternity. But we subject them to internment, we strike them with disciplinary punishments, we make them pay heavy taxes.",
+    "locator": "Point de passage — 1887 - Le Code de l'indigénat est généralisé à toutes les colonies — https://www.lelivrescolaire.fr/page/6990753 (Doc. 4, manuel p. 232)"
+   },
+   "themes": [
+    "justice-cry"
+   ],
+   "emphasis": 5,
+   "framing_notes": "This is the chapter's most heavily documented topic (five separate primary sources: the actual 1875 Algiers infraction list, Depincé's defense, Larcher's rebuttal, and a petition from 51 French colonists themselves protesting the Code's abuses in Madagascar). Depincé's own argument is that conquest itself, not racial difference, grounds France's 'incontestable right' to rule as it sees fit — a claim Larcher answers by pointing directly at the gap between the Republic's own motto and its colonial practice.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 8 — Métropole et colonies (pp. 222-240)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "1re",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-saigon-colonial-city",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "Saïgon: A Model Colonial City (1859-1914)",
+    "local": "Saïgon, ville coloniale (1859-1914)"
+   },
+   "date": {
+    "start": 1859,
+    "end": 1914,
+    "precision": "decade",
+    "display": "1859-1914"
+   },
+   "location": [
+    "Saïgon, Cochinchina (southern Vietnam)"
+   ],
+   "actors": [
+    "French colonists",
+    "indigenous Vietnamese",
+    "Chinese residents of Saigon",
+    "Monseigneur Colombert (bishop)"
+   ],
+   "summary_as_taught": "Saïgon is presented as the 'pearl of the Far East,' a showcase of French colonial power. The chapter describes its architecture, such as the cathedral modeled on Notre-Dame de Paris, and its social segregation. It highlights the city's economic role and the exoticism that fascinated Europeans, while also noting the underlying domination.",
+   "quote": {
+    "text": "C'était une nuit de Saïgon, étincelante d'étoiles, chaude comme un jour d'été occidental. […] Européens, Français surtout, coudoyant l'indigène avec une insolence bienveillante de conquérants.",
+    "translation_en": "It was a night in Saigon, sparkling with stars, warm as a Western summer day. [...] Europeans, French above all, rubbing shoulders with the native with the benevolent insolence of conquerors.",
+    "locator": "Point de passage — Saïgon, ville coloniale — https://www.lelivrescolaire.fr/page/6990794 (Doc. 2, manuel p. 238)"
+   },
+   "themes": [
+    "critical-eye"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter uses a Goncourt Prize-winning novel (Claude Farrère's Les Civilisés, 1905) to evoke the atmosphere of Saïgon, but its own chosen excerpt is double-edged — 'the benevolent insolence of conquerors' is close to self-indictment. The bishop's 1880 inauguration speech for the cathedral is paired alongside it to show the religious register of the same 'civilizing' claim: only 24,000 Europeans lived across all of Annam, Tonkin and Cochinchina by 1913, concentrated in Saïgon and Hanoï.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 8 — Métropole et colonies (pp. 222-240)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "1re",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-madagascar-conquest",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "The Conquest of Madagascar and the Exile of Queen Ranavalona III (1883-1917)",
+    "local": "La conquête de Madagascar et l'exil de la reine Ranavalona III (1883-1917)"
+   },
+   "date": {
+    "start": 1883,
+    "end": 1917,
+    "precision": "year",
+    "display": "1883-1917"
+   },
+   "location": [
+    "Madagascar",
+    "Réunion",
+    "Algiers"
+   ],
+   "actors": [
+    "Queen Ranavalona III",
+    "General Gallieni"
+   ],
+   "summary_as_taught": "The chapter describes Madagascar's conquest as a violent process — among the examples the chapter gives of colonization producing 'massacres' and 'forced population displacement' — met with fierce local resistance. Queen Ranavalona III, the last sovereign, took the throne in 1883 while her country was already fighting the French; deposed in 1895 once Madagascar became a French colony under General Gallieni, she was exiled first to Réunion, then to Algiers, where she died in 1917. Her remains were only repatriated to Madagascar in 1938.",
+   "quote": {
+    "text": "La reine, déchue en 1895, est contrainte à l'exil à La Réunion, puis à Alger où elle meurt en 1917.",
+    "translation_en": "The queen, deposed in 1895, was forced into exile in Réunion, then in Algiers, where she died in 1917.",
+    "locator": "Cours — La colonisation contestée — https://www.lelivrescolaire.fr/page/6990806 (Repères, manuel p. 240)"
+   },
+   "themes": [],
+   "emphasis": 4,
+   "framing_notes": "The chapter focuses on the French perspective of conquest, but the queen's decades-long exile and the 1938 repatriation of her remains are recorded factually, without further comment — a quiet acknowledgment left for the reader to weigh. General Gallieni's own 1899 'association' speech to the Malagasy elsewhere in the chapter ('we call on all Malagasy to help us in the work of civilization and colonization') dates from after her deposition, addressed to the population she had ruled.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 8 — Métropole et colonies (pp. 222-240)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "1re",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-colonisation-contestee-resistances",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "Colonization Contested: Resistance at Home and in the Colonies",
+    "local": "La colonisation contestée"
+   },
+   "date": {
+    "start": 1871,
+    "end": 1911,
+    "precision": "era",
+    "display": "1871-1911"
+   },
+   "location": [
+    "France",
+    "Algeria",
+    "Dahomey",
+    "New Caledonia",
+    "Tunisia"
+   ],
+   "actors": [
+    "Béhanzin (King of Dahomey)",
+    "Samory Touré",
+    "Hubertine Auclert",
+    "the Jeunes Algériens movement",
+    "the Socialist International"
+   ],
+   "summary_as_taught": "Colonization faced opposition on multiple fronts. In the colonies, local sovereigns like King Béhanzin of Dahomey and Samory Touré in West Africa fought French troops to a temporary standstill, while rural uprisings against forced labor, taxation, and land seizure — the 1871 el-Mokrani revolt in Algeria and the 1871 Kanak revolt in New Caledonia among them — were suppressed. In the metropole, liberal economists questioned the cost of empire, socialists condemned imperialism as capitalism's 'highest stage,' and 'indigénophile' writers denounced colonial violence and racism. A new generation of colonized elites, educated in French schools, organized reformist movements like the Jeunes Algériens demanding equal rights; when reform failed, nationalist movements demanding independence grew, forcing Tunisia under a state of siege by 1911.",
+   "quote": {
+    "text": "Pourquoi les arabes, qui représentent par leur nombre le dixième des habitants de la France, n'auraient‑ils pas leur place au Parlement ? […] Leur exclusion politique, en les rabaissant socialement, les écrase économiquement.",
+    "translation_en": "Why should Arabs, who by their numbers represent a tenth of France's population, not have their place in Parliament? [...] Their political exclusion, by lowering them socially, crushes them economically.",
+    "locator": "Cours — La colonisation contestée — https://www.lelivrescolaire.fr/page/6990806 (Doc. 2, manuel p. 240)"
+   },
+   "themes": [
+    "justice-cry",
+    "liberation"
+   ],
+   "emphasis": 4,
+   "framing_notes": "This is the chapter's fullest airing of colonized and metropolitan opposition together — armed resistance, rural uprisings, socialist and liberal-economist critique, and the first stirrings of colonized nationalism are given their own numbered lesson, distinct from the more triumphal register of the chapter's first three lessons. The quoted author, Hubertine Auclert, is the same suffragist who organized France's 1880 tax strike for women's votes (taught in this book's Ch. 7) — here turning her advocacy toward Algerians' exclusion from Parliament, a notable throughline between two of this textbook's own justice movements. Divergence-watch: Béhanzin's and Samory Touré's resistance wars are, naturally, founding national narratives in their own countries' books; this chapter frames them only as 'temporary' setbacks for France.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 8 — Métropole et colonies (pp. 222-240)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "1re",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  }
+ ]
+}

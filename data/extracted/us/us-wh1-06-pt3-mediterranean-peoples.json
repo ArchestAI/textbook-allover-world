@@ -1,271 +1,365 @@
 {
-  "events": [
-    {
-      "id": "us-alexander-great-conquests",
-      "country": "US",
-      "subject": "world-history",
-      "title": {
-        "en": "Alexander the Great and his conquests"
-      },
-      "date": {
-        "start": -336,
-        "end": -323,
-        "precision": "year",
-        "display": "336–323 BCE"
-      },
-      "location": ["Macedon", "Persia", "Persepolis", "Babylon", "Egypt", "India"],
-      "actors": ["Alexander III", "Darius III", "Philip II"],
-      "summary_as_taught": "Philip II of Macedon built a formidable citizen infantry and secured the resources to challenge Persia, but was assassinated in 336 BCE; his twenty-year-old son Alexander III crushed immediate rebellions and carried out his father's war on Persia, destroying Darius III's forces at Issus and Gaugamela. In 330 BCE Alexander's forces sacked and burned Persepolis, 'the jewel of the Persian Empire' — an act the book devotes a full 'Dueling Voices' feature to, weighing the ancient account of a drunken party incited by a woman named Thaïs against the historian Arrian's claim of calculated revenge for Persia's destruction of Athens, and concluding that centuries later 'we may be able only to speculate' which is true. Alexander pressed on to the Indus River valley until his own exhausted troops mutinied, and died in Babylon in 323 BCE at thirty-three, probably from cumulative war injuries.",
-      "quote": {
-        "text": "Thousands of years later we may be able only to speculate about the cause of this catastrophic event.",
-        "locator": "p. 245"
-      },
-      "themes": ["heroism", "exploration"],
-      "emphasis": 5,
-      "framing_notes": "Unlike the other three tellings of this same conquest already in the corpus, this book takes no side on Persepolis: Greece's textbook (GR lane, gr-alexander-campaign) barely mentions the burning at all, listing Persepolis only among captured capitals while calling Alexander a 'far-sighted general of genius'; Iran's textbook (IR lane, ir-alexander-invasion-persepolis-fall) states flatly that Alexander gave 'his famous order' to burn it and ruled Iran 'with cruelty and violence'; China's textbook (CN lane, cn-alexander-conquers-persia) frames the whole campaign as the vehicle that 'carried Greek culture eastward.' This book alone stages the uncertainty itself as the lesson, asking students to weigh conflicting ancient sources rather than handing them a verdict.",
-      "source": {
-        "title": "World History, Volume 1: to 1500 (OpenStax) (pp. 242–259)",
-        "publisher": "OpenStax, Rice University",
-        "year": 2023,
-        "grade": "college",
-        "url": "https://openstax.org/details/books/world-history-volume-1",
-        "kind": "official-textbook"
-      },
-      "status": "verified",
-      "alignment": {
-        "global_key": "alexander-conquests"
-      }
-    },
-    {
-      "id": "us-hellenistic-kingdoms",
-      "country": "US",
-      "subject": "world-history",
-      "title": {
-        "en": "The division of Alexander's empire and the Hellenistic kingdoms"
-      },
-      "date": {
-        "start": -323,
-        "end": -31,
-        "precision": "year",
-        "display": "323–31 BCE"
-      },
-      "location": ["Alexandria", "Antioch", "Macedon", "Egypt", "Syria", "Bactria"],
-      "actors": ["Seleucus", "Ptolemy", "Antigonus", "Cleopatra VII"],
-      "summary_as_taught": "After Alexander's death, his generals fought the decades-long Wars of the Successors until three main kingdoms emerged: the Antigonids in Macedon and Greece, the Ptolemies in Egypt (who took the title of pharaoh to win local support), and the Seleucids across the former Persian heartland, who adopted Persian customs including honoring local gods. Royal marriages secured peace between these kingdoms, and in doing so gave elite women power unimaginable in Classical Greece — Ptolemy II installed his sister-wife Arsinoe as co-ruler, Cleopatra I ruled Egypt outright when her heirs were still children, and her descendant Cleopatra VII, the dynasty's last and most famous ruler, co-reigned with three siblings and a son by Julius Caesar. Alexandria, founded by Alexander himself, grew into the largest Hellenistic city, home to the Museon and its famous Library, while new 'mystery religions' like the cults of Isis and Mithras blended Greek and Eastern belief to offer ordinary people, no longer citizens of self-governing city-states, a private path to eternal life.",
-      "quote": {
-        "text": "In these Hellenistic kingdoms, where peace treaties and alliances could be secured through arranged marriages, elite women might achieve political power unimaginable in Classical Greece.",
-        "locator": "p. 247"
-      },
-      "themes": ["ethnic-fusion", "women-rising"],
-      "emphasis": 4,
-      "framing_notes": "The book draws a direct, explicit line from marriage-alliance diplomacy to real political power for named women rulers — a rare case of a structural cause (dynastic marriage) being credited for expanding, not just permitting, women's authority. It also frames the era's new mystery religions as compensation for lost political voice: without self-government, Greeks in Hellenistic cities 'turned to the search for personal happiness' instead.",
-      "source": {
-        "title": "World History, Volume 1: to 1500 (OpenStax) (pp. 242–259)",
-        "publisher": "OpenStax, Rice University",
-        "year": 2023,
-        "grade": "college",
-        "url": "https://openstax.org/details/books/world-history-volume-1",
-        "kind": "official-textbook"
-      },
-      "status": "verified"
-    },
-    {
-      "id": "us-roman-republic-founding",
-      "country": "US",
-      "subject": "world-history",
-      "title": {
-        "en": "The founding of the Roman Republic and Lucretia's Sacrifice"
-      },
-      "date": {
-        "start": -753,
-        "end": -509,
-        "precision": "year",
-        "display": "753–509 BCE (traditional founding to the Republic's declaration)"
-      },
-      "location": ["Rome"],
-      "actors": ["Romulus", "Lucretia", "Tarquin the Proud", "Sextus Tarquinius"],
-      "summary_as_taught": "Roman tradition held that Romulus and Remus founded Rome in 753 BCE, and that after a line of kings — the last three Etruscan — the king's son Sextus Tarquinius raped a virtuous Roman noblewoman, Lucretia. As the historian Livy records her own words to her husband and father, she forced their pledge to avenge her before killing herself with a hidden knife: 'though I acquit myself of the sin, I do not absolve myself from punishment; not in time to come shall ever unchaste woman live through the example of Lucretia.' Her death triggered the rebellion that expelled the last king in 509 BCE, when Rome declared itself a res publica, 'public thing' — government conducted in the open, answerable to law rather than to any one man's power.",
-      "quote": {
-        "text": "Yet my body only has been violated; my heart is guiltless, as death shall be my witness.",
-        "locator": "p. 251"
-      },
-      "themes": ["rule-of-law", "sacrifice"],
-      "emphasis": 4,
-      "framing_notes": "The book titles this its own subheading 'Lucretia's Sacrifice for Rome' and prints Livy's account in full as an 'In Their Own Words' primary source, then explicitly invites students to debate her motive — shame, self-assertion, or allegory for the monarchy's death — rather than settling on one reading. It also notes real archaeological support (a 1988-discovered Palatine Hill wall, Greek trade pottery) for at least a kernel of historicity behind the founding legends.",
-      "source": {
-        "title": "World History, Volume 1: to 1500 (OpenStax) (pp. 242–259)",
-        "publisher": "OpenStax, Rice University",
-        "year": 2023,
-        "grade": "college",
-        "url": "https://openstax.org/details/books/world-history-volume-1",
-        "kind": "official-textbook"
-      },
-      "status": "verified"
-    },
-    {
-      "id": "us-roman-republic-institutions",
-      "country": "US",
-      "subject": "world-history",
-      "title": {
-        "en": "Patricians, Plebeians, and the Struggle of the Orders"
-      },
-      "date": {
-        "start": -509,
-        "end": -287,
-        "precision": "year",
-        "display": "509–287 BCE"
-      },
-      "location": ["Rome"],
-      "actors": ["patricians", "plebeians", "tribunes", "the Senate"],
-      "summary_as_taught": "Early republican Rome split into two orders: patricians, who alone could hold office and sit in the Senate, and plebeians, the common people who spent nearly two centuries winning legal equality in what historians call the Struggle of the Orders. In 450 BCE plebeians refused to fight until patrician judges' unwritten legal interpretations were replaced by the Twelve Tables, Rome's first published law code; after 450 BCE they also elected ten tribunes who could shout 'Veto' — 'I forbid' — to block any official action harming plebeians. By 287 BCE plebeians could pass laws binding on all Romans and sit in the Senate, though the reform mainly benefited well-off plebeians rather than bringing equality to everyone; day-to-day government ran through three assemblies weighted differently by wealth and status, the lifetime Senate that advised on public money, and a patron-client system binding poorer citizens' votes to wealthy patrons.",
-      "quote": {
-        "text": "This power to veto gave plebeians a way to protect themselves and put a check on the power of patrician officials.",
-        "locator": "p. 252"
-      },
-      "themes": ["popular-sovereignty"],
-      "emphasis": 4,
-      "framing_notes": "The book is careful to qualify the Struggle of the Orders' outcome rather than tell it as a clean victory: 'it gave well-off plebeians access to positions of power' rather than equality for all — a caveat structurally similar to how this same chapter qualifies Athenian and Spartan citizenship elsewhere. The Centuriate Assembly's wealth-weighted voting (more votes for those who could equip more soldiers) is presented matter-of-factly as the price of a wider franchise, not hidden or excused.",
-      "source": {
-        "title": "World History, Volume 1: to 1500 (OpenStax) (pp. 242–259)",
-        "publisher": "OpenStax, Rice University",
-        "year": 2023,
-        "grade": "college",
-        "url": "https://openstax.org/details/books/world-history-volume-1",
-        "kind": "official-textbook"
-      },
-      "status": "verified"
-    },
-    {
-      "id": "us-punic-wars-rome-carthage",
-      "country": "US",
-      "subject": "world-history",
-      "title": {
-        "en": "The Punic Wars and Rome's rise to Mediterranean dominance"
-      },
-      "date": {
-        "start": -264,
-        "end": -146,
-        "precision": "year",
-        "display": "264–146 BCE"
-      },
-      "location": ["Sicily", "Hispania", "Italy", "Africa", "Carthage"],
-      "actors": ["Rome", "Carthage", "Hannibal", "Scipio Africanus"],
-      "summary_as_taught": "Rome and Carthage fought three wars for Mediterranean dominance: in the First Punic War (264–241 BCE) Rome improvised a way to turn naval battles into boarding actions and won Sicily; in the Second (218–201 BCE) Hannibal marched war elephants from Hispania across the Alps into Italy and inflicted crushing defeats, yet most of Rome's Italian allies stayed loyal until Scipio's counter-invasion of Africa forced Hannibal home to lose at Zama in 202 BCE. Rome's habit of negotiating from strength even after disaster, and of turning defeated enemies like Macedon and the Seleucids into allies or provinces one at a time, left it unchallenged after the Third Punic War's destruction of Carthage in 146 BCE.",
-      "quote": {
-        "text": "In the Second Punic War (218–201 BCE), the Carthaginian general Hannibal marched his army, along with dozens of war elephants, from Hispania (modern-day Portugal and Spain), across southern Gaul, and then over the Alps into Italy.",
-        "locator": "p. 254"
-      },
-      "themes": ["endurance"],
-      "emphasis": 5,
-      "framing_notes": "The book credits Rome's triumph less to any single battle than to two named strategic habits — never fighting a coalition at once, and refusing to accept defeat as final — and stresses ally loyalty surviving Hannibal's repeated victories as the decisive, underappreciated factor, ahead of Scipio's generalship.",
-      "source": {
-        "title": "World History, Volume 1: to 1500 (OpenStax) (pp. 242–259)",
-        "publisher": "OpenStax, Rice University",
-        "year": 2023,
-        "grade": "college",
-        "url": "https://openstax.org/details/books/world-history-volume-1",
-        "kind": "official-textbook"
-      },
-      "status": "verified"
-    },
-    {
-      "id": "us-roman-plantation-slave-economy",
-      "country": "US",
-      "subject": "world-history",
-      "title": {
-        "en": "Plantation Slavery and the Roots of Spartacus's Revolt"
-      },
-      "date": {
-        "start": -76,
-        "end": -71,
-        "precision": "year",
-        "display": "76–71 BCE"
-      },
-      "location": ["Delos", "Italy", "Thrace"],
-      "actors": ["Spartacus", "enslaved gladiators", "Roman armies"],
-      "summary_as_taught": "Rome's conquests fed a booming slave economy: after defeating Macedon in 168 BCE, Rome enslaved 150,000 people from Epirus alone, pirates sold Mediterranean captives to Roman traders, and the island of Delos became a market moving a reported ten thousand people a day, feeding large plantations that undercut small Roman farmers. Terrible conditions on these plantations sparked repeated revolts, the most famous led in 76 BCE by Spartacus, an enslaved Thracian gladiator whose uprising was quickly joined by hundreds of thousands and twice defeated Roman armies before being crushed in 71 BCE — after which Rome crucified thousands of the captured rebels along Italy's major roads as a warning to enslaved people everywhere.",
-      "quote": {
-        "text": "The Romans crucified thousands of the rebels along Italy’s major roads to send a warning to enslaved people across Italy.",
-        "locator": "p. 258"
-      },
-      "themes": ["justice-cry"],
-      "emphasis": 4,
-      "framing_notes": "The book narrates Spartacus's revolt within a hard economic account of slavery's scale (numbers, markets, plantation profit) rather than as an isolated heroic episode, then closes on the state's deliberately public, exemplary cruelty in defeat rather than on Spartacus's earlier victories — the warning, not the uprising, gets the last word. This chapter's own account of the revolt (here folded into the Republic's economic troubles) sits alongside a fuller, dedicated telling two chapters later in the same book (Ch.7's 'Slavery in the Roman Empire' section, us-spartacus-slave-revolt) — worth noting the book's own two tellings even date the revolt's start differently (76 BCE here, 73 BCE there), a small internal inconsistency rather than a real disagreement.",
-      "source": {
-        "title": "World History, Volume 1: to 1500 (OpenStax) (pp. 242–259)",
-        "publisher": "OpenStax, Rice University",
-        "year": 2023,
-        "grade": "college",
-        "url": "https://openstax.org/details/books/world-history-volume-1",
-        "kind": "official-textbook"
-      },
-      "status": "verified"
-    },
-    {
-      "id": "us-gracchi-brothers-reform",
-      "country": "US",
-      "subject": "world-history",
-      "title": {
-        "en": "The Gracchi brothers and the struggle for reform"
-      },
-      "date": {
-        "start": -133,
-        "end": -121,
-        "precision": "year",
-        "display": "133–121 BCE"
-      },
-      "location": ["Rome"],
-      "actors": ["Tiberius Gracchus", "Gaius Gracchus", "Roman Senate"],
-      "summary_as_taught": "As displaced farmers swelled Rome's landless proletariat, the tribune Tiberius Gracchus proposed in 133 BCE to redistribute public land the senatorial class had accumulated; the assembly approved it, but the Senate — furious both at the land loss and at Tiberius's appeal to popular support over elite tradition — declared an emergency and had a group of senators beat him to death. Ten years later his brother Gaius, elected tribune in turn, won over the poor with new land colonies, free grain, and public-works jobs, but broke tradition by serving two consecutive terms and proposing a court to try senators for corruption; in 121 BCE the Senate moved against him too, and Gaius died — by his own hand or an opponent's — as his supporters were massacred.",
-      "quote": {
-        "text": "Convinced he was assuming too much popular support and violating the traditions of Rome, the Senate declared a state of emergency and a group of senators beat Tiberius to death.",
-        "locator": "p. 258"
-      },
-      "themes": ["justice-cry", "martyrdom"],
-      "emphasis": 4,
-      "framing_notes": "The Gracchi are taught as reformers whose real crime, in the Senate's eyes, was bypassing elite consensus to appeal directly to the people — the book frames both killings as the traditional order's violent reassertion of control, a preview of the naked force that later characters (Marius, Sulla) will use far more systematically.",
-      "source": {
-        "title": "World History, Volume 1: to 1500 (OpenStax) (pp. 242–259)",
-        "publisher": "OpenStax, Rice University",
-        "year": 2023,
-        "grade": "college",
-        "url": "https://openstax.org/details/books/world-history-volume-1",
-        "kind": "official-textbook"
-      },
-      "status": "verified"
-    },
-    {
-      "id": "us-marius-sulla-client-armies",
-      "country": "US",
-      "subject": "world-history",
-      "title": {
-        "en": "Marius, Sulla, and the Rise of Client Armies"
-      },
-      "date": {
-        "start": -112,
-        "end": -88,
-        "precision": "year",
-        "display": "112–88 BCE"
-      },
-      "location": ["Rome", "Numidia", "Asia Minor"],
-      "actors": ["Gaius Marius", "Sulla", "Mithridates"],
-      "summary_as_taught": "After the Gracchi's deaths split Rome's politicians into populares and optimates factions, the commoner Gaius Marius rose by denouncing failing elite generals in the war against Numidia's Jugurtha, then, as consul, opened army enlistment to the landless proletariat in exchange for war spoils and land — creating professional 'client armies' loyal to their commander over the state. When the Senate assigned the optimate Sulla to fight King Mithridates but the Plebeian Assembly handed the command to Marius instead, Sulla persuaded his own soldiers to choose personal loyalty and promised land over their duty to Rome, and marched his army on the city itself — the first time in Roman history a general turned his troops against the Republic he served, hunting down and killing his political rivals before marching off to fight Mithridates anyway.",
-      "quote": {
-        "text": "Sulla, then outside Rome with his client army, convinced his soldiers to choose personal loyalty to their general and his promise of land over their allegiance to Rome, and they marched on the city.",
-        "locator": "p. 259"
-      },
-      "themes": ["inner-war", "power-hunger"],
-      "emphasis": 5,
-      "framing_notes": "The book identifies Marius's opening of the army to the landless as the structural hinge — soldiers now owed their livelihood to a general, not the state — that made Sulla's march possible, tracing institutional cause before individual villainy. It ends this excerpt on Sulla's march without resolution, positioning it as the opening act of the Republic's collapse into civil war that later chapters presumably complete.",
-      "source": {
-        "title": "World History, Volume 1: to 1500 (OpenStax) (pp. 242–259)",
-        "publisher": "OpenStax, Rice University",
-        "year": 2023,
-        "grade": "college",
-        "url": "https://openstax.org/details/books/world-history-volume-1",
-        "kind": "official-textbook"
-      },
-      "status": "verified"
-    }
-  ]
+ "events": [
+  {
+   "id": "us-alexander-great-conquests",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "Alexander the Great and his conquests"
+   },
+   "date": {
+    "start": -336,
+    "end": -323,
+    "precision": "year",
+    "display": "336–323 BCE"
+   },
+   "location": [
+    "Macedon",
+    "Persia",
+    "Persepolis",
+    "Babylon",
+    "Egypt",
+    "India"
+   ],
+   "actors": [
+    "Alexander III",
+    "Darius III",
+    "Philip II"
+   ],
+   "summary_as_taught": "Philip II of Macedon built a formidable citizen infantry and secured the resources to challenge Persia, but was assassinated in 336 BCE; his twenty-year-old son Alexander III crushed immediate rebellions and carried out his father's war on Persia, destroying Darius III's forces at Issus and Gaugamela. In 330 BCE Alexander's forces sacked and burned Persepolis, 'the jewel of the Persian Empire' — an act the book devotes a full 'Dueling Voices' feature to, weighing the ancient account of a drunken party incited by a woman named Thaïs against the historian Arrian's claim of calculated revenge for Persia's destruction of Athens, and concluding that centuries later 'we may be able only to speculate' which is true. Alexander pressed on to the Indus River valley until his own exhausted troops mutinied, and died in Babylon in 323 BCE at thirty-three, probably from cumulative war injuries.",
+   "quote": {
+    "text": "Thousands of years later we may be able only to speculate about the cause of this catastrophic event.",
+    "locator": "p. 245"
+   },
+   "themes": [
+    "heroism",
+    "exploration"
+   ],
+   "emphasis": 5,
+   "framing_notes": "Unlike the other three tellings of this same conquest already in the corpus, this book takes no side on Persepolis: Greece's textbook (GR lane, gr-alexander-campaign) barely mentions the burning at all, listing Persepolis only among captured capitals while calling Alexander a 'far-sighted general of genius'; Iran's textbook (IR lane, ir-alexander-invasion-persepolis-fall) states flatly that Alexander gave 'his famous order' to burn it and ruled Iran 'with cruelty and violence'; China's textbook (CN lane, cn-alexander-conquers-persia) frames the whole campaign as the vehicle that 'carried Greek culture eastward.' This book alone stages the uncertainty itself as the lesson, asking students to weigh conflicting ancient sources rather than handing them a verdict.",
+   "source": {
+    "title": "World History, Volume 1: to 1500 (OpenStax) (pp. 242–259)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2023,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-1",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "alexander-conquests"
+   }
+  },
+  {
+   "id": "us-hellenistic-kingdoms",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "The division of Alexander's empire and the Hellenistic kingdoms"
+   },
+   "date": {
+    "start": -323,
+    "end": -31,
+    "precision": "year",
+    "display": "323–31 BCE"
+   },
+   "location": [
+    "Alexandria",
+    "Antioch",
+    "Macedon",
+    "Egypt",
+    "Syria",
+    "Bactria"
+   ],
+   "actors": [
+    "Seleucus",
+    "Ptolemy",
+    "Antigonus",
+    "Cleopatra VII"
+   ],
+   "summary_as_taught": "After Alexander's death, his generals fought the decades-long Wars of the Successors until three main kingdoms emerged: the Antigonids in Macedon and Greece, the Ptolemies in Egypt (who took the title of pharaoh to win local support), and the Seleucids across the former Persian heartland, who adopted Persian customs including honoring local gods. Royal marriages secured peace between these kingdoms, and in doing so gave elite women power unimaginable in Classical Greece — Ptolemy II installed his sister-wife Arsinoe as co-ruler, Cleopatra I ruled Egypt outright when her heirs were still children, and her descendant Cleopatra VII, the dynasty's last and most famous ruler, co-reigned with three siblings and a son by Julius Caesar. Alexandria, founded by Alexander himself, grew into the largest Hellenistic city, home to the Museon and its famous Library, while new 'mystery religions' like the cults of Isis and Mithras blended Greek and Eastern belief to offer ordinary people, no longer citizens of self-governing city-states, a private path to eternal life.",
+   "quote": {
+    "text": "In these Hellenistic kingdoms, where peace treaties and alliances could be secured through arranged marriages, elite women might achieve political power unimaginable in Classical Greece.",
+    "locator": "p. 247"
+   },
+   "themes": [
+    "ethnic-fusion",
+    "women-rising"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The book draws a direct, explicit line from marriage-alliance diplomacy to real political power for named women rulers — a rare case of a structural cause (dynastic marriage) being credited for expanding, not just permitting, women's authority. It also frames the era's new mystery religions as compensation for lost political voice: without self-government, Greeks in Hellenistic cities 'turned to the search for personal happiness' instead.",
+   "source": {
+    "title": "World History, Volume 1: to 1500 (OpenStax) (pp. 242–259)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2023,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-1",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-roman-republic-founding",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "The founding of the Roman Republic and Lucretia's Sacrifice"
+   },
+   "date": {
+    "start": -753,
+    "end": -509,
+    "precision": "year",
+    "display": "753–509 BCE (traditional founding to the Republic's declaration)"
+   },
+   "location": [
+    "Rome"
+   ],
+   "actors": [
+    "Romulus",
+    "Lucretia",
+    "Tarquin the Proud",
+    "Sextus Tarquinius"
+   ],
+   "summary_as_taught": "Roman tradition held that Romulus and Remus founded Rome in 753 BCE, and that after a line of kings — the last three Etruscan — the king's son Sextus Tarquinius raped a virtuous Roman noblewoman, Lucretia. As the historian Livy records her own words to her husband and father, she forced their pledge to avenge her before killing herself with a hidden knife: 'though I acquit myself of the sin, I do not absolve myself from punishment; not in time to come shall ever unchaste woman live through the example of Lucretia.' Her death triggered the rebellion that expelled the last king in 509 BCE, when Rome declared itself a res publica, 'public thing' — government conducted in the open, answerable to law rather than to any one man's power.",
+   "quote": {
+    "text": "Yet my body only has been violated; my heart is guiltless, as death shall be my witness.",
+    "locator": "p. 251"
+   },
+   "themes": [
+    "rule-of-law",
+    "sacrifice"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The book titles this its own subheading 'Lucretia's Sacrifice for Rome' and prints Livy's account in full as an 'In Their Own Words' primary source, then explicitly invites students to debate her motive — shame, self-assertion, or allegory for the monarchy's death — rather than settling on one reading. It also notes real archaeological support (a 1988-discovered Palatine Hill wall, Greek trade pottery) for at least a kernel of historicity behind the founding legends.",
+   "source": {
+    "title": "World History, Volume 1: to 1500 (OpenStax) (pp. 242–259)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2023,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-1",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "roman-republic-founding"
+   }
+  },
+  {
+   "id": "us-roman-republic-institutions",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "Patricians, Plebeians, and the Struggle of the Orders"
+   },
+   "date": {
+    "start": -509,
+    "end": -287,
+    "precision": "year",
+    "display": "509–287 BCE"
+   },
+   "location": [
+    "Rome"
+   ],
+   "actors": [
+    "patricians",
+    "plebeians",
+    "tribunes",
+    "the Senate"
+   ],
+   "summary_as_taught": "Early republican Rome split into two orders: patricians, who alone could hold office and sit in the Senate, and plebeians, the common people who spent nearly two centuries winning legal equality in what historians call the Struggle of the Orders. In 450 BCE plebeians refused to fight until patrician judges' unwritten legal interpretations were replaced by the Twelve Tables, Rome's first published law code; after 450 BCE they also elected ten tribunes who could shout 'Veto' — 'I forbid' — to block any official action harming plebeians. By 287 BCE plebeians could pass laws binding on all Romans and sit in the Senate, though the reform mainly benefited well-off plebeians rather than bringing equality to everyone; day-to-day government ran through three assemblies weighted differently by wealth and status, the lifetime Senate that advised on public money, and a patron-client system binding poorer citizens' votes to wealthy patrons.",
+   "quote": {
+    "text": "This power to veto gave plebeians a way to protect themselves and put a check on the power of patrician officials.",
+    "locator": "p. 252"
+   },
+   "themes": [
+    "popular-sovereignty"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The book is careful to qualify the Struggle of the Orders' outcome rather than tell it as a clean victory: 'it gave well-off plebeians access to positions of power' rather than equality for all — a caveat structurally similar to how this same chapter qualifies Athenian and Spartan citizenship elsewhere. The Centuriate Assembly's wealth-weighted voting (more votes for those who could equip more soldiers) is presented matter-of-factly as the price of a wider franchise, not hidden or excused.",
+   "source": {
+    "title": "World History, Volume 1: to 1500 (OpenStax) (pp. 242–259)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2023,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-1",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-punic-wars-rome-carthage",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "The Punic Wars and Rome's rise to Mediterranean dominance"
+   },
+   "date": {
+    "start": -264,
+    "end": -146,
+    "precision": "year",
+    "display": "264–146 BCE"
+   },
+   "location": [
+    "Sicily",
+    "Hispania",
+    "Italy",
+    "Africa",
+    "Carthage"
+   ],
+   "actors": [
+    "Rome",
+    "Carthage",
+    "Hannibal",
+    "Scipio Africanus"
+   ],
+   "summary_as_taught": "Rome and Carthage fought three wars for Mediterranean dominance: in the First Punic War (264–241 BCE) Rome improvised a way to turn naval battles into boarding actions and won Sicily; in the Second (218–201 BCE) Hannibal marched war elephants from Hispania across the Alps into Italy and inflicted crushing defeats, yet most of Rome's Italian allies stayed loyal until Scipio's counter-invasion of Africa forced Hannibal home to lose at Zama in 202 BCE. Rome's habit of negotiating from strength even after disaster, and of turning defeated enemies like Macedon and the Seleucids into allies or provinces one at a time, left it unchallenged after the Third Punic War's destruction of Carthage in 146 BCE.",
+   "quote": {
+    "text": "In the Second Punic War (218–201 BCE), the Carthaginian general Hannibal marched his army, along with dozens of war elephants, from Hispania (modern-day Portugal and Spain), across southern Gaul, and then over the Alps into Italy.",
+    "locator": "p. 254"
+   },
+   "themes": [
+    "endurance"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The book credits Rome's triumph less to any single battle than to two named strategic habits — never fighting a coalition at once, and refusing to accept defeat as final — and stresses ally loyalty surviving Hannibal's repeated victories as the decisive, underappreciated factor, ahead of Scipio's generalship.",
+   "source": {
+    "title": "World History, Volume 1: to 1500 (OpenStax) (pp. 242–259)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2023,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-1",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-roman-plantation-slave-economy",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "Plantation Slavery and the Roots of Spartacus's Revolt"
+   },
+   "date": {
+    "start": -76,
+    "end": -71,
+    "precision": "year",
+    "display": "76–71 BCE"
+   },
+   "location": [
+    "Delos",
+    "Italy",
+    "Thrace"
+   ],
+   "actors": [
+    "Spartacus",
+    "enslaved gladiators",
+    "Roman armies"
+   ],
+   "summary_as_taught": "Rome's conquests fed a booming slave economy: after defeating Macedon in 168 BCE, Rome enslaved 150,000 people from Epirus alone, pirates sold Mediterranean captives to Roman traders, and the island of Delos became a market moving a reported ten thousand people a day, feeding large plantations that undercut small Roman farmers. Terrible conditions on these plantations sparked repeated revolts, the most famous led in 76 BCE by Spartacus, an enslaved Thracian gladiator whose uprising was quickly joined by hundreds of thousands and twice defeated Roman armies before being crushed in 71 BCE — after which Rome crucified thousands of the captured rebels along Italy's major roads as a warning to enslaved people everywhere.",
+   "quote": {
+    "text": "The Romans crucified thousands of the rebels along Italy’s major roads to send a warning to enslaved people across Italy.",
+    "locator": "p. 258"
+   },
+   "themes": [
+    "justice-cry"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The book narrates Spartacus's revolt within a hard economic account of slavery's scale (numbers, markets, plantation profit) rather than as an isolated heroic episode, then closes on the state's deliberately public, exemplary cruelty in defeat rather than on Spartacus's earlier victories — the warning, not the uprising, gets the last word. This chapter's own account of the revolt (here folded into the Republic's economic troubles) sits alongside a fuller, dedicated telling two chapters later in the same book (Ch.7's 'Slavery in the Roman Empire' section, us-spartacus-slave-revolt) — worth noting the book's own two tellings even date the revolt's start differently (76 BCE here, 73 BCE there), a small internal inconsistency rather than a real disagreement.",
+   "source": {
+    "title": "World History, Volume 1: to 1500 (OpenStax) (pp. 242–259)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2023,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-1",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-gracchi-brothers-reform",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "The Gracchi brothers and the struggle for reform"
+   },
+   "date": {
+    "start": -133,
+    "end": -121,
+    "precision": "year",
+    "display": "133–121 BCE"
+   },
+   "location": [
+    "Rome"
+   ],
+   "actors": [
+    "Tiberius Gracchus",
+    "Gaius Gracchus",
+    "Roman Senate"
+   ],
+   "summary_as_taught": "As displaced farmers swelled Rome's landless proletariat, the tribune Tiberius Gracchus proposed in 133 BCE to redistribute public land the senatorial class had accumulated; the assembly approved it, but the Senate — furious both at the land loss and at Tiberius's appeal to popular support over elite tradition — declared an emergency and had a group of senators beat him to death. Ten years later his brother Gaius, elected tribune in turn, won over the poor with new land colonies, free grain, and public-works jobs, but broke tradition by serving two consecutive terms and proposing a court to try senators for corruption; in 121 BCE the Senate moved against him too, and Gaius died — by his own hand or an opponent's — as his supporters were massacred.",
+   "quote": {
+    "text": "Convinced he was assuming too much popular support and violating the traditions of Rome, the Senate declared a state of emergency and a group of senators beat Tiberius to death.",
+    "locator": "p. 258"
+   },
+   "themes": [
+    "justice-cry",
+    "martyrdom"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The Gracchi are taught as reformers whose real crime, in the Senate's eyes, was bypassing elite consensus to appeal directly to the people — the book frames both killings as the traditional order's violent reassertion of control, a preview of the naked force that later characters (Marius, Sulla) will use far more systematically.",
+   "source": {
+    "title": "World History, Volume 1: to 1500 (OpenStax) (pp. 242–259)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2023,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-1",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-marius-sulla-client-armies",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "Marius, Sulla, and the Rise of Client Armies"
+   },
+   "date": {
+    "start": -112,
+    "end": -88,
+    "precision": "year",
+    "display": "112–88 BCE"
+   },
+   "location": [
+    "Rome",
+    "Numidia",
+    "Asia Minor"
+   ],
+   "actors": [
+    "Gaius Marius",
+    "Sulla",
+    "Mithridates"
+   ],
+   "summary_as_taught": "After the Gracchi's deaths split Rome's politicians into populares and optimates factions, the commoner Gaius Marius rose by denouncing failing elite generals in the war against Numidia's Jugurtha, then, as consul, opened army enlistment to the landless proletariat in exchange for war spoils and land — creating professional 'client armies' loyal to their commander over the state. When the Senate assigned the optimate Sulla to fight King Mithridates but the Plebeian Assembly handed the command to Marius instead, Sulla persuaded his own soldiers to choose personal loyalty and promised land over their duty to Rome, and marched his army on the city itself — the first time in Roman history a general turned his troops against the Republic he served, hunting down and killing his political rivals before marching off to fight Mithridates anyway.",
+   "quote": {
+    "text": "Sulla, then outside Rome with his client army, convinced his soldiers to choose personal loyalty to their general and his promise of land over their allegiance to Rome, and they marched on the city.",
+    "locator": "p. 259"
+   },
+   "themes": [
+    "inner-war",
+    "power-hunger"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The book identifies Marius's opening of the army to the landless as the structural hinge — soldiers now owed their livelihood to a general, not the state — that made Sulla's march possible, tracing institutional cause before individual villainy. It ends this excerpt on Sulla's march without resolution, positioning it as the opening act of the Republic's collapse into civil war that later chapters presumably complete.",
+   "source": {
+    "title": "World History, Volume 1: to 1500 (OpenStax) (pp. 242–259)",
+    "publisher": "OpenStax, Rice University",
+    "year": 2023,
+    "grade": "college",
+    "url": "https://openstax.org/details/books/world-history-volume-1",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  }
+ ]
 }

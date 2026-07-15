@@ -1,0 +1,285 @@
+{
+ "_note": "LLM-DRAFT extraction by minimax/minimax-m3; mechanically validated (quotes verbatim, vocab, schema). Tier-3 audited by Claude (A10, 2026-07-15): this file was clean — all six events' summaries, quotes, and locators verified verbatim against the unit text with no fabrications found, and none of minimax's usual over-tagging pattern seen here (themes held as drafted throughout, all earned). Fixes were mostly mechanical: source.kind corrected to commercial-textbook and source.publisher corrected 'Le Livre Scolaire'→'Lelivrescolaire.fr' (both drafter defaults wrong for this lane) on all 6 events; date.precision corrected on two single-day events that had exact dates in 'display' but a coarser precision enum — fr-v-republic-1958 (28 September 1958) year→day, fr-mariage-pour-tous-2013 (17 May 2013) month→day, both now matching the corpus convention set by gr-greece-eec-association. Two summary/framing edits: fr-gilets-jaunes-2018's summary dropped an unsupported 'occupied thousands of roundabouts' detail (true of the real 2018 movement, but not stated anywhere in this chapter's text, which gives only the vocabulary-box description); fr-mariage-pour-tous-2013's framing_notes softened an inferred claim that 'Nuit debout' arose 'in response to other perceived exclusions' — the chapter's interactive frise names 'Nuit debout' and the November 2015 Bataclan attacks with zero narrative anywhere else in the running text, so the note now says that plainly rather than supplying an unstated cause. Added a divergence-watch line to fr-parity-law-2000 (vs. Mexico's mx-voto-femenino). Confirmed via full-text read: 'Algérie'/Algeria does not appear anywhere in this chapter — fr-v-republic-1958's framing_notes claim that the Algerian crisis is absent from the Fifth Republic's own founding story is a verified textual fact, not an assumption. No global_key set on any event — none of the six (Fifth-Republic founding, decentralization, parity, marriage equality, regional reform, Gilets jaunes) matched an existing registered key; fr-mariage-pour-tous-2013's closest partner (us-same-sex-marriage-legalization, US, both landmark in 2013) is recorded in the audit report as a candidate pairing, not written to the file. All 6 events set status: verified.",
+ "extractor": {
+  "provider": "minimax",
+  "model": "minimax-m3",
+  "attempts": [
+   {
+    "round": 0,
+    "usage": {
+     "total_tokens": 36187,
+     "total_characters": 0,
+     "prompt_tokens": 11936,
+     "completion_tokens": 24251,
+     "prompt_tokens_details": {
+      "cached_tokens": 128
+     }
+    },
+    "secs": 190.0,
+    "problems": []
+   }
+  ]
+ },
+ "events": [
+  {
+   "id": "fr-v-republic-1958",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "Founding of the Vth Republic: a long-lasting 'monarchical republic'",
+    "local": "Naissance de la Ve République"
+   },
+   "date": {
+    "start": 1958,
+    "precision": "day",
+    "display": "28 September 1958"
+   },
+   "location": [
+    "France"
+   ],
+   "actors": [
+    "Charles de Gaulle",
+    "the French people (via referendum)"
+   ],
+   "summary_as_taught": "The chapter opens with a founding act: the 28 September 1958 referendum that established the Vth Republic, still in force 60 years later. The textbook underlines its longevity and its peculiar character — France's attachment to republican principles, human rights and popular sovereignty, paired with a pre-eminence of executive power that earns it the qualifier 'monarchical republic'. From the outset, the Republic is presented as a regime that must continually evolve to keep pace with French society.",
+   "quote": {
+    "text": "au point d'être souvent qualifiée de « république monarchique »",
+    "translation_en": "to the point of often being called a 'monarchical republic'",
+    "locator": "Ouverture — La République française — https://www.lelivrescolaire.fr/page/13290739, manuel p. 360"
+   },
+   "themes": [
+    "reform",
+    "state-building"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The textbook frames the Vth Republic as a paradox: republican in principle, executive-heavy in practice. The 'monarchical republic' label is taught as a recurring characterisation, signalling both continuity with strong-executive French traditions and the unresolved tension between democracy and authority. Notably absent from this opening: any account of the Algerian crisis that triggered the founding moment.",
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 11 — La République française (pp. 360–370)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-loi-defferre-1982",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "The 1982 Defferre laws: France discovers decentralization",
+    "local": "Les lois Defferre (1982)"
+   },
+   "date": {
+    "start": 1982,
+    "precision": "year",
+    "display": "1982"
+   },
+   "location": [
+    "France — regions, départements, communes"
+   ],
+   "actors": [
+    "Gaston Defferre (interior minister) and the Mauroy government",
+    "the préfets",
+    "newly elected regional, departmental and municipal councils"
+   ],
+   "summary_as_taught": "The textbook teaches that until 1982 the Vth Republic was a centralised state, with all decisions flowing from Paris via the préfets. The 1982 Defferre law is presented as a turning point: powers and budgets were transferred from the préfets to elected regional, departmental and municipal councils, opening the way to a 'republic of proximities'. Decentralisation is then inscribed in the Constitution in 2003, expanded by the January 2015 regional reform (22→13 regions), and again extended by the 2019 Engagement et proximité law.",
+   "quote": {
+    "text": "En 1982, la loi Defferre lance la décentralisation en transférant une partie des pouvoirs et des budgets des préfets aux conseils régionaux, départementaux et aux communes.",
+    "translation_en": "In 1982 the Defferre law launched decentralisation by transferring part of the préfets' powers and budgets to the regional, departmental and municipal councils.",
+    "locator": "Cours — Un régime qui s'adapte aux évolutions de la société — https://www.lelivrescolaire.fr/page/13291692, manuel p. 368"
+   },
+   "themes": [
+    "reform",
+    "state-building"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Decentralisation is framed as a continuous, multi-decade project rather than a single reform. The textbook gives considerable space to pushback: Le Monde's 2001 headline 'L'État annonce, les collectivités paient' teaches students that a 'recentralisation' phase followed in the late 1990s and 2000s, with préfets' powers strengthened again. The unresolved tension between the centre and the régions — explicitly framed as 'des États dans l'État?' — is presented as ongoing.",
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 11 — La République française (pp. 360–370)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-parity-law-2000",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "The 2000 parity law: women enter representative politics",
+    "local": "Loi sur la parité du 6 juin 2000"
+   },
+   "date": {
+    "start": 1996,
+    "end": 2000,
+    "precision": "year",
+    "display": "1996 – 6 June 2000"
+   },
+   "location": [
+    "France — Assemblée nationale, Sénat, political parties"
+   ],
+   "actors": [
+    "Édith Cresson, Simone Veil and eight other signatories of the 1996 'Manifeste des dix'",
+    "feminist movements",
+    "the Jospin government (1997–2002)",
+    "Françoise Gaspard (parity theorist and politician)"
+   ],
+   "summary_as_taught": "The chapter traces a twenty-year campaign for parity: from the 1944 ordinance that finally gave French women the vote and the right to stand for election, through the 1996 'Manifeste des dix' demanding quotas and constitutional positive discrimination, to the 1999 constitutional revision and finally the 6 June 2000 law obliging parties to field equal numbers of men and women in elections. Parity is taught as a 'révélateur' — making visible the persistence of male domination in public life and the unequal sharing of domestic labour. A follow-up law of 4 August 2014 extends parity across all sectors of social life.",
+   "quote": {
+    "text": "Et s'il faut modifier la Constitution pour introduire des discriminations positives, nous y sommes favorables, comme l'est, nous en sommes persuadées, la majorité de nos concitoyens.",
+    "translation_en": "And if the Constitution must be modified to introduce positive discrimination, we are in favour, as we are convinced the majority of our fellow citizens are too.",
+    "locator": "Point de passage — La parité : du principe aux applications — https://www.lelivrescolaire.fr/page/13292516, manuel p. 370"
+   },
+   "themes": [
+    "women-rising"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter teaches parity as both a constitutional accomplishment and an unfinished project: women still earn 24% less than men in France, and post-2017 MeToo struggles centre on sexual violence, harassment and feminicide. The textbook frames parity as 'revealing' rather than resolving male domination — a careful, non-triumphalist framing — and closes the section with an art-world coda (the Arles photography festival) to show parity extending beyond electoral politics into culture. Divergence-watch: Mexico's own telling of its 1953 women's-suffrage law (mx-voto-femenino) credits two male presidents by name as the reform's agents ('an act of eminent justice') and names no suffragists; this French chapter does the opposite, opening with the ten women who signed the 1996 manifesto and naming two of them.",
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 11 — La République française (pp. 360–370)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-mariage-pour-tous-2013",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "May 2013: 'Mariage pour tous' opens marriage to same-sex couples",
+    "local": "Le mariage pour tous (loi Taubira, 2013)"
+   },
+   "date": {
+    "start": 2013,
+    "precision": "day",
+    "display": "17 May 2013"
+   },
+   "location": [
+    "France — Assemblée nationale, La Réunion (first same-sex marriage, 14 June 2013)"
+   ],
+   "actors": [
+    "Christiane Taubira (Minister of Justice, 2012–2016)",
+    "LGBTI+ citizen movements",
+    "the Hollande government"
+   ],
+   "summary_as_taught": "The chapter opens its equality section with the photograph of the first same-sex marriage in La Réunion on 14 June 2013 — Richard Bouhet's image is placed alongside the headline as Document 2. After years of national debate, on 17 May 2013 the Assemblée nationale adopted the law authorising same-sex couples to marry. The textbook frames this as the culmination of a two-decade arc: the 1999 PACS under Jospin as a first contractual opening for same-sex couples, and the 2013 Taubira law as a full extension of the founding republican promise of equality.",
+   "quote": {
+    "text": "En mai 2013 est votée la loi Taubira, ouvrant aux personnes de même sexe la possibilité de se marier.",
+    "translation_en": "In May 2013 the Taubira law was passed, opening marriage to same-sex couples.",
+    "locator": "Cours — Un régime qui s'adapte aux évolutions de la société — https://www.lelivrescolaire.fr/page/13291692, manuel p. 368"
+   },
+   "themes": [
+    "tolerance"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The marriage equality event is the chapter's emotional peak: paired with the Bouhet photograph, given a place in the opening timeline, and taught as a measure of how the Republic 'adapts to social evolutions'. The textbook frames it as extending the founding republican promise of equality to citizens previously excluded. The chapter's opening timeline also places the 2016 'Nuit debout' movement and the November 2015 Bataclan attacks nearby, but — unlike this event — neither is narrated anywhere in the running text; they appear only as bare labels on the interactive frise, left for the student to already know.",
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 11 — La République française (pp. 360–370)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "marriage-equality"
+   }
+  },
+  {
+   "id": "fr-regional-reform-2015",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "January 2015: France redraws its map — 22 regions become 13",
+    "local": "La nouvelle carte des régions (2015)"
+   },
+   "date": {
+    "start": 2015,
+    "precision": "month",
+    "display": "January 2015"
+   },
+   "location": [
+    "France — metropolitan regions (Auvergne-Rhône-Alpes, Grand Est, etc.)"
+   ],
+   "actors": [
+    "the Hollande government",
+    "the new regional councils"
+   ],
+   "summary_as_taught": "In January 2015 a law grouped French metropolitan regions from 22 down to 13 — 'un énième découpage du pays' — in order to give the new regions the demographic and economic weight of comparable European territories. The textbook, citing a Le Monde article by Benoit Hopquin, frames the reform as an everyday 'trame des pages d'histoire': a routine redrawing that, within a year, had begun to 'bouleverser jusqu'au paysage institutionnel de la France'. Auvergne-Rhône-Alpes now outweighs Catalonia in Europe, Grand Est matches Ireland.",
+   "quote": {
+    "text": "Il est de simples réformes qui sont la trame des pages d'histoire.",
+    "translation_en": "There are simple reforms that are the very thread of history's pages.",
+    "locator": "Point de passage — L'approfondissement de la décentralisation — https://www.lelivrescolaire.fr/page/13291579, manuel p. 366"
+   },
+   "themes": [
+    "reform",
+    "state-building"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The chapter presents regional consolidation through the eyes of Le Monde journalist Benoit Hopquin: routine administrative acts can redraw a nation's institutional landscape. The reform is taught as still unfolding at the time of writing, with the new regions 'bouleversant' (overturning) the old political map — an unusual framing of decentralisation as generational change rather than technical adjustment. Taught alongside rival voices (Marie-Christine Steckel-Assouère on the unclear 'mille-feuille territorial').",
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 11 — La République française (pp. 360–370)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-gilets-jaunes-2018",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "November 2018–2020: the Gilets Jaunes movement shakes the Vth Republic",
+    "local": "Le mouvement des Gilets jaunes (2018–2020)"
+   },
+   "date": {
+    "start": 2018,
+    "end": 2020,
+    "precision": "month",
+    "display": "November 2018 – 2020"
+   },
+   "location": [
+    "France — roundabouts and cities nationwide, especially peripheral and rural areas"
+   ],
+   "actors": [
+    "the Gilets jaunes movement (named for the yellow high-visibility vest worn by protesters)",
+    "the Macron government",
+    "police forces"
+   ],
+   "summary_as_taught": "In November 2018 ordinary citizens wearing yellow high-visibility vests protested nationwide, demanding fairer taxation and the renovation of political institutions. The textbook places this among the four great social movements that 'profondément marqué' the Republic — alongside the 1994 student protests, the 1995 strikes against pension reform, and the 2016 movement against the loi Travail. The chapter is unusually candid: since 2007, no social movement has succeeded in extracting a government climbdown, and the 2017–2020 cycle is further marked, the textbook writes, by a 'durcissement de la répression policière'.",
+   "quote": {
+    "text": "Ces mouvements sociaux et citoyens ont profondément marqué l'histoire de la V e République et font partie intégrante de la vie politique républicaine.",
+    "translation_en": "These social and civic movements have profoundly marked the history of the Vth Republic and are an integral part of republican political life.",
+    "locator": "Cours — Un régime qui s'adapte aux évolutions de la société — https://www.lelivrescolaire.fr/page/13291692, manuel p. 368"
+   },
+   "themes": [
+    "common-life",
+    "justice-cry"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The Gilets jaunes and the broader 2017–2020 social cycle are taught with notable restraint: the chapter recognises the depth of citizen discontent but also notes that no recent movement has forced a government retreat — and explicitly mentions a 'hardening of police repression'. This is the textbook's most candid passage on the gap between the citizen and the executive-dominated regime it earlier described as 'monarchical', a tension presented without resolution.",
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 11 — La République française (pp. 360–370)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  }
+ ]
+}

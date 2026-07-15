@@ -1,0 +1,336 @@
+{
+ "_note": "LLM-DRAFT extraction by deepseek/deepseek-v4-flash; mechanically validated (quotes verbatim, vocab, schema). Tier-3 audited by Claude (A1, 2026-07-15): ALL SIX quote.translation_en fields were empty in the draft (a mechanical-gate blind spot -- validator does not check for empty translations) -- all six written and verified faithful; all locators were missing 'manuel p. N' despite the source section header showing it -- fixed for all 6; actors translated to English (added Alcibiades, the actual quoted speaker, to fr-athenes-hegemonie); one mistagged theme swapped per event (golden-age->word-power for the Homer quote; duty-rules->popular-sovereignty for Rome's anti-monarchy culture); alignment keys added (periclean-golden-age, augustus-principate -- verified against data/global-events.json). source.kind corrected to commercial-textbook. status: verified.",
+ "extractor": {
+  "provider": "deepseek",
+  "model": "deepseek-v4-flash",
+  "attempts": [
+   {
+    "round": 0,
+    "usage": {
+     "prompt_tokens": 20761,
+     "completion_tokens": 7626,
+     "total_tokens": 28387,
+     "prompt_tokens_details": {
+      "cached_tokens": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 4134
+     },
+     "prompt_cache_hit_tokens": 0,
+     "prompt_cache_miss_tokens": 20761
+    },
+    "secs": 57.1,
+    "problems": [
+     "fr-colonisation-grecque: quote is 3 sentences (max 2) — keep the most striking 2, or bridge with an omission marker [...]",
+     "fr-thermopyles: quote is 4 sentences (max 2) — keep the most striking 2, or bridge with an omission marker [...]",
+     "fr-auguste-empire: quote.text is NOT verbatim in the source — copy it exactly or drop the quote",
+     "fr-constantin-christianisation: quote too long (461 chars, max 350) — trim it"
+    ]
+   },
+   {
+    "round": 1,
+    "usage": {
+     "prompt_tokens": 20894,
+     "completion_tokens": 6222,
+     "total_tokens": 27116,
+     "prompt_tokens_details": {
+      "cached_tokens": 20864
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 2577
+     },
+     "prompt_cache_hit_tokens": 20864,
+     "prompt_cache_miss_tokens": 30
+    },
+    "secs": 160.6,
+    "problems": []
+   }
+  ]
+ },
+ "events": [
+  {
+   "id": "fr-colonisation-grecque",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "Greek colonization and the birth of the Greek alphabet",
+    "local": "La colonisation grecque et la naissance de l'alphabet grec"
+   },
+   "date": {
+    "start": -800,
+    "precision": "century",
+    "display": "VIIIe siècle av. J.-C."
+   },
+   "location": [
+    "Méditerranée, de l'Espagne à la mer Noire",
+    "Île de Pithécusses (Italie)"
+   ],
+   "actors": [
+    "Greek city-states",
+    "Homer (legendary figure)",
+    "Phoenicians"
+   ],
+   "summary_as_taught": "Au VIIIe siècle av. J.-C., les cités grecques commencent à fonder des colonies dans toute la Méditerranée. La culture grecque, dont les textes d'Homère sont l'un des fleurons, se forge au contact des autres populations. L'alphabet grec, dérivé de l'alphabet phénicien, apparaît à cette époque.",
+   "quote": {
+    "text": "L'Iliade raconte les dernières années de la guerre de Troie et l'Odyssée le difficile retour du héros grec Ulysse dans son île d'Ithaque à la fin de la guerre. Ces deux épopées sont connues dans toute la Méditerranée antique.",
+    "translation_en": "The Iliad recounts the final years of the Trojan War, and the Odyssey the difficult return of the Greek hero Ulysses to his island of Ithaca at the war's end. These two epics were known throughout the ancient Mediterranean.",
+    "locator": "Cours — L'hégémonie athénienne sur le monde grec — Repères Homère — https://www.lelivrescolaire.fr/page/6357964, manuel p. 40"
+   },
+   "themes": [
+    "exploration",
+    "word-power"
+   ],
+   "emphasis": 3,
+   "framing_notes": "Le chapitre présente la colonisation comme un mouvement pacifique d'expansion culturelle, insistant sur les échanges et l'emprunt de l'alphabet phénicien. Le rôle d'Homère est présenté comme fondateur de la culture grecque commune.",
+   "source": {
+    "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 1 — La Méditerranée antique : les empreintes grecques et romaines (pp. 36-54)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "Seconde",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-athenes-hegemonie",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "Athenian hegemony and the Delian League",
+    "local": "L'hégémonie athénienne et la Ligue de Délos"
+   },
+   "date": {
+    "start": -479,
+    "end": -454,
+    "precision": "year",
+    "display": "479-454 av. J.-C."
+   },
+   "location": [
+    "Mer Égée",
+    "Délos",
+    "Athènes"
+   ],
+   "actors": [
+    "Athens",
+    "Pericles",
+    "the allied Greek city-states",
+    "Alcibiades"
+   ],
+   "summary_as_taught": "Après les guerres médiques, Athènes crée la Ligue de Délos, une coalition de cités grecques sous son hégémonie. En 454 av. J.-C., le trésor de la ligue est transféré à Athènes, qui centralise le pouvoir et impose son modèle, transformant la ligue en un véritable empire athénien.",
+   "quote": {
+    "text": "Nous ne sommes pas libres de régler, comme on établit le budget, l'extension que devra prendre notre empire.",
+    "translation_en": "We are not free to decide, as one draws up a budget, how far our empire should extend.",
+    "locator": "Cours — L'hégémonie athénienne sur le monde grec — Doc. 3 Un empire condamné à s'agrandir ? (Thucydide) — https://www.lelivrescolaire.fr/page/6357964, manuel p. 40"
+   },
+   "themes": [
+    "power-hunger"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Le chapitre montre comment l'hégémonie se transforme en empire par la centralisation du pouvoir et la répression des révoltes. La citation d'Alcibiade illustre la logique impérialiste d'Athènes.",
+   "source": {
+    "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 1 — La Méditerranée antique : les empreintes grecques et romaines (pp. 36-54)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "Seconde",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-pericles-democratie",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "Pericles and the apogee of Athenian democracy",
+    "local": "Périclès et l'apogée de la démocratie athénienne"
+   },
+   "date": {
+    "start": -443,
+    "end": -429,
+    "precision": "year",
+    "display": "443-429 av. J.-C."
+   },
+   "location": [
+    "Athènes"
+   ],
+   "actors": [
+    "Pericles",
+    "Aspasia",
+    "Thucydides",
+    "Plutarch"
+   ],
+   "summary_as_taught": "Périclès, réélu quinze fois stratège, domine Athènes pendant plus de 30 ans. Il réforme la démocratie en faveur des plus pauvres, entreprend de grands travaux sur l'Acropole, et pousse Athènes dans la guerre du Péloponnèse. Le chapitre le présente comme un dirigeant à la fois respecté et démagogique.",
+   "quote": {
+    "text": "Théoriquement, le peuple était souverain, mais en fait l'État était gouverné par le premier citoyen de la cité.",
+    "translation_en": "In theory the people were sovereign, but in fact the state was governed by the city's first citizen.",
+    "locator": "Point de passage 1 — Périclès et l'apogée de la démocratie athénienne — Doc. 4 Périclès et l'exercice du pouvoir (Thucydide) — https://www.lelivrescolaire.fr/page/6359296, manuel p. 46"
+   },
+   "themes": [
+    "golden-age"
+   ],
+   "emphasis": 5,
+   "framing_notes": "Le chapitre met en avant le génie politique de Périclès mais n'occulte ni sa démagogie ni la guerre qu'il provoque. Il souligne aussi le rôle d'Aspasie, malgré les préjugés de l'époque.",
+   "source": {
+    "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 1 — La Méditerranée antique : les empreintes grecques et romaines (pp. 36-54)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "Seconde",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "periclean-golden-age"
+   }
+  },
+  {
+   "id": "fr-republique-romaine",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "The Roman Republic: refusal of monarchy and the SPQR",
+    "local": "La République romaine : le refus de la monarchie et le SPQR"
+   },
+   "date": {
+    "start": -509,
+    "end": -27,
+    "precision": "era",
+    "display": "509-27 av. J.-C."
+   },
+   "location": [
+    "Rome",
+    "Italie"
+   ],
+   "actors": [
+    "Romulus (legendary)",
+    "Tarquinius Superbus",
+    "Roman citizens",
+    "the Senate"
+   ],
+   "summary_as_taught": "Après l'expulsion du dernier roi en 509 av. J.-C., Rome établit une République où le pouvoir appartient théoriquement au peuple, mais est en réalité oligarchique. Les magistrats sont élus pour un an, et le Sénat, composé des citoyens les plus riches, exerce une influence majeure. La peur du retour à la monarchie est un trait durable.",
+   "quote": {
+    "text": "Pendant toute la période républicaine, être soupçonné d'aspirer à devenir roi ou tyran est une grave accusation.",
+    "translation_en": "Throughout the republican period, being suspected of aspiring to become king or tyrant was a serious accusation.",
+    "locator": "Cours — La Res Publica Romana — 1 Le refus de la Monarchie — https://www.lelivrescolaire.fr/page/6359320, manuel p. 48"
+   },
+   "themes": [
+    "popular-sovereignty"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Le chapitre insiste sur la mémoire traumatique de la monarchie et sur le caractère oligarchique de la République, malgré l'idéal de la chose publique. Le SPQR est présenté comme un symbole durable.",
+   "source": {
+    "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 1 — La Méditerranée antique : les empreintes grecques et romaines (pp. 36-54)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "Seconde",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "roman-republic-founding"
+   }
+  },
+  {
+   "id": "fr-auguste-empire",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "Augustus and the birth of the Roman Empire",
+    "local": "Auguste et la naissance de l'Empire romain"
+   },
+   "date": {
+    "start": -27,
+    "end": 14,
+    "precision": "year",
+    "display": "27 av. J.-C. – 14 apr. J.-C."
+   },
+   "location": [
+    "Rome",
+    "Égypte",
+    "Méditerranée"
+   ],
+   "actors": [
+    "Octavian (Augustus)",
+    "Mark Antony",
+    "Cleopatra",
+    "the Senate"
+   ],
+   "summary_as_taught": "Octave sort vainqueur de la guerre civile, devient Auguste en 27 av. J.-C., et invente le principat : il conserve les institutions républicaines tout en concentrant les pouvoirs. Il établit la paix romaine, embellit Rome et assure la stabilité de l'empire.",
+   "quote": {
+    "text": "La beauté de Rome ne répondait point à la majesté de l'empire : elle était exposée aux inondations et aux incendies. Il l'embellit tellement, qu'il se vanta avec raison d'avoir trouvé une ville de briques et d'en avoir laissé une de marbre.",
+    "translation_en": "Rome's beauty did not match the majesty of the empire: it was exposed to floods and fires. He so embellished it that he rightly boasted of having found a city of brick and left one of marble.",
+    "locator": "Point de passage 2 — Auguste et la naissance d'un nouveau régime politique — Doc. 1 L'ascension politique d'Auguste (Suétone) — https://www.lelivrescolaire.fr/page/6359322, manuel p. 50"
+   },
+   "themes": [
+    "state-building"
+   ],
+   "emphasis": 5,
+   "framing_notes": "Le chapitre met en avant l'habileté d'Auguste à maintenir les apparences républicaines tout en instaurant un pouvoir personnel. Le parallèle avec l'échec de César est souligné. La transformation de Rome est présentée comme un acte fondateur.",
+   "source": {
+    "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 1 — La Méditerranée antique : les empreintes grecques et romaines (pp. 36-54)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "Seconde",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "augustus-principate",
+    "wikidata": "Q206414"
+   }
+  },
+  {
+   "id": "fr-constantin-christianisation",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "Constantine and the Christianization of the Roman Empire",
+    "local": "Constantin et la christianisation de l'Empire romain"
+   },
+   "date": {
+    "start": 306,
+    "end": 337,
+    "precision": "year",
+    "display": "306-337 apr. J.-C."
+   },
+   "location": [
+    "Empire romain",
+    "Constantinople (Istanbul)",
+    "Milan"
+   ],
+   "actors": [
+    "Constantine I",
+    "Licinius",
+    "Sozomen",
+    "Zosimus"
+   ],
+   "summary_as_taught": "Constantin devient empereur en 306, se convertit au christianisme après la bataille du pont Milvius, et promulgue l'édit de Milan en 313 qui accorde la liberté de culte. Il fonde Constantinople en 330, créant une nouvelle capitale pour l'empire. Sa conversion sur son lit de mort marque le début de la christianisation de l'empire.",
+   "quote": {
+    "text": "donner aux chrétiens comme à tous la liberté et la possibilité de suivre la religion de leur choix.",
+    "translation_en": "to give Christians, as to everyone, the freedom and the possibility to follow the religion of their choice.",
+    "locator": "Point de passage 3 — Constantin et la christianisation de l'Empire romain — Doc. 6 L'édit de Milan (313) — https://www.lelivrescolaire.fr/page/6359328, manuel p. 54"
+   },
+   "themes": [
+    "tolerance"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Le chapitre présente Constantin comme un empereur réformateur et stabilisateur, mais aussi comme un homme politique pragmatique. Les sources divergentes (Sozomène et Zosime) sont confrontées, montrant la pluralité des récits.",
+   "source": {
+    "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 1 — La Méditerranée antique : les empreintes grecques et romaines (pp. 36-54)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "Seconde",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "edict-of-milan"
+   }
+  }
+ ]
+}

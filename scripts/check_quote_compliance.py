@@ -37,6 +37,7 @@ FALSE_ENDS = re.compile(r"(?<=\b[A-Za-z])\.(?=[A-Za-z]\b)|(?<=[\d٠-٩۰-۹])\.(
 ABBREVS = re.compile(
     r"\b[πμ]\.\s?Χ\.|\bαι\.|\bق\.\s?م\.?|\bهـ?\.\s?ق\.?|"
     r"\b(?:St|Mr|Mrs|Dr|Prof|Hz|ca|cf|e\.g|i\.e|etc|vs|vb|bkz|σ|σσ|pp?)\.|"
+    r"\b[Dd]ocs?\.(?=\s*\d)|"                  # the textbooks' own inline citation "(doc. 3)" — not a sentence end (FR lane, FIELD-NOTES 2026-07-15)
     r"\b(?:a|d)\.\s?C\.|"                      # Spanish a.C./d.C. eras
     r"\b[A-Za-z]\.(?=\s+\S|[\d٠-٩۰-۹])|"       # single-letter initials/abbrevs: Harry S. Truman, r.1451, b. Ubey
     r"\b(?=[IVXLC])(?:XC|XL|L?X{0,3})(?:IX|IV|V?I{0,3})\.(?=\s*[A-ZÇĞİÖŞÜ])|"  # Turkish ordinal rulers: II. Mehmed (lookahead keeps the numeral non-empty, else a bare period before any capital is eaten)

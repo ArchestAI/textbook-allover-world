@@ -1,0 +1,282 @@
+{
+ "_note": "LLM-DRAFT extraction by deepseek/deepseek-v4-flash; mechanically validated (quotes verbatim, vocab, schema). AUDITED (A7, sonnet Tier-3, 2026-07-15): 5/5 events kept, 0 dropped. Fixed source.kind (official-textbook -> commercial-textbook, driver default was wrong for this lane) on all 5. Major fix: all 5 summary_as_taught AND framing_notes fields were drafted in French, not English -- a unit-wide drafter failure not seen in this agent's other two units (fr-ht-02/03 were fine) -- translated both fields to English, matching the chapter's own framing; content/claims unchanged. Translated actors and locations to English throughout (stock investors/banks/the Fed; the Chilean foreign minister; Front populaire -> Popular Front, CGT expanded, patronat -> employers). Rewrote all 5 quote.locator fields to cite the real '### ' section heading + doc sub-title + source URL + manuel page (the drafter's locators pointed at document sub-titles only, and fr-great-depression-unemployment's page number was invented -- p.27 where the section header states p.26). Trimmed an over-tagged theme (fr-crisis-latin-america: dropped 'foreign-exploitation' -- the chapter frames Latin America's crisis as debt/commodity-price dependency and global contagion, not foreign extraction; that theme's own registry examples (EG/IR) are about a colonial power actively hollowing an economy, a different shape of story; no replacement theme forced). Fixed an internal date inconsistency on fr-crisis-latin-america (date.start=1929 didn't match its own display '1930-1934'; the cited primary sources run June 1931-1934 -- start corrected to 1930). Applied alignment.also=['wwii'] to fr-wall-street-crash-1929 and fr-great-depression-unemployment, matching the precedent set by the US lane's own Great Depression events (us-great-depression-crash-1929, us-great-depression-global-response-1930s, both also:[wwii] with no dedicated key) and this same FR book's own ht-03 chapter, which explicitly names the 1929 crisis as WWII's economic backdrop ('La Seconde Guerre mondiale s'inscrit dans un contexte de crise economique mondiale, a la suite du krach de 1929'). No 'great-depression' key exists in the registry yet despite FR(x3)/US(x2)/MX(x1) all now teaching it untagged -- flagged as a strong candidate in the audit report. All 5 quotes verified verbatim against the unit text; no quote text altered.",
+ "extractor": {
+  "provider": "deepseek",
+  "model": "deepseek-v4-flash",
+  "attempts": [
+   {
+    "round": 0,
+    "usage": {
+     "prompt_tokens": 13303,
+     "completion_tokens": 5118,
+     "total_tokens": 18421,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 1374
+     },
+     "prompt_cache_hit_tokens": 384,
+     "prompt_cache_miss_tokens": 12919
+    },
+    "secs": 40.0,
+    "problems": [
+     "fr-crisis-latin-america: quote too long (378 chars, max 350) — trim it"
+    ]
+   },
+   {
+    "round": 1,
+    "usage": {
+     "prompt_tokens": 13340,
+     "completion_tokens": 5593,
+     "total_tokens": 18933,
+     "prompt_tokens_details": {
+      "cached_tokens": 13312
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 2464
+     },
+     "prompt_cache_hit_tokens": 13312,
+     "prompt_cache_miss_tokens": 28
+    },
+    "secs": 178.7,
+    "problems": []
+   }
+  ]
+ },
+ "events": [
+  {
+   "id": "fr-wall-street-crash-1929",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "The Wall Street Crash of 1929",
+    "local": "Le krach de Wall Street en 1929"
+   },
+   "date": {
+    "start": 1929,
+    "end": 1929,
+    "precision": "day",
+    "display": "24-29 octobre 1929"
+   },
+   "location": [
+    "New York, United States"
+   ],
+   "actors": [
+    "stock market investors",
+    "banks",
+    "the Federal Reserve"
+   ],
+   "summary_as_taught": "The chapter presents the October 1929 Wall Street crash as the trigger of the Great Depression. On 'Black Thursday' (24 October), thirteen million shares are put up for sale, and 'Black Tuesday' (29 October) brings a general collapse. The crash destroys the credit system on which the American economy rested.",
+   "quote": {
+    "text": "100 $ pour acheter cette voiture, besoin d'argent, tout perdu sur le marché boursier.",
+    "translation_en": "$100 to buy this car, need money, lost everything on the stock market.",
+    "locator": "Ouverture — L'impact de la crise de 1929 : déséquilibres économiques et sociaux — Doc. 1 Le krach de Wall Street — https://www.lelivrescolaire.fr/page/11109588 — manuel p. 26"
+   },
+   "themes": [],
+   "emphasis": 4,
+   "framing_notes": "The chapter presents the crash as a sudden, unexpected event, stressing the panic and the destruction of credit. It foregrounds the speculative mechanisms and the Fed's role.",
+   "alignment": {
+    "also": [
+     "wwii"
+    ],
+    "global_key": "great-depression"
+   },
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 1 — L'impact de la crise de 1929 : déséquilibres économiques et sociaux (pp. 26-41)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-great-depression-unemployment",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "Mass unemployment and the Dust Bowl in the 1930s",
+    "local": "Chômage de masse et Dust Bowl dans les années 1930"
+   },
+   "date": {
+    "start": 1929,
+    "end": 1933,
+    "precision": "era",
+    "display": "1929-1933"
+   },
+   "location": [
+    "United States",
+    "Europe"
+   ],
+   "actors": [
+    "the unemployed",
+    "farmers of the southern plains (Oklahoma, Texas, Kansas)"
+   ],
+   "summary_as_taught": "The financial crisis turns into a generalized economic crisis. In the United States, unemployment rises from 8.7% in 1930 to 38% in 1933. To offset their losses, farmers over-plow their land, triggering the Dust Bowl: dust storms destroy crops and drive thousands of families from their homes. In Europe, millions of workers suddenly find themselves out of work.",
+   "quote": {
+    "text": "En Europe, les prix flambent et des millions de travailleurs se retrouvent soudainement au chômage.",
+    "translation_en": "In Europe, prices soar and millions of workers suddenly find themselves unemployed.",
+    "locator": "Ouverture — L'impact de la crise de 1929 : déséquilibres économiques et sociaux — Doc. 2 Image interactive Le chômage en Europe — https://www.lelivrescolaire.fr/page/11109588 — manuel p. 26"
+   },
+   "themes": [
+    "endurance"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter stresses the scale of unemployment and social suffering, in both the United States and Europe. The Dust Bowl is presented as a direct consequence of the poor farming practices the crisis provoked.",
+   "alignment": {
+    "also": [
+     "wwii"
+    ]
+   },
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 1 — L'impact de la crise de 1929 : déséquilibres économiques et sociaux (pp. 26-41)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-crisis-latin-america",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "Consequences of the 1929 crisis in Latin America",
+    "local": "Les conséquences de la crise de 1929 en Amérique latine"
+   },
+   "date": {
+    "start": 1930,
+    "end": 1934,
+    "precision": "era",
+    "display": "1930-1934"
+   },
+   "location": [
+    "Latin America (Chile, Argentina, Brazil, etc.)"
+   ],
+   "actors": [
+    "Chilean Minister of Foreign Affairs",
+    "Federico Pinedo",
+    "José Félix Uriburu"
+   ],
+   "summary_as_taught": "The 1929 crisis deepens Latin America's economic troubles, already strained by falling commodity prices. Trade collapses, unemployment appears, and living conditions worsen. Popular discontent leads to political instability and the rise of authoritarian regimes, as in Brazil.",
+   "quote": {
+    "text": "Le continent américain n'a jamais connu une crise commerciale, économique et financière comme celle qui ne fait que se développer depuis plus d'un an, conséquence de la crise économique mondiale.",
+    "translation_en": "The American continent has never known a commercial, economic and financial crisis like the one that has been developing for more than a year, a consequence of the global economic crisis.",
+    "locator": "Point de passage — Les conséquences de la crise de 1929 en Amérique latine — Doc. 3 La crise vue par le ministre des Affaires étrangères chilien — https://www.lelivrescolaire.fr/page/11110191 — manuel p. 32"
+   },
+   "themes": [],
+   "emphasis": 3,
+   "framing_notes": "The chapter underlines Latin America's dependence on raw-material exports and the vulnerability that follows from it. It shows how the crisis favored political instability and authoritarian regimes.",
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 1 — L'impact de la crise de 1929 : déséquilibres économiques et sociaux (pp. 26-41)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "also": [
+     "great-depression"
+    ]
+   }
+  },
+  {
+   "id": "fr-new-deal-1933",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "The New Deal: Franklin D. Roosevelt's policy to overcome the Great Depression",
+    "local": "Le New Deal: la politique de Franklin D. Roosevelt pour sortir de la Grande Dépression"
+   },
+   "date": {
+    "start": 1933,
+    "precision": "year",
+    "display": "1933 et années suivantes"
+   },
+   "location": [
+    "United States"
+   ],
+   "actors": [
+    "Franklin D. Roosevelt",
+    "John Maynard Keynes",
+    "Calvin Baldwin"
+   ],
+   "summary_as_taught": "Elected in 1932, Roosevelt launches the New Deal, a sweeping interventionist recovery program. He multiplies major public works to employ the unemployed, regulates banks and financial markets, and supports agriculture. The New Deal breaks with liberal economic doctrine and increases federal social-welfare spending by 160% between 1932 and 1933.",
+   "quote": {
+    "text": "Notre première tâche, la plus importante, est de remettre les gens au travail. Ce n'est pas un problème insoluble si nous nous y attelons avec sagesse et courage.",
+    "translation_en": "Our first task, the most important, is to put people back to work. It is not an unsolvable problem if we tackle it with wisdom and courage.",
+    "locator": "Point de passage — 1933 : un nouveau président des États-Unis, F. D. Roosevelt, pour une nouvelle politique économique, le New Deal — Doc. 1 Le discours d'investiture de Roosevelt — https://www.lelivrescolaire.fr/page/11110761 — manuel p. 38"
+   },
+   "themes": [
+    "reform",
+    "state-building"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter presents the New Deal as an innovative, decisive response, though its effects remain modest. It stresses the state's expanded role and the banking reforms (Glass-Steagall Act, SEC), while noting the program's limits.",
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 1 — L'impact de la crise de 1929 : déséquilibres économiques et sociaux (pp. 26-41)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "also": [
+     "great-depression"
+    ]
+   }
+  },
+  {
+   "id": "fr-matignon-accords-1936",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "The Matignon Accords (June 1936): social reforms of the Popular Front",
+    "local": "Les accords Matignon (juin 1936) : les réformes sociales du Front populaire"
+   },
+   "date": {
+    "start": 1936,
+    "precision": "month",
+    "display": "Juin 1936"
+   },
+   "location": [
+    "Paris, France"
+   ],
+   "actors": [
+    "Popular Front",
+    "General Confederation of Labour (CGT)",
+    "employers",
+    "Rosalie Schuller"
+   ],
+   "summary_as_taught": "After the Popular Front's victory in the May 1936 elections, a wave of strikes and factory occupations shakes France. On the night of 7-8 June, the Matignon Accords are signed: they establish trade-union freedoms, raise wages by 7 to 15%, and institute worker delegates. Shortly after, the Léon Blum government introduces the 40-hour week and the first paid holidays.",
+   "quote": {
+    "text": "Un homme est entré dans l'atelier, c'était un socialiste, non, plutôt un communiste. Il a dit « allez, on arrête les bécanes ! »",
+    "translation_en": "A man came into the workshop, he was a socialist, no, rather a communist. He said 'come on, let's stop the machines!'",
+    "locator": "Point de passage — Juin 1936 : les accords Matignon — Doc. 3 Trois millions de grévistes — https://www.lelivrescolaire.fr/page/11110553 — manuel p. 40"
+   },
+   "themes": [
+    "justice-cry",
+    "reform"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter foregrounds the historic character of the Matignon Accords and the Popular Front's social reforms (paid leave, the 40-hour week). It stresses the role of strikes and factory occupations, and gives voice to a female worker, Rosalie Schuller, who recounts her own experience.",
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 1 — L'impact de la crise de 1929 : déséquilibres économiques et sociaux (pp. 26-41)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  }
+ ]
+}

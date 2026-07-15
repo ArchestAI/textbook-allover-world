@@ -1,0 +1,416 @@
+{
+ "_note": "LLM-DRAFT extraction by deepseek/deepseek-v4-flash; mechanically validated (quotes verbatim, vocab, schema). PENDING semantic audit before status 'verified'. AUDITED (A6, sonnet Tier-3, 2026-07-15): 6/6 events kept, 0 dropped. Fixed source.kind (official-textbook -> commercial-textbook). MAJOR FIX: fr-guerre-civile-russe's quote was Gandhi's 1922 trial testimony about Indian colonial mobilization (from a different document in this same chapter's 'De nouvelles tensions' section, about a completely different topic) -- verbatim-in-source but verbatim for the WRONG event; the auto-generated framing_notes even acknowledged the mismatch ('the quote about Gandhi's involvement... but the event itself focuses on...') without fixing it. Replaced with a genuine verbatim quote about the Russian Civil War from the same Cours section, rewrote framing_notes accordingly, dropped the misapplied 'ideology-versus-expertise' theme (an artifact of the wrong quote; kept inner-war, which the chapter does teach). Theme fix: dropped 'defeat-reckoning' from fr-traite-de-versailles -- a valence error, since defeat-reckoning is for a country's OWN defeat (post-1945 Japan, France 1940) and this event is the French textbook's account of GERMANY's defeat/humiliation; France is the victor here. Locator fix: fr-societe-des-nations cited manuel p. 313, source header says p. 312. Date fix: fr-bilan-guerre's date.end=1923 contradicted its own display text ('including Spanish flu up to 1919') -- set end=1919 to match. Alignment: wwi tagged on 4/6 events (matching ET's 'World War I and Its Settlement' bundling of war+aftermath under one key, and US's peace-process-and-league precedent); russian-revolution (Q8729) on guerre-civile-russe, no 'wwi' also-tag, matching ET/JP's convention of keeping Russian Civil War under its own key. Notable candidate NOT added to file: this chapter's Decentrement box on China's May Fourth Movement (Shandong/Versailles betrayal, 4 May 1919, Tiananmen) was never drafted as its own event -- a real missed opportunity since may-fourth-1919 (Q279790) is already a registered key taught by CN and IN; flagged in the audit report for a possible backfill pass, not added here since writing wholly new events is out of scope for a non-dual unit.",
+ "extractor": {
+  "provider": "deepseek",
+  "model": "deepseek-v4-flash",
+  "attempts": [
+   {
+    "round": 0,
+    "usage": {
+     "prompt_tokens": 16888,
+     "completion_tokens": 6404,
+     "total_tokens": 23292,
+     "prompt_tokens_details": {
+      "cached_tokens": 16768
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 3158
+     },
+     "prompt_cache_hit_tokens": 16768,
+     "prompt_cache_miss_tokens": 120
+    },
+    "secs": 55.4,
+    "problems": [
+     "fr-nansen-passport: quote.text is NOT verbatim in the source — copy it exactly or drop the quote",
+     "fr-zone-rouge-devastation: date.end must be an integer"
+    ]
+   },
+   {
+    "round": 1,
+    "usage": {
+     "prompt_tokens": 16943,
+     "completion_tokens": 5642,
+     "total_tokens": 22585,
+     "prompt_tokens_details": {
+      "cached_tokens": 16896
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 2197
+     },
+     "prompt_cache_hit_tokens": 16896,
+     "prompt_cache_miss_tokens": 47
+    },
+    "secs": 99.0,
+    "problems": []
+   }
+  ]
+ },
+ "events": [
+  {
+   "id": "fr-traite-de-versailles",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "The Signing of the Treaty of Versailles",
+    "local": "Signature du traité de Versailles"
+   },
+   "date": {
+    "start": 1919,
+    "precision": "day",
+    "display": "28 June 1919"
+   },
+   "location": [
+    "Versailles, France"
+   ],
+   "actors": [
+    "Allied and Associated Powers",
+    "Germany"
+   ],
+   "summary_as_taught": "The Treaty of Versailles, signed on 28 June 1919 in the Hall of Mirrors, imposed severe conditions on Germany, including territorial losses, military restrictions, and reparations of 132 billion gold marks. Germany was forced to accept sole responsibility for the war under Article 231. The treaty was negotiated by the victors without German participation, sowing deep resentment.",
+   "quote": {
+    "text": "Les gouvernements alliés et associés déclarent et l'Allemagne reconnaît que l'Allemagne et ses alliés sont responsables, pour les avoir causés, de toutes les pertes et de tous les dommages subis par les gouvernements alliés et associés et leurs nationaux en conséquence de la guerre.",
+    "translation_en": "The Allied and Associated Governments declare and Germany acknowledges that Germany and her allies are responsible, for having caused them, for all losses and damages suffered by the Allied and Associated Governments and their nationals as a consequence of the war.",
+    "locator": "Point de passage 1 — 1919‑1923 - Les traités de paix — https://www.lelivrescolaire.fr/page/7110326 (manuel p. 314)"
+   },
+   "themes": [
+    "one-earth"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter presents the treaty as a 'diktat' that humiliated Germany, but also as an attempt to establish a lasting peace through the League of Nations. The quote emphasizes the war-guilt clause as a source of later tensions.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 11 — Sortir de la guerre : la tentative de construction d’un ordre des nations démocratiques (pp. 306-323)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "1re",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "wwi"
+   }
+  },
+  {
+   "id": "fr-societe-des-nations",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "Creation of the League of Nations",
+    "local": "Création de la Société des Nations"
+   },
+   "date": {
+    "start": 1920,
+    "precision": "year",
+    "display": "1920 (first assembly)"
+   },
+   "location": [
+    "Geneva, Switzerland"
+   ],
+   "actors": [
+    "Woodrow Wilson",
+    "Allied powers",
+    "Member states"
+   ],
+   "summary_as_taught": "The League of Nations was created by the Treaty of Versailles in 1919 and began operations in 1920, with the goal of maintaining peace through collective security and disarmament. Its Covenant required members to submit disputes to arbitration and to break relations with any state that resorted to war. However, the United States never joined, and the League lacked enforcement power.",
+   "quote": {
+    "text": "Les membres de la Société s'engagent à respecter et à maintenir contre toute agression extérieure l'intégrité territoriale et l'indépendance politique présente de tous les membres de la Société.",
+    "translation_en": "The Members of the League undertake to respect and preserve as against external aggression the territorial integrity and existing political independence of all Members of the League.",
+    "locator": "Cours 2 — De la guerre à la paix (1919‑1923) — https://www.lelivrescolaire.fr/page/7087553 (manuel p. 312)"
+   },
+   "themes": [
+    "one-earth"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter highlights the League as a pioneering international institution but notes its failures, particularly the absence of the US and its inability to prevent future conflicts. The spirit of 'one-earth' is tempered by the reality of power politics.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 11 — Sortir de la guerre : la tentative de construction d’un ordre des nations démocratiques (pp. 306-323)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "1re",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "wwi"
+   }
+  },
+  {
+   "id": "fr-soldat-inconnu",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "Burial of the Unknown Soldier",
+    "local": "Inhumation du soldat inconnu"
+   },
+   "date": {
+    "start": 1920,
+    "precision": "day",
+    "display": "11 November 1920"
+   },
+   "location": [
+    "Arc de Triomphe, Paris"
+   ],
+   "actors": [
+    "French government",
+    "Henry de Jouvenel",
+    "Unknown Soldier"
+   ],
+   "summary_as_taught": "On 11 November 1920, the body of an unidentified French soldier was buried under the Arc de Triomphe to honor the millions of war dead. The choice of location was politically contested: the left preferred the Panthéon, while the right and army favored the Arc de Triomphe. The tomb became a major lieu de mémoire, symbolizing national sacrifice and grief.",
+   "quote": {
+    "text": "C'est lui, l'inconnu, l'anonyme, le simple soldat, qui donne tout son sens à l'Arc de triomphe.",
+    "translation_en": "It is he, the unknown, the anonymous, the simple soldier, who gives all its meaning to the Arc de Triomphe.",
+    "locator": "Point de passage 2 — 1920 - Le soldat inconnu et les enjeux mémoriels — https://www.lelivrescolaire.fr/page/7123254 (manuel p. 318)"
+   },
+   "themes": [
+    "heroism",
+    "sacrifice",
+    "never-again"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter presents this as a deeply emotional national moment, emphasizing the political debate over the location and the universal significance of honoring the anonymous soldier. It is taught as the centerpiece of post-war memory.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 11 — Sortir de la guerre : la tentative de construction d’un ordre des nations démocratiques (pp. 306-323)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "1re",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "wwi"
+   }
+  },
+  {
+   "id": "fr-bilan-guerre",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "Human and Material Toll of the War",
+    "local": "Le bilan humain et matériel de la guerre"
+   },
+   "date": {
+    "start": 1914,
+    "end": 1919,
+    "precision": "era",
+    "display": "1914–1919 (incl. the Spanish flu)"
+   },
+   "location": [
+    "Europe, especially France, Germany, Russia"
+   ],
+   "actors": [
+    "10 million dead soldiers",
+    "21 million wounded",
+    "civilian victims",
+    "Spanish flu pandemic"
+   ],
+   "summary_as_taught": "The war caused almost 10 million military deaths and 21 million wounded. The Spanish flu of 1918-1919 killed 25 to 40 million globally. Landscapes were devastated: the 'zone rouge' in France contained unexploded shells and toxic chemicals, requiring centuries to clear. The physical and psychological scars, including 'gueules cassées' and post-traumatic stress, shaped post-war societies.",
+   "quote": {
+    "text": "Sur les 25 malades, 17 moururent : horrible mortalité.",
+    "translation_en": "Of the 25 patients, 17 died: horrible mortality.",
+    "locator": "Cours 1 — Le bilan humain et matériel de la guerre — https://www.lelivrescolaire.fr/page/7074409 (manuel p. 310)"
+   },
+   "themes": [
+    "never-again",
+    "endurance"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter stresses the unprecedented scale of death and destruction, using statistics and personal testimony. The zone rouge is a lasting physical reminder. The Spanish flu is included as a global catastrophe that compounded the war's toll.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 11 — Sortir de la guerre : la tentative de construction d’un ordre des nations démocratiques (pp. 306-323)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "1re",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "wwi"
+   }
+  },
+  {
+   "id": "fr-nansen-passport",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "The Nansen Passport for Refugees",
+    "local": "Le passeport Nansen"
+   },
+   "date": {
+    "start": 1922,
+    "precision": "year",
+    "display": "1922"
+   },
+   "location": [
+    "Geneva, Switzerland; Europe"
+   ],
+   "actors": [
+    "Fridtjof Nansen",
+    "High Commission for Refugees",
+    "refugees from Russian and Ottoman empires"
+   ],
+   "summary_as_taught": "In 1922, the Nansen passport, a certificate of identity, was created for the stateless refugees fleeing the Russian and Ottoman empires. About 450,000 such passports were issued. The initiative was led by Fridtjof Nansen of Norway, appointed by the League of Nations. The passport allowed refugees to travel and resettle, but the problem of statelessness persisted.",
+   "quote": {
+    "text": "Ils constituent les débris humains de la catastrophe européenne, qui ont été recueillis par d'autres pays que le leur.",
+    "translation_en": "They constitute the human debris of the European catastrophe, who have been taken in by countries other than their own.",
+    "locator": "Point de passage 3 — 1922 ‑ Le passeport Nansen et la question des apatrides — https://www.lelivrescolaire.fr/page/7249067 (manuel p. 322)"
+   },
+   "themes": [
+    "one-earth",
+    "uprooted"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter frames the Nansen passport as a humanitarian breakthrough, but also highlights the stigma and hardship faced by refugees. It is taught as an early international response to statelessness, with lasting relevance.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 11 — Sortir de la guerre : la tentative de construction d’un ordre des nations démocratiques (pp. 306-323)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "1re",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "wwi"
+   }
+  },
+  {
+   "id": "fr-guerre-civile-russe",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "Russian Civil War and Creation of the USSR",
+    "local": "Guerre civile russe et création de l'URSS"
+   },
+   "date": {
+    "start": 1917,
+    "end": 1922,
+    "precision": "era",
+    "display": "1917–1922"
+   },
+   "location": [
+    "Russia, former Russian Empire"
+   ],
+   "actors": [
+    "Bolsheviks (Reds)",
+    "White Army",
+    "Entente powers",
+    "Lenin"
+   ],
+   "summary_as_taught": "The Russian Revolution of 1917 led to a civil war between the Bolshevik Red Army and the White forces, backed by the Entente. The war ended in 1922 with Bolshevik victory and the creation of the USSR. It caused millions of deaths and a wave of Russian exiles. The Bolshevik revolution inspired revolutionary movements across Europe, such as the Spartacist uprising in Germany, but most failed.",
+   "quote": {
+    "text": "La guerre s'achève en 1922 sur la victoire des bolcheviks et la création de l'URSS (Union des Républiques Socialistes Soviétiques). Elle laisse derrière elle plusieurs millions de morts, et 800 000 Russes blancs fuient le pays.",
+    "translation_en": "The war ends in 1922 with the Bolshevik victory and the creation of the USSR (Union of Soviet Socialist Republics). It leaves behind several million dead, and 800,000 White Russians flee the country.",
+    "locator": "Cours 4 — De nouvelles tensions et conflictualités — https://www.lelivrescolaire.fr/page/7249035 (manuel p. 320)"
+   },
+   "themes": [
+    "inner-war"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter traces the Russian Civil War as a direct continuation of the 1917 revolutions -- the Red Army against the Entente-backed Whites -- ending in 1922 with the Bolsheviks' victory, the USSR's founding, and 800,000 White Russian exiles. It is then paired with a wider European red scare: Béla Kun's short-lived Hungarian regime succeeds where the German Spartacists and Finnish Reds are crushed. The chapter frames 1917-1922 as the moment Europe began to live in fear of the 'spectre du communisme.'",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 11 — Sortir de la guerre : la tentative de construction d’un ordre des nations démocratiques (pp. 306-323)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "1re",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "russian-revolution",
+    "wikidata": "Q8729"
+   }
+  },
+  {
+   "id": "fr-may-fourth-1919",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "4 May 1919: Chinese students rise on Tian'anmen against the Versailles betrayal",
+    "local": "Le 4 mai 1919 : les étudiants chinois se soulèvent place Tian'anmen"
+   },
+   "date": {
+    "start": 1919,
+    "precision": "day",
+    "display": "4 May 1919"
+   },
+   "location": [
+    "Beijing"
+   ],
+   "actors": [
+    "Chinese students",
+    "Republic of China",
+    "Japan",
+    "Entente powers"
+   ],
+   "summary_as_taught": "In a 'Décentrement' box the chapter steps outside Europe: the young Republic of China had entered the war beside the Entente in 1917 and sent 200,000 workers to Europe, on the promise of recovering the Shandong peninsula and Qingdao from Germany. The Treaty of Versailles hands them to Japan instead. On 4 May 1919, three thousand students gather on Tian'anmen square before the old imperial palace, protesting the Entente's decision, denouncing Japanese imperialism in Asia, and demanding the modernization of the Chinese state.",
+   "quote": {
+    "text": "En réaction, 3 000 étudiants chinois se rassemblent le 4 mai 1919 sur la place Tian'anmen, face à l'ancien palais impérial de Pékin.",
+    "translation_en": "In reaction, 3,000 Chinese students gathered on 4 May 1919 on Tian'anmen square, facing the old imperial palace of Beijing.",
+    "locator": "Cours — De nouvelles tensions et conflictualités (Décentrement), manuel p. 320 — https://www.lelivrescolaire.fr/page/7249035"
+   },
+   "themes": [],
+   "emphasis": 2,
+   "framing_notes": "Taught in a deliberate 'de-centering' box: France — the treaty's host — teaches Versailles as a promise broken to an ally, seeding protest in Beijing. Divergence-watch: China teaches the same day as its national awakening; India teaches it as a generation turning against tradition itself.",
+   "alignment": {
+    "global_key": "may-fourth-1919"
+   },
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 11 — Sortir de la guerre : la tentative de construction d’un ordre des nations démocratiques (pp. 306-323)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "1re",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-gandhi-trial-1922",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "Gandhi's 1922 trial: the empire indicted from the dock",
+    "local": "Le plaidoyer de Gandhi à son procès d'Ahmedabad, 1922"
+   },
+   "date": {
+    "start": 1922,
+    "precision": "day",
+    "display": "18 March 1922"
+   },
+   "location": [
+    "Ahmedabad"
+   ],
+   "actors": [
+    "Mohandas Gandhi",
+    "British Raj"
+   ],
+   "summary_as_taught": "The same section lets Gandhi speak at length from his 1922 trial at Ahmedabad: India's loyalty in the war — soldiers given in the hope of equal rank within the Empire — answered by the Rowlatt Acts, the horrors of Punjab beginning with the Jallianwala Bagh massacre, and orders that made people crawl on their bellies. He concludes, reluctantly, that association with Great Britain had left India more powerless than ever.",
+   "quote": {
+    "text": "J'en arrivai à contrecœur à la conclusion que notre association avec la Grande‑Bretagne avait, au point de vue politique et économique, rendu l'Inde plus impuissante que jamais.",
+    "translation_en": "I reluctantly came to the conclusion that our association with Great Britain had, politically and economically, rendered India more powerless than ever.",
+    "locator": "Cours — De nouvelles tensions et conflictualités (Décentrement), manuel p. 320 — https://www.lelivrescolaire.fr/page/7249035"
+   },
+   "themes": [
+    "justice-cry"
+   ],
+   "emphasis": 2,
+   "framing_notes": "The French chapter gives the floor to the colonized's own indictment — including Amritsar (379 dead, in the book's own footnote) — within a chapter about exiting the war. Divergence-watch: India teaches non-cooperation as its national epic; France teaches it as the war's imperial reckoning arriving.",
+   "alignment": {
+    "global_key": "gandhi-non-cooperation"
+   },
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 11 — Sortir de la guerre : la tentative de construction d’un ordre des nations démocratiques (pp. 306-323)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "1re",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  }
+ ]
+}

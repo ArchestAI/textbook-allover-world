@@ -1,0 +1,437 @@
+{
+ "_note": "LLM-DRAFT extraction by deepseek/deepseek-v4-flash; Tier-3 audited by Claude (France Tier-3 fleet, agent A8, 2026-07-15). Mechanical fixes: source.kind -> commercial-textbook (all events), locator page numbers added, a framing_notes typo fixed, actor spelling 'Ben Gourion' -> 'Ben-Gurion' (fr-creation-israel), one over-tagged theme trimmed and replaced (fr-nuremberg-trial: justice-cry -> rule-of-law). Alignment keys applied after verifying against data/global-events.json: wwii (fr-bilan-humain), nakba-1948 (fr-creation-israel), prc-founding-1949 (new fr-prc-founding-1949). Dual-jurisdiction diff duty (brief step 3): the deepseek (CN-jurisdiction) primary drafted ZERO China-related events despite five distinct China passages in this chapter (wartime death toll, Manchuria/Formosa restoration, PRC founding + Nationalist retreat, UN Security Council seat, postwar civil war) -- a clean jurisdiction-bias catch. Adjudication: 4 of 5 shadow leads folded as new events (fr-china-wwii-death-toll, fr-china-manchuria-formosa-1945, fr-prc-founding-1949, fr-un-security-council-veto-1945 -- the last reframed away from the shadow's invented China-centric emphasis); the postwar-civil-war lead was merged into fr-prc-founding-1949's framing_notes rather than duplicated as its own event. All events re-verified against data/sources/fr/chapters/fr-ht-04*.txt.",
+ "extractor": {
+  "provider": "deepseek",
+  "model": "deepseek-v4-flash",
+  "attempts": [
+   {
+    "round": 0,
+    "usage": {
+     "prompt_tokens": 15858,
+     "completion_tokens": 6680,
+     "total_tokens": 22538,
+     "prompt_tokens_details": {
+      "cached_tokens": 384
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 3687
+     },
+     "prompt_cache_hit_tokens": 384,
+     "prompt_cache_miss_tokens": 15474
+    },
+    "secs": 54.3,
+    "problems": []
+   }
+  ]
+ },
+ "events": [
+  {
+   "id": "fr-bilan-humain",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "The Human and Material Toll of the War",
+    "local": "Le bilan humain et matériel"
+   },
+   "date": {
+    "start": 1945,
+    "precision": "year",
+    "display": "1945"
+   },
+   "location": [
+    "Europe",
+    "Asia",
+    "Worldwide"
+   ],
+   "actors": [
+    "civilians",
+    "soldiers",
+    "displaced persons",
+    "survivors of concentration camps"
+   ],
+   "summary_as_taught": "The chapter opens with the staggering human and material losses of the Second World War: 50 to 70 million dead, half of them civilians, including six million Jews systematically murdered. Cities like Berlin, Hiroshima, and Warsaw lie in ruins; economies are shattered; millions of displaced people traverse the continent. The trauma of the camps and the atomic bomb shape the post-war world.",
+   "quote": {
+    "text": "La Seconde Guerre mondiale est le conflit le plus meurtrier de l'histoire avec 50 à 70 millions de morts, dont la moitié de civils.",
+    "translation_en": "The Second World War is the deadliest conflict in history with 50 to 70 million dead, half of them civilians.",
+    "locator": "Cours — Après la guerre, reconstruire le monde — https://www.lelivrescolaire.fr/page/12297266 — manuel p. 136"
+   },
+   "themes": [
+    "never-again",
+    "endurance"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter immediately establishes the unprecedented scale of the catastrophe, stressing both the deliberate genocide of European Jews and the indiscriminate bombing of civilians. The tone is one of horror and solemnity, setting the stage for the necessity of rebuilding and a new international order.",
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 4 — La fin de la Seconde Guerre mondiale et les débuts d’un nouvel ordre mondial",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "wwii"
+   }
+  },
+  {
+   "id": "fr-nuremberg-trial",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "The Nuremberg Trial (1945-1946)",
+    "local": "Le procès de Nuremberg"
+   },
+   "date": {
+    "start": 1945,
+    "end": 1946,
+    "precision": "year",
+    "display": "November 1945 – October 1946"
+   },
+   "location": [
+    "Nuremberg, Germany"
+   ],
+   "actors": [
+    "Nazi leaders",
+    "Allied judges",
+    "International Military Tribunal"
+   ],
+   "summary_as_taught": "The Nuremberg Trial is the first international tribunal to judge crimes of war and crimes against humanity. For the first time, the concepts of genocide and crime against humanity are legally defined and applied. Of the 22 Nazi leaders judged, 12 are sentenced to death, 3 acquitted, and the rest imprisoned. The trial marks a historic effort to establish international justice.",
+   "quote": {
+    "text": "Les notions de génocide et de crime contre l'humanité sont utilisées pour la première fois.",
+    "translation_en": "The concepts of genocide and crime against humanity are used for the first time.",
+    "locator": "Cours — Après la guerre, reconstruire le monde — Juger les crimes de guerre — https://www.lelivrescolaire.fr/page/12297266 — manuel p. 136"
+   },
+   "themes": [
+    "never-again",
+    "rule-of-law"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter presents Nuremberg as a foundational moment for international law, emphasizing the novelty of the charges and the symbolic importance of judging the perpetrators. It notes the difficulty of denazification and the escape of some criminals, adding a note of imperfection.",
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 4 — La fin de la Seconde Guerre mondiale et les débuts d’un nouvel ordre mondial",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-cnr-program",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "The Program of the National Council of the Resistance (15 March 1944)",
+    "local": "Le programme du CNR (15 mars 1944)"
+   },
+   "date": {
+    "start": 1944,
+    "month": 3,
+    "day": 15,
+    "precision": "day",
+    "display": "15 March 1944"
+   },
+   "location": [
+    "France"
+   ],
+   "actors": [
+    "Conseil national de la Résistance",
+    "Charles de Gaulle",
+    "French resistance fighters"
+   ],
+   "summary_as_taught": "In occupied France, the CNR adopts a program for the post-war republic, calling for economic democracy, the return to the nation of major means of production, a comprehensive social security system, and the extension of rights to colonial populations. The program is presented as a blueprint for a socially just and democratic France, inspired by the spirit of the resistance.",
+   "quote": {
+    "text": "Et pour tous les survivants, ce fut une joie immense que d'apprendre que l'avant-garde combattante de la France, la Résistance, s'était mise d'accord pour un plan d'action bien défini, le programme du CNR.",
+    "translation_en": "And for all the survivors, it was immense joy to learn that the fighting vanguard of France, the Resistance, had agreed on a well-defined action plan, the CNR program.",
+    "locator": "Point de passage — 15 mars 1944 : le programme du CNR — https://www.lelivrescolaire.fr/page/12297698 — manuel p. 144"
+   },
+   "themes": [
+    "reform",
+    "state-building"
+   ],
+   "emphasis": 4,
+   "framing_notes": "This French national history event is taught as a proud moment of unity and ambition, where the Resistance prepared a transformative social agenda. The chapter includes a critical voice (Pierre Kaldor) suggesting the program was betrayed after the war, adding nuance.",
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 4 — La fin de la Seconde Guerre mondiale et les débuts d’un nouvel ordre mondial",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-coup-de-prague",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "The Coup de Prague (25 February 1948)",
+    "local": "Le « coup de Prague » (25 février 1948)"
+   },
+   "date": {
+    "start": 1948,
+    "month": 2,
+    "day": 25,
+    "precision": "day",
+    "display": "25 February 1948"
+   },
+   "location": [
+    "Prague, Czechoslovakia"
+   ],
+   "actors": [
+    "Klement Gottwald",
+    "Edvard Beneš",
+    "Milada Horáková",
+    "Czechoslovak Communist Party",
+    "Soviet Union"
+   ],
+   "summary_as_taught": "In Czechoslovakia, the Communist Party, already dominant, accelerates its takeover by appointing communists to head police stations and carrying out mass arrests. President Beneš is forced to accept a communist-dominated government, marking the end of democracy and the start of a Soviet satellite state. The chapter presents this as a brutal suppression of democratic forces, epitomized by the execution of Milada Horáková.",
+   "quote": {
+    "text": "Vendredi soir, j'ai assisté à un service en l'honneur de la mémoire du Dr Milada Horakova, avocate, membre du Parlement et présidente de l'Association nationale des femmes en Tchécoslovaquie. Elle s'est noblement battue pour la liberté, les droits de l'homme et la justice.",
+    "translation_en": "Friday evening, I attended a service in memory of Dr. Milada Horakova, lawyer, member of Parliament and president of the National Association of Women in Czechoslovakia. She fought nobly for freedom, human rights and justice.",
+    "locator": "Point de passage — 25 février 1948 : le « coup de Prague » — https://www.lelivrescolaire.fr/page/11706289 — manuel p. 152"
+   },
+   "themes": [
+    "crushed-dissent",
+    "power-hunger"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter frames the coup as a decisive step in the Cold War, highlighting the Soviet-backed communist seizure of power and the suppression of dissent. The inclusion of Eleanor Roosevelt's speech gives a Western, human-rights perspective.",
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 4 — La fin de la Seconde Guerre mondiale et les débuts d’un nouvel ordre mondial",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-creation-israel",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "The Birth of the State of Israel (14 May 1948)",
+    "local": "La naissance de l'État d'Israël (14 mai 1948)"
+   },
+   "date": {
+    "start": 1948,
+    "month": 5,
+    "day": 14,
+    "precision": "day",
+    "display": "14 May 1948"
+   },
+   "location": [
+    "Palestine",
+    "Tel Aviv",
+    "Middle East"
+   ],
+   "actors": [
+    "David Ben-Gurion",
+    "Golda Meir",
+    "Palestinian Arabs",
+    "United Nations",
+    "neighboring Arab states"
+   ],
+   "summary_as_taught": "Following the UN partition plan and the end of the British mandate, David Ben-Gurion proclaims the independence of the State of Israel. The chapter presents this as both a fulfillment of Zionist aspirations and the immediate cause of war with Arab neighbors and the displacement of hundreds of thousands of Palestinians, as evoked by Mahmoud Darwich's poem.",
+   "quote": {
+    "text": "Inscris\nQue je suis Arabe\nQue tu as raflé les vignes de mes pères\nEt la terre que je cultivais [...]\nTu nous as tout pris hormis [...]\nLes rochers que voici\nMais votre gouvernement va les saisir aussi",
+    "translation_en": "Write down / I am an Arab / You have plundered the vineyards of my fathers / And the land I used to cultivate [...] / You have taken everything from us except [...] / These rocks here / But your government will seize them too.",
+    "locator": "Point de passage — 1948 : la naissance de l’État d’Israël — https://www.lelivrescolaire.fr/page/11706292 — manuel p. 154"
+   },
+   "themes": [
+    "liberation",
+    "uprooted"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter is balanced, presenting both the Jewish narrative of national liberation and the Palestinian narrative of exodus (Nakba). The inclusion of Darwich's poem gives voice to Palestinian suffering, a rare nuance in French textbooks of this period.",
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 4 — La fin de la Seconde Guerre mondiale et les débuts d’un nouvel ordre mondial",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "nakba-1948"
+   }
+  },
+  {
+   "id": "fr-china-wwii-death-toll",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "China's Place in the War's Death Toll",
+    "local": "La Chine dans le bilan des morts de la guerre"
+   },
+   "date": {
+    "start": 1939,
+    "end": 1945,
+    "precision": "era",
+    "display": "1939–1945"
+   },
+   "location": [
+    "China"
+   ],
+   "actors": [
+    "China"
+   ],
+   "summary_as_taught": "The chapter's own reckoning of the war's cost is a country-by-country death-toll table, and it lists China at between 6 and 20 million dead — a range wider than any other country's in the table, reflecting how uncertain the accounting remains. Placed beside the USSR's 24.6 million and Germany's 6 million, China's line records a catastrophe the chapter otherwise leaves unnarrated: no prose passage in this chapter recounts the war in China itself, only this single row of figures.",
+   "quote": {
+    "text": "Chine\nentre 6 000 000 et 20 000 000",
+    "translation_en": "China: between 6,000,000 and 20,000,000 [dead].",
+    "locator": "Repères — La fin de la Seconde Guerre mondiale et les débuts d'un nouvel ordre mondial — Doc. 1 Un bilan humain très lourd — https://www.lelivrescolaire.fr/page/12296714 — manuel p. 134"
+   },
+   "themes": [],
+   "themes_proposed": [
+    "war-toll-comparison"
+   ],
+   "emphasis": 2,
+   "framing_notes": "This is the chapter's only mention of China's wartime toll — a single line in a comparative table, with no accompanying narrative (contrast the chapter's extended prose on the Holocaust, the atomic bomb, and European refugee flows). The estimate's breadth (a 14-million-person range) is left unremarked. Divergence-watch: China's own textbooks narrate this same war (against Japan) as beginning in 1937, not 1939, and as the central national ordeal of the 20th century — a scale of attention this one-line entry does not carry here. Folded from the coverage-diff's cn-ht-04-wartime-casualties lead after the primary (deepseek, CN-jurisdiction) drafter surfaced zero China content in this chapter despite five distinct China passages.",
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 4 — La fin de la Seconde Guerre mondiale et les débuts d’un nouvel ordre mondial",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-china-manchuria-formosa-1945",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "China Recovers Manchuria and Formosa",
+    "local": "La Chine récupère la Mandchourie et Formose"
+   },
+   "date": {
+    "start": 1945,
+    "precision": "year",
+    "display": "1945"
+   },
+   "location": [
+    "Manchuria",
+    "Taiwan (Formosa)"
+   ],
+   "actors": [
+    "China"
+   ],
+   "summary_as_taught": "Among the border changes that follow the war — Poland's annexation of German territory authorized by the USSR without consulting the Allies, the USSR's own 700,000 km² of gains — the chapter notes in the same breath that China recovers Manchuria and Formosa (Taiwan), territories lost earlier to Japan. The sentence is given no further elaboration: no date, no negotiation, no dissenting claim is mentioned.",
+   "quote": {
+    "text": "La Chine récupère la Mandchourie et Formose.",
+    "translation_en": "China recovers Manchuria and Formosa.",
+    "locator": "Cours — Après la guerre, reconstruire le monde — Reconstruire l'Europe — https://www.lelivrescolaire.fr/page/12297266 — manuel p. 136"
+   },
+   "themes": [],
+   "emphasis": 2,
+   "framing_notes": "One clause among several in a paragraph about postwar border changes; China's restoration sits beside — and is given identical flat, declarative weight as — the USSR authorizing Poland's annexation of German land 'sans même demander leur accord aux Alliés.' The chapter does not distinguish a negotiated restitution from a unilateral annexation; both are reported in the same register. Folded from the coverage-diff's cn-ht-04-territorial-restoration lead; the shadow draft's framing of this as 'historical justice' and 'not conquest but restitution' is interpretive language the text itself does not use, so this summary stays with the chapter's own flat register instead.",
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 4 — La fin de la Seconde Guerre mondiale et les débuts d’un nouvel ordre mondial",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-prc-founding-1949",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "Mao Proclaims the People's Republic of China; the Nationalist Government Retreats to Taiwan",
+    "local": "Mao Zedong proclame la République populaire de Chine"
+   },
+   "date": {
+    "start": 1949,
+    "precision": "year",
+    "display": "1949"
+   },
+   "location": [
+    "Beijing",
+    "Taiwan"
+   ],
+   "actors": [
+    "Mao Zedong",
+    "Chiang Kai-shek",
+    "Chinese Communist Party",
+    "Kuomintang"
+   ],
+   "summary_as_taught": "Among the new regimes the chapter lists as installing themselves after the war, it records that Mao Zedong proclaims the People's Republic of China in 1949, while the official government under Chiang Kai-shek and the Nationalist Party retreats to Taiwan. The sentence sits alongside equally brief notices of Czechoslovakia, Poland and Korea being reborn and Germany splitting into two states — one clause among several new geopolitical facts, not a narrated turning point in its own right. The chapter's earlier pages had already noted, without further comment, that several countries including China faced civil wars 'between communists and non-communists' in the immediate postwar chaos.",
+   "quote": {
+    "text": "Mao Zedong proclame ainsi la naissance de la République populaire de Chine en 1949 tandis que le gouvernement officiel, mené par Tchang Kaï-chek et le Parti nationaliste, se réfugie à Taïwan.",
+    "translation_en": "Mao Zedong thus proclaims the birth of the People's Republic of China in 1949, while the official government, led by Chiang Kai-shek and the Nationalist Party, takes refuge in Taiwan.",
+    "locator": "Cours — Un nouvel ordre mondial — Un paysage géopolitique redessiné — https://www.lelivrescolaire.fr/page/12297270 — manuel p. 142"
+   },
+   "themes": [],
+   "emphasis": 3,
+   "framing_notes": "One sentence within a list of postwar states reborn or transformed (Czechoslovakia, Poland, Korea, divided Germany); the founding of the PRC and the Nationalist retreat get no dedicated treatment, no biography box (unlike Ho Chi Minh two paragraphs later), and no acknowledgment that the resulting division remains unresolved. Folded from the coverage-diff's cn-ht-04-prc-proclamation lead — the shadow proposed emphasis 5 for this single unelaborated sentence, which this audit reduces to 3 to match the chapter's own weighting; the shadow's separate cn-ht-04-postwar-civil-war lead (the earlier one-clause mention pairing China with Greece) is folded in here rather than as its own event, since both sentences describe the same 1945-49 civil war and a second event would double-count it.",
+   "alignment": {
+    "global_key": "prc-founding-1949"
+   },
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 4 — La fin de la Seconde Guerre mondiale et les débuts d’un nouvel ordre mondial",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-un-security-council-veto-1945",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "The UN Security Council's Veto Powers, and France's Narrow Inclusion",
+    "local": "Le droit de veto au Conseil de sécurité de l'ONU"
+   },
+   "date": {
+    "start": 1945,
+    "precision": "year",
+    "display": "1945"
+   },
+   "location": [
+    "San Francisco"
+   ],
+   "actors": [
+    "Soviet Union",
+    "United States",
+    "United Kingdom",
+    "China",
+    "France",
+    "Winston Churchill"
+   ],
+   "summary_as_taught": "To avoid repeating the League of Nations' unanimity trap, the chapter explains, the UN's founders gave permanent Security Council seats and veto power to the war's four great victors — the USSR, the United States, the United Kingdom and China — with France added as a fifth almost as an afterthought: the chapter states plainly that France obtained this right only narrowly, thanks to Churchill's advocacy. China's seat is not singled out or explained beyond its place in the list of four; the chapter's own dramatic emphasis falls on France's near-miss, not on any of the other members' inclusion.",
+   "quote": {
+    "text": "Pour éviter cela, il est décidé que les quatre grands vainqueurs de la guerre – URSS, États-Unis, Royaume-Uni et Chine – sont membres permanents du Conseil de sécurité et ont un droit de veto. La France obtient de justesse ce droit grâce à Churchill.",
+    "translation_en": "To avoid this, it is decided that the four great victors of the war — the USSR, the United States, the United Kingdom and China — are permanent members of the Security Council with a right of veto. France narrowly obtains this right thanks to Churchill.",
+    "locator": "Cours — Un nouvel ordre mondial — Favoriser une paix durable grâce à l'ONU — https://www.lelivrescolaire.fr/page/12297270 — manuel p. 142"
+   },
+   "themes": [
+    "one-earth"
+   ],
+   "emphasis": 3,
+   "framing_notes": "Adjudicated from the coverage-diff's cn-ht-04-un-permanent-seat lead: the shadow draft framed China's Security Council seat as reflecting 'recognition of its civilisational weight and wartime sacrifice' — language invented beyond the text, which names China only as one of four victors in a single list and gives its own narrative emphasis to France's precarious fifth seat instead. Folded here as a properly-scoped event about the UN's veto structure rather than a China-centric one; rejected the shadow's specific framing while keeping the underlying omission (the whole UN-founding passage was absent from the primary's five events).",
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 4 — La fin de la Seconde Guerre mondiale et les débuts d’un nouvel ordre mondial",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  }
+ ]
+}

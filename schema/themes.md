@@ -51,6 +51,10 @@ must be a spirit several countries actually teach.
 | `sacred-land` | Land as sacred and unownable, against land as property | Chief Seattle's letter as India quotes it · 'how can one buy the sparkle of the water?' (IN) · Indigenous cosmologies where power lives in the land itself (US) |
 | `cradle-of-humankind` | Humanity has one birthplace, and it is here | Lucy/Dinqnesh, 'you are marvelous' (ET) · Olduvai and the Laetoli footprints (IN) |
 | `crushed-dissent` | The state turns its guns on its own protesting young | Peterloo 1819, Gwangju 1980, Tiananmen 1989 (IN) · the Athens Polytechnic tank (GR) · Kent State (US) |
+| `ordained-hierarchy` | Society taught as a God-given ladder of orders | the three orders — India teaches the French priests who invented it, France the society that lived it until 1789 |
+| `colonial-extraction` | Empire as a pump: wealth drained from the conquered | American silver through Spain to the world (CN, FR) · Egypt's cotton and canal tolls (EG) |
+| `immigrant-exclusion` | The nation closing its door on the newcomer | Chinese Exclusion Act (US) · Aigues-Mortes and fin-de-siècle xenophobia (FR) |
+| `reform-unravels` | Reform meant to save a system dissolves it instead | Gorbachev's perestroika ending the USSR (CN, FR) |
 | `ideology-versus-expertise` | When ideology overrides knowledge, the nation pays | 'Socialist Man' against the experts (IN on the Cultural Revolution) · the gaokao suspended ten years, education 'back on the right track' (CN) |
 
 ## Usage rules
@@ -104,3 +108,8 @@ US kent-state — three continents of the same gunfire), `ideology-versus-expert
 Still-watching (1 country, kept in IN event files' themes_proposed):
 commerce-over-conquest, law-versus-lived-reality, ordained-hierarchy,
 civil-military-imbalance, civilizational-anxiety.
+
+
+## Usage notes (drafter failure classes seen in audits)
+
+- `martyrdom` is for the *honored martyr* frame (a community keeps a death sacred). State violence against civilians in war/terror is usually `never-again` — three mis-tags in one FR batch (2026-07-15).

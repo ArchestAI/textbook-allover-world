@@ -1,0 +1,551 @@
+{
+ "_note": "LLM-DRAFT extraction by minimax/minimax-m3; Tier-3 audited by Claude (France Tier-3 fleet, agent A8, 2026-07-15). Mechanical fix: source.kind -> commercial-textbook (all events). Alignment keys applied after verifying against data/global-events.json: bandung-non-aligned (fr-bandung-non-aligned-1955), korean-war (new fr-korean-war-1950), cultural-revolution (new fr-cultural-revolution-1966). fr-indochina-vietnam-wars framing_notes enriched with a second, starker China/USSR-material-support passage from later in the same chapter. Dual-jurisdiction diff duty (brief step 3): the minimax (CN-jurisdiction) primary drafted ZERO China-related events despite a dedicated 'Le rôle de la Chine' subsection plus China mentions in the nuclear-proliferation, Korea and Vietnam passages -- the second consecutive unit in this batch where a CN-jurisdiction drafter's coverage went to zero on home-jurisdiction content, a clean back-to-back confirmation of the jurisdiction-diversity rule's predicted failure mode. Adjudication of all 8 shadow leads: 5 folded as new events (great-leap-forward-famine, cultural-revolution-1966, nuclear-proliferation-1952-1964 reframed away from a China-only lens since France is named in the same sentence, sino-soviet-split-border-war combining two leads describing one throughline, korean-war-1950 split out of a bundled Korea+Vietnam lead); 1 enriched into an existing event instead of duplicated (the Vietnam/China-support detail folded into fr-indochina-vietnam-wars); 2 rejected outright (mao-totalitaire-regime as a redundant topic-sentence of the folded Great Leap Forward paragraph; maoisme-doctrine as a vocabulary-glossary definition, not narrated content -- no vocab-box term is extracted as a standalone event elsewhere in this corpus). All events re-verified against data/sources/fr/chapters/fr-ht-05*.txt.",
+ "extractor": {
+  "provider": "minimax",
+  "model": "minimax-m3",
+  "attempts": [
+   {
+    "round": 0,
+    "usage": {
+     "total_tokens": 39328,
+     "total_characters": 0,
+     "prompt_tokens": 15542,
+     "completion_tokens": 23786,
+     "prompt_tokens_details": {
+      "cached_tokens": 128
+     }
+    },
+    "secs": 688.0,
+    "problems": [
+     "fr-cuban-missile-crisis-1962: quote.text is NOT verbatim in the source — copy it exactly or drop the quote",
+     "fr-1968-world-revolt: quote.text is NOT verbatim in the source — copy it exactly or drop the quote",
+     "fr-bandung-non-aligned-movement: quote.text is NOT verbatim in the source — copy it exactly or drop the quote"
+    ]
+   },
+   {
+    "round": 1,
+    "usage": {
+     "total_tokens": 50315,
+     "total_characters": 0,
+     "prompt_tokens": 15641,
+     "completion_tokens": 34674,
+     "prompt_tokens_details": {
+      "cached_tokens": 128
+     }
+    },
+    "secs": 258.5,
+    "problems": []
+   }
+  ]
+ },
+ "events": [
+  {
+   "id": "fr-berlin-wall-1961",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "The Berlin Wall (August 1961)",
+    "local": "Le mur de Berlin (août 1961)"
+   },
+   "date": {
+    "start": 1961,
+    "precision": "month",
+    "display": "August 1961"
+   },
+   "location": [
+    "Berlin (Germany)"
+   ],
+   "actors": [
+    "the German Democratic Republic (East Germany)",
+    "the Soviet Union",
+    "West Berliners"
+   ],
+   "summary_as_taught": "The chapter opens with an August 1966 photograph: the Berlin Wall seen from the Reichstag, a single city cut in half. The textbook teaches that on 13 August 1961 the GDR sealed off West Berlin — a literal divider of Germany and, in the chapter's telling, a literal divider of the world. The Wall is the image by which the bipolarization of the planet becomes visible, recurring in the introduction, the chronology and Lesson 1 as the standing symbol of everything that follows.",
+   "quote": {
+    "text": "Coupant la ville en deux, le mur devient un véritable symbole de la bipolarisation du monde.",
+    "translation_en": "Cutting the city in two, the wall becomes a true symbol of the bipolarization of the world.",
+    "locator": "Ouverture — Une nouvelle donne géopolitique : bipolarisation et émergence du tiers-monde — https://www.lelivrescolaire.fr/page/5791333 — manuel p. 166"
+   },
+   "themes": [],
+   "emphasis": 3,
+   "framing_notes": "The Wall is the chapter's opening image and recurring symbol — taught not as German history but as the world's mirror. The textbook never tells the reader whether the Wall is just or unjust; it teaches that this single structure makes the bipolar world visible. Anchored in the opening photograph, the chronology and Lesson 1, it functions more as cosmography than as biography. A French textbook opens Cold War history with a German landscape that frames the world elsewhere.",
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 5 — Une nouvelle donne géopolitique : bipolarisation et émergence du tiers-monde (pp. 166-190)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "berlin-wall"
+   }
+  },
+  {
+   "id": "fr-cuban-missile-crisis-1962",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "1962: The Cuban Missile Crisis",
+    "local": "1962 : la crise des missiles de Cuba"
+   },
+   "date": {
+    "start": 1962,
+    "precision": "month",
+    "display": "October 1962"
+   },
+   "location": [
+    "Cuba",
+    "Washington, D.C. (USA)",
+    "Moscow (USSR)"
+   ],
+   "actors": [
+    "John F. Kennedy",
+    "Nikita Khrushchev",
+    "Fidel Castro",
+    "Robert F. Kennedy"
+   ],
+   "summary_as_taught": "In October 1962, American U-2 planes photograph Soviet missile bases under construction in Cuba. For twelve days the United States and the USSR teeter on the edge of nuclear war — the chapter calls it the apogee of Cold War tensions and the moment the world came closest to open nuclear conflict. Robert Kennedy's memoir records the ExComm's fear in staccato questions; relief comes when Soviet ships halt at the blockade line. Khrushchev withdraws the missiles in exchange for a US no-invasion pledge, and the chapter teaches Détente as beginning here.",
+   "quote": {
+    "text": "Le monde était-il au bord de l'holocauste ?",
+    "translation_en": "Was the world on the brink of holocaust?",
+    "locator": "Point de passage — 1962 : la crise des missiles de Cuba — https://www.lelivrescolaire.fr/page/5788892 — manuel p. 174"
+   },
+   "themes": [
+    "never-again"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter treats the Crisis as the emotional peak of the Cold War — its 'apogée' — and as the gateway to Détente. Robert Kennedy's memoir (Doc. 3) is given the most space and the most human voices, edging the textbook's prose toward memoir-level subjectivity. The Cuban side is barely heard: Castro's view is filtered entirely through American and Soviet sources, and the Soviet declaration (Doc. 2) is given in the formal Cold War rhetorical register. No policy error is admitted on either side.",
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 5 — Une nouvelle donne géopolitique : bipolarisation et émergence du tiers-monde (pp. 166-190)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "cuban-missile-crisis"
+   }
+  },
+  {
+   "id": "fr-decolonization-wave-1945-1962",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "The Wave of Decolonisation (1945–1962)",
+    "local": "L'émancipation des colonies européennes"
+   },
+   "date": {
+    "start": 1945,
+    "end": 1962,
+    "precision": "era",
+    "display": "1945–1962"
+   },
+   "location": [
+    "India and Pakistan",
+    "French Algeria",
+    "Dutch East Indies (Indonesia)",
+    "French Indochina (Vietnam)",
+    "Sub-Saharan Africa (1960)"
+   ],
+   "actors": [
+    "Jawaharlal Nehru",
+    "Gamal Abdel Nasser",
+    "Ho Chi Minh",
+    "European colonial powers",
+    "Algerian FLN and other independence movements"
+   ],
+   "summary_as_taught": "Between 1945 and the early 1960s the European empires dissolve. Where the metropole accepts the inevitable — British India in 1947, much of black Africa in 1960 — independence is negotiated; where it digs in — Dutch East Indies (1945-49), British Malaya and Kenya, French Indochina and especially French Algeria (1954-62) — it is fought. The new states inherit borders drawn by colonial administrations, deep social fractures and religious or ethnic divisions; the textbook singles out India and Pakistan tearing each other apart in 1947 'dans une guerre particulièrement sanglante, menant à des transferts de population massifs entre les deux pays.' The metropoles, meanwhile, retain close ties: the British through the Commonwealth, the French through what is later denounced as 'Françafrique.'",
+   "quote": {
+    "text": "Les nouveaux États sont divisés par des désaccords profonds, qui aboutissent parfois à des conflits ouverts. C'est le cas de l'Inde (à majorité hindoue) et du Pakistan (à majorité musulmane), qui s'affrontent en 1947 dans une guerre particulièrement sanglante, menant à des transferts de population massifs entre les deux pays.",
+    "translation_en": "The new States are divided by deep disagreements, which sometimes lead to open conflicts. This is the case of India (with a Hindu majority) and Pakistan (with a Muslim majority), who clashed in 1947 in a particularly bloody war, leading to massive transfers of population between the two countries.",
+    "locator": "Cours — De nouveaux acteurs : décolonisation et émergence du tiers-monde — https://www.lelivrescolaire.fr/page/5782829 — manuel p. 180"
+   },
+   "themes": [
+    "liberation",
+    "inner-war"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter universalises decolonisation — Dutch, British and French empires taught together, French Algeria given one line among many wars. The new states' inheritance of colonial borders and divisions is emphasised more than their freedom struggles; India-Pakistan 1947 is the chapter's emblem of new states that could not escape their colonial past. French Algeria receives less space than Indochina or Vietnam, unusual for a French textbook — the chapter's framing keeps decolonisation global rather than national.",
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 5 — Une nouvelle donne géopolitique : bipolarisation et émergence du tiers-monde (pp. 166-190)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-bandung-non-aligned-1955",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "Bandung (1955) and the Birth of the Non-Aligned Movement",
+    "local": "Bandung (1955) et le mouvement des non-alignés"
+   },
+   "date": {
+    "start": 1955,
+    "end": 1961,
+    "precision": "era",
+    "display": "1955–1961"
+   },
+   "location": [
+    "Bandung (Indonesia)",
+    "Belgrade (Yugoslavia)"
+   ],
+   "actors": [
+    "Jawaharlal Nehru",
+    "Josip Broz Tito",
+    "Gamal Abdel Nasser",
+    "Sukarno"
+   ],
+   "summary_as_taught": "In April 1955, twenty-nine Asian and African states gather at Bandung, Indonesia. The textbook presents this as the founding moment of a Third World that refuses to choose between Washington and Moscow — 'Deux voies se dégagent', the Bandung-Belgrade non-aligned movement and the pan-Arab movement around Nasser's Egypt. The movement captures the optimism of decolonisation but does not hold together: Cuba and Yugoslavia, both communist, join; the new states remain poor and dependent on the very superpowers they wished to escape. Bandung is taught as both an opening and an early disappointment.",
+   "quote": {
+    "text": "Deux voies se dégagent : d'une part la construction d'un « mouvement des non-alignés », qui refusent de prendre parti dans la guerre froide ; de l'autre l'émergence d'un mouvement panarabe, autour du président égyptien Nasser, qui nationalise le canal de Suez en 1956.",
+    "translation_en": "Two paths emerge: on the one hand the construction of a \"non-aligned movement\", which refuses to take sides in the Cold War; on the other the emergence of a pan-Arab movement around the Egyptian president Nasser, who nationalises the Suez Canal in 1956.",
+    "locator": "Contexte — 1945-1970 : le monde au cœur de la Guerre froide — https://www.lelivrescolaire.fr/page/5788102 — manuel p. 170"
+   },
+   "themes": [],
+   "emphasis": 3,
+   "framing_notes": "Bandung is taught as the founding and the disappointment of the Third World in a single stroke. The two-voices framing — non-alignment vs pan-Arabism — gives Cairo and Belgrade equal weight; the sub-Saharan African states' role is underexplored (the 1960 independence of 17 African countries is itemised in the chronology but not narrated). Cuba and Yugoslavia joining the non-aligned is taught as evidence of the movement's incoherence rather than its inclusivity.",
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 5 — Une nouvelle donne géopolitique : bipolarisation et émergence du tiers-monde (pp. 166-190)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "bandung-non-aligned"
+   }
+  },
+  {
+   "id": "fr-indochina-vietnam-wars",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "The Indochina and Vietnam Wars",
+    "local": "Les guerres d'Indochine et du Vietnam"
+   },
+   "date": {
+    "start": 1946,
+    "end": 1975,
+    "precision": "era",
+    "display": "1946–1975"
+   },
+   "location": [
+    "Vietnam",
+    "Laos",
+    "Cambodia"
+   ],
+   "actors": [
+    "Ho Chi Minh",
+    "Richard Nixon",
+    "the Viet Minh and Viet Cong",
+    "United States military",
+    "French Expeditionary Corps"
+   ],
+   "summary_as_taught": "For France the war begins in Indochina and ends at Geneva in 1954; for the United States it begins when American advisors are sent to South Vietnam and intensifies into a ground war from 1965 to 1973. The chapter teaches both as Cold War wars-by-proxy — a South Vietnam supported by the United States against a North Vietnam supported by China and the USSR — and as wars of national liberation. Ho Chi Minh frames his side in 1954 as nine years of shared suffering for peace, unity, independence and democracy; Richard Nixon, defending withdrawal in 1971, frames the American side as the refusal to 'abandonner nos amis.' The war ends with the fall of Saigon in 1975.",
+   "quote": {
+    "text": "C'est pour défendre la paix, l'unité, l'indépendance et la démocratie que, durant neuf longues années, notre peuple, notre armée, nos cadres et notre gouvernement ont, d'un même cœur, enduré de nombreuses souffrances [...]",
+    "translation_en": "It is to defend peace, unity, independence and democracy that, for nine long years, our people, our army, our cadres and our government have, with one heart, endured many sufferings [...]",
+    "locator": "Point de passage — Les guerres d'Indochine et du Vietnam — https://www.lelivrescolaire.fr/page/5782846 — manuel p. 182"
+   },
+   "themes": [
+    "endurance"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter teaches the Indochina/Vietnam wars from a French starting point — the 1954 Geneva Accords — but quickly shifts to a Cold War proxy-war framing. Ho Chi Minh and Nixon each get direct speech — equal-time diplomacy — and the Warsaw Pact anti-American declaration (Doc. 3) is given full space. Vietnam is taught less as a Vietnamese story than as a four-power Cold War chess game with Vietnamese lives; the war's cost to civilians (Nick Ut's napalm photograph, 8 June 1972) is shown visually but not analysed in prose. A later passage in the same chapter (Cours 3, p. 186) restates the war in starker proxy-war terms — 'les communistes nord-vietnamiens bénéficient du soutien matériel de la Chine et de l'URSS, tandis que l'armée américaine intervient directement aux côtés du Sud-Vietnam' — naming China's material support explicitly, a detail this point de passage's own documents leave implicit. (Folded in from the coverage-diff's cn-ht-05-chine-vietnam-coree lead rather than duplicated as a new event, since this event already covers the Vietnam war in full.)",
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 5 — Une nouvelle donne géopolitique : bipolarisation et émergence du tiers-monde (pp. 166-190)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "vietnam-war"
+   }
+  },
+  {
+   "id": "fr-1968-world-revolt",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "1968: A Year of Global Protest",
+    "local": "L'année 1968 dans le monde"
+   },
+   "date": {
+    "start": 1968,
+    "precision": "year",
+    "display": "1968"
+   },
+   "location": [
+    "Prague (Czechoslovakia)",
+    "Paris (France)",
+    "West Berlin (Germany)",
+    "United States"
+   ],
+   "actors": [
+    "Alexandre Dubček",
+    "Angela Davis",
+    "Martin Luther King",
+    "students and workers worldwide",
+    "Warsaw Pact armies"
+   ],
+   "summary_as_taught": "The chapter places 1968 at the centre of its third Point de passage. In the East, the Prague Spring tries to invent 'socialism with a human face' under Dubček — a programme promising freedom of the press, freedom of movement including 'le droit du citoyen de voyager à l'étranger', and reparations for past injustices. Soviet tanks arrive in August and the experiment ends; Dubček is removed. In the West, the same year brings anti-war protests against Vietnam, the New Left, the women's movement and the assassination of Martin Luther King sparking uprisings across US Black communities — Angela Davis, who joined the US Communist Party that summer, records her own political coming-of-age. The chapter teaches 1968 as a worldwide refusal, more often crushed than triumphant.",
+   "quote": {
+    "text": "Je n'oublierai jamais la célébration du 1er mai 1968 à Prague. [...] Après des années de mises en scène soigneusement réglées, c'était un happening spontané – personne n'encadrait des colonnes marchant au pas et brandissant des slogans fournis par la centrale.",
+    "translation_en": "I will never forget the celebration of 1 May 1968 in Prague. [...] After years of carefully staged scenes, it was a spontaneous happening — nobody was marshalling columns marching in step and brandishing slogans handed down by headquarters.",
+    "locator": "Point de passage — L'année 1968 dans le monde — https://www.lelivrescolaire.fr/page/5782990 — manuel p. 188"
+   },
+   "themes": [
+    "crushed-dissent",
+    "justice-cry"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter teaches 1968 as a worldwide event, but the East-bloc story (Prague Spring) is given more time and emotional weight than the Western movements, which are summarised in a single dense paragraph. The American civil-rights narrative enters chiefly through Angela Davis's autobiography; Martin Luther King is named only at the moment of his death. The Prague Spring quotations are given more lyrical space than the Western student movements, which remain visual and anonymous. Paris–May 1968, foundational in French memory, is absent from the visible sources here — the chapter keeps its frame global rather than French-national.",
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 5 — Une nouvelle donne géopolitique : bipolarisation et émergence du tiers-monde (pp. 166-190)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-great-leap-forward-famine",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "The Great Leap Forward and Its Famine",
+    "local": "Le Grand Bond en avant et la famine"
+   },
+   "date": {
+    "start": 1958,
+    "end": 1962,
+    "precision": "era",
+    "display": "1958–1962"
+   },
+   "location": [
+    "China"
+   ],
+   "actors": [
+    "Mao Zedong",
+    "Chinese Communist Party"
+   ],
+   "summary_as_taught": "Under Mao's totalitarian rule and still backed by the USSR, China launches an industrial-modernisation drive — but the chapter states flatly that the 'Great Leap Forward' disorganises the Chinese economy and causes a famine that kills approximately 45 million people. Mao is sidelined for a time as a result. The figure is given without qualification or elaboration; the chapter does not narrate the famine itself, only names its scale and its policy cause before moving on to Mao's political comeback.",
+   "quote": {
+    "text": "Mais le « Grand Bond en avant » désorganise l'économie chinoise et entraîne une famine qui cause environ 45 millions de morts.",
+    "translation_en": "But the 'Great Leap Forward' disorganises the Chinese economy and causes a famine that kills approximately 45 million people.",
+    "locator": "Cours — Les points chauds de la Guerre froide — Le rôle de la Chine — https://www.lelivrescolaire.fr/page/5782928 — manuel p. 186"
+   },
+   "themes": [
+    "endurance",
+    "ideology-versus-expertise"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Two sentences within a compact 'La Chine de Mao' paragraph, without dedicated documents (contrast the Cuban Missile Crisis or Vietnam point de passage, each with 2-3 primary sources). The causal chain is stated directly — a policy 'disorganises the economy' and 'causes' the famine — without softening, but also without discussion of Mao's personal responsibility or the scale relative to other 20th-century catastrophes. Divergence-watch: this corpus already carries the episode from China's own textbooks, Ethiopia, India, Japan and the US; France's telling, folded here from the coverage-diff after the primary (minimax, CN-jurisdiction) drafter surfaced zero China content in this chapter, makes it at least a sixth lane — still without a registered alignment key ('great-leap-forward' is not yet in data/global-events.json).",
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 5 — Une nouvelle donne géopolitique : bipolarisation et émergence du tiers-monde (pp. 166-190)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "great-leap-forward"
+   }
+  },
+  {
+   "id": "fr-cultural-revolution-1966",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "The Cultural Revolution and the Red Guards",
+    "local": "La Révolution culturelle et les gardes rouges"
+   },
+   "date": {
+    "start": 1966,
+    "end": 1969,
+    "precision": "era",
+    "display": "1966–1969"
+   },
+   "location": [
+    "China"
+   ],
+   "actors": [
+    "Mao Zedong",
+    "Red Guards"
+   ],
+   "summary_as_taught": "Sidelined after the Great Leap Forward's failure, Mao returns to the political forefront during the Cultural Revolution (1966-1969), leaning on the Red Guards — a vocabulary note explains these as Chinese high-school and university students inspired by Mao's Little Red Book. The chapter states the fact of Mao's reliance on the Red Guards without narrating what they did: no purges, denunciations or violence are described in this passage.",
+   "quote": {
+    "text": "Mao revient au premier plan lors de la Révolution culturelle (1966-1969), au cours de laquelle il s'appuie sur les gardes rouges .",
+    "translation_en": "Mao returns to the forefront during the Cultural Revolution (1966-1969), during which he leans on the Red Guards.",
+    "locator": "Cours — Les points chauds de la Guerre froide — Le rôle de la Chine — https://www.lelivrescolaire.fr/page/5782928 — manuel p. 186"
+   },
+   "themes": [
+    "ideology-versus-expertise"
+   ],
+   "emphasis": 4,
+   "framing_notes": "One sentence plus a vocabulary-box gloss on 'gardes rouges'; the chapter names the episode and its instrument (Red Guards, Little Red Book) but not its human cost, mirroring the spare treatment given to the Great Leap Forward two sentences earlier. Registry note: 'cultural-revolution' is already taught, per this corpus, by China's own textbooks, the US, Ethiopia and India, 'none gently' — France's telling is the gentlest of the five, the only one without any concession of damage or price, likely because the chapter allots it one sentence rather than a dedicated passage. Folded from the coverage-diff's cn-ht-05-revolution-culturelle-gardes-rouges lead; the shadow's separate cn-ht-05-mao-totalitaire-regime lead (the paragraph's opening clause, 'Mao Zedong impose un régime totalitaire') is not folded as its own event since it is the same paragraph's topic sentence, not distinct content — folding it too would triple-count one paragraph.",
+   "alignment": {
+    "global_key": "cultural-revolution"
+   },
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 5 — Une nouvelle donne géopolitique : bipolarisation et émergence du tiers-monde (pp. 166-190)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-nuclear-proliferation-1952-1964",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "Nuclear Proliferation Beyond the Two Superpowers: Britain, France, China",
+    "local": "La prolifération nucléaire"
+   },
+   "date": {
+    "start": 1952,
+    "end": 1964,
+    "precision": "era",
+    "display": "1952–1964"
+   },
+   "location": [
+    "United Kingdom",
+    "France",
+    "China"
+   ],
+   "actors": [
+    "United Kingdom",
+    "France",
+    "China"
+   ],
+   "summary_as_taught": "Once the two superpowers both hold the bomb from 1949, the chapter tracks a second wave of nuclear proliferation among powers refusing to depend on either bloc for their security: Britain tests its bomb in 1952, France in 1960, and China in 1964. The three are named in a single sentence, presented as parallel cases of the same logic rather than three separate stories — the chapter does not distinguish France's own test (covered again, at length, in the following chapter's account of Gaullist grandeur) from the UK's or China's.",
+   "quote": {
+    "text": "Le Royaume-Uni (1952), la France (1960) puis la Chine (1964) se dotent à leur tour de la bombe atomique.",
+    "translation_en": "The United Kingdom (1952), France (1960) and then China (1964) in turn acquire the atomic bomb.",
+    "locator": "Cours — Au cœur de la Guerre froide — La course aux armements — https://www.lelivrescolaire.fr/page/5791335 — manuel p. 172"
+   },
+   "themes": [],
+   "emphasis": 3,
+   "framing_notes": "One sentence in a paragraph on the arms race; China is one of three names, not singled out, and France is named in the very same breath — this is not really China-specific content, so this audit rejects the shadow's implicit framing of it as a 'China' lead and folds it instead as the broader proliferation fact the chapter actually states. Folded from the coverage-diff's cn-ht-05-chine-bombe-atomique-1964 lead.",
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 5 — Une nouvelle donne géopolitique : bipolarisation et émergence du tiers-monde (pp. 166-190)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-sino-soviet-split-border-war",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "The Sino-Soviet Split, From Ideological Divergence to Border War",
+    "local": "La rupture sino-soviétique"
+   },
+   "date": {
+    "start": 1956,
+    "end": 1969,
+    "precision": "era",
+    "display": "1956–1969"
+   },
+   "location": [
+    "China",
+    "Soviet Union"
+   ],
+   "actors": [
+    "Mao Zedong",
+    "China",
+    "Soviet Union"
+   ],
+   "summary_as_taught": "Having been Moscow's ally after 1949, Maoist China is taught to progressively distance itself from the Soviet model through the 1960s — the chapter pairs this drift explicitly with Tito's earlier 1948 break from the USSR, both filed as 'des modèles communistes alternatifs.' The estrangement deepens as China's growing military power and regional influence unsettle Moscow; by 1969 the two former allies fight a brief but real border conflict. The chapter frames this purely as inter-state rivalry, without dwelling on the ideological content of the Sino-Soviet dispute.",
+   "quote": {
+    "text": "Au cours des années 1960, la puissance militaire de la Chine et son influence grandissante sur les pays voisins entraînent de fortes tensions avec l'URSS. Les deux anciens alliés vont jusqu'à se livrer un bref conflit frontalier en 1969.",
+    "translation_en": "During the 1960s, China's military power and its growing influence over neighbouring countries create strong tensions with the USSR. The two former allies even fight a brief border conflict in 1969.",
+    "locator": "Cours — Les points chauds de la Guerre froide — Le rôle de la Chine — https://www.lelivrescolaire.fr/page/5782928 — manuel p. 186"
+   },
+   "themes": [],
+   "emphasis": 3,
+   "framing_notes": "Combines two coverage-diff leads that describe one continuous arc from two different sections of the chapter: cn-ht-05-sino-soviet-split-1960s (p. 172, 'Des modèles communistes alternatifs') and cn-ht-05-chine-urss-conflit-frontalier-1969 (p. 186, 'Le rôle de la Chine') — the chapter's own p. 186 sentence calls China and the USSR 'les deux anciens alliés,' explicitly referring back to the earlier estrangement, so one event rather than two avoids fragmenting what the book treats as a single throughline. 'sino-soviet-split' is already a noted candidate key in data/global-events.json's _candidates field (from the China lane, 2026-07-07) and the US lane carries related content — this FR event is a further, concrete data point for that promotion.",
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 5 — Une nouvelle donne géopolitique : bipolarisation et émergence du tiers-monde (pp. 166-190)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-korean-war-1950",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "The Korean War",
+    "local": "La guerre de Corée"
+   },
+   "date": {
+    "start": 1950,
+    "end": 1953,
+    "precision": "era",
+    "display": "1950–1953"
+   },
+   "location": [
+    "Korea"
+   ],
+   "actors": [
+    "North Korea",
+    "South Korea",
+    "United States",
+    "China",
+    "Soviet Union",
+    "United Nations"
+   ],
+   "summary_as_taught": "In 1950, Soviet-backed North Korea invades South Korea; at the UN's request, the United States leads a coalition that pushes the invasion back, and in turn the Chinese army comes to the rescue of the communist camp. The chapter reports the war ending in 1953 with a return to the original border — the entire episode is compressed into a single short paragraph, one of several 'points chauds' surveyed in this section rather than a dedicated point de passage.",
+   "quote": {
+    "text": "En 1950, la Corée du Nord, soutenue par l'URSS, envahit sa voisine du Sud. [...] À son tour, l'armée chinoise se porte au secours du camp communiste",
+    "translation_en": "In 1950, North Korea, backed by the USSR, invades its southern neighbour. [...] In turn, the Chinese army comes to the rescue of the communist camp.",
+    "locator": "Cours — Les points chauds de la Guerre froide — Un monde instable — https://www.lelivrescolaire.fr/page/5782928 — manuel p. 186"
+   },
+   "themes": [],
+   "emphasis": 3,
+   "framing_notes": "Entirely absent from the primary's six events despite being one of the chapter's own named 'points chauds.' Folded from the coverage-diff's cn-ht-05-chine-vietnam-coree lead, which the shadow had bundled together with Vietnam; this audit splits the lead in two — the Korean War stands as its own event here (a distinct war with its own paragraph and resolution), while the shadow's China-materially-supports-Vietnam detail is folded into fr-indochina-vietnam-wars's framing_notes instead, since that event already covers Vietnam at length and a second Vietnam event would duplicate it.",
+   "alignment": {
+    "global_key": "korean-war"
+   },
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 5 — Une nouvelle donne géopolitique : bipolarisation et émergence du tiers-monde (pp. 166-190)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  }
+ ]
+}

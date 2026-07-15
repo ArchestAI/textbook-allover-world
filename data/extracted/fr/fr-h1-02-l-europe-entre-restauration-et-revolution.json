@@ -1,0 +1,283 @@
+{
+ "_note": "LLM-DRAFT extraction by deepseek/deepseek-v4-flash; mechanically validated (quotes verbatim, vocab, schema). Tier-3 audited by Claude (A4, 2026-07-15): fr-congres-vienne flipped subject world-history (the Congress redraws Europe collectively; France appears only via Talleyrand's diplomacy, not as the story's protagonist) and gained alignment.global_key='french-revolution' (Q6534, verified in data/global-events.json) -- Ethiopia's own et-napoleon-era event already bundles 'Napoleon Bonaparte and the Congress of Vienna' under this same key, so this is a precedented pairing, not a stretch; Greece (gr-congress-vienna) and the US (us-wh-congress-of-vienna-conservative-order-1814-1815) each teach the same Congress but sit untagged -- flagged in the report for a consolidation-pass backfill. fr-chios-massacre gained alignment.global_key='greek-1821' (Q182062) -- Egypt, Greece and Turkey already carry this key; France's Philhellene angle (Hugo, Delacroix, Byron, Benjamin Constant) is a genuine fourth voice on the same wound. All five locators were missing 'manuel p. N' despite the source section header showing it in every case -- added. source.kind corrected to commercial-textbook (was official-textbook); grade normalized to 'Premiere'. Themes and framing_notes otherwise held. All five events set status: verified.",
+ "extractor": {
+  "provider": "deepseek",
+  "model": "deepseek-v4-flash",
+  "attempts": [
+   {
+    "round": 0,
+    "usage": {
+     "prompt_tokens": 15690,
+     "completion_tokens": 3264,
+     "total_tokens": 18954,
+     "prompt_tokens_details": {
+      "cached_tokens": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 762
+     },
+     "prompt_cache_hit_tokens": 0,
+     "prompt_cache_miss_tokens": 15690
+    },
+    "secs": 31.0,
+    "problems": [
+     "fr-chios-massacre: quote.text is NOT verbatim in the source — copy it exactly or drop the quote",
+     "fr-chios-massacre: quote is 3 sentences (max 2) — keep the most striking 2, or bridge with an omission marker [...]",
+     "fr-trois-glorieuses: quote.text is NOT verbatim in the source — copy it exactly or drop the quote"
+    ]
+   },
+   {
+    "round": 1,
+    "usage": {
+     "prompt_tokens": 15788,
+     "completion_tokens": 7610,
+     "total_tokens": 23398,
+     "prompt_tokens_details": {
+      "cached_tokens": 15616
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 4705
+     },
+     "prompt_cache_hit_tokens": 15616,
+     "prompt_cache_miss_tokens": 172
+    },
+    "secs": 60.3,
+    "problems": []
+   }
+  ]
+ },
+ "events": [
+  {
+   "id": "fr-congres-vienne",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "The Congress of Vienna and the Metternich System",
+    "local": "Le congrès de Vienne et le système Metternich"
+   },
+   "date": {
+    "start": 1814,
+    "end": 1815,
+    "precision": "year",
+    "display": "1814–1815"
+   },
+   "location": [
+    "Vienna",
+    "Europe"
+   ],
+   "actors": [
+    "Klemens von Metternich",
+    "Charles Maurice de Talleyrand",
+    "Great Powers (Austria, Prussia, Russia, United Kingdom)"
+   ],
+   "summary_as_taught": "After Napoleon's fall, European powers met at the Congress of Vienna to restore monarchies and establish a balance of power through multilateral diplomacy, the 'Concert of Europe'. Metternich championed conservation of existing institutions against revolutionary ideas, but national and liberal aspirations were ignored, leading to later tensions.",
+   "quote": {
+    "text": "L'idée de souveraineté comprend celle du droit suprême et de la puissance suprême. Le droit sans la puissance est une chimère 1 , et la puissance sans le droit est un abus.",
+    "translation_en": "The idea of sovereignty includes that of supreme right and supreme power. Right without power is a chimera, and power without right is an abuse.",
+    "locator": "Point de passage 1 — Le système Metternich : maintenir l'équilibre européen — Doc. 5 La souveraineté des peuples selon Metternich — https://www.lelivrescolaire.fr/page/6576403, manuel p. 62"
+   },
+   "themes": [
+    "one-earth"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter presents the Congress as a dual achievement: it created a long peace through multilateralism, but at the cost of suppressing national self-determination. Metternich's conservative ideology is quoted directly, showing his view that popular sovereignty is impossible. Divergence-watch: this is the settlement that follows directly on Napoleon's fall (see fr-1812-1815-end-empire, Ch.1) — France appears here only as a defeated party represented by Talleyrand's diplomacy, a striking change of vantage from the chapter that precedes it.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 2 — L'Europe entre restauration et révolution (1814-1848) (pp. 56-70)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "Première",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "wikidata": "Q6534",
+    "also": [
+     "french-revolution"
+    ]
+   }
+  },
+  {
+   "id": "fr-chios-massacre",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "The Chios Massacre and Greek War of Independence",
+    "local": "Les massacres de Chios : la lutte pour l'indépendance de la Grèce"
+   },
+   "date": {
+    "start": 1821,
+    "end": 1832,
+    "precision": "decade",
+    "display": "1821–1832 (Independence 1827)"
+   },
+   "location": [
+    "Chios (Greek island)",
+    "Greece",
+    "Ottoman Empire"
+   ],
+   "actors": [
+    "Greek revolutionaries",
+    "Ottoman forces",
+    "Philhellenes (Lord Byron, Eugène Delacroix, Victor Hugo)",
+    "Benjamin Constant"
+   ],
+   "summary_as_taught": "The Greek revolt against Ottoman rule in 1821 led to a brutal repression, notably the 1822 massacre on Chios where tens of thousands were killed. This atrocity galvanized European public opinion through Romantic art and literature, turning the Greek cause into a European crusade. After intervention by Great Powers, Greece achieved independence in 1827.",
+   "quote": {
+    "text": "Les Turcs ont passé là. Tout est ruine et deuil.",
+    "translation_en": "The Turks passed there. All is ruin and mourning.",
+    "locator": "Point de passage 2 — Les massacres de Chios : la lutte pour l'indépendance de la Grèce — Doc. 1 La désolation de Chios (Victor Hugo) — https://www.lelivrescolaire.fr/page/6576423, manuel p. 64"
+   },
+   "themes": [
+    "liberation",
+    "word-power"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter makes the emotional peak the Chios massacre, using Hugo's poem and Delacroix's painting to emphasize suffering and Western solidarity. Greek voices are present (Kolokotronis), but the narrative centers on how European intellectuals made the cause their own. The 'massacre' is described as a turning point in international opinion. Divergence-watch: Greece teaches this same war as its own birth through martyrs (Chios, Messolonghi); Turkey teaches the same years as the 'Yunan isyanı', a rebellion that dismembered an order. France's telling adds a third vantage — the outside sympathizer's, not the combatant's.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 2 — L'Europe entre restauration et révolution (1814-1848) (pp. 56-70)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "Première",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "greek-1821",
+    "wikidata": "Q182062"
+   }
+  },
+  {
+   "id": "fr-trois-glorieuses",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "The July Revolution: The Three Glorious Days",
+    "local": "Les Trois Glorieuses (juillet 1830)"
+   },
+   "date": {
+    "start": 1830,
+    "precision": "day",
+    "display": "27-29 juillet 1830"
+   },
+   "location": [
+    "Paris",
+    "France"
+   ],
+   "actors": [
+    "Charles X",
+    "Louis-Philippe I",
+    "Parisian people",
+    "Deputies (Eusèbe Salverte)",
+    "Lady Aylmer"
+   ],
+   "summary_as_taught": "King Charles X's reactionary ordinances of July 25, 1830, provoked three days of uprising in Paris (27-29 July). The people erected barricades and fought royal troops, forcing Charles to abdicate. The revolution was quickly co-opted by liberal deputies who placed Louis-Philippe on the throne as a constitutional monarch, disappointing republicans.",
+   "quote": {
+    "text": "Le jeudi, à midi, le drapeau tricolore fut hissé sur les Tuileries. Le palais, que la garde suisse avait bravement défendu, fut occupé sans qu'il s'y commît aucun dégât.",
+    "translation_en": "On Thursday, at noon, the tricolor flag was hoisted over the Tuileries. The palace, which the Swiss Guard had bravely defended, was occupied without any damage being done.",
+    "locator": "Point de passage 3 — Juillet 1830 - Les Trois Glorieuses — Doc. 2 Le témoignage d'une Britannique (Lady Aylmer) — https://www.lelivrescolaire.fr/page/6576445, manuel p. 68"
+   },
+   "themes": [
+    "popular-sovereignty",
+    "liberation"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter highlights the popular nature of the revolution but notes it was 'recovered' by the bourgeoisie, leading to a monarchy that maintained property-based suffrage. The contrast between popular sacrifice and political outcome is stressed.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 2 — L'Europe entre restauration et révolution (1814-1848) (pp. 56-70)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "Première",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-1848-revolution",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "The February Revolution of 1848 and the Second Republic",
+    "local": "La révolution de février 1848 et la IIe République"
+   },
+   "date": {
+    "start": 1848,
+    "precision": "month",
+    "display": "février 1848"
+   },
+   "location": [
+    "Paris",
+    "France"
+   ],
+   "actors": [
+    "Louis-Philippe I",
+    "Alphonse de Lamartine",
+    "Parisian workers and students",
+    "Feminist activists (Marie d'Agoult, Société pour l'émancipation des femmes)"
+   ],
+   "summary_as_taught": "Economic crisis and exclusion from political life due to census suffrage fueled a revolutionary movement in Paris. After the king's repression (fusillade du boulevard des Capucines) and his abdication, republicans proclaimed the Second Republic, introducing universal male suffrage. The revolution also saw feminist demands for rights and equality.",
+   "quote": {
+    "text": "Qu'entendons-nous par la réalisation de nos droits ? D'abord l'indépendance de nos personnes, assurée par le plus large système d'instruction primaire égale obligatoire et gratuite pour les deux sexes.",
+    "translation_en": "What do we mean by the realization of our rights? First, the independence of our persons, assured by the broadest system of primary education equal, compulsory and free for both sexes.",
+    "locator": "Cours — 1848, une flambée révolutionnaire en Europe — Doc. 1 Les revendications féministes en France (Société pour l'émancipation des femmes, mars 1848) — https://www.lelivrescolaire.fr/page/6576484, manuel p. 70"
+   },
+   "themes": [
+    "justice-cry",
+    "women-rising"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter emphasizes social and political grievances, including feminist voices often absent from traditional accounts. The rapid overthrow of the monarchy is contrasted with later disappointments (the June Days are not covered here — see the dedicated Ch.3 chapter, fr-june-days-1848). Tocqueville's 'wind of revolution' warning sets the tone.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 2 — L'Europe entre restauration et révolution (1814-1848) (pp. 56-70)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "Première",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-printemps-peuples",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "The Spring of Peoples (1848 Revolutions across Europe)",
+    "local": "Le Printemps des peuples (1848)"
+   },
+   "date": {
+    "start": 1848,
+    "precision": "year",
+    "display": "1848"
+   },
+   "location": [
+    "Europe (Austria, Prussia, Italy, Czech lands, Hungary, Poland, Romania)"
+   ],
+   "actors": [
+    "Revolutionary peoples and leaders",
+    "François-Joseph I (Austria)",
+    "Giuseppe Mazzini",
+    "Lajos Kossuth"
+   ],
+   "summary_as_taught": "The French February Revolution sparked a chain of uprisings across Europe demanding liberal constitutions, national unification, and independence. In the Austrian Empire, the revolutions forced Metternich's exile. However, conservative forces regrouped and by 1849 most insurrections were bloodily suppressed, except in France where the republic survived albeit briefly.",
+   "quote": null,
+   "themes": [
+    "liberation",
+    "unification"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The chapter presents the 1848 revolutions as a contagious wave ('contagion révolutionnaire') but emphasizes their failure: 'les révolutions aboutissent à quelques changements de régime, mais sont le plus souvent réprimées.' The geopolitical scope is broad, covering Central and Eastern Europe. No registered global_key exists yet for the 1848 wave itself (distinct from the Vienna settlement) — see report for cross-lane candidates.",
+   "source": {
+    "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 2 — L'Europe entre restauration et révolution (1814-1848) (pp. 56-70)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "Première",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-1re-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  }
+ ]
+}

@@ -10,7 +10,25 @@
 > rules, scripts, gotchas, consolidation checklist). This file is the roadmap; the playbook
 > is the how-to.
 >
-> **Status (2026-07-14):** TEN lanes complete & verified — India, Greece, Turkey,
+> **Status (2026-07-15):** ELEVEN lanes — **France landed** (Lelivrescolaire.fr
+> Histoire 2de/1re/Terminale, the first web-native lane: 33 units, 210 events, zero
+> T0 quote flags). **2,772 events · 130 alignment keys · 49 themes · gaze 809.**
+> The +22-key consolidation excavated threads hiding inside process keys
+> (berlin-wall ×6 lanes, cuban-missile-crisis ×5, vietnam-war ×4 — all were buried
+> under cold-war), lit the big fan-outs (great-depression ×6 · european-union ×4 ·
+> september-11-2001 · italian/german unifications ×5), and added the FR-anchored
+> pairs (three-orders-society — IN teaches the ideology's birth, FR the society that
+> lived it · pact-of-umar — FR/US quote the same document's clauses ·
+> great-leap-forward — CN's 'adjustment' beside FR/US 'famine' · english-revolution-1688
+> — CN's one long arc vs the West's two revolutions · marriage-equality, statute vs
+> court in the same year). France joins atomic-bombings (7th lane), korean-war +
+> cultural-revolution (5th), tiananmen-1989 (4th), may-fourth (3rd — the treaty-host's
+> telling, backfilled from a Décentrement box with Gandhi's 1922 trial beside it).
+> The §2 jurisdiction rule scored its cleanest catch (zero-China selections,
+> back-to-back, both CN providers — 9 events restored); minimax-m3 joined the provider
+> pool. Per-lane detail in PLAYBOOK §10; war stories in FIELD-NOTES 2026-07-15.
+>
+> Superseded — **Status (2026-07-14):** TEN lanes complete & verified — India, Greece, Turkey,
 > Ethiopia, Japan, Mexico, Iran, Egypt, China, United States. India and the US now
 > carry BOTH their national story and world history (NCERT Class XI Themes in World
 > History — **including the four 2022-rationalisation-deleted themes, extracted from

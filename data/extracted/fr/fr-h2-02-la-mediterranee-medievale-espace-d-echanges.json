@@ -1,0 +1,346 @@
+{
+ "_note": "LLM-DRAFT extraction by minimax/minimax-m3; mechanically validated (quotes verbatim, vocab, schema). Tier-3 audited by Claude (A1, 2026-07-15): subject flipped to world-history for the Bernard de Clairvaux event (chapter is the world-history 'Mediterranee medievale' unit; a French preacher does not make the Second Crusade France's own story, consistent with the file's other events); mistagged inner-war theme removed from the Fourth Crusade event (the theme is for civil war within one polity, not inter-civilizational conflict); tolerance added to the Venice event (the campo dei Mori immigrants honored two centuries later) and reconfirmed (not removed, on reflection) for the Pact of Umar event, matching how the US lane tags its own Pact-of-Umar telling of the same document; alignment keys added (crusades x3, verified against data/global-events.json; also=ibn-sina-canon for the Latin reception of the Canon of Medicine); Pierre le Venerable anglicized to Peter the Venerable; themes_proposed holy-war-justified added for Bernard's killing-is-glorious argument (no existing key fits). source.kind corrected to commercial-textbook. status: verified.",
+ "extractor": {
+  "provider": "minimax",
+  "model": "minimax-m3",
+  "attempts": [
+   {
+    "round": 0,
+    "usage": {
+     "total_tokens": 0,
+     "total_characters": 0
+    },
+    "secs": 547.4,
+    "problems": [
+     "output was not valid JSON: Expecting value: line 1 column 1 (char 0)"
+    ]
+   },
+   {
+    "round": 1,
+    "usage": {
+     "total_tokens": 45531,
+     "total_characters": 0,
+     "prompt_tokens": 15962,
+     "completion_tokens": 29569,
+     "prompt_tokens_details": {
+      "cached_tokens": 128
+     }
+    },
+    "secs": 231.6,
+    "problems": [
+     "fr-fourth-crusade-constantinople-1204: quote is 3 sentences (max 2) — keep the most striking 2, or bridge with an omission marker [...]",
+     "fr-saladin-reconquers-jerusalem-1187: quote is 4 sentences (max 2) — keep the most striking 2, or bridge with an omission marker [...]",
+     "fr-pact-of-umar-dhimmis: quote is 3 sentences (max 2) — keep the most striking 2, or bridge with an omission marker [...]"
+    ]
+   },
+   {
+    "round": 2,
+    "usage": {
+     "total_tokens": 47206,
+     "total_characters": 0,
+     "prompt_tokens": 16056,
+     "completion_tokens": 31150,
+     "completion_tokens_details": {
+      "reasoning_tokens": 26741
+     },
+     "prompt_tokens_details": {
+      "cached_tokens": 128
+     }
+    },
+    "secs": 1830.6,
+    "problems": []
+   }
+  ]
+ },
+ "events": [
+  {
+   "id": "fr-fourth-crusade-constantinople-1204",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "The Fourth Crusade sacks Constantinople (1204)",
+    "local": "La quatrième croisade et la prise de Constantinople (1204)"
+   },
+   "date": {
+    "start": 1204,
+    "precision": "year",
+    "display": "1204"
+   },
+   "location": [
+    "Constantinople (Istanbul today)",
+    "the Republic of Venice"
+   ],
+   "actors": [
+    "Latin crusaders",
+    "the Republic of Venice (whose commercial rivalry redirected the crusade)",
+    "Byzantine Greeks (the defeated Eastern Roman Empire)"
+   ],
+   "summary_as_taught": "In 1204, a crusade preached to retake Jerusalem from the Muslims was redirected by the Venetians toward their commercial rival Constantinople. The Latin crusaders conquered the Christian city and founded the Latin Empire of Constantinople (1204-1261). The chapter frames this as the moment that 'permanently widened the gap' between the Latin and Greek Christianities — two branches of the same faith could no longer be reconciled.",
+   "quote": {
+    "text": "Les Vénitiens parviennent à réorienter la croisade vers Constantinople, ville rivale, et les croisés la conquièrent en 1204. Ils fondent alors l'Empire latin de Constantinople.",
+    "translation_en": "The Venetians managed to redirect the crusade toward Constantinople, a rival city, and the crusaders conquered it in 1204. They then founded the Latin Empire of Constantinople.",
+    "locator": "Cours 1 — La diversité des sociétés méditerranéennes — Repères « La quatrième croisade (1204) » — https://www.lelivrescolaire.fr/page/6387814, manuel p. 68"
+   },
+   "themes": [],
+   "emphasis": 4,
+   "framing_notes": "The chapter frames this as the structural climax of East-West Christian alienation: a crusade preached for Jerusalem was turned by Venice against a Christian rival. The word 'betrayal' is absent; the event is taught as a political-commercial-religious collision. The textbook's neutral framing leaves students to draw their own conclusions about this Christian-on-Christian violence.",
+   "source": {
+    "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 2 — La Méditerranée médiévale : espace d’échanges et de conflits à la croisée de trois civilisations (pp. 64-86)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "Seconde (2nde)",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "crusades",
+    "wikidata": "Q12546"
+   }
+  },
+  {
+   "id": "fr-saladin-reconquers-jerusalem-1187",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "Saladin reconquers Jerusalem from the Latins (1187)",
+    "local": "Saladin reprend Jérusalem aux Latins (1187)"
+   },
+   "date": {
+    "start": 1187,
+    "precision": "year",
+    "display": "1187"
+   },
+   "location": [
+    "Egypt",
+    "Syria",
+    "Jerusalem (al-Quds)",
+    "the Latin Crusader states (Kingdom of Jerusalem)"
+   ],
+   "actors": [
+    "Saladin (1137-1193), son of a Kurdish military officer who became sultan of Egypt and Syria",
+    "the Fatimid caliphate of Cairo (ended by Saladin in 1169)",
+    "the Latin Crusader states of the Levant"
+   ],
+   "summary_as_taught": "Saladin — son of a Kurdish military officer, not born to rule — took Egypt in 1169, ending the Fatimid caliphate. He progressively reconquered Syria from the Latin Crusaders, taking Jerusalem in 1187. He then faced the Third Crusade (1189-1192), keeping Jerusalem but losing Acre. After his death in 1193 his empire was divided among his family. The textbook frames the reconquest of Jerusalem as the trigger for the Third Crusade and the high-water mark of Muslim recovery of the Latin East.",
+   "quote": {
+    "text": "Il reconquiert progressivement la Syrie aux dépends des Latins, jusqu'à leur reprendre Jérusalem en 1187. Il affronte en 1189-1192 la troisième croisade, parvenant à conserver Jérusalem, mais perdant Acre.",
+    "translation_en": "He progressively reconquered Syria from the Latins, until taking Jerusalem back from them in 1187. He confronted the Third Crusade in 1189-1192, managing to keep Jerusalem but losing Acre.",
+    "locator": "Cours 2 — Violences et affrontements — Repères « Saladin (1137-1193) » — https://www.lelivrescolaire.fr/page/6387894, manuel p. 70"
+   },
+   "themes": [
+    "liberation"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Saladin is one of the very few individuals given a dedicated biographical box in the chapter. The framing is biographical and neutral — no moral judgment about the taking of Jerusalem. The 'liberation' spirit fits because the chapter uses the verb 'reconquiert' (reconquers), framing the event as Muslim recovery of territory held by foreign Latin rulers.",
+   "source": {
+    "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 2 — La Méditerranée médiévale : espace d’échanges et de conflits à la croisée de trois civilisations (pp. 64-86)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "Seconde (2nde)",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "crusades",
+    "wikidata": "Q12546"
+   }
+  },
+  {
+   "id": "fr-bernard-clairvaux-second-crusade-1146",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "Bernard de Clairvaux preaches the failed Second Crusade (1146-1149)",
+    "local": "Bernard de Clairvaux et la deuxième croisade (1146-1149)"
+   },
+   "date": {
+    "start": 1146,
+    "end": 1149,
+    "precision": "year",
+    "display": "1146-1149"
+   },
+   "location": [
+    "Clairvaux (Champagne, where Bernard was abbot)",
+    "Western Europe (where Bernard preached the crusade)",
+    "Damascus (the failed target of the crusade)"
+   ],
+   "actors": [
+    "Bernard de Clairvaux (1090-1153), Cistercian monk and abbot of Clairvaux",
+    "Pope Eugene III (who called the crusade after the fall of Edessa in 1144)",
+    "the Latin crusaders who responded to Bernard’s preaching"
+   ],
+   "summary_as_taught": "When the Muslims took Edessa in 1144, the Latin East lost its first great city. Pope Eugene III called a new crusade, and Bernard de Clairvaux — Cistercian monk, advisor to popes and kings — was chosen to preach it across Western Europe. Bernard justified killing as a Christian duty ('Whether death is suffered or given, it is always a death for Christ'). The crusade ended in failure at Damascus, but the chapter uses the entire episode as a teaching moment about the political, religious and human complexity of a crusade — armies march, fail, but also interact with the populations they encounter.",
+   "quote": {
+    "text": "Que la mort soit subie, qu’elle soit donnée, c’est toujours une mort pour le Christ : elle n’a rien de criminel, elle est très glorieuse. [...] Mais, pour le moment, il vaut mieux que les païens soient tués.",
+    "translation_en": "Whether death is suffered or given, it is always a death for Christ: it is nothing criminal, it is very glorious. [...] But, for the moment, it is better that the pagans be killed.",
+    "locator": "Point de passage 1 — Bernard de Clairvaux et la deuxième croisade (1146-1149) — https://www.lelivrescolaire.fr/page/6387913, manuel p. 72"
+   },
+   "themes": [],
+   "emphasis": 5,
+   "framing_notes": "The chapter devotes an entire 'point de passage' to Bernard and the Second Crusade — a complete narrative arc: motivation (Edessa falls), preaching (Bernard tours Europe), justification (killing is 'glorious'), failure (siege of Damascus lifted). The Bernard quote is striking for the textbook's willingness to show how the medieval church explicitly justified killing. The chapter does not pass moral judgment on Bernard. It pairs his preaching with the Muslim chronicler Ibn al-Qalanisi's account of the failed siege, giving students two perspectives on the same event.",
+   "source": {
+    "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 2 — La Méditerranée médiévale : espace d’échanges et de conflits à la croisée de trois civilisations (pp. 64-86)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "Seconde (2nde)",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "themes_proposed": [
+    "holy-war-justified"
+   ],
+   "alignment": {
+    "global_key": "crusades",
+    "wikidata": "Q12546"
+   }
+  },
+  {
+   "id": "fr-pact-of-umar-dhimmis",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "The Pact of Umar: Christians and Jews as dhimmis in Islamic lands",
+    "local": "Le « Pacte d’Umar » et le statut de dhimmi"
+   },
+   "date": {
+    "start": 600,
+    "precision": "century",
+    "display": "early 7th century (recorded by al-Turtūshī in 1122)"
+   },
+   "location": [
+    "the caliphate’s conquered territories — Syria, Egypt, the Maghreb, al-Andalus"
+   ],
+   "actors": [
+    "Muslim rulers (the conquering caliphate)",
+    "Christian communities (Eastern churches, Copts, etc.)",
+    "Jewish communities of the Islamic world",
+    "Abū Bakr al-Turtūshī (1052-1126), the Andalusian jurist who recorded the pact"
+   ],
+   "summary_as_taught": "Christians and Jews living under Islamic rule could keep their religion and be protected, in exchange for submission to a set of restrictive conditions laid out in the Pact of Umar — recorded by the Andalusian jurist al-Turtūshī in 1122 but attributed to the early 7th century: no new churches or monasteries, no public worship, distinctive clothing, no weapons, deference to Muslims, and payment of the jizya tax. The chapter presents this neutrally as the legal framework that allowed Christian and Jewish minorities to remain in their homelands long after Muslim conquest. It notes that Muslims did not become a majority in the Islamic world until the 12th-13th centuries, implicitly justifying the system as a tool of minority-to-majority governance.",
+   "quote": {
+    "text": "Nous [les chrétiens] ne construirons plus ni couvents ni églises. Nous ne réparerons point ceux de ces édifices qui tomberaient en ruine.",
+    "translation_en": "We [the Christians] shall build no more monasteries or churches. Nor shall we repair those of these buildings that fall into ruin.",
+    "locator": "Cours 1 — La diversité des sociétés méditerranéennes — Doc. 4 « Le statut des chrétiens et des juifs en terre d’Islam » — https://www.lelivrescolaire.fr/page/6387814, manuel p. 68"
+   },
+   "themes": [
+    "tolerance"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The chapter frames the dhimmi status neutrally — neither as tolerance nor as persecution. The teaching is structural rather than moral: the chapter's purpose is to show how a multi-confessional Mediterranean worked in practice. The Pact of Umar is presented as the legal document that defined this status. Notable: the chapter uses the restrictive clauses verbatim from al-Turtūshī's 12th-century version, which gives a strong impression of subordination rather than protection.",
+   "source": {
+    "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 2 — La Méditerranée médiévale : espace d’échanges et de conflits à la croisée de trois civilisations (pp. 64-86)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "Seconde (2nde)",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "pact-of-umar"
+   }
+  },
+  {
+   "id": "fr-venice-maritime-power",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "Venice: a thalassocracy built on trade and immigration",
+    "local": "Venise, grande puissance maritime et commerciale"
+   },
+   "date": {
+    "start": 1200,
+    "end": 1500,
+    "precision": "era",
+    "display": "13th-15th century"
+   },
+   "location": [
+    "the Venetian lagoon (the city itself)",
+    "the Mediterranean (especially the eastern routes)",
+    "Morea / Peloponnese (origin of the campo dei Mori immigrants)",
+    "Crete and Cyprus (Venetian territorial conquests)"
+   ],
+   "actors": [
+    "the doges and patricians of Venice",
+    "Venetian merchants and sailors",
+    "the Byzantine emperors (who granted Venice its first trading privileges in the 11th century)",
+    "Greek immigrants from Morea (the three brothers of the campo dei Mori)"
+   ],
+   "summary_as_taught": "Built on sandy islands in a lagoon, Venice became one of the greatest commercial ports of the Latin West from the 13th century onward. It received Byzantine commercial privileges in the 11th century and imposed itself as the indispensable intermediary between all the Mediterranean shores. The chapter presents Venice as both a commercial powerhouse (a thalassocracy with its own fleet, arsenal, and territorial conquests including Crete and Cyprus) and a cosmopolitan port — illustrated by the campo dei Mori: three brothers from Byzantine Morea who settled in Venice in the 12th century, became rich, and were memorialized two centuries later with statues still showing them in turbans to mark their Eastern origin.",
+   "quote": {
+    "text": "Ici, toute chose qui existe et que l’on souhaiterait acheter se trouve, c’est l’une des choses les plus merveilleuses de Venise. De là, on accède au pont du Rialto, qui fut construit en 1458 et qui est une prouesse avec ses boutiques qui, parce qu’elles sont bien placées, se louent à prix d’or.",
+    "translation_en": "Here, every thing that exists and that one might wish to buy is to be found; it is one of the most marvelous things about Venice. From there, one reaches the Rialto bridge, which was built in 1458 and is a marvel with its shops which, because they are well located, rent at the price of gold.",
+    "locator": "Point de passage 2 — Venise, grande puissance maritime et commerciale — https://www.lelivrescolaire.fr/page/6387958, manuel p. 78"
+   },
+   "themes": [
+    "tolerance"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter gives Venice its own 'point de passage' — equal status to the Second Crusade — and an entire set of questions to test students' understanding. The framing is structural: Venice as a model of Latin commercial power and a thalassocracy. The campo dei Mori anecdote teaches ethnic and religious integration in a way rarely seen in medieval European textbooks: immigrants from Byzantium became Venetian patricians and were honored by their neighbors. The chapter presents Venice as a cosmopolitan success story built on migration and trade.",
+   "source": {
+    "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 2 — La Méditerranée médiévale : espace d’échanges et de conflits à la croisée de trois civilisations (pp. 64-86)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "Seconde (2nde)",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-arabic-knowledge-to-the-west",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "Arabic knowledge flows west: Ibn Sina, al-Khwarizmi and the Latin translators",
+    "local": "Les savoirs arabes parviennent à l’Occident latin"
+   },
+   "date": {
+    "start": 1100,
+    "end": 1300,
+    "precision": "era",
+    "display": "12th-13th century"
+   },
+   "location": [
+    "al-Andalus / Toledo (where major Latin translations were made)",
+    "Sicily (a Norman-ruled translation centre)",
+    "Baghdad (where the Arabic originals had been produced)"
+   ],
+   "actors": [
+    "Ibn Sina / Avicenne (980-1037), Persian physician and philosopher, author of the Canon of Medicine",
+    "al-Khwarizmi (9th century), mathematician whose name gave us 'algorithm'",
+    "Adelard of Bath (12th century), English philosopher who defended learning from Arab teachers",
+    "Robert of Ketton, Hermann the Dalmatian and Peter of Toledo (Latin translators at Toledo)",
+    "Peter the Venerable (1092-1156), abbot of Cluny who commissioned the first Latin translation of the Qur'an (c. 1142)"
+   ],
+   "summary_as_taught": "From the 12th century onward, Latin scholars rediscovered ancient authors through their Arabic translations. The compass and paper — Chinese inventions — reached the Latins via the Muslims around 1200. Ibn Sina's Canon of Medicine was translated into Latin at the end of the 12th century and remained in use into the 20th century. The chapter uses Adélard of Bath's dialogue — 'I, with reason as my guide, have learned things from my Arab teachers' — to show how this transfer forced Latin scholars to rethink their own traditions. Even Pierre le Vénérable's translation of the Qur'an (c. 1142) is taught as part of this same movement of textual transfer across the Mediterranean.",
+   "quote": {
+    "text": "Moi, avec la raison pour guide, j’ai appris des choses de mes professeurs arabes. Nous devons d’abord suivre la raison, puis l’autorité ensuite.",
+    "translation_en": "I, with reason as my guide, have learned things from my Arab teachers. We must follow reason first, and authority afterwards.",
+    "locator": "Cours 4 — La circulation des hommes et des idées — Doc. 3 « Les Occidentaux à l’écoute des savoirs arabes » — https://www.lelivrescolaire.fr/page/6387992, manuel p. 82"
+   },
+   "themes": [
+    "knowledge-quest"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter teaches knowledge transfer as a structural Mediterranean phenomenon, not as a one-off event. Ibn Sina is one of the few individuals given a biographical 'Repères' box. The chapter's framing reverses the modern assumption that medieval Europe was intellectually closed: it explicitly says the Latins 'rediscover' antiquity through Arabic intermediaries, and that the discoveries of al-Khwarizmi and Ibn Sina 'profoundly influenced Western science and technique'. The Adélard quote captures the spirit of intellectual openness the chapter wants to teach — but notably, France's textbook is teaching students to honor the Islamic world's contribution to European knowledge, rather than claiming credit for itself.",
+   "source": {
+    "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 2 — La Méditerranée médiévale : espace d’échanges et de conflits à la croisée de trois civilisations (pp. 64-86)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "Seconde (2nde)",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "also": [
+     "ibn-sina-canon"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,311 @@
+{
+ "_note": "LLM-DRAFT extraction by deepseek/deepseek-v4-flash; Tier-3 audited by Claude (France Tier-3 fleet, agent A8, 2026-07-15). Mechanical fixes: source.kind -> commercial-textbook, source.publisher 'Lelivrescolaire' -> 'Lelivrescolaire.fr' (all events). Three of the five primary events shipped with no quote at all (fr-iv-republique-atlantiste, fr-politique-grandeur, fr-construction-europeenne) despite the summaries asserting specific quotable facts; this audit added grounding verbatim quotes to all three (a drafter-behaviour surprise for this particular file -- deepseek is elsewhere reliable at quotes). fr-politique-grandeur was also narrowed to the military-independence strand (bomb + NATO exit) with its 'reform' theme trimmed and its diplomatic-outreach content carved out into the new fr-degaulle-china-soviet-outreach event, resolving the coverage-diff's flagged weak match (0.449) to the shadow's fr-ht-06-french-atomic-bomb. Dual-jurisdiction diff duty (brief step 3): the deepseek (CN-jurisdiction) primary's only brush with China content was the throwaway 'reached out to ... China' clause inside fr-politique-grandeur's summary -- no dedicated China content, despite the chapter's own paragraph on de Gaulle recognizing Mao's China. Adjudication of the 4 shadow leads: 3 combined and folded as fr-degaulle-china-soviet-outreach (China recognition, Vietnam criticism, Eastern-bloc visits -- one paragraph, one event, not three, per the source's own single subheading); 1 (NATO command exit) resolved by enrichment rather than a new event, since it was already present (if unquoted and uncredited) inside fr-politique-grandeur, which now carries its verbatim quote. All events re-verified against data/sources/fr/chapters/fr-ht-06*.txt.",
+ "extractor": {
+  "provider": "deepseek",
+  "model": "deepseek-v4-flash",
+  "attempts": [
+   {
+    "round": 0,
+    "usage": {
+     "prompt_tokens": 16200,
+     "completion_tokens": 5964,
+     "total_tokens": 22164,
+     "prompt_tokens_details": {
+      "cached_tokens": 16128
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 3384
+     },
+     "prompt_cache_hit_tokens": 16128,
+     "prompt_cache_miss_tokens": 72
+    },
+    "secs": 116.1,
+    "problems": []
+   }
+  ]
+ },
+ "events": [
+  {
+   "id": "fr-iv-republique-atlantiste",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "France under American leadership (1944–1958)",
+    "local": "La France sous le leadership des États-Unis"
+   },
+   "date": {
+    "start": 1944,
+    "end": 1958,
+    "precision": "decade",
+    "display": "1944–1958"
+   },
+   "location": [
+    "France"
+   ],
+   "actors": [
+    "United States",
+    "French government",
+    "Robert Schuman"
+   ],
+   "summary_as_taught": "France emerged weakened from WWII, with industrial production at 40% of pre-war levels. It relied on the Marshall Plan and joined NATO in 1949, anchoring itself in an Atlanticist security system. The chapter stresses that this dependency conditioned the opening of the French market and enabled reconstruction, while France retained its status as a permanent UN Security Council member.",
+   "themes": [],
+   "emphasis": 3,
+   "framing_notes": "The narrative presents France's Atlanticist orientation as necessary but constrained, emphasizing the tension between independence and dependence on US aid.",
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 6 — La France : une nouvelle place dans le monde (pp. 202–218)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "quote": {
+    "text": "Puissance vaincue en 1940 puis occupée, la France n'a pas après la guerre les moyens dʼune politique ambitieuse : la production industrielle de 1946 représente à peine 40 % de celle dʼavant-guerre.",
+    "translation_en": "A power defeated in 1940 and then occupied, France does not have the means for an ambitious policy after the war: industrial production in 1946 represents barely 40% of its pre-war level.",
+    "locator": "Cours — La France à l'heure de la Guerre froide — Une puissance fragilisée — https://www.lelivrescolaire.fr/page/12517616 — manuel p. 206"
+   }
+  },
+  {
+   "id": "fr-guerre-algerie-memoires",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "The Algerian War and its memories",
+    "local": "La guerre d'Algérie et ses mémoires"
+   },
+   "date": {
+    "start": 1954,
+    "end": 1962,
+    "precision": "decade",
+    "display": "1954–1962 (conflict); memories ongoing"
+   },
+   "location": [
+    "Algeria",
+    "France"
+   ],
+   "actors": [
+    "Front de libération nationale (FLN)",
+    "Charles de Gaulle",
+    "pieds-noirs",
+    "harkis",
+    "Simone de Beauvoir",
+    "Djamila Boupacha"
+   ],
+   "summary_as_taught": "The war was officially called 'events' until 1999. It was a war of national liberation, a civil war among Algerians, and a Franco-French conflict that nearly sparked a civil war in France. The chapter highlights the multiplicity of competing memories (pieds-noirs, harkis, FLN supporters, French soldiers) and the difficulty of building a shared narrative.",
+   "quote": {
+    "text": "Quand des dirigeants d'un pays acceptent que des crimes se commettent en son nom, tous les citoyens appartiennent à une nation criminelle. Consentirons-nous à ce que ce soit le nôtre ?",
+    "translation_en": "When the leaders of a country accept that crimes are committed in its name, all citizens belong to a criminal nation. Will we consent to this being ours?",
+    "locator": "Doc. 4 Djamila Boupacha, combattante du FLN devenue une icône — Point de passage — La guerre d’Algérie et ses mémoires (manuel p. 208) — https://www.lelivrescolaire.fr/page/12517606"
+   },
+   "themes": [
+    "inner-war",
+    "justice-cry",
+    "uprooted"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter devotes an entire 'point de passage' to the war's contested memories, emphasizing the difficulty of reconciliation and the long-term identity struggles of minority groups. The mention of torture and the inclusion of Simone de Beauvoir's denunciation highlight a critical, self-reflective approach.",
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 6 — La France : une nouvelle place dans le monde (pp. 202–218)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-constitution-1958",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "The 1958 Constitution and the Fifth Republic",
+    "local": "La Constitution de 1958"
+   },
+   "date": {
+    "start": 1958,
+    "precision": "year",
+    "display": "1958"
+   },
+   "location": [
+    "France"
+   ],
+   "actors": [
+    "Charles de Gaulle",
+    "Michel Debré",
+    "Pierre Mendès France",
+    "French electorate"
+   ],
+   "summary_as_taught": "Returning to power during the Algerian crisis, de Gaulle oversaw the drafting of a new Constitution adopted by referendum on 28 September 1958. It established a semi-presidential regime with a strong executive, including the president's power to dissolve the Assembly and rule by decree (Article 16). The 1962 amendment introduced direct election of the president. The chapter contrasts de Gaulle's vision of a strong state with Mendès France's parliamentary republicanism.",
+   "quote": {
+    "text": "Toute notre histoire, c'est l'alternance des immenses douleurs d'un peuple dispersé et des fécondes grandeurs d'une nation libre groupée sous l'égide d'un État fort.",
+    "translation_en": "All our history is the alternation between the immense sorrows of a scattered people and the fruitful greatness of a free nation grouped under the aegis of a strong State.",
+    "locator": "Doc. 2 La conception gaullienne des institutions de la République — Point de passage — Charles de Gaulle et Pierre Mendès France : deux conceptions de la République (manuel p. 212) — https://www.lelivrescolaire.fr/page/12517731"
+   },
+   "themes": [
+    "state-building",
+    "reform",
+    "rule-of-law"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter presents the 1958 Constitution as a foundational moment that ended the instability of the Fourth Republic. It highlights de Gaulle's deliberate centralization of power and the ongoing debate about the presidentialisation of the regime, including Mitterrand's critique.",
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 6 — La France : une nouvelle place dans le monde (pp. 202–218)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-politique-grandeur",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "De Gaulle's policy of grandeur: nuclear deterrence and independence",
+    "local": "« Une certaine idée de la France » : la politique de grandeur"
+   },
+   "date": {
+    "start": 1958,
+    "end": 1969,
+    "precision": "decade",
+    "display": "1958–1969"
+   },
+   "location": [
+    "France",
+    "Sahara",
+    "Polynesia",
+    "world"
+   ],
+   "actors": [
+    "Charles de Gaulle",
+    "French armed forces",
+    "Atomic Energy Commission"
+   ],
+   "summary_as_taught": "De Gaulle builds an independent French military posture: France tests its first atomic bomb in the Sahara in 1960 and a hydrogen bomb in French Polynesia in 1968, then in March 1966 withdraws French forces from NATO's integrated command — evacuating American bases and relocating NATO's headquarters from Fontainebleau to Brussels — while remaining formally within the Atlantic Alliance. The chapter frames both moves as assertions of national sovereignty and a message to Washington, though it notes the withdrawal's impact was largely symbolic since France kept cooperating with NATO.",
+   "themes": [
+    "state-building"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter treats de Gaulle's grandeur policy with admiration for its ambition but also notes its symbolic rather than real impact. It is presented as a defining feature of the Fifth Republic's early years. Narrowed at audit to the military-independence strand specifically (bomb + NATO exit, matching this Cours subsection's own heading); the diplomatic-outreach strand the original draft compressed into 'reached out to the Third World and China' is now its own event, fr-degaulle-china-soviet-outreach, matching the chapter's second subsection. Trimmed the 'reform' theme -- this passage is about asserting sovereignty through military posture, not domestic remaking. This edit also resolves the coverage-diff's weak match (0.449) to the shadow's fr-ht-06-french-atomic-bomb and folds the shadow's cn-ht-06-degaulle-exit-nato-command lead, which was already substantively present here but previously unquoted.",
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 6 — La France : une nouvelle place dans le monde (pp. 202–218)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "quote": {
+    "text": "Charles de Gaulle décide de quitter le commandement intégré de l'OTAN en mars 1966. Il s'agit à la fois de garder le contrôle de la défense nationale et d'envoyer un message aux États-Unis.",
+    "translation_en": "Charles de Gaulle decides to leave NATO's integrated command in March 1966. It is both a matter of keeping control of national defence and sending a message to the United States.",
+    "locator": "Cours — « Une certaine idée de la France » — Un outil militaire adapté aux ambitions de la France — https://www.lelivrescolaire.fr/page/12255771 — manuel p. 216"
+   }
+  },
+  {
+   "id": "fr-construction-europeenne",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "European construction: from the Schuman Plan to the Common Market",
+    "local": "La France et le projet européen"
+   },
+   "date": {
+    "start": 1950,
+    "end": 1968,
+    "precision": "decade",
+    "display": "1950–1968"
+   },
+   "location": [
+    "Western Europe"
+   ],
+   "actors": [
+    "Robert Schuman",
+    "Jean Monnet",
+    "Charles de Gaulle",
+    "Konrad Adenauer",
+    "Marcelle Devaud"
+   ],
+   "summary_as_taught": "France was a founding member of the European Coal and Steel Community (1951) and signed the Treaty of Rome establishing the EEC (1957). De Gaulle supported the Common Market but insisted on an 'Europe of states' with national vetoes, leading to the 'empty chair' crisis (1965). The chapter also highlights the Franco-German reconciliation sealed by the Élysée Treaty (1963) and the expansion of the EEC in the 1970s.",
+   "themes": [
+    "one-earth",
+    "builders"
+   ],
+   "emphasis": 4,
+   "framing_notes": "European integration is presented as a key instrument for French influence and economic modernization, but also as a contested space between national sovereignty and supranational ambition. The chapter emphasizes de Gaulle's role in shaping the direction of the EEC.",
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 6 — La France : une nouvelle place dans le monde (pp. 202–218)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified",
+   "quote": {
+    "text": "Pendant six mois, de juin 1965 à janvier 1966, Charles de Gaulle n'hésite pas à suspendre la participation de la France aux réunions du Conseil des ministres de la CEE : les décisions étant prises à l'unanimité, cette absence bloque toute avancée. C'est la « politique de la chaise vide ».",
+    "translation_en": "For six months, from June 1965 to January 1966, Charles de Gaulle does not hesitate to suspend France's participation in meetings of the EEC Council of Ministers: since decisions are taken unanimously, this absence blocks any progress. This is the 'empty chair policy.'",
+    "locator": "Cours — « Une certaine idée de la France » — La France et le projet européen — https://www.lelivrescolaire.fr/page/12255771 — manuel p. 216"
+   },
+   "alignment": {
+    "global_key": "european-union"
+   }
+  },
+  {
+   "id": "fr-degaulle-china-soviet-outreach",
+   "country": "FR",
+   "subject": "national-history",
+   "title": {
+    "en": "De Gaulle's Challenge to Bipolar Logic: Recognizing China, Criticizing Vietnam, Courting the Eastern Bloc",
+    "local": "La remise en cause du système bipolaire par de Gaulle"
+   },
+   "date": {
+    "start": 1964,
+    "end": 1968,
+    "precision": "era",
+    "display": "1964–1968"
+   },
+   "location": [
+    "France",
+    "China",
+    "Vietnam",
+    "Soviet Union",
+    "Poland",
+    "Romania"
+   ],
+   "actors": [
+    "Charles de Gaulle",
+    "Mao Zedong",
+    "United States",
+    "Soviet Union"
+   ],
+   "summary_as_taught": "The chapter frames de Gaulle's foreign policy as a running challenge to Cold War bipolarity: he backs the United States during the Berlin (1958-61) and Cuban (1962) crises yet openly questions American leadership, criticizes the US military intervention in Vietnam during a 1966 tour of Asia, and — refusing 'the logic of bloc' — recognizes Mao's China in 1964, years before Washington would. The same refusal sends him to the Eastern bloc itself: state visits to the USSR (1966), Poland (1967) and Romania (1968), all cast as steps toward a Europe not subordinated to either superpower.",
+   "quote": {
+    "text": "Son refus de la logique de bloc le conduit à reconnaître la Chine de Mao en 1964 et à se rapprocher du bloc soviétique, notamment par des voyages en URSS en 1966 ( doc 1 ), en Pologne en 1967 et en Roumanie en 1968.",
+    "translation_en": "His refusal of bloc logic leads him to recognise Mao's China in 1964 and to draw closer to the Soviet bloc, notably through visits to the USSR in 1966, Poland in 1967 and Romania in 1968.",
+    "locator": "Cours — « Une certaine idée de la France » — La remise en cause du système bipolaire — https://www.lelivrescolaire.fr/page/12255771 — manuel p. 216"
+   },
+   "themes": [],
+   "themes_proposed": [
+    "geopolitical-autonomy",
+    "multipolarity",
+    "cold-war-defiance"
+   ],
+   "emphasis": 4,
+   "framing_notes": "This one paragraph bundles three distinct moves — Vietnam criticism, China's recognition, and Eastern-bloc visits — under a single thesis ('remise en cause du système bipolaire'); the chapter does not give any of the three its own dedicated space or documents, in contrast to how Algeria and the 1958 Constitution each receive a full point de passage. Divergence-watch: China's own textbooks independently record France's 1964 recognition as a landmark in breaking China's diplomatic isolation (paired there with Bandung and the 1972 Nixon visit, tagged under this corpus's 'bandung-non-aligned' key) — the same fact, kept by each country's book around its own protagonist. Folded from the coverage-diff's three separate shadow leads (cn-ht-06-degaulle-chine-reconnaissance-1964, cn-ht-06-degaulle-asia-vietnam-criticism, cn-ht-06-degaulle-bloc-logic-soviet-visits), combined into one event since the source presents them as a single coherent paragraph under one subheading rather than three separate episodes -- keeping them apart, as the shadow drafts did, would have inflated one paragraph into three high-emphasis events.",
+   "source": {
+    "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 6 — La France : une nouvelle place dans le monde (pp. 202–218)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2020,
+    "grade": "Terminale",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-terminale-2020",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  }
+ ]
+}

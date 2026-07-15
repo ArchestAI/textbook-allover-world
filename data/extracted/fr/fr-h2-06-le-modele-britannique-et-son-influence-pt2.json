@@ -1,0 +1,318 @@
+{
+ "_note": "LLM-DRAFT extraction by deepseek/deepseek-v4-flash; mechanically validated (quotes verbatim, vocab, schema). Tier-3 audited (A2, 2026-07-15): source.kind fixed to commercial-textbook, grade normalized to '2de'; locators fixed to add the missing 'manuel p. N' page suffix (all 6, same drafter omission as Part 1) and to quote the full section heading for George Washington. Important quote-accuracy catch: fr-us-constitution's quote had silently inserted 'liberté de' before 'la presse' that is not in the source's own (elliptical) wording — corrected, a genuine validator blind-spot (small insertion inside a long quote didn't fail shingle-coverage). Trimmed power-hunger (slave-trade: not an individual-tyrant story) and swapped justice-cry→critical-eye (us-constitution: the chapter's own juxtaposition of Warren's critique and Jefferson's racist writing against the founding narrative). Added alignment.global_key: atlantic-slave-trade (british-colonial-slave-trade), american-revolution (causes, war — matching the US lane's own precedent of tagging several sub-events per country under this key; left fr-us-constitution and fr-george-washington untagged as post-war/outside the key's 1775-83 bound, again matching US's own boundary). Fixed the 1807 slavery/slave-trade wording to match the chapter's own (imprecise) claim rather than the drafter's silently-corrected one; the historical nuance is recorded in framing_notes instead. All subjects correctly left world-history.",
+ "extractor": {
+  "provider": "deepseek",
+  "model": "deepseek-v4-flash",
+  "attempts": [
+   {
+    "round": 0,
+    "usage": {
+     "prompt_tokens": 12944,
+     "completion_tokens": 6869,
+     "total_tokens": 19813,
+     "prompt_tokens_details": {
+      "cached_tokens": 512
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 3238
+     },
+     "prompt_cache_hit_tokens": 512,
+     "prompt_cache_miss_tokens": 12432
+    },
+    "secs": 58.4,
+    "problems": [
+     "fr-french-alliance-saratoga: quote too long (429 chars, max 350) — trim it"
+    ]
+   },
+   {
+    "round": 1,
+    "usage": {
+     "prompt_tokens": 12981,
+     "completion_tokens": 5981,
+     "total_tokens": 18962,
+     "prompt_tokens_details": {
+      "cached_tokens": 12928
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 2618
+     },
+     "prompt_cache_hit_tokens": 12928,
+     "prompt_cache_miss_tokens": 53
+    },
+    "secs": 46.1,
+    "problems": []
+   }
+  ]
+ },
+ "events": [
+  {
+   "id": "fr-british-industrialisation",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "The British Industrial Revolution and Enclosures",
+    "local": "L'essor industriel et le mouvement des enclosures"
+   },
+   "date": {
+    "start": 1650,
+    "end": 1800,
+    "precision": "decade",
+    "display": "1650s–18th century"
+   },
+   "location": [
+    "Great Britain"
+   ],
+   "actors": [
+    "Adam Smith",
+    "Stuart kings"
+   ],
+   "summary_as_taught": "The chapter presents the early industrialisation of Britain as a result of demographic growth, urbanisation, and royal policies, leading to new manufacturing methods in metallurgy and textiles. It highlights the acceleration of enclosures starting in the 1650s, which transformed common lands into pastures for sheep, disrupted peasant communities, and spurred rural exodus. Adam Smith's theory of the division of labour is introduced as a key intellectual contribution.",
+   "quote": {
+    "text": "Ces dix ouvriers pouvaient faire entre eux plus de quarante huit milliers d'épingles dans une journée ; donc, chaque ouvrier, faisant une dixième partie de ce produit, peut être considéré comme faisant dans sa journée quatre mille huit cents épingles.",
+    "translation_en": "These ten workers could make among them more than forty-eight thousand pins in a day; thus each worker, making a tenth part of this product, can be considered as making four thousand eight hundred pins in his day.",
+    "locator": "Cours — L'essor de la puissance britannique — https://www.lelivrescolaire.fr/page/6485754 (manuel p. 188), Doc. 1 Le développement de l'industrie"
+   },
+   "themes": [],
+   "emphasis": 4,
+   "framing_notes": "The textbook frames the Industrial Revolution as a British phenomenon linked to enclosures and early manufacturing, without emphasizing social costs beyond rural resistance. Adam Smith is presented as a key figure, but the chapter does not glorify industrialisation; it is a factual account.",
+   "source": {
+    "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 6 — Le modèle britannique et son influence (pp. 188-198)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "2de",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-british-colonial-slave-trade",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "British Colonial Empire and the Atlantic Slave Trade",
+    "local": "Grand commerce, traite et afflux de nouveaux produits"
+   },
+   "date": {
+    "start": 1600,
+    "end": 1807,
+    "precision": "decade",
+    "display": "17th–18th centuries"
+   },
+   "location": [
+    "Great Britain",
+    "Americas",
+    "Africa"
+   ],
+   "actors": [
+    "British East India Company",
+    "James Dore"
+   ],
+   "summary_as_taught": "The chapter details Britain's colonial expansion through chartered companies like the East India Company, the Seven Years' War with France, and the acquisition of territories worldwide. It emphasises the growth of trade in colonial goods (tea, coffee, tobacco, chocolate) and the central role of Britain in the Atlantic slave trade, responsible for nearly 50% of it. The abolitionist movement is presented as a powerful reaction that eventually led, the chapter says, to the abolition of slavery in 1807.",
+   "quote": {
+    "text": "Vous êtes des hommes […] respectez l'humanité ! Si vous êtes plus puissants que vos voisins, cela doit‑il vous autoriser à les priver de leurs droits ?",
+    "translation_en": "You are men […] respect humanity! If you are more powerful than your neighbours, does that authorise you to deprive them of their rights?",
+    "locator": "Cours — L'essor de la puissance britannique — https://www.lelivrescolaire.fr/page/6485754 (manuel p. 188), Doc. 4 Un pasteur condamne la traite négrière"
+   },
+   "themes": [
+    "justice-cry"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The textbook treats the slave trade factually but includes a strong moral condemnation through the sermon of James Dore, highlighting the contradiction between British love of liberty and the practice of slavery. The abolitionist movement is presented as a noble cause, but the event is framed as British history, not French. Trimmed 'power-hunger' at audit: that theme is about individual tyrants craving power, not a nation's economic exploitation via slavery; 'justice-cry' alone matches Dore's sermon well (aligns with how ET/US/IN tag their own atlantic-slave-trade events). Precision note: the chapter's own wording says 'l'abolition de l'esclavage en 1807' (abolition of slavery) — the summary here matches that; in fact Britain's 1807 Act abolished only the trade, slavery itself continuing until 1833, but that correction is outside-knowledge the chapter itself does not make, so it is recorded here rather than silently fixed into the summary.",
+   "alignment": {
+    "global_key": "atlantic-slave-trade"
+   },
+   "source": {
+    "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 6 — Le modèle britannique et son influence (pp. 188-189)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "2de",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-american-revolution-causes",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "Causes of the American Revolution and the Declaration of Independence",
+    "local": "Causes et formes de la révolte"
+   },
+   "date": {
+    "start": 1773,
+    "end": 1776,
+    "precision": "year",
+    "display": "1773–1776"
+   },
+   "location": [
+    "Boston",
+    "Philadelphia"
+   ],
+   "actors": [
+    "George III",
+    "Thomas Jefferson"
+   ],
+   "summary_as_taught": "The chapter attributes the American Revolution to British taxation without representation, including the Sugar Act, Stamp Act, and Tea Act, which colonists saw as unjust. Acts of resistance culminated in the Boston Tea Party in 1773. After failed conciliation, the Continental Congress adopted the Declaration of Independence on July 4, 1776, drafted mainly by Thomas Jefferson, influenced by English political philosophy.",
+   "quote": {
+    "text": "Le point de non‑retour est atteint avec la Boston Tea Party (16 décembre 1773), au cours de laquelle 342 caisses de thé appartenant à la Compagnie anglaise des Indes sont jetées à la mer.",
+    "translation_en": "The point of no return is reached with the Boston Tea Party (December 16, 1773), during which 342 chests of tea belonging to the English East India Company are thrown into the sea.",
+    "locator": "Cours — La Révolution américaine — https://www.lelivrescolaire.fr/page/6489423 (manuel p. 190)"
+   },
+   "themes": [
+    "liberation"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The textbook frames the American Revolution as a fight for liberty against British tyranny, emphasizing the colonists' initial loyalty and gradual radicalization. Jefferson is presented as the main author, and the Declaration's philosophical roots in English thought are stressed. Overlaps in ground with fr-american-declaration (Part 1 of this chapter, drafted independently from the Ouverture) — see audit report.",
+   "alignment": {
+    "global_key": "american-revolution"
+   },
+   "source": {
+    "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 6 — Le modèle britannique et son influence (pp. 190-191)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "2de",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-american-revolution-war",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "The American War of Independence and French Intervention",
+    "local": "La guerre d'Indépendance"
+   },
+   "date": {
+    "start": 1775,
+    "end": 1783,
+    "precision": "year",
+    "display": "1775–1783"
+   },
+   "location": [
+    "North America",
+    "France"
+   ],
+   "actors": [
+    "George Washington",
+    "La Fayette",
+    "Beaumarchais",
+    "Louis XVI"
+   ],
+   "summary_as_taught": "The chapter describes the military conflict: the British army of professional soldiers and mercenaries against the smaller, poorly equipped American army led by George Washington. After the American victory at Saratoga (1777), France entered the war as an official ally, providing crucial military and financial support. The war ended with the Treaty of Paris (1783), recognising American independence.",
+   "quote": {
+    "text": "La cargaison de ce vaisseau qui vous est destinée consiste en 4 000 fusils, 80 barils de poudre, 8 000 paires de souliers, 3 000 couvertures de laine ; plus quelques officiers de génie et d'artillerie dont un baron allemand, je crois que vous pourrez en faire un général.",
+    "translation_en": "The cargo of this vessel destined for you consists of 4,000 rifles, 80 barrels of powder, 8,000 pairs of shoes, 3,000 wool blankets; plus some engineering and artillery officers including a German baron, I think you can make him a general.",
+    "locator": "Cours — La Révolution américaine — https://www.lelivrescolaire.fr/page/6489423 (manuel p. 190), Doc. 2 Beaumarchais et le trafic d'armes"
+   },
+   "themes": [
+    "liberation",
+    "heroism"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The textbook highlights French involvement as decisive, naming individuals like La Fayette and Beaumarchais. Washington is portrayed as a charismatic leader. The war is presented as a successful rebellion with significant French support, which also had financial consequences for France. Subject judgment call: left as world-history since the war's protagonists and setting (Washington, the British army, the colonies) are the centre of the telling, even though France's own agency (Beaumarchais's arms-smuggling, Louis XVI's alliance decision) is substantial enough that a 'national-history' reading is defensible too.",
+   "alignment": {
+    "global_key": "american-revolution"
+   },
+   "source": {
+    "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 6 — Le modèle britannique et son influence (pp. 190-193)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "2de",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-us-constitution",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "The Founding of the United States Constitution",
+    "local": "La naissance d'un nouveau régime"
+   },
+   "date": {
+    "start": 1787,
+    "end": 1791,
+    "precision": "year",
+    "display": "1787–1791"
+   },
+   "location": [
+    "Philadelphia"
+   ],
+   "actors": [
+    "James Madison",
+    "Thomas Jefferson",
+    "Mercy Otis Warren"
+   ],
+   "summary_as_taught": "The chapter explains the drafting of the US Constitution by 55 delegates, including James Madison, drawing on British legal tradition and Enlightenment thinkers. It established a federal state with separation of powers and a Bill of Rights guaranteeing universal values. However, the textbook critically notes the incomplete democracy: slavery persisted, women were excluded, and poor whites could not vote, making it an oligarchy.",
+   "quote": {
+    "text": "Il n'y a pas de sécurité dans le système proposé ni pour la liberté de conscience, ni pour la presse.",
+    "translation_en": "There is no security in the proposed system either for freedom of conscience or for the press.",
+    "locator": "Cours — La naissance d'un nouveau régime — https://www.lelivrescolaire.fr/page/6506398 (manuel p. 196), Doc. 1 Une Constitution critiquée"
+   },
+   "themes": [
+    "state-building",
+    "critical-eye"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The textbook presents the Constitution as a groundbreaking document with universal values, but it explicitly points out its hypocrisies: slavery, women's disenfranchisement, and property requirements. This critical framing is notable for a French textbook, emphasizing the gap between ideals and reality — swapped 'justice-cry' for 'critical-eye' at audit, since the chapter's own move (juxtaposing Mercy Otis Warren's contemporary critique and Jefferson's own racist writing right after the Constitution's founding narrative) is exactly the 'question the powerful' pattern the latter theme describes. Quote fix at audit: the drafted quote had silently inserted 'liberté de' before 'la presse' — the source's own (elliptical) wording is 'ni pour la liberté de conscience, ni pour la presse', without repeating 'liberté de'; corrected to the exact source wording, translation adjusted to match.",
+   "source": {
+    "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 6 — Le modèle britannique et son influence (pp. 196-197)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "2de",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "fr-george-washington",
+   "country": "FR",
+   "subject": "world-history",
+   "title": {
+    "en": "George Washington, First President of the United States",
+    "local": "George Washington, premier président des États-Unis d'Amérique"
+   },
+   "date": {
+    "start": 1789,
+    "end": 1797,
+    "precision": "year",
+    "display": "1789–1797"
+   },
+   "location": [
+    "United States"
+   ],
+   "actors": [
+    "George Washington",
+    "Alexander Hamilton"
+   ],
+   "summary_as_taught": "The chapter portrays George Washington as a national hero who led the Continental Army to victory, presided over the Constitutional Convention, and became the first president. He established new practices of government: creating a cabinet, signing the Bank Bill, proclaiming Thanksgiving, and delivering a Farewell Address advocating neutrality in foreign affairs and checks on political power.",
+   "quote": {
+    "text": "Notre vraie politique est de rester détachés de toute alliance permanente avec quelque partie du monde que ce soit.",
+    "translation_en": "Our true policy is to remain detached from any permanent alliance with any part of the world.",
+    "locator": "Point de passage — George Washington, premier président des États-Unis d’Amérique — https://www.lelivrescolaire.fr/page/6528840 (manuel p. 198), Doc. 5 Le testament politique de Washington"
+   },
+   "themes": [
+    "heroism",
+    "state-building"
+   ],
+   "emphasis": 5,
+   "framing_notes": "Washington is presented as a founding hero who shaped the presidency and set precedents. The chapter includes his Farewell Address as a key text advocating for limited foreign entanglements and a balanced government. The textbook does not critically assess Washington's slaveholding, focusing instead on his institutional legacy.",
+   "source": {
+    "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 6 — Le modèle britannique et son influence (pp. 198-199)",
+    "publisher": "Lelivrescolaire.fr",
+    "year": 2019,
+    "grade": "2de",
+    "url": "https://www.lelivrescolaire.fr/manuels/histoire-2de-2019",
+    "kind": "commercial-textbook"
+   },
+   "status": "verified"
+  }
+ ]
+}
