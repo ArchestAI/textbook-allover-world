@@ -6,6 +6,7 @@ Run after any data edit:  python3 scripts/build_viz_data.py
 """
 import json
 import pathlib
+from collections import Counter
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 
@@ -140,6 +141,16 @@ if mined:
     print(f"mined layer: {len(mined.get('figures', []))} figures packed, "
           f"{len(mined.get('places', []))} places, "
           f"{len(mined.get('stance', {}))} events with stance")
+    # parity: a lane is not landed until mined (PLAYBOOK §4; full gate = check_mining_parity.py)
+    tagged = set()
+    for f in stance_files:
+        tagged |= set(json.loads(f.read_text(encoding="utf-8"))["events"].keys())
+    unmined = Counter(e["country"] for e in events
+                      if e.get("status") != "sample" and e["id"] not in tagged)
+    if unmined:
+        print(f"⚠ MINING PARITY: {sum(unmined.values())} verified events lack stance coverage "
+              f"({' '.join(f'{c}:{n}' for c, n in sorted(unmined.items()))}) — "
+              f"run scripts/check_mining_parity.py, backfill per docs/MINING.md §3½")
 
 bundle = {"countries": countries, "events": events, "alignKeys": keys, "mined": mined}
 

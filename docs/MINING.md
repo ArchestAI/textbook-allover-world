@@ -109,12 +109,40 @@ DISCOVER   9 sonnet agents (one per lane, stratified sample ~30 events)
 CONSOLIDATE main loop merges candidates → schema/values.md
            keep: evidenced in ≥3 lanes; merge synonyms; target ≈ 20-25 keys
 TAG        sonnet fleet, ~40 events/agent, fixed vocabulary + rubric
-VALIDATE   scripts/validate_mined.py — unknown keys, unknown ids, schema (free, no LLM)
+VALIDATE   consolidate_stance.py / consolidate_mined.py --check — unknown keys,
+           unknown ids, row alignment, schema (free, no LLM)
 AUDIT      spot audit (1 agent/lane, 10 random events each) before status: audited
 AGGREGATE  build_viz_data.py packs per-country profiles:
            emphasis-weighted upheld/condemned distributions (z-scored across lanes,
            same math as the quiz's taught-spirit profiles)
 ```
+
+## 3½. Incremental backfill (after the corpus grows)
+
+The work batches are whole-corpus dumps: when a lane lands or grows, re-running
+`mine_dump.py` / `mine_dump.py --tag` refreshes inputs + join maps, but any lane whose
+event set changed no longer aligns with its old `work/out/` batches. **Never re-run
+fleets over already-resolved work.** The path (PLAYBOOK §3 step 4):
+
+```
+python3 scripts/mine_dump.py && python3 scripts/mine_dump.py --tag
+python3 scripts/mine_prep.py        # pre-fills known (cc,surface)/(event-id) resolutions
+                                    # from figures/places.json + stance sidecars;
+                                    # writes work/fleet/** (ONLY new rows/events)
+                                    # + work/fleet-manifest.json
+<fleets over work/fleet/**>         # haiku: figures/places (SPEC-figures/places.md)
+                                    # sonnet: stance-tag (SPEC-tagging.md)
+                                    # outputs → work/fleet-out/**
+python3 scripts/mine_prep.py --merge
+python3 scripts/consolidate_mined.py --check --build
+python3 scripts/consolidate_stance.py --build
+python3 scripts/verify_wikidata.py  # new multi-lane Q-ids / coords
+python3 scripts/check_mining_parity.py   # the landing gate — must exit 0
+```
+
+Unchanged lanes re-dump byte-identically, stay aligned, and cost nothing. The registry
+rebuild re-joins event lists from the fresh join maps, so already-known figures/places
+automatically absorb a grown lane's new events.
 
 ## 4. Layout
 
@@ -125,9 +153,13 @@ data/mined/
   stance/<cc>.json    per-lane stance tags, sidecar keyed by event id
 schema/values.md      controlled values vocabulary (virtues + vices), growth protocol
 scripts/
-  mine_dump.py        dumps normalization/tagging work files from the corpus
-  consolidate_mined.py merges fleet outputs → registries; joins by canonical/qid
-  validate_mined.py   mechanical gate for all three registries
+  mine_dump.py        dumps normalization/tagging work files from the corpus (--tag mode)
+  mine_prep.py        incremental backfill: pre-fill known resolutions, emit only-new
+                      fleet files; --merge recombines (see §3½)
+  consolidate_mined.py --check (mechanical gate: row alignment, enums, coords)
+                      --build (merge outputs → figures.json/places.json via join maps)
+  consolidate_stance.py gate (ids, vocabulary keys) + --build → stance/<cc>.json
+  check_mining_parity.py the landing gate: mined layer covers the corpus, per lane
   verify_wikidata.py  batch-verifies proposed Q-ids / coordinates via wbgetentities
 ```
 

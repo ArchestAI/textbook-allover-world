@@ -91,6 +91,13 @@ For each new country, run the **generalized workflow** (saved script, see §5). 
    deepseek `--retries 4`; on failure, one kimi round. Drafts → `data/drafts/<cc>/`.
 3. **Audit** (1 Claude agent/unit, pipelined): the Tier-3 audit; verified files →
    `data/extracted/<cc>/`, drafts deleted.
+4. **Mine** (fleets; docs/MINING.md §3-3½): the lane is NOT landed until the mining layer
+   covers it — `mine_dump.py` (+ `--tag`) → `mine_prep.py` (pre-fills known resolutions,
+   emits only-new fleet files) → haiku normalization batches (figures/places) + sonnet
+   stance tagging vs `schema/values.md` → `mine_prep.py --merge` →
+   `consolidate_mined.py --check --build` + `consolidate_stance.py --build` →
+   `check_mining_parity.py` exits green. (Rule added 2026-07-19 after US/FR/IN-whp
+   landed unmined — 1,340 events of silent debt.)
 
 Then **consolidate** (main loop, see §4 checklist).
 
@@ -130,6 +137,11 @@ Then:
       tagged-by-none). Verify every Q-id via the API; check `also` for events whose
       primary key is taken.
 - [ ] **Grow the theme vocabulary if warranted** (see §7).
+- [ ] **Mining parity gate**: `python3 scripts/check_mining_parity.py` must exit 0 —
+      every new event stance-tagged, every new actor/location surface in the registries
+      (§3 step 4; backfill path docs/MINING.md §3½). `build_viz_data.py` also prints a
+      ⚠ MINING PARITY warning when stance coverage lags, so skipping this line still
+      gets caught at build. A lane is not landed until mined.
 - [ ] Screenshot via headless Chrome (see §5) and eyeball density/labels.
 - [ ] Update `PLAN.md` status + this country's `manifest.json` (incl. any omissions found).
 - [ ] **Append new hard-won findings to `FIELD-NOTES.md`** (append protocol at its top) —
@@ -147,6 +159,8 @@ Then:
 | ↳ eval | run on lehs101 (gold exists) for model comparison | `--provider kimi --eval` |
 | `scripts/build_viz_data.py` | merge pilot + all `data/extracted/**` + global-events → `viz/data.js`. Asserts no dup ids, all countries registered. | `python3 scripts/build_viz_data.py` |
 | `scripts/check_quote_compliance.py` | T0 publication-posture sweep: every event cites source title+URL; quotes ≤2 sentences / ≤350 chars (script-aware terminators, era-abbreviation handling). Exit 1 on citation failures; quote flags are for Tier-3 eyeball. | `python3 scripts/check_quote_compliance.py` |
+| `scripts/check_mining_parity.py` | the landing gate: mined layer covers the corpus (stance ids + actor/place surfaces per lane); flags stale coverage. Exit 1 on gaps. | `python3 scripts/check_mining_parity.py` |
+| `scripts/mine_prep.py` | incremental mining backfill: pre-fills already-known resolutions from the registries/sidecars, emits only-new fleet files + manifest; `--merge` recombines after fleets. | prep → fleets → `--merge` (docs/MINING.md §3½) |
 | `scripts/tr_extract.py`, `tr_units.py` | one-off helpers from the Turkey run (PDF dump, DP unit-partition). Country-specific; reference, not general. | — |
 
 **Headless screenshot** (verify the viz without a human):
@@ -475,8 +489,10 @@ sonnet Tier-3 fleet with render-check duty, consolidation (11 keys, 6 theme prom
 lane registered, viz rebuilt). The audit-brief + consolidation-ledger pattern worked and
 lives on in this section's history for the next scan lane.
 
-Next, by payoff: (1) the open-sourcing pass (docs/OPEN-SOURCING.md — begun 2026-07-10:
-per-source rights research, quote-compliance sweep, licensing/CONTRIBUTING drafts);
-(2) Phase 1b museums (docs/museums.md — emotional depth, mostly free API fetches);
-(3) a 10th lane — Russia or Brazil (near-Tier-A), or a UK/USA standards lane to light
-the deliberate GB↔IN and US↔MX divergence pairs.
+Next, in the user's decided order (2026-07-19): (1) the mining backfill — clear the
+US/FR/IN-whp debt (1,340 events; the §4 parity gate + §3 step 4 now make this
+impossible to pend silently); (2) **Singapore, the 12th lane** (a standing user wish —
+MOE syllabuses public, textbooks commercial: likely the second standards+open-materials
+lane after Japan); (3) **Russia, the 13th lane** (the state unified-textbook line;
+near-Tier-A). Parked behind those: the open-sourcing pass (docs/OPEN-SOURCING.md,
+items 1-6 done) and Phase 1b museums (docs/museums.md).

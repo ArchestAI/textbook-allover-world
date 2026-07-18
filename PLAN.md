@@ -28,6 +28,12 @@
 > back-to-back, both CN providers — 9 events restored); minimax-m3 joined the provider
 > pool. Per-lane detail in PLAYBOOK §10; war stories in FIELD-NOTES 2026-07-15.
 >
+> **Next (decided 2026-07-19):** (1) mining backfill — US/FR/IN-whp, 1,340 events
+> (mining is now part of the landing definition: PLAYBOOK §3 step 4 + §4 parity gate,
+> `scripts/check_mining_parity.py`); (2) **Singapore** as the 12th lane (standing user
+> wish); (3) **Russia** as the 13th. Every country belongs on one earth — lanes we
+> love and lanes we don't get the same care.
+>
 > Superseded — **Status (2026-07-14):** TEN lanes complete & verified — India, Greece, Turkey,
 > Ethiopia, Japan, Mexico, Iran, Egypt, China, United States. India and the US now
 > carry BOTH their national story and world history (NCERT Class XI Themes in World
@@ -85,7 +91,7 @@
 - Start with open-access programs (Smithsonian/Met CC0, ColBase Japan, Paris Musées,
   Wikimedia Commons via Wikidata Q-ids); license metadata per item
 
-### Phase 2 — Extraction (the big job; loop to polish) — 9 LANES · 1,431 EVENTS (CHINA LANDED 2026-07-07, FIRST DUAL-JURISDICTION LANE)
+### Phase 2 — Extraction (the big job; loop to polish) — 11 LANES · 2,772 EVENTS (FRANCE LANDED 2026-07-15; NEXT: SINGAPORE, THEN RUSSIA)
 > Method matured into the 3-tier cheap-LLM + validator + Claude-audit pipeline (see
 > `docs/PLAYBOOK.md`). Complete & verified: India (NCERT XII), Greece (Γ΄ Λυκείου),
 > Turkey (Tarih 9-11 + İnkılap 12), Ethiopia (History 9-12). Next: Mexico, Japan.
