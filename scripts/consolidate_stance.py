@@ -8,6 +8,7 @@ Gate (mechanical, no LLM):
 Prints PASS/FAIL per batch; --build writes per-lane sidecars and a corpus summary.
 """
 import argparse
+import datetime
 import json
 import pathlib
 import re
@@ -16,7 +17,7 @@ from collections import Counter, defaultdict
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 WORK = ROOT / "data" / "mined" / "work"
-VOCAB_VERSION = 1
+VOCAB_VERSION = 2
 
 
 def load_vocab():
@@ -103,7 +104,8 @@ def build(ok):
             for k in rec["condemns"]:
                 key_counts[k][cc] += 1
         (outdir / f"{cc.lower()}.json").write_text(json.dumps({
-            "meta": {"generated": "2026-07-13", "model": "sonnet fleet + gate",
+            "meta": {"generated": datetime.date.today().isoformat(),
+                     "model": "sonnet fleet + gate",
                      "vocab_version": VOCAB_VERSION, "status": "tagged"},
             "events": clean,
         }, ensure_ascii=False, indent=1), encoding="utf-8")

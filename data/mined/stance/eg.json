@@ -1,9 +1,10 @@
 {
  "meta": {
-  "generated": "2026-07-13",
+  "generated": "2026-07-19",
   "model": "sonnet fleet + gate",
-  "vocab_version": 1,
-  "status": "tagged"
+  "vocab_version": 2,
+  "status": "audited",
+  "audited": "2026-07-19 spot audit, 1 agent/lane, 10 events + 10 resolutions each; findings applied (see FIELD-NOTES 2026-07-19)"
  },
  "events": {
   "eg-1919-revolution": {
@@ -469,13 +470,11 @@
   },
   "eg-evacuation-suez-nationalization": {
    "upholds": [
-    "liberation"
+    "liberation",
+    "resource-sovereignty"
    ],
    "condemns": [],
-   "advocates": "Egypt's full sovereignty was realized in one symbolic season: the last occupier's departure and the nationalization of the canal running through the nation's heart.",
-   "values_proposed": [
-    "resource-sovereignty"
-   ]
+   "advocates": "Egypt's full sovereignty was realized in one symbolic season: the last occupier's departure and the nationalization of the canal running through the nation's heart."
   },
   "eg-fall-of-monopoly": {
    "upholds": [],
@@ -913,7 +912,9 @@
     "liberation",
     "self-sacrifice"
    ],
-   "condemns": [],
+   "condemns": [
+    "foreign-domination"
+   ],
    "advocates": "The October 1973 crossing was a sacred battle of liberation for Sinai, won through Egyptian ingenuity, sacrifice, and Arab solidarity that finally restored Arab self-respect."
   },
   "eg-officers-club-elections": {
@@ -1014,7 +1015,9 @@
    "upholds": [
     "national-unity"
    ],
-   "condemns": []
+   "condemns": [
+    "disunity"
+   ]
   },
   "eg-road-to-un-partition-1947": {
    "upholds": [],
@@ -1144,15 +1147,13 @@
   },
   "eg-tripartite-aggression-1956": {
    "upholds": [
-    "self-sacrifice"
+    "self-sacrifice",
+    "resource-sovereignty"
    ],
    "condemns": [
     "foreign-domination"
    ],
-   "advocates": "Egypt turned back the tripartite invasion through popular resistance at Port Said and through the invaders' own isolation and instability.",
-   "values_proposed": [
-    "resource-sovereignty"
-   ]
+   "advocates": "Egypt turned back the tripartite invasion through popular resistance at Port Said and through the invaders' own isolation and instability."
   },
   "eg-tulunid-state-ahmad-ibn-tulun": {
    "upholds": [

@@ -40,6 +40,14 @@ def slug(s):
     return s or "x"
 
 
+def group_key(canonical):
+    """Accent-insensitive grouping key: 'Tenochtitlán' and 'Tenochtitlan' are one
+    entity (2026-07-19 audit: the accent split one of the most cross-referenced
+    places into three records)."""
+    s = unicodedata.normalize("NFKD", canonical.strip())
+    return "".join(c for c in s if not unicodedata.combining(c)).casefold()
+
+
 def check_batch(kind, in_path, out_path):
     """Returns (ok, problems, rows)."""
     problems = []
@@ -118,7 +126,7 @@ def build(ok_batches, allow_partial=False, failed=None):
             continue
         cc = name.split("-")[0].upper()
         for r in rows:
-            groups[r["canonical_en"].strip().casefold()].append((cc, r))
+            groups[group_key(r["canonical_en"])].append((cc, r))
     figures = []
     for _, members in sorted(groups.items()):
         canon = Counter(r["canonical_en"].strip() for _, r in members).most_common(1)[0][0]
@@ -166,7 +174,7 @@ def build(ok_batches, allow_partial=False, failed=None):
             continue
         cc = name.split("-")[0].upper()
         for r in rows:
-            groups[r["canonical_en"].strip().casefold()].append((cc, r))
+            groups[group_key(r["canonical_en"])].append((cc, r))
     places = []
     for _, members in sorted(groups.items()):
         canon = Counter(r["canonical_en"].strip() for _, r in members).most_common(1)[0][0]

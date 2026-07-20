@@ -238,6 +238,16 @@
   (non-quote fields). Tier-3-only catch; audit rule now: verify actors/location
   against the chapter's narrative, not against the world.
 
+- **2026-07-19 · "byte-for-byte" does not survive a model's typography reflexes.** Three
+  haiku normalization agents silently straightened curly apostrophes (U+2019 → ') in
+  join-key surfaces, and one dropped a row outright (199 of 200), despite the brief
+  saying *copied EXACTLY, byte-for-byte* in bold. The multiset row-alignment gate
+  (consolidate_mined --check / mine_prep --merge) caught all four instantly; repair was
+  surgical (restore input bytes by fold-matching, reinsert the dropped row). Lesson:
+  never trust prose instructions to preserve bytes — the join key must always be
+  re-checkable mechanically, and it was. The repair pattern lives in the 2026-07-19
+  session's apply-fixes scripts; the gate is permanent.
+
 ## Ops & harness
 
 - **Downloads lie.** EBA (Turkey) and elearn.moe.gov.et (Ethiopia) silently truncate
@@ -326,6 +336,29 @@
   Python urllib died 187× with IncompleteRead where `curl --compressed` sailed through
   identical requests — the fetcher's curl backend + resume loop recovered 268/268
   pages (scripts/fr_fetch_pages.py).
+
+- **2026-07-19 · the concurrency ceiling is ~15-20 Claude agents, and it kills by
+  rate-limit, not by queue.** Launching 33 fleet agents in one burst (14 haiku + 19
+  sonnet) ran fine for ~10 minutes, then a server-side "temporarily limiting requests"
+  wave killed 17 of the 19 sonnet stance agents mid-read — while two long-running
+  agents launched EARLY sailed through untouched (33 and 35 minutes each). The
+  throttle punishes *concurrent stream count*, not work volume. Recovery that worked:
+  wait for the wave to fully settle, then respawn as FEWER, BIGGER sequential agents
+  (5 batches per agent, write-after-each-batch) in waves of ≤3 — 30/30 batches landed
+  with zero further deaths, and the per-batch writes meant even a mid-run death would
+  have lost only one batch. Standing rule: fleets over ~12 concurrent agents should be
+  waved from the start; sequential-within-agent is the cheap insurance. The relaunch
+  spec (persisted BEFORE launch, per the China-run lesson) is what made recovery a
+  10-minute mechanical exercise instead of an archaeology dig.
+
+- **2026-07-19 · a stalled agent's last words can be a confident hallucination.** The
+  haiku drafter for Singapore's flagged units stalled at the watchdog, and its final
+  note claimed "the validator requires the full country name 'singapore-'" — pure
+  invention (the rule is `sg-`, and the validator says so plainly). It had already
+  written 4 events with wrong ids under that belief. Respawn-with-disk-state-note
+  (the standing pattern) fixed it in one pass; the lesson is narrower: when an agent
+  dies mid-task, audit its *beliefs* in the relaunch brief, not just its files — state
+  the disputed rule explicitly so the successor doesn't inherit the error.
 
 ## Data & meaning
 
@@ -524,3 +557,35 @@
   french-revolution as primary across three agents' independent work; thinned to two
   primaries (the full telling + the historiography case-study) with the rest demoted
   to `also`. Both are now consolidation checks.
+
+- **2026-07-19 · the first full mining audit: stance judgment is trustworthy; entity
+  identity is where the bodies were.** 11 auditors, 110 stance events + 110 sampled
+  resolutions: stance came back 106/110 with ZERO valence swaps and zero projection —
+  every miss was the same shape, an evidenced vice left untagged beside its tagged
+  virtue-mirror (liberation without foreign-domination, national-unity without
+  disunity; spans v1 AND fresh cohorts — added to SPEC-tagging as a named check for
+  the next pass). Normalization instead hid four distinct identity bugs, all in
+  places: (1) **wikidata homonym capture** — Athens linked to Athens, *Georgia* by a
+  label-equality search gate (Rome/Memphis/Cairo/Troy all carry the same risk; fix:
+  P17-vs-modern_country guard + `--recheck` sweep in verify_wikidata.py); (2)
+  **accent-split entities** — "Tenochtitlán" vs "Tenochtitlan" consolidated as three
+  disconnected records of the dataset's most cross-referenced city (fix: accent-
+  insensitive group_key in consolidate_mined.py); (3) **canonical echoes** — JP's v1
+  pass left ~30 Japanese-script canonicals (アテネ, コンスタンティノープル, 地球全域)
+  that could never merge with Athens/Istanbul/World, plus ~60 non-cities kinded
+  "city" (95 rows hand-repaired; re-kind sweep now an audit follow-up class); (4)
+  **compound-place collapse** — "Merta and Mewar" keeps only Merta by SPEC design;
+  the second polity silently loses its event links (recorded as a known v2 design
+  debt: rows want an `also:` field). Meta-lesson: the stance layer's quality control
+  (vocabulary gate + judgment-only-from-record) worked as designed; the entity layer's
+  weakest link is anything that *looks* resolved — a plausible Q-id, an echoed
+  canonical — because nothing downstream forces it to collide with its twin.
+
+- **2026-07-19 · vocabulary growth by evidence works across cohort boundaries.** Five
+  values keys crossed the ≥3-lane bar only when discovery-pass proposals (v1
+  watchlist) and fresh values_proposed tags were counted TOGETHER — resource-
+  sovereignty (EG IR + MX US), hypocrisy (MX GR + IN US), critical-eye (IN TR + JP
+  US), generosity, cultural-pride. Taggers in different months, different fleets,
+  independently reached for the same missing words — strong evidence the concepts are
+  real axes, not one model's idiom. values.md is v2 (20 virtues / 11 vices); 25 tags
+  backfilled from proposals.

@@ -1,9 +1,10 @@
 {
  "meta": {
-  "generated": "2026-07-13",
+  "generated": "2026-07-19",
   "model": "sonnet fleet + gate",
-  "vocab_version": 1,
-  "status": "tagged"
+  "vocab_version": 2,
+  "status": "audited",
+  "audited": "2026-07-19 spot audit, 1 agent/lane, 10 events + 10 resolutions each; findings applied (see FIELD-NOTES 2026-07-19)"
  },
  "events": {
   "ir-15khordad-uprising": {
@@ -196,7 +197,9 @@
     "tolerance",
     "mercy"
    ],
-   "condemns": [],
+   "condemns": [
+    "persecution"
+   ],
    "advocates": "Judge the claim of tolerance from the treaty's own text — accept it or reject it."
   },
   "ir-constantine-christianity": {
@@ -613,13 +616,11 @@
   },
   "ir-negative-balance-policy": {
    "upholds": [
-    "popular-sovereignty"
+    "popular-sovereignty",
+    "resource-sovereignty"
    ],
    "condemns": [],
-   "advocates": "Iran's own parliament, not foreign powers or compliant ministers, should control decisions over the nation's oil.",
-   "values_proposed": [
-    "resource-sovereignty"
-   ]
+   "advocates": "Iran's own parliament, not foreign powers or compliant ministers, should control decisions over the nation's oil."
   },
   "ir-nizam-almulk-admin": {
    "upholds": [
@@ -846,12 +847,11 @@
    "advocates": "A state that devours itself and rests on inequality finds no one willing to defend it."
   },
   "ir-sasanian-sealings-return": {
-   "upholds": [],
-   "condemns": [],
-   "advocates": "Studying and reclaiming Iran's cultural heritage is what let Iranians survive foreign invasions with their identity intact, and is a duty owed to the nation.",
-   "values_proposed": [
+   "upholds": [
     "cultural-pride"
-   ]
+   ],
+   "condemns": [],
+   "advocates": "Studying and reclaiming Iran's cultural heritage is what let Iranians survive foreign invasions with their identity intact, and is a duty owed to the nation."
   },
   "ir-sassanian-administration": {
    "upholds": [
@@ -1000,13 +1000,11 @@
   "ir-women-of-mashruteh": {
    "upholds": [
     "women-rising",
-    "popular-sovereignty"
+    "popular-sovereignty",
+    "resource-sovereignty"
    ],
    "condemns": [],
-   "advocates": "Iranian women's wise action — demanding a finished constitution and funding the nation's own bank — kept the constitutional cause rooted in Irano-Islamic identity and free of foreign hands.",
-   "values_proposed": [
-    "resource-sovereignty"
-   ]
+   "advocates": "Iranian women's wise action — demanding a finished constitution and funding the nation's own bank — kept the constitutional cause rooted in Irano-Islamic identity and free of foreign hands."
   },
   "ir-ww1-outbreak": {
    "upholds": [],

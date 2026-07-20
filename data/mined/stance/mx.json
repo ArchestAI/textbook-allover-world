@@ -1,9 +1,10 @@
 {
  "meta": {
-  "generated": "2026-07-13",
+  "generated": "2026-07-19",
   "model": "sonnet fleet + gate",
-  "vocab_version": 1,
-  "status": "tagged"
+  "vocab_version": 2,
+  "status": "audited",
+  "audited": "2026-07-19 spot audit, 1 agent/lane, 10 events + 10 resolutions each; findings applied (see FIELD-NOTES 2026-07-19)"
  },
  "events": {
   "mx-1971-halconazo": {
@@ -263,13 +264,11 @@
   "mx-expropiacion-petrolera": {
    "upholds": [
     "reform",
-    "one-earth"
+    "one-earth",
+    "resource-sovereignty"
    ],
    "condemns": [],
-   "advocates": "A nation grows strong by controlling its own resources and standing in solidarity with those resisting aggression abroad.",
-   "values_proposed": [
-    "resource-sovereignty"
-   ]
+   "advocates": "A nation grows strong by controlling its own resources and standing in solidarity with those resisting aggression abroad."
   },
   "mx-fabula-esopo-samaniego": {
    "upholds": [],

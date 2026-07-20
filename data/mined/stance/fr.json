@@ -1,0 +1,1410 @@
+{
+ "meta": {
+  "generated": "2026-07-19",
+  "model": "sonnet fleet + gate",
+  "vocab_version": 2,
+  "status": "audited",
+  "audited": "2026-07-19 spot audit, 1 agent/lane, 10 events + 10 resolutions each; findings applied (see FIELD-NOTES 2026-07-19)"
+ },
+ "events": {
+  "fr-1812-1815-end-empire": {
+   "upholds": [],
+   "condemns": [
+    "tyranny",
+    "foreign-domination"
+   ],
+   "advocates": "Napoleon's wars ultimately served one man's ambition rather than the nation's true interests, and defeat could be counted a kind of relief."
+  },
+  "fr-1848-revolution": {
+   "upholds": [
+    "justice-cry",
+    "women-rising"
+   ],
+   "condemns": [],
+   "advocates": "The 1848 revolution brought both universal male suffrage and a resurgence of feminist demands for equal rights and education."
+  },
+  "fr-1864-droit-de-greve": {
+   "upholds": [
+    "justice-cry",
+    "reform",
+    "popular-sovereignty"
+   ],
+   "condemns": [],
+   "advocates": "Legalizing the right to strike was a real social advance, but one still far short of full freedom for workers."
+  },
+  "fr-1905-separation": {
+   "upholds": [
+    "tolerance"
+   ],
+   "condemns": [],
+   "advocates": "The Republic redefined its relationship to religion, ending state funding of worship while guaranteeing freedom of conscience for all."
+  },
+  "fr-1968-world-revolt": {
+   "upholds": [
+    "justice-cry"
+   ],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "1968 was a worldwide wave of popular refusal against injustice and control, one more often crushed than victorious."
+  },
+  "fr-1989-turning-point": {
+   "upholds": [
+    "liberation"
+   ],
+   "condemns": [
+    "tyranny"
+   ],
+   "advocates": "1989 brought joyful liberation from communism in Europe but brutal repression in China, leaving open whether the world had truly changed."
+  },
+  "fr-911-attacks-2001": {
+   "upholds": [],
+   "condemns": [
+    "atrocity"
+   ],
+   "advocates": "The 9/11 attacks shattered the optimism of the post-Cold-War order and drew the United States into a divisive war on terror that ultimately failed to build stable democracies."
+  },
+  "fr-abolition-peine-mort-1981": {
+   "upholds": [
+    "justice-cry"
+   ],
+   "condemns": [],
+   "advocates": "Abolishing the death penalty ended what the law itself called a shameful practice, achieved through open democratic debate rather than decree.",
+   "values_proposed": [
+    "capital-punishment"
+   ]
+  },
+  "fr-abolition-slavery-1848": {
+   "upholds": [
+    "liberation",
+    "justice-cry"
+   ],
+   "condemns": [],
+   "advocates": "The Republic abolished slavery in the name of liberty, equality and fraternity, though full equality remained unfinished."
+  },
+  "fr-academies-of-science-1662-1666": {
+   "upholds": [
+    "knowledge-quest"
+   ],
+   "condemns": []
+  },
+  "fr-alternance-cohabitation": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "Cohabitation between political rivals in 1986 tested the Fifth Republic's institutions, which the chapter presents as proof of their resilience rather than a sign of crisis."
+  },
+  "fr-amendement-wallon-1875": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "The Republic's constitutional birth was no heroic revolution but a near-run thing, won by a single vote."
+  },
+  "fr-american-declaration": {
+   "upholds": [
+    "liberation"
+   ],
+   "condemns": []
+  },
+  "fr-american-revolution-causes": {
+   "upholds": [
+    "liberation"
+   ],
+   "condemns": [
+    "tyranny"
+   ],
+   "advocates": "Unjust taxation without representation justified the colonists' resistance and eventual break from British rule."
+  },
+  "fr-american-revolution-war": {
+   "upholds": [
+    "liberation"
+   ],
+   "condemns": []
+  },
+  "fr-arabic-knowledge-to-the-west": {
+   "upholds": [
+    "knowledge-quest",
+    "openness"
+   ],
+   "condemns": [],
+   "advocates": "Medieval Europe's revival of learning came through honoring and absorbing Arab-Islamic scholarship, following reason before authority."
+  },
+  "fr-armenian-genocide-1915": {
+   "upholds": [],
+   "condemns": [
+    "persecution",
+    "atrocity"
+   ],
+   "advocates": "The Armenian Genocide was a deliberate destruction of a people, and how nations choose to recognize or deny it remains a live political question."
+  },
+  "fr-athenes-hegemonie": {
+   "upholds": [],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "Athens turned an alliance of equals into an empire, crushing the revolts of those who resisted its rule."
+  },
+  "fr-atlantic-slave-trade": {
+   "upholds": [],
+   "condemns": [
+    "oppression"
+   ],
+   "advocates": "The Middle Passage inflicted horrific, often fatal suffering on enslaved Africans for the profit of port cities."
+  },
+  "fr-auguste-empire": {
+   "upholds": [
+    "builders"
+   ],
+   "condemns": [],
+   "advocates": "Augustus's genius was to rebuild and beautify Rome while concealing personal power behind republican forms."
+  },
+  "fr-bandung-non-aligned-1955": {
+   "upholds": [
+    "liberation"
+   ],
+   "condemns": [],
+   "advocates": "Bandung marked a hopeful beginning for a non-aligned Third World, but the movement could not overcome its own incoherence and continuing dependency on the superpowers."
+  },
+  "fr-bapteme-clovis": {
+   "upholds": [],
+   "condemns": []
+  },
+  "fr-belle-epoque-progress": {
+   "upholds": [
+    "knowledge-quest"
+   ],
+   "condemns": [],
+   "advocates": "Faith in scientific and technological progress defined the era, even as it obscured real social struggles and inequality."
+  },
+  "fr-belt-and-road-2013": {
+   "upholds": [],
+   "condemns": []
+  },
+  "fr-berlin-conference": {
+   "upholds": [],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "Africa's partition among European powers was decided without any African party present or consulted."
+  },
+  "fr-berlin-wall-1961": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "The Berlin Wall is less a story about Germany than the visible symbol of the whole world's Cold War division."
+  },
+  "fr-bernard-clairvaux-second-crusade-1146": {
+   "upholds": [],
+   "condemns": []
+  },
+  "fr-bilan-guerre": {
+   "upholds": [],
+   "condemns": []
+  },
+  "fr-bilan-humain": {
+   "upholds": [],
+   "condemns": [
+    "persecution",
+    "atrocity"
+   ],
+   "advocates": "World War Two was the deadliest conflict in history, marked by both the deliberate genocide of Europe's Jews and the indiscriminate killing of civilians through bombing."
+  },
+  "fr-bourgeoisie-rise": {
+   "upholds": [],
+   "condemns": []
+  },
+  "fr-brexit": {
+   "upholds": [],
+   "condemns": [
+    "disunity"
+   ],
+   "advocates": "Brexit tested the European Union's unity and exposed the risks of rising nationalism, even as the Union sought to turn the challenge into an opportunity."
+  },
+  "fr-brics-summit-2009": {
+   "upholds": [],
+   "condemns": []
+  },
+  "fr-british-colonial-slave-trade": {
+   "upholds": [
+    "justice-cry"
+   ],
+   "condemns": [
+    "oppression"
+   ],
+   "advocates": "The slave trade exposed the hypocrisy of a nation that prized its own liberty, and abolition was the righting of that wrong."
+  },
+  "fr-british-industrialisation": {
+   "upholds": [],
+   "condemns": []
+  },
+  "fr-buffon-age-of-earth": {
+   "upholds": [
+    "knowledge-quest"
+   ],
+   "condemns": [
+    "suppression-of-knowledge"
+   ],
+   "advocates": "Even Enlightenment science bent to religious authority — Buffon calculated a far older Earth and reported a smaller number out of fear."
+  },
+  "fr-canuts-revolts-lyon": {
+   "upholds": [
+    "justice-cry"
+   ],
+   "condemns": [
+    "oppression"
+   ],
+   "advocates": "Lyon's silk workers who struck for fair prices were met with army gunfire, not negotiation."
+  },
+  "fr-channel-tunnel": {
+   "upholds": [
+    "builders"
+   ],
+   "condemns": [],
+   "advocates": "The Channel Tunnel stands as a concrete symbol of successful European cooperation, boosting trade and cultural ties between Britain and the continent."
+  },
+  "fr-china-ambitious-power": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "China's growing military and economic power now rivals, and for some observers has already ended, America's unrivaled global hyperpower."
+  },
+  "fr-china-manchuria-formosa-1945": {
+   "upholds": [],
+   "condemns": []
+  },
+  "fr-china-wwii-death-toll": {
+   "upholds": [],
+   "condemns": []
+  },
+  "fr-chios-massacre": {
+   "upholds": [
+    "liberation"
+   ],
+   "condemns": [
+    "atrocity"
+   ],
+   "advocates": "The brutal repression of the Greek revolt galvanized European sympathy and turned Greek independence into a cause the whole continent embraced."
+  },
+  "fr-christophe-colomb-1492": {
+   "upholds": [],
+   "condemns": []
+  },
+  "fr-chute-constantinople": {
+   "upholds": [],
+   "condemns": []
+  },
+  "fr-civilian-occupation-northern-france": {
+   "upholds": [],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "Two million French civilians endured pillage, forced labor and arbitrary repression under four years of German occupation."
+  },
+  "fr-cnr-program": {
+   "upholds": [
+    "reform",
+    "national-unity"
+   ],
+   "condemns": [
+    "betrayal"
+   ],
+   "advocates": "The Resistance united behind an ambitious program for economic democracy and social security, though critics say it was later betrayed."
+  },
+  "fr-cobden-chevalier-treaty": {
+   "upholds": [
+    "reform",
+    "openness"
+   ],
+   "condemns": []
+  },
+  "fr-code-civil-empire": {
+   "upholds": [
+    "national-unity",
+    "just-rule"
+   ],
+   "condemns": [],
+   "advocates": "A single, unified code of law — guaranteeing property, conscience, and equality before the law — became France's proudest export to Europe."
+  },
+  "fr-code-indigenat": {
+   "upholds": [
+    "justice-cry"
+   ],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "The Code de l'Indigénat exposed a stark gap between the Republic's motto of liberty, equality and fraternity and its actual colonial practice."
+  },
+  "fr-colonisation-contestee-resistances": {
+   "upholds": [
+    "liberation",
+    "justice-cry"
+   ],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "Colonization was contested on every front — by colonized peoples fighting French rule and by voices within France condemning its costs."
+  },
+  "fr-colonisation-grecque": {
+   "upholds": [
+    "openness"
+   ],
+   "condemns": [],
+   "advocates": "Greek culture grew strong by reaching outward — trading, colonizing, and borrowing the alphabet itself from Phoenicia."
+  },
+  "fr-commune-paris-1871": {
+   "upholds": [
+    "justice-cry"
+   ],
+   "condemns": [
+    "atrocity"
+   ],
+   "advocates": "The Commune was at once a defense of republican ideals and a traumatic rupture between the Republic and the working class."
+  },
+  "fr-compagnie-des-indes-colbert": {
+   "upholds": [],
+   "condemns": []
+  },
+  "fr-congres-vienne": {
+   "upholds": [
+    "one-earth"
+   ],
+   "condemns": [
+    "tyranny"
+   ],
+   "advocates": "Europe bought a long peace at Vienna, but at the price of ignoring the peoples' own desire to rule themselves."
+  },
+  "fr-conquest-tenochtitlan-1521": {
+   "upholds": [],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "The fall of the Aztec empire came not from European superiority but from disease, internal divisions, and violent conquest."
+  },
+  "fr-constantin-christianisation": {
+   "upholds": [
+    "tolerance"
+   ],
+   "condemns": [],
+   "advocates": "Freedom to follow the religion of one's choice, not forced conformity, was the principle the edict proclaimed."
+  },
+  "fr-constitution-1958": {
+   "upholds": [
+    "national-unity"
+   ],
+   "condemns": [
+    "disunity"
+   ],
+   "advocates": "A strong, unifying state is what turns a scattered, sorrowful people into a great and free nation."
+  },
+  "fr-construction-europeenne": {
+   "upholds": [
+    "one-earth"
+   ],
+   "condemns": [],
+   "advocates": "European construction advanced peace and French influence, even as it remained contested between national sovereignty and supranational ambition."
+  },
+  "fr-council-trent": {
+   "upholds": [
+    "reform"
+   ],
+   "condemns": [],
+   "advocates": "Facing the Protestant challenge, the Catholic Church renewed itself through doctrine, education and internal reform."
+  },
+  "fr-coup-de-prague": {
+   "upholds": [
+    "self-sacrifice"
+   ],
+   "condemns": [
+    "tyranny"
+   ],
+   "advocates": "Communist seizure of power in Czechoslovakia was a brutal suppression of democracy, embodied by the martyrdom of Milada Horáková."
+  },
+  "fr-coup-detat-1851": {
+   "upholds": [],
+   "condemns": [
+    "tyranny"
+   ]
+  },
+  "fr-creation-israel": {
+   "upholds": [
+    "liberation"
+   ],
+   "condemns": [
+    "oppression"
+   ],
+   "advocates": "The birth of Israel fulfilled Zionist national aspirations while also causing the displacement and dispossession of the Palestinian people."
+  },
+  "fr-creusot-schneider": {
+   "upholds": [
+    "justice-cry"
+   ],
+   "condemns": [
+    "oppression"
+   ]
+  },
+  "fr-crisis-latin-america": {
+   "upholds": [],
+   "condemns": [
+    "tyranny"
+   ],
+   "advocates": "The 1929 crisis deepened Latin America's dependence on commodity exports and helped bring authoritarian regimes to power."
+  },
+  "fr-cuban-missile-crisis-1962": {
+   "upholds": [
+    "one-earth"
+   ],
+   "condemns": [],
+   "advocates": "The Cuban Missile Crisis brought the world to the edge of nuclear war, but diplomacy pulled it back and opened the way to Détente."
+  },
+  "fr-cultural-revolution-1966": {
+   "upholds": [],
+   "condemns": []
+  },
+  "fr-dardanelles": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "France remembers Gallipoli as one of the Entente's great defeats, told through its colonial troops rather than through martial glory."
+  },
+  "fr-de-gaulle-france-libre": {
+   "upholds": [
+    "national-unity",
+    "liberation"
+   ],
+   "condemns": [],
+   "advocates": "De Gaulle's determination in London united France's fractured resistance and rebuilt legitimate republican authority."
+  },
+  "fr-declaration-droits-homme-1789": {
+   "upholds": [
+    "popular-sovereignty",
+    "just-rule"
+   ],
+   "condemns": [
+    "disunity"
+   ],
+   "advocates": "The Revolution proclaimed liberty and equality before the law for all, even as it admitted, in the same breath, how incomplete and divided that promise remained."
+  },
+  "fr-decolonization-wave-1945-1962": {
+   "upholds": [
+    "liberation"
+   ],
+   "condemns": [
+    "disunity"
+   ],
+   "advocates": "Decolonization freed peoples from empire but often left them with colonial borders and internal divisions that produced new bloodshed, as in the India-Pakistan partition."
+  },
+  "fr-decouverte-amerique": {
+   "upholds": [],
+   "condemns": []
+  },
+  "fr-decouverte-vih-1983": {
+   "upholds": [
+    "knowledge-quest"
+   ],
+   "condemns": [],
+   "advocates": "French scientists' discovery of the AIDS virus was a global scientific triumph, even as patients faced hostility and a slow, inadequate state response.",
+   "values_proposed": [
+    "anti-gay-stigma"
+   ]
+  },
+  "fr-degaulle-china-soviet-outreach": {
+   "upholds": [],
+   "condemns": []
+  },
+  "fr-dreyfus-affair": {
+   "upholds": [
+    "justice-cry"
+   ],
+   "condemns": [
+    "persecution"
+   ],
+   "advocates": "The Dreyfus Affair tested whether the Republic's justice could triumph over antisemitic prejudice, and after twelve years it did."
+  },
+  "fr-eastern-enlargement-2004": {
+   "upholds": [
+    "one-earth"
+   ],
+   "condemns": [],
+   "advocates": "Eastern enlargement reunified a continent divided by the Cold War into a single democratic and economic community, even as it raised new challenges for the Union."
+  },
+  "fr-edict-of-nantes-revocation": {
+   "upholds": [
+    "tolerance"
+   ],
+   "condemns": [
+    "persecution"
+   ],
+   "advocates": "Religious tolerance, however hard-won, could be reversed by the same absolutist logic that once needed it."
+  },
+  "fr-election-louis-napoleon-1848": {
+   "upholds": [],
+   "condemns": []
+  },
+  "fr-emilie-du-chatelet": {
+   "upholds": [
+    "women-rising",
+    "knowledge-quest"
+   ],
+   "condemns": [],
+   "advocates": "Women were full participants in Enlightenment science, even as their society excluded them from its formal honors."
+  },
+  "fr-encyclopedie-1751": {
+   "upholds": [
+    "knowledge-quest",
+    "openness",
+    "women-rising"
+   ],
+   "condemns": [],
+   "advocates": "Knowledge in the Enlightenment became a widening, shared enterprise, spreading beyond scholars to a broader public — women included — across a Europe-wide network."
+  },
+  "fr-end-apartheid-1994": {
+   "upholds": [
+    "liberation",
+    "justice-cry"
+   ],
+   "condemns": [
+    "oppression"
+   ],
+   "advocates": "The end of apartheid, achieved through negotiation and international pressure rather than war, stands as a model of peaceful transition from racial oppression to multiracial democracy."
+  },
+  "fr-erasmus-humanist": {
+   "upholds": [
+    "tolerance",
+    "knowledge-quest"
+   ],
+   "condemns": [],
+   "advocates": "True faith comes through direct access to scripture and reasoned learning, not violent division."
+  },
+  "fr-estates-general-1789": {
+   "upholds": [],
+   "condemns": []
+  },
+  "fr-etats-generaux-bastille-1789": {
+   "upholds": [
+    "popular-sovereignty"
+   ],
+   "condemns": [],
+   "advocates": "The Third Estate's demand for fair representation and a written constitution, not violence, was what drove events toward revolution."
+  },
+  "fr-euro-introduction": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "The euro symbolized European unity and eased trade, but the 2009 crisis exposed it as unfinished work — a currency without a state."
+  },
+  "fr-expositions-universelles": {
+   "upholds": [
+    "builders"
+   ],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "The Universal Exhibitions displayed genuine technological grandeur alongside a racist colonial spectacle of 'human zoos.'"
+  },
+  "fr-fall-second-empire-1870": {
+   "upholds": [],
+   "condemns": []
+  },
+  "fr-fashoda-crisis": {
+   "upholds": [],
+   "condemns": []
+  },
+  "fr-february-revolution-1848": {
+   "upholds": [
+    "popular-sovereignty"
+   ],
+   "condemns": []
+  },
+  "fr-ferry-clemenceau-debate": {
+   "upholds": [
+    "justice-cry"
+   ],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "Clemenceau condemned colonial expansion's 'civilizing mission' as nothing but the rule of force over right."
+  },
+  "fr-ferry-school-laws-1881": {
+   "upholds": [
+    "national-unity"
+   ],
+   "condemns": [],
+   "advocates": "Free, obligatory, secular schooling and its teachers were the Republic's instrument for forging one French people."
+  },
+  "fr-figaro-critique": {
+   "upholds": [
+    "justice-cry"
+   ],
+   "condemns": []
+  },
+  "fr-fin-empire-romain": {
+   "upholds": [],
+   "condemns": []
+  },
+  "fr-first-english-revolution": {
+   "upholds": [
+    "popular-sovereignty"
+   ],
+   "condemns": [],
+   "advocates": "A king could be tried and executed by his own people's representatives for shedding his subjects' blood."
+  },
+  "fr-first-oil-shock": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "OPEC's use of oil as a political weapon triggered a lasting economic crisis in the West, ending the postwar boom."
+  },
+  "fr-fourmies-fusillade": {
+   "upholds": [
+    "justice-cry",
+    "self-sacrifice"
+   ],
+   "condemns": [
+    "atrocity"
+   ],
+   "advocates": "The army's killing of unarmed workers demanding an eight-hour day exposed the Republic's betrayal of the liberty and equality it proclaimed."
+  },
+  "fr-fourth-crusade-constantinople-1204": {
+   "upholds": [],
+   "condemns": []
+  },
+  "fr-fronde-and-contestation": {
+   "upholds": [
+    "popular-sovereignty"
+   ],
+   "condemns": [
+    "tyranny"
+   ],
+   "advocates": "Absolute royal power was never fully accepted — it faced sustained challenge across the century, from armed revolt to searing moral critique."
+  },
+  "fr-front-est-guerre-aneantissement": {
+   "upholds": [],
+   "condemns": [
+    "atrocity",
+    "persecution"
+   ],
+   "advocates": "The Nazi invasion of the USSR was waged as a deliberate war of racial annihilation that abandoned any restraint toward civilians and captives."
+  },
+  "fr-galileo-trial-1633": {
+   "upholds": [
+    "knowledge-quest"
+   ],
+   "condemns": [
+    "suppression-of-knowledge"
+   ],
+   "advocates": "Reasoned observation of nature could put the seeker at odds with religious authority, even forcing an abjuration under pressure."
+  },
+  "fr-gandhi-trial-1922": {
+   "upholds": [
+    "justice-cry"
+   ],
+   "condemns": [
+    "foreign-domination",
+    "atrocity"
+   ],
+   "advocates": "Gandhi's own words indict the British Empire's brutality and its betrayal of India's wartime loyalty, concluding that association with Britain left India more powerless than ever."
+  },
+  "fr-geoffrin-salon": {
+   "upholds": [
+    "women-rising"
+   ],
+   "condemns": []
+  },
+  "fr-george-washington": {
+   "upholds": [],
+   "condemns": []
+  },
+  "fr-german-unification-bismarck": {
+   "upholds": [],
+   "condemns": []
+  },
+  "fr-gilets-jaunes-2018": {
+   "upholds": [
+    "justice-cry"
+   ],
+   "condemns": [
+    "tyranny"
+   ],
+   "advocates": "Citizen protest movements like the Gilets Jaunes expose a growing, unresolved gap between popular demands and an increasingly unresponsive, repressive executive."
+  },
+  "fr-glorious-revolution": {
+   "upholds": [
+    "popular-sovereignty",
+    "just-rule"
+   ],
+   "condemns": [],
+   "advocates": "A monarch cannot suspend the law or rule without the consent of the people's representatives."
+  },
+  "fr-gorbachev-fall-of-berlin-wall": {
+   "upholds": [
+    "liberation",
+    "reform"
+   ],
+   "condemns": [],
+   "advocates": "The fall of the Berlin Wall was a joyful, largely peaceful popular liberation that unraveled Soviet control across Eastern Europe."
+  },
+  "fr-grands-projets-culture": {
+   "upholds": [
+    "builders"
+   ],
+   "condemns": []
+  },
+  "fr-great-depression-unemployment": {
+   "upholds": [],
+   "condemns": []
+  },
+  "fr-great-leap-forward-famine": {
+   "upholds": [],
+   "condemns": [
+    "tyranny"
+   ],
+   "advocates": "Mao's totalitarian Great Leap Forward policy directly caused a famine that killed roughly 45 million people."
+  },
+  "fr-great-terror": {
+   "upholds": [],
+   "condemns": [
+    "tyranny",
+    "atrocity"
+   ],
+   "advocates": "Stalin's Great Terror was a systematic, bureaucratically organized mass murder that turned ordinary people like an elderly flower seller into victims of a quota system."
+  },
+  "fr-guerre-algerie-memoires": {
+   "upholds": [
+    "liberation"
+   ],
+   "condemns": [
+    "atrocity"
+   ],
+   "advocates": "Facing the Algerian War honestly means acknowledging crimes committed in the nation's name and the enduring difficulty of building one shared memory."
+  },
+  "fr-guerre-civile-russe": {
+   "upholds": [],
+   "condemns": [
+    "disunity"
+   ]
+  },
+  "fr-gutenberg-printing": {
+   "upholds": [],
+   "condemns": []
+  },
+  "fr-habeas-corpus": {
+   "upholds": [
+    "just-rule"
+   ],
+   "condemns": [],
+   "advocates": "No one should be imprisoned arbitrarily — the law itself must restrain the Crown's power over individuals."
+  },
+  "fr-haussmann-paris": {
+   "upholds": [
+    "builders"
+   ],
+   "condemns": [],
+   "advocates": "Haussmann's modern Paris was as much a tool for controlling the working-class quarters as it was a sanitary and aesthetic achievement."
+  },
+  "fr-hiroshima-nagasaki": {
+   "upholds": [],
+   "condemns": [
+    "atrocity"
+   ],
+   "advocates": "Truman justified Hiroshima as sparing civilians, but the death toll the chapter quietly supplies alongside his words tells a different story."
+  },
+  "fr-hitler-chancellor": {
+   "upholds": [],
+   "condemns": [
+    "tyranny"
+   ],
+   "advocates": "The Nazis used entirely legal, democratic means to dismantle German democracy within months, a warning about the fragility of democratic institutions."
+  },
+  "fr-icc-founding-1998": {
+   "upholds": [
+    "justice-cry",
+    "one-earth"
+   ],
+   "condemns": [],
+   "advocates": "The International Criminal Court represented a major advance for international justice, though its refusal by major powers like the US, Russia, Israel, and Iran exposed the limits of multilateralism."
+  },
+  "fr-immigration-xenophobia": {
+   "upholds": [],
+   "condemns": [
+    "persecution"
+   ],
+   "advocates": "Immigrants were essential to France's economy yet faced xenophobia and violence that used nationality as a pretext for other grievances."
+  },
+  "fr-indochina-vietnam-wars": {
+   "upholds": [
+    "liberation",
+    "self-sacrifice"
+   ],
+   "condemns": [],
+   "advocates": "The Vietnam War was both a Cold War proxy conflict between great powers and a Vietnamese war of national liberation — the chapter lets both Ho Chi Minh and Nixon speak for themselves."
+  },
+  "fr-invention-ecriture": {
+   "upholds": [],
+   "condemns": []
+  },
+  "fr-iranian-revolution": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "The Iranian Revolution replaced the Shah's monarchy with an Islamic Republic and introduced political Islam as a new force rejecting Western influence on the world stage."
+  },
+  "fr-italian-unification-risorgimento": {
+   "upholds": [
+    "liberation",
+    "national-unity"
+   ],
+   "condemns": []
+  },
+  "fr-iv-republique-atlantiste": {
+   "upholds": [],
+   "condemns": []
+  },
+  "fr-jaures-labor-organizing": {
+   "upholds": [
+    "justice-cry",
+    "self-sacrifice"
+   ],
+   "condemns": [],
+   "advocates": "Jaurès built the labor and socialist movement over a lifetime and paid for his convictions with his life on the eve of war."
+  },
+  "fr-juin-1940-continuer-arreter": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "Facing catastrophic defeat, France split between Pétain's search for an armistice to preserve unity and de Gaulle's call to keep fighting — the textbook presents both as legitimate choices."
+  },
+  "fr-june-days-1848": {
+   "upholds": [],
+   "condemns": [
+    "atrocity"
+   ],
+   "advocates": "The Republic turned its army against the Parisian workers who had helped found it, pushing France toward conservatism and empire."
+  },
+  "fr-kaiserschlacht-armistice": {
+   "upholds": [],
+   "condemns": []
+  },
+  "fr-korean-war-1950": {
+   "upholds": [],
+   "condemns": []
+  },
+  "fr-kristallnacht": {
+   "upholds": [],
+   "condemns": [
+    "persecution"
+   ],
+   "advocates": "Kristallnacht marked Nazi antisemitism's turn from persecution to organized violence, with ordinary Germans complicit, driving thousands of Jews to flee."
+  },
+  "fr-limits-unification": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "The new nation-states of the era were built through war and left many peoples' hopes for their own nationhood unfulfilled."
+  },
+  "fr-loi-defferre-1982": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "Decentralization has been a continuous, contested French reform project since 1982, still balancing central and regional power today."
+  },
+  "fr-loi-veil-1975": {
+   "upholds": [
+    "women-rising",
+    "justice-cry"
+   ],
+   "condemns": [],
+   "advocates": "Simone Veil's law, won after a long struggle centering women's own voices and testimony, established women's right to control their own bodies."
+  },
+  "fr-louis-xvi-execution": {
+   "upholds": [
+    "popular-sovereignty"
+   ],
+   "condemns": [
+    "tyranny"
+   ],
+   "advocates": "Kingship itself, not just a king's misdeeds, could be judged a crime against the sovereignty of the people."
+  },
+  "fr-louise-michel-vierge-rouge": {
+   "upholds": [
+    "women-rising",
+    "self-sacrifice",
+    "justice-cry"
+   ],
+   "condemns": [],
+   "advocates": "Louise Michel's lifelong defiance at personal cost makes her a symbol of feminism, anarchism and democracy that the Republic now honors, though it once punished her."
+  },
+  "fr-luther-95-theses": {
+   "upholds": [
+    "reform"
+   ],
+   "condemns": [
+    "corruption"
+   ],
+   "advocates": "The Church's financial corruption demanded a return to scripture and reform, even at the cost of Christian unity."
+  },
+  "fr-lyon-silk-industry": {
+   "upholds": [],
+   "condemns": []
+  },
+  "fr-maastricht-treaty": {
+   "upholds": [
+    "one-earth"
+   ],
+   "condemns": [],
+   "advocates": "The Maastricht Treaty founded the European Union as the world's most advanced regional integration, though it remained contested between federalists and defenders of national sovereignty."
+  },
+  "fr-madagascar-conquest": {
+   "upholds": [],
+   "condemns": [
+    "foreign-domination",
+    "atrocity"
+   ]
+  },
+  "fr-madame-roland-women": {
+   "upholds": [
+    "women-rising"
+   ],
+   "condemns": [],
+   "advocates": "Women were active political agents in the Revolution, even though the new Republic officially excluded and often erased them."
+  },
+  "fr-mariage-pour-tous-2013": {
+   "upholds": [
+    "tolerance",
+    "justice-cry"
+   ],
+   "condemns": [],
+   "advocates": "The Republic extends its founding promise of equality to citizens once excluded, adapting itself to social change."
+  },
+  "fr-marie-curie-petite-curie": {
+   "upholds": [
+    "knowledge-quest",
+    "women-rising",
+    "self-sacrifice"
+   ],
+   "condemns": [],
+   "advocates": "Marie Curie put her scientific genius directly at the service of wounded soldiers, embodying patriotic devotion beyond the laboratory."
+  },
+  "fr-matignon-accords-1936": {
+   "upholds": [
+    "justice-cry",
+    "reform"
+   ],
+   "condemns": [],
+   "advocates": "Workers' strikes and factory occupations forced historic social reforms — paid holidays, the 40-hour week, union rights."
+  },
+  "fr-may-fourth-1919": {
+   "upholds": [
+    "justice-cry"
+   ],
+   "condemns": [
+    "betrayal"
+   ],
+   "advocates": "China's wartime sacrifice for the Entente was repaid with a broken promise at Versailles, sparking student protest in Beijing."
+  },
+  "fr-midinettes-strike-1917": {
+   "upholds": [
+    "women-rising",
+    "justice-cry"
+   ],
+   "condemns": [],
+   "advocates": "Wartime women workers won real gains through strikes, yet France still made women wait decades longer than Britain or Germany to grant them the vote."
+  },
+  "fr-molotov-ribbentrop-pact": {
+   "upholds": [],
+   "condemns": [
+    "tyranny"
+   ],
+   "advocates": "The cynical pact between two totalitarian regimes to secretly divide Poland directly triggered the war."
+  },
+  "fr-mort-malik-oussekine-1986": {
+   "upholds": [],
+   "condemns": []
+  },
+  "fr-mussolini-march-on-rome": {
+   "upholds": [],
+   "condemns": [
+    "tyranny"
+   ],
+   "advocates": "Mussolini used a legal facade and paramilitary violence together to seize power and dismantle Italian democracy."
+  },
+  "fr-nansen-passport": {
+   "upholds": [
+    "one-earth"
+   ],
+   "condemns": [],
+   "advocates": "The Nansen passport was a pioneering humanitarian response to statelessness, even though it could not make the hardship of exile disappear."
+  },
+  "fr-napoleon-iii-nationalities": {
+   "upholds": [],
+   "condemns": []
+  },
+  "fr-new-deal-1933": {
+   "upholds": [
+    "reform"
+   ],
+   "condemns": [],
+   "advocates": "The New Deal was a decisive break from laissez-faire economics to put Americans back to work, even if its effects proved only modest."
+  },
+  "fr-newcomen-steam-engine-1712": {
+   "upholds": [],
+   "condemns": []
+  },
+  "fr-nice-savoie-annexation": {
+   "upholds": [],
+   "condemns": [
+    "tyranny"
+   ],
+   "advocates": "The annexation of Nice and Savoy was decided by elites through a controlled plebiscite, not a genuine expression of popular will."
+  },
+  "fr-noble-reaction": {
+   "upholds": [],
+   "condemns": []
+  },
+  "fr-normandie-bagration": {
+   "upholds": [],
+   "condemns": []
+  },
+  "fr-nuclear-proliferation-1952-1964": {
+   "upholds": [],
+   "condemns": []
+  },
+  "fr-nuremberg-trial": {
+   "upholds": [
+    "just-rule"
+   ],
+   "condemns": [],
+   "advocates": "Nuremberg established, for the first time, that a state's own leaders could be held legally accountable for genocide and crimes against humanity."
+  },
+  "fr-pact-of-umar-dhimmis": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "A legal status of protection-with-restriction, not full citizenship, let Christian and Jewish minorities survive for centuries under Muslim rule."
+  },
+  "fr-paris-inequality": {
+   "upholds": [],
+   "condemns": [
+    "oppression"
+   ],
+   "advocates": "The poor in Paris were treated with an inhumanity that should have shamed a century that called itself enlightened."
+  },
+  "fr-parity-law-2000": {
+   "upholds": [
+    "women-rising",
+    "justice-cry"
+   ],
+   "condemns": [
+    "oppression"
+   ],
+   "advocates": "Parity in politics was won through a twenty-year campaign, but the law reveals rather than resolves the persistence of male domination in French public and private life."
+  },
+  "fr-peasant-life": {
+   "upholds": [],
+   "condemns": [
+    "oppression"
+   ],
+   "advocates": "Peasants bore a crushing burden of dues and taxes that could take more than half their harvest, and progress mainly benefited the wealthy few among them."
+  },
+  "fr-pereire-credit-mobilier": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "The same bold financial energy that built the railways could just as easily curdle into reckless speculation and collapse.",
+   "values_proposed": [
+    "financial-hubris"
+   ]
+  },
+  "fr-pericles-democratie": {
+   "upholds": [],
+   "condemns": []
+  },
+  "fr-politique-grandeur": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "De Gaulle's nuclear and NATO policies asserted French national sovereignty and independence on the world stage, even if their practical impact was largely symbolic.",
+   "values_proposed": [
+    "national-sovereignty"
+   ]
+  },
+  "fr-prc-founding-1949": {
+   "upholds": [],
+   "condemns": []
+  },
+  "fr-printemps-peuples": {
+   "upholds": [
+    "liberation",
+    "national-unity"
+   ],
+   "condemns": [
+    "tyranny"
+   ]
+  },
+  "fr-proclamation-republique-terreur": {
+   "upholds": [],
+   "condemns": [
+    "disunity"
+   ],
+   "advocates": "Revolutionary France, besieged by foreign war, turned in on itself — massacring suspected enemies and fighting its own countrymen before the Terror consumed even its own leaders."
+  },
+  "fr-propagande-bourrage-de-crane": {
+   "upholds": [],
+   "condemns": [
+    "suppression-of-knowledge"
+   ],
+   "advocates": "Even a democracy like France suppressed press freedom and waged propaganda against its own citizens during total war."
+  },
+  "fr-reagan-thatcher-neoliberalism": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "Reagan's tax cuts and deregulation and Deng's market opening represented two near-simultaneous, opposite paths to remaking capitalism, each with unresolved costs."
+  },
+  "fr-regional-reform-2015": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "Even a routine-seeming administrative reform can end up overturning a nation's institutional landscape."
+  },
+  "fr-renaissance-art": {
+   "upholds": [],
+   "condemns": []
+  },
+  "fr-republique-romaine": {
+   "upholds": [],
+   "condemns": [
+    "tyranny"
+   ],
+   "advocates": "Rome's political identity was built on a lasting dread of one-man rule, even as real power stayed with a wealthy few."
+  },
+  "fr-revolution-francaise": {
+   "upholds": [],
+   "condemns": []
+  },
+  "fr-russian-revolutions": {
+   "upholds": [],
+   "condemns": []
+  },
+  "fr-rwanda-genocide-1994": {
+   "upholds": [],
+   "condemns": [
+    "atrocity",
+    "persecution"
+   ],
+   "advocates": "The Rwandan genocide, rooted in long-standing ethnic racism, was allowed to happen because the international community stood by, exposing the limits of the post-Cold-War 'new world order.'"
+  },
+  "fr-saigon-colonial-city": {
+   "upholds": [],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "Colonial Saigon's glittering showcase rested on a domination the French sources themselves could recognize as conquerors' insolence."
+  },
+  "fr-saladin-reconquers-jerusalem-1187": {
+   "upholds": [],
+   "condemns": []
+  },
+  "fr-sarajevo-outbreak": {
+   "upholds": [],
+   "condemns": []
+  },
+  "fr-silver-circulation-16c": {
+   "upholds": [],
+   "condemns": [
+    "oppression"
+   ],
+   "advocates": "The silver that built a global trade network came at the cost of immense, often fatal, suffering for forced laborers."
+  },
+  "fr-sino-soviet-split-border-war": {
+   "upholds": [],
+   "condemns": []
+  },
+  "fr-sistine-chapel": {
+   "upholds": [
+    "builders"
+   ],
+   "condemns": []
+  },
+  "fr-societe-des-nations": {
+   "upholds": [
+    "one-earth"
+   ],
+   "condemns": [],
+   "advocates": "The League of Nations pioneered the spirit of international peace, but its lack of enforcement and absent great powers doomed it to fail."
+  },
+  "fr-societe-orders": {
+   "upholds": [],
+   "condemns": [
+    "oppression"
+   ],
+   "advocates": "French society's rigid division into three unequal orders, justified as natural and God-given, could not outlast the tensions it created."
+  },
+  "fr-soldat-inconnu": {
+   "upholds": [
+    "self-sacrifice"
+   ],
+   "condemns": [],
+   "advocates": "It is the ordinary, anonymous soldier's sacrifice that gives the nation's memorial its true meaning."
+  },
+  "fr-somme": {
+   "upholds": [],
+   "condemns": []
+  },
+  "fr-spanish-civil-war-interventions": {
+   "upholds": [],
+   "condemns": [
+    "atrocity"
+   ],
+   "advocates": "The democracies' failure to intervene in Spain let fascist forces backed by Germany and Italy prevail, a preview of the wider war to come."
+  },
+  "fr-st-bartholomew-massacre": {
+   "upholds": [],
+   "condemns": [
+    "atrocity",
+    "persecution"
+   ],
+   "advocates": "Religious conciliation failed, and violence between France's own Catholics and Protestants reached a horrifying, kingdom-wide scale."
+  },
+  "fr-sugar-economy-slave-trade": {
+   "upholds": [],
+   "condemns": [
+    "oppression"
+   ],
+   "advocates": "The sugar economy's wealth was built on a predatory, deadly system of slave labor."
+  },
+  "fr-tannenberg-marne": {
+   "upholds": [],
+   "condemns": []
+  },
+  "fr-tiananmen-1989": {
+   "upholds": [
+    "justice-cry"
+   ],
+   "condemns": [
+    "tyranny",
+    "corruption"
+   ],
+   "advocates": "Chinese students demanding democracy and denouncing corruption were crushed by tanks, showing that where communism fell in Europe in 1989, in China it held on by force."
+  },
+  "fr-traite-de-versailles": {
+   "upholds": [
+    "one-earth"
+   ],
+   "condemns": [],
+   "advocates": "The Versailles Treaty's harsh, one-sided terms aimed at lasting peace but instead sowed the resentment that would fuel future conflict."
+  },
+  "fr-treaty-tordesillas-1494": {
+   "upholds": [],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "Two crowns carved up a hemisphere between themselves without a thought for the people already living there."
+  },
+  "fr-trois-glorieuses": {
+   "upholds": [
+    "popular-sovereignty",
+    "liberation"
+   ],
+   "condemns": []
+  },
+  "fr-trump-xi-tensions": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "The rise of China and America's new isolationism are reshuffling the global balance of power."
+  },
+  "fr-un-security-council-veto-1945": {
+   "upholds": [
+    "one-earth"
+   ],
+   "condemns": [],
+   "advocates": "The UN gave veto power to the war's great victors to avoid the League of Nations' failures, with France securing its seat only narrowly."
+  },
+  "fr-urban-inequalities": {
+   "upholds": [],
+   "condemns": []
+  },
+  "fr-us-constitution": {
+   "upholds": [
+    "just-rule"
+   ],
+   "condemns": [
+    "oppression"
+   ],
+   "advocates": "The Constitution proclaimed universal rights and checks on power, but excluded enslaved people, women and the poor from its promise."
+  },
+  "fr-us-hyperpower-1991": {
+   "upholds": [],
+   "condemns": []
+  },
+  "fr-ussr-dissolution-1991": {
+   "upholds": [],
+   "condemns": []
+  },
+  "fr-v-republic-1958": {
+   "upholds": [
+    "popular-sovereignty"
+   ],
+   "condemns": [],
+   "advocates": "The Fifth Republic endures as a paradox — a republic committed to popular sovereignty and human rights, yet shaped by an unusually powerful executive."
+  },
+  "fr-va-nu-pieds-revolt": {
+   "upholds": [],
+   "condemns": [
+    "oppression"
+   ],
+   "advocates": "Heavy taxation and misery drove ordinary people to revolt, and the crown answered with brutal, lethal force."
+  },
+  "fr-valladolid-controversy-1550": {
+   "upholds": [
+    "justice-cry"
+   ],
+   "condemns": [],
+   "advocates": "Indigenous peoples were recognized, at least in principle, as fully human and undeserving of enslavement — even if practice lagged far behind."
+  },
+  "fr-venice-maritime-power": {
+   "upholds": [
+    "tolerance",
+    "openness"
+   ],
+   "condemns": [],
+   "advocates": "Venice's wealth and greatness came from welcoming outsiders and trading across cultures, not from closing itself off."
+  },
+  "fr-versailles-sun-king": {
+   "upholds": [],
+   "condemns": [
+    "tyranny"
+   ],
+   "advocates": "Versailles's splendor was a deliberate instrument of royal control over the nobility, not just artistic grandeur."
+  },
+  "fr-victor-hugo-pantheon-1885": {
+   "upholds": [
+    "national-unity"
+   ],
+   "condemns": [],
+   "advocates": "The Republic sanctified Hugo as a unifying national symbol, granting a poet the sovereign honors once reserved for kings."
+  },
+  "fr-villers-cotterets-ordinance": {
+   "upholds": [],
+   "condemns": []
+  },
+  "fr-voltaire-lettres-anglaises": {
+   "upholds": [
+    "just-rule"
+   ],
+   "condemns": [
+    "suppression-of-knowledge"
+   ]
+  },
+  "fr-wall-street-crash-1929": {
+   "upholds": [],
+   "condemns": []
+  },
+  "fr-war-economy-dirigisme": {
+   "upholds": [],
+   "condemns": []
+  },
+  "fr-women-struggles": {
+   "upholds": [
+    "women-rising",
+    "justice-cry"
+   ],
+   "condemns": [
+    "oppression"
+   ],
+   "advocates": "The Republic's promise of universal rights was contradicted by its own exclusion of women from political life."
+  },
+  "fr-women-suffrage-exclusion": {
+   "upholds": [
+    "women-rising"
+   ],
+   "condemns": [
+    "oppression"
+   ],
+   "advocates": "France's proclaimed age of liberties stopped short of women, whom republicans feared would vote as the Church wished."
+  }
+ }
+}

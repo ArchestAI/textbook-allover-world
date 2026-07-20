@@ -1,9 +1,10 @@
 {
  "meta": {
-  "generated": "2026-07-13",
+  "generated": "2026-07-19",
   "model": "sonnet fleet + gate",
-  "vocab_version": 1,
-  "status": "tagged"
+  "vocab_version": 2,
+  "status": "audited",
+  "audited": "2026-07-19 spot audit, 1 agent/lane, 10 events + 10 resolutions each; findings applied (see FIELD-NOTES 2026-07-19)"
  },
  "events": {
   "cn-1954-constitution": {
@@ -844,8 +845,10 @@
    "upholds": [],
    "condemns": [
     "foreign-domination",
-    "oppression"
-   ]
+    "oppression",
+    "atrocity"
+   ],
+   "advocates": "European colonization enriched itself by enslaving and massacring indigenous peoples — the slave trade was an evil and colonial rule brutal."
   },
   "cn-latin-american-independence-wars": {
    "upholds": [
@@ -1090,12 +1093,11 @@
    "advocates": "'One country, two systems' is a great creation of Chinese socialism that peacefully achieved the reunification of the motherland."
   },
   "cn-palace-museum-founding": {
-   "upholds": [],
-   "condemns": [],
-   "advocates": "China's museums preserve and display the continuity of Chinese civilization across dynasties and regimes.",
-   "values_proposed": [
+   "upholds": [
     "cultural-pride"
-   ]
+   ],
+   "condemns": [],
+   "advocates": "China's museums preserve and display the continuity of Chinese civilization across dynasties and regimes."
   },
   "cn-papal-meridian-conquest-toll": {
    "upholds": [],

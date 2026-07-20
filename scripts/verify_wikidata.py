@@ -66,6 +66,42 @@ def coord_of(ent):
     return None
 
 
+_ISO_CACHE = {}
+
+
+def country_iso_of(ent):
+    """ISO alpha-2 of the entity's P17 country claim (resolved via P297, cached).
+    Returns None when the entity has no/ambiguous country (historical regions etc.)."""
+    qids = []
+    for claim in ent.get("claims", {}).get("P17", []):
+        v = claim.get("mainsnak", {}).get("datavalue", {}).get("value")
+        if isinstance(v, dict) and v.get("id"):
+            qids.append(v["id"])
+    if not qids:
+        return None
+    qid = qids[0]
+    if qid not in _ISO_CACHE:
+        res = api({"action": "wbgetentities", "ids": qid, "props": "claims"})
+        iso = None
+        for claim in res.get("entities", {}).get(qid, {}).get("claims", {}).get("P297", []):
+            v = claim.get("mainsnak", {}).get("datavalue", {}).get("value")
+            if isinstance(v, str):
+                iso = v.upper()
+                break
+        _ISO_CACHE[qid] = iso
+    return _ISO_CACHE[qid]
+
+
+def homonym_guard(it, ent):
+    """A same-named entity in the wrong country is the classic false link
+    (Athens→Athens GA, 2026-07-19 audit). Reject when P17 contradicts
+    modern_country; entities without P17 (historical regions) pass."""
+    if not it.get("modern_country"):
+        return True
+    iso = country_iso_of(ent)
+    return iso is None or iso == it["modern_country"].upper()
+
+
 def verify(path, is_place):
     data = json.loads(path.read_text(encoding="utf-8"))
     key = "places" if is_place else "figures"
@@ -93,7 +129,8 @@ def verify(path, is_place):
             # follow redirects: wbgetentities returns the target under its own id
             if ent.get("id") and ent["id"] != it["wikidata"]:
                 it["wikidata"] = ent["id"]
-            if it["canonical_en"].casefold() in labels_of(ent):
+            if it["canonical_en"].casefold() in labels_of(ent) \
+                    and (not is_place or homonym_guard(it, ent)):
                 it["wikidata_verified"] = True
                 if is_place:
                     c = coord_of(ent)
@@ -118,6 +155,9 @@ def verify(path, is_place):
             ent = api({"action": "wbgetentities", "ids": qid,
                        "props": "labels|aliases|claims", "languages": "en|mul"}
                       )["entities"].get(qid, {})
+            if is_place and not homonym_guard(it, ent):
+                time.sleep(0.8)
+                continue
             it["wikidata"] = qid
             it["wikidata_verified"] = True
             if is_place:
@@ -149,8 +189,43 @@ def verify(path, is_place):
     print(line)
 
 
+def recheck_places():
+    """Sweep every verified place: reject links whose P17 contradicts modern_country
+    (the Athens→Athens-GA homonym class). Dropped links lose their Wikidata coords;
+    a later verify run re-resolves them under the homonym guard."""
+    path = ROOT / "data" / "mined" / "places.json"
+    data = json.loads(path.read_text(encoding="utf-8"))
+    todo = [p for p in data["places"]
+            if p.get("wikidata") and p.get("modern_country")]
+    dropped = []
+    for i in range(0, len(todo), 50):
+        chunk = todo[i:i + 50]
+        ids = "|".join(dict.fromkeys(p["wikidata"] for p in chunk))
+        ents = api({"action": "wbgetentities", "ids": ids, "props": "claims"}
+                   ).get("entities", {})
+        for p in chunk:
+            ent = ents.get(p["wikidata"], {})
+            if not ent or "missing" in ent:
+                continue
+            if not homonym_guard(p, ent):
+                dropped.append((p["id"], p.pop("wikidata"),
+                                country_iso_of(ent), p["modern_country"]))
+                p.pop("wikidata_verified", None)
+                if p.get("coord_source") == "wikidata":
+                    p["lat"] = p["lon"] = None
+                    p.pop("coord_source", None)
+        time.sleep(1.5)
+    path.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
+    print(f"recheck: {len(todo)} verified places swept, {len(dropped)} homonym links dropped")
+    for pid, qid, got, want in dropped:
+        print(f"  {pid}: {qid} sits in {got}, registry says {want}")
+
+
 if __name__ == "__main__":
     which = sys.argv[1] if len(sys.argv) > 1 else "both"
+    if which == "--recheck":
+        recheck_places()
+        sys.exit(0)
     if which in ("figures", "both"):
         verify(ROOT / "data" / "mined" / "figures.json", is_place=False)
     if which in ("places", "both"):

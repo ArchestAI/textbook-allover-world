@@ -1,9 +1,10 @@
 {
  "meta": {
-  "generated": "2026-07-13",
+  "generated": "2026-07-19",
   "model": "sonnet fleet + gate",
-  "vocab_version": 1,
-  "status": "tagged"
+  "vocab_version": 2,
+  "status": "audited",
+  "audited": "2026-07-19 spot audit, 1 agent/lane, 10 events + 10 resolutions each; findings applied (see FIELD-NOTES 2026-07-19)"
  },
  "events": {
   "in-1857-meerut-to-delhi": {
@@ -35,6 +36,40 @@
    "condemns": [],
    "advocates": "Judge rumours not by their facts but by the fears that made them believable."
   },
+  "in-abbasid-revolution": {
+   "upholds": [],
+   "condemns": [
+    "hypocrisy"
+   ],
+   "advocates": "The Abbasid revolution promised a return to Islam's original spirit and united Arabs and Iranians, but the new dynasty soon rebuilt the very monarchy it had risen against."
+  },
+  "in-abd-al-malik-reforms": {
+   "upholds": [
+    "builders"
+   ],
+   "condemns": [],
+   "advocates": "Abd al-Malik used language, coinage, and monumental architecture — like the Dome of the Rock, the earliest major work of Islamic architecture — to build a unified and lasting Arab-Islamic identity."
+  },
+  "in-abu-salabikh-excavation-detective-work": {
+   "upholds": [
+    "knowledge-quest"
+   ],
+   "condemns": [],
+   "advocates": "Even an ordinary town without grand ruins can be reconstructed in vivid detail through patient technique — ordinary people are as knowable as kings."
+  },
+  "in-african-slavery-brazil": {
+   "upholds": [],
+   "condemns": [
+    "oppression",
+    "foreign-domination"
+   ],
+   "advocates": "Slavery was a moral curse, enriching some through the unjust, forced sweat of others."
+  },
+  "in-agrarian-taxation-iqta": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "Tax policy itself shaped religious conversion in the early Islamic world — the lighter tax on Muslim-held land was such an effective incentive that mass conversion began eroding state revenue."
+  },
   "in-ain-i-akbari-empire-of-records": {
    "upholds": [
     "knowledge-quest"
@@ -50,10 +85,46 @@
    "condemns": [],
    "advocates": "Name your own barriers before judging another people."
   },
+  "in-alexander-reaches-the-beas": {
+   "upholds": [],
+   "condemns": []
+  },
+  "in-altamira-discovery": {
+   "upholds": [
+    "knowledge-quest"
+   ],
+   "condemns": [],
+   "advocates": "Scientific truth can sit dismissed by experts for decades before it is finally accepted."
+  },
   "in-alvars-nayanars": {
    "upholds": [
     "justice-cry",
     "women-rising"
+   ],
+   "condemns": []
+  },
+  "in-april-revolution-1960": {
+   "upholds": [
+    "popular-sovereignty"
+   ],
+   "condemns": [
+    "tyranny",
+    "disunity"
+   ]
+  },
+  "in-arawak-lucayos": {
+   "upholds": [
+    "generosity"
+   ],
+   "condemns": [
+    "foreign-domination",
+    "oppression"
+   ],
+   "advocates": "Spanish greed and brutality answered Arawak generosity by driving them to near-extinction within a generation."
+  },
+  "in-artists-realism": {
+   "upholds": [
+    "knowledge-quest"
    ],
    "condemns": []
   },
@@ -65,12 +136,44 @@
    "condemns": [],
    "advocates": "A king counted his victory's dead and repented in stone — one of history's only royal apologies."
   },
+  "in-assurbanipal-library": {
+   "upholds": [
+    "knowledge-quest"
+   ],
+   "condemns": [],
+   "advocates": "Preserving and cataloguing the written past for future generations is one of a civilization's most important achievements."
+  },
+  "in-augustan-peace-trajan": {
+   "upholds": [],
+   "condemns": []
+  },
+  "in-australian-colonisation": {
+   "upholds": [],
+   "condemns": [
+    "foreign-domination",
+    "oppression"
+   ],
+   "advocates": "Terra nullius was a legal fiction that let settlers dispossess and nearly destroy an Aboriginal people who had never surrendered their land."
+  },
+  "in-australopithecus-discovery-1959": {
+   "upholds": [
+    "knowledge-quest",
+    "women-rising"
+   ],
+   "condemns": []
+  },
   "in-awadh-annexation": {
    "upholds": [],
    "condemns": [
     "foreign-domination"
    ],
    "advocates": "The honourable English came, and took the country — annexation as the end of a world."
+  },
+  "in-aztec-empire": {
+   "upholds": [
+    "builders"
+   ],
+   "condemns": []
   },
   "in-basavanna-virashaivas": {
    "upholds": [
@@ -87,12 +190,37 @@
    "condemns": [],
    "advocates": "A detailed, sincere, popular account can still be wrong — meet the colonial image of India at its source."
   },
+  "in-black-death-1347": {
+   "upholds": [],
+   "condemns": []
+  },
   "in-buddha-enlightenment": {
    "upholds": [
     "knowledge-quest"
    ],
    "condemns": [],
    "advocates": "Be lamps unto yourselves — work out your own liberation."
+  },
+  "in-caliphate-expansion": {
+   "upholds": [
+    "tolerance"
+   ],
+   "condemns": [],
+   "advocates": "The new Islamic state expanded rapidly by conquest, but built tolerance for other faiths into its very administration through the dhimmi system."
+  },
+  "in-capture-of-bukhara-1220": {
+   "upholds": [],
+   "condemns": [
+    "atrocity",
+    "tyranny"
+   ],
+   "advocates": "Genghis Khan cast his conquests as divine punishment for his victims' sins, and the terror of Bukhara's sack — 'they came, they burnt, they slew, they plundered and they departed' — became the defining memory of Mongol destructiveness."
+  },
+  "in-cathedral-building-suger": {
+   "upholds": [
+    "builders"
+   ],
+   "condemns": []
   },
   "in-changing-countryside": {
    "upholds": [
@@ -103,6 +231,37 @@
    ],
    "advocates": "Ask what the ruled thought of their rulers — they cursed the tax collector and fled to the forest."
   },
+  "in-chief-seattle-letter": {
+   "upholds": [],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "Land, water and sky are sacred and cannot rightly be bought or sold — a wisdom offered against colonial greed.",
+   "values_proposed": [
+    "sacred-land"
+   ]
+  },
+  "in-china-cultural-revolution-1965": {
+   "upholds": [
+    "reform"
+   ],
+   "condemns": [
+    "tyranny",
+    "suppression-of-knowledge"
+   ],
+   "advocates": "Silencing debate and expertise in the name of ideology can badly damage a country, even when it is later corrected from within."
+  },
+  "in-china-revolution": {
+   "upholds": [
+    "liberation",
+    "justice-cry",
+    "reform"
+   ],
+   "condemns": [
+    "tyranny"
+   ],
+   "advocates": "Revolutionary change can deliver real gains for the poor and for women even as it hardens into single-party repression."
+  },
   "in-chishti-dargahs": {
    "upholds": [
     "tolerance",
@@ -111,6 +270,15 @@
    "condemns": [],
    "advocates": "Muslims and Hindus pray at the same shrine — the composite culture is the point."
   },
+  "in-colonisation-native-resistance": {
+   "upholds": [
+    "justice-cry"
+   ],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "Native peoples' own worldview was a legitimate civilisation, not a primitive one for settlers to overwrite with a 'mainstream' culture."
+  },
   "in-constitution-framed": {
    "upholds": [
     "popular-sovereignty",
@@ -118,6 +286,49 @@
    ],
    "condemns": [],
    "advocates": "The vote for every adult at a stroke — an unprecedented act of faith."
+  },
+  "in-controlled-use-of-fire": {
+   "upholds": [],
+   "condemns": []
+  },
+  "in-copernican-revolution": {
+   "upholds": [
+    "knowledge-quest"
+   ],
+   "condemns": [],
+   "advocates": "Observation and evidence, not scriptural authority, reveal the true structure of the heavens."
+  },
+  "in-cortes-conquest": {
+   "upholds": [],
+   "condemns": [
+    "foreign-domination",
+    "betrayal"
+   ],
+   "advocates": "Spanish treachery turned a peaceful welcome into the terror and destruction of a great civilisation."
+  },
+  "in-cotton-textile-inventions": {
+   "upholds": [
+    "knowledge-quest",
+    "builders"
+   ],
+   "condemns": []
+  },
+  "in-crusades-trade": {
+   "upholds": [],
+   "condemns": []
+  },
+  "in-darby-iron-revolution": {
+   "upholds": [
+    "knowledge-quest",
+    "builders"
+   ],
+   "condemns": []
+  },
+  "in-darwin-origin-of-species-1859": {
+   "upholds": [
+    "knowledge-quest"
+   ],
+   "condemns": []
   },
   "in-deccan-cotton-boom": {
    "upholds": [],
@@ -133,12 +344,20 @@
    ],
    "advocates": "They burnt the paper, not the people — the attack was on debt made legal."
   },
+  "in-diseases-devastation-americas": {
+   "upholds": [],
+   "condemns": []
+  },
   "in-draupadi-staked": {
    "upholds": [],
    "condemns": [
     "oppression"
    ],
    "advocates": "Could a man who had lost himself stake another person? Sit with the unanswered question."
+  },
+  "in-early-tool-making": {
+   "upholds": [],
+   "condemns": []
   },
   "in-ekalavya": {
    "upholds": [],
@@ -147,10 +366,44 @@
    ],
    "advocates": "Rewrite Ekalavya's story from a perspective of your choice — see what the tale was built to teach."
   },
+  "in-enmerkar-epic-origin-of-writing": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "Mesopotamians themselves understood writing as proof of their urban culture's superiority, born from the needs of kingship and long-distance trade."
+  },
+  "in-establishment-prc": {
+   "upholds": [
+    "reform"
+   ],
+   "condemns": []
+  },
+  "in-fatimid-cairo": {
+   "upholds": [],
+   "condemns": []
+  },
+  "in-feudalism": {
+   "upholds": [],
+   "condemns": []
+  },
+  "in-first-encounters": {
+   "upholds": [],
+   "condemns": []
+  },
+  "in-first-fitna-656-661": {
+   "upholds": [],
+   "condemns": [
+    "disunity"
+   ],
+   "advocates": "The succession crisis after Uthman's assassination — pitting caliph against caliph and splintering Ali's own followers — planted the lasting divisions within the Muslim community."
+  },
   "in-forest-dwellers-jangli": {
    "upholds": [],
    "condemns": [],
    "advocates": "Ask who the foreigners are — from the forest dwellers' point of view."
+  },
+  "in-fukuzawa-yukichi-westernisation": {
+   "upholds": [],
+   "condemns": []
   },
   "in-gandhi-as-mahatma": {
    "upholds": [
@@ -176,11 +429,55 @@
    ],
    "advocates": "Freedom at an unacceptable price — and a martyr who died insisting we remain brothers."
   },
+  "in-genghis-khan-unification-1206": {
+   "upholds": [
+    "national-unity"
+   ],
+   "condemns": [],
+   "advocates": "Genghis Khan rose from a childhood of hardship and enslavement to unite the fragmented Mongol tribes through military skill and shrewd alliance-building."
+  },
+  "in-ghazan-khan-speech": {
+   "upholds": [
+    "just-rule"
+   ],
+   "condemns": [],
+   "advocates": "Ghazan Khan's warning against oppressing the peasantry marked the Mongols' shift from nomadic plunder to the more careful statecraft needed to rule settled societies."
+  },
+  "in-gilgamesh-uruk-wall": {
+   "upholds": [
+    "builders"
+   ],
+   "condemns": [],
+   "advocates": "Lasting urban achievement — the city a hero builds — offers more consolation than even the tribal promise of sons who outlive him."
+  },
+  "in-gold-rush-frontier": {
+   "upholds": [],
+   "condemns": [
+    "foreign-domination",
+    "oppression"
+   ],
+   "advocates": "America's frontier boom brought real progress, but its cost was borne by exterminated bison, dispossessed natives, and — soon — an empire of its own in Hawaii and the Philippines."
+  },
+  "in-great-exhibition-1851": {
+   "upholds": [
+    "builders"
+   ],
+   "condemns": []
+  },
   "in-guru-nanak-sacred-word": {
    "upholds": [
     "tolerance"
    ],
    "condemns": []
+  },
+  "in-gwangju-democratisation-1980": {
+   "upholds": [
+    "justice-cry"
+   ],
+   "condemns": [
+    "tyranny"
+   ],
+   "advocates": "A regime can crush a popular pro-democracy uprising by force and still install its own leader through a sham election."
   },
   "in-hampi-rediscovery": {
    "upholds": [
@@ -210,6 +507,24 @@
    "condemns": [],
    "advocates": "Careful re-examination of evidence can overturn what everyone believed."
   },
+  "in-hijra-622": {
+   "upholds": [
+    "national-unity"
+   ],
+   "condemns": []
+  },
+  "in-humanism-petrarch": {
+   "upholds": [
+    "knowledge-quest"
+   ],
+   "condemns": [],
+   "advocates": "Careful study and open debate of the ancients, not inherited church doctrine, is how truth is found."
+  },
+  "in-iberian-voyages-motives": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "Iberian exploration was driven by calculated economic, religious and political self-interest, not adventurous daring alone — and Europeans were far from the first people to master the oceans."
+  },
   "in-ibn-battuta-indian-cities": {
    "upholds": [
     "builders"
@@ -223,6 +538,68 @@
    "condemns": [],
    "advocates": "Experience gained through travel outweighs books."
   },
+  "in-ibn-sina-canon-medicine": {
+   "upholds": [
+    "knowledge-quest"
+   ],
+   "condemns": [],
+   "advocates": "Ibn Sina's willingness to follow medical and philosophical reasoning even against theological orthodoxy produced a work so authoritative it became a standard European medical textbook for centuries."
+  },
+  "in-inca-civilisation": {
+   "upholds": [
+    "builders"
+   ],
+   "condemns": [
+    "oppression"
+   ],
+   "advocates": "The Inca empire's monuments were magnificent feats of engineering, but — as the poet Neruda reminds readers — built on the forced labor of thousands."
+  },
+  "in-industrial-revolution-britain": {
+   "upholds": [],
+   "condemns": [
+    "oppression"
+   ],
+   "advocates": "Britain's industrial triumph was built on real human suffering, and its particular path was not the only — or the best — way to industrialise."
+  },
+  "in-industrial-revolution-human-cost": {
+   "upholds": [],
+   "condemns": [
+    "oppression"
+   ],
+   "advocates": "Industrial Britain's wealth was built on the broken bodies and shortened lives of its poorest workers, especially children."
+  },
+  "in-islamic-urban-civilization": {
+   "upholds": [
+    "builders"
+   ],
+   "condemns": []
+  },
+  "in-italian-city-states-revival": {
+   "upholds": [
+    "popular-sovereignty"
+   ],
+   "condemns": [],
+   "advocates": "Trade and citizen self-government, not feudal lords, built the vibrant, proud urban culture of Italy's city-states."
+  },
+  "in-japan-military-independence-1890": {
+   "upholds": [],
+   "condemns": [
+    "tyranny"
+   ],
+   "advocates": "A single unaccountable institution — a military answerable only to the throne — can grow to swallow a democracy and drag a nation into war."
+  },
+  "in-japan-modernisation": {
+   "upholds": [
+    "reform",
+    "knowledge-quest"
+   ],
+   "condemns": [],
+   "advocates": "A nation can modernize on its own terms — building industry and universal education — without surrendering its sovereignty to Western colonizers."
+  },
+  "in-juan-santos-atahualpa-revolt": {
+   "upholds": [],
+   "condemns": []
+  },
   "in-kabir-weaver-poet": {
    "upholds": [
     "tolerance"
@@ -230,10 +607,58 @@
    "condemns": [],
    "advocates": "One kills the goat, the other cows — Kabir scolds both, and belongs to both."
   },
+  "in-korea-imf-crisis-democracy": {
+   "upholds": [
+    "popular-sovereignty",
+    "self-sacrifice"
+   ],
+   "condemns": [
+    "corruption"
+   ],
+   "advocates": "A democracy's strength comes from its citizens' own political maturity, not from economic growth alone."
+  },
+  "in-korea-japanese-annexation": {
+   "upholds": [
+    "liberation"
+   ],
+   "condemns": [
+    "foreign-domination",
+    "persecution"
+   ],
+   "advocates": "A people's independence is won by their own persistent struggle, not simply handed over by their oppressor's defeat."
+  },
+  "in-korea-june-democracy-1987": {
+   "upholds": [
+    "popular-sovereignty"
+   ],
+   "condemns": [
+    "tyranny"
+   ],
+   "advocates": "A broad citizen coalition's own political maturity wins democratic reform — not concessions freely given by the regime."
+  },
+  "in-korean-war": {
+   "upholds": [],
+   "condemns": [
+    "disunity"
+   ],
+   "advocates": "A war can be less a story of victory or defeat than a shared catastrophe that costs a divided people years of progress."
+  },
   "in-krishnadeva-raya": {
    "upholds": [
     "openness"
    ],
+   "condemns": []
+  },
+  "in-kung-san-first-contact-1870": {
+   "upholds": [],
+   "condemns": []
+  },
+  "in-laetoli-footprints-3-6mya": {
+   "upholds": [],
+   "condemns": []
+  },
+  "in-language-and-cave-art": {
+   "upholds": [],
    "condemns": []
   },
   "in-language-debate-hindi": {
@@ -243,6 +668,20 @@
    ],
    "condemns": [],
    "advocates": "Forge unity by not forcing it."
+  },
+  "in-late-antiquity-transformation": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "The rise of Islam in the 630s-640s was, in one historian's words, 'the greatest political revolution' of the ancient world, transforming both the Roman and Sasanian worlds."
+  },
+  "in-long-march": {
+   "upholds": [
+    "liberation",
+    "justice-cry"
+   ],
+   "condemns": [
+    "disunity"
+   ]
   },
   "in-mahabharata": {
    "upholds": [],
@@ -278,15 +717,68 @@
    "condemns": [],
    "advocates": "Non-injury to every living thing left its mark on Indian thinking as a whole."
   },
+  "in-mari-trading-town": {
+   "upholds": [
+    "openness"
+   ],
+   "condemns": [],
+   "advocates": "A city could prosper and gain regional importance through trade and organization rather than military conquest."
+  },
   "in-mauryan-empire": {
    "upholds": [],
    "condemns": [],
    "advocates": "Even the founding empire must answer the question: how important was it, really?"
   },
+  "in-may-fourth-movement": {
+   "upholds": [
+    "liberation",
+    "reform",
+    "justice-cry"
+   ],
+   "condemns": [
+    "foreign-domination"
+   ]
+  },
+  "in-meiji-restoration-1868": {
+   "upholds": [
+    "reform",
+    "national-unity"
+   ],
+   "condemns": [],
+   "advocates": "Fear of ending up like colonised India drove Japan to remake itself into a modern, rich and militarily strong nation — even by using the emperor's traditional authority to launch a thoroughly Western transformation."
+  },
   "in-meluhha-trade": {
    "upholds": [
     "openness"
    ],
+   "condemns": []
+  },
+  "in-mesopotamia-development-of-writing": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "Writing began not for religion or royal display but for the practical needs of accounting in a growing urban economy."
+  },
+  "in-mesopotamia-earliest-cities": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "Cities emerged from a complex mix of temples, conflict, and leadership, not simply from agricultural surplus."
+  },
+  "in-mesopotamia-flood-myth-archaeology": {
+   "upholds": [
+    "knowledge-quest"
+   ],
+   "condemns": [],
+   "advocates": "Archaeology in Mesopotamia began as a hunt to prove the Bible true, but matured into a science of ordinary people's real lives."
+  },
+  "in-mesopotamia-math-legacy": {
+   "upholds": [
+    "knowledge-quest"
+   ],
+   "condemns": [],
+   "advocates": "Mesopotamia's mathematical and timekeeping innovations — the hours, months, and minutes still used today — may be its single greatest legacy to world civilization."
+  },
+  "in-mesopotamia-seal-urban-artefact": {
+   "upholds": [],
    "condemns": []
   },
   "in-mirabai-devotee-princess": {
@@ -296,6 +788,20 @@
    "condemns": [],
    "advocates": "A princess walked out of the palace — and the poor still sing her songs."
   },
+  "in-modern-human-origins-debate": {
+   "upholds": [
+    "knowledge-quest"
+   ],
+   "condemns": [],
+   "advocates": "Scientific knowledge about human origins is provisional, revised through the careful weighing of evidence like fossils and genetics rather than settled by a single fixed theory."
+  },
+  "in-modern-mongolia-genghis-khan-icon": {
+   "upholds": [
+    "national-unity"
+   ],
+   "condemns": [],
+   "advocates": "A nation can rebuild a unifying identity by reclaiming a shared hero from its past, after decades of foreign domination."
+  },
   "in-mohenjodaro-planned-city": {
    "upholds": [
     "builders"
@@ -303,10 +809,60 @@
    "condemns": [],
    "advocates": "The monument is the drains — collective order, and no proven king."
   },
+  "in-mongol-historiography-bartold": {
+   "upholds": [
+    "knowledge-quest"
+   ],
+   "condemns": [
+    "suppression-of-knowledge"
+   ],
+   "advocates": "Honest scholarship can survive political persecution and be vindicated, even after decades of suppression."
+  },
+  "in-mongol-military-reorganization": {
+   "upholds": [],
+   "condemns": []
+  },
   "in-mughal-peasant-world": {
    "upholds": [],
    "condemns": [],
    "advocates": "History's protagonist is the cultivator who never wrote about himself."
+  },
+  "in-mutual-perceptions-jefferson": {
+   "upholds": [],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "Even a celebrated leader like Jefferson could voice a view — that natives' failure to assimilate 'justified extermination' — the book itself says would provoke outcry today."
+  },
+  "in-nabonidus-archaeology": {
+   "upholds": [
+    "knowledge-quest"
+   ],
+   "condemns": [],
+   "advocates": "Even an ancient king could act as an early archaeologist, restoring and honoring artifacts already many centuries old to him."
+  },
+  "in-nationalism-debate": {
+   "upholds": [],
+   "condemns": []
+  },
+  "in-native-worldview": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "Land, water and sky are sacred and cannot truly be bought or sold — a wisdom Native Americans understood and European settlers did not.",
+   "values_proposed": [
+    "sacred-land"
+   ]
+  },
+  "in-neanderthal-discovery-1856": {
+   "upholds": [
+    "knowledge-quest"
+   ],
+   "condemns": [],
+   "advocates": "Evidence of an extinct human relative overturned scholars' religious assumptions about a fixed, recent Creation."
+  },
+  "in-new-monarchies": {
+   "upholds": [],
+   "condemns": []
   },
   "in-non-cooperation-movement": {
    "upholds": [
@@ -316,6 +872,10 @@
    "condemns": [],
    "advocates": "He called off a winning movement rather than win by murder."
   },
+  "in-norman-conquest-1066": {
+   "upholds": [],
+   "condemns": []
+  },
   "in-objectives-resolution": {
    "upholds": [
     "popular-sovereignty",
@@ -323,6 +883,13 @@
    ],
    "condemns": [],
    "advocates": "Learn from every revolution — and copy none."
+  },
+  "in-opium-war": {
+   "upholds": [],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "British force turned India's own opium into the instrument of another people's forced addiction and subjugation."
   },
   "in-oppressed-voices-assembly": {
    "upholds": [
@@ -333,6 +900,10 @@
    ],
    "advocates": "The founding floor was given to the nation's accusers — and untouchability's abolition was a beginning, not a solution."
   },
+  "in-overcoming-modernity-symposium": {
+   "upholds": [],
+   "condemns": []
+  },
   "in-paharias-hoe-plough": {
    "upholds": [],
    "condemns": [
@@ -340,6 +911,30 @@
     "atrocity"
    ],
    "advocates": "Colonial 'improvement' meant hunting a people from their hills."
+  },
+  "in-paper-geniza": {
+   "upholds": [
+    "openness"
+   ],
+   "condemns": []
+  },
+  "in-park-industrialisation": {
+   "upholds": [
+    "reform"
+   ],
+   "condemns": [
+    "tyranny"
+   ],
+   "advocates": "Rapid economic growth can become the justification a leader uses to seize near-total, undemocratic power."
+  },
+  "in-peasant-revolt-1381": {
+   "upholds": [
+    "justice-cry"
+   ],
+   "condemns": [
+    "oppression"
+   ],
+   "advocates": "Even crushed, peasant revolts stopped lords from fully reimposing the old feudal burdens ordinary people had thrown off."
   },
   "in-permanent-settlement": {
    "upholds": [
@@ -350,15 +945,80 @@
    ],
    "advocates": "People were not only subject to the law — acting on their own sense of justice, they bent it."
   },
+  "in-perry-expedition-1853": {
+   "upholds": [],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "Watching Britain defeat China, and fearing the same fate, forced Japan open at gunpoint."
+  },
+  "in-peterloo-massacre": {
+   "upholds": [
+    "justice-cry"
+   ],
+   "condemns": [
+    "tyranny"
+   ],
+   "advocates": "Peaceful protesters demanding the vote were met with a massacre — proof of how far a government will go to deny the people's voice."
+  },
+  "in-pizarro-inca": {
+   "upholds": [
+    "builders"
+   ],
+   "condemns": [
+    "foreign-domination",
+    "betrayal"
+   ],
+   "advocates": "Pizarro's broken promise of ransom for Atahualpa's life exposed the naked greed behind the conquest of a magnificent civilisation."
+  },
+  "in-pontiac-rebellion": {
+   "upholds": [],
+   "condemns": []
+  },
+  "in-postwar-economic-miracle-and-environmental-movement": {
+   "upholds": [
+    "one-earth",
+    "justice-cry"
+   ],
+   "condemns": [],
+   "advocates": "A nation's recovery can be rooted in its own long tradition of popular struggle, not simply gifted by an occupying power — even when that same recovery poisons its own land."
+  },
+  "in-principate-augustus": {
+   "upholds": [],
+   "condemns": [
+    "tyranny"
+   ],
+   "advocates": "Augustus's Principate was a clever political fiction — one-man rule dressed in the language of republican tradition — that became the template for the early Roman Empire."
+  },
   "in-prinsep-deciphers-brahmi": {
    "upholds": [
     "knowledge-quest"
    ],
    "condemns": []
   },
+  "in-printing-revolution-gutenberg": {
+   "upholds": [
+    "knowledge-quest"
+   ],
+   "condemns": []
+  },
+  "in-protestant-reformation": {
+   "upholds": [
+    "reform",
+    "knowledge-quest"
+   ],
+   "condemns": [],
+   "advocates": "Ordinary believers can reach God and judge Church practice through faith and scripture alone, without needing priests as intermediaries."
+  },
   "in-quit-india": {
    "upholds": [
     "liberation"
+   ],
+   "condemns": []
+  },
+  "in-railway-mania": {
+   "upholds": [
+    "builders"
    ],
    "condemns": []
   },
@@ -376,6 +1036,64 @@
    ],
    "condemns": [],
    "advocates": "Read official archives with care — they were written for the state's own purposes."
+  },
+  "in-renaissance": {
+   "upholds": [
+    "knowledge-quest",
+    "openness"
+   ],
+   "condemns": [],
+   "advocates": "Curiosity about life and the world, fed by ideas flowing in from the Islamic and Byzantine worlds, displaced medieval preoccupation with the afterlife and unlocked an explosion of creativity."
+  },
+  "in-roman-law-checks-emperors": {
+   "upholds": [
+    "just-rule"
+   ],
+   "condemns": [
+    "tyranny"
+   ],
+   "advocates": "Even Rome's most powerful emperors were genuinely bound by law — bishops could confront rulers over their treatment of civilians, and criticism of power was itself a celebrated feature of classical political life."
+  },
+  "in-roman-olive-oil-trade": {
+   "upholds": [
+    "knowledge-quest"
+   ],
+   "condemns": []
+  },
+  "in-roman-professional-army": {
+   "upholds": [],
+   "condemns": []
+  },
+  "in-roman-slavery-labour": {
+   "upholds": [
+    "mercy"
+   ],
+   "condemns": [
+    "oppression",
+    "atrocity"
+   ],
+   "advocates": "Roman slavery was harsh and deeply entrenched — even a law requiring the execution of an entire household's slaves for one man's crime — but ordinary Romans could still be moved to protest against its cruelty."
+  },
+  "in-roman-urbanization-elites": {
+   "upholds": [],
+   "condemns": []
+  },
+  "in-roman-women-family": {
+   "upholds": [],
+   "condemns": [
+    "oppression"
+   ],
+   "advocates": "Roman women had real legal independence in property and marriage, but for many the everyday reality was one of domination and violence within the household."
+  },
+  "in-salah-al-din-crusades": {
+   "upholds": [
+    "mercy",
+    "tolerance"
+   ],
+   "condemns": [
+    "atrocity"
+   ],
+   "advocates": "Salah al-Din's clemency toward Jerusalem's Christians, and a Muslim memoirist's own account of being saved by a Frankish friend, complicate any simple story of religious warfare with everyday coexistence and mercy toward the defeated."
   },
   "in-salt-march": {
    "upholds": [
@@ -420,6 +1138,10 @@
    ],
    "advocates": "The settlers invited to clear the forest rose when tax, debt and law took what they had built."
   },
+  "in-seljuk-sultan-title-1055": {
+   "upholds": [],
+   "condemns": []
+  },
   "in-separate-electorates-rejected": {
    "upholds": [
     "national-unity"
@@ -428,21 +1150,121 @@
     "disunity"
    ]
   },
+  "in-shahnama-firdausi": {
+   "upholds": [],
+   "condemns": []
+  },
+  "in-sharia-formation": {
+   "upholds": [],
+   "condemns": []
+  },
+  "in-shift-to-farming": {
+   "upholds": [],
+   "condemns": []
+  },
   "in-strong-centre-debate": {
    "upholds": [],
    "condemns": [],
    "advocates": "Centralisation was chosen under the pressure of chaos — and the book names it a bias, not wisdom."
+  },
+  "in-sufi-mysticism": {
+   "upholds": [],
+   "condemns": []
+  },
+  "in-sun-yat-sen-republic-1911": {
+   "upholds": [
+    "liberation"
+   ],
+   "condemns": [],
+   "advocates": "A revolution can seize power and still fail the poor it promised to serve — Sun's pledge to equalize land was never carried out.",
+   "values_proposed": [
+    "unfulfilled-promise"
+   ]
+  },
+  "in-taiwan-story": {
+   "upholds": [
+    "reform",
+    "popular-sovereignty"
+   ],
+   "condemns": [
+    "tyranny"
+   ]
   },
   "in-talikota-sack": {
    "upholds": [],
    "condemns": [],
    "advocates": "Not a holy war but a diplomatic failure — Sultans and rayas had propped each other up for decades."
   },
+  "in-tanaka-shozo-pollution-protest": {
+   "upholds": [
+    "justice-cry"
+   ],
+   "condemns": []
+  },
+  "in-third-century-crisis": {
+   "upholds": [],
+   "condemns": []
+  },
+  "in-third-order-peasants-serfs": {
+   "upholds": [],
+   "condemns": [
+    "oppression"
+   ],
+   "advocates": "Medieval peasants were not a single undifferentiated mass: free tenants owed limited, defined dues, while serfs faced a far more total unfreedom, bound to the land and dependent on the lord's monopolies for the basics of life."
+  },
+  "in-three-orders-ideology": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "Medieval society justified its rigid hierarchy of clergy, nobility, and peasantry as divine will, necessary — as Hildegard argued — to prevent chaos, even though all were said to be equally loved by God."
+  },
+  "in-tiananmen-1989": {
+   "upholds": [
+    "popular-sovereignty"
+   ],
+   "condemns": [
+    "tyranny"
+   ],
+   "advocates": "Suppressing a peaceful call for democracy draws the world's condemnation."
+  },
+  "in-timeline-atomic-bombings-1945": {
+   "upholds": [],
+   "condemns": []
+  },
+  "in-timeline-opium-trade-china": {
+   "upholds": [],
+   "condemns": []
+  },
+  "in-timeline-tiananmen-1989": {
+   "upholds": [],
+   "condemns": []
+  },
+  "in-tokugawa-political-economy": {
+   "upholds": [
+    "builders"
+   ],
+   "condemns": [],
+   "advocates": "Japan's rapid modernisation after 1868 built on, rather than broke from, the stability and commercial sophistication the Tokugawa order had already achieved."
+  },
   "in-towns-trade-roman-coins": {
    "upholds": [
     "openness"
    ],
    "condemns": []
+  },
+  "in-trail-of-tears": {
+   "upholds": [],
+   "condemns": [
+    "betrayal",
+    "foreign-domination"
+   ],
+   "advocates": "Even a Supreme Court ruling in their favour could not protect the Cherokee from a president determined to expel them — proof that American democracy's promises did not extend to native peoples."
+  },
+  "in-translation-movement": {
+   "upholds": [
+    "knowledge-quest"
+   ],
+   "condemns": [],
+   "advocates": "The Islamic world's translation movement preserved and transmitted Greek and Indian learning, later rekindling Europe's own interest in philosophy and science."
   },
   "in-travellers-on-women": {
    "upholds": [],
@@ -457,6 +1279,18 @@
    ],
    "condemns": [],
    "advocates": "India's philosophy was born in a worldwide moment of questioning — and debate itself was the hero."
+  },
+  "in-ur-life-in-an-early-city": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "Even a famous Mesopotamian city like Ur lacked the advanced town planning and drainage of contemporary Mohenjo-daro."
+  },
+  "in-urban-rural-divide": {
+   "upholds": [],
+   "condemns": [
+    "oppression"
+   ],
+   "advocates": "Roman cities were privileged at the direct expense of the countryside, leaving peasants without enough to eat while the wealthy stored a full year's grain."
   },
   "in-varna-order-contested": {
    "upholds": [
@@ -496,6 +1330,36 @@
    ],
    "advocates": "The poor expected justice as a right sanctioned by custom — and acted on it."
   },
+  "in-voyages-of-discovery": {
+   "upholds": [],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "Europe's voyages of discovery mixed genuine curiosity with a drive to dominate and monopolize trade."
+  },
+  "in-waitangi-maori-wars": {
+   "upholds": [],
+   "condemns": []
+  },
+  "in-watt-steam-engine": {
+   "upholds": [
+    "knowledge-quest",
+    "builders"
+   ],
+   "condemns": []
+  },
+  "in-why-britain-agricultural-revolution": {
+   "upholds": [],
+   "condemns": []
+  },
+  "in-winds-of-change": {
+   "upholds": [
+    "justice-cry"
+   ],
+   "condemns": [
+    "oppression"
+   ]
+  },
   "in-women-agrarian-society": {
    "upholds": [
     "women-rising"
@@ -503,6 +1367,17 @@
    "condemns": [
     "oppression"
    ]
+  },
+  "in-women-aspirations-renaissance": {
+   "upholds": [
+    "women-rising"
+   ],
+   "condemns": [],
+   "advocates": "Women deserve full access to learning and public life on the same terms as men."
+  },
+  "in-yasa-legal-code": {
+   "upholds": [],
+   "condemns": []
   },
   "in-zamindars-rural-apex": {
    "upholds": [],

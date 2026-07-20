@@ -1,4 +1,4 @@
-# Shared Values — controlled stance vocabulary (v1, 2026-07-13)
+# Shared Values — controlled stance vocabulary (v2, 2026-07-19)
 
 The moral-valence axis of the mining layer (`docs/MINING.md` §2.3): what each telling
 **upholds** (virtues) and **condemns** (vices). Derived bottom-up by a 9-lane discovery
@@ -30,6 +30,10 @@ carries. The shared name is deliberate (lets the viz cross-link them).
 | `openness` | reaching outward — trade, travel, exchange between civilizations — as strength, not contamination | 3: CN IN GR |
 | `builders` | concrete material and technological achievement as a people's pride | 3: CN ET IR |
 | `mercy` | the powerful sparing and caring for the weak; sympathy for the defeated, even the enemy | 3: EG TR GR |
+| `resource-sovereignty` | a people's ownership of its own resources; nationalization as reclaiming what was taken | 4: EG IR MX US *(v2)* |
+| `cultural-pride` | a people's love of its own language, art, and heritage — cultural identity held up as treasure | 4: CN GR IR MX *(v2)* |
+| `critical-eye` | questioning sources, official narratives, and one's own past; history as critical method *(name shared with themes.md by design)* | 4: IN TR JP US *(v2)* |
+| `generosity` | giving wealth away — charity, philanthropy, endowment honored as virtue | 3: IN JP US *(v2)* |
 
 ## Vices (tag in `condemns`)
 
@@ -45,6 +49,7 @@ carries. The shared name is deliberate (lets the viz cross-link them).
 | `stagnation` | rigid dogma, decadence, or moral decay that leaves a people weak before the world | 3: CN TR EG |
 | `corruption` | public office exploited for private gain *(mirror of `integrity`)* | 2: JP TR |
 | `suppression-of-knowledge` | silencing scholars, burning libraries, punishing thought *(mirror of `knowledge-quest`)* | 2: EG IR |
+| `hypocrisy` | professing ideals while practicing their opposite; liberty espoused, liberty denied | 4: MX GR IN US *(v2)* |
 
 ## Usage rules (for taggers)
 
@@ -65,11 +70,15 @@ Static within a tagging run (the validator hard-rejects unknown keys); grows bet
 by evidence. Taggers put unlisted stances in `values_proposed` (free-form); promotion
 requires ≥3 lanes (or ≥2 for a mirror). Never rename or repurpose a key.
 
-**Watchlist from discovery v1** (below threshold, recorded for the next pass):
-critical-eye (IN TR) · steadfastness/endurance (MX EG) · hypocrisy — ideals betrayed by
-practice (MX GR) · non-violence (IN) · misrule/hubris/capitulation — failed leadership
-(TR MX EG) · resource-sovereignty (EG IR) · ethnic-fusion (CN) · state-building (TR) ·
-divine-justice (EG) · friendship (JP) · reconciliation (MX) · cultural-pride (MX).
+**Watchlist** (below threshold; v1 entries promoted 2026-07-19 are gone from this list —
+critical-eye, hypocrisy, resource-sovereignty, cultural-pride, generosity):
+steadfastness/endurance (MX EG + GR 2026-07-19) · non-violence (IN) ·
+misrule/hubris/capitulation — failed leadership (TR MX EG) · ethnic-fusion (CN) ·
+state-building (TR, +IR 2026-07-19) · divine-justice (EG ×2) · friendship (JP ×2) ·
+reconciliation (MX) · sacred-land (IN ×2, name shared with themes) ·
+national-continuity/national-rejuvenation/shared-humanity (CN) · financial-hubris (FR) ·
+unfulfilled-promise (IN) · capital-punishment-rejected (FR) · anti-gay-stigma (FR) ·
+national-sovereignty (FR) · cultural-resilience (GR).
 
 ## Merge map (provenance, discovery → v1 keys)
 

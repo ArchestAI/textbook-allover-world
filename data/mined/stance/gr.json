@@ -1,9 +1,10 @@
 {
  "meta": {
-  "generated": "2026-07-13",
+  "generated": "2026-07-19",
   "model": "sonnet fleet + gate",
-  "vocab_version": 1,
-  "status": "tagged"
+  "vocab_version": 2,
+  "status": "audited",
+  "audited": "2026-07-19 spot audit, 1 agent/lane, 10 events + 10 resolutions each; findings applied (see FIELD-NOTES 2026-07-19)"
  },
  "events": {
   "gr-19th-century-science-optimism": {
@@ -650,12 +651,11 @@
    "condemns": []
   },
   "gr-greek-art-national-identity": {
-   "upholds": [],
-   "condemns": [],
-   "advocates": "Modern Greek culture stands as an equal partner within the European tradition while drawing pride from its classical, Byzantine, and folk roots.",
-   "values_proposed": [
+   "upholds": [
     "cultural-pride"
-   ]
+   ],
+   "condemns": [],
+   "advocates": "Modern Greek culture stands as an equal partner within the European tradition while drawing pride from its classical, Byzantine, and folk roots."
   },
   "gr-greek-christian-oikoumene": {
    "upholds": [

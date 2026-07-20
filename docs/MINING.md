@@ -163,21 +163,33 @@ scripts/
   verify_wikidata.py  batch-verifies proposed Q-ids / coordinates via wbgetentities
 ```
 
-## 4½. Status (v1, 2026-07-13) & pending
+## 4½. Status (v2, 2026-07-19) — 11 lanes, parity green, audited
 
-v1 landed 2026-07-13 covering the nine lanes as of that morning (1,432 events):
-`figures.json` (3,466 canonical figures, 324 cross-lane; Q-ids verified via Wikidata,
-1,240 unverifiable haiku proposals dropped), `places.json` (1,151 places, 650 geocoded,
-138 coords replaced from Wikidata P625), `stance/*.json` (all 1,432 events tagged against
-vocabulary v1 — 863 uphold, 501 condemn, 906 advocate; every batch passed the mechanical
-gate). Viz: `viz/values.html`, `viz/figures.html`, `viz/atlas.html`, linked from the
-timeline header; `build_viz_data.py` packs the layer into `data.js`.
+The 2026-07-19 backfill closed the whole debt (US 996 + FR 210 + IN-whp 134 = 1,340
+events; the pend class itself is now impossible — PLAYBOOK §3 step 4 + §4 parity gate).
+Current state, all 11 lanes:
+- `figures.json` — 6,085 canonical figures, 785 cross-lane (Columbus reaches 10 of 11
+  lanes); `places.json` — 1,791 places, 405 cross-lane, ~960 geocoded, coords/Q-ids
+  re-verified via Wikidata **with the P17 homonym guard** (Athens-Georgia class;
+  `verify_wikidata.py --recheck` sweeps the standing registry).
+- `stance/*.json` — 2,772/2,772 events tagged (1,544 uphold · 1,048 condemn · 1,668
+  advocate) against **vocabulary v2** (20 virtues / 11 vices; five keys promoted
+  2026-07-19 by cross-cohort evidence, 25 tags backfilled from `values_proposed`).
+- **status: audited** — the first full spot audit ran 2026-07-19 (1 agent/lane ×
+  10 events + 10 resolutions; SPEC-audit.md is now a permanent work-dir spec).
+  Verdict: stance trustworthy in every lane (106/110, zero valence swaps, zero
+  projection; the one repeating miss class — vice-mirror under-tagging — is now
+  SPEC-tagging rule 7). All identity-layer findings fixed at the row level and
+  rebuilt: accent-insensitive grouping (`group_key`), JP v1 places repair (95 rows),
+  Tenochtitlan/Lugou-Bridge/Jardin-du-Roi merges, kind corrections. FIELD-NOTES
+  2026-07-19 has the full ledger.
 
-**Pending:** the US lane (359 events, landed mid-pass by a concurrent session) needs the
-full mining backfill — actor/location normalization batches plus stance tagging against
-vocabulary v1 (`mine_dump.py` regenerates work files; the gate scripts are lane-agnostic).
-A spot-audit pass over the inline-tagged batches (see FIELD-NOTES 2026-07-13) is also
-worth scheduling before `status: audited`.
+**Known design debt (v3 candidates):** compound-place surfaces keep only their first
+polity ("Merta and Mewar" → Merta; the second loses its event links) — rows want an
+`also:` list the consolidator can join through. The figures `people`-vs-`other` line is
+soft for class/occupational collectives (cosmetic; the viz filters on `person`).
+**Enrichment backlog:** ~230 uncurated HistorySG articles (SG lane), the JP re-kind
+sweep pattern applied to other v1 lanes' long tails.
 
 ## 5. What the viz gets
 
