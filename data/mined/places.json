@@ -1,6 +1,282 @@
 {
  "places": [
   {
+   "id": "china",
+   "canonical_en": "China",
+   "kind": "country",
+   "modern_country": "CN",
+   "ancient_names": [],
+   "lat": 35.86,
+   "lon": 104.2,
+   "surface_forms": {
+    "CN": [
+     "China",
+     "China (Cao Wei dynasty)",
+     "China (Central Plain, Jiangnan)",
+     "China (Chang'an, Hexi Corridor)",
+     "China (Dujiangyan, Sichuan; Longshou Canal, Shaanxi)",
+     "China (Han dynasty)",
+     "China (Hui County, Henan, and beyond)",
+     "China (Manchuria)",
+     "China (Ming and Qing empires)",
+     "China (Ming)",
+     "China (Nanjing)",
+     "China (Qing dynasty)",
+     "China (Sui and Tang dynasties)",
+     "China (Warring States)",
+     "China (mainland)",
+     "China (national research)",
+     "China (nationwide)",
+     "China; Geneva (WTO headquarters)",
+     "Empire-wide",
+     "Ming China (Nanjing)",
+     "across China",
+     "nationwide",
+     "nationwide, especially Shanghai and coastal cities",
+     "various provinces"
+    ],
+    "EG": [
+     "الصين"
+    ],
+    "ET": [
+     "China",
+     "China (mainland)"
+    ],
+    "FR": [
+     "China"
+    ],
+    "GR": [
+     "China"
+    ],
+    "IN": [
+     "China",
+     "China, mainly Canton",
+     "From Jiangxi to Yanan (Shaanxi), about 6,000 miles across China"
+    ],
+    "IR": [
+     "China",
+     "چین (China)"
+    ],
+    "JP": [
+     "China",
+     "中国 (China)",
+     "中国 (南京・北京)"
+    ],
+    "MX": [
+     "China"
+    ],
+    "SG": [
+     "China"
+    ],
+    "US": [
+     "China",
+     "China; Beijing; Guangzhou; Taiwan; Tibet; Xinjiang",
+     "China; Beijing; Manchu homeland; Liaodong Peninsula",
+     "Chinese coast"
+    ]
+   },
+   "events": {
+    "CN": [
+     "cn-abolition-keju",
+     "cn-ancient-agriculture-system",
+     "cn-artemisinin-tu-youyou",
+     "cn-buddhism-sinicization",
+     "cn-ccp-cadre-system-1949",
+     "cn-china-currency-evolution",
+     "cn-china-high-speed-rail",
+     "cn-china-joins-world-heritage-convention",
+     "cn-china-joins-wto",
+     "cn-consolidating-new-regime",
+     "cn-core-values-spiritual-civilization",
+     "cn-cultural-revolution",
+     "cn-early-republic-economy",
+     "cn-eastern-main-battlefield",
+     "cn-eurasian-nomadic-migrations",
+     "cn-four-inventions",
+     "cn-gaokao-restoration-post-crc",
+     "cn-great-leap-adjustment",
+     "cn-household-registration-mutual-surveillance",
+     "cn-hua-tuo-anesthesia",
+     "cn-hundred-schools-han-orthodoxy",
+     "cn-industrial-achievements-and-return-to-world",
+     "cn-iron-plow-spread",
+     "cn-keju-creation",
+     "cn-kmt-tutelage-1928-1948",
+     "cn-labor-organization-forms",
+     "cn-may-fourth-movement",
+     "cn-ming-abolish-chancellorship-institution",
+     "cn-ming-qing-tax-reform",
+     "cn-modern-agricultural-mechanization",
+     "cn-modern-transformation",
+     "cn-mongol-west",
+     "cn-national-strength",
+     "cn-new-china-clean-house-diplomacy",
+     "cn-new-culture-movement",
+     "cn-new-era",
+     "cn-nine-rank-system",
+     "cn-pomegranate-seeds-ethnic-unity",
+     "cn-prc-civil-service",
+     "cn-printed-book-revolution",
+     "cn-reform-and-opening",
+     "cn-silk-road-cultural-exchange",
+     "cn-social-relief-elder-care",
+     "cn-socialist-system",
+     "cn-tang-code",
+     "cn-tariff-income-tax-sovereignty",
+     "cn-tea-trade-culture",
+     "cn-theoretical-system",
+     "cn-variolation-smallpox",
+     "cn-wang-anshi-reform",
+     "cn-warlord-era",
+     "cn-waterwheel-irrigation",
+     "cn-welfare-state-west-soviet-china",
+     "cn-womens-rights-dawn-1910s",
+     "cn-wto-entry-2001",
+     "cn-wwi-awakening",
+     "cn-wwii-outbreak-course",
+     "cn-xiangyue-village-covenants",
+     "cn-xiaolian-system",
+     "cn-xinhai-revolution",
+     "cn-xinhai-revolution-1911",
+     "cn-yuan-longping-hybrid-rice",
+     "cn-yuan-shikai-monarchy",
+     "cn-zheng-he-maritime-peak",
+     "cn-zhou-city-planning",
+     "cn-zi-chan-casting-law"
+    ],
+    "EG": [
+     "eg-trade-spread-islam"
+    ],
+    "ET": [
+     "et-cultural-revolution",
+     "et-empress-wu-zhao"
+    ],
+    "FR": [
+     "fr-belt-and-road-2013",
+     "fr-china-ambitious-power",
+     "fr-china-wwii-death-toll",
+     "fr-cultural-revolution-1966",
+     "fr-degaulle-china-soviet-outreach",
+     "fr-great-leap-forward-famine",
+     "fr-nuclear-proliferation-1952-1964",
+     "fr-sino-soviet-split-border-war",
+     "fr-trump-xi-tensions"
+    ],
+    "GR": [
+     "gr-japanese-expansion",
+     "gr-silk-road"
+    ],
+    "IN": [
+     "in-china-cultural-revolution-1965",
+     "in-china-revolution",
+     "in-ibn-battuta-rihla",
+     "in-long-march",
+     "in-nationalism-debate",
+     "in-opium-war",
+     "in-sun-yat-sen-republic-1911",
+     "in-timeline-opium-trade-china"
+    ],
+    "IR": [
+     "ir-critical-method-masudi",
+     "ir-qin-shi-huangdi-unification",
+     "ir-silk-road-parthian"
+    ],
+    "JP": [
+     "jp-18th-century-asian-trade",
+     "jp-chinese-civil-war-and-founding-of-prc",
+     "jp-cold-war-korean-war",
+     "jp-great-depression-fascism",
+     "jp-guan-bao-friendship",
+     "jp-industrial-revolution-and-opening",
+     "jp-ming-qing-kaikin",
+     "jp-mongol-empire-network",
+     "jp-nisshin-nichiro-senso",
+     "jp-old-man-frontier",
+     "jp-qin-han-tang-east-asia",
+     "jp-spear-shield-contradiction",
+     "jp-wwii-outbreak",
+     "jp-yanzi-charioteer"
+    ],
+    "MX": [
+     "mx-china-economic-reforms",
+     "mx-guerras-del-opio"
+    ],
+    "SG": [
+     "sg-china-economic-reforms",
+     "sg-china-soviet-relations-8838",
+     "sg-china-us-relations-8838",
+     "sg-communist-china-emergence-cold-war",
+     "sg-communist-china-sino-soviet-alliance",
+     "sg-early-trading-networks-china-connections",
+     "sg-japan-aggression-china-1937",
+     "sg-japan-china-aggression-1937",
+     "sg-korean-war-china-role",
+     "sg-korean-war-communist-china",
+     "sg-vietnam-war",
+     "sg-vietnam-war-china-context",
+     "sg-vietnam-war-communist-china"
+    ],
+    "US": [
+     "us-attributes-of-early-civilizations",
+     "us-black-death-asia",
+     "us-boxer-rebellion",
+     "us-china-civil-war-long-march-1920s-1930s",
+     "us-china-opium-wars-century-humiliation",
+     "us-confucianism",
+     "us-dollar-diplomacy",
+     "us-dueling-voices-women-china-japan",
+     "us-fathers-of-history",
+     "us-first-opium-war",
+     "us-forbidden-city-beijing-ming",
+     "us-great-depression-global-response-1930s",
+     "us-gunpowder-transformation-warfare",
+     "us-han-xiongnu-tribute",
+     "us-hongwu-ming-founding-1368",
+     "us-islamic-cartography-piri-reis-ibn-battuta",
+     "us-kanishka-kushan-empire",
+     "us-mass-culture-new-woman-1920s",
+     "us-ming-collapse-manchu-conquest",
+     "us-neolithic-revolution",
+     "us-open-door-notes",
+     "us-pacific-china-india-theaters-1941-1945",
+     "us-qin-unification",
+     "us-qing-consolidation-kangxi-macartney",
+     "us-qing-prosperity-canton-system",
+     "us-rape-of-nanjing-1937",
+     "us-second-opium-war",
+     "us-shang-oracle-bones",
+     "us-sui-grand-canal",
+     "us-tang-buddhist-persecution-wuzong",
+     "us-tang-cosmopolitan-empire",
+     "us-tumu-crisis-1449",
+     "us-wh-china-economic-opening",
+     "us-wh-chinese-communist-victory-prc",
+     "us-wh-cultural-revolution-red-guards",
+     "us-wh-deng-xiaoping-china-reforms-opening",
+     "us-wh-great-leap-forward-famine",
+     "us-wh-human-toll-of-world-war-ii",
+     "us-wh-india-kashmir-sino-indian-war",
+     "us-wh-kublai-conquest-song-china-1279",
+     "us-wh-mongke-death-succession-khanates-split",
+     "us-wh-mongol-empire-fragmentation",
+     "us-wh-rohingya-uyghur-state-persecution",
+     "us-wh-seato-taiwan-strait-crises",
+     "us-wh-silk-roads-trade",
+     "us-wh2-asian-diaspora-indians-in-fiji",
+     "us-women-mobilized-comfort-women-1939-1945",
+     "us-womens-suffrage-worldwide-1918-1930s",
+     "us-wu-zetian-empress",
+     "us-xianbei-northern-wei",
+     "us-yuan-dynasty-fall-1368",
+     "us-zheng-he-voyages",
+     "us-zhou-mandate-heaven"
+    ]
+   },
+   "lanes": 11,
+   "wikidata_searched": true,
+   "coord_source": "model"
+  },
+  {
    "id": "egypt",
    "canonical_en": "Egypt",
    "kind": "country",
@@ -207,6 +483,228 @@
    "wikidata": "Q79",
    "wikidata_verified": true,
    "coord_source": "wikidata"
+  },
+  {
+   "id": "europe-region",
+   "canonical_en": "Europe",
+   "kind": "region",
+   "modern_country": null,
+   "ancient_names": [],
+   "lat": null,
+   "lon": null,
+   "surface_forms": {
+    "CN": [
+     "Europe"
+    ],
+    "ET": [
+     "Europe"
+    ],
+    "FR": [
+     "Europe",
+     "Europe (Austria, Prussia, Italy, Czech lands, Hungary, Poland, Romania)",
+     "Europe (Belgium, France, Germany, Austria-Hungary, Russia)",
+     "Europe (Crimea, Italy, Romania, etc.)",
+     "Europe (particularly Central, Eastern, and Southern Europe)",
+     "Europe, especially France, Germany, Russia",
+     "European cities of the scientific press (London, Amsterdam, Leipzig, Rotterdam, Venice)",
+     "European correspondence networks",
+     "continental Europe"
+    ],
+    "GR": [
+     "Europe",
+     "Europe (France, Italy, Egypt, Russia, Waterloo, Vienna)",
+     "Europe (Germany, France, Britain)",
+     "Europe-wide: France, Spain, Netherlands, Denmark, Sweden, Italian and Swiss states",
+     "Italy, France, Spain, Portugal, England, Netherlands, Germany"
+    ],
+    "IN": [
+     "Europe",
+     "Poland, Germany, Italy"
+    ],
+    "IR": [
+     "Europe",
+     "Europe (France, England, Germany, etc.)",
+     "other European countries"
+    ],
+    "JP": [
+     "Europe"
+    ],
+    "MX": [
+     "Europa",
+     "Europa (Inglaterra, Francia)",
+     "Europe"
+    ],
+    "SG": [
+     "Europe",
+     "Europe, especially Germany and Eastern Europe"
+    ],
+    "TR": [
+     "Avrupa",
+     "Europe"
+    ],
+    "US": [
+     "Europe",
+     "Europe (France, England, Netherlands)",
+     "Medieval Christian Europe",
+     "mainland Europe"
+    ]
+   },
+   "events": {
+    "CN": [
+     "cn-enlightenment",
+     "cn-four-inventions",
+     "cn-industrial-revolution-social-impact",
+     "cn-reformation-luther-95-theses",
+     "cn-refugees-modern-world",
+     "cn-renaissance",
+     "cn-variolation-smallpox",
+     "cn-versailles-system",
+     "cn-wwi-awakening",
+     "cn-wwi-outbreak",
+     "cn-wwii-colonial-collapse"
+    ],
+    "ET": [
+     "et-cold-war-begins",
+     "et-industrial-revolution",
+     "et-iron-curtain",
+     "et-napoleon-era",
+     "et-scientific-revolution-enlightenment",
+     "et-world-war-i",
+     "et-world-war-ii-atomic-bombs",
+     "et-wwii-outbreak-1939"
+    ],
+    "FR": [
+     "fr-belt-and-road-2013",
+     "fr-bilan-guerre",
+     "fr-bilan-humain",
+     "fr-code-civil-empire",
+     "fr-congres-vienne",
+     "fr-decouverte-amerique",
+     "fr-emilie-du-chatelet",
+     "fr-encyclopedie-1751",
+     "fr-first-oil-shock",
+     "fr-great-depression-unemployment",
+     "fr-limits-unification",
+     "fr-molotov-ribbentrop-pact",
+     "fr-napoleon-iii-nationalities",
+     "fr-printemps-peuples",
+     "fr-sarajevo-outbreak",
+     "fr-silver-circulation-16c"
+    ],
+    "GR": [
+     "gr-19th-century-science-optimism",
+     "gr-birth-of-cinema",
+     "gr-congress-vienna",
+     "gr-great-depression",
+     "gr-league-of-nations",
+     "gr-napoleonic-wars-congress-vienna",
+     "gr-philosophical-ideologies-19th",
+     "gr-postwar-avant-garde-kounellis",
+     "gr-renaissance-culture",
+     "gr-thirty-years-war-1648",
+     "gr-venizelos-return",
+     "gr-wwi-end-consequences",
+     "gr-wwi-outbreak-enthusiasm"
+    ],
+    "IN": [
+     "in-copernican-revolution",
+     "in-modern-human-origins-debate",
+     "in-nationalism-debate"
+    ],
+    "IR": [
+     "ir-naseruddin-shah-travels",
+     "ir-renaissance-humanism",
+     "ir-ww1-outbreak"
+    ],
+    "JP": [
+     "jp-atlantic-slave-trade",
+     "jp-cold-war-peace-seeking",
+     "jp-global-migration-19c",
+     "jp-industrial-revolution-and-opening",
+     "jp-luther-reformation",
+     "jp-mass-society-wwi",
+     "jp-nationalism-unification",
+     "jp-peace-of-westphalia",
+     "jp-taisho-democracy-mass-society",
+     "jp-world-war-i-total-war",
+     "jp-world-war-two-atomic-bomb",
+     "jp-wwi-end-of-empires",
+     "jp-wwi-outbreak",
+     "jp-wwii-nuclear-devastation",
+     "jp-wwii-outbreak"
+    ],
+    "MX": [
+     "mx-cuento-siglos-xv-xvii",
+     "mx-european-union-formation",
+     "mx-imperialismo-colonialismo",
+     "mx-literatura-edad-media",
+     "mx-wwi-catastrophe",
+     "mx-wwii-1939-1945"
+    ],
+    "SG": [
+     "sg-cold-war-emergence",
+     "sg-cold-war-emergence-8838",
+     "sg-h1-cold-war-emergence",
+     "sg-nazi-germany-rise",
+     "sg-paris-peace-conference",
+     "sg-usec-wwii-outbreak"
+    ],
+    "TR": [
+     "tr-fransiz-silahli-millet",
+     "tr-price-revolution",
+     "tr-sanayi-inkilabi",
+     "tr-turk-obsession-europe",
+     "tr-ww2-causes"
+    ],
+    "US": [
+     "us-adam-smith-wealth-of-nations-capitalism-1776",
+     "us-black-death-europe",
+     "us-black-death-pandemic",
+     "us-calvin-predestination-calvinism",
+     "us-cannon-fortifications-siege-warfare",
+     "us-catholic-reformation-council-trent-jesuits",
+     "us-cavalry-decline-firearms-infantry",
+     "us-columbian-exchange",
+     "us-columbian-exchange-disease-plants-animals",
+     "us-comanche-horse-empire-indigenous-diplomacy",
+     "us-european-wars-of-religion-1570s-1640s",
+     "us-feudalism-decline-peasant-rebellion",
+     "us-great-depression-global-response-1930s",
+     "us-gunpowder-transformation-warfare",
+     "us-imperialism-motives-raw-materials-markets",
+     "us-industrial-revolution-steam-engine-factories",
+     "us-karl-marx-communist-manifesto-1848",
+     "us-martin-luther-ninety-five-theses-1517",
+     "us-marx-das-kapital-1867-exploitation",
+     "us-mercantilism-critics-hume-smith",
+     "us-mercantilism-theory",
+     "us-neanderthal-disappearance-debate",
+     "us-ottoman-coffeehouse-politics-bans",
+     "us-out-of-africa-migration",
+     "us-puritans-separatists-depart-england",
+     "us-seven-years-war-eic-india-conquest",
+     "us-stone-tool-technology",
+     "us-sugar-economics-slavery",
+     "us-total-war-home-fronts-1939-1945",
+     "us-treaty-of-versailles-1919",
+     "us-triangular-trade-middle-passage",
+     "us-underlying-causes",
+     "us-wh-enlightenment-exclusions",
+     "us-wh-enlightenment-scientific-revolution-foundations",
+     "us-wh-iron-curtain-soviet-sphere",
+     "us-wh-marshall-plan-european-recovery",
+     "us-wh-monroe-doctrine-holy-alliance-1815-1824",
+     "us-wh-napoleon-rise-empire-fall-1799-1815",
+     "us-wh-nationalism-defined-and-zionism",
+     "us-wh-nato-formation-western-bloc",
+     "us-wh-republic-of-letters-and-academies",
+     "us-wh2-japan-qingdao-chinese-laborers-1914",
+     "us-working-day-long-hours",
+     "us-wwi-aftermath-red-scare-1918-1920"
+    ]
+   },
+   "lanes": 11,
+   "wikidata_searched": true
   },
   {
    "id": "france",
@@ -441,472 +939,6 @@
    "wikidata": "Q142",
    "wikidata_verified": true,
    "coord_source": "wikidata"
-  },
-  {
-   "id": "china",
-   "canonical_en": "China",
-   "kind": "country",
-   "modern_country": "CN",
-   "ancient_names": [],
-   "lat": 35.86,
-   "lon": 104.2,
-   "surface_forms": {
-    "CN": [
-     "China",
-     "China (Cao Wei dynasty)",
-     "China (Central Plain, Jiangnan)",
-     "China (Chang'an, Hexi Corridor)",
-     "China (Dujiangyan, Sichuan; Longshou Canal, Shaanxi)",
-     "China (Han dynasty)",
-     "China (Hui County, Henan, and beyond)",
-     "China (Manchuria)",
-     "China (Ming and Qing empires)",
-     "China (Ming)",
-     "China (Nanjing)",
-     "China (Qing dynasty)",
-     "China (Sui and Tang dynasties)",
-     "China (Warring States)",
-     "China (mainland)",
-     "China (national research)",
-     "China (nationwide)",
-     "China; Geneva (WTO headquarters)",
-     "Empire-wide",
-     "Ming China (Nanjing)",
-     "across China",
-     "nationwide",
-     "nationwide, especially Shanghai and coastal cities",
-     "various provinces"
-    ],
-    "EG": [
-     "الصين"
-    ],
-    "ET": [
-     "China",
-     "China (mainland)"
-    ],
-    "FR": [
-     "China"
-    ],
-    "GR": [
-     "China"
-    ],
-    "IN": [
-     "China",
-     "China, mainly Canton",
-     "From Jiangxi to Yanan (Shaanxi), about 6,000 miles across China"
-    ],
-    "IR": [
-     "China",
-     "چین (China)"
-    ],
-    "JP": [
-     "China",
-     "中国 (China)",
-     "中国 (南京・北京)"
-    ],
-    "MX": [
-     "China"
-    ],
-    "US": [
-     "China",
-     "China; Beijing; Guangzhou; Taiwan; Tibet; Xinjiang",
-     "China; Beijing; Manchu homeland; Liaodong Peninsula",
-     "Chinese coast"
-    ]
-   },
-   "events": {
-    "CN": [
-     "cn-abolition-keju",
-     "cn-ancient-agriculture-system",
-     "cn-artemisinin-tu-youyou",
-     "cn-buddhism-sinicization",
-     "cn-ccp-cadre-system-1949",
-     "cn-china-currency-evolution",
-     "cn-china-high-speed-rail",
-     "cn-china-joins-world-heritage-convention",
-     "cn-china-joins-wto",
-     "cn-consolidating-new-regime",
-     "cn-core-values-spiritual-civilization",
-     "cn-cultural-revolution",
-     "cn-early-republic-economy",
-     "cn-eastern-main-battlefield",
-     "cn-eurasian-nomadic-migrations",
-     "cn-four-inventions",
-     "cn-gaokao-restoration-post-crc",
-     "cn-great-leap-adjustment",
-     "cn-household-registration-mutual-surveillance",
-     "cn-hua-tuo-anesthesia",
-     "cn-hundred-schools-han-orthodoxy",
-     "cn-industrial-achievements-and-return-to-world",
-     "cn-iron-plow-spread",
-     "cn-keju-creation",
-     "cn-kmt-tutelage-1928-1948",
-     "cn-labor-organization-forms",
-     "cn-may-fourth-movement",
-     "cn-ming-abolish-chancellorship-institution",
-     "cn-ming-qing-tax-reform",
-     "cn-modern-agricultural-mechanization",
-     "cn-modern-transformation",
-     "cn-mongol-west",
-     "cn-national-strength",
-     "cn-new-china-clean-house-diplomacy",
-     "cn-new-culture-movement",
-     "cn-new-era",
-     "cn-nine-rank-system",
-     "cn-pomegranate-seeds-ethnic-unity",
-     "cn-prc-civil-service",
-     "cn-printed-book-revolution",
-     "cn-reform-and-opening",
-     "cn-silk-road-cultural-exchange",
-     "cn-social-relief-elder-care",
-     "cn-socialist-system",
-     "cn-tang-code",
-     "cn-tariff-income-tax-sovereignty",
-     "cn-tea-trade-culture",
-     "cn-theoretical-system",
-     "cn-variolation-smallpox",
-     "cn-wang-anshi-reform",
-     "cn-warlord-era",
-     "cn-waterwheel-irrigation",
-     "cn-welfare-state-west-soviet-china",
-     "cn-womens-rights-dawn-1910s",
-     "cn-wto-entry-2001",
-     "cn-wwi-awakening",
-     "cn-wwii-outbreak-course",
-     "cn-xiangyue-village-covenants",
-     "cn-xiaolian-system",
-     "cn-xinhai-revolution",
-     "cn-xinhai-revolution-1911",
-     "cn-yuan-longping-hybrid-rice",
-     "cn-yuan-shikai-monarchy",
-     "cn-zheng-he-maritime-peak",
-     "cn-zhou-city-planning",
-     "cn-zi-chan-casting-law"
-    ],
-    "EG": [
-     "eg-trade-spread-islam"
-    ],
-    "ET": [
-     "et-cultural-revolution",
-     "et-empress-wu-zhao"
-    ],
-    "FR": [
-     "fr-belt-and-road-2013",
-     "fr-china-ambitious-power",
-     "fr-china-wwii-death-toll",
-     "fr-cultural-revolution-1966",
-     "fr-degaulle-china-soviet-outreach",
-     "fr-great-leap-forward-famine",
-     "fr-nuclear-proliferation-1952-1964",
-     "fr-sino-soviet-split-border-war",
-     "fr-trump-xi-tensions"
-    ],
-    "GR": [
-     "gr-japanese-expansion",
-     "gr-silk-road"
-    ],
-    "IN": [
-     "in-china-cultural-revolution-1965",
-     "in-china-revolution",
-     "in-ibn-battuta-rihla",
-     "in-long-march",
-     "in-nationalism-debate",
-     "in-opium-war",
-     "in-sun-yat-sen-republic-1911",
-     "in-timeline-opium-trade-china"
-    ],
-    "IR": [
-     "ir-critical-method-masudi",
-     "ir-qin-shi-huangdi-unification",
-     "ir-silk-road-parthian"
-    ],
-    "JP": [
-     "jp-18th-century-asian-trade",
-     "jp-chinese-civil-war-and-founding-of-prc",
-     "jp-cold-war-korean-war",
-     "jp-great-depression-fascism",
-     "jp-guan-bao-friendship",
-     "jp-industrial-revolution-and-opening",
-     "jp-ming-qing-kaikin",
-     "jp-mongol-empire-network",
-     "jp-nisshin-nichiro-senso",
-     "jp-old-man-frontier",
-     "jp-qin-han-tang-east-asia",
-     "jp-spear-shield-contradiction",
-     "jp-wwii-outbreak",
-     "jp-yanzi-charioteer"
-    ],
-    "MX": [
-     "mx-china-economic-reforms",
-     "mx-guerras-del-opio"
-    ],
-    "US": [
-     "us-attributes-of-early-civilizations",
-     "us-black-death-asia",
-     "us-boxer-rebellion",
-     "us-china-civil-war-long-march-1920s-1930s",
-     "us-china-opium-wars-century-humiliation",
-     "us-confucianism",
-     "us-dollar-diplomacy",
-     "us-dueling-voices-women-china-japan",
-     "us-fathers-of-history",
-     "us-first-opium-war",
-     "us-forbidden-city-beijing-ming",
-     "us-great-depression-global-response-1930s",
-     "us-gunpowder-transformation-warfare",
-     "us-han-xiongnu-tribute",
-     "us-hongwu-ming-founding-1368",
-     "us-islamic-cartography-piri-reis-ibn-battuta",
-     "us-kanishka-kushan-empire",
-     "us-mass-culture-new-woman-1920s",
-     "us-ming-collapse-manchu-conquest",
-     "us-neolithic-revolution",
-     "us-open-door-notes",
-     "us-pacific-china-india-theaters-1941-1945",
-     "us-qin-unification",
-     "us-qing-consolidation-kangxi-macartney",
-     "us-qing-prosperity-canton-system",
-     "us-rape-of-nanjing-1937",
-     "us-second-opium-war",
-     "us-shang-oracle-bones",
-     "us-sui-grand-canal",
-     "us-tang-buddhist-persecution-wuzong",
-     "us-tang-cosmopolitan-empire",
-     "us-tumu-crisis-1449",
-     "us-wh-china-economic-opening",
-     "us-wh-chinese-communist-victory-prc",
-     "us-wh-cultural-revolution-red-guards",
-     "us-wh-deng-xiaoping-china-reforms-opening",
-     "us-wh-great-leap-forward-famine",
-     "us-wh-human-toll-of-world-war-ii",
-     "us-wh-india-kashmir-sino-indian-war",
-     "us-wh-kublai-conquest-song-china-1279",
-     "us-wh-mongke-death-succession-khanates-split",
-     "us-wh-mongol-empire-fragmentation",
-     "us-wh-rohingya-uyghur-state-persecution",
-     "us-wh-seato-taiwan-strait-crises",
-     "us-wh-silk-roads-trade",
-     "us-wh2-asian-diaspora-indians-in-fiji",
-     "us-women-mobilized-comfort-women-1939-1945",
-     "us-womens-suffrage-worldwide-1918-1930s",
-     "us-wu-zetian-empress",
-     "us-xianbei-northern-wei",
-     "us-yuan-dynasty-fall-1368",
-     "us-zheng-he-voyages",
-     "us-zhou-mandate-heaven"
-    ]
-   },
-   "lanes": 10,
-   "coord_source": "model"
-  },
-  {
-   "id": "europe-region",
-   "canonical_en": "Europe",
-   "kind": "region",
-   "modern_country": null,
-   "ancient_names": [],
-   "lat": null,
-   "lon": null,
-   "surface_forms": {
-    "CN": [
-     "Europe"
-    ],
-    "ET": [
-     "Europe"
-    ],
-    "FR": [
-     "Europe",
-     "Europe (Austria, Prussia, Italy, Czech lands, Hungary, Poland, Romania)",
-     "Europe (Belgium, France, Germany, Austria-Hungary, Russia)",
-     "Europe (Crimea, Italy, Romania, etc.)",
-     "Europe (particularly Central, Eastern, and Southern Europe)",
-     "Europe, especially France, Germany, Russia",
-     "European cities of the scientific press (London, Amsterdam, Leipzig, Rotterdam, Venice)",
-     "European correspondence networks",
-     "continental Europe"
-    ],
-    "GR": [
-     "Europe",
-     "Europe (France, Italy, Egypt, Russia, Waterloo, Vienna)",
-     "Europe (Germany, France, Britain)",
-     "Europe-wide: France, Spain, Netherlands, Denmark, Sweden, Italian and Swiss states",
-     "Italy, France, Spain, Portugal, England, Netherlands, Germany"
-    ],
-    "IN": [
-     "Europe",
-     "Poland, Germany, Italy"
-    ],
-    "IR": [
-     "Europe",
-     "Europe (France, England, Germany, etc.)",
-     "other European countries"
-    ],
-    "JP": [
-     "Europe"
-    ],
-    "MX": [
-     "Europa",
-     "Europa (Inglaterra, Francia)",
-     "Europe"
-    ],
-    "TR": [
-     "Avrupa",
-     "Europe"
-    ],
-    "US": [
-     "Europe",
-     "Europe (France, England, Netherlands)",
-     "Medieval Christian Europe",
-     "mainland Europe"
-    ]
-   },
-   "events": {
-    "CN": [
-     "cn-enlightenment",
-     "cn-four-inventions",
-     "cn-industrial-revolution-social-impact",
-     "cn-reformation-luther-95-theses",
-     "cn-refugees-modern-world",
-     "cn-renaissance",
-     "cn-variolation-smallpox",
-     "cn-versailles-system",
-     "cn-wwi-awakening",
-     "cn-wwi-outbreak",
-     "cn-wwii-colonial-collapse"
-    ],
-    "ET": [
-     "et-cold-war-begins",
-     "et-industrial-revolution",
-     "et-iron-curtain",
-     "et-napoleon-era",
-     "et-scientific-revolution-enlightenment",
-     "et-world-war-i",
-     "et-world-war-ii-atomic-bombs",
-     "et-wwii-outbreak-1939"
-    ],
-    "FR": [
-     "fr-belt-and-road-2013",
-     "fr-bilan-guerre",
-     "fr-bilan-humain",
-     "fr-code-civil-empire",
-     "fr-congres-vienne",
-     "fr-decouverte-amerique",
-     "fr-emilie-du-chatelet",
-     "fr-encyclopedie-1751",
-     "fr-first-oil-shock",
-     "fr-great-depression-unemployment",
-     "fr-limits-unification",
-     "fr-molotov-ribbentrop-pact",
-     "fr-napoleon-iii-nationalities",
-     "fr-printemps-peuples",
-     "fr-sarajevo-outbreak",
-     "fr-silver-circulation-16c"
-    ],
-    "GR": [
-     "gr-19th-century-science-optimism",
-     "gr-birth-of-cinema",
-     "gr-congress-vienna",
-     "gr-great-depression",
-     "gr-league-of-nations",
-     "gr-napoleonic-wars-congress-vienna",
-     "gr-philosophical-ideologies-19th",
-     "gr-postwar-avant-garde-kounellis",
-     "gr-renaissance-culture",
-     "gr-thirty-years-war-1648",
-     "gr-venizelos-return",
-     "gr-wwi-end-consequences",
-     "gr-wwi-outbreak-enthusiasm"
-    ],
-    "IN": [
-     "in-copernican-revolution",
-     "in-modern-human-origins-debate",
-     "in-nationalism-debate"
-    ],
-    "IR": [
-     "ir-naseruddin-shah-travels",
-     "ir-renaissance-humanism",
-     "ir-ww1-outbreak"
-    ],
-    "JP": [
-     "jp-atlantic-slave-trade",
-     "jp-cold-war-peace-seeking",
-     "jp-global-migration-19c",
-     "jp-industrial-revolution-and-opening",
-     "jp-luther-reformation",
-     "jp-mass-society-wwi",
-     "jp-nationalism-unification",
-     "jp-peace-of-westphalia",
-     "jp-taisho-democracy-mass-society",
-     "jp-world-war-i-total-war",
-     "jp-world-war-two-atomic-bomb",
-     "jp-wwi-end-of-empires",
-     "jp-wwi-outbreak",
-     "jp-wwii-nuclear-devastation",
-     "jp-wwii-outbreak"
-    ],
-    "MX": [
-     "mx-cuento-siglos-xv-xvii",
-     "mx-european-union-formation",
-     "mx-imperialismo-colonialismo",
-     "mx-literatura-edad-media",
-     "mx-wwi-catastrophe",
-     "mx-wwii-1939-1945"
-    ],
-    "TR": [
-     "tr-fransiz-silahli-millet",
-     "tr-price-revolution",
-     "tr-sanayi-inkilabi",
-     "tr-turk-obsession-europe",
-     "tr-ww2-causes"
-    ],
-    "US": [
-     "us-adam-smith-wealth-of-nations-capitalism-1776",
-     "us-black-death-europe",
-     "us-black-death-pandemic",
-     "us-calvin-predestination-calvinism",
-     "us-cannon-fortifications-siege-warfare",
-     "us-catholic-reformation-council-trent-jesuits",
-     "us-cavalry-decline-firearms-infantry",
-     "us-columbian-exchange",
-     "us-columbian-exchange-disease-plants-animals",
-     "us-comanche-horse-empire-indigenous-diplomacy",
-     "us-european-wars-of-religion-1570s-1640s",
-     "us-feudalism-decline-peasant-rebellion",
-     "us-great-depression-global-response-1930s",
-     "us-gunpowder-transformation-warfare",
-     "us-imperialism-motives-raw-materials-markets",
-     "us-industrial-revolution-steam-engine-factories",
-     "us-karl-marx-communist-manifesto-1848",
-     "us-martin-luther-ninety-five-theses-1517",
-     "us-marx-das-kapital-1867-exploitation",
-     "us-mercantilism-critics-hume-smith",
-     "us-mercantilism-theory",
-     "us-neanderthal-disappearance-debate",
-     "us-ottoman-coffeehouse-politics-bans",
-     "us-out-of-africa-migration",
-     "us-puritans-separatists-depart-england",
-     "us-seven-years-war-eic-india-conquest",
-     "us-stone-tool-technology",
-     "us-sugar-economics-slavery",
-     "us-total-war-home-fronts-1939-1945",
-     "us-treaty-of-versailles-1919",
-     "us-triangular-trade-middle-passage",
-     "us-underlying-causes",
-     "us-wh-enlightenment-exclusions",
-     "us-wh-enlightenment-scientific-revolution-foundations",
-     "us-wh-iron-curtain-soviet-sphere",
-     "us-wh-marshall-plan-european-recovery",
-     "us-wh-monroe-doctrine-holy-alliance-1815-1824",
-     "us-wh-napoleon-rise-empire-fall-1799-1815",
-     "us-wh-nationalism-defined-and-zionism",
-     "us-wh-nato-formation-western-bloc",
-     "us-wh-republic-of-letters-and-academies",
-     "us-wh2-japan-qingdao-chinese-laborers-1914",
-     "us-working-day-long-hours",
-     "us-wwi-aftermath-red-scare-1918-1920"
-    ]
-   },
-   "lanes": 10
   },
   {
    "id": "istanbul",
@@ -1303,6 +1335,220 @@
    "coord_source": "wikidata"
   },
   {
+   "id": "berlin",
+   "canonical_en": "Berlin",
+   "kind": "city",
+   "modern_country": "DE",
+   "ancient_names": [],
+   "lat": 52.517,
+   "lon": 13.383,
+   "surface_forms": {
+    "CN": [
+     "Berlin, Germany"
+    ],
+    "ET": [
+     "Berlin, Germany"
+    ],
+    "FR": [
+     "Berlin",
+     "Berlin (Germany)",
+     "Berlin (Prussia)",
+     "Berlin, Germany"
+    ],
+    "GR": [
+     "Berlin",
+     "Berlin, Germany"
+    ],
+    "JP": [
+     "Berlin",
+     "ベルリン (Berlin)"
+    ],
+    "MX": [
+     "Berlin, Germany"
+    ],
+    "SG": [
+     "Berlin",
+     "Berlin, Germany"
+    ],
+    "TR": [
+     "Berlin"
+    ],
+    "US": [
+     "Berlin",
+     "Berlin, Germany"
+    ]
+   },
+   "events": {
+    "CN": [
+     "cn-berlin-conference-africa",
+     "cn-berlin-crises-blockade-to-wall"
+    ],
+    "ET": [
+     "et-berlin-conference",
+     "et-berlin-conference-scramble"
+    ],
+    "FR": [
+     "fr-berlin-conference",
+     "fr-berlin-wall-1961",
+     "fr-german-unification-bismarck",
+     "fr-gorbachev-fall-of-berlin-wall",
+     "fr-hitler-chancellor"
+    ],
+    "GR": [
+     "gr-berlin-wall-fall",
+     "gr-planck-quantum"
+    ],
+    "JP": [
+     "jp-africa-partition",
+     "jp-cold-war-end-55-system",
+     "jp-maihime-classical-prose"
+    ],
+    "MX": [
+     "mx-fall-of-berlin-wall"
+    ],
+    "SG": [
+     "sg-berlin-blockade",
+     "sg-h2p-end-cold-war"
+    ],
+    "TR": [
+     "tr-93-harbi-1877-1878"
+    ],
+    "US": [
+     "us-berlin-blockade-airlift",
+     "us-berlin-wall-fall",
+     "us-hitler-nazi-consolidation-1930-1934",
+     "us-industrial-home-illumination-appliances",
+     "us-wh-berlin-airlift-blockade",
+     "us-wh-berlin-wall-division-cold-war-symbol",
+     "us-wh-dday-liberation-of-europe",
+     "us-wh-fall-berlin-wall-cold-war-end",
+     "us-wh-potsdam-conference-zones-reparations",
+     "us-wh2-berlin-conference-1884"
+    ]
+   },
+   "lanes": 9,
+   "wikidata": "Q64",
+   "wikidata_verified": true,
+   "coord_source": "wikidata"
+  },
+  {
+   "id": "germany",
+   "canonical_en": "Germany",
+   "kind": "country",
+   "modern_country": "DE",
+   "ancient_names": [],
+   "lat": 51,
+   "lon": 10,
+   "surface_forms": {
+    "CN": [
+     "Germany"
+    ],
+    "EG": [
+     "Germany"
+    ],
+    "ET": [
+     "Germany"
+    ],
+    "FR": [
+     "Germany"
+    ],
+    "GR": [
+     "Germany"
+    ],
+    "JP": [
+     "Germany"
+    ],
+    "MX": [
+     "Alemania",
+     "Germany"
+    ],
+    "SG": [
+     "Germany"
+    ],
+    "US": [
+     "Germany"
+    ]
+   },
+   "events": {
+    "CN": [
+     "cn-capitalism-expands-1861-1871",
+     "cn-fascism-rise",
+     "cn-printed-book-revolution",
+     "cn-second-industrial-revolution",
+     "cn-welfare-state-west-soviet-china"
+    ],
+    "EG": [
+     "eg-muhammad-farid-exile"
+    ],
+    "ET": [
+     "et-luther-reformation",
+     "et-rise-of-fascism-and-nazism"
+    ],
+    "FR": [
+     "fr-kristallnacht",
+     "fr-propagande-bourrage-de-crane",
+     "fr-war-economy-dirigisme"
+    ],
+    "GR": [
+     "gr-european-enlightenment",
+     "gr-hitler-rise",
+     "gr-investiture-controversy"
+    ],
+    "JP": [
+     "jp-great-depression-fascism",
+     "jp-nationalism-unification",
+     "jp-postwar-reforms-constitution",
+     "jp-shimin-kakumei"
+    ],
+    "MX": [
+     "mx-cuento-romanticismo",
+     "mx-nazi-holocaust",
+     "mx-tragedia-moderna-renacimiento"
+    ],
+    "SG": [
+     "sg-end-cold-war",
+     "sg-nazi-germany-rise"
+    ],
+    "US": [
+     "us-armistice-wwi-1918",
+     "us-cave-paintings-venus-figurines",
+     "us-german-hyperinflation-1922-1923",
+     "us-hitler-nazi-consolidation-1930-1934",
+     "us-hitler-rearmament-appeasement-1933-1938",
+     "us-industrial-home-consumer-goods-food-medicine",
+     "us-karl-marx-communist-manifesto-1848",
+     "us-long-depression-1873",
+     "us-martin-luther-ninety-five-theses-1517",
+     "us-marx-das-kapital-1867-exploitation",
+     "us-mass-culture-new-woman-1920s",
+     "us-nazi-persecution-jews-1933-1939",
+     "us-second-industrial-revolution-technologies",
+     "us-wh-berlin-airlift-blockade",
+     "us-wh-berlin-wall-division-cold-war-symbol",
+     "us-wh-exporting-american-culture-globalization",
+     "us-wh-fall-berlin-wall-cold-war-end",
+     "us-wh-human-toll-of-world-war-ii",
+     "us-wh-mediterranean-refugee-crisis-europe",
+     "us-wh-potsdam-conference-zones-reparations",
+     "us-wh1-13-charlemagne-empire",
+     "us-wh1-13-second-crusade-edessa",
+     "us-wh2-dreadnought-naval-race-1906",
+     "us-wh2-july-crisis-1914",
+     "us-wh2-marxism-anarchism-revolutionary-ideologies",
+     "us-wh2-road-to-us-entry-1917",
+     "us-women-mobilized-comfort-women-1939-1945",
+     "us-women-wwi-mobilization-1914-1918",
+     "us-womens-suffrage-worldwide-1918-1930s",
+     "us-wwi-civilian-response-dissent",
+     "us-wwi-home-front-economy"
+    ]
+   },
+   "lanes": 9,
+   "wikidata": "Q183",
+   "wikidata_verified": true,
+   "coord_source": "wikidata"
+  },
+  {
    "id": "india",
    "canonical_en": "India",
    "kind": "country",
@@ -1536,6 +1782,161 @@
    "coord_source": "wikidata"
   },
   {
+   "id": "paris",
+   "canonical_en": "Paris",
+   "kind": "city",
+   "modern_country": "FR",
+   "ancient_names": [
+    "Lutetia"
+   ],
+   "lat": 48.857,
+   "lon": 2.352,
+   "surface_forms": {
+    "CN": [
+     "Paris",
+     "Paris (UNESCO)",
+     "Paris, France"
+    ],
+    "ET": [
+     "Paris, France"
+    ],
+    "FR": [
+     "Paris",
+     "Paris (Académie royale des sciences, founded 1666)",
+     "Paris (Centre Pompidou / Beaubourg, Musée d'Orsay, Opéra Bastille, Louvre, Bibliothèque nationale de France, La Villette / Cité des sciences)",
+     "Paris (Curie's logistics base and radiology schools)",
+     "Paris (France)",
+     "Paris (couture and textile workshops)",
+     "Paris (foundation)",
+     "Paris (initial killings)",
+     "Paris (machine introduced by John May and Meyer)",
+     "Paris (parlementary and princely Fronde)",
+     "Paris (seat of the enterprise)",
+     "Paris (student demonstrations against the Devaquet project)",
+     "Paris — the Temple prison, the Convention, the Place de la Révolution",
+     "Paris, France",
+     "Élysée Palace and Matignon, Paris"
+    ],
+    "GR": [
+     "Paris",
+     "Paris, France",
+     "Paris, France; Western Europe",
+     "Παρίσι (Paris)",
+     "Παρίσι, Γαλλία"
+    ],
+    "JP": [
+     "Paris"
+    ],
+    "MX": [
+     "Paris",
+     "París"
+    ],
+    "SG": [
+     "Paris"
+    ],
+    "TR": [
+     "Paris"
+    ],
+    "US": [
+     "Paris",
+     "Paris, France"
+    ]
+   },
+   "events": {
+    "CN": [
+     "cn-alexandria-museum-origins",
+     "cn-china-joins-world-heritage-convention",
+     "cn-paris-agreement",
+     "cn-paris-commune",
+     "cn-versailles-system"
+    ],
+    "ET": [
+     "et-french-revolution",
+     "et-storming-bastille-1789"
+    ],
+    "FR": [
+     "fr-1812-1815-end-empire",
+     "fr-1848-revolution",
+     "fr-1864-droit-de-greve",
+     "fr-1968-world-revolt",
+     "fr-academies-of-science-1662-1666",
+     "fr-alternance-cohabitation",
+     "fr-code-civil-empire",
+     "fr-commune-paris-1871",
+     "fr-compagnie-des-indes-colbert",
+     "fr-coup-detat-1851",
+     "fr-emilie-du-chatelet",
+     "fr-encyclopedie-1751",
+     "fr-etats-generaux-bastille-1789",
+     "fr-expositions-universelles",
+     "fr-fall-second-empire-1870",
+     "fr-february-revolution-1848",
+     "fr-figaro-critique",
+     "fr-fronde-and-contestation",
+     "fr-geoffrin-salon",
+     "fr-grands-projets-culture",
+     "fr-haussmann-paris",
+     "fr-june-days-1848",
+     "fr-louis-xvi-execution",
+     "fr-madame-roland-women",
+     "fr-marie-curie-petite-curie",
+     "fr-matignon-accords-1936",
+     "fr-midinettes-strike-1917",
+     "fr-mort-malik-oussekine-1986",
+     "fr-newcomen-steam-engine-1712",
+     "fr-paris-inequality",
+     "fr-pereire-credit-mobilier",
+     "fr-proclamation-republique-terreur",
+     "fr-revolution-francaise",
+     "fr-st-bartholomew-massacre",
+     "fr-trois-glorieuses",
+     "fr-victor-hugo-pantheon-1885"
+    ],
+    "GR": [
+     "gr-bauhaus-modern-architecture",
+     "gr-european-unification",
+     "gr-french-revolution-storming-bastille",
+     "gr-gothic-cathedrals-popular",
+     "gr-paris-peace-conference",
+     "gr-st-bartholomew-massacre"
+    ],
+    "JP": [
+     "jp-washington-system"
+    ],
+    "MX": [
+     "mx-moliere-comedia-francesa",
+     "mx-versailles-flawed-peace"
+    ],
+    "SG": [
+     "sg-paris-peace-conference"
+    ],
+    "TR": [
+     "tr-fransiz-ihtilali-1789",
+     "tr-kirim-savasi-1853-1856",
+     "tr-tanzimat-ve-islahat-fermanlari"
+    ],
+    "US": [
+     "us-african-self-determination-1918-1930s",
+     "us-industrial-home-illumination-appliances",
+     "us-paris-accords-fall-of-saigon-1973-1975",
+     "us-peace-process-and-league",
+     "us-treaty-of-versailles-1919",
+     "us-wh-dday-liberation-of-europe",
+     "us-wh-french-declaration-rights-man-citizen-1789",
+     "us-wh-french-terror-robespierre-1793-1794",
+     "us-wh-paris-agreement-climate-governance",
+     "us-wh-public-sphere-coffeehouses-salons",
+     "us-wh2-jean-jaures-assassination-1914",
+     "us-wh2-tenement-housing-industrial-city",
+     "us-yorktown-treaty"
+    ]
+   },
+   "lanes": 9,
+   "wikidata": "Q90",
+   "wikidata_verified": true,
+   "coord_source": "wikidata"
+  },
+  {
    "id": "rome",
    "canonical_en": "Rome",
    "kind": "city",
@@ -1681,6 +2082,129 @@
    "coord_source": "wikidata"
   },
   {
+   "id": "soviet-union",
+   "canonical_en": "Soviet Union",
+   "kind": "region",
+   "modern_country": null,
+   "ancient_names": [
+    "Union of Soviet Socialist Republics",
+    "USSR"
+   ],
+   "lat": 65,
+   "lon": 90,
+   "surface_forms": {
+    "CN": [
+     "Soviet Union",
+     "Soviet Union (Stalingrad)"
+    ],
+    "ET": [
+     "Soviet Union"
+    ],
+    "FR": [
+     "Soviet Union",
+     "USSR"
+    ],
+    "GR": [
+     "Soviet Union"
+    ],
+    "IN": [
+     "Soviet Union (Central Asian studies)"
+    ],
+    "JP": [
+     "Soviet Union"
+    ],
+    "MX": [
+     "Soviet Union",
+     "Unión Soviética"
+    ],
+    "SG": [
+     "Soviet Union",
+     "USSR"
+    ],
+    "US": [
+     "Soviet Union"
+    ]
+   },
+   "events": {
+    "CN": [
+     "cn-cuban-missile-crisis",
+     "cn-soviet-collapse",
+     "cn-soviet-industrialization",
+     "cn-welfare-state-west-soviet-china",
+     "cn-wwii-outbreak-course"
+    ],
+    "ET": [
+     "et-collapse-of-ussr"
+    ],
+    "FR": [
+     "fr-degaulle-china-soviet-outreach",
+     "fr-front-est-guerre-aneantissement",
+     "fr-gorbachev-fall-of-berlin-wall",
+     "fr-great-terror",
+     "fr-sino-soviet-split-border-war"
+    ],
+    "GR": [
+     "gr-birth-of-cinema",
+     "gr-russian-revolution"
+    ],
+    "IN": [
+     "in-mongol-historiography-bartold"
+    ],
+    "JP": [
+     "jp-cold-war-end-55-system",
+     "jp-cuban-missile-crisis",
+     "jp-great-depression-fascism"
+    ],
+    "MX": [
+     "mx-cold-war-bipolar",
+     "mx-fall-of-berlin-wall",
+     "mx-russian-revolution-soviet-state"
+    ],
+    "SG": [
+     "sg-china-soviet-relations-8838",
+     "sg-cold-war-emergence",
+     "sg-cold-war-emergence-8838",
+     "sg-cold-war-end-8838",
+     "sg-communist-china-sino-soviet-alliance",
+     "sg-cuban-missile-crisis",
+     "sg-end-cold-war",
+     "sg-h1-cuban-missile-crisis",
+     "sg-h1-end-cold-war",
+     "sg-h2p-cuban-missile-crisis",
+     "sg-h2p-end-cold-war",
+     "sg-korean-war-cuban-missile-crisis-8838",
+     "sg-vietnam-war"
+    ],
+    "US": [
+     "us-battle-of-stalingrad-1942-1943",
+     "us-berlin-wall-fall",
+     "us-collectivization-holodomor-terror-1928-1938",
+     "us-containment-truman-doctrine",
+     "us-cuba-bay-of-pigs-missile-crisis",
+     "us-holocaust-einsatzgruppen-final-solution-1941-1945",
+     "us-operation-barbarossa-siege-leningrad-1941",
+     "us-stalin-rise-to-power-1922-1929",
+     "us-total-war-home-fronts-1939-1945",
+     "us-wh-chernobyl-three-mile-island-nuclear-disasters",
+     "us-wh-cia-kgb-espionage-covert-action",
+     "us-wh-cold-war-propaganda-cultural-rivalry",
+     "us-wh-fall-berlin-wall-cold-war-end",
+     "us-wh-human-toll-of-world-war-ii",
+     "us-wh-iron-curtain-soviet-sphere",
+     "us-wh-marshall-plan-european-recovery",
+     "us-wh-nuclear-arms-space-race",
+     "us-wh-soviet-invasion-afghanistan-1979",
+     "us-wh-truman-doctrine-greece-turkey",
+     "us-wh-yalta-conference-big-three",
+     "us-women-mobilized-comfort-women-1939-1945"
+    ]
+   },
+   "lanes": 9,
+   "wikidata": "Q15180",
+   "wikidata_verified": true,
+   "coord_source": "wikidata"
+  },
+  {
    "id": "spain",
    "canonical_en": "Spain",
    "kind": "country",
@@ -1768,6 +2292,294 @@
    },
    "lanes": 9,
    "wikidata": "Q29",
+   "wikidata_verified": true,
+   "coord_source": "wikidata"
+  },
+  {
+   "id": "united-states",
+   "canonical_en": "United States",
+   "kind": "country",
+   "modern_country": "US",
+   "ancient_names": [],
+   "lat": 39.828,
+   "lon": -98.579,
+   "surface_forms": {
+    "CN": [
+     "United States",
+     "United States (Indiana)"
+    ],
+    "ET": [
+     "United States",
+     "United States of America",
+     "United States: 23 northern Union states and 11 seceded Confederate states"
+    ],
+    "FR": [
+     "United States",
+     "United States (Europe's main supplier and creditor)"
+    ],
+    "GR": [
+     "United States",
+     "ΗΠΑ"
+    ],
+    "IN": [
+     "Georgia to Oklahoma (Great American Desert), USA"
+    ],
+    "JP": [
+     "United States",
+     "the United States, from the eastern lands westward"
+    ],
+    "MX": [
+     "Estados Unidos",
+     "United States"
+    ],
+    "SG": [
+     "USA"
+    ],
+    "US": [
+     "Homestead, Pennsylvania; Pullman, Illinois; nationwide railroads",
+     "Industrial cities of the United States: Pittsburgh, Chicago, New York, etc.",
+     "Midwest and South",
+     "New York City; also Boston, Philadelphia, Cleveland, St. Louis, Kansas City",
+     "Niagara Falls, Canada; Springfield, Illinois; New York City",
+     "Ohio to Washington, DC",
+     "Original thirteen states: Pennsylvania, Massachusetts, Maryland, South Carolina, etc.",
+     "United States",
+     "United States (Broadway, nationwide)",
+     "United States (Chicago, Tulsa, multiple cities)",
+     "United States (Washington, D.C. and nationwide)",
+     "United States (especially New York), Paris, Europe",
+     "United States (especially Philadelphia, Ohio, and the West)",
+     "United States (home front)",
+     "United States (national radio and television)",
+     "United States (national)",
+     "United States (nationwide)",
+     "United States (nationwide; secession conventions in South Carolina and other southern states)",
+     "United States (original thirteen states, plus western territories)",
+     "United States (state ratifying conventions, especially New York, Massachusetts, Virginia, Rhode Island)",
+     "United States cities and rural areas",
+     "United States defense plants and shipyards",
+     "United States – suburban communities near major cities",
+     "United States, Western Europe",
+     "United States, world",
+     "Urban department stores (Macy's, Marshall Field's); rural mail-order catalogs (Sears, Roebuck & Co.)",
+     "cities nationwide",
+     "national",
+     "other cities",
+     "suburbs nationwide"
+    ]
+   },
+   "events": {
+    "CN": [
+     "cn-american-civil-war",
+     "cn-american-culture",
+     "cn-cuban-missile-crisis",
+     "cn-early-labor-movement",
+     "cn-industrial-revolution-social-impact",
+     "cn-modern-agricultural-mechanization",
+     "cn-second-industrial-revolution",
+     "cn-us-civil-rights",
+     "cn-welfare-state-west-soviet-china",
+     "cn-western-grassroots-self-governance",
+     "cn-world-currency-system"
+    ],
+    "ET": [
+     "et-american-civil-war",
+     "et-great-depression",
+     "et-us-civil-war"
+    ],
+    "FR": [
+     "fr-1968-world-revolt",
+     "fr-first-oil-shock",
+     "fr-george-washington",
+     "fr-great-depression-unemployment",
+     "fr-new-deal-1933",
+     "fr-reagan-thatcher-neoliberalism",
+     "fr-trump-xi-tensions",
+     "fr-war-economy-dirigisme"
+    ],
+    "GR": [
+     "gr-19th-century-science-optimism",
+     "gr-american-civil-war-lincoln-1861",
+     "gr-birth-of-cinema",
+     "gr-great-depression"
+    ],
+    "IN": [
+     "in-trail-of-tears"
+    ],
+    "JP": [
+     "jp-cold-war-economic-growth",
+     "jp-cuban-missile-crisis",
+     "jp-great-depression-fascism",
+     "jp-industrial-revolution-and-opening",
+     "jp-mass-society-wwi",
+     "jp-nanboku-senso",
+     "jp-postwar-reforms-constitution",
+     "jp-shimin-kakumei",
+     "jp-taisho-democracy-mass-society",
+     "jp-trail-of-tears",
+     "jp-us-civil-war",
+     "jp-wwi-outbreak"
+    ],
+    "MX": [
+     "mx-cold-war-bipolar",
+     "mx-cuento-romanticismo",
+     "mx-great-depression-1929",
+     "mx-la-ultima-noche-del-mundo"
+    ],
+    "SG": [
+     "sg-china-us-relations-8838",
+     "sg-cold-war-emergence",
+     "sg-cold-war-emergence-8838",
+     "sg-cold-war-end-8838",
+     "sg-cuban-missile-crisis",
+     "sg-end-cold-war",
+     "sg-h1-cuban-missile-crisis",
+     "sg-h1-end-cold-war",
+     "sg-h2p-cuban-missile-crisis",
+     "sg-korean-war-cuban-missile-crisis-8838",
+     "sg-vietnam-war"
+    ],
+    "US": [
+     "us-1840-election",
+     "us-2000-election",
+     "us-2016-election-and-metoo",
+     "us-aids-crisis-act-up",
+     "us-alien-sedition-acts",
+     "us-anti-japanese-racism-pacific-war",
+     "us-articles-confederation",
+     "us-bill-of-rights",
+     "us-birth-control-movement",
+     "us-brother-spare-dime",
+     "us-child-labor",
+     "us-child-labor-laws-family-reshaping",
+     "us-citizen-genet-affair",
+     "us-conservative-christian-movement",
+     "us-consumer-culture",
+     "us-containment-truman-doctrine",
+     "us-cuba-bay-of-pigs-missile-crisis",
+     "us-democracy-rise-1824",
+     "us-democratic-republican-party",
+     "us-depression-1893-coxey",
+     "us-double-v-campaign",
+     "us-eisenhower-presidency-new-look",
+     "us-election-1860-secession",
+     "us-election-1920",
+     "us-election-1932",
+     "us-expanding-democracy",
+     "us-failure-relief",
+     "us-fair-deal-civil-rights",
+     "us-fifteenth-amendment-womens-suffrage-split",
+     "us-fireside-chat-banking-crisis-1933",
+     "us-first-new-deal-aaa-nira-1933",
+     "us-free-soil-party",
+     "us-gi-bill",
+     "us-gold-silver-debate",
+     "us-great-depression-crash-1929",
+     "us-great-depression-global-response-1930s",
+     "us-great-recession",
+     "us-great-society-1964-1968",
+     "us-hamilton-financial-program",
+     "us-harlem-renaissance-interwar-civil-rights-1918-1930s",
+     "us-home-front-opportunities",
+     "us-homestead-pacific-railway-acts",
+     "us-homestead-pullman-strikes",
+     "us-hoover-failed-response",
+     "us-hoover-philosophy-response",
+     "us-human-toll-depression",
+     "us-industrial-home-consumer-goods-food-medicine",
+     "us-iran-contra",
+     "us-japanese-american-internment-1942-1946",
+     "us-kennedy-new-frontier",
+     "us-kyoto-protocol-denial",
+     "us-long-depression-1873",
+     "us-lost-generation",
+     "us-louisiana-purchase",
+     "us-mahan-seapower-1890",
+     "us-manifest-destiny-coined",
+     "us-mass-culture-new-woman-1920s",
+     "us-middle-class-suburbs-education",
+     "us-mlk-assassination-black-power-1965-1968",
+     "us-muckrakers",
+     "us-naacp-founding",
+     "us-nixon-domestic-presidency-1969-1974",
+     "us-obama-election-and-aca",
+     "us-open-door-notes",
+     "us-panama-canal",
+     "us-panic-1819",
+     "us-patriot-act-domestic-security",
+     "us-phossy-jaw",
+     "us-populist-movement-rise",
+     "us-postwar-disorder",
+     "us-radical-progressives",
+     "us-radio-power",
+     "us-ratification-federalist-papers",
+     "us-reaganomics",
+     "us-republican-ascendancy",
+     "us-revolution-1800",
+     "us-rock-and-roll",
+     "us-rosie-the-riveter",
+     "us-same-sex-marriage-legalization",
+     "us-second-industrial-revolution-technologies",
+     "us-second-red-scare-mccarthyism",
+     "us-selective-service-and-draft",
+     "us-social-darwinism-pragmatism",
+     "us-social-history-1960s",
+     "us-social-security-act-1935",
+     "us-state-constitutions",
+     "us-suburbanization-levittown",
+     "us-suppression-of-dissent",
+     "us-tammany-hall-machine",
+     "us-telephone-patent-1876",
+     "us-total-war-home-fronts-1939-1945",
+     "us-uncle-toms-cabin-1852",
+     "us-underlying-causes",
+     "us-wagner-act-1935",
+     "us-war-of-1812",
+     "us-war-on-drugs-mass-incarceration",
+     "us-washington-native-american-policy",
+     "us-western-view-of-japan-1920s",
+     "us-wh-american-constitution-federal-authority-1787-1789",
+     "us-wh-cia-kgb-espionage-covert-action",
+     "us-wh-cold-war-propaganda-cultural-rivalry",
+     "us-wh-digital-computer-revolution",
+     "us-wh-exporting-american-culture-globalization",
+     "us-wh-haitian-revolution-aftermath-atlantic-shockwaves",
+     "us-wh-human-toll-of-world-war-ii",
+     "us-wh-internet-social-media-revolution",
+     "us-wh-iran-hostage-crisis-1979-1981",
+     "us-wh-manhattan-project-trinity-test",
+     "us-wh-marshall-plan-european-recovery",
+     "us-wh-monroe-doctrine-holy-alliance-1815-1824",
+     "us-wh-nafta-implementation",
+     "us-wh-nuclear-arms-space-race",
+     "us-wh-rachel-carson-silent-spring",
+     "us-wh-reagan-evil-empire-speech",
+     "us-wh-truman-doctrine-greece-turkey",
+     "us-wh-us-japan-trade-tensions-1980s",
+     "us-wh2-afl-gompers-1886",
+     "us-wh2-chinese-exclusion-act-1882",
+     "us-wh2-colonies-race-and-the-war",
+     "us-wh2-johnson-reed-act-1924",
+     "us-wh2-realism-naturalism-literature",
+     "us-wh2-road-to-us-entry-1917",
+     "us-wh2-tenement-housing-industrial-city",
+     "us-women-challenge-coverture",
+     "us-women-mobilized-comfort-women-1939-1945",
+     "us-women-wwi-mobilization-1914-1918",
+     "us-womens-political-breakthroughs-1968-1979",
+     "us-womens-rights-movement-1963-1970",
+     "us-womens-suffrage-worldwide-1918-1930s",
+     "us-working-class-life",
+     "us-working-day-long-hours",
+     "us-wpa-federal-one",
+     "us-wwi-aftermath-red-scare-1918-1920",
+     "us-wwi-civilian-response-dissent",
+     "us-wwi-home-front-economy",
+     "us-xyz-affair"
+    ]
+   },
+   "lanes": 9,
+   "wikidata": "Q30",
    "wikidata_verified": true,
    "coord_source": "wikidata"
   },
@@ -1870,7 +2682,8 @@
      "us-wh1-13-invasions-and-feudalism"
     ]
    },
-   "lanes": 9
+   "lanes": 9,
+   "wikidata_searched": true
   },
   {
    "id": "africa-region",
@@ -2115,6 +2928,7 @@
     ]
    },
    "lanes": 8,
+   "wikidata_searched": true,
    "coord_source": "model"
   },
   {
@@ -2203,95 +3017,6 @@
    },
    "lanes": 8,
    "wikidata": "Q1530",
-   "wikidata_verified": true,
-   "coord_source": "wikidata"
-  },
-  {
-   "id": "berlin",
-   "canonical_en": "Berlin",
-   "kind": "city",
-   "modern_country": "DE",
-   "ancient_names": [],
-   "lat": 52.517,
-   "lon": 13.383,
-   "surface_forms": {
-    "CN": [
-     "Berlin, Germany"
-    ],
-    "ET": [
-     "Berlin, Germany"
-    ],
-    "FR": [
-     "Berlin",
-     "Berlin (Germany)",
-     "Berlin (Prussia)",
-     "Berlin, Germany"
-    ],
-    "GR": [
-     "Berlin",
-     "Berlin, Germany"
-    ],
-    "JP": [
-     "Berlin",
-     "ベルリン (Berlin)"
-    ],
-    "MX": [
-     "Berlin, Germany"
-    ],
-    "TR": [
-     "Berlin"
-    ],
-    "US": [
-     "Berlin",
-     "Berlin, Germany"
-    ]
-   },
-   "events": {
-    "CN": [
-     "cn-berlin-conference-africa",
-     "cn-berlin-crises-blockade-to-wall"
-    ],
-    "ET": [
-     "et-berlin-conference",
-     "et-berlin-conference-scramble"
-    ],
-    "FR": [
-     "fr-berlin-conference",
-     "fr-berlin-wall-1961",
-     "fr-german-unification-bismarck",
-     "fr-gorbachev-fall-of-berlin-wall",
-     "fr-hitler-chancellor"
-    ],
-    "GR": [
-     "gr-berlin-wall-fall",
-     "gr-planck-quantum"
-    ],
-    "JP": [
-     "jp-africa-partition",
-     "jp-cold-war-end-55-system",
-     "jp-maihime-classical-prose"
-    ],
-    "MX": [
-     "mx-fall-of-berlin-wall"
-    ],
-    "TR": [
-     "tr-93-harbi-1877-1878"
-    ],
-    "US": [
-     "us-berlin-blockade-airlift",
-     "us-berlin-wall-fall",
-     "us-hitler-nazi-consolidation-1930-1934",
-     "us-industrial-home-illumination-appliances",
-     "us-wh-berlin-airlift-blockade",
-     "us-wh-berlin-wall-division-cold-war-symbol",
-     "us-wh-dday-liberation-of-europe",
-     "us-wh-fall-berlin-wall-cold-war-end",
-     "us-wh-potsdam-conference-zones-reparations",
-     "us-wh2-berlin-conference-1884"
-    ]
-   },
-   "lanes": 8,
-   "wikidata": "Q64",
    "wikidata_verified": true,
    "coord_source": "wikidata"
   },
@@ -2486,116 +3211,6 @@
    },
    "lanes": 8,
    "wikidata": "Q21",
-   "wikidata_verified": true,
-   "coord_source": "wikidata"
-  },
-  {
-   "id": "germany",
-   "canonical_en": "Germany",
-   "kind": "country",
-   "modern_country": "DE",
-   "ancient_names": [],
-   "lat": 51,
-   "lon": 10,
-   "surface_forms": {
-    "CN": [
-     "Germany"
-    ],
-    "EG": [
-     "Germany"
-    ],
-    "ET": [
-     "Germany"
-    ],
-    "FR": [
-     "Germany"
-    ],
-    "GR": [
-     "Germany"
-    ],
-    "JP": [
-     "Germany"
-    ],
-    "MX": [
-     "Alemania",
-     "Germany"
-    ],
-    "US": [
-     "Germany"
-    ]
-   },
-   "events": {
-    "CN": [
-     "cn-capitalism-expands-1861-1871",
-     "cn-fascism-rise",
-     "cn-printed-book-revolution",
-     "cn-second-industrial-revolution",
-     "cn-welfare-state-west-soviet-china"
-    ],
-    "EG": [
-     "eg-muhammad-farid-exile"
-    ],
-    "ET": [
-     "et-luther-reformation",
-     "et-rise-of-fascism-and-nazism"
-    ],
-    "FR": [
-     "fr-kristallnacht",
-     "fr-propagande-bourrage-de-crane",
-     "fr-war-economy-dirigisme"
-    ],
-    "GR": [
-     "gr-european-enlightenment",
-     "gr-hitler-rise",
-     "gr-investiture-controversy"
-    ],
-    "JP": [
-     "jp-great-depression-fascism",
-     "jp-nationalism-unification",
-     "jp-postwar-reforms-constitution",
-     "jp-shimin-kakumei"
-    ],
-    "MX": [
-     "mx-cuento-romanticismo",
-     "mx-nazi-holocaust",
-     "mx-tragedia-moderna-renacimiento"
-    ],
-    "US": [
-     "us-armistice-wwi-1918",
-     "us-cave-paintings-venus-figurines",
-     "us-german-hyperinflation-1922-1923",
-     "us-hitler-nazi-consolidation-1930-1934",
-     "us-hitler-rearmament-appeasement-1933-1938",
-     "us-industrial-home-consumer-goods-food-medicine",
-     "us-karl-marx-communist-manifesto-1848",
-     "us-long-depression-1873",
-     "us-martin-luther-ninety-five-theses-1517",
-     "us-marx-das-kapital-1867-exploitation",
-     "us-mass-culture-new-woman-1920s",
-     "us-nazi-persecution-jews-1933-1939",
-     "us-second-industrial-revolution-technologies",
-     "us-wh-berlin-airlift-blockade",
-     "us-wh-berlin-wall-division-cold-war-symbol",
-     "us-wh-exporting-american-culture-globalization",
-     "us-wh-fall-berlin-wall-cold-war-end",
-     "us-wh-human-toll-of-world-war-ii",
-     "us-wh-mediterranean-refugee-crisis-europe",
-     "us-wh-potsdam-conference-zones-reparations",
-     "us-wh1-13-charlemagne-empire",
-     "us-wh1-13-second-crusade-edessa",
-     "us-wh2-dreadnought-naval-race-1906",
-     "us-wh2-july-crisis-1914",
-     "us-wh2-marxism-anarchism-revolutionary-ideologies",
-     "us-wh2-road-to-us-entry-1917",
-     "us-women-mobilized-comfort-women-1939-1945",
-     "us-women-wwi-mobilization-1914-1918",
-     "us-womens-suffrage-worldwide-1918-1930s",
-     "us-wwi-civilian-response-dissent",
-     "us-wwi-home-front-economy"
-    ]
-   },
-   "lanes": 8,
-   "wikidata": "Q183",
    "wikidata_verified": true,
    "coord_source": "wikidata"
   },
@@ -2844,6 +3459,7 @@
     ]
    },
    "lanes": 8,
+   "wikidata_searched": true,
    "coord_source": "model"
   },
   {
@@ -3032,527 +3648,73 @@
    "coord_source": "wikidata"
   },
   {
-   "id": "paris",
-   "canonical_en": "Paris",
-   "kind": "city",
-   "modern_country": "FR",
-   "ancient_names": [
-    "Lutetia"
-   ],
-   "lat": 48.857,
-   "lon": 2.352,
-   "surface_forms": {
-    "CN": [
-     "Paris",
-     "Paris (UNESCO)",
-     "Paris, France"
-    ],
-    "ET": [
-     "Paris, France"
-    ],
-    "FR": [
-     "Paris",
-     "Paris (Académie royale des sciences, founded 1666)",
-     "Paris (Centre Pompidou / Beaubourg, Musée d'Orsay, Opéra Bastille, Louvre, Bibliothèque nationale de France, La Villette / Cité des sciences)",
-     "Paris (Curie's logistics base and radiology schools)",
-     "Paris (France)",
-     "Paris (couture and textile workshops)",
-     "Paris (foundation)",
-     "Paris (initial killings)",
-     "Paris (machine introduced by John May and Meyer)",
-     "Paris (parlementary and princely Fronde)",
-     "Paris (seat of the enterprise)",
-     "Paris (student demonstrations against the Devaquet project)",
-     "Paris — the Temple prison, the Convention, the Place de la Révolution",
-     "Paris, France",
-     "Élysée Palace and Matignon, Paris"
-    ],
-    "GR": [
-     "Paris",
-     "Paris, France",
-     "Paris, France; Western Europe",
-     "Παρίσι (Paris)",
-     "Παρίσι, Γαλλία"
-    ],
-    "JP": [
-     "Paris"
-    ],
-    "MX": [
-     "Paris",
-     "París"
-    ],
-    "TR": [
-     "Paris"
-    ],
-    "US": [
-     "Paris",
-     "Paris, France"
-    ]
-   },
-   "events": {
-    "CN": [
-     "cn-alexandria-museum-origins",
-     "cn-china-joins-world-heritage-convention",
-     "cn-paris-agreement",
-     "cn-paris-commune",
-     "cn-versailles-system"
-    ],
-    "ET": [
-     "et-french-revolution",
-     "et-storming-bastille-1789"
-    ],
-    "FR": [
-     "fr-1812-1815-end-empire",
-     "fr-1848-revolution",
-     "fr-1864-droit-de-greve",
-     "fr-1968-world-revolt",
-     "fr-academies-of-science-1662-1666",
-     "fr-alternance-cohabitation",
-     "fr-code-civil-empire",
-     "fr-commune-paris-1871",
-     "fr-compagnie-des-indes-colbert",
-     "fr-coup-detat-1851",
-     "fr-emilie-du-chatelet",
-     "fr-encyclopedie-1751",
-     "fr-etats-generaux-bastille-1789",
-     "fr-expositions-universelles",
-     "fr-fall-second-empire-1870",
-     "fr-february-revolution-1848",
-     "fr-figaro-critique",
-     "fr-fronde-and-contestation",
-     "fr-geoffrin-salon",
-     "fr-grands-projets-culture",
-     "fr-haussmann-paris",
-     "fr-june-days-1848",
-     "fr-louis-xvi-execution",
-     "fr-madame-roland-women",
-     "fr-marie-curie-petite-curie",
-     "fr-matignon-accords-1936",
-     "fr-midinettes-strike-1917",
-     "fr-mort-malik-oussekine-1986",
-     "fr-newcomen-steam-engine-1712",
-     "fr-paris-inequality",
-     "fr-pereire-credit-mobilier",
-     "fr-proclamation-republique-terreur",
-     "fr-revolution-francaise",
-     "fr-st-bartholomew-massacre",
-     "fr-trois-glorieuses",
-     "fr-victor-hugo-pantheon-1885"
-    ],
-    "GR": [
-     "gr-bauhaus-modern-architecture",
-     "gr-european-unification",
-     "gr-french-revolution-storming-bastille",
-     "gr-gothic-cathedrals-popular",
-     "gr-paris-peace-conference",
-     "gr-st-bartholomew-massacre"
-    ],
-    "JP": [
-     "jp-washington-system"
-    ],
-    "MX": [
-     "mx-moliere-comedia-francesa",
-     "mx-versailles-flawed-peace"
-    ],
-    "TR": [
-     "tr-fransiz-ihtilali-1789",
-     "tr-kirim-savasi-1853-1856",
-     "tr-tanzimat-ve-islahat-fermanlari"
-    ],
-    "US": [
-     "us-african-self-determination-1918-1930s",
-     "us-industrial-home-illumination-appliances",
-     "us-paris-accords-fall-of-saigon-1973-1975",
-     "us-peace-process-and-league",
-     "us-treaty-of-versailles-1919",
-     "us-wh-dday-liberation-of-europe",
-     "us-wh-french-declaration-rights-man-citizen-1789",
-     "us-wh-french-terror-robespierre-1793-1794",
-     "us-wh-paris-agreement-climate-governance",
-     "us-wh-public-sphere-coffeehouses-salons",
-     "us-wh2-jean-jaures-assassination-1914",
-     "us-wh2-tenement-housing-industrial-city",
-     "us-yorktown-treaty"
-    ]
-   },
-   "lanes": 8,
-   "wikidata": "Q90",
-   "wikidata_verified": true,
-   "coord_source": "wikidata"
-  },
-  {
-   "id": "soviet-union",
-   "canonical_en": "Soviet Union",
+   "id": "asia",
+   "canonical_en": "Asia",
    "kind": "region",
    "modern_country": null,
-   "ancient_names": [
-    "Union of Soviet Socialist Republics",
-    "USSR"
-   ],
-   "lat": 65,
-   "lon": 90,
-   "surface_forms": {
-    "CN": [
-     "Soviet Union",
-     "Soviet Union (Stalingrad)"
-    ],
-    "ET": [
-     "Soviet Union"
-    ],
-    "FR": [
-     "Soviet Union",
-     "USSR"
-    ],
-    "GR": [
-     "Soviet Union"
-    ],
-    "IN": [
-     "Soviet Union (Central Asian studies)"
-    ],
-    "JP": [
-     "Soviet Union"
-    ],
-    "MX": [
-     "Soviet Union",
-     "Unión Soviética"
-    ],
-    "US": [
-     "Soviet Union"
-    ]
-   },
-   "events": {
-    "CN": [
-     "cn-cuban-missile-crisis",
-     "cn-soviet-collapse",
-     "cn-soviet-industrialization",
-     "cn-welfare-state-west-soviet-china",
-     "cn-wwii-outbreak-course"
-    ],
-    "ET": [
-     "et-collapse-of-ussr"
-    ],
-    "FR": [
-     "fr-degaulle-china-soviet-outreach",
-     "fr-front-est-guerre-aneantissement",
-     "fr-gorbachev-fall-of-berlin-wall",
-     "fr-great-terror",
-     "fr-sino-soviet-split-border-war"
-    ],
-    "GR": [
-     "gr-birth-of-cinema",
-     "gr-russian-revolution"
-    ],
-    "IN": [
-     "in-mongol-historiography-bartold"
-    ],
-    "JP": [
-     "jp-cold-war-end-55-system",
-     "jp-cuban-missile-crisis",
-     "jp-great-depression-fascism"
-    ],
-    "MX": [
-     "mx-cold-war-bipolar",
-     "mx-fall-of-berlin-wall",
-     "mx-russian-revolution-soviet-state"
-    ],
-    "US": [
-     "us-battle-of-stalingrad-1942-1943",
-     "us-berlin-wall-fall",
-     "us-collectivization-holodomor-terror-1928-1938",
-     "us-containment-truman-doctrine",
-     "us-cuba-bay-of-pigs-missile-crisis",
-     "us-holocaust-einsatzgruppen-final-solution-1941-1945",
-     "us-operation-barbarossa-siege-leningrad-1941",
-     "us-stalin-rise-to-power-1922-1929",
-     "us-total-war-home-fronts-1939-1945",
-     "us-wh-chernobyl-three-mile-island-nuclear-disasters",
-     "us-wh-cia-kgb-espionage-covert-action",
-     "us-wh-cold-war-propaganda-cultural-rivalry",
-     "us-wh-fall-berlin-wall-cold-war-end",
-     "us-wh-human-toll-of-world-war-ii",
-     "us-wh-iron-curtain-soviet-sphere",
-     "us-wh-marshall-plan-european-recovery",
-     "us-wh-nuclear-arms-space-race",
-     "us-wh-soviet-invasion-afghanistan-1979",
-     "us-wh-truman-doctrine-greece-turkey",
-     "us-wh-yalta-conference-big-three",
-     "us-women-mobilized-comfort-women-1939-1945"
-    ]
-   },
-   "lanes": 8,
-   "wikidata": "Q15180",
-   "wikidata_verified": true,
-   "coord_source": "wikidata"
-  },
-  {
-   "id": "united-states",
-   "canonical_en": "United States",
-   "kind": "country",
-   "modern_country": "US",
    "ancient_names": [],
-   "lat": 39.828,
-   "lon": -98.579,
+   "lat": 43.681,
+   "lon": 87.331,
    "surface_forms": {
     "CN": [
-     "United States",
-     "United States (Indiana)"
-    ],
-    "ET": [
-     "United States",
-     "United States of America",
-     "United States: 23 northern Union states and 11 seceded Confederate states"
+     "Asia"
     ],
     "FR": [
-     "United States",
-     "United States (Europe's main supplier and creditor)"
-    ],
-    "GR": [
-     "United States",
-     "ΗΠΑ"
+     "Asia",
+     "Asie"
     ],
     "IN": [
-     "Georgia to Oklahoma (Great American Desert), USA"
+     "Asia"
     ],
     "JP": [
-     "United States",
-     "the United States, from the eastern lands westward"
+     "Asia"
     ],
     "MX": [
-     "Estados Unidos",
-     "United States"
+     "Asia"
+    ],
+    "SG": [
+     "Asia"
     ],
     "US": [
-     "Homestead, Pennsylvania; Pullman, Illinois; nationwide railroads",
-     "Industrial cities of the United States: Pittsburgh, Chicago, New York, etc.",
-     "Midwest and South",
-     "New York City; also Boston, Philadelphia, Cleveland, St. Louis, Kansas City",
-     "Niagara Falls, Canada; Springfield, Illinois; New York City",
-     "Ohio to Washington, DC",
-     "Original thirteen states: Pennsylvania, Massachusetts, Maryland, South Carolina, etc.",
-     "United States",
-     "United States (Broadway, nationwide)",
-     "United States (Chicago, Tulsa, multiple cities)",
-     "United States (Washington, D.C. and nationwide)",
-     "United States (especially New York), Paris, Europe",
-     "United States (especially Philadelphia, Ohio, and the West)",
-     "United States (home front)",
-     "United States (national radio and television)",
-     "United States (national)",
-     "United States (nationwide)",
-     "United States (nationwide; secession conventions in South Carolina and other southern states)",
-     "United States (original thirteen states, plus western territories)",
-     "United States (state ratifying conventions, especially New York, Massachusetts, Virginia, Rhode Island)",
-     "United States cities and rural areas",
-     "United States defense plants and shipyards",
-     "United States – suburban communities near major cities",
-     "United States, Western Europe",
-     "United States, world",
-     "Urban department stores (Macy's, Marshall Field's); rural mail-order catalogs (Sears, Roebuck & Co.)",
-     "cities nationwide",
-     "national",
-     "other cities",
-     "suburbs nationwide"
+     "Asia"
     ]
    },
    "events": {
     "CN": [
-     "cn-american-civil-war",
-     "cn-american-culture",
-     "cn-cuban-missile-crisis",
-     "cn-early-labor-movement",
-     "cn-industrial-revolution-social-impact",
-     "cn-modern-agricultural-mechanization",
-     "cn-second-industrial-revolution",
-     "cn-us-civil-rights",
-     "cn-welfare-state-west-soviet-china",
-     "cn-western-grassroots-self-governance",
-     "cn-world-currency-system"
-    ],
-    "ET": [
-     "et-american-civil-war",
-     "et-great-depression",
-     "et-us-civil-war"
+     "cn-wwi-awakening",
+     "cn-wwii-colonial-collapse"
     ],
     "FR": [
-     "fr-1968-world-revolt",
-     "fr-first-oil-shock",
-     "fr-george-washington",
-     "fr-great-depression-unemployment",
-     "fr-new-deal-1933",
-     "fr-reagan-thatcher-neoliberalism",
-     "fr-trump-xi-tensions",
-     "fr-war-economy-dirigisme"
-    ],
-    "GR": [
-     "gr-19th-century-science-optimism",
-     "gr-american-civil-war-lincoln-1861",
-     "gr-birth-of-cinema",
-     "gr-great-depression"
+     "fr-bilan-humain",
+     "fr-silver-circulation-16c"
     ],
     "IN": [
-     "in-trail-of-tears"
+     "in-modern-human-origins-debate"
     ],
     "JP": [
      "jp-cold-war-economic-growth",
-     "jp-cuban-missile-crisis",
-     "jp-great-depression-fascism",
-     "jp-industrial-revolution-and-opening",
-     "jp-mass-society-wwi",
-     "jp-nanboku-senso",
-     "jp-postwar-reforms-constitution",
-     "jp-shimin-kakumei",
-     "jp-taisho-democracy-mass-society",
-     "jp-trail-of-tears",
-     "jp-us-civil-war",
-     "jp-wwi-outbreak"
+     "jp-world-war-i-total-war",
+     "jp-world-war-two-atomic-bomb",
+     "jp-wwii-nuclear-devastation"
     ],
     "MX": [
-     "mx-cold-war-bipolar",
-     "mx-cuento-romanticismo",
-     "mx-great-depression-1929",
-     "mx-la-ultima-noche-del-mundo"
+     "mx-imperialismo-colonialismo"
+    ],
+    "SG": [
+     "sg-post-war-global-forces-communist-china"
     ],
     "US": [
-     "us-1840-election",
-     "us-2000-election",
-     "us-2016-election-and-metoo",
-     "us-aids-crisis-act-up",
-     "us-alien-sedition-acts",
-     "us-anti-japanese-racism-pacific-war",
-     "us-articles-confederation",
-     "us-bill-of-rights",
-     "us-birth-control-movement",
-     "us-brother-spare-dime",
-     "us-child-labor",
-     "us-child-labor-laws-family-reshaping",
-     "us-citizen-genet-affair",
-     "us-conservative-christian-movement",
-     "us-consumer-culture",
-     "us-containment-truman-doctrine",
-     "us-cuba-bay-of-pigs-missile-crisis",
-     "us-democracy-rise-1824",
-     "us-democratic-republican-party",
-     "us-depression-1893-coxey",
-     "us-double-v-campaign",
-     "us-eisenhower-presidency-new-look",
-     "us-election-1860-secession",
-     "us-election-1920",
-     "us-election-1932",
-     "us-expanding-democracy",
-     "us-failure-relief",
-     "us-fair-deal-civil-rights",
-     "us-fifteenth-amendment-womens-suffrage-split",
-     "us-fireside-chat-banking-crisis-1933",
-     "us-first-new-deal-aaa-nira-1933",
-     "us-free-soil-party",
-     "us-gi-bill",
-     "us-gold-silver-debate",
-     "us-great-depression-crash-1929",
-     "us-great-depression-global-response-1930s",
-     "us-great-recession",
-     "us-great-society-1964-1968",
-     "us-hamilton-financial-program",
-     "us-harlem-renaissance-interwar-civil-rights-1918-1930s",
-     "us-home-front-opportunities",
-     "us-homestead-pacific-railway-acts",
-     "us-homestead-pullman-strikes",
-     "us-hoover-failed-response",
-     "us-hoover-philosophy-response",
-     "us-human-toll-depression",
-     "us-industrial-home-consumer-goods-food-medicine",
-     "us-iran-contra",
-     "us-japanese-american-internment-1942-1946",
-     "us-kennedy-new-frontier",
-     "us-kyoto-protocol-denial",
-     "us-long-depression-1873",
-     "us-lost-generation",
-     "us-louisiana-purchase",
-     "us-mahan-seapower-1890",
-     "us-manifest-destiny-coined",
-     "us-mass-culture-new-woman-1920s",
-     "us-middle-class-suburbs-education",
-     "us-mlk-assassination-black-power-1965-1968",
-     "us-muckrakers",
-     "us-naacp-founding",
-     "us-nixon-domestic-presidency-1969-1974",
-     "us-obama-election-and-aca",
-     "us-open-door-notes",
-     "us-panama-canal",
-     "us-panic-1819",
-     "us-patriot-act-domestic-security",
-     "us-phossy-jaw",
-     "us-populist-movement-rise",
-     "us-postwar-disorder",
-     "us-radical-progressives",
-     "us-radio-power",
-     "us-ratification-federalist-papers",
-     "us-reaganomics",
-     "us-republican-ascendancy",
-     "us-revolution-1800",
-     "us-rock-and-roll",
-     "us-rosie-the-riveter",
-     "us-same-sex-marriage-legalization",
-     "us-second-industrial-revolution-technologies",
-     "us-second-red-scare-mccarthyism",
-     "us-selective-service-and-draft",
-     "us-social-darwinism-pragmatism",
-     "us-social-history-1960s",
-     "us-social-security-act-1935",
-     "us-state-constitutions",
-     "us-suburbanization-levittown",
-     "us-suppression-of-dissent",
-     "us-tammany-hall-machine",
-     "us-telephone-patent-1876",
-     "us-total-war-home-fronts-1939-1945",
-     "us-uncle-toms-cabin-1852",
-     "us-underlying-causes",
-     "us-wagner-act-1935",
-     "us-war-of-1812",
-     "us-war-on-drugs-mass-incarceration",
-     "us-washington-native-american-policy",
-     "us-western-view-of-japan-1920s",
-     "us-wh-american-constitution-federal-authority-1787-1789",
-     "us-wh-cia-kgb-espionage-covert-action",
-     "us-wh-cold-war-propaganda-cultural-rivalry",
-     "us-wh-digital-computer-revolution",
-     "us-wh-exporting-american-culture-globalization",
-     "us-wh-haitian-revolution-aftermath-atlantic-shockwaves",
-     "us-wh-human-toll-of-world-war-ii",
-     "us-wh-internet-social-media-revolution",
-     "us-wh-iran-hostage-crisis-1979-1981",
-     "us-wh-manhattan-project-trinity-test",
-     "us-wh-marshall-plan-european-recovery",
-     "us-wh-monroe-doctrine-holy-alliance-1815-1824",
-     "us-wh-nafta-implementation",
-     "us-wh-nuclear-arms-space-race",
-     "us-wh-rachel-carson-silent-spring",
-     "us-wh-reagan-evil-empire-speech",
-     "us-wh-truman-doctrine-greece-turkey",
-     "us-wh-us-japan-trade-tensions-1980s",
-     "us-wh2-afl-gompers-1886",
-     "us-wh2-chinese-exclusion-act-1882",
-     "us-wh2-colonies-race-and-the-war",
-     "us-wh2-johnson-reed-act-1924",
-     "us-wh2-realism-naturalism-literature",
-     "us-wh2-road-to-us-entry-1917",
-     "us-wh2-tenement-housing-industrial-city",
-     "us-women-challenge-coverture",
-     "us-women-mobilized-comfort-women-1939-1945",
-     "us-women-wwi-mobilization-1914-1918",
-     "us-womens-political-breakthroughs-1968-1979",
-     "us-womens-rights-movement-1963-1970",
-     "us-womens-suffrage-worldwide-1918-1930s",
-     "us-working-class-life",
-     "us-working-day-long-hours",
-     "us-wpa-federal-one",
-     "us-wwi-aftermath-red-scare-1918-1920",
-     "us-wwi-civilian-response-dissent",
-     "us-wwi-home-front-economy",
-     "us-xyz-affair"
+     "us-black-death-pandemic",
+     "us-civilizing-mission-imperialism-ideology",
+     "us-columbian-exchange-disease-plants-animals",
+     "us-imperialism-motives-raw-materials-markets",
+     "us-out-of-africa-migration",
+     "us-technological-means-imperialism",
+     "us-wh-bandung-conference-non-aligned-movement"
     ]
    },
-   "lanes": 8,
-   "wikidata": "Q30",
+   "lanes": 7,
+   "wikidata": "Q48",
    "wikidata_verified": true,
    "coord_source": "wikidata"
   },
@@ -3724,6 +3886,155 @@
    },
    "lanes": 7,
    "wikidata": "Q41",
+   "wikidata_verified": true,
+   "coord_source": "wikidata"
+  },
+  {
+   "id": "japan",
+   "canonical_en": "Japan",
+   "kind": "country",
+   "modern_country": "JP",
+   "ancient_names": [
+    "Wa",
+    "Occupation",
+    "Nippon",
+    "Nihon"
+   ],
+   "lat": 35,
+   "lon": 136,
+   "surface_forms": {
+    "CN": [
+     "Japan"
+    ],
+    "ET": [
+     "Japan"
+    ],
+    "FR": [
+     "Japan"
+    ],
+    "IN": [
+     "Japan"
+    ],
+    "JP": [
+     "Japan",
+     "Japan (received from Baekje)",
+     "Japan nationwide",
+     "Japan under Allied occupation",
+     "nationwide Japan",
+     "安土・京都・大坂など",
+     "日本",
+     "日本 (Japan)",
+     "日本全国",
+     "日本列島"
+    ],
+    "SG": [
+     "Japan"
+    ],
+    "US": [
+     "Japan",
+     "Japan (Honshu, Kyushu, etc.)"
+    ]
+   },
+   "events": {
+    "CN": [
+     "cn-capitalism-expands-1861-1871",
+     "cn-chinese-culture-east-asia",
+     "cn-fascism-rise",
+     "cn-japan-korea-chinese-model-imjin-war",
+     "cn-modern-agricultural-mechanization",
+     "cn-tea-trade-culture",
+     "cn-xuanzang-jianzhen-pilgrimage"
+    ],
+    "ET": [
+     "et-rise-of-fascism-and-nazism"
+    ],
+    "FR": [
+     "fr-first-oil-shock"
+    ],
+    "IN": [
+     "in-japan-military-independence-1890",
+     "in-japan-modernisation",
+     "in-nationalism-debate",
+     "in-perry-expedition-1853",
+     "in-postwar-economic-miracle-and-environmental-movement",
+     "in-tokugawa-political-economy"
+    ],
+    "JP": [
+     "jp-18th-century-asian-trade",
+     "jp-ancient-state-formation",
+     "jp-buddhism-korea-to-japan",
+     "jp-cold-war-economic-growth",
+     "jp-cold-war-end-55-system",
+     "jp-cold-war-korean-war",
+     "jp-globalization-challenges",
+     "jp-great-depression-fascism",
+     "jp-great-east-japan-earthquake",
+     "jp-hideyoshi-land-sword-hunt",
+     "jp-hideyoshi-unification",
+     "jp-high-economic-growth-olympics",
+     "jp-industrial-revolution-and-opening",
+     "jp-jomon-yayoi-shift",
+     "jp-kinsei-bakuhan-order",
+     "jp-kyoho-reforms",
+     "jp-mass-society-wwi",
+     "jp-medieval-warrior-age",
+     "jp-meiji-reforms",
+     "jp-meiji-restoration-kaisetsu",
+     "jp-meiji-restoration-nihonshi-tankyu",
+     "jp-momoyama-culture",
+     "jp-mongol-empire-network",
+     "jp-nisshin-nichiro-senso",
+     "jp-occupation-reforms",
+     "jp-onin-war-gekokujo",
+     "jp-perry-opening",
+     "jp-postwar-reconstruction",
+     "jp-postwar-reforms-constitution",
+     "jp-rice-riots",
+     "jp-road-to-wwii",
+     "jp-san-francisco-peace-treaty",
+     "jp-sword-hunt-land-survey",
+     "jp-taisho-democracy-mass-society",
+     "jp-taketori-origin",
+     "jp-universal-suffrage-peace-preservation",
+     "jp-world-war-i-total-war",
+     "jp-world-war-two-atomic-bomb"
+    ],
+    "SG": [
+     "sg-militarist-japan-1920s-1930s",
+     "sg-militarist-japan-rise"
+    ],
+    "US": [
+     "us-child-labor-laws-family-reshaping",
+     "us-dollar-diplomacy",
+     "us-dueling-voices-women-china-japan",
+     "us-great-depression-global-response-1930s",
+     "us-japan-christianity-sakoku",
+     "us-japan-militarism-manchuria-1918-1933",
+     "us-japan-three-unifiers",
+     "us-mass-culture-new-woman-1920s",
+     "us-meiji-restoration-japan",
+     "us-total-war-home-fronts-1939-1945",
+     "us-western-view-of-japan-1920s",
+     "us-wh-exporting-american-culture-globalization",
+     "us-wh-hiroshima-nagasaki-bombing-decision",
+     "us-wh-human-toll-of-world-war-ii",
+     "us-wh-japan-buddhism-state-religion",
+     "us-wh-mongol-invasions-japan-kamikaze",
+     "us-wh-occupation-japan-macarthur-democratization",
+     "us-wh-samurai-kamakura-shogunate",
+     "us-wh-taika-reforms-nara-capital",
+     "us-wh-tale-of-genji-heian",
+     "us-wh-us-japan-trade-tensions-1980s",
+     "us-wh2-asian-diaspora-indians-in-fiji",
+     "us-wh2-japan-debt-bondage-daughters",
+     "us-women-mobilized-comfort-women-1939-1945",
+     "us-womens-suffrage-worldwide-1918-1930s",
+     "us-working-day-long-hours",
+     "us-yamato-queen-himiko"
+    ]
+   },
+   "lanes": 7,
+   "wikidata": "Q17",
    "wikidata_verified": true,
    "coord_source": "wikidata"
   },
@@ -4032,7 +4343,8 @@
      "us-wh2-arab-revolt-sykes-picot-balfour"
     ]
    },
-   "lanes": 7
+   "lanes": 7,
+   "wikidata_searched": true
   },
   {
    "id": "russia",
@@ -4414,72 +4726,8 @@
     ]
    },
    "lanes": 6,
+   "wikidata_searched": true,
    "coord_source": "model"
-  },
-  {
-   "id": "asia",
-   "canonical_en": "Asia",
-   "kind": "region",
-   "modern_country": null,
-   "ancient_names": [],
-   "lat": 43.681,
-   "lon": 87.331,
-   "surface_forms": {
-    "CN": [
-     "Asia"
-    ],
-    "FR": [
-     "Asia",
-     "Asie"
-    ],
-    "IN": [
-     "Asia"
-    ],
-    "JP": [
-     "Asia"
-    ],
-    "MX": [
-     "Asia"
-    ],
-    "US": [
-     "Asia"
-    ]
-   },
-   "events": {
-    "CN": [
-     "cn-wwi-awakening",
-     "cn-wwii-colonial-collapse"
-    ],
-    "FR": [
-     "fr-bilan-humain",
-     "fr-silver-circulation-16c"
-    ],
-    "IN": [
-     "in-modern-human-origins-debate"
-    ],
-    "JP": [
-     "jp-cold-war-economic-growth",
-     "jp-world-war-i-total-war",
-     "jp-world-war-two-atomic-bomb",
-     "jp-wwii-nuclear-devastation"
-    ],
-    "MX": [
-     "mx-imperialismo-colonialismo"
-    ],
-    "US": [
-     "us-black-death-pandemic",
-     "us-civilizing-mission-imperialism-ideology",
-     "us-columbian-exchange-disease-plants-animals",
-     "us-imperialism-motives-raw-materials-markets",
-     "us-out-of-africa-migration",
-     "us-technological-means-imperialism",
-     "us-wh-bandung-conference-non-aligned-movement"
-    ]
-   },
-   "lanes": 6,
-   "wikidata": "Q48",
-   "wikidata_verified": true,
-   "coord_source": "wikidata"
   },
   {
    "id": "austria",
@@ -4607,7 +4855,74 @@
     ]
    },
    "lanes": 6,
+   "wikidata_searched": true,
    "coord_source": "model"
+  },
+  {
+   "id": "cuba",
+   "canonical_en": "Cuba",
+   "kind": "country",
+   "modern_country": "CU",
+   "ancient_names": [],
+   "lat": 22,
+   "lon": -79.5,
+   "surface_forms": {
+    "CN": [
+     "Cuba"
+    ],
+    "FR": [
+     "Cuba"
+    ],
+    "JP": [
+     "Cuba"
+    ],
+    "MX": [
+     "Cuba"
+    ],
+    "SG": [
+     "Cuba"
+    ],
+    "US": [
+     "Cuba"
+    ]
+   },
+   "events": {
+    "CN": [
+     "cn-chinese-coolies-america-oceania",
+     "cn-cuban-missile-crisis"
+    ],
+    "FR": [
+     "fr-cuban-missile-crisis-1962"
+    ],
+    "JP": [
+     "jp-cuban-missile-crisis"
+    ],
+    "MX": [
+     "mx-cuban-revolution-missile-crisis",
+     "mx-spanish-american-war"
+    ],
+    "SG": [
+     "sg-cuban-missile-crisis",
+     "sg-h1-cuban-missile-crisis",
+     "sg-h2p-cuban-missile-crisis",
+     "sg-korean-war-cuban-missile-crisis-8838"
+    ],
+    "US": [
+     "us-columbus-transatlantic-voyages-1492",
+     "us-cuba-bay-of-pigs-missile-crisis",
+     "us-filibustering-cuba",
+     "us-spanish-american-war-1898",
+     "us-wh-bay-of-pigs-invasion-cuba",
+     "us-wh-cia-kgb-espionage-covert-action",
+     "us-wh-cuban-missile-crisis-nuclear-brink",
+     "us-wh-haitian-revolution-aftermath-atlantic-shockwaves",
+     "us-wh2-spanish-american-war-1898"
+    ]
+   },
+   "lanes": 6,
+   "wikidata": "Q241",
+   "wikidata_verified": true,
+   "coord_source": "wikidata"
   },
   {
    "id": "damascus",
@@ -4787,7 +5102,8 @@
      "us-indus-urbanization"
     ]
    },
-   "lanes": 6
+   "lanes": 6,
+   "wikidata_searched": true
   },
   {
    "id": "iraq",
@@ -4856,146 +5172,72 @@
    "coord_source": "wikidata"
   },
   {
-   "id": "japan",
-   "canonical_en": "Japan",
-   "kind": "country",
+   "id": "korea",
+   "canonical_en": "Korea",
+   "kind": "region",
    "modern_country": "JP",
-   "ancient_names": [
-    "Wa",
-    "Occupation",
-    "Nippon",
-    "Nihon"
-   ],
-   "lat": 35,
-   "lon": 136,
+   "ancient_names": [],
+   "lat": null,
+   "lon": null,
    "surface_forms": {
     "CN": [
-     "Japan"
-    ],
-    "ET": [
-     "Japan"
+     "Korea",
+     "Korea (Joseon)",
+     "Korean Peninsula"
     ],
     "FR": [
-     "Japan"
+     "Korea"
     ],
     "IN": [
-     "Japan"
+     "Korea",
+     "Korean Peninsula"
     ],
     "JP": [
-     "Japan",
-     "Japan (received from Baekje)",
-     "Japan nationwide",
-     "Japan under Allied occupation",
-     "nationwide Japan",
-     "安土・京都・大坂など",
-     "日本",
-     "日本 (Japan)",
-     "日本全国",
-     "日本列島"
+     "Korea",
+     "Korea (朝鮮)"
+    ],
+    "SG": [
+     "Korea"
     ],
     "US": [
-     "Japan",
-     "Japan (Honshu, Kyushu, etc.)"
+     "Korea",
+     "Korea; Hall of Worthies"
     ]
    },
    "events": {
     "CN": [
-     "cn-capitalism-expands-1861-1871",
      "cn-chinese-culture-east-asia",
-     "cn-fascism-rise",
      "cn-japan-korea-chinese-model-imjin-war",
-     "cn-modern-agricultural-mechanization",
-     "cn-tea-trade-culture",
-     "cn-xuanzang-jianzhen-pilgrimage"
-    ],
-    "ET": [
-     "et-rise-of-fascism-and-nazism"
+     "cn-korean-war",
+     "cn-sino-japanese-war-1894",
+     "cn-wwii-colonial-collapse"
     ],
     "FR": [
-     "fr-first-oil-shock"
+     "fr-korean-war-1950"
     ],
     "IN": [
-     "in-japan-military-independence-1890",
-     "in-japan-modernisation",
-     "in-nationalism-debate",
-     "in-perry-expedition-1853",
-     "in-postwar-economic-miracle-and-environmental-movement",
-     "in-tokugawa-political-economy"
+     "in-korea-japanese-annexation",
+     "in-korean-war"
     ],
     "JP": [
-     "jp-18th-century-asian-trade",
-     "jp-ancient-state-formation",
-     "jp-buddhism-korea-to-japan",
-     "jp-cold-war-economic-growth",
-     "jp-cold-war-end-55-system",
-     "jp-cold-war-korean-war",
-     "jp-globalization-challenges",
-     "jp-great-depression-fascism",
-     "jp-great-east-japan-earthquake",
-     "jp-hideyoshi-land-sword-hunt",
-     "jp-hideyoshi-unification",
-     "jp-high-economic-growth-olympics",
-     "jp-industrial-revolution-and-opening",
-     "jp-jomon-yayoi-shift",
-     "jp-kinsei-bakuhan-order",
-     "jp-kyoho-reforms",
-     "jp-mass-society-wwi",
-     "jp-medieval-warrior-age",
-     "jp-meiji-reforms",
-     "jp-meiji-restoration-kaisetsu",
-     "jp-meiji-restoration-nihonshi-tankyu",
-     "jp-momoyama-culture",
-     "jp-mongol-empire-network",
+     "jp-march-first-movement",
      "jp-nisshin-nichiro-senso",
-     "jp-occupation-reforms",
-     "jp-onin-war-gekokujo",
-     "jp-perry-opening",
-     "jp-postwar-reconstruction",
-     "jp-postwar-reforms-constitution",
-     "jp-rice-riots",
-     "jp-road-to-wwii",
-     "jp-san-francisco-peace-treaty",
-     "jp-sword-hunt-land-survey",
-     "jp-taisho-democracy-mass-society",
-     "jp-taketori-origin",
-     "jp-universal-suffrage-peace-preservation",
-     "jp-world-war-i-total-war",
-     "jp-world-war-two-atomic-bomb"
+     "jp-washington-system"
+    ],
+    "SG": [
+     "sg-korean-war-china-role",
+     "sg-korean-war-communist-china"
     ],
     "US": [
-     "us-child-labor-laws-family-reshaping",
-     "us-dollar-diplomacy",
-     "us-dueling-voices-women-china-japan",
-     "us-great-depression-global-response-1930s",
-     "us-japan-christianity-sakoku",
-     "us-japan-militarism-manchuria-1918-1933",
-     "us-japan-three-unifiers",
-     "us-mass-culture-new-woman-1920s",
-     "us-meiji-restoration-japan",
-     "us-total-war-home-fronts-1939-1945",
-     "us-western-view-of-japan-1920s",
-     "us-wh-exporting-american-culture-globalization",
-     "us-wh-hiroshima-nagasaki-bombing-decision",
-     "us-wh-human-toll-of-world-war-ii",
-     "us-wh-japan-buddhism-state-religion",
-     "us-wh-mongol-invasions-japan-kamikaze",
-     "us-wh-occupation-japan-macarthur-democratization",
-     "us-wh-samurai-kamakura-shogunate",
-     "us-wh-taika-reforms-nara-capital",
-     "us-wh-tale-of-genji-heian",
-     "us-wh-us-japan-trade-tensions-1980s",
-     "us-wh2-asian-diaspora-indians-in-fiji",
-     "us-wh2-japan-debt-bondage-daughters",
-     "us-women-mobilized-comfort-women-1939-1945",
-     "us-womens-suffrage-worldwide-1918-1930s",
-     "us-working-day-long-hours",
-     "us-yamato-queen-himiko"
+     "us-korea-joseon-culture-sejong",
+     "us-wh-korea-silla-unification",
+     "us-wh-korean-war-proxy-conflict",
+     "us-wh2-first-sino-japanese-war-1894",
+     "us-women-mobilized-comfort-women-1939-1945"
     ]
    },
    "lanes": 6,
-   "wikidata": "Q17",
-   "wikidata_verified": true,
-   "coord_source": "wikidata"
+   "wikidata_searched": true
   },
   {
    "id": "ottoman-empire",
@@ -5186,6 +5428,139 @@
    },
    "lanes": 6,
    "wikidata": "Q11194",
+   "wikidata_verified": true,
+   "coord_source": "wikidata"
+  },
+  {
+   "id": "taiwan",
+   "canonical_en": "Taiwan",
+   "kind": "country",
+   "modern_country": "TW",
+   "ancient_names": [
+    "Formosa"
+   ],
+   "lat": 24,
+   "lon": 121,
+   "surface_forms": {
+    "CN": [
+     "Taiwan"
+    ],
+    "FR": [
+     "Taiwan",
+     "Taiwan (Formosa)"
+    ],
+    "IN": [
+     "Taiwan"
+    ],
+    "JP": [
+     "Taiwan",
+     "台湾 (Taiwan)"
+    ],
+    "SG": [
+     "Taiwan"
+    ],
+    "US": [
+     "Taiwan"
+    ]
+   },
+   "events": {
+    "CN": [
+     "cn-qi-jiguang-anti-wokou",
+     "cn-qing-territorial-consolidation",
+     "cn-wwii-colonial-collapse"
+    ],
+    "FR": [
+     "fr-china-manchuria-formosa-1945",
+     "fr-prc-founding-1949"
+    ],
+    "IN": [
+     "in-taiwan-story"
+    ],
+    "JP": [
+     "jp-chinese-civil-war-and-founding-of-prc",
+     "jp-ming-qing-kaikin",
+     "jp-nisshin-nichiro-senso",
+     "jp-sino-japanese-war"
+    ],
+    "SG": [
+     "sg-china-us-relations-8838"
+    ],
+    "US": [
+     "us-wh-seato-taiwan-strait-crises",
+     "us-wh2-first-sino-japanese-war-1894"
+    ]
+   },
+   "lanes": 6,
+   "wikidata": "Q865",
+   "wikidata_verified": true,
+   "coord_source": "wikidata"
+  },
+  {
+   "id": "vietnam",
+   "canonical_en": "Vietnam",
+   "kind": "country",
+   "modern_country": "VN",
+   "ancient_names": [
+    "French Indochina",
+    "Đại Việt"
+   ],
+   "lat": 16,
+   "lon": 108,
+   "surface_forms": {
+    "CN": [
+     "Vietnam"
+    ],
+    "FR": [
+     "French Indochina (Vietnam)",
+     "Vietnam"
+    ],
+    "JP": [
+     "Vietnam"
+    ],
+    "MX": [
+     "Vietnam"
+    ],
+    "SG": [
+     "Vietnam"
+    ],
+    "US": [
+     "Vietnam"
+    ]
+   },
+   "events": {
+    "CN": [
+     "cn-chinese-culture-east-asia"
+    ],
+    "FR": [
+     "fr-decolonization-wave-1945-1962",
+     "fr-degaulle-china-soviet-outreach",
+     "fr-indochina-vietnam-wars"
+    ],
+    "JP": [
+     "jp-wwii-outbreak"
+    ],
+    "MX": [
+     "mx-vietnam-war"
+    ],
+    "SG": [
+     "sg-h1-second-indochina-war",
+     "sg-h1-third-indochina-war",
+     "sg-second-indochina-war-8838",
+     "sg-usec-vietnam-war",
+     "sg-vietnam-war",
+     "sg-vietnam-war-china-context",
+     "sg-vietnam-war-communist-china"
+    ],
+    "US": [
+     "us-trung-sisters-rebellion",
+     "us-wh-cia-kgb-espionage-covert-action",
+     "us-wh-diem-ngo-dinh-south-vietnam-dictatorship",
+     "us-wh-gulf-of-tonkin-escalation-vietnam",
+     "us-wh-vietnam-war-ho-chi-minh-independence"
+    ]
+   },
+   "lanes": 6,
+   "wikidata": "Q881",
    "wikidata_verified": true,
    "coord_source": "wikidata"
   },
@@ -5641,61 +6016,54 @@
    "coord_source": "wikidata"
   },
   {
-   "id": "cuba",
-   "canonical_en": "Cuba",
-   "kind": "country",
-   "modern_country": "CU",
+   "id": "eastern-europe",
+   "canonical_en": "Eastern Europe",
+   "kind": "region",
+   "modern_country": null,
    "ancient_names": [],
-   "lat": 22,
-   "lon": -79.5,
+   "lat": null,
+   "lon": null,
    "surface_forms": {
     "CN": [
-     "Cuba"
+     "Eastern Europe"
     ],
-    "FR": [
-     "Cuba"
-    ],
-    "JP": [
-     "Cuba"
+    "ET": [
+     "Eastern Europe"
     ],
     "MX": [
-     "Cuba"
+     "Eastern Europe"
+    ],
+    "SG": [
+     "Eastern Europe"
     ],
     "US": [
-     "Cuba"
+     "Eastern Europe"
     ]
    },
    "events": {
     "CN": [
-     "cn-chinese-coolies-america-oceania",
-     "cn-cuban-missile-crisis"
+     "cn-mongol-west"
     ],
-    "FR": [
-     "fr-cuban-missile-crisis-1962"
-    ],
-    "JP": [
-     "jp-cuban-missile-crisis"
+    "ET": [
+     "et-collapse-of-ussr"
     ],
     "MX": [
-     "mx-cuban-revolution-missile-crisis",
-     "mx-spanish-american-war"
+     "mx-fall-of-berlin-wall"
+    ],
+    "SG": [
+     "sg-end-cold-war",
+     "sg-h1-end-cold-war",
+     "sg-h2p-end-cold-war"
     ],
     "US": [
-     "us-columbus-transatlantic-voyages-1492",
-     "us-cuba-bay-of-pigs-missile-crisis",
-     "us-filibustering-cuba",
-     "us-spanish-american-war-1898",
-     "us-wh-bay-of-pigs-invasion-cuba",
-     "us-wh-cia-kgb-espionage-covert-action",
-     "us-wh-cuban-missile-crisis-nuclear-brink",
-     "us-wh-haitian-revolution-aftermath-atlantic-shockwaves",
-     "us-wh2-spanish-american-war-1898"
+     "us-berlin-wall-fall",
+     "us-nazi-soviet-pact-invasion-poland-1939",
+     "us-wh-cold-war-propaganda-cultural-rivalry",
+     "us-wh-iron-curtain-soviet-sphere"
     ]
    },
    "lanes": 5,
-   "wikidata": "Q241",
-   "wikidata_verified": true,
-   "coord_source": "wikidata"
+   "wikidata_searched": true
   },
   {
    "id": "indian-ocean",
@@ -5909,66 +6277,6 @@
    "coord_source": "wikidata"
   },
   {
-   "id": "korea",
-   "canonical_en": "Korea",
-   "kind": "region",
-   "modern_country": "JP",
-   "ancient_names": [],
-   "lat": null,
-   "lon": null,
-   "surface_forms": {
-    "CN": [
-     "Korea",
-     "Korea (Joseon)",
-     "Korean Peninsula"
-    ],
-    "FR": [
-     "Korea"
-    ],
-    "IN": [
-     "Korea",
-     "Korean Peninsula"
-    ],
-    "JP": [
-     "Korea",
-     "Korea (朝鮮)"
-    ],
-    "US": [
-     "Korea",
-     "Korea; Hall of Worthies"
-    ]
-   },
-   "events": {
-    "CN": [
-     "cn-chinese-culture-east-asia",
-     "cn-japan-korea-chinese-model-imjin-war",
-     "cn-korean-war",
-     "cn-sino-japanese-war-1894",
-     "cn-wwii-colonial-collapse"
-    ],
-    "FR": [
-     "fr-korean-war-1950"
-    ],
-    "IN": [
-     "in-korea-japanese-annexation",
-     "in-korean-war"
-    ],
-    "JP": [
-     "jp-march-first-movement",
-     "jp-nisshin-nichiro-senso",
-     "jp-washington-system"
-    ],
-    "US": [
-     "us-korea-joseon-culture-sejong",
-     "us-wh-korea-silla-unification",
-     "us-wh-korean-war-proxy-conflict",
-     "us-wh2-first-sino-japanese-war-1894",
-     "us-women-mobilized-comfort-women-1939-1945"
-    ]
-   },
-   "lanes": 5
-  },
-  {
    "id": "manchuria",
    "canonical_en": "Manchuria",
    "kind": "region",
@@ -6018,7 +6326,8 @@
      "us-xianbei-northern-wei"
     ]
    },
-   "lanes": 5
+   "lanes": 5,
+   "wikidata_searched": true
   },
   {
    "id": "new-york",
@@ -6257,7 +6566,8 @@
      "us-muhammad-ghur-delhi-sultanate"
     ]
    },
-   "lanes": 5
+   "lanes": 5,
+   "wikidata_searched": true
   },
   {
    "id": "persian-gulf",
@@ -6580,60 +6890,66 @@
    "coord_source": "wikidata"
   },
   {
-   "id": "taiwan",
-   "canonical_en": "Taiwan",
-   "kind": "country",
-   "modern_country": "TW",
-   "ancient_names": [
-    "Formosa"
-   ],
-   "lat": 24,
-   "lon": 121,
+   "id": "southeast-asia",
+   "canonical_en": "Southeast Asia",
+   "kind": "region",
+   "modern_country": null,
+   "ancient_names": [],
+   "lat": 12,
+   "lon": 105.1,
    "surface_forms": {
     "CN": [
-     "Taiwan"
+     "Southeast Asia"
     ],
-    "FR": [
-     "Taiwan",
-     "Taiwan (Formosa)"
-    ],
-    "IN": [
-     "Taiwan"
+    "GR": [
+     "Southeast Asia"
     ],
     "JP": [
-     "Taiwan",
-     "台湾 (Taiwan)"
+     "Southeast Asia",
+     "東南アジア (Southeast Asia)",
+     "東南アジアの港市 (the port cities of Southeast Asia)",
+     "東南アジア海域 (maritime Southeast Asia)"
+    ],
+    "SG": [
+     "Southeast Asia"
     ],
     "US": [
-     "Taiwan"
+     "Southeast Asia"
     ]
    },
    "events": {
     "CN": [
-     "cn-qi-jiguang-anti-wokou",
-     "cn-qing-territorial-consolidation",
-     "cn-wwii-colonial-collapse"
+     "cn-maize-sweet-potato-ming-qing-china",
+     "cn-refugees-modern-world",
+     "cn-zheng-he",
+     "cn-zheng-he-voyages-liang-qichao"
     ],
-    "FR": [
-     "fr-china-manchuria-formosa-1945",
-     "fr-prc-founding-1949"
-    ],
-    "IN": [
-     "in-taiwan-story"
+    "GR": [
+     "gr-japanese-expansion"
     ],
     "JP": [
-     "jp-chinese-civil-war-and-founding-of-prc",
-     "jp-ming-qing-kaikin",
-     "jp-nisshin-nichiro-senso",
-     "jp-sino-japanese-war"
+     "jp-18th-century-asian-trade",
+     "jp-asia-africa-independence",
+     "jp-asia-maritime-trade-silver",
+     "jp-early-modern-asian-empires",
+     "jp-southeast-asia-trade"
+    ],
+    "SG": [
+     "sg-2174-cold-war-decolonisation-sea",
+     "sg-2174-european-control-sea",
+     "sg-asean-cold-war-8838",
+     "sg-early-trading-networks-china-connections",
+     "sg-h2-asean-regional-order",
+     "sg-independent-nation-survival-regional-tensions"
     ],
     "US": [
+     "us-islamic-trade-networks-sufi-expansion",
      "us-wh-seato-taiwan-strait-crises",
-     "us-wh2-first-sino-japanese-war-1894"
+     "us-zheng-he-voyages"
     ]
    },
    "lanes": 5,
-   "wikidata": "Q865",
+   "wikidata": "Q11708",
    "wikidata_verified": true,
    "coord_source": "wikidata"
   },
@@ -6754,63 +7070,6 @@
    },
    "lanes": 5,
    "wikidata": "Q1741",
-   "wikidata_verified": true,
-   "coord_source": "wikidata"
-  },
-  {
-   "id": "vietnam",
-   "canonical_en": "Vietnam",
-   "kind": "country",
-   "modern_country": "VN",
-   "ancient_names": [
-    "French Indochina",
-    "Đại Việt"
-   ],
-   "lat": 16,
-   "lon": 108,
-   "surface_forms": {
-    "CN": [
-     "Vietnam"
-    ],
-    "FR": [
-     "French Indochina (Vietnam)",
-     "Vietnam"
-    ],
-    "JP": [
-     "Vietnam"
-    ],
-    "MX": [
-     "Vietnam"
-    ],
-    "US": [
-     "Vietnam"
-    ]
-   },
-   "events": {
-    "CN": [
-     "cn-chinese-culture-east-asia"
-    ],
-    "FR": [
-     "fr-decolonization-wave-1945-1962",
-     "fr-degaulle-china-soviet-outreach",
-     "fr-indochina-vietnam-wars"
-    ],
-    "JP": [
-     "jp-wwii-outbreak"
-    ],
-    "MX": [
-     "mx-vietnam-war"
-    ],
-    "US": [
-     "us-trung-sisters-rebellion",
-     "us-wh-cia-kgb-espionage-covert-action",
-     "us-wh-diem-ngo-dinh-south-vietnam-dictatorship",
-     "us-wh-gulf-of-tonkin-escalation-vietnam",
-     "us-wh-vietnam-war-ho-chi-minh-independence"
-    ]
-   },
-   "lanes": 5,
-   "wikidata": "Q881",
    "wikidata_verified": true,
    "coord_source": "wikidata"
   },
@@ -6974,7 +7233,8 @@
      "us-ice-age-migration"
     ]
    },
-   "lanes": 5
+   "lanes": 5,
+   "wikidata_searched": true
   },
   {
    "id": "aegean-sea",
@@ -7015,6 +7275,7 @@
     ]
    },
    "lanes": 4,
+   "wikidata_searched": true,
    "coord_source": "model"
   },
   {
@@ -7156,6 +7417,7 @@
     ]
    },
    "lanes": 4,
+   "wikidata_searched": true,
    "coord_source": "model"
   },
   {
@@ -7312,7 +7574,8 @@
      "us-wwi-home-front-economy"
     ]
    },
-   "lanes": 4
+   "lanes": 4,
+   "wikidata_searched": true
   },
   {
    "id": "byzantine-empire",
@@ -7406,6 +7669,7 @@
     ]
    },
    "lanes": 4,
+   "wikidata_searched": true,
    "coord_source": "model"
   },
   {
@@ -7456,47 +7720,6 @@
    "wikidata": "Q27407",
    "wikidata_verified": true,
    "coord_source": "wikidata"
-  },
-  {
-   "id": "eastern-europe",
-   "canonical_en": "Eastern Europe",
-   "kind": "region",
-   "modern_country": null,
-   "ancient_names": [],
-   "lat": null,
-   "lon": null,
-   "surface_forms": {
-    "CN": [
-     "Eastern Europe"
-    ],
-    "ET": [
-     "Eastern Europe"
-    ],
-    "MX": [
-     "Eastern Europe"
-    ],
-    "US": [
-     "Eastern Europe"
-    ]
-   },
-   "events": {
-    "CN": [
-     "cn-mongol-west"
-    ],
-    "ET": [
-     "et-collapse-of-ussr"
-    ],
-    "MX": [
-     "mx-fall-of-berlin-wall"
-    ],
-    "US": [
-     "us-berlin-wall-fall",
-     "us-nazi-soviet-pact-invasion-poland-1939",
-     "us-wh-cold-war-propaganda-cultural-rivalry",
-     "us-wh-iron-curtain-soviet-sphere"
-    ]
-   },
-   "lanes": 4
   },
   {
    "id": "ethiopia",
@@ -7612,6 +7835,71 @@
    "coord_source": "model"
   },
   {
+   "id": "global",
+   "canonical_en": "Global",
+   "kind": "region",
+   "modern_country": null,
+   "ancient_names": [],
+   "lat": null,
+   "lon": null,
+   "surface_forms": {
+    "CN": [
+     "Britain; later Europe, the Americas, and China",
+     "China; Rome (UN Food and Agriculture Organization), global",
+     "China; the Moon's far side; Mariana Trench",
+     "Europe, the Americas, Africa, Asia",
+     "Global",
+     "Global, with emphasis on China",
+     "Global, with emphasis on China's Belt and Road Initiative",
+     "Global, with named examples of Syria and the DRC",
+     "Global: US, EU, Russia, Japan, China, developing countries",
+     "global"
+    ],
+    "MX": [
+     "Europe and the Americas",
+     "Global (North America, Asia, Africa, Latin America)",
+     "Global, with emphasis on the Western tradition"
+    ],
+    "SG": [
+     "Global",
+     "Global, particularly Europe"
+    ],
+    "US": [
+     "global range"
+    ]
+   },
+   "events": {
+    "CN": [
+     "cn-community-shared-future",
+     "cn-economic-globalization",
+     "cn-factory-system-industrial-revolution",
+     "cn-food-security-achievement",
+     "cn-global-challenges",
+     "cn-peace-development-era-theme",
+     "cn-post-cold-war-multipolarization",
+     "cn-social-informatization-culture-diversity",
+     "cn-space-deep-sea-achievements",
+     "cn-world-market-colonial-formation",
+     "cn-wwii-outbreak-course",
+     "cn-yalta-un"
+    ],
+    "MX": [
+     "mx-evolucion-novela-movimientos",
+     "mx-globalization-inequality",
+     "mx-novela-expresion-artistica-social"
+    ],
+    "SG": [
+     "sg-cold-war-end-8838",
+     "sg-historiographical-paradigm-shift"
+    ],
+    "US": [
+     "us-evolution-homo-erectus-care"
+    ]
+   },
+   "lanes": 4,
+   "wikidata_searched": true
+  },
+  {
    "id": "harappa",
    "canonical_en": "Harappa",
    "kind": "landmark",
@@ -7690,7 +7978,8 @@
      "us-wh-vietnam-war-ho-chi-minh-independence"
     ]
    },
-   "lanes": 4
+   "lanes": 4,
+   "wikidata_searched": true
   },
   {
    "id": "islamic-world",
@@ -7737,7 +8026,63 @@
      "us-wh-enlightenment-scientific-revolution-foundations"
     ]
    },
-   "lanes": 4
+   "lanes": 4,
+   "wikidata_searched": true
+  },
+  {
+   "id": "korean-peninsula",
+   "canonical_en": "Korean Peninsula",
+   "kind": "region",
+   "modern_country": "JP",
+   "ancient_names": [],
+   "lat": null,
+   "lon": null,
+   "surface_forms": {
+    "JP": [
+     "Korean Peninsula",
+     "Korean Peninsula (Goguryeo, Baekje, Silla)",
+     "朝鮮半島",
+     "朝鮮半島 (Korean peninsula)",
+     "朝鮮半島 (the Korean peninsula)"
+    ],
+    "MX": [
+     "Korean peninsula"
+    ],
+    "SG": [
+     "Korean Peninsula"
+    ],
+    "US": [
+     "Korean Peninsula",
+     "Korean peninsula"
+    ]
+   },
+   "events": {
+    "JP": [
+     "jp-buddhism-korea-to-japan",
+     "jp-chosen-tsushinshi",
+     "jp-cold-war-korean-war",
+     "jp-korean-invasion",
+     "jp-sino-japanese-war",
+     "jp-yamato-kingship-kofun"
+    ],
+    "MX": [
+     "mx-korean-war"
+    ],
+    "SG": [
+     "sg-h1-korean-war",
+     "sg-h2-korean-war",
+     "sg-korean-war-cuban-missile-crisis-8838",
+     "sg-usec-korean-war"
+    ],
+    "US": [
+     "us-goguryeo-gwanggaeto-expansion",
+     "us-korean-war",
+     "us-silla-unification-korea",
+     "us-wh-korean-war-proxy-conflict"
+    ]
+   },
+   "lanes": 4,
+   "wikidata_searched": true
   },
   {
    "id": "kyoto",
@@ -8061,6 +8406,75 @@
    "coord_source": "wikidata"
   },
   {
+   "id": "new-york-city",
+   "canonical_en": "New York City",
+   "kind": "city",
+   "modern_country": "US",
+   "ancient_names": [
+    "New York"
+   ],
+   "lat": 40.713,
+   "lon": -74.006,
+   "surface_forms": {
+    "FR": [
+     "New York City; Washington, D.C.; Shanksville, Pennsylvania, USA",
+     "New York, United States"
+    ],
+    "GR": [
+     "New York City, USA; Washington, D.C., USA"
+    ],
+    "SG": [
+     "New York City, USA"
+    ],
+    "US": [
+     "New York / Global",
+     "New York City",
+     "New York City (American Museum)",
+     "New York City, NY",
+     "New York City, United Nations"
+    ]
+   },
+   "events": {
+    "FR": [
+     "fr-911-attacks-2001",
+     "fr-wall-street-crash-1929"
+    ],
+    "GR": [
+     "gr-9-11-terrorist-attacks"
+    ],
+    "SG": [
+     "sg-join-un"
+    ],
+    "US": [
+     "us-9-11-attacks",
+     "us-edison-light-bulb-1879",
+     "us-failure-relief",
+     "us-feejee-mermaid",
+     "us-five-points-slum",
+     "us-jacob-riis-photography",
+     "us-new-immigration-ellis-island",
+     "us-new-york-conspiracy-trials-1741",
+     "us-nyc-draft-riots",
+     "us-pentagon-papers-1971",
+     "us-sadie-frowne-arrival",
+     "us-settlement-house-movement",
+     "us-skidmore-workingmens-party",
+     "us-stamp-act-congress-1765",
+     "us-triangle-shirtwaist",
+     "us-un-human-rights-declaration",
+     "us-un-human-rights-declarations",
+     "us-urbanization-technologies",
+     "us-wh-911-attacks-war-on-terror",
+     "us-wh-rana-plaza-triangle-fire-sweatshops",
+     "us-wh-smallpox-eradication-aids-crisis"
+    ]
+   },
+   "lanes": 4,
+   "wikidata": "Q60",
+   "wikidata_verified": true,
+   "coord_source": "wikidata"
+  },
+  {
    "id": "nishapur",
    "canonical_en": "Nishapur",
    "kind": "city",
@@ -8282,59 +8696,6 @@
    "coord_source": "wikidata"
   },
   {
-   "id": "southeast-asia",
-   "canonical_en": "Southeast Asia",
-   "kind": "region",
-   "modern_country": null,
-   "ancient_names": [],
-   "lat": 12,
-   "lon": 105.1,
-   "surface_forms": {
-    "CN": [
-     "Southeast Asia"
-    ],
-    "GR": [
-     "Southeast Asia"
-    ],
-    "JP": [
-     "Southeast Asia",
-     "東南アジア (Southeast Asia)",
-     "東南アジアの港市 (the port cities of Southeast Asia)",
-     "東南アジア海域 (maritime Southeast Asia)"
-    ],
-    "US": [
-     "Southeast Asia"
-    ]
-   },
-   "events": {
-    "CN": [
-     "cn-maize-sweet-potato-ming-qing-china",
-     "cn-refugees-modern-world",
-     "cn-zheng-he",
-     "cn-zheng-he-voyages-liang-qichao"
-    ],
-    "GR": [
-     "gr-japanese-expansion"
-    ],
-    "JP": [
-     "jp-18th-century-asian-trade",
-     "jp-asia-africa-independence",
-     "jp-asia-maritime-trade-silver",
-     "jp-early-modern-asian-empires",
-     "jp-southeast-asia-trade"
-    ],
-    "US": [
-     "us-islamic-trade-networks-sufi-expansion",
-     "us-wh-seato-taiwan-strait-crises",
-     "us-zheng-he-voyages"
-    ]
-   },
-   "lanes": 4,
-   "wikidata": "Q11708",
-   "wikidata_verified": true,
-   "coord_source": "wikidata"
-  },
-  {
    "id": "sparta",
    "canonical_en": "Sparta",
    "kind": "city",
@@ -8420,7 +8781,8 @@
      "us-cuneiform-invention"
     ]
    },
-   "lanes": 4
+   "lanes": 4,
+   "wikidata_searched": true
   },
   {
    "id": "thirteen-colonies",
@@ -8749,6 +9111,7 @@
     ]
    },
    "lanes": 4,
+   "wikidata_searched": true,
    "coord_source": "model"
   },
   {
@@ -9000,6 +9363,7 @@
     ]
    },
    "lanes": 3,
+   "wikidata_searched": true,
    "coord_source": "model"
   },
   {
@@ -9076,7 +9440,8 @@
      "us-wh2-tilak-swadeshi-1905"
     ]
    },
-   "lanes": 3
+   "lanes": 3,
+   "wikidata_searched": true
   },
   {
    "id": "black-sea",
@@ -9194,6 +9559,44 @@
    "coord_source": "wikidata"
   },
   {
+   "id": "cambodia",
+   "canonical_en": "Cambodia",
+   "kind": "country",
+   "modern_country": "KH",
+   "ancient_names": [
+    "Khmer Empire"
+   ],
+   "lat": 12.5,
+   "lon": 105,
+   "surface_forms": {
+    "FR": [
+     "Cambodia"
+    ],
+    "SG": [
+     "Cambodia"
+    ],
+    "US": [
+     "Cambodia"
+    ]
+   },
+   "events": {
+    "FR": [
+     "fr-indochina-vietnam-wars"
+    ],
+    "SG": [
+     "sg-h1-second-indochina-war",
+     "sg-h1-third-indochina-war"
+    ],
+    "US": [
+     "us-wh-cambodian-genocide-khmer-rouge"
+    ]
+   },
+   "lanes": 3,
+   "wikidata": "Q424",
+   "wikidata_verified": true,
+   "coord_source": "wikidata"
+  },
+  {
    "id": "cape-of-good-hope",
    "canonical_en": "Cape of Good Hope",
    "kind": "landmark",
@@ -9226,6 +9629,7 @@
     ]
    },
    "lanes": 3,
+   "wikidata_searched": true,
    "coord_source": "model"
   },
   {
@@ -9260,6 +9664,7 @@
     ]
    },
    "lanes": 3,
+   "wikidata_searched": true,
    "coord_source": "model"
   },
   {
@@ -9500,7 +9905,8 @@
      "us-wh-postwar-europe-justice-reparations-displacement"
     ]
    },
-   "lanes": 3
+   "lanes": 3,
+   "wikidata_searched": true
   },
   {
    "id": "eastern-mediterranean",
@@ -9537,7 +9943,8 @@
      "us-sea-peoples-late-bronze-collapse"
     ]
    },
-   "lanes": 3
+   "lanes": 3,
+   "wikidata_searched": true
   },
   {
    "id": "fashoda",
@@ -9570,6 +9977,7 @@
     ]
    },
    "lanes": 3,
+   "wikidata_searched": true,
    "coord_source": "model"
   },
   {
@@ -9674,7 +10082,8 @@
      "gr-carolingian-renaissance"
     ]
    },
-   "lanes": 3
+   "lanes": 3,
+   "wikidata_searched": true
   },
   {
    "id": "german-states",
@@ -9706,7 +10115,8 @@
      "us-wh-german-unification-bismarck-prussia-1871"
     ]
    },
-   "lanes": 3
+   "lanes": 3,
+   "wikidata_searched": true
   },
   {
    "id": "giza",
@@ -9742,62 +10152,6 @@
    "wikidata": "Q81788",
    "wikidata_verified": true,
    "coord_source": "wikidata"
-  },
-  {
-   "id": "global",
-   "canonical_en": "Global",
-   "kind": "region",
-   "modern_country": null,
-   "ancient_names": [],
-   "lat": null,
-   "lon": null,
-   "surface_forms": {
-    "CN": [
-     "Britain; later Europe, the Americas, and China",
-     "China; Rome (UN Food and Agriculture Organization), global",
-     "China; the Moon's far side; Mariana Trench",
-     "Europe, the Americas, Africa, Asia",
-     "Global",
-     "Global, with emphasis on China",
-     "Global, with emphasis on China's Belt and Road Initiative",
-     "Global, with named examples of Syria and the DRC",
-     "Global: US, EU, Russia, Japan, China, developing countries",
-     "global"
-    ],
-    "MX": [
-     "Europe and the Americas",
-     "Global (North America, Asia, Africa, Latin America)",
-     "Global, with emphasis on the Western tradition"
-    ],
-    "US": [
-     "global range"
-    ]
-   },
-   "events": {
-    "CN": [
-     "cn-community-shared-future",
-     "cn-economic-globalization",
-     "cn-factory-system-industrial-revolution",
-     "cn-food-security-achievement",
-     "cn-global-challenges",
-     "cn-peace-development-era-theme",
-     "cn-post-cold-war-multipolarization",
-     "cn-social-informatization-culture-diversity",
-     "cn-space-deep-sea-achievements",
-     "cn-world-market-colonial-formation",
-     "cn-wwii-outbreak-course",
-     "cn-yalta-un"
-    ],
-    "MX": [
-     "mx-evolucion-novela-movimientos",
-     "mx-globalization-inequality",
-     "mx-novela-expresion-artistica-social"
-    ],
-    "US": [
-     "us-evolution-homo-erectus-care"
-    ]
-   },
-   "lanes": 3
   },
   {
    "id": "golan-heights",
@@ -9910,6 +10264,7 @@
     ]
    },
    "lanes": 3,
+   "wikidata_searched": true,
    "coord_source": "model"
   },
   {
@@ -9945,7 +10300,8 @@
      "us-wh-delhi-sultanate-expansion-resistance"
     ]
    },
-   "lanes": 3
+   "lanes": 3,
+   "wikidata_searched": true
   },
   {
    "id": "iranian-plateau",
@@ -10108,51 +10464,6 @@
    "coord_source": "wikidata"
   },
   {
-   "id": "korean-peninsula",
-   "canonical_en": "Korean Peninsula",
-   "kind": "region",
-   "modern_country": "JP",
-   "ancient_names": [],
-   "lat": null,
-   "lon": null,
-   "surface_forms": {
-    "JP": [
-     "Korean Peninsula",
-     "Korean Peninsula (Goguryeo, Baekje, Silla)",
-     "朝鮮半島",
-     "朝鮮半島 (Korean peninsula)",
-     "朝鮮半島 (the Korean peninsula)"
-    ],
-    "MX": [
-     "Korean peninsula"
-    ],
-    "US": [
-     "Korean Peninsula",
-     "Korean peninsula"
-    ]
-   },
-   "events": {
-    "JP": [
-     "jp-buddhism-korea-to-japan",
-     "jp-chosen-tsushinshi",
-     "jp-cold-war-korean-war",
-     "jp-korean-invasion",
-     "jp-sino-japanese-war",
-     "jp-yamato-kingship-kofun"
-    ],
-    "MX": [
-     "mx-korean-war"
-    ],
-    "US": [
-     "us-goguryeo-gwanggaeto-expansion",
-     "us-korean-war",
-     "us-silla-unification-korea",
-     "us-wh-korean-war-proxy-conflict"
-    ]
-   },
-   "lanes": 3
-  },
-  {
    "id": "kyiv",
    "canonical_en": "Kyiv",
    "kind": "city",
@@ -10306,6 +10617,7 @@
     ]
    },
    "lanes": 3,
+   "wikidata_searched": true,
    "coord_source": "model"
   },
   {
@@ -10413,6 +10725,7 @@
     ]
    },
    "lanes": 3,
+   "wikidata_searched": true,
    "coord_source": "model"
   },
   {
@@ -10592,69 +10905,6 @@
    "coord_source": "wikidata"
   },
   {
-   "id": "new-york-city",
-   "canonical_en": "New York City",
-   "kind": "city",
-   "modern_country": "US",
-   "ancient_names": [
-    "New York"
-   ],
-   "lat": 40.713,
-   "lon": -74.006,
-   "surface_forms": {
-    "FR": [
-     "New York City; Washington, D.C.; Shanksville, Pennsylvania, USA",
-     "New York, United States"
-    ],
-    "GR": [
-     "New York City, USA; Washington, D.C., USA"
-    ],
-    "US": [
-     "New York / Global",
-     "New York City",
-     "New York City (American Museum)",
-     "New York City, NY",
-     "New York City, United Nations"
-    ]
-   },
-   "events": {
-    "FR": [
-     "fr-911-attacks-2001",
-     "fr-wall-street-crash-1929"
-    ],
-    "GR": [
-     "gr-9-11-terrorist-attacks"
-    ],
-    "US": [
-     "us-9-11-attacks",
-     "us-edison-light-bulb-1879",
-     "us-failure-relief",
-     "us-feejee-mermaid",
-     "us-five-points-slum",
-     "us-jacob-riis-photography",
-     "us-new-immigration-ellis-island",
-     "us-new-york-conspiracy-trials-1741",
-     "us-nyc-draft-riots",
-     "us-pentagon-papers-1971",
-     "us-sadie-frowne-arrival",
-     "us-settlement-house-movement",
-     "us-skidmore-workingmens-party",
-     "us-stamp-act-congress-1765",
-     "us-triangle-shirtwaist",
-     "us-un-human-rights-declaration",
-     "us-un-human-rights-declarations",
-     "us-urbanization-technologies",
-     "us-wh-911-attacks-war-on-terror",
-     "us-wh-rana-plaza-triangle-fire-sweatshops",
-     "us-wh-smallpox-eradication-aids-crisis"
-    ]
-   },
-   "lanes": 3,
-   "wikidata": "Q60",
-   "wikidata_verified": true,
-   "coord_source": "wikidata"
-  },
-  {
    "id": "nile-river",
    "canonical_en": "Nile River",
    "kind": "river",
@@ -10686,7 +10936,8 @@
      "us-kerma-kush-early-nubian-state"
     ]
    },
-   "lanes": 3
+   "lanes": 3,
+   "wikidata_searched": true
   },
   {
    "id": "nile-valley",
@@ -10754,6 +11005,7 @@
     ]
    },
    "lanes": 3,
+   "wikidata_searched": true,
    "coord_source": "model"
   },
   {
@@ -10835,7 +11087,8 @@
      37.64,
      23.63
     ]
-   ]
+   ],
+   "wikidata_searched": true
   },
   {
    "id": "pakistan",
@@ -10969,7 +11222,8 @@
      30.36,
      53.65
     ]
-   ]
+   ],
+   "wikidata_searched": true
   },
   {
    "id": "persia",
@@ -11017,6 +11271,7 @@
     ]
    },
    "lanes": 3,
+   "wikidata_searched": true,
    "coord_source": "model"
   },
   {
@@ -11229,6 +11484,7 @@
     ]
    },
    "lanes": 3,
+   "wikidata_searched": true,
    "coord_source": "model"
   },
   {
@@ -11565,6 +11821,7 @@
     ]
    },
    "lanes": 3,
+   "wikidata_searched": true,
    "coord_source": "model"
   },
   {
@@ -11802,6 +12059,7 @@
     ]
    },
    "lanes": 3,
+   "wikidata_searched": true,
    "coord_source": "model"
   },
   {
@@ -12186,6 +12444,7 @@
     ]
    },
    "lanes": 2,
+   "wikidata_searched": true,
    "coord_source": "model"
   },
   {
@@ -12298,6 +12557,7 @@
     ]
    },
    "lanes": 2,
+   "wikidata_searched": true,
    "coord_source": "model"
   },
   {
@@ -12344,6 +12604,7 @@
     ]
    },
    "lanes": 2,
+   "wikidata_searched": true,
    "coord_source": "model"
   },
   {
@@ -12480,6 +12741,7 @@
     ]
    },
    "lanes": 2,
+   "wikidata_searched": true,
    "coord_source": "model"
   },
   {
@@ -12603,6 +12865,36 @@
    "wikidata": "Q399",
    "wikidata_verified": true,
    "coord_source": "wikidata"
+  },
+  {
+   "id": "asia-pacific",
+   "canonical_en": "Asia-Pacific",
+   "kind": "region",
+   "modern_country": "JP",
+   "ancient_names": [],
+   "lat": null,
+   "lon": null,
+   "surface_forms": {
+    "JP": [
+     "Asia-Pacific",
+     "アジア・太平洋"
+    ],
+    "SG": [
+     "Asia-Pacific"
+    ]
+   },
+   "events": {
+    "JP": [
+     "jp-road-to-wwii",
+     "jp-wwi-end-of-empires"
+    ],
+    "SG": [
+     "sg-japan-aggression-china-1937",
+     "sg-usec-wwii-outbreak"
+    ]
+   },
+   "lanes": 2,
+   "wikidata_searched": true
   },
   {
    "id": "assyria",
@@ -12752,7 +13044,8 @@
      "us-columbus-transatlantic-voyages-1492"
     ]
    },
-   "lanes": 2
+   "lanes": 2,
+   "wikidata_searched": true
   },
   {
    "id": "balkan-peninsula",
@@ -12778,7 +13071,8 @@
      "tr-balkan-savaslari-1912-1913"
     ]
    },
-   "lanes": 2
+   "lanes": 2,
+   "wikidata_searched": true
   },
   {
    "id": "bangladesh",
@@ -12899,6 +13193,7 @@
     ]
    },
    "lanes": 2,
+   "wikidata_searched": true,
    "coord_source": "model"
   },
   {
@@ -13185,37 +13480,6 @@
    "coord_source": "wikidata"
   },
   {
-   "id": "cambodia",
-   "canonical_en": "Cambodia",
-   "kind": "country",
-   "modern_country": "KH",
-   "ancient_names": [
-    "Khmer Empire"
-   ],
-   "lat": 12.5,
-   "lon": 105,
-   "surface_forms": {
-    "FR": [
-     "Cambodia"
-    ],
-    "US": [
-     "Cambodia"
-    ]
-   },
-   "events": {
-    "FR": [
-     "fr-indochina-vietnam-wars"
-    ],
-    "US": [
-     "us-wh-cambodian-genocide-khmer-rouge"
-    ]
-   },
-   "lanes": 2,
-   "wikidata": "Q424",
-   "wikidata_verified": true,
-   "coord_source": "wikidata"
-  },
-  {
    "id": "camp-david",
    "canonical_en": "Camp David",
    "kind": "landmark",
@@ -13364,6 +13628,7 @@
     ]
    },
    "lanes": 2,
+   "wikidata_searched": true,
    "coord_source": "model"
   },
   {
@@ -13390,7 +13655,8 @@
      "ir-geographical-discoveries-conquest"
     ]
    },
-   "lanes": 2
+   "lanes": 2,
+   "wikidata_searched": true
   },
   {
    "id": "central-mexico",
@@ -13448,6 +13714,7 @@
     ]
    },
    "lanes": 2,
+   "wikidata_searched": true,
    "coord_source": "model"
   },
   {
@@ -13504,6 +13771,7 @@
     ]
    },
    "lanes": 2,
+   "wikidata_searched": true,
    "coord_source": "model"
   },
   {
@@ -13560,6 +13828,7 @@
     ]
    },
    "lanes": 2,
+   "wikidata_searched": true,
    "coord_source": "model"
   },
   {
@@ -13683,7 +13952,8 @@
      "us-dahomey-conquest-slave-coast-1727"
     ]
    },
-   "lanes": 2
+   "lanes": 2,
+   "wikidata_searched": true
   },
   {
    "id": "damietta",
@@ -13803,7 +14073,8 @@
      "tr-sevk-ve-iskan-kanunu-1915"
     ]
    },
-   "lanes": 2
+   "lanes": 2,
+   "wikidata_searched": true
   },
   {
    "id": "edirne",
@@ -13993,7 +14264,8 @@
      "us-wh1-13-collapse-carolingian-verdun"
     ]
    },
-   "lanes": 2
+   "lanes": 2,
+   "wikidata_searched": true
   },
   {
    "id": "french-indochina",
@@ -14019,7 +14291,8 @@
      "us-democratic-experiments-turkey-mexico-argentina-1920s-1930s"
     ]
    },
-   "lanes": 2
+   "lanes": 2,
+   "wikidata_searched": true
   },
   {
    "id": "fujiwara-kyo",
@@ -14085,6 +14358,7 @@
     ]
    },
    "lanes": 2,
+   "wikidata_searched": true,
    "coord_source": "model"
   },
   {
@@ -14173,6 +14447,7 @@
     ]
    },
    "lanes": 2,
+   "wikidata_searched": true,
    "coord_source": "model"
   },
   {
@@ -14201,7 +14476,8 @@
      "us-qing-prosperity-canton-system"
     ]
    },
-   "lanes": 2
+   "lanes": 2,
+   "wikidata_searched": true
   },
   {
    "id": "great-britain",
@@ -14290,6 +14566,7 @@
     ]
    },
    "lanes": 2,
+   "wikidata_searched": true,
    "coord_source": "model"
   },
   {
@@ -14450,7 +14727,8 @@
      "us-wh2-hawaii-annexation-1898"
     ]
    },
-   "lanes": 2
+   "lanes": 2,
+   "wikidata_searched": true
   },
   {
    "id": "heian-kyo",
@@ -14545,6 +14823,7 @@
     ]
    },
    "lanes": 2,
+   "wikidata_searched": true,
    "coord_source": "model"
   },
   {
@@ -14766,7 +15045,8 @@
      "us-wh1-11-sunni-shia-karbala"
     ]
    },
-   "lanes": 2
+   "lanes": 2,
+   "wikidata_searched": true
   },
   {
    "id": "izmir",
@@ -14798,6 +15078,7 @@
     ]
    },
    "lanes": 2,
+   "wikidata_searched": true,
    "coord_source": "model"
   },
   {
@@ -14955,6 +15236,7 @@
     ]
    },
    "lanes": 2,
+   "wikidata_searched": true,
    "coord_source": "model"
   },
   {
@@ -15077,7 +15359,8 @@
      "us-wh1-11-abbasid-revolution-baghdad"
     ]
    },
-   "lanes": 2
+   "lanes": 2,
+   "wikidata_searched": true
   },
   {
    "id": "kilwa",
@@ -15106,6 +15389,7 @@
     ]
    },
    "lanes": 2,
+   "wikidata_searched": true,
    "coord_source": "model"
   },
   {
@@ -15199,6 +15483,35 @@
    "coord_source": "wikidata"
   },
   {
+   "id": "laos",
+   "canonical_en": "Laos",
+   "kind": "country",
+   "modern_country": "LA",
+   "ancient_names": [],
+   "lat": 18.2,
+   "lon": 104.1,
+   "surface_forms": {
+    "FR": [
+     "Laos"
+    ],
+    "SG": [
+     "Laos"
+    ]
+   },
+   "events": {
+    "FR": [
+     "fr-indochina-vietnam-wars"
+    ],
+    "SG": [
+     "sg-h1-second-indochina-war"
+    ]
+   },
+   "lanes": 2,
+   "wikidata": "Q819",
+   "wikidata_verified": true,
+   "coord_source": "wikidata"
+  },
+  {
    "id": "lexington",
    "canonical_en": "Lexington",
    "kind": "city",
@@ -15251,7 +15564,8 @@
      "us-wh2-first-sino-japanese-war-1894"
     ]
    },
-   "lanes": 2
+   "lanes": 2,
+   "wikidata_searched": true
   },
   {
    "id": "libya",
@@ -15346,6 +15660,7 @@
     ]
    },
    "lanes": 2,
+   "wikidata_searched": true,
    "coord_source": "model"
   },
   {
@@ -15491,6 +15806,7 @@
     ]
    },
    "lanes": 2,
+   "wikidata_searched": true,
    "coord_source": "model"
   },
   {
@@ -15546,7 +15862,8 @@
      "us-ashoka-mauryan-empire"
     ]
    },
-   "lanes": 2
+   "lanes": 2,
+   "wikidata_searched": true
   },
   {
    "id": "medieval-europe",
@@ -15572,7 +15889,8 @@
      "mx-cantar-gesta-siegfried"
     ]
    },
-   "lanes": 2
+   "lanes": 2,
+   "wikidata_searched": true
   },
   {
    "id": "mediterranean",
@@ -15599,7 +15917,8 @@
      "us-almohad-reform-movement"
     ]
    },
-   "lanes": 2
+   "lanes": 2,
+   "wikidata_searched": true
   },
   {
    "id": "memphis",
@@ -15641,7 +15960,8 @@
      35.12,
      -90.01
     ]
-   ]
+   ],
+   "wikidata_searched": true
   },
   {
    "id": "meroe",
@@ -15699,6 +16019,7 @@
     ]
    },
    "lanes": 2,
+   "wikidata_searched": true,
    "coord_source": "model"
   },
   {
@@ -15960,6 +16281,7 @@
     ]
    },
    "lanes": 2,
+   "wikidata_searched": true,
    "coord_source": "model"
   },
   {
@@ -16314,6 +16636,7 @@
     ]
    },
    "lanes": 2,
+   "wikidata_searched": true,
    "coord_source": "model"
   },
   {
@@ -16401,7 +16724,8 @@
      "us-slavery-contradiction"
     ]
    },
-   "lanes": 2
+   "lanes": 2,
+   "wikidata_searched": true
   },
   {
    "id": "nubia",
@@ -16460,7 +16784,8 @@
      "jp-global-migration-19c"
     ]
    },
-   "lanes": 2
+   "lanes": 2,
+   "wikidata_searched": true
   },
   {
    "id": "okinawa",
@@ -16493,6 +16818,7 @@
     ]
    },
    "lanes": 2,
+   "wikidata_searched": true,
    "coord_source": "model"
   },
   {
@@ -16714,7 +17040,8 @@
      "us-wh2-spanish-american-war-1898"
     ]
    },
-   "lanes": 2
+   "lanes": 2,
+   "wikidata_searched": true
   },
   {
    "id": "punjab",
@@ -16741,7 +17068,8 @@
      "us-aurangzeb-religious-revival-sati"
     ]
    },
-   "lanes": 2
+   "lanes": 2,
+   "wikidata_searched": true
   },
   {
    "id": "rhineland",
@@ -16768,6 +17096,7 @@
     ]
    },
    "lanes": 2,
+   "wikidata_searched": true,
    "coord_source": "model"
   },
   {
@@ -16831,6 +17160,7 @@
     ]
    },
    "lanes": 2,
+   "wikidata_searched": true,
    "coord_source": "model"
   },
   {
@@ -17068,6 +17398,7 @@
     ]
    },
    "lanes": 2,
+   "wikidata_searched": true,
    "coord_source": "model"
   },
   {
@@ -17370,6 +17701,7 @@
     ]
    },
    "lanes": 2,
+   "wikidata_searched": true,
    "coord_source": "model"
   },
   {
@@ -17459,7 +17791,8 @@
      "us-himyar-religious-conflict"
     ]
    },
-   "lanes": 2
+   "lanes": 2,
+   "wikidata_searched": true
   },
   {
    "id": "southern-song",
@@ -17485,7 +17818,8 @@
      "us-wh-kublai-conquest-song-china-1279"
     ]
    },
-   "lanes": 2
+   "lanes": 2,
+   "wikidata_searched": true
   },
   {
    "id": "sri-lanka",
@@ -17543,6 +17877,7 @@
     ]
    },
    "lanes": 2,
+   "wikidata_searched": true,
    "coord_source": "model"
   },
   {
@@ -17752,7 +18087,8 @@
      "us-columbian-exchange"
     ]
    },
-   "lanes": 2
+   "lanes": 2,
+   "wikidata_searched": true
   },
   {
    "id": "thera",
@@ -18074,6 +18410,7 @@
     ]
    },
    "lanes": 2,
+   "wikidata_searched": true,
    "coord_source": "model"
   },
   {
@@ -18255,6 +18592,7 @@
    },
    "lanes": 2,
    "wikidata_rejected": "Q12276",
+   "wikidata_searched": true,
    "coord_source": "model"
   },
   {
@@ -18281,7 +18619,8 @@
      "jp-atlantic-slave-trade"
     ]
    },
-   "lanes": 2
+   "lanes": 2,
+   "wikidata_searched": true
   },
   {
    "id": "west-asia",
@@ -18367,7 +18706,8 @@
      "us-shivaji-maratha-empire"
     ]
    },
-   "lanes": 2
+   "lanes": 2,
+   "wikidata_searched": true
   },
   {
    "id": "xinjiang",
@@ -18512,7 +18852,8 @@
      "us-wh-yugoslavia-breakup-milosevic"
     ]
    },
-   "lanes": 2
+   "lanes": 2,
+   "wikidata_searched": true
   },
   {
    "id": "38th-parallel-north",
@@ -19888,6 +20229,26 @@
    "coord_source": "model"
   },
   {
+   "id": "anson",
+   "canonical_en": "Anson",
+   "kind": "region",
+   "modern_country": "SG",
+   "ancient_names": [],
+   "lat": null,
+   "lon": null,
+   "surface_forms": {
+    "SG": [
+     "Anson constituency, Singapore"
+    ]
+   },
+   "events": {
+    "SG": [
+     "sg-jeyaretnam-anson"
+    ]
+   },
+   "lanes": 1
+  },
+  {
    "id": "antinoopolis",
    "canonical_en": "Antinoopolis",
    "kind": "city",
@@ -20364,28 +20725,6 @@
    },
    "lanes": 1,
    "coord_source": "model"
-  },
-  {
-   "id": "asia-pacific",
-   "canonical_en": "Asia-Pacific",
-   "kind": "region",
-   "modern_country": "JP",
-   "ancient_names": [],
-   "lat": null,
-   "lon": null,
-   "surface_forms": {
-    "JP": [
-     "Asia-Pacific",
-     "アジア・太平洋"
-    ]
-   },
-   "events": {
-    "JP": [
-     "jp-road-to-wwii",
-     "jp-wwi-end-of-empires"
-    ]
-   },
-   "lanes": 1
   },
   {
    "id": "asmara",
@@ -21133,6 +21472,27 @@
    "coord_source": "model"
   },
   {
+   "id": "bali",
+   "canonical_en": "Bali",
+   "kind": "region",
+   "modern_country": "ID",
+   "ancient_names": [],
+   "lat": -8.65,
+   "lon": 115.21,
+   "surface_forms": {
+    "SG": [
+     "Bali"
+    ]
+   },
+   "events": {
+    "SG": [
+     "sg-asean-cold-war-8838"
+    ]
+   },
+   "lanes": 1,
+   "coord_source": "model"
+  },
+  {
    "id": "baljuna",
    "canonical_en": "Baljuna",
    "kind": "landmark",
@@ -21276,6 +21636,28 @@
     ]
    },
    "lanes": 1
+  },
+  {
+   "id": "bangkok",
+   "canonical_en": "Bangkok",
+   "kind": "city",
+   "modern_country": "TH",
+   "ancient_names": [],
+   "lat": 13.73,
+   "lon": 100.52,
+   "surface_forms": {
+    "SG": [
+     "Bangkok, Thailand"
+    ]
+   },
+   "events": {
+    "SG": [
+     "sg-asean-formation",
+     "sg-h2p-asean-formation"
+    ]
+   },
+   "lanes": 1,
+   "coord_source": "model"
   },
   {
    "id": "barcelona",
@@ -22583,6 +22965,27 @@
    "coord_source": "model"
   },
   {
+   "id": "cameron-highlands",
+   "canonical_en": "Cameron Highlands",
+   "kind": "region",
+   "modern_country": "MY",
+   "ancient_names": [],
+   "lat": 4.47,
+   "lon": 101.38,
+   "surface_forms": {
+    "SG": [
+     "Cameron Highlands, Malaysia"
+    ]
+   },
+   "events": {
+    "SG": [
+     "sg-separation-and-independence"
+    ]
+   },
+   "lanes": 1,
+   "coord_source": "model"
+  },
+  {
    "id": "cameroon",
    "canonical_en": "Cameroon",
    "kind": "country",
@@ -23276,6 +23679,26 @@
    "lanes": 1
   },
   {
+   "id": "central-police-station",
+   "canonical_en": "Central Police Station",
+   "kind": "landmark",
+   "modern_country": "SG",
+   "ancient_names": [],
+   "lat": null,
+   "lon": null,
+   "surface_forms": {
+    "SG": [
+     "Central Police Station"
+    ]
+   },
+   "events": {
+    "SG": [
+     "sg-double-tenth-incident"
+    ]
+   },
+   "lanes": 1
+  },
+  {
    "id": "central-southeastern-western-and-northern-ethiopian-regions",
    "canonical_en": "Central, southeastern, western, and northern Ethiopian regions",
    "kind": "other",
@@ -23481,6 +23904,27 @@
    "events": {
     "US": [
      "us-tang-cosmopolitan-empire"
+    ]
+   },
+   "lanes": 1,
+   "coord_source": "model"
+  },
+  {
+   "id": "changi-prison",
+   "canonical_en": "Changi Prison",
+   "kind": "landmark",
+   "modern_country": "SG",
+   "ancient_names": [],
+   "lat": 1.35,
+   "lon": 103.98,
+   "surface_forms": {
+    "SG": [
+     "Changi Prison"
+    ]
+   },
+   "events": {
+    "SG": [
+     "sg-double-tenth-incident"
     ]
    },
    "lanes": 1,
@@ -23950,6 +24394,34 @@
    "events": {
     "FR": [
      "fr-emilie-du-chatelet"
+    ]
+   },
+   "lanes": 1,
+   "coord_source": "model"
+  },
+  {
+   "id": "city-hall",
+   "canonical_en": "City Hall",
+   "kind": "landmark",
+   "modern_country": "SG",
+   "ancient_names": [
+    "Municipal Building",
+    "Tokubetsu Shi HQ"
+   ],
+   "lat": 1.29,
+   "lon": 103.85,
+   "surface_forms": {
+    "SG": [
+     "City Hall, Singapore",
+     "Municipal Building (City Hall), Singapore",
+     "Municipal Building / City Hall (Tokubetsu Shi HQ)"
+    ]
+   },
+   "events": {
+    "SG": [
+     "sg-first-cabinet-sworn-in",
+     "sg-liberation-and-bma",
+     "sg-occupation-administration"
     ]
    },
    "lanes": 1,
@@ -26799,6 +27271,27 @@
    "coord_source": "model"
   },
   {
+   "id": "ford-motor-factory",
+   "canonical_en": "Ford Motor Factory",
+   "kind": "landmark",
+   "modern_country": "SG",
+   "ancient_names": [],
+   "lat": 1.35,
+   "lon": 103.81,
+   "surface_forms": {
+    "SG": [
+     "Ford Motor Factory, Upper Bukit Timah Road, Singapore"
+    ]
+   },
+   "events": {
+    "SG": [
+     "sg-fall-of-singapore"
+    ]
+   },
+   "lanes": 1,
+   "coord_source": "model"
+  },
+  {
    "id": "ford-s-theatre",
    "canonical_en": "Ford's Theatre",
    "kind": "landmark",
@@ -27105,6 +27598,27 @@
    "events": {
     "JP": [
      "jp-great-east-japan-earthquake"
+    ]
+   },
+   "lanes": 1,
+   "coord_source": "model"
+  },
+  {
+   "id": "fullerton-building",
+   "canonical_en": "Fullerton Building",
+   "kind": "landmark",
+   "modern_country": "SG",
+   "ancient_names": [],
+   "lat": 1.29,
+   "lon": 103.85,
+   "surface_forms": {
+    "SG": [
+     "Fullerton Building (Gunseikanbu HQ)"
+    ]
+   },
+   "events": {
+    "SG": [
+     "sg-occupation-administration"
     ]
    },
    "lanes": 1,
@@ -27587,6 +28101,27 @@
    "events": {
     "US": [
      "us-gettysburg-vicksburg"
+    ]
+   },
+   "lanes": 1,
+   "coord_source": "model"
+  },
+  {
+   "id": "geylang",
+   "canonical_en": "Geylang",
+   "kind": "region",
+   "modern_country": "SG",
+   "ancient_names": [],
+   "lat": 1.32,
+   "lon": 103.87,
+   "surface_forms": {
+    "SG": [
+     "Geylang, Singapore"
+    ]
+   },
+   "events": {
+    "SG": [
+     "sg-communal-riots-1964"
     ]
    },
    "lanes": 1,
@@ -30826,6 +31361,27 @@
    "coord_source": "model"
   },
   {
+   "id": "jakarta",
+   "canonical_en": "Jakarta",
+   "kind": "city",
+   "modern_country": "ID",
+   "ancient_names": [],
+   "lat": -6.21,
+   "lon": 106.85,
+   "surface_forms": {
+    "SG": [
+     "Jakarta"
+    ]
+   },
+   "events": {
+    "SG": [
+     "sg-merger-and-konfrontasi"
+    ]
+   },
+   "lanes": 1,
+   "coord_source": "model"
+  },
+  {
    "id": "jamaica",
    "canonical_en": "Jamaica",
    "kind": "country",
@@ -32542,6 +33098,28 @@
    "lanes": 1
   },
   {
+   "id": "kuala-lumpur",
+   "canonical_en": "Kuala Lumpur",
+   "kind": "city",
+   "modern_country": "MY",
+   "ancient_names": [],
+   "lat": 3.14,
+   "lon": 101.69,
+   "surface_forms": {
+    "SG": [
+     "Kuala Lumpur"
+    ]
+   },
+   "events": {
+    "SG": [
+     "sg-merger-and-konfrontasi",
+     "sg-separation-and-independence"
+    ]
+   },
+   "lanes": 1,
+   "coord_source": "model"
+  },
+  {
    "id": "kumasi",
    "canonical_en": "Kumasi",
    "kind": "city",
@@ -33041,26 +33619,6 @@
    "events": {
     "EG": [
      "eg-hatshepsut-expedition-punt"
-    ]
-   },
-   "lanes": 1
-  },
-  {
-   "id": "laos",
-   "canonical_en": "Laos",
-   "kind": "country",
-   "modern_country": "LA",
-   "ancient_names": [],
-   "lat": null,
-   "lon": null,
-   "surface_forms": {
-    "FR": [
-     "Laos"
-    ]
-   },
-   "events": {
-    "FR": [
-     "fr-indochina-vietnam-wars"
     ]
    },
    "lanes": 1
@@ -34348,6 +34906,50 @@
    "events": {
     "US": [
      "us-malacca-golden-age"
+    ]
+   },
+   "lanes": 1
+  },
+  {
+   "id": "malaya",
+   "canonical_en": "Malaya",
+   "kind": "region",
+   "modern_country": null,
+   "ancient_names": [],
+   "lat": null,
+   "lon": null,
+   "surface_forms": {
+    "SG": [
+     "Malaya (including Penang, Malacca, Singapore)",
+     "Malaya (including Singapore as part of Malaya in 1963? but here Malaya pre-1963)"
+    ]
+   },
+   "events": {
+    "SG": [
+     "sg-british-malaya-colonisation",
+     "sg-malaya-decolonisation"
+    ]
+   },
+   "lanes": 1
+  },
+  {
+   "id": "malayan-union",
+   "canonical_en": "Malayan Union",
+   "kind": "region",
+   "modern_country": "MY",
+   "ancient_names": [
+    "Malaya"
+   ],
+   "lat": null,
+   "lon": null,
+   "surface_forms": {
+    "SG": [
+     "Malayan Union (Malaya)"
+    ]
+   },
+   "events": {
+    "SG": [
+     "sg-malayan-union-inauguration"
     ]
    },
    "lanes": 1
@@ -40553,6 +41155,26 @@
    "lanes": 1
   },
   {
+   "id": "romu-tetyo",
+   "canonical_en": "Romu Tetyo",
+   "kind": "other",
+   "modern_country": null,
+   "ancient_names": [],
+   "lat": null,
+   "lon": null,
+   "surface_forms": {
+    "SG": [
+     "Romu Tetyo (Employee's Identity Book) registration drives"
+    ]
+   },
+   "events": {
+    "SG": [
+     "sg-seicho-labour-corps"
+    ]
+   },
+   "lanes": 1
+  },
+  {
    "id": "rotterdam",
    "canonical_en": "Rotterdam",
    "kind": "city",
@@ -40741,6 +41363,27 @@
      "jp-kinsei-bakuhan-order",
      "jp-medieval-warrior-age",
      "jp-muromachi-east-asia-trade"
+    ]
+   },
+   "lanes": 1,
+   "coord_source": "model"
+  },
+  {
+   "id": "sabah",
+   "canonical_en": "Sabah",
+   "kind": "region",
+   "modern_country": "MY",
+   "ancient_names": [],
+   "lat": 5.31,
+   "lon": 118.06,
+   "surface_forms": {
+    "SG": [
+     "Sabah"
+    ]
+   },
+   "events": {
+    "SG": [
+     "sg-merger-and-konfrontasi"
     ]
    },
    "lanes": 1,
@@ -41298,6 +41941,27 @@
    "coord_source": "model"
   },
   {
+   "id": "sarawak",
+   "canonical_en": "Sarawak",
+   "kind": "region",
+   "modern_country": "MY",
+   "ancient_names": [],
+   "lat": 1.55,
+   "lon": 110.34,
+   "surface_forms": {
+    "SG": [
+     "Sarawak"
+    ]
+   },
+   "events": {
+    "SG": [
+     "sg-merger-and-konfrontasi"
+    ]
+   },
+   "lanes": 1,
+   "coord_source": "model"
+  },
+  {
    "id": "sardinia",
    "canonical_en": "Sardinia",
    "kind": "region",
@@ -41637,6 +42301,27 @@
    "coord_source": "model"
   },
   {
+   "id": "sembawang-naval-base",
+   "canonical_en": "Sembawang Naval Base",
+   "kind": "landmark",
+   "modern_country": "SG",
+   "ancient_names": [],
+   "lat": 1.45,
+   "lon": 103.82,
+   "surface_forms": {
+    "SG": [
+     "Sembawang Naval Basin, Singapore"
+    ]
+   },
+   "events": {
+    "SG": [
+     "sg-british-withdrawal-1971"
+    ]
+   },
+   "lanes": 1,
+   "coord_source": "model"
+  },
+  {
    "id": "seneca-falls",
    "canonical_en": "Seneca Falls",
    "kind": "city",
@@ -41654,6 +42339,27 @@
     "US": [
      "us-seneca-falls-convention",
      "us-suffrage-movement"
+    ]
+   },
+   "lanes": 1,
+   "coord_source": "model"
+  },
+  {
+   "id": "sentosa",
+   "canonical_en": "Sentosa",
+   "kind": "landmark",
+   "modern_country": "SG",
+   "ancient_names": [],
+   "lat": 1.25,
+   "lon": 103.83,
+   "surface_forms": {
+    "SG": [
+     "Capella Singapore, Sentosa, Singapore"
+    ]
+   },
+   "events": {
+    "SG": [
+     "sg-trump-kim-summit"
     ]
    },
    "lanes": 1,
@@ -42165,6 +42871,127 @@
    "lanes": 1
   },
   {
+   "id": "singapore",
+   "canonical_en": "Singapore",
+   "kind": "region",
+   "modern_country": "SG",
+   "ancient_names": [
+    "Temasek"
+   ],
+   "lat": 1.35,
+   "lon": 103.82,
+   "surface_forms": {
+    "SG": [
+     "Singapore",
+     "Singapore (Chinese High School, Chung Cheng High School, other schools)",
+     "Singapore (Straits Settlements)"
+    ]
+   },
+   "events": {
+    "SG": [
+     "sg-1948-legislative-council-election",
+     "sg-battle-for-merger-referendum",
+     "sg-british-port-city-development-1819-1942",
+     "sg-chinese-immigrants-ordinance-1877",
+     "sg-chinese-middle-school-protests",
+     "sg-colonial-diverse-communities",
+     "sg-community-responses-challenges",
+     "sg-critical-scrutiny-singapore-story",
+     "sg-crown-colony-1867",
+     "sg-early-trading-networks-china-connections",
+     "sg-economic-transformation",
+     "sg-elected-presidency",
+     "sg-garden-city",
+     "sg-h3-history-syllabus-2024",
+     "sg-historical-inquiry-independent-research",
+     "sg-history-education-philosophy",
+     "sg-independent-nation-survival-regional-tensions",
+     "sg-independent-singapore-life",
+     "sg-inquiry-based-learning-pedagogy",
+     "sg-japanese-occupation-1942-1945",
+     "sg-japanese-occupation-impact",
+     "sg-malayan-union-inauguration",
+     "sg-mdu-formed",
+     "sg-merger-and-konfrontasi",
+     "sg-ne-review-2017",
+     "sg-operation-coldstore",
+     "sg-post-war-global-forces-communist-china",
+     "sg-postwar-uncertainties-riots",
+     "sg-rendel-constitution-marshall",
+     "sg-separation-and-independence",
+     "sg-shared-values-1991",
+     "sg-singapore-cold-war-8838",
+     "sg-ss-syllabus-2023",
+     "sg-treaty-1819",
+     "sg-winsemius-edb-founding"
+    ]
+   },
+   "lanes": 1,
+   "coord_source": "model"
+  },
+  {
+   "id": "singapore-and-malaya",
+   "canonical_en": "Singapore and Malaya",
+   "kind": "region",
+   "modern_country": null,
+   "ancient_names": [],
+   "lat": null,
+   "lon": null,
+   "surface_forms": {
+    "SG": [
+     "Japanese-occupied Singapore and Malaya"
+    ]
+   },
+   "events": {
+    "SG": [
+     "sg-seicho-labour-corps"
+    ]
+   },
+   "lanes": 1
+  },
+  {
+   "id": "singapore-island",
+   "canonical_en": "Singapore Island",
+   "kind": "region",
+   "modern_country": "SG",
+   "ancient_names": [],
+   "lat": 1.35,
+   "lon": 103.82,
+   "surface_forms": {
+    "SG": [
+     "Singapore Island"
+    ]
+   },
+   "events": {
+    "SG": [
+     "sg-first-census-1824"
+    ]
+   },
+   "lanes": 1,
+   "coord_source": "model"
+  },
+  {
+   "id": "singapore-river",
+   "canonical_en": "Singapore River",
+   "kind": "river",
+   "modern_country": "SG",
+   "ancient_names": [],
+   "lat": 1.29,
+   "lon": 103.85,
+   "surface_forms": {
+    "SG": [
+     "Singapore River, St. John's Island"
+    ]
+   },
+   "events": {
+    "SG": [
+     "sg-british-landing-1819"
+    ]
+   },
+   "lanes": 1,
+   "coord_source": "model"
+  },
+  {
    "id": "sinop",
    "canonical_en": "Sinop",
    "kind": "city",
@@ -42223,6 +43050,26 @@
     "US": [
      "us-dahomey-conquest-slave-coast-1727",
      "us-whydah-slave-port-expansion-1680-1725"
+    ]
+   },
+   "lanes": 1
+  },
+  {
+   "id": "smith-street-police-station",
+   "canonical_en": "Smith Street Police Station",
+   "kind": "landmark",
+   "modern_country": "SG",
+   "ancient_names": [],
+   "lat": null,
+   "lon": null,
+   "surface_forms": {
+    "SG": [
+     "Smith Street Police Station"
+    ]
+   },
+   "events": {
+    "SG": [
+     "sg-double-tenth-incident"
     ]
    },
    "lanes": 1
@@ -45938,6 +46785,27 @@
    "coord_source": "model"
   },
   {
+   "id": "victoria-memorial-hall",
+   "canonical_en": "Victoria Memorial Hall",
+   "kind": "landmark",
+   "modern_country": "SG",
+   "ancient_names": [],
+   "lat": 1.29,
+   "lon": 103.85,
+   "surface_forms": {
+    "SG": [
+     "Victoria Memorial Hall, Singapore"
+    ]
+   },
+   "events": {
+    "SG": [
+     "sg-pap-formed"
+    ]
+   },
+   "lanes": 1,
+   "coord_source": "model"
+  },
+  {
    "id": "vijayanagara",
    "canonical_en": "Vijayanagara",
    "kind": "city",
@@ -47303,6 +48171,27 @@
    "events": {
     "TR": [
      "tr-93-harbi-1877-1878"
+    ]
+   },
+   "lanes": 1,
+   "coord_source": "model"
+  },
+  {
+   "id": "ymca-building",
+   "canonical_en": "YMCA building",
+   "kind": "landmark",
+   "modern_country": "SG",
+   "ancient_names": [],
+   "lat": 1.3,
+   "lon": 103.84,
+   "surface_forms": {
+    "SG": [
+     "Old YMCA building, Orchard Road"
+    ]
+   },
+   "events": {
+    "SG": [
+     "sg-double-tenth-incident"
     ]
    },
    "lanes": 1,

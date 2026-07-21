@@ -1,0 +1,442 @@
+{
+ "_note": "LLM-DRAFT extraction by deepseek/deepseek-v4-flash; mechanically validated (quotes verbatim, vocab, schema). PENDING semantic audit before status 'verified'. AUDITED (Tier-3 agent B, sonnet, 2026-07-19): 4/4 drafted events kept+edited, 0 dropped, 4 added. The round-0/1 validator log shows the drafter attempted and then ABANDONED three events after quote-verification failures (sg-korean-war-cuban-missile-crisis, sg-sino-american-rapprochement, and an emergence-of-Cold-War event) rather than fixing the quotes — restored all three (the Sino-Soviet strand had no attempt logged at all; added for the same reason) with freshly verified verbatim quotes. Theme II 'China and the Cold War' was completely absent from the final draft despite being one of the syllabus's three co-equal themes, and this unit is not on the manifest's dual-jurisdiction-flagged list even though it carries substantial modern-China content — worth a manifest note. Grounding fixes: removed sg-second-indochina-war's Laos/Cambodia (named only in this syllabus's separate Third Indochina War bullet, not the Second); removed sg-singapore-cold-war-response's 'People's Action Party' and 'Lee Kuan Yew' (true historically but not named anywhere in this syllabus text); retitled sg-asean-formation to sg-asean-cold-war-8838 and dropped its five fabricated founding-member actors and 'Bangkok, Thailand' location (this H1 track never discusses ASEAN's 1967 founding, only its later Cold War-era responses — contrast the sibling 9174 H2 syllabus, which does discuss the founding factors and keeps 'formation' framing); fixed sg-cold-war-end's unsupported 1985 start-year precision and its generic 'Eastern European movements' actor (replaced with the two countries the text actually names, Poland and East Germany), and corrected a framing_notes claim that directly contradicted the source text (it said the syllabus 'softens' Soviet economic decline as a cause, when the text explicitly names 'economic problems' as a co-equal factor). Added themes reform + reform-unravels (extending the existing CN+FR reform-unravels theme to a 3rd lane) on the end-of-Cold-War event. All four kept events and all four new events carry an -8838 id suffix to avoid collisions with near-identical content independently drafted in the sibling sg-seab-9174 and sg-moe-h1-history-preu units (also audited in this batch).",
+ "extractor": {
+  "provider": "deepseek",
+  "model": "deepseek-v4-flash",
+  "attempts": [
+   {
+    "round": 0,
+    "usage": {
+     "prompt_tokens": 15143,
+     "completion_tokens": 4644,
+     "total_tokens": 19787,
+     "prompt_tokens_details": {
+      "cached_tokens": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 1862
+     },
+     "prompt_cache_hit_tokens": 0,
+     "prompt_cache_miss_tokens": 15143
+    },
+    "secs": 34.9,
+    "problems": [
+     "sg-korean-war-cuban-missile-crisis: quote.text is NOT verbatim in the source — copy it exactly or drop the quote",
+     "sg-end-of-cold-war: quote.text is NOT verbatim in the source — copy it exactly or drop the quote",
+     "sg-sino-american-rapprochement: theme 'diplomacy' is not in schema/themes.md vocabulary",
+     "sg-second-indochina-war: quote.text is NOT verbatim in the source — copy it exactly or drop the quote",
+     "sg-singapore-cold-war-responses: theme 'diplomacy' is not in schema/themes.md vocabulary",
+     "sg-singapore-cold-war-responses: quote.text is NOT verbatim in the source — copy it exactly or drop the quote"
+    ]
+   },
+   {
+    "round": 1,
+    "usage": {
+     "prompt_tokens": 15323,
+     "completion_tokens": 6768,
+     "total_tokens": 22091,
+     "prompt_tokens_details": {
+      "cached_tokens": 15104
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 4473
+     },
+     "prompt_cache_hit_tokens": 15104,
+     "prompt_cache_miss_tokens": 219
+    },
+    "secs": 49.7,
+    "problems": [
+     "sg-emergence-cold-war: quote.text is NOT verbatim in the source — copy it exactly or drop the quote"
+    ]
+   },
+   {
+    "round": 2,
+    "usage": {
+     "prompt_tokens": 15182,
+     "completion_tokens": 6815,
+     "total_tokens": 21997,
+     "prompt_tokens_details": {
+      "cached_tokens": 15104
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 4951
+     },
+     "prompt_cache_hit_tokens": 15104,
+     "prompt_cache_miss_tokens": 78
+    },
+    "secs": 54.1,
+    "problems": []
+   }
+  ]
+ },
+ "events": [
+  {
+   "id": "sg-cold-war-emergence-8838",
+   "country": "SG",
+   "subject": "world-history",
+   "title": {
+    "en": "Emergence of the Cold War after the Second World War",
+    "local": "Emergence of the Cold War after the Second World War"
+   },
+   "date": {
+    "start": 1945,
+    "end": 1955,
+    "precision": "decade",
+    "display": "1945–1955"
+   },
+   "location": [
+    "Europe",
+    "USA",
+    "USSR"
+   ],
+   "actors": [
+    "USA",
+    "USSR",
+    "Winston Churchill",
+    "Harry Truman",
+    "George Kennan"
+   ],
+   "summary_as_taught": "The syllabus teaches that Cold War tensions emerged between the USA and USSR after the Second World War, manifested in the Yalta and Potsdam conferences, the Sovietisation of Eastern Europe, Churchill's Iron Curtain speech, Kennan's Long Telegram, the Truman Doctrine and Marshall Plan, the Berlin Blockade, and the formation of NATO and the Warsaw Pact. Students weigh competing historical interpretations of the Cold War's origins: traditional, revisionist, post-revisionist, and post-Cold War.",
+   "quote": {
+    "text": "In this theme, students will study the Cold War which resulted from the USA and USSR emerging as ideologically-opposed superpowers after the Second World War.",
+    "translation_en": "",
+    "locator": "6"
+   },
+   "themes": [],
+   "emphasis": 4,
+   "framing_notes": "Presented as a contested question rather than settled fact — the syllabus names four competing schools of interpretation (traditional, revisionist, post-revisionist, post-Cold War) for the Cold War's origins, without itself endorsing one.",
+   "source": {
+    "title": "History (Syllabus 8838) — Singapore-Cambridge GCE Advanced Level H1, 2026 examination",
+    "publisher": "Ministry of Education, Singapore & Cambridge University Press & Assessment",
+    "year": 2024,
+    "grade": "GCE A-Level H1",
+    "url": "https://www.seab.gov.sg/gce-a-level/a-level-syllabuses-examined-for-school-candidates-2026/",
+    "kind": "curriculum-standard"
+   },
+   "alignment": {
+    "global_key": "cold-war"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-korean-war-cuban-missile-crisis-8838",
+   "country": "SG",
+   "subject": "world-history",
+   "title": {
+    "en": "Manifestations of the Global Cold War: the Korean War and Cuban Missile Crisis",
+    "local": "Manifestations of the Global Cold War: the Korean War and Cuban Missile Crisis"
+   },
+   "date": {
+    "start": 1950,
+    "end": 1962,
+    "precision": "decade",
+    "display": "1950–1962"
+   },
+   "location": [
+    "Korean Peninsula",
+    "Cuba",
+    "USA",
+    "USSR"
+   ],
+   "actors": [
+    "USA",
+    "USSR"
+   ],
+   "summary_as_taught": "The syllabus presents the Korean War (1950–1953) and the Cuban Missile Crisis (1962) side by side as parallel manifestations of the global Cold War, sharing the same three lenses: increased bipolar competition between the USA and USSR, the superpowers' search for ideological and strategic allies, and the successes and limitations of sustaining those allies. A note in the syllabus explicitly excuses candidates from comparing the two directly.",
+   "quote": {
+    "text": "While they never had a direct military confrontation, the two superpowers used varied strategies and allies to discredit and weaken each other.",
+    "translation_en": "",
+    "locator": "6"
+   },
+   "themes": [],
+   "themes_proposed": [
+    "brink-of-catastrophe"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Treats two very different crises — a three-year land war with hundreds of thousands of combat deaths, and a thirteen-day nuclear standoff with no direct combat — as interchangeable case studies of the same abstract dynamic (bipolar competition and alliance-building) rather than distinguishing their stakes or human cost; the syllabus's own note that they won't be compared underlines they are taught as parallel illustrations, not connected events. Notably thinner than the sibling H2 syllabus (9174), which gives each conflict its own distinct causes and named actors (China, North/South Korea; Cuba) rather than bundling them under three shared bullets.",
+   "source": {
+    "title": "History (Syllabus 8838) — Singapore-Cambridge GCE Advanced Level H1, 2026 examination",
+    "publisher": "Ministry of Education, Singapore & Cambridge University Press & Assessment",
+    "year": 2024,
+    "grade": "GCE A-Level H1",
+    "url": "https://www.seab.gov.sg/gce-a-level/a-level-syllabuses-examined-for-school-candidates-2026/",
+    "kind": "curriculum-standard"
+   },
+   "alignment": {
+    "global_key": "korean-war",
+    "also": [
+     "cuban-missile-crisis"
+    ]
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-china-soviet-relations-8838",
+   "country": "SG",
+   "subject": "world-history",
+   "title": {
+    "en": "China and the Soviet Union in the Cold War (1950–1989)",
+    "local": "China and the Soviet Union in the Cold War (1950–1989)"
+   },
+   "date": {
+    "start": 1950,
+    "end": 1989,
+    "precision": "decade",
+    "display": "1950–1989"
+   },
+   "location": [
+    "China",
+    "Soviet Union"
+   ],
+   "actors": [
+    "China",
+    "Soviet Union"
+   ],
+   "summary_as_taught": "The syllabus traces Sino-Soviet relations from cooperation under the 1950 Treaty of Friendship and Alliance and shared involvement in the Korean War, through worsening relations marked by the 1960 Romanian Workers' Party Congress and the 1969 border conflict, to rapprochement at the 1989 Sino-Soviet Summit. Students evaluate how security interests, ideology, and the state of superpower and Sino-American relations shaped this trajectory.",
+   "quote": {
+    "text": "While the European theatre of the Cold War reflected the clear East-West divide, East Asia served as a second front where superpower relations with China and Japan revealed a more complex interaction in light of regional developments.",
+    "translation_en": "",
+    "locator": "7"
+   },
+   "themes": [],
+   "emphasis": 3,
+   "framing_notes": "Presents China as a calculating actor balancing ideology against shifting security interests rather than a passive Soviet satellite — the swing from 1950 alliance to 1969 border conflict to 1989 rapprochement is framed as a case study in how national interest can override shared ideology. This content sat in the syllabus text but was entirely absent from the Tier-1 draft; restored on audit given the project's standing jurisdiction-diversity concern for China-related content drafted by a CN-jurisdiction model (this unit was not on the manifest's dual-jurisdiction-flagged list, despite carrying substantial modern-China content).",
+   "source": {
+    "title": "History (Syllabus 8838) — Singapore-Cambridge GCE Advanced Level H1, 2026 examination",
+    "publisher": "Ministry of Education, Singapore & Cambridge University Press & Assessment",
+    "year": 2024,
+    "grade": "GCE A-Level H1",
+    "url": "https://www.seab.gov.sg/gce-a-level/a-level-syllabuses-examined-for-school-candidates-2026/",
+    "kind": "curriculum-standard"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-china-us-relations-8838",
+   "country": "SG",
+   "subject": "world-history",
+   "title": {
+    "en": "China and the United States in the Cold War (1950–1979)",
+    "local": "China and the United States in the Cold War (1950–1979)"
+   },
+   "date": {
+    "start": 1950,
+    "end": 1979,
+    "precision": "decade",
+    "display": "1950–1979"
+   },
+   "location": [
+    "China",
+    "USA",
+    "Taiwan"
+   ],
+   "actors": [
+    "China",
+    "USA"
+   ],
+   "summary_as_taught": "The syllabus traces Sino-American relations from confrontation during the Korean War and continued US support for Taiwan, through rapprochement marked by Nixon's 1972 visit to China, to the establishment of full diplomatic relations in 1979. Students evaluate how security interests, ideology, and the state of Sino-Soviet and superpower relations shaped this shift from hostility to normalisation.",
+   "quote": {
+    "text": "In addition, through their foreign policies towards the superpowers and other Asian countries, China and Japan sought to influence the Cold War for their benefit, with varying outcomes.",
+    "translation_en": "",
+    "locator": "7"
+   },
+   "themes": [],
+   "emphasis": 4,
+   "framing_notes": "Frames the 1972–1979 opening as a deliberate, interest-driven realignment on both sides rather than a one-sided concession; the earlier Korean War confrontation and continued US support for Taiwan are named as the hostility that rapprochement had to overcome. Like its Sino-Soviet sibling, this content was in the syllabus text but missing from the Tier-1 draft — the drafter's own validator log shows it was attempted (id 'sg-sino-american-rapprochement') and then dropped after a quote-verification failure rather than fixed; restored on audit with a freshly verified verbatim quote.",
+   "source": {
+    "title": "History (Syllabus 8838) — Singapore-Cambridge GCE Advanced Level H1, 2026 examination",
+    "publisher": "Ministry of Education, Singapore & Cambridge University Press & Assessment",
+    "year": 2024,
+    "grade": "GCE A-Level H1",
+    "url": "https://www.seab.gov.sg/gce-a-level/a-level-syllabuses-examined-for-school-candidates-2026/",
+    "kind": "curriculum-standard"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-second-indochina-war-8838",
+   "country": "SG",
+   "subject": "world-history",
+   "title": {
+    "en": "The Second Indochina War (Vietnam War, 1959–1975)",
+    "local": "The Second Indochina War (Vietnam War, 1959–1975)"
+   },
+   "date": {
+    "start": 1959,
+    "end": 1975,
+    "precision": "year",
+    "display": "1959–1975"
+   },
+   "location": [
+    "Vietnam"
+   ],
+   "actors": [
+    "North Vietnam",
+    "South Vietnam",
+    "USA",
+    "USSR",
+    "China"
+   ],
+   "summary_as_taught": "The syllabus teaches that the Second Indochina War was shaped by Cold War developments and the roles of North and South Vietnam, as well as external powers USA, USSR and China. Students examine how the involvement of external forces influenced regional developments and Southeast Asian actors' responses.",
+   "quote": {
+    "text": "Today, Southeast Asia has transformed into a stable and economically vibrant region that is well-integrated with the international system.",
+    "translation_en": "",
+    "locator": "8"
+   },
+   "themes": [],
+   "emphasis": 4,
+   "framing_notes": "Stresses the role of superpowers and Cold War dynamics; omits detailed narrative of local suffering or Vietnamese agency; presents the war as a case study of Cold War contestation. Location trimmed on audit to Vietnam only — this syllabus names Laos nowhere and names Cambodia only in its separate Third Indochina War bullet, not this one.",
+   "source": {
+    "title": "History (Syllabus 8838) — Singapore-Cambridge GCE Advanced Level H1, 2026 examination",
+    "publisher": "Ministry of Education, Singapore & Cambridge University Press & Assessment",
+    "year": 2024,
+    "grade": "GCE A-Level H1",
+    "url": "https://www.seab.gov.sg/gce-a-level/a-level-syllabuses-examined-for-school-candidates-2026/",
+    "kind": "curriculum-standard"
+   },
+   "alignment": {
+    "global_key": "vietnam-war"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-asean-cold-war-8838",
+   "country": "SG",
+   "subject": "world-history",
+   "title": {
+    "en": "ASEAN's Responses to the Cold War (1967–1991)",
+    "local": "ASEAN's Responses to the Cold War (1967–1991)"
+   },
+   "date": {
+    "start": 1967,
+    "end": 1991,
+    "precision": "decade",
+    "display": "1967–1991"
+   },
+   "location": [
+    "Southeast Asia",
+    "Bali"
+   ],
+   "actors": [
+    "ASEAN"
+   ],
+   "summary_as_taught": "The syllabus frames ASEAN, formed in 1967, as a Southeast Asian actor responding to Cold War developments across 1967–1991: it cites regional cooperation during the Second Indochina War, the 1976 Bali Summit, and cooperation during the Third Indochina War as evidence of the bloc's collective response. Factors shaping these responses are named as ASEAN's own objectives, individual member states' national interests, and the wider Cold War context.",
+   "quote": {
+    "text": "The agency of the region, as reflected in the interactions between the global Cold War and local realities, continues to be an important lens to understand developments in a region that is located at the crossroads of major powers.",
+    "translation_en": "",
+    "locator": "8"
+   },
+   "themes": [
+    "one-earth"
+   ],
+   "themes_proposed": [
+    "small-state-agency"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Stresses regional, collective agency — ASEAN responding to, not merely absorbed by, Cold War pressures — while staying silent on the organisation's limited effectiveness and internal disagreements in its early decades. Retitled and re-grounded on audit: the original draft named Indonesia, Malaysia, the Philippines, Singapore and Thailand as founding-member actors and 'Bangkok, Thailand' as the location, but this H1 track never actually discusses ASEAN's 1967 founding (no Bangkok Declaration, no founding members) — only its later Cold War-era responses. Contrast the sibling H2 syllabus (9174), which does name 'factors shaping the formation of ASEAN' and keeps that framing.",
+   "source": {
+    "title": "History (Syllabus 8838) — Singapore-Cambridge GCE Advanced Level H1, 2026 examination",
+    "publisher": "Ministry of Education, Singapore & Cambridge University Press & Assessment",
+    "year": 2024,
+    "grade": "GCE A-Level H1",
+    "url": "https://www.seab.gov.sg/gce-a-level/a-level-syllabuses-examined-for-school-candidates-2026/",
+    "kind": "curriculum-standard"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-singapore-cold-war-8838",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Singapore's Response to the Cold War (1965–1991)",
+    "local": "Singapore's Response to the Cold War (1965–1991)"
+   },
+   "date": {
+    "start": 1965,
+    "end": 1991,
+    "precision": "decade",
+    "display": "1965–1991"
+   },
+   "location": [
+    "Singapore"
+   ],
+   "actors": [
+    "Singapore"
+   ],
+   "summary_as_taught": "The syllabus teaches that after independence in 1965, Singapore responded to Cold War developments by managing relations with the USA, USSR and China, and by participating in regional responses to the Third Indochina War. Singapore's responses were shaped by national interests, regional dynamics, and the broader Cold War context.",
+   "quote": {
+    "text": "In this theme, students will examine how the Cold War shaped developments in Southeast Asia through selected case studies on regional Cold War conflicts and Southeast Asian actors’ responses to Cold War developments.",
+    "translation_en": "",
+    "locator": "8"
+   },
+   "themes": [],
+   "themes_proposed": [
+    "small-state-agency"
+   ],
+   "emphasis": 5,
+   "framing_notes": "Stresses Singapore's agency and calculation of national interest rather than passive alignment with any bloc; the syllabus stays abstract, naming only 'national interests, regional and Cold War developments' as the shaping factors, without detailing specific policies, treaties, or leaders. Actors trimmed on audit: the original draft named 'People's Action Party' and 'Lee Kuan Yew' — true historically, but neither is named anywhere in this syllabus text.",
+   "source": {
+    "title": "History (Syllabus 8838) — Singapore-Cambridge GCE Advanced Level H1, 2026 examination",
+    "publisher": "Ministry of Education, Singapore & Cambridge University Press & Assessment",
+    "year": 2024,
+    "grade": "GCE A-Level H1",
+    "url": "https://www.seab.gov.sg/gce-a-level/a-level-syllabuses-examined-for-school-candidates-2026/",
+    "kind": "curriculum-standard"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-cold-war-end-8838",
+   "country": "SG",
+   "subject": "world-history",
+   "title": {
+    "en": "End of the Cold War (1980s–1991)",
+    "local": "End of the Cold War (1980s–1991)"
+   },
+   "date": {
+    "start": 1980,
+    "end": 1991,
+    "precision": "decade",
+    "display": "1980s–1991"
+   },
+   "location": [
+    "Global, particularly Europe",
+    "USA",
+    "USSR"
+   ],
+   "actors": [
+    "USA",
+    "USSR",
+    "Mikhail Gorbachev",
+    "Ronald Reagan",
+    "Poland",
+    "East Germany"
+   ],
+   "summary_as_taught": "The syllabus teaches that the Cold War ended due to the USA's renewed confrontation and containment, the decline of the USSR, Gorbachev's 'New Thinking', and popular movements in Eastern Europe. Students evaluate different historical interpretations, including Western triumphalist, Soviet initiative, and 'People Power' debates.",
+   "quote": {
+    "text": "The Cold War, intertwined with other forces such as nationalism, profoundly influenced how people led their lives, culminating in popular movements and leaders’ actions to end the Cold War.",
+    "translation_en": "",
+    "locator": "6"
+   },
+   "themes": [
+    "reform",
+    "reform-unravels"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Stresses multiple, competing causes and lets students weigh three historiographical camps (Western triumphalist, Soviet initiative, 'People Power') rather than settling on one; treats US pressure (arms control, SDI, the Reagan Doctrine) and Soviet internal collapse (economic problems, Gorbachev's reforms) as equally weighted strands, alongside Eastern European popular revolutions in Poland and East Germany. Date precision loosened on audit (was a false-precise '1985–1991' — the syllabus names no specific start year, only 'the 1980s'); actors trimmed from a generic 'Eastern European movements' to the two countries the text actually names.",
+   "source": {
+    "title": "History (Syllabus 8838) — Singapore-Cambridge GCE Advanced Level H1, 2026 examination",
+    "publisher": "Ministry of Education, Singapore & Cambridge University Press & Assessment",
+    "year": 2024,
+    "grade": "GCE A-Level H1",
+    "url": "https://www.seab.gov.sg/gce-a-level/a-level-syllabuses-examined-for-school-candidates-2026/",
+    "kind": "curriculum-standard"
+   },
+   "alignment": {
+    "global_key": "cold-war"
+   },
+   "status": "verified"
+  }
+ ]
+}

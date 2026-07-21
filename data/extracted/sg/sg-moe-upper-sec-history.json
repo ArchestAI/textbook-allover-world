@@ -1,0 +1,357 @@
+{
+ "events": [
+  {
+   "id": "sg-british-malaya-colonisation",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Extension of British Control in Malaya",
+    "local": ""
+   },
+   "date": {
+    "start": 1870,
+    "end": 1920,
+    "precision": "decade",
+    "display": "1870s–1920s"
+   },
+   "location": [
+    "Malaya (including Penang, Malacca, Singapore)"
+   ],
+   "actors": [
+    "British colonial authorities",
+    "Chinese and Indian migrant communities",
+    "Malay sultans"
+   ],
+   "summary_as_taught": "The compulsory opening case of the world-history arc: students study British Malaya from the 1870s to the 1920s as the local instance of the extension of European control in Southeast Asia, paired with a choice of Dutch Indonesia or French Vietnam — colonial rule as a regional system, not a single national story.",
+   "quote": {
+    "text": "Extension of European Control in Southeast Asia • British Malaya, 1870s–1920s (Compulsory)*",
+    "translation_en": "",
+    "locator": "Section 3, O-Level content outline"
+   },
+   "themes": [
+    "colonial-extraction"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Colonisation is taught comparatively (Malaya compulsory, a second colony chosen), framing empire as a Southeast-Asian-wide structure. The syllabus outline names no treaties or heroes at this level — the Tier-3 audit removed a drafted Pangkor Treaty reference that the unit text does not carry.",
+   "source": {
+    "title": "History Teaching and Learning Syllabuses, Upper Secondary — Express Course, Normal (Academic) Course (pp. 1–50)",
+    "publisher": "Ministry of Education, Singapore",
+    "year": 2023,
+    "grade": "Secondary 3–4",
+    "url": "https://www.moe.gov.sg/media/files/secondary/syllabuses/humanities/bbe4459c-1da5-4720-b7bd-415310b08588.pdf",
+    "kind": "curriculum-standard"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-paris-peace-conference",
+   "country": "SG",
+   "subject": "world-history",
+   "title": {
+    "en": "Paris Peace Conference and Its Immediate Impact",
+    "local": ""
+   },
+   "date": {
+    "start": 1919,
+    "precision": "year",
+    "display": "1919"
+   },
+   "location": [
+    "Paris",
+    "Europe"
+   ],
+   "actors": [
+    "Woodrow Wilson",
+    "David Lloyd George",
+    "Georges Clemenceau",
+    "Vittorio Orlando"
+   ],
+   "summary_as_taught": "The syllabus covers the aims and terms of the Paris Peace Conference of 1919 and its immediate impact on Europe in the 1920s. It is described as an attempt to establish a viable political system in post-war Europe, but the conference's punitive terms, especially the Treaty of Versailles, contributed to future instability. The collapse of the Weimar Republic and the rise of authoritarian regimes are taught as consequences of this flawed peace.",
+   "themes": [
+    "one-earth"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The conference is taught as a turning point that set the stage for the rise of authoritarian regimes, with an emphasis on the League of Nations as an early attempt at collective security. The syllabus highlights the significance of the conference for shaping the 20th century world order.",
+   "source": {
+    "title": "History Teaching and Learning Syllabuses, Upper Secondary — Express Course, Normal (Academic) Course (pp. 1–50)",
+    "publisher": "Ministry of Education, Singapore",
+    "year": 2023,
+    "grade": "Secondary 3–4",
+    "url": "https://www.moe.gov.sg/media/files/secondary/syllabuses/humanities/bbe4459c-1da5-4720-b7bd-415310b08588.pdf",
+    "kind": "curriculum-standard"
+   },
+   "status": "verified",
+   "quote": {
+    "text": "Aims and terms of the Paris Peace Conference and its immediate impact on Europe in the 1920s",
+    "translation_en": "",
+    "locator": "Section 3, O-Level content outline"
+   },
+   "alignment": {
+    "global_key": "wwi"
+   }
+  },
+  {
+   "id": "sg-nazi-germany-rise",
+   "country": "SG",
+   "subject": "world-history",
+   "title": {
+    "en": "Rise of Nazi Germany",
+    "local": ""
+   },
+   "date": {
+    "start": 1933,
+    "end": 1945,
+    "precision": "decade",
+    "display": "1933–1945"
+   },
+   "location": [
+    "Germany",
+    "Europe"
+   ],
+   "actors": [
+    "Adolf Hitler",
+    "Nazi Party"
+   ],
+   "summary_as_taught": "The syllabus examines the rise of Nazi Germany as a case study of authoritarian regimes. It explores how the Weimar Republic's weaknesses, the Great Depression, and popular discontent allowed the Nazi Party to gain power. Hitler's policies, including aggressive expansionism and racial ideology, led to the outbreak of World War II in Europe. Students are to understand the characteristics of totalitarian rule and the dangers of unchecked power.",
+   "themes": [
+    "power-hunger"
+   ],
+   "emphasis": 5,
+   "framing_notes": "This is one of the two compulsory case studies (with Militarist Japan) on authoritarian regimes. The syllabus stresses the importance of learning from the failures of democracy to prevent similar outcomes. It is a cautionary tale.",
+   "source": {
+    "title": "History Teaching and Learning Syllabuses, Upper Secondary — Express Course, Normal (Academic) Course (pp. 1–50)",
+    "publisher": "Ministry of Education, Singapore",
+    "year": 2023,
+    "grade": "Secondary 3–4",
+    "url": "https://www.moe.gov.sg/media/files/secondary/syllabuses/humanities/bbe4459c-1da5-4720-b7bd-415310b08588.pdf",
+    "kind": "curriculum-standard"
+   },
+   "status": "verified",
+   "quote": {
+    "text": "• Case Study of Nazi Germany* • Case Study of Militarist Japan, 1920s–1930s",
+    "translation_en": "",
+    "locator": "Section 3, O-Level content outline"
+   }
+  },
+  {
+   "id": "sg-militarist-japan-rise",
+   "country": "SG",
+   "subject": "world-history",
+   "title": {
+    "en": "Case study: Militarist Japan, 1920s–1930s",
+    "local": ""
+   },
+   "date": {
+    "start": 1920,
+    "end": 1939,
+    "precision": "decade",
+    "display": "1920s–1930s"
+   },
+   "location": [
+    "Japan"
+   ],
+   "actors": [
+    "Japanese military",
+    "Japanese government"
+   ],
+   "summary_as_taught": "Alongside Nazi Germany, the syllabus teaches Militarist Japan of the 1920s–1930s as its second case study in the rise of authoritarian regimes — the road to the war that would reach Singapore itself in 1942, taught as part of the failure of viable political systems after World War I.",
+   "quote": {
+    "text": "Case Study of Militarist Japan, 1920s–1930s",
+    "translation_en": "",
+    "locator": "Section 3, O-Level content outline"
+   },
+   "themes": [],
+   "emphasis": 3,
+   "framing_notes": "The occupied country teaches its future occupier's turn to militarism as a neutral 'case study' in comparative authoritarianism — Japan's 1930s is structural politics here, not yet the invasion story (that arc belongs to the WWII and occupation units). Restored at Tier-3: the Tier-1 draft kept Nazi Germany but skipped its paired case study.",
+   "source": {
+    "title": "History Teaching and Learning Syllabuses, Upper Secondary — Express Course, Normal (Academic) Course (pp. 1–50)",
+    "publisher": "Ministry of Education, Singapore",
+    "year": 2023,
+    "grade": "Secondary 3–4",
+    "url": "https://www.moe.gov.sg/media/files/secondary/syllabuses/humanities/bbe4459c-1da5-4720-b7bd-415310b08588.pdf",
+    "kind": "curriculum-standard"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-usec-wwii-outbreak",
+   "country": "SG",
+   "subject": "world-history",
+   "title": {
+    "en": "War in Europe and Asia: the developments that led to World War II",
+    "local": ""
+   },
+   "date": {
+    "start": 1939,
+    "end": 1945,
+    "precision": "year",
+    "display": "1939–1945"
+   },
+   "location": [
+    "Europe",
+    "Asia-Pacific"
+   ],
+   "actors": [
+    "Germany",
+    "Japan",
+    "Allied powers"
+   ],
+   "summary_as_taught": "Students study the key developments leading to the outbreak of World War II twice over — once for Europe, once for the Asia-Pacific — before examining the reasons for the war's end. The syllabus explicitly notes that detailed study of the military campaigns is not required: the war is taught through its causes and its ending, not its battles.",
+   "quote": {
+    "text": "• Key developments leading to the outbreak of World War II in Europe* • Key developments leading to the outbreak of World War II in the Asia-Pacific",
+    "translation_en": "",
+    "locator": "Section 3, O-Level content outline"
+   },
+   "themes": [],
+   "emphasis": 3,
+   "framing_notes": "The twin-outbreak structure (Europe and Asia-Pacific as parallel roads to war) refuses a Eurocentric WWII: for Singapore the Pacific road is the one that arrives at its own shore. Campaigns are excluded by explicit note — causes over combat. Restored at Tier-3 from the unit outline.",
+   "source": {
+    "title": "History Teaching and Learning Syllabuses, Upper Secondary — Express Course, Normal (Academic) Course (pp. 1–50)",
+    "publisher": "Ministry of Education, Singapore",
+    "year": 2023,
+    "grade": "Secondary 3–4",
+    "url": "https://www.moe.gov.sg/media/files/secondary/syllabuses/humanities/bbe4459c-1da5-4720-b7bd-415310b08588.pdf",
+    "kind": "curriculum-standard"
+   },
+   "alignment": {
+    "global_key": "wwii"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-malaya-decolonisation",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Decolonisation and Independence of Malaya",
+    "local": ""
+   },
+   "date": {
+    "start": 1945,
+    "end": 1957,
+    "precision": "year",
+    "display": "1945–1957"
+   },
+   "location": [
+    "Malaya (including Singapore as part of Malaya in 1963? but here Malaya pre-1963)"
+   ],
+   "actors": [
+    "British colonial authorities",
+    "Tunku Abdul Rahman",
+    "Malayan nationalists"
+   ],
+   "summary_as_taught": "The syllabus teaches the decolonisation of British Malaya from 1945 to 1957 as part of the broader post-World War II trend of decolonisation. It covers the reasons for the end of World War II and the subsequent push for independence. The establishment of the Federation of Malaya in 1957 is presented as a result of negotiations between nationalist leaders and the British, highlighting the agency of local actors. This event is compulsory for all students.",
+   "themes": [
+    "liberation"
+   ],
+   "emphasis": 5,
+   "framing_notes": "This is a compulsory case study, reflecting its significance for Singaporean students. The syllabus emphasises the role of local agency in achieving independence, rather than solely British withdrawal. The context of the Cold War and the communist insurgency is also included to show the complexities of decolonisation.",
+   "source": {
+    "title": "History Teaching and Learning Syllabuses, Upper Secondary — Express Course, Normal (Academic) Course (pp. 1–50)",
+    "publisher": "Ministry of Education, Singapore",
+    "year": 2023,
+    "grade": "Secondary 3–4",
+    "url": "https://www.moe.gov.sg/media/files/secondary/syllabuses/humanities/bbe4459c-1da5-4720-b7bd-415310b08588.pdf",
+    "kind": "curriculum-standard"
+   },
+   "status": "verified",
+   "quote": {
+    "text": "British Malaya, 1945–1957 (Compulsory)",
+    "translation_en": "",
+    "locator": "Section 3, O-Level content outline"
+   }
+  },
+  {
+   "id": "sg-usec-korean-war",
+   "country": "SG",
+   "subject": "world-history",
+   "title": {
+    "en": "The Korean War: Extension of the Cold War to Asia",
+    "local": ""
+   },
+   "date": {
+    "start": 1950,
+    "end": 1953,
+    "precision": "year",
+    "display": "1950–1953"
+   },
+   "location": [
+    "Korean Peninsula"
+   ],
+   "actors": [
+    "North Korea",
+    "South Korea",
+    "United States",
+    "China",
+    "United Nations"
+   ],
+   "summary_as_taught": "The syllabus presents the Korean War as a critical example of the Cold War extending outside Europe. It examines the origins of the war in the division of Korea after World War II and the conflict between communist and capitalist blocs. The war is taught as a proxy conflict that solidified the Cold War division and had lasting impacts on East Asia, including the unresolved division of Korea.",
+   "themes": [
+    "never-again"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The syllabus includes the Korean War as a source-based case study, meaning students will analyse primary sources. The emphasis is on understanding the war's significance in the Cold War context rather than military details.",
+   "source": {
+    "title": "History Teaching and Learning Syllabuses, Upper Secondary — Express Course, Normal (Academic) Course (pp. 1–50)",
+    "publisher": "Ministry of Education, Singapore",
+    "year": 2023,
+    "grade": "Secondary 3–4",
+    "url": "https://www.moe.gov.sg/media/files/secondary/syllabuses/humanities/bbe4459c-1da5-4720-b7bd-415310b08588.pdf",
+    "kind": "curriculum-standard"
+   },
+   "status": "verified",
+   "quote": {
+    "text": "Extension of the Cold War outside Europe: Case study of Korean War, 1950–1953",
+    "translation_en": "",
+    "locator": "Section 3, O-Level content outline"
+   },
+   "alignment": {
+    "global_key": "korean-war"
+   }
+  },
+  {
+   "id": "sg-usec-vietnam-war",
+   "country": "SG",
+   "subject": "world-history",
+   "title": {
+    "en": "Case study: the Vietnam War, 1954–1975",
+    "local": ""
+   },
+   "date": {
+    "start": 1954,
+    "end": 1975,
+    "precision": "year",
+    "display": "1954–1975"
+   },
+   "location": [
+    "Vietnam"
+   ],
+   "actors": [
+    "USA",
+    "North Vietnam",
+    "South Vietnam"
+   ],
+   "summary_as_taught": "The second case study of the Cold War's extension outside Europe: the Vietnam War, dated here 1954–1975 — from the end of French Indochina rather than from American escalation — taught in parallel with Korea as the Cold War arriving in Asia.",
+   "quote": {
+    "text": "Extension of the Cold War outside Europe: Case study of Vietnam War, 1954–1975",
+    "translation_en": "",
+    "locator": "Section 3, O-Level content outline"
+   },
+   "themes": [],
+   "emphasis": 3,
+   "framing_notes": "The 1954 start date quietly makes the war a decolonisation story as much as a superpower one — a Southeast Asian framing distinct from the 1959/1964 starts common elsewhere. Restored at Tier-3: the draft kept Korea but skipped Vietnam.",
+   "source": {
+    "title": "History Teaching and Learning Syllabuses, Upper Secondary — Express Course, Normal (Academic) Course (pp. 1–50)",
+    "publisher": "Ministry of Education, Singapore",
+    "year": 2023,
+    "grade": "Secondary 3–4",
+    "url": "https://www.moe.gov.sg/media/files/secondary/syllabuses/humanities/bbe4459c-1da5-4720-b7bd-415310b08588.pdf",
+    "kind": "curriculum-standard"
+   },
+   "alignment": {
+    "global_key": "vietnam-war"
+   },
+   "status": "verified"
+  }
+ ]
+}

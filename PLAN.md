@@ -10,7 +10,19 @@
 > rules, scripts, gotchas, consolidation checklist). This file is the roadmap; the playbook
 > is the how-to.
 >
-> **Status (2026-07-15):** ELEVEN lanes — **France landed** (Lelivrescolaire.fr
+> **Status (2026-07-21):** TWELVE lanes — **Singapore landed** (13 SEAB/MOE
+> syllabuses + HistorySG narrative articles; 17 units, 94 events, the first lane
+> under the mining-parity gate). **2,866 events · 130 keys · 49 themes · values
+> v2.1 (21 virtues / 11 vices) · gaze 846.** The mining backfill cleared 1,340
+> events of debt across US/FR/IN and the first full spot audit stamped all 11
+> prior lanes audited (stance: zero valence swaps anywhere; identity bugs fixed:
+> Athens-Georgia homonym class, accent-split entities, JP canonical echoes).
+> SG's tellings: the Third Indochina War taught nowhere else, Militarist Japan
+> taught by the occupied, separation-as-grief, a state that writes its own values
+> list and then, at the top track, assigns the scholarship questioning its own
+> Singapore Story. Details: PLAYBOOK §10; war stories: FIELD-NOTES 2026-07-19/21.
+>
+> Superseded — **Status (2026-07-15):** ELEVEN lanes — **France landed** (Lelivrescolaire.fr
 > Histoire 2de/1re/Terminale, the first web-native lane: 33 units, 210 events, zero
 > T0 quote flags). **2,772 events · 130 alignment keys · 49 themes · gaze 809.**
 > The +22-key consolidation excavated threads hiding inside process keys
@@ -91,7 +103,7 @@
 - Start with open-access programs (Smithsonian/Met CC0, ColBase Japan, Paris Musées,
   Wikimedia Commons via Wikidata Q-ids); license metadata per item
 
-### Phase 2 — Extraction (the big job; loop to polish) — 11 LANES · 2,772 EVENTS (FRANCE LANDED 2026-07-15; NEXT: SINGAPORE, THEN RUSSIA)
+### Phase 2 — Extraction (the big job; loop to polish) — 12 LANES · 2,866 EVENTS (SINGAPORE LANDED 2026-07-21; NEXT: RUSSIA)
 > Method matured into the 3-tier cheap-LLM + validator + Claude-audit pipeline (see
 > `docs/PLAYBOOK.md`). Complete & verified: India (NCERT XII), Greece (Γ΄ Λυκείου),
 > Turkey (Tarih 9-11 + İnkılap 12), Ethiopia (History 9-12). Next: Mexico, Japan.

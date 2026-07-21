@@ -76,6 +76,10 @@ the other is strong.
   For the China lane: **dual-extract** sensitive units with two providers from different
   jurisdictions and diff the event coverage; disagreements go to Tier-3. The verbatim-quote
   gate + Claude audit already block silent *rewriting*; this rule closes silent *omission*.
+  **Reverse-bias caveat (2026-07-21, SG):** a brief that emphasizes watching the sensitive
+  content produces the mirror failure — the drafter surfaces ONLY that content and skips
+  the unit's other majors. Jurisdiction briefs must ask for the unit's full skeleton first,
+  naming the sensitive content as a completeness check within it, never as the assignment.
 
 ---
 
@@ -310,8 +314,48 @@ viz/       index.html (reads data.js) · data.js (generated — never hand-edit)
 
 ---
 
-## 10. Status & next (updated 2026-07-15)
+## 10. Status & next (updated 2026-07-21)
 
+**Twelve lanes. 2,866 events. Singapore lands in garden-city green — the first lane
+born under the mining-parity gate — and the mining layer catches up with the whole
+corpus.** Three days, three milestones. (1) **The workflow closed its own gap**:
+mining is now part of the landing definition (§3 step 4 + §4 gate +
+check_mining_parity.py), after 1,340 events of silent debt were found pending.
+(2) **The backfill cleared that debt and audited everything**: the first full
+spot audit found stance judgment trustworthy in all 11 lanes (106/110, zero valence
+swaps) and normalization hiding four identity-bug classes, all fixed at the row
+level (Athens→Athens-Georgia homonym capture → P17 guard; accent-split Tenochtitlán
+→ accent-fold grouping; JP's canonical echoes → 95 rows repaired so アテネ finally
+merges with Athens; compound-place collapse → recorded v3 debt). Values vocabulary
+v2.1: 21 virtues / 11 vices; six keys promoted on cross-cohort evidence
+(resource-sovereignty, hypocrisy, critical-eye, generosity, cultural-pride,
+endurance). (3) **Singapore, the 12th lane** (94 events, 17 units): a Japan-shape
+layered lane — 13 SEAB/MOE syllabuses + HistorySG, the National Library Board's
+narrative encyclopedia, all checksum-verified official sources. Tier-1: deepseek 12
++ minimax 1 + haiku 3 (jurisdiction-flagged) + 1 quote-repair unit. A platform
+stall storm killed two fleets mid-run; the relaunch-spec + staggered-wave recovery
+held, and 12 of 17 Tier-3 audits ran inline — restoring six drafter omissions
+(Korean War, **Third Indochina War — a Southeast Asian Cold War telling no other
+lane carries**, Militarist Japan as taught by the occupied country, WWII's
+twin-outbreak structure, Vietnam, 2174's colonial skeleton), deleting an
+outside-knowledge Pangkor Treaty claim, and mapping the fabricated-locator class
+(FIELD-NOTES 2026-07-21). SG joins cold-war ×5, korean-war ×3, cuban-missile-crisis
+×2, vietnam-war ×3, wwi, wwii; four keys wait for partners (fall-of-singapore-1942,
+konfrontasi-1963, singapore-separation-1965, third-indochina-war). Its stance
+fingerprint reads like its curriculum: one-earth ×7, builders ×6, popular-sovereignty
+×5, knowledge-quest/critical-eye ×7 — the state that teaches governance as creed and
+history as method. The separation event carries the lane's one defeat-reckoning:
+independence as grief. Gaze index 846. United States becomes the first figure taught
+in all 12 lanes. Registry rebuild now carries Wikidata verification forward
+(verified/rejected/searched states survive rebuilds — the wipe-and-reverify cycle is
+dead). Per-lane detail above; war stories in FIELD-NOTES 2026-07-19/21.
+
+Next, in the user's decided order: **Russia, the 13th lane** (the state
+unified-textbook line; near-Tier-A). Parked behind it: the open-sourcing pass,
+Phase 1b museums, the SG spot audit riding the next audit pass, and the JP-style
+re-kind sweep for other v1 lanes' long tails.
+
+Superseded — **Status (2026-07-15):**
 **Eleven lanes. 2,772 events. France lands in bleu de France — and the registry
 learned that process keys were hiding seven-lane threads.** The France lane landed
 2026-07-15 in one session: Lelivrescolaire.fr Histoire 2de/1re/Terminale (the first

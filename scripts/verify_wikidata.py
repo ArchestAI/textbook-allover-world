@@ -108,7 +108,8 @@ def verify(path, is_place):
     items = data[key]
     todo = [it for it in items
             if not it.get("wikidata_verified")
-            and (it["lanes"] >= 2 or it.get("wikidata"))]
+            and (it["lanes"] >= 2 or it.get("wikidata"))
+            and not it.get("wikidata_searched")]
     with_q = [it for it in todo if it.get("wikidata")]
     without_q = [it for it in todo if not it.get("wikidata") and it["lanes"] >= 2]
     print(f"{path.name}: verifying {len(with_q)} proposed Q-ids, "
@@ -156,6 +157,7 @@ def verify(path, is_place):
                        "props": "labels|aliases|claims", "languages": "en|mul"}
                       )["entities"].get(qid, {})
             if is_place and not homonym_guard(it, ent):
+                it["wikidata_searched"] = True
                 time.sleep(0.8)
                 continue
             it["wikidata"] = qid
@@ -168,6 +170,8 @@ def verify(path, is_place):
                     it.pop("coord_conflict", None)
                 elif it.get("lat") is not None:
                     it["coord_source"] = "model"
+        else:
+            it["wikidata_searched"] = True
         time.sleep(0.8)
         if (n + 1) % 25 == 0:
             path.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")

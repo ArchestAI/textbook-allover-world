@@ -1,0 +1,568 @@
+{
+ "meta": {
+  "generated": "2026-07-21",
+  "model": "sonnet fleet + gate",
+  "vocab_version": 2,
+  "status": "tagged",
+  "note": "tagged 2026-07-21 (40 events sonnet fleet, 54 main-loop inline); spot audit rides the next audit pass"
+ },
+ "events": {
+  "sg-1948-legislative-council-election": {
+   "upholds": [
+    "popular-sovereignty"
+   ],
+   "condemns": [],
+   "advocates": "Singapore's first election, though limited, was real progress toward self-government — ahead of Malaya's own arrangements."
+  },
+  "sg-2174-cold-war-decolonisation-sea": {
+   "upholds": [],
+   "condemns": []
+  },
+  "sg-2174-european-control-sea": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "Southeast Asians met colonial rule with their own ingenuity and resilience, not passive submission."
+  },
+  "sg-asean-cold-war-8838": {
+   "upholds": [
+    "one-earth"
+   ],
+   "condemns": [],
+   "advocates": "Acting together, Southeast Asia shaped its own Cold War fate."
+  },
+  "sg-asean-formation": {
+   "upholds": [
+    "one-earth"
+   ],
+   "condemns": [],
+   "advocates": "Regional cooperation is a pillar of Singapore's place in the world."
+  },
+  "sg-battle-for-merger-referendum": {
+   "upholds": [
+    "popular-sovereignty"
+   ],
+   "condemns": [],
+   "advocates": "Merger carried democratic legitimacy: the people chose it."
+  },
+  "sg-berlin-blockade": {
+   "upholds": [],
+   "condemns": []
+  },
+  "sg-british-landing-1819": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "Raffles' 1819 landing at Singapore is remembered as a shrewd, pivotal moment of strategic opportunity."
+  },
+  "sg-british-malaya-colonisation": {
+   "upholds": [],
+   "condemns": []
+  },
+  "sg-british-port-city-development-1819-1942": {
+   "upholds": [],
+   "condemns": []
+  },
+  "sg-british-withdrawal-1971": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "The end of empire was a problem to manage, met with self-strengthening rather than resentment."
+  },
+  "sg-china-economic-reforms": {
+   "upholds": [
+    "reform"
+   ],
+   "condemns": [],
+   "advocates": "Economies rise by adapting to the global economy on their own terms."
+  },
+  "sg-china-soviet-relations-8838": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "National interest can override shared ideology in shaping relations between states."
+  },
+  "sg-china-us-relations-8838": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "Hostile powers can normalise relations when security interests align."
+  },
+  "sg-chinese-immigrants-ordinance-1877": {
+   "upholds": [
+    "justice-cry"
+   ],
+   "condemns": [
+    "oppression"
+   ],
+   "advocates": "The 1877 ordinance shows government stepping in to protect Chinese immigrant labourers from the abuses of the indentured 'coolie' system."
+  },
+  "sg-chinese-middle-school-protests": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "Communist influence threatened public order and had to be checked.",
+   "values_proposed": [
+    "public-order"
+   ]
+  },
+  "sg-cold-war-emergence": {
+   "upholds": [
+    "critical-eye"
+   ],
+   "condemns": [],
+   "advocates": "Students should weigh competing historical schools of thought on why the Cold War began, rather than accept a single account."
+  },
+  "sg-cold-war-emergence-8838": {
+   "upholds": [
+    "critical-eye"
+   ],
+   "condemns": [],
+   "advocates": "The Cold War's origins are a live historiographical debate, not a settled question."
+  },
+  "sg-cold-war-end-8838": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "The Cold War ended through many hands — leaders' choices and people's movements together."
+  },
+  "sg-colonial-diverse-communities": {
+   "upholds": [],
+   "condemns": []
+  },
+  "sg-communal-riots-1964": {
+   "upholds": [],
+   "condemns": [
+    "disunity"
+   ]
+  },
+  "sg-communist-china-emergence-cold-war": {
+   "upholds": [],
+   "condemns": []
+  },
+  "sg-communist-china-sino-soviet-alliance": {
+   "upholds": [],
+   "condemns": []
+  },
+  "sg-community-responses-challenges": {
+   "upholds": [
+    "generosity"
+   ],
+   "condemns": [],
+   "advocates": "Ordinary community groups and philanthropic individuals, not colonial authorities, met Singaporeans' needs in hard times."
+  },
+  "sg-critical-scrutiny-singapore-story": {
+   "upholds": [
+    "critical-eye",
+    "knowledge-quest"
+   ],
+   "condemns": [],
+   "advocates": "Even the national story itself is open to examination — ask from whose perspective history is written."
+  },
+  "sg-crown-colony-1867": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "The 1867 shift to direct Colonial Office rule is remembered as a positive step for local governance, won by merchant pressure."
+  },
+  "sg-cuban-missile-crisis": {
+   "upholds": [],
+   "condemns": []
+  },
+  "sg-double-tenth-incident": {
+   "upholds": [],
+   "condemns": [
+    "atrocity"
+   ],
+   "advocates": "Wrongful suspicion under an unaccountable occupying power produced a six-month torture campaign against civilian internees."
+  },
+  "sg-early-trading-networks-china-connections": {
+   "upholds": [],
+   "condemns": []
+  },
+  "sg-economic-transformation": {
+   "upholds": [
+    "reform",
+    "builders"
+   ],
+   "condemns": [],
+   "advocates": "State-led pragmatism turned vulnerability into growth with equity."
+  },
+  "sg-elected-presidency": {
+   "upholds": [
+    "just-rule",
+    "integrity"
+   ],
+   "condemns": [],
+   "advocates": "Even a trusted government builds institutional locks against its own future failings."
+  },
+  "sg-end-cold-war": {
+   "upholds": [],
+   "condemns": []
+  },
+  "sg-fall-of-singapore": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "Singapore fell not to superior force but to a bluff exploiting British fear — nerve mattered more than numbers."
+  },
+  "sg-first-cabinet-sworn-in": {
+   "upholds": [
+    "popular-sovereignty"
+   ],
+   "condemns": [],
+   "advocates": "Self-rule was achieved constitutionally, through the ballot."
+  },
+  "sg-first-census-1824": {
+   "upholds": [],
+   "condemns": []
+  },
+  "sg-garden-city": {
+   "upholds": [
+    "builders"
+   ],
+   "condemns": [],
+   "advocates": "A clean, green city was built deliberately — for the people's quality of life and for the economy."
+  },
+  "sg-h1-cold-war-emergence": {
+   "upholds": [
+    "critical-eye"
+   ],
+   "condemns": [],
+   "advocates": "Cold War origins are contested, not settled — students should weigh competing historical interpretations."
+  },
+  "sg-h1-cuban-missile-crisis": {
+   "upholds": [],
+   "condemns": []
+  },
+  "sg-h1-end-cold-war": {
+   "upholds": [],
+   "condemns": []
+  },
+  "sg-h1-korean-war": {
+   "upholds": [],
+   "condemns": []
+  },
+  "sg-h1-second-indochina-war": {
+   "upholds": [],
+   "condemns": []
+  },
+  "sg-h1-third-indochina-war": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "Southeast Asia's wars had roots of their own, older than the Cold War."
+  },
+  "sg-h2-asean-regional-order": {
+   "upholds": [
+    "one-earth"
+   ],
+   "condemns": [],
+   "advocates": "Regional cooperation built stability where great powers brought conflict."
+  },
+  "sg-h2-korean-war": {
+   "upholds": [],
+   "condemns": []
+  },
+  "sg-h2p-asean-formation": {
+   "upholds": [
+    "one-earth"
+   ],
+   "condemns": [],
+   "advocates": "ASEAN turned a Cold War region into a resilient community."
+  },
+  "sg-h2p-cuban-missile-crisis": {
+   "upholds": [],
+   "condemns": []
+  },
+  "sg-h2p-end-cold-war": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "The Cold War's end has no single owner — triumph, initiative, and people power all contend."
+  },
+  "sg-h3-history-syllabus-2024": {
+   "upholds": [
+    "knowledge-quest",
+    "critical-eye"
+   ],
+   "condemns": [],
+   "advocates": "History is constructed knowledge — students must build and question it themselves."
+  },
+  "sg-historical-inquiry-independent-research": {
+   "upholds": [
+    "knowledge-quest",
+    "critical-eye"
+   ],
+   "condemns": [],
+   "advocates": "Students become historians: the essay is the discipline practised, not recited."
+  },
+  "sg-historiographical-paradigm-shift": {
+   "upholds": [
+    "knowledge-quest",
+    "critical-eye"
+   ],
+   "condemns": [],
+   "advocates": "Historical truth must be examined, not assumed — students judge the debate themselves."
+  },
+  "sg-history-education-philosophy": {
+   "upholds": [
+    "knowledge-quest",
+    "critical-eye"
+   ],
+   "condemns": [],
+   "advocates": "History education balances love of heritage with critical awareness of how knowledge is made."
+  },
+  "sg-independent-nation-survival-regional-tensions": {
+   "upholds": [
+    "national-unity",
+    "builders"
+   ],
+   "condemns": [],
+   "advocates": "Survival demanded defence, diplomacy, and a people made one."
+  },
+  "sg-independent-singapore-life": {
+   "upholds": [
+    "builders",
+    "endurance"
+   ],
+   "condemns": [],
+   "advocates": "Ordinary people's adaptation built the new nation."
+  },
+  "sg-inquiry-based-learning-pedagogy": {
+   "upholds": [
+    "knowledge-quest"
+   ],
+   "condemns": [],
+   "advocates": "How students learn is as important as what they learn."
+  },
+  "sg-japan-aggression-china-1937": {
+   "upholds": [],
+   "condemns": []
+  },
+  "sg-japan-china-aggression-1937": {
+   "upholds": [],
+   "condemns": []
+  },
+  "sg-japanese-occupation-1942-1945": {
+   "upholds": [],
+   "condemns": [
+    "foreign-domination",
+    "oppression"
+   ],
+   "advocates": "The shared suffering of the Occupation years shaped Singaporeans' desire to govern themselves."
+  },
+  "sg-japanese-occupation-impact": {
+   "upholds": [
+    "self-sacrifice"
+   ],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "The trauma of occupation, and the sacrifice of defenders like Lieutenant Adnan, fed Singaporeans' desire for self-rule."
+  },
+  "sg-jeyaretnam-anson": {
+   "upholds": [
+    "popular-sovereignty"
+   ],
+   "condemns": [],
+   "advocates": "Even a dominant system answers to the ballot."
+  },
+  "sg-join-un": {
+   "upholds": [
+    "one-earth"
+   ],
+   "condemns": [],
+   "advocates": "A small new nation secures its sovereignty through the community of nations."
+  },
+  "sg-korean-war-china-role": {
+   "upholds": [],
+   "condemns": []
+  },
+  "sg-korean-war-communist-china": {
+   "upholds": [],
+   "condemns": []
+  },
+  "sg-korean-war-cuban-missile-crisis-8838": {
+   "upholds": [],
+   "condemns": []
+  },
+  "sg-liberation-and-bma": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "The 1945 surrender restored British, not Singaporean, control — 'liberation' meant a change of foreign master, not self-rule."
+  },
+  "sg-malaya-decolonisation": {
+   "upholds": [
+    "liberation"
+   ],
+   "condemns": [],
+   "advocates": "Malaya's independence was won as much through the agency of local nationalist leaders as through British willingness to withdraw."
+  },
+  "sg-malayan-union-inauguration": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "The Malayan Union, though intended as British reform, backfired and spurred the very local political organising it hadn't intended."
+  },
+  "sg-mdu-formed": {
+   "upholds": [
+    "liberation"
+   ],
+   "condemns": [],
+   "advocates": "Singaporeans' first political party was explicitly anti-colonial, demanding independence within a united Malaya."
+  },
+  "sg-merger-and-konfrontasi": {
+   "upholds": [],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "Merger was Singapore's path to economic survival and political legitimacy."
+  },
+  "sg-militarist-japan-1920s-1930s": {
+   "upholds": [],
+   "condemns": [
+    "tyranny"
+   ],
+   "advocates": "Economic hardship and nationalist appeal let Japan's military hijack civilian government and remake society for war."
+  },
+  "sg-militarist-japan-rise": {
+   "upholds": [],
+   "condemns": []
+  },
+  "sg-nazi-germany-rise": {
+   "upholds": [],
+   "condemns": [
+    "tyranny",
+    "foreign-domination"
+   ],
+   "advocates": "Unchecked power is dangerous — Nazi Germany's rise is taught as a cautionary tale about the failure of democracy."
+  },
+  "sg-ne-review-2017": {
+   "upholds": [
+    "national-unity"
+   ],
+   "condemns": [],
+   "advocates": "Citizenship is a cultivated disposition: belonging, reality, hope, and the will to act."
+  },
+  "sg-occupation-administration": {
+   "upholds": [],
+   "condemns": [
+    "foreign-domination",
+    "persecution"
+   ],
+   "advocates": "Japanese rule was a patchwork of rival, often incompetent administrators, at its harshest against the Chinese community."
+  },
+  "sg-operation-coldstore": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "Preventive action against communist subversion secured Malaysia's formation.",
+   "values_proposed": [
+    "public-order"
+   ]
+  },
+  "sg-pap-formed": {
+   "upholds": [
+    "integrity",
+    "popular-sovereignty"
+   ],
+   "condemns": [],
+   "advocates": "Clean, incorruptible leadership is the foundation of self-government."
+  },
+  "sg-paris-peace-conference": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "A punitive peace settlement at Paris sowed the instability that let authoritarian regimes rise."
+  },
+  "sg-post-war-global-forces-communist-china": {
+   "upholds": [],
+   "condemns": []
+  },
+  "sg-postwar-uncertainties-riots": {
+   "upholds": [
+    "national-unity"
+   ],
+   "condemns": [
+    "disunity"
+   ],
+   "advocates": "Stability and racial harmony are hard-won necessities, not givens."
+  },
+  "sg-rendel-constitution-marshall": {
+   "upholds": [
+    "popular-sovereignty"
+   ],
+   "condemns": [],
+   "advocates": "Self-government had to be won step by step, through determination and setback."
+  },
+  "sg-second-indochina-war-8838": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "Southeast Asia emerged from the Cold War era as a stable, integrated region."
+  },
+  "sg-seicho-labour-corps": {
+   "upholds": [],
+   "condemns": [
+    "foreign-domination",
+    "oppression"
+   ],
+   "advocates": "The Japanese occupation ran on forced Singaporean and Malayan labour, conscripted through registration to fuel its own war effort."
+  },
+  "sg-separation-and-independence": {
+   "upholds": [],
+   "condemns": [
+    "disunity"
+   ],
+   "advocates": "Separation was not a victory but the painful failure of a dream of union."
+  },
+  "sg-shared-values-1991": {
+   "upholds": [
+    "national-unity"
+   ],
+   "condemns": [],
+   "advocates": "A nation's identity can be deliberately written — society above self, consensus, harmony."
+  },
+  "sg-singapore-cold-war-8838": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "Small states navigate great-power conflict by their own interests, not by bloc loyalty."
+  },
+  "sg-ss-syllabus-2023": {
+   "upholds": [
+    "just-rule"
+   ],
+   "condemns": [],
+   "advocates": "Good governance and shared responsibility, not contention, work for the good of society."
+  },
+  "sg-treaty-1819": {
+   "upholds": [],
+   "condemns": []
+  },
+  "sg-trump-kim-summit": {
+   "upholds": [
+    "one-earth"
+   ],
+   "condemns": [],
+   "advocates": "A small neutral state can serve the world as its meeting ground."
+  },
+  "sg-usec-korean-war": {
+   "upholds": [],
+   "condemns": []
+  },
+  "sg-usec-vietnam-war": {
+   "upholds": [],
+   "condemns": []
+  },
+  "sg-usec-wwii-outbreak": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "World War II must be understood through both its European and Asia-Pacific roads — the Pacific road is the one that reached Singapore's own shore."
+  },
+  "sg-vietnam-war": {
+   "upholds": [],
+   "condemns": []
+  },
+  "sg-vietnam-war-china-context": {
+   "upholds": [],
+   "condemns": []
+  },
+  "sg-vietnam-war-communist-china": {
+   "upholds": [],
+   "condemns": []
+  },
+  "sg-winsemius-edb-founding": {
+   "upholds": [
+    "builders"
+   ],
+   "condemns": [],
+   "advocates": "Sound institutions and pragmatic advice, not slogans, built Singapore's economic success."
+  }
+ }
+}

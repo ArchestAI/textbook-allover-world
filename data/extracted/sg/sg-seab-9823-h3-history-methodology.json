@@ -1,0 +1,161 @@
+{
+ "_note": "LLM-DRAFT extraction by deepseek/deepseek-v4-flash; mechanically validated (quotes verbatim, vocab, schema). PENDING semantic audit before status 'verified'. AUDITED (Tier-3 agent B, sonnet, 2026-07-19): 3/3 events kept, 0 dropped, 0 added — this is a pure historiography/methodology track (no historical narrative content), so there was nothing else in the unit text to extract. Removed fabricated Mandarin 'local' titles on all 3 events (this English-language document has no Chinese text anywhere in it; local now matches en, as in every other SG unit in this batch). Balanced sg-historiographical-paradigm-shift's actors with the empiricist side of the debate (E.H. Carr, Geoffrey Elton) alongside the postmodernist/critical side already present (Keith Jenkins, Hayden White, Richard J. Evans) — all five verified present in the syllabus's own reading list, none invented. Softened sg-critical-scrutiny-singapore-story's summary: it had asserted the syllabus 'introduces critical historiography that challenges the official Singapore Story', but the syllabus text itself only lists these works in a bibliography without characterising them — rewrote to distinguish what the text says (a reading list) from what's a reasonable inference from the works' own titles. No Cold War/China content in this unit at all, so the jurisdiction-diversity concern found in the sibling H1/H2 units (sg-seab-8838, sg-seab-9174, sg-moe-h1-history-preu) does not apply here.",
+ "extractor": {
+  "provider": "deepseek",
+  "model": "deepseek-v4-flash",
+  "attempts": [
+   {
+    "round": 0,
+    "usage": {
+     "prompt_tokens": 13629,
+     "completion_tokens": 4398,
+     "total_tokens": 18027,
+     "prompt_tokens_details": {
+      "cached_tokens": 256
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 3033
+     },
+     "prompt_cache_hit_tokens": 256,
+     "prompt_cache_miss_tokens": 13373
+    },
+    "secs": 43.2,
+    "problems": []
+   }
+  ]
+ },
+ "events": [
+  {
+   "id": "sg-history-education-philosophy",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Singapore's History Education Philosophy",
+    "local": "Singapore's History Education Philosophy"
+   },
+   "date": {
+    "start": 2024,
+    "precision": "year",
+    "display": "2024 (syllabus publication)"
+   },
+   "location": [
+    "Singapore"
+   ],
+   "actors": [
+    "Ministry of Education, Singapore",
+    "Cambridge University Press & Assessment"
+   ],
+   "summary_as_taught": "The syllabus enshrines a philosophy that history education in Singapore develops students' appreciation of past human experiences, critical awareness of the nature of historical knowledge, and the ability to connect past and present. It emphasizes 21st century competencies: curiosity about the past, openness to multiple perspectives, historical inquiry and skills, and independent, informed judgement.",
+   "quote": {
+    "text": "History education in Singapore seeks to develop in students an appreciation of past human experiences, critical awareness of the nature of historical knowledge, and the ability to make connections between the past and present.",
+    "translation_en": "",
+    "locator": "p. 3"
+   },
+   "themes": [
+    "critical-eye",
+    "knowledge-quest"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The philosophy is presented as the foundation of the entire curriculum from lower secondary to pre-university, common to all three H1/H2/H3 syllabuses. It combines appreciation of the past with critical awareness, indicating a balanced approach between heritage-building and critical thinking rather than pure national commemoration.",
+   "source": {
+    "title": "Singapore-Cambridge GCE A-Level H3 History Syllabus 9823 (pp. 3–4)",
+    "publisher": "Ministry of Education, Singapore & Cambridge University Press & Assessment",
+    "year": 2024,
+    "grade": "A-level H3",
+    "url": "https://www.seab.gov.sg/gce-a-level/a-level-syllabuses-examined-for-school-candidates-2026/",
+    "kind": "curriculum-standard"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-historiographical-paradigm-shift",
+   "country": "SG",
+   "subject": "world-history",
+   "title": {
+    "en": "Historiographical Paradigm Shift: from Empiricism to Postmodernism",
+    "local": "Historiographical Paradigm Shift: from Empiricism to Postmodernism"
+   },
+   "date": {
+    "start": 1970,
+    "end": 2000,
+    "precision": "era",
+    "display": "Late 20th century (1970s–1990s)"
+   },
+   "location": [
+    "Global"
+   ],
+   "actors": [
+    "E.H. Carr",
+    "Geoffrey Elton",
+    "Keith Jenkins",
+    "Hayden White",
+    "Richard J. Evans"
+   ],
+   "summary_as_taught": "The syllabus teaches that ideas about the nature of history have changed from empiricist paradigms, which viewed history as objective truth found in sources, to postmodernist paradigms, which emphasize the constructed and provisional nature of historical knowledge. Students are expected to discuss the relationship between history and truth, and how historical accounts are constructed and contested.",
+   "quote": {
+    "text": "Changing ideas about the nature of history: from empiricist to post-modernist paradigms",
+    "translation_en": "",
+    "locator": "p. 5"
+   },
+   "themes": [
+    "knowledge-quest",
+    "critical-eye"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Taught as an open, unresolved debate rather than a settled shift: the syllabus does not declare postmodernism the winner. Its own reading list points students to both sides — empiricist voices (Carr's 'What Is History?', Elton's 'The Practice of History') and postmodernist challengers (Jenkins), plus a defence of the empiricist position against postmodern relativism (Evans's 'In Defence of History').",
+   "source": {
+    "title": "Singapore-Cambridge GCE A-Level H3 History Syllabus 9823 (p. 5)",
+    "publisher": "Ministry of Education, Singapore & Cambridge University Press & Assessment",
+    "year": 2024,
+    "grade": "A-level H3",
+    "url": "https://www.seab.gov.sg/gce-a-level/a-level-syllabuses-examined-for-school-candidates-2026/",
+    "kind": "curriculum-standard"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-critical-scrutiny-singapore-story",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Critical Scrutiny of the \"Singapore Story\"",
+    "local": "Critical Scrutiny of the \"Singapore Story\""
+   },
+   "date": {
+    "start": 1998,
+    "end": 2005,
+    "precision": "era",
+    "display": "Late 1990s to mid-2000s"
+   },
+   "location": [
+    "Singapore"
+   ],
+   "actors": [
+    "Loh Kah Seng",
+    "Lysa Hong",
+    "Huang Jianli",
+    "Albert Lau"
+   ],
+   "summary_as_taught": "The syllabus's own reading list for 'Singapore's History' includes works examining how Singapore's national narrative has been constructed: Loh Kah Seng's 'Within the Singapore Story' (1998), Hong Lysa and Huang Jianli's 'The Scripting of Singapore's National Heroes: Toying with Pandora's Box' (2002), and Albert Lau's 'Nation-Building and the Singapore Story' (2005). The syllabus text does not itself characterise these works, but pairs the reading list with the AIMS section's call for students to critically appraise how the past is interpreted, portrayed and represented, and to ask from whose perspective history is written.",
+   "quote": {
+    "text": "critically appraising how the past is interpreted, portrayed and represented",
+    "translation_en": "",
+    "locator": "p. 4"
+   },
+   "themes": [
+    "critical-eye"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The syllabus does not itself argue that Singapore's official narrative needs scrutiny — it simply lists these works as recommended reading under the 'Investigating History' component. But their titles ('Within the Singapore Story', 'Toying with Pandora's Box') signal historiographical critique, and their presence in a national exam board's own bibliography is notable: official recognition, at the elective top track, of the scholarly debate over how the Singapore Story has been told.",
+   "source": {
+    "title": "Singapore-Cambridge GCE A-Level H3 History Syllabus 9823 (pp. 4, 12–13)",
+    "publisher": "Ministry of Education, Singapore & Cambridge University Press & Assessment",
+    "year": 2024,
+    "grade": "A-level H3",
+    "url": "https://www.seab.gov.sg/gce-a-level/a-level-syllabuses-examined-for-school-candidates-2026/",
+    "kind": "curriculum-standard"
+   },
+   "status": "verified"
+  }
+ ]
+}

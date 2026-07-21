@@ -1,0 +1,251 @@
+{
+ "_note": "LLM-DRAFT extraction by deepseek/deepseek-v4-flash; mechanically validated (quotes verbatim, vocab, schema). PENDING semantic audit before status 'verified'. AUDITED (Tier-3 agent C, sonnet, 2026-07-19): 5/5 events kept, 0 dropped, 0 added. Grounding rewrites on 3/5: sg-cuban-missile-crisis had invented an entire Wikipedia-style narrative (13-day timeline, Turkey missile swap, Bay of Pigs, secret diplomacy, thaw) where the syllabus itself only lists three bare factors (impact of the Cuban Revolution, role of the superpowers and Cuba, impact on the Cold War) — rewritten to those factors only, and Kennedy/Khrushchev/Castro dropped from actors (none named in this syllabus text; replaced with USA/USSR/Cuba, matching 'role of the superpowers and Cuba'). sg-end-cold-war had invented 'the fall of the Berlin Wall in November 1989' — the Wall is never named anywhere in this document; rewritten to the syllabus's own four named factors (USA containment policy, USSR decline/Gorbachev's New Thinking and Sinatra Doctrine, Eastern European revolutions in Poland/East Germany, and the historiographical-interpretations debate), title and date corrected from a fabricated single year 1989 to the text's own '1980s' framing bracketed by Theme I's stated 1945-1991 range. sg-berlin-blockade's summary asserted specific narrative detail (blocked land access, the airlift, NATO caused by it) not in the text, which only names the Blockade as one item in an 8-item list of 'manifestations of emerging tensions' — rewritten to name the list itself, quote swapped from a generic Theme-I epigraph to the actual list line (verbatim, includes 'Berlin Blockade'), Stalin/Truman/West-Berliners dropped from actors as unnamed in this text, emphasis lowered 5->2 to reflect a bare list mention vs. the developed sub-bulleted case studies. Added theme reform-unravels to sg-end-cold-war (Gorbachev's reforms dissolving the USSR, matching the vocabulary's own example — SG becomes a 3rd lane after CN+FR). Added alignment.global_key: cold-war (sg-berlin-blockade, sg-end-cold-war) and cuban-missile-crisis (sg-cuban-missile-crisis, exact registry match, SG becomes a 6th telling). Added a verbatim quote to sg-cuban-missile-crisis (the syllabus's own assessment-design note that Korean War/Vietnam War/Cuban Missile Crisis will not be compared against each other). sg-asean-formation and sg-china-economic-reforms were already well-grounded; only light framing/title polish on the latter (removed 'attracted foreign investment... rapid economic growth' outcome claims not stated in the text, kept to the syllabus's own five named factors). title.local set to match title.en throughout (this English-language MOE document has no local-language text; matches the lane-wide convention). Omission note: this 47-page syllabus has six major theme headings across two papers; the Tier-1 draft surfaced only 5 events, all from Paper 1 Themes I-II. Paper 1 Theme I's own Korean War and Vietnam War case studies (named alongside Cuban Missile Crisis) and Theme III's Indo-Pakistani/Arab-Israeli/Congo/Bosnia case studies, plus all of Paper 2 (Forming Nation-States, Economic Change After Independence, and Theme III's Preah Vihear/Sabah/Konfrontasi/Singapore-Malaysia water dispute/Third Indochina War case studies) went undrafted — worth a manifest note and possible backfill; not added here as out of this audit's scope.",
+ "extractor": {
+  "provider": "deepseek",
+  "model": "deepseek-v4-flash",
+  "attempts": [
+   {
+    "round": 0,
+    "usage": {
+     "prompt_tokens": 16181,
+     "completion_tokens": 6799,
+     "total_tokens": 22980,
+     "prompt_tokens_details": {
+      "cached_tokens": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 4691
+     },
+     "prompt_cache_hit_tokens": 0,
+     "prompt_cache_miss_tokens": 16181
+    },
+    "secs": 51.5,
+    "problems": []
+   }
+  ]
+ },
+ "events": [
+  {
+   "id": "sg-berlin-blockade",
+   "country": "SG",
+   "subject": "world-history",
+   "title": {
+    "en": "The Berlin Blockade (1948–1949)",
+    "local": "The Berlin Blockade (1948–1949)"
+   },
+   "date": {
+    "start": 1948,
+    "end": 1949,
+    "precision": "year",
+    "display": "1948–1949"
+   },
+   "location": [
+    "Berlin, Germany"
+   ],
+   "actors": [
+    "USA",
+    "USSR"
+   ],
+   "summary_as_taught": "The syllabus names the Berlin Blockade among the manifestations of emerging Cold War tensions after the Second World War, alongside the Yalta and Potsdam conferences, the Sovietisation of Eastern Europe, Churchill's Iron Curtain speech, Kennan's Long Telegram, the Truman Doctrine and Marshall Plan, and the formation of NATO and the Warsaw Pact. Students also study competing historical interpretations of the Cold War's origins — traditional, revisionist, post-revisionist, and post-Cold War readings.",
+   "quote": {
+    "text": "Manifestations of emerging tensions: Yalta and Potsdam conferences, Sovietisation of Eastern Europe, Churchill’s Iron Curtain speech, Kennan’s Long Telegram, Truman Doctrine and Marshall Plan, Berlin Blockade, NATO and Warsaw Pact",
+    "translation_en": "",
+    "locator": "5"
+   },
+   "themes": [],
+   "emphasis": 2,
+   "framing_notes": "The Blockade is one unelaborated item in a compact eight-item list of Cold War flashpoints — the syllabus gives it no more weight or detail than the Iron Curtain speech or the Marshall Plan beside it. The list's shape is itself notable: causes and manifestations are taught as a single accumulating chain rather than as separate crises.",
+   "alignment": {
+    "global_key": "cold-war"
+   },
+   "source": {
+    "title": "History Syllabus, Pre-University H2 (revised — implementation starting with 2026 JC1/PU1 cohort)",
+    "publisher": "Ministry of Education, Singapore — Curriculum Planning and Development Division",
+    "year": 2023,
+    "grade": "Pre-University H2",
+    "url": "https://www.moe.gov.sg/media/files/post-secondary/syllabuses/a5b284f0-d5da-44a1-b931-eec781a44b94.pdf",
+    "kind": "curriculum-standard"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-h2p-cuban-missile-crisis",
+   "country": "SG",
+   "subject": "world-history",
+   "title": {
+    "en": "The Cuban Missile Crisis (1962)",
+    "local": "The Cuban Missile Crisis (1962)"
+   },
+   "date": {
+    "start": 1962,
+    "precision": "year",
+    "display": "1962"
+   },
+   "location": [
+    "Cuba",
+    "USA",
+    "USSR"
+   ],
+   "actors": [
+    "USA",
+    "USSR",
+    "Cuba"
+   ],
+   "summary_as_taught": "The syllabus studies the Cuban Missile Crisis of 1962 through the impact of the Cuban Revolution on Cuba's relations with the USA and USSR, and how this fed into wider Cold War developments. Students examine the outbreak and development of the conflict — the role of the superpowers and Cuba — and its impact on the Cold War.",
+   "quote": {
+    "text": "Questions set will not require candidates to compare the Korean War, the Vietnam War and the Cuban Missile Crisis.",
+    "translation_en": "",
+    "locator": "5"
+   },
+   "themes": [],
+   "emphasis": 4,
+   "framing_notes": "The syllabus keeps the Korean War, Vietnam War and Cuban Missile Crisis as three parallel case studies of the Cold War 'going global' but an explicit assessment note bars candidates from comparing them against each other — each is examined on its own terms of causes, superpower and local-actor roles, and impact.",
+   "alignment": {
+    "global_key": "cuban-missile-crisis"
+   },
+   "source": {
+    "title": "History Syllabus, Pre-University H2 (revised — implementation starting with 2026 JC1/PU1 cohort)",
+    "publisher": "Ministry of Education, Singapore — Curriculum Planning and Development Division",
+    "year": 2023,
+    "grade": "Pre-University H2",
+    "url": "https://www.moe.gov.sg/media/files/post-secondary/syllabuses/a5b284f0-d5da-44a1-b931-eec781a44b94.pdf",
+    "kind": "curriculum-standard"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-h2p-end-cold-war",
+   "country": "SG",
+   "subject": "world-history",
+   "title": {
+    "en": "The End of the Cold War (1980s–1991)",
+    "local": "The End of the Cold War (1980s–1991)"
+   },
+   "date": {
+    "start": 1980,
+    "end": 1991,
+    "precision": "decade",
+    "display": "1980s–1991"
+   },
+   "location": [
+    "Eastern Europe",
+    "Berlin",
+    "USSR"
+   ],
+   "actors": [
+    "Mikhail Gorbachev",
+    "Ronald Reagan",
+    "Eastern European protesters"
+   ],
+   "summary_as_taught": "The syllabus frames the end of the Cold War through the USA's policy of renewed confrontation and containment — arms control negotiations, the Strategic Defense Initiative, the Reagan Doctrine — meeting the decline of the USSR through economic problems and Gorbachev's 'New Thinking' and 'Sinatra Doctrine', alongside the Eastern European movements and revolutions of the 1980s in Poland and East Germany. Historical interpretations of why the Cold War ended are taught as a live debate: Western triumphalist, Soviet initiative, and 'People Power' readings.",
+   "quote": {
+    "text": "Today’s multipolar world is shaped by the legacy of the Cold War.",
+    "translation_en": "",
+    "locator": "5"
+   },
+   "themes": [
+    "reform-unravels"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The syllabus never names the Berlin Wall itself; the end of the Cold War is taught as the convergence of a USA policy shift and a USSR internal collapse, not as a single symbolic moment. Gorbachev's reforms are taught as the mechanism of the USSR's own decline — the same reform-unravels arc China and France's books trace for perestroika.",
+   "alignment": {
+    "global_key": "cold-war"
+   },
+   "source": {
+    "title": "History Syllabus, Pre-University H2 (revised — implementation starting with 2026 JC1/PU1 cohort)",
+    "publisher": "Ministry of Education, Singapore — Curriculum Planning and Development Division",
+    "year": 2023,
+    "grade": "Pre-University H2",
+    "url": "https://www.moe.gov.sg/media/files/post-secondary/syllabuses/a5b284f0-d5da-44a1-b931-eec781a44b94.pdf",
+    "kind": "curriculum-standard"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-h2p-asean-formation",
+   "country": "SG",
+   "subject": "world-history",
+   "title": {
+    "en": "Formation of the Association of Southeast Asian Nations (ASEAN) (1967)",
+    "local": "Formation of the Association of Southeast Asian Nations (ASEAN) (1967)"
+   },
+   "date": {
+    "start": 1967,
+    "precision": "year",
+    "display": "1967"
+   },
+   "location": [
+    "Bangkok, Thailand"
+   ],
+   "actors": [
+    "Indonesia",
+    "Malaysia",
+    "Philippines",
+    "Singapore",
+    "Thailand"
+   ],
+   "summary_as_taught": "ASEAN was founded in 1967 by Southeast Asian countries to promote regional stability, economic cooperation, and security amidst the Cold War. The syllabus frames its formation as shaped by regional interests, individual member-states' interests, and Cold War developments — a response to a mix of intra-regional tensions and the impetus for cooperation.",
+   "quote": {
+    "text": "Formed amid the Cold War, ASEAN increasingly served as a vehicle for Southeast Asian countries to forge regional resilience and adapt to the new post-Cold War environment.",
+    "translation_en": "",
+    "locator": "12"
+   },
+   "themes": [
+    "one-earth"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The syllabus frames ASEAN as a successful example of regional cooperation that contributed to stability and integration in Southeast Asia, emphasizing Cold War dynamics and its adaptation into the post-Cold War era. As Singapore's own regional institution, this is a distinctly first-person telling compared to the era's other, more distant case studies.",
+   "source": {
+    "title": "History Syllabus, Pre-University H2 (revised — implementation starting with 2026 JC1/PU1 cohort)",
+    "publisher": "Ministry of Education, Singapore — Curriculum Planning and Development Division",
+    "year": 2023,
+    "grade": "Pre-University H2",
+    "url": "https://www.moe.gov.sg/media/files/post-secondary/syllabuses/a5b284f0-d5da-44a1-b931-eec781a44b94.pdf",
+    "kind": "curriculum-standard"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-china-economic-reforms",
+   "country": "SG",
+   "subject": "world-history",
+   "title": {
+    "en": "China's Economic Transformation After 1978",
+    "local": "China's Economic Transformation After 1978"
+   },
+   "date": {
+    "start": 1978,
+    "end": 2000,
+    "precision": "era",
+    "display": "1978–2000"
+   },
+   "location": [
+    "China"
+   ],
+   "actors": [
+    "Deng Xiaoping",
+    "Chinese Communist Party"
+   ],
+   "summary_as_taught": "The syllabus studies China's post-1978 economic transformation through five named factors: the problems of the Maoist economy, state intervention, market-oriented reforms, the open door policy, and international developments. It is framed as a case study — alongside post-war Japan's economic transformation — in how East Asian economies leveraged a changing global economy to chart their own paths to development; a note specifies that questions will not require comparing the two.",
+   "quote": {
+    "text": "Situated within this changing global economy, the East Asian economies of post-war Japan and post-1978 China showcased how countries leveraged global economic changes to chart their own paths to economic development.",
+    "translation_en": "",
+    "locator": "7"
+   },
+   "themes": [
+    "reform"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The syllabus presents China's economic transformation as a case study of state-led development and adaptation to global economic changes, paired with (but explicitly not compared against) Japan's own post-war transformation in the same theme.",
+   "source": {
+    "title": "History Syllabus, Pre-University H2 (revised — implementation starting with 2026 JC1/PU1 cohort)",
+    "publisher": "Ministry of Education, Singapore — Curriculum Planning and Development Division",
+    "year": 2023,
+    "grade": "Pre-University H2",
+    "url": "https://www.moe.gov.sg/media/files/post-secondary/syllabuses/a5b284f0-d5da-44a1-b931-eec781a44b94.pdf",
+    "kind": "curriculum-standard"
+   },
+   "status": "verified"
+  }
+ ]
+}

@@ -1,0 +1,156 @@
+{
+ "_note": "LLM-DRAFT extraction by deepseek/deepseek-v4-flash; mechanically validated (quotes verbatim, vocab, schema). PENDING semantic audit before status 'verified'. AUDITED (Tier-3 agent C, sonnet, 2026-07-19): 3/3 events kept, 0 dropped, 0 added — a pure historiography/methodology track (independent-research pedagogy, no historical narrative content), matching the sibling SEAB-9823 unit's finding that there is nothing else in this text to extract. Removed a fabricated Mandarin 'local' title on all 3 events (this English-language MOE document has no Chinese text anywhere in it; local now matches en, per the lane-wide convention). Removed the theme knowledge-quest from sg-h3-history-syllabus-2024 and sg-historical-inquiry-independent-research: the vocabulary's own examples (Planck & Einstein, al-Biruni, the Brahmi/Linear-B decipherments) are all taught STORIES about a historical figure's quest to understand the world; these two events are the curriculum's own procedural requirement that students conduct research, not a narrated story about a knowledge-seeker — a different kind of content, so the tag was a stretch beyond what the text attaches. critical-eye is kept on both (well-supported: 'critically appraise how the past is interpreted, portrayed and represented' is a near-verbatim match). Fixed sg-inquiry-based-learning-pedagogy's subject from world-history to national-history for consistency with the other two events — all three are about SG's own curriculum design, not the wider world's history, and the syllabus's fixed three-value subject enum has no 'pedagogy' option. All three summaries were independently checked against the source text and found well-grounded (the 'critically appraise how the past is interpreted, portrayed and represented' and 'how students learn is as important as what they learn' lines are verbatim in the text); no content changes were needed beyond the theme and subject fixes above.",
+ "extractor": {
+  "provider": "deepseek",
+  "model": "deepseek-v4-flash",
+  "attempts": [
+   {
+    "round": 0,
+    "usage": {
+     "prompt_tokens": 11282,
+     "completion_tokens": 1406,
+     "total_tokens": 12688,
+     "prompt_tokens_details": {
+      "cached_tokens": 0
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 1398
+     },
+     "prompt_cache_hit_tokens": 0,
+     "prompt_cache_miss_tokens": 11282
+    },
+    "secs": 15.9,
+    "problems": [
+     "output must contain a non-empty 'events' array"
+    ]
+   },
+   {
+    "round": 1,
+    "usage": {
+     "prompt_tokens": 11306,
+     "completion_tokens": 2259,
+     "total_tokens": 13565,
+     "prompt_tokens_details": {
+      "cached_tokens": 11264
+     },
+     "completion_tokens_details": {
+      "reasoning_tokens": 1013
+     },
+     "prompt_cache_hit_tokens": 11264,
+     "prompt_cache_miss_tokens": 42
+    },
+    "secs": 20.7,
+    "problems": []
+   }
+  ]
+ },
+ "events": [
+  {
+   "id": "sg-h3-history-syllabus-2024",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Launch of the 2024 H3 History Syllabus",
+    "local": "Launch of the 2024 H3 History Syllabus"
+   },
+   "date": {
+    "start": 2024,
+    "precision": "year",
+    "display": "2024"
+   },
+   "location": [
+    "Singapore"
+   ],
+   "actors": [
+    "Curriculum Planning and Development Division, Ministry of Education, Singapore"
+   ],
+   "summary_as_taught": "The 2024 H3 History syllabus treats history as constructed knowledge, emphasizing inquiry, source evaluation, and multiple perspectives. It is designed to develop students as independent historical researchers who critically appraise how the past is interpreted, portrayed and represented.",
+   "themes": [
+    "critical-eye"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The syllabus foregrounds disciplinary thinking and constructivist pedagogy, framing history as provisional interpretation rather than fixed narrative. It stresses students' own research as central to learning.",
+   "source": {
+    "title": "History Teaching and Learning Syllabus, Pre-University H3 (2024 edition, whole document)",
+    "publisher": "Ministry of Education, Singapore",
+    "year": 2024,
+    "grade": "Pre-University (A-Level) H3",
+    "url": "https://www.moe.gov.sg/media/files/post-secondary/syllabuses/humanities/2e269ad1-3d70-4c06-ab98-9948a7226cf5.pdf",
+    "kind": "curriculum-standard"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-inquiry-based-learning-pedagogy",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Adoption of Inquiry-Based Learning as Core History Pedagogy",
+    "local": "Adoption of Inquiry-Based Learning as Core History Pedagogy"
+   },
+   "date": {
+    "start": 2024,
+    "precision": "year",
+    "display": "2024 (implementation with 2024 Pre-University Two cohort)"
+   },
+   "location": [
+    "Singapore"
+   ],
+   "actors": [
+    "Curriculum Planning and Development Division",
+    "Ministry of Education"
+   ],
+   "summary_as_taught": "Inquiry-based learning is recommended as the core pedagogy for A-Level History, reflecting the process of 'doing history'. The syllabus describes a cyclical model: sparking curiosity, gathering evidence, exercising reasoning, and reflective thinking. This approach aims to build historical understanding through authentic engagement with sources and questions.",
+   "themes": [
+    "critical-eye"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The syllabus explicitly frames learning as constructivist: 'how students learn is as important as what they learn.' It distinguishes between structured, guided and open inquiry, with H3 focusing on open inquiry for independent research.",
+   "source": {
+    "title": "History Teaching and Learning Syllabus, Pre-University H3 (2024 edition, Section 2)",
+    "publisher": "Ministry of Education, Singapore",
+    "year": 2024,
+    "grade": "Pre-University (A-Level) H3",
+    "url": "https://www.moe.gov.sg/media/files/post-secondary/syllabuses/humanities/2e269ad1-3d70-4c06-ab98-9948a7226cf5.pdf",
+    "kind": "curriculum-standard"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-historical-inquiry-independent-research",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Independent Historical Research as Summative Assessment",
+    "local": "Independent Historical Research as Summative Assessment"
+   },
+   "date": {
+    "start": 2024,
+    "precision": "year",
+    "display": "2024 (commencing November of first academic year, submission by September of second)"
+   },
+   "location": [
+    "Singapore"
+   ],
+   "actors": [
+    "H3 History students",
+    "Cambridge International Examinations"
+   ],
+   "summary_as_taught": "The H3 History syllabus culminates in an independent research essay of 3000–3500 words, submitted to Cambridge for summative assessment. Students choose a topic, conduct a literature scan, gather and evaluate sources, and construct a sustained argument. The process is designed to develop self-directed learning, critical thinking, and a deep appreciation of how historical knowledge is constructed.",
+   "themes": [
+    "critical-eye"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The research essay is the centerpiece of H3, described as 'the product of H3 History'. The syllabus stresses that the process includes reflective thinking on one's own approach, building metacognition. It is intended to stretch students cognitively and foster passion for the discipline.",
+   "source": {
+    "title": "History Teaching and Learning Syllabus, Pre-University H3 (2024 edition, Sections 1.4, 3.2, 4.1)",
+    "publisher": "Ministry of Education, Singapore",
+    "year": 2024,
+    "grade": "Pre-University (A-Level) H3",
+    "url": "https://www.moe.gov.sg/media/files/post-secondary/syllabuses/humanities/2e269ad1-3d70-4c06-ab98-9948a7226cf5.pdf",
+    "kind": "curriculum-standard"
+   },
+   "status": "verified"
+  }
+ ]
+}

@@ -1,0 +1,332 @@
+{
+ "events": [
+  {
+   "id": "sg-cold-war-emergence",
+   "country": "SG",
+   "subject": "world-history",
+   "title": {
+    "en": "Emergence of the Cold War after WWII",
+    "local": ""
+   },
+   "date": {
+    "start": 1945,
+    "end": 1947,
+    "precision": "year",
+    "display": "1945–1947"
+   },
+   "location": [
+    "Europe",
+    "USA",
+    "USSR"
+   ],
+   "actors": [
+    "USA",
+    "USSR",
+    "Winston Churchill",
+    "Harry Truman",
+    "Joseph Stalin",
+    "George Kennan"
+   ],
+   "summary_as_taught": "The syllabus teaches that the Cold War emerged from ideological opposition between the USA and USSR after WWII, manifested through conferences, the Iron Curtain speech, Kennan's Long Telegram, Truman Doctrine, Marshall Plan, Berlin Blockade, and formation of NATO and Warsaw Pact. Students examine historical interpretations: traditional, revisionist, post-revisionist, post-Cold War.",
+   "quote": {
+    "text": "In this theme, students will study the Cold War which resulted from the USA and USSR emerging as ideologically-opposed superpowers after the Second World War.",
+    "translation_en": "",
+    "locator": "8"
+   },
+   "themes": [],
+   "emphasis": 4,
+   "framing_notes": "The syllabus presents the Cold War origins as a debate with multiple historiographical interpretations, encouraging critical evaluation. It emphasizes the intertwining of ideology, security, and the role of key actors.",
+   "source": {
+    "title": "History (Syllabus 9174) — Singapore-Cambridge GCE Advanced Level H2, 2026 examination (pp. 3-4, 6-8)",
+    "publisher": "Ministry of Education, Singapore & Cambridge University Press & Assessment",
+    "year": 2024,
+    "grade": "A-Level H2",
+    "url": "https://www.seab.gov.sg/gce-a-level/a-level-syllabuses-examined-for-school-candidates-2026/",
+    "kind": "curriculum-standard"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "cold-war"
+   }
+  },
+  {
+   "id": "sg-h2-korean-war",
+   "country": "SG",
+   "subject": "world-history",
+   "title": {
+    "en": "Korean War: the Cold War's first Asian case study",
+    "local": ""
+   },
+   "date": {
+    "start": 1950,
+    "end": 1953,
+    "precision": "year",
+    "display": "1950–1953"
+   },
+   "location": [
+    "Korean Peninsula"
+   ],
+   "actors": [
+    "USA",
+    "USSR",
+    "China",
+    "North Korea",
+    "South Korea"
+   ],
+   "summary_as_taught": "The first of the syllabus's three 'Manifestations of the Global Cold War': students study China's emergence as a communist power and the Cold War tensions it brought to Asia, then the outbreak and development of the Korean conflict through the roles of the superpowers, China, North Korea and South Korea, and its impact on the Cold War.",
+   "quote": {
+    "text": "China’s emergence as a communist power and emerging Cold War tensions in Asia",
+    "translation_en": "",
+    "locator": "7-8"
+   },
+   "themes": [],
+   "emphasis": 3,
+   "framing_notes": "Korea is taught as the hinge where the Cold War became global and Asian — the syllabus reaches it through China's communist turn rather than through Korean experience, and assigns no blame for the war's outbreak. Restored at Tier-3: the Tier-1 draft skipped this case study entirely while keeping its two siblings (Cuba, Vietnam).",
+   "source": {
+    "title": "History (Syllabus 9174) — Singapore-Cambridge GCE Advanced Level H2, 2026 examination (pp. 7-8)",
+    "publisher": "Ministry of Education, Singapore & Cambridge University Press & Assessment",
+    "year": 2024,
+    "grade": "A-Level H2",
+    "url": "https://www.seab.gov.sg/gce-a-level/a-level-syllabuses-examined-for-school-candidates-2026/",
+    "kind": "curriculum-standard"
+   },
+   "alignment": {
+    "global_key": "korean-war"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-cuban-missile-crisis",
+   "country": "SG",
+   "subject": "world-history",
+   "title": {
+    "en": "Cuban Missile Crisis: The Brink of Nuclear War",
+    "local": ""
+   },
+   "date": {
+    "start": 1962,
+    "precision": "year",
+    "display": "1962"
+   },
+   "location": [
+    "Cuba",
+    "USA",
+    "USSR"
+   ],
+   "actors": [
+    "John F. Kennedy",
+    "Nikita Khrushchev",
+    "Fidel Castro"
+   ],
+   "summary_as_taught": "The syllabus examines the impact of the Cuban Revolution on Cuba's relations with the USA and USSR, the outbreak and development of the conflict involving superpowers and Cuba, and its impact on the Cold War. It is taught as a key manifestation of global Cold War tensions.",
+   "quote": {
+    "text": "Cuban Missile Crisis (1962) − impact of the Cuban Revolution on Cuba’s relations with the USA and USSR, and developments in the Cold War",
+    "translation_en": "",
+    "locator": "7-8"
+   },
+   "themes": [],
+   "emphasis": 3,
+   "framing_notes": "Listed as one of three case studies under 'Manifestations of the Global Cold War' (with Korea and Vietnam). The syllabus voice is analytical — outbreak, development, impact — with no blame assigned and no commemorative framing; the crisis is a specimen for studying superpower conflict dynamics.",
+   "source": {
+    "title": "History (Syllabus 9174) — Singapore-Cambridge GCE Advanced Level H2, 2026 examination (pp. 7-8)",
+    "publisher": "Ministry of Education, Singapore & Cambridge University Press & Assessment",
+    "year": 2024,
+    "grade": "A-Level H2",
+    "url": "https://www.seab.gov.sg/gce-a-level/a-level-syllabuses-examined-for-school-candidates-2026/",
+    "kind": "curriculum-standard"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "cuban-missile-crisis"
+   }
+  },
+  {
+   "id": "sg-vietnam-war",
+   "country": "SG",
+   "subject": "world-history",
+   "title": {
+    "en": "Vietnam War: Cold War Conflict in Asia",
+    "local": ""
+   },
+   "date": {
+    "start": 1959,
+    "end": 1975,
+    "precision": "year",
+    "display": "1959–1975"
+   },
+   "location": [
+    "Vietnam",
+    "USA",
+    "USSR",
+    "China"
+   ],
+   "actors": [
+    "USA",
+    "North Vietnam",
+    "South Vietnam",
+    "China",
+    "USSR"
+   ],
+   "summary_as_taught": "The syllabus covers the impact of the First Indochina War on USA's relations with North and South Vietnam, the outbreak and development of the conflict with roles of superpowers, China, North and South Vietnam, and its impact on the Cold War. Students evaluate how the war affected Cold War dynamics.",
+   "quote": {
+    "text": "outbreak and development of conflict: role of the superpowers, China, North Vietnam and South Vietnam − impact on the Cold War",
+    "translation_en": "",
+    "locator": "7-8"
+   },
+   "themes": [],
+   "emphasis": 4,
+   "framing_notes": "The second Asian Cold War case study. Taught through the impact of the First Indochina War on US relations with the two Vietnams, then outbreak, development, and impact on the Cold War — an actor-analysis frame with no moral verdict on any party.",
+   "source": {
+    "title": "History (Syllabus 9174) — Singapore-Cambridge GCE Advanced Level H2, 2026 examination (p. 8)",
+    "publisher": "Ministry of Education, Singapore & Cambridge University Press & Assessment",
+    "year": 2024,
+    "grade": "A-Level H2",
+    "url": "https://www.seab.gov.sg/gce-a-level/a-level-syllabuses-examined-for-school-candidates-2026/",
+    "kind": "curriculum-standard"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "vietnam-war"
+   }
+  },
+  {
+   "id": "sg-end-cold-war",
+   "country": "SG",
+   "subject": "world-history",
+   "title": {
+    "en": "The End of the Cold War",
+    "local": ""
+   },
+   "date": {
+    "start": 1985,
+    "end": 1991,
+    "precision": "year",
+    "display": "1985–1991"
+   },
+   "location": [
+    "USA",
+    "USSR",
+    "Eastern Europe",
+    "Germany"
+   ],
+   "actors": [
+    "Mikhail Gorbachev",
+    "Ronald Reagan",
+    "Lech Wałęsa",
+    "East German protesters"
+   ],
+   "summary_as_taught": "The syllabus covers the USA's renewed confrontation and containment policy (Reagan Doctrine, SDI), the decline of the USSR (economic problems, Gorbachev's 'New Thinking', Sinatra Doctrine), and Eastern European movements and revolutions in the 1980s, particularly Poland and East Germany. Students evaluate historical interpretations: Western triumphalist, Soviet initiative, and 'People Power' debates.",
+   "quote": {
+    "text": "How did the Cold War develop? How did the Cold War impact global developments after 1945?",
+    "translation_en": "",
+    "locator": "8"
+   },
+   "themes": [
+    "reform",
+    "unification"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The end of the Cold War is presented as a multi-causal process involving both superpower actions and popular movements. The syllabus emphasizes historiographical debate, encouraging students to weigh different explanations.",
+   "source": {
+    "title": "History (Syllabus 9174) — Singapore-Cambridge GCE Advanced Level H2, 2026 examination (pp. 8-9)",
+    "publisher": "Ministry of Education, Singapore & Cambridge University Press & Assessment",
+    "year": 2024,
+    "grade": "A-Level H2",
+    "url": "https://www.seab.gov.sg/gce-a-level/a-level-syllabuses-examined-for-school-candidates-2026/",
+    "kind": "curriculum-standard"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "cold-war"
+   }
+  },
+  {
+   "id": "sg-h2-asean-regional-order",
+   "country": "SG",
+   "subject": "world-history",
+   "title": {
+    "en": "Formation of ASEAN: Regional Cooperation in Southeast Asia",
+    "local": ""
+   },
+   "date": {
+    "start": 1967,
+    "precision": "year",
+    "display": "1967"
+   },
+   "location": [
+    "Southeast Asia"
+   ],
+   "actors": [
+    "Indonesia",
+    "Malaysia",
+    "Philippines",
+    "Singapore",
+    "Thailand"
+   ],
+   "summary_as_taught": "The syllabus examines the factors shaping the formation of ASEAN: regional interests, interests of individual member-states, and Cold War developments. It also covers the growth and development of ASEAN in building regional stability and security and promoting regional economic cooperation, as well as relations with external powers.",
+   "quote": {
+    "text": "Collectively, these countries formed new relationships with external powers and developed a new identity as the Association of Southeast Asian Nations (ASEAN).",
+    "translation_en": "",
+    "locator": "8"
+   },
+   "themes": [
+    "one-earth"
+   ],
+   "emphasis": 4,
+   "framing_notes": "ASEAN is presented as a successful regional organization that contributed to stability and economic cooperation in Southeast Asia, formed during the Cold War. The syllabus emphasizes its role in managing inter-state tensions and fostering regional identity.",
+   "source": {
+    "title": "History (Syllabus 9174) — Singapore-Cambridge GCE Advanced Level H2, 2026 examination (pp. 17-18)",
+    "publisher": "Ministry of Education, Singapore & Cambridge University Press & Assessment",
+    "year": 2024,
+    "grade": "A-Level H2",
+    "url": "https://www.seab.gov.sg/gce-a-level/a-level-syllabuses-examined-for-school-candidates-2026/",
+    "kind": "curriculum-standard"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-economic-transformation",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Singapore's Economic Change After Independence",
+    "local": ""
+   },
+   "date": {
+    "start": 1965,
+    "end": 1990,
+    "precision": "decade",
+    "display": "1965–1990s"
+   },
+   "location": [
+    "Singapore"
+   ],
+   "actors": [
+    "People's Action Party (PAP)",
+    "Lee Kuan Yew",
+    "Goh Keng Swee"
+   ],
+   "summary_as_taught": "The syllabus teaches that after independence, Singapore pursued economic change through state-led development, shifting from import-substitution to export-oriented industrialization, modernizing the financial services sector, and leveraging foreign direct investment. Domestic economic conditions, government strategies, private businesses, and external Cold War developments shaped this transformation. Outcomes included high economic growth, improved equity, and increased domestic control.",
+   "quote": {
+    "text": "In this theme, students will examine the economic change in Southeast Asia and its diverse outcomes for the economy and people.",
+    "translation_en": "",
+    "locator": "11"
+   },
+   "themes": [
+    "reform",
+    "builders"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Singapore's economic success is presented as a result of pragmatic government intervention and adaptability to global changes. The syllabus stresses the role of government and the pursuit of growth, equity, and nationalism.",
+   "source": {
+    "title": "History (Syllabus 9174) — Singapore-Cambridge GCE Advanced Level H2, 2026 examination (pp. 15-16)",
+    "publisher": "Ministry of Education, Singapore & Cambridge University Press & Assessment",
+    "year": 2024,
+    "grade": "A-Level H2",
+    "url": "https://www.seab.gov.sg/gce-a-level/a-level-syllabuses-examined-for-school-candidates-2026/",
+    "kind": "curriculum-standard"
+   },
+   "status": "verified"
+  }
+ ]
+}

@@ -1,71 +1,77 @@
 {
-  "_note": "Country registry for all data layers. Order = lane order in the visualization (oldest events first reads naturally top-down).",
-  "countries": [
-    {
-      "code": "IN",
-      "name": "India",
-      "name_local": "भारत",
-      "color": "#d98e32"
-    },
-    {
-      "code": "GR",
-      "name": "Greece",
-      "name_local": "Ελλάδα",
-      "color": "#4f7fd4"
-    },
-    {
-      "code": "TR",
-      "name": "Turkey",
-      "name_local": "Türkiye",
-      "color": "#c75d8a"
-    },
-    {
-      "code": "ET",
-      "name": "Ethiopia",
-      "name_local": "ኢትዮጵያ",
-      "color": "#a8a13c"
-    },
-    {
-      "code": "JP",
-      "name": "Japan",
-      "name_local": "日本",
-      "color": "#d4544f"
-    },
-    {
-      "code": "MX",
-      "name": "Mexico",
-      "name_local": "México",
-      "color": "#4fa86b"
-    },
-    {
-      "code": "IR",
-      "name": "Iran",
-      "name_local": "ایران",
-      "color": "#3aa89e"
-    },
-    {
-      "code": "EG",
-      "name": "Egypt",
-      "name_local": "مصر",
-      "color": "#9b7ec2"
-    },
-    {
-      "code": "CN",
-      "name": "China",
-      "name_local": "中国",
-      "color": "#ddc24b"
-    },
-    {
-      "code": "US",
-      "name": "United States",
-      "name_local": "",
-      "color": "#3d5a80"
-    },
-    {
-      "code": "FR",
-      "name": "France",
-      "name_local": "France",
-      "color": "#318ce7"
-    }
-  ]
+ "_note": "Country registry for all data layers. Order = lane order in the visualization (oldest events first reads naturally top-down).",
+ "countries": [
+  {
+   "code": "IN",
+   "name": "India",
+   "name_local": "भारत",
+   "color": "#d98e32"
+  },
+  {
+   "code": "GR",
+   "name": "Greece",
+   "name_local": "Ελλάδα",
+   "color": "#4f7fd4"
+  },
+  {
+   "code": "TR",
+   "name": "Turkey",
+   "name_local": "Türkiye",
+   "color": "#c75d8a"
+  },
+  {
+   "code": "ET",
+   "name": "Ethiopia",
+   "name_local": "ኢትዮጵያ",
+   "color": "#a8a13c"
+  },
+  {
+   "code": "JP",
+   "name": "Japan",
+   "name_local": "日本",
+   "color": "#d4544f"
+  },
+  {
+   "code": "MX",
+   "name": "Mexico",
+   "name_local": "México",
+   "color": "#4fa86b"
+  },
+  {
+   "code": "IR",
+   "name": "Iran",
+   "name_local": "ایران",
+   "color": "#3aa89e"
+  },
+  {
+   "code": "EG",
+   "name": "Egypt",
+   "name_local": "مصر",
+   "color": "#9b7ec2"
+  },
+  {
+   "code": "CN",
+   "name": "China",
+   "name_local": "中国",
+   "color": "#ddc24b"
+  },
+  {
+   "code": "US",
+   "name": "United States",
+   "name_local": "",
+   "color": "#3d5a80"
+  },
+  {
+   "code": "FR",
+   "name": "France",
+   "name_local": "France",
+   "color": "#318ce7"
+  },
+  {
+   "code": "SG",
+   "name": "Singapore",
+   "name_local": "Singapura · 新加坡 · சிங்கப்பூர்",
+   "color": "#76b041"
+  }
+ ]
 }

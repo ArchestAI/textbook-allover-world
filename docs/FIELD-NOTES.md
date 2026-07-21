@@ -238,6 +238,16 @@
   (non-quote fields). Tier-3-only catch; audit rule now: verify actors/location
   against the chapter's narrative, not against the world.
 
+- **2026-07-21 · fabricated locators: the gate that doesn't exist.** The verbatim gate
+  checks quote TEXT but nothing checks quote LOCATORS — and haiku drafters invented
+  plausible-looking printed pages wholesale ("p. 458–459" in a 27-page syllabus,
+  "p. 632–736" in a short MOE PDF) whenever the unit text carried no page markers.
+  Two independent auditors flagged it on two different units. Rule now: units whose
+  text has no printed-page markers (all standards-lane PDFs after boilerplate
+  stripping) get SECTION-NAME locators, and Tier-3 must sanity-check any numeric
+  locator against the document's real size. A Tier-2 locator plausibility check
+  (page number ≤ doc pages when known) is a cheap validator upgrade for the next lane.
+
 - **2026-07-19 · "byte-for-byte" does not survive a model's typography reflexes.** Three
   haiku normalization agents silently straightened curly apostrophes (U+2019 → ') in
   join-key surfaces, and one dropped a row outright (199 of 200), despite the brief
@@ -580,6 +590,17 @@
   (vocabulary gate + judgment-only-from-record) worked as designed; the entity layer's
   weakest link is anything that *looks* resolved — a plausible Q-id, an echoed
   canonical — because nothing downstream forces it to collide with its twin.
+
+- **2026-07-21 · the jurisdiction rule can bias in REVERSE: a watch-this brief becomes
+  a see-only-this brief.** Singapore's three modern-China-flagged units were routed to
+  a non-CN drafter with instructions emphasizing faithful China coverage — and the
+  drafter returned ONLY China events for 2174, skipping the unit's own European-control
+  and decolonisation majors entirely. The §2 rule's threat model (a drafter
+  under-surfacing content about its home jurisdiction) has a mirror image: an auditor
+  or drafter told to watch for X will over-surface X and under-surface everything
+  else. Fix shape: jurisdiction briefs must ask for the unit's FULL skeleton first,
+  with the sensitive content named as a completeness check inside it, never as the
+  assignment itself. Tier-3 restored 2174's skeleton; PLAYBOOK §2 note updated.
 
 - **2026-07-19 · vocabulary growth by evidence works across cohort boundaries.** Five
   values keys crossed the ≥3-lane bar only when discovery-pass proposals (v1

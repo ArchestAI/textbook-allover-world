@@ -112,12 +112,28 @@ def check_all(verbose=True):
     return ok_batches, failed
 
 
+def prior_verification(path, root_key):
+    """Wikidata verification survives rebuilds: carry verified state forward from the
+    existing registry, keyed by grouping key (2026-07-21 — before this, every rebuild
+    wiped verify_wikidata.py's work and forced a full re-verification)."""
+    prior = {}
+    if path.exists():
+        for entry in json.loads(path.read_text(encoding="utf-8"))[root_key]:
+            keep = {k: entry[k] for k in ("wikidata", "wikidata_verified", "wikidata_rejected",
+                                          "wikidata_searched", "lat", "lon", "coord_source") if k in entry}
+            if keep:
+                prior[group_key(entry["canonical_en"])] = keep
+    return prior
+
+
 def build(ok_batches, allow_partial=False, failed=None):
     if failed and not allow_partial:
         sys.exit(f"refusing to build: {len(failed)} invalid batches (use --allow-partial)")
 
     join_actors = json.loads((WORK / "join-actors.json").read_text(encoding="utf-8"))
     join_locs = json.loads((WORK / "join-locations.json").read_text(encoding="utf-8"))
+    prior_fig = prior_verification(ROOT / "data" / "mined" / "figures.json", "figures")
+    prior_pl = prior_verification(ROOT / "data" / "mined" / "places.json", "places")
 
     # ---- figures ----
     groups = defaultdict(list)  # canonical_en (casefolded) -> [(cc, row)]
@@ -157,6 +173,14 @@ def build(ok_batches, allow_partial=False, failed=None):
         low = sum(1 for _, r in members if r["confidence"] == "low")
         if low == len(members):
             fig["confidence"] = "low"
+        pv = prior_fig.get(group_key(canon))
+        if pv and pv.get("wikidata_verified") and pv.get("wikidata") == fig.get("wikidata", pv.get("wikidata")):
+            fig["wikidata"] = pv["wikidata"]
+            fig["wikidata_verified"] = True
+        elif pv and pv.get("wikidata_rejected") and fig.get("wikidata") == pv["wikidata_rejected"]:
+            fig["wikidata_rejected"] = fig.pop("wikidata")
+        elif pv and pv.get("wikidata_searched") and not fig.get("wikidata"):
+            fig["wikidata_searched"] = True
         figures.append(fig)
     # id uniqueness (slug collisions across distinct canonicals)
     seen = Counter(f["id"] for f in figures)
@@ -216,6 +240,18 @@ def build(ok_batches, allow_partial=False, failed=None):
             pl["wikidata"] = qids.most_common(1)[0][0]
             if len(qids) > 1:
                 pl["wikidata_conflict"] = sorted(qids)
+        pv = prior_pl.get(group_key(canon))
+        if pv and pv.get("wikidata_verified") and pv.get("wikidata") == pl.get("wikidata", pv.get("wikidata")):
+            pl["wikidata"] = pv["wikidata"]
+            pl["wikidata_verified"] = True
+        elif pv and pv.get("wikidata_rejected") and pl.get("wikidata") == pv["wikidata_rejected"]:
+            pl["wikidata_rejected"] = pl.pop("wikidata")
+        elif pv and pv.get("wikidata_searched") and not pl.get("wikidata"):
+            pl["wikidata_searched"] = True
+            if pv.get("coord_source") == "wikidata" and pv.get("lat") is not None:
+                pl["lat"], pl["lon"] = pv["lat"], pv["lon"]
+                pl["coord_source"] = "wikidata"
+                pl.pop("coord_conflict", None)
         places.append(pl)
     seen = Counter(p["id"] for p in places)
     for p in places:

@@ -1,4 +1,4 @@
-# Shared Values — controlled stance vocabulary (v2, 2026-07-19)
+# Shared Values — controlled stance vocabulary (v2.1, 2026-07-21)
 
 The moral-valence axis of the mining layer (`docs/MINING.md` §2.3): what each telling
 **upholds** (virtues) and **condemns** (vices). Derived bottom-up by a 9-lane discovery
@@ -34,6 +34,7 @@ carries. The shared name is deliberate (lets the viz cross-link them).
 | `cultural-pride` | a people's love of its own language, art, and heritage — cultural identity held up as treasure | 4: CN GR IR MX *(v2)* |
 | `critical-eye` | questioning sources, official narratives, and one's own past; history as critical method *(name shared with themes.md by design)* | 4: IN TR JP US *(v2)* |
 | `generosity` | giving wealth away — charity, philanthropy, endowment honored as virtue | 3: IN JP US *(v2)* |
+| `endurance` | surviving catastrophe or hardship with spirit intact; steadfastness through the long night | 4: MX EG GR SG *(v2.1)* |
 
 ## Vices (tag in `condemns`)
 
@@ -72,7 +73,7 @@ requires ≥3 lanes (or ≥2 for a mirror). Never rename or repurpose a key.
 
 **Watchlist** (below threshold; v1 entries promoted 2026-07-19 are gone from this list —
 critical-eye, hypocrisy, resource-sovereignty, cultural-pride, generosity):
-steadfastness/endurance (MX EG + GR 2026-07-19) · non-violence (IN) ·
+non-violence (IN) ·
 misrule/hubris/capitulation — failed leadership (TR MX EG) · ethnic-fusion (CN) ·
 state-building (TR, +IR 2026-07-19) · divine-justice (EG ×2) · friendship (JP ×2) ·
 reconciliation (MX) · sacred-land (IN ×2, name shared with themes) ·

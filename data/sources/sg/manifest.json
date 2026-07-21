@@ -1,0 +1,498 @@
+{
+ "country": "SG",
+ "license_notes": "MIXED, per layer (see per-source license_notes below + docs/sources-singapore.md): MOE's own 'Teaching and Learning Syllabus' documents (lower/upper secondary, H1/H2/H3 Pre-University) are GREEN — each carries an explicit cover-page grant to reproduce the publication in its entirety for personal/non-commercial educational use. SEAB/Cambridge-co-published exam syllabi (2174, 2261, 8838, 9174, 9823) are YELLOW — standard copyright, no explicit permission statement, but syllabus content outlines are uncopyrightable curriculum fact. HistorySG (National Library Board) is YELLOW — no explicit reuse license found; each article carries only a factual-accuracy 'Rights Statement', not a copyright grant; treated like the Japan lane's NHK Kokokoza posture (facts + short cited quotes only, never bulk redistribute). All source PDFs and the HistorySG working text are gitignored (data/sources/**/*.pdf, *.txt) — this manifest is the committed provenance record.",
+ "rights_checked": "2026-07-19",
+ "acquisition_route": "All 13 syllabus PDFs verified byte-identical (SHA-256) against MOE/SEAB's own public CDN URLs (see per-source acquisition_url): SEAB documents are served from isomer-user-content.by.gov.sg (GovTech's Isomer platform CDN) linked from the SEAB syllabus-listing pages — direct curl of seab.gov.sg's own domain 403s (CloudFront bot-block on non-browser User-Agent) but the CDN URLs found via live browser navigation are open; MOE documents are served from moe.gov.sg/media/files/ (also a Next.js app; the search-indexed '-/media/files/' and '/api/media/' URL forms are stale/404 — the live '/media/files/' form was found via Playwright navigation of the actual subject-elective and A-Level-syllabus listing pages). HistorySG (NLB) articles are behind a CloudFront bot-check on plain curl (202 Accepted, 0 bytes) but serve full SSR HTML to fetch() calls made from within an already-loaded browser session (credentials:'include') — the same-origin session cookie clears the check; ~283 event articles were catalogued across the site's 9 era/decade index pages, of which 51 were selected and fetched in full (title + body + inline footnote markers, References list excluded) via this method. Scripts used were inline Playwright browser_evaluate calls, not saved as standalone project scripts (single-session enumeration).",
+ "sources": [
+  {
+   "id": "sg-seab-2174",
+   "title": "History (Syllabus 2174)",
+   "publisher": "Ministry of Education, Singapore & Cambridge University Press & Assessment",
+   "edition": "2026 examination (published 2024)",
+   "grade": "Secondary 3-4 (O-Level, compulsory elective)",
+   "subject": "history",
+   "language": "en",
+   "kind": "exam-syllabus",
+   "acquisition_url": "https://isomer-user-content.by.gov.sg/334/3622b032-4be0-497a-9192-399cb6c98b65/2174_y26_sy.pdf",
+   "official_page": "https://www.seab.gov.sg/gce-o-level/o-level-syllabuses-examined-for-school-candidates-2026/",
+   "sha256": "59a2b82478e32803b85c9873c84c99b99ad62f138a67fa3c08dd4ecfc685eaf4",
+   "bytes": 862626,
+   "verified": "PDF text layer confirmed via pypdf (19 pages, 34,239 extracted chars); byte-identical to the isomer CDN copy re-downloaded 2026-07-19 (SHA-256 match).",
+   "license_notes": "YELLOW — © MOE & Cambridge University Press & Assessment, standard copyright, no explicit reuse-permission statement found (unlike the MOE-only Teaching and Learning Syllabus documents). Syllabus content (aims, learning outcomes, content outlines, assessment structure) is uncopyrightable curriculum fact; short cited quotes of any expressive prose only, per project posture.",
+   "acquired": "2026-07-19 (pre-session; re-verified 2026-07-19)",
+   "units": [
+    {
+     "slug": "sg-seab-2174-o-level-history",
+     "title_en": "O-Level History Syllabus 2174: Extension of European Control in SEA / Cold War & Decolonisation",
+     "file": "data/sources/sg/chapters/sg-seab-2174-o-level-history.txt",
+     "source_url": "https://isomer-user-content.by.gov.sg/334/3622b032-4be0-497a-9192-399cb6c98b65/2174_y26_sy.pdf",
+     "source_kind": null,
+     "subject_hint": "world-history",
+     "words": 5107,
+     "bytes": 33137,
+     "modern_china": true,
+     "state_actor": false
+    }
+   ]
+  },
+  {
+   "id": "sg-seab-2261",
+   "title": "Humanities (Social Studies, History) — Syllabus 2261, History component",
+   "publisher": "Ministry of Education, Singapore & Cambridge University Press & Assessment",
+   "edition": "2026 examination (published 2023)",
+   "grade": "Secondary 3-4 (O-Level, compulsory combined paper)",
+   "subject": "history + social-studies",
+   "language": "en",
+   "kind": "exam-syllabus",
+   "acquisition_url": "https://isomer-user-content.by.gov.sg/334/93e78ba6-cef7-4366-bdda-25a6af04c6d4/2261_y26_sy.pdf",
+   "official_page": "https://www.seab.gov.sg/gce-o-level/o-level-syllabuses-examined-for-school-candidates-2026/",
+   "sha256": "b55b475a8fdecb3bd0e4c5bc0e4e13d6214665c434b5fb24c08dffc9a449898d",
+   "bytes": 303585,
+   "verified": "PDF text layer confirmed via pypdf (27 pages); byte-identical to isomer CDN copy.",
+   "license_notes": "YELLOW — © MOE & Cambridge University Press & Assessment, standard copyright, no explicit reuse-permission statement found (unlike the MOE-only Teaching and Learning Syllabus documents). Syllabus content (aims, learning outcomes, content outlines, assessment structure) is uncopyrightable curriculum fact; short cited quotes of any expressive prose only, per project posture.",
+   "acquired": "2026-07-19",
+   "extraction_note": "Only the History component (Paper 2, source pp.16-27) was extracted into a unit; the Social Studies component (Paper 1, pp.4-15) is out of scope for this lane.",
+   "units": [
+    {
+     "slug": "sg-seab-2261-o-level-humanities-history",
+     "title_en": "Humanities Syllabus 2261 — History component (shares 2174's colonisation/WWII/Cold War arc)",
+     "file": "data/sources/sg/chapters/sg-seab-2261-o-level-humanities-history.txt",
+     "source_url": "https://isomer-user-content.by.gov.sg/334/93e78ba6-cef7-4366-bdda-25a6af04c6d4/2261_y26_sy.pdf",
+     "source_kind": null,
+     "subject_hint": "world-history",
+     "words": 3553,
+     "bytes": 22791,
+     "modern_china": true,
+     "state_actor": false
+    }
+   ]
+  },
+  {
+   "id": "sg-seab-8838",
+   "title": "History (Syllabus 8838) — H1",
+   "publisher": "Ministry of Education, Singapore & Cambridge University Press & Assessment",
+   "edition": "2026 examination (published 2024)",
+   "grade": "Pre-University / Junior College (A-Level H1)",
+   "subject": "history",
+   "language": "en",
+   "kind": "exam-syllabus",
+   "acquisition_url": "https://isomer-user-content.by.gov.sg/334/c7407be3-d1d9-49a7-8752-ad7193281ec6/8838_y26_sy.pdf",
+   "official_page": "https://www.seab.gov.sg/gce-a-level/a-level-syllabuses-examined-for-school-candidates-2026/",
+   "sha256": "0c4a9a23080d1cc32fe04c3a287d94699558d44a5bb1a4fa6a2f3a2b4d371ed4",
+   "bytes": 885858,
+   "verified": "PDF text layer confirmed via pypdf (20 pages); byte-identical to isomer CDN copy.",
+   "license_notes": "YELLOW — © MOE & Cambridge University Press & Assessment, standard copyright, no explicit reuse-permission statement found (unlike the MOE-only Teaching and Learning Syllabus documents). Syllabus content (aims, learning outcomes, content outlines, assessment structure) is uncopyrightable curriculum fact; short cited quotes of any expressive prose only, per project posture.",
+   "acquired": "2026-07-19",
+   "units": [
+    {
+     "slug": "sg-seab-8838-h1-history",
+     "title_en": "A-Level H1 History Syllabus 8838: The Cold War and Southeast Asia",
+     "file": "data/sources/sg/chapters/sg-seab-8838-h1-history.txt",
+     "source_url": "https://isomer-user-content.by.gov.sg/334/c7407be3-d1d9-49a7-8752-ad7193281ec6/8838_y26_sy.pdf",
+     "source_kind": null,
+     "subject_hint": "world-history",
+     "words": 6156,
+     "bytes": 39933,
+     "modern_china": false,
+     "state_actor": false
+    }
+   ]
+  },
+  {
+   "id": "sg-seab-9174",
+   "title": "History (Syllabus 9174) — H2",
+   "publisher": "Ministry of Education, Singapore & Cambridge University Press & Assessment",
+   "edition": "2026 examination (published 2024)",
+   "grade": "Pre-University / Junior College (A-Level H2)",
+   "subject": "history",
+   "language": "en",
+   "kind": "exam-syllabus",
+   "acquisition_url": "https://isomer-user-content.by.gov.sg/334/093a3b4b-0034-4f2c-924a-a9ac81050e2b/9174_y26_sy.pdf",
+   "official_page": "https://www.seab.gov.sg/gce-a-level/a-level-syllabuses-examined-for-school-candidates-2026/",
+   "sha256": "bd16b005e9eacd5ffa694d7c1b19e495c90f45b3f20ea1526c40f71310446344",
+   "bytes": 950561,
+   "verified": "PDF text layer confirmed via pypdf (29 pages); byte-identical to isomer CDN copy.",
+   "license_notes": "YELLOW — © MOE & Cambridge University Press & Assessment, standard copyright, no explicit reuse-permission statement found (unlike the MOE-only Teaching and Learning Syllabus documents). Syllabus content (aims, learning outcomes, content outlines, assessment structure) is uncopyrightable curriculum fact; short cited quotes of any expressive prose only, per project posture.",
+   "acquired": "2026-07-19",
+   "units": [
+    {
+     "slug": "sg-seab-9174-h2-history",
+     "title_en": "A-Level H2 History Syllabus 9174: Economic Change, Cold War, Post-Cold-War Order",
+     "file": "data/sources/sg/chapters/sg-seab-9174-h2-history.txt",
+     "source_url": "https://isomer-user-content.by.gov.sg/334/093a3b4b-0034-4f2c-924a-a9ac81050e2b/9174_y26_sy.pdf",
+     "source_kind": null,
+     "subject_hint": "world-history",
+     "words": 8739,
+     "bytes": 58624,
+     "modern_china": false,
+     "state_actor": false
+    }
+   ]
+  },
+  {
+   "id": "sg-seab-9823",
+   "title": "History (Syllabus 9823) — H3",
+   "publisher": "Ministry of Education, Singapore & Cambridge University Press & Assessment",
+   "edition": "2026 examination (published 2024)",
+   "grade": "Pre-University / Junior College (A-Level H3)",
+   "subject": "history",
+   "language": "en",
+   "kind": "exam-syllabus",
+   "acquisition_url": "https://isomer-user-content.by.gov.sg/334/87d11e21-0a92-4fe0-9557-fea55bbfac59/9823_y26_sy.pdf",
+   "official_page": "https://www.seab.gov.sg/gce-a-level/a-level-syllabuses-examined-for-school-candidates-2026/",
+   "sha256": "1485335dcfc644b14541ae1e11883c350a17a4a8a9ee0e4c8d0b4c218796857f",
+   "bytes": 351719,
+   "verified": "PDF text layer confirmed via pypdf (16 pages); byte-identical to isomer CDN copy.",
+   "license_notes": "YELLOW — © MOE & Cambridge University Press & Assessment, standard copyright, no explicit reuse-permission statement found (unlike the MOE-only Teaching and Learning Syllabus documents). Syllabus content (aims, learning outcomes, content outlines, assessment structure) is uncopyrightable curriculum fact; short cited quotes of any expressive prose only, per project posture.",
+   "acquired": "2026-07-19",
+   "units": [
+    {
+     "slug": "sg-seab-9823-h3-history-methodology",
+     "title_en": "A-Level H3 History Syllabus 9823: Independent Historical Research Methodology",
+     "file": "data/sources/sg/chapters/sg-seab-9823-h3-history-methodology.txt",
+     "source_url": "https://isomer-user-content.by.gov.sg/334/87d11e21-0a92-4fe0-9557-fea55bbfac59/9823_y26_sy.pdf",
+     "source_kind": null,
+     "subject_hint": "historiography",
+     "words": 5029,
+     "bytes": 33928,
+     "modern_china": false,
+     "state_actor": false
+    }
+   ]
+  },
+  {
+   "id": "sg-moe-lower-sec-history",
+   "title": "History Teaching and Learning Syllabuses — Lower Secondary (Express / Normal Academic)",
+   "publisher": "Ministry of Education, Singapore — Curriculum Planning and Development Division",
+   "edition": "2021 (implementation from 2021 Secondary One cohort; version May 2024)",
+   "grade": "Secondary 1-2 (Lower Secondary, Express & NA)",
+   "subject": "national-history",
+   "language": "en",
+   "kind": "curriculum-standard",
+   "acquisition_url": "https://www.moe.gov.sg/media/files/secondary/syllabuses/humanities/ae214ffc-611a-42e5-921d-388a44ceb416.pdf",
+   "official_page": "https://www.moe.gov.sg/secondary/courses/express/electives",
+   "sha256": "28e182dc9138808fe6aea1283248666b2fdc3643729d5f784e4937b93401622e",
+   "bytes": 817925,
+   "verified": "PDF text layer confirmed via pypdf (37 pages, 65,411 extracted chars); byte-identical to the live MOE URL re-downloaded 2026-07-19 (SHA-256 match).",
+   "license_notes": "GREEN — explicit reproduction grant on the document's own cover page: \"This publication is not for sale. Permission is granted to reproduce this publication in its entirety for personal or non-commercial educational use only. All other rights reserved.\" (© Curriculum Planning and Development Division, Ministry of Education, Singapore).",
+   "acquired": "2026-07-19",
+   "provenance_gotcha": "Pages 30-37 of the source PDF carry an internal 'OFFICIAL (CLOSED) \\ NON-SENSITIVE' footer stamp (vs. 'OFFICIAL (OPEN)' on the cover), despite the document being MOE's own unauthenticated public download at the URL above with an explicit reproduction-permission cover notice. The (CLOSED)-stamped pages are the assessment-methodology section and teacher bibliography — self-labelled NON-SENSITIVE, no exam-security content. Judged a template/versioning artifact carried over from an internal drafting stage, not a live access restriction; see docs/sources-singapore.md.",
+   "related_duplicate_download": {
+    "file": "moe_2021_history_lowersec_g2g3_fsbb.pdf",
+    "title": "History Teaching and Learning Syllabuses — Lower Secondary G2/G3 (Full Subject-Based Banding)",
+    "acquisition_url": "https://www.moe.gov.sg/media/files/secondary/syllabuses/humanities/c6f88ba0-afed-42dd-a2e7-6141993955e4.pdf",
+    "sha256": "d95b28805dc89513902457bfc699c235cd2198d66a0b277c45cd1347fd3a50af",
+    "bytes": 809633,
+    "verified": "PDF text layer confirmed via pypdf (37 pages); byte-identical to the live MOE URL.",
+    "note": "Content-identical to the Express/NA edition after whitespace normalization (6-line diff, cosmetic cover-title only, confirmed by full-text diff). Downloaded and checksummed as part of the lane's authenticity record but NOT built as a separate extraction unit — extracting it would duplicate near-100%-identical content in the corpus."
+   },
+   "units": [
+    {
+     "slug": "sg-moe-lower-sec-history",
+     "title_en": "Lower Secondary History (Express/NA): pre-1819 trade world to independent nation-state (late 1970s)",
+     "file": "data/sources/sg/chapters/sg-moe-lower-sec-history.txt",
+     "source_url": "https://www.moe.gov.sg/media/files/secondary/syllabuses/humanities/ae214ffc-611a-42e5-921d-388a44ceb416.pdf",
+     "source_kind": null,
+     "subject_hint": "national-history",
+     "words": 8590,
+     "bytes": 58545,
+     "modern_china": true,
+     "state_actor": true
+    }
+   ]
+  },
+  {
+   "id": "sg-moe-lower-sec-humanities-g1",
+   "title": "Humanities Teaching and Learning Syllabus — Lower Secondary General 1 (History Exposure Module)",
+   "publisher": "Ministry of Education, Singapore — Curriculum Planning and Development Division",
+   "edition": "2024 (implementation from 2024 Secondary One cohort)",
+   "grade": "Secondary 1-2 (Lower Secondary, General 1 stream)",
+   "subject": "national-history (social-history angle)",
+   "language": "en",
+   "kind": "curriculum-standard",
+   "acquisition_url": "https://www.moe.gov.sg/media/files/secondary/syllabuses/humanities/dfd86f1b-2b45-4ae1-a679-ca8f5c6eb6ef.pdf",
+   "official_page": "https://www.moe.gov.sg/secondary/courses/express/electives",
+   "sha256": "b3838fd79292ac58461e954c7ab8435b5bf412ef5e6ae534ec91b5e04e1caccd",
+   "bytes": 1261824,
+   "verified": "PDF text layer confirmed via pypdf (48 pages); byte-identical to the live MOE URL.",
+   "license_notes": "GREEN — explicit reproduction grant on the document's own cover page: \"This publication is not for sale. Permission is granted to reproduce this publication in its entirety for personal or non-commercial educational use only. All other rights reserved.\" (© Curriculum Planning and Development Division, Ministry of Education, Singapore).",
+   "acquired": "2026-07-19",
+   "extraction_note": "This document bundles Social Studies + three 'Humanities Exposure Modules' (Geography / History / Literature in English) for Singapore's most support-needs-oriented lower-secondary stream. Only the History Exposure Module (source doc section 2.2.b) was extracted; Geography, Literature, and the Social Studies component are out of scope for this lane.",
+   "units": [
+    {
+     "slug": "sg-moe-lower-sec-humanities-g1-history-module",
+     "title_en": "G1 Humanities Exposure Module (History): ordinary lives in colonial & post-war Singapore",
+     "file": "data/sources/sg/chapters/sg-moe-lower-sec-humanities-g1-history-module.txt",
+     "source_url": "https://www.moe.gov.sg/media/files/secondary/syllabuses/humanities/dfd86f1b-2b45-4ae1-a679-ca8f5c6eb6ef.pdf",
+     "source_kind": null,
+     "subject_hint": "national-history",
+     "words": 1144,
+     "bytes": 8133,
+     "modern_china": false,
+     "state_actor": false
+    }
+   ]
+  },
+  {
+   "id": "sg-moe-upper-sec-history",
+   "title": "History Teaching and Learning Syllabuses — Upper Secondary (Express / Normal Academic)",
+   "publisher": "Ministry of Education, Singapore — Curriculum Planning and Development Division",
+   "edition": "2023 (implementation from 2023 Secondary Three cohort)",
+   "grade": "Secondary 3-4 (Upper Secondary, Express & NA)",
+   "subject": "world-history",
+   "language": "en",
+   "kind": "curriculum-standard",
+   "acquisition_url": "https://www.moe.gov.sg/media/files/secondary/syllabuses/humanities/bbe4459c-1da5-4720-b7bd-415310b08588.pdf",
+   "official_page": "https://www.moe.gov.sg/secondary/courses/express/electives",
+   "sha256": "d65370357f552f24f9da8e8680c81f876da774194657ba5df5753d98b54ccbec",
+   "bytes": 951836,
+   "verified": "PDF text layer confirmed via pypdf (36 pages, 61,844 extracted chars); byte-identical to the live MOE URL.",
+   "license_notes": "GREEN — explicit reproduction grant on the document's own cover page: \"This publication is not for sale. Permission is granted to reproduce this publication in its entirety for personal or non-commercial educational use only. All other rights reserved.\" (© Curriculum Planning and Development Division, Ministry of Education, Singapore).",
+   "acquired": "2026-07-19",
+   "units": [
+    {
+     "slug": "sg-moe-upper-sec-history",
+     "title_en": "Upper Secondary History: WWI aftermath, authoritarian regimes, WWII, Cold War, decolonisation",
+     "file": "data/sources/sg/chapters/sg-moe-upper-sec-history.txt",
+     "source_url": "https://www.moe.gov.sg/media/files/secondary/syllabuses/humanities/bbe4459c-1da5-4720-b7bd-415310b08588.pdf",
+     "source_kind": null,
+     "subject_hint": "world-history",
+     "words": 8847,
+     "bytes": 59057,
+     "modern_china": false,
+     "state_actor": false
+    }
+   ]
+  },
+  {
+   "id": "sg-moe-upper-sec-social-studies",
+   "title": "Humanities (Social Studies) Teaching and Learning Syllabus — Upper Secondary",
+   "publisher": "Ministry of Education, Singapore — Curriculum Planning and Development Division",
+   "edition": "2023 (implementation from 2023 Secondary Three cohort)",
+   "grade": "Secondary 3-4 (Upper Secondary, Express & NA)",
+   "subject": "social-studies",
+   "language": "en",
+   "kind": "curriculum-standard",
+   "acquisition_url": "https://www.moe.gov.sg/media/files/secondary/syllabuses/humanities/6f92b377-b833-44be-bc30-7c3531690470.pdf",
+   "official_page": "https://www.moe.gov.sg/secondary/courses/express/electives",
+   "sha256": "a20339db37fbb6f06ab8a6988ab1bf14bdf86d2e8fb9affaed19b76053f103fb",
+   "bytes": 711252,
+   "verified": "PDF text layer confirmed via pypdf (34 pages, 63,963 extracted chars); byte-identical to the live MOE URL.",
+   "license_notes": "GREEN — explicit reproduction grant on the document's own cover page: \"This publication is not for sale. Permission is granted to reproduce this publication in its entirety for personal or non-commercial educational use only. All other rights reserved.\" (© Curriculum Planning and Development Division, Ministry of Education, Singapore).",
+   "acquired": "2026-07-19",
+   "provenance_gotcha": "This document's footer is stamped 'RESTRICTED/NON-SENSITIVE \\ FOR USE BY MOE EDUCATION OFFICERS ONLY' on every page, despite being MOE's own unauthenticated public download at the URL above with the same cover reproduction-permission grant as the History syllabus documents. Same template-artifact judgement as sg-moe-lower-sec-history; see docs/sources-singapore.md.",
+   "units": [
+    {
+     "slug": "sg-moe-upper-sec-social-studies",
+     "title_en": "Upper Secondary Social Studies: identity/diversity, governance, globalisation (issues-based)",
+     "file": "data/sources/sg/chapters/sg-moe-upper-sec-social-studies.txt",
+     "source_url": "https://www.moe.gov.sg/media/files/secondary/syllabuses/humanities/6f92b377-b833-44be-bc30-7c3531690470.pdf",
+     "source_kind": null,
+     "subject_hint": "social-studies",
+     "words": 8722,
+     "bytes": 59449,
+     "modern_china": false,
+     "state_actor": true
+    }
+   ]
+  },
+  {
+   "id": "sg-moe-h1-history-preu",
+   "title": "History Syllabus — Pre-University H1",
+   "publisher": "Ministry of Education, Singapore — Curriculum Planning and Development Division",
+   "edition": "2023 (implementation from 2023 Pre-University One cohort)",
+   "grade": "Pre-University / Junior College (H1)",
+   "subject": "world-history",
+   "language": "en",
+   "kind": "curriculum-standard",
+   "acquisition_url": "https://www.moe.gov.sg/media/files/post-secondary/syllabuses/humanities/bdb04bb5-9585-4a42-8e2d-8d40cb19c49c.pdf",
+   "official_page": "https://www.moe.gov.sg/post-secondary/a-level-curriculum-and-subject-syllabuses",
+   "sha256": "3cdab34a45dc6fe7f05841f05433c4f3a31c3966d307448384c83a21c17cbb25",
+   "bytes": 1008145,
+   "verified": "PDF text layer confirmed via pypdf (22 pages); byte-identical to the live MOE URL.",
+   "license_notes": "GREEN — explicit reproduction grant on the document's own cover page: \"This publication is not for sale. Permission is granted to reproduce this publication in its entirety for personal or non-commercial educational use only. All other rights reserved.\" (© Curriculum Planning and Development Division, Ministry of Education, Singapore).",
+   "acquired": "2026-07-19",
+   "units": [
+    {
+     "slug": "sg-moe-h1-history-preu",
+     "title_en": "Pre-University H1 History Syllabus (MOE teaching syllabus counterpart to SEAB 8838)",
+     "file": "data/sources/sg/chapters/sg-moe-h1-history-preu.txt",
+     "source_url": "https://www.moe.gov.sg/media/files/post-secondary/syllabuses/humanities/bdb04bb5-9585-4a42-8e2d-8d40cb19c49c.pdf",
+     "source_kind": null,
+     "subject_hint": "world-history",
+     "words": 5209,
+     "bytes": 35267,
+     "modern_china": false,
+     "state_actor": false
+    }
+   ]
+  },
+  {
+   "id": "sg-moe-h2-history-preu",
+   "title": "History Syllabus — Pre-University H2 (revised for 2026 JC1/PU1 cohort)",
+   "publisher": "Ministry of Education, Singapore — Curriculum Planning and Development Division",
+   "edition": "2023, revised implementation starting with the 2026 JC1/PU1 cohort",
+   "grade": "Pre-University / Junior College (H2)",
+   "subject": "world-history",
+   "language": "en",
+   "kind": "curriculum-standard",
+   "acquisition_url": "https://www.moe.gov.sg/media/files/post-secondary/syllabuses/a5b284f0-d5da-44a1-b931-eec781a44b94.pdf",
+   "official_page": "https://www.moe.gov.sg/post-secondary/a-level-curriculum-and-subject-syllabuses",
+   "sha256": "577916d6511f6704d9c83085d4e6be377b9cb597b0823838498b0cae2e173ee3",
+   "bytes": 1104033,
+   "verified": "PDF text layer confirmed via pypdf (29 pages); byte-identical to the live MOE URL.",
+   "license_notes": "GREEN — explicit reproduction grant on the document's own cover page: \"This publication is not for sale. Permission is granted to reproduce this publication in its entirety for personal or non-commercial educational use only. All other rights reserved.\" (© Curriculum Planning and Development Division, Ministry of Education, Singapore).",
+   "acquired": "2026-07-19",
+   "units": [
+    {
+     "slug": "sg-moe-h2-history-preu",
+     "title_en": "Pre-University H2 History Syllabus (MOE teaching syllabus counterpart to SEAB 9174)",
+     "file": "data/sources/sg/chapters/sg-moe-h2-history-preu.txt",
+     "source_url": "https://www.moe.gov.sg/media/files/post-secondary/syllabuses/a5b284f0-d5da-44a1-b931-eec781a44b94.pdf",
+     "source_kind": null,
+     "subject_hint": "world-history",
+     "words": 6973,
+     "bytes": 47815,
+     "modern_china": false,
+     "state_actor": false
+    }
+   ]
+  },
+  {
+   "id": "sg-moe-h3-history-preu",
+   "title": "History Teaching and Learning Syllabus — Pre-University H3",
+   "publisher": "Ministry of Education, Singapore — Curriculum Planning and Development Division",
+   "edition": "2024 (implementation from 2024 Pre-University Two cohort)",
+   "grade": "Pre-University / Junior College (H3)",
+   "subject": "historiography",
+   "language": "en",
+   "kind": "curriculum-standard",
+   "acquisition_url": "https://www.moe.gov.sg/media/files/post-secondary/syllabuses/humanities/2e269ad1-3d70-4c06-ab98-9948a7226cf5.pdf",
+   "official_page": "https://www.moe.gov.sg/post-secondary/a-level-curriculum-and-subject-syllabuses",
+   "sha256": "19d1926a632978598b76f165fd47aaebf07e4b035c95aad3ab6df8d91bd18839",
+   "bytes": 1153703,
+   "verified": "PDF text layer confirmed via pypdf (16 pages); byte-identical to the live MOE URL.",
+   "license_notes": "GREEN — explicit reproduction grant on the document's own cover page: \"This publication is not for sale. Permission is granted to reproduce this publication in its entirety for personal or non-commercial educational use only. All other rights reserved.\" (© Curriculum Planning and Development Division, Ministry of Education, Singapore).",
+   "acquired": "2026-07-19",
+   "units": [
+    {
+     "slug": "sg-moe-h3-history-preu",
+     "title_en": "Pre-University H3 History Syllabus (MOE teaching syllabus counterpart to SEAB 9823)",
+     "file": "data/sources/sg/chapters/sg-moe-h3-history-preu.txt",
+     "source_url": "https://www.moe.gov.sg/media/files/post-secondary/syllabuses/humanities/2e269ad1-3d70-4c06-ab98-9948a7226cf5.pdf",
+     "source_kind": null,
+     "subject_hint": "historiography",
+     "words": 3469,
+     "bytes": 24087,
+     "modern_china": false,
+     "state_actor": false
+    }
+   ]
+  },
+  {
+   "id": "sg-historysg",
+   "title": "HistorySG — An Online Resource Guide",
+   "publisher": "National Library Board, Singapore (statutory board)",
+   "edition": "live site, articles individually dated 2008-2025 (per-article Rights Statement)",
+   "grade": "general public / all levels",
+   "subject": "national-history (official narrative encyclopedia)",
+   "language": "en",
+   "kind": "government-encyclopedia",
+   "acquisition_url": "https://www.nlb.gov.sg/main/site/HistorySG",
+   "official_page": "https://www.nlb.gov.sg/main/site/HistorySG",
+   "license_notes": "YELLOW — no explicit reuse license found on the NLB site; each article's own 'Rights Statement' is a factual-accuracy disclaimer, not a copyright grant. Same posture as the Japan lane's NHK Kokokoza broadcast-course layer: facts + short cited quotes only, working text kept locally as a curation tool (gitignored), never bulk redistributed.",
+   "acquired": "2026-07-19",
+   "catalogue_note": "The site organises Singapore's history (1299-present) into 4 era pages + 5 decade pages (1960s/1970s/1980s/1990s/2000-present), each listing tens to ~150 short event articles with footnoted citations. Full catalogue scoped at ~283 titled articles across all 9 index pages (1299-1599: 2, 1600-1818: 9, 1819-1945: 56, 1946-1964: 118, 1960s: 19, 1970s: 21, 1980s: 16, 1990s: 27, 2000-present: 15) — NOT exhaustively extracted. 51 articles were curated and fetched in full, selected for alignment with the syllabus documents' own named content (founding/colonial economy, WWII/Occupation, self-government, merger/Konfrontasi/separation, nation-building policy landmarks) rather than the many minor entries (individual banks, schools, sports clubs founded) that pad the full catalogue. A fuller lane could extract the remaining ~230 articles; see docs/sources-singapore.md for the scoping rationale.",
+   "units": [
+    {
+     "slug": "sg-historysg-founding-colonial-port-city",
+     "title_en": "Founding & Early Colonial Port City (1819-1877): Raffles, the 1819 treaty, crown-colony status",
+     "file": "data/sources/sg/chapters/sg-historysg-founding-colonial-port-city.txt",
+     "source_url": "https://www.nlb.gov.sg/main/site/HistorySG/1819-1945",
+     "source_kind": null,
+     "subject_hint": "national-history",
+     "words": 2054,
+     "bytes": 13735,
+     "modern_china": false,
+     "state_actor": false
+    },
+    {
+     "slug": "sg-historysg-wwii-japanese-occupation",
+     "title_en": "World War II and the Japanese Occupation (1937-1945): the fall, occupation, liberation",
+     "file": "data/sources/sg/chapters/sg-historysg-wwii-japanese-occupation.txt",
+     "source_url": "https://www.nlb.gov.sg/main/site/HistorySG/1819-1945",
+     "source_kind": null,
+     "subject_hint": "national-history",
+     "words": 2283,
+     "bytes": 15927,
+     "modern_china": false,
+     "state_actor": false
+    },
+    {
+     "slug": "sg-historysg-road-to-self-government",
+     "title_en": "The Road to Self-Government (1946-1959): PAP founding, Rendel Constitution, first Cabinet",
+     "file": "data/sources/sg/chapters/sg-historysg-road-to-self-government.txt",
+     "source_url": "https://www.nlb.gov.sg/main/site/HistorySG/1946-1964",
+     "source_kind": null,
+     "subject_hint": "national-history",
+     "words": 3719,
+     "bytes": 25209,
+     "modern_china": false,
+     "state_actor": true
+    },
+    {
+     "slug": "sg-historysg-merger-confrontation-separation",
+     "title_en": "Merger, Confrontation and Separation (1960-1965): EDB, Battle for Merger, Konfrontasi, 9 August 1965",
+     "file": "data/sources/sg/chapters/sg-historysg-merger-confrontation-separation.txt",
+     "source_url": "https://www.nlb.gov.sg/main/site/HistorySG/1946-1964",
+     "source_kind": null,
+     "subject_hint": "national-history",
+     "words": 6036,
+     "bytes": 40252,
+     "modern_china": false,
+     "state_actor": true
+    },
+    {
+     "slug": "sg-historysg-nation-building-global-city",
+     "title_en": "Nation-Building and Global City (1965-2018): PDF/UN, ASEAN, Elected Presidency, National Education",
+     "file": "data/sources/sg/chapters/sg-historysg-nation-building-global-city.txt",
+     "source_url": "https://www.nlb.gov.sg/main/site/HistorySG/2000",
+     "source_kind": null,
+     "subject_hint": "national-history",
+     "words": 6019,
+     "bytes": 40368,
+     "modern_china": false,
+     "state_actor": true
+    }
+   ]
+  }
+ ],
+ "extraction_status": {
+  "stage": "COMPLETE — Tier-1 (deepseek 12 + minimax 1 + haiku 3 jurisdiction-flagged + 1 quote-repair path) → Tier-3 verified 2026-07-19",
+  "units_total": 17,
+  "events_verified": 94,
+  "tier3_notes": [
+   "5 units audited by sonnet fleet agents; 12 audited inline by main loop after a platform stall storm killed the fleet twice (FIELD-NOTES 2026-07-19)",
+   "drafter omissions restored at Tier-3: Korean War (9174), Third Indochina War (h1-preu), Militarist Japan + WWII outbreak + Vietnam War (upper-sec), European-control + Cold-War/decolonisation skeletons (2174)",
+   "haiku drafts fabricated printed-page locators (p. 458-459 in a 27-page PDF; p. 632-736 in the lower-sec syllabus) — replaced with section-name locators; MOE/SEAB units carry no printed page markers in text",
+   "outside-knowledge removed: Pangkor Treaty 1874 claim not present in upper-sec unit text",
+   "social-studies unit folded 4 drafts → 2 events (two were curriculum descriptions, not dated events)",
+   "one jurisdiction observation: the non-CN drafter given a China-coverage brief surfaced ONLY China events in 2174 — inverse selection bias from the brief itself; unit skeleton restored at Tier-3"
+  ],
+  "registry_suggestions_pending_partner": [
+   "fall-of-singapore-1942",
+   "konfrontasi-1963",
+   "singapore-separation-1965",
+   "third-indochina-war"
+  ],
+  "alignment_tagged": [
+   "cold-war ×5",
+   "korean-war ×3",
+   "cuban-missile-crisis ×2",
+   "vietnam-war ×3",
+   "wwi ×1",
+   "wwii ×2+1"
+  ],
+  "commercial_layer_not_extracted": "Singapore's actual classroom textbooks (Marshall Cavendish Education 'All About History' series, Star Publishing, and others) are commercial-only, sold to schools/students, no free legal full-text available online (confirmed: Marshall Cavendish Education's own catalogue and reseller sites like OpenSchoolbag/JSIM/Singapore Curriculum Supplies sell them, no preview beyond marketing samples). This lane is standards+official-narrative-only, the same shape as the Japan lane before its pending textbook-scan upgrade. See docs/sources-singapore.md for the upgrade path if the user later purchases/scans the physical textbooks."
+ }
+}
