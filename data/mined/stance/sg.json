@@ -1,10 +1,10 @@
 {
  "meta": {
-  "generated": "2026-07-21",
+  "generated": "2026-07-22",
   "model": "sonnet fleet + gate",
   "vocab_version": 2,
   "status": "tagged",
-  "note": "tagged 2026-07-21 (40 events sonnet fleet, 54 main-loop inline); spot audit rides the next audit pass"
+  "note": "original 94 tagged 2026-07-21 (audited trio excepted); extension 231 tagged 2026-07-22; spot audit rides the next audit pass"
  },
  "events": {
   "sg-1948-legislative-council-election": {
@@ -14,6 +14,65 @@
    "condemns": [],
    "advocates": "Singapore's first election, though limited, was real progress toward self-government — ahead of Malaya's own arrangements."
   },
+  "sg-1955-legislative-assembly-election": {
+   "upholds": [
+    "popular-sovereignty"
+   ],
+   "condemns": [],
+   "advocates": "Singapore's 1955 election marked the first time a majority of the colony's own legislators were chosen by popular ballot instead of appointment."
+  },
+  "sg-1958-state-constitution": {
+   "upholds": [
+    "tolerance"
+   ],
+   "condemns": []
+  },
+  "sg-1959-election-pap-landslide": {
+   "upholds": [
+    "popular-sovereignty"
+   ],
+   "condemns": [],
+   "advocates": "The PAP earned its mandate to govern through a genuinely contested, multi-party election, not by decree."
+  },
+  "sg-1963-state-constitution": {
+   "upholds": [],
+   "condemns": []
+  },
+  "sg-1980-election-pap-sweep": {
+   "upholds": [],
+   "condemns": []
+  },
+  "sg-1991-concept-plan-unveiled-urban-vision": {
+   "upholds": [
+    "builders"
+   ],
+   "condemns": []
+  },
+  "sg-2001-general-election": {
+   "upholds": [],
+   "condemns": []
+  },
+  "sg-2006-general-election": {
+   "upholds": [
+    "popular-sovereignty"
+   ],
+   "condemns": [],
+   "advocates": "For the first time since 1988, opposition parties contested enough seats to deny the PAP an uncontested nomination-day win."
+  },
+  "sg-2008-recession": {
+   "upholds": [
+    "endurance"
+   ],
+   "condemns": [],
+   "advocates": "Singapore's government met the 2008 financial crisis with swift, massive spending, and the recovery came faster than anyone had predicted."
+  },
+  "sg-2011-general-election": {
+   "upholds": [
+    "popular-sovereignty"
+   ],
+   "condemns": [],
+   "advocates": "For the first time since the GRC system began, an opposition party broke through to win a group constituency, unseating a sitting cabinet minister's team."
+  },
   "sg-2174-cold-war-decolonisation-sea": {
    "upholds": [],
    "condemns": []
@@ -22,6 +81,78 @@
    "upholds": [],
    "condemns": [],
    "advocates": "Southeast Asians met colonial rule with their own ingenuity and resilience, not passive submission."
+  },
+  "sg-afta-endorsement-1992": {
+   "upholds": [
+    "one-earth"
+   ],
+   "condemns": []
+  },
+  "sg-alexander-guthrie-1821": {
+   "upholds": [],
+   "condemns": []
+  },
+  "sg-all-party-committee-chinese-education": {
+   "upholds": [
+    "tolerance"
+   ],
+   "condemns": [],
+   "advocates": "After the Hock Lee bus riot, an all-party committee concluded that Singapore's different ethnic communities should integrate over time into one Malayan culture, using bilingual education to get there."
+  },
+  "sg-anglo-dutch-treaty-1824": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "Singapore's future as British rather than Dutch territory was settled at a negotiating table in London, far from Singapore itself."
+  },
+  "sg-anson-by-election": {
+   "upholds": [],
+   "condemns": []
+  },
+  "sg-anzscep-signed": {
+   "upholds": [
+    "one-earth"
+   ],
+   "condemns": []
+  },
+  "sg-apec-2009-singapore": {
+   "upholds": [
+    "one-earth"
+   ],
+   "condemns": []
+  },
+  "sg-apec-established": {
+   "upholds": [
+    "one-earth"
+   ],
+   "condemns": []
+  },
+  "sg-arthur-young-governor": {
+   "upholds": [
+    "builders"
+   ],
+   "condemns": []
+  },
+  "sg-arts-festival-inaugurated": {
+   "upholds": [
+    "openness"
+   ],
+   "condemns": [],
+   "advocates": "Merging a festival accused of chasing Western blockbusters with a struggling regional one let Singapore's arts scene be both international and Asian at once."
+  },
+  "sg-arts-house-opens": {
+   "upholds": [
+    "cultural-pride",
+    "builders"
+   ],
+   "condemns": [],
+   "advocates": "A building that had been colonial courthouse, wartime storehouse and the seat of Parliament found new life as a home for the arts, its history preserved rather than erased."
+  },
+  "sg-asean-charter": {
+   "upholds": [
+    "one-earth",
+    "just-rule"
+   ],
+   "condemns": []
   },
   "sg-asean-cold-war-8838": {
    "upholds": [
@@ -37,6 +168,34 @@
    "condemns": [],
    "advocates": "Regional cooperation is a pillar of Singapore's place in the world."
   },
+  "sg-asem-first-meeting": {
+   "upholds": [
+    "one-earth"
+   ],
+   "condemns": [],
+   "advocates": "Singapore positioned itself as the bridge-builder that originated a new forum to strengthen ties between Asia and Europe."
+  },
+  "sg-asia-development-bank-membership": {
+   "upholds": [],
+   "condemns": []
+  },
+  "sg-asian-financial-crisis": {
+   "upholds": [
+    "endurance"
+   ],
+   "condemns": [],
+   "advocates": "Discipline, not luck, let Singapore weather the Asian Financial Crisis better than its neighbours."
+  },
+  "sg-astar-renamed": {
+   "upholds": [
+    "knowledge-quest"
+   ],
+   "condemns": []
+  },
+  "sg-barings-collapse": {
+   "upholds": [],
+   "condemns": []
+  },
   "sg-battle-for-merger-referendum": {
    "upholds": [
     "popular-sovereignty"
@@ -44,7 +203,35 @@
    "condemns": [],
    "advocates": "Merger carried democratic legitimacy: the people chose it."
   },
+  "sg-battle-of-changi-1603": {
+   "upholds": [],
+   "condemns": []
+  },
+  "sg-benjamin-sheares-second-president-1971": {
+   "upholds": [],
+   "condemns": []
+  },
   "sg-berlin-blockade": {
+   "upholds": [],
+   "condemns": []
+  },
+  "sg-beverly-mai-condominium": {
+   "upholds": [
+    "builders"
+   ],
+   "condemns": [],
+   "advocates": "A local architect's ingenuity turned a British council-housing idea into 'bungalows in the air,' proving land scarcity could inspire design rather than limit it."
+  },
+  "sg-blood-debt-rally": {
+   "upholds": [
+    "justice-cry"
+   ],
+   "condemns": [
+    "atrocity"
+   ],
+   "advocates": "Japan's wartime massacre of Singapore's civilians demanded a formal reckoning and compensation, never silence."
+  },
+  "sg-british-dollar-vote": {
    "upholds": [],
    "condemns": []
   },
@@ -57,6 +244,10 @@
    "upholds": [],
    "condemns": []
   },
+  "sg-british-military-withdrawal-1971": {
+   "upholds": [],
+   "condemns": []
+  },
   "sg-british-port-city-development-1819-1942": {
    "upholds": [],
    "condemns": []
@@ -65,6 +256,63 @@
    "upholds": [],
    "condemns": [],
    "advocates": "The end of empire was a problem to manage, met with self-strengthening rather than resentment."
+  },
+  "sg-bukit-ho-swee-fire": {
+   "upholds": [
+    "endurance",
+    "just-rule"
+   ],
+   "condemns": [],
+   "advocates": "Swift relief and a fair change in the law turned a catastrophic fire into the foundation for a better-built city."
+  },
+  "sg-butterworth-governor-1843": {
+   "upholds": [
+    "builders"
+   ],
+   "condemns": [],
+   "advocates": "An unpopular, mocked governor can still leave behind a legacy — lighthouses, hospitals, a militia — that earns him gratitude in the end."
+  },
+  "sg-campaign-against-yellow-culture-1959": {
+   "upholds": [
+    "reform"
+   ],
+   "condemns": [
+    "stagnation",
+    "corruption"
+   ],
+   "advocates": "Building a modern Malayan nation required purging both old China's decadence and imported Western vice alike."
+  },
+  "sg-cathay-building-1941": {
+   "upholds": [
+    "builders"
+   ],
+   "condemns": [],
+   "advocates": "Singapore's first skyscraper was a triumph of construction and art-deco ambition that contemporary critics mocked as tasteless all the same."
+  },
+  "sg-changi-airport-opens-1981": {
+   "upholds": [
+    "builders"
+   ],
+   "condemns": [],
+   "advocates": "Massive land reclamation and unglamorous engineering, more than any single vision, built Singapore's gateway to the world."
+  },
+  "sg-chen-su-lan-opium-clinic-1933": {
+   "upholds": [
+    "generosity",
+    "mercy"
+   ],
+   "condemns": []
+  },
+  "sg-chewing-gum-ban-1992": {
+   "upholds": [],
+   "condemns": []
+  },
+  "sg-china-diplomatic-relations-1990": {
+   "upholds": [
+    "one-earth"
+   ],
+   "condemns": [],
+   "advocates": "Singapore deliberately waited for its neighbour Indonesia to normalise ties with China first, choosing tact over self-interest."
   },
   "sg-china-economic-reforms": {
    "upholds": [
@@ -99,6 +347,30 @@
    "values_proposed": [
     "public-order"
    ]
+  },
+  "sg-chinese-protectorate-1877": {
+   "upholds": [
+    "justice-cry"
+   ],
+   "condemns": [
+    "oppression"
+   ],
+   "advocates": "Singapore built a dedicated state apparatus to protect its Chinese immigrant majority from coolie-trade abuses and the trafficking of women and girls."
+  },
+  "sg-citizens-consultative-committees": {
+   "upholds": [],
+   "condemns": []
+  },
+  "sg-citizenship-ordinance-1957": {
+   "upholds": [
+    "popular-sovereignty"
+   ],
+   "condemns": [],
+   "advocates": "A citizenship ordinance opened the vote to a large share of Singapore's 220,000 foreign-born Chinese residents just in time for the pivotal 1959 election."
+  },
+  "sg-city-status-granted": {
+   "upholds": [],
+   "condemns": []
   },
   "sg-cold-war-emergence": {
    "upholds": [
@@ -144,6 +416,57 @@
    "condemns": [],
    "advocates": "Ordinary community groups and philanthropic individuals, not colonial authorities, met Singaporeans' needs in hard times."
   },
+  "sg-compulsory-education-act": {
+   "upholds": [
+    "justice-cry"
+   ],
+   "condemns": [],
+   "advocates": "Making primary schooling compulsory meant no child would be left out of the nation's classrooms, whatever their circumstances."
+  },
+  "sg-compulsory-national-service-1967": {
+   "upholds": [],
+   "condemns": []
+  },
+  "sg-constitution-1965": {
+   "upholds": [],
+   "condemns": []
+  },
+  "sg-council-of-joint-action": {
+   "upholds": [
+    "justice-cry"
+   ],
+   "condemns": [
+    "oppression"
+   ],
+   "advocates": "Twenty-two unions of local government officers organised to fight pay discrimination against themselves and in favour of expatriate officers — and won, in a campaign that would later produce the founders of the PAP."
+  },
+  "sg-coutre-singapore-radar": {
+   "upholds": [
+    "critical-eye"
+   ],
+   "condemns": [],
+   "advocates": "Singapore was not a forgotten backwater before 1819 — it was already on the drawing boards of Europe's colonial powers."
+  },
+  "sg-cpib-established-1952": {
+   "upholds": [
+    "integrity"
+   ],
+   "condemns": [
+    "corruption"
+   ],
+   "advocates": "A colonial anti-corruption bureau that started out toothless and undermined by rampant graft became, after 1959, relentless enough to help make Singapore one of the least corrupt countries in the world."
+  },
+  "sg-crawfurd-treaty-1824": {
+   "upholds": [],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "Singapore's transformation into full British property was achieved by patient financial pressure on the Malay chiefs, not by war."
+  },
+  "sg-credit-bureau-singapore": {
+   "upholds": [],
+   "condemns": []
+  },
   "sg-critical-scrutiny-singapore-story": {
    "upholds": [
     "critical-eye",
@@ -161,6 +484,23 @@
    "upholds": [],
    "condemns": []
   },
+  "sg-dbs-1968": {
+   "upholds": [],
+   "condemns": []
+  },
+  "sg-de-facto-independence-declaration": {
+   "upholds": [
+    "liberation"
+   ],
+   "condemns": []
+  },
+  "sg-deng-xiaoping-1978-visit": {
+   "upholds": [
+    "one-earth"
+   ],
+   "condemns": [],
+   "advocates": "Singapore's small-nation model of development became something a great power like China came to study and later replicate."
+  },
   "sg-double-tenth-incident": {
    "upholds": [],
    "condemns": [
@@ -168,8 +508,22 @@
    ],
    "advocates": "Wrongful suspicion under an unaccountable occupying power produced a six-month torture campaign against civilian internees."
   },
+  "sg-earliest-photograph-singapore": {
+   "upholds": [],
+   "condemns": []
+  },
   "sg-early-trading-networks-china-connections": {
    "upholds": [],
+   "condemns": []
+  },
+  "sg-economic-restructuring-shares": {
+   "upholds": [],
+   "condemns": []
+  },
+  "sg-economic-review-committee": {
+   "upholds": [
+    "reform"
+   ],
    "condemns": []
   },
   "sg-economic-transformation": {
@@ -180,6 +534,11 @@
    "condemns": [],
    "advocates": "State-led pragmatism turned vulnerability into growth with equity."
   },
+  "sg-eic-monopoly-abolition-1813": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "Singapore was founded to solve a specific problem in British trade economics, not from any one man's vision."
+  },
   "sg-elected-presidency": {
    "upholds": [
     "just-rule",
@@ -188,7 +547,56 @@
    "condemns": [],
    "advocates": "Even a trusted government builds institutional locks against its own future failings."
   },
+  "sg-employment-act-1968": {
+   "upholds": [
+    "justice-cry"
+   ],
+   "condemns": [],
+   "advocates": "A single modern labour code — insisting hand-workers deserved the same respect as office workers — helped Singapore manage the shock of Britain's economic withdrawal."
+  },
   "sg-end-cold-war": {
+   "upholds": [],
+   "condemns": []
+  },
+  "sg-environmental-public-health-act-1969": {
+   "upholds": [
+    "reform"
+   ],
+   "condemns": [],
+   "advocates": "A single modern law, borrowing the best of British, New Zealand and American public-health codes, turned a cleanliness campaign into enforceable city-wide standards."
+  },
+  "sg-esplanade-opens": {
+   "upholds": [
+    "builders",
+    "openness"
+   ],
+   "condemns": [],
+   "advocates": "Twenty years of patient planning built an arts centre so beloved that ordinary Singaporeans nicknamed it 'The Durian' and called it one of the nation's greatest icons."
+  },
+  "sg-estate-renewal-strategy": {
+   "upholds": [
+    "just-rule"
+   ],
+   "condemns": [],
+   "advocates": "Renewing older housing estates deliberately preserved neighbours' communal ties, even while using compulsory acquisition to do it."
+  },
+  "sg-eunos-municipal-commissioner": {
+   "upholds": [
+    "popular-sovereignty"
+   ],
+   "condemns": [
+    "corruption"
+   ],
+   "advocates": "Singapore's first Malay municipal commissioner rose to found a party and sit in the Legislative Council, then fell from public life accused of abusing the very office that had made him a pioneer."
+  },
+  "sg-everest-singapore-team": {
+   "upholds": [
+    "endurance"
+   ],
+   "condemns": [],
+   "advocates": "Four years of relentless, disciplined training let a small nation's climbers reach the world's highest peak."
+  },
+  "sg-f1-marina-bay-2008": {
    "upholds": [],
    "condemns": []
   },
@@ -196,6 +604,57 @@
    "upholds": [],
    "condemns": [],
    "advocates": "Singapore fell not to superior force but to a bluff exploiting British fear — nerve mattered more than numbers."
+  },
+  "sg-fall-of-singapura-majapahit": {
+   "upholds": [],
+   "condemns": [
+    "tyranny",
+    "betrayal"
+   ],
+   "advocates": "A ruler who shames his people breaks the sacred bargain that legitimizes his rule, and invites his own downfall."
+  },
+  "sg-family-planning-association": {
+   "upholds": [
+    "mercy"
+   ],
+   "condemns": [],
+   "advocates": "Family planning in postwar Singapore was framed as a humane response to disease and overcrowding, not as a mission to control the population."
+  },
+  "sg-family-planning-stop-at-two-1972": {
+   "upholds": [
+    "justice-cry"
+   ],
+   "condemns": [],
+   "advocates": "Whether a couple had a girl or a boy, Singapore's family planning policy insisted both were equally welcome."
+  },
+  "sg-farelf-established-1947": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "Britain wrote off Southeast Asia as a strategic backwater after the war, only for the Malayan Emergency to make Singapore-based forces central to fighting the Cold War."
+  },
+  "sg-farquhar-resident": {
+   "upholds": [],
+   "condemns": []
+  },
+  "sg-federation-malaya-1948": {
+   "upholds": [
+    "popular-sovereignty"
+   ],
+   "condemns": []
+  },
+  "sg-film-commission-established": {
+   "upholds": [
+    "cultural-pride"
+   ],
+   "condemns": [],
+   "advocates": "A single breakthrough film, and the state backing that followed it, grew into a homegrown film industry whose directors won international recognition."
+  },
+  "sg-firmstone-report": {
+   "upholds": [
+    "justice-cry"
+   ],
+   "condemns": [],
+   "advocates": "Long before it opened, Raffles College's founding report insisted that women be admitted to Singapore's future university on equal terms with men."
   },
   "sg-first-cabinet-sworn-in": {
    "upholds": [
@@ -208,12 +667,93 @@
    "upholds": [],
    "condemns": []
   },
+  "sg-first-currency-1967": {
+   "upholds": [
+    "national-unity"
+   ],
+   "condemns": [],
+   "advocates": "Issuing its own currency — its orchid design and four clasped hands — let Singapore declare both its independence and its multiracial harmony."
+  },
+  "sg-first-master-plan": {
+   "upholds": [
+    "builders"
+   ],
+   "condemns": [],
+   "advocates": "Singapore's first master plan since Raffles's own 1822 town plan set out to fix decades of unplanned growth with satellite towns, a green belt, and modern housing to replace the slums."
+  },
+  "sg-first-newspapers-lat-pau": {
+   "upholds": [],
+   "condemns": []
+  },
+  "sg-first-postwar-census-1947": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "Beneath the routine statistics, Singapore's first postwar census found a population already leaning toward self-government — and still too traumatized by wartime interrogations to trust officials knocking on doors."
+  },
+  "sg-first-rubber-trees-singapore-1877": {
+   "upholds": [
+    "knowledge-quest"
+   ],
+   "condemns": [],
+   "advocates": "A patiently researched tropical crop, dismissed at first as unprofitable, became the economic backbone of an entire region."
+  },
+  "sg-first-town-councils": {
+   "upholds": [
+    "reform"
+   ],
+   "condemns": []
+  },
+  "sg-fort-canning-1984-archaeology": {
+   "upholds": [
+    "knowledge-quest"
+   ],
+   "condemns": [],
+   "advocates": "Patient archaeology recovered, piece by piece, an ancient Singapura that colonial-era development had swept away."
+  },
+  "sg-fort-canning-construction-1859": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "Fort Canning was built as a defensive bastion against sea attack and social unrest, yet its cannons only ever signalled the time of day and warned of fires."
+  },
+  "sg-fort-fullerton-and-singapore-stone": {
+   "upholds": [],
+   "condemns": []
+  },
+  "sg-fpda-1971": {
+   "upholds": [
+    "one-earth"
+   ],
+   "condemns": [],
+   "advocates": "A loose five-nation defence pact, built on consultation and reconciliation with Malaysia rather than mutual war-fighting, gave Singapore confidence after Britain's withdrawal."
+  },
   "sg-garden-city": {
    "upholds": [
     "builders"
    ],
    "condemns": [],
    "advocates": "A clean, green city was built deliberately — for the people's quality of life and for the economy."
+  },
+  "sg-george-coleman-architect-1822": {
+   "upholds": [],
+   "condemns": []
+  },
+  "sg-goh-prime-minister-1990": {
+   "upholds": [],
+   "condemns": []
+  },
+  "sg-goh-report-nes": {
+   "upholds": [
+    "reform"
+   ],
+   "condemns": [],
+   "advocates": "A stark fact — that most children weren't taught in a language spoken at home — justified restructuring how Singapore's schools sorted and taught them."
+  },
+  "sg-grcs-and-1988-election": {
+   "upholds": [
+    "national-unity"
+   ],
+   "condemns": [],
+   "advocates": "Multi-member constituencies with guaranteed minority seats kept Singapore's parliament multiracial by design, not by chance."
   },
   "sg-h1-cold-war-emergence": {
    "upholds": [
@@ -278,6 +818,13 @@
    "condemns": [],
    "advocates": "History is constructed knowledge — students must build and question it themselves."
   },
+  "sg-have-three-or-more": {
+   "upholds": [
+    "reform"
+   ],
+   "condemns": [],
+   "advocates": "When the two-child policy backfired into a birth dearth, the government openly reversed course rather than persist in a failed policy."
+  },
   "sg-historical-inquiry-independent-research": {
    "upholds": [
     "knowledge-quest",
@@ -302,6 +849,37 @@
    "condemns": [],
    "advocates": "History education balances love of heritage with critical awareness of how knowledge is made."
   },
+  "sg-ho-hong-bank": {
+   "upholds": [
+    "builders"
+   ],
+   "condemns": []
+  },
+  "sg-hotel-new-world-collapse-1986": {
+   "upholds": [
+    "endurance",
+    "reform"
+   ],
+   "condemns": [],
+   "advocates": "A catastrophic building collapse, admitted rescue failures and all, was answered by building a stronger safety and inspection regime."
+  },
+  "sg-imf-world-bank-2006": {
+   "upholds": [
+    "one-earth"
+   ],
+   "condemns": []
+  },
+  "sg-imf-worldbank-membership": {
+   "upholds": [],
+   "condemns": []
+  },
+  "sg-immigration-restriction-1928": {
+   "upholds": [],
+   "condemns": [
+    "oppression"
+   ],
+   "advocates": "Facing economic slumps, the colonial government restricted immigration by ethnicity and openly called unwanted arrivals 'undesirable elements' to be filtered out."
+  },
   "sg-independent-nation-survival-regional-tensions": {
    "upholds": [
     "national-unity",
@@ -318,12 +896,56 @@
    "condemns": [],
    "advocates": "Ordinary people's adaptation built the new nation."
   },
+  "sg-indian-merchants-association-1924": {
+   "upholds": [],
+   "condemns": [
+    "disunity"
+   ],
+   "advocates": "Singapore's Indian merchants were too fractured by personal rivalry to organise effectively at first, and it took over a decade to weld them into a functioning chamber of commerce."
+  },
+  "sg-indonesia-sand-ban-2007": {
+   "upholds": [],
+   "condemns": []
+  },
+  "sg-industrial-relations-amendment-act-1968": {
+   "upholds": [
+    "reform"
+   ],
+   "condemns": [],
+   "advocates": "Trading away some labour protections for foreign investment and jobs was a deliberate bet, and falling strikes and rising investment proved it right."
+  },
   "sg-inquiry-based-learning-pedagogy": {
    "upholds": [
     "knowledge-quest"
    ],
    "condemns": [],
    "advocates": "How students learn is as important as what they learn."
+  },
+  "sg-insane-hospital-1841": {
+   "upholds": [
+    "mercy"
+   ],
+   "condemns": [
+    "oppression"
+   ],
+   "advocates": "A scandal of neglect could shame the colonial government into treating even its most forgotten, vulnerable patients with basic humanity."
+  },
+  "sg-institute-of-education-1973": {
+   "upholds": [],
+   "condemns": []
+  },
+  "sg-integrated-programme": {
+   "upholds": [
+    "reform",
+    "knowledge-quest"
+   ],
+   "condemns": []
+  },
+  "sg-ioc-session-london-2012-elected": {
+   "upholds": [
+    "one-earth"
+   ],
+   "condemns": []
   },
   "sg-japan-aggression-china-1937": {
    "upholds": [],
@@ -332,6 +954,15 @@
   "sg-japan-china-aggression-1937": {
    "upholds": [],
    "condemns": []
+  },
+  "sg-japanese-fishing-restrictions-1937": {
+   "upholds": [
+    "critical-eye"
+   ],
+   "condemns": [
+    "persecution"
+   ],
+   "advocates": "The British restricted Japanese fishermen on suspicion of espionage that the chapter itself admits was almost never proven and made no real difference to Singapore's fall in 1942."
   },
   "sg-japanese-occupation-1942-1945": {
    "upholds": [],
@@ -350,6 +981,15 @@
    ],
    "advocates": "The trauma of occupation, and the sacrifice of defenders like Lieutenant Adnan, fed Singaporeans' desire for self-rule."
   },
+  "sg-jemaah-islamiyah-arrests": {
+   "upholds": [
+    "endurance"
+   ],
+   "condemns": [
+    "atrocity"
+   ],
+   "advocates": "Vigilant intelligence work kept Singapore's soil free of the terrorism that struck its neighbours."
+  },
   "sg-jeyaretnam-anson": {
    "upholds": [
     "popular-sovereignty"
@@ -357,12 +997,101 @@
    "condemns": [],
    "advocates": "Even a dominant system answers to the ballot."
   },
+  "sg-john-crawfurd-scholar-administrator": {
+   "upholds": [
+    "knowledge-quest"
+   ],
+   "condemns": [],
+   "advocates": "It was the scholar-administrator Crawfurd, not Raffles or Farquhar, who turned Singapore's founding vision into a functioning settlement."
+  },
+  "sg-john-thomson-photographer-1862": {
+   "upholds": [],
+   "condemns": []
+  },
+  "sg-johor-singapore-causeway": {
+   "upholds": [
+    "builders"
+   ],
+   "condemns": [],
+   "advocates": "The Causeway, the largest engineering project in Malaya, was finished three months ahead of schedule and would define Singapore's link to the peninsula for a century."
+  },
+  "sg-johor-treaty-1855": {
+   "upholds": [],
+   "condemns": []
+  },
+  "sg-johor-water-agreement-1990": {
+   "upholds": [],
+   "condemns": []
+  },
   "sg-join-un": {
    "upholds": [
     "one-earth"
    ],
    "condemns": [],
    "advocates": "A small new nation secures its sovereignty through the community of nations."
+  },
+  "sg-jtc-1968": {
+   "upholds": [
+    "builders"
+   ],
+   "condemns": [],
+   "advocates": "Jurong Town Corporation's decades of building, from reclaimed swampland to a science and business hub, trace Singapore's climb from labour-intensive to advanced industry."
+  },
+  "sg-juan-de-silva-armada": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "A vast, costly imperial armada could fail so completely that its only lasting legacy was a name on a nautical chart.",
+   "values_proposed": [
+    "hubris"
+   ]
+  },
+  "sg-jurong-island-opens": {
+   "upholds": [
+    "builders"
+   ],
+   "condemns": [],
+   "advocates": "Reclaiming seven islands into one chemical hub, filled with billions in investment, was hailed as a 'Herculean achievement' of state planning."
+  },
+  "sg-jurong-wharf-completed": {
+   "upholds": [
+    "builders"
+   ],
+   "condemns": [],
+   "advocates": "Singapore turned a natural harbour into a modern industrial port through ambitious planning just after independence."
+  },
+  "sg-keppel-harbour-rediscovery-1848": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "A harbour forgotten by most since the 14th century was rediscovered by a British naval captain and became the coaling depot that made Singapore's modern port."
+  },
+  "sg-kgms-salary-campaign": {
+   "upholds": [
+    "justice-cry"
+   ],
+   "condemns": [
+    "oppression"
+   ],
+   "advocates": "For nearly twenty years, Malay teachers' union fought pay scales that left them earning no better than a governor's butler or car cleaner, until independence finally closed the gap."
+  },
+  "sg-king-george-vi-dock-1938": {
+   "upholds": [
+    "builders"
+   ],
+   "condemns": []
+  },
+  "sg-kms-formed-1926": {
+   "upholds": [
+    "popular-sovereignty"
+   ],
+   "condemns": [],
+   "advocates": "The founding of Singapore's first Malay political association marked a turning point in Malay political consciousness, and its legacy would eventually feed into UMNO across the causeway."
+  },
+  "sg-konfrontasi-ends": {
+   "upholds": [
+    "one-earth"
+   ],
+   "condemns": [],
+   "advocates": "Ending Konfrontasi through negotiated peace, rather than continued conflict, opened the door to lasting regional cooperation."
   },
   "sg-korean-war-china-role": {
    "upholds": [],
@@ -376,10 +1105,80 @@
    "upholds": [],
    "condemns": []
   },
+  "sg-labour-party-founded": {
+   "upholds": [
+    "popular-sovereignty"
+   ],
+   "condemns": []
+  },
+  "sg-ladies-lawn-tennis-club": {
+   "upholds": [
+    "women-rising"
+   ],
+   "condemns": []
+  },
+  "sg-land-acquisition-act": {
+   "upholds": [],
+   "condemns": []
+  },
+  "sg-lee-hsien-loong-pm": {
+   "upholds": [],
+   "condemns": []
+  },
+  "sg-legal-aid-bureau-justice-access-1958": {
+   "upholds": [
+    "justice-cry"
+   ],
+   "condemns": [],
+   "advocates": "A legal aid bureau brought the promise of equal access to justice for the poor from proposal to practice, its caseload nearly quadrupling within two years."
+  },
+  "sg-leila-majnun-1934": {
+   "upholds": [],
+   "condemns": []
+  },
   "sg-liberation-and-bma": {
    "upholds": [],
    "condemns": [],
    "advocates": "The 1945 surrender restored British, not Singaporean, control — 'liberation' meant a change of foreign master, not self-rule."
+  },
+  "sg-lim-yew-hock-second-chief-minister": {
+   "upholds": [],
+   "condemns": []
+  },
+  "sg-linschoten-1595-itinerario": {
+   "upholds": [
+    "knowledge-quest"
+   ],
+   "condemns": [
+    "suppression-of-knowledge"
+   ],
+   "advocates": "Breaking a rival empire's monopoly on navigational knowledge could open the seas to new powers as surely as any battle."
+  },
+  "sg-lloyd-valberg-first-olympian-1948": {
+   "upholds": [],
+   "condemns": []
+  },
+  "sg-m1-fringe-festival-debuts": {
+   "upholds": [
+    "openness"
+   ],
+   "condemns": []
+  },
+  "sg-macdonald-house-bombing": {
+   "upholds": [],
+   "condemns": [
+    "atrocity"
+   ],
+   "advocates": "Even a deadly act of terrorism could, years later, be answered with reconciliation rather than lasting enmity."
+  },
+  "sg-madrasah-al-iqbal": {
+   "upholds": [
+    "reform"
+   ],
+   "condemns": [
+    "stagnation"
+   ],
+   "advocates": "A reformist Islamic school offering rational re-interpretation of scripture alongside secular subjects collapsed within eighteen months, defeated by cost and traditionalist rejection — but its vision outlived it."
   },
   "sg-malaya-decolonisation": {
    "upholds": [
@@ -393,12 +1192,65 @@
    "condemns": [],
    "advocates": "The Malayan Union, though intended as British reform, backfired and spurred the very local political organising it hadn't intended."
   },
+  "sg-malaysia-agreement": {
+   "upholds": [],
+   "condemns": []
+  },
+  "sg-manpower-21-plan": {
+   "upholds": [
+    "reform",
+    "knowledge-quest"
+   ],
+   "condemns": [],
+   "advocates": "Singapore's future competitiveness would come from ideas, knowledge and lifelong learning, not just labour and capital."
+  },
+  "sg-maria-hertogh-riots": {
+   "upholds": [],
+   "condemns": [
+    "disunity",
+    "atrocity"
+   ],
+   "advocates": "A single court ruling on a child custody dispute was enough to ignite three days of deadly communal rioting in postwar Singapore."
+  },
+  "sg-marxist-conspiracy-arrests": {
+   "upholds": [],
+   "condemns": []
+  },
+  "sg-matelieff-rendezvous-shortlist": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "Singapore's later rise was not inevitable — the waters off it were sized up and passed over as a colonial headquarters two centuries before Raffles."
+  },
   "sg-mdu-formed": {
    "upholds": [
     "liberation"
    ],
    "condemns": [],
    "advocates": "Singaporeans' first political party was explicitly anti-colonial, demanding independence within a united Malaya."
+  },
+  "sg-medisave-blue-paper-1983": {
+   "upholds": [],
+   "condemns": []
+  },
+  "sg-merdeka-talks-first-london-mission": {
+   "upholds": [
+    "liberation"
+   ],
+   "condemns": [],
+   "advocates": "David Marshall staked his premiership on winning full independence for Singapore in London, and resigned when he came home empty-handed."
+  },
+  "sg-merdeka-talks-second-london-mission": {
+   "upholds": [
+    "liberation"
+   ],
+   "condemns": []
+  },
+  "sg-merdeka-talks-third-london-mission": {
+   "upholds": [],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "Britain slipped in a last-minute, non-negotiable clause barring 'subversive' candidates from Singapore's first general election, over the delegation's own objection."
   },
   "sg-merger-and-konfrontasi": {
    "upholds": [],
@@ -418,6 +1270,65 @@
    "upholds": [],
    "condemns": []
   },
+  "sg-monetary-authority-singapore-1971": {
+   "upholds": [],
+   "condemns": []
+  },
+  "sg-mrt-begins-operations": {
+   "upholds": [
+    "builders"
+   ],
+   "condemns": [],
+   "advocates": "Two decades of disciplined study and repeated cost review, not haste, built Singapore's mass transit system as a coming-of-age achievement."
+  },
+  "sg-nafa-established-1938": {
+   "upholds": [
+    "openness",
+    "cultural-pride"
+   ],
+   "condemns": [],
+   "advocates": "A new art school set out to fuse East and West, science and tropical feeling, the four races into one school — an early blueprint for a Singaporean rather than purely Chinese identity."
+  },
+  "sg-nanyang-girls-high-school": {
+   "upholds": [
+    "women-rising"
+   ],
+   "condemns": [],
+   "advocates": "Sun Yat-sen himself urged Singapore's Chinese community to educate its women so they could join the revolutionary movement — and one woman's forty-year stewardship saved the school that resulted."
+  },
+  "sg-nanyang-university-opens": {
+   "upholds": [
+    "generosity",
+    "builders"
+   ],
+   "condemns": [],
+   "advocates": "Taxi drivers, hawkers, trishaw pullers and cabaret dancers gave what they could to build a Chinese-medium university from scratch — the ordinary community, not the wealthy alone, is the pride of this story."
+  },
+  "sg-national-loyalty-week": {
+   "upholds": [
+    "national-unity"
+   ],
+   "condemns": [],
+   "advocates": "Singapore deliberately built shared national symbols — anthem, flag, crest — to forge one people out of many communities."
+  },
+  "sg-national-registration-1966": {
+   "upholds": [],
+   "condemns": []
+  },
+  "sg-national-science-tech-board-1991": {
+   "upholds": [
+    "reform"
+   ],
+   "condemns": []
+  },
+  "sg-national-theatre-peoples-theatre": {
+   "upholds": [
+    "builders",
+    "openness"
+   ],
+   "condemns": [],
+   "advocates": "A monument raised from ordinary people's own small contributions belonged to them, and its opening let Singapore reach outward into the region."
+  },
   "sg-nazi-germany-rise": {
    "upholds": [],
    "condemns": [
@@ -432,6 +1343,45 @@
    ],
    "condemns": [],
    "advocates": "Citizenship is a cultivated disposition: belonging, reality, hope, and the will to act."
+  },
+  "sg-new-world-amusement-park": {
+   "upholds": [],
+   "condemns": []
+  },
+  "sg-next-lap-1991": {
+   "upholds": [
+    "reform"
+   ],
+   "condemns": []
+  },
+  "sg-northlight-school-established": {
+   "upholds": [
+    "justice-cry"
+   ],
+   "condemns": [],
+   "advocates": "NorthLight School was built not as a lesser copy of mainstream education, but as a deliberate redesign for students the system had been failing."
+  },
+  "sg-ntu-established-1991": {
+   "upholds": [
+    "knowledge-quest",
+    "builders"
+   ],
+   "condemns": [],
+   "advocates": "Singapore built a technological university, spine and fingers by design, to solve a practical shortage of trained engineers."
+  },
+  "sg-ntuc-formed": {
+   "upholds": [],
+   "condemns": []
+  },
+  "sg-nutmeg-mania-and-canker": {
+   "upholds": [],
+   "condemns": []
+  },
+  "sg-ocbc-incorporated-1932": {
+   "upholds": [
+    "builders"
+   ],
+   "condemns": []
   },
   "sg-occupation-administration": {
    "upholds": [],
@@ -449,6 +1399,41 @@
     "public-order"
    ]
   },
+  "sg-operation-flying-eagle": {
+   "upholds": [
+    "generosity"
+   ],
+   "condemns": [],
+   "advocates": "Singapore's largest humanitarian mission raced to help a devastated foreign town, delivering the first foreign aid to reach a cut-off corner of Aceh."
+  },
+  "sg-orang-laut-sea-nomads": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "The Orang Laut were not marginal wanderers but the officers and gatekeepers who made the Straits trading world work, and their fragmentation and extinction deserve to be remembered as loss."
+  },
+  "sg-ord-crown-colony-governor-1867": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "A masterful, overbearing governor who alienated the mercantile elite was nonetheless vindicated by turning a colonial burden into a prosperous, self-sustaining port."
+  },
+  "sg-pahang-civil-war-1857-1863": {
+   "upholds": [],
+   "condemns": [
+    "disunity"
+   ],
+   "advocates": "A six-year Malay succession war taught the British that leaving Malaya's states alone was no longer compatible with protecting their own commercial interests."
+  },
+  "sg-pangkor-treaty-1874": {
+   "upholds": [],
+   "condemns": []
+  },
+  "sg-pap-1964-malaysian-election": {
+   "upholds": [],
+   "condemns": [
+    "disunity"
+   ],
+   "advocates": "Stoking ethnic grievance for political advantage put a fragile multiracial society to violence."
+  },
   "sg-pap-formed": {
    "upholds": [
     "integrity",
@@ -457,10 +1442,40 @@
    "condemns": [],
    "advocates": "Clean, incorruptible leadership is the foundation of self-government."
   },
+  "sg-parameswara-singapura-to-malacca": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "Singapore's early history survives in more than one telling, and the Malay Annals and the Portuguese chronicles both deserve a place in the record."
+  },
+  "sg-paris-cinematograph": {
+   "upholds": [],
+   "condemns": []
+  },
   "sg-paris-peace-conference": {
    "upholds": [],
    "condemns": [],
    "advocates": "A punitive peace settlement at Paris sowed the instability that let authoritarian regimes rise."
+  },
+  "sg-peoples-association-formed": {
+   "upholds": [
+    "national-unity"
+   ],
+   "condemns": [
+    "disunity"
+   ],
+   "advocates": "Blurring the sharp divisions of Singapore's separate ethnic enclaves was necessary to build one people out of many."
+  },
+  "sg-peoples-park-complex-1973": {
+   "upholds": [
+    "builders"
+   ],
+   "condemns": [],
+   "advocates": "A local firm blending Japanese and Western modernist ideas turned Chinatown's renewal into architecture of international significance."
+  },
+  "sg-po-lady-mary-wood": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "A single steamship's arrival marked the moment Singapore became a dependable link in the empire's communications network, not merely a coaling stop."
   },
   "sg-post-war-global-forces-communist-china": {
    "upholds": [],
@@ -475,12 +1490,101 @@
    ],
    "advocates": "Stability and racial harmony are hard-won necessities, not givens."
   },
+  "sg-productivity-and-wages-councils-1972": {
+   "upholds": [],
+   "condemns": []
+  },
+  "sg-public-service-commission-1951": {
+   "upholds": [
+    "popular-sovereignty"
+   ],
+   "condemns": []
+  },
+  "sg-queen-victoria-golden-jubilee": {
+   "upholds": [
+    "critical-eye"
+   ],
+   "condemns": [],
+   "advocates": "Beneath the fireworks and loyalty parades of the Golden Jubilee lay a British Empire anxious about its own eventual eclipse by rivals like France and Germany."
+  },
+  "sg-queenstown-satellite-town": {
+   "upholds": [
+    "builders"
+   ],
+   "condemns": []
+  },
+  "sg-raffles-girls-school-origin-1844": {
+   "upholds": [
+    "women-rising"
+   ],
+   "condemns": [],
+   "advocates": "Vulnerable local girls deserved shelter and education, whether the effort came from a missionary's initiative or an established school's own trustees."
+  },
+  "sg-rajaratnam-global-city-1972": {
+   "upholds": [
+    "openness"
+   ],
+   "condemns": [],
+   "advocates": "Singapore's future lay not in being a regional trading post, but in joining the world's interconnected network of global cities."
+  },
+  "sg-recession-pan-electric-1985": {
+   "upholds": [
+    "reform",
+    "endurance"
+   ],
+   "condemns": [],
+   "advocates": "Singapore treated its first recession as a generational test, meeting the shock with rapid economic reform rather than retreat."
+  },
+  "sg-remaking-singapore-committee": {
+   "upholds": [
+    "reform"
+   ],
+   "condemns": [],
+   "advocates": "Singapore's government publicly questioned whether its own success — careers, condos, clubs, credit cards, cars — had come at the cost of deeper human connection."
+  },
+  "sg-renaissance-city-report": {
+   "upholds": [],
+   "condemns": []
+  },
   "sg-rendel-constitution-marshall": {
    "upholds": [
     "popular-sovereignty"
    ],
    "condemns": [],
    "advocates": "Self-government had to be won step by step, through determination and setback."
+  },
+  "sg-residents-committees-established-1978": {
+   "upholds": [
+    "national-unity"
+   ],
+   "condemns": [],
+   "advocates": "Residents' Committees were built to heal the social dislocation of moving rural communities into high-rise blocks, rebuilding neighbourliness estate by estate."
+  },
+  "sg-saf-act-1972": {
+   "upholds": [],
+   "condemns": []
+  },
+  "sg-santa-catarina-incident": {
+   "upholds": [
+    "one-earth"
+   ],
+   "condemns": [],
+   "advocates": "A single act of maritime seizure off Singapore's waters gave the world one of its founding texts of international law."
+  },
+  "sg-science-centre-opens": {
+   "upholds": [
+    "knowledge-quest",
+    "builders"
+   ],
+   "condemns": [],
+   "advocates": "Decades in the making, the Science Centre embodied the belief that spreading scientific knowledge widely mattered to the nation."
+  },
+  "sg-sea-curfew-konfrontasi": {
+   "upholds": [
+    "endurance"
+   ],
+   "condemns": [],
+   "advocates": "Ordinary fishermen's quiet endurance through Konfrontasi's hardship mattered as much as any political milestone."
   },
   "sg-second-indochina-war-8838": {
    "upholds": [],
@@ -495,12 +1599,33 @@
    ],
    "advocates": "The Japanese occupation ran on forced Singaporean and Malayan labour, conscripted through registration to fuel its own war effort."
   },
+  "sg-senoko-power-station": {
+   "upholds": [
+    "builders"
+   ],
+   "condemns": [],
+   "advocates": "Ambitious, staged infrastructure building kept pace with a young nation's growing demand for power."
+  },
+  "sg-sentosa-cable-car-tragedy-1983": {
+   "upholds": [
+    "endurance"
+   ],
+   "condemns": [],
+   "advocates": "When disaster struck at Sentosa, swift military helicopter rescue through the night saved lives that might otherwise have been lost."
+  },
   "sg-separation-and-independence": {
    "upholds": [],
    "condemns": [
     "disunity"
    ],
    "advocates": "Separation was not a victory but the painful failure of a dream of union."
+  },
+  "sg-seruan-merdeka-film-1947": {
+   "upholds": [
+    "liberation",
+    "national-unity"
+   ],
+   "condemns": []
   },
   "sg-shared-values-1991": {
    "upholds": [
@@ -509,10 +1634,134 @@
    "condemns": [],
    "advocates": "A nation's identity can be deliberately written — society above self, consensus, harmony."
   },
+  "sg-shared-values-civics-1991": {
+   "upholds": [
+    "national-unity",
+    "tolerance"
+   ],
+   "condemns": [],
+   "advocates": "In place of religious instruction, Singapore taught a shared civic creed — society before self, consensus over conflict, racial and religious harmony — to bind a secular, multicultural nation together."
+  },
+  "sg-shaw-mutiara-1940": {
+   "upholds": [
+    "openness",
+    "builders"
+   ],
+   "condemns": []
+  },
+  "sg-singapore-21-heartware": {
+   "upholds": [
+    "reform"
+   ],
+   "condemns": [],
+   "advocates": "True national progress meant looking beyond material success to put people and community back at the centre of policy."
+  },
+  "sg-singapore-chamber-commerce": {
+   "upholds": [
+    "popular-sovereignty"
+   ],
+   "condemns": [],
+   "advocates": "Singapore's merchants organized to defend their own economic interests — free trade and their preferred currency — against a distant colonial government."
+  },
+  "sg-singapore-chinese-girls-school": {
+   "upholds": [
+    "women-rising"
+   ],
+   "condemns": [],
+   "advocates": "A group of British-educated Straits Chinese men founded a school to teach Chinese girls to read, defying their own community's view that women should remain illiterate."
+  },
   "sg-singapore-cold-war-8838": {
    "upholds": [],
    "condemns": [],
    "advocates": "Small states navigate great-power conflict by their own interests, not by bloc loyalty."
+  },
+  "sg-singapore-constitution-1948": {
+   "upholds": [
+    "popular-sovereignty"
+   ],
+   "condemns": [],
+   "advocates": "Singapore's move toward self-rule began with a constitution that, for the first time, gave the legislature an elected, unofficial majority."
+  },
+  "sg-singapore-free-school": {
+   "upholds": [
+    "generosity"
+   ],
+   "condemns": [],
+   "advocates": "When the colonial government would not pay for an English school, Singapore's own merchant community paid for it instead."
+  },
+  "sg-singapore-idol-first-season": {
+   "upholds": [],
+   "condemns": []
+  },
+  "sg-singapore-institution-1823": {
+   "upholds": [
+    "knowledge-quest"
+   ],
+   "condemns": [],
+   "advocates": "Raffles meant Singapore to become a seat of learning as much as a seat of trade, educating the region's future leaders and advancing research."
+  },
+  "sg-singapore-international-foundation-1991": {
+   "upholds": [
+    "one-earth"
+   ],
+   "condemns": [],
+   "advocates": "Singapore invested in sending its own people abroad as informal ambassadors, believing good diplomacy begins with friendship between peoples."
+  },
+  "sg-singapura-falsa-demora": {
+   "upholds": [
+    "critical-eye"
+   ],
+   "condemns": [],
+   "advocates": "The name Singaporeans think they know has more than one origin story, and the familiar one is not the only one on record."
+  },
+  "sg-singpost-incorporation-1992": {
+   "upholds": [],
+   "condemns": []
+  },
+  "sg-singtel-ipo": {
+   "upholds": [],
+   "condemns": []
+  },
+  "sg-sisir-statutory-board-1973": {
+   "upholds": [],
+   "condemns": []
+  },
+  "sg-sky-greens-opens": {
+   "upholds": [
+    "builders"
+   ],
+   "condemns": [],
+   "advocates": "A public-private vertical-farming breakthrough let Singapore grow ten times more food from the same scarce land."
+  },
+  "sg-sleague-launch": {
+   "upholds": [],
+   "condemns": []
+  },
+  "sg-social-welfare-department-1946": {
+   "upholds": [
+    "mercy"
+   ],
+   "condemns": []
+  },
+  "sg-societies-ordinance-secret-societies": {
+   "upholds": [
+    "tolerance"
+   ],
+   "condemns": [
+    "disunity"
+   ],
+   "advocates": "For decades British authorities tolerated the very Chinese secret societies whose internal rivalries produced deadly riots — until an attack on their own Protector of the Chinese finally forced suppression."
+  },
+  "sg-south-pole-millennium": {
+   "upholds": [
+    "endurance"
+   ],
+   "condemns": [],
+   "advocates": "A small nation's team, hauling their own sledges to the South Pole with no mechanical aid, embodied what its Prime Minister called an indomitable national spirit."
+  },
+  "sg-sr-nathan-sixth-president": {
+   "upholds": [],
+   "condemns": []
   },
   "sg-ss-syllabus-2023": {
    "upholds": [
@@ -520,6 +1769,118 @@
    ],
    "condemns": [],
    "advocates": "Good governance and shared responsibility, not contention, work for the good of society."
+  },
+  "sg-sso-first-concert": {
+   "upholds": [
+    "openness"
+   ],
+   "condemns": [],
+   "advocates": "A young nation's orchestra proved its world standing not by preserving one tradition alone, but by blending Eastern and Western music together."
+  },
+  "sg-st-josephs-institution-1852": {
+   "upholds": [
+    "openness"
+   ],
+   "condemns": [],
+   "advocates": "A Catholic school founded for local boys became, from its first year, a cosmopolitan institution welcoming boys of every ethnicity and faith."
+  },
+  "sg-st-margarets-school": {
+   "upholds": [
+    "women-rising",
+    "generosity"
+   ],
+   "condemns": [
+    "oppression"
+   ],
+   "advocates": "One missionary's refusal to look past bonded girls' suffering built Singapore's first school for girls, at a time when educating women was considered unimportant."
+  },
+  "sg-staff-training-institute-1971": {
+   "upholds": [],
+   "condemns": []
+  },
+  "sg-straits-chinese-british-association": {
+   "upholds": [],
+   "condemns": []
+  },
+  "sg-straits-settlements-1826": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "Colonial government needed to sit close to the people and problems it governed — rule from distant Calcutta simply did not work."
+  },
+  "sg-straits-settlements-presidency": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "Singapore became the seat of colonial government less by design than by another settlement's fiscal failure."
+  },
+  "sg-suez-canal-singapore-trade-boom-1869": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "The Suez Canal's opening, an ocean away, was the hinge that turned Singapore from a sleepy entrepôt into a steam-age global port."
+  },
+  "sg-sutd-inaugurated-2012": {
+   "upholds": [
+    "knowledge-quest"
+   ],
+   "condemns": [],
+   "advocates": "Partnering with MIT to build a new design-and-technology university reflected Singapore's ambition to import the world's best model for training its next generation of innovators."
+  },
+  "sg-syariah-court-1958": {
+   "upholds": [
+    "reform"
+   ],
+   "condemns": []
+  },
+  "sg-tampines-world-habitat-award-1992": {
+   "upholds": [
+    "builders"
+   ],
+   "condemns": [],
+   "advocates": "An international jury judged Tampines New Town good enough to move it from the developing-world to the developed-world category — proof Singapore's planning stood beside the world's best."
+  },
+  "sg-tan-howe-liang-rome-silver": {
+   "upholds": [
+    "endurance"
+   ],
+   "condemns": [],
+   "advocates": "One man's grit through pain and a near-disqualification put a brand-new nation on the world sporting stage."
+  },
+  "sg-tanjong-pagar-dock-expropriation-1905": {
+   "upholds": [
+    "resource-sovereignty"
+   ],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "A London-owned monopoly whose obsolete equipment was choking Singapore's own port was nationalised by the colonial government at three times its offered price — the seedbed of today's port authority."
+  },
+  "sg-tao-nan-school": {
+   "upholds": [
+    "builders",
+    "openness"
+   ],
+   "condemns": [],
+   "advocates": "Funded entirely by the Hokkien community itself, Tao Nan School became, within three years, the first Chinese school in Singapore open to children of every dialect group."
+  },
+  "sg-texas-instruments-1969": {
+   "upholds": [],
+   "condemns": []
+  },
+  "sg-toa-payoh-development": {
+   "upholds": [
+    "builders"
+   ],
+   "condemns": []
+  },
+  "sg-tony-tan-elected-president": {
+   "upholds": [],
+   "condemns": []
+  },
+  "sg-town-plan-reclamation-1822": {
+   "upholds": [
+    "builders"
+   ],
+   "condemns": [],
+   "advocates": "A hill leveled and a swamp filled by hired Chinese, Malay and Indian laborers gave Singapore's colonial town its physical shape and its ethnic map."
   },
   "sg-treaty-1819": {
    "upholds": [],
@@ -531,6 +1892,13 @@
    ],
    "condemns": [],
    "advocates": "A small neutral state can serve the world as its meeting ground."
+  },
+  "sg-united-chinese-bank-1935": {
+   "upholds": [
+    "builders"
+   ],
+   "condemns": [],
+   "advocates": "The last bank founded in prewar Singapore was built to run like a modern corporation, not a family shop — a choice that let it grow into a multinational bank decades later."
   },
   "sg-usec-korean-war": {
    "upholds": [],
@@ -545,6 +1913,20 @@
    "condemns": [],
    "advocates": "World War II must be understood through both its European and Asia-Pacific roads — the Pacific road is the one that reached Singapore's own shore."
   },
+  "sg-ussfta-signed": {
+   "upholds": [
+    "one-earth"
+   ],
+   "condemns": [],
+   "advocates": "Being the first Asian country to sign a free trade deal with the United States marked Singapore as a trailblazer in the region's economic diplomacy."
+  },
+  "sg-utusan-melayu-1939": {
+   "upholds": [
+    "cultural-pride"
+   ],
+   "condemns": [],
+   "advocates": "Ordinary Malays — taxi drivers, hawkers, farmers — pooled their own money, share by share, to build the first Malay newspaper owned and run entirely by Malays."
+  },
   "sg-vietnam-war": {
    "upholds": [],
    "condemns": []
@@ -557,12 +1939,57 @@
    "upholds": [],
    "condemns": []
   },
+  "sg-voc-strait-blockades": {
+   "upholds": [],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "Whoever commanded the Singapore Strait commanded the wealth of the Portuguese Asian empire, and cheap naval patrols could do what expensive forts could not."
+  },
+  "sg-wang-dayuan-1349-longyamen": {
+   "upholds": [
+    "knowledge-quest",
+    "openness"
+   ],
+   "condemns": [],
+   "advocates": "A single trader's written choice of where to place the world's pivot made 14th-century Singapore the symbolic point where East met West."
+  },
+  "sg-warta-malaya-golden-age": {
+   "upholds": [
+    "knowledge-quest"
+   ],
+   "condemns": [],
+   "advocates": "A single Malay-language newspaper trained the generation of leaders — Onn Ja'afar, Yusof Ishak — who would go on to lead Singapore and Malaysia to independence."
+  },
   "sg-winsemius-edb-founding": {
    "upholds": [
     "builders"
    ],
    "condemns": [],
    "advocates": "Sound institutions and pragmatic advice, not slogans, built Singapore's economic success."
+  },
+  "sg-xin-ke-first-film": {
+   "upholds": [],
+   "condemns": []
+  },
+  "sg-yip-pin-xiu-paralympics-gold": {
+   "upholds": [
+    "women-rising",
+    "endurance"
+   ],
+   "condemns": [],
+   "advocates": "Personal adversity met disciplined preparation when a young woman with a progressive neuromuscular condition became Singapore's first Paralympic gold medallist."
+  },
+  "sg-yusof-ishak-yang-di-pertuan-negara": {
+   "upholds": [
+    "tolerance"
+   ],
+   "condemns": [],
+   "advocates": "During the 1964 communal riots, Singapore's first Malayan-born head of state rebuilt trust between ethnic communities simply by visiting and speaking with people of every race."
+  },
+  "sg-zedler-universal-lexicon": {
+   "upholds": [],
+   "condemns": []
   }
  }
 }

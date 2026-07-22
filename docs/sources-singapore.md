@@ -10,6 +10,10 @@
 > National Library Board (NLB) runs a free official narrative encyclopedia — HistorySG — that is the
 > closest Singapore analogue to Japan's NHK Kokokoza broadcast-course layer. Working copies of
 > everything below: `data/sources/sg/`.
+>
+> **Update 2026-07-21**: a HistorySG expansion pass swept the remaining catalogue (true scope 567
+> articles, not the ~283 first estimated) and sourced 501 more into 32 new units — see "HistorySG
+> expansion pass (2026-07-21)" under Layer 3 below. Extraction-ready, not yet run through Tier-1.
 
 ## The shape of the lane: standards + official-narrative, no textbook layer (yet)
 
@@ -151,6 +155,90 @@ NUS Press monographs, even Lee Kuan Yew's own memoirs), no login wall.
   `document.body` was needed to let the article titles/teasers populate. Worth remembering for any
   future HistorySG expansion.
 
+### HistorySG expansion pass (2026-07-21) — the ~230-remaining estimate was wrong; true scope was 516
+
+The first pass's "~230 remaining articles" estimate (above) undercounted badly. Re-enumerating all 9
+index pages with a **stability-polling wait** (poll the DOM every 800ms, stop once the unique
+`article-detail` link count holds steady for 4 consecutive polls, up to 30s) instead of the first
+pass's fixed ~4s wait found the true catalogue is **567 unique articles**, not ~283 — most of the
+gap sat in one page (1819-1945: **146** actual vs. 56 first estimated; several decade pages were
+also undercounted: 1960s 51 vs 19, 1970s 57 vs 21, 1990s 68 vs 27). Two pages (1299-1599: 9,
+1600-1818: 9) matched the original count exactly, and no article appeared on more than one index
+page, so page membership is a clean 1:1 partition. Diffed against the 51 already-curated uuids
+(pulled from the `cmsuuid=` values in the 5 existing `sg-historysg-*.txt` files; all 51 confirmed
+present in the re-enumerated catalogue) → **516 remaining articles** to fetch, well over double the
+prior estimate.
+
+**Fetch**: same in-page `fetch()` + `credentials:'include'` technique as the first pass, batched
+(~65 uuids/call, 8-way concurrency) and saved straight to disk via the Playwright tool's file-output
+option (never round-tripped through the agent's own context — the only way 516 articles was
+tractable in one session). Parser upgrade over the first pass's approach: the "References" heading
+is **not always its own DOM sibling** — some articles bundle the entire body *and* the references
+list inside a single `<p>`, with the `References` label as a nested `<strong>` (sometimes containing
+a stray `<br>`, which broke a naive text-match). Fixed by locating the `<strong>`/`<b>`/`<h2-6>` node
+whose own text trims to "References", then excising it and everything after it in document order via
+sibling-by-sibling DOM removal walked up the ancestor chain (not removing ancestors themselves, only
+their later siblings) — verified byte-for-byte identical against one already-fetched article's stored
+JSON before trusting it at scale. **A CloudFront challenge re-triggered mid-run** after ~440 rapid
+requests (79 articles came back HTTP 202/0-bytes, all in one contiguous late batch) — recovered by
+re-navigating the HistorySG page (a fresh browser navigation re-clears the challenge) and retrying at
+lower concurrency (3-way) with per-article exponential backoff; all 79 recovered on retry, **zero
+permanent fetch failures across 516 articles**.
+
+**Skips**: 15 articles fell under the 120-word stub threshold (single-paragraph by-election results,
+one-line institutional notices — e.g. "National University of Singapore is established" at 84 words,
+"1963 Legislative Assembly General Election" at 59 words) and were excluded. No listing-only pages
+and no duplicate content were found among the 516 (one apparent near-duplicate pair by title-prefix
+match, "Merdeka talks – First/Second all-party mission to London", checked and confirmed to be two
+genuinely distinct sequential events, kept as separate articles). **501 articles** (192,156 words of
+article prose) went into new units.
+
+**New units**: 32 files, `sg-historysg2-<era-slug>.txt` prefix (existing `sg-historysg-*` units
+untouched), 206,842 words including header blocks, largest 55.5KB (`1980s-politics-and-infrastructure`)
+— comfortably under the 58KB ceiling (2.5KB of headroom on the tightest file). Grouping: each of the 9 index pages' articles sorted
+chronologically by a year extracted from the article body (first plausible year in the opening
+~250 characters, falling back to title or full-body search; ~95% hit rate, the rest — mostly articles
+that open with a person's birth year before narrating a later event — landed close enough for
+"chronologically coherent" grouping, no factual content affected either way since only sort order is
+approximate, never the article text) and packed into balanced bins targeting ~6,200 words each. The
+two smallest index pages (1299-1599 "Classical Emporium", 1600-1818 "Maritime Rivalry" — HistorySG's
+own era names) needed only one unit apiece; 1819-1945 split into 8, 1946-1964 into 6, and each decade
+page into 2-4. Content is overwhelmingly the "minor entries" the first pass's scoping note
+anticipated — schools, banks, clubs, newspapers, statutory boards, companies, governors' terms,
+by-elections — real institutional/social history, not padding, but a different register from the
+first pass's headline political narrative (founding, WWII, self-government, merger/separation,
+nation-building landmarks), which these units supplement rather than duplicate.
+
+**Flags** (same §2 rules as the first pass): `modern_china: true` on 3 of 32 units —
+`self-government-threshold-1957-1959` (carries the "Campaign against yellow culture" article, which
+frames the 1959 anti-communist-culture campaign as a direct response to "the revolutionary events
+that were taking place in communist China at the time"), `1970s-late-decade-development` (Deng
+Xiaoping's 1978 Singapore visit, explicitly titled "then Senior Vice-Premier of the People's Republic
+of China"), `1990s-early-decade-institutions` (Singapore establishing formal diplomatic relations
+with China, 1990). The neighbouring `merdeka-talks-era-1954-1957` unit was checked too (it carries
+the "Report of the All-Party Committee on Chinese education," prompted by Chinese-medium schools'
+involvement in the 1955 Hock Lee bus riot) — read in full, it is entirely about domestic Singapore
+Chinese-school policy and Malayanisation of textbooks, no PRC content at all, correctly left
+unflagged (an initial pass mis-flagged this unit; caught and fixed on review before landing). Checked
+and **excluded** as merely incidental: Yuan-dynasty/Qing-era China trade articles (pre-modern), GIC's
+Beijing/Shanghai office locations, a swimmer's Beijing Paralympics medals, art-school lecturers
+trained in Shanghai/Beijing —
+all real "China" string matches, none about *modern* China as a taught actor or relationship.
+`state_actor: true` on 19 of 32 units, drawing the same boundary the first pass stated explicitly
+("Singapore's own government... which did not yet exist in self-governing form"): every colonial-era
+unit (1300s-1945) and the three earliest postwar units — reconstruction (1945-1948), early postwar
+society (1948-1954), and the Merdeka talks era (1954-1957), still colonial/Rendel-era administration
+throughout — are `false`; `true` begins at `self-government-threshold-1957-1959` (the bin containing
+the 1958 State Constitution that brought self-government into effect in 1959) and holds for every
+unit from independence onward, since nearly every later "minor entry" is itself a Singapore statutory
+board, ministry programme, or election.
+
+**Combined catalogue coverage**: 552 of 567 articles now sourced (97.4%) — 51 first-pass + 501
+expansion, with the 15 stubs the only knowing gap. **Not done in this pass**: Tier-1/Tier-2/Tier-3
+extraction of the 32 new units (this was a Stage-0/sourcing pass only, per the standing pipeline
+split in `docs/PLAYBOOK.md` §3) — they are extraction-ready but sit outside `extraction_status` in
+the manifest, which still accurately describes only the first pass's completed 17-unit run.
+
 ## Commercial layer — confirmed NOT free, NOT extracted
 
 Singapore's actual classroom textbooks are commercial, sold directly to schools/students, no
@@ -201,11 +289,21 @@ Singapore-government-as-actor variant the brief asked for):
 
 ## Decisions for the main loop
 
-1. **HistorySG expansion**: ~230 more legitimately-free NLB articles exist uncurated. Worth a
-   dedicated follow-up pass if the lane's Tier-3 audit finds the current 51-article selection too
-   thin in any era (the 1980s/1990s/2000s units are the currency-est and shortest at ~6,000 words
-   each covering 14 events; nothing is critically missing but there's real headroom).
+1. ~~**HistorySG expansion**: ~230 more legitimately-free NLB articles exist uncurated.~~ **DONE
+   2026-07-21** — see "HistorySG expansion pass" above. True scope was 516 remaining (not ~230); all
+   516 fetched, 501 built into 32 new `sg-historysg2-*` units (206,842 words). New decision this
+   raises: **Tier-1/2/3 extraction of the 32 new units is unstarted** — they roughly *triple* the
+   lane's HistorySG-layer unit count (5 → 37) and would take the lane from 94 verified events to a
+   much larger corpus if run through the full pipeline. Worth scoping as its own pass (likely several
+   Tier-1 batches given 32 units) rather than folded into a routine consolidation — flagging for an
+   explicit go/no-go rather than assuming it should run automatically, since it's a substantial cost
+   increase versus the original v1 lane.
 2. **Commercial-textbook upgrade**: parked behind the same decision as Japan's pending 詳説日本史
    scan — if/when the user is buying physical books for that upgrade, Marshall Cavendish "All About
    History" could be added to the same shopping pass.
-3. No blocking questions — the lane is ready for Tier-1 extraction as sourced.
+3. **15 stub articles** (<120 words, mostly single-paragraph by-election results) were knowingly left
+   unsourced in the 2026-07-21 pass — listed in the expansion note above. Not worth a special pass;
+   flag only in case a future audit goes looking for one of them specifically.
+4. No blocking questions for the sourcing layer itself — the 32 new units are extraction-ready
+   (format-matched to the existing 5, byte-verified under 58KB) whenever the Tier-1 go-ahead in
+   item 1 is given.

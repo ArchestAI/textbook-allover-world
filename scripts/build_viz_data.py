@@ -6,7 +6,15 @@ Run after any data edit:  python3 scripts/build_viz_data.py
 """
 import json
 import pathlib
+import sys
 from collections import Counter
+
+# --exclude CC [CC…]: leave a lane out of the bundle deliberately (mid-construction
+# lane whose events exist but whose landing hasn't run). Loud by design — the
+# unregistered-country assertion below stays for ACCIDENTS.
+EXCLUDE = set()
+if "--exclude" in sys.argv:
+    EXCLUDE = {c.upper() for c in sys.argv[sys.argv.index("--exclude") + 1:]}
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 
@@ -21,6 +29,10 @@ for f in sorted((ROOT / "data" / "extracted").rglob("*.json")):
 ids = [e["id"] for e in events]
 assert len(ids) == len(set(ids)), f"duplicate event ids: {[i for i in ids if ids.count(i) > 1]}"
 codes = {c["code"] for c in countries}
+if EXCLUDE:
+    n0 = len(events)
+    events = [e for e in events if e["country"] not in EXCLUDE]
+    print(f"⚠ EXCLUDED lanes {sorted(EXCLUDE)}: {n0 - len(events)} events left out of the bundle (deliberate)")
 missing = {e["country"] for e in events} - codes
 assert not missing, f"events reference unregistered countries: {missing}"
 

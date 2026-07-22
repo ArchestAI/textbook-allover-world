@@ -1,0 +1,279 @@
+{
+ "_note": "LLM-DRAFT extraction by minimax/minimax-m3; mechanically validated (quotes verbatim, vocab, schema). PENDING semantic audit before status 'verified'.",
+ "extractor": {
+  "provider": "minimax",
+  "model": "minimax-m3",
+  "attempts": [
+   {
+    "round": 0,
+    "usage": {
+     "total_tokens": 36444,
+     "total_characters": 0,
+     "prompt_tokens": 16088,
+     "completion_tokens": 20356,
+     "prompt_tokens_details": {
+      "cached_tokens": 256
+     }
+    },
+    "secs": 313.5,
+    "problems": []
+   }
+  ]
+ },
+ "events": [
+  {
+   "id": "sg-ladies-lawn-tennis-club",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "The Ladies Lawn Tennis Club is established",
+    "local": "Ladies Lawn Tennis Club"
+   },
+   "date": {
+    "start": 1884,
+    "precision": "year",
+    "display": "1884"
+   },
+   "location": [
+    "Dhoby Green, Singapore"
+   ],
+   "actors": [
+    "A. L. Donaldson",
+    "Cecil Clementi Smith (acting governor)",
+    "Mrs Clementi Smith (Lady Patroness)",
+    "T. Cuthbertson",
+    "Sultana of Johor",
+    "Amateur Dramatic Club"
+   ],
+   "summary_as_taught": "In 1884 the earliest sporting club for women in Singapore was set up on Dhoby Green: the Ladies Lawn Tennis Club, governed by a committee of five women and two men, with the acting governor and his aunt installed as honorary member and Lady Patroness. Mixed doubles, added to Singapore championships the year before, had already widened tennis crowds and made the courts a place for cross-gender social mixing. By 1905 the grounds held a $5,000 pavilion, twelve courts and two croquet greens — though women could join as full members and sit on the committee, men could only subscribe. The club closed in 1932 when support dwindled and the YMCA took over the grounds.",
+   "quote": {
+    "text": "a handsome little garden [with]…pretty little shrubberies and flower plots",
+    "translation_en": "",
+    "locator": "The Ladies Lawn Tennis Club is established — https://www.nlb.gov.sg/main/article-detail?cmsuuid=fdc14258-8d7f-412c-b898-c1ac041de40a"
+   },
+   "themes": [
+    "women-rising",
+    "common-life"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Framed as a story about the social function of sport: tennis is named as one of the earliest recreational sports set up for women in Singapore, and the mixed-doubles format as the channel that made the courts a place for men and women to interact. The chapter quietly notes that by 1905 women held membership and committee rights while men could only subscribe — an asymmetry it does not make the headline. The article follows the club through its 1932 closure, when the grounds and clubhouse were taken over by the YMCA.",
+   "source": {
+    "title": "Colonial Clubs and Commerce (1884–1906): chambers, clubs, schools and Singapore's first cinema",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general-public reference (HistorySG, 1819–1945 era index, expansion pass)",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1819-1945",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-queen-victoria-golden-jubilee",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Singapore celebrates Queen Victoria's Golden Jubilee",
+    "local": "Queen Victoria's Golden Jubilee, Singapore"
+   },
+   "date": {
+    "start": 1887,
+    "precision": "day",
+    "display": "27–28 June 1887"
+   },
+   "location": [
+    "Padang, Singapore",
+    "Government House grounds, Singapore",
+    "Singapore Town"
+   ],
+   "actors": [
+    "Governor Frederick Weld",
+    "various local communities of Singapore"
+   ],
+   "summary_as_taught": "On 27 and 28 June 1887 Singapore staged one of its biggest colonial celebrations for Queen Victoria's Golden Jubilee — a parade at the Padang where Governor Weld unveiled a $20,446 bronze of Stamford Raffles, fireworks at Government House, then community processions through the town and a closing ball. The chapter reads the pageant as both a show of imperial strength and a cover for imperial anxiety: the 'fervent devotion' is judged to have 'belied a growing insecurity that the British hold on its empire was slipping' against France and Germany. A decade later Singapore would mark the Diamond Jubilee again.",
+   "quote": {
+    "text": "the fervent devotion belied a growing insecurity that the British hold on its empire was slipping, and that Britain's status as the greatest empire was under threat by the imperial ambitions of other European nations such as France and Germany.",
+    "translation_en": "",
+    "locator": "Singapore celebrates Queen Victoria's Golden Jubilee — https://www.nlb.gov.sg/main/article-detail?cmsuuid=2f8ff21b-f40e-485c-a622-2fd4dc228230"
+   },
+   "themes": [],
+   "emphasis": 5,
+   "framing_notes": "The most analytically striking entry in the chapter: the article explicitly reads colonial pageantry as a cover for imperial anxiety, naming France and Germany as competitors. Singapore's own contribution to the day — the unveiling of the Raffles statue at the Padang — is treated as a notable civic moment within the imperial frame, but the analytical weight falls on the British Empire's mindset rather than on Singaporeans' loyalty. The framing is unusually reflexive for an encyclopedia entry on a colonial celebration.",
+   "source": {
+    "title": "Colonial Clubs and Commerce (1884–1906): chambers, clubs, schools and Singapore's first cinema",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general-public reference (HistorySG, 1819–1945 era index, expansion pass)",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1819-1945",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-british-dollar-vote",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Singapore Chamber of Commerce votes for the British dollar",
+    "local": "British dollar — Singapore Chamber of Commerce"
+   },
+   "date": {
+    "start": 1894,
+    "precision": "day",
+    "display": "22 March 1894"
+   },
+   "location": [
+    "Singapore Chamber of Commerce; Straits Settlements (Singapore, Penang, Malacca); Hong Kong; Labuan"
+   ],
+   "actors": [
+    "Singapore Chamber of Commerce",
+    "Hong Kong Chamber of Commerce",
+    "Legislative Council of the Straits Settlements",
+    "British government in London"
+   ],
+   "summary_as_taught": "On 22 March 1894 the Singapore Chamber of Commerce voted 17 to 9 in favour of introducing a British dollar — a coin struck to the same weight and fineness as the Mexican dollar, designed to circulate alongside it and the Japanese yen. The chamber had pushed for a British dollar since 1863; the Hong Kong Mint minted one in 1866 before closing in 1868; London refused again in 1874, citing cost, and once more in 1886 despite a unanimous local Legislative Council vote in favour. The 1894 vote finally carried: the coin became legal tender in 1895 across the Straits Settlements, Hong Kong and Labuan.",
+   "quote": {
+    "text": "the British government in London was unwilling to consider the proposal as they thought that it was impossible to mint a coin as cheap as the Mexican dollar.",
+    "translation_en": "",
+    "locator": "Singapore Chamber of Commerce votes for the British dollar — https://www.nlb.gov.sg/main/article-detail?cmsuuid=71f5cbbe-282b-40de-8b09-33d06092bd83"
+   },
+   "themes": [],
+   "emphasis": 3,
+   "framing_notes": "Told as a three-decade procedural arc: a merchant chamber persisting against metropolitan indifference until minting economics and patience align. The framing is institutional rather than nationalist — no 'currency sovereignty' theme is invoked, and the article ends with the coin becoming legal tender, not with celebration of imperial monetary unification. Worth noting that the British dollar was minted on the Mexican dollar's standard, an explicit borrowing the chapter does not editorialize on.",
+   "source": {
+    "title": "Colonial Clubs and Commerce (1884–1906): chambers, clubs, schools and Singapore's first cinema",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general-public reference (HistorySG, 1819–1945 era index, expansion pass)",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1819-1945",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-singapore-chinese-girls-school",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Singapore Chinese Girls' School is established",
+    "local": "新加坡女子学校 (Singapore Chinese Girls' School, SCGS)"
+   },
+   "date": {
+    "start": 1899,
+    "precision": "day",
+    "display": "1 July 1899"
+   },
+   "location": [
+    "52 Hill Street, Singapore (later Emerald Hill Road 1925; Dunearn Road 1994)"
+   ],
+   "actors": [
+    "Song Ong Siang",
+    "Lim Boon Keng",
+    "Mary Geary (first principal)",
+    "Lim Boon Keng's first wife (Chinese-language teacher)"
+   ],
+   "summary_as_taught": "On 1 July 1899 a group of British-educated Straits Chinese men — including Song Ong Siang and Lim Boon Keng — opened the Singapore Chinese Girls' School (SCGS) at 52 Hill Street with seven pupils and a non-missionary curriculum in Chinese, romanised Malay, arithmetic, geography and sewing. The chapter judges the founding 'radical' against the prevailing Chinese community view that women should be illiterate. The school struggled for years — taught by Lim's own wife for the Chinese classes, kept alive by colonial government aid and a constant turnover of teachers — until it moved to Emerald Hill in February 1925, when enrolment reached 700 by 1950.",
+   "quote": {
+    "text": "the local Chinese community, which, at the time, was still holding the conservative view that women should be illiterate.",
+    "translation_en": "",
+    "locator": "Singapore Chinese Girls' School is established — https://www.nlb.gov.sg/main/article-detail?cmsuuid=42db3567-04a9-4d00-b4f5-dcb1a2844ac9"
+   },
+   "themes": [
+    "women-rising"
+   ],
+   "emphasis": 5,
+   "framing_notes": "Framed as a deliberately provocative act of reform by British-educated Straits Chinese men against the conservatism of their own community. Notable that the colonial government, not the Chinese community, sustained the school through its lean years — an inversion the chapter does not press on. SCGS is the second institution in the chapter (after the Straits Chinese Magazine) whose story centres on Lim Boon Keng and Song Ong Siang as modernising Straits Chinese reformers.",
+   "source": {
+    "title": "Colonial Clubs and Commerce (1884–1906): chambers, clubs, schools and Singapore's first cinema",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general-public reference (HistorySG, 1819–1945 era index, expansion pass)",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1819-1945",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-straits-chinese-british-association",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "The Straits Chinese British Association is established",
+    "local": "Straits Chinese British Association (SCBA)"
+   },
+   "date": {
+    "start": 1900,
+    "precision": "day",
+    "display": "17 August 1900"
+   },
+   "location": [
+    "Singapore; later branches in Malacca (October 1900) and Penang (1920)"
+   ],
+   "actors": [
+    "Tan Jiak Kim (first president)",
+    "Seah Liang Seah",
+    "Lim Boon Keng",
+    "Song Ong Siang"
+   ],
+   "summary_as_taught": "On 17 August 1900 the Straits Chinese British Association was formed by 800 Straits-born Chinese — drawn largely from the Chinese Philomathic Society (1896) — to advance Peranakan welfare and declare loyalty to the Crown, explicitly distinguishing themselves from the China-born Chinese of the southern provinces. One of its first acts was to raise a Straits Chinese company in the Singapore Volunteer Infantry in 1901; during World War I SCBA leaders donated funds and even purchased warplanes for Britain; they sat on school committees, funded the King Edward VII Medical School in 1905, and through Lim Boon Keng launched an 1906 campaign against opium smoking. The body renamed itself twice (1964, 1966) and celebrated its centenary in 2000 as the Peranakan Association.",
+   "quote": {
+    "text": "an intelligent interest in the affairs of the British Empire, and to encourage and maintain their loyalty as subjects of the Queen",
+    "translation_en": "",
+    "locator": "The Straits Chinese British Association is established — https://www.nlb.gov.sg/main/article-detail?cmsuuid=3bf8c766-dd03-4825-b191-e65ef09b237b"
+   },
+   "themes": [],
+   "emphasis": 4,
+   "framing_notes": "The founding moment of organised Straits Chinese political identity, framed explicitly as a loyalty-pact with the British Crown — the chapter treats the Peranakan-vs-China-born-Chinese distinction as the central organising claim. Lim Boon Keng's anti-opium campaign is folded into the SCBA's social-work biography without commentary on its colonial-disease subtext, and the WWI warplane donations are recorded without irony. The body's two later renamings and 2000 centenary are tacked on as administrative footnotes.",
+   "source": {
+    "title": "Colonial Clubs and Commerce (1884–1906): chambers, clubs, schools and Singapore's first cinema",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general-public reference (HistorySG, 1819–1945 era index, expansion pass)",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1819-1945",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-paris-cinematograph",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Paris Cinematograph: Singapore's first enclosed cinema",
+    "local": "Paris Cinematograph"
+   },
+   "date": {
+    "start": 1904,
+    "precision": "year",
+    "display": "1904 (first advertised 26 November 1904)"
+   },
+   "location": [
+    "Malay Theatre, 320 Victoria Street, Singapore"
+   ],
+   "actors": [
+    "Paul Picard (French entrepreneur)",
+    "Messrs Levy Hermanos (jewellers and film importers)",
+    "Mohamed Kassim of Wayang Kassim (later owner)"
+   ],
+   "summary_as_taught": "In 1904, French entrepreneur Paul Picard, funded by jewellers Levy Hermanos, opened Singapore's first enclosed cinema — the Paris Cinematograph — inside the Malay Theatre at 320 Victoria Street, equipped with electric fans. Before this, films had played in tents on Victoria Street or at the foot of Fort Canning Hill. The first advertised show (in The Straits Times on 26 November 1904) screened one-hour films on Saturdays at 6.30 and 11.30 pm; by January 1905 the cinema ran nightly with four slots, separate seats for ladies, and tickets from ten cents to a dollar. Cinema in Singapore began inside an existing Malay playhouse, financed by a luxury jeweller's import of European film technology from Charles Urban Trading Co., Gaumont and Pathé Frères, and was soon handed on to Mohamed Kassim of Wayang Kassim.",
+   "quote": {
+    "text": "There were even separate seats for ladies.",
+    "translation_en": "",
+    "locator": "Paris Cinematograph – Singapore's first enclosed cinema — https://www.nlb.gov.sg/main/article-detail?cmsuuid=cbd217d0-67f0-4780-a5a6-044eec4c39ca"
+   },
+   "themes": [
+    "common-life"
+   ],
+   "emphasis": 5,
+   "framing_notes": "Framed as a Singapore story of arrival rather than transmission: a French entrepreneur, a Paris-headquartered jewellery house, films sourced from Charles Urban, Gaumont and Pathé, screened inside a Malay playhouse, then handed on to Mohamed Kassim of Wayang Kassim. The chapter pairs the new medium with three distinct audiences — tent crowds on Hill Street, an enclosed theatre with reserved seats, and the explicit note about separate seating for women — without comment on the gendered seating arrangement. The companion 'earliest screening of public movies' article (1897 ripograph; 1901 biograph; 1902 Parsi showman Basrai) is paired as prior art, but the chapter's title 'Singapore's first cinema' points to this 1904 enclosed venue.",
+   "source": {
+    "title": "Colonial Clubs and Commerce (1884–1906): chambers, clubs, schools and Singapore's first cinema",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general-public reference (HistorySG, 1819–1945 era index, expansion pass)",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1819-1945",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  }
+ ]
+}

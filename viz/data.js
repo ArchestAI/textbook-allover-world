@@ -79722,6 +79722,10474 @@ window.WORLD = {
    "status": "verified"
   },
   {
+   "id": "sg-citizens-consultative-committees",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Citizens' Consultative Committees are formed",
+    "local": ""
+   },
+   "date": {
+    "start": 1965,
+    "end": 1966,
+    "precision": "month",
+    "display": "March 1965 (first four CCCs); all 51 constituencies by 1966"
+   },
+   "location": [
+    "Singapore (first four constituencies: Nee Soon, Punggol, Sembawang, Serangoon Gardens)"
+   ],
+   "actors": [
+    "Lee Kuan Yew",
+    "People's Association",
+    "community leaders"
+   ],
+   "summary_as_taught": "The textbook traces the origin of Singapore's grassroots network to early-1960s welcoming committees that helped then Prime Minister Lee Kuan Yew rally support for merger with Malaya on his constituency tours. Lee announced them at a Kampong Kembangan mass rally in November 1963 as 'grass root committees' to fight Communism and link people to government; reborn as 'goodwill committees' during the 1964 racial riots; formalised as CCCs within a year. The first four opened in March 1965 in Nee Soon, Punggol, Sembawang and Serangoon Gardens; by 1966 all 51 constituencies had one. The People's Association is named as their umbrella body; the CCCs' own four stated functions are promoting citizenship, disseminating policy and feeding back public views, running constituency projects, and recommending amenities.",
+   "quote": {
+    "text": "\"grass root committees\" would be formed to fight against Communism, and facilitate communication between the people and the government.",
+    "translation_en": "",
+    "locator": "Citizens' Consultative Committees are formed — https://www.nlb.gov.sg/main/article-detail?cmsuuid=2c4ba986-641c-4e1c-bc2e-4d049cb0c2b6"
+   },
+   "themes": [
+    "state-building"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The origin story is taught top-down: welcoming committees → anti-Communist mobilisation → post-riot racial reconciliation → permanent institution under the People's Association. Civic infrastructure is presented as the state's response to perceived threats (communism, communalism). The four stated functions are the textbook's; the often-criticised role of CCCs as a ruling-party channel is not discussed.",
+   "source": {
+    "title": "HistorySG — Citizens' Consultative Committees are formed",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general-public reference (HistorySG era index 1960)",
+    "url": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=2c4ba986-641c-4e1c-bc2e-4d049cb0c2b6",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-macdonald-house-bombing",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "MacDonald House bombing, 10 March 1965",
+    "local": ""
+   },
+   "date": {
+    "start": 1965,
+    "precision": "day",
+    "display": "10 March 1965"
+   },
+   "location": [
+    "MacDonald House (Hongkong and Shanghai Bank building), Singapore"
+   ],
+   "actors": [
+    "Osman bin Haji Mohamed Ali",
+    "Harun bin Said",
+    "Elizabeth Suzie Choo Kway Hoi",
+    "Juliet Goh Hwee Kuang",
+    "Mohammed Yasin bin Kesit",
+    "Lee Kuan Yew",
+    "Lee Khoon Choy"
+   ],
+   "summary_as_taught": "The deadliest of at least 42 bomb incidents during Konfrontasi. At 3.07 pm on 10 March 1965 the blast ripped through the first four floors of the ten-storey bank building, killing three named civilians — private secretary Elizabeth Suzie Choo Kway Hoi, assistant secretary Juliet Goh Hwee Kuang, and driver Mohammed Yasin bin Kesit (in a coma for three days before he died) — and injuring 33. Two Indonesian marines, Osman and Harun, planted the device near the mezzanine lift, were rescued by a fisherman after their boat capsized, and were hanged at Changi Prison on 17 October 1968 after appeals failed. The textbook ends on reconciliation: on the day of the hanging, mobs ransacked the Singapore Embassy in Jakarta; on the advice of ambassador Lee Khoon Choy, then Prime Minister Lee Kuan Yew scattered flowers on the marines' graves at Kalibata National Heroes Cemetery during a May 1973 state visit.",
+   "quote": {
+    "text": "a diplomatic gesture that addressed 'Javanese beliefs in souls and clear conscience'",
+    "translation_en": "",
+    "locator": "MacDonald House bombing occurs — https://www.nlb.gov.sg/main/article-detail?cmsuuid=73fb133a-828a-4240-9801-421d7077369f"
+   },
+   "themes": [
+    "endurance"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The article names every victim by full name and occupation — unusually human for a state-curated encyclopedia entry — and locates the bombing squarely in Indonesian Konfrontasi policy, not rogue action. The two marines are honoured as heroes back home with full military burial at Kalibata; their October 1968 hanging is framed as a 'temporary setback' whose cure is Lee's 1973 flower-scattering at their graves. The state-violence beat (execution) is softened by centring the story on ritual reconciliation. The companion Konfrontasi-ends article echoes the same 1973 visit, suggesting this is the textbook's chosen resolution.",
+   "source": {
+    "title": "HistorySG — MacDonald House bombing occurs",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general-public reference (HistorySG era index 1960)",
+    "url": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=73fb133a-828a-4240-9801-421d7077369f",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified",
+   "about": [
+    "CN",
+    "TR"
+   ]
+  },
+  {
+   "id": "sg-constitution-1965",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Constitution of the Republic of Singapore is adopted",
+    "local": ""
+   },
+   "date": {
+    "start": 1965,
+    "precision": "day",
+    "display": "22 December 1965"
+   },
+   "location": [
+    "Parliament of Singapore"
+   ],
+   "actors": [
+    "Parliament of Singapore",
+    "Government of Malaysia"
+   ],
+   "summary_as_taught": "Adopted on 22 December 1965, four months after separation from Malaysia, the 1965 Constitution of the Republic of Singapore is largely based on the 1963 State of Singapore Constitution. Key changes: the office of the President replaced the Yang di-Pertuan Negara; a new provision protected Singapore's sovereign status; powers once held by the Malaysian government were relinquished to Singapore; citizenship and fundamental liberties were redefined. Malaysia amended its own constitution and transferred those powers through the Republic of Singapore Independence Act, 1965; both that and the Singapore Constitution (Amendments) Act, 1965 were passed by parliament the same day. The special responsibility of government toward minority communities was retained. A 1969 amendment created a Presidential Council (set up May 1970, renamed Presidential Council for Minority Rights in 1973) to scrutinise bills for racial, religious or communal discrimination.",
+   "quote": {
+    "text": "the office of the President was constituted to replace the office of the Yang di-Pertuan Negara as the constitutional head of state, and a provision was added to protect the sovereign status of Singapore.",
+    "translation_en": "",
+    "locator": "Constitution of the Republic of Singapore is adopted — https://www.nlb.gov.sg/main/article-detail?cmsuuid=efec06b8-45e1-439e-8c9f-cd6c00cc5149"
+   },
+   "themes": [
+    "state-building",
+    "rule-of-law"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Continuity is taught as the headline: most of the 1963 framework is retained, the minority-rights clause is preserved, and the same parliament passes the changes. The companion Wee Chong Jin Constitutional Commission article reports that most of the commission's broader recommendations (Council of State, Ombudsman, changes to PSC and Judiciary) were rejected; only the non-elected advisory council survived. Notable omittance: the text does not foreground the judiciary's post-independence reorientation.",
+   "source": {
+    "title": "HistorySG — Constitution of the Republic of Singapore is adopted",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general-public reference (HistorySG era index 1960)",
+    "url": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=efec06b8-45e1-439e-8c9f-cd6c00cc5149",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-jurong-wharf-completed",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Jurong Wharf is completed",
+    "local": ""
+   },
+   "date": {
+    "start": 1966,
+    "precision": "month",
+    "display": "Mid-1966 (first ship berthed 6 January 1966)"
+   },
+   "location": [
+    "Jurong Industrial Town, Singapore"
+   ],
+   "actors": [
+    "Lee Kuan Yew",
+    "Economic Development Board",
+    "Hawaiian Dredging & Construction Company",
+    "J. H. Pomeroy & Co.",
+    "Ben C. Gerwick",
+    "Wang Coo-Kien & Co."
+   ],
+   "summary_as_taught": "When Jurong Industrial Town's development began in 1961, the government proposed a new port to handle bulk cargo for the new factories. Jurong's natural deep-water harbour was the decisive factor in choosing the site. Survey works began in January 1961; on 9 March 1963 Prime Minister Lee Kuan Yew launched the S$14-million project, a three-year plan from March 1963 to November 1965 under the Economic Development Board. Three American contractors — Hawaiian Dredging & Construction Company, J. H. Pomeroy & Co. and Ben C. Gerwick — worked with their local associate Wang Coo-Kien & Co. The wharf, with five deep-water berths, was completed in mid-1966; its first customer, the 10,000-ton President van Buren, arrived from Saigon with 1,300 tons of timber on 6 January 1966. From March 1966 a Malayan Railway branch line linked Jurong to Bukit Timah; by January 1967 work had begun to convert the harbour into a full bulk-handling industrial port; in 1969 expansion plans were drawn up.",
+   "quote": {
+    "text": "Jurong had a natural deep-water harbour that was suitable for the development of a port, and this was the decisive factor in the government's selection of Jurong as the site for Singapore's industrial sector.",
+    "translation_en": "",
+    "locator": "Jurong Wharf is completed — https://www.nlb.gov.sg/main/article-detail?cmsuuid=95b3ff4e-0179-4309-9a47-79aa78ee3da9"
+   },
+   "themes": [
+    "builders",
+    "state-building"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The textbook presents Jurong as the keystone of the young nation's industrial nation-building, a project that began under self-government and was completed just after independence: a natural harbour decides the site, three American contractors deliver the engineering, the EDB manages the project, and the wharf is christened by a named first ship. National engineering pride is taught through foreign partnership — American firms with a local associate — rather than a purely homegrown story. The 1969 expansion decision signals immediate success.",
+   "source": {
+    "title": "HistorySG — Jurong Wharf is completed",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general-public reference (HistorySG era index 1960)",
+    "url": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=95b3ff4e-0179-4309-9a47-79aa78ee3da9",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified",
+   "about": [
+    "IN"
+   ]
+  },
+  {
+   "id": "sg-konfrontasi-ends",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Konfrontasi (Confrontation) ends",
+    "local": ""
+   },
+   "date": {
+    "start": 1966,
+    "precision": "day",
+    "display": "12 August 1966 (peace treaty signed in Jakarta)"
+   },
+   "location": [
+    "Jakarta, Indonesia"
+   ],
+   "actors": [
+    "Tun Abdul Razak",
+    "Adam Malik",
+    "Suharto",
+    "Sukarno",
+    "Lee Kuan Yew"
+   ],
+   "summary_as_taught": "Konfrontasi (1963–1966) was Indonesia's armed, subversive and sabotage campaign — including bombings in Singapore, the worst being the MacDonald House attack of 10 March 1965 — against the new Federation of Malaysia. The conflict eased when Indonesian politics turned: the 1 October 1965 coup attempt attributed to the PKI was crushed the same day by General Suharto; President Sukarno was discredited and stepped aside in March 1966. Three failed peace-brokering attempts by Japan, Thailand and the Philippines preceded direct talks from May 1966. The peace treaty was signed in Jakarta on 12 August 1966 by Tun Abdul Razak and Adam Malik. Its three provisions: cease hostilities; restore diplomatic relations; and let the people of Sabah and Sarawak reaffirm their position in the federation. The textbook centres the treaty's significance: it paved the way for ASEAN on 8 August 1967 and let independent Singapore establish formal diplomatic ties with Indonesia on 7 September 1967. The 17 October 1968 execution of the MacDonald House bombers is named as a 'temporary setback'; full reconciliation is dated to Lee Kuan Yew's May 1973 state visit and the Kalibata flower-scattering.",
+   "quote": {
+    "text": "The peace treaty was significant in paving the way for the formation of the Association of Southeast Asian Nations (ASEAN) on 8 August 1967.",
+    "translation_en": "",
+    "locator": "Konfrontasi (Confrontation) ends — https://www.nlb.gov.sg/main/article-detail?cmsuuid=f950e04d-44d7-47ad-a10c-16dfb0cc9ce3"
+   },
+   "themes": [
+    "one-earth",
+    "state-building"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Konfrontasi is taught as the prologue to ASEAN — the conflict's end is taught chiefly for what it enabled regionally, not for what it cost Singapore. The Singapore-Indonesia reconciliation arc (1968 hanging → 1973 Kalibata) is the same story told in the MacDonald House article, reinforcing a textbook choice of ritual reconciliation over remembrance of horror. The failed 1964–65 mediation by Japan, Thailand and the Philippines is named, foreshadowing the 1967 ASEAN formation as the regional answer to bilateral failure.",
+   "source": {
+    "title": "HistorySG — Konfrontasi (Confrontation) ends",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general-public reference (HistorySG era index 1960)",
+    "url": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=f950e04d-44d7-47ad-a10c-16dfb0cc9ce3",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-land-acquisition-act",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Land Acquisition Act is enforced",
+    "local": ""
+   },
+   "date": {
+    "start": 1966,
+    "end": 1967,
+    "precision": "day",
+    "display": "Passed 26 October 1966; enforced 17 June 1967"
+   },
+   "location": [
+    "Singapore (Parliament; nationwide)"
+   ],
+   "actors": [
+    "Parliament of Singapore",
+    "Urban Redevelopment Authority",
+    "Singapore government"
+   ],
+   "summary_as_taught": "Repealing the colonial 1920 Land Acquisition Ordinance, the 1966 Land Acquisition Act gave the post-independence government compulsory acquisition power for public development, with disputes over compensation handled by an Appeals Board. Passed by parliament on 26 October 1966, enforced from 17 June 1967; amended in 1973 to fix compensation at the lower of the market value on 30 November 1973 or the date of gazette notification, to curb speculation and contain cost. Between 1959 and 1984 the government acquired 43,713 acres — about one-third of Singapore's land area; by 1985 the state owned 76.2% of all Singapore land (up from 31% in 1949). Cheaper and faster acquisition is taught as the foundation of affordable housing, affordable industrial premises and the urban renewal led by the Urban Redevelopment Authority and its predecessor the Urban Renewal Department in the central area.",
+   "quote": {
+    "text": "With an increase in acquired land parcels, the government became the biggest landowner by 1985. At the time, the government owned 76.2 percent of the land in Singapore compared with 31 percent in 1949.",
+    "translation_en": "",
+    "locator": "Land Acquisition Act is enforced — https://www.nlb.gov.sg/main/article-detail?cmsuuid=1f669eff-bc82-49d1-a27c-2624e4cab8c6"
+   },
+   "themes": [
+    "state-building"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The textbook teaches the Act as the legal foundation of modern Singapore's land economy: government as largest landowner (31% → 76.2%), URA-led urban renewal, affordable housing and industrial premises. The 1973 amendment is presented neutrally (curb speculation, limit cost). Not mentioned: the kampung clearances of the 1960s–80s and the political controversies around acquisition prices — the article focuses on institutional design and outcomes, not human displacement.",
+   "source": {
+    "title": "HistorySG — Land Acquisition Act is enforced",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general-public reference (HistorySG era index 1960)",
+    "url": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=1f669eff-bc82-49d1-a27c-2624e4cab8c6",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-imf-worldbank-membership",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Singapore joins the IMF and the World Bank",
+    "local": "Singapore joins the IMF and the World Bank"
+   },
+   "date": {
+    "start": 1966,
+    "precision": "day",
+    "display": "3 August 1966"
+   },
+   "location": [
+    "Singapore",
+    "Washington D.C., United States"
+   ],
+   "actors": [
+    "Lim Kim San (Finance Minister)",
+    "Goh Koh Pui (Chairman and General Manager, Port of Singapore Authority)"
+   ],
+   "summary_as_taught": "One year after separating from Malaysia, Singapore became the 104th member of the International Monetary Fund and the World Bank. Finance Minister Lim Kim San told parliament the goal was to boost the country's capacity to manage its balance of payments, instil global confidence in its monetary policies and gain continued access to IMF technical advice — and noted that IMF membership was a prerequisite for joining the World Bank, which would in turn unlock more development loans. The Bretton Woods Agreements Bill was tabled on a Certificate of Urgency on 22 June 1966 and came into effect on 4 July. PSA chief Goh Koh Pui travelled to Washington D.C. to sign the articles of agreement on 3 August 1966, completing a process Singapore had begun on 8 September 1965, weeks after its own separation from Malaysia, and after both Singapore and Malaysia had already courted the IMF as a broker during their failed common-currency talks.",
+   "quote": {
+    "text": "Singapore became the 104th member of the International Monetary Fund (IMF) and the World Bank on 3 August 1966.",
+    "translation_en": "",
+    "locator": "Singapore joins IMF and World Bank (https://www.nlb.gov.sg/main/article-detail?cmsuuid=c3b556e3-06b6-4b39-87dc-84f39842faf2)"
+   },
+   "themes": [
+    "state-building"
+   ],
+   "emphasis": 5,
+   "framing_notes": "Framed as Singapore's first deliberate step into the postwar international financial architecture after the separation shock. The chapter highlights that Singapore had already benefited from earlier World Bank loans (Pasir Panjang 'B' Power Station 1963, Johor River Water Project 1965), so joining is framed as the formalisation of an existing borrower relationship rather than a rupture. The two IMF missions sent to mediate the Singapore-Malaysia common-currency dispute are emphasised as the proximate cause — membership grows out of a failed negotiation rather than out of an abstract regional ideal.",
+   "source": {
+    "title": "HistorySG — 1960s International Integration: national identity cards, IMF/World Bank and Asian Development Bank membership (Singapore joins IMF and World Bank article)",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general public",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1960",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-national-registration-1966",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "National registration for Singapore identity cards begins",
+    "local": "National registration for Singapore identity cards begins"
+   },
+   "date": {
+    "start": 1966,
+    "precision": "day",
+    "display": "9 May 1966"
+   },
+   "location": [
+    "Singapore"
+   ],
+   "actors": [
+    "Jek Yeun Thong (then Minister for Labour)",
+    "People's Action Party government"
+   ],
+   "summary_as_taught": "Replacing the colonial-era identification papers introduced under the 1948 Emergency Regulations against communist infiltration and the 1955 Registration of Persons Ordinance, the post-independence government required all Singaporeans above 12 and existing cardholders to re-register under the National Registration Act of 1965. The exercise, beginning 9 May 1966, was designed to build a precise population registry — a unique alphanumeric serial number usable for citizenship and birth certificates and Central Provident Fund accounts — and to make forgeries harder. Pink cards marked citizens and blue cards permanent residents; that colour split, however, was only legislated three years later, by the National Registration (Amendment) Regulations 1969.",
+   "quote": {
+    "text": "At the time, large numbers of forged cards were being sold to illegal immigrants, which had put a strain on the country's social services.",
+    "translation_en": "",
+    "locator": "National registration for Singapore identity cards begins (https://www.nlb.gov.sg/main/article-detail?cmsuuid=07ffb260-e535-4dbb-a946-fa3403f47e72)"
+   },
+   "themes": [
+    "state-building"
+   ],
+   "emphasis": 5,
+   "framing_notes": "Although the article acknowledges the colonial Emergency-era origin (1948 'deterrent against communist infiltration'), it frames the 1966 exercise primarily as a pragmatic population-data and benefits-gating tool — a registry, not a security dragnet. The now-iconic pink/blue split is presented as an administrative convention that took until 1969 to be formally legislated: what readers recognise as a national icon was, at the start, an unofficial colour rule. A labour minister, not an interior minister, is named as the bill's mover — a quiet signal that the new IC is being framed as a work-and-welfare document, not a defence one.",
+   "source": {
+    "title": "HistorySG — 1960s International Integration: national identity cards, IMF/World Bank and Asian Development Bank membership (National registration for Singapore identity cards begins article)",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general public",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1960",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-asia-development-bank-membership",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Singapore joins the Asian Development Bank as a founding member",
+    "local": "Singapore joins the Asian Development Bank as a founding member"
+   },
+   "date": {
+    "start": 1966,
+    "precision": "day",
+    "display": "22 August 1966"
+   },
+   "location": [
+    "Singapore"
+   ],
+   "actors": [
+    "People's Action Party government",
+    "Singapore parliament"
+   ],
+   "summary_as_taught": "Singapore was one of the 31 original members when the Asian Development Bank was founded on 22 August 1966. The Asian Development Bank Bill was passed on 26 August and came into force on 21 September, formalising membership and an initial subscription of US$5 million paid over five years. The country's stated reason was to secure an alternative source of development funding for its industrialisation drive; its first ADB loan (US$10 million, 1969) was channelled into the Development Bank of Singapore for on-lending, and ADB money subsequently funded the expansion of Paya Lebar Airport, the National University of Singapore Hospital, Ngee Ann Polytechnic, and a chain of port, telecommunications and utility projects.",
+   "quote": {
+    "text": "Singapore had joined the organisation so that it could have an alternative source of funds to finance its industralisation programmes.",
+    "translation_en": "",
+    "locator": "Singapore joins the Asian Development Bank (https://www.nlb.gov.sg/main/article-detail?cmsuuid=ef5cfa34-dc28-4262-85cf-59314c124414)"
+   },
+   "themes": [
+    "state-building"
+   ],
+   "emphasis": 5,
+   "framing_notes": "Framed as the regional counterpart to the Bretton Woods chapter — Singapore inside Asia, not just inside the West. Founding-member status, not late admission, is the pride point. The article quietly traces a longer arc that ends in Singapore graduating out of borrower status and being urged, as a Newly Industrialised Country in the 1990s, to contribute to the ADB's soft-loan Asian Development Fund — recorded here as the natural endpoint of the founding-member story.",
+   "source": {
+    "title": "HistorySG — 1960s International Integration: national identity cards, IMF/World Bank and Asian Development Bank membership (Singapore joins the Asian Development Bank article)",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general public",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1960",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-compulsory-national-service-1967",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Compulsory National Service for all 18-year-old male citizens",
+    "local": "Compulsory National Service for all 18-year-old male citizens"
+   },
+   "date": {
+    "start": 1967,
+    "precision": "day",
+    "display": "14 March 1967 (Bill passed); pioneer registration 28 March – 18 April 1967"
+   },
+   "location": [
+    "Singapore",
+    "Kallang Camp; district offices in Katong, Serangoon and Bukit Panjang"
+   ],
+   "actors": [
+    "Ministry of Interior and Defence",
+    "PAP government",
+    "first cohort of 9,000 national servicemen born 1 January – 30 June 1949"
+   ],
+   "summary_as_taught": "Built on foundations laid after separation — the People's Defence Force in December 1965 and the Singapore Armed Forces Training Institute in June 1966 — the National Service (Amendment) Bill, passed on 14 March 1967, made National Service compulsory for all 18-year-old male citizens and permanent residents. Some 9,000 men born in the first half of 1949 formed the pioneer cohort; they were summoned by pink-card reminders to Kallang Camp or to district offices in Katong, Serangoon and Bukit Panjang for a sixteen-day registration window. About 96 percent of those expected registered; the remainder were referred to the police and liable to a six-month jail term or a S$2,000 fine. From the outset, national servicemen — NSmen — were designed to be the majority of the army's battalions, the long-term answer to a Singapore no longer able to rely on British forces.",
+   "quote": {
+    "text": "the most serious anti-NS protest occurring on 27 March 1967, when 300 protestors held street demonstrations at New Bridge Road, Rochor Canal Road and Kim Keat Road",
+    "translation_en": "",
+    "locator": "National Service becomes compulsory (https://www.nlb.gov.sg/main/article-detail?cmsuuid=debf50d7-d81a-4b31-9c0d-65dd932aab8c)"
+   },
+   "themes": [
+    "duty-rules",
+    "state-building"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The article acknowledges anti-NS sentiment — the 300-strong 27 March 1967 street demonstrations and the better-known Chinese middle-school riots of 1954–55 against colonial-era NS — but minimises them: 'fewer and smaller in scale compared with the anti-NS riots in the 1950s.' The coercive registration machinery (police referral, jail, fines) is presented as routine administration. The framing centres on the duty-bearing citizen-soldier as the structural answer to post-imperial defence, with NSmen always in the plural: the protagonist is the system, not the individual.",
+   "source": {
+    "title": "HistorySG — 1960s International Integration: national identity cards, IMF/World Bank and Asian Development Bank membership (National Service becomes compulsory article)",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general public",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1960",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-first-currency-1967",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Singapore issues its own currency — the orchid-dollar",
+    "local": "Singapore issues its own currency — the orchid-dollar"
+   },
+   "date": {
+    "start": 1967,
+    "precision": "day",
+    "display": "12 June 1967 (notes); 20 November 1967 (coins)"
+   },
+   "location": [
+    "Singapore"
+   ],
+   "actors": [
+    "Board of Commissioners of Currency Singapore (BCCS)",
+    "Lim Kim San (Minister for Finance and chairman of the BCCS)"
+   ],
+   "summary_as_taught": "After talks with Malaysia on a common currency between November 1965 and August 1966 proved inconclusive, the two governments announced on 17 August 1966 that the joint currency board would cease issuing power on 12 June 1967. Singapore then enacted the Currency Act of 1967, set up the Board of Commissioners of Currency Singapore with Lim Kim San as chairman, and on 12 June 1967 issued a fully convertible Singapore dollar pegged to 0.290299g of fine gold. The pioneer note series ran from $1 to $1,000 and placed an orchid hybrid on the face of every note, alongside the coat of arms, a lion-head watermark and Lim's own signature; the reverses carried four clasped hands (multiracial harmony), the Singapore River and harbour, and flats in housing estates. S$178 million was put into circulation in June alone; new coins followed on 20 November 1967.",
+   "quote": {
+    "text": "The native orchid reflected Singapore's sense of independence and symbolised progress and multiculturalism.",
+    "translation_en": "",
+    "locator": "Singapore issues its first currency (https://www.nlb.gov.sg/main/article-detail?cmsuuid=b6bb30fe-3f57-4328-955d-fc1530ede37f)"
+   },
+   "themes": [
+    "state-building"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Framed as a milestone of sovereign independence — fixed peg to gold, a chairman's signature on every note, a month-end S$178 million float — but the heaviest emphasis falls on the symbolism: orchid for independence, four clasped hands for multiracialism, river and housing-estate flats for a port-city turned developmental state. The failed common-currency negotiation is presented as the opening act of the story rather than as a political wound; founding-mythology iconography is the chapter's centre of gravity, not the exchange-rate mechanism.",
+   "source": {
+    "title": "HistorySG — 1960s International Integration: national identity cards, IMF/World Bank and Asian Development Bank membership (Singapore issues its first currency article)",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general public",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1960",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-employment-act-1968",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "The Employment Act: a single labour code for the post-British economy",
+    "local": "The Employment Act: a single labour code for the post-British economy"
+   },
+   "date": {
+    "start": 1968,
+    "precision": "day",
+    "display": "15 August 1968"
+   },
+   "location": [
+    "Singapore"
+   ],
+   "actors": [
+    "S. Rajaratnam (Minister for Foreign Affairs and Minister for Labour)",
+    "Seah Mui Kok (MP for Bukit Ho Swee and NTUC secretary-general)"
+   ],
+   "summary_as_taught": "Tabled by S. Rajaratnam on 15 May 1968 against the looming loss of 25,500 Singaporeans employed by the British military and some S$450 million a year in associated spending, the Employment Act came into effect on 15 August. It repealed three 1950s ordinances and brought every worker under one contract, set a 44-hour workweek, capped overtime and end-of-year bonuses, fixed retirement at 55, restricted pregnancy confinement benefits to three, and tied retrenchment benefits to length of service. NTUC's Seah Mui Kok led the parliamentary pushback; the bill emerged from Select Committee with bonuses capped at one month's wages and the retirement-benefit service threshold cut from seven to five years, alongside an NTUC push — framed as very unlikely to meet employer resistance — to extend hospitalisation leave from the proposed 28 to 60 days. The Act was credited with helping the economy grow at 13.4 percent a year between 1968 and 1972, and unemployment fell from 7.3 percent in 1968 to 4.8 percent by the time the British completed their withdrawal in 1971.",
+   "quote": {
+    "text": "\"those who work with their hands\" should be accorded the same respect and status as \"those who sit in offices\".",
+    "translation_en": "",
+    "locator": "Enactment of the Employment Act (https://www.nlb.gov.sg/main/article-detail?cmsuuid=73b9f60e-9252-4b7a-9bcc-e91ee59bdba5)"
+   },
+   "themes": [
+    "state-building"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The longest article in the set, written in textbook mode with explicit sections — 'Reasons for the Employment Act', 'Provisions in the bill', 'Debate in parliament', 'Impact of the bill' — and presented as the central legal scaffolding for post-British Singapore. The framing is a national-labour-code story, not a workers'-rights story: the equal-status-for-hand-workers line is foregrounded as the government's vision, while the more coercive provisions (the 55-year retirement cap, retrenchment-benefit cuts, the pregnancy-confining cap) are softened first by being listed as policy and then by being quietly adjusted in committee. The British-withdrawal countdown frames almost every justification, turning the Act into a managed-transition document as much as a workers' charter.",
+   "source": {
+    "title": "HistorySG — 1960s International Integration: national identity cards, IMF/World Bank and Asian Development Bank membership (Enactment of the Employment Act article)",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general public",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1960",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-dbs-1968",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "The Development Bank of Singapore (DBS) is founded",
+    "local": "Development Bank of Singapore"
+   },
+   "date": {
+    "start": 1968,
+    "end": 1968,
+    "precision": "month",
+    "display": "16 July 1968 (incorporation) – 1 September 1968 (operations)"
+   },
+   "location": [
+    "Singapore"
+   ],
+   "actors": [
+    "Albert Winsemius",
+    "Hon Sui Sen",
+    "the Economic Development Board (EDB)",
+    "the United Nations Industrial Survey Mission to Singapore"
+   ],
+   "summary_as_taught": "DBS was incorporated on 16 July 1968 and began operations on 1 September, taking over the financing functions that the Economic Development Board had been carrying. The idea had a clear institutional route: Albert Winsemius's 1960 UN Industrial Survey Mission had recommended a body to drive industrialisation; that body, the EDB (formed 1961), outgrew itself, and by 1967 the financing responsibility was spun off into a dedicated development bank. DBS offered medium- and long-term loans, equity participation, loan guarantees and supplementary commercial banking, while also supporting tourism schemes and the Urban Renewal Programme. Hon Sui Sen, who also chaired the EDB, became DBS's first president and chairman — a single hand guiding the development-bank/EDB complex.",
+   "quote": {
+    "text": "The idea of creating a development bank in Singapore was first mentioned in the report of the United Nations (UN) Industrial Survey Mission to Singapore.",
+    "translation_en": "",
+    "locator": "Establishment of the Development Bank of Singapore — https://www.nlb.gov.sg/main/article-detail?cmsuuid=e1efcbf8-6287-4c50-b7a2-1a9ae51c064f"
+   },
+   "themes": [
+    "state-building"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter tells DBS's story as the third node in an institutional genealogy — Winsemius's 1960 UN mission → EDB (1961) → DBS (1968) — framing foreign expertise and a state-led development bank as Singapore's path to industrialisation. The dual chairmanship of Hon Sui Sen (EDB and DBS) is presented as the elegant design that made the spin-off work. The article does not address DBS's later privatisation, its public listing, or its current stature as Southeast Asia's largest bank — the framing here is 1968 institutional birth, not trajectory.",
+   "source": {
+    "title": "1960s Late-Decade Statutory Bodies: Neptune Orient Lines, the Singapore Mint, environmental public health law (Establishment of the Development Bank of Singapore article)",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general public",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1960",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified",
+   "about": [
+    "IN"
+   ]
+  },
+  {
+   "id": "sg-jtc-1968",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Jurong Town Corporation is established to take over Singapore's industrial estates",
+    "local": "Jurong Town Corporation"
+   },
+   "date": {
+    "start": 1968,
+    "end": 1968,
+    "precision": "month",
+    "display": "1 June 1968"
+   },
+   "location": [
+    "Jurong, Singapore"
+   ],
+   "actors": [
+    "the Economic Development Board (EDB)",
+    "the Singapore government"
+   ],
+   "summary_as_taught": "On 1 June 1968 the Jurong Town Corporation (JTC) was carved out of the EDB to take over the development and management of Singapore's industrial estates and their related facilities. Its first task was to expand Jurong by reclaiming swampland for factories, and within three years it had transformed the estate into a self-contained satellite town with social and recreational amenities for residents and workers. The chapter then traces JTC forward into the 1980s and 2000s — the Jurong Island petrochemical merger, the Singapore Science Park, the International Business Park, Changi Business Park and the one-north research-business-residential district — tracking Singapore's shift from labour-intensive to research-based, capital-intensive industry. JTC was renamed JTC Corporation in November 2000 and remains a statutory board under the Ministry of Trade and Industry.",
+   "quote": {
+    "text": "Within three years, Jurong was transformed into a self-contained satellite town with social and recreational amenities for residents and workers.",
+    "translation_en": "",
+    "locator": "Jurong Town Corporation is established — https://www.nlb.gov.sg/main/article-detail?cmsuuid=9206cd21-7c6f-44fa-bd8d-c46e15cbbee3"
+   },
+   "themes": [
+    "state-building",
+    "builders"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter narrates JTC as a quiet, durable state instrument: founded to take over from the EDB, told to grow a satellite town in three years, then tracked forward to 2013. The 'satellite town' framing presents 'reclaiming swamplands' and 'expanding the Jurong industrial estate' purely as infrastructure achievement — the chapter does not address what the reclamation meant for any existing land users, communities or livelihoods in the area. Emphasis is squarely on what the corporation built (43 estates, 7,100 hectares, 3.2 million sq m of ready-built space for 5,100 customers); the costs of building are not the chapter's subject.",
+   "source": {
+    "title": "1960s Late-Decade Statutory Bodies: Neptune Orient Lines, the Singapore Mint, environmental public health law (Jurong Town Corporation is established article)",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general public",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1960",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified",
+   "about": [
+    "IN"
+   ]
+  },
+  {
+   "id": "sg-industrial-relations-amendment-act-1968",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "The Industrial Relations (Amendment) Act, 1968 — labour law remade to attract foreign capital",
+    "local": "Industrial Relations (Amendment) Act, 1968"
+   },
+   "date": {
+    "start": 1968,
+    "end": 1978,
+    "precision": "month",
+    "display": "10 July 1968 (bill introduced) – 15 August 1968 (in force); effects traced through 1978"
+   },
+   "location": [
+    "Parliament House, Singapore"
+   ],
+   "actors": [
+    "S. Rajaratnam (Minister for Foreign Affairs and Labour)",
+    "the Industrial Arbitration Court",
+    "the Ministry of Labour",
+    "employers and trade unions in Singapore"
+   ],
+   "summary_as_taught": "On 10 July 1968 S. Rajaratnam presented the Industrial Relations (Amendment) Bill in parliament alongside the Employment Bill, declaring their joint aim to 'rationalise [the] employer-employee relationship with a view to attracting new investments and increasing the efficiency of [Singapore's] trading and industrial enterprises.' Passed on 1 August, effective 15 August, the amendment barred unions of subordinate employees from representing managerial staff, carved out a list of untouchable management functions (hiring, firing, promotion, transfer, retrenchment), extended collective agreements to three-to-five years, capped employment benefits for workers in pioneer industries, and shifted dismissal review from the Industrial Arbitration Court to the Minister for Labour. The chapter presents the trade-off bluntly: 'Government control over the labour force was secured following the enactments of both acts in 1968.' The pay-off, by the chapter's numbers — man-days lost in industrial stoppages fell from 11,400 (1968) to almost none from 1978, while direct foreign investment in manufacturing rose from S$151 million to S$1.097 billion.",
+   "quote": {
+    "text": "rationalise [the] employer-employee relationship with a view to attracting new investments and increasing the efficiency of [Singapore's] trading and industrial enterprises",
+    "translation_en": "",
+    "locator": "Industrial Relations (Amendment) Act is enacted — https://www.nlb.gov.sg/main/article-detail?cmsuuid=d7778e3e-1d07-457d-8cb4-6b27c0b8eb6d"
+   },
+   "themes": [
+    "state-building",
+    "reform"
+   ],
+   "emphasis": 5,
+   "framing_notes": "This is the chapter's most pointed moment and likely its emotional peak. Rajaratnam's stated rationale is quoted directly, and the 1968→1978 numbers (man-days lost falling to zero, manufacturing FDI rising sevenfold) are presented as the proof of the bet. The labour-side critique is never named: the act stripped managerial employees of union representation, capped benefits for workers in 'approved pioneer industries,' and removed the Industrial Arbitration Court from most dismissal disputes. Trade-union density, wage trajectories and welfare costs during this period sit outside the chapter's frame. The story told is one of a young state orchestrating an explicit exchange — labour compliance traded for capital and jobs — that paid off as advertised.",
+   "source": {
+    "title": "1960s Late-Decade Statutory Bodies: Neptune Orient Lines, the Singapore Mint, environmental public health law (Industrial Relations (Amendment) Act is enacted article)",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general public",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1960",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified",
+   "about": [
+    "IN"
+   ]
+  },
+  {
+   "id": "sg-texas-instruments-1969",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Texas Instruments plant opens at Kallang Basin — a textbook EDB courtship",
+    "local": "Texas Instruments Singapore"
+   },
+   "date": {
+    "start": 1968,
+    "end": 1969,
+    "precision": "month",
+    "display": "4 December 1968 (incorporation) – 4 July 1969 (official opening)"
+   },
+   "location": [
+    "Kallang Basin industrial estate, Singapore",
+    "Jurong Town Corporation"
+   ],
+   "actors": [
+    "Goh Keng Swee (former Minister of Finance)",
+    "the Economic Development Board (EDB)",
+    "Texas Instruments (USA)",
+    "the National Productivity Centre, Jurong"
+   ],
+   "summary_as_taught": "In December 1968 the EDB announced it had courted Texas Instruments — then the world's largest semiconductor maker — to set up in Singapore, and Texas Instruments Singapore (Private) Ltd was incorporated that same month with pioneer status. Former Finance Minister Goh Keng Swee opened the 49,000-sq ft, S$6-million plant at Kallang Basin on 4 July 1969, leased from the Jurong Town Corporation, designed for 40 million semiconductors a year and 1,400 workers (mostly women) who were first put through a one-week orientation at the National Productivity Centre in Jurong and two weeks of in-house training. The chapter's pride object is speed: from TI's November 1968 decision to January 1969 production was about three months, of which physical implementation took just seven weeks. TI sits in the article as 'one of several US companies that the EDB and other government agencies assisted' — but the granular detail (pioneer status, JTC lease, productivity-centre training) makes it a textbook case of the scaffolding being assembled around late-1960s statutory bodies like the DBS and the JTC and the reformed labour code.",
+   "quote": {
+    "text": "In all, it took only about three months from the time in November 1968 when IT decided to set up a facility in Singapore to actual production in January the following year. The physical implementation of the project was completed in just seven weeks.",
+    "translation_en": "",
+    "locator": "Texas Instruments plant officially opens — https://www.nlb.gov.sg/main/article-detail?cmsuuid=1f22a763-35e6-4587-8f50-d77b65e59b3c"
+   },
+   "themes": [
+    "state-building"
+   ],
+   "emphasis": 3,
+   "framing_notes": "Speed is the pride object: three months from decision to production, seven weeks of physical build-out. The 4,552 sq m, 1,400-worker plant is told as a representative case of 'several US companies' the EDB was helping to assemble piece by piece, and the chapter carefully links it to the larger 1968 institutional scaffolding (JTC lease, EDB courtship, the labour framework just written). The article does not address wages, working conditions, the technology-transfer question or whether the assembly-only profile of the plant matched the high-technology industry JTC would later retool Singapore toward — the framing is 1969 opening-day, not long arc.",
+   "source": {
+    "title": "1960s Late-Decade Statutory Bodies: Neptune Orient Lines, the Singapore Mint, environmental public health law (Texas Instruments plant officially opens article)",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general public",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1960",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified",
+   "about": [
+    "IN"
+   ]
+  },
+  {
+   "id": "sg-environmental-public-health-act-1969",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "The Environmental Public Health Act, 1969 — a single code for a cleaner city",
+    "local": "Environmental Public Health Act, 1969"
+   },
+   "date": {
+    "start": 1969,
+    "end": 1969,
+    "precision": "month",
+    "display": "2 January 1969"
+   },
+   "location": [
+    "Singapore (island-wide, with enforcement by the Public Health Division)"
+   ],
+   "actors": [
+    "the Public Health Division (Singapore)",
+    "the Government of Singapore"
+   ],
+   "summary_as_taught": "On 2 January 1969 the Environmental Public Health Act came into force, modelled on the United Kingdom's Public Health Act, New Zealand's Public Health Act and New York City's Health Code. It standardised the hygiene rules for eating places, markets and public venues, and was paired with a 'Keep Singapore Clean' campaign launched on 1 October 1968 plus daily refuse collection. The act banned littering and the dumping of refuse or building waste in public places; required new housing estates and industrial complexes to install refuse chutes and bin centres; obliged building owners to repair drains and sanitary facilities on their premises; and brought hawker centres, markets and food establishments under a single licensing regime that included mandatory medical examinations and immunisation for stallholders and food handlers. Penalties — including fines for failing to take precautions during building operations — converted the campaign slogan into enforceable city-wide law.",
+   "quote": {
+    "text": "The Environmental Public Health Act was modelled after similar legislations at the time such as the United Kingdom's Public Health Act, New Zealand's Public Health Act and New York City's Health Code.",
+    "translation_en": "",
+    "locator": "Environmental Public Health Act is enacted — https://www.nlb.gov.sg/main/article-detail?cmsuuid=a98889e8-99cd-4637-87c0-54da975aadc3"
+   },
+   "themes": [
+    "state-building",
+    "reform"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The chapter frames the act as the legal backbone behind 'Keep Singapore Clean' — a coordinated build of campaign, daily refuse collection and a national code copied from three Anglophone precedents. Noteworthy for a young nation-state: hawker centres, markets and food establishments are explicitly named and subjected to medical-examination rules, planting the regulatory hook from which modern hawker licensing descends. The chapter does not address enforcement unevenness or the act's place in a longer arc of compulsory littering fines and its later institutional custodians — the framing here is 1969 enactment, not trajectory.",
+   "source": {
+    "title": "1960s Late-Decade Statutory Bodies: Neptune Orient Lines, the Singapore Mint, environmental public health law (Environmental Public Health Act is enacted article)",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general public",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1960",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-fpda-1971",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "The Five Power Defence Arrangement comes into force",
+    "local": "The Five Power Defence Arrangement comes into force"
+   },
+   "date": {
+    "start": 1971,
+    "precision": "day",
+    "display": "1 November 1971 (communiqué 16 April 1971)"
+   },
+   "location": [
+    "Singapore",
+    "Malaysia",
+    "Australia",
+    "New Zealand",
+    "United Kingdom",
+    "Butterworth, Penang"
+   ],
+   "actors": [
+    "United Kingdom",
+    "Australia",
+    "New Zealand",
+    "Malaysia",
+    "Singapore",
+    "Integrated Air Defence System (IADS)",
+    "Air Defence Council (ADC)"
+   ],
+   "summary_as_taught": "The chapter opens with the security frame: as Britain pulled its forces \"East of the Suez,\" Singapore, Malaysia, the UK, Australia and New Zealand signed the Five Power Defence Arrangement — communiqué of 16 April 1971, in force from 1 November 1971. Under the FPDA the five powers committed to consult in the face of external aggression; an Integrated Air Defence System was set up at Butterworth, Penang, on 1 September 1971, overseen by an Air Defence Council and a Joint Consultative Council. The arrangement replaced the 1957 Anglo-Malayan Defence Agreement and is presented as psychological deterrence during the unsettled years after Konfrontasi (1963–66) and during the Vietnam War — and as a confidence-building bridge between Singapore and Malaysia after the troubled 1965 separation.",
+   "quote": {
+    "text": "Britain's withdrawal of its military forces \"East of the Suez\"",
+    "translation_en": "",
+    "locator": "The Five Power Defence Arrangement comes into force, https://www.nlb.gov.sg/main/article-detail?cmsuuid=39e900b6-73cb-4a4e-a3fb-19c44fe3fff6"
+   },
+   "themes": [
+    "state-building"
+   ],
+   "alignment": {
+    "global_key": "cold-war"
+   },
+   "emphasis": 3,
+   "framing_notes": "Presented as soft/consultative defence, not a NATO-style mutual-defence treaty — the FPDA is described as a \"loose consultative coalition.\" The chapter gives equal weight to the security reading and the Singapore–Malaysia reconciliation reading. For land-scarce Singapore, training access in Australia and New Zealand is also stressed.",
+   "source": {
+    "title": "The Five Power Defence Arrangement comes into force",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "public-history reference (HistorySG)",
+    "url": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=39e900b6-73cb-4a4e-a3fb-19c44fe3fff6",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-family-planning-stop-at-two-1972",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "The 1972 National Family Planning Campaign: 'Plan Wisely for a Small, Healthy and Happy Family'",
+    "local": "1972 National Family Planning Campaign: 'Plan Wisely for a Small, Healthy and Happy Family'"
+   },
+   "date": {
+    "start": 1972,
+    "end": 1973,
+    "precision": "day",
+    "display": "20 July 1972 (campaign launch); policies effective 1 August 1973"
+   },
+   "location": [
+    "Singapore"
+   ],
+   "actors": [
+    "Chua Sian Chin (Minister for Health)",
+    "Singapore Family Planning and Population Board (SFPPB)",
+    "Goh Chok Tong (then First Deputy Prime Minister)",
+    "Lee Hsien Loong",
+    "Housing and Development Board (HDB)",
+    "Public Utilities Board (PUB)"
+   ],
+   "summary_as_taught": "On 20 July 1972, Health Minister Chua Sian Chin launched the National Family Planning Campaign with the theme \"Plan Wisely for a Small, Healthy and Happy Family,\" explicitly targeting the lesser-educated and lower-income groups. The campaign shifted Singapore from exhorting \"small families\" to a hard two-child norm — the slogan \"Please Stop At Two\" was the headline. On 24 October 1972 the SFPPB announced a package that took effect on 1 August 1973: income-tax relief limited to the first three children, higher accouchement fees, sterilisation-linked waivers for a fourth child, maternity leave cut from three to two confinements, and lower HDB priority for larger families. Family Life and Population Education entered the primary-school curriculum in 1973–74. By 1975 the birth rate had fallen to 17.7 per 1,000 — below target. The 1974 slogan \"Girl or Boy, Two is Enough\" was printed on PUB bills and franked post, deliberately counteracting son preference; campaign posters used a picture of two girls. By the late 1980s the policy had so overachieved that Goh Chok Tong reversed it in 1987; Lee Hsien Loong added fresh incentives in 2004 — yet by 2013 the total fertility rate was 1.19.",
+   "quote": {
+    "text": "Plan Wisely for a Small, Healthy and Happy Family",
+    "translation_en": "",
+    "locator": "National Family Planning Campaign is launched, https://www.nlb.gov.sg/main/article-detail?cmsuuid=eea3d96d-93aa-455a-ac8a-1564d1b6d215"
+   },
+   "themes": [
+    "state-building"
+   ],
+   "themes_proposed": [
+    "population-engineering"
+   ],
+   "emphasis": 5,
+   "framing_notes": "One of the textbook's clearest cases of state intervention in family life, taught with unusual completeness: the campaign is presented from launch through reversal. Two features stand out — the explicit gender-equality framing (\"Girl or Boy, Two is Enough,\" two girls on the posters), and the chapter's willingness to record that the policy later over-corrected and had to be inverted by the late 1980s. A rare example of an NLB article openly admitting a policy reversal by the same state that had pushed it.",
+   "source": {
+    "title": "National Family Planning Campaign is launched",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "public-history reference (HistorySG)",
+    "url": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=eea3d96d-93aa-455a-ac8a-1564d1b6d215",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-productivity-and-wages-councils-1972",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "The Productivity and Wages Councils: building a tripartite economic order",
+    "local": "The Productivity and Wages Councils: building a tripartite economic order"
+   },
+   "date": {
+    "start": 1972,
+    "precision": "month",
+    "display": "February–May 1972"
+   },
+   "location": [
+    "Singapore"
+   ],
+   "actors": [
+    "Hon Sui Sen (Minister for Finance)",
+    "Lim Chong Yah (chairman, NWC)",
+    "National Trades Union Congress (NTUC)",
+    "Singapore Manufacturers' Association",
+    "Singapore Employers Federation",
+    "Ministry of Labour"
+   ],
+   "summary_as_taught": "Two institutions launched the new economic order of the 1970s. The National Wages Council was formed in February 1972 on Finance Minister Hon Sui Sen's 1971 proposal, as a tripartite advisory body — three members each from the NTUC, employers and government — with a deliberately non-aligned academic chairman (Lim Chong Yah, dean of arts and social sciences at the University of Singapore, served until 2001). Its recommendations, non-binding in law, peg wage adjustments to economic performance, productivity, inflation and the world outlook, and have in practice been accepted by the Civil Service. The National Productivity Board was established on 12 May 1972 under the Ministry of Labour, replacing the National Productivity Centre; it descended from the 1965 Charter for Industrial Progress signed by NTUC, the Manufacturers' Association and the Employers' Federation. Its remit: training, wage policy, industrial relations and a productivity culture, drawing explicitly on Japanese labour-management practice; later mascot Teamy the productivity bee fronted its annual campaigns. In April 1996 the NPB merged with SISIR into the Singapore Productivity and Standards Board.",
+   "quote": {
+    "text": "pre-empting industrial action and successfully converting confrontation into cooperation",
+    "translation_en": "",
+    "locator": "National Wages Council is established, https://www.nlb.gov.sg/main/article-detail?cmsuuid=8011bd08-357c-45af-a4e7-7b2e21884c57"
+   },
+   "themes": [
+    "state-building"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter presents the tripartite structure (union–employer–government under a neutral academic chair) as Singapore's distinctive answer to industrial conflict — wages tracked to productivity, and confrontation institutionalised into consultation. The 1972 establishment is shown as the culmination of a 1965–72 trajectory (Productivity Unit 1964 → National Productivity Centre 1967 → NPB 1972). The Japanese influence is named; later mascots (Teamy the productivity bee, the Work Improvement Teams, the Quality Control Circles) are recalled as part of the same institutional story.",
+   "source": {
+    "title": "National Productivity Board is established / National Wages Council is established",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "public-history reference (HistorySG)",
+    "url": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=1322f7a8-b6d8-4d0f-89cb-0c712119b7a5",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-rajaratnam-global-city-1972",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "S. Rajaratnam's 'Singapore: Global City' speech",
+    "local": "S. Rajaratnam's 'Singapore: Global City' speech"
+   },
+   "date": {
+    "start": 1972,
+    "precision": "day",
+    "display": "6 February 1972"
+   },
+   "location": [
+    "Singapore Press Club, Singapore"
+   ],
+   "actors": [
+    "S. Rajaratnam (Minister for Foreign Affairs)",
+    "Arnold Toynbee"
+   ],
+   "summary_as_taught": "On 6 February 1972, Foreign Minister S. Rajaratnam delivered \"Singapore: Global City\" at the Singapore Press Club, taking the idea from the British historian Arnold Toynbee. He argued that Singapore's role as the traditional entrepôt and marketplace of Southeast Asia was fading; what was rising, instead, was Singapore's place inside a worldwide system of cities, linked by shipping, air, telecommunications, finance and the internationalisation of production. He cited the figures — entrepôt trade declining while shipping and air traffic rose — as proof. Rajaratnam warned that the political, social and cultural implications were far harder to handle than the economic ones, and might be the \"Achilles' heel\" of emerging global cities. He closed by urging the press to \"equip our people intellectually and spiritually\" for the global city that was coming into being. The chapter notes that the speech was commemorated forty years on for its prescience.",
+   "quote": {
+    "text": "equip our people intellectually and spiritually to make the global city now coming into being into the heavenly city that prophets and seers have dreamt about from time immemorial",
+    "translation_en": "",
+    "locator": "S. Rajaratnam's speech on Singapore as a global city, https://www.nlb.gov.sg/main/article-detail?cmsuuid=a5ea5bc9-2ea4-4dfc-b53d-ba45b567104c"
+   },
+   "themes": [
+    "one-earth"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter treats this as Singapore's articulation of national identity and destiny — the moment the government named the country's project as joining a worldwide system of cities rather than remaining the regional entrepôt. The Toynbee provenance (Rajaratnam borrowed the framing from the British historian) is noted; the speech's specific warning about the \"Achilles' heel\" of global cities — political and cultural vulnerability — is preserved alongside the more famous peroration. Forty years on, the chapter says, the speech was right.",
+   "source": {
+    "title": "S. Rajaratnam's speech on Singapore as a global city",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "public-history reference (HistorySG)",
+    "url": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=a5ea5bc9-2ea4-4dfc-b53d-ba45b567104c",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-saf-act-1972",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "The Singapore Armed Forces Act 1972: one force, one discipline",
+    "local": "The Singapore Armed Forces Act 1972: one force, one discipline"
+   },
+   "date": {
+    "start": 1972,
+    "precision": "day",
+    "display": "15 June 1972"
+   },
+   "location": [
+    "Singapore"
+   ],
+   "actors": [
+    "Minister for Defence",
+    "Singapore Army",
+    "People's Defence Force",
+    "Singapore Armed Forces (SAF)",
+    "Armed Forces Council"
+   ],
+   "summary_as_taught": "On 15 June 1972 the SAF Act unified the army, navy and air commands into a single Singapore Armed Forces and created the Armed Forces Council chaired by the Minister for Defence, replacing the previously separate Singapore Army and People's Defence Force, each administered under its own 1965 Act. The Act also replaced an \"outdated and ineffective\" disciplinary system whose laws had been drafted before the National Service (Amendment) Act 1972 and were designed for a regular/volunteer army rather than an operationally ready NS force. It introduced a system of trial by junior and senior disciplinary officers and superior commanders, a two-tier subordinate military court (general courts-martial and field-general courts-martial) and a Military Court of Appeal; it consolidated scattered military offences into a single list — ranging from looting and insubordination to offences \"punishable by death, such as assisting the enemy and misconduct in action.\" The earlier Singapore Army Act 1965 and People's Defence Force Act 1965 were repealed.",
+   "quote": {
+    "text": "an outdated and ineffective military disciplinary system",
+    "translation_en": "",
+    "locator": "Singapore Armed Forces Act comes into effect, https://www.nlb.gov.sg/main/article-detail?cmsuuid=48b7e860-acdd-4e2e-aa14-b5289405ddb0"
+   },
+   "themes": [
+    "duty-rules",
+    "state-building"
+   ],
+   "emphasis": 3,
+   "framing_notes": "Framed as the institutional modernisation that National Service demanded: the older codes had been written for a small professional army and were unsuited to a conscript force, producing \"a number of indiscipline cases.\" The chapter quietly preserves the Act's wartime register — offences punishable by death, including \"assisting the enemy and misconduct in action\" — alongside its administrative reforms.",
+   "source": {
+    "title": "Singapore Armed Forces Act comes into effect",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "public-history reference (HistorySG)",
+    "url": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=48b7e860-acdd-4e2e-aa14-b5289405ddb0",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-peoples-park-complex-1973",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "People's Park Complex: an 'instant city' for Chinatown",
+    "local": "People's Park Complex: an 'instant city' for Chinatown"
+   },
+   "date": {
+    "start": 1973,
+    "precision": "month",
+    "display": "Completed June 1973"
+   },
+   "location": [
+    "Chinatown, Singapore (foot of Pearl's Hill)"
+   ],
+   "actors": [
+    "Design Partnership (now DP Architects)",
+    "Urban Redevelopment Authority (URA)"
+   ],
+   "summary_as_taught": "Completed in June 1973, People's Park Complex was Singapore's first multi-use development — 31 storeys (264 apartments above a six-storey podium of 300+ shops, offices and eateries) combining shopping, residential, office and car park under one roof. It was also the first Singapore shopping centre to use an atrium — the \"city room\" — taken from the Japanese Metabolist movement. The Complex stands on the site of a fire-ravaged open-air market sold by the URA in its first Sale of Sites in 1967. The building's exposed-concrete Brutalist exterior and \"streets-in-the-air\" pedestrian corridors are linked in the chapter to Le Corbusier's Marseilles Habitation and the transitional shophouse; the building is described as a \"condensed version of a Chinese downtown.\" Drawn as one of the earliest private-sector urban-renewal projects in Singapore, it drew a million visitors in its first month and is taught as an icon of Asian modernist architecture.",
+   "quote": {
+    "text": "condensed version of a Chinese downtown",
+    "translation_en": "",
+    "locator": "Completion of People's Park Complex, https://www.nlb.gov.sg/main/article-detail?cmsuuid=bad9f4ed-c644-462d-8124-de3b7f208049"
+   },
+   "themes": [
+    "builders"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The chapter presents People's Park Complex as the architectural counterpart to Singapore's policy push — a local firm (Design Partnership, now DP Architects) drawing on the Japanese Metabolists and Le Corbusier to build an Asian-modernist icon on a publicly auctioned renewal site. The Brutalist exterior and the atrium \"city room\" are taught as deliberate choices that subsequent Singapore retail developments copied.",
+   "source": {
+    "title": "Completion of People's Park Complex",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "public-history reference (HistorySG)",
+    "url": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=bad9f4ed-c644-462d-8124-de3b7f208049",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
+  },
+  {
+   "id": "sg-senoko-power-station",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Senoko Power Station opens at the former British Naval Base",
+    "local": ""
+   },
+   "date": {
+    "start": 1977,
+    "end": 1983,
+    "precision": "day",
+    "display": "31 July 1977 (Stage I); Stages II–III completed 1983"
+   },
+   "location": [
+    "Sembawang (former British Naval Base), Singapore"
+   ],
+   "actors": [
+    "Public Utilities Board (PUB)",
+    "S. Rajaratnam (Minister for Foreign Affairs, opening)"
+   ],
+   "summary_as_taught": "Singapore's fifth power station, Senoko, was officially unveiled on 31 July 1977 by Foreign Minister S. Rajaratnam on the site of the former British Naval Base in Sembawang. Built by the Public Utilities Board in three stages, with a computer-based turbine run-up system, an automatic data-logging system and a 183-metre chimney stack engineered to keep flue gases within ground-level concentration, Senoko grew into the country's largest power station when Stages II and III added five 250-megawatt steam turbines by 1983. Its 1,610-megawatt generating capacity met some 60 percent of Singapore's electricity needs into the mid-1980s.",
+   "quote": {
+    "text": "Senoko was only in its first stage of development (Stage I) with three 120-megawatt steam turbines installed. There were another two stages of development (Stages II and III) that were completed in 1979 and 1983 respectively.",
+    "translation_en": "",
+    "locator": "Senoko Power Station opens — https://www.nlb.gov.sg/main/article-detail?cmsuuid=e4c6882d-731a-443e-ab43-d235cced1c22"
+   },
+   "themes": [
+    "builders"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Framed as Singapore's flagship late-1970s industrial infrastructure: a long planning horizon (1971 site acquisition, 1972 construction start), staged delivery, and technological ambition against a backdrop of growing electricity demand. The opening by the Foreign Minister rather than the utilities minister signals that the station is being read as a national-modernisation moment, not a routine commission. The site's identity as a former British Naval Base is stated but not elaborated — the inheritance is taken as given.",
+   "source": {
+    "title": "1970s Late-Decade Development: Senoko Power Station, the Science Centre, Deng Xiaoping's 1978 visit",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general reference",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1970",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-sso-first-concert",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Singapore Symphony Orchestra plays its first concert",
+    "local": ""
+   },
+   "date": {
+    "start": 1979,
+    "precision": "day",
+    "display": "24 January 1979"
+   },
+   "location": [
+    "Singapore Conference Hall; later Victoria Concert Hall, then the Esplanade"
+   ],
+   "actors": [
+    "Goh Keng Swee (patron)",
+    "Choo Hoey (music director and conductor)",
+    "Lan Shui (later music director)",
+    "Okko Kamu (principal guest conductor)"
+   ],
+   "summary_as_taught": "Envisioned by Deputy Prime Minister Goh Keng Swee, the Singapore Symphony Orchestra was inaugurated in 1979 with 41 musicians, performing its first in a series of three concerts at the Singapore Conference Hall on 24 January under music director and conductor Choo Hoey, with a strong emphasis on 20th-century music. The Singapore Symphony Chorus followed in 1980, and the SSO made Victoria Concert Hall its home from 1980 to 2002. Touring widely, the orchestra made its Paris debut at the Salle Pleyel in 1994 — the first Southeast Asian orchestra to perform there — appointed Finnish conductor Okko Kamu as principal guest conductor in 1995, and in 1997 named China-born conductor Lan Shui its second music director, building a worldwide reputation for blending Eastern and Western musical traditions.",
+   "quote": {
+    "text": "Under his patronage, the Singapore Symphony Orchestra (SSO) was inaugurated in 1979 with 41 musicians, performing its first in a series of three concerts at the Singapore Conference Hall on 24 January.",
+    "translation_en": "",
+    "locator": "Singapore Symphony Orchestra plays its first concert — https://www.nlb.gov.sg/main/article-detail?cmsuuid=d81fc644-773e-4efd-93b6-e9b49e8e5465"
+   },
+   "themes": [
+    "art-soul"
+   ],
+   "emphasis": 3,
+   "framing_notes": "Taught as a national-cultural milestone under direct political patronage (Goh Keng Swee). The article's pride object is the orchestra's Southeast-Asian firsts — the Paris debut, the appointment of a China-born conductor to lead Singapore's flagship orchestra, the eventual move to the Esplanade — rather than any specific repertoire. The 1979 founding is a brief springboard into a retrospective arc reaching to world standing.",
+   "source": {
+    "title": "1970s Late-Decade Development: Senoko Power Station, the Science Centre, Deng Xiaoping's 1978 visit",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general reference",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1970",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-deng-xiaoping-1978-visit",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Deng Xiaoping's 1978 visit: foundation for Singapore–China ties",
+    "local": "邓小平1978年访问新加坡"
+   },
+   "date": {
+    "start": 1978,
+    "precision": "day",
+    "display": "12 November 1978"
+   },
+   "location": [
+    "Paya Lebar Airport",
+    "The Istana",
+    "Housing Development Board",
+    "Jurong Town Corporation",
+    "Jurong Hilltop"
+   ],
+   "actors": [
+    "Deng Xiaoping (Senior Vice-Premier of China)",
+    "Lee Kuan Yew (Prime Minister)",
+    "Goh Keng Swee (Deputy Prime Minister)",
+    "S. Rajaratnam (Foreign Minister)",
+    "Hon Sui Sen (Finance Minister)"
+   ],
+   "summary_as_taught": "On 12 November 1978, Chinese Senior Vice-Premier Deng Xiaoping arrived in Singapore with a 36-member delegation, the last stop of a three-nation Southeast Asian tour. Met by Lee Kuan Yew and his cabinet, Deng spent five-and-a-half hours over two days in face-to-face talks centred on the Soviet–Vietnamese threat and what Beijing would do if Vietnam swallowed Cambodia — fears of a domino-like collapse through Thailand, Malaysia and Singapore. Deng also toured the Housing Development Board and the Jurong Town Corporation, planting a pong pong tree at Jurong Hilltop. The visit laid the groundwork for diplomatic ties formalised in 1990 and, later, for the Suzhou Industrial Park (1994), where the Singapore model of industrial development was replicated on Chinese soil.",
+   "quote": {
+    "text": "Deng's 1978 visit laid the foundation for close ties between Singapore and China well before diplomatic relations were formalised in 1990.",
+    "translation_en": "",
+    "locator": "Chinese Senior Vice-Premier Deng Xiaoping visits Singapore — https://www.nlb.gov.sg/main/article-detail?cmsuuid=6c7cb559-4228-4043-81f7-dfb084e10c78"
+   },
+   "themes": [
+    "one-earth"
+   ],
+   "emphasis": 5,
+   "alignment": {
+    "also": [
+     "cold-war"
+    ]
+   },
+   "framing_notes": "The chapter's emotional peak — the moment a small city-state becomes a model for the world's most populous country. Unusually explicit for a HistorySG entry about Cold War stakes (Soviet–Vietnam alliance, domino theory, Cambodia) and unusually forward-looking (Suzhou 1994). Notable framing choice: Deng's own domestic reform-and-opening agenda is not named in this article; Singapore is positioned as the teacher of how-to-industrialise, not as a bystander to Beijing's transformation. Both Tier-1 drafts (jurisdiction-diverse) surfaced this event essentially identically — no omission or selection bias detected on the lane's marquee China content.",
+   "source": {
+    "title": "1970s Late-Decade Development: Senoko Power Station, the Science Centre, Deng Xiaoping's 1978 visit",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general reference",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1970",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
+  },
+  {
+   "id": "sg-goh-report-nes",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "The Goh Report and the New Education System",
+    "local": "吴庆瑞报告书与新教育制度"
+   },
+   "date": {
+    "start": 1978,
+    "end": 1979,
+    "precision": "year",
+    "display": "August 1978 – March 1979"
+   },
+   "location": [
+    "Ministry of Education, Singapore",
+    "Parliament of Singapore"
+   ],
+   "actors": [
+    "Goh Keng Swee (Deputy Prime Minister, study team leader)",
+    "Parliament of Singapore",
+    "Ong Teng Cheong (parallel moral-education committee chair)"
+   ],
+   "summary_as_taught": "In August 1978, Deputy Prime Minister Goh Keng Swee was tasked to lead a study team to overhaul Singapore's schools. Submitted on 9 February 1979 and endorsed by Parliament on 30 March, the Report on the Ministry of Education 1978 — the Goh Report — diagnosed high education wastage, low literacy and ineffective bilingualism in a system whose languages of instruction, English and Mandarin, were not spoken at home by some 85 percent of pupils. Its remedy became the New Education System: streaming pupils at Primary 3 and Primary 6 into normal, extended, monolingual, special and express courses paced to ability, supported by the Curriculum Development Institute of Singapore from 1980.",
+   "quote": {
+    "text": "the languages of instruction (primarily English and Mandarin) were not spoken at home by some 85 percent of school children",
+    "translation_en": "",
+    "locator": "Report on the Ministry of Education (Goh Report) — https://www.nlb.gov.sg/main/article-detail?cmsuuid=8f0a445f-bbd1-4e5c-8ebe-9461ea61f5de"
+   },
+   "themes": [
+    "reform"
+   ],
+   "emphasis": 5,
+   "framing_notes": "Framed as pragmatist reform grounded in a stark fact (the 85 percent statistic) rather than ideology. The article pairs the Goh Report with the parallel Report on Moral Education by Ong Teng Cheong, signalling that the late-1970s education package was coordinated, not a single decree. The long shadow of streaming — a generation of Singaporeans sorted by Primary 3 exam — is described neutrally as policy without dwelling on its social consequences.",
+   "source": {
+    "title": "1970s Late-Decade Development: Senoko Power Station, the Science Centre, Deng Xiaoping's 1978 visit",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general reference",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1970",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-science-centre-opens",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Singapore Science Centre opens in Jurong",
+    "local": ""
+   },
+   "date": {
+    "start": 1977,
+    "precision": "day",
+    "display": "10 December 1977"
+   },
+   "location": [
+    "Jurong, Singapore"
+   ],
+   "actors": [
+    "Rex Anthony Shelley (Hume Industries)",
+    "Ronald Sng Ewe Min (Science Council)",
+    "Bernard Tan (University of Singapore)",
+    "Sng Yew Chong (Ministry of Education)",
+    "Lee Kum Tatt (Science Council chairman)",
+    "Toh Chin Chye (Minister for Health, opener)",
+    "Raymond Woo (architect)"
+   ],
+   "summary_as_taught": "Conceived in 1955 by four visitors to overseas science centres and championed from 1968 by Science Council chairman Lee Kum Tatt, the Singapore Science Centre in Jurong was built between 1973 and 1976 to Raymond Woo's competition-winning design and opened on 10 December 1977 by Health Minister Toh Chin Chye. At launch it ran 328 exhibits across 19 themes — from nuclear power and solar radiation to the origins of life — and absorbed the natural history component of the National Museum.",
+   "quote": {
+    "text": "On display were 328 exhibits featuring 19 themes such as nuclear power, wave fundamentals, solar radiation, the universe and the origins of life.",
+    "translation_en": "",
+    "locator": "Singapore Science Centre opens — https://www.nlb.gov.sg/main/article-detail?cmsuuid=e6551ec1-936c-4648-b98f-0e3d20232f93"
+   },
+   "themes": [
+    "knowledge-quest",
+    "builders"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Tells the institution as a long-gestating vision: 22 years from the 1955 shophouse idea to the 1977 Jurong opening. The Science Council's 1968 pitch to government — 'promote and disseminate knowledge in science and technology' — is quoted as the founding motto, anchoring the spirit under knowledge-quest. Notable absence: the Centre's role in popularising science for non-elite audiences is implied through its exhibit count but not foregrounded.",
+   "source": {
+    "title": "1970s Late-Decade Development: Senoko Power Station, the Science Centre, Deng Xiaoping's 1978 visit",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general reference",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1970",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified",
+   "about": [
+    "IN"
+   ]
+  },
+  {
+   "id": "sg-residents-committees-established-1978",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Residents' Committees foster community cohesion in public housing neighbourhoods",
+    "local": ""
+   },
+   "date": {
+    "start": 1978,
+    "precision": "year",
+    "display": "April–June 1978"
+   },
+   "location": [
+    "Bedok",
+    "Marine Parade",
+    "Tanjong Pagar",
+    "Ang Mo Kio",
+    "Boon Lay",
+    "Bukit Merah",
+    "Kolam Ayer",
+    "Toa Payoh",
+    "Singapore"
+   ],
+   "actors": [
+    "Prime Minister's Office",
+    "Housing and Development Board"
+   ],
+   "summary_as_taught": "Residents' Committees (RCs) were introduced in 1978 to foster neighbourliness, harmony, and community cohesiveness in Housing and Development Board (HDB) estates, easing the dislocating effects of Singapore's massive 1960s public-housing programme that had moved the bulk of the rural population into new high-rise HDB flats. RCs were first established in Bedok, Marine Parade, and Tanjong Pagar in April 1978, expanding to Ang Mo Kio, Boon Lay, Bukit Merah, Kolam Ayer, and Toa Payoh by June the same year. RCs organised activities for residents and partnered with government agencies to improve neighbourhood living environments. Initially under the Prime Minister's Office and later the Ministry of Community Development, RCs came under the People's Association umbrella in 1993, alongside Citizens' Consultative Committees (CCCs).",
+   "quote": {
+    "text": "To ameliorate the effects of the dislocation and to foster community spirit in these new neighbourhoods, Residents' Committees (RCs) were introduced in 1978 to promote neighbourliness, harmony and community cohesiveness among residents living in HDB flats.",
+    "translation_en": "",
+    "locator": "Residents' Committees are formed — https://www.nlb.gov.sg/main/article-detail?cmsuuid=26b101cb-e9a7-414b-813f-eb8d70876f96"
+   },
+   "themes": [
+    "common-life"
+   ],
+   "emphasis": 3,
+   "framing_notes": "Restored at Tier-3 (omitted by the primary drafter, caught by the shadow draft). Framed as social policy responding to unintended consequences of rapid housing modernisation — healing dislocation and building community as deliberate state-sponsored values. The rapid expansion across 8 estates within three months signals a coordinated national rollout. Institutional evolution (PM's Office → Community Development → People's Association) shows integration into broader civic governance.",
+   "source": {
+    "title": "1970s Late-Decade Development: Senoko Power Station, the Science Centre, Deng Xiaoping's 1978 visit",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general reference",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1970",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-beverly-mai-condominium",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Beverly Mai: Singapore's first condominium",
+    "local": ""
+   },
+   "date": {
+    "start": 1974,
+    "precision": "year",
+    "display": "1974"
+   },
+   "location": [
+    "Tomlinson Road, Singapore"
+   ],
+   "actors": [
+    "Timothy Seow (architect)",
+    "Henry Kwee (Pontiac Land founder)",
+    "Denys Lasdun (English architect, inspiration)"
+   ],
+   "summary_as_taught": "Completed in 1974 at Tomlinson Road, Beverly Mai is recognised as Singapore's first condominium — a 28-storey tower that pioneered 'bungalows in-the-air' for a country with no land to spare. Architect Timothy Seow adapted the split-level maisonette idea from Denys Lasdun's Keeling House in Bethnal Green into 48 units stacked four to a floor, served by a private lift for residents and a back lift for visitors, each with a balcony 'garden in the sky', a 'floating' entrance lobby separating vehicles from pedestrians, and shared amenities — a swimming pool and barbecue pits — that became the template of every Singapore condominium after it.",
+   "quote": {
+    "text": "Seow saw a demand for upmarket apartments, which would provide the space and privacy of a bungalow in land scarce Singapore without the prohibitive prices of landed property.",
+    "translation_en": "",
+    "locator": "Completion of Beverly Mai, Singapore's first condominium — https://www.nlb.gov.sg/main/article-detail?cmsuuid=b6e48846-62e6-498a-b47c-f4b8b7ab465d"
+   },
+   "themes": [
+    "builders"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Taught as the architectural origin story of the Singapore condominium: pride in a local architect's exportable innovation (Keeling House maisonettes re-engineered for a land-poor city). The article also flags the 2006 collective sale and the demolition-then-preservation debate that followed — heritage framed retrospectively, not at the moment of construction. The 1960s landscape of HDB slab blocks and landed dwellings is set up only as a foil for Seow's upmarket niche.",
+   "source": {
+    "title": "1970s Late-Decade Development: Senoko Power Station, the Science Centre, Deng Xiaoping's 1978 visit",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general reference",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1970",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-institute-of-education-1973",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "The Institute of Education is established",
+    "local": ""
+   },
+   "date": {
+    "start": 1973,
+    "end": 1991,
+    "precision": "month",
+    "display": "1 April 1973 – 1 July 1991 (merged into NIE)"
+   },
+   "location": [
+    "Singapore"
+   ],
+   "actors": [
+    "Lee Chiaw Meng (then Minister for Education)",
+    "Public Service Commission"
+   ],
+   "summary_as_taught": "Singapore's national teacher training institute began in 1950 as the Teachers' Training College, which conducted certificate courses in education for non-graduates. On 1 April 1973 the Institute of Education (IE) was established to take over that role with three stated functions: pedagogical training for candidates before they joined the teaching service; in-service courses for existing teachers; and pedagogical and educational research. The IE offered a two-year full-time Certificate in Education for non-graduates and a one-year Diploma in Education for graduates, plus a part-time teaching cadetship scheme to address a shortage of qualified teachers — billed for graduates as a scheme for the cream of the crop, with the Public Service Commission selecting the best applicants. In 1979 the cadetship scheme was replaced by a teacher-in-training scheme. The IE was merged with the College of Physical Education in 1989 and became the National Institute of Education on 1 July 1991.",
+   "themes": [
+    "state-building"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter's first flagship institution frames teacher training as a deliberate state project combining three strands — pre-service, in-service, and research — that the textbook presents as a single design. The cadetship-as-civic-elite framing (Public Service Commission selecting the best) and the smooth 1973→1991 succession into NIE are told without contestation.",
+   "source": {
+    "title": "1970s Manpower and Training Institutions: the Institute of Education, SISIR, the Civil Service College",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general-audience",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1970",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-staff-training-institute-1971",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "The Staff Training Institute opens — the lineage that becomes the Civil Service College",
+    "local": ""
+   },
+   "date": {
+    "start": 1971,
+    "end": 2001,
+    "precision": "year",
+    "display": "15 March 1971 – October 2001 (CSC inaugurated as statutory board)"
+   },
+   "location": [
+    "Former Flagstaff House, Lorong Langsir, off Stevens Road; later Heng Mui Keng Terrace, Kent Ridge; Buona Vista (1998)"
+   ],
+   "actors": [
+    "Government of Singapore"
+   ],
+   "summary_as_taught": "After independence in 1965, the career development of Singapore's civil servants was a cause for concern: about 50 percent of officers in the administrative service were new and untrained, and on-the-job training was ad-hoc, contingent on the capacity of the various departments. The Staff Training Institute (STI) opened on 15 March 1971 at the former Flagstaff House on Lorong Langsir to conduct training programmes for administrative-service officers initially, and subsequently for staff in the general executive and clerical services. It was renamed the Civil Service Staff Development Institute in 1975, the Civil Service Institute in 1979, then the Institute of Public Administration and Management (IPAM), before merging in April 1996 with the Institute of Policy Development to form the Civil Service College (CSC). CSC was inaugurated as a statutory board in October 2001 to allow greater autonomy in hiring the best trainers.",
+   "themes": [
+    "state-building"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter tells the STI as a continuing refounding: five name changes in thirty years frame the civil service as repeatedly reorganized to professionalize itself. The 50%-untrained statistic anchors the urgency, and the long march to a 2001 statutory-board CSC is presented as cumulative state-building rather than drift.",
+   "source": {
+    "title": "1970s Manpower and Training Institutions: the Institute of Education, SISIR, the Civil Service College",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general-audience",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1970",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-sisir-statutory-board-1973",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "SISIR becomes a statutory board",
+    "local": ""
+   },
+   "date": {
+    "start": 1973,
+    "end": 1996,
+    "precision": "month",
+    "display": "1 October 1973 – April 1996 (merged into PSB)"
+   },
+   "location": [
+    "Singapore"
+   ],
+   "actors": [
+    "Singapore Institute of Standards and Industrial Research (SISIR)",
+    "Economic Development Board"
+   ],
+   "summary_as_taught": "The Singapore Institute of Standards and Industrial Research (SISIR) was originally established in 1963 as the Industrial Research Unit within the Economic Development Board, renamed SISIR in 1969, and tasked with promoting quality consciousness among local manufacturers and serving as a technical and consultancy agency. Its six sections covered food, chemical technology, material science, mechanical/civil engineering, electrical engineering and instrumentation systems. As industrial development gained momentum, the Standards and Industrial Research Bill was introduced in 1973 to enable SISIR to carry out its functions with greater efficiency. On 1 October 1973 SISIR became an independent statutory board and continued to evolve to meet the changing needs of the manufacturing sector. In April 1996 it merged with the National Productivity Board to form the Singapore Productivity and Standards Board (PSB).",
+   "quote": {
+    "text": "greater efficiency and play an increasing role in promoting the sustained growth of local industry and export trade through various quality schemes",
+    "translation_en": "",
+    "locator": "HistorySG article 'SISIR becomes a statutory board', https://www.nlb.gov.sg/main/article-detail?cmsuuid=1ee50994-5b52-4aa3-8071-24d848e5dc16"
+   },
+   "themes": [
+    "state-building",
+    "builders"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The textbook frames Singapore's industrialisation as quality-engineered rather than market-led: SISIR's six technical sections are presented as a deliberate architecture of national capability. The 1996 merger into PSB is told as evolution rather than dissolution of the institution.",
+   "source": {
+    "title": "1970s Manpower and Training Institutions: the Institute of Education, SISIR, the Civil Service College",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general-audience",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1970",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified",
+   "about": [
+    "IN"
+   ]
+  },
+  {
+   "id": "sg-monetary-authority-singapore-1971",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "The Monetary Authority of Singapore begins operation",
+    "local": ""
+   },
+   "date": {
+    "start": 1971,
+    "precision": "month",
+    "display": "1 January 1971 (commenced operation; Act came into force 26 December 1970)"
+   },
+   "location": [
+    "Singapore"
+   ],
+   "actors": [
+    "Goh Keng Swee (then Minister for Finance)",
+    "Hon Sui Sen (then Minister for Finance; first MAS board chairman)",
+    "George Edwin Bogaars (first MAS board deputy chairman)"
+   ],
+   "summary_as_taught": "Singapore's de facto central bank was established by the Monetary Authority of Singapore Act of 1970 and began operation on 1 January 1971, consolidating the monetary functions previously scattered across the Commissioner of Banking, Commissioner for Finance Companies, Exchange Control Department, Department of Overseas Investment, and Accountant-General's Department. In a 20 September 1969 speech to the Economic Society of Singapore, Goh Keng Swee called the existing monetary system an untidy one and argued for a single body to raise the level of professional expertise. Hon Sui Sen defended the bill at its second reading on 2 September 1970, noting that the increasing complexity of modern banking and monetary management had made it necessary to streamline the system. The Monetary Authority of Singapore Act came into force on 26 December 1970. Currency issuance remained with the Board of Commissioners of Currency Singapore until it merged with MAS in October 2002.",
+   "quote": {
+    "text": "the increasing complexity of modern banking and monetary management ma[de] it necessary to streamline the system",
+    "translation_en": "",
+    "locator": "HistorySG article 'Establishment of the Monetary Authority of Singapore', https://www.nlb.gov.sg/main/article-detail?cmsuuid=c7b1b413-f920-4df7-bc0d-c91ebccb3640"
+   },
+   "themes": [
+    "state-building"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The MAS is told as Singapore's central bank constructed from a critique of its own predecessor — Goh's 'untidy' system. The textbook explicitly tags MAS as 'de facto' central bank: currency issuance remained with the Board of Commissioners of Currency Singapore until 2002. The centralisation of five fragmented departments into one statutory body is the chapter's state-building archetype.",
+   "source": {
+    "title": "1970s Manpower and Training Institutions: the Institute of Education, SISIR, the Civil Service College",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general-audience",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1970",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-benjamin-sheares-second-president-1971",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Benjamin Sheares becomes Singapore's second president",
+    "local": ""
+   },
+   "date": {
+    "start": 1971,
+    "end": 1981,
+    "precision": "day",
+    "display": "Sworn in 2 January 1971; died in office 12 May 1981"
+   },
+   "location": [
+    "Parliament House, Singapore; the Istana"
+   ],
+   "actors": [
+    "Benjamin Henry Sheares",
+    "Lee Kuan Yew (then Prime Minister)",
+    "Parliament of Singapore"
+   ],
+   "summary_as_taught": "After President Yusof bin Ishak died on 23 November 1970, parliament elected Benjamin Henry Sheares — a distinguished obstetrician and gynaecologist who had served at KECOM and Kandang Kerbau Hospital through the Japanese Occupation and afterward — as Singapore's second president on 30 December 1970. He was sworn in on 2 January 1971 and served three terms until his death on 12 May 1981. Six candidates had been speculated, but the actual parliamentary choice was uncontested. More than 85,000 people lined the Istana to pay their respects when his body was lain in state. In his tribute in parliament on 12 June 1981, Lee Kuan Yew said Sheares had discharged his duties with dignity, with thoroughness, and with consideration for others, and called him a good man who put his ability in the service of his fellow man. The Benjamin Sheares Bridge and Sheares Hall at NUS are named after him.",
+   "quote": {
+    "text": "discharged his duties with dignity, with thoroughness, and with consideration for others",
+    "translation_en": "",
+    "locator": "HistorySG article 'Benjamin Sheares becomes second president of Singapore', https://www.nlb.gov.sg/main/article-detail?cmsuuid=23ca43f2-4dea-4789-bc8f-71ae1f80bb36"
+   },
+   "themes": [
+    "state-building"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter frames the first peaceful presidential succession (Yusof → Sheares) as a moment of parliamentary consensus — six candidates speculated, the actual choice uncontested. Sheares is positioned as the medical-scholar-figure elevated to ceremonial head of state: no political background, decades of public medical service through the Japanese Occupation, then memorialised in a bridge and a hostel.",
+   "source": {
+    "title": "1970s Manpower and Training Institutions: the Institute of Education, SISIR, the Civil Service College",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general-audience",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1970",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-british-military-withdrawal-1971",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Ceremonial parades mark the end of the British Far East Command",
+    "local": ""
+   },
+   "date": {
+    "start": 1971,
+    "end": 1971,
+    "precision": "month",
+    "display": "29–31 October 1971; Far East Command ceased 1 November 1971"
+   },
+   "location": [
+    "Kanggaw Barracks, Sembawang; Strait of Singapore"
+   ],
+   "actors": [
+    "Air Chief Marshal Brian Burnett (commander-in-chief, Far East Command)",
+    "Rear Admiral Anthony Troup (Far East Fleet)",
+    "Major-General Walter Thomas (Far East Land Forces)",
+    "Air Vice Marshal Nigel Maynard (Far East Air Force)",
+    "Lee Kuan Yew (then Prime Minister)",
+    "Colonel Kirpa Ram Vij (Singapore Air Defence Command)"
+   ],
+   "summary_as_taught": "Two massive parades commemorated the end of more than a century of British military presence in the region. On the evening of 29 October 1971, the ground parade at Kanggaw Barracks in Sembawang opened with the Royal Air Force salute, a gun salute and a flypast of 17 helicopters and nine planes, with the march-past including Australian and New Zealand personnel alongside British units. The parade was staged in the setting sun symbolic of the departure. On 31 October, sixteen ships led by the guided missile destroyer HMS Glamorgan steamed past through the Strait of Singapore; four were taken over by the new ANZUK force replacing the British Far East Command. The British withdrawal came two months ahead of the original scheduled date of 31 December 1971. Lee Kuan Yew hosted a farewell dinner at the Istana on 16 October and conveyed gratitude to the Far East Command for its role in determining the outcome of Confrontation with Indonesia.",
+   "themes": [
+    "state-building"
+   ],
+   "alignment": {
+    "global_key": "cold-war"
+   },
+   "emphasis": 4,
+   "framing_notes": "Singapore teaches the end of empire with restrained ceremony rather than triumphalism: the chapter is procedural, naming every commander and unit, and notes the gratitude for the British role during Confrontation. The arrival of ANZUK as a five-nation replacement is presented as orderly transition rather than a security void. This is not framed as Singapore 'throwing off' a ruler — Singapore had been independent since 1965.",
+   "source": {
+    "title": "1970s Manpower and Training Institutions: the Institute of Education, SISIR, the Civil Service College",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general-audience",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1970",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-first-town-councils",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "First town councils are established in Ang Mo Kio",
+    "local": "First town councils are established in Ang Mo Kio"
+   },
+   "date": {
+    "start": 1986,
+    "end": 1988,
+    "precision": "day",
+    "display": "1 September 1986 (pilot); Town Council Act 1988"
+   },
+   "location": [
+    "Ang Mo Kio new town, Singapore"
+   ],
+   "actors": [
+    "Lim Boon Heng",
+    "S. Chandra Das",
+    "S. Vasoo",
+    "Housing and Development Board (HDB)"
+   ],
+   "summary_as_taught": "Three town councils — Ang Mo Kio West, East and South — were set up on 1 September 1986 as a pilot, after the concept was put forward in December 1984 by three MPs. The reform devolved the day-to-day running of HDB housing estates from a centralised board to residents, on the argument that estates would become 'less monotonous' and develop 'a distinctive character of its own according to local conditions'. Councils installed ceiling fans at hawker centres, replaced footpaths, planted shrubs, painted murals on void-deck walls. The pilot's success led to the Town Council Act of 1988 and nationwide implementation.",
+   "quote": {
+    "text": "Town councils aimed to change the way housing estates were managed, devolving the day-to-day running of these estates to residents.",
+    "translation_en": "",
+    "locator": "First town councils are established — https://www.nlb.gov.sg/main/article-detail?cmsuuid=420f6180-fb0c-4241-8d33-d6810c7eb23d"
+   },
+   "themes": [
+    "reform",
+    "state-building"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Taught as a quiet but characteristic Singapore reform: bottom-up devolution within a tightly managed system. The chapter notes the explicit limits — three MPs per council, with grassroots councillors from Residents' Committees and Citizens' Consultative Committees assisting — and frames the reform as cultivating 'shared responsibility' rather than transferring real power. The pilot-then-legislate rhythm (1986 pilot → 1988 Act) is presented as the standard Singapore governance choreography.",
+   "source": {
+    "title": "First town councils are established (HistorySG, NLB Singapore)",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "public encyclopedia",
+    "url": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=420f6180-fb0c-4241-8d33-d6810c7eb23d",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-mrt-begins-operations",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "The MRT system begins operations — twenty years from concept to first ride",
+    "local": "MRT system begins operations"
+   },
+   "date": {
+    "start": 1987,
+    "precision": "day",
+    "display": "7 November 1987"
+   },
+   "location": [
+    "Yio Chu Kang to Toa Payoh, North-South Line, Singapore"
+   ],
+   "actors": [
+    "Ong Teng Cheong",
+    "Yeo Ning Hong",
+    "Mass Rapid Transport Corporation Limited"
+   ],
+   "summary_as_taught": "On 7 November 1987, the first six kilometres of the North-South Line opened between Yio Chu Kang and Toa Payoh, with five stations. The chapter traces the system back to planners of the 1967 State and City Planning Project, through three UN/World Bank-aided feasibility studies (1972–1980), a cost escalation from S$1.75 billion to S$3.9 billion, alternatives considered and rejected, and a final 1982 decision to build at an estimated S$5 billion. The inaugural train carried the two ministers and about 400 guests on a two-way ride, before 120,000 commuters bought S$3 commemorative tickets for Community Chest.",
+   "quote": {
+    "text": "A specially arranged train took the two ministers and about 400 guests on the first two-way ride from Toa Payoh to Yio Chu Kang and back before the service was opened to the public.",
+    "translation_en": "",
+    "locator": "MRT system begins operations — https://www.nlb.gov.sg/main/article-detail?cmsuuid=e926e24f-9c14-482b-b278-d582b535deb6"
+   },
+   "themes": [
+    "builders"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter's emotional peak and signature infrastructure moment. Framing stresses the long gestation (1967 → 1987), the disciplined alternatives-rejected narrative, and the cost escalation from S$1.75 billion to S$5 billion as evidence of thorough study. The ceremonial detail — 400 guests, 120,000 commemorative tickets, Community Chest proceeds — is presented as a national coming-of-age moment for post-independence Singapore.",
+   "source": {
+    "title": "MRT system begins operations (HistorySG, NLB Singapore)",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "public encyclopedia",
+    "url": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=e926e24f-9c14-482b-b278-d582b535deb6",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-marxist-conspiracy-arrests",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "The 1987 Marxist Conspiracy: sixteen arrested under the Internal Security Act",
+    "local": "16 are arrested for Marxist Conspiracy"
+   },
+   "date": {
+    "start": 1987,
+    "end": 1990,
+    "precision": "day",
+    "display": "21 May 1987"
+   },
+   "location": [
+    "Singapore; London (where the alleged mastermind was based)"
+   ],
+   "actors": [
+    "Tan Wah Piow",
+    "Vincent Cheng",
+    "Ministry of Home Affairs",
+    "Teo Soh Lung",
+    "Workers' Party",
+    "Coalition of Organisations for Religious Development (CORD)"
+   ],
+   "summary_as_taught": "On 21 May 1987, sixteen people — described by the Ministry of Home Affairs as 'mostly English-educated' — were detained under the Internal Security Act as members of a clandestine communist network said to have planned to 'subvert the existing social and political system in Singapore through communist united front tactics'. The alleged mastermind was Tan Wah Piow, a former student activist who had fled Singapore for London in 1976; the Singapore network was led by Vincent Cheng through Catholic church organisations and the Workers' Party. Re-arrests followed in April–May 1988 after former detainees released a public statement denying the charges and alleging mistreatment; all detainees, including Cheng, were released by 1990.",
+   "quote": {
+    "text": "subvert the existing social and political system in Singapore through communist united front tactics to establish a communist state",
+    "translation_en": "",
+    "locator": "16 are arrested for Marxist Conspiracy — https://www.nlb.gov.sg/main/article-detail?cmsuuid=78426a95-7114-4a12-be92-5d4d7ce40cca"
+   },
+   "themes": [
+    "power-hunger"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Told entirely through the state's framing — the alleged conspiracy's existence, scope and ultimate aim are presented as facts from the Ministry of Home Affairs press statement. The article records the detainees' denial ('a signed public statement denying the accusations against them and alleging mistreatment in detention') but does not adjudicate. Notable framing choices: a Workers' Party link is asserted by the state and the chapter passes it on; the religious cover (Catholic organisations) is foregrounded as a subversion narrative rather than as a religious-freedom question.",
+   "source": {
+    "title": "16 are arrested for Marxist Conspiracy (HistorySG, NLB Singapore)",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "public encyclopedia",
+    "url": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=78426a95-7114-4a12-be92-5d4d7ce40cca",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-have-three-or-more",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "\"Have three, or more if you can afford it\" — the 1987 pro-natalist turn",
+    "local": "Have three, or more if you can afford it"
+   },
+   "date": {
+    "start": 1987,
+    "precision": "day",
+    "display": "1 March 1987"
+   },
+   "location": [
+    "Singapore"
+   ],
+   "actors": [
+    "Goh Chok Tong",
+    "inter-ministerial population committee (1986)"
+   ],
+   "summary_as_taught": "On 1 March 1987, then First Deputy Prime Minister Goh Chok Tong announced the slogan 'Have three, or more if you can afford it', reversing the anti-natalist two-child policy that had been in force since 1972. The trigger was a total fertility rate that had slid from 2.11 in 1976 to 1.42 in 1986, the lowest of the decade, attributed to the two-child policy and educated couples delaying parenthood. The new package removed school-registration disincentives against the third child, added tax rebates, childcare subsidies, Medisave use for deliveries, HDB upsize priority for third-child families, and introduced compulsory counselling for women planning abortion or sterilisation. TFR continued to fall.",
+   "quote": {
+    "text": "Have three, or more if you can afford it",
+    "translation_en": "",
+    "locator": "\"Have three, or more if you can afford it\" is announced — https://www.nlb.gov.sg/main/article-detail?cmsuuid=1d106f7e-aca1-4c0e-ac7a-d35d0772707d"
+   },
+   "themes": [
+    "reform"
+   ],
+   "emphasis": 4,
+   "framing_notes": "A rare moment where Singapore's textbook framing acknowledges a policy reversal driven by a failed outcome: 'Despite these measures, Singapore's TFR continued to stay well below the replacement level of 2.1 children, averaging 1.9 from 1990 to 1999, 1.4 from 2000 to 2009 period, and 1.2 from 2010 to 2013.' The mandatory pre-abortion and pre-sterilisation counselling is noted without comment. The chapter is matter-of-fact about demographic engineering, presenting the 1972 → 1987 reversal as a sequence of rational policy adjustments.",
+   "source": {
+    "title": "\"Have three, or more if you can afford it\" is announced (HistorySG, NLB Singapore)",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "public encyclopedia",
+    "url": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=1d106f7e-aca1-4c0e-ac7a-d35d0772707d",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-grcs-and-1988-election",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Group Representation Constituencies: the 1988 election that legislated multiracial teams",
+    "local": "Group Representation Constituencies are legislated"
+   },
+   "date": {
+    "start": 1988,
+    "precision": "day",
+    "display": "3 September 1988 (election); GRCs legislated 27 May 1988"
+   },
+   "location": [
+    "Singapore"
+   ],
+   "actors": [
+    "People's Action Party",
+    "Workers' Party",
+    "Singapore Democratic Party",
+    "Chiam See Tong",
+    "Francis Seow",
+    "Lee Kuan Yew"
+   ],
+   "summary_as_taught": "On 27 May 1988, amendments to the Constitution and the Parliamentary Elections Act created Group Representation Constituencies — multi-member divisions in which at least one candidate must belong to a minority racial group. The official reason was to ensure parliament remained multiracial in composition. On 3 September 1988, the GRC system was used for the first time: 13 GRCs accounted for 39 of 81 seats, the PAP won 80 seats and 63.1 percent of the vote, Chiam See Tong retained Potong Pasir for the SDP, and Francis Seow and Lee Siew Choh became the first Non-Constituency MPs. It was the last election for Lee Kuan Yew as Prime Minister.",
+   "quote": {
+    "text": "to ensure that Singapore's parliament would always be multiracial in composition and representation",
+    "translation_en": "",
+    "locator": "Group Representation Constituencies are legislated — https://www.nlb.gov.sg/main/article-detail?cmsuuid=3828e9b9-f9e5-4943-874a-bbb7fef19104"
+   },
+   "themes": [
+    "state-building",
+    "ethnic-fusion"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Framed as institutional engineering for racial harmony rather than as an electoral-manipulation move. The article records alternatives considered (twin constituencies, extra minority votes, communal constituencies) and rejected, without naming or engaging any critique of the GRC system itself. The NCMP innovation is noted as a balancing concession. The HistorySG framing presents the design as principled and procedural throughout.",
+   "source": {
+    "title": "Group Representation Constituencies are legislated (HistorySG, NLB Singapore)",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "public encyclopedia",
+    "url": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=3828e9b9-f9e5-4943-874a-bbb7fef19104",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-apec-established",
+   "country": "SG",
+   "subject": "world-history",
+   "title": {
+    "en": "APEC is established — Singapore as founding member and host of the secretariat",
+    "local": "APEC is established"
+   },
+   "date": {
+    "start": 1989,
+    "precision": "month",
+    "display": "November 1989"
+   },
+   "location": [
+    "Asia-Pacific (Canberra first ministerial meeting); Singapore (APEC Secretariat)"
+   ],
+   "actors": [
+    "12 founding APEC member economies",
+    "APEC Secretariat (Singapore)"
+   ],
+   "summary_as_taught": "In November 1989, the Asia-Pacific Economic Cooperation was established as an inter-governmental grouping of twelve founding members to facilitate trade and economic cooperation within the Asia-Pacific community. Singapore was one of the founders and became host to the APEC Secretariat, headed by an executive director with programme-director staff seconded from member economies. The chapter frames APEC through its operating principle of 'non-binding commitments and open dialogue', decisions reached by consensus, voluntary commitments, and the Bogor Goals adopted at the 1994 meeting in Indonesia — later reinforced by the 2010 Yokohama Vision and the APEC Leaders' Growth Strategy.",
+   "quote": {
+    "text": "APEC operates on the basis of non-binding commitments and open dialogue.",
+    "translation_en": "",
+    "locator": "APEC is established — https://www.nlb.gov.sg/main/article-detail?cmsuuid=4ba73ec1-69e6-4951-b9ea-339878da2f6c"
+   },
+   "themes": [
+    "one-earth"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Singapore's signature moment in 1980s multilateral institution-building: a Singapore-based secretariat is treated as a quiet national achievement. The article focuses on the institutional design (consensus, voluntary, non-binding) rather than on Singapore's role as convener. The growth from 12 to 21 member economies and the Yokohama Vision are noted but not foregrounded; ASEAN and the WTO appear as parallel institutions, not as Singapore-driven projects.",
+   "source": {
+    "title": "APEC is established (HistorySG, NLB Singapore)",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "public encyclopedia",
+    "url": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=4ba73ec1-69e6-4951-b9ea-339878da2f6c",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-1980-election-pap-sweep",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "The 1980 General Election: PAP sweeps all 75 seats",
+    "local": "1980年新加坡大选：人民行动党横扫全部75席"
+   },
+   "date": {
+    "start": 1980,
+    "precision": "year",
+    "display": "23 December 1980"
+   },
+   "location": [
+    "Singapore (75 parliamentary constituencies)"
+   ],
+   "actors": [
+    "People's Action Party (PAP)",
+    "United People's Front",
+    "Workers' Party",
+    "Singapore Democratic Party",
+    "Barisan Sosialis",
+    "Singapore Malay National Organisation (PKMS)",
+    "Singapore Justice Party",
+    "United Front"
+   ],
+   "summary_as_taught": "Called after parliament was dissolved on 5 December 1980, the election saw only 38 of 75 seats contested by the opposition — the governing People's Action Party took the other 37 unopposed. Eighty-one candidates from eight parties vied for the 38 seats. The PAP's manifesto stressed political stability and the importance of 'continuing with an honest, strong and tested government'; opposition parties campaigned on cost-of-living pressures, special rights for the Malay community and reducing reliance on multinationals. The result was a PAP landslide: 75.6% of votes cast (up from 72.4% in 1976) and every seat in parliament. It marked the high-water mark of one-party dominance in independent Singapore.",
+   "quote": {
+    "text": "A total of 81 candidates vied for the 38 seats: 38 candidates from PAP, 14 from United People's Front, eight each from United Front and Workers' Party, four each from Barisan Sosialis and Singapore Malay National Organisation (PKMS), three from Singapore Democratic Party and two from Singapore Justice Party.",
+    "translation_en": "",
+    "locator": "HistorySG — 1980 Parliamentary General Election (https://www.nlb.gov.sg/main/article-detail?cmsuuid=6e67d9ce-ae26-41f9-a0bc-1f4146cf4a6b)"
+   },
+   "themes": [
+    "popular-sovereignty"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The chapter frames 1980 procedurally — names, dates, candidate counts, vote share — without editorialising about the democratic deficit of 49% of seats being walkovers. The paired 1984 article in the same chapter later notes that PAP's vote share fell to 62.9% with the loss of Anson and Potong Pasir, supplying the trend the 1980 article alone cannot. As an NLB government-encyclopedia entry, this is institutional record-keeping rather than critical historiography.",
+   "source": {
+    "title": "HistorySG — 1980 Parliamentary General Election",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general-public reference",
+    "url": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=6e67d9ce-ae26-41f9-a0bc-1f4146cf4a6b",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-changi-airport-opens-1981",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Changi Airport opens, replacing Paya Lebar",
+    "local": "樟宜机场启用，取代巴耶利峇机场"
+   },
+   "date": {
+    "start": 1975,
+    "end": 1981,
+    "precision": "year",
+    "display": "Announced June 1975; opened 1 July 1981; officially opened 29 December 1981"
+   },
+   "location": [
+    "Changi (eastern tip of Singapore island)",
+    "Paya Lebar (predecessor airport)"
+   ],
+   "actors": [
+    "Public Works Department (control-tower designer)",
+    "Government of Singapore",
+    "Howe Yoon Chong (Minister for Defence, opened the airport)"
+   ],
+   "summary_as_taught": "After Paya Lebar Airport was overwhelmed, the government announced in June 1975 that a new airport would be built at Changi. Site clearance involved demolishing over 550 buildings, exhuming about 4,100 graves and clearing nearly 200 hectares of swamp; 870 hectares were reclaimed from the sea. All earthworks finished in May 1977; the passenger terminal (later Terminal 1), 78-metre control tower and runway were complete by June 1981. Changi replaced Paya Lebar on 1 July 1981 and was officially opened by then Minister for Defence Howe Yoon Chong on 29 December 1981 before about 900 foreign guests. The chapter treats the 78-metre control tower — designed in-house by the Public Works Department — as the airport's iconic feature.",
+   "quote": {
+    "text": "It was a massive undertaking involving the clearance of an existing airbase built during the Japanese Occupation, acquisition of land, demolition of over 550 buildings, exhumation of about 4,100 graves and clearance of nearly 200 ha (2 sq km) of swamp land.",
+    "translation_en": "",
+    "locator": "HistorySG — Changi Airport officially opens (https://www.nlb.gov.sg/main/article-detail?cmsuuid=68246555-3f57-45cb-8a3f-d3813ee6bc5a)"
+   },
+   "themes": [
+    "builders"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter teaches Changi as civic monument whose pride object is the engineering ledger — hectares reclaimed, buildings demolished, graves exhumed, swamps drained. National identity is built through the unromantic arithmetic of physical construction. The in-house Public Works Department is credited with the 78-metre tower design, an unusual emphasis on state capacity rather than on a star architect. The chapter notes further expansions (Budget Terminal, Terminal 3, 53.7 million passengers by end-2013) but does not engage regional comparison or a displacement narrative beyond the 4,100 graves figure.",
+   "source": {
+    "title": "HistorySG — Changi Airport officially opens",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general-public reference",
+    "url": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=68246555-3f57-45cb-8a3f-d3813ee6bc5a",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-sentosa-cable-car-tragedy-1983",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "The Sentosa cable car tragedy: seven dead, an SAF helicopter rescue",
+    "local": "圣淘沙缆车惨案：七人罹难，空军直升机深夜救援"
+   },
+   "date": {
+    "start": 1983,
+    "precision": "year",
+    "display": "Evening of 29 January 1983; rescue 12.45 am – 3.30 am, 30 January 1983"
+   },
+   "location": [
+    "Sentosa cableway between Mount Faber and Sentosa; Keppel Harbour"
+   ],
+   "actors": [
+    "drillship Eniwetok",
+    "Singapore Armed Forces helicopters and commandos",
+    "Lee Hsien Loong (SAF colonel, rescue coordinator)",
+    "Justice Lai Kew Chai (commission of inquiry head)",
+    "Port of Singapore Authority (PSA)"
+   ],
+   "summary_as_taught": "On the evening of 29 January 1983, the derrick of the drillship Eniwetok — undocking from a wharf at Keppel Harbour — struck the Sentosa cableway. Two of the fifteen cable cars plunged into the sea; five passengers in one car died (the other was empty). A third car oscillated so violently that three of its seven passengers were thrown out — two perished and a toddler survived. An all-night rescue coordinated by then SAF colonel Lee Hsien Loong used two military helicopters to winch thirteen stranded passengers from four cars (two over land, two over water) between midnight and 3.30 am. A three-member commission of inquiry found the cause was the failure of the ship's pilot and master to confirm the vessel's actual height with the PSA, plus the failure of the towing mechanism. Keppel Harbour became a Height Restriction Area with a 52-metre cap and a laser height-measurement system.",
+   "quote": {
+    "text": "The impact of the collision dislodged two of the 15 cable cars, which were travelling on the cableway at the time, and caused them to plunge into the sea below. One of the cars was empty, but the five passengers in the other car were killed.",
+    "translation_en": "",
+    "locator": "HistorySG — Sentosa cable car tragedy (https://www.nlb.gov.sg/main/article-detail?cmsuuid=38817cb7-5a23-40a0-b350-62cf08320b52)"
+   },
+   "themes": [
+    "endurance",
+    "heroism"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Taught as 'one of Singapore's worst disasters', with the rescue operation as the emotional core. The chapter names Lee Hsien Loong — then a young SAF colonel, later Prime Minister — as the on-scene rescue coordinator, an unusually prominent spotlight on a future leader in a disaster narrative. The toddler who survived being thrown from a violently oscillating car is a small but vivid human detail that the encyclopedia preserves. The two discarded rescue options (fire brigade snorkel ladder, SAF commandos crawling along the cables) are listed to show the deliberateness of the helicopter decision.",
+   "source": {
+    "title": "HistorySG — Sentosa cable car tragedy",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general-public reference",
+    "url": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=38817cb7-5a23-40a0-b350-62cf08320b52",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-medisave-blue-paper-1983",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "The 1983 National Health Plan and Medisave: a 20-year blueprint for Singapore's health system",
+    "local": "1983年全国医疗保健蓝皮书与保健储蓄"
+   },
+   "date": {
+    "start": 1983,
+    "end": 1984,
+    "precision": "year",
+    "display": "Published 2–3 February 1983; Medisave launched 1 April 1984"
+   },
+   "location": [
+    "Singapore"
+   ],
+   "actors": [
+    "Government of Singapore",
+    "Toh Chin Chye (MP for Rochor)",
+    "J. B. Jeyaretnam (MP for Anson)",
+    "Singapore Medical Association (SMA)",
+    "Singapore Association of Social Workers"
+   ],
+   "summary_as_taught": "On 2 February 1983 the government published a 20-year National Health Plan as a Blue Paper — open to public comment — to address a health bill that had risen four-fold in a decade (S$59 million in 1971 to S$257 million in 1981). The first part proposed community hospitals in HDB towns, modern polyclinics, longer outpatient hours, means-testing for Class C wards, and converting more C beds to A and B. The second part, published the following day, proposed Medisave — a compulsory monthly CPF deduction ring-fenced for hospitalisation. Medisave launched on 1 April 1984; in its first year the CPF Board collected S$786 million (only 3.5% paid out in claims). The Singapore Medical Association called Medisave 'an ingenious way of helping the majority of the population look after their own healthcare needs' but warned it left 'the sick minority, the indigent and the handicapped' uncovered. After a two-day parliamentary debate in August 1983, Medisave passed with two dissents: former health minister Toh Chin Chye abstained and J. B. Jeyaretnam voted against.",
+   "quote": {
+    "text": "while Medisave was an ingenious way of helping the majority of the population look after their own healthcare needs, it did not provide for the sick minority, the indigent and the handicapped.",
+    "translation_en": "",
+    "locator": "HistorySG — Blue Paper on the National Health Plan is published (https://www.nlb.gov.sg/main/article-detail?cmsuuid=f1d05600-4263-4981-a0bc-be780f772dd1)"
+   },
+   "themes": [
+    "state-building",
+    "common-life"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The Blue Paper framing is unusually open for a state-source encyclopedia: critics' voices — the Singapore Medical Association, the Singapore Association of Social Workers, and parliamentary dissenters including former health minister Toh Chin Chye — are quoted directly, and the axiom 'Prevention is better than cure' is presented alongside the rebuttal 'people did not always have control over whether they fell sick'. The textbook acknowledges the limits of the scheme rather than presenting it as triumphal. The 6%-of-wages Medisave carve-out, with the eventual 50% CPF target, is taught as a structural choice about how Singaporeans fund their own hospitalisation rather than relying on tax-funded universal coverage.",
+   "source": {
+    "title": "HistorySG — Blue Paper on the National Health Plan is published",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general-public reference",
+    "url": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=f1d05600-4263-4981-a0bc-be780f772dd1",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-recession-pan-electric-1985",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "1985: Singapore's first post-independence recession and the Pan-Electric crash",
+    "local": "1985年经济衰退与百电工危机"
+   },
+   "date": {
+    "start": 1985,
+    "end": 1986,
+    "precision": "year",
+    "display": "1985 – first post-independence recession; Pan-Electric collapse 30 November 1985; recovery mid-1986"
+   },
+   "location": [
+    "Singapore; Singapore and Kuala Lumpur stock exchanges"
+   ],
+   "actors": [
+    "Government of Singapore",
+    "Pan-Electric Industries Ltd.",
+    "Economic Committee (chaired by Lee Hsien Loong)",
+    "Tony Tan (Minister for Trade and Industry)",
+    "Goh Chok Tong (First Deputy Prime Minister)"
+   ],
+   "summary_as_taught": "After two decades of roughly 8.5% annual GDP growth, Singapore was jolted by its first post-independence recession in 1985 (-1.4% in Q2, -3.5% in Q3; unemployment rose from 2.9% to 4.1%). External causes: a US slowdown, regional countries trading directly rather than through Singapore as entrepôt (Indonesia, Thailand and the Philippines imposed exit taxes; Malaysia a 50% tax on goods bought from Singapore by residents), and weak performances in oil refining and shipbuilding. Internal causes: high wages and rentals without matching productivity gains, and a saturated construction market. The defining moment was the 30 November 1985 collapse of Pan-Electric Industries — S$453 million owed to 35 banks and S$160 million in unfulfilled forward contracts — the only time the Singapore stock exchange has closed due to a trading emergency (2–4 December 1985). An Economic Committee led by Lee Hsien Loong produced The Singapore Economy: New Directions in February 1986, recommending CPF and wage reforms and the privatisation of state-owned enterprises. The economy recovered by mid-1986 and entered a 'totally uncovenanted boom' in 1987 — the first test for the second-generation leaders led by Goh Chok Tong.",
+   "quote": {
+    "text": "This marked the first and only time that the Singapore stock exchange had closed due to a trading emergency.",
+    "translation_en": "",
+    "locator": "HistorySG — The Pan-Electric crisis hits the stock market (https://www.nlb.gov.sg/main/article-detail?cmsuuid=ec498103-8fda-4fe1-b85d-0bf4235e6253)"
+   },
+   "themes": [
+    "defeat-reckoning",
+    "reform"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter teaches the recession as both reckoning and generational rite of passage: 'the first test for the second-generation leaders led by Goh Chok Tong'. A structuralist causal reading is offered — the slump is attributed to a global shift in regional trade routes (countries trading directly, bypassing Singapore) plus an internal rigidity of wages-without-productivity. This causal framing legitimises the policy response (privatisation, deregulation, CPF cuts) as necessary correction rather than reversal of the PAP development model. The Pan-Electric corporate failure and the stock exchange closure are presented together as a single traumatic event; the Securities Industry Act amendments that followed are noted as the regulatory resolution.",
+   "source": {
+    "title": "HistorySG — The Pan-Electric crisis hits the stock market / Singapore experiences its first post-independence recession / Economic Committee on recession holds first meeting",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general-public reference",
+    "url": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=ec498103-8fda-4fe1-b85d-0bf4235e6253",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified",
+   "about": [
+    "IN"
+   ]
+  },
+  {
+   "id": "sg-hotel-new-world-collapse-1986",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Hotel New World collapse: 33 dead, the inquiry that built a new safety regime",
+    "local": "新世界酒店倒塌：33人罹难，催生新加坡建筑安全新制度"
+   },
+   "date": {
+    "start": 1986,
+    "precision": "year",
+    "display": "15 March 1986, 11.25 am"
+   },
+   "location": [
+    "Lian Yak Building, junction of Serangoon and Owen Roads, Singapore"
+   ],
+   "actors": [
+    "Singapore Fire Service (SFS)",
+    "Singapore Civil Defence Force (SCDF)",
+    "Singapore Armed Forces (medical personnel)",
+    "Foreign tunnelling experts (Britain, Ireland, Japan)",
+    "Goh Chok Tong (First Deputy PM, on-site)",
+    "S Jayakumar (Minister for Home Affairs)"
+   ],
+   "summary_as_taught": "At about 11.25 am on 15 March 1986, Lian Yak Building — housing Hotel New World — totally collapsed in less than a minute. The chapter's own wording: 'The entire building from ground level upwards gave way, falling to the ground and basement levels, with no wall or column left standing.' Search-and-rescue ran four days, hampered by the absence of trained personnel and equipment; tunnelling experts already in Singapore for the MRT construction were called in from Britain, Ireland and Japan. The final toll was 17 survivors and 33 bodies. A commission of inquiry concluded that poor structural design and shoddy construction — compounded by deviations from the architectural drawings and a 21.8-tonne rooftop water tank — caused the collapse. The government's response included irregular spot checks at construction sites, mandatory five-yearly maintenance checks for buildings, and the 1989 merger of the Singapore Fire Service with the Civil Defence Force to streamline rescue services.",
+   "quote": {
+    "text": "It was a total collapse: The entire building from ground level upwards gave way, falling to the ground and basement levels, with no wall or column left standing. The collapse was also swift, lasting less than a minute.",
+    "translation_en": "",
+    "locator": "HistorySG — Collapse of Hotel New World (Lian Yak Building) (https://www.nlb.gov.sg/main/article-detail?cmsuuid=c283d7e4-5a3b-418f-812f-720b1ecc53e6)"
+   },
+   "themes": [
+    "endurance",
+    "state-building"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter teaches the disaster as a turning point in state capacity. Two lessons are taught explicitly: the rescue operation's failures (no trained personnel, no equipment — a stark admission from an official state encyclopedia) and the regulatory aftermath (compulsory five-yearly maintenance, the SFS–SCDF merger). Cabinet ministers including Goh Chok Tong are named as on-site, anchoring the disaster in the second-generation leadership narrative that runs through the chapter. The recruitment of foreign MRT tunnelling experts is presented as improvised contingency rather than institutional planning. Notable omission: no labour-conditions narrative beyond the technical failure of the design and construction; the chapter does not name the contractor or address worker safety on construction sites more broadly.",
+   "source": {
+    "title": "HistorySG — Collapse of Hotel New World (Lian Yak Building)",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general-public reference",
+    "url": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=c283d7e4-5a3b-418f-812f-720b1ecc53e6",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified",
+   "about": [
+    "JP"
+   ]
+  },
+  {
+   "id": "sg-china-diplomatic-relations-1990",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Singapore establishes formal diplomatic relations with China",
+    "local": ""
+   },
+   "date": {
+    "start": 1990,
+    "end": 1991,
+    "precision": "day",
+    "display": "3 October 1990 (communiqué signed); ambassadors in post December 1990 – June 1991"
+   },
+   "location": [
+    "United Nations headquarters, New York",
+    "Beijing",
+    "Singapore"
+   ],
+   "actors": [
+    "Wong Kan Seng (Singapore Foreign Minister)",
+    "Qian Qichen (Chinese Foreign Minister)",
+    "Lee Kuan Yew (then Prime Minister)",
+    "Deng Xiaoping (Chinese Senior Vice-Premier)",
+    "Zhang Qing (China's first ambassador to Singapore)",
+    "Cheng Tong Fatt (Singapore's first ambassador to China)"
+   ],
+   "summary_as_taught": "Formal ties closed what was already a working relationship. Lee Kuan Yew had visited China in May 1976 and Deng Xiaoping had returned the visit in November 1978; the two leaders signed a trade agreement on 29 December 1979 and opened trade representative offices in 1981. Singapore then deliberately waited for Indonesia–China normalisation — announced on 8 August 1990 — so as not to pressure its neighbour. Three rounds of talks began on 27 July 1990, and the joint communiqué was signed at UN headquarters in New York on 3 October 1990 by Foreign Minister Wong Kan Seng and his Chinese counterpart Qian Qichen. Ambassadors Zhang Qing and Cheng Tong Fatt took up their posts in December 1990 and June 1991 respectively.",
+   "quote": {
+    "text": "Singapore's establishment of diplomatic relations with China was seen by many as a formality.",
+    "translation_en": "",
+    "locator": "Singapore establishes formal diplomatic relations with China — https://www.nlb.gov.sg/main/article-detail?cmsuuid=4181dd20-df08-4ff5-8d93-620350b639fd"
+   },
+   "themes": [
+    "one-earth"
+   ],
+   "emphasis": 5,
+   "framing_notes": "Taught as a careful, sequential regional act: economic ties first (1976–81), then patience over Indonesia, then the formality. The framing of the delay — letting a neighbour normalise first — presents Singapore as a tactful small state that does not jump queues. Both Tier-1 drafts (jurisdiction-diverse) surfaced this event and its supporting detail (Deng's 1978 visit as backdrop, the Indonesia-first sequencing, the named ambassadors) essentially identically — no omission or selection bias detected on this lane's other marquee China content.",
+   "source": {
+    "title": "1990s Early-Decade Institutions: SingPost, formal diplomatic relations with China, the chewing-gum ban",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general reference",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1990",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
+  },
+  {
+   "id": "sg-goh-prime-minister-1990",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Goh Chok Tong sworn in as second prime minister of Singapore",
+    "local": ""
+   },
+   "date": {
+    "start": 1990,
+    "precision": "day",
+    "display": "28 November 1990"
+   },
+   "location": [
+    "City Hall, Singapore"
+   ],
+   "actors": [
+    "Goh Chok Tong",
+    "Lee Kuan Yew (becoming Senior Minister)",
+    "Wee Kim Wee (President)"
+   ],
+   "summary_as_taught": "Goh Chok Tong was sworn in as Singapore's second prime minister on 28 November 1990 in the same City Hall chamber where Lee Kuan Yew had been sworn in as first prime minister in June 1959. Lee received the oath of office as Senior Minister the same day. The handover was part of a leadership renewal process conceived by the People's Action Party shortly after the 1984 general election, intended to bring in a second-generation cohort led by Lee Hsien Loong — younger and able to engage a more educated electorate. Goh brought a 'more consultative style', credited with the Community Development Councils, the Government Parliamentary Committees, Edusave, Medifund and the Nominated Member of Parliament scheme. GDP per capita rose from S$21,950 in 1990 to S$38,023 in 2003; he led the PAP to victory in the 1991, 1997 and 2001 general elections before handing the post to Lee Hsien Loong on 12 August 2004.",
+   "quote": {
+    "text": "\"run the next lap together\"",
+    "translation_en": "",
+    "locator": "Goh Chok Tong becomes prime minister of Singapore — https://www.nlb.gov.sg/main/article-detail?cmsuuid=935da0c6-7d43-4c88-b268-69636da04fdd"
+   },
+   "themes": [],
+   "emphasis": 5,
+   "framing_notes": "Continuity is the through-line: same chamber, same party, Lee renamed Senior Minister. The 'consultative style' is presented as a generational refresh rather than a break with Lee's premiership. The textbook frames the GDP rise and three landslide re-elections as Singapore's economic and political high-water mark under second-generation leadership.",
+   "source": {
+    "title": "1990s Early-Decade Institutions: SingPost, formal diplomatic relations with China, the chewing-gum ban",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general reference",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1990",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-johor-water-agreement-1990",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Singapore and Johor sign a new water agreement, with a parallel Petronas gas deal",
+    "local": ""
+   },
+   "date": {
+    "start": 1990,
+    "precision": "day",
+    "display": "24 November 1990"
+   },
+   "location": [
+    "Johor, Malaysia",
+    "Linggiu Dam / Sungei Linggiu",
+    "Singapore"
+   ],
+   "actors": [
+    "Government of Singapore",
+    "Government of Johor",
+    "Petronas"
+   ],
+   "summary_as_taught": "On 24 November 1990 Singapore signed a supplement to the 1962 Johor River water agreement, allowing it to build a dam across Sungei Linggiu in order to draw the full 250 million gallons (about 1.14 billion litres) per day that the 1962 deal had entitled it to. Singapore compensated Johor RM$320 million for the land, paid a premium of RM$18,000 per hectare and an annual rent, and bore the S$310 million construction cost before transferring the dam to Johor. A separate agreement with Petronas secured 150 million cubic feet of natural gas from Terengganu. After eight years of intermittent talks from August 1982 and an MOU on 28 June 1988, the Linggiu Dam was completed in April 1993.",
+   "quote": {
+    "text": "The 1990 agreement allowed Singapore to build a dam across Sungei Linggiu (a tributary of the Johor River) to facilitate the extraction of water from the Johor River.",
+    "translation_en": "",
+    "locator": "Singapore signs a new water agreement with Johor — https://www.nlb.gov.sg/main/article-detail?cmsuuid=84999566-0858-4826-abf8-09c5d61ab097"
+   },
+   "themes": [
+    "state-building"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Treated as a quiet, technical infrastructure milestone rather than as a sovereign issue, even though the water question has long defined Singapore–Malaysia relations. The chapter records the 1962 agreement's 2061 expiry as a fact rather than as a future debate; the technical terms (Linggiu Dam, RM$320 million compensation, S$310 million build cost) and the parallel Petronas gas deal carry the narrative weight.",
+   "source": {
+    "title": "1990s Early-Decade Institutions: SingPost, formal diplomatic relations with China, the chewing-gum ban",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general reference",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1990",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-singpost-incorporation-1992",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "SingPost is incorporated as a private limited company",
+    "local": ""
+   },
+   "date": {
+    "start": 1992,
+    "precision": "day",
+    "display": "1 April 1992"
+   },
+   "location": [
+    "Chai Chee Industrial Park",
+    "Singapore Post Centre, Eunos (1998)",
+    "Singapore"
+   ],
+   "actors": [
+    "Singapore Telecom (Singtel)",
+    "Singapore Post Private Limited (SingPost)",
+    "Telecommunication Authority of Singapore"
+   ],
+   "summary_as_taught": "Singapore Post Private Limited was incorporated on 1 April 1992 as a Singtel subsidiary, ending the postal service's status inside government: from the Marine Office in 1819, to a separate department in 1858, to the Postal Services Department two years after separation in 1967, then absorbed into the Telecommunication Authority of Singapore in 1982. At formation, SingPost ran 808 postal outlets and 722 post boxes, processed mail at the Mail and Parcels Centre at Chai Chee, and moved to the Singapore Post Centre in Eunos in 1998. SpeedPost for overseas mail and Local Urgent Mail were introduced; post offices became one-stop centres for utility bills, taxes, parking fines and traveller cheques; the vPost online portal followed in 1999 alongside Self-Service Automated Machines at post offices and MRT stations.",
+   "quote": {
+    "text": "the company began using barcode stickers on its mail items to allow customers to track their packages.",
+    "translation_en": "",
+    "locator": "SingPost is incorporated — https://www.nlb.gov.sg/main/article-detail?cmsuuid=b791c953-ec5d-45db-b9b6-90d3c6e20ee4"
+   },
+   "themes": [
+    "state-building"
+   ],
+   "emphasis": 3,
+   "framing_notes": "Taught as a structural matter of governmental corporatisation rather than as a privatisation controversy — the postal service's institutional genealogy (1819 → 1858 → 1967 → 1982 → 1992) is presented as one continuous lineage. Labour, competition with private couriers, and SingPost's eventual stockmarket listing are not covered.",
+   "source": {
+    "title": "1990s Early-Decade Institutions: SingPost, formal diplomatic relations with China, the chewing-gum ban",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general reference",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1990",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified",
+   "about": [
+    "IN"
+   ]
+  },
+  {
+   "id": "sg-chewing-gum-ban-1992",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "The chewing gum ban takes effect",
+    "local": ""
+   },
+   "date": {
+    "start": 1992,
+    "precision": "day",
+    "display": "3 January 1992"
+   },
+   "location": [
+    "Singapore — MRT, HDB common areas, cinemas, parks"
+   ],
+   "actors": [
+    "S. Dhanabalan (Minister for Foreign Affairs and Culture, 1983)",
+    "Government of Singapore",
+    "Housing and Development Board (HDB)",
+    "Singapore Mass Rapid Transit (SMRTC)"
+   ],
+   "summary_as_taught": "On 3 January 1992 the Regulation of Imports and Exports (Chewing Gum) Regulations made it an offence to import, sell or manufacture gum substances of vegetable or synthetic origin, including bubble gum and dental chewing gum, carrying a hefty fine and possible jail term. The motivation was operational — vandals had gummed MRT door sensors — and aesthetic, with the HDB reportedly spending S$150,000 a year cleaning gum from lifts, staircases and corridors. First raised by S. Dhanabalan in 1983, pre-1992 controls already banned chewing-gum commercials on television and stopped school tuckshops selling gum to students. Critics called the ban harsh and proposed education or heavier fines; the government proceeded because, in its words, 'public education did not produce the desired effect', and the average number of daily gum-litter cases fell from 525 to 2 by February 1993. The ban was partially lifted in March 2004 under a US free-trade agreement to allow therapeutic gums (nicotine and oral dental gum).",
+   "quote": {
+    "text": "vandals stuck chewing gum on door sensors of MRT trains, which prevented the doors from functioning properly and causing disruptions in train services.",
+    "translation_en": "",
+    "locator": "Chewing gum is banned — https://www.nlb.gov.sg/main/article-detail?cmsuuid=57a854df-8684-456b-893a-a303e0041891"
+   },
+   "themes": [],
+   "emphasis": 5,
+   "framing_notes": "The ban is justified with hard numbers (525 → 2 cases/day) and named supporters (SMRTC, Consumers Association, cinemas, cleaners). Critics are acknowledged but subordinated — the textbook's framing is that public education had already been tried and failed. The 2004 partial lift under the US FTA is recorded, but the subsequent regulated re-introduction of selected gums is treated as a footnote, not as a policy reversal.",
+   "source": {
+    "title": "1990s Early-Decade Institutions: SingPost, formal diplomatic relations with China, the chewing-gum ban",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general reference",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1990",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-afta-endorsement-1992",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "ASEAN leaders endorse the ASEAN Free Trade Area at the Singapore Summit",
+    "local": ""
+   },
+   "date": {
+    "start": 1992,
+    "precision": "day",
+    "display": "28 January 1992 (4th ASEAN Summit, Singapore)"
+   },
+   "location": [
+    "4th ASEAN Summit, Singapore",
+    "Bangkok (24th ASEAN ministerial meeting, July 1991)"
+   ],
+   "actors": [
+    "Anand Panyarachun (then Thai Prime Minister)",
+    "Goh Chok Tong (Singapore Prime Minister)",
+    "six ASEAN heads of government"
+   ],
+   "summary_as_taught": "The ASEAN Free Trade Area was first proposed by Thai Prime Minister Anand Panyarachun at the 24th ASEAN ministerial meeting in Bangkok in July 1991 and endorsed by the six ASEAN heads of government at the fourth ASEAN Summit held in Singapore on 28 January 1992. The Common Effective Preferential Tariff (CEPT) scheme took effect in January 1993, gradually lifting tariffs on capital goods, manufactured products and processed agricultural goods, with a target date of 2008. Goh Chok Tong saw the bloc as a 'timely ASEAN response' to new East European markets and to emerging regional economic blocs — the Single European Market and NAFTA — arguing that intra-ASEAN competition would, in the long run, raise productivity and attract foreign investment. Singapore was one of the first members to fulfil its AFTA commitment. After the 1997–98 Asian financial crisis the deadline was accelerated to 2003 and then to the start of 2002; Vietnam, Laos, Myanmar and Cambodia were later absorbed on longer schedules.",
+   "quote": {
+    "text": "With the objective to liberalise intra-ASEAN trade, the AFTA was first proposed by then Thai Prime Minister Anand Panyarachun at the 24th ASEAN ministerial meeting held in Bangkok in July 1991.",
+    "translation_en": "",
+    "locator": "ASEAN leaders agree to create an ASEAN Free Trade Area — https://www.nlb.gov.sg/main/article-detail?cmsuuid=bf07b77f-68fd-4473-9ccb-1197fe323cb8"
+   },
+   "themes": [
+    "one-earth"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Singapore is positioned as advocate and early implementer: Goh's rationale — that economic competition raises productivity and attracts investment — is reproduced verbatim, contrasting the feared alternative of protectionism. The accelerating effect of the 1997–98 Asian financial crisis (target year 2008 → 2003 → 2002) is reported but framed as further vindication of AFTA, not as crisis.",
+   "source": {
+    "title": "1990s Early-Decade Institutions: SingPost, formal diplomatic relations with China, the chewing-gum ban",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general reference",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1990",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-1991-concept-plan-unveiled-urban-vision",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "1991 Concept Plan reshapes Singapore as Tropical City of Excellence",
+    "local": ""
+   },
+   "date": {
+    "start": 1991,
+    "precision": "year",
+    "display": "September 1991"
+   },
+   "location": [
+    "Singapore"
+   ],
+   "actors": [
+    "Urban Redevelopment Authority"
+   ],
+   "summary_as_taught": "Singapore's 1991 Concept Plan, unveiled in September 1991 by the Urban Redevelopment Authority, was the nation's second concept plan for strategic land use and transportation. Formulated when colonial-era problems (housing, unemployment) had largely been solved and Singapore stood on the threshold of developed status, the plan envisioned transforming Singapore into a Tropical City of Excellence balancing work, play, culture and commerce beyond 2010. Key proposals included a 'Green Blue Plan' establishing a connected network of parks, natural green spaces and waterways; conservation of built heritage in the city centre; and technological corridors of business parks, science parks and academic institutions to facilitate high-technology industry. A new downtown was proposed for Marina South, and 10 new satellite towns for a population projected to reach 3.23 million by 2000. The earlier 1971 Concept Plan's 'Ring Plan' was revised to a 'Constellation Plan', fanning commercial centres out to the heartlands — leading to the Woodlands, Tampines and Jurong East regional centres.",
+   "quote": {
+    "text": "With this change in socio-economic status, the vision of the 1991 Concept Plan was to turn Singapore into a Tropical City of Excellence that would balance work, play, culture and commerce by Year X beyond 2010.",
+    "translation_en": "",
+    "locator": "1991 Concept Plan is unveiled — https://www.nlb.gov.sg/main/article-detail?cmsuuid=8a9c774e-3e4a-46c8-8862-0ff9f4ae257e"
+   },
+   "themes": [
+    "state-building"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Restored at Tier-3 (omitted by the primary drafter, caught by the shadow draft). Narrated as visionary strategic planning responding to Singapore's transition to developed status: the plan's comprehensiveness across environmental (Green Blue), cultural, economic (tech corridors) and demographic (satellite towns) dimensions is presented as holistic nation-building, with the shift from the 1971 'Ring Plan' to 'Constellation Plan' read as an evolution toward distributed, people-centred urban design. Implementation success (Woodlands, Tampines, Jurong East) is woven into the narrative rather than left as an open question. Note: the source text's own placeholder ('Year X beyond 2010') is reproduced verbatim as it appears in the article — an artifact of the original, not a transcription error.",
+   "source": {
+    "title": "1990s Early-Decade Institutions: SingPost, formal diplomatic relations with China, the chewing-gum ban",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general reference",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1990",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-ntu-established-1991",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Nanyang Technological University is established as a full-fledged university",
+    "local": ""
+   },
+   "date": {
+    "start": 1991,
+    "end": 1991,
+    "precision": "day",
+    "display": "1 July 1991 (NTU Bill gazetted 12 April 1991)"
+   },
+   "location": [
+    "Yunnan Garden campus, Singapore"
+   ],
+   "actors": [
+    "Cham Tao Soon (dean of engineering at NUS, first president of NTI)",
+    "Kenzo Tange (masterplan architect)",
+    "National Institute of Education (merged into NTU in 1991)"
+   ],
+   "summary_as_taught": "The Nanyang Technological University (NTU) Bill was gazetted on 12 April 1991 and the university was formally established on 1 July. It grew out of the Nanyang Technological Institute (NTI), set up in 1981 inside the former Nanyang University campus to train engineers for Singapore's industrial push after the 1980 NUS merger. The new university inherited Kenzo Tange's masterplan — a central 'spine' with three 'fingers' for the three schools of engineering — and absorbed the National Institute of Education in the same year, so that NTU graduates received degrees conferred by NTU itself rather than NUS. Alumni rolls of the old Nanyang University followed in 1996; the former administration building, the Nanyang University birthplace monument and the old arch were gazetted as national monuments in 1998.",
+   "quote": {
+    "text": "The masterplan conceptualised by world-renowned architect Kenzo Tange included a central “spine” from which three “fingers” at right angles spread out, housing the three different schools of engineering: civil and structural engineering, electrical and electronic engineering, and mechanical and production engineering.",
+    "translation_en": "",
+    "locator": "Nanyang Technological University is established — https://www.nlb.gov.sg/main/article-detail?cmsuuid=5b196e5e-3204-4dd5-91d2-103474eaf0fb"
+   },
+   "themes": [
+    "state-building",
+    "builders"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter traces NTU back to the 1981 institute created because Singapore was short of engineers after the 1970s restructuring — i.e. presents NTU as the answer to a planning problem, not as a campus story. The Tange masterplan quote is the chapter's most architectural moment. NIE's 1991 merger is treated as a quiet absorption; the older Nanyang University identity is honoured through the 1996 alumni transfer and 1998 national-monument listings.",
+   "source": {
+    "title": "HistorySG — 1990s Education and Science Bodies: Nanyang Technological University, the National Science and Technology Board",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "public reference",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1990",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-national-science-tech-board-1991",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "The National Science and Technology Board replaces the Science Council",
+    "local": ""
+   },
+   "date": {
+    "start": 1991,
+    "precision": "month",
+    "display": "January 1991 (Act enacted November 1990)"
+   },
+   "location": [
+    "Singapore"
+   ],
+   "actors": [
+    "Lee Hsien Loong (then Deputy Prime Minister)"
+   ],
+   "summary_as_taught": "In January 1991 the National Science and Technology Board (NSTB) replaced the Science Council after the NSTB Act was gazetted in November 1990. The new board took on expanded responsibilities: formulating long-term R&D strategies, coordinating research institutes, dispersing research funding, assessing science and technology manpower needs, and running joint programmes with overseas counterparts. Deputy Prime Minister Lee Hsien Loong unveiled the five-year, S$2 billion National Technology Plan in September 1991, built around nine key technology programmes.",
+   "quote": {
+    "text": "It was a move that was deemed necessary to transform Singapore from a newly industrialising to a world-class, innovation-driven economy in which industry-driven research and development would help the country become more competitive internationally.",
+    "translation_en": "",
+    "locator": "National Science and Technology Board is formed — https://www.nlb.gov.sg/main/article-detail?cmsuuid=9addb3d8-62eb-420a-a10a-3727f790259c"
+   },
+   "themes": [
+    "state-building",
+    "reform"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Framed as an institutional upgrade, not a personnel story — the 'newly industrialising → innovation-driven' shift is the explicit rationale. Note the chronological pairing in the chapter: NSTB (institutional framework, January) and the National Technology Plan (funding, September) are taught as one move. National Science and Technology Awards are mentioned as the public-recognition platform alongside the policy structure.",
+   "source": {
+    "title": "HistorySG — 1990s Education and Science Bodies: Nanyang Technological University, the National Science and Technology Board",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "public reference",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1990",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-next-lap-1991",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "The Next Lap: a 20- to 30-year blueprint for post-1991 Singapore",
+    "local": ""
+   },
+   "date": {
+    "start": 1991,
+    "precision": "day",
+    "display": "22 February 1991"
+   },
+   "location": [
+    "Parliament House, Singapore"
+   ],
+   "actors": [
+    "Goh Chok Tong (then First Deputy Prime Minister; formed the committee in 1989)",
+    "George Yeo (then Acting Minister for Information and the Arts; chair of the Long Term National Development Committee)"
+   ],
+   "summary_as_taught": "On 22 February 1991 The Next Lap was released as the principal addendum to the presidential address to parliament, in a 160-page book titled Singapore: The Next Lap. It set out proposals across eight areas — people, education quality, the economy, land use, arts and sports, the underprivileged, overseas Singaporeans and national security — including a possible third university, niche-market research institutes, the MRT extension to Woodlands, housing for a population of up to four million, ten years of basic education for every child, the National Institute of Education to train teachers, and the Edusave annual grant. The committee was formed in 1989 by Goh Chok Tong and drew on earlier reports — Vision 1999 (1984), the Economic Committee (1986), Agenda for Action (1988) and the 1989 reports of six advisory councils.",
+   "quote": {
+    "text": "It was released as the principal addendum to the presidential address to parliament on 22 February, and made public in a 160-page book titled Singapore: The Next Lap. The book contains ideas and proposals for transforming Singapore into a nation of distinction in the 21st century.",
+    "translation_en": "",
+    "locator": "“The Next Lap” development plan is launched — https://www.nlb.gov.sg/main/article-detail?cmsuuid=1d70568d-47c9-4f00-9a93-9467af32add0"
+   },
+   "themes": [
+    "state-building",
+    "reform"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter presents The Next Lap as the consolidation document that pulls together the previous decade's vision papers (Vision 1999, Economic Committee, Agenda for Action, six advisory councils). Note: several proposals mentioned — NIE for teacher training, Edusave — are quietly linked back to other articles in the unit, so the chapter positions this as the originating vision document; the article does not itself identify which later institution fulfilled the 'third university' proposal.",
+   "source": {
+    "title": "HistorySG — 1990s Education and Science Bodies: Nanyang Technological University, the National Science and Technology Board",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "public reference",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1990",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-shared-values-civics-1991",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Civics and Moral Education is introduced, carrying the five Shared Values",
+    "local": ""
+   },
+   "date": {
+    "start": 1991,
+    "precision": "day",
+    "display": "23 February 1991"
+   },
+   "location": [
+    "Schools across Singapore"
+   ],
+   "actors": [
+    "Ministry of Education, Singapore"
+   ],
+   "summary_as_taught": "Civics and Moral Education (CME) was introduced on 23 February 1991 to replace the religious knowledge lessons that had been compulsory in schools since January 1984. From 1990 religious knowledge was no longer compulsory, the Ministry of Education having concluded that religious upbringing was the parents' responsibility and that Singapore, as a secular state, should not be teaching it. CME's stated aim was to cultivate individuals who could put society before self, live harmoniously and contribute to a multicultural Singapore — through workbooks, slides, jigsaws, group discussions and videos. The syllabus's core was the five principles of Singapore's national ideology, the Shared Values: placing society before self; upholding the family as the basic building block of society; respecting the rights of individuals and offering community support; resolving issues through consensus, not conflict; and racial and religious harmony.",
+   "quote": {
+    "text": "placing society before self; upholding the family as the basic building block of society; respecting the rights of individuals and offering community support; resolving issues through consensus, not conflict; and racial and religious harmony.",
+    "translation_en": "",
+    "locator": "Civics and moral education is introduced — https://www.nlb.gov.sg/main/article-detail?cmsuuid=7a63e9a1-c949-41d0-9b6f-d3853d832bb1"
+   },
+   "themes": [
+    "state-building",
+    "tolerance"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Framed as a deliberate substitution: religious knowledge out, civics and moral education in — justified by Singapore's status as a secular state and the view that religious instruction belongs with parents. The five Shared Values are presented as a portable, teachable creed; consensus-not-conflict and racial/religious harmony sit inside the same list as family as 'basic building block' and society-before-self, signalling an ideological package rather than five loose principles. The toolkit (workbooks, slides, jigsaws, videos) is named but not analysed.",
+   "source": {
+    "title": "HistorySG — 1990s Education and Science Bodies: Nanyang Technological University, the National Science and Technology Board",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "public reference",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1990",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-tampines-world-habitat-award-1992",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Tampines New Town wins the UN World Habitat Award",
+    "local": ""
+   },
+   "date": {
+    "start": 1992,
+    "precision": "day",
+    "display": "5 October 1992 (World Habitat Day)"
+   },
+   "location": [
+    "Tampines New Town, Singapore",
+    "United Nations headquarters, New York"
+   ],
+   "actors": [
+    "Hsuan Owyang (then HDB chairman, who received the award)",
+    "Tony Tan Keng Joo (then HDB chief architect)"
+   ],
+   "summary_as_taught": "In 1992 the Housing and Development Board received the United Nations World Habitat Award for Tampines New Town and its contribution to 'innovation and successful human settlements'. Singapore had submitted the model in 1991 for the developing-world category, chosen out of 22 new town projects. Tampines — green walkways linking precincts to neighbourhood centres, a transport network, parks and varied block designs — was shortlisted in the top five, then in the top three alongside Vancouver and Boston. The judges were so impressed that they upgraded the entry from the developing- to the developed-world category before awarding it, with the prize received in New York on World Habitat Day, 5 October 1992. A 3-metre replica of the trophy was unveiled at the Tampines Branch Office on 29 May 1993.",
+   "quote": {
+    "text": "The judges of the award were so impressed with Tampines New Town that they upgraded the entry from the developing world category to the developed world category.",
+    "translation_en": "",
+    "locator": "Tampines New Town wins World Habitat Award — https://www.nlb.gov.sg/main/article-detail?cmsuuid=be0e78cb-98e6-4682-9d9e-bfa9efbf294d"
+   },
+   "themes": [
+    "builders"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter's emotional peak and its clearest external-validation moment: the category upgrade is the explicit indicator that an external jury measured Singapore against developed-world peers and found it comparable. Note what is taught and what is omitted: the article names the design features (green connectors, transport, parks, varied blocks) but does not discuss who lives in Tampines, the demographic mix, or social outcomes. The 3-metre replica unveiled in 1993 reinforces that this was treated locally as a public monument, not just a citation.",
+   "source": {
+    "title": "HistorySG — 1990s Education and Science Bodies: Nanyang Technological University, the National Science and Technology Board",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "public reference",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1990",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-singapore-international-foundation-1991",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "The Singapore International Foundation is launched to send Singaporeans overseas",
+    "local": ""
+   },
+   "date": {
+    "start": 1991,
+    "precision": "day",
+    "display": "1 August 1991"
+   },
+   "location": [
+    "Singapore (programmes span more than 50 countries)"
+   ],
+   "actors": [
+    "Government of Singapore (endowment of S$50 million)"
+   ],
+   "summary_as_taught": "The Singapore International Foundation (SIF) was established on 1 August 1991 as a non-profit, funded by a government endowment of S$50 million earned income, to support Singapore's globalisation. The framing: successful government diplomacy rests on positive interactions between peoples, so Singaporeans needed to become 'more international in outlook while remaining Singaporean at heart'. Early flagship programmes included Singapore Volunteers Overseas (SVO), Overseas Singaporeans, Friends of Singapore, Camp Singapore and the SIF-ASEAN Student Fellowship. The chapter traces the SIF's evolution — from organiser to facilitator, into Youth Expedition Project (2000), Singapore Internationale arts grants, Young Business Ambassadors, humanitarian relief — and ends on its 2009 vision, 'Making Friends for a Better World'.",
+   "quote": {
+    "text": "Its programmes and activities have taken Singaporeans to more than 50 countries worldwide with the objective of building a better world for all.",
+    "translation_en": "",
+    "locator": "Singapore International Foundation is established — https://www.nlb.gov.sg/main/article-detail?cmsuuid=8641ffeb-4523-4a5d-bc15-0da90936ac96"
+   },
+   "themes": [
+    "one-earth"
+   ],
+   "emphasis": 3,
+   "framing_notes": "Distinctly outward-facing moment in a unit otherwise organised around domestic institutions (NTU, NSTB, Next Lap, CME, HDB). The chapter emphasises the people-to-people rationale rather than trade or aid: the SIF is presented as a soft-power instrument. The 2009 vision line ('Making Friends for a Better World') is taught as the foundation's defining self-description even though it post-dates the 1991 launch by eighteen years.",
+   "source": {
+    "title": "HistorySG — 1990s Education and Science Bodies: Nanyang Technological University, the National Science and Technology Board",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "public reference",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1990",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-barings-collapse",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "The collapse of Barings Bank — Singapore, 26 February 1995",
+    "local": ""
+   },
+   "date": {
+    "start": 1995,
+    "end": 1999,
+    "precision": "year",
+    "display": "26 February 1995 (collapse) — December 1995 (Leeson sentenced) — 2 January 1997 (new Futures Trading Act) — July 1999 (Leeson released)"
+   },
+   "location": [
+    "Barings Futures (Singapore) Pte Ltd (BFS), SIMEX building, Singapore",
+    "Singapore Monetary Exchange (SIMEX)",
+    "Frankfurt Airport (Leeson's arrest en route to London)",
+    "Kobe, Japan (earthquake trigger, 17 January 1995)"
+   ],
+   "actors": [
+    "Nick (Nicholas) Leeson (BFS Derivatives Operations Manager, then Assistant Director and General Manager)",
+    "Peter Norris (Barings CEO)",
+    "Peter Baring (Barings chairman)",
+    "Barings Plc (Britain's oldest merchant bank, founded 1762)",
+    "ING Bank / Internationale Nederlanden Groep NV (Dutch acquirer)",
+    "Singapore court (sentencing the trader)",
+    "Singapore regulators (tightening the Futures Trading Act)"
+   ],
+   "summary_as_taught": "The collapse of Barings — Britain's oldest merchant bank, founded in 1762 and 233 years old at its fall — was, the chapter insists, an institutional failure dressed up as a rogue trader's story. Nick Leeson, who had failed his final mathematics exams at school, traded on SIMEX while holding both the BFS trading desk and the settlements desk, and hid unauthorised bets in a secret 'account 88888'. By December 1994 his hidden losses reached S$373.9 million; he bet the bank's reserves against the Nikkei falling below 19,000, and the Kobe earthquake of 17 January 1995 broke that bet. By mid-February the gap was S$1.9 billion — exceeding Barings' own capital and reserves. He tried to flee via Frankfurt and was arrested on the way to London; Singapore sentenced him in December 1995 to six-and-a-half years, the Futures Trading Act was tightened with effect from 2 January 1997, and ING bought the bank for a token £1.",
+   "quote": {
+    "text": "The absence of such safeguards eventually allowed a single employee – one who had failed his final mathematics exams in school – to bring down a 233-year-old financial institution.",
+    "translation_en": "",
+    "locator": "'Barings Bank collapses from Nick Leeson's losses' (https://www.nlb.gov.sg/main/article-detail?cmsuuid=e7cb71fe-b7b9-445e-b5d1-655bf301d6a8)"
+   },
+   "themes": [],
+   "themes_proposed": [
+    "institutional-controls"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter teaches Barings as a cautionary tale about internal controls — the unifying finding being 'the bank management's failure to implement strong internal controls in audit and compliance matters'. The moral is held head-to-head with the rogue-trader myth: the responsibility is institutional, not just individual. Singapore is positioned on the global stage as the place where the trader was licensed, where the secret account lived, where he was tried, and where the regulatory response was written. The British bank's old prestige collides with a single-room gap in audit; Singapore's tightening of the Futures Trading Act is the chapter's legacy note. Rogue Trader (1999) is named as the popular-culture monument.",
+   "source": {
+    "title": "Barings Bank collapses from Nick Leeson's losses",
+    "publisher": "National Library Board, Singapore",
+    "year": 2017,
+    "grade": "general public",
+    "url": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=e7cb71fe-b7b9-445e-b5d1-655bf301d6a8",
+    "kind": "government-encyclopedia"
+   },
+   "status": "verified",
+   "about": [
+    "JP"
+   ]
+  },
+  {
+   "id": "sg-estate-renewal-strategy",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "The Estate Renewal Strategy (and SERS) — bringing older HDB towns up to new-town standard",
+    "local": ""
+   },
+   "date": {
+    "start": 1995,
+    "precision": "month",
+    "display": "20 August 1995 (SERS announced at the National Day Rally) — 1 September 1995 (Estate Renewal Strategy press briefing for Toa Payoh)"
+   },
+   "location": [
+    "Toa Payoh (pilot town)",
+    "Tiong Bahru / Boon Tiong Road (first SERS site, 16 four-storey blocks, 384 households)",
+    "Ang Mo Kio (model follower)",
+    "Clementi (model follower)",
+    "HDB estates across Singapore"
+   ],
+   "actors": [
+    "Goh Chok Tong (Prime Minister, SERS announcement at National Day Rally)",
+    "Lim Hng Kiang (Minister for National Development, Toa Payoh briefing)",
+    "Housing and Development Board (HDB)",
+    "Urban Redevelopment Authority (URA)"
+   ],
+   "summary_as_taught": "By 1995, a generation of HDB estates was already old enough to look out-of-date. The Estate Renewal Strategy — with PM Goh Chok Tong announcing the Selective En bloc Redevelopment Scheme (SERS) at the National Day Rally on 20 August and Minister Lim Hng Kiang laying out the Toa Payoh masterplan on 1 September — was the government's plan to bring older towns up to the standard of newer ones: retrofit flats, refurbish housing blocks, modernise town centres, upgrade communal facilities, and run SERS as the demolition-and-replacement lever. The pilot was Toa Payoh, whose old town centre was rebuilt into an integrated air-conditioned bus-and-MRT interchange hub while 40-storey point blocks rose where older blocks had stood in Lorong 2. Toa Payoh then became the model for Ang Mo Kio and Clementi, and SERS' first call was sixteen four-storey blocks at Boon Tiong Road, Tiong Bahru, displacing 384 households. Affected residents were offered replacement flats nearby so they could keep their communal ties in the same neighbourhood.",
+   "quote": {
+    "text": "Affected residents were offered new replacement flats near their original flats so that they could retain their communal ties in the same neighbourhood.",
+    "translation_en": "",
+    "locator": "'Estate Renewal Strategy is introduced' (https://www.nlb.gov.sg/main/article-detail?cmsuuid=52e01567-d07e-46d3-b6ac-4d684aa23271)"
+   },
+   "themes": [
+    "state-building"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter frames HDB renewal as a deliberate continuity move — extending the older estates' usefulness rather than abandoning them, with explicit care taken to preserve the social fabric (communal ties). SERS is taught as the strongest lever of the package but also its sharpest, with compulsory land acquisition under the Land Acquisition Act as its edge. The chapter centres Toa Payoh as the prototype and notes that estate was used as a model for Ang Mo Kio and Clementi; the framing is structural rather than heroic, with Goh Chok Tong (announcing SERS) and Lim Hng Kiang (unveiling the Toa Payoh masterplan) the only named individuals and HDB/URA the institutions that execute the policy. The 20 percent discount on new replacement flats (cap S$30,000) plus waiver of the HDB resale levy is the chapter's specific economic detail.",
+   "source": {
+    "title": "Estate Renewal Strategy is introduced",
+    "publisher": "National Library Board, Singapore",
+    "year": 2017,
+    "grade": "general public",
+    "url": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=52e01567-d07e-46d3-b6ac-4d684aa23271",
+    "kind": "government-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-sleague-launch",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "The launch of the S.League — Singapore's first professional football league",
+    "local": ""
+   },
+   "date": {
+    "start": 1996,
+    "precision": "day",
+    "display": "14 April 1996 (officially launched by PM Goh Chok Tong at the National Stadium)"
+   },
+   "location": [
+    "National Stadium, Singapore (launch venue)",
+    "S.League clubs across Singapore: Balestier Central FC, Geylang United FC, Police FC, Tampines Rovers FC, Sembawang Rangers FC, Singapore Armed Forces FC (SAFFC), Tiong Bahru United FC, Woodlands Wellington FC"
+   ],
+   "actors": [
+    "Goh Chok Tong (Prime Minister, launch dignitary)",
+    "Football Association of Singapore (FAS, founder of the league after withdrawing from Malaysian Premier League and Malaysia Cup in 1995)",
+    "Geylang United FC (inaugural champions, 1996)",
+    "Singapore Armed Forces FC (SAFFC, the most successful club to date, eight titles)"
+   ],
+   "summary_as_taught": "After the Football Association of Singapore's 1995 decision to withdraw from the Malaysian Premier League and the Malaysia Cup, the FAS set up Singapore's first professional football league. Prime Minister Goh Chok Tong officially launched the S.League before a 50,000-strong crowd at the National Stadium on 14 April 1996. Eight clubs contested the inaugural season in a two-series format — Tiger Beer Series A and Pioneer Series B — and Geylang United FC were champions; from 1997 the league consolidated into a single series to sustain club and fan momentum. SAFFC, the most successful club of all, would later string together four consecutive titles from 2006 to 2009. The S.League was, in the FAS's own framing, a bid to develop the long-term interests of the sport at home rather than as a junior partner in a Malaysian-led competition.",
+   "quote": {
+    "text": "The S.League was officially launched by then Prime Minister Goh Chok Tong to a 50,000-strong crowd at the National Stadium on 14 April 1996.",
+    "translation_en": "",
+    "locator": "'Launch of S.League' (https://www.nlb.gov.sg/main/article-detail?cmsuuid=75e83ec5-3019-4558-a45e-6cdc371e3457)"
+   },
+   "themes": [
+    "state-building"
+   ],
+   "themes_proposed": [
+    "national-sport"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Foreshortened to the launch moment, but the chapter frames the S.League as a structural — not heroic — decision: FAS broke away from the Malaysian Premier League and Malaysia Cup because 'the long-term interests of the sport in Singapore would be better served by developing its own national soccer league'. The named individuals are routine (Goh Chok Tong as launch dignitary); the protagonist is the institution. The chapter reads forward via SAFFC's record (eight titles, four in a row from 2006 to 2009), and the FAS withdrawal from a Malaysian-led competition is taught as a deliberate national-sport decision rather than a rupture.",
+   "source": {
+    "title": "Launch of S.League",
+    "publisher": "National Library Board, Singapore",
+    "year": 2017,
+    "grade": "general public",
+    "url": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=75e83ec5-3019-4558-a45e-6cdc371e3457",
+    "kind": "government-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-singtel-ipo",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Singapore Telecom goes public — 1.4 million citizens become direct shareholders",
+    "local": ""
+   },
+   "date": {
+    "start": 1993,
+    "precision": "day",
+    "display": "12 October 1993 (initial public offering opened) — 1 November 1993 (shares floated on the Stock Exchange of Singapore)"
+   },
+   "location": [
+    "Stock Exchange of Singapore (SES)",
+    "Comcentre, Hill Street (Singapore Telecom head office after 1979)",
+    "Collyer Quay (Bennett Pell's 1879 50-line private telephone exchange)"
+   ],
+   "actors": [
+    "Singapore Telecommunications Private Limited (SingTel, corporatised from Telecoms on 1 April 1992)",
+    "Telecommunication Authority of Singapore (TAS, re-constituted as regulator after corporatisation)",
+    "Singapore Post Pte Ltd (newly formed subsidiary for postal services)",
+    "Bennett Pell (Eastern Extension Telegraph Company, 1879 founder of Singapore's first telephone exchange)",
+    "Oriental Telephone and Electric Company (OTEC, 1882–1955 operator)"
+   ],
+   "summary_as_taught": "On 1 April 1992, Telecoms (the Telecommunication Authority of Singapore's operating identity) was corporatised — its telecommunications operations becoming Singapore Telecom and its postal services shunted into a new subsidiary, Singapore Post, while TAS itself was reconstituted as the surviving regulator. The follow-through came on 12 October 1993, when the IPO opened, and on 1 November 1993 when Singapore Telecom floated on the Stock Exchange of Singapore: at 15.25 billion shares it was the biggest floatation the exchange had ever handled, and 1.4 million Singapore citizens became direct shareholders of a giant national utilities company for the very first time. The chapter traces a telephone lineage from Bennett Pell's 1879 50-line private exchange at Collyer Quay — the first telephone system east of Suez — through OTEC, the colonial-era Singapore Telephone Board, the 1974 STB-TAS merger, the 1982 Postal Department fusion, and finally the 1992–93 corporatisation-and-listing.",
+   "quote": {
+    "text": "Its public listing made history as 1.4 million Singapore citizens became direct shareholders of a giant national utilities company for the very first time.",
+    "translation_en": "",
+    "locator": "'Singapore Telecom goes public' (https://www.nlb.gov.sg/main/article-detail?cmsuuid=bad4f49b-de48-4f5c-8f12-70dd31addfd7)"
+   },
+   "themes": [
+    "state-building"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter teaches this as a deliberate state-build move: corporatisation first, then public listing, with TAS re-positioned as regulator in front — the canonical Singapore trajectory for a national utility. The striking detail is the number — 1.4 million shareholders, a scale of mass popular participation the chapter presents as unprecedented. The lineage back to 1879 is intentionally long, locating the 1993 float within 100+ years of telephone history rather than framing it as a discrete privatisation. The small detail about the 1979 logo change — distancing the 'Telecoms' identity from the Soviet news agency TAS — is noted separately, thirteen years before the listing, as its own act of reputational management.",
+   "source": {
+    "title": "Singapore Telecom goes public",
+    "publisher": "National Library Board, Singapore",
+    "year": 2017,
+    "grade": "general public",
+    "url": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=bad4f49b-de48-4f5c-8f12-70dd31addfd7",
+    "kind": "government-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-asian-financial-crisis",
+   "country": "SG",
+   "subject": "world-history",
+   "title": {
+    "en": "The Asian Financial Crisis — Singapore weathers the storm",
+    "local": ""
+   },
+   "date": {
+    "start": 1997,
+    "end": 1999,
+    "precision": "year",
+    "display": "From 2 July 1997 (Thai baht floated) — through November 1997 (Indonesia, Korea hit) and September 1998 (Malaysia pegs ringgit to USD) — to 1999 (Singapore GDP rebounds 5.4%)"
+   },
+   "location": [
+    "Thailand (origin of the crisis)",
+    "Indonesia (worst-hit: rupiah collapse, food riots)",
+    "South Korea (won falls to record low)",
+    "Malaysia (ringgit pegged to USD, September 1998)",
+    "Philippines (peso weakens)",
+    "Singapore (affected but resilient)"
+   ],
+   "actors": [
+    "Thai government (floating the over-valued baht)",
+    "Governments of Indonesia, South Korea, Malaysia and the Philippines",
+    "Singapore government",
+    "Southeast Asian and East Asian economies broadly"
+   ],
+   "summary_as_taught": "The Asian Financial Crisis began on 2 July 1997, when Thailand floated an over-valued baht and watched it fall 15 percent in a single session. Contagion rolled through Asia: by October the baht, rupiah, ringgit and peso had all weakened sharply against the US dollar; in November 1997 Indonesia's rupiah crashed more than 30 percent and food-price hikes triggered riots; South Korea's won fell to a new record low amid fears it would become 'the next Thailand'; in September 1998 Malaysia pegged its ringgit to the US dollar as part of capital controls. Singapore, the chapter insists, 'weathered the effects of the financial crisis better than its neighbours' — its GDP growth fell from 8 percent in 1997 to 1.5 percent in 1998, then rebounded to 5.4 percent in 1999. The framing positions Singapore as the disciplined country that did not collapse with the rest of Asia.",
+   "quote": {
+    "text": "Despite distress in the region, Singapore weathered the effects of the financial crisis better than its neighbours.",
+    "translation_en": "",
+    "locator": "'Asian Financial Crisis erupts' (https://www.nlb.gov.sg/main/article-detail?cmsuuid=87709dd7-72ae-47e2-876c-60544bb25e00)"
+   },
+   "themes": [
+    "endurance"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The event is regional — taught through the multi-country chronology (Thailand, Indonesia, South Korea, Malaysia, Philippines) — but the teaching is filtered through Singapore as the comparative case study. The chapter softens the regional human cost (Indonesia's food-price riots, Korea's near-collapse) and centres Singapore's resilience: 'the economy performed well under the circumstances'. Naming Singapore as the country that weathered the storm is itself a national story of policy discipline, with the slowdown (1998: +1.5% GDP) and the rebound (1999: +5.4%) as the chapter's two numerical anchors. The 'worst affected' list (Indonesia, South Korea, Malaysia, Thailand, Philippines) is notable for excluding Singapore.",
+   "source": {
+    "title": "Asian Financial Crisis erupts",
+    "publisher": "National Library Board, Singapore",
+    "year": 2017,
+    "grade": "general public",
+    "url": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=87709dd7-72ae-47e2-876c-60544bb25e00",
+    "kind": "government-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-asem-first-meeting",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Singapore hosts the first ASEM Foreign Ministers' Meeting"
+   },
+   "date": {
+    "start": 1997,
+    "precision": "day",
+    "display": "15 February 1997"
+   },
+   "location": [
+    "Singapore"
+   ],
+   "actors": [
+    "Goh Chok Tong (Prime Minister of Singapore)",
+    "25 ministers from ASEAN, the European Union, Japan, South Korea and China"
+   ],
+   "summary_as_taught": "A year after the inaugural ASEM summit in Bangkok, Singapore hosted the first Asia-Europe Meeting of Foreign Ministers on 15 February 1997. The Asia-Europe Meeting (ASEM) had been conceived by Prime Minister Goh Chok Tong in October 1994 to address what he saw as weak links between Asia and Europe compared with those shared by the United States and Europe. At the meeting, ministers discussed how to strengthen political and economic relations between the two regions, and the Asia-Europe Foundation (ASEF) was launched as ASEM's first institution, funded by voluntary contributions to support intellectual, cultural and people-to-people exchanges.",
+   "quote": {
+    "text": "ASEM, therefore, serves as a mechanism to strengthen the political, economic and cultural links between Asia and Europe.",
+    "translation_en": "",
+    "locator": "Singapore hosts the first ASEM Foreign Ministers' Meeting — https://www.nlb.gov.sg/main/article-detail?cmsuuid=ccf83419-4bb9-4ee3-b0dd-2d5b7df650a1"
+   },
+   "themes": [
+    "one-earth",
+    "state-building"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The article frames Singapore as the originator and host of a new trans-regional architecture; PM Goh's October 1994 proposal is foregrounded rather than treated as a follow-on to Bangkok. The launch of the Asia-Europe Foundation at the same meeting is presented as ASEM's first institutional offspring, and the 25-nation attendance list is itemised in full. The chapter treats ASEM as part of Singapore's national story rather than as external affairs.",
+   "source": {
+    "title": "1990s Late-Decade Milestones: the Manpower 21 plan, the first South Pole team, President S R Nathan's election",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "n/a",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1990",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified",
+   "about": [
+    "CN",
+    "JP"
+   ]
+  },
+  {
+   "id": "sg-everest-singapore-team",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "First successful ascent of Mount Everest by a Singapore team"
+   },
+   "date": {
+    "start": 1998,
+    "precision": "day",
+    "display": "25 May 1998"
+   },
+   "location": [
+    "Mount Everest (8,848m), Hillary Route / South East Ridge, Nepal"
+   ],
+   "actors": [
+    "Edwin Siew (Outward Bound School instructor; summiteer)",
+    "Khoo Swee Chiow (systems analyst; summiteer)",
+    "David Lim (multimedia executive; expedition leader)",
+    "Justin Lean",
+    "Mohd Rozani Maarof",
+    "Robert Goh Ee Kiat",
+    "four Nepalese Sherpas"
+   ],
+   "summary_as_taught": "After four years of training that began in 1994 — including weekly climbs up 25-storey HDB blocks carrying 20-kg backpacks, circuit training on Bukit Timah Hill, rock-climbing at the Dairy Farm cliffs, and an 8,000-m simulation on Tibet's Cho Oyu in August 1997 — two members of the Singapore Mount Everest team summited at 8.30 am Singapore time on 25 May 1998 via the Hillary Route. Six days earlier, on 19 May, an earlier attempt by five climbers had failed in heavy snowfall, gusts of up to 70 km/h near the peak, and absent fixed rope across the South Summit traverse. The team received the Singapore Youth Award (Sports and Adventure) in July 1998. The permit to climb had been obtained only after the Singapore Mountaineering Federation was formed in 1993, allowing a national climbing association to apply where the older Mountaineering Society could not.",
+   "quote": {
+    "text": "exemplary dedication, discipline and determination to be the first Singapore team to conquer Mount Everest serve[d] as an inspiration to all Singaporeans",
+    "translation_en": "",
+    "locator": "First successful ascent of Mount Everest by Singapore team — https://www.nlb.gov.sg/main/article-detail?cmsuuid=9cd7a075-1e05-4265-aed6-c557000250fb"
+   },
+   "themes": [
+    "exploration",
+    "heroism",
+    "endurance"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter frames the climb as a national first built on four years of disciplined preparation rather than as an adventure story; the 25-storey HDB block runs are emphasised as the visible sign of training. The South Pole article elsewhere in this unit states the 2000 Antarctica expedition was conceived by six members of this Everest team, with both summiteers (Khoo Swee Chiow, Edwin Siew) going on to lead its two sub-teams — a lineage this article does not itself mention. The team's Singapore Youth Award citation is the moment the article hands the climb over to the nation.",
+   "source": {
+    "title": "1990s Late-Decade Milestones: the Manpower 21 plan, the first South Pole team, President S R Nathan's election",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "n/a",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1990",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-south-pole-millennium",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "First Singapore team reaches the South Pole, 31 December 1999"
+   },
+   "date": {
+    "start": 1999,
+    "end": 2000,
+    "precision": "day",
+    "display": "31 December 1999 (South Pole arrival) – 15 January 2000 (return to Singapore)"
+   },
+   "location": [
+    "Patriot Hills base camp, Antarctica",
+    "South Pole (90°S)",
+    "Mount Vinson Massif (4,897 m)"
+   ],
+   "actors": [
+    "Khoo Swee Chiow (team leader, South Pole)",
+    "Robert Goh Ee Kiat (co-leader, South Pole)",
+    "David Lim Chee Wai (South Pole)",
+    "Ang Yau Choon (South Pole)",
+    "Mok Ying Jang (team leader, Mount Vinson)",
+    "Edwin Siew Cheok Wai (Mount Vinson)",
+    "Kuak Nam Jin (Mount Vinson)",
+    "Lee Ling Yen (Mount Vinson)",
+    "Goh Chok Tong (Prime Minister; expedition patron)"
+   ],
+   "summary_as_taught": "Six members of the 1998 Singapore Everest team conceived a millennial Antarctica undertaking; the Antarctica 2000 expedition was launched at the Istana on 12 March 1999 with Prime Minister Goh Chok Tong as patron. The South Pole team departed Singapore on 15 October 1999, reached Patriot Hills on 5 November, and on 31 December 1999 — at 4 am Singapore time — four members completed a 1,125-km, near-two-month trek to the Pole with no mechanical or canine aid, each pulling a 90-kg sledge of clothing, fuel and food. A week later, on 7 January 2000, the remaining four summited 4,897-m Mount Vinson Massif. The full eight-member team returned to Changi on 15 January 2000 to a 250-strong welcoming crowd. Sponsors including the National Youth Council, Singapore Sports Council, National Geographic Channel, NTUC Income, Tiger Beer and Kingsmen collectively contributed S$820,000 in cash and equipment, while the Chilean government provided transport, high-calorie meals and storage for 1.5 tonnes of equipment at Punta Arenas.",
+   "quote": {
+    "text": "another manifestation of the indomitable spirit of the people in Singapore",
+    "translation_en": "",
+    "locator": "First Singapore team to reach the South Pole — https://www.nlb.gov.sg/main/article-detail?cmsuuid=48fe23f6-8923-40ed-9df6-a1b74646ddc2"
+   },
+   "themes": [
+    "exploration",
+    "heroism",
+    "endurance"
+   ],
+   "emphasis": 5,
+   "framing_notes": "This is the chapter's emotional peak: a millennium undertaking, framed by the Prime Minister at its launch as 'another manifestation of the indomitable spirit of the people in Singapore.' The article is the only one in the unit to combine a national-spirit register with detailed corporate-sponsor listings and a foreign government's logistical help (Chilean government in Punta Arenas). The lineage from the 1998 Everest team is made explicit: the article states the Antarctica quest was conceived by six members of that team, and both 1998 summiteers (Khoo Swee Chiow, Edwin Siew) lead the 2000 expedition's two sub-teams. The chapter's selection of late-1990s milestones effectively closes with the team's homecoming on 15 January 2000, after the new millennium had begun.",
+   "source": {
+    "title": "1990s Late-Decade Milestones: the Manpower 21 plan, the first South Pole team, President S R Nathan's election",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "n/a",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1990",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-sr-nathan-sixth-president",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "S R Nathan is elected sixth president of Singapore"
+   },
+   "date": {
+    "start": 1999,
+    "precision": "day",
+    "display": "18 August 1999 (elected); 1 September 1999 (sworn in)"
+   },
+   "location": [
+    "Singapore"
+   ],
+   "actors": [
+    "Sellapan Ramanathan (S R) Nathan",
+    "Ong Teng Cheong (predecessor)",
+    "Lee Kuan Yew (Senior Minister)"
+   ],
+   "summary_as_taught": "Sellapan Ramanathan Nathan was elected Singapore's sixth president on 18 August 1999 and sworn in on 1 September 1999, after his predecessor Ong Teng Cheong announced on 16 July that he would not seek a second term. Nathan was the sole eligible candidate — two other applicants were rejected for failing the constitutional criteria. The article traces his pre-presidential career in unusual depth: medical social worker from 1955, director of the Security and Intelligence Division during the 1974 Laju ferry hijacking by the Japanese Red Army and the Popular Front for the Liberation of Palestine, Foreign Affairs permanent secretary 1979–82, high commissioner to Malaysia 1988, ambassador to the United States 1990, and director of the Institute of Defence and Strategic Studies (now S. Rajaratnam School of International Studies) at Nanyang Technological University in 1996. He founded the President's Challenge in 2000; he was re-elected unopposed in 2005 and did not seek a third term in 2011.",
+   "quote": {
+    "text": "Nathan accepted the request out of a sense of duty and was elected president on 18 August 1999 as the sole eligible candidate after the application of two other potential candidates were rejected because they could not meet the constitutional criteria for the post.",
+    "translation_en": "",
+    "locator": "S R Nathan is elected president of Singapore — https://www.nlb.gov.sg/main/article-detail?cmsuuid=49f37f8f-7a78-4e1f-90cc-d16b5f89ab97"
+   },
+   "themes": [
+    "duty-rules",
+    "state-building",
+    "common-life"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The article is unusually biographical for a head-of-state piece: more than half the text traces Nathan's pre-presidential career in security, intelligence and foreign affairs. The election is acknowledged as uncontested and the reason given — constitutional eligibility criteria — is reported neutrally, with no speculation about Ong Teng Cheong's withdrawal. The framing of Nathan's acceptance 'out of a sense of duty' is left unvarnished. The President's Challenge and his focus on the disadvantaged are cited as the legacy frame, signalling the chapter's interest in the presidency as a moral and social office rather than an executive one.",
+   "source": {
+    "title": "1990s Late-Decade Milestones: the Manpower 21 plan, the first South Pole team, President S R Nathan's election",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "n/a",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1990",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-singapore-21-heartware",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Singapore 21: Together, We Make the Difference — a 'heartware' vision for the nation"
+   },
+   "date": {
+    "start": 1999,
+    "precision": "month",
+    "display": "April 1999 (report unveiled); built on consultation from October 1997"
+   },
+   "location": [
+    "Singapore"
+   ],
+   "actors": [
+    "Goh Chok Tong (Prime Minister; outlined the vision in parliament)",
+    "Teo Chee Hean (Minister for Education; chairman of the 10-member panel)",
+    "83 committee and sub-committee members",
+    "6,000 Singaporeans consulted"
+   ],
+   "summary_as_taught": "In a June 1997 parliamentary address, Prime Minister Goh Chok Tong argued Singapore had to 'move beyond material progress, to a society which places people at its very centre.' A 10-member panel chaired by Education Minister Teo Chee Hean was appointed in October 1997 and expanded into a main committee and five sub-committees totalling 83 members — Members of Parliament, volunteers in welfare and community organisations, lawyers, unionists, businessmen and teachers. The committees worked through five dilemmas: less stressful life versus retaining drive; needs of senior citizens versus aspirations of the young; attracting foreign talents versus looking after Singaporeans; internationalisation versus Singapore as home; consultation and consensus versus decisiveness and quick action. After consultation sessions with around 6,000 Singaporeans, the April 1999 report Singapore 21: Together, We Make the Difference proposed a three-way people–public–private partnership to strengthen the 'heartware' of the nation and listed five ideals: every Singaporean matters; strong families; opportunities for all; the Singapore heartbeat; active citizenship.",
+   "quote": {
+    "text": "to move beyond material progress, to a society which places people at its very centre",
+    "translation_en": "",
+    "locator": "\"Singapore 21: Together, We Make the Difference\" is launched — https://www.nlb.gov.sg/main/article-detail?cmsuuid=66f2445b-43c1-407a-a3e8-a89083d6f868"
+   },
+   "themes": [
+    "reform",
+    "state-building",
+    "common-life"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The 'heartware' word is the article's organising image, chosen to distinguish this initiative from the vocabulary of economic planning. The article gives the five sub-committee dilemmas roughly equal weight with the five ideals of the final report, signalling that the deliberative process itself is part of the story. The '6,000 Singaporeans consulted' figure is offered as a scale-marker without elaboration.",
+   "source": {
+    "title": "1990s Late-Decade Milestones: the Manpower 21 plan, the first South Pole team, President S R Nathan's election",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "n/a",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1990",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-manpower-21-plan",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Manpower 21: blueprint for a Singapore knowledge-economy workforce"
+   },
+   "date": {
+    "start": 1999,
+    "precision": "day",
+    "display": "31 August 1999 (plan launched); study from 4 June 1998"
+   },
+   "location": [
+    "Singapore"
+   ],
+   "actors": [
+    "Tan Chin Nam (Permanent Secretary, Ministry of Manpower; steering-committee chair)",
+    "Lee Hsien Loong (Deputy Prime Minister; launched the plan)",
+    "Ministry of Manpower (established April 1998)",
+    "more than 150 representatives from public and private sectors"
+   ],
+   "summary_as_taught": "Set up in April 1998, the Ministry of Manpower launched its Manpower 21 study on 4 June 1998 with a steering committee chaired by Permanent Secretary Tan Chin Nam and four subject committees on Manpower Development, Manpower Unlimited, Manpower Industry and Workplace Environment. Over the following year, more than 150 representatives from the public and private sectors worked on proposals. The resulting plan, officially launched by Deputy Prime Minister Lee Hsien Loong on 31 August 1999, envisioned Singapore as 'a talent capital where ideas, knowledge and innovation come together to generate economic value' and laid out six strategies: integrated manpower planning to align demand and supply; lifelong learning for lifelong employability; drawing on foreign manpower to augment the talent pool; transforming the work environment for productivity; developing a vibrant manpower industry; and stronger public–private–people partnerships to realise the Manpower 21 vision.",
+   "quote": {
+    "text": "The Manpower 21 blueprint envisioned Singapore as a talent capital where ideas, knowledge and innovation come together to generate economic value and where people underpin Singapore's competitive advantage.",
+    "translation_en": "",
+    "locator": "Manpower 21 plan is launched — https://www.nlb.gov.sg/main/article-detail?cmsuuid=a6102afe-a2ab-48fd-b009-97640cac3441"
+   },
+   "themes": [
+    "reform",
+    "state-building",
+    "knowledge-quest"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The article foregrounds the participatory process — 150+ representatives, four subject committees, a year of work — alongside the six strategies of the final plan, suggesting that the deliberative structure is itself the message. The 'talent capital' framing is treated as the new operating idea; the older developmental narrative is not invoked. Notably, the article names only the steering-committee chair and the launch minister among the 150+ contributors.",
+   "source": {
+    "title": "1990s Late-Decade Milestones: the Manpower 21 plan, the first South Pole team, President S R Nathan's election",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "n/a",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1990",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-film-commission-established",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Singapore Film Commission is established"
+   },
+   "date": {
+    "start": 1998,
+    "precision": "day",
+    "display": "15 April 1998"
+   },
+   "location": [
+    "Singapore"
+   ],
+   "actors": [
+    "National Arts Council (NAC)",
+    "Jennie Chua (chairman)",
+    "Eric Khoo (filmmaker)",
+    "James Toh (producer)",
+    "Lucilla Teoh (artist)",
+    "George Yeo (Minister for Information and the Arts)"
+   ],
+   "summary_as_taught": "The Singapore Film Commission (SFC) was established under the National Arts Council on 15 April 1998 to 'nurture, support and promote Singapore talent in filmmaking, the production of Singapore films and a film industry in Singapore', chaired from inception by Jennie Chua. Its creation followed the 1995 breakthrough of Eric Khoo's debut feature Mee Pok Man, after which Khoo, producer James Toh and artist Lucilla Teoh submitted a white paper to the NAC proposing a film commission; Minister for Information and the Arts George Yeo announced its formation in parliament on 16 March 1998. Financed initially by the Economic Development Board, the Singapore Tourism Board, the Ministry of Information, Communications and the Arts and the Shaw Foundation, the SFC administered six early schemes including the Feature Film Investment Programme, investing up to S$250,000 or 50 percent of a production's budget. The commission merged with the Singapore Broadcasting Authority and the Films and Publications Department in 2003 to form the Media Development Authority, and has since supported more than 500 short films, scripts, feature films and events, including the work of Anthony Chen, Royston Tan and Boo Junfeng.",
+   "quote": {
+    "text": "nurture, support and promote Singapore talent in filmmaking, the production of Singapore films and a film industry in Singapore",
+    "translation_en": "",
+    "locator": "Establishment of Singapore Film Commission — https://www.nlb.gov.sg/main/article-detail?cmsuuid=d7a1c07f-584b-4599-9142-b02c7988150d"
+   },
+   "themes": [
+    "art-soul",
+    "state-building"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Told as an origin story with a named turning point: Eric Khoo's 1995 Mee Pok Man breakthrough is credited as the catalyst that moved a decade of decline into a state-backed revival, with the filmmakers' own white paper as the direct cause of the ministry's announcement. The funding architecture (EDB, STPB, ministry, and a private foundation together) is recorded in detail, and the commission's evolution into the Media Development Authority and its roster of internationally recognised alumni (Anthony Chen, Royston Tan, Boo Junfeng) are offered as proof of the bet's payoff. Restored at Tier-3 — omitted by the primary drafter.",
+   "source": {
+    "title": "1990s Late-Decade Milestones: the Manpower 21 plan, the first South Pole team, President S R Nathan's election",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "n/a",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1990",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-arts-festival-inaugurated",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "The Singapore Arts Festival is inaugurated"
+   },
+   "date": {
+    "start": 1999,
+    "end": 1999,
+    "precision": "day",
+    "display": "18 May 1999 (inaugurated); ran to 20 June 1999"
+   },
+   "location": [
+    "Fort Canning Park, Singapore",
+    "Choa Chu Kang, Singapore"
+   ],
+   "actors": [
+    "National Arts Council (NAC)",
+    "Goh Ching Lee (festival director)",
+    "Ong Teng Cheong (President)",
+    "Batey Ads",
+    "Eric Khoo (filmmaker)"
+   ],
+   "summary_as_taught": "The Singapore Arts Festival (SAF) was inaugurated on 18 May 1999 after the National Arts Council merged the Festival of Arts (established 1977, and criticised for an 'ever-increasing obsession...[with] stag[ing] blockbusters') with its regional counterpart, the Festival of Asian Performing Arts, which had been created to counterbalance the older festival's Western-centric programming but was terminated after poor attendance in 1997. Under new director Goh Ching Lee, with a logo by Batey Ads and a television commercial directed by Eric Khoo, the merged festival opened at Fort Canning Park with a 'fresher, more focused programme' aggregating homegrown, Asian and international talent — 60 percent of its 29 core acts came from Singapore and the region. President Ong Teng Cheong commended the National Arts Council for enriching Singapore's arts scene; the festival closed on 20 June 1999 at Choa Chu Kang, drawing 185,250 attendees and S$1.2 million in ticket sales despite the economic downturn and a truncated three-week run. The Ministry of Information and the Arts named the SAF an instrumental part of the Renaissance City project; the festival was rebranded the Singapore International Festival of Arts in 2013.",
+   "quote": {
+    "text": "set itself apart… as an international event with a strong Asian component",
+    "translation_en": "",
+    "locator": "The Singapore Arts Festival is inaugurated — https://www.nlb.gov.sg/main/article-detail?cmsuuid=791cce00-2ef2-4517-ab5d-9d373903d9ff"
+   },
+   "themes": [
+    "art-soul",
+    "state-building"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Told as a reconciliation story: two rival festivals — one accused of chasing Western 'blockbusters', the other a regionally-focused also-ran that couldn't draw a crowd — are merged into a single event asked to be both international and Asian at once. The chapter records the criticism of the old Festival of Arts in its own words before showing the merger as the fix. The 1999 edition's resilience despite 'the economic downturn' (the Asian Financial Crisis) is noted as a mark of success, and the festival's later rebrand as SIFA in 2013 is given as a coda of continued institutional life. Restored at Tier-3 — omitted by the primary drafter.",
+   "source": {
+    "title": "1990s Late-Decade Milestones: the Manpower 21 plan, the first South Pole team, President S R Nathan's election",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "n/a",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1990",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-operation-flying-eagle",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Operation Flying Eagle: Singapore's largest humanitarian mission",
+    "local": "Operation Flying Eagle: Singapore's largest humanitarian mission"
+   },
+   "date": {
+    "start": 2004,
+    "end": 2005,
+    "precision": "day",
+    "display": "28 December 2004 – 21 January 2005"
+   },
+   "location": [
+    "Meulaboh, Indonesia",
+    "Banda Aceh, Indonesia",
+    "Medan, Indonesia",
+    "Phuket, Thailand",
+    "Sri Lanka",
+    "Maldives",
+    "Mauritius"
+   ],
+   "actors": [
+    "Singapore Armed Forces (SAF)",
+    "Republic of Singapore Air Force (RSAF)",
+    "Singapore Civil Defence Force (SCDF)",
+    "Singapore Disaster Victim Identification team"
+   ],
+   "summary_as_taught": "On 26 December 2004 a 9.0-magnitude undersea earthquake off Sumatra sent tsunamis crashing across the Indian Ocean. Singapore responded within days by activating Operation Flying Eagle — its largest-ever Humanitarian Assistance and Disaster Relief (HADR) deployment. Over the next three weeks, more than 1,500 SAF personnel, three LSTs, helicopters, transport aircraft and utility aircraft delivered 580,000 kg of relief supplies, treated 5,174 patients and built two beach landing points and seven helicopter landing sites at Meulaboh — the first foreign aid to reach the cut-off fishing town. The piece credits operational readiness, a short command chain and 'cultural awareness' as the keys to success.",
+   "quote": {
+    "text": "\"Operation Flying Eagle\" was the largest Humanitarian Assistance and Disaster Relief (HADR) Operation carried out by the SAF.",
+    "translation_en": "",
+    "locator": "\"Operation Flying Eagle\" is activated after Asian tsunami — https://www.nlb.gov.sg/main/article-detail?cmsuuid=51f0da77-0362-4f5d-97bf-aba1a6f37dd0"
+   },
+   "themes": [
+    "endurance",
+    "generosity"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Told as a logistics-and-heart triumph: numbers are foregrounded (1,500 personnel, 580,000 kg of supplies, 5,174 patients), and the Aceh deployment is highlighted as the first foreign aid to reach cut-off Meulaboh. The piece closes by crediting 'operational readiness, a short command chain, and cultural awareness' — Singapore's HADR identity is being built in real time on the world stage.",
+   "source": {
+    "title": "HistorySG — \"Operation Flying Eagle\" is activated after Asian tsunami",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general-public",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/2000",
+    "kind": "government-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-2006-general-election",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "2006 Parliamentary General Election",
+    "local": "2006 Parliamentary General Election"
+   },
+   "date": {
+    "start": 2006,
+    "precision": "day",
+    "display": "6 May 2006"
+   },
+   "location": [
+    "Singapore (84 seats across 14 Group Representation Constituencies and 9 single-member constituencies)"
+   ],
+   "actors": [
+    "People's Action Party (PAP)",
+    "Workers' Party (WP)",
+    "Singapore Democratic Alliance (SDA)",
+    "Singapore Democratic Party (SDP)",
+    "Lee Hsien Loong",
+    "Goh Chok Tong",
+    "Chiam See Tong",
+    "Low Thia Kiang",
+    "Sylvia Lim"
+   ],
+   "summary_as_taught": "Called after parliament was dissolved on 20 April, the 2006 general election was contested for 84 seats (75 from 14 GRCs and nine single-member). For the first time since 1988, the ruling People's Action Party was not returned to power on nomination day, after four opposition parties filed papers to contest 47 seats. The PAP won another landslide — 82 of 84 seats and 66.6 percent of the valid votes — read as a strong endorsement for Lee Hsien Loong in his first general election since taking over from Goh Chok Tong in August 2004. Chiam See Tong recorded his sixth straight win in Potong Pasir; Low Thia Kiang won a fourth term in Hougang; and the Non-Constituency MP post went to Sylvia Lim.",
+   "quote": {
+    "text": "It was another landslide victory for the PAP, which captured 82 of the 84 seats and 66.6 percent of the valid votes cast.",
+    "translation_en": "",
+    "locator": "2006 Parliamentary General Election — https://www.nlb.gov.sg/main/article-detail?cmsuuid=9eca2db1-b4a0-4994-b8aa-73d64957bb44"
+   },
+   "themes": [
+    "popular-sovereignty"
+   ],
+   "emphasis": 5,
+   "framing_notes": "Framed as a routine PAP landslide — 'another' landslide, the chapter's own word — but with the new wrinkle that opposition parties had for the first time since 1988 forced the PAP off nomination-day victory. The handover from Goh Chok Tong to Lee Hsien Loong is the political subtext: the result is read as an endorsement of Lee's first election as prime minister.",
+   "source": {
+    "title": "HistorySG — 2006 Parliamentary General Election",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general-public",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/2000",
+    "kind": "government-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-imf-world-bank-2006",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Singapore hosts the 61st IMF-World Bank Annual Meetings",
+    "local": "Singapore hosts the 61st IMF-World Bank Annual Meetings"
+   },
+   "date": {
+    "start": 2006,
+    "end": 2006,
+    "precision": "day",
+    "display": "13–20 September 2006"
+   },
+   "location": [
+    "Suntec Singapore International Convention and Exhibition Centre",
+    "Singapore"
+   ],
+   "actors": [
+    "International Monetary Fund (IMF)",
+    "World Bank Group",
+    "Singapore government",
+    "Zhou Xiaochuan (Governor, People's Bank of China)",
+    "Amartya Sen (Nobel Laureate in Economics, 1998)",
+    "Martin Wolf (Chief Economics Commentator, Financial Times)",
+    "Michael Spence (Nobel Laureate in Economics, 2001)"
+   ],
+   "summary_as_taught": "Singapore hosted the 61st Annual Meetings of the Boards of Governors of the IMF and World Bank — branded 'Singapore 2006' — at the Suntec Singapore International Convention and Exhibition Centre, the biggest global event the city-state had organised at that point. More than 20,000 participants from 184 member countries, plus observers from civil society, IMF-World Bank staff, global financial institutions and journalists, gathered for a week of talks on global imbalances, globalisation, protectionism and governance. A fringe highlight was the launch of the inaugural Singapore Biennale. Security was a major concern one year after the London bombings, and around 23,000 national servicemen were deployed alongside the police.",
+   "quote": {
+    "text": "Known as Singapore 2006, the week-long IMF-World Bank meetings was the biggest global event Singapore had ever organised at that time.",
+    "translation_en": "",
+    "locator": "Singapore hosts the 61st IMF-World Bank Annual Meetings — https://www.nlb.gov.sg/main/article-detail?cmsuuid=3bc6a1d5-26a4-4e60-95c4-ff8928323c3a"
+   },
+   "themes": [
+    "one-earth"
+   ],
+   "emphasis": 5,
+   "framing_notes": "Singapore positions itself as a cosmopolitan showcase for global finance. The piece emphasises the S$170 million revenue projection, the 184 member countries, the Nobel laureates on stage and the carefully managed security perimeter (with strict protest zones at Suntec). The major substantive reform — increased voting rights for China, South Korea, Mexico and Turkey — is recorded as a key outcome of the Singapore meetings.",
+   "source": {
+    "title": "HistorySG — Singapore hosts the 61st IMF-World Bank Annual Meetings",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general-public",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/2000",
+    "kind": "government-encyclopedia"
+   },
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
+  },
+  {
+   "id": "sg-indonesia-sand-ban-2007",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Indonesia bans land sand exports to Singapore",
+    "local": "Indonesia bans land sand exports to Singapore"
+   },
+   "date": {
+    "start": 2007,
+    "precision": "day",
+    "display": "23 January 2007 (ban effective 6 February 2007)"
+   },
+   "location": [
+    "Indonesia",
+    "Singapore (construction sites including integrated resorts and MRT Circle Line)",
+    "Straits of Singapore"
+   ],
+   "actors": [
+    "Indonesian government",
+    "Singapore government",
+    "Lee Hsien Loong",
+    "Susilo Bambang Yudhoyono"
+   ],
+   "summary_as_taught": "On 23 January 2007, with effect from 6 February, Indonesia announced a ban on land sand exports to Singapore, citing environmental degradation. Indonesia was supplying over 90 percent of Singapore's six to eight million tonnes of annual sand imports, feeding a construction boom that included the integrated resorts and the MRT Circle Line. Although environmental protection was the stated reason, Indonesian media cited unresolved border delineation and a long-stalled extradition treaty as the real motivation. Singapore released its national stockpile, absorbed 75 percent of the price increase for public projects, diversified sourcing and reduced its dependency by substituting steel, aluminium and glass. The Extradition Treaty and Defence Cooperation Agreement between the two countries were formalised on 27 April 2007.",
+   "quote": {
+    "text": "On 23 January 2007, Indonesia announced its decision to impose a ban on the export of land sand to Singapore amid fears that sand extraction activities were leading to environmental degradation.",
+    "translation_en": "",
+    "locator": "Indonesia bans land sand exports to Singapore — https://www.nlb.gov.sg/main/article-detail?cmsuuid=5c6485bb-c357-48be-9d12-bf7c1d422d0e"
+   },
+   "themes": [],
+   "themes_proposed": [
+    "resource-diplomacy",
+    "national-resilience"
+   ],
+   "emphasis": 3,
+   "framing_notes": "Told as a fact-pattern with both sides' positions stated neutrally: Indonesia cites environmental damage and bilateral grievances; Singapore responds that its sand was legally purchased from inland areas, that reclamation stays within its own territorial waters, and that the extradition treaty and Defence Cooperation Agreement were always meant to be negotiated as a package. The state's rapid response — stockpile release, 75 percent subsidy, diversification, material substitution — is recorded in detail, but the chapter does not moralise about the dispute.",
+   "source": {
+    "title": "HistorySG — Indonesia bans land sand exports to Singapore",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general-public",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/2000",
+    "kind": "government-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-f1-marina-bay-2008",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "First F1 Grand Prix at the Marina Bay street circuit",
+    "local": "First F1 Grand Prix at the Marina Bay street circuit"
+   },
+   "date": {
+    "start": 2008,
+    "precision": "day",
+    "display": "26–28 September 2008"
+   },
+   "location": [
+    "Marina Bay street circuit, Singapore"
+   ],
+   "actors": [
+    "Formula One Management",
+    "Bernie Ecclestone",
+    "Ong Beng Seng",
+    "Fernando Alonso",
+    "Renault F1 team"
+   ],
+   "summary_as_taught": "The inaugural Formula One SingTel Singapore Grand Prix was held from 26 to 28 September 2008 along the 5.067-km Marina Bay street circuit — the first F1 night race and the first street-circuit F1 race in Asia, returning motor racing to Singapore after a 35-year absence (the previous Singapore GP ran from 1961 to 1973). Property tycoon Ong Beng Seng and F1 chief Bernie Ecclestone signed the deal in March 2007 for a five-year run, with the Singapore government footing the bulk of the cost. Some 1,500 lighting projectors lit the circuit; 20 drivers from 10 teams raced. Fernando Alonso won for Renault before a sell-out 100,000-strong crowd and a worldwide TV audience of more than 500 million.",
+   "quote": {
+    "text": "Ecclestone had also described the Singapore GP as the \"crown jewel of F1\".",
+    "translation_en": "",
+    "locator": "First F1 Grand Prix is held at Marina Bay street circuit — https://www.nlb.gov.sg/main/article-detail?cmsuuid=1abeafea-77bc-4efa-ac84-865a08814645"
+   },
+   "themes": [],
+   "emphasis": 4,
+   "framing_notes": "Framed as a global showcase — Singapore's skyline (Singapore Flyer, Marina Bay Sands, Fullerton Hotel, CBD) is the backdrop the world sees on television. The history of the abandoned 1991 bid is told to contrast private/public hesitation then with whole-of-government support a decade later. Ecclestone's 'crown jewel of F1' tag is quoted to crown the debut.",
+   "source": {
+    "title": "HistorySG — First F1 Grand Prix is held at Marina Bay street circuit",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general-public",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/2000",
+    "kind": "government-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-singapore-idol-first-season",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "The first Singapore Idol is held"
+   },
+   "date": {
+    "start": 2004,
+    "precision": "day",
+    "display": "9 August 2004 (premiere); grand finale 1 December 2004"
+   },
+   "location": [
+    "Singapore Indoor Stadium, Singapore"
+   ],
+   "actors": [
+    "Gurmit Singh (host)",
+    "Dick Lee (judge)",
+    "Ken Lim (judge)",
+    "Florence Lian (judge)",
+    "Douglas Oliveiro (judge)",
+    "Taufik Batisah",
+    "Sylvester Sim"
+   ],
+   "summary_as_taught": "Singapore Idol premiered on MediaCorp's Channel 5 on 9 August 2004, after Singaporeans had called for a local version of American Idol following that show's popularity on the same channel. Open to Singaporeans and foreigners aged 16 to 30, with a platinum recording contract with BMG as the grand prize, the show drew about 1,000 applicants to its first day of auditions on 5 June 2004 alone, extending the round by a day and adding a further audition on 12 June. Hosted by actor Gurmit Singh and judged by producer Dick Lee, Hype Records director Ken Lim, MediaCorp Radio's Florence Lian and singer Douglas Oliveiro, the 23rd Idol franchise worldwide — and the first produced in Asia — culminated on 1 December 2004 before some 8,000 spectators at the Singapore Indoor Stadium, where Taufik Batisah won 62 percent of over 1.1 million votes cast to beat Sylvester Sim and become the first Singapore Idol. The show's success spurred two further seasons, in 2006 and 2009.",
+   "quote": {
+    "text": "Over 1.1 million votes were cast, with Taufik Batisah dominating 62 percent of the votes, beating Sylvester Sim to be crowned the first Singapore Idol.",
+    "translation_en": "",
+    "locator": "The first Singapore Idol is held — https://www.nlb.gov.sg/main/article-detail?cmsuuid=c7ead313-f19c-4788-ace9-4ff29a4b2bfd"
+   },
+   "themes": [],
+   "themes_proposed": [
+    "popular-culture-nationhood"
+   ],
+   "emphasis": 3,
+   "framing_notes": "Told as a media-history first rather than a talent story: the article's own framing device is the counting of firsts — first Asian-produced Idol franchise, first mass television singing contest to draw over a million votes in Singapore. The judges and host are named in full, but the competition's content (song choices, performances) goes unmentioned; the emphasis is on the audition scale and vote count as evidence of a genuine national craze. Restored at Tier-3 — omitted by the primary drafter.",
+   "source": {
+    "title": "HistorySG — The first Singapore Idol is held",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general-public",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/2000",
+    "kind": "government-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-northlight-school-established",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "NorthLight School is established"
+   },
+   "date": {
+    "start": 2006,
+    "end": 2007,
+    "precision": "day",
+    "display": "Established March 2006; admitted its first students January 2007"
+   },
+   "location": [
+    "Singapore"
+   ],
+   "actors": [
+    "Ministry of Education"
+   ],
+   "summary_as_taught": "NorthLight School was established by the Ministry of Education in March 2006 and admitted its first batch of students in January 2007, offering a customised, practice-based curriculum for primary-school leavers who struggled in mainstream education and risked dropping out. It admits students who sat the Primary School Leaving Examination but whose results barred them from secondary school — a population that previously enrolled in Vocational Training Centres (VTCs), where 60 percent dropped out in 2005 and fewer than half of the rest progressed to the Institute of Technical Education, with a built-in two-year gap before the minimum VTC enrolment age of 14. NorthLight's three-year curriculum is organised around Character Education (emotional resilience, honesty, interpersonal skills), Instructional Education (an experiential, kinaesthetic approach to language, maths and IT) and Vocational Education (specialised skills such as mechanics or hospitality, practised through industrial attachments).",
+   "quote": {
+    "text": "the attrition at the VTCs was high; 60 percent of the students dropped out of the programme in 2005.",
+    "translation_en": "",
+    "locator": "NorthLight School is established — https://www.nlb.gov.sg/main/article-detail?cmsuuid=6e7e9ced-2858-4eb8-a61e-bdca8cbdc02d"
+   },
+   "themes": [
+    "common-life"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Told as a second-chance story rather than a remedial one: the article foregrounds the failure of the prior system (the VTCs' 60 percent dropout rate, the two-year age gap) as the justification, then frames NorthLight's three-pillar curriculum — character, instruction, vocation — as a deliberate redesign around how these students actually learn, not a lesser version of mainstream schooling. Unlike the corpus's other 'first of its kind' specialised schools (elite institutions built around exceptional students), this one is built around students the mainstream system was failing. Restored at Tier-3 — omitted by the primary drafter.",
+   "source": {
+    "title": "HistorySG — NorthLight School is established",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general-public",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/2000",
+    "kind": "government-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-m1-fringe-festival-debuts",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "M1 Singapore Fringe Festival debuts"
+   },
+   "date": {
+    "start": 2005,
+    "end": 2005,
+    "precision": "day",
+    "display": "26 February – 12 March 2005"
+   },
+   "location": [
+    "Esplanade – Theatres on the Bay, Singapore"
+   ],
+   "actors": [
+    "The Necessary Stage (TNS)",
+    "Alvin Tan (co-director)",
+    "Haresh Sharma (co-director)",
+    "M1 (sponsor)"
+   ],
+   "summary_as_taught": "The annual M1 Singapore Fringe Festival debuted from 26 February to 12 March 2005 at the Esplanade, organised by local theatre troupe The Necessary Stage and sponsored by telecommunications company M1 and several embassies. Co-directors Alvin Tan and Haresh Sharma pitched the festival as a counterbalance to mainstream commercial theatre and, unlike rival fringe programmes, the 'first to openly embrace non-mainstream, socially-conscious art works across different genres'. Themed 'Art and War', the inaugural line-up of 20 acts from Israel, China, the United Kingdom, India and Singapore included the local premieres of Adolf, a dramatisation of Hitler, and Anthology, a re-contextualisation of World War II victims, alongside the world premiere of Autumn Rain, a Chinese film on the Sino-Japanese war. Despite criticism that it should defer to the established Singapore Arts Festival, the debut drew an 85 percent ticketed-attendance rate and more than 30,000 visitors to its free programmes, leading to a doubled budget and line-up the following year.",
+   "quote": {
+    "text": "first to openly embrace non-mainstream, socially-conscious art works across different genres",
+    "translation_en": "",
+    "locator": "M1 Singapore Fringe Festival debuts — https://www.nlb.gov.sg/main/article-detail?cmsuuid=e2d885ac-c801-41d1-964b-d52e3a52567b"
+   },
+   "themes": [
+    "art-soul"
+   ],
+   "emphasis": 3,
+   "framing_notes": "Told as a deliberate provocation within the local arts scene: the festival defines itself against both mainstream commercial theatre (naming Mamma Mia! and Saturday Night Fever) and its own fringe rivals, staking a claim to being the most 'socially-conscious'. The 'Art and War' theme is allowed real weight — a Hitler dramatisation and a Sino-Japanese war film share the programme — rather than being softened for a debut. Criticism that the festival should be subordinate to the Singapore Arts Festival is recorded, not dismissed. Restored at Tier-3 — omitted by the primary drafter.",
+   "source": {
+    "title": "HistorySG — M1 Singapore Fringe Festival debuts",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general-public",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/2000",
+    "kind": "government-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-jemaah-islamiyah-arrests",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Operation against Jemaah Islamiyah in Singapore begins",
+    "local": ""
+   },
+   "date": {
+    "start": 2001,
+    "end": 2002,
+    "precision": "year",
+    "display": "8 December 2001 – September 2002"
+   },
+   "location": [
+    "Singapore; investigations extending to Afghanistan, the Philippines and Indonesia"
+   ],
+   "actors": [
+    "Internal Security Department (ISD)",
+    "Mohammad Aslam bin Yar Ali Khan",
+    "Jemaah Islamiyah (JI)"
+   ],
+   "summary_as_taught": "After 9/11, a tip-off led the Internal Security Department to a Singaporean who claimed ties to Osama bin Laden; ISD uncovered a local cell of Jemaah Islamiyah preparing truck-bomb and sabotage attacks on US assets, the MRT and Changi Airport. Between December 2001 and September 2002, 31 people were detained under the Internal Security Act; reconnaissance tapes and an ammonium-nitrate purchase were intercepted before any attack could be carried out on Singaporean soil.",
+   "quote": {
+    "text": "This same videotape, some handwritten documents in Arabic and sketch maps of Yishun were found among the rubble of the senior AQ leader's home in Afghanistan by US forces.",
+    "translation_en": "",
+    "locator": "Operation against Jemaah Islamiyah in Singapore begins — https://www.nlb.gov.sg/main/article-detail?cmsuuid=90267935-71ef-4829-8faf-f6039a086cda"
+   },
+   "themes": [
+    "endurance"
+   ],
+   "emphasis": 4,
+   "alignment": {
+    "also": [
+     "september-11-2001"
+    ]
+   },
+   "framing_notes": "Told as a security success: Singapore's soil stayed clean while JI bombed Bali, churches in Indonesian cities on Christmas Eve 2000, and Rizal Day Manila in 2000. The detailed planning (reconnaissance of Yishun MRT from 1997, a 17-tonne ammonium-nitrate purchase, six separate plots) is recorded to underscore how close the attacks came. Aslam is named as the entry-point but the institution (ISD) is the protagonist. The article opens explicitly from the September 11 attacks as the tip-off's trigger, making this Singapore's own telling of the post-9/11 security world.",
+   "source": {
+    "title": "2000s Media and Economic Bodies: the Credit Bureau, Economic Restructuring Shares, the Integrated Programme",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general-public",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/2000",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-credit-bureau-singapore",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Establishment of Credit Bureau Singapore",
+    "local": ""
+   },
+   "date": {
+    "start": 2002,
+    "precision": "day",
+    "display": "15 November 2002"
+   },
+   "location": [
+    "Singapore"
+   ],
+   "actors": [
+    "Association of Banks in Singapore (ABS)",
+    "Dun & Bradstreet (DBIC Holdings)",
+    "founding banks (Citibank, UOB, DBS, OCBC, HSBC, ANZ, Maybank, Standard Chartered, American Express)"
+   ],
+   "summary_as_taught": "A centralised credit-information bureau — owned by the Association of Banks in Singapore and Dun & Bradstreet — was launched on 15 November 2002 as a risk-management tool: lenders could now see a borrower's repayment history, defaults and bankruptcy record instead of relying on informally shared notes. The chapter notes the scheme's long gestation — first proposed by the Monetary Authority of Singapore in 1977, but shelved when banks feared customers would object to the loss of financial privacy.",
+   "quote": {
+    "text": "The idea of establishing a credit information bureau in Singapore was first proposed by the Monetary Authority of Singapore (MAS) in 1977.",
+    "translation_en": "",
+    "locator": "Establishment of Credit Bureau Singapore — https://www.nlb.gov.sg/main/article-detail?cmsuuid=7eea4d8b-a753-48fb-bf06-9c5cdfcbe3fd"
+   },
+   "themes": [
+    "state-building"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Told as a quiet institutional achievement, with privacy safeguards foregrounded (no addresses, salary or net worth collected; access restricted to participating institutions; Banking Act prohibition on disclosure). The 25-year delay between MAS's 1977 proposal and the 2002 launch is taught as the moment banks overcame their reluctance to share customer data.",
+   "source": {
+    "title": "2000s Media and Economic Bodies: the Credit Bureau, Economic Restructuring Shares, the Integrated Programme",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general-public",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/2000",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-economic-restructuring-shares",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "First lot of Economic Restructuring Shares is given out",
+    "local": ""
+   },
+   "date": {
+    "start": 2002,
+    "end": 2008,
+    "precision": "year",
+    "display": "3 May 2002 (announced); 2003–2008 (disbursed)"
+   },
+   "location": [
+    "Singapore"
+   ],
+   "actors": [
+    "Deputy Prime Minister Lee Hsien Loong",
+    "Singapore citizens",
+    "Inland Revenue Authority of Singapore (IRAS)"
+   ],
+   "summary_as_taught": "On 3 May 2002 Deputy Prime Minister Lee Hsien Loong announced a S$3.6-billion Economic Restructuring Shares (ERS) scheme to help Singaporeans absorb the GST increase from 3% to 5% over 2003–04. Each share was worth S$1 and yielded annual dividends for five years (2004–2008); the quantum given to each citizen was tiered by the annual value of their home — S$600 to S$1,400 — and could be encashed or held for tax-free bonus shares.",
+   "quote": {
+    "text": "On 3 May 2002, then Deputy Prime Minister Lee Hsien Loong announced that a S$3.6-billion Economic Restructuring Shares (ERS) scheme would be implemented to help Singaporeans cope with increases in the Goods and Services Tax (GST) for at least five years.",
+    "translation_en": "",
+    "locator": "First lot of Economic Restructuring Shares is given out — https://www.nlb.gov.sg/main/article-detail?cmsuuid=5f4beadf-9982-4a86-870b-cda5cc8641f7"
+   },
+   "themes": [
+    "common-life"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Told as a calibrated transfer payment: every adult citizen with at least S$50 of CPF contributions in 2002 received shares, with the size pegged to the annual value of their home — a tiered citizen dividend built around the asset Singaporeans actually own. The chapter notes the final 10.7% bonus paid on 1 March 2008, tying the ERS into the larger New Singapore Shares / GST Offset Package policy frame — a precedent scheme covered in a separate unit of this lane.",
+   "source": {
+    "title": "2000s Media and Economic Bodies: the Credit Bureau, Economic Restructuring Shares, the Integrated Programme",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general-public",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/2000",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-integrated-programme",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Integrated Programme (IP) is announced",
+    "local": ""
+   },
+   "date": {
+    "start": 2002,
+    "precision": "day",
+    "display": "30 December 2002"
+   },
+   "location": [
+    "Singapore"
+   ],
+   "actors": [
+    "Minister for Education Teo Chee Hean",
+    "Hwa Chong Institution",
+    "Raffles Institution",
+    "National Junior College",
+    "Anglo-Chinese School (Independent)"
+   ],
+   "summary_as_taught": "Education Minister Teo Chee Hean announced at the fifth Principals' Appointment Ceremony on 30 December 2002 a six-year through-train programme allowing top secondary students to skip the GCE 'O' Level examination and proceed directly to the 'A' Level or the International Baccalaureate. Four school families were approved to run the IP from 2004 — Hwa Chong, Raffles, National Junior College and Anglo-Chinese School (Independent) — targeting the top 10% of each cohort.",
+   "quote": {
+    "text": "Targeting the top 10 percent of the cohort, it was envisioned that such \"through-train\" education would allow better use of curriculum time to immerse students in broader learning experiences that would develop their creativity, critical thinking, intellectual curiosity and leadership skills.",
+    "translation_en": "",
+    "locator": "Integrated Programme (IP) is announced — https://www.nlb.gov.sg/main/article-detail?cmsuuid=d0420404-d15f-43d5-bc74-48ac95254c06"
+   },
+   "themes": [
+    "reform",
+    "knowledge-quest"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter frames the IP as the central structural outcome of the 2002 upper-secondary and JC review, with the creativity/critical-thinking/intellectual-curiosity/leadership quartet presented as the curriculum intent. The 'top 10 percent' targeting is taught as a deliberate choice for differentiated pathways rather than a quietly elitist one. The list of schools later joining the IP is reproduced at length, emphasising expansion.",
+   "source": {
+    "title": "2000s Media and Economic Bodies: the Credit Bureau, Economic Restructuring Shares, the Integrated Programme",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general-public",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/2000",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
+  },
+  {
+   "id": "sg-remaking-singapore-committee",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Remaking Singapore Committee is formed",
+    "local": ""
+   },
+   "date": {
+    "start": 2002,
+    "end": 2003,
+    "precision": "year",
+    "display": "14 February 2002 (formed); June 2003 (report submitted)"
+   },
+   "location": [
+    "Singapore"
+   ],
+   "actors": [
+    "Vivian Balakrishnan",
+    "Prime Minister Goh Chok Tong"
+   ],
+   "summary_as_taught": "Chaired by then Minister of State Vivian Balakrishnan and seeded by PM Goh Chok Tong's 2001 New Year Message, the Remaking Singapore Committee was set up on 14 February 2002 to steer Singaporeans away from the 'five Cs' — careers, condos, clubs, credit cards and cars — and towards a softer social fabric. Its June 2003 report, Changing Mindsets, Deepening Relationships, organised proposals under four 'Home' themes: A Home for All Singaporeans, A Home Owned, A Home for All Seasons and A Home to Cherish.",
+   "quote": {
+    "text": "The focus of the committee was to recommend a new order that would steer Singaporeans away from the \"five Cs\" – careers, condos, clubs, credit cards and cars – commonly equated with the Singapore Dream.",
+    "translation_en": "",
+    "locator": "Remaking Singapore Committee is formed — https://www.nlb.gov.sg/main/article-detail?cmsuuid=17594f70-1a95-4ea8-b209-02104059a140"
+   },
+   "themes": [
+    "reform",
+    "looking-inward"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter's emotional peak: a state-led self-critique of materialism, with the 'five Cs' named as a Singapore Dream to be transcended rather than achieved. The sub-committee naming — 'Beyond Careers', 'Beyond Condos', 'Beyond Clubs', 'Beyond Credit Cards', 'Beyond Cars' — is reproduced at length, treating the cultural re-orientation as the visible product. The four-Home report architecture (a country imagined as something to live in, not just invest in) is given prominence, and the chapter notes most proposals were accepted. The committee is explicitly framed as a social/political counterpart to the Economic Review Committee, balancing economic strategy with national values.",
+   "source": {
+    "title": "2000s Media and Economic Bodies: the Credit Bureau, Economic Restructuring Shares, the Integrated Programme",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general-public",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/2000",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-lee-hsien-loong-pm",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Lee Hsien Loong becomes prime minister of Singapore",
+    "local": ""
+   },
+   "date": {
+    "start": 2004,
+    "precision": "day",
+    "display": "12 August 2004"
+   },
+   "location": [
+    "Istana, Singapore"
+   ],
+   "actors": [
+    "Lee Hsien Loong",
+    "Goh Chok Tong",
+    "Chief Justice Yong Pung How"
+   ],
+   "summary_as_taught": "Lee Hsien Loong was sworn in as Singapore's third prime minister on 12 August 2004, taking over from Goh Chok Tong. An MP since 1984, Lee had served as Minister for Trade and Industry, Deputy Prime Minister, chairman of the Monetary Authority of Singapore and chairman of the 2001 Economic Review Committee before assuming the premiership. The outdoor swearing-in at the Istana, with 1,400 invited guests, was a planned transition; his speech pledged to be a PM for Singaporeans of every ethnic, religious and social background, with extra attention to the young and the less fortunate.",
+   "quote": {
+    "text": "He also pledged in the speech to be a prime minister for Singaporeans of different ethnic, religious and social backgrounds, and pay extra attention to the needs of the younger generation Singaporeans as well as the less fortunate.",
+    "translation_en": "",
+    "locator": "Lee Hsien Loong becomes prime minister of Singapore — https://www.nlb.gov.sg/main/article-detail?cmsuuid=e65f9022-dcfc-4ee7-8049-ae2784b58d45"
+   },
+   "themes": [],
+   "emphasis": 4,
+   "framing_notes": "The chapter tells the transition as continuity: Lee's committee chairmanships (1985 Economic Committee, 2001 Economic Review Committee) are framed as rehearsal for the premiership. Continuity of party leadership under the PAP — Lee's 2006 and 2011 general-election wins — closes the article. Stress: institutional preparation over individual charisma. No theme fits cleanly from the vocabulary — a leadership-transition event, not a spirit-attaching one.",
+   "source": {
+    "title": "2000s Media and Economic Bodies: the Credit Bureau, Economic Restructuring Shares, the Integrated Programme",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general-public",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/2000",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-ussfta-signed",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Singapore signs Free Trade Agreement with the United States"
+   },
+   "date": {
+    "start": 2003,
+    "end": 2004,
+    "precision": "day",
+    "display": "Signed 6 May 2003; entered into force 1 January 2004"
+   },
+   "location": [
+    "The White House, Washington D.C."
+   ],
+   "actors": [
+    "Goh Chok Tong (Prime Minister of Singapore)",
+    "George W. Bush (President of the United States)"
+   ],
+   "summary_as_taught": "The historic US-Singapore Free Trade Agreement (USSFTA) was signed by Prime Minister Goh Chok Tong and President George W. Bush at the White House on 6 May 2003 — the first FTA the United States had signed with any Asian country, concluded after more than two years of negotiation begun in November 2000. With bilateral trade between the two countries having fallen from S$67.7 billion in 2001 to S$62.5 billion in 2002, the USSFTA removed US tariffs on Singapore goods (saving Singapore firms an estimated US$200-300 million a year), opened the way for US banks such as Citibank to expand their branch networks in Singapore, and strengthened intellectual-property enforcement. Talks were held up by whether Singapore could retain the right to impose capital controls in a financial emergency; a compromise on that issue cleared the way for the agreement, approved by the US House and Senate on 25 July and 1 August 2003 respectively, to take effect on 1 January 2004.",
+   "quote": {
+    "text": "The USSFTA was a landmark deal as it was the first FTA that the United States (US) had signed with an Asian country.",
+    "translation_en": "",
+    "locator": "Singapore signs Free Trade Agreement with the United States — https://www.nlb.gov.sg/main/article-detail?cmsuuid=9f328cfb-06c7-464b-b008-ee6b46e0497d"
+   },
+   "themes": [
+    "one-earth",
+    "state-building"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Told as a diplomatic and economic breakthrough: the 'first FTA...with an Asian country' framing positions Singapore as trailblazer rather than one of many bilateral partners. The article is candid about why the deal took over two years — a genuine sovereignty dispute over capital controls — rather than presenting the negotiation as friction-free. The declining 2001-2002 trade figures are given as the deal's rationale, and the concrete tariff savings (US$200-300 million annually) anchor the benefit in a number rather than in rhetoric alone. Restored at Tier-3 — omitted by the primary drafter; this and Singapore's separate first-ever bilateral FTA (with New Zealand, ANZSCEP, 2000, taught in a different unit of this lane) were BOTH skipped across two different units in this expansion pass — a systemic gap in the lane's landmark-trade-agreement coverage worth flagging.",
+   "source": {
+    "title": "2000s Media and Economic Bodies: the Credit Bureau, Economic Restructuring Shares, the Integrated Programme",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general-public",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/2000",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-arts-house-opens",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "The Arts House opens in the former Parliament House"
+   },
+   "date": {
+    "start": 2004,
+    "precision": "day",
+    "display": "26 March 2004"
+   },
+   "location": [
+    "The Arts House, 1 Old Parliament Lane, Singapore"
+   ],
+   "actors": [
+    "Elizabeth Choy (WWII heroine; officiated the opening)",
+    "George D. Coleman (original 1827 architect)",
+    "Arts House Limited"
+   ],
+   "summary_as_taught": "Singapore's oldest government building — designed in 1827 by architect George D. Coleman as a residence for Scottish merchant John Argyle Maxwell, but leased instead to the colonial government as a courthouse from the start — was refurbished at a cost of S$15.8 million into a multidisciplinary arts and heritage centre, The Arts House, over three years and officially opened by World War II heroine Elizabeth Choy on 26 March 2004. In between, the building served as the Supreme Court (1875-1939), a storehouse after WWII, the Legislative Assembly's Assembly House from 1954, and Parliament House from 1965 until 1999, when it was vacated for a new Parliament building; it was gazetted a national monument in 1992. The refurbishment preserved the façade, staircase and parliamentary chamber while adding a 75-seat film theatrette, a 120-seat black box, a 150-seat concert chamber, galleries and rehearsal studios, earning the Urban Redevelopment Authority's Architectural Heritage Award in 2004. The Arts House, together with the Goodman Arts Centre and Aliwal Arts Centre, is managed by Arts House Limited, which also organises the Singapore International Festival of Arts.",
+   "quote": {
+    "text": "It was officially opened by World War II heroine Elizabeth Choy on 26 March 2004.",
+    "translation_en": "",
+    "locator": "Opening of The Arts House — https://www.nlb.gov.sg/main/article-detail?cmsuuid=39c23dc2-b6b6-416e-814b-ba558864bce5"
+   },
+   "themes": [
+    "art-soul",
+    "builders"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Told as a building's biography spanning nearly the whole arc of Singapore's history under one roof: colonial courthouse, wartime storehouse, the seat of the Legislative Assembly and then Parliament, and finally an arts centre — with the choice of a WWII heroine (Elizabeth Choy, held and interrogated by the Japanese military police for aiding prisoners of war) to open it, linking the building's civic past to its cultural future. The gazetting as a national monument (1992) and the careful preservation of original fixtures are presented as continuity, not rupture, even as the building's function changes completely. Restored at Tier-3 — omitted by the primary drafter; the deepest historical through-line of any article skipped in this unit, spanning from the lane's colonial-founding units through WWII and self-government to the present-day arts-institutions story this unit is named for.",
+   "source": {
+    "title": "2000s Media and Economic Bodies: the Credit Bureau, Economic Restructuring Shares, the Integrated Programme",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general-public",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/2000",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-jurong-island-opens",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Jurong Island is officially opened",
+    "local": "Jurong Island"
+   },
+   "date": {
+    "start": 2000,
+    "precision": "day",
+    "display": "14 October 2000"
+   },
+   "location": [
+    "Jurong Island, Singapore (reclaimed from Pulau Seraya, Pulau Ayer Merbau, Pulau Sakra, Pulau Pesek Kecil, Pulau Pesek, Pulau Ayer Chawan and Pulau Merlimau)"
+   ],
+   "actors": [
+    "Goh Chok Tong (Prime Minister)",
+    "Economic Development Board",
+    "Jurong Town Corporation (JTC)"
+   ],
+   "summary_as_taught": "Seven southern islands were reclaimed into one Jurong Island through a project conceived in the 1980s and led by the Jurong Town Corporation. By October 2000, S$7 billion had been invested across three phases of reclamation, and the island was already home to some 60 petroleum, petrochemical and specialty chemical companies with S$20 billion in combined assets. On 14 October 2000, Prime Minister Goh Chok Tong officially opened the island, congratulating the EDB and JTC on a 'Herculean achievement' of ingenuity, synergy and economies of scale for tenants. The government's vision was for Jurong Island to become a premier regional chemical hub, reducing the economy's dependence on electronics manufacturing. By 2010 the island was expected to accommodate 150 companies with investments of S$40 billion and to employ some 15,000 people.",
+   "quote": {
+    "text": "In his speech, Goh congratulated the EDB and JTC on the \"Herculean achievement\", and pointed out that Jurong Island is a good example of ingenuity in creating significant synergy and economies of scale for the tenants, and offering them better value for money.",
+    "translation_en": "",
+    "locator": "Jurong Island is officially opened — https://www.nlb.gov.sg/main/article-detail?cmsuuid=a27a6821-9ee6-45c1-b3d1-0dce19252eed"
+   },
+   "themes": [
+    "builders",
+    "state-building"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter frames the amalgamation of seven islands into one industrial hub as a triumph of long-horizon state planning and engineering will, anchored by the Prime Minister's verbatim 'Herculean achievement' verdict. Softened or absent: the environmental costs of large-scale coastal reclamation, any community displacement, and the volatility of global petrochemical markets. The narrative celebrates the state as the architect of scale economies rather than engaging critics of top-down industrial planning.",
+   "source": {
+    "title": "HistorySG — 2000s Regional and Arts Institutions (era index page)",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general reference",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/2000",
+    "kind": "government-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-compulsory-education-act",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Compulsory Education Act is passed",
+    "local": "Compulsory Education Act 2000"
+   },
+   "date": {
+    "start": 2000,
+    "end": 2003,
+    "precision": "day",
+    "display": "Passed 9 October 2000; effective 1 January 2003"
+   },
+   "location": [
+    "Parliament of Singapore",
+    "national primary schools across Singapore"
+   ],
+   "actors": [
+    "Goh Chok Tong (Prime Minister)",
+    "Aline Wong (Senior Minister of State for Education, chair of the Committee on Compulsory Education)"
+   ],
+   "summary_as_taught": "Following concerns raised in Parliament in October 1999 that some children were missing out on the head start given by schooling, Prime Minister Goh Chok Tong proposed making primary education compulsory. A Committee on Compulsory Education, headed by Senior Minister of State for Education Aline Wong, defined compulsory education as schooling in national schools to prepare children for the knowledge-based economy and to nurture a sense of national identity. The Compulsory Education Act was passed on 9 October 2000 and came into effect on 1 January 2003 for Singapore citizen children born after 1 January 1996, making six years of national primary schooling mandatory. Parents who failed to comply after counselling could be fined up to $5,000, jailed for up to 12 months, or both; exemptions were carved out for special-needs schools, the six madrasahs, San Yu Adventist School and home-schooling.",
+   "quote": {
+    "text": "At the time, it was reported that 1,500 children, or about 3 percent of the age cohort, were not enrolled in national primary schools.",
+    "translation_en": "",
+    "locator": "Compulsory Education Act is passed — https://www.nlb.gov.sg/main/article-detail?cmsuuid=6668d338-1cf6-42a6-be5d-220b02a1faca"
+   },
+   "themes": [
+    "state-building"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The chapter frames the Act around an inclusion story — bringing the 1,500 unenrolled children into the national system — rather than around its penal provisions, even though fines and jail terms are detailed. National identity and preparation for a knowledge-based economy are named as the explicit purposes, signalling that schooling is taught here as state-forging, not just learning. The exemptions (madrasahs, special-needs schools, San Yu Adventist, home-schooling) are listed matter-of-factly, with no discussion of the boundary between state and faith-based schooling.",
+   "source": {
+    "title": "HistorySG — 2000s Regional and Arts Institutions (era index page)",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general reference",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/2000",
+    "kind": "government-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-2001-general-election",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "2001 Parliamentary General Election",
+    "local": "2001 Parliamentary General Election"
+   },
+   "date": {
+    "start": 2001,
+    "precision": "day",
+    "display": "3 November 2001"
+   },
+   "location": [
+    "Singapore"
+   ],
+   "actors": [
+    "People's Action Party (PAP)",
+    "Goh Chok Tong (Prime Minister)",
+    "Singapore Democratic Alliance",
+    "Singapore Democratic Party",
+    "Workers' Party",
+    "Chiam See Tong (SDA, Potong Pasir)",
+    "Low Thia Kiang (WP, Hougang)"
+   ],
+   "summary_as_taught": "The 2001 general election was held on 3 November 2001 to elect 84 members of parliament, of whom 74 came from 14 Group Representation Constituencies. It was called amid a global economic recession and rising security concerns in the wake of September 11, and through its slogan 'A People United' the PAP urged Singaporeans to remain cohesive and united at a time of uncertainty while reminding voters of its record since 1965. Walkovers returned the PAP to power on nomination day in 55 of 84 seats, and the party went on to capture 82 of 84 seats with 75.3 percent of valid votes — a swing of 10.3 percentage points over 1997. Chiam See Tong and Low Thia Kiang retained Potong Pasir and Hougang respectively; Steve Chia was appointed a Non-constituency MP. The article notes that this was Goh Chok Tong's last election as prime minister before he handed the premiership to Lee Hsien Loong in August 2004.",
+   "quote": {
+    "text": "Through its campaign slogan, \"A People United\", the PAP called on Singaporeans to remain cohesive and united at a time of uncertainty.",
+    "translation_en": "",
+    "locator": "2001 Parliamentary General Election — https://www.nlb.gov.sg/main/article-detail?cmsuuid=cfe3a6c8-baec-4293-b8b9-ac48f30e023d"
+   },
+   "themes": [
+    "popular-sovereignty"
+   ],
+   "emphasis": 3,
+   "alignment": {
+    "also": [
+     "september-11-2001"
+    ]
+   },
+   "framing_notes": "The chapter's framing emphasises the landslide as a rallying response to external shocks (recession, post-9/11 anxiety) and a renewal of the post-1965 governing compact. The walkovers in 55 of 84 seats — meaning nearly two-thirds of seats were decided before polling day — are noted but not interrogated as a feature of the electoral system. The handover from Goh to Lee Hsien Loong in 2004 is recorded here in passing as historical context, anchoring the 2001 result as the end of one premiership. The election's own campaign is explicitly dated to the September 11 attacks' immediate aftermath.",
+   "source": {
+    "title": "HistorySG — 2000s Regional and Arts Institutions (era index page)",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general reference",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/2000",
+    "kind": "government-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-economic-review-committee",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Establishment of the Economic Review Committee",
+    "local": "Economic Review Committee"
+   },
+   "date": {
+    "start": 2001,
+    "end": 2003,
+    "precision": "day",
+    "display": "Announced 14 October 2001; established 3 December 2001; report published 6 February 2003"
+   },
+   "location": [
+    "Nanyang Polytechnic (announcement); Singapore (committee work)"
+   ],
+   "actors": [
+    "Goh Chok Tong (Prime Minister)",
+    "Lee Hsien Loong (Deputy Prime Minister, committee chair)",
+    "Economic Review Committee (ministers, academics, union leaders, private-sector representatives)"
+   ],
+   "summary_as_taught": "Speaking at Nanyang Polytechnic on 14 October 2001, Prime Minister Goh Chok Tong announced the formation of a committee to draw up a blueprint for restructuring Singapore's economy, citing the most severe challenges since 1965 and three threats — security, social cohesion, and livelihoods and jobs. The Economic Review Committee was officially established on 3 December 2001 under Deputy Prime Minister Lee Hsien Loong, with 20 members drawn from government, academia, unions and the private sector, and seven sub-committees covering taxation and the CPF system, entrepreneurship and internationalisation, human capital, manufacturing, services, domestic enterprises and the impact of restructuring. After about nine months of work, the 199-page final report, titled 'New Challenges, Fresh Goals: Towards a Dynamic Global City', was published on 6 February 2003. It identified five key priorities: expand external ties; stay competitive and flexible; encourage entrepreneurship in a knowledge economy; promote both manufacturing and services; and develop Singapore's people.",
+   "quote": {
+    "text": "He explained that the challenges Singapore was facing at the time were the most severe since 1965 and cited three threats to Singapore: security, social cohesion, and livelihoods and jobs.",
+    "translation_en": "",
+    "locator": "Establishment of the Economic Review Committee — https://www.nlb.gov.sg/main/article-detail?cmsuuid=459b32e3-35c3-4112-9042-94aaa9c13057"
+   },
+   "themes": [
+    "reform",
+    "state-building"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter frames the recession-era response as a calm, technocratic master-plan — ministers, academics and union leaders around one table, a 199-page blueprint with named priorities. The 'most severe since 1965' framing recasts the downturn as a generational test, but specific recession indicators (unemployment, GDP contraction) are not foregrounded in this article; the emphasis is on the committee and its report, not the hardship. Several earlier recommendations, including the tax and CPF revamps, are noted as already implemented, signalling state capacity to deliver reform in stages.",
+   "source": {
+    "title": "HistorySG — 2000s Regional and Arts Institutions (era index page)",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general reference",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/2000",
+    "kind": "government-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-esplanade-opens",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Esplanade – Theatres on the Bay opens",
+    "local": "Esplanade – Theatres on the Bay"
+   },
+   "date": {
+    "start": 2002,
+    "precision": "day",
+    "display": "12 October 2002"
+   },
+   "location": [
+    "Esplanade – Theatres on the Bay, Singapore (Marina Bay waterfront)"
+   ],
+   "actors": [
+    "S R Nathan (President of Singapore)",
+    "Singapore Pools",
+    "Singapore Totalisator Board",
+    "Advisory Council on Culture and the Arts",
+    "George Yeo (Minister for Information and the Arts, 1994 unveiling)"
+   ],
+   "summary_as_taught": "Esplanade – Theatres on the Bay is presented as the culmination of more than twenty years of planning: an arts centre first recommended in 1989, with the Singapore Arts Centre Co set up in 1992 to drive the project and the architectural design and official name unveiled by Minister George Yeo in July 1994. After groundbreaking on 11 August 1996 and roughly six years of construction funded by Singapore Pools and the Singapore Totalisator Board at a cost of S$600 million, the centre was officially opened by President S R Nathan on 12 October 2002. The opening festival ran 23 days, with 1,300 artists from 22 countries and over 600 performances that drew more than one million visitors. The building's four venues (a 2,000-seat theatre, a 1,600-seat concert hall, a 200-seat studio and a 250-seat recital studio) sit under triangular aluminium-clad domes that have earned the centre the popular nickname 'The Durian', and the chapter concludes by calling the Esplanade 'truly one of Singapore's greatest icons'.",
+   "quote": {
+    "text": "The building is popularly referred to as \"The Durian\" due to the triangular, aluminum sunshade cladding on the two domes, which vaguely resemble durians husks.",
+    "translation_en": "",
+    "locator": "Esplanade – Theatres on the Bay opens — https://www.nlb.gov.sg/main/article-detail?cmsuuid=8ba459a5-e180-4c42-945e-f0c9da12b5fb"
+   },
+   "themes": [
+    "builders",
+    "art-soul"
+   ],
+   "emphasis": 5,
+   "framing_notes": "This is the chapter's emotional peak: the only article that reaches for the register of national icon ('It is truly one of Singapore's greatest icons'). The Durian nickname — folk etymology that turned a contested architectural choice into a national mascot — is foregrounded, suggesting a textbook that wants the building remembered as belonging to ordinary Singaporeans, not just to arts administrators. The funding source (lottery and totalisator boards) is recorded without comment, an interesting choice given how unusual that funding mix is for a flagship cultural institution elsewhere. Twenty years of planning are compressed into a success story; debates about the architecture, cost or alternative sites are absent.",
+   "source": {
+    "title": "HistorySG — 2000s Regional and Arts Institutions (era index page)",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general reference",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/2000",
+    "kind": "government-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-asean-charter",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "ASEAN Charter comes into force",
+    "local": "ASEAN Charter"
+   },
+   "date": {
+    "start": 2008,
+    "precision": "day",
+    "display": "15 December 2008"
+   },
+   "location": [
+    "ASEAN (regional); Singapore's drafting role via the Eminent Persons Group and High Level Task Force"
+   ],
+   "actors": [
+    "Abdullah Badawi (Malaysian Prime Minister, proposer in 2004)",
+    "S. Jayakumar (Singapore's then-Deputy Prime Minister, Eminent Persons Group)",
+    "Tommy Koh (Singapore's Ambassador-at-Large, High Level Task Force)"
+   ],
+   "summary_as_taught": "The ASEAN Charter is presented as the legal and institutional framework for ASEAN, codifying rules and principles, the organisational structure, and the grouping's purposes — preserving regional peace and stability, enhancing political, security, economic and socio-cultural cooperation, and narrowing the development gap among members. The idea was first proposed by Malaysian Prime Minister Abdullah Badawi in 2004; an Eminent Persons Group comprising senior officials from each ASEAN member state was appointed in December 2005 to draw up the framework, with Singapore represented by then-Deputy Prime Minister S. Jayakumar. Based on the EPG's recommendation, a High Level Task Force that included Singapore's Ambassador-at-Large Tommy Koh drafted the charter, which was completed in October 2007. The charter came into force on 15 December 2008, transforming ASEAN from what the chapter calls a 'loosely organised regional body' into a 'rule-governed international organisation' — a status shift the article traces from ASEAN's informal 1967 origins and 1975 secretariat through to formal treaty status.",
+   "quote": {
+    "text": "The ASEAN Charter is a significant document as it transformed ASEAN from a loosely organised regional body to a rule-governed international organisation.",
+    "translation_en": "",
+    "locator": "ASEAN Charter comes into force — https://www.nlb.gov.sg/main/article-detail?cmsuuid=c9c9cf89-ad36-46dc-901f-5d7b8b2d0941"
+   },
+   "themes": [
+    "one-earth",
+    "rule-of-law",
+    "state-building"
+   ],
+   "emphasis": 4,
+   "framing_notes": "A regional-international event is taught here through a Singapore lens: Jayakumar's role on the EPG and Tommy Koh's on the High Level Task Force are the only Singapore names foregrounded in the drafting process, positioning Singapore as an architect rather than a recipient of the new framework. The chapter softens or omits the long delays (proposed 2004, drafted 2007, in force 2008) and the well-known difficulties ASEAN members had agreeing on human-rights and dispute-settlement language. The transformation framing — 'loosely organised' to 'rule-governed' — is presented as a clean institutional upgrade rather than a contested political compromise.",
+   "source": {
+    "title": "HistorySG — 2000s Regional and Arts Institutions (era index page)",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general reference",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/2000",
+    "kind": "government-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-astar-renamed",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "National Science and Technology Board is renamed A*STAR"
+   },
+   "date": {
+    "start": 2002,
+    "precision": "day",
+    "display": "5 January 2002 (renamed); Boon Swan Foo appointed 4 January 2002"
+   },
+   "location": [
+    "Singapore"
+   ],
+   "actors": [
+    "Boon Swan Foo (managing director)",
+    "National Science and Technology Board (predecessor)"
+   ],
+   "summary_as_taught": "A*STAR's predecessor, the National Science and Technology Board, had been formed by an Act of Parliament in November 1990. On 5 January 2002 it was announced that the board had been reorganised and renamed the Agency for Science, Technology and Research (A*STAR), with a mandate to develop science, engineering and biomedicine in Singapore. Boon Swan Foo was appointed managing director on 4 January 2002 to promote scientific research and nurture talent. Established with an initial budget of S$7 billion over five years, A*STAR comprised four divisions: the Biomedical Research Council (developing public-sector research and talent in the biomedical sciences), the Science and Engineering Research Council (an umbrella body for the physical sciences and engineering institutes supporting electronics, communications, chemicals and general engineering manufacturing), Exploit Technologies Pte Ltd (A*STAR's wholly-owned commercial arm for intellectual property and technology transfer), and a corporate planning and administration division.",
+   "quote": {
+    "text": "The main focus of the agency was to develop the fields of science, engineering and biomedicine in Singapore.",
+    "translation_en": "",
+    "locator": "National Science and Technology Board is renamed A*STAR — https://www.nlb.gov.sg/main/article-detail?cmsuuid=ff47d47a-ef55-4fdd-8c01-45f89767b6ac"
+   },
+   "themes": [
+    "knowledge-quest",
+    "state-building"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Told as an institutional rebranding with real budgetary and structural teeth: the S$7-billion five-year budget and four-division architecture (biomedical research, physical-science/engineering, commercial technology-transfer, administration) are given in full, framing the renaming as a substantive reorganisation of the national research mission, not a name change alone. The predecessor board's own 1990 founding is compressed to a single sentence — the emphasis is entirely on A*STAR's expanded institutional shape. Restored at Tier-3: this article is EXPLICITLY named in the unit's own title ('the ASEAN Charter, the Esplanade, A*STAR's renaming') yet was skipped entirely by the primary drafter — the most direct title-promised omission found in this audit batch.",
+   "source": {
+    "title": "HistorySG — 2000s Regional and Arts Institutions (era index page)",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general reference",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/2000",
+    "kind": "government-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-renaissance-city-report",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Renaissance City Report charts Singapore's arts and culture policy"
+   },
+   "date": {
+    "start": 2000,
+    "precision": "day",
+    "display": "9 March 2000"
+   },
+   "location": [
+    "Parliament of Singapore"
+   ],
+   "actors": [
+    "Lee Yock Suan (Minister for Information and the Arts)",
+    "Advisory Council on Culture and the Arts"
+   ],
+   "summary_as_taught": "The Renaissance City Report, or Renaissance City Plan (RCP), was accepted by the government and unveiled in parliament by Minister for Information and the Arts Lee Yock Suan on 9 March 2000, setting out two objectives: establishing Singapore as a global arts city for creative, knowledge-based industries and talent, and strengthening national identity through a shared appreciation of heritage. Reviewing progress since the Advisory Council on Culture and the Arts' 1989 study — which had recommended founding the National Arts Council, National Heritage Board, National Library Board, the Singapore Art Museum, the Asian Civilisations Museum and Esplanade – Theatres on the Bay — the report judged the sector's 'hardware' already in place and identified 'software' (support for artists, production and appreciation) as the next phase, benchmarking Singapore against New York, London, Hong Kong, Melbourne and Glasgow. Six strategies were proposed: develop a strong arts and cultural base; develop flagship and major arts companies; recognise and groom talent; provide good infrastructure and facilities; go international; and develop an arts and cultural 'renaissance' economy — backed by S$50 million over five years on top of normal arts funding.",
+   "quote": {
+    "text": "Noting that the \"hardware\" for arts and culture was already in place, the RCP identified the \"software\" aspect as the next phase of growth for the arts in Singapore.",
+    "translation_en": "",
+    "locator": "Renaissance City Report is issued — https://www.nlb.gov.sg/main/article-detail?cmsuuid=d0504b41-06f4-4f4b-80d2-f7d84aa2086d"
+   },
+   "themes": [
+    "art-soul",
+    "state-building"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Told as a policy sequel: the report explicitly measures itself against the 1989 Advisory Council study, crediting that study's recommendations for creating the very institutions (the NAC, National Heritage Board, National Library Board, the museums, the Esplanade) another article in this unit celebrates individually. The 'hardware'/'software' metaphor lets the chapter claim past success while asking for more — Singapore has built the buildings, now it must grow the art. Restored at Tier-3 — omitted by the primary drafter, despite being a direct match for the unit's own 'arts institutions' framing and naming the origin of the Esplanade this same unit already covers.",
+   "source": {
+    "title": "HistorySG — 2000s Regional and Arts Institutions (era index page)",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general reference",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/2000",
+    "kind": "government-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-anzscep-signed",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Singapore signs its first bilateral Free Trade Agreement, with New Zealand"
+   },
+   "date": {
+    "start": 2000,
+    "end": 2001,
+    "precision": "day",
+    "display": "Signed 14 November 2000; entered into force 1 January 2001"
+   },
+   "location": [
+    "Singapore"
+   ],
+   "actors": [
+    "Goh Chok Tong (Prime Minister of Singapore)",
+    "Helen Clark (Prime Minister of New Zealand)"
+   ],
+   "summary_as_taught": "The Agreement between New Zealand and Singapore on a Closer Economic Partnership (ANZSCEP) — Singapore's first bilateral free trade agreement with an individual country — was signed by Prime Minister Goh Chok Tong and New Zealand Prime Minister Helen Clark in Singapore on 14 November 2000, concluding six rounds of negotiations that began on the sidelines of the September 1999 APEC Leaders' Summit in Auckland. The agreement eliminated tariffs on goods traded between the two countries, liberalised trade in services from engineering to financial services, opened a single government-procurement market, and — through a Mutual Recognition Agreement — ended double-testing of electrical and electronic equipment exported between the two countries. Three months after the FTA took effect on 1 January 2001, bilateral trade had risen 35 percent year-on-year, led by a 54 percent jump in Singapore's exports to New Zealand.",
+   "quote": {
+    "text": "The Agreement between New Zealand and Singapore on a Closer Economic Partnership (ANZSCEP) is Singapore's first bilateral free trade agreement (FTA) signed with an individual country.",
+    "translation_en": "",
+    "locator": "Singapore signs Free Trade Agreement with New Zealand — https://www.nlb.gov.sg/main/article-detail?cmsuuid=28103507-b5a4-4f14-8835-583b01e9acd9"
+   },
+   "themes": [
+    "one-earth"
+   ],
+   "emphasis": 3,
+   "framing_notes": "Told as a template-setting first: the chapter's own label — 'Singapore's first bilateral free trade agreement...with an individual country' — reads as a foundational claim the corpus can trace forward, since this agreement predates the US FTA (2003, taught in a different unit of this lane) by nearly three years. Concrete post-agreement trade figures (35 percent bilateral growth within three months) are used as proof of concept rather than aspiration. Restored at Tier-3 — omitted by the primary drafter; this and Singapore's other landmark bilateral FTA (with the United States, USSFTA, 2003) were BOTH skipped across two different units in this expansion pass.",
+   "source": {
+    "title": "HistorySG — 2000s Regional and Arts Institutions (era index page)",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general reference",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/2000",
+    "kind": "government-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-2008-recession",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "First East Asian country into recession: the 2008 global financial crisis hits Singapore",
+    "local": ""
+   },
+   "date": {
+    "start": 2008,
+    "end": 2009,
+    "precision": "year",
+    "display": "2008–2009"
+   },
+   "location": [
+    "Singapore",
+    "United States (source of crisis)"
+   ],
+   "actors": [
+    "Prime Minister Lee Hsien Loong",
+    "Government Investment Corporation of Singapore (GIC)",
+    "Temasek Holdings",
+    "Development Bank of Singapore (DBS)",
+    "Labour chief Lim Swee Say",
+    "Ministry of Trade and Industry"
+   ],
+   "summary_as_taught": "Singapore was the first East Asian country to fall into recession as the 2008–2009 global financial crisis — headlined by the collapse of Lehman Brothers in September 2008 — rippled east. Massive losses by the sovereign wealth funds GIC and Temasek on US \"toxic assets\" provoked public furore; ordinary citizens who had poured life savings into Minibonds, DBS High Notes 5 and Merrill Lynch Jubilee Series 3 LinkEarner Notes clamoured for redress from banks and brokerages. DBS retrenched 900 staff in November 2008, a move criticised as sudden and pre-emptive by Labour chief Lim Swee Say. The government pledged S$2.9 billion in November 2008 and a further S$20.5 billion Resilience Package in January 2009. By August 2009, Prime Minister Lee Hsien Loong declared \"the worst is over for the Singapore economy\" and that \"the eye of the storm has passed\"; by November the Ministry of Trade and Industry declared the recession effectively over and projected 3–5% growth for 2010 — figures that, the chapter reports, \"defied gloomy predictions made the year before\".",
+   "quote": {
+    "text": "the worst is over for the Singapore economy",
+    "translation_en": "",
+    "locator": "Singapore is first East Asian country to slip into recession — https://www.nlb.gov.sg/main/article-detail?cmsuuid=3cacf256-82cc-4776-b7f8-83757723b502"
+   },
+   "themes": [
+    "endurance",
+    "state-building"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter frames the crisis as weathered better than feared, with Lee's 'the worst is over' as a national morale peak and 2010's 'defied gloomy predictions' as vindication. The Lehman Minibonds fiasco — which ruined ordinary citizens' life savings — is reported as a public clamour but the chapter does not dwell on lasting structural reform or judicial consequences; the DBS retrenchment is described as 'drastic' and 'pre-emptive' but the critical voice (Lim Swee Say) comes from the labour movement, not the political opposition. The framing treats the state's Resilience Package and recovery as the principal story; the human cost of toxic-asset retail products is mentioned but not centred.",
+   "source": {
+    "title": "Into the 2010s: President Tony Tan's election, the Singapore University of Technology and Design, urban farming (web articles, no pagination)",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general-reference",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/2000",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified",
+   "about": [
+    "IN"
+   ]
+  },
+  {
+   "id": "sg-yip-pin-xiu-paralympics-gold",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Yip Pin Xiu wins Singapore's first Paralympics gold medal (Beijing, 2008)",
+    "local": ""
+   },
+   "date": {
+    "start": 2008,
+    "end": 2008,
+    "precision": "day",
+    "display": "15 September 2008"
+   },
+   "location": [
+    "Beijing, China (13th Paralympic Games)",
+    "Kunming, China (high-altitude training)",
+    "Singapore (training base)"
+   ],
+   "actors": [
+    "Yip Pin Xiu",
+    "Singapore Paralympics team",
+    "Singapore Disability Sports Council",
+    "President S. R. Nathan",
+    "Singapore National Paralympic Council"
+   ],
+   "summary_as_taught": "On 15 September 2008, Yip Pin Xiu made sports history by becoming the first Singaporean to win a gold medal at the Paralympic Games. At the 13th games in Beijing, she won the 50-metre backstroke (S3) in 58.75 s after taking an unexpected silver in the 50 m freestyle two days earlier, and set two world records in the heats. Her preparation involved 11 weekly intensive sessions, weight training for core strength, and high-altitude training in Kunming, China, to build breathing capacity. Diagnosed with hereditary sensory-motor neuropathy at age three and wheelchair-bound from age 13, Yip had started swimming at five alongside her able-bodied elder brothers. She received S$100,000 for the gold and S$50,000 for the silver under the Singapore National Paralympic Council Athlete Achievement Awards scheme, the Meritorious Service Medal from President S. R. Nathan, the Her World Young Woman Achiever 2008 title, and in 2010 the Singapore Youth Award (Sports and Adventure) — described as \"Singapore's highest youth accolade\".",
+   "quote": {
+    "text": "On 15 September 2008, Yip Pin Xiu made sports history by becoming the first Singaporean to win a gold medal at the Paralympic Games.",
+    "translation_en": "",
+    "locator": "Yip Pin Xiu wins Singapore's first Paralympics gold medal — https://www.nlb.gov.sg/main/article-detail?cmsuuid=2423bbce-56eb-491d-9f25-bfec6a1a8659"
+   },
+   "themes": [
+    "heroism",
+    "women-rising"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter's emotional peak — a young woman whose personal adversity (hereditary neuropathy, wheelchair from age 13) meets a national first. The framing emphasises disciplined preparation (11 weekly sessions, high-altitude training in Kunming), generational rooting (joining her elder brothers' swimming lessons), and a cascade of official recognition from the cash-prize scheme through the Meritorious Service Medal to the 2010 Singapore Youth Award. Notable softening: the disability is described but the Paralympic category (S3) is left unexplained for a non-specialist reader. The chapter treats Yip as both an individual hero and the face of a milestone the chapter is content to name.",
+   "source": {
+    "title": "Into the 2010s: President Tony Tan's election, the Singapore University of Technology and Design, urban farming (web articles, no pagination)",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general-reference",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/2000",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
+  },
+  {
+   "id": "sg-ioc-session-london-2012-elected",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Singapore hosts the IOC vote that sends the 2012 Olympics to London",
+    "local": ""
+   },
+   "date": {
+    "start": 2005,
+    "end": 2005,
+    "precision": "day",
+    "display": "2–9 July 2005 (vote on 6 July)"
+   },
+   "location": [
+    "Raffles City Convention Centre, Singapore"
+   ],
+   "actors": [
+    "International Olympic Committee (IOC)",
+    "London 2012 bid delegation",
+    "Paris, New York, Moscow, Madrid bid delegations",
+    "Ng Ser Miang (Singapore IOC member)",
+    "Mohd Maliki Osman (then Parliamentary Secretary for Health)"
+   ],
+   "summary_as_taught": "The 117th International Olympic Committee Session was held at the Raffles City Convention Centre from 2 to 9 July 2005 — Singapore having won the right to host three years earlier by beating Guatemala City at the 114th Session in Mexico City. The headline act was the election of the 2012 Summer Olympic host city on 6 July: five shortlisted cities (Paris, New York, Moscow, London, Madrid) each made a 45-minute final presentation; after four rounds of secret ballot London was elected. The session also voted baseball and softball out of the Olympic programme and rejected all five candidate new sports (rugby sevens, golf, karate, roller sports, squash), leaving 26 sports. On 9 July, Singapore's IOC member Ng Ser Miang was elected to the IOC executive board. Parliamentary Secretary Mohd Maliki Osman told parliament the event had \"put Singapore on the world sporting map\" and earned about S$40 million in spin-offs (including S$19 million in tourism receipts) on a S$7 million organising cost.",
+   "quote": {
+    "text": "The IOC Session provided a unique platform to position Singapore as a compelling international hub for international sporting federations and sports-related companies.",
+    "translation_en": "",
+    "locator": "IOC elects host city of 2012 Summer Olympic Games — https://www.nlb.gov.sg/main/article-detail?cmsuuid=08890482-e2dd-4a57-beec-1a677bec5efc"
+   },
+   "themes": [
+    "one-earth"
+   ],
+   "emphasis": 3,
+   "framing_notes": "Framed as Singapore putting itself 'on the world sporting map' rather than as a story about London's win. The chapter's pride objects are the cost-benefit ratio (S$7 million in, S$40 million out), Ng Ser Miang's IOC executive-board seat as continuing legacy, and the soft-power claim of being 'a compelling international hub' for international sporting federations. Notable softening: the four-round London-vs-Paris drama, and the reasons London prevailed, are not told; the dropped sports (baseball, softball) and rejected new sports get brief procedural mention only. Cuba, Brazil, Turkey and Germany's failed bids are listed but not discussed.",
+   "source": {
+    "title": "Into the 2010s: President Tony Tan's election, the Singapore University of Technology and Design, urban farming (web articles, no pagination)",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general-reference",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/2000",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified",
+   "about": [
+    "TR"
+   ]
+  },
+  {
+   "id": "sg-tony-tan-elected-president",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Tony Tan Keng Yam is elected Singapore's seventh president (2011)",
+    "local": ""
+   },
+   "date": {
+    "start": 2011,
+    "end": 2011,
+    "precision": "day",
+    "display": "27 August 2011 (sworn in 1 September 2011)"
+   },
+   "location": [
+    "Singapore"
+   ],
+   "actors": [
+    "Tony Tan Keng Yam",
+    "S. R. Nathan (outgoing president)",
+    "Tan Cheng Bock",
+    "Tan Kin Lian",
+    "Tan Jee Say",
+    "People's Action Party"
+   ],
+   "summary_as_taught": "Tony Tan Keng Yam was elected Singapore's seventh president on 27 August 2011, succeeding S. R. Nathan who had announced on 1 July that he would not seek a third term. The chapter traces Tan's career before politics (University of Singapore lecturer 1964–69, OCBC banking 1969–79), his ministerial tenure (Sembawang MP from 1979; Minister for Finance and Trade and Industry; then Education; then Deputy Prime Minister and Minister for Defence), and his post-government chairmanships at GIC, the National Research Foundation and Singapore Press Holdings — from which he stepped down in July 2011 to contest the presidency. The 2011 election was a four-person contest; Tan Cheng Bock (former PAP MP for Ayer Rajah), Tan Kin Lian (former NTUC Income chief) and Tan Jee Say (former civil servant and ex-SDP member) were the other candidates. The campaign's main theme, the chapter reports, was \"the interpretation of the custodian role of the president\" and whether the holder should adopt a more active political role. Tan won with 35.19% of the vote — just 7,269 votes ahead of Tan Cheng Bock — and was sworn in on 1 September.",
+   "quote": {
+    "text": "the interpretation of the custodian role of the president was the main highlight of the presidential campaign as some of the candidates argued that the president should adopt a more active role in politics.",
+    "translation_en": "",
+    "locator": "Tony Tan Keng Yam is elected president of Singapore — https://www.nlb.gov.sg/main/article-detail?cmsuuid=4323cd08-fb4d-410a-b2d0-c19d2bd5afb1"
+   },
+   "themes": [
+    "popular-sovereignty"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter's frame is institutional and biographical — Tan's career is the spine of the article, with the election itself presented in a single paragraph at the end. Notable framing: the election is presented as a contest over the meaning of the presidency's 'custodian role' (a reserved-election concept from constitutional reform) rather than as a referendum on the People's Action Party. The vote share (35.19%) and the 7,269-vote margin are reported, but the campaign arguments of the three losing candidates are not detailed. Tan's withdrawal from GIC and SPH chairmanships to contest is treated as a procedural rather than politically fraught act. Notable softening: no commentary on the narrow plurality or what it signals about confidence in the elected-presidency institution.",
+   "source": {
+    "title": "Into the 2010s: President Tony Tan's election, the Singapore University of Technology and Design, urban farming (web articles, no pagination)",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general-reference",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/2000",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-sutd-inaugurated-2012",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Singapore University of Technology and Design is inaugurated (2012)",
+    "local": ""
+   },
+   "date": {
+    "start": 2012,
+    "end": 2012,
+    "precision": "day",
+    "display": "7 May 2012"
+   },
+   "location": [
+    "Dover Drive, Singapore (former ITE campus, temporary site)",
+    "Upper Changi, Singapore (future permanent campus)",
+    "Massachusetts, USA (MIT)",
+    "Zhejiang, China (Zhejiang University)"
+   ],
+   "actors": [
+    "President Tony Tan Keng Yam",
+    "Professor Thomas L. Magnanti (first SUTD president, ex-MIT Dean of Engineering)",
+    "Professor Chong Tow Chong (first Provost)",
+    "Professor Pey Kin Leong (Associate Provost)",
+    "Massachusetts Institute of Technology",
+    "Zhejiang University",
+    "Emeritus Senior Minister Goh Chok Tong (SUTD patron of advancement)"
+   ],
+   "summary_as_taught": "The Singapore University of Technology and Design was officially inaugurated by President Tony Tan Keng Yam on 7 May 2012, at the campus of the former Institute of Technical Education at 20 Dover Drive — to move to a permanent site in Upper Changi in 2015. The chapter traces SUTD back to 15 January 2010, when it signed a partnership agreement with the Massachusetts Institute of Technology (MIT); under the deal MIT helped develop SUTD's curriculum and research programmes, established an International Design Centre, and ran student and faculty exchanges — eventually filling more than half of SUTD's 50 teaching positions. On 26 August 2010 SUTD signed a parallel agreement with China's Zhejiang University for joint courses on Chinese entrepreneurial culture, urban planning and design. The university offers four Bachelor's degrees — Architecture and Sustainable Design; Engineering Product Design; Engineering Systems and System Design; Information Engineering and Design — each spanning eight semesters over three-and-a-half years, with an 11:1 student-to-faculty ratio and required residence in a 12-storey block of converted HDB flats. From 4,150 applicants the inaugural cohort of 340 students was drawn, over 40% female and 25% foreign; 91 received full-tuition scholarships.",
+   "quote": {
+    "text": "The SUTD offers a multidisciplinary and broad-based curriculum that focuses not only on technology and design education and research but also incorporates a variety of subjects in the social sciences and humanities.",
+    "translation_en": "",
+    "locator": "Singapore University of Technology and Design is inaugurated — https://www.nlb.gov.sg/main/article-detail?cmsuuid=383d0744-3fac-43ee-9bd6-fbcc34f97e52"
+   },
+   "themes": [
+    "state-building"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The pride object is institutional and pedagogic: a new university whose legitimacy rests on its foreign partnerships (MIT staffed more than half of 50 teaching positions; Zhejiang University for Chinese-context courses). Notable emphasis on the 11:1 student-to-faculty ratio, the four-degree interdisciplinary structure and the HDB-flat residence requirement as deliberate community-building. The chapter's framing of the university as aimed at 'a new generation of innovative entrepreneurs' makes the institution's economic-development purpose explicit. Notable softening: no critical perspective on the heavy reliance on foreign faculty or on the cost structure (S$11,000/year for Singaporeans, +60% for foreigners); no commentary on whether the SUTD model reproduces MIT abroad.",
+   "source": {
+    "title": "Into the 2010s: President Tony Tan's election, the Singapore University of Technology and Design, urban farming (web articles, no pagination)",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general-reference",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/2000",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
+  },
+  {
+   "id": "sg-sky-greens-opens",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Sky Greens opens: Singapore's first commercial vertical farm",
+    "local": ""
+   },
+   "date": {
+    "start": 2012,
+    "end": 2012,
+    "precision": "day",
+    "display": "24 October 2012"
+   },
+   "location": [
+    "Lim Chu Kang, Singapore"
+   ],
+   "actors": [
+    "Senior Minister of State Lee Yi Shyan",
+    "DJ Engineering (Sky Greens' parent)",
+    "Agri-Food & Veterinary Authority (AVA)",
+    "Sky Greens Pte Ltd"
+   ],
+   "summary_as_taught": "Sky Greens Pte Ltd was officially opened by Senior Minister of State Lee Yi Shyan on 24 October 2012, marking Singapore's first commercial vertical farm. The system was developed through a nine-month public-private collaboration between DJ Engineering and the Agri-Food & Veterinary Authority (AVA) at AVA's Sembawang Research Station. The vertical-farming system rotates plant troughs around 9-metre-tall aluminium towers; a full rotation takes about eight hours, ensuring the plants absorb ample sunlight without artificial lighting, while the hydraulic water that drives the rotation is eventually recycled for the plants themselves — each tower consuming only 60 watts of power per day. The farm, located at Lim Chu Kang on a site about the size of five football fields, produces up to 10 times more vegetables than conventional land-based farms — about 500 kg daily — and aims at a 10% production target of leafy vegetables. The chapter notes candidly that the resulting nai bai, xiao bai cai and Chinese cabbage \"cost more\" and are sold only at selected supermarkets.",
+   "quote": {
+    "text": "Sky Greens makes use of a vertical farming system that involves plant troughs rotating around aluminium tower frames. The vertical farm produces up to 10 times more vegetables than conventional land-based farms.",
+    "translation_en": "",
+    "locator": "Sky Greens opens — https://www.nlb.gov.sg/main/article-detail?cmsuuid=29d5dafd-5221-4092-a338-2253c3d89b67"
+   },
+   "themes": [
+    "builders",
+    "state-building"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The pride object is engineering: 9-metre rotating towers, 60-watt-per-tower daily consumption, recycled hydraulic water, 10× conventional-farm productivity. The chapter frames the project as a public-private milestone (DJ Engineering + AVA Sembawang Research Station) and an agrotechnology 'first' for Singapore. Notable softening: the higher price of the produce (nai bai, xiao bai cai, Chinese cabbage) is acknowledged in passing but not interrogated — the economic viability for consumers is not the chapter's concern; the chapter treats it as a productivity-and-sustainability story. The AVA's wider policy framework for Singapore's food security is not elaborated.",
+   "source": {
+    "title": "Into the 2010s: President Tony Tan's election, the Singapore University of Technology and Design, urban farming (web articles, no pagination)",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general-reference",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/2000",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-2011-general-election",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "2011 Parliamentary General Election: the Workers' Party wins a GRC"
+   },
+   "date": {
+    "start": 2011,
+    "precision": "day",
+    "display": "7 May 2011"
+   },
+   "location": [
+    "Singapore"
+   ],
+   "actors": [
+    "People's Action Party (PAP)",
+    "Workers' Party (WP)",
+    "George Yeo (Foreign Minister, Aljunied GRC)",
+    "Lina Chiam (Singapore People's Party)",
+    "Yee Jenn Jong (Workers' Party)",
+    "Gerald Giam (Workers' Party)"
+   ],
+   "summary_as_taught": "The 2011 general election was held on 7 May to elect 87 members of parliament — 75 from 15 Group Representation Constituencies and 12 from single-member seats — after opposition parties filed papers to contest 82 of 87 seats, leaving the PAP its only walkover in Tanjong Pagar GRC. The election introduced a Cooling-off Day, a campaign-free day before polling meant to let voters 'think rationally and reflect'. The PAP won 81 of 87 seats, but its vote share fell from 66.6 percent in 2006 to 60.1 percent — and the Workers' Party, fronted against Foreign Minister George Yeo, captured the five-seat Aljunied GRC, the first time an opposition party had won a GRC since the system began in 1988. Three Non-Constituency MPs were appointed after the election: Lina Chiam of the Singapore People's Party, and Yee Jenn Jong and Gerald Giam of the Workers' Party.",
+   "quote": {
+    "text": "This was the first time that an opposition party managed to win over a GRC since the system was introduced in the 1988 general election.",
+    "translation_en": "",
+    "locator": "2011 Parliamentary General Election — https://www.nlb.gov.sg/main/article-detail?cmsuuid=fc853af7-5476-439c-83b2-7ff9469d6037"
+   },
+   "themes": [
+    "popular-sovereignty"
+   ],
+   "emphasis": 5,
+   "framing_notes": "Told as a watershed within continuity: the PAP's overall majority is never in doubt, but the article gives the Aljunied result its own emphatic sentence as a genuine first — naming a sitting Foreign Minister as the minister the GRC system's defences finally failed to protect. The new Cooling-off Day is presented as a deliberate reform to the electoral process itself, introduced in the same election that broke the GRC's unbroken record. Restored at Tier-3 — omitted by the primary drafter despite being flanked by the 2001 and 2006 elections covered in sibling units of this lane, and despite this SAME unit covering the presidential election that followed it three months later.",
+   "source": {
+    "title": "Into the 2010s: President Tony Tan's election, the Singapore University of Technology and Design, urban farming (web articles, no pagination)",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general-reference",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/2000",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-apec-2009-singapore",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "17th APEC meeting launches in Singapore, hosting Obama's first Asia visit"
+   },
+   "date": {
+    "start": 2009,
+    "precision": "day",
+    "display": "14–15 November 2009 (Economic Leaders' Meeting); year-long programme from February"
+   },
+   "location": [
+    "Singapore"
+   ],
+   "actors": [
+    "Barack Obama (President of the United States)",
+    "Asia-Pacific Economic Cooperation (APEC), 21 member economies",
+    "Association of Southeast Asian Nations (ASEAN)",
+    "Wykidd Song (costume designer)"
+   ],
+   "summary_as_taught": "The 17th APEC Economic Leaders' Meeting was held in Singapore on 14-15 November 2009, the climax of a year-long programme of about 123 meetings and events that drew more than 15,000 delegates from the 21 APEC member economies since February. Held under the theme 'Sustaining Growth, Connecting the Region', the meeting saw the United States pledge greater engagement with ASEAN, calling it 'a key partner in promoting regional peace and stability' — and marked President Barack Obama's first visit to Asia in office. Singapore spent 'just over S$100 million' hosting the year-long series, chauffeuring VIPs in a fleet of 295 specially liveried BMWs and showcasing 376 local artists and local cuisine to the visiting leaders and spouses. Following APEC tradition, the leaders posed in Peranakan-inspired outfits designed by Wykidd Song, its embroidered lotus bearing 21 petals for the 21 APEC economies.",
+   "quote": {
+    "text": "a key partner in promoting regional peace and stability",
+    "translation_en": "",
+    "locator": "17th APEC meeting launches in Singapore — https://www.nlb.gov.sg/main/article-detail?cmsuuid=027ebb98-96ab-4ffa-bd66-64dd4e67b36f"
+   },
+   "themes": [
+    "one-earth"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Told as a hosting triumph blending hard diplomacy with soft power: the US-ASEAN engagement pledge and Obama's historic first Asia visit are given equal billing with the costume tradition and the 295-BMW motorcade, treating protocol and pageantry as seriously as policy outcomes. The Singapore-branded Peranakan costumes (a local design tradition dressed onto foreign leaders) are the chapter's signature image, similar in spirit to the Esplanade's 'Durian' nickname elsewhere in this lane — a foreign-facing institution given a distinctly local, affectionate face. Restored at Tier-3 — omitted by the primary drafter.",
+   "source": {
+    "title": "Into the 2010s: President Tony Tan's election, the Singapore University of Technology and Design, urban farming (web articles, no pagination)",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general-reference",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/2000",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-wang-dayuan-1349-longyamen",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Wang Dayuan's 1349 account: Longyamen as the symbolic East–West junction",
+    "local": "汪大渊《岛夷志略》"
+   },
+   "date": {
+    "start": 1349,
+    "precision": "year",
+    "display": "1349"
+   },
+   "location": [
+    "Quanzhou, Fujian (China)",
+    "Longyamen / Temasek / Singapore Strait"
+   ],
+   "actors": [
+    "Wang Dayuan (汪大渊), Chinese trader-author of Dao yi zhi lue"
+   ],
+   "summary_as_taught": "The lone surviving eyewitness account of ancient Singapore was written by a Chinese trader from Nanchang who had shipped goods on junks twice in the 1330s. In his Dao yi zhi lue, included in a Quanzhou gazetteer in 1349, Wang Dayuan places the East–West ocean junction at Longyamen — the Dragon's Tooth Strait between today's Sentosa and Labrador Point — making Singapore the symbolic point where East meets West. His account is also the first to describe the place as both a pirate lair with poisoned blowgun darts and a peaceable port whose prime minister told its people to 'live in harmony with the Chinese'.",
+   "quote": {
+    "text": "Wang placed the junction at Longyamen, thus placing Singapore at the symbolic point where East and West met.",
+    "translation_en": "",
+    "locator": "The Yuan in the Straits of Malacca — https://www.nlb.gov.sg/main/article-detail?cmsuuid=af451766-b8b1-4d47-824f-78ab79aab805"
+   },
+   "themes": [
+    "knowledge-quest",
+    "exploration"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter's chief historiographic wonder: a single trader-author's choice of where to put the world's pivot. This positions 14th-century Singapura not as a backwater but as the cosmographic hinge of East–West trade. The article foregrounds what we do NOT know about Wang (birth/death/motives) — wonder rather than triumphalism.",
+   "source": {
+    "title": "Classical Emporium (1300s-1500s): Temasek/Singapura in the pre-colonial Malay and regional trading world",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general-public reference",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1299-1599",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
+  },
+  {
+   "id": "sg-fall-of-singapura-majapahit",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "The fall of Singapura: a ruler's broken oath and the Majapahit conquest",
+    "local": "Singapura jatuh"
+   },
+   "date": {
+    "start": 1300,
+    "end": 1400,
+    "precision": "legendary",
+    "display": "14th century (Malay Annals; undated)"
+   },
+   "location": [
+    "Singapura (Singapore island)",
+    "Java (Majapahit)"
+   ],
+   "actors": [
+    "Iskandar Shah (last ruler of Singapura)",
+    "Sang Rajuna Tapa (father of the shamed queen)",
+    "Batara Majapahit (Javanese king)",
+    "Sri Tri Buana (ancestor, oath-giver)"
+   ],
+   "summary_as_taught": "The fall of Singapura is taught as a cautionary tale stitched into the Malay Annals' founding oath. When Demang Lebar Daun installed Sang Nila Utama — renamed Sri Tri Buana — on Palembang's sacred hill, the bargain was for eternal subject loyalty in exchange for rulers who would never shame their subjects. Iskandar Shah, Singapura's last king, broke that covenant by exposing his wife in the market; her father Sang Rajuna Tapa opened the gate to Majapahit. Public shaming, the chapter notes, was treated as equivalent to execution in 15th-century Malacca, with mob participation licensed by the Kanun — a wound the Majapahit conquest only completed.",
+   "quote": {
+    "text": "Demang Lebar Daun promised that the Malays would be perpetually loyal to Sri Tri Buana's descendants, and in return Sri Tri Buana promised that the rulers would never oppress their subjects by shaming them.",
+    "translation_en": "",
+    "locator": "Sri Vijaya-Malayu — https://www.nlb.gov.sg/main/article-detail?cmsuuid=2683a39c-55bf-4627-8e95-2d6870e29478"
+   },
+   "themes": [],
+   "themes_proposed": [
+    "covenant-between-ruler-and-ruled",
+    "aib-shame-as-political-act"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter's emotional peak. Told as a moral fable rather than a military campaign — the real enemy is the ruler who shames. The vocabulary of 'oath', 'aib (shame)', 'mob-participatory punishment', and 'executed by exposure' is foregrounded, dwelling longer on the broken covenant than on the conquest itself. Note this is a national cautionary tale about exercising power, not a 'defeat-reckoning' in the post-1945 sense; there is no parallel vocabulary in the chapter.",
+   "source": {
+    "title": "Classical Emporium (1300s-1500s): Temasek/Singapura in the pre-colonial Malay and regional trading world",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general-public reference",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1299-1599",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-orang-laut-sea-nomads",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "The Orang Laut: Sea Nomads as hereditary officers of the Straits trading world",
+    "local": "Orang Laut"
+   },
+   "date": {
+    "start": 1300,
+    "end": 1848,
+    "precision": "era",
+    "display": "c. 1300–1848"
+   },
+   "location": [
+    "Karimun Island (Riau)",
+    "Straits of Malacca",
+    "Singapore Strait",
+    "Johor River estuary",
+    "Pulau Berani"
+   ],
+   "actors": [
+    "Orang Laut / Çelates / Sea Nomads (suku Gelam, Seletar, Biduanda-Kallang, Mantang, Galang)",
+    "Hang Tuah (Malaccan Laksamana, possibly Sea People)",
+    "Parameswara",
+    "Raja Negara Selat (17th-century Sea People chief)"
+   ],
+   "summary_as_taught": "The chapter centres the often-invisible backbone of pre-colonial Singapura: the Orang Laut — boat-dwelling sea people whose hereditary offices included the Bendahara (treasurer) and Laksamana (admiral). They had allied with Parameswara since Palembang; they invited him to found Malacca; and a 9th- or 10th-century Sanskrit inscription on Karimun Island proclaimed a local Sea Nomad ruler as a Mahāyānist who 'possessed an armillary sphere'. By 1511 the Portuguese found only Çelates villages left on Singapore; and it was only after the last Sri Tri Buana-descended sultan was killed in 1699 that the Sea People fragmented and were absorbed into other groups — the suku Biduanda-Kallang vanishing entirely in a 1848 smallpox epidemic.",
+   "quote": {
+    "text": "These are the footsteps of the illustrious Gautama, the Mahayanist, who possessed an armillary sphere",
+    "translation_en": "",
+    "locator": "Orang Laut/Sea Nomads — https://www.nlb.gov.sg/main/article-detail?cmsuuid=6ea56810-a501-40e7-a06f-09395b6646b4"
+   },
+   "themes": [
+    "common-life"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter makes a deliberate choice to elevate a stateless, fragmented, often-invisible maritime people to structural protagonists: hereditary officeholders, gatekeepers of trade, the discoverers of Malacca's site. The article's closing paragraphs make the tragic arc explicit — fragmentation in 1699, extinction of the Biduanda-Kallang in 1848, displacement of the suku Gelam from the Singapore River. Tonal register is closer to 'common-life' than to 'heroism' — no individual Orang Laut is named, only suku groups.",
+   "source": {
+    "title": "Classical Emporium (1300s-1500s): Temasek/Singapura in the pre-colonial Malay and regional trading world",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general-public reference",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1299-1599",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-parameswara-singapura-to-malacca",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Parameswara's flight: from Palembang to Singapura, and on to found Malacca",
+    "local": "Singapura Menjadi Melaka"
+   },
+   "date": {
+    "start": 1391,
+    "end": 1400,
+    "precision": "decade",
+    "display": "c. 1391–1400"
+   },
+   "location": [
+    "Palembang (Sumatra)",
+    "Singapura (Singapore)",
+    "Muar",
+    "Malacca (Malay peninsula)",
+    "Riau Islands (Karimun)"
+   ],
+   "actors": [
+    "Parameswara (Sumatran noble, founder of Malacca)",
+    "Sang Aji (local chief of Singapura, assassinated by Parameswara)",
+    "Sri Bija Diraja (Malaccan admiral, given Singapura as a fief)",
+    "Hang Tuah (later Malaccan Laksamana)"
+   ],
+   "summary_as_taught": "The chapter teaches the takeover as a single motion from Palembang to Malacca. Parameswara — a Sumatran noble absent from the Malay Annals but central to Portuguese sources — fled to Singapura and, Tomé Pirés reports, assassinated the local chief (titled Sang Aji) eight days after arriving. Portuguese sources credit him as Malacca's eventual founder, where the Malay Annals instead credit a ruler named Iskandar Shah — the chapter sets both traditions side by side rather than reconciling them. The Sea People invited him to Malacca c. 1400, and the island of Singapura became a fief of the Sri Bija Diraja — Malacca's admiral, the same office Hang Tuah would hold — with 40 three-masted cruisers under Mansur Shah making Singapura Malacca's most important source of naval strength.",
+   "quote": {
+    "text": "Eight days after arriving, Parameswara assassinated the local chief, who was known by the title Sang Aji",
+    "translation_en": "",
+    "locator": "The Sri Bija Diraja is entrusted overlordship of Singapura — https://www.nlb.gov.sg/main/article-detail?cmsuuid=51b9588d-b598-40ce-84e3-a917f3c9a88c"
+   },
+   "themes": [
+    "state-building"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter reconciles the Malay Annals (which omit Parameswara) with Pirés and de Barros (which centre him) by treating both as legitimate, complementary sources. Singapura moves here from being the centre to a fief: the cruisers, the Laksamana, the Orang Laut travel with the title — Singapura's loss of primacy to Malacca is framed as a transfer of office, not a collapse. Notable that Tomé Pirés is cited as the decisive external witness without which Parameswara would be unnamed.",
+   "source": {
+    "title": "Classical Emporium (1300s-1500s): Temasek/Singapura in the pre-colonial Malay and regional trading world",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general-public reference",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1299-1599",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-linschoten-1595-itinerario",
+   "country": "SG",
+   "subject": "world-history",
+   "title": {
+    "en": "Linschoten's 1595 publications break the Portuguese cartographic monopoly over the East Indies",
+    "local": "Reysgeschrift / Itinerario (1595–96)"
+   },
+   "date": {
+    "start": 1595,
+    "precision": "year",
+    "display": "1595"
+   },
+   "location": [
+    "Amsterdam (Dutch Republic)",
+    "Goa",
+    "Straits of Malacca",
+    "Straits of Singapore (incl. Pedra Branca, Labrador Rock)"
+   ],
+   "actors": [
+    "Jan Huyghen van Linschoten (Dutch traveller-author)",
+    "Cornelis Claesz (Amsterdam publisher)",
+    "Portuguese cartographers (whose monopoly was broken)",
+    "João Vicente da Fonseca (Archbishop of Goa, Linschoten's employer)"
+   ],
+   "summary_as_taught": "The chapter closes its chronology with a Dutch knowledge revolution: a Haarlem-born former secretary to the Archbishop of Goa published detailed rutters, translated trade manuals, and — crucially — 'fairly detailed information for sailing the different maritime passages around the island of Singapore'. Until then, the Portuguese had controlled the release of such information; Linschoten's Reysgeschrift (1595), Itinerario (1596) and Beschryvinghe (1597) were quickly translated and were 'seminal in spurring merchants from northern Europe' to organise East Indies voyages in defiance of the Portuguese monopoly. Chapter 20 walks a captain from Malacca to Macau through Singapore's New Strait and Old Strait, threading Labrador's famous rock formation — the varella, Longyamen, Sail Rock, Lot's Wife — by every name it had.",
+   "quote": {
+    "text": "It is no exaggeration to say that Linschoten's works were seminal in spurring merchants from northern Europe to organise voyages to the East Indies in open defiance of the monopoly which the Portuguese had enjoyed then.",
+    "translation_en": "",
+    "locator": "Linschoten and the waterways around Singapore — https://www.nlb.gov.sg/main/article-detail?cmsuuid=26011fea-a208-4b1e-a5bc-632568e019d2"
+   },
+   "themes": [
+    "knowledge-quest",
+    "exploration"
+   ],
+   "emphasis": 3,
+   "framing_notes": "Subject coded as 'world-history' because the framing is European/Dutch. Singapore is positioned as a knowledge-lighthouse once it becomes a publicly navigable geography. The article's quiet secondary detail — that the varella / Sail Rock was eventually demolished by the British in the 19th century to widen Keppel Harbour — links two colonisations of knowledge (Portuguese secrecy and British imperial engineering) without ever naming them as such.",
+   "source": {
+    "title": "Classical Emporium (1300s-1500s): Temasek/Singapura in the pre-colonial Malay and regional trading world",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general-public reference",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1299-1599",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-fort-canning-1984-archaeology",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "1984 and after: archaeologists rescue ancient Singapura from Fort Canning Hill",
+    "local": "Penggalian Bukit Larangan (Fort Canning)"
+   },
+   "date": {
+    "start": 1984,
+    "end": 2004,
+    "precision": "decade",
+    "display": "1984–2004"
+   },
+   "location": [
+    "Fort Canning Hill, Singapore",
+    "Empress Place",
+    "Padang",
+    "St. Andrew's Cathedral grounds",
+    "Parliament House site (today Arts House)"
+   ],
+   "actors": [
+    "National Museum of Singapore",
+    "Royal Dutch Shell Petroleum Company (sponsor of the first dig)",
+    "Kwa Chong Guan (NUS historian, ceramics analyst)",
+    "John Crawfurd (1822 historical surveyor)",
+    "Sir Stamford Raffles (1819 first observer)"
+   ],
+   "summary_as_taught": "The chapter's modern arc is the deliberate rescue of ancient Singapura. After Raffles and Crawfurd noticed vestiges in 1819, all the pre-colonial remains — the Malay wall, an orchard, a bathing place, brick buildings, pottery, the Singapore Stone — had been swept away by 1850. In January 1984 the National Museum and concerned citizens dug at Fort Canning's Keramat Iskandar Shah with Shell sponsorship; in just 10 days, several hundred Yuan-era artefacts emerged from an undisturbed soil layer. Across the next two decades several hundred thousand more — roughly equal Chinese and Malay-style pottery, plus glass, gold, copper — defined an 85-hectare settlement; in 2002 twelve intact 14th-century stoneware bottles came up at the Old Parliament House, 'the first unbroken artefacts to be found from this period in Singapore's history'.",
+   "quote": {
+    "text": "In just 10 days, several hundred artefacts dating back to the Yuan Dynasty were recovered in a layer of soil that had remained undisturbed since that time.",
+    "translation_en": "",
+    "locator": "Archaeology of the \"Forbidden Hill\" — https://www.nlb.gov.sg/main/article-detail?cmsuuid=2ebfebad-a4d5-4bbb-bf43-c7db6e30eb7d"
+   },
+   "themes": [
+    "critical-eye",
+    "knowledge-quest",
+    "guardians-of-memory"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The historiographic counterpart to the 14th-century narrative. The chapter teaches that the British had destroyed the evidence across the 19th century; modern archaeology is presented as the act of civic repair. Twelve intact 14th-century bottles from 2002 are flagged as 'the first unbroken artefacts' — a small triumph after so much was lost. The Riau-burial-offerings research, run in parallel, is described as yielding 'the clearest picture of urban life in any part of ancient Southeast Asia'. The civic-museum and university partners (NUS, NTU, ISEAS) carry the labour; no single hero is named.",
+   "source": {
+    "title": "Classical Emporium (1300s-1500s): Temasek/Singapura in the pre-colonial Malay and regional trading world",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general-public reference",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1299-1599",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-ladies-lawn-tennis-club",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "The Ladies Lawn Tennis Club is established",
+    "local": "Ladies Lawn Tennis Club"
+   },
+   "date": {
+    "start": 1884,
+    "precision": "year",
+    "display": "1884"
+   },
+   "location": [
+    "Dhoby Green, Singapore"
+   ],
+   "actors": [
+    "A. L. Donaldson",
+    "Cecil Clementi Smith (acting governor)",
+    "Mrs Clementi Smith (Lady Patroness)",
+    "T. Cuthbertson",
+    "Sultana of Johor",
+    "Amateur Dramatic Club"
+   ],
+   "summary_as_taught": "In 1884 the earliest sporting club for women in Singapore was set up on Dhoby Green: the Ladies Lawn Tennis Club, governed by a committee of five women and two men, with the acting governor and his aunt installed as honorary member and Lady Patroness. Mixed doubles, added to Singapore championships the year before, had already widened tennis crowds and made the courts a place for cross-gender social mixing. By 1905 the grounds held a $5,000 pavilion, twelve courts and two croquet greens — though women could join as full members and sit on the committee, men could only subscribe. The club closed in 1932 when support dwindled and the YMCA took over the grounds.",
+   "quote": {
+    "text": "a handsome little garden [with]…pretty little shrubberies and flower plots",
+    "translation_en": "",
+    "locator": "The Ladies Lawn Tennis Club is established — https://www.nlb.gov.sg/main/article-detail?cmsuuid=fdc14258-8d7f-412c-b898-c1ac041de40a"
+   },
+   "themes": [
+    "women-rising",
+    "common-life"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Framed as a story about the social function of sport: tennis is named as one of the earliest recreational sports set up for women in Singapore, and the mixed-doubles format as the channel that made the courts a place for men and women to interact. The chapter quietly notes that by 1905 women held membership and committee rights while men could only subscribe — an asymmetry it does not make the headline. The article follows the club through its 1932 closure, when the grounds and clubhouse were taken over by the YMCA.",
+   "source": {
+    "title": "Colonial Clubs and Commerce (1884–1906): chambers, clubs, schools and Singapore's first cinema",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general-public reference (HistorySG, 1819–1945 era index, expansion pass)",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1819-1945",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-queen-victoria-golden-jubilee",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Singapore celebrates Queen Victoria's Golden Jubilee",
+    "local": "Queen Victoria's Golden Jubilee, Singapore"
+   },
+   "date": {
+    "start": 1887,
+    "precision": "day",
+    "display": "27–28 June 1887"
+   },
+   "location": [
+    "Padang, Singapore",
+    "Government House grounds, Singapore",
+    "Singapore Town"
+   ],
+   "actors": [
+    "Governor Frederick Weld",
+    "various local communities of Singapore"
+   ],
+   "summary_as_taught": "On 27 and 28 June 1887 Singapore staged one of its biggest colonial celebrations for Queen Victoria's Golden Jubilee — a parade at the Padang where Governor Weld unveiled a $20,446 bronze of Stamford Raffles, fireworks at Government House, then community processions through the town and a closing ball. The chapter reads the pageant as both a show of imperial strength and a cover for imperial anxiety: the 'fervent devotion' is judged to have 'belied a growing insecurity that the British hold on its empire was slipping' against France and Germany. A decade later Singapore would mark the Diamond Jubilee again.",
+   "quote": {
+    "text": "the fervent devotion belied a growing insecurity that the British hold on its empire was slipping, and that Britain's status as the greatest empire was under threat by the imperial ambitions of other European nations such as France and Germany.",
+    "translation_en": "",
+    "locator": "Singapore celebrates Queen Victoria's Golden Jubilee — https://www.nlb.gov.sg/main/article-detail?cmsuuid=2f8ff21b-f40e-485c-a622-2fd4dc228230"
+   },
+   "themes": [],
+   "emphasis": 5,
+   "framing_notes": "The most analytically striking entry in the chapter: the article explicitly reads colonial pageantry as a cover for imperial anxiety, naming France and Germany as competitors. Singapore's own contribution to the day — the unveiling of the Raffles statue at the Padang — is treated as a notable civic moment within the imperial frame, but the analytical weight falls on the British Empire's mindset rather than on Singaporeans' loyalty. The framing is unusually reflexive for an encyclopedia entry on a colonial celebration.",
+   "source": {
+    "title": "Colonial Clubs and Commerce (1884–1906): chambers, clubs, schools and Singapore's first cinema",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general-public reference (HistorySG, 1819–1945 era index, expansion pass)",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1819-1945",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-british-dollar-vote",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Singapore Chamber of Commerce votes for the British dollar",
+    "local": "British dollar — Singapore Chamber of Commerce"
+   },
+   "date": {
+    "start": 1894,
+    "precision": "day",
+    "display": "22 March 1894"
+   },
+   "location": [
+    "Singapore Chamber of Commerce; Straits Settlements (Singapore, Penang, Malacca); Hong Kong; Labuan"
+   ],
+   "actors": [
+    "Singapore Chamber of Commerce",
+    "Hong Kong Chamber of Commerce",
+    "Legislative Council of the Straits Settlements",
+    "British government in London"
+   ],
+   "summary_as_taught": "On 22 March 1894 the Singapore Chamber of Commerce voted 17 to 9 in favour of introducing a British dollar — a coin struck to the same weight and fineness as the Mexican dollar, designed to circulate alongside it and the Japanese yen. The chamber had pushed for a British dollar since 1863; the Hong Kong Mint minted one in 1866 before closing in 1868; London refused again in 1874, citing cost, and once more in 1886 despite a unanimous local Legislative Council vote in favour. The 1894 vote finally carried: the coin became legal tender in 1895 across the Straits Settlements, Hong Kong and Labuan.",
+   "quote": {
+    "text": "the British government in London was unwilling to consider the proposal as they thought that it was impossible to mint a coin as cheap as the Mexican dollar.",
+    "translation_en": "",
+    "locator": "Singapore Chamber of Commerce votes for the British dollar — https://www.nlb.gov.sg/main/article-detail?cmsuuid=71f5cbbe-282b-40de-8b09-33d06092bd83"
+   },
+   "themes": [],
+   "emphasis": 3,
+   "framing_notes": "Told as a three-decade procedural arc: a merchant chamber persisting against metropolitan indifference until minting economics and patience align. The framing is institutional rather than nationalist — no 'currency sovereignty' theme is invoked, and the article ends with the coin becoming legal tender, not with celebration of imperial monetary unification. Worth noting that the British dollar was minted on the Mexican dollar's standard, an explicit borrowing the chapter does not editorialize on.",
+   "source": {
+    "title": "Colonial Clubs and Commerce (1884–1906): chambers, clubs, schools and Singapore's first cinema",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general-public reference (HistorySG, 1819–1945 era index, expansion pass)",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1819-1945",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-singapore-chinese-girls-school",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Singapore Chinese Girls' School is established",
+    "local": "新加坡女子学校 (Singapore Chinese Girls' School, SCGS)"
+   },
+   "date": {
+    "start": 1899,
+    "precision": "day",
+    "display": "1 July 1899"
+   },
+   "location": [
+    "52 Hill Street, Singapore (later Emerald Hill Road 1925; Dunearn Road 1994)"
+   ],
+   "actors": [
+    "Song Ong Siang",
+    "Lim Boon Keng",
+    "Mary Geary (first principal)",
+    "Lim Boon Keng's first wife (Chinese-language teacher)"
+   ],
+   "summary_as_taught": "On 1 July 1899 a group of British-educated Straits Chinese men — including Song Ong Siang and Lim Boon Keng — opened the Singapore Chinese Girls' School (SCGS) at 52 Hill Street with seven pupils and a non-missionary curriculum in Chinese, romanised Malay, arithmetic, geography and sewing. The chapter judges the founding 'radical' against the prevailing Chinese community view that women should be illiterate. The school struggled for years — taught by Lim's own wife for the Chinese classes, kept alive by colonial government aid and a constant turnover of teachers — until it moved to Emerald Hill in February 1925, when enrolment reached 700 by 1950.",
+   "quote": {
+    "text": "the local Chinese community, which, at the time, was still holding the conservative view that women should be illiterate.",
+    "translation_en": "",
+    "locator": "Singapore Chinese Girls' School is established — https://www.nlb.gov.sg/main/article-detail?cmsuuid=42db3567-04a9-4d00-b4f5-dcb1a2844ac9"
+   },
+   "themes": [
+    "women-rising"
+   ],
+   "emphasis": 5,
+   "framing_notes": "Framed as a deliberately provocative act of reform by British-educated Straits Chinese men against the conservatism of their own community. Notable that the colonial government, not the Chinese community, sustained the school through its lean years — an inversion the chapter does not press on. SCGS is the second institution in the chapter (after the Straits Chinese Magazine) whose story centres on Lim Boon Keng and Song Ong Siang as modernising Straits Chinese reformers.",
+   "source": {
+    "title": "Colonial Clubs and Commerce (1884–1906): chambers, clubs, schools and Singapore's first cinema",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general-public reference (HistorySG, 1819–1945 era index, expansion pass)",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1819-1945",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
+  },
+  {
+   "id": "sg-straits-chinese-british-association",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "The Straits Chinese British Association is established",
+    "local": "Straits Chinese British Association (SCBA)"
+   },
+   "date": {
+    "start": 1900,
+    "precision": "day",
+    "display": "17 August 1900"
+   },
+   "location": [
+    "Singapore; later branches in Malacca (October 1900) and Penang (1920)"
+   ],
+   "actors": [
+    "Tan Jiak Kim (first president)",
+    "Seah Liang Seah",
+    "Lim Boon Keng",
+    "Song Ong Siang"
+   ],
+   "summary_as_taught": "On 17 August 1900 the Straits Chinese British Association was formed by 800 Straits-born Chinese — drawn largely from the Chinese Philomathic Society (1896) — to advance Peranakan welfare and declare loyalty to the Crown, explicitly distinguishing themselves from the China-born Chinese of the southern provinces. One of its first acts was to raise a Straits Chinese company in the Singapore Volunteer Infantry in 1901; during World War I SCBA leaders donated funds and even purchased warplanes for Britain; they sat on school committees, funded the King Edward VII Medical School in 1905, and through Lim Boon Keng launched an 1906 campaign against opium smoking. The body renamed itself twice (1964, 1966) and celebrated its centenary in 2000 as the Peranakan Association.",
+   "quote": {
+    "text": "an intelligent interest in the affairs of the British Empire, and to encourage and maintain their loyalty as subjects of the Queen",
+    "translation_en": "",
+    "locator": "The Straits Chinese British Association is established — https://www.nlb.gov.sg/main/article-detail?cmsuuid=3bf8c766-dd03-4825-b191-e65ef09b237b"
+   },
+   "themes": [],
+   "emphasis": 4,
+   "framing_notes": "The founding moment of organised Straits Chinese political identity, framed explicitly as a loyalty-pact with the British Crown — the chapter treats the Peranakan-vs-China-born-Chinese distinction as the central organising claim. Lim Boon Keng's anti-opium campaign is folded into the SCBA's social-work biography without commentary on its colonial-disease subtext, and the WWI warplane donations are recorded without irony. The body's two later renamings and 2000 centenary are tacked on as administrative footnotes.",
+   "source": {
+    "title": "Colonial Clubs and Commerce (1884–1906): chambers, clubs, schools and Singapore's first cinema",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general-public reference (HistorySG, 1819–1945 era index, expansion pass)",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1819-1945",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
+  },
+  {
+   "id": "sg-paris-cinematograph",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Paris Cinematograph: Singapore's first enclosed cinema",
+    "local": "Paris Cinematograph"
+   },
+   "date": {
+    "start": 1904,
+    "precision": "year",
+    "display": "1904 (first advertised 26 November 1904)"
+   },
+   "location": [
+    "Malay Theatre, 320 Victoria Street, Singapore"
+   ],
+   "actors": [
+    "Paul Picard (French entrepreneur)",
+    "Messrs Levy Hermanos (jewellers and film importers)",
+    "Mohamed Kassim of Wayang Kassim (later owner)"
+   ],
+   "summary_as_taught": "In 1904, French entrepreneur Paul Picard, funded by jewellers Levy Hermanos, opened Singapore's first enclosed cinema — the Paris Cinematograph — inside the Malay Theatre at 320 Victoria Street, equipped with electric fans. Before this, films had played in tents on Victoria Street or at the foot of Fort Canning Hill. The first advertised show (in The Straits Times on 26 November 1904) screened one-hour films on Saturdays at 6.30 and 11.30 pm; by January 1905 the cinema ran nightly with four slots, separate seats for ladies, and tickets from ten cents to a dollar. Cinema in Singapore began inside an existing Malay playhouse, financed by a luxury jeweller's import of European film technology from Charles Urban Trading Co., Gaumont and Pathé Frères, and was soon handed on to Mohamed Kassim of Wayang Kassim.",
+   "quote": {
+    "text": "There were even separate seats for ladies.",
+    "translation_en": "",
+    "locator": "Paris Cinematograph – Singapore's first enclosed cinema — https://www.nlb.gov.sg/main/article-detail?cmsuuid=cbd217d0-67f0-4780-a5a6-044eec4c39ca"
+   },
+   "themes": [
+    "common-life"
+   ],
+   "emphasis": 5,
+   "framing_notes": "Framed as a Singapore story of arrival rather than transmission: a French entrepreneur, a Paris-headquartered jewellery house, films sourced from Charles Urban, Gaumont and Pathé, screened inside a Malay playhouse, then handed on to Mohamed Kassim of Wayang Kassim. The chapter pairs the new medium with three distinct audiences — tent crowds on Hill Street, an enclosed theatre with reserved seats, and the explicit note about separate seating for women — without comment on the gendered seating arrangement. The companion 'earliest screening of public movies' article (1897 ripograph; 1901 biograph; 1902 Parsi showman Basrai) is paired as prior art, but the chapter's title 'Singapore's first cinema' points to this 1904 enclosed venue.",
+   "source": {
+    "title": "Colonial Clubs and Commerce (1884–1906): chambers, clubs, schools and Singapore's first cinema",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general-public reference (HistorySG, 1819–1945 era index, expansion pass)",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1819-1945",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-farquhar-resident",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "William Farquhar: Singapore's first British Resident, kept the free port, removed by Raffles",
+    "local": "William Farquhar is first British Resident and Commandant"
+   },
+   "date": {
+    "start": 1819,
+    "end": 1823,
+    "precision": "month",
+    "display": "6 February 1819 – December 1823"
+   },
+   "location": [
+    "Singapore",
+    "Bencoolen (Sumatra)",
+    "Malacca"
+   ],
+   "actors": [
+    "William Farquhar",
+    "Sir Stamford Raffles",
+    "Sultan Hussain Shah of Johor",
+    "Temenggong Abdul Rahman",
+    "William Flint"
+   ],
+   "summary_as_taught": "Farquhar was installed as Singapore's first British Resident and Commandant on 6 February 1819, following Raffles's establishment of the British trading post that same day. Raffles had instructed him to impose zero tariffs, build a town on a designated plan, prohibit gambling and keep expenses low — but communications with Bencoolen and the East India Company in Calcutta were so poor that Farquhar effectively led the young settlement alone. To raise revenue he tax-farmed opium and gambling monopolies; he let merchants build warehouses outside the allocated zones after they argued the allotments were unworkable for loading and unloading. He kept the free-port status, and the chapter insists that this single decision 'led to the rapid growth of the settlement in terms of size and trade.' When Raffles returned in October 1822 he was delighted with Singapore's growth but disapproved of Farquhar's pragmatism, and removed him in April 1823 — replacing him with John Crawfurd in June. A grand ceremony sent Farquhar off in December 1823.",
+   "quote": {
+    "text": "To raise revenue, Farquhar steered away from Raffles' anti-gambling instruction by introducing a tax-farming system that auctioned monopoly rights to sell opium and run gambling dens.",
+    "translation_en": "",
+    "locator": "William Farquhar is first British Resident and Commandant — https://www.nlb.gov.sg/main/article-detail?cmsuuid=8f2f9617-6193-432c-8bd2-6764a2536e42"
+   },
+   "themes": [
+    "state-building"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Told as the founding-residency narrative: a competent officer who preserved the free-port model that drove growth, but whose pragmatism — a gambling tax-farm, warehouses outside the plan — clashed with Raffles' gentlemanly vision. The textbook does not dwell on the moral cost of the opium-gambling economy. The 'Rajah of Malacca' sobriquet flags Farquhar's deep experience in the Malay world; the chapter also names his feud with William Flint (Raffles' brother-in-law) and his refusal to retire as contributing causes of his removal. The Raffles–Farquhar tension is presented as a clash of styles — gentleman-plan vs. frontier-pragmatist — not a moral failing.",
+   "source": {
+    "title": "HistorySG — Colonial Founding Cluster (1819-1826): treaties, the first schools and press, Raffles-era institutions",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general public",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1819-1945",
+    "kind": "government-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-crawfurd-treaty-1824",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Treaty of Friendship and Alliance (1824): the Malay chiefs cede Singapore to the East India Company",
+    "local": "Treaty of Friendship and Alliance is signed"
+   },
+   "date": {
+    "start": 1824,
+    "end": 1824,
+    "precision": "day",
+    "display": "2 August 1824"
+   },
+   "location": [
+    "Singapore"
+   ],
+   "actors": [
+    "John Crawfurd",
+    "Sultan Hussain Shah of Johor",
+    "Temenggong Abdul Rahman",
+    "British East India Company"
+   ],
+   "summary_as_taught": "In May 1824 the new British Resident John Crawfurd began pressuring Sultan Hussain Shah and Temenggong Abdul Rahman to cede Singapore outright. He threatened to cut their allowances — an edge sharpened by the chiefs' mounting debts — and sweetened the deal by promising to cancel those debts, continue their allowances for life, and pay each chief an additional lump sum of 20,000 Spanish dollars on acceptance. After three months of resistance during which they forwent their allowances, the chiefs finally agreed. On 2 August 1824 they signed the Treaty of Friendship and Alliance — later known as Crawfurd's Treaty — ceding Singapore and all islands and waters within ten geographical miles in perpetuity to the East India Company. The treaty completes Singapore's legal transformation from a tolerated trading post (the 1819 treaty) into permanent British property, achieved by squeezing the residual Malay sovereignty.",
+   "quote": {
+    "text": "The chiefs finally relented after resisting and forgoing their allowance for three months.",
+    "translation_en": "",
+    "locator": "Treaty of Friendship and Alliance is signed — https://www.nlb.gov.sg/main/article-detail?cmsuuid=c818356a-e1b9-4f8f-95b3-eee9b3351096"
+   },
+   "themes": [
+    "state-building"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The dollar amounts ($20,000 each, plus lifetime allowances) soften the coercive frame, and the chiefs are presented as characters who resisted for three months rather than as victims of an unequal treaty. The 1819 treaty is referenced as the already-eroded starting point: this same source describes Raffles, on his October 1822 return, having 'manipulated legislations and the terms of the 1819 treaty', which eroded the Malay chiefs' powers, territories and coffers even before Crawfurd's 1824 treaty completed the transfer. The emotional peak of the cluster: a sovereignty transfer, told as a deal.",
+   "source": {
+    "title": "HistorySG — Colonial Founding Cluster (1819-1826): treaties, the first schools and press, Raffles-era institutions",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general public",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1819-1945",
+    "kind": "government-encyclopedia"
+   },
+   "status": "verified",
+   "about": [
+    "IN"
+   ]
+  },
+  {
+   "id": "sg-anglo-dutch-treaty-1824",
+   "country": "SG",
+   "subject": "world-history",
+   "title": {
+    "en": "Anglo-Dutch Treaty (Treaty of London) of 1824: Singapore is confirmed British, the map is redrawn",
+    "local": "Signing of the Anglo-Dutch Treaty (Treaty of London) of 1824"
+   },
+   "date": {
+    "start": 1824,
+    "end": 1824,
+    "precision": "day",
+    "display": "17 March 1824"
+   },
+   "location": [
+    "London",
+    "Singapore",
+    "Malacca",
+    "Bencoolen (Sumatra)",
+    "Maluku (Moluccas / Spice Islands)"
+   ],
+   "actors": [
+    "Great Britain",
+    "Netherlands"
+   ],
+   "summary_as_taught": "On 17 March 1824, in London, Great Britain and the Netherlands signed a treaty to settle their seventeenth- and eighteenth-century rivalries in Southeast Asia once and for all. Under the territorial clauses the Dutch withdrew all objections to the British occupation of Singapore and ceded Malacca; Britain returned Bencoolen and all its Sumatran possessions. Neither power could henceforth sign treaties with rulers in the other's sphere, and Dutch monopolies in the Malay Archipelago were confined to the Maluku spice trade. The financial provisions settled outstanding claims, with the Dutch paying Britain £100,000. The chapter frames this as the moment the regional map was redrawn — British Malaya on one side, the Dutch East Indies on the other — with Singapore positioned firmly on the British side.",
+   "quote": {
+    "text": "The treaty redefined the spheres of influence of these two colonial powers in the region, eventually leading to the formation of British Malaya and the Dutch East Indies.",
+    "translation_en": "",
+    "locator": "Signing of the Anglo-Dutch Treaty (Treaty of London) of 1824 — https://www.nlb.gov.sg/main/article-detail?cmsuuid=5005d886-9c27-421e-a22d-44fb5965350c"
+   },
+   "themes": [],
+   "emphasis": 3,
+   "framing_notes": "Classified as world-history rather than national-history because the treaty is between two European empires over a region; Singapore is mentioned as one item in a larger cartography. The 'paper war' between Britain and the Netherlands is named (in another article) as the immediate context. The Maluku spice monopoly is preserved, not challenged — the chapter makes no anti-monopoly frame. The £100,000 indemnity is the only numerical tag. Notably, the chapter does not frame this as an unequal or coercive treaty; both parties are presented as settling a long-running quarrel between equals.",
+   "source": {
+    "title": "HistorySG — Colonial Founding Cluster (1819-1826): treaties, the first schools and press, Raffles-era institutions",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general public",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1819-1945",
+    "kind": "government-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-town-plan-reclamation-1822",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Raffles' Town Plan (Jackson Plan) and the first land reclamation at South Boat Quay",
+    "local": "Raffles Town Plan/Jackson Plan is initiated / Singapore's first land reclamation project begins"
+   },
+   "date": {
+    "start": 1822,
+    "end": 1823,
+    "precision": "month",
+    "display": "October 1822 – early 1823"
+   },
+   "location": [
+    "Singapore River south bank",
+    "Raffles Place (Tanjong Singapura)",
+    "South Boat Quay",
+    "Bras Basah area"
+   ],
+   "actors": [
+    "Sir Stamford Raffles",
+    "William Farquhar",
+    "Lieutenant Philip Jackson",
+    "Town Committee (A. L. Johnston, Captain Davies, George Bonham)",
+    "Chinese, Malay, and Indian coolies"
+   ],
+   "summary_as_taught": "When Raffles returned to Singapore in October 1822 he found that Farquhar had not followed his land-allocation instructions, so he formed a Town Committee in November with a European merchant and two officials. The committee consulted representatives from the Malay, Chinese, Bugis, Javanese and Arab communities, and Lieutenant Philip Jackson revised the layout — the earliest known map of the town. Communities were each allocated their own cluster on a grid: the Chinese and Indians along South Bridge Road and New Bridge Road, the Malay royals north of the European town next to the Bugis and Arab kampongs. On the same trip Raffles launched Singapore's first land reclamation, on swampy ground at what is now South Boat Quay. He ordered the small hill at Tanjong Singapura — today's Raffles Place — to be levelled and used to fill the marshy south-west bank of the Singapore River. Some 200 to 300 Chinese, Malay and Indian coolies, hired at one rupee a day, broke up the hill and carried the earth and stones down to the river. Raffles inspected and supervised the site twice a day; Farquhar auctioned off parcels at the hill's fringes to speed the clearing. Within three to four months the hill was flattened, the marshy south-west bank was filled, and the new lots were sold at high prices via auction.",
+   "quote": {
+    "text": "Some 200 to 300 Chinese, Malay and Indian coolies were hired at one rupee a day to break up the hill and transport the earth and stones to the Singapore River.",
+    "translation_en": "",
+    "locator": "Singapore's first land reclamation project begins — https://www.nlb.gov.sg/main/article-detail?cmsuuid=feddcf2a-2074-4ae6-b272-dc0db80e2146"
+   },
+   "themes": [
+    "builders",
+    "common-life"
+   ],
+   "emphasis": 5,
+   "framing_notes": "Combines two cluster articles (town plan + reclamation) because both occurred on Raffles' October-1822 trip and are physically the same event — a hill disappears, a swamp becomes a street grid. The chapter's most striking concrete detail is the coolies' wage (one rupee a day) and the labour composition (Chinese, Malay, Indian), which the framing prefigures as the multi-ethnic national composition. The ethnic-cluster town plan (kampong-by-race) is described in planning terms, not contested in this article — though the cartography persists visibly in modern place-names (Chinatown, Kampong Glam, Little India). The phrase 'Tanjong Singapura' used in the source contains 'Singapura' — the Malay name from which 'Singapore' derives.",
+   "source": {
+    "title": "HistorySG — Colonial Founding Cluster (1819-1826): treaties, the first schools and press, Raffles-era institutions",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general public",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1819-1945",
+    "kind": "government-encyclopedia"
+   },
+   "status": "verified",
+   "about": [
+    "CN",
+    "IN"
+   ]
+  },
+  {
+   "id": "sg-singapore-institution-1823",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Raffles establishes the Singapore Institution: foundation stone laid at dawn, 5 June 1823",
+    "local": "Raffles establishes the Singapore Institution"
+   },
+   "date": {
+    "start": 1823,
+    "end": 1823,
+    "precision": "day",
+    "display": "5 June 1823"
+   },
+   "location": [
+    "Bras Basah Road and Victoria Street, Singapore"
+   ],
+   "actors": [
+    "Sir Stamford Raffles",
+    "Sultan Hussain Shah of Johor",
+    "Temenggong Abdul Rahman",
+    "Munshi Abdullah"
+   ],
+   "summary_as_taught": "Raffles had conceived a premier educational institution as early as September 1819, with three explicit purposes: to educate the children of the Malay nobility and Chinese entrepreneurs; to instruct Europeans based in Southeast Asia in the native languages; and to be a centre of research and scientific enquiry. He had earlier proposed sending Malay princes to Calcutta, but the Sultan and Temenggong refused to send their sons abroad. Singapore would bring the education to them. The site — along today's Bras Basah Road and Victoria Street, in what became Singapore's historic educational corridor — was identified in a January 1823 letter to his cousin. The foundation stone was laid at six in the morning on 5 June 1823, in the presence of the Sultan, Temenggong and a large crowd of onlookers. According to records kept by Munshi Abdullah, the Malay literary figure, money in golden rupees and Spanish dollars was placed into a box embedded in the ground and welded shut; a twelve-gun salute was fired; and Raffles proclaimed the building 'The Institution.'",
+   "quote": {
+    "text": "As part of the ceremony, money in the form of golden rupees and Spanish dollars were placed into a box that was embedded in the ground. The box was then welded shut.",
+    "translation_en": "",
+    "locator": "Raffles establishes the Singapore Institution — https://www.nlb.gov.sg/main/article-detail?cmsuuid=9dd7ba3e-b0a7-4e15-8e59-2348b0e42db5"
+   },
+   "themes": [
+    "knowledge-quest",
+    "state-building"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The chapter presents this as Raffles' educational vision, but the colonial frame is explicit: the institution is for the Malay nobility's sons and Chinese entrepreneurs' children — Raffles' preferred leadership cast for the region. The 'centre for research and scientific enquiry' clause is the textbook's window onto knowledge-quest; today the site is associated with the National Museum of Singapore and the Singapore Management University area. Munshi Abdullah, cited here only as the record-keeper of the ceremony's details, is the contemporary Asian source used — an unusual bridge between colonial authority and indigenous record-keeping in this article. The institution is the antecedent of today's Raffles Institution and, by lineage, Raffles College and the National University of Singapore, none of which are spelled out in this short article.",
+   "source": {
+    "title": "HistorySG — Colonial Founding Cluster (1819-1826): treaties, the first schools and press, Raffles-era institutions",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general public",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1819-1945",
+    "kind": "government-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-straits-settlements-1826",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Formation of the Straits Settlements: Singapore, Malacca and Penang united under one presidency",
+    "local": "Formation of the Straits Settlements"
+   },
+   "date": {
+    "start": 1826,
+    "end": 1867,
+    "precision": "year",
+    "display": "1826 (became a Crown Colony on 1 April 1867)"
+   },
+   "location": [
+    "Singapore",
+    "Malacca",
+    "Penang",
+    "Calcutta",
+    "London (Colonial Office, from 1867)"
+   ],
+   "actors": [
+    "British East India Company",
+    "British Crown",
+    "Presidency of Bengal",
+    "governor-general of India"
+   ],
+   "summary_as_taught": "In 1826 the East India Company united the settlements of Singapore, Malacca and Penang into the Presidency of the Straits Settlements. The new presidency was abolished just four years later, in 1830, and the Straits Settlements became a residency under the Presidency of Bengal. In 1851 it was removed from Bengal and brought directly under the governor-general of India; in 1858, when the East India Company itself was abolished, the British Crown took over and continued to govern the Settlements from Calcutta. The chapter's hinge explanation for the next move is that the Calcutta administration was 'too far away from and unfamiliar with conditions in the settlements' — failing to understand and respond quickly to local needs. After years of agitation, the Straits Settlements came under direct British control as a Crown Colony on 1 April 1867. The 1826 unit is presented as the institutional birth of the Singapore that endured through colonial rule and into modern statehood.",
+   "quote": {
+    "text": "The colonial administration in Calcutta was too far away from and unfamiliar with conditions in the settlements.",
+    "translation_en": "",
+    "locator": "Formation of the Straits Settlements — https://www.nlb.gov.sg/main/article-detail?cmsuuid=57f1cda6-b5e7-4646-bd4f-14cb08181bfe"
+   },
+   "themes": [
+    "state-building"
+   ],
+   "emphasis": 4,
+   "framing_notes": "A pure administrative-history article: the chapter traces the legal-status twists of the Straits Settlements from 1826 EIC presidency through 1830 residency, 1851 direct rule and the 1858 Crown takeover, ending at the 1867 Crown Colony handover. Light on administrative substance (no census, budgets, or settler demographics), heavy on geography-and-capital — who governs the Settlements from where, and how far away. The Calcutta-as-too-distant framing is the textbook's explanation for why a crown colony was needed; it functions as the implicit argument that colonial governance requires proximity. The article ends the founding cluster of this unit administratively, even though it continues chronologically into 1867.",
+   "source": {
+    "title": "HistorySG — Colonial Founding Cluster (1819-1826): treaties, the first schools and press, Raffles-era institutions",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general public",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1819-1945",
+    "kind": "government-encyclopedia"
+   },
+   "status": "verified",
+   "about": [
+    "IN"
+   ]
+  },
+  {
+   "id": "sg-nutmeg-mania-and-canker",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Raffles's 1819 nutmeg gamble: breaking the Dutch spice monopoly, then losing to a beetle",
+    "local": "Wabak penyakit di ladang buah pala"
+   },
+   "date": {
+    "start": 1819,
+    "end": 1862,
+    "precision": "era",
+    "display": "1819–1862"
+   },
+   "location": [
+    "Fort Canning Hill (first planting)",
+    "Tanglin and Claymore districts (plantation boom)"
+   ],
+   "actors": [
+    "Sir Stamford Raffles (ordered the 1819 experiment)",
+    "H. N. (Henry Nicholas) Ridley (confirmed the beetle cause, decades later)"
+   ],
+   "summary_as_taught": "In late 1819, fresh from his second visit, Raffles ordered nutmeg seeds and trees shipped from Bencoolen to be planted on Fort Canning Hill — an experiment carrying real ambition: that Singapore and Penang might break the Dutch spice monopoly and supply 'all the spices needed by the civilised world'. By the late 1830s good profits had turned nutmeg cultivation into an 'unthinking' mania across the Tanglin and Claymore districts, where hills still carry the names of plantation owners (Oxley, Cuppage and Scott among them). Then came the 'nutmeg canker': first seen in the 1840s, it withered the fruit before ripening, and by the end of the 1850s had reached every plantation. By 1862 nutmeg cultivation in Singapore had ceased entirely. Large sums spent chasing the cause found nothing conclusive at the time — one 1865 writer blamed only 'natural decay' from bad husbandry — and it fell to H. N. Ridley, decades later, to confirm an insignificant beetle as the true culprit.",
+   "quote": {
+    "text": "There were great expectations that Singapore (and Penang) would allow the English to break the Dutch spice monopoly, and supply \"all the spices needed by the civilised world\".",
+    "translation_en": "",
+    "locator": "Disease sweeps through nutmeg plantations (https://www.nlb.gov.sg/main/article-detail?cmsuuid=6cd67ddb-c141-42ff-b6b9-0fe0a1a86bab)"
+   },
+   "themes": [],
+   "themes_proposed": [
+    "agricultural-boom-bust"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The chapter tells a rise-and-fall economic parable bookended by uncertainty: Raffles's ambition to break a Dutch monopoly opens the story, and decades of scientific bafflement close it — the true cause (an insignificant beetle) was only confirmed long after cultivation had already ended. The final verdict blames 'the inexperience of the amateur planters' rather than the disease itself, a subtly self-critical note in an otherwise confident colonial-economic chapter.",
+   "source": {
+    "title": "HistorySG — Colonial Founding Cluster (1819-1826): treaties, the first schools and press, Raffles-era institutions",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general public",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1819-1945",
+    "kind": "government-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-alexander-guthrie-1821",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Alexander Guthrie (1821): private British trade fills the gap left by the EIC's lost monopoly",
+    "local": "Peniaga perintis Alexander Guthrie tiba di Singapura"
+   },
+   "date": {
+    "start": 1821,
+    "end": 1824,
+    "precision": "era",
+    "display": "1821–1824"
+   },
+   "location": [
+    "Singapore (trading settlement)",
+    "Riau (previous preferred port, trade redirected from here)",
+    "Calcutta, India (opium source)",
+    "Canton, China (destination of the country trade)"
+   ],
+   "actors": [
+    "Alexander Guthrie (pioneer British merchant)",
+    "James Scott Clark (Guthrie's partner from 1824)",
+    "British East India Company (EIC)"
+   ],
+   "summary_as_taught": "Alexander Guthrie arrived in Singapore on 27 January 1821 to open a local branch of Thomas Harrington and Company — one of the British private traders who flocked to the new free port, barred until 1813 from direct trade with London by the EIC's monopoly. With that monopoly gone, private traders like Guthrie redirected the country trade between India and China away from Riau and into Singapore: European merchants took Chinese silk from junk traders and reshipped it to London on EIC cargoes, while leaving English cottons for the junk traders to carry home. Guthrie's firm, like other agency houses, sold British woollens and cottons to Asian merchants on credit against local produce, and dealt profitably in opium. In November 1823 he dissolved the Thomas Harrington branch and founded his own firm with a new partner, James Scott Clark, in February 1824 — later diversifying into storage, freight, insurance, banking agency and nutmeg cultivation.",
+   "quote": {
+    "text": "Another item that reaped handsome profits for Guthrie and other merchants was opium, an illegal commodity that was transported from Calcutta, India, to Singapore on ships owned by the EIC, and then loaded onto private vessels for distribution in China.",
+    "translation_en": "",
+    "locator": "Pioneer merchant Alexander Guthrie arrives in Singapore (https://www.nlb.gov.sg/main/article-detail?cmsuuid=00b9b41e-cc94-444e-97f8-df0ad01b9ddc)"
+   },
+   "themes": [],
+   "emphasis": 3,
+   "framing_notes": "The chapter narrates Singapore's founding-era economy through one biography, making concrete what the lane's other economic articles describe abstractly: private British merchants filling the vacuum the EIC's 1813 monopoly loss created, running silk-for-cotton-for-opium circuits between India, Singapore and China. The illegality of the opium trade is named plainly ('an illegal commodity') without further moral comment — stated as a business fact, not flagged as a problem.",
+   "source": {
+    "title": "HistorySG — Colonial Founding Cluster (1819-1826): treaties, the first schools and press, Raffles-era institutions",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general public",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1819-1945",
+    "kind": "government-encyclopedia"
+   },
+   "status": "verified",
+   "about": [
+    "CN",
+    "IN"
+   ]
+  },
+  {
+   "id": "sg-george-coleman-architect-1822",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "George D. Coleman: Singapore's first architect shapes the colonial townscape",
+    "local": "George D. Coleman memulakan kerja di Singapura"
+   },
+   "date": {
+    "start": 1822,
+    "end": 1844,
+    "precision": "era",
+    "display": "1822–1844"
+   },
+   "location": [
+    "Singapore",
+    "Fort Canning Hill (Coleman's grave)",
+    "Coleman Street / Coleman Bridge (named for him)"
+   ],
+   "actors": [
+    "George D. Coleman (Singapore's first architect)",
+    "Sir Stamford Raffles (first client, Residency House)",
+    "William Napier and Edward Boustead (newspaper co-founders)"
+   ],
+   "summary_as_taught": "George D. Coleman, born in Drogheda, Ireland, arrived in Singapore in June 1822 and became the settlement's first architect — his earliest commission was a Residency House for Raffles himself. Appointed Government Superintendent of Public Works in 1833, Coleman built the Palladian-style houses, adapted for the tropics, that set the fashion for Singapore's colonial architecture, and his surveying work produced the first comprehensive map of the town and its environs in 1836. Coleman Street and Coleman Bridge still carry his name; the Armenian Church and Caldwell House survive among his few remaining buildings, while his original Raffles Institution campus and first St Andrew's church have both been demolished. He also turned publisher, teaming with William Napier and Edward Boustead to launch The Singapore Free Press and Mercantile Advertiser in October 1835. Coleman left Singapore in 1841, returned in 1843, and died of a fever in 1844; he is buried in the old cemetery on Fort Canning Hill.",
+   "quote": {
+    "text": "He built many Palladian-style houses that were adapted to suit the tropics, and set the fashion for Singapore's colonial architecture.",
+    "translation_en": "",
+    "locator": "George D. Coleman commences work in Singapore (https://www.nlb.gov.sg/main/article-detail?cmsuuid=ad0b8733-a986-4e40-adde-54782caedb10)"
+   },
+   "themes": [
+    "builders"
+   ],
+   "emphasis": 3,
+   "framing_notes": "A short biographical sketch built almost entirely around material legacy — streets, bridges, churches, a map, a newspaper — with Coleman's own life (Irish birth, two absences from Singapore, death by fever) sketched only enough to bookend the buildings. The chapter records both his surviving and demolished works evenhandedly, without treating either as more significant than the other.",
+   "source": {
+    "title": "HistorySG — Colonial Founding Cluster (1819-1826): treaties, the first schools and press, Raffles-era institutions",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general public",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1819-1945",
+    "kind": "government-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-john-crawfurd-scholar-administrator",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "John Crawfurd: the scholar-administrator who 'turned Raffles's dream into a reality'",
+    "local": "John Crawfurd dilantik Residen British kedua"
+   },
+   "date": {
+    "start": 1823,
+    "end": 1868,
+    "precision": "era",
+    "display": "1823–1868"
+   },
+   "location": [
+    "Singapore",
+    "Penang (early EIC posting)",
+    "London (Straits Settlements Association, 1868)"
+   ],
+   "actors": [
+    "John Crawfurd (second British Resident, scholar-administrator)",
+    "William Farquhar (predecessor as Resident)",
+    "Sir Stamford Raffles"
+   ],
+   "summary_as_taught": "John Crawfurd succeeded Farquhar as Singapore's second British Resident on 9 June 1823, having joined the EIC's Medical Service in 1803 and served in Penang from 1808. The chapter is emphatic about his dual reputation as administrator and author — his books include History of the Indian Archipelago, A Grammar and Dictionary of the Malay Language with a Preliminary Dissertation, and A Descriptive Dictionary of the Indian Islands & Adjacent Countries — and credits his term in office with a marked increase in Singapore's population, trade and revenue. As the chapter puts it: 'While Raffles and Farquhar laid the basis for the founding of Singapore, it was Crawfurd who turned Raffles's dream into a reality.' Crawfurd left the residency in 1826 and Singapore itself in 1830; in the last year of his life, 1868, he became the first president of the London-based Straits Settlements Association, formed to protect the settlements' interests.",
+   "quote": {
+    "text": "While Raffles and Farquhar laid the basis for the founding of Singapore, it was Crawfurd who turned Raffles's dream into a reality.",
+    "translation_en": "",
+    "locator": "John Crawfurd is appointed second British Resident (https://www.nlb.gov.sg/main/article-detail?cmsuuid=48f453f7-60d7-4cc4-98a7-d6e2ec783a2a)"
+   },
+   "themes": [
+    "knowledge-quest",
+    "state-building"
+   ],
+   "emphasis": 4,
+   "framing_notes": "This article does separate rhetorical work from the treaty-signing article covering the same resident: here Crawfurd is framed not as the treaty's author but as the intellectual and administrator who consolidated the settlement, with the chapter's own verdict elevating him above even Raffles and Farquhar in practical terms ('turned Raffles's dream into a reality') — a striking claim for an official encyclopedia to make about its third-ranked founding figure. The scholarly bibliography (three books on language and geography) is given equal narrative weight to his governance record.",
+   "source": {
+    "title": "HistorySG — Colonial Founding Cluster (1819-1826): treaties, the first schools and press, Raffles-era institutions",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general public",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1819-1945",
+    "kind": "government-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-first-newspapers-lat-pau",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "The first press: an English paper in 1824, and Lat Pau, the region's first Chinese daily, in 1881",
+    "local": "Lat Pau, akhbar harian Cina pertama Singapura"
+   },
+   "date": {
+    "start": 1824,
+    "end": 1932,
+    "precision": "era",
+    "display": "1824–1932"
+   },
+   "location": [
+    "Singapore"
+   ],
+   "actors": [
+    "See Ewe Lay (Lat Pau's founder, a Peranakan)",
+    "T. Chong Eng (Lat Pau's founding editor)",
+    "Yeh Chi-Yun (lead writer, 40 years)"
+   ],
+   "summary_as_taught": "Singapore's earliest English-language newspaper began publication on 1 January 1824, within years of the settlement's founding. Fifty-seven years later, on 9 December 1881, a notice announced Lat Pau (叻報), the region's first Chinese-language daily — named after the Hokkien and Cantonese rendering of selat ('straits'). Founded by See Ewe Lay, a Peranakan from Malaya, the eight-page paper mixed local and foreign news, reprints from Hong Kong and Shanghai papers, translations from the English press, and imperial edicts from China, but it never matched its English counterpart's circulation — 200 copies to The Free Press's 400 by 1890, rising only to 550 in 1900 as readers hungered for news of a changing China. Lead writer Yeh Chi-Yun carried the paper for 40 years; after his death, English-educated successors struggled to manage Chinese-educated staff, and new rivals (Nanyang Siang Pau, 1923; Sin Chew Jit Poh, 1929) drew away readers. The Lat Pau Press was finally liquidated on 31 March 1932.",
+   "quote": {
+    "text": "A Chinese newspaper called the Lat Pau Kuan, or Chinese Daily News, will be published from to-morrow under the editorship of Mr T. Chong Eng.",
+    "translation_en": "",
+    "locator": "Lat Pau, Singapore's first Chinese daily, is launched (https://www.nlb.gov.sg/main/article-detail?cmsuuid=ef65aa99-cff9-4730-bbde-9ad7eb6523d2)"
+   },
+   "themes": [],
+   "emphasis": 3,
+   "framing_notes": "The article fulfils the unit's own promise of covering 'the first schools and press': English printing arrives with the settlement itself in 1824, but Chinese-language print culture takes nearly six decades longer, and even then never rivals the English paper's reach. The chapter frames Lat Pau's slow decline as a generational and linguistic failure (English-educated heirs unable to manage Chinese-educated staff) rather than a business failure alone, and treats the newspaper's parallel role as commercial printer and bookseller as what kept it solvent long after its news product had been eclipsed.",
+   "source": {
+    "title": "HistorySG — Colonial Founding Cluster (1819-1826): treaties, the first schools and press, Raffles-era institutions",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general public",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1819-1945",
+    "kind": "government-encyclopedia"
+   },
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
+  },
+  {
+   "id": "sg-ord-crown-colony-governor-1867",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Harry Ord becomes the first Crown Colony governor of the Straits Settlements",
+    "local": ""
+   },
+   "date": {
+    "start": 1867,
+    "precision": "month",
+    "display": "1 April 1867"
+   },
+   "location": [
+    "Singapore, Malacca and Penang (the Straits Settlements)",
+    "Government House (now the Istana), Singapore"
+   ],
+   "actors": [
+    "Harry St. George Ord (first Crown Colony Governor)",
+    "the colonial Executive and Legislative Councils",
+    "European and Chinese merchants of Singapore"
+   ],
+   "summary_as_taught": "On 1 April 1867 the Straits Settlements was separated from British India and made a Crown Colony in its own right, with Harry St. George Ord appointed its first governor. A constitution provided for Executive and Legislative Councils to assist him. Ord had a 'masterful and overbearing' personality that put him at odds with the unofficial members of the Legislative Council and the mercantile community, and he was accused of personal extravagance for building Government House (today's Istana). Yet he was acknowledged as a capable administrator for turning 'a dependency which had always been a burden on Indian finances' into a prosperous colonial port-settlement; he retired in 1873 and was succeeded by Andrew Clarke.",
+   "quote": {
+    "text": "Ord faced considerable opposition – especially from the unofficial members in the Legislative Council and the mercantile community in Singapore – due to his \"masterful and overbearing\" personality.",
+    "translation_en": "",
+    "locator": "Harry Ord is governor of the Straits Settlements — https://www.nlb.gov.sg/main/article-detail?cmsuuid=4ddbdb38-2b7b-475b-a391-d1ba04a3ea8e"
+   },
+   "themes": [
+    "state-building"
+   ],
+   "emphasis": 5,
+   "framing_notes": "Singapore's foundational constitutional moment: 1 April 1867 is taught as the political birthday of modern Singapore. The chapter pairs Ord with the simultaneous founding of the Straits Settlements Civil Service (also 1867), and quietly reframes the transition as Singapore becoming self-sustaining — no longer a financial burden on India. The 'masterful and overbearing' phrase is preserved verbatim along with the rehabilitation through administrative success.",
+   "source": {
+    "title": "Crown Colony Institutions (1864–1883): Harbour Board, Governor Ord, the Suez Canal, the Chinese Protectorate",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general-public",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1819-1945",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
+  },
+  {
+   "id": "sg-suez-canal-singapore-trade-boom-1869",
+   "country": "SG",
+   "subject": "world-history",
+   "title": {
+    "en": "The opening of the Suez Canal and Singapore's trade boom",
+    "local": ""
+   },
+   "date": {
+    "start": 1869,
+    "precision": "day",
+    "display": "17 November 1869"
+   },
+   "location": [
+    "Isthmus of Suez, Egypt",
+    "Boat Quay and New Harbour (later Keppel Harbour), Singapore"
+   ],
+   "actors": [
+    "the colonial government of the Straits Settlements",
+    "the steamship lines now calling at Singapore"
+   ],
+   "summary_as_taught": "The Suez Canal, opened on 17 November 1869 after a decade of construction, let vessels avoid the long voyage around the African Cape and channelled a flood of steam shipping through Singapore. The colony's total trade volume jumped from $39 million in 1869 to $71 million in 1870 and $105 million by 1879. Port activity migrated from Boat Quay to the deeper berths of New Harbour (renamed Keppel Harbour c. 1900): steamers calling rose from 99 in 1869 to 541 in 1879, while sailing ships grew far more slowly (65 to 91 over the same decade). Reclamation of Telok Ayer Bay, the new Anson Road and Keppel Road, a tram line and the commercial rise of Tanjong Pagar all flowed from this new global geometry.",
+   "quote": {
+    "text": "The shorter travelling time, along with other factors such as the greater usage of steamers rather than sailing ships, led to an increase in trade between Europe and Asia.",
+    "translation_en": "",
+    "locator": "Opening of the Suez Canal — https://www.nlb.gov.sg/main/article-detail?cmsuuid=15fcae20-2e3d-4eec-b5ab-2384f1aac2b9"
+   },
+   "themes": [],
+   "emphasis": 4,
+   "framing_notes": "Told as a world-history event with Singapore as principal beneficiary — the canal is the chapter's hinge between a sleepy entrepôt and a steam-age global port. The article gives precise year-by-year trade figures and counts of steamers versus sailing ships, but is silent on the canal's geopolitical consequences for Egypt or on the diplomatic storms that followed its opening.",
+   "source": {
+    "title": "Crown Colony Institutions (1864–1883): Harbour Board, Governor Ord, the Suez Canal, the Chinese Protectorate",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general-public",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1819-1945",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified",
+   "about": [
+    "EG"
+   ]
+  },
+  {
+   "id": "sg-pangkor-treaty-1874",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "The Pangkor Treaty of 1874: end of British non-intervention in the Malay States",
+    "local": ""
+   },
+   "date": {
+    "start": 1874,
+    "precision": "day",
+    "display": "20 January 1874"
+   },
+   "location": [
+    "Pangkor Island, Perak (Malay States)",
+    "Singapore (seat of the colonial government and the mercantile lobby)"
+   ],
+   "actors": [
+    "Governor Andrew Clarke",
+    "Raja Abdullah of Perak",
+    "Tan Kim Cheng and William H. Read (Singapore merchants)",
+    "James W. Birch (first British Resident of Perak)",
+    "Chinese secret societies contesting the Larut tin fields"
+   ],
+   "summary_as_taught": "The Pangkor Engagement of 20 January 1874 recognised Raja Abdullah as Sultan of Perak and installed a British Resident with general advisory powers over all matters except Malay religion and custom. Behind the document lay a decade in which Chinese secret-society feuds over the Larut tin mines had paralysed the west-coast trade, the Straits Settlements mercantile community had appealed in vain for intervention, and the new Governor Andrew Clarke had been tasked to 'promote the restoration of peace and order, and to secure protection to trade and commerce with the native territories'. The treaty ended London's long-standing non-intervention policy and introduced the Residential system across Perak, Selangor and Negeri Sembilan — and Singapore, as the region's commodity-export centre, was an explicit beneficiary.",
+   "quote": {
+    "text": "Signed on 20 January 1874, the Pangkor Treaty provided for the appointment of a British resident to advise the Sultan of Perak on all matters except Malay religion and customs as well as to oversee the collection of revenue and general administration.",
+    "translation_en": "",
+    "locator": "Pangkor Treaty is signed — https://www.nlb.gov.sg/main/article-detail?cmsuuid=07f0aaea-4348-4e34-947e-69448be4407f"
+   },
+   "themes": [
+    "state-building"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter frames the treaty as the moment British Malaya — and therefore modern Singapore's hinterland — began to take institutional shape, with the Singapore mercantile elite as a protagonist alongside the colonial state. Frontier violence in the Malay States and the later abuses of the Residential system are not in the article.",
+   "source": {
+    "title": "Crown Colony Institutions (1864–1883): Harbour Board, Governor Ord, the Suez Canal, the Chinese Protectorate",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general-public",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1819-1945",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
+  },
+  {
+   "id": "sg-chinese-protectorate-1877",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "The Chinese Protectorate is established in Singapore",
+    "local": ""
+   },
+   "date": {
+    "start": 1877,
+    "precision": "month",
+    "display": "1 June 1877"
+   },
+   "location": [
+    "North Canal Road, Singapore (first Protectorate office)",
+    "the wider Straits Settlements"
+   ],
+   "actors": [
+    "William A. Pickering (first Protector of Chinese, from 3 May 1877)",
+    "the Straits Settlements colonial government"
+   ],
+   "summary_as_taught": "Following the Chinese Immigration and Crimping Ordinances of 1877, Singapore set up a government department charged with 'all matters relating to the Chinese community': regulating coolie immigration, eliminating abuses in the trade, suppressing the trafficking of women and girls for prostitution, and breaking the grip of Chinese secret societies. The first Protector, William A. Pickering — fluent in several Chinese dialects and in written Chinese, and government interpreter since 1871 — opened his office in a shophouse on North Canal Road on 1 June 1877; the new Protectorate also set out to build up a pool of qualified Chinese-speaking European officers on whom it would depend.",
+   "quote": {
+    "text": "Its main concerns were the regulation of Chinese immigration, specifically the elimination of abuses in the coolie trade and the trafficking of women and girls for prostitution, as well as the suppression of Chinese secret societies.",
+    "translation_en": "",
+    "locator": "Chinese Protectorate is established — https://www.nlb.gov.sg/main/article-detail?cmsuuid=523f1488-c3fb-49c7-86bb-1e6281e05263"
+   },
+   "themes": [
+    "state-building"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The institution is taught as Singapore's pioneering state apparatus for managing a migrant majority population. The article foregrounds Pickering's linguistic qualifications as the founding credential and is silent on the Protectorate's limitations or community resistance.",
+   "source": {
+    "title": "Crown Colony Institutions (1864–1883): Harbour Board, Governor Ord, the Suez Canal, the Chinese Protectorate",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general-public",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1819-1945",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
+  },
+  {
+   "id": "sg-first-rubber-trees-singapore-1877",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "First rubber seedlings arrive at the Singapore Botanic Gardens",
+    "local": ""
+   },
+   "date": {
+    "start": 1877,
+    "precision": "day",
+    "display": "11 June 1877"
+   },
+   "location": [
+    "Royal Botanic Gardens, Kew (England)",
+    "Singapore Botanic Gardens",
+    "Kuala Kangsar, Perak",
+    "Malacca"
+   ],
+   "actors": [
+    "Kew Gardens, England",
+    "Henry Nicholas Ridley (later director of the Singapore Botanic Gardens, 1888–1912)",
+    "Malayan coffee, tapioca, gambier, pepper and sugar planters"
+   ],
+   "summary_as_taught": "On 11 June 1877 a Kew Gardens consignment of 22 rubber seedlings reached Singapore — the second attempt, after a full batch of 50 had perished on the voyage the year before. Planters ignored rubber because more profitable crops dominated and a tree took six years to mature. Over the next two decades, Ridley and his colleagues at the Singapore Botanic Gardens invented the herring-bone tapping method, ran field trials on spacing, processing and shipping, and proselytised coffee growers; world demand exploded with Dunlop's 1888 pneumatic tyre and Malayan coffee was destroyed by disease, and the new crop became the backbone of the regional economy.",
+   "quote": {
+    "text": "little was known of rubber planting and many planters were reluctant to take the risk of planting a crop that would require about six years to reach maturity.",
+    "translation_en": "",
+    "locator": "First rubber trees are planted in Singapore — https://www.nlb.gov.sg/main/article-detail?cmsuuid=a8ceea4c-1c8b-4c9a-885c-b85038b39e4c"
+   },
+   "themes": [
+    "knowledge-quest"
+   ],
+   "emphasis": 3,
+   "framing_notes": "A 'seed event' — the planted seedling becomes, in retrospect, the foundation of an industry that defined Malaya for half a century. The article foregrounds Ridley and the Botanic Gardens as a heroic research site; the eventual labour conditions on rubber estates are not in scope.",
+   "source": {
+    "title": "Crown Colony Institutions (1864–1883): Harbour Board, Governor Ord, the Suez Canal, the Chinese Protectorate",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general-public",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1819-1945",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-tanjong-pagar-dock-expropriation-1905",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "The British government takes over the Tanjong Pagar Dock Company",
+    "local": ""
+   },
+   "date": {
+    "start": 1905,
+    "precision": "day",
+    "display": "1 July 1905"
+   },
+   "location": [
+    "Tanjong Pagar (Keppel Harbour), Singapore",
+    "London (Tanjong Pagar Dock Company Committee)"
+   ],
+   "actors": [
+    "the Government of the Straits Settlements",
+    "the London Committee of the Tanjong Pagar Dock Company",
+    "the Straits Settlements Legislative Council"
+   ],
+   "summary_as_taught": "By 1905 the monopolistic Tanjong Pagar Dock Company — with about two-thirds of its capital held in London — owned almost all the wharf and dry-dock land at New Harbour, and its obsolete equipment was choking the very port it profited from. The colonial government pushed through the Tanjong Pagar Dock Bill, which the Legislative Council called 'perhaps the most important that had ever been introduced to the Council', and expropriated the firm after a year of arbitration that cost the state roughly three times its original offer (~$755 versus ~$240 per share). On 1 July 1905 the government assumed control through the new Tanjong Pagar Dock Board — the institutional seedbed of the Singapore Harbour Board (1913) and ultimately the Port of Singapore Authority (1964).",
+   "quote": {
+    "text": "The bill, described as \"perhaps the most important that had ever been introduced to the Council\", also made provisions for the payment of compensation to be conducted by arbitration should both parties fail to agree on the amount.",
+    "translation_en": "",
+    "locator": "British government gains control of Tanjong Pagar Dock Co. — https://www.nlb.gov.sg/main/article-detail?cmsuuid=2f11c4ad-c1bd-49ee-b915-0f37ac3bc685"
+   },
+   "themes": [
+    "state-building"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter frames the takeover as a nationalising moment — a privately controlled, mostly London-owned monopoly on the colony's strategic port being absorbed by the local state. It is taught as the institutional seedbed of PSA and modern Maritime and Port Authority Singapore. The high price paid in arbitration is left in the text as sober fact rather than a critique of the original offer.",
+   "source": {
+    "title": "Crown Colony Institutions (1864–1883): Harbour Board, Governor Ord, the Suez Canal, the Chinese Protectorate",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general-public",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1819-1945",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-straits-settlements-presidency",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "The Presidency of the Straits Settlements is formed; Robert Fullerton becomes its first governor",
+    "local": "海峡殖民地成立"
+   },
+   "date": {
+    "start": 1826,
+    "end": 1832,
+    "precision": "year",
+    "display": "1826–1832"
+   },
+   "location": [
+    "Penang",
+    "Singapore",
+    "Malacca",
+    "Calcutta"
+   ],
+   "actors": [
+    "Robert Fullerton (Penang governor, then first governor of the Straits Settlements)",
+    "Robert Ibbetson (his successor as resident)",
+    "Lord William Bentinck (governor-general of India)"
+   ],
+   "summary_as_taught": "In 1826 the British East India Company united Singapore, Penang and Malacca into the Presidency of the Straits Settlements, with the Penang governor Robert Fullerton appointed its first chief. Fullerton's principal concern was to make the new presidency pay for itself through new taxes and court fees, but the proposals met merchant opposition and the presidency ran in deficit. In 1829 the governor-general of India, Lord William Bentinck, arrived with orders to reorganise; Fullerton returned to Europe in 1830 when the Straits Settlements was demoted from a presidency to a residency under the Presidency of Bengal. In 1832 Bentinck moved the seat of government from Penang to Singapore, having 'chosen Singapore because of its increasing importance and its proximity to Java and the Archipelago.'",
+   "quote": {
+    "text": "chose Singapore because of its increasing importance and its proximity to Java and the Archipelago.",
+    "translation_en": "",
+    "locator": "Singapore becomes admin centre of the Straits Settlements — https://www.nlb.gov.sg/main/article-detail?cmsuuid=e9600931-19db-4a18-8366-8ae5aea35464"
+   },
+   "themes": [
+    "state-building"
+   ],
+   "emphasis": 4,
+   "framing_notes": "This opening arc teaches Singapore's elevation from junior member of the 1826 trio to administrative capital by 1832 as a consequence of fiscal failure rather than imperial design — Fullerton's inability to balance the books triggers the imperial reorganisation that makes Singapore the seat of government. The chapter begins in 1826, deliberately after Raffles' 1819 founding, and stays focused on institutional mechanics rather than founding individuals or treaties; the named actors are imperial officials (Fullerton, Bentinck), never local ones.",
+   "source": {
+    "title": "Early Colonial Institutions (1826-1845): governors, schools, the Chamber of Commerce, early photography",
+    "publisher": "National Library Board, Singapore",
+    "year": 2024,
+    "grade": "Public / Reference",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1819-1945",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified",
+   "about": [
+    "IN"
+   ]
+  },
+  {
+   "id": "sg-singapore-free-school",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "The Singapore Free School opens — the colony's first English school",
+    "local": "新加坡免费学校"
+   },
+   "date": {
+    "start": 1834,
+    "precision": "day",
+    "display": "1 August 1834"
+   },
+   "location": [
+    "High Street at the foot of Fort Canning Hill (temporary premises)",
+    "Raffles Institution building, Bras Basah Road"
+   ],
+   "actors": [
+    "Reverend F. J. Darrah (Chaplain of the Mission Chapel)",
+    "J. H. Moor (first headmaster)",
+    "the trustees of the Raffles Institution"
+   ],
+   "summary_as_taught": "Noting there was no English school in Singapore at the time, the Mission Chapel's chaplain Reverend F. J. Darrah appealed for a free school and lending library. Calcutta would not fund it, so Darrah began Sunday-afternoon classes at the Mission Chapel and the public responded with $335 in subscriptions and $45 pledged monthly. The Singapore Free School officially opened on 1 August 1834 with 46 boys and J. H. Moor as first headmaster. When the High Street premises fell into disrepair, the school moved into the restored Raffles Institution building in December 1837, where its funds and property were transferred to the Raffles Institution's trustees by 1839.",
+   "quote": {
+    "text": "Noting that there was no English school in Singapore at the time, Reverend F. J. Darrah, who was then Chaplain of the Mission Chapel, appealed to the government for a grant to establish a free school and a lending library.",
+    "translation_en": "",
+    "locator": "Singapore Free School is opened — https://www.nlb.gov.sg/main/article-detail?cmsuuid=34e52586-72fa-4d0c-9551-a9fd86cb89ab"
+   },
+   "themes": [
+    "builders",
+    "state-building"
+   ],
+   "emphasis": 3,
+   "framing_notes": "Told as an instance of civil society doing what imperial Calcutta would not: when the higher colonial government refused to fund an English school, the chaplain went around it and the merchant community underwrote it directly through subscriptions. The school is later absorbed into the Raffles Institution structure in 1839, ending its brief period of independent subscription-funded governance.",
+   "source": {
+    "title": "Early Colonial Institutions (1826-1845): governors, schools, the Chamber of Commerce, early photography",
+    "publisher": "National Library Board, Singapore",
+    "year": 2024,
+    "grade": "Public / Reference",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1819-1945",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-singapore-chamber-commerce",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "The Singapore Chamber of Commerce is formed by the mercantile community",
+    "local": "新加坡商会成立"
+   },
+   "date": {
+    "start": 1837,
+    "precision": "day",
+    "display": "8 February 1837"
+   },
+   "location": [
+    "Singapore"
+   ],
+   "actors": [
+    "A. L. Johnston (first president, head of Singapore's first European mercantile house)",
+    "the multi-racial first committee of leading figures of Singapore's business community"
+   ],
+   "summary_as_taught": "On 8 February 1837 the Singapore mercantile community founded the Singapore Chamber of Commerce — at the time the oldest private-sector representative organisation on the island — to resist encroachments on the island's free-port status by the Bengal Government in India and to resist the Bengal Government's attempt to replace the Spanish dollar and Dutch guilder with the Indian rupee as the local currency, with the merchants preferring the British dollar instead. Its first committee was explicitly multi-racial, drawing on leading figures of the business community. The chamber's influence later extended into politics, securing a right of nomination to the Legislative Council from 1887 to 1955.",
+   "quote": {
+    "text": "it was founded to resist the encroachments on the island's free-port status by the Bengal Government in India.",
+    "translation_en": "",
+    "locator": "Singapore Chamber of Commerce is formed — https://www.nlb.gov.sg/main/article-detail?cmsuuid=43a291e4-cc72-4341-8f28-e3b156c992e2"
+   },
+   "themes": [
+    "state-building"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Singapore's civil society and its free-port identity are born together: the chamber's founding act is resistance to a distant imperial government's attempt to absorb the settlement into its currency regime. The chapter describes the founding committee as multi-racial — but in the same article also records that between 1870 and 1915 the chamber was composed only of Europeans, attributing this honestly to the loss of Chinese support rather than to design, a tension quietly documented rather than glossed over.",
+   "source": {
+    "title": "Early Colonial Institutions (1826-1845): governors, schools, the Chamber of Commerce, early photography",
+    "publisher": "National Library Board, Singapore",
+    "year": 2024,
+    "grade": "Public / Reference",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1819-1945",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-earliest-photograph-singapore",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "The daguerreotype arrives in Singapore — Stronach's first photographs and Dutronquoy's first commercial studio",
+    "local": "银版照相术传入新加坡"
+   },
+   "date": {
+    "start": 1841,
+    "end": 1843,
+    "precision": "year",
+    "display": "c. 1841–1843"
+   },
+   "location": [
+    "Bonham Hill (present-day Fort Canning Hill)",
+    "the residence of Governor Samuel George Bonham",
+    "No. 3 Coleman Street (the London Hotel)"
+   ],
+   "actors": [
+    "Dr Stronach (ship's doctor on an American warship visiting the harbour)",
+    "Munshi Abdullah bin Abdul Kadir",
+    "Reverend Benjamin Keasberry",
+    "Governor Samuel George Bonham",
+    "Gaston Dutronquoy (French-speaking Jersey-born house painter and hotel-keeper, Singapore's first commercial photographer)"
+   ],
+   "summary_as_taught": "The daguerreotype was officially unveiled at the French Academy of Science in Paris in August 1839. Within a few years the earliest-known photographs of Singapore were taken by Dr Stronach, a ship doctor on an American warship visiting the harbour, and described in detail in the Hikayat Abdullah, the Malay-language memoir of Munshi Abdullah bin Abdul Kadir first published in 1849 — the photographs themselves are no longer extant. At least two were taken: one of 'the whole settlement of Singapore in detail' shown to Abdullah by Rev. Benjamin Keasberry, and another taken the week after from Bonham Hill (today Fort Canning Hill) at the invitation of Governor Bonham. In December 1843 the house painter turned hotel-keeper Gaston Dutronquoy placed the first advertisement in The Singapore Free Press for photographic services, charging $10 for a single portrait and $15 for two people.",
+   "quote": {
+    "text": "Stronach was invited to the governor's house to show the workings of his camera to guests, including Keasberry, who in turn invited Abdullah.",
+    "translation_en": "",
+    "locator": "Earliest recorded photograph of Singapore — https://www.nlb.gov.sg/main/article-detail?cmsuuid=fae3780c-ecbc-415e-8282-be0dd8910d32"
+   },
+   "themes": [
+    "knowledge-quest"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Told as a Singapore arrival story via trade routes: within about two years of the technology being unveiled in Paris, an American naval doctor has photographed the town from Government Hill, and within four years a French-speaking Jersey-born hotel-keeper is selling portraits commercially. The chapter credits Munshi Abdullah's Hikayat as the sole surviving record of Stronach's actual images — a quiet example of the local-language archive as historical evidence, since the photographs themselves are gone. The article also notes an unresolved date dispute (c.1841 vs. 1844) without resolving it.",
+   "source": {
+    "title": "Early Colonial Institutions (1826-1845): governors, schools, the Chamber of Commerce, early photography",
+    "publisher": "National Library Board, Singapore",
+    "year": 2024,
+    "grade": "Public / Reference",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1819-1945",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-st-margarets-school",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Maria Dyer founds St Margaret's School to rescue mui tsai girls",
+    "local": "圣玛格烈学校"
+   },
+   "date": {
+    "start": 1842,
+    "precision": "year",
+    "display": "1842"
+   },
+   "location": [
+    "A shophouse on North Bridge Road, Singapore"
+   ],
+   "actors": [
+    "Maria Dyer (English missionary, London Missionary Society)",
+    "Samuel Dyer (Maria's husband, died 1843)",
+    "Miss A. Grant (Society for Promoting Female Education in China, India, and the East)",
+    "Sophia Cooke (longest-serving principal, 42 years from 1853)"
+   ],
+   "summary_as_taught": "In 1842 the English missionary Maria Dyer of the London Missionary Society — transiting through Singapore with her husband Samuel on the way to China — was moved by the plight of mui tsai ('little sister' in Cantonese), the bonded domestic servant girls of the Chinese community. She obtained permission to house them and began Singapore's first school for girls in a shophouse on North Bridge Road, teaching English, the Christian faith and home economics. After her husband died in 1843 Maria handed the school to Miss A. Grant; Sophia Cooke later led the school for 42 years, when it was known colloquially as 'Miss Cooke's school' and was so renowned that many Christian men in China sought its graduates as brides.",
+   "quote": {
+    "text": "St Margaret's School began as a missionary effort to save mui tsai (\"Little sister\" in Cantonese), or bonded domestic servant.",
+    "translation_en": "",
+    "locator": "St Margaret's School – Singapore's oldest girls' school — https://www.nlb.gov.sg/main/article-detail?cmsuuid=a204ba18-914e-44e5-9b30-efa3b0cfbdf4"
+   },
+   "themes": [
+    "women-rising",
+    "generosity"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The most emotionally textured of the chapter's institutional foundings: a passing stranger who refuses to pass through, sees bonded children, and stays. The article is unusually explicit about gender — 'the first school for girls in Singapore established in a time when the education of women was considered unimportant' — and the chapter also records that the school's rescue-mission origins later shaped its funding: 1939 grant-in-aid was given only on condition that non-Christian teachers be admitted, a constraint the founding mission could not have anticipated.",
+   "source": {
+    "title": "Early Colonial Institutions (1826-1845): governors, schools, the Chamber of Commerce, early photography",
+    "publisher": "National Library Board, Singapore",
+    "year": 2024,
+    "grade": "Public / Reference",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1819-1945",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified",
+   "about": [
+    "CN",
+    "IN"
+   ]
+  },
+  {
+   "id": "sg-po-lady-mary-wood",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "The P&O steamer Lady Mary Wood arrives, transforming mail and travel to and from Britain",
+    "local": "铁行轮船公司玛丽伍德号抵达"
+   },
+   "date": {
+    "start": 1845,
+    "precision": "day",
+    "display": "4 August 1845"
+   },
+   "location": [
+    "Singapore harbour",
+    "the Far East route from Ceylon or Calcutta through the Strait of Malacca to Penang and Singapore, and on to Hong Kong via the South China Sea"
+   ],
+   "actors": [
+    "Peninsular and Oriental Steam Navigation Company (P&O)",
+    "Lady Mary Wood (paddle-wheel steamer, built 1842, gross tonnage 556, horsepower 250)",
+    "Spottiswoide & Connolly / Spottiswoode & Connolly (Singapore agents for booking and cargo)"
+   ],
+   "summary_as_taught": "On 4 August 1845 the first P&O steamer on the Far East route was sighted from Singapore: the Lady Mary Wood, a paddle-wheel steamer built in 1842, gross tonnage 556 and 250 horsepower, taking 41 days from London and 8 days from Ceylon. Her arrival regularised mail — on her return passage she carried 4,757 mail packets, with 3,989 bound for Europe and the rest for Penang, India and Aden. By 1848 the practice had become standard: a red flag hoisted on Government Hill (Fort Canning Hill) signalled mail from Europe by day, a yellow flag mail from China, and a gun was fired at night; transit from London to Singapore dropped below 34 days by 1854 and to 26 days under a 1867 contract.",
+   "quote": {
+    "text": "On her return passage, Lady Mary Wood carried 4,757 mail packets – 3,989 bound for Europe and the rest for Penang, India as well as Aden in Yemen.",
+    "translation_en": "",
+    "locator": "Arrival of the first P&O steamship — https://www.nlb.gov.sg/main/article-detail?cmsuuid=4301f69a-9f16-4a46-894f-0e552dbe11e8"
+   },
+   "themes": [],
+   "themes_proposed": [
+    "imperial-mail-network",
+    "global-connectivity-infrastructure"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter treats the P&O's arrival not as a commercial footnote but as the moment Singapore becomes a reliable node in an imperial communications network: the single steamship is given precise metrics (tonnage, horsepower, port-to-port days), and the Fort Canning Hill red-and-yellow flag signalling system is described as a piece of shared local knowledge that would persist for decades. None of the existing theme keys quite fit — this is closer to 'one-earth' (international infrastructure) than to peace-building per se, so a candidate spirit is proposed.",
+   "source": {
+    "title": "Early Colonial Institutions (1826-1845): governors, schools, the Chamber of Commerce, early photography",
+    "publisher": "National Library Board, Singapore",
+    "year": 2024,
+    "grade": "Public / Reference",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1819-1945",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
+  },
+  {
+   "id": "sg-fort-fullerton-and-singapore-stone",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Fort Fullerton: built to guard the river, it destroys the Singapore Stone, and is itself later demolished",
+    "local": "Kota Fullerton dan Batu Singapura"
+   },
+   "date": {
+    "start": 1829,
+    "end": 1873,
+    "precision": "era",
+    "display": "1829–1873"
+   },
+   "location": [
+    "Battery Point, mouth of the Singapore River",
+    "site of today's Fullerton Hotel"
+   ],
+   "actors": [
+    "Robert Fullerton (namesake, first governor)",
+    "Straits Settlements government (1872 review, demolition decision)"
+   ],
+   "summary_as_taught": "Fort Fullerton, one of Singapore's earliest fortifications, was built in 1829 at Battery Point to guard the mouth of the Singapore River, named for the settlement's first governor. Its 1840s-1850s expansions came at a cost the chapter states plainly: one enlargement destroyed the ancient Singapore Stone in 1843. By 1854-1859 the fort had grown to nearly three times its original size, reaching from the river to Johnston's Pier, armed with 68-pounder guns. In June 1872 the government reviewed the whole fortification strategy and found it self-defeating: Fort Fullerton sat right against the densest, most valuable part of town, so an enemy bombardment aimed at the fort would likely destroy the town around it instead. The government demolished the fort in June 1873 to build a General Post Office; today the Fullerton Hotel occupies the site.",
+   "quote": {
+    "text": "During the 1840s and 1850s, the fort underwent a series of expansions, one of which resulted in the destruction of the Singapore Stone in 1843.",
+    "translation_en": "",
+    "locator": "Fort Fullerton is built (https://www.nlb.gov.sg/main/article-detail?cmsuuid=333a971b-8dc4-4a80-8f66-580e49c048fe)"
+   },
+   "themes": [],
+   "themes_proposed": [
+    "erased-heritage"
+   ],
+   "emphasis": 4,
+   "framing_notes": "A short infrastructure story that quietly closes a loop from earlier eras of this corpus: the fort built to guard the harbour destroys the Singapore Stone — one of the only surviving physical inscriptions from ancient Singapura — during its own expansion, and is itself later found to be a liability and demolished. The chapter states the Stone's destruction and the fort's own eventual demolition in the same matter-of-fact administrative register, without dwelling on either as loss.",
+   "source": {
+    "title": "Early Colonial Institutions (1826-1845): governors, schools, the Chamber of Commerce, early photography",
+    "publisher": "National Library Board, Singapore",
+    "year": 2024,
+    "grade": "Public / Reference",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1819-1945",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-insane-hospital-1841",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "From the Convict Gaol to the Insane Hospital: Singapore's first mental-health reform",
+    "local": "Hospital Sakit Jiwa pertama Singapura"
+   },
+   "date": {
+    "start": 1840,
+    "end": 1861,
+    "precision": "era",
+    "display": "1840–1861"
+   },
+   "location": [
+    "Junction of Bras Basah Road and Bencoolen Street (Insane Hospital, 1841)",
+    "near the race course and Kandang Kerbau Maternity Hospital (Lunatic Asylum, 1859–61)"
+   ],
+   "actors": [
+    "William Montgomerie (Senior Surgeon, drew up the asylum plan)",
+    "Samuel George Bonham (Governor who appealed for the hospital)",
+    "William John Butterworth (Governor who exposed the conditions)",
+    "Thomas Oxley (Senior Surgeon who reformed patient care)"
+   ],
+   "summary_as_taught": "For Singapore's first two decades, people with mental illness were locked up with convicts in the Convict Gaol to save costs — until October 1840, when one inmate murdered another and Governor Samuel George Bonham appealed to Bengal for a proper hospital. Senior Surgeon William Montgomerie argued against deporting patients to India, since locals would be better served by their own countrymen in a familiar place and language, and drew up the plan for a 30-bed Insane Hospital, completed in 1841 — though it still stood beside the convict jail, sharing its warders. When William John Butterworth became governor in June 1843 and toured the institutions, he was appalled to find one patient dead in his cell and two others naked and emaciated; he placed the hospital under Senior Surgeon Thomas Oxley, who improved patients' health and introduced paid occupational therapy — oakum-picking, basket-weaving, gutta-percha production — whose income helped sustain the hospital and clothe the patients. Europeans were admitted only as paupers, so the patients were overwhelmingly Asian, and overcrowding persisted even after a 1851 enlargement. Only in 1858, when Indian legislation on lunatic asylums prompted proper funding, was a new 100-patient Lunatic Asylum built, completed in 1861.",
+   "quote": {
+    "text": "he toured the various institutions in Singapore and was appalled by the deplorable conditions of the patients in the insane hospital – he found one dead in his cell and two others naked and emaciated.",
+    "translation_en": "",
+    "locator": "Singapore's first asylum for the mentally ill is built (https://www.nlb.gov.sg/main/article-detail?cmsuuid=0eb9d0bb-84f0-457b-92bb-2e1fc66dc969)"
+   },
+   "themes": [],
+   "themes_proposed": [
+    "care-for-the-vulnerable"
+   ],
+   "emphasis": 4,
+   "framing_notes": "One of the chapter's few stories with real moral stakes: a scandal (a murdered inmate, then a governor's shock at finding patients dead and starving) drives reform, and reform is measured out in occupational therapy that both restored patients' 'mental faculties' and paid for their own care. The chapter is also candid about the colour line inside the institution — Europeans admitted only as paupers, meaning the asylum's population was 'primarily Asians' — stated as fact rather than commented on.",
+   "source": {
+    "title": "Early Colonial Institutions (1826-1845): governors, schools, the Chamber of Commerce, early photography",
+    "publisher": "National Library Board, Singapore",
+    "year": 2024,
+    "grade": "Public / Reference",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1819-1945",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-butterworth-governor-1843",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "\"Butterpot the Great\": an unpopular governor who built lighthouses, hospitals and a militia",
+    "local": "William Butterworth, Gabenor Negeri-Negeri Selat"
+   },
+   "date": {
+    "start": 1843,
+    "end": 1855,
+    "precision": "era",
+    "display": "1843–1855"
+   },
+   "location": [
+    "Singapore",
+    "Straits Settlements"
+   ],
+   "actors": [
+    "William J. Butterworth (Governor of the Straits Settlements, 'Butterpot the Great')",
+    "Edmund Blundell (acting governor passed over, later Butterworth's successor)",
+    "Samuel George Bonham (Butterworth's predecessor)"
+   ],
+   "summary_as_taught": "William J. Butterworth of the Madras army succeeded Samuel Bonham as governor of the Straits Settlements in 1843 — an unwelcome surprise, since acting governor Edmund Blundell had been expected to get the post. Taking up his duties 'in a blaze of unpopularity', the stiff and pompous newcomer was nicknamed 'Butterpot the Great', though he won over the population by the end of his term. After Chinese secret societies rioted in May 1854, Butterworth backed Singapore's first volunteer defence force, the Singapore Volunteer Rifle Corps, and became its first colonel; his twelve years in office also built the Horsburgh and Raffles lighthouses and two hospitals (the Chinese Pauper Hospital, now Tan Tock Seng Hospital, and the European Seamen's Hospital). At his March 1855 retirement, the communities of Singapore — including the Chamber of Commerce, praising the 'remarkable commercial growth achieved during the period of his administration' — presented addresses of appreciation; he was succeeded by the once-passed-over Blundell.",
+   "quote": {
+    "text": "the newcomer Butterworth came to be better known as \"Butterpot the Great\" for his stiff and pompous personality.",
+    "translation_en": "",
+    "locator": "William Butterworth is governor of the Straits Settlements (https://www.nlb.gov.sg/main/article-detail?cmsuuid=e420104e-d919-4b29-9803-89d02c9d66d5)"
+   },
+   "themes": [
+    "state-building"
+   ],
+   "emphasis": 4,
+   "framing_notes": "A classic redemption arc: an unpopular, mocked appointee ('Butterpot the Great') who nonetheless leaves office having built lighthouses, hospitals and Singapore's first home-grown defence force, and receives grateful send-off addresses from the very merchant community that might have resented him most. The chapter's affection for the nickname — quoted in the article — suggests HistorySG enjoys this kind of colonial-personality colour more than it usually admits in its drier institutional entries.",
+   "source": {
+    "title": "Early Colonial Institutions (1826-1845): governors, schools, the Chamber of Commerce, early photography",
+    "publisher": "National Library Board, Singapore",
+    "year": 2024,
+    "grade": "Public / Reference",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1819-1945",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-societies-ordinance-secret-societies",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "From tolerance to suppression: Chinese secret societies and the 1889 Societies Ordinance",
+    "local": "Enakmen Persatuan — daripada toleransi kepada penindasan"
+   },
+   "date": {
+    "start": 1845,
+    "end": 1890,
+    "precision": "era",
+    "display": "1845–1890"
+   },
+   "location": [
+    "Straits Settlements (Singapore, Penang, Malacca)"
+   ],
+   "actors": [
+    "Chinese secret societies / hoey (e.g. the Ghee Hok Society)",
+    "W. A. Pickering (first Protector of the Chinese, attacked 1887)",
+    "Cecil Clementi Smith (Governor who backed suppression)"
+   ],
+   "summary_as_taught": "Chinese secret societies, or hoey — brotherhoods tracing their origins to the Triad Society of Qing China — flourished as Chinese immigrants poured into Malaya in the early 19th century, offering each new sinkeh assistance, protection, kinship and spiritual belonging through 'secret rituals and an oath' binding members to silence. British administrators at first valued the hoey leaders as intermediaries for indirect rule over the Chinese population, even as rivalry within and between societies produced public riots across the Straits Settlements between 1845 and 1885 — riots the authorities tolerated rather than risk driving the societies underground. An 1869 ordinance, despite its name, mainly forced societies to register rather than banning them; the turning point came in 1887, when W. A. Pickering, the first Protector of the Chinese, was severely wounded in an attack allegedly incited by the Ghee Hok Society. With Governor Cecil Clementi Smith and the Colonial Office now backing suppression, the Societies Ordinance became law in 1889 and took effect on 1 January 1890, outlawing any unregistered society of more than ten members. Eighteen major hoeys — ten in Singapore, five in Penang, three in Malacca — were declared dangerous and dissolved.",
+   "quote": {
+    "text": "The last straw came in 1887 when W. A. Pickering, the first Protector of the Chinese, was severely wounded in an attack allegedly incited by the Ghee Hok Society.",
+    "translation_en": "",
+    "locator": "Societies Ordinance comes into force (https://www.nlb.gov.sg/main/article-detail?cmsuuid=236e6276-e5c1-43ce-b988-bf3a89cf4328)"
+   },
+   "themes": [],
+   "themes_proposed": [
+    "tolerance-to-suppression"
+   ],
+   "emphasis": 5,
+   "framing_notes": "One of the chapter's most substantial and double-edged institutional stories: secret societies are first described sympathetically, almost anthropologically, as a source of 'assistance, protection... kinship and spiritual fulfillment' for the era's most vulnerable arrivals, and colonial administrators are shown valuing them as a tool of indirect rule — before the narrative pivots to riots, an assassination attempt on the Protector of the Chinese, and dissolution. The chapter is candid that suppression came only after decades of deliberate tolerance, and that the 1869 ordinance's 'suppression' name was itself a euphemism for registration, not a ban — the real crackdown waited for Pickering's 1887 wounding to supply the political will.",
+   "source": {
+    "title": "Early Colonial Institutions (1826-1845): governors, schools, the Chamber of Commerce, early photography",
+    "publisher": "National Library Board, Singapore",
+    "year": 2024,
+    "grade": "Public / Reference",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1819-1945",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
+  },
+  {
+   "id": "sg-raffles-girls-school-origin-1844",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "The Raffles Institution opens a girls' department (1844): a quieter parallel to St Margaret's",
+    "local": "Jabatan kanak-kanak perempuan Institusi Raffles"
+   },
+   "date": {
+    "start": 1844,
+    "end": 1883,
+    "precision": "era",
+    "display": "1844–1883"
+   },
+   "location": [
+    "Bras Basah Road, Singapore (Singapore Institution premises)",
+    "George Family's Old Mansion (from 1871)"
+   ],
+   "actors": [
+    "The trustees of the Raffles Institution",
+    "The 8-member Ladies Committee"
+   ],
+   "summary_as_taught": "On 4 March 1844 the trustees of the Singapore Institution Free School (later Raffles Institution) decided to open a girls' department, aiming — like St Margaret's School, founded two years earlier — to shelter local girls from 'a life of servitude and vice'. It opened with just eleven students, five day scholars and six boarders, clothed and fed by the school and taught moral development alongside sewing and cooking, under an eight-member Ladies Committee that ran everything from classroom work to the department's finances. Enrolment crept from 19 students in 1854 to 71 in 1864, and the department moved twice — to the Eastern Wing of the Singapore Institution building in 1847, then to the George family's old mansion in 1871. In 1879 it separated from the boys' school entirely to become the independent Raffles Girls' School, with 77 students; by 1883, now with 118 day scholars and 16 boarders, it moved into its own building behind the Raffles Institution.",
+   "quote": {
+    "text": "The main objective of the department was to shelter local girls from a life of servitude and vice.",
+    "translation_en": "",
+    "locator": "Singapore Institution Free School sets up girls' department (https://www.nlb.gov.sg/main/article-detail?cmsuuid=00c1c0ff-39bc-43e6-b187-dd21fd918578)"
+   },
+   "themes": [
+    "women-rising"
+   ],
+   "emphasis": 3,
+   "framing_notes": "A quieter parallel to the St Margaret's School story in the same chapter — both begin around the same years (1842, 1844) with the same rescue-and-educate mission for vulnerable local girls, but this one grows from inside an already-established boys' institution rather than from a passing missionary's initiative, and its 35-year path to full independence (1844 to 1879) is told entirely through enrolment numbers and building moves, with no individual founder or teacher named the way Maria Dyer or Sophia Cooke are in the sibling article.",
+   "source": {
+    "title": "Early Colonial Institutions (1826-1845): governors, schools, the Chamber of Commerce, early photography",
+    "publisher": "National Library Board, Singapore",
+    "year": 2024,
+    "grade": "Public / Reference",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1819-1945",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-labour-party-founded",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "The Singapore Labour Party is inaugurated",
+    "local": "The Singapore Labour Party is inaugurated"
+   },
+   "date": {
+    "start": 1948,
+    "end": 1954,
+    "precision": "month",
+    "display": "1 September 1948 – 21 August 1954"
+   },
+   "location": [
+    "Singapore"
+   ],
+   "actors": [
+    "M. A. Majid (Singapore Seamen's Union)",
+    "M. P. D. Nair (Army Civil Services Union)",
+    "Peter Williams (Army Civil Services Union)"
+   ],
+   "summary_as_taught": "On 1 September 1948, English-educated Indian trade unionists M. A. Majid of the Singapore Seamen's Union, and M. P. D. Nair and Peter Williams of the Army Civil Services Union inaugurated the Singapore Labour Party. Modelled on the British Labour Party, the SLP aimed to break communist influence in the labour movement while pushing for full self-government for Singapore by 1954 and merger with Malaya to form a 'socialist society in Malaya.' After winning two of seven contested seats in the April 1951 Legislative Assembly election and briefly surpassing the dominant Progressive Party on the City Council in December 1951 by taking three of six seats, internal dissensions split the SLP in December 1952, and it merged on 21 August 1954 with the Singapore Socialist Party to form the Singapore Labour Front.",
+   "quote": {
+    "text": "Modelled after the British Labour Party, the SLP strived to break the communist influence in the labour movement by advancing the interests of workers, improving their living conditions and ensuring a more equitable distribution of wealth.",
+    "translation_en": "",
+    "locator": "Singapore Labour Party is formed — https://www.nlb.gov.sg/main/article-detail?cmsuuid=2fd3f8f0-392e-489e-a515-2c5cf6140815"
+   },
+   "themes": [
+    "state-building"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Framed as Singapore's first postwar attempt to construct a non-communist labour movement on the British party model, and explicitly named in the chapter title. The narrative acknowledges strong early electoral showings but ends with the 1952 split and 1954 merger — softened is any lineage between the post-merger Labour Front and the PAP that will be founded later in 1954.",
+   "alignment": {
+    "also": [
+     "cold-war"
+    ]
+   },
+   "source": {
+    "title": "Early Postwar Society (1948-1954): the Labour Party, family planning, the first Master Plan, city status",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "Public",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1946-1964",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-family-planning-association",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Family Planning Association of Singapore is founded",
+    "local": "Family Planning Association of Singapore is founded"
+   },
+   "date": {
+    "start": 1949,
+    "end": 1966,
+    "precision": "month",
+    "display": "22 July 1949 – 1966"
+   },
+   "location": [
+    "South Bridge Road (first clinic)",
+    "Geylang Road (first clinic)",
+    "North Bridge Road (first clinic)",
+    "Singapore"
+   ],
+   "actors": [
+    "T. P. F. McNeice (first president)",
+    "Mary Tan (municipal lady-health officer)",
+    "Mrs. H. B. Amstutz"
+   ],
+   "summary_as_taught": "The Family Planning Association of Singapore was formed on 22 July 1949 by a group of doctors, social workers and concerned individuals to extend organised, large-scale family planning services beyond the limited municipal-clinic hours. The chapter frames the association as a humane, technical response to 'dire postwar conditions, particularly food and housing shortages amid a population boom,' and notes the Social Welfare Department's feeding centres treated only the symptoms of undernourishment. The new Municipal Commission majority approval came on 27 May 1949; the FPA opened its first three clinics in November 1949 and ran eleven urban and rural clinics by year-end. It operated until 1966, when the Singapore government took over the function through the Singapore Family Planning and Population Board.",
+   "quote": {
+    "text": "advocate the provision of facilities for scientific contraception to mitigate the evils of ill-health and overcrowding",
+    "translation_en": "",
+    "locator": "Family Planning Association is established — https://www.nlb.gov.sg/main/article-detail?cmsuuid=0f89c10a-0bdb-45c1-8652-d6efae6fb2c0"
+   },
+   "themes": [
+    "state-building",
+    "common-life"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Explicitly named in the chapter title. The chapter leaves out the later coercive turn of Singapore's population policy and frames the original mission as welfare-oriented — 'to mitigate the evils of ill-health and overcrowding.' The 1966 transfer from voluntary association to statutory board is the text's only forward reference; the post-1966 record is left to other HistorySG articles.",
+   "source": {
+    "title": "Early Postwar Society (1948-1954): the Labour Party, family planning, the first Master Plan, city status",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "Public",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1946-1964",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-city-status-granted",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Singapore is proclaimed a City of the British Commonwealth",
+    "local": "Singapore is proclaimed a City of the British Commonwealth"
+   },
+   "date": {
+    "start": 1951,
+    "end": 1951,
+    "precision": "day",
+    "display": "22 September 1951"
+   },
+   "location": [
+    "Municipal Building (later City Hall), Singapore"
+   ],
+   "actors": [
+    "King George VI",
+    "Sir Franklin Gimson (Governor of Singapore)",
+    "T. P. F. McNeice (Municipal President)"
+   ],
+   "summary_as_taught": "On 22 September 1951 Singapore was proclaimed a City of the British Commonwealth by a royal charter issued by King George VI, with the charter noting that the elevation would provide the colony with 'a new set of liberties, privileges and immunities.' The petition had been launched by municipal commissioners in August 1950 after seeing Nairobi become the first British colonial capital granted city status that year, and was approved by the King in July 1951. The official City Day ceremony two months later, on 22 September 1951, was attended by about 50,000 people; Governor Sir Franklin Gimson presented the Charter and Royal Seal to Municipal President T. P. F. McNeice on the steps of the Municipal Building — to be renamed City Hall. The Municipal Commission was simultaneously reconstituted as the City Council, its members renamed city councillors, an annually elected mayor was instituted, and the colony was renamed the City of Singapore in place of the Town of Singapore.",
+   "quote": {
+    "text": "The event was known as City Day and was attended by about 50,000 people.",
+    "translation_en": "",
+    "locator": "Singapore is conferred city status — https://www.nlb.gov.sg/main/article-detail?cmsuuid=7333873b-d517-4a75-b828-331a30673b30"
+   },
+   "themes": [
+    "state-building"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter's emotional peak — a public ceremony of fifty thousand witnessing the colony being told what it had already become. The act is positioned as recognition rather than concession: the petition is initiated locally after Nairobi, and the celebratory tone is unhedged. The renaming of the Municipal Building as City Hall completes the institutional framework that will make Singapore a credible site for self-government in 1959.",
+   "source": {
+    "title": "Early Postwar Society (1948-1954): the Labour Party, family planning, the first Master Plan, city status",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "Public",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1946-1964",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-council-of-joint-action",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "The Council of Joint Action is formed to demand equal pay for local officers",
+    "local": "The Council of Joint Action is formed to demand equal pay for local officers"
+   },
+   "date": {
+    "start": 1952,
+    "end": 1954,
+    "precision": "month",
+    "display": "July 1952 – 17 March 1954"
+   },
+   "location": [
+    "Victoria Memorial Hall",
+    "Singapore"
+   ],
+   "actors": [
+    "Kenneth Michael Byrne",
+    "Goh Keng Swee",
+    "S. Rajaratnam",
+    "Lee Kuan Yew (secretary)"
+   ],
+   "summary_as_taught": "In July 1952, twenty-two government employees' unions and associations formed the Council of Joint Action to demand fairer terms of service for locally domiciled officers, after the British colonial government granted marriage and family allowances to expatriate officers but refused to extend the same benefit to local officers. The council organised a mass meeting at Victoria Memorial Hall on 14 November 1952 attended by over 2,000 local officers, which resolved that the colonial government was practising racial discrimination. After council leader Byrne was charged with gross insubordination for speaking to the press without authority (charges later dropped), the government entered negotiations and accepted on 17 March 1954 the recommendations of the Ritson report: higher pay for lower-wage local officers, family allowance folded into basic pay, and increased cost-of-living allowances. The chapter names the four leaders — Byrne, Goh Keng Swee, S. Rajaratnam and secretary Lee Kuan Yew — as men who would later help found the People's Action Party, with Lee becoming Singapore's first prime minister in 1959.",
+   "quote": {
+    "text": "The latter viewed the decision as an act of discrimination and decided to start an action committee to lodge a claim for equal treatment before the colonial government.",
+    "translation_en": "",
+    "locator": "Council of Joint Action is established — https://www.nlb.gov.sg/main/article-detail?cmsuuid=bd4bf720-8cec-4027-9cf4-7fc97346e936"
+   },
+   "themes": [
+    "justice-cry",
+    "state-building"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The article is the seedbed of PAP history: the four leaders identified here later shape post-1959 Singapore. The chapter accepts the local officers' own framing of the dispute as 'an act of discrimination' without colonial-sympathy qualifiers and frames the eventual concession as a negotiated settlement. The gross-insubordination charge against Byrne — quietly dropped — is the closest the chapter comes to registering the violence the colonial state could deploy against its own officers.",
+   "source": {
+    "title": "Early Postwar Society (1948-1954): the Labour Party, family planning, the first Master Plan, city status",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "Public",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1946-1964",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-first-master-plan",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Singapore's first Master Plan is approved",
+    "local": "Singapore's first Master Plan is approved"
+   },
+   "date": {
+    "start": 1951,
+    "end": 1958,
+    "precision": "year",
+    "display": "December 1951 – 8 August 1958"
+   },
+   "location": [
+    "Singapore (whole island; central urban, urban and rural areas; satellite towns at Woodlands, Bulim/Jurong and Yio Chu Kang)"
+   ],
+   "actors": [
+    "Singapore Improvement Trust",
+    "British colonial government"
+   ],
+   "summary_as_taught": "An amendment to the Singapore Improvement Ordinance in December 1951 required the Singapore Improvement Trust to carry out a diagnostic survey and prepare a master plan to guide Singapore's land use and development — the first such plan since Raffles's Town Plan of 1822. The chapter frames the document as the restoration of an interrupted tradition, implicitly holding the colonial state responsible for the intervening decades of 'laissez-faire' planning that had produced slums and overcrowding in the city core. The two-year survey (1952–1953) covered land and building use across central, urban and rural areas, traffic flow and prospective industries; the draft was completed in 1955 and exhibited for public feedback for six weeks in 1956. Approved by the government on 8 August 1958, the plan proposed to reduce overcrowding by increasing peripheral housing, clear slums and attap housing for resettlement in modern flats, ring the city with a green belt, build three self-sufficient satellite towns (Woodlands, Bulim — later Jurong — and Yio Chu Kang), reserve land for industry, and build new roads and car parks.",
+   "quote": {
+    "text": "This was the first master plan of Singapore since Raffles's Town Plan was initiated in 1822.",
+    "translation_en": "",
+    "locator": "First Master Plan is approved — https://www.nlb.gov.sg/main/article-detail?cmsuuid=ef5af33f-bc66-4080-81d4-013564ba3119"
+   },
+   "themes": [
+    "builders",
+    "state-building"
+   ],
+   "emphasis": 5,
+   "framing_notes": "Explicitly named in the chapter title. The chapter anchors the plan to Raffles (1822), presenting state planning as Singapore's recovery of its founding tradition after a colonial lapse. The two-million-post-1970 population projection is left in the document as the future benchmark. Softened: the eventual under-performance of the satellite-towns as 'self-sufficient' — Woodlands and Yio Chu Kang never became the envisioned independent towns — and the plan's mid-1990s supersession by the Concept Plan are not registered here.",
+   "source": {
+    "title": "Early Postwar Society (1948-1954): the Labour Party, family planning, the first Master Plan, city status",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "Public",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1946-1964",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-queenstown-satellite-town",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Queenstown, Singapore's first satellite town",
+    "local": "Queenstown, Singapore's first satellite town"
+   },
+   "date": {
+    "start": 1952,
+    "end": 1968,
+    "precision": "year",
+    "display": "1952 – early 1970s"
+   },
+   "location": [
+    "Queenstown, between Alexandra Road, Ridout Road and the Malayan railway line near Tanglin Halt",
+    "former Buller Camp site"
+   ],
+   "actors": [
+    "Singapore Improvement Trust",
+    "Housing and Development Board (successor)",
+    "residents of prewar attap-hut village (displaced)"
+   ],
+   "summary_as_taught": "Before World War II, the Queenstown site was home to hundreds of people living in attap huts and earning a living from vegetables, fruit, pigs and poultry; a British military camp called Buller Camp stood on Alexandra Road. The site's clearance in 1952 launched one of the earliest housing estates built by the Singapore Improvement Trust — and Singapore's first satellite new town, named after Queen Elizabeth II to mark her coronation. Estimated at five years and roughly $80 million, the satellite town was designed to be self-contained, with shops, schools, factories, playing fields, cinemas, churches, libraries, markets, community and public buildings. The estate was taken over by the successor Housing and Development Board in the early 1970s; between 1952 and 1968, 19,372 housing units were built in the area.",
+   "quote": {
+    "text": "It was estimated at the time that the housing programme in Queenstown would need five years to complete at a cost of about $80 million.",
+    "translation_en": "",
+    "locator": "Development of Queenstown, Singapore's first satellite town — https://www.nlb.gov.sg/main/article-detail?cmsuuid=ecd861b6-87eb-4f95-bfb9-4cc439cf44ea"
+   },
+   "themes": [
+    "builders",
+    "common-life"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Embodies the Master Plan vision in concrete form — the textbook teaches the satellite-towns language in the same chapter and ends it with a working example. The naming for Queen Elizabeth II's coronation is recorded without comment, a soft moment of imperial-era recognition the chapter does not interrogate. The prewar rural village life of the displaced residents is named; the displacement itself is described as clearance of the former military site, not by any displacement vocabulary.",
+   "source": {
+    "title": "Early Postwar Society (1948-1954): the Labour Party, family planning, the first Master Plan, city status",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "Public",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1946-1964",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-lloyd-valberg-first-olympian-1948",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Lloyd Valberg becomes Singapore's first Olympian",
+    "local": ""
+   },
+   "date": {
+    "start": 1948,
+    "end": 1948,
+    "precision": "day",
+    "display": "Competed at Wembley Stadium 30 July 1948; returned to Singapore 27 October 1948"
+   },
+   "location": [
+    "Wembley Stadium, London; Singapore"
+   ],
+   "actors": [
+    "Lloyd Oscar Valberg"
+   ],
+   "summary_as_taught": "As the sole athlete the cash-strapped Singapore Olympic and Sports Council could afford to send to the 1948 London Olympics, high-jumper Lloyd Oscar Valberg — a Singapore fireman who had set a new national high-jump record of 1.87 m in 1947 using the 'belly roll' technique — became the first athlete ever to represent Singapore at an Olympic Games. In the qualifying round at Wembley Stadium on 30 July 1948, Valberg cleared the qualifying height of 1.87 m only on his third and final attempt, but in the final itself he could manage only 1.80 m, placing somewhere between 8th (by local press count) and equal 14th (by the official games report) — the sources disagree. Rather than sail straight home, Valberg went on to Scotland for an athletics meet (fourth place in both high jump and hurdles) and a four-week course with the London Fire Brigade, before returning to Singapore on 27 October 1948.",
+   "quote": {
+    "text": "As the colony's sole representative in the games, Valberg became the first athlete to represent Singapore in an Olympic Games.",
+    "translation_en": "",
+    "locator": "Lloyd Valberg becomes Singapore's first Olympian — https://www.nlb.gov.sg/main/article-detail?cmsuuid=98db39fe-8238-4e69-aca7-21eeda58dc59"
+   },
+   "themes": [
+    "common-life"
+   ],
+   "emphasis": 4,
+   "framing_notes": "A modest, human-scale 'first' story: not a national triumph (he didn't medal, and the sources can't even agree on his exact final placing) but a marker of pride simply in being present at all, sent alone because that was all the colony's sports council could afford. The chapter treats his day job as a fireman and his post-Olympics detour to train with the London Fire Brigade as of a piece with his athletic identity, not a footnote to it. Not narrated in the drafter's original selection; restored here as the unit's most purely personal 'first' story.",
+   "source": {
+    "title": "Early Postwar Society (1948-1954): the Labour Party, family planning, the first Master Plan, city status",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "Public",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1946-1964",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-cpib-established-1952",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Corrupt Practices Investigation Bureau is set up",
+    "local": ""
+   },
+   "date": {
+    "start": 1952,
+    "end": 1960,
+    "precision": "year",
+    "display": "Set up September 1952; Prevention of Corruption Act enacted 17 June 1960"
+   },
+   "location": [
+    "Singapore"
+   ],
+   "actors": [
+    "British colonial government (founding)",
+    "PAP government (post-1959 revamp)"
+   ],
+   "summary_as_taught": "The Corrupt Practices Investigation Bureau (CPIB) was set up by the colonial government in September 1952 to replace the Anti-Corruption Branch of the Criminal Investigation Department, but its early years were hugely undermined by a lack of investigative capability and the absence of a reliable anti-corruption law — corruption was rampant in the colonial period. After Singapore attained self-government in 1959, the PAP-led government revamped the bureau, and the Prevention of Corruption Act of 17 June 1960 gave CPIB officers real teeth: the power to arrest corruption suspects and to access their financial accounts and premises. Despite a small staff, the CPIB went on to crack high-profile cases against sitting ministers — Wee Toon Boon in 1975, Teh Cheang Wan in 1986 — and the chapter credits its 'relentless pursuit' with helping make Singapore 'one of the least corrupt in the world today.'",
+   "quote": {
+    "text": "The bureau's relentless pursuit in eradicating corruption in Singapore is one of the factors that has made the country one of the least corrupt in the world today.",
+    "translation_en": "",
+    "locator": "Corrupt Practices Investigation Bureau is set up — https://www.nlb.gov.sg/main/article-detail?cmsuuid=09325feb-9611-4052-be91-6388123d1105"
+   },
+   "themes": [
+    "state-building"
+   ],
+   "themes_proposed": [
+    "clean-governance"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter is unusually candid about the bureau's colonial-era failure — rampant corruption during the colonial days — before crediting the post-1959 PAP government with the legislative teeth (arrest powers, financial-records access) that made CPIB effective. The bureau's small staff size is presented as a mark of efficiency rather than a limitation. This is one of the few places in the corpus where the chapter explicitly measures Singapore's present-day international reputation against its own institutional history. Not narrated in the drafter's original selection; restored here as a clean fit for the lane's governance-as-creed identity.",
+   "source": {
+    "title": "Early Postwar Society (1948-1954): the Labour Party, family planning, the first Master Plan, city status",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "Public",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1946-1964",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-public-service-commission-1951",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Public Service Commission is formed",
+    "local": ""
+   },
+   "date": {
+    "start": 1950,
+    "end": 1957,
+    "precision": "year",
+    "display": "Interim PSC established 1 March 1950; made permanent by the PSC Ordinance 1 January 1951; given executive control by the amended ordinance 29 January 1957"
+   },
+   "location": [
+    "Singapore"
+   ],
+   "actors": [
+    "British colonial government"
+   ],
+   "summary_as_taught": "The Public Service Commission (PSC) was set up by the British colonial government — an interim body from 1 March 1950, made permanent by the PSC Ordinance on 1 January 1951 — to aid the Malayanisation of Singapore's civil service, following a 1946 British White Paper that made local staffing a precondition for colonial self-government. Until 1957 the PSC only advised the government on appointments and promotions, but the amended PSC Ordinance of 29 January 1957 gave it executive control over appointments, promotions, dismissals and discipline, requiring the governor to act on its advice. Recruiting locals for the civil service in earnest triggered an exodus of expatriate officers who had expected to stay on after self-government, leaving vacancies too senior for available local candidates — a gap the government tried to close with the new Singapore State Scholarship, administered by the PSC itself.",
+   "quote": {
+    "text": "Up until 1957, the PSC acted more like an adviser to the government on matters pertaining to the appointments and promotions of public officers.",
+    "translation_en": "",
+    "locator": "Public Service Commission is formed — https://www.nlb.gov.sg/main/article-detail?cmsuuid=f97ce305-d913-4af1-96d0-b49114434496"
+   },
+   "themes": [
+    "state-building"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The article frames Malayanisation as policy handed down from London (the 1946 White Paper) rather than won through local pressure — a top-down decolonization story, in contrast to the bottom-up pay-equality campaign the Council of Joint Action mounted the following year. The unintended consequence — a senior-staffing gap when expatriates left faster than qualified locals could be found — is recorded candidly rather than smoothed over. Not narrated in the drafter's original selection; restored here as the unit's clearest decolonization-administrative thread, a policy counterpart to the Council of Joint Action's activism.",
+   "source": {
+    "title": "Early Postwar Society (1948-1954): the Labour Party, family planning, the first Master Plan, city status",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "Public",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1946-1964",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-tao-nan-school",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Tao Nan School is established",
+    "local": ""
+   },
+   "date": {
+    "start": 1906,
+    "end": 1916,
+    "precision": "year",
+    "display": "Founded 18 November 1906; new Armenian Street building completed March 1912; switched to Mandarin medium in 1916"
+   },
+   "location": [
+    "Siam House, North Bridge Road (opposite St Andrew's Cathedral); 39 Armenian Street (today's Peranakan Museum), Singapore"
+   ],
+   "actors": [
+    "Hokkien Huay Kuan (clan association)",
+    "Tan Boo Liat (community leader who first raised the idea)",
+    "Lee Cheng Yen",
+    "Lim Kim Pong",
+    "Tan Kah Kee",
+    "Oei Tiong Ham (sugar tycoon, $10,000 donor for the new building)",
+    "Chen Baochen (tutor of China's last emperor Puyi, credited with naming the school)"
+   ],
+   "summary_as_taught": "On 18 November 1906, the Hokkien Huay Kuan opened Tao Nan School, a modern school for Hokkien children, with 90 pupils at Siam House opposite St Andrew's Cathedral. Funded by the Hokkien community — Tan Kah Kee among the donors — and named by Chen Baochen, tutor of China's last emperor, the school taught the Confucian classics alongside history, geography, Mandarin and three hours of physical education weekly. By 1909 it was already the first Chinese school in Singapore to admit children from other dialect groups; by 1910 enrolment had risen to 308; and in 1916 it became the first modern Chinese school in the Straits Settlements to use Mandarin as its medium of instruction.",
+   "quote": {
+    "text": "In 1909, Tao Nan School started admitting non-Hokkien children and became the first Chinese school in Singapore to welcome pupils from different dialect groups.",
+    "translation_en": "",
+    "locator": "Tao Nan School is established — https://www.nlb.gov.sg/main/article-detail?cmsuuid=78f918d5-086b-49ea-afea-2d2981fdfdd2"
+   },
+   "themes": [
+    "builders"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Taught as a community-built institution: the school's money comes from the Hokkien diaspora, its name from a Qing-era tutor of the last emperor, its building (today the Peranakan Museum) financed partly by Oei Tiong Ham. Notable framings: the school is presented as already cosmopolitan in 1909 (admitting non-Hokkien pupils) and as forerunner of Mandarin-medium modern education in 1916 — early markers of the Straits-born Chinese identity that becomes modern Singapore. The chapter's stress is on Hokkien self-organisation rather than on government provision.",
+   "source": {
+    "title": "Edwardian Colonial Institutions (1906-1919): madrasahs, banks, the Johor-Singapore Causeway",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1819-1945",
+    "kind": "government-encyclopedia"
+   },
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
+  },
+  {
+   "id": "sg-madrasah-al-iqbal",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Madrasah Al-Iqbal Al-Islamiah is officially opened",
+    "local": ""
+   },
+   "date": {
+    "start": 1908,
+    "end": 1909,
+    "precision": "year",
+    "display": "4 February 1908; closed and relocated to Riau within 18 months"
+   },
+   "location": [
+    "107 Selegie Road, Singapore (later renamed Ahmadiah School in Riau)"
+   ],
+   "actors": [
+    "Syed Syeikh bin Ahmad Al-Hadi (founder, Malay journalist)",
+    "kaum muda ('young faction' reformists)",
+    "kaum tua ('old faction' traditionalists)",
+    "Muhammad Abduh and the Al-Manar Circle (Cairo reformists who inspired Syed Syeikh)"
+   ],
+   "summary_as_taught": "On 4 February 1908, the reformist writer Syed Syeikh bin Ahmad Al-Hadi — born in Malacca, raised in Pulau Penyengat (Riau), shaped by travels to Mecca, Egypt and the Levant — opened Singapore's first reformist Islamic school at 107 Selegie Road. Backed by the ideas of Cairo's Muhammad Abduh and the Al-Manar Circle, the kaum muda ('young faction') rejected the rote-memorisation pondok method and taught Islam through 'rational and intelligent re-interpretation' of the Quran and Hadith, alongside secular subjects such as history, English and town planning. Within 18 months the school was forced to close and relocate to Riau: the fees were too high (300 Straits dollars a year for boarders), and the religious traditionalists of the kaum tua, for whom teaching English in a religious school was profane, would not accept it. The reformist vision, however, lived on in the schools that followed throughout Malaya.",
+   "quote": {
+    "text": "open to changes, accepted modernity and 'Western' ideas that were not against Islamic teachings",
+    "translation_en": "",
+    "locator": "Madrasah Al-Iqbal Al-Islamiah is officially opened — https://www.nlb.gov.sg/main/article-detail?cmsuuid=42aa5f1c-ea77-4a6e-82c3-0d7db30e5fe3"
+   },
+   "themes": [
+    "reform"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter's emotional peak: an idealistic reformist project that collapses within 18 months under the joint weight of cost and traditionalist rejection. Notable transnational framing — Syed Syeikh's reformism is traced to Cairo's Abduh and the Al-Manar Circle, with travels through Mecca, Egypt and the Levant, positioning Singapore's Muslim modernity as part of a wider Islamic world. The article names both sides: the reformists' vision and the kaum tua's resistance. The school's failure is recorded without softening, but its legacy as 'forerunner of other reformist schools' is preserved. The companion article on Madrasah As-Sibyan (Bussorah Street) complicates the story by noting earlier pondok schools and a still-debated 'first madrasah' claim.",
+   "source": {
+    "title": "Edwardian Colonial Institutions (1906-1919): madrasahs, banks, the Johor-Singapore Causeway",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1819-1945",
+    "kind": "government-encyclopedia"
+   },
+   "status": "verified",
+   "about": [
+    "EG"
+   ]
+  },
+  {
+   "id": "sg-arthur-young-governor",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Arthur Young begins his term as Governor of the Straits Settlements",
+    "local": ""
+   },
+   "date": {
+    "start": 1911,
+    "end": 1919,
+    "precision": "year",
+    "display": "Arrived 2 September 1911; retired August 1919 (longest-serving governor of the Straits Settlements)"
+   },
+   "location": [
+    "Singapore; the Straits Settlements and Federated Malay States"
+   ],
+   "actors": [
+    "Arthur Henderson Young (governor)",
+    "Lady Evelyn Young",
+    "John Anderson (predecessor)",
+    "Laurence Nunns Guillemard (successor)"
+   ],
+   "summary_as_taught": "On 2 September 1911, Arthur Henderson Young — late of Cyprus, then Colonial Secretary of the Straits Settlements and of the Federated Malay States — arrived in Singapore with his wife Lady Evelyn to take over from John Anderson, and would become the longest-serving governor when he retired in August 1919. His tenure was tested by the 1911 Chinese republican revolution's fallout in the local Chinese community, the 1919 May Fourth Movement riots, and the February 1915 Indian mutiny while Britain was at war in Europe. He is credited with completing King's Dock (1913) at Keppel Harbour and Empire Dock (1917) at Tanjong Pagar, opening the Peirce Reservoir in March 1912, and presiding over Singapore's 1919 centenary celebrations.",
+   "quote": {
+    "text": "He had been the longest serving governor when he retired from the post in August 1919.",
+    "translation_en": "",
+    "locator": "Arthur Young starts his term as governor — https://www.nlb.gov.sg/main/article-detail?cmsuuid=cf13887e-5d1e-43e1-b7a4-4894ddf3af40"
+   },
+   "themes": [],
+   "emphasis": 3,
+   "framing_notes": "Framed as the longest-serving governor and a record of public works; the article pivots quickly from his Cyprus background to the municipal and imperial pressures of his Singapore years. The 1915 Indian mutiny and 1919 May Fourth riots are noted as defining tests, but the chapter's emphasis is administrative continuity and infrastructure rather than political rupture. Centenary (1919) ties him to the Raffles origin story carried forward in the Firmstone article. Two ripple-effect world events are named only as domestic-unrest tests of his administration, not narrated in their own right: the 1911 Xinhai Revolution's effect on Singapore's Chinese community, and the 1919 May Fourth riots reaching Singapore and Malaya.",
+   "alignment": {
+    "also": [
+     "xinhai-1911",
+     "may-fourth-1919"
+    ]
+   },
+   "source": {
+    "title": "Edwardian Colonial Institutions (1906-1919): madrasahs, banks, the Johor-Singapore Causeway",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1819-1945",
+    "kind": "government-encyclopedia"
+   },
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
+  },
+  {
+   "id": "sg-ho-hong-bank",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Ho Hong Bank is registered",
+    "local": ""
+   },
+   "date": {
+    "start": 1917,
+    "end": 1932,
+    "precision": "year",
+    "display": "Registered 15 January 1917; merged into OCBC 31 October 1932"
+   },
+   "location": [
+    "Raffles Chambers, Singapore"
+   ],
+   "actors": [
+    "Lim Peng Siang (founder, owner of Ho Hong Company)",
+    "Lim Boon Keng",
+    "Seow Poh Leng",
+    "Lee Choon Guan (rubber and tin pioneer)",
+    "Tan Cheng Lock"
+   ],
+   "summary_as_taught": "On 15 January 1917, the second Hokkien bank — Ho Hong Bank, founded by shipping-and-manufacturing magnate Lim Peng Siang with Lim Boon Keng and Seow Poh Leng — was registered with a paid-up capital of $1.75 million. Backed by rubber-and-tin pioneer Lee Choon Guan and fellow investor Tan Cheng Lock, it became the first Chinese institution in Singapore to go global, opening branches across Malaya, in Burma, Batavia and China, and adding agencies from Hong Kong to London, Paris, New York, Madrid and Amsterdam. By 1921 it was the largest bank in Singapore by capital and branches — until the September 1931 devaluation of the pound sterling broke its foreign-exchange business, and the slump and Great Depression forced its 1932 merger with the Chinese Commercial Bank and Oversea-Chinese Bank to form the Oversea-Chinese Banking Corporation (OCBC).",
+   "quote": {
+    "text": "The Ho Hong Bank became the first Chinese institution in Singapore to go global, opening branches all over Malaya, as well as in Burma, Batavia and China.",
+    "translation_en": "",
+    "locator": "Ho Hong Bank is registered — https://www.nlb.gov.sg/main/article-detail?cmsuuid=68083a25-0419-4901-895d-aa190e3dfc4e"
+   },
+   "themes": [
+    "builders"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Article frames the Hokkien banks as 'financiers of the rich' whose capital came from rubber, but also as the vehicles that 'encouraged the spread of banking habits among the Chinese in Singapore' — recovering a common-life reading. The article is unusually long-form for this chapter, tying the bank's global reach to the eventual 1932 merger that becomes OCBC. Three of the chapter's articles (Chinese Commercial Bank, Ho Hong, Oversea-Chinese Bank) point toward OCBC; this one carries the global arc.",
+   "alignment": {
+    "also": [
+     "great-depression"
+    ]
+   },
+   "source": {
+    "title": "Edwardian Colonial Institutions (1906-1919): madrasahs, banks, the Johor-Singapore Causeway",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1819-1945",
+    "kind": "government-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-firmstone-report",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Firmstone Report recommends a college for higher education",
+    "local": ""
+   },
+   "date": {
+    "start": 1918,
+    "end": 1919,
+    "precision": "year",
+    "display": "Committee appointed 9 October 1918; report submitted 10 March 1919"
+   },
+   "location": [
+    "Singapore"
+   ],
+   "actors": [
+    "W. H. Firmstone (Director of Education)",
+    "committee of prominent residents and educationists",
+    "Straits Settlements government"
+   ],
+   "summary_as_taught": "On 9 October 1918 a committee of prominent residents and educationists, headed by Director of Education W. H. Firmstone, was appointed to plan higher education ahead of a future Singapore university. The Firmstone Report, submitted on 10 March 1919, recommended a college to be called Raffles College — also a centenary memorial to Stamford Raffles' 1819 founding of Singapore. The college was to be affiliated to the University of London, with students in hostels run by the College Council and women admitted on equal terms with men; it would ultimately be the nucleus of a Singapore university that absorbed the King Edward VII Medical School. The government pledged $1,000,000 for construction and $50,000 a year on condition that $2,000,000 be raised privately — the money was soon found, and Raffles College was incorporated in 1922 and opened in 1929.",
+   "quote": {
+    "text": "In addition, women should be admitted to the college on equal terms with men.",
+    "translation_en": "",
+    "locator": "Firmstone Report on scheme for higher education in Singapore — https://www.nlb.gov.sg/main/article-detail?cmsuuid=68a7950d-2075-4f5b-b1b4-1588a69adbbe"
+   },
+   "themes": [],
+   "emphasis": 4,
+   "framing_notes": "An unusually forward-looking article for a colonial source: it states as a matter of policy that women should be admitted on equal terms. The college is double-coded as both a higher-education institution and a Raffles centenary memorial — the same 1919 centenary celebrated under Arthur Young's governorship. The report's subsequent reshaping by colonial funding conditions ($2m private subscription required) is mentioned factually but not framed as compromise. Article is the bridge from the Edwardian period into the interwar university-building of the 1920s.",
+   "source": {
+    "title": "Edwardian Colonial Institutions (1906-1919): madrasahs, banks, the Johor-Singapore Causeway",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1819-1945",
+    "kind": "government-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-johor-singapore-causeway",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Construction of the Singapore-Johor Causeway begins",
+    "local": ""
+   },
+   "date": {
+    "start": 1919,
+    "end": 1924,
+    "precision": "year",
+    "display": "Construction began August 1919; opened to trains 17 September 1923; completed 11 June 1924"
+   },
+   "location": [
+    "Woodlands, Singapore – Johor Bahru, across the Straits of Johor"
+   ],
+   "actors": [
+    "W. Eyre Kenny (FMS Director of Public Works)",
+    "Topham, Jones & Railton (contractor)",
+    "Laurence Nunns Guillemard (Governor of the Straits Settlements, who opened it)"
+   ],
+   "summary_as_taught": "FMS Director of Public Works W. Eyre Kenny proposed a causeway rather than a bridge in 1917 (the soft clay soil and the granite available at Pulau Ubin and Bukit Timah made a causeway foundation easier); construction began in August 1919, once Topham, Jones & Railton was awarded the contract, on the Singapore-Johor Causeway — the largest project in Malaya at the time, requiring over 2,000 workers and 1.5 million cubic yards of stone quarried at Bukit Timah and Pulau Ubin. It was completed on 11 June 1924, three months ahead of schedule, having already opened to trains in September 1923 and to passengers in October 1923. The official opening ceremony, held in Johor Bahru on 28 June 1924, was a grand military event attended by more than 300 guests; afterwards, a convoy of motorcars conveyed the governor, the sultan of Johor, British officials and Malay rulers across the Causeway into Singapore.",
+   "quote": {
+    "text": "In total, the Causeway required the labour of over 2,000 workers and millions of tons of building materials, including 1.5 million cubic yards (1,146,832 cu m) of stone quarried at Bukit Timah and Pulau Ubin.",
+    "translation_en": "",
+    "locator": "Singapore-Johor Causeway opens — https://www.nlb.gov.sg/main/article-detail?cmsuuid=4aee3cb2-e472-4fa6-987a-2aeedf0d101f"
+   },
+   "themes": [
+    "builders"
+   ],
+   "emphasis": 5,
+   "framing_notes": "Framed as a record of scale: largest in Malaya, three months ahead of schedule, opened with military pageantry and a cross-border motorcade of governor, sultan and Malay rulers. The chapter's institutional sweep culminates in a piece of physical infrastructure that would, for the next century, define the causeway — and the relationship between Singapore and the peninsula. The decision to build a causeway rather than a bridge (technical rationale: soft clay, available granite) is taught rather than the politics of tying the two territories together by road and rail. Chapter title names the Causeway as one of three institutional pillars.",
+   "source": {
+    "title": "Edwardian Colonial Institutions (1906-1919): madrasahs, banks, the Johor-Singapore Causeway",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1819-1945",
+    "kind": "government-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-eunos-municipal-commissioner",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Mohd Eunos bin Abdullah becomes the first Malay municipal commissioner of Singapore",
+    "local": ""
+   },
+   "date": {
+    "start": 1921,
+    "end": 1933,
+    "precision": "month",
+    "display": "21 December 1921 – 12 December 1933"
+   },
+   "location": [
+    "Singapore (Municipal Commission)"
+   ],
+   "actors": [
+    "Mohd Eunos bin Abdullah",
+    "Governor Laurence Nunns Guillemard"
+   ],
+   "summary_as_taught": "On 21 December 1921, the Singapore Free Press reported the nomination of Mohd Eunos bin Abdullah as a municipal commissioner — the first Malay appointed to the body overseeing local urban affairs. He took his seat at the Commission's ordinary meeting on 30 January 1922. The chapter follows him across the decade: editor of Malay newspapers, justice of the peace, in 1924 the first Malay unofficial member of the Straits Settlements Legislative Council, in 1926 founding president of the Singapore Malay Union (KMS). The arc then turns: by the August 1932 monthly meeting he had resigned, accused of abusing his public office by being heavily in arrears to the Municipal Fund. He died on 12 December 1933.",
+   "quote": {
+    "text": "the first Malay to be appointed a member of the Municipal Commission in Singapore, which was the governing body overseeing local urban affairs at the time.",
+    "translation_en": "",
+    "locator": "Mohd Eunos bin Abdullah is appointed municipal commissioner — https://www.nlb.gov.sg/main/article-detail?cmsuuid=4eaa79dd-74ae-43b3-9ffa-d8953e842b3d"
+   },
+   "themes": [
+    "state-building",
+    "popular-sovereignty"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter uses Eunos as both opener and emotional pivot of the interwar section — the historic first gives him canonical weight, but his fall from the Commission in 1932 is told without concealment. The chapter also calls him 'the father of Malay journalism' even while later attributing that title to Abdul Rahim Kajai in the Warta Malaya article — a tension the unit does not resolve.",
+   "source": {
+    "title": "Mohd Eunos bin Abdullah is appointed municipal commissioner",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general reference",
+    "url": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=4eaa79dd-74ae-43b3-9ffa-d8953e842b3d",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-indian-merchants-association-1924",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Indian Merchants' Association: uniting a heterogeneous minority",
+    "local": ""
+   },
+   "date": {
+    "start": 1924,
+    "precision": "month",
+    "display": "December 1924"
+   },
+   "location": [
+    "Singapore"
+   ],
+   "actors": [
+    "Bhujangilal Mehta (founder)",
+    "Rajabali Jumabhoy (pioneer)"
+   ],
+   "summary_as_taught": "The Indian Merchants' Association was founded by Bhujangilal Mehta in December 1924 to unite a small, heterogeneous minority — Indian businessmen were 'too much steeped in their own personal concerns' and 'vying with each other in disposing off their particular merchandise.' With 35 mostly Bombay traders at the start, the body fought the Straits Shipping Conferences' shipping monopoly, participated in the Trade Commission of enquiry appointed on 18 February 1933, and by September 1935 — under Rajabali Jumabhoy's efforts — was transformed into the Indian Chamber of Commerce.",
+   "quote": {
+    "text": "too much steeped in their own personal concerns",
+    "translation_en": "",
+    "locator": "The Indian Merchants' Association is formed — https://www.nlb.gov.sg/main/article-detail?cmsuuid=1d070d90-2a23-4e62-a90e-faa0eabdd3b0"
+   },
+   "themes": [
+    "state-building"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The chapter's framing is unusually candid about the Indian business community's lack of cohesion — calling them 'a heterogeneous group' that 'refrained from joining' the association because they were 'not willing to pay the subscription fee unless membership brought them immediate benefits.' The IMA's early weakness is taught as part of its origin story.",
+   "source": {
+    "title": "The Indian Merchants' Association is formed",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general reference",
+    "url": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=1d070d90-2a23-4e62-a90e-faa0eabdd3b0",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified",
+   "about": [
+    "IN"
+   ]
+  },
+  {
+   "id": "sg-xin-ke-first-film",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Xin Ke: Singapore's first locally produced feature film",
+    "local": "新客"
+   },
+   "date": {
+    "start": 1926,
+    "end": 1927,
+    "precision": "month",
+    "display": "12 September 1926 – 4 March 1927"
+   },
+   "location": [
+    "12 Pekin Street, Singapore (office)",
+    "58 Meyer Road, Katong (studio)",
+    "Singapore Botanic Gardens (filming)",
+    "Johor Sultan's palace and rubber plantations",
+    "Victoria Theatre, Singapore (premiere)"
+   ],
+   "actors": [
+    "Liu Beijin (Low Poey Kim), producer",
+    "Guo Chaowen, director and cinematographer",
+    "Chinese Consul Chen Chang-le"
+   ],
+   "summary_as_taught": "Xin Ke [新客, 'The New Immigrant'], produced by Nanyang Low Poey Kim Motion Picture Co. in 1926 and 1927, is believed to be Singapore's first feature fiction film. Liu Beijin, of Fujian origins, who spent his formative years in China before returning to Muar, conceived the melodrama about a newly arrived Chinese in Singapore after witnessing Shanghai's booming film industry and the 'negative misjudgements of being an overseas Chinese.' Auditions began on 12 September 1926 from over 100 candidates; production wrapped in February 1927; the public test screening at Victoria Theatre on 4 March 1927 filled the hall, but stopped at reel six while the British censors held the last three reels — possibly because director Guo had filmed the aftermath of the 30 May 1925 Shanghai massacre. The chapter notes: 'Xin Ke remains unique because many local films that were subsequently produced were in Malay. It would be almost two decades later before a major production in Chinese was produced in Singapore.'",
+   "quote": {
+    "text": "Xin Ke remains unique because many local films that were subsequently produced were in Malay.",
+    "translation_en": "",
+    "locator": "Xin Ke – Singapore's first locally produced film — https://www.nlb.gov.sg/main/article-detail?cmsuuid=044ff8a3-97cf-46ae-9c8b-1df88b0e89af"
+   },
+   "themes": [],
+   "emphasis": 4,
+   "framing_notes": "The chapter treats Xin Ke as a one-off pioneer moment: a Chinese-language feature that closed off a tradition, with most subsequent local production in Malay for nearly two decades. The censorship reference — reels withheld, possibly because of the 30 May 1925 Shanghai massacre footage — is left as suggestive rather than confirmed. The original reels are no longer extant.",
+   "source": {
+    "title": "Xin Ke – Singapore's first locally produced film",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general reference",
+    "url": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=044ff8a3-97cf-46ae-9c8b-1df88b0e89af",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
+  },
+  {
+   "id": "sg-kms-formed-1926",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Singapore Malay Union (KMS): the first political Malay association",
+    "local": "Kesatuan Melayu Singapura"
+   },
+   "date": {
+    "start": 1926,
+    "end": 1929,
+    "precision": "month",
+    "display": "14 May 1926 – 1929 (Kampung Melayu founded)"
+   },
+   "location": [
+    "Singapore"
+   ],
+   "actors": [
+    "Mohammad Eunos bin Abdullah (first president)",
+    "English-educated Malay journalists, government officials, merchants"
+   ],
+   "summary_as_taught": "The first political Malay association in Singapore, Kesatuan Melayu Singapura (KMS), was established on 14 May 1926 with Mohammad Eunos Abdullah as president. Formed as a source of organised support for Eunos after his 1924 appointment to the Straits Settlements Legislative Council, its leaders were English-educated Malay journalists, government officials, merchants, and persons of traditional, secular and religious standing. The chapter marks the formation as 'a turning point in the political attitudes of the Malays.' Its earliest and most notable achievement was the establishment of the Jalan Eunos Malay Settlement (Kampung Melayu) in 1929. KMS was a forerunner to post-war Malay parties, in particular the United Malays National Organisation (UMNO) in Malaysia.",
+   "quote": {
+    "text": "The birth of KMS marked \"a turning point in the political attitudes of the Malays\"",
+    "translation_en": "",
+    "locator": "Singapore Malay Union is formed — https://www.nlb.gov.sg/main/article-detail?cmsuuid=66c886d1-943a-4219-98df-1ae7f081afb1"
+   },
+   "themes": [
+    "popular-sovereignty",
+    "state-building"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter treats KMS as the seedbed of organised Malay politics in Singapore and a precursor to UMNO in Malaya — a continuity claim that quietly links Singapore's Malay political history to the eventual Malaysian political mainstream.",
+   "source": {
+    "title": "Singapore Malay Union is formed",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general reference",
+    "url": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=66c886d1-943a-4219-98df-1ae7f081afb1",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-immigration-restriction-1928",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Immigration Restriction Ordinance: ending free immigration to Malaya and Singapore",
+    "local": ""
+   },
+   "date": {
+    "start": 1928,
+    "precision": "month",
+    "display": "7 May 1928 (first enforced 1 August 1930)"
+   },
+   "location": [
+    "Straits Settlements (Singapore, Penang, Malacca)"
+   ],
+   "actors": [
+    "British colonial government"
+   ],
+   "summary_as_taught": "The Immigration Restriction Ordinance, passed on 7 May 1928, ended free immigration in Malaya and Singapore, empowering the colonial government to impose quotas whenever immigrant inflows threatened unemployment, overcrowding, or public interest. The government's underlying anxiety was that a slump in rubber and tin could turn Singapore into 'a filter bed to intercept and retain very undesirable elements.' First enforced during the Great Depression with a monthly quota of 6,016 adult Chinese male immigrants from 1 August 1930, the Ordinance reduced inflows but was replaced by the more invasive Aliens Ordinance of 1933. The quota system continued until the outbreak of World War II in December 1941.",
+   "quote": {
+    "text": "a filter bed to intercept and retain very undesirable elements.",
+    "translation_en": "",
+    "locator": "Immigration Restriction Ordinance is passed — https://www.nlb.gov.sg/main/article-detail?cmsuuid=ba3578bf-79d5-4e15-8185-30c62d321daa"
+   },
+   "themes": [
+    "immigrant-exclusion"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter quotes the colonial government's own dehumanising framing of unwanted migrants without commentary — letting 'a filter bed to intercept and retain very undesirable elements' stand as a record of how restriction was justified. The Ordinance is taught as institutional infrastructure that survived into the Aliens Ordinance of 1933 and continued through World War II.",
+   "source": {
+    "title": "Immigration Restriction Ordinance is passed",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general reference",
+    "url": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=ba3578bf-79d5-4e15-8185-30c62d321daa",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-warta-malaya-golden-age",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Warta Malaya and the golden age of the Malay press",
+    "local": "Warta Malaya"
+   },
+   "date": {
+    "start": 1930,
+    "precision": "month",
+    "display": "1 January 1930"
+   },
+   "location": [
+    "Singapore"
+   ],
+   "actors": [
+    "Syed Hussain bin Ali Alsagoff (publisher)",
+    "Syed Abdullah (co-publisher)",
+    "Sharifah Shaikhak (co-publisher)",
+    "Onn bin Ja'afar (first editor)",
+    "Abdul Rahim Kajai (journalist)",
+    "Yusof bin Ishak (journalist)",
+    "Ibrahim Yaacob (1941 purchaser)"
+   ],
+   "summary_as_taught": "The 1930s are remembered as 'the golden age of the Malay press and Malay journalism in Singapore.' Warta Malaya ('The Malaya Times'), first published on 1 January 1930 by Warta Malaya Press Ltd — a subsidiary of Anglo-Asiatic Press founded in 1929 by three Arabs (the Alsagoff brothers Syed Hussain and Syed Abdullah, and their cousin Sharifah Shaikhak) — became one of the more successful daily newspapers of the decade. Written in Jawi script and aimed to make Malays 'aware of what is taking place' in the world, it trained a generation that included Onn bin Ja'afar (first editor and future UMNO founder) and Yusof bin Ishak (future Singapore Yang di-Pertuan Negara). In April 1941 Ibrahim Yaacob, leader of the Kesatuan Melayu Muda, bought the paper with Japanese funds for anti-British cover; it ceased publication on 14 August 1942 under Japanese management.",
+   "quote": {
+    "text": "to make Malays \"aware of what is taking place\" in the world",
+    "translation_en": "",
+    "locator": "First issue of Warta Malaya (1930–1942) is published — https://www.nlb.gov.sg/main/article-detail?cmsuuid=5dc9a0c8-3ce3-46ac-bfa6-e1672593bf8d"
+   },
+   "themes": [
+    "word-power",
+    "knowledge-quest"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter tells the paper's trajectory in one arc: Malay cultural awakening → nationalist hijack → wartime collapse. Naming Onn Ja'afar and Yusof bin Ishak as alumni lets the article quietly trace a lineage from 1930s Malay journalism to the political class of independent Singapore and Malaysia — a small but pointed editorial choice.",
+   "source": {
+    "title": "First issue of Warta Malaya (1930–1942) is published",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general reference",
+    "url": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=5dc9a0c8-3ce3-46ac-bfa6-e1672593bf8d",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-japanese-fishing-restrictions-1937",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "British restrict Japanese fishing in Singapore",
+    "local": ""
+   },
+   "date": {
+    "start": 1937,
+    "end": 1939,
+    "precision": "year",
+    "display": "Restrictions imposed from February 1937 (harsher after the Sino-Japanese War); Japanese fishermen in Singapore fell from 1,400 to 900, 1938-1939"
+   },
+   "location": [
+    "Singapore; Malayan ports"
+   ],
+   "actors": [
+    "British colonial government",
+    "Okinawan/Japanese fishermen in Singapore",
+    "Chinese fishmongers in Malaya (boycott)"
+   ],
+   "summary_as_taught": "Since 1921, Okinawan fishermen immigrating to Singapore had come to dominate the colony's fishing industry through advanced off-shore methods: by 1938 some 1,500 Japanese fishermen — nearly half of Singapore's Japanese population — landed 50 percent of the island's fish haul, worth about a million dollars a year. Their concentration in Malayan ports alarmed the British, for whom Malaya was a key Far East naval station; from February 1937 the colonial government restricted new fishing licences and let old ones lapse, tightening further after the Sino-Japanese War broke out, while Chinese fishmongers boycotted Japanese-caught fish. Unemployment followed and the Japanese fishing population in Singapore fell from 1,400 to 900 between 1938 and 1939. The colonial government publicly denied any anti-Japanese intent, framing the measures as protecting local fishing grounds — though it had suspected Japanese fishing boats of gathering military intelligence since the 1920s, a suspicion the chapter itself says was 'rarely, if ever, uncovered', with negligible bearing on Singapore's fall in February 1942.",
+   "quote": {
+    "text": "allegations of Japanese espionage were rarely, if ever, uncovered and its impact on events that led to the capture of Singapore by the Japanese in February 1942 is negligible.",
+    "translation_en": "",
+    "locator": "British restrict Japanese fishing in Singapore — https://www.nlb.gov.sg/main/article-detail?cmsuuid=82be0a34-1076-4735-9aa7-19358dfa4bfe"
+   },
+   "themes": [
+    "critical-eye"
+   ],
+   "emphasis": 4,
+   "framing_notes": "An unusually self-qualifying article for a government encyclopedia: having laid out the British case for suspecting Japanese fishermen of espionage, the chapter itself concludes the suspicion was rarely substantiated and had negligible bearing on the actual fall of Singapore — undercutting rather than reinforcing the security narrative it just presented. The Chinese boycott of Japanese fish is recorded as a parallel, community-driven front alongside the state's licence restrictions. Not narrated in the drafter's original selection; restored here as the chapter's clearest pre-war foreshadowing of 1942.",
+   "alignment": {
+    "also": [
+     "wwii"
+    ]
+   },
+   "source": {
+    "title": "Interwar Colonial Institutions (1921-1932): municipal politics, the Malay press and film, education reports",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general reference",
+    "url": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=82be0a34-1076-4735-9aa7-19358dfa4bfe",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified",
+   "about": [
+    "CN",
+    "JP"
+   ]
+  },
+  {
+   "id": "sg-nanyang-girls-high-school",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Nanyang Girls' High School is established",
+    "local": ""
+   },
+   "date": {
+    "start": 1910,
+    "end": 1931,
+    "precision": "year",
+    "display": "Origins traced to Sun Yat-sen's July 1910 visit; founded 15 August 1917 as Nanyang Girls' School; renamed Nanyang Girls' High School in 1931"
+   },
+   "location": [
+    "Dhoby Ghaut (founding site); Sophia Hill/Mount Sophia (from 1919); King's Road (from 1931), Singapore"
+   ],
+   "actors": [
+    "Sun Yat-sen (inspiration for the school)",
+    "Chinese United League, Singapore branch",
+    "Teo Eng Hock, Chuang Hee Tsuan, Tan Chor Lam (founding members)",
+    "Mdm Yu Pei Gao (first principal)",
+    "Mdm Liew Yuen Sien (principal, 1927-1966)"
+   ],
+   "summary_as_taught": "The school's origins are traced to Chinese revolutionary leader Sun Yat-sen's July 1910 visit to Singapore, when he urged the local Chinese United League to promote education among Chinese women so that they could become active participants in China's revolutionary movement. Members duly organised a girls' school, established as Nanyang Girls' School on 15 August 1917 with about 100 students at Dhoby Ghaut, funded by Chinese merchants including Teo Eng Hock and Tan Chor Lam. After founding principal Yu Pei Gao left in 1921, the school endured a six-year leadership crisis — seven principals, financial difficulty, disputes between principals and teachers — until Liew Yuen Sien became principal in 1927 and made educating women, including funding the studies of married women, her central purpose. The school was renamed Singapore Nanyang Girls' Secondary School in mid-1930 and Nanyang Girls' High School in 1931, differentiating it from its primary section; Liew led it for 40 years, and by 1946 it was one of the largest Chinese schools in Singapore with about 1,400 students.",
+   "quote": {
+    "text": "He wanted to empower the women so that they could become active participants in the ongoing revolutionary movement in China.",
+    "translation_en": "",
+    "locator": "Nanyang Girls' High School is established — https://www.nlb.gov.sg/main/article-detail?cmsuuid=5c180c93-6130-468c-8655-099164184a34"
+   },
+   "themes": [
+    "women-rising"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The school's founding story ties Singapore's Chinese community directly to Sun Yat-sen and the Chinese revolutionary movement — women's education framed explicitly as instrumental to revolutionary participation, not simply as a civic good in itself. The chapter is candid about the school's near-collapse (seven principals in six years) before crediting one woman, Liew Yuen Sien, with both the rescue and a 40-year stewardship — an unusually personalised institutional-history arc. Not narrated in the drafter's original selection; restored here as a distinctive women's-education/diaspora-revolution thread paralleling Tao Nan School's community-founding story.",
+   "source": {
+    "title": "Interwar Colonial Institutions (1921-1932): municipal politics, the Malay press and film, education reports",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general reference",
+    "url": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=5c180c93-6130-468c-8655-099164184a34",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
+  },
+  {
+   "id": "sg-ocbc-incorporated-1932",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Oversea-Chinese Banking Corporation is incorporated",
+    "local": ""
+   },
+   "date": {
+    "start": 1932,
+    "end": 1945,
+    "precision": "year",
+    "display": "Incorporated 31 October 1932; began operations February 1933; head office relocated to Bombay during the Japanese Occupation, re-registered in Singapore after the war"
+   },
+   "location": [
+    "Singapore (incorporated); Bombay, India (wartime head office)"
+   ],
+   "actors": [
+    "Lee Kong Chian (chairman, 1938-1964)",
+    "Lee Choon Seng (acting chairman during the Japanese Occupation)",
+    "Tan Chin Tuan (chairman and managing director, 1966-1983)"
+   ],
+   "summary_as_taught": "On 31 October 1932, during the Great Depression, the Oversea-Chinese Banking Corporation (OCBC) was incorporated through the merger of three Hokkien banks — the Chinese Commercial Bank (1912), Ho Hong Bank (1917) and Oversea-Chinese Bank (1919). By the time it began operations in February 1933, OCBC was already one of the strongest local banks in the Straits Settlements. Under chairman Lee Kong Chian and, during the Japanese Occupation, acting chairman Lee Choon Seng, OCBC survived the war years by relocating its head office to Bombay, India, before re-registering in Singapore once the war ended — its total assets, worth just $151 million at the end of World War II, would grow to over $7 billion by the end of 1981. The bank went on to pioneer local banking innovations (the 1948 night safe system, a 1958 mobile 'bank on wheels' service) and became one of the few foreign banks operating branches in China during the 1950s.",
+   "quote": {
+    "text": "the bank's head office was transferred to Bombay, India, before being re-registered in Singapore after the war.",
+    "translation_en": "",
+    "locator": "Oversea-Chinese Banking Corporation is incorporated — https://www.nlb.gov.sg/main/article-detail?cmsuuid=60688ba6-4e53-4945-9e48-9759eb4e01f0"
+   },
+   "themes": [
+    "builders"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The article frames OCBC's 1932 merger-in-crisis (three Hokkien banks combining during the Great Depression) as the origin of what becomes one of Singapore's largest banks; the Japanese Occupation section is handled with corporate matter-of-factness — a head office relocated to Bombay, a chairman-title carried by an 'acting' officer during the war — rather than dramatised as survival-against-odds. The $151-million-to-$7-billion postwar figure is the article's own quiet measure of recovery. Not narrated in the drafter's original selection (unit 1's Ho Hong Bank event covers the same 1932 merger from the pre-merger side); restored here for its distinct wartime-survival content.",
+   "alignment": {
+    "also": [
+     "wwii",
+     "great-depression"
+    ]
+   },
+   "source": {
+    "title": "Interwar Colonial Institutions (1921-1932): municipal politics, the Malay press and film, education reports",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general reference",
+    "url": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=60688ba6-4e53-4945-9e48-9759eb4e01f0",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified",
+   "about": [
+    "CN",
+    "IN",
+    "JP"
+   ]
+  },
+  {
+   "id": "sg-singapura-falsa-demora",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Singapura as 'falsa demora' — the Portuguese translation Singapore forgets",
+    "local": "Singapura sebagai 'falsa demora'"
+   },
+   "date": {
+    "start": 1500,
+    "end": 1599,
+    "precision": "century",
+    "display": "16th century (Portuguese sources)"
+   },
+   "location": [
+    "Portuguese India (Goa)",
+    "Singapore Strait (Cingapura, modern Singapore)"
+   ],
+   "actors": [
+    "Alfonso de Albuquerque, Portuguese governor and author of the Comentários",
+    "João de Barros, Portuguese chronicler and author of the Décadas",
+    "Parameswara, founder of Malacca and self-styled 'Lord of the Strait'"
+   ],
+   "summary_as_taught": "For most Singaporeans the name Singapura comes from the Sejarah Melayu's 'lion city'; the chapter recovers a Portuguese translation overlooked in local memory — falsa demora, 'the wrong, tricky or challenging place to interrupt one's voyage'. Albuquerque's Comentários and Barros's Décadas both gloss the name this way. Albuquerque explicitly links the toponym to fierce tempests that wrecked carracks waiting on the monsoon, and describes Singapura as 'a very large city, and densely populated' already reduced to 'great ruins' that 'date from before the founding of Malacca'. Barros, by contrast, simply records the place and fixes the Promontory of Cingapura at 'one half degree northern latitude' — perhaps the earliest numerical position on record for the settlement. The article's larger lesson is methodological: a familiar etymology is not necessarily the only one.",
+   "quote": {
+    "text": "Singapura, from whence this city received its name, is a channel through which pass all the ships from all regions, and which in the Malay language means falsa demora.",
+    "translation_en": "",
+    "locator": "Singapura as \"Falsa Demora\" (https://www.nlb.gov.sg/main/article-detail?cmsuuid=3be6e35b-321c-4961-83a7-0ef0ffa44f24)"
+   },
+   "themes": [
+    "critical-eye"
+   ],
+   "emphasis": 4,
+   "framing_notes": "A clear methodological lesson, framed as one ignored source versus another. The article sets the canonical Malay etymology against two distinct 16th-century Portuguese contexts — Albuquerque's narrative of storms and Parameswara's usurpation; Barros's geographic fix at 'one half degree northern latitude'. The article does not arbitrate between the etymologies, instead underlining that Singaporeans 'are generally only familiar with' the lion-city reading. Notably soft-pedalled: there is no engagement with the Arabic, Javanese or Chinese attestations of the place-name that might complicate the picture further.",
+   "source": {
+    "title": "Singapura as \"Falsa Demora\"",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general public",
+    "url": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=3be6e35b-321c-4961-83a7-0ef0ffa44f24",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified",
+   "about": [
+    "IN"
+   ]
+  },
+  {
+   "id": "sg-coutre-singapore-radar",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Jacques de Coutre's memorials: Singapore on the European radar screen",
+    "local": "Memorial Jacques de Coutre — Singapura di radar Eropah"
+   },
+   "date": {
+    "start": 1620,
+    "end": 1629,
+    "precision": "decade",
+    "display": "1620s"
+   },
+   "location": [
+    "Lisbon, Portugal (deported there in 1625; where the rehabilitation campaign and memorials began)",
+    "Madrid, Spain (Spanish crown, the memorials' intended audience)",
+    "Singapore (proposed fort sites: Sentosa near Fort Siloso; eastern coast between Bedok and Changi)"
+   ],
+   "actors": [
+    "Jacques de Coutre (Jacobus van de Koutere), Bruges-born gem trader turned advisor to the Spanish crown",
+    "Joseph de Coutre, his brother, based in Portuguese Goa",
+    "King of Spain (also King of Portugal, 1580–1640)"
+   ],
+   "summary_as_taught": "In the 1620s, Jacques de Coutre — a Bruges-born gem trader who had spent two decades based in Portuguese Goa before he and his brother were deported to Lisbon by the Inquisition in 1625 — wrote memorials to the Spanish crown in Madrid proposing two forts in what is now Singapore: one near present-day Fort Siloso on Sentosa's northwestern tip, the other between Bedok and Changi on the main island's east coast. He urged the king to acquire sovereignty over the island and populate the settlement with Chinese labour. None of the schemes was ever carried out, but the memorials' very existence disproves the older view of Singapore as 'a miserable and forgotten place' — it was, as the chapter puts it, 'very much a region that featured prominently on the proverbial radar screen of the early colonial powers'.",
+   "quote": {
+    "text": "Singapore was not a miserable and forgotten place, but very much a region that featured prominently on the proverbial radar screen of the early colonial powers.",
+    "translation_en": "",
+    "locator": "Jacques de Coutre's memorial for fortresses in Singapore (https://www.nlb.gov.sg/main/article-detail?cmsuuid=a4ea9288-5cf9-43fc-a4d4-f299280db44f)"
+   },
+   "themes": [
+    "exploration"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The article inverts the textbook narrative that Singapore became significant only with Raffles in 1819 — de Coutre's memorials prove the island was on the early-modern colonial radar screen. The chapter emphasises that all the schemes came to nothing yet treats the plans' existence itself as the historical evidence worth preserving. Why the projects never materialised is addressed in one sentence — 'simply no money' and Iberian decline — with no exploration of lower-cost forms of presence (trading posts, naval patrols) the Dutch would soon adopt elsewhere. The piece also notes that de Coutre and his brother were targeted by the Goa Inquisition as 'foreigners' and deported to Lisbon in 1625, an ironic afterlife for a man petitioning the Spanish crown.",
+   "source": {
+    "title": "Jacques de Coutre's memorial for fortresses in Singapore",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general public",
+    "url": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=a4ea9288-5cf9-43fc-a4d4-f299280db44f",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-voc-strait-blockades",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "The VOC blockades of the Singapore and Malacca Straits",
+    "local": "Sekatan VOC di Selat Singapura dan Selat Melaka"
+   },
+   "date": {
+    "start": 1590,
+    "end": 1640,
+    "precision": "era",
+    "display": "1590s–1640s"
+   },
+   "location": [
+    "Northern coast of Karimun island (Dutch patrol station)",
+    "Hook of Berbukit, between Tanjong Pengerang (Johor) and Changi (Singapore)",
+    "Pahang and Muar river corridors (Portuguese counter-routes)",
+    "Riau archipelago and eastern Sumatra",
+    "Sunda and Bali straits",
+    "Batavia (Jakarta)"
+   ],
+   "actors": [
+    "Dutch East India Company (Verenigde Oost-Indische Compagnie; VOC) naval commanders",
+    "Portuguese skippers and the Estado da Índia",
+    "The ruler of Pahang and other Asian overlords who enabled Portuguese counter-routing"
+   ],
+   "summary_as_taught": "Once the Dutch arrived in Asian waters in the 1590s, the obvious weak spot in the Portuguese Estado da Índia was the Singapore and Malacca Straits — the passage on which the Estado's Asian revenue depended. Forts would have solved this, but garrisoning was too costly for the VOC's shareholder-led bottom line; the company substituted naval squadrons on patrol, at the northern coast of Karimun (covering the Malacca, Kundur, Durian and Singapore straits) and the Hook of Berbukit between Tanjong Pengerang and Changi (covering Singapore, Tebrau and Johor River traffic). Portuguese skippers answered with a remarkable repertoire: rerouting cargo overland via Pahang and Muar, opening new routes between Riau and eastern Sumatra, transiting the Sunda or Bali straits, and using English and Danish proxies. After Malacca fell to the Dutch in 1640, the patrols' mandate changed: no longer hunting Portuguese vessels but arm-twisting Asian merchants to call and trade at Batavia.",
+   "quote": {
+    "text": "Their chief mandate was no longer the capture of Portuguese vessels, but rather in arm-twisting Asian merchants to call and trade at Dutch Batavia.",
+    "translation_en": "",
+    "locator": "VOC blockades of the Singapore and Malacca Straits (https://www.nlb.gov.sg/main/article-detail?cmsuuid=720e0137-1e4c-40ac-bea1-a713ea20faed)"
+   },
+   "themes": [],
+   "themes_proposed": [
+    "colonial-commercial-contest"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Tells the contest as geography: the Singapore Strait is the choke-point in the Portuguese Estado da Índia's Asian revenue chain, and the VOC's strategy in the waterway is to substitute cheap naval patrols for expensive forts. The chapter narrates Portuguese adaptation in considerable tactical detail — overland routes via Pahang and Muar, alternative sea passages, the use of European proxies — yet centres the Europeans rather than the Johor, Riau, Aceh or Siamese counterparts who enabled those adaptations. After 1640 the patrols shift in role from hunting Portuguese carracks to compelling Asian merchants to call at Batavia — a quieter but deeper form of regional economic control. Notable framing choice: the article traces the 1603 Santa Catarina seizure (next event) explicitly as the wake-up call that revealed this weakness to Dutch planners.",
+   "source": {
+    "title": "VOC blockades of the Singapore and Malacca Straits",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general public",
+    "url": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=720e0137-1e4c-40ac-bea1-a713ea20faed",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified",
+   "about": [
+    "IN"
+   ]
+  },
+  {
+   "id": "sg-santa-catarina-incident",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "The Santa Catarina incident: the birth of Grotius's law of nations",
+    "local": "Insiden Santa Catarina — kelahiran undang-undang bangsa-bangsa"
+   },
+   "date": {
+    "start": 1603,
+    "end": 1603,
+    "precision": "day",
+    "display": "25 February 1603"
+   },
+   "location": [
+    "Off the coast of Singapore (seizure site)",
+    "Macao (origin of cargo)",
+    "Malacca (intended Portuguese destination)",
+    "Europe (sale of cargo)",
+    "Goa, Lisbon, Madrid (legal and diplomatic afterlife)"
+   ],
+   "actors": [
+    "Jacob van Heemskerk, Dutch admiral",
+    "Captain and crew of the Portuguese carrack Santa Catarina",
+    "Megat Mansur, Johor nobleman and ambassador to Europe",
+    "Hugo Grotius (Hugo de Groot), Dutch lawyer and humanist"
+   ],
+   "summary_as_taught": "On 25 February 1603, off Singapore, the Dutch admiral Jacob van Heemskerk — with Johorean support — seized the Portuguese carrack Santa Catarina, fully laden from Macao and bound for Malacca. The cargo auctioned in Europe for three million Dutch guilders, double the VOC's paid-in capital at its 1602 founding and more than five times the English East India Company's starting purse in 1600. The chapter identifies three legacies of the seizure: it opened formal diplomatic relations between Johor and the VOC, an embassy led by Megat Mansur reaching Europe in 1606; it disclosed the scale of Asian trade, especially with China, to European merchants; and the VOC directors, needing a legal defence for what looked like piracy, commissioned the young Dutch lawyer Hugo de Groot — Grotius. What Grotius produced was not the pamphlet wanted but an expansive treatise on the law of nations, 'one of the most important cornerstones in the origin of the moral law of nations'.",
+   "quote": {
+    "text": "It is generally accepted today that this treatise penned by Grotius forms one of the most important cornerstones in the origin of the moral law of nations.",
+    "translation_en": "",
+    "locator": "The Santa Catarina incident (https://www.nlb.gov.sg/main/article-detail?cmsuuid=48d0a785-2b61-467a-8c85-f2728e33702c)"
+   },
+   "themes": [
+    "rule-of-law"
+   ],
+   "emphasis": 5,
+   "framing_notes": "Structurally the chapter highlights three discrete legacies, and unusually the third — Grotius's treatise — is presented as the most enduring. The financial figure (three million guilders = double VOC capital) frames the commercial scale; the Johorean embassy to Europe led by Megat Mansur (1606) frames the diplomatic opening with the Johor sultanate; the Grotius commission frames the legal-intellectual inheritance. The chapter does not engage the pirate-vs-privateer controversy head-on; Grotius's treatise is presented less as a controversy than as a gift to the world. Notably soft-pedalled: most of the Johorean embassy members — 'some of his men did not survive the voyage to Europe' — died en route, an outcome the article gestures at without dwelling on. The chapter's emotional peak: the pirate incident off a then-unremembered strait becomes the founding text of international law.",
+   "source": {
+    "title": "The Santa Catarina incident",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general public",
+    "url": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=48d0a785-2b61-467a-8c85-f2728e33702c",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-battle-of-changi-1603",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "The 1603 Naval Battle of Changi",
+    "local": "Pertempuran Laut Changi 1603"
+   },
+   "date": {
+    "start": 1603,
+    "end": 1603,
+    "precision": "day",
+    "display": "10 October 1603"
+   },
+   "location": [
+    "Johor River and Singapore Strait, off Changi",
+    "Johor Lama (former Johor capital, occupied by the Portuguese)",
+    "Batu Sawar (Johor royal court, near present-day Kota Tinggi)",
+    "Pedra Branca",
+    "Northern coast of Batam (Nongsa islets and Tering Bay)"
+   ],
+   "actors": [
+    "Jacob Pietersz van Enkhuysen, Dutch Vice Admiral commanding four ships",
+    "Wijbrand van Warwijk, overall Dutch fleet commander",
+    "Teixeira de Macedo (also known as Teixeira de Matos), Portuguese captain of the Todos os Santos",
+    "Raja Bongsu, Sultan of Johor",
+    "André Furtado de Mendonça, Governor of Portuguese Malacca"
+   ],
+   "summary_as_taught": "On 10 October 1603, four Dutch warships under Vice Admiral Jacob Pietersz van Enkhuysen — the Zerikzee, Hollandsche Tuin, Maagd van Enkhuysen and Papagaaiken — clashed with a Portuguese armada of about forty vessels commanded by Captain Teixeira de Macedo in the galleon Todos os Santos off Changi and the Johor River. The Dutch were intervening to break a Portuguese blockade of the Johor river towns imposed in retaliation for the Santa Catarina seizure. The Dutch shot into the Portuguese flagship's sails to rob her of manoeuvrability, took her under artillery until the crew shifted to small craft, and watched what was left of the armada flee toward Pedra Branca. Members of the Johor royal family observed the showdown — either from galleys of the Johor armada stationed around present-day Tanah Merah, or from aboard the Dutch flagship Zierikzee itself. The de Bry etching of 1607 preserves the moment, with Raja Bongsu of Johor in his personal barge heading toward the Dutch flagship; the chapter treats the battle as the practical opening of the Johor-Dutch cooperation that would deepen through the rest of the early 17th century.",
+   "quote": {
+    "text": "During these stages of the naval confrontation, members of the Johor royal family were observing the showdown either from galleys of the Johor armada stationed around present-day Tanah Merah, or from aboard the Dutch flagship Zierikzee.",
+    "translation_en": "",
+    "locator": "The 1603 Naval Battle of Changi (https://www.nlb.gov.sg/main/article-detail?cmsuuid=7a818ab0-2fec-4fe0-8cdc-9847e354c876)"
+   },
+   "themes": [],
+   "themes_proposed": [
+    "cross-cultural-alliance"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter centres the Luso-Dutch encounter as the practical opening of Johor-Dutch cooperation, which the article says deepened through the rest of the early 17th century. The article preserves rare human touches — members of the Johor royal family on their own armada off Tanah Merah and on the deck of the Zierikzee, and Raja Bongsu specifically named in the de Bry etching of 1607. The Portuguese captain (Teixeira de Macedo) and the Dutch admiral (Van Enkhuysen) are named, but the actual Johorean rowers and fighters are not. The de Bry engraving — preserved in Peter Borschberg's 2010 Singapore and Melaka Straits — is the chapter's archival payoff, an unusual instance of a Singapore Strait event surviving in European print. The textbook does not engage with how the Johor court's participation shifts our understanding of 'European' naval warfare in the Strait.",
+   "source": {
+    "title": "The 1603 Naval Battle of Changi",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general public",
+    "url": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=7a818ab0-2fec-4fe0-8cdc-9847e354c876",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-juan-de-silva-armada",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Juan de Silva's armada in the Singapore Strait (1616): a fiasco, a fairway",
+    "local": "Armada Juan de Silva di Selat Singapura (1616) — kegagalan dan laluan baru"
+   },
+   "date": {
+    "start": 1616,
+    "end": 1616,
+    "precision": "day",
+    "display": "25 February – 4 May 1616"
+   },
+   "location": [
+    "Manila (departure)",
+    "Singapore Strait (anchorage 25 February 1616)",
+    "Malacca (where Juan de Silva died shortly after arrival)",
+    "South China Sea (return route to Manila)"
+   ],
+   "actors": [
+    "Juan de Silva, Governor of Spanish Philippines 1609–1616",
+    "Philip III of Spain (also Philip II of Portugal)",
+    "Viceroy of Mexico (financier of the Spanish fleet)",
+    "Viceroy of Goa (financier of the carracks-of-war)",
+    "500 Japanese mercenaries aboard the Spanish fleet"
+   ],
+   "summary_as_taught": "Responding to the Dutch-Portuguese conflict in Asia, the Spanish viceroy of Mexico financed a joint Iberian armada: ten Spanish galleons, four oared galleys, a patache, three frigates and some 5,000 men including 500 Japanese mercenaries, with the viceroy of Goa separately equipping four carracks-of-war for the Portuguese side. The carracks were lost in September 1615 when their Malacca anchorage was destroyed by Acehnese and Dutch forces. The Spanish fleet sailed from Manila in late January or early February 1616 and dropped anchor off Singapore on 25 February; Governor Juan de Silva proceeded to Malacca, where he mysteriously died shortly after arrival. Disease ravaged the crews — the dead were buried at sea — and on 4 May 1616 the commanding officers set course for Manila without firing a shot, at a cost of more than one million Pesos de a ocho. The chapter's ironic payoff: the failed expedition's only durable legacy is the name still found on pre-1800 charts for the main shipping fairway today — the 'Governor's Strait' or 'Strait of John de Silva'.",
+   "quote": {
+    "text": "Not a single shot was fired, and the cost of constructing and equipping the fleet reportedly amounted to more than one million Pesos de a ocho (Ryals-of-Eight, Spanish dollars).",
+    "translation_en": "",
+    "locator": "Juan de Silva arrives in the Singapore Strait (https://www.nlb.gov.sg/main/article-detail?cmsuuid=6891a158-b5ed-48b2-80d1-062cb8845042)"
+   },
+   "themes": [],
+   "themes_proposed": [
+    "imperial-overreach"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Told as cautionary imperial history: ten galleons, four galleys, 5,000 soldiers including 500 Japanese mercenaries, financed by the viceroy of Mexico, at a total cost of more than one million Pesos de a ocho — and not a single shot fired. The chapter centres the ironic payoff: the failed expedition's only durable legacy is the name still on pre-1800 charts for the main shipping fairway today — the 'Governor's Strait' or 'Strait of John de Silva'. Notably absent: Portuguese-Spanish frictions during the voyage, the role of disease as cause rather than consequence of failure, and any account of what the 500 Japanese mercenaries were meant to do in the Moluccas. The Portuguese carracks-of-war from Goa were lost before they could link up with the Spanish — a structural cause of failure beyond the death of De Silva himself.",
+   "source": {
+    "title": "Juan de Silva arrives in the Singapore Strait",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general public",
+    "url": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=6891a158-b5ed-48b2-80d1-062cb8845042",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified",
+   "about": [
+    "CN",
+    "JP",
+    "MX"
+   ]
+  },
+  {
+   "id": "sg-matelieff-rendezvous-shortlist",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Admiral Matelieff's shortlist: the Johor River estuary near Singapore as a candidate VOC headquarters",
+    "local": "Senarai pendek Matelieff — muara Sungai Johor sebagai calon ibu pejabat VOC"
+   },
+   "date": {
+    "start": 1606,
+    "end": 1610,
+    "precision": "era",
+    "display": "1606–1610"
+   },
+   "location": [
+    "Malacca (site of Matelieff's 1606 siege)",
+    "Johor River estuary near Singapore (shortlisted VOC rendezvous site)",
+    "Malayur, Ternate, Moluccas (Dutch fort founded)",
+    "Jeyakerta/Batavia, Java (site ultimately chosen)"
+   ],
+   "actors": [
+    "Cornelis Matelieff de Jonge, VOC admiral",
+    "Hugo Grotius, custodian of Matelieff's papers",
+    "Johan van Oldenbarnevelt, Land's Advocate, custodian of Matelieff's papers"
+   ],
+   "summary_as_taught": "In 1605 the VOC sent Admiral Cornelis Matelieff de Jonge with 11 ships to Asia; he laid a maritime siege on Malacca in 1606, destroyed half the Portuguese fleet in its harbour, and founded a Dutch fort at Malayur, Ternate. More consequential for Singapore's later history were the memorials he wrote on returning to the Dutch republic in 1606 and 1610, arguing for a permanent VOC base in Asia — a 'rendezvous'. He shortlisted six candidate sites running north to south from Aceh to Jeyakerta, and 'the Johor River estuary near Singapore' was one of them, alongside Malacca, Palembang and Banten. The Dutch ultimately chose Jeyakerta, taken in 1617 and renamed Batavia — the waters by Singapore had already been sized up as a colonial headquarters candidate and passed over, two centuries before Raffles.",
+   "quote": {
+    "text": "The six locations were (from north to south): Aceh on the great island of Sumatra; Malacca on the Malay Peninsula; the Johor River estuary near Singapore; Palembang on the island of Sumatra; Banten in northwest Java; and Jeyakerta.",
+    "translation_en": "",
+    "locator": "Admiral Cornelis Matelieff de Jonge (https://www.nlb.gov.sg/main/article-detail?cmsuuid=70492238-6b7f-4594-95ef-ebbcd90a9c60)"
+   },
+   "themes": [],
+   "themes_proposed": [
+    "near-miss-history"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The article's real payoff for Singapore's history is a counterfactual, delivered in a single sentence: Matelieff's shortlist of candidate 'rendezvous' sites for a permanent VOC Asian base explicitly names 'the Johor River estuary near Singapore', alongside Malacca, Palembang and Banten. The Dutch chose Jeyakerta/Batavia instead. Most of the article dwells on Matelieff's biography and career (untouched by the 1618 coup that felled his correspondents Grotius and Oldenbarnevelt) rather than on this near-miss — the chapter foregrounds process and person over the one Singapore-relevant sentence.",
+   "source": {
+    "title": "Admiral Cornelis Matelieff de Jonge",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general public",
+    "url": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=70492238-6b7f-4594-95ef-ebbcd90a9c60",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-zedler-universal-lexicon",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Zedler's Universal-Lexicon: Singapore in a German Enlightenment encyclopedia, decades before Raffles",
+    "local": "Singapura dalam Universal-Lexicon Zedler"
+   },
+   "date": {
+    "start": 1732,
+    "end": 1754,
+    "precision": "era",
+    "display": "1732–1754 (Zedler's Universal-Lexicon)"
+   },
+   "location": [
+    "Singapura (Singapore; subject of the entries)",
+    "German-speaking Europe (site of publication, the Aufklärung)"
+   ],
+   "actors": [
+    "Johann Heinrich Zedler, publisher of the Universal-Lexicon"
+   ],
+   "summary_as_taught": "Eighty years before Raffles, Singapore already had an entry in European reference works. Johann Heinrich Zedler's 68-volume Universal-Lexicon (1732–1754), a landmark of the German Aufklärung, gives the island five entries under five spellings in its 37th volume — Sincapor, Sincapur, Sincapura, Sincapurum Promontorium and Singapour — variously describing a maritime strait, a coastal promontory, and (mistakenly) 'a city in the East Indies located in the Kingdom of Siam'. Zedler's likely source for at least one entry was 16th-century Portuguese chronicles or Isaac Commelin's 1645–6 compilation of early Dutch voyages. What none of the entries knew was that by the time they were printed, the real Singapura they described had already fallen into an advanced state of decline.",
+   "quote": {
+    "text": "What the author(s) of the five entries on Singapore did not, or perhaps were unable to know, was that the city and polity of Singapura had, by the mid-18th century, reached an advanced state of decline.",
+    "translation_en": "",
+    "locator": "Singapore in Johann Heinrich Zedler's Universal-Lexicon (https://www.nlb.gov.sg/main/article-detail?cmsuuid=79036704-4144-458d-842e-c8fcf5ed0926)"
+   },
+   "themes": [
+    "knowledge-quest"
+   ],
+   "emphasis": 3,
+   "framing_notes": "A quiet irony: European reference culture (the German Enlightenment's greatest encyclopedia) preserved five spellings of Singapore's name at exactly the moment the real place had faded into obscurity — the chapter does not editorialise on this gap between recorded knowledge and lived reality, letting the juxtaposition speak for itself.",
+   "source": {
+    "title": "Singapore in Johann Heinrich Zedler's Universal-Lexicon",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general public",
+    "url": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=79036704-4144-458d-842e-c8fcf5ed0926",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-eic-monopoly-abolition-1813",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "The end of the EIC's Indian trade monopoly (1813): the economic case for founding Singapore",
+    "local": "Pemansuhan monopoli EIC (1813) — asas ekonomi penubuhan Singapura"
+   },
+   "date": {
+    "start": 1813,
+    "end": 1819,
+    "precision": "era",
+    "display": "1813–1819"
+   },
+   "location": [
+    "Bengal, India (EIC agency houses)",
+    "Canton, China (destination of the country trade)",
+    "Riau (preferred British trading port before 1819)",
+    "Singapore (founded 1819 as the new port)"
+   ],
+   "actors": [
+    "British East India Company (EIC)",
+    "Bengal agency houses (British trading firms)",
+    "British private traders based in India"
+   ],
+   "summary_as_taught": "The chapter locates Singapore's founding inside a specific economic mechanism, not any individual's initiative — Raffles is not even named in this article. Late-18th-century 'country trade' had grown essential because China had little appetite for Indian goods alone (until opium entered the mix), so British merchants turned to Southeast Asian pepper, spices and tin to round out what they could offer for Chinese tea, silk and ceramics; by the early 19th century this had become 'the principal function of British trade in Southeast Asia'. Riau, not Singapore, was British private traders' preferred port of call until 1819. Then in 1813 the EIC lost its monopoly over the Indian trade, flooding Bengal with unsold English and Indian goods and forcing a search for a new Southeast Asian outlet and port. As the chapter puts it: 'The need to stabilise the old colonial economic order that was developed from the EIC's monopoly of the Indian trade prompted the founding of Singapore.'",
+   "quote": {
+    "text": "The need to stabilise the old colonial economic order that was developed from the EIC's monopoly of the Indian trade prompted the founding of Singapore.",
+    "translation_en": "",
+    "locator": "Abolition of EIC monopoly on Indian trade and its impact (https://www.nlb.gov.sg/main/article-detail?cmsuuid=e9bf180e-9e04-44ee-b098-c14b0de2a019)"
+   },
+   "themes": [],
+   "emphasis": 4,
+   "framing_notes": "The chapter deliberately roots Singapore's 1819 founding in the mechanics of company monopoly rather than in any individual's vision — Raffles is not named in this article at all. The narrative arc (country trade's rise, Riau's preferred-port role, the 1813 monopoly's abolition, the Bengal goods glut) builds a purely economic case for founding a new port, a materialist counterweight to any single-founder narrative.",
+   "source": {
+    "title": "Abolition of EIC monopoly on Indian trade and its impact",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general public",
+    "url": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=e9bf180e-9e04-44ee-b098-c14b0de2a019",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified",
+   "about": [
+    "CN",
+    "IN"
+   ]
+  },
+  {
+   "id": "sg-1955-legislative-assembly-election",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "The 1955 Legislative Assembly Election — first elected majority under the Rendel Constitution",
+    "local": "The 1955 Legislative Assembly Election — first elected majority under the Rendel Constitution"
+   },
+   "date": {
+    "start": 1955,
+    "precision": "day",
+    "display": "2 April 1955"
+   },
+   "location": [
+    "Singapore"
+   ],
+   "actors": [
+    "David Marshall (Labour Front, first Chief Minister of Singapore)",
+    "Lee Kuan Yew (People's Action Party)",
+    "the Labour Front-Alliance coalition government",
+    "the Progressive Party",
+    "the Democratic Party",
+    "the Singapore Alliance",
+    "the Labour Party"
+   ],
+   "summary_as_taught": "Under the Rendel Constitution, Singapore held its first general election in which a majority of legislators were elected by popular ballot rather than appointed by the colonial authorities. The Labour Front emerged as the largest party with 10 of the 17 seats it contested and formed a coalition with the Singapore Alliance, installing David Marshall as Singapore's first chief minister. Drawn from 79 candidates across six parties — only ten of them independents — the contest drew 53 percent of the electorate, 160,395 voters, to the polls on 2 April 1955. Lee Kuan Yew won Tanjong Pagar with the largest majority registered in the election, a 5,121-vote margin.",
+   "quote": {
+    "text": "Lee Kuan Yew of the PAP was returned in the Tanjong Pagar division with a 5,121 majority, which was the largest majority registered in the election.",
+    "translation_en": "",
+    "locator": "1955 Legislative Assembly General Election — https://www.nlb.gov.sg/main/article-detail?cmsuuid=c58bb498-d6c1-446b-a40e-c78f3e688ae2"
+   },
+   "themes": [
+    "popular-sovereignty",
+    "liberation"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Taught as a watershed: the moment Singaporeans, rather than British officials, began choosing most of their own legislators. The chapter stresses the diversity of the field (six parties, 79 candidates) and the role of coalition politics. Lee Kuan Yew's record majority in a four-seat PAP contest is foregrounded.",
+   "source": {
+    "title": "HistorySG — The Merdeka Talks Era (1954-1957): the Labour Front, three London missions, the Chinese-education report",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general public",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1946-1964",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-all-party-committee-chinese-education",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "The All-Party Committee on Chinese Education — foundation of multiracial education policy after the Hock Lee bus riot",
+    "local": "The All-Party Committee on Chinese Education — foundation of multiracial education policy after the Hock Lee bus riot"
+   },
+   "date": {
+    "start": 1955,
+    "end": 1956,
+    "precision": "month",
+    "display": "May 1955 – February 1956"
+   },
+   "location": [
+    "Singapore"
+   ],
+   "actors": [
+    "Chew Swee Kee (Labour Front, Minister for Education)",
+    "Lim Yew Hock (Labour Front, Minister for Labour)",
+    "Abdul Hamid bin Haji Jumat (Alliance, Minister for Local Government)",
+    "Richard Chuan Hoe Lim (Labour Front)",
+    "Wong Foo Nam (Alliance)",
+    "Goh Tong Liang (Progressive)",
+    "Lim Cher Kheng (Democrat)",
+    "Lee Kuan Yew (People's Action Party)",
+    "M. P. D. Nair (independent)",
+    "the nine-member All-Party Committee of the Singapore Legislative Assembly"
+   ],
+   "summary_as_taught": "In the wake of the Hock Lee bus riot of 12 May 1955, the Singapore government appointed an all-party committee of the Legislative Assembly to review Chinese school education. The nine-member committee — including ministers from the Labour Front and the Alliance, and Lee Kuan Yew of the PAP — received 87 public submissions between June 1955 and January 1956 and released its report on 7 February 1956. Its recommendations — an educational advisory council, bilingualism and trilingualism across the four official languages, civics, Malayanised textbooks, equal treatment and government grants for vernacular schools, and a prohibition on student political activity — became the basis of the government's White Paper on Education Policy of 12 April 1956. Underlying principle: the various ethnic groups would eventually integrate and create a unique Malayan culture.",
+   "quote": {
+    "text": "\"make recommendations for the improvement and strengthening of Chinese education in the interests of Chinese culture and orderly progress towards self-government and ultimate independence\"",
+    "translation_en": "",
+    "locator": "Report of the All-Party Committee on Chinese education — https://www.nlb.gov.sg/main/article-detail?cmsuuid=6c72d8e5-4087-4dcb-a008-7fb8616e2429"
+   },
+   "themes": [
+    "tolerance",
+    "ethnic-fusion",
+    "state-building"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter treats the report as a foundational document for multiracial Singapore — explicitly named in the unit's title alongside the London missions. The committee's make-up (front-bench ministers plus Lee Kuan Yew) signals cross-party consensus on the integration project. The framing links ethnic cultural preservation with orderly progress to self-government — education policy is presented as a building block of nation-making, not a concession to community pressure.",
+   "source": {
+    "title": "HistorySG — The Merdeka Talks Era (1954-1957): the Labour Front, three London missions, the Chinese-education report",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general public",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1946-1964",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
+  },
+  {
+   "id": "sg-merdeka-talks-first-london-mission",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Merdeka Talks — First All-Party Mission to London (1956): Marshall's failure",
+    "local": "Merdeka Talks — First All-Party Mission to London (1956): Marshall's failure"
+   },
+   "date": {
+    "start": 1956,
+    "precision": "day",
+    "display": "23 April – 15 May 1956"
+   },
+   "location": [
+    "London, United Kingdom"
+   ],
+   "actors": [
+    "David Marshall (Chief Minister of Singapore, head of delegation)",
+    "the 13-man all-party Singapore delegation",
+    "the British government"
+   ],
+   "summary_as_taught": "A year after becoming Singapore's first chief minister under the Rendel Constitution, David Marshall led a 13-man all-party delegation to London to negotiate full internal self-government. The Singapore side asked for independence by April 1957 and offered the British control of foreign policy and external defence, with rights of consultation and veto. The British insisted on retaining internal security through a defence council of equal British and Singapore membership, with the British high commissioner holding the casting vote; Marshall's counter-proposals — a Malayan chairman, no casting vote — were rejected. Talks deadlocked on 15 May. Failing to deliver on his pledge of independence, Marshall resigned as chief minister in June 1956.",
+   "quote": {
+    "text": "Failing to deliver on his pledge to secure independence for Singapore, Marshall resigned as chief minister in June.",
+    "translation_en": "",
+    "locator": "Merdeka talks – First all-party mission to London is held — https://www.nlb.gov.sg/main/article-detail?cmsuuid=2ad60dc7-937d-4012-bd43-01c7bc0b28fd"
+   },
+   "themes": [
+    "liberation"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Marshall is framed sympathetically — as a chief minister who staked personal credibility on securing independence and paid for failure with his office. The British position is described without editorialising: a defence council with the high commissioner's casting vote. The narrative arc sets up the second mission as the lesson learned: Marshall's idealism versus Lim Yew Hock's pragmatism.",
+   "source": {
+    "title": "HistorySG — The Merdeka Talks Era (1954-1957): the Labour Front, three London missions, the Chinese-education report",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general public",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1946-1964",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-lim-yew-hock-second-chief-minister",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Lim Yew Hock becomes the second Chief Minister — pragmatism, the communist crackdown, and the path back to London",
+    "local": "Lim Yew Hock becomes the second Chief Minister — pragmatism, the communist crackdown, and the path back to London"
+   },
+   "date": {
+    "start": 1956,
+    "precision": "day",
+    "display": "8 June 1956"
+   },
+   "location": [
+    "Singapore"
+   ],
+   "actors": [
+    "Lim Yew Hock (Labour Front, second Chief Minister of Singapore)",
+    "David Marshall (resigned)",
+    "leftist and suspected communist elements in student and labour movements"
+   ],
+   "summary_as_taught": "On 8 June 1956, Labour Front politician Lim Yew Hock — previously Minister for Labour and Welfare, and instrumental in founding both the Singapore Trades Union Congress (1951) and the Singapore Labour Front (1954) — replaced David Marshall as chief minister after Marshall's failure to secure self-government in London. Lim pursued a policy of cooperation with the British authorities and firmly dealt with the threat of communist subversion to clear the way for further constitutional advances. The government cracked down on leftist radicalism and suspected communist elements in the student and labour movements between September and November 1956, and again in August 1957. With the British-Left equation shifted by the crackdown, Lim was positioned to lead the second and successful all-party mission to London in March 1957.",
+   "quote": {
+    "text": "Lim pursued a policy of cooperation with the British authorities, and firmly dealt with the threat of communist subversion in an effort to secure further constitutional advances.",
+    "translation_en": "",
+    "locator": "Lim Yew Hock is appointed the second Chief Minister — https://www.nlb.gov.sg/main/article-detail?cmsuuid=cd9853ff-acdc-40bf-8dfa-da17041418a8"
+   },
+   "themes": [
+    "liberation"
+   ],
+   "emphasis": 3,
+   "framing_notes": "Lim is presented as the counterweight to Marshall: pragmatist over idealist, willing to use force against the communist-influenced left to win British confidence. The chapter does not editorialise on whether the crackdown was justified — it is described factually and presented as the political precondition for the second London mission's success. This framing reflects the broader HistorySG stance on the Cold War contest for Singapore's political future.",
+   "source": {
+    "title": "HistorySG — The Merdeka Talks Era (1954-1957): the Labour Front, three London missions, the Chinese-education report",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general public",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1946-1964",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-merdeka-talks-second-london-mission",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Merdeka Talks — Second All-Party Mission to London (1957): the Malayan casting vote and the road to 1959",
+    "local": "Merdeka Talks — Second All-Party Mission to London (1957): the Malayan casting vote and the road to 1959"
+   },
+   "date": {
+    "start": 1957,
+    "precision": "day",
+    "display": "11 March – 11 April 1957"
+   },
+   "location": [
+    "London, United Kingdom"
+   ],
+   "actors": [
+    "Lim Yew Hock (Chief Minister of Singapore, head of delegation)",
+    "the all-party Singapore delegation",
+    "the British government",
+    "the Federation of Malaya"
+   ],
+   "summary_as_taught": "From 11 March to 11 April 1957, Chief Minister Lim Yew Hock led a second all-party delegation to London to renew talks on self-government. The knotty issue of internal security — which had deadlocked Marshall's mission a year earlier — was resolved by a security council of three British and three Singapore representatives, with a seventh member from the Federation of Malaya holding the casting vote. Singapore would gain the status of a self-governing state with a fully elected 51-member legislature and a Malayan-born head of state, the Yang di-Pertuan Negara, replacing the British governor. With this framework in hand, the second mission returned with a constitution that, after the third and final Merdeka talks in 1958, became the foundation of full internal self-government and Singapore's first fully elected government in 1959.",
+   "quote": {
+    "text": "With the exception of the revised internal security arrangement, the Singapore delegation had more or less agreed to the constitutional terms that Marshall had previously rejected in 1956.",
+    "translation_en": "",
+    "locator": "Merdeka talks – Second all-party mission to London is held — https://www.nlb.gov.sg/main/article-detail?cmsuuid=90d6c647-025a-4d3f-921f-6186992ec2cc"
+   },
+   "themes": [
+    "liberation",
+    "state-building"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter's emotional peak. The narrative makes clear that the second mission succeeded because the security-council compromise — with the Malayan casting vote — gave the British what they needed (internal security control without direct governance) and gave Singapore the constitution it needed for self-government. The choice of a Malayan, rather than British, casting vote is the small detail that changes the politics: a regional rather than colonial arbiter. This is the constitution that, with amendments from the third mission, took effect in 1959.",
+   "source": {
+    "title": "HistorySG — The Merdeka Talks Era (1954-1957): the Labour Front, three London missions, the Chinese-education report",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general public",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1946-1964",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-merdeka-talks-third-london-mission",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Merdeka Talks — Third All-Party Mission to London (1958): the Clause 30 'last-minute surprise' and the State of Singapore Act",
+    "local": "Merdeka Talks — Third All-Party Mission to London (1958): the Clause 30 'last-minute surprise' and the State of Singapore Act"
+   },
+   "date": {
+    "start": 1958,
+    "precision": "day",
+    "display": "13 – 28 May 1958"
+   },
+   "location": [
+    "London, United Kingdom"
+   ],
+   "actors": [
+    "the third all-party Singapore delegation",
+    "Colonial Secretary Alan Lennox Boyd",
+    "the British government"
+   ],
+   "summary_as_taught": "In May 1958, a third all-party delegation returned to London to finalise the constitution agreed the year before. The sticking point was Clause 30: a non-negotiable term introduced by Colonial Secretary Alan Lennox Boyd on 10 April 1957 — the day before the second talks' signing ceremony — prohibiting persons known to have engaged in subversive activities from contesting the first general election under the new constitution. The Singapore delegation \"took note with regret\" over this \"last minute surprise\" and failed to win its removal at the third round; the clause itself was eventually dropped from the constitution but survived as a separate order-in-council governing the first election. Concluding on 28 May, the talks kept the second mission's framework. The State of Singapore Act converting Singapore from colony to self-governing state was passed by the British Parliament on 1 August 1958.",
+   "quote": {
+    "text": "The Singapore delegation \"took note with regret\" over this \"last minute surprise\"",
+    "translation_en": "",
+    "locator": "Merdeka talks – Third all-party mission to London is held — https://www.nlb.gov.sg/main/article-detail?cmsuuid=4e368c79-487a-4cff-85b7-93a52c474757"
+   },
+   "themes": [
+    "liberation",
+    "state-building"
+   ],
+   "emphasis": 3,
+   "framing_notes": "Treated as the procedural wrap-up of a process the second mission had already won, with one revealing footnote: the British quietly inserted a subversive-activities ban the day before the second agreement was signed. The chapter records Singapore's unsuccessful attempt to remove Clause 30 at the third round, and the order-in-council workaround that preserved its effect — a small Cold War filter on the first 1959 election.",
+   "source": {
+    "title": "HistorySG — The Merdeka Talks Era (1954-1957): the Labour Front, three London missions, the Chinese-education report",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general public",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1946-1964",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-johor-treaty-1855",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "The Johor Treaty of 1855: settling a Malay succession",
+    "local": "Johor Treaty"
+   },
+   "date": {
+    "start": 1855,
+    "precision": "day",
+    "display": "10 March 1855"
+   },
+   "location": [
+    "Singapore"
+   ],
+   "actors": [
+    "William Butterworth (Governor of the Straits Settlements)",
+    "Tengku Ali (eldest son of Sultan Hussein Shah)",
+    "Temenggong Daing Ibrahim",
+    "Singapore merchants William Read, William Kerr, William Patterson and Henry Simmons"
+   ],
+   "summary_as_taught": "On 10 March 1855, Governor William Butterworth officiated a treaty in Singapore in which Tengku Ali ceded sovereignty over Johor (except Muar) to Temenggong Daing Ibrahim for 5,000 Spanish dollars, a monthly allowance of 500 dollars, and titular recognition as Sultan of Johor. The chapter frames the dispute as rooted in the founding generation of modern Singapore: Tengku Ali was the eldest son of Sultan Hussein Shah, who had co-signed the 1819 treaty with Raffles, while Daing Ibrahim — the enterprising son of Temenggong Abdul Rahman — derived considerable revenue from his monopoly on the gutta percha trade, leaving him wealthy where Tengku Ali was in heavy debt. The British arbitrated not only to settle the dispute but, the chapter stresses, to curb the meddling of Singapore merchants who had taken sides.",
+   "quote": {
+    "text": "In facilitating the Johor Treaty of 1855, the British colonial government not only sought to put the longstanding dispute to rest, but also to curb the meddling in native politics by commercial interests in Singapore.",
+    "translation_en": "",
+    "locator": "Johor Treaty is signed — https://www.nlb.gov.sg/main/article-detail?cmsuuid=87147014-94bd-4a77-a26f-e1cc8ef02359"
+   },
+   "themes": [
+    "state-building"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Taught as both a diplomatic settlement and a story about Singapore's merchant community already entangled in Malay politics — the chapter explicitly names four Singapore businessmen backing each side. It underlines that Tengku Ali had British backing on paper from 1840 but no real inheritance, while Daing Ibrahim's appointment as Temenggong of Johor in 1841 had already affirmed his de facto rule over mainland Johor. Singapore is positioned as the stage on which the Malay peninsula's politics were settled.",
+   "source": {
+    "title": "HistorySG — Johor Treaty is signed",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general reference",
+    "url": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=87147014-94bd-4a77-a26f-e1cc8ef02359",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-fort-canning-construction-1859",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Fort Canning is built on Government Hill",
+    "local": "Fort Canning"
+   },
+   "date": {
+    "start": 1859,
+    "end": 1864,
+    "precision": "day",
+    "display": "1 March 1859; largely complete by May 1860; fully functional by 1864"
+   },
+   "location": [
+    "Government Hill, Singapore"
+   ],
+   "actors": [
+    "Viscount Charles John Canning (Governor-General and later first Viceroy of India, 1856–1862, after whom the fort was named)",
+    "500–600 convict labourers"
+   ],
+   "summary_as_taught": "Named after Governor-General and later Viceroy of India Viscount Canning, Fort Canning was one of Singapore's first British-built fortifications — a redoubt tracing the contour of Government Hill, equipped with eight 8-inch guns, two 13-inch mortars and a sea-facing south battery of seven 68-pounders. Its purpose was to defend the town from a sea attack, oversee its security and shelter European residents in case of social disturbance; the chapter names the 1857 Indian Mutiny as part of the immediate impetus. Construction began on 1 March 1859 and was largely complete by May the following year, using a force of between 500 and 600 convict labourers; the fort was handed to the military in 1861 and fully functional by 1864.",
+   "quote": {
+    "text": "part of the impetus to build the fort was concern over the safety of European residents especially after the occurrence of a series of social strife, one of which was the Indian Mutiny in 1857",
+    "translation_en": "",
+    "locator": "Construction of Fort Canning begins — https://www.nlb.gov.sg/main/article-detail?cmsuuid=15242a47-1ff7-4996-8723-6d752a4b10f0"
+   },
+   "themes": [
+    "state-building",
+    "builders"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter quietly notes that during its service life the fort never witnessed a battle — its cannons were used to signal the time of day and alert the town to fires. Government Hill was renamed Fort Canning Hill after completion. The fort was decommissioned in 1907, and most of it was torn down in 1926 to make way for a reservoir.",
+   "source": {
+    "title": "HistorySG — Construction of Fort Canning begins",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general reference",
+    "url": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=15242a47-1ff7-4996-8723-6d752a4b10f0",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified",
+   "about": [
+    "IN"
+   ]
+  },
+  {
+   "id": "sg-st-josephs-institution-1852",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "St Joseph's Institution, Singapore's oldest Catholic boys' school, is founded",
+    "local": "St Joseph's Institution"
+   },
+   "date": {
+    "start": 1852,
+    "precision": "day",
+    "display": "22 July 1852"
+   },
+   "location": [
+    "Bras Basah, Singapore"
+   ],
+   "actors": [
+    "Father Jean-Marie Beurel (Missions Étrangères de Paris)",
+    "De La Salle Brothers Lothaire Combes, Venere Chapuis and Jerome King (from the Institute of the Brothers of the Christian Schools, Paris)"
+   ],
+   "summary_as_taught": "Founded on 22 July 1852 by Father Jean-Marie Beurel of the Missions Étrangères de Paris, who wanted a Christian school for local boys to complement the Cathedral of the Good Shepherd he had built in 1847. Beurel secured funds and three De La Salle Brothers from Paris, who arrived in Singapore in March 1852. Opened as St John's School with 75 boys at Bras Basah, enrolment had risen to 145 within a year — drawing boys of all ethnic groups and religions, including European Catholics and Jewish children — and the school was renamed St Joseph's Institution in 1867. The syllabus followed the De La Salle model — even mathematics questions were framed to teach values such as thrift and frugality.",
+   "quote": {
+    "text": "Even mathematics questions were framed in such a way that values such as thrift or frugality were emphasised.",
+    "translation_en": "",
+    "locator": "St Joseph's Institution is established — https://www.nlb.gov.sg/main/article-detail?cmsuuid=723ad2cf-1507-440f-b058-691e6d3fe85f"
+   },
+   "themes": [
+    "builders"
+   ],
+   "emphasis": 3,
+   "framing_notes": "Taught as one strand in a mid-century wave of missionary schooling running in parallel to Anglican efforts (St Andrew's) and to colonial fortification. The chapter underlines the cross-ethnic and cross-religious intake from its earliest year — a quietly cosmopolitan school origin story. By 1952 it was the largest boys' school in Singapore with 2,376 students.",
+   "source": {
+    "title": "HistorySG — St Joseph's Institution is established",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general reference",
+    "url": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=723ad2cf-1507-440f-b058-691e6d3fe85f",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-keppel-harbour-rediscovery-1848",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Henry Keppel's survey of New Harbour, the future Keppel Harbour",
+    "local": "Keppel Harbour"
+   },
+   "date": {
+    "start": 1848,
+    "precision": "day",
+    "display": "30 May 1848"
+   },
+   "location": [
+    "New Harbour (present-day Keppel Harbour), Singapore"
+   ],
+   "actors": [
+    "Captain Henry Keppel (HMS Maeander)",
+    "the Board of Admiralty",
+    "the Peninsular and Oriental Steam Navigation Company"
+   ],
+   "summary_as_taught": "Captain Henry Keppel of HMS Maeander, anchored at Singapore while awaiting preparations for the new colonial establishment at Labuan, wrote in his diary on 30 May 1848 that he had been 'astonished to find deep water close to the shore, with a safe passage through for ships larger than the Maeander', and recommended the harbour as a depot for coal 'now that steam is likely to come into use'. Unknown to Keppel, the harbour had been known since the 14th century as Longyamen to the Chinese and the Old Strait of Singapore to the Europeans, and had been rediscovered by William Farquhar in 1820. Keppel wrote to the Board of Admiralty and, hearing nothing back, to the Peninsular and Oriental Steam Navigation Company, which took possession of the harbour.",
+   "quote": {
+    "text": "this ready-made harbour as a depot for coal would be invaluable",
+    "translation_en": "",
+    "locator": "Henry Keppel surveys New Harbour — https://www.nlb.gov.sg/main/article-detail?cmsuuid=6f5184c7-d976-4f15-8da3-a77dab180981"
+   },
+   "themes": [
+    "builders",
+    "exploration"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter emphasises a rediscovered rather than discovered harbour: it had been forgotten by most between the 14th century and Farquhar's 1820 rediscovery, and Keppel's 1848 survey was the one that attached British commercial capital to it. During a personal tour of the Far East in 1900, at the age of 91, Keppel visited Singapore and New Harbour was renamed Keppel Harbour in his honour.",
+   "source": {
+    "title": "HistorySG — Henry Keppel surveys New Harbour",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general reference",
+    "url": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=6f5184c7-d976-4f15-8da3-a77dab180981",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-john-thomson-photographer-1862",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "John Thomson arrives in Singapore and sets up a photographic studio",
+    "local": "John Thomson"
+   },
+   "date": {
+    "start": 1862,
+    "end": 1865,
+    "precision": "year",
+    "display": "c. 1862 – 1865"
+   },
+   "location": [
+    "3 Beach Road; later Killiney Road and Battery Road, Singapore"
+   ],
+   "actors": [
+    "John Thomson (Scots photographer)",
+    "William Thomson (brother, ship-chandling business)",
+    "two trained men from Madras carrying the portable dark-room"
+   ],
+   "summary_as_taught": "Scotsman John Thomson reached Singapore around 1862 aboard the P&O steamer Emeu and set up a photographic studio at 3 Beach Road on 16 June 1862 — for a time the only photographic studio in Singapore before rivals Sachtler & Co., K. Feilberg & Co. and G. R. Lambert & Co. arrived between 1863 and 1867. He and his brother William operated Thomson Brothers, John managing photography and William the watchmaking; the studio moved to Killiney Road in 1863 and then to Battery Road in 1865. Although based in Singapore until 1865, Thomson led an itinerant life around the Malay Peninsula carrying heavy wet-plate equipment with two trained men from Madras, later photographing Angkor Wat, Vietnam, Hong Kong and China. His four-volume Illustrations of China and its People (1873–74) is taught as a classic of Asian photography, and in 1886 he was made a photography instructor at the Royal Geographical Society.",
+   "quote": {
+    "text": "His four-volume publication, Illustrations of China and its People (1873–1874), is considered a classic in Asian photography.",
+    "translation_en": "",
+    "locator": "John Thomson – a renowned photographer in Singapore — https://www.nlb.gov.sg/main/article-detail?cmsuuid=66559c79-6a9a-4f00-ad76-580ca01b2f7e"
+   },
+   "themes": [
+    "exploration",
+    "art-soul"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Taught as the second pioneer-photographer entry in the unit (the first being Edgerton, whose works are lost). The chapter pairs Thomson's artistic reputation with the technical hardship of the wet-plate collodion process — pure water, fragile glass plates, cyanide chemicals, a portable dark-room carried by Madras-trained assistants. The implied emotional peak of the photographer strand: Thomson's photographs of Singapore and the Malay Peninsula are still extant, Edgerton's are not.",
+   "source": {
+    "title": "HistorySG — John Thomson – a renowned photographer in Singapore",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general reference",
+    "url": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=66559c79-6a9a-4f00-ad76-580ca01b2f7e",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-pahang-civil-war-1857-1863",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "The Pahang civil war ends Britain's non-intervention stance",
+    "local": "Perang Saudara Pahang"
+   },
+   "date": {
+    "start": 1857,
+    "end": 1863,
+    "precision": "year",
+    "display": "1857–1863"
+   },
+   "location": [
+    "Pahang, with staging in Singapore (Pulau Tekong) and Terengganu"
+   ],
+   "actors": [
+    "Bendahara Ali of Pahang (d. 1857)",
+    "Pahang princes Mutahir and Ahmad",
+    "Temenggong Ibrahim and Sultan Ali of Johor",
+    "Governor Edmund A. Blundell (Straits Settlements)",
+    "Singapore Chinese and European tin-mine investors"
+   ],
+   "summary_as_taught": "When Bendahara Ali of Pahang died in 1857, his two sons Mutahir and Ahmad fought a succession battle that turned into a six-year civil war. Singapore was the staging base: Ahmad went to Pulau Tekong to recruit men and amass weapons, and Temenggong Ibrahim protested to Governor Edmund A. Blundell, who refused to act. Chinese and European Singapore merchants had invested in the tin mines of interior Pahang; the war forced the Kuantan mines to close, the chapter records, and 'dealt a severe blow to Singapore merchants'. The civil war ended in 1863, and the chapter closes by drawing the lesson: 'In the next decade, the urgent need to provide security for British commercial interests in the Malayan peninsula persuaded the British to abandon its non-intervention stance towards the Malay states.'",
+   "quote": {
+    "text": "The civil war in Pahang continued until 1863, forcing the Kuantan mines to close. The disruption in tin mining dealt a severe blow to Singapore merchants.",
+    "translation_en": "",
+    "locator": "Pahang civil war breaks out — https://www.nlb.gov.sg/main/article-detail?cmsuuid=e0ab6637-5e31-4d23-8617-d2dacb1aa842"
+   },
+   "themes": [
+    "state-building"
+   ],
+   "themes_proposed": [
+    "policy-pivot-by-economics",
+    "neutral-policy-abandoned"
+   ],
+   "emphasis": 5,
+   "framing_notes": "Taught as the turning point at which Singapore's commercial hinterland forced the British to drop their stated policy of non-intervention in Malay affairs — a structural pivot that paves the way for later residency and intervention. The chapter situates Singapore simultaneously as a free staging ground (Ahmad's Pulau Tekong recruitment, Terengganu alliance) and as the place economically exposed to the fighting. The 'non-intervention stance' was a Bengal policy inherited when Singapore was under the governor-general of India, not a Singapore policy of its own.",
+   "source": {
+    "title": "HistorySG — Pahang civil war breaks out",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general reference",
+    "url": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=e0ab6637-5e31-4d23-8617-d2dacb1aa842",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
+  },
+  {
+   "id": "sg-bukit-ho-swee-fire",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "The Bukit Ho Swee fire of 1961",
+    "local": ""
+   },
+   "date": {
+    "start": 1961,
+    "precision": "day",
+    "display": "25 May 1961"
+   },
+   "location": [
+    "Bukit Ho Swee squatter settlement near Kampong Tiong Bahru, Singapore"
+   ],
+   "actors": [
+    "Woon Wah Siang (chief of the Social Welfare Department)",
+    "K. M. Bryne (Minister for Labour and Law)",
+    "Gurkha troops, Singapore Military Forces, Red Cross, St John Ambulance Brigade, British Army",
+    "fire victims of the squatter community"
+   ],
+   "summary_as_taught": "On 25 May 1961 — Hari Raya Haji — a fire that began at 3.30 pm in Kampong Tiong Bahru was whipped by strong winds and oil from nearby godowns into a raging inferno that peaked at 8 pm. Twenty-two fire engines fought a blaze that destroyed some 100 acres — a school, two oil mills, three timber yards, three workshops — and left 2,833 families comprising 15,694 people homeless. Four died. The state and a constellation of volunteers rallied: 8,000 victims sheltered in five Kim Seng Road schools for thirteen days; the City Council laid gas and water pipes overnight; army trucks delivered 6,000 blankets and 3,000 mattresses. The disaster then reshaped the law: a special sitting of the Legislative Assembly amended the Land Acquisition Ordinance so that fire-ravaged land could be acquired at no more than a third of its vacant-site value, preventing landlords from cashing in on the ashes. The Bukit Ho Swee Fire National Relief Fund Committee, headed by K. M. Bryne, raised S$584,202.17 island-wide.",
+   "quote": {
+    "text": "On 25 May 1961, which happened to be Hari Raya Haji, the biggest outbreak of fire in Singapore occurred in the squatter settlement in the Bukit Ho Swee area.",
+    "translation_en": "",
+    "locator": "HistorySG — Bukit Ho Swee fire occurs — https://www.nlb.gov.sg/main/article-detail?cmsuuid=a67e0450-c429-49b2-b87c-fb1a26105f4b"
+   },
+   "themes": [
+    "endurance",
+    "state-building"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The disaster is taught as the hinge that turned squatter clearance into law: the chapter foregrounds both the human rescue operation and the resulting Land Acquisition Ordinance amendment that gave the state power to acquire burnt-out land cheaply — a founding moment of modern Singapore's compulsory-acquisition regime. The looting that followed the fire and the four deaths are mentioned but not dwelt on; the framing is one of organised relief and reform. The Bukit Ho Swee site itself becomes, in this telling, the template for the new high-rise housing estates built around it.",
+   "source": {
+    "title": "HistorySG — Bukit Ho Swee fire occurs",
+    "publisher": "National Library Board, Singapore",
+    "year": 2024,
+    "grade": "General public / upper secondary reference",
+    "url": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=a67e0450-c429-49b2-b87c-fb1a26105f4b",
+    "kind": "government-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-peoples-association-formed",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "The People's Association is formed to blur Singapore's racial lines",
+    "local": ""
+   },
+   "date": {
+    "start": 1960,
+    "precision": "day",
+    "display": "1 July 1960"
+   },
+   "location": [
+    "Singapore (community centres island-wide)"
+   ],
+   "actors": [
+    "People's Action Party government",
+    "community leaders",
+    "the four main ethnic communities of Singapore"
+   ],
+   "summary_as_taught": "Formed on 1 July 1960 under the People's Association Ordinance, the PA was a statutory board built to do something simple and difficult: get Singaporeans of different races, languages and religions into the same room. It took over about twenty community centres the colonial government had built as recreational spaces and refitted them as common ground. The PA's crest — four red interlocking circles — encodes its premise: the four communities, and the overlaps where they meet. The chapter is unusually candid that the PA was also 'a political tool' to keep the government in touch with the people, run through the Citizens' Consultative Committees (1965) and Residents' Committees (1978), and managed at the ground level by Community Centre Management Committees set up in 1964.",
+   "quote": {
+    "text": "This was necessary to blur the sharp divisions that existed in Singapore society then, when the different ethnic communities were living in their own enclaves.",
+    "translation_en": "",
+    "locator": "HistorySG — The People's Association is formed — https://www.nlb.gov.sg/main/article-detail?cmsuuid=3bb16631-968b-460f-b92b-8495f1941c81"
+   },
+   "themes": [
+    "ethnic-fusion",
+    "state-building"
+   ],
+   "emphasis": 5,
+   "framing_notes": "An unusually explicit framing for an official source: the chapter describes the PA as 'a political tool' for the government — language one rarely sees in school-facing material. The four-circles logo and the multi-ethnic premise are taught as the founding visual grammar of Singapore's managed multiracialism. The grassroots architecture is presented as a layered system — CCs inherited from the colonial government, CCMC (1964), CCC (1965), RC (1978) — building out year by year.",
+   "source": {
+    "title": "HistorySG — The People's Association is formed",
+    "publisher": "National Library Board, Singapore",
+    "year": 2024,
+    "grade": "General public / upper secondary reference",
+    "url": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=3bb16631-968b-460f-b92b-8495f1941c81",
+    "kind": "government-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-ntuc-formed",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "The NTUC is born out of a PAP split",
+    "local": ""
+   },
+   "date": {
+    "start": 1961,
+    "precision": "day",
+    "display": "6 September 1961"
+   },
+   "location": [
+    "Singapore"
+   ],
+   "actors": [
+    "C. V. Devan Nair",
+    "Mahmud Awang",
+    "pro-PAP unionists",
+    "Barisan Sosialis / SATU unions",
+    "Government of Singapore"
+   ],
+   "summary_as_taught": "The National Trades Union Congress was born on 6 September 1961 from the same fault line that had just split the ruling People's Action Party. After the Singapore Trades Union Congress dissolved on 25 July, pro-PAP unions under C. V. Devan Nair and Mahmud Awang formed the NTUC; their rivals, the pro-Barisan Sosialis unions, formed SATU. In early October SATU called a strike against the government's deregistration of seven of its biggest unions — and many of its affiliates crossed over to the NTUC anyway. Two years later the government rejected SATU's application for registration, leaving the NTUC as the sole national labour centre, focused on negotiating collective agreements and fighting cases in the Industrial Arbitration Court. The chapter then traces the NTUC's later cooperatives: NTUC Income (1970), COMFORT taxis (1970), and NTUC Welcome / FairPrice (1973) — built to keep essential goods affordable.",
+   "quote": {
+    "text": "In defiance to this call, many of SATU's affiliates crossed over to join the NTUC.",
+    "translation_en": "",
+    "locator": "HistorySG — National Trades Union Congress is formed — https://www.nlb.gov.sg/main/article-detail?cmsuuid=def653e3-0756-460c-a8e7-05fcebde6634"
+   },
+   "themes": [
+    "state-building"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter tells the labour movement's birth as inseparable from the PAP split — it is a story about political realignment as much as about unions. The deregistration of SATU in November 1963 is recorded without commentary. The later achievements — NTUC Income, COMFORT, NTUC Welcome / FairPrice — are listed to crown the institutional building, and the 1969 'Modernisation of the Labour Movement' seminar is presented as the moment tripartism was codified. The 1968 British-withdrawal anxiety, when about 30,000 jobs were at stake, frames the NTUC's eventual role as economic shock-absorber.",
+   "source": {
+    "title": "HistorySG — National Trades Union Congress is formed",
+    "publisher": "National Library Board, Singapore",
+    "year": 2024,
+    "grade": "General public / upper secondary reference",
+    "url": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=def653e3-0756-460c-a8e7-05fcebde6634",
+    "kind": "government-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-toa-payoh-development",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Toa Payoh: building Singapore's second satellite town",
+    "local": ""
+   },
+   "date": {
+    "start": 1960,
+    "end": 1964,
+    "precision": "month",
+    "display": "Announced August 1960; construction began December 1964"
+   },
+   "location": [
+    "Toa Payoh, Singapore"
+   ],
+   "actors": [
+    "Toh Chin Chye (Deputy Prime Minister and Acting National Development Minister)",
+    "Housing and Development Board (HDB)",
+    "relocated kampong dwellers"
+   ],
+   "summary_as_taught": "Toa Payoh was the second satellite town built by the Housing and Development Board — the first chapter in HDB's expansion beyond Queenstown. Announced by Deputy Prime Minister Toh Chin Chye in August 1960 as part of a $230 million building programme, the project stalled while kampong dwellers were relocated, and construction only began in December 1964. The plan was for 35,000 units housing some 250,000 people, with 480 shops, over 20 schools, markets, clinics, cinemas, community centres, hawker centres and places of worship, laid out on the 'neighbourhood concept' — neighbourhoods clustered around a town centre, self-contained. Forty percent of flats were one-room rental units, the rest three- or four-room. After serving as the games village for the 7th SEAP Games in September 1973, Toa Payoh gained a sports complex, a swimming complex, and a public library when the SEAP secretariat building was converted. The chapter closes the loop by noting that Toa Payoh became a model for Ang Mo Kio and Telok Blangah, and was extensively renewed in 1995.",
+   "quote": {
+    "text": "Toa Payoh is the second satellite town after Queenstown that was built by the Housing and Development Board (HDB).",
+    "translation_en": "",
+    "locator": "HistorySG — Development of Toa Payoh begins — https://www.nlb.gov.sg/main/article-detail?cmsuuid=6a0f21de-b30e-4df5-897b-664b1ffdb0da"
+   },
+   "themes": [
+    "builders",
+    "state-building"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter teaches public housing as a systems achievement, not a heroic one: detailed numbers (35,000 units, 250,000 people, 480 shops, 20 schools) and the 'neighbourhood concept' as urbanistic vocabulary. The four-year delay between announcement (Aug 1960) and ground-breaking (Dec 1964) is recorded matter-of-factly, attributed to kampong relocation difficulties. Toa Payoh's afterlife — 1973 SEAP Games village, 1995 renewal — is included to show the town as a continuing project rather than a one-off construction.",
+   "source": {
+    "title": "HistorySG — Development of Toa Payoh begins",
+    "publisher": "National Library Board, Singapore",
+    "year": 2024,
+    "grade": "General public / upper secondary reference",
+    "url": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=6a0f21de-b30e-4df5-897b-664b1ffdb0da",
+    "kind": "government-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-tan-howe-liang-rome-silver",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Tan Howe Liang wins Singapore's first Olympic medal",
+    "local": ""
+   },
+   "date": {
+    "start": 1960,
+    "precision": "day",
+    "display": "8 September 1960"
+   },
+   "location": [
+    "Rome, Italy (1960 Summer Olympics, lightweight weightlifting)"
+   ],
+   "actors": [
+    "Tan Howe Liang (weightlifter)",
+    "Victor Bushuev (Russia, gold medalist)"
+   ],
+   "summary_as_taught": "On 8 September 1960, Tan Howe Liang stepped onto the platform at the Rome Olympics and finished second among 35 lifters in the lightweight class — Singapore's first ever Olympic medal. He had been written off: three of his earlier lifts were judged faulty, and a cramp seized both thighs before his final attempt, with medical staff advising a complete rest. Then, half an hour before his turn, the cramp eased. He lifted 155 kg in the clean and jerk, breaking the Olympic record by 5 kg, for a 380 kg total. Only Victor Bushuev of Russia, who totalled 397.85 kg, beat him. For bringing the medal home, Tan Howe Liang received the Meritorious Service Medal at the 1962 National Day Awards — Singapore recognising, in state ceremony, the moment an unknown weightlifter put the new nation on the Olympic map.",
+   "quote": {
+    "text": "However, in a miraculous turn of events, the cramp in his legs eased half an hour prior to his turn. Tan went on to lift 155 kg in the clean and jerk, which broke the existing Olympic record by 5 kg.",
+    "translation_en": "",
+    "locator": "HistorySG — Tan Howe Liang wins Singapore's first Olympic medal — https://www.nlb.gov.sg/main/article-detail?cmsuuid=192ba4aa-8d0e-41ad-a474-705aef9cc324"
+   },
+   "themes": [
+    "heroism"
+   ],
+   "emphasis": 4,
+   "framing_notes": "A pure national-pride story set inside an otherwise institutional chapter. The textbook emphasises the bodily struggle — faulty lifts, cramp, medical advice — before the 'miraculous turn', and frames the medal as something that 'boosted the international sporting profile of Singapore'. The Meritorious Service Medal in 1962 closes the loop, with the state honouring the man. Tan's personal background is not dwelt on; the moment itself is the protagonist.",
+   "source": {
+    "title": "HistorySG — Tan Howe Liang wins Singapore's first Olympic medal",
+    "publisher": "National Library Board, Singapore",
+    "year": 2024,
+    "grade": "General public / upper secondary reference",
+    "url": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=192ba4aa-8d0e-41ad-a474-705aef9cc324",
+    "kind": "government-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-anson-by-election",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Anson by-election: David Marshall beats the PAP",
+    "local": ""
+   },
+   "date": {
+    "start": 1961,
+    "precision": "day",
+    "display": "15 July 1961"
+   },
+   "location": [
+    "Anson constituency, Singapore"
+   ],
+   "actors": [
+    "David Marshall (Workers' Party)",
+    "Mahmud Awang (PAP)",
+    "left-wing members of the PAP",
+    "Baharuddin bin Ariff (deceased PAP assemblyman)"
+   ],
+   "summary_as_taught": "The Anson by-election of 15 July 1961, called to fill the seat of the late PAP assemblyman Baharuddin bin Ariff, drew five candidates, but the real contest was inside the PAP. Left-wing members of the ruling party withdrew support from their own candidate and backed David Marshall, the Workers' Party chairman. Marshall won by a narrow margin — 3,598 votes to Mahmud Awang's 3,052 — the PAP's second by-election defeat in less than three months, after losing Hong Lim on 29 April. The chapter presents the result as a snapshot of the fault line that would split the PAP and the labour movement in the weeks ahead: Mahmud Awang, the defeated PAP candidate, would within two months help found the NTUC on the other side of that same line.",
+   "quote": {
+    "text": "This was the PAP's second by-election defeat in less than three months, after having lost in the Hong Lim by-election held earlier on 29 April.",
+    "translation_en": "",
+    "locator": "HistorySG — July 1961 Legislative Assembly By-election — https://www.nlb.gov.sg/main/article-detail?cmsuuid=e912c9b0-5b34-4f71-ac8b-78874ebdcca2"
+   },
+   "themes": [],
+   "emphasis": 3,
+   "framing_notes": "The chapter records the by-election as a small drama with a large subtext: the PAP losing twice in three months to defectors from within its own ranks, before the party split that produced Barisan Sosialis and the parallel NTUC/SATU split in the labour movement. The framing is descriptive rather than triumphalist or alarmist — a moment of intra-coalition rupture, presented without judgement. The defeated PAP candidate Mahmud Awang reappears as NTUC co-founder, an editorial echo across two articles the chapter invites the reader to notice.",
+   "source": {
+    "title": "HistorySG — July 1961 Legislative Assembly By-election",
+    "publisher": "National Library Board, Singapore",
+    "year": 2024,
+    "grade": "General public / upper secondary reference",
+    "url": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=e912c9b0-5b34-4f71-ac8b-78874ebdcca2",
+    "kind": "government-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-federation-malaya-1948",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Federation of Malaya is inaugurated; Singapore is excluded",
+    "local": "Persekutuan Tanah Melayu"
+   },
+   "date": {
+    "start": 1948,
+    "precision": "day",
+    "display": "1 February 1948"
+   },
+   "location": [
+    "the nine Malay states and the Straits Settlements of Penang and Malacca"
+   ],
+   "actors": [
+    "British Colonial Office",
+    "United Malays National Organisation (UMNO)",
+    "Malay rulers",
+    "Pan-Malayan Council of Joint Action (PMCJA)",
+    "Pusat Tenaga Rakyat (PUTERA)"
+   ],
+   "summary_as_taught": "On 1 February 1948, the Federation of Malaya came into being to replace the unpopular Malayan Union. The new federation restored the sovereignty of the Malay rulers and tightened citizenship rules, answering the Malay objections that had wrecked the Union scheme. The exclusion of Singapore — the only feature of the Malayan Union that was retained — was bitterly contested by a united front called the Pan-Malayan Council of Joint Action (PMCJA), which wanted Singapore inside a single self-governing Malaya and called a hartal with PUTERA in October 1947. The coalition fell apart once the federation was formed, leaving Singapore on a separate political track until the 1963 merger.",
+   "quote": {
+    "text": "The Federation of Malaya, which comprised the nine Malay states and the Straits Settlements of Penang and Malacca, was inaugurated on 1 February 1948 to replace the Malayan Union.",
+    "translation_en": "",
+    "locator": "Federation of Malaya is inaugurated — https://www.nlb.gov.sg/main/article-detail?cmsuuid=72e9ebe6-7a0f-4512-aa48-3da99d598525"
+   },
+   "themes": [
+    "state-building",
+    "popular-sovereignty"
+   ],
+   "emphasis": 5,
+   "framing_notes": "HistorySG presents the federation as a political compromise: the surrender of Malay sovereignty was rolled back, immigrant citizenship was tightened, and Singapore was kept out. The PMCJA–PUTERA anti-federation campaign is recorded but its collapse is told as the end of the story, with Singapore's separate path beginning here. The 1963 merger with Malaysia is mentioned only as the next chapter.",
+   "source": {
+    "title": "Postwar Reconstruction (1945–1948): the British Military Administration's aftermath, social welfare, the Federation of Malaya — 'Federation of Malaya is inaugurated'",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "General reference (HistorySG)",
+    "url": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=72e9ebe6-7a0f-4512-aa48-3da99d598525",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-maria-hertogh-riots",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Maria Hertogh riots: communal violence erupts after the custody verdict",
+    "local": "Maria Hertogh riots"
+   },
+   "date": {
+    "start": 1950,
+    "end": 1950,
+    "precision": "day",
+    "display": "11–13 December 1950"
+   },
+   "location": [
+    "Singapore (Bukit Timah Road, Kampong Java, Kampong Glam, North Bridge Road, Kallang, Geylang)"
+   ],
+   "actors": [
+    "Maria Hertogh (Nadra binte Ma'arof)",
+    "Che Aminah binte Mohamed",
+    "the Hertogh family",
+    "Justice Brown",
+    "the Muslim community of Singapore",
+    "the colonial police and military"
+   ],
+   "summary_as_taught": "A Dutch Eurasian girl, raised as a Muslim by a Malay foster mother during the Japanese Occupation, became the centre of a custody battle in 1950. Justice Brown of the Singapore High Court declared her marriage to a 21-year-old teacher illegal under Dutch personal law; while she awaited passage to the Netherlands at a Roman Catholic convent, sensationalised press coverage of her stay there inflamed sentiment, and a small procession of demonstrators at the Supreme Court on 11 December swelled into three days of rioting across the city. Europeans and Eurasians were pulled from cars and buses and beaten; nine died on the first day, eighteen by the time the military restored order on 13 December. Maria and her mother left for the Netherlands during the upheaval, and the episode is recorded as a defining moment when communal lines could be lit by a single court ruling.",
+   "quote": {
+    "text": "Europeans and Eurasians were dragged from cars and buses and beaten up, and in some cases, killed.",
+    "translation_en": "",
+    "locator": "Maria Hertogh riots erupt — https://www.nlb.gov.sg/main/article-detail?cmsuuid=cbb37701-3bbb-4ac9-bda4-6920aa68f2aa"
+   },
+   "themes": [],
+   "themes_proposed": [
+    "communal-violence-remembered"
+   ],
+   "emphasis": 5,
+   "framing_notes": "Told as a self-contained tragedy: the legal sequence (Dutch custody, nikah gantung, court ruling, convent press coverage) is laid out before the streets erupt. The article does not name any one group as instigator; it traces how a courtroom ruling, a sensationalised press and a teenage marriage combined. The death toll (18) and injury toll (173) are stated at the end. The episode stands as the chapter's emotional peak — a reminder that communal lines in postwar Singapore could be ignited quickly.",
+   "source": {
+    "title": "Postwar Reconstruction (1945–1948): the British Military Administration's aftermath, social welfare, the Federation of Malaya — 'Maria Hertogh riots erupt'",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "General reference (HistorySG)",
+    "url": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=cbb37701-3bbb-4ac9-bda4-6920aa68f2aa",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-yusof-ishak-yang-di-pertuan-negara",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Yusof Ishak sworn in as Yang di-Pertuan Negara — first Malayan-born head of state",
+    "local": "Yusof Ishak dilantik sebagai Yang di-Pertuan Negara"
+   },
+   "date": {
+    "start": 1959,
+    "precision": "day",
+    "display": "3 December 1959"
+   },
+   "location": [
+    "Singapore"
+   ],
+   "actors": [
+    "Yusof bin Ishak",
+    "Sir William Goode",
+    "the Queen"
+   ],
+   "summary_as_taught": "On 3 December 1959 Yusof Ishak — a former co-founder of Utusan Melayu (1939) and chairman of the Public Service Commission — was sworn in as Singapore's Yang di-Pertuan Negara, replacing the last British governor Sir William Goode and becoming the first Malayan-born occupant of the office. The post had been created by the 1958 Constitution to replace the governorship as Singapore moved toward self-government; the holder was appointed by the Queen (on consultation with the Singapore government) and acted as her representative, with no personal discretion of his own. Yusof Ishak later became Singapore's first President after independence in 1965, holding the office until his death in 1970, and is remembered in particular for visiting all communities during the 1964 communal riots.",
+   "quote": {
+    "text": "For instance, during the 1964 communal riots, he helped to restore trust and confidence among the different ethnic groups by visiting and interacting with people of all races.",
+    "translation_en": "",
+    "locator": "Yusof Ishak is sworn in as Yang di-Pertuan Negara — https://www.nlb.gov.sg/main/article-detail?cmsuuid=4a526bb8-380d-4b00-b45a-6bb7cc4ec13f"
+   },
+   "themes": [
+    "tolerance"
+   ],
+   "emphasis": 4,
+   "framing_notes": "HistorySG presents Yusof Ishak as a continuity figure: journalist and PSC chairman who became head of state in 1959, and then became the first President of the Republic of Singapore in 1965. The article's pride object is his role in multicultural bridge-building during the 1964 riots — the same communal violence the Maria Hertogh article documents. The constitutional mechanics of the office (appointed by the Queen, no personal discretion) are explained before his personal story.",
+   "source": {
+    "title": "Postwar Reconstruction (1945–1948): the British Military Administration's aftermath, social welfare, the Federation of Malaya — 'Yusof Ishak is sworn in as Yang di-Pertuan Negara'",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "General reference (HistorySG)",
+    "url": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=4a526bb8-380d-4b00-b45a-6bb7cc4ec13f",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-singapore-constitution-1948",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Singapore Constitution takes effect — first popularly elected Legislative Council",
+    "local": "Singapore Constitution 1948"
+   },
+   "date": {
+    "start": 1948,
+    "precision": "day",
+    "display": "1 March 1948 (elections 20 March 1948)"
+   },
+   "location": [
+    "Singapore"
+   ],
+   "actors": [
+    "Sir Franklin Gimson (Governor)",
+    "the Reconstitution Committee",
+    "the Singapore, Chinese and Indian chambers of commerce"
+   ],
+   "summary_as_taught": "Following the dissolution of the Straits Settlements in 1946, the new Singapore Order-in-Council was criticised for under-representing local interests. Governor Sir Franklin Gimson convened a Reconstitution Committee, which proposed a new Legislative Council of four ex-officio members, five officials, four nominated unofficials, three chamber representatives and six popularly elected members — an unofficial majority of thirteen to nine. The constitution took effect on 1 March 1948 and Singapore held its first legislative elections on 20 March, contested by 15 candidates; the Progressive Party won three of the six seats and independents took the rest.",
+   "quote": {
+    "text": "This change was significant because it introduced democratic elections and provided for an unofficial majority of thirteen to nine in the legislature.",
+    "translation_en": "",
+    "locator": "Singapore Constitution takes effect — https://www.nlb.gov.sg/main/article-detail?cmsuuid=b47e7129-5abc-45bc-bfb1-71a1bcf4e9bc"
+   },
+   "themes": [
+    "popular-sovereignty"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Told as a milestone in Singapore's journey to self-government: the constitution that introduced elections and an unofficial majority is foregrounded, while the Legislative Council Election Ordinance of 18 July 1947 is treated in a separate article as the legal mechanism. The article does not name political parties by programme — only the Progressive Party and 'independents' appear in the 1948 results.",
+   "source": {
+    "title": "Postwar Reconstruction (1945–1948): the British Military Administration's aftermath, social welfare, the Federation of Malaya — 'Singapore Constitution takes effect'",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "General reference (HistorySG)",
+    "url": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=b47e7129-5abc-45bc-bfb1-71a1bcf4e9bc",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified",
+   "about": [
+    "CN",
+    "IN"
+   ]
+  },
+  {
+   "id": "sg-seruan-merdeka-film-1947",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Seruan Merdeka — Singapore's first postwar Malay film",
+    "local": "Seruan Merdeka"
+   },
+   "date": {
+    "start": 1947,
+    "precision": "day",
+    "display": "16 August 1947"
+   },
+   "location": [
+    "Singapore (Siglap Malay School, Istana Kampong Glam studio, Queens Theatre)"
+   ],
+   "actors": [
+    "Badar Singh Rajhans (director)",
+    "S. M. A. H. Chishty (producer)",
+    "Rukiah Hanafi",
+    "Salleh Ghani",
+    "Siti Tanjung Perak",
+    "Mohamed Pillus (Force 136 veteran)"
+   ],
+   "summary_as_taught": "Premiering at midnight on 16 August 1947 at the Queens Theatre, Seruan Merdeka (Cry of Freedom) is recorded as both Singapore's first locally produced postwar Malay film and the first political feature film. It follows the Malay protagonist Rashid, a radio spy for the Allied forces in Japanese-occupied Singapore, and is notable for portraying Chinese and Malay characters on equal footing with dialogue in both languages. Directed by Badar Singh Rajhans — who had returned from Calcutta — and produced by S. M. A. H. Chishty at Istana Kampong Glam, the film starred bangsawan favourites Rukiah Hanafi and Salleh Ghani. Distribution was constrained by the Shaw–Cathay monopoly, but Chishty arranged simultaneous screenings in Johor Bahru, Penang and Kuching, and the film was eventually dubbed into Hindi for India.",
+   "quote": {
+    "text": "the first story of the Malayan underground movement",
+    "translation_en": "",
+    "locator": "Seruan Merdeka – Singapore's first postwar Malay film — https://www.nlb.gov.sg/main/article-detail?cmsuuid=4f36251e-d62b-482c-b8d9-2da1f0ec56ea"
+   },
+   "themes": [
+    "liberation",
+    "ethnic-fusion"
+   ],
+   "emphasis": 3,
+   "framing_notes": "HistorySG treats this as a small but pointed cultural milestone: postwar Malay cinema opens with a film that is simultaneously anti-Japanese, multi-lingual and racially even-handed. Shaw–Cathay's cinema monopoly is named as the reason the film did not get wider local coverage, so the achievement is partly told as one made against the dominant distribution system.",
+   "alignment": {
+    "also": [
+     "wwii"
+    ]
+   },
+   "source": {
+    "title": "Postwar Reconstruction (1945–1948): the British Military Administration's aftermath, social welfare, the Federation of Malaya — 'Seruan Merdeka – Singapore's first postwar Malay film'",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "General reference (HistorySG)",
+    "url": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=4f36251e-d62b-482c-b8d9-2da1f0ec56ea",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-kgms-salary-campaign",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "KGMS trade union campaign for fair salaries for Malay teachers (1947–1965)",
+    "local": "Kesatuan Guru-guru Melayu Singapura"
+   },
+   "date": {
+    "start": 1947,
+    "end": 1965,
+    "precision": "year",
+    "display": "1947–1965 (union registered 13 June 1947; final agreement December 1965)"
+   },
+   "location": [
+    "Singapore"
+   ],
+   "actors": [
+    "KGMS / PGMS",
+    "A. Bakar bin H. Ismail",
+    "Jaafar A. Ghani",
+    "Abdullah H. A. Shukur",
+    "A. Rahman H. M. Said",
+    "Harry Trusted (Trusted Salaries Commission)",
+    "J. V. Cowgill (Joint Salaries Commission)",
+    "F. C. Benham (Special Committee on Salaries)",
+    "People's Action Party (PAP) government"
+   ],
+   "summary_as_taught": "Formed in 1926 as the Persekutuan Guru-guru Melayu Singapura (PGMS), the Malay teachers' association was reorganised as a trade union — the Kesatuan Guru-guru Melayu Singapura (KGMS) — and officially registered on 13 June 1947. For nearly twenty years the union fought successive colonial and post-colonial salary commissions to close the gap between Malay-teacher and English-school-teacher pay: Trusted proposed $50/$40 a month, Cowgill $85/$75, Benham $90/$80, each round rejected because the gap to the $200 English-school starting pay remained. The KGMS argued that the proposed salaries placed Malay teachers on a par with 'the governor's assistant butler or car cleaner'. After 1961 the union negotiated with the PAP government, finally agreeing in December 1965 to a scale of $180–$655 that recognised qualifications.",
+   "quote": {
+    "text": "the status of Malay teachers, according to the KGMS, was comparable to that of the governor's assistant butler or car cleaner.",
+    "translation_en": "",
+    "locator": "KGMS is officially registered as a trade union — https://www.nlb.gov.sg/main/article-detail?cmsuuid=6d1e4bd7-75c9-437f-a53a-9e0af78c7636"
+   },
+   "themes": [
+    "justice-cry"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Told as a long institutional campaign rather than a single protest: the chronology is three salary commissions (Trusted, Cowgill, Benham) and two PAP-era agreements (1961, 1965). The article frames the dispute explicitly in terms of status and racial pay disparity — the comparison to the governor's domestic staff is reported verbatim from a KGMS memorandum. The union's 1926 origins as a welfare association are recorded to show this was a gradual professionalisation, not a sudden militancy.",
+   "source": {
+    "title": "Postwar Reconstruction (1945–1948): the British Military Administration's aftermath, social welfare, the Federation of Malaya — 'KGMS is officially registered as a trade union'",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "General reference (HistorySG)",
+    "url": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=6d1e4bd7-75c9-437f-a53a-9e0af78c7636",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-farelf-established-1947",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Far East Land Forces (FARELF) takes effect",
+    "local": ""
+   },
+   "date": {
+    "start": 1946,
+    "end": 1948,
+    "precision": "year",
+    "display": "ALFSEA reorganised into South East Asia Land Forces 1 December 1946; replaced by FARELF 15 August 1947, headquartered in Singapore"
+   },
+   "location": [
+    "Singapore (FARELF headquarters)"
+   ],
+   "actors": [
+    "Allied Land Forces South East Asia (ALFSEA)",
+    "Far East Land Forces (FARELF)"
+   ],
+   "summary_as_taught": "After Japan's surrender, the Allied Land Forces South East Asia (ALFSEA), tasked with disarming the Japanese and reoccupying Malaya, was reorganised into the South East Asia Land Forces on 1 December 1946 as the South East Asia Command itself was disbanded. Postwar Britain treated the Far East as a strategic backwater — moving operationally-ready imperial units to the Middle East against an anticipated war with Russia, and expecting locally trained police and military to handle regional security — so the South East Asia Land Forces was replaced by the Far East Land Forces (FARELF), headquartered in Singapore, on 15 August 1947. FARELF was tasked with building a Gurkha infantry division and re-establishing volunteer forces and the Malay Regiment, but by 1948 this development was so slow that Malaya was militarily unprepared for anything beyond the smallest contingencies — until the declaration of the Emergency in June 1948 and the campaign against communist insurgency elevated FARELF from strategic backwater to what the chapter calls an instrument leading the fight against communism during the Cold War.",
+   "quote": {
+    "text": "From a strategic backwater, the FARELF was instrumental in leading the fight against communism during the Cold War.",
+    "translation_en": "",
+    "locator": "Far East Land Forces (FARELF) takes effect — https://www.nlb.gov.sg/main/article-detail?cmsuuid=e8028858-b8ab-45b9-9f13-6a65ec048c72"
+   },
+   "themes": [],
+   "emphasis": 3,
+   "framing_notes": "The article's own arc is ironic: postwar Britain wrote off the Far East as a 'strategic backwater' and stripped it of forces for an anticipated confrontation with Russia elsewhere, only for the outbreak of the Malayan Emergency in June 1948 to reverse that judgment and make FARELF central to Cold War-era counter-insurgency. The chapter names the Cold War explicitly as the frame for FARELF's ultimate significance rather than treating it as a purely local, colonial-administrative story. Not narrated in the drafter's original selection; restored here as the clearest explicit Cold War thread in this unit.",
+   "alignment": {
+    "also": [
+     "cold-war"
+    ]
+   },
+   "source": {
+    "title": "Postwar Reconstruction (1945–1948): the British Military Administration's aftermath, social welfare, the Federation of Malaya — 'Far East Land Forces (FARELF) takes effect'",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "General reference (HistorySG)",
+    "url": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=e8028858-b8ab-45b9-9f13-6a65ec048c72",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-social-welfare-department-1946",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Social Welfare Department is established",
+    "local": ""
+   },
+   "date": {
+    "start": 1946,
+    "end": 1948,
+    "precision": "year",
+    "display": "Established June 1946; first social survey conducted from December 1947, findings released 11 November 1948"
+   },
+   "location": [
+    "Telok Ayer (first People's Restaurant); Havelock Road (first child-feeding centre), Singapore"
+   ],
+   "actors": [
+    "T. P. F. McNeice (first Secretary for Social Welfare)",
+    "Goh Keng Swee (chairman of enumerators, Social Survey Unit)"
+   ],
+   "summary_as_taught": "Established under the Ministry of Labour and Welfare in June 1946, in the immediate aftermath of the Japanese Occupation, the Social Welfare Department (SWD) — led by first Secretary T. P. F. McNeice, with five sections covering Food, Settlements, Relief, Youth Welfare, and Women and Girls — ran communal feeding programmes to counter widespread malnutrition and rising food prices: the first People's Restaurant opened in a converted Telok Ayer godown on 29 June 1946 selling meals at 35 cents a plate, and when many still could not afford that, cheaper 8-cent Family Restaurants and free child-feeding centres followed. As conditions stabilised, the department turned to longer-term planning, proposing in September 1946 what became known as the first social survey in Southeast Asia — a study of more than 5,000 urban households conducted over three weeks from 15 December 1947 under Goh Keng Swee, then a Social Survey Unit supervisor, whose findings (released 11 November 1948) documented overcrowding and low literacy and fed into the department's 1949 five-year social welfare plan.",
+   "quote": {
+    "text": "On 29 June 1946, the first People's Restaurant opened in a converted godown in Telok Ayer, which sold meals at 35 cents per plate.",
+    "translation_en": "",
+    "locator": "Social Welfare Department is established — https://www.nlb.gov.sg/main/article-detail?cmsuuid=cd319f33-6ce6-478d-bf13-bcb793739028"
+   },
+   "themes": [
+    "common-life",
+    "generosity"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The department's founding is framed entirely around hunger relief — three tiers of subsidised meals (35, 8, and free) pegged explicitly to what different income levels could afford — before the chapter pivots to its second achievement, a landmark social survey whose 'firsts' framing (first in Southeast Asia, first in the Commonwealth colonial territories) the department clearly took pride in. Goh Keng Swee's early role as a survey enumerator-chairman, years before he became one of independent Singapore's most consequential economic architects, is recorded here as a footnote to an institutional story rather than flagged as notable in itself. Not narrated in the drafter's original selection (a companion 'first social survey' article was attempted in the drafter's first round but dropped after a retry); restored here as the chapter's most emotionally concrete postwar-hardship thread, folding in the closely-linked survey article.",
+   "source": {
+    "title": "Postwar Reconstruction (1945–1948): the British Military Administration's aftermath, social welfare, the Federation of Malaya — 'Social Welfare Department is established'",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "General reference (HistorySG)",
+    "url": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=cd319f33-6ce6-478d-bf13-bcb793739028",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-first-postwar-census-1947",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "First post-war census begins",
+    "local": ""
+   },
+   "date": {
+    "start": 1947,
+    "end": 1947,
+    "precision": "year",
+    "display": "House-numbering April-May 1947; preliminary and final enumeration 23 August – 27 September 1947"
+   },
+   "location": [
+    "Singapore and Malaya"
+   ],
+   "actors": [
+    "British colonial government",
+    "some 1,200 enumerators"
+   ],
+   "summary_as_taught": "Originally planned for April 1941 but postponed by the outbreak of war in Europe, Singapore and Malaya's first post-war census was carried out between 23 August and 27 September 1947, at a cost of $1,185,000 to the colonial government and with some 1,200 enumerators conducting house-numbering, preliminary and final counts. It found Singapore's population had grown 68 percent since 1931 to 940,824 — 75.2 percent Chinese, 12.9 percent Malay, 7.7 percent Indian — with a more normalised male-female ratio, and, the chapter notes, a high proportion of the local-born already supporting self-government. Religion was dropped from the questionnaire as its answers were considered predictable and was not restored until the 1980 census. The count itself was shadowed by the Occupation's legacy: officials met with distrust from a populace that remembered the tragic consequences that followed Japanese inquisitions, along with impersonation scams, eviction fears and objections to interviewing women in the household.",
+   "quote": {
+    "text": "Official enquiries were met with distrust for many remembered the tragic consequences that followed Japanese inquisitions.",
+    "translation_en": "",
+    "locator": "First post-war census begins — https://www.nlb.gov.sg/main/article-detail?cmsuuid=97c37d90-b4f7-4d9b-8306-6fb2c4476c59"
+   },
+   "themes": [],
+   "emphasis": 3,
+   "framing_notes": "The census's own big political finding — that a high proportion of the local-born already supported self-government — is stated matter-of-factly, almost in passing, rather than dramatised as a turning point; it sits between demographic statistics and a note about dropping the religion question. The lingering psychological legacy of the Japanese Occupation gets its own paragraph: a population still distrustful of any official knocking on doors, for reasons the chapter states plainly rather than euphemistically. Not narrated in the drafter's original selection; restored here for its self-government data point and its unusually candid account of occupation-era trauma shaping a routine bureaucratic exercise.",
+   "source": {
+    "title": "Postwar Reconstruction (1945–1948): the British Military Administration's aftermath, social welfare, the Federation of Malaya — 'First post-war census begins'",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "General reference (HistorySG)",
+    "url": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=97c37d90-b4f7-4d9b-8306-6fb2c4476c59",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-new-world-amusement-park",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "New World: an amusement park for the Chinese masses",
+    "local": "New World"
+   },
+   "date": {
+    "start": 1923,
+    "end": 1987,
+    "precision": "era",
+    "display": "1923–1987 (10th anniversary celebrated 1933)"
+   },
+   "location": [
+    "Jalan Besar, Singapore"
+   ],
+   "actors": [
+    "Ong Boon Tat",
+    "Ong Peng Hock",
+    "Shaw Brothers",
+    "Lee Choon Guan",
+    "Lim Kee Cheok",
+    "Rose Chan",
+    "King Kong (Emile Czaya)",
+    "Ali Ahmad (Mat Tarzan)",
+    "Felix Boy (S. Sinnah)",
+    "Sakura Teng"
+   ],
+   "summary_as_taught": "Founded by businessmen Ong Boon Tat and Ong Peng Hock on a 6-acre tract at Jalan Besar, New World was built as an amusement park for the Chinese masses. By the time it celebrated its 10th anniversary in 1933, it had grown from a Ferris wheel and carousel into a ghost train, dodgem, open-air cinema, boxing ring, and three Chinese opera stages — the teahouse-style Bajiao Ting, the indoor Da Wutai, and the Riguang Tai. It opened Singapore's first cabaret on 19 December 1929, with an inaugural show of 30 girls personally picked by Ong Peng Hock; in 1938 it replaced the cabaret with Singapore's first air-conditioned one. The Shaw Brothers took over management in 1938; after the Japanese Occupation turned the site into a gambling den, the park resumed as entertainment centre, launching the striptease queen Rose Chan, the wrestlers King Kong and Mat Tarzan, the boxer Felix Boy, and the songbird Sakura Teng. The park declined from the late 1960s with the rise of television and shopping malls and was sold in 1987 to City Developments, the site later becoming City Square Mall in 2009.",
+   "quote": {
+    "text": "The first show featured a company of 30 cabaret girls and vaudeville artistes who were considered \"the cream of Manila\" and personally picked by the park's co-founder Ong Peng Hock.",
+    "translation_en": "",
+    "locator": "New World amusement park article — https://www.nlb.gov.sg/main/article-detail?cmsuuid=e096a4b4-382e-40c5-810e-98fa4279a4bf"
+   },
+   "themes": [
+    "common-life"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter frames New World as entertainment infrastructure for the Chinese working class rather than an elite venue — its opera stages, joget hall Bunga Tanjung, cabarets and boxing ring were leisure of the masses. The article's lead is the 10th anniversary in 1933, anchoring the chapter's start date. The wartime conversion into a gambling den is recorded in a single sentence; the postwar celebrity roster (Rose Chan etc.) is given more space than the Japanese Occupation. The Shaw Brothers' 1938 takeover prefigures the postwar Shaw dominance of local cinema.",
+   "source": {
+    "title": "Prewar Entertainment and Industry (1933-1941): amusement parks, Malay film, the Cathay Building, banks — New World amusement park article",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general-reference",
+    "url": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=e096a4b4-382e-40c5-810e-98fa4279a4bf",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
+  },
+  {
+   "id": "sg-leila-majnun-1934",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Leila Majnun: the first Malay feature film produced in Singapore",
+    "local": "Leila Majnun"
+   },
+   "date": {
+    "start": 1934,
+    "precision": "day",
+    "display": "27 March 1934"
+   },
+   "location": [
+    "Marlborough Theatre, Singapore; later Ritz Geylang"
+   ],
+   "actors": [
+    "Rai Bahadur Seth Hurdutroy Motilal Chamria",
+    "Balden Singh Rajhans",
+    "Fatima Binti Jasman",
+    "Syed Ali Bin Mansoor",
+    "Ms Tijah"
+   ],
+   "summary_as_taught": "Premiered on 27 March 1934, Leila Majnun is most likely the earliest Malay feature film entirely produced in Singapore — a Persian-Arabian tragedy of love in the vein of Romeo and Juliet, with elements of the Arabian Nights, in which Majnun is driven to madness by the loss of his beloved. The Singapore version was inspired by the success of a 1932 Hindustani adaptation distributed in the colony by the Calcutta-based Rai Bahadur Seth Hurdutroy Motilal Chamria, who then bankrolled a local remake at $5,000. Directed by Balden Singh Rajhans, who had come down from Calcutta especially for the shoot and would later return to shape postwar Malay cinema, the film starred the famed His Master's Voice singer Fatima Binti Jasman in the title role, the well-known bangsawan stage actor Syed Ali Bin Mansoor, and Ms Tijah. It opened at the Marlborough Theatre on the afternoon of Hari Raya Haji, with evening screenings at 6 pm and 9.15 pm, and was subsequently shown at the Ritz Geylang — its classical-Malay dialogue much praised though its technical quality was criticised. B. N. Rao's 1962 remake, spelt Laila Majnun, is recorded as a marker of the original's lasting footprint.",
+   "quote": {
+    "text": "Majnun is driven to despair and madness because of this loss, thus living up to his name Majnun, which means \"madness\" in Arabic.",
+    "translation_en": "",
+    "locator": "Leila Majnun article — https://www.nlb.gov.sg/main/article-detail?cmsuuid=8413c59a-9d05-4574-b979-19eb513d8e4e"
+   },
+   "themes": [
+    "art-soul"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The article frames Leila Majnun as the foundation moment of a Malay-language cinema produced in Singapore (rather than imported from Calcutta or Bombay), tying it explicitly to local bangsawan tradition through the casting of Syed Ali Bin Mansoor and a classical-Malay dialogue track. The text notes that Rajhans continued directing Malay films after the war, making this film the first link in a longer chain. The Arabian-Persian source material is foregrounded rather than the local setting — a Singapore origin story anchored in a foreign literary tradition.",
+   "source": {
+    "title": "Prewar Entertainment and Industry (1933-1941): amusement parks, Malay film, the Cathay Building, banks — Leila Majnun article",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general-reference",
+    "url": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=8413c59a-9d05-4574-b979-19eb513d8e4e",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-united-chinese-bank-1935",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "United Chinese Bank: the last prewar bank, later United Overseas Bank",
+    "local": "United Chinese Bank"
+   },
+   "date": {
+    "start": 1935,
+    "precision": "day",
+    "display": "1 October 1935"
+   },
+   "location": [
+    "Singapore; Hokkien merchant network across Singapore, Malaya and Sarawak"
+   ],
+   "actors": [
+    "Hokkien rubber and pepper merchants from Sarawak and Penang",
+    "Wee Kheng Chiang (founding pioneer)",
+    "Wee Cho Yaw (later managing director)"
+   ],
+   "summary_as_taught": "After the Great Depression, Chinese businessmen from Sarawak and Penang who had built trading empires in rubber, pepper and shipping pooled resources to establish the United Chinese Bank (UCB), opening for business on 1 October 1935 with paid-up capital of one million dollars. The Hokkien merchant network linking Singapore, the peninsula and Sarawak provided a steady stream of customers, and almost all of UCB's management team had cut their teeth at the older Oversea-Chinese Bank and Ho Hong Bank, so that although the bank was family-controlled it was run like a corporate entity. Under Wee Cho Yaw's managing directorship it grew through a series of mergers and acquisitions from 1964, changed its name to United Overseas Bank (UOB) in 1965 to avoid a clash with an existing Hong Kong bank, opened its first overseas branch there that year, and is today recorded as a leading Asian bank with more than 500 offices in 19 countries and territories.",
+   "quote": {
+    "text": "It was the last bank to be set up in Singapore during the pre-war years.",
+    "translation_en": "",
+    "locator": "United Chinese Bank article — https://www.nlb.gov.sg/main/article-detail?cmsuuid=0bd4896f-a1a4-4534-a844-97ad481bf1a3"
+   },
+   "themes": [
+    "builders"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The article frames UCB through its institutional rather than entrepreneurial dimension: the Hokkien trading-network feedstock, the explicit corporate-style management that distinguishes it from a typical family bank, the continuity of staff from older Chinese banks. The 'last bank to be set up in Singapore during the pre-war years' framing is the article's load-bearing claim — UCB is presented as the closing entry of a prewar banking chapter. The Wee family dynasty and the eventual UOB identity are noted but treated as outcome rather than origin story; the article's centre of gravity is 1935, not 1965.",
+   "alignment": {
+    "also": [
+     "great-depression"
+    ]
+   },
+   "source": {
+    "title": "Prewar Entertainment and Industry (1933-1941): amusement parks, Malay film, the Cathay Building, banks — United Chinese Bank article",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general-reference",
+    "url": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=0bd4896f-a1a4-4534-a844-97ad481bf1a3",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
+  },
+  {
+   "id": "sg-utusan-melayu-1939",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Utusan Melayu: the first Malay-owned Malay newspaper",
+    "local": "Utusan Melayu"
+   },
+   "date": {
+    "start": 1939,
+    "precision": "day",
+    "display": "29 May 1939"
+   },
+   "location": [
+    "64 Queen Street, Singapore"
+   ],
+   "actors": [
+    "Yusof Ishak",
+    "Abdul Rahim Kajai",
+    "Daud bin Mohd Shah",
+    "Haji Embok Suloh (Amboh Sooloh)",
+    "Singapore Malay Union"
+   ],
+   "summary_as_taught": "Although the 1930s were regarded as the golden age of Malay journalism, all the major Malay newspapers of the decade were financed and controlled by non-Malays. About 20 members of the Singapore Malay Union met at Daud bin Mohd Shah's house in 1938 to discuss publishing a Malay paper that would be solely owned, financed and staffed by Malays; Yusof Ishak, a former journalist at the Arab-owned Warta Malaya who would later become Singapore's first Yang di-Pertuan Negara and then its first president on independence, recruited the 'father of Malay journalism' Abdul Rahim Kajai as editor and walked villages around Singapore for weeks selling shares. Some 400 Malays — many of them taxi drivers, hawkers and farmers — eventually subscribed, though the funds raised still fell short, and Daud and Embok had to top up with personal contributions of more than $8,000. The first issue of Utusan Melayu, written in Jawi script and printed in Singapore on a press bought from England, rolled off on 29 May 1939 declaring it would serve bangsa ('nation/race'), agama ('religion') and watan ('country/birthplace'); by 1941 it had established itself as the 'champion of the true sons of the soil' with a daily circulation of around 1,800 copies.",
+   "quote": {
+    "text": "By 1941, the Utusan had established itself as the \"champion of the true sons of the soil\" with a daily circulation of around 1,800 copies.",
+    "translation_en": "",
+    "locator": "Utusan Melayu article — https://www.nlb.gov.sg/main/article-detail?cmsuuid=cbef1b4b-65a2-40c0-aef6-65ea034f7974"
+   },
+   "themes": [
+    "word-power"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The article is presented as a nation-building story rather than a press-history item: a newspaper raised share-by-share from ordinary Malays becomes the first self-voice of a community whose press had previously been in other hands. Yusof Ishak's trajectory — from Utusan founder to Singapore's first head of state and then first president — is woven through the narrative, anchoring the newspaper to the founding of independent Singapore. The post-war trajectory (UMNO takeover, 1958 Kuala Lumpur relocation, 1970 Singapore closure) is recorded factually but with a slightly elegiac edge; the Japanese Occupation's renaming of the paper as Berita Malai is noted in two sentences.",
+   "source": {
+    "title": "Prewar Entertainment and Industry (1933-1941): amusement parks, Malay film, the Cathay Building, banks — Utusan Melayu article",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general-reference",
+    "url": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=cbef1b4b-65a2-40c0-aef6-65ea034f7974",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-shaw-mutiara-1940",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Mutiara: Shaw's first Singapore-made Malay talkie",
+    "local": "Mutiara"
+   },
+   "date": {
+    "start": 1940,
+    "precision": "day",
+    "display": "20 July 1940"
+   },
+   "location": [
+    "Moulmein Road studio, Singapore; Alhambra Theatre; later No. 8 Jalan Ampas (1941)"
+   ],
+   "actors": [
+    "Runme Shaw",
+    "Run Run Shaw",
+    "Hou Yao",
+    "Wan Hoi Ling",
+    "Haron",
+    "Tina (of Medan)",
+    "B. S. Rajhans",
+    "B. N. Rao",
+    "L. Krishnan",
+    "Ramon Estella",
+    "P. Ramlee"
+   ],
+   "summary_as_taught": "After a 1937 plan to build studios at Gopeng, Perak — it is unclear whether this plan ever reached a theatrical release — the Shaw brothers — Runme and Run Run — built a $20,000 studio on Moulmein Road in 1940 and imported equipment and technicians from Hong Kong to make a Malay feature with a local cast and kronchong singers. Directed by Hou Yao and Wan Hoi Ling, Mutiara (Pearl) starred the Malay comedian Haron and the Medan singer Tina and premiered at the Alhambra Theatre on 20 July 1940 as the first Singapore-made Malay talkie produced by Shaw; the two Chinese directors went on to make some seven prewar Malay films for the studio, including Bermadu (Polygamy), Ibu Tiri (Stepmother) and Terang Bulan di Malaya (Full Moon Over Malaya). In 1941 the Shaws began the larger No. 8 Jalan Ampas Singapore Film Studios. The enterprise was formally incorporated as Malay Film Productions on 23 August 1949, with most productions helmed by Indian directors (B. S. Rajhans, B. N. Rao, L. Krishnan) and Filipino directors (Ramon Estella), P. Ramlee becoming its most famous Malay director; more than 150 Malay films were produced in its heyday, heavily influenced by bangsawan and Indian cinema, before the company was liquidated in 1967 after frequent labour strikes and declining profits.",
+   "quote": {
+    "text": "the film, titled Mutiara (Pearl), starred local Malay comedian Haron and Tina, a singer from Medan; it was the first Singapore-made Malay talkie produced by Shaw.",
+    "translation_en": "",
+    "locator": "Shaw ventures into local Malay film productions article — https://www.nlb.gov.sg/main/article-detail?cmsuuid=6854ed6a-6614-4ecc-b728-278f0a8ffb98"
+   },
+   "themes": [
+    "art-soul",
+    "builders"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The article traces a complete arc from the 1937 Gopeng plan (whose realisation is 'unclear'), through the 1940 Moulmein Road studio, to the 1941 Jalan Ampas Singapore Film Studios and the postwar Malay Film Productions consolidation. The multi-ethnic direction corps — Chinese (Hou Yao, Wan Hoi Ling), Indian (B. S. Rajhans, B. N. Rao, L. Krishnan), Filipino (Ramon Estella), and eventually Malay (P. Ramlee) — is foregrounded as a defining feature of the local film industry. The company is recorded as heavily influenced by bangsawan and Indian-cinema traditions. The liquidation in 1967 is treated in two closing sentences, with strikes and declining profits as the causes.",
+   "source": {
+    "title": "Prewar Entertainment and Industry (1933-1941): amusement parks, Malay film, the Cathay Building, banks — Shaw ventures into local Malay film productions article",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general-reference",
+    "url": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=6854ed6a-6614-4ecc-b728-278f0a8ffb98",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-cathay-building-1941",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Cathay Building: Singapore's first skyscraper",
+    "local": "Cathay Building"
+   },
+   "date": {
+    "start": 1941,
+    "precision": "month",
+    "display": "August 1941"
+   },
+   "location": [
+    "2 Handy Road, at the foot of Mount Sophia, Singapore"
+   ],
+   "actors": [
+    "Loke Yew (née Lim Cheng Kim)",
+    "Loke Wan Tho",
+    "Khoo Tiek Ee",
+    "Frank Wilmin Brewer (architect, Arbenz and Brewer)",
+    "V. A. Zasipkin (interior artist)",
+    "W. W. Wagstaff & Sons",
+    "Alexander Small (Colonial Secretary)"
+   ],
+   "summary_as_taught": "At 83.51 m tall and 16 storeys, the Cathay Building at 2 Handy Road — completed in August 1941, with the cinema block finished in 1939 and the apartments in 1941 — was Singapore's tallest building on opening and is recorded as the colony's first skyscraper. Commissioned by Mrs Loke Yew (née Lim Cheng Kim) and her son Loke Wan Tho of the Loke cinema dynasty, and designed by Frank Wilmin Brewer of Arbenz and Brewer, the building rose from the foot of Mount Sophia: the work required excavation of more than 100,000 tons of rock and earth, the pouring of 40,000 tons of concrete and 7,659 cubic metres of reinforcement, and cost a million dollars in total. The 1,300-seat cinema, the colony's first fully air-conditioned public space, opened on 3 October 1939 with the locally banned London Film Productions' The Four Feathers; the fourth-floor restaurant had frescoed walls and ceilings by W. W. Wagstaff & Sons, while the crush hall's own art-deco interior ran to 'black marble walls and pillars, green tiled floors and a gold ceiling.' The art-deco building was not to all tastes — one contemporary critic dismissed it as 'an enormous tall-boy with all the drawers pulled out… a skyscraper [that] lacks the beauty and harmony of the bigger skyscrapers of New York', though another defended its bold, modern style. One Chinese labourer was killed and another injured by falling stones during the excavation.",
+   "quote": {
+    "text": "Someone criticised it as \"an enormous tall-boy with all the drawers pulled out… a skyscraper [that] lacks the beauty and harmony of the bigger skyscrapers of New York\".",
+    "translation_en": "",
+    "locator": "Cathay Building article — https://www.nlb.gov.sg/main/article-detail?cmsuuid=1cc444fb-1c23-41cf-b6f8-355a37176b21"
+   },
+   "themes": [
+    "builders",
+    "art-soul"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The Cathay Building is the chapter's emotional peak — the tallest, the most expensive, the most stylistically ambitious project in the unit, and named in the chapter title itself. Pride of construction is foregrounded (100,000 tons of rock excavated, art-deco interior with 'black marble walls and pillars, green tiled floors and a gold ceiling'), but so is the contemporary critical dismissal, which is preserved rather than edited out: Singapore's first skyscraper was not an immediate triumph. The Chinese labourer's death during construction is recorded factually. The opening film's status as 'originally banned in Singapore' is a small but telling detail about colonial moral economy on the eve of war.",
+   "source": {
+    "title": "Prewar Entertainment and Industry (1933-1941): amusement parks, Malay film, the Cathay Building, banks — Cathay Building article",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general-reference",
+    "url": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=1cc444fb-1c23-41cf-b6f8-355a37176b21",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-chen-su-lan-opium-clinic-1933",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Chen Su Lan opens an anti-opium clinic",
+    "local": ""
+   },
+   "date": {
+    "start": 1933,
+    "end": 1938,
+    "precision": "year",
+    "display": "Opened 8 May 1933; closed 1938 for lack of funds"
+   },
+   "location": [
+    "137 Kampong Java Road, Singapore"
+   ],
+   "actors": [
+    "Chen Su Lan (medical doctor, president of the Singapore Anti-Opium Society)"
+   ],
+   "summary_as_taught": "On 8 May 1933, Chen Su Lan — a doctor and president of the Singapore Anti-Opium Society — opened an anti-opium clinic at 137 Kampong Java Road, funded by a public campaign matched dollar-for-dollar by the colonial government up to $10,000. Chen, who addressed the 1934 Rotary Conference in Penang on 'The Opium Problem in British Malaya,' reported that opium addiction afflicted one in ten adults in Malaya, the working class worst of all. Run voluntarily by Chen as clinic director, with a small staff, 100 inpatient beds and free meals for the poor, the clinic treated 1,011 patients in its first year, rising to 3,200 cured addicts by 1935 — before closing in 1938 for lack of funds, as Singapore's Chinese community redirected its donations to war-relief efforts in China.",
+   "quote": {
+    "text": "opium addiction was a serious health concern in Malaya, afflicting one in 10 adults, with the working class the most severely affected.",
+    "translation_en": "",
+    "locator": "Chen Su Lan opens an anti-opium clinic — https://www.nlb.gov.sg/main/article-detail?cmsuuid=fd10839c-be97-4409-8824-2f0a6d793082"
+   },
+   "themes": [
+    "generosity"
+   ],
+   "emphasis": 4,
+   "framing_notes": "A doctor's personal, decades-spanning campaign against opium addiction, run on public subscription matched by government funds rather than as a state program — the clinic's closure is attributed not to failure but to the community's donations being redirected to China's war relief, a quiet marker of how the Sino-Japanese War reached into Singapore's charitable life years before the Japanese Occupation itself. Not narrated in the drafter's original selection; restored here as a distinctive public-health/philanthropy thread with a striking wartime-diversion ending.",
+   "source": {
+    "title": "Prewar Entertainment and Industry (1933-1941): amusement parks, Malay film, the Cathay Building, banks — Chen Su Lan opium clinic article",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general-reference",
+    "url": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=fd10839c-be97-4409-8824-2f0a6d793082",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-nafa-established-1938",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Establishment of the Nanyang Academy of Fine Arts",
+    "local": ""
+   },
+   "date": {
+    "start": 1937,
+    "end": 1938,
+    "precision": "year",
+    "display": "Called for in 1937; opened 10 March 1938 with 14 students"
+   },
+   "location": [
+    "Geylang (first premises), later St Thomas Walk, Singapore"
+   ],
+   "actors": [
+    "Yong Mun Sen (called for the academy, vice-president of The Society of Chinese Artists)",
+    "Lim Hak Tai (founding principal, migrated from Xiamen)"
+   ],
+   "summary_as_taught": "The Nanyang Academy of Fine Arts (NAFA) originated in a 1937 call by Yong Mun Sen, vice-president of The Society of Chinese Artists, to establish a fine arts academy in Singapore. As the Sino-Japanese War drove a wave of Chinese migration, artist Lim Hak Tai arrived from the Xiamen Academy of Art and Jimei Teachers Training College and became NAFA's founding principal, setting five objectives: integrating the cultural essence of the four races, fusing Eastern and Western art, developing the spirit of science and modern thinking, expressing local tropical flavour in a new Nanyang (South Seas) art style, and emphasising fine art's educational and social functions. NAFA opened on 10 March 1938 with 14 students in a two-storey Geylang shophouse, recruiting from 26 February 1938 across four faculties — Western painting, sculpture, art education and applied fine art — though it had to appeal to the colonial government for permission to teach both genders together, and public donations were scarce since donors judged a school's worth by enrolment. It closed during the Japanese Occupation but resumed at St Thomas Walk in 1945, remaining Southeast Asia's only art school until the 1950s.",
+   "quote": {
+    "text": "Expression of the local tropical flavour and the creation of a Nanyang (South Seas) art style",
+    "translation_en": "",
+    "locator": "Establishment of the Nanyang Academy of Fine Arts — https://www.nlb.gov.sg/main/article-detail?cmsuuid=3d6d25ee-92ce-4dd2-b9a0-a19dc03f61bb"
+   },
+   "themes": [
+    "art-soul"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The article frames NAFA's five founding objectives as a deliberate synthesis — East and West, science and tropical local feeling, the 'four races' fused into one school — making the academy's very charter an early articulation of a Singaporean (rather than purely Chinese-diasporic) cultural identity. Lim Hak Tai's arrival is folded into the Sino-Japanese War's refugee wave, a migration-of-talent thread distinct from the war-relief-funding angle in the same chapter's opium-clinic article. Not narrated in the drafter's original selection; restored here as the chapter's clearest art-soul institution and a rare explicit statement of a 'Nanyang' cultural project.",
+   "alignment": {
+    "also": [
+     "wwii"
+    ]
+   },
+   "source": {
+    "title": "Prewar Entertainment and Industry (1933-1941): amusement parks, Malay film, the Cathay Building, banks — Nanyang Academy of Fine Arts article",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general-reference",
+    "url": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=3d6d25ee-92ce-4dd2-b9a0-a19dc03f61bb",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
+  },
+  {
+   "id": "sg-king-george-vi-dock-1938",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "King George VI Dock opens",
+    "local": ""
+   },
+   "date": {
+    "start": 1928,
+    "end": 1938,
+    "precision": "year",
+    "display": "Contract awarded September 1928; unveiled 14 February 1938"
+   },
+   "location": [
+    "Sembawang Naval Base, Singapore"
+   ],
+   "actors": [
+    "Shenton Thomas (Governor of the Straits Settlements)",
+    "Sir John Jackson (Singapore) Ltd (building contractor)"
+   ],
+   "summary_as_taught": "Unveiled on 14 February 1938, King George VI Dock (KG6) — 1,000 feet long, 130 feet wide, 35 feet deep — was the world's largest drydock, able to accommodate the largest capital naval ships of the time, and its opening marked the official opening of the Sembawang Naval Base itself. Governor Shenton Thomas broke the ribbon from the governor's yacht before roughly 11,000 guests, a parade of 42 naval ships and a flypast of 64 aircraft. Building the £1 million dock alongside the base — contracted to Sir John Jackson (Singapore) Ltd in September 1928 — took a decade and required excavating 1.25 million cubic yards of earth, quarrying 1.6 million tons of granite from a new quarry at Bukit Lunchu, laying two cofferdams totalling 3,600 feet, and 5,000 local workers plus 100 British staff; construction was repeatedly delayed, including by the British government's own apathy.",
+   "quote": {
+    "text": "The construction of KG6 was a massive undertaking that took the British a decade to complete.",
+    "translation_en": "",
+    "locator": "King George VI Dock opens — https://www.nlb.gov.sg/main/article-detail?cmsuuid=16e4cb2c-7e75-4d33-b1cf-b11cf2da4104"
+   },
+   "themes": [
+    "builders"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The article celebrates KG6 as an engineering record (world's largest drydock) and a decade-long feat of labour and materials, framed entirely in terms of imperial naval capability rather than any anticipation of war; there is no mention that the base's guns and this very dock would prove strategically moot within four years of opening. The 'British government's own apathy' as a cause of repeated delay is a rare candid note of imperial dysfunction in an otherwise celebratory chapter. Not narrated in the drafter's original selection; restored here as the chapter's clearest pre-war military-imperial thread, complementing the same era's Japanese-fishing-restrictions event in the preceding unit.",
+   "alignment": {
+    "also": [
+     "wwii"
+    ]
+   },
+   "source": {
+    "title": "Prewar Entertainment and Industry (1933-1941): amusement parks, Malay film, the Cathay Building, banks — King George VI Dock article",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general-reference",
+    "url": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=16e4cb2c-7e75-4d33-b1cf-b11cf2da4104",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-blood-debt-rally",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "The 'Blood Debt' rally at City Hall",
+    "local": "血债大会"
+   },
+   "date": {
+    "start": 1963,
+    "precision": "day",
+    "display": "25 August 1963"
+   },
+   "location": [
+    "City Hall, Singapore"
+   ],
+   "actors": [
+    "Lee Kuan Yew",
+    "Ko Teck Kin",
+    "Singapore Chinese Chamber of Commerce",
+    "Tunku Abdul Rahman",
+    "Government of Japan"
+   ],
+   "summary_as_taught": "On 25 August 1963, more than 120,000 people gathered at City Hall in a rally organised by the Singapore Chinese Chamber of Commerce and backed by the Singapore government to demand at least M$50 million from the Japanese government as compensation for wartime atrocities committed during the Japanese Occupation of Singapore (1942–1945). The call followed the discovery in March 1962 of mass graves of civilians massacred during Operation Sook Ching — a Japanese exercise to eliminate anti-Japanese elements among the Chinese community. Prime Minister Lee Kuan Yew addressed the evening crowd alongside SCCC Chairman Ko Teck Kin and Malay, Indian and Eurasian community leaders; Lee revealed he had nearly been a victim himself and acknowledged the demand might deter Japanese investment. The rally adopted three resolutions: a unified demand across Malaya, Sabah, Sarawak and Singapore, a non-cooperation campaign against Japan if it refused, and a halt to new entry permits for Japanese nationals. Japan refused to engage until Malaysia's formation; the SCCC's subsequent boycott of Japanese goods was suspended when Tunku Abdul Rahman agreed to take up the matter, and a final settlement of M$25 million in grant plus M$25 million in soft loans only came in October 1966, by which time Singapore was already an independent nation.",
+   "quote": {
+    "text": "The purpose of the rally was to press the Japanese government for a compensation or \"blood debt\" amount of no less than M$50 million to atone for the wartime atrocities committed by its army during the Japanese Occupation of Singapore (1942–1945).",
+    "translation_en": "",
+    "locator": "\"Blood debt\" rally is held at City Hall — https://www.nlb.gov.sg/main/article-detail?cmsuuid=52991b35-a604-4648-8b85-344e81e061bf"
+   },
+   "themes": [
+    "never-again",
+    "justice-cry",
+    "defeat-reckoning"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The rally is the emotional peak of the merger-era period — a present-day mass mobilisation anchored in the wartime Sook Ching massacres. The chapter stresses cross-ethnic solidarity (Malay, Indian, Eurasian co-signatories alongside Chinese organisers), Lee's personal stake, and the unusual government willingness to risk Japanese investment. The settlement's eventual arrival in October 1966 — after Singapore had already separated — quietly redistributes the 'debt' from a Singapore within Malaysia to a sovereign Singapore, with Tokyo's offer split evenly between grant and loan rather than the unconditional compensation originally demanded.",
+   "source": {
+    "title": "Road to Merger, Minor Events (1962-1964) — 'Blood debt' rally is held at City Hall",
+    "publisher": "National Library Board, Singapore (HistorySG)",
+    "year": 2026,
+    "grade": "general public (HistorySG online resource guide)",
+    "url": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=52991b35-a604-4648-8b85-344e81e061bf",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified",
+   "about": [
+    "CN",
+    "JP"
+   ]
+  },
+  {
+   "id": "sg-malaysia-agreement",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Signing of the Malaysia Agreement",
+    "local": "Malaysia Agreement"
+   },
+   "date": {
+    "start": 1963,
+    "precision": "day",
+    "display": "9 July 1963"
+   },
+   "location": [
+    "London"
+   ],
+   "actors": [
+    "Great Britain",
+    "Federation of Malaya",
+    "Government of Singapore",
+    "North Borneo (Sabah)",
+    "Sarawak",
+    "Tunku Abdul Rahman",
+    "Lee Kuan Yew"
+   ],
+   "summary_as_taught": "The Malaysia Agreement, signed in London on 9 July 1963 by Great Britain, the Federation of Malaya, Singapore, North Borneo (Sabah) and Sarawak, spelled out the terms for the formation of the Federation of Malaysia and of Singapore's entry into it. Singapore would retain control of education and labour; defence, external affairs and internal security would pass to the federal government in Kuala Lumpur. In return, Singapore received only 15 seats in the federal parliament — not the 25 its electorate would have entitled — and undertook to contribute 40 percent of its revenue to the centre and to provide a $150 million development loan to North Borneo and Sarawak, of which $100 million was interest-free for five years. A common market was to be set up over 12 years. The agreement's financial and economic details, not covered in the 1961 White Paper, were finalised only close to the signing date. Federation formation was originally set for 31 August 1963 but was pushed back about two weeks to 16 September to give a United Nations mission time to assess Bornean opinion — a delay that did not stop Lee Kuan Yew from declaring Singapore's de facto independence on the original date.",
+   "quote": {
+    "text": "in return for autonomy in education and labour, Singapore would have only 15 seats in the federal parliament instead of 25 seats as was entitled by the size of its electorate.",
+    "translation_en": "",
+    "locator": "Signing of the Malaysia Agreement — https://www.nlb.gov.sg/main/article-detail?cmsuuid=7fdd00ed-603e-47e0-8e08-f6499d385404"
+   },
+   "themes": [
+    "unification",
+    "state-building"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The agreement is taught as a hard bargain rather than a clean merger. The chapter underlines Singapore's compromised federal representation (15 of an entitled 25 seats), its 40 percent revenue contribution, and the $150 million loan to Borneo — the price of admission. The UN mission's role in the postponement is presented as a face-saving compromise after Indonesian and Philippine objections; Lee's de facto declaration on the original 31 August date is recorded here as a separate article and reads, in retrospect, as the first move of a coming separation.",
+   "source": {
+    "title": "Road to Merger, Minor Events (1962-1964) — Signing of the Malaysia Agreement",
+    "publisher": "National Library Board, Singapore (HistorySG)",
+    "year": 2026,
+    "grade": "general public (HistorySG online resource guide)",
+    "url": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=7fdd00ed-603e-47e0-8e08-f6499d385404",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-1963-state-constitution",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Adoption of the 1963 State of Singapore Constitution",
+    "local": "1963 State of Singapore Constitution"
+   },
+   "date": {
+    "start": 1963,
+    "end": 1965,
+    "precision": "day",
+    "display": "31 August 1963 – 9 August 1965"
+   },
+   "location": [
+    "Singapore (state within the Federation of Malaysia)"
+   ],
+   "actors": [
+    "Yusof bin Ishak",
+    "Government of Singapore",
+    "Federal government of Malaysia"
+   ],
+   "summary_as_taught": "The 1963 State of Singapore Constitution — the Third Schedule to the Sabah, Sarawak and Singapore (State Constitutions) Order in Council 1963 — laid out the structure of Singapore's government as a state within the new Federation of Malaysia. Most provisions of the 1958 State of Singapore Constitution were retained, particularly those on the legislature, executive and public administration and on the government's special responsibility toward minority communities; Singapore was able to keep most of its pre-existing executive and legislative structure as a condition of entry. The new status meant that authority over defence, external affairs and internal security was transferred to the federal government, the office of British High Commissioner and the Internal Security Council provisions were removed, the appointment of the Yang di-Pertuan Negara came under the purview of the Yang di-Pertuan Agong, and a provision defined Singapore citizenship within the federation. Yang di-Pertuan Negara Yusof bin Ishak told the Legislative Assembly on 29 November 1963 that the constitution was designed to 'prevent any drop in standards of economic prosperity, of public services, of social amenities, educational facilities and public housing, whatever happens in the rest of Malaysia.' It took effect on 31 August 1963 and remained in force until Singapore separated from Malaysia on 9 August 1965.",
+   "quote": {
+    "text": "prevent any drop in standards of economic prosperity, of public services, of social amenities, educational facilities and public housing, whatever happens in the rest of Malaysia",
+    "translation_en": "",
+    "locator": "'1963 State of Singapore Constitution is adopted' — https://www.nlb.gov.sg/main/article-detail?cmsuuid=7ace170f-e617-4dc7-9205-fa6e7818e574"
+   },
+   "themes": [
+    "state-building",
+    "unification"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter frames the constitution primarily as a vehicle for preserving Singapore's autonomy and standards inside a new federal structure. The defensive tone of Yusof bin Ishak's reassurance — that Singapore's prosperity and services must not drop 'whatever happens in the rest of Malaysia' — reads, in retrospect, as a quiet anticipation of the very tensions that would lead to separation two years later. The federal acquisition of defence, external affairs and internal security, and the loss of the British High Commissioner as a residual check, are presented in neutral procedural language but represent the largest transfer of sovereignty the constitution embodied.",
+   "source": {
+    "title": "Road to Merger, Minor Events (1962-1964) — 1963 State of Singapore Constitution is adopted",
+    "publisher": "National Library Board, Singapore (HistorySG)",
+    "year": 2026,
+    "grade": "general public (HistorySG online resource guide)",
+    "url": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=7ace170f-e617-4dc7-9205-fa6e7818e574",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-de-facto-independence-declaration",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Lee Kuan Yew declares de facto independence for Singapore",
+    "local": "Lee Kuan Yew's de facto independence declaration"
+   },
+   "date": {
+    "start": 1963,
+    "precision": "day",
+    "display": "31 August 1963"
+   },
+   "location": [
+    "Steps of City Hall, Singapore"
+   ],
+   "actors": [
+    "Lee Kuan Yew",
+    "Yusof bin Ishak",
+    "Government of Singapore"
+   ],
+   "summary_as_taught": "On 31 August 1963 — the date originally set for the inauguration of the Federation of Malaysia — Prime Minister Lee Kuan Yew declared de facto independence for Singapore ahead of the official proclamation. At a ceremonial rally on the steps of City Hall, Lee pledged Singapore's loyalty to the federal government in Kuala Lumpur as 'an unalterable principle' that 'transcends party rivalries and petty personal differences,' and cast the declaration as 'an assertion of [its] right to freedom' marking the end of British colonial rule. Federation formation had been delayed about two weeks to 16 September to allow a United Nations mission to assess Bornean sentiment, a response to Indonesian and Philippine objections; between 31 August and 16 September, all powers over Singapore's defence and external affairs were transferred to Yang di-Pertuan Negara Yusof bin Ishak to hold in trust for the federal government. Both the federal and British governments were unhappy, questioned the legality of the claim and boycotted the ceremony; Kuala Lumpur also read the move as encouragement to Sabah and Sarawak, which likewise declared de facto independence the same day. The federation was officially formed on 16 September after the UN mission found majority support in Borneo.",
+   "quote": {
+    "text": "transcends party rivalries and petty personal differences",
+    "translation_en": "",
+    "locator": "'Lee Kuan Yew declares de facto independence for Singapore' — https://www.nlb.gov.sg/main/article-detail?cmsuuid=41ed30f7-74db-4134-846e-eb031c57f9c5"
+   },
+   "themes": [
+    "liberation",
+    "popular-sovereignty"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter presents the declaration as both an assertion of sovereignty and a deliberate provocation: Lee insisted the loyalty pledge was an 'unalterable principle,' yet the act was condemned as legally questionable by both Kuala Lumpur and London and read as a template Sabah and Sarawak followed the same day. The framing balances the official self-image — end of British colonial rule — against the federal reading — a unilateral move that prefigured the 1965 separation. The article's closing lines (UN mission, federation formed 16 September) restore the 'road to merger' arc the chapter's title promises.",
+   "source": {
+    "title": "Road to Merger, Minor Events (1962-1964) — Lee Kuan Yew declares de facto independence for Singapore",
+    "publisher": "National Library Board, Singapore (HistorySG)",
+    "year": 2026,
+    "grade": "general public (HistorySG online resource guide)",
+    "url": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=41ed30f7-74db-4134-846e-eb031c57f9c5",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-sea-curfew-konfrontasi",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Sea curfew imposed during Konfrontasi",
+    "local": "Sea curfew during Konfrontasi"
+   },
+   "date": {
+    "start": 1964,
+    "end": 1966,
+    "precision": "day",
+    "display": "13 August 1964 – 22 August 1966"
+   },
+   "location": [
+    "Singapore coastlines; southern islands; Tanjong Piai; the Bugis sea route from Celebes (Sulawesi)"
+   ],
+   "actors": [
+    "Sukarno's Indonesian government",
+    "Singapore marine guards and navy",
+    "Malay fishermen of Singapore's southern islands",
+    "Bugis fleet from Celebes"
+   ],
+   "summary_as_taught": "At the height of the Indonesian-Malaysian Konfrontasi (1963–1966), Singapore activated its first sea curfew on 13 August 1964 — banning all fishing and small-craft movement from dusk to dawn to prevent landings by Indonesian infiltrators. Indonesian gunboat attacks on Malayan fishermen had escalated through the year, including the kidnapping of two Malay fishermen off Tanjong Piai on 30 April and, in October, the kidnapping of 12 fishermen, the robbery of 43 others and the seizure of 25 boats; Sukarno's regime had earlier ordered gunboats to destroy any Malayan craft in the 12-mile territorial limit. For the first time in roughly 300 years, the famed Bugis fleet from Celebes (today Sulawesi) did not call at Singapore for its traditional annual barter trade. Singapore marine guards and navy patrols escorted fishermen in dangerous waters, and the government distributed rice and noodles as relief to households whose income had collapsed. The curfew was lifted on the afternoon of 22 August 1966, an event one fisherman called the biggest milestone since Singapore's independence.",
+   "quote": {
+    "text": "The sea curfew also meant that for the first time in probably 300 years, the famed Bugis fleet that turned up annually from Celebes (now known as Sulawesi) for the traditional barter trade did not call at Singapore.",
+    "translation_en": "",
+    "locator": "Sea curfew is imposed to fend off Indonesian infiltrators — https://www.nlb.gov.sg/main/article-detail?cmsuuid=dcd87e06-ec19-47bb-b429-20323ff6e75f"
+   },
+   "themes": [
+    "endurance",
+    "common-life"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter anchors the Konfrontasi narrative in the daily life of Malay fishermen on Singapore's southern islands rather than in diplomatic moves. The interruption of the 300-year Bugis barter trade is the article's most distinctive detail — a single sentence that quietly registers a deep regional cultural rhythm broken by the confrontation. The closing anecdote (one fisherman's verdict on the curfew's lifting) flips the usual hierarchy of state milestones by placing ordinary livelihood above the political events the calendar would otherwise mark.",
+   "source": {
+    "title": "Road to Merger, Minor Events (1962-1964) — Sea curfew is imposed to fend off Indonesian infiltrators",
+    "publisher": "National Library Board, Singapore (HistorySG)",
+    "year": 2026,
+    "grade": "general public (HistorySG online resource guide)",
+    "url": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=dcd87e06-ec19-47bb-b429-20323ff6e75f",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-pap-1964-malaysian-election",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "PAP contests the 1964 Malaysian general election",
+    "local": "PAP at the 1964 Malaysian general election"
+   },
+   "date": {
+    "start": 1964,
+    "precision": "month",
+    "display": "1 March – 25 April 1964"
+   },
+   "location": [
+    "Singapore; Kuala Lumpur; Bangsar (federal parliamentary seat)"
+   ],
+   "actors": [
+    "People's Action Party",
+    "Lee Kuan Yew",
+    "Tunku Abdul Rahman",
+    "Alliance party",
+    "UMNO extremists"
+   ],
+   "summary_as_taught": "On 1 March 1964 the People's Action Party announced a token team of nine candidates for the 25 April Malaysian general election, intending to establish itself as a national Malaysian party and contest the anti-Malaysian parties. The PAP won only the Bangsar seat; the political fallout was disproportionate. Tunku Abdul Rahman read the contest as a foray into federal politics; the federal parliament treated the Singapore representatives as the opposition and offered Lee the post of opposition leader, which he declined. In his first post-election speech in federal parliament Lee argued that Kuala Lumpur's communal approach was poor soil for racial unity. The Tunku's reply was crisp: the PAP should confine itself to Singapore and turn the island into 'the New York of South East Asia,' in exchange for Alliance non-interference in Singapore affairs. UMNO extremists rejected the compromise, launched a Malay-language smear campaign accusing Lee and his government of mistreating Malays in Singapore and depriving them of the special rights enjoyed by their Malaysian counterparts, and helped to spark the communal riots of 21 July and 2 September 1964.",
+   "quote": {
+    "text": "the New York of South East Asia",
+    "translation_en": "",
+    "locator": "'PAP to contest the 1964 Malaysian General Election' — https://www.nlb.gov.sg/main/article-detail?cmsuuid=31e9b4cb-e3ed-4c82-8a50-71adb33a6a1f"
+   },
+   "themes": [
+    "unification"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The article traces a direct line from the PAP's election foray to the communal riots that summer, presenting the UMNO extremists' Malay-language smear campaign as the bridge. Tunku Abdul Rahman's 'New York of South East Asia' formulation is offered in the source as both a political compromise and a kind of prophecy — Singapore's economic destiny would later be built on precisely that ambition. The article's understated closing ('believed to have led to the outbreak of communal riots') keeps the causal chain in the realm of judgment rather than asserted fact.",
+   "source": {
+    "title": "Road to Merger, Minor Events (1962-1964) — PAP to contest the 1964 Malaysian General Election",
+    "publisher": "National Library Board, Singapore (HistorySG)",
+    "year": 2026,
+    "grade": "general public (HistorySG online resource guide)",
+    "url": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=31e9b4cb-e3ed-4c82-8a50-71adb33a6a1f",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-1958-state-constitution",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "1958 State of Singapore Constitution: Self-Government Achieved",
+    "local": "Perlembagaan Singapura 1958"
+   },
+   "date": {
+    "start": 1958,
+    "end": 1959,
+    "precision": "year",
+    "display": "Adopted 1958; in force from 3 June 1959"
+   },
+   "location": [
+    "London (constitutional talks)",
+    "Singapore"
+   ],
+   "actors": [
+    "British Colonial Office",
+    "13 members of the Singapore Legislative Assembly",
+    "Governor William Goode",
+    "Lee Kuan Yew (PAP secretary-general)"
+   ],
+   "summary_as_taught": "Three years of all-party constitutional talks in London produced the 1958 State of Singapore Constitution, replacing the 1955 Rendel Constitution. It granted Singapore full internal self-government with a fully elected 51-seat Legislative Assembly, abolished the post of Governor in favour of a Yang di-Pertuan Negara (a Malayan-born constitutional head of state), and reserved defence and internal security to the British through a new Internal Security Council with three Singapore, three British and three Malayan representatives. Outgoing Governor William Goode proclaimed it on 3 June 1959 and was then sworn in as the first Yang di-Pertuan Negara; Lee Kuan Yew became the first prime minister two days later on 5 June. The constitution also contained an explicit provision that the government had a special responsibility to protect the rights of minority communities.",
+   "quote": {
+    "text": "The 1958 State of Singapore Constitution or the Singapore (Constitution) Order in Council 1958 laid out the basic government structure for a self-governing Singapore.",
+    "translation_en": "",
+    "locator": "1958 State of Singapore Constitution is adopted — https://www.nlb.gov.sg/main/article-detail?cmsuuid=be12893b-2734-4297-b6df-c7229bb05259"
+   },
+   "themes": [
+    "state-building"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter teaches self-government as a deliberately negotiated three-stage process — three London conferences (1956–1958) between the British Colonial Office and 13 members of the Singapore Legislative Assembly — rather than a rupture. The architecture (Yang di-Pertuan Negara, three-three-three Internal Security Council) is presented as the transitional bridge between colony and full independence, and the special-responsibility clause for minority rights is recorded as an explicit constitutional protection of multiracialism. The article does not dwell on how the Internal Security Council's powers were received by the communities most affected by internal-security action of the era — it is introduced purely as institutional architecture.",
+   "source": {
+    "title": "Self-Government Threshold (1957-1959): the 1958 State Constitution, Nanyang University, the National Theatre",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general reference",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1946-1964",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-1959-election-pap-landslide",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "The 1959 General Election: PAP Wins 43 of 51 Seats",
+    "local": "Pilihan Raya Umum 1959"
+   },
+   "date": {
+    "start": 1959,
+    "precision": "day",
+    "display": "30 May 1959"
+   },
+   "location": [
+    "Singapore (island-wide)"
+   ],
+   "actors": [
+    "People's Action Party (PAP, 51 candidates)",
+    "Lee Kuan Yew",
+    "Singapore People's Alliance (39 candidates)",
+    "Lim Yew Hock (incumbent Chief Minister)",
+    "Liberal Socialists (32 candidates)",
+    "12 other parties and 35 independents"
+   ],
+   "summary_as_taught": "Held to put the 1958 Constitution into effect after the dissolution of the outgoing assembly on 31 March, the election drew 194 candidates contesting all 51 seats. The PAP, then still an opposition party, fielded a candidate in every ward and set out its aim to be 'a government of the people for the people' providing Singapore with a 'stable, honest and just government.' Opponents, led by the incumbent Singapore People's Alliance and the Liberal Socialist Party, accused the PAP of harbouring a Marxist doctrine that would turn Singapore into a communist state. The PAP nonetheless won 43 seats with 53.4 percent of votes cast — a landslide. Incumbent Chief Minister Lim Yew Hock and his ministers resigned on 1 June 1959, and Lee Kuan Yew was sworn in as Singapore's first prime minister on 5 June.",
+   "quote": {
+    "text": "The PAP aimed to be \"a government of the people for the people\" by providing Singapore with a \"stable, honest and just government\".",
+    "translation_en": "",
+    "locator": "1959 Legislative Assembly General Election — https://www.nlb.gov.sg/main/article-detail?cmsuuid=bad3de1d-21ce-48de-99b6-6e717e47328e"
+   },
+   "themes": [
+    "popular-sovereignty"
+   ],
+   "emphasis": 5,
+   "framing_notes": "Framed as the founding electoral moment. The PAP's two slogans — 'a government of the people for the people' and 'a stable, honest and just government' — are recorded verbatim, the rare verbatim slogans in the chapter. The Marxist-accusation charge is presented but not adjudicated, left as opponents' framing. The 13-party field (PAP, Singapore People's Alliance, Liberal Socialists, UMNO, MCA, Party Rakyat, Citizens' Party, Labour Front, Singapore Malay Union, Workers' Party, Katong United Residents' Association, Pan-Malayan Islamic Party, Malayan Indian Congress) signals a genuinely multi-party contest with ethnic-Chinese, Malay and Indian parties all fielding slates. Notable omission: voter turnout and campaign issues are not recorded.",
+   "source": {
+    "title": "Self-Government Threshold (1957-1959): the 1958 State Constitution, Nanyang University, the National Theatre",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general reference",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1946-1964",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-nanyang-university-opens",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Nanyang University Opens — The Chinese Community's University",
+    "local": "南洋大学"
+   },
+   "date": {
+    "start": 1953,
+    "end": 1968,
+    "precision": "year",
+    "display": "Conceived 1950–1953; opened 30 March 1958; degree recognition 25 May 1968"
+   },
+   "location": [
+    "Jurong, Singapore (500-acre campus)"
+   ],
+   "actors": [
+    "Tan Lark Sye",
+    "Hokkien Huay Kuan",
+    "Governor William Goode",
+    "Stanley Lewis Prescott",
+    "Gwee Ah Leng",
+    "Wang Gungwu",
+    "Ong Pang Boon"
+   ],
+   "summary_as_taught": "The first Chinese-medium university in Southeast Asia, conceived by Tan Lark Sye from 1950 and named at a 20 February 1953 Hokkien Huay Kuan meeting that also donated 500 acres at Jurong for the campus. Officially opened by Governor William Goode on 30 March 1958 after a $10 million community fund — Tan pledged $5 million and donations flowed from businessmen, associations, taxi drivers, hawkers, trishaw pullers and cabaret dancers. Three government reviews (Prescott 1959, Gwee Ah Leng 1960, Wang Gungwu 1965) found academic weaknesses and refused to recognise the university's degrees. Minister for Education Ong Pang Boon announced recognition in December 1967, formalised at the ninth convocation on 25 May 1968 — an 18-year arc from conception to full standing.",
+   "quote": {
+    "text": "Contributions were received from people from all walks of life, including taxi drivers, hawkers, trishaw pullers and cabaret dancers. Within a year, a substantial sum of $10 million had been raised for the Nanyang University Fund.",
+    "translation_en": "",
+    "locator": "Nanyang University opens — https://www.nlb.gov.sg/main/article-detail?cmsuuid=d429b386-f509-40ce-9f82-1592d8c2cafa"
+   },
+   "themes": [
+    "generosity",
+    "common-life",
+    "builders"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The pride object is the community itself: ordinary workers donating to build a university is the emotional peak of the chapter, and the article is unusually long (~600 words) reflecting Nanyang's centrality. The three reviews are recorded in detail, and the framing — that academic weaknesses delayed recognition — is taught without softening. The Wang Gungwu committee's proposal for 'a Malay-studies department to serve as an important cultural bridge between the Chinese and the Malays' is presented as bridge-building rather than assimilation. The eventual 1968 recognition comes after sustained Chinese-community advocacy, presenting state-society negotiation as the founding dynamic of the institution.",
+   "source": {
+    "title": "Self-Government Threshold (1957-1959): the 1958 State Constitution, Nanyang University, the National Theatre",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general reference",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1946-1964",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
+  },
+  {
+   "id": "sg-national-loyalty-week",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "National Loyalty Week and the Birth of Singapore's Symbols",
+    "local": "Minggu Kesetiaan Negara"
+   },
+   "date": {
+    "start": 1959,
+    "precision": "day",
+    "display": "3–10 December 1959"
+   },
+   "location": [
+    "Singapore"
+   ],
+   "actors": [
+    "Toh Chin Chye (Deputy Prime Minister)",
+    "S. Rajaratnam (Minister for Culture)",
+    "Yusof bin Ishak (first Yang di-Pertuan Negara)",
+    "Zubir Said (composer)"
+   ],
+   "summary_as_taught": "Six months after self-government, the People's Action Party government held a National Loyalty Week to instil a sense of belonging to the new state. It opened on 3 December with the installation of Yusof bin Ishak as the first Malayan-born Yang di-Pertuan Negara, and introduced Singapore's enduring national symbols: the anthem Majulah Singapura (composed by Zubir Said in 1958 for the City Council, before the body was dissolved in 1959, and chosen by Deputy Prime Minister Toh Chin Chye); the red-and-white flag with a crescent moon and five stars representing democracy, peace, progress, justice and equality; and the coat of arms with a lion (Singapore, the lion city) flanked by a tiger (ties with Malaya). The symbols bill was tabled by S. Rajaratnam and approved in the Legislative Assembly on 11 November 1959.",
+   "quote": {
+    "text": "The five stars represent the five ideals on which the state of Singapore was founded – democracy, peace, progress, justice and equality.",
+    "translation_en": "",
+    "locator": "National Loyalty Week is held — https://www.nlb.gov.sg/main/article-detail?cmsuuid=a9125b16-30f0-4e94-bbed-78d717031798"
+   },
+   "themes": [
+    "state-building",
+    "unification"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The symbols are taught as deliberate instruments of nation-building: a high-level government committee chaired by Toh Chin Chye produced them, Rajaratnam tabled the bill. The choice of Zubir Said's song — originally a City Council song — is presented as continuity with civic life rather than rupture. The five named ideals and the explicitly stated symbolic meanings (red = 'universal brotherhood and equality of man', white = 'purity and virtue', crescent = 'eternally young state') are taught without irony or contestation. The Malayan-born head of state and the crescent-and-stars imagery tie Singapore visually to the broader Malay-Muslim world, though this interfaith-ethnic framing is left implicit rather than thematised.",
+   "source": {
+    "title": "Self-Government Threshold (1957-1959): the 1958 State Constitution, Nanyang University, the National Theatre",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general reference",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1946-1964",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-syariah-court-1958",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "The Syariah Court is Established — Curbing Muslim Divorce",
+    "local": "Mahkamah Syariah"
+   },
+   "date": {
+    "start": 1951,
+    "end": 1959,
+    "precision": "year",
+    "display": "Draft 1951; Ordinance enacted August 1957; Court constituted 24 November 1958"
+   },
+   "location": [
+    "Singapore"
+   ],
+   "actors": [
+    "Malay community leaders",
+    "Muslim Advisory Board",
+    "kathis (traditional Muslim religious authorities)"
+   ],
+   "summary_as_taught": "During the war years the Muslim divorce rate in Singapore peaked at 667 per 1,000 marriages, attributed to the ease of divorce under the 1880 Muslim Ordinance and the absence of counselling services. Malay community leaders and self-help groups lobbied for reform; the Muslim Advisory Board's 1951 draft became the Muslims Ordinance of 1957, and the Syariah Court was constituted on 24 November 1958. The Court took the sole power to register non-consensual divorces from the kathis and introduced professional conciliation. Within a year of its establishment the divorce rate fell to 273 per 1,000 marriages (from 493 in 1958); by 1975 it reached a record low of 94 — a near-sevenfold drop from the wartime peak.",
+   "quote": {
+    "text": "The Syariah Court severely curtailed the powers of the kathis who were the previous religious authority in Muslim divorces.",
+    "translation_en": "",
+    "locator": "Syariah Court is established — https://www.nlb.gov.sg/main/article-detail?cmsuuid=1dfc64cf-8977-4c3d-9130-1a44ab1241c4"
+   },
+   "themes": [
+    "state-building",
+    "reform"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The reform is framed as community-driven ('many Malay community leaders and self-help groups' lobbied for it) and the Court is credited with 'bringing greater stability to marriages among the Muslim community.' The Syariah Court is taught as an institution of the new multiracial state — Islamic family law administered by a Singapore court rather than solely by religious authorities. Notable omission: the article does not distinguish who was filing for divorce, nor does it discuss how the new institution affected Muslim women's position. The numerical success (667 → 94 per 1,000 over three decades) is presented as vindication.",
+   "source": {
+    "title": "Self-Government Threshold (1957-1959): the 1958 State Constitution, Nanyang University, the National Theatre",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general reference",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1946-1964",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-national-theatre-peoples-theatre",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "The National Theatre — Singapore's 'People's Theatre'",
+    "local": "国家剧场"
+   },
+   "date": {
+    "start": 1959,
+    "end": 1964,
+    "precision": "year",
+    "display": "Plaque unveiled 9 December 1959; opened 8 August 1963; completed 1964"
+   },
+   "location": [
+    "Originally Kallang Park; moved to King George V Park, corner of Clemenceau Avenue and River Valley Road"
+   ],
+   "actors": [
+    "S. Rajaratnam (Minister for Culture)",
+    "Yusof bin Ishak (Yang di-Pertuan Negara)",
+    "the Singapore public (donors)"
+   ],
+   "summary_as_taught": "Plans were announced in early November 1959 by Culture Minister S. Rajaratnam, who declared the National Theatre would be 'an affirmation of the people's will to build a national monument based on their loyalty to Singapore.' The building fund was launched during National Loyalty Week, financed through concert tickets, half a million souvenir cards, and the 'a-dollar-a-brick' campaign. Because donations came primarily from voluntary organisations and the general public, the theatre was dubbed the 'People's Theatre.' The site was moved from Kallang Park to King George V Park in April 1960 after the original ground was deemed too soft. Opened on 8 August 1963 (while still only partially completed) with the first Southeast Asian Cultural Festival — 1,500 artists from 11 Asian countries, including Cambodian princesses and Hong Kong film stars.",
+   "quote": {
+    "text": "This is the site for the proposed National Theatre to be built in commemoration of National Loyalty Week",
+    "translation_en": "",
+    "locator": "National Theatre opens — https://www.nlb.gov.sg/main/article-detail?cmsuuid=90755dd9-1c83-4642-ba0b-4a0050d7ec94"
+   },
+   "themes": [
+    "common-life",
+    "state-building"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Framed explicitly as a people's monument: every layer of the story — the fund-raising method, the 'a-dollar-a-brick' campaign, the 'People's Theatre' nickname, the inauguration plaque engraved in Malay and Chinese — emphasises public donation. The opening as the first Southeast Asian Cultural Festival (1,500 artists from 11 Asian countries) is taught as Singapore reaching outward into the region. The article's closing lines record that the theatre was 'declared structurally unsafe and held its last show in January 1984 before it was demolished in 1986' — a notable tonal shift from celebratory to factual-cadaverous, recorded without framing as either tragedy or lesson.",
+   "source": {
+    "title": "Self-Government Threshold (1957-1959): the 1958 State Constitution, Nanyang University, the National Theatre",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general reference",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1946-1964",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-citizenship-ordinance-1957",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Singapore Citizenship Ordinance grants nationality to foreign-born residents",
+    "local": ""
+   },
+   "date": {
+    "start": 1957,
+    "precision": "year",
+    "display": "1957"
+   },
+   "location": [
+    "Singapore"
+   ],
+   "actors": [
+    "Legislative Assembly"
+   ],
+   "summary_as_taught": "The Citizenship Ordinance of 1957 granted Singapore citizenship to residents born in Singapore or Malaya, and to British citizens who had resided for two years. Citizenship by naturalisation became available to those who had lived in Singapore for ten years and swore loyalty to the colony. The ordinance proved pivotal, offering citizenship to a large proportion of Singapore's 220,000 foreign-born Chinese residents and granting them voting rights in the 1959 general election. Registration began on 1 November 1957.",
+   "quote": {
+    "text": "The Ordinance was described as a \"watershed\" as it granted Singapore citizenship to a large proportion of the 220,000 foreign-born Chinese residents and gave them the right to vote in the general election held in 1959.",
+    "translation_en": "",
+    "locator": "Singapore Citizenship Ordinance is passed — https://www.nlb.gov.sg/main/article-detail?cmsuuid=3a6e8555-fe96-43ef-b71b-1ddd03103cc9"
+   },
+   "themes": [
+    "popular-sovereignty"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Restored at Tier-3 (omitted by the primary drafter, caught by the shadow draft). Treated as foundational to the 1959 election's democratic character. The article emphasizes the scale of inclusion (220,000 residents) and calls the ordinance a 'watershed' moment — the same population this constitutional threshold went on to enfranchise.",
+   "source": {
+    "title": "Self-Government Threshold (1957-1959): the 1958 State Constitution, Nanyang University, the National Theatre",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general reference",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1946-1964",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-legal-aid-bureau-justice-access-1958",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Legal Aid Bureau ensures equal access to justice for the needy",
+    "local": ""
+   },
+   "date": {
+    "start": 1958,
+    "precision": "day",
+    "display": "1 July 1958"
+   },
+   "location": [
+    "Singapore"
+   ],
+   "actors": [
+    "David Marshall",
+    "Ministry of Labour and Welfare"
+   ],
+   "summary_as_taught": "The Legal Aid Bureau was established on 1 July 1958 to provide legal assistance to people of limited means, fulfilling a vision proposed by Chief Minister David Marshall in 1955 who called for free legal aid to ensure equal access to justice. The Legal Aid and Advice Ordinance was passed in 1956, and the bureau began operations two years later after resolving issues with the Singapore Bar Committee regarding fee scales and case merit procedures. The bureau was housed at the former Ministry of Labour Building at Havelock Road, headed by a Director of Legal Aid with supporting legal officers. In its first year, it provided assistance to 854 applicants, a number that increased to 3,259 by 1960. The bureau focused initially on civil cases involving property disputes, medical negligence, and workers' compensation.",
+   "quote": {
+    "text": "To deliver this service to the needy, Marshall proposed the setting up of a legal aid bureau to be staffed by qualified legal officers.",
+    "translation_en": "",
+    "locator": "Legal Aid Bureau is created — https://www.nlb.gov.sg/main/article-detail?cmsuuid=34eb38ec-7066-4e2b-be7d-a1ed23804090"
+   },
+   "themes": [
+    "rule-of-law"
+   ],
+   "emphasis": 3,
+   "framing_notes": "Restored at Tier-3 (omitted by the primary drafter, caught by the shadow draft; quote repaired — the draft's quote began mid-sentence as a dangling fragment, replaced here with the clean, complete, verbatim second sentence). Framed as institutional progress towards equitable justice. Marshall's 1955 vision is elevated as moral principle. Implementation delay (1956 ordinance → 1958 opening) is presented as necessary procedural resolution, not failure. Growing caseload (854 to 3,259) is narrated as success in reaching the needy.",
+   "source": {
+    "title": "Self-Government Threshold (1957-1959): the 1958 State Constitution, Nanyang University, the National Theatre",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general reference",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1946-1964",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-campaign-against-yellow-culture-1959",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Campaign Against Yellow Culture is Launched",
+    "local": "huangse wenhua (黄色文化)"
+   },
+   "date": {
+    "start": 1959,
+    "end": 1990,
+    "precision": "year",
+    "display": "Launched 8 June 1959; restrictions eased through the 1980s, jukebox ban lifted 1990"
+   },
+   "location": [
+    "Singapore"
+   ],
+   "actors": [
+    "People's Action Party (PAP) government",
+    "Ong Pang Boon (Minister for Home Affairs)",
+    "Ministry of Culture",
+    "Chinese-medium schools"
+   ],
+   "summary_as_taught": "On 8 June 1959, the newly elected PAP government launched a sustained campaign against 'yellow culture' — a direct translation of the Chinese huangse wenhua, denoting decadent behaviour (gambling, opium-smoking, pornography, prostitution, corruption, nepotism) that the article ties to 19th-century China. Spearheaded by Minister for Home Affairs Ong Pang Boon with the Ministry of Culture, the drive banned pornographic publications and films, striptease shows, jukebox and pin-table saloons, rock 'n' roll music, and long hair on men, while promoting a 'wholesome Malayan culture.' The article credits Chinese schools — influenced by revolutionary events then unfolding in communist China — with first promulgating the anti-yellow movement, which the PAP government adopted and extended into a decades-long enterprise: Radio Singapura dropped rock 'n' roll, gambling dens run by secret societies were shut, and 1972's 'Operation Snip Snip' targeted long-haired men, before the campaign eased in the 1980s and the jukebox ban itself was lifted only in 1990.",
+   "quote": {
+    "text": "The term \"yellow culture\" is a direct translation of the Chinese phrase huangse wenhua, which refers to decadent behaviour such as gambling, opium-smoking, pornography, prostitution, corruption and nepotism that plagued much of China in the 19th century.",
+    "translation_en": "",
+    "locator": "Campaign against yellow culture is launched — https://www.nlb.gov.sg/main/article-detail?cmsuuid=47129576-377a-44fe-a05f-fefddf0cb765"
+   },
+   "themes": [
+    "reform"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Restored at Tier-3 — both Tier-1 drafters (primary and shadow) omitted this article entirely despite it carrying the unit's most explicit China-linked content (the audit brief specifically flagged it for verification). Taught as a nation-building 'social revolution' rather than censorship: the campaign fuses vices associated with old China (opium, gambling, prostitution) with Western youth culture (rock 'n' roll, long hair, discothèques) under one banner of building 'a new Malayan nation.' Notably, the article attributes the movement's origin to Chinese schools 'influenced by the revolutionary events... in communist China' — an unusual case of the source crediting PRC-aligned social reformism as the wellspring of a Singapore state campaign, later absorbed and extended by the PAP government for three decades.",
+   "source": {
+    "title": "Self-Government Threshold (1957-1959): the 1958 State Constitution, Nanyang University, the National Theatre",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general reference",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1946-1964",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified",
+   "about": [
+    "CN"
+   ]
+  },
+  {
    "id": "sg-h1-cold-war-emergence",
    "country": "SG",
    "subject": "world-history",
@@ -135958,6 +146426,95 @@ window.WORLD = {
     "mentions": 84
    },
    {
+    "id": "united-kingdom",
+    "canonical_en": "United Kingdom",
+    "kind": "state",
+    "wikidata": "Q145",
+    "surface_forms": {
+     "CN": [
+      "Britain",
+      "United Kingdom"
+     ],
+     "EG": [
+      "Britain"
+     ],
+     "FR": [
+      "United Kingdom"
+     ],
+     "GR": [
+      "Ηνωμένο Βασίλειο"
+     ],
+     "IR": [
+      "United Kingdom",
+      "United Kingdom (MI6)"
+     ],
+     "JP": [
+      "United Kingdom"
+     ],
+     "MX": [
+      "United Kingdom"
+     ],
+     "SG": [
+      "United Kingdom"
+     ],
+     "TR": [
+      "United Kingdom"
+     ],
+     "US": [
+      "United Kingdom"
+     ]
+    },
+    "events": {
+     "CN": [
+      "cn-berlin-conference-africa",
+      "cn-berlin-crises-blockade-to-wall",
+      "cn-eastern-main-battlefield",
+      "cn-one-country-two-systems",
+      "cn-world-currency-system",
+      "cn-wwi-outbreak"
+     ],
+     "EG": [
+      "eg-alexandria-massacre-istanbul-pact",
+      "eg-fall-of-monopoly",
+      "eg-libya-independence",
+      "eg-tripartite-aggression-1956"
+     ],
+     "FR": [
+      "fr-nuclear-proliferation-1952-1964",
+      "fr-un-security-council-veto-1945"
+     ],
+     "GR": [
+      "gr-crimean-war-greek-uprising-1854"
+     ],
+     "IR": [
+      "ir-28mordad-coup",
+      "ir-oil-nationalization-30tir"
+     ],
+     "JP": [
+      "jp-wwi-outbreak",
+      "jp-wwii-nuclear-devastation",
+      "jp-wwii-outbreak"
+     ],
+     "MX": [
+      "mx-gulf-war"
+     ],
+     "SG": [
+      "sg-fpda-1971"
+     ],
+     "TR": [
+      "tr-un-founding"
+     ],
+     "US": [
+      "us-wh-berlin-airlift-blockade",
+      "us-wh-eu-formation-expansion",
+      "us-wh-kenya-mau-mau-decolonization",
+      "us-wh-nato-formation-western-bloc"
+     ]
+    },
+    "lanes": 10,
+    "mentions": 25
+   },
+   {
     "id": "christopher-columbus",
     "canonical_en": "Christopher Columbus",
     "kind": "person",
@@ -136450,89 +147007,6 @@ window.WORLD = {
     },
     "lanes": 9,
     "mentions": 25
-   },
-   {
-    "id": "united-kingdom",
-    "canonical_en": "United Kingdom",
-    "kind": "state",
-    "wikidata": "Q145",
-    "surface_forms": {
-     "CN": [
-      "Britain",
-      "United Kingdom"
-     ],
-     "EG": [
-      "Britain"
-     ],
-     "FR": [
-      "United Kingdom"
-     ],
-     "GR": [
-      "Ηνωμένο Βασίλειο"
-     ],
-     "IR": [
-      "United Kingdom",
-      "United Kingdom (MI6)"
-     ],
-     "JP": [
-      "United Kingdom"
-     ],
-     "MX": [
-      "United Kingdom"
-     ],
-     "TR": [
-      "United Kingdom"
-     ],
-     "US": [
-      "United Kingdom"
-     ]
-    },
-    "events": {
-     "CN": [
-      "cn-berlin-conference-africa",
-      "cn-berlin-crises-blockade-to-wall",
-      "cn-eastern-main-battlefield",
-      "cn-one-country-two-systems",
-      "cn-world-currency-system",
-      "cn-wwi-outbreak"
-     ],
-     "EG": [
-      "eg-alexandria-massacre-istanbul-pact",
-      "eg-fall-of-monopoly",
-      "eg-libya-independence",
-      "eg-tripartite-aggression-1956"
-     ],
-     "FR": [
-      "fr-nuclear-proliferation-1952-1964",
-      "fr-un-security-council-veto-1945"
-     ],
-     "GR": [
-      "gr-crimean-war-greek-uprising-1854"
-     ],
-     "IR": [
-      "ir-28mordad-coup",
-      "ir-oil-nationalization-30tir"
-     ],
-     "JP": [
-      "jp-wwi-outbreak",
-      "jp-wwii-nuclear-devastation",
-      "jp-wwii-outbreak"
-     ],
-     "MX": [
-      "mx-gulf-war"
-     ],
-     "TR": [
-      "tr-un-founding"
-     ],
-     "US": [
-      "us-wh-berlin-airlift-blockade",
-      "us-wh-eu-formation-expansion",
-      "us-wh-kenya-mau-mau-decolonization",
-      "us-wh-nato-formation-western-bloc"
-     ]
-    },
-    "lanes": 9,
-    "mentions": 24
    },
    {
     "id": "adolf-hitler",
@@ -137723,6 +148197,65 @@ window.WORLD = {
     "mentions": 13
    },
    {
+    "id": "british-government",
+    "canonical_en": "British government",
+    "kind": "org",
+    "surface_forms": {
+     "EG": [
+      "British Government",
+      "British government"
+     ],
+     "ET": [
+      "British government"
+     ],
+     "FR": [
+      "British government"
+     ],
+     "IR": [
+      "British government"
+     ],
+     "JP": [
+      "the British home government"
+     ],
+     "SG": [
+      "British government in London"
+     ],
+     "US": [
+      "British government"
+     ]
+    },
+    "events": {
+     "EG": [
+      "eg-1936-treaty",
+      "eg-balfour-declaration-1917",
+      "eg-evacuation-suez-nationalization",
+      "eg-road-to-un-partition-1947"
+     ],
+     "ET": [
+      "et-dutch-settlement-south-africa",
+      "et-ethiopia-restoration-1941"
+     ],
+     "FR": [
+      "fr-fashoda-crisis"
+     ],
+     "IR": [
+      "ir-1919-agreement"
+     ],
+     "JP": [
+      "jp-american-declaration"
+     ],
+     "SG": [
+      "sg-british-dollar-vote"
+     ],
+     "US": [
+      "us-wh2-brazil-abolition-slavery-1888",
+      "us-wwi-home-front-economy"
+     ]
+    },
+    "lanes": 7,
+    "mentions": 12
+   },
+   {
     "id": "allied-powers",
     "canonical_en": "Allied Powers",
     "kind": "org",
@@ -138166,6 +148699,70 @@ window.WORLD = {
     "mentions": 23
    },
    {
+    "id": "deng-xiaoping",
+    "canonical_en": "Deng Xiaoping",
+    "kind": "person",
+    "wikidata": "Q16977",
+    "surface_forms": {
+     "CN": [
+      "Deng Xiaoping",
+      "Deng Xiaoping (邓小平)"
+     ],
+     "FR": [
+      "Deng Xiaoping"
+     ],
+     "IN": [
+      "Deng Xiaoping"
+     ],
+     "MX": [
+      "Deng Xiaoping"
+     ],
+     "SG": [
+      "Deng Xiaoping",
+      "Deng Xiaoping (Senior Vice-Premier of China)",
+      "Denys Lasdun (English architect, inspiration)"
+     ],
+     "US": [
+      "Deng Xiaoping"
+     ]
+    },
+    "events": {
+     "CN": [
+      "cn-1978-third-plenum",
+      "cn-cultural-revolution",
+      "cn-gaokao-restoration-post-crc",
+      "cn-one-country-two-systems",
+      "cn-peace-development-era-theme",
+      "cn-reform-and-opening",
+      "cn-theoretical-system",
+      "cn-third-plenum"
+     ],
+     "FR": [
+      "fr-reagan-thatcher-neoliberalism",
+      "fr-tiananmen-1989"
+     ],
+     "IN": [
+      "in-china-cultural-revolution-1965"
+     ],
+     "MX": [
+      "mx-china-economic-reforms"
+     ],
+     "SG": [
+      "sg-beverly-mai-condominium",
+      "sg-china-economic-reforms",
+      "sg-deng-xiaoping-1978-visit"
+     ],
+     "US": [
+      "us-wh-china-economic-opening",
+      "us-wh-cultural-revolution-red-guards",
+      "us-wh-deng-xiaoping-china-reforms-opening",
+      "us-wh-great-leap-forward-famine"
+     ]
+    },
+    "lanes": 6,
+    "mentions": 19
+   },
+   {
     "id": "george-washington",
     "canonical_en": "George Washington",
     "kind": "person",
@@ -138224,66 +148821,6 @@ window.WORLD = {
     },
     "lanes": 6,
     "mentions": 18
-   },
-   {
-    "id": "deng-xiaoping",
-    "canonical_en": "Deng Xiaoping",
-    "kind": "person",
-    "wikidata": "Q16977",
-    "surface_forms": {
-     "CN": [
-      "Deng Xiaoping",
-      "Deng Xiaoping (邓小平)"
-     ],
-     "FR": [
-      "Deng Xiaoping"
-     ],
-     "IN": [
-      "Deng Xiaoping"
-     ],
-     "MX": [
-      "Deng Xiaoping"
-     ],
-     "SG": [
-      "Deng Xiaoping"
-     ],
-     "US": [
-      "Deng Xiaoping"
-     ]
-    },
-    "events": {
-     "CN": [
-      "cn-1978-third-plenum",
-      "cn-cultural-revolution",
-      "cn-gaokao-restoration-post-crc",
-      "cn-one-country-two-systems",
-      "cn-peace-development-era-theme",
-      "cn-reform-and-opening",
-      "cn-theoretical-system",
-      "cn-third-plenum"
-     ],
-     "FR": [
-      "fr-reagan-thatcher-neoliberalism",
-      "fr-tiananmen-1989"
-     ],
-     "IN": [
-      "in-china-cultural-revolution-1965"
-     ],
-     "MX": [
-      "mx-china-economic-reforms"
-     ],
-     "SG": [
-      "sg-china-economic-reforms"
-     ],
-     "US": [
-      "us-wh-china-economic-opening",
-      "us-wh-cultural-revolution-red-guards",
-      "us-wh-deng-xiaoping-china-reforms-opening",
-      "us-wh-great-leap-forward-famine"
-     ]
-    },
-    "lanes": 6,
-    "mentions": 17
    },
    {
     "id": "charles-de-gaulle",
@@ -138572,59 +149109,6 @@ window.WORLD = {
     },
     "lanes": 6,
     "mentions": 12
-   },
-   {
-    "id": "british-government",
-    "canonical_en": "British government",
-    "kind": "org",
-    "surface_forms": {
-     "EG": [
-      "British Government",
-      "British government"
-     ],
-     "ET": [
-      "British government"
-     ],
-     "FR": [
-      "British government"
-     ],
-     "IR": [
-      "British government"
-     ],
-     "JP": [
-      "the British home government"
-     ],
-     "US": [
-      "British government"
-     ]
-    },
-    "events": {
-     "EG": [
-      "eg-1936-treaty",
-      "eg-balfour-declaration-1917",
-      "eg-evacuation-suez-nationalization",
-      "eg-road-to-un-partition-1947"
-     ],
-     "ET": [
-      "et-dutch-settlement-south-africa",
-      "et-ethiopia-restoration-1941"
-     ],
-     "FR": [
-      "fr-fashoda-crisis"
-     ],
-     "IR": [
-      "ir-1919-agreement"
-     ],
-     "JP": [
-      "jp-american-declaration"
-     ],
-     "US": [
-      "us-wh2-brazil-abolition-slavery-1888",
-      "us-wwi-home-front-economy"
-     ]
-    },
-    "lanes": 6,
-    "mentions": 11
    },
    {
     "id": "roman-senate",
@@ -139614,6 +150098,57 @@ window.WORLD = {
     "mentions": 13
    },
    {
+    "id": "sun-yat-sen",
+    "canonical_en": "Sun Yat-sen",
+    "kind": "person",
+    "wikidata": "Q8573",
+    "surface_forms": {
+     "CN": [
+      "Sun Yat-sen",
+      "Sun Yat-sen (孙中山)"
+     ],
+     "IN": [
+      "Sun Yat-sen"
+     ],
+     "MX": [
+      "Sun Yat Sen"
+     ],
+     "SG": [
+      "Sun Yat-sen (inspiration for the school)"
+     ],
+     "US": [
+      "Sun Yat-sen"
+     ]
+    },
+    "events": {
+     "CN": [
+      "cn-first-united-front",
+      "cn-huanghuagang-uprising",
+      "cn-qinghai-tibet-railway",
+      "cn-republic-1912-provisional-constitution",
+      "cn-republican-civil-service-1912-1929",
+      "cn-tongmenghui-three-principles",
+      "cn-warlord-era",
+      "cn-xinhai-revolution",
+      "cn-yuan-shikai-monarchy"
+     ],
+     "IN": [
+      "in-sun-yat-sen-republic-1911"
+     ],
+     "MX": [
+      "mx-guerras-del-opio"
+     ],
+     "SG": [
+      "sg-nanyang-girls-high-school"
+     ],
+     "US": [
+      "us-china-civil-war-long-march-1920s-1930s"
+     ]
+    },
+    "lanes": 5,
+    "mentions": 13
+   },
+   {
     "id": "merchants",
     "canonical_en": "merchants",
     "kind": "people",
@@ -139857,6 +150392,52 @@ window.WORLD = {
     },
     "lanes": 5,
     "mentions": 9
+   },
+   {
+    "id": "east-india-company",
+    "canonical_en": "East India Company",
+    "kind": "org",
+    "wikidata": "Q3046517",
+    "surface_forms": {
+     "CN": [
+      "British East India Company"
+     ],
+     "EG": [
+      "British East India Company"
+     ],
+     "FR": [
+      "British East India Company"
+     ],
+     "IN": [
+      "East India Company"
+     ],
+     "SG": [
+      "British East India Company",
+      "British East India Company (EIC)"
+     ]
+    },
+    "events": {
+     "CN": [
+      "cn-british-plunder-india"
+     ],
+     "EG": [
+      "eg-colonial-gulf"
+     ],
+     "FR": [
+      "fr-british-colonial-slave-trade"
+     ],
+     "IN": [
+      "in-permanent-settlement"
+     ],
+     "SG": [
+      "sg-alexander-guthrie-1821",
+      "sg-crawfurd-treaty-1824",
+      "sg-eic-monopoly-abolition-1813",
+      "sg-straits-settlements-1826"
+     ]
+    },
+    "lanes": 5,
+    "mentions": 8
    },
    {
     "id": "hammurabi",
@@ -140305,6 +150886,49 @@ window.WORLD = {
      ],
      "US": [
       "us-wh2-assassination-franz-ferdinand-1914"
+     ]
+    },
+    "lanes": 5,
+    "mentions": 6
+   },
+   {
+    "id": "international-monetary-fund",
+    "canonical_en": "International Monetary Fund",
+    "kind": "org",
+    "wikidata": "Q7804",
+    "surface_forms": {
+     "CN": [
+      "International Monetary Fund"
+     ],
+     "IN": [
+      "International Monetary Fund"
+     ],
+     "SG": [
+      "International Monetary Fund (IMF)"
+     ],
+     "TR": [
+      "IMF"
+     ],
+     "US": [
+      "International Monetary Fund"
+     ]
+    },
+    "events": {
+     "CN": [
+      "cn-bretton-woods-institutions"
+     ],
+     "IN": [
+      "in-korea-imf-crisis-democracy"
+     ],
+     "SG": [
+      "sg-imf-world-bank-2006"
+     ],
+     "TR": [
+      "tr-1994-ekonomik-krizi"
+     ],
+     "US": [
+      "us-wh-cochabamba-water-war",
+      "us-wh-global-north-south-resource-curse"
      ]
     },
     "lanes": 5,
@@ -140957,51 +151581,6 @@ window.WORLD = {
     "mentions": 13
    },
    {
-    "id": "sun-yat-sen",
-    "canonical_en": "Sun Yat-sen",
-    "kind": "person",
-    "wikidata": "Q8573",
-    "surface_forms": {
-     "CN": [
-      "Sun Yat-sen",
-      "Sun Yat-sen (孙中山)"
-     ],
-     "IN": [
-      "Sun Yat-sen"
-     ],
-     "MX": [
-      "Sun Yat Sen"
-     ],
-     "US": [
-      "Sun Yat-sen"
-     ]
-    },
-    "events": {
-     "CN": [
-      "cn-first-united-front",
-      "cn-huanghuagang-uprising",
-      "cn-qinghai-tibet-railway",
-      "cn-republic-1912-provisional-constitution",
-      "cn-republican-civil-service-1912-1929",
-      "cn-tongmenghui-three-principles",
-      "cn-warlord-era",
-      "cn-xinhai-revolution",
-      "cn-yuan-shikai-monarchy"
-     ],
-     "IN": [
-      "in-sun-yat-sen-republic-1911"
-     ],
-     "MX": [
-      "mx-guerras-del-opio"
-     ],
-     "US": [
-      "us-china-civil-war-long-march-1920s-1930s"
-     ]
-    },
-    "lanes": 4,
-    "mentions": 12
-   },
-   {
     "id": "nikita-khrushchev",
     "canonical_en": "Nikita Khrushchev",
     "kind": "person",
@@ -141537,6 +152116,45 @@ window.WORLD = {
       "us-wh1-13-clermont-crusade-call",
       "us-wh1-13-crusader-states-outremer",
       "us-wh1-13-first-crusade-jerusalem"
+     ]
+    },
+    "lanes": 4,
+    "mentions": 7
+   },
+   {
+    "id": "great-britain",
+    "canonical_en": "Great Britain",
+    "kind": "state",
+    "wikidata": "Q23666",
+    "surface_forms": {
+     "IR": [
+      "Great Britain"
+     ],
+     "MX": [
+      "Great Britain"
+     ],
+     "SG": [
+      "Great Britain"
+     ],
+     "US": [
+      "Great Britain"
+     ]
+    },
+    "events": {
+     "IR": [
+      "ir-russo-iranian-wars-treaties"
+     ],
+     "MX": [
+      "mx-guerras-del-opio"
+     ],
+     "SG": [
+      "sg-anglo-dutch-treaty-1824",
+      "sg-malaysia-agreement"
+     ],
+     "US": [
+      "us-boxer-rebellion",
+      "us-second-opium-war",
+      "us-wh-congress-of-vienna-conservative-order-1814-1815"
      ]
     },
     "lanes": 4,
@@ -142474,43 +153092,6 @@ window.WORLD = {
     "mentions": 5
    },
    {
-    "id": "international-monetary-fund",
-    "canonical_en": "International Monetary Fund",
-    "kind": "org",
-    "wikidata": "Q7804",
-    "surface_forms": {
-     "CN": [
-      "International Monetary Fund"
-     ],
-     "IN": [
-      "International Monetary Fund"
-     ],
-     "TR": [
-      "IMF"
-     ],
-     "US": [
-      "International Monetary Fund"
-     ]
-    },
-    "events": {
-     "CN": [
-      "cn-bretton-woods-institutions"
-     ],
-     "IN": [
-      "in-korea-imf-crisis-democracy"
-     ],
-     "TR": [
-      "tr-1994-ekonomik-krizi"
-     ],
-     "US": [
-      "us-wh-cochabamba-water-war",
-      "us-wh-global-north-south-resource-curse"
-     ]
-    },
-    "lanes": 4,
-    "mentions": 5
-   },
-   {
     "id": "john-calvin",
     "canonical_en": "John Calvin",
     "kind": "person",
@@ -142905,42 +153486,6 @@ window.WORLD = {
      ],
      "US": [
       "us-roman-taxes-publicani-diocletian"
-     ]
-    },
-    "lanes": 4,
-    "mentions": 4
-   },
-   {
-    "id": "east-india-company",
-    "canonical_en": "East India Company",
-    "kind": "org",
-    "wikidata": "Q3046517",
-    "surface_forms": {
-     "CN": [
-      "British East India Company"
-     ],
-     "EG": [
-      "British East India Company"
-     ],
-     "FR": [
-      "British East India Company"
-     ],
-     "IN": [
-      "East India Company"
-     ]
-    },
-    "events": {
-     "CN": [
-      "cn-british-plunder-india"
-     ],
-     "EG": [
-      "eg-colonial-gulf"
-     ],
-     "FR": [
-      "fr-british-colonial-slave-trade"
-     ],
-     "IN": [
-      "in-permanent-settlement"
      ]
     },
     "lanes": 4,
@@ -143584,6 +154129,44 @@ window.WORLD = {
     "mentions": 11
    },
    {
+    "id": "george-w-bush",
+    "canonical_en": "George W. Bush",
+    "kind": "person",
+    "wikidata": "Q207",
+    "surface_forms": {
+     "FR": [
+      "George W. Bush"
+     ],
+     "SG": [
+      "George W. Bush (President of the United States)"
+     ],
+     "US": [
+      "President George W. Bush",
+      "George W. Bush"
+     ]
+    },
+    "events": {
+     "FR": [
+      "fr-911-attacks-2001"
+     ],
+     "SG": [
+      "sg-ussfta-signed"
+     ],
+     "US": [
+      "us-2000-election",
+      "us-great-recession",
+      "us-hurricane-katrina",
+      "us-invasion-of-iraq",
+      "us-kyoto-protocol-denial",
+      "us-patriot-act-domestic-security",
+      "us-war-in-afghanistan",
+      "us-wh-iraq-war-2003-wmd"
+     ]
+    },
+    "lanes": 3,
+    "mentions": 10
+   },
+   {
     "id": "menelik-ii",
     "canonical_en": "Menelik II",
     "kind": "person",
@@ -143903,6 +154486,43 @@ window.WORLD = {
       "us-hellenistic-kingdoms",
       "us-roman-cleopatra-popular-culture-race-debate",
       "us-second-triumvirate-octavian"
+     ]
+    },
+    "lanes": 3,
+    "mentions": 8
+   },
+   {
+    "id": "dutch-east-india-company",
+    "canonical_en": "Dutch East India Company",
+    "kind": "org",
+    "wikidata": "Q159766",
+    "surface_forms": {
+     "ET": [
+      "Dutch East India Company",
+      "Dutch East India trading company"
+     ],
+     "SG": [
+      "Economic Committee (chaired by Lee Hsien Loong)"
+     ],
+     "US": [
+      "Dutch East India Company",
+      "Dutch and French East India companies"
+     ]
+    },
+    "events": {
+     "ET": [
+      "et-dutch-settlement-south-africa",
+      "et-white-settlement-south-africa"
+     ],
+     "SG": [
+      "sg-recession-pan-electric-1985"
+     ],
+     "US": [
+      "us-africa-colonial-resistance-cape-asante",
+      "us-dutch-banda-massacre",
+      "us-dutch-malacca-1641",
+      "us-dutch-new-netherlands",
+      "us-portuguese-east-india-companies-expansion"
      ]
     },
     "lanes": 3,
@@ -144559,6 +155179,7 @@ window.WORLD = {
     "id": "ansar",
     "canonical_en": "Ansar",
     "kind": "people",
+    "wikidata": "Q425144",
     "surface_forms": {
      "EG": [
       "the Ansar"
@@ -144590,6 +155211,7 @@ window.WORLD = {
     "id": "ashoka",
     "canonical_en": "Ashoka",
     "kind": "person",
+    "wikidata": "Q85060",
     "surface_forms": {
      "IN": [
       "Asoka",
@@ -144622,6 +155244,7 @@ window.WORLD = {
     "id": "baybars",
     "canonical_en": "Baybars",
     "kind": "person",
+    "wikidata": "Q122232119",
     "surface_forms": {
      "EG": [
       "Baybars al-Bunduqdari",
@@ -144687,6 +155310,7 @@ window.WORLD = {
     "id": "continental-congress",
     "canonical_en": "Continental Congress",
     "kind": "org",
+    "wikidata": "Q26718",
     "surface_forms": {
      "CN": [
       "Continental Congress"
@@ -144747,38 +155371,6 @@ window.WORLD = {
     "mentions": 5
    },
    {
-    "id": "great-britain",
-    "canonical_en": "Great Britain",
-    "kind": "state",
-    "wikidata": "Q23666",
-    "surface_forms": {
-     "IR": [
-      "Great Britain"
-     ],
-     "MX": [
-      "Great Britain"
-     ],
-     "US": [
-      "Great Britain"
-     ]
-    },
-    "events": {
-     "IR": [
-      "ir-russo-iranian-wars-treaties"
-     ],
-     "MX": [
-      "mx-guerras-del-opio"
-     ],
-     "US": [
-      "us-boxer-rebellion",
-      "us-second-opium-war",
-      "us-wh-congress-of-vienna-conservative-order-1814-1815"
-     ]
-    },
-    "lanes": 3,
-    "mentions": 5
-   },
-   {
     "id": "harry-truman",
     "canonical_en": "Harry Truman",
     "kind": "person",
@@ -144813,6 +155405,7 @@ window.WORLD = {
     "id": "harun-al-rashid",
     "canonical_en": "Harun al-Rashid",
     "kind": "person",
+    "wikidata": "Q131002",
     "surface_forms": {
      "EG": [
       "Harun al-Rashid"
@@ -144875,6 +155468,7 @@ window.WORLD = {
     "id": "hongwu-emperor",
     "canonical_en": "Hongwu Emperor",
     "kind": "person",
+    "wikidata": "Q9957",
     "surface_forms": {
      "CN": [
       "Zhu Yuanzhang (Hongwu Emperor)",
@@ -144908,6 +155502,7 @@ window.WORLD = {
     "id": "huguenots",
     "canonical_en": "Huguenots",
     "kind": "people",
+    "wikidata": "Q101935",
     "surface_forms": {
      "FR": [
       "Huguenots"
@@ -144939,6 +155534,7 @@ window.WORLD = {
     "id": "kwantung-army",
     "canonical_en": "Kwantung Army",
     "kind": "org",
+    "wikidata": "Q646394",
     "surface_forms": {
      "CN": [
       "Japanese Kwantung Army"
@@ -145097,6 +155693,7 @@ window.WORLD = {
     "id": "saddam-hussein",
     "canonical_en": "Saddam Hussein",
     "kind": "person",
+    "wikidata": "Q1316",
     "surface_forms": {
      "IR": [
       "Saddam Hussein"
@@ -145161,6 +155758,7 @@ window.WORLD = {
     "id": "yazdegerd-iii",
     "canonical_en": "Yazdegerd III",
     "kind": "person",
+    "wikidata": "Q208463",
     "surface_forms": {
      "EG": [
       "Kisra (Yazdegerd III)",
@@ -145224,6 +155822,7 @@ window.WORLD = {
     "id": "augustine-of-hippo",
     "canonical_en": "Augustine of Hippo",
     "kind": "person",
+    "wikidata": "Q8018",
     "surface_forms": {
      "GR": [
       "Ιερός Αυγουστίνος (Augustine)"
@@ -145441,6 +156040,7 @@ window.WORLD = {
     "id": "giuseppe-garibaldi",
     "canonical_en": "Giuseppe Garibaldi",
     "kind": "person",
+    "wikidata": "Q539",
     "surface_forms": {
      "ET": [
       "Giuseppe Garibaldi"
@@ -145502,6 +156102,7 @@ window.WORLD = {
     "id": "hatshepsut",
     "canonical_en": "Hatshepsut",
     "kind": "person",
+    "wikidata": "Q129234",
     "surface_forms": {
      "EG": [
       "Queen Hatshepsut"
@@ -145532,6 +156133,7 @@ window.WORLD = {
     "id": "heinrich-himmler",
     "canonical_en": "Heinrich Himmler",
     "kind": "person",
+    "wikidata": "Q43067",
     "surface_forms": {
      "GR": [
       "Χίμλερ"
@@ -145562,6 +156164,7 @@ window.WORLD = {
     "id": "heraclius",
     "canonical_en": "Heraclius",
     "kind": "person",
+    "wikidata": "Q41852",
     "surface_forms": {
      "GR": [
       "Heraclius"
@@ -145593,6 +156196,7 @@ window.WORLD = {
     "id": "hittites",
     "canonical_en": "Hittites",
     "kind": "people",
+    "wikidata": "Q5406",
     "surface_forms": {
      "CN": [
       "Hittites"
@@ -145623,6 +156227,7 @@ window.WORLD = {
     "id": "mansa-musa",
     "canonical_en": "Mansa Musa",
     "kind": "person",
+    "wikidata": "Q309333",
     "surface_forms": {
      "CN": [
       "Mansa Musa"
@@ -145653,6 +156258,7 @@ window.WORLD = {
     "id": "narmer",
     "canonical_en": "Narmer",
     "kind": "person",
+    "wikidata": "Q189582",
     "surface_forms": {
      "EG": [
       "King Narmer (Mina)"
@@ -145744,6 +156350,7 @@ window.WORLD = {
     "id": "red-army",
     "canonical_en": "Red Army",
     "kind": "org",
+    "wikidata": "Q251395",
     "surface_forms": {
      "FR": [
       "Soviet Army"
@@ -145805,6 +156412,7 @@ window.WORLD = {
     "id": "sima-qian",
     "canonical_en": "Sima Qian",
     "kind": "person",
+    "wikidata": "Q9372",
     "surface_forms": {
      "CN": [
       "Sima Qian"
@@ -145836,6 +156444,7 @@ window.WORLD = {
     "id": "sophocles",
     "canonical_en": "Sophocles",
     "kind": "person",
+    "wikidata": "Q7235",
     "surface_forms": {
      "GR": [
       "Σοφοκλής"
@@ -145866,6 +156475,7 @@ window.WORLD = {
     "id": "spartacus",
     "canonical_en": "Spartacus",
     "kind": "person",
+    "wikidata": "Q19969250",
     "surface_forms": {
      "CN": [
       "Spartacus"
@@ -145887,6 +156497,37 @@ window.WORLD = {
      "US": [
       "us-roman-plantation-slave-economy",
       "us-spartacus-slave-revolt"
+     ]
+    },
+    "lanes": 3,
+    "mentions": 4
+   },
+   {
+    "id": "sukarno",
+    "canonical_en": "Sukarno",
+    "kind": "person",
+    "wikidata": "Q76127",
+    "surface_forms": {
+     "FR": [
+      "Sukarno"
+     ],
+     "SG": [
+      "Sukarno"
+     ],
+     "US": [
+      "Sukarno"
+     ]
+    },
+    "events": {
+     "FR": [
+      "fr-bandung-non-aligned-1955"
+     ],
+     "SG": [
+      "sg-konfrontasi-ends",
+      "sg-merger-and-konfrontasi"
+     ],
+     "US": [
+      "us-wh-bandung-conference-non-aligned-movement"
      ]
     },
     "lanes": 3,
@@ -145917,6 +156558,37 @@ window.WORLD = {
      "US": [
       "us-cortes-aztec",
       "us-cortes-conquest-aztec-mexico-1519-1521"
+     ]
+    },
+    "lanes": 3,
+    "mentions": 4
+   },
+   {
+    "id": "world-bank",
+    "canonical_en": "World Bank",
+    "kind": "org",
+    "wikidata": "Q7164",
+    "surface_forms": {
+     "CN": [
+      "World Bank"
+     ],
+     "SG": [
+      "World Bank Group"
+     ],
+     "US": [
+      "World Bank"
+     ]
+    },
+    "events": {
+     "CN": [
+      "cn-bretton-woods-institutions"
+     ],
+     "SG": [
+      "sg-imf-world-bank-2006"
+     ],
+     "US": [
+      "us-wh-cochabamba-water-war",
+      "us-wh-global-north-south-resource-curse"
      ]
     },
     "lanes": 3,
@@ -146014,6 +156686,7 @@ window.WORLD = {
     "id": "aisha",
     "canonical_en": "Aisha",
     "kind": "person",
+    "wikidata": "Q30093904",
     "surface_forms": {
      "EG": [
       "Aisha bint Abi Bakr"
@@ -146102,6 +156775,7 @@ window.WORLD = {
     "id": "al-mustansir",
     "canonical_en": "Al-Mustansir",
     "kind": "person",
+    "wikidata": "Q284619",
     "surface_forms": {
      "EG": [
       "Caliph al-Mustansir"
@@ -146161,6 +156835,7 @@ window.WORLD = {
     "id": "arabs",
     "canonical_en": "Arabs",
     "kind": "people",
+    "wikidata": "Q35323",
     "surface_forms": {
      "CN": [
       "Arabs"
@@ -146190,6 +156865,7 @@ window.WORLD = {
     "id": "assyrians",
     "canonical_en": "Assyrians",
     "kind": "people",
+    "wikidata": "Q377085",
     "surface_forms": {
      "EG": [
       "The Assyrians"
@@ -146249,6 +156925,7 @@ window.WORLD = {
     "id": "babur",
     "canonical_en": "Babur",
     "kind": "person",
+    "wikidata": "Q10736997",
     "surface_forms": {
      "IN": [
       "Babur, the first Mughal emperor, as observer"
@@ -146298,6 +156975,35 @@ window.WORLD = {
      ],
      "JP": [
       "jp-buddhism-origin"
+     ]
+    },
+    "lanes": 3,
+    "mentions": 3
+   },
+   {
+    "id": "british-crown",
+    "canonical_en": "British Crown",
+    "kind": "state",
+    "surface_forms": {
+     "IN": [
+      "British Crown"
+     ],
+     "JP": [
+      "the British Crown"
+     ],
+     "SG": [
+      "British Crown"
+     ]
+    },
+    "events": {
+     "IN": [
+      "in-waitangi-maori-wars"
+     ],
+     "JP": [
+      "jp-indo-daihanran"
+     ],
+     "SG": [
+      "sg-straits-settlements-1826"
      ]
     },
     "lanes": 3,
@@ -146396,6 +157102,7 @@ window.WORLD = {
     "id": "charles-darwin",
     "canonical_en": "Charles Darwin",
     "kind": "person",
+    "wikidata": "Q1035",
     "surface_forms": {
      "GR": [
       "Charles Darwin"
@@ -146425,6 +157132,7 @@ window.WORLD = {
     "id": "edouard-daladier",
     "canonical_en": "Édouard Daladier",
     "kind": "person",
+    "wikidata": "Q213526",
     "surface_forms": {
      "ET": [
       "Edouard Daladier"
@@ -146483,6 +157191,7 @@ window.WORLD = {
     "id": "eratosthenes",
     "canonical_en": "Eratosthenes",
     "kind": "person",
+    "wikidata": "Q43182",
     "surface_forms": {
      "CN": [
       "Eratosthenes"
@@ -146512,6 +157221,7 @@ window.WORLD = {
     "id": "euclid",
     "canonical_en": "Euclid",
     "kind": "person",
+    "wikidata": "Q983758",
     "surface_forms": {
      "CN": [
       "Euclid"
@@ -146541,6 +157251,7 @@ window.WORLD = {
     "id": "euripides",
     "canonical_en": "Euripides",
     "kind": "person",
+    "wikidata": "Q48305",
     "surface_forms": {
      "GR": [
       "Ευριπίδης"
@@ -146599,6 +157310,7 @@ window.WORLD = {
     "id": "fatimid-caliphate",
     "canonical_en": "Fatimid Caliphate",
     "kind": "state",
+    "wikidata": "Q160307",
     "surface_forms": {
      "FR": [
       "the Fatimid caliphate of Cairo (ended by Saladin in 1169)"
@@ -146628,6 +157340,7 @@ window.WORLD = {
     "id": "ferdinand-magellan",
     "canonical_en": "Ferdinand Magellan",
     "kind": "person",
+    "wikidata": "Q1496",
     "surface_forms": {
      "CN": [
       "Ferdinand Magellan"
@@ -146687,6 +157400,7 @@ window.WORLD = {
     "id": "francisco-franco",
     "canonical_en": "Francisco Franco",
     "kind": "person",
+    "wikidata": "Q29179",
     "surface_forms": {
      "FR": [
       "Francisco Franco"
@@ -146716,6 +157430,7 @@ window.WORLD = {
     "id": "george-stephenson",
     "canonical_en": "George Stephenson",
     "kind": "person",
+    "wikidata": "Q133614",
     "surface_forms": {
      "ET": [
       "George Stephenson"
@@ -146774,6 +157489,7 @@ window.WORLD = {
     "id": "giovanni-boccaccio",
     "canonical_en": "Giovanni Boccaccio",
     "kind": "person",
+    "wikidata": "Q1402",
     "surface_forms": {
      "CN": [
       "Boccaccio"
@@ -146862,6 +157578,7 @@ window.WORLD = {
     "id": "hadrian",
     "canonical_en": "Hadrian",
     "kind": "person",
+    "wikidata": "Q1427",
     "surface_forms": {
      "EG": [
       "Emperor Hadrian"
@@ -146920,6 +157637,7 @@ window.WORLD = {
     "id": "james-hargreaves",
     "canonical_en": "James Hargreaves",
     "kind": "person",
+    "wikidata": "Q101079952",
     "surface_forms": {
      "CN": [
       "James Hargreaves"
@@ -146949,6 +157667,7 @@ window.WORLD = {
     "id": "kharijites",
     "canonical_en": "Kharijites",
     "kind": "people",
+    "wikidata": "Q189570",
     "surface_forms": {
      "IN": [
       "Kharjis"
@@ -146978,6 +157697,7 @@ window.WORLD = {
     "id": "khufu",
     "canonical_en": "Khufu",
     "kind": "person",
+    "wikidata": "Q161904",
     "surface_forms": {
      "EG": [
       "King Khufu"
@@ -147036,6 +157756,7 @@ window.WORLD = {
     "id": "lin-biao",
     "canonical_en": "Lin Biao",
     "kind": "person",
+    "wikidata": "Q315475",
     "surface_forms": {
      "CN": [
       "Lin Biao"
@@ -147065,6 +157786,7 @@ window.WORLD = {
     "id": "maximilien-robespierre",
     "canonical_en": "Maximilien Robespierre",
     "kind": "person",
+    "wikidata": "Q44197",
     "surface_forms": {
      "ET": [
       "Maximilien Robespierre"
@@ -147094,6 +157816,7 @@ window.WORLD = {
     "id": "miguel-de-cervantes",
     "canonical_en": "Miguel de Cervantes",
     "kind": "person",
+    "wikidata": "Q5682",
     "surface_forms": {
      "GR": [
       "Cervantes"
@@ -147153,6 +157876,7 @@ window.WORLD = {
     "id": "minos",
     "canonical_en": "Minos",
     "kind": "person",
+    "wikidata": "Q15765769",
     "surface_forms": {
      "GR": [
       "Minos (legendary king)"
@@ -147241,6 +157965,7 @@ window.WORLD = {
     "id": "neville-chamberlain",
     "canonical_en": "Neville Chamberlain",
     "kind": "person",
+    "wikidata": "Q10664",
     "surface_forms": {
      "ET": [
       "Neville Chamberlain"
@@ -147300,6 +158025,7 @@ window.WORLD = {
     "id": "odoacer",
     "canonical_en": "Odoacer",
     "kind": "person",
+    "wikidata": "Q103333",
     "surface_forms": {
      "FR": [
       "Odoacer"
@@ -147329,6 +158055,7 @@ window.WORLD = {
     "id": "olaudah-equiano",
     "canonical_en": "Olaudah Equiano",
     "kind": "person",
+    "wikidata": "Q379887",
     "surface_forms": {
      "FR": [
       "Olaudah Equiano"
@@ -147358,6 +158085,7 @@ window.WORLD = {
     "id": "oliver-cromwell",
     "canonical_en": "Oliver Cromwell",
     "kind": "person",
+    "wikidata": "Q44279",
     "surface_forms": {
      "CN": [
       "Oliver Cromwell"
@@ -147387,6 +158115,7 @@ window.WORLD = {
     "id": "olympe-de-gouges",
     "canonical_en": "Olympe de Gouges",
     "kind": "person",
+    "wikidata": "Q206972",
     "surface_forms": {
      "ET": [
       "Olympe de Gouges"
@@ -147416,6 +158145,7 @@ window.WORLD = {
     "id": "osiris",
     "canonical_en": "Osiris",
     "kind": "deity",
+    "wikidata": "Q1385493",
     "surface_forms": {
      "EG": [
       "The god Osiris"
@@ -147474,6 +158204,7 @@ window.WORLD = {
     "id": "plutarch",
     "canonical_en": "Plutarch",
     "kind": "person",
+    "wikidata": "Q41523",
     "surface_forms": {
      "FR": [
       "Plutarch"
@@ -147592,6 +158323,7 @@ window.WORLD = {
     "id": "rene-descartes",
     "canonical_en": "René Descartes",
     "kind": "person",
+    "wikidata": "Q9191",
     "surface_forms": {
      "FR": [
       "René Descartes (French mathematician-philosopher)"
@@ -147621,6 +158353,7 @@ window.WORLD = {
     "id": "robert-owen",
     "canonical_en": "Robert Owen",
     "kind": "person",
+    "wikidata": "Q179374",
     "surface_forms": {
      "CN": [
       "Robert Owen"
@@ -147679,6 +158412,7 @@ window.WORLD = {
     "id": "sargon-of-akkad",
     "canonical_en": "Sargon of Akkad",
     "kind": "person",
+    "wikidata": "Q199461",
     "surface_forms": {
      "EG": [
       "King Sargon I"
@@ -147708,6 +158442,7 @@ window.WORLD = {
     "id": "shapur-i",
     "canonical_en": "Shapur I",
     "kind": "person",
+    "wikidata": "Q191455",
     "surface_forms": {
      "IN": [
       "Shapur I"
@@ -147767,6 +158502,7 @@ window.WORLD = {
     "id": "solon",
     "canonical_en": "Solon",
     "kind": "person",
+    "wikidata": "Q66734435",
     "surface_forms": {
      "EG": [
       "Solon"
@@ -147822,38 +158558,10 @@ window.WORLD = {
     "mentions": 3
    },
    {
-    "id": "sukarno",
-    "canonical_en": "Sukarno",
-    "kind": "person",
-    "surface_forms": {
-     "FR": [
-      "Sukarno"
-     ],
-     "SG": [
-      "Sukarno"
-     ],
-     "US": [
-      "Sukarno"
-     ]
-    },
-    "events": {
-     "FR": [
-      "fr-bandung-non-aligned-1955"
-     ],
-     "SG": [
-      "sg-merger-and-konfrontasi"
-     ],
-     "US": [
-      "us-wh-bandung-conference-non-aligned-movement"
-     ]
-    },
-    "lanes": 3,
-    "mentions": 3
-   },
-   {
     "id": "third-estate",
     "canonical_en": "Third Estate",
     "kind": "people",
+    "wikidata": "Q909656",
     "surface_forms": {
      "ET": [
       "the Third Estate"
@@ -147913,6 +158621,7 @@ window.WORLD = {
     "id": "umayyad-caliphate",
     "canonical_en": "Umayyad Caliphate",
     "kind": "state",
+    "wikidata": "Q8575586",
     "surface_forms": {
      "ET": [
       "Umayyad Caliphate"
@@ -147942,6 +158651,7 @@ window.WORLD = {
     "id": "wilhelm-ii",
     "canonical_en": "Wilhelm II",
     "kind": "person",
+    "wikidata": "Q2677",
     "surface_forms": {
      "FR": [
       "Wilhelm II"
@@ -147971,6 +158681,7 @@ window.WORLD = {
     "id": "wu-zetian",
     "canonical_en": "Wu Zetian",
     "kind": "person",
+    "wikidata": "Q9738",
     "surface_forms": {
      "CN": [
       "Empress Wu Zetian"
@@ -148000,6 +158711,7 @@ window.WORLD = {
     "id": "xerxes-i",
     "canonical_en": "Xerxes I",
     "kind": "person",
+    "wikidata": "Q129165",
     "surface_forms": {
      "GR": [
       "Ξέρξης"
@@ -148029,6 +158741,7 @@ window.WORLD = {
     "id": "xiongnu",
     "canonical_en": "Xiongnu",
     "kind": "people",
+    "wikidata": "Q188836",
     "surface_forms": {
      "CN": [
       "Xiongnu"
@@ -148058,6 +158771,7 @@ window.WORLD = {
     "id": "united-states-congress",
     "canonical_en": "United States Congress",
     "kind": "org",
+    "wikidata": "Q11268",
     "surface_forms": {
      "CN": [
       "US Congress"
@@ -148194,6 +158908,7 @@ window.WORLD = {
     "id": "zhou-enlai",
     "canonical_en": "Zhou Enlai",
     "kind": "person",
+    "wikidata": "Q17410",
     "surface_forms": {
      "CN": [
       "Zhou Enlai"
@@ -148258,6 +158973,7 @@ window.WORLD = {
     "id": "james-madison",
     "canonical_en": "James Madison",
     "kind": "person",
+    "wikidata": "Q11813",
     "surface_forms": {
      "FR": [
       "James Madison"
@@ -148289,6 +159005,7 @@ window.WORLD = {
     "id": "eleftherios-venizelos",
     "canonical_en": "Eleftherios Venizelos",
     "kind": "person",
+    "wikidata": "Q205545",
     "surface_forms": {
      "GR": [
       "Eleftherios Venizelos",
@@ -148318,41 +159035,10 @@ window.WORLD = {
     "mentions": 9
    },
    {
-    "id": "george-w-bush",
-    "canonical_en": "George W. Bush",
-    "kind": "person",
-    "wikidata": "Q207",
-    "surface_forms": {
-     "FR": [
-      "George W. Bush"
-     ],
-     "US": [
-      "President George W. Bush",
-      "George W. Bush"
-     ]
-    },
-    "events": {
-     "FR": [
-      "fr-911-attacks-2001"
-     ],
-     "US": [
-      "us-2000-election",
-      "us-great-recession",
-      "us-hurricane-katrina",
-      "us-invasion-of-iraq",
-      "us-kyoto-protocol-denial",
-      "us-patriot-act-domestic-security",
-      "us-war-in-afghanistan",
-      "us-wh-iraq-war-2003-wmd"
-     ]
-    },
-    "lanes": 2,
-    "mentions": 9
-   },
-   {
     "id": "xi-jinping",
     "canonical_en": "Xi Jinping",
     "kind": "person",
+    "wikidata": "Q15031",
     "surface_forms": {
      "CN": [
       "Xi Jinping"
@@ -148380,9 +159066,40 @@ window.WORLD = {
     "mentions": 9
    },
    {
+    "id": "british-colonial-government",
+    "canonical_en": "British colonial government",
+    "kind": "org",
+    "surface_forms": {
+     "SG": [
+      "British colonial government",
+      "British colonial government (founding)"
+     ],
+     "US": [
+      "British colonial government"
+     ]
+    },
+    "events": {
+     "SG": [
+      "sg-cpib-established-1952",
+      "sg-first-master-plan",
+      "sg-first-postwar-census-1947",
+      "sg-immigration-restriction-1928",
+      "sg-japanese-fishing-restrictions-1937",
+      "sg-malayan-union-inauguration",
+      "sg-public-service-commission-1951"
+     ],
+     "US": [
+      "us-gandhi-salt-march-1930"
+     ]
+    },
+    "lanes": 2,
+    "mentions": 8
+   },
+   {
     "id": "ismet-inonu",
     "canonical_en": "İsmet İnönü",
     "kind": "person",
+    "wikidata": "Q183297",
     "surface_forms": {
      "GR": [
       "Ισμέτ Ινονού"
@@ -148415,6 +159132,7 @@ window.WORLD = {
     "id": "mongol-empire",
     "canonical_en": "Mongol Empire",
     "kind": "state",
+    "wikidata": "Q12557",
     "surface_forms": {
      "JP": [
       "モンゴル・元 (the Mongols; the Yuan)"
@@ -148448,6 +159166,7 @@ window.WORLD = {
     "id": "north-vietnam",
     "canonical_en": "North Vietnam",
     "kind": "state",
+    "wikidata": "Q172640",
     "surface_forms": {
      "SG": [
       "North Vietnam"
@@ -148477,6 +159196,7 @@ window.WORLD = {
     "id": "amr-ibn-al-as",
     "canonical_en": "Amr ibn al-As",
     "kind": "person",
+    "wikidata": "Q35359366",
     "surface_forms": {
      "EG": [
       "'Amr ibn al-As",
@@ -148534,6 +159254,7 @@ window.WORLD = {
     "id": "douglas-macarthur",
     "canonical_en": "Douglas MacArthur",
     "kind": "person",
+    "wikidata": "Q127417",
     "surface_forms": {
      "JP": [
       "Douglas MacArthur"
@@ -148560,39 +159281,10 @@ window.WORLD = {
     "mentions": 7
    },
    {
-    "id": "dutch-east-india-company",
-    "canonical_en": "Dutch East India Company",
-    "kind": "org",
-    "surface_forms": {
-     "ET": [
-      "Dutch East India Company",
-      "Dutch East India trading company"
-     ],
-     "US": [
-      "Dutch East India Company",
-      "Dutch and French East India companies"
-     ]
-    },
-    "events": {
-     "ET": [
-      "et-dutch-settlement-south-africa",
-      "et-white-settlement-south-africa"
-     ],
-     "US": [
-      "us-africa-colonial-resistance-cape-asante",
-      "us-dutch-banda-massacre",
-      "us-dutch-malacca-1641",
-      "us-dutch-new-netherlands",
-      "us-portuguese-east-india-companies-expansion"
-     ]
-    },
-    "lanes": 2,
-    "mentions": 7
-   },
-   {
     "id": "frederick-douglass",
     "canonical_en": "Frederick Douglass",
     "kind": "person",
+    "wikidata": "Q215562",
     "surface_forms": {
      "ET": [
       "Frederick Douglass"
@@ -148621,6 +159313,7 @@ window.WORLD = {
     "id": "ruhollah-khomeini",
     "canonical_en": "Ruhollah Khomeini",
     "kind": "person",
+    "wikidata": "Q38823",
     "surface_forms": {
      "FR": [
       "Ayatollah Khomeini"
@@ -148649,6 +159342,7 @@ window.WORLD = {
     "id": "venustiano-carranza",
     "canonical_en": "Venustiano Carranza",
     "kind": "person",
+    "wikidata": "Q7920661",
     "surface_forms": {
      "MX": [
       "Venustiano Carranza"
@@ -148677,6 +159371,7 @@ window.WORLD = {
     "id": "athenians",
     "canonical_en": "Athenians",
     "kind": "people",
+    "wikidata": "Q61397907",
     "surface_forms": {
      "GR": [
       "Athenians",
@@ -148789,6 +159484,7 @@ window.WORLD = {
     "id": "friedrich-engels",
     "canonical_en": "Friedrich Engels",
     "kind": "person",
+    "wikidata": "Q34787",
     "surface_forms": {
      "CN": [
       "Friedrich Engels",
@@ -148844,6 +159540,7 @@ window.WORLD = {
     "id": "ibn-battuta",
     "canonical_en": "Ibn Battuta",
     "kind": "person",
+    "wikidata": "Q7331",
     "surface_forms": {
      "IN": [
       "Ibn Battuta (Q7331)"
@@ -148872,6 +159569,7 @@ window.WORLD = {
     "id": "jimmy-carter",
     "canonical_en": "Jimmy Carter",
     "kind": "person",
+    "wikidata": "Q23685",
     "surface_forms": {
      "EG": [
       "Jimmy Carter"
@@ -148899,6 +159597,7 @@ window.WORLD = {
     "id": "john-marshall",
     "canonical_en": "John Marshall",
     "kind": "person",
+    "wikidata": "Q6246851",
     "surface_forms": {
      "IN": [
       "Chief Justice John Marshall",
@@ -148927,6 +159626,7 @@ window.WORLD = {
     "id": "mahmud-of-ghazni",
     "canonical_en": "Mahmud of Ghazni",
     "kind": "person",
+    "wikidata": "Q189271",
     "surface_forms": {
      "IN": [
       "Mahmud of Ghazni",
@@ -148984,6 +159684,7 @@ window.WORLD = {
     "id": "ming-dynasty",
     "canonical_en": "Ming Dynasty",
     "kind": "state",
+    "wikidata": "Q9903",
     "surface_forms": {
      "JP": [
       "明",
@@ -149016,6 +159717,7 @@ window.WORLD = {
     "id": "moctezuma-ii",
     "canonical_en": "Moctezuma II",
     "kind": "person",
+    "wikidata": "Q141791",
     "surface_forms": {
      "FR": [
       "Moctezuma II"
@@ -149076,6 +159778,7 @@ window.WORLD = {
     "id": "william-mckinley",
     "canonical_en": "William McKinley",
     "kind": "person",
+    "wikidata": "Q35041",
     "surface_forms": {
      "MX": [
       "President McKinley"
@@ -149104,6 +159807,7 @@ window.WORLD = {
     "id": "alp-arslan",
     "canonical_en": "Alp Arslan",
     "kind": "person",
+    "wikidata": "Q200193",
     "surface_forms": {
      "TR": [
       "Sultan Alp Arslan"
@@ -149184,6 +159888,7 @@ window.WORLD = {
     "id": "charles-ii-of-england",
     "canonical_en": "Charles II of England",
     "kind": "person",
+    "wikidata": "Q122553",
     "surface_forms": {
      "FR": [
       "Charles II"
@@ -149210,6 +159915,7 @@ window.WORLD = {
     "id": "constantine-the-great",
     "canonical_en": "Constantine the Great",
     "kind": "person",
+    "wikidata": "Q8413",
     "surface_forms": {
      "GR": [
       "Μ. Κωνσταντίνος (Constantine the Great)"
@@ -149237,6 +159943,7 @@ window.WORLD = {
     "id": "frumentius",
     "canonical_en": "Frumentius",
     "kind": "person",
+    "wikidata": "Q251060",
     "surface_forms": {
      "ET": [
       "Frumentius",
@@ -149265,6 +159972,7 @@ window.WORLD = {
     "id": "isis",
     "canonical_en": "Isis",
     "kind": "deity",
+    "wikidata": "Q689414",
     "surface_forms": {
      "MX": [
       "Isis"
@@ -149293,6 +160001,7 @@ window.WORLD = {
     "id": "jean-baptiste-colbert",
     "canonical_en": "Jean-Baptiste Colbert",
     "kind": "person",
+    "wikidata": "Q188971",
     "surface_forms": {
      "FR": [
       "Colbert",
@@ -149349,6 +160058,7 @@ window.WORLD = {
     "id": "kangxi-emperor",
     "canonical_en": "Kangxi Emperor",
     "kind": "person",
+    "wikidata": "Q17790",
     "surface_forms": {
      "CN": [
       "Kangxi Emperor"
@@ -149375,6 +160085,7 @@ window.WORLD = {
     "id": "robert-f-kennedy",
     "canonical_en": "Robert F. Kennedy",
     "kind": "person",
+    "wikidata": "Q25310",
     "surface_forms": {
      "FR": [
       "Robert F. Kennedy"
@@ -149428,6 +160139,7 @@ window.WORLD = {
     "id": "tokugawa-ieyasu",
     "canonical_en": "Tokugawa Ieyasu",
     "kind": "person",
+    "wikidata": "Q171977",
     "surface_forms": {
      "JP": [
       "Tokugawa Ieyasu",
@@ -149456,6 +160168,7 @@ window.WORLD = {
     "id": "tokugawa-shogunate",
     "canonical_en": "Tokugawa shogunate",
     "kind": "org",
+    "wikidata": "Q205662",
     "surface_forms": {
      "IN": [
       "Tokugawa shogunate"
@@ -149483,6 +160196,7 @@ window.WORLD = {
     "id": "akbar",
     "canonical_en": "Akbar",
     "kind": "person",
+    "wikidata": "Q28790469",
     "surface_forms": {
      "IN": [
       "Akbar",
@@ -149509,6 +160223,7 @@ window.WORLD = {
     "id": "ardashir-i",
     "canonical_en": "Ardashir I",
     "kind": "person",
+    "wikidata": "Q371319",
     "surface_forms": {
      "IR": [
       "Ardashir I",
@@ -149587,6 +160302,7 @@ window.WORLD = {
     "id": "confucius",
     "canonical_en": "Confucius",
     "kind": "person",
+    "wikidata": "Q4036488",
     "surface_forms": {
      "CN": [
       "Confucius",
@@ -149689,6 +160405,7 @@ window.WORLD = {
     "id": "ferdowsi",
     "canonical_en": "Ferdowsi",
     "kind": "person",
+    "wikidata": "Q43459",
     "surface_forms": {
      "IR": [
       "Ferdowsi",
@@ -149742,6 +160459,7 @@ window.WORLD = {
     "id": "george-kennan",
     "canonical_en": "George Kennan",
     "kind": "person",
+    "wikidata": "Q1507714",
     "surface_forms": {
      "SG": [
       "George Kennan"
@@ -149768,6 +160486,7 @@ window.WORLD = {
     "id": "ismail-i",
     "canonical_en": "Ismail I",
     "kind": "person",
+    "wikidata": "Q214559",
     "surface_forms": {
      "IR": [
       "Shah Ismail I"
@@ -149819,6 +160538,7 @@ window.WORLD = {
     "id": "josip-broz-tito",
     "canonical_en": "Josip Broz Tito",
     "kind": "person",
+    "wikidata": "Q9161",
     "surface_forms": {
      "FR": [
       "Josip Broz Tito"
@@ -149844,6 +160564,7 @@ window.WORLD = {
     "id": "khalid-ibn-al-walid",
     "canonical_en": "Khalid ibn al-Walid",
     "kind": "person",
+    "wikidata": "Q26918",
     "surface_forms": {
      "EG": [
       "Khalid ibn al-Walid"
@@ -149869,6 +160590,7 @@ window.WORLD = {
     "id": "li-hongzhang",
     "canonical_en": "Li Hongzhang",
     "kind": "person",
+    "wikidata": "Q378517",
     "surface_forms": {
      "CN": [
       "Li Hongzhang",
@@ -149895,6 +160617,7 @@ window.WORLD = {
     "id": "marco-polo",
     "canonical_en": "Marco Polo",
     "kind": "person",
+    "wikidata": "Q6101",
     "surface_forms": {
      "CN": [
       "Marco Polo"
@@ -149972,6 +160695,7 @@ window.WORLD = {
     "id": "osman-i",
     "canonical_en": "Osman I",
     "kind": "person",
+    "wikidata": "Q83100",
     "surface_forms": {
      "TR": [
       "Osman Gazi"
@@ -150048,6 +160772,7 @@ window.WORLD = {
     "id": "pancho-villa",
     "canonical_en": "Pancho Villa",
     "kind": "person",
+    "wikidata": "Q192278",
     "surface_forms": {
      "MX": [
       "Francisco Villa",
@@ -150065,6 +160790,33 @@ window.WORLD = {
      ],
      "US": [
       "us-moral-diplomacy-mexico"
+     ]
+    },
+    "lanes": 2,
+    "mentions": 4
+   },
+   {
+    "id": "parameswara",
+    "canonical_en": "Parameswara",
+    "kind": "person",
+    "surface_forms": {
+     "SG": [
+      "Parameswara",
+      "Parameswara (Sumatran noble, founder of Malacca)",
+      "Parameswara, founder of Malacca and self-styled 'Lord of the Strait'"
+     ],
+     "US": [
+      "Parameswara (Sultan Iskander)"
+     ]
+    },
+    "events": {
+     "SG": [
+      "sg-orang-laut-sea-nomads",
+      "sg-parameswara-singapura-to-malacca",
+      "sg-singapura-falsa-demora"
+     ],
+     "US": [
+      "us-malacca-founding"
      ]
     },
     "lanes": 2,
@@ -150125,6 +160877,7 @@ window.WORLD = {
     "id": "reza-shah",
     "canonical_en": "Reza Shah",
     "kind": "person",
+    "wikidata": "Q182921",
     "surface_forms": {
      "IR": [
       "Reza Khan",
@@ -150151,6 +160904,7 @@ window.WORLD = {
     "id": "shang-yang",
     "canonical_en": "Shang Yang",
     "kind": "person",
+    "wikidata": "Q102401155",
     "surface_forms": {
      "CN": [
       "Shang Yang",
@@ -150177,6 +160931,7 @@ window.WORLD = {
     "id": "simon-bolivar",
     "canonical_en": "Simón Bolívar",
     "kind": "person",
+    "wikidata": "Q8605",
     "surface_forms": {
      "CN": [
       "Simón Bolívar"
@@ -150202,6 +160957,7 @@ window.WORLD = {
     "id": "tacitus",
     "canonical_en": "Tacitus",
     "kind": "person",
+    "wikidata": "Q2161",
     "surface_forms": {
      "IN": [
       "Tacitus",
@@ -150228,6 +160984,7 @@ window.WORLD = {
     "id": "thutmose-iii",
     "canonical_en": "Thutmose III",
     "kind": "person",
+    "wikidata": "Q157899",
     "surface_forms": {
      "ET": [
       "Thutmose III"
@@ -150253,6 +161010,7 @@ window.WORLD = {
     "id": "unesco",
     "canonical_en": "UNESCO",
     "kind": "org",
+    "wikidata": "Q7809",
     "surface_forms": {
      "CN": [
       "UNESCO"
@@ -150278,6 +161036,7 @@ window.WORLD = {
     "id": "uthman-ibn-affan",
     "canonical_en": "Uthman ibn Affan",
     "kind": "person",
+    "wikidata": "Q37731",
     "surface_forms": {
      "IN": [
       "Caliph Uthman"
@@ -150329,6 +161088,7 @@ window.WORLD = {
     "id": "yongzheng-emperor",
     "canonical_en": "Yongzheng Emperor",
     "kind": "person",
+    "wikidata": "Q317839",
     "surface_forms": {
      "CN": [
       "Yongzheng Emperor"
@@ -150378,6 +161138,7 @@ window.WORLD = {
     "id": "abu-ubaidah-ibn-al-jarrah",
     "canonical_en": "Abu Ubaidah ibn al-Jarrah",
     "kind": "person",
+    "wikidata": "Q747731",
     "surface_forms": {
      "EG": [
       "Abu Ubayda ibn al-Jarrah"
@@ -150403,6 +161164,7 @@ window.WORLD = {
     "id": "agustin-de-iturbide",
     "canonical_en": "Agustín de Iturbide",
     "kind": "person",
+    "wikidata": "Q49844370",
     "surface_forms": {
      "MX": [
       "Agustín de Iturbide"
@@ -150427,6 +161189,7 @@ window.WORLD = {
     "id": "al-mansur",
     "canonical_en": "al-Mansur",
     "kind": "person",
+    "wikidata": "Q31066",
     "surface_forms": {
      "IR": [
       "Abbasid caliphs Mansur and Mu'tasim",
@@ -150478,6 +161241,7 @@ window.WORLD = {
     "id": "andrew-carnegie",
     "canonical_en": "Andrew Carnegie",
     "kind": "person",
+    "wikidata": "Q484265",
     "surface_forms": {
      "IN": [
       "Andrew Carnegie"
@@ -150601,6 +161365,7 @@ window.WORLD = {
     "id": "aurangzeb",
     "canonical_en": "Aurangzeb",
     "kind": "person",
+    "wikidata": "Q485547",
     "surface_forms": {
      "IN": [
       "Aurangzeb"
@@ -150651,6 +161416,7 @@ window.WORLD = {
     "id": "bartolomeu-dias",
     "canonical_en": "Bartolomeu Dias",
     "kind": "person",
+    "wikidata": "Q130377",
     "surface_forms": {
      "CN": [
       "Bartolomeu Dias"
@@ -150675,6 +161441,7 @@ window.WORLD = {
     "id": "bayezid-i",
     "canonical_en": "Bayezid I",
     "kind": "person",
+    "wikidata": "Q128358",
     "surface_forms": {
      "TR": [
       "Yıldırım Bayezid"
@@ -150699,6 +161466,7 @@ window.WORLD = {
     "id": "belisarius",
     "canonical_en": "Belisarius",
     "kind": "person",
+    "wikidata": "Q21296874",
     "surface_forms": {
      "GR": [
       "Belisarius"
@@ -150772,6 +161540,7 @@ window.WORLD = {
     "id": "carlos-salinas-de-gortari",
     "canonical_en": "Carlos Salinas de Gortari",
     "kind": "person",
+    "wikidata": "Q315633",
     "surface_forms": {
      "MX": [
       "Carlos Salinas de Gortari"
@@ -150893,6 +161662,7 @@ window.WORLD = {
     "id": "claudius",
     "canonical_en": "Claudius",
     "kind": "person",
+    "wikidata": "Q19869364",
     "surface_forms": {
      "MX": [
       "King Claudius"
@@ -150942,6 +161712,7 @@ window.WORLD = {
     "id": "communist-party-of-the-soviet-union",
     "canonical_en": "Communist Party of the Soviet Union",
     "kind": "org",
+    "wikidata": "Q79854",
     "surface_forms": {
      "CN": [
       "Communist Party of the Soviet Union"
@@ -150963,9 +161734,34 @@ window.WORLD = {
     "mentions": 3
    },
    {
+    "id": "community-leaders",
+    "canonical_en": "Community leaders",
+    "kind": "people",
+    "surface_forms": {
+     "GR": [
+      "Community leaders (prokritoi, kotzabasides, elders, dimogerontes)"
+     ],
+     "SG": [
+      "community leaders"
+     ]
+    },
+    "events": {
+     "GR": [
+      "gr-community-institution"
+     ],
+     "SG": [
+      "sg-citizens-consultative-committees",
+      "sg-peoples-association-formed"
+     ]
+    },
+    "lanes": 2,
+    "mentions": 3
+   },
+   {
     "id": "denis-diderot",
     "canonical_en": "Denis Diderot",
     "kind": "person",
+    "wikidata": "Q448",
     "surface_forms": {
      "FR": [
       "Denis Diderot"
@@ -151114,6 +161910,7 @@ window.WORLD = {
     "id": "ferdinand-ii-of-aragon",
     "canonical_en": "Ferdinand II of Aragon",
     "kind": "person",
+    "wikidata": "Q12860",
     "surface_forms": {
      "FR": [
       "Ferdinand II of Aragon",
@@ -151164,6 +161961,7 @@ window.WORLD = {
     "id": "francisco-pizarro",
     "canonical_en": "Francisco Pizarro",
     "kind": "person",
+    "wikidata": "Q44741",
     "surface_forms": {
      "IN": [
       "Francisco Pizarro"
@@ -151188,6 +161986,7 @@ window.WORLD = {
     "id": "franklin-pierce",
     "canonical_en": "Franklin Pierce",
     "kind": "person",
+    "wikidata": "Q12312",
     "surface_forms": {
      "IN": [
       "President Franklin Pierce (implied)"
@@ -151213,6 +162012,7 @@ window.WORLD = {
     "id": "fujiwara-clan",
     "canonical_en": "Fujiwara clan",
     "kind": "dynasty",
+    "wikidata": "Q641628",
     "surface_forms": {
      "JP": [
       "藤原氏 (the Fujiwara clan)"
@@ -151313,6 +162113,7 @@ window.WORLD = {
     "id": "ghassanids",
     "canonical_en": "Ghassanids",
     "kind": "people",
+    "wikidata": "Q733668",
     "surface_forms": {
      "EG": [
       "The Ghassanids"
@@ -151328,6 +162129,31 @@ window.WORLD = {
      "US": [
       "us-pre-islamic-arab-tribes",
       "us-wh1-11-arabia-eve-of-islam"
+     ]
+    },
+    "lanes": 2,
+    "mentions": 3
+   },
+   {
+    "id": "hang-tuah",
+    "canonical_en": "Hang Tuah",
+    "kind": "person",
+    "surface_forms": {
+     "SG": [
+      "Hang Tuah (Malaccan Laksamana, possibly Sea People)",
+      "Hang Tuah (later Malaccan Laksamana)"
+     ],
+     "US": [
+      "Hang Tuah"
+     ]
+    },
+    "events": {
+     "SG": [
+      "sg-orang-laut-sea-nomads",
+      "sg-parameswara-singapura-to-malacca"
+     ],
+     "US": [
+      "us-malacca-golden-age"
      ]
     },
     "lanes": 2,
@@ -151362,6 +162188,7 @@ window.WORLD = {
     "id": "herbert-spencer",
     "canonical_en": "Herbert Spencer",
     "kind": "person",
+    "wikidata": "Q144535",
     "surface_forms": {
      "GR": [
       "Herbert Spencer"
@@ -151386,6 +162213,7 @@ window.WORLD = {
     "id": "hojo-clan",
     "canonical_en": "Hōjō clan",
     "kind": "dynasty",
+    "wikidata": "Q834364",
     "surface_forms": {
      "JP": [
       "北条氏"
@@ -151410,6 +162238,7 @@ window.WORLD = {
     "id": "homo-erectus",
     "canonical_en": "Homo erectus",
     "kind": "other",
+    "wikidata": "Q101362",
     "surface_forms": {
      "ET": [
       "Homo erectus"
@@ -151425,6 +162254,32 @@ window.WORLD = {
      "US": [
       "us-evolution-homo-erectus-care",
       "us-stone-tool-technology"
+     ]
+    },
+    "lanes": 2,
+    "mentions": 3
+   },
+   {
+    "id": "hugo-grotius",
+    "canonical_en": "Hugo Grotius",
+    "kind": "person",
+    "wikidata": "Q154959",
+    "surface_forms": {
+     "CN": [
+      "Hugo Grotius"
+     ],
+     "SG": [
+      "Hugo Grotius (Hugo de Groot), Dutch lawyer and humanist",
+      "Hugo Grotius, custodian of Matelieff's papers"
+     ]
+    },
+    "events": {
+     "CN": [
+      "cn-westphalia-international-law"
+     ],
+     "SG": [
+      "sg-matelieff-rendezvous-shortlist",
+      "sg-santa-catarina-incident"
      ]
     },
     "lanes": 2,
@@ -151458,6 +162313,7 @@ window.WORLD = {
     "id": "isabella-i-of-castile",
     "canonical_en": "Isabella I of Castile",
     "kind": "person",
+    "wikidata": "Q45859",
     "surface_forms": {
      "FR": [
       "Isabella I of Castile",
@@ -151483,6 +162339,7 @@ window.WORLD = {
     "id": "james-ii-of-england",
     "canonical_en": "James II of England",
     "kind": "person",
+    "wikidata": "Q126188",
     "surface_forms": {
      "FR": [
       "James II"
@@ -151532,6 +162389,7 @@ window.WORLD = {
     "id": "jefferson-davis",
     "canonical_en": "Jefferson Davis",
     "kind": "person",
+    "wikidata": "Q162269",
     "surface_forms": {
      "ET": [
       "Jefferson Davis"
@@ -151556,6 +162414,7 @@ window.WORLD = {
     "id": "jules-ferry",
     "canonical_en": "Jules Ferry",
     "kind": "person",
+    "wikidata": "Q959708",
     "surface_forms": {
      "FR": [
       "Jules Ferry"
@@ -151580,6 +162439,7 @@ window.WORLD = {
     "id": "kwame-nkrumah",
     "canonical_en": "Kwame Nkrumah",
     "kind": "person",
+    "wikidata": "Q8620",
     "surface_forms": {
      "ET": [
       "Kwame Nkrumah"
@@ -151604,6 +162464,7 @@ window.WORLD = {
     "id": "lakhmids",
     "canonical_en": "Lakhmids",
     "kind": "people",
+    "wikidata": "Q943191",
     "surface_forms": {
      "EG": [
       "The Lakhmids of al-Hira"
@@ -151628,6 +162489,7 @@ window.WORLD = {
     "id": "lazaro-cardenas",
     "canonical_en": "Lázaro Cárdenas",
     "kind": "person",
+    "wikidata": "Q296718",
     "surface_forms": {
      "MX": [
       "Lázaro Cárdenas"
@@ -151652,6 +162514,7 @@ window.WORLD = {
     "id": "lech-wa-esa",
     "canonical_en": "Lech Wałęsa",
     "kind": "person",
+    "wikidata": "Q444",
     "surface_forms": {
      "SG": [
       "Lech Wałęsa"
@@ -151724,6 +162587,7 @@ window.WORLD = {
     "id": "liu-shaoqi",
     "canonical_en": "Liu Shaoqi",
     "kind": "person",
+    "wikidata": "Q16988",
     "surface_forms": {
      "IN": [
       "Liu Shaoqi"
@@ -151748,6 +162612,7 @@ window.WORLD = {
     "id": "louis-ix-of-france",
     "canonical_en": "Louis IX of France",
     "kind": "person",
+    "wikidata": "Q346",
     "surface_forms": {
      "EG": [
       "Louis IX of France"
@@ -151799,6 +162664,7 @@ window.WORLD = {
     "id": "mehmed-i",
     "canonical_en": "Mehmed I",
     "kind": "person",
+    "wikidata": "Q168769",
     "surface_forms": {
      "TR": [
       "I. Mehmet (Çelebi Mehmet)",
@@ -151849,6 +162715,7 @@ window.WORLD = {
     "id": "mencius",
     "canonical_en": "Mencius",
     "kind": "person",
+    "wikidata": "Q188903",
     "surface_forms": {
      "CN": [
       "Mencius"
@@ -151873,6 +162740,7 @@ window.WORLD = {
     "id": "minamoto-no-yoritomo",
     "canonical_en": "Minamoto no Yoritomo",
     "kind": "person",
+    "wikidata": "Q242800",
     "surface_forms": {
      "CN": [
       "Minamoto no Yoritomo"
@@ -151921,6 +162789,7 @@ window.WORLD = {
     "id": "national-liberation-front",
     "canonical_en": "National Liberation Front",
     "kind": "org",
+    "wikidata": "Q204543",
     "surface_forms": {
      "CN": [
       "National Liberation Front (FLN)"
@@ -151994,6 +162863,31 @@ window.WORLD = {
     "mentions": 3
    },
    {
+    "id": "netherlands",
+    "canonical_en": "Netherlands",
+    "kind": "state",
+    "wikidata": "Q29999",
+    "surface_forms": {
+     "SG": [
+      "Netherlands"
+     ],
+     "US": [
+      "Netherlands"
+     ]
+    },
+    "events": {
+     "SG": [
+      "sg-anglo-dutch-treaty-1824"
+     ],
+     "US": [
+      "us-wh-eu-formation-expansion",
+      "us-wh-nato-formation-western-bloc"
+     ]
+    },
+    "lanes": 2,
+    "mentions": 3
+   },
+   {
     "id": "nobles",
     "canonical_en": "nobles",
     "kind": "people",
@@ -152023,6 +162917,7 @@ window.WORLD = {
     "id": "oda-nobunaga",
     "canonical_en": "Oda Nobunaga",
     "kind": "person",
+    "wikidata": "Q171411",
     "surface_forms": {
      "JP": [
       "Oda Nobunaga",
@@ -152048,6 +162943,7 @@ window.WORLD = {
     "id": "okuma-shigenobu",
     "canonical_en": "Ōkuma Shigenobu",
     "kind": "person",
+    "wikidata": "Q243141",
     "surface_forms": {
      "JP": [
       "Ōkuma Shigenobu"
@@ -152196,6 +163092,7 @@ window.WORLD = {
     "id": "pontiac",
     "canonical_en": "Pontiac",
     "kind": "person",
+    "wikidata": "Q847596",
     "surface_forms": {
      "IN": [
       "Chief Pontiac"
@@ -152244,6 +163141,7 @@ window.WORLD = {
     "id": "prussia",
     "canonical_en": "Prussia",
     "kind": "state",
+    "wikidata": "Q38872",
     "surface_forms": {
      "TR": [
       "Prusya"
@@ -152268,6 +163166,7 @@ window.WORLD = {
     "id": "qianlong-emperor",
     "canonical_en": "Qianlong Emperor",
     "kind": "person",
+    "wikidata": "Q19133",
     "surface_forms": {
      "CN": [
       "Qianlong Emperor"
@@ -152316,6 +163215,7 @@ window.WORLD = {
     "id": "ramesses-ii",
     "canonical_en": "Ramesses II",
     "kind": "person",
+    "wikidata": "Q1523",
     "surface_forms": {
      "GR": [
       "Ramesses II of Egypt (User-Maat-Re-Setep-En-Re)"
@@ -152364,6 +163264,7 @@ window.WORLD = {
     "id": "robert-schuman",
     "canonical_en": "Robert Schuman",
     "kind": "person",
+    "wikidata": "Q15981",
     "surface_forms": {
      "FR": [
       "Robert Schuman"
@@ -152388,6 +163289,7 @@ window.WORLD = {
     "id": "shajar-al-durr",
     "canonical_en": "Shajar al-Durr",
     "kind": "person",
+    "wikidata": "Q464920",
     "surface_forms": {
      "EG": [
       "Shajar al-Durr"
@@ -152412,6 +163314,7 @@ window.WORLD = {
     "id": "sophronius-of-jerusalem",
     "canonical_en": "Sophronius of Jerusalem",
     "kind": "person",
+    "wikidata": "Q317773",
     "surface_forms": {
      "EG": [
       "Patriarch Sophronius",
@@ -152437,6 +163340,7 @@ window.WORLD = {
     "id": "theodosius-i",
     "canonical_en": "Theodosius I",
     "kind": "person",
+    "wikidata": "Q46696",
     "surface_forms": {
      "GR": [
       "Θεοδόσιος Α' (Theodosius I)",
@@ -152512,6 +163416,7 @@ window.WORLD = {
     "id": "vicente-guerrero",
     "canonical_en": "Vicente Guerrero",
     "kind": "person",
+    "wikidata": "Q315618",
     "surface_forms": {
      "MX": [
       "Vicente Guerrero"
@@ -152563,6 +163468,7 @@ window.WORLD = {
     "id": "victoriano-huerta",
     "canonical_en": "Victoriano Huerta",
     "kind": "person",
+    "wikidata": "Q299168",
     "surface_forms": {
      "MX": [
       "Victoriano Huerta"
@@ -152657,30 +163563,6 @@ window.WORLD = {
     "mentions": 3
    },
    {
-    "id": "world-bank",
-    "canonical_en": "World Bank",
-    "kind": "org",
-    "surface_forms": {
-     "CN": [
-      "World Bank"
-     ],
-     "US": [
-      "World Bank"
-     ]
-    },
-    "events": {
-     "CN": [
-      "cn-bretton-woods-institutions"
-     ],
-     "US": [
-      "us-wh-cochabamba-water-war",
-      "us-wh-global-north-south-resource-curse"
-     ]
-    },
-    "lanes": 2,
-    "mentions": 3
-   },
-   {
     "id": "yangban",
     "canonical_en": "yangban",
     "kind": "people",
@@ -152710,6 +163592,7 @@ window.WORLD = {
     "id": "yazid-i",
     "canonical_en": "Yazid I",
     "kind": "person",
+    "wikidata": "Q217442",
     "surface_forms": {
      "IR": [
       "Yazid ibn Muawiya"
@@ -152758,6 +163641,7 @@ window.WORLD = {
     "id": "yi-sun-sin",
     "canonical_en": "Yi Sun-sin",
     "kind": "person",
+    "wikidata": "Q50184",
     "surface_forms": {
      "CN": [
       "Yi Sun-sin"
@@ -152854,6 +163738,7 @@ window.WORLD = {
     "id": "abd-al-malik-ibn-marwan",
     "canonical_en": "Abd al-Malik ibn Marwan",
     "kind": "person",
+    "wikidata": "Q36788",
     "surface_forms": {
      "EG": [
       "Abd al-Malik ibn Marwan"
@@ -152923,6 +163808,7 @@ window.WORLD = {
     "id": "aeschylus",
     "canonical_en": "Aeschylus",
     "kind": "person",
+    "wikidata": "Q40939",
     "surface_forms": {
      "GR": [
       "Αισχύλος"
@@ -152943,9 +163829,34 @@ window.WORLD = {
     "mentions": 2
    },
    {
+    "id": "afonso-de-albuquerque",
+    "canonical_en": "Afonso de Albuquerque",
+    "kind": "person",
+    "wikidata": "Q204397",
+    "surface_forms": {
+     "SG": [
+      "Alfonso de Albuquerque, Portuguese governor and author of the Comentários"
+     ],
+     "US": [
+      "Afonso de Albuquerque"
+     ]
+    },
+    "events": {
+     "SG": [
+      "sg-singapura-falsa-demora"
+     ],
+     "US": [
+      "us-portuguese-conquest-malacca"
+     ]
+    },
+    "lanes": 2,
+    "mentions": 2
+   },
+   {
     "id": "agamemnon",
     "canonical_en": "Agamemnon",
     "kind": "person",
+    "wikidata": "Q514891",
     "surface_forms": {
      "MX": [
       "Agamenón"
@@ -152969,6 +163880,7 @@ window.WORLD = {
     "id": "ahmose-i",
     "canonical_en": "Ahmose I",
     "kind": "person",
+    "wikidata": "Q7222",
     "surface_forms": {
      "EG": [
       "King Ahmose"
@@ -152992,6 +163904,7 @@ window.WORLD = {
     "id": "ahura-mazda",
     "canonical_en": "Ahura Mazda",
     "kind": "deity",
+    "wikidata": "Q179575",
     "surface_forms": {
      "IR": [
       "Ahura Mazda"
@@ -153015,6 +163928,7 @@ window.WORLD = {
     "id": "akkadians",
     "canonical_en": "Akkadians",
     "kind": "people",
+    "wikidata": "Q4029560",
     "surface_forms": {
      "EG": [
       "The Akkadians"
@@ -153061,6 +163975,7 @@ window.WORLD = {
     "id": "al-kamil",
     "canonical_en": "Al-Kamil",
     "kind": "person",
+    "wikidata": "Q293464",
     "surface_forms": {
      "JP": [
       "アル・カーミル (al-Kamil)"
@@ -153084,6 +163999,7 @@ window.WORLD = {
     "id": "al-qaeda",
     "canonical_en": "Al-Qaeda",
     "kind": "org",
+    "wikidata": "Q34490",
     "surface_forms": {
      "FR": [
       "Al-Qaeda (Osama bin Laden)"
@@ -153131,6 +164047,7 @@ window.WORLD = {
     "id": "alcibiades",
     "canonical_en": "Alcibiades",
     "kind": "person",
+    "wikidata": "Q187982",
     "surface_forms": {
      "FR": [
       "Alcibiades"
@@ -153154,6 +164071,7 @@ window.WORLD = {
     "id": "alexander-graham-bell",
     "canonical_en": "Alexander Graham Bell",
     "kind": "person",
+    "wikidata": "Q34286",
     "surface_forms": {
      "CN": [
       "Alexander Graham Bell"
@@ -153177,6 +164095,7 @@ window.WORLD = {
     "id": "alexander-i-of-russia",
     "canonical_en": "Alexander I of Russia",
     "kind": "person",
+    "wikidata": "Q15193",
     "surface_forms": {
      "ET": [
       "Tsar Alexander I"
@@ -153200,6 +164119,7 @@ window.WORLD = {
     "id": "alexander-kerensky",
     "canonical_en": "Alexander Kerensky",
     "kind": "person",
+    "wikidata": "Q48211",
     "surface_forms": {
      "GR": [
       "Alexander Kerensky"
@@ -153270,6 +164190,7 @@ window.WORLD = {
     "id": "ammar-ibn-yasir",
     "canonical_en": "Ammar ibn Yasir",
     "kind": "person",
+    "wikidata": "Q1110653",
     "surface_forms": {
      "EG": [
       "Ammar ibn Yasir"
@@ -153293,6 +164214,7 @@ window.WORLD = {
     "id": "amorites",
     "canonical_en": "Amorites",
     "kind": "people",
+    "wikidata": "Q203507",
     "surface_forms": {
      "IN": [
       "Amorites"
@@ -153316,6 +164238,7 @@ window.WORLD = {
     "id": "an-lushan",
     "canonical_en": "An Lushan",
     "kind": "person",
+    "wikidata": "Q360559",
     "surface_forms": {
      "CN": [
       "An Lushan"
@@ -153339,6 +164262,7 @@ window.WORLD = {
     "id": "andreas-vesalius",
     "canonical_en": "Andreas Vesalius",
     "kind": "person",
+    "wikidata": "Q170267",
     "surface_forms": {
      "GR": [
       "Vesalius"
@@ -153362,6 +164286,7 @@ window.WORLD = {
     "id": "annie-besant",
     "canonical_en": "Annie Besant",
     "kind": "person",
+    "wikidata": "Q464318",
     "surface_forms": {
      "IN": [
       "Annie Besant"
@@ -153385,6 +164310,7 @@ window.WORLD = {
     "id": "antonio-lopez-de-santa-anna",
     "canonical_en": "Antonio López de Santa Anna",
     "kind": "person",
+    "wikidata": "Q189145",
     "surface_forms": {
      "MX": [
       "Antonio López de Santa Anna"
@@ -153432,6 +164358,7 @@ window.WORLD = {
     "id": "archimedes",
     "canonical_en": "Archimedes",
     "kind": "person",
+    "wikidata": "Q776475",
     "surface_forms": {
      "CN": [
       "Archimedes"
@@ -153455,6 +164382,7 @@ window.WORLD = {
     "id": "aristarchus-of-samos",
     "canonical_en": "Aristarchus of Samos",
     "kind": "person",
+    "wikidata": "Q140188",
     "surface_forms": {
      "EG": [
       "Aristarchus"
@@ -153501,6 +164429,7 @@ window.WORLD = {
     "id": "aristophanes",
     "canonical_en": "Aristophanes",
     "kind": "person",
+    "wikidata": "Q43353",
     "surface_forms": {
      "GR": [
       "Αριστοφάνης"
@@ -153524,6 +164453,7 @@ window.WORLD = {
     "id": "arthur-balfour",
     "canonical_en": "Arthur Balfour",
     "kind": "person",
+    "wikidata": "Q19008",
     "surface_forms": {
      "EG": [
       "Arthur James Balfour"
@@ -153571,6 +164501,7 @@ window.WORLD = {
     "id": "atahualpa",
     "canonical_en": "Atahualpa",
     "kind": "person",
+    "wikidata": "Q179577",
     "surface_forms": {
      "IN": [
       "Atahualpa"
@@ -153594,6 +164525,7 @@ window.WORLD = {
     "id": "auguste-comte",
     "canonical_en": "Auguste Comte",
     "kind": "person",
+    "wikidata": "Q12718",
     "surface_forms": {
      "FR": [
       "Auguste Comte"
@@ -153608,6 +164540,30 @@ window.WORLD = {
      ],
      "GR": [
       "gr-philosophical-ideologies-19th"
+     ]
+    },
+    "lanes": 2,
+    "mentions": 2
+   },
+   {
+    "id": "australia",
+    "canonical_en": "Australia",
+    "kind": "state",
+    "wikidata": "Q408",
+    "surface_forms": {
+     "SG": [
+      "Australia"
+     ],
+     "TR": [
+      "Avustralya"
+     ]
+    },
+    "events": {
+     "SG": [
+      "sg-fpda-1971"
+     ],
+     "TR": [
+      "tr-montreux-convention"
      ]
     },
     "lanes": 2,
@@ -153641,6 +164597,7 @@ window.WORLD = {
     "id": "averroes",
     "canonical_en": "Averroes",
     "kind": "person",
+    "wikidata": "Q39837",
     "surface_forms": {
      "TR": [
       "İbn-i Rüşd"
@@ -153664,6 +164621,7 @@ window.WORLD = {
     "id": "avicenna",
     "canonical_en": "Avicenna",
     "kind": "person",
+    "wikidata": "Q110909558",
     "surface_forms": {
      "IN": [
       "Ibn Sina (Avicenna)"
@@ -153687,6 +164645,7 @@ window.WORLD = {
     "id": "aztec-empire",
     "canonical_en": "Aztec Empire",
     "kind": "state",
+    "wikidata": "Q2608489",
     "surface_forms": {
      "JP": [
       "Aztec Empire"
@@ -153733,6 +164692,7 @@ window.WORLD = {
     "id": "bal-gangadhar-tilak",
     "canonical_en": "Bal Gangadhar Tilak",
     "kind": "person",
+    "wikidata": "Q312555",
     "surface_forms": {
      "CN": [
       "Bal Gangadhar Tilak"
@@ -153776,6 +164736,30 @@ window.WORLD = {
     "mentions": 2
    },
    {
+    "id": "barack-obama",
+    "canonical_en": "Barack Obama",
+    "kind": "person",
+    "wikidata": "Q76",
+    "surface_forms": {
+     "SG": [
+      "Barack Obama (President of the United States)"
+     ],
+     "US": [
+      "Barack Obama"
+     ]
+    },
+    "events": {
+     "SG": [
+      "sg-apec-2009-singapore"
+     ],
+     "US": [
+      "us-obama-election-and-aca"
+     ]
+    },
+    "lanes": 2,
+    "mentions": 2
+   },
+   {
     "id": "bernal-diaz-del-castillo",
     "canonical_en": "Bernal Díaz del Castillo",
     "kind": "person",
@@ -153802,6 +164786,7 @@ window.WORLD = {
     "id": "bernard-of-clairvaux",
     "canonical_en": "Bernard of Clairvaux",
     "kind": "person",
+    "wikidata": "Q188411",
     "surface_forms": {
      "FR": [
       "Bernard de Clairvaux (1090-1153), Cistercian monk and abbot of Clairvaux"
@@ -153871,6 +164856,7 @@ window.WORLD = {
     "id": "boris-yeltsin",
     "canonical_en": "Boris Yeltsin",
     "kind": "person",
+    "wikidata": "Q34453",
     "surface_forms": {
      "CN": [
       "Boris Yeltsin"
@@ -153938,52 +164924,6 @@ window.WORLD = {
     "mentions": 2
    },
    {
-    "id": "british-colonial-government",
-    "canonical_en": "British colonial government",
-    "kind": "org",
-    "surface_forms": {
-     "SG": [
-      "British colonial government"
-     ],
-     "US": [
-      "British colonial government"
-     ]
-    },
-    "events": {
-     "SG": [
-      "sg-malayan-union-inauguration"
-     ],
-     "US": [
-      "us-gandhi-salt-march-1930"
-     ]
-    },
-    "lanes": 2,
-    "mentions": 2
-   },
-   {
-    "id": "british-crown",
-    "canonical_en": "British Crown",
-    "kind": "org",
-    "surface_forms": {
-     "IN": [
-      "British Crown"
-     ],
-     "JP": [
-      "the British Crown"
-     ]
-    },
-    "events": {
-     "IN": [
-      "in-waitangi-maori-wars"
-     ],
-     "JP": [
-      "jp-indo-daihanran"
-     ]
-    },
-    "lanes": 2,
-    "mentions": 2
-   },
-   {
     "id": "british-mandate-for-palestine",
     "canonical_en": "British Mandate for Palestine",
     "kind": "state",
@@ -154034,6 +164974,7 @@ window.WORLD = {
     "id": "buzz-aldrin",
     "canonical_en": "Buzz Aldrin",
     "kind": "person",
+    "wikidata": "Q2252",
     "surface_forms": {
      "GR": [
       "Buzz Aldrin"
@@ -154103,6 +165044,7 @@ window.WORLD = {
     "id": "cambyses-ii",
     "canonical_en": "Cambyses II",
     "kind": "person",
+    "wikidata": "Q182483",
     "surface_forms": {
      "GR": [
       "Cambyses"
@@ -154149,6 +165091,7 @@ window.WORLD = {
     "id": "chandragupta-maurya",
     "canonical_en": "Chandragupta Maurya",
     "kind": "person",
+    "wikidata": "Q188541",
     "surface_forms": {
      "IN": [
       "Chandragupta Maurya"
@@ -154195,6 +165138,7 @@ window.WORLD = {
     "id": "charles-fourier",
     "canonical_en": "Charles Fourier",
     "kind": "person",
+    "wikidata": "Q181707",
     "surface_forms": {
      "CN": [
       "Charles Fourier"
@@ -154239,9 +165183,33 @@ window.WORLD = {
     "mentions": 2
    },
    {
+    "id": "charles-john-canning",
+    "canonical_en": "Charles John Canning",
+    "kind": "person",
+    "surface_forms": {
+     "IN": [
+      "Governor General Canning"
+     ],
+     "SG": [
+      "Viscount Charles John Canning (Governor-General and later first Viceroy of India, 1856–1862, after whom the fort was named)"
+     ]
+    },
+    "events": {
+     "IN": [
+      "in-1857-repression"
+     ],
+     "SG": [
+      "sg-fort-canning-construction-1859"
+     ]
+    },
+    "lanes": 2,
+    "mentions": 2
+   },
+   {
     "id": "charles-the-bald",
     "canonical_en": "Charles the Bald",
     "kind": "person",
+    "wikidata": "Q71231",
     "surface_forms": {
      "GR": [
       "Charles the Bald"
@@ -154265,6 +165233,7 @@ window.WORLD = {
     "id": "charles-v",
     "canonical_en": "Charles V",
     "kind": "person",
+    "wikidata": "Q32500",
     "surface_forms": {
      "GR": [
       "Κάρολος Ε΄"
@@ -154405,6 +165374,7 @@ window.WORLD = {
     "id": "cleisthenes",
     "canonical_en": "Cleisthenes",
     "kind": "person",
+    "wikidata": "Q3026581",
     "surface_forms": {
      "GR": [
       "Κλεισθένης"
@@ -154452,6 +165422,7 @@ window.WORLD = {
     "id": "clovis-i",
     "canonical_en": "Clovis I",
     "kind": "person",
+    "wikidata": "Q82339",
     "surface_forms": {
      "FR": [
       "Clovis"
@@ -154522,6 +165493,7 @@ window.WORLD = {
     "id": "communist-international",
     "canonical_en": "Communist International",
     "kind": "org",
+    "wikidata": "Q163931",
     "surface_forms": {
      "CN": [
       "Comintern representatives"
@@ -154708,6 +165680,7 @@ window.WORLD = {
     "id": "david-ben-gurion",
     "canonical_en": "David Ben-Gurion",
     "kind": "person",
+    "wikidata": "Q37610",
     "surface_forms": {
      "FR": [
       "David Ben-Gurion"
@@ -154755,6 +165728,7 @@ window.WORLD = {
     "id": "djoser",
     "canonical_en": "Djoser",
     "kind": "person",
+    "wikidata": "Q174367",
     "surface_forms": {
      "EG": [
       "King Djoser"
@@ -154802,6 +165776,7 @@ window.WORLD = {
     "id": "dorians",
     "canonical_en": "Dorians",
     "kind": "people",
+    "wikidata": "Q203711",
     "surface_forms": {
      "GR": [
       "Δωριείς"
@@ -154825,6 +165800,7 @@ window.WORLD = {
     "id": "du-fu",
     "canonical_en": "Du Fu",
     "kind": "person",
+    "wikidata": "Q33772",
     "surface_forms": {
      "CN": [
       "Du Fu"
@@ -154942,6 +165918,7 @@ window.WORLD = {
     "id": "einhard",
     "canonical_en": "Einhard",
     "kind": "person",
+    "wikidata": "Q154526",
     "surface_forms": {
      "GR": [
       "Εγινάρδος (Einhard)"
@@ -154965,6 +165942,7 @@ window.WORLD = {
     "id": "el-greco",
     "canonical_en": "El Greco",
     "kind": "person",
+    "wikidata": "Q301",
     "surface_forms": {
      "GR": [
       "Domenikos Theotokopoulos (El Greco)"
@@ -155035,6 +166013,7 @@ window.WORLD = {
     "id": "erwin-rommel",
     "canonical_en": "Erwin Rommel",
     "kind": "person",
+    "wikidata": "Q14060",
     "surface_forms": {
      "EG": [
       "Erwin Rommel"
@@ -155082,6 +166061,7 @@ window.WORLD = {
     "id": "european-central-bank",
     "canonical_en": "European Central Bank",
     "kind": "org",
+    "wikidata": "Q8901",
     "surface_forms": {
      "FR": [
       "European Central Bank"
@@ -155128,6 +166108,7 @@ window.WORLD = {
     "id": "eusebius-of-caesarea",
     "canonical_en": "Eusebius of Caesarea",
     "kind": "person",
+    "wikidata": "Q142999",
     "surface_forms": {
      "GR": [
       "Ευσέβιος Καισαρείας (Eusebius of Caesarea)"
@@ -155151,6 +166132,7 @@ window.WORLD = {
     "id": "faisal-i-of-iraq",
     "canonical_en": "Faisal I of Iraq",
     "kind": "person",
+    "wikidata": "Q212486",
     "surface_forms": {
      "EG": [
       "Prince Faisal bin Hussein"
@@ -155220,6 +166202,7 @@ window.WORLD = {
     "id": "francis-bacon",
     "canonical_en": "Francis Bacon",
     "kind": "person",
+    "wikidata": "Q154340",
     "surface_forms": {
      "GR": [
       "Francis Bacon"
@@ -155360,6 +166343,7 @@ window.WORLD = {
     "id": "gaius-gracchus",
     "canonical_en": "Gaius Gracchus",
     "kind": "person",
+    "wikidata": "Q297183",
     "surface_forms": {
      "GR": [
       "Gaius Gracchus"
@@ -155383,6 +166367,7 @@ window.WORLD = {
     "id": "galen",
     "canonical_en": "Galen",
     "kind": "person",
+    "wikidata": "Q56291953",
     "surface_forms": {
      "GR": [
       "Γαληνός (Galen)"
@@ -155406,6 +166391,7 @@ window.WORLD = {
     "id": "geoffrey-chaucer",
     "canonical_en": "Geoffrey Chaucer",
     "kind": "person",
+    "wikidata": "Q5683",
     "surface_forms": {
      "MX": [
       "Geoffrey Chaucer"
@@ -155453,6 +166439,7 @@ window.WORLD = {
     "id": "george-macartney",
     "canonical_en": "George Macartney",
     "kind": "person",
+    "wikidata": "Q107349942",
     "surface_forms": {
      "JP": [
       "the envoy Macartney"
@@ -155523,6 +166510,7 @@ window.WORLD = {
     "id": "goths",
     "canonical_en": "Goths",
     "kind": "people",
+    "wikidata": "Q42193",
     "surface_forms": {
      "GR": [
       "Γότθοι (Goths)"
@@ -155638,6 +166626,7 @@ window.WORLD = {
     "id": "henry-iv-of-france",
     "canonical_en": "Henry IV of France",
     "kind": "person",
+    "wikidata": "Q936976",
     "surface_forms": {
      "FR": [
       "Henry IV of France"
@@ -155684,6 +166673,7 @@ window.WORLD = {
     "id": "hermann-goring",
     "canonical_en": "Hermann Göring",
     "kind": "person",
+    "wikidata": "Q47906",
     "surface_forms": {
      "ET": [
       "Hermann Göring"
@@ -155730,6 +166720,7 @@ window.WORLD = {
     "id": "hippocrates",
     "canonical_en": "Hippocrates",
     "kind": "person",
+    "wikidata": "Q5264",
     "surface_forms": {
      "ET": [
       "Hippocrates"
@@ -155800,6 +166791,7 @@ window.WORLD = {
     "id": "homo-habilis",
     "canonical_en": "Homo habilis",
     "kind": "other",
+    "wikidata": "Q101373",
     "surface_forms": {
      "ET": [
       "Homo habilis"
@@ -155823,6 +166815,7 @@ window.WORLD = {
     "id": "hong-xiuquan",
     "canonical_en": "Hong Xiuquan",
     "kind": "person",
+    "wikidata": "Q334732",
     "surface_forms": {
      "CN": [
       "Hong Xiuquan"
@@ -155846,6 +166839,7 @@ window.WORLD = {
     "id": "honorius",
     "canonical_en": "Honorius",
     "kind": "person",
+    "wikidata": "Q21155553",
     "surface_forms": {
      "GR": [
       "Ονώριος (Honorius)"
@@ -155917,6 +166911,7 @@ window.WORLD = {
     "id": "horus",
     "canonical_en": "Horus",
     "kind": "deity",
+    "wikidata": "Q3140875",
     "surface_forms": {
      "MX": [
       "Horus"
@@ -155940,6 +166935,7 @@ window.WORLD = {
     "id": "hosni-mubarak",
     "canonical_en": "Hosni Mubarak",
     "kind": "person",
+    "wikidata": "Q34105",
     "surface_forms": {
      "EG": [
       "President Hosni Mubarak"
@@ -155963,6 +166959,7 @@ window.WORLD = {
     "id": "huldrych-zwingli",
     "canonical_en": "Huldrych Zwingli",
     "kind": "person",
+    "wikidata": "Q123034",
     "surface_forms": {
      "IN": [
       "Ulrich Zwingli"
@@ -156009,6 +167006,7 @@ window.WORLD = {
     "id": "ibrahim-pasha",
     "canonical_en": "Ibrahim Pasha",
     "kind": "person",
+    "wikidata": "Q47319755",
     "surface_forms": {
      "GR": [
       "Ibrahim Pasha"
@@ -156032,6 +167030,7 @@ window.WORLD = {
     "id": "imhotep",
     "canonical_en": "Imhotep",
     "kind": "person",
+    "wikidata": "Q936278",
     "surface_forms": {
      "EG": [
       "Imhotep"
@@ -156055,6 +167054,7 @@ window.WORLD = {
     "id": "immanuel-kant",
     "canonical_en": "Immanuel Kant",
     "kind": "person",
+    "wikidata": "Q9312",
     "surface_forms": {
      "CN": [
       "Immanuel Kant"
@@ -156101,6 +167101,7 @@ window.WORLD = {
     "id": "inca-empire",
     "canonical_en": "Inca Empire",
     "kind": "state",
+    "wikidata": "Q28573",
     "surface_forms": {
      "JP": [
       "Inca Empire"
@@ -156309,6 +167310,7 @@ window.WORLD = {
     "id": "james-k-polk",
     "canonical_en": "James K. Polk",
     "kind": "person",
+    "wikidata": "Q11891",
     "surface_forms": {
      "MX": [
       "James K. Polk"
@@ -156355,6 +167357,7 @@ window.WORLD = {
     "id": "jean-monnet",
     "canonical_en": "Jean Monnet",
     "kind": "person",
+    "wikidata": "Q3173579",
     "surface_forms": {
      "FR": [
       "Jean Monnet"
@@ -156424,6 +167427,7 @@ window.WORLD = {
     "id": "joan-of-arc",
     "canonical_en": "Joan of Arc",
     "kind": "person",
+    "wikidata": "Q7226",
     "surface_forms": {
      "CN": [
       "Joan of Arc"
@@ -156471,6 +167475,7 @@ window.WORLD = {
     "id": "johannes-kepler",
     "canonical_en": "Johannes Kepler",
     "kind": "person",
+    "wikidata": "Q8963",
     "surface_forms": {
      "IN": [
       "Johannes Kepler"
@@ -156541,6 +167546,7 @@ window.WORLD = {
     "id": "john-stuart-mill",
     "canonical_en": "John Stuart Mill",
     "kind": "person",
+    "wikidata": "Q50020",
     "surface_forms": {
      "GR": [
       "John Stuart Mill"
@@ -156564,6 +167570,7 @@ window.WORLD = {
     "id": "john-vi-kantakouzenos",
     "canonical_en": "John VI Kantakouzenos",
     "kind": "person",
+    "wikidata": "Q37084",
     "surface_forms": {
      "GR": [
       "John VI Kantakouzenos"
@@ -156587,6 +167594,7 @@ window.WORLD = {
     "id": "john-wilkes-booth",
     "canonical_en": "John Wilkes Booth",
     "kind": "person",
+    "wikidata": "Q180914",
     "surface_forms": {
      "ET": [
       "John Wilkes Booth"
@@ -156610,6 +167618,7 @@ window.WORLD = {
     "id": "jomo-kenyatta",
     "canonical_en": "Jomo Kenyatta",
     "kind": "person",
+    "wikidata": "Q173563",
     "surface_forms": {
      "ET": [
       "Jomo Kenyatta"
@@ -156633,6 +167642,7 @@ window.WORLD = {
     "id": "jose-de-san-martin",
     "canonical_en": "José de San Martín",
     "kind": "person",
+    "wikidata": "Q134160",
     "surface_forms": {
      "CN": [
       "José de San Martín"
@@ -156679,6 +167689,7 @@ window.WORLD = {
     "id": "jose-marti",
     "canonical_en": "José Martí",
     "kind": "person",
+    "wikidata": "Q103285",
     "surface_forms": {
      "MX": [
       "José Martí"
@@ -156702,6 +167713,7 @@ window.WORLD = {
     "id": "joseph-goebbels",
     "canonical_en": "Joseph Goebbels",
     "kind": "person",
+    "wikidata": "Q41749",
     "surface_forms": {
      "GR": [
       "Γκέμπελς"
@@ -156725,6 +167737,7 @@ window.WORLD = {
     "id": "king-wu-of-zhou",
     "canonical_en": "King Wu of Zhou",
     "kind": "person",
+    "wikidata": "Q1061289",
     "surface_forms": {
      "CN": [
       "King Wu of Zhou"
@@ -156796,6 +167809,7 @@ window.WORLD = {
     "id": "konrad-adenauer",
     "canonical_en": "Konrad Adenauer",
     "kind": "person",
+    "wikidata": "Q2492",
     "surface_forms": {
      "FR": [
       "Konrad Adenauer"
@@ -156865,6 +167879,7 @@ window.WORLD = {
     "id": "lafayette",
     "canonical_en": "Lafayette",
     "kind": "person",
+    "wikidata": "Q638187",
     "surface_forms": {
      "JP": [
       "Lafayette"
@@ -156888,6 +167903,7 @@ window.WORLD = {
     "id": "laozi",
     "canonical_en": "Laozi",
     "kind": "person",
+    "wikidata": "Q9333",
     "surface_forms": {
      "CN": [
       "Laozi"
@@ -156911,6 +167927,7 @@ window.WORLD = {
     "id": "leonidas-i",
     "canonical_en": "Leonidas I",
     "kind": "person",
+    "wikidata": "Q44228",
     "surface_forms": {
      "GR": [
       "Λεωνίδας"
@@ -156982,6 +167999,7 @@ window.WORLD = {
     "id": "lothair-i",
     "canonical_en": "Lothair I",
     "kind": "person",
+    "wikidata": "Q150735",
     "surface_forms": {
      "GR": [
       "Lothair"
@@ -157005,6 +168023,7 @@ window.WORLD = {
     "id": "louis-the-german",
     "canonical_en": "Louis the German",
     "kind": "person",
+    "wikidata": "Q152463",
     "surface_forms": {
      "GR": [
       "Louis the German"
@@ -157097,6 +168116,7 @@ window.WORLD = {
     "id": "makarios-iii",
     "canonical_en": "Makarios III",
     "kind": "person",
+    "wikidata": "Q153509",
     "surface_forms": {
      "GR": [
       "Archbishop Makarios III"
@@ -157120,6 +168140,7 @@ window.WORLD = {
     "id": "manuel-i-komnenos",
     "canonical_en": "Manuel I Komnenos",
     "kind": "person",
+    "wikidata": "Q41610",
     "surface_forms": {
      "GR": [
       "Manuel I Komnenos"
@@ -157143,6 +168164,7 @@ window.WORLD = {
     "id": "margaret-thatcher",
     "canonical_en": "Margaret Thatcher",
     "kind": "person",
+    "wikidata": "Q7416",
     "surface_forms": {
      "FR": [
       "Margaret Thatcher"
@@ -157189,6 +168211,7 @@ window.WORLD = {
     "id": "mary-ii-of-england",
     "canonical_en": "Mary II of England",
     "kind": "person",
+    "wikidata": "Q130812",
     "surface_forms": {
      "FR": [
       "Mary II"
@@ -157212,6 +168235,7 @@ window.WORLD = {
     "id": "matthew-perry",
     "canonical_en": "Matthew Perry",
     "kind": "person",
+    "wikidata": "Q171758",
     "surface_forms": {
      "IN": [
       "Commodore Matthew Perry"
@@ -157259,6 +168283,7 @@ window.WORLD = {
     "id": "maxentius",
     "canonical_en": "Maxentius",
     "kind": "person",
+    "wikidata": "Q106745311",
     "surface_forms": {
      "GR": [
       "Μαξέντιος (Maxentius)"
@@ -157282,6 +168307,7 @@ window.WORLD = {
     "id": "maya-people",
     "canonical_en": "Maya people",
     "kind": "people",
+    "wikidata": "Q45914",
     "surface_forms": {
      "MX": [
       "Maya peoples"
@@ -157328,6 +168354,7 @@ window.WORLD = {
     "id": "menachem-begin",
     "canonical_en": "Menachem Begin",
     "kind": "person",
+    "wikidata": "Q130873",
     "surface_forms": {
      "EG": [
       "Menachem Begin"
@@ -157351,6 +168378,7 @@ window.WORLD = {
     "id": "mercy-otis-warren",
     "canonical_en": "Mercy Otis Warren",
     "kind": "person",
+    "wikidata": "Q2338545",
     "surface_forms": {
      "FR": [
       "Mercy Otis Warren"
@@ -157374,6 +168402,7 @@ window.WORLD = {
     "id": "miguel-hidalgo-y-costilla",
     "canonical_en": "Miguel Hidalgo y Costilla",
     "kind": "person",
+    "wikidata": "Q55636",
     "surface_forms": {
      "MX": [
       "Miguel Hidalgo y Costilla"
@@ -157511,6 +168540,30 @@ window.WORLD = {
     "mentions": 2
    },
    {
+    "id": "muhammad-abduh",
+    "canonical_en": "Muhammad Abduh",
+    "kind": "person",
+    "wikidata": "Q311826",
+    "surface_forms": {
+     "EG": [
+      "Sheikh Muhammad Abduh"
+     ],
+     "SG": [
+      "Muhammad Abduh and the Al-Manar Circle (Cairo reformists who inspired Syed Syeikh)"
+     ]
+    },
+    "events": {
+     "EG": [
+      "eg-dual-control-ultimatum"
+     ],
+     "SG": [
+      "sg-madrasah-al-iqbal"
+     ]
+    },
+    "lanes": 2,
+    "mentions": 2
+   },
+   {
     "id": "mujahideen",
     "canonical_en": "Mujahideen",
     "kind": "org",
@@ -157537,6 +168590,7 @@ window.WORLD = {
     "id": "murad-i",
     "canonical_en": "Murad I",
     "kind": "person",
+    "wikidata": "Q96261",
     "surface_forms": {
      "TR": [
       "I. Murat"
@@ -157560,6 +168614,7 @@ window.WORLD = {
     "id": "murad-ii",
     "canonical_en": "Murad II",
     "kind": "person",
+    "wikidata": "Q131394",
     "surface_forms": {
      "TR": [
       "II. Murat"
@@ -157630,6 +168685,7 @@ window.WORLD = {
     "id": "muslim-league",
     "canonical_en": "Muslim League",
     "kind": "org",
+    "wikidata": "Q6942926",
     "surface_forms": {
      "ET": [
       "Muslim League"
@@ -157677,6 +168733,7 @@ window.WORLD = {
     "id": "nebuchadnezzar-ii",
     "canonical_en": "Nebuchadnezzar II",
     "kind": "person",
+    "wikidata": "Q12591",
     "surface_forms": {
      "GR": [
       "Nebuchadnezzar II"
@@ -157700,6 +168757,7 @@ window.WORLD = {
     "id": "neil-armstrong",
     "canonical_en": "Neil Armstrong",
     "kind": "person",
+    "wikidata": "Q1615",
     "surface_forms": {
      "GR": [
       "Neil Armstrong"
@@ -157793,6 +168851,7 @@ window.WORLD = {
     "id": "nizam-al-mulk",
     "canonical_en": "Nizam al-Mulk",
     "kind": "person",
+    "wikidata": "Q298427",
     "surface_forms": {
      "IR": [
       "Khwaja Nizam al-Mulk Tusi"
@@ -157839,6 +168898,7 @@ window.WORLD = {
     "id": "nurhaci",
     "canonical_en": "Nurhaci",
     "kind": "person",
+    "wikidata": "Q311189",
     "surface_forms": {
      "JP": [
       "ヌルハチ (Nurhaci)"
@@ -157862,6 +168922,7 @@ window.WORLD = {
     "id": "octavian",
     "canonical_en": "Octavian",
     "kind": "person",
+    "wikidata": "Q3887165",
     "surface_forms": {
      "CN": [
       "Octavian / Augustus (屋大维)"
@@ -157899,6 +168960,29 @@ window.WORLD = {
      ],
      "US": [
       "us-olmec-civilization-mesoamerica-first"
+     ]
+    },
+    "lanes": 2,
+    "mentions": 2
+   },
+   {
+    "id": "orang-laut",
+    "canonical_en": "Orang Laut",
+    "kind": "people",
+    "surface_forms": {
+     "SG": [
+      "Orang Laut / Çelates / Sea Nomads (suku Gelam, Seletar, Biduanda-Kallang, Mantang, Galang)"
+     ],
+     "US": [
+      "Orang Laut"
+     ]
+    },
+    "events": {
+     "SG": [
+      "sg-orang-laut-sea-nomads"
+     ],
+     "US": [
+      "us-malacca-founding"
      ]
     },
     "lanes": 2,
@@ -158024,6 +169108,7 @@ window.WORLD = {
     "id": "paul-von-hindenburg",
     "canonical_en": "Paul von Hindenburg",
     "kind": "person",
+    "wikidata": "Q2667",
     "surface_forms": {
      "FR": [
       "Paul von Hindenburg"
@@ -158071,6 +169156,7 @@ window.WORLD = {
     "id": "pedro-de-alvarado",
     "canonical_en": "Pedro de Alvarado",
     "kind": "person",
+    "wikidata": "Q210900",
     "surface_forms": {
      "MX": [
       "Pedro de Alvarado"
@@ -158094,6 +169180,7 @@ window.WORLD = {
     "id": "peng-dehuai",
     "canonical_en": "Peng Dehuai",
     "kind": "person",
+    "wikidata": "Q381823",
     "surface_forms": {
      "CN": [
       "Peng Dehuai"
@@ -158163,6 +169250,7 @@ window.WORLD = {
     "id": "pepin-the-short",
     "canonical_en": "Pepin the Short",
     "kind": "person",
+    "wikidata": "Q81212",
     "surface_forms": {
      "JP": [
       "ピピン (Pippin)"
@@ -158210,6 +169298,7 @@ window.WORLD = {
     "id": "phidias",
     "canonical_en": "Phidias",
     "kind": "person",
+    "wikidata": "Q177302",
     "surface_forms": {
      "EG": [
       "Phidias"
@@ -158233,6 +169322,7 @@ window.WORLD = {
     "id": "philip-ii-of-macedon",
     "canonical_en": "Philip II of Macedon",
     "kind": "person",
+    "wikidata": "Q130650",
     "surface_forms": {
      "GR": [
       "Φίλιππος Β'"
@@ -158419,6 +169509,7 @@ window.WORLD = {
     "id": "ptolemy",
     "canonical_en": "Ptolemy",
     "kind": "person",
+    "wikidata": "Q13416191",
     "surface_forms": {
      "GR": [
       "Ptolemy"
@@ -158465,6 +169556,7 @@ window.WORLD = {
     "id": "richard-arkwright",
     "canonical_en": "Richard Arkwright",
     "kind": "person",
+    "wikidata": "Q294153",
     "surface_forms": {
      "ET": [
       "Richard Arkwright"
@@ -158488,6 +169580,7 @@ window.WORLD = {
     "id": "robert-clive",
     "canonical_en": "Robert Clive",
     "kind": "person",
+    "wikidata": "Q162296",
     "surface_forms": {
      "CN": [
       "Robert Clive"
@@ -158511,6 +169604,7 @@ window.WORLD = {
     "id": "robert-oppenheimer",
     "canonical_en": "Robert Oppenheimer",
     "kind": "person",
+    "wikidata": "Q132537",
     "surface_forms": {
      "MX": [
       "Robert Oppenheimer (in a 'Sabías que' box)"
@@ -158534,6 +169628,7 @@ window.WORLD = {
     "id": "robert-walpole",
     "canonical_en": "Robert Walpole",
     "kind": "person",
+    "wikidata": "Q104190",
     "surface_forms": {
      "CN": [
       "Robert Walpole"
@@ -158557,6 +169652,7 @@ window.WORLD = {
     "id": "rodolfo-graziani",
     "canonical_en": "Rodolfo Graziani",
     "kind": "person",
+    "wikidata": "Q319156",
     "surface_forms": {
      "EG": [
       "Rodolfo Graziani"
@@ -158651,6 +169747,7 @@ window.WORLD = {
     "id": "roman-republic",
     "canonical_en": "Roman Republic",
     "kind": "state",
+    "wikidata": "Q17167",
     "surface_forms": {
      "CN": [
       "Roman Republic"
@@ -158721,6 +169818,7 @@ window.WORLD = {
     "id": "romanos-iv-diogenes",
     "canonical_en": "Romanos IV Diogenes",
     "kind": "person",
+    "wikidata": "Q41834",
     "surface_forms": {
      "GR": [
       "Romanos IV Diogenes"
@@ -158768,6 +169866,7 @@ window.WORLD = {
     "id": "romulus",
     "canonical_en": "Romulus",
     "kind": "person",
+    "wikidata": "Q2186",
     "surface_forms": {
      "FR": [
       "Romulus (legendary)"
@@ -158791,6 +169890,7 @@ window.WORLD = {
     "id": "rosa-parks",
     "canonical_en": "Rosa Parks",
     "kind": "person",
+    "wikidata": "Q28732995",
     "surface_forms": {
      "CN": [
       "Rosa Parks"
@@ -158814,6 +169914,7 @@ window.WORLD = {
     "id": "royal-air-force",
     "canonical_en": "Royal Air Force",
     "kind": "org",
+    "wikidata": "Q165862",
     "surface_forms": {
      "ET": [
       "British Royal Air Force"
@@ -158883,6 +169984,7 @@ window.WORLD = {
     "id": "sam-houston",
     "canonical_en": "Sam Houston",
     "kind": "person",
+    "wikidata": "Q216547",
     "surface_forms": {
      "MX": [
       "Sam Houston"
@@ -158906,6 +170008,7 @@ window.WORLD = {
     "id": "sasanian-empire",
     "canonical_en": "Sasanian Empire",
     "kind": "state",
+    "wikidata": "Q83891",
     "surface_forms": {
      "IN": [
       "Sasanian Empire"
@@ -158975,6 +170078,7 @@ window.WORLD = {
     "id": "selim-iii",
     "canonical_en": "Selim III",
     "kind": "person",
+    "wikidata": "Q199633",
     "surface_forms": {
      "TR": [
       "III. Selim"
@@ -158998,6 +170102,7 @@ window.WORLD = {
     "id": "septimius-severus",
     "canonical_en": "Septimius Severus",
     "kind": "person",
+    "wikidata": "Q1442",
     "surface_forms": {
      "GR": [
       "Σεπτίμιος Σεβήρος (Septimius Severus)"
@@ -159045,6 +170150,7 @@ window.WORLD = {
     "id": "slobodan-milosevic",
     "canonical_en": "Slobodan Milošević",
     "kind": "person",
+    "wikidata": "Q47139",
     "surface_forms": {
      "MX": [
       "Slobodan Milošević"
@@ -159091,6 +170197,7 @@ window.WORLD = {
     "id": "solomon",
     "canonical_en": "Solomon",
     "kind": "person",
+    "wikidata": "Q18607853",
     "surface_forms": {
      "ET": [
       "King Solomon (legendary)"
@@ -159137,6 +170244,7 @@ window.WORLD = {
     "id": "spanish-inquisition",
     "canonical_en": "Spanish Inquisition",
     "kind": "org",
+    "wikidata": "Q184725",
     "surface_forms": {
      "CN": [
       "Spanish Inquisition"
@@ -159183,6 +170291,7 @@ window.WORLD = {
     "id": "srivijaya",
     "canonical_en": "Srivijaya",
     "kind": "state",
+    "wikidata": "Q234197",
     "surface_forms": {
      "JP": [
       "シュリーヴィジャヤ王国 (kingdom of Srivijaya)"
@@ -159197,6 +170306,30 @@ window.WORLD = {
      ],
      "SG": [
       "sg-early-trading-networks-china-connections"
+     ]
+    },
+    "lanes": 2,
+    "mentions": 2
+   },
+   {
+    "id": "suharto",
+    "canonical_en": "Suharto",
+    "kind": "person",
+    "wikidata": "Q107076892",
+    "surface_forms": {
+     "SG": [
+      "Suharto"
+     ],
+     "US": [
+      "Suharto"
+     ]
+    },
+    "events": {
+     "SG": [
+      "sg-konfrontasi-ends"
+     ],
+     "US": [
+      "us-wh-bandung-conference-non-aligned-movement"
      ]
     },
     "lanes": 2,
@@ -159276,6 +170409,7 @@ window.WORLD = {
     "id": "syngman-rhee",
     "canonical_en": "Syngman Rhee",
     "kind": "person",
+    "wikidata": "Q171684",
     "surface_forms": {
      "IN": [
       "Syngman Rhee"
@@ -159323,6 +170457,7 @@ window.WORLD = {
     "id": "tahmasp-i",
     "canonical_en": "Tahmasp I",
     "kind": "person",
+    "wikidata": "Q298410",
     "surface_forms": {
      "IR": [
       "Shah Tahmasp I"
@@ -159346,6 +170481,7 @@ window.WORLD = {
     "id": "tariq-ibn-ziyad",
     "canonical_en": "Tariq ibn Ziyad",
     "kind": "person",
+    "wikidata": "Q230497",
     "surface_forms": {
      "EG": [
       "Tariq ibn Ziyad"
@@ -159369,6 +170505,7 @@ window.WORLD = {
     "id": "tarquinius-superbus",
     "canonical_en": "Tarquinius Superbus",
     "kind": "person",
+    "wikidata": "Q134028828",
     "surface_forms": {
      "FR": [
       "Tarquinius Superbus"
@@ -159392,6 +170529,7 @@ window.WORLD = {
     "id": "theodora",
     "canonical_en": "Theodora",
     "kind": "person",
+    "wikidata": "Q232094",
     "surface_forms": {
      "GR": [
       "Theodora"
@@ -159415,6 +170553,7 @@ window.WORLD = {
     "id": "tiberius-gracchus",
     "canonical_en": "Tiberius Gracchus",
     "kind": "person",
+    "wikidata": "Q212109",
     "surface_forms": {
      "GR": [
       "Tiberius Gracchus"
@@ -159438,6 +170577,7 @@ window.WORLD = {
     "id": "tokugawa-yoshinobu",
     "canonical_en": "Tokugawa Yoshinobu",
     "kind": "person",
+    "wikidata": "Q287657",
     "surface_forms": {
      "JP": [
       "Tokugawa Yoshinobu"
@@ -159530,6 +170670,7 @@ window.WORLD = {
     "id": "ulugh-beg",
     "canonical_en": "Ulugh Beg",
     "kind": "person",
+    "wikidata": "Q486088",
     "surface_forms": {
      "TR": [
       "Uluğ Bey"
@@ -159648,6 +170789,7 @@ window.WORLD = {
     "id": "usama-ibn-munqidh",
     "canonical_en": "Usama ibn Munqidh",
     "kind": "person",
+    "wikidata": "Q451427",
     "surface_forms": {
      "IN": [
       "Usama ibn Munqidh (twelfth-century Syrian Muslim memoirist)"
@@ -159671,6 +170813,7 @@ window.WORLD = {
     "id": "uthman",
     "canonical_en": "Uthman",
     "kind": "person",
+    "wikidata": "Q841383",
     "surface_forms": {
      "EG": [
       "Uthman ibn Affan"
@@ -159764,6 +170907,7 @@ window.WORLD = {
     "id": "visigoths",
     "canonical_en": "Visigoths",
     "kind": "people",
+    "wikidata": "Q23693",
     "surface_forms": {
      "GR": [
       "Visigoths"
@@ -159833,6 +170977,7 @@ window.WORLD = {
     "id": "warsaw-pact",
     "canonical_en": "Warsaw Pact",
     "kind": "org",
+    "wikidata": "Q41644",
     "surface_forms": {
      "CN": [
       "Warsaw Pact"
@@ -160021,6 +171166,7 @@ window.WORLD = {
     "id": "world-trade-organization",
     "canonical_en": "World Trade Organization",
     "kind": "org",
+    "wikidata": "Q7825",
     "surface_forms": {
      "CN": [
       "World Trade Organization"
@@ -160115,6 +171261,7 @@ window.WORLD = {
     "id": "zenobia",
     "canonical_en": "Zenobia",
     "kind": "person",
+    "wikidata": "Q1467203",
     "surface_forms": {
      "GR": [
       "Ζηνοβία της Παλμύρας (Zenobia of Palmyra)"
@@ -160138,6 +171285,7 @@ window.WORLD = {
     "id": "zhuangzi",
     "canonical_en": "Zhuangzi",
     "kind": "person",
+    "wikidata": "Q1074987",
     "surface_forms": {
      "CN": [
       "Zhuangzi"
@@ -160202,6 +171350,388 @@ window.WORLD = {
     },
     "lanes": 2,
     "mentions": 2
+   },
+   {
+    "id": "lee-kuan-yew",
+    "canonical_en": "Lee Kuan Yew",
+    "kind": "person",
+    "surface_forms": {
+     "SG": [
+      "Lee Kuan Yew",
+      "Lee Kuan Yew (PAP secretary-general)",
+      "Lee Kuan Yew (People's Action Party)",
+      "Lee Kuan Yew (Prime Minister)",
+      "Lee Kuan Yew (Senior Minister)",
+      "Lee Kuan Yew (becoming Senior Minister)",
+      "Lee Kuan Yew (secretary)",
+      "Lee Kuan Yew (then Prime Minister)"
+     ]
+    },
+    "events": {
+     "SG": [
+      "sg-1955-legislative-assembly-election",
+      "sg-1958-state-constitution",
+      "sg-1959-election-pap-landslide",
+      "sg-all-party-committee-chinese-education",
+      "sg-battle-for-merger-referendum",
+      "sg-benjamin-sheares-second-president-1971",
+      "sg-blood-debt-rally",
+      "sg-british-military-withdrawal-1971",
+      "sg-china-diplomatic-relations-1990",
+      "sg-citizens-consultative-committees",
+      "sg-council-of-joint-action",
+      "sg-de-facto-independence-declaration",
+      "sg-deng-xiaoping-1978-visit",
+      "sg-economic-transformation",
+      "sg-elected-presidency",
+      "sg-first-cabinet-sworn-in",
+      "sg-garden-city",
+      "sg-goh-prime-minister-1990",
+      "sg-grcs-and-1988-election",
+      "sg-jurong-wharf-completed",
+      "sg-konfrontasi-ends",
+      "sg-macdonald-house-bombing",
+      "sg-malaysia-agreement",
+      "sg-merger-and-konfrontasi",
+      "sg-pap-1964-malaysian-election",
+      "sg-pap-formed",
+      "sg-separation-and-independence",
+      "sg-sr-nathan-sixth-president",
+      "sg-winsemius-edb-founding"
+     ]
+    },
+    "lanes": 1,
+    "mentions": 29
+   },
+   {
+    "id": "goh-chok-tong",
+    "canonical_en": "Goh Chok Tong",
+    "kind": "person",
+    "surface_forms": {
+     "SG": [
+      "English-educated Malay journalists, government officials, merchants",
+      "Goh Chok Tong",
+      "Goh Chok Tong (First Deputy PM, on-site)",
+      "Goh Chok Tong (First Deputy Prime Minister)",
+      "Goh Chok Tong (Prime Minister of Singapore)",
+      "Goh Chok Tong (Prime Minister)",
+      "Goh Chok Tong (Prime Minister, SERS announcement at National Day Rally)",
+      "Goh Chok Tong (Prime Minister, launch dignitary)",
+      "Goh Chok Tong (Prime Minister; expedition patron)",
+      "Goh Chok Tong (Prime Minister; outlined the vision in parliament)",
+      "Goh Chok Tong (Singapore Prime Minister)",
+      "Goh Chok Tong (then First Deputy Prime Minister)",
+      "Goh Chok Tong (then First Deputy Prime Minister; formed the committee in 1989)",
+      "Prime Minister Goh Chok Tong"
+     ]
+    },
+    "events": {
+     "SG": [
+      "sg-2001-general-election",
+      "sg-2006-general-election",
+      "sg-afta-endorsement-1992",
+      "sg-anzscep-signed",
+      "sg-asem-first-meeting",
+      "sg-compulsory-education-act",
+      "sg-economic-review-committee",
+      "sg-elected-presidency",
+      "sg-estate-renewal-strategy",
+      "sg-family-planning-stop-at-two-1972",
+      "sg-goh-prime-minister-1990",
+      "sg-have-three-or-more",
+      "sg-hotel-new-world-collapse-1986",
+      "sg-jurong-island-opens",
+      "sg-kms-formed-1926",
+      "sg-lee-hsien-loong-pm",
+      "sg-next-lap-1991",
+      "sg-recession-pan-electric-1985",
+      "sg-remaking-singapore-committee",
+      "sg-shared-values-1991",
+      "sg-singapore-21-heartware",
+      "sg-sleague-launch",
+      "sg-south-pole-millennium",
+      "sg-ussfta-signed"
+     ]
+    },
+    "lanes": 1,
+    "mentions": 24
+   },
+   {
+    "id": "goh-keng-swee",
+    "canonical_en": "Goh Keng Swee",
+    "kind": "person",
+    "surface_forms": {
+     "SG": [
+      "Goh Keng Swee",
+      "Goh Keng Swee (Deputy Prime Minister)",
+      "Goh Keng Swee (Deputy Prime Minister, study team leader)",
+      "Goh Keng Swee (chairman of enumerators, Social Survey Unit)",
+      "Goh Keng Swee (former Minister of Finance)",
+      "Goh Keng Swee (patron)",
+      "Goh Keng Swee (then Minister for Finance)"
+     ]
+    },
+    "events": {
+     "SG": [
+      "sg-council-of-joint-action",
+      "sg-deng-xiaoping-1978-visit",
+      "sg-economic-transformation",
+      "sg-first-cabinet-sworn-in",
+      "sg-goh-report-nes",
+      "sg-monetary-authority-singapore-1971",
+      "sg-pap-formed",
+      "sg-separation-and-independence",
+      "sg-social-welfare-department-1946",
+      "sg-sso-first-concert",
+      "sg-texas-instruments-1969",
+      "sg-winsemius-edb-founding"
+     ]
+    },
+    "lanes": 1,
+    "mentions": 12
+   },
+   {
+    "id": "lee-hsien-loong",
+    "canonical_en": "Lee Hsien Loong",
+    "kind": "person",
+    "surface_forms": {
+     "SG": [
+      "Design Partnership (now DP Architects)",
+      "Lee Hsien Loong",
+      "Lee Hsien Loong (Deputy Prime Minister, committee chair)",
+      "Lee Hsien Loong (Deputy Prime Minister; launched the plan)",
+      "Lee Hsien Loong (SAF colonel, rescue coordinator)",
+      "Lee Hsien Loong (then Deputy Prime Minister)",
+      "Prime Minister Lee Hsien Loong"
+     ]
+    },
+    "events": {
+     "SG": [
+      "sg-2006-general-election",
+      "sg-2008-recession",
+      "sg-economic-review-committee",
+      "sg-family-planning-stop-at-two-1972",
+      "sg-indonesia-sand-ban-2007",
+      "sg-lee-hsien-loong-pm",
+      "sg-manpower-21-plan",
+      "sg-national-science-tech-board-1991",
+      "sg-peoples-park-complex-1973",
+      "sg-sentosa-cable-car-tragedy-1983",
+      "sg-shared-values-1991"
+     ]
+    },
+    "lanes": 1,
+    "mentions": 11
+   },
+   {
+    "id": "stamford-raffles",
+    "canonical_en": "Stamford Raffles",
+    "kind": "person",
+    "surface_forms": {
+     "SG": [
+      "Sir Stamford Raffles",
+      "Sir Stamford Raffles (1819 first observer)",
+      "Sir Stamford Raffles (first client, Residency House)",
+      "Sir Stamford Raffles (ordered the 1819 experiment)"
+     ]
+    },
+    "events": {
+     "SG": [
+      "sg-british-landing-1819",
+      "sg-farquhar-resident",
+      "sg-fort-canning-1984-archaeology",
+      "sg-george-coleman-architect-1822",
+      "sg-john-crawfurd-scholar-administrator",
+      "sg-nutmeg-mania-and-canker",
+      "sg-singapore-institution-1823",
+      "sg-town-plan-reclamation-1822",
+      "sg-treaty-1819"
+     ]
+    },
+    "lanes": 1,
+    "mentions": 9
+   },
+   {
+    "id": "toh-chin-chye",
+    "canonical_en": "Toh Chin Chye",
+    "kind": "person",
+    "surface_forms": {
+     "SG": [
+      "Toh Chin Chye",
+      "Toh Chin Chye (Deputy Prime Minister and Acting National Development Minister)",
+      "Toh Chin Chye (Deputy Prime Minister)",
+      "Toh Chin Chye (MP for Rochor)",
+      "Toh Chin Chye (Minister for Health, opener)"
+     ]
+    },
+    "events": {
+     "SG": [
+      "sg-first-cabinet-sworn-in",
+      "sg-join-un",
+      "sg-medisave-blue-paper-1983",
+      "sg-national-loyalty-week",
+      "sg-pap-formed",
+      "sg-science-centre-opens",
+      "sg-separation-and-independence",
+      "sg-toa-payoh-development"
+     ]
+    },
+    "lanes": 1,
+    "mentions": 8
+   },
+   {
+    "id": "tunku-abdul-rahman",
+    "canonical_en": "Tunku Abdul Rahman",
+    "kind": "person",
+    "surface_forms": {
+     "SG": [
+      "Tunku Abdul Rahman"
+     ]
+    },
+    "events": {
+     "SG": [
+      "sg-battle-for-merger-referendum",
+      "sg-blood-debt-rally",
+      "sg-malaya-decolonisation",
+      "sg-malaysia-agreement",
+      "sg-merger-and-konfrontasi",
+      "sg-pap-1964-malaysian-election",
+      "sg-pap-formed",
+      "sg-separation-and-independence"
+     ]
+    },
+    "lanes": 1,
+    "mentions": 8
+   },
+   {
+    "id": "david-marshall",
+    "canonical_en": "David Marshall",
+    "kind": "person",
+    "surface_forms": {
+     "SG": [
+      "David Marshall",
+      "David Marshall (Chief Minister of Singapore, head of delegation)",
+      "David Marshall (Labour Front, first Chief Minister of Singapore)",
+      "David Marshall (Workers' Party)",
+      "David Marshall (resigned)",
+      "De La Salle Brothers Lothaire Combes, Venere Chapuis and Jerome King (from the Institute of the Brothers of the Christian Schools, Paris)"
+     ]
+    },
+    "events": {
+     "SG": [
+      "sg-1955-legislative-assembly-election",
+      "sg-anson-by-election",
+      "sg-legal-aid-bureau-justice-access-1958",
+      "sg-lim-yew-hock-second-chief-minister",
+      "sg-merdeka-talks-first-london-mission",
+      "sg-rendel-constitution-marshall",
+      "sg-st-josephs-institution-1852"
+     ]
+    },
+    "lanes": 1,
+    "mentions": 7
+   },
+   {
+    "id": "s-rajaratnam",
+    "canonical_en": "S. Rajaratnam",
+    "kind": "person",
+    "surface_forms": {
+     "SG": [
+      "S. Rajaratnam (Foreign Minister)",
+      "S. Rajaratnam (Minister for Culture)",
+      "S. Rajaratnam (Minister for Foreign Affairs and Labour)",
+      "S. Rajaratnam (Minister for Foreign Affairs and Minister for Labour)",
+      "S. Rajaratnam (Minister for Foreign Affairs)",
+      "S. Rajaratnam (Minister for Foreign Affairs, opening)"
+     ]
+    },
+    "events": {
+     "SG": [
+      "sg-deng-xiaoping-1978-visit",
+      "sg-employment-act-1968",
+      "sg-industrial-relations-amendment-act-1968",
+      "sg-national-loyalty-week",
+      "sg-national-theatre-peoples-theatre",
+      "sg-rajaratnam-global-city-1972",
+      "sg-senoko-power-station"
+     ]
+    },
+    "lanes": 1,
+    "mentions": 7
+   },
+   {
+    "id": "lim-yew-hock",
+    "canonical_en": "Lim Yew Hock",
+    "kind": "person",
+    "surface_forms": {
+     "SG": [
+      "Lim Yew Hock",
+      "Lim Yew Hock (Chief Minister of Singapore, head of delegation)",
+      "Lim Yew Hock (Labour Front, Minister for Labour)",
+      "Lim Yew Hock (Labour Front, second Chief Minister of Singapore)",
+      "Lim Yew Hock (incumbent Chief Minister)"
+     ]
+    },
+    "events": {
+     "SG": [
+      "sg-1959-election-pap-landslide",
+      "sg-all-party-committee-chinese-education",
+      "sg-chinese-middle-school-protests",
+      "sg-lim-yew-hock-second-chief-minister",
+      "sg-merdeka-talks-second-london-mission",
+      "sg-rendel-constitution-marshall"
+     ]
+    },
+    "lanes": 1,
+    "mentions": 6
+   },
+   {
+    "id": "sinnathamby-rajaratnam",
+    "canonical_en": "Sinnathamby Rajaratnam",
+    "kind": "person",
+    "surface_forms": {
+     "SG": [
+      "S. Rajaratnam",
+      "Sinnathamby Rajaratnam"
+     ]
+    },
+    "events": {
+     "SG": [
+      "sg-asean-formation",
+      "sg-council-of-joint-action",
+      "sg-first-cabinet-sworn-in",
+      "sg-join-un",
+      "sg-pap-formed",
+      "sg-separation-and-independence"
+     ]
+    },
+    "lanes": 1,
+    "mentions": 6
+   },
+   {
+    "id": "yusof-bin-ishak",
+    "canonical_en": "Yusof bin Ishak",
+    "kind": "person",
+    "surface_forms": {
+     "SG": [
+      "Yusof bin Ishak",
+      "Yusof bin Ishak (Yang di-Pertuan Negara)",
+      "Yusof bin Ishak (first Yang di-Pertuan Negara)",
+      "Yusof bin Ishak (journalist)"
+     ]
+    },
+    "events": {
+     "SG": [
+      "sg-1963-state-constitution",
+      "sg-de-facto-independence-declaration",
+      "sg-national-loyalty-week",
+      "sg-national-theatre-peoples-theatre",
+      "sg-warta-malaya-golden-age",
+      "sg-yusof-ishak-yang-di-pertuan-negara"
+     ]
+    },
+    "lanes": 1,
+    "mentions": 6
    },
    {
     "id": "haile-selassie",
@@ -160468,246 +171998,6 @@ window.WORLD = {
     },
     "lanes": 1,
     "mentions": 3
-   },
-   {
-    "id": "lee-kuan-yew",
-    "canonical_en": "Lee Kuan Yew",
-    "kind": "person",
-    "surface_forms": {
-     "SG": [
-      "Lee Kuan Yew"
-     ]
-    },
-    "events": {
-     "SG": [
-      "sg-battle-for-merger-referendum",
-      "sg-economic-transformation",
-      "sg-elected-presidency",
-      "sg-first-cabinet-sworn-in",
-      "sg-garden-city",
-      "sg-merger-and-konfrontasi",
-      "sg-pap-formed",
-      "sg-separation-and-independence",
-      "sg-winsemius-edb-founding"
-     ]
-    },
-    "lanes": 1,
-    "mentions": 9
-   },
-   {
-    "id": "goh-keng-swee",
-    "canonical_en": "Goh Keng Swee",
-    "kind": "person",
-    "surface_forms": {
-     "SG": [
-      "Goh Keng Swee"
-     ]
-    },
-    "events": {
-     "SG": [
-      "sg-economic-transformation",
-      "sg-first-cabinet-sworn-in",
-      "sg-pap-formed",
-      "sg-separation-and-independence",
-      "sg-winsemius-edb-founding"
-     ]
-    },
-    "lanes": 1,
-    "mentions": 5
-   },
-   {
-    "id": "sinnathamby-rajaratnam",
-    "canonical_en": "Sinnathamby Rajaratnam",
-    "kind": "person",
-    "surface_forms": {
-     "SG": [
-      "S. Rajaratnam",
-      "Sinnathamby Rajaratnam"
-     ]
-    },
-    "events": {
-     "SG": [
-      "sg-asean-formation",
-      "sg-first-cabinet-sworn-in",
-      "sg-join-un",
-      "sg-pap-formed",
-      "sg-separation-and-independence"
-     ]
-    },
-    "lanes": 1,
-    "mentions": 5
-   },
-   {
-    "id": "tunku-abdul-rahman",
-    "canonical_en": "Tunku Abdul Rahman",
-    "kind": "person",
-    "surface_forms": {
-     "SG": [
-      "Tunku Abdul Rahman"
-     ]
-    },
-    "events": {
-     "SG": [
-      "sg-battle-for-merger-referendum",
-      "sg-malaya-decolonisation",
-      "sg-merger-and-konfrontasi",
-      "sg-pap-formed",
-      "sg-separation-and-independence"
-     ]
-    },
-    "lanes": 1,
-    "mentions": 5
-   },
-   {
-    "id": "fong-swee-suan",
-    "canonical_en": "Fong Swee Suan",
-    "kind": "person",
-    "surface_forms": {
-     "SG": [
-      "Fong Swee Suan"
-     ]
-    },
-    "events": {
-     "SG": [
-      "sg-battle-for-merger-referendum",
-      "sg-chinese-middle-school-protests",
-      "sg-operation-coldstore",
-      "sg-pap-formed"
-     ]
-    },
-    "lanes": 1,
-    "mentions": 4
-   },
-   {
-    "id": "toh-chin-chye",
-    "canonical_en": "Toh Chin Chye",
-    "kind": "person",
-    "surface_forms": {
-     "SG": [
-      "Toh Chin Chye"
-     ]
-    },
-    "events": {
-     "SG": [
-      "sg-first-cabinet-sworn-in",
-      "sg-join-un",
-      "sg-pap-formed",
-      "sg-separation-and-independence"
-     ]
-    },
-    "lanes": 1,
-    "mentions": 4
-   },
-   {
-    "id": "franklin-gimson",
-    "canonical_en": "Franklin Gimson",
-    "kind": "person",
-    "surface_forms": {
-     "SG": [
-      "Franklin Gimson",
-      "Franklin Gimson (later colonial Governor)"
-     ]
-    },
-    "events": {
-     "SG": [
-      "sg-1948-legislative-council-election",
-      "sg-liberation-and-bma",
-      "sg-malayan-union-inauguration"
-     ]
-    },
-    "lanes": 1,
-    "mentions": 3
-   },
-   {
-    "id": "lim-chin-siong",
-    "canonical_en": "Lim Chin Siong",
-    "kind": "person",
-    "surface_forms": {
-     "SG": [
-      "Lim Chin Siong"
-     ]
-    },
-    "events": {
-     "SG": [
-      "sg-battle-for-merger-referendum",
-      "sg-chinese-middle-school-protests",
-      "sg-operation-coldstore"
-     ]
-    },
-    "lanes": 1,
-    "mentions": 3
-   },
-   {
-    "id": "goh-chok-tong",
-    "canonical_en": "Goh Chok Tong",
-    "kind": "person",
-    "surface_forms": {
-     "SG": [
-      "Goh Chok Tong"
-     ]
-    },
-    "events": {
-     "SG": [
-      "sg-elected-presidency",
-      "sg-shared-values-1991"
-     ]
-    },
-    "lanes": 1,
-    "mentions": 2
-   },
-   {
-    "id": "lee-siew-choh",
-    "canonical_en": "Lee Siew Choh",
-    "kind": "person",
-    "surface_forms": {
-     "SG": [
-      "Lee Siew Choh"
-     ]
-    },
-    "events": {
-     "SG": [
-      "sg-battle-for-merger-referendum",
-      "sg-operation-coldstore"
-     ]
-    },
-    "lanes": 1,
-    "mentions": 2
-   },
-   {
-    "id": "lim-yew-hock",
-    "canonical_en": "Lim Yew Hock",
-    "kind": "person",
-    "surface_forms": {
-     "SG": [
-      "Lim Yew Hock"
-     ]
-    },
-    "events": {
-     "SG": [
-      "sg-chinese-middle-school-protests",
-      "sg-rendel-constitution-marshall"
-     ]
-    },
-    "lanes": 1,
-    "mentions": 2
-   },
-   {
-    "id": "stamford-raffles",
-    "canonical_en": "Stamford Raffles",
-    "kind": "person",
-    "surface_forms": {
-     "SG": [
-      "Sir Stamford Raffles"
-     ]
-    },
-    "events": {
-     "SG": [
-      "sg-british-landing-1819",
-      "sg-treaty-1819"
-     ]
-    },
-    "lanes": 1,
-    "mentions": 2
    },
    {
     "id": "john-adams",
@@ -163264,9 +174554,9 @@ window.WORLD = {
      "Upper Egypt",
      "Lower Egypt"
     ],
-    "lat": 27,
-    "lon": 29,
-    "coord_source": "wikidata",
+    "lat": 26.82,
+    "lon": 30.8,
+    "coord_source": "model",
     "wikidata": "Q79",
     "events": {
      "CN": [
@@ -163521,6 +174811,7 @@ window.WORLD = {
       "sg-h1-cold-war-emergence",
       "sg-nazi-germany-rise",
       "sg-paris-peace-conference",
+      "sg-santa-catarina-incident",
       "sg-usec-wwii-outbreak"
      ],
      "TR": [
@@ -163588,9 +174879,9 @@ window.WORLD = {
      "Kingdom of France",
      "Gaul"
     ],
-    "lat": 47,
-    "lon": 2,
-    "coord_source": "wikidata",
+    "lat": 46.23,
+    "lon": 2.21,
+    "coord_source": "model",
     "wikidata": "Q142",
     "events": {
      "CN": [
@@ -163755,8 +175046,8 @@ window.WORLD = {
      "Constantinople"
     ],
     "lat": 41.01,
-    "lon": 28.96,
-    "coord_source": "wikidata",
+    "lon": 28.98,
+    "coord_source": "model",
     "wikidata": "Q406",
     "events": {
      "CN": [
@@ -163872,9 +175163,9 @@ window.WORLD = {
     "kind": "country",
     "modern_country": "IT",
     "ancient_names": [],
-    "lat": 42.5,
-    "lon": 12.5,
-    "coord_source": "wikidata",
+    "lat": 41.87,
+    "lon": 12.57,
+    "coord_source": "model",
     "wikidata": "Q38",
     "events": {
      "CN": [
@@ -163937,14 +175228,123 @@ window.WORLD = {
     "lanes": 10
    },
    {
+    "id": "rome",
+    "canonical_en": "Rome",
+    "kind": "city",
+    "modern_country": "IT",
+    "ancient_names": [],
+    "lat": 41.9,
+    "lon": 12.5,
+    "coord_source": "model",
+    "wikidata": "Q220",
+    "events": {
+     "CN": [
+      "cn-religious-ethics-western-instruction",
+      "cn-rome-principate-augustus",
+      "cn-rome-republic-empire-peace",
+      "cn-twelve-tables-rome",
+      "cn-western-legal-origins"
+     ],
+     "EG": [
+      "eg-roman-conquest-of-egypt",
+      "eg-roman-republic-sham-equality"
+     ],
+     "ET": [
+      "et-charlemagne-coronation",
+      "et-italian-unification",
+      "et-unifications-italy-germany"
+     ],
+     "FR": [
+      "fr-auguste-empire",
+      "fr-fin-empire-romain",
+      "fr-galileo-trial-1633",
+      "fr-icc-founding-1998",
+      "fr-mussolini-march-on-rome",
+      "fr-republique-romaine",
+      "fr-sistine-chapel"
+     ],
+     "GR": [
+      "gr-ara-pacis",
+      "gr-charlemagne-coronation",
+      "gr-early-roman-republic",
+      "gr-establishment-principate",
+      "gr-fall-western-empire",
+      "gr-gracchan-reforms",
+      "gr-graecia-capta",
+      "gr-great-schism-1054",
+      "gr-hellenism-and-rome",
+      "gr-investiture-controversy",
+      "gr-italian-unification-rome-1871",
+      "gr-marcus-aurelius-philosopher-emperor",
+      "gr-triumph-of-aemilius-paulus"
+     ],
+     "IN": [
+      "in-humanism-petrarch",
+      "in-principate-augustus"
+     ],
+     "MX": [
+      "mx-aeneid",
+      "mx-greek-roman-classics"
+     ],
+     "SG": [
+      "sg-tan-howe-liang-rome-silver"
+     ],
+     "TR": [
+      "tr-attila-rome"
+     ],
+     "US": [
+      "us-ancient-perspectives-on-cleopatra",
+      "us-augustus-empire-founding",
+      "us-augustus-family-laws-public-virtue",
+      "us-caesar-assassination",
+      "us-caesar-rubicon-civil-war",
+      "us-catholic-reformation-council-trent-jesuits",
+      "us-colosseum-construction",
+      "us-constantine-conversion-312",
+      "us-first-triumvirate-caesar",
+      "us-flavian-dynasty-vespasian",
+      "us-gracchi-brothers-reform",
+      "us-henry-viii-english-reformation-1534",
+      "us-julio-claudian-succession",
+      "us-marius-sulla-client-armies",
+      "us-papal-crisis-great-western-schism",
+      "us-pompeii-eruption",
+      "us-renaissance-humanism",
+      "us-roman-apotheosis-deification-emperors",
+      "us-roman-cleopatra-popular-culture-race-debate",
+      "us-roman-family-paterfamilias",
+      "us-roman-jewish-wars-second-temple-destruction",
+      "us-roman-mystery-cults-mithras-isis",
+      "us-roman-persecution-christianity-martyrdom-perpetua",
+      "us-roman-republic-founding",
+      "us-roman-republic-institutions",
+      "us-roman-romanization-gaul-britain-hadrians-wall",
+      "us-roman-slavery-system",
+      "us-roman-taxes-publicani-diocletian",
+      "us-roman-trade-commerce",
+      "us-roman-vestal-virgin-claudia-quinta",
+      "us-sack-rome-410",
+      "us-second-triumvirate-octavian",
+      "us-sulla-first-dictatorship",
+      "us-wh1-13-charlemagne-coronation",
+      "us-wh1-13-church-monasticism-medieval-west",
+      "us-wh1-13-fall-western-rome",
+      "us-wh1-13-germanic-successor-kingdoms",
+      "us-wh1-13-great-schism-1054",
+      "us-wh1-13-invasions-and-feudalism"
+     ]
+    },
+    "lanes": 10
+   },
+   {
     "id": "athens",
     "canonical_en": "Athens",
     "kind": "city",
     "modern_country": "GR",
     "ancient_names": [],
-    "lat": 37.984,
-    "lon": 23.728,
-    "coord_source": "wikidata",
+    "lat": 37.97,
+    "lon": 23.73,
+    "coord_source": "model",
     "wikidata": "Q1524",
     "events": {
      "CN": [
@@ -164016,9 +175416,9 @@ window.WORLD = {
     "kind": "city",
     "modern_country": "DE",
     "ancient_names": [],
-    "lat": 52.517,
-    "lon": 13.383,
-    "coord_source": "wikidata",
+    "lat": 52.52,
+    "lon": 13.4,
+    "coord_source": "model",
     "wikidata": "Q64",
     "events": {
      "CN": [
@@ -164076,9 +175476,9 @@ window.WORLD = {
     "kind": "country",
     "modern_country": "DE",
     "ancient_names": [],
-    "lat": 51,
-    "lon": 10,
-    "coord_source": "wikidata",
+    "lat": 51.17,
+    "lon": 10.45,
+    "coord_source": "model",
     "wikidata": "Q183",
     "events": {
      "CN": [
@@ -164164,9 +175564,8 @@ window.WORLD = {
     "ancient_names": [
      "Bharat"
     ],
-    "lat": 22.8,
-    "lon": 83,
-    "coord_source": "wikidata",
+    "lat": null,
+    "lon": null,
     "wikidata": "Q668",
     "events": {
      "CN": [
@@ -164262,9 +175661,9 @@ window.WORLD = {
      "Aelia",
      "Yerushalayim"
     ],
-    "lat": 31.777,
-    "lon": 35.234,
-    "coord_source": "wikidata",
+    "lat": 31.77,
+    "lon": 35.23,
+    "coord_source": "model",
     "wikidata": "Q1218",
     "events": {
      "EG": [
@@ -164316,6 +175715,70 @@ window.WORLD = {
     "lanes": 9
    },
    {
+    "id": "london",
+    "canonical_en": "London",
+    "kind": "city",
+    "modern_country": "GB",
+    "ancient_names": [
+     "Londinium"
+    ],
+    "lat": 51.51,
+    "lon": -0.13,
+    "coord_source": "model",
+    "wikidata": "Q84",
+    "events": {
+     "CN": [
+      "cn-alexandria-museum-origins",
+      "cn-communist-manifesto"
+     ],
+     "EG": [
+      "eg-1936-treaty",
+      "eg-balfour-declaration-1917",
+      "eg-nizip-victory-london-settlement"
+     ],
+     "ET": [
+      "et-1991-transitional-charter"
+     ],
+     "FR": [
+      "fr-academies-of-science-1662-1666",
+      "fr-de-gaulle-france-libre",
+      "fr-encyclopedie-1751",
+      "fr-juin-1940-continuer-arreter",
+      "fr-newcomen-steam-engine-1712"
+     ],
+     "GR": [
+      "gr-cyprus-struggle-invasion"
+     ],
+     "IN": [
+      "in-mesopotamia-flood-myth-archaeology"
+     ],
+     "IR": [
+      "ir-ardabil-carpet"
+     ],
+     "SG": [
+      "sg-1958-state-constitution",
+      "sg-anglo-dutch-treaty-1824",
+      "sg-john-crawfurd-scholar-administrator",
+      "sg-malaysia-agreement",
+      "sg-merdeka-talks-first-london-mission",
+      "sg-merdeka-talks-second-london-mission",
+      "sg-merdeka-talks-third-london-mission",
+      "sg-straits-settlements-1826",
+      "sg-tanjong-pagar-dock-expropriation-1905"
+     ],
+     "US": [
+      "us-child-labor-debate-1832",
+      "us-early-civil-rights-victories",
+      "us-industrial-home-illumination-appliances",
+      "us-stamp-act-repeal-declaratory-act-1766",
+      "us-wh-public-sphere-coffeehouses-salons",
+      "us-wh2-great-stink-sewer-london",
+      "us-wh2-tenement-housing-industrial-city"
+     ]
+    },
+    "lanes": 9
+   },
+   {
     "id": "paris",
     "canonical_en": "Paris",
     "kind": "city",
@@ -164323,9 +175786,9 @@ window.WORLD = {
     "ancient_names": [
      "Lutetia"
     ],
-    "lat": 48.857,
-    "lon": 2.352,
-    "coord_source": "wikidata",
+    "lat": 48.86,
+    "lon": 2.35,
+    "coord_source": "model",
     "wikidata": "Q90",
     "events": {
      "CN": [
@@ -164419,112 +175882,6 @@ window.WORLD = {
     "lanes": 9
    },
    {
-    "id": "rome",
-    "canonical_en": "Rome",
-    "kind": "city",
-    "modern_country": "IT",
-    "ancient_names": [],
-    "lat": 41.893,
-    "lon": 12.483,
-    "coord_source": "wikidata",
-    "wikidata": "Q220",
-    "events": {
-     "CN": [
-      "cn-religious-ethics-western-instruction",
-      "cn-rome-principate-augustus",
-      "cn-rome-republic-empire-peace",
-      "cn-twelve-tables-rome",
-      "cn-western-legal-origins"
-     ],
-     "EG": [
-      "eg-roman-conquest-of-egypt",
-      "eg-roman-republic-sham-equality"
-     ],
-     "ET": [
-      "et-charlemagne-coronation",
-      "et-italian-unification",
-      "et-unifications-italy-germany"
-     ],
-     "FR": [
-      "fr-auguste-empire",
-      "fr-fin-empire-romain",
-      "fr-galileo-trial-1633",
-      "fr-icc-founding-1998",
-      "fr-mussolini-march-on-rome",
-      "fr-republique-romaine",
-      "fr-sistine-chapel"
-     ],
-     "GR": [
-      "gr-ara-pacis",
-      "gr-charlemagne-coronation",
-      "gr-early-roman-republic",
-      "gr-establishment-principate",
-      "gr-fall-western-empire",
-      "gr-gracchan-reforms",
-      "gr-graecia-capta",
-      "gr-great-schism-1054",
-      "gr-hellenism-and-rome",
-      "gr-investiture-controversy",
-      "gr-italian-unification-rome-1871",
-      "gr-marcus-aurelius-philosopher-emperor",
-      "gr-triumph-of-aemilius-paulus"
-     ],
-     "IN": [
-      "in-humanism-petrarch",
-      "in-principate-augustus"
-     ],
-     "MX": [
-      "mx-aeneid",
-      "mx-greek-roman-classics"
-     ],
-     "TR": [
-      "tr-attila-rome"
-     ],
-     "US": [
-      "us-ancient-perspectives-on-cleopatra",
-      "us-augustus-empire-founding",
-      "us-augustus-family-laws-public-virtue",
-      "us-caesar-assassination",
-      "us-caesar-rubicon-civil-war",
-      "us-catholic-reformation-council-trent-jesuits",
-      "us-colosseum-construction",
-      "us-constantine-conversion-312",
-      "us-first-triumvirate-caesar",
-      "us-flavian-dynasty-vespasian",
-      "us-gracchi-brothers-reform",
-      "us-henry-viii-english-reformation-1534",
-      "us-julio-claudian-succession",
-      "us-marius-sulla-client-armies",
-      "us-papal-crisis-great-western-schism",
-      "us-pompeii-eruption",
-      "us-renaissance-humanism",
-      "us-roman-apotheosis-deification-emperors",
-      "us-roman-cleopatra-popular-culture-race-debate",
-      "us-roman-family-paterfamilias",
-      "us-roman-jewish-wars-second-temple-destruction",
-      "us-roman-mystery-cults-mithras-isis",
-      "us-roman-persecution-christianity-martyrdom-perpetua",
-      "us-roman-republic-founding",
-      "us-roman-republic-institutions",
-      "us-roman-romanization-gaul-britain-hadrians-wall",
-      "us-roman-slavery-system",
-      "us-roman-taxes-publicani-diocletian",
-      "us-roman-trade-commerce",
-      "us-roman-vestal-virgin-claudia-quinta",
-      "us-sack-rome-410",
-      "us-second-triumvirate-octavian",
-      "us-sulla-first-dictatorship",
-      "us-wh1-13-charlemagne-coronation",
-      "us-wh1-13-church-monasticism-medieval-west",
-      "us-wh1-13-fall-western-rome",
-      "us-wh1-13-germanic-successor-kingdoms",
-      "us-wh1-13-great-schism-1054",
-      "us-wh1-13-invasions-and-feudalism"
-     ]
-    },
-    "lanes": 9
-   },
-   {
     "id": "soviet-union",
     "canonical_en": "Soviet Union",
     "kind": "region",
@@ -164535,7 +175892,7 @@ window.WORLD = {
     ],
     "lat": 65,
     "lon": 90,
-    "coord_source": "wikidata",
+    "coord_source": "model",
     "wikidata": "Q15180",
     "events": {
      "CN": [
@@ -164621,9 +175978,9 @@ window.WORLD = {
     "ancient_names": [
      "Andalusia"
     ],
-    "lat": 40.2,
-    "lon": -3.5,
-    "coord_source": "wikidata",
+    "lat": 40.46,
+    "lon": -3.75,
+    "coord_source": "model",
     "wikidata": "Q29",
     "events": {
      "CN": [
@@ -164679,9 +176036,8 @@ window.WORLD = {
     "kind": "country",
     "modern_country": "US",
     "ancient_names": [],
-    "lat": 39.828,
-    "lon": -98.579,
-    "coord_source": "wikidata",
+    "lat": null,
+    "lon": null,
     "wikidata": "Q30",
     "events": {
      "CN": [
@@ -164742,6 +176098,7 @@ window.WORLD = {
       "mx-la-ultima-noche-del-mundo"
      ],
      "SG": [
+      "sg-2008-recession",
       "sg-china-us-relations-8838",
       "sg-cold-war-emergence",
       "sg-cold-war-emergence-8838",
@@ -164966,9 +176323,8 @@ window.WORLD = {
     "kind": "region",
     "modern_country": null,
     "ancient_names": [],
-    "lat": 21.094,
-    "lon": 7.188,
-    "coord_source": "wikidata",
+    "lat": null,
+    "lon": null,
     "wikidata": "Q15",
     "events": {
      "CN": [
@@ -165026,9 +176382,8 @@ window.WORLD = {
     "kind": "region",
     "modern_country": null,
     "ancient_names": [],
-    "lat": 19,
-    "lon": -96,
-    "coord_source": "wikidata",
+    "lat": null,
+    "lon": null,
     "wikidata": "Q828",
     "events": {
      "CN": [
@@ -165125,9 +176480,9 @@ window.WORLD = {
     "kind": "city",
     "modern_country": "IQ",
     "ancient_names": [],
-    "lat": 33.315,
-    "lon": 44.366,
-    "coord_source": "wikidata",
+    "lat": 33.31,
+    "lon": 44.36,
+    "coord_source": "model",
     "wikidata": "Q1530",
     "events": {
      "CN": [
@@ -165181,9 +176536,8 @@ window.WORLD = {
     "kind": "region",
     "modern_country": null,
     "ancient_names": [],
-    "lat": 45.3,
-    "lon": 63.9,
-    "coord_source": "wikidata",
+    "lat": null,
+    "lon": null,
     "wikidata": "Q27275",
     "events": {
      "CN": [
@@ -165236,9 +176590,9 @@ window.WORLD = {
     "kind": "region",
     "modern_country": "GB",
     "ancient_names": [],
-    "lat": 53,
-    "lon": -1,
-    "coord_source": "wikidata",
+    "lat": 52.36,
+    "lon": -1.51,
+    "coord_source": "model",
     "wikidata": "Q21",
     "events": {
      "CN": [
@@ -165313,9 +176667,9 @@ window.WORLD = {
     "kind": "city",
     "modern_country": "JP",
     "ancient_names": [],
-    "lat": 34.391,
-    "lon": 132.452,
-    "coord_source": "wikidata",
+    "lat": 34.39,
+    "lon": 132.45,
+    "coord_source": "model",
     "wikidata": "Q34664",
     "events": {
      "ET": [
@@ -165346,59 +176700,6 @@ window.WORLD = {
      "US": [
       "us-atomic-bombing-hiroshima-nagasaki",
       "us-wh-hiroshima-nagasaki-bombing-decision"
-     ]
-    },
-    "lanes": 8
-   },
-   {
-    "id": "london",
-    "canonical_en": "London",
-    "kind": "city",
-    "modern_country": "GB",
-    "ancient_names": [
-     "Londinium"
-    ],
-    "lat": 51.507,
-    "lon": -0.128,
-    "coord_source": "wikidata",
-    "wikidata": "Q84",
-    "events": {
-     "CN": [
-      "cn-alexandria-museum-origins",
-      "cn-communist-manifesto"
-     ],
-     "EG": [
-      "eg-1936-treaty",
-      "eg-balfour-declaration-1917",
-      "eg-nizip-victory-london-settlement"
-     ],
-     "ET": [
-      "et-1991-transitional-charter"
-     ],
-     "FR": [
-      "fr-academies-of-science-1662-1666",
-      "fr-de-gaulle-france-libre",
-      "fr-encyclopedie-1751",
-      "fr-juin-1940-continuer-arreter",
-      "fr-newcomen-steam-engine-1712"
-     ],
-     "GR": [
-      "gr-cyprus-struggle-invasion"
-     ],
-     "IN": [
-      "in-mesopotamia-flood-myth-archaeology"
-     ],
-     "IR": [
-      "ir-ardabil-carpet"
-     ],
-     "US": [
-      "us-child-labor-debate-1832",
-      "us-early-civil-rights-victories",
-      "us-industrial-home-illumination-appliances",
-      "us-stamp-act-repeal-declaratory-act-1766",
-      "us-wh-public-sphere-coffeehouses-salons",
-      "us-wh2-great-stink-sewer-london",
-      "us-wh2-tenement-housing-industrial-city"
      ]
     },
     "lanes": 8
@@ -165471,8 +176772,8 @@ window.WORLD = {
      "Yatrib"
     ],
     "lat": 24.47,
-    "lon": 39.61,
-    "coord_source": "wikidata",
+    "lon": 39.6,
+    "coord_source": "model",
     "wikidata": "Q35484",
     "events": {
      "CN": [
@@ -165534,8 +176835,8 @@ window.WORLD = {
     "modern_country": "JP",
     "ancient_names": [],
     "lat": 32.75,
-    "lon": 129.88,
-    "coord_source": "wikidata",
+    "lon": 129.87,
+    "coord_source": "model",
     "wikidata": "Q38234",
     "events": {
      "ET": [
@@ -165584,7 +176885,7 @@ window.WORLD = {
     "ancient_names": [],
     "lat": 43.681,
     "lon": 87.331,
-    "coord_source": "wikidata",
+    "coord_source": "model",
     "wikidata": "Q48",
     "events": {
      "CN": [
@@ -165628,9 +176929,9 @@ window.WORLD = {
     "kind": "region",
     "modern_country": "JP",
     "ancient_names": [],
-    "lat": 42,
-    "lon": 22,
-    "coord_source": "wikidata",
+    "lat": 43.0,
+    "lon": 21.0,
+    "coord_source": "model",
     "wikidata": "Q23522",
     "events": {
      "ET": [
@@ -165674,9 +176975,9 @@ window.WORLD = {
     "ancient_names": [
      "Hellas"
     ],
-    "lat": 38.5,
-    "lon": 23,
-    "coord_source": "wikidata",
+    "lat": 39.07,
+    "lon": 21.82,
+    "coord_source": "model",
     "wikidata": "Q41",
     "events": {
      "CN": [
@@ -165744,9 +177045,8 @@ window.WORLD = {
      "Nippon",
      "Nihon"
     ],
-    "lat": 35,
-    "lon": 136,
-    "coord_source": "wikidata",
+    "lat": null,
+    "lon": null,
     "wikidata": "Q17",
     "events": {
      "CN": [
@@ -165856,9 +177156,9 @@ window.WORLD = {
     "ancient_names": [
      "Bahr al-Rum"
     ],
-    "lat": 38,
-    "lon": 17,
-    "coord_source": "wikidata",
+    "lat": 35.0,
+    "lon": 18.0,
+    "coord_source": "model",
     "wikidata": "Q4918",
     "events": {
      "CN": [
@@ -165908,9 +177208,9 @@ window.WORLD = {
      "Akkad",
      "Sumer"
     ],
-    "lat": 33.7,
-    "lon": 43.5,
-    "coord_source": "wikidata",
+    "lat": 33.0,
+    "lon": 44.0,
+    "coord_source": "model",
     "wikidata": "Q11767",
     "events": {
      "CN": [
@@ -165958,9 +177258,8 @@ window.WORLD = {
     "kind": "region",
     "modern_country": null,
     "ancient_names": [],
-    "lat": 28,
-    "lon": 45,
-    "coord_source": "wikidata",
+    "lat": null,
+    "lon": null,
     "wikidata": "Q7204",
     "events": {
      "CN": [
@@ -166051,9 +177350,9 @@ window.WORLD = {
      "Russian Empire",
      "Soviet Union"
     ],
-    "lat": 66.417,
-    "lon": 94.25,
-    "coord_source": "wikidata",
+    "lat": 61.52,
+    "lon": 105.32,
+    "coord_source": "model",
     "wikidata": "Q159",
     "events": {
      "CN": [
@@ -166109,9 +177408,9 @@ window.WORLD = {
     "kind": "region",
     "modern_country": "IT",
     "ancient_names": [],
-    "lat": 37.6,
-    "lon": 14.017,
-    "coord_source": "wikidata",
+    "lat": 37.58,
+    "lon": 14.03,
+    "coord_source": "model",
     "wikidata": "Q1460",
     "events": {
      "EG": [
@@ -166152,9 +177451,9 @@ window.WORLD = {
     "ancient_names": [
      "Sham"
     ],
-    "lat": 35.217,
-    "lon": 38.583,
-    "coord_source": "wikidata",
+    "lat": 34.8,
+    "lon": 38.99,
+    "coord_source": "model",
     "wikidata": "Q858",
     "events": {
      "EG": [
@@ -166303,9 +177602,9 @@ window.WORLD = {
     "kind": "country",
     "modern_country": "AT",
     "ancient_names": [],
-    "lat": 48,
-    "lon": 14,
-    "coord_source": "wikidata",
+    "lat": 47.52,
+    "lon": 14.55,
+    "coord_source": "model",
     "wikidata": "Q40",
     "events": {
      "CN": [
@@ -166378,14 +177677,96 @@ window.WORLD = {
     "lanes": 6
    },
    {
+    "id": "beijing",
+    "canonical_en": "Beijing",
+    "kind": "city",
+    "modern_country": "CN",
+    "ancient_names": [
+     "Dadu",
+     "Yuanmingyuan",
+     "Peking",
+     "Zhongdu",
+     "Khanbaliq"
+    ],
+    "lat": 39.9,
+    "lon": 116.41,
+    "coord_source": "model",
+    "wikidata": "Q956",
+    "events": {
+     "CN": [
+      "cn-1954-constitution",
+      "cn-1954-constitution-legal-system",
+      "cn-1978-third-plenum",
+      "cn-2020-civil-code",
+      "cn-beijing-library-founding",
+      "cn-boxer-protocol",
+      "cn-cai-yuanpei-peking-university-reform",
+      "cn-five-principles-bandung-breakthrough",
+      "cn-founding-prc",
+      "cn-hundred-days-reform",
+      "cn-industrial-achievements-and-return-to-world",
+      "cn-may-fourth-movement",
+      "cn-ming-qing-dynastic-transition",
+      "cn-ming-qing-economy-culture-innovation",
+      "cn-new-china-clean-house-diplomacy",
+      "cn-new-culture-movement",
+      "cn-qing-closed-door-policy",
+      "cn-republican-civil-service-1912-1929",
+      "cn-ricci-jesuits-west-learning",
+      "cn-second-opium-war",
+      "cn-self-strengthening-movement",
+      "cn-third-plenum",
+      "cn-warlord-era",
+      "cn-wen-tianxiang-martyrdom",
+      "cn-womens-rights-dawn-1910s",
+      "cn-yuan-shikai-dictatorship",
+      "cn-yuan-shikai-monarchy",
+      "cn-yuan-unification-provincial"
+     ],
+     "FR": [
+      "fr-may-fourth-1919",
+      "fr-prc-founding-1949",
+      "fr-tiananmen-1989"
+     ],
+     "IN": [
+      "in-establishment-prc",
+      "in-may-fourth-movement"
+     ],
+     "JP": [
+      "jp-mongol-empire"
+     ],
+     "SG": [
+      "sg-china-diplomatic-relations-1990",
+      "sg-yip-pin-xiu-paralympics-gold"
+     ],
+     "US": [
+      "us-china-opium-wars-century-humiliation",
+      "us-forbidden-city-beijing-ming",
+      "us-hongwu-ming-founding-1368",
+      "us-nixon-china-detente-1971-1974",
+      "us-second-opium-war",
+      "us-sino-japanese-war-escalates-1931-1937",
+      "us-sui-grand-canal",
+      "us-tumu-crisis-1449",
+      "us-wh-chinese-communist-victory-prc",
+      "us-wh-cultural-revolution-red-guards",
+      "us-wh-deng-xiaoping-china-reforms-opening",
+      "us-wh-sack-of-zhongdu-1215",
+      "us-wh-yuan-dynasty-kublai-china",
+      "us-wh2-boxer-uprising-1900",
+      "us-yuan-dynasty-fall-1368"
+     ]
+    },
+    "lanes": 6
+   },
+   {
     "id": "cuba",
     "canonical_en": "Cuba",
     "kind": "country",
     "modern_country": "CU",
     "ancient_names": [],
-    "lat": 22,
-    "lon": -79.5,
-    "coord_source": "wikidata",
+    "lat": null,
+    "lon": null,
     "wikidata": "Q241",
     "events": {
      "CN": [
@@ -166428,9 +177809,9 @@ window.WORLD = {
     "kind": "city",
     "modern_country": "SY",
     "ancient_names": [],
-    "lat": 33.513,
-    "lon": 36.292,
-    "coord_source": "wikidata",
+    "lat": 33.51,
+    "lon": 36.28,
+    "coord_source": "model",
     "wikidata": "Q3766",
     "events": {
      "EG": [
@@ -166467,8 +177848,8 @@ window.WORLD = {
     "modern_country": "CH",
     "ancient_names": [],
     "lat": 46.2,
-    "lon": 6.15,
-    "coord_source": "wikidata",
+    "lon": 6.14,
+    "coord_source": "model",
     "wikidata": "Q71",
     "events": {
      "CN": [
@@ -166540,9 +177921,9 @@ window.WORLD = {
     "ancient_names": [
      "Mesopotamia"
     ],
-    "lat": 33,
-    "lon": 43,
-    "coord_source": "wikidata",
+    "lat": 33.31,
+    "lon": 44.36,
+    "coord_source": "model",
     "wikidata": "Q796",
     "events": {
      "EG": [
@@ -166624,9 +178005,8 @@ window.WORLD = {
     "kind": "region",
     "modern_country": null,
     "ancient_names": [],
-    "lat": 41,
-    "lon": 29,
-    "coord_source": "wikidata",
+    "lat": null,
+    "lon": null,
     "wikidata": "Q12560",
     "events": {
      "FR": [
@@ -166681,9 +178061,9 @@ window.WORLD = {
     "kind": "city",
     "modern_country": "US",
     "ancient_names": [],
-    "lat": 37.775,
-    "lon": -122.419,
-    "coord_source": "wikidata",
+    "lat": 37.77,
+    "lon": -122.41,
+    "coord_source": "model",
     "wikidata": "Q62",
     "events": {
      "CN": [
@@ -166716,9 +178096,9 @@ window.WORLD = {
     "kind": "city",
     "modern_country": "BA",
     "ancient_names": [],
-    "lat": 43.856,
-    "lon": 18.413,
-    "coord_source": "wikidata",
+    "lat": 43.86,
+    "lon": 18.41,
+    "coord_source": "model",
     "wikidata": "Q11194",
     "events": {
      "CN": [
@@ -166750,9 +178130,9 @@ window.WORLD = {
     "ancient_names": [
      "Formosa"
     ],
-    "lat": 24,
-    "lon": 121,
-    "coord_source": "wikidata",
+    "lat": 23.7,
+    "lon": 120.96,
+    "coord_source": "model",
     "wikidata": "Q865",
     "events": {
      "CN": [
@@ -166792,9 +178172,8 @@ window.WORLD = {
      "French Indochina",
      "Đại Việt"
     ],
-    "lat": 16,
-    "lon": 108,
-    "coord_source": "wikidata",
+    "lat": null,
+    "lon": null,
     "wikidata": "Q881",
     "events": {
      "CN": [
@@ -166840,9 +178219,8 @@ window.WORLD = {
      "Mali",
      "Songhai"
     ],
-    "lat": 12,
-    "lon": 3,
-    "coord_source": "wikidata",
+    "lat": null,
+    "lon": null,
     "wikidata": "Q4412",
     "events": {
      "CN": [
@@ -166942,9 +178320,8 @@ window.WORLD = {
     "kind": "sea",
     "modern_country": null,
     "ancient_names": [],
-    "lat": 0,
-    "lon": -30,
-    "coord_source": "wikidata",
+    "lat": null,
+    "lon": null,
     "wikidata": "Q97",
     "events": {
      "CN": [
@@ -166973,85 +178350,6 @@ window.WORLD = {
     "lanes": 5
    },
    {
-    "id": "beijing",
-    "canonical_en": "Beijing",
-    "kind": "city",
-    "modern_country": "CN",
-    "ancient_names": [
-     "Dadu",
-     "Yuanmingyuan",
-     "Peking",
-     "Zhongdu",
-     "Khanbaliq"
-    ],
-    "lat": 39.904,
-    "lon": 116.408,
-    "coord_source": "wikidata",
-    "wikidata": "Q956",
-    "events": {
-     "CN": [
-      "cn-1954-constitution",
-      "cn-1954-constitution-legal-system",
-      "cn-1978-third-plenum",
-      "cn-2020-civil-code",
-      "cn-beijing-library-founding",
-      "cn-boxer-protocol",
-      "cn-cai-yuanpei-peking-university-reform",
-      "cn-five-principles-bandung-breakthrough",
-      "cn-founding-prc",
-      "cn-hundred-days-reform",
-      "cn-industrial-achievements-and-return-to-world",
-      "cn-may-fourth-movement",
-      "cn-ming-qing-dynastic-transition",
-      "cn-ming-qing-economy-culture-innovation",
-      "cn-new-china-clean-house-diplomacy",
-      "cn-new-culture-movement",
-      "cn-qing-closed-door-policy",
-      "cn-republican-civil-service-1912-1929",
-      "cn-ricci-jesuits-west-learning",
-      "cn-second-opium-war",
-      "cn-self-strengthening-movement",
-      "cn-third-plenum",
-      "cn-warlord-era",
-      "cn-wen-tianxiang-martyrdom",
-      "cn-womens-rights-dawn-1910s",
-      "cn-yuan-shikai-dictatorship",
-      "cn-yuan-shikai-monarchy",
-      "cn-yuan-unification-provincial"
-     ],
-     "FR": [
-      "fr-may-fourth-1919",
-      "fr-prc-founding-1949",
-      "fr-tiananmen-1989"
-     ],
-     "IN": [
-      "in-establishment-prc",
-      "in-may-fourth-movement"
-     ],
-     "JP": [
-      "jp-mongol-empire"
-     ],
-     "US": [
-      "us-china-opium-wars-century-humiliation",
-      "us-forbidden-city-beijing-ming",
-      "us-hongwu-ming-founding-1368",
-      "us-nixon-china-detente-1971-1974",
-      "us-second-opium-war",
-      "us-sino-japanese-war-escalates-1931-1937",
-      "us-sui-grand-canal",
-      "us-tumu-crisis-1449",
-      "us-wh-chinese-communist-victory-prc",
-      "us-wh-cultural-revolution-red-guards",
-      "us-wh-deng-xiaoping-china-reforms-opening",
-      "us-wh-sack-of-zhongdu-1215",
-      "us-wh-yuan-dynasty-kublai-china",
-      "us-wh2-boxer-uprising-1900",
-      "us-yuan-dynasty-fall-1368"
-     ]
-    },
-    "lanes": 5
-   },
-   {
     "id": "cairo",
     "canonical_en": "Cairo",
     "kind": "city",
@@ -167059,9 +178357,9 @@ window.WORLD = {
     "ancient_names": [
      "Qahira"
     ],
-    "lat": 30.044,
-    "lon": 31.236,
-    "coord_source": "wikidata",
+    "lat": 30.04,
+    "lon": 31.24,
+    "coord_source": "model",
     "wikidata": "Q85",
     "events": {
      "CN": [
@@ -167114,9 +178412,8 @@ window.WORLD = {
     "ancient_names": [
      "West Indies"
     ],
-    "lat": 15,
-    "lon": -73,
-    "coord_source": "wikidata",
+    "lat": null,
+    "lon": null,
     "wikidata": "Q664609",
     "events": {
      "CN": [
@@ -167183,9 +178480,8 @@ window.WORLD = {
     "kind": "sea",
     "modern_country": null,
     "ancient_names": [],
-    "lat": -20,
-    "lon": 80,
-    "coord_source": "wikidata",
+    "lat": null,
+    "lon": null,
     "wikidata": "Q1239",
     "events": {
      "CN": [
@@ -167220,9 +178516,8 @@ window.WORLD = {
      "Il-Khanid Iran",
      "Persia"
     ],
-    "lat": 32,
-    "lon": 53,
-    "coord_source": "wikidata",
+    "lat": null,
+    "lon": null,
     "wikidata": "Q794",
     "events": {
      "FR": [
@@ -167293,9 +178588,9 @@ window.WORLD = {
      "Hebrew Kingdom",
      "Kingdom of Israel"
     ],
-    "lat": 31,
-    "lon": 35,
-    "coord_source": "wikidata",
+    "lat": 31.95,
+    "lon": 35.23,
+    "coord_source": "model",
     "wikidata": "Q801",
     "events": {
      "EG": [
@@ -167361,9 +178656,9 @@ window.WORLD = {
     "kind": "city",
     "modern_country": "US",
     "ancient_names": [],
-    "lat": 43,
-    "lon": -75,
-    "coord_source": "wikidata",
+    "lat": 40.71,
+    "lon": -74.01,
+    "coord_source": "model",
     "wikidata": "Q1384",
     "events": {
      "CN": [
@@ -167398,9 +178693,8 @@ window.WORLD = {
     "kind": "region",
     "modern_country": null,
     "ancient_names": [],
-    "lat": 30.441,
-    "lon": 9.682,
-    "coord_source": "wikidata",
+    "lat": null,
+    "lon": null,
     "wikidata": "Q27381",
     "events": {
      "ET": [
@@ -167441,9 +178735,8 @@ window.WORLD = {
     "kind": "region",
     "modern_country": null,
     "ancient_names": [],
-    "lat": 47,
-    "lon": -105,
-    "coord_source": "wikidata",
+    "lat": null,
+    "lon": null,
     "wikidata": "Q49",
     "events": {
      "CN": [
@@ -167518,9 +178811,8 @@ window.WORLD = {
     "kind": "sea",
     "modern_country": null,
     "ancient_names": [],
-    "lat": 26,
-    "lon": 52,
-    "coord_source": "wikidata",
+    "lat": null,
+    "lon": null,
     "wikidata": "Q34675",
     "events": {
      "CN": [
@@ -167548,9 +178840,9 @@ window.WORLD = {
     "kind": "country",
     "modern_country": "PL",
     "ancient_names": [],
-    "lat": 52,
-    "lon": 19,
-    "coord_source": "wikidata",
+    "lat": 51.92,
+    "lon": 19.15,
+    "coord_source": "model",
     "wikidata": "Q36",
     "events": {
      "CN": [
@@ -167585,9 +178877,9 @@ window.WORLD = {
     "ancient_names": [
      "Lusitania"
     ],
-    "lat": 38.7,
-    "lon": -9.183,
-    "coord_source": "wikidata",
+    "lat": 39.4,
+    "lon": -8.22,
+    "coord_source": "model",
     "wikidata": "Q45",
     "events": {
      "CN": [
@@ -167615,9 +178907,9 @@ window.WORLD = {
     "kind": "region",
     "modern_country": "DE",
     "ancient_names": [],
-    "lat": 53,
-    "lon": 13,
-    "coord_source": "wikidata",
+    "lat": 54.0,
+    "lon": 20.0,
+    "coord_source": "model",
     "wikidata": "Q38872",
     "events": {
      "CN": [
@@ -167646,9 +178938,8 @@ window.WORLD = {
     "kind": "region",
     "modern_country": null,
     "ancient_names": [],
-    "lat": 41.9,
-    "lon": 12.5,
-    "coord_source": "wikidata",
+    "lat": null,
+    "lon": null,
     "wikidata": "Q2277",
     "events": {
      "FR": [
@@ -167690,9 +178981,9 @@ window.WORLD = {
      "Leningrad",
      "Petrograd"
     ],
-    "lat": 59.95,
-    "lon": 30.317,
-    "coord_source": "wikidata",
+    "lat": 59.93,
+    "lon": 30.36,
+    "coord_source": "model",
     "wikidata": "Q656",
     "events": {
      "CN": [
@@ -167723,7 +179014,7 @@ window.WORLD = {
     "ancient_names": [],
     "lat": 12,
     "lon": 105.1,
-    "coord_source": "wikidata",
+    "coord_source": "model",
     "wikidata": "Q11708",
     "events": {
      "CN": [
@@ -167799,6 +179090,53 @@ window.WORLD = {
     "lanes": 5
    },
    {
+    "id": "united-kingdom",
+    "canonical_en": "United Kingdom",
+    "kind": "country",
+    "modern_country": "GB",
+    "ancient_names": [
+     "Britain",
+     "Great Britain"
+    ],
+    "lat": 55.38,
+    "lon": -3.44,
+    "coord_source": "model",
+    "wikidata": "Q145",
+    "events": {
+     "CN": [
+      "cn-britain-urbanization-1851",
+      "cn-british-civil-service",
+      "cn-early-labor-movement",
+      "cn-enlightenment",
+      "cn-industrial-revolution-begins",
+      "cn-second-industrial-revolution",
+      "cn-steam-engine-watt",
+      "cn-tariff-income-tax-sovereignty",
+      "cn-western-grassroots-self-governance",
+      "cn-world-currency-system"
+     ],
+     "FR": [
+      "fr-brexit",
+      "fr-cobden-chevalier-treaty",
+      "fr-nuclear-proliferation-1952-1964",
+      "fr-reagan-thatcher-neoliberalism"
+     ],
+     "JP": [
+      "jp-industrial-revolution",
+      "jp-industrial-revolution-and-opening"
+     ],
+     "SG": [
+      "sg-fpda-1971"
+     ],
+     "US": [
+      "us-wh-eu-formation-expansion",
+      "us-wh-human-toll-of-world-war-ii",
+      "us-wh-suez-crisis-nationalization-canal"
+     ]
+    },
+    "lanes": 5
+   },
+   {
     "id": "vienna",
     "canonical_en": "Vienna",
     "kind": "city",
@@ -167806,9 +179144,9 @@ window.WORLD = {
     "ancient_names": [
      "Vindobona"
     ],
-    "lat": 48.208,
-    "lon": 16.372,
-    "coord_source": "wikidata",
+    "lat": 48.21,
+    "lon": 16.37,
+    "coord_source": "model",
     "wikidata": "Q1741",
     "events": {
      "ET": [
@@ -167834,14 +179172,14 @@ window.WORLD = {
     "lanes": 5
    },
    {
-    "id": "washington-d-c",
+    "id": "washington-d-c-city",
     "canonical_en": "Washington, D.C.",
     "kind": "city",
     "modern_country": "US",
     "ancient_names": [],
-    "lat": 38.895,
-    "lon": -77.037,
-    "coord_source": "wikidata",
+    "lat": 38.91,
+    "lon": -77.04,
+    "coord_source": "model",
     "wikidata": "Q61",
     "events": {
      "CN": [
@@ -167973,9 +179311,9 @@ window.WORLD = {
     "kind": "country",
     "modern_country": "DZ",
     "ancient_names": [],
-    "lat": 28,
-    "lon": 1,
-    "coord_source": "wikidata",
+    "lat": 28.03,
+    "lon": 1.66,
+    "coord_source": "model",
     "wikidata": "Q262",
     "events": {
      "CN": [
@@ -168062,14 +179400,43 @@ window.WORLD = {
     "lanes": 4
    },
    {
+    "id": "australia",
+    "canonical_en": "Australia",
+    "kind": "country",
+    "modern_country": "AU",
+    "ancient_names": [],
+    "lat": -25.27,
+    "lon": 133.78,
+    "coord_source": "model",
+    "wikidata": "Q408",
+    "events": {
+     "CN": [
+      "cn-chinese-coolies-america-oceania"
+     ],
+     "IN": [
+      "in-australian-colonisation",
+      "in-colonisation-native-resistance",
+      "in-modern-human-origins-debate"
+     ],
+     "SG": [
+      "sg-fpda-1971"
+     ],
+     "US": [
+      "us-out-of-africa-migration",
+      "us-wh2-white-australia-policy-1901"
+     ]
+    },
+    "lanes": 4
+   },
+   {
     "id": "bandung",
     "canonical_en": "Bandung",
     "kind": "city",
     "modern_country": "ID",
     "ancient_names": [],
-    "lat": -6.922,
-    "lon": 107.607,
-    "coord_source": "wikidata",
+    "lat": -6.9,
+    "lon": 107.61,
+    "coord_source": "model",
     "wikidata": "Q10389",
     "events": {
      "CN": [
@@ -168089,14 +179456,42 @@ window.WORLD = {
     "lanes": 4
    },
    {
+    "id": "bengal",
+    "canonical_en": "Bengal",
+    "kind": "region",
+    "modern_country": "IN",
+    "ancient_names": [],
+    "lat": null,
+    "lon": null,
+    "events": {
+     "CN": [
+      "cn-british-plunder-india"
+     ],
+     "IN": [
+      "in-permanent-settlement",
+      "in-reading-colonial-archive"
+     ],
+     "SG": [
+      "sg-eic-monopoly-abolition-1813"
+     ],
+     "US": [
+      "us-india-deindustrialization",
+      "us-indian-mutiny-1857",
+      "us-seven-years-war-eic-india-conquest",
+      "us-wh2-tilak-swadeshi-1905"
+     ]
+    },
+    "lanes": 4
+   },
+   {
     "id": "brazil",
     "canonical_en": "Brazil",
     "kind": "country",
     "modern_country": "BR",
     "ancient_names": [],
-    "lat": -14,
-    "lon": -53,
-    "coord_source": "wikidata",
+    "lat": -14.24,
+    "lon": -51.93,
+    "coord_source": "model",
     "wikidata": "Q155",
     "events": {
      "CN": [
@@ -168178,9 +179573,8 @@ window.WORLD = {
     "kind": "region",
     "modern_country": null,
     "ancient_names": [],
-    "lat": 41.013,
-    "lon": 28.98,
-    "coord_source": "wikidata",
+    "lat": null,
+    "lon": null,
     "wikidata": "Q12544",
     "events": {
      "EG": [
@@ -168240,9 +179634,8 @@ window.WORLD = {
     "kind": "region",
     "modern_country": null,
     "ancient_names": [],
-    "lat": -1.3,
-    "lon": 36.847,
-    "coord_source": "wikidata",
+    "lat": null,
+    "lon": null,
     "wikidata": "Q27407",
     "events": {
      "CN": [
@@ -168275,9 +179668,9 @@ window.WORLD = {
     "ancient_names": [
      "Abyssinia"
     ],
-    "lat": 9,
-    "lon": 40,
-    "coord_source": "wikidata",
+    "lat": 9.15,
+    "lon": 40.49,
+    "coord_source": "model",
     "wikidata": "Q115",
     "events": {
      "CN": [
@@ -168387,9 +179780,9 @@ window.WORLD = {
     "kind": "landmark",
     "modern_country": "PK",
     "ancient_names": [],
-    "lat": 30.633,
-    "lon": 72.867,
-    "coord_source": "wikidata",
+    "lat": 30.62,
+    "lon": 72.86,
+    "coord_source": "model",
     "wikidata": "Q185562",
     "events": {
      "ET": [
@@ -168507,9 +179900,9 @@ window.WORLD = {
     "ancient_names": [
      "Heian-kyo"
     ],
-    "lat": 35.012,
-    "lon": 135.768,
-    "coord_source": "wikidata",
+    "lat": 35.01,
+    "lon": 135.77,
+    "coord_source": "model",
     "wikidata": "Q34600",
     "events": {
      "CN": [
@@ -168545,9 +179938,8 @@ window.WORLD = {
     "kind": "region",
     "modern_country": null,
     "ancient_names": [],
-    "lat": -1.107,
-    "lon": -68.097,
-    "coord_source": "wikidata",
+    "lat": null,
+    "lon": null,
     "wikidata": "Q12585",
     "events": {
      "CN": [
@@ -168576,9 +179968,9 @@ window.WORLD = {
     "ancient_names": [
      "Mexica"
     ],
-    "lat": 23,
-    "lon": -102,
-    "coord_source": "wikidata",
+    "lat": 23.63,
+    "lon": -102.55,
+    "coord_source": "model",
     "wikidata": "Q96",
     "events": {
      "CN": [
@@ -168632,9 +180024,9 @@ window.WORLD = {
     "ancient_names": [
      "Mediolanum"
     ],
-    "lat": 45.467,
+    "lat": 45.46,
     "lon": 9.19,
-    "coord_source": "wikidata",
+    "coord_source": "model",
     "wikidata": "Q490",
     "events": {
      "FR": [
@@ -168659,9 +180051,9 @@ window.WORLD = {
     "kind": "landmark",
     "modern_country": "PK",
     "ancient_names": [],
-    "lat": 27.329,
-    "lon": 68.139,
-    "coord_source": "wikidata",
+    "lat": 27.33,
+    "lon": 68.14,
+    "coord_source": "model",
     "wikidata": "Q5725",
     "events": {
      "ET": [
@@ -168685,9 +180077,9 @@ window.WORLD = {
     "kind": "city",
     "modern_country": "RU",
     "ancient_names": [],
-    "lat": 55.751,
-    "lon": 37.617,
-    "coord_source": "wikidata",
+    "lat": 55.75,
+    "lon": 37.62,
+    "coord_source": "model",
     "wikidata": "Q649",
     "events": {
      "CN": [
@@ -168722,9 +180114,9 @@ window.WORLD = {
     "ancient_names": [
      "New York"
     ],
-    "lat": 40.713,
-    "lon": -74.006,
-    "coord_source": "wikidata",
+    "lat": 40.71,
+    "lon": -74.01,
+    "coord_source": "model",
     "wikidata": "Q60",
     "events": {
      "FR": [
@@ -168769,9 +180161,9 @@ window.WORLD = {
     "kind": "city",
     "modern_country": "IR",
     "ancient_names": [],
-    "lat": 36.213,
-    "lon": 58.796,
-    "coord_source": "wikidata",
+    "lat": 36.21,
+    "lon": 58.77,
+    "coord_source": "model",
     "wikidata": "Q131350",
     "events": {
      "IN": [
@@ -168796,9 +180188,8 @@ window.WORLD = {
     "kind": "sea",
     "modern_country": null,
     "ancient_names": [],
-    "lat": 0,
-    "lon": -160,
-    "coord_source": "wikidata",
+    "lat": null,
+    "lon": null,
     "wikidata": "Q98",
     "events": {
      "ET": [
@@ -168826,9 +180217,9 @@ window.WORLD = {
     "ancient_names": [
      "Morea"
     ],
-    "lat": 37.4,
-    "lon": 22.3,
-    "coord_source": "wikidata",
+    "lat": 37.5,
+    "lon": 23.0,
+    "coord_source": "model",
     "wikidata": "Q78967",
     "events": {
      "EG": [
@@ -168849,14 +180240,45 @@ window.WORLD = {
     "lanes": 4
    },
    {
+    "id": "philippines",
+    "canonical_en": "Philippines",
+    "kind": "country",
+    "modern_country": "PH",
+    "ancient_names": [],
+    "lat": null,
+    "lon": null,
+    "wikidata": "Q928",
+    "events": {
+     "CN": [
+      "cn-magellan-circumnavigation-1519-1522"
+     ],
+     "MX": [
+      "mx-escuadron-201",
+      "mx-spanish-american-war"
+     ],
+     "SG": [
+      "sg-asian-financial-crisis"
+     ],
+     "US": [
+      "us-lapulapu-folk-hero",
+      "us-pacific-china-india-theaters-1941-1945",
+      "us-pearl-harbor-attack-1941",
+      "us-philippine-american-war-1899",
+      "us-spanish-american-war-1898",
+      "us-wh2-philippine-american-war",
+      "us-wh2-spanish-american-war-1898"
+     ]
+    },
+    "lanes": 4
+   },
+   {
     "id": "red-sea",
     "canonical_en": "Red Sea",
     "kind": "sea",
     "modern_country": null,
     "ancient_names": [],
-    "lat": 22,
-    "lon": 38,
-    "coord_source": "wikidata",
+    "lat": null,
+    "lon": null,
     "wikidata": "Q23406",
     "events": {
      "CN": [
@@ -168883,9 +180305,9 @@ window.WORLD = {
     "kind": "country",
     "modern_country": "ZA",
     "ancient_names": [],
-    "lat": -29,
-    "lon": 24,
-    "coord_source": "wikidata",
+    "lat": -30.56,
+    "lon": 22.94,
+    "coord_source": "model",
     "wikidata": "Q258",
     "events": {
      "ET": [
@@ -168913,9 +180335,9 @@ window.WORLD = {
     "kind": "city",
     "modern_country": "GR",
     "ancient_names": [],
-    "lat": 37.082,
-    "lon": 22.424,
-    "coord_source": "wikidata",
+    "lat": 37.08,
+    "lon": 23.42,
+    "coord_source": "model",
     "wikidata": "Q5690",
     "events": {
      "CN": [
@@ -168970,9 +180392,8 @@ window.WORLD = {
     "kind": "region",
     "modern_country": "US",
     "ancient_names": [],
-    "lat": 39.284,
-    "lon": -76.61,
-    "coord_source": "wikidata",
+    "lat": null,
+    "lon": null,
     "wikidata": "Q179997",
     "events": {
      "CN": [
@@ -168999,9 +180420,9 @@ window.WORLD = {
     "ancient_names": [
      "Edo"
     ],
-    "lat": 35.689,
-    "lon": 139.692,
-    "coord_source": "wikidata",
+    "lat": 35.68,
+    "lon": 139.69,
+    "coord_source": "model",
     "wikidata": "Q1490",
     "events": {
      "CN": [
@@ -169077,9 +180498,9 @@ window.WORLD = {
      "Anatolia",
      "Ottoman Empire"
     ],
-    "lat": 39,
-    "lon": 36,
-    "coord_source": "wikidata",
+    "lat": 38.96,
+    "lon": 35.24,
+    "coord_source": "model",
     "wikidata": "Q43",
     "events": {
      "GR": [
@@ -169110,50 +180531,6 @@ window.WORLD = {
       "us-ottoman-collapse-turkish-mandates-1918-1932",
       "us-wh-cuban-missile-crisis-nuclear-brink",
       "us-wh-truman-doctrine-greece-turkey"
-     ]
-    },
-    "lanes": 4
-   },
-   {
-    "id": "united-kingdom",
-    "canonical_en": "United Kingdom",
-    "kind": "country",
-    "modern_country": "GB",
-    "ancient_names": [
-     "Britain",
-     "Great Britain"
-    ],
-    "lat": 54.6,
-    "lon": -2,
-    "coord_source": "wikidata",
-    "wikidata": "Q145",
-    "events": {
-     "CN": [
-      "cn-britain-urbanization-1851",
-      "cn-british-civil-service",
-      "cn-early-labor-movement",
-      "cn-enlightenment",
-      "cn-industrial-revolution-begins",
-      "cn-second-industrial-revolution",
-      "cn-steam-engine-watt",
-      "cn-tariff-income-tax-sovereignty",
-      "cn-western-grassroots-self-governance",
-      "cn-world-currency-system"
-     ],
-     "FR": [
-      "fr-brexit",
-      "fr-cobden-chevalier-treaty",
-      "fr-nuclear-proliferation-1952-1964",
-      "fr-reagan-thatcher-neoliberalism"
-     ],
-     "JP": [
-      "jp-industrial-revolution",
-      "jp-industrial-revolution-and-opening"
-     ],
-     "US": [
-      "us-wh-eu-formation-expansion",
-      "us-wh-human-toll-of-world-war-ii",
-      "us-wh-suez-crisis-nationalization-canal"
      ]
     },
     "lanes": 4
@@ -169258,9 +180635,8 @@ window.WORLD = {
     "kind": "region",
     "modern_country": null,
     "ancient_names": [],
-    "lat": 33.315,
-    "lon": 44.366,
-    "coord_source": "wikidata",
+    "lat": null,
+    "lon": null,
     "wikidata": "Q12536",
     "events": {
      "EG": [
@@ -169281,9 +180657,8 @@ window.WORLD = {
     "kind": "region",
     "modern_country": "GR",
     "ancient_names": [],
-    "lat": 38.5,
-    "lon": 23,
-    "coord_source": "wikidata",
+    "lat": null,
+    "lon": null,
     "wikidata": "Q11772",
     "events": {
      "IR": [
@@ -169307,9 +180682,8 @@ window.WORLD = {
     "kind": "region",
     "modern_country": null,
     "ancient_names": [],
-    "lat": 10.5,
-    "lon": 15.5,
-    "coord_source": "wikidata",
+    "lat": null,
+    "lon": null,
     "wikidata": "Q143487",
     "events": {
      "CN": [
@@ -169357,65 +180731,14 @@ window.WORLD = {
     "lanes": 3
    },
    {
-    "id": "australia",
-    "canonical_en": "Australia",
-    "kind": "country",
-    "modern_country": "AU",
-    "ancient_names": [],
-    "lat": -25,
-    "lon": 133,
-    "coord_source": "wikidata",
-    "wikidata": "Q408",
-    "events": {
-     "CN": [
-      "cn-chinese-coolies-america-oceania"
-     ],
-     "IN": [
-      "in-australian-colonisation",
-      "in-colonisation-native-resistance",
-      "in-modern-human-origins-debate"
-     ],
-     "US": [
-      "us-out-of-africa-migration",
-      "us-wh2-white-australia-policy-1901"
-     ]
-    },
-    "lanes": 3
-   },
-   {
-    "id": "bengal",
-    "canonical_en": "Bengal",
-    "kind": "region",
-    "modern_country": "IN",
-    "ancient_names": [],
-    "lat": null,
-    "lon": null,
-    "events": {
-     "CN": [
-      "cn-british-plunder-india"
-     ],
-     "IN": [
-      "in-permanent-settlement",
-      "in-reading-colonial-archive"
-     ],
-     "US": [
-      "us-india-deindustrialization",
-      "us-indian-mutiny-1857",
-      "us-seven-years-war-eic-india-conquest",
-      "us-wh2-tilak-swadeshi-1905"
-     ]
-    },
-    "lanes": 3
-   },
-   {
     "id": "black-sea",
     "canonical_en": "Black Sea",
     "kind": "sea",
     "modern_country": null,
     "ancient_names": [],
-    "lat": 43.41,
-    "lon": 34.26,
-    "coord_source": "wikidata",
+    "lat": 42.5,
+    "lon": 35.0,
+    "coord_source": "model",
     "wikidata": "Q166",
     "events": {
      "GR": [
@@ -169439,9 +180762,9 @@ window.WORLD = {
     "ancient_names": [
      "Transoxiana"
     ],
-    "lat": 39.775,
-    "lon": 64.429,
-    "coord_source": "wikidata",
+    "lat": 39.77,
+    "lon": 64.42,
+    "coord_source": "model",
     "wikidata": "Q5764",
     "events": {
      "IN": [
@@ -169463,9 +180786,8 @@ window.WORLD = {
     "kind": "region",
     "modern_country": "US",
     "ancient_names": [],
-    "lat": 37,
-    "lon": -120,
-    "coord_source": "wikidata",
+    "lat": null,
+    "lon": null,
     "wikidata": "Q99",
     "events": {
      "CN": [
@@ -169495,7 +180817,7 @@ window.WORLD = {
     ],
     "lat": 12.5,
     "lon": 105,
-    "coord_source": "wikidata",
+    "coord_source": "model",
     "wikidata": "Q424",
     "events": {
      "FR": [
@@ -169566,9 +180888,9 @@ window.WORLD = {
     "ancient_names": [
      "Cuzco"
     ],
-    "lat": -13.517,
-    "lon": -71.979,
-    "coord_source": "wikidata",
+    "lat": -13.53,
+    "lon": -71.98,
+    "coord_source": "model",
     "wikidata": "Q5582862",
     "events": {
      "CN": [
@@ -169592,9 +180914,9 @@ window.WORLD = {
     "kind": "country",
     "modern_country": "CY",
     "ancient_names": [],
-    "lat": 35,
-    "lon": 33,
-    "coord_source": "wikidata",
+    "lat": 35.13,
+    "lon": 33.43,
+    "coord_source": "model",
     "wikidata": "Q229",
     "events": {
      "GR": [
@@ -169624,7 +180946,7 @@ window.WORLD = {
     ],
     "lat": 28.667,
     "lon": 77.217,
-    "coord_source": "wikidata",
+    "coord_source": "model",
     "wikidata": "Q1353",
     "events": {
      "CN": [
@@ -169773,9 +181095,8 @@ window.WORLD = {
     "kind": "region",
     "modern_country": null,
     "ancient_names": [],
-    "lat": 36,
-    "lon": 40,
-    "coord_source": "wikidata",
+    "lat": null,
+    "lon": null,
     "wikidata": "Q170526",
     "events": {
      "EG": [
@@ -169863,9 +181184,9 @@ window.WORLD = {
     "kind": "city",
     "modern_country": "EG",
     "ancient_names": [],
-    "lat": 29.987,
-    "lon": 31.212,
-    "coord_source": "wikidata",
+    "lat": 30.01,
+    "lon": 31.13,
+    "coord_source": "model",
     "wikidata": "Q81788",
     "events": {
      "EG": [
@@ -169886,9 +181207,9 @@ window.WORLD = {
     "kind": "region",
     "modern_country": null,
     "ancient_names": [],
-    "lat": 33,
+    "lat": 33.1,
     "lon": 35.75,
-    "coord_source": "wikidata",
+    "coord_source": "model",
     "wikidata": "Q83210",
     "events": {
      "EG": [
@@ -169914,9 +181235,9 @@ window.WORLD = {
      "Saint Domingue",
      "Saint-Domingue"
     ],
-    "lat": 19,
-    "lon": -72.8,
-    "coord_source": "wikidata",
+    "lat": 18.97,
+    "lon": -72.29,
+    "coord_source": "model",
     "wikidata": "Q790",
     "events": {
      "CN": [
@@ -169981,6 +181302,35 @@ window.WORLD = {
     "lanes": 3
    },
    {
+    "id": "indonesia",
+    "canonical_en": "Indonesia",
+    "kind": "country",
+    "modern_country": "ID",
+    "ancient_names": [
+     "Dutch East Indies"
+    ],
+    "lat": null,
+    "lon": null,
+    "wikidata": "Q252",
+    "events": {
+     "FR": [
+      "fr-decolonization-wave-1945-1962"
+     ],
+     "SG": [
+      "sg-asian-financial-crisis",
+      "sg-indonesia-sand-ban-2007"
+     ],
+     "US": [
+      "us-borobudur-shailendra-monument",
+      "us-cave-paintings-venus-figurines",
+      "us-islamic-slave-trade",
+      "us-technological-means-imperialism",
+      "us-wh-srivijaya-malacca-chola-raid"
+     ]
+    },
+    "lanes": 3
+   },
+   {
     "id": "iranian-plateau",
     "canonical_en": "Iranian plateau",
     "kind": "region",
@@ -169990,9 +181340,8 @@ window.WORLD = {
      "Hegmataneh",
      "Ecbatana"
     ],
-    "lat": 36.283,
-    "lon": 59.05,
-    "coord_source": "wikidata",
+    "lat": null,
+    "lon": null,
     "wikidata": "Q237660",
     "events": {
      "CN": [
@@ -170018,9 +181367,9 @@ window.WORLD = {
     "ancient_names": [
      "Ispahan"
     ],
-    "lat": 32.653,
-    "lon": 51.675,
-    "coord_source": "wikidata",
+    "lat": 32.66,
+    "lon": 51.67,
+    "coord_source": "model",
     "wikidata": "Q42053",
     "events": {
      "IN": [
@@ -170046,9 +181395,9 @@ window.WORLD = {
     "ancient_names": [
      "Italia"
     ],
-    "lat": 42,
-    "lon": 14,
-    "coord_source": "wikidata",
+    "lat": 41.87,
+    "lon": 12.57,
+    "coord_source": "model",
     "wikidata": "Q145694",
     "events": {
      "ET": [
@@ -170070,9 +181419,9 @@ window.WORLD = {
     "kind": "city",
     "modern_country": "IQ",
     "ancient_names": [],
-    "lat": 32.617,
-    "lon": 44.033,
-    "coord_source": "wikidata",
+    "lat": 32.51,
+    "lon": 44.03,
+    "coord_source": "model",
     "wikidata": "Q199909",
     "events": {
      "IR": [
@@ -170096,8 +181445,8 @@ window.WORLD = {
      "Kiev"
     ],
     "lat": 50.45,
-    "lon": 30.524,
-    "coord_source": "wikidata",
+    "lon": 30.52,
+    "coord_source": "model",
     "wikidata": "Q1899",
     "events": {
      "CN": [
@@ -170121,9 +181470,8 @@ window.WORLD = {
     "ancient_names": [
      "Phoenicia"
     ],
-    "lat": 33.833,
-    "lon": 35.767,
-    "coord_source": "wikidata",
+    "lat": null,
+    "lon": null,
     "wikidata": "Q822",
     "events": {
      "EG": [
@@ -170193,6 +181541,29 @@ window.WORLD = {
     "lanes": 3
    },
    {
+    "id": "madrid",
+    "canonical_en": "Madrid",
+    "kind": "city",
+    "modern_country": "ES",
+    "ancient_names": [],
+    "lat": 40.42,
+    "lon": -3.7,
+    "coord_source": "model",
+    "wikidata": "Q2807",
+    "events": {
+     "MX": [
+      "mx-calderon-vida"
+     ],
+     "SG": [
+      "sg-coutre-singapore-radar"
+     ],
+     "US": [
+      "us-rise-of-fascism-italy-spain-1922-1939"
+     ]
+    },
+    "lanes": 3
+   },
+   {
     "id": "mainz",
     "canonical_en": "Mainz",
     "kind": "city",
@@ -170200,9 +181571,9 @@ window.WORLD = {
     "ancient_names": [
      "Moguntiacum"
     ],
-    "lat": 49.999,
-    "lon": 8.274,
-    "coord_source": "wikidata",
+    "lat": 50.0,
+    "lon": 8.27,
+    "coord_source": "model",
     "wikidata": "Q1720",
     "events": {
      "FR": [
@@ -170223,9 +181594,9 @@ window.WORLD = {
     "kind": "city",
     "modern_country": "GB",
     "ancient_names": [],
-    "lat": 53.467,
-    "lon": -2.233,
-    "coord_source": "wikidata",
+    "lat": 53.48,
+    "lon": -2.24,
+    "coord_source": "model",
     "wikidata": "Q18125",
     "events": {
      "CN": [
@@ -170269,9 +181640,8 @@ window.WORLD = {
     "kind": "region",
     "modern_country": null,
     "ancient_names": [],
-    "lat": 16,
-    "lon": -93,
-    "coord_source": "wikidata",
+    "lat": null,
+    "lon": null,
     "wikidata": "Q13703",
     "events": {
      "CN": [
@@ -170298,9 +181668,9 @@ window.WORLD = {
     "kind": "country",
     "modern_country": "MN",
     "ancient_names": [],
-    "lat": 46,
-    "lon": 105,
-    "coord_source": "wikidata",
+    "lat": 46.86,
+    "lon": 103.85,
+    "coord_source": "model",
     "wikidata": "Q711",
     "events": {
      "CN": [
@@ -170329,9 +181699,9 @@ window.WORLD = {
     "kind": "city",
     "modern_country": "CN",
     "ancient_names": [],
-    "lat": 32.061,
-    "lon": 118.779,
-    "coord_source": "wikidata",
+    "lat": 32.06,
+    "lon": 118.8,
+    "coord_source": "model",
     "wikidata": "Q16666",
     "events": {
      "CN": [
@@ -170364,9 +181734,8 @@ window.WORLD = {
     "kind": "region",
     "modern_country": null,
     "ancient_names": [],
-    "lat": 32.8,
-    "lon": 35.6,
-    "coord_source": "wikidata",
+    "lat": null,
+    "lon": null,
     "wikidata": "Q48214",
     "events": {
      "GR": [
@@ -170458,9 +181827,9 @@ window.WORLD = {
     "kind": "city",
     "modern_country": "DE",
     "ancient_names": [],
-    "lat": 49.454,
-    "lon": 11.078,
-    "coord_source": "wikidata",
+    "lat": 49.45,
+    "lon": 11.08,
+    "coord_source": "model",
     "wikidata": "Q2090",
     "events": {
      "ET": [
@@ -170502,9 +181871,8 @@ window.WORLD = {
     "kind": "country",
     "modern_country": "PK",
     "ancient_names": [],
-    "lat": 30,
-    "lon": 71,
-    "coord_source": "wikidata",
+    "lat": null,
+    "lon": null,
     "wikidata": "Q843",
     "events": {
      "CN": [
@@ -170527,9 +181895,9 @@ window.WORLD = {
     "kind": "landmark",
     "modern_country": "US",
     "ancient_names": [],
-    "lat": 21.362,
-    "lon": -157.954,
-    "coord_source": "wikidata",
+    "lat": 21.36,
+    "lon": -157.95,
+    "coord_source": "model",
     "wikidata": "Q127091",
     "events": {
      "JP": [
@@ -170615,9 +181983,9 @@ window.WORLD = {
     "kind": "country",
     "modern_country": "PE",
     "ancient_names": [],
-    "lat": -9.4,
-    "lon": -76,
-    "coord_source": "wikidata",
+    "lat": -9.19,
+    "lon": -75.52,
+    "coord_source": "model",
     "wikidata": "Q419",
     "events": {
      "CN": [
@@ -170648,9 +182016,9 @@ window.WORLD = {
     "kind": "city",
     "modern_country": "US",
     "ancient_names": [],
-    "lat": 39.953,
-    "lon": -75.164,
-    "coord_source": "wikidata",
+    "lat": 39.95,
+    "lon": -75.17,
+    "coord_source": "model",
     "wikidata": "Q1345",
     "events": {
      "CN": [
@@ -170679,44 +182047,13 @@ window.WORLD = {
     "lanes": 3
    },
    {
-    "id": "philippines",
-    "canonical_en": "Philippines",
-    "kind": "country",
-    "modern_country": "PH",
-    "ancient_names": [],
-    "lat": 12,
-    "lon": 123,
-    "coord_source": "wikidata",
-    "wikidata": "Q928",
-    "events": {
-     "CN": [
-      "cn-magellan-circumnavigation-1519-1522"
-     ],
-     "MX": [
-      "mx-escuadron-201",
-      "mx-spanish-american-war"
-     ],
-     "US": [
-      "us-lapulapu-folk-hero",
-      "us-pacific-china-india-theaters-1941-1945",
-      "us-pearl-harbor-attack-1941",
-      "us-philippine-american-war-1899",
-      "us-spanish-american-war-1898",
-      "us-wh2-philippine-american-war",
-      "us-wh2-spanish-american-war-1898"
-     ]
-    },
-    "lanes": 3
-   },
-   {
     "id": "phoenicia",
     "canonical_en": "Phoenicia",
     "kind": "region",
     "modern_country": null,
     "ancient_names": [],
-    "lat": 34.117,
-    "lon": 35.65,
-    "coord_source": "wikidata",
+    "lat": null,
+    "lon": null,
     "wikidata": "Q41642",
     "events": {
      "EG": [
@@ -170759,9 +182096,9 @@ window.WORLD = {
     "kind": "city",
     "modern_country": "BR",
     "ancient_names": [],
-    "lat": -22.911,
-    "lon": -43.206,
-    "coord_source": "wikidata",
+    "lat": -22.91,
+    "lon": -43.17,
+    "coord_source": "model",
     "wikidata": "Q8678",
     "events": {
      "CN": [
@@ -170784,9 +182121,9 @@ window.WORLD = {
     "kind": "country",
     "modern_country": "RW",
     "ancient_names": [],
-    "lat": -2,
-    "lon": 30,
-    "coord_source": "wikidata",
+    "lat": -1.94,
+    "lon": 29.87,
+    "coord_source": "model",
     "wikidata": "Q1037",
     "events": {
      "FR": [
@@ -170807,9 +182144,9 @@ window.WORLD = {
     "kind": "city",
     "modern_country": "UZ",
     "ancient_names": [],
-    "lat": 39.655,
-    "lon": 66.976,
-    "coord_source": "wikidata",
+    "lat": 39.65,
+    "lon": 66.97,
+    "coord_source": "model",
     "wikidata": "Q5753",
     "events": {
      "IN": [
@@ -170832,9 +182169,9 @@ window.WORLD = {
     "kind": "country",
     "modern_country": "RS",
     "ancient_names": [],
-    "lat": 43.95,
-    "lon": 20.933,
-    "coord_source": "wikidata",
+    "lat": 44.02,
+    "lon": 21.01,
+    "coord_source": "model",
     "wikidata": "Q403",
     "events": {
      "GR": [
@@ -170856,9 +182193,9 @@ window.WORLD = {
     "kind": "region",
     "modern_country": "EG",
     "ancient_names": [],
-    "lat": 29.5,
-    "lon": 33.833,
-    "coord_source": "wikidata",
+    "lat": 28.5,
+    "lon": 33.5,
+    "coord_source": "model",
     "wikidata": "Q36755",
     "events": {
      "EG": [
@@ -170903,14 +182240,65 @@ window.WORLD = {
     "lanes": 3
    },
    {
+    "id": "south-korea",
+    "canonical_en": "South Korea",
+    "kind": "country",
+    "modern_country": "KR",
+    "ancient_names": [],
+    "lat": 37.27,
+    "lon": 127.01,
+    "coord_source": "model",
+    "wikidata": "Q884",
+    "events": {
+     "IN": [
+      "in-april-revolution-1960",
+      "in-korea-imf-crisis-democracy",
+      "in-korea-june-democracy-1987",
+      "in-park-industrialisation"
+     ],
+     "SG": [
+      "sg-asian-financial-crisis"
+     ],
+     "US": [
+      "us-achebe-global-resonance",
+      "us-wh-exporting-american-culture-globalization",
+      "us-wh-korean-war-proxy-conflict"
+     ]
+    },
+    "lanes": 3
+   },
+   {
+    "id": "sri-lanka",
+    "canonical_en": "Sri Lanka",
+    "kind": "country",
+    "modern_country": "LK",
+    "ancient_names": [
+     "Ceylon"
+    ],
+    "lat": null,
+    "lon": null,
+    "wikidata": "Q854",
+    "events": {
+     "MX": [
+      "mx-ramayana"
+     ],
+     "SG": [
+      "sg-operation-flying-eagle"
+     ],
+     "US": [
+      "us-portuguese-east-india-companies-expansion"
+     ]
+    },
+    "lanes": 3
+   },
+   {
     "id": "sub-saharan-africa",
     "canonical_en": "Sub-Saharan Africa",
     "kind": "region",
     "modern_country": null,
     "ancient_names": [],
-    "lat": -10,
-    "lon": 23,
-    "coord_source": "wikidata",
+    "lat": null,
+    "lon": null,
     "wikidata": "Q132959",
     "events": {
      "FR": [
@@ -170933,9 +182321,9 @@ window.WORLD = {
     "kind": "country",
     "modern_country": "SD",
     "ancient_names": [],
-    "lat": 15,
-    "lon": 32,
-    "coord_source": "wikidata",
+    "lat": 12.86,
+    "lon": 30.22,
+    "coord_source": "model",
     "wikidata": "Q1049",
     "events": {
      "CN": [
@@ -170984,9 +182372,9 @@ window.WORLD = {
     "kind": "country",
     "modern_country": "CH",
     "ancient_names": [],
-    "lat": 46.799,
-    "lon": 8.232,
-    "coord_source": "wikidata",
+    "lat": 46.82,
+    "lon": 8.23,
+    "coord_source": "model",
     "wikidata": "Q39",
     "events": {
      "CN": [
@@ -171008,9 +182396,9 @@ window.WORLD = {
     "kind": "city",
     "modern_country": "IR",
     "ancient_names": [],
-    "lat": 38.074,
-    "lon": 46.296,
-    "coord_source": "wikidata",
+    "lat": 38.08,
+    "lon": 46.29,
+    "coord_source": "model",
     "wikidata": "Q80053",
     "events": {
      "IR": [
@@ -171061,9 +182449,9 @@ window.WORLD = {
     "kind": "country",
     "modern_country": "TN",
     "ancient_names": [],
-    "lat": 34,
-    "lon": 10,
-    "coord_source": "wikidata",
+    "lat": 33.89,
+    "lon": 9.54,
+    "coord_source": "model",
     "wikidata": "Q948",
     "events": {
      "EG": [
@@ -171137,9 +182525,9 @@ window.WORLD = {
      "Stalingrad",
      "Tsaritsyn"
     ],
-    "lat": 48.709,
-    "lon": 44.515,
-    "coord_source": "wikidata",
+    "lat": 48.71,
+    "lon": 44.5,
+    "coord_source": "model",
     "wikidata": "Q914",
     "events": {
      "GR": [
@@ -171160,9 +182548,8 @@ window.WORLD = {
     "kind": "region",
     "modern_country": "US",
     "ancient_names": [],
-    "lat": 47.5,
-    "lon": -120.5,
-    "coord_source": "wikidata",
+    "lat": null,
+    "lon": null,
     "wikidata": "Q1223",
     "events": {
      "IN": [
@@ -171186,9 +182573,9 @@ window.WORLD = {
     "kind": "city",
     "modern_country": "DE",
     "ancient_names": [],
-    "lat": 52.5,
-    "lon": 13.28,
-    "coord_source": "wikidata",
+    "lat": 52.53,
+    "lon": 13.4,
+    "coord_source": "model",
     "wikidata": "Q56036",
     "events": {
      "CN": [
@@ -171236,9 +182623,9 @@ window.WORLD = {
     "ancient_names": [
      "Chang'an"
     ],
-    "lat": 34.261,
-    "lon": 108.942,
-    "coord_source": "wikidata",
+    "lat": 34.34,
+    "lon": 109.08,
+    "coord_source": "model",
     "wikidata": "Q5826",
     "events": {
      "CN": [
@@ -171267,9 +182654,9 @@ window.WORLD = {
     "kind": "city",
     "modern_country": "UA",
     "ancient_names": [],
-    "lat": 44.499,
-    "lon": 34.155,
-    "coord_source": "wikidata",
+    "lat": 44.49,
+    "lon": 34.25,
+    "coord_source": "model",
     "wikidata": "Q128499",
     "events": {
      "CN": [
@@ -171295,9 +182682,9 @@ window.WORLD = {
      "Saba",
      "Himyar"
     ],
-    "lat": 15.5,
-    "lon": 48,
-    "coord_source": "wikidata",
+    "lat": 15.36,
+    "lon": 48.52,
+    "coord_source": "model",
     "wikidata": "Q805",
     "events": {
      "EG": [
@@ -171322,9 +182709,8 @@ window.WORLD = {
     "kind": "region",
     "modern_country": "MX",
     "ancient_names": [],
-    "lat": 19.551,
-    "lon": -89.296,
-    "coord_source": "wikidata",
+    "lat": null,
+    "lon": null,
     "wikidata": "Q130978",
     "events": {
      "CN": [
@@ -171350,9 +182736,9 @@ window.WORLD = {
      "Aix-la-Chapelle",
      "Aquae Granni"
     ],
-    "lat": 50.776,
-    "lon": 6.084,
-    "coord_source": "wikidata",
+    "lat": 50.78,
+    "lon": 6.09,
+    "coord_source": "model",
     "wikidata": "Q1017",
     "events": {
      "GR": [
@@ -171394,9 +182780,9 @@ window.WORLD = {
     "kind": "city",
     "modern_country": "ET",
     "ancient_names": [],
-    "lat": 9.036,
-    "lon": 38.752,
-    "coord_source": "wikidata",
+    "lat": 9.03,
+    "lon": 38.75,
+    "coord_source": "model",
     "wikidata": "Q3624",
     "events": {
      "ET": [
@@ -171432,9 +182818,8 @@ window.WORLD = {
     "kind": "city",
     "modern_country": "ET",
     "ancient_names": [],
-    "lat": 14.167,
-    "lon": 38.9,
-    "coord_source": "wikidata",
+    "lat": null,
+    "lon": null,
     "wikidata": "Q380096",
     "events": {
      "ET": [
@@ -171506,9 +182891,8 @@ window.WORLD = {
     "kind": "region",
     "modern_country": null,
     "ancient_names": [],
-    "lat": 37,
-    "lon": -4,
-    "coord_source": "wikidata",
+    "lat": null,
+    "lon": null,
     "wikidata": "Q123559",
     "events": {
      "EG": [
@@ -171531,8 +182915,8 @@ window.WORLD = {
     "modern_country": "SY",
     "ancient_names": [],
     "lat": 36.2,
-    "lon": 37.16,
-    "coord_source": "wikidata",
+    "lon": 37.17,
+    "coord_source": "model",
     "wikidata": "Q41183",
     "events": {
      "FR": [
@@ -171550,9 +182934,9 @@ window.WORLD = {
     "kind": "city",
     "modern_country": "IN",
     "ancient_names": [],
-    "lat": 31.627,
-    "lon": 74.877,
-    "coord_source": "wikidata",
+    "lat": 31.63,
+    "lon": 74.87,
+    "coord_source": "model",
     "wikidata": "Q48403",
     "events": {
      "IN": [
@@ -171604,9 +182988,9 @@ window.WORLD = {
     "ancient_names": [
      "Antakya"
     ],
-    "lat": 36.205,
-    "lon": 36.182,
-    "coord_source": "wikidata",
+    "lat": 36.2,
+    "lon": 36.16,
+    "coord_source": "model",
     "wikidata": "Q200441",
     "events": {
      "IN": [
@@ -171627,9 +183011,8 @@ window.WORLD = {
     "kind": "route",
     "modern_country": null,
     "ancient_names": [],
-    "lat": 16,
-    "lon": 64,
-    "coord_source": "wikidata",
+    "lat": null,
+    "lon": null,
     "wikidata": "Q58705",
     "events": {
      "IN": [
@@ -171668,9 +183051,8 @@ window.WORLD = {
     "kind": "country",
     "modern_country": "AM",
     "ancient_names": [],
-    "lat": 40.383,
-    "lon": 44.95,
-    "coord_source": "wikidata",
+    "lat": null,
+    "lon": null,
     "wikidata": "Q399",
     "events": {
      "MX": [
@@ -171696,6 +183078,7 @@ window.WORLD = {
       "jp-wwi-end-of-empires"
      ],
      "SG": [
+      "sg-apec-established",
       "sg-japan-aggression-china-1937",
       "sg-usec-wwii-outbreak"
      ]
@@ -171733,9 +183116,9 @@ window.WORLD = {
     "ancient_names": [
      "Tell el-Dab'a"
     ],
-    "lat": 30.786,
-    "lon": 31.823,
-    "coord_source": "wikidata",
+    "lat": 30.81,
+    "lon": 31.61,
+    "coord_source": "model",
     "wikidata": "Q309282",
     "events": {
      "EG": [
@@ -171753,9 +183136,8 @@ window.WORLD = {
     "kind": "region",
     "modern_country": "AZ",
     "ancient_names": [],
-    "lat": 40.3,
-    "lon": 47.7,
-    "coord_source": "wikidata",
+    "lat": null,
+    "lon": null,
     "wikidata": "Q227",
     "events": {
      "IR": [
@@ -171831,9 +183213,8 @@ window.WORLD = {
     "kind": "country",
     "modern_country": "BD",
     "ancient_names": [],
-    "lat": 24.017,
-    "lon": 89.867,
-    "coord_source": "wikidata",
+    "lat": null,
+    "lon": null,
     "wikidata": "Q902",
     "events": {
      "IN": [
@@ -171852,9 +183233,9 @@ window.WORLD = {
     "kind": "city",
     "modern_country": "IQ",
     "ancient_names": [],
-    "lat": 30.515,
+    "lat": 30.5,
     "lon": 47.81,
-    "coord_source": "wikidata",
+    "coord_source": "model",
     "wikidata": "Q48195",
     "events": {
      "IN": [
@@ -171873,9 +183254,9 @@ window.WORLD = {
     "kind": "landmark",
     "modern_country": "CU",
     "ancient_names": [],
-    "lat": 22.217,
-    "lon": -81.167,
-    "coord_source": "wikidata",
+    "lat": 22.09,
+    "lon": -84.14,
+    "coord_source": "model",
     "wikidata": "Q208508",
     "events": {
      "MX": [
@@ -171916,9 +183297,8 @@ window.WORLD = {
     "kind": "country",
     "modern_country": "BE",
     "ancient_names": [],
-    "lat": 50.641,
-    "lon": 4.668,
-    "coord_source": "wikidata",
+    "lat": null,
+    "lon": null,
     "wikidata": "Q31",
     "events": {
      "FR": [
@@ -171941,9 +183321,9 @@ window.WORLD = {
     "ancient_names": [
      "Singidunum"
     ],
-    "lat": 44.818,
-    "lon": 20.457,
-    "coord_source": "wikidata",
+    "lat": 44.82,
+    "lon": 20.46,
+    "coord_source": "model",
     "wikidata": "Q3711",
     "events": {
      "FR": [
@@ -171961,9 +183341,8 @@ window.WORLD = {
     "kind": "city",
     "modern_country": "GB",
     "ancient_names": [],
-    "lat": 52.48,
-    "lon": -1.903,
-    "coord_source": "wikidata",
+    "lat": null,
+    "lon": null,
     "wikidata": "Q2256",
     "events": {
      "IN": [
@@ -171983,7 +183362,7 @@ window.WORLD = {
     "ancient_names": [],
     "lat": 24.695,
     "lon": 84.993,
-    "coord_source": "wikidata",
+    "coord_source": "model",
     "wikidata": "Q176767",
     "events": {
      "IN": [
@@ -172002,8 +183381,8 @@ window.WORLD = {
     "modern_country": "US",
     "ancient_names": [],
     "lat": 42.36,
-    "lon": -71.058,
-    "coord_source": "wikidata",
+    "lon": -71.06,
+    "coord_source": "model",
     "wikidata": "Q100",
     "events": {
      "FR": [
@@ -172027,9 +183406,9 @@ window.WORLD = {
     "kind": "landmark",
     "modern_country": "US",
     "ancient_names": [],
-    "lat": 44.258,
-    "lon": -71.441,
-    "coord_source": "wikidata",
+    "lat": 44.27,
+    "lon": -71.49,
+    "coord_source": "model",
     "wikidata": "Q911049",
     "events": {
      "CN": [
@@ -172049,9 +183428,9 @@ window.WORLD = {
     "ancient_names": [
      "Buda"
     ],
-    "lat": 47.498,
-    "lon": 19.041,
-    "coord_source": "wikidata",
+    "lat": 47.5,
+    "lon": 19.04,
+    "coord_source": "model",
     "wikidata": "Q1781",
     "events": {
      "TR": [
@@ -172069,9 +183448,9 @@ window.WORLD = {
     "kind": "country",
     "modern_country": "BG",
     "ancient_names": [],
-    "lat": 42.75,
-    "lon": 25.5,
-    "coord_source": "wikidata",
+    "lat": 42.73,
+    "lon": 25.49,
+    "coord_source": "model",
     "wikidata": "Q219",
     "events": {
      "GR": [
@@ -172093,9 +183472,9 @@ window.WORLD = {
     "ancient_names": [
      "Prusa"
     ],
-    "lat": 40.191,
-    "lon": 29.081,
-    "coord_source": "wikidata",
+    "lat": 40.19,
+    "lon": 29.18,
+    "coord_source": "model",
     "wikidata": "Q40738",
     "events": {
      "TR": [
@@ -172134,9 +183513,8 @@ window.WORLD = {
     "kind": "region",
     "modern_country": null,
     "ancient_names": [],
-    "lat": 41.962,
-    "lon": -73.308,
-    "coord_source": "wikidata",
+    "lat": null,
+    "lon": null,
     "wikidata": "Q753937",
     "events": {
      "GR": [
@@ -172159,9 +183537,9 @@ window.WORLD = {
     "kind": "landmark",
     "modern_country": "IT",
     "ancient_names": [],
-    "lat": 44.574,
-    "lon": 10.455,
-    "coord_source": "wikidata",
+    "lat": 44.63,
+    "lon": 10.28,
+    "coord_source": "model",
     "wikidata": "Q111144",
     "events": {
      "GR": [
@@ -172174,14 +183552,34 @@ window.WORLD = {
     "lanes": 2
    },
    {
+    "id": "canton",
+    "canonical_en": "Canton",
+    "kind": "other",
+    "modern_country": "US",
+    "ancient_names": [],
+    "lat": 40.8,
+    "lon": -81.375,
+    "coord_source": "wikidata",
+    "wikidata": "Q491239",
+    "events": {
+     "SG": [
+      "sg-alexander-guthrie-1821",
+      "sg-eic-monopoly-abolition-1813"
+     ],
+     "US": [
+      "us-radical-progressives"
+     ]
+    },
+    "lanes": 2
+   },
+   {
     "id": "caucasus",
     "canonical_en": "Caucasus",
     "kind": "region",
     "modern_country": null,
     "ancient_names": [],
-    "lat": 42.75,
-    "lon": 44.5,
-    "coord_source": "wikidata",
+    "lat": null,
+    "lon": null,
     "wikidata": "Q18869",
     "events": {
      "IR": [
@@ -172238,9 +183636,8 @@ window.WORLD = {
     "kind": "region",
     "modern_country": "MX",
     "ancient_names": [],
-    "lat": 19.7,
-    "lon": -98.43,
-    "coord_source": "wikidata",
+    "lat": null,
+    "lon": null,
     "wikidata": "Q2945563",
     "events": {
      "CN": [
@@ -172278,9 +183675,8 @@ window.WORLD = {
     "kind": "region",
     "modern_country": "MX",
     "ancient_names": [],
-    "lat": 28.639,
-    "lon": -106.073,
-    "coord_source": "wikidata",
+    "lat": null,
+    "lon": null,
     "wikidata": "Q655",
     "events": {
      "MX": [
@@ -172317,9 +183713,9 @@ window.WORLD = {
     "kind": "region",
     "modern_country": "GR",
     "ancient_names": [],
-    "lat": 38.4,
-    "lon": 26.017,
-    "coord_source": "wikidata",
+    "lat": 38.37,
+    "lon": 26.14,
+    "coord_source": "model",
     "wikidata": "Q160483",
     "events": {
      "FR": [
@@ -172356,9 +183752,8 @@ window.WORLD = {
     "kind": "city",
     "modern_country": "ES",
     "ancient_names": [],
-    "lat": 37.89,
-    "lon": -4.78,
-    "coord_source": "wikidata",
+    "lat": null,
+    "lon": null,
     "wikidata": "Q5818",
     "events": {
      "EG": [
@@ -172404,9 +183799,9 @@ window.WORLD = {
      "Czech Republic",
      "Slovakia"
     ],
-    "lat": 50.083,
-    "lon": 14.417,
-    "coord_source": "wikidata",
+    "lat": 49.5,
+    "lon": 15.47,
+    "coord_source": "model",
     "wikidata": "Q33946",
     "events": {
      "CN": [
@@ -172442,9 +183837,9 @@ window.WORLD = {
     "kind": "city",
     "modern_country": "EG",
     "ancient_names": [],
-    "lat": 31.417,
-    "lon": 31.821,
-    "coord_source": "wikidata",
+    "lat": 31.42,
+    "lon": 31.81,
+    "coord_source": "model",
     "wikidata": "Q189383",
     "events": {
      "EG": [
@@ -172464,9 +183859,8 @@ window.WORLD = {
     "ancient_names": [
      "Hellespont"
     ],
-    "lat": 40.2,
-    "lon": 26.4,
-    "coord_source": "wikidata",
+    "lat": null,
+    "lon": null,
     "wikidata": "Q6514",
     "events": {
      "FR": [
@@ -172527,9 +183921,9 @@ window.WORLD = {
     "ancient_names": [
      "Adrianople"
     ],
-    "lat": 41.673,
-    "lon": 26.574,
-    "coord_source": "wikidata",
+    "lat": 41.68,
+    "lon": 26.56,
+    "coord_source": "model",
     "wikidata": "Q43387",
     "events": {
      "TR": [
@@ -172550,9 +183944,8 @@ window.WORLD = {
     "kind": "sea",
     "modern_country": null,
     "ancient_names": [],
-    "lat": 50,
-    "lon": -2,
-    "coord_source": "wikidata",
+    "lat": null,
+    "lon": null,
     "wikidata": "Q34640",
     "events": {
      "FR": [
@@ -172570,9 +183963,8 @@ window.WORLD = {
     "kind": "country",
     "modern_country": "ER",
     "ancient_names": [],
-    "lat": 15.483,
-    "lon": 38.25,
-    "coord_source": "wikidata",
+    "lat": null,
+    "lon": null,
     "wikidata": "Q986",
     "events": {
      "ET": [
@@ -172594,9 +183986,8 @@ window.WORLD = {
     "kind": "region",
     "modern_country": null,
     "ancient_names": [],
-    "lat": 50.117,
-    "lon": 9.248,
-    "coord_source": "wikidata",
+    "lat": null,
+    "lon": null,
     "wikidata": "Q458",
     "events": {
      "FR": [
@@ -172617,9 +184008,9 @@ window.WORLD = {
     "kind": "landmark",
     "modern_country": "CN",
     "ancient_names": [],
-    "lat": 39.916,
-    "lon": 116.391,
-    "coord_source": "wikidata",
+    "lat": 39.92,
+    "lon": 116.39,
+    "coord_source": "model",
     "wikidata": "Q80290",
     "events": {
      "CN": [
@@ -172676,9 +184067,9 @@ window.WORLD = {
     "kind": "city",
     "modern_country": "JP",
     "ancient_names": [],
-    "lat": 34.502,
-    "lon": 135.807,
-    "coord_source": "wikidata",
+    "lat": 34.45,
+    "lon": 135.73,
+    "coord_source": "model",
     "wikidata": "Q1196381",
     "events": {
      "JP": [
@@ -172722,9 +184113,9 @@ window.WORLD = {
     "kind": "region",
     "modern_country": "PS",
     "ancient_names": [],
-    "lat": 31.45,
-    "lon": 34.4,
-    "coord_source": "wikidata",
+    "lat": 31.93,
+    "lon": 34.27,
+    "coord_source": "model",
     "wikidata": "Q39760",
     "events": {
      "EG": [
@@ -172742,9 +184133,9 @@ window.WORLD = {
     "kind": "country",
     "modern_country": "GH",
     "ancient_names": [],
-    "lat": 7.947,
-    "lon": -1.023,
-    "coord_source": "wikidata",
+    "lat": 7.95,
+    "lon": -0.55,
+    "coord_source": "model",
     "wikidata": "Q117",
     "events": {
      "JP": [
@@ -172779,6 +184170,26 @@ window.WORLD = {
     "lanes": 2
    },
    {
+    "id": "goa",
+    "canonical_en": "Goa",
+    "kind": "other",
+    "modern_country": "IN",
+    "ancient_names": [],
+    "lat": null,
+    "lon": null,
+    "wikidata": "Q28018111",
+    "events": {
+     "SG": [
+      "sg-linschoten-1595-itinerario",
+      "sg-santa-catarina-incident"
+     ],
+     "US": [
+      "us-portuguese-east-india-companies-expansion"
+     ]
+    },
+    "lanes": 2
+   },
+   {
     "id": "grand-canal",
     "canonical_en": "Grand Canal",
     "kind": "route",
@@ -172803,9 +184214,8 @@ window.WORLD = {
     "kind": "region",
     "modern_country": "GB",
     "ancient_names": [],
-    "lat": 53.833,
-    "lon": -2.417,
-    "coord_source": "wikidata",
+    "lat": null,
+    "lon": null,
     "wikidata": "Q23666",
     "events": {
      "FR": [
@@ -172825,9 +184235,8 @@ window.WORLD = {
     "kind": "landmark",
     "modern_country": "ZW",
     "ancient_names": [],
-    "lat": -20.27,
-    "lon": 30.933,
-    "coord_source": "wikidata",
+    "lat": null,
+    "lon": null,
     "wikidata": "Q209217",
     "events": {
      "CN": [
@@ -172866,9 +184275,8 @@ window.WORLD = {
     "kind": "region",
     "modern_country": "CN",
     "ancient_names": [],
-    "lat": 23.6,
-    "lon": 108.3,
-    "coord_source": "wikidata",
+    "lat": null,
+    "lon": null,
     "wikidata": "Q15176",
     "events": {
      "CN": [
@@ -172891,7 +184299,7 @@ window.WORLD = {
     ],
     "lat": 23.13,
     "lon": 113.26,
-    "coord_source": "wikidata",
+    "coord_source": "model",
     "wikidata": "Q16572",
     "events": {
      "CN": [
@@ -172915,9 +184323,9 @@ window.WORLD = {
     "kind": "city",
     "modern_country": "ES",
     "ancient_names": [],
-    "lat": 43.317,
-    "lon": -2.677,
-    "coord_source": "wikidata",
+    "lat": 43.32,
+    "lon": -2.68,
+    "coord_source": "model",
     "wikidata": "Q189848",
     "events": {
      "MX": [
@@ -172937,9 +184345,9 @@ window.WORLD = {
     "ancient_names": [
      "Lin'an"
     ],
-    "lat": 30.25,
-    "lon": 120.168,
-    "coord_source": "wikidata",
+    "lat": 30.27,
+    "lon": 120.15,
+    "coord_source": "model",
     "wikidata": "Q4970",
     "events": {
      "CN": [
@@ -172979,9 +184387,9 @@ window.WORLD = {
     "ancient_names": [
      "Kyoto"
     ],
-    "lat": 35,
-    "lon": 135.767,
-    "coord_source": "wikidata",
+    "lat": 35.03,
+    "lon": 135.78,
+    "coord_source": "model",
     "wikidata": "Q751907",
     "events": {
      "JP": [
@@ -173048,9 +184456,9 @@ window.WORLD = {
      "Cochinchina",
      "Saigon"
     ],
-    "lat": 10.776,
-    "lon": 106.702,
-    "coord_source": "wikidata",
+    "lat": 10.78,
+    "lon": 106.7,
+    "coord_source": "model",
     "wikidata": "Q1854",
     "events": {
      "FR": [
@@ -173069,9 +184477,8 @@ window.WORLD = {
     "kind": "region",
     "modern_country": null,
     "ancient_names": [],
-    "lat": 50,
-    "lon": 10,
-    "coord_source": "wikidata",
+    "lat": null,
+    "lon": null,
     "wikidata": "Q12548",
     "events": {
      "GR": [
@@ -173089,9 +184496,8 @@ window.WORLD = {
     "kind": "region",
     "modern_country": null,
     "ancient_names": [],
-    "lat": 9.5,
-    "lon": 48,
-    "coord_source": "wikidata",
+    "lat": null,
+    "lon": null,
     "wikidata": "Q40556",
     "events": {
      "EG": [
@@ -173110,9 +184516,8 @@ window.WORLD = {
     "kind": "river",
     "modern_country": "CN",
     "ancient_names": [],
-    "lat": 32.41,
-    "lon": 115.404,
-    "coord_source": "wikidata",
+    "lat": null,
+    "lon": null,
     "wikidata": "Q213576",
     "events": {
      "CN": [
@@ -173132,9 +184537,8 @@ window.WORLD = {
     "ancient_names": [
      "Hispania"
     ],
-    "lat": 40.24,
-    "lon": -4.239,
-    "coord_source": "wikidata",
+    "lat": null,
+    "lon": null,
     "wikidata": "Q12837",
     "events": {
      "IN": [
@@ -173142,32 +184546,6 @@ window.WORLD = {
      ],
      "US": [
       "us-wh1-13-al-andalus-convivencia"
-     ]
-    },
-    "lanes": 2
-   },
-   {
-    "id": "indonesia",
-    "canonical_en": "Indonesia",
-    "kind": "country",
-    "modern_country": "ID",
-    "ancient_names": [
-     "Dutch East Indies"
-    ],
-    "lat": -2,
-    "lon": 118,
-    "coord_source": "wikidata",
-    "wikidata": "Q252",
-    "events": {
-     "FR": [
-      "fr-decolonization-wave-1945-1962"
-     ],
-     "US": [
-      "us-borobudur-shailendra-monument",
-      "us-cave-paintings-venus-figurines",
-      "us-islamic-slave-trade",
-      "us-technological-means-imperialism",
-      "us-wh-srivijaya-malacca-chola-raid"
      ]
     },
     "lanes": 2
@@ -173218,14 +184596,33 @@ window.WORLD = {
     "lanes": 2
    },
    {
+    "id": "java",
+    "canonical_en": "Java",
+    "kind": "region",
+    "modern_country": "JP",
+    "ancient_names": [],
+    "lat": null,
+    "lon": null,
+    "wikidata": "Q251",
+    "events": {
+     "JP": [
+      "jp-southeast-asia-trade"
+     ],
+     "SG": [
+      "sg-fall-of-singapura-majapahit"
+     ]
+    },
+    "lanes": 2
+   },
+   {
     "id": "kaaba",
     "canonical_en": "Kaaba",
     "kind": "landmark",
     "modern_country": "SA",
     "ancient_names": [],
-    "lat": 21.422,
-    "lon": 39.826,
-    "coord_source": "wikidata",
+    "lat": 21.43,
+    "lon": 39.83,
+    "coord_source": "model",
     "wikidata": "Q29466",
     "events": {
      "IR": [
@@ -173246,9 +184643,9 @@ window.WORLD = {
     "ancient_names": [
      "Qadesh"
     ],
-    "lat": 34.558,
-    "lon": 36.52,
-    "coord_source": "wikidata",
+    "lat": 34.77,
+    "lon": 36.1,
+    "coord_source": "model",
     "wikidata": "Q690035",
     "events": {
      "GR": [
@@ -173269,9 +184666,9 @@ window.WORLD = {
     "ancient_names": [
      "Bianjing"
     ],
-    "lat": 34.795,
-    "lon": 114.345,
-    "coord_source": "wikidata",
+    "lat": 34.78,
+    "lon": 114.3,
+    "coord_source": "model",
     "wikidata": "Q208471",
     "events": {
      "CN": [
@@ -173293,9 +184690,8 @@ window.WORLD = {
     "kind": "region",
     "modern_country": null,
     "ancient_names": [],
-    "lat": -23,
-    "lon": 22,
-    "coord_source": "wikidata",
+    "lat": null,
+    "lon": null,
     "wikidata": "Q47700",
     "events": {
      "IN": [
@@ -173334,9 +184730,9 @@ window.WORLD = {
     "kind": "city",
     "modern_country": "JP",
     "ancient_names": [],
-    "lat": 35.319,
-    "lon": 139.552,
-    "coord_source": "wikidata",
+    "lat": 35.31,
+    "lon": 139.56,
+    "coord_source": "model",
     "wikidata": "Q10939227",
     "events": {
      "JP": [
@@ -173359,9 +184755,8 @@ window.WORLD = {
     "kind": "country",
     "modern_country": "KE",
     "ancient_names": [],
-    "lat": 0.1,
-    "lon": 38,
-    "coord_source": "wikidata",
+    "lat": null,
+    "lon": null,
     "wikidata": "Q114",
     "events": {
      "IN": [
@@ -173382,9 +184777,9 @@ window.WORLD = {
     "ancient_names": [
      "Khurasan"
     ],
-    "lat": 36,
-    "lon": 62,
-    "coord_source": "wikidata",
+    "lat": 36.7,
+    "lon": 59.0,
+    "coord_source": "model",
     "wikidata": "Q2352322",
     "events": {
      "IN": [
@@ -173442,9 +184837,8 @@ window.WORLD = {
     "kind": "region",
     "modern_country": "XK",
     "ancient_names": [],
-    "lat": 42.55,
-    "lon": 20.833,
-    "coord_source": "wikidata",
+    "lat": null,
+    "lon": null,
     "wikidata": "Q1246",
     "events": {
      "MX": [
@@ -173463,9 +184857,9 @@ window.WORLD = {
     "kind": "city",
     "modern_country": "IQ",
     "ancient_names": [],
-    "lat": 32.03,
+    "lat": 32.02,
     "lon": 44.4,
-    "coord_source": "wikidata",
+    "coord_source": "model",
     "wikidata": "Q186234",
     "events": {
      "IN": [
@@ -173485,9 +184879,8 @@ window.WORLD = {
     "kind": "country",
     "modern_country": "KW",
     "ancient_names": [],
-    "lat": 29.167,
-    "lon": 47.6,
-    "coord_source": "wikidata",
+    "lat": null,
+    "lon": null,
     "wikidata": "Q817",
     "events": {
      "MX": [
@@ -173507,7 +184900,7 @@ window.WORLD = {
     "ancient_names": [],
     "lat": 18.2,
     "lon": 104.1,
-    "coord_source": "wikidata",
+    "coord_source": "model",
     "wikidata": "Q819",
     "events": {
      "FR": [
@@ -173525,9 +184918,9 @@ window.WORLD = {
     "kind": "city",
     "modern_country": "US",
     "ancient_names": [],
-    "lat": 38.05,
-    "lon": -84.459,
-    "coord_source": "wikidata",
+    "lat": 42.45,
+    "lon": -71.23,
+    "coord_source": "model",
     "wikidata": "Q49241",
     "events": {
      "ET": [
@@ -173566,9 +184959,8 @@ window.WORLD = {
      "Tripolitania",
      "Cyrenaica"
     ],
-    "lat": 27,
-    "lon": 17,
-    "coord_source": "wikidata",
+    "lat": null,
+    "lon": null,
     "wikidata": "Q1016",
     "events": {
      "EG": [
@@ -173583,14 +184975,34 @@ window.WORLD = {
     "lanes": 2
    },
    {
+    "id": "lisbon",
+    "canonical_en": "Lisbon",
+    "kind": "other",
+    "modern_country": "PT",
+    "ancient_names": [],
+    "lat": 38.708,
+    "lon": -9.139,
+    "coord_source": "wikidata",
+    "wikidata": "Q597",
+    "events": {
+     "SG": [
+      "sg-coutre-singapore-radar"
+     ],
+     "US": [
+      "us-wh-brazil-kingdom-established-1807-1821"
+     ]
+    },
+    "lanes": 2
+   },
+   {
     "id": "lugou-bridge",
     "canonical_en": "Lugou Bridge",
     "kind": "landmark",
     "modern_country": "CN",
     "ancient_names": [],
-    "lat": 39.849,
-    "lon": 116.213,
-    "coord_source": "wikidata",
+    "lat": 39.87,
+    "lon": 116.19,
+    "coord_source": "model",
     "wikidata": "Q1060121",
     "events": {
      "CN": [
@@ -173630,9 +185042,9 @@ window.WORLD = {
     "kind": "city",
     "modern_country": "FR",
     "ancient_names": [],
-    "lat": 45.767,
-    "lon": 4.835,
-    "coord_source": "wikidata",
+    "lat": 45.76,
+    "lon": 4.84,
+    "coord_source": "model",
     "wikidata": "Q456",
     "events": {
      "CN": [
@@ -173646,21 +185058,34 @@ window.WORLD = {
     "lanes": 2
    },
    {
-    "id": "madrid",
-    "canonical_en": "Madrid",
-    "kind": "city",
-    "modern_country": "ES",
-    "ancient_names": [],
-    "lat": 40.417,
-    "lon": -3.703,
+    "id": "malacca",
+    "canonical_en": "Malacca",
+    "kind": "region",
+    "modern_country": "MY",
+    "ancient_names": [
+     "Melaka"
+    ],
+    "lat": 2.2,
+    "lon": 102.251,
     "coord_source": "wikidata",
-    "wikidata": "Q2807",
+    "wikidata": "Q185221",
     "events": {
-     "MX": [
-      "mx-calderon-vida"
+     "SG": [
+      "sg-anglo-dutch-treaty-1824",
+      "sg-farquhar-resident",
+      "sg-first-rubber-trees-singapore-1877",
+      "sg-juan-de-silva-armada",
+      "sg-matelieff-rendezvous-shortlist",
+      "sg-parameswara-singapura-to-malacca",
+      "sg-santa-catarina-incident",
+      "sg-straits-settlements-1826",
+      "sg-straits-settlements-presidency"
      ],
      "US": [
-      "us-rise-of-fascism-italy-spain-1922-1939"
+      "us-dutch-malacca-1641",
+      "us-malacca-founding",
+      "us-malacca-zheng-he-ming-protection",
+      "us-portuguese-conquest-malacca"
      ]
     },
     "lanes": 2
@@ -173671,9 +185096,9 @@ window.WORLD = {
     "kind": "country",
     "modern_country": "MT",
     "ancient_names": [],
-    "lat": 35.9,
-    "lon": 14.4,
-    "coord_source": "wikidata",
+    "lat": 35.94,
+    "lon": 14.38,
+    "coord_source": "model",
     "wikidata": "Q233",
     "events": {
      "EG": [
@@ -173681,6 +185106,26 @@ window.WORLD = {
      ],
      "JP": [
       "jp-cold-war-end-55-system"
+     ]
+    },
+    "lanes": 2
+   },
+   {
+    "id": "manila",
+    "canonical_en": "Manila",
+    "kind": "city",
+    "modern_country": "PH",
+    "ancient_names": [],
+    "lat": 14.596,
+    "lon": 120.977,
+    "coord_source": "wikidata",
+    "wikidata": "Q1461",
+    "events": {
+     "CN": [
+      "cn-global-trade-triangle-silver-china"
+     ],
+     "SG": [
+      "sg-juan-de-silva-armada"
      ]
     },
     "lanes": 2
@@ -173725,14 +185170,35 @@ window.WORLD = {
     "lanes": 2
    },
    {
+    "id": "massachusetts",
+    "canonical_en": "Massachusetts",
+    "kind": "other",
+    "modern_country": "US",
+    "ancient_names": [],
+    "lat": 42.3,
+    "lon": -71.8,
+    "coord_source": "wikidata",
+    "wikidata": "Q771",
+    "events": {
+     "SG": [
+      "sg-sutd-inaugurated-2012"
+     ],
+     "US": [
+      "us-slavery-contradiction",
+      "us-women-challenge-coverture"
+     ]
+    },
+    "lanes": 2
+   },
+   {
     "id": "massawa",
     "canonical_en": "Massawa",
     "kind": "city",
     "modern_country": "ER",
     "ancient_names": [],
-    "lat": 15.6,
-    "lon": 39.433,
-    "coord_source": "wikidata",
+    "lat": 15.64,
+    "lon": 39.45,
+    "coord_source": "model",
     "wikidata": "Q275635",
     "events": {
      "EG": [
@@ -173867,9 +185333,9 @@ window.WORLD = {
     "ancient_names": [
      "Tenochtitlán"
     ],
-    "lat": 19.354,
-    "lon": -99.136,
-    "coord_source": "wikidata",
+    "lat": 19.43,
+    "lon": -99.13,
+    "coord_source": "model",
     "wikidata": "Q1489",
     "events": {
      "MX": [
@@ -173899,9 +185365,9 @@ window.WORLD = {
     "kind": "battle-site",
     "modern_country": "US",
     "ancient_names": [],
-    "lat": 28.207,
-    "lon": -177.35,
-    "coord_source": "wikidata",
+    "lat": 28.21,
+    "lon": -177.36,
+    "coord_source": "model",
     "wikidata": "Q47863",
     "events": {
      "JP": [
@@ -173920,9 +185386,8 @@ window.WORLD = {
     "kind": "region",
     "modern_country": "CN",
     "ancient_names": [],
-    "lat": 32.8,
-    "lon": 103.083,
-    "coord_source": "wikidata",
+    "lat": null,
+    "lon": null,
     "wikidata": "Q9903",
     "events": {
      "JP": [
@@ -173962,9 +185427,8 @@ window.WORLD = {
     "kind": "region",
     "modern_country": null,
     "ancient_names": [],
-    "lat": 47.1,
-    "lon": 109.167,
-    "coord_source": "wikidata",
+    "lat": null,
+    "lon": null,
     "wikidata": "Q12557",
     "events": {
      "IN": [
@@ -173985,9 +185449,8 @@ window.WORLD = {
     "kind": "country",
     "modern_country": "MA",
     "ancient_names": [],
-    "lat": 32,
-    "lon": -6,
-    "coord_source": "wikidata",
+    "lat": null,
+    "lon": null,
     "wikidata": "Q1028",
     "events": {
      "EG": [
@@ -174052,9 +185515,9 @@ window.WORLD = {
     "ancient_names": [
      "Bombay"
     ],
-    "lat": 19.076,
-    "lon": 72.877,
-    "coord_source": "wikidata",
+    "lat": 19.08,
+    "lon": 72.88,
+    "coord_source": "model",
     "wikidata": "Q1156",
     "events": {
      "CN": [
@@ -174074,9 +185537,9 @@ window.WORLD = {
     "ancient_names": [
      "München"
     ],
-    "lat": 48.138,
-    "lon": 11.575,
-    "coord_source": "wikidata",
+    "lat": 48.14,
+    "lon": 11.58,
+    "coord_source": "model",
     "wikidata": "Q1726",
     "events": {
      "GR": [
@@ -174098,9 +185561,9 @@ window.WORLD = {
     "ancient_names": [
      "Burma"
     ],
-    "lat": 22,
-    "lon": 96,
-    "coord_source": "wikidata",
+    "lat": 21.91,
+    "lon": 95.96,
+    "coord_source": "model",
     "wikidata": "Q836",
     "events": {
      "CN": [
@@ -174120,9 +185583,9 @@ window.WORLD = {
     "kind": "landmark",
     "modern_country": "GR",
     "ancient_names": [],
-    "lat": 37.731,
-    "lon": 22.756,
-    "coord_source": "wikidata",
+    "lat": 37.73,
+    "lon": 23.73,
+    "coord_source": "model",
     "wikidata": "Q132564",
     "events": {
      "IR": [
@@ -174142,9 +185605,9 @@ window.WORLD = {
     "ancient_names": [
      "South West Africa"
     ],
-    "lat": -23,
-    "lon": 17,
-    "coord_source": "wikidata",
+    "lat": -22.96,
+    "lon": 18.49,
+    "coord_source": "model",
     "wikidata": "Q1030",
     "events": {
      "ET": [
@@ -174183,9 +185646,8 @@ window.WORLD = {
     "ancient_names": [
      "Low Countries"
     ],
-    "lat": 52.317,
-    "lon": 5.55,
-    "coord_source": "wikidata",
+    "lat": null,
+    "lon": null,
     "wikidata": "Q55",
     "events": {
      "CN": [
@@ -174206,9 +185668,8 @@ window.WORLD = {
     "kind": "region",
     "modern_country": null,
     "ancient_names": [],
-    "lat": 19.433,
-    "lon": -99.133,
-    "coord_source": "wikidata",
+    "lat": null,
+    "lon": null,
     "wikidata": "Q170603",
     "events": {
      "MX": [
@@ -174227,6 +185688,26 @@ window.WORLD = {
     "lanes": 2
    },
    {
+    "id": "new-zealand",
+    "canonical_en": "New Zealand",
+    "kind": "country",
+    "modern_country": "NZ",
+    "ancient_names": [],
+    "lat": -41.2,
+    "lon": 174,
+    "coord_source": "wikidata",
+    "wikidata": "Q664",
+    "events": {
+     "IN": [
+      "in-waitangi-maori-wars"
+     ],
+     "SG": [
+      "sg-fpda-1971"
+     ]
+    },
+    "lanes": 2
+   },
+   {
     "id": "nicaea",
     "canonical_en": "Nicaea",
     "kind": "city",
@@ -174234,9 +185715,9 @@ window.WORLD = {
     "ancient_names": [
      "Iznik"
     ],
-    "lat": 40.429,
+    "lat": 40.43,
     "lon": 29.72,
-    "coord_source": "wikidata",
+    "coord_source": "model",
     "wikidata": "Q739037",
     "events": {
      "GR": [
@@ -174254,9 +185735,8 @@ window.WORLD = {
     "kind": "region",
     "modern_country": "EG",
     "ancient_names": [],
-    "lat": 30.9,
-    "lon": 31.117,
-    "coord_source": "wikidata",
+    "lat": null,
+    "lon": null,
     "wikidata": "Q179528",
     "events": {
      "EG": [
@@ -174320,9 +185800,8 @@ window.WORLD = {
     "kind": "region",
     "modern_country": "MX",
     "ancient_names": [],
-    "lat": 25.7,
-    "lon": -103.18,
-    "coord_source": "wikidata",
+    "lat": null,
+    "lon": null,
     "wikidata": "Q6104194",
     "events": {
      "MX": [
@@ -174423,9 +185902,9 @@ window.WORLD = {
     "kind": "city",
     "modern_country": "JP",
     "ancient_names": [],
-    "lat": 34.694,
-    "lon": 135.502,
-    "coord_source": "wikidata",
+    "lat": 34.67,
+    "lon": 135.5,
+    "coord_source": "model",
     "wikidata": "Q35765",
     "events": {
      "IN": [
@@ -174446,9 +185925,9 @@ window.WORLD = {
     "kind": "city",
     "modern_country": "IT",
     "ancient_names": [],
-    "lat": 45.408,
-    "lon": 11.873,
-    "coord_source": "wikidata",
+    "lat": 45.4,
+    "lon": 12.27,
+    "coord_source": "model",
     "wikidata": "Q617",
     "events": {
      "FR": [
@@ -174456,6 +185935,26 @@ window.WORLD = {
      ],
      "IN": [
       "in-humanism-petrarch"
+     ]
+    },
+    "lanes": 2
+   },
+   {
+    "id": "palembang",
+    "canonical_en": "Palembang",
+    "kind": "other",
+    "modern_country": "ID",
+    "ancient_names": [],
+    "lat": -2.983,
+    "lon": 104.764,
+    "coord_source": "wikidata",
+    "wikidata": "Q8131",
+    "events": {
+     "SG": [
+      "sg-parameswara-singapura-to-malacca"
+     ],
+     "US": [
+      "us-wh-srivijaya-malacca-chola-raid"
      ]
     },
     "lanes": 2
@@ -174506,9 +186005,9 @@ window.WORLD = {
     "kind": "city",
     "modern_country": "DE",
     "ancient_names": [],
-    "lat": 52.4,
-    "lon": 13.067,
-    "coord_source": "wikidata",
+    "lat": 52.39,
+    "lon": 13.08,
+    "coord_source": "model",
     "wikidata": "Q1711",
     "events": {
      "GR": [
@@ -174526,9 +186025,9 @@ window.WORLD = {
     "kind": "city",
     "modern_country": "CZ",
     "ancient_names": [],
-    "lat": 50.087,
-    "lon": 14.421,
-    "coord_source": "wikidata",
+    "lat": 50.07,
+    "lon": 14.44,
+    "coord_source": "model",
     "wikidata": "Q1085",
     "events": {
      "CN": [
@@ -174604,9 +186103,8 @@ window.WORLD = {
     "kind": "region",
     "modern_country": null,
     "ancient_names": [],
-    "lat": 23.08,
-    "lon": 12.612,
-    "coord_source": "wikidata",
+    "lat": null,
+    "lon": null,
     "wikidata": "Q6583",
     "events": {
      "FR": [
@@ -174671,9 +186169,9 @@ window.WORLD = {
     "ancient_names": [
      "Guanahani"
     ],
-    "lat": 13.698,
-    "lon": -89.191,
-    "coord_source": "wikidata",
+    "lat": 24.13,
+    "lon": -74.5,
+    "coord_source": "model",
     "wikidata": "Q3110",
     "events": {
      "GR": [
@@ -174691,9 +186189,9 @@ window.WORLD = {
     "kind": "city",
     "modern_country": "EG",
     "ancient_names": [],
-    "lat": 29.85,
-    "lon": 31.233,
-    "coord_source": "wikidata",
+    "lat": 29.87,
+    "lon": 31.43,
+    "coord_source": "model",
     "wikidata": "Q192134",
     "events": {
      "EG": [
@@ -174713,9 +186211,8 @@ window.WORLD = {
     "ancient_names": [
      "Ērānshahr"
     ],
-    "lat": 33,
-    "lon": 53,
-    "coord_source": "wikidata",
+    "lat": null,
+    "lon": null,
     "wikidata": "Q83891",
     "events": {
      "IR": [
@@ -174741,9 +186238,9 @@ window.WORLD = {
     "kind": "city",
     "modern_country": "FR",
     "ancient_names": [],
-    "lat": 49.702,
-    "lon": 4.94,
-    "coord_source": "wikidata",
+    "lat": 49.7,
+    "lon": 4.92,
+    "coord_source": "model",
     "wikidata": "Q184371",
     "events": {
      "FR": [
@@ -174764,9 +186261,9 @@ window.WORLD = {
     "ancient_names": [
      "Hanseong"
     ],
-    "lat": 37.56,
-    "lon": 126.99,
-    "coord_source": "wikidata",
+    "lat": 37.57,
+    "lon": 126.98,
+    "coord_source": "model",
     "wikidata": "Q8684",
     "events": {
      "JP": [
@@ -174804,9 +186301,9 @@ window.WORLD = {
     "kind": "region",
     "modern_country": "CN",
     "ancient_names": [],
-    "lat": 35.6,
-    "lon": 109.3,
-    "coord_source": "wikidata",
+    "lat": 34.34,
+    "lon": 108.94,
+    "coord_source": "model",
     "wikidata": "Q47974",
     "events": {
      "CN": [
@@ -174824,9 +186321,9 @@ window.WORLD = {
     "kind": "region",
     "modern_country": "CN",
     "ancient_names": [],
-    "lat": 36.4,
-    "lon": 118.4,
-    "coord_source": "wikidata",
+    "lat": 36.66,
+    "lon": 117.12,
+    "coord_source": "model",
     "wikidata": "Q43407",
     "events": {
      "CN": [
@@ -174844,9 +186341,9 @@ window.WORLD = {
     "kind": "city",
     "modern_country": "CN",
     "ancient_names": [],
-    "lat": 31.233,
-    "lon": 121.469,
-    "coord_source": "wikidata",
+    "lat": 31.23,
+    "lon": 121.47,
+    "coord_source": "model",
     "wikidata": "Q8686",
     "events": {
      "CN": [
@@ -174874,9 +186371,9 @@ window.WORLD = {
     "kind": "city",
     "modern_country": "ZA",
     "ancient_names": [],
-    "lat": -26.667,
-    "lon": 27.867,
-    "coord_source": "wikidata",
+    "lat": -26.68,
+    "lon": 27.99,
+    "coord_source": "model",
     "wikidata": "Q1422014",
     "events": {
      "ET": [
@@ -174894,9 +186391,9 @@ window.WORLD = {
     "kind": "city",
     "modern_country": "CN",
     "ancient_names": [],
-    "lat": 22.547,
-    "lon": 114.054,
-    "coord_source": "wikidata",
+    "lat": 22.54,
+    "lon": 114.06,
+    "coord_source": "model",
     "wikidata": "Q15174",
     "events": {
      "CN": [
@@ -174914,9 +186411,9 @@ window.WORLD = {
     "kind": "city",
     "modern_country": "JP",
     "ancient_names": [],
-    "lat": 33.958,
-    "lon": 130.941,
-    "coord_source": "wikidata",
+    "lat": 33.97,
+    "lon": 130.94,
+    "coord_source": "model",
     "wikidata": "Q203308",
     "events": {
      "CN": [
@@ -174935,9 +186432,8 @@ window.WORLD = {
     "kind": "region",
     "modern_country": "RU",
     "ancient_names": [],
-    "lat": 60,
-    "lon": 105,
-    "coord_source": "wikidata",
+    "lat": null,
+    "lon": null,
     "wikidata": "Q5428",
     "events": {
      "MX": [
@@ -175015,9 +186511,9 @@ window.WORLD = {
     "kind": "country",
     "modern_country": "SO",
     "ancient_names": [],
-    "lat": 6,
-    "lon": 47,
-    "coord_source": "wikidata",
+    "lat": 5.0,
+    "lon": 46.0,
+    "coord_source": "model",
     "wikidata": "Q1045",
     "events": {
      "EG": [
@@ -175030,26 +186526,21 @@ window.WORLD = {
     "lanes": 2
    },
    {
-    "id": "south-korea",
-    "canonical_en": "South Korea",
-    "kind": "country",
-    "modern_country": "KR",
+    "id": "south-china-sea",
+    "canonical_en": "South China Sea",
+    "kind": "sea",
+    "modern_country": null,
     "ancient_names": [],
-    "lat": 36,
-    "lon": 128,
+    "lat": 12,
+    "lon": 113,
     "coord_source": "wikidata",
-    "wikidata": "Q884",
+    "wikidata": "Q37660",
     "events": {
-     "IN": [
-      "in-april-revolution-1960",
-      "in-korea-imf-crisis-democracy",
-      "in-korea-june-democracy-1987",
-      "in-park-industrialisation"
+     "FR": [
+      "fr-china-ambitious-power"
      ],
-     "US": [
-      "us-achebe-global-resonance",
-      "us-wh-exporting-american-culture-globalization",
-      "us-wh-korean-war-proxy-conflict"
+     "SG": [
+      "sg-juan-de-silva-armada"
      ]
     },
     "lanes": 2
@@ -175091,28 +186582,6 @@ window.WORLD = {
     "lanes": 2
    },
    {
-    "id": "sri-lanka",
-    "canonical_en": "Sri Lanka",
-    "kind": "country",
-    "modern_country": "LK",
-    "ancient_names": [
-     "Ceylon"
-    ],
-    "lat": 7,
-    "lon": 81,
-    "coord_source": "wikidata",
-    "wikidata": "Q854",
-    "events": {
-     "MX": [
-      "mx-ramayana"
-     ],
-     "US": [
-      "us-portuguese-east-india-companies-expansion"
-     ]
-    },
-    "lanes": 2
-   },
-   {
     "id": "sudetenland",
     "canonical_en": "Sudetenland",
     "kind": "region",
@@ -175137,9 +186606,8 @@ window.WORLD = {
     "kind": "route",
     "modern_country": "EG",
     "ancient_names": [],
-    "lat": 30.705,
-    "lon": 32.344,
-    "coord_source": "wikidata",
+    "lat": null,
+    "lon": null,
     "wikidata": "Q899",
     "events": {
      "EG": [
@@ -175160,9 +186628,9 @@ window.WORLD = {
     "ancient_names": [
      "Tanganyika"
     ],
-    "lat": -6.307,
-    "lon": 34.854,
-    "coord_source": "wikidata",
+    "lat": -6.37,
+    "lon": 34.89,
+    "coord_source": "model",
     "wikidata": "Q924",
     "events": {
      "ET": [
@@ -175180,9 +186648,9 @@ window.WORLD = {
     "kind": "city",
     "modern_country": "IR",
     "ancient_names": [],
-    "lat": 35.689,
+    "lat": 35.68,
     "lon": 51.39,
-    "coord_source": "wikidata",
+    "coord_source": "model",
     "wikidata": "Q3616",
     "events": {
      "IR": [
@@ -175218,9 +186686,9 @@ window.WORLD = {
     "kind": "city",
     "modern_country": "IL",
     "ancient_names": [],
-    "lat": 32.08,
+    "lat": 32.09,
     "lon": 34.78,
-    "coord_source": "wikidata",
+    "coord_source": "model",
     "wikidata": "Q33935",
     "events": {
      "FR": [
@@ -175238,9 +186706,9 @@ window.WORLD = {
     "kind": "region",
     "modern_country": "US",
     "ancient_names": [],
-    "lat": 31,
-    "lon": -100,
-    "coord_source": "wikidata",
+    "lat": 31.97,
+    "lon": -99.9,
+    "coord_source": "model",
     "wikidata": "Q1439",
     "events": {
      "MX": [
@@ -175308,9 +186776,9 @@ window.WORLD = {
     "kind": "battle-site",
     "modern_country": "GR",
     "ancient_names": [],
-    "lat": 38.664,
-    "lon": -9.454,
-    "coord_source": "wikidata",
+    "lat": 38.82,
+    "lon": 22.64,
+    "coord_source": "model",
     "wikidata": "Q1432113",
     "events": {
      "GR": [
@@ -175329,8 +186797,8 @@ window.WORLD = {
     "modern_country": "GR",
     "ancient_names": [],
     "lat": 40.64,
-    "lon": 22.936,
-    "coord_source": "wikidata",
+    "lon": 22.94,
+    "coord_source": "model",
     "wikidata": "Q17151",
     "events": {
      "GR": [
@@ -175354,9 +186822,9 @@ window.WORLD = {
     "kind": "landmark",
     "modern_country": "CN",
     "ancient_names": [],
-    "lat": 39.905,
-    "lon": 116.391,
-    "coord_source": "wikidata",
+    "lat": 39.9,
+    "lon": 116.41,
+    "coord_source": "model",
     "wikidata": "Q164055",
     "events": {
      "IN": [
@@ -175378,9 +186846,9 @@ window.WORLD = {
     "ancient_names": [
      "Tubo"
     ],
-    "lat": 29.65,
-    "lon": 91.1,
-    "coord_source": "wikidata",
+    "lat": 30.0,
+    "lon": 87.0,
+    "coord_source": "model",
     "wikidata": "Q17252",
     "events": {
      "CN": [
@@ -175404,9 +186872,8 @@ window.WORLD = {
     "ancient_names": [
      "Edo Bay"
     ],
-    "lat": 35.417,
-    "lon": 139.783,
-    "coord_source": "wikidata",
+    "lat": null,
+    "lon": null,
     "wikidata": "Q141017",
     "events": {
      "CN": [
@@ -175424,9 +186891,9 @@ window.WORLD = {
     "kind": "city",
     "modern_country": "ES",
     "ancient_names": [],
-    "lat": 41.501,
-    "lon": -5.0,
-    "coord_source": "wikidata",
+    "lat": 41.5,
+    "lon": -4.46,
+    "coord_source": "model",
     "wikidata": "Q286004",
     "events": {
      "FR": [
@@ -175444,9 +186911,8 @@ window.WORLD = {
     "kind": "region",
     "modern_country": null,
     "ancient_names": [],
-    "lat": 42.43,
-    "lon": 63.9,
-    "coord_source": "wikidata",
+    "lat": null,
+    "lon": null,
     "wikidata": "Q183324",
     "events": {
      "IR": [
@@ -175469,9 +186935,9 @@ window.WORLD = {
      "Trente",
      "Tridentum"
     ],
-    "lat": 46.067,
-    "lon": 11.117,
-    "coord_source": "wikidata",
+    "lat": 46.07,
+    "lon": 11.12,
+    "coord_source": "model",
     "wikidata": "Q3376",
     "events": {
      "FR": [
@@ -175533,9 +186999,9 @@ window.WORLD = {
     "kind": "region",
     "modern_country": "FR",
     "ancient_names": [],
-    "lat": 46.671,
-    "lon": -1.427,
-    "coord_source": "wikidata",
+    "lat": 46.71,
+    "lon": -1.44,
+    "coord_source": "model",
     "wikidata": "Q12798",
     "events": {
      "FR": [
@@ -175553,9 +187019,9 @@ window.WORLD = {
     "kind": "country",
     "modern_country": "VE",
     "ancient_names": [],
-    "lat": 8,
-    "lon": -67,
-    "coord_source": "wikidata",
+    "lat": 6.42,
+    "lon": -66.59,
+    "coord_source": "model",
     "wikidata": "Q717",
     "events": {
      "MX": [
@@ -175573,9 +187039,9 @@ window.WORLD = {
     "kind": "city",
     "modern_country": "MX",
     "ancient_names": [],
-    "lat": 19.839,
-    "lon": -96.056,
-    "coord_source": "wikidata",
+    "lat": 19.2,
+    "lon": -96.13,
+    "coord_source": "model",
     "wikidata": "Q60130",
     "events": {
      "MX": [
@@ -175596,8 +187062,8 @@ window.WORLD = {
     "modern_country": "FR",
     "ancient_names": [],
     "lat": 49.16,
-    "lon": 5.383,
-    "coord_source": "wikidata",
+    "lon": 5.39,
+    "coord_source": "model",
     "wikidata": "Q154748",
     "events": {
      "GR": [
@@ -175653,9 +187119,8 @@ window.WORLD = {
     "kind": "region",
     "modern_country": null,
     "ancient_names": [],
-    "lat": 29.167,
-    "lon": 47.6,
-    "coord_source": "wikidata",
+    "lat": null,
+    "lon": null,
     "wikidata": "Q27293",
     "events": {
      "CN": [
@@ -175674,9 +187139,9 @@ window.WORLD = {
     "kind": "region",
     "modern_country": "PS",
     "ancient_names": [],
-    "lat": 32,
-    "lon": 35.35,
-    "coord_source": "wikidata",
+    "lat": 32.0,
+    "lon": 35.25,
+    "coord_source": "model",
     "wikidata": "Q36678",
     "events": {
      "EG": [
@@ -175712,9 +187177,9 @@ window.WORLD = {
     "kind": "region",
     "modern_country": "CN",
     "ancient_names": [],
-    "lat": 43.825,
-    "lon": 87.614,
-    "coord_source": "wikidata",
+    "lat": 42.59,
+    "lon": 87.63,
+    "coord_source": "model",
     "wikidata": "Q34800",
     "events": {
      "CN": [
@@ -175733,9 +187198,8 @@ window.WORLD = {
     "kind": "river",
     "modern_country": null,
     "ancient_names": [],
-    "lat": 41.969,
-    "lon": 128.073,
-    "coord_source": "wikidata",
+    "lat": null,
+    "lon": null,
     "wikidata": "Q55498",
     "events": {
      "CN": [
@@ -175753,9 +187217,9 @@ window.WORLD = {
     "kind": "city",
     "modern_country": "JP",
     "ancient_names": [],
-    "lat": 35.45,
-    "lon": 139.634,
-    "coord_source": "wikidata",
+    "lat": 35.44,
+    "lon": 139.64,
+    "coord_source": "model",
     "wikidata": "Q38283",
     "events": {
      "JP": [
@@ -176364,6 +187828,39 @@ window.WORLD = {
     "lanes": 1
    },
    {
+    "id": "ang-mo-kio",
+    "canonical_en": "Ang Mo Kio",
+    "kind": "city",
+    "modern_country": null,
+    "ancient_names": [],
+    "lat": 1.37,
+    "lon": 103.85,
+    "coord_source": "model",
+    "events": {
+     "SG": [
+      "sg-estate-renewal-strategy",
+      "sg-residents-committees-established-1978"
+     ]
+    },
+    "lanes": 1
+   },
+   {
+    "id": "ang-mo-kio-new-town",
+    "canonical_en": "Ang Mo Kio new town",
+    "kind": "city",
+    "modern_country": null,
+    "ancient_names": [],
+    "lat": 1.37,
+    "lon": 103.85,
+    "coord_source": "model",
+    "events": {
+     "SG": [
+      "sg-first-town-councils"
+     ]
+    },
+    "lanes": 1
+   },
+   {
     "id": "ankober",
     "canonical_en": "Ankober",
     "kind": "city",
@@ -176938,6 +188435,7 @@ window.WORLD = {
     "coord_source": "model",
     "events": {
      "SG": [
+      "sg-afta-endorsement-1992",
       "sg-asean-formation",
       "sg-h2p-asean-formation"
      ]
@@ -177038,6 +188536,22 @@ window.WORLD = {
     "events": {
      "IN": [
       "in-alexander-reaches-the-beas"
+     ]
+    },
+    "lanes": 1
+   },
+   {
+    "id": "bedok",
+    "canonical_en": "Bedok",
+    "kind": "other",
+    "modern_country": null,
+    "ancient_names": [],
+    "lat": 1.32,
+    "lon": 103.93,
+    "coord_source": "model",
+    "events": {
+     "SG": [
+      "sg-residents-committees-established-1978"
      ]
     },
     "lanes": 1
@@ -177684,22 +189198,6 @@ window.WORLD = {
     "lanes": 1
    },
    {
-    "id": "canton",
-    "canonical_en": "Canton",
-    "kind": "city",
-    "modern_country": "US",
-    "ancient_names": [],
-    "lat": 40.8,
-    "lon": -81.38,
-    "coord_source": "model",
-    "events": {
-     "US": [
-      "us-radical-progressives"
-     ]
-    },
-    "lanes": 1
-   },
-   {
     "id": "cape-actium",
     "canonical_en": "Cape Actium",
     "kind": "landmark",
@@ -177951,6 +189449,22 @@ window.WORLD = {
     "lanes": 1
    },
    {
+    "id": "changi",
+    "canonical_en": "Changi",
+    "kind": "city",
+    "modern_country": null,
+    "ancient_names": [],
+    "lat": 1.4,
+    "lon": 104.0,
+    "coord_source": "model",
+    "events": {
+     "SG": [
+      "sg-changi-airport-opens-1981"
+     ]
+    },
+    "lanes": 1
+   },
+   {
     "id": "changi-prison",
     "canonical_en": "Changi Prison",
     "kind": "landmark",
@@ -178154,7 +189668,9 @@ window.WORLD = {
     "coord_source": "model",
     "events": {
      "SG": [
+      "sg-blood-debt-rally",
       "sg-first-cabinet-sworn-in",
+      "sg-goh-prime-minister-1990",
       "sg-liberation-and-bma",
       "sg-occupation-administration"
      ]
@@ -179231,6 +190747,40 @@ window.WORLD = {
     "lanes": 1
    },
    {
+    "id": "fort-canning-hill",
+    "canonical_en": "Fort Canning Hill",
+    "kind": "city",
+    "modern_country": null,
+    "ancient_names": [],
+    "lat": 1.29,
+    "lon": 103.84,
+    "coord_source": "model",
+    "events": {
+     "SG": [
+      "sg-fort-canning-1984-archaeology",
+      "sg-george-coleman-architect-1822",
+      "sg-nutmeg-mania-and-canker"
+     ]
+    },
+    "lanes": 1
+   },
+   {
+    "id": "fort-canning-park",
+    "canonical_en": "Fort Canning Park",
+    "kind": "landmark",
+    "modern_country": null,
+    "ancient_names": [],
+    "lat": 1.29,
+    "lon": 103.84,
+    "coord_source": "model",
+    "events": {
+     "SG": [
+      "sg-arts-festival-inaugurated"
+     ]
+    },
+    "lanes": 1
+   },
+   {
     "id": "fort-orange",
     "canonical_en": "Fort Orange",
     "kind": "landmark",
@@ -179506,7 +191056,24 @@ window.WORLD = {
     "coord_source": "model",
     "events": {
      "SG": [
-      "sg-communal-riots-1964"
+      "sg-communal-riots-1964",
+      "sg-nafa-established-1938"
+     ]
+    },
+    "lanes": 1
+   },
+   {
+    "id": "geylang-road",
+    "canonical_en": "Geylang Road",
+    "kind": "landmark",
+    "modern_country": null,
+    "ancient_names": [],
+    "lat": 1.31,
+    "lon": 103.86,
+    "coord_source": "model",
+    "events": {
+     "SG": [
+      "sg-family-planning-association"
      ]
     },
     "lanes": 1
@@ -180112,6 +191679,22 @@ window.WORLD = {
     "lanes": 1
    },
    {
+    "id": "hdb-estates-across-singapore",
+    "canonical_en": "HDB estates across Singapore",
+    "kind": "region",
+    "modern_country": "SG",
+    "ancient_names": [],
+    "lat": 1.35,
+    "lon": 103.82,
+    "coord_source": "model",
+    "events": {
+     "SG": [
+      "sg-estate-renewal-strategy"
+     ]
+    },
+    "lanes": 1
+   },
+   {
     "id": "heijo-kyo",
     "canonical_en": "Heijō-kyō",
     "kind": "city",
@@ -180177,6 +191760,22 @@ window.WORLD = {
     "events": {
      "US": [
       "us-ford-pardon-election-1976"
+     ]
+    },
+    "lanes": 1
+   },
+   {
+    "id": "high-street-at-the-foot-of-fort-canning-hill",
+    "canonical_en": "High Street at the foot of Fort Canning Hill",
+    "kind": "landmark",
+    "modern_country": null,
+    "ancient_names": [],
+    "lat": 1.29,
+    "lon": 103.84,
+    "coord_source": "model",
+    "events": {
+     "SG": [
+      "sg-singapore-free-school"
      ]
     },
     "lanes": 1
@@ -180725,6 +192324,7 @@ window.WORLD = {
     "coord_source": "model",
     "events": {
      "SG": [
+      "sg-konfrontasi-ends",
       "sg-merger-and-konfrontasi"
      ]
     },
@@ -180910,6 +192510,38 @@ window.WORLD = {
     "lanes": 1
    },
    {
+    "id": "johor-river-and-singapore-strait",
+    "canonical_en": "Johor River and Singapore Strait",
+    "kind": "river",
+    "modern_country": "MY",
+    "ancient_names": [],
+    "lat": 1.35,
+    "lon": 103.82,
+    "coord_source": "model",
+    "events": {
+     "SG": [
+      "sg-battle-of-changi-1603"
+     ]
+    },
+    "lanes": 1
+   },
+   {
+    "id": "johor-river-estuary-near-singapore",
+    "canonical_en": "Johor River estuary near Singapore",
+    "kind": "river",
+    "modern_country": "MY",
+    "ancient_names": [],
+    "lat": 1.35,
+    "lon": 103.82,
+    "coord_source": "model",
+    "events": {
+     "SG": [
+      "sg-matelieff-rendezvous-shortlist"
+     ]
+    },
+    "lanes": 1
+   },
+   {
     "id": "jundishapur",
     "canonical_en": "Jundishapur",
     "kind": "city",
@@ -180923,6 +192555,89 @@ window.WORLD = {
     "events": {
      "IR": [
       "ir-jundi-shapur"
+     ]
+    },
+    "lanes": 1
+   },
+   {
+    "id": "jurong",
+    "canonical_en": "Jurong",
+    "kind": "city",
+    "modern_country": null,
+    "ancient_names": [],
+    "lat": 1.34,
+    "lon": 103.7,
+    "coord_source": "model",
+    "events": {
+     "SG": [
+      "sg-jtc-1968",
+      "sg-nanyang-university-opens",
+      "sg-science-centre-opens"
+     ]
+    },
+    "lanes": 1
+   },
+   {
+    "id": "jurong-hilltop",
+    "canonical_en": "Jurong Hilltop",
+    "kind": "city",
+    "modern_country": null,
+    "ancient_names": [],
+    "lat": 1.34,
+    "lon": 103.7,
+    "coord_source": "model",
+    "events": {
+     "SG": [
+      "sg-deng-xiaoping-1978-visit"
+     ]
+    },
+    "lanes": 1
+   },
+   {
+    "id": "jurong-industrial-town",
+    "canonical_en": "Jurong Industrial Town",
+    "kind": "city",
+    "modern_country": null,
+    "ancient_names": [],
+    "lat": 1.34,
+    "lon": 103.7,
+    "coord_source": "model",
+    "events": {
+     "SG": [
+      "sg-jurong-wharf-completed"
+     ]
+    },
+    "lanes": 1
+   },
+   {
+    "id": "jurong-island",
+    "canonical_en": "Jurong Island",
+    "kind": "sea",
+    "modern_country": null,
+    "ancient_names": [],
+    "lat": 1.34,
+    "lon": 103.7,
+    "coord_source": "model",
+    "events": {
+     "SG": [
+      "sg-jurong-island-opens"
+     ]
+    },
+    "lanes": 1
+   },
+   {
+    "id": "jurong-town-corporation",
+    "canonical_en": "Jurong Town Corporation",
+    "kind": "city",
+    "modern_country": null,
+    "ancient_names": [],
+    "lat": 1.34,
+    "lon": 103.7,
+    "coord_source": "model",
+    "events": {
+     "SG": [
+      "sg-deng-xiaoping-1978-visit",
+      "sg-texas-instruments-1969"
      ]
     },
     "lanes": 1
@@ -182014,22 +193729,6 @@ window.WORLD = {
     "lanes": 1
    },
    {
-    "id": "lisbon",
-    "canonical_en": "Lisbon",
-    "kind": "city",
-    "modern_country": "PT",
-    "ancient_names": [],
-    "lat": 38.72,
-    "lon": -9.14,
-    "coord_source": "model",
-    "events": {
-     "US": [
-      "us-wh-brazil-kingdom-established-1807-1821"
-     ]
-    },
-    "lanes": 1
-   },
-   {
     "id": "little-bighorn-river",
     "canonical_en": "Little Bighorn River",
     "kind": "battle-site",
@@ -182073,6 +193772,22 @@ window.WORLD = {
     "events": {
      "JP": [
       "jp-sangetsuki-tiger-confession"
+     ]
+    },
+    "lanes": 1
+   },
+   {
+    "id": "longyamen-temasek-singapore-strait",
+    "canonical_en": "Longyamen / Temasek / Singapore Strait",
+    "kind": "sea",
+    "modern_country": "SG",
+    "ancient_names": [],
+    "lat": 1.35,
+    "lon": 103.82,
+    "coord_source": "model",
+    "events": {
+     "SG": [
+      "sg-wang-dayuan-1349-longyamen"
      ]
     },
     "lanes": 1
@@ -182399,27 +194114,6 @@ window.WORLD = {
     "lanes": 1
    },
    {
-    "id": "malacca",
-    "canonical_en": "Malacca",
-    "kind": "city",
-    "modern_country": "MY",
-    "ancient_names": [
-     "Melaka"
-    ],
-    "lat": 2.2,
-    "lon": 102.25,
-    "coord_source": "model",
-    "events": {
-     "US": [
-      "us-dutch-malacca-1641",
-      "us-malacca-founding",
-      "us-malacca-zheng-he-ming-protection",
-      "us-portuguese-conquest-malacca"
-     ]
-    },
-    "lanes": 1
-   },
-   {
     "id": "malazgirt",
     "canonical_en": "Malazgirt",
     "kind": "region",
@@ -182479,22 +194173,6 @@ window.WORLD = {
     "events": {
      "US": [
       "us-dutch-new-netherlands"
-     ]
-    },
-    "lanes": 1
-   },
-   {
-    "id": "manila",
-    "canonical_en": "Manila",
-    "kind": "city",
-    "modern_country": "PH",
-    "ancient_names": [],
-    "lat": 14.6,
-    "lon": 120.98,
-    "coord_source": "model",
-    "events": {
-     "CN": [
-      "cn-global-trade-triangle-silver-china"
      ]
     },
     "lanes": 1
@@ -182596,6 +194274,22 @@ window.WORLD = {
     "events": {
      "IN": [
       "in-mari-trading-town"
+     ]
+    },
+    "lanes": 1
+   },
+   {
+    "id": "marina-bay-street-circuit",
+    "canonical_en": "Marina Bay street circuit",
+    "kind": "landmark",
+    "modern_country": null,
+    "ancient_names": [],
+    "lat": 1.28,
+    "lon": 103.86,
+    "coord_source": "model",
+    "events": {
+     "SG": [
+      "sg-f1-marina-bay-2008"
      ]
     },
     "lanes": 1
@@ -183457,6 +195151,22 @@ window.WORLD = {
     "lanes": 1
    },
    {
+    "id": "national-primary-schools-across-singapore",
+    "canonical_en": "national primary schools across Singapore",
+    "kind": "landmark",
+    "modern_country": "SG",
+    "ancient_names": [],
+    "lat": 1.35,
+    "lon": 103.82,
+    "coord_source": "model",
+    "events": {
+     "SG": [
+      "sg-compulsory-education-act"
+     ]
+    },
+    "lanes": 1
+   },
+   {
     "id": "nauvoo",
     "canonical_en": "Nauvoo",
     "kind": "city",
@@ -183809,6 +195519,22 @@ window.WORLD = {
     "lanes": 1
    },
    {
+    "id": "off-the-coast-of-singapore",
+    "canonical_en": "Off the coast of Singapore",
+    "kind": "sea",
+    "modern_country": "SG",
+    "ancient_names": [],
+    "lat": 1.35,
+    "lon": 103.82,
+    "coord_source": "model",
+    "events": {
+     "SG": [
+      "sg-santa-catarina-incident"
+     ]
+    },
+    "lanes": 1
+   },
+   {
     "id": "oki-islands",
     "canonical_en": "Oki Islands",
     "kind": "region",
@@ -183953,22 +195679,6 @@ window.WORLD = {
     "lanes": 1
    },
    {
-    "id": "palembang",
-    "canonical_en": "Palembang",
-    "kind": "city",
-    "modern_country": "ID",
-    "ancient_names": [],
-    "lat": -2.92,
-    "lon": 104.75,
-    "coord_source": "model",
-    "events": {
-     "US": [
-      "us-wh-srivijaya-malacca-chola-raid"
-     ]
-    },
-    "lanes": 1
-   },
-   {
     "id": "palenque",
     "canonical_en": "Palenque",
     "kind": "city",
@@ -184012,6 +195722,25 @@ window.WORLD = {
     "events": {
      "FR": [
       "fr-victor-hugo-pantheon-1885"
+     ]
+    },
+    "lanes": 1
+   },
+   {
+    "id": "parliament-of-singapore",
+    "canonical_en": "Parliament of Singapore",
+    "kind": "region",
+    "modern_country": "SG",
+    "ancient_names": [],
+    "lat": 1.35,
+    "lon": 103.82,
+    "coord_source": "model",
+    "events": {
+     "SG": [
+      "sg-compulsory-education-act",
+      "sg-constitution-1965",
+      "sg-goh-report-nes",
+      "sg-renaissance-city-report"
      ]
     },
     "lanes": 1
@@ -184882,6 +196611,22 @@ window.WORLD = {
     "lanes": 1
    },
    {
+    "id": "s-league-clubs-across-singapore-balestier-central-fc",
+    "canonical_en": "S.League clubs across Singapore: Balestier Central FC",
+    "kind": "region",
+    "modern_country": "SG",
+    "ancient_names": [],
+    "lat": 1.35,
+    "lon": 103.82,
+    "coord_source": "model",
+    "events": {
+     "SG": [
+      "sg-sleague-launch"
+     ]
+    },
+    "lanes": 1
+   },
+   {
     "id": "sabah",
     "canonical_en": "Sabah",
     "kind": "region",
@@ -185339,6 +197084,22 @@ window.WORLD = {
     "lanes": 1
    },
    {
+    "id": "schools-across-singapore",
+    "canonical_en": "Schools across Singapore",
+    "kind": "landmark",
+    "modern_country": "SG",
+    "ancient_names": [],
+    "lat": 1.35,
+    "lon": 103.82,
+    "coord_source": "model",
+    "events": {
+     "SG": [
+      "sg-shared-values-civics-1991"
+     ]
+    },
+    "lanes": 1
+   },
+   {
     "id": "scotland",
     "canonical_en": "Scotland",
     "kind": "region",
@@ -185432,7 +197193,8 @@ window.WORLD = {
     "coord_source": "model",
     "events": {
      "SG": [
-      "sg-british-withdrawal-1971"
+      "sg-british-withdrawal-1971",
+      "sg-king-george-vi-dock-1938"
      ]
     },
     "lanes": 1
@@ -185466,6 +197228,22 @@ window.WORLD = {
     "events": {
      "SG": [
       "sg-trump-kim-summit"
+     ]
+    },
+    "lanes": 1
+   },
+   {
+    "id": "sentosa-cableway-between-mount-faber-and-sentosa-keppel-harbour",
+    "canonical_en": "Sentosa cableway between Mount Faber and Sentosa; Keppel Harbour",
+    "kind": "sea",
+    "modern_country": null,
+    "ancient_names": [],
+    "lat": 1.25,
+    "lon": 103.83,
+    "coord_source": "model",
+    "events": {
+     "SG": [
+      "sg-sentosa-cable-car-tragedy-1983"
      ]
     },
     "lanes": 1
@@ -185679,40 +197457,283 @@ window.WORLD = {
     "events": {
      "SG": [
       "sg-1948-legislative-council-election",
+      "sg-1955-legislative-assembly-election",
+      "sg-1958-state-constitution",
+      "sg-1959-election-pap-landslide",
+      "sg-1963-state-constitution",
+      "sg-1980-election-pap-sweep",
+      "sg-1991-concept-plan-unveiled-urban-vision",
+      "sg-2001-general-election",
+      "sg-2006-general-election",
+      "sg-2008-recession",
+      "sg-2011-general-election",
+      "sg-alexander-guthrie-1821",
+      "sg-all-party-committee-chinese-education",
+      "sg-anglo-dutch-treaty-1824",
+      "sg-anzscep-signed",
+      "sg-apec-2009-singapore",
+      "sg-asem-first-meeting",
+      "sg-asia-development-bank-membership",
+      "sg-asian-financial-crisis",
+      "sg-astar-renamed",
       "sg-battle-for-merger-referendum",
       "sg-british-port-city-development-1819-1942",
+      "sg-butterworth-governor-1843",
+      "sg-campaign-against-yellow-culture-1959",
+      "sg-china-diplomatic-relations-1990",
       "sg-chinese-immigrants-ordinance-1877",
       "sg-chinese-middle-school-protests",
+      "sg-citizens-consultative-committees",
+      "sg-citizenship-ordinance-1957",
       "sg-colonial-diverse-communities",
       "sg-community-responses-challenges",
+      "sg-compulsory-national-service-1967",
+      "sg-council-of-joint-action",
+      "sg-coutre-singapore-radar",
+      "sg-cpib-established-1952",
+      "sg-crawfurd-treaty-1824",
+      "sg-credit-bureau-singapore",
       "sg-critical-scrutiny-singapore-story",
       "sg-crown-colony-1867",
+      "sg-dbs-1968",
       "sg-early-trading-networks-china-connections",
+      "sg-economic-restructuring-shares",
       "sg-economic-transformation",
+      "sg-eic-monopoly-abolition-1813",
       "sg-elected-presidency",
+      "sg-employment-act-1968",
+      "sg-environmental-public-health-act-1969",
+      "sg-eunos-municipal-commissioner",
+      "sg-family-planning-association",
+      "sg-family-planning-stop-at-two-1972",
+      "sg-farelf-established-1947",
+      "sg-farquhar-resident",
+      "sg-film-commission-established",
+      "sg-firmstone-report",
+      "sg-first-currency-1967",
+      "sg-first-master-plan",
+      "sg-first-newspapers-lat-pau",
+      "sg-fpda-1971",
       "sg-garden-city",
+      "sg-george-coleman-architect-1822",
+      "sg-grcs-and-1988-election",
       "sg-h3-history-syllabus-2024",
+      "sg-have-three-or-more",
       "sg-historical-inquiry-independent-research",
       "sg-history-education-philosophy",
+      "sg-imf-world-bank-2006",
+      "sg-imf-worldbank-membership",
       "sg-independent-nation-survival-regional-tensions",
       "sg-independent-singapore-life",
+      "sg-indian-merchants-association-1924",
+      "sg-indonesia-sand-ban-2007",
       "sg-inquiry-based-learning-pedagogy",
+      "sg-institute-of-education-1973",
+      "sg-integrated-programme",
       "sg-japanese-occupation-1942-1945",
       "sg-japanese-occupation-impact",
+      "sg-john-crawfurd-scholar-administrator",
+      "sg-johor-treaty-1855",
+      "sg-johor-water-agreement-1990",
+      "sg-kgms-salary-campaign",
+      "sg-kms-formed-1926",
+      "sg-labour-party-founded",
+      "sg-land-acquisition-act",
+      "sg-legal-aid-bureau-justice-access-1958",
+      "sg-lim-yew-hock-second-chief-minister",
       "sg-malayan-union-inauguration",
+      "sg-manpower-21-plan",
+      "sg-maria-hertogh-riots",
       "sg-mdu-formed",
+      "sg-medisave-blue-paper-1983",
       "sg-merger-and-konfrontasi",
+      "sg-monetary-authority-singapore-1971",
+      "sg-national-loyalty-week",
+      "sg-national-registration-1966",
+      "sg-national-science-tech-board-1991",
       "sg-ne-review-2017",
+      "sg-northlight-school-established",
+      "sg-ntuc-formed",
+      "sg-ocbc-incorporated-1932",
       "sg-operation-coldstore",
+      "sg-ord-crown-colony-governor-1867",
+      "sg-pangkor-treaty-1874",
+      "sg-peoples-association-formed",
       "sg-post-war-global-forces-communist-china",
       "sg-postwar-uncertainties-riots",
+      "sg-productivity-and-wages-councils-1972",
+      "sg-public-service-commission-1951",
+      "sg-remaking-singapore-committee",
       "sg-rendel-constitution-marshall",
+      "sg-residents-committees-established-1978",
+      "sg-saf-act-1972",
       "sg-separation-and-independence",
+      "sg-seruan-merdeka-film-1947",
       "sg-shared-values-1991",
+      "sg-singapore-21-heartware",
+      "sg-singapore-chamber-commerce",
       "sg-singapore-cold-war-8838",
+      "sg-singapore-constitution-1948",
+      "sg-singapore-international-foundation-1991",
+      "sg-singpost-incorporation-1992",
+      "sg-sisir-statutory-board-1973",
+      "sg-sr-nathan-sixth-president",
       "sg-ss-syllabus-2023",
+      "sg-straits-settlements-1826",
+      "sg-straits-settlements-presidency",
+      "sg-syariah-court-1958",
+      "sg-tony-tan-elected-president",
       "sg-treaty-1819",
-      "sg-winsemius-edb-founding"
+      "sg-warta-malaya-golden-age",
+      "sg-winsemius-edb-founding",
+      "sg-yip-pin-xiu-paralympics-gold",
+      "sg-yusof-ishak-yang-di-pertuan-negara"
+     ]
+    },
+    "lanes": 1
+   },
+   {
+    "id": "singapore-and-malaya",
+    "canonical_en": "Singapore and Malaya",
+    "kind": "region",
+    "modern_country": "MY",
+    "ancient_names": [],
+    "lat": 1.35,
+    "lon": 103.82,
+    "coord_source": "model",
+    "events": {
+     "SG": [
+      "sg-first-postwar-census-1947",
+      "sg-seicho-labour-corps"
+     ]
+    },
+    "lanes": 1
+   },
+   {
+    "id": "singapore-botanic-gardens",
+    "canonical_en": "Singapore Botanic Gardens",
+    "kind": "landmark",
+    "modern_country": "SG",
+    "ancient_names": [],
+    "lat": 1.35,
+    "lon": 103.82,
+    "coord_source": "model",
+    "events": {
+     "SG": [
+      "sg-first-rubber-trees-singapore-1877",
+      "sg-xin-ke-first-film"
+     ]
+    },
+    "lanes": 1
+   },
+   {
+    "id": "singapore-chamber-of-commerce-straits-settlements",
+    "canonical_en": "Singapore Chamber of Commerce; Straits Settlements",
+    "kind": "sea",
+    "modern_country": "SG",
+    "ancient_names": [],
+    "lat": 1.35,
+    "lon": 103.82,
+    "coord_source": "model",
+    "events": {
+     "SG": [
+      "sg-british-dollar-vote"
+     ]
+    },
+    "lanes": 1
+   },
+   {
+    "id": "singapore-coastlines-southern-islands-tanjong-piai-the-bugis-sea-route-from-celebes",
+    "canonical_en": "Singapore coastlines; southern islands; Tanjong Piai; the Bugis sea route from Celebes",
+    "kind": "sea",
+    "modern_country": "SG",
+    "ancient_names": [],
+    "lat": 1.35,
+    "lon": 103.82,
+    "coord_source": "model",
+    "events": {
+     "SG": [
+      "sg-sea-curfew-konfrontasi"
+     ]
+    },
+    "lanes": 1
+   },
+   {
+    "id": "singapore-conference-hall-later-victoria-concert-hall",
+    "canonical_en": "Singapore Conference Hall; later Victoria Concert Hall",
+    "kind": "region",
+    "modern_country": "SG",
+    "ancient_names": [],
+    "lat": 1.35,
+    "lon": 103.82,
+    "coord_source": "model",
+    "events": {
+     "SG": [
+      "sg-sso-first-concert"
+     ]
+    },
+    "lanes": 1
+   },
+   {
+    "id": "singapore-harbour",
+    "canonical_en": "Singapore harbour",
+    "kind": "sea",
+    "modern_country": "SG",
+    "ancient_names": [],
+    "lat": 1.35,
+    "lon": 103.82,
+    "coord_source": "model",
+    "events": {
+     "SG": [
+      "sg-po-lady-mary-wood"
+     ]
+    },
+    "lanes": 1
+   },
+   {
+    "id": "singapore-hokkien-merchant-network-across-singapore",
+    "canonical_en": "Singapore; Hokkien merchant network across Singapore",
+    "kind": "region",
+    "modern_country": "SG",
+    "ancient_names": [],
+    "lat": 1.35,
+    "lon": 103.82,
+    "coord_source": "model",
+    "events": {
+     "SG": [
+      "sg-united-chinese-bank-1935"
+     ]
+    },
+    "lanes": 1
+   },
+   {
+    "id": "singapore-indoor-stadium",
+    "canonical_en": "Singapore Indoor Stadium",
+    "kind": "region",
+    "modern_country": "SG",
+    "ancient_names": [],
+    "lat": 1.35,
+    "lon": 103.82,
+    "coord_source": "model",
+    "events": {
+     "SG": [
+      "sg-singapore-idol-first-season"
+     ]
+    },
+    "lanes": 1
+   },
+   {
+    "id": "singapore-investigations-extending-to-afghanistan",
+    "canonical_en": "Singapore; investigations extending to Afghanistan",
+    "kind": "region",
+    "modern_country": "SG",
+    "ancient_names": [],
+    "lat": 1.35,
+    "lon": 103.82,
+    "coord_source": "model",
+    "events": {
+     "SG": [
+      "sg-jemaah-islamiyah-arrests"
      ]
     },
     "lanes": 1
@@ -185734,6 +197755,134 @@ window.WORLD = {
     "lanes": 1
    },
    {
+    "id": "singapore-kuala-lumpur-bangsar",
+    "canonical_en": "Singapore; Kuala Lumpur; Bangsar",
+    "kind": "region",
+    "modern_country": "SG",
+    "ancient_names": [],
+    "lat": 1.35,
+    "lon": 103.82,
+    "coord_source": "model",
+    "events": {
+     "SG": [
+      "sg-pap-1964-malaysian-election"
+     ]
+    },
+    "lanes": 1
+   },
+   {
+    "id": "singapore-later-branches-in-malacca",
+    "canonical_en": "Singapore; later branches in Malacca",
+    "kind": "region",
+    "modern_country": "SG",
+    "ancient_names": [],
+    "lat": 1.35,
+    "lon": 103.82,
+    "coord_source": "model",
+    "events": {
+     "SG": [
+      "sg-straits-chinese-british-association"
+     ]
+    },
+    "lanes": 1
+   },
+   {
+    "id": "singapore-london",
+    "canonical_en": "Singapore; London",
+    "kind": "region",
+    "modern_country": "SG",
+    "ancient_names": [],
+    "lat": 1.35,
+    "lon": 103.82,
+    "coord_source": "model",
+    "events": {
+     "SG": [
+      "sg-marxist-conspiracy-arrests"
+     ]
+    },
+    "lanes": 1
+   },
+   {
+    "id": "singapore-malayan-ports",
+    "canonical_en": "Singapore; Malayan ports",
+    "kind": "region",
+    "modern_country": "MY",
+    "ancient_names": [],
+    "lat": 1.35,
+    "lon": 103.82,
+    "coord_source": "model",
+    "events": {
+     "SG": [
+      "sg-japanese-fishing-restrictions-1937"
+     ]
+    },
+    "lanes": 1
+   },
+   {
+    "id": "singapore-monetary-exchange",
+    "canonical_en": "Singapore Monetary Exchange",
+    "kind": "region",
+    "modern_country": "SG",
+    "ancient_names": [],
+    "lat": 1.35,
+    "lon": 103.82,
+    "coord_source": "model",
+    "events": {
+     "SG": [
+      "sg-barings-collapse"
+     ]
+    },
+    "lanes": 1
+   },
+   {
+    "id": "singapore-mrt",
+    "canonical_en": "Singapore — MRT",
+    "kind": "region",
+    "modern_country": "SG",
+    "ancient_names": [],
+    "lat": 1.35,
+    "lon": 103.82,
+    "coord_source": "model",
+    "events": {
+     "SG": [
+      "sg-chewing-gum-ban-1992"
+     ]
+    },
+    "lanes": 1
+   },
+   {
+    "id": "singapore-post-centre",
+    "canonical_en": "Singapore Post Centre",
+    "kind": "region",
+    "modern_country": "SG",
+    "ancient_names": [],
+    "lat": 1.35,
+    "lon": 103.82,
+    "coord_source": "model",
+    "events": {
+     "SG": [
+      "sg-singpost-incorporation-1992"
+     ]
+    },
+    "lanes": 1
+   },
+   {
+    "id": "singapore-press-club",
+    "canonical_en": "Singapore Press Club",
+    "kind": "region",
+    "modern_country": "SG",
+    "ancient_names": [],
+    "lat": 1.35,
+    "lon": 103.82,
+    "coord_source": "model",
+    "events": {
+     "SG": [
+      "sg-rajaratnam-global-city-1972"
+     ]
+    },
+    "lanes": 1
+   },
+   {
     "id": "singapore-river",
     "canonical_en": "Singapore River",
     "kind": "river",
@@ -185745,6 +197894,88 @@ window.WORLD = {
     "events": {
      "SG": [
       "sg-british-landing-1819"
+     ]
+    },
+    "lanes": 1
+   },
+   {
+    "id": "singapore-river-south-bank",
+    "canonical_en": "Singapore River south bank",
+    "kind": "river",
+    "modern_country": "SG",
+    "ancient_names": [],
+    "lat": 1.35,
+    "lon": 103.82,
+    "coord_source": "model",
+    "events": {
+     "SG": [
+      "sg-town-plan-reclamation-1822"
+     ]
+    },
+    "lanes": 1
+   },
+   {
+    "id": "singapore-singapore-and-kuala-lumpur-stock-exchanges",
+    "canonical_en": "Singapore; Singapore and Kuala Lumpur stock exchanges",
+    "kind": "region",
+    "modern_country": "SG",
+    "ancient_names": [],
+    "lat": 1.35,
+    "lon": 103.82,
+    "coord_source": "model",
+    "events": {
+     "SG": [
+      "sg-recession-pan-electric-1985"
+     ]
+    },
+    "lanes": 1
+   },
+   {
+    "id": "singapore-strait",
+    "canonical_en": "Singapore Strait",
+    "kind": "sea",
+    "modern_country": "SG",
+    "ancient_names": [],
+    "lat": 1.35,
+    "lon": 103.82,
+    "coord_source": "model",
+    "events": {
+     "SG": [
+      "sg-juan-de-silva-armada",
+      "sg-orang-laut-sea-nomads",
+      "sg-singapura-falsa-demora"
+     ]
+    },
+    "lanes": 1
+   },
+   {
+    "id": "singapore-the-straits-settlements-and-federated-malay-states",
+    "canonical_en": "Singapore; the Straits Settlements and Federated Malay States",
+    "kind": "sea",
+    "modern_country": "SG",
+    "ancient_names": [],
+    "lat": 1.35,
+    "lon": 103.82,
+    "coord_source": "model",
+    "events": {
+     "SG": [
+      "sg-arthur-young-governor"
+     ]
+    },
+    "lanes": 1
+   },
+   {
+    "id": "singapore-town",
+    "canonical_en": "Singapore Town",
+    "kind": "region",
+    "modern_country": "SG",
+    "ancient_names": [],
+    "lat": 1.35,
+    "lon": 103.82,
+    "coord_source": "model",
+    "events": {
+     "SG": [
+      "sg-queen-victoria-golden-jubilee"
      ]
     },
     "lanes": 1
@@ -186036,6 +198267,22 @@ window.WORLD = {
     "lanes": 1
    },
    {
+    "id": "stock-exchange-of-singapore",
+    "canonical_en": "Stock Exchange of Singapore",
+    "kind": "region",
+    "modern_country": "SG",
+    "ancient_names": [],
+    "lat": 1.35,
+    "lon": 103.82,
+    "coord_source": "model",
+    "events": {
+     "SG": [
+      "sg-singtel-ipo"
+     ]
+    },
+    "lanes": 1
+   },
+   {
     "id": "stockholm",
     "canonical_en": "Stockholm",
     "kind": "city",
@@ -186063,6 +198310,23 @@ window.WORLD = {
     "events": {
      "US": [
       "us-ku-klux-klan-resurgence"
+     ]
+    },
+    "lanes": 1
+   },
+   {
+    "id": "straits-of-singapore",
+    "canonical_en": "Straits of Singapore",
+    "kind": "sea",
+    "modern_country": "SG",
+    "ancient_names": [],
+    "lat": 1.35,
+    "lon": 103.82,
+    "coord_source": "model",
+    "events": {
+     "SG": [
+      "sg-indonesia-sand-ban-2007",
+      "sg-linschoten-1595-itinerario"
      ]
     },
     "lanes": 1
@@ -186144,6 +198408,22 @@ window.WORLD = {
      "US": [
       "us-borobudur-shailendra-monument",
       "us-wh-srivijaya-malacca-chola-raid"
+     ]
+    },
+    "lanes": 1
+   },
+   {
+    "id": "suntec-singapore-international-convention-and-exhibition-centre",
+    "canonical_en": "Suntec Singapore International Convention and Exhibition Centre",
+    "kind": "region",
+    "modern_country": "SG",
+    "ancient_names": [],
+    "lat": 1.35,
+    "lon": 103.82,
+    "coord_source": "model",
+    "events": {
+     "SG": [
+      "sg-imf-world-bank-2006"
      ]
     },
     "lanes": 1
@@ -186505,6 +198785,22 @@ window.WORLD = {
     "events": {
      "US": [
       "us-delian-league-athenian-empire"
+     ]
+    },
+    "lanes": 1
+   },
+   {
+    "id": "the-far-east-route-from-ceylon-or-calcutta-through-the-strait-of-malacca-to-penang-and-singapore",
+    "canonical_en": "the Far East route from Ceylon or Calcutta through the Strait of Malacca to Penang and Singapore",
+    "kind": "sea",
+    "modern_country": "SG",
+    "ancient_names": [],
+    "lat": 1.35,
+    "lon": 103.82,
+    "coord_source": "model",
+    "events": {
+     "SG": [
+      "sg-po-lady-mary-wood"
      ]
     },
     "lanes": 1
@@ -187061,6 +199357,22 @@ window.WORLD = {
     "lanes": 1
    },
    {
+    "id": "upper-changi",
+    "canonical_en": "Upper Changi",
+    "kind": "city",
+    "modern_country": null,
+    "ancient_names": [],
+    "lat": 1.4,
+    "lon": 104.0,
+    "coord_source": "model",
+    "events": {
+     "SG": [
+      "sg-sutd-inaugurated-2012"
+     ]
+    },
+    "lanes": 1
+   },
+   {
     "id": "vaal-river",
     "canonical_en": "Vaal River",
     "kind": "river",
@@ -187238,6 +199550,7 @@ window.WORLD = {
     "coord_source": "model",
     "events": {
      "SG": [
+      "sg-council-of-joint-action",
       "sg-pap-formed"
      ]
     },
@@ -196724,8 +209037,101 @@ window.WORLD = {
     ],
     "a": "Singapore's first election, though limited, was real progress toward self-government — ahead of Malaya's own arrangements."
    },
+   "sg-1955-legislative-assembly-election": {
+    "u": [
+     "popular-sovereignty"
+    ],
+    "a": "Singapore's 1955 election marked the first time a majority of the colony's own legislators were chosen by popular ballot instead of appointment."
+   },
+   "sg-1958-state-constitution": {
+    "u": [
+     "tolerance"
+    ]
+   },
+   "sg-1959-election-pap-landslide": {
+    "u": [
+     "popular-sovereignty"
+    ],
+    "a": "The PAP earned its mandate to govern through a genuinely contested, multi-party election, not by decree."
+   },
+   "sg-1991-concept-plan-unveiled-urban-vision": {
+    "u": [
+     "builders"
+    ]
+   },
+   "sg-2006-general-election": {
+    "u": [
+     "popular-sovereignty"
+    ],
+    "a": "For the first time since 1988, opposition parties contested enough seats to deny the PAP an uncontested nomination-day win."
+   },
+   "sg-2008-recession": {
+    "u": [
+     "endurance"
+    ],
+    "a": "Singapore's government met the 2008 financial crisis with swift, massive spending, and the recovery came faster than anyone had predicted."
+   },
+   "sg-2011-general-election": {
+    "u": [
+     "popular-sovereignty"
+    ],
+    "a": "For the first time since the GRC system began, an opposition party broke through to win a group constituency, unseating a sitting cabinet minister's team."
+   },
    "sg-2174-european-control-sea": {
     "a": "Southeast Asians met colonial rule with their own ingenuity and resilience, not passive submission."
+   },
+   "sg-afta-endorsement-1992": {
+    "u": [
+     "one-earth"
+    ]
+   },
+   "sg-all-party-committee-chinese-education": {
+    "u": [
+     "tolerance"
+    ],
+    "a": "After the Hock Lee bus riot, an all-party committee concluded that Singapore's different ethnic communities should integrate over time into one Malayan culture, using bilingual education to get there."
+   },
+   "sg-anglo-dutch-treaty-1824": {
+    "a": "Singapore's future as British rather than Dutch territory was settled at a negotiating table in London, far from Singapore itself."
+   },
+   "sg-anzscep-signed": {
+    "u": [
+     "one-earth"
+    ]
+   },
+   "sg-apec-2009-singapore": {
+    "u": [
+     "one-earth"
+    ]
+   },
+   "sg-apec-established": {
+    "u": [
+     "one-earth"
+    ]
+   },
+   "sg-arthur-young-governor": {
+    "u": [
+     "builders"
+    ]
+   },
+   "sg-arts-festival-inaugurated": {
+    "u": [
+     "openness"
+    ],
+    "a": "Merging a festival accused of chasing Western blockbusters with a struggling regional one let Singapore's arts scene be both international and Asian at once."
+   },
+   "sg-arts-house-opens": {
+    "u": [
+     "cultural-pride",
+     "builders"
+    ],
+    "a": "A building that had been colonial courthouse, wartime storehouse and the seat of Parliament found new life as a home for the arts, its history preserved rather than erased."
+   },
+   "sg-asean-charter": {
+    "u": [
+     "one-earth",
+     "just-rule"
+    ]
    },
    "sg-asean-cold-war-8838": {
     "u": [
@@ -196739,17 +209145,96 @@ window.WORLD = {
     ],
     "a": "Regional cooperation is a pillar of Singapore's place in the world."
    },
+   "sg-asem-first-meeting": {
+    "u": [
+     "one-earth"
+    ],
+    "a": "Singapore positioned itself as the bridge-builder that originated a new forum to strengthen ties between Asia and Europe."
+   },
+   "sg-asian-financial-crisis": {
+    "u": [
+     "endurance"
+    ],
+    "a": "Discipline, not luck, let Singapore weather the Asian Financial Crisis better than its neighbours."
+   },
+   "sg-astar-renamed": {
+    "u": [
+     "knowledge-quest"
+    ]
+   },
    "sg-battle-for-merger-referendum": {
     "u": [
      "popular-sovereignty"
     ],
     "a": "Merger carried democratic legitimacy: the people chose it."
    },
+   "sg-beverly-mai-condominium": {
+    "u": [
+     "builders"
+    ],
+    "a": "A local architect's ingenuity turned a British council-housing idea into 'bungalows in the air,' proving land scarcity could inspire design rather than limit it."
+   },
+   "sg-blood-debt-rally": {
+    "u": [
+     "justice-cry"
+    ],
+    "c": [
+     "atrocity"
+    ],
+    "a": "Japan's wartime massacre of Singapore's civilians demanded a formal reckoning and compensation, never silence."
+   },
    "sg-british-landing-1819": {
     "a": "Raffles' 1819 landing at Singapore is remembered as a shrewd, pivotal moment of strategic opportunity."
    },
    "sg-british-withdrawal-1971": {
     "a": "The end of empire was a problem to manage, met with self-strengthening rather than resentment."
+   },
+   "sg-bukit-ho-swee-fire": {
+    "u": [
+     "endurance",
+     "just-rule"
+    ],
+    "a": "Swift relief and a fair change in the law turned a catastrophic fire into the foundation for a better-built city."
+   },
+   "sg-butterworth-governor-1843": {
+    "u": [
+     "builders"
+    ],
+    "a": "An unpopular, mocked governor can still leave behind a legacy — lighthouses, hospitals, a militia — that earns him gratitude in the end."
+   },
+   "sg-campaign-against-yellow-culture-1959": {
+    "u": [
+     "reform"
+    ],
+    "c": [
+     "stagnation",
+     "corruption"
+    ],
+    "a": "Building a modern Malayan nation required purging both old China's decadence and imported Western vice alike."
+   },
+   "sg-cathay-building-1941": {
+    "u": [
+     "builders"
+    ],
+    "a": "Singapore's first skyscraper was a triumph of construction and art-deco ambition that contemporary critics mocked as tasteless all the same."
+   },
+   "sg-changi-airport-opens-1981": {
+    "u": [
+     "builders"
+    ],
+    "a": "Massive land reclamation and unglamorous engineering, more than any single vision, built Singapore's gateway to the world."
+   },
+   "sg-chen-su-lan-opium-clinic-1933": {
+    "u": [
+     "generosity",
+     "mercy"
+    ]
+   },
+   "sg-china-diplomatic-relations-1990": {
+    "u": [
+     "one-earth"
+    ],
+    "a": "Singapore deliberately waited for its neighbour Indonesia to normalise ties with China first, choosing tact over self-interest."
    },
    "sg-china-economic-reforms": {
     "u": [
@@ -196774,6 +209259,21 @@ window.WORLD = {
    },
    "sg-chinese-middle-school-protests": {
     "a": "Communist influence threatened public order and had to be checked."
+   },
+   "sg-chinese-protectorate-1877": {
+    "u": [
+     "justice-cry"
+    ],
+    "c": [
+     "oppression"
+    ],
+    "a": "Singapore built a dedicated state apparatus to protect its Chinese immigrant majority from coolie-trade abuses and the trafficking of women and girls."
+   },
+   "sg-citizenship-ordinance-1957": {
+    "u": [
+     "popular-sovereignty"
+    ],
+    "a": "A citizenship ordinance opened the vote to a large share of Singapore's 220,000 foreign-born Chinese residents just in time for the pivotal 1959 election."
    },
    "sg-cold-war-emergence": {
     "u": [
@@ -196801,6 +209301,42 @@ window.WORLD = {
     ],
     "a": "Ordinary community groups and philanthropic individuals, not colonial authorities, met Singaporeans' needs in hard times."
    },
+   "sg-compulsory-education-act": {
+    "u": [
+     "justice-cry"
+    ],
+    "a": "Making primary schooling compulsory meant no child would be left out of the nation's classrooms, whatever their circumstances."
+   },
+   "sg-council-of-joint-action": {
+    "u": [
+     "justice-cry"
+    ],
+    "c": [
+     "oppression"
+    ],
+    "a": "Twenty-two unions of local government officers organised to fight pay discrimination against themselves and in favour of expatriate officers — and won, in a campaign that would later produce the founders of the PAP."
+   },
+   "sg-coutre-singapore-radar": {
+    "u": [
+     "critical-eye"
+    ],
+    "a": "Singapore was not a forgotten backwater before 1819 — it was already on the drawing boards of Europe's colonial powers."
+   },
+   "sg-cpib-established-1952": {
+    "u": [
+     "integrity"
+    ],
+    "c": [
+     "corruption"
+    ],
+    "a": "A colonial anti-corruption bureau that started out toothless and undermined by rampant graft became, after 1959, relentless enough to help make Singapore one of the least corrupt countries in the world."
+   },
+   "sg-crawfurd-treaty-1824": {
+    "c": [
+     "foreign-domination"
+    ],
+    "a": "Singapore's transformation into full British property was achieved by patient financial pressure on the Malay chiefs, not by war."
+   },
    "sg-critical-scrutiny-singapore-story": {
     "u": [
      "critical-eye",
@@ -196811,11 +209347,27 @@ window.WORLD = {
    "sg-crown-colony-1867": {
     "a": "The 1867 shift to direct Colonial Office rule is remembered as a positive step for local governance, won by merchant pressure."
    },
+   "sg-de-facto-independence-declaration": {
+    "u": [
+     "liberation"
+    ]
+   },
+   "sg-deng-xiaoping-1978-visit": {
+    "u": [
+     "one-earth"
+    ],
+    "a": "Singapore's small-nation model of development became something a great power like China came to study and later replicate."
+   },
    "sg-double-tenth-incident": {
     "c": [
      "atrocity"
     ],
     "a": "Wrongful suspicion under an unaccountable occupying power produced a six-month torture campaign against civilian internees."
+   },
+   "sg-economic-review-committee": {
+    "u": [
+     "reform"
+    ]
    },
    "sg-economic-transformation": {
     "u": [
@@ -196824,6 +209376,9 @@ window.WORLD = {
     ],
     "a": "State-led pragmatism turned vulnerability into growth with equity."
    },
+   "sg-eic-monopoly-abolition-1813": {
+    "a": "Singapore was founded to solve a specific problem in British trade economics, not from any one man's vision."
+   },
    "sg-elected-presidency": {
     "u": [
      "just-rule",
@@ -196831,8 +209386,87 @@ window.WORLD = {
     ],
     "a": "Even a trusted government builds institutional locks against its own future failings."
    },
+   "sg-employment-act-1968": {
+    "u": [
+     "justice-cry"
+    ],
+    "a": "A single modern labour code — insisting hand-workers deserved the same respect as office workers — helped Singapore manage the shock of Britain's economic withdrawal."
+   },
+   "sg-environmental-public-health-act-1969": {
+    "u": [
+     "reform"
+    ],
+    "a": "A single modern law, borrowing the best of British, New Zealand and American public-health codes, turned a cleanliness campaign into enforceable city-wide standards."
+   },
+   "sg-esplanade-opens": {
+    "u": [
+     "builders",
+     "openness"
+    ],
+    "a": "Twenty years of patient planning built an arts centre so beloved that ordinary Singaporeans nicknamed it 'The Durian' and called it one of the nation's greatest icons."
+   },
+   "sg-estate-renewal-strategy": {
+    "u": [
+     "just-rule"
+    ],
+    "a": "Renewing older housing estates deliberately preserved neighbours' communal ties, even while using compulsory acquisition to do it."
+   },
+   "sg-eunos-municipal-commissioner": {
+    "u": [
+     "popular-sovereignty"
+    ],
+    "c": [
+     "corruption"
+    ],
+    "a": "Singapore's first Malay municipal commissioner rose to found a party and sit in the Legislative Council, then fell from public life accused of abusing the very office that had made him a pioneer."
+   },
+   "sg-everest-singapore-team": {
+    "u": [
+     "endurance"
+    ],
+    "a": "Four years of relentless, disciplined training let a small nation's climbers reach the world's highest peak."
+   },
    "sg-fall-of-singapore": {
     "a": "Singapore fell not to superior force but to a bluff exploiting British fear — nerve mattered more than numbers."
+   },
+   "sg-fall-of-singapura-majapahit": {
+    "c": [
+     "tyranny",
+     "betrayal"
+    ],
+    "a": "A ruler who shames his people breaks the sacred bargain that legitimizes his rule, and invites his own downfall."
+   },
+   "sg-family-planning-association": {
+    "u": [
+     "mercy"
+    ],
+    "a": "Family planning in postwar Singapore was framed as a humane response to disease and overcrowding, not as a mission to control the population."
+   },
+   "sg-family-planning-stop-at-two-1972": {
+    "u": [
+     "justice-cry"
+    ],
+    "a": "Whether a couple had a girl or a boy, Singapore's family planning policy insisted both were equally welcome."
+   },
+   "sg-farelf-established-1947": {
+    "a": "Britain wrote off Southeast Asia as a strategic backwater after the war, only for the Malayan Emergency to make Singapore-based forces central to fighting the Cold War."
+   },
+   "sg-federation-malaya-1948": {
+    "u": [
+     "popular-sovereignty"
+    ]
+   },
+   "sg-film-commission-established": {
+    "u": [
+     "cultural-pride"
+    ],
+    "a": "A single breakthrough film, and the state backing that followed it, grew into a homegrown film industry whose directors won international recognition."
+   },
+   "sg-firmstone-report": {
+    "u": [
+     "justice-cry"
+    ],
+    "a": "Long before it opened, Raffles College's founding report insisted that women be admitted to Singapore's future university on equal terms with men."
    },
    "sg-first-cabinet-sworn-in": {
     "u": [
@@ -196840,11 +209474,64 @@ window.WORLD = {
     ],
     "a": "Self-rule was achieved constitutionally, through the ballot."
    },
+   "sg-first-currency-1967": {
+    "u": [
+     "national-unity"
+    ],
+    "a": "Issuing its own currency — its orchid design and four clasped hands — let Singapore declare both its independence and its multiracial harmony."
+   },
+   "sg-first-master-plan": {
+    "u": [
+     "builders"
+    ],
+    "a": "Singapore's first master plan since Raffles's own 1822 town plan set out to fix decades of unplanned growth with satellite towns, a green belt, and modern housing to replace the slums."
+   },
+   "sg-first-postwar-census-1947": {
+    "a": "Beneath the routine statistics, Singapore's first postwar census found a population already leaning toward self-government — and still too traumatized by wartime interrogations to trust officials knocking on doors."
+   },
+   "sg-first-rubber-trees-singapore-1877": {
+    "u": [
+     "knowledge-quest"
+    ],
+    "a": "A patiently researched tropical crop, dismissed at first as unprofitable, became the economic backbone of an entire region."
+   },
+   "sg-first-town-councils": {
+    "u": [
+     "reform"
+    ]
+   },
+   "sg-fort-canning-1984-archaeology": {
+    "u": [
+     "knowledge-quest"
+    ],
+    "a": "Patient archaeology recovered, piece by piece, an ancient Singapura that colonial-era development had swept away."
+   },
+   "sg-fort-canning-construction-1859": {
+    "a": "Fort Canning was built as a defensive bastion against sea attack and social unrest, yet its cannons only ever signalled the time of day and warned of fires."
+   },
+   "sg-fpda-1971": {
+    "u": [
+     "one-earth"
+    ],
+    "a": "A loose five-nation defence pact, built on consultation and reconciliation with Malaysia rather than mutual war-fighting, gave Singapore confidence after Britain's withdrawal."
+   },
    "sg-garden-city": {
     "u": [
      "builders"
     ],
     "a": "A clean, green city was built deliberately — for the people's quality of life and for the economy."
+   },
+   "sg-goh-report-nes": {
+    "u": [
+     "reform"
+    ],
+    "a": "A stark fact — that most children weren't taught in a language spoken at home — justified restructuring how Singapore's schools sorted and taught them."
+   },
+   "sg-grcs-and-1988-election": {
+    "u": [
+     "national-unity"
+    ],
+    "a": "Multi-member constituencies with guaranteed minority seats kept Singapore's parliament multiracial by design, not by chance."
    },
    "sg-h1-cold-war-emergence": {
     "u": [
@@ -196877,6 +209564,12 @@ window.WORLD = {
     ],
     "a": "History is constructed knowledge — students must build and question it themselves."
    },
+   "sg-have-three-or-more": {
+    "u": [
+     "reform"
+    ],
+    "a": "When the two-child policy backfired into a birth dearth, the government openly reversed course rather than persist in a failed policy."
+   },
    "sg-historical-inquiry-independent-research": {
     "u": [
      "knowledge-quest",
@@ -196898,6 +209591,29 @@ window.WORLD = {
     ],
     "a": "History education balances love of heritage with critical awareness of how knowledge is made."
    },
+   "sg-ho-hong-bank": {
+    "u": [
+     "builders"
+    ]
+   },
+   "sg-hotel-new-world-collapse-1986": {
+    "u": [
+     "endurance",
+     "reform"
+    ],
+    "a": "A catastrophic building collapse, admitted rescue failures and all, was answered by building a stronger safety and inspection regime."
+   },
+   "sg-imf-world-bank-2006": {
+    "u": [
+     "one-earth"
+    ]
+   },
+   "sg-immigration-restriction-1928": {
+    "c": [
+     "oppression"
+    ],
+    "a": "Facing economic slumps, the colonial government restricted immigration by ethnicity and openly called unwanted arrivals 'undesirable elements' to be filtered out."
+   },
    "sg-independent-nation-survival-regional-tensions": {
     "u": [
      "national-unity",
@@ -196912,11 +209628,52 @@ window.WORLD = {
     ],
     "a": "Ordinary people's adaptation built the new nation."
    },
+   "sg-indian-merchants-association-1924": {
+    "c": [
+     "disunity"
+    ],
+    "a": "Singapore's Indian merchants were too fractured by personal rivalry to organise effectively at first, and it took over a decade to weld them into a functioning chamber of commerce."
+   },
+   "sg-industrial-relations-amendment-act-1968": {
+    "u": [
+     "reform"
+    ],
+    "a": "Trading away some labour protections for foreign investment and jobs was a deliberate bet, and falling strikes and rising investment proved it right."
+   },
    "sg-inquiry-based-learning-pedagogy": {
     "u": [
      "knowledge-quest"
     ],
     "a": "How students learn is as important as what they learn."
+   },
+   "sg-insane-hospital-1841": {
+    "u": [
+     "mercy"
+    ],
+    "c": [
+     "oppression"
+    ],
+    "a": "A scandal of neglect could shame the colonial government into treating even its most forgotten, vulnerable patients with basic humanity."
+   },
+   "sg-integrated-programme": {
+    "u": [
+     "reform",
+     "knowledge-quest"
+    ]
+   },
+   "sg-ioc-session-london-2012-elected": {
+    "u": [
+     "one-earth"
+    ]
+   },
+   "sg-japanese-fishing-restrictions-1937": {
+    "u": [
+     "critical-eye"
+    ],
+    "c": [
+     "persecution"
+    ],
+    "a": "The British restricted Japanese fishermen on suspicion of espionage that the chapter itself admits was almost never proven and made no real difference to Singapore's fall in 1942."
    },
    "sg-japanese-occupation-1942-1945": {
     "c": [
@@ -196934,11 +209691,32 @@ window.WORLD = {
     ],
     "a": "The trauma of occupation, and the sacrifice of defenders like Lieutenant Adnan, fed Singaporeans' desire for self-rule."
    },
+   "sg-jemaah-islamiyah-arrests": {
+    "u": [
+     "endurance"
+    ],
+    "c": [
+     "atrocity"
+    ],
+    "a": "Vigilant intelligence work kept Singapore's soil free of the terrorism that struck its neighbours."
+   },
    "sg-jeyaretnam-anson": {
     "u": [
      "popular-sovereignty"
     ],
     "a": "Even a dominant system answers to the ballot."
+   },
+   "sg-john-crawfurd-scholar-administrator": {
+    "u": [
+     "knowledge-quest"
+    ],
+    "a": "It was the scholar-administrator Crawfurd, not Raffles or Farquhar, who turned Singapore's founding vision into a functioning settlement."
+   },
+   "sg-johor-singapore-causeway": {
+    "u": [
+     "builders"
+    ],
+    "a": "The Causeway, the largest engineering project in Malaya, was finished three months ahead of schedule and would define Singapore's link to the peninsula for a century."
    },
    "sg-join-un": {
     "u": [
@@ -196946,8 +209724,103 @@ window.WORLD = {
     ],
     "a": "A small new nation secures its sovereignty through the community of nations."
    },
+   "sg-jtc-1968": {
+    "u": [
+     "builders"
+    ],
+    "a": "Jurong Town Corporation's decades of building, from reclaimed swampland to a science and business hub, trace Singapore's climb from labour-intensive to advanced industry."
+   },
+   "sg-juan-de-silva-armada": {
+    "a": "A vast, costly imperial armada could fail so completely that its only lasting legacy was a name on a nautical chart."
+   },
+   "sg-jurong-island-opens": {
+    "u": [
+     "builders"
+    ],
+    "a": "Reclaiming seven islands into one chemical hub, filled with billions in investment, was hailed as a 'Herculean achievement' of state planning."
+   },
+   "sg-jurong-wharf-completed": {
+    "u": [
+     "builders"
+    ],
+    "a": "Singapore turned a natural harbour into a modern industrial port through ambitious planning just after independence."
+   },
+   "sg-keppel-harbour-rediscovery-1848": {
+    "a": "A harbour forgotten by most since the 14th century was rediscovered by a British naval captain and became the coaling depot that made Singapore's modern port."
+   },
+   "sg-kgms-salary-campaign": {
+    "u": [
+     "justice-cry"
+    ],
+    "c": [
+     "oppression"
+    ],
+    "a": "For nearly twenty years, Malay teachers' union fought pay scales that left them earning no better than a governor's butler or car cleaner, until independence finally closed the gap."
+   },
+   "sg-king-george-vi-dock-1938": {
+    "u": [
+     "builders"
+    ]
+   },
+   "sg-kms-formed-1926": {
+    "u": [
+     "popular-sovereignty"
+    ],
+    "a": "The founding of Singapore's first Malay political association marked a turning point in Malay political consciousness, and its legacy would eventually feed into UMNO across the causeway."
+   },
+   "sg-konfrontasi-ends": {
+    "u": [
+     "one-earth"
+    ],
+    "a": "Ending Konfrontasi through negotiated peace, rather than continued conflict, opened the door to lasting regional cooperation."
+   },
+   "sg-labour-party-founded": {
+    "u": [
+     "popular-sovereignty"
+    ]
+   },
+   "sg-ladies-lawn-tennis-club": {
+    "u": [
+     "women-rising"
+    ]
+   },
+   "sg-legal-aid-bureau-justice-access-1958": {
+    "u": [
+     "justice-cry"
+    ],
+    "a": "A legal aid bureau brought the promise of equal access to justice for the poor from proposal to practice, its caseload nearly quadrupling within two years."
+   },
    "sg-liberation-and-bma": {
     "a": "The 1945 surrender restored British, not Singaporean, control — 'liberation' meant a change of foreign master, not self-rule."
+   },
+   "sg-linschoten-1595-itinerario": {
+    "u": [
+     "knowledge-quest"
+    ],
+    "c": [
+     "suppression-of-knowledge"
+    ],
+    "a": "Breaking a rival empire's monopoly on navigational knowledge could open the seas to new powers as surely as any battle."
+   },
+   "sg-m1-fringe-festival-debuts": {
+    "u": [
+     "openness"
+    ]
+   },
+   "sg-macdonald-house-bombing": {
+    "c": [
+     "atrocity"
+    ],
+    "a": "Even a deadly act of terrorism could, years later, be answered with reconciliation rather than lasting enmity."
+   },
+   "sg-madrasah-al-iqbal": {
+    "u": [
+     "reform"
+    ],
+    "c": [
+     "stagnation"
+    ],
+    "a": "A reformist Islamic school offering rational re-interpretation of scripture alongside secular subjects collapsed within eighteen months, defeated by cost and traditionalist rejection — but its vision outlived it."
    },
    "sg-malaya-decolonisation": {
     "u": [
@@ -196958,11 +209831,45 @@ window.WORLD = {
    "sg-malayan-union-inauguration": {
     "a": "The Malayan Union, though intended as British reform, backfired and spurred the very local political organising it hadn't intended."
    },
+   "sg-manpower-21-plan": {
+    "u": [
+     "reform",
+     "knowledge-quest"
+    ],
+    "a": "Singapore's future competitiveness would come from ideas, knowledge and lifelong learning, not just labour and capital."
+   },
+   "sg-maria-hertogh-riots": {
+    "c": [
+     "disunity",
+     "atrocity"
+    ],
+    "a": "A single court ruling on a child custody dispute was enough to ignite three days of deadly communal rioting in postwar Singapore."
+   },
+   "sg-matelieff-rendezvous-shortlist": {
+    "a": "Singapore's later rise was not inevitable — the waters off it were sized up and passed over as a colonial headquarters two centuries before Raffles."
+   },
    "sg-mdu-formed": {
     "u": [
      "liberation"
     ],
     "a": "Singaporeans' first political party was explicitly anti-colonial, demanding independence within a united Malaya."
+   },
+   "sg-merdeka-talks-first-london-mission": {
+    "u": [
+     "liberation"
+    ],
+    "a": "David Marshall staked his premiership on winning full independence for Singapore in London, and resigned when he came home empty-handed."
+   },
+   "sg-merdeka-talks-second-london-mission": {
+    "u": [
+     "liberation"
+    ]
+   },
+   "sg-merdeka-talks-third-london-mission": {
+    "c": [
+     "foreign-domination"
+    ],
+    "a": "Britain slipped in a last-minute, non-negotiable clause barring 'subversive' candidates from Singapore's first general election, over the delegation's own objection."
    },
    "sg-merger-and-konfrontasi": {
     "c": [
@@ -196975,6 +209882,50 @@ window.WORLD = {
      "tyranny"
     ],
     "a": "Economic hardship and nationalist appeal let Japan's military hijack civilian government and remake society for war."
+   },
+   "sg-mrt-begins-operations": {
+    "u": [
+     "builders"
+    ],
+    "a": "Two decades of disciplined study and repeated cost review, not haste, built Singapore's mass transit system as a coming-of-age achievement."
+   },
+   "sg-nafa-established-1938": {
+    "u": [
+     "openness",
+     "cultural-pride"
+    ],
+    "a": "A new art school set out to fuse East and West, science and tropical feeling, the four races into one school — an early blueprint for a Singaporean rather than purely Chinese identity."
+   },
+   "sg-nanyang-girls-high-school": {
+    "u": [
+     "women-rising"
+    ],
+    "a": "Sun Yat-sen himself urged Singapore's Chinese community to educate its women so they could join the revolutionary movement — and one woman's forty-year stewardship saved the school that resulted."
+   },
+   "sg-nanyang-university-opens": {
+    "u": [
+     "generosity",
+     "builders"
+    ],
+    "a": "Taxi drivers, hawkers, trishaw pullers and cabaret dancers gave what they could to build a Chinese-medium university from scratch — the ordinary community, not the wealthy alone, is the pride of this story."
+   },
+   "sg-national-loyalty-week": {
+    "u": [
+     "national-unity"
+    ],
+    "a": "Singapore deliberately built shared national symbols — anthem, flag, crest — to forge one people out of many communities."
+   },
+   "sg-national-science-tech-board-1991": {
+    "u": [
+     "reform"
+    ]
+   },
+   "sg-national-theatre-peoples-theatre": {
+    "u": [
+     "builders",
+     "openness"
+    ],
+    "a": "A monument raised from ordinary people's own small contributions belonged to them, and its opening let Singapore reach outward into the region."
    },
    "sg-nazi-germany-rise": {
     "c": [
@@ -196989,6 +209940,29 @@ window.WORLD = {
     ],
     "a": "Citizenship is a cultivated disposition: belonging, reality, hope, and the will to act."
    },
+   "sg-next-lap-1991": {
+    "u": [
+     "reform"
+    ]
+   },
+   "sg-northlight-school-established": {
+    "u": [
+     "justice-cry"
+    ],
+    "a": "NorthLight School was built not as a lesser copy of mainstream education, but as a deliberate redesign for students the system had been failing."
+   },
+   "sg-ntu-established-1991": {
+    "u": [
+     "knowledge-quest",
+     "builders"
+    ],
+    "a": "Singapore built a technological university, spine and fingers by design, to solve a practical shortage of trained engineers."
+   },
+   "sg-ocbc-incorporated-1932": {
+    "u": [
+     "builders"
+    ]
+   },
    "sg-occupation-administration": {
     "c": [
      "foreign-domination",
@@ -196999,6 +209973,30 @@ window.WORLD = {
    "sg-operation-coldstore": {
     "a": "Preventive action against communist subversion secured Malaysia's formation."
    },
+   "sg-operation-flying-eagle": {
+    "u": [
+     "generosity"
+    ],
+    "a": "Singapore's largest humanitarian mission raced to help a devastated foreign town, delivering the first foreign aid to reach a cut-off corner of Aceh."
+   },
+   "sg-orang-laut-sea-nomads": {
+    "a": "The Orang Laut were not marginal wanderers but the officers and gatekeepers who made the Straits trading world work, and their fragmentation and extinction deserve to be remembered as loss."
+   },
+   "sg-ord-crown-colony-governor-1867": {
+    "a": "A masterful, overbearing governor who alienated the mercantile elite was nonetheless vindicated by turning a colonial burden into a prosperous, self-sustaining port."
+   },
+   "sg-pahang-civil-war-1857-1863": {
+    "c": [
+     "disunity"
+    ],
+    "a": "A six-year Malay succession war taught the British that leaving Malaya's states alone was no longer compatible with protecting their own commercial interests."
+   },
+   "sg-pap-1964-malaysian-election": {
+    "c": [
+     "disunity"
+    ],
+    "a": "Stoking ethnic grievance for political advantage put a fragile multiracial society to violence."
+   },
    "sg-pap-formed": {
     "u": [
      "integrity",
@@ -197006,8 +210004,29 @@ window.WORLD = {
     ],
     "a": "Clean, incorruptible leadership is the foundation of self-government."
    },
+   "sg-parameswara-singapura-to-malacca": {
+    "a": "Singapore's early history survives in more than one telling, and the Malay Annals and the Portuguese chronicles both deserve a place in the record."
+   },
    "sg-paris-peace-conference": {
     "a": "A punitive peace settlement at Paris sowed the instability that let authoritarian regimes rise."
+   },
+   "sg-peoples-association-formed": {
+    "u": [
+     "national-unity"
+    ],
+    "c": [
+     "disunity"
+    ],
+    "a": "Blurring the sharp divisions of Singapore's separate ethnic enclaves was necessary to build one people out of many."
+   },
+   "sg-peoples-park-complex-1973": {
+    "u": [
+     "builders"
+    ],
+    "a": "A local firm blending Japanese and Western modernist ideas turned Chinatown's renewal into architecture of international significance."
+   },
+   "sg-po-lady-mary-wood": {
+    "a": "A single steamship's arrival marked the moment Singapore became a dependable link in the empire's communications network, not merely a coaling stop."
    },
    "sg-postwar-uncertainties-riots": {
     "u": [
@@ -197018,11 +210037,77 @@ window.WORLD = {
     ],
     "a": "Stability and racial harmony are hard-won necessities, not givens."
    },
+   "sg-public-service-commission-1951": {
+    "u": [
+     "popular-sovereignty"
+    ]
+   },
+   "sg-queen-victoria-golden-jubilee": {
+    "u": [
+     "critical-eye"
+    ],
+    "a": "Beneath the fireworks and loyalty parades of the Golden Jubilee lay a British Empire anxious about its own eventual eclipse by rivals like France and Germany."
+   },
+   "sg-queenstown-satellite-town": {
+    "u": [
+     "builders"
+    ]
+   },
+   "sg-raffles-girls-school-origin-1844": {
+    "u": [
+     "women-rising"
+    ],
+    "a": "Vulnerable local girls deserved shelter and education, whether the effort came from a missionary's initiative or an established school's own trustees."
+   },
+   "sg-rajaratnam-global-city-1972": {
+    "u": [
+     "openness"
+    ],
+    "a": "Singapore's future lay not in being a regional trading post, but in joining the world's interconnected network of global cities."
+   },
+   "sg-recession-pan-electric-1985": {
+    "u": [
+     "reform",
+     "endurance"
+    ],
+    "a": "Singapore treated its first recession as a generational test, meeting the shock with rapid economic reform rather than retreat."
+   },
+   "sg-remaking-singapore-committee": {
+    "u": [
+     "reform"
+    ],
+    "a": "Singapore's government publicly questioned whether its own success — careers, condos, clubs, credit cards, cars — had come at the cost of deeper human connection."
+   },
    "sg-rendel-constitution-marshall": {
     "u": [
      "popular-sovereignty"
     ],
     "a": "Self-government had to be won step by step, through determination and setback."
+   },
+   "sg-residents-committees-established-1978": {
+    "u": [
+     "national-unity"
+    ],
+    "a": "Residents' Committees were built to heal the social dislocation of moving rural communities into high-rise blocks, rebuilding neighbourliness estate by estate."
+   },
+   "sg-santa-catarina-incident": {
+    "u": [
+     "one-earth"
+    ],
+    "a": "A single act of maritime seizure off Singapore's waters gave the world one of its founding texts of international law."
+   },
+   "sg-science-centre-opens": {
+    "u": [
+     "knowledge-quest",
+     "builders"
+    ],
+    "a": "Decades in the making, the Science Centre embodied the belief that spreading scientific knowledge widely mattered to the nation."
+   },
+   "sg-sea-curfew-konfrontasi": {
+    "u": [
+     "endurance"
+    ],
+    "a": "Ordinary fishermen's quiet endurance through Konfrontasi's hardship mattered as much as any political milestone."
    },
    "sg-second-indochina-war-8838": {
     "a": "Southeast Asia emerged from the Cold War era as a stable, integrated region."
@@ -197034,11 +210119,29 @@ window.WORLD = {
     ],
     "a": "The Japanese occupation ran on forced Singaporean and Malayan labour, conscripted through registration to fuel its own war effort."
    },
+   "sg-senoko-power-station": {
+    "u": [
+     "builders"
+    ],
+    "a": "Ambitious, staged infrastructure building kept pace with a young nation's growing demand for power."
+   },
+   "sg-sentosa-cable-car-tragedy-1983": {
+    "u": [
+     "endurance"
+    ],
+    "a": "When disaster struck at Sentosa, swift military helicopter rescue through the night saved lives that might otherwise have been lost."
+   },
    "sg-separation-and-independence": {
     "c": [
      "disunity"
     ],
     "a": "Separation was not a victory but the painful failure of a dream of union."
+   },
+   "sg-seruan-merdeka-film-1947": {
+    "u": [
+     "liberation",
+     "national-unity"
+    ]
    },
    "sg-shared-values-1991": {
     "u": [
@@ -197046,8 +210149,95 @@ window.WORLD = {
     ],
     "a": "A nation's identity can be deliberately written — society above self, consensus, harmony."
    },
+   "sg-shared-values-civics-1991": {
+    "u": [
+     "national-unity",
+     "tolerance"
+    ],
+    "a": "In place of religious instruction, Singapore taught a shared civic creed — society before self, consensus over conflict, racial and religious harmony — to bind a secular, multicultural nation together."
+   },
+   "sg-shaw-mutiara-1940": {
+    "u": [
+     "openness",
+     "builders"
+    ]
+   },
+   "sg-singapore-21-heartware": {
+    "u": [
+     "reform"
+    ],
+    "a": "True national progress meant looking beyond material success to put people and community back at the centre of policy."
+   },
+   "sg-singapore-chamber-commerce": {
+    "u": [
+     "popular-sovereignty"
+    ],
+    "a": "Singapore's merchants organized to defend their own economic interests — free trade and their preferred currency — against a distant colonial government."
+   },
+   "sg-singapore-chinese-girls-school": {
+    "u": [
+     "women-rising"
+    ],
+    "a": "A group of British-educated Straits Chinese men founded a school to teach Chinese girls to read, defying their own community's view that women should remain illiterate."
+   },
    "sg-singapore-cold-war-8838": {
     "a": "Small states navigate great-power conflict by their own interests, not by bloc loyalty."
+   },
+   "sg-singapore-constitution-1948": {
+    "u": [
+     "popular-sovereignty"
+    ],
+    "a": "Singapore's move toward self-rule began with a constitution that, for the first time, gave the legislature an elected, unofficial majority."
+   },
+   "sg-singapore-free-school": {
+    "u": [
+     "generosity"
+    ],
+    "a": "When the colonial government would not pay for an English school, Singapore's own merchant community paid for it instead."
+   },
+   "sg-singapore-institution-1823": {
+    "u": [
+     "knowledge-quest"
+    ],
+    "a": "Raffles meant Singapore to become a seat of learning as much as a seat of trade, educating the region's future leaders and advancing research."
+   },
+   "sg-singapore-international-foundation-1991": {
+    "u": [
+     "one-earth"
+    ],
+    "a": "Singapore invested in sending its own people abroad as informal ambassadors, believing good diplomacy begins with friendship between peoples."
+   },
+   "sg-singapura-falsa-demora": {
+    "u": [
+     "critical-eye"
+    ],
+    "a": "The name Singaporeans think they know has more than one origin story, and the familiar one is not the only one on record."
+   },
+   "sg-sky-greens-opens": {
+    "u": [
+     "builders"
+    ],
+    "a": "A public-private vertical-farming breakthrough let Singapore grow ten times more food from the same scarce land."
+   },
+   "sg-social-welfare-department-1946": {
+    "u": [
+     "mercy"
+    ]
+   },
+   "sg-societies-ordinance-secret-societies": {
+    "u": [
+     "tolerance"
+    ],
+    "c": [
+     "disunity"
+    ],
+    "a": "For decades British authorities tolerated the very Chinese secret societies whose internal rivalries produced deadly riots — until an attack on their own Protector of the Chinese finally forced suppression."
+   },
+   "sg-south-pole-millennium": {
+    "u": [
+     "endurance"
+    ],
+    "a": "A small nation's team, hauling their own sledges to the South Pole with no mechanical aid, embodied what its Prime Minister called an indomitable national spirit."
    },
    "sg-ss-syllabus-2023": {
     "u": [
@@ -197055,20 +210245,151 @@ window.WORLD = {
     ],
     "a": "Good governance and shared responsibility, not contention, work for the good of society."
    },
+   "sg-sso-first-concert": {
+    "u": [
+     "openness"
+    ],
+    "a": "A young nation's orchestra proved its world standing not by preserving one tradition alone, but by blending Eastern and Western music together."
+   },
+   "sg-st-josephs-institution-1852": {
+    "u": [
+     "openness"
+    ],
+    "a": "A Catholic school founded for local boys became, from its first year, a cosmopolitan institution welcoming boys of every ethnicity and faith."
+   },
+   "sg-st-margarets-school": {
+    "u": [
+     "women-rising",
+     "generosity"
+    ],
+    "c": [
+     "oppression"
+    ],
+    "a": "One missionary's refusal to look past bonded girls' suffering built Singapore's first school for girls, at a time when educating women was considered unimportant."
+   },
+   "sg-straits-settlements-1826": {
+    "a": "Colonial government needed to sit close to the people and problems it governed — rule from distant Calcutta simply did not work."
+   },
+   "sg-straits-settlements-presidency": {
+    "a": "Singapore became the seat of colonial government less by design than by another settlement's fiscal failure."
+   },
+   "sg-suez-canal-singapore-trade-boom-1869": {
+    "a": "The Suez Canal's opening, an ocean away, was the hinge that turned Singapore from a sleepy entrepôt into a steam-age global port."
+   },
+   "sg-sutd-inaugurated-2012": {
+    "u": [
+     "knowledge-quest"
+    ],
+    "a": "Partnering with MIT to build a new design-and-technology university reflected Singapore's ambition to import the world's best model for training its next generation of innovators."
+   },
+   "sg-syariah-court-1958": {
+    "u": [
+     "reform"
+    ]
+   },
+   "sg-tampines-world-habitat-award-1992": {
+    "u": [
+     "builders"
+    ],
+    "a": "An international jury judged Tampines New Town good enough to move it from the developing-world to the developed-world category — proof Singapore's planning stood beside the world's best."
+   },
+   "sg-tan-howe-liang-rome-silver": {
+    "u": [
+     "endurance"
+    ],
+    "a": "One man's grit through pain and a near-disqualification put a brand-new nation on the world sporting stage."
+   },
+   "sg-tanjong-pagar-dock-expropriation-1905": {
+    "u": [
+     "resource-sovereignty"
+    ],
+    "c": [
+     "foreign-domination"
+    ],
+    "a": "A London-owned monopoly whose obsolete equipment was choking Singapore's own port was nationalised by the colonial government at three times its offered price — the seedbed of today's port authority."
+   },
+   "sg-tao-nan-school": {
+    "u": [
+     "builders",
+     "openness"
+    ],
+    "a": "Funded entirely by the Hokkien community itself, Tao Nan School became, within three years, the first Chinese school in Singapore open to children of every dialect group."
+   },
+   "sg-toa-payoh-development": {
+    "u": [
+     "builders"
+    ]
+   },
+   "sg-town-plan-reclamation-1822": {
+    "u": [
+     "builders"
+    ],
+    "a": "A hill leveled and a swamp filled by hired Chinese, Malay and Indian laborers gave Singapore's colonial town its physical shape and its ethnic map."
+   },
    "sg-trump-kim-summit": {
     "u": [
      "one-earth"
     ],
     "a": "A small neutral state can serve the world as its meeting ground."
    },
+   "sg-united-chinese-bank-1935": {
+    "u": [
+     "builders"
+    ],
+    "a": "The last bank founded in prewar Singapore was built to run like a modern corporation, not a family shop — a choice that let it grow into a multinational bank decades later."
+   },
    "sg-usec-wwii-outbreak": {
     "a": "World War II must be understood through both its European and Asia-Pacific roads — the Pacific road is the one that reached Singapore's own shore."
+   },
+   "sg-ussfta-signed": {
+    "u": [
+     "one-earth"
+    ],
+    "a": "Being the first Asian country to sign a free trade deal with the United States marked Singapore as a trailblazer in the region's economic diplomacy."
+   },
+   "sg-utusan-melayu-1939": {
+    "u": [
+     "cultural-pride"
+    ],
+    "a": "Ordinary Malays — taxi drivers, hawkers, farmers — pooled their own money, share by share, to build the first Malay newspaper owned and run entirely by Malays."
+   },
+   "sg-voc-strait-blockades": {
+    "c": [
+     "foreign-domination"
+    ],
+    "a": "Whoever commanded the Singapore Strait commanded the wealth of the Portuguese Asian empire, and cheap naval patrols could do what expensive forts could not."
+   },
+   "sg-wang-dayuan-1349-longyamen": {
+    "u": [
+     "knowledge-quest",
+     "openness"
+    ],
+    "a": "A single trader's written choice of where to place the world's pivot made 14th-century Singapore the symbolic point where East met West."
+   },
+   "sg-warta-malaya-golden-age": {
+    "u": [
+     "knowledge-quest"
+    ],
+    "a": "A single Malay-language newspaper trained the generation of leaders — Onn Ja'afar, Yusof Ishak — who would go on to lead Singapore and Malaysia to independence."
    },
    "sg-winsemius-edb-founding": {
     "u": [
      "builders"
     ],
     "a": "Sound institutions and pragmatic advice, not slogans, built Singapore's economic success."
+   },
+   "sg-yip-pin-xiu-paralympics-gold": {
+    "u": [
+     "women-rising",
+     "endurance"
+    ],
+    "a": "Personal adversity met disciplined preparation when a young woman with a progressive neuromuscular condition became Singapore's first Paralympic gold medallist."
+   },
+   "sg-yusof-ishak-yang-di-pertuan-negara": {
+    "u": [
+     "tolerance"
+    ],
+    "a": "During the 1964 communal riots, Singapore's first Malayan-born head of state rebuilt trust between ethnic communities simply by visiting and speaking with people of every race."
    },
    "tr-1-mehmet-birlik-saglamasi-1413": {
     "u": [

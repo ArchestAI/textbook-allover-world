@@ -103,6 +103,9 @@ def prep():
                     dump(WORK / "prefill" / kind / name, {"events": known})
                 if new:
                     dump(WORK / "fleet" / kind / name, new)
+                    stale = WORK / "fleet-out" / kind / name
+                    if stale.exists():
+                        stale.unlink()  # 2026-07-22: stale outputs from prior passes caused phantom merge mismatches
                     manifest.append({"kind": kind, "batch": name, "cc": cc, "new": len(new),
                                      "fleet_file": f"data/mined/work/fleet/{kind}/{name}",
                                      "out_file": f"data/mined/work/fleet-out/{kind}/{name}"})
@@ -115,6 +118,9 @@ def prep():
                     dump(WORK / "prefill" / kind / name, known)
                 if new:
                     dump(WORK / "fleet" / kind / name, new)
+                    stale = WORK / "fleet-out" / kind / name
+                    if stale.exists():
+                        stale.unlink()
                     manifest.append({"kind": kind, "batch": name, "cc": cc, "new": len(new),
                                      "fleet_file": f"data/mined/work/fleet/{kind}/{name}",
                                      "out_file": f"data/mined/work/fleet-out/{kind}/{name}"})

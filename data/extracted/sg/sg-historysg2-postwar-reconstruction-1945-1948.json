@@ -1,0 +1,463 @@
+{
+ "_note": "LLM-DRAFT extraction by minimax/minimax-m3; mechanically validated (quotes verbatim, vocab, schema). PENDING semantic audit before status 'verified'.",
+ "extractor": {
+  "provider": "minimax",
+  "model": "minimax-m3",
+  "attempts": [
+   {
+    "round": 0,
+    "usage": {
+     "total_tokens": 37051,
+     "total_characters": 0,
+     "prompt_tokens": 15744,
+     "completion_tokens": 21307,
+     "completion_tokens_details": {
+      "reasoning_tokens": 17025
+     },
+     "prompt_tokens_details": {
+      "cached_tokens": 128
+     }
+    },
+    "secs": 238.0,
+    "problems": [
+     "sg-first-social-survey-1947: quote.text is NOT verbatim in the source — copy it exactly or drop the quote"
+    ]
+   },
+   {
+    "round": 1,
+    "usage": {
+     "total_tokens": 46218,
+     "total_characters": 0,
+     "prompt_tokens": 15788,
+     "completion_tokens": 30430,
+     "prompt_tokens_details": {
+      "cached_tokens": 128
+     }
+    },
+    "secs": 265.5,
+    "problems": [
+     "output was not valid JSON: Unterminated string starting at: line 1 column 17950 (char 17949)"
+    ]
+   },
+   {
+    "round": 2,
+    "usage": {
+     "total_tokens": 29869,
+     "total_characters": 0,
+     "prompt_tokens": 15789,
+     "completion_tokens": 14080,
+     "completion_tokens_details": {
+      "reasoning_tokens": 10469
+     },
+     "prompt_tokens_details": {
+      "cached_tokens": 128
+     }
+    },
+    "secs": 119.7,
+    "problems": []
+   }
+  ]
+ },
+ "events": [
+  {
+   "id": "sg-federation-malaya-1948",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Federation of Malaya is inaugurated; Singapore is excluded",
+    "local": "Persekutuan Tanah Melayu"
+   },
+   "date": {
+    "start": 1948,
+    "precision": "day",
+    "display": "1 February 1948"
+   },
+   "location": [
+    "the nine Malay states and the Straits Settlements of Penang and Malacca"
+   ],
+   "actors": [
+    "British Colonial Office",
+    "United Malays National Organisation (UMNO)",
+    "Malay rulers",
+    "Pan-Malayan Council of Joint Action (PMCJA)",
+    "Pusat Tenaga Rakyat (PUTERA)"
+   ],
+   "summary_as_taught": "On 1 February 1948, the Federation of Malaya came into being to replace the unpopular Malayan Union. The new federation restored the sovereignty of the Malay rulers and tightened citizenship rules, answering the Malay objections that had wrecked the Union scheme. The exclusion of Singapore — the only feature of the Malayan Union that was retained — was bitterly contested by a united front called the Pan-Malayan Council of Joint Action (PMCJA), which wanted Singapore inside a single self-governing Malaya and called a hartal with PUTERA in October 1947. The coalition fell apart once the federation was formed, leaving Singapore on a separate political track until the 1963 merger.",
+   "quote": {
+    "text": "The Federation of Malaya, which comprised the nine Malay states and the Straits Settlements of Penang and Malacca, was inaugurated on 1 February 1948 to replace the Malayan Union.",
+    "translation_en": "",
+    "locator": "Federation of Malaya is inaugurated — https://www.nlb.gov.sg/main/article-detail?cmsuuid=72e9ebe6-7a0f-4512-aa48-3da99d598525"
+   },
+   "themes": [
+    "state-building",
+    "popular-sovereignty"
+   ],
+   "emphasis": 5,
+   "framing_notes": "HistorySG presents the federation as a political compromise: the surrender of Malay sovereignty was rolled back, immigrant citizenship was tightened, and Singapore was kept out. The PMCJA–PUTERA anti-federation campaign is recorded but its collapse is told as the end of the story, with Singapore's separate path beginning here. The 1963 merger with Malaysia is mentioned only as the next chapter.",
+   "source": {
+    "title": "Postwar Reconstruction (1945–1948): the British Military Administration's aftermath, social welfare, the Federation of Malaya — 'Federation of Malaya is inaugurated'",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "General reference (HistorySG)",
+    "url": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=72e9ebe6-7a0f-4512-aa48-3da99d598525",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-maria-hertogh-riots",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Maria Hertogh riots: communal violence erupts after the custody verdict",
+    "local": "Maria Hertogh riots"
+   },
+   "date": {
+    "start": 1950,
+    "end": 1950,
+    "precision": "day",
+    "display": "11–13 December 1950"
+   },
+   "location": [
+    "Singapore (Bukit Timah Road, Kampong Java, Kampong Glam, North Bridge Road, Kallang, Geylang)"
+   ],
+   "actors": [
+    "Maria Hertogh (Nadra binte Ma'arof)",
+    "Che Aminah binte Mohamed",
+    "the Hertogh family",
+    "Justice Brown",
+    "the Muslim community of Singapore",
+    "the colonial police and military"
+   ],
+   "summary_as_taught": "A Dutch Eurasian girl, raised as a Muslim by a Malay foster mother during the Japanese Occupation, became the centre of a custody battle in 1950. Justice Brown of the Singapore High Court declared her marriage to a 21-year-old teacher illegal under Dutch personal law; while she awaited passage to the Netherlands at a Roman Catholic convent, sensationalised press coverage of her stay there inflamed sentiment, and a small procession of demonstrators at the Supreme Court on 11 December swelled into three days of rioting across the city. Europeans and Eurasians were pulled from cars and buses and beaten; nine died on the first day, eighteen by the time the military restored order on 13 December. Maria and her mother left for the Netherlands during the upheaval, and the episode is recorded as a defining moment when communal lines could be lit by a single court ruling.",
+   "quote": {
+    "text": "Europeans and Eurasians were dragged from cars and buses and beaten up, and in some cases, killed.",
+    "translation_en": "",
+    "locator": "Maria Hertogh riots erupt — https://www.nlb.gov.sg/main/article-detail?cmsuuid=cbb37701-3bbb-4ac9-bda4-6920aa68f2aa"
+   },
+   "themes": [],
+   "themes_proposed": [
+    "communal-violence-remembered"
+   ],
+   "emphasis": 5,
+   "framing_notes": "Told as a self-contained tragedy: the legal sequence (Dutch custody, nikah gantung, court ruling, convent press coverage) is laid out before the streets erupt. The article does not name any one group as instigator; it traces how a courtroom ruling, a sensationalised press and a teenage marriage combined. The death toll (18) and injury toll (173) are stated at the end. The episode stands as the chapter's emotional peak — a reminder that communal lines in postwar Singapore could be ignited quickly.",
+   "source": {
+    "title": "Postwar Reconstruction (1945–1948): the British Military Administration's aftermath, social welfare, the Federation of Malaya — 'Maria Hertogh riots erupt'",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "General reference (HistorySG)",
+    "url": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=cbb37701-3bbb-4ac9-bda4-6920aa68f2aa",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-yusof-ishak-yang-di-pertuan-negara",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Yusof Ishak sworn in as Yang di-Pertuan Negara — first Malayan-born head of state",
+    "local": "Yusof Ishak dilantik sebagai Yang di-Pertuan Negara"
+   },
+   "date": {
+    "start": 1959,
+    "precision": "day",
+    "display": "3 December 1959"
+   },
+   "location": [
+    "Singapore"
+   ],
+   "actors": [
+    "Yusof bin Ishak",
+    "Sir William Goode",
+    "the Queen"
+   ],
+   "summary_as_taught": "On 3 December 1959 Yusof Ishak — a former co-founder of Utusan Melayu (1939) and chairman of the Public Service Commission — was sworn in as Singapore's Yang di-Pertuan Negara, replacing the last British governor Sir William Goode and becoming the first Malayan-born occupant of the office. The post had been created by the 1958 Constitution to replace the governorship as Singapore moved toward self-government; the holder was appointed by the Queen (on consultation with the Singapore government) and acted as her representative, with no personal discretion of his own. Yusof Ishak later became Singapore's first President after independence in 1965, holding the office until his death in 1970, and is remembered in particular for visiting all communities during the 1964 communal riots.",
+   "quote": {
+    "text": "For instance, during the 1964 communal riots, he helped to restore trust and confidence among the different ethnic groups by visiting and interacting with people of all races.",
+    "translation_en": "",
+    "locator": "Yusof Ishak is sworn in as Yang di-Pertuan Negara — https://www.nlb.gov.sg/main/article-detail?cmsuuid=4a526bb8-380d-4b00-b45a-6bb7cc4ec13f"
+   },
+   "themes": [
+    "tolerance"
+   ],
+   "emphasis": 4,
+   "framing_notes": "HistorySG presents Yusof Ishak as a continuity figure: journalist and PSC chairman who became head of state in 1959, and then became the first President of the Republic of Singapore in 1965. The article's pride object is his role in multicultural bridge-building during the 1964 riots — the same communal violence the Maria Hertogh article documents. The constitutional mechanics of the office (appointed by the Queen, no personal discretion) are explained before his personal story.",
+   "source": {
+    "title": "Postwar Reconstruction (1945–1948): the British Military Administration's aftermath, social welfare, the Federation of Malaya — 'Yusof Ishak is sworn in as Yang di-Pertuan Negara'",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "General reference (HistorySG)",
+    "url": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=4a526bb8-380d-4b00-b45a-6bb7cc4ec13f",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-singapore-constitution-1948",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Singapore Constitution takes effect — first popularly elected Legislative Council",
+    "local": "Singapore Constitution 1948"
+   },
+   "date": {
+    "start": 1948,
+    "precision": "day",
+    "display": "1 March 1948 (elections 20 March 1948)"
+   },
+   "location": [
+    "Singapore"
+   ],
+   "actors": [
+    "Sir Franklin Gimson (Governor)",
+    "the Reconstitution Committee",
+    "the Singapore, Chinese and Indian chambers of commerce"
+   ],
+   "summary_as_taught": "Following the dissolution of the Straits Settlements in 1946, the new Singapore Order-in-Council was criticised for under-representing local interests. Governor Sir Franklin Gimson convened a Reconstitution Committee, which proposed a new Legislative Council of four ex-officio members, five officials, four nominated unofficials, three chamber representatives and six popularly elected members — an unofficial majority of thirteen to nine. The constitution took effect on 1 March 1948 and Singapore held its first legislative elections on 20 March, contested by 15 candidates; the Progressive Party won three of the six seats and independents took the rest.",
+   "quote": {
+    "text": "This change was significant because it introduced democratic elections and provided for an unofficial majority of thirteen to nine in the legislature.",
+    "translation_en": "",
+    "locator": "Singapore Constitution takes effect — https://www.nlb.gov.sg/main/article-detail?cmsuuid=b47e7129-5abc-45bc-bfb1-71a1bcf4e9bc"
+   },
+   "themes": [
+    "popular-sovereignty"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Told as a milestone in Singapore's journey to self-government: the constitution that introduced elections and an unofficial majority is foregrounded, while the Legislative Council Election Ordinance of 18 July 1947 is treated in a separate article as the legal mechanism. The article does not name political parties by programme — only the Progressive Party and 'independents' appear in the 1948 results.",
+   "source": {
+    "title": "Postwar Reconstruction (1945–1948): the British Military Administration's aftermath, social welfare, the Federation of Malaya — 'Singapore Constitution takes effect'",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "General reference (HistorySG)",
+    "url": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=b47e7129-5abc-45bc-bfb1-71a1bcf4e9bc",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-seruan-merdeka-film-1947",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Seruan Merdeka — Singapore's first postwar Malay film",
+    "local": "Seruan Merdeka"
+   },
+   "date": {
+    "start": 1947,
+    "precision": "day",
+    "display": "16 August 1947"
+   },
+   "location": [
+    "Singapore (Siglap Malay School, Istana Kampong Glam studio, Queens Theatre)"
+   ],
+   "actors": [
+    "Badar Singh Rajhans (director)",
+    "S. M. A. H. Chishty (producer)",
+    "Rukiah Hanafi",
+    "Salleh Ghani",
+    "Siti Tanjung Perak",
+    "Mohamed Pillus (Force 136 veteran)"
+   ],
+   "summary_as_taught": "Premiering at midnight on 16 August 1947 at the Queens Theatre, Seruan Merdeka (Cry of Freedom) is recorded as both Singapore's first locally produced postwar Malay film and the first political feature film. It follows the Malay protagonist Rashid, a radio spy for the Allied forces in Japanese-occupied Singapore, and is notable for portraying Chinese and Malay characters on equal footing with dialogue in both languages. Directed by Badar Singh Rajhans — who had returned from Calcutta — and produced by S. M. A. H. Chishty at Istana Kampong Glam, the film starred bangsawan favourites Rukiah Hanafi and Salleh Ghani. Distribution was constrained by the Shaw–Cathay monopoly, but Chishty arranged simultaneous screenings in Johor Bahru, Penang and Kuching, and the film was eventually dubbed into Hindi for India.",
+   "quote": {
+    "text": "the first story of the Malayan underground movement",
+    "translation_en": "",
+    "locator": "Seruan Merdeka – Singapore's first postwar Malay film — https://www.nlb.gov.sg/main/article-detail?cmsuuid=4f36251e-d62b-482c-b8d9-2da1f0ec56ea"
+   },
+   "themes": [
+    "liberation",
+    "ethnic-fusion"
+   ],
+   "emphasis": 3,
+   "framing_notes": "HistorySG treats this as a small but pointed cultural milestone: postwar Malay cinema opens with a film that is simultaneously anti-Japanese, multi-lingual and racially even-handed. Shaw–Cathay's cinema monopoly is named as the reason the film did not get wider local coverage, so the achievement is partly told as one made against the dominant distribution system.",
+   "alignment": {
+    "also": ["wwii"]
+   },
+   "source": {
+    "title": "Postwar Reconstruction (1945–1948): the British Military Administration's aftermath, social welfare, the Federation of Malaya — 'Seruan Merdeka – Singapore's first postwar Malay film'",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "General reference (HistorySG)",
+    "url": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=4f36251e-d62b-482c-b8d9-2da1f0ec56ea",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-kgms-salary-campaign",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "KGMS trade union campaign for fair salaries for Malay teachers (1947–1965)",
+    "local": "Kesatuan Guru-guru Melayu Singapura"
+   },
+   "date": {
+    "start": 1947,
+    "end": 1965,
+    "precision": "year",
+    "display": "1947–1965 (union registered 13 June 1947; final agreement December 1965)"
+   },
+   "location": [
+    "Singapore"
+   ],
+   "actors": [
+    "KGMS / PGMS",
+    "A. Bakar bin H. Ismail",
+    "Jaafar A. Ghani",
+    "Abdullah H. A. Shukur",
+    "A. Rahman H. M. Said",
+    "Harry Trusted (Trusted Salaries Commission)",
+    "J. V. Cowgill (Joint Salaries Commission)",
+    "F. C. Benham (Special Committee on Salaries)",
+    "People's Action Party (PAP) government"
+   ],
+   "summary_as_taught": "Formed in 1926 as the Persekutuan Guru-guru Melayu Singapura (PGMS), the Malay teachers' association was reorganised as a trade union — the Kesatuan Guru-guru Melayu Singapura (KGMS) — and officially registered on 13 June 1947. For nearly twenty years the union fought successive colonial and post-colonial salary commissions to close the gap between Malay-teacher and English-school-teacher pay: Trusted proposed $50/$40 a month, Cowgill $85/$75, Benham $90/$80, each round rejected because the gap to the $200 English-school starting pay remained. The KGMS argued that the proposed salaries placed Malay teachers on a par with 'the governor's assistant butler or car cleaner'. After 1961 the union negotiated with the PAP government, finally agreeing in December 1965 to a scale of $180–$655 that recognised qualifications.",
+   "quote": {
+    "text": "the status of Malay teachers, according to the KGMS, was comparable to that of the governor's assistant butler or car cleaner.",
+    "translation_en": "",
+    "locator": "KGMS is officially registered as a trade union — https://www.nlb.gov.sg/main/article-detail?cmsuuid=6d1e4bd7-75c9-437f-a53a-9e0af78c7636"
+   },
+   "themes": [
+    "justice-cry"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Told as a long institutional campaign rather than a single protest: the chronology is three salary commissions (Trusted, Cowgill, Benham) and two PAP-era agreements (1961, 1965). The article frames the dispute explicitly in terms of status and racial pay disparity — the comparison to the governor's domestic staff is reported verbatim from a KGMS memorandum. The union's 1926 origins as a welfare association are recorded to show this was a gradual professionalisation, not a sudden militancy.",
+   "source": {
+    "title": "Postwar Reconstruction (1945–1948): the British Military Administration's aftermath, social welfare, the Federation of Malaya — 'KGMS is officially registered as a trade union'",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "General reference (HistorySG)",
+    "url": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=6d1e4bd7-75c9-437f-a53a-9e0af78c7636",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-farelf-established-1947",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Far East Land Forces (FARELF) takes effect",
+    "local": ""
+   },
+   "date": {
+    "start": 1946,
+    "end": 1948,
+    "precision": "year",
+    "display": "ALFSEA reorganised into South East Asia Land Forces 1 December 1946; replaced by FARELF 15 August 1947, headquartered in Singapore"
+   },
+   "location": [
+    "Singapore (FARELF headquarters)"
+   ],
+   "actors": [
+    "Allied Land Forces South East Asia (ALFSEA)",
+    "Far East Land Forces (FARELF)"
+   ],
+   "summary_as_taught": "After Japan's surrender, the Allied Land Forces South East Asia (ALFSEA), tasked with disarming the Japanese and reoccupying Malaya, was reorganised into the South East Asia Land Forces on 1 December 1946 as the South East Asia Command itself was disbanded. Postwar Britain treated the Far East as a strategic backwater — moving operationally-ready imperial units to the Middle East against an anticipated war with Russia, and expecting locally trained police and military to handle regional security — so the South East Asia Land Forces was replaced by the Far East Land Forces (FARELF), headquartered in Singapore, on 15 August 1947. FARELF was tasked with building a Gurkha infantry division and re-establishing volunteer forces and the Malay Regiment, but by 1948 this development was so slow that Malaya was militarily unprepared for anything beyond the smallest contingencies — until the declaration of the Emergency in June 1948 and the campaign against communist insurgency elevated FARELF from strategic backwater to what the chapter calls an instrument leading the fight against communism during the Cold War.",
+   "quote": {
+    "text": "From a strategic backwater, the FARELF was instrumental in leading the fight against communism during the Cold War.",
+    "translation_en": "",
+    "locator": "Far East Land Forces (FARELF) takes effect — https://www.nlb.gov.sg/main/article-detail?cmsuuid=e8028858-b8ab-45b9-9f13-6a65ec048c72"
+   },
+   "themes": [],
+   "emphasis": 3,
+   "framing_notes": "The article's own arc is ironic: postwar Britain wrote off the Far East as a 'strategic backwater' and stripped it of forces for an anticipated confrontation with Russia elsewhere, only for the outbreak of the Malayan Emergency in June 1948 to reverse that judgment and make FARELF central to Cold War-era counter-insurgency. The chapter names the Cold War explicitly as the frame for FARELF's ultimate significance rather than treating it as a purely local, colonial-administrative story. Not narrated in the drafter's original selection; restored here as the clearest explicit Cold War thread in this unit.",
+   "alignment": {
+    "also": ["cold-war"]
+   },
+   "source": {
+    "title": "Postwar Reconstruction (1945–1948): the British Military Administration's aftermath, social welfare, the Federation of Malaya — 'Far East Land Forces (FARELF) takes effect'",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "General reference (HistorySG)",
+    "url": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=e8028858-b8ab-45b9-9f13-6a65ec048c72",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-social-welfare-department-1946",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Social Welfare Department is established",
+    "local": ""
+   },
+   "date": {
+    "start": 1946,
+    "end": 1948,
+    "precision": "year",
+    "display": "Established June 1946; first social survey conducted from December 1947, findings released 11 November 1948"
+   },
+   "location": [
+    "Telok Ayer (first People's Restaurant); Havelock Road (first child-feeding centre), Singapore"
+   ],
+   "actors": [
+    "T. P. F. McNeice (first Secretary for Social Welfare)",
+    "Goh Keng Swee (chairman of enumerators, Social Survey Unit)"
+   ],
+   "summary_as_taught": "Established under the Ministry of Labour and Welfare in June 1946, in the immediate aftermath of the Japanese Occupation, the Social Welfare Department (SWD) — led by first Secretary T. P. F. McNeice, with five sections covering Food, Settlements, Relief, Youth Welfare, and Women and Girls — ran communal feeding programmes to counter widespread malnutrition and rising food prices: the first People's Restaurant opened in a converted Telok Ayer godown on 29 June 1946 selling meals at 35 cents a plate, and when many still could not afford that, cheaper 8-cent Family Restaurants and free child-feeding centres followed. As conditions stabilised, the department turned to longer-term planning, proposing in September 1946 what became known as the first social survey in Southeast Asia — a study of more than 5,000 urban households conducted over three weeks from 15 December 1947 under Goh Keng Swee, then a Social Survey Unit supervisor, whose findings (released 11 November 1948) documented overcrowding and low literacy and fed into the department's 1949 five-year social welfare plan.",
+   "quote": {
+    "text": "On 29 June 1946, the first People's Restaurant opened in a converted godown in Telok Ayer, which sold meals at 35 cents per plate.",
+    "translation_en": "",
+    "locator": "Social Welfare Department is established — https://www.nlb.gov.sg/main/article-detail?cmsuuid=cd319f33-6ce6-478d-bf13-bcb793739028"
+   },
+   "themes": [
+    "common-life",
+    "generosity"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The department's founding is framed entirely around hunger relief — three tiers of subsidised meals (35, 8, and free) pegged explicitly to what different income levels could afford — before the chapter pivots to its second achievement, a landmark social survey whose 'firsts' framing (first in Southeast Asia, first in the Commonwealth colonial territories) the department clearly took pride in. Goh Keng Swee's early role as a survey enumerator-chairman, years before he became one of independent Singapore's most consequential economic architects, is recorded here as a footnote to an institutional story rather than flagged as notable in itself. Not narrated in the drafter's original selection (a companion 'first social survey' article was attempted in the drafter's first round but dropped after a retry); restored here as the chapter's most emotionally concrete postwar-hardship thread, folding in the closely-linked survey article.",
+   "source": {
+    "title": "Postwar Reconstruction (1945–1948): the British Military Administration's aftermath, social welfare, the Federation of Malaya — 'Social Welfare Department is established'",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "General reference (HistorySG)",
+    "url": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=cd319f33-6ce6-478d-bf13-bcb793739028",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-first-postwar-census-1947",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "First post-war census begins",
+    "local": ""
+   },
+   "date": {
+    "start": 1947,
+    "end": 1947,
+    "precision": "year",
+    "display": "House-numbering April-May 1947; preliminary and final enumeration 23 August – 27 September 1947"
+   },
+   "location": [
+    "Singapore and Malaya"
+   ],
+   "actors": [
+    "British colonial government",
+    "some 1,200 enumerators"
+   ],
+   "summary_as_taught": "Originally planned for April 1941 but postponed by the outbreak of war in Europe, Singapore and Malaya's first post-war census was carried out between 23 August and 27 September 1947, at a cost of $1,185,000 to the colonial government and with some 1,200 enumerators conducting house-numbering, preliminary and final counts. It found Singapore's population had grown 68 percent since 1931 to 940,824 — 75.2 percent Chinese, 12.9 percent Malay, 7.7 percent Indian — with a more normalised male-female ratio, and, the chapter notes, a high proportion of the local-born already supporting self-government. Religion was dropped from the questionnaire as its answers were considered predictable and was not restored until the 1980 census. The count itself was shadowed by the Occupation's legacy: officials met with distrust from a populace that remembered the tragic consequences that followed Japanese inquisitions, along with impersonation scams, eviction fears and objections to interviewing women in the household.",
+   "quote": {
+    "text": "Official enquiries were met with distrust for many remembered the tragic consequences that followed Japanese inquisitions.",
+    "translation_en": "",
+    "locator": "First post-war census begins — https://www.nlb.gov.sg/main/article-detail?cmsuuid=97c37d90-b4f7-4d9b-8306-6fb2c4476c59"
+   },
+   "themes": [],
+   "emphasis": 3,
+   "framing_notes": "The census's own big political finding — that a high proportion of the local-born already supported self-government — is stated matter-of-factly, almost in passing, rather than dramatised as a turning point; it sits between demographic statistics and a note about dropping the religion question. The lingering psychological legacy of the Japanese Occupation gets its own paragraph: a population still distrustful of any official knocking on doors, for reasons the chapter states plainly rather than euphemistically. Not narrated in the drafter's original selection; restored here for its self-government data point and its unusually candid account of occupation-era trauma shaping a routine bureaucratic exercise.",
+   "source": {
+    "title": "Postwar Reconstruction (1945–1948): the British Military Administration's aftermath, social welfare, the Federation of Malaya — 'First post-war census begins'",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "General reference (HistorySG)",
+    "url": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=97c37d90-b4f7-4d9b-8306-6fb2c4476c59",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  }
+ ]
+}

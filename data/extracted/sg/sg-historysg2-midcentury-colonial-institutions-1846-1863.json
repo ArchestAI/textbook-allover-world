@@ -1,0 +1,299 @@
+{
+ "_note": "LLM-DRAFT extraction by minimax/minimax-m3; mechanically validated (quotes verbatim, vocab, schema). PENDING semantic audit before status 'verified'.",
+ "extractor": {
+  "provider": "minimax",
+  "model": "minimax-m3",
+  "attempts": [
+   {
+    "round": 0,
+    "usage": {
+     "total_tokens": 0,
+     "total_characters": 0
+    },
+    "secs": 72.8,
+    "problems": [
+     "output was not valid JSON: Expecting value: line 1 column 1 (char 0)"
+    ]
+   },
+   {
+    "round": 1,
+    "usage": {
+     "total_tokens": 27420,
+     "total_characters": 0,
+     "prompt_tokens": 16008,
+     "completion_tokens": 11412,
+     "prompt_tokens_details": {
+      "cached_tokens": 15744
+     }
+    },
+    "secs": 160.1,
+    "problems": []
+   }
+  ]
+ },
+ "events": [
+  {
+   "id": "sg-johor-treaty-1855",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "The Johor Treaty of 1855: settling a Malay succession",
+    "local": "Johor Treaty"
+   },
+   "date": {
+    "start": 1855,
+    "precision": "day",
+    "display": "10 March 1855"
+   },
+   "location": [
+    "Singapore"
+   ],
+   "actors": [
+    "William Butterworth (Governor of the Straits Settlements)",
+    "Tengku Ali (eldest son of Sultan Hussein Shah)",
+    "Temenggong Daing Ibrahim",
+    "Singapore merchants William Read, William Kerr, William Patterson and Henry Simmons"
+   ],
+   "summary_as_taught": "On 10 March 1855, Governor William Butterworth officiated a treaty in Singapore in which Tengku Ali ceded sovereignty over Johor (except Muar) to Temenggong Daing Ibrahim for 5,000 Spanish dollars, a monthly allowance of 500 dollars, and titular recognition as Sultan of Johor. The chapter frames the dispute as rooted in the founding generation of modern Singapore: Tengku Ali was the eldest son of Sultan Hussein Shah, who had co-signed the 1819 treaty with Raffles, while Daing Ibrahim — the enterprising son of Temenggong Abdul Rahman — derived considerable revenue from his monopoly on the gutta percha trade, leaving him wealthy where Tengku Ali was in heavy debt. The British arbitrated not only to settle the dispute but, the chapter stresses, to curb the meddling of Singapore merchants who had taken sides.",
+   "quote": {
+    "text": "In facilitating the Johor Treaty of 1855, the British colonial government not only sought to put the longstanding dispute to rest, but also to curb the meddling in native politics by commercial interests in Singapore.",
+    "translation_en": "",
+    "locator": "Johor Treaty is signed — https://www.nlb.gov.sg/main/article-detail?cmsuuid=87147014-94bd-4a77-a26f-e1cc8ef02359"
+   },
+   "themes": [
+    "state-building"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Taught as both a diplomatic settlement and a story about Singapore's merchant community already entangled in Malay politics — the chapter explicitly names four Singapore businessmen backing each side. It underlines that Tengku Ali had British backing on paper from 1840 but no real inheritance, while Daing Ibrahim's appointment as Temenggong of Johor in 1841 had already affirmed his de facto rule over mainland Johor. Singapore is positioned as the stage on which the Malay peninsula's politics were settled.",
+   "source": {
+    "title": "HistorySG — Johor Treaty is signed",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general reference",
+    "url": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=87147014-94bd-4a77-a26f-e1cc8ef02359",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-fort-canning-construction-1859",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Fort Canning is built on Government Hill",
+    "local": "Fort Canning"
+   },
+   "date": {
+    "start": 1859,
+    "end": 1864,
+    "precision": "day",
+    "display": "1 March 1859; largely complete by May 1860; fully functional by 1864"
+   },
+   "location": [
+    "Government Hill, Singapore"
+   ],
+   "actors": [
+    "Viscount Charles John Canning (Governor-General and later first Viceroy of India, 1856–1862, after whom the fort was named)",
+    "500–600 convict labourers"
+   ],
+   "summary_as_taught": "Named after Governor-General and later Viceroy of India Viscount Canning, Fort Canning was one of Singapore's first British-built fortifications — a redoubt tracing the contour of Government Hill, equipped with eight 8-inch guns, two 13-inch mortars and a sea-facing south battery of seven 68-pounders. Its purpose was to defend the town from a sea attack, oversee its security and shelter European residents in case of social disturbance; the chapter names the 1857 Indian Mutiny as part of the immediate impetus. Construction began on 1 March 1859 and was largely complete by May the following year, using a force of between 500 and 600 convict labourers; the fort was handed to the military in 1861 and fully functional by 1864.",
+   "quote": {
+    "text": "part of the impetus to build the fort was concern over the safety of European residents especially after the occurrence of a series of social strife, one of which was the Indian Mutiny in 1857",
+    "translation_en": "",
+    "locator": "Construction of Fort Canning begins — https://www.nlb.gov.sg/main/article-detail?cmsuuid=15242a47-1ff7-4996-8723-6d752a4b10f0"
+   },
+   "themes": [
+    "state-building",
+    "builders"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter quietly notes that during its service life the fort never witnessed a battle — its cannons were used to signal the time of day and alert the town to fires. Government Hill was renamed Fort Canning Hill after completion. The fort was decommissioned in 1907, and most of it was torn down in 1926 to make way for a reservoir.",
+   "source": {
+    "title": "HistorySG — Construction of Fort Canning begins",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general reference",
+    "url": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=15242a47-1ff7-4996-8723-6d752a4b10f0",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-st-josephs-institution-1852",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "St Joseph's Institution, Singapore's oldest Catholic boys' school, is founded",
+    "local": "St Joseph's Institution"
+   },
+   "date": {
+    "start": 1852,
+    "precision": "day",
+    "display": "22 July 1852"
+   },
+   "location": [
+    "Bras Basah, Singapore"
+   ],
+   "actors": [
+    "Father Jean-Marie Beurel (Missions Étrangères de Paris)",
+    "De La Salle Brothers Lothaire Combes, Venere Chapuis and Jerome King (from the Institute of the Brothers of the Christian Schools, Paris)"
+   ],
+   "summary_as_taught": "Founded on 22 July 1852 by Father Jean-Marie Beurel of the Missions Étrangères de Paris, who wanted a Christian school for local boys to complement the Cathedral of the Good Shepherd he had built in 1847. Beurel secured funds and three De La Salle Brothers from Paris, who arrived in Singapore in March 1852. Opened as St John's School with 75 boys at Bras Basah, enrolment had risen to 145 within a year — drawing boys of all ethnic groups and religions, including European Catholics and Jewish children — and the school was renamed St Joseph's Institution in 1867. The syllabus followed the De La Salle model — even mathematics questions were framed to teach values such as thrift and frugality.",
+   "quote": {
+    "text": "Even mathematics questions were framed in such a way that values such as thrift or frugality were emphasised.",
+    "translation_en": "",
+    "locator": "St Joseph's Institution is established — https://www.nlb.gov.sg/main/article-detail?cmsuuid=723ad2cf-1507-440f-b058-691e6d3fe85f"
+   },
+   "themes": [
+    "builders"
+   ],
+   "emphasis": 3,
+   "framing_notes": "Taught as one strand in a mid-century wave of missionary schooling running in parallel to Anglican efforts (St Andrew's) and to colonial fortification. The chapter underlines the cross-ethnic and cross-religious intake from its earliest year — a quietly cosmopolitan school origin story. By 1952 it was the largest boys' school in Singapore with 2,376 students.",
+   "source": {
+    "title": "HistorySG — St Joseph's Institution is established",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general reference",
+    "url": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=723ad2cf-1507-440f-b058-691e6d3fe85f",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-keppel-harbour-rediscovery-1848",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Henry Keppel's survey of New Harbour, the future Keppel Harbour",
+    "local": "Keppel Harbour"
+   },
+   "date": {
+    "start": 1848,
+    "precision": "day",
+    "display": "30 May 1848"
+   },
+   "location": [
+    "New Harbour (present-day Keppel Harbour), Singapore"
+   ],
+   "actors": [
+    "Captain Henry Keppel (HMS Maeander)",
+    "the Board of Admiralty",
+    "the Peninsular and Oriental Steam Navigation Company"
+   ],
+   "summary_as_taught": "Captain Henry Keppel of HMS Maeander, anchored at Singapore while awaiting preparations for the new colonial establishment at Labuan, wrote in his diary on 30 May 1848 that he had been 'astonished to find deep water close to the shore, with a safe passage through for ships larger than the Maeander', and recommended the harbour as a depot for coal 'now that steam is likely to come into use'. Unknown to Keppel, the harbour had been known since the 14th century as Longyamen to the Chinese and the Old Strait of Singapore to the Europeans, and had been rediscovered by William Farquhar in 1820. Keppel wrote to the Board of Admiralty and, hearing nothing back, to the Peninsular and Oriental Steam Navigation Company, which took possession of the harbour.",
+   "quote": {
+    "text": "this ready-made harbour as a depot for coal would be invaluable",
+    "translation_en": "",
+    "locator": "Henry Keppel surveys New Harbour — https://www.nlb.gov.sg/main/article-detail?cmsuuid=6f5184c7-d976-4f15-8da3-a77dab180981"
+   },
+   "themes": [
+    "builders",
+    "exploration"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter emphasises a rediscovered rather than discovered harbour: it had been forgotten by most between the 14th century and Farquhar's 1820 rediscovery, and Keppel's 1848 survey was the one that attached British commercial capital to it. During a personal tour of the Far East in 1900, at the age of 91, Keppel visited Singapore and New Harbour was renamed Keppel Harbour in his honour.",
+   "source": {
+    "title": "HistorySG — Henry Keppel surveys New Harbour",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general reference",
+    "url": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=6f5184c7-d976-4f15-8da3-a77dab180981",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-john-thomson-photographer-1862",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "John Thomson arrives in Singapore and sets up a photographic studio",
+    "local": "John Thomson"
+   },
+   "date": {
+    "start": 1862,
+    "end": 1865,
+    "precision": "year",
+    "display": "c. 1862 – 1865"
+   },
+   "location": [
+    "3 Beach Road; later Killiney Road and Battery Road, Singapore"
+   ],
+   "actors": [
+    "John Thomson (Scots photographer)",
+    "William Thomson (brother, ship-chandling business)",
+    "two trained men from Madras carrying the portable dark-room"
+   ],
+   "summary_as_taught": "Scotsman John Thomson reached Singapore around 1862 aboard the P&O steamer Emeu and set up a photographic studio at 3 Beach Road on 16 June 1862 — for a time the only photographic studio in Singapore before rivals Sachtler & Co., K. Feilberg & Co. and G. R. Lambert & Co. arrived between 1863 and 1867. He and his brother William operated Thomson Brothers, John managing photography and William the watchmaking; the studio moved to Killiney Road in 1863 and then to Battery Road in 1865. Although based in Singapore until 1865, Thomson led an itinerant life around the Malay Peninsula carrying heavy wet-plate equipment with two trained men from Madras, later photographing Angkor Wat, Vietnam, Hong Kong and China. His four-volume Illustrations of China and its People (1873–74) is taught as a classic of Asian photography, and in 1886 he was made a photography instructor at the Royal Geographical Society.",
+   "quote": {
+    "text": "His four-volume publication, Illustrations of China and its People (1873–1874), is considered a classic in Asian photography.",
+    "translation_en": "",
+    "locator": "John Thomson – a renowned photographer in Singapore — https://www.nlb.gov.sg/main/article-detail?cmsuuid=66559c79-6a9a-4f00-ad76-580ca01b2f7e"
+   },
+   "themes": [
+    "exploration",
+    "art-soul"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Taught as the second pioneer-photographer entry in the unit (the first being Edgerton, whose works are lost). The chapter pairs Thomson's artistic reputation with the technical hardship of the wet-plate collodion process — pure water, fragile glass plates, cyanide chemicals, a portable dark-room carried by Madras-trained assistants. The implied emotional peak of the photographer strand: Thomson's photographs of Singapore and the Malay Peninsula are still extant, Edgerton's are not.",
+   "source": {
+    "title": "HistorySG — John Thomson – a renowned photographer in Singapore",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general reference",
+    "url": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=66559c79-6a9a-4f00-ad76-580ca01b2f7e",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-pahang-civil-war-1857-1863",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "The Pahang civil war ends Britain's non-intervention stance",
+    "local": "Perang Saudara Pahang"
+   },
+   "date": {
+    "start": 1857,
+    "end": 1863,
+    "precision": "year",
+    "display": "1857–1863"
+   },
+   "location": [
+    "Pahang, with staging in Singapore (Pulau Tekong) and Terengganu"
+   ],
+   "actors": [
+    "Bendahara Ali of Pahang (d. 1857)",
+    "Pahang princes Mutahir and Ahmad",
+    "Temenggong Ibrahim and Sultan Ali of Johor",
+    "Governor Edmund A. Blundell (Straits Settlements)",
+    "Singapore Chinese and European tin-mine investors"
+   ],
+   "summary_as_taught": "When Bendahara Ali of Pahang died in 1857, his two sons Mutahir and Ahmad fought a succession battle that turned into a six-year civil war. Singapore was the staging base: Ahmad went to Pulau Tekong to recruit men and amass weapons, and Temenggong Ibrahim protested to Governor Edmund A. Blundell, who refused to act. Chinese and European Singapore merchants had invested in the tin mines of interior Pahang; the war forced the Kuantan mines to close, the chapter records, and 'dealt a severe blow to Singapore merchants'. The civil war ended in 1863, and the chapter closes by drawing the lesson: 'In the next decade, the urgent need to provide security for British commercial interests in the Malayan peninsula persuaded the British to abandon its non-intervention stance towards the Malay states.'",
+   "quote": {
+    "text": "The civil war in Pahang continued until 1863, forcing the Kuantan mines to close. The disruption in tin mining dealt a severe blow to Singapore merchants.",
+    "translation_en": "",
+    "locator": "Pahang civil war breaks out — https://www.nlb.gov.sg/main/article-detail?cmsuuid=e0ab6637-5e31-4d23-8617-d2dacb1aa842"
+   },
+   "themes": [
+    "state-building"
+   ],
+   "themes_proposed": [
+    "policy-pivot-by-economics",
+    "neutral-policy-abandoned"
+   ],
+   "emphasis": 5,
+   "framing_notes": "Taught as the turning point at which Singapore's commercial hinterland forced the British to drop their stated policy of non-intervention in Malay affairs — a structural pivot that paves the way for later residency and intervention. The chapter situates Singapore simultaneously as a free staging ground (Ahmad's Pulau Tekong recruitment, Terengganu alliance) and as the place economically exposed to the fighting. The 'non-intervention stance' was a Bengal policy inherited when Singapore was under the governor-general of India, not a Singapore policy of its own.",
+   "source": {
+    "title": "HistorySG — Pahang civil war breaks out",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general reference",
+    "url": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=e0ab6637-5e31-4d23-8617-d2dacb1aa842",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  }
+ ]
+}

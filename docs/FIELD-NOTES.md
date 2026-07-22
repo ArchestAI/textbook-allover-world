@@ -347,6 +347,29 @@
   identical requests — the fetcher's curl backend + resume loop recovered 268/268
   pages (scripts/fr_fetch_pages.py).
 
+- **2026-07-22 · three ways a driver hangs, three fixes.** One overnight of Tier-1
+  drafting surfaced three distinct hang mechanisms: (1) SSE keepalives defeat socket
+  timeouts — a stalled server generation holds the connection warm forever
+  (fix: wall-clock guard OUTSIDE the process); (2) the perl alarm-exec guard tested
+  clean standalone but the production processes outlived it anyway — never trust a
+  guard you haven't seen fire in situ; (3) the bash watchdog's `"$@" & local c=$!`
+  captured an EMPTY pid in the stream/eval context, so `kill -0 ""` failed instantly
+  and the loop never armed — silent unguarded calls. Fix: capture `c=$!` on its own
+  line. Meta-rule: a watchdog that has never fired in production is unverified code
+  on the critical path — force-test it (short deadline, long sleep) in the exact
+  execution context before relying on it. Also: a waiting parent shell legitimately
+  shows 0:00 CPU — verify what a PID *is* before killing it (one driver was killed
+  as a "zombie" by its own operator; resumability absorbed the mistake).
+
+- **2026-07-22 · stale fleet outputs make phantom gate failures.** mine_prep re-emits
+  fleet files per batch name but didn't clear old fleet-OUTPUTS; a mid-flight merge
+  then compared fresh inputs against a previous pass's outputs and reported dramatic
+  mismatches (old event ids as "extra", new ones as "missing") that looked like agent
+  misbehavior but were pure staleness. Two hours of false diagnosis risk. Fix in
+  mine_prep: unlink the stale out-file whenever a fleet file is emitted. Rule: any
+  re-batching machinery must clear its downstream artifacts, or gates compare across
+  generations.
+
 - **2026-07-19 · the concurrency ceiling is ~15-20 Claude agents, and it kills by
   rate-limit, not by queue.** Launching 33 fleet agents in one burst (14 haiku + 19
   sonnet) ran fine for ~10 minutes, then a server-side "temporarily limiting requests"
@@ -590,6 +613,25 @@
   (vocabulary gate + judgment-only-from-record) worked as designed; the entity layer's
   weakest link is anything that *looks* resolved — a plausible Q-id, an echoed
   canonical — because nothing downstream forces it to collide with its twin.
+
+- **2026-07-22 · the fabrication taxonomy, complete after two lanes' audits.** Four
+  distinct classes, each needing its own defense: (1) **outside-knowledge inflation**
+  — real-world-true specifics never in the source (worst case: reputationally
+  serious claims about a named person — Pavlov — removed by the Voltaire rule);
+  (2) **cross-article bleed** — actors/stats leaked from sibling articles bundled in
+  the same unit file (MAS, Bank of Thailand, a paralympic stat from the wrong
+  games); (3) **null-quote gap-filling** — confident events over empty source
+  sections, invisible to the verbatim gate because there is no quote to check
+  (V-E Day, October Revolution; the null quote IS the tell); (4) **quote-laundering**
+  — a real verbatim string attached to a fabricated or wrong event, including the
+  subtle subject-swap variant that passed the shingle gate at ~91% ("The
+  Environmental Public Health Act was modelled…" → "The act was modelled…").
+  Classes 1-2 live in summaries/actors/framing_notes and only close prose-vs-source
+  reading catches them; class 3 wants a Tier-2 WARN on quoteless events; class 4 is
+  the queued WARN-tier shingle patch. And the selection-side finding: encyclopedia-
+  bundle drafters under-cover 30-55% of articles per unit — restoration is now a
+  standing Tier-3 duty for such lanes, with the drafter's own retry logs marking
+  where to look.
 
 - **2026-07-21 · the jurisdiction rule can bias in REVERSE: a watch-this brief becomes
   a see-only-this brief.** Singapore's three modern-China-flagged units were routed to

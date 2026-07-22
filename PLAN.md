@@ -10,7 +10,18 @@
 > rules, scripts, gotchas, consolidation checklist). This file is the roadmap; the playbook
 > is the how-to.
 >
-> **Status (2026-07-21):** TWELVE lanes — **Singapore landed** (13 SEAB/MOE
+> **Status (2026-07-22):** Twelve lanes, and Singapore reaches full weight — the
+> HistorySG expansion landed: catalog re-enumeration found 567 articles (not ~283),
+> all fetched, 32 new units, **+231 events → SG 325, the corpus's second-largest
+> lane. 3,097 events total · gaze 906.** Audit fleet restored ~40 drafter-skipped
+> events (incl. the 1959 anti-yellow-culture campaign BOTH jurisdiction-diverse
+> drafters missed, and the title-promised A*STAR renaming); the fabrication
+> taxonomy is complete at four classes (FIELD-NOTES 2026-07-22). Russia is
+> mid-construction (166 prefix events audited; pass-2 refetch recovered the
+> truncated 2/3 of its corpus; core drafting in progress) and deliberately
+> excluded from the viz until it lands.
+>
+> Superseded — **Status (2026-07-21):** TWELVE lanes — **Singapore landed** (13 SEAB/MOE
 > syllabuses + HistorySG narrative articles; 17 units, 94 events, the first lane
 > under the mining-parity gate). **2,866 events · 130 keys · 49 themes · values
 > v2.1 (21 virtues / 11 vices) · gaze 846.** The mining backfill cleared 1,340

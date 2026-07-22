@@ -387,11 +387,19 @@ def main():
     ap.add_argument("--source-url", default="")
     ap.add_argument("--source-kind", default="official-textbook", help="source.kind enum value for extracted events")
     ap.add_argument("--locator-hint", help="override the quote.locator instruction (web lanes: section title + URL instead of printed page)")
+    ap.add_argument("--max-wall", type=int, default=0, help="hard wall-clock limit in seconds; exits 124 via SIGALRM (2026-07-22: SSE keepalive hangs defeat socket timeouts and shell guards proved unreliable)")
     ap.add_argument("--out")
     ap.add_argument("--retries", type=int, default=2)
     ap.add_argument("--validate-only", help="validate an existing extraction json against --pdf and exit")
     ap.add_argument("--eval", action="store_true", help="run on lehs101 and compare with the gold file")
     args = ap.parse_args()
+    if args.max_wall:
+        import signal
+        def _walltime_exit(signum, frame):
+            print(f"MAX-WALL {args.max_wall}s exceeded — self-terminating", flush=True)
+            raise SystemExit(124)
+        signal.signal(signal.SIGALRM, _walltime_exit)
+        signal.alarm(args.max_wall)
     if args.validate_only:
         sys.exit(run_validate_only(args))
     if args.eval:

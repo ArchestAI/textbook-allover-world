@@ -1,0 +1,454 @@
+{
+ "_note": "LLM-DRAFT extraction by minimax/minimax-m3; mechanically validated (quotes verbatim, vocab, schema). PENDING semantic audit before status 'verified'.",
+ "extractor": {
+  "provider": "minimax",
+  "model": "minimax-m3",
+  "attempts": [
+   {
+    "round": 0,
+    "usage": {
+     "total_tokens": 23236,
+     "total_characters": 0,
+     "prompt_tokens": 15577,
+     "completion_tokens": 7659,
+     "completion_tokens_details": {
+      "reasoning_tokens": 4059
+     },
+     "prompt_tokens_details": {
+      "cached_tokens": 128
+     }
+    },
+    "secs": 92.4,
+    "problems": [
+     "sg-first-master-plan-1958: missing required field 'source'"
+    ]
+   },
+   {
+    "round": 1,
+    "usage": {
+     "total_tokens": 34650,
+     "total_characters": 0,
+     "prompt_tokens": 15610,
+     "completion_tokens": 19040
+    },
+    "secs": 294.9,
+    "problems": [
+     "output was not valid JSON: Extra data: line 1 column 6 (char 5)"
+    ]
+   },
+   {
+    "round": 2,
+    "usage": {
+     "total_tokens": 32649,
+     "total_characters": 0,
+     "prompt_tokens": 15616,
+     "completion_tokens": 17033,
+     "prompt_tokens_details": {
+      "cached_tokens": 128
+     }
+    },
+    "secs": 131.5,
+    "problems": []
+   }
+  ]
+ },
+ "events": [
+  {
+   "id": "sg-labour-party-founded",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "The Singapore Labour Party is inaugurated",
+    "local": "The Singapore Labour Party is inaugurated"
+   },
+   "date": {
+    "start": 1948,
+    "end": 1954,
+    "precision": "month",
+    "display": "1 September 1948 – 21 August 1954"
+   },
+   "location": [
+    "Singapore"
+   ],
+   "actors": [
+    "M. A. Majid (Singapore Seamen's Union)",
+    "M. P. D. Nair (Army Civil Services Union)",
+    "Peter Williams (Army Civil Services Union)"
+   ],
+   "summary_as_taught": "On 1 September 1948, English-educated Indian trade unionists M. A. Majid of the Singapore Seamen's Union, and M. P. D. Nair and Peter Williams of the Army Civil Services Union inaugurated the Singapore Labour Party. Modelled on the British Labour Party, the SLP aimed to break communist influence in the labour movement while pushing for full self-government for Singapore by 1954 and merger with Malaya to form a 'socialist society in Malaya.' After winning two of seven contested seats in the April 1951 Legislative Assembly election and briefly surpassing the dominant Progressive Party on the City Council in December 1951 by taking three of six seats, internal dissensions split the SLP in December 1952, and it merged on 21 August 1954 with the Singapore Socialist Party to form the Singapore Labour Front.",
+   "quote": {
+    "text": "Modelled after the British Labour Party, the SLP strived to break the communist influence in the labour movement by advancing the interests of workers, improving their living conditions and ensuring a more equitable distribution of wealth.",
+    "translation_en": "",
+    "locator": "Singapore Labour Party is formed — https://www.nlb.gov.sg/main/article-detail?cmsuuid=2fd3f8f0-392e-489e-a515-2c5cf6140815"
+   },
+   "themes": [
+    "state-building"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Framed as Singapore's first postwar attempt to construct a non-communist labour movement on the British party model, and explicitly named in the chapter title. The narrative acknowledges strong early electoral showings but ends with the 1952 split and 1954 merger — softened is any lineage between the post-merger Labour Front and the PAP that will be founded later in 1954.",
+   "alignment": {
+    "also": ["cold-war"]
+   },
+   "source": {
+    "title": "Early Postwar Society (1948-1954): the Labour Party, family planning, the first Master Plan, city status",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "Public",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1946-1964",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-family-planning-association",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Family Planning Association of Singapore is founded",
+    "local": "Family Planning Association of Singapore is founded"
+   },
+   "date": {
+    "start": 1949,
+    "end": 1966,
+    "precision": "month",
+    "display": "22 July 1949 – 1966"
+   },
+   "location": [
+    "South Bridge Road (first clinic)",
+    "Geylang Road (first clinic)",
+    "North Bridge Road (first clinic)",
+    "Singapore"
+   ],
+   "actors": [
+    "T. P. F. McNeice (first president)",
+    "Mary Tan (municipal lady-health officer)",
+    "Mrs. H. B. Amstutz"
+   ],
+   "summary_as_taught": "The Family Planning Association of Singapore was formed on 22 July 1949 by a group of doctors, social workers and concerned individuals to extend organised, large-scale family planning services beyond the limited municipal-clinic hours. The chapter frames the association as a humane, technical response to 'dire postwar conditions, particularly food and housing shortages amid a population boom,' and notes the Social Welfare Department's feeding centres treated only the symptoms of undernourishment. The new Municipal Commission majority approval came on 27 May 1949; the FPA opened its first three clinics in November 1949 and ran eleven urban and rural clinics by year-end. It operated until 1966, when the Singapore government took over the function through the Singapore Family Planning and Population Board.",
+   "quote": {
+    "text": "advocate the provision of facilities for scientific contraception to mitigate the evils of ill-health and overcrowding",
+    "translation_en": "",
+    "locator": "Family Planning Association is established — https://www.nlb.gov.sg/main/article-detail?cmsuuid=0f89c10a-0bdb-45c1-8652-d6efae6fb2c0"
+   },
+   "themes": [
+    "state-building",
+    "common-life"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Explicitly named in the chapter title. The chapter leaves out the later coercive turn of Singapore's population policy and frames the original mission as welfare-oriented — 'to mitigate the evils of ill-health and overcrowding.' The 1966 transfer from voluntary association to statutory board is the text's only forward reference; the post-1966 record is left to other HistorySG articles.",
+   "source": {
+    "title": "Early Postwar Society (1948-1954): the Labour Party, family planning, the first Master Plan, city status",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "Public",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1946-1964",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-city-status-granted",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Singapore is proclaimed a City of the British Commonwealth",
+    "local": "Singapore is proclaimed a City of the British Commonwealth"
+   },
+   "date": {
+    "start": 1951,
+    "end": 1951,
+    "precision": "day",
+    "display": "22 September 1951"
+   },
+   "location": [
+    "Municipal Building (later City Hall), Singapore"
+   ],
+   "actors": [
+    "King George VI",
+    "Sir Franklin Gimson (Governor of Singapore)",
+    "T. P. F. McNeice (Municipal President)"
+   ],
+   "summary_as_taught": "On 22 September 1951 Singapore was proclaimed a City of the British Commonwealth by a royal charter issued by King George VI, with the charter noting that the elevation would provide the colony with 'a new set of liberties, privileges and immunities.' The petition had been launched by municipal commissioners in August 1950 after seeing Nairobi become the first British colonial capital granted city status that year, and was approved by the King in July 1951. The official City Day ceremony two months later, on 22 September 1951, was attended by about 50,000 people; Governor Sir Franklin Gimson presented the Charter and Royal Seal to Municipal President T. P. F. McNeice on the steps of the Municipal Building — to be renamed City Hall. The Municipal Commission was simultaneously reconstituted as the City Council, its members renamed city councillors, an annually elected mayor was instituted, and the colony was renamed the City of Singapore in place of the Town of Singapore.",
+   "quote": {
+    "text": "The event was known as City Day and was attended by about 50,000 people.",
+    "translation_en": "",
+    "locator": "Singapore is conferred city status — https://www.nlb.gov.sg/main/article-detail?cmsuuid=7333873b-d517-4a75-b828-331a30673b30"
+   },
+   "themes": [
+    "state-building"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter's emotional peak — a public ceremony of fifty thousand witnessing the colony being told what it had already become. The act is positioned as recognition rather than concession: the petition is initiated locally after Nairobi, and the celebratory tone is unhedged. The renaming of the Municipal Building as City Hall completes the institutional framework that will make Singapore a credible site for self-government in 1959.",
+   "source": {
+    "title": "Early Postwar Society (1948-1954): the Labour Party, family planning, the first Master Plan, city status",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "Public",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1946-1964",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-council-of-joint-action",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "The Council of Joint Action is formed to demand equal pay for local officers",
+    "local": "The Council of Joint Action is formed to demand equal pay for local officers"
+   },
+   "date": {
+    "start": 1952,
+    "end": 1954,
+    "precision": "month",
+    "display": "July 1952 – 17 March 1954"
+   },
+   "location": [
+    "Victoria Memorial Hall",
+    "Singapore"
+   ],
+   "actors": [
+    "Kenneth Michael Byrne",
+    "Goh Keng Swee",
+    "S. Rajaratnam",
+    "Lee Kuan Yew (secretary)"
+   ],
+   "summary_as_taught": "In July 1952, twenty-two government employees' unions and associations formed the Council of Joint Action to demand fairer terms of service for locally domiciled officers, after the British colonial government granted marriage and family allowances to expatriate officers but refused to extend the same benefit to local officers. The council organised a mass meeting at Victoria Memorial Hall on 14 November 1952 attended by over 2,000 local officers, which resolved that the colonial government was practising racial discrimination. After council leader Byrne was charged with gross insubordination for speaking to the press without authority (charges later dropped), the government entered negotiations and accepted on 17 March 1954 the recommendations of the Ritson report: higher pay for lower-wage local officers, family allowance folded into basic pay, and increased cost-of-living allowances. The chapter names the four leaders — Byrne, Goh Keng Swee, S. Rajaratnam and secretary Lee Kuan Yew — as men who would later help found the People's Action Party, with Lee becoming Singapore's first prime minister in 1959.",
+   "quote": {
+    "text": "The latter viewed the decision as an act of discrimination and decided to start an action committee to lodge a claim for equal treatment before the colonial government.",
+    "translation_en": "",
+    "locator": "Council of Joint Action is established — https://www.nlb.gov.sg/main/article-detail?cmsuuid=bd4bf720-8cec-4027-9cf4-7fc97346e936"
+   },
+   "themes": [
+    "justice-cry",
+    "state-building"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The article is the seedbed of PAP history: the four leaders identified here later shape post-1959 Singapore. The chapter accepts the local officers' own framing of the dispute as 'an act of discrimination' without colonial-sympathy qualifiers and frames the eventual concession as a negotiated settlement. The gross-insubordination charge against Byrne — quietly dropped — is the closest the chapter comes to registering the violence the colonial state could deploy against its own officers.",
+   "source": {
+    "title": "Early Postwar Society (1948-1954): the Labour Party, family planning, the first Master Plan, city status",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "Public",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1946-1964",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-first-master-plan",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Singapore's first Master Plan is approved",
+    "local": "Singapore's first Master Plan is approved"
+   },
+   "date": {
+    "start": 1951,
+    "end": 1958,
+    "precision": "year",
+    "display": "December 1951 – 8 August 1958"
+   },
+   "location": [
+    "Singapore (whole island; central urban, urban and rural areas; satellite towns at Woodlands, Bulim/Jurong and Yio Chu Kang)"
+   ],
+   "actors": [
+    "Singapore Improvement Trust",
+    "British colonial government"
+   ],
+   "summary_as_taught": "An amendment to the Singapore Improvement Ordinance in December 1951 required the Singapore Improvement Trust to carry out a diagnostic survey and prepare a master plan to guide Singapore's land use and development — the first such plan since Raffles's Town Plan of 1822. The chapter frames the document as the restoration of an interrupted tradition, implicitly holding the colonial state responsible for the intervening decades of 'laissez-faire' planning that had produced slums and overcrowding in the city core. The two-year survey (1952–1953) covered land and building use across central, urban and rural areas, traffic flow and prospective industries; the draft was completed in 1955 and exhibited for public feedback for six weeks in 1956. Approved by the government on 8 August 1958, the plan proposed to reduce overcrowding by increasing peripheral housing, clear slums and attap housing for resettlement in modern flats, ring the city with a green belt, build three self-sufficient satellite towns (Woodlands, Bulim — later Jurong — and Yio Chu Kang), reserve land for industry, and build new roads and car parks.",
+   "quote": {
+    "text": "This was the first master plan of Singapore since Raffles's Town Plan was initiated in 1822.",
+    "translation_en": "",
+    "locator": "First Master Plan is approved — https://www.nlb.gov.sg/main/article-detail?cmsuuid=ef5af33f-bc66-4080-81d4-013564ba3119"
+   },
+   "themes": [
+    "builders",
+    "state-building"
+   ],
+   "emphasis": 5,
+   "framing_notes": "Explicitly named in the chapter title. The chapter anchors the plan to Raffles (1822), presenting state planning as Singapore's recovery of its founding tradition after a colonial lapse. The two-million-post-1970 population projection is left in the document as the future benchmark. Softened: the eventual under-performance of the satellite-towns as 'self-sufficient' — Woodlands and Yio Chu Kang never became the envisioned independent towns — and the plan's mid-1990s supersession by the Concept Plan are not registered here.",
+   "source": {
+    "title": "Early Postwar Society (1948-1954): the Labour Party, family planning, the first Master Plan, city status",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "Public",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1946-1964",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-queenstown-satellite-town",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Queenstown, Singapore's first satellite town",
+    "local": "Queenstown, Singapore's first satellite town"
+   },
+   "date": {
+    "start": 1952,
+    "end": 1968,
+    "precision": "year",
+    "display": "1952 – early 1970s"
+   },
+   "location": [
+    "Queenstown, between Alexandra Road, Ridout Road and the Malayan railway line near Tanglin Halt",
+    "former Buller Camp site"
+   ],
+   "actors": [
+    "Singapore Improvement Trust",
+    "Housing and Development Board (successor)",
+    "residents of prewar attap-hut village (displaced)"
+   ],
+   "summary_as_taught": "Before World War II, the Queenstown site was home to hundreds of people living in attap huts and earning a living from vegetables, fruit, pigs and poultry; a British military camp called Buller Camp stood on Alexandra Road. The site's clearance in 1952 launched one of the earliest housing estates built by the Singapore Improvement Trust — and Singapore's first satellite new town, named after Queen Elizabeth II to mark her coronation. Estimated at five years and roughly $80 million, the satellite town was designed to be self-contained, with shops, schools, factories, playing fields, cinemas, churches, libraries, markets, community and public buildings. The estate was taken over by the successor Housing and Development Board in the early 1970s; between 1952 and 1968, 19,372 housing units were built in the area.",
+   "quote": {
+    "text": "It was estimated at the time that the housing programme in Queenstown would need five years to complete at a cost of about $80 million.",
+    "translation_en": "",
+    "locator": "Development of Queenstown, Singapore's first satellite town — https://www.nlb.gov.sg/main/article-detail?cmsuuid=ecd861b6-87eb-4f95-bfb9-4cc439cf44ea"
+   },
+   "themes": [
+    "builders",
+    "common-life"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Embodies the Master Plan vision in concrete form — the textbook teaches the satellite-towns language in the same chapter and ends it with a working example. The naming for Queen Elizabeth II's coronation is recorded without comment, a soft moment of imperial-era recognition the chapter does not interrogate. The prewar rural village life of the displaced residents is named; the displacement itself is described as clearance of the former military site, not by any displacement vocabulary.",
+   "source": {
+    "title": "Early Postwar Society (1948-1954): the Labour Party, family planning, the first Master Plan, city status",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "Public",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1946-1964",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-lloyd-valberg-first-olympian-1948",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Lloyd Valberg becomes Singapore's first Olympian",
+    "local": ""
+   },
+   "date": {
+    "start": 1948,
+    "end": 1948,
+    "precision": "day",
+    "display": "Competed at Wembley Stadium 30 July 1948; returned to Singapore 27 October 1948"
+   },
+   "location": [
+    "Wembley Stadium, London; Singapore"
+   ],
+   "actors": [
+    "Lloyd Oscar Valberg"
+   ],
+   "summary_as_taught": "As the sole athlete the cash-strapped Singapore Olympic and Sports Council could afford to send to the 1948 London Olympics, high-jumper Lloyd Oscar Valberg — a Singapore fireman who had set a new national high-jump record of 1.87 m in 1947 using the 'belly roll' technique — became the first athlete ever to represent Singapore at an Olympic Games. In the qualifying round at Wembley Stadium on 30 July 1948, Valberg cleared the qualifying height of 1.87 m only on his third and final attempt, but in the final itself he could manage only 1.80 m, placing somewhere between 8th (by local press count) and equal 14th (by the official games report) — the sources disagree. Rather than sail straight home, Valberg went on to Scotland for an athletics meet (fourth place in both high jump and hurdles) and a four-week course with the London Fire Brigade, before returning to Singapore on 27 October 1948.",
+   "quote": {
+    "text": "As the colony's sole representative in the games, Valberg became the first athlete to represent Singapore in an Olympic Games.",
+    "translation_en": "",
+    "locator": "Lloyd Valberg becomes Singapore's first Olympian — https://www.nlb.gov.sg/main/article-detail?cmsuuid=98db39fe-8238-4e69-aca7-21eeda58dc59"
+   },
+   "themes": [
+    "common-life"
+   ],
+   "emphasis": 4,
+   "framing_notes": "A modest, human-scale 'first' story: not a national triumph (he didn't medal, and the sources can't even agree on his exact final placing) but a marker of pride simply in being present at all, sent alone because that was all the colony's sports council could afford. The chapter treats his day job as a fireman and his post-Olympics detour to train with the London Fire Brigade as of a piece with his athletic identity, not a footnote to it. Not narrated in the drafter's original selection; restored here as the unit's most purely personal 'first' story.",
+   "source": {
+    "title": "Early Postwar Society (1948-1954): the Labour Party, family planning, the first Master Plan, city status",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "Public",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1946-1964",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-cpib-established-1952",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Corrupt Practices Investigation Bureau is set up",
+    "local": ""
+   },
+   "date": {
+    "start": 1952,
+    "end": 1960,
+    "precision": "year",
+    "display": "Set up September 1952; Prevention of Corruption Act enacted 17 June 1960"
+   },
+   "location": [
+    "Singapore"
+   ],
+   "actors": [
+    "British colonial government (founding)",
+    "PAP government (post-1959 revamp)"
+   ],
+   "summary_as_taught": "The Corrupt Practices Investigation Bureau (CPIB) was set up by the colonial government in September 1952 to replace the Anti-Corruption Branch of the Criminal Investigation Department, but its early years were hugely undermined by a lack of investigative capability and the absence of a reliable anti-corruption law — corruption was rampant in the colonial period. After Singapore attained self-government in 1959, the PAP-led government revamped the bureau, and the Prevention of Corruption Act of 17 June 1960 gave CPIB officers real teeth: the power to arrest corruption suspects and to access their financial accounts and premises. Despite a small staff, the CPIB went on to crack high-profile cases against sitting ministers — Wee Toon Boon in 1975, Teh Cheang Wan in 1986 — and the chapter credits its 'relentless pursuit' with helping make Singapore 'one of the least corrupt in the world today.'",
+   "quote": {
+    "text": "The bureau's relentless pursuit in eradicating corruption in Singapore is one of the factors that has made the country one of the least corrupt in the world today.",
+    "translation_en": "",
+    "locator": "Corrupt Practices Investigation Bureau is set up — https://www.nlb.gov.sg/main/article-detail?cmsuuid=09325feb-9611-4052-be91-6388123d1105"
+   },
+   "themes": [
+    "state-building"
+   ],
+   "themes_proposed": [
+    "clean-governance"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter is unusually candid about the bureau's colonial-era failure — rampant corruption during the colonial days — before crediting the post-1959 PAP government with the legislative teeth (arrest powers, financial-records access) that made CPIB effective. The bureau's small staff size is presented as a mark of efficiency rather than a limitation. This is one of the few places in the corpus where the chapter explicitly measures Singapore's present-day international reputation against its own institutional history. Not narrated in the drafter's original selection; restored here as a clean fit for the lane's governance-as-creed identity.",
+   "source": {
+    "title": "Early Postwar Society (1948-1954): the Labour Party, family planning, the first Master Plan, city status",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "Public",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1946-1964",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-public-service-commission-1951",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Public Service Commission is formed",
+    "local": ""
+   },
+   "date": {
+    "start": 1950,
+    "end": 1957,
+    "precision": "year",
+    "display": "Interim PSC established 1 March 1950; made permanent by the PSC Ordinance 1 January 1951; given executive control by the amended ordinance 29 January 1957"
+   },
+   "location": [
+    "Singapore"
+   ],
+   "actors": [
+    "British colonial government"
+   ],
+   "summary_as_taught": "The Public Service Commission (PSC) was set up by the British colonial government — an interim body from 1 March 1950, made permanent by the PSC Ordinance on 1 January 1951 — to aid the Malayanisation of Singapore's civil service, following a 1946 British White Paper that made local staffing a precondition for colonial self-government. Until 1957 the PSC only advised the government on appointments and promotions, but the amended PSC Ordinance of 29 January 1957 gave it executive control over appointments, promotions, dismissals and discipline, requiring the governor to act on its advice. Recruiting locals for the civil service in earnest triggered an exodus of expatriate officers who had expected to stay on after self-government, leaving vacancies too senior for available local candidates — a gap the government tried to close with the new Singapore State Scholarship, administered by the PSC itself.",
+   "quote": {
+    "text": "Up until 1957, the PSC acted more like an adviser to the government on matters pertaining to the appointments and promotions of public officers.",
+    "translation_en": "",
+    "locator": "Public Service Commission is formed — https://www.nlb.gov.sg/main/article-detail?cmsuuid=f97ce305-d913-4af1-96d0-b49114434496"
+   },
+   "themes": [
+    "state-building"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The article frames Malayanisation as policy handed down from London (the 1946 White Paper) rather than won through local pressure — a top-down decolonization story, in contrast to the bottom-up pay-equality campaign the Council of Joint Action mounted the following year. The unintended consequence — a senior-staffing gap when expatriates left faster than qualified locals could be found — is recorded candidly rather than smoothed over. Not narrated in the drafter's original selection; restored here as the unit's clearest decolonization-administrative thread, a policy counterpart to the Council of Joint Action's activism.",
+   "source": {
+    "title": "Early Postwar Society (1948-1954): the Labour Party, family planning, the first Master Plan, city status",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "Public",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1946-1964",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  }
+ ]
+}

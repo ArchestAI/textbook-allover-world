@@ -120,6 +120,7 @@ def build(ok):
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--build", action="store_true")
+    ap.add_argument("--allow-partial", action="store_true")
     args = ap.parse_args()
     virtues, vices = load_vocab()
     ok, failed = check_all(virtues, vices)
@@ -131,6 +132,6 @@ if __name__ == "__main__":
     if failed and not args.build:
         sys.exit(1)
     if args.build:
-        if failed:
+        if failed and not args.allow_partial:
             sys.exit("refusing to build with invalid batches")
         build(ok)

@@ -314,7 +314,23 @@ viz/       index.html (reads data.js) · data.js (generated — never hand-edit)
 
 ---
 
-## 10. Status & next (updated 2026-07-21)
+## 10. Status & next (updated 2026-07-22)
+
+**Addendum 2026-07-22 — Singapore at full weight, Russia under construction.** The
+HistorySG sweep: 567-article catalog (the ~283 estimate was an undercount), 516
+fetched, 32 units, +231 events → **SG 325**, mined to parity in the same pass.
+Audits: ~40 restorations, the 4-class fabrication taxonomy (outside-knowledge /
+cross-article bleed / null-quote fill / quote-laundering incl. a subject-swap that
+passed shingle at 91%), undercoverage-restoration now a standing Tier-3 duty for
+encyclopedia-bundle lanes. Russia: 35 prefix units audited (166 events; 4
+fabrications killed; russian-revolution finally answered by its home lane), the
+truncation bug diagnosed and pass-2-refetched (1,519 articles), core curation
+183 articles → 88 supplement units drafting. Tooling hardened: in-python
+--max-wall (the SSE-keepalive/timeout saga, FIELD-NOTES 2026-07-22),
+prep stale-output clearing, viz --exclude for mid-construction lanes,
+health-probe-the-generation-path rule.
+
+Superseded header — ## 10. Status & next (updated 2026-07-21)
 
 **Twelve lanes. 2,866 events. Singapore lands in garden-city green — the first lane
 born under the mining-parity gate — and the mining layer catches up with the whole

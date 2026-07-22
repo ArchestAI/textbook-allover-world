@@ -1,0 +1,418 @@
+{
+ "_note": "LLM-DRAFT extraction by minimax/minimax-m3; mechanically validated (quotes verbatim, vocab, schema). PENDING semantic audit before status 'verified'.",
+ "extractor": {
+  "provider": "minimax",
+  "model": "minimax-m3",
+  "attempts": [
+   {
+    "round": 0,
+    "usage": {
+     "total_tokens": 40361,
+     "total_characters": 0,
+     "prompt_tokens": 16258,
+     "completion_tokens": 24103
+    },
+    "secs": 369.1,
+    "problems": []
+   }
+  ]
+ },
+ "events": [
+  {
+   "id": "sg-eunos-municipal-commissioner",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Mohd Eunos bin Abdullah becomes the first Malay municipal commissioner of Singapore",
+    "local": ""
+   },
+   "date": {
+    "start": 1921,
+    "end": 1933,
+    "precision": "month",
+    "display": "21 December 1921 – 12 December 1933"
+   },
+   "location": [
+    "Singapore (Municipal Commission)"
+   ],
+   "actors": [
+    "Mohd Eunos bin Abdullah",
+    "Governor Laurence Nunns Guillemard"
+   ],
+   "summary_as_taught": "On 21 December 1921, the Singapore Free Press reported the nomination of Mohd Eunos bin Abdullah as a municipal commissioner — the first Malay appointed to the body overseeing local urban affairs. He took his seat at the Commission's ordinary meeting on 30 January 1922. The chapter follows him across the decade: editor of Malay newspapers, justice of the peace, in 1924 the first Malay unofficial member of the Straits Settlements Legislative Council, in 1926 founding president of the Singapore Malay Union (KMS). The arc then turns: by the August 1932 monthly meeting he had resigned, accused of abusing his public office by being heavily in arrears to the Municipal Fund. He died on 12 December 1933.",
+   "quote": {
+    "text": "the first Malay to be appointed a member of the Municipal Commission in Singapore, which was the governing body overseeing local urban affairs at the time.",
+    "translation_en": "",
+    "locator": "Mohd Eunos bin Abdullah is appointed municipal commissioner — https://www.nlb.gov.sg/main/article-detail?cmsuuid=4eaa79dd-74ae-43b3-9ffa-d8953e842b3d"
+   },
+   "themes": [
+    "state-building",
+    "popular-sovereignty"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter uses Eunos as both opener and emotional pivot of the interwar section — the historic first gives him canonical weight, but his fall from the Commission in 1932 is told without concealment. The chapter also calls him 'the father of Malay journalism' even while later attributing that title to Abdul Rahim Kajai in the Warta Malaya article — a tension the unit does not resolve.",
+   "source": {
+    "title": "Mohd Eunos bin Abdullah is appointed municipal commissioner",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general reference",
+    "url": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=4eaa79dd-74ae-43b3-9ffa-d8953e842b3d",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-indian-merchants-association-1924",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Indian Merchants' Association: uniting a heterogeneous minority",
+    "local": ""
+   },
+   "date": {
+    "start": 1924,
+    "precision": "month",
+    "display": "December 1924"
+   },
+   "location": [
+    "Singapore"
+   ],
+   "actors": [
+    "Bhujangilal Mehta (founder)",
+    "Rajabali Jumabhoy (pioneer)"
+   ],
+   "summary_as_taught": "The Indian Merchants' Association was founded by Bhujangilal Mehta in December 1924 to unite a small, heterogeneous minority — Indian businessmen were 'too much steeped in their own personal concerns' and 'vying with each other in disposing off their particular merchandise.' With 35 mostly Bombay traders at the start, the body fought the Straits Shipping Conferences' shipping monopoly, participated in the Trade Commission of enquiry appointed on 18 February 1933, and by September 1935 — under Rajabali Jumabhoy's efforts — was transformed into the Indian Chamber of Commerce.",
+   "quote": {
+    "text": "too much steeped in their own personal concerns",
+    "translation_en": "",
+    "locator": "The Indian Merchants' Association is formed — https://www.nlb.gov.sg/main/article-detail?cmsuuid=1d070d90-2a23-4e62-a90e-faa0eabdd3b0"
+   },
+   "themes": [
+    "state-building"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The chapter's framing is unusually candid about the Indian business community's lack of cohesion — calling them 'a heterogeneous group' that 'refrained from joining' the association because they were 'not willing to pay the subscription fee unless membership brought them immediate benefits.' The IMA's early weakness is taught as part of its origin story.",
+   "source": {
+    "title": "The Indian Merchants' Association is formed",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general reference",
+    "url": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=1d070d90-2a23-4e62-a90e-faa0eabdd3b0",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-xin-ke-first-film",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Xin Ke: Singapore's first locally produced feature film",
+    "local": "新客"
+   },
+   "date": {
+    "start": 1926,
+    "end": 1927,
+    "precision": "month",
+    "display": "12 September 1926 – 4 March 1927"
+   },
+   "location": [
+    "12 Pekin Street, Singapore (office)",
+    "58 Meyer Road, Katong (studio)",
+    "Singapore Botanic Gardens (filming)",
+    "Johor Sultan's palace and rubber plantations",
+    "Victoria Theatre, Singapore (premiere)"
+   ],
+   "actors": [
+    "Liu Beijin (Low Poey Kim), producer",
+    "Guo Chaowen, director and cinematographer",
+    "Chinese Consul Chen Chang-le"
+   ],
+   "summary_as_taught": "Xin Ke [新客, 'The New Immigrant'], produced by Nanyang Low Poey Kim Motion Picture Co. in 1926 and 1927, is believed to be Singapore's first feature fiction film. Liu Beijin, of Fujian origins, who spent his formative years in China before returning to Muar, conceived the melodrama about a newly arrived Chinese in Singapore after witnessing Shanghai's booming film industry and the 'negative misjudgements of being an overseas Chinese.' Auditions began on 12 September 1926 from over 100 candidates; production wrapped in February 1927; the public test screening at Victoria Theatre on 4 March 1927 filled the hall, but stopped at reel six while the British censors held the last three reels — possibly because director Guo had filmed the aftermath of the 30 May 1925 Shanghai massacre. The chapter notes: 'Xin Ke remains unique because many local films that were subsequently produced were in Malay. It would be almost two decades later before a major production in Chinese was produced in Singapore.'",
+   "quote": {
+    "text": "Xin Ke remains unique because many local films that were subsequently produced were in Malay.",
+    "translation_en": "",
+    "locator": "Xin Ke – Singapore's first locally produced film — https://www.nlb.gov.sg/main/article-detail?cmsuuid=044ff8a3-97cf-46ae-9c8b-1df88b0e89af"
+   },
+   "themes": [],
+   "emphasis": 4,
+   "framing_notes": "The chapter treats Xin Ke as a one-off pioneer moment: a Chinese-language feature that closed off a tradition, with most subsequent local production in Malay for nearly two decades. The censorship reference — reels withheld, possibly because of the 30 May 1925 Shanghai massacre footage — is left as suggestive rather than confirmed. The original reels are no longer extant.",
+   "source": {
+    "title": "Xin Ke – Singapore's first locally produced film",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general reference",
+    "url": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=044ff8a3-97cf-46ae-9c8b-1df88b0e89af",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-kms-formed-1926",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Singapore Malay Union (KMS): the first political Malay association",
+    "local": "Kesatuan Melayu Singapura"
+   },
+   "date": {
+    "start": 1926,
+    "end": 1929,
+    "precision": "month",
+    "display": "14 May 1926 – 1929 (Kampung Melayu founded)"
+   },
+   "location": [
+    "Singapore"
+   ],
+   "actors": [
+    "Mohammad Eunos bin Abdullah (first president)",
+    "English-educated Malay journalists, government officials, merchants"
+   ],
+   "summary_as_taught": "The first political Malay association in Singapore, Kesatuan Melayu Singapura (KMS), was established on 14 May 1926 with Mohammad Eunos Abdullah as president. Formed as a source of organised support for Eunos after his 1924 appointment to the Straits Settlements Legislative Council, its leaders were English-educated Malay journalists, government officials, merchants, and persons of traditional, secular and religious standing. The chapter marks the formation as 'a turning point in the political attitudes of the Malays.' Its earliest and most notable achievement was the establishment of the Jalan Eunos Malay Settlement (Kampung Melayu) in 1929. KMS was a forerunner to post-war Malay parties, in particular the United Malays National Organisation (UMNO) in Malaysia.",
+   "quote": {
+    "text": "The birth of KMS marked \"a turning point in the political attitudes of the Malays\"",
+    "translation_en": "",
+    "locator": "Singapore Malay Union is formed — https://www.nlb.gov.sg/main/article-detail?cmsuuid=66c886d1-943a-4219-98df-1ae7f081afb1"
+   },
+   "themes": [
+    "popular-sovereignty",
+    "state-building"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter treats KMS as the seedbed of organised Malay politics in Singapore and a precursor to UMNO in Malaya — a continuity claim that quietly links Singapore's Malay political history to the eventual Malaysian political mainstream.",
+   "source": {
+    "title": "Singapore Malay Union is formed",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general reference",
+    "url": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=66c886d1-943a-4219-98df-1ae7f081afb1",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-immigration-restriction-1928",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Immigration Restriction Ordinance: ending free immigration to Malaya and Singapore",
+    "local": ""
+   },
+   "date": {
+    "start": 1928,
+    "precision": "month",
+    "display": "7 May 1928 (first enforced 1 August 1930)"
+   },
+   "location": [
+    "Straits Settlements (Singapore, Penang, Malacca)"
+   ],
+   "actors": [
+    "British colonial government"
+   ],
+   "summary_as_taught": "The Immigration Restriction Ordinance, passed on 7 May 1928, ended free immigration in Malaya and Singapore, empowering the colonial government to impose quotas whenever immigrant inflows threatened unemployment, overcrowding, or public interest. The government's underlying anxiety was that a slump in rubber and tin could turn Singapore into 'a filter bed to intercept and retain very undesirable elements.' First enforced during the Great Depression with a monthly quota of 6,016 adult Chinese male immigrants from 1 August 1930, the Ordinance reduced inflows but was replaced by the more invasive Aliens Ordinance of 1933. The quota system continued until the outbreak of World War II in December 1941.",
+   "quote": {
+    "text": "a filter bed to intercept and retain very undesirable elements.",
+    "translation_en": "",
+    "locator": "Immigration Restriction Ordinance is passed — https://www.nlb.gov.sg/main/article-detail?cmsuuid=ba3578bf-79d5-4e15-8185-30c62d321daa"
+   },
+   "themes": [
+    "immigrant-exclusion"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter quotes the colonial government's own dehumanising framing of unwanted migrants without commentary — letting 'a filter bed to intercept and retain very undesirable elements' stand as a record of how restriction was justified. The Ordinance is taught as institutional infrastructure that survived into the Aliens Ordinance of 1933 and continued through World War II.",
+   "source": {
+    "title": "Immigration Restriction Ordinance is passed",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general reference",
+    "url": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=ba3578bf-79d5-4e15-8185-30c62d321daa",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-warta-malaya-golden-age",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Warta Malaya and the golden age of the Malay press",
+    "local": "Warta Malaya"
+   },
+   "date": {
+    "start": 1930,
+    "precision": "month",
+    "display": "1 January 1930"
+   },
+   "location": [
+    "Singapore"
+   ],
+   "actors": [
+    "Syed Hussain bin Ali Alsagoff (publisher)",
+    "Syed Abdullah (co-publisher)",
+    "Sharifah Shaikhak (co-publisher)",
+    "Onn bin Ja'afar (first editor)",
+    "Abdul Rahim Kajai (journalist)",
+    "Yusof bin Ishak (journalist)",
+    "Ibrahim Yaacob (1941 purchaser)"
+   ],
+   "summary_as_taught": "The 1930s are remembered as 'the golden age of the Malay press and Malay journalism in Singapore.' Warta Malaya ('The Malaya Times'), first published on 1 January 1930 by Warta Malaya Press Ltd — a subsidiary of Anglo-Asiatic Press founded in 1929 by three Arabs (the Alsagoff brothers Syed Hussain and Syed Abdullah, and their cousin Sharifah Shaikhak) — became one of the more successful daily newspapers of the decade. Written in Jawi script and aimed to make Malays 'aware of what is taking place' in the world, it trained a generation that included Onn bin Ja'afar (first editor and future UMNO founder) and Yusof bin Ishak (future Singapore Yang di-Pertuan Negara). In April 1941 Ibrahim Yaacob, leader of the Kesatuan Melayu Muda, bought the paper with Japanese funds for anti-British cover; it ceased publication on 14 August 1942 under Japanese management.",
+   "quote": {
+    "text": "to make Malays \"aware of what is taking place\" in the world",
+    "translation_en": "",
+    "locator": "First issue of Warta Malaya (1930–1942) is published — https://www.nlb.gov.sg/main/article-detail?cmsuuid=5dc9a0c8-3ce3-46ac-bfa6-e1672593bf8d"
+   },
+   "themes": [
+    "word-power",
+    "knowledge-quest"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter tells the paper's trajectory in one arc: Malay cultural awakening → nationalist hijack → wartime collapse. Naming Onn Ja'afar and Yusof bin Ishak as alumni lets the article quietly trace a lineage from 1930s Malay journalism to the political class of independent Singapore and Malaysia — a small but pointed editorial choice.",
+   "source": {
+    "title": "First issue of Warta Malaya (1930–1942) is published",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general reference",
+    "url": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=5dc9a0c8-3ce3-46ac-bfa6-e1672593bf8d",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-japanese-fishing-restrictions-1937",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "British restrict Japanese fishing in Singapore",
+    "local": ""
+   },
+   "date": {
+    "start": 1937,
+    "end": 1939,
+    "precision": "year",
+    "display": "Restrictions imposed from February 1937 (harsher after the Sino-Japanese War); Japanese fishermen in Singapore fell from 1,400 to 900, 1938-1939"
+   },
+   "location": [
+    "Singapore; Malayan ports"
+   ],
+   "actors": [
+    "British colonial government",
+    "Okinawan/Japanese fishermen in Singapore",
+    "Chinese fishmongers in Malaya (boycott)"
+   ],
+   "summary_as_taught": "Since 1921, Okinawan fishermen immigrating to Singapore had come to dominate the colony's fishing industry through advanced off-shore methods: by 1938 some 1,500 Japanese fishermen — nearly half of Singapore's Japanese population — landed 50 percent of the island's fish haul, worth about a million dollars a year. Their concentration in Malayan ports alarmed the British, for whom Malaya was a key Far East naval station; from February 1937 the colonial government restricted new fishing licences and let old ones lapse, tightening further after the Sino-Japanese War broke out, while Chinese fishmongers boycotted Japanese-caught fish. Unemployment followed and the Japanese fishing population in Singapore fell from 1,400 to 900 between 1938 and 1939. The colonial government publicly denied any anti-Japanese intent, framing the measures as protecting local fishing grounds — though it had suspected Japanese fishing boats of gathering military intelligence since the 1920s, a suspicion the chapter itself says was 'rarely, if ever, uncovered', with negligible bearing on Singapore's fall in February 1942.",
+   "quote": {
+    "text": "allegations of Japanese espionage were rarely, if ever, uncovered and its impact on events that led to the capture of Singapore by the Japanese in February 1942 is negligible.",
+    "translation_en": "",
+    "locator": "British restrict Japanese fishing in Singapore — https://www.nlb.gov.sg/main/article-detail?cmsuuid=82be0a34-1076-4735-9aa7-19358dfa4bfe"
+   },
+   "themes": [
+    "critical-eye"
+   ],
+   "emphasis": 4,
+   "framing_notes": "An unusually self-qualifying article for a government encyclopedia: having laid out the British case for suspecting Japanese fishermen of espionage, the chapter itself concludes the suspicion was rarely substantiated and had negligible bearing on the actual fall of Singapore — undercutting rather than reinforcing the security narrative it just presented. The Chinese boycott of Japanese fish is recorded as a parallel, community-driven front alongside the state's licence restrictions. Not narrated in the drafter's original selection; restored here as the chapter's clearest pre-war foreshadowing of 1942.",
+   "alignment": {
+    "also": ["wwii"]
+   },
+   "source": {
+    "title": "Interwar Colonial Institutions (1921-1932): municipal politics, the Malay press and film, education reports",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general reference",
+    "url": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=82be0a34-1076-4735-9aa7-19358dfa4bfe",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-nanyang-girls-high-school",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Nanyang Girls' High School is established",
+    "local": ""
+   },
+   "date": {
+    "start": 1910,
+    "end": 1931,
+    "precision": "year",
+    "display": "Origins traced to Sun Yat-sen's July 1910 visit; founded 15 August 1917 as Nanyang Girls' School; renamed Nanyang Girls' High School in 1931"
+   },
+   "location": [
+    "Dhoby Ghaut (founding site); Sophia Hill/Mount Sophia (from 1919); King's Road (from 1931), Singapore"
+   ],
+   "actors": [
+    "Sun Yat-sen (inspiration for the school)",
+    "Chinese United League, Singapore branch",
+    "Teo Eng Hock, Chuang Hee Tsuan, Tan Chor Lam (founding members)",
+    "Mdm Yu Pei Gao (first principal)",
+    "Mdm Liew Yuen Sien (principal, 1927-1966)"
+   ],
+   "summary_as_taught": "The school's origins are traced to Chinese revolutionary leader Sun Yat-sen's July 1910 visit to Singapore, when he urged the local Chinese United League to promote education among Chinese women so that they could become active participants in China's revolutionary movement. Members duly organised a girls' school, established as Nanyang Girls' School on 15 August 1917 with about 100 students at Dhoby Ghaut, funded by Chinese merchants including Teo Eng Hock and Tan Chor Lam. After founding principal Yu Pei Gao left in 1921, the school endured a six-year leadership crisis — seven principals, financial difficulty, disputes between principals and teachers — until Liew Yuen Sien became principal in 1927 and made educating women, including funding the studies of married women, her central purpose. The school was renamed Singapore Nanyang Girls' Secondary School in mid-1930 and Nanyang Girls' High School in 1931, differentiating it from its primary section; Liew led it for 40 years, and by 1946 it was one of the largest Chinese schools in Singapore with about 1,400 students.",
+   "quote": {
+    "text": "He wanted to empower the women so that they could become active participants in the ongoing revolutionary movement in China.",
+    "translation_en": "",
+    "locator": "Nanyang Girls' High School is established — https://www.nlb.gov.sg/main/article-detail?cmsuuid=5c180c93-6130-468c-8655-099164184a34"
+   },
+   "themes": [
+    "women-rising"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The school's founding story ties Singapore's Chinese community directly to Sun Yat-sen and the Chinese revolutionary movement — women's education framed explicitly as instrumental to revolutionary participation, not simply as a civic good in itself. The chapter is candid about the school's near-collapse (seven principals in six years) before crediting one woman, Liew Yuen Sien, with both the rescue and a 40-year stewardship — an unusually personalised institutional-history arc. Not narrated in the drafter's original selection; restored here as a distinctive women's-education/diaspora-revolution thread paralleling Tao Nan School's community-founding story.",
+   "source": {
+    "title": "Interwar Colonial Institutions (1921-1932): municipal politics, the Malay press and film, education reports",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general reference",
+    "url": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=5c180c93-6130-468c-8655-099164184a34",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-ocbc-incorporated-1932",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Oversea-Chinese Banking Corporation is incorporated",
+    "local": ""
+   },
+   "date": {
+    "start": 1932,
+    "end": 1945,
+    "precision": "year",
+    "display": "Incorporated 31 October 1932; began operations February 1933; head office relocated to Bombay during the Japanese Occupation, re-registered in Singapore after the war"
+   },
+   "location": [
+    "Singapore (incorporated); Bombay, India (wartime head office)"
+   ],
+   "actors": [
+    "Lee Kong Chian (chairman, 1938-1964)",
+    "Lee Choon Seng (acting chairman during the Japanese Occupation)",
+    "Tan Chin Tuan (chairman and managing director, 1966-1983)"
+   ],
+   "summary_as_taught": "On 31 October 1932, during the Great Depression, the Oversea-Chinese Banking Corporation (OCBC) was incorporated through the merger of three Hokkien banks — the Chinese Commercial Bank (1912), Ho Hong Bank (1917) and Oversea-Chinese Bank (1919). By the time it began operations in February 1933, OCBC was already one of the strongest local banks in the Straits Settlements. Under chairman Lee Kong Chian and, during the Japanese Occupation, acting chairman Lee Choon Seng, OCBC survived the war years by relocating its head office to Bombay, India, before re-registering in Singapore once the war ended — its total assets, worth just $151 million at the end of World War II, would grow to over $7 billion by the end of 1981. The bank went on to pioneer local banking innovations (the 1948 night safe system, a 1958 mobile 'bank on wheels' service) and became one of the few foreign banks operating branches in China during the 1950s.",
+   "quote": {
+    "text": "the bank's head office was transferred to Bombay, India, before being re-registered in Singapore after the war.",
+    "translation_en": "",
+    "locator": "Oversea-Chinese Banking Corporation is incorporated — https://www.nlb.gov.sg/main/article-detail?cmsuuid=60688ba6-4e53-4945-9e48-9759eb4e01f0"
+   },
+   "themes": [
+    "builders"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The article frames OCBC's 1932 merger-in-crisis (three Hokkien banks combining during the Great Depression) as the origin of what becomes one of Singapore's largest banks; the Japanese Occupation section is handled with corporate matter-of-factness — a head office relocated to Bombay, a chairman-title carried by an 'acting' officer during the war — rather than dramatised as survival-against-odds. The $151-million-to-$7-billion postwar figure is the article's own quiet measure of recovery. Not narrated in the drafter's original selection (unit 1's Ho Hong Bank event covers the same 1932 merger from the pre-merger side); restored here for its distinct wartime-survival content.",
+   "alignment": {
+    "also": ["wwii", "great-depression"]
+   },
+   "source": {
+    "title": "Interwar Colonial Institutions (1921-1932): municipal politics, the Malay press and film, education reports",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general reference",
+    "url": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=60688ba6-4e53-4945-9e48-9759eb4e01f0",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  }
+ ]
+}

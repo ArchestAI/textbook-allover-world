@@ -1,0 +1,295 @@
+{
+ "_note": "LLM-DRAFT extraction by minimax/minimax-m3; mechanically validated (quotes verbatim, vocab, schema). PENDING semantic audit before status 'verified'.",
+ "extractor": {
+  "provider": "minimax",
+  "model": "minimax-m3",
+  "attempts": [
+   {
+    "round": 0,
+    "usage": {
+     "total_tokens": 36123,
+     "total_characters": 0,
+     "prompt_tokens": 16456,
+     "completion_tokens": 19667,
+     "completion_tokens_details": {
+      "reasoning_tokens": 15951
+     },
+     "prompt_tokens_details": {
+      "cached_tokens": 128
+     }
+    },
+    "secs": 200.9,
+    "problems": []
+   }
+  ]
+ },
+ "events": [
+  {
+   "id": "sg-tao-nan-school",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Tao Nan School is established",
+    "local": ""
+   },
+   "date": {
+    "start": 1906,
+    "end": 1916,
+    "precision": "year",
+    "display": "Founded 18 November 1906; new Armenian Street building completed March 1912; switched to Mandarin medium in 1916"
+   },
+   "location": [
+    "Siam House, North Bridge Road (opposite St Andrew's Cathedral); 39 Armenian Street (today's Peranakan Museum), Singapore"
+   ],
+   "actors": [
+    "Hokkien Huay Kuan (clan association)",
+    "Tan Boo Liat (community leader who first raised the idea)",
+    "Lee Cheng Yen",
+    "Lim Kim Pong",
+    "Tan Kah Kee",
+    "Oei Tiong Ham (sugar tycoon, $10,000 donor for the new building)",
+    "Chen Baochen (tutor of China's last emperor Puyi, credited with naming the school)"
+   ],
+   "summary_as_taught": "On 18 November 1906, the Hokkien Huay Kuan opened Tao Nan School, a modern school for Hokkien children, with 90 pupils at Siam House opposite St Andrew's Cathedral. Funded by the Hokkien community — Tan Kah Kee among the donors — and named by Chen Baochen, tutor of China's last emperor, the school taught the Confucian classics alongside history, geography, Mandarin and three hours of physical education weekly. By 1909 it was already the first Chinese school in Singapore to admit children from other dialect groups; by 1910 enrolment had risen to 308; and in 1916 it became the first modern Chinese school in the Straits Settlements to use Mandarin as its medium of instruction.",
+   "quote": {
+    "text": "In 1909, Tao Nan School started admitting non-Hokkien children and became the first Chinese school in Singapore to welcome pupils from different dialect groups.",
+    "translation_en": "",
+    "locator": "Tao Nan School is established — https://www.nlb.gov.sg/main/article-detail?cmsuuid=78f918d5-086b-49ea-afea-2d2981fdfdd2"
+   },
+   "themes": [
+    "builders"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Taught as a community-built institution: the school's money comes from the Hokkien diaspora, its name from a Qing-era tutor of the last emperor, its building (today the Peranakan Museum) financed partly by Oei Tiong Ham. Notable framings: the school is presented as already cosmopolitan in 1909 (admitting non-Hokkien pupils) and as forerunner of Mandarin-medium modern education in 1916 — early markers of the Straits-born Chinese identity that becomes modern Singapore. The chapter's stress is on Hokkien self-organisation rather than on government provision.",
+   "source": {
+    "title": "Edwardian Colonial Institutions (1906-1919): madrasahs, banks, the Johor-Singapore Causeway",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1819-1945",
+    "kind": "government-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-madrasah-al-iqbal",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Madrasah Al-Iqbal Al-Islamiah is officially opened",
+    "local": ""
+   },
+   "date": {
+    "start": 1908,
+    "end": 1909,
+    "precision": "year",
+    "display": "4 February 1908; closed and relocated to Riau within 18 months"
+   },
+   "location": [
+    "107 Selegie Road, Singapore (later renamed Ahmadiah School in Riau)"
+   ],
+   "actors": [
+    "Syed Syeikh bin Ahmad Al-Hadi (founder, Malay journalist)",
+    "kaum muda ('young faction' reformists)",
+    "kaum tua ('old faction' traditionalists)",
+    "Muhammad Abduh and the Al-Manar Circle (Cairo reformists who inspired Syed Syeikh)"
+   ],
+   "summary_as_taught": "On 4 February 1908, the reformist writer Syed Syeikh bin Ahmad Al-Hadi — born in Malacca, raised in Pulau Penyengat (Riau), shaped by travels to Mecca, Egypt and the Levant — opened Singapore's first reformist Islamic school at 107 Selegie Road. Backed by the ideas of Cairo's Muhammad Abduh and the Al-Manar Circle, the kaum muda ('young faction') rejected the rote-memorisation pondok method and taught Islam through 'rational and intelligent re-interpretation' of the Quran and Hadith, alongside secular subjects such as history, English and town planning. Within 18 months the school was forced to close and relocate to Riau: the fees were too high (300 Straits dollars a year for boarders), and the religious traditionalists of the kaum tua, for whom teaching English in a religious school was profane, would not accept it. The reformist vision, however, lived on in the schools that followed throughout Malaya.",
+   "quote": {
+    "text": "open to changes, accepted modernity and 'Western' ideas that were not against Islamic teachings",
+    "translation_en": "",
+    "locator": "Madrasah Al-Iqbal Al-Islamiah is officially opened — https://www.nlb.gov.sg/main/article-detail?cmsuuid=42aa5f1c-ea77-4a6e-82c3-0d7db30e5fe3"
+   },
+   "themes": [
+    "reform"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter's emotional peak: an idealistic reformist project that collapses within 18 months under the joint weight of cost and traditionalist rejection. Notable transnational framing — Syed Syeikh's reformism is traced to Cairo's Abduh and the Al-Manar Circle, with travels through Mecca, Egypt and the Levant, positioning Singapore's Muslim modernity as part of a wider Islamic world. The article names both sides: the reformists' vision and the kaum tua's resistance. The school's failure is recorded without softening, but its legacy as 'forerunner of other reformist schools' is preserved. The companion article on Madrasah As-Sibyan (Bussorah Street) complicates the story by noting earlier pondok schools and a still-debated 'first madrasah' claim.",
+   "source": {
+    "title": "Edwardian Colonial Institutions (1906-1919): madrasahs, banks, the Johor-Singapore Causeway",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1819-1945",
+    "kind": "government-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-arthur-young-governor",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Arthur Young begins his term as Governor of the Straits Settlements",
+    "local": ""
+   },
+   "date": {
+    "start": 1911,
+    "end": 1919,
+    "precision": "year",
+    "display": "Arrived 2 September 1911; retired August 1919 (longest-serving governor of the Straits Settlements)"
+   },
+   "location": [
+    "Singapore; the Straits Settlements and Federated Malay States"
+   ],
+   "actors": [
+    "Arthur Henderson Young (governor)",
+    "Lady Evelyn Young",
+    "John Anderson (predecessor)",
+    "Laurence Nunns Guillemard (successor)"
+   ],
+   "summary_as_taught": "On 2 September 1911, Arthur Henderson Young — late of Cyprus, then Colonial Secretary of the Straits Settlements and of the Federated Malay States — arrived in Singapore with his wife Lady Evelyn to take over from John Anderson, and would become the longest-serving governor when he retired in August 1919. His tenure was tested by the 1911 Chinese republican revolution's fallout in the local Chinese community, the 1919 May Fourth Movement riots, and the February 1915 Indian mutiny while Britain was at war in Europe. He is credited with completing King's Dock (1913) at Keppel Harbour and Empire Dock (1917) at Tanjong Pagar, opening the Peirce Reservoir in March 1912, and presiding over Singapore's 1919 centenary celebrations.",
+   "quote": {
+    "text": "He had been the longest serving governor when he retired from the post in August 1919.",
+    "translation_en": "",
+    "locator": "Arthur Young starts his term as governor — https://www.nlb.gov.sg/main/article-detail?cmsuuid=cf13887e-5d1e-43e1-b7a4-4894ddf3af40"
+   },
+   "themes": [],
+   "emphasis": 3,
+   "framing_notes": "Framed as the longest-serving governor and a record of public works; the article pivots quickly from his Cyprus background to the municipal and imperial pressures of his Singapore years. The 1915 Indian mutiny and 1919 May Fourth riots are noted as defining tests, but the chapter's emphasis is administrative continuity and infrastructure rather than political rupture. Centenary (1919) ties him to the Raffles origin story carried forward in the Firmstone article. Two ripple-effect world events are named only as domestic-unrest tests of his administration, not narrated in their own right: the 1911 Xinhai Revolution's effect on Singapore's Chinese community, and the 1919 May Fourth riots reaching Singapore and Malaya.",
+   "alignment": {
+    "also": [
+     "xinhai-1911",
+     "may-fourth-1919"
+    ]
+   },
+   "source": {
+    "title": "Edwardian Colonial Institutions (1906-1919): madrasahs, banks, the Johor-Singapore Causeway",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1819-1945",
+    "kind": "government-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-ho-hong-bank",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Ho Hong Bank is registered",
+    "local": ""
+   },
+   "date": {
+    "start": 1917,
+    "end": 1932,
+    "precision": "year",
+    "display": "Registered 15 January 1917; merged into OCBC 31 October 1932"
+   },
+   "location": [
+    "Raffles Chambers, Singapore"
+   ],
+   "actors": [
+    "Lim Peng Siang (founder, owner of Ho Hong Company)",
+    "Lim Boon Keng",
+    "Seow Poh Leng",
+    "Lee Choon Guan (rubber and tin pioneer)",
+    "Tan Cheng Lock"
+   ],
+   "summary_as_taught": "On 15 January 1917, the second Hokkien bank — Ho Hong Bank, founded by shipping-and-manufacturing magnate Lim Peng Siang with Lim Boon Keng and Seow Poh Leng — was registered with a paid-up capital of $1.75 million. Backed by rubber-and-tin pioneer Lee Choon Guan and fellow investor Tan Cheng Lock, it became the first Chinese institution in Singapore to go global, opening branches across Malaya, in Burma, Batavia and China, and adding agencies from Hong Kong to London, Paris, New York, Madrid and Amsterdam. By 1921 it was the largest bank in Singapore by capital and branches — until the September 1931 devaluation of the pound sterling broke its foreign-exchange business, and the slump and Great Depression forced its 1932 merger with the Chinese Commercial Bank and Oversea-Chinese Bank to form the Oversea-Chinese Banking Corporation (OCBC).",
+   "quote": {
+    "text": "The Ho Hong Bank became the first Chinese institution in Singapore to go global, opening branches all over Malaya, as well as in Burma, Batavia and China.",
+    "translation_en": "",
+    "locator": "Ho Hong Bank is registered — https://www.nlb.gov.sg/main/article-detail?cmsuuid=68083a25-0419-4901-895d-aa190e3dfc4e"
+   },
+   "themes": [
+    "builders"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Article frames the Hokkien banks as 'financiers of the rich' whose capital came from rubber, but also as the vehicles that 'encouraged the spread of banking habits among the Chinese in Singapore' — recovering a common-life reading. The article is unusually long-form for this chapter, tying the bank's global reach to the eventual 1932 merger that becomes OCBC. Three of the chapter's articles (Chinese Commercial Bank, Ho Hong, Oversea-Chinese Bank) point toward OCBC; this one carries the global arc.",
+   "alignment": {
+    "also": [
+     "great-depression"
+    ]
+   },
+   "source": {
+    "title": "Edwardian Colonial Institutions (1906-1919): madrasahs, banks, the Johor-Singapore Causeway",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1819-1945",
+    "kind": "government-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-firmstone-report",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Firmstone Report recommends a college for higher education",
+    "local": ""
+   },
+   "date": {
+    "start": 1918,
+    "end": 1919,
+    "precision": "year",
+    "display": "Committee appointed 9 October 1918; report submitted 10 March 1919"
+   },
+   "location": [
+    "Singapore"
+   ],
+   "actors": [
+    "W. H. Firmstone (Director of Education)",
+    "committee of prominent residents and educationists",
+    "Straits Settlements government"
+   ],
+   "summary_as_taught": "On 9 October 1918 a committee of prominent residents and educationists, headed by Director of Education W. H. Firmstone, was appointed to plan higher education ahead of a future Singapore university. The Firmstone Report, submitted on 10 March 1919, recommended a college to be called Raffles College — also a centenary memorial to Stamford Raffles' 1819 founding of Singapore. The college was to be affiliated to the University of London, with students in hostels run by the College Council and women admitted on equal terms with men; it would ultimately be the nucleus of a Singapore university that absorbed the King Edward VII Medical School. The government pledged $1,000,000 for construction and $50,000 a year on condition that $2,000,000 be raised privately — the money was soon found, and Raffles College was incorporated in 1922 and opened in 1929.",
+   "quote": {
+    "text": "In addition, women should be admitted to the college on equal terms with men.",
+    "translation_en": "",
+    "locator": "Firmstone Report on scheme for higher education in Singapore — https://www.nlb.gov.sg/main/article-detail?cmsuuid=68a7950d-2075-4f5b-b1b4-1588a69adbbe"
+   },
+   "themes": [],
+   "emphasis": 4,
+   "framing_notes": "An unusually forward-looking article for a colonial source: it states as a matter of policy that women should be admitted on equal terms. The college is double-coded as both a higher-education institution and a Raffles centenary memorial — the same 1919 centenary celebrated under Arthur Young's governorship. The report's subsequent reshaping by colonial funding conditions ($2m private subscription required) is mentioned factually but not framed as compromise. Article is the bridge from the Edwardian period into the interwar university-building of the 1920s.",
+   "source": {
+    "title": "Edwardian Colonial Institutions (1906-1919): madrasahs, banks, the Johor-Singapore Causeway",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1819-1945",
+    "kind": "government-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-johor-singapore-causeway",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Construction of the Singapore-Johor Causeway begins",
+    "local": ""
+   },
+   "date": {
+    "start": 1919,
+    "end": 1924,
+    "precision": "year",
+    "display": "Construction began August 1919; opened to trains 17 September 1923; completed 11 June 1924"
+   },
+   "location": [
+    "Woodlands, Singapore – Johor Bahru, across the Straits of Johor"
+   ],
+   "actors": [
+    "W. Eyre Kenny (FMS Director of Public Works)",
+    "Topham, Jones & Railton (contractor)",
+    "Laurence Nunns Guillemard (Governor of the Straits Settlements, who opened it)"
+   ],
+   "summary_as_taught": "FMS Director of Public Works W. Eyre Kenny proposed a causeway rather than a bridge in 1917 (the soft clay soil and the granite available at Pulau Ubin and Bukit Timah made a causeway foundation easier); construction began in August 1919, once Topham, Jones & Railton was awarded the contract, on the Singapore-Johor Causeway — the largest project in Malaya at the time, requiring over 2,000 workers and 1.5 million cubic yards of stone quarried at Bukit Timah and Pulau Ubin. It was completed on 11 June 1924, three months ahead of schedule, having already opened to trains in September 1923 and to passengers in October 1923. The official opening ceremony, held in Johor Bahru on 28 June 1924, was a grand military event attended by more than 300 guests; afterwards, a convoy of motorcars conveyed the governor, the sultan of Johor, British officials and Malay rulers across the Causeway into Singapore.",
+   "quote": {
+    "text": "In total, the Causeway required the labour of over 2,000 workers and millions of tons of building materials, including 1.5 million cubic yards (1,146,832 cu m) of stone quarried at Bukit Timah and Pulau Ubin.",
+    "translation_en": "",
+    "locator": "Singapore-Johor Causeway opens — https://www.nlb.gov.sg/main/article-detail?cmsuuid=4aee3cb2-e472-4fa6-987a-2aeedf0d101f"
+   },
+   "themes": [
+    "builders"
+   ],
+   "emphasis": 5,
+   "framing_notes": "Framed as a record of scale: largest in Malaya, three months ahead of schedule, opened with military pageantry and a cross-border motorcade of governor, sultan and Malay rulers. The chapter's institutional sweep culminates in a piece of physical infrastructure that would, for the next century, define the causeway — and the relationship between Singapore and the peninsula. The decision to build a causeway rather than a bridge (technical rationale: soft clay, available granite) is taught rather than the politics of tying the two territories together by road and rail. Chapter title names the Causeway as one of three institutional pillars.",
+   "source": {
+    "title": "Edwardian Colonial Institutions (1906-1919): madrasahs, banks, the Johor-Singapore Causeway",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1819-1945",
+    "kind": "government-encyclopedia"
+   },
+   "status": "verified"
+  }
+ ]
+}

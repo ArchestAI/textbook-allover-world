@@ -1,0 +1,321 @@
+{
+ "_note": "LLM-DRAFT extraction by minimax/minimax-m3; mechanically validated (quotes verbatim, vocab, schema). PENDING semantic audit before status 'verified'.",
+ "extractor": {
+  "provider": "minimax",
+  "model": "minimax-m3",
+  "attempts": [
+   {
+    "round": 0,
+    "usage": {
+     "total_tokens": 37095,
+     "total_characters": 0,
+     "prompt_tokens": 16390,
+     "completion_tokens": 20705,
+     "completion_tokens_details": {
+      "reasoning_tokens": 17054
+     },
+     "prompt_tokens_details": {
+      "cached_tokens": 128
+     }
+    },
+    "secs": 155.9,
+    "problems": [
+     "sg-pangkor-treaty-1874: quote.text is NOT verbatim in the source — copy it exactly or drop the quote"
+    ]
+   },
+   {
+    "round": 1,
+    "usage": {
+     "total_tokens": 32283,
+     "total_characters": 0,
+     "prompt_tokens": 16436,
+     "completion_tokens": 15847,
+     "completion_tokens_details": {
+      "reasoning_tokens": 13090
+     },
+     "prompt_tokens_details": {
+      "cached_tokens": 128
+     }
+    },
+    "secs": 592.0,
+    "problems": [
+     "sg-crown-colony-1867: id already exists in the corpus — pick another slug"
+    ]
+   },
+   {
+    "round": 2,
+    "usage": {
+     "total_tokens": 34379,
+     "total_characters": 0,
+     "prompt_tokens": 16428,
+     "completion_tokens": 17951,
+     "prompt_tokens_details": {
+      "cached_tokens": 128
+     }
+    },
+    "secs": 143.2,
+    "problems": []
+   }
+  ]
+ },
+ "events": [
+  {
+   "id": "sg-ord-crown-colony-governor-1867",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "Harry Ord becomes the first Crown Colony governor of the Straits Settlements",
+    "local": ""
+   },
+   "date": {
+    "start": 1867,
+    "precision": "month",
+    "display": "1 April 1867"
+   },
+   "location": [
+    "Singapore, Malacca and Penang (the Straits Settlements)",
+    "Government House (now the Istana), Singapore"
+   ],
+   "actors": [
+    "Harry St. George Ord (first Crown Colony Governor)",
+    "the colonial Executive and Legislative Councils",
+    "European and Chinese merchants of Singapore"
+   ],
+   "summary_as_taught": "On 1 April 1867 the Straits Settlements was separated from British India and made a Crown Colony in its own right, with Harry St. George Ord appointed its first governor. A constitution provided for Executive and Legislative Councils to assist him. Ord had a 'masterful and overbearing' personality that put him at odds with the unofficial members of the Legislative Council and the mercantile community, and he was accused of personal extravagance for building Government House (today's Istana). Yet he was acknowledged as a capable administrator for turning 'a dependency which had always been a burden on Indian finances' into a prosperous colonial port-settlement; he retired in 1873 and was succeeded by Andrew Clarke.",
+   "quote": {
+    "text": "Ord faced considerable opposition – especially from the unofficial members in the Legislative Council and the mercantile community in Singapore – due to his \"masterful and overbearing\" personality.",
+    "translation_en": "",
+    "locator": "Harry Ord is governor of the Straits Settlements — https://www.nlb.gov.sg/main/article-detail?cmsuuid=4ddbdb38-2b7b-475b-a391-d1ba04a3ea8e"
+   },
+   "themes": [
+    "state-building"
+   ],
+   "emphasis": 5,
+   "framing_notes": "Singapore's foundational constitutional moment: 1 April 1867 is taught as the political birthday of modern Singapore. The chapter pairs Ord with the simultaneous founding of the Straits Settlements Civil Service (also 1867), and quietly reframes the transition as Singapore becoming self-sustaining — no longer a financial burden on India. The 'masterful and overbearing' phrase is preserved verbatim along with the rehabilitation through administrative success.",
+   "source": {
+    "title": "Crown Colony Institutions (1864–1883): Harbour Board, Governor Ord, the Suez Canal, the Chinese Protectorate",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general-public",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1819-1945",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-suez-canal-singapore-trade-boom-1869",
+   "country": "SG",
+   "subject": "world-history",
+   "title": {
+    "en": "The opening of the Suez Canal and Singapore's trade boom",
+    "local": ""
+   },
+   "date": {
+    "start": 1869,
+    "precision": "day",
+    "display": "17 November 1869"
+   },
+   "location": [
+    "Isthmus of Suez, Egypt",
+    "Boat Quay and New Harbour (later Keppel Harbour), Singapore"
+   ],
+   "actors": [
+    "the colonial government of the Straits Settlements",
+    "the steamship lines now calling at Singapore"
+   ],
+   "summary_as_taught": "The Suez Canal, opened on 17 November 1869 after a decade of construction, let vessels avoid the long voyage around the African Cape and channelled a flood of steam shipping through Singapore. The colony's total trade volume jumped from $39 million in 1869 to $71 million in 1870 and $105 million by 1879. Port activity migrated from Boat Quay to the deeper berths of New Harbour (renamed Keppel Harbour c. 1900): steamers calling rose from 99 in 1869 to 541 in 1879, while sailing ships grew far more slowly (65 to 91 over the same decade). Reclamation of Telok Ayer Bay, the new Anson Road and Keppel Road, a tram line and the commercial rise of Tanjong Pagar all flowed from this new global geometry.",
+   "quote": {
+    "text": "The shorter travelling time, along with other factors such as the greater usage of steamers rather than sailing ships, led to an increase in trade between Europe and Asia.",
+    "translation_en": "",
+    "locator": "Opening of the Suez Canal — https://www.nlb.gov.sg/main/article-detail?cmsuuid=15fcae20-2e3d-4eec-b5ab-2384f1aac2b9"
+   },
+   "themes": [],
+   "emphasis": 4,
+   "framing_notes": "Told as a world-history event with Singapore as principal beneficiary — the canal is the chapter's hinge between a sleepy entrepôt and a steam-age global port. The article gives precise year-by-year trade figures and counts of steamers versus sailing ships, but is silent on the canal's geopolitical consequences for Egypt or on the diplomatic storms that followed its opening.",
+   "source": {
+    "title": "Crown Colony Institutions (1864–1883): Harbour Board, Governor Ord, the Suez Canal, the Chinese Protectorate",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general-public",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1819-1945",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-pangkor-treaty-1874",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "The Pangkor Treaty of 1874: end of British non-intervention in the Malay States",
+    "local": ""
+   },
+   "date": {
+    "start": 1874,
+    "precision": "day",
+    "display": "20 January 1874"
+   },
+   "location": [
+    "Pangkor Island, Perak (Malay States)",
+    "Singapore (seat of the colonial government and the mercantile lobby)"
+   ],
+   "actors": [
+    "Governor Andrew Clarke",
+    "Raja Abdullah of Perak",
+    "Tan Kim Cheng and William H. Read (Singapore merchants)",
+    "James W. Birch (first British Resident of Perak)",
+    "Chinese secret societies contesting the Larut tin fields"
+   ],
+   "summary_as_taught": "The Pangkor Engagement of 20 January 1874 recognised Raja Abdullah as Sultan of Perak and installed a British Resident with general advisory powers over all matters except Malay religion and custom. Behind the document lay a decade in which Chinese secret-society feuds over the Larut tin mines had paralysed the west-coast trade, the Straits Settlements mercantile community had appealed in vain for intervention, and the new Governor Andrew Clarke had been tasked to 'promote the restoration of peace and order, and to secure protection to trade and commerce with the native territories'. The treaty ended London's long-standing non-intervention policy and introduced the Residential system across Perak, Selangor and Negeri Sembilan — and Singapore, as the region's commodity-export centre, was an explicit beneficiary.",
+   "quote": {
+    "text": "Signed on 20 January 1874, the Pangkor Treaty provided for the appointment of a British resident to advise the Sultan of Perak on all matters except Malay religion and customs as well as to oversee the collection of revenue and general administration.",
+    "translation_en": "",
+    "locator": "Pangkor Treaty is signed — https://www.nlb.gov.sg/main/article-detail?cmsuuid=07f0aaea-4348-4e34-947e-69448be4407f"
+   },
+   "themes": [
+    "state-building"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter frames the treaty as the moment British Malaya — and therefore modern Singapore's hinterland — began to take institutional shape, with the Singapore mercantile elite as a protagonist alongside the colonial state. Frontier violence in the Malay States and the later abuses of the Residential system are not in the article.",
+   "source": {
+    "title": "Crown Colony Institutions (1864–1883): Harbour Board, Governor Ord, the Suez Canal, the Chinese Protectorate",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general-public",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1819-1945",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-chinese-protectorate-1877",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "The Chinese Protectorate is established in Singapore",
+    "local": ""
+   },
+   "date": {
+    "start": 1877,
+    "precision": "month",
+    "display": "1 June 1877"
+   },
+   "location": [
+    "North Canal Road, Singapore (first Protectorate office)",
+    "the wider Straits Settlements"
+   ],
+   "actors": [
+    "William A. Pickering (first Protector of Chinese, from 3 May 1877)",
+    "the Straits Settlements colonial government"
+   ],
+   "summary_as_taught": "Following the Chinese Immigration and Crimping Ordinances of 1877, Singapore set up a government department charged with 'all matters relating to the Chinese community': regulating coolie immigration, eliminating abuses in the trade, suppressing the trafficking of women and girls for prostitution, and breaking the grip of Chinese secret societies. The first Protector, William A. Pickering — fluent in several Chinese dialects and in written Chinese, and government interpreter since 1871 — opened his office in a shophouse on North Canal Road on 1 June 1877; the new Protectorate also set out to build up a pool of qualified Chinese-speaking European officers on whom it would depend.",
+   "quote": {
+    "text": "Its main concerns were the regulation of Chinese immigration, specifically the elimination of abuses in the coolie trade and the trafficking of women and girls for prostitution, as well as the suppression of Chinese secret societies.",
+    "translation_en": "",
+    "locator": "Chinese Protectorate is established — https://www.nlb.gov.sg/main/article-detail?cmsuuid=523f1488-c3fb-49c7-86bb-1e6281e05263"
+   },
+   "themes": [
+    "state-building"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The institution is taught as Singapore's pioneering state apparatus for managing a migrant majority population. The article foregrounds Pickering's linguistic qualifications as the founding credential and is silent on the Protectorate's limitations or community resistance.",
+   "source": {
+    "title": "Crown Colony Institutions (1864–1883): Harbour Board, Governor Ord, the Suez Canal, the Chinese Protectorate",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general-public",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1819-1945",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-first-rubber-trees-singapore-1877",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "First rubber seedlings arrive at the Singapore Botanic Gardens",
+    "local": ""
+   },
+   "date": {
+    "start": 1877,
+    "precision": "day",
+    "display": "11 June 1877"
+   },
+   "location": [
+    "Royal Botanic Gardens, Kew (England)",
+    "Singapore Botanic Gardens",
+    "Kuala Kangsar, Perak",
+    "Malacca"
+   ],
+   "actors": [
+    "Kew Gardens, England",
+    "Henry Nicholas Ridley (later director of the Singapore Botanic Gardens, 1888–1912)",
+    "Malayan coffee, tapioca, gambier, pepper and sugar planters"
+   ],
+   "summary_as_taught": "On 11 June 1877 a Kew Gardens consignment of 22 rubber seedlings reached Singapore — the second attempt, after a full batch of 50 had perished on the voyage the year before. Planters ignored rubber because more profitable crops dominated and a tree took six years to mature. Over the next two decades, Ridley and his colleagues at the Singapore Botanic Gardens invented the herring-bone tapping method, ran field trials on spacing, processing and shipping, and proselytised coffee growers; world demand exploded with Dunlop's 1888 pneumatic tyre and Malayan coffee was destroyed by disease, and the new crop became the backbone of the regional economy.",
+   "quote": {
+    "text": "little was known of rubber planting and many planters were reluctant to take the risk of planting a crop that would require about six years to reach maturity.",
+    "translation_en": "",
+    "locator": "First rubber trees are planted in Singapore — https://www.nlb.gov.sg/main/article-detail?cmsuuid=a8ceea4c-1c8b-4c9a-885c-b85038b39e4c"
+   },
+   "themes": [
+    "knowledge-quest"
+   ],
+   "emphasis": 3,
+   "framing_notes": "A 'seed event' — the planted seedling becomes, in retrospect, the foundation of an industry that defined Malaya for half a century. The article foregrounds Ridley and the Botanic Gardens as a heroic research site; the eventual labour conditions on rubber estates are not in scope.",
+   "source": {
+    "title": "Crown Colony Institutions (1864–1883): Harbour Board, Governor Ord, the Suez Canal, the Chinese Protectorate",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general-public",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1819-1945",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "sg-tanjong-pagar-dock-expropriation-1905",
+   "country": "SG",
+   "subject": "national-history",
+   "title": {
+    "en": "The British government takes over the Tanjong Pagar Dock Company",
+    "local": ""
+   },
+   "date": {
+    "start": 1905,
+    "precision": "day",
+    "display": "1 July 1905"
+   },
+   "location": [
+    "Tanjong Pagar (Keppel Harbour), Singapore",
+    "London (Tanjong Pagar Dock Company Committee)"
+   ],
+   "actors": [
+    "the Government of the Straits Settlements",
+    "the London Committee of the Tanjong Pagar Dock Company",
+    "the Straits Settlements Legislative Council"
+   ],
+   "summary_as_taught": "By 1905 the monopolistic Tanjong Pagar Dock Company — with about two-thirds of its capital held in London — owned almost all the wharf and dry-dock land at New Harbour, and its obsolete equipment was choking the very port it profited from. The colonial government pushed through the Tanjong Pagar Dock Bill, which the Legislative Council called 'perhaps the most important that had ever been introduced to the Council', and expropriated the firm after a year of arbitration that cost the state roughly three times its original offer (~$755 versus ~$240 per share). On 1 July 1905 the government assumed control through the new Tanjong Pagar Dock Board — the institutional seedbed of the Singapore Harbour Board (1913) and ultimately the Port of Singapore Authority (1964).",
+   "quote": {
+    "text": "The bill, described as \"perhaps the most important that had ever been introduced to the Council\", also made provisions for the payment of compensation to be conducted by arbitration should both parties fail to agree on the amount.",
+    "translation_en": "",
+    "locator": "British government gains control of Tanjong Pagar Dock Co. — https://www.nlb.gov.sg/main/article-detail?cmsuuid=2f11c4ad-c1bd-49ee-b915-0f37ac3bc685"
+   },
+   "themes": [
+    "state-building"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter frames the takeover as a nationalising moment — a privately controlled, mostly London-owned monopoly on the colony's strategic port being absorbed by the local state. It is taught as the institutional seedbed of PSA and modern Maritime and Port Authority Singapore. The high price paid in arbitration is left in the text as sober fact rather than a critique of the original offer.",
+   "source": {
+    "title": "Crown Colony Institutions (1864–1883): Harbour Board, Governor Ord, the Suez Canal, the Chinese Protectorate",
+    "publisher": "National Library Board, Singapore",
+    "year": 2026,
+    "grade": "general-public",
+    "url": "https://www.nlb.gov.sg/main/site/HistorySG/1819-1945",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  }
+ ]
+}
