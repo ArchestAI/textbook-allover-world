@@ -54,8 +54,9 @@ must be a spirit several countries actually teach.
 | `ordained-hierarchy` | Society taught as a God-given ladder of orders | the three orders — India teaches the French priests who invented it, France the society that lived it until 1789 |
 | `colonial-extraction` | Empire as a pump: wealth drained from the conquered | American silver through Spain to the world (CN, FR) · Egypt's cotton and canal tolls (EG) |
 | `immigrant-exclusion` | The nation closing its door on the newcomer | Chinese Exclusion Act (US) · Aigues-Mortes and fin-de-siècle xenophobia (FR) |
-| `reform-unravels` | Reform meant to save a system dissolves it instead | Gorbachev's perestroika ending the USSR (CN, FR) |
-| `ideology-versus-expertise` | When ideology overrides knowledge, the nation pays | 'Socialist Man' against the experts (IN on the Cultural Revolution) · the gaokao suspended ten years, education 'back on the right track' (CN) |
+| `reform-unravels` | Reform meant to save a system dissolves it instead | Gorbachev's perestroika ending the USSR (CN, FR) — and Russia's own hour-by-hour telling · Order No. 1 dissolving the army it meant to democratize (RU) |
+| `mercy-in-victory` | The victor stays his hand — clemency at the moment of triumph | Muhammad's amnesty at the conquest of Mecca — 'Go, you are free' (EG) · clemency at Plevna's fall, and amnesty for the rank-and-file Waffen-SS (RU) |
+| `ideology-versus-expertise` | When ideology overrides knowledge, the nation pays | 'Socialist Man' against the experts (IN on the Cultural Revolution) · the gaokao suspended ten years, education 'back on the right track' (CN) · Ogarkov's objection overruled at the Politburo, and the 1948 assault on Shostakovich (RU) |
 
 ## Usage rules
 1. Tag the spirit **the textbook itself attaches** to the event, not the one we think fits.
@@ -105,6 +106,18 @@ rationalisation-deleted themes from the pre-2022 books): promoted `flood-memory`
 ET Lucy ×3), `crushed-dissent` (IN Peterloo/Gwangju/Tiananmen + GR polytechnic-uprising +
 US kent-state — three continents of the same gunfire), `ideology-versus-expertise`
 (IN cultural-revolution + CN gaokao-restoration); partners backfilled the same day.
+2026-07-23 — Russia lands: promoted `mercy-in-victory` (EG conquest-mecca-amnesty +
+RU fall-of-plevna, soviet-leniency-ss); `ideology-versus-expertise` gains its third
+lane seven events deep (Afghanistan/Ogarkov, the 1948 composer purge, formalism 1936,
+Kosygin's rollback, and the world-history tellings of Mao and the Khmer Rouge);
+`reform-unravels` gains the home telling (the 1991 arc) plus Order No. 1 (February
+1917). RU watch-list proposals kept in event files: loyal-dissent, strategic-brilliance
+×2, costly-victory, weaponized-hunger, faith-under-siege (MX Cristero is the partner
+to check), borrowed-legitimacy, selective-justice, peaceful-succession, guarding-reason,
+conditional-partnership, animal-cost-of-progress, narrow-opening, samizdat-resistance,
+cultural-schism, divine-right-autocracy, triumph-as-tradition, coreligionist-rescue,
+third-rome succession (spirit; TR Kayser-i Rum to check), invaders-undone (FR 1812
+partner likely), terror-relativized, freedom-from-above, economic-sovereignty.
 Still-watching (1 country, kept in IN event files' themes_proposed):
 commerce-over-conquest, law-versus-lived-reality, ordained-hierarchy,
 civil-military-imbalance, civilizational-anxiety.

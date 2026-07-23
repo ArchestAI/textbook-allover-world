@@ -1,365 +1,373 @@
 {
-  "_note": "World History Volume 2, Chapter 12 Part 3 (The Interwar Period), US jurisdiction. Covers the conclusion of the Salt March, Japan's turn to militarism and Manchuria, interwar democratic movements worldwide, and 1920s mass culture.",
-  "events": [
-    {
-      "id": "us-gandhi-salt-march-1930",
-      "country": "US",
-      "subject": "world-history",
-      "title": {
-        "en": "Gandhi's Salt March, 1930"
-      },
-      "date": {
-        "start": 1930,
-        "precision": "day",
-        "display": "March 12 – April 1930"
-      },
-      "location": [
-        "India",
-        "Arabian Sea"
-      ],
-      "actors": [
-        "Mohandas Gandhi",
-        "Indian National Congress",
-        "British colonial government"
-      ],
-      "summary_as_taught": "Continuing from the previous section, the textbook completes the story of Gandhi's 1930 Salt March: after leading a 200-mile march to collect salt from the sea in defiance of Britain's salt tax and monopoly, Gandhi was jailed, some sixty thousand fellow protesters were arrested as the civil-disobedience campaign spread to coastlines across India, and Gandhi was not released until the following year, when he agreed to suspend the mass campaign. The chapter credits the pressure with real (if partial) concessions: the 1935 Government of India Act transferred most government operations to Indians while Britain retained military and foreign-policy control, and it notes British recognition of a separate Muslim League alongside the Hindu-majority Congress as an unresolved fault line.",
-      "quote": {
-        "text": "Approximately sixty thousand others were arrested for these acts of civil disobedience. In numerous locations over the next several weeks, other nationalists similarly began collecting salt at coastlines in defiance of the law.",
-        "locator": "p. 505-522 (Ch. 12.4, \"An Independent India\", continued from Part 2)"
-      },
-      "themes": [
-        "justice-cry",
-        "liberation"
-      ],
-      "emphasis": 4,
-      "framing_notes": "The US telling centers the campaign's scale (sixty thousand arrests) and its concrete political payoff (the 1935 Act) rather than the march's symbolism or Gandhi's own words, which the source does not quote directly here. Divergence-watch: India's own textbook (in-salt-march) centers different facts entirely — Kamaladevi Chattopadhyay persuading Gandhi to let women join as marchers for the first time, and Time magazine's shift from mockery to reverence — material the US telling omits completely. Ledger candidate: this is the corpus's first same-event pairing for the Salt March specifically (us-gandhi-salt-march-1930 + in-salt-march, wikidata Q239344 per India's own tagging) — distinct from the gandhi-non-cooperation key (1919–22), which covers the earlier campaign audited in Ch. 12 Part 2 (us-amritsar-massacre-gandhi-rise-1919-1921).",
-      "source": {
-        "title": "World History Volume 2 (OpenStax)",
-        "url": "https://openstax.org/details/books/world-history-volume-2"
-      },
-      "status": "verified",
-      "alignment": {
-        "also": [
-          "national-liberation"
-        ],
-        "global_key": "salt-march-1930"
-      }
-    },
-    {
-      "id": "us-japan-militarism-manchuria-1918-1933",
-      "country": "US",
-      "subject": "world-history",
-      "title": {
-        "en": "From Taisho Democracy to the Manchurian Incident, 1918–1933"
-      },
-      "date": {
-        "start": 1918,
-        "end": 1933,
-        "precision": "year",
-        "display": "1918–1933"
-      },
-      "location": [
-        "Japan",
-        "Manchuria",
-        "Mukden"
-      ],
-      "actors": [
-        "Emperor Hirohito",
-        "Kwantung Army",
-        "Puyi",
-        "Henry Stimson",
-        "League of Nations"
-      ],
-      "summary_as_taught": "Japan's brief postwar experiment with liberal 'Taisho democracy' — labor unions tripling, women entering politics — collapsed after the 1923 Great Kanto Earthquake killed 150,000 and unleashed both martial law and mob killings of Koreans falsely rumored to be poisoning wells; by Hirohito's 1926 succession, secret militarist societies and a wave of assassinations (a prime minister shot in 1932, four coup attempts by 1935) pushed the army beyond civilian control. In 1931 army officers fabricated a railway bombing near Mukden to justify seizing all of Manchuria, installing China's exiled last emperor Puyi as figurehead of the puppet state of Manchukuo; the League's Lytton Commission found fault but recommended no real remedy, the US refused recognition under the Stimson Doctrine, and Japan simply withdrew from the League in 1933 rather than accept any judgment against it.",
-      "quote": {
-        "text": "In 1931, to precipitate a political crisis that would enable Japan to intervene, hyper-patriots in the Japanese army conspired to blow up a portion of the South Manchurian Railway near the Manchurian city of Mukden (Shenyang) and blamed the incident on Chinese nationalists.",
-        "locator": "p. 505-522 (Ch. 12.5, \"Democratic Yearnings\")"
-      },
-      "themes": [
-        "power-hunger"
-      ],
-      "emphasis": 5,
-      "framing_notes": "The textbook frames Manchuria as the endpoint of a domestic Japanese story (democracy's collapse into military rule), not primarily as an episode in China's history — Chinese casualties and the Chinese population's experience under occupation go unmentioned; the passage's subject throughout is Japanese politics and the League's credibility. Divergence-watch: China's own textbook (cn-918-incident, tagged global_key wwii) centers exactly what the US book omits — the Northeast Army's Beidaying garrison under attack, the puppet Manchukuo's cost to Chinese sovereignty, and Chinese guerrilla resistance continuing 'under extreme hardship.' Aligned here to wwii (also) following China's own precedent of filing the 1931 incident under that key rather than a separate one.",
-      "source": {
-        "title": "World History Volume 2 (OpenStax)",
-        "url": "https://openstax.org/details/books/world-history-volume-2"
-      },
-      "status": "verified",
-      "alignment": {
-        "also": [
-          "wwii"
-        ]
-      }
-    },
-    {
-      "id": "us-womens-suffrage-worldwide-1918-1930s",
-      "country": "US",
-      "subject": "world-history",
-      "title": {
-        "en": "Women's Suffrage and Political Voice Worldwide, 1918–1936"
-      },
-      "date": {
-        "start": 1918,
-        "end": 1936,
-        "precision": "year",
-        "display": "1918–1936"
-      },
-      "location": [
-        "United States",
-        "Britain",
-        "Germany",
-        "Egypt",
-        "Japan",
-        "China"
-      ],
-      "actors": [
-        "Emily Davison",
-        "Huda Sha'arawi",
-        "Zaynab al-Ghazali"
-      ],
-      "summary_as_taught": "Decades of suffragist activism — including martyrs like Emily Davison, killed throwing herself before the King's horse in 1913, and hunger-striking prisoners enduring forced feeding — combined with women's wartime service to win the vote across much of the world: the US and Germany in 1918/1920, Britain in stages (1918, then full equality in 1928), while France and Italy withheld it until 1945 and Japan until after World War II. The textbook also profiles individual voices beyond the ballot: Egypt's Huda Sha'arawi, who founded the Egyptian Feminist Union in 1923 and publicly removed her veil, and Zaynab al-Ghazali, who argued women's political role was compatible with Islam.",
-      "quote": {
-        "text": "Huda Sha’arawi founded the Egyptian Feminist Union in 1923 and stopped wearing her veil and headscarf. She had already been engaged in providing education for girls and was active in the Egyptian independence movement.",
-        "locator": "p. 505-522 (Ch. 12.5, \"The Expansion of Democracy\")"
-      },
-      "themes": [
-        "women-rising"
-      ],
-      "emphasis": 4,
-      "framing_notes": "The chapter deliberately widens beyond the US/Britain suffrage story it could have told alone, giving named space to Egyptian and Japanese/Chinese feminist figures — a rare moment of the US book's 'gaze' turning toward non-Western women's political history in their own right rather than as a footnote. No Egypt-lane event currently covers Huda Sha'arawi; worth flagging as a future cross-reference if the Egypt lane's feminist-movement content is extracted.",
-      "source": {
-        "title": "World History Volume 2 (OpenStax)",
-        "url": "https://openstax.org/details/books/world-history-volume-2"
-      },
-      "status": "verified",
-      "alignment": {
-        "also": [
-          "wwi"
-        ]
-      }
-    },
-    {
-      "id": "us-harlem-renaissance-interwar-civil-rights-1918-1930s",
-      "country": "US",
-      "subject": "world-history",
-      "title": {
-        "en": "The Great Migration, Marcus Garvey, and the Harlem Renaissance, 1918–1930s"
-      },
-      "date": {
-        "start": 1918,
-        "end": 1935,
-        "precision": "year",
-        "display": "1918–1930s"
-      },
-      "location": [
-        "Harlem, New York",
-        "United States"
-      ],
-      "actors": [
-        "Marcus Garvey",
-        "Langston Hughes",
-        "Zora Neale Hurston",
-        "NAACP"
-      ],
-      "summary_as_taught": "More than a million African Americans moved north in the Great Migration for wartime industrial jobs, only to find discrimination persisting alongside new mobility and a resurgent Ku Klux Klan; the New Negro movement organized for a federal anti-lynching law (defeated in Congress in both 1922 and 1935) while Jamaican-born Marcus Garvey's oratory, quoted directly by the textbook, insisted Black America would no longer 'bend.' Out of this same migration came the Harlem Renaissance — Langston Hughes, Zora Neale Hurston, blues and jazz — which the textbook credits with inspiring the Négritude literary movement among French-speaking Black writers in Africa and the Caribbean.",
-      "quote": {
-        "text": "No longer can the Negro be laid low; in laying the Negro low you but bring down the pillars of creation, because 400,000,000 Negroes are determined to [be] a man, to take a place in the world and to hold that place.",
-        "locator": "p. 505-522 (Ch. 12.5, \"Marcus Garvey on Race in the United States\")"
-      },
-      "themes": [
-        "justice-cry",
-        "word-power"
-      ],
-      "emphasis": 4,
-      "framing_notes": "Also taught in the US national-history book as us-harlem-renaissance (Ch. 24, \"The Jazz Age\"); per the corpus's separate-books rule this is kept as a distinct event rather than merged, since this world-history telling stresses different material — the anti-lynching legislative fight and the Négritude movement's transnational reach — that the national-history chapter does not cover.",
-      "source": {
-        "title": "World History Volume 2 (OpenStax)",
-        "url": "https://openstax.org/details/books/world-history-volume-2"
-      },
-      "status": "verified",
-      "alignment": {
-        "also": [
-          "wwi"
-        ]
-      }
-    },
-    {
-      "id": "us-china-civil-war-long-march-1920s-1930s",
-      "country": "US",
-      "subject": "world-history",
-      "title": {
-        "en": "China's Civil War and Mao's Long March, 1920s–1937"
-      },
-      "date": {
-        "start": 1925,
-        "end": 1937,
-        "precision": "year",
-        "display": "1925–1937"
-      },
-      "location": [
-        "China",
-        "Hunan",
-        "northern China"
-      ],
-      "actors": [
-        "Sun Yat-sen",
-        "Chiang Kai-shek",
-        "Mao Zedong",
-        "Guomindang"
-      ],
-      "summary_as_taught": "After Sun Yat-sen's death in 1925, his successor Chiang Kai-shek turned on his former Communist allies within the Guomindang; among those forced into hiding was Mao Zedong, who — reasoning that China's peasantry, not its small industrial working class, could carry a Marxist revolution by seizing land from landlords rather than capital from factory owners — led the Communists on the 1935 Long March to a safe base in northern China. The textbook closes the arc with the 1937 Japanese invasion forcing an uneasy truce between Chiang and Mao, noting that their continued internal rivalry weakened the joint war effort against Japan.",
-      "quote": {
-        "text": "So Mao came to believe that a Marxist state could be built on the peasantry rather than on industrial workers. Chinese communists would seek to overthrow not the capitalists but the landlords who controlled the land.",
-        "locator": "p. 505-522 (Ch. 12.5, \"Democratic Yearnings\")"
-      },
-      "themes": [
-        "inner-war",
-        "justice-cry"
-      ],
-      "emphasis": 4,
-      "framing_notes": "The textbook frames Mao's peasant-based Marxism as a genuine theoretical innovation adapted to Chinese conditions, not a lesser copy of Soviet orthodoxy. China's own textbooks (see cn-gangyao-shang-u6/u7/u8 series) narrate the Long March and the Chiang-Mao united front from inside at far greater length and centrality than this brief US survey paragraph allows; no direct id cross-reference attempted here given the scope of this pass, but the two civil-war narratives (US outside summary vs. CN's own extended telling) are a clear future divergence-watch pairing.",
-      "source": {
-        "title": "World History Volume 2 (OpenStax)",
-        "url": "https://openstax.org/details/books/world-history-volume-2"
-      },
-      "status": "verified",
-      "alignment": {
-        "also": [
-          "wwii"
-        ],
-        "global_key": "long-march"
-      }
-    },
-    {
-      "id": "us-irish-free-state-1921-1937",
-      "country": "US",
-      "subject": "world-history",
-      "title": {
-        "en": "The Anglo-Irish Treaty and the Irish Free State, 1921–1937"
-      },
-      "date": {
-        "start": 1921,
-        "end": 1937,
-        "precision": "year",
-        "display": "1921–1937"
-      },
-      "location": [
-        "Ireland",
-        "Dublin"
-      ],
-      "actors": [
-        "Irish Republican Army",
-        "Sinn Féin",
-        "Éamon de Valera"
-      ],
-      "summary_as_taught": "The 1919–1921 Irish War of Independence, fought by the IRA and Irish Nationalist Party against British rule, ended in the Anglo-Irish Treaty: the Protestant-majority six northern counties voted to remain in the United Kingdom while the other twenty-six became the self-governing Irish Free State, a compromise that satisfied neither side fully and split Sinn Féin itself into a brief civil war between the IRA and Free State forces. The Free State prevailed, and in 1937, under anti-treaty leader Éamon de Valera, it reorganized under a new government and took the name Ireland — though partition, and the Catholic minority left inside Northern Ireland, remained unresolved.",
-      "quote": {
-        "text": "The six northern counties, largely Protestant, voted to remain part of the United Kingdom, but the other twenty-six formed the Irish Free State and received dominion status in the British Empire.",
-        "locator": "p. 505-522 (Ch. 12.5, \"Democratic Yearnings\")"
-      },
-      "themes": [
-        "liberation",
-        "inner-war"
-      ],
-      "emphasis": 4,
-      "framing_notes": "Directly continues the Easter Rising narrative audited in Ch. 11 Part 3 (us-easter-rising-1916), completing the arc from executed 1916 rebels to a 1921 settlement the textbook is careful to call incomplete rather than triumphant, foreshadowing 'long-term violence' still to come.",
-      "source": {
-        "title": "World History Volume 2 (OpenStax)",
-        "url": "https://openstax.org/details/books/world-history-volume-2"
-      },
-      "status": "verified",
-      "alignment": {
-        "also": [
-          "wwi"
-        ]
-      }
-    },
-    {
-      "id": "us-mass-culture-new-woman-1920s",
-      "country": "US",
-      "subject": "world-history",
-      "title": {
-        "en": "Radio, Movies, and the Global \"New Woman\", 1920s"
-      },
-      "date": {
-        "start": 1920,
-        "end": 1929,
-        "precision": "decade",
-        "display": "1920s"
-      },
-      "location": [
-        "United States",
-        "Germany",
-        "Japan",
-        "France",
-        "China"
-      ],
-      "actors": [
-        "Clara Bow",
-        "Flappers"
-      ],
-      "summary_as_taught": "Commercial radio and 'talking pictures' created, for the first time, a genuinely shared mass culture across distances — the same soap operas, sports broadcasts, and Hollywood films reaching audiences who had never met. The textbook pairs this with the global spread of the 'New Woman': short hair, knee-length skirts, and public drinking and dancing, an image each country renamed as its own (America's flapper, Japan's moga, France's garçonne), which the book reads as evidence of American cultural influence spreading worldwide even as national film industries — Germany's modernist horror, Japan's leftist and samurai genres — developed their own distinct voices.",
-      "quote": {
-        "text": "Young women in the 1920s wore knee-length skirts, discarded corsets, and cut their hair short. They went out in the evenings to drink and dance and socialize.",
-        "locator": "p. 505-522 (Ch. 12.5, \"A New Culture for the Masses\")"
-      },
-      "themes": [
-        "women-rising",
-        "common-life"
-      ],
-      "emphasis": 3,
-      "framing_notes": "The textbook explicitly names this as a story of American soft power ('demonstrated the influence the West and especially the United States already had on popular culture') rather than treating flapper fashion as a purely domestic phenomenon.",
-      "source": {
-        "title": "World History Volume 2 (OpenStax)",
-        "url": "https://openstax.org/details/books/world-history-volume-2"
-      },
-      "status": "verified"
-    },
-    {
-      "id": "us-democratic-experiments-turkey-mexico-argentina-1920s-1930s",
-      "country": "US",
-      "subject": "world-history",
-      "title": {
-        "en": "Democratic Experiments: Turkey, Mexico, and Argentina, 1920s–1930s"
-      },
-      "date": {
-        "start": 1923,
-        "end": 1938,
-        "precision": "year",
-        "display": "1923–1938"
-      },
-      "location": [
-        "Turkey",
-        "Mexico",
-        "Argentina",
-        "French Indochina"
-      ],
-      "actors": [
-        "Mustafa Kemal Atatürk",
-        "Lázaro Cárdenas",
-        "José Félix Uriburu",
-        "Ho Chi Minh"
-      ],
-      "summary_as_taught": "The textbook closes its survey of interwar political experiments with brief vignettes: Turkey under Atatürk secularized law, alphabet, and dress and enfranchised women; Mexico's one-party PRI nonetheless held regular elections, and President Lázaro Cárdenas in 1938 nationalized the oil industry and pursued land reform for ordinary workers; Argentina's fragile democracy fell to a 1930 fascist-influenced military coup under José Félix Uriburu, the first of many; and, briefly, Ho Chi Minh, rebuffed at the Paris peace talks, returned to organize Soviet-backed guerrillas against French rule in Indochina.",
-      "quote": {
-        "text": "He supported labor unions, nationalized the oil industry, promoted land reform, and attempted to bring more socialist policies to Mexico.",
-        "locator": "p. 505-522 (Ch. 12.5, \"Democratic Yearnings\")"
-      },
-      "themes": [
-        "resource-sovereignty"
-      ],
-      "emphasis": 3,
-      "framing_notes": "Cárdenas' 1938 oil expropriation is the same event Mexico's own textbook teaches at length (mx-expropiacion-petrolera, tagged to the resource-sovereignty spirit key) — here it is a single clause in a paragraph surveying three countries, a scale contrast worth noting: Mexico's own chapter gives the nationalization its own dedicated event, while the US world-history book folds it into one sentence of a broader 'democratic experiments' roundup.",
-      "source": {
-        "title": "World History Volume 2 (OpenStax)",
-        "url": "https://openstax.org/details/books/world-history-volume-2"
-      },
-      "status": "verified",
-      "alignment": {
-        "also": [
-          "resource-sovereignty"
-        ]
-      }
-    }
-  ]
+ "_note": "World History Volume 2, Chapter 12 Part 3 (The Interwar Period), US jurisdiction. Covers the conclusion of the Salt March, Japan's turn to militarism and Manchuria, interwar democratic movements worldwide, and 1920s mass culture.",
+ "events": [
+  {
+   "id": "us-gandhi-salt-march-1930",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "Gandhi's Salt March, 1930"
+   },
+   "date": {
+    "start": 1930,
+    "precision": "day",
+    "display": "March 12 – April 1930"
+   },
+   "location": [
+    "India",
+    "Arabian Sea"
+   ],
+   "actors": [
+    "Mohandas Gandhi",
+    "Indian National Congress",
+    "British colonial government"
+   ],
+   "summary_as_taught": "Continuing from the previous section, the textbook completes the story of Gandhi's 1930 Salt March: after leading a 200-mile march to collect salt from the sea in defiance of Britain's salt tax and monopoly, Gandhi was jailed, some sixty thousand fellow protesters were arrested as the civil-disobedience campaign spread to coastlines across India, and Gandhi was not released until the following year, when he agreed to suspend the mass campaign. The chapter credits the pressure with real (if partial) concessions: the 1935 Government of India Act transferred most government operations to Indians while Britain retained military and foreign-policy control, and it notes British recognition of a separate Muslim League alongside the Hindu-majority Congress as an unresolved fault line.",
+   "quote": {
+    "text": "Approximately sixty thousand others were arrested for these acts of civil disobedience. In numerous locations over the next several weeks, other nationalists similarly began collecting salt at coastlines in defiance of the law.",
+    "locator": "p. 505-522 (Ch. 12.4, \"An Independent India\", continued from Part 2)"
+   },
+   "themes": [
+    "justice-cry",
+    "liberation"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The US telling centers the campaign's scale (sixty thousand arrests) and its concrete political payoff (the 1935 Act) rather than the march's symbolism or Gandhi's own words, which the source does not quote directly here. Divergence-watch: India's own textbook (in-salt-march) centers different facts entirely — Kamaladevi Chattopadhyay persuading Gandhi to let women join as marchers for the first time, and Time magazine's shift from mockery to reverence — material the US telling omits completely. Ledger candidate: this is the corpus's first same-event pairing for the Salt March specifically (us-gandhi-salt-march-1930 + in-salt-march, wikidata Q239344 per India's own tagging) — distinct from the gandhi-non-cooperation key (1919–22), which covers the earlier campaign audited in Ch. 12 Part 2 (us-amritsar-massacre-gandhi-rise-1919-1921).",
+   "source": {
+    "title": "World History Volume 2 (OpenStax)",
+    "url": "https://openstax.org/details/books/world-history-volume-2",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "also": [
+     "national-liberation"
+    ],
+    "global_key": "salt-march-1930"
+   }
+  },
+  {
+   "id": "us-japan-militarism-manchuria-1918-1933",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "From Taisho Democracy to the Manchurian Incident, 1918–1933"
+   },
+   "date": {
+    "start": 1918,
+    "end": 1933,
+    "precision": "year",
+    "display": "1918–1933"
+   },
+   "location": [
+    "Japan",
+    "Manchuria",
+    "Mukden"
+   ],
+   "actors": [
+    "Emperor Hirohito",
+    "Kwantung Army",
+    "Puyi",
+    "Henry Stimson",
+    "League of Nations"
+   ],
+   "summary_as_taught": "Japan's brief postwar experiment with liberal 'Taisho democracy' — labor unions tripling, women entering politics — collapsed after the 1923 Great Kanto Earthquake killed 150,000 and unleashed both martial law and mob killings of Koreans falsely rumored to be poisoning wells; by Hirohito's 1926 succession, secret militarist societies and a wave of assassinations (a prime minister shot in 1932, four coup attempts by 1935) pushed the army beyond civilian control. In 1931 army officers fabricated a railway bombing near Mukden to justify seizing all of Manchuria, installing China's exiled last emperor Puyi as figurehead of the puppet state of Manchukuo; the League's Lytton Commission found fault but recommended no real remedy, the US refused recognition under the Stimson Doctrine, and Japan simply withdrew from the League in 1933 rather than accept any judgment against it.",
+   "quote": {
+    "text": "In 1931, to precipitate a political crisis that would enable Japan to intervene, hyper-patriots in the Japanese army conspired to blow up a portion of the South Manchurian Railway near the Manchurian city of Mukden (Shenyang) and blamed the incident on Chinese nationalists.",
+    "locator": "p. 505-522 (Ch. 12.5, \"Democratic Yearnings\")"
+   },
+   "themes": [
+    "power-hunger"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The textbook frames Manchuria as the endpoint of a domestic Japanese story (democracy's collapse into military rule), not primarily as an episode in China's history — Chinese casualties and the Chinese population's experience under occupation go unmentioned; the passage's subject throughout is Japanese politics and the League's credibility. Divergence-watch: China's own textbook (cn-918-incident, tagged global_key wwii) centers exactly what the US book omits — the Northeast Army's Beidaying garrison under attack, the puppet Manchukuo's cost to Chinese sovereignty, and Chinese guerrilla resistance continuing 'under extreme hardship.' Aligned here to wwii (also) following China's own precedent of filing the 1931 incident under that key rather than a separate one.",
+   "source": {
+    "title": "World History Volume 2 (OpenStax)",
+    "url": "https://openstax.org/details/books/world-history-volume-2",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "also": [
+     "wwii"
+    ]
+   }
+  },
+  {
+   "id": "us-womens-suffrage-worldwide-1918-1930s",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "Women's Suffrage and Political Voice Worldwide, 1918–1936"
+   },
+   "date": {
+    "start": 1918,
+    "end": 1936,
+    "precision": "year",
+    "display": "1918–1936"
+   },
+   "location": [
+    "United States",
+    "Britain",
+    "Germany",
+    "Egypt",
+    "Japan",
+    "China"
+   ],
+   "actors": [
+    "Emily Davison",
+    "Huda Sha'arawi",
+    "Zaynab al-Ghazali"
+   ],
+   "summary_as_taught": "Decades of suffragist activism — including martyrs like Emily Davison, killed throwing herself before the King's horse in 1913, and hunger-striking prisoners enduring forced feeding — combined with women's wartime service to win the vote across much of the world: the US and Germany in 1918/1920, Britain in stages (1918, then full equality in 1928), while France and Italy withheld it until 1945 and Japan until after World War II. The textbook also profiles individual voices beyond the ballot: Egypt's Huda Sha'arawi, who founded the Egyptian Feminist Union in 1923 and publicly removed her veil, and Zaynab al-Ghazali, who argued women's political role was compatible with Islam.",
+   "quote": {
+    "text": "Huda Sha’arawi founded the Egyptian Feminist Union in 1923 and stopped wearing her veil and headscarf. She had already been engaged in providing education for girls and was active in the Egyptian independence movement.",
+    "locator": "p. 505-522 (Ch. 12.5, \"The Expansion of Democracy\")"
+   },
+   "themes": [
+    "women-rising"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter deliberately widens beyond the US/Britain suffrage story it could have told alone, giving named space to Egyptian and Japanese/Chinese feminist figures — a rare moment of the US book's 'gaze' turning toward non-Western women's political history in their own right rather than as a footnote. No Egypt-lane event currently covers Huda Sha'arawi; worth flagging as a future cross-reference if the Egypt lane's feminist-movement content is extracted.",
+   "source": {
+    "title": "World History Volume 2 (OpenStax)",
+    "url": "https://openstax.org/details/books/world-history-volume-2",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "also": [
+     "wwi"
+    ]
+   }
+  },
+  {
+   "id": "us-harlem-renaissance-interwar-civil-rights-1918-1930s",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "The Great Migration, Marcus Garvey, and the Harlem Renaissance, 1918–1930s"
+   },
+   "date": {
+    "start": 1918,
+    "end": 1935,
+    "precision": "year",
+    "display": "1918–1930s"
+   },
+   "location": [
+    "Harlem, New York",
+    "United States"
+   ],
+   "actors": [
+    "Marcus Garvey",
+    "Langston Hughes",
+    "Zora Neale Hurston",
+    "NAACP"
+   ],
+   "summary_as_taught": "More than a million African Americans moved north in the Great Migration for wartime industrial jobs, only to find discrimination persisting alongside new mobility and a resurgent Ku Klux Klan; the New Negro movement organized for a federal anti-lynching law (defeated in Congress in both 1922 and 1935) while Jamaican-born Marcus Garvey's oratory, quoted directly by the textbook, insisted Black America would no longer 'bend.' Out of this same migration came the Harlem Renaissance — Langston Hughes, Zora Neale Hurston, blues and jazz — which the textbook credits with inspiring the Négritude literary movement among French-speaking Black writers in Africa and the Caribbean.",
+   "quote": {
+    "text": "No longer can the Negro be laid low; in laying the Negro low you but bring down the pillars of creation, because 400,000,000 Negroes are determined to [be] a man, to take a place in the world and to hold that place.",
+    "locator": "p. 505-522 (Ch. 12.5, \"Marcus Garvey on Race in the United States\")"
+   },
+   "themes": [
+    "justice-cry",
+    "word-power"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Also taught in the US national-history book as us-harlem-renaissance (Ch. 24, \"The Jazz Age\"); per the corpus's separate-books rule this is kept as a distinct event rather than merged, since this world-history telling stresses different material — the anti-lynching legislative fight and the Négritude movement's transnational reach — that the national-history chapter does not cover.",
+   "source": {
+    "title": "World History Volume 2 (OpenStax)",
+    "url": "https://openstax.org/details/books/world-history-volume-2",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "also": [
+     "wwi"
+    ]
+   }
+  },
+  {
+   "id": "us-china-civil-war-long-march-1920s-1930s",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "China's Civil War and Mao's Long March, 1920s–1937"
+   },
+   "date": {
+    "start": 1925,
+    "end": 1937,
+    "precision": "year",
+    "display": "1925–1937"
+   },
+   "location": [
+    "China",
+    "Hunan",
+    "northern China"
+   ],
+   "actors": [
+    "Sun Yat-sen",
+    "Chiang Kai-shek",
+    "Mao Zedong",
+    "Guomindang"
+   ],
+   "summary_as_taught": "After Sun Yat-sen's death in 1925, his successor Chiang Kai-shek turned on his former Communist allies within the Guomindang; among those forced into hiding was Mao Zedong, who — reasoning that China's peasantry, not its small industrial working class, could carry a Marxist revolution by seizing land from landlords rather than capital from factory owners — led the Communists on the 1935 Long March to a safe base in northern China. The textbook closes the arc with the 1937 Japanese invasion forcing an uneasy truce between Chiang and Mao, noting that their continued internal rivalry weakened the joint war effort against Japan.",
+   "quote": {
+    "text": "So Mao came to believe that a Marxist state could be built on the peasantry rather than on industrial workers. Chinese communists would seek to overthrow not the capitalists but the landlords who controlled the land.",
+    "locator": "p. 505-522 (Ch. 12.5, \"Democratic Yearnings\")"
+   },
+   "themes": [
+    "inner-war",
+    "justice-cry"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The textbook frames Mao's peasant-based Marxism as a genuine theoretical innovation adapted to Chinese conditions, not a lesser copy of Soviet orthodoxy. China's own textbooks (see cn-gangyao-shang-u6/u7/u8 series) narrate the Long March and the Chiang-Mao united front from inside at far greater length and centrality than this brief US survey paragraph allows; no direct id cross-reference attempted here given the scope of this pass, but the two civil-war narratives (US outside summary vs. CN's own extended telling) are a clear future divergence-watch pairing.",
+   "source": {
+    "title": "World History Volume 2 (OpenStax)",
+    "url": "https://openstax.org/details/books/world-history-volume-2",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "also": [
+     "wwii"
+    ],
+    "global_key": "long-march"
+   }
+  },
+  {
+   "id": "us-irish-free-state-1921-1937",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "The Anglo-Irish Treaty and the Irish Free State, 1921–1937"
+   },
+   "date": {
+    "start": 1921,
+    "end": 1937,
+    "precision": "year",
+    "display": "1921–1937"
+   },
+   "location": [
+    "Ireland",
+    "Dublin"
+   ],
+   "actors": [
+    "Irish Republican Army",
+    "Sinn Féin",
+    "Éamon de Valera"
+   ],
+   "summary_as_taught": "The 1919–1921 Irish War of Independence, fought by the IRA and Irish Nationalist Party against British rule, ended in the Anglo-Irish Treaty: the Protestant-majority six northern counties voted to remain in the United Kingdom while the other twenty-six became the self-governing Irish Free State, a compromise that satisfied neither side fully and split Sinn Féin itself into a brief civil war between the IRA and Free State forces. The Free State prevailed, and in 1937, under anti-treaty leader Éamon de Valera, it reorganized under a new government and took the name Ireland — though partition, and the Catholic minority left inside Northern Ireland, remained unresolved.",
+   "quote": {
+    "text": "The six northern counties, largely Protestant, voted to remain part of the United Kingdom, but the other twenty-six formed the Irish Free State and received dominion status in the British Empire.",
+    "locator": "p. 505-522 (Ch. 12.5, \"Democratic Yearnings\")"
+   },
+   "themes": [
+    "liberation",
+    "inner-war"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Directly continues the Easter Rising narrative audited in Ch. 11 Part 3 (us-easter-rising-1916), completing the arc from executed 1916 rebels to a 1921 settlement the textbook is careful to call incomplete rather than triumphant, foreshadowing 'long-term violence' still to come.",
+   "source": {
+    "title": "World History Volume 2 (OpenStax)",
+    "url": "https://openstax.org/details/books/world-history-volume-2",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "also": [
+     "wwi"
+    ]
+   }
+  },
+  {
+   "id": "us-mass-culture-new-woman-1920s",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "Radio, Movies, and the Global \"New Woman\", 1920s"
+   },
+   "date": {
+    "start": 1920,
+    "end": 1929,
+    "precision": "decade",
+    "display": "1920s"
+   },
+   "location": [
+    "United States",
+    "Germany",
+    "Japan",
+    "France",
+    "China"
+   ],
+   "actors": [
+    "Clara Bow",
+    "Flappers"
+   ],
+   "summary_as_taught": "Commercial radio and 'talking pictures' created, for the first time, a genuinely shared mass culture across distances — the same soap operas, sports broadcasts, and Hollywood films reaching audiences who had never met. The textbook pairs this with the global spread of the 'New Woman': short hair, knee-length skirts, and public drinking and dancing, an image each country renamed as its own (America's flapper, Japan's moga, France's garçonne), which the book reads as evidence of American cultural influence spreading worldwide even as national film industries — Germany's modernist horror, Japan's leftist and samurai genres — developed their own distinct voices.",
+   "quote": {
+    "text": "Young women in the 1920s wore knee-length skirts, discarded corsets, and cut their hair short. They went out in the evenings to drink and dance and socialize.",
+    "locator": "p. 505-522 (Ch. 12.5, \"A New Culture for the Masses\")"
+   },
+   "themes": [
+    "women-rising",
+    "common-life"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The textbook explicitly names this as a story of American soft power ('demonstrated the influence the West and especially the United States already had on popular culture') rather than treating flapper fashion as a purely domestic phenomenon.",
+   "source": {
+    "title": "World History Volume 2 (OpenStax)",
+    "url": "https://openstax.org/details/books/world-history-volume-2",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "us-democratic-experiments-turkey-mexico-argentina-1920s-1930s",
+   "country": "US",
+   "subject": "world-history",
+   "title": {
+    "en": "Democratic Experiments: Turkey, Mexico, and Argentina, 1920s–1930s"
+   },
+   "date": {
+    "start": 1923,
+    "end": 1938,
+    "precision": "year",
+    "display": "1923–1938"
+   },
+   "location": [
+    "Turkey",
+    "Mexico",
+    "Argentina",
+    "French Indochina"
+   ],
+   "actors": [
+    "Mustafa Kemal Atatürk",
+    "Lázaro Cárdenas",
+    "José Félix Uriburu",
+    "Ho Chi Minh"
+   ],
+   "summary_as_taught": "The textbook closes its survey of interwar political experiments with brief vignettes: Turkey under Atatürk secularized law, alphabet, and dress and enfranchised women; Mexico's one-party PRI nonetheless held regular elections, and President Lázaro Cárdenas in 1938 nationalized the oil industry and pursued land reform for ordinary workers; Argentina's fragile democracy fell to a 1930 fascist-influenced military coup under José Félix Uriburu, the first of many; and, briefly, Ho Chi Minh, rebuffed at the Paris peace talks, returned to organize Soviet-backed guerrillas against French rule in Indochina.",
+   "quote": {
+    "text": "He supported labor unions, nationalized the oil industry, promoted land reform, and attempted to bring more socialist policies to Mexico.",
+    "locator": "p. 505-522 (Ch. 12.5, \"Democratic Yearnings\")"
+   },
+   "themes": [
+    "resource-sovereignty"
+   ],
+   "emphasis": 3,
+   "framing_notes": "Cárdenas' 1938 oil expropriation is the same event Mexico's own textbook teaches at length (mx-expropiacion-petrolera, tagged to the resource-sovereignty spirit key) — here it is a single clause in a paragraph surveying three countries, a scale contrast worth noting: Mexico's own chapter gives the nationalization its own dedicated event, while the US world-history book folds it into one sentence of a broader 'democratic experiments' roundup.",
+   "source": {
+    "title": "World History Volume 2 (OpenStax)",
+    "url": "https://openstax.org/details/books/world-history-volume-2",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "also": [
+     "resource-sovereignty"
+    ]
+   }
+  }
+ ]
 }

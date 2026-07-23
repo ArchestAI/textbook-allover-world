@@ -1,0 +1,383 @@
+{
+ "events": [
+  {
+   "id": "ru-great-famine-1921",
+   "country": "RU",
+   "subject": "national-history",
+   "title": {
+    "en": "The Great Famine of 1921–1923",
+    "local": "Великий голод 1921–1923 гг."
+   },
+   "date": {
+    "start": 1921,
+    "end": 1923,
+    "precision": "year",
+    "display": "1921–1923"
+   },
+   "location": [
+    "Volga region (Povolzhye)",
+    "Southern Urals",
+    "Crimea",
+    "Ukraine"
+   ],
+   "actors": [
+    "the Soviet government",
+    "peasants",
+    "Vladimir Lenin",
+    "Maxim Gorky",
+    "American Relief Administration (ARA)",
+    "Fridtjof Nansen",
+    "Joint (Jewish relief organization)"
+   ],
+   "summary_as_taught": "The chapter presents the famine as a catastrophe caused by drought, war, and the government's prodrazvyorstka (forced grain requisitioning), which left peasants without seed or food. With 5 million dead and, by the press's own admission, 25 million starving (the chapter notes the real number was higher still), the Bolshevik government appealed to the world for help on 26 September 1921, despite having refused an earlier American offer in 1919 out of pride. The first responders were the United States, Fridtjof Nansen, and the Jewish relief organization 'Joint.' The chapter frames the episode as suffering answered by international solidarity.",
+   "quote": {
+    "text": "26 сентября 1921 года Россия обратилась к мировому сообществу за помощью",
+    "translation_en": "On September 26, 1921, Russia turned to the world community for help",
+    "locator": "Великий голод 1921–1923 гг. — https://history.ru/read/articles/velikiy-golod-1921-1923-gg"
+   },
+   "themes": [
+    "endurance",
+    "one-earth",
+    "critical-eye"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter stresses the scale of suffering (5 million dead, cannibalism, a house traded for a bucket of sauerkraut) and portrays the Soviet government as too weak to cope alone, forced to accept foreign aid it had once refused out of pride (the US had offered help already in 1919). A subsection titled 'The truth everyone forgot' explicitly criticizes the contemporary Soviet press for looking away — Pravda kept promoting the GOELRO electrification plan while local Cheka reports already described mass death, and only later admitted 25 million (in fact more) were starving. The closing paragraph reframes the famine as the first of two 20th-century tests answered by international solidarity, drawing an explicit parallel to the WWII Leningrad blockade famine and closing on a present-day appeal that 'only through joint action' can hunger, poverty, and terrorism be overcome — a rhetorical move that uses 1921 to argue for cooperation now, rather than to dwell on blame.",
+   "source": {
+    "title": "Великий голод 1921–1923 гг. — История.РФ",
+    "publisher": "История.РФ",
+    "year": 2021,
+    "grade": "10-11",
+    "url": "https://history.ru/read/articles/velikiy-golod-1921-1923-gg",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ru-ara-aid-1921",
+   "country": "RU",
+   "subject": "national-history",
+   "title": {
+    "en": "American Relief Administration (ARA) aid to Russia",
+    "local": "Американская администрация помощи (ARA) в России"
+   },
+   "date": {
+    "start": 1921,
+    "end": 1922,
+    "precision": "year",
+    "display": "1921–1922"
+   },
+   "location": [
+    "Petrograd (St. Petersburg)",
+    "Volga region"
+   ],
+   "actors": [
+    "American Relief Administration (ARA)",
+    "Vladimir Lenin"
+   ],
+   "summary_as_taught": "The chapter details the ARA's massive relief operation, which provided 90% of all foreign aid. Despite Lenin privately calling ARA's conditions (freedom of movement, non-interference guarantees) 'insolence,' the Bolsheviks had no choice and signed on ARA's terms. The first American ship arrived in Petrograd on September 1, 1921, and the first canteen opened within days; by 1922 the ARA was feeding over 11 million people daily, plus supplying medicine to 15,000 hospitals and seed grain for 3.23 million hectares. The chapter notes that as soon as the crisis eased, the Soviet government began winding down foreign assistance and its helpers gradually left.",
+   "quote": {
+    "text": "Первое американское судно с продовольственной помощью прибыло в Петроград 1 сентября, а уже 6 сентября открылась первая столовая.",
+    "translation_en": "The first American ship with food aid arrived in Petrograd on September 1, and the first canteen had already opened by September 6.",
+    "locator": "Великий голод 1921–1923 гг., § «Помни о голодающих!» — https://history.ru/read/articles/velikiy-golod-1921-1923-gg"
+   },
+   "themes": [
+    "generosity",
+    "one-earth"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter acknowledges the ARA's crucial, dominant role but keeps the Bolsheviks' reluctance and distrust in view rather than presenting the relief as simple gratitude. It notes the US had offered help already in 1919 but was refused, and quotes-in-substance Lenin's private irritation at ARA's terms — the narrative balances gratitude toward the aid with a hint of resentment at the conditions attached to it.",
+   "source": {
+    "title": "Великий голод 1921–1923 гг. — История.РФ",
+    "publisher": "История.РФ",
+    "year": 2021,
+    "grade": "10-11",
+    "url": "https://history.ru/read/articles/velikiy-golod-1921-1923-gg",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ru-nansen-mission-1921",
+   "country": "RU",
+   "subject": "national-history",
+   "title": {
+    "en": "Fridtjof Nansen's mission to Russia",
+    "local": "Миссия Нансена"
+   },
+   "date": {
+    "start": 1921,
+    "end": 1922,
+    "precision": "year",
+    "display": "1921–1922"
+   },
+   "location": [
+    "Russia",
+    "Geneva (League of Nations)"
+   ],
+   "actors": [
+    "Fridtjof Nansen",
+    "League of Nations",
+    "International Committee for Famine Relief"
+   ],
+   "summary_as_taught": "Fridtjof Nansen, famous as a polar explorer, headed the International Committee for Famine Relief in Russia — 'Nansen's Mission.' He visited Russia himself, was horrified by the child mortality he saw, and traveled across Europe and the US to rally aid, drawing more than thirty charitable organizations (including the International Save the Children Union, the Quakers, and the Red Cross) into the effort. Though his mission moved smaller volumes of aid than the ARA, the chapter says Russians trusted Nansen more personally, because he knew the country, did not interfere in Bolshevik affairs, and advocated for normal relations between the countries.",
+   "quote": {
+    "text": "«Было в моей жизни еще страшнее. А здесь хороший народ тяжко страдает»",
+    "translation_en": "'There have been more frightening things in my life. But here, good people are suffering terribly.'",
+    "locator": "Великий голод 1921–1923 гг., § «Миссия Нансена» — https://history.ru/read/articles/velikiy-golod-1921-1923-gg"
+   },
+   "themes": [
+    "generosity",
+    "heroism"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The chapter presents Nansen as a heroic, apolitical humanitarian, implicitly contrasting his stance (no interference, personal trust) with the ARA's conditional, mutually suspicious relationship with the Bolsheviks described in the immediately preceding section. It emphasizes his good reputation among Russians specifically because he stayed out of politics.",
+   "source": {
+    "title": "Великий голод 1921–1923 гг. — История.РФ",
+    "publisher": "История.РФ",
+    "year": 2021,
+    "grade": "10-11",
+    "url": "https://history.ru/read/articles/velikiy-golod-1921-1923-gg",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ru-pomgol-suppression-1921",
+   "country": "RU",
+   "subject": "national-history",
+   "title": {
+    "en": "Suppression of the All-Russian Committee for Famine Relief (Pomgol)",
+    "local": "Ликвидация Всероссийского комитета помощи голодающим (Помгол)"
+   },
+   "date": {
+    "start": 1921,
+    "end": 1921,
+    "precision": "month",
+    "display": "26 August – 8 September 1921"
+   },
+   "location": [
+    "Moscow",
+    "Lubyanka prison",
+    "Butyrka prison"
+   ],
+   "actors": [
+    "Vladimir Lenin",
+    "Lev Kamenev",
+    "S.N. Prokopovich",
+    "E.D. Kuskova",
+    "Maxim Gorky",
+    "N.A. Semashko (Commissar of Health)",
+    "Joseph Stalin (Commissar of State Control)"
+   ],
+   "summary_as_taught": "The chapter describes the creation and rapid liquidation of the All-Russian Committee for Famine Relief (Pomgol/VKPG), formed in July 1921 under public pressure with Gorky's initiative, which brought in former opposition figures like Prokopovich and Kuskova. Lenin, deeply distrustful of a body he privately mocked as 'the fig' (a sarcastic play on the surnames Kuskova and Kishkin), wrote to Health Commissar Semashko that they would take only 'the name, the signature, a couple of wagons' from Kuskova's circle and 'nothing more,' then on 26 August proposed to Stalin and the Politburo that the Committee be dissolved outright. On the evening of 27 August 1921 its members, gathered at Kamenev's invitation, were arrested and sent to the Lubyanka and Butyrka prisons — sparing only the 'communist cell,' the Writers' Union chairman, and a Narodnaya Volya veteran — while the Cheka simultaneously ordered surveillance of local committees. VTsIK's liquidation decree ran in Izvestia on 28 August, and on 8 September Pravda published a Cheka statement alleging the Committee's ties to the Antonov peasant revolt. The chapter presents this as calculated cynicism amid a famine still killing millions.",
+   "quote": {
+    "text": "«От Кусковой возьмем имя, подпись, пару вагонов от тех, кто ей (и эдаким) сочувствует. Больше ни-че-го»",
+    "translation_en": "'From Kuskova we'll take the name, the signature, a couple of wagons from those who sympathize with her (and the like). Nothing more.'",
+    "locator": "Голод в России, § «Всероссийский комитет помощи голодающим (Помгол)» — https://history.ru/read/articles/golod-v-rossii-1-event"
+   },
+   "themes": [
+    "power-hunger"
+   ],
+   "themes_proposed": [
+    "borrowed-legitimacy"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter is critical of Lenin and the Bolsheviks' manipulation and suppression of independent civil society even amid a humanitarian catastrophe, quoting his own cynical private correspondence rather than summarizing it. It presents the regime's actions — extracting the committee's legitimacy, then dissolving it and smearing it as tied to an armed revolt — as calculated rather than merely harsh.",
+   "source": {
+    "title": "Голод в России — История.РФ",
+    "publisher": "История.РФ",
+    "year": 2021,
+    "grade": "10-11",
+    "url": "https://history.ru/read/articles/golod-v-rossii-1-event",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ru-church-valuables-seizure-1922",
+   "country": "RU",
+   "subject": "national-history",
+   "title": {
+    "en": "Seizure of Church valuables under the pretext of famine relief (1922)",
+    "local": "Изъятие церковных ценностей под предлогом помощи голодающим"
+   },
+   "date": {
+    "start": 1922,
+    "end": 1922,
+    "precision": "month",
+    "display": "February–March 1922"
+   },
+   "location": [
+    "Moscow",
+    "Petrograd",
+    "Volga region"
+   ],
+   "actors": [
+    "Patriarch Tikhon",
+    "Maxim Gorky",
+    "Metropolitan Veniamin (Kazansky) of Petrograd",
+    "GPU (secret police)"
+   ],
+   "summary_as_taught": "The chapter details the Bolshevik government's campaign to confiscate church valuables under the pretext of famine relief. Even as authorities (at Gorky's initiative) let Patriarch Tikhon join the public relief campaign and the Church raised roughly 9 million rubles on its own, they simultaneously drew up plans to seize valuables by force; the 16 February 1922 decree ordered local soviets to immediately seize gold, silver, and jewels from all religious groups' property. Tikhon's 28 February appeal recounted the Church's cooperation and reminded readers he had already permitted donating non-liturgical valuables, and most clergy and laity actively supported him; Metropolitan Veniamin of Petrograd told the Pomgol commission the Church would cooperate only if donations stayed voluntary. Facing this resistance, the GPU secretly ordered the seizure delayed until propaganda produced 'decisive results,' and local authorities in many places held back from open force while confrontation with believers grew harsh in a number of places.",
+   "quote": {
+    "text": "Декрет, опубликованный в печати 23 февр., вызвал недоумение в Русской Православной Церкви.",
+    "translation_en": "The decree, published in the press on February 23, caused bewilderment in the Russian Orthodox Church.",
+    "locator": "Голод в России, § «Помощь голодающим и кампания по изъятию церковных ценностей» — https://history.ru/read/articles/golod-v-rossii-1-event"
+   },
+   "themes": [
+    "power-hunger"
+   ],
+   "themes_proposed": [
+    "faith-under-siege"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter is unusually even-handed for a state portal narrating the state's own anti-Church campaign: it states plainly that authorities pursued forcible seizure while simultaneously negotiating cooperation, gives the Church's resistance sustained voice (Tikhon's appeal, Veniamin's conditional offer, popular support, local officials' reluctance to use force), and does not moralize the confrontation in either direction. The excerpt breaks off with the standoff still unresolved and 'harsh' in places — it does not narrate the campaign's later outcomes (show trials, Tikhon's prosecution, Veniamin's fate), an omission of this text as given rather than a claim about history overall.",
+   "source": {
+    "title": "Голод в России — История.РФ",
+    "publisher": "История.РФ",
+    "year": 2021,
+    "grade": "10-11",
+    "url": "https://history.ru/read/articles/golod-v-rossii-1-event",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ru-lenin-conscription-note-1921",
+   "country": "RU",
+   "subject": "national-history",
+   "title": {
+    "en": "Lenin's Note on Conscripting Famine-District Youth into the Army (1921)",
+    "local": "Заметки о мерах борьбы с голодом и об усилении хозяйственной работы"
+   },
+   "date": {
+    "start": 1921,
+    "end": 1921,
+    "precision": "year",
+    "display": "1921 (exact date not given in the excerpt)"
+   },
+   "location": [
+    "Ukraine",
+    "Soviet Russia"
+   ],
+   "actors": [
+    "Vladimir Lenin",
+    "Christian Rakovsky"
+   ],
+   "summary_as_taught": "The chapter reproduces, without commentary, a note by Lenin proposing that in a famine-and-crop-failure district of some 25 million people, the state draft roughly 500,000 (perhaps up to a million) young people into the army. The stated purposes are twofold: feeding part of the hungry and letting them send bread home, and stationing this force in Ukraine to intensify grain procurement there, since the conscripts would keenly feel 'the injustice of the gluttony of rich peasants.' Lenin works through Ukraine's harvest arithmetic himself — citing Rakovsky's estimate of 550–650 million poods, subtracting seed grain and family/livestock consumption — to argue the remaining surplus of roughly 100–200 million poods could be fully collected through tax, barter, and special requisitions on the wealthy. The document is presented as a bare primary source under the header 'Measures of the Authorities,' with no framing that either endorses or condemns turning famine victims into an instrument of requisition.",
+   "quote": {
+    "text": "Если район, охваченный неурожаем и голодный, обнимает территорию с 25 миллионами населения, то не следует ли рядом мер самых революционных взять с этого именно района молодежь в армию в количестве около 500 тысяч штыков?",
+    "translation_en": "If a district struck by crop failure and famine covers a territory of 25 million people, then should we not, among the most revolutionary measures, take from precisely this district some 500,000 young people into the army?",
+    "locator": "Голод в России, § «Меры властей» (В.И. Ленин, Заметки о мерах борьбы с голодом) — https://history.ru/read/articles/golod-v-rossii-1-event"
+   },
+   "themes": [],
+   "themes_proposed": [
+    "weaponized-hunger"
+   ],
+   "emphasis": 4,
+   "framing_notes": "This is the sharpest record-don't-grade test in the unit: the portal excerpts Lenin's own proposal to conscript starving youths as both relief and a requisition army against 'rich peasants' entirely without narrative gloss — no editorial voice tells the reader whether to be troubled by it. It sits inside a primary-documents compilation alongside GPU reports and the Pomgol story, so its neutral placement reads less as endorsement than as an archival 'the record speaks for itself' choice — but the effect is that a coercive-conscription plan targeting famine's own victims gets exactly the same flat, undramatic presentation as every other measure the state took. The excerpt does not date the note itself, nor does it say whether the plan was carried out.",
+   "source": {
+    "title": "Голод в России — История.РФ",
+    "publisher": "История.РФ",
+    "year": 2021,
+    "grade": "10-11",
+    "url": "https://history.ru/read/articles/golod-v-rossii-1-event",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ru-nansen-league-speech-1921",
+   "country": "RU",
+   "subject": "national-history",
+   "title": {
+    "en": "Fridtjof Nansen's Appeal to the League of Nations: 'Food Lies in America, But No One Will Take It' (1921)",
+    "local": "Из речи Ф. Нансена на сессии Лиги Наций, 30 сентября 1921 года"
+   },
+   "date": {
+    "start": 1921,
+    "end": 1921,
+    "precision": "day",
+    "display": "30 September 1921"
+   },
+   "location": [
+    "Geneva (League of Nations)"
+   ],
+   "actors": [
+    "Fridtjof Nansen",
+    "League of Nations"
+   ],
+   "summary_as_taught": "The chapter quotes Nansen's own address to the League of Nations on 30 September 1921, laying out a stark accounting of global plenty beside Russian starvation: Canada's harvest alone could supply three times the grain needed, American wheat is rotting for lack of buyers, Argentine corn is so abundant it is being burned as locomotive fuel, and idle ships crowd the ports of Europe and America. Nansen argues the relief operation can only proceed with League backing, urges the League not to 'be hypocrites,' and challenges Europe to explain how it can sit still while people starve within reach of that surplus. The speech is presented as Nansen's direct words, cited to his daughter's 1973 biography of him, immediately following the article's account of his famine mission.",
+   "quote": {
+    "text": "Пища лежит в Америке, но некому её взять. Неужели Европа может сидеть спокойно, ничего не предпринимая для того, чтобы доставить сюда пищу, которая нужна для спасения людей по сю сторону океана?",
+    "translation_en": "The food is lying in America, but there is no one to take it. Can Europe really sit still, doing nothing to bring here the food needed to save the people on this side of the ocean?",
+    "locator": "Голод в России, § «Запад нам поможет?» (из речи Ф. Нансена на сессии Лиги Наций, 30 сентября 1921 г.) — https://history.ru/read/articles/golod-v-rossii-1-event"
+   },
+   "themes": [
+    "one-earth"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The portal lets Nansen's own indictment of global indifference stand as the section's entire content — no Soviet-side commentary frames it, so the rebuke of Western surplus-while-Russia-starves reads as though endorsed by the act of quotation alone. Paired with the Lenin conscription note in the same compilation, the two documents stage a silent contrast: the internal Soviet response (conscript and requisition) beside the external appeal (shame the world's granaries into sharing).",
+   "source": {
+    "title": "Голод в России — История.РФ",
+    "publisher": "История.РФ",
+    "year": 2021,
+    "grade": "10-11",
+    "url": "https://history.ru/read/articles/golod-v-rossii-1-event",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified",
+   "alignment": {
+    "also": [
+     "league-of-nations"
+    ]
+   }
+  },
+  {
+   "id": "ru-gpu-famine-reports-1922",
+   "country": "RU",
+   "subject": "national-history",
+   "title": {
+    "en": "The GPU's Secret Famine Reports: Mass Death Documented by the State's Own Police (1922)",
+    "local": "1922-й год в советской деревне глазами ГПУ"
+   },
+   "date": {
+    "start": 1922,
+    "end": 1922,
+    "precision": "month",
+    "display": "January–March 1922"
+   },
+   "location": [
+    "Volga region",
+    "Tatar Republic (Татреспублика)",
+    "Samara province",
+    "Saratov province",
+    "Chuvash autonomous oblast"
+   ],
+   "actors": [
+    "GPU (secret police)"
+   ],
+   "summary_as_taught": "The chapter reproduces a historian's compilation of secret GPU (state political police) situation reports on the Volga famine, gathered under a February 1922 instruction and described as 'photographic snapshots' of the starving countryside. Dated entries from January through March 1922 document escalating horror province by province — the Tatar Republic's mortality climbing week by week, Samara peasants reduced to eating corpses exhumed from graves, Chuvashia recording family suicides and a starvation-driven crime wave, and Saratov districts where up to 95 percent of the population went hungry. Aggregated spring-1922 GPU figures across eight provinces are cited as reason to revise existing historical estimates of the famine's scale upward — the state's own surveillance archive invoked to argue the catastrophe was worse than remembered, not to minimize it.",
+   "quote": {
+    "text": "Голод дошел до ужасных размеров: крестьянство съело все суррогаты, кошек, собак, в данное время употребляют в пищу трупы мертвецов, вырывая их из могил.",
+    "translation_en": "The famine has reached horrifying proportions: the peasantry has eaten all substitute foods, cats and dogs, and at present they consume the corpses of the dead, digging them up out of the graves.",
+    "locator": "Голод в России, § «Сообщения ГПУ» (20 января 1922, Самарская губерния; В.В. Кондрашин, 1922-й год в советской деревне глазами ГПУ) — https://history.ru/read/articles/golod-v-rossii-1-event"
+   },
+   "themes": [
+    "endurance",
+    "critical-eye"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Unlike the narrative sections, this compilation carries no softening at all — cannibalism, exhumed corpses, and mass death are quoted directly from the police's own weekly tallies rather than paraphrased. The closing observation is telling: the portal cites a historian's conclusion that these GPU numbers argue for revising the famine's death toll upward, an unusual move for a state archive to volunteer — using the secret police's own paperwork to correct the record toward greater horror rather than away from it.",
+   "source": {
+    "title": "Голод в России — История.РФ",
+    "publisher": "История.РФ",
+    "year": 2021,
+    "grade": "10-11",
+    "url": "https://history.ru/read/articles/golod-v-rossii-1-event",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  }
+ ]
+}

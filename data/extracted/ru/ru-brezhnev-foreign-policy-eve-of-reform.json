@@ -1,0 +1,189 @@
+{
+ "events": [
+  {
+   "id": "ru-afghanistan-decision",
+   "country": "RU",
+   "subject": "national-history",
+   "title": {
+    "en": "The Politburo decision to invade Afghanistan",
+    "local": "Решение Политбюро о вводе войск в Афганистан"
+   },
+   "date": {
+    "start": 1979,
+    "precision": "day",
+    "display": "12 December 1979"
+   },
+   "location": [
+    "Moscow, USSR"
+   ],
+   "actors": [
+    "Leonid Brezhnev",
+    "Yuri Andropov",
+    "Dmitry Ustinov",
+    "Andrei Gromyko",
+    "Nikolai Ogarkov"
+   ],
+   "summary_as_taught": "On 12 December 1979, the Politburo of the CPSU Central Committee made the final decision to send Soviet troops into Afghanistan. The decision was taken by a narrow circle — Andropov, Ustinov, Gromyko — overriding the objections of the Chief of the General Staff, Marshal Ogarkov, who warned that the war would turn the Islamic world against the USSR and be a political disaster. The textbook presents this as a fateful error, set up by US national security adviser Zbigniew Brzezinski, who later boasted of drawing the USSR into its 'Vietnam War.'",
+   "quote": {
+    "text": "Мы восстановим против себя весь восточный исламизм, — говорил Огарков, — и политически проиграем во всем мире.",
+    "translation_en": "'We will turn the entire Eastern Islamic world against ourselves,' said Ogarkov, 'and we will lose politically throughout the world.'",
+    "locator": "Уроки необъявленной войны, paragraph beginning 'Принятию решения...' at https://history.ru/teacher/istoriya-rossii-2/vneshnyaya-politika-sssr-v-1964-1985-gg-3/article/uroki-nieobiavliennoi-voiny"
+   },
+   "themes": [
+    "defeat-reckoning",
+    "ideology-versus-expertise"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The textbook emphatically criticizes the decision as rash and dictated by Cold War paranoia. It highlights the ignored warnings from the military and the subsequent revelation of US manipulation (Brzezinski's 'trap'). The chapter stages the ignored-expert moment explicitly: Andropov cuts off Ogarkov's warning with 'Занимайтесь военным делом! А политикой займемся мы, партия, Леонид Ильич!' ('You handle military affairs! We — the Party — will handle politics, Leonid Ilyich!') — the General Staff's professional judgment overruled by Politburo ideology, with the consequence Ogarkov predicted arriving in full. The soldiers are honored, the leadership condemned.",
+   "alignment": {
+    "global_key": "cold-war"
+   },
+   "source": {
+    "title": "Soviet Foreign Policy 1964-1985 and the Eve of Reform",
+    "publisher": "history.ru / Российское военно-историческое общество (RVIO)",
+    "year": 2026,
+    "grade": "11",
+    "url": "https://history.ru/teacher/istoriya-rossii-2/vneshnyaya-politika-sssr-v-1964-1985-gg-3/article/uroki-nieobiavliennoi-voiny",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ru-osv2-nonratification",
+   "country": "RU",
+   "subject": "national-history",
+   "title": {
+    "en": "SALT II signed but never ratified by the US",
+    "local": "ОСВ-2 подписан, но не ратифицирован США"
+   },
+   "date": {
+    "start": 1979,
+    "precision": "year",
+    "display": "18 June 1979 (signed); never ratified"
+   },
+   "location": [
+    "Vienna, Austria"
+   ],
+   "actors": [
+    "Leonid Brezhnev",
+    "Jimmy Carter",
+    "US Congress"
+   ],
+   "summary_as_taught": "The Strategic Arms Limitation Treaty (SALT II) was signed in Vienna but never ratified by the US Congress, which used the Soviet intervention in Afghanistan as a pretext. The textbook asserts that President Carter signed it knowing full well that the US would not bring it into force, citing the memoirs of Central Committee official Valentin Falin. This episode is taught as an example of US duplicity and the futility of trusting Western arms control promises.",
+   "quote": {
+    "text": "президент Картер поставил вместе с Брежневым подпись под договором ОСВ-2, загодя зная, что США не введут его в силу",
+    "translation_en": "President Carter affixed his signature alongside Brezhnev to the SALT II treaty, knowing full well that the US would not bring it into force.",
+    "locator": "Эта лукавая 'разрядка', paragraph beginning '18 июня 1979 году...' at https://history.ru/teacher/istoriya-rossii-2/sssr-i-mir-v-nachale-1980-h-gg-predposylki-reform-3/article/eta-lukavaya-razryadka"
+   },
+   "themes": [],
+   "themes_proposed": [
+    "broken-treaty"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The narrative stresses intentional deception by the US and sets up a pattern of Western untrustworthiness that continues through the 1980s and into the post-Soviet period; the 'détente' is called 'crafty' (лукавая). No existing vocabulary key captures this precise spirit (a treaty kept in bad faith by an ostensible equal, distinct from unequal-treaty's treaties signed under coercion) — proposed as a candidate; watch for partners in other Cold War-era lanes.",
+   "alignment": {
+    "global_key": "cold-war"
+   },
+   "source": {
+    "title": "Soviet Foreign Policy 1964-1985 and the Eve of Reform",
+    "publisher": "history.ru / Российское военно-историческое общество (RVIO)",
+    "year": 2026,
+    "grade": "11",
+    "url": "https://history.ru/teacher/istoriya-rossii-2/sssr-i-mir-v-nachale-1980-h-gg-predposylki-reform-3/article/eta-lukavaya-razryadka",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ru-afghan-war-heroism-sacrifice",
+   "country": "RU",
+   "subject": "national-history",
+   "title": {
+    "en": "Soviet soldiers in Afghanistan: duty and sacrifice",
+    "local": "Советские солдаты в Афганистане: долг и жертва"
+   },
+   "date": {
+    "start": 1979,
+    "end": 1989,
+    "precision": "year",
+    "display": "1979-1989"
+   },
+   "location": [
+    "Afghanistan"
+   ],
+   "actors": [
+    "620,000 Soviet servicemen",
+    "15,051 killed"
+   ],
+   "summary_as_taught": "About 620,000 Soviet officers, ensigns, sergeants, and soldiers served in Afghanistan; 15,051 gave their lives 'rendering internationalist assistance to the friendly Afghan people.' The textbook honors them as having fulfilled their military duty with honor, contrasting their heroism with the incompetence and neglect of the country's leadership, who later refused to greet returning soldiers. The war's combat experience was initially undervalued but later applied in the North Caucasus.",
+   "quote": {
+    "text": "15 051 из них отдали жизни, оказывая интернациональную помощь дружественному афганскому народу",
+    "translation_en": "15,051 of them gave their lives rendering internationalist assistance to the friendly Afghan people.",
+    "locator": "Уроки необъявленной войны, first paragraph at https://history.ru/teacher/istoriya-rossii-2/vneshnyaya-politika-sssr-v-1964-1985-gg-3/article/uroki-nieobiavliennoi-voiny"
+   },
+   "themes": [
+    "heroism",
+    "sacrifice"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The textbook uses the Afghan War to teach both the valor of ordinary soldiers and the failure of the political leadership. It notes that the state initially disowned the veterans ('I didn't send you there'), but later the experience was rehabilitated. The framing is patriotic towards the soldiers, critical towards the party elite.",
+   "alignment": {
+    "global_key": "cold-war"
+   },
+   "source": {
+    "title": "Soviet Foreign Policy 1964-1985 and the Eve of Reform",
+    "publisher": "history.ru / Российское военно-историческое общество (RVIO)",
+    "year": 2026,
+    "grade": "11",
+    "url": "https://history.ru/teacher/istoriya-rossii-2/vneshnyaya-politika-sssr-v-1964-1985-gg-3/article/uroki-nieobiavliennoi-voiny",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ru-true-allies-army-fleet",
+   "country": "RU",
+   "subject": "national-history",
+   "title": {
+    "en": "Lesson: Russia's only reliable allies are its army, fleet, and nuclear shield",
+    "local": "Урок: у России только надёжные союзники — армия, флот и ядерный щит"
+   },
+   "date": {
+    "start": 2014,
+    "precision": "year",
+    "display": "2014 (when Russia matched US nuclear parity)"
+   },
+   "location": [
+    "Russia"
+   ],
+   "actors": [
+    "Russian state",
+    "Russian Armed Forces"
+   ],
+   "summary_as_taught": "The chapter concludes with two 'disheartening lessons': first, that trusting any treaty with the US or the West is the height of naivety; second, that Russia has always had only two reliable allies — its army and its navy, to which the modern nuclear missile shield has been added. The textbook cites the 2014 nuclear parity achieved through new missiles and Borei-class submarines as a basis for safe 'détente' without repeating past mistakes.",
+   "quote": {
+    "text": "у России по-прежнему только два надёжных союзника – армия и флот",
+    "translation_en": "Russia still has only two reliable allies — the army and the navy.",
+    "locator": "Эта лукавая 'разрядка', final paragraph at https://history.ru/teacher/istoriya-rossii-2/sssr-i-mir-v-nachale-1980-h-gg-predposylki-reform-3/article/eta-lukavaya-razryadka"
+   },
+   "themes": [],
+   "themes_proposed": [
+    "self-reliance"
+   ],
+   "emphasis": 4,
+   "framing_notes": "This is the textbook's most explicit normative claim: a foreign-policy lesson for the present, and the article's tone throughout is openly polemical rather than measured — it opens by tracing Cold War 'détente' back to alleged 1945 US/UK plans to attack the USSR ('Unthinkable', 'Dropshot'), calls every subsequent US-Soviet arms treaty a case of American bad faith honored only 'as long as it's convenient,' and turns sharply personal against Gorbachev, accusing him of trading the Afghanistan withdrawal, non-interference in Baltic secession, and the paid withdrawal of Soviet troops from Germany for Western applause because 'his main life priority had become being adored by his Western audience' — his own ally Shevardnadze is quoted undercutting Gorbachev's later claim of having been deceived ('everything was the result of negotiations'). The chapter frames post-Soviet arms control as a chain of betrayals culminating in the argument that only military strength guarantees security. No existing theme key captures the self-reliance/distrust-the-world conclusion drawn here; proposed as a candidate.",
+   "alignment": {
+    "global_key": "cold-war"
+   },
+   "source": {
+    "title": "Soviet Foreign Policy 1964-1985 and the Eve of Reform",
+    "publisher": "history.ru / Российское военно-историческое общество (RVIO)",
+    "year": 2026,
+    "grade": "11",
+    "url": "https://history.ru/teacher/istoriya-rossii-2/sssr-i-mir-v-nachale-1980-h-gg-predposylki-reform-3/article/eta-lukavaya-razryadka",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  }
+ ]
+}

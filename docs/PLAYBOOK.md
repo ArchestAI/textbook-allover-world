@@ -314,7 +314,39 @@ viz/       index.html (reads data.js) · data.js (generated — never hand-edit)
 
 ---
 
-## 10. Status & next (updated 2026-07-22)
+## 10. Status & next (updated 2026-07-23)
+
+**Addendum 2026-07-23 — RUSSIA LANDS. Thirteen lanes · 3,732 events · parity green.**
+The 23-agent Tier-3 fleet promoted 470 supplement events at 0 validator problems
+(166 prefix + 470 = 635 RU events, 2nd-largest lane). Every known gap closed in the
+same pass: the first real Poltava, the Ugra Stand restored from its dedicated
+article, the Mongol conquest proper (mongol-invasions gains its 5th lane), and the
+1921–23 famine — found under the portal's /read/ tree that the course-tree sweep
+never visited (a course-tree sweep is not a portal sweep; FIELD-NOTES). Registry:
+8 new keys (yugoslav-wars, league-of-nations, treaty-of-versailles-1919 with six
+lanes on arrival, munich-agreement-1938, molotov-ribbentrop-pact-1939,
+soviet-union-dissolution-1991, time-of-troubles single-lane per the Harappa
+precedent, space-race), 21 notes refreshed, 75 events tagged across 9 lanes;
+atomic-bombings reaches NINE lanes (Russia teaches a demonstration aimed at
+Moscow, beside a hibakusha's testimony); cuban-missile-crisis six. Themes:
+mercy-in-victory promoted (EG+RU); ideology-versus-expertise 3rd lane, 7 events
+deep. The record-don't-grade discipline held under pressure and cut both ways —
+the GKChP arc trends toward vindicating the plotters and is recorded so; the
+book condemns Solzhenitsyn, not the Gulag, and is recorded so; the state line
+argues with itself over Munich→Pact causation (three articles, three framings)
+and the disagreement is the data. Defect classes crystallized for FIELD-NOTES:
+outside-knowledge ATTRIBUTION (Terekhov/Prittwitz wrong-guess proofs),
+closing-guillemet punctuation drift, cross-tree verbatim republication (fingerprint
+content, not URLs), headline-vs-body mismatch, silent Tier-1 skips (sweep
+manifest-vs-outputs before declaring a fleet done), the 64k output-cap kill
+(no-echo guard), NBSP/soft-hyphen invisibles (\u00ad now stripped in _norm).
+Validator: source.kind enum aligned + 124 stragglers normalized; null-quote and
+URL-drift WARNs live at Tier-2. Mining: incremental prep emitted exactly the RU
+delta (1,965 figure rows / 823 places / 635 stance events), 89/89 batches green,
+figures.json 8,360 canonical (Hitler/Mussolini/USSR at 10 lanes), places.json
+2,452 (1,107 geocoded). Viz: 13 countries, gaze index 987 cross-gaze events.
+
+Superseded header — ## 10. Status & next (updated 2026-07-22)
 
 **Addendum 2026-07-22 — Singapore at full weight, Russia under construction.** The
 HistorySG sweep: 567-article catalog (the ~283 estimate was an undercount), 516

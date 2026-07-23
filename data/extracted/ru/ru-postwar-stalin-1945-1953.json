@@ -1,0 +1,138 @@
+{
+ "events": [
+  {
+   "id": "ru-1947-monetary-reform",
+   "country": "RU",
+   "subject": "national-history",
+   "title": {
+    "en": "The 1947 Monetary Reform and the Abolition of Ration Cards",
+    "local": "Денежная реформа 1947 г. и отмена карточной системы"
+   },
+   "date": {
+    "start": 1947,
+    "precision": "day",
+    "display": "14 December 1947"
+   },
+   "location": [
+    "Moscow",
+    "USSR"
+   ],
+   "actors": [
+    "Joseph Stalin (Иосиф Сталин)",
+    "Andrei Zhdanov (Андрей Жданов)",
+    "Lavrentiy Beria (Лаврентий Берия)",
+    "Soviet government",
+    "Soviet population"
+   ],
+   "summary_as_taught": "The chapter presents the 1947 monetary reform and simultaneous abolition of ration cards as a harsh but necessary measure to stabilize the Soviet economy after the war. The reform exchanged old rubles for new at a 10:1 rate, heavily taxing those who had saved cash, especially peasants. The state justified it as a 'last sacrifice' to eliminate speculation and create a strong ruble. The chapter also highlights corruption: Beria secretly deposited large sums before the reform to avoid losses. The public reacted with panic buying of durable goods, from pianos to tubeteikas.",
+   "quote": {
+    "text": "Ho надо, чтобы часть жертв приняло на себя и население, тем более, что это будет последняя жертва.",
+    "translation_en": "But it is necessary that part of the sacrifices be borne by the population, especially since this will be the last sacrifice.",
+    "locator": "Постановление Совмина СССР, ЦК ВКП(б) от 14.12.1947 N 4004, cited in article at https://history.ru/teacher/istoriya-rossii-2/vosstanovlenie-i-razvitie-ekonomiki-i-socialnoy-sfery-3/article/otmiena-kartochiek-event"
+   },
+   "themes": [
+    "reform",
+    "critical-eye"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The textbook dedicates significant space to the reform's impact on ordinary people, especially peasants, and notes the contradiction between state rhetoric and popular suffering. It includes a critical subsection on Beria's fraud, showing corruption at the highest levels. The chapter frames the reform as a state-imposed sacrifice that helped post-war recovery but at great human cost. (The 'sacrifice' invoked here — жертва — is financial, not mortal, so the theme tag is `reform`/`critical-eye` rather than the `sacrifice` spirit, which this vocabulary reserves for honored deaths.)",
+   "source": {
+    "title": "§ vosstanovlenie i razvitie ekonomiki i socialnoy sfery - Отмена карточек (5 min read)",
+    "publisher": "История.РФ (Российское военно-историческое общество)",
+    "year": 2025,
+    "grade": "11",
+    "url": "https://history.ru/teacher/istoriya-rossii-2/vosstanovlenie-i-razvitie-ekonomiki-i-socialnoy-sfery-3/article/otmiena-kartochiek-event",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ru-famine-1946-1947",
+   "country": "RU",
+   "subject": "national-history",
+   "title": {
+    "en": "The Famine of 1946–1947",
+    "local": "Голод 1946–1947 годов"
+   },
+   "date": {
+    "start": 1946,
+    "end": 1947,
+    "precision": "year",
+    "display": "1946–1947"
+   },
+   "location": [
+    "USSR: Ukraine, Moldova, Central Black Earth Region, Lower and Middle Volga"
+   ],
+   "actors": [
+    "Soviet peasants",
+    "Soviet government",
+    "Ministry of State Security (MGB)",
+    "Viktor Popov (historian quoted)"
+   ],
+   "summary_as_taught": "The chapter describes the severe drought of 1946 as matching the scale of the 1891 drought and, in territorial reach, even exceeding the notorious famine of 1921 — compounding the devastation of war on top of that comparison. Despite the catastrophic harvest, the government maintained high grain procurement quotas and even exported grain abroad, exacerbating the famine. The textbook includes harrowing letters from starving peasants, many from Voronezh and Stalingrad regions, who describe eating acorns and swelling from hunger; it separately states that child mortality rose sharply. About 80,000 deaths from dystrophy and related diseases are reported in Moldova alone. The chapter criticizes the regime's decision to prioritize grain exports over feeding its own people.",
+   "quote": {
+    "text": "Надвигающийся голод страшит, моральное состояние подавленное. Дети наши живут зверской жизнью — вечно злы и голодны.",
+    "translation_en": "The impending famine terrifies us, our morale is depressed. Our children live a beastly life — eternally angry and hungry.",
+    "locator": "Letter from M.S. Efremova, Voronezh region, cited in 'Выдержки из перлюстрированных писем', at https://history.ru/teacher/istoriya-rossii-2/vosstanovlenie-i-razvitie-ekonomiki-i-socialnoy-sfery-3/article/golod-v-sssr-event"
+   },
+   "themes": [
+    "endurance",
+    "common-life"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter uses firsthand letters as primary sources, giving voice to ordinary people. It explicitly calls out the contradiction between the state's foreign policy goals and domestic suffering. The narrative is critical of the government's handling of the crisis, highlighting the human cost of the regime's priorities.",
+   "source": {
+    "title": "§ vosstanovlenie i razvitie ekonomiki i socialnoy sfery - Голод в СССР (4 min read)",
+    "publisher": "История.РФ (Российское военно-историческое общество)",
+    "year": 2025,
+    "grade": "11",
+    "url": "https://history.ru/teacher/istoriya-rossii-2/vosstanovlenie-i-razvitie-ekonomiki-i-socialnoy-sfery-3/article/golod-v-sssr-event",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ru-grain-export-during-famine",
+   "country": "RU",
+   "subject": "national-history",
+   "title": {
+    "en": "Grain Exports During the Famine",
+    "local": "Экспорт зерна в период голода"
+   },
+   "date": {
+    "start": 1946,
+    "end": 1950,
+    "precision": "year",
+    "display": "1946–1950"
+   },
+   "location": [
+    "USSR: France, Bulgaria, Romania, Poland, Czechoslovakia, Berlin"
+   ],
+   "actors": [
+    "Soviet government",
+    "French Communist Party",
+    "Soviet peasants"
+   ],
+   "summary_as_taught": "The chapter reveals that the Soviet Union continued to export significant grain even during the 1946–1947 famine: 1.7 million tons in 1946 alone, of which roughly 0.5 million tons went to France specifically — and, the chapter states plainly, for political purposes, to bolster the French Communist Party's standing ahead of elections. Peasants in starving regions bitterly noted the contradiction, with some writing that the government shipped grain to 'eternal enemies' (Berlin, in 1948) while they starved. The textbook suggests that this policy was a choice, not a necessity, and criticizes the regime for selling grain abroad while its own people died of hunger.",
+   "quote": {
+    "text": "Меньше продавать хлеба за границу. Кормить досыта свой народ...",
+    "translation_en": "Sell less grain abroad. Feed your own people to the full...",
+    "locator": "Peasant quote from V.P. Popov, 'Государственный резерв хлеба в СССР и социальная политика', cited in article at https://history.ru/teacher/istoriya-rossii-2/vosstanovlenie-i-razvitie-ekonomiki-i-socialnoy-sfery-3/article/golod-v-sssr-event"
+   },
+   "themes": [
+    "critical-eye"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter presents this as a stark moral and political critique. It juxtaposes official justifications (helping allies) with the suffering of the population, and includes direct quotes from peasants expressing anger. The narrative encourages students to question the government's priorities and the human cost of foreign policy.",
+   "source": {
+    "title": "§ vosstanovlenie i razvitie ekonomiki i socialnoy sfery - Голод в СССР (4 min read)",
+    "publisher": "История.РФ (Российское военно-историческое общество)",
+    "year": 2025,
+    "grade": "11",
+    "url": "https://history.ru/teacher/istoriya-rossii-2/vosstanovlenie-i-razvitie-ekonomiki-i-socialnoy-sfery-3/article/golod-v-sssr-event",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  }
+ ]
+}

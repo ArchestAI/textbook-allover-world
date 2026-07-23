@@ -258,6 +258,32 @@
   re-checkable mechanically, and it was. The repair pattern lives in the 2026-07-19
   session's apply-fixes scripts; the gate is permanent.
 
+- **2026-07-23 · invisible characters defeat the exact-match gate.** History.ru's
+  rendered text embeds NBSP (U+00A0) mid-phrase and SOFT HYPHEN (U+00AD) mid-word;
+  `_norm()` strips neither, so a quote that looks identical on screen silently fails
+  verbatim matching. A human diffing by eye cannot see the difference — that's the
+  point. Fix queued: fold U+00A0 into the whitespace class, strip U+00AD. Until then:
+  when a clean-looking quote fails, hexdump the source span before blaming the model.
+- **2026-07-23 · closing-guillemet terminal-punctuation drift.** When the source reads
+  `«quote».` — true terminal mark OUTSIDE the guillemet, attached to the wrapping
+  sentence — drafters append their own period inside the quote to make it look
+  finished. Four instances, three files, two different providers in one batch; it
+  reads correctly at a glance and only byte-exact tails catch it. Tier-3 checklist:
+  whenever a quote ends at a closing quote-mark, check which side of it the source
+  puts the punctuation.
+- **2026-07-22/23 · the Cyrillic abbreviation list is a hydra.** Three heads so far:
+  initials (Г.Н., И.В.), «т.н.», and year-abbreviations («1960 г.», «гг.») — each
+  produced phantom "quote is N sentences" failures until patched into
+  check_quote_compliance. Rule of thumb now proven twice: **a Russian quote flagged
+  for "too many sentences" is an abbreviation-list bug until shown otherwise** (the
+  §6 "suspect the validator" lesson, Cyrillic edition).
+- **2026-07-22 · quote:null is a fabrication tell.** Both fabricated events dropped
+  from one audit batch carried null quotes — over-eager gap-filling doesn't bother
+  inventing verbatim text. Cheap heuristic queued: Tier-2 WARN (not fail) on
+  null-quote events so Tier-3 reads those first. Caveat from the same fleet: the
+  framing_notes flavor of fabrication (see Pavlov entry) carries a real quote and
+  hides its inventions in prose — the null tell catches only the lazy variant.
+
 ## Ops & harness
 
 - **Downloads lie.** EBA (Turkey) and elearn.moe.gov.et (Ethiopia) silently truncate
@@ -392,6 +418,46 @@
   (the standing pattern) fixed it in one pass; the lesson is narrower: when an agent
   dies mid-task, audit its *beliefs* in the relaunch brief, not just its files — state
   the disputed rule explicitly so the successor doesn't inherit the error.
+
+- **2026-07-22 · the timeout saga: a guard is only proven at the timescale and
+  blocking-state it must fire in.** Five mechanisms to one lesson. SSE keepalives
+  defeat socket timeouts (the 8-hour silent hang); perl alarm-exec passed isolation,
+  failed production; a bash watchdog captured an empty PID (`"$@" & local c=$!` —
+  local's assignment swallowed `$!`; split the lines); in-python signal.alarm passed
+  a 5-second end-to-end test then was silently lost during long SSL reads on macOS.
+  Final, reliable: daemon threading.Timer → os._exit(124) inside the worker, plus an
+  external ps-etime reaper in the monitor. 5s tests validate wiring, not delivery
+  under load.
+- **2026-07-22 · health-probe the generation path.** The minimax relay's /models
+  returned 200 while /chat/completions hung indefinitely. A listing endpoint proves
+  the process is up, not that the expensive path works. All provider probes now send
+  a 1-token generation request. (Same shape as "the driver looked alive" — a waiting
+  parent with 0 CPU is not a zombie; verify what a PID is before killing it.)
+- **2026-07-23 · resumable drivers can mask never-produced output.** Three units in
+  an 88-unit fleet had NO draft and NO .failed file — Tier-1 was SIGKILL'd before
+  first write, and the driver's SKIP-if-drafted logic marched on; the gap only
+  surfaced when an auditor went looking for its assigned draft. Rule: before
+  declaring a drafting fleet done, sweep manifest slugs against actual output files
+  (extracted ∪ drafts ∪ failed) — "the driver finished" is not "every unit produced
+  output." Recovery precedent: auditors hand-draft the missing units at Tier-3
+  quality (SG/EG war-stories path).
+- **2026-07-23 · check the namespace before minting a sibling slug.** Coordinator
+  wrote a new unit to `<family>-3.txt` without checking whether -3 existed; it did —
+  a landed, audited unit — and the write clobbered the source file its quotes
+  validate against. Recovery: rebuilt byte-faithfully from the fetch cache (the
+  landed JSON revalidating at 0 problems is the proof of faithful reconstruction);
+  the new unit re-registered under a descriptive, collision-proof slug. The fetch
+  cache is a first-class recovery asset — keep it through consolidation.
+- **2026-07-23 · concurrent Tier-3 promotion needs post-write re-sweeps and a live
+  coordinator.** Three real races in one fleet: two agents independently minted the
+  same id for different events (pre-write checks both passed; the collision existed
+  only after both wrote); two agents landed the same 1480 standoff from different
+  units (content twin, no id collision — caught by coordinator cross-check, resolved
+  by merge); two agents landed opposite-framing Munich events (resolved as
+  keep-both + cross-refs, the RIGHT call — the framings disagree, which is data).
+  Pattern: pre-write id checks are necessary, not sufficient; re-sweep after writing,
+  and give mid-flight agents dedup warnings the moment a sibling lands overlapping
+  content.
 
 ## Data & meaning
 
@@ -652,3 +718,78 @@
   independently reached for the same missing words — strong evidence the concepts are
   real axes, not one model's idiom. values.md is v2 (20 virtues / 11 vices); 25 tags
   backfilled from proposals.
+
+- **2026-07-22 · running budgets truncate silently (THE sourcing bug).** All 33
+  history.ru units were fetched with a running per-unit word budget: a long early
+  article exhausted it and every later paragraph was skipped with no warning —
+  ~145 of ~215 paragraph sections empty, and the missing tail held Stalingrad, the
+  Leningrad blockade, collectivization, Poltava, the 1861 emancipation. The prefix
+  looked plausible, which is what made it dangerous: **truncation that preserves a
+  coherent prefix is invisible to spot-reads.** Fixes now standing: per-paragraph
+  budgets, loud skip warnings, and an emptiness census (grep for header-only
+  sections) before any lane is declared sourced.
+- **2026-07-22 · quote-laundering.** A fabricated event carrying a REAL verbatim
+  quote lifted from an unrelated passage — the shingle gate proves the string
+  exists, not that the event does. Subject-swap variants passed at ~91% similarity.
+  Only meaning-level audit catches it: Tier-3's question is "does this quote belong
+  to THIS event's episode?", never "is this quote in the file?"
+- **2026-07-22 · the Pavlov save: framing_notes are where the worst fabrications
+  hide.** A draft asserted "late-life anti-Semitic statements," "vicious attacks on
+  Soviet psychiatrists," and "a Cheka file on the family" about Pavlov — none of it
+  in the source. Serious unverified claims about real, named people ride in prose
+  fields no quote gate ever touches. Heuristic adopted: any framing_notes clause
+  asserting a specific dated fact that the quote+summary don't support gets checked
+  against the source line-by-line.
+- **2026-07-23 · outside-knowledge ATTRIBUTION, the fleet's #1 defect class.** A
+  real, historically-plausible proper name inserted for a role the text leaves
+  anonymous: Tikhonov as Stirlitz's actor, Kościuszko for "the 1794 uprising,"
+  Voroshilov for "советское командование," Jodl/Keitel at Nuremberg. The proof it's
+  guessing, not knowledge: two expansions of bare initials were WRONG ("В. Терехов"
+  → draft said Viktor, real man Stanislav; "генерал П." → draft said Hermann von
+  Prittwitz, real man Maximilian). Distinct from fact-insertion — every instance is
+  "true trivia" that the cited article does not say. Tier-3 duty: verify EVERY named
+  actor appears in the unit text; treat bare-initial expansions as fabrications.
+- **2026-07-23 · the bleed family, refined.** Cross-ARTICLE bleed (actors/details
+  pulled across article boundaries inside one unit) gets deleted; same-article
+  cross-PARAGRAPH bleed (a real stat grafted onto the wrong sidebar's event) gets
+  MOVED to its correct home, not deleted. And the corroboration line: dates/facts
+  about the same underlying event corroborate across a unit's sibling articles;
+  ACTORS do not transfer — a person named only in article A is a fabrication when
+  listed on article B's event.
+- **2026-07-23 · URL dedup misses cross-tree republication.** History.ru publishes
+  at least one article verbatim under both its national-history and world-history
+  course paths — different URLs, identical text; an audited unit nearly landed twice
+  (6 events, exact id collision). URL-level checks provably cannot catch this
+  (0 shared URLs corpus-wide); a paragraph-hash Jaccard sweep found the one true
+  duplicate in 259 articles in seconds. Fingerprint content, not addresses.
+- **2026-07-23 · a course-tree sweep is not a portal sweep.** The 1921–22 famine —
+  a 5-million-death event — was absent from the entire /teacher/ fetch because its
+  articles live only under /read/articles/, a tree the course sweep never links
+  into. When a major topic is missing from a portal-sourced lane, search the portal's
+  OTHER trees before recording "the curriculum omits it." (The omission finding
+  survives either way — the famine is still absent from the taught course tree —
+  but the lane can carry the portal's own telling alongside that fact.)
+- **2026-07-23 · headline-vs-body mismatch.** Lumumba's "We are no longer your
+  monkeys!" is really in the source — only in the article's own TITLE; the body
+  never returns to it. A quote can be verbatim, on-topic, and still misrepresent
+  what the text teaches. Record it as the source's framing choice and say where it
+  lives.
+- **2026-07-23 · feature articles date themselves — use it.** "78 years ago…" /
+  "80 years ago…" in-text lines caught two wrong source.year metadata values that
+  no schema check could see (2025→2016, 2026→2019). Free, textually-grounded
+  metadata validation on any anniversary-style source.
+- **2026-07-23 · record-the-telling extends to spellings, names, and maps.** Kept
+  as taught, flagged factually, never silently corrected: "Амьин" for Mao Anying;
+  "José" Toro Ruilova (historically David); "Pristina, Serbia" per the text's own
+  «Приштина (Сербия)»; a photo caption dating Munich to "30 October 1938." The
+  correction impulse is itself an outside-knowledge insertion — note the variance
+  in framing_notes and let the source be wrong in its own voice.
+- **2026-07-23 · verbose agents die at the output cap; the work was never the
+  problem.** Three stance-tagging agents on the RU fleet failed identically at the
+  64k output-token ceiling — not on the judgments (sibling agents finished the same
+  task with ~8KB outputs) but on process verbosity: tabulating ~70KB input files in
+  their own responses while "working through" them. The guard that fixed it: an
+  explicit no-echo instruction (never reproduce input rows/summaries/quotes in your
+  own text; hold judgments mentally; the only large output is the final compact
+  file). Same family as the timeout lesson — the failure mode lives in the harness
+  budget, not the task, and the fix is stated discipline, not smaller batches.

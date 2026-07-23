@@ -1,0 +1,4257 @@
+{
+ "meta": {
+  "generated": "2026-07-23",
+  "model": "sonnet fleet + gate",
+  "vocab_version": 2,
+  "status": "tagged"
+ },
+ "events": {
+  "ru-1905-bloody-sunday": {
+   "upholds": [
+    "justice-cry"
+   ],
+   "condemns": [
+    "oppression"
+   ],
+   "advocates": "Bloody Sunday proved the tsar was no protector of the people, only the figurehead of a cruel, indifferent bureaucracy."
+  },
+  "ru-1918-second-orthography-decree": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-1918-spelling-reform-decree": {
+   "upholds": [
+    "reform",
+    "knowledge-quest"
+   ],
+   "condemns": [],
+   "advocates": "Simplifying the alphabet was a blow struck against illiteracy itself, the moral of the whole spelling-reform story."
+  },
+  "ru-1919-likbez-decree": {
+   "upholds": [
+    "knowledge-quest",
+    "reform"
+   ],
+   "condemns": [],
+   "advocates": "Only the Bolsheviks, unlike Tsarist Russia or the Provisional Government, treated mass literacy as a concrete state priority."
+  },
+  "ru-1924-italian-election": {
+   "upholds": [],
+   "condemns": [
+    "tyranny"
+   ],
+   "advocates": "Mussolini's 1924 election victory merely rubber-stamped a coup already completed in 1922 — a template that would inspire other dictators."
+  },
+  "ru-1929-wall-street-crash": {
+   "upholds": [
+    "critical-eye"
+   ],
+   "condemns": [],
+   "advocates": "Capitalism's 1929 crash proves the system is inherently unstable — the New Deal did not fix it, only a new war did."
+  },
+  "ru-1933-national-industrial-recovery-act": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-1946-decree-zvezda-leningrad": {
+   "upholds": [],
+   "condemns": [
+    "tyranny",
+    "suppression-of-knowledge"
+   ]
+  },
+  "ru-1947-monetary-reform": {
+   "upholds": [
+    "critical-eye"
+   ],
+   "condemns": [
+    "corruption"
+   ],
+   "advocates": "The 1947 reform was sold as a final shared sacrifice for recovery, but Beria's own secret profiteering exposed the gap between state rhetoric and elite privilege."
+  },
+  "ru-1948-composer-purge": {
+   "upholds": [],
+   "condemns": [
+    "tyranny",
+    "suppression-of-knowledge"
+   ]
+  },
+  "ru-1953-hydrogen-bomb": {
+   "upholds": [
+    "knowledge-quest",
+    "builders"
+   ],
+   "condemns": []
+  },
+  "ru-1956-unrealized-orthographic-reform": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-1958-composers-rehabilitation": {
+   "upholds": [
+    "reform"
+   ],
+   "condemns": []
+  },
+  "ru-1993-constitution-referendum": {
+   "upholds": [
+    "popular-sovereignty"
+   ],
+   "condemns": [],
+   "advocates": "The new Constitution, approved by popular vote, closed the Soviet chapter and founded a strong presidential republic."
+  },
+  "ru-1993-constitutional-crisis": {
+   "upholds": [
+    "national-unity"
+   ],
+   "condemns": [
+    "disunity"
+   ],
+   "advocates": "Russia stood on the brink of civil war in 1993, and Yeltsin's victory rebuilt the state on a stronger constitutional footing."
+  },
+  "ru-1993-storming-of-the-white-house": {
+   "upholds": [],
+   "condemns": [
+    "disunity"
+   ],
+   "advocates": "The 1993 crisis is remembered as a tragic wound that discredited 'democracy' as a word in Russian politics."
+  },
+  "ru-1996-presidential-election": {
+   "upholds": [],
+   "condemns": [
+    "tyranny",
+    "disunity",
+    "stagnation"
+   ],
+   "advocates": "The 1996 election exposed a Russia split by class and ideology, won through media manipulation and oligarch money, with the leader's concealed illness echoing late-Soviet stagnation."
+  },
+  "ru-1998-financial-crisis": {
+   "upholds": [],
+   "condemns": [
+    "corruption"
+   ],
+   "advocates": "The 1998 default deepened a crisis of authority marked by corruption scandals, but the constitutional succession from Yeltsin to Putin is framed as smooth."
+  },
+  "ru-1999-yeltsin-resignation": {
+   "upholds": [
+    "self-sacrifice"
+   ],
+   "condemns": [],
+   "advocates": "Yeltsin's voluntary, peaceful resignation to make way for new leadership is framed as a selfless, historic act."
+  },
+  "ru-2014-euromaidan-framed-as-coup": {
+   "upholds": [],
+   "condemns": [
+    "tyranny",
+    "oppression",
+    "foreign-domination"
+   ],
+   "advocates": "The 2014 Maidan was an illegal, Western-backed coup that installed an anti-Russian regime which persecuted Russian speakers, the root cause of everything that followed."
+  },
+  "ru-2022-mobilization-accession-new-regions": {
+   "upholds": [
+    "national-unity",
+    "popular-sovereignty",
+    "endurance"
+   ],
+   "condemns": [],
+   "advocates": "The referendums and accession of four regions reflected their people's clear will and were matched by mass mobilization as proof of national resilience."
+  },
+  "ru-2023-ukrainian-counteroffensive-failure": {
+   "upholds": [
+    "endurance"
+   ],
+   "condemns": [],
+   "advocates": "Ukraine's promised 2023 counteroffensive shattered against prepared Russian defenses, proving the Russian army has only grown stronger."
+  },
+  "ru-abdication-nicholas-ii": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-afghan-jihad-to-war-on-terror": {
+   "upholds": [],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "The US created its own enemies by cynically arming and using regional proxies for Cold War advantage, and paid for it on 9/11."
+  },
+  "ru-afghan-war-heroism-sacrifice": {
+   "upholds": [
+    "self-sacrifice"
+   ],
+   "condemns": [],
+   "advocates": "Ordinary soldiers served with honor in Afghanistan, whatever the failures of the leadership that sent them there or neglected them on return."
+  },
+  "ru-afghan-withdrawal": {
+   "upholds": [
+    "self-sacrifice"
+   ],
+   "condemns": [],
+   "advocates": "Soviet soldiers left Afghanistan with honor and dignity intact, whatever judgment history renders on the war itself."
+  },
+  "ru-afghan-withdrawal-staged-1986": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-afghanistan-decision": {
+   "upholds": [],
+   "condemns": [
+    "tyranny"
+   ],
+   "advocates": "A narrow circle overrode expert military warnings and dragged the country into a war that unfolded exactly as those experts predicted."
+  },
+  "ru-agrarian-reform-decree": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-alexander-execution-1339": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-alexander-nevsky-against-west-1240-42": {
+   "upholds": [
+    "liberation"
+   ],
+   "condemns": [
+    "foreign-domination",
+    "betrayal"
+   ],
+   "advocates": "Alexander Nevsky's 1240 victory broke the heavy circle of despair under the Mongol shadow, proving that even a battered Rus could still turn back the West."
+  },
+  "ru-alexander-nevsky-choice": {
+   "upholds": [
+    "cultural-pride"
+   ],
+   "condemns": [],
+   "advocates": "Alexander's refusal of Rome's offer, even at the cost of military help against the Mongols, fixed Russia's civilizational identity as Orthodox rather than Western."
+  },
+  "ru-alexander-reconciled-1337": {
+   "upholds": [
+    "critical-eye"
+   ],
+   "condemns": []
+  },
+  "ru-alma-ata-dissolution": {
+   "upholds": [],
+   "condemns": [
+    "disunity"
+   ],
+   "advocates": "The Soviet Union's dissolution was made final and legal, its successor deliberately built as something lesser than a state."
+  },
+  "ru-andrey-bogolyubsky-prince-of-vladimir": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-andreyeva-letter-1988": {
+   "upholds": [
+    "national-unity"
+   ],
+   "condemns": [
+    "disunity"
+   ],
+   "advocates": "A strong state built at great cost should not be dismantled — a warning the chapter presents as later vindicated by history."
+  },
+  "ru-andropov-succession-1982": {
+   "upholds": [
+    "integrity"
+   ],
+   "condemns": [],
+   "advocates": "Andropov was an honest, sincere leader who ran out of time to do more than tighten the existing system's screws — neither reformer nor tyrant."
+  },
+  "ru-anthony-of-the-caves-1051": {
+   "upholds": [
+    "critical-eye"
+   ],
+   "condemns": []
+  },
+  "ru-anti-cosmopolitanism-campaign": {
+   "upholds": [],
+   "condemns": [
+    "tyranny",
+    "suppression-of-knowledge"
+   ]
+  },
+  "ru-anti-party-group": {
+   "upholds": [],
+   "condemns": [
+    "tyranny"
+   ],
+   "advocates": "Khrushchev's own consolidation of power planted the voluntarism that would later be used to remove him."
+  },
+  "ru-appeasement-policy-britain-france": {
+   "upholds": [],
+   "condemns": [
+    "hypocrisy"
+   ],
+   "advocates": "Western elites appeased Hitler from calculated self-interest, quietly signaling tolerance for his ambitions while paying no domestic political price."
+  },
+  "ru-ara-aid-1921": {
+   "upholds": [
+    "generosity",
+    "one-earth"
+   ],
+   "condemns": [],
+   "advocates": "American aid, though reluctantly accepted on the West's own terms, saved millions of Russian lives during the famine."
+  },
+  "ru-arab-decolonization-wave-1950s": {
+   "upholds": [
+    "liberation"
+   ],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "Decolonization swept the Arab world as one stage in a longer struggle against Western domination, from Egypt's monarchy to Algeria's war for independence."
+  },
+  "ru-arab-spring": {
+   "upholds": [],
+   "condemns": [
+    "foreign-domination",
+    "hypocrisy"
+   ],
+   "advocates": "Western-backed revolution and intervention repeatedly produced chaos, terrorism, and a migrant crisis instead of the freedom it promised."
+  },
+  "ru-arakcheev-military-settlements-1816": {
+   "upholds": [],
+   "condemns": [
+    "oppression"
+   ],
+   "advocates": "Arakcheev's military settlements regimented 400,000 peasants' whole lives by force — a coercive system the chapter refuses to excuse, even while granting its chief architect some human complexity."
+  },
+  "ru-argentina-peron": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-assassination-sergei": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-astrakhan-bulavin-uprisings": {
+   "upholds": [],
+   "condemns": [
+    "tyranny"
+   ],
+   "advocates": "Crushing the Astrakhan and Bulavin revolts came at a ruthless price the state was willing to pay to keep its reforms moving."
+  },
+  "ru-atomic-bombings-hiroshima-nagasaki": {
+   "upholds": [
+    "critical-eye"
+   ],
+   "condemns": [
+    "atrocity"
+   ],
+   "advocates": "The atomic bombings were an unnecessary atrocity aimed less at ending the war than at intimidating the Soviet Union and asserting American dominance."
+  },
+  "ru-atomic-project-decree-1942": {
+   "upholds": [
+    "builders"
+   ],
+   "condemns": [],
+   "advocates": "Wartime Soviet physics, improvised under Kurchatov and enormous state resources, became the industrial system that built the bomb."
+  },
+  "ru-august-coup": {
+   "upholds": [
+    "national-unity"
+   ],
+   "condemns": [],
+   "advocates": "The August coup, once seen as a reactionary power-grab, is increasingly understood by Russians as a well-intentioned attempt to save a collapsing state."
+  },
+  "ru-august-storm-manchuria": {
+   "upholds": [
+    "builders"
+   ],
+   "condemns": [],
+   "advocates": "Soviet planning and logistics were so masterful they shattered Japan's own defensive timetable and reclaimed what Russia had lost in 1904-05."
+  },
+  "ru-austria-hungary-collapse": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-austrian-anschluss-1938": {
+   "upholds": [],
+   "condemns": [
+    "hypocrisy"
+   ],
+   "advocates": "Austria was a willing partner in its own absorption, not history's victim, while the democracies that refused to defend it revealed their own hypocrisy."
+  },
+  "ru-avdiivka-fortress-svo-encirclement": {
+   "upholds": [],
+   "condemns": [
+    "atrocity"
+   ],
+   "advocates": "A decade of Ukrainian fortification and shelling of Donetsk civilians, including anti-personnel mines, made the eventual Russian victory at Avdiivka earned rather than opportunistic."
+  },
+  "ru-avdiivka-history": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-avdiivka-liberation-feb17": {
+   "upholds": [
+    "liberation"
+   ],
+   "condemns": [
+    "hypocrisy"
+   ],
+   "advocates": "Avdiivka's fall is taught as liberation and a decisive checkmate, with Kyiv's own command rivalry and its use of the city to extract Western aid blamed for the defenders' fate."
+  },
+  "ru-baathism-syria-iraq": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-bagration-offensive-1944": {
+   "upholds": [
+    "liberation"
+   ],
+   "condemns": [],
+   "advocates": "Bagration, named for a hero of 1812, is taught as Soviet planning's masterstroke — the destruction of an entire German army group and the liberation of eastern Poland in a single summer offensive."
+  },
+  "ru-baltic-annexation": {
+   "upholds": [
+    "popular-sovereignty"
+   ],
+   "condemns": [],
+   "advocates": "The Baltic states' 1940 entry into the USSR is taught as their own peoples' freely elected, democratic choice, not an imposition."
+  },
+  "ru-baltic-mutual-assistance-pacts": {
+   "upholds": [
+    "critical-eye"
+   ],
+   "condemns": [
+    "hypocrisy"
+   ],
+   "advocates": "Moscow publicly disclaimed any intent to Sovietize the Baltic states even as the leader's own words looked forward to the day they would do it themselves."
+  },
+  "ru-baltic-ss-glorification": {
+   "upholds": [],
+   "condemns": [
+    "hypocrisy"
+   ],
+   "advocates": "Baltic glorification of Waffen-SS veterans as freedom fighters is a shallow, ungrateful rewriting of history that erases the shared Soviet sacrifice that defeated fascism."
+  },
+  "ru-baltic-states-independence-wars": {
+   "upholds": [
+    "liberation"
+   ],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "Baltic independence was hard-won amid manipulation by outside powers pursuing their own interests, not simple liberation."
+  },
+  "ru-bam-railway-decision-1974": {
+   "upholds": [
+    "builders"
+   ],
+   "condemns": [],
+   "advocates": "The BAM is a story of national perseverance across a century, from tsarist idea to Soviet completion to present-day relevance."
+  },
+  "ru-banner-of-victory-reichstag": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "The individually named soldiers who planted the Banner of Victory over the Reichstag are the heroes whose feat crowned the whole war."
+  },
+  "ru-baptism-of-rus-988": {
+   "upholds": [
+    "critical-eye"
+   ],
+   "condemns": [],
+   "advocates": "The Baptism of Rus' in 988 is the single event that most turned the course of Russian history, binding Kiev's prestige, faith, and statecraft to Byzantium."
+  },
+  "ru-battle-of-artemovsk-bakhmut": {
+   "upholds": [
+    "endurance",
+    "self-sacrifice",
+    "liberation"
+   ],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "Artemovsk's grinding 224-day battle is remembered as an unmatched trial of endurance, while the West treats Ukraine as a cheap proxy shielded from the war's real costs."
+  },
+  "ru-battle-of-lesnaya": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-battle-of-molodi-1572": {
+   "upholds": [
+    "builders"
+   ],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "Molodi in 1572, though less remembered than Kulikovo, mattered just as much for Russia's future — a heavily outnumbered Russian force broke a Crimean-Nogai army that aimed to undo the conquests of Kazan and Astrakhan and reduce Russia to tribute again."
+  },
+  "ru-battle-of-poltava": {
+   "upholds": [
+    "mercy"
+   ],
+   "condemns": [],
+   "advocates": "Poltava proved Russian arms could beat the 'invincible' Swedes, and that victory could still be generous — Peter toasted his captured foes as teachers."
+  },
+  "ru-battle-of-the-sit-river": {
+   "upholds": [
+    "self-sacrifice"
+   ],
+   "condemns": []
+  },
+  "ru-battle-of-warsaw-1920": {
+   "upholds": [
+    "self-sacrifice",
+    "national-unity"
+   ],
+   "condemns": [],
+   "advocates": "Former imperial officers set aside their grievances to defend Russia against Poland, in a campaign the chapter honestly admits ended in catastrophe."
+  },
+  "ru-battle-of-wenden-1578": {
+   "upholds": [
+    "critical-eye"
+   ],
+   "condemns": [],
+   "advocates": "Wenden looks like the turning point of the Livonian War, but the chapter itself cautions that a single battle rarely decides a war that lasted twenty-five years."
+  },
+  "ru-beer-hall-putsch-1923": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "Hitler's failed putsch taught him that power must be seized through cunning and legal means, not force — a tactical lesson, not a moral one."
+  },
+  "ru-belovezha-accords": {
+   "upholds": [],
+   "condemns": [
+    "disunity",
+    "betrayal"
+   ],
+   "advocates": "The Soviet Union's end came not as triumph but as a secretive act that blindsided its own president, mourned in verse rather than celebrated."
+  },
+  "ru-berlin-and-german-surrender-may-1945": {
+   "upholds": [
+    "mercy"
+   ],
+   "condemns": []
+  },
+  "ru-berlin-congress": {
+   "upholds": [],
+   "condemns": [
+    "betrayal"
+   ],
+   "advocates": "Russia bled and won the war, then watched the peace conference strip away most of its victory — a betrayal by powers that never fought, and the seed of future Balkan wars."
+  },
+  "ru-berlin-operation-april-16-1945": {
+   "upholds": [
+    "mercy"
+   ],
+   "condemns": []
+  },
+  "ru-berlin-wall-1961": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-big-west-strategy-china-containment": {
+   "upholds": [],
+   "condemns": [
+    "hypocrisy",
+    "foreign-domination"
+   ],
+   "advocates": "The West's 'Big West' project is a controlling architecture, not a retreat, that forces the world to choose between subordination and open conflict."
+  },
+  "ru-birth-of-israel": {
+   "upholds": [
+    "liberation"
+   ],
+   "condemns": [],
+   "advocates": "Soviet diplomacy, not just Western sympathy, was decisive in Israel's birth — a hard-nosed calculation that nonetheless midwifed a people's independence."
+  },
+  "ru-bismarck-bond-war-1887": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-black-hand-salonika-trial": {
+   "upholds": [
+    "critical-eye"
+   ],
+   "condemns": [
+    "tyranny"
+   ],
+   "advocates": "The Salonika trial was a show trial dressed as justice, meant to eliminate a political rival, and history's later reversal proved it a fraud."
+  },
+  "ru-bloody-sunday": {
+   "upholds": [
+    "justice-cry"
+   ],
+   "condemns": [
+    "oppression"
+   ],
+   "advocates": "The petitioners were peaceful human beings crying out against inhuman treatment, and the state answered with gunfire."
+  },
+  "ru-bloody-sunday-casualties": {
+   "upholds": [
+    "critical-eye"
+   ],
+   "condemns": [],
+   "advocates": "Even a famous atrocity's death toll deserves the same critical scrutiny as any other historical claim."
+  },
+  "ru-bolivia-tin-and-nationalization": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-bolotnaya-revolution": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-bolotnikov-battle-moscow": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-bolotnikov-rise": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-bolshevik-defeatism": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-bolshoy-dub-massacre": {
+   "upholds": [
+    "endurance"
+   ],
+   "condemns": [
+    "atrocity"
+   ],
+   "advocates": "A single burned village, its ancient oak scarred but alive again, stands for both the unforgivable scale of Nazi extermination and a people's unkillable endurance."
+  },
+  "ru-boris-gleb-martyrdom-1015": {
+   "upholds": [
+    "self-sacrifice"
+   ],
+   "condemns": [],
+   "advocates": "Boris and Gleb's non-resistant deaths, meeting their killer with Christian love rather than defiance, founded a distinctly Russian ideal of sainthood through suffering."
+  },
+  "ru-boris-godunov-accusation": {
+   "upholds": [
+    "critical-eye"
+   ],
+   "condemns": [],
+   "advocates": "Whether Boris Godunov murdered Tsarevich Dmitry is a case study in how official truth gets manufactured — the charge became fact only years later, under a tsar who needed it to be true."
+  },
+  "ru-boris-godunov-reign": {
+   "upholds": [
+    "knowledge-quest",
+    "reform"
+   ],
+   "condemns": [
+    "suppression-of-knowledge"
+   ],
+   "advocates": "Boris Godunov's ambitious plans for schools and foreign professors were blocked by a fearful clergy, even as chroniclers who praised his wisdom and virtue also whispered that he trusted slanderers against the innocent."
+  },
+  "ru-brazil-vargas-to-military-rule": {
+   "upholds": [
+    "builders"
+   ],
+   "condemns": [],
+   "advocates": "Brazil's military-led development, unlike other dictatorships covered elsewhere in this chapter, gets credited for real economic achievement without dwelling on repression."
+  },
+  "ru-brexit-referendum-2016": {
+   "upholds": [
+    "popular-sovereignty"
+   ],
+   "condemns": [],
+   "advocates": "Brexit was a rational economic choice by a self-governing electorate, a lesson Russia's own Eurasian Union should heed by staying practical."
+  },
+  "ru-brezhnev-constitution-1977": {
+   "upholds": [
+    "critical-eye"
+   ],
+   "condemns": [
+    "hypocrisy"
+   ],
+   "advocates": "A constitution's declared rights mean little without genuine enforcement — a gap this chapter teaches students to see for themselves."
+  },
+  "ru-britain-1975-referendum": {
+   "upholds": [
+    "popular-sovereignty"
+   ],
+   "condemns": []
+  },
+  "ru-britain-eec-1973": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-british-recognition-1924": {
+   "upholds": [
+    "one-earth"
+   ],
+   "condemns": [],
+   "advocates": "British recognition of the USSR came from working-class pressure and economic pragmatism overcoming Conservative hostility, not Labour sympathy for Bolshevism."
+  },
+  "ru-brusilov-breakthrough": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-budapest-siege": {
+   "upholds": [
+    "mercy"
+   ],
+   "condemns": [],
+   "values_proposed": [
+    "perfidy-under-flag-of-truce"
+   ]
+  },
+  "ru-budyonnovsk-hostage-crisis": {
+   "upholds": [],
+   "condemns": [
+    "atrocity"
+   ],
+   "advocates": "Budyonnovsk forced the state into an agonizing choice between projecting strength and saving hostages' lives — it chose to save lives, at a cost."
+  },
+  "ru-buford-soviet-ark-1919": {
+   "upholds": [],
+   "condemns": [
+    "hypocrisy"
+   ],
+   "advocates": "American 'democracy' persecuted its own radicals while claiming liberty, in ironic contrast to the welcome Soviet Russia gave them."
+  },
+  "ru-bukharin-trial-1938": {
+   "upholds": [],
+   "condemns": [
+    "tyranny",
+    "hypocrisy"
+   ],
+   "advocates": "The man who drafted the 1936 Constitution by his own hand, hoping it would open a path to real democracy, was executed by the regime that used his own law against him."
+  },
+  "ru-bulldozer-revolution": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-bulygin-duma": {
+   "upholds": [],
+   "condemns": [
+    "tyranny"
+   ],
+   "advocates": "The Bulygin Duma was never meant to share real power, only to dress autocracy in a legal costume."
+  },
+  "ru-cambodia-khmer-rouge": {
+   "upholds": [],
+   "condemns": [
+    "atrocity",
+    "tyranny"
+   ],
+   "advocates": "Ideological fanaticism divorced from economic reality produced the darkest extreme of socialism's global experiment."
+  },
+  "ru-catherine-memorial-plaque": {
+   "upholds": [
+    "critical-eye"
+   ],
+   "condemns": [],
+   "advocates": "Even a celebrated ruler like Catherine actively authored her own legacy — real history means comparing sources, not accepting a simple legend."
+  },
+  "ru-ceausescu-execution": {
+   "upholds": [],
+   "condemns": [
+    "hypocrisy",
+    "foreign-domination"
+   ],
+   "advocates": "Romania's violent revolution against Ceaușescu, in hindsight, delivered less justice and prosperity than promised — a cautionary parallel for any leader who thinks a 'Euromaidan' ends well for those who ride it."
+  },
+  "ru-central-america-cold-war-upheavals": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-central-womens-sniper-school-1943": {
+   "upholds": [
+    "women-rising",
+    "self-sacrifice"
+   ],
+   "condemns": [],
+   "advocates": "Young women recruited nationwide and hardened through brutal training became a uniquely effective fighting force, more than a tenth of whom paid with their lives."
+  },
+  "ru-cesis-1919": {
+   "upholds": [
+    "liberation"
+   ],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "Cēsis was the battle that secured Latvia's fate to live free of both Russian and German domination."
+  },
+  "ru-chechen-wars": {
+   "upholds": [
+    "national-unity"
+   ],
+   "condemns": [
+    "disunity"
+   ],
+   "advocates": "The Chechen wars are framed as restoring constitutional order against terrorist separatism, not fighting a civil war."
+  },
+  "ru-chernobyl-disaster-1986": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-chervonets-parallel-currency-1922": {
+   "upholds": [
+    "reform"
+   ],
+   "condemns": [],
+   "advocates": "Restoring a stable, gold-backed currency was smart economic pragmatism, not a retreat from socialist principles."
+  },
+  "ru-chervonets-quoted-west": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-chile-coup-1973": {
+   "upholds": [
+    "reform"
+   ],
+   "condemns": [
+    "tyranny",
+    "atrocity"
+   ],
+   "advocates": "Allende's failed policies led to catastrophe, and while Pinochet's terror is condemned, his economic reforms are still credited with correcting course."
+  },
+  "ru-china-communist-victory": {
+   "upholds": [
+    "liberation",
+    "national-unity",
+    "self-sacrifice"
+   ],
+   "condemns": []
+  },
+  "ru-china-mao-catastrophes": {
+   "upholds": [],
+   "condemns": [
+    "tyranny",
+    "suppression-of-knowledge",
+    "atrocity"
+   ],
+   "advocates": "Ideology overriding expertise and unchecked power produced two of the era's worst catastrophes."
+  },
+  "ru-church-valuables-seizure-1922": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-city-statute-1870": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-civil-war-end-ussr-1922": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-cold-war-atomic-standoff": {
+   "upholds": [],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "The Soviet atomic program answered real American plans and threats against the USSR — a defensive necessity, not aggression."
+  },
+  "ru-collapse-of-empires-1918": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "Ten million dead and four empires gone were the price of a peace so fragile that Foch predicted its failure almost to the year."
+  },
+  "ru-collectivization-policy-1927": {
+   "upholds": [
+    "reform"
+   ],
+   "condemns": [],
+   "advocates": "Collectivization was driven by concrete economic necessity — food supply, labor, exports — even though a viable Bukharin-style alternative existed and was set aside."
+  },
+  "ru-colombia-la-violencia-conflict": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-colored-revolutions-wider-wave": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-cominform-founding": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "Stalin's secret plan for a coordinating communist bureau, sprung on allies who thought they were only discussing a newsletter, is presented as simply how great powers played politics."
+  },
+  "ru-comintern-east-strategy": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "Asian communism's spread owed as much to direct Soviet organizing, funding, and schooling as to indigenous nationalism."
+  },
+  "ru-communization-eastern-europe": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "Communist consolidation of Eastern Europe, however harsh its methods, was pragmatic power politics forced by Western encroachment, not a moral failing."
+  },
+  "ru-compiegne-armistice-1918": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "Russia bled in the same war as her allies, but the peace remembered her only as a threat to contain, not a partner to consult.",
+   "values_proposed": [
+    "unequal-ally"
+   ]
+  },
+  "ru-conquest-astrakhan-1556": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-constitution-targowica-1792": {
+   "upholds": [
+    "reform"
+   ],
+   "condemns": [
+    "betrayal",
+    "disunity"
+   ],
+   "advocates": "Poland's Four-Year Sejm was a genuine, dignified national awakening — but its own king's betrayal and its elite's stubborn disunity handed Catherine the pretext to crush it."
+  },
+  "ru-consumer-society-critique": {
+   "upholds": [],
+   "condemns": [
+    "stagnation"
+   ],
+   "advocates": "Consumer society buys comfort at the cost of spiritual emptiness, atomized families, and declining human capital."
+  },
+  "ru-continuity-not-purge-1613": {
+   "upholds": [
+    "critical-eye",
+    "mercy"
+   ],
+   "condemns": [],
+   "advocates": "After 1613 the new Romanov government mostly kept Sigismund's own bureaucrats in office rather than purging them — a pragmatic continuity that cuts against any simple story of traitors punished and patriots rewarded."
+  },
+  "ru-coronation-ivan-iv": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-cost-of-delayed-second-front": {
+   "upholds": [],
+   "condemns": [
+    "betrayal"
+   ],
+   "advocates": "Five million Soviet dead is the price the chapter puts on two years of Allied delay in opening the second front they had promised."
+  },
+  "ru-counting-266-million-losses": {
+   "upholds": [
+    "knowledge-quest"
+   ],
+   "condemns": [],
+   "advocates": "The 26.6 million figure is not propaganda but the product of rigorous demographic science."
+  },
+  "ru-crimea-1783-annexation": {
+   "upholds": [
+    "national-unity"
+   ],
+   "condemns": [],
+   "advocates": "Crimea was always essentially Russian, its 1783 annexation the fulfillment of a long historical claim, not simple conquest."
+  },
+  "ru-crimea-1944-liberation": {
+   "upholds": [
+    "liberation"
+   ],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "Crimea's 1944 liberation is the second anniversary of its 1783 union with Russia, proof of an unbroken claim that outlasts any Ukrainian one."
+  },
+  "ru-crimea-2014-referendum": {
+   "upholds": [
+    "national-unity",
+    "popular-sovereignty"
+   ],
+   "condemns": [
+    "disunity"
+   ],
+   "advocates": "Crimea's 2014 return to Russia was a bloodless, legitimate expression of popular will that closed a wrongful parenthesis opened in 1991."
+  },
+  "ru-crimea-annexation-manifesto": {
+   "upholds": [
+    "national-unity",
+    "tolerance"
+   ],
+   "condemns": [],
+   "advocates": "The 1783 annexation was a reluctant, rights-respecting response to Ottoman provocation, and 2014 simply continued that same historical thread."
+  },
+  "ru-crimea-annexation-manifesto-1783": {
+   "upholds": [
+    "mercy",
+    "builders"
+   ],
+   "condemns": [],
+   "advocates": "Russia's annexation was paternal protection for a Tatar people said to be unable to secure their own freedom, paired with Potemkin's ambitious plan to build the new south."
+  },
+  "ru-crimea-precedent": {
+   "upholds": [],
+   "condemns": [
+    "corruption"
+   ],
+   "advocates": "Crimea proved Russia can grow again as an empire-union state, while Ukraine itself remained a hollowed-out asset for its own ruling clans."
+  },
+  "ru-crimea-slave-trade-ended": {
+   "upholds": [
+    "liberation"
+   ],
+   "condemns": [
+    "oppression"
+   ],
+   "advocates": "Russia's annexation of Crimea closed the book on centuries of Slavic enslavement in its markets — a genuine humanitarian achievement."
+  },
+  "ru-crimea-wwii-1941-1942": {
+   "upholds": [
+    "endurance"
+   ],
+   "condemns": [],
+   "advocates": "Sevastopol's defenders held out against siege until the last possible day, some fighting on afterward as partisans in the quarries."
+  },
+  "ru-crimean-bridge-attack-8-october-2022": {
+   "upholds": [],
+   "condemns": [
+    "atrocity"
+   ],
+   "advocates": "The Crimean Bridge attack was a Ukrainian terrorist act against civilians that justified Russia's subsequent strikes on Ukraine's energy grid."
+  },
+  "ru-crimean-war-catalyst": {
+   "upholds": [
+    "reform"
+   ],
+   "condemns": [
+    "oppression"
+   ],
+   "advocates": "The Crimean defeat exposed serfdom as a national shame and a brake on progress — reform had to come from the tsar himself, before it came from below."
+  },
+  "ru-crisis-1611": {
+   "upholds": [
+    "self-sacrifice"
+   ],
+   "condemns": [
+    "foreign-domination",
+    "disunity"
+   ],
+   "advocates": "By autumn 1611 Russia had hit its lowest point — Smolensk fallen, Moscow burned, Novgorod under Swedish rule, three rival claimants to the throne — until Patriarch Hermogen's dying call to unite against the foreigners began turning civil war into a war of liberation."
+  },
+  "ru-crisis-of-the-1570s": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-cuban-missile-crisis-overview": {
+   "upholds": [
+    "one-earth"
+   ],
+   "condemns": [],
+   "advocates": "Rational compromise between superpowers, even at domestic political cost, averted nuclear catastrophe."
+  },
+  "ru-cuban-revolution": {
+   "upholds": [
+    "liberation"
+   ],
+   "condemns": [],
+   "advocates": "Cuba's revolution against Batista was a heroic, worthy struggle whose alignment with Moscow was natural, not a Cold War liability."
+  },
+  "ru-cultural-dialogue-heritage": {
+   "upholds": [
+    "tolerance"
+   ],
+   "condemns": [],
+   "advocates": "Russia's many peoples and their shared heritage form one treasure to be preserved together, not a source of friction."
+  },
+  "ru-cultural-split": {
+   "upholds": [],
+   "condemns": [
+    "persecution"
+   ],
+   "advocates": "Peter's forced Westernization bought Russia a European veneer at the cost of a lasting rift between an alienated elite and the traditional people — 'the sovereign of Russia humiliated Russians in their own hearts.'"
+  },
+  "ru-czechoslovak-corps-uprising": {
+   "upholds": [],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "The Czechoslovak Corps' revolt was no spontaneous mutiny; the chapter frames it as an Entente-orchestrated intervention that ignited the wider civil war."
+  },
+  "ru-czechoslovakia-munich": {
+   "upholds": [],
+   "condemns": [
+    "betrayal"
+   ],
+   "advocates": "Britain and France's abandonment of their own guarantees to Czechoslovakia is taught as a betrayal that directly emboldened Hitler's next move."
+  },
+  "ru-dalny-sakharov": {
+   "upholds": [
+    "builders",
+    "self-sacrifice"
+   ],
+   "condemns": [],
+   "advocates": "Sakharov's model city at Dalny proved Russian engineering could build something world-class from nothing, even though the engineer died completing it as the city passed to Japan."
+  },
+  "ru-day-of-military-glory-law": {
+   "upholds": [
+    "national-unity"
+   ],
+   "condemns": [],
+   "advocates": "Russia's history is one continuous chain of martial glory, unified under a single day of national remembrance."
+  },
+  "ru-death-of-tsarevich-ivan-1581": {
+   "upholds": [
+    "critical-eye"
+   ],
+   "condemns": []
+  },
+  "ru-decembrist-ideology-formation": {
+   "upholds": [
+    "self-sacrifice",
+    "liberation"
+   ],
+   "condemns": [
+    "tyranny",
+    "oppression"
+   ],
+   "advocates": "The Decembrists were moral exemplars who risked property and life alike to free Russia from serfdom and autocratic despotism."
+  },
+  "ru-decembrist-uprising-square": {
+   "upholds": [
+    "self-sacrifice"
+   ],
+   "condemns": [
+    "tyranny"
+   ],
+   "advocates": "The Decembrists' doomed stand on Senate Square is remembered as an open, complete act of self-sacrifice — even the machinery that crushed them is recorded without approval."
+  },
+  "ru-default-1998": {
+   "upholds": [
+    "endurance"
+   ],
+   "condemns": [],
+   "advocates": "The 1998 default was Russia's rock-bottom collapse and also its turning point — the devaluation that finally forced domestic industry to compete on its own."
+  },
+  "ru-defeat-german-forces-moscow-oscar": {
+   "upholds": [
+    "self-sacrifice"
+   ],
+   "condemns": [],
+   "advocates": "Frontline cameramen who filmed the truth of Moscow's defense at mortal risk to themselves won the world's recognition and disproved Nazi propaganda of invincibility."
+  },
+  "ru-dekulakization-1930": {
+   "upholds": [],
+   "condemns": [
+    "oppression"
+   ],
+   "advocates": "Dekulakization's vague, arbitrary criteria turned local officials' discretion into a system of mass, often unjust suffering — 'people, not cattle,' as contemporaries pleaded."
+  },
+  "ru-denikin-moscow-directive-1919": {
+   "upholds": [
+    "self-sacrifice"
+   ],
+   "condemns": [],
+   "advocates": "Total mobilization of ordinary Communists and Komsomol saved the revolution at its most dangerous hour."
+  },
+  "ru-denunciation-neutrality-pact": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "Soviet diplomacy toward Japan in 1945 was correct and even restrained, not the deceit critics allege."
+  },
+  "ru-deulino-truce-1618": {
+   "upholds": [
+    "endurance"
+   ],
+   "condemns": [],
+   "advocates": "Deulino's terms looked humiliating on paper, but the chapter frames the truce as a strategic triumph — Russia bought time to rebuild, and everything given up in 1618 was won back a generation later under Tsar Alexei."
+  },
+  "ru-dictators-impunity": {
+   "upholds": [],
+   "condemns": [
+    "hypocrisy"
+   ],
+   "advocates": "The West's selective justice protected fascists who had fought the USSR, exposing Cold War loyalty as more important than settling fascism's crimes."
+  },
+  "ru-difficult-questions-list": {
+   "upholds": [
+    "critical-eye"
+   ],
+   "condemns": [],
+   "advocates": "Naming history's most contested questions openly, rather than hiding them, is honest and transparent pedagogy."
+  },
+  "ru-distinguishing-civilian-from-military-losses": {
+   "upholds": [],
+   "condemns": [
+    "atrocity"
+   ],
+   "advocates": "Counting all 26.6 million Soviet dead as one undifferentiated 'price of victory' quietly launders the Nazi genocide committed specifically against civilians."
+  },
+  "ru-dizziness-from-success-1930": {
+   "upholds": [],
+   "condemns": [
+    "hypocrisy"
+   ],
+   "advocates": "Stalin's 'Dizziness from Success' blamed local officials for coercion that the center's own deadlines and quotas had actually driven."
+  },
+  "ru-dollar-red-line-savings-economies": {
+   "upholds": [],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "The dollar's dominance rests on a coercive debt model backed by 'American gunboats,' while Russia, China and India's savings-based economies threaten to make it obsolete."
+  },
+  "ru-double-headed-eagle": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-dpr-lpr-proclamation-2014": {
+   "upholds": [
+    "popular-sovereignty"
+   ],
+   "condemns": [],
+   "advocates": "Donetsk and Luhansk's independence declarations, like Crimea's, reflected the genuine will of their people expressed through referendums."
+  },
+  "ru-drone-strikes-on-moscow-2023": {
+   "upholds": [
+    "endurance"
+   ],
+   "condemns": [],
+   "advocates": "Even drone strikes reaching the Kremlin itself could rattle nothing and achieved nothing but noise."
+  },
+  "ru-duma-end-february-1917": {
+   "upholds": [],
+   "condemns": [
+    "disunity"
+   ],
+   "advocates": "When a state and its own representative body cannot get along, the results are always ruinous, a lesson Russia would have to learn again."
+  },
+  "ru-economic-crisis-1915-1916": {
+   "upholds": [],
+   "condemns": [
+    "corruption"
+   ],
+   "advocates": "The old regime's bureaucratic incompetence and corruption turned wartime hardship into revolutionary tinder."
+  },
+  "ru-ecsc-founding-1951": {
+   "upholds": [
+    "one-earth"
+   ],
+   "condemns": []
+  },
+  "ru-eidelman-pushkin-decembrist-generation": {
+   "upholds": [
+    "cultural-pride"
+   ],
+   "condemns": [],
+   "advocates": "Pushkin and the Decembrists sprang from the same generation and the same ideals — Russian literature's golden age cannot be separated from the era's political awakening."
+  },
+  "ru-emancipation-manifesto-1861": {
+   "upholds": [
+    "reform"
+   ],
+   "condemns": [
+    "oppression"
+   ],
+   "advocates": "Emancipation in 1861 was a real historical boundary, but its freedom was gradual and incomplete — 'temporary obligation' kept freed serfs bound in practice for years."
+  },
+  "ru-empires-collapse-1918": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-entente-formation": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "Beware alliances where you supply the army but others set the agenda.",
+   "values_proposed": [
+    "unequal-ally"
+   ]
+  },
+  "ru-estonian-atrocities-belarus": {
+   "upholds": [],
+   "condemns": [
+    "atrocity"
+   ],
+   "advocates": "Baltic SS and police battalions carried out mass killings of Jews and Soviet civilians on a scale the chapter says today's Baltic states try to erase."
+  },
+  "ru-estonian-ss-creation": {
+   "upholds": [],
+   "condemns": [
+    "atrocity",
+    "hypocrisy"
+   ],
+   "advocates": "The Baltic Waffen-SS legions were made of war criminals and camp guards with a short, inglorious record — a fact today's Baltic glorification of them as freedom fighters obscures."
+  },
+  "ru-eurasian-union": {
+   "upholds": [
+    "national-unity",
+    "popular-sovereignty"
+   ],
+   "condemns": [
+    "disunity"
+   ],
+   "advocates": "The post-Soviet states' 1991 separation was a catastrophe now being peacefully undone through voluntary, sovereign reunification, not Russian imposition."
+  },
+  "ru-failed-anglo-french-talks-1939": {
+   "upholds": [],
+   "condemns": [
+    "hypocrisy"
+   ],
+   "advocates": "London and Paris strung along talks with Moscow while never intending a real alliance, leaving the USSR to conclude the West meant Germany to attack it first."
+  },
+  "ru-fall-of-plevna": {
+   "upholds": [
+    "mercy",
+    "liberation"
+   ],
+   "condemns": [],
+   "advocates": "Victory let Russia be gracious — the tsar returned Osman Pasha's sabre and let his own officers applaud a defeated enemy's courage."
+  },
+  "ru-fall-of-riga-1919": {
+   "upholds": [
+    "endurance"
+   ],
+   "condemns": [],
+   "advocates": "The riflemen's collapse at Riga was a story of human exhaustion and impossible odds, not a failure of will."
+  },
+  "ru-false-dmitry-rebellion": {
+   "upholds": [],
+   "condemns": [
+    "betrayal",
+    "tyranny"
+   ]
+  },
+  "ru-famine-1932-33": {
+   "upholds": [
+    "builders"
+   ],
+   "condemns": [
+    "oppression"
+   ],
+   "advocates": "Collectivization's famine and coercion were real, unjustified costs, but the chapter's final verdict still credits the policy with achieving the industrial leap the country needed."
+  },
+  "ru-famine-1946-1947": {
+   "upholds": [
+    "critical-eye",
+    "endurance"
+   ],
+   "condemns": []
+  },
+  "ru-february-plenum-1937": {
+   "upholds": [],
+   "condemns": [
+    "tyranny"
+   ],
+   "advocates": "The very congress that declared total victory over opposition in 1934 saw more than half its own delegates repressed within three years."
+  },
+  "ru-february-revolution-begins": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-fedor-godunov-murder": {
+   "upholds": [],
+   "condemns": [
+    "betrayal",
+    "tyranny"
+   ],
+   "advocates": "Fedor Godunov, a well-educated sixteen-year-old tsar who ruled only seven weeks, was betrayed by his own commanders and boyars and murdered, his death dressed up as a suicide that a foreign doctor's report contradicted."
+  },
+  "ru-finnish-civil-war-1918": {
+   "upholds": [],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "Finland's brief monarchy was never really Finland's own; it was a German client arrangement that fell the moment its patron lost the war."
+  },
+  "ru-first-bolshevik-decrees": {
+   "upholds": [
+    "one-earth"
+   ],
+   "condemns": [],
+   "advocates": "The new Soviet government's very first acts sought an end to the imperialist war and gave land to the peasants who worked it."
+  },
+  "ru-first-five-year-plan": {
+   "upholds": [
+    "self-sacrifice",
+    "builders"
+   ],
+   "condemns": [],
+   "advocates": "Soviet workers' selfless labor built a genuine industrial power capable of self-defense, despite real hardships and repressive side effects."
+  },
+  "ru-first-militia-lyapunov": {
+   "upholds": [],
+   "condemns": [
+    "disunity"
+   ],
+   "advocates": "The First Militia's real achievement — an actual government and an actual army — collapsed from within when Cossack grievance, answered only with a rope for Lyapunov, tore gentry and Cossacks apart."
+  },
+  "ru-first-moscow-process-1936": {
+   "upholds": [
+    "critical-eye"
+   ],
+   "condemns": [
+    "tyranny"
+   ],
+   "advocates": "The show trial's choreographed theatre of confession is left for the reader to weigh, foreign eyewitness and unresolved 'forgery' verdict included."
+  },
+  "ru-first-moscow-salute-orel-belgorod": {
+   "upholds": [
+    "liberation"
+   ],
+   "condemns": [],
+   "advocates": "Freeing Orel and Belgorod on the same day earned Moscow's first wartime salute — proof, the chapter says, that the war's initiative had finally changed hands."
+  },
+  "ru-first-partition-1772": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-first-russian-scout-campfire": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-first-state-duma-72-days": {
+   "upholds": [
+    "popular-sovereignty"
+   ],
+   "condemns": [
+    "tyranny"
+   ],
+   "advocates": "The First Duma was a sincerely representative body facing an autocracy that would rather dissolve it than concede on land."
+  },
+  "ru-first-tank-attack-somme-1916": {
+   "upholds": [
+    "builders"
+   ],
+   "condemns": [],
+   "advocates": "The tank was born clumsy and half-broken at the Somme, but it was the ancestor of the T-34s that would help win the Great Patriotic War."
+  },
+  "ru-five-year-plan-collectivization-end-of-nep-1929": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "The turn to collectivization in 1929 was justified by cold economic calculation — easier grain extraction, mechanization, labor for industry."
+  },
+  "ru-fleet-cost": {
+   "upholds": [
+    "builders"
+   ],
+   "condemns": []
+  },
+  "ru-foreign-concessions-nep": {
+   "upholds": [
+    "reform",
+    "openness"
+   ],
+   "condemns": [],
+   "advocates": "Bringing in foreign capital and expertise, even for sensitive military production, was pragmatic strength, not weakness."
+  },
+  "ru-formalism-campaign-shostakovich": {
+   "upholds": [],
+   "condemns": [
+    "tyranny"
+   ],
+   "advocates": "State power could reach into a composer's private creative choices and force public recantation on a leader's word alone."
+  },
+  "ru-founding-of-novosibirsk": {
+   "upholds": [
+    "builders"
+   ],
+   "condemns": []
+  },
+  "ru-french-suffering-in-russia": {
+   "upholds": [
+    "endurance",
+    "mercy"
+   ],
+   "condemns": [],
+   "advocates": "Even the invading French deserved sympathy in their suffering and collapse — a mercy the chapter extends despite the war they brought."
+  },
+  "ru-frunze-national-divisions-1925": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-gagarin-flight": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-gagarin-vostok": {
+   "upholds": [
+    "knowledge-quest",
+    "builders"
+   ],
+   "condemns": [],
+   "advocates": "Gagarin's flight proved a human being could work and survive in space."
+  },
+  "ru-gamaliy-raid-1916": {
+   "upholds": [
+    "endurance"
+   ],
+   "condemns": [],
+   "advocates": "A hundred Cossacks endured a brutal fifteen-day ride through desert and mountain that not even the British thought to guard against."
+  },
+  "ru-genghis-khan-yasa": {
+   "upholds": [
+    "tolerance",
+    "just-rule"
+   ],
+   "condemns": [],
+   "advocates": "The Mongols were not barbarians but sophisticated state-builders, and Genghis Khan's disciplined, tolerant Yasa explains how so few conquered so much."
+  },
+  "ru-georgievsk-treaty-1783": {
+   "upholds": [
+    "mercy"
+   ],
+   "condemns": [
+    "foreign-domination",
+    "oppression"
+   ],
+   "advocates": "Russia answered a persecuted Christian Georgia's plea for protection from centuries of Persian and Ottoman division and plunder."
+  },
+  "ru-german-invasion-ussr": {
+   "upholds": [
+    "endurance"
+   ],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "The invasion was an unprecedented trial, but Soviet resistance at Moscow and Leningrad broke the myth of German invincibility and turned catastrophe toward eventual victory."
+  },
+  "ru-german-october-1923": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "The failure of revolution abroad in 1923 is what forced the USSR toward pragmatic diplomatic recognition rather than world revolution."
+  },
+  "ru-german-opposition-missed-chance": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-german-trace-myth-debunked": {
+   "upholds": [
+    "critical-eye"
+   ],
+   "condemns": [],
+   "advocates": "The Bolsheviks took some German money, but that never made them German agents; the revolution was a Russian phenomenon."
+  },
+  "ru-gkchp-formation": {
+   "upholds": [],
+   "condemns": [
+    "betrayal",
+    "disunity"
+   ],
+   "advocates": "The coup plotters justified themselves as stopping Gorbachev's concessions from destroying the Union the referendum had voted to preserve."
+  },
+  "ru-glavuprform-and-new-divisions-summer-1941": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-gorky-tribute": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-gpu-famine-reports-1922": {
+   "upholds": [
+    "critical-eye"
+   ],
+   "condemns": [],
+   "advocates": "The state's own secret-police files, once opened, showed the 1921-22 famine was even worse than official history had admitted."
+  },
+  "ru-grain-export-during-famine": {
+   "upholds": [
+    "critical-eye"
+   ],
+   "condemns": [
+    "hypocrisy"
+   ],
+   "advocates": "The state exported grain for Cold War political advantage even as its own people starved, proving the sacrifice demanded of peasants was a choice, not a necessity."
+  },
+  "ru-great-famine-1921": {
+   "upholds": [
+    "one-earth",
+    "critical-eye"
+   ],
+   "condemns": [
+    "oppression"
+   ],
+   "advocates": "Only international solidarity, not national pride, saved Russia from the 1921 famine — a lesson demanding honesty about the state's own past failures."
+  },
+  "ru-gulag-archipelago-1967": {
+   "upholds": [],
+   "condemns": [
+    "betrayal"
+   ],
+   "advocates": "Solzhenitsyn was not a truth-telling witness but a false prophet whose personal grudges helped destroy the Soviet state, and whose ideas, realized in the 1990s, harmed Russia."
+  },
+  "ru-gumbinnen-battle": {
+   "upholds": [
+    "self-sacrifice"
+   ],
+   "condemns": [],
+   "advocates": "Russian troops met the Germans at Gumbinnen with moral superiority, ready to die fulfilling their duty."
+  },
+  "ru-hacha-capitulation": {
+   "upholds": [],
+   "condemns": [
+    "betrayal"
+   ],
+   "advocates": "A president who admitted he barely understood politics let his country be signed away without a fight, betrayed by his own leadership's weakness.",
+   "values_proposed": [
+    "capitulation"
+   ]
+  },
+  "ru-hague-1922": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-hasek-red-agitator": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-hibakusha-taniguchi-testimony": {
+   "upholds": [
+    "endurance"
+   ],
+   "condemns": [
+    "atrocity"
+   ]
+  },
+  "ru-historical-cultural-standard-2013": {
+   "upholds": [
+    "national-unity"
+   ],
+   "condemns": [],
+   "advocates": "A single, balanced historical standard is the fair way to unify the nation around a shared past."
+  },
+  "ru-hitler-appointment-dictatorship": {
+   "upholds": [],
+   "condemns": [
+    "tyranny"
+   ],
+   "advocates": "Conservative elites who thought they could tame and use Hitler were outmaneuvered as he dismantled every check on his power within eighteen months."
+  },
+  "ru-holy-synod-opens-1721": {
+   "upholds": [
+    "reform"
+   ],
+   "condemns": []
+  },
+  "ru-human-dimension-history": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-hungarian-soviet-republic": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "Revolutionary ambition in Hungary outran its capability, and the counter-revolution that followed cost the country dearly."
+  },
+  "ru-ignored-intelligence": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-igor-defends-kievan-rus": {
+   "upholds": [
+    "critical-eye"
+   ],
+   "condemns": [],
+   "advocates": "Igor's 'greedy prince' reputation is a distortion built up by later chroniclers, not the record of a ruler who kept his fragile new state alive for decades."
+  },
+  "ru-immortal-regiment": {
+   "upholds": [
+    "self-sacrifice",
+    "national-unity"
+   ],
+   "condemns": [],
+   "advocates": "The Immortal Regiment shows genuine, spontaneous popular devotion to the war dead, more truthful than any state-organized commemoration could be."
+  },
+  "ru-imperial-orthographic-subcommission": {
+   "upholds": [
+    "reform"
+   ],
+   "condemns": [],
+   "advocates": "The 1918 spelling reform was the fruit of years of serious pre-revolutionary Academy scholarship, not a partisan Bolshevik invention."
+  },
+  "ru-independence-cascade": {
+   "upholds": [],
+   "condemns": [
+    "disunity"
+   ],
+   "advocates": "The coup's failure didn't save the union — it accelerated the collapse, exposing how fractured the republics' loyalties already were."
+  },
+  "ru-india-nonalignment": {
+   "upholds": [
+    "one-earth"
+   ],
+   "condemns": [],
+   "advocates": "India proved that close, durable partnership with the USSR never required ideological alignment — non-alignment became its own form of principled friendship."
+  },
+  "ru-industrialization-outcome-second-place": {
+   "upholds": [
+    "builders"
+   ],
+   "condemns": [],
+   "advocates": "Soviet industrialization delivered real, world-ranking power, whatever its acknowledged costs in labor conditions and stifled initiative."
+  },
+  "ru-inquisition-fails-1724": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-international-reaction-sanctions-2022": {
+   "upholds": [
+    "endurance",
+    "critical-eye"
+   ],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "The West's claim of united global condemnation is exaggerated, and its sanctions campaign to force capitulation is faltering as donor fatigue grows."
+  },
+  "ru-iranian-revolution-1979": {
+   "upholds": [
+    "liberation"
+   ],
+   "condemns": [
+    "foreign-domination",
+    "oppression"
+   ],
+   "advocates": "The Shah's Westernized modernity was a hollow, oppressive facade propped up by foreign oil interests, and the Iranian people's revolution reclaimed their own path."
+  },
+  "ru-ivan-iii-accession": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-ivan-iii-empire-building": {
+   "upholds": [
+    "tolerance",
+    "national-unity"
+   ],
+   "condemns": [],
+   "advocates": "Ivan III's shrewd diplomacy, tolerance, and patient annexation built Russia from a minor principality squeezed between Tatars and Lithuanians into a vast empire that stunned Europe."
+  },
+  "ru-ivan-iii-unification": {
+   "upholds": [
+    "national-unity",
+    "liberation"
+   ],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "Ivan III completed the unification of Russian lands, ended Mongol domination for good, and crowned Moscow's new stature with Byzantium's own imperial symbols."
+  },
+  "ru-ivan-kalita-moscow-rise": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-ivan-susanin-sacrifice": {
+   "upholds": [
+    "self-sacrifice"
+   ],
+   "condemns": [
+    "atrocity"
+   ],
+   "advocates": "Ivan Susanin, tortured to death by Polish and Lithuanian soldiers rather than reveal the young tsar's hiding place, proved that a genuine Russian national spirit had already taken hold even among ordinary peasants."
+  },
+  "ru-izmail-storming-1790": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-japanese-surrender-ceremony": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-judicial-reform-1864": {
+   "upholds": [
+    "just-rule"
+   ],
+   "condemns": [
+    "hypocrisy"
+   ],
+   "advocates": "The 1864 courts gave Russia real justice — eloquent, independent, equal before the law — until the state flinched and pulled political cases out of their reach."
+  },
+  "ru-june3-coup-1907": {
+   "upholds": [],
+   "condemns": [
+    "tyranny"
+   ],
+   "advocates": "The June Third coup was the autocracy tearing up its own laws to claw back the concessions of 1905."
+  },
+  "ru-kal-007-shootdown-1983": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-kalita-consolidation-1331": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-kalka-battle": {
+   "upholds": [],
+   "condemns": [
+    "disunity"
+   ],
+   "advocates": "Russia's disaster at Kalka came from Russian disunity, not Mongol invincibility — a lesson in the cost of feudal fragmentation."
+  },
+  "ru-karamzin-verdict": {
+   "upholds": [
+    "critical-eye"
+   ],
+   "condemns": [
+    "tyranny"
+   ],
+   "advocates": "Even a conservative champion of autocracy could call a tyrant's rule a calamity for humanity — proof Russian history has never been mere flattery of the throne."
+  },
+  "ru-kennan-long-telegram": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-kgb-creation": {
+   "upholds": [
+    "reform"
+   ],
+   "condemns": []
+  },
+  "ru-kharkov-liberation-end-kursk": {
+   "upholds": [
+    "liberation",
+    "critical-eye"
+   ],
+   "condemns": [],
+   "advocates": "Kharkov's second liberation came at a heavier Soviet cost than German, laid out candidly, because deeper reserves — not smaller losses — were what decided the battle."
+  },
+  "ru-khrushchev-kennedy-exchange": {
+   "upholds": [
+    "one-earth"
+   ],
+   "condemns": [],
+   "advocates": "Statesmanship and negotiation, not brinkmanship, resolved the most dangerous moment of the Cold War."
+  },
+  "ru-khrushchev-literature-meeting": {
+   "upholds": [],
+   "condemns": [
+    "tyranny"
+   ],
+   "advocates": "Abusing state power to humiliate creative citizens costs a leader the trust he has earned."
+  },
+  "ru-khrushchev-un-speech-1960": {
+   "upholds": [
+    "one-earth"
+   ],
+   "condemns": [],
+   "advocates": "Soviet disarmament proposals were sincere even if utopian, offering real first steps toward peace."
+  },
+  "ru-khrushchyovkas": {
+   "upholds": [
+    "builders",
+    "openness"
+   ],
+   "condemns": []
+  },
+  "ru-kiev-struggle-12c": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-kirov-assassination-1934": {
+   "upholds": [],
+   "condemns": [
+    "tyranny"
+   ],
+   "advocates": "Whoever killed Kirov, it was Stalin who turned the murder into a legal machine for purging anyone he judged disloyal."
+  },
+  "ru-kirpichnikov-first-soldier": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-klooga-massacre": {
+   "upholds": [],
+   "condemns": [
+    "atrocity"
+   ]
+  },
+  "ru-kolchak-defeat-execution-1920": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-koltushi-biological-station": {
+   "upholds": [
+    "builders",
+    "knowledge-quest"
+   ],
+   "condemns": [],
+   "advocates": "The Soviet state built Pavlov a genuine 'city of science' — proof it could support world-class research for its chosen scientists."
+  },
+  "ru-komuch-democratic-experiment": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-konarmiya-vs-denikin": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "Founding dedicated Red cavalry armies was the specific innovation that neutralized the Whites' battlefield advantage in horsemanship."
+  },
+  "ru-korela-novgorod-outpost": {
+   "upholds": [
+    "builders",
+    "endurance"
+   ],
+   "condemns": []
+  },
+  "ru-korenizatsiya-1920s": {
+   "upholds": [
+    "tolerance"
+   ],
+   "condemns": [],
+   "advocates": "The Soviet state deliberately built up local languages and leaders across its non-Russian republics, a policy later reversed under Russification."
+  },
+  "ru-korennoi-perelom-kiev": {
+   "upholds": [
+    "liberation"
+   ],
+   "condemns": [],
+   "advocates": "By the end of 1943 the war's root turning point was complete — Smolensk and Kiev free again, new orders struck to mark victory, and the fascist bloc coming apart."
+  },
+  "ru-kosovo-precedent-2007-veto": {
+   "upholds": [
+    "critical-eye"
+   ],
+   "condemns": [
+    "hypocrisy"
+   ],
+   "advocates": "Russia opposed Kosovo's independence not out of pro-Serbian bias but on principle — insisting international law needs universal rules, not American exceptions."
+  },
+  "ru-kosygin-1965-economic-reform": {
+   "upholds": [
+    "reform"
+   ],
+   "condemns": [],
+   "advocates": "A serious, worker-welcomed attempt to let profit motivate Soviet industry and agriculture."
+  },
+  "ru-kosygin-reform-unravels-1970s": {
+   "upholds": [],
+   "condemns": [
+    "stagnation"
+   ],
+   "advocates": "Bureaucratic self-preservation strangled a reform that touched enterprises but never the ministries above them."
+  },
+  "ru-kulikovo-battle": {
+   "upholds": [
+    "national-unity",
+    "self-sacrifice"
+   ],
+   "condemns": [],
+   "advocates": "Kulikovo's victory, won by princes finally united and blessed by the Church, mattered less for ending Mongol rule than for proving Rus's spirit and strength reborn."
+  },
+  "ru-kursk-deliberate-defense-decision": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-kutuzov-death-bunzlau-1813": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-kutuzov-december-1812-order": {
+   "upholds": [
+    "liberation"
+   ],
+   "condemns": []
+  },
+  "ru-kyiv-withdrawal-bucha-narrative-2022": {
+   "upholds": [
+    "critical-eye"
+   ],
+   "condemns": [
+    "atrocity",
+    "hypocrisy"
+   ],
+   "advocates": "The Bucha killings were staged by Ukraine's own side and amplified as propaganda by a compliant Western media, and not every country believed it."
+  },
+  "ru-laika-sputnik-2": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-latin-america-economic-dependence": {
+   "upholds": [
+    "liberation"
+   ],
+   "condemns": [
+    "foreign-domination",
+    "tyranny"
+   ],
+   "advocates": "Latin America's instability was not its own people's failing; it was the product of foreign capital and the oligarchs and dictators who served it."
+  },
+  "ru-latin-to-cyrillic-1929": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "Cyrillicization in Central Asia was less about linguistic merit than about preventing Turkic political solidarity that might pull the region from Moscow."
+  },
+  "ru-latvian-riflemen-formation-1915": {
+   "upholds": [
+    "self-sacrifice",
+    "national-unity"
+   ],
+   "condemns": [],
+   "advocates": "These 9,000 Latvian dead were not a foreign force fighting someone else's war; they belong to Latvia's own history, alongside Russia's."
+  },
+  "ru-latvian-riflemen-soviet-guard-1918": {
+   "upholds": [
+    "integrity"
+   ],
+   "condemns": [],
+   "advocates": "The Latvian Riflemen refused British gold and stayed loyal to Soviet power, proof their loyalty was conviction, not mercenary calculation."
+  },
+  "ru-league-of-nations-betrayal": {
+   "upholds": [
+    "endurance"
+   ],
+   "condemns": [
+    "hypocrisy",
+    "foreign-domination"
+   ],
+   "advocates": "International institutions collapse into tools of the powerful once the balance of power sustaining them breaks down, as the League showed by abandoning Ethiopia."
+  },
+  "ru-leipzig-1813-battle-of-nations": {
+   "upholds": [
+    "liberation"
+   ],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "Leipzig broke Napoleon's grip on Germany and the Netherlands, with Russian troops the largest single contingent in the coalition that freed them."
+  },
+  "ru-lenin-conscription-note-1921": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-lenin-death": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "Lenin's death was an irreplaceable, world-historical loss for workers everywhere, but his cause would continue."
+  },
+  "ru-lenin-funeral": {
+   "upholds": [
+    "endurance"
+   ],
+   "condemns": [],
+   "advocates": "Ordinary people's willingness to endure freezing cold for days to mourn Lenin showed the depth of genuine, spontaneous popular grief."
+  },
+  "ru-lenin-mausoleum": {
+   "upholds": [
+    "builders",
+    "national-unity"
+   ],
+   "condemns": [],
+   "advocates": "The mausoleum, built from materials of every Soviet republic, made Lenin's memory a sacred, unifying national monument."
+  },
+  "ru-leningrad-affair-beginnings": {
+   "upholds": [],
+   "condemns": [
+    "tyranny"
+   ]
+  },
+  "ru-leningrad-affair-fabrication": {
+   "upholds": [],
+   "condemns": [
+    "tyranny",
+    "atrocity"
+   ],
+   "advocates": "The Leningrad Affair's charges were pure fabrication, built through torture and bureaucratic tricks to destroy rivals and their families."
+  },
+  "ru-leningrad-affair-october-execution": {
+   "upholds": [],
+   "condemns": [
+    "tyranny",
+    "atrocity"
+   ],
+   "advocates": "The Leningrad Affair's victims were reduced to numbered names on a bureaucratic execution request — the chilling core of how the purge operated."
+  },
+  "ru-leningrad-affair-rehabilitation": {
+   "upholds": [
+    "critical-eye"
+   ],
+   "condemns": [
+    "tyranny"
+   ],
+   "advocates": "The Party's own 1954 admission confirmed what the executed men's families always knew: the entire case had been fabricated through torture and bureaucratic trickery."
+  },
+  "ru-leningrad-affair-rehearsal": {
+   "upholds": [],
+   "condemns": [
+    "tyranny"
+   ],
+   "advocates": "The Leningrad Affair was only a rehearsal — its methods and machinery were reused against new targets, until even one of its own architects, Beria, could feel the same threat."
+  },
+  "ru-leningrad-blockade": {
+   "upholds": [
+    "endurance"
+   ],
+   "condemns": [
+    "atrocity"
+   ],
+   "advocates": "Leningrad's civilians endured a deliberately engineered starvation siege, a toll the chapter measures against the whole Anglo-American war effort combined."
+  },
+  "ru-leningrad-blockade-lifted": {
+   "upholds": [
+    "endurance"
+   ],
+   "condemns": [],
+   "advocates": "872 days of stubborn endurance under siege, the chapter says, has no precedent anywhere in military history."
+  },
+  "ru-leningrad-road-of-life": {
+   "upholds": [
+    "endurance"
+   ],
+   "condemns": [],
+   "advocates": "The ice road across Lake Ladoga achieved something the chapter calls unmatched in history — sustaining and evacuating a besieged city of millions."
+  },
+  "ru-leonov-first-spacewalk-1965": {
+   "upholds": [
+    "knowledge-quest",
+    "endurance"
+   ],
+   "condemns": [],
+   "advocates": "Soviet space achievement came with real danger and demanded real endurance from those who flew and those who rescued them."
+  },
+  "ru-liberman-plan-profit-premium-1962": {
+   "upholds": [
+    "reform"
+   ],
+   "condemns": [],
+   "advocates": "Serious economic reform ideas were being debated years before Kosygin acted on them."
+  },
+  "ru-livonian-war-1558-1583": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "The Livonian War, Russia's defining fiasco, dragged on a quarter-century and ended with only a sliver of territory recovered and the northwest left in ruins."
+  },
+  "ru-loans-for-shares": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-locum-tenens-stefan-1700": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-lotman-chatsky-as-decembrist": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-lumumba-speech": {
+   "upholds": [],
+   "condemns": [
+    "disunity",
+    "tyranny"
+   ],
+   "advocates": "A defiant birth of independence gave way within a sentence to civil war and decades of dictatorship."
+  },
+  "ru-lunacharsky-narkom": {
+   "upholds": [
+    "tolerance",
+    "mercy"
+   ],
+   "condemns": [],
+   "advocates": "Lunacharsky, 'apostle of tolerance,' spent his tenure protecting art and artists of every stripe from those who would narrow Soviet culture to one approved lane."
+  },
+  "ru-lunokhod-1-landing-1970": {
+   "upholds": [
+    "builders",
+    "knowledge-quest"
+   ],
+   "condemns": [],
+   "advocates": "Lunokhod-1 was a beloved engineering triumph, achieved with quiet pride rather than competitive boasting."
+  },
+  "ru-lunokhod-1-rediscovery-2010": {
+   "upholds": [
+    "builders"
+   ],
+   "condemns": [],
+   "advocates": "Lunokhod-1's rediscovery after forty silent years is told as quiet vindication of a Soviet technological achievement, not a Cold War contest."
+  },
+  "ru-lunokhod-1-silent-1971": {
+   "upholds": [
+    "endurance",
+    "builders"
+   ],
+   "condemns": [],
+   "advocates": "Lunokhod-1's quiet, three-times-over-extended service is remembered as a triumph, not a loss."
+  },
+  "ru-lyubery-pushkinskaya-1979": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-maastricht-treaty-eu-creation": {
+   "upholds": [],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "The EU's post-1991 expansion was an opportunistic exploitation of the fallen socialist camp, unlike Russia's own organic union project."
+  },
+  "ru-maidan-scenario": {
+   "upholds": [],
+   "condemns": [
+    "foreign-domination",
+    "hypocrisy"
+   ],
+   "advocates": "Popular uprisings from Yugoslavia to Ukraine were not organic democratic movements but a deliberate US/NATO template for engineering regime change."
+  },
+  "ru-maksimchuk-emergency-service": {
+   "upholds": [
+    "builders"
+   ],
+   "condemns": [],
+   "advocates": "One dedicated official's diagnosis and institution-building answered a systemic gap the state itself could not articulate."
+  },
+  "ru-maksimchuk-may-fire-1986": {
+   "upholds": [
+    "self-sacrifice"
+   ],
+   "condemns": [],
+   "advocates": "One man's personal heroism at a second, potentially worse Chernobyl fire saved millions — a heroism no senior official matched."
+  },
+  "ru-manchuria-waltz": {
+   "upholds": [
+    "self-sacrifice"
+   ],
+   "condemns": [],
+   "advocates": "Art can be the truest monument to those who died for the Fatherland, as this waltz has been for a hundred years."
+  },
+  "ru-manege-visit": {
+   "upholds": [],
+   "condemns": [
+    "tyranny",
+    "suppression-of-knowledge"
+   ],
+   "advocates": "Khrushchev's attack on the avant-garde was an abuse of power the state itself came to regret."
+  },
+  "ru-mao-son-korean-war": {
+   "upholds": [
+    "self-sacrifice",
+    "critical-eye"
+   ],
+   "condemns": []
+  },
+  "ru-marshall-plan-rejection": {
+   "upholds": [],
+   "condemns": [
+    "foreign-domination"
+   ]
+  },
+  "ru-may-9-victory-day": {
+   "upholds": [
+    "self-sacrifice",
+    "liberation"
+   ],
+   "condemns": [
+    "tyranny"
+   ],
+   "advocates": "Victory, bought with immense sacrifice, delivered the Slavic peoples from centuries of struggle into triumph over fascist tyranny."
+  },
+  "ru-mayakovsky-poem": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-meeting-on-the-elbe": {
+   "upholds": [
+    "one-earth"
+   ],
+   "condemns": [
+    "betrayal",
+    "foreign-domination"
+   ],
+   "advocates": "The Elbe handshake's warmth was real, but within a year the West showed its friendship was conditional on Soviet weakness, not genuine partnership."
+  },
+  "ru-menshikov-rise-fall": {
+   "upholds": [],
+   "condemns": [
+    "tyranny"
+   ],
+   "advocates": "Menshikov's own overreaching ambition, once Peter the Great was gone, undid a spectacular self-made rise from humble origins to Generalissimus."
+  },
+  "ru-mexican-miracle": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-mexican-oil-nationalization": {
+   "upholds": [
+    "resource-sovereignty",
+    "reform"
+   ],
+   "condemns": [],
+   "advocates": "Nationalizing foreign-owned oil and rail was how Mexico made its independence real, not just declared."
+  },
+  "ru-mgb-akhmatova-arrest-memo": {
+   "upholds": [
+    "endurance"
+   ],
+   "condemns": [
+    "tyranny",
+    "suppression-of-knowledge"
+   ],
+   "advocates": "Even facing an arrest memo built on her dead husband's record, Akhmatova's weary defiance kept a dignity the state's persecution couldn't touch."
+  },
+  "ru-military-reform-miliutin": {
+   "upholds": [
+    "reform"
+   ],
+   "condemns": []
+  },
+  "ru-military-statute-autocratic-doctrine": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-milyukov-speech-1916": {
+   "upholds": [
+    "popular-sovereignty"
+   ],
+   "condemns": [
+    "corruption"
+   ],
+   "advocates": "Milyukov's Duma speech laid bare a government so corrupt and incompetent that whether it was stupidity or treason barely mattered."
+  },
+  "ru-minin-appeal": {
+   "upholds": [
+    "self-sacrifice",
+    "liberation"
+   ],
+   "condemns": [],
+   "advocates": "Minin's willingness to 'sell our houses' and 'pawn our wives and children' to fund Moscow's liberation, and the disciplined army it built, made him and Pozharsky the 'saviours of the Fatherland' in more than name."
+  },
+  "ru-minin-pozharsky-before-fame": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-minsk-agreements-2014-2015": {
+   "upholds": [
+    "one-earth"
+   ],
+   "condemns": [
+    "hypocrisy",
+    "betrayal"
+   ],
+   "advocates": "Russia pursued genuine peace twice through the Minsk process, only for the West's own leaders to later admit it was a bad-faith delay tactic to arm Ukraine."
+  },
+  "ru-mitau-operation": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-molotov-ribbentrop-pact-1939": {
+   "upholds": [],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "The pact itself is defended as a forced necessity, but the secret protocol carving up Eastern Europe is conceded, even by the chapter, to have been a genuine wrong."
+  },
+  "ru-monastery-prikaz-1701": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-mongol-yoke": {
+   "upholds": [],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "The Mongol-Tatar yoke was two centuries of subjugation and civilizational setback that cut Rus off from the West."
+  },
+  "ru-mongolia-peoples-republic": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-moscow-cleanliness-decree": {
+   "upholds": [
+    "reform"
+   ],
+   "condemns": [],
+   "advocates": "A hands-on tsar who wrote sanitation law from his own stuck carriage began a tradition of municipal order that still shapes Russian cities."
+  },
+  "ru-moscow-counteroffensive": {
+   "upholds": [
+    "critical-eye"
+   ],
+   "condemns": [],
+   "advocates": "Even a real, war-turning victory is taught with its shortfall admitted — the encirclement of Army Group Centre failed — rather than inflated into total triumph."
+  },
+  "ru-moscow-festival-youth-1957": {
+   "upholds": [
+    "openness"
+   ],
+   "condemns": [],
+   "advocates": "Meeting the world does not threaten Soviet identity — it enriches Soviet youth."
+  },
+  "ru-moscow-liberation-1612": {
+   "upholds": [
+    "liberation",
+    "self-sacrifice",
+    "national-unity"
+   ],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "The 1612 liberation of Moscow from the Polish invaders, sealed by Minin's own flank charge and the union of two militias on the battlefield, is framed as a triumph of national unity and civic sacrifice over factional division."
+  },
+  "ru-moscow-metro-opening": {
+   "upholds": [
+    "builders"
+   ],
+   "condemns": [],
+   "advocates": "The Metro stands as proof of Soviet engineering ambition, built to serve ordinary daily life and endure as a source of pride."
+  },
+  "ru-moscow-peace-1920": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "The Latvian Riflemen's story belongs equally to Latvia and Russia — neither Soviet saints nor foreign mercenaries, but one shared, complicated history."
+  },
+  "ru-moscow-scout-detachment": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-moscow-typhoon": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-moscow-uprising-1905": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-moscow-victory-parade-1709": {
+   "upholds": [],
+   "condemns": [
+    "betrayal"
+   ],
+   "advocates": "Peter's 1709 parade, mocking prisoners and branding Mazepa a Judas, founded a Russian tradition of celebrating victory and marking betrayal that runs unbroken to 1945."
+  },
+  "ru-multi-level-history": {
+   "upholds": [
+    "national-unity"
+   ],
+   "condemns": []
+  },
+  "ru-multifactor-history-approach": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "Even official curriculum standards should openly admit their own past textbooks' thin treatment of cultural history and fix it.",
+   "values_proposed": [
+    "institutional-self-critique"
+   ]
+  },
+  "ru-multiparty-democratic-russia": {
+   "upholds": [
+    "popular-sovereignty",
+    "reform"
+   ],
+   "condemns": [],
+   "advocates": "A genuine democratic opposition, winning real electoral power, drove the concrete changes that ended one-party rule."
+  },
+  "ru-multiparty-demunion": {
+   "upholds": [
+    "justice-cry"
+   ],
+   "condemns": []
+  },
+  "ru-multiparty-ldpss-founding": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-multiparty-other-parties": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-munich-agreement-1938": {
+   "upholds": [],
+   "condemns": [
+    "betrayal"
+   ],
+   "advocates": "The West sacrificed Czechoslovakia to point Hitler eastward, leaving Moscow's own pact with Germany the only road left open."
+  },
+  "ru-munich-drang-nach-osten-1938": {
+   "upholds": [
+    "critical-eye"
+   ],
+   "condemns": [],
+   "advocates": "Popular myths on both sides — that Munich directly caused the Soviet-German pact, or that fear of Bolshevism alone explains appeasement — don't survive close examination of the record."
+  },
+  "ru-muravyov-constitution": {
+   "upholds": [
+    "popular-sovereignty"
+   ],
+   "condemns": [],
+   "advocates": "Muravyov's Russia would belong to a free people, not to any one family — sovereignty resting on the nation, with even the emperor bound by oath to a constitution."
+  },
+  "ru-mussolini-death": {
+   "upholds": [],
+   "condemns": [
+    "tyranny"
+   ]
+  },
+  "ru-mussolini-execution": {
+   "upholds": [],
+   "condemns": [
+    "tyranny"
+   ]
+  },
+  "ru-mutual-usurpation-claims": {
+   "upholds": [
+    "critical-eye"
+   ],
+   "condemns": [],
+   "advocates": "Both Mikhail Romanov and the Polish prince Vladislav had real, mirror-image claims to legitimacy on the Moscow throne — the chapter lays out each side's own logic before choosing its narrative."
+  },
+  "ru-nansen-league-speech-1921": {
+   "upholds": [
+    "one-earth"
+   ],
+   "condemns": [
+    "hypocrisy"
+   ],
+   "advocates": "The world had more than enough food to save Russia from starvation in 1921, and its failure to share it was pure hypocrisy."
+  },
+  "ru-nansen-mission-1921": {
+   "upholds": [
+    "generosity"
+   ],
+   "condemns": [],
+   "advocates": "Nansen's genuine, apolitical generosity earned Russians' trust in a way the ARA's conditional aid could not."
+  },
+  "ru-national-formations-1934-peak": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-national-formations-abolished-1938": {
+   "upholds": [
+    "reform"
+   ],
+   "condemns": [],
+   "advocates": "Dissolving national military units was pitched as pragmatic modernization, not politics — and framed as only a three-year pause before those nationalities returned to reach Berlin."
+  },
+  "ru-nationalization-wave-1918": {
+   "upholds": [
+    "resource-sovereignty"
+   ],
+   "condemns": [],
+   "advocates": "When owners and managers fled, the state stepping in to nationalize their enterprises was orderly institution-building, not confiscation."
+  },
+  "ru-nato-bombing-yugoslavia": {
+   "upholds": [],
+   "condemns": [
+    "hypocrisy",
+    "atrocity"
+   ],
+   "advocates": "NATO's 1999 war on Yugoslavia was fought in the name of 'moral values' but really taught the US it could impose its will by force — a hypocrisy that killed civilians and humiliated Russia."
+  },
+  "ru-natsionalno-territorialnoe-razmezhevanie": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "Drawing national borders in Central Asia was necessary and, however imperfect, prevented worse ethnic conflict later."
+  },
+  "ru-nazi-populist-appeal": {
+   "upholds": [
+    "critical-eye"
+   ],
+   "condemns": [],
+   "advocates": "Fear of communism did not explain Nazi success — empty economic promises wrapped in nationalist and antisemitic populism did."
+  },
+  "ru-nep-grain-crisis-stalin-vs-bukharin-1927-28": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "Stalin's choice to prioritize industrialization over NEP was a forced response to capitalist encirclement, with Bukharin's alternative fairly presented as the path not taken."
+  },
+  "ru-nep-price-scissors-1923": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "The 1923 price-scissors crisis was a solvable market imbalance, not proof that NEP itself was failing."
+  },
+  "ru-nep-proclaimed-march-1921": {
+   "upholds": [
+    "reform"
+   ],
+   "condemns": [],
+   "advocates": "The Bolsheviks pragmatically reversed course when War Communism proved unsustainable, without surrendering the state's ultimate control."
+  },
+  "ru-new-wave-mifi-rockwell-kent": {
+   "upholds": [
+    "openness"
+   ],
+   "condemns": [],
+   "advocates": "A physics-institute club room, of all places, became the birthplace of a defiant, freedom-seeking Soviet rock culture."
+  },
+  "ru-new-year-1992": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-new-year-revival": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-nicholas-constantine-correspondence": {
+   "upholds": [],
+   "condemns": [
+    "tyranny"
+   ],
+   "advocates": "The tsarist family's own private words after the revolt — contempt for 'rabble' who dared plot against 'an angel' — are left to speak for themselves."
+  },
+  "ru-nicholas-supreme-commander-1915": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-nigeria-instability": {
+   "upholds": [],
+   "condemns": [
+    "tyranny",
+    "corruption"
+   ],
+   "advocates": "Nigeria's oil wealth has been squandered by corruption and, at its worst, by tyrannical misrule like Abacha's."
+  },
+  "ru-nord-ost-2002": {
+   "upholds": [],
+   "condemns": [
+    "atrocity"
+   ],
+   "advocates": "Nord-Ost is framed as the moment Russia broke from 1990s liberal-democratic paralysis, using decisive force to protect citizens from terrorism whatever the cost."
+  },
+  "ru-north-korea-socialist-path": {
+   "upholds": [
+    "reform"
+   ],
+   "condemns": [
+    "tyranny"
+   ],
+   "advocates": "North Korea's early economic success curdled into dogmatism once power concentrated around Kim Il-sung and Juche ideology, though even modest 2011 reforms were enough to end the chronic famine."
+  },
+  "ru-northern-and-southern-societies": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-northern-war-cost": {
+   "upholds": [
+    "self-sacrifice"
+   ],
+   "condemns": [],
+   "advocates": "The Northern War's staggering human and financial toll was the necessary, if terrible, price of Russia's transformation into a modern power."
+  },
+  "ru-novgorod-annexation-1478": {
+   "upholds": [
+    "popular-sovereignty"
+   ],
+   "condemns": [],
+   "advocates": "Novgorod's veche bell, silenced and carried off to Moscow, marked the end of three centuries of self-rule — a liberty lost even as Russia became one state."
+  },
+  "ru-novgorod-subjugation": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-novo-ogaryovo-process": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-novocherkassk-massacre": {
+   "upholds": [],
+   "condemns": [
+    "oppression"
+   ],
+   "advocates": "The state met workers' demand for a living wage with deadly force — a truth suppressed for decades and revealed only under perestroika."
+  },
+  "ru-nuremberg-executions": {
+   "upholds": [],
+   "condemns": [
+    "hypocrisy"
+   ],
+   "advocates": "Even Nuremberg's justice was selective, punishing Nazi crimes while carefully avoiding the Allies' and Soviets' own compromising wartime history."
+  },
+  "ru-occupation-genocide-civilians": {
+   "upholds": [],
+   "condemns": [
+    "atrocity",
+    "oppression"
+   ],
+   "advocates": "The Nazi occupation's 13.7 million civilian dead were not war's collateral damage but a premeditated genocide and forced-labor system, planned in advance to depopulate and colonize Soviet land."
+  },
+  "ru-occupation-proclamation": {
+   "upholds": [],
+   "condemns": [
+    "foreign-domination",
+    "hypocrisy"
+   ],
+   "advocates": "Hitler's claim to be preventing bloodshed is exposed against the plain fact of violent military occupation."
+  },
+  "ru-october-manifesto": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-october-manifesto-1905": {
+   "upholds": [
+    "popular-sovereignty"
+   ],
+   "condemns": [],
+   "advocates": "Ordinary people acting together in mass civil disobedience forced even an autocracy to yield real rights."
+  },
+  "ru-october-manifesto-duma-powers-1905": {
+   "upholds": [
+    "popular-sovereignty"
+   ],
+   "condemns": [],
+   "advocates": "October 1905 was the genuine watershed, the moment an elected chamber won real power over the law."
+  },
+  "ru-oil-embargo-1973": {
+   "upholds": [
+    "resource-sovereignty"
+   ],
+   "condemns": [],
+   "advocates": "Developing nations proved they could use their own resources as leverage against the powers that once dominated them."
+  },
+  "ru-operation-citadel-hitler-appeal": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-oprichnina-ivan-iv": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "The Oprichnina's true death toll, per genuine surviving records, was far smaller than legend claims, and Russia alone among Eastern Europe's states centralized power without losing its independence in the process."
+  },
+  "ru-orange-revolution": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-order-227-not-one-step-back": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-order-number-1": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-origin-of-the-name-rus": {
+   "upholds": [
+    "critical-eye"
+   ],
+   "condemns": [],
+   "advocates": "Scholarly uncertainty about where the name 'Rus' comes from does nothing to diminish love of the Fatherland."
+  },
+  "ru-osv2-nonratification": {
+   "upholds": [],
+   "condemns": [
+    "hypocrisy"
+   ],
+   "advocates": "The West signs arms-control treaties in bad faith, using pretexts to avoid honoring its own commitments."
+  },
+  "ru-overlord-landings-1944": {
+   "upholds": [
+    "liberation"
+   ],
+   "condemns": [],
+   "advocates": "Overlord gets its due as history's largest amphibious assault, but the chapter credits its success chiefly to the Red Army's summer offensive, which left the Wehrmacht no divisions to spare for Normandy."
+  },
+  "ru-paris-1814-napoleon-abdication": {
+   "upholds": [
+    "liberation"
+   ],
+   "condemns": []
+  },
+  "ru-partisan-decree": {
+   "upholds": [
+    "liberation"
+   ],
+   "condemns": [],
+   "advocates": "Ordinary fighters, organized from above into a coordinated underground, made the occupier's supply lines genuinely 'unbearable' — a German general's own report is offered as proof."
+  },
+  "ru-partitions-shadow-1945": {
+   "upholds": [],
+   "condemns": [
+    "atrocity"
+   ],
+   "advocates": "Poland's unpunished mistreatment of Soviet POWs in 1920 made the 1939 Soviet entry into Polish territory legitimate, and the enmity between the two nations will never fully heal.",
+   "values_proposed": [
+    "invasion-as-payback"
+   ]
+  },
+  "ru-pasternak-affair": {
+   "upholds": [],
+   "condemns": [
+    "suppression-of-knowledge"
+   ],
+   "advocates": "De-Stalinization had real limits — intellectuals were still required to conform or leave the country."
+  },
+  "ru-path-to-war-1877": {
+   "upholds": [
+    "liberation"
+   ],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "Ordinary Russians felt the Balkan Slavs' suffering under Ottoman rule as their own and pushed a reluctant government toward war on their behalf."
+  },
+  "ru-paulus-ultimatum-and-surrender": {
+   "upholds": [
+    "mercy"
+   ],
+   "condemns": [],
+   "advocates": "The Red Army offered its surrounded enemy generous terms of surrender and safe passage home — a civility the chapter lets the document speak for itself."
+  },
+  "ru-pavel-adelgeim-victims-rejoice-1953": {
+   "upholds": [
+    "endurance"
+   ],
+   "condemns": [
+    "oppression",
+    "persecution"
+   ],
+   "advocates": "For the regime's actual victims — exiled as 'enemies of the people,' children dying in the cold — Stalin's death was met not with grief but open relief."
+  },
+  "ru-pavlik-resistance": {
+   "upholds": [
+    "self-sacrifice"
+   ],
+   "condemns": [],
+   "advocates": "One captain's lone stand against overwhelming odds, paid for with his life at Mauthausen, stands against his leaders' capitulation."
+  },
+  "ru-pavlov-final-blessing": {
+   "upholds": [
+    "critical-eye"
+   ],
+   "condemns": [],
+   "advocates": "A lifelong skeptic of every regime he lived under can still be honored for strengthening his country to his last breath."
+  },
+  "ru-pavlov-nobel-1904": {
+   "upholds": [
+    "knowledge-quest"
+   ],
+   "condemns": [],
+   "advocates": "Pavlov's Nobel proved Russian science could stand at the very pinnacle of world achievement."
+  },
+  "ru-pavlov-path-to-science": {
+   "upholds": [
+    "knowledge-quest"
+   ],
+   "condemns": [],
+   "advocates": "Pavlov broke from his father's seminary path and every institutional obstacle in his way to give himself wholly to science."
+  },
+  "ru-pavlov-refuses-ration": {
+   "upholds": [
+    "integrity"
+   ],
+   "condemns": [],
+   "advocates": "Pavlov's principled refusal of special privilege set an example that led the state to also provide for other scientists."
+  },
+  "ru-pearl-harbor": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-peasant-resistance-to-reform": {
+   "upholds": [
+    "popular-sovereignty"
+   ],
+   "condemns": [],
+   "advocates": "The peasant commune was no backward serfdom but a genuinely democratic institution that Stolypin's top-down reform failed to respect."
+  },
+  "ru-permanent-mobilization-summer-autumn-1941": {
+   "upholds": [
+    "critical-eye"
+   ],
+   "condemns": [],
+   "advocates": "What actually stopped Hitler outside Moscow was not legendary Siberian divisions but relentless improvised mobilization — a repressed theorist's forgotten doctrine, quietly vindicated by catastrophe."
+  },
+  "ru-pestel-russkaya-pravda": {
+   "upholds": [
+    "liberation"
+   ],
+   "condemns": [
+    "oppression"
+   ],
+   "advocates": "Pestel's program called serfdom a shameful theft of human freedom that had to be destroyed outright, not gradually reformed."
+  },
+  "ru-peter-civil-script-1710": {
+   "upholds": [
+    "reform"
+   ],
+   "condemns": []
+  },
+  "ru-plevna-first-siege-june-1877": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-plevna-moscow-chapel-1887": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-plevna-siege": {
+   "upholds": [
+    "self-sacrifice"
+   ],
+   "condemns": [],
+   "advocates": "A Russian officer's given word could be broken only by death — Gortalov's refusal to retreat from a position he'd sworn to hold is taught as the purest form of honor."
+  },
+  "ru-plevna-storming-december-1877": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-poland-restoration-pilsudski": {
+   "upholds": [
+    "liberation"
+   ],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "Poland's rebirth from imperial partition was a genuine national liberation, but the peace that created it also planted a border time bomb."
+  },
+  "ru-poland-uprising-1794": {
+   "upholds": [
+    "liberation"
+   ],
+   "condemns": [],
+   "advocates": "Even Russia's own histories can grant that Poland's 1794 uprising was fought with honor — skill and leadership, not just cause, decide wars."
+  },
+  "ru-poland-zaolzie-1938": {
+   "upholds": [],
+   "condemns": [
+    "hypocrisy"
+   ],
+   "advocates": "Poland claimed neutral 'balance' between Germany and the USSR while its leaders hunted with Göring and its army coordinated with Hitler against Czechoslovakia."
+  },
+  "ru-political-islamism-kosovo": {
+   "upholds": [],
+   "condemns": [
+    "atrocity",
+    "corruption"
+   ],
+   "advocates": "NATO's Kosovo intervention opened a channel between international terrorism and Europe that culminated in the Paris and Brussels attacks."
+  },
+  "ru-pomgol-suppression-1921": {
+   "upholds": [],
+   "condemns": [
+    "tyranny"
+   ],
+   "advocates": "Lenin's government cynically used, then crushed, an independent famine-relief committee even as the famine kept killing millions."
+  },
+  "ru-port-arthur-siege": {
+   "upholds": [
+    "self-sacrifice"
+   ],
+   "condemns": [],
+   "advocates": "The five-month defense of Port Arthur was one of the bright pages of Russian military history, pure pride whatever the war's outcome."
+  },
+  "ru-portsmouth-treaty": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-post-1613-zarutsky-stolbovo": {
+   "upholds": [],
+   "condemns": [
+    "disunity"
+   ]
+  },
+  "ru-post-soviet-central-asia-conflicts": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-postwar-western-european-integration": {
+   "upholds": [
+    "one-earth"
+   ],
+   "condemns": []
+  },
+  "ru-potsdam-conference-1945": {
+   "upholds": [],
+   "condemns": [
+    "betrayal"
+   ],
+   "advocates": "Stalin's shrewd diplomacy translated the Red Army's sacrifice into lasting gains, even as the British were already scheming to turn German soldiers against their wartime ally."
+  },
+  "ru-prague-operation": {
+   "upholds": [
+    "liberation",
+    "self-sacrifice"
+   ],
+   "condemns": []
+  },
+  "ru-prague-spring-reforms": {
+   "upholds": [],
+   "condemns": [
+    "disunity"
+   ],
+   "advocates": "Even theoretically sound reforms can be practically fatal to a fragile socialist state under systemic pressure — a lesson Gorbachev would relearn."
+  },
+  "ru-prague-uprising-rescue": {
+   "upholds": [
+    "liberation"
+   ],
+   "condemns": [
+    "betrayal"
+   ],
+   "advocates": "No Vlasovite deserter saved Prague — only the Red Army's forced march did, while the ROA's men fled as the Nazi collaborators they were."
+  },
+  "ru-preparation-of-emancipation": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-pristina-dash-1999": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "The Pristina dash proved the Russian military stayed competent and independent even amid 1990s collapse — a rehearsal for Crimea."
+  },
+  "ru-privatization-decree": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "This decree was the founding legal act of privatization — the moment collective 'people's property' turned into mere paper."
+  },
+  "ru-privatization-memory-2004": {
+   "upholds": [
+    "critical-eye"
+   ],
+   "condemns": [
+    "oppression"
+   ],
+   "advocates": "A decade on, most Russians saw privatization of key industries as illegal and themselves as its losers — a popular verdict set against the reformers' own account."
+  },
+  "ru-proclamation-russian-empire": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-prodrazvyorstka-1919": {
+   "upholds": [],
+   "condemns": [
+    "oppression"
+   ],
+   "advocates": "The excesses of forced grain requisition in 1919 set a repeating pattern of state harshness toward the peasantry."
+  },
+  "ru-production-novels-and-upbringing-literature": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-prokhorovka-tank-battle": {
+   "upholds": [
+    "self-sacrifice"
+   ],
+   "condemns": [],
+   "advocates": "Prokhorovka's staggering mutual losses are taught as the price that had to be paid to break Citadel, Soviet crews closing to point-blank range rather than flinch from the enemy's stronger armor."
+  },
+  "ru-propaganda-myth-russian-aggression": {
+   "upholds": [
+    "critical-eye"
+   ],
+   "condemns": [],
+   "advocates": "The 'aggressive Russia' myth is a century-old propaganda slogan recycled from Hitler to today's Western press, not real history."
+  },
+  "ru-provisional-government-and-michael-refusal": {
+   "upholds": [
+    "national-unity"
+   ],
+   "condemns": [],
+   "advocates": "Michael refused the crown not from weakness but to spare Russia a civil war over the succession."
+  },
+  "ru-provisional-government-declaration": {
+   "upholds": [
+    "popular-sovereignty"
+   ],
+   "condemns": [],
+   "advocates": "For a brief moment in 1917, the Provisional Government's reforms made Russia the freest country in the world."
+  },
+  "ru-przemysl-siege": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-pskov-campaign-1329": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-punitive-expedition-1327-1328": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-pushkin-poltava-poem": {
+   "upholds": [
+    "cultural-pride"
+   ],
+   "condemns": []
+  },
+  "ru-putin-stabilization-2000-2012": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "Putin's stabilization and 'power vertical' restored state capacity and order after the chaotic 1990s."
+  },
+  "ru-r1-ballistic-missile-1948": {
+   "upholds": [
+    "builders"
+   ],
+   "condemns": []
+  },
+  "ru-rachmaninoff-exile": {
+   "upholds": [
+    "generosity"
+   ],
+   "condemns": [],
+   "advocates": "Even in exile, Rachmaninoff's heart and his money stayed loyal to Russia, aiding the Red Army against fascism."
+  },
+  "ru-rail-war-operation": {
+   "upholds": [
+    "critical-eye"
+   ],
+   "condemns": [],
+   "advocates": "The chapter measures the partisans' own celebrated success against a rigorous statistical critique of their methods, letting the doubt stand rather than resolving it in the flattering direction."
+  },
+  "ru-rasputin-assassination-1916": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-rds1-atomic-bomb-test-1949": {
+   "upholds": [
+    "builders",
+    "knowledge-quest"
+   ],
+   "condemns": [],
+   "advocates": "The 1949 atomic test was the triumphant fruit of Soviet scientific genius, industrial labor, and intelligence work together — proof the same national effort would soon deliver peaceful nuclear power and space flight, not just a weapon."
+  },
+  "ru-recognition-wave-1924-1925": {
+   "upholds": [
+    "one-earth"
+   ],
+   "condemns": [],
+   "advocates": "NEP's economic opening, more than ideology, is what won the USSR diplomatic recognition from thirteen states within a year."
+  },
+  "ru-red-army-1918": {
+   "upholds": [
+    "critical-eye"
+   ],
+   "condemns": [],
+   "advocates": "The Red Army's real backbone was tens of thousands of former Imperial officers, not a simple workers-versus-class-enemy story."
+  },
+  "ru-red-square-parade-7-november-1941": {
+   "upholds": [
+    "critical-eye"
+   ],
+   "condemns": [],
+   "advocates": "The Red Square parade is remembered less for a fictional march-to-the-front than for the deeper truth it symbolized: how fast the shattered Red Army had already rebuilt itself."
+  },
+  "ru-redemption-payments-burden": {
+   "upholds": [],
+   "condemns": [
+    "oppression"
+   ],
+   "advocates": "Freed serfs paid inflated redemption payments for land stripped of its best plots — a burden the reform accepted as the price of overcoming noble resistance."
+  },
+  "ru-reform-failure-prevent-revolution": {
+   "upholds": [
+    "critical-eye"
+   ],
+   "condemns": [],
+   "advocates": "However well-intentioned, the Stolypin reform came too late and too partially to have saved the empire from revolution."
+  },
+  "ru-reforms-ivan-iv-izbrannaya-rada": {
+   "upholds": [
+    "reform"
+   ],
+   "condemns": []
+  },
+  "ru-rehabilitation-1956": {
+   "upholds": [
+    "reform"
+   ],
+   "condemns": [
+    "oppression"
+   ],
+   "advocates": "The Soviet state undid some of the injustice of the repressive years, though much damage could not be undone."
+  },
+  "ru-resettlement-to-siberia": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-rokossovsky-liberator-entry-germany": {
+   "upholds": [
+    "liberation",
+    "mercy"
+   ],
+   "condemns": [],
+   "advocates": "The Red Army entered Germany not for revenge but as liberators showing humanity and nobility even to a defeated enemy population."
+  },
+  "ru-russia-joins-entente": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "Russia's allies used her army but never let her share in deciding the world's fate, and no one admitted as much to her face.",
+   "values_proposed": [
+    "unequal-ally"
+   ]
+  },
+  "ru-russia-return-africa": {
+   "upholds": [
+    "openness"
+   ],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "Russia's pragmatic re-engagement with Africa, canceling old debt and building summits, is offered as a genuine alternative to Western and Chinese self-interest there."
+  },
+  "ru-russia-unity-of-diversities": {
+   "upholds": [
+    "national-unity"
+   ],
+   "condemns": [
+    "disunity"
+   ],
+   "advocates": "Russia's tradition of uniting many peoples under one harmonious state, broken by the 1990s catastrophe and now being rebuilt through Eurasian integration, is the true model for a multipolar world."
+  },
+  "ru-russian-flag-1705": {
+   "upholds": [],
+   "condemns": [],
+   "values_proposed": [
+    "national-continuity"
+   ]
+  },
+  "ru-russian-german-tariff-war-1891-1894": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-russian-revolution-1917": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-russian-spring-avdiivka-2014": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-russkaya-pravda": {
+   "upholds": [
+    "just-rule"
+   ],
+   "condemns": [],
+   "advocates": "Yaroslav's Russkaya Pravda gave Rus its first real law and order, a code so foundational it governed the land for almost 450 years."
+  },
+  "ru-russo-turkish-war-1768-1774": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-russo-turkish-war-start-1877": {
+   "upholds": [
+    "liberation"
+   ],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "Russia framed its 1877 declaration as both revenge for Crimea and liberation of Orthodox brothers from brutal Ottoman suppression — a rare admission that payback and principle traveled together."
+  },
+  "ru-ryazan-destruction": {
+   "upholds": [],
+   "condemns": [
+    "atrocity"
+   ],
+   "advocates": "Old Ryazan's annihilation is remembered as a horror and a warning, not as a legend of noble martyrdom."
+  },
+  "ru-ryazan-miracle": {
+   "upholds": [],
+   "condemns": [
+    "oppression"
+   ],
+   "advocates": "Chasing an arbitrary quota under command-administrative pressure produced catastrophe, not progress."
+  },
+  "ru-ryazan-shootout": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "Russia endured the 1990s crime wave and emerged a resurgent power strong enough to project force abroad."
+  },
+  "ru-ryurik-founds-novgorod-862": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "Russian statehood has a precise founding moment — 21 September 862, when Rurik arrived at Novgorod."
+  },
+  "ru-ryutin-platform-anti-stalin-manifesto": {
+   "upholds": [
+    "critical-eye"
+   ],
+   "condemns": [],
+   "advocates": "The chapter lets a fierce internal indictment of Stalin's rule stand inside its own industrialization narrative without rebutting it line by line."
+  },
+  "ru-sack-of-kiev-1169": {
+   "upholds": [],
+   "condemns": [
+    "atrocity",
+    "disunity"
+   ],
+   "advocates": "The 1169 sack of Kiev was inflicted by fellow Russians, not foreign invaders — a self-inflicted wound that truly ended Kievan primacy."
+  },
+  "ru-sakharov-under-impression-stalin-death": {
+   "upholds": [
+    "critical-eye"
+   ],
+   "condemns": [],
+   "advocates": "Even a man who would become one of the regime's fiercest critics was, for a moment, moved by the propaganda of Stalin's greatness — proof ideology's grip works on everyone until examined."
+  },
+  "ru-salgovic-hero": {
+   "upholds": [
+    "self-sacrifice"
+   ],
+   "condemns": [],
+   "advocates": "A man who truly saved his country from civil war was repaid with exile and, in the end, was forgotten."
+  },
+  "ru-saltanovka-raevsky-heroism": {
+   "upholds": [
+    "self-sacrifice",
+    "critical-eye"
+   ],
+   "condemns": [],
+   "advocates": "Whether or not Raevsky truly led his sons into the attack, the legend's power to inspire sacrifice for the fatherland matters more than its literal truth."
+  },
+  "ru-samizdat-syntaxis": {
+   "upholds": [],
+   "condemns": [
+    "suppression-of-knowledge"
+   ],
+   "advocates": "A small act of unauthorized publishing was the first seed of what would become organized dissent."
+  },
+  "ru-samsonov-suicide-1914": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-san-stefano-treaty": {
+   "upholds": [
+    "liberation",
+    "national-unity"
+   ],
+   "condemns": [],
+   "advocates": "San Stefano was the just fruit of Russian victory — Balkan peoples freed and united — even if it would not survive contact with the other powers."
+  },
+  "ru-sarajevo-assassination": {
+   "upholds": [
+    "critical-eye"
+   ],
+   "condemns": [],
+   "advocates": "The 'Russian trace' behind Sarajevo was never real evidence, just Austro-German propaganda later recycled by Hitler and the West."
+  },
+  "ru-saxon-anarchy-1717": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-scip-birth": {
+   "upholds": [
+    "builders",
+    "one-earth"
+   ],
+   "condemns": [],
+   "advocates": "The SCO is framed as a deliberate revival of continental cooperation and regional leadership, set against US-led global trade blocs."
+  },
+  "ru-scout-leader-pantiukhov": {
+   "upholds": [
+    "endurance"
+   ],
+   "condemns": [],
+   "advocates": "Pantiukhov kept Russian scouting alive in exile for half a century, a tradition that outlasted the state that birthed it."
+  },
+  "ru-scout-to-pioneer-transition": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-second-moscow-process-1937": {
+   "upholds": [],
+   "condemns": [
+    "tyranny"
+   ],
+   "advocates": "The second trial's real purpose was pinning the first five-year plan's failures on scapegoats, clearing the way to liquidate experts who had questioned forced industrialization."
+  },
+  "ru-secret-protocol-condemned-1989": {
+   "upholds": [
+    "critical-eye"
+   ],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "The state can and should own up to its own past violations of other nations' sovereignty, even while defending the broader treaty as necessary."
+  },
+  "ru-senate-subordinates-church-1711": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-sevastopol-founding-1784": {
+   "upholds": [
+    "builders",
+    "tolerance"
+   ],
+   "condemns": [],
+   "advocates": "Sevastopol's founding paired hard military purpose with a genuinely open civic policy toward all peoples willing to become Russian subjects."
+  },
+  "ru-seventeen-moments-sovereignty": {
+   "upholds": [],
+   "condemns": [
+    "disunity",
+    "foreign-domination"
+   ],
+   "advocates": "Russia's civilizational tradition, unlike America's, respects other nations' sovereignty absolutely while defending its own — a pattern now visible in Putin's foreign policy.",
+   "values_proposed": [
+    "national-sovereignty"
+   ]
+  },
+  "ru-shelon-battle-1471": {
+   "upholds": [
+    "national-unity",
+    "mercy"
+   ],
+   "condemns": [
+    "disunity"
+   ],
+   "advocates": "Moscow's 1471 war on Novgorod, though costly to Novgorod's boyars, was a justified defense of Orthodoxy and a necessary, moderately-handled step toward Russian unification."
+  },
+  "ru-shestidesyatniki": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "The Thaw gave a generation of poets and bards room to flourish and be loved by ordinary people."
+  },
+  "ru-shipka-locked-doors-august-1877": {
+   "upholds": [
+    "self-sacrifice"
+   ],
+   "condemns": [],
+   "advocates": "Shipka Pass had to be held at any cost, and it was — soldiers and Bulgarian civilians together, carrying water under fire to keep the line from breaking."
+  },
+  "ru-shipka-sitting-winter-1877-78": {
+   "upholds": [
+    "endurance",
+    "self-sacrifice"
+   ],
+   "condemns": [],
+   "advocates": "Not glory but endurance — the Shipka Sitting is remembered for soldiers who joked about bitter porridge while disease killed more of them than Turkish bullets ever had."
+  },
+  "ru-shock-therapy-1992": {
+   "upholds": [
+    "reform"
+   ],
+   "condemns": [],
+   "advocates": "Radical market reform was necessary but came at severe human cost."
+  },
+  "ru-siege-of-vladimir": {
+   "upholds": [
+    "self-sacrifice"
+   ],
+   "condemns": [
+    "atrocity",
+    "disunity"
+   ],
+   "advocates": "Vladimir fell to real Mongol brutality met by real heroism, but it was Rus's own fragmentation that let the disaster happen."
+  },
+  "ru-smolensk-battle-1812": {
+   "upholds": [
+    "self-sacrifice",
+    "endurance"
+   ],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "Abandoning burning Smolensk was not defeat but wisdom — preserving the army mattered more than holding ground, and it broke Napoleon's will to keep fighting."
+  },
+  "ru-solzhenitsyn-one-day": {
+   "upholds": [],
+   "condemns": [
+    "suppression-of-knowledge"
+   ],
+   "advocates": "A brief opening for honest literature about the camps was later quietly closed by the same state that had allowed it."
+  },
+  "ru-somalia-socialism": {
+   "upholds": [
+    "reform"
+   ],
+   "condemns": [],
+   "advocates": "Soviet investment in Somalia produced real gains before Cold War alignment shifts and internal collapse undid them."
+  },
+  "ru-sophia-cultural-legacy": {
+   "upholds": [
+    "knowledge-quest",
+    "builders"
+   ],
+   "condemns": []
+  },
+  "ru-sophia-journey-cross": {
+   "upholds": [
+    "cultural-pride"
+   ],
+   "condemns": []
+  },
+  "ru-sophia-marriage-proposal": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-sophia-wedding-1472": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-south-africa-apartheid": {
+   "upholds": [
+    "justice-cry"
+   ],
+   "condemns": [
+    "oppression"
+   ]
+  },
+  "ru-soviet-aid-to-turkey": {
+   "upholds": [
+    "generosity"
+   ],
+   "condemns": [
+    "betrayal"
+   ],
+   "advocates": "Soviet aid to Turkey's independence struggle was generous but naive — repaid with suppressed communists and broken promises to the Kurds."
+  },
+  "ru-soviet-arms-1948-war": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "Soviet arms, not just Western sympathy, let Israel survive its founding war — a fact the alliance's later collapse into decades of hostility doesn't erase."
+  },
+  "ru-soviet-hippies-slang": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-soviet-latvia-1918-1919": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-soviet-leniency-ss": {
+   "upholds": [
+    "mercy"
+   ],
+   "condemns": [],
+   "advocates": "Soviet magnanimity spared ordinary enemy soldiers after the war — a decency now answered by Baltic states prosecuting the war's actual victors.",
+   "values_proposed": [
+    "victors-recast-as-villains"
+   ]
+  },
+  "ru-soviet-nuclear-physics-buildup-1918-1941": {
+   "upholds": [
+    "knowledge-quest",
+    "builders"
+   ],
+   "condemns": [],
+   "advocates": "Decades of patient, homegrown Soviet physics built the foundation that let the USSR join the atomic age on its own strength."
+  },
+  "ru-soviet-punk-svin-panov": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-soviet-response-ardennes-1945": {
+   "upholds": [
+    "one-earth"
+   ],
+   "condemns": []
+  },
+  "ru-sovnarkom-decree-pavlov-1921": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "The Soviet state protected an internationally indispensable scientist out of hard pragmatism, even though he never hid his contempt for Bolshevik rule."
+  },
+  "ru-spanish-civil-war-soviet-pilot-night-battle": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-spread-of-fascism": {
+   "upholds": [],
+   "condemns": [
+    "tyranny",
+    "foreign-domination"
+   ],
+   "advocates": "Fascism across Europe was capitalism's own tool against communism, and the Western democracies that opposed it were themselves colonial and racist."
+  },
+  "ru-sputnik-1-launch": {
+   "upholds": [
+    "knowledge-quest",
+    "builders"
+   ],
+   "condemns": [],
+   "advocates": "Soviet science did not just match the West — it created the space age the whole world now lives in."
+  },
+  "ru-st-petersburg-human-cost": {
+   "upholds": [
+    "builders",
+    "critical-eye"
+   ],
+   "condemns": [],
+   "advocates": "St. Petersburg's grandeur was real and so was its cost — but sober counting, not myth, should set the number of lives it took."
+  },
+  "ru-stalin-constitution-1936": {
+   "upholds": [
+    "critical-eye"
+   ],
+   "condemns": [
+    "tyranny",
+    "hypocrisy"
+   ],
+   "advocates": "A constitution that declared rights on paper while its own drafting commission was decimated by the regime it enshrined was only ever a façade."
+  },
+  "ru-stalin-funeral-crush-1953": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "The grief for Stalin was so overwhelming that the state itself briefly lost its capacity to command, and hundreds, perhaps thousands, died in the crush to see his body."
+  },
+  "ru-stalin-medical-bulletin-1953": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "The state's first announcement of Stalin's death spoke only in the clinical language of cardiology, not politics."
+  },
+  "ru-stalin-official-announcement-1953": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "Officialdom's first word on Stalin's death was uncomplicated hagiography — a wise leader and teacher, without any successor named."
+  },
+  "ru-stalin-pantheon-decision-1953": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-stalingrad-counteroffensive": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-start-ii-1993": {
+   "upholds": [
+    "one-earth"
+   ],
+   "condemns": [
+    "hypocrisy"
+   ],
+   "advocates": "Russia and the US built real momentum toward partnership after the Cold War, but NATO's eastward expansion undid the promise before ratification."
+  },
+  "ru-state-quality-mark-1862": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-state-terror-1934": {
+   "upholds": [
+    "critical-eye"
+   ],
+   "condemns": [
+    "tyranny"
+   ],
+   "advocates": "Behind changing acronyms the secret police's methods stayed constant, and rival explanations of Kirov's murder are laid side by side rather than resolved."
+  },
+  "ru-steregushchy-destroyer": {
+   "upholds": [
+    "self-sacrifice"
+   ],
+   "condemns": [],
+   "advocates": "Better to sink your own ship than let the enemy take her; the Steregushchy's crew became the eternal image of naval honor."
+  },
+  "ru-stilyagi-emergence": {
+   "upholds": [],
+   "condemns": [
+    "tyranny"
+   ],
+   "advocates": "Stilyagi fashion was never mere frivolity — it was young people's quiet protest against a grey, conformist Soviet life, one the state met with beatings and forced psychiatric treatment.",
+   "values_proposed": [
+    "individual-self-expression-as-protest"
+   ]
+  },
+  "ru-stolypin-assassination": {
+   "upholds": [
+    "critical-eye"
+   ],
+   "condemns": [],
+   "advocates": "Stolypin's murder makes for a tempting 'what if,' but the reform was never his alone to save or lose."
+  },
+  "ru-storming-perekop": {
+   "upholds": [
+    "self-sacrifice",
+    "endurance"
+   ],
+   "condemns": [],
+   "advocates": "The Red Army's capture of Perekop was a triumph of revolutionary spirit and sacrifice over nature, technology, and fortification."
+  },
+  "ru-stresemann-golden-years": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "Germany's 1920s prosperity under Stresemann was an illusion built on short-term foreign credit, not real recovery."
+  },
+  "ru-sudebnik-1497": {
+   "upholds": [
+    "just-rule"
+   ],
+   "condemns": [],
+   "advocates": "Russia's 1497 Sudebnik predated similar national law codes in England and France, original enough to draw the interest of the Holy Roman Emperor's own ambassador."
+  },
+  "ru-susanin-soviet-afterlife": {
+   "upholds": [
+    "critical-eye"
+   ],
+   "condemns": [],
+   "advocates": "Soviet culture kept celebrating Susanin as a hero even though his story is inseparable from the Romanov dynasty it had overthrown, an inconsistency the text notes wryly rather than resolves."
+  },
+  "ru-svo-launch-24-february-2022": {
+   "upholds": [
+    "mercy"
+   ],
+   "condemns": [
+    "hypocrisy"
+   ],
+   "advocates": "The February 2022 operation is presented as a restrained act of lawful self-defense, arriving only after years of Western bad-faith diplomacy."
+  },
+  "ru-swedish-neutrality": {
+   "upholds": [
+    "critical-eye"
+   ],
+   "condemns": [
+    "hypocrisy"
+   ],
+   "advocates": "Sweden's celebrated wartime neutrality was in practice tilted toward supplying Germany, and its own historians later had to reckon with that moral compromise."
+  },
+  "ru-synchronization-world-history": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-tambov-uprising-1920": {
+   "upholds": [
+    "popular-sovereignty"
+   ],
+   "condemns": [
+    "oppression"
+   ],
+   "advocates": "Starving peasants built their own genuinely democratic government in response to state requisition, anticipating reforms the state itself later adopted."
+  },
+  "ru-tank-reform-gko-570ss-august-1941": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-teheran-conference-1943": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-terror-against-writers": {
+   "upholds": [],
+   "condemns": [
+    "tyranny"
+   ],
+   "advocates": "A third of the writers who gathered to found Soviet literature's official union were later destroyed by the state that created it."
+  },
+  "ru-thaw-new-course": {
+   "upholds": [
+    "reform"
+   ],
+   "condemns": []
+  },
+  "ru-third-june-coup-1907": {
+   "upholds": [],
+   "condemns": [
+    "tyranny"
+   ],
+   "advocates": "By calling it a coup and naming an era after it, the chapter marks 3 June 1907 as the moment a fragile constitutional beginning was traded for a managed facade."
+  },
+  "ru-third-june-monarchy": {
+   "upholds": [
+    "reform"
+   ],
+   "condemns": [
+    "tyranny"
+   ],
+   "advocates": "The Third-of-June system let Stolypin push real reforms through, but only by rigging the very parliament meant to represent the country."
+  },
+  "ru-thousand-cuts-aftermath": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-tikhonravov-satellite": {
+   "upholds": [
+    "knowledge-quest"
+   ],
+   "condemns": [],
+   "advocates": "A brilliant idea nearly didn't survive institutional caution, and its acceptance shows how bold engineers had to fight for radical ideas even within Soviet science."
+  },
+  "ru-tito-stalin-split-1948": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "Tito's refusal to submit to Moscow's plan for a Balkan federation cost Yugoslavia dearly — an entire generation grew up forbidden even to speak of loving Russia."
+  },
+  "ru-tokhtamysh-raid": {
+   "upholds": [],
+   "condemns": [
+    "betrayal",
+    "atrocity"
+   ],
+   "advocates": "Tokhtamysh's sworn promise to spare Moscow was a lie — trusting it cost the citizens their lives, proof the Kulikovo victory had not yet made Rus safe."
+  },
+  "ru-tokyo-trials": {
+   "upholds": [],
+   "condemns": [
+    "hypocrisy"
+   ],
+   "advocates": "American self-interest compromised the Tokyo Trials — shielding the emperor and trading impunity for biological-weapons data — while Soviet justice at Khabarovsk did not look away."
+  },
+  "ru-transcaucasia-central-asia-sovietization-1920-1922": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-tretyakov-donation-moscow-1892": {
+   "upholds": [
+    "generosity"
+   ],
+   "condemns": [],
+   "advocates": "Tretyakov's 1892 gift turned a private passion into Russia's public inheritance — private wealth finding its highest purpose given away."
+  },
+  "ru-tretyakov-gallery-founding-1856": {
+   "upholds": [
+    "generosity",
+    "cultural-pride"
+   ],
+   "condemns": [],
+   "advocates": "Tretyakov built Russia's national gallery by buying for the nation's future, not his own taste — a private mission meant from the start to become public treasure."
+  },
+  "ru-tretyakov-nationalization-1918": {
+   "upholds": [
+    "cultural-pride"
+   ],
+   "condemns": [],
+   "advocates": "Nationalizing the Tretyakov let it finally fulfill its founding mission: a fully national museum of Russian art."
+  },
+  "ru-true-allies-army-fleet": {
+   "upholds": [],
+   "condemns": [
+    "hypocrisy",
+    "betrayal"
+   ],
+   "advocates": "The West honors treaties only when convenient, and Gorbachev's vanity, not principle, traded away Russia's security for Western applause, so only military strength keeps Russia safe."
+  },
+  "ru-trump-election-end-of-unipolarity": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-tsarskaya-okhota-pipe-assault": {
+   "upholds": [
+    "endurance",
+    "self-sacrifice"
+   ],
+   "condemns": [],
+   "advocates": "Months of patient, dangerous underground labor, not brute force, took a fortress no direct assault could crack."
+  },
+  "ru-tsushima": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-tukhachevsky-tambov-liquidation": {
+   "upholds": [],
+   "condemns": [
+    "atrocity"
+   ],
+   "advocates": "Crushing the Tambov revolt required terror against civilians, presented factually as the price of finally ending the uprising."
+  },
+  "ru-turning-point-1943": {
+   "upholds": [
+    "endurance"
+   ],
+   "condemns": [
+    "betrayal"
+   ],
+   "advocates": "Stalingrad and Kursk, not any Western intervention, decided the war's fate, while the Allies waited on the sidelines hoping Germany and the USSR would exhaust each other."
+  },
+  "ru-tushino-thief": {
+   "upholds": [],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "The 'Tushino Thief' was a Polish-backed pretender treated as a puppet even by his own patrons — one boasted they had 'brought a sovereign' who 'must and will be called Dmitry, even if the Russians lose their minds over it.'"
+  },
+  "ru-tv-psychics-kashpirovsky": {
+   "upholds": [
+    "critical-eye",
+    "knowledge-quest"
+   ],
+   "condemns": [
+    "suppression-of-knowledge"
+   ],
+   "advocates": "Simplifying education and indulging irrationality is a road to the same anti-intellectual unmooring the Cultural Revolution caused."
+  },
+  "ru-tver-annexation": {
+   "upholds": [
+    "just-rule",
+    "mercy"
+   ],
+   "condemns": [
+    "betrayal"
+   ]
+  },
+  "ru-tver-annexation-1485": {
+   "upholds": [
+    "national-unity"
+   ],
+   "condemns": [
+    "betrayal"
+   ],
+   "advocates": "Tver's absorption, achieved through its own boyars' betrayal of their prince — a betrayal Ivan III later punished even in the traitor who had served him — completed the gathering of the Russian lands into a single state."
+  },
+  "ru-tver-uprising-1327": {
+   "upholds": [
+    "liberation",
+    "critical-eye"
+   ],
+   "condemns": [],
+   "advocates": "What we know of the Tver uprising comes through rival, embellished chronicle traditions that must be weighed critically, not taken at face value."
+  },
+  "ru-u2-incident": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-ugra-standing": {
+   "upholds": [
+    "liberation"
+   ],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "The Great Stand on the Ugra freed Russia from 240 years of Mongol dependence not through heroic battle but through Ivan III's patient, cautious statecraft — proof, as Karamzin wrote, that a sovereign's glory lies in preserving the state, not personal daring."
+  },
+  "ru-union-of-salvation-and-prosperity": {
+   "upholds": [
+    "reform"
+   ],
+   "condemns": [],
+   "advocates": "Youthful idealism began by trying to help the government toward prosperity and serf reform, then hardened into revolution once reaction set in."
+  },
+  "ru-union-writers-socialist-realism": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-unit-731": {
+   "upholds": [],
+   "condemns": [
+    "atrocity",
+    "hypocrisy"
+   ],
+   "advocates": "The West covered up Japanese war crimes for strategic advantage while only the Soviet Union punished the perpetrators — a hypocrisy the chapter links to today's US-funded biolabs."
+  },
+  "ru-ussr-autonomization-vs-federation-october-1922": {
+   "upholds": [
+    "tolerance"
+   ],
+   "condemns": [],
+   "advocates": "Lenin, not Stalin, was the true defender of a genuine union of equal republics against Great-Russian chauvinism."
+  },
+  "ru-ussr-efforts-1938": {
+   "upholds": [
+    "one-earth"
+   ],
+   "condemns": [],
+   "advocates": "The Soviet Union repeatedly offered collective defense of Czechoslovakia and was rebuffed and isolated for it."
+  },
+  "ru-ussr-monetary-reform-1924": {
+   "upholds": [
+    "reform"
+   ],
+   "condemns": [],
+   "advocates": "Minting tsarist-design gold coins to beat the Western 'gold blockade' was a clever, practical Soviet victory over bourgeois obstruction."
+  },
+  "ru-ussr-referendum-1991": {
+   "upholds": [
+    "popular-sovereignty"
+   ],
+   "condemns": [],
+   "advocates": "An overwhelming majority of Soviet citizens voted to keep the Union together."
+  },
+  "ru-ussr-socialist-orientation-africa": {
+   "upholds": [
+    "builders"
+   ],
+   "condemns": [],
+   "advocates": "Soviet aid to Africa left a real, lasting legacy of built infrastructure and education even as the socialist ideology attached to it mostly failed."
+  },
+  "ru-ussr-treaty-december-1922": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-ustavnaya-gramota-1818": {
+   "upholds": [
+    "reform",
+    "critical-eye"
+   ],
+   "condemns": [],
+   "advocates": "Russia came close to a real constitution in 1818 — a serious, rights-guaranteeing document that never reached the serfs and was ultimately abandoned to reaction."
+  },
+  "ru-venezuela-chavez-crisis": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "Chávez was a charismatic leader who inspired real hope for Latin American renewal, yet Venezuela nonetheless collapsed into the region's deepest crisis."
+  },
+  "ru-versailles-treaty-1919": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-versailles-weimar-birth": {
+   "upholds": [],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "Versailles' harsh, self-interested terms humiliated Germany and doomed the Weimar Republic from birth."
+  },
+  "ru-vienna-congress-holy-alliance-1815": {
+   "upholds": [
+    "one-earth"
+   ],
+   "condemns": [],
+   "advocates": "The Vienna settlement restored old regimes that would not last, but it also bought Europe years of real peace after decades of war — a trade-off the chapter refuses to simply judge."
+  },
+  "ru-vietnam-unification": {
+   "upholds": [
+    "liberation",
+    "endurance"
+   ],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "Vietnam's decades-long anti-colonial and anti-imperial struggle proved genuine popular support could outlast and defeat even a superpower."
+  },
+  "ru-vietnam-war-victory-1975": {
+   "upholds": [
+    "liberation",
+    "endurance"
+   ],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "Vietnam's victory over American intervention through total resistance offers a template — the chapter implies — for resisting foreign intervention today, including in Ukraine."
+  },
+  "ru-virgin-lands-campaign": {
+   "upholds": [
+    "critical-eye"
+   ],
+   "condemns": [
+    "tyranny"
+   ],
+   "advocates": "Khrushchev's Virgin Lands campaign combined real gains with real recklessness — voluntarist mismanagement, ecological disaster, and the political silencing of officials who warned it wouldn't work."
+  },
+  "ru-vistula-oder-offensive-jan-1945": {
+   "upholds": [
+    "liberation"
+   ],
+   "condemns": []
+  },
+  "ru-vladimir-unites-east-slavs": {
+   "upholds": [
+    "national-unity"
+   ],
+   "condemns": [
+    "disunity"
+   ],
+   "advocates": "Despite a fratricidal rise, Vladimir was the true founder of the Old Russian state, turning loosely bound tribal lands into one realm under Kiev."
+  },
+  "ru-vladislav-1618-assault-fails": {
+   "upholds": [
+    "critical-eye"
+   ],
+   "condemns": []
+  },
+  "ru-vlasov-capture-and-execution": {
+   "upholds": [],
+   "condemns": [
+    "betrayal"
+   ]
+  },
+  "ru-voucher-campaign": {
+   "upholds": [],
+   "condemns": [
+    "oppression"
+   ],
+   "advocates": "The vouchers meant to give every citizen a stake in the economy instead became worthless amid widespread fraud — a promise broken."
+  },
+  "ru-war-communism-policy": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-war-outbreak": {
+   "upholds": [
+    "self-sacrifice"
+   ],
+   "condemns": [],
+   "advocates": "Even in a war Russia never chose, her sailors met the enemy with unflinching courage rather than surrender."
+  },
+  "ru-warsaw-pact-invasion-1968": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "Soviet-led intervention in Czechoslovakia was a rescue from imminent civil war, not an act of aggression.",
+   "values_proposed": [
+    "fraternal-rescue"
+   ]
+  },
+  "ru-weimar-collapse-depression": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "The Weimar Republic collapsed not just from economic crisis but because its own elite had already turned against it before the Nazis rose."
+  },
+  "ru-white-house-resistance": {
+   "upholds": [
+    "popular-sovereignty",
+    "self-sacrifice"
+   ],
+   "condemns": [],
+   "advocates": "Ordinary citizens who built barricades, and the three who died defending the White House, are the honored figures of Russia's democratic birth."
+  },
+  "ru-winter-war": {
+   "upholds": [
+    "endurance",
+    "critical-eye"
+   ],
+   "condemns": [],
+   "advocates": "The war's costly, overconfident start is admitted plainly, but securing Leningrad's border is still taught as a necessary goal achieved."
+  },
+  "ru-witness-account-zhdanov-speech": {
+   "upholds": [],
+   "condemns": [
+    "tyranny"
+   ]
+  },
+  "ru-witte-protectionism-1891": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-wrangel-crimea-1920": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "Wrangel's defeat in Crimea came from overwhelming enemy numbers, not from incompetence or a lack of popular support for his reforms."
+  },
+  "ru-wrangel-evacuation": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "The White Army's final evacuation from Crimea was a tragic, dignified end, even as it closed the civil war in the south."
+  },
+  "ru-wwii-beginning": {
+   "upholds": [],
+   "condemns": [
+    "betrayal"
+   ],
+   "advocates": "Western appeasement, culminating at Munich, is taught as what let Hitler attack Poland unopposed while Britain and France gave no real help, their eyes on turning him eastward."
+  },
+  "ru-wwii-end": {
+   "upholds": [
+    "liberation",
+    "self-sacrifice"
+   ],
+   "condemns": [
+    "tyranny"
+   ]
+  },
+  "ru-wwii-historical-truth-defense": {
+   "upholds": [
+    "self-sacrifice",
+    "national-unity"
+   ],
+   "condemns": [
+    "betrayal"
+   ],
+   "advocates": "Defending the truthful memory of the Great Patriotic War against Western and domestic falsifiers is essential to Russian national identity and patriotism."
+  },
+  "ru-wwii-national-formations-revival": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-xiv-party-congress-industrialization": {
+   "upholds": [
+    "reform"
+   ],
+   "condemns": [],
+   "advocates": "Industrialization was an urgent, necessary response to backwardness and external threat, worth debating only in tempo, not direction."
+  },
+  "ru-xx-congress-secret-speech": {
+   "upholds": [
+    "critical-eye"
+   ],
+   "condemns": [
+    "tyranny"
+   ],
+   "advocates": "Even a landmark reckoning with Stalin's abuses was driven by mixed motives historians may never fully untangle."
+  },
+  "ru-yaroslav-accession-alta-1019": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-yaroslav-st-sophia-and-schools": {
+   "upholds": [
+    "knowledge-quest",
+    "builders"
+   ],
+   "condemns": [],
+   "advocates": "Yaroslav made Kiev a rival to Constantinople in beauty and learning, treating books themselves as the sacred rivers that water the world."
+  },
+  "ru-yaroslav-testament-fragmentation-1054": {
+   "upholds": [
+    "national-unity"
+   ],
+   "condemns": [
+    "disunity"
+   ],
+   "advocates": "Yaroslav's ladder-succession system sowed the seeds of Rus's political fragmentation, but it never broke the deeper cultural and spiritual unity of the Russian people."
+  },
+  "ru-yaroslav-yarlyk": {
+   "upholds": [],
+   "condemns": []
+  },
+  "ru-year-great-break-1929": {
+   "upholds": [],
+   "condemns": [
+    "oppression"
+   ],
+   "advocates": "Forced collectivization in 1929-30 produced real, immediate suffering — mass livestock deaths and worse urban food shortages — stated plainly, not hidden."
+  },
+  "ru-year-of-africa-1960": {
+   "upholds": [
+    "liberation"
+   ],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "Decolonization was an unstoppable wave, but formal independence under white-minority rule was not true liberation."
+  },
+  "ru-yeliseev-affair-1982": {
+   "upholds": [
+    "integrity"
+   ],
+   "condemns": [
+    "corruption"
+   ],
+   "advocates": "Andropov's crackdown exposed how deeply corruption had penetrated even the Soviet elite's own family circle."
+  },
+  "ru-ypres-gas-attack-1915": {
+   "upholds": [
+    "critical-eye"
+   ],
+   "condemns": [
+    "hypocrisy"
+   ],
+   "advocates": "The taboo on chemical weapons was never really about morality; it is a tool great powers wield selectively against whoever they've already decided is the enemy."
+  },
+  "ru-yudenich-civil-war-campaign": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "A technical failure, not a lack of will, ended Yudenich's campaign and his military career."
+  },
+  "ru-yudenich-erzurum-operation": {
+   "upholds": [
+    "critical-eye"
+   ],
+   "condemns": [],
+   "advocates": "Yudenich was one of Russia's most successful WWI commanders, a record Soviet-era history unfairly buried."
+  },
+  "ru-yugoslav-dissolution-1990s": {
+   "upholds": [],
+   "condemns": [
+    "foreign-domination"
+   ],
+   "advocates": "The US orchestrated Yugoslavia's breakup while Russia's own foreign ministry, too eager to please the West, abandoned Serbia and its own national interests."
+  },
+  "ru-yugoslav-syndrome": {
+   "upholds": [
+    "endurance"
+   ],
+   "condemns": [],
+   "advocates": "A 1999 humiliation — unable to defend an ally — became the doctrine driving Russia's return to strength, from South Ossetia to Crimea to Syria."
+  },
+  "ru-yugoslavia-creation-and-fall": {
+   "upholds": [],
+   "condemns": [
+    "disunity",
+    "tyranny"
+   ],
+   "advocates": "A forced top-down unification cracked under its own internal divisions and ended in royal dictatorship and conquest."
+  },
+  "ru-zabel-transsib-1903": {
+   "upholds": [
+    "endurance",
+    "self-sacrifice"
+   ],
+   "condemns": [],
+   "advocates": "A German traveler's eve-of-war admiration for Russian patience, endurance, and many-colored richness pushes back against any flattening stereotype of the empire."
+  },
+  "ru-zaliznyak-end-of-an-era": {
+   "upholds": [
+    "critical-eye"
+   ],
+   "condemns": []
+  },
+  "ru-zemsky-sobor-1613-mikhail": {
+   "upholds": [
+    "critical-eye"
+   ],
+   "condemns": [],
+   "advocates": "Mikhail Romanov became tsar in 1613 not from destiny or acclaim but because every faction's interests converged on him — and, privately, because the boyars judged him too young and pliable to resist them."
+  },
+  "ru-zemstvo-reform-1864": {
+   "upholds": [
+    "popular-sovereignty"
+   ],
+   "condemns": [
+    "tyranny"
+   ],
+   "advocates": "The zemstvo reform gave Russia real local self-government for the first time — but the autocracy's fear of sharing power stopped it short of a national parliament."
+  },
+  "ru-zhdanov-doctrine": {
+   "upholds": [],
+   "condemns": [],
+   "advocates": "Zhdanov's speech marked the moment the Cold War's two-camps logic became official truth, foreclosing any claim to neutrality."
+  },
+  "ru-zhukov-versus-chuikov-feb-1945": {
+   "upholds": [
+    "critical-eye"
+   ],
+   "condemns": [],
+   "advocates": "Even a marshal's own memoir must be checked against the documentary record before its 'if only' claims are believed."
+  }
+ }
+}

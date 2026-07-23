@@ -1,0 +1,110 @@
+{
+ "events": [
+  {
+   "id": "ru-smolensk-battle-1812",
+   "country": "RU",
+   "subject": "national-history",
+   "title": {
+    "en": "The Battle of Smolensk (1812)",
+    "local": "Смоленское сражение (1812)"
+   },
+   "date": {
+    "start": 1812,
+    "end": 1812,
+    "precision": "day",
+    "display": "4-6 (16-18) August 1812"
+   },
+   "location": ["Smolensk, Russia"],
+   "actors": ["General M.B. Barclay de Tolly", "General P.I. Bagration", "General N.N. Raevsky", "General D.S. Dokhturov", "General P.P. Konovnitsyn", "General D.P. Neverovsky", "Emperor Napoleon I"],
+   "summary_as_taught": "The Battle of Smolensk is taught as a heroic defensive action: heavily outnumbered Russian troops held the burning city for two days, inflicting twice their own losses on the French (20,000 to 10,000) before abandoning it to preserve the army intact. The chapter frames this as the failure of Napoleon's plan to destroy the Russian armies before they could unite, and credits the rear-guard under generals Dokhturov and Konovnitsyn with covering the retreat at heavy cost to themselves. Napoleon's own men, expecting rest in a great city after long marches, found only ash and looting — and the chapter notes that after Smolensk, Napoleon 'began to seek peace.'",
+   "quote": {
+    "text": "Русские сражались с большим воодушевлением, не считая себя побежденными.",
+    "translation_en": "The Russians fought with great enthusiasm, not considering themselves defeated.",
+    "locator": "Смоленское сражение (1812) (7 min read), https://history.ru/teacher/istoriya-rossii-konca-xvii-pervoy-chetverti-xix-v/nedarom-pomnit-vsya-rossiya/article/smolienskoie-srazhieniie-2-event"
+   },
+   "themes": ["heroism", "sacrifice", "endurance"],
+   "emphasis": 5,
+   "framing_notes": "The battle is portrayed as a moral victory despite the tactical retreat. The heroism of ordinary soldiers and generals is highlighted, and Napoleon's disappointment and early peace-seeking are noted. The decision to abandon Smolensk is justified as necessary for the preservation of the army.",
+   "alignment": {
+    "also": ["french-revolution"]
+   },
+   "source": {
+    "title": "Смоленское сражение (1812) (7 min read)",
+    "publisher": "История.РФ / Российское военно-историческое общество",
+    "grade": "8",
+    "url": "https://history.ru/teacher/istoriya-rossii-konca-xvii-pervoy-chetverti-xix-v/nedarom-pomnit-vsya-rossiya/article/smolienskoie-srazhieniie-2-event",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ru-saltanovka-raevsky-heroism",
+   "country": "RU",
+   "subject": "national-history",
+   "title": {
+    "en": "The Battle of Saltanovka: General Raevsky Leads with His Son",
+    "local": "Салтановка: подвиг Раевского"
+   },
+   "date": {
+    "start": 1812,
+    "end": 1812,
+    "precision": "day",
+    "display": "10 (22) July 1812"
+   },
+   "location": ["Near Saltanovka, Mogilev region (today Belarus)"],
+   "actors": ["General N.N. Raevsky", "his son Alexander Raevsky", "General I.F. Paskevich", "Marshal Louis-Nicolas Davout"],
+   "summary_as_taught": "At the Battle of Saltanovka, General Raevsky's corps of 17,000 men held off Marshal Davout's 26,000-strong corps for ten hours. In a critical moment, Raevsky allegedly took his young sons by the hand and led them into the attack, inspiring his soldiers with his personal courage. Although Raevsky himself later denied it — his younger son was in fact only eleven — the story became a symbol of military honor and self-sacrifice, and the general's name became known throughout the army.",
+   "quote": {
+    "text": "В наиболее тяжелый и казалось безвыходный момент боя у деревни Салтановка, генерал Раевский взяв за руки своих двух сыновей, старшему из которых, Александру, едва исполнилось семнадцать лет, и пошел с ними в атаку.",
+    "translation_en": "At the most difficult and seemingly hopeless moment of the battle near the village of Saltanovka, General Raevsky took his two sons by the hands, the eldest of whom, Alexander, had barely turned seventeen, and went with them into the attack.",
+    "locator": "Смоленское сражение (1812) (7 min read) — Салтановка, https://history.ru/teacher/istoriya-rossii-konca-xvii-pervoy-chetverti-xix-v/nedarom-pomnit-vsya-rossiya/article/smolienskoie-srazhieniie-2-event"
+   },
+   "themes": ["heroism", "sacrifice", "critical-eye"],
+   "emphasis": 5,
+   "framing_notes": "This event is the emotional peak of the chapter, showcasing personal bravery and family sacrifice for the nation. Notably, the chapter itself flags the story's contested status — Raevsky denied it, and his younger son was only eleven, too young to fit the tale as usually told — yet keeps it as the chapter's central legend, memorialized in a 1912 centennial painting by N.S. Samokish. The textbook models source skepticism even while embracing the story's teaching power.",
+   "source": {
+    "title": "Смоленское сражение (1812) (7 min read)",
+    "publisher": "История.РФ / Российское военно-историческое общество",
+    "grade": "8",
+    "url": "https://history.ru/teacher/istoriya-rossii-konca-xvii-pervoy-chetverti-xix-v/nedarom-pomnit-vsya-rossiya/article/smolienskoie-srazhieniie-2-event",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ru-french-suffering-in-russia",
+   "country": "RU",
+   "subject": "national-history",
+   "title": {
+    "en": "The Suffering of the French Grand Army in Russia",
+    "local": "Страдания Великой армии в России"
+   },
+   "date": {
+    "start": 1812,
+    "end": 1812,
+    "precision": "month",
+    "display": "August 1812"
+   },
+   "location": ["Russian countryside near Smolensk"],
+   "actors": ["French soldiers and officers", "Russian peasants as partisans"],
+   "summary_as_taught": "The chapter describes in grim detail the hardships suffered by Napoleon's army in the weeks after Smolensk, on its march toward Moscow: no food or medical supplies, wounded men left dying on straw beside their unburied dead, and Russian peasants killing isolated French soldiers with clubs, spears, and guns. This narrative emphasizes the moral and physical collapse of the invader within weeks of entering Russia, contrasting with the resilience of the Russian forces and people.",
+   "quote": {
+    "text": "Сердце обливается кровью, когда видишь этих храбрых воинов, валяющихся на соломе и не имеющих под головою ничего, кроме мертвых трупов своих товарищей.",
+    "translation_en": "The heart bleeds when one sees these brave warriors lying on straw with nothing under their heads but the dead bodies of their comrades.",
+    "locator": "Смоленское сражение (1812) (7 min read) — Несносное место, https://history.ru/teacher/istoriya-rossii-konca-xvii-pervoy-chetverti-xix-v/nedarom-pomnit-vsya-rossiya/article/smolienskoie-srazhieniie-2-event"
+   },
+   "themes": ["endurance", "power-hunger"],
+   "themes_proposed": ["invaders-undone"],
+   "emphasis": 3,
+   "framing_notes": "This section serves as a cautionary tale about the horrors of invasion — notably, the diary quoted is strikingly sympathetic to the suffering French ('these brave warriors'), not purely triumphalist, even as it credits Russian peasant partisans with hastening the invader's collapse.",
+   "source": {
+    "title": "Смоленское сражение (1812) (7 min read)",
+    "publisher": "История.РФ / Российское военно-историческое общество",
+    "grade": "8",
+    "url": "https://history.ru/teacher/istoriya-rossii-konca-xvii-pervoy-chetverti-xix-v/nedarom-pomnit-vsya-rossiya/article/smolienskoie-srazhieniie-2-event",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  }
+ ]
+}

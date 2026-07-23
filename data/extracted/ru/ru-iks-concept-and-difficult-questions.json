@@ -1,0 +1,303 @@
+{
+ "events": [
+  {
+   "id": "ru-historical-cultural-standard-2013",
+   "country": "RU",
+   "subject": "national-history",
+   "title": {
+    "en": "Adoption of the Historical-Cultural Standard (2013–2014)",
+    "local": "Принятие Историко-культурного стандарта (2013–2014)"
+   },
+   "date": {
+    "start": 2013,
+    "end": 2014,
+    "precision": "year",
+    "display": "2013–2014"
+   },
+   "location": [
+    "Russian Federation"
+   ],
+   "actors": [
+    "Russian Historical Society",
+    "Ministry of Education and Science of the Russian Federation"
+   ],
+   "summary_as_taught": "The Historical-Cultural Standard was created to provide a unified scientific basis for teaching Russian history, acting as a 'social contract' that offers balanced points of view on controversial issues. It aims to form a single cultural-historical space, consolidate the Russian people, and ensure the development of students' competencies in line with federal educational standards.",
+   "quote": {
+    "text": "В современном российском обществе новая концепция выступает в качестве общественного договора, предлагающего взвешенные точки зрения на дискуссионные вопросы отечественной и всеобщей истории.",
+    "translation_en": "In modern Russian society, the new concept acts as a social contract, offering balanced points of view on debatable questions of national and world history.",
+    "locator": "Историко-культурный стандарт — Основные положения"
+   },
+   "themes": [
+    "unification",
+    "reform",
+    "state-building"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The document stresses the need for a single historical-cultural space and a social contract balancing viewpoints. It softens the idea of a single narrative by allowing pluralism. Omitted: the political motivations behind the unified textbook line and any explicit criticism of previous textbooks (contrast the frank admission of textbooks' thin cultural-history content elsewhere in this same document — see ru-multifactor-history-approach). Kept as the surviving record over the shadow draft's overlapping 'ru-iks-standard-2013-2014', whose summary asserted the standard 'forms the methodological foundation for the unified textbook line (Мединский-Торкунов)' and names a 'State working group' — neither claim is attested in this excerpt, so neither was carried over (Voltaire rule).",
+   "source": {
+    "title": "The Concept's Guiding Principles, and the State's Own List of 'Difficult Questions of Russian History'",
+    "publisher": "Russian Historical Society (Российское историческое общество)",
+    "year": 2013,
+    "grade": "curriculum-standard (all grades)",
+    "url": "https://historyrussia.org/images/documents/konsepsiyafinal.pdf",
+    "kind": "curriculum-standard"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ru-difficult-questions-list",
+   "country": "RU",
+   "subject": "national-history",
+   "title": {
+    "en": "Official state recognition of 'difficult questions of Russian history'",
+    "local": "Официальный перечень «трудных вопросов истории России»"
+   },
+   "date": {
+    "start": 2013,
+    "end": 2014,
+    "precision": "year",
+    "display": "2013–2014"
+   },
+   "location": [
+    "Russian Federation",
+    "Russian schools"
+   ],
+   "actors": [
+    "Russian Historical Society",
+    "history teachers"
+   ],
+   "summary_as_taught": "The Historical-Cultural Standard explicitly lists 20 'difficult questions of Russian history' that generate sharp public debate and present genuine teaching challenges. These range from the Varangian founding of Kievan Rus and the historical choice of Alexander Nevsky, through Ivan the Terrible's reforms, the incorporation of Ukraine, Peter's transformations, the fall of the monarchy and the Bolsheviks' Civil War victory, to Stalinist repression, the Cold War, Khrushchev's and Brezhnev's eras, Gorbachev's perestroika and the Soviet collapse, the 1990s 'shock therapy' and privatization, and the 2000s stabilization. This official acknowledgment represents state recognition that contested interpretations exist and should be addressed with multiple scholarly perspectives in the classroom.",
+   "quote": {
+    "text": "Перечень «трудных вопросов истории России» составлен на основе предложений учителей истории, на практике сталкивающихся с недостатком материалов и достоверной информации о некоторых сложных (с точки зрения преподавания истории в школе) исторических вопросах.",
+    "translation_en": "The list of 'difficult questions of Russian history' was compiled based on proposals from history teachers who in practice encounter a shortage of materials and reliable information on some complex historical questions (from the point of view of teaching history in schools).",
+    "locator": "Примерный перечень «трудных вопросов истории России» (the standard's appendix list, p. 80)"
+   },
+   "themes": [
+    "critical-eye"
+   ],
+   "emphasis": 5,
+   "framing_notes": "Presented as evidence of transparent engagement with historiographical disagreement: the standard positions itself as offering 'commonly agreed positions' while explicitly naming 20 questions as still contested. The list itself — from the Varangians to the 2000s — shows what the state considers most sensitive in teaching Russian history. Notably, no difficult question addresses events after 2012 (this excerpt predates Crimea by roughly a year), which reads as a deliberate boundary: everything up to Putin-era 'stabilization' is nameable as contested; the present is not. Divergence-watch: this is a striking contrast in method with India's NCERT rationalisation, which handled its own contested chapters (Partition, the Mughal courts) by quiet deletion rather than by naming them as 'difficult' — one lane names its fault lines, the other erases them; both are ways states manage contested history in a classroom, worth a future 'spirit'-kind registry key. (Theme note: dropped the drafter's original 'reform-unravels' tag, which doesn't fit a list-compilation event; kept 'critical-eye' since the whole point of officially sanctioning 'difficult questions' is inviting multi-perspective classroom debate rather than a single answer.) Restored the shadow draft's richer enumeration and its sharp 2012-cutoff observation over the primary draft's thinner summary of the same list.",
+   "source": {
+    "title": "The Concept's Guiding Principles, and the State's Own List of 'Difficult Questions of Russian History'",
+    "publisher": "Russian Historical Society (Российское историческое общество)",
+    "year": 2013,
+    "grade": "curriculum-standard (all grades)",
+    "url": "https://historyrussia.org/images/documents/konsepsiyafinal.pdf",
+    "kind": "curriculum-standard"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ru-multi-level-history",
+   "country": "RU",
+   "subject": "national-history",
+   "title": {
+    "en": "Multi-level representation of history",
+    "local": "Многоуровневое представление истории"
+   },
+   "date": {
+    "start": 2013,
+    "end": 2014,
+    "precision": "year",
+    "display": "2013–2014"
+   },
+   "location": [
+    "Russian Federation"
+   ],
+   "actors": [
+    "Russian Historical Society",
+    "curriculum developers"
+   ],
+   "summary_as_taught": "The course of national history should combine the history of the Russian state, its peoples, regions, and local history to help students understand their social identity in a broad spectrum – as citizens, residents of a locality, members of an ethnonational and religious community. This approach emphasizes the multinational character of Russia.",
+   "quote": {
+    "text": "Курс отечественной истории должен сочетать историю Российского государства и населяющих его народов, историю регионов и локальную историю (прошлое родного города, села).",
+    "translation_en": "The course of national history should combine the history of the Russian state and its peoples, the history of regions and local history (the past of one's native city, village).",
+    "locator": "Историко-культурный стандарт — Многоуровневое представление истории"
+   },
+   "themes": [
+    "ethnic-fusion",
+    "common-life"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The document stresses the importance of representing multiple levels – state, regional, local – to foster a sense of belonging. It highlights Russia's multinational nature. Omitted: any tension between regional and national identities.",
+   "source": {
+    "title": "The Concept's Guiding Principles, and the State's Own List of 'Difficult Questions of Russian History'",
+    "publisher": "Russian Historical Society (Российское историческое общество)",
+    "year": 2013,
+    "grade": "curriculum-standard (all grades)",
+    "url": "https://historyrussia.org/images/documents/konsepsiyafinal.pdf",
+    "kind": "curriculum-standard"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ru-synchronization-world-history",
+   "country": "RU",
+   "subject": "national-history",
+   "title": {
+    "en": "Synchronization of Russian and world history",
+    "local": "Синхронизация истории России и всеобщей истории"
+   },
+   "date": {
+    "start": 2013,
+    "end": 2014,
+    "precision": "year",
+    "display": "2013–2014"
+   },
+   "location": [
+    "Russian Federation"
+   ],
+   "actors": [
+    "Russian Historical Society",
+    "curriculum developers"
+   ],
+   "summary_as_taught": "The course should reveal the connection of Russian history with leading processes of world history through synchronization and comparative characteristics, especially for modern times when Russia became an active subject of world history. This shows Russia as an integral part of global historical development.",
+   "quote": {
+    "text": "Это достигается с помощью синхронизации курсов истории России и всеобщей истории, сопоставления ключевых событий и процессов российской и мировой истории, введения в содержание образования элементов компаративных характеристик.",
+    "translation_en": "This is achieved by synchronizing the courses of Russian history and world history, comparing key events and processes of Russian and world history, and introducing elements of comparative characteristics into the content of education.",
+    "locator": "Историко-культурный стандарт — Многоуровневое представление истории"
+   },
+   "themes": [],
+   "emphasis": 3,
+   "framing_notes": "The document stresses the need to show Russia's active role in world history, especially from the New and Modern eras. It encourages comparative analysis. Omitted: any discussion of Russia's exceptionalism or isolation. (This is the same heading/section as ru-multi-level-history, but a distinct sub-point with its own quote — kept separate rather than merged, consistent with this unit's practice of splitting distinct sub-arguments within one heading.)",
+   "source": {
+    "title": "The Concept's Guiding Principles, and the State's Own List of 'Difficult Questions of Russian History'",
+    "publisher": "Russian Historical Society (Российское историческое общество)",
+    "year": 2013,
+    "grade": "curriculum-standard (all grades)",
+    "url": "https://historyrussia.org/images/documents/konsepsiyafinal.pdf",
+    "kind": "curriculum-standard"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ru-human-dimension-history",
+   "country": "RU",
+   "subject": "national-history",
+   "title": {
+    "en": "The human dimension in history teaching",
+    "local": "Человек в истории"
+   },
+   "date": {
+    "start": 2013,
+    "end": 2014,
+    "precision": "year",
+    "display": "2013–2014"
+   },
+   "location": [
+    "Russian Federation"
+   ],
+   "actors": [
+    "Russian Historical Society",
+    "history teachers"
+   ],
+   "summary_as_taught": "The historical-anthropological approach is presented as inherent to teaching history: it emphasizes personal, emotional perception, using examples of labor and military exploits of generations, and showing the presence of ordinary people in specific events. This approach aims to foster a sense of connection to the country's past.",
+   "quote": {
+    "text": "Именно человеческое наполнение и измерение истории прививает интерес и уважение к своей истории, служит источником и инструментом формирования у молодого поколения личностного, эмоционально окрашенного восприятия прошлого.",
+    "translation_en": "It is precisely the human content and dimension of history that instills interest and respect for one's history, serves as a source and tool for forming in the younger generation a personal, emotionally colored perception of the past.",
+    "locator": "Историко-культурный стандарт — Человек в истории"
+   },
+   "themes": [
+    "common-life",
+    "heroism"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The document stresses the human element, everyday life, and the role of ordinary people alongside great figures — explicitly naming both distinguished leaders and 'rank and file' people as worth biographical attention. It aims to make history engaging and emotionally resonant. Omitted: the potential for this approach to politicize personal/family narratives.",
+   "source": {
+    "title": "The Concept's Guiding Principles, and the State's Own List of 'Difficult Questions of Russian History'",
+    "publisher": "Russian Historical Society (Российское историческое общество)",
+    "year": 2013,
+    "grade": "curriculum-standard (all grades)",
+    "url": "https://historyrussia.org/images/documents/konsepsiyafinal.pdf",
+    "kind": "curriculum-standard"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ru-multifactor-history-approach",
+   "country": "RU",
+   "subject": "national-history",
+   "title": {
+    "en": "The multi-factor approach — and an admission: textbooks still neglect cultural history",
+    "local": "Многоаспектный (многофакторный) характер истории"
+   },
+   "date": {
+    "start": 2013,
+    "end": 2014,
+    "precision": "year",
+    "display": "2013–2014"
+   },
+   "location": [
+    "Russian Federation"
+   ],
+   "actors": [
+    "Russian Historical Society",
+    "history textbook authors"
+   ],
+   "summary_as_taught": "The standard calls for national history to cover many facets at once — economy, domestic and foreign policy, state-society relations, social stratification, everyday life, military affairs and the defense of the fatherland, science, education, spiritual and artistic culture, and church and religious teaching — arguing that Russian history offers unusually rich ground for this multi-factor treatment. It then makes a striking admission: existing programs and textbooks still let political history dominate, leaving historical-cultural material thin and schematic, a problem it says future authors of the balanced selection and presentation of historical facts must address.",
+   "quote": {
+    "text": "препятствием для совершенствования образовательного процесса служит сохраняющееся доминирование в программах и учебниках политической истории при явной бедности и схематизме историко-культурного материала.",
+    "translation_en": "An obstacle to improving the educational process is the continued dominance, in programs and textbooks, of political history, alongside the evident poverty and schematism of historical-cultural material.",
+    "locator": "Историко-культурный стандарт — Многоаспектный (многофакторный) характер истории"
+   },
+   "themes": [],
+   "themes_proposed": [
+    "institutional-self-critique"
+   ],
+   "emphasis": 3,
+   "framing_notes": "A rare moment of official self-critique: the standard-setting document candidly names its OWN prior textbooks' weakness — thin, schematic cultural-historical content, crowded out by political history — as a problem still to be fixed, not a solved one. Neither Tier-1 draft captured this passage; it was invisible in both the primary and shadow sets until this audit. Proposed theme 'institutional-self-critique' has no current vocabulary match: existing 'critical-eye' is about teaching students to question sources/power, not a state document auditing its own textbook line.",
+   "source": {
+    "title": "The Concept's Guiding Principles, and the State's Own List of 'Difficult Questions of Russian History'",
+    "publisher": "Russian Historical Society (Российское историческое общество)",
+    "year": 2013,
+    "grade": "curriculum-standard (all grades)",
+    "url": "https://historyrussia.org/images/documents/konsepsiyafinal.pdf",
+    "kind": "curriculum-standard"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ru-cultural-dialogue-heritage",
+   "country": "RU",
+   "subject": "national-history",
+   "title": {
+    "en": "History as a space of dialogue between cultures",
+    "local": "Историко-культурологический подход: пространство диалога"
+   },
+   "date": {
+    "start": 2013,
+    "end": 2014,
+    "precision": "year",
+    "display": "2013–2014"
+   },
+   "location": [
+    "Russian Federation"
+   ],
+   "actors": [
+    "Russian Historical Society",
+    "peoples of the Russian Federation"
+   ],
+   "summary_as_taught": "The standard calls for teaching the 'dialogue of cultures' among the peoples who joined the multinational Russian state at different points in history — both 'horizontally' (across the country's many peoples in one moment) and 'vertically' (across time). This is meant to give students a sense of belonging to a shared cultural-historical space and respect for the achievements and best traditions of their own and other peoples, laying the foundation for intercultural dialogue and the ability to perceive civilizational and cultural distinctiveness. Monuments of history and culture are to be understood as a treasured possession not just of the country but of all humanity, which everyone must help preserve.",
+   "quote": {
+    "text": "Важным в мировоззренческом отношении является восприятие школьниками памятников истории и культуры как ценного достояния страны и всего человечества, сохранять которое должен каждый.",
+    "translation_en": "It is important, from a worldview standpoint, that schoolchildren perceive monuments of history and culture as a valued possession of the country and of all humanity, which everyone must help to preserve.",
+    "locator": "Историко-культурный стандарт — Историко-культурологический подход: пространство диалога"
+   },
+   "themes": [
+    "tolerance",
+    "guardians-of-memory"
+   ],
+   "emphasis": 3,
+   "framing_notes": "Frames Russia's internal diversity — many peoples joining the state across history — explicitly as a resource for dialogue and mutual respect rather than a source of friction: the standard's most direct statement of a pluralist, heritage-preservation ideal, reaching for a universal ('all humanity') register rather than a narrowly national one. Neither Tier-1 draft captured this section; added by this audit as a distinctive, well-bounded passage with its own quotable content.",
+   "source": {
+    "title": "The Concept's Guiding Principles, and the State's Own List of 'Difficult Questions of Russian History'",
+    "publisher": "Russian Historical Society (Российское историческое общество)",
+    "year": 2013,
+    "grade": "curriculum-standard (all grades)",
+    "url": "https://historyrussia.org/images/documents/konsepsiyafinal.pdf",
+    "kind": "curriculum-standard"
+   },
+   "status": "verified"
+  }
+ ]
+}

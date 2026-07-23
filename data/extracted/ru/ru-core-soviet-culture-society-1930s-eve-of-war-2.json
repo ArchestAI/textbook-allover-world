@@ -1,0 +1,186 @@
+{
+ "events": [
+  {
+   "id": "ru-munich-agreement-1938",
+   "country": "RU",
+   "subject": "national-history",
+   "title": {
+    "en": "The Munich Agreement: the West abandons Czechoslovakia",
+    "local": "Мюнхенский сговор: Запад предаёт Чехословакию"
+   },
+   "date": {
+    "start": 1938,
+    "end": 1938,
+    "precision": "day",
+    "display": "September 30, 1938"
+   },
+   "location": [
+    "Munich, Germany"
+   ],
+   "actors": [
+    "Neville Chamberlain",
+    "Édouard Daladier",
+    "Adolf Hitler",
+    "Benito Mussolini",
+    "Edvard Beneš"
+   ],
+   "summary_as_taught": "The Munich Agreement of September 30, 1938, where Britain and France yielded to Hitler’s demands and dismembered Czechoslovakia, is taught as the decisive act of Western appeasement that made the war inevitable. The USSR alone called for collective resistance, but the Western powers preferred to sacrifice Czechoslovakia in the hope of directing German aggression eastward against the Soviet Union. The Czechoslovak leadership, fearing Soviet communism more than Nazi occupation, capitulated without a fight.",
+   "quote": {
+    "text": "Честно говоря, если бы не было Мюнхенского сговора, то не было бы и пакта о ненападении с гитлеровской Германией.",
+    "translation_en": "Honestly, if there had been no Munich conspiracy, there would have been no non-aggression pact with Hitler's Germany.",
+    "locator": "Сталин, цитируется в статье «Чем кончилась езда верхом на тигре?»"
+   },
+   "themes": [],
+   "emphasis": 5,
+   "framing_notes": "The chapter presents Munich as a Western plot to turn Hitler against the USSR, and the USSR as the only power willing to defend Czechoslovakia. The Czechoslovak elite is blamed for preferring surrender to Soviet aid. This narrative justifies the subsequent Molotov-Ribbentrop Pact as a necessary defensive response to Western betrayal. Cross-ref: the world-history tree's own Munich telling (ru-munich-drang-nach-osten-1938 in data/extracted/ru/ru-core-whp-nazi-germany-road-to-wwii-2.json, a Nikiforov interview) covers the same conference but explicitly REJECTS this event's Stalin quote — its historian argues the pact was not Munich's 'direct consequence,' attributing it instead to the failed August 1939 Anglo-French-Soviet talks. Two RVIO-line articles, opposite causal claims — a genuine intra-lane divergence, not a factual conflict to resolve.",
+   "source": {
+    "title": "Чем кончилась езда верхом на тигре? От мюнхенского сговора к советско-германскому пакту о ненападении",
+    "publisher": "History.ru",
+    "year": 2025,
+    "grade": "11",
+    "url": "https://history.ru/teacher/istoriya-rossii/sssr-i-mirovoe-soobshchestvo-v-1929-1939-gg-2/article/chiem-konchilas-iezda-vierkhom-na-tighrie-ot-miunkhienskogho-sghovora-k-sovietsko-ghiermanskomu-paktu-o-nienapadienii",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "munich-agreement-1938"
+   }
+  },
+  {
+   "id": "ru-failed-anglo-french-talks-1939",
+   "country": "RU",
+   "subject": "national-history",
+   "title": {
+    "en": "The failed Anglo-French-Soviet negotiations: Western bad faith",
+    "local": "Провал англо-франко-советских переговоров: недобросовестность Запада"
+   },
+   "date": {
+    "start": 1939,
+    "end": 1939,
+    "precision": "month",
+    "display": "April – August 1939"
+   },
+   "location": [
+    "Moscow, USSR; London, UK; Paris, France"
+   ],
+   "actors": [
+    "Joseph Stalin",
+    "Vyacheslav Molotov",
+    "Neville Chamberlain",
+    "Édouard Daladier",
+    "Polish and Romanian governments"
+   ],
+   "summary_as_taught": "In spring and summer 1939, the USSR proposed a triple alliance with Britain and France to contain Hitler, including a military convention and guarantees for Eastern European states. The Western powers delayed and sabotaged the talks, while also conducting secret negotiations with Germany. The refusal of Poland and Romania to allow Soviet troops passage—driven by fear of communism—doomed the alliance. The chapter treats the failed negotiations as proof that Britain and France intended to let Germany attack the USSR first, forcing Moscow to seek its own security.",
+   "quote": {
+    "text": "Препятствием к заключению такого соглашения служил ужас, который эти самые пограничные государства испытывали перед советской помощью в виде советских армий, которые могли пройти через их территории, чтобы защитить их от немцев и попутно включить в советско-коммунистическую систему.",
+    "translation_en": "The obstacle to such an agreement was the horror that these very border states felt at Soviet help in the form of Soviet armies that could pass through their territories to protect them from the Germans and simultaneously include them in the Soviet-communist system.",
+    "locator": "У. Черчилль, цитируется в статье «Советско-германский договор о ненападении»"
+   },
+   "themes": [],
+   "emphasis": 4,
+   "framing_notes": "The chapter uses a Churchill quote to support the claim that Poland and Romania feared Soviet help more than German aggression. It emphasizes that London and Paris never intended a real alliance, and that the USSR had no choice but to turn to Germany.",
+   "source": {
+    "title": "Советско-германский договор о ненападении",
+    "publisher": "History.ru",
+    "year": 2025,
+    "grade": "11",
+    "url": "https://history.ru/teacher/istoriya-rossii/sssr-nakanune-velikoy-otechestvennoy-voyny-2/article/sovietsko-ghiermanskii-doghovor-o-nienapadienii-event",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified",
+   "alignment": {
+    "also": [
+     "molotov-ribbentrop-pact-1939"
+    ]
+   }
+  },
+  {
+   "id": "ru-molotov-ribbentrop-pact-1939",
+   "country": "RU",
+   "subject": "national-history",
+   "title": {
+    "en": "The Soviet-German Non-Aggression Pact (Molotov-Ribbentrop Pact)",
+    "local": "Советско-германский договор о ненападении (пакт Молотова-Риббентропа)"
+   },
+   "date": {
+    "start": 1939,
+    "end": 1939,
+    "precision": "day",
+    "display": "August 23, 1939"
+   },
+   "location": [
+    "Moscow, USSR"
+   ],
+   "actors": [
+    "Joseph Stalin",
+    "Vyacheslav Molotov",
+    "Joachim von Ribbentrop",
+    "Adolf Hitler"
+   ],
+   "summary_as_taught": "The pact is taught as a forced but natural and justified response to Western treachery, once Moscow's own attempt at collective security had been exhausted by Munich and the failed Anglo-French talks. The treaty itself was a standard non-aggression pact, in line with international practice; its secret protocol, dividing Eastern Europe into spheres of interest, is treated separately and later acknowledged as a mistake. The emotional peak is the Kremlin banquet where Stalin and Molotov traded toasts with Ribbentrop, including a toast to Hitler's health — presented as an illustrative, almost bizarre, moment of the era's 'game without rules'.",
+   "quote": {
+    "text": "Я знаю, как немецкий народ любит своего фюрера. Поэтому я хочу выпить за его здоровье.",
+    "translation_en": "I know how the German people love their Führer. Therefore I want to drink to his health.",
+    "locator": "В.М. Бережков, цитируется в статье «Советско-германский договор о ненападении»"
+   },
+   "themes": [],
+   "emphasis": 5,
+   "framing_notes": "The chapter stresses that the pact was a standard international agreement, but the secret protocol is acknowledged as a moral and legal error that was later condemned by the USSR itself (in 1989). The toast to Hitler is presented as a bizarre but illustrative moment of the 'game without rules'. The framing overall is defensive: the USSR had no other option.",
+   "source": {
+    "title": "Советско-германский договор о ненападении",
+    "publisher": "History.ru",
+    "year": 2025,
+    "grade": "11",
+    "url": "https://history.ru/teacher/istoriya-rossii/sssr-nakanune-velikoy-otechestvennoy-voyny-2/article/sovietsko-ghiermanskii-doghovor-o-nienapadienii-event",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "molotov-ribbentrop-pact-1939"
+   }
+  },
+  {
+   "id": "ru-secret-protocol-condemned-1989",
+   "country": "RU",
+   "subject": "national-history",
+   "title": {
+    "en": "The condemnation of the secret protocol (1989)",
+    "local": "Осуждение секретного протокола (1989)"
+   },
+   "date": {
+    "start": 1989,
+    "precision": "month",
+    "display": "December 1989"
+   },
+   "location": [
+    "Moscow, USSR"
+   ],
+   "actors": [
+    "Congress of People's Deputies of the USSR"
+   ],
+   "summary_as_taught": "For decades the USSR denied the existence of the secret protocol to the Molotov-Ribbentrop Pact. In December 1989, the Second Congress of People's Deputies officially condemned it as legally invalid from the moment of signing. The chapter presents this as an act of historical truth and justice, acknowledging the violation of other nations' sovereignty while maintaining that the non-aggression pact itself was necessary under the circumstances.",
+   "quote": {
+    "text": "Этим признавалось, что секретные протоколы являлись юридически несостоятельными и недействительными с момента их подписания.",
+    "translation_en": "This acknowledged that the secret protocols were legally unfounded and invalid from the moment of their signing.",
+    "locator": "Статья «Советско-германский договор о ненападении»"
+   },
+   "themes": [
+    "critical-eye"
+   ],
+   "emphasis": 3,
+   "framing_notes": "This event is taught as a later correction of a mistake, not as an indictment of the original decision. The chapter separates the 'necessary' non-aggression treaty from the 'illegitimate' secret protocol. It stresses that the pact itself was standard practice, and that the secret protocol was the only problematic part, now condemned.",
+   "source": {
+    "title": "Советско-германский договор о ненападении",
+    "publisher": "History.ru",
+    "year": 2025,
+    "grade": "11",
+    "url": "https://history.ru/teacher/istoriya-rossii/sssr-nakanune-velikoy-otechestvennoy-voyny-2/article/sovietsko-ghiermanskii-doghovor-o-nienapadienii-event",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "molotov-ribbentrop-pact-1939"
+   }
+  }
+ ]
+}

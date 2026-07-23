@@ -163,7 +163,25 @@ scripts/
   verify_wikidata.py  batch-verifies proposed Q-ids / coordinates via wbgetentities
 ```
 
-## 4½. Status (v2, 2026-07-19) — 11 lanes, parity green, audited
+## 4½. Status (v3, 2026-07-23) — 13 lanes, parity green
+
+Russia landed through the incremental path exactly as designed: mine_prep emitted
+only the RU delta (1,965 figure rows / 823 place rows / 635 stance events), 22
+fleet agents processed it (7 haiku figures/places + 15 sonnet stance incl.
+relaunches), consolidate --check passed 89/89 batches, and check_mining_parity
+exits 0 for all 13 lanes. figures.json: 8,360 canonical figures, 897 cross-lane
+(Adolf Hitler, Benito Mussolini and the Soviet Union each reach 10 lanes).
+places.json: 2,452 canonical places, 460 cross-lane, 1,107 geocoded. Fleet
+lessons absorbed into the SPECs' operating lore: the 64k output-cap kill (agents
+tabulating ~70KB inputs in their own responses — the no-echo guard fixes it), the
+stalled-pair fallback (halve scope to one file per agent), and a places batch
+that omitted `confidence` on its "obvious" rows (fill conservatively, never
+re-mine). Stance sidecars carry the RU lane's record-don't-grade layer: Belovezha
+mourned (condemns disunity+betrayal per the book's own verse), Order No. 227 left
+stanceless as a bare document, the Baltic annexation recorded under the book's
+"voluntary democratic entry" framing.
+
+## Superseded — Status (v2, 2026-07-19) — 11 lanes, parity green, audited
 
 The 2026-07-19 backfill closed the whole debt (US 996 + FR 210 + IN-whp 134 = 1,340
 events; the pend class itself is now impossible — PLAYBOOK §3 step 4 + §4 parity gate).

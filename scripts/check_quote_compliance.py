@@ -40,6 +40,9 @@ ABBREVS = re.compile(
     r"\b[Dd]ocs?\.(?=\s*\d)|"                  # the textbooks' own inline citation "(doc. 3)" — not a sentence end (FR lane, FIELD-NOTES 2026-07-15)
     r"\b(?:a|d)\.\s?C\.|"                      # Spanish a.C./d.C. eras
     r"\b[A-Za-z]\.(?=\s+\S|[\d٠-٩۰-۹])|"       # single-letter initials/abbrevs: Harry S. Truman, r.1451, b. Ubey
+    r"\bт\.\s?н\.?|"                           # Russian «т.н.» (so-called) — Cyrillic abbreviation (RU lane, FIELD-NOTES 2026-07-23)
+    r"\bгг?\.|"                                # Russian «г./гг.» (year/years: "1960 г.", "1953–1964 гг.") — RU lane, FIELD-NOTES 2026-07-23
+    r"\b[А-ЯЁ]\.(?=\s?[А-ЯЁ])|"                # Cyrillic initials, chained or bare-surname: Г.К.Жуков, И.В. Сталин, А.Власов
     r"\b(?=[IVXLC])(?:XC|XL|L?X{0,3})(?:IX|IV|V?I{0,3})\.(?=\s*[A-ZÇĞİÖŞÜ])|"  # Turkish ordinal rulers: II. Mehmed (lookahead keeps the numeral non-empty, else a bare period before any capital is eaten)
     r"(?:^|\s)[‎‏]?[\d٠-٩۰-۹]{1,2}[‎‏]?\.(?=\s)"  # numbered-list markers: 1. / ٢. / ۳.
 )

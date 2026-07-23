@@ -1,382 +1,385 @@
 {
-  "events": [
-    {
-      "id": "cn-wwi-outbreak",
-      "country": "CN",
-      "subject": "world-history",
-      "title": {
-        "en": "Imperial rivalry brings Europe to war",
-        "local": "帝国主义矛盾与第一次世界大战的爆发"
-      },
-      "date": {
-        "start": 1897,
-        "end": 1914,
-        "precision": "era",
-        "display": "1897–1914"
-      },
-      "location": [
-        "Europe",
-        "Sarajevo"
-      ],
-      "actors": [
-        "Germany",
-        "Britain",
-        "France",
-        "Russia",
-        "Austria-Hungary",
-        "Franz Ferdinand",
-        "Gavrilo Princip"
-      ],
-      "summary_as_taught": "By the late 19th century, the Second Industrial Revolution and the rise of monopoly capitalism had carried the powers into an imperialist stage, each competing to build colonial empires; when the United States seized Cuba, Puerto Rico and the Philippines from Spain in 1898, the textbook calls it the first imperialist war to redivide colonies, opening the prelude to still larger wars. Uneven development sharpened old rivalries: a rising Germany saw Britain as a declining power and challenged it for leadership, France and Germany feuded over Alsace-Lorraine and North African colonies, and Austria-Hungary and Russia's rivalry over the Balkans made the peninsula Europe's 'powder keg.' Two hostile blocs armed and planned for war, until the assassination of Archduke Franz Ferdinand and his wife by the Serbian youth Gavrilo Princip in Sarajevo on 28 June 1914 gave them their opening; within a month Germany, Austria-Hungary, Russia, France and Britain had all joined a war the textbook insists was fundamentally about redividing the world and contesting global hegemony.",
-      "quote": {
-        "text": "德国的商贩和英国的行商……在地球上每个角落里都彼此竞争。无数小冲突会成为大战的借口，总有一天世界上会发生这种大战。假使德国明天从地面上被消灭掉，那么，后天在世界上就找不到一个不因此而更富的英国人。过去，各国为争夺某一城市或某种遗产而厮杀若干年，难道现在它们不应该为每年五十亿英镑的商业收入而从事战争吗？",
-        "translation_en": "German merchants and English traders... compete with each other in every corner of the globe. Countless small frictions will become pretexts for a great war; some day such a war will come to the world. If Germany were wiped off the face of the earth tomorrow, the day after there would not be a single Englishman in the world who would not be richer for it. In the past, nations fought each other for years over some city or some inheritance — should they not now go to war for five billion pounds a year in commercial income?",
-        "locator": "p. 83（史料阅读，1897年英国《星期六评论》）"
-      },
-      "themes": [
-        "power-hunger"
-      ],
-      "emphasis": 4,
-      "framing_notes": "This event merges what the coverage-diff flagged as a possible omission (the chapter's 'imperialism and the brewing of world war' background section — the haiku draft's cn-u7-wwi-causes) with the primary draft's own outbreak narrative, since the source text treats rivalry-building and the assassination as one continuous argument (trigger, not root cause), and the schema's 8-event cap left no room to keep them as separate records. The 1897 Saturday Review quote — a British magazine coolly weighing whether erasing Germany from the map would leave a single Englishman poorer, then asking whether £5 billion a year in trade isn't worth a war — is far more viscerally 'moving' than the primary draft's original quote (the bare fact of the assassination) and was swapped in as the anchor; it went completely unused in the original draft.",
-      "source": {
-        "title": "普通高中教科书 历史 必修 中外历史纲要（下），人民教育出版社，2019 (pp. 89-91)",
-        "publisher": "人民教育出版社",
-        "year": 2019,
-        "grade": "高中必修",
-        "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec47ff37-71bf-4a88-b4da-f934d0cc40ea&catalogType=tchMaterial&subCatalog=tchMaterial",
-        "kind": "official-textbook"
-      },
-      "status": "verified"
-    },
-    {
-      "id": "cn-versailles-system",
-      "country": "CN",
-      "subject": "world-history",
-      "title": {
-        "en": "The Versailles–Washington System: an order built on a volcano",
-        "local": "凡尔赛—华盛顿体系与和平的失败"
-      },
-      "date": {
-        "start": 1919,
-        "end": 1922,
-        "precision": "year",
-        "display": "1919–1922"
-      },
-      "location": [
-        "Paris",
-        "Washington D.C.",
-        "Europe",
-        "East Asia"
-      ],
-      "actors": [
-        "victorious Allied powers",
-        "League of Nations",
-        "China",
-        "Japan"
-      ],
-      "summary_as_taught": "After the war, the victors met at the 1919 Paris Peace Conference and the 1921–22 Washington Conference to construct a new order — the Versailles–Washington System — through treaties including the Treaty of Versailles and the Nine-Power Treaty: Germany and its allies bore war guilt, ceded territory and paid reparations and lost their overseas colonies; Poland, Czechoslovakia and Yugoslavia were recognized as independent; naval armaments were capped for the US, Britain and Japan; and China recovered nominal sovereignty over Shandong while Japan kept many privileges there, with the powers agreeing to treat 'Open Door, equal opportunity' as their shared principle for encroaching on China. The League of Nations, the system's centerpiece and the first organization of sovereign states, aimed at cooperation and peace, but its unanimity rule left it unable to act against aggression, and Britain and France used it chiefly to guard their own gains — so, quoting Lenin, the whole order 'built on the Treaty of Versailles... is built on a volcano,' and, quoting Churchill, amounted to 'the folly of the victors.'",
-      "quote": {
-        "text": "靠凡尔赛和约来维系的整个国际体系、国际秩序是建立在火山上的……",
-        "translation_en": "The entire international system and order maintained by the Treaty of Versailles is built on a volcano...",
-        "locator": "p. 88"
-      },
-      "themes": [
-        "power-hunger",
-        "one-earth"
-      ],
-      "emphasis": 4,
-      "framing_notes": "The textbook strongly critiques the postwar order as power politics dressed as peace, directly quoting both Lenin and Churchill against it. Enriched with the chapter's own Shandong/'Open Door' detail (p. 93), missing from the primary draft's summary, since it is China's own stake in the settlement and the seed of the May Fourth grievance (covered in a different unit, not this audit batch). The League's Article 22 mandate system — quoted at length in the chapter's own 学思之窗 box as a 'sacred trust of civilization' — is the same euphemism for continued colonial rule that recurs across other lanes' interwar chapters; worth a cross-lane note once a mandate-holding country's textbook is extracted.",
-      "source": {
-        "title": "普通高中教科书 历史 必修 中外历史纲要（下），人民教育出版社，2019 (pp. 92-95)",
-        "publisher": "人民教育出版社",
-        "year": 2019,
-        "grade": "高中必修",
-        "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec47ff37-71bf-4a88-b4da-f934d0cc40ea&catalogType=tchMaterial&subCatalog=tchMaterial",
-        "kind": "official-textbook"
-      },
-      "status": "verified"
-    },
-    {
-      "id": "cn-october-revolution",
-      "country": "CN",
-      "subject": "world-history",
-      "title": {
-        "en": "The October Revolution and the birth of the first socialist state",
-        "local": "十月革命与第一个社会主义国家的诞生"
-      },
-      "date": {
-        "start": 1917,
-        "precision": "day",
-        "display": "7 November 1917 (25 October, Old Style)"
-      },
-      "location": [
-        "Petrograd",
-        "Russia"
-      ],
-      "actors": [
-        "Vladimir Lenin",
-        "Bolsheviks",
-        "Russian proletariat"
-      ],
-      "summary_as_taught": "By the early 20th century, Russia's growing capitalism sat uneasily under an intensifying tsarist autocracy; Lenin's Bolsheviks, holding that Russia was 'the weakest link in the imperialist chain' and that socialism could win first in a single country, prepared politically and organizationally for proletarian revolution. The February 1917 revolution toppled the Tsar, but the Provisional Government it produced fought on in an unpopular war and never met the people's demand for 'peace, bread and land'; in April, Lenin returned from exile and pushed the revolution from its bourgeois-democratic phase toward socialism. On 7 November 1917 (25 October by the Russian calendar), revolutionary forces seized the Winter Palace, and the next day the Second All-Russian Congress of Soviets proclaimed Soviet power and the birth of the world's first socialist state, with Lenin elected chairman of the Council of People's Commissars. The textbook calls this a watershed in world history that broke capitalism's monopoly on the global order and gave colonial and semi-colonial liberation struggles a great boost.",
-      "quote": {
-        "text": "这次大会标志着苏维埃政权在俄国正式建立，宣告了世界上第一个社会主义国家的诞生。",
-        "translation_en": "This congress marked the formal establishment of Soviet power in Russia and proclaimed the birth of the world's first socialist state.",
-        "locator": "p. 90"
-      },
-      "themes": [
-        "state-building"
-      ],
-      "themes_proposed": [
-        "class-liberation"
-      ],
-      "emphasis": 5,
-      "framing_notes": "Two themes drafted by the cheap model — 'liberation' and 'reform' — were removed on the same valence grounds as the unit-5 Communist Manifesto event: 'liberation' in this vocabulary denotes throwing off a FOREIGN ruler, not a class overthrowing a domestic regime, and 'reform' denotes gradual self-remaking from within, the opposite of a revolutionary seizure of power. Proposed 'class-liberation' again, reinforcing the same candidate raised there — the concrete institutional realization of the Manifesto's promised revolution.",
-      "source": {
-        "title": "普通高中教科书 历史 必修 中外历史纲要（下），人民教育出版社，2019 (pp. 96-98)",
-        "publisher": "人民教育出版社",
-        "year": 2019,
-        "grade": "高中必修",
-        "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec47ff37-71bf-4a88-b4da-f934d0cc40ea&catalogType=tchMaterial&subCatalog=tchMaterial",
-        "kind": "official-textbook"
-      },
-      "status": "verified",
-      "alignment": {
-        "global_key": "russian-revolution"
-      }
-    },
-    {
-      "id": "cn-soviet-industrialization",
-      "country": "CN",
-      "subject": "world-history",
-      "title": {
-        "en": "Soviet industrialization and the Stalinist model",
-        "local": "苏联工业化与\"苏联模式\""
-      },
-      "date": {
-        "start": 1918,
-        "end": 1937,
-        "precision": "era",
-        "display": "1918–1937 (war communism to the Five-Year Plans)"
-      },
-      "location": [
-        "Soviet Union"
-      ],
-      "actors": [
-        "Joseph Stalin",
-        "Soviet workers and peasants"
-      ],
-      "summary_as_taught": "Facing foreign intervention and civil war from 1918, Soviet power adopted 'war communism,' above all requisitioning peasants' surplus grain, which secured the front but battered the peasantry and produced a postwar crisis; from 1921 the New Economic Policy replaced it, rebuilding the worker-peasant alliance through a grain tax and market mechanisms and allowing limited private enterprise and foreign concessions, which restored the economy. After Lenin's 1924 death, Stalin drove 'socialist industrialization' and 'agricultural collectivization' through two Five-Year Plans; by 1937 the USSR had become the world's second-largest industrial power. This 'Soviet model' — public ownership, top-down command planning, and concentrated political power — built a strong state quickly and helped win the Great Patriotic War, the textbook says, but it neglected agriculture and light industry, used coercion in collectivization, and left consumption chronically low; it closes by quoting Mao and Deng's own later verdicts on the lessons of the Soviet experience.",
-      "quote": {
-        "text": "苏联在很短时间内从一个经济文化比较落后的小农国家发展为世界工业强国，令世界瞩目，与资本主义经济危机频发的状况形成了鲜明的对照。",
-        "translation_en": "In a very short time, the Soviet Union developed from a relatively backward small-peasant country into a world industrial power, attracting worldwide attention, forming a sharp contrast with the capitalist world's frequent economic crises.",
-        "locator": "p. 93"
-      },
-      "themes": [
-        "state-building",
-        "reform"
-      ],
-      "emphasis": 4,
-      "framing_notes": "A deliberately balanced treatment: praise for rapid industrialization and wartime preparedness, alongside criticism of economic imbalance and coercion. The textbook closes by quoting Mao ('grain output never reached the pre-revolutionary peak... they focused one-sidedly on heavy industry, neglecting agriculture and light industry') and Deng ('perhaps Lenin's approach with the New Economic Policy was better, but later the Soviet model became rigid') — China's own leadership reflecting critically on the model it once imported, a notable self-referential moment.",
-      "source": {
-        "title": "普通高中教科书 历史 必修 中外历史纲要（下），人民教育出版社，2019 (pp. 99-101)",
-        "publisher": "人民教育出版社",
-        "year": 2019,
-        "grade": "高中必修",
-        "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec47ff37-71bf-4a88-b4da-f934d0cc40ea&catalogType=tchMaterial&subCatalog=tchMaterial",
-        "kind": "official-textbook"
-      },
-      "status": "verified"
-    },
-    {
-      "id": "cn-gandhi-nonviolence",
-      "country": "CN",
-      "subject": "world-history",
-      "title": {
-        "en": "Gandhi's non-violent non-cooperation movement",
-        "local": "甘地与非暴力不合作运动"
-      },
-      "date": {
-        "start": 1920,
-        "end": 1942,
-        "precision": "era",
-        "display": "1920–1942 (three phases)"
-      },
-      "location": [
-        "India"
-      ],
-      "actors": [
-        "Mahatma Gandhi",
-        "Indian National Congress",
-        "British colonial authorities"
-      ],
-      "summary_as_taught": "After WWI, Gandhi proposed winning Indian self-rule and independence through love, truth and non-violent non-cooperation with British rule, a program the Congress and public gradually accepted; the Indian writer Tagore had named him 'Mahatma' (great soul) in 1915, and Gandhi's own white homespun dress became a national costume. The textbook dates the movement in three phases: in 1920–1922, after British troops massacred a crowd at Amritsar, Gandhi called on Indians to renounce British-granted titles, boycott courts, schools and legislatures, revive hand-spinning and British-cloth boycotts, and refuse taxes; in 1930–1934, after Britain rejected his demands to lower the land tax and end the salt monopoly, Gandhi marched to the sea to make salt in defiance of the law, touching off nationwide tax resistance; in 1940–1942, he launched the 'Quit India' campaign demanding Britain's immediate withdrawal and was arrested along with other Congress leaders. Quoted from his own 1922 courtroom statement, Gandhi frames non-cooperation as a moral duty rather than a tactic: refusing to support evil requires the complete renunciation of violence, even at the price of accepting punishment.",
-      "quote": {
-        "text": "愚见认为，与邪恶不合作正如与善良合作一样，都是一种责任……我尽力向我的同胞表明：暴力不合作只能增加邪恶，既然邪恶只能靠暴力来维持，那么对邪恶不予支持，就需要完全戒除暴力。非暴力的含义，就是指为了不与邪恶合作而自愿服刑受罚。",
-        "translation_en": "In my humble view, non-cooperation with evil is as much a duty as cooperation with good... I have tried my best to show my countrymen that violent non-cooperation only multiplies evil, and since evil can only be sustained by violence, withholding support from evil requires the complete renunciation of violence. The meaning of non-violence is this: to voluntarily accept imprisonment and punishment rather than cooperate with evil.",
-        "locator": "p. 97（学思之窗，《甘地在法庭上的书面声明》，1922年3月18日）"
-      },
-      "themes": [
-        "justice-cry",
-        "liberation"
-      ],
-      "emphasis": 5,
-      "framing_notes": "The chapter gives Gandhi's movement unusual depth for a world-history survey — three explicitly dated phases across three pages, two direct quotes, Tagore's naming of 'Mahatma' — comparable in density to the unit's own treatment of Marxism; emphasis raised from the primary draft's 3 to 5 and the summary rewritten from source to cover all three phases (the primary draft gestured only at 'three phases, including the Salt March' without dating them). DIVERGENCE-WATCH (the pairing the audit brief specifically flagged): India's own NCERT lane (in-non-cooperation-movement) covers only the first phase, 1919–1922, in granular, ground-level detail — the Rowlatt Act, the Jallianwala Bagh massacre ('more than four hundred killed'), and the movement's moral center at Chauri Chaura, where Gandhi called the whole campaign off after peasants burned a police station and killed constables, ranking principle above momentum, plus the Khilafat alliance joining Hindus and Muslims. China's textbook compresses all three phases into one institutional survey, omits Chauri Chaura and the calling-off entirely (reading as smooth tactical escalation rather than a movement halted on principle), omits the Khilafat/interfaith angle, and gives a slightly different Amritsar toll (379 dead, 1,200+ wounded, versus India's 'more than four hundred killed'). Same leader, same broad struggle, two different moral centers: India's own book centers the ethical choice to stand down; China's centers tactical persistence across decades. Suggested new alignment key: this movement is now taught, in comparable and clearly matched detail, in both the China and India lanes — clears the '2 countries' evidence bar immediately. Candidate: 'gandhi-non-cooperation-movement' (kind: event), pairing this record with in-non-cooperation-movement.",
-      "source": {
-        "title": "普通高中教科书 历史 必修 中外历史纲要（下），人民教育出版社，2019 (pp. 102-104)",
-        "publisher": "人民教育出版社",
-        "year": 2019,
-        "grade": "高中必修",
-        "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec47ff37-71bf-4a88-b4da-f934d0cc40ea&catalogType=tchMaterial&subCatalog=tchMaterial",
-        "kind": "official-textbook"
-      },
-      "status": "verified",
-      "alignment": {
-        "global_key": "gandhi-non-cooperation",
-        "also": [
-          "salt-march-1930"
-        ]
-      }
-    },
-    {
-      "id": "cn-fascism-rise",
-      "country": "CN",
-      "subject": "world-history",
-      "title": {
-        "en": "Fascism's rise in Italy, Germany and Japan",
-        "local": "法西斯主义与亚欧战争策源地的形成"
-      },
-      "date": {
-        "start": 1919,
-        "end": 1938,
-        "precision": "era",
-        "display": "1919–1938"
-      },
-      "location": [
-        "Italy",
-        "Germany",
-        "Japan"
-      ],
-      "actors": [
-        "Benito Mussolini",
-        "Adolf Hitler",
-        "Nazi Party",
-        "Japanese military officers, including Tojo Hideki"
-      ],
-      "summary_as_taught": "After WWI, fascist movements arose in three countries: Mussolini founded the world's first fascist party in Italy in 1919 (renamed the National Fascist Party) and seized power in 1922; Hitler joined the German Workers' Party in 1919 and soon led it, renamed the Nazi Party in 1920; and in Japan, military officers including Okamura Yasuji and Tojo Hideki signed a secret 1921 pact demanding an end to factionalism and a full war-mobilization footing, launching the military's own fascist movement. Fascism is defined as extreme nationalism hostile to liberalism and communism, dictatorial at home and expansionist abroad; facing the 1929 economic crisis, its leaders argued openly for war as the way out — Hitler holding that world peace would come only once one, racially superior nation held complete and undisputed hegemony, and Mussolini writing that only war raises human capacity to its highest level. Hitler seized power in Germany in 1933 and rearmed; Italy and Germany formed the Axis in 1936; and in 1938, after Germany annexed Austria and demanded the Sudetenland, Britain and France's policy of appeasement produced the Munich Agreement handing it over, further emboldening fascist aggression.",
-      "quote": {
-        "text": "希特勒认为，只有\"当一国（种族上最优秀的那一国）取得了完全而无可争辩的霸权时\"，世界和平才会到来。",
-        "translation_en": "Hitler believed that world peace would come only when 'one nation — the racially superior one — attained complete and indisputable hegemony.'",
-        "locator": "p. 101（史料阅读）"
-      },
-      "themes": [
-        "power-hunger"
-      ],
-      "emphasis": 5,
-      "framing_notes": "Coverage-diff ADDED: entirely absent from the primary draft, which jumped straight from Soviet industrialization to the 1945 Yalta settlement, skipping fascism and the war outright, despite 'two world wars' being literally half the unit's own title. Written fresh from the source (pp. 107-109), not copied from either draft (the haiku flag, cn-u7-fascism-rise, correctly identified the gap, but its English paraphrase was not reused — the quote here was re-copied verbatim from the Chinese source). Notable: the named Japanese officer, Tojo Hideki, later became Japan's wartime prime minister — his first appearance in this lane comes here, in the world-history volume, well before the domestic history volume's own dedicated war-of-resistance unit (a different unit, outside this audit batch).",
-      "source": {
-        "title": "普通高中教科书 历史 必修 中外历史纲要（下），人民教育出版社，2019 (pp. 107-109)",
-        "publisher": "人民教育出版社",
-        "year": 2019,
-        "grade": "高中必修",
-        "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec47ff37-71bf-4a88-b4da-f934d0cc40ea&catalogType=tchMaterial&subCatalog=tchMaterial",
-        "kind": "official-textbook"
-      },
-      "status": "verified"
-    },
-    {
-      "id": "cn-wwii-outbreak-course",
-      "country": "CN",
-      "subject": "world-history",
-      "title": {
-        "en": "World War II: from Manchuria to Stalingrad to victory",
-        "local": "第二次世界大战：从九一八事变到斯大林格勒战役"
-      },
-      "date": {
-        "start": 1931,
-        "end": 1945,
-        "precision": "era",
-        "display": "1931–1945"
-      },
-      "location": [
-        "China (Manchuria)",
-        "Poland",
-        "Soviet Union (Stalingrad)",
-        "global"
-      ],
-      "actors": [
-        "Japan",
-        "Germany",
-        "Soviet Union",
-        "China",
-        "Allied powers"
-      ],
-      "summary_as_taught": "Fascist aggression turned local wars into a global one. Japan's 1931 seizure of China's northeast is called the war's prelude, and Japan's full-scale invasion of China on 7 July 1937 'became the mark of World War II's outbreak in Asia' — in the textbook's own chronology, predating Germany's September 1939 invasion of Poland, which drew Britain and France into the war in Europe. Germany overran most of Europe and invaded the Soviet Union in June 1941; Japan's attack that December drew in the United States, making the war truly global, and 26 nations signed the Declaration by United Nations in January 1942. The turning point, the textbook says, came at Stalingrad: from July 1942, Soviet forces endured 200 days of brutal street fighting before encircling and destroying Germany's Sixth Army by February 1943, at a cost of about 1.5 million men to Germany and its allies. Victory came in Europe in May 1945 and over Japan that September; the textbook credits China's own long war of resistance as a major contribution to the Allied victory.",
-      "quote": {
-        "text": "1937年7月7日，日本制造七七事变，发动了全面侵华战争，中国开始全民族抗战，这也成为第二次世界大战在亚洲爆发的标志。",
-        "translation_en": "On 7 July 1937, Japan engineered the Marco Polo Bridge Incident and launched a full-scale war of aggression against China; China began a nationwide war of resistance, and this also became the mark of World War II's outbreak in Asia.",
-        "locator": "p. 102"
-      },
-      "themes": [
-        "endurance"
-      ],
-      "emphasis": 5,
-      "framing_notes": "Coverage-diff ADDED alongside cn-fascism-rise, filling the complete absence of World War II from the primary draft. The most significant finding here is China's own chronology: by calling 1931 the war's 'prelude' (序幕) and stating that 7 July 1937 'became the mark of World War II's outbreak in Asia,' the textbook quietly asserts an Asia-first periodization of WWII that predates the Eurocentric September-1939 start date used in many Western textbooks by two to eight years — a genuine, load-bearing divergence-watch point worth tracking once a European lane exists. China's own domestic-history volume (中外历史纲要·上, a different unit outside this audit batch) carries the full multi-year war of resistance in much greater depth; this world-history unit's mention is brief and framed for its global-historical significance rather than its national one.",
-      "source": {
-        "title": "普通高中教科书 历史 必修 中外历史纲要（下），人民教育出版社，2019 (pp. 109-111)",
-        "publisher": "人民教育出版社",
-        "year": 2019,
-        "grade": "高中必修",
-        "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec47ff37-71bf-4a88-b4da-f934d0cc40ea&catalogType=tchMaterial&subCatalog=tchMaterial",
-        "kind": "official-textbook"
-      },
-      "status": "verified"
-    },
-    {
-      "id": "cn-yalta-un",
-      "country": "CN",
-      "subject": "world-history",
-      "title": {
-        "en": "The Yalta System and the founding of the United Nations",
-        "local": "雅尔塔体系与联合国的成立"
-      },
-      "date": {
-        "start": 1945,
-        "precision": "year",
-        "display": "1945"
-      },
-      "location": [
-        "Yalta",
-        "San Francisco",
-        "global"
-      ],
-      "actors": [
-        "Franklin D. Roosevelt",
-        "Winston Churchill",
-        "Joseph Stalin",
-        "China (Dong Biwu and delegation)"
-      ],
-      "summary_as_taught": "At war's end, Allied leaders met at Cairo, Tehran, Yalta and Potsdam to build a postwar order — the 'Yalta System' — that redrew Europe and Asia's maps, divided Germany among the US, USSR, Britain and France and placed Japan under sole American occupation, confined Japan to its home islands and required it to return Taiwan, the Penghu Islands and China's northeast to China and recognize Korea's eventual independence, planned war-crimes trials, and, in principle, recognized colonized peoples' eventual right to independence even while carving out great-power spheres of influence. The United Nations, founded on 24 October 1945, learned the League's lesson and concentrated enforcement power in a Security Council bound by great-power unanimity. China, a UN founding member, sent a delegation including CCP representative Dong Biwu to the San Francisco conference that drafted the Charter, where Chinese delegates argued the trusteeship system's purpose must be trust territories' eventual freedom — a stance the textbook credits with helping the conference succeed and with securing China's recognition, in practice, as a great power. It also notes that the war left Europe devastated while the US and USSR emerged as new poles, moving the world from a Europe-centered order toward US–Soviet bipolarity.",
-      "quote": {
-        "text": "联合国吸取国联的教训，将制裁侵略的权力集中于安理会，实行形成实质性事项的决议需要五个常任理事国一致同意的\"大国一致\"原则，使和平解决争端和制裁侵略具有更强的可操作性。",
-        "translation_en": "The United Nations learned the lesson of the League of Nations, concentrating the power to sanction aggression in the Security Council, and adopted the 'great-power unanimity' principle whereby resolutions on substantive matters require the agreement of all five permanent members, giving the peaceful resolution of disputes and the sanctioning of aggression stronger practical force.",
-        "locator": "p. 104"
-      },
-      "themes": [
-        "one-earth",
-        "never-again"
-      ],
-      "emphasis": 4,
-      "framing_notes": "China's role in founding the UN is given real weight — Dong Biwu's participation, China's trusteeship-policy proposals credited with contributing to the conference's success, its recognition in practice as one of the great powers. The Yalta system itself is presented even-handedly: aimed at peace and cooperation between differing social systems, but also a product of great-power compromise that 'bears the clear mark of power politics' and 'seriously harmed the interests of some countries' — the textbook's own words, not softened.",
-      "source": {
-        "title": "普通高中教科书 历史 必修 中外历史纲要（下），人民教育出版社，2019 (pp. 111-113)",
-        "publisher": "人民教育出版社",
-        "year": 2019,
-        "grade": "高中必修",
-        "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec47ff37-71bf-4a88-b4da-f934d0cc40ea&catalogType=tchMaterial&subCatalog=tchMaterial",
-        "kind": "official-textbook"
-      },
-      "status": "verified"
-    }
-  ]
+ "events": [
+  {
+   "id": "cn-wwi-outbreak",
+   "country": "CN",
+   "subject": "world-history",
+   "title": {
+    "en": "Imperial rivalry brings Europe to war",
+    "local": "帝国主义矛盾与第一次世界大战的爆发"
+   },
+   "date": {
+    "start": 1897,
+    "end": 1914,
+    "precision": "era",
+    "display": "1897–1914"
+   },
+   "location": [
+    "Europe",
+    "Sarajevo"
+   ],
+   "actors": [
+    "Germany",
+    "Britain",
+    "France",
+    "Russia",
+    "Austria-Hungary",
+    "Franz Ferdinand",
+    "Gavrilo Princip"
+   ],
+   "summary_as_taught": "By the late 19th century, the Second Industrial Revolution and the rise of monopoly capitalism had carried the powers into an imperialist stage, each competing to build colonial empires; when the United States seized Cuba, Puerto Rico and the Philippines from Spain in 1898, the textbook calls it the first imperialist war to redivide colonies, opening the prelude to still larger wars. Uneven development sharpened old rivalries: a rising Germany saw Britain as a declining power and challenged it for leadership, France and Germany feuded over Alsace-Lorraine and North African colonies, and Austria-Hungary and Russia's rivalry over the Balkans made the peninsula Europe's 'powder keg.' Two hostile blocs armed and planned for war, until the assassination of Archduke Franz Ferdinand and his wife by the Serbian youth Gavrilo Princip in Sarajevo on 28 June 1914 gave them their opening; within a month Germany, Austria-Hungary, Russia, France and Britain had all joined a war the textbook insists was fundamentally about redividing the world and contesting global hegemony.",
+   "quote": {
+    "text": "德国的商贩和英国的行商……在地球上每个角落里都彼此竞争。无数小冲突会成为大战的借口，总有一天世界上会发生这种大战。假使德国明天从地面上被消灭掉，那么，后天在世界上就找不到一个不因此而更富的英国人。过去，各国为争夺某一城市或某种遗产而厮杀若干年，难道现在它们不应该为每年五十亿英镑的商业收入而从事战争吗？",
+    "translation_en": "German merchants and English traders... compete with each other in every corner of the globe. Countless small frictions will become pretexts for a great war; some day such a war will come to the world. If Germany were wiped off the face of the earth tomorrow, the day after there would not be a single Englishman in the world who would not be richer for it. In the past, nations fought each other for years over some city or some inheritance — should they not now go to war for five billion pounds a year in commercial income?",
+    "locator": "p. 83（史料阅读，1897年英国《星期六评论》）"
+   },
+   "themes": [
+    "power-hunger"
+   ],
+   "emphasis": 4,
+   "framing_notes": "This event merges what the coverage-diff flagged as a possible omission (the chapter's 'imperialism and the brewing of world war' background section — the haiku draft's cn-u7-wwi-causes) with the primary draft's own outbreak narrative, since the source text treats rivalry-building and the assassination as one continuous argument (trigger, not root cause), and the schema's 8-event cap left no room to keep them as separate records. The 1897 Saturday Review quote — a British magazine coolly weighing whether erasing Germany from the map would leave a single Englishman poorer, then asking whether £5 billion a year in trade isn't worth a war — is far more viscerally 'moving' than the primary draft's original quote (the bare fact of the assassination) and was swapped in as the anchor; it went completely unused in the original draft.",
+   "source": {
+    "title": "普通高中教科书 历史 必修 中外历史纲要（下），人民教育出版社，2019 (pp. 89-91)",
+    "publisher": "人民教育出版社",
+    "year": 2019,
+    "grade": "高中必修",
+    "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec47ff37-71bf-4a88-b4da-f934d0cc40ea&catalogType=tchMaterial&subCatalog=tchMaterial",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "cn-versailles-system",
+   "country": "CN",
+   "subject": "world-history",
+   "title": {
+    "en": "The Versailles–Washington System: an order built on a volcano",
+    "local": "凡尔赛—华盛顿体系与和平的失败"
+   },
+   "date": {
+    "start": 1919,
+    "end": 1922,
+    "precision": "year",
+    "display": "1919–1922"
+   },
+   "location": [
+    "Paris",
+    "Washington D.C.",
+    "Europe",
+    "East Asia"
+   ],
+   "actors": [
+    "victorious Allied powers",
+    "League of Nations",
+    "China",
+    "Japan"
+   ],
+   "summary_as_taught": "After the war, the victors met at the 1919 Paris Peace Conference and the 1921–22 Washington Conference to construct a new order — the Versailles–Washington System — through treaties including the Treaty of Versailles and the Nine-Power Treaty: Germany and its allies bore war guilt, ceded territory and paid reparations and lost their overseas colonies; Poland, Czechoslovakia and Yugoslavia were recognized as independent; naval armaments were capped for the US, Britain and Japan; and China recovered nominal sovereignty over Shandong while Japan kept many privileges there, with the powers agreeing to treat 'Open Door, equal opportunity' as their shared principle for encroaching on China. The League of Nations, the system's centerpiece and the first organization of sovereign states, aimed at cooperation and peace, but its unanimity rule left it unable to act against aggression, and Britain and France used it chiefly to guard their own gains — so, quoting Lenin, the whole order 'built on the Treaty of Versailles... is built on a volcano,' and, quoting Churchill, amounted to 'the folly of the victors.'",
+   "quote": {
+    "text": "靠凡尔赛和约来维系的整个国际体系、国际秩序是建立在火山上的……",
+    "translation_en": "The entire international system and order maintained by the Treaty of Versailles is built on a volcano...",
+    "locator": "p. 88"
+   },
+   "themes": [
+    "power-hunger",
+    "one-earth"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The textbook strongly critiques the postwar order as power politics dressed as peace, directly quoting both Lenin and Churchill against it. Enriched with the chapter's own Shandong/'Open Door' detail (p. 93), missing from the primary draft's summary, since it is China's own stake in the settlement and the seed of the May Fourth grievance (covered in a different unit, not this audit batch). The League's Article 22 mandate system — quoted at length in the chapter's own 学思之窗 box as a 'sacred trust of civilization' — is the same euphemism for continued colonial rule that recurs across other lanes' interwar chapters; worth a cross-lane note once a mandate-holding country's textbook is extracted.",
+   "source": {
+    "title": "普通高中教科书 历史 必修 中外历史纲要（下），人民教育出版社，2019 (pp. 92-95)",
+    "publisher": "人民教育出版社",
+    "year": 2019,
+    "grade": "高中必修",
+    "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec47ff37-71bf-4a88-b4da-f934d0cc40ea&catalogType=tchMaterial&subCatalog=tchMaterial",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "treaty-of-versailles-1919"
+   }
+  },
+  {
+   "id": "cn-october-revolution",
+   "country": "CN",
+   "subject": "world-history",
+   "title": {
+    "en": "The October Revolution and the birth of the first socialist state",
+    "local": "十月革命与第一个社会主义国家的诞生"
+   },
+   "date": {
+    "start": 1917,
+    "precision": "day",
+    "display": "7 November 1917 (25 October, Old Style)"
+   },
+   "location": [
+    "Petrograd",
+    "Russia"
+   ],
+   "actors": [
+    "Vladimir Lenin",
+    "Bolsheviks",
+    "Russian proletariat"
+   ],
+   "summary_as_taught": "By the early 20th century, Russia's growing capitalism sat uneasily under an intensifying tsarist autocracy; Lenin's Bolsheviks, holding that Russia was 'the weakest link in the imperialist chain' and that socialism could win first in a single country, prepared politically and organizationally for proletarian revolution. The February 1917 revolution toppled the Tsar, but the Provisional Government it produced fought on in an unpopular war and never met the people's demand for 'peace, bread and land'; in April, Lenin returned from exile and pushed the revolution from its bourgeois-democratic phase toward socialism. On 7 November 1917 (25 October by the Russian calendar), revolutionary forces seized the Winter Palace, and the next day the Second All-Russian Congress of Soviets proclaimed Soviet power and the birth of the world's first socialist state, with Lenin elected chairman of the Council of People's Commissars. The textbook calls this a watershed in world history that broke capitalism's monopoly on the global order and gave colonial and semi-colonial liberation struggles a great boost.",
+   "quote": {
+    "text": "这次大会标志着苏维埃政权在俄国正式建立，宣告了世界上第一个社会主义国家的诞生。",
+    "translation_en": "This congress marked the formal establishment of Soviet power in Russia and proclaimed the birth of the world's first socialist state.",
+    "locator": "p. 90"
+   },
+   "themes": [
+    "state-building"
+   ],
+   "themes_proposed": [
+    "class-liberation"
+   ],
+   "emphasis": 5,
+   "framing_notes": "Two themes drafted by the cheap model — 'liberation' and 'reform' — were removed on the same valence grounds as the unit-5 Communist Manifesto event: 'liberation' in this vocabulary denotes throwing off a FOREIGN ruler, not a class overthrowing a domestic regime, and 'reform' denotes gradual self-remaking from within, the opposite of a revolutionary seizure of power. Proposed 'class-liberation' again, reinforcing the same candidate raised there — the concrete institutional realization of the Manifesto's promised revolution.",
+   "source": {
+    "title": "普通高中教科书 历史 必修 中外历史纲要（下），人民教育出版社，2019 (pp. 96-98)",
+    "publisher": "人民教育出版社",
+    "year": 2019,
+    "grade": "高中必修",
+    "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec47ff37-71bf-4a88-b4da-f934d0cc40ea&catalogType=tchMaterial&subCatalog=tchMaterial",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "russian-revolution"
+   }
+  },
+  {
+   "id": "cn-soviet-industrialization",
+   "country": "CN",
+   "subject": "world-history",
+   "title": {
+    "en": "Soviet industrialization and the Stalinist model",
+    "local": "苏联工业化与\"苏联模式\""
+   },
+   "date": {
+    "start": 1918,
+    "end": 1937,
+    "precision": "era",
+    "display": "1918–1937 (war communism to the Five-Year Plans)"
+   },
+   "location": [
+    "Soviet Union"
+   ],
+   "actors": [
+    "Joseph Stalin",
+    "Soviet workers and peasants"
+   ],
+   "summary_as_taught": "Facing foreign intervention and civil war from 1918, Soviet power adopted 'war communism,' above all requisitioning peasants' surplus grain, which secured the front but battered the peasantry and produced a postwar crisis; from 1921 the New Economic Policy replaced it, rebuilding the worker-peasant alliance through a grain tax and market mechanisms and allowing limited private enterprise and foreign concessions, which restored the economy. After Lenin's 1924 death, Stalin drove 'socialist industrialization' and 'agricultural collectivization' through two Five-Year Plans; by 1937 the USSR had become the world's second-largest industrial power. This 'Soviet model' — public ownership, top-down command planning, and concentrated political power — built a strong state quickly and helped win the Great Patriotic War, the textbook says, but it neglected agriculture and light industry, used coercion in collectivization, and left consumption chronically low; it closes by quoting Mao and Deng's own later verdicts on the lessons of the Soviet experience.",
+   "quote": {
+    "text": "苏联在很短时间内从一个经济文化比较落后的小农国家发展为世界工业强国，令世界瞩目，与资本主义经济危机频发的状况形成了鲜明的对照。",
+    "translation_en": "In a very short time, the Soviet Union developed from a relatively backward small-peasant country into a world industrial power, attracting worldwide attention, forming a sharp contrast with the capitalist world's frequent economic crises.",
+    "locator": "p. 93"
+   },
+   "themes": [
+    "state-building",
+    "reform"
+   ],
+   "emphasis": 4,
+   "framing_notes": "A deliberately balanced treatment: praise for rapid industrialization and wartime preparedness, alongside criticism of economic imbalance and coercion. The textbook closes by quoting Mao ('grain output never reached the pre-revolutionary peak... they focused one-sidedly on heavy industry, neglecting agriculture and light industry') and Deng ('perhaps Lenin's approach with the New Economic Policy was better, but later the Soviet model became rigid') — China's own leadership reflecting critically on the model it once imported, a notable self-referential moment.",
+   "source": {
+    "title": "普通高中教科书 历史 必修 中外历史纲要（下），人民教育出版社，2019 (pp. 99-101)",
+    "publisher": "人民教育出版社",
+    "year": 2019,
+    "grade": "高中必修",
+    "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec47ff37-71bf-4a88-b4da-f934d0cc40ea&catalogType=tchMaterial&subCatalog=tchMaterial",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "cn-gandhi-nonviolence",
+   "country": "CN",
+   "subject": "world-history",
+   "title": {
+    "en": "Gandhi's non-violent non-cooperation movement",
+    "local": "甘地与非暴力不合作运动"
+   },
+   "date": {
+    "start": 1920,
+    "end": 1942,
+    "precision": "era",
+    "display": "1920–1942 (three phases)"
+   },
+   "location": [
+    "India"
+   ],
+   "actors": [
+    "Mahatma Gandhi",
+    "Indian National Congress",
+    "British colonial authorities"
+   ],
+   "summary_as_taught": "After WWI, Gandhi proposed winning Indian self-rule and independence through love, truth and non-violent non-cooperation with British rule, a program the Congress and public gradually accepted; the Indian writer Tagore had named him 'Mahatma' (great soul) in 1915, and Gandhi's own white homespun dress became a national costume. The textbook dates the movement in three phases: in 1920–1922, after British troops massacred a crowd at Amritsar, Gandhi called on Indians to renounce British-granted titles, boycott courts, schools and legislatures, revive hand-spinning and British-cloth boycotts, and refuse taxes; in 1930–1934, after Britain rejected his demands to lower the land tax and end the salt monopoly, Gandhi marched to the sea to make salt in defiance of the law, touching off nationwide tax resistance; in 1940–1942, he launched the 'Quit India' campaign demanding Britain's immediate withdrawal and was arrested along with other Congress leaders. Quoted from his own 1922 courtroom statement, Gandhi frames non-cooperation as a moral duty rather than a tactic: refusing to support evil requires the complete renunciation of violence, even at the price of accepting punishment.",
+   "quote": {
+    "text": "愚见认为，与邪恶不合作正如与善良合作一样，都是一种责任……我尽力向我的同胞表明：暴力不合作只能增加邪恶，既然邪恶只能靠暴力来维持，那么对邪恶不予支持，就需要完全戒除暴力。非暴力的含义，就是指为了不与邪恶合作而自愿服刑受罚。",
+    "translation_en": "In my humble view, non-cooperation with evil is as much a duty as cooperation with good... I have tried my best to show my countrymen that violent non-cooperation only multiplies evil, and since evil can only be sustained by violence, withholding support from evil requires the complete renunciation of violence. The meaning of non-violence is this: to voluntarily accept imprisonment and punishment rather than cooperate with evil.",
+    "locator": "p. 97（学思之窗，《甘地在法庭上的书面声明》，1922年3月18日）"
+   },
+   "themes": [
+    "justice-cry",
+    "liberation"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter gives Gandhi's movement unusual depth for a world-history survey — three explicitly dated phases across three pages, two direct quotes, Tagore's naming of 'Mahatma' — comparable in density to the unit's own treatment of Marxism; emphasis raised from the primary draft's 3 to 5 and the summary rewritten from source to cover all three phases (the primary draft gestured only at 'three phases, including the Salt March' without dating them). DIVERGENCE-WATCH (the pairing the audit brief specifically flagged): India's own NCERT lane (in-non-cooperation-movement) covers only the first phase, 1919–1922, in granular, ground-level detail — the Rowlatt Act, the Jallianwala Bagh massacre ('more than four hundred killed'), and the movement's moral center at Chauri Chaura, where Gandhi called the whole campaign off after peasants burned a police station and killed constables, ranking principle above momentum, plus the Khilafat alliance joining Hindus and Muslims. China's textbook compresses all three phases into one institutional survey, omits Chauri Chaura and the calling-off entirely (reading as smooth tactical escalation rather than a movement halted on principle), omits the Khilafat/interfaith angle, and gives a slightly different Amritsar toll (379 dead, 1,200+ wounded, versus India's 'more than four hundred killed'). Same leader, same broad struggle, two different moral centers: India's own book centers the ethical choice to stand down; China's centers tactical persistence across decades. Suggested new alignment key: this movement is now taught, in comparable and clearly matched detail, in both the China and India lanes — clears the '2 countries' evidence bar immediately. Candidate: 'gandhi-non-cooperation-movement' (kind: event), pairing this record with in-non-cooperation-movement.",
+   "source": {
+    "title": "普通高中教科书 历史 必修 中外历史纲要（下），人民教育出版社，2019 (pp. 102-104)",
+    "publisher": "人民教育出版社",
+    "year": 2019,
+    "grade": "高中必修",
+    "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec47ff37-71bf-4a88-b4da-f934d0cc40ea&catalogType=tchMaterial&subCatalog=tchMaterial",
+    "kind": "official-textbook"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "gandhi-non-cooperation",
+    "also": [
+     "salt-march-1930"
+    ]
+   }
+  },
+  {
+   "id": "cn-fascism-rise",
+   "country": "CN",
+   "subject": "world-history",
+   "title": {
+    "en": "Fascism's rise in Italy, Germany and Japan",
+    "local": "法西斯主义与亚欧战争策源地的形成"
+   },
+   "date": {
+    "start": 1919,
+    "end": 1938,
+    "precision": "era",
+    "display": "1919–1938"
+   },
+   "location": [
+    "Italy",
+    "Germany",
+    "Japan"
+   ],
+   "actors": [
+    "Benito Mussolini",
+    "Adolf Hitler",
+    "Nazi Party",
+    "Japanese military officers, including Tojo Hideki"
+   ],
+   "summary_as_taught": "After WWI, fascist movements arose in three countries: Mussolini founded the world's first fascist party in Italy in 1919 (renamed the National Fascist Party) and seized power in 1922; Hitler joined the German Workers' Party in 1919 and soon led it, renamed the Nazi Party in 1920; and in Japan, military officers including Okamura Yasuji and Tojo Hideki signed a secret 1921 pact demanding an end to factionalism and a full war-mobilization footing, launching the military's own fascist movement. Fascism is defined as extreme nationalism hostile to liberalism and communism, dictatorial at home and expansionist abroad; facing the 1929 economic crisis, its leaders argued openly for war as the way out — Hitler holding that world peace would come only once one, racially superior nation held complete and undisputed hegemony, and Mussolini writing that only war raises human capacity to its highest level. Hitler seized power in Germany in 1933 and rearmed; Italy and Germany formed the Axis in 1936; and in 1938, after Germany annexed Austria and demanded the Sudetenland, Britain and France's policy of appeasement produced the Munich Agreement handing it over, further emboldening fascist aggression.",
+   "quote": {
+    "text": "希特勒认为，只有\"当一国（种族上最优秀的那一国）取得了完全而无可争辩的霸权时\"，世界和平才会到来。",
+    "translation_en": "Hitler believed that world peace would come only when 'one nation — the racially superior one — attained complete and indisputable hegemony.'",
+    "locator": "p. 101（史料阅读）"
+   },
+   "themes": [
+    "power-hunger"
+   ],
+   "emphasis": 5,
+   "framing_notes": "Coverage-diff ADDED: entirely absent from the primary draft, which jumped straight from Soviet industrialization to the 1945 Yalta settlement, skipping fascism and the war outright, despite 'two world wars' being literally half the unit's own title. Written fresh from the source (pp. 107-109), not copied from either draft (the haiku flag, cn-u7-fascism-rise, correctly identified the gap, but its English paraphrase was not reused — the quote here was re-copied verbatim from the Chinese source). Notable: the named Japanese officer, Tojo Hideki, later became Japan's wartime prime minister — his first appearance in this lane comes here, in the world-history volume, well before the domestic history volume's own dedicated war-of-resistance unit (a different unit, outside this audit batch).",
+   "source": {
+    "title": "普通高中教科书 历史 必修 中外历史纲要（下），人民教育出版社，2019 (pp. 107-109)",
+    "publisher": "人民教育出版社",
+    "year": 2019,
+    "grade": "高中必修",
+    "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec47ff37-71bf-4a88-b4da-f934d0cc40ea&catalogType=tchMaterial&subCatalog=tchMaterial",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "cn-wwii-outbreak-course",
+   "country": "CN",
+   "subject": "world-history",
+   "title": {
+    "en": "World War II: from Manchuria to Stalingrad to victory",
+    "local": "第二次世界大战：从九一八事变到斯大林格勒战役"
+   },
+   "date": {
+    "start": 1931,
+    "end": 1945,
+    "precision": "era",
+    "display": "1931–1945"
+   },
+   "location": [
+    "China (Manchuria)",
+    "Poland",
+    "Soviet Union (Stalingrad)",
+    "global"
+   ],
+   "actors": [
+    "Japan",
+    "Germany",
+    "Soviet Union",
+    "China",
+    "Allied powers"
+   ],
+   "summary_as_taught": "Fascist aggression turned local wars into a global one. Japan's 1931 seizure of China's northeast is called the war's prelude, and Japan's full-scale invasion of China on 7 July 1937 'became the mark of World War II's outbreak in Asia' — in the textbook's own chronology, predating Germany's September 1939 invasion of Poland, which drew Britain and France into the war in Europe. Germany overran most of Europe and invaded the Soviet Union in June 1941; Japan's attack that December drew in the United States, making the war truly global, and 26 nations signed the Declaration by United Nations in January 1942. The turning point, the textbook says, came at Stalingrad: from July 1942, Soviet forces endured 200 days of brutal street fighting before encircling and destroying Germany's Sixth Army by February 1943, at a cost of about 1.5 million men to Germany and its allies. Victory came in Europe in May 1945 and over Japan that September; the textbook credits China's own long war of resistance as a major contribution to the Allied victory.",
+   "quote": {
+    "text": "1937年7月7日，日本制造七七事变，发动了全面侵华战争，中国开始全民族抗战，这也成为第二次世界大战在亚洲爆发的标志。",
+    "translation_en": "On 7 July 1937, Japan engineered the Marco Polo Bridge Incident and launched a full-scale war of aggression against China; China began a nationwide war of resistance, and this also became the mark of World War II's outbreak in Asia.",
+    "locator": "p. 102"
+   },
+   "themes": [
+    "endurance"
+   ],
+   "emphasis": 5,
+   "framing_notes": "Coverage-diff ADDED alongside cn-fascism-rise, filling the complete absence of World War II from the primary draft. The most significant finding here is China's own chronology: by calling 1931 the war's 'prelude' (序幕) and stating that 7 July 1937 'became the mark of World War II's outbreak in Asia,' the textbook quietly asserts an Asia-first periodization of WWII that predates the Eurocentric September-1939 start date used in many Western textbooks by two to eight years — a genuine, load-bearing divergence-watch point worth tracking once a European lane exists. China's own domestic-history volume (中外历史纲要·上, a different unit outside this audit batch) carries the full multi-year war of resistance in much greater depth; this world-history unit's mention is brief and framed for its global-historical significance rather than its national one.",
+   "source": {
+    "title": "普通高中教科书 历史 必修 中外历史纲要（下），人民教育出版社，2019 (pp. 109-111)",
+    "publisher": "人民教育出版社",
+    "year": 2019,
+    "grade": "高中必修",
+    "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec47ff37-71bf-4a88-b4da-f934d0cc40ea&catalogType=tchMaterial&subCatalog=tchMaterial",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "cn-yalta-un",
+   "country": "CN",
+   "subject": "world-history",
+   "title": {
+    "en": "The Yalta System and the founding of the United Nations",
+    "local": "雅尔塔体系与联合国的成立"
+   },
+   "date": {
+    "start": 1945,
+    "precision": "year",
+    "display": "1945"
+   },
+   "location": [
+    "Yalta",
+    "San Francisco",
+    "global"
+   ],
+   "actors": [
+    "Franklin D. Roosevelt",
+    "Winston Churchill",
+    "Joseph Stalin",
+    "China (Dong Biwu and delegation)"
+   ],
+   "summary_as_taught": "At war's end, Allied leaders met at Cairo, Tehran, Yalta and Potsdam to build a postwar order — the 'Yalta System' — that redrew Europe and Asia's maps, divided Germany among the US, USSR, Britain and France and placed Japan under sole American occupation, confined Japan to its home islands and required it to return Taiwan, the Penghu Islands and China's northeast to China and recognize Korea's eventual independence, planned war-crimes trials, and, in principle, recognized colonized peoples' eventual right to independence even while carving out great-power spheres of influence. The United Nations, founded on 24 October 1945, learned the League's lesson and concentrated enforcement power in a Security Council bound by great-power unanimity. China, a UN founding member, sent a delegation including CCP representative Dong Biwu to the San Francisco conference that drafted the Charter, where Chinese delegates argued the trusteeship system's purpose must be trust territories' eventual freedom — a stance the textbook credits with helping the conference succeed and with securing China's recognition, in practice, as a great power. It also notes that the war left Europe devastated while the US and USSR emerged as new poles, moving the world from a Europe-centered order toward US–Soviet bipolarity.",
+   "quote": {
+    "text": "联合国吸取国联的教训，将制裁侵略的权力集中于安理会，实行形成实质性事项的决议需要五个常任理事国一致同意的\"大国一致\"原则，使和平解决争端和制裁侵略具有更强的可操作性。",
+    "translation_en": "The United Nations learned the lesson of the League of Nations, concentrating the power to sanction aggression in the Security Council, and adopted the 'great-power unanimity' principle whereby resolutions on substantive matters require the agreement of all five permanent members, giving the peaceful resolution of disputes and the sanctioning of aggression stronger practical force.",
+    "locator": "p. 104"
+   },
+   "themes": [
+    "one-earth",
+    "never-again"
+   ],
+   "emphasis": 4,
+   "framing_notes": "China's role in founding the UN is given real weight — Dong Biwu's participation, China's trusteeship-policy proposals credited with contributing to the conference's success, its recognition in practice as one of the great powers. The Yalta system itself is presented even-handedly: aimed at peace and cooperation between differing social systems, but also a product of great-power compromise that 'bears the clear mark of power politics' and 'seriously harmed the interests of some countries' — the textbook's own words, not softened.",
+   "source": {
+    "title": "普通高中教科书 历史 必修 中外历史纲要（下），人民教育出版社，2019 (pp. 111-113)",
+    "publisher": "人民教育出版社",
+    "year": 2019,
+    "grade": "高中必修",
+    "url": "https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ec47ff37-71bf-4a88-b4da-f934d0cc40ea&catalogType=tchMaterial&subCatalog=tchMaterial",
+    "kind": "official-textbook"
+   },
+   "status": "verified"
+  }
+ ]
 }

@@ -43,7 +43,7 @@ PROVIDERS = {
     # Jurisdiction: CN (Shanghai) — same class as deepseek for the §2 diversity rule.
     # max_tokens 40k: French units drove reasoning to exactly the 32k cap (fr-h1-01
     # round-0 truncated mid-<think>, completion_tokens=32000; round-1 passed at 31,259)
-    "minimax":  {"base": "https://studyhuyu.com/llm/v1", "key_env": "MINIMAX_PROXY_KEY", "model": "minimax-m3", "temperature": 1, "stream": True, "max_tokens": 40000},
+    "minimax":  {"base": "https://studyhuyu.com/llm/v1", "key_env": "MINIMAX_PROXY_KEY", "model": "minimax-m3", "temperature": 1, "stream": False, "max_tokens": 48000},
 }
 
 # ---------------- source text ----------------
@@ -97,8 +97,10 @@ def _norm(s):
     # source text, legitimately omitted by models quoting it
     s = re.sub(r"[\u0640\u064b-\u0652\u0670]", "", s)
     # drop hyphens entirely: PDF line-break hyphenation ('conver-\nsion') makes them
-    # unmatchable otherwise; removing them on BOTH sides is lossless for comparison
-    s = re.sub(r"[-\u2010\u2011\u2012]", "", s)
+    # unmatchable otherwise; removing them on BOTH sides is lossless for comparison.
+    # \u00ad soft hyphen: history.ru embeds it invisibly mid-word (RU 2026-07-23) \u2014
+    # not whitespace, so the final \s+ strip never sees it
+    s = re.sub(r"[-\u2010\u2011\u2012\u00ad]", "", s)
     return re.sub(r"\s+", "", s)
 
 def _tokens(s):
@@ -196,7 +198,22 @@ def validate(events, source_text, country, ignore_ids=()):
             if ak not in key_vocab:
                 probs.append(f"{eid}: alignment.also key '{ak}' not in data/global-events.json — omit it")
         q = e.get("quote")
+        if not q:
+            # WARN only, never blocks: quotes are optional by design, but null-quote
+            # events were the shared trait of dropped fabrications (RU 2026-07-22 —
+            # over-eager gap-filling doesn't bother inventing verbatim text). Tier-3
+            # should audit these events' grounding first.
+            print(f"  WARN {eid}: no quote — null-quote fabrication tell, audit grounding first", file=sys.stderr)
         if q:
+            loc = str(q.get("locator", ""))
+            m_loc = re.search(r"https?://\S+", loc)
+            if m_loc and "ARTICLE URL:" in source_text:
+                # web-native unit: locator URLs should be ones the unit text itself
+                # carries — drafters reconstruct URLs from patterns and drift
+                # (RU 2026-07-22). WARN only; Tier-3 rebuilds are legitimate.
+                art_urls = set(re.findall(r"^ARTICLE URL:\s*(\S+)", source_text, re.M))
+                if m_loc.group(0).rstrip(".,;)") not in art_urls:
+                    print(f"  WARN {eid}: locator URL not among the unit's ARTICLE URL lines — check for URL drift", file=sys.stderr)
             if not q.get("text"):
                 probs.append(f"{eid}: quote present but quote.text empty")
             elif _quote_too_short(q["text"]):
@@ -394,12 +411,15 @@ def main():
     ap.add_argument("--eval", action="store_true", help="run on lehs101 and compare with the gold file")
     args = ap.parse_args()
     if args.max_wall:
-        import signal
-        def _walltime_exit(signum, frame):
+        # daemon-thread + os._exit: signal-based alarms proved unreliable mid-SSL-read
+        # on macOS (fired at 5s tests, silently lost at 1500s in production, 2026-07-22)
+        import threading, os as _os
+        def _walltime_exit():
             print(f"MAX-WALL {args.max_wall}s exceeded — self-terminating", flush=True)
-            raise SystemExit(124)
-        signal.signal(signal.SIGALRM, _walltime_exit)
-        signal.alarm(args.max_wall)
+            _os._exit(124)
+        _t = threading.Timer(args.max_wall, _walltime_exit)
+        _t.daemon = True
+        _t.start()
     if args.validate_only:
         sys.exit(run_validate_only(args))
     if args.eval:

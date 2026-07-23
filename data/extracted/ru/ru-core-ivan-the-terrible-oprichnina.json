@@ -1,0 +1,239 @@
+{
+ "events": [
+  {
+   "id": "ru-livonian-war-1558-1583",
+   "country": "RU",
+   "subject": "national-history",
+   "title": {
+    "en": "The Livonian War, 1558–1583: Russia's defining fiasco",
+    "local": "Ливонская война 1558–1583"
+   },
+   "date": {
+    "start": 1558,
+    "end": 1583,
+    "precision": "era",
+    "display": "1558–1583"
+   },
+   "location": [
+    "Livonia (modern Estonia, Latvia, parts of Lithuania)",
+    "northwestern Russian frontier"
+   ],
+   "actors": [
+    "Ivan IV ('the Terrible')",
+    "Magnus of Livonia",
+    "Polish-Lithuanian Commonwealth",
+    "Kingdom of Sweden",
+    "Denmark",
+    "Livonian Confederation"
+   ],
+   "summary_as_taught": "The Livonian War of 1558–1583 was the largest military conflict of Ivan IV's reign, pitting the Russian Tsardom against the Livonian Confederation, the Polish-Lithuanian Commonwealth, Sweden and Denmark. Russia's bold ambitions ended in defeat: after a quarter-century of fighting it recovered only some border territories, and most of the war-torn northwestern lands lay ruined. The war concluded with the Yam-Zapolsky peace with the Commonwealth and the Plussa truce with Sweden, which fixed Russia's territorial losses.",
+   "quote": {
+    "text": "Ливонская война 1558–1583 годов была, пожалуй, самым крупным военным конфликтом эпохи правления Ивана IV.",
+    "translation_en": "The Livonian War of 1558–1583 was, perhaps, the largest military conflict of the era of Ivan IV's reign.",
+    "locator": "Ключевое фиаско. Что и кому принесла Ливонская война? — https://history.ru/teacher/istoriya-rossii-v-1533-konce-xvii-v/zavershenie-epohi-ivana-groznogo/article/kliuchievoie-fiasko-chto-i-komu-priniesla-livonskaia-voina"
+   },
+   "themes": [
+    "defeat-reckoning"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The article frames the war as a 'key fiasco' — Ivan's ambitions ended in defeat. Stress: the conflict was multi-sided (Russia vs. Livonia, Commonwealth, Sweden, Denmark), the outcome was loss of territory, and the war prefigured Russia's defeat by revealing deeper structural crisis. Softened: the question of whether Ivan really wanted 'access to the Baltic' or simply seized the opportunity to grab 'well-ordered' lands for servitor settlement. The Polish-Lithuanian Commonwealth's debut as a great power and Sweden's later Baltic rise are emphasised as the war's wider European meaning. Audit note: source.title/url were generic placeholders (a '(pp. x-y)' stand-in and the parent section URL) in the draft — rebuilt here per-event from the quote locator, and corrected against the source file's own ARTICLE URL line (the draft's locator read 'Ключевое фиаско. Что и кому принесла Ливонская война? — https://history.ru/teacher/istoriya-rossii-v-1533-konce-xvii-v/zavershenie-epokhi-ivana-groznogo/article/kliuchievoie-fiasko-chto-i-komu-priniesla-livonskaia-voina', a drifted transliteration of the real slug). 'Stefan Batory' removed from actors — accurate history (he led the Commonwealth's later campaigns) but not named anywhere in this article's text. 'power-hunger' removed from themes: the interview text explicitly declines to read Ivan's motives as grand ambition ('Я не уверен, что это было так'), reading closer to pragmatic land-acquisition than the vocabulary's cautionary tyranny frame.",
+   "source": {
+    "title": "Ключевое фиаско. Что и кому принесла Ливонская война?",
+    "publisher": "История.РФ (history.ru)",
+    "year": 2026,
+    "grade": "supplementary (teacher resource)",
+    "url": "https://history.ru/teacher/istoriya-rossii-v-1533-konce-xvii-v/zavershenie-epohi-ivana-groznogo/article/kliuchievoie-fiasko-chto-i-komu-priniesla-livonskaia-voina",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ru-crisis-of-the-1570s",
+   "country": "RU",
+   "subject": "national-history",
+   "title": {
+    "en": "Half the landowners uprooted: Russia's crisis of the 1570s",
+    "local": "Кризис 1570-х годов и опричный передел"
+   },
+   "date": {
+    "start": 1570,
+    "end": 1580,
+    "precision": "decade",
+    "display": "1570s"
+   },
+   "location": [
+    "Russian Tsardom",
+    "Novgorod and other Muscovite lands"
+   ],
+   "actors": [
+    "Ivan IV",
+    "oprichnina servitors",
+    "displaced Muscovite gentry",
+    "Prof. Igor Kurukin (historian, RGGU)"
+   ],
+   "summary_as_taught": "By the late 1570s Russia was gripped by a 'powerful crisis' that encompassed the entire country, including its armed forces. The oprichnina had displaced almost half the landowners from their ancestral villages, neighbours, churches and graves; the early 1570s brought plague and famine; the Crimean raids of 1571 and 1572 added further devastation. Because the army consisted essentially of these same servitor gentry, the upheaval shattered combat readiness and is presented by historian Igor Kurukin as the real cause of Russia's Livonian defeat.",
+   "quote": {
+    "text": "практически половина земельных собственников в то время поменяла свои владения",
+    "translation_en": "practically half of the landowners changed their holdings at that time",
+    "locator": "Ключевое фиаско. Что и кому принесла Ливонская война? — https://history.ru/teacher/istoriya-rossii-v-1533-konce-xvii-v/zavershenie-epohi-ivana-groznogo/article/kliuchievoie-fiasko-chto-i-komu-priniesla-livonskaia-voina"
+   },
+   "themes": [
+    "endurance"
+   ],
+   "emphasis": 4,
+   "framing_notes": "A structural event rather than a single battle: the article privileges Prof. Kurukin's argument that the oprichnina's social dislocation, not battlefield defeats, explains the Livonian fiasco. Notable reframing: the chapter also argues that the Novgorod-region devastation was the result of this crisis, not directly of the war. Audit note: 'inner-war' and 'power-hunger' removed from themes — this is top-down displacement and structural crisis, not factional civil war, and Kurukin's argument is explicitly relativizing rather than a cautionary tyranny tale (matching the judgment already made on the verified ru-oprichnina-ivan-iv, whose own audit note rejected 'power-hunger' for the same reason). Extends 'terror-relativized' from that same event: ru-oprichnina-ivan-iv covers December 1564 and the death-toll historiography; this event covers the 1570s structural consequence (military readiness collapse) Kurukin argues explains the Livonian defeat — a companion, not a duplicate: no shared quote, no shared date, genuinely additive material.",
+   "source": {
+    "title": "Ключевое фиаско. Что и кому принесла Ливонская война?",
+    "publisher": "История.РФ (history.ru)",
+    "year": 2026,
+    "grade": "supplementary (teacher resource)",
+    "url": "https://history.ru/teacher/istoriya-rossii-v-1533-konce-xvii-v/zavershenie-epohi-ivana-groznogo/article/kliuchievoie-fiasko-chto-i-komu-priniesla-livonskaia-voina",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified",
+   "themes_proposed": [
+    "terror-relativized"
+   ]
+  },
+  {
+   "id": "ru-battle-of-wenden-1578",
+   "country": "RU",
+   "subject": "national-history",
+   "title": {
+    "en": "Battle of Wenden (Cēsis), 21 October 1578",
+    "local": "Битва под Венденом"
+   },
+   "date": {
+    "start": 1578,
+    "end": 1578,
+    "precision": "day",
+    "display": "21 October 1578"
+   },
+   "location": [
+    "Wenden Castle (modern Cēsis, Latvia)"
+   ],
+   "actors": [
+    "Polish-Lithuanian army",
+    "Swedish detachment",
+    "Russian army"
+   ],
+   "summary_as_taught": "On 21 October 1578, near the walls of Wenden Castle, a combined Polish-Lithuanian and Swedish force defeated the Russian army. The article treats it as the conventional turning point after which Russia finally abandoned offensive operations in Livonia, although Prof. Kurukin cautions that long wars are not turned by a single engagement.",
+   "quote": {
+    "text": "21 октября 1578 года здесь, возле стен Венденского замка, польско-литовская армия, объединившись с отрядом шведов, нанесла поражение русским войскам.",
+    "translation_en": "On 21 October 1578, here, near the walls of Wenden Castle, the Polish-Lithuanian army, having united with a Swedish detachment, inflicted a defeat on the Russian forces.",
+    "locator": "Ключевое фиаско. Что и кому принесла Ливонская война? — https://history.ru/teacher/istoriya-rossii-v-1533-konce-xvii-v/zavershenie-epohi-ivana-groznogo/article/kliuchievoie-fiasko-chto-i-komu-priniesla-livonskaia-voina"
+   },
+   "themes": [
+    "defeat-reckoning"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The textbook presents this as the conventional 'turning point' but immediately complicates that narrative by quoting Prof. Kurukin's caution that single battles don't turn 25-year wars. Audit note: 'under Ivan IV's command' dropped from the Russian-army actor entry — the article does not place Ivan IV personally at Wenden.",
+   "source": {
+    "title": "Ключевое фиаско. Что и кому принесла Ливонская война?",
+    "publisher": "История.РФ (history.ru)",
+    "year": 2026,
+    "grade": "supplementary (teacher resource)",
+    "url": "https://history.ru/teacher/istoriya-rossii-v-1533-konce-xvii-v/zavershenie-epohi-ivana-groznogo/article/kliuchievoie-fiasko-chto-i-komu-priniesla-livonskaia-voina",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ru-battle-of-molodi-1572",
+   "country": "RU",
+   "subject": "national-history",
+   "title": {
+    "en": "Battle of Molodi: Rus saves the gains of a century",
+    "local": "Битва при Молодях"
+   },
+   "date": {
+    "start": 1572,
+    "end": 1572,
+    "precision": "day",
+    "display": "2 August 1572"
+   },
+   "location": [
+    "Molodi village, ~50–60 versts south of Moscow (modern Simferopol highway area)"
+   ],
+   "actors": [
+    "Prince Mikhail Vorotynsky",
+    "Prince Dmitry Khvorostinin",
+    "Khan Devlet-Giray I",
+    "Divey-murza",
+    "Crimean, Nogai and reportedly Turkish contingents"
+   ],
+   "summary_as_taught": "After Devlet-Giray's 1571 raid that left only the Moscow Kremlin standing, his ~50,000-strong Crimean-Nogai army returned in late July 1572 aiming to restore Golden Horde-style tribute over a weakened Russia and undo the conquests of Kazan and Astrakhan. Russian commanders Vorotynsky and Khvorostinin, with no more than ~25,000 men, used a mobile timber fortification — the gulay-gorod — to absorb the Khan's assaults while ambushing from the woods; on 30 July the chief Tatar commander Divey-murza was captured, and on the evening of 2 August Vorotynsky led a sortie from the gulay-gorod into the Khan's rear, throwing him into flight across the Oka. Historians, the chapter says, compare the battle's significance for Russia's future to Kulikovo: it preserved Moscow, secured the southern frontier, pushed the border roughly 300 km south, and opened ~20 years without major Crimean or Nogai raids.",
+   "quote": {
+    "text": "Историки утверждают: по значению для будущего России битва при Молодях сопоставима с Куликовской.",
+    "translation_en": "Historians affirm: by its significance for Russia's future, the Battle of Molodi is comparable to Kulikovo.",
+    "locator": "Краткий курс истории. Битва при Молодях — https://history.ru/teacher/istoriya-rossii-v-1533-konce-xvii-v/zavershenie-epohi-ivana-groznogo/article/kratkii-kurs-istorii-bitva-pri-molodiakh"
+   },
+   "themes": [
+    "sacrifice",
+    "endurance",
+    "builders"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter's emotional peak: explicitly compared to Kulikovo. Stress: the gulay-gorod as Russian tactical ingenuity, the small Russian force defeating a much larger multi-ethnic army, the salvation of Kazan, Astrakhan and independence. The chapter ties the victory directly to the subsequent opening of the Wild Fields and the foundation of Voronezh and the new Elets fortress under Fedor Ioannovich.",
+   "source": {
+    "title": "Краткий курс истории. Битва при Молодях",
+    "publisher": "История.РФ (history.ru)",
+    "year": 2026,
+    "grade": "supplementary (teacher resource)",
+    "url": "https://history.ru/teacher/istoriya-rossii-v-1533-konce-xvii-v/zavershenie-epohi-ivana-groznogo/article/kratkii-kurs-istorii-bitva-pri-molodiakh",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ru-death-of-tsarevich-ivan-1581",
+   "country": "RU",
+   "subject": "national-history",
+   "title": {
+    "en": "9 November 1581: did Ivan the Terrible kill his heir?",
+    "local": "Гибель царевича Ивана Ивановича"
+   },
+   "date": {
+    "start": 1581,
+    "end": 1581,
+    "precision": "day",
+    "display": "9 November 1581 (alleged killing; death ~19 November 1581)"
+   },
+   "location": [
+    "Alexandrovskaya Sloboda",
+    "Archangel Cathedral, Moscow Kremlin (burial)"
+   ],
+   "actors": [
+    "Tsar Ivan IV ('the Terrible')",
+    "Tsarevich Ivan Ivanovich",
+    "Antonio Possevino (Jesuit papal legate)",
+    "Andrey Kurbsky",
+    "N.M. Karamzin",
+    "V.O. Klyuchevsky",
+    "N.P. Likhachev",
+    "I.E. Repin",
+    "M.M. Gerasimov"
+   ],
+   "summary_as_taught": "One of Russian history's most haunting mysteries: on 9 November 1581, in a fit of rage, Tsar Ivan allegedly struck his heir with the iron-tipped staff in the temple, and the Tsarevich died several days later. The chapter teaches the sources carefully and against each other. The version that 'went into the people' comes from the Jesuit papal legate Antonio Possevino's 1586 treatise 'Moskovia', composed after his 1582 mediation of the Yam-Zapolsky peace; Russian chronicles of the time use the neutral 'преставился' (fell asleep); seventeenth-century Romanov-era sources — the 1617 Chronograph, the Mazurinsky chronicle, the Latukhinskaya Stepennaya book — lean toward murder. In 1963 M.M. Gerasimov's forensic examination of the graves in the Archangel Cathedral found similar arsenic in all the remains and an excess of mercury only in Ivan the Terrible and his eldest son — but mercury was also widely used as medicine in the sixteenth century. The chapter treats Repin's 1885 painting, twice vandalised (1913, 2018), as the visual canonisation of the patricide.",
+   "quote": {
+    "text": "Согласно версии Антонио Поссевино, ссора между Иваном Грозным и царевичем Иваном разразилась после того, как царь серьезно обидел супругу сына.",
+    "translation_en": "According to the version of Antonio Possevino, the quarrel between Ivan the Terrible and Tsarevich Ivan broke out after the Tsar seriously offended his son's wife.",
+    "locator": "Гибель наследника: мог ли Иван Грозный убить старшего сына? — https://history.ru/teacher/istoriya-rossii-v-1533-konce-xvii-v/zavershenie-epohi-ivana-groznogo/article/gibiel-nasliednika-mogh-li-ivan-groznyi-ubit-starshiegho-syna"
+   },
+   "themes": [
+    "critical-eye"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter is explicitly historiographical — it teaches students to weigh sources (Possevino = foreign Jesuit hostile to Russia; Kurbsky = defector to Lithuania; 17th-century Russian sources = Romanov-era, with dynastic interest). It also weaves in Repin's painting and its two vandalisms (1913, 2018) and Gerasimov's forensic findings. Stress: the uncertainty must remain open. Notable framing: the article links the Tsarevich's death to the later death of Dmitri of Uglich, the reign of Fedor Ioannovich, the end of the Rurik dynasty in 1598 and the Time of Troubles — presenting the patricide question as the hinge of Russian history for the next two decades. Audit note: 'power-hunger' removed from themes — this event teaches source criticism around a domestic rage-killing, not a power struggle; no political ambition is at issue in the taught text.",
+   "source": {
+    "title": "Гибель наследника: мог ли Иван Грозный убить старшего сына?",
+    "publisher": "История.РФ (history.ru)",
+    "year": 2026,
+    "grade": "supplementary (teacher resource)",
+    "url": "https://history.ru/teacher/istoriya-rossii-v-1533-konce-xvii-v/zavershenie-epohi-ivana-groznogo/article/gibiel-nasliednika-mogh-li-ivan-groznyi-ubit-starshiegho-syna",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  }
+ ]
+}

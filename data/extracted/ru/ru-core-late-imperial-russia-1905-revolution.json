@@ -1,0 +1,270 @@
+{
+ "events": [
+  {
+   "id": "ru-war-outbreak",
+   "country": "RU",
+   "subject": "national-history",
+   "title": {
+    "en": "The surprise attack at Port Arthur and the Varyag at Chemulpo",
+    "local": "Нападение на Порт-Артур и бой «Варяга» в Чемульпо"
+   },
+   "date": {
+    "start": 1904,
+    "end": 1904,
+    "precision": "day",
+    "display": "27 January (9 February) 1904"
+   },
+   "location": [
+    "Port Arthur outer roadstead",
+    "Chemulpo (Incheon), Korea"
+   ],
+   "actors": [
+    "the Japanese Combined Fleet",
+    "Vice-admiral Uriu's squadron",
+    "the Russian Pacific Squadron",
+    "the crews of the cruiser Varyag and the gunboat Koreets"
+   ],
+   "summary_as_taught": "Japan struck without warning. In the night of 26–27 January 1904, Japanese destroyers torpedoed Russia's best battleships — Retvizan and Tsesarevich — at Port Arthur. The same day, a Japanese squadron attacked the cruiser Varyag and the gunboat Koreets at the Korean port of Chemulpo. After a short furious battle, Russian crews scuttled their own ships so the enemy could not take them. The textbook frames this as the moment Russia found itself at war without having chosen it: 'не дожидаясь объявления войны' — without waiting for a declaration of war.",
+   "quote": {
+    "text": "русские моряки уничтожили свои суда, чтобы они не достались неприятелю",
+    "translation_en": "the Russian sailors destroyed their ships so they would not fall to the enemy",
+    "locator": "Русско-японская война (history.ru) https://history.ru/teacher/istoriya-rossii-xix-nachala-xx-vv/vneshnyaya-politika-nikolaya-ii-russko-yaponskaya-voyna-1904-1905-gg/article/russko-iaponskaia-voina-event"
+   },
+   "themes": [
+    "defeat-reckoning",
+    "sacrifice"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter treats the attack as Japan's calculated strategic master-stroke: destroy the Pacific Fleet first, seize Port Arthur, then break the Manchurian army — and Russia was already on the wrong foot. The Chemulpo episode, where crews scuttle their own ships, is offered as the first emblem of the war's spirit: courage in a war that the leadership did not choose.",
+   "source": {
+    "title": "History of Russia: 19th – early 20th centuries — the Russo-Japanese War article",
+    "publisher": "История.РФ / Российское военно-историческое общество (RVIO)",
+    "year": 2024,
+    "grade": "9–11",
+    "url": "https://history.ru/teacher/istoriya-rossii-xix-nachala-xx-vv/vneshnyaya-politika-nikolaya-ii-russko-yaponskaya-voyna-1904-1905-gg/article/russko-iaponskaia-voina-event",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ru-port-arthur-siege",
+   "country": "RU",
+   "subject": "national-history",
+   "title": {
+    "en": "The five-month defense of Port Arthur and General Kondratenko's death",
+    "local": "Оборона Порт-Артура"
+   },
+   "date": {
+    "start": 1904,
+    "end": 1905,
+    "precision": "month",
+    "display": "July 1904 – January 1905"
+   },
+   "location": [
+    "Port Arthur, Liaodong Peninsula"
+   ],
+   "actors": [
+    "General R.I. Kondratenko (killed)",
+    "the garrison of Port Arthur",
+    "General A.N. Kuropatkin (command in Manchuria)"
+   ],
+   "summary_as_taught": "From July 1904 the Japanese besieged the naval fortress of Port Arthur. The five-month defense is taught as 'one of the bright pages of Russian military history.' General Kondratenko, killed near its end, is the chapter's named hero of the port-Arthur epic. Taking the fortress cost the Japanese more than 100,000 men — and freed their forces to reinforce those in Manchuria. The Pacific Squadron bottled up at Port Arthur was effectively destroyed during failed attempts to break out to Vladivostok.",
+   "quote": {
+    "text": "Продолжавшаяся пять месяцев оборона крепости стала одной из ярких страниц русской военной истории.",
+    "translation_en": "The five-month defense of the fortress became one of the bright pages of Russian military history.",
+    "locator": "Русско-японская война (history.ru) https://history.ru/teacher/istoriya-rossii-xix-nachala-xx-vv/vneshnyaya-politika-nikolaya-ii-russko-yaponskaya-voyna-1904-1905-gg/article/russko-iaponskaia-voina-event"
+   },
+   "themes": [
+    "sacrifice",
+    "duty-rules",
+    "heroism"
+   ],
+   "emphasis": 4,
+   "framing_notes": "This is one of the few places where the chapter grants unqualified pride to the war: the defense itself is the glory. The textbook does not dwell on who lost it, nor on the broader command failures that left Port Arthur isolated — it celebrates the garrison's resistance and the price the Japanese paid in men to break it.",
+   "source": {
+    "title": "History of Russia: 19th – early 20th centuries — the Russo-Japanese War article",
+    "publisher": "История.РФ / Российское военно-историческое общество (RVIO)",
+    "year": 2024,
+    "grade": "9–11",
+    "url": "https://history.ru/teacher/istoriya-rossii-xix-nachala-xx-vv/vneshnyaya-politika-nikolaya-ii-russko-yaponskaya-voyna-1904-1905-gg/article/russko-iaponskaia-voina-event",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ru-steregushchy-destroyer",
+   "country": "RU",
+   "subject": "national-history",
+   "title": {
+    "en": "The destroyer Steregushchy nails its flag to the mast and sinks itself",
+    "local": "Подвиг эсминца «Стерегущий»"
+   },
+   "date": {
+    "start": 1905,
+    "precision": "day",
+    "display": "26 February 1905"
+   },
+   "location": [
+    "Laotezhan Strait, off the Kwantung Peninsula"
+   ],
+   "actors": [
+    "Lieutenant A.S. Sergeev (killed)",
+    "Signalman V. Krutov (killed)",
+    "Sailors I. Bukharev and V. Novikov",
+    "the crews of Steregushchy and Reshitelny"
+   ],
+   "summary_as_taught": "On 26 February 1905, the destroyers Steregushchy and Reshitelny, sortieing from Port Arthur on reconnaissance, met Japanese destroyers off eastern Kwantung and were attacked near Daosanshandao. Reshitelny broke through to Port Arthur. Steregushchy, its machinery shattered, fought on: nearly all officers and sailors were killed, and the commander was mortally wounded. Survivors nailed the St Andrew's flag to the mast, a dying signalman threw the secret signal book overboard, and when the Japanese took Steregushchy in tow, two sailors opened the Kingston valves and sank her. The ship was commemorated by a St Petersburg monument in 1911, and her name passed to later Russian and Soviet vessels.",
+   "quote": {
+    "text": "Оставшиеся в живых матросы прибили гвоздями к мачте Андреевский флаг, а смертельно раненный сигнальщик В. Крутов выбросил за борт секретный свод сигналов.",
+    "translation_en": "The surviving sailors nailed the St Andrew's flag to the mast, and the mortally wounded signalman V. Krutov threw the secret signal book overboard.",
+    "locator": "Подвиг эсминца «Стерегущий» (history.ru, citing rusnavy.ru) https://history.ru/teacher/istoriya-rossii-xix-nachala-xx-vv/vneshnyaya-politika-nikolaya-ii-russko-yaponskaya-voyna-1904-1905-gg/article/russko-iaponskaia-voina-event"
+   },
+   "themes": [
+    "sacrifice",
+    "duty-rules",
+    "heroism"
+   ],
+   "emphasis": 5,
+   "framing_notes": "Given the chapter's larger story of defeat, the Steregushchy anecdote is the textbook's clearest moment of unalloyed pride. The image of the flag nailed to the mast — a refusal to strike — is the pageant-flag of Russian naval memory. The naming tradition (Steregushchy → later Russian and Soviet ships) is taught as institutional memory: a name carried forward as a banner.",
+   "source": {
+    "title": "History of Russia: 19th – early 20th centuries — the Russo-Japanese War article",
+    "publisher": "История.РФ / Российское военно-историческое общество (RVIO)",
+    "year": 2024,
+    "grade": "9–11",
+    "url": "https://history.ru/teacher/istoriya-rossii-xix-nachala-xx-vv/vneshnyaya-politika-nikolaya-ii-russko-yaponskaya-voyna-1904-1905-gg/article/russko-iaponskaia-voina-event",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ru-tsushima",
+   "country": "RU",
+   "subject": "national-history",
+   "title": {
+    "en": "Tsushima: the Baltic Fleet is annihilated in the Strait",
+    "local": "Цусимское сражение"
+   },
+   "date": {
+    "start": 1905,
+    "precision": "day",
+    "display": "14–15 May 1905"
+   },
+   "location": [
+    "Tsushima Strait, between Korea and Japan"
+   ],
+   "actors": [
+    "Vice-admiral Z.P. Rozhestvensky",
+    "the Russian Second Pacific Squadron (transferred from the Baltic)",
+    "the Japanese Combined Fleet"
+   ],
+   "summary_as_taught": "The Tsushima battle on 14–15 May 1905 decided the war. The Russian squadron, sent all the way from the Baltic under Rozhestvensky, was destroyed by the Japanese fleet. The chapter treats Tsushima as the moment when the autocracy, preoccupied with suppressing the revolution at home, could no longer continue the fight. Japan too was exhausted.",
+   "quote": {
+    "text": "14-15 мая 1905 г. в Цусимском сражении японский флот уничтожил русскую эскадру, переброшенную на Дальний Восток с Балтики.",
+    "translation_en": "On 14–15 May 1905, in the Battle of Tsushima, the Japanese fleet annihilated the Russian squadron transferred to the Far East from the Baltic.",
+    "locator": "Ход боевых действий (history.ru) https://history.ru/teacher/istoriya-rossii-xix-nachala-xx-vv/vneshnyaya-politika-nikolaya-ii-russko-yaponskaya-voyna-1904-1905-gg/article/russko-iaponskaia-voina-event"
+   },
+   "themes": [
+    "defeat-reckoning"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter ties Tsushima explicitly to the parallel internal crisis: the autocracy is 'busy suppressing the revolutionary movement' and 'cannot continue the fight.' Defeat abroad and revolution at home are taught as one phenomenon — a linkage that anchors the war's lesson in 1905 as a single national crisis. The chapter's only saving grace is that Japan was also exhausted.",
+   "source": {
+    "title": "History of Russia: 19th – early 20th centuries — the Russo-Japanese War article",
+    "publisher": "История.РФ / Российское военно-историческое общество (RVIO)",
+    "year": 2024,
+    "grade": "9–11",
+    "url": "https://history.ru/teacher/istoriya-rossii-xix-nachala-xx-vv/vneshnyaya-politika-nikolaya-ii-russko-yaponskaya-voyna-1904-1905-gg/article/russko-iaponskaia-voina-event",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ru-portsmouth-treaty",
+   "country": "RU",
+   "subject": "national-history",
+   "title": {
+    "en": "Treaty of Portsmouth: Witte the diplomat and 'Count Half-Sakhalin'",
+    "local": "Портсмутский мир"
+   },
+   "date": {
+    "start": 1905,
+    "precision": "month",
+    "display": "from 27 July 1905"
+   },
+   "location": [
+    "Portsmouth, New Hampshire, USA"
+   ],
+   "actors": [
+    "S.Yu. Witte (head of the Russian delegation)",
+    "Emperor Nicholas II",
+    "General A.N. Kuropatkin (commentator)"
+   ],
+   "summary_as_taught": "Negotiations opened on 27 July 1905 at Portsmouth, USA, under American mediation. The textbook holds that Witte, head of the Russian delegation, secured 'comparatively decent' conditions. Russia ceded southern Sakhalin, its lease on the Liaodong Peninsula, and the South Manchurian Railway. Through Oldenburg, the chapter registers the range of contemporary opinion: 'Osvobozhdenie' called it 'extremely lenient'; 'Novoie Vremia' said Russia could have kept all of Sakhalin; Kuropatkin wrote that the peace damaged the army more than any defeat. Witte returned home triumphant and was rewarded with the title of Count — 'malicious tongues' calling him 'Count Half-Sakhalin.'",
+   "quote": {
+    "text": "Злые языки потом называли его «графом Полусахалинским».",
+    "translation_en": "Malicious tongues later called him 'Count Half-Sakhalin.'",
+    "locator": "Граф Полусахалинский (history.ru, citing S.S. Oldenburg) https://history.ru/teacher/istoriya-rossii-xix-nachala-xx-vv/vneshnyaya-politika-nikolaya-ii-russko-yaponskaya-voyna-1904-1905-gg/article/russko-iaponskaia-voina-event"
+   },
+   "themes": [
+    "defeat-reckoning"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The framing is more nuanced than a simple defeat-narrative: the peace is 'comparatively decent' given the military situation, but Oldenburg's contemporary press survey registers that the army itself saw the peace as more demoralising than any battle. The 'Count Half-Sakhalin' nickname is the satirical sting the chapter leaves the reader with — the cost in territory personalised into a noble title. The chapter also notes the war effort was small (one million mobilised of 145 million, used at one-tenth of capacity) — a quiet confession that the autocracy could have fought harder, making Witte's 'decent' peace harder to assess. Divergence-watch: Japan's own textbook telling of this same war (jp-nichiro-senso) calls it a war Japan \"staked the nation's fate\" on and reads Portsmouth as the moment \"modern Japan... succeeded in joining the ranks of the powers\" — but adds, in the same breath, that the victory made East Asia and the Western powers begin to eye Japan as aggressive. Where RU's telling turns the wound into a satirical noble title, JP's is a sober ledger of a costly, suspicion-generating rise — no partner alignment key exists yet for the war itself (see report: russo-japanese-war-1905).",
+   "source": {
+    "title": "History of Russia: 19th – early 20th centuries — the Russo-Japanese War article",
+    "publisher": "История.РФ / Российское военно-историческое общество (RVIO)",
+    "year": 2024,
+    "grade": "9–11",
+    "url": "https://history.ru/teacher/istoriya-rossii-xix-nachala-xx-vv/vneshnyaya-politika-nikolaya-ii-russko-yaponskaya-voyna-1904-1905-gg/article/russko-iaponskaia-voina-event",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ru-manchuria-waltz",
+   "country": "RU",
+   "subject": "national-history",
+   "title": {
+    "en": "«On the Hills of Manchuria»: Shatrov's waltz becomes the war's memorial",
+    "local": "«На сопках Маньчжурии»"
+   },
+   "date": {
+    "start": 1906,
+    "precision": "year",
+    "display": "1906 (composed); performed almost a century"
+   },
+   "location": [
+    "Liaoyang and Mukden battlefields, Manchuria",
+    "the Moksha regiment's garrison town in Russia"
+   ],
+   "actors": [
+    "Bandmaster I.A. Shatrov (composer)",
+    "Poet S. Skitalets (verse)",
+    "the Moksha regiment",
+    "seven bandsmen awarded the Cross of St George"
+   ],
+   "summary_as_taught": "The waltz «На сопках Маньчжурии» grew from a real episode. The Moksha regiment fought for eleven days under Liaoyang and Mukden without relief; on the twelfth day the Japanese surrounded it. At the critical moment the regimental band, conducted by bandmaster Ilya Shatrov, began to play in the rear of the defence. The music steadied the soldiers and the ring was broken. Seven bandsmen received the Cross of St George; Shatrov received the Order of St Stanislaus 3rd class with swords. In 1906, when the regiment returned home, Shatrov composed the first version of the waltz, originally titled «The Moksha Regiment on the Hills of Manchuria,» dedicated to fallen comrades. The textbook prints the full verse and declares the waltz to be 'the best memorial to the heroes of the war with Japan,' noting that it has 'sounded for almost a hundred years.'",
+   "quote": {
+    "text": "Так спите ж, сыны, Вы погибли за Русь, за Отчизну.",
+    "translation_en": "So sleep, sons, you fell for Rus, for the Fatherland.",
+    "locator": "На сопках Маньчжурии — текст вальса (history.ru) https://history.ru/teacher/istoriya-rossii-xix-nachala-xx-vv/vneshnyaya-politika-nikolaya-ii-russko-yaponskaya-voyna-1904-1905-gg/article/russko-iaponskaia-voina-event"
+   },
+   "themes": [
+    "word-power",
+    "art-soul",
+    "sacrifice"
+   ],
+   "emphasis": 5,
+   "framing_notes": "This is the chapter's emotional peak. The textbook prints the entire waltz — unusual for a history article — and explicitly calls it the best monument to the war's heroes. It teaches the waltz as both verse-memorial (word-power) and music-as-soul (art-soul) to the dead: the chapter's own way of saying 'never forget.' The Moksha regiment is named, but the textbook does not dwell on who its soldiers were beyond that; the verse speaks of 'Rus' and the 'Fatherland' as the unifying frame.",
+   "source": {
+    "title": "History of Russia: 19th – early 20th centuries — the Russo-Japanese War article",
+    "publisher": "История.РФ / Российское военно-историческое общество (RVIO)",
+    "year": 2024,
+    "grade": "9–11",
+    "url": "https://history.ru/teacher/istoriya-rossii-xix-nachala-xx-vv/vneshnyaya-politika-nikolaya-ii-russko-yaponskaya-voyna-1904-1905-gg/article/russko-iaponskaia-voina-event",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  }
+ ]
+}

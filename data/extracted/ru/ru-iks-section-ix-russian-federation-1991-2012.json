@@ -1,0 +1,275 @@
+{
+ "events": [
+  {
+   "id": "ru-shock-therapy-1992",
+   "country": "RU",
+   "subject": "national-history",
+   "title": {
+    "en": "Yeltsin's 'shock therapy' economic reforms",
+    "local": "Радикальные экономические реформы «шоковая терапия» 1992"
+   },
+   "date": {
+    "start": 1992,
+    "precision": "year",
+    "display": "January 1992"
+   },
+   "location": [
+    "Russian Federation",
+    "Republic of Tatarstan"
+   ],
+   "actors": [
+    "Boris Yeltsin",
+    "Yegor Gaidar",
+    "Russian government",
+    "Russian population"
+   ],
+   "summary_as_taught": "In January 1992, the Yeltsin-Gaidar government launched radical economic reforms aimed at rapidly dismantling the Soviet command economy and establishing a market system. Price liberalization, voucher privatization, and rapid dollarization of the economy — 'shock therapy' — led to hyperinflation, collapsing living standards, widespread unemployment, and a criminalized 'black' market. The standard calls the approach 'liberal in content, radical in execution', acknowledging both the necessity of systemic reform after the Soviet collapse and its severe human costs, and notes that regions implemented it with varying success — Tatarstan's own measures softened the impact of shock therapy locally.",
+   "quote": {
+    "text": "«Шоковая терапия» привела к резкому снижению уровня жизни населения.",
+    "translation_en": "'Shock therapy' led to a sharp decline in the living standards of the population.",
+    "locator": "Раздел IX — Становление новой России (1991-2000 гг.), первый период: экономические реформы"
+   },
+   "themes": [
+    "reform"
+   ],
+   "emphasis": 5,
+   "framing_notes": "Presented as a necessary but painful transition, named plainly with its costs (hyperinflation, unemployment, the 'black' market, growing regional centrifugal sentiment, the rise of the 'New Russians'). The standard's own euphemistic double-framing — 'liberal in content, radical in execution' — is a notable textbook descriptor for contested policy. (Theme note: this audit dropped the drafter's original 'reform-unravels' and 'ideology-versus-expertise' tags — the former's established meaning [Gorbachev's perestroika dissolving the USSR] does not fit a reform that follows the USSR's collapse rather than causing it; 'reform' alone, matching the mined failed-draft's own conservative tagging, is the safer, well-evidenced choice.)",
+   "source": {
+    "title": "The Standard's Own Content Specification for 'The Russian Federation, 1991-2012' (Раздел IX)",
+    "publisher": "Russian Historical Society (Российское историческое общество)",
+    "year": 2013,
+    "grade": "curriculum-standard (all grades)",
+    "url": "https://historyrussia.org/images/documents/konsepsiyafinal.pdf",
+    "kind": "curriculum-standard"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ru-1993-constitutional-crisis",
+   "country": "RU",
+   "subject": "national-history",
+   "title": {
+    "en": "The 1993 constitutional and political crisis",
+    "local": "Политико-конституционный кризис 1993 года"
+   },
+   "date": {
+    "start": 1993,
+    "precision": "year",
+    "display": "1993"
+   },
+   "location": [
+    "Russian Federation",
+    "Moscow"
+   ],
+   "actors": [
+    "Boris Yeltsin",
+    "Russian Parliament (Congress of People's Deputies, Supreme Soviet)",
+    "Constitutional Court",
+    "Russian regions"
+   ],
+   "summary_as_taught": "The cumulative effects of economic crisis, failed reforms, and administrative dysfunction created a political deadlock between Yeltsin's presidency and the Russian parliament. In September 1993, Yeltsin issued Decree No. 1400, dissolving parliament and calling for a new constitution; the Constitutional Court initially questioned the decree's legality. The crisis escalated through failed negotiations in early October (including mediation by the Russian Orthodox Church) to the climactic 'tragic events' of October 1993 — the standard's own description is that Russia stood 'on the threshold of civil war.' Yeltsin's victory fundamentally restructured Russian politics: the Soviets were liquidated, a new constitutional order established with a powerful presidency, and new state symbols adopted.",
+   "quote": {
+    "text": "Россия оказалась на пороге Гражданской войны.",
+    "translation_en": "Russia found itself on the brink of civil war.",
+    "locator": "Раздел IX — overview of the three periods (первый период, 1992-1993 гг.)"
+   },
+   "themes": [
+    "inner-war",
+    "state-building"
+   ],
+   "emphasis": 5,
+   "framing_notes": "Presented as a genuine crisis that threatened state collapse and civil war — the standard's own stark phrase, quoted here (repaired and added by this audit; the base haiku draft had no quote for this event). The curriculum treats this as a pivotal moment where Russia narrowly avoided fragmentation; Yeltsin's victory and the resulting concentration of presidential power are presented as restoring order, and the Church's mediating role at the Svyato-Danilov Monastery is a notable, unelaborated detail. Cross-reference added by the ru-core-yeltsin-1990s audit (2026-07-23): a dedicated history.ru article gives this same crisis a full hour-by-hour narrative with named actors and direct quotes (Khasbulatov's 'democracy was shot'), recorded as ru-1993-storming-of-the-white-house — kept as a companion, not merged, since the two sources differ in kind (curriculum-standard vs. official-encyclopedia) and depth.",
+   "source": {
+    "title": "The Standard's Own Content Specification for 'The Russian Federation, 1991-2012' (Раздел IX)",
+    "publisher": "Russian Historical Society (Российское историческое общество)",
+    "year": 2013,
+    "grade": "curriculum-standard (all grades)",
+    "url": "https://historyrussia.org/images/documents/konsepsiyafinal.pdf",
+    "kind": "curriculum-standard"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ru-1993-constitution-referendum",
+   "country": "RU",
+   "subject": "national-history",
+   "title": {
+    "en": "The 1993 constitutional referendum and the new Russian Constitution",
+    "local": "Референдум по новой Конституции и принятие Конституции РФ 1993"
+   },
+   "date": {
+    "start": 1993,
+    "precision": "year",
+    "display": "December 12, 1993"
+   },
+   "location": [
+    "Russian Federation"
+   ],
+   "actors": [
+    "Russian voters",
+    "Boris Yeltsin"
+   ],
+   "summary_as_taught": "On December 12, 1993, Russian voters approved a new Constitution in a nationwide referendum. This Constitution eliminated the Soviet system of Councils (Soviets), established a powerful presidential system, and confirmed new state symbols. The referendum represented both a plebiscite on Yeltsin's authority and the formal closing of the Soviet period, creating a federal presidential republic with significant executive power that reshaped Russian governance for the coming decades.",
+   "quote": {
+    "text": "завершением первого периода стала окончательная ликвидация доставшейся в наследство от СССР системы Советов и принятие в конце 1993 г. ныне действующей российской Конституции.",
+    "translation_en": "the completion of the first period was the final elimination of the system of Soviets inherited from the USSR and the adoption in late 1993 of the now-current Russian Constitution.",
+    "locator": "Раздел IX — overview of the three periods (первый период, 1992-1993 гг.)"
+   },
+   "themes": [
+    "popular-sovereignty",
+    "state-building"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Presented as a founding moment for post-Soviet Russia. The Constitution is treated as establishing the legal framework for the new state, marking a definitive break with the Soviet system while retaining federal structure. The referendum is presented as legitimating the new order through popular vote. Kept as a distinct event from the constitutional crisis above (the standard's own text treats the crisis and its institutional resolution as separate beats, each with its own quotable content).",
+   "source": {
+    "title": "The Standard's Own Content Specification for 'The Russian Federation, 1991-2012' (Раздел IX)",
+    "publisher": "Russian Historical Society (Российское историческое общество)",
+    "year": 2013,
+    "grade": "curriculum-standard (all grades)",
+    "url": "https://historyrussia.org/images/documents/konsepsiyafinal.pdf",
+    "kind": "curriculum-standard"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ru-chechen-wars",
+   "country": "RU",
+   "subject": "national-history",
+   "title": {
+    "en": "The Chechen wars: the Northern Caucasus ablaze",
+    "local": "Восстановление конституционного порядка в Чеченской Республике"
+   },
+   "date": {
+    "start": 1994,
+    "end": 1999,
+    "precision": "era",
+    "display": "December 1994 – 1996, then from 1999"
+   },
+   "location": [
+    "Chechen Republic",
+    "Budyonnovsk (Stavropol Krai)",
+    "Republic of Dagestan",
+    "Khasavyurt"
+   ],
+   "actors": [
+    "Dzhokhar Dudayev",
+    "Aslan Maskhadov",
+    "Akhmad Kadyrov",
+    "Alexander Lebed",
+    "Pavel Grachev"
+   ],
+   "summary_as_taught": "The standard covers two wars under one umbrella term. The first begins in December 1994 with what it calls a 'military-political crisis in the Chechen Republic.' In June 1995, militants attacked Budyonnovsk; the 1996 Khasavyurt accords ended the fighting. By 1999 the conflict reignited with — in the standard's own phrase — 'the invasion of terrorist groupings from the territory of Chechnya into Dagestan.' The standard's umbrella term for the entire operation is 'restoration of constitutional order' — a legitimizing formula that recurs through the document. Dudayev, Maskhadov and Kadyrov are all named required 'personalities' for the period.",
+   "quote": {
+    "text": "Вторжение террористических группировок с территории Чечни в Дагестан",
+    "translation_en": "The invasion of terrorist groupings from the territory of Chechnya into Dagestan",
+    "locator": "Раздел IX — Становление новой России, Обострение ситуации на Северном Кавказе"
+   },
+   "themes": [
+    "state-building"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Notable lexical choices: the whole operation is labeled 'restoration of constitutional order' rather than 'war', framing military action as re-establishing lawful statehood; the 1999 Dagestan incursion is called an invasion by 'terrorist groupings' rather than 'rebels' or 'insurgents', prefiguring the second war's framing. Kadyrov's inclusion among the required personalities (alongside Dudayev and Maskhadov, his former adversaries) signals his later centrality to the unified textbook line. This entire event was absent from both Tier-1 drafts of the primary/shadow pair; mined from the failed (unvalidated) draft after this audit re-verified its quote against the source text — a genuine, well-grounded gap neither successful draft had covered. Cross-reference added by the ru-core-yeltsin-1990s-2 audit (2026-07-23): a dedicated history.ru article gives the Budyonnovsk hostage crisis its own full timeline, named special-forces units, and Yeltsin's address, recorded as ru-budyonnovsk-hostage-crisis — kept as a companion, not merged.",
+   "source": {
+    "title": "The Standard's Own Content Specification for 'The Russian Federation, 1991-2012' (Раздел IX)",
+    "publisher": "Russian Historical Society (Российское историческое общество)",
+    "year": 2013,
+    "grade": "curriculum-standard (all grades)",
+    "url": "https://historyrussia.org/images/documents/konsepsiyafinal.pdf",
+    "kind": "curriculum-standard"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ru-1998-financial-crisis",
+   "country": "RU",
+   "subject": "national-history",
+   "title": {
+    "en": "The 1998 default, and Yeltsin's resignation",
+    "local": "Финансовый кризис и дефолт 1998 года; отставка Б.Н. Ельцина"
+   },
+   "date": {
+    "start": 1998,
+    "end": 2000,
+    "precision": "year",
+    "display": "August 1998 – 2000"
+   },
+   "location": [
+    "Russian Federation"
+   ],
+   "actors": [
+    "Russian government",
+    "Boris Yeltsin",
+    "Vladimir Putin",
+    "Yevgeny Primakov",
+    "International Monetary Fund"
+   ],
+   "summary_as_taught": "In August 1998, Russia defaulted on its domestic debt amid tax-collection failures, capital flight, growing dependence on world energy prices, and the oligarchic 'collateral auctions' that had privatized state assets to a narrow circle. Strikingly, the standard describes the default as having had 'a temporary beneficial influence on economic processes' — even as the crisis of central authority deepened, aggravated by government turnover, corruption scandals, and the military crisis in Chechnya. In these conditions President Yeltsin resigned and, in accordance with the Constitution, Prime Minister Putin became head of state, soon elected president in his own right in March 2000.",
+   "quote": {
+    "text": "В 1998 г. экономику потряс новый финансовый кризис (дефолт), оказавший временное благотворное влияние на экономические процессы.",
+    "translation_en": "In 1998, the economy was shaken by a new financial crisis (default), which had a temporary beneficial influence on economic processes.",
+    "locator": "Раздел IX — overview of the three periods (второй период, 1993-2000 гг.)"
+   },
+   "themes": [
+    "foreign-exploitation",
+    "state-building"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Quote-repaired: the mined failed draft had mis-copied this quote as 'благоприятное' (favorable) where the source reads 'благотворное' (beneficial/salutary) — a one-word transcription error that had failed validation; re-copied verbatim here from the source text. The 'temporary beneficial influence' framing is a striking euphemism recasting a national trauma as economically cleansing. Yeltsin's resignation is presented entirely within a constitutional frame ('in accordance with the Constitution'), omitting the political-pressure context of the succession. Cross-reference added by the ru-core-yeltsin-1990s audit (2026-07-23): a dedicated history.ru article gives Yeltsin's resignation its own full narrative, including the resignation speech itself, recorded as ru-1999-yeltsin-resignation — kept as a companion, not merged.",
+   "source": {
+    "title": "The Standard's Own Content Specification for 'The Russian Federation, 1991-2012' (Раздел IX)",
+    "publisher": "Russian Historical Society (Российское историческое общество)",
+    "year": 2013,
+    "grade": "curriculum-standard (all grades)",
+    "url": "https://historyrussia.org/images/documents/konsepsiyafinal.pdf",
+    "kind": "curriculum-standard"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ru-putin-stabilization-2000-2012",
+   "country": "RU",
+   "subject": "national-history",
+   "title": {
+    "en": "Putin-era stabilization and the 'power vertical', 2000-2012",
+    "local": "Путинская стабилизация и построение вертикали власти 2000-2012"
+   },
+   "date": {
+    "start": 2000,
+    "end": 2012,
+    "precision": "year",
+    "display": "2000-2012"
+   },
+   "location": [
+    "Russian Federation",
+    "Georgia"
+   ],
+   "actors": [
+    "Vladimir Putin",
+    "Dmitry Medvedev",
+    "Russian government",
+    "Regional governors"
+   ],
+   "summary_as_taught": "During Putin's first and second presidencies (and Medvedev's interim presidency, 2008-2012), Russia stabilized politically and economically. Favorable conditions fueled economic growth that lasted until the world economic crisis of 2008. Putin implemented measures to strengthen the 'power vertical' — centralizing authority from regional governors and consolidating political power, including new institutions like the Presidential Envoys to the Federal Districts. The standard also records the August 2008 'operation to compel Georgia to peace' — its own official term for that five-day war. The 2008 crisis was managed through state intervention, and constitutional amendments extended the presidential term from four to six years and the Duma's from four to five. Putin's return to the presidency in 2012 is described as confirming the 'continuity of power.'",
+   "quote": {
+    "text": "Благоприятная конъюнктура способствовала экономическому росту, который продолжался в России вплоть до начала мирового экономического кризиса 2008 г.",
+    "translation_en": "Favorable conditions contributed to economic growth, which continued in Russia until the start of the world economic crisis of 2008.",
+    "locator": "Раздел IX — overview of the three periods (третий период, 2000-2012 гг.)"
+   },
+   "themes": [
+    "state-building",
+    "reform"
+   ],
+   "emphasis": 4,
+   "framing_notes": "Presented as a restoration of state capacity and order after the chaotic 1990s; the 'power vertical' is treated as necessary for effective governance, and 2012's return to stability rather than a newly contested era. Quote added by this audit (the base haiku draft had none for this event), mined and verified from the failed draft. The 2008 Georgia war's official euphemism — 'operation to compel [Georgia] to peace' — is a distinctive naming convention worth recording alongside Crimea's 'reunification' and Chechnya's 'restoration of constitutional order': this standard consistently frames Russian military action in legitimizing, non-martial vocabulary.",
+   "source": {
+    "title": "The Standard's Own Content Specification for 'The Russian Federation, 1991-2012' (Раздел IX)",
+    "publisher": "Russian Historical Society (Российское историческое общество)",
+    "year": 2013,
+    "grade": "curriculum-standard (all grades)",
+    "url": "https://historyrussia.org/images/documents/konsepsiyafinal.pdf",
+    "kind": "curriculum-standard"
+   },
+   "status": "verified"
+  }
+ ]
+}

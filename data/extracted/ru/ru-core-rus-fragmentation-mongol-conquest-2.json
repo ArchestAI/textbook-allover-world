@@ -1,0 +1,190 @@
+{
+ "events": [
+  {
+   "id": "ru-siege-of-vladimir",
+   "country": "RU",
+   "subject": "national-history",
+   "title": {
+    "en": "Siege and capture of Vladimir by Khan Batu",
+    "local": "Осада и взятие ханом Батыем города Владимира"
+   },
+   "date": {
+    "start": 1238,
+    "precision": "day",
+    "display": "7 February 1238"
+   },
+   "location": [
+    "Vladimir, Vladimir-Suzdal Principality"
+   ],
+   "actors": [
+    "Khan Batu",
+    "Prince Yuri Vsevolodovich",
+    "Prince Vsevolod Yuryevich",
+    "Prince Mstislav Yuryevich"
+   ],
+   "summary_as_taught": "The Mongol army under Batu besieged the capital of Vladimir-Suzdal, encircling it in early February 1238. The first assault breached the walls on 6 February; the city fell the next day. The prince's son Vsevolod died in a desperate sortie, and the grand princely family, boyars, and citizens who took refuge in the cathedral were burned alive. It was the fall of the region's own capital, and Batu's forces went on to take fourteen more towns of the principality that same month.",
+   "quote": {
+    "text": "Великокняжеская семья, бояре и простые жители попытались укрыться в соборной церкви, но она была сожжена вместе со всеми укрывшимися в ней людьми.",
+    "translation_en": "The grand princely family, boyars, and ordinary residents tried to take refuge in the cathedral church, but it was burned together with all the people who had taken shelter in it.",
+    "locator": "Осада и взятие ханом Батыем города Владимира — https://history.ru/teacher/istoriya-rossii-ix-pervoy-treti-xvi-v/natisk-s-vostoka/article/kratkii-kurs-istorii-osada-i-vziatiie-khanom-batyiem-ghoroda-vladimira"
+   },
+   "themes": [
+    "sacrifice",
+    "defeat-reckoning",
+    "endurance"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The event is taught as a national tragedy, emphasizing the brutality of the Mongols and the heroism of the defenders. The burning of the cathedral is the emotional peak. The chapter stresses the fragmentation of Rus as a cause of defeat. Audit note: softened 'five-day defense... the culmination of the invasion' — the article doesn't state a day-count for the siege itself (only the two-day storming, 6-7 February) and the invasion continued afterward (14 more towns fell that month), so 'culmination' overstated finality.",
+   "alignment": {
+    "global_key": "mongol-invasions"
+   },
+   "source": {
+    "title": "Осада и взятие ханом Батыем города Владимира",
+    "publisher": "history.ru",
+    "year": 2023,
+    "grade": "10-11",
+    "url": "https://history.ru/teacher/istoriya-rossii-ix-pervoy-treti-xvi-v/natisk-s-vostoka/article/kratkii-kurs-istorii-osada-i-vziatiie-khanom-batyiem-ghoroda-vladimira",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ru-battle-of-the-sit-river",
+   "country": "RU",
+   "subject": "national-history",
+   "title": {
+    "en": "Battle of the Sit River",
+    "local": "Битва на реке Сить"
+   },
+   "date": {
+    "start": 1238,
+    "precision": "day",
+    "display": "4 March 1238"
+   },
+   "location": [
+    "Sit River, Tver and Yaroslavl regions"
+   ],
+   "actors": [
+    "Prince Yuri Vsevolodovich",
+    "Temnik Burundai"
+   ],
+   "summary_as_taught": "The last major attempt to resist the Mongols ended in disaster. Prince Yuri, having retreated to gather forces, was caught off guard by Burundai's army. The Russian forces were scattered, Yuri was killed and beheaded. The defeat sealed the Mongol domination over northeastern Rus for two centuries.",
+   "quote": {
+    "text": "Начал князь полки ставити около себя, и вот внезапно примчались татары, князь же, не успев ничего, побежал",
+    "translation_en": "The prince began to place regiments around himself, and then suddenly the Tatars rushed in; the prince, not having time to do anything, fled",
+    "locator": "Спасти других и погубить себя: битва на реке Сить — https://history.ru/teacher/istoriya-rossii-ix-pervoy-treti-xvi-v/natisk-s-vostoka/article/spasti-drughikh-i-poghubit-siebia-bitva-na-riekie-sit"
+   },
+   "themes": [
+    "defeat-reckoning",
+    "sacrifice"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter emphasizes the heroic but doomed resistance and the strategic mistakes (lack of sentries). It notes that the battle's heavy losses on the Mongol side may have saved Novgorod from attack.",
+   "alignment": {
+    "global_key": "mongol-invasions"
+   },
+   "source": {
+    "title": "Спасти других и погубить себя: битва на реке Сить",
+    "publisher": "history.ru",
+    "year": 2023,
+    "grade": "10-11",
+    "url": "https://history.ru/teacher/istoriya-rossii-ix-pervoy-treti-xvi-v/natisk-s-vostoka/article/spasti-drughikh-i-poghubit-siebia-bitva-na-riekie-sit",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ru-yaroslav-yarlyk",
+   "country": "RU",
+   "subject": "national-history",
+   "title": {
+    "en": "Yaroslav Vsevolodovich's journey to Batu for the yarlyk",
+    "local": "Поездка Ярослава Всеволодовича за ярлыком к Батыю"
+   },
+   "date": {
+    "start": 1243,
+    "precision": "year",
+    "display": "1243"
+   },
+   "location": [
+    "Batu's camp on the Volga River"
+   ],
+   "actors": [
+    "Prince Yaroslav Vsevolodovich",
+    "Khan Batu"
+   ],
+   "summary_as_taught": "After the invasion, Yaroslav Vsevolodovich submitted to Batu, who recognized him as the senior prince among Russian rulers. This established the practice of Russian princes traveling to the Horde to receive a yarlyk (patent) for their thrones, formalizing Mongol overlordship.",
+   "quote": {
+    "text": "Будь ты старший между всеми князьями в русском народе",
+    "translation_en": "Be you the senior among all princes in the Russian people",
+    "locator": "Поездка Ярослава Всеволодовича за ярлыком к Батыю — https://history.ru/teacher/istoriya-rossii-ix-pervoy-treti-xvi-v/russkie-zemli-i-zolotaya-orda/article/poiezdka-iaroslava-vsievolodovicha-za-iarlykom-k-batyiu-event"
+   },
+   "themes": [
+    "defeat-reckoning"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The chapter presents this as a pragmatic submission. It includes sources describing the humiliation rituals (passing between fires, bowing). The event is framed as the beginning of the 'yoke' system. Audit note: this article's own text does not give the year 1243 for Yaroslav's trip itself (kept — it is stated for the same submission in the sibling article of this unit, 'Alexander Nevsky's civilizational choice': 'Северо-Восточная Русь ... в 1243 году признали зависимость от хана Батыя').",
+   "alignment": {
+    "also": [
+     "mongol-invasions"
+    ]
+   },
+   "source": {
+    "title": "Поездка Ярослава Всеволодовича за ярлыком к Батыю",
+    "publisher": "history.ru",
+    "year": 2023,
+    "grade": "10-11",
+    "url": "https://history.ru/teacher/istoriya-rossii-ix-pervoy-treti-xvi-v/russkie-zemli-i-zolotaya-orda/article/poiezdka-iaroslava-vsievolodovicha-za-iarlykom-k-batyiu-event",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ru-alexander-nevsky-choice",
+   "country": "RU",
+   "subject": "national-history",
+   "title": {
+    "en": "Alexander Nevsky's civilizational choice",
+    "local": "Политический и культурный выбор Александра Невского"
+   },
+   "date": {
+    "start": 1248,
+    "end": 1252,
+    "precision": "decade",
+    "display": "1248–1252"
+   },
+   "location": [
+    "Novgorod, Vladimir"
+   ],
+   "actors": [
+    "Prince Alexander Nevsky",
+    "Pope Innocent IV"
+   ],
+   "summary_as_taught": "Alexander Nevsky rejected the pope's offer to convert to Catholicism in exchange for military aid against the Mongols. By choosing to remain Orthodox, he set the cultural and religious path for northeastern Rus, aligning it with eastern Christianity rather than Western Europe.",
+   "quote": {
+    "text": "От вас учение не приемлем",
+    "translation_en": "We do not accept your teaching",
+    "locator": "Политический и культурный выбор Александра Невского — https://history.ru/teacher/istoriya-rossii-ix-pervoy-treti-xvi-v/russkie-zemli-i-zolotaya-orda/article/politichieskii-i-kulturnyi-vybor-alieksandra-nievskogho-chto-ob-etom-nuzhno-znat"
+   },
+   "themes": [
+    "looking-inward"
+   ],
+   "emphasis": 5,
+   "framing_notes": "This is a 'difficult question' in the Russian Historical and Cultural Standard. The chapter stresses that the choice was religious, not pro-Mongol vs pro-European, and that it shaped Russia's cultural identity. It downplays any pro-Western orientation as unrealistic. The article's own closing contrast — Catholic truth reached 'by reason,' Orthodox truth by 'faith, feeling... inner self-perfection' — is what grounds 'looking-inward' here. Dropped 'sacrifice': no death is narrated in this event, only a rejected offer.",
+   "alignment": {
+    "also": [
+     "great-schism-1054"
+    ]
+   },
+   "source": {
+    "title": "Политический и культурный выбор Александра Невского",
+    "publisher": "history.ru",
+    "year": 2023,
+    "grade": "10-11",
+    "url": "https://history.ru/teacher/istoriya-rossii-ix-pervoy-treti-xvi-v/russkie-zemli-i-zolotaya-orda/article/politichieskii-i-kulturnyi-vybor-alieksandra-nievskogho-chto-ob-etom-nuzhno-znat",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  }
+ ]
+}

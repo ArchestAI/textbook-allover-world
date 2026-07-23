@@ -1,0 +1,148 @@
+{
+ "events": [
+  {
+   "id": "ru-ussr-referendum-1991",
+   "country": "RU",
+   "subject": "national-history",
+   "title": {
+    "en": "Referendum on the Preservation of the USSR (6 republics boycott)",
+    "local": "Референдум о сохранении СССР (6 республик бойкотируют)"
+   },
+   "date": {
+    "start": 1991,
+    "end": 1991,
+    "precision": "day",
+    "display": "17 March 1991"
+   },
+   "location": [
+    "USSR (participating republics include RSFSR, Ukrainian SSR, Belarusian SSR, Uzbek SSR, Chechen-Ingush SSR, Yakut SSR)"
+   ],
+   "actors": [
+    "Mikhail Gorbachev",
+    "Central Referendum Commission",
+    "voters of the USSR"
+   ],
+   "summary_as_taught": "The chapter presents the March 1991 referendum as a popular mandate: 80% turnout, 76.4% answering 'yes' to the question actually put to voters — preserving the USSR as a renewed federation. Six republics (Georgia, Lithuania, Moldova, Latvia, Armenia, Estonia) boycotted the official process, so their central referendum commissions were never formed, but local councils and workers' collectives organized their own voting anyway.",
+   "quote": {
+    "text": "Считаете ли Вы необходимым сохранение Союза Советских Социалистических Республик как обновленной федерации равноправных суверенных республик, в которой будут в полной мере гарантироваться права и свободы человека любой национальности?",
+    "translation_en": "Do you consider it necessary to preserve the Union of Soviet Socialist Republics as a renewed federation of equal sovereign republics, in which the rights and freedoms of a person of any nationality will be fully guaranteed?",
+    "locator": "Референдум о сохранении СССР (6 республик бойкотируют), https://history.ru/teacher/istoriya-rossii-2/nacionalnaya-politika-i-podem-nacionalnyh-dvizheniy-raspad-sssr-3/article/riefieriendum-o-sokhranienii-sssr-6-riespublik-boikotiruiut-event"
+   },
+   "themes": [
+    "popular-sovereignty",
+    "reform"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter emphasizes the referendum as a demonstration of popular will for the union's preservation, despite the boycotts, then uses the following articles to show how this mandate was overtaken by events. REPAIR NOTE: the Tier-1 draft could not clear the quote gate after 5 rounds (it kept trying to splice the turnout/yes-vote statistics into one quote across a line break the source doesn't support). I replaced it with the actual referendum question, which is a single clean verbatim sentence and arguably the more striking artifact anyway — readers see exactly what Soviet citizens were asked. The turnout and 'yes' figures (80.0%, 76.4%) are preserved in the summary as prose, not as the quoted text.",
+   "source": {
+    "title": "Референдум о сохранении СССР (6 республик бойкотируют)",
+    "publisher": "История.РФ / Российское военно-историческое общество (RVIO)",
+    "year": 2024,
+    "grade": "supplementary reading, Perestroika and the Collapse of the USSR unit",
+    "url": "https://history.ru/teacher/istoriya-rossii-2/nacionalnaya-politika-i-podem-nacionalnyh-dvizheniy-raspad-sssr-3/article/riefieriendum-o-sokhranienii-sssr-6-riespublik-boikotiruiut-event",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "soviet-union-dissolution-1991"
+   }
+  },
+  {
+   "id": "ru-novo-ogaryovo-process",
+   "country": "RU",
+   "subject": "national-history",
+   "title": {
+    "en": "The Novo-Ogaryovo Process: drafting a new Union Treaty",
+    "local": "Ново-огаревский процесс"
+   },
+   "date": {
+    "start": 1991,
+    "end": 1991,
+    "precision": "month",
+    "display": "23 April – 23 July 1991"
+   },
+   "location": [
+    "Novo-Ogaryovo, Moscow region, USSR"
+   ],
+   "actors": [
+    "Mikhail Gorbachev",
+    "Boris Yeltsin",
+    "Nursultan Nazarbayev",
+    "leaders of nine republics",
+    "A.I. Lukyanov"
+   ],
+   "summary_as_taught": "Following the referendum, Gorbachev met with leaders of nine republics on 23 April 1991, issuing the '9+1' statement. Throughout July, negotiations at Gorbachev's residence outside Moscow — the 'Novo-Ogaryovo process' — produced a draft Union Treaty that transformed the USSR into a confederation of sovereign states; a signing ceremony was planned for 20 August, with gifts and folders for the text already counted out. The chapter presents this as a controversial process: Yeltsin hailed it in a 4 May 1991 interview as a breakthrough in which 'about 20% of the original document remained' after nine and a half hours of talks, while Lukyanov, chairman of the Supreme Soviet, condemned Gorbachev's concessions as a betrayal of the referendum's mandate.",
+   "quote": {
+    "text": "Я убежден, что произошло большое событие. За девять с половиной часов встречи от первоначального документа осталось процентов 20.",
+    "translation_en": "I am convinced that a great event has taken place. After nine and a half hours of the meeting, only about 20% of the original document remained.",
+    "locator": "Б.Н. Ельцин, интервью программе «Парламентский вестник» 4 мая 1991 г., https://history.ru/teacher/istoriya-rossii-2/nacionalnaya-politika-i-podem-nacionalnyh-dvizheniy-raspad-sssr-3/article/riefieriendum-o-sokhranienii-sssr-6-riespublik-boikotiruiut-event"
+   },
+   "themes": [
+    "reform",
+    "reform-unravels"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter presents two conflicting views side by side: Yeltsin's optimism about a new union taking shape, and Lukyanov's accusation (see ru-gkchp-formation) that Gorbachev was ignoring the people's will and the Supreme Soviet. The process is shown leading directly into the August coup, and the chapter's own aside about a 20 August signing ceremony already being planned down to the gift bags underlines how close the treaty came before the coup interrupted it. REPAIR NOTE: this event's quote was flagged by the Tier-1 validator as non-verbatim, but on inspection it is an exact verbatim two-sentence quote from the source — I kept it unchanged; whatever failed the automated gate did not reproduce on manual byte-check.",
+   "source": {
+    "title": "Референдум о сохранении СССР (6 республик бойкотируют)",
+    "publisher": "История.РФ / Российское военно-историческое общество (RVIO)",
+    "year": 2024,
+    "grade": "supplementary reading, Perestroika and the Collapse of the USSR unit",
+    "url": "https://history.ru/teacher/istoriya-rossii-2/nacionalnaya-politika-i-podem-nacionalnyh-dvizheniy-raspad-sssr-3/article/riefieriendum-o-sokhranienii-sssr-6-riespublik-boikotiruiut-event",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "soviet-union-dissolution-1991"
+   }
+  },
+  {
+   "id": "ru-gkchp-formation",
+   "country": "RU",
+   "subject": "national-history",
+   "title": {
+    "en": "Formation of the State Committee on the State of Emergency (GKChP)",
+    "local": "Создание ГКЧП"
+   },
+   "date": {
+    "start": 1991,
+    "end": 1991,
+    "precision": "month",
+    "display": "August 1991"
+   },
+   "location": [
+    "Moscow, USSR"
+   ],
+   "actors": [
+    "Gennady Yanayev",
+    "Valentin Pavlov",
+    "A.I. Lukyanov",
+    "Mikhail Gorbachev",
+    "Boris Yeltsin"
+   ],
+   "summary_as_taught": "The chapter presents Lukyanov's own account of the GKChP's origins: at a closed 30 July 1991 meeting with Yeltsin and Nazarbayev, Gorbachev agreed to a single-channel tax system and to signing a confederal Union Treaty effectively without the Supreme Soviet's participation, contrary to the Union parliament's own 12 July decision — which Lukyanov, the Supreme Soviet's chairman, reads as a wholesale disregard of parliament and the referendum's mandate. It was this situation, in Lukyanov's telling, that became the main reason for creating the GKChP, formed by a group of leaders headed by Vice-President Yanayev and Prime Minister Pavlov.",
+   "quote": {
+    "text": "Однако М. Горбачев продолжал политику компромиссов и уступок. [...] Вся эта ситуация, содержащая реальную угрозу распада Советского Союза вопреки решению всенародного референдума, и стала главной причиной создания ГКЧП.",
+    "translation_en": "However, M. Gorbachev continued a policy of compromises and concessions. [...] This whole situation, containing a real threat of the collapse of the Soviet Union contrary to the decision of the nationwide referendum, became the main reason for the creation of the GKChP.",
+    "locator": "А.И. Лукьянов, председатель Верховного Совета СССР, https://history.ru/teacher/istoriya-rossii-2/nacionalnaya-politika-i-podem-nacionalnyh-dvizheniy-raspad-sssr-3/article/riefieriendum-o-sokhranienii-sssr-6-riespublik-boikotiruiut-event"
+   },
+   "themes": [
+    "thwarted-reform"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The chapter presents the GKChP's formation as a response to Gorbachev's perceived betrayal of the referendum and the parliamentary process — but the frame is explicitly Lukyanov's own, not an unattributed editorial voice: it is his quote, introduced by name, that supplies the coup's justification. REPAIR NOTE: the quote failed the Tier-1 gate because the drafter tried to join the first and third sentences of Lukyanov's statement while skipping a long middle sentence (the specifics of the 30 July concessions) without marking the gap. I re-copied both kept sentences verbatim and bridged the omission with '[...]'; the skipped sentence's content is preserved in the summary above.",
+   "source": {
+    "title": "Референдум о сохранении СССР (6 республик бойкотируют)",
+    "publisher": "История.РФ / Российское военно-историческое общество (RVIO)",
+    "year": 2024,
+    "grade": "supplementary reading, Perestroika and the Collapse of the USSR unit",
+    "url": "https://history.ru/teacher/istoriya-rossii-2/nacionalnaya-politika-i-podem-nacionalnyh-dvizheniy-raspad-sssr-3/article/riefieriendum-o-sokhranienii-sssr-6-riespublik-boikotiruiut-event",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "soviet-union-dissolution-1991"
+   }
+  }
+ ]
+}

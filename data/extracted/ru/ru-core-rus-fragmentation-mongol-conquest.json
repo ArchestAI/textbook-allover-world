@@ -1,0 +1,194 @@
+{
+ "events": [
+  {
+   "id": "ru-kalka-battle",
+   "country": "RU",
+   "subject": "national-history",
+   "title": {
+    "en": "Battle of the Kalka River (1223)",
+    "local": "Битва на реке Калке"
+   },
+   "date": {
+    "start": 1223,
+    "precision": "day",
+    "display": "31 May 1223"
+   },
+   "location": [
+    "Kalka River, present-day Donetsk region, Ukraine"
+   ],
+   "actors": [
+    "Mstislav Mstislavich Udatny (Galicia)",
+    "the prince of Kiev (unnamed in this article)",
+    "Subedei",
+    "Jebe",
+    "Khan Kotyan (Polovtsy)"
+   ],
+   "summary_as_taught": "The first encounter between Russian forces and the Mongols ended in a disastrous defeat due to the disunity of the Russian princes. Despite outnumbering the Mongols, the Russian-Polovtsian coalition collapsed when the Polovtsy fled, and the Kievian prince's fortified camp was besieged. The battle is taught as a lesson in the consequences of feudal fragmentation.",
+   "quote": {
+    "text": "«Нашу землю суть днесь отняли, а вашу заутра, пришедше, возьмут».",
+    "translation_en": "\"They have taken our land today, and tomorrow, having come, they will take yours.\"",
+    "locator": "https://history.ru/teacher/istoriya-rossii-ix-pervoy-treti-xvi-v/natisk-s-vostoka/article/bitva-na-riekie-kalkie"
+   },
+   "themes": [
+    "defeat-reckoning"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The textbook stresses the lack of unity among Russian princes as the primary cause of defeat, and notes the diplomatic mistake of killing Mongol envoys. It presents the battle as a turning point that opened the door to invasion. Audit note: the article names the Kiev prince only by title, not by name (historically Mstislav Romanovich, but that name is not in this text) — corrected from an outside-knowledge insertion. Dropped 'inner-war' (that theme is for Russian-on-Russian civil conflict, e.g. the Kiev succession wars elsewhere in this lane; here Russians face an external foe, just disunited about it).",
+   "alignment": {
+    "global_key": "mongol-invasions"
+   },
+   "source": {
+    "title": "Unit: Natisk s vostoka — article: Bitva na reke Kalke",
+    "publisher": "history.ru",
+    "year": 2023,
+    "grade": "secondary school",
+    "url": "https://history.ru/teacher/istoriya-rossii-ix-pervoy-treti-xvi-v/natisk-s-vostoka/article/bitva-na-riekie-kalkie",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ru-ryazan-destruction",
+   "country": "RU",
+   "subject": "national-history",
+   "title": {
+    "en": "Destruction of Old Ryazan (December 1237)",
+    "local": "Разорение Старой Рязани"
+   },
+   "date": {
+    "start": 1237,
+    "precision": "day",
+    "display": "16–21 December 1237"
+   },
+   "location": [
+    "Staraya Ryazan (Old Ryazan), Ryazan Principality"
+   ],
+   "actors": [
+    "Batu Khan",
+    "the Grand Prince of Ryazan (unnamed in this article)",
+    "Princess Agrippina (mother of the prince)"
+   ],
+   "summary_as_taught": "Ryazan was the first Russian city to face the full Mongol invasion. After six days of fierce resistance, the city was stormed on 21 December 1237 and utterly destroyed. The grand princess Agrippina, her daughters-in-law and other princesses were put to the sword in the cathedral; churches were burned, priests and monks killed, and the population slaughtered. The city never recovered; its capital moved to Pereyaslavl-Ryazansky (modern Ryazan).",
+   "quote": {
+    "text": "И приидоша в церковь собръную пресвятыа Богородици, и великую княгиню Агрепѣну, матерь великаго князя, и с снохами, и с прочими княгинеми мечи исекоша.",
+    "translation_en": "And they came to the cathedral church of the Most Holy Mother of God, and the great princess Agrippina, mother of the great prince, and with her daughters-in-law and other princesses, they hewed with swords.",
+    "locator": "https://history.ru/teacher/istoriya-rossii-ix-pervoy-treti-xvi-v/natisk-s-vostoka/article/pochiemu-v-staroi-riazani-nikto-nie-zhiviet"
+   },
+   "themes": [
+    "defeat-reckoning",
+    "never-again"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter uses the fate of Ryazan to symbolize the horror of the invasion. The detailed quote from 'The Tale of the Destruction of Ryazan by Baty' underlines the brutality. The city's abandonment (the article is literally titled 'Why does no one live in Old Ryazan?') is a powerful image of loss. Audit note: the article never names the Ryazan prince himself (historically Yuri Igorevich) — corrected from an outside-knowledge insertion; only his mother Agrippina is named, via the quoted chronicle. Swapped 'martyrdom' (an honored/sanctified death) for 'never-again' (horror remembered as a warning) — this is a massacre of civilians and clergy, not a venerated martyrdom; dropped 'sacrifice' as no chosen last-stand death is narrated in this specific article (contrast the Vladimir siege article, which does narrate one).",
+   "alignment": {
+    "global_key": "mongol-invasions"
+   },
+   "source": {
+    "title": "Unit: Natisk s vostoka — article: Pochemu v Staroy Ryazani nikto ne zhivet?",
+    "publisher": "history.ru",
+    "year": 2023,
+    "grade": "secondary school",
+    "url": "https://history.ru/teacher/istoriya-rossii-ix-pervoy-treti-xvi-v/natisk-s-vostoka/article/pochiemu-v-staroi-riazani-nikto-nie-zhiviet",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ru-mongol-yoke",
+   "country": "RU",
+   "subject": "national-history",
+   "title": {
+    "en": "The Mongol-Tatar Yoke (1240–1480)",
+    "local": "Монголо-татарское иго"
+   },
+   "date": {
+    "start": 1240,
+    "end": 1480,
+    "precision": "era",
+    "display": "1240–1480"
+   },
+   "location": [
+    "Russian lands (principalities)"
+   ],
+   "actors": [
+    "Mongol khans (Batu and successors)",
+    "Russian princes (various)"
+   ],
+   "summary_as_taught": "After the conquest, Russian principalities became vassals of the Mongol Empire (later the Golden Horde). The khans controlled foreign policy, collected tribute, and appointed princes. The yoke caused economic decline, loss of crafts, and cultural stagnation, cutting off contacts with Western Europe. Some historians argue it also halted internal strife and paved the way for unification.",
+   "quote": {
+    "text": "В этот период практически прекратились все контакты, в том числе и торговые, с Западом. Монгольские ханы контролировали внешнюю политику.",
+    "translation_en": "During this period, practically all contacts, including trade, with the West ceased. Mongol khans controlled foreign policy.",
+    "locator": "https://history.ru/teacher/istoriya-rossii-ix-pervoy-treti-xvi-v/natisk-s-vostoka/article/mongholskoie-nashiestviie-na-rus"
+   },
+   "themes": [
+    "defeat-reckoning",
+    "foreign-exploitation",
+    "endurance"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The textbook presents the yoke as a period of oppression and backwardness, but also includes a historiographical note that some see it as having a positive unifying effect. The emphasis is on negative consequences: economic, cultural, and political subjugation.",
+   "alignment": {
+    "global_key": "mongol-invasions"
+   },
+   "source": {
+    "title": "Unit: Natisk s vostoka — article: Mongol'skoye nashesviye na Rus'",
+    "publisher": "history.ru",
+    "year": 2023,
+    "grade": "secondary school",
+    "url": "https://history.ru/teacher/istoriya-rossii-ix-pervoy-treti-xvi-v/natisk-s-vostoka/article/mongholskoie-nashiestviie-na-rus",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ru-genghis-khan-yasa",
+   "country": "RU",
+   "subject": "world-history",
+   "title": {
+    "en": "Genghis Khan's Yasa and the Mongol Imperial System",
+    "local": "Яса Чингисхана и устройство Монгольской империи"
+   },
+   "date": {
+    "start": 1206,
+    "end": 1227,
+    "precision": "era",
+    "display": "c. 1206–1227"
+   },
+   "location": [
+    "Mongol Empire (Central Asia, China, Persia)"
+   ],
+   "actors": [
+    "Genghis Khan (Temujin)",
+    "Jebe"
+   ],
+   "summary_as_taught": "Genghis Khan created a unique legal and administrative system, the Yasa, which imposed strict discipline, loyalty, and religious tolerance. It forbade theft, betrayal, and desertion, and established meritocratic advancement. This allowed a small nomadic force to conquer vast territories and build an empire that stretched from the Pacific to Eastern Europe. The textbook emphasizes that the Mongols were not barbarians but innovators in statecraft.",
+   "quote": {
+    "text": "Нельзя было воровать. Если монгол видел, как впереди едущий что-то уронил, он обчзан был догнать его и вернуть потерю, иначе – смерть.",
+    "translation_en": "It was forbidden to steal. If a Mongol saw something dropped by someone riding ahead, he was obliged to catch up and return it to him, otherwise death.",
+    "locator": "https://history.ru/teacher/istoriya-rossii-ix-pervoy-treti-xvi-v/chingishan-i-ego-imperiya/article/na-chem-chingishan-stroil-svoyu-imperiyu"
+   },
+   "themes": [
+    "state-building",
+    "rule-of-law",
+    "tolerance"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The textbook portrays Genghis Khan as a genius ruler who created a rational, disciplined empire. It contrasts Mongolian governance with European methods, noting that the Mongols were not barbarians but employed advanced administration. This serves to explain the Mongol success. Audit note: dropped 'Subedei' from actors — he is named in this unit only as a Kalka-battle commander (a different article); this article's own Yasa story names only Genghis and Jebe (the archer who unhorsed Temujin and was inducted rather than killed). Quote repaired: the draft spliced 'Нельзя воровать' (opening of a near-duplicate clause later in the article) onto the rest of a different sentence; restored the single verbatim sentence pair.",
+   "alignment": {
+    "global_key": "genghis-unification-1206",
+    "also": [
+     "mongol-invasions"
+    ]
+   },
+   "source": {
+    "title": "Unit: Chingishan i yego imperiya — article: Na chyom Chingishan stroil svoyu imperiyu",
+    "publisher": "history.ru",
+    "year": 2023,
+    "grade": "secondary school",
+    "url": "https://history.ru/teacher/istoriya-rossii-ix-pervoy-treti-xvi-v/chingishan-i-ego-imperiya/article/na-chem-chingishan-stroil-svoyu-imperiyu",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  }
+ ]
+}

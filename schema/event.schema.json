@@ -100,7 +100,7 @@
         "year": { "type": "integer" },
         "grade": { "type": "string" },
         "url": { "type": "string" },
-        "kind": { "type": "string", "enum": ["official-textbook", "commercial-textbook", "curriculum-standard", "exam-syllabus", "broadcast-course", "illustrative-sample"], "description": "'broadcast-course' = public-broadcaster curriculum-aligned course material (e.g. NHK高校講座); 'illustrative-sample' marks pilot data authored before real extraction" }
+        "kind": { "type": "string", "enum": ["official-textbook", "commercial-textbook", "curriculum-standard", "exam-syllabus", "broadcast-course", "illustrative-sample", "official-encyclopedia"], "description": "'broadcast-course' = public-broadcaster curriculum-aligned course material (e.g. NHK高校講座); 'illustrative-sample' marks pilot data authored before real extraction; 'official-encyclopedia' = state-chartered web-native teaching portal (История.РФ, HistorySG) — normalized from earlier government-encyclopedia/government-educational-website spellings 2026-07-23" }
       }
     },
     "status": {

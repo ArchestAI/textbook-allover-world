@@ -1,0 +1,280 @@
+{
+ "events": [
+  {
+   "id": "ru-sputnik-1-launch",
+   "country": "RU",
+   "subject": "national-history",
+   "title": {
+    "en": "Sputnik 1: the first artificial Earth satellite",
+    "local": "Первый искусственный спутник Земли"
+   },
+   "date": {
+    "start": 1957,
+    "precision": "day",
+    "display": "4 October 1957"
+   },
+   "location": [
+    "5th Research Test Polygon of the USSR Ministry of Defense (later Baikonur Cosmodrome), Kazakhstan SSR",
+    "Orbit (apogee 947 km, perigee 288 km)"
+   ],
+   "actors": [
+    "Sergei Korolev (Chief Designer)",
+    "Mstislav Keldysh (Chief Theorist)",
+    "Mikhail Tikhonravov",
+    "N.S. Lidorenko",
+    "V.I. Lapko",
+    "B.S. Chekunov"
+   ],
+   "summary_as_taught": "On 4 October 1957 the USSR launched the first artificial Earth satellite, opening what the textbook calls 'the cosmic era in the history of humanity'. The 83.6 kg aluminium sphere (PS-1, designed by a team under Sergei Korolev) was carried into orbit by the R-7 rocket from what would become Baikonur Cosmodrome. The satellite flew for 92 days, making 1440 orbits, and its radio signals were heard worldwide. The chapter teaches both Soviet achievement and its international impact, presenting a translated LA Times piece that credits the unknown Korolev with the creation of NASA, the US moon landing, federal student loans, and the technology enabling NFL broadcasts on DirecTV. In September 1967 the International Astronautical Federation proclaimed 4 October the Day of the Start of the Space Era of Humanity.",
+   "quote": {
+    "text": "Мало кто в Америке слышал о человеке по имени Сергей Павлович Королев. Однако именно благодаря ему было создано НАСА; именно благодаря ему мы попали на Луну.",
+    "translation_en": "Few in America had heard of a man named Sergei Pavlovich Korolev. Yet it was precisely thanks to him that NASA was created; it was precisely thanks to him that we reached the Moon.",
+    "locator": "Los Angeles Times excerpt «Спутник как предостережение», quoted in «Новая космическая эра. Первый спутник» — https://history.ru/teacher/istoriya-rossii-2/razvitie-nauki-i-tehniki-v-sssr-v-1953-1964-gg-3/article/sputnik-event"
+   },
+   "themes": [
+    "knowledge-quest",
+    "builders",
+    "exploration"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter presents Sputnik 1 as a world-historic event of cosmic significance ('opened the cosmic era in the history of humanity'), later ratified by the International Astronautical Federation. The chapter teaches both Soviet achievement and its American impact, dedicating a section to a translated LA Times piece (headlined 'СПУТНИК КАК ПРЕДОСТЕРЕЖЕНИЕ' — 'Satellite as warning') that credits the unknown Korolev with prompting NASA, the US moon programme, federal student loans, and even NFL broadcasting technology. The Sputnik is framed as a peaceful scientific instrument whose real threat was its 183-tonne R-7 launcher — the world's first ICBM. The verbatim Pravda report from 5 October 1957 is reproduced as a primary source.",
+   "source": {
+    "title": "Новая космическая эра. Первый спутник",
+    "publisher": "history.ru (Роскосмос / Российское военно-историческое общество)",
+    "year": 2024,
+    "grade": "Teacher's supplement, grades 10–11",
+    "url": "https://history.ru/teacher/istoriya-rossii-2/razvitie-nauki-i-tehniki-v-sssr-v-1953-1964-gg-3/article/sputnik-event",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "space-race"
+   }
+  },
+  {
+   "id": "ru-tikhonravov-satellite",
+   "country": "RU",
+   "subject": "national-history",
+   "title": {
+    "en": "Tikhonravov's 'harmful idea': how the satellite concept won Soviet approval",
+    "local": "Спутник: вредная идея"
+   },
+   "date": {
+    "start": 1948,
+    "precision": "month",
+    "display": "June 1948"
+   },
+   "location": [
+    "Defence research institute, Moscow",
+    "Academy of Artillery Sciences, Moscow"
+   ],
+   "actors": [
+    "Mikhail Tikhonravov (engineer)",
+    "Anatoly Blagonravov (President, Academy of Artillery Sciences)",
+    "Alexei Nesterenko (Tikhonravov's institute director)",
+    "Sergei Korolev"
+   ],
+   "summary_as_taught": "The textbook devotes a separate section (headlined 'СПУТНИК: ВРЕДНАЯ ИДЕЯ' — 'Satellite: a harmful idea') to the bureaucratic genesis of the Soviet satellite programme. In 1947–1948 Mikhail Tikhonravov, an engineer at a defence research institute, calculated by hand — without computers — the feasibility of launching an artificial satellite using a multi-stage rocket. When his institute was invited to submit reports for an Academy of Artillery Sciences session in June 1948, Tikhonravov volunteered the satellite paper. The Academy's President, Anatoly Blagonravov, initially hesitated to include the report — fearing accusations that the institute was drifting into 'fantasy' rather than serious military science. After the young engineers returned the next day and pressed their case, Blagonravov changed his mind: 'Get ready — we will blush together.' The report was included, and Sergei Korolev approached Tikhonravov after the session saying, 'We need to talk seriously.'",
+   "quote": {
+    "text": "Нас вряд ли поймут... Обвинят в том, что мы занимаемся не тем, чем нужно...",
+    "translation_en": "They will hardly understand us... They will accuse us of doing what we should not be doing...",
+    "locator": "Yaroslav Golovanov, «Капля нашего неба», quoted in «Новая космическая эра. Первый спутник» — https://history.ru/teacher/istoriya-rossii-2/razvitie-nauki-i-tehniki-v-sssr-v-1953-1964-gg-3/article/sputnik-event"
+   },
+   "themes": [
+    "knowledge-quest"
+   ],
+   "emphasis": 3,
+   "framing_notes": "A historiographic backstory nested inside the Sputnik article: the chapter illustrates how a radical scientific idea had to fight its way through Soviet military-industrial bureaucracy, with Tikhonravov calculating in his spare time at a defence institute and Blagonravov initially hesitating then accepting the report. The chapter explicitly frames the episode as a near-miss — the satellite concept almost didn't survive institutional review. The narrative draws on Yaroslav Golovanov's biography 'Капля нашего неба' ('A Drop of Our Sky').",
+   "source": {
+    "title": "Новая космическая эра. Первый спутник",
+    "publisher": "history.ru (Роскосмос / Российское военно-историческое общество)",
+    "year": 2024,
+    "grade": "Teacher's supplement, grades 10–11",
+    "url": "https://history.ru/teacher/istoriya-rossii-2/razvitie-nauki-i-tehniki-v-sssr-v-1953-1964-gg-3/article/sputnik-event",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ru-laika-sputnik-2",
+   "country": "RU",
+   "subject": "national-history",
+   "title": {
+    "en": "Laika: the first living creature in orbit",
+    "local": "Лайка"
+   },
+   "date": {
+    "start": 1957,
+    "precision": "day",
+    "display": "3 November 1957"
+   },
+   "location": [
+    "Baikonur Cosmodrome (5th Research Test Polygon), Kazakhstan SSR",
+    "Orbit aboard Sputnik 2"
+   ],
+   "actors": [
+    "Laika (the dog, ~2 years old, ~6 kg)"
+   ],
+   "summary_as_taught": "Before the United States could respond to Sputnik 1, the USSR launched a second satellite on 3 November 1957 — a section the chapter headlines 'Second slap in America's face'. Onboard Sputnik 2 was Laika, a dog and the first living creature ever placed in orbit. She flew in a cabin the size of a washing machine. The chapter states plainly that Laika died during the flight — 5 to 7 hours after launch, from stress and overheating — and reports the experiment's result in practical terms: it proved that a living passenger could survive launch and weightlessness. Belka and Strelka are mentioned as the first animals to return safely from spaceflight. Laika, the chapter teaches, 'paved the way to space for people, including Yuri Alekseevich Gagarin.'",
+   "quote": {
+    "text": "Как и многие другие животные в космосе, собака погибла во время полёта - через 5-7 часов после старта она умерла от стресса и перегрева.",
+    "translation_en": "Like many other animals in space, the dog died during the flight — 5–7 hours after launch she died of stress and overheating.",
+    "locator": "«Вторая пощечина Америке» section, in «Новая космическая эра. Первый спутник» — https://history.ru/teacher/istoriya-rossii-2/razvitie-nauki-i-tehniki-v-sssr-v-1953-1964-gg-3/article/sputnik-event"
+   },
+   "themes": [],
+   "themes_proposed": [
+    "animal-cost-of-progress"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The chapter treats Laika's flight briefly and matter-of-factly: she died in orbit, and the experiment is framed instrumentally, as paving the way for human spaceflight. Belka and Strelka are noted as the first to return safely. The chapter does not dwell on the ethics of the mission — the section heading 'ВТОРАЯ ПОЩЕЧИНА АМЕРИКЕ' ('Second slap in America's face') makes clear the story is told through Cold-War competition, not animal welfare or honored sacrifice. (Audit note: dropped the drafter's original `sacrifice` tag — that theme is for a death the text itself HONORS; this text explicitly minimizes the ethical weight and reports the loss in cold, competitive terms instead. A future alignment target is any textbook that tells this story as a cautionary animal-welfare tale.)",
+   "source": {
+    "title": "Новая космическая эра. Первый спутник",
+    "publisher": "history.ru (Роскосмос / Российское военно-историческое общество)",
+    "year": 2024,
+    "grade": "Teacher's supplement, grades 10–11",
+    "url": "https://history.ru/teacher/istoriya-rossii-2/razvitie-nauki-i-tehniki-v-sssr-v-1953-1964-gg-3/article/sputnik-event",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "space-race"
+   }
+  },
+  {
+   "id": "ru-gagarin-vostok",
+   "country": "RU",
+   "subject": "national-history",
+   "title": {
+    "en": "Yuri Gagarin: the first human spaceflight",
+    "local": "Юрий Гагарин"
+   },
+   "date": {
+    "start": 1961,
+    "precision": "day",
+    "display": "12 April 1961"
+   },
+   "location": [
+    "Baikonur Cosmodrome (5th Research Test Polygon), Kazakhstan SSR",
+    "Earth orbit aboard Vostok",
+    "Landing in the USSR"
+   ],
+   "actors": [
+    "Yuri Gagarin (pilot-cosmonaut, Major)",
+    "Sergei Korolev (Chief Designer)",
+    "Mstislav Keldysh (Chief Theorist)",
+    "Konstantin Vershinin (Commander of the Air Force)",
+    "Boris Rauschenbach (orientation system)",
+    "A.S. Eliseev (Cosmonaut-15; built the manual orientation system)"
+   ],
+   "summary_as_taught": "On 12 April 1961 the Soviet pilot-cosmonaut Yuri Gagarin completed a single orbit of Earth aboard the Vostok spacecraft, opening what Izvestia headlined as 'a new era in the history of humanity'. The chapter teaches the flight through the official TASS report (Gagarin's in-flight transmissions, then his landing report asking that Khrushchev be told all went normally) and then through a long personal reflection by A.S. Eliseev, an engineer on the Vostok orientation system. Eliseev emphasises the 'most important psychological threshold': Gagarin proved a human could work in orbit, in zero gravity, and during re-entry through plasma. The next day Moscow turned out to greet Gagarin. The chapter also teaches the secrecy surrounding the achievement — Korolev was named only as 'Chief Designer', Keldysh as 'Chief Theorist' — and the elaborate precautions taken to keep the cosmonaut from interfering with the controls (a sealed code envelope in the cabin pocket).",
+   "quote": {
+    "text": "Главное значение события состоит, пожалуй, в том, что пройден важнейший психологический рубеж. Полет Гагарина показал, что человек может летать в космос.",
+    "translation_en": "The main significance of the event consists, perhaps, in the fact that the most important psychological threshold has been crossed. Gagarin's flight showed that a person can fly in space.",
+    "locator": "А.С. Елисеев, «Жизнь — капля в море» (1998), quoted in «Юрий Гагарин» — https://history.ru/teacher/istoriya-rossii-2/razvitie-nauki-i-tehniki-v-sssr-v-1953-1964-gg-3/article/iurii-gagharin-event"
+   },
+   "themes": [
+    "heroism",
+    "exploration"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The emotional peak of the chapter. The chapter presents Gagarin as both a national symbol ('Через день Юрия Гагарина встречала Москва. Такое впечатление, что вся Москва') and as a real person facing risk with calm. Notable that the chapter explicitly teaches the secrecy surrounding the achievement: Korolev appeared in print only as 'Chief Designer', Keldysh as 'Chief Theorist'; foreign contacts were handled by scientists with no direct connection to the space programme. The chapter includes a striking detail about a sealed code envelope containing the manual orientation procedure, hidden in a cabin pocket — Gagarin was expected to use it only if he could reason clearly enough to find and open it. The verbatim Izvestia and Komsomolskaya Pravda front pages (12–13 April 1961) are reproduced as primary sources.",
+   "source": {
+    "title": "Юрий Гагарин",
+    "publisher": "history.ru (Российское военно-историческое общество)",
+    "year": 2024,
+    "grade": "Teacher's supplement, grades 10–11",
+    "url": "https://history.ru/teacher/istoriya-rossii-2/razvitie-nauki-i-tehniki-v-sssr-v-1953-1964-gg-3/article/iurii-gagharin-event",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "space-race"
+   }
+  },
+  {
+   "id": "ru-ryazan-miracle",
+   "country": "RU",
+   "subject": "national-history",
+   "title": {
+    "en": "The 'Ryazan Miracle': slaughtering the dairy herd to meet the meat quota",
+    "local": "Рязанское чудо"
+   },
+   "date": {
+    "start": 1959,
+    "end": 1960,
+    "precision": "year",
+    "display": "1959–1960 (record slaughter reported; Larionov's suicide 22 September 1960)"
+   },
+   "location": [
+    "Ryazan Oblast"
+   ],
+   "actors": [
+    "Nikita Khrushchev",
+    "Alexei Larionov (First Secretary, Ryazan Oblast Committee of the CPSU)"
+   ],
+   "summary_as_taught": "After defeating his rivals in 1957, Khrushchev — a self-styled agricultural specialist — launched an aggressive campaign to 'catch up with and overtake America' in meat and milk production per capita. The textbook presents this as the background to the 'Ryazan miracle': Ryazan Oblast First Secretary Alexei Larionov, to triple meat output, slaughtered dairy cows, all calves, and livestock 'taken on receipt' from private household plots. The record was achieved, but the next year cattle numbers halved, and on 22 September 1960 Larionov shot himself. The chapter frames the episode as the predictable cost of command-administrative methods pursued by an 'extravagant' leader obsessed with rapid leaps. The corn campaign is mentioned in passing as another consequence of the same obsession.",
+   "quote": {
+    "text": "Товарищи, надо же понимать, какие сейчас силы накопились у советского народа. Это же политическое явление, результат долголетней работы нашей партии",
+    "translation_en": "Comrades, you have to understand what forces the Soviet people have now accumulated. This is a political phenomenon, the result of the many years of work of our party.",
+    "locator": "«Как Хрущев повысил цены на молоко и мясо» — https://history.ru/teacher/istoriya-rossii-2/ekonomicheskoe-i-socialnoe-razvitie-v-1953-1964-gg-3/article/kak-khrushchiev-povysil-tsieny-na-moloko-i-miaso"
+   },
+   "themes": [],
+   "themes_proposed": [
+    "great-leap-disaster"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter frames the 'Ryazan miracle' as a cautionary tale of command-administrative methods in agriculture: a regional first secretary driven to slaughter his own region's dairy herd to meet Khrushchev's meat quota. The chapter does not celebrate the record but presents it as an adventure that 'turned into a predictable catastrophe'. Khrushchev's rhetoric is presented as that of an 'extravagant' leader 'obsessed with the great leap' who rejected gradual development. The chapter also notes that up to 80% of rural income came from private plots — an institution communism had declared 'withering away'. No theme key in the project's vocabulary cleanly captures this spirit — closest candidate is a 'great-leap-disaster' spirit that may belong in the vocabulary if China's own Great Leap Forward telling names the same reckless-quota pattern.",
+   "source": {
+    "title": "Как Хрущев повысил цены на молоко и мясо",
+    "publisher": "history.ru (Российское военно-историческое общество)",
+    "year": 2024,
+    "grade": "Teacher's supplement, grades 10–11",
+    "url": "https://history.ru/teacher/istoriya-rossii-2/ekonomicheskoe-i-socialnoe-razvitie-v-1953-1964-gg-3/article/kak-khrushchiev-povysil-tsieny-na-moloko-i-miaso",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ru-novocherkassk-massacre",
+   "country": "RU",
+   "subject": "national-history",
+   "title": {
+    "en": "The Novocherkassk massacre: workers killed for demanding a living wage",
+    "local": "Расстрел рабочих в Новочеркасске"
+   },
+   "date": {
+    "start": 1962,
+    "end": 1962,
+    "precision": "day",
+    "display": "1–2 June 1962 (price hike 1 June; massacre 2 June)"
+   },
+   "location": [
+    "Novocherkassk, Rostov Oblast (Novocherkassk Electric Locomotive Plant)"
+   ],
+   "actors": [
+    "Workers of the Novocherkassk Electric Locomotive Plant",
+    "Boris Kurochkin (plant director)"
+   ],
+   "summary_as_taught": "On 1 June 1962 the Soviet government announced a 25–30% price hike on meat, milk and eggs, simultaneously cutting piece-rate and time-rate wages in many regions. The next morning, workers at the Novocherkassk Electric Locomotive Plant stopped production and demanded higher pay. Plant director Boris Kurochkin replied: 'If there's no money for meat pies, eat liver pies.' Workers marched on the city party committee under the slogans 'Khrushchev for meat!' and 'Meat, butter, higher wages'. The demonstration was suppressed by force the following day. The chapter teaches that this event — known in history as the shooting of workers in Novocherkassk — killed 28 people by official count (only disclosed during perestroika), with another seven demonstrators later sentenced to death and shot. The chapter frames the massacre as the consequence of Khrushchev's command-administrative price policies and the reason later Soviet leadership avoided raising prices.",
+   "quote": {
+    "text": "Раз нет денег на пирожки с мясом, то ешьте с ливером",
+    "translation_en": "If there's no money for meat pies, then eat liver pies",
+    "locator": "«Как Хрущев повысил цены на молоко и мясо» — https://history.ru/teacher/istoriya-rossii-2/ekonomicheskoe-i-socialnoe-razvitie-v-1953-1964-gg-3/article/kak-khrushchiev-povysil-tsieny-na-moloko-i-miaso"
+   },
+   "themes": [
+    "crushed-dissent"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The chapter presents the Novocherkassk massacre as a forgotten event whose scale (28 killed initially, 7 more executed later — 35 in total) was only revealed during perestroika. The textbook explicitly notes that after Novocherkassk, Soviet leadership 'feared solving the problem in the simplest way — by raising prices', and closes on a contemporary political note: prices 'cannot be repeated' today because state-regulated prices are now 'rather an exotic exception' in the Russian economy. The director's dismissive reply ('eat liver pies') and the protesters' slogan ('Khrushchev for meat!') are presented as the iconic exchanges of the event. The chapter opens with a parallel between Khrushchev and Belarusian president Lukashenko on food security, framing the historical event through contemporary political economy. (Audit note: dropped the drafter's original `never-again` tag — the chapter's own 'cannot be repeated' vow is explicitly about price-control economics, not a moral vow against repeating state violence; `crushed-dissent` alone matches what the text actually memorialises.) A future alignment target is any textbook that teaches the same workers' strike from the other side.",
+   "source": {
+    "title": "Как Хрущев повысил цены на молоко и мясо",
+    "publisher": "history.ru (Российское военно-историческое общество)",
+    "year": 2024,
+    "grade": "Teacher's supplement, grades 10–11",
+    "url": "https://history.ru/teacher/istoriya-rossii-2/ekonomicheskoe-i-socialnoe-razvitie-v-1953-1964-gg-3/article/kak-khrushchiev-povysil-tsieny-na-moloko-i-miaso",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  }
+ ]
+}

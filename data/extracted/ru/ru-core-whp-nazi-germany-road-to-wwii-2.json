@@ -1,0 +1,230 @@
+{
+ "events": [
+  {
+   "id": "ru-munich-drang-nach-osten-1938",
+   "country": "RU",
+   "subject": "world-history",
+   "title": {
+    "en": "Munich 1938: 'Peace Is War' — A Historian's Reassessment",
+    "local": "Мюнхен-1938: мир есть война"
+   },
+   "date": {
+    "start": 1938,
+    "precision": "day",
+    "display": "29 September 1938"
+   },
+   "location": [
+    "Munich, Germany",
+    "Sudetenland, Czechoslovakia"
+   ],
+   "actors": [
+    "Neville Chamberlain (UK)",
+    "Édouard Daladier (France)",
+    "Adolf Hitler (Germany)",
+    "Benito Mussolini (Italy)",
+    "Edvard Beneš (Czechoslovakia)"
+   ],
+   "summary_as_taught": "Meeting in Munich on 29 September 1938, Britain, France, Germany and Italy excluded the USSR and, with tacit US backing, handed Czechoslovakia's Sudetenland to Hitler — in the interviewed historian's words, thereby marking out Hitler's path of aggression eastward, the Drang nach Osten. The interview traces this to London's own imperial calculus (Chamberlain's circle prized preserving British dominance over its colonies more than a costly confrontation) rather than to American pressure, and stresses the direct causal chain to war: 'Chamberlain, so to speak, handed Hitler the keys to the ignition' — after Munich, the date of the next war depended on Berlin alone. Yet the historian explicitly rejects reading the August 1939 Soviet-German pact as Munich's 'direct consequence': Moscow turned to Berlin only after Anglo-French-Soviet military talks collapsed in early August 1939, and Hitler had fixed the invasion date for Poland back in April, independent of any Soviet agreement.",
+   "quote": {
+    "text": "Мюнхенский мир за одну ночь свел Францию до положения жалкой второстепенной державы, лишив ее тщательно культивировавшихся друзей и всеобщего уважения, а Англии нанес такой сокрушительный удар, какой она не получала в течение последних 200 лет.",
+    "translation_en": "The Munich peace reduced France overnight to the position of a pitiful second-rate power, depriving it of its carefully cultivated friends and universal respect, and dealt Britain such a crushing blow as it had not received in the last 200 years.",
+    "locator": "Мюнхен-1938: мир есть война — https://history.ru/teacher/vseobshchaya-istoriya/mezhdunarodnye-otnosheniya-v-1930-e-gg-2/article/miunkhien-1938-mir-iest-voina"
+   },
+   "themes": [
+    "never-again",
+    "critical-eye"
+   ],
+   "emphasis": 5,
+   "framing_notes": "The interview's central move is explicit myth-busting, aimed as much at 'Western revisionism' as at popular memory: it rejects both 'Munich caused the Pact' and any simple 'fear of Bolshevism' explanation for appeasement, preferring Keitel's Nuremberg testimony that the West simply lacked the will, not the means, to fight, and it names Poland (not just the Great Powers) an active accomplice. This produces a genuine intra-lane divergence worth reading side by side: a sister RVIO article on the same pact (ru-munich-agreement-1938 in data/extracted/ru/ru-core-soviet-culture-society-1930s-eve-of-war-2.json) quotes Stalin asserting flatly 'if there had been no Munich conspiracy, there would have been no non-aggression pact' — the opposite causal claim from this interview's own historian. A third framing sits elsewhere in the same lane: ru-partitions-shadow-1945 (the Catherine unit) never names the Molotov-Ribbentrop Pact at all, reading the 1939 invasion of Poland purely as Stalin's 'payback for 1920.' Three tellings, one textbook line, on how directly Munich led to what came next — divergence-watch within a single country's own corpus, not just against other lanes.",
+   "source": {
+    "title": "Мюнхен-1938: мир есть война",
+    "publisher": "Российское военно-историческое общество",
+    "year": 2018,
+    "grade": "high school",
+    "url": "https://history.ru/teacher/vseobshchaya-istoriya/mezhdunarodnye-otnosheniya-v-1930-e-gg-2/article/miunkhien-1938-mir-iest-voina",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified",
+   "alignment": {
+    "global_key": "munich-agreement-1938",
+    "also": [
+     "wwii"
+    ],
+    "wikidata": "Q362"
+   }
+  },
+  {
+   "id": "ru-appeasement-policy-britain-france",
+   "country": "RU",
+   "subject": "world-history",
+   "title": {
+    "en": "The Policy of Appeasement: Britain and France Pacify Hitler",
+    "local": "Политика умиротворения: Британия и Франция умиротворяют Гитлера"
+   },
+   "date": {
+    "start": 1933,
+    "end": 1938,
+    "precision": "era",
+    "display": "1933–1938"
+   },
+   "location": [
+    "Europe"
+   ],
+   "actors": [
+    "Neville Chamberlain",
+    "Édouard Daladier",
+    "Adolf Hitler",
+    "Benito Mussolini"
+   ],
+   "summary_as_taught": "The Western democracies, led by Britain and France, pursued a policy of appeasement toward Nazi Germany from 1933, allowing Hitler to rearm and annex territories. The interview attributes this chiefly to British elites' financial stake in preserving their empire and colonies — a region of Central and Southeastern Europe they judged cheap to sacrifice by comparison — while American 'neutrality' laws let Washington's diplomats quietly signal 'understanding' for Hitler's territorial claims without political cost.",
+   "quote": {
+    "text": "ужасной, фантастичной и неправдоподобной представляется сама мысль о том, что мы должны здесь, у себя, рыть траншеи и примерять противогазы лишь потому, что в одной далекой стране поссорились между собой люди, о которых нам ничего не известно.",
+    "translation_en": "The very idea that we should here, at home, dig trenches and try on gas masks only because in a faraway country people, about whom we know nothing, have quarreled among themselves seems terrible, fantastic, and improbable.",
+    "locator": "Мюнхен-1938: мир есть война — https://history.ru/teacher/vseobshchaya-istoriya/mezhdunarodnye-otnosheniya-v-1930-e-gg-2/article/miunkhien-1938-mir-iest-voina"
+   },
+   "themes": [],
+   "emphasis": 4,
+   "framing_notes": "The chapter criticizes appeasement as short-sighted and self-interested, blaming British and French leaders for enabling Hitler while giving the 'eastward redirection' motive (see ru-munich-drang-nach-osten-1938) as Munich's specific effect rather than the whole 1933-1938 policy's stated cause. (Audit: dropped the 'power-hunger' theme tag — this event is about democracies' self-interested passivity, not a warned-against seeker of power; no vocabulary key currently fits the spirit cleanly, so themes are left empty rather than forced.)",
+   "source": {
+    "title": "Мюнхен-1938: мир есть война",
+    "publisher": "Российское военно-историческое общество",
+    "year": 2018,
+    "grade": "high school",
+    "url": "https://history.ru/teacher/vseobshchaya-istoriya/mezhdunarodnye-otnosheniya-v-1930-e-gg-2/article/miunkhien-1938-mir-iest-voina",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ru-poland-zaolzie-1938",
+   "country": "RU",
+   "subject": "world-history",
+   "title": {
+    "en": "Poland's Complicity: Seizure of Zaolzie",
+    "local": "Соучастие Польши: захват Заользья"
+   },
+   "date": {
+    "start": 1938,
+    "precision": "month",
+    "display": "September–October 1938"
+   },
+   "location": [
+    "Zaolzie (Teschen Silesia), Czechoslovakia"
+   ],
+   "actors": [
+    "Józef Beck (Poland)",
+    "Hermann Göring (Germany)",
+    "Polish government",
+    "Czechoslovak government"
+   ],
+   "summary_as_taught": "Poland took advantage of the Munich crisis to issue an ultimatum to Czechoslovakia demanding the Zaolzie region, which was populated by Poles. Poland's ultimatum was accepted and its troops then occupied the territory, acting — the interview stresses — in coordination with Nazi Germany rather than as a neutral bystander. The chapter condemns Poland's role as complicity with Hitler, noting Warsaw also refused to let Soviet aircraft or troops cross its territory to help Czechoslovakia.",
+   "quote": {
+    "text": "польские правящие круги руководствовались доктриной «равновесия», равноудаленности от Германии и СССР. Однако не Ворошилов регулярно ездил поохотиться в польской части Беловежской пущи в кампании президента Польши Игнаци Мосцицкого, а премьер-министр Пруссии, «наци №2», Герман Геринг.",
+    "translation_en": "The Polish ruling circles were guided by the doctrine of 'balance', equidistance from Germany and the USSR. However, it was not Voroshilov who regularly went hunting in the Polish part of Białowieża Forest in the company of Polish President Ignacy Mościcki, but the Prime Minister of Prussia, 'Nazi No. 2', Hermann Göring.",
+    "locator": "Мюнхен-1938: мир есть война — https://history.ru/teacher/vseobshchaya-istoriya/mezhdunarodnye-otnosheniya-v-1930-e-gg-2/article/miunkhien-1938-mir-iest-voina"
+   },
+   "themes": [
+    "power-hunger"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The chapter portrays Poland as an active accomplice of Nazi Germany, not just a victim, highlighting that Poland coordinated with Germany against Czechoslovakia and refused Soviet overflight/transit. (Audit: the drafted summary had asserted the occupation happened 'on 2 October 1938' — that specific day is not stated anywhere in this article, which only gives the 30 September ultimatum deadline and the later 24 October Danzig demand as fixed dates; removed the invented day to avoid outside-knowledge precision the text doesn't support.)",
+   "source": {
+    "title": "Мюнхен-1938: мир есть война",
+    "publisher": "Российское военно-историческое общество",
+    "year": 2018,
+    "grade": "high school",
+    "url": "https://history.ru/teacher/vseobshchaya-istoriya/mezhdunarodnye-otnosheniya-v-1930-e-gg-2/article/miunkhien-1938-mir-iest-voina",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ru-german-opposition-missed-chance",
+   "country": "RU",
+   "subject": "world-history",
+   "title": {
+    "en": "The German Opposition: A Missed Opportunity to Stop Hitler",
+    "local": "Германская оппозиция: упущенная возможность остановить Гитлера"
+   },
+   "date": {
+    "start": 1938,
+    "precision": "year",
+    "display": "1938"
+   },
+   "location": [
+    "Germany"
+   ],
+   "actors": [
+    "Ludwig Beck",
+    "Franz Halder",
+    "Erwin von Witzleben",
+    "Ernst von Weizsäcker",
+    "Hans Oster",
+    "Hans-Bernd Gisevius"
+   ],
+   "summary_as_taught": "A group of German military and diplomatic figures, including Chief of Staff Ludwig Beck, considered a coup to overthrow Hitler if he invaded Czechoslovakia. They contacted British officials, hoping for a firm stance by the West. The chapter assesses that the opposition was not truly resolved and that Chamberlain's appeasement removed their justification for action.",
+   "quote": {
+    "text": "Мы убеждены: если союзники торжественно заявят, что они готовы использовать силу, чтобы помешать Гитлеру захватить Чехословакию, фюрер откажется от своего замысла.",
+    "translation_en": "We are convinced: if the allies solemnly declare that they are ready to use force to prevent Hitler from seizing Czechoslovakia, the Führer will abandon his plan.",
+    "locator": "Мюнхен-1938: мир есть война — https://history.ru/teacher/vseobshchaya-istoriya/mezhdunarodnye-otnosheniya-v-1930-e-gg-2/article/miunkhien-1938-mir-iest-voina"
+   },
+   "themes": [
+    "critical-eye"
+   ],
+   "emphasis": 3,
+   "framing_notes": "The chapter is skeptical of the opposition, suggesting they were not determined enough and were motivated by fear of losing a war. It implies that a firm Western stance could have prevented war and even toppled Hitler.",
+   "source": {
+    "title": "Мюнхен-1938: мир есть война",
+    "publisher": "Российское военно-историческое общество",
+    "year": 2018,
+    "grade": "high school",
+    "url": "https://history.ru/teacher/vseobshchaya-istoriya/mezhdunarodnye-otnosheniya-v-1930-e-gg-2/article/miunkhien-1938-mir-iest-voina",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  },
+  {
+   "id": "ru-ussr-efforts-1938",
+   "country": "RU",
+   "subject": "world-history",
+   "title": {
+    "en": "Soviet Efforts to Defend Czechoslovakia",
+    "local": "Советские усилия по защите Чехословакии"
+   },
+   "date": {
+    "start": 1938,
+    "precision": "year",
+    "display": "September 1938"
+   },
+   "location": [
+    "Moscow, USSR",
+    "Prague, Czechoslovakia"
+   ],
+   "actors": [
+    "Joseph Stalin",
+    "Maxim Litvinov",
+    "Edvard Beneš"
+   ],
+   "summary_as_taught": "The Soviet Union repeatedly offered to help Czechoslovakia under a mutual assistance treaty, including proposing an immediate meeting of the Council of the League of Nations and joint staff talks with France. However, Czechoslovakia, pressured by the West, declined Soviet aid. The chapter presents the USSR as the only power genuinely willing to resist Hitler, but isolated by Western machinations.",
+   "quote": {
+    "text": "Конечно, мы чрезвычайно заинтересованы в сохранении независимости Чехословакии, в торможении гитлеровского устремления на юго-восток, но мы без западных держав вряд ли можем что-нибудь существенное предпринять, а последние не считают нужным добиваться нашего содействия, игнорируют нас и между собой решают все…",
+    "translation_en": "Of course, we are extremely interested in preserving the independence of Czechoslovakia, in curbing Hitler's drive to the southeast, but without the Western powers we can hardly do anything substantial, and the latter do not consider it necessary to seek our assistance, ignore us, and decide everything among themselves…",
+    "locator": "Мюнхен-1938: мир есть война — https://history.ru/teacher/vseobshchaya-istoriya/mezhdunarodnye-otnosheniya-v-1930-e-gg-2/article/miunkhien-1938-mir-iest-voina"
+   },
+   "themes": [
+    "never-again"
+   ],
+   "emphasis": 4,
+   "framing_notes": "The chapter emphasizes Soviet willingness and Western refusal, framing the USSR as a responsible actor. It notes that even unilateral Soviet help was possible but Czechoslovakia capitulated. This reinforces the Russian patriotic narrative that the USSR was a peace force. (Audit: the drafted quote had silently truncated the source sentence at a comma and closed it with a fabricated period — 'решают все.' — dropping 'касающееся германо-чехословацкого конфликта' without marking the cut; restored the omission marker '…' so the quote is honestly partial rather than falsely complete.)",
+   "source": {
+    "title": "Мюнхен-1938: мир есть война",
+    "publisher": "Российское военно-историческое общество",
+    "year": 2018,
+    "grade": "high school",
+    "url": "https://history.ru/teacher/vseobshchaya-istoriya/mezhdunarodnye-otnosheniya-v-1930-e-gg-2/article/miunkhien-1938-mir-iest-voina",
+    "kind": "official-encyclopedia"
+   },
+   "status": "verified"
+  }
+ ]
+}
