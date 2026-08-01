@@ -4,45 +4,27 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>One Earth — one event, many tellings</title>
+<meta name="description" content="One event, many tellings: read what each country's own school textbook teaches about the same moment — side by side, in its own words.">
+<meta property="og:title" content="One Earth — one event, many tellings">
+<meta property="og:description" content="The same moment of history, told by different nations' textbooks — side by side, in their own words.">
+<meta property="og:type" content="website">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="site.css">
 <style>
-  :root {
-    --bg: #121110;
-    --bg-soft: #1a1816;
-    --ink: #e9e2d4;
-    --ink-dim: #9b9183;
-    --ink-faint: #5e574d;
-    --gold: #c9a86a;
-    --line: #2c2925;
-    --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
-  }
-  * { box-sizing: border-box; margin: 0; padding: 0; }
-  html { scroll-behavior: smooth; }
-  body { background: var(--bg); color: var(--ink); font-family: var(--serif); line-height: 1.65; }
-  a { color: var(--gold); text-decoration: none; }
-
-  .top {
-    max-width: 900px; margin: 0 auto; padding: 34px 28px 0;
-    display: flex; justify-content: space-between; align-items: baseline;
-    font-size: 13px; letter-spacing: .18em; text-transform: uppercase; color: var(--ink-dim);
-  }
-  .top .mark b { color: var(--ink); font-weight: 400; }
-  .top .mark .accent { color: var(--gold); }
-  .top a { border-bottom: 1px dotted var(--gold); padding-bottom: 1px; }
-
   main { max-width: 900px; margin: 0 auto; padding: 40px 28px 90px; }
 
   /* ---------- thread page ---------- */
   .kind-line { text-align: center; font-size: 12.5px; letter-spacing: .24em; text-transform: uppercase; color: var(--gold); }
-  h1.thread { text-align: center; font-size: 38px; font-weight: 400; margin-top: 10px; line-height: 1.25; }
+  h1.thread { text-align: center; font-size: clamp(28px, 5vw, 38px); font-weight: 400; margin-top: 10px; line-height: 1.25; }
   .note {
     text-align: center; font-style: italic; color: var(--ink-dim); font-size: 17.5px;
     max-width: 720px; margin: 18px auto 0; line-height: 1.75;
   }
   .statline { text-align: center; color: var(--ink-faint); font-size: 13px; margin-top: 14px; letter-spacing: .05em; }
-  .jump { display: flex; flex-wrap: wrap; gap: 8px 14px; justify-content: center; margin-top: 22px; }
+  .jump { display: flex; flex-wrap: wrap; gap: 4px 14px; justify-content: center; margin-top: 18px; }
   .jump a {
     font-size: 12.5px; letter-spacing: .14em; text-transform: uppercase;
-    border: none; padding-bottom: 2px; border-bottom: 1px solid transparent;
+    border: none; padding: 8px 2px; border-bottom: 1px solid transparent; min-height: 40px; display: inline-flex; align-items: center;
   }
   .jump a:hover { border-bottom-color: currentColor; }
 
@@ -56,21 +38,19 @@
   .t-local { color: var(--ink-faint); font-size: 16px; margin-left: 12px; display: inline-block; }
   .t-meta { color: var(--gold); font-size: 14px; margin-top: 3px; }
   .t-meta .subj { color: var(--ink-faint); font-style: italic; }
-  .t-quote { margin: 22px 0 4px; padding-left: 22px; border-left: 2px solid var(--gold); }
-  .t-quote .q-orig { font-size: 21px; font-style: italic; color: var(--ink); line-height: 1.85; }
-  .t-quote .q-tr { margin-top: 8px; color: var(--ink-dim); font-size: 15.5px; }
-  .t-quote .q-loc { margin-top: 5px; color: var(--ink-faint); font-size: 12.5px; }
-  .t-sum { margin-top: 16px; font-size: 16.5px; max-width: 780px; }
-  .t-framing { margin-top: 14px; color: var(--ink-dim); font-size: 14.5px; max-width: 780px; }
+  .t-quote { margin: 22px 0 4px; }
+  .t-quote .q-orig { font-size: 21px; }
+  .t-sum { margin-top: 16px; font-size: 16.5px; max-width: 65ch; }
+  .t-framing { margin-top: 14px; color: var(--ink-dim); font-size: 14.5px; max-width: 65ch; }
   .t-framing b { color: var(--ink); font-weight: 400; font-style: italic; }
   .t-source { margin-top: 14px; color: var(--ink-faint); font-size: 12.5px; }
   .t-source a { border-bottom: 1px dotted var(--gold); }
 
   .thread-foot { margin-top: 70px; text-align: center; }
-  .thread-foot a { font-size: 13.5px; letter-spacing: .06em; border-bottom: 1px dotted var(--gold); }
+  .thread-foot a { font-size: 13.5px; letter-spacing: .06em; border-bottom: 1px dotted var(--gold); padding: 8px 0; display: inline-block; }
 
   /* ---------- index of threads ---------- */
-  h1.index { text-align: center; font-size: 34px; font-weight: 400; }
+  h1.index { text-align: center; font-size: clamp(28px, 5vw, 34px); font-weight: 400; }
   .index-sub { text-align: center; font-style: italic; color: var(--ink-dim); margin-top: 10px; font-size: 16.5px; }
   h2.group { font-weight: 400; font-size: 15px; letter-spacing: .22em; text-transform: uppercase; color: var(--gold); margin: 54px 0 6px; text-align: center; }
   .group-sub { text-align: center; color: var(--ink-faint); font-size: 13.5px; font-style: italic; }
@@ -85,29 +65,21 @@
   .card .k-stat { margin-top: 12px; color: var(--ink-faint); font-size: 12.5px; letter-spacing: .04em; }
   .card .dots { margin-top: 8px; }
   .card .dots i { display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-right: 6px; }
-
-  footer { text-align: center; color: var(--ink-faint); font-size: 13px; padding: 10px 0 60px; }
-  footer .one-earth { letter-spacing: .3em; text-transform: uppercase; color: var(--ink-dim); margin-bottom: 8px; }
 </style>
 </head>
 <body>
 
-<div class="top">
-  <div class="mark"><b>One <span class="accent">Earth</span></b> · tellings</div>
-  <a id="back" href="index.html">← the timeline</a>
-</div>
+<header id="sitenav" class="site-nav"></header>
 
 <main id="main"></main>
 
-<footer>
-  <div class="one-earth">No one country · One earth</div>
-  <div>Every telling verified against its source text — nothing adjudicated, everything cited.</div>
-</footer>
+<footer id="sitefoot" class="site-foot"></footer>
 
-<script src="data.js"></script>
+<script src="data-core.js"></script>
+<script src="site.js"></script>
 <script>
-(function () {
-  const D = window.WORLD;
+OneEarth.chrome('tellings', 'Every telling verified against its source text — nothing adjudicated, everything cited.');
+OneEarth.boot(document.getElementById('main'), function (D) {
   const countries = D.countries;
   const events = D.events;
   const alignKeys = D.alignKeys;
@@ -115,7 +87,7 @@
   const laneIdx = Object.fromEntries(countries.map((c, i) => [c.code, i]));
   const main = document.getElementById('main');
 
-  const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  const esc = OneEarth.esc;
   const fmtYear = y => {
     const a = Math.abs(y);
     if (y <= -1000000) return (a / 1000000).toFixed(a % 1000000 ? 1 : 0).replace(/\.0$/, '') + 'M yrs ago';
@@ -161,7 +133,11 @@
   function renderThread(key) {
     const info = alignKeys.find(k => k.key === key);
     const members = membersOf(key);
-    if (!info || !members.length) { renderIndex(); return; }
+    if (!info || !members.length) {
+      main.innerHTML = `<p class="empty-note">No thread called “${esc(key)}” — it may have been renamed as the corpus grew.
+        <br><a href="tellings.html">See all threads →</a></p>`;
+      return;
+    }
     document.title = `${info.title} — one event, many tellings`;
 
     // countries enter the story in the order their earliest telling begins
@@ -189,7 +165,7 @@
           <div class="t-title">${esc(e.title.en)}${e.title.local ? `<span class="t-local" dir="auto">${esc(e.title.local)}</span>` : ''}</div>
           <div class="t-meta">${esc(e.date.display || fmtYear(e.date.start))} <span class="subj">· ${esc(e.subject.replace(/-/g, ' '))}</span></div>`;
         if (e.quote && e.quote.text) {
-          html += `<div class="t-quote"><div class="q-orig" dir="auto">${esc(e.quote.text)}</div>`;
+          html += `<div class="t-quote quote"><div class="q-orig" dir="auto">${esc(e.quote.text)}</div>`;
           if (e.quote.translation_en) html += `<div class="q-tr">${esc(e.quote.translation_en)}</div>`;
           if (e.quote.locator) html += `<div class="q-loc">${esc(e.quote.locator)}</div>`;
           html += `</div>`;
@@ -210,7 +186,6 @@
       &nbsp;·&nbsp; <a href="tellings.html">all threads</a>
     </div>`;
     main.innerHTML = html;
-    document.getElementById('back').href = `index.html#k=${encodeURIComponent(key)}`;
   }
 
   function route() {
@@ -222,14 +197,13 @@
       if (c && document.getElementById('c-' + c)) document.getElementById('c-' + c).scrollIntoView();
       else window.scrollTo(0, 0);
     } else {
-      document.getElementById('back').href = 'index.html';
       renderIndex();
       window.scrollTo(0, 0);
     }
   }
   window.addEventListener('hashchange', route);
   route();
-})();
+});
 </script>
 </body>
 </html>

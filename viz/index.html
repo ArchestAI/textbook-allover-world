@@ -4,66 +4,95 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>One Earth — what we teach our children</title>
+<meta name="description" content="How thirteen countries teach the same history. Thousands of moments from real school textbooks, aligned on one timeline — the same events, told very differently.">
+<meta property="og:title" content="One Earth — what we teach our children">
+<meta property="og:description" content="The same history, taught thirteen ways. Real textbook quotes, side by side, on one world timeline.">
+<meta property="og:type" content="website">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="site.css">
 <style>
-  :root {
-    --bg: #121110;
-    --bg-soft: #1a1816;
-    --ink: #e9e2d4;
-    --ink-dim: #9b9183;
-    --ink-faint: #5e574d;
-    --gold: #c9a86a;
-    --line: #2c2925;
-    --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
-  }
-  * { box-sizing: border-box; margin: 0; padding: 0; }
-  html { scroll-behavior: smooth; }
-  body {
-    background: var(--bg);
-    color: var(--ink);
-    font-family: var(--serif);
-    line-height: 1.6;
-  }
   .wrap { max-width: 1340px; margin: 0 auto; padding: 0 28px; }
 
-  header { padding: 64px 0 8px; text-align: center; }
-  header h1 {
-    font-size: 42px; font-weight: 400; letter-spacing: .22em;
-    text-transform: uppercase;
+  /* ---------- hero: one moment, two books ---------- */
+  .hero { text-align: center; padding: 54px 24px 0; }
+  .hero h1 { font-size: clamp(32px, 6vw, 46px); font-weight: 400; letter-spacing: .22em; text-transform: uppercase; }
+  .hero h1 .accent { color: var(--gold); }
+  .hero .tagline { margin: 14px auto 0; max-width: 640px; color: var(--ink-dim); font-size: 17px; font-style: italic; line-height: 1.8; }
+  .hero .statline { margin-top: 10px; color: var(--ink-faint); font-size: 13px; letter-spacing: .06em; }
+  .hero .statline .num { color: var(--gold); }
+
+  .duet-wrap { max-width: 1120px; margin: 50px auto 0; padding: 0 24px; }
+  .duet-lede { text-align: center; font-size: 12.5px; letter-spacing: .26em; text-transform: uppercase; color: var(--gold); }
+  .duet { display: grid; grid-template-columns: 1fr 1fr; gap: 38px 60px; margin-top: 28px; text-align: left; }
+  @media (max-width: 780px) { .duet { grid-template-columns: 1fr; gap: 36px; } }
+  .voice { border-left: 2px solid var(--vc, var(--gold)); padding-left: 22px; }
+  .voice .v-head { font-size: 12.5px; letter-spacing: .22em; text-transform: uppercase; color: var(--vc, var(--gold)); }
+  .voice .v-head .v-local { color: var(--ink-faint); letter-spacing: .04em; text-transform: none; margin-left: 8px; }
+  .voice blockquote { margin-top: 12px; }
+  .voice .v-line { font-size: 21px; font-style: italic; line-height: 1.8; color: var(--ink); }
+  .voice .v-orig { margin-top: 10px; color: var(--ink-dim); font-size: 15px; line-height: 1.8; }
+  .voice .v-src { margin-top: 12px; color: var(--ink-faint); font-size: 12.5px; line-height: 1.6; }
+  .duet-note { text-align: center; max-width: 700px; margin: 32px auto 0; color: var(--ink-dim); font-style: italic; font-size: 15px; line-height: 1.8; }
+  .duet-actions { margin-top: 20px; display: flex; gap: 10px 30px; justify-content: center; align-items: center; flex-wrap: wrap; }
+  .duet-actions a { font-size: 14px; border-bottom: 1px dotted var(--gold); padding: 8px 0; }
+  .duet-actions button {
+    background: none; border: 1px solid var(--line); border-radius: 999px; color: var(--ink-dim);
+    font-size: 13px; padding: 8px 18px; cursor: pointer; letter-spacing: .06em; transition: all .25s ease;
   }
-  header h1 .accent { color: var(--gold); }
-  header .sub {
-    margin-top: 10px; color: var(--ink-dim); font-size: 16px; font-style: italic;
-  }
-  header .countries { margin-top: 18px; font-size: 14px; letter-spacing: .12em; color: var(--ink-dim); }
-  header .countries b { font-weight: 400; }
-  header .countries .cbtn { cursor: pointer; border-bottom: 1px dotted transparent; transition: border-color .25s ease; }
-  header .countries .cbtn:hover { border-bottom-color: currentColor; }
+  .duet-actions button:hover { border-color: var(--gold); color: var(--gold); }
+
+  .tl-head { text-align: center; padding: 74px 24px 6px; }
+  .tl-head h2 { font-weight: 400; font-size: 15px; letter-spacing: .26em; text-transform: uppercase; color: var(--gold); }
+  .tl-head .tl-sub { margin-top: 8px; color: var(--ink-dim); font-style: italic; font-size: 15px; }
+
+  /* ---------- lanes / focus ---------- */
+  .countries { text-align: center; margin-top: 22px; font-size: 14px; letter-spacing: .12em; color: var(--ink-dim); line-height: 2; }
+  .countries b { font-weight: 400; }
+  .countries .cbtn { cursor: pointer; border-bottom: 1px dotted transparent; transition: border-color .25s ease; padding: 4px 2px; }
+  .countries .cbtn:hover { border-bottom-color: currentColor; }
 
   .focusbar { display: none; text-align: center; padding: 18px 0 0; }
   .focusbar.open { display: block; }
   .focusbar .f-name { font-size: 15px; letter-spacing: .22em; text-transform: uppercase; margin-right: 14px; }
   .focusbar .f-chip {
     font-family: var(--serif); font-size: 12.5px; color: var(--ink-dim); background: transparent;
-    border: 1px solid var(--line); border-radius: 999px; padding: 4px 12px; margin: 0 3px;
+    border: 1px solid var(--line); border-radius: 999px; padding: 6px 12px; margin: 3px;
     cursor: pointer; transition: all .25s ease;
   }
   .focusbar .f-chip:hover { border-color: var(--gold); color: var(--ink); }
   .focusbar .f-chip.on { border-color: var(--gold); color: var(--gold); background: rgba(201,168,106,.08); }
-  .focusbar .f-x { background: none; border: none; color: var(--ink-faint); cursor: pointer; font-size: 15px; margin-left: 10px; }
+  .focusbar .f-x { background: none; border: none; color: var(--ink-faint); cursor: pointer; font-size: 15px; margin-left: 10px; padding: 6px; }
   .focusbar .f-x:hover { color: var(--ink); }
   .focusbar .f-note { display: block; margin-top: 6px; color: var(--ink-faint); font-size: 11.5px; font-style: italic; }
-  .lane-name { cursor: pointer; }
 
-  .chips { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; padding: 26px 0 6px; }
-  .chip {
-    font-family: var(--serif); font-size: 13.5px; color: var(--ink-dim);
-    background: transparent; border: 1px solid var(--line); border-radius: 999px;
-    padding: 5px 14px; cursor: pointer; transition: all .25s ease; letter-spacing: .04em;
+  /* ---------- chips: quiet groups — spirits, then the ages ---------- */
+  #chips-zone { padding-top: 2px; }
+  .cgroup { padding: 18px 0 0; }
+  .cg-label {
+    text-align: center; font-size: 11.5px; letter-spacing: .26em;
+    text-transform: uppercase; color: var(--ink-faint);
   }
-  .chip:hover { border-color: var(--gold); color: var(--ink); }
-  .chip.active { border-color: var(--gold); color: var(--gold); background: rgba(201,168,106,.08); }
+  .cg-label .cg-note {
+    text-transform: none; letter-spacing: .03em; font-style: italic; color: var(--ink-faint);
+  }
+  .cgroup.spirits .cg-label { color: var(--gold); opacity: .82; }
+  .cgroup.spirits .cg-label .cg-note { color: var(--ink-faint); opacity: 1; }
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; padding: 10px 0 0; }
   .chip.spirit { font-style: italic; }
   .chip.spirit::before { content: "✦ "; color: var(--gold); font-style: normal; font-size: 11px; }
+  #chips-zone:not(.open) .chip.extra { display: none; }
+  #chips-zone:not(.open) .cgroup.later { display: none; }
+  .chips-more { text-align: center; padding: 18px 0 0; }
+  @media (max-width: 640px) {
+    #chips-zone .chip { min-height: 40px; padding: 8px 16px; }
+    .chips-more button { min-height: 44px; }
+  }
+  .chips-more button {
+    background: none; border: none; cursor: pointer; color: var(--ink-faint); font-family: var(--serif);
+    font-size: 12.5px; letter-spacing: .14em; text-transform: uppercase; padding: 8px 10px;
+    border-bottom: 1px solid transparent;
+  }
+  .chips-more button:hover { color: var(--ink-dim); border-bottom-color: var(--ink-dim); }
 
   .epigraph {
     min-height: 84px; display: flex; align-items: center; justify-content: center;
@@ -72,24 +101,29 @@
   .epigraph p { font-size: 18.5px; font-style: italic; color: var(--gold); max-width: 880px; line-height: 1.75; }
   .epigraph p .plain { color: var(--ink-dim); font-style: italic; }
   .epi-link { color: var(--gold); font-style: normal; font-size: 14px; text-decoration: none; border-bottom: 1px dotted var(--gold); white-space: nowrap; }
-  header .sub2 { margin-top: 8px; font-size: 13.5px; letter-spacing: .08em; }
-  header .sub2 a { color: var(--gold); text-decoration: none; border-bottom: 1px dotted var(--gold); padding-bottom: 1px; }
 
-  .eras { display: flex; flex-wrap: wrap; gap: 6px 26px; justify-content: center; padding: 0 0 10px; }
+  .eras { display: flex; flex-wrap: wrap; gap: 6px 22px; justify-content: center; padding: 0 0 10px; }
   .era {
     background: none; border: none; cursor: pointer; font-family: var(--serif);
     font-size: 12px; letter-spacing: .2em; text-transform: uppercase;
-    color: var(--ink-faint); padding: 2px 1px 5px; border-bottom: 1px solid transparent;
-    transition: color .25s ease, border-color .25s ease;
+    color: var(--ink-faint); padding: 8px 2px; border-bottom: 1px solid transparent;
+    transition: color .25s ease, border-color .25s ease; min-height: 40px;
   }
   .era:hover { color: var(--ink); }
   .era.active { color: var(--gold); border-bottom-color: var(--gold); }
 
-  .stage { position: relative; overflow-x: auto; padding-bottom: 8px; }
+  .stage { position: relative; overflow-x: auto; -webkit-overflow-scrolling: touch; padding-bottom: 8px; }
+  @media (max-width: 820px) {
+    .wrap.stage { padding-left: 8px; padding-right: 8px; }   /* let the timeline run nearly edge to edge */
+  }
+  @media (max-width: 950px) and (orientation: landscape) {
+    .hero { padding-top: 28px; }
+    .tl-head { padding-top: 44px; }                          /* sideways phone: get to the lanes sooner */
+  }
   svg { display: block; user-select: none; -webkit-user-select: none; }
   text { font-family: var(--serif); }
 
-  .lane-name { fill: var(--ink); font-size: 17px; letter-spacing: .06em; }
+  .lane-name { fill: var(--ink); font-size: 17px; letter-spacing: .06em; cursor: pointer; }
   .lane-local { fill: var(--ink-faint); font-size: 12px; }
   .tick-label { fill: var(--ink-faint); font-size: 11.5px; }
   .ev-label { fill: var(--ink-dim); font-size: 11.5px; transition: fill .25s ease, opacity .25s ease; }
@@ -110,93 +144,162 @@
     text-align: center; color: var(--gold); opacity: .8; font-style: italic;
     font-size: 12.5px; letter-spacing: .06em; min-height: 22px; padding-top: 2px;
   }
-  .legend { text-align: center; color: var(--ink-faint); font-size: 12.5px; padding: 2px 0 30px; letter-spacing: .05em; }
+  .legend { text-align: center; color: var(--ink-faint); font-size: 12.5px; padding: 2px 16px 10px; letter-spacing: .05em; }
   .legend .lg-gold { color: var(--gold); }
+  @media (max-width: 780px) { .m-hide { display: none; } }
 
-  /* detail panel */
-  #detail { max-width: 980px; margin: 0 auto; padding: 10px 28px 80px; display: none; }
+  /* ---------- detail panel ---------- */
+  #detail { max-width: 980px; margin: 0 auto; padding: 10px 28px 60px; display: none; }
   #detail.open { display: block; animation: rise .45s ease; }
   @keyframes rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
   .d-rule { border: 0; border-top: 1px solid var(--line); margin: 8px 0 34px; }
   .d-country { font-size: 13px; letter-spacing: .2em; text-transform: uppercase; }
-  .d-title { font-size: 30px; font-weight: 400; margin-top: 6px; }
+  .d-title { font-size: 30px; font-weight: 400; margin-top: 6px; line-height: 1.3; }
   .d-local { color: var(--ink-faint); font-size: 17px; margin-left: 12px; display: inline-block; }
   .d-date { color: var(--gold); margin-top: 2px; font-size: 15px; }
-  .d-summary { margin-top: 18px; font-size: 17px; max-width: 760px; }
-  .d-quote { margin: 26px 0 6px; padding-left: 22px; border-left: 2px solid var(--gold); max-width: 720px; }
-  .d-quote .q-orig { font-size: 19px; font-style: italic; color: var(--ink); line-height: 1.8; }
-  .d-quote .q-tr { margin-top: 6px; color: var(--ink-dim); font-size: 15px; }
-  .d-quote .q-loc { margin-top: 4px; color: var(--ink-faint); font-size: 12.5px; }
+  .d-summary { margin-top: 18px; font-size: 17px; max-width: 65ch; }
+  .d-quote { margin: 26px 0 6px; }
   .d-themes { margin-top: 20px; display: flex; gap: 8px; flex-wrap: wrap; }
-  .d-framing { margin-top: 20px; color: var(--ink-dim); font-size: 14.5px; max-width: 760px; }
+  .d-framing { margin-top: 20px; color: var(--ink-dim); font-size: 14.5px; max-width: 65ch; }
   .d-framing b { color: var(--ink); font-weight: 400; font-style: italic; }
   .d-source { margin-top: 22px; color: var(--ink-faint); font-size: 12.5px; }
-  .d-source a { color: var(--gold); text-decoration: none; border-bottom: 1px dotted var(--gold); }
+  .d-source a { border-bottom: 1px dotted var(--gold); }
 
   .d-align { margin-top: 44px; }
   .d-align h3 { font-weight: 400; font-size: 15px; letter-spacing: .18em; text-transform: uppercase; color: var(--gold); }
-  .d-align .align-note { color: var(--ink-dim); font-style: italic; font-size: 14.5px; margin-top: 6px; max-width: 760px; }
+  .d-align .align-note { color: var(--ink-dim); font-style: italic; font-size: 14.5px; margin-top: 6px; max-width: 65ch; }
   .align-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; margin-top: 20px; }
   .align-card {
     background: var(--bg-soft); border: 1px solid var(--line); border-radius: 8px;
     padding: 18px 20px; cursor: pointer; transition: border-color .25s ease, transform .25s ease;
     border-top-width: 3px;
   }
-  .align-card:hover { transform: translateY(-2px); }
+  .align-card:hover { transform: translateY(-2px); border-color: var(--gold); }
   .align-card .ac-country { font-size: 11.5px; letter-spacing: .18em; text-transform: uppercase; }
   .align-card .ac-title { font-size: 17px; margin-top: 6px; }
   .align-card .ac-date { color: var(--gold); font-size: 12.5px; margin-top: 2px; }
   .align-card .ac-sum { color: var(--ink-dim); font-size: 13.5px; margin-top: 10px; line-height: 1.55; }
-
-  footer { text-align: center; color: var(--ink-faint); font-size: 13px; padding: 30px 0 60px; }
-  footer .one-earth { letter-spacing: .3em; text-transform: uppercase; color: var(--ink-dim); margin-bottom: 8px; }
 </style>
 </head>
 <body>
 
-<header class="wrap">
-  <h1>One <span class="accent">Earth</span></h1>
-  <div class="sub">What we teach our children — the events, and the spirits inside them</div>
-  <div class="sub2"><a href="tellings.html">one event, many tellings — read the threads →</a> &nbsp;·&nbsp; <a href="values.html">what the heart is taught →</a> &nbsp;·&nbsp; <a href="figures.html">the shared figures →</a> &nbsp;·&nbsp; <a href="atlas.html">the atlas →</a> &nbsp;·&nbsp; <a href="quiz.html">the taste quiz →</a></div>
-  <div class="countries" id="countryline"></div>
-  <div class="focusbar" id="focusbar"></div>
-</header>
+<header id="sitenav" class="site-nav"></header>
 
-<div class="wrap chips" id="chips"></div>
+<section class="hero">
+  <h1>One <span class="accent">Earth</span></h1>
+  <p class="tagline">The same past, taught very differently to each nation's children.
+    Read it in the textbooks' own words.</p>
+  <div class="statline" id="hero-stat"></div>
+</section>
+
+<section class="duet-wrap" id="duet-wrap" hidden aria-label="One moment, two textbooks">
+  <div class="duet-lede" id="duet-lede"></div>
+  <div class="duet" id="duet"></div>
+  <p class="duet-note" id="duet-note"></p>
+  <div class="duet-actions">
+    <a id="duet-link" href="tellings.html">read every telling of this moment →</a>
+    <button id="duet-cycle" type="button">show me another moment</button>
+  </div>
+</section>
+
+<section class="tl-head" id="timeline">
+  <h2>The world timeline</h2>
+  <p class="tl-sub">Every country a lane, every dot a thing its schools teach — click any dot to read it.</p>
+</section>
+
+<div class="wrap countries" id="countryline"></div>
+<div class="wrap focusbar" id="focusbar"></div>
+
+<div class="wrap" id="chips-zone" hidden>
+  <div id="chips-groups"></div>
+  <div class="chips-more"><button id="chips-toggle" aria-expanded="false" aria-controls="chips-groups"></button></div>
+</div>
+
 <div class="epigraph" id="epigraph"><p class="plain" id="epi-text"></p></div>
 
 <div class="wrap eras" id="eras"></div>
+<div class="rotate-hint">swipe the timeline sideways — or turn your phone for the full sweep of time</div>
 <div class="wrap stage" id="stage"></div>
 <div class="viewinfo" id="viewinfo"></div>
-<div class="legend">● history &nbsp; ○ literature &nbsp; <span class="lg-gold">—</span> the same spirit, or the same moment, in another country’s book · larger = more central · click anything · <span class="lg-gold">drag across the years to zoom</span> · double-click to see all time</div>
+<div class="legend" id="stage-legend" hidden>● history &nbsp; ○ literature &nbsp; <span class="lg-gold">—</span> the same moment, or the same spirit, in another country’s book · larger = more central · click anything<span class="m-hide"> · <span class="lg-gold">drag across the years to zoom</span> · double-click to see all time</span></div>
 
 <div id="detail"></div>
 <div id="tooltip"></div>
 
-<footer>
-  <div class="one-earth">No one country · One earth</div>
-  <div id="footline"></div>
-</footer>
+<footer id="sitefoot" class="site-foot"></footer>
 
-<script src="data.js"></script>
+<script src="data-core.js"></script>
+<script src="site.js"></script>
 <script>
+/* ---------- first paint: nav, footer, hero — no corpus needed ---------- */
 (function () {
-  const D = window.WORLD;
+  const C = window.WORLD_CORE;
+  OneEarth.chrome('timeline',
+    C ? `${C.counts.events.toLocaleString('en-US')} events from the real textbooks of ${C.counts.countries} countries — every one verified against its source.`
+      : 'Events from real textbooks — every one verified against its source.');
+  if (!C) return;
+  const esc = OneEarth.esc;
+  const cinfo = Object.fromEntries(C.countries.map(c => [c.code, c]));
+
+  document.getElementById('hero-stat').innerHTML =
+    `<span class="num">${C.counts.events.toLocaleString('en-US')}</span> events · ` +
+    `<span class="num">${C.counts.quotes.toLocaleString('en-US')}</span> textbook quotes · ` +
+    `<span class="num">${C.counts.countries}</span> countries · <span class="num">${C.counts.threads}</span> shared threads`;
+
+  const F = C.featured || [];
+  if (!F.length) return;
+  const wrap = document.getElementById('duet-wrap');
+  wrap.removeAttribute('hidden');
+  let fi = 0;
+
+  function voiceHTML(e) {
+    const c = cinfo[e.country] || { name: e.country, color: 'var(--gold)' };
+    const q = e.quote || {};
+    const big = q.translation_en || q.text || '';
+    const orig = q.translation_en && q.text && q.text !== q.translation_en ? q.text : '';
+    const src = [e.source.title, e.source.year].filter(Boolean).join(' · ');
+    return `<figure class="voice" style="--vc:${c.color}">
+      <figcaption class="v-head">${esc(c.name)}${c.name_local ? `<span class="v-local">${esc(c.name_local)}</span>` : ''}</figcaption>
+      <blockquote>
+        <p class="v-line" dir="auto">“${esc(big)}”</p>
+        ${orig ? `<p class="v-orig" dir="auto">${esc(orig)}</p>` : ''}
+      </blockquote>
+      <div class="v-src">${esc(e.title.en)} — ${esc(src.length > 130 ? src.slice(0, 128) + '…' : src)}</div>
+    </figure>`;
+  }
+
+  function renderFeatured() {
+    const f = F[fi];
+    document.getElementById('duet-lede').textContent = f.lede;
+    document.getElementById('duet').innerHTML = voiceHTML(f.a) + voiceHTML(f.b);
+    document.getElementById('duet-note').textContent = f.note || '';
+    const link = document.getElementById('duet-link');
+    link.href = 'tellings.html#k=' + encodeURIComponent(f.key);
+    link.textContent = `read all ${f.tellings} tellings of this moment →`;
+  }
+  document.getElementById('duet-cycle').addEventListener('click', () => {
+    fi = (fi + 1) % F.length; renderFeatured();
+  });
+  renderFeatured();
+})();
+
+/* ---------- the timeline: boots when the corpus arrives ---------- */
+OneEarth.boot(document.getElementById('stage'), function initTimeline(WORLD) {
+  const D = WORLD;
   const countries = D.countries;
   const events = D.events;
   const alignKeys = D.alignKeys;
   const byId = Object.fromEntries(events.map(e => [e.id, e]));
   const cinfo = Object.fromEntries(countries.map(c => [c.code, c]));
 
-  const DEFAULT_EPI = 'Hover an age. Click a story. Drag across the years to zoom in. Choose a <i>✦ spirit</i> above to see the same lesson taught across the earth.';
+  document.getElementById('stage-legend').removeAttribute('hidden');
+
+  const DEFAULT_EPI = 'Hover an age. Click a story. Choose a <i>✦ spirit</i> above to see the same lesson taught across the earth.';
 
   document.getElementById('countryline').innerHTML =
     countries.map(c => `<span class="cbtn" data-cc="${c.code}" style="color:${c.color}"><b>${c.name}</b> <span style="opacity:.55">${c.name_local}</span></span>`).join(' &nbsp;·&nbsp; ');
   document.querySelectorAll('#countryline .cbtn').forEach(el =>
     el.addEventListener('click', () => toggleFocus(el.getAttribute('data-cc'))));
-  document.getElementById('footline').textContent =
-    `${events.length.toLocaleString('en-US')} events from the real textbooks of ${countries.length} countries — ` +
-    countries.map(c => c.name).join(', ') + ' — every one verified against its source · See PLAN.md';
 
   /* ---------- time scale ----------
      Piecewise bands (hand-tuned density), including a compressed deep-time
@@ -503,28 +606,120 @@
   }
   function hideTip() { tip.style.display = 'none'; }
 
-  /* ---------- chips: spirits + themes ---------- */
-  const chipsBox = document.getElementById('chips');
+  /* ---------- chips: spirits first, then every thread in its age, earliest → latest ---------- */
+  const chipsZone = document.getElementById('chips-zone');
+  const chipsGroups = document.getElementById('chips-groups');
+  const chipsToggleBtn = document.getElementById('chips-toggle');
   const epi = document.getElementById('epi-text');
   let active = null; // {kind:'spirit'|'theme'|'event', key}
 
   const spiritKeys = alignKeys.filter(k => k.kind === 'spirit');
   const eventKeys = alignKeys.filter(k => k.kind === 'event');
-  const themeSet = [...new Set(events.flatMap(e => e.themes))].sort();
+
+  // a thread's date: the median start of its primary tellings — the earliest
+  // would let one broad survey chapter drag "1453" into the sixth century
+  const primStarts = {};
+  for (const e of events) {
+    const gk = e.alignment && e.alignment.global_key;
+    if (gk) (primStarts[gk] = primStarts[gk] || []).push(e.date.start);
+  }
+  const dateCache = {};
+  function threadDate(key) {
+    if (key in dateCache) return dateCache[key];
+    const a = (primStarts[key] || membersOfKey(key).map(p => p.e.date.start)).slice().sort((x, y) => x - y);
+    return (dateCache[key] = a.length ? a[(a.length - 1) >> 1] : 0);
+  }
+  const byDate = (a, b) => threadDate(a.key) - threadDate(b.key) || a.title.localeCompare(b.title);
+
+  // era buckets cut so the 134 threads land in reasonably even handfuls
+  const CHIP_ERAS = [
+    ['Ancient', 'before 800 BCE', -800],
+    ['Classical', '800 BCE – 500 CE', 500],
+    ['Medieval', '500 – 1450', 1450],
+    ['Early Modern', '1450 – 1800', 1800],
+    ['19th Century', '1800 – 1900', 1900],
+    ['The World Wars', '1900 – 1945', 1945],
+    ['Contemporary', 'since 1945', Infinity],
+  ];
+  const eraIdx = key => CHIP_ERAS.findIndex(era => threadDate(key) < era[2]);
+
+  // lead chips: the widest-taught threads (8+ lanes) cluster in two ages —
+  // keep the top three of each visible; everything else waits behind the toggle
+  const laneSpread = {};
+  for (const k of eventKeys) laneSpread[k.key] = new Set(membersOfKey(k.key).map(p => p.e.country)).size;
+  const wideByEra = {};
+  for (const k of eventKeys) if (laneSpread[k.key] >= 8)
+    (wideByEra[eraIdx(k.key)] = wideByEra[eraIdx(k.key)] || []).push(k);
+  const eraWeight = i => wideByEra[i].reduce((s, k) => s + laneSpread[k.key], 0);
+  const leadSet = new Set();
+  Object.keys(wideByEra)
+    .sort((a, b) => wideByEra[b].length - wideByEra[a].length || eraWeight(b) - eraWeight(a))
+    .slice(0, 2)
+    .forEach(i => wideByEra[i].slice()
+      .sort((a, b) => laneSpread[b.key] - laneSpread[a.key] || byDate(a, b))
+      .slice(0, 3).forEach(k => leadSet.add(k.key)));
 
   const chipIndex = [];
-  function addChip(label, cls, data) {
+  function addChip(label, cls, data, box) {
     const b = document.createElement('button');
     b.className = 'chip ' + cls;
     b.textContent = label;
     b.addEventListener('click', () => toggle(data, b));
-    chipsBox.appendChild(b);
+    box.appendChild(b);
     chipIndex.push({ btn: b, data });
     return b;
   }
-  for (const k of spiritKeys) addChip(k.title.toLowerCase(), 'spirit', { kind: 'spirit', key: k.key, note: k.note });
-  for (const k of eventKeys) addChip(k.title, 'spirit', { kind: 'event', key: k.key, note: k.note });
-  for (const t of themeSet) addChip(t.replace(/-/g, ' '), '', { kind: 'theme', key: t });
+  function addGroup(label, note, cls) {
+    const g = document.createElement('div');
+    g.className = 'cgroup' + (cls ? ' ' + cls : '');
+    const h = document.createElement('div');
+    h.className = 'cg-label';
+    h.textContent = label;
+    if (note) {
+      const n = document.createElement('span');
+      n.className = 'cg-note';
+      n.textContent = ' ' + note;
+      h.appendChild(n);
+    }
+    g.appendChild(h);
+    const box = document.createElement('div');
+    box.className = 'chips';
+    g.appendChild(box);
+    chipsGroups.appendChild(g);
+    return box;
+  }
+
+  // the spirits are values, not moments — their own small shelf
+  const spiritBox = addGroup('Spirits', '— what the heart is taught', 'spirits');
+  for (const k of spiritKeys.slice().sort(byDate))
+    addChip(k.title.toLowerCase(), 'spirit', { kind: 'spirit', key: k.key, note: k.note }, spiritBox);
+
+  // one group per age; groups with no lead chip appear only when expanded
+  CHIP_ERAS.forEach(([name, range], i) => {
+    const ks = eventKeys.filter(k => eraIdx(k.key) === i).sort(byDate);
+    if (!ks.length) return;
+    const hasLead = ks.some(k => leadSet.has(k.key));
+    const box = addGroup(`${name} · ${range}`, '', hasLead ? '' : 'later');
+    for (const k of ks)
+      addChip(k.title, leadSet.has(k.key) ? '' : 'extra', { kind: 'event', key: k.key, note: k.note }, box);
+  });
+
+  // themes: the recurring words, most-taught first
+  const themeFreq = {};
+  for (const e of events) for (const t of e.themes) themeFreq[t] = (themeFreq[t] || 0) + 1;
+  const themeSet = Object.keys(themeFreq).sort((a, b) => themeFreq[b] - themeFreq[a] || a.localeCompare(b));
+  const themeBox = addGroup('Themes', '— what the books keep returning to, most-taught first', 'later');
+  for (const t of themeSet) addChip(t.replace(/-/g, ' '), '', { kind: 'theme', key: t }, themeBox);
+
+  const wallLabel = `all ${eventKeys.length} threads & ${themeSet.length} themes ▾`;
+  chipsToggleBtn.textContent = wallLabel;
+  function setWall(open) {
+    chipsZone.classList.toggle('open', open);
+    chipsToggleBtn.setAttribute('aria-expanded', String(open));
+    chipsToggleBtn.textContent = open ? 'fewer threads ▴' : wallLabel;
+  }
+  chipsToggleBtn.addEventListener('click', () => setWall(!chipsZone.classList.contains('open')));
+  chipsZone.removeAttribute('hidden');
 
   function toggle(data, btn) {
     const was = btn.classList.contains('active');
@@ -553,7 +748,7 @@
   }
   function renderFocusbar() {
     const bar = document.getElementById('focusbar');
-    if (!focus) { bar.className = 'focusbar'; bar.innerHTML = ''; return; }
+    if (!focus) { bar.className = 'wrap focusbar'; bar.innerHTML = ''; return; }
     const c = cinfo[focus.c];
     const own = events.filter(e => isOwn(e, focus.c)).length;
     const observers = {};
@@ -567,7 +762,7 @@
     }
     html += `<button class="f-x" title="close">✕</button>`;
     html += `<span class="f-note">the gaze index is computed from names, places and shared threads — navigation, not extraction</span>`;
-    bar.innerHTML = html; bar.className = 'focusbar open';
+    bar.innerHTML = html; bar.className = 'wrap focusbar open';
     bar.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => {
       focus.mode = (focus.mode === b.getAttribute('data-m')) ? 'all' : b.getAttribute('data-m');
       focus.by = null; renderFocusbar(); applyState();
@@ -761,7 +956,7 @@
       <div class="d-date">${e.date.display || fmtYear(e.date.start)}</div>
       <p class="d-summary">${e.summary_as_taught}</p>`;
     if (e.quote) {
-      html += `<div class="d-quote"><div class="q-orig" dir="auto">${e.quote.text}</div>`;
+      html += `<div class="d-quote quote"><div class="q-orig" dir="auto">${e.quote.text}</div>`;
       if (e.quote.translation_en) html += `<div class="q-tr">${e.quote.translation_en}</div>`;
       if (e.quote.locator) html += `<div class="q-loc">${e.quote.locator}</div>`;
       html += `</div>`;
@@ -783,7 +978,7 @@
         if (keyInfo) html += `<p class="align-note">${keyInfo.note} <a class="epi-link" href="tellings.html#k=${encodeURIComponent(gk)}">read all ${others.length + 1} tellings side by side →</a></p>`;
         html += `<div class="align-grid">` + others.map(o => {
           const oc = cinfo[o.country];
-          return `<div class="align-card" style="border-top-color:${oc.color}" data-id="${o.id}">
+          return `<div class="align-card" style="border-top-color:${oc.color}" data-id="${o.id}" role="button" tabindex="0">
             <div class="ac-country" style="color:${oc.color}">${oc.name}</div>
             <div class="ac-title">${o.title.en}</div>
             <div class="ac-date">${o.date.display || fmtYear(o.date.start)}</div>
@@ -794,8 +989,11 @@
     }
     detail.innerHTML = html;
     detail.className = 'open';
-    detail.querySelectorAll('.align-card').forEach(card =>
-      card.addEventListener('click', () => openDetail(card.getAttribute('data-id'), false)));
+    detail.querySelectorAll('.align-card').forEach(card => {
+      const open = () => openDetail(card.getAttribute('data-id'), false);
+      card.addEventListener('click', open);
+      card.addEventListener('keydown', ev => { if (ev.key === 'Enter' || ev.key === ' ') { ev.preventDefault(); open(); } });
+    });
     if (scroll) detail.scrollIntoView({ behavior: 'smooth', block: 'start' });
   }
 
@@ -810,7 +1008,11 @@
   const wantKey = params.get('k') || params.get('t');
   if (wantKey) {
     const found = chipIndex.find(c => c.data.key === wantKey);
-    if (found) toggle(found.data, found.btn);
+    if (found) {
+      const grp = found.btn.closest('.cgroup');
+      if (found.btn.classList.contains('extra') || (grp && grp.classList.contains('later'))) setWall(true);
+      toggle(found.data, found.btn);
+    }
   }
   const wantC = params.get('c');
   if (wantC && cinfo[wantC]) {
@@ -821,8 +1023,9 @@
     applyState();
   }
   const wantE = params.get('e');
-  if (wantE && byId[wantE]) openDetail(wantE, false);
-})();
+  if (wantE && byId[wantE]) openDetail(wantE, true);
+  else if (wantKey || wantC) document.getElementById('timeline').scrollIntoView({ block: 'start' });
+});
 </script>
 </body>
 </html>

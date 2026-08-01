@@ -3,46 +3,32 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>One Earth — the world as thirteen textbooks draw it</title>
+<title>One Earth — the world as the textbooks draw it</title>
+<meta name="description" content="A world map with no basemap: every dot is a place where a taught event happened, colored by the country whose textbook teaches it. The continents emerge from the curricula themselves.">
+<meta property="og:title" content="One Earth — the world as the textbooks draw it">
+<meta property="og:description" content="No basemap — the continents emerge from thousands of taught places, each dot colored by the country whose schoolbook teaches it.">
+<meta property="og:type" content="website">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="site.css">
 <style>
-  :root {
-    --bg: #121110;
-    --bg-soft: #1a1816;
-    --ink: #e9e2d4;
-    --ink-dim: #9b9183;
-    --ink-faint: #5e574d;
-    --gold: #c9a86a;
-    --line: #2c2925;
-    --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
-  }
-  * { box-sizing: border-box; margin: 0; padding: 0; }
-  body { background: var(--bg); color: var(--ink); font-family: var(--serif); line-height: 1.65; }
-  a { color: var(--gold); text-decoration: none; }
-
-  .top {
-    max-width: 1200px; margin: 0 auto; padding: 34px 28px 0;
-    display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 8px;
-    font-size: 13px; letter-spacing: .18em; text-transform: uppercase; color: var(--ink-dim);
-  }
-  .top .mark b { color: var(--ink); font-weight: 400; }
-  .top .mark .accent { color: var(--gold); }
-  .top nav a { border-bottom: 1px dotted var(--gold); padding-bottom: 1px; margin-left: 18px; }
-
   main { max-width: 1200px; margin: 0 auto; padding: 40px 28px 90px; }
-  h1 { text-align: center; font-size: 34px; font-weight: 400; line-height: 1.3; }
+  h1 { text-align: center; font-size: clamp(28px, 5vw, 34px); font-weight: 400; line-height: 1.3; }
   .sub { text-align: center; font-style: italic; color: var(--ink-dim); font-size: 16.5px; max-width: 760px; margin: 14px auto 0; line-height: 1.8; }
   .statline { text-align: center; color: var(--ink-faint); font-size: 13px; margin-top: 10px; letter-spacing: .05em; }
 
-  .legend { display: flex; flex-wrap: wrap; gap: 8px 18px; justify-content: center; margin: 26px 0 8px; }
+  .legend { display: flex; flex-wrap: wrap; gap: 2px 10px; justify-content: center; margin: 22px 0 8px; }
   .legend button {
     background: none; border: none; color: var(--ink-dim); font-family: var(--serif); font-size: 13.5px;
-    cursor: pointer; padding: 3px 6px; letter-spacing: .04em; opacity: .95;
+    cursor: pointer; padding: 8px 8px; letter-spacing: .04em; opacity: .95; min-height: 40px;
   }
+  .legend button:hover { color: var(--ink); }
   .legend button i { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 6px; vertical-align: baseline; }
   .legend button.dim { opacity: .3; }
+  .legend-hint { text-align: center; color: var(--ink-faint); font-size: 12px; font-style: italic; margin-bottom: 4px; }
 
-  #mapwrap { position: relative; overflow-x: auto; }
-  svg { display: block; margin: 0 auto; }
+  #mapwrap { position: relative; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  @media (max-width: 820px) { #mapwrap { margin: 0 -16px; } }  /* near edge-to-edge panning on phones */
+  #mapwrap svg { display: block; margin: 0 auto; width: 100%; min-width: 760px; height: auto; }
   .graticule { stroke: var(--line); stroke-width: .5; fill: none; }
   .dot { cursor: pointer; }
   .dot:hover { stroke: var(--ink); stroke-width: 1; }
@@ -54,24 +40,17 @@
   #panel.on { display: block; }
   #panel h2 { font-weight: 400; font-size: 22px; }
   #panel .p-meta { color: var(--ink-faint); font-size: 12.5px; margin-top: 2px; letter-spacing: .04em; }
+  #panel .p-meta a { border-bottom: 1px dotted var(--gold); }
   #panel .p-names { color: var(--ink-dim); font-size: 14px; font-style: italic; margin-top: 6px; }
   #panel .p-lane { margin-top: 12px; }
   #panel .p-lane .cc { font-size: 11.5px; letter-spacing: .18em; }
-  #panel .p-lane a { color: var(--ink-dim); border-bottom: 1px dotted var(--ink-faint); margin-right: 10px; font-size: 13.5px; }
+  #panel .p-lane a { color: var(--ink-dim); border-bottom: 1px dotted var(--ink-faint); margin-right: 10px; font-size: 13.5px; line-height: 2; display: inline-block; }
   #panel .p-lane a:hover { color: var(--gold); border-bottom-color: var(--gold); }
-
-  footer { text-align: center; color: var(--ink-faint); font-size: 13px; padding: 10px 0 60px; }
-  footer .one-earth { letter-spacing: .3em; text-transform: uppercase; color: var(--ink-dim); margin-bottom: 8px; }
 </style>
 </head>
 <body>
 
-<div class="top">
-  <div class="mark"><b>One <span class="accent">Earth</span></b> · atlas</div>
-  <nav>
-    <a href="index.html">timeline</a><a href="tellings.html">tellings</a><a href="values.html">values</a><a href="figures.html">figures</a>
-  </nav>
-</div>
+<header id="sitenav" class="site-nav"></header>
 
 <main>
   <h1>The world as the textbooks draw it</h1>
@@ -79,24 +58,26 @@
     whose book teaches it. The continents emerge from the curricula themselves: each lane's history
     clusters on its homeland, and the places everyone teaches glow where the dots overlap.</p>
   <div class="statline" id="stat"></div>
-  <div class="legend" id="legend"></div>
-  <div id="mapwrap"></div>
-  <div id="panel"></div>
+  <div id="content">
+    <div class="legend" id="legend"></div>
+    <div class="legend-hint" id="legend-hint" hidden>click a country to hide or show its dots · click any dot to see what is taught there</div>
+    <div class="rotate-hint">swipe the map sideways — or turn your phone for the whole world at once</div>
+    <div id="mapwrap"></div>
+    <div id="panel"></div>
+  </div>
 </main>
 
-<footer>
-  <div class="one-earth">No one country · One earth</div>
-  <div>Coordinates verified against Wikidata where the place is taught by two or more countries; model-proposed elsewhere.</div>
-</footer>
+<footer id="sitefoot" class="site-foot"></footer>
 
-<script src="data.js"></script>
+<script src="data-core.js"></script>
+<script src="site.js"></script>
 <script>
-(function () {
-  const D = window.WORLD;
+OneEarth.chrome('atlas', 'Coordinates verified against Wikidata where the place is taught by two or more countries; model-proposed elsewhere.');
+OneEarth.boot(document.getElementById('content'), function (D) {
   const places = ((D.mined && D.mined.places) || []).filter(p => p.lat != null);
   const cinfo = Object.fromEntries(D.countries.map(c => [c.code, c]));
   const evById = Object.fromEntries(D.events.map(e => [e.id, e]));
-  const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  const esc = OneEarth.esc;
 
   const W = 1140, H = 600, PAD = 10;
   const px = lon => PAD + (lon + 180) / 360 * (W - 2 * PAD);
@@ -123,7 +104,7 @@
     for (let lat = -60; lat <= 75; lat += 30) grat.push(`<line class="graticule" x1="${px(-180)}" y1="${py(lat)}" x2="${px(180)}" y2="${py(lat)}"/>`);
     grat.push(`<line class="graticule" x1="${px(-180)}" y1="${py(0)}" x2="${px(180)}" y2="${py(0)}" style="stroke:#3a352e"/>`);
 
-    const svg = `<svg viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="World map of taught events">
+    const svg = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="World map of taught events">
       ${grat.join('')}
       ${dots.map((d, i) => {
         const r = Math.min(9, 2.2 + Math.sqrt(d.n) * 1.4);
@@ -164,20 +145,22 @@
 
   const legend = document.getElementById('legend');
   legend.innerHTML = D.countries.map(c =>
-    `<button data-cc="${esc(c.code)}"><i style="background:${c.color}"></i>${esc(c.name)}</button>`).join('');
+    `<button data-cc="${esc(c.code)}" aria-pressed="false"><i style="background:${c.color}"></i>${esc(c.name)}</button>`).join('');
   legend.querySelectorAll('button').forEach(b => b.onclick = () => {
     const cc = b.dataset.cc;
     if (hidden.has(cc)) hidden.delete(cc); else hidden.add(cc);
     b.classList.toggle('dim', hidden.has(cc));
+    b.setAttribute('aria-pressed', String(hidden.has(cc)));
     render();
   });
+  document.getElementById('legend-hint').removeAttribute('hidden');
 
   if (!places.length) {
     statEl.textContent = 'The places registry has not been built yet — run scripts/consolidate_mined.py --build then scripts/build_viz_data.py.';
   } else {
     render();
   }
-})();
+});
 </script>
 </body>
 </html>

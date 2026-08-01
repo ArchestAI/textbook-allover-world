@@ -4,32 +4,15 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>One Earth — where was your heart schooled?</title>
+<meta name="description" content="A taste quiz played with real textbook lines: choose which telling moves you, and the schoolbooks of thirteen countries guess where your heart was schooled.">
+<meta property="og:title" content="One Earth — where was your heart schooled?">
+<meta property="og:description" content="No names, no dates — just which telling moves you. Ten choices, then the world's textbooks guess your classroom.">
+<meta property="og:type" content="website">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="site.css">
 <style>
-  :root {
-    --bg: #121110;
-    --bg-soft: #1a1816;
-    --ink: #e9e2d4;
-    --ink-dim: #9b9183;
-    --ink-faint: #5e574d;
-    --gold: #c9a86a;
-    --line: #2c2925;
-    --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
-  }
-  * { box-sizing: border-box; margin: 0; padding: 0; }
-  body { background: var(--bg); color: var(--ink); font-family: var(--serif); line-height: 1.65; }
-  a { color: var(--gold); text-decoration: none; }
-
-  .top {
-    max-width: 900px; margin: 0 auto; padding: 34px 28px 0;
-    display: flex; justify-content: space-between; align-items: baseline;
-    font-size: 13px; letter-spacing: .18em; text-transform: uppercase; color: var(--ink-dim);
-  }
-  .top .mark b { color: var(--ink); font-weight: 400; }
-  .top .mark .accent { color: var(--gold); }
-  .top a { border-bottom: 1px dotted var(--gold); padding-bottom: 1px; }
-
   main { max-width: 880px; margin: 0 auto; padding: 46px 28px 90px; }
-  h1 { text-align: center; font-size: 36px; font-weight: 400; line-height: 1.25; }
+  h1 { text-align: center; font-size: clamp(28px, 5vw, 36px); font-weight: 400; line-height: 1.25; }
   .sub { text-align: center; font-style: italic; color: var(--ink-dim); font-size: 16.5px; max-width: 640px; margin: 14px auto 0; }
 
   .progress { margin: 38px auto 6px; max-width: 560px; display: flex; align-items: center; gap: 14px; }
@@ -53,13 +36,13 @@
   .pass {
     background: none; border: none; cursor: pointer; font-family: var(--serif);
     color: var(--ink-faint); font-size: 13px; letter-spacing: .14em; text-transform: uppercase;
-    border-bottom: 1px solid transparent; padding-bottom: 2px;
+    border-bottom: 1px solid transparent; padding: 10px 6px; min-height: 40px;
   }
   .pass:hover { color: var(--ink-dim); border-bottom-color: var(--ink-dim); }
 
   /* result */
   .verdict-kicker { text-align: center; font-size: 12.5px; letter-spacing: .24em; text-transform: uppercase; color: var(--gold); margin-top: 40px; }
-  .verdict { text-align: center; font-size: 44px; font-weight: 400; margin-top: 10px; }
+  .verdict { text-align: center; font-size: clamp(32px, 6vw, 44px); font-weight: 400; margin-top: 10px; }
   .verdict .local { color: var(--ink-faint); font-size: 22px; margin-left: 14px; }
   .kinship { max-width: 540px; margin: 30px auto 0; }
   .k-row { display: flex; align-items: center; gap: 12px; margin-top: 10px; }
@@ -78,42 +61,37 @@
   .src .q { font-style: italic; color: var(--ink); }
   .src .who { color: var(--ink-faint); font-size: 13px; }
   .src .who b { font-weight: 400; }
+  .src .who a { border-bottom: 1px dotted var(--gold); }
   .again-row { text-align: center; margin-top: 54px; }
   .again {
     background: transparent; border: 1px solid var(--line); border-radius: 999px;
     color: var(--ink-dim); font-family: var(--serif); font-size: 14px; letter-spacing: .06em;
-    padding: 9px 24px; cursor: pointer; transition: all .25s ease;
+    padding: 11px 24px; cursor: pointer; transition: all .25s ease; min-height: 42px;
   }
   .again:hover { border-color: var(--gold); color: var(--gold); }
   .disclaim { text-align: center; color: var(--ink-faint); font-size: 13px; font-style: italic; margin-top: 34px; }
-
-  footer { text-align: center; color: var(--ink-faint); font-size: 13px; padding: 10px 0 60px; }
-  footer .one-earth { letter-spacing: .3em; text-transform: uppercase; color: var(--ink-dim); margin-bottom: 8px; }
 </style>
 </head>
 <body>
 
-<div class="top">
-  <div class="mark"><b>One <span class="accent">Earth</span></b> · the taste quiz</div>
-  <div><a href="index.html">← the timeline</a> &nbsp;·&nbsp; <a href="tellings.html">the tellings</a></div>
-</div>
+<header id="sitenav" class="site-nav"></header>
 
 <main id="main"></main>
 
-<footer>
-  <div class="one-earth">No one country · One earth</div>
-  <div>Scored against what <span id="nlanes">9</span> countries' real textbooks emphasize — nothing more scientific than that, nothing less real either.</div>
-</footer>
+<footer id="sitefoot" class="site-foot"></footer>
 
-<script src="data.js"></script>
+<script src="data-core.js"></script>
+<script src="site.js"></script>
 <script>
-(function () {
-  const D = window.WORLD;
+OneEarth.chrome('quiz', 'Scored against what the countries&rsquo; real textbooks emphasize — nothing more scientific than that, nothing less real either.');
+OneEarth.boot(document.getElementById('main'), function (D) {
   const countries = D.countries;
   const events = D.events;
   const cinfo = Object.fromEntries(countries.map(c => [c.code, c]));
   const main = document.getElementById('main');
-  const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  const esc = OneEarth.esc;
+
+  OneEarth.chrome('quiz', `Scored against what ${countries.length} countries&rsquo; real textbooks emphasize — nothing more scientific than that, nothing less real either.`);
 
   /* ---------- the taught-spirit profiles ----------
      P(c,t): share of country c's emphasis-weighted theme mass on theme t.
@@ -137,8 +115,6 @@
     countries.forEach((c, i) => Z[t][c.code] = (shares[i] - mu) / sd);
   }
   const distinct = t => Math.max(...countries.map(c => Math.abs(Z[t][c.code]))) >= 0.9;
-
-  document.getElementById('nlanes').textContent = countries.length;
 
   /* the taught spirits, in the vocabulary's own words (schema/themes.md) */
   const SPIRIT = {
@@ -314,7 +290,7 @@
       answer(q, pick[0], pick[1]);
     }
   }
-})();
+});
 </script>
 </body>
 </html>

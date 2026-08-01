@@ -3,45 +3,30 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>One Earth — the same faces in nine mirrors</title>
+<title>One Earth — the same faces, in many mirrors</title>
+<meta name="description" content="Every person, people and power named by thirteen countries' history curricula, resolved across languages and scripts — the same faces, under every name a classroom gives them.">
+<meta property="og:title" content="One Earth — the same faces, in many mirrors">
+<meta property="og:description" content="Muhammad, Mussolini, Columbus — the figures whole classrooms share, shown under every name each country's textbook gives them.">
+<meta property="og:type" content="website">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="site.css">
 <style>
-  :root {
-    --bg: #121110;
-    --bg-soft: #1a1816;
-    --ink: #e9e2d4;
-    --ink-dim: #9b9183;
-    --ink-faint: #5e574d;
-    --gold: #c9a86a;
-    --line: #2c2925;
-    --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
-  }
-  * { box-sizing: border-box; margin: 0; padding: 0; }
-  body { background: var(--bg); color: var(--ink); font-family: var(--serif); line-height: 1.65; }
-  a { color: var(--gold); text-decoration: none; }
-
-  .top {
-    max-width: 980px; margin: 0 auto; padding: 34px 28px 0;
-    display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 8px;
-    font-size: 13px; letter-spacing: .18em; text-transform: uppercase; color: var(--ink-dim);
-  }
-  .top .mark b { color: var(--ink); font-weight: 400; }
-  .top .mark .accent { color: var(--gold); }
-  .top nav a { border-bottom: 1px dotted var(--gold); padding-bottom: 1px; margin-left: 18px; }
-
   main { max-width: 980px; margin: 0 auto; padding: 44px 28px 90px; }
-  h1 { text-align: center; font-size: 36px; font-weight: 400; line-height: 1.3; }
+  h1 { text-align: center; font-size: clamp(28px, 5vw, 36px); font-weight: 400; line-height: 1.3; }
   .sub { text-align: center; font-style: italic; color: var(--ink-dim); font-size: 17px; max-width: 740px; margin: 16px auto 0; line-height: 1.8; }
   .statline { text-align: center; color: var(--ink-faint); font-size: 13px; margin-top: 12px; letter-spacing: .05em; }
 
   .controls { display: flex; flex-wrap: wrap; gap: 10px 16px; justify-content: center; margin-top: 30px; align-items: center; }
   .controls button {
     background: none; border: 1px solid var(--line); border-radius: 20px; color: var(--ink-dim);
-    font-family: var(--serif); font-size: 13px; padding: 5px 14px; cursor: pointer; letter-spacing: .08em;
+    font-family: var(--serif); font-size: 13px; padding: 8px 14px; cursor: pointer; letter-spacing: .08em;
+    min-height: 40px; transition: all .2s ease;
   }
+  .controls button:hover { border-color: var(--gold); color: var(--ink); }
   .controls button.on { border-color: var(--gold); color: var(--gold); }
   .controls input {
     background: var(--bg-soft); border: 1px solid var(--line); border-radius: 20px; color: var(--ink);
-    font-family: var(--serif); font-size: 14px; padding: 6px 16px; width: 220px; outline: none;
+    font-family: var(--serif); font-size: 14px; padding: 8px 16px; width: 220px; outline: none; min-height: 40px;
   }
   .controls input:focus { border-color: var(--gold); }
 
@@ -70,56 +55,56 @@
   .form-row .evs a:hover { color: var(--gold); border-bottom-color: var(--gold); }
 
   .more { text-align: center; margin-top: 34px; }
-  .more button { background: none; border: 1px solid var(--line); border-radius: 20px; color: var(--ink-dim); font-family: var(--serif); font-size: 14px; padding: 8px 26px; cursor: pointer; }
+  .more button { background: none; border: 1px solid var(--line); border-radius: 20px; color: var(--ink-dim); font-family: var(--serif); font-size: 14px; padding: 10px 26px; cursor: pointer; min-height: 42px; }
   .more button:hover { border-color: var(--gold); color: var(--gold); }
-
-  footer { text-align: center; color: var(--ink-faint); font-size: 13px; padding: 10px 0 60px; }
-  footer .one-earth { letter-spacing: .3em; text-transform: uppercase; color: var(--ink-dim); margin-bottom: 8px; }
 </style>
 </head>
 <body>
 
-<div class="top">
-  <div class="mark"><b>One <span class="accent">Earth</span></b> · figures</div>
-  <nav>
-    <a href="index.html">timeline</a><a href="tellings.html">tellings</a><a href="values.html">values</a><a href="atlas.html">atlas</a>
-  </nav>
-</div>
+<header id="sitenav" class="site-nav"></header>
 
 <main>
-  <h1>The same faces, in nine mirrors</h1>
-  <p class="sub">Every person, people, and power named by the nine curricula, resolved across
+  <h1 id="title-line">The same faces, in many mirrors</h1>
+  <p class="sub" id="lede">Every person, people, and power named by the curricula, resolved across
     languages and scripts — and shown under every name a classroom gives them.
     Nobody agreed on this list; it emerged from what each country chooses to teach.</p>
   <div class="statline" id="stat"></div>
-
-  <div class="controls">
-    <button data-kind="person" class="on">people</button>
-    <button data-kind="state">states &amp; empires</button>
-    <button data-kind="people">peoples</button>
-    <button data-kind="org">institutions</button>
-    <button data-kind="all">everything</button>
-    <input id="q" type="search" placeholder="search a name…">
-  </div>
-
-  <div class="wall" id="wall"></div>
-  <div class="list" id="list"></div>
-  <div class="more" id="more"></div>
+  <div id="content"></div>
 </main>
 
-<footer>
-  <div class="one-earth">No one country · One earth</div>
-  <div>Derived from the verified corpus — names normalized by machine, cross-lane identities checked against Wikidata.</div>
-</footer>
+<footer id="sitefoot" class="site-foot"></footer>
 
-<script src="data.js"></script>
+<script src="data-core.js"></script>
+<script src="site.js"></script>
 <script>
-(function () {
-  const D = window.WORLD;
+OneEarth.chrome('figures', 'Derived from the verified corpus — names normalized by machine, cross-lane identities checked against Wikidata.');
+OneEarth.boot(document.getElementById('content'), function (D) {
   const figures = (D.mined && D.mined.figures) || [];
   const cinfo = Object.fromEntries(D.countries.map(c => [c.code, c]));
   const events = Object.fromEntries(D.events.map(e => [e.id, e]));
-  const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  const esc = OneEarth.esc;
+
+  const WORDS = { 9: 'nine', 10: 'ten', 11: 'eleven', 12: 'twelve', 13: 'thirteen', 14: 'fourteen', 15: 'fifteen' };
+  const nWord = WORDS[D.countries.length] || String(D.countries.length);
+  document.getElementById('title-line').textContent = `The same faces, in ${nWord} mirrors`;
+  document.title = `One Earth — the same faces, in ${nWord} mirrors`;
+  document.getElementById('lede').textContent =
+    `Every person, people, and power named by the ${nWord} curricula, resolved across languages and scripts — ` +
+    'and shown under every name a classroom gives them. Nobody agreed on this list; it emerged from what each country chooses to teach.';
+
+  const content = document.getElementById('content');
+  content.innerHTML = `
+    <div class="controls">
+      <button data-kind="person" class="on">people</button>
+      <button data-kind="state">states &amp; empires</button>
+      <button data-kind="people">peoples</button>
+      <button data-kind="org">institutions</button>
+      <button data-kind="all">everything</button>
+      <input id="q" type="search" placeholder="search a name…" aria-label="Search a name">
+    </div>
+    <div class="wall" id="wall"></div>
+    <div class="list" id="list"></div>
+    <div class="more" id="more"></div>`;
 
   const KIND_GROUPS = {
     person: f => f.kind === 'person' || f.kind === 'deity',
@@ -162,6 +147,13 @@
     const multi = pool.filter(f => f.lanes >= 2);
     statEl.textContent = `${multi.length} ${kind === 'all' ? 'names' : kind === 'person' ? 'people' : kind} taught in more than one country · ${pool.length} shown in total`;
 
+    if (!pool.length) {
+      wallEl.innerHTML = '';
+      listEl.innerHTML = `<p class="empty-note">No name in the registry matches “${esc(query)}” — try a shorter spelling, or another alphabet's form of the name.</p>`;
+      moreEl.innerHTML = '';
+      return;
+    }
+
     // wall: the most shared (>= 4 lanes)
     const wallFigs = pool.filter(f => f.lanes >= 4);
     wallEl.innerHTML = wallFigs.length ? `
@@ -182,7 +174,7 @@
           ${D.countries.filter(c => f.events[c.code]).map(c => `
             <div class="form-row">
               <span class="cc" style="color:${c.color}">${esc(c.code)}</span>
-              <span class="sf">${esc((f.surface_forms[c.code] || []).join(' · '))}</span>
+              <span class="sf" dir="auto">${esc((f.surface_forms[c.code] || []).join(' · '))}</span>
               <span class="evs">${evLinks(f, c.code)}</span>
             </div>`).join('')}
         </div>
@@ -202,8 +194,8 @@
     });
   }
 
-  document.querySelectorAll('.controls button').forEach(b => b.onclick = () => {
-    document.querySelectorAll('.controls button').forEach(x => x.classList.remove('on'));
+  content.querySelectorAll('.controls button').forEach(b => b.onclick = () => {
+    content.querySelectorAll('.controls button').forEach(x => x.classList.remove('on'));
     b.classList.add('on');
     kind = b.dataset.kind; shown = 40; render();
     window.scrollTo({ top: 0 });
@@ -211,11 +203,11 @@
   document.getElementById('q').oninput = e => { query = e.target.value.trim(); shown = 40; render(); };
 
   if (!figures.length) {
-    listEl.innerHTML = '<p class="sub">The figures registry has not been built yet — run scripts/consolidate_mined.py --build then scripts/build_viz_data.py.</p>';
+    listEl.innerHTML = '<p class="empty-note">The figures registry has not been built yet — run scripts/consolidate_mined.py --build then scripts/build_viz_data.py.</p>';
   } else {
     render();
   }
-})();
+});
 </script>
 </body>
 </html>
