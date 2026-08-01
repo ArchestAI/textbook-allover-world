@@ -1,0 +1,695 @@
+{
+ "kind": "align",
+ "keys": [
+  {
+   "key": "wwii",
+   "title": "La Segunda Guerra Mundial",
+   "note": "El acontecimiento compartido más difícil. Japón enseña la derrota y la bomba; Grecia enseña el 'Ohi' y el hambre; México enseña un pequeño y orgulloso escuadrón. La misma guerra, tres capítulos casi sin puntos de contacto. Los libros chinos añaden un cuarto marco —y un reloj que empieza en Asia: el 7 de julio de 1937 se señala como el estallido de la guerra en Asia, años antes del 1939 europeo."
+  },
+  {
+   "key": "fall-of-constantinople",
+   "title": "La caída de Constantinopla, 1453",
+   "note": "Grecia: catástrofe y martirio. Turquía: gloriosa conquista fundacional —un mismo día, dos festividades sagradas opuestas. Japón enseña 'una ciudad de muchos nombres'; Irán la marca como el cierre de la Edad Media europea. Rusia enseña las secuelas como herencia: una sobrina Paleóloga llevada a Moscú, y con ella el águila. Cinco relatos."
+  },
+  {
+   "key": "conquest-of-mexico",
+   "title": "La conquista del Imperio azteca, 1519-21",
+   "note": "México: catástrofe y nacimiento de la nación mestiza, Cuauhtémoc como héroe. El relato español —una narrativa de expansión— se sumará cuando se extraigan los libros de texto de España."
+  },
+  {
+   "key": "harappan-civilisation",
+   "title": "La civilización harapa o del valle del Indo",
+   "note": "India la enseña como la apertura de su historia nacional (NCERT, Tema Uno) —una civilización de constructores sin reyes con nombre. Alineación futura: Pakistán enseña las mismas ciudades como SU origen; los libros iraquíes y del Golfo la conocen desde la orilla mesopotámica como Meluhha."
+  },
+  {
+   "key": "honored-sacrifice",
+   "title": "La muerte honrada en obediencia al deber",
+   "note": "Termópilas (GR, 480 a. C.) · Sócrates y la cicuta (GR, 399 a. C.) · los 47 rōnin (JP, 1703) · los Niños Héroes (MX, 1847). Tres continentes, veintidós siglos, una sola lección: hay cosas que valen más que la vida."
+  },
+  {
+   "key": "national-liberation",
+   "title": "El levantamiento contra un poder extranjero, guiado por mártires",
+   "note": "Grecia 1821 y México 1810 —una década de diferencia, el mismo arco: sacerdotes o caudillos que mueren antes de la victoria, mujeres en el relato fundacional, la liberación como cumpleaños de la nación."
+  },
+  {
+   "key": "cyprus-divide",
+   "title": "Chipre, 1571-1974: conquista, división y 1974",
+   "note": "El Tarih 10 turco enseña 1571 como conquista protectora y 1974 como la 'Operación de Paz' que aseguró el derecho a vivir de los turcochipriotas; el Γ΄ Λυκείου griego enseña ese mismo 1974 como invasión y herida nacional. Una sola isla, dos duelos vivos —mostrados uno junto al otro, sin arbitraje."
+  },
+  {
+   "key": "wwi",
+   "title": "La Primera Guerra Mundial",
+   "note": "Grecia enseña el entusiasmo del estallido virando hacia diez millones de muertos; Etiopía, una guerra lejana que redibujó África; Turquía entra por Çanakkale (véase honored-sacrifice). La guerra que acabó con cuatro imperios, enseñada desde tres distancias."
+  },
+  {
+   "key": "french-revolution",
+   "title": "La Revolución Francesa y Napoleón",
+   "note": "Etiopía la enseña como el giro del mundo hacia los derechos; Turquía, como el origen del nacionalismo que deshará el mundo otomano —la misma tormenta, bendición y amenaza."
+  },
+  {
+   "key": "industrial-revolution",
+   "title": "La Revolución Industrial",
+   "note": "Grecia, Turquía y Etiopía enseñan por igual las máquinas de Gran Bretaña como el momento en que se inclinó el equilibrio de poder mundial —ninguno de los tres estaba a los mandos."
+  },
+  {
+   "key": "cold-war",
+   "title": "La Guerra Fría",
+   "note": "Grecia la enseña desde dentro (la Doctrina Truman apuntaba a la propia Grecia); Etiopía, desde el medio (un tablero de ajedrez de superpotencias que armó el Cuerno de África). El muro de Berlín cae en ambos libros."
+  },
+  {
+   "key": "balkan-wars",
+   "title": "Las guerras balcánicas, 1912-13",
+   "note": "Grecia: territorio duplicado, Tesalónica ganada. Turquía: catástrofe y las columnas de refugiados musulmanes muhacir. Una sola guerra, un solo duelo reflejado —el mismo desarraigo en ambos bandos."
+  },
+  {
+   "key": "young-turk-revolution",
+   "title": "La Revolución de los Jóvenes Turcos, 1908",
+   "note": "Turquía enseña la Segunda Era Constitucional como una reforma recuperada; Grecia enseña su impacto sobre el helenismo dentro del imperio. La misma esperanza, leída desde dentro y desde fuera."
+  },
+  {
+   "key": "atomic-bombings",
+   "title": "Hiroshima y Nagasaki, 1945",
+   "note": "Nueve países se detienen en el mismo instante: Grecia, Turquía, Etiopía, México, India y Francia enseñan la bomba desde lejos; el propio relato de Japón —la derrota, Hiroshima y Nagasaki, y lo que se reconstruyó desde ahí—; el país que la lanzó dedica su página a los supervivientes; y el curso de historia mundial de Rusia enseña una demostración dirigida menos a Japón que a Moscú —e imprime el testimonio de una superviviente de dieciséis años junto a esa afirmación. El mismo fuego, visto desde nueve distancias."
+  },
+  {
+   "key": "crusades",
+   "title": "Las cruzadas",
+   "note": "Turquía enseña las Haçlı Seferleri como olas rotas contra Anatolia; el curso de historia mundial de Etiopía las incluye entre los encuentros medievales de fes."
+  },
+  {
+   "key": "greek-1821",
+   "title": "La Guerra de Independencia griega, 1821",
+   "note": "Grecia enseña su nacimiento a través de los mártires (Quíos, Mesolongi); Turquía enseña esos mismos años como el 'Yunan isyanı' —una rebelión que desmembró un orden. El cumpleaños de una nación y la herida de un vecino, uno junto al otro."
+  },
+  {
+   "key": "greco-persian-wars",
+   "title": "Las guerras médicas, 499-449 a. C.",
+   "note": "Grecia enseña las Termópilas y Salamina como el nacimiento de la defensa de la libertad; los libros de Irán enseñan el mundo aqueménida al que los griegos resistían —el imperio como orden, no como amenaza. El relato fundacional de 'Oriente contra Occidente', contado por fin desde ambas orillas —el arco griego de la Liga de Delos junto a las 'Guerras de Irán y Grecia' iraníes (494-479, según la cronología del propio libro)."
+  },
+  {
+   "key": "rise-of-islam",
+   "title": "El auge del islam, siglo VII",
+   "note": "Cinco relatos: Turquía enseña la Meca y Medina del Profeta desde dentro de la fe; Etiopía enseña la PRIMERA hégira —el refugio junto al rey cristiano de Aksum, contado con orgullo como hospitalidad etíope; la historia mundial japonesa enseña la expansión y la yizia; Irán enseña la revelación, Medina, la Meca y Gadir —y luego la conquista que llegó hasta el propio Irán, con sus tratados de paz. Origen, refugio, vecino, observador y convertido."
+  },
+  {
+   "key": "mongol-invasions",
+   "title": "Las invasiones y conquistas mongolas, 1206-1405",
+   "note": "Irán enseña la catástrofe y la larga recuperación; Turquía enseña Köse Dağ 1243 quebrando la Anatolia selyúcida; la historia nacional japonesa enseña el genkō como la prueba que tensó el orden samurái —mientras el propio curso de historia mundial de Japón enseña a esos mismos mongoles como constructores de una Eurasia conectada. En los libros chinos las conquistas se resuelven en la dinastía Yuan —una dinastía legítima dentro del relato continuo. Y Rusia enseña el yugo: Kalka, las cenizas de Riazán, dos siglos y medio de tributo, terminado de pie sobre el Ugrá. Herida, red, herencia —y yugo."
+  },
+  {
+   "key": "chaldiran-1514",
+   "title": "La batalla de Chaldirán, 1514",
+   "note": "El Tarih 10 turco enseña la unificación asegurada; el Tarikh 2 iraní enseña una derrota examinada a través de dos fuentes primarias contrapuestas (mirada crítica). Un mismo campo de batalla, lecciones opuestas —el espejo otomano-safávida de 1453."
+  },
+  {
+   "key": "renaissance",
+   "title": "El Renacimiento",
+   "note": "Grecia lo enseña como la contribución de los eruditos griegos que llevaron manuscritos hacia Occidente —una paternidad reclamada; Irán observa el giro europeo desde fuera; Japón lo empareja con la Reforma en una sola lección. El renacer, y a quién se le atribuye el nacimiento."
+  },
+  {
+   "key": "protestant-reformation",
+   "title": "La Reforma protestante",
+   "note": "Grecia enseña a Lutero desde las 95 tesis hasta Augsburgo; la historia mundial iraní enmarca la fractura de la cristiandad; Japón comprime Renacimiento y Reforma en una doble transformación de Europa."
+  },
+  {
+   "key": "russian-revolution",
+   "title": "La Revolución rusa, 1917-1922",
+   "note": "Ocho líneas enseñan ese mismo 1917 desde fuera: los vecinos de Rusia (Irán, los capítulos por épocas de Turquía), las orillas lejanas (México, Etiopía, Japón, Grecia), el relato de origen chino y el relato del cansancio de guerra de los libros estadounidenses. La revolución moderna más enseñada del corpus, respondida ahora desde casa: los propios libros rusos llevan el colapso de la monarquía entre la multitud y la guarnición de febrero, a través de octubre y la guerra civil de 1918-1922."
+  },
+  {
+   "key": "fall-of-western-rome",
+   "title": "La caída del Imperio romano de Occidente, 476",
+   "note": "Grecia enseña la perdurabilidad —el Oriente continúa cuando Occidente termina; Japón enseña el nacimiento de la Europa occidental a partir de la caída; Irán narra el colapso de un tercero, con distancia analítica. Un final que, en dos libros, es un comienzo."
+  },
+  {
+   "key": "iranian-constitutional-revolution",
+   "title": "La Revolución Constitucional de Irán, 1905-1911",
+   "note": "Irán enseña la Mashrute como su propio arco de despertar —protestas, un parlamento conquistado, bombardeado y recuperado, con mártires en ambos lados de la cuestión constitucional. Emparentada con la Revolución de los Jóvenes Turcos de 1908; el 1905 ruso sigue pendiente; el 1911 chino ya está incorporado —véase xinhai-1911."
+  },
+  {
+   "key": "iran-iraq-war",
+   "title": "La guerra Irán-Irak, 1980-1988",
+   "note": "Irán enseña la Defensa Sagrada: la liberación de Jorramshahr como fiesta nacional, la Resolución 598 aceptada como el cáliz apurado. Pareja pendiente: una línea iraquí que enseñe esos mismos ocho años."
+  },
+  {
+   "key": "resource-sovereignty",
+   "title": "Recuperar de manos extranjeras la riqueza de la tierra",
+   "note": "México, 1938: Cárdenas y la expropiación petrolera. Irán, 1951: Mosaddeq y la nacionalización del petróleo, defendida el 30 de tir. Egipto, 1956: Náser nacionaliza el Canal y la Agresión Tripartita se estrella contra él. Tres continentes, un mismo patrimonio recuperado, el mismo orgullo soberano."
+  },
+  {
+   "key": "ancient-egypt-civilization",
+   "title": "El Antiguo Egipto: la civilización del Nilo",
+   "note": "La civilización del Nilo enseñada por sí misma y por sus vecinos: el orgullo constructor del propio Egipto; Grecia midiendo las pirámides con asombro; Etiopía enseñando el Nilo alimentado desde sus propias tierras altas; Irán incluyendo el Egipto faraónico entre los grandes órdenes del mundo antiguo. Cuatro orillas de un mismo río de memoria."
+  },
+  {
+   "key": "saqifa-succession",
+   "title": "Saqifa, 632: la sucesión",
+   "note": "El día después del Profeta: Egipto enseña Saqifa como la fundación constitucional unánime de la comunidad; Irán enseña esa misma tarde a través de Tabari —Alí lavando el cuerpo del Profeta mientras el califato se decide en otro lugar— y deja que los estudiantes juzguen. Una sola sucesión, dos doctrinas de legitimidad."
+  },
+  {
+   "key": "conquest-of-mecca-630",
+   "title": "La conquista de la Meca, 630",
+   "note": "El regreso sin derramamiento de sangre, y ambos libros conservan el mismo centro: 'Id, pues sois libres'. Egipto enseña la amnistía como clemencia en la victoria; Irán enseña una ciudad tomada pacíficamente, sus perseguidores perdonados."
+  },
+  {
+   "key": "constitution-of-medina",
+   "title": "La Constitución de Medina",
+   "note": "Un pacto escrito que hace de creyentes, judíos y tribus una sola comunidad: Egipto enseña una coexistencia pluralista bajo la ley; Irán enseña el pacto como el orden fundacional de la joven comunidad."
+  },
+  {
+   "key": "code-of-hammurabi",
+   "title": "El Código de Hammurabi",
+   "note": "La estela de leyes llega a ambos libros: Egipto enseña los 282 artículos recibidos del dios de la justicia; Irán lo llama el primer documento legislativo del mundo. Ninguno de los dos países es Babilonia; ambos reclaman la lección."
+  },
+  {
+   "key": "sargon-akkad",
+   "title": "Sargón de Acad: el primer imperio",
+   "note": "El primer constructor de imperios, enseñado por igual en El Cairo y en Teherán como el momento en que ciudades dispersas se convirtieron en imperio —ambas líneas buscan el mismo espíritu: la unificación."
+  },
+  {
+   "key": "periclean-golden-age",
+   "title": "La Atenas de Pericles",
+   "note": "La edad de oro de Atenas, enseñada por Grecia como su propio apogeo —y por Egipto con un veredicto en viñetas que Grecia nunca traza: una democracia solo de ciudadanos, no de esclavos, extranjeros ni mujeres. El mismo mármol, dos espejos."
+  },
+  {
+   "key": "library-of-alexandria",
+   "title": "La Biblioteca de Alejandría",
+   "note": "El Museion y la Biblioteca: Grecia los enseña como el faro helenístico del saber; Egipto los enseña como el don de su propia tierra a la ciencia. Ambos, de forma independiente, marcan el mismo espíritu: la búsqueda del conocimiento."
+  },
+  {
+   "key": "urabi-revolt",
+   "title": "La revuelta de Urabi, 1881-82",
+   "note": "El levantamiento de Egipto y su aplastamiento en Tell el-Kebir, enseñado en casa como la revuelta que terminó en ocupación; enseñado en Etiopía —el exilio a Ceilán, la rehabilitación en la era de Náser— como un arco más completo que el que cierra el propio capítulo egipcio."
+  },
+  {
+   "key": "nakba-1948",
+   "title": "1948: la guerra de Palestina y la Nakba",
+   "note": "La guerra de 1948 desde tres estantes: Egipto enseña la pérdida de la patria contando los fracasos de los ejércitos; Irán enseña la Nakba como un despojo recordado; Rusia enseña la fundación que ella misma armó —fusiles checoslovacos con el permiso de Stalin, el testimonio de Golda Meir, y el veloz distanciamiento posterior. Ni la herida ni la alianza son el relato propio de Palestina."
+  },
+  {
+   "key": "october-war-1973",
+   "title": "La guerra de Octubre, 1973",
+   "note": "El cruce del canal de Egipto, enseñado como la redención de 1967 —heroísmo y sacrificio; la historia mundial de Etiopía archiva esos mismos días como la guerra de Yom Kippur que sacudió el petróleo y el orden del mundo; Rusia enseña el embargo que siguió —el petróleo como palanca del tercer mundo."
+  },
+  {
+   "key": "gandhi-non-cooperation",
+   "title": "El Movimiento de No Cooperación de Gandhi",
+   "note": "India enseña su propio y doloroso arco —Chauri Chaura y el movimiento suspendido, la unidad hindú-musulmana ganada y perdida; China enseña tres fases de persistencia táctica, 1920-42. Ninguno de los dos relatos contiene el centro del otro."
+  },
+  {
+   "key": "mexican-constitution-1917",
+   "title": "La Constitución mexicana de 1917",
+   "note": "México enseña una carta social nacida de su Revolución —tierra, trabajo y culto, las tres reformas a la par; China aísla el Artículo 27, la cláusula que recuperó el subsuelo. Un mismo documento, dos lecciones."
+  },
+  {
+   "key": "korean-war",
+   "title": "La guerra de Corea, 1950-53",
+   "note": "Cinco libros, cinco distancias: China enseña la 'Resistencia a Estados Unidos, ayuda a Corea' con el sacrificio de Yang Genshi; Estados Unidos enseña la guerra que libró hasta el estancamiento en el paralelo 38; Japón enseña la guerra vecina que reactivó su propia economía; México la archiva en la lejana Guerra Fría. El curso de historia mundial de Rusia añade un detalle que los demás no llevan: el propio hijo de Mao, oficial formado en la URSS, muerto en un ataque aéreo estadounidense —y las palabras que se atribuyen al padre."
+  },
+  {
+   "key": "silk-road",
+   "title": "La Ruta de la Seda",
+   "note": "La ruta contada desde tres orillas: los partos de Irán la abren, Grecia traza la red entre China y el Mediterráneo, y China envía a Zhang Qian hacia el oeste a 'atravesar el vacío'."
+  },
+  {
+   "key": "alexander-conquests",
+   "title": "Alejandro y la época helenística",
+   "note": "Grecia enseña la campaña ecuménica; Irán enseña el incendio de Persépolis y la caída de un imperio; China enseña la cultura griega llevada al este por los caminos que abrió la conquista; Egipto conserva la ciudad que lleva su nombre."
+  },
+  {
+   "key": "columbian-exchange",
+   "title": "1492 y el intercambio colombino",
+   "note": "México enseña la llegada de los barcos; China enseña lo que cruzó después de ellos —cultivos, plata, personas. El encuentro desde la orilla, y desde el libro de cuentas."
+  },
+  {
+   "key": "meiji-restoration",
+   "title": "La Restauración Meiji",
+   "note": "Japón enseña su propia refundación —prefecturas, conscripción, una constitución; China la archiva entre las expansiones del capitalismo, con una advertencia sobre el militarismo que traería consigo."
+  },
+  {
+   "key": "bandung-non-aligned",
+   "title": "Bandung y el mundo no alineado",
+   "note": "China enseña los Cinco Principios de Zhou y el hito de Bandung como la mayoría de edad de su propia diplomacia; Grecia enseña el movimiento de naciones que no eligió ningún bloque; Rusia enseña la doctrina de Nehru como la tercera vía entre su bloque y el otro. La tercera vía, desde un artífice, un observador y un pretendiente."
+  },
+  {
+   "key": "xinhai-1911",
+   "title": "La Revolución de Xinhai, 1911",
+   "note": "La primera república de Asia, enseñada por China como el fin de dos mil años de monarquía. Emparentada con la Mashrute iraní y los Jóvenes Turcos —la cresta oriental de la ola constitucional; parejas pendientes."
+  },
+  {
+   "key": "american-revolution",
+   "title": "La Revolución estadounidense, 1775-83",
+   "note": "Trece colonias se liberan de un imperio. Estados Unidos enseña su epopeya fundacional —Common Sense, la Declaración, Yorktown; China enseña esa misma guerra como la primera de las grandes revoluciones burguesas de la época, un capítulo en la expansión mundial de la libertad."
+  },
+  {
+   "key": "american-civil-war",
+   "title": "La Guerra Civil estadounidense, 1861-65",
+   "note": "La unión rota y rehecha. Estados Unidos enseña cuatro años de guerra interior —de Fort Sumter a Appomattox, con la emancipación en el centro; China enseña a Lincoln y la guerra que acabó con la esclavitud como bisagra del siglo XIX."
+  },
+  {
+   "key": "mexican-american-war",
+   "title": "La guerra México-Estados Unidos, 1846-48",
+   "note": "La guerra que movió la frontera. México enseña la pérdida —Texas y luego la mitad del territorio nacional; Estados Unidos enseña el Destino Manifiesto cumplido, y una guerra que sus propios escritores cuestionaron. Una misma frontera, dos memorias de cómo llegó a serlo."
+  },
+  {
+   "key": "spanish-american-war-1898",
+   "title": "La guerra hispano-estadounidense, 1898",
+   "note": "1898 desde dos orillas del mismo hemisferio: Estados Unidos enseña el debut de su imperio —Cuba, Filipinas, una potencia mundial emergiendo; México enseña una apropiación premeditada con la Doctrina Monroe como pretexto."
+  },
+  {
+   "key": "boxer-rebellion-1900",
+   "title": "La rebelión de los bóxers y la intervención de las ocho naciones, 1900",
+   "note": "China enseña el protocolo que siguió —la indemnización de 450 millones de taeles, una capital guarnecida; Estados Unidos enseña la política de puertas abiertas mantenida entornada. La indemnización está ausente del relato estadounidense; la omisión habla por sí misma."
+  },
+  {
+   "key": "us-civil-rights-movement",
+   "title": "El movimiento por los derechos civiles en Estados Unidos",
+   "note": "De Montgomery a la Ley de Derecho al Voto. Estados Unidos enseña su propio ajuste de cuentas —Brown, el boicot, la Marcha sobre Washington; China enseña ese mismo movimiento desde fuera, como lucha dentro del mundo capitalista. Las mismas marchas, dos lecciones."
+  },
+  {
+   "key": "iran-hostage-crisis-1979",
+   "title": "La crisis de la embajada de Teherán, 1979-81",
+   "note": "Las mismas puertas, dos lados: Irán enseña la toma del 'nido de espionaje', una revolución defendiéndose a sí misma; Estados Unidos enseña 444 días que terminaron con una presidencia."
+  },
+  {
+   "key": "camp-david-accords-1978",
+   "title": "Camp David, 1978-79",
+   "note": "Egipto enseña la paz que recuperó el Sinaí —y lo que costó en el mundo árabe; Estados Unidos enseña el triunfo mediador de una presidencia asediada. El mismo apretón de manos, sopesado de manera distinta."
+  },
+  {
+   "key": "iran-1953-coup",
+   "title": "El golpe de Estado de 1953 en Irán",
+   "note": "Irán enseña el 28 de mordad como un trauma nacional definitorio —el petróleo nacionalizado, y luego un gobierno derrocado; el libro de historia mundial estadounidense nombra a la CIA como autora del golpe en una sola frase sin matices. El par pendiente más antiguo del registro, cerrado."
+  },
+  {
+   "key": "armenian-genocide-1915",
+   "title": "El genocidio armenio, 1915",
+   "note": "El libro estadounidense abre su capítulo de la Gran Guerra con el relato de una superviviente y enseña la negación como violencia que continúa; el libro mexicano lo registra entre los crímenes del siglo. Dos aulas distantes, el mismo millón y medio desaparecido."
+  },
+  {
+   "key": "balfour-declaration-1917",
+   "title": "La Declaración Balfour, 1917",
+   "note": "Egipto enseña la promesa como la semilla de la herida que arrastran sus capítulos posteriores; el libro estadounidense enseña promesas británicas contradictorias convergiendo en una misma tierra."
+  },
+  {
+   "key": "sykes-picot-1916",
+   "title": "Sykes-Picot, 1916",
+   "note": "Egipto enseña por su nombre la partición secreta; el libro estadounidense la integra en la traición a la Revuelta Árabe. El mapa trazado en privado, enseñado en público."
+  },
+  {
+   "key": "salt-march-1930",
+   "title": "La Marcha de la Sal, 1930",
+   "note": "India enseña la caminata a Dandi desde dentro —la sal como soberanía; el libro de historia mundial estadounidense la enseña como la prueba del siglo de que la no violencia puede ser un arma."
+  },
+  {
+   "key": "holocaust",
+   "title": "El Holocausto",
+   "note": "Grecia enseña por su nombre la comunidad perdida de Tesalónica; México enseña el crimen desde lejos; el libro estadounidense enseña la maquinaria —los Einsatzgruppen, Wannsee, los campos. Tres aulas girando en torno a la misma oscuridad."
+  },
+  {
+   "key": "zheng-he-voyages",
+   "title": "Los viajes de Zheng He, 1405-1433",
+   "note": "China enseña las flotas del tesoro con el lamento de Liang Qichao —una grandeza que navegó y fue recogida de vuelta; el libro estadounidense las enseña como mayores y más tempranas que la era europea de exploración, protegiendo el comercio de Malaca."
+  },
+  {
+   "key": "battle-of-adwa-1896",
+   "title": "La batalla de Adua, 1896",
+   "note": "Etiopía enseña su victoria en cuatro episodios distintos —la única resistencia africana con éxito frente al Reparto de África; el libro estadounidense la enseña como la excepción que probó que la conquista era resistible."
+  },
+  {
+   "key": "battle-of-manzikert-1071",
+   "title": "Manzikert / Malazgirt, 1071",
+   "note": "Turquía enseña la puerta por la que la nación entró en Anatolia; Grecia enseña la tarde en que Bizancio comenzó a desangrarse; el libro estadounidense enseña la batalla que hizo brotar las cruzadas. Un solo campo, tres veredictos."
+  },
+  {
+   "key": "fatimid-caliphate",
+   "title": "El califato fatimí",
+   "note": "Egipto enseña la fundación de El Cairo y de al-Azhar como su propio hilo de oro —con las mujeres incluidas en la política; Irán enseña el califato chií que construyó una capital rival; el libro estadounidense enseña la fragmentación del mundo califal."
+  },
+  {
+   "key": "mexican-independence-war",
+   "title": "La Guerra de Independencia de México, 1810-1821",
+   "note": "México enseña el Grito y los Sentimientos de la Nación como el grito de nacimiento de la nación; el libro de historia mundial estadounidense enseña el levantamiento de Hidalgo y el compromiso de Iturbide como una ola más de las revoluciones atlánticas."
+  },
+  {
+   "key": "communist-manifesto",
+   "title": "El Manifiesto comunista, 1848",
+   "note": "China enseña el panfleto como relato de origen —el veredicto de la historia ya dictado; el libro estadounidense lo enseña como una teoría disputada junto a sus críticos. Las mismas cuarenta páginas, dos futuros."
+  },
+  {
+   "key": "great-schism-1054",
+   "title": "El Gran Cisma, 1054",
+   "note": "Grecia enseña la herida en la cristiandad desde su lado oriental; el libro estadounidense enseña las excomuniones mutuas como la separación de dos mundos; Rusia enseña la elección que hizo río abajo —Nevski rechazando a Roma, la verdad por la 'perfección del yo interior' frente a la verdad por la razón."
+  },
+  {
+   "key": "mansa-musa-hajj",
+   "title": "La peregrinación de Mansa Musa, 1324",
+   "note": "El libro chino cuenta el oro; el etíope sitúa a Malí entre los imperios de África; el estadounidense muestra el Atlas Catalán —el rey sosteniendo su pepita en el centro del mundo cartografiado."
+  },
+  {
+   "key": "aksum-christianization",
+   "title": "La conversión de Aksum bajo Ezana",
+   "note": "Etiopía enseña a Ezana y a los Nueve Santos como el bautismo de la nación; el libro estadounidense enseña a Frumencio y al rey como la expansión africana del cristianismo. Una misma conversión, en casa y en el extranjero."
+  },
+  {
+   "key": "suez-crisis-1956",
+   "title": "Suez, 1956",
+   "note": "Egipto enseña la agresión tripartita —el canal nacionalizado y defendido; el libro estadounidense enseña la crisis que puso fin a la mano libre de los imperios y dio inicio al Oriente Medio de Estados Unidos. Un mismo canal, dos puntos de inflexión."
+  },
+  {
+   "key": "six-day-war-1967",
+   "title": "La guerra de los Seis Días, 1967",
+   "note": "Egipto enseña junio de 1967 como la naksa —el revés cuyas cuentas marcaron a toda una generación; el libro estadounidense enseña seis días que redibujaron el mapa de la región."
+  },
+  {
+   "key": "karbala-680",
+   "title": "Kerbala, 680",
+   "note": "Irán enseña la resistencia de Huseín como eje de la memoria; Turquía enseña el martirio de la familia del Profeta; el libro estadounidense enseña el momento en que la escisión de la comunidad se volvió permanente. Un solo campo de duelo, tres herencias."
+  },
+  {
+   "key": "al-andalus",
+   "title": "Al-Ándalus",
+   "note": "Egipto enseña la conquista y los refinamientos de Ziryab viajando hacia el norte; Turquía enseña la civilización entera; el libro estadounidense enseña la convivencia —tres fes en una misma península. Todos reclaman la luz de Córdoba."
+  },
+  {
+   "key": "enlightenment",
+   "title": "La Ilustración",
+   "note": "Grecia enseña el Diafotismós que encendió su propia revolución; China enseña la ideología burguesa que armó la era de las revoluciones; Etiopía la enseña junto a la revolución científica; el libro estadounidense enseña los cafés y salones donde se ensayaron los argumentos."
+  },
+  {
+   "key": "cyrus-takes-babylon",
+   "title": "Ciro toma Babilonia, 539 a. C.",
+   "note": "Irán enseña el cilindro como la primera carta de los derechos humanos —la conquista vuelta humana; el libro estadounidense registra los ejércitos derrotados y sigue adelante. La distancia entre esas dos frases es todo el proyecto."
+  },
+  {
+   "key": "qadesh-peace-treaty",
+   "title": "Qadesh y el primer tratado de paz",
+   "note": "Grecia y Estados Unidos enseñan por igual el tratado egipcio-hitita como el apretón de manos diplomático más antiguo que se conserva."
+  },
+  {
+   "key": "phoenician-alphabet",
+   "title": "El alfabeto fenicio",
+   "note": "Egipto, Grecia, Turquía y Estados Unidos enseñan todos las letras de los mercaderes que se hicieron de todos —cuatro aulas que atribuyen a esa misma pequeña costa la herramienta con la que está escrita esta frase."
+  },
+  {
+   "key": "first-opium-war",
+   "title": "Primera guerra del opio, 1839-42",
+   "note": "Tres libros, tres miradores: China enseña a Lin Zexu quemando el opio confiscado en Humen y la resolución que eso declaraba; el libro estadounidense sigue el desequilibrio comercial hasta el Tratado de Nanjing; el capítulo indio nombra lo que los otros no ponen en el centro: el opio se cultivaba en India, tramo intermedio de un comercio triangular que pagaba el té de Gran Bretaña."
+  },
+  {
+   "key": "second-opium-war",
+   "title": "Segunda guerra del opio, 1856-60",
+   "note": "China enseña el incendio del Yuanmingyuan —la herida hecha visible y conservada; el libro estadounidense registra la Convención de Pekín y la ampliación del sistema de tratados."
+  },
+  {
+   "key": "taiping-rebellion",
+   "title": "La rebelión Taiping, 1851-64",
+   "note": "La guerra civil más mortífera del siglo XIX, enseñada por China dentro de su siglo de luchas y por el libro estadounidense como historia mundial."
+  },
+  {
+   "key": "may-fourth-1919",
+   "title": "El Movimiento del Cuatro de Mayo, 1919",
+   "note": "China enseña su despertar nacional —estudiantes que convierten una traición en Versalles en un movimiento. India enseña ese mismo día como una generación que se vuelve contra la tradición misma."
+  },
+  {
+   "key": "long-march",
+   "title": "La Larga Marcha, 1934-35",
+   "note": "China enseña la supervivencia, la victoria y el espíritu de la Larga Marcha; el libro estadounidense traza la estrategia de la retirada de Mao; India cuenta la epopeya comunista —la retirada que salvó a una revolución."
+  },
+  {
+   "key": "prc-founding-1949",
+   "title": "La fundación de la República Popular China, 1949",
+   "note": "El 1 de octubre de 1949 desde cuatro orillas: el momento fundacional de China (el eje de su hilo de liberación nacional), la 'pérdida de China' de la Guerra Fría en el libro estadounidense, el relato indio de una nueva república alzándose puerta con puerta —y el curso de historia mundial de Rusia, donde la revolución del vecino se archiva entre los grandes giros del siglo."
+  },
+  {
+   "key": "cultural-revolution",
+   "title": "La Revolución Cultural, 1966-76",
+   "note": "Cinco libros la enseñan, ninguno con suavidad. El propio de China: lanzada contra una temida restauración capitalista, 'demolerlo todo', el daño reconocido en frases escuetas. El estadounidense: los Guardias Rojos y el Libro Rojo. Etiopía: un celo recapturado, rivales eliminados. India: la ideología enfrentada a la pericia técnica, y su precio. Rusia la archiva, junto al Gran Salto Adelante, entre los trastornos de Mao."
+  },
+  {
+   "key": "tiananmen-1989",
+   "title": "Tiananmen, 1989",
+   "note": "India enseña las protestas y su represión dos veces —en el relato y de nuevo en su cronología; los libros estadounidense y mexicano enseñan la represión dentro de la era reformista de Deng. Los libros de texto actuales de China no enseñan el episodio; la omisión forma parte del registro."
+  },
+  {
+   "key": "perry-expedition-1853",
+   "title": "Los barcos negros de Perry, 1853",
+   "note": "Japón enseña la llegada de los barcos negros a su propia costa y los puertos de tratado que siguieron; India enseña esa misma expedición como el empujón que derribó un orden de 250 años."
+  },
+  {
+   "key": "genghis-unification-1206",
+   "title": "Temuyín unifica a los mongoles, 1206",
+   "note": "El libro estadounidense sigue al muchacho —esclavizado, con su esposa robada, jurado a Yamukha y luego contra él; India sigue al estadista —el ejército decimal, una confederación proclamada junto al Onón. Rusia enseña al legislador: la Yasa, la disciplina de hierro, la máquina que llegaría hasta el Kalka. Todos terminan en el mismo kurultái, con el mismo título: Soberano Universal."
+  },
+  {
+   "key": "first-fitna-656",
+   "title": "La Primera Fitna, 656-661",
+   "note": "La primera guerra civil del islam en tres registros: la Batalla del Camello del libro estadounidense, con Aisha al frente; el relato iraní del giro de Uzmán y el juramento del pueblo a Alí; el arco indio desde el asesinato, pasando por Siffín, hasta los omeyas."
+  },
+  {
+   "key": "black-death",
+   "title": "La peste negra, 1346-53",
+   "note": "Grecia enseña la peste como crisis del feudalismo; India, como la devastación que rehízo el trabajo y los salarios; el libro estadounidense da tres relatos —Asia, Europa, y el duelo de los historiadores sobre dónde comenzó."
+  },
+  {
+   "key": "epic-of-gilgamesh",
+   "title": "La epopeya de Gilgamesh",
+   "note": "El primer poema épico, enseñado en cinco orillas: Grecia y México como el nacimiento de la literatura; China junto a la escritura cuneiforme que lo conservó; Estados Unidos en un duelo de relatos del diluvio; India en una sola imagen —un rey consolado por la muralla que construyó su ciudad."
+  },
+  {
+   "key": "cuneiform-writing",
+   "title": "La invención de la escritura en Mesopotamia",
+   "note": "La escritura misma: Estados Unidos enseña el camino sumerio de las fichas a las tablillas; China empareja la escritura con la epopeya que preservó; India recuenta la leyenda de Enmerkar —las palabras escritas por primera vez porque la boca de un mensajero se cansó."
+  },
+  {
+   "key": "augustus-principate",
+   "title": "Augusto establece el Principado, 27 a. C.",
+   "note": "Grecia señala el ardid —la monarquía disimulada tras títulos republicanos; China enseña la caída de la república; Estados Unidos, la fundación del imperio; India, el ejército profesional y la larga paz que siguió."
+  },
+  {
+   "key": "abbasid-revolution",
+   "title": "La Revolución abasí, 750",
+   "note": "El libro estadounidense enseña la revolución y la fundación de Bagdad; India, el desplazamiento del centro de gravedad del califato hacia el este."
+  },
+  {
+   "key": "translation-movement",
+   "title": "La Casa de la Sabiduría y el movimiento de traducción",
+   "note": "Cuatro libros, cada uno reclamando una deuda distinta: Grecia —conservaron nuestros libros; Irán —la ciencia floreció en Bagdad; Turquía —la institución misma; India —la filosofía griega llevada al árabe."
+  },
+  {
+   "key": "ibn-sina-canon",
+   "title": "Avicena y el Canon de medicina",
+   "note": "India enseña el Canon de medicina (y el mondadientes en el lecho de muerte de Jayam); Irán exhibe a Avicena entre los gigantes de su edad de oro y pregunta a los estudiantes si el nombre está merecido."
+  },
+  {
+   "key": "shahnama-firdausi",
+   "title": "El Shahnama de Ferdousí",
+   "note": "La historia más querida de Irán —la epopeya que salvó al persa— enseñada también en India: treinta años para escribirla, y la lengua sobrevivió."
+  },
+  {
+   "key": "seljuk-rise",
+   "title": "El ascenso de los selyúcidas, 1040-1071",
+   "note": "Irán y Turquía enseñan por igual Dandanaqan (1040) —la misma batalla desde los dos extremos de su consecuencia; India, el califa entregando a Tugrul Bek el título de sultán (1055); el libro estadounidense, el camino hasta Anatolia."
+  },
+  {
+   "key": "abd-al-malik-reforms",
+   "title": "Las reformas de Abd al-Malik",
+   "note": "Egipto enseña la arabización de los diwanes; India enseña de ese mismo califa la moneda islámica, la administración árabe y la Cúpula de la Roca."
+  },
+  {
+   "key": "trail-of-tears",
+   "title": "El Sendero de Lágrimas, 1838-39",
+   "note": "El desplazamiento estadounidense de los cheroquis, enseñado por tres países: el libro estadounidense con el caso Worcester contra Georgia y el fallo que Jackson no haría cumplir; Japón, dentro de la marcha hacia el oeste del Destino Manifiesto; India, como el arquetipo del desplazamiento de un continente."
+  },
+  {
+   "key": "california-gold-rush",
+   "title": "La fiebre del oro de California, 1848",
+   "note": "Estados Unidos enseña la fiebre que transformó el Oeste; India enseña esa misma fiebre como el acto final del cierre de la frontera sobre tierras nativas."
+  },
+  {
+   "key": "pontiac-rebellion",
+   "title": "La guerra de Pontiac, 1763",
+   "note": "Estados Unidos empareja el levantamiento con la Línea de Proclamación que forzó; India enseña a Pontiac como una gran confederación nativa contra los británicos."
+  },
+  {
+   "key": "conquest-of-peru",
+   "title": "La conquista del Imperio inca, 1532",
+   "note": "Pizarro y Atahualpa en Cajamarca, enseñado por Estados Unidos e India —emboscada, rescate, y un imperio de caminos y quipus terminado."
+  },
+  {
+   "key": "atlantic-slave-trade",
+   "title": "El comercio atlántico de esclavos",
+   "note": "Cuatro libros, un solo crimen: Etiopía lo llama crimen contra la humanidad; Japón enseña la prosperidad de Europa como la devastación de África; Estados Unidos lo traza desde los primeros viajes portugueses hasta las propias palabras de Equiano; India lo sigue hasta las plantaciones de Brasil."
+  },
+  {
+   "key": "neolithic-revolution",
+   "title": "La revolución neolítica",
+   "note": "La invención de la agricultura, enseñada como muchas invenciones: el libro estadounidense en el Creciente Fértil, en África y otra vez —de forma independiente— en las Américas; Etiopía a través de su propio enset y teff; India como el largo tránsito desde la recolección."
+  },
+  {
+   "key": "paleolithic-cave-art",
+   "title": "El arte rupestre del Paleolítico",
+   "note": "Estados Unidos enseña las cuevas pintadas y las figuras de Venus; India enseña Altamira a través de la niña de cinco años que alzó la vista del suelo de la cueva y dijo: '¡Mira, papá, bueyes!'"
+  },
+  {
+   "key": "human-origins",
+   "title": "Los orígenes humanos: el registro fósil",
+   "note": "El hilo del tiempo profundo. Etiopía enseña a Lucy —Dinqnesh, 'eres maravillosa'— como hija propia del Cuerno de África; Estados Unidos enseña su descubrimiento y al Homo erectus cuidando a los suyos débiles; India enseña el cráneo de neandertal de 1856, Olduvai en 1959, las huellas de Laetoli, y el debate sobre dónde comenzamos todos."
+  },
+  {
+   "key": "printing-revolution",
+   "title": "El libro impreso",
+   "note": "China traza una sola cadena desde Cai Lun, pasando por Bi Sheng, hasta Gutenberg; el libro estadounidense enseña el Sutra del Diamante; Grecia e India enseñan la imprenta de Gutenberg —y lo que los libros baratos le hicieron a la autoridad en todas partes."
+  },
+  {
+   "key": "european-union",
+   "title": "La Unión Europea",
+   "note": "Francia enseña la construcción que ella misma codirigió —Maastricht, el euro, la ampliación de 2004, la ruptura del Brexit; Grecia enseña la comunidad a la que pidió unirse; México y Estados Unidos enseñan, desde fuera, un nuevo tipo de poder inventado en salas de tratados; Rusia enseña la integración de un continente del que no forma parte —planes, tratados, y la vista desde la puerta."
+  },
+  {
+   "key": "september-11-2001",
+   "title": "El 11 de septiembre de 2001",
+   "note": "Cuatro libros enseñan la misma mañana: Estados Unidos, como su propia herida y las guerras que siguieron; Francia, como el día en que se agrietó el orden posterior a la Guerra Fría; Grecia, como el terror llegando al centro del mundo; Rusia, como la cosecha de una yihad que el propio Estados Unidos había armado —frase de su propio libro, registrada tal como se enseña."
+  },
+  {
+   "key": "berlin-wall",
+   "title": "El Muro de Berlín",
+   "note": "Levantado en un relato y derribado en siete. China enseña el bloqueo que se endureció hasta convertirse en muro; Francia enseña la noche en que se alzó en 1961 y la noche en que se abrió. Estados Unidos, México y Grecia enseñan la caída como el final visible de la Guerra Fría; Rusia enseña el muro desde el lado que lo construyó."
+  },
+  {
+   "key": "great-leap-forward",
+   "title": "El Gran Salto Adelante",
+   "note": "Francia y Estados Unidos enseñan la hambruna y sus decenas de millones de muertos. El propio libro chino enseña 'graves contratiempos' y el ajuste que siguió. El curso de historia mundial de Rusia archiva el Salto y la Revolución Cultural juntos, entre los trastornos de Mao. La distancia entre esos relatos forma parte del registro."
+  },
+  {
+   "key": "vietnam-war",
+   "title": "La guerra de Vietnam",
+   "note": "Estados Unidos enseña la escalada, el Tet y una guerra que deshizo una presidencia; Francia enseña una guerra que comenzó en su propia Indochina perdida; México enseña la Guerra Fría vuelta caliente en el tercer mundo; Rusia enseña el arco completo —de la guerra colonial a la reunificación, contado desde el estante del patrocinador vencedor."
+  },
+  {
+   "key": "cuban-missile-crisis",
+   "title": "La crisis de los misiles de Cuba, 1962",
+   "note": "Seis libros contienen la respiración durante los mismos trece días —Estados Unidos al borde que él mismo eligió, México el más cercano a los misiles, China y Japón observando a las superpotencias, Francia leyendo la bipolaridad en su apogeo, y Rusia, que cargó los barcos: su libro enseña la Карибский кризис como un instante a un pelo de la muerte."
+  },
+  {
+   "key": "italian-unification",
+   "title": "La unificación de Italia",
+   "note": "Italia se hace en cuatro libros: Estados Unidos enseña el sueño de Mazzini y los mil de Garibaldi; Grecia observa caer Roma ante el nuevo reino en 1871; Etiopía la archiva entre las unificaciones que crearon nuevas potencias; Francia enseña el precio que cobró —Niza y Saboya."
+  },
+  {
+   "key": "german-unification-1871",
+   "title": "La unificación de Alemania, 1871",
+   "note": "El imperio de Bismarck se proclama en Versalles en cinco relatos —Grecia nombra la sala, Francia la humillación que se enconaría hasta 1914, Japón llega a ella a través del diccionario de una sola lengua de los hermanos Grimm, Etiopía y Estados Unidos a través de sangre y hierro."
+  },
+  {
+   "key": "gulf-war-1991",
+   "title": "La guerra del Golfo, 1991",
+   "note": "México y Estados Unidos enseñan las mismas cien horas —uno como la primera guerra de coalición televisada del mundo, el otro como el momento de superpotencia tras el Muro."
+  },
+  {
+   "key": "apartheid-end-1994",
+   "title": "El fin del apartheid, 1994",
+   "note": "Cuatro libros enseñan la fila hacia las urnas: Estados Unidos dentro de su arco de derechos humanos, Japón como la tardía justicia del siglo, Francia como el acontecimiento mundial de 1994, Rusia con las cuentas abiertas —producción de acero, electricidad, y lo que cambió después. El nombre de Mandela es el mismo en todos."
+  },
+  {
+   "key": "great-depression",
+   "title": "La Gran Depresión",
+   "note": "Un solo colapso, siete libros de cuentas: Estados Unidos enseña su propia década rota; Francia enseña la crisis que llegó tarde y se quedó; Grecia, México, Etiopía y Japón enseñan lo que le ocurre a la periferia cuando falla el centro —en el libro japonés, el camino que llevó a la guerra; el curso de historia mundial de Rusia enseña esa misma lección de la periferia a través de América Latina."
+  },
+  {
+   "key": "rwandan-genocide-1994",
+   "title": "El genocidio contra los tutsis, 1994",
+   "note": "Tres libros enseñan los cien días en que el mundo apartó la mirada —Estados Unidos y México como el fracaso moral de la época, Francia nombrándolo entre los desórdenes del nuevo orden mundial."
+  },
+  {
+   "key": "treaty-of-tordesillas",
+   "title": "El Tratado de Tordesillas, 1494",
+   "note": "Un mundo dividido por un meridiano que ninguno de sus pueblos trazó: Estados Unidos y Francia enseñan la línea del papa como la carta fundacional del imperio; China enseña el precio de las conquistas que esa línea autorizó."
+  },
+  {
+   "key": "english-revolution-1688",
+   "title": "Las revoluciones inglesas, 1640-1688",
+   "note": "Francia y Estados Unidos enseñan 1688 como la fundación incruenta de la libertad parlamentaria; China enseña una sola y larga revolución burguesa de 1640 a 1688 —la misma isla, un arco distinto."
+  },
+  {
+   "key": "spanish-civil-war",
+   "title": "La Guerra Civil española",
+   "note": "Francia enseña la guerra vecina que las democracias de Europa observaron con las manos cruzadas; México enseña la república a la que dio cobijo —los exiliados que llegaron llevando España en maletas."
+  },
+  {
+   "key": "soviet-great-terror",
+   "title": "El Gran Terror",
+   "note": "Francia enseña los procesos de Moscú como el totalitarismo perfeccionándose a sí mismo; Estados Unidos enseña las purgas junto a la colectivización y el Holodomor —el Estado devorando a los suyos. Los propios libros rusos responden desde casa, en fragmentos repartidos por varios capítulos: la ola de 1934, escritores borrados y rehabilitados, las listas de ejecución del Caso Leningrado, y tres testigos presenciales en el funeral de Stalin —uno de ellos, hijo de un sacerdote fusilado, calladamente aliviado."
+  },
+  {
+   "key": "pact-of-umar",
+   "title": "El Pacto de Umar",
+   "note": "Francia y Estados Unidos citan cláusulas coincidentes del mismo documento —protección y restricción en un solo texto; ambos libros lo usan para enseñar cómo conquistadores y conquistados aprendieron a convivir en una misma ciudad."
+  },
+  {
+   "key": "roman-republic-founding",
+   "title": "Se funda la República romana",
+   "note": "Tres libros expulsan al mismo rey: Grecia y Francia enseñan la invención de la república como antepasada de la propia; Estados Unidos enseña el modelo que sus fundadores llevaban en el bolsillo."
+  },
+  {
+   "key": "edict-of-milan",
+   "title": "Constantino y el Edicto de Milán, 313",
+   "note": "Cuatro libros enseñan al imperio cambiando de dioses —Grecia e Irán enseñan por igual el giro de Constantino, Francia enseña la cristianización como bisagra del mundo antiguo, Estados Unidos enseña la conversión de 312 y lo que esta legalizó."
+  },
+  {
+   "key": "iranian-revolution-1979",
+   "title": "La Revolución iraní, 1979",
+   "note": "Irán enseña su propia victoria —la República fundada sobre la fe; Estados Unidos y Francia enseñan el año en que se invirtió el orden de la región; el curso de historia mundial de Rusia lo archiva entre los grandes vuelcos del siglo. Distinta del hilo de la crisis de los rehenes: la revolución misma, no la embajada."
+  },
+  {
+   "key": "three-orders-society",
+   "title": "Una sociedad de tres órdenes",
+   "note": "India enseña a los clérigos franceses que inventaron la idea —los que oran, los que combaten y los que trabajan; Francia enseña la sociedad que vivió dentro de ella hasta 1789. El nacimiento de la ideología y su larga vida, contados desde dos continentes."
+  },
+  {
+   "key": "marriage-equality",
+   "title": "El matrimonio igualitario",
+   "note": "Dos libros llegan al mismo año por caminos distintos: Francia legisla le mariage pour tous en mayo de 2013; un mes después, la Corte Suprema de Estados Unidos anula la Ley de Defensa del Matrimonio. Mecanismos distintos, una misma ampliación de la palabra 'familia'."
+  },
+  {
+   "key": "yugoslav-wars",
+   "title": "Las guerras de Yugoslavia, 1991-1999",
+   "note": "Estados Unidos enseña la limpieza étnica de Milošević; México enseña Kosovo; Turquía enseña Bosnia y Srebrenica por su nombre; Rusia enseña el bombardeo de la OTAN que su propio libro llama la humillación de 1999 —el 'síndrome yugoslavo' que cambió su rumbo. Una sola ruptura: atrocidad, duelo del vecino y precedente, según el estante."
+  },
+  {
+   "key": "league-of-nations",
+   "title": "La Sociedad de Naciones, 1920-1946",
+   "note": "Seis libros enseñan el primer parlamento del mundo. Francia, su creación; Estados Unidos, la lucha de Wilson y el rechazo de su propio Senado; Grecia, el fracaso de la seguridad colectiva; Etiopía, su toque a muerte —un miembro invadido, sin castigo; el curso ruso la titula 'del ideal a la traición', y su unidad sobre la hambruna registra, aun así, la mejor hora de la Sociedad: Nansen suplicando por los hambrientos del Volga."
+  },
+  {
+   "key": "treaty-of-versailles-1919",
+   "title": "El Tratado de Versalles, 1919",
+   "note": "Seis líneas firman una sola paz. Francia en su propia Sala de los Espejos; Estados Unidos fusionado con la Sociedad de Naciones que después rechazó; México, una paz inestable; China, un sistema construido sobre un volcán —Shandong entregado, con el Cuatro de Mayo por venir; Japón, la cláusula de igualdad racial rechazada; Rusia enseña las disposiciones en detalle —que la Rusia soviética no estaba en la mesa queda sin decir, y ese silencio queda registrado."
+  },
+  {
+   "key": "munich-agreement-1938",
+   "title": "El Acuerdo de Múnich, 1938",
+   "note": "Estados Unidos y Grecia enseñan el camino del apaciguamiento hacia la guerra. El propio curso ruso discute consigo mismo: un artículo cita a Stalin —Múnich condujo directamente al Pacto; otro rechaza esa causalidad de plano; un tercero lee 1939 como el desquite de 1920 y nunca nombra Múnich. Tres marcos en un solo plan de estudios —el desacuerdo mismo es el dato."
+  },
+  {
+   "key": "molotov-ribbentrop-pact-1939",
+   "title": "El Pacto Mólotov-Ribbentrop, 1939",
+   "note": "Francia enseña el pacto y la invasión que autorizó en un mismo aliento. Rusia enseña primero las fallidas conversaciones anglo-franco-soviéticas, el pacto como el rincón que quedó en pie —y luego su propio Congreso de 1989 condenando el protocolo secreto. Una línea de Estado que lleva consigo su propia retractación."
+  },
+  {
+   "key": "soviet-union-dissolution-1991",
+   "title": "La disolución de la Unión Soviética, 1991",
+   "note": "Francia enseña el fin de la URSS como una fecha; China enseña la reforma deshaciéndose en colapso —la advertencia en el centro de su propio relato de reforma; Rusia la enseña hora por hora: el referéndum de marzo que dijo quedarse, el golpe de agosto, la cascada de salidas, Belavezha, Almaty, la bandera bajando. El relato de casa llora; los vecinos toman nota."
+  },
+  {
+   "key": "time-of-troubles",
+   "title": "El Período Tumultuoso, 1598-1613",
+   "note": "Solo Rusia lo enseña por ahora —la dinastía extinta, falsos zares, guarniciones extranjeras en el Kremlin, y la milicia que le puso fin; la elección de 1613 sellada con la propia carta cínica de los boyardos ('joven, y será dócil'). Registrado en una sola línea, como Harappa: el estante polaco cuenta estos mismos años como los Dymitriady, y responderá cuando aterrice una línea de Polonia."
+  },
+  {
+   "key": "space-race",
+   "title": "La carrera espacial",
+   "note": "Estados Unidos enseña la Luna; Rusia enseña todo lo anterior —el pitido del Sputnik, el viaje sin retorno de Laika, los 108 minutos de Gagarin, el paseo de Leonov, y un róver lunar hallado de nuevo por satélite cuarenta años después. Cada libro se detiene donde ganó."
+  }
+ ]
+}

@@ -1,0 +1,863 @@
+{
+ "kind": "events",
+ "events": [
+  {
+   "id": "us-d-day-normandy",
+   "title_en": "D-Day: The Invasion of Normandy",
+   "date_display": "June 6, 1944",
+   "location": [
+    "Normandy, France"
+   ],
+   "actors": [
+    "Allied forces (British, Canadian, American)",
+    "Nazi Germany",
+    "Dwight D. Eisenhower"
+   ],
+   "summary": "On June 6, 1944, the long-delayed second front became real: some twenty-four thousand British, Canadian, and American troops waded ashore along fifty miles of the Normandy coast under fire from cliffs above, into barbed wire and mines, with well over a million more to follow. More than ten thousand Allied soldiers were killed or wounded in the assault, but the beachheads held; Paris was liberated by August 20, and German forces were pulled from the eastern front just as Soviet troops finished the fight at Stalingrad, which the chapter calls the war's actual turning point in Europe.",
+   "framing": "Told through cost and scale together — casualty count, troop numbers, coastline length — as the necessary and successful direct assault on 'Fortress Europe,' while crediting the Soviet victory at Stalingrad, not D-Day itself, as the war's real hinge in Europe.",
+   "quote_en": null,
+   "quote_text": "On June 6, 1944, the second front became a reality when Allied forces stormed the beaches of northern France on D-day. Beginning at 6:30 a.m., some twenty-four thousand British, Canadian, and American troops waded ashore along a fifty-mile piece of the Normandy coast."
+  },
+  {
+   "id": "us-holocaust-liberation-dachau",
+   "title_en": "Confronting the Holocaust: The Liberation of Dachau",
+   "date_display": "April 1945",
+   "location": [
+    "Dachau, Germany",
+    "camps across Nazi-controlled Europe"
+   ],
+   "actors": [
+    "U.S. 45th Infantry Division",
+    "Felix L. Sparks",
+    "Nazi regime",
+    "camp prisoners (Jews, Roma, gay men and lesbians, Jehovah's Witnesses, political prisoners)"
+   ],
+   "summary": "The Holocaust had begun as early as 1933 with Dachau, the first of more than forty thousand camps; six extermination camps built in Poland between 1941 and 1945 killed most new arrivals with poison gas on arrival, and some eleven million people died in the camp system in total, the majority Jewish alongside Roma, gay men and lesbians, Jehovah's Witnesses, and political prisoners. The chapter carries this not as summary but as first-person testimony: a full 'My Story' excerpt from Felix L. Sparks of the liberating 45th Infantry Division, hardened combat veterans who nonetheless could not comprehend what they found — boxcars of corpses, a crematorium and gas chamber, bodies in every stage of decomposition.",
+   "framing": "Chooses eyewitness testimony over narration for its emotional register, letting a soldier's own words ('Dante's Inferno seemed pale') carry the moral weight rather than authorial commentary.",
+   "quote_en": null,
+   "quote_text": "Dante’s Inferno seemed pale compared to the real hell of Dachau. A row of small cement structures near the prison entrance contained a coal-fired crematorium, a gas chamber, and rooms piled high with naked and emaciated corpses."
+  },
+  {
+   "id": "us-yalta-conference",
+   "title_en": "The Yalta Conference",
+   "date_display": "February 1945",
+   "location": [
+    "Yalta, Soviet Union"
+   ],
+   "actors": [
+    "Franklin D. Roosevelt",
+    "Winston Churchill",
+    "Joseph Stalin"
+   ],
+   "summary": "At the Big Three's last meeting together, in February 1945, a visibly sick Roosevelt and a Stalin whose armies were already closing on Berlin struck compromises that strengthened the Soviet position in Eastern Europe — chiefly, letting the Soviet-installed Polish government stand until elections were held. In exchange, Stalin reaffirmed he would join the war against Japan and bring the Soviet Union into the new United Nations; Roosevelt did not live to see the follow-up conference, dying two months later.",
+   "framing": "Presents Yalta's concessions as compromises extracted by circumstance (Roosevelt's health, Stalin's battlefield position) rather than diplomatic failure, while quietly flagging the seeds of postwar friction over Poland — restored here from the CN-jurisdiction draft; the US-jurisdiction draft did not surface this conference as its own event.",
+   "quote_en": null,
+   "quote_text": "The last time the Big Three met was in early February 1945 at Yalta in the Soviet Union. Roosevelt was sick, and Stalin’s armies were pushing the German army back towards Berlin from the east."
+  },
+  {
+   "id": "us-anti-japanese-racism-pacific-war",
+   "title_en": "Wartime Anti-Japanese Racism and the Bataan Death March",
+   "date_display": "1942-1945",
+   "location": [
+    "Bataan and Corregidor, Philippines",
+    "United States (home front)"
+   ],
+   "actors": [
+    "Admiral William Halsey",
+    "American wartime propagandists",
+    "Japanese and American prisoners of war"
+   ],
+   "summary": "The chapter names the racial dimension of the Pacific War directly: wartime propaganda drew Japanese soldiers as 'uncivilized and barbaric, sometimes even inhuman,' unlike the German enemy, and Admiral Halsey told Americans to 'Kill Japs! Kill Japs! Kill more Japs!' It grounds that hatred in real atrocity — the Bataan Death March, in which as many as 650 Americans and 10,000 Filipinos died — and later attributes late-war kamikaze attacks to the same propaganda lens of 'irrational' Japanese martial values, without endorsing that reading itself.",
+   "framing": "Added by the auditor: neither draft surfaced this passage, though the chapter gives it real weight and it is the clearest place in this unit where the US telling names its own wartime racism by name rather than softening it. Divergence-watch: this is the mirror image of Japan's own Pacific War chapters, which teach the same years as a losing war of shrinking productive capacity ending in Midway, Saipan, and the bombs (jp-pacific-war-defeat) — dehumanizing hatred on one side of the Pacific, reckoned defeat on the other, with almost no shared vocabulary between the two tellings.",
+   "quote_en": null,
+   "quote_text": "Admiral William Halsey spoke for many Americans when he urged them to “Kill Japs! Kill Japs! Kill more Japs!” Stories of the dispiriting defeats at Bataan and the Japanese capture of the Philippines at Corregidor in 1942 revealed the Japanese cruelty and mistreatment of Americans."
+  },
+  {
+   "id": "us-pacific-island-hopping-campaign",
+   "title_en": "Island Hopping: The Pacific Campaign, 1942-1945",
+   "date_display": "1942-1945",
+   "location": [
+    "Coral Sea",
+    "Midway",
+    "Guadalcanal",
+    "New Guinea",
+    "Saipan",
+    "Iwo Jima"
+   ],
+   "actors": [
+    "General Douglas MacArthur",
+    "U.S. Navy and Army",
+    "Japanese forces"
+   ],
+   "summary": "After Japan's sweep through the Pacific threatened Australia by February 1942, the Allies turned the tide at Coral Sea and Midway — Japan's first naval defeat since the nineteenth century — then pursued an 'island hopping' strategy under MacArthur that bypassed strongly held but strategically unimportant islands, aiming instead for bases close enough to bring American airpower against Japan itself. By February 1945 the advance had reached Iwo Jima, the last stepping stone before the war's bloodiest island battle.",
+   "framing": "Frames island-hopping as calculated economy of force — selective engagement to save lives and time rather than a battle-by-battle grind — restored here from the US-jurisdiction draft; the CN-jurisdiction draft treated only Okinawa from this broader campaign as its own event.",
+   "quote_en": null,
+   "quote_text": "In the Pacific, MacArthur and the Allied forces pursued an island hopping strategy that bypassed certain island strongholds held by the Japanese that were of little or no strategic value."
+  },
+  {
+   "id": "us-battle-of-okinawa",
+   "title_en": "The Battle of Okinawa",
+   "date_display": "April-July 1945",
+   "location": [
+    "Okinawa, Japan"
+   ],
+   "actors": [
+    "U.S. forces",
+    "Japanese forces",
+    "Okinawan civilians"
+   ],
+   "summary": "Called by the chapter 'the hardest fought and bloodiest battle of the Pacific theater,' Okinawa raged from April into July 1945 and cost seventeen thousand American dead, thirty-six thousand wounded, over 100,000 Japanese troops, and as many as 150,000 civilians — a toll the chapter uses to explain the fear driving the invasion-casualty estimates (as high as 250,000 Americans) that would shape the decision to use the atomic bomb rather than invade the home islands.",
+   "framing": "Given standalone weight and superlative language ('hardest fought and bloodiest') distinct from the rest of the island-hopping campaign, and explicitly wired into the atomic-bomb decision that follows — restored here from the CN-jurisdiction draft, which treated it as its own event; the US-jurisdiction draft folded the same casualty figures into the broader island-hopping narrative.",
+   "quote_en": null,
+   "quote_text": "The battle raged from April 1945 well into July 1945; the island was finally secured at the cost of seventeen thousand American soldiers killed and thirty-six thousand wounded. Japanese forces lost over 100,000 troops."
+  },
+  {
+   "id": "us-atomic-bombing-hiroshima-nagasaki",
+   "title_en": "The Atomic Bombing of Hiroshima and Nagasaki",
+   "date_display": "August 6 and 9, 1945",
+   "location": [
+    "Hiroshima, Japan",
+    "Nagasaki, Japan"
+   ],
+   "actors": [
+    "Harry S. Truman",
+    "Manhattan Project scientists",
+    "crew of the Enola Gay",
+    "Hiroshima and Nagasaki civilians"
+   ],
+   "summary": "The Enola Gay dropped 'Little Boy' on Hiroshima at 8:15 a.m. on August 6, 1945; survivors recalled a bright light, then being blown across the room as heat melted stone and ignited fire through the city — one man watched his mother and brother burn to death, a woman found her own mother's body crumble to ash when she touched it. Roughly seventy thousand died in the blast, a similar number later of radiation; when Japan did not surrender, 'Fat Man' fell on Nagasaki three days later. The chapter refuses a single verdict on why: it weighs the feared cost of a home-island invasion (as many as 250,000 American dead) against the unanswered question of why Nagasaki was bombed so soon after Hiroshima, against the theory that the second bomb was a message to Stalin, and against historians who argue that by 1945 no particular reason was needed at all.",
+   "framing": "The chapter's most deliberately unresolved moment: military-necessity, Cold-War-signaling, and moral-exhaustion explanations are all laid out and none is endorsed, while the human register — individual survivors' memories, not casualty tables alone — is given the most vivid prose in the unit. Divergence-watch: this is the sixth country in the corpus to teach 6/9 August 1945, and the only one to narrate it from the deploying side; Japan's own telling (jp-pacific-war-defeat) folds the bombs into a longer story of national defeat and endurance rather than a debated policy choice.",
+   "quote_en": null,
+   "quote_text": "One man later recalled watching his mother and brother burn to death as fire consumed their home. A female survivor, a child at the time of the attack, remembered finding the body of her mother, which had been reduced to ashes and fell apart as she touched it."
+  },
+  {
+   "id": "us-gi-bill",
+   "title_en": "The GI Bill of Rights",
+   "date_display": "1944 (Servicemen's Readjustment Act)",
+   "location": [
+    "United States"
+   ],
+   "actors": [
+    "Franklin D. Roosevelt",
+    "Congress",
+    "returning veterans"
+   ],
+   "summary": "Passed before the war even ended, the Servicemen's Readjustment Act paid returning veterans a year of unemployment compensation, college or vocational tuition plus a living stipend, and low-interest loans for homes and small businesses — pushing college-degree rates among American men from 5.5 to 7.3 percent in a decade and building the era's skilled middle class. The chapter is careful to name who the bill left out: Black veterans could use their education benefits only at schools that admitted Black students, roughly nine thousand service members discharged for being gay or lesbian were ineligible outright, and benefits for some Mexican American veterans in Texas were denied or delayed.",
+   "framing": "A success story told with its exclusions attached rather than omitted — the same balance the chapter keeps throughout this unit between prosperity and who was denied a share of it. Restored from the CN-jurisdiction draft; the US-jurisdiction draft did not surface this passage.",
+   "quote_en": null,
+   "quote_text": "African American veterans could use their educational benefits only to attend schools that accepted Black students. The approximately nine thousand servicemen and women who were dishonorably discharged because they were gay or lesbian were ineligible for GI Bill benefits."
+  },
+  {
+   "id": "us-japanese-american-postwar-return",
+   "title_en": "The Return of the Japanese",
+   "date_display": "1945",
+   "location": [
+    "West Coast: Washington, Oregon, California"
+   ],
+   "actors": [
+    "Japanese American families"
+   ],
+   "summary": "When Roosevelt ended forced relocation in December 1944 and Japanese Americans were free to go home starting January 1945, many found neighbors still calling them disloyal and dangerous, feelings the chapter traces directly to wartime propaganda's 'horrific accounts' of Japanese brutality and officers' claims that the Japanese were 'inherently savage.' Homes had been vandalized and farms destroyed, 'friends' who had kept possessions for safekeeping had sold them, and reopened businesses were sometimes boycotted by former customers — enough hostility that many families chose to resettle elsewhere rather than return.",
+   "framing": "Added by the auditor: neither draft surfaced this named passage, though it directly continues the internment story from the previous unit (ch. 27) into its aftermath and carries real textbook weight of its own. Divergence-watch: this is the second half of a story largely unmirrored in Japan's own textbooks, which do not follow the diaspora abroad; it also complicates any simple 'wartime injustice, postwar redress' arc by showing the hostility continuing well past the camps' closing.",
+   "quote_en": null,
+   "quote_text": "Many homes had been vandalized and farms destroyed. When Japanese Americans reopened their businesses, former customers sometimes boycotted them."
+  },
+  {
+   "id": "us-fair-deal-civil-rights",
+   "title_en": "Truman's Fair Deal and Civil Rights",
+   "date_display": "1945-1953",
+   "location": [
+    "United States"
+   ],
+   "actors": [
+    "Harry S. Truman",
+    "NAACP",
+    "Congress"
+   ],
+   "summary": "Truman's 'Fair Deal' proposed a federal minimum wage, expanded Social Security, public housing, and national healthcare, and reached explicitly toward Black Americans: he became the first president to address the NAACP, created a Presidential Committee on Civil Rights by executive order, and desegregated the armed forces in 1948 over military objections. A Congress dominated by Republicans and southern Democrats blocked the more 'radical' pieces — national healthcare (defeated by a $1.5 million American Medical Association campaign branding it socialized medicine), a federal anti-lynching law, and a permanent Fair Employment Practices Committee — while passing the union-limiting Taft-Hartley Act over his veto.",
+   "framing": "Presents Truman as reaching further on civil rights than his Congress would follow, with anti-Communist fear (the socialized-medicine attack) doing real work to defeat his most ambitious domestic proposal. Restored from the CN-jurisdiction draft; the US-jurisdiction draft did not surface this passage.",
+   "quote_en": null,
+   "quote_text": "He wanted the Fair Deal to include Americans of color and became the first president to address the National Association for the Advancement of Colored People (NAACP)."
+  },
+  {
+   "id": "us-containment-truman-doctrine",
+   "title_en": "Containment and the Truman Doctrine",
+   "date_display": "1946-1947",
+   "location": [
+    "United States",
+    "Soviet Union",
+    "Greece",
+    "Turkey"
+   ],
+   "actors": [
+    "Harry S. Truman",
+    "George Kennan",
+    "Winston Churchill",
+    "Joseph Stalin"
+   ],
+   "summary": "George Kennan's 1946 'Long Telegram' argued the Soviet Union could not accept peaceful coexistence and had to be contained rather than confronted — a strategy that, filtered through the Eisenhower-era 'domino theory,' shaped U.S. policy for thirty years, alongside Churchill's 'Iron Curtain' speech and a National Security Act that built the CIA, the Air Force, and eventually the Department of Defense. Its first real test came in Greece: when Britain could no longer afford to prop up the government fighting Greek Communists, Truman went to Congress in March 1947 with the doctrine that bears his name, pledging aid to 'free peoples' resisting Communist takeover anywhere — words the chapter quotes at length as a direct primary source.",
+   "framing": "Rebuilds the CN-jurisdiction draft's single broad 'containment' event at the US-jurisdiction draft's level of detail (Kennan's telegram carried through to Truman's own words to Congress), then re-merges it with the Truman Doctrine sub-event the US-jurisdiction draft split out, to keep this unit within the 3-8 event cap; nothing from either draft was dropped, only recombined.",
+   "quote_en": null,
+   "quote_text": "At the present moment in world history nearly every nation must choose between alternative ways of life. The choice is too often not a free one."
+  },
+  {
+   "id": "us-marshall-plan",
+   "title_en": "The Marshall Plan",
+   "date_display": "April 1948 - 1951",
+   "location": [
+    "Western Europe",
+    "France",
+    "Italy"
+   ],
+   "actors": [
+    "George C. Marshall",
+    "Harry S. Truman",
+    "Joseph Stalin"
+   ],
+   "summary": "With Western Europe's factories, transit, and power stations still ruined and Communism gaining ground in France and Italy, Truman and Secretary of State George C. Marshall won Congress over to the European Recovery Program: $13 billion in aid between 1948 and 1951, conditioned on European nations cooperating with each other to receive it. Stalin called it bribery and forbade Eastern Europe from taking any; the chapter follows Marshall himself to Oslo in 1953, the only soldier ever awarded the Nobel Peace Prize, and quotes his acceptance speech at length — a man who supervised military cemeteries speaking of 'the cost of war in human lives' as his reason for building the peace instead.",
+   "framing": "Names Truman's motives as economic, political, and humanitarian all at once rather than picking one, and gives Marshall's own 'My Story' Nobel address the emotional close — restored at its own weight from the US-jurisdiction draft's split; the CN-jurisdiction draft folded it into a single containment paragraph.",
+   "quote_en": null,
+   "quote_text": "The cost of war in human lives is constantly spread before me, written neatly in many ledgers whose columns are gravestones. I am deeply moved to find some means or method of avoiding another calamity of war."
+  },
+  {
+   "id": "us-berlin-blockade-airlift",
+   "title_en": "The Berlin Blockade and Airlift",
+   "date_display": "June 1948 - May 1949",
+   "location": [
+    "Berlin, Germany"
+   ],
+   "actors": [
+    "Joseph Stalin",
+    "Harry S. Truman",
+    "United States, Britain, and France"
+   ],
+   "summary": "When the Western Allies moved to unify their occupation zones and introduced the Deutsche Mark, Stalin cut off all land and water routes into West Berlin in June 1948, hoping to starve the city into submission. The West answered by air instead of by force: a year and roughly two million tons of supplies later, on May 12, 1949, the Soviets lifted the blockade, and within months two German states — a Western-aligned Federal Republic and a Soviet-aligned Democratic Republic — stood where one had been, with NATO formed in between to formalize the new alliance.",
+   "framing": "Framed as containment's first clean win — Western resolve outlasting a Soviet blockade without a shot fired — with the birth of two Germanys and NATO presented as its direct, stabilizing consequence. Found by both drafts independently and merged here.",
+   "quote_en": null,
+   "quote_text": "Unwilling to abandon Berlin, the United States, Great Britain, and France began to deliver all needed supplies to West Berlin by air."
+  },
+  {
+   "id": "us-korean-war",
+   "title_en": "The Korean War",
+   "date_display": "June 1950 - July 1953",
+   "location": [
+    "Korean peninsula",
+    "Pusan",
+    "Inchon",
+    "Chosin Reservoir",
+    "Seoul"
+   ],
+   "actors": [
+    "Kim Il Sung",
+    "Harry S. Truman",
+    "Douglas MacArthur",
+    "Mao Zedong",
+    "Zhou Enlai",
+    "United Nations forces"
+   ],
+   "summary": "When North Korea crossed the 38th parallel on June 25, 1950, the chapter frames it as containment's first Asian test, backed by a UN resolution the Soviets could not veto because they were boycotting the Security Council over China's seat. MacArthur's landing at Inchon reversed the invasion and pushed toward the Chinese border, until Zhou Enlai's armies struck back and drove UN forces from the Chosin Reservoir; when MacArthur pressed for nuclear strikes on China, Truman refused, relieved him for insubordination in April 1951 despite a hero's welcome home, and let the war grind into a stalemate the armistice of July 1953 finally froze near the original border — at a cost the chapter puts at five million dead, most of them Korean civilians.",
+   "framing": "Centers the MacArthur-Truman clash over escalation as the story's moral core — civilian control of the military asserted at real political cost — while naming the war's human toll in full rather than closing on the armistice line alone. Found by both drafts independently and merged here. This is a fourth telling alongside China's (抗美援朝 and Yang Gensi's sacrifice), Japan's (the war next door that revived its own economy), and Mexico's (filed as a distant Cold War episode) — three genuinely non-overlapping distances from the same war.",
+   "quote_en": null,
+   "quote_text": "The Joint Chiefs of Staff agreed, calling the escalation MacArthur had called for “the wrong war, at the wrong place, at the wrong time, and with the wrong enemy.”"
+  },
+  {
+   "id": "us-second-red-scare-mccarthyism",
+   "title_en": "The Second Red Scare and McCarthyism",
+   "date_display": "1947-1954",
+   "location": [
+    "United States"
+   ],
+   "actors": [
+    "Joseph McCarthy",
+    "House Committee on Un-American Activities (HUAC)",
+    "Julius and Ethel Rosenberg",
+    "Klaus Fuchs"
+   ],
+   "summary": "Real espionage — Klaus Fuchs's conviction, the Rosenbergs' 1953 execution despite thin evidence against Ethel — fed loyalty boards, an empowered FBI, and HUAC's blacklist of more than three hundred entertainers, several named by the chapter. Senator Joseph McCarthy rode the fear furthest, accusing the State Department and then other agencies of harboring Communists until the televised Army-McCarthy hearings of 1954 let the public watch his 'intimidation and innuendo' firsthand and the Senate censured him that December. The chapter singles out one 'particularly heinous' strand as its own: the hunt for gay men and lesbians in government, likened by Arthur Miller to the old witch hunts, built on the theory that they were 'morally weak' and blackmail-prone.",
+   "framing": "Distinguishes real security breaches from McCarthy's evidence-free accusations rather than treating the whole era as undifferentiated panic, and uses its strongest language ('heinous,' 'witch hunts') for the Lavender Scare specifically. Found by both drafts independently (as 'Second Red Scare' and 'McCarthyism') and merged here.",
+   "quote_en": null,
+   "quote_text": "One particularly heinous aspect of the hunt for Communists in the United States, likened by playwright Arthur Miller to the witch hunts of old, was its effort to root out gay men and lesbians employed by the government."
+  },
+  {
+   "id": "us-eisenhower-presidency-new-look",
+   "title_en": "The Eisenhower Presidency and the New Look",
+   "date_display": "1952-1961",
+   "location": [
+    "United States"
+   ],
+   "actors": [
+    "Dwight D. Eisenhower",
+    "Adlai Stevenson",
+    "Richard M. Nixon",
+    "John Foster Dulles"
+   ],
+   "summary": "Elected in 1952 on a promise to end the Korean War, Eisenhower governed as a nonpartisan moderate — balancing the budget while expanding Social Security, disliking McCarthy's tactics without confronting him, avoiding new wars in Indochina, Hungary, and Suez alike. His 'New Look' traded conventional forces for a nuclear arsenal built around 'massive retaliation,' so devastating an attacker could never respond, some called it Mutually Assured Destruction; the chapter closes his story with his own 1961 farewell warning about the 'military-industrial complex' he himself had helped build, and the civil-defense pamphlets and Sputnik-driven science funding that kept ordinary Americans living inside that same nuclear anxiety.",
+   "framing": "Uses Eisenhower's own farewell warning as the chapter's verdict on his era, letting the man who built the security state supply its critique. Found by both drafts independently and merged here.",
+   "quote_en": null,
+   "quote_text": "He maintained high levels of defense spending but, in his farewell speech in 1961, warned about the growth of the military-industrial complex, the matrix of relationships between officials in the Department of Defense and executives in the defense industry who all benefited from increases in defense spending."
+  },
+  {
+   "id": "us-suburbanization-levittown",
+   "title_en": "Suburbanization and Levittown",
+   "date_display": "1947-1960",
+   "location": [
+    "Levittown, New York",
+    "New Jersey and Pennsylvania",
+    "suburbs nationwide"
+   ],
+   "actors": [
+    "William Levitt",
+    "GI Bill beneficiaries",
+    "suburban families"
+   ],
+   "summary": "A postwar housing shortage, GI Bill mortgages, and William Levitt's prefabricated construction — houses built and painted in a day — turned homeownership from 43.6 percent of Americans in 1940 to almost 62 percent by 1960; Levittown's $8,000 houses sold a thousand in a single day, and the suburbs grew 46 percent in the 1950s alone, dragging highways, second cars, and drive-through culture behind them. The chapter names the cost directly: neighborhoods enforced conformity down to clothesline rules, and Levitt wrote restrictive covenants into his contracts to keep his communities White.",
+   "framing": "Tells the American Dream and its racial exclusion as one continuous story rather than two, naming Levitt's covenants as plainly as his $8,000 price tag. Found by both drafts independently and merged here.",
+   "quote_en": null,
+   "quote_text": "Levittown homes were similar in other ways as well; most were owned by White families. Levitt used restrictive language in his agreements with potential homeowners to ensure that only White people would live in his communities."
+  },
+  {
+   "id": "us-rock-and-roll",
+   "title_en": "Rock and Roll and Youth Rebellion",
+   "date_display": "1954-1956",
+   "location": [
+    "Cleveland, Ohio",
+    "New York",
+    "United States (national radio and television)"
+   ],
+   "actors": [
+    "Sister Rosetta Tharpe",
+    "Alan Freed",
+    "Bill Haley and His Comets",
+    "Elvis Presley",
+    "Chuck Berry"
+   ],
+   "summary": "Rhythm and blues made by Black artists — Sister Rosetta Tharpe's 'Strange Things Happening Everyday' and Ike Turner's band's 'Rocket 88' both claim the title of first rock and roll record — crossed into White teen culture once disc jockey Alan Freed named the genre and Bill Haley's 'Rock Around the Clock' gave it an anthem in 1954. The chapter reads the music two ways at once: a genuine crossing of the color line, as White teens sought out Chuck Berry and Little Richard, and a source of adult alarm strong enough that television cameras kept Elvis Presley's hips off screen even as more than two-thirds of 1956 radio airplay was rock and roll.",
+   "framing": "Credits Black originators by name before their White popularizers, treating commercial crossover as both appropriation and genuine boundary-crossing at once. Restored from the CN-jurisdiction draft; the US-jurisdiction draft did not surface this passage.",
+   "quote_en": null,
+   "quote_text": "When Elvis Presley appeared on The Ed Sullivan Show, a popular television variety program, the camera deliberately focused on his torso and did not show his swiveling hips or legs shaking in time to the music."
+  },
+  {
+   "id": "us-hollywood-blacklist",
+   "title_en": "The Hollywood Blacklist and HUAC",
+   "date_display": "1947-1950s",
+   "location": [
+    "Hollywood, California",
+    "Washington, D.C."
+   ],
+   "actors": [
+    "House Un-American Activities Committee (HUAC)",
+    "the Hollywood Ten",
+    "Bertolt Brecht",
+    "Edward Dmytryk"
+   ],
+   "summary": "When HUAC called eleven 'unfriendly witnesses' to testify on Communism in the film industry in October 1947, only playwright Bertolt Brecht answered; the other ten refused, were cited for contempt, and within a day studio executives barred the 'Hollywood Ten' from work until they swore they were not Communists. More than three hundred actors, writers, directors, and musicians eventually landed on the industry blacklist — some never worked again, others wrote or directed under assumed names for years.",
+   "framing": "Presented plainly as a chilling effect on free expression rather than a security success — the chapter does not linger on whether any of the accused were actually Communists. Restored from the CN-jurisdiction draft; the US-jurisdiction draft did not surface this passage.",
+   "quote_en": null,
+   "quote_text": "When eleven “unfriendly witnesses” were called to testify before Congress about Communism in the film industry in October 1947, only playwright Bertolt Brecht answered questions."
+  },
+  {
+   "id": "us-early-civil-rights-victories",
+   "title_en": "Early Postwar Civil Rights Victories",
+   "date_display": "1944-1950",
+   "location": [
+    "Virginia",
+    "Texas",
+    "Brooklyn, New York",
+    "London, United Kingdom (1948 Olympics)"
+   ],
+   "actors": [
+    "Irene Morgan",
+    "Heman Marion Sweatt",
+    "Thurgood Marshall",
+    "Jackie Robinson",
+    "Alice Coachman"
+   ],
+   "summary": "Before Brown, the chapter tracks a string of narrower wins that African Americans built through courts and stadiums alike: Irene Morgan's 1946 Supreme Court victory over Virginia's bus segregation, followed by the interracial 'Journey of Reconciliation' testing it; Shelley v. Kraemer (1948) barring courts from enforcing racial housing covenants; and Sweatt v. Painter (1950), where the Court rejected a hastily built separate Black law school as no substitute for the University of Texas's own. Outside the courts, Jackie Robinson broke Major League Baseball's color line at first base for the Brooklyn Dodgers on April 15, 1947, and Alice Coachman became the first Black woman to win Olympic gold in 1948 — symbolic cracks, the chapter says plainly, in a still-standing wall.",
+   "framing": "Added by the auditor: neither draft surfaced this named section ('Early Victories'), though it is the direct legal and cultural runway to Brown v. Board two pages later and the chapter itself calls these wins 'mere cracks in the wall of segregation' rather than the finished story.",
+   "quote_en": null,
+   "quote_text": "On April 15, 1947, Jackie Robinson started for the Brooklyn Dodgers, playing first base. He was the first African American to play baseball in the National League, breaking the color barrier."
+  },
+  {
+   "id": "us-brown-v-board-little-rock",
+   "title_en": "Brown v. Board of Education and the Little Rock Crisis",
+   "date_display": "1954-1959",
+   "location": [
+    "Topeka, Kansas",
+    "Little Rock, Arkansas"
+   ],
+   "actors": [
+    "Thurgood Marshall",
+    "Earl Warren",
+    "the Little Rock Nine",
+    "Elizabeth Eckford",
+    "Orval Faubus",
+    "Dwight D. Eisenhower"
+   ],
+   "summary": "Using sociological evidence from Kenneth Clark and Gunnar Myrdal, NAACP counsel Thurgood Marshall persuaded a unanimous Supreme Court in 1954 that segregated schools made Black children feel inferior even where facilities were equal, overturning Plessy v. Ferguson — but 'all deliberate speed' proved slow, and it took Arkansas Governor Orval Faubus calling out the National Guard against nine Black teenagers, fifteen-year-old Elizabeth Eckford turned away alone into a threatening White crowd, before Eisenhower federalized the Guard and sent the 101st Airborne to walk the Little Rock Nine to class — the first federal troops protecting Black rights in the South since Reconstruction. Marshall himself, reflecting decades later, is quoted refusing any easy ending: the courts alone were never the 'final solution.'",
+   "framing": "Runs the legal victory and the years of enforced defiance it took to make it real as one continuous story, closing on Marshall's own later warning against the myth that the fight had been won — restored to a single event here (matching the CN-jurisdiction draft's original scope) after the US-jurisdiction draft split it in two, to keep this unit within the 3-8 event cap; no material from either draft was dropped, only recombined.",
+   "quote_en": null,
+   "quote_text": "Be aware of that myth, that everything is going to be all right. Don’t give in."
+  },
+  {
+   "id": "us-emmett-till-murder",
+   "title_en": "The Murder of Emmett Till",
+   "date_display": "August 1955",
+   "location": [
+    "Money, Mississippi"
+   ],
+   "actors": [
+    "Emmett Till",
+    "Mamie Till (Till's mother)"
+   ],
+   "summary": "A fourteen-year-old from Chicago visiting relatives in Mississippi, Emmett Till was abducted at night days after a remark to a White woman in a store; his beaten and mutilated body was pulled from a river three days later. The chapter gives his mother's choice its own weight: she insisted on an open casket 'to reveal the brutality of southern racism,' and the murder of a child guilty of nothing more than a casual remark, followed by the acquittal of the two men who admitted killing him, seized the nation's attention in a way the chapter directly credits with moving Rosa Parks toward the stand she would take four months later.",
+   "framing": "Added by the auditor: both drafts mentioned Till only in passing as Montgomery's backstory, but the chapter gives his mother's decision and its national effect its own paragraph and its most emotionally direct language in this unit — exactly the kind of textbook-weighted, moving material the audit brief asks to be surfaced on its own rather than folded into an adjacent event.",
+   "quote_en": null,
+   "quote_text": "Till’s mother insisted on an open-casket funeral; she wished to use her son’s body to reveal the brutality of southern racism. The murder of a child who had been guilty of no more than a casual remark captured the nation’s attention, as did the acquittal of the two men who admitted killing him."
+  },
+  {
+   "id": "us-montgomery-bus-boycott",
+   "title_en": "The Montgomery Bus Boycott",
+   "date_display": "December 1955 - December 1956",
+   "location": [
+    "Montgomery, Alabama"
+   ],
+   "actors": [
+    "Rosa Parks",
+    "Martin Luther King Jr.",
+    "Women's Political Council"
+   ],
+   "summary": "When NAACP member Rosa Parks was arrested on December 1, 1955, for refusing to give up her bus seat, the Women's Political Council organized a boycott that kept forty thousand Black riders off Montgomery's buses on its very first day and, sustained by carpools, discounted Black-owned taxis, and walking, held for 381 days under a young minister named Martin Luther King Jr. The chapter credits the Women's Political Council's organizing as much as the ministers who rallied their congregations, and closes on the courts, not just the crowds: an Alabama federal court and then the Supreme Court itself ruled the segregation ordinance unconstitutional.",
+   "framing": "Names Parks as a deliberate NAACP actor rather than a spontaneous tired woman, and credits the Women's Political Council's organizing infrastructure over individual heroism alone. Found by both drafts independently and merged here.",
+   "quote_en": null,
+   "quote_text": "On December 1, 1955, Rosa Parks refused to give her seat to a White man, and the Montgomery police arrested her."
+  },
+  {
+   "id": "us-kennedy-new-frontier",
+   "title_en": "The Kennedy Promise: A New Frontier",
+   "date_display": "1960–1963",
+   "location": [
+    "United States"
+   ],
+   "actors": [
+    "John F. Kennedy",
+    "Jacqueline Kennedy",
+    "Richard M. Nixon",
+    "Robert McNamara",
+    "Robert F. Kennedy"
+   ],
+   "summary": "John F. Kennedy is introduced as the young, telegenic symbol of a restless new decade, defeating Richard Nixon in the first televised debate and winning the White House by the narrowest popular-vote margin since 1888. His inaugural address challenged Americans to \"ask not what your country can do for you\" and set lofty Cold War goals — from a moon landing to a Peace Corps of idealistic volunteers — while his cautious, narrowly-won presidency delivered more in poverty relief than in civil rights. By November 1963 the same \"flexible response\" doctrine that sent Green Berets abroad had also quietly grown to sixteen thousand U.S. military advisors in South Vietnam, a commitment the chapter records almost in passing beside the glamour of the New Frontier.",
+   "framing": "The chapter foregrounds Kennedy's style, youth and rhetoric — Jackie's fashion, sailing photographs — while his grave wartime injuries and health struggles stay backstage. Civil rights caution is named directly ('he remained hesitant to propose new civil rights legislation'); the Vietnam advisory build-up under Kennedy himself is present but understated next to the New Frontier's idealism.",
+   "quote_en": null,
+   "quote_text": "Ask not what your country can do for you; ask what you can do for your country"
+  },
+  {
+   "id": "us-cuba-bay-of-pigs-missile-crisis",
+   "title_en": "Cuba: From the Bay of Pigs to the Missile Crisis",
+   "date_display": "1961–1962",
+   "location": [
+    "Cuba",
+    "United States",
+    "Soviet Union"
+   ],
+   "actors": [
+    "John F. Kennedy",
+    "Fidel Castro",
+    "Nikita Khrushchev",
+    "Robert F. Kennedy",
+    "Anatoly Dobrynin",
+    "Central Intelligence Agency"
+   ],
+   "summary": "Inheriting a CIA plan to topple Fidel Castro, Kennedy allowed roughly fourteen hundred Cuban exiles to storm the Bay of Pigs in April 1961, then withdrew the promised air support; the invasion collapsed within a day and became, in the chapter's own words, \"a major foreign policy disaster.\" Eighteen months later Soviet missile sites were photographed in Cuba, and Kennedy answered with a naval quarantine and a televised ultimatum while both superpowers readied bombers for a first strike. Khrushchev backed down in exchange for a public pledge not to invade Cuba and a secret promise to remove American missiles from Turkey, and the brink-of-war moment ended with a Washington–Moscow hotline and the 1963 Limited Test Ban Treaty.",
+   "framing": "The Bay of Pigs is named a 'disaster' without excuse-making; the Missile Crisis, by contrast, is framed as Kennedy's finest hour, his 'steely performance.' The secret Turkey missile trade is disclosed but described as kept from the public at the time — the chapter shows the private deal, not only the public victory.",
+   "quote_en": null,
+   "quote_text": "The world held its breath awaiting the Soviet reply."
+  },
+  {
+   "id": "us-kennedy-assassination-1963",
+   "title_en": "The Assassination of John F. Kennedy",
+   "date_display": "November 22, 1963",
+   "location": [
+    "Dallas, Texas"
+   ],
+   "actors": [
+    "John F. Kennedy",
+    "Lee Harvey Oswald",
+    "Jack Ruby",
+    "Lyndon B. Johnson",
+    "Earl Warren"
+   ],
+   "summary": "On November 22, 1963, shots rang out as Kennedy's motorcade passed through Dallas, and the president was pronounced dead within the hour; Lee Harvey Oswald, arrested that afternoon, was himself shot dead two days later by nightclub owner Jack Ruby before he could stand trial. The Warren Commission, appointed by new president Lyndon Johnson to quiet the rumors, concluded Oswald had acted alone, but the chapter notes the verdict \"failed to satisfy many\" and that conspiracy theories have endured ever since. The book frames the assassination as tragedy overtaking promise — cutting short a young presidency only just redeemed by its 'steely performance' during the Missile Crisis.",
+   "framing": "The chapter opens with Kennedy's 1970 posthumous portrait — head bowed, eyes unpainted — using an artwork rather than the shooting itself as the chapter's emotional overture. The Warren Commission's finding is presented as official but not the last word; no rival theory is endorsed.",
+   "quote_en": null,
+   "quote_text": "It depicts the president with his head down, because Shikler did not wish to paint the dead man's eyes."
+  },
+  {
+   "id": "us-great-society-1964-1968",
+   "title_en": "Lyndon Johnson's Great Society",
+   "date_display": "1964–1968",
+   "location": [
+    "United States"
+   ],
+   "actors": [
+    "Lyndon B. Johnson",
+    "Sargent Shriver",
+    "Congress"
+   ],
+   "summary": "Lyndon Johnson used his mastery of Congress to enact the reforms Kennedy had proposed, driving through Medicare, Medicaid, federal education funding, and a 'war on poverty' that by his presidency's end had cut the poverty rate nearly in half. But the chapter follows the Great Society to its undoing: as war spending in Vietnam grew, less remained to fight poverty at home, and nearly two-thirds of eligible African Americans were drafted while fewer than a third of white men were — deepening the very inequality Johnson had promised to heal. Conservative critics, the chapter notes, blamed the programs themselves for fostering dependency and debt, a charge it calls 'intuitively compelling' yet lacking 'conclusive evidence.'",
+   "framing": "The chapter gives Johnson's programs a full accounting of scale and success (poverty nearly halved) while also naming Vietnam as the 'greatest casualty' of the Great Society and quantifying the draft's racial unfairness — a rare moment where a celebrated reform's undoing is left to sit unresolved rather than smoothed over.",
+   "quote_en": null,
+   "quote_text": "By combatting racial discrimination and attempting to eliminate poverty, the reforms of the Johnson administration changed the nation."
+  },
+  {
+   "id": "us-civil-rights-act-1964",
+   "title_en": "The Civil Rights Act of 1964",
+   "date_display": "1964",
+   "location": [
+    "Washington, DC"
+   ],
+   "actors": [
+    "Lyndon B. Johnson",
+    "John F. Kennedy",
+    "Congress"
+   ],
+   "summary": "Proposed by Kennedy in June 1963 after violence at the University of Alabama, the civil rights bill had passed the House but stalled in a Senate filibuster when Kennedy was killed. Johnson marshaled \"his considerable personal influence and memories of his fallen predecessor\" to break the filibuster, and the Civil Rights Act of 1964 — called \"the most far-reaching civil rights act yet passed by Congress\" — banned discrimination in public accommodations and employment and created the Equal Employment Opportunity Commission. Kennedy, the book notes pointedly, \"would not live to see his bill enacted.\"",
+   "framing": "The chapter credits Johnson's personal will and grief for his 'fallen predecessor' rather than mass protest for finally breaking the Senate filibuster — a more top-down telling than the grassroots framing the movement receives elsewhere in the book. Both drafts of this unit omitted the Act entirely, jumping straight to 1965's Voting Rights Act; restored here given its dedicated passage and historic weight.",
+   "quote_en": null,
+   "quote_text": "The Civil Rights Act of 1964, the most far-reaching civil rights act yet passed by Congress, banned discrimination in public accommodations, sought to aid schools in efforts to desegregate, and prohibited federal funding of programs that permitted racial segregation."
+  },
+  {
+   "id": "us-voting-rights-act-1965",
+   "title_en": "Bloody Sunday and the Voting Rights Act",
+   "date_display": "March–August 1965",
+   "location": [
+    "Selma, Alabama",
+    "Washington, DC"
+   ],
+   "actors": [
+    "Martin Luther King Jr.",
+    "Lyndon B. Johnson",
+    "George Wallace",
+    "John Lewis"
+   ],
+   "summary": "On March 7, 1965, state police met unarmed voting-rights marchers crossing Selma's Edmund Pettus Bridge with batons and tear gas, and the televised violence of 'Bloody Sunday' reached newspapers 'around the world.' Deeply disturbed, and confronting Governor George Wallace's refusal to act, Johnson introduced the Voting Rights Act, which outlawed literacy tests and other barriers that had kept African Americans from the polls. Within two years a quarter of a million new Black voters had registered, and the chapter frames the law as grassroots suffering translated, through television, into federal action.",
+   "framing": "The chapter credits the power of televised images of violence — not organizing alone — for creating the political will behind the Act. It closes the arc begun with Kennedy's caution: what he would not risk, Bloody Sunday's cameras forced Johnson's hand to do.",
+   "quote_en": null,
+   "quote_text": "Images of White brutality appeared on television screens throughout the nation and in newspapers around the world."
+  },
+  {
+   "id": "us-gulf-of-tonkin-1964",
+   "title_en": "The Gulf of Tonkin Resolution",
+   "date_display": "August 2–10, 1964",
+   "location": [
+    "Gulf of Tonkin, Vietnam",
+    "Washington, DC"
+   ],
+   "actors": [
+    "Lyndon B. Johnson",
+    "Robert McNamara",
+    "Congress"
+   ],
+   "summary": "After the destroyer USS Maddox reported a torpedo-boat attack in the Gulf of Tonkin on August 2, 1964, and a second, disputed attack two days later, Congress passed the Gulf of Tonkin Resolution with only two dissenting votes. The chapter states plainly that the National Security Agency has since \"revealed that the August 4 attacks did not occur\" and that Johnson himself doubted the report at the time — yet the resolution still passed, handing the president power to wage war in Vietnam without a formal declaration. It marks, in the book's own words, the moment the American role changed \"from advisor to combatant.\"",
+   "framing": "The chapter's own text undercuts the resolution's legitimacy in real time, naming the false pretext explicitly rather than leaving it to later scholarship — an unusually blunt admission embedded in the narrative itself.",
+   "quote_en": null,
+   "quote_text": "The resolution gave President Johnson the authority to use military force in Vietnam without asking Congress for a declaration of war."
+  },
+  {
+   "id": "us-tet-offensive-1968",
+   "title_en": "The Tet Offensive and Johnson's Withdrawal",
+   "date_display": "January–March 1968",
+   "location": [
+    "South Vietnam",
+    "Saigon",
+    "Washington, DC"
+   ],
+   "actors": [
+    "Lyndon B. Johnson",
+    "General William Westmoreland",
+    "Eugene McCarthy",
+    "Robert F. Kennedy"
+   ],
+   "summary": "Weeks after General Westmoreland had promised the war's end was 'in sight,' North Vietnamese and Viet Cong forces struck nearly one hundred South Vietnamese cities at once in the January 1968 Tet Offensive. American and South Vietnamese troops recaptured every position and inflicted far heavier losses than they suffered, but the chapter stresses that the gap between the war's true course and what officials had promised — not the battle itself — broke public confidence. Confronting a stronger-than-expected primary challenge and his own declining standing, Johnson opened peace talks and withdrew from the 1968 race, ending the Great Society president's own political future along with his war.",
+   "framing": "Even though the chapter states plainly that Tet was a battlefield defeat for the Communists, it frames the offensive as America's psychological turning point — a rare case where the book explicitly separates military fact from political consequence. Divergence-watch: a future Vietnamese lane would very likely center Tet as a strategic and moral victory, not a battlefield loss redeemed only by American perception.",
+   "quote_en": null,
+   "quote_text": "Disastrous surprise attacks like the Tet Offensive persuaded many that the war would not be over soon and raised doubts about whether Johnson's administration was telling the truth about the real state of affairs."
+  },
+  {
+   "id": "us-greensboro-freedom-rides-1960-1961",
+   "title_en": "The Greensboro Sit-in and the Freedom Rides",
+   "date_display": "1960–1961",
+   "location": [
+    "Greensboro, North Carolina",
+    "the Deep South (Freedom Rides route)"
+   ],
+   "actors": [
+    "Ezell Blair Jr.",
+    "Joseph McNeil",
+    "David Richmond",
+    "Franklin McCain",
+    "Ella Baker",
+    "John Lewis",
+    "Congress of Racial Equality (CORE)",
+    "Student Nonviolent Coordinating Committee (SNCC)"
+   ],
+   "summary": "On February 1, 1960, four Black college freshmen sat at a segregated Woolworth's counter in Greensboro and refused to leave; hostile whites poured sugar and ketchup on their heads, but within two months the sit-in tactic had spread to fifty-four cities. Grassroots organizer Ella Baker, who \"had grown up listening to her grandmother's stories about life as an enslaved person,\" helped the students found the Student Nonviolent Coordinating Committee on a philosophy of 'participatory democracy' rather than elite leadership. The following year interracial Freedom Riders tested a Supreme Court desegregation ruling on southern buses and were beaten by mobs and firebombed outside Anniston, Alabama — violence the chapter presents as the price of forcing federal law into the open.",
+   "framing": "The chapter credits grassroots activists like Ella Baker, not elite leadership or the federal government, as the true engine of the sit-in and Freedom Ride tactics — 'participatory democracy' is named directly as her philosophy, contrasted with deference to 'educated elites and experts.'",
+   "quote_en": null,
+   "quote_text": "Hostile White people responded with threats and taunted the students by pouring sugar and ketchup on their heads."
+  },
+  {
+   "id": "us-march-on-washington-1963",
+   "title_en": "The March on Washington for Jobs and Freedom",
+   "date_display": "August 28, 1963",
+   "location": [
+    "Washington, DC"
+   ],
+   "actors": [
+    "Martin Luther King Jr.",
+    "John F. Kennedy"
+   ],
+   "summary": "On the hundredth anniversary of the Emancipation Proclamation and the eighth anniversary of Emmett Till's murder, more than 200,000 people gathered at the Lincoln Memorial to pressure Kennedy on civil rights. Martin Luther King Jr.'s \"I Have a Dream\" speech is named the movement's \"high point,\" establishing \"the legitimacy of its goals\" — though the chapter is careful to add that the speech \"did not prevent White terrorism in the South\" nor make nonviolence a permanent strategy.",
+   "framing": "The march is framed as a rhetorical triumph, but the chapter immediately qualifies its impact — nonviolence's limits and continuing terrorism are named in the same breath as the speech's fame, avoiding a purely celebratory close.",
+   "quote_en": null,
+   "quote_text": "The date was the eighth anniversary of the brutal racist murder of fourteen-year-old Emmett Till in Money, Mississippi."
+  },
+  {
+   "id": "us-birmingham-letter-1963",
+   "title_en": "Birmingham and the Letter from a Birmingham Jail",
+   "date_display": "April–fall 1963",
+   "location": [
+    "Birmingham, Alabama"
+   ],
+   "actors": [
+    "Martin Luther King Jr.",
+    "Southern Christian Leadership Conference (SCLC)"
+   ],
+   "summary": "SCLC's Birmingham campaign, the most-noticed of 186 simultaneous 1963 protests, was met by police firehoses and dogs turned on demonstrators, including children, broadcast around the world. Jailed on Easter Sunday, King answered white clergymen's pleas for patience with the 'Letter from a Birmingham Jail,' arguing African Americans had \"waited patiently for more than three hundred years\" and \"the time for waiting was over.\" The chapter gives the letter its own primary-source box, calling it one of the movement's \"most cogent, impassioned, and succinct statements.\"",
+   "framing": "The textbook devotes a full 'Defining American' primary-source box to King's own words rather than paraphrasing them — the letter's indictment of moderate white churches is quoted directly and at length, the sharpest first-person critique in the chapter.",
+   "quote_en": null,
+   "quote_text": "In the midst of blatant injustices inflicted upon the Negro, I have watched white churches stand on the sideline and merely mouth pious irrelevancies and sanctimonious trivialities."
+  },
+  {
+   "id": "us-mississippi-freedom-summer-1964",
+   "title_en": "Mississippi Freedom Summer",
+   "date_display": "Summer 1964",
+   "location": [
+    "Mississippi"
+   ],
+   "actors": [
+    "SNCC",
+    "James Chaney",
+    "Michael Schwerner",
+    "Andrew Goodman",
+    "Fannie Lou Hamer",
+    "Robert Parris Moses",
+    "Ku Klux Klan"
+   ],
+   "summary": "SNCC brought hundreds of Northern White college students to Mississippi in 1964 to register Black voters and build 'freedom schools,' and volunteers were beaten, arrested, and burned out; three organizers, James Chaney, Michael Schwerner and Andrew Goodman, were murdered by the Klan after local police handed them over following a staged arrest. That same summer Fannie Lou Hamer and others founded the Mississippi Freedom Democratic Party to challenge the all-white state party, but the Democratic National Convention allowed only two of its delegates to be seated, and only as nonvoting observers.",
+   "framing": "Both drafters of this unit omitted Freedom Summer or (in one draft) omitted it while the other kept it; restored here given its historic weight. The chapter names the local police's direct complicity in the murders plainly ('with the help of police') rather than treating it as rogue Klan violence alone, and closes the episode not with justice but with the party establishment still refusing the MFDP a real vote — an unresolved ending.",
+   "quote_en": null,
+   "quote_text": "Three civil rights workers, James Chaney, Michael Schwerner, and Andrew Goodman, were killed by the Ku Klux Klan with the help of police."
+  },
+  {
+   "id": "us-mlk-assassination-black-power-1965-1968",
+   "title_en": "Martin Luther King's Assassination and the Rise of Black Power",
+   "date_display": "1965–1968",
+   "location": [
+    "Memphis, Tennessee",
+    "Watts, Los Angeles",
+    "cities nationwide"
+   ],
+   "actors": [
+    "Martin Luther King Jr.",
+    "James Earl Ray",
+    "Stokely Carmichael",
+    "Malcolm X",
+    "Huey Newton",
+    "Bobby Seale",
+    "Black Panther Party"
+   ],
+   "summary": "Between 1964 and 1968 the country saw 329 riots in 257 cities, including Watts in 1965, where thirty-four people — most of them Black — died at the hands of police and the National Guard; the chapter locates the anger in Great Society programs that never reached the 'abysmally lacking' healthcare, jobs, and housing of Black urban neighborhoods. Amid this frustration, Malcolm X preached separatism until his 1965 assassination, Stokely Carmichael turned SNCC toward 'Black Power' and expelled its white members, and the Black Panther Party armed itself for community self-defense. King's own assassination in Memphis on April 4, 1968 — he had gone to support striking sanitation workers — set off riots in over a hundred cities; the chapter notes pointedly that most burned businesses were White-owned, correcting the era's assumption that Black Americans were only \"destroying their own neighborhoods.\"",
+   "framing": "The chapter takes real care to correct the period's dominant narrative — that riots were Black self-destruction — by naming that most targeted businesses were White-owned. It treats Black Power (Carmichael, Malcolm X, the Panthers) as a coherent response to nonviolence's limits rather than mere disorder, giving Malcolm X's rhetoric and the Panthers' Marxism space without editorializing. Neither draft of this unit surfaced the Black Power/riots material at all — the single largest restoration in this unit.",
+   "quote_en": null,
+   "quote_text": "Within hours, the nation's cities exploded with violence as angry African Americans, shocked by his murder, burned and looted inner-city neighborhoods across the country"
+  },
+  {
+   "id": "us-loving-v-virginia-1967",
+   "title_en": "Loving v. Virginia",
+   "date_display": "1958–1967",
+   "location": [
+    "Virginia",
+    "Washington, DC"
+   ],
+   "actors": [
+    "Richard Loving",
+    "Mildred Loving",
+    "American Civil Liberties Union",
+    "U.S. Supreme Court"
+   ],
+   "summary": "Richard and Mildred Loving married in Washington, DC in 1958 to escape Virginia's ban on interracial marriage, but police entered their home after midnight to arrest them for it; a judge suspended their sentence only on condition they leave the state. After nearly a decade fighting with the ACLU's help, the Lovings won a unanimous 1967 Supreme Court ruling striking down every state's race-based marriage law under the Fourteenth Amendment. The chapter notes the case has since \"been referenced in several court decisions regarding same-sex marriage\" — a quiet marker of how far its reach outlasted its own moment.",
+   "framing": "Restored here — neither draft surfaced it. Tucked at the end of the Black Power section rather than given its own headline, the chapter treats Loving v. Virginia almost as coda, yet flags its long afterlife in same-sex marriage jurisprudence, a rare moment the book reaches past its own era to a much later legal echo.",
+   "quote_en": null,
+   "quote_text": "After a series of appellate decisions, the Loving v. Virginia case reached the Supreme Court, which in 1967 unanimously ruled that the race-based marriage prohibitions violated several aspects of the 14th Amendment."
+  },
+  {
+   "id": "us-mexican-american-civil-rights-1947-1970",
+   "title_en": "The Mexican American Civil Rights Movement",
+   "date_display": "1947–1970",
+   "location": [
+    "California",
+    "Texas",
+    "New Mexico",
+    "Colorado"
+   ],
+   "actors": [
+    "Cesar Chavez",
+    "Dolores Huerta",
+    "Larry Itliong",
+    "Rodolfo 'Corky' Gonzales",
+    "Reies López Tijerina",
+    "United Farm Workers"
+   ],
+   "summary": "Mexican Americans won their earliest civil rights victories in the federal courts — Mendez v. Westminster (1947) and Hernandez v. Texas (1954) — before Cesar Chavez and Dolores Huerta's National Farm Workers Association merged with Filipino grape pickers led by Larry Itliong to form the United Farm Workers. Chavez's consumer boycott and 1966 march to Sacramento, backed by Martin Luther King Jr.'s telegram calling him 'brother,' ended in the growers' recognition of the union in 1970, though \"the farm workers did not gain all they sought.\" Alongside labor organizing, the Chicano Movement — Corky Gonzales's Crusade for Justice, Reies López Tijerina's fight to reclaim New Mexican land grants, and the student-driven La Raza Unida party — pressed for the political power and cultural pride the chapter presents as the Mexican American echo of Black Power.",
+   "framing": "The chapter calls the farm workers' struggle 'the highest-profile' Mexican American civil rights fight, but gives real space to the broader Chicano Movement's land and political claims too — Tijerina's fight over 'illegally expropriated ancestral lands' echoes, unremarked, the Native American land grievances taught two chapters over. Both drafts kept the UFW narrative but neither surfaced Mendez, Hernandez, or the wider Chicano Movement; merged into one event here to preserve the well-drafted UFW quote while restoring the missing legal and political context.",
+   "quote_en": null,
+   "quote_text": "In 1965, when Filipino grape pickers led by Filipino American Larry Itliong went on strike to call attention to their plight, Chavez lent his support. Workers organized by the NFWA also went on strike, and the two organizations merged to form the United Farm Workers."
+  },
+  {
+   "id": "us-womens-rights-movement-1963-1970",
+   "title_en": "The Women's Rights Movement: Friedan to NOW",
+   "date_display": "1963–1970",
+   "location": [
+    "United States"
+   ],
+   "actors": [
+    "Betty Friedan",
+    "Gloria Steinem",
+    "Dorothy Pittman-Hughes",
+    "National Organization for Women (NOW)"
+   ],
+   "summary": "Betty Friedan's 1963 bestseller The Feminine Mystique named suburban housewives' unfulfillment the same year Title VII of the Civil Rights Act banned sex discrimination in employment — added almost as an afterthought by a congressman who thought the idea too radical to pass. In 1966 Friedan helped found the National Organization for Women to pursue an Equal Rights Amendment and full legal equality, while the newly FDA-approved birth control pill, used by six million women within five years, let women 'delay marriage' and pursue work or college. When New York Radical Women crowned a sheep 'Miss America' in 1968 to protest the pageant's exploitation and its whites-only rule, news coverage mockingly (and inaccurately) branded it a 'bra burning' — the chapter's own aside on how the press trivialized the movement it was covering.",
+   "framing": "Restored here — one draft covered only NOW's founding in a single thin paragraph, the other omitted the women's movement entirely. The chapter treats the press's 'bra-burning' label as a specific act of trivialization, naming the true protest (tossing girdles, curlers and heels into a 'freedom trash can') and defending the movement's own account over the media's mocking one.",
+   "quote_en": null,
+   "quote_text": "Framed by a statement of purpose written by Friedan, the agenda began by proclaiming NOW's goal to make possible women's participation in all aspects of American life and to gain for them all the rights enjoyed by men."
+  },
+  {
+   "id": "us-woodstock-counterculture-1969",
+   "title_en": "Woodstock and the Counterculture",
+   "date_display": "August 15–18, 1969",
+   "location": [
+    "Bethel, New York"
+   ],
+   "actors": [
+    "hippie counterculture",
+    "Richie Havens",
+    "Swami Satchidananda",
+    "nearly 400,000 festival-goers"
+   ],
+   "summary": "The counterculture that rejected \"the bland homogeneity of American middle-class life\" found its emblem in Woodstock, where nearly 400,000 people overwhelmed a rural New York dairy farm in August 1969 after organizers gave up trying to charge admission. Thirty-two acts played through three rainy days of shared marijuana, LSD, and music that the chapter calls \"the cultural touchstone of a generation\" — \"no other event\" it says, symbolized the era's freedom as well. A firsthand account included in the chapter recalls dropping acid on the hillside and finding, amid the mud and crowds, that \"everything was just fine\" — the book's clearest window into the era's own sense of its own freedom.",
+   "framing": "The chapter narrates the drug use neutrally rather than as cautionary — the first-person Weiser account of dropping LSD is presented without editorial comment, folded into a broader story of freedom rather than excess.",
+   "quote_en": null,
+   "quote_text": "No other event better symbolized the cultural independence and freedom of Americans coming of age in the 1960s."
+  },
+  {
+   "id": "us-aim-alcatraz-wounded-knee-1969-1973",
+   "title_en": "The American Indian Movement: From Alcatraz to Wounded Knee",
+   "date_display": "1968–1973",
+   "location": [
+    "Alcatraz Island, California",
+    "Wounded Knee, South Dakota",
+    "Washington, DC"
+   ],
+   "actors": [
+    "Dennis Banks",
+    "George Mitchell",
+    "Clyde Bellecourt",
+    "Richard Oakes",
+    "Russell Means",
+    "American Indian Movement (AIM)"
+   ],
+   "summary": "Formed in 1968 amid statistics the chapter lays out starkly — Native life expectancy twenty-three years below the national average, reservation unemployment at 50 percent — the American Indian Movement occupied Alcatraz Island for nineteen months starting in November 1969, offering to buy it back for \"$24 in glass beads and red cloth\" in ironic mirror of the land's original sale. After a 1972 march on Washington's Bureau of Indian Affairs, AIM's \"most dramatic\" action came in February 1973: a seventy-one-day armed siege at Wounded Knee, South Dakota, site of the 1890 massacre, that left two Native Americans dead before the Nixon administration restored millions of acres of tribal land and expanded funding for Native health, education, and legal services.",
+   "framing": "The occupiers' own proclamation is quoted at length in a 'Defining American' primary-source box — a rare instance where the chapter lets an indigenous voice, not a later historian's summary, frame the argument. Wounded Knee's two Native American deaths are stated plainly, without further comment on accountability. Restored the Wounded Knee siege here, entirely absent from both drafts, by broadening the Alcatraz event to match the chapter's own continuous 'American Indian Protest' narrative.",
+   "quote_en": null,
+   "quote_text": "We, the native Americans, re-claim the land known as Alcatraz Island in the name of all American Indians by right of discovery."
+  },
+  {
+   "id": "us-gay-rights-stonewall-to-milk-1950-1978",
+   "title_en": "Gay Rights: From Stonewall to Harvey Milk",
+   "date_display": "1950–1978",
+   "location": [
+    "Los Angeles",
+    "San Francisco",
+    "Greenwich Village, New York"
+   ],
+   "actors": [
+    "Stonewall Inn patrons",
+    "Harvey Milk",
+    "Kathy Kozachenko",
+    "Gay Liberation Front"
+   ],
+   "summary": "Before Stonewall, the chapter notes, LGBTQ people's \"very existence was criminalized\" in most states; the first gay-rights organizations — the Mattachine Society (1950) and Daughters of Bilitis (1955) — organized quietly against that backdrop. Everything changed on June 28, 1969, when patrons at New York's Stonewall Inn fought back against a police raid, especially the transgender customers who were \"particular targets for police harassment\"; the riot lasted two nights and gave rise to the Gay Liberation Front and a new call to 'come out.' Illinois decriminalized same-sex relations as early as 1962, and by the late 1970s Kathy Kozachenko and Harvey Milk had become the first openly gay Americans elected to office — though Milk's tenure on San Francisco's board of supervisors ended when a former colleague shot and killed him.",
+   "framing": "The chapter frames Stonewall's violence as a defensive response to 'sustained harassment,' not lawlessness, and closes the thread with Milk's assassination — placing a hard-won electoral victory next to its violent undoing, without smoothing over the loss. Both drafts stopped at Stonewall itself; broadened here to the chapter's full 'GAY RIGHTS' arc, restoring Milk's election and murder.",
+   "quote_en": null,
+   "quote_text": "Angered by the brutal treatment of the prisoners, the crowd attacked. Beer bottles and bricks were thrown."
+  },
+  {
+   "id": "us-womens-political-breakthroughs-1968-1979",
+   "title_en": "Shirley Chisholm and the Fight for the Equal Rights Amendment",
+   "date_display": "1968–1979",
+   "location": [
+    "United States",
+    "Washington, DC"
+   ],
+   "actors": [
+    "Shirley Chisholm",
+    "Patsy Mink",
+    "Bella Abzug",
+    "Gloria Steinem",
+    "National Organization for Women (NOW)"
+   ],
+   "summary": "In 1968 Shirley Chisholm became the first Black woman elected to Congress, and in 1972 she mounted a groundbreaking presidential run — barred from televised debates by her own party and given only one speech, she reflected, \"Black male politicians are no different from white male politicians. This 'woman thing' is so deep.\" The same years brought Title IX (1972), co-authored by first Asian American congresswoman Patsy Mink to ban sex discrimination in education, and the National Women's Political Caucus, founded in 1971 to elect more women to office. NOW's long campaign for an Equal Rights Amendment came closest to victory here — twenty-two states ratified it in 1972 alone — but stalled four states short and died in 1979 against the \"well-organized opposition of Christian and other socially conservative, grassroots organizations.\"",
+   "framing": "Chisholm's own words carry the event rather than a narrator's summary — the chapter lets her name the doubled resistance she faced from Black male colleagues as well as white ones. The ERA's near-miss (22 states ratifying in a single year, then stalling) is narrated as a genuine defeat, not softened into eventual inevitability. Restored here: one draft misattached this same Chisholm quote to the unrelated 1968 election event; neither draft gave the ERA, Title IX, or Chisholm's presidential run their own coverage.",
+   "quote_en": null,
+   "quote_text": "This 'woman thing' is so deep. I've found it out in this campaign if I never knew it before."
+  },
+  {
+   "id": "us-1968-election-nixon-rises",
+   "title_en": "1968: A Party Fractures, Nixon Rises",
+   "date_display": "1968",
+   "location": [
+    "Los Angeles, California",
+    "Chicago, Illinois",
+    "Miami, Florida"
+   ],
+   "actors": [
+    "Richard Nixon",
+    "Hubert Humphrey",
+    "George Wallace",
+    "Robert F. Kennedy",
+    "Eugene McCarthy",
+    "Sirhan B. Sirhan",
+    "Richard J. Daley"
+   ],
+   "summary": "Nixon secured the Republican nomination by courting the 'silent majority' and, while denouncing segregation outright, still defending southern states' right to pursue integration 'at their own pace' — a stance that won him segregationist Strom Thurmond's backing. The Democrats, meanwhile, came apart: Robert Kennedy was shot dead in the Ambassador Hotel hours after winning the California primary, and delegates who gathered in Chicago that August watched what television cameras called a \"police riot\" — twelve thousand officers and National Guardsmen clubbing \"law-abiding protesters\" outside the hall while Hubert Humphrey, nominated within, appealed for 'law and order.' Nixon won the White House by promising stability to a country that, the chapter suggests, had simply run out of patience with 'things spinning out of control.'",
+   "framing": "The chapter names the Chicago violence a 'police riot' in its own voice, not just as a later verdict — an unusually blunt description for a scene the same chapter shows Humphrey publicly defending as 'law and order.' Nixon's Southern strategy is described candidly (courting Thurmond, opposing 'forced integration') without either endorsing or condemning it outright. Corrected here: the deepseek draft had attached the Chisholm 'woman thing' quote (from a different, 1972-era passage) to this 1968 event; that quote now anchors its own event above.",
+   "quote_en": null,
+   "quote_text": "Television cameras caught what later became known as a \"police riot\": Armed officers made their way into crowds of law-abiding protesters, clubbing anyone they encountered and setting off tear gas canisters."
+  },
+  {
+   "id": "us-nixon-domestic-presidency-1969-1974",
+   "title_en": "Nixon at Home: Retreat on Rights, Stagflation, and the Oil Shock",
+   "date_display": "1969–1974",
+   "location": [
+    "United States"
+   ],
+   "actors": [
+    "Richard Nixon"
+   ],
+   "summary": "In office, Nixon sided with Mississippi to slow school desegregation, fought busing, and mused that ethnic groups living apart was simply 'natural' — even as he expanded Johnson's affirmative-action programs and, despite attacking 'the Great Society,' embraced and extended many of its own features. The economy proved harder to manage: by 1971 the U.S. let the dollar float free of gold, and after Egypt and Syria's 1973 attack on Israel, Arab oil producers embargoed the United States, quadrupling crude prices and triggering gas lines, a lowered 55-mph speed limit, and, by 1974, 12.2 percent inflation. The chapter coins the era's own word for the result — \"stagflation\" — unemployment and rising prices together defying every tool economists had built for one problem alone.",
+   "framing": "Nixon's civil rights record is shown as genuinely mixed — retreat on desegregation and busing paired with expanded affirmative action — resisting a single verdict. The oil embargo passage ties American gas lines directly to the Yom Kippur War; divergence-watch: Egypt's own lane teaches the same October 1973 war as the crossing that redeemed 1967 (see the october-war-1973 key), a heroic frame this chapter never touches, centering instead on the embargo's cost to American consumers. Restored here — neither draft covered Nixon's domestic presidency at all.",
+   "quote_en": null,
+   "quote_text": "This phenomenon of \"stagflation\"—a term that combined the economic conditions of stagnation and inflation—outlived the Nixon administration, enduring into the early 1980s."
+  }
+ ]
+}

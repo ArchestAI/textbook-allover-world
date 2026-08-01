@@ -1,0 +1,681 @@
+{
+ "kind": "events",
+ "events": [
+  {
+   "id": "us-wh-human-toll-of-world-war-ii",
+   "title_en": "The Human Toll of World War II",
+   "date_display": "Reckoning made at war's end, 1945",
+   "location": [
+    "Germany",
+    "Japan",
+    "China",
+    "United States",
+    "United Kingdom",
+    "Soviet Union"
+   ],
+   "actors": [],
+   "summary": "As the fighting ended, the chapter totals the war's cost country by country: Germany lost 5.5 million military dead and as many as three million civilians; Japan lost 2.1 million military and another million civilians; China's military deaths are estimated as high as four million alongside sixteen million civilian deaths; and the United States and United Kingdom lost 416,000 and 384,000, respectively. The Soviet Union suffered worst of all, with 8.8 to 10.7 million military deaths and more than thirteen million civilians killed by combat, starvation, or disease — a toll the chapter says arguably exceeded any single other country's.",
+   "framing": "By walking through casualties nation by nation rather than giving one global figure, the chapter foregrounds the Soviet Union's disproportionate sacrifice ('suffered more than any other single country') even though the war is remembered in U.S. classrooms chiefly through the Pacific theater and the bomb. China's sixteen million civilian dead — far exceeding American losses — receives a single clause, with no discussion of the Sino-Japanese theater that produced it. Divergence-watch: China's own lane dates the war's Asian outbreak to 7 July 1937, years before this chapter's 1939 frame (see data/global-events.json, wwii key note).",
+   "quote_en": null,
+   "quote_text": null
+  },
+  {
+   "id": "us-wh-postwar-europe-justice-reparations-displacement",
+   "title_en": "Postwar Europe: War-Crimes Justice, the Reparations Divide, and Mass Displacement",
+   "date_display": "1945–1946",
+   "location": [
+    "Nuremberg, Germany",
+    "East Germany",
+    "Poland",
+    "British Mandate of Palestine"
+   ],
+   "actors": [
+    "Britain",
+    "Soviet Union",
+    "United States",
+    "Joseph Stalin"
+   ],
+   "summary": "Victors' justice, economic retribution, and the fate of the displaced defined postwar Europe. In August 1945, Britain, the Soviet Union, and the United States created the International Military Tribunal; the Nuremberg Trials convicted nineteen of twenty-two indicted individuals, with sentences from fifteen years to death. Economically, the Soviets stripped their occupation zone of anything useful for rebuilding at home, leaving East Germany impoverished, while the Western Allies began rebuilding their own zones' industries — a divergence Stalin read as capitalist hostility. Millions of displaced people were forcibly repatriated, including Cossacks, Ukrainians, and Russians returned to the USSR under the controversial 'Operation Keelhaul' with the likelihood of harsh treatment, while 250,000 Jewish Holocaust survivors languished in displaced-persons camps because their home countries would not take them back; about 80,000 eventually reached the United States and more than 100,000 the British Mandate of Palestine.",
+   "framing": "The chapter treats justice, economic retribution, and displacement as one continuous postwar reckoning, but keeps its account of Operation Keelhaul and the stalled resettlement of Jewish survivors clinical and brief next to the fuller Nuremberg narrative — the same sentence that names the British Mandate of Palestine as a destination for Holocaust survivors does not connect that resettlement to the conflict it would help produce there three years later.",
+   "quote_en": null,
+   "quote_text": "Efforts were also made to establish some measure of justice via war crimes trials. In August 1945, Britain, the Soviet Union, and the United States agreed to create the International Military Tribunal to try Germans accused of committing war crimes, crimes against peace, and crimes against humanity."
+  },
+  {
+   "id": "us-wh-occupation-japan-macarthur-democratization",
+   "title_en": "Japan's Surrender and the Allied Occupation: Demilitarization and Democratization",
+   "date_display": "1945–1952",
+   "location": [
+    "Tokyo",
+    "Japan",
+    "Manchukuo"
+   ],
+   "actors": [
+    "Douglas MacArthur",
+    "Emperor Hirohito",
+    "General Yoshijirō Umezu",
+    "Soviet Union"
+   ],
+   "summary": "On August 10, 1945, in the wake of the atomic attacks and the Soviet Union's invasion of Manchukuo, Hirohito informed his Privy Council he would accept the Potsdam Declaration's unconditional-surrender terms; he then delivered the first public broadcast any Japanese emperor had made, on August 15, telling his people to bear defeat, and General Yoshijirō Umezu signed the formal surrender document aboard the USS Missouri in Tokyo Bay on September 2, 1945. General Douglas MacArthur, as Supreme Commander for the Allied Powers, then oversaw a six-year occupation designed to demilitarize, democratize, and reform Japanese society — immediately repealing the Peace Preservation Law, disbanding the Special Police, and releasing political prisoners. On New Year's Day 1946, Emperor Hirohito publicly renounced his divinity, declaring that ties to the Japanese people rested on 'mutual trust' rather than 'legends and myths.' MacArthur's 1947 Constitution made the emperor a figurehead, vested sovereign power in an elected two-chamber Diet, guaranteed women's suffrage, and permanently barred Japan from waging war, while land reform turned tenant farmers into owners and unions gained new standing. The chapter credits the reforms' durability to Japanese society bending the imposed system to its own habits of mind rather than merely submitting to it.",
+   "framing": "The chapter presents MacArthur's occupation as successful, imposed nation-building that Japanese society ultimately accepted and adapted — crediting both U.S. design and Japanese agency. It does not dwell on the occupation's suppression of the political left, nor on Japan's quiet rearmament that began during the Korean War. Divergence-watch: Japan's own lane teaches the same reforms from inside as jp-occupation-reforms and jp-constitution-enactment, and continues the story its own way through jp-cold-war-korean-war — the U.S. chapter's arc ends with successful democratization, while Japan's textbook carries the story forward into how the Korean War revived its economy. XCHECK FOLD (2026-07-15): folded in the Aug 10 Privy Council decision, the Aug 15 broadcast, and — the notable catch — the source's own naming of the Soviet Union's invasion of Manchukuo (not the atomic bombs alone) as a co-cause of the surrender decision (source p. ~564, \"The Aftermath: Japan\"), which the original single-jurisdiction draft had skipped entirely, jumping straight to September 2; promoted file was already at the 8-event cap so this is folded into the closest existing event rather than split out.",
+   "quote_en": null,
+   "quote_text": "The Constitution imposed by MacArthur and his Government Section in 1947 was the sort of fundamental change no single group in Japan itself could have effected."
+  },
+  {
+   "id": "us-wh-iron-curtain-soviet-sphere",
+   "title_en": "The Iron Curtain: Soviet Division of Europe",
+   "date_display": "1944–1946",
+   "location": [
+    "Eastern Europe",
+    "Europe",
+    "Fulton, Missouri",
+    "Soviet Union"
+   ],
+   "actors": [
+    "Joseph Stalin",
+    "Winston Churchill",
+    "Franklin D. Roosevelt",
+    "Harry S. Truman"
+   ],
+   "summary": "As World War II ended, the Soviet Union consolidated control over Eastern Europe by installing pro-Soviet communist governments in Poland, Romania, Bulgaria, Czechoslovakia, and Hungary. Some of this had been agreed in advance: at the 1944 Moscow Conference (which Roosevelt did not attend), Churchill let Stalin take Romania and Bulgaria in exchange for British control of Greece — the same Percentages Agreement covered in Chapter 13. By 1946 Soviet domination of the region was complete, and in a March 5, 1946 speech in Fulton, Missouri, Winston Churchill declared that an 'iron curtain' had descended across Europe, cutting the continent in two. The chapter presents this image as the moment the West recognized how deep the postwar rift with Moscow had become.",
+   "framing": "The chapter frames Soviet consolidation in Eastern Europe as driven mainly by Stalin's fear of a third invasion from the west, while also naming, without softening, that Churchill himself had traded away Romania and Bulgaria at Moscow in 1944 — the same great-power dealmaking flagged in the Chapter 13 Yalta event. It does not weigh whether Stalin's buffer-zone logic was itself a legitimate security response, framing the division primarily from the Western vantage of a promise broken.",
+   "quote_en": null,
+   "quote_text": "“an iron curtain” had cut Europe in two, trapping half the continent under Soviet domination."
+  },
+  {
+   "id": "us-wh-truman-doctrine-greece-turkey",
+   "title_en": "The Truman Doctrine: Containment of Soviet Expansion",
+   "date_display": "March 12, 1947",
+   "location": [
+    "Greece",
+    "Turkey",
+    "United States",
+    "Soviet Union"
+   ],
+   "actors": [
+    "Harry S. Truman",
+    "George F. Kennan",
+    "Congress"
+   ],
+   "summary": "In 1947, Britain announced it would no longer fund the Greek monarchy's fight against communist insurgents. Fearing that a communist Greece would tip neighboring Turkey — the gateway to Middle Eastern oil — into communism as well (a fear the chapter names 'the domino theory'), President Truman asked Congress for $400 million (about $5 billion today) in aid to Greece and Turkey. On March 12, 1947, Truman framed the request as the duty of the United States to oppose 'totalitarian regimes' and help 'free peoples' resist communist expansion — a pledge that became known as the Truman Doctrine and the basis of Cold War U.S. foreign policy. The chapter grounds this in diplomat George F. Kennan's containment theory, then adds its own correction: most evidence suggests Stalin was not directing the Greek communists at all, and only began covertly aiding them once Truman's own intervention made Greece a Cold War stake.",
+   "framing": "Unusually for a textbook narrating its own country's founding doctrine, the chapter explicitly flags Truman's underlying assumption as mistaken — 'Truman was mistaken in assuming all communists acted under the direction of the Soviet Union' — and notes Stalin only got involved in Greece after the U.S. did. This self-correcting move complicates what could otherwise read as a purely vindicating account of containment.",
+   "quote_en": null,
+   "quote_text": "The president’s pledge to help “free peoples” resist communist expansion, a promise that became known as the Truman Doctrine, formed the basis of U.S. foreign policy throughout the Cold War."
+  },
+  {
+   "id": "us-wh-marshall-plan-european-recovery",
+   "title_en": "The Marshall Plan and Economic Recovery in Europe",
+   "date_display": "1947–1948",
+   "location": [
+    "Europe",
+    "Western Europe",
+    "United States",
+    "Soviet Union"
+   ],
+   "actors": [
+    "George C. Marshall",
+    "Congress",
+    "Joseph Stalin"
+   ],
+   "summary": "Recognizing that poverty made communism attractive to war-ravaged Europeans, Secretary of State George C. Marshall proposed in 1947 that the United States rebuild postwar Europe. Congress approved $12 billion (about $147 billion today) through the Economic Cooperation Act of 1948 — funds that both restored Europe's industry and, since materials were often bought from U.S. suppliers, protected the American economy from a postwar slump. Aid was offered to every European nation, including the Soviet Union and Germany, but Stalin refused it and barred Eastern Europe's communist states from accepting it, offering the Molotov Plan to Bulgaria, Czechoslovakia, Hungary, Poland, Romania, and the future East Germany instead.",
+   "framing": "The chapter presents the Marshall Plan's motives as inseparably mixed — humanitarian rebuilding, anti-communist strategy, and self-interested protection of the U.S. economy are named in the same breath rather than ranked. The offer's universality (extended even to the USSR) versus Stalin's closed, Eastern-Bloc-only Molotov Plan is used to illustrate the two systems' differing postures toward openness, without commentary on whether Stalin's refusal was itself a rational response to a plan administered by Washington.",
+   "quote_en": null,
+   "quote_text": "Realizing the attractions of communism to impoverished, war-ravaged Europeans, Congress approved the Economic Cooperation Act in 1948 to pump an eventual total of $12 billion into Europe's economy."
+  },
+  {
+   "id": "us-wh-berlin-airlift-blockade",
+   "title_en": "The Berlin Blockade and Airlift: Testing Resolve",
+   "date_display": "June 1948 – May 1949",
+   "location": [
+    "Berlin",
+    "West Berlin",
+    "Germany",
+    "Tempelhof Airport"
+   ],
+   "actors": [
+    "Joseph Stalin",
+    "Harry S. Truman",
+    "Soviet Union",
+    "United States",
+    "United Kingdom"
+   ],
+   "summary": "When the U.S., Britain, and France moved in 1948 to unify their German occupation zones and introduce a shared currency, the Deutschemark, Stalin retaliated by cutting off every ground route into West Berlin — no food or fuel could reach the city by road, rail, or canal — hoping to starve the Western Allies out of their toehold inside Soviet-controlled territory. Rather than force the roads open, Britain and the United States chose to fly supplies in instead: for nearly a year, the Berlin Airlift kept the city fed, at its peak landing a British or American plane at Tempelhof every forty-five seconds. Unable to break Western resolve, the Soviets lifted the blockade in May 1949; two weeks later the Western zones became the new Federal Republic of Germany.",
+   "framing": "The chapter tells the blockade and airlift as a clean contrast: Soviet aggression (starving a city) answered by Western ingenuity and restraint (supplying it by air rather than forcing a confrontation on the ground) — a model for how Cold War crises could be 'won' without shots fired. It does not explore whether Western German unification and currency reform, undertaken without Soviet agreement, looked to Moscow like unilateral escalation rather than routine occupation policy.",
+   "quote_en": null,
+   "quote_text": "For nearly a year, they carried out the Berlin Airlift, an extensive operation that at one point had a British or U.S. plane taking off from Berlin's Tempelhof Airport every forty-five seconds."
+  },
+  {
+   "id": "us-wh-nato-formation-western-bloc",
+   "title_en": "NATO: The Western Military Alliance",
+   "date_display": "1949 (Warsaw Pact response: 1955)",
+   "location": [
+    "North Atlantic",
+    "Western Europe",
+    "Europe"
+   ],
+   "actors": [
+    "United States",
+    "Canada",
+    "Belgium",
+    "France",
+    "Luxembourg",
+    "Netherlands",
+    "United Kingdom",
+    "Portugal",
+    "Italy",
+    "Denmark",
+    "Norway",
+    "Iceland"
+   ],
+   "summary": "Building on the 1948 Treaty of Brussels among five Western European states, the United States and Canada joined in 1949 to found the North Atlantic Treaty Organization (NATO): an attack on one member would be treated as an attack on all. NATO anchored what the chapter calls the Western Bloc against the Soviet-led Eastern Bloc. When West Germany joined NATO in 1955, the Soviet Union answered by forming its own alliance of Eastern European communist states, the Warsaw Pact — hardening, in the chapter's words, the lines of the Iron Curtain into two opposing military blocs.",
+   "framing": "NATO is taught as a purely defensive response to prior Soviet action, formed only after Soviet consolidation of Eastern Europe and the Berlin blockade; the Warsaw Pact is presented as the mirror-image reaction to West German rearmament rather than as a parallel defensive measure in its own right. The chapter does not consider whether Soviet leaders saw NATO's eastward reach, and especially a rearmed West Germany within it, as itself provocative.",
+   "quote_en": null,
+   "quote_text": "NATO and the Warsaw Pact represented the nations on opposite sides of the Iron Curtain and hardened the lines that had been drawn between them."
+  },
+  {
+   "id": "us-wh-cold-war-propaganda-cultural-rivalry",
+   "title_en": "Cold War Propaganda and Cultural Rivalry",
+   "date_display": "1948–1959",
+   "location": [
+    "United States",
+    "Soviet Union",
+    "Eastern Europe",
+    "Moscow"
+   ],
+   "actors": [
+    "Richard Nixon",
+    "Nikita Khrushchev"
+   ],
+   "summary": "Beyond diplomacy and money, the Cold War was fought through image-making: from 1950, U.S.-funded Radio Free Europe and Radio Liberty broadcast into the Eastern Bloc and USSR, and American-made cartoons like Make Mine Freedom warned domestic audiences against 'communism' (the chapter flags this and similar films' use of racist visual stereotyping), while Soviet cartoons like The Millionaire mocked American wealth. Soviet propaganda praised a classless society 'equally regardless of race or gender' and pointedly invoked American racial segregation — a message the chapter notes appealed to some African Americans and was in turn used by opponents of the U.S. civil rights movement to brand it as communist. Both sides also competed through Olympic medal counts, cultural exchanges (Soviet ballet touring the U.S., American jazz touring the Eastern Bloc), and staged technological showcases, epitomized by Nixon and Khrushchev's 1959 'Kitchen Debate' in Moscow.",
+   "framing": "The chapter is candid about the domestic side of this propaganda war: it flags that American Cold War cartoons carried racist imagery (the zoot-suited 'communism' salesman in Make Mine Freedom), and that Soviet propaganda's attacks on U.S. racial segregation had real purchase among African Americans and in the decolonizing world — a rare moment where the chapter lets a rival power's critique of the United States stand without immediate rebuttal.",
+   "quote_en": null,
+   "quote_text": "U.S. propaganda touted the benefits of capitalism and democracy and warned of the lack of freedom under communism. The Soviet Union boasted of the productivity of its citizens and ridiculed the softness of capitalists."
+  },
+  {
+   "id": "us-wh-cia-kgb-espionage-covert-action",
+   "title_en": "Espionage and Covert Action: The CIA and KGB",
+   "date_display": "1947 (CIA founded) – 1961 and after",
+   "location": [
+    "United States",
+    "Soviet Union",
+    "Cuba",
+    "Vietnam"
+   ],
+   "actors": [
+    "Central Intelligence Agency",
+    "KGB",
+    "Fidel Castro"
+   ],
+   "summary": "Alongside open diplomacy, both superpowers waged the Cold War covertly: the United States through the Central Intelligence Agency, founded in 1947, and the Soviet Union through the KGB. The chapter states plainly that both agencies did more than surveil each other — they plotted sabotage and assassination of people 'deemed enemies of their country,' trained foreign fighting forces, and worked to install friendly governments abroad. It offers two brief forward-looking examples: the CIA training Cuban insurgents against Fidel Castro's communist government in 1961, and the KGB backing Vietnamese communists fighting South Vietnam during the Vietnam War.",
+   "framing": "The chapter states the CIA's and KGB's use of sabotage and assassination as symmetrical fact, without singling out either agency as more culpable — a notably even-handed admission for a U.S. textbook describing its own intelligence service. The Cuba and Vietnam mentions here are single-sentence previews; both episodes almost certainly receive fuller treatment later in Chapter 14 (ledger note: Vietnam is a recurring candidate for its own global_key across the US lane; Cuba/Bay of Pigs is not yet a registered key and may be worth flagging alongside it).",
+   "quote_en": null,
+   "quote_text": "Besides surveilling the other nation, these agencies also plotted, assisted in, and carried out acts of sabotage and the assassination of those deemed enemies of their country."
+  },
+  {
+   "id": "us-wh-nuclear-arms-space-race",
+   "title_en": "The Nuclear Arms Race and the Space Race",
+   "date_display": "1949–1969",
+   "location": [
+    "United States",
+    "Soviet Union",
+    "Eniwetok Atoll",
+    "Moscow"
+   ],
+   "actors": [
+    "Richard Nixon",
+    "Nikita Khrushchev",
+    "Dwight D. Eisenhower"
+   ],
+   "summary": "The chapter frames the arms and space races as the Cold War's most dangerous but also most theatrical front. The Soviet Union ended the U.S. nuclear monopoly by testing an atomic bomb in 1949; the U.S. answered in 1952 with a hydrogen bomb tested at Eniwetok Atoll, a weapon a thousand times more powerful than the bomb dropped on Hiroshima, and both sides went on to build intercontinental ballistic missiles. Technological rivalry spilled into everyday consumer life too: at a 1959 Moscow exhibition, Vice President Nixon showed off a model American kitchen to Soviet premier Khrushchev, who needled back by asking if American gadgets also chewed and swallowed food for people. Weeks after that exchange, the 1957 launch of Sputnik had already stung American pride enough that Eisenhower created NASA the next year; the Soviets put the first human in space in 1961, and the U.S. answered with the moon landing in 1969.",
+   "framing": "The chapter treats the arms race with sober statistics (the H-bomb's power measured against Hiroshima directly recalls Chapter 13's atomic-bombings content) but shifts into a lighter, almost anecdotal register for the Space Race and the Kitchen Debate, letting Khrushchev's quip stand as the chapter's closing note on the whole rivalry — competition for prestige told with more narrative warmth than the mutual-assured-destruction stakes underneath it.",
+   "quote_en": null,
+   "quote_text": "Khrushchev's response to the labor-saving gadgetry on display was to inquire whether American families also had machines to save them the effort of putting food in their mouths and swallowing it."
+  },
+  {
+   "id": "us-wh-chinese-communist-victory-prc",
+   "title_en": "The Chinese Communist Revolution, the Founding of the PRC, and the Annexation of Tibet",
+   "date_display": "October 1, 1949 (Tibet: 1950–51)",
+   "location": [
+    "China",
+    "Beijing",
+    "Tiananmen Square",
+    "Tibet"
+   ],
+   "actors": [
+    "Mao Zedong",
+    "Chiang Kai-shek",
+    "Chinese Communist Party",
+    "Guomindang"
+   ],
+   "summary": "In 1949, after decades of civil conflict, the Chinese Communist Party (CCP) led by Mao Zedong defeated the Nationalist Guomindang (GMD) led by Chiang Kai-shek, whose numerical, financial, and urban advantages were undercut by corruption, hyperinflation, and an alienated population, while the CCP won loyalty through land reform and disciplined administration. On October 1, 1949, Mao proclaimed the People's Republic of China in Beijing's Tiananmen Square; the GMD retreated to Taiwan, and the United States refused to recognize the new government, insisting Taiwan remained the 'real' China. The PRC then moved to reclaim Tibet, which had governed itself independently since 1912; when negotiations failed, Chinese forces invaded in October 1950 and overwhelmed Tibet's small army, and in 1951 the two governments signed the Seventeen Point Agreement — an event the CCP called the 'liberation of Tibet,' though the Dalai Lama's government later said it had been signed under duress. In February 1950 the PRC also signed a mutual-assistance treaty with the Soviet Union as part of Mao's 'Lean to One Side' foreign policy, aligning China with the socialist world.",
+   "framing": "The chapter attributes the CCP's victory chiefly to Nationalist failure (corruption, hyperinflation, alienated peasants and workers) and CCP discipline and land reform, without editorializing about communism's merits. Its own scare quotes around 'liberation of Tibet' — attributing the phrase explicitly to the CCP rather than adopting it — signal skepticism, and the chapter gives the Tibetan government's own account (a treaty signed under duress) equal final say in the paragraph. Divergence-watch: China's own lane teaches this as cn-founding-prc, with a corresponding cn-consolidating-new-regime event on land reform; its telling of Tibet's incorporation is not among the events surfaced so far in this corpus, making the contrast itself worth watching for when it lands.",
+   "quote_en": null,
+   "quote_text": "In 1951, representatives of the PRC and the Tibetan government signed the Seventeen Point Agreement making the region once again part of China, an event described by the CCP as the “liberation of Tibet.”"
+  },
+  {
+   "id": "us-wh-korean-war-proxy-conflict",
+   "title_en": "The Korean War: The First Cold War Proxy Conflict",
+   "date_display": "June 25, 1950 – July 27, 1953",
+   "location": [
+    "Korea",
+    "North Korea",
+    "South Korea",
+    "Korean peninsula",
+    "Seoul",
+    "Pusan",
+    "Incheon",
+    "38th parallel",
+    "Yalu River"
+   ],
+   "actors": [
+    "Harry S. Truman",
+    "Douglas MacArthur",
+    "Kim Il-sung",
+    "Syngman Rhee",
+    "Mao Zedong",
+    "Joseph Stalin"
+   ],
+   "summary": "On June 25, 1950, North Korea invaded South Korea and took Seoul within two days. Truman, reasoning from the domino theory that a communist Korea threatened Japan, won UN backing (the Soviet Union was boycotting the Security Council and could not veto) and committed U.S. forces. MacArthur's Incheon landing reversed the war, but his advance to the Yalu River — against Chinese warnings — brought Chinese troops into the fight that October, driving UN forces back below the 38th parallel into a grinding stalemate. The July 27, 1953 Armistice fixed a Demilitarized Zone near the original border; the chapter states plainly that the war gained no territory for either side, cost roughly three million lives (mostly Korean civilians), left Korea's cities in ruins, and — 'like many of the proxy wars of the Cold War' — was futile. It confirmed Truman's commitment to NSC-68, more than tripling U.S. defense spending, and left China isolated as an 'aggressor nation' dependent on Soviet support.",
+   "framing": "Unusually for a war the U.S. itself fought, the chapter names the outcome 'futile' in its own voice rather than leaving the reader to judge — a rare direct verdict in this chapter. It also states outright that Stalin warned Kim Il-sung against invading and sent no Soviet forces, complicating any simple 'Soviet aggression' reading. Divergence-watch: this is now the war's fourth or fifth telling in this corpus. China's lane teaches it as cn-korean-war ('Resisting America, Aiding Korea' / 抗美援朝), with Yang Gensi's sacrifice as its emotional center — a hero narrative where this chapter gives only futility and stalemate. Japan's lane (jp-cold-war-korean-war) teaches the same war as the shock that revived its own economy, a frame entirely absent here. See data/global-events.json's korean-war key note for the fuller four-book comparison.",
+   "quote_en": null,
+   "quote_text": "Like many of the proxy wars of the Cold War, in which the troops of nations allied with the United States and the Soviet Union faced off against one another rather than risk direct conflict between the superpowers, the Korean War was futile."
+  },
+  {
+   "id": "us-wh-seato-taiwan-strait-crises",
+   "title_en": "SEATO and the Taiwan Strait Crises",
+   "date_display": "1954–1958",
+   "location": [
+    "Southeast Asia",
+    "Jinmen (Quemoy)",
+    "Mazu (Matsu)",
+    "Taiwan",
+    "China"
+   ],
+   "actors": [
+    "United States",
+    "People's Republic of China",
+    "Taiwan"
+   ],
+   "summary": "China's entry into the Korean War hardened U.S. resolve on two fronts: protecting Nationalist Taiwan and containing communism across Asia. In 1954 the United States joined Britain, France, Thailand, Pakistan, the Philippines, Australia, and New Zealand to form the Southeast Asia Treaty Organization (SEATO) — an alliance the chapter notes had no capacity to mobilize troops and focused mainly on raising living standards to make communism less attractive. The PRC, alarmed by SEATO, bombarded the Nationalist-held islands of Jinmen, Mazu, and Dachen in what the chapter calls the First Taiwan Strait Crisis, prompting the U.S. to sign a Mutual Defense Treaty with Taiwan; a further PRC bombardment of Jinmen and Mazu became the Second Taiwan Strait Crisis, ending once the U.S. began resupplying the Nationalist garrisons. The chapter notes the standoff was not resolved until the 1970s, when U.S.–PRC relations normalized.",
+   "framing": "The chapter dates both the 'First' and 'Second' Taiwan Strait Crises to 1958 without clearly distinguishing their years — worth noting as a point where the text's own internal dating is unclear, since the First Taiwan Strait Crisis is more commonly dated 1954–55 elsewhere. The episode is treated as a minor flashpoint rather than a full crisis, folded into the SEATO paragraph rather than given its own subsection, even though it directly anticipates the cross-strait tension that persists into the present.",
+   "quote_en": null,
+   "quote_text": null
+  },
+  {
+   "id": "us-wh-vietnam-war-ho-chi-minh-independence",
+   "title_en": "Ho Chi Minh's Declaration of Independence and the First Indochina War",
+   "date_display": "September 2, 1945 – 1954",
+   "location": [
+    "Vietnam",
+    "Indochina",
+    "North Vietnam",
+    "South Vietnam",
+    "Dien Bien Phu"
+   ],
+   "actors": [
+    "Ho Chi Minh",
+    "Viet Minh",
+    "France",
+    "United States"
+   ],
+   "summary": "On September 2, 1945, Ho Chi Minh proclaimed Vietnam's independence from France, in a declaration the chapter reproduces at length: a catalogue of colonial grievances (including more than two million dead of famine under joint French-Japanese rule) and an appeal to the same principles of self-determination the Allies had proclaimed at Tehran and San Francisco. The chapter notes that U.S. military personnel who had worked with Ho during the war liked and respected him and never questioned his patriotism — but because he was also a communist, and because Washington judged France's cooperation essential to containing communism in Europe, the United States funded France's war to reclaim its colony instead of backing Vietnamese independence. The First Indochina War, with China and the USSR aiding Ho's forces, ended in France's 1954 defeat at Dien Bien Phu; the Geneva Accords split Vietnam at the seventeenth parallel pending 1956 reunification elections that Ho was expected to win easily.",
+   "framing": "By reproducing Ho Chi Minh's own declaration at length in an 'In Their Own Words' box, and by noting American soldiers' personal regard for him, the chapter builds real sympathy for Vietnamese independence before explaining, in the very next paragraph, why the U.S. chose to fund French recolonization anyway — the tension is presented but not resolved or excused. Ledger note: vietnam-war remains a candidate global_key across the US lane; this event and us-wh-diem-ngo-dinh-south-vietnam-dictatorship together carry most of this chapter's Vietnam content.",
+   "quote_en": null,
+   "quote_text": "A people who have courageously opposed French domination for more than eighty years, a people who have fought side by side with the Allies against the fascists during these last years, such a people must be free and independent!"
+  },
+  {
+   "id": "us-wh-diem-ngo-dinh-south-vietnam-dictatorship",
+   "title_en": "Ngo Dinh Diem's South Vietnam and the Start of the Vietnam War",
+   "date_display": "1954–1963",
+   "location": [
+    "South Vietnam",
+    "Vietnam",
+    "Hue"
+   ],
+   "actors": [
+    "Ngo Dinh Diem",
+    "Madame Nhu",
+    "John F. Kennedy",
+    "United States"
+   ],
+   "summary": "Rather than allow the 1956 reunification elections Ho Chi Minh would have won, the U.S.-backed Ngo Dinh Diem — a wealthy Catholic anti-communist in an overwhelmingly Buddhist, poor country — held a rigged 1955 referendum claiming 98 percent support and made himself president. Diem banned opposition, used the military against Buddhist protesters, and redistributed Buddhist peasants' land to Catholics; in 1963, Buddhist monks began setting themselves on fire in public to protest his rule, a spectacle Diem's sister-in-law Madame Nhu dismissed by comparing the deaths to 'barbecues.' By 1959 the North's Communist Party had declared a 'people's war' to reunify Vietnam under communism, and southern communists who had relocated north after Geneva formed the National Liberation Front (the Viet Cong) in 1960 to return south and organize an insurgency — the start of what the chapter calls the Second Indochina War, or simply the Vietnam War. President Kennedy responded as his predecessors had: money and military advisers to Saigon, but no ground troops.",
+   "framing": "The chapter is unflinching about Diem's brutality and religious persecution — it does not soften the self-immolations or Madame Nhu's remark — but frames the underlying U.S. choice (denying the 1956 election specifically because Ho would have won it) with less moral weight than it gives Diem's own conduct, stating the fact plainly without further comment. Ledger note: vietnam-war remains a candidate global_key; this event carries the chapter's transition from the colonial-era Ho Chi Minh independence story to the Cold War proxy conflict that follows in later chapter sections.",
+   "quote_en": null,
+   "quote_text": "Diem's sister-in-law and South Vietnam's unofficial First Lady, Madame Nhu, compared the suicides to “barbecues.”"
+  },
+  {
+   "id": "us-wh-great-leap-forward-famine",
+   "title_en": "The Great Leap Forward and Its Famine",
+   "date_display": "1958–1961",
+   "location": [
+    "China"
+   ],
+   "actors": [
+    "Mao Zedong",
+    "Peng Dehuai",
+    "Zhou Enlai",
+    "Deng Xiaoping",
+    "Liu Shaoqi"
+   ],
+   "summary": "After a successful first Five-Year Plan built up Chinese industry from 1953, Mao launched the Great Leap Forward in 1958, aiming to overtake British industrial output while simultaneously boosting agriculture to fund it. More than twenty-five thousand rural communes absorbed private property, labor, and daily life — communal kitchens, communal child care, quotas set by commune leaders — while farm laborers were also ordered to produce steel in backyard furnaces, stripping the countryside of wood and furniture for fuel to make steel the chapter says was 'of such low quality that it was worthless.' Grain requisitioning to feed the cities, combined with bad weather and labor diverted from farming, produced a catastrophic famine: the chapter reports Chinese historians' estimate of five million dead against Western historians' estimate of thirty to fifty million, between 1959 and 1961. Stunned, Mao ceded day-to-day control to Zhou Enlai, Deng Xiaoping, and Liu Shaoqi, who began reversing the worst policies — but when Defense Minister Peng Dehuai criticized Mao's handling of the crisis, Mao dismissed him and replaced him with Lin Biao.",
+   "framing": "The chapter gives the death toll as a direct source dispute — Chinese-historian and Western-historian estimates side by side, an order of magnitude apart — rather than picking one number, letting the scale of disagreement itself communicate the catastrophe's severity. It credits Deng Xiaoping's course correction (letting peasants sell surplus grain) as genuinely effective, and notes Mao's political motive (resentment of Zhou, Deng, and Liu's successes) for purging Peng Dehuai, connecting the famine's aftermath directly to the power struggle that produces the Cultural Revolution. Divergence-watch: China's own lane teaches this as cn-great-leap-adjustment, likely with a different balance of emphasis between the Leap's stated goals and its human cost.",
+   "quote_en": null,
+   "quote_text": "Some Chinese historians place the death toll at five million, while Western historians believe thirty to fifty million people died between 1959 and 1961."
+  },
+  {
+   "id": "us-wh-cultural-revolution-red-guards",
+   "title_en": "The Cultural Revolution",
+   "date_display": "1966–1971",
+   "location": [
+    "China",
+    "Beijing"
+   ],
+   "actors": [
+    "Mao Zedong",
+    "Lin Biao",
+    "Liu Shaoqi",
+    "Deng Xiaoping"
+   ],
+   "summary": "In 1966, resentful of the officials who had steered China out of the Great Leap Forward's famine, Mao warned that 'revisionists' were subverting the Party and called on students and young workers to wage 'class struggle.' Organized into Red Guards and armed with quotations from Mao's 'Little Red Book' (compiled by Lin Biao), millions rallied in Beijing that August to purge China of the 'Four Olds' — old customs, culture, habits, and ideas — attacking and killing teachers and school administrators; at one school, students beat the gardener to death for the 'bourgeois' offense of tending a lawn. Housed and fed at state expense, Red Guards then rampaged nationwide, destroying books, art, temples, monasteries, and historical sites, beating people into confessing 'bourgeois thoughts' — a campaign whose death toll is unknown but may have reached two million. Liu Shaoqi and Deng Xiaoping were purged for insufficient revolutionary fervor; by 1968 Mao moved to curb the Red Guards themselves, sending them and other urban youth to the countryside to 'learn from the peasants.' Lin Biao, named Mao's successor in 1969, died in a 1971 plane crash while apparently fleeing toward the Soviet Union, possibly fearing Mao had turned on him too.",
+   "framing": "The chapter frames the Cultural Revolution as originating in Mao's personal resentment of colleagues who had successfully cleaned up his own famine, then escalating through a movement he could summon but ultimately could not fully control — he both unleashes the Red Guards in 1966 and disbands them in 1968 once their usefulness ends, and even his hand-picked successor dies fleeing him. The single anecdote of the gardener beaten to death for tending a lawn is used to carry the movement's essential irrationality in miniature, standing in for the unknown two million. Divergence-watch: China's own lane teaches this as cn-cultural-revolution, and a separate cn-gaokao-restoration-post-crc event names the movement's damage to education specifically — worth comparing how directly each book names Mao's personal role versus systemic/ideological causes. Content note: this event synthesizes across the page break between Chapter 14 Part 2 (this file, through the gardener anecdote) and Part 3 (the Red Guards' countrywide rampage, the ~2 million estimate, the Liu/Deng purge, and Lin Biao's 1969 appointment and 1971 death) to avoid splitting one continuous narrative in half; see the us-wh2-14-pt3 ledger entry, which does not duplicate this event.",
+   "quote_en": null,
+   "quote_text": "Red Guards then attacked and killed their teachers and school administrators. At one school, students beat the gardener to death because he tended the lawn, a bourgeois concern."
+  },
+  {
+   "id": "us-wh-israel-founding-arab-israeli-war",
+   "title_en": "The Founding of Israel and the First Arab-Israeli War",
+   "date_display": "May 14, 1948 – March 1949",
+   "location": [
+    "Palestine",
+    "Israel",
+    "Tel Aviv",
+    "Middle East"
+   ],
+   "actors": [
+    "David Ben-Gurion",
+    "Arab Liberation Army"
+   ],
+   "summary": "As Holocaust survivors sought refuge in Palestine and Jewish-Arab violence grew, the UN in 1947 recommended partitioning Palestine into Jewish and Arab states with Jerusalem under international trusteeship (Resolution 181) — a plan that touched off civil war between Jewish settlers and Palestinian Arabs. When Britain withdrew in May 1948, David Ben-Gurion proclaimed the founding of Israel; the U.S. and USSR both recognized it immediately, but Egypt, Syria, Iraq, Lebanon, and Transjordan invaded rather than accept it. Israel won the ten-month First Arab-Israeli War, defending its existence and gaining territory the UN had reserved for Arab settlement; the chapter states plainly that hundreds of thousands of Arabs left what was now Israel for neighboring countries. The Arab world's shock at this defeat, the chapter notes, would directly fuel Egypt's own revolution three years later.",
+   "framing": "The chapter tells this largely through the founding-of-Israel narrative — Holocaust refuge, British withdrawal, Arab invasion repelled — with Palestinian displacement compressed into a single closing sentence ('Hundreds of thousands of Arabs left Palestine... for neighboring countries') rather than its own developed narrative. Alignment note: data/global-events.json registers this exact event as nakba-1948, observing that 'neither book is Palestine's own' among the lanes that currently teach it (Egypt: the loss counted through the armies' failures; Iran: dispossession remembered) — this U.S. telling is a third outside vantage, closer to the Israeli founding story than to either.",
+   "quote_en": null,
+   "quote_text": "On May 14, 1948, as the last British forces left the region, David Ben-Gurion, the leader of the Jewish settlement in Palestine, announced the founding of the nation of Israel."
+  },
+  {
+   "id": "us-wh-egyptian-revolution-nasser-free-officers",
+   "title_en": "Egypt's Free Officers Movement and Gamal Abdel Nasser's Rise",
+   "date_display": "July 23, 1952",
+   "location": [
+    "Egypt",
+    "Cairo"
+   ],
+   "actors": [
+    "Gamal Abdel Nasser",
+    "King Farouk"
+   ],
+   "summary": "Egypt's 1948 defeat by Israel discredited its government; the Free Officers Movement, mostly middle-class junior officers, blamed corruption and weak leadership, symbolized by King Farouk's reliance on non-Egyptian advisers, one of whom had sold the army defective rifles. On July 23, 1952, officer Gamal Abdel Nasser led a coup that deposed Farouk. The new regime made Egypt a secular state, launched land reform, and moved to end British influence — securing Britain's exit from Sudan and, ahead of schedule, its evacuation of the Suez Canal zone.",
+   "framing": "The chapter treats Nasser's coup as a nationalist corrective to a corrupt, foreign-dependent monarchy rather than as ideologically communist from the outset, presenting his early reforms (secular constitution, land reform, ending British presence) as immediate and substantive. Divergence-watch: Egypt's own lane teaches the same rising as eg-july-23-revolution and eg-farouk-abdication, with its own eg-officers-club-elections event on the movement's internal grievances — a fuller domestic account than this chapter's brief, outward-facing version.",
+   "quote_en": null,
+   "quote_text": "On July 23, 1952, he led a group of army officers in a coup that deposed Egypt's luxury-loving King Farouk and assumed control of the nation."
+  },
+  {
+   "id": "us-wh-suez-crisis-nationalization-canal",
+   "title_en": "The Suez Crisis, the Eisenhower Doctrine, and Lebanon",
+   "date_display": "1956–1958",
+   "location": [
+    "Egypt",
+    "Suez Canal",
+    "Israel",
+    "United Kingdom",
+    "France",
+    "Lebanon"
+   ],
+   "actors": [
+    "Gamal Abdel Nasser",
+    "Dwight D. Eisenhower",
+    "Camille Chamoun"
+   ],
+   "summary": "After the U.S. withdrew its offer to fund the Aswan Dam over Nasser's refusal to promise American weapons would never be used against Israel, Nasser nationalized the Suez Canal on July 26, 1956 and closed it to Israeli shipping. Israel invaded on October 29; Britain and France joined on November 5. Both the U.S. and USSR demanded withdrawal, the Soviets threatening to strike London, and President Eisenhower — determined not to hand Moscow a pretext to intervene — threatened economic sanctions on his own allies until all three withdrew. The crisis reshaped U.S. Middle East policy: Eisenhower proclaimed in 1957 that the U.S. would use military force to defend Middle Eastern governments threatened by 'International Communism,' a pledge he made good on in 1958 by sending nearly fifteen thousand troops to prop up Lebanon's Christian president against a mostly Sunni Muslim opposition. Nasser emerged from Suez as the acknowledged leader of the Arab world, going on in 1958 to unite Egypt and Syria as the United Arab Republic.",
+   "framing": "Nasser's canal nationalization is presented matter-of-factly as retaliation for the Aswan Dam withdrawal rather than as unprovoked aggression, and Eisenhower's willingness to sanction Britain and France — Washington's own wartime allies — is framed as a genuine break with imperial habits, driven by Cold War calculation rather than solidarity with Egypt. Ledger candidates: no global_key yet covers the Suez Crisis (Egypt's own lane teaches it as eg-tripartite-aggression-1956, its own name for the same event) or the Six-Day and October Wars that follow in this chapter — see the ledger entry for this unit. Nasser's nationalization is itself named in schema/themes.md as a canonical resource-sovereignty example alongside Mexico's PEMEX and Iran's 1951 oil nationalization (also taught in this chapter, in this file's own Iran event).",
+   "quote_en": null,
+   "quote_text": "in 1957 Eisenhower proclaimed the Eisenhower Doctrine, by which the United States would use its military strength to defend Middle Eastern governments in danger of being overthrown by the forces of “International Communism.”"
+  },
+  {
+   "id": "us-wh-bandung-conference-non-aligned-movement",
+   "title_en": "Yugoslavia, Bandung, and the Non-Aligned Movement",
+   "date_display": "1948–1965",
+   "location": [
+    "Yugoslavia",
+    "Bandung, Indonesia",
+    "Asia",
+    "Africa"
+   ],
+   "actors": [
+    "Josip Broz Tito",
+    "Sukarno",
+    "Suharto"
+   ],
+   "summary": "Yugoslavia's Tito, a communist who had liberated his own country without Soviet help, refused to be Moscow's satellite; expelled from Cominform in 1948 and wary of becoming an American client either, Yugoslavia charted its own economically self-sufficient course, and in 1960 Tito urged the UN General Assembly to unite 'non-bloc countries' around decolonization and disarmament. That same instinct, stronger still among former colonies, produced the April 1955 Bandung Conference: twenty-nine Asian and African nations founding the Non-Aligned Movement to industrialize without depending on either superpower. Indonesia led the way — Sukarno accepted aid from both blocs while insisting neither could dictate to him — but by the late 1950s his 'Guided Democracy' leaned toward communism and the Indonesian Communist Party, and in 1965-67 General Suharto, aided by the CIA, destroyed Indonesia's communists (at a cost of roughly one million lives) and removed Sukarno from power, ending Indonesian non-alignment on Western terms.",
+   "framing": "The chapter frames non-alignment as a genuine third path rather than a fiction, giving Tito's own words center stage and treating Sukarno's balancing act sympathetically before its violent end. The Indonesian outcome is told as tragedy: a leader who tried to answer to neither superpower was removed in a coup the CIA assisted, which the chapter states without softening. Divergence-watch: China's own lane treats Bandung as its own diplomatic coming-of-age (cn-five-principles-bandung / cn-five-principles-bandung-breakthrough, centered on Zhou Enlai's Five Principles of Peaceful Coexistence), a maker's-eye view of the same conference this chapter tells as a watcher's.",
+   "quote_en": null,
+   "quote_text": "In 1960, Tito spoke before the General Assembly of the United Nations and called upon “non-bloc countries” to unite to achieve common goals of decolonization, disarmament, bans on nuclear testing, and equality of economic development."
+  },
+  {
+   "id": "us-wh-india-kashmir-sino-indian-war",
+   "title_en": "India's Independence, Kashmir, and the Sino-Indian War",
+   "date_display": "1947–1962 (Kashmir disputes recurring through 1999)",
+   "location": [
+    "India",
+    "Pakistan",
+    "Kashmir",
+    "Tibet",
+    "China"
+   ],
+   "actors": [
+    "Jawaharlal Nehru",
+    "Fourteenth Dalai Lama"
+   ],
+   "summary": "Exhausted by World War II, uncertain of its own Indian troops' loyalty, and pressed by the United States, Britain granted India independence at midnight on August 15, 1947 — dividing off Muslim-majority Pakistan as a separate nation in the same stroke. The status of Muslim-majority but Indian-claimed Kashmir immediately produced war between the two new states, the first of conflicts recurring in 1965, 1971, and 1999. India's first prime minister, Nehru, kept his distance from Washington — sympathetic to socialism, suspicious of U.S. racial politics at home, and an early recognizer of the People's Republic of China — while still accepting aid from both superpowers, embodying India's role as a Non-Aligned Movement founder. That relationship with China curdled after 1950, when Chinese border posts in Tibet encroached on land India claimed; a 1954 treaty affirming the Five Principles of Peaceful Coexistence did not survive India's granting asylum to the Dalai Lama after his 1959 flight from Tibet, and in 1962 a border clash escalated into the Sino-Indian War, with the U.S. aiding India and the Soviet Union — despite official neutrality — also quietly supporting it, widening the Sino-Soviet split.",
+   "framing": "The chapter connects Kashmir directly to the mechanics of partition (a Muslim-majority princely state whose ruler chose India) rather than treating it as a separate dispute, and lets Nehru's stated distrust of the U.S. — grounded explicitly in 'the government's treatment of its own citizens of color' — stand as a legitimate reason for non-alignment rather than a Cold War talking point to be corrected. This event continues the Tibet story from us-wh2-14-pt2's Chinese Revolution event (the PRC's 1950-51 annexation) from India's side of the same border. Ledger candidates: no global_key yet covers Kashmir or the 1962 Sino-Indian War specifically.",
+   "quote_en": null,
+   "quote_text": "India and China sought to maintain an amicable relationship and even signed a treaty affirming the Five Principles of Peaceful Coexistence in 1954. But when Tibet's leader, the Fourteenth Dalai Lama, sought protection in India after fleeing Tibet during an anti-Chinese uprising in 1959, India's support for him angered China."
+  },
+  {
+   "id": "us-wh-iran-mossadegh-1953-coup",
+   "title_en": "Iran: Mossadegh's Oil Nationalization and the 1953 CIA-Backed Coup",
+   "date_display": "1951–August 1953",
+   "location": [
+    "Iran"
+   ],
+   "actors": [
+    "Mohammad Mossadegh",
+    "Mohammad Reza Pahlavi"
+   ],
+   "summary": "In 1951, Iranian nationalist prime minister Mohammad Mossadegh moved to nationalize British-owned oil fields, drawing protest from Britain and pro-Western Iranian elites; the pro-Western shah, Mohammad Reza Pahlavi, removed him in 1952 but was forced by mass popular protest to reinstate him. British arguments that Mossadegh's nationalism served Soviet interests — which the chapter states he probably did not intend — persuaded the United States to act: in August 1953, a coup plotted by the CIA and Iran's military, which backed the Shah, removed Mossadegh from power again, and he was arrested and imprisoned.",
+   "framing": "This is a rare instance of a U.S. textbook naming its own government's intelligence agency as the direct author of a foreign coup, in a single unhedged sentence, and explicitly conceding that the British case against Mossadegh (that he would ally with Moscow) was probably wrong. Divergence-watch: Iran's own lane treats this same coup as one of the central wounds of its modern history — ir-28mordad-coup (the 28 Mordad 1332 Coup) — paired with ir-oil-nationalization-30tir, which centers the popular uprising defending nationalization that this chapter compresses into 'forced to reinstate him.' What this U.S. chapter tells in two short paragraphs is, from inside Iran's classroom, a defining national trauma. Ledger candidate: no global_key yet covers this coup specifically (distinct from the broader cold-war key).",
+   "quote_en": null,
+   "quote_text": "In August 1953, a coup plotted by the CIA and Iran's military, which supported the Shah, removed Mossadegh from power again."
+  },
+  {
+   "id": "us-wh-six-day-war-1967",
+   "title_en": "The Six-Day War, 1967",
+   "date_display": "June 5–10, 1967",
+   "location": [
+    "Egypt",
+    "Israel",
+    "Sinai Peninsula",
+    "Gaza Strip",
+    "West Bank",
+    "Golan Heights",
+    "Jordan",
+    "Syria"
+   ],
+   "actors": [],
+   "summary": "Years of Palestinian guerrilla raids from Egyptian and Syrian territory and rising tension culminated in April 1967 air battles between Israeli and Syrian pilots; Egypt, wrongly believing Israel was massing to invade Syria, pulled UN peacekeepers from the Sinai and closed the Straits of Tiran to Israeli shipping, an act Israel considered a declaration of war. On June 5, Israel struck first, destroying nearly the entire Egyptian air force and invading by land while fending off Jordan and Syria; the fighting was over so quickly that the chapter calls it simply the Six-Day War. Israel emerged holding the Sinai and Gaza from Egypt, the West Bank from Jordan, and the Golan Heights from Syria — a dramatic expansion of its territory that did not end the conflict.",
+   "framing": "The chapter attributes the war's origin to Egyptian miscalculation ('under the false belief that Israel was preparing to invade Syria') and narrates the war itself almost entirely through Israeli military success, without dwelling on the war's human cost or on what the newly occupied territories would come to mean. Divergence-watch: Egypt's own lane teaches this as eg-june-1967-war, almost certainly with the opposite emotional center (loss, to be redeemed by 1973) that this chapter's brief, matter-of-fact account does not carry. Ledger candidate: no global_key yet covers the Six-Day War.",
+   "quote_en": null,
+   "quote_text": "The fighting ended nearly as soon as it had begun, earning the conflict the title of the Six-Day War."
+  },
+  {
+   "id": "us-wh-yom-kippur-october-war-1973",
+   "title_en": "The Yom Kippur / October War, 1973",
+   "date_display": "October 6–25, 1973",
+   "location": [
+    "Egypt",
+    "Syria",
+    "Israel",
+    "Golan Heights",
+    "Sinai Peninsula"
+   ],
+   "actors": [
+    "Anwar Sadat"
+   ],
+   "summary": "After Nasser's 1970 death, his successor Anwar Sadat sought both to reverse 1967's territorial losses and to end the conflict on Egypt's terms — expelling Soviet advisers in 1972 and opening talks with Washington, but refusing peace before regaining the Sinai and Gaza. On October 6, 1973, Egypt and Syria launched a surprise attack on Yom Kippur, the holiest day of the Jewish calendar, when many Israeli soldiers were off duty; Israel again prevailed, and a UN-imposed cease-fire took hold on October 25 with none of the conquered territory returned. The chapter treats the war chiefly as the event that pushed Sadat toward the peace process that followed rather than as an Arab military failure to be dwelt on.",
+   "framing": "Naming the war by its Jewish-calendar date rather than by Egypt's own name for it (the October War, or the Ramadan War in some Arabic sources) signals whose calendar frames the telling. Divergence-watch: this is the war's second registered telling — Egypt's own lane (eg-october-war-1973, the global_key used here) teaches the same crossing as 'the redemption of 1967 — heroism and sacrifice,' per data/global-events.json's own note; this U.S. chapter carries none of that redemptive framing, ending instead on the outcome (no territory changed hands) and the diplomacy that followed.",
+   "quote_en": null,
+   "quote_text": "On October 6, 1973, Egypt and Syria, which sought the return of the Golan Heights, launched a surprise attack on Israel on Yom Kippur, the holiest day of the Jewish religious calendar, when many Israeli soldiers were off duty."
+  },
+  {
+   "id": "us-wh-hungarian-uprising-1956",
+   "title_en": "The Hungarian Uprising, 1956",
+   "date_display": "October 23 - November 10, 1956",
+   "location": [
+    "Budapest",
+    "Hungary"
+   ],
+   "actors": [
+    "Imre Nagy",
+    "Nikita Khrushchev",
+    "Ernő Gerő",
+    "János Kádár",
+    "Hungarian students",
+    "Soviet Army"
+   ],
+   "summary": "Inspired by Poland's success in winning reforms from Moscow, Hungarian students marched in Budapest on October 23, 1956, demanding the removal of Soviet troops and Stalinist symbols. When state security police fired on protesters, an uprising began; the old leadership fled and the reformer Imre Nagy became prime minister. On November 1, Nagy declared Hungary neutral and out of the Warsaw Pact — a step further than Poland's Gomułka had dared. Three days later Soviet forces invaded. By the time the uprising ended on November 10, about 2,500 Hungarians had been killed, 200,000 had fled the country, and Nagy himself was later tried and executed. The United States, despite earlier rhetoric of \"rolling back\" communism, did not intervene, a restraint Khrushchev later mocked.",
+   "framing": "The chapter treats Hungary as the harsher twin of Poland's 1956 story: Gomułka's more modest reforms survive because Moscow judges them containable, while Nagy's declaration of neutrality crosses a line Moscow will not tolerate. The U.S.'s own non-intervention is noted candidly, including Khrushchev's mockery of it, rather than smoothed over. Divergence-watch: China's own world-history unit on this same Cold War period (cn-prague-spring-1968) names and illustrates the 1968 Prague Spring by name — the only Warsaw Pact intervention it narrates — while its own auditor found 'Hungary' does not appear anywhere in that unit as a 1956 event; the two textbooks' silences and inclusions run in opposite directions on the two Soviet interventions twelve years apart. Also compare Czechoslovakia 1968, narrated later in this same page range as a near-identical pattern (reform leader replaced, Brezhnev Doctrine invoked) that this unit does cover, briefly, in the paragraph immediately following the Berlin standoff.",
+   "quote_en": null,
+   "quote_text": "The uprising came to an end on November 10 after about 2,500 Hungarians had been killed, and the communist government was reestablished under János Kádár."
+  },
+  {
+   "id": "us-wh-berlin-wall-division-cold-war-symbol",
+   "title_en": "The Berlin Wall and the 1961 Tank Standoff",
+   "date_display": "August-October 1961",
+   "location": [
+    "Berlin",
+    "East Berlin",
+    "West Berlin",
+    "Germany"
+   ],
+   "actors": [
+    "Nikita Khrushchev",
+    "East German troops",
+    "John F. Kennedy",
+    "Soviet Union",
+    "United States"
+   ],
+   "summary": "Khrushchev, angered that West Berlin's prosperity and openness let East Germans escape the Eastern Bloc, twice demanded (1958, 1961) that the Western Allies leave the city. On the night of August 12-13, 1961, East German troops erected a barbed-wire fence, soon replaced with cement walls, sealing the border. On October 22, a dispute over the free movement of U.S. officials escalated when the U.S. began testing Soviet compliance by driving cars, sometimes escorted by tanks, across the line. On October 27 the USSR answered with tanks of its own at the Checkpoint Charlie crossing; American and Soviet tanks aimed their guns at one another for days until Kennedy and Khrushchev quietly agreed to withdraw simultaneously.",
+   "framing": "The wall is framed as an admission of communist failure — a barrier built to stop flight, not entry — and the chapter does not present the East German/Soviet case (that West Berlin was a capitalist enclave inside their territory) except to note the 'prosperity' that provoked the crisis. The tank standoff is told as a near-miss defused by quiet diplomacy rather than victory for either side. Divergence-watch: China's unit narrates the same years as 'The Berlin Crises: From Blockade to Wall (1948-1961)' (cn-berlin-crises-blockade-to-wall); Mexico and Greece both carry the wall's 1989 fall (mx-fall-of-berlin-wall, gr-berlin-wall-fall) as its own event, distinct from this 1961 construction/standoff moment.",
+   "quote_en": null,
+   "quote_text": "On the evening of August 12–13, 1961, East German troops erected a barbed wire fence to divide the western part of Berlin from the eastern."
+  },
+  {
+   "id": "us-wh-bay-of-pigs-invasion-cuba",
+   "title_en": "The Bay of Pigs Invasion: CIA-Backed Attempt to Overthrow Castro",
+   "date_display": "April 17-20, 1961",
+   "location": [
+    "Cuba",
+    "Bay of Pigs"
+   ],
+   "actors": [
+    "Fidel Castro",
+    "CIA",
+    "John F. Kennedy",
+    "Cuban exiles",
+    "Democratic Revolutionary Front"
+   ],
+   "summary": "Following the Cuban Revolution of 1959 and Castro's turn toward communism — nationalizing U.S.-owned companies and appointing communists like Che Guevara to government posts — the CIA trained Cuban exiles in Florida to invade and spark a popular uprising against him. On the night of April 17, 1961, roughly 1,500 exiles landed at the Bay of Pigs. The invasion collapsed within three days: the exiles overcame a local militia but could not withstand the Cuban Army, and promised U.S. air support never arrived. The U.S. was humiliated, and rather than weakening Castro, the failed invasion likely strengthened Cuban nationalism and pushed Castro to seek Soviet protection.",
+   "framing": "Presented as a strategic and moral failure — the chapter analyzes what went wrong (faulty assumptions about a popular uprising, uncoordinated air support, underestimated Cuban resolve) without defending the underlying premise that the U.S. had the right to overthrow Cuba's government. Immediately preceding this passage, the chapter tells an unusually candid version of the 1954 CIA-backed coup that installed Colonel Carlos Castillo Armas in Guatemala — naming the United Fruit Company's lobbying and the Dulles brothers' ties to it, and stating outright that Árbenz's communist threat was probably not real — the same playbook that worked there and failed here (not promoted as its own event under the unit's 8-event cap; a restoration candidate for a future pass). Intra-lane note: the U.S. national-history book (U.S. History) tells this event fused with the Missile Crisis as one continuous 1961-62 arc (see us-cuba-bay-of-pigs-missile-crisis); this world-history book narrates them as two separate episodes with their own distinct dynamics.",
+   "quote_en": null,
+   "quote_text": "On the night of April 17, 1961, the long-awaited Bay of Pigs invasion began, named for the spot where the invaders were to come ashore. It ended in disaster."
+  },
+  {
+   "id": "us-wh-cuban-missile-crisis-nuclear-brink",
+   "title_en": "The Cuban Missile Crisis: Nuclear Standoff Between Superpowers",
+   "date_display": "October 22 - November 20, 1962",
+   "location": [
+    "Cuba",
+    "Moscow",
+    "Washington",
+    "Turkey"
+   ],
+   "actors": [
+    "John F. Kennedy",
+    "Nikita Khrushchev",
+    "Fidel Castro",
+    "U.S. Navy",
+    "Soviet technicians"
+   ],
+   "summary": "In fall 1962, U.S. surveillance detected Soviet nuclear missiles being installed in Cuba, aimed at the United States. Kennedy rejected a military invasion, fearing Soviet retaliation against Berlin, and instead ordered a naval 'quarantine' around Cuba — avoiding the legal term 'blockade,' which international law treats as an act of war. For ten days the world feared nuclear war: a U.S. U-2 was shot down over Cuba and its pilot killed, another U-2 strayed over Soviet territory, and a U.S. depth charge forced a Soviet submarine crew — cut off from any news of the surface crisis and believing war had begun — to a vote on launching a nuclear torpedo that one dissenting officer's refusal alone prevented. Khrushchev ultimately traded the Cuban missiles for a secret U.S. withdrawal of its own missiles from Turkey, and a Washington-Moscow hotline followed.",
+   "framing": "Kennedy is framed as restrained and deliberate, choosing negotiation over invasion; the chapter names the U.S. missiles in Turkey as the quid pro quo but only after building the drama around the Soviet missiles 'aimed at the United States,' without dwelling on the symmetry. The submarine near-launch is included as its own moment of dread, distinct from Kennedy's decisions. It also notes the crisis's effect inside the communist world: Khrushchev's climbdown weakened his position at home (he was ousted two years later) and strengthened Mao's case that Moscow had gone soft (China and the USSR had split by this point over Khrushchev's de-Stalinization and his refusal to arm China with nuclear weapons — the chapter's own next section, 'The Sino-Soviet Split,' not separately promoted here under the unit's 8-event cap). Divergence-watch: China, Japan, and Mexico all carry their own Cuban Missile Crisis events (cn-cuban-missile-crisis, jp-cuban-missile-crisis, mx-cuban-revolution-missile-crisis), all with empty themes rather than a heroic framing — the shared instinct across lanes is to let the ten days of dread speak without an added moral. Intra-lane: fused with the Bay of Pigs in the national-history book's us-cuba-bay-of-pigs-missile-crisis. The chapter's closing Latin America paragraphs, also not separately promoted here, cover a 1965 U.S. troop landing in the Dominican Republic and a 1973 CIA-backed coup that killed Salvador Allende and installed Augusto Pinochet in Chile — both restoration candidates for a future pass.",
+   "quote_en": null,
+   "quote_text": "For ten days people pondered the possibility of nuclear war as the incident, which came to be known as the Cuban Missile Crisis, dragged on."
+  },
+  {
+   "id": "us-wh-gulf-of-tonkin-escalation-vietnam",
+   "title_en": "The Gulf of Tonkin Incident and U.S. Escalation in Vietnam",
+   "date_display": "August 1964",
+   "location": [
+    "Vietnam",
+    "Gulf of Tonkin",
+    "South Vietnam",
+    "North Vietnam"
+   ],
+   "actors": [
+    "Lyndon B. Johnson",
+    "U.S. military",
+    "Congress",
+    "North Vietnam"
+   ],
+   "summary": "After South Vietnamese generals assassinated Ngo Dinh Diem in 1963 without producing a stable government, U.S. destroyers in the Gulf of Tonkin reported a North Vietnamese torpedo attack in early August 1964 based on one crew member's sonar reading. Despite no corroborating evidence and the incident probably not having occurred, Congress passed the Gulf of Tonkin Resolution on August 7, 1964, authorizing Johnson to retaliate and defend U.S. forces without a formal declaration of war. In 1965 Johnson committed ground troops and began bombing the North; Australian, New Zealand, Filipino and South Korean troops joined the fighting, which escalated into one of the most divisive conflicts in U.S. history.",
+   "framing": "The chapter states outright, in its own narrative voice rather than as a later-revealed controversy, that the triggering incident 'most likely did not take place' — an unusually blunt admission for the resolution that authorized the war's escalation. Intra-lane: the national-history book covers the same resolution as us-gulf-of-tonkin-1964; this world-history telling folds it into a wider Cold War-in-Asia narrative that opens with the Diem assassination, which the national-history version treats separately.",
+   "quote_en": null,
+   "quote_text": "Despite the fact that there was no other evidence to support the claim and the incident most likely did not take place, Congress passed the Gulf of Tonkin Resolution on August 7, 1964."
+  },
+  {
+   "id": "us-wh-tet-offensive-vietnam-turning-point",
+   "title_en": "The Tet Offensive and the My Lai Massacre",
+   "date_display": "January 1968 - 1969 (revelation)",
+   "location": [
+    "South Vietnam",
+    "My Lai"
+   ],
+   "actors": [
+    "Viet Cong",
+    "North Vietnam",
+    "U.S. military",
+    "American public"
+   ],
+   "summary": "In early 1968, the Viet Cong launched coordinated attacks on cities and military installations across South Vietnam during the Tet lunar new year holiday. Although North Vietnamese officials later admitted the Viet Cong suffered serious losses, the offensive's initial appearance — that the U.S. and South Vietnam were no closer to victory than ever — punctured official claims of progress and hardened American opposition to the war. That opposition intensified further after the 1969 revelation that U.S. troops had massacred unarmed peasants in the village of My Lai the year before.",
+   "framing": "Frames Tet as a military defeat for the Viet Cong but a political and psychological turning point against the war at home, and does not soften My Lai — it is named directly as a massacre of unarmed peasants, not an 'incident.' Intra-lane: the national-history book's us-tet-offensive-1968 covers the same events from inside the American home front (Johnson's declining to seek reelection); this telling stays with the battlefield and the war's own credibility gap.",
+   "quote_en": null,
+   "quote_text": "Their opposition grew even more intense following the revelation in 1969 that U.S. troops had massacred unarmed peasants in the village of My Lai the year before."
+  },
+  {
+   "id": "us-wh-cambodian-genocide-khmer-rouge",
+   "title_en": "Genocide in Cambodia Under the Khmer Rouge",
+   "date_display": "1975-1978",
+   "location": [
+    "Cambodia"
+   ],
+   "actors": [
+    "Pol Pot",
+    "Khmer Rouge",
+    "Prince Sihanouk",
+    "Lon Nol",
+    "Vietnam"
+   ],
+   "summary": "Neutral through most of the Vietnam War, Cambodia fell into its own nightmare after Prince Sihanouk was deposed by General Lon Nol in 1970 and allied with the communist Khmer Rouge; in 1975 the Khmer Rouge overthrew Lon Nol's government. Under Pol Pot, an admirer of Mao, the Khmer Rouge tried to rebuild Cambodia as a perfect communist state: seizing property, forcing city-dwellers into the countryside to labor on collective farms, and executing those who could not work. A deliberate extermination campaign targeted professionals, intellectuals (defined broadly enough to include anyone who wore glasses), Christians, Muslims, Buddhist monks, and ethnic Chinese, Thai, and Vietnamese. By the time Vietnam's 1978 invasion ended the killing, some three million people — about a quarter of Cambodia's population — had died.",
+   "framing": "The chapter states the death toll and fraction of the population without euphemism, and names who was targeted and why (class, profession, faith, ethnicity) — a genocide taught with unusual specificity for a two-paragraph passage. It is framed as the Vietnam War's spillover nightmare, arriving just as 'peace came to Vietnam,' rather than as an isolated atrocity. This is a restored section-weighted omission: the draft's Asia coverage stopped at the Tet Offensive/My Lai and did not reach this passage, despite it being one of the highest-emphasis moral episodes in the entire unit.",
+   "quote_en": null,
+   "quote_text": "By the time the killing ended with the invasion of Cambodia by Vietnam in 1978, some three million people, approximately one-quarter of Cambodia's population, had died."
+  }
+ ]
+}

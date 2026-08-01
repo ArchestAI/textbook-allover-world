@@ -1,0 +1,681 @@
+{
+ "kind": "events",
+ "events": [
+  {
+   "id": "us-wh-human-toll-of-world-war-ii",
+   "title_en": "Le bilan humain de la Seconde Guerre mondiale",
+   "date_display": "Bilan dressé à la fin de la guerre, 1945",
+   "location": [
+    "Allemagne",
+    "Japon",
+    "Chine",
+    "États-Unis",
+    "Royaume-Uni",
+    "Union soviétique"
+   ],
+   "actors": [],
+   "summary": "Au lendemain des combats, le chapitre totalise le coût de la guerre pays par pays : l'Allemagne perd 5,5 millions de militaires et jusqu'à trois millions de civils ; le Japon perd 2,1 millions de militaires et un million supplémentaire de civils ; les pertes militaires chinoises sont estimées jusqu'à quatre millions, auxquelles s'ajoutent seize millions de morts civils ; les États-Unis et le Royaume-Uni déplorent respectivement 416 000 et 384 000 morts. L'Union soviétique paie le plus lourd tribut, avec 8,8 à 10,7 millions de militaires tués et plus de treize millions de civils morts au combat, de faim ou de maladie — un bilan que le chapitre juge sans doute supérieur à celui de tout autre pays pris isolément.",
+   "framing": "En égrenant les pertes nation par nation plutôt qu'en donnant un chiffre global unique, le chapitre met en avant le sacrifice disproportionné de l'Union soviétique (« a plus souffert qu'aucun autre pays pris isolément »), alors même que la guerre reste, dans les classes américaines, avant tout associée au théâtre du Pacifique et à la bombe. Les seize millions de morts civils chinois — bien supérieurs aux pertes américaines — tiennent en une seule proposition, sans évocation du théâtre sino-japonais qui les a produits. Point de divergence : la ligne narrative chinoise du corpus situe le déclenchement asiatique de la guerre au 7 juillet 1937, des années avant le cadre de 1939 retenu ici (voir data/global-events.json, note de la clé wwii).",
+   "quote_en": null,
+   "quote_text": null
+  },
+  {
+   "id": "us-wh-postwar-europe-justice-reparations-displacement",
+   "title_en": "L'Europe d'après-guerre : justice pour crimes de guerre, fracture des réparations et déplacements de masse",
+   "date_display": "1945–1946",
+   "location": [
+    "Nuremberg, Allemagne",
+    "Allemagne de l'Est",
+    "Pologne",
+    "Mandat britannique de Palestine"
+   ],
+   "actors": [
+    "Grande-Bretagne",
+    "Union soviétique",
+    "États-Unis",
+    "Joseph Staline"
+   ],
+   "summary": "Justice des vainqueurs, rétribution économique et sort des populations déplacées définissent l'Europe d'après-guerre. En août 1945, la Grande-Bretagne, l'Union soviétique et les États-Unis créent le Tribunal militaire international ; le procès de Nuremberg condamne dix-neuf des vingt-deux accusés, avec des peines allant de quinze ans de prison à la mort. Sur le plan économique, les Soviétiques dépouillent leur zone d'occupation de tout ce qui pourrait servir à leur propre reconstruction, laissant l'Allemagne de l'Est exsangue, tandis que les Alliés occidentaux entreprennent de relever l'industrie de leurs propres zones — une divergence que Staline interprète comme une hostilité capitaliste. Des millions de déplacés sont rapatriés de force, dont des Cosaques, des Ukrainiens et des Russes renvoyés en URSS dans le cadre de la controversée « opération Keelhaul », avec de fortes chances d'y subir de mauvais traitements, tandis que 250 000 survivants juifs de l'Holocauste languissent dans des camps de personnes déplacées, leurs pays d'origine refusant de les reprendre ; environ 80 000 finiront par gagner les États-Unis, et plus de 100 000 le Mandat britannique de Palestine.",
+   "framing": "Le chapitre traite justice, rétribution économique et déplacements comme un seul continuum de règlement d'après-guerre, mais garde un ton clinique et bref sur l'opération Keelhaul et le blocage du relogement des survivants juifs, en regard du récit plus étoffé de Nuremberg — la phrase même qui désigne le Mandat britannique de Palestine comme destination des survivants de l'Holocauste ne relie pas ce relogement au conflit qu'il contribuera à y produire trois ans plus tard.",
+   "quote_en": null,
+   "quote_text": "Des efforts furent également faits pour établir une certaine mesure de justice au moyen de procès pour crimes de guerre. En août 1945, la Grande-Bretagne, l'Union soviétique et les États-Unis convinrent de créer le Tribunal militaire international pour juger les Allemands accusés d'avoir commis des crimes de guerre, des crimes contre la paix et des crimes contre l'humanité."
+  },
+  {
+   "id": "us-wh-occupation-japan-macarthur-democratization",
+   "title_en": "La reddition du Japon et l'occupation alliée : démilitarisation et démocratisation",
+   "date_display": "1945–1952",
+   "location": [
+    "Tokyo",
+    "Japon",
+    "Mandchoukouo"
+   ],
+   "actors": [
+    "Douglas MacArthur",
+    "Empereur Hirohito",
+    "Général Yoshijirō Umezu",
+    "Union soviétique"
+   ],
+   "summary": "Le 10 août 1945, à la suite des bombardements atomiques et de l'invasion soviétique du Mandchoukouo, Hirohito informe son Conseil privé qu'il accepte les termes de reddition sans condition de la déclaration de Potsdam ; il prononce ensuite, le 15 août, le premier discours public jamais tenu par un empereur du Japon, appelant son peuple à supporter la défaite, et le général Yoshijirō Umezu signe l'acte formel de reddition à bord de l'USS Missouri, dans la baie de Tokyo, le 2 septembre 1945. Le général Douglas MacArthur, en tant que commandant suprême des forces alliées, dirige ensuite une occupation de six ans destinée à démilitariser, démocratiser et réformer la société japonaise — abrogeant aussitôt la loi sur le maintien de la paix, dissolvant la police spéciale et libérant les prisonniers politiques. Le jour de l'an 1946, l'empereur Hirohito renonce publiquement à sa divinité, déclarant que les liens avec le peuple japonais reposent sur une « confiance mutuelle » plutôt que sur des « légendes et des mythes ». La Constitution de 1947, élaborée par MacArthur, fait de l'empereur une figure symbolique, confère le pouvoir souverain à une Diète élue à deux chambres, garantit le droit de vote des femmes et interdit à jamais au Japon de faire la guerre, tandis que la réforme agraire transforme les fermiers métayers en propriétaires et que les syndicats gagnent en reconnaissance. Le chapitre attribue la pérennité de ces réformes au fait que la société japonaise a plié le système imposé à ses propres habitudes de pensée, plutôt que de simplement s'y soumettre.",
+   "framing": "Le chapitre présente l'occupation de MacArthur comme une reconstruction nationale imposée, mais réussie et finalement acceptée par la société japonaise — créditant à la fois la conception américaine et l'agentivité japonaise. Il ne s'attarde ni sur la répression de la gauche politique durant l'occupation, ni sur le réarmement discret du Japon amorcé pendant la guerre de Corée. Point de divergence : la ligne narrative japonaise enseigne les mêmes réformes de l'intérieur sous les entrées jp-occupation-reforms et jp-constitution-enactment, et poursuit l'histoire à sa manière avec jp-cold-war-korean-war — quand le chapitre américain conclut sur le succès de la démocratisation, le manuel japonais prolonge le récit jusqu'à la relance économique produite par la guerre de Corée. FUSION XCHECK (15-07-2026) : intègre la décision du Conseil privé du 10 août, le discours du 15 août, et — fait notable — la mention par la source elle-même de l'invasion soviétique du Mandchoukouo (et non des seules bombes atomiques) comme cocause de la décision de reddition (source p. ~564, « The Aftermath: Japan »), un élément que le brouillon initial à juridiction unique avait entièrement omis, passant directement au 2 septembre ; le fichier promu ayant déjà atteint son plafond de huit événements, ce contenu est fusionné dans l'événement existant le plus proche plutôt que traité à part.",
+   "quote_en": null,
+   "quote_text": "La Constitution imposée par MacArthur et sa Government Section en 1947 était le genre de changement fondamental qu'aucun groupe au Japon même n'aurait pu réaliser seul."
+  },
+  {
+   "id": "us-wh-iron-curtain-soviet-sphere",
+   "title_en": "Le rideau de fer : la division soviétique de l'Europe",
+   "date_display": "1944–1946",
+   "location": [
+    "Europe de l'Est",
+    "Europe",
+    "Fulton, Missouri",
+    "Union soviétique"
+   ],
+   "actors": [
+    "Joseph Staline",
+    "Winston Churchill",
+    "Franklin D. Roosevelt",
+    "Harry S. Truman"
+   ],
+   "summary": "À la fin de la Seconde Guerre mondiale, l'Union soviétique consolide son emprise sur l'Europe de l'Est en installant des gouvernements communistes prosoviétiques en Pologne, en Roumanie, en Bulgarie, en Tchécoslovaquie et en Hongrie. Une partie de cette mainmise avait été convenue d'avance : lors de la conférence de Moscou de 1944 (à laquelle Roosevelt n'assiste pas), Churchill laisse Staline s'approprier la Roumanie et la Bulgarie en échange du contrôle britannique de la Grèce — le même accord des pourcentages traité au chapitre 13. En 1946, la domination soviétique sur la région est totale, et le 5 mars 1946, dans un discours prononcé à Fulton, dans le Missouri, Winston Churchill déclare qu'un « rideau de fer » est descendu sur l'Europe, coupant le continent en deux. Le chapitre présente cette image comme le moment où l'Occident prend la mesure de la profondeur de la rupture d'après-guerre avec Moscou.",
+   "framing": "Le chapitre attribue la mainmise soviétique en Europe de l'Est avant tout à la crainte de Staline d'une troisième invasion venue de l'ouest, tout en signalant sans l'atténuer que Churchill lui-même avait cédé la Roumanie et la Bulgarie à Moscou en 1944 — le même marchandage de grandes puissances relevé pour l'événement de Yalta au chapitre 13. Il ne se demande pas si la logique de zone tampon de Staline pouvait elle-même constituer une réponse sécuritaire légitime, présentant la division d'abord du point de vue occidental d'une promesse trahie.",
+   "quote_en": null,
+   "quote_text": "« un rideau de fer » avait coupé l'Europe en deux, emprisonnant la moitié du continent sous la domination soviétique."
+  },
+  {
+   "id": "us-wh-truman-doctrine-greece-turkey",
+   "title_en": "La doctrine Truman : l'endiguement de l'expansion soviétique",
+   "date_display": "12 mars 1947",
+   "location": [
+    "Grèce",
+    "Turquie",
+    "États-Unis",
+    "Union soviétique"
+   ],
+   "actors": [
+    "Harry S. Truman",
+    "George F. Kennan",
+    "Congrès"
+   ],
+   "summary": "En 1947, la Grande-Bretagne annonce qu'elle cessera de financer la lutte de la monarchie grecque contre les insurgés communistes. Craignant qu'une Grèce communiste ne fasse basculer à son tour la Turquie voisine — porte d'accès au pétrole du Moyen-Orient — dans le communisme (une crainte que le chapitre nomme « la théorie des dominos »), le président Truman demande au Congrès 400 millions de dollars (environ 5 milliards de dollars actuels) d'aide pour la Grèce et la Turquie. Le 12 mars 1947, Truman présente cette requête comme le devoir des États-Unis de s'opposer aux « régimes totalitaires » et d'aider les « peuples libres » à résister à l'expansion communiste — un engagement qui deviendra la doctrine Truman et le fondement de la politique étrangère américaine pendant la guerre froide. Le chapitre l'ancre dans la théorie de l'endiguement du diplomate George F. Kennan, puis y ajoute sa propre correction : la plupart des éléments suggèrent que Staline ne dirigeait aucunement les communistes grecs, et qu'il ne commença à les soutenir en secret qu'après que l'intervention même de Truman eut fait de la Grèce un enjeu de la guerre froide.",
+   "framing": "Fait inhabituel pour un manuel racontant la doctrine fondatrice de son propre pays, le chapitre signale explicitement que le postulat de Truman était erroné — « Truman se trompait en supposant que tous les communistes agissaient sous la direction de l'Union soviétique » — et note que Staline ne s'est impliqué en Grèce qu'après l'intervention américaine. Ce geste d'autocorrection complique ce qui pourrait sinon se lire comme un récit purement justificateur de l'endiguement.",
+   "quote_en": null,
+   "quote_text": "L'engagement du président à aider les « peuples libres » à résister à l'expansion communiste, promesse devenue connue sous le nom de doctrine Truman, constitua le fondement de la politique étrangère américaine tout au long de la guerre froide."
+  },
+  {
+   "id": "us-wh-marshall-plan-european-recovery",
+   "title_en": "Le plan Marshall et le relèvement économique de l'Europe",
+   "date_display": "1947–1948",
+   "location": [
+    "Europe",
+    "Europe de l'Ouest",
+    "États-Unis",
+    "Union soviétique"
+   ],
+   "actors": [
+    "George C. Marshall",
+    "Congrès",
+    "Joseph Staline"
+   ],
+   "summary": "Conscient que la pauvreté rendait le communisme séduisant pour des Européens ravagés par la guerre, le secrétaire d'État George C. Marshall propose en 1947 que les États-Unis reconstruisent l'Europe d'après-guerre. Le Congrès approuve 12 milliards de dollars (environ 147 milliards de dollars actuels) par la loi de coopération économique de 1948 — des fonds qui relèvent l'industrie européenne tout en protégeant l'économie américaine d'un ralentissement d'après-guerre, puisque le matériel est souvent acheté à des fournisseurs américains. L'aide est proposée à toutes les nations européennes, y compris l'Union soviétique et l'Allemagne, mais Staline la refuse et interdit aux États communistes d'Europe de l'Est de l'accepter, leur offrant à la place le plan Molotov, destiné à la Bulgarie, à la Tchécoslovaquie, à la Hongrie, à la Pologne, à la Roumanie et à la future Allemagne de l'Est.",
+   "framing": "Le chapitre présente les motivations du plan Marshall comme indissociablement mêlées — reconstruction humanitaire, stratégie anticommuniste et protection intéressée de l'économie américaine sont énoncées dans un même souffle plutôt que hiérarchisées. L'universalité de l'offre (étendue jusqu'à l'URSS) contraste avec le plan Molotov de Staline, fermé et réservé au seul bloc de l'Est, pour illustrer les postures divergentes des deux systèmes face à l'ouverture, sans commenter si le refus de Staline pouvait lui-même constituer une réponse rationnelle à un plan administré depuis Washington.",
+   "quote_en": null,
+   "quote_text": "Conscient de l'attrait qu'exerçait le communisme sur des Européens appauvris et ravagés par la guerre, le Congrès approuva en 1948 la loi de coopération économique afin d'injecter au total 12 milliards de dollars dans l'économie européenne."
+  },
+  {
+   "id": "us-wh-berlin-airlift-blockade",
+   "title_en": "Le blocus de Berlin et le pont aérien : l'épreuve de force",
+   "date_display": "juin 1948 – mai 1949",
+   "location": [
+    "Berlin",
+    "Berlin-Ouest",
+    "Allemagne",
+    "Aéroport de Tempelhof"
+   ],
+   "actors": [
+    "Joseph Staline",
+    "Harry S. Truman",
+    "Union soviétique",
+    "États-Unis",
+    "Royaume-Uni"
+   ],
+   "summary": "Lorsque les États-Unis, la Grande-Bretagne et la France entreprennent en 1948 d'unifier leurs zones d'occupation allemandes et d'y introduire une monnaie commune, le deutschemark, Staline riposte en coupant toutes les routes terrestres menant à Berlin-Ouest — aucune nourriture ni aucun carburant ne peut plus atteindre la ville par route, rail ou canal — espérant affamer les Alliés occidentaux hors de leur enclave en territoire sous contrôle soviétique. Plutôt que de forcer les routes, la Grande-Bretagne et les États-Unis choisissent d'acheminer les vivres par les airs : pendant près d'un an, le pont aérien de Berlin maintient la ville en vie, faisant atterrir à Tempelhof, à son apogée, un avion britannique ou américain toutes les quarante-cinq secondes. Incapables de briser la détermination occidentale, les Soviétiques lèvent le blocus en mai 1949 ; deux semaines plus tard, les zones occidentales deviennent la nouvelle République fédérale d'Allemagne.",
+   "framing": "Le chapitre raconte le blocus et le pont aérien comme un contraste net : l'agression soviétique (affamer une ville) répondue par l'ingéniosité et la retenue occidentales (ravitailler par les airs plutôt que forcer une confrontation au sol) — un modèle de crise de la guerre froide « gagnée » sans coup de feu. Il n'examine pas si l'unification allemande occidentale et la réforme monétaire, entreprises sans l'accord soviétique, pouvaient apparaître à Moscou comme une escalade unilatérale plutôt qu'une simple politique d'occupation de routine.",
+   "quote_en": null,
+   "quote_text": "Pendant près d'un an, ils menèrent le pont aérien de Berlin, une opération de grande ampleur qui vit à un moment un avion britannique ou américain décoller de l'aéroport de Tempelhof à Berlin toutes les quarante-cinq secondes."
+  },
+  {
+   "id": "us-wh-nato-formation-western-bloc",
+   "title_en": "L'OTAN : l'alliance militaire occidentale",
+   "date_display": "1949 (réponse du pacte de Varsovie : 1955)",
+   "location": [
+    "Atlantique Nord",
+    "Europe de l'Ouest",
+    "Europe"
+   ],
+   "actors": [
+    "États-Unis",
+    "Canada",
+    "Belgique",
+    "France",
+    "Luxembourg",
+    "Pays-Bas",
+    "Royaume-Uni",
+    "Portugal",
+    "Italie",
+    "Danemark",
+    "Norvège",
+    "Islande"
+   ],
+   "summary": "S'appuyant sur le traité de Bruxelles de 1948 conclu entre cinq États d'Europe de l'Ouest, les États-Unis et le Canada se joignent en 1949 à la fondation de l'Organisation du traité de l'Atlantique Nord (OTAN) : une attaque contre un membre serait traitée comme une attaque contre tous. L'OTAN ancre ce que le chapitre appelle le bloc occidental face au bloc de l'Est dirigé par les Soviétiques. Lorsque l'Allemagne de l'Ouest rejoint l'OTAN en 1955, l'Union soviétique répond en formant sa propre alliance d'États communistes d'Europe de l'Est, le pacte de Varsovie — durcissant, selon les mots du chapitre, les lignes du rideau de fer en deux blocs militaires opposés.",
+   "framing": "L'OTAN est enseignée comme une réponse purement défensive à des actions soviétiques antérieures, formée seulement après la mainmise soviétique sur l'Europe de l'Est et le blocus de Berlin ; le pacte de Varsovie est présenté comme la réaction en miroir au réarmement de l'Allemagne de l'Ouest, plutôt que comme une mesure défensive parallèle à part entière. Le chapitre ne se demande pas si les dirigeants soviétiques percevaient l'extension de l'OTAN vers l'est — et en particulier une Allemagne de l'Ouest réarmée en son sein — comme provocatrice en elle-même.",
+   "quote_en": null,
+   "quote_text": "L'OTAN et le pacte de Varsovie représentaient les nations des deux camps du rideau de fer et durcirent les lignes tracées entre eux."
+  },
+  {
+   "id": "us-wh-cold-war-propaganda-cultural-rivalry",
+   "title_en": "Propagande et rivalité culturelle de la guerre froide",
+   "date_display": "1948–1959",
+   "location": [
+    "États-Unis",
+    "Union soviétique",
+    "Europe de l'Est",
+    "Moscou"
+   ],
+   "actors": [
+    "Richard Nixon",
+    "Nikita Khrouchtchev"
+   ],
+   "summary": "Au-delà de la diplomatie et de l'argent, la guerre froide se livre aussi sur le terrain des images : à partir de 1950, Radio Free Europe et Radio Liberty, financées par les États-Unis, émettent vers le bloc de l'Est et l'URSS, et des dessins animés américains comme Make Mine Freedom mettent en garde le public national contre « le communisme » (le chapitre relève l'usage de stéréotypes visuels racistes dans ce film et d'autres semblables), tandis que des dessins animés soviétiques comme Le Millionnaire raillent la richesse américaine. La propagande soviétique vante une société sans classes « égale sans distinction de race ou de genre » et pointe expressément la ségrégation raciale américaine — un message qui, note le chapitre, trouvait un écho chez certains Afro-Américains et fut à son tour utilisé par les adversaires du mouvement américain des droits civiques pour le taxer de communisme. Les deux camps rivalisent aussi par le décompte des médailles olympiques, les échanges culturels (tournées du ballet soviétique aux États-Unis, tournées du jazz américain dans le bloc de l'Est) et des démonstrations technologiques mises en scène, dont le « débat de la cuisine » entre Nixon et Khrouchtchev à Moscou en 1959 reste l'exemple le plus marquant.",
+   "framing": "Le chapitre se montre franc sur le versant intérieur de cette guerre de propagande : il relève l'imagerie raciste des dessins animés américains de la guerre froide (le vendeur de « communisme » en costume zoot dans Make Mine Freedom), et le fait que les attaques de la propagande soviétique contre la ségrégation raciale américaine trouvaient un véritable écho chez les Afro-Américains et dans le monde en décolonisation — un des rares moments où le chapitre laisse la critique d'une puissance rivale à l'égard des États-Unis subsister sans réfutation immédiate.",
+   "quote_en": null,
+   "quote_text": "La propagande américaine vantait les bienfaits du capitalisme et de la démocratie et mettait en garde contre l'absence de liberté sous le communisme. L'Union soviétique se targuait de la productivité de ses citoyens et raillait la mollesse des capitalistes."
+  },
+  {
+   "id": "us-wh-cia-kgb-espionage-covert-action",
+   "title_en": "Espionnage et action clandestine : la CIA et le KGB",
+   "date_display": "1947 (fondation de la CIA) – 1961 et au-delà",
+   "location": [
+    "États-Unis",
+    "Union soviétique",
+    "Cuba",
+    "Vietnam"
+   ],
+   "actors": [
+    "Central Intelligence Agency",
+    "KGB",
+    "Fidel Castro"
+   ],
+   "summary": "Parallèlement à la diplomatie ouverte, les deux superpuissances mènent la guerre froide dans l'ombre : les États-Unis par l'entremise de la Central Intelligence Agency, fondée en 1947, et l'Union soviétique par celle du KGB. Le chapitre affirme sans détour que ces deux agences faisaient bien plus que se surveiller mutuellement : elles organisaient le sabotage et l'assassinat de personnes « jugées ennemies de leur pays », formaient des forces combattantes étrangères et œuvraient à installer des gouvernements amis à l'étranger. Il propose deux brefs exemples préfigurant la suite : la formation par la CIA d'insurgés cubains contre le gouvernement communiste de Fidel Castro en 1961, et le soutien du KGB aux communistes vietnamiens combattant le Sud-Vietnam pendant la guerre du Vietnam.",
+   "framing": "Le chapitre présente le recours de la CIA et du KGB au sabotage et à l'assassinat comme un fait symétrique, sans désigner l'une des deux agences comme plus coupable que l'autre — un aveu remarquablement équilibré pour un manuel américain décrivant son propre service de renseignement. Les mentions de Cuba et du Vietnam ne tiennent ici qu'en une phrase chacune ; ces deux épisodes reçoivent presque certainement un traitement plus étoffé plus loin, au chapitre 14 (note du registre : le Vietnam demeure un candidat récurrent pour sa propre clé globale au sein de la ligne narrative américaine ; Cuba/la baie des Cochons n'est pas encore une clé enregistrée et mérite peut-être d'être signalé de la même manière).",
+   "quote_en": null,
+   "quote_text": "Outre la surveillance de l'autre nation, ces agences organisaient, appuyaient et exécutaient également des actes de sabotage et l'assassinat de ceux qu'elles jugeaient ennemis de leur pays."
+  },
+  {
+   "id": "us-wh-nuclear-arms-space-race",
+   "title_en": "La course aux armements nucléaires et la course à l'espace",
+   "date_display": "1949–1969",
+   "location": [
+    "États-Unis",
+    "Union soviétique",
+    "Atoll d'Eniwetok",
+    "Moscou"
+   ],
+   "actors": [
+    "Richard Nixon",
+    "Nikita Khrouchtchev",
+    "Dwight D. Eisenhower"
+   ],
+   "summary": "Le chapitre présente la course aux armements et la course à l'espace comme le front le plus dangereux de la guerre froide, mais aussi le plus théâtral. L'Union soviétique met fin au monopole nucléaire américain en testant une bombe atomique en 1949 ; les États-Unis répliquent en 1952 avec une bombe à hydrogène testée à l'atoll d'Eniwetok, une arme mille fois plus puissante que celle larguée sur Hiroshima, et les deux camps se lancent dans la construction de missiles balistiques intercontinentaux. La rivalité technologique déborde jusque dans la vie quotidienne des consommateurs : lors d'une exposition à Moscou en 1959, le vice-président Nixon présente une cuisine américaine modèle au premier ministre soviétique Khrouchtchev, qui lui rétorque en demandant si les appareils américains mâchaient et avalaient aussi la nourriture à la place des gens. Quelques semaines avant cet échange, le lancement de Spoutnik en 1957 avait déjà suffisamment blessé la fierté américaine pour qu'Eisenhower crée la NASA l'année suivante ; les Soviétiques envoient le premier humain dans l'espace en 1961, et les États-Unis répondent avec l'alunissage de 1969.",
+   "framing": "Le chapitre traite la course aux armements avec des statistiques sobres (la puissance de la bombe H mesurée à l'aune d'Hiroshima renvoie directement au contenu sur les bombardements atomiques du chapitre 13), mais adopte un registre plus léger, presque anecdotique, pour la course à l'espace et le débat de la cuisine, laissant la répartie de Khrouchtchev clore le chapitre sur toute cette rivalité — une compétition pour le prestige racontée avec plus de chaleur narrative que ne le suggèrent les enjeux de destruction mutuelle assurée sous-jacents.",
+   "quote_en": null,
+   "quote_text": "À la vue des appareils ménagers exposés destinés à alléger les tâches, Khrouchtchev répliqua en demandant si les familles américaines disposaient aussi de machines pour leur épargner l'effort de porter la nourriture à leur bouche et de l'avaler."
+  },
+  {
+   "id": "us-wh-chinese-communist-victory-prc",
+   "title_en": "La révolution communiste chinoise, la fondation de la RPC et l'annexion du Tibet",
+   "date_display": "1er octobre 1949 (Tibet : 1950–1951)",
+   "location": [
+    "Chine",
+    "Pékin",
+    "Place Tiananmen",
+    "Tibet"
+   ],
+   "actors": [
+    "Mao Zedong",
+    "Tchang Kaï-chek",
+    "Parti communiste chinois",
+    "Guomindang"
+   ],
+   "summary": "En 1949, après des décennies de conflit civil, le Parti communiste chinois (PCC), dirigé par Mao Zedong, défait le Guomindang (GMD) nationaliste de Tchang Kaï-chek, dont les avantages numériques, financiers et urbains sont sapés par la corruption, l'hyperinflation et une population désabusée, tandis que le PCC s'attire la loyauté par la réforme agraire et une administration disciplinée. Le 1er octobre 1949, Mao proclame la République populaire de Chine sur la place Tiananmen, à Pékin ; le GMD se replie à Taïwan, et les États-Unis refusent de reconnaître le nouveau gouvernement, insistant que Taïwan demeure la « véritable » Chine. La RPC entreprend ensuite de reprendre le Tibet, qui s'était gouverné lui-même depuis 1912 ; les négociations ayant échoué, les forces chinoises envahissent le pays en octobre 1950 et écrasent sa petite armée, et en 1951 les deux gouvernements signent l'accord en dix-sept points — un événement que le PCC qualifie de « libération du Tibet », bien que le gouvernement du dalaï-lama ait ensuite affirmé qu'il avait été signé sous la contrainte. En février 1950, la RPC signe aussi un traité d'assistance mutuelle avec l'Union soviétique, dans le cadre de la politique étrangère de Mao dite du « penchant vers un seul camp », alignant la Chine sur le monde socialiste.",
+   "framing": "Le chapitre attribue la victoire du PCC avant tout à l'échec nationaliste (corruption, hyperinflation, paysannerie et classe ouvrière désabusées) et à la discipline et à la réforme agraire du PCC, sans porter de jugement sur les mérites du communisme. Ses propres guillemets autour de « libération du Tibet » — attribuant explicitement la formule au PCC plutôt que de l'adopter — signalent une distance critique, et le chapitre accorde au récit du gouvernement tibétain lui-même (un traité signé sous la contrainte) le dernier mot du paragraphe, à égalité. Point de divergence : la ligne narrative chinoise enseigne cet épisode sous cn-founding-prc, avec un événement correspondant, cn-consolidating-new-regime, sur la réforme agraire ; son récit de l'incorporation du Tibet ne figure pas encore parmi les événements recensés dans ce corpus, ce qui rend ce contraste digne d'attention lorsqu'il apparaîtra.",
+   "quote_en": null,
+   "quote_text": "En 1951, des représentants de la RPC et du gouvernement tibétain signèrent l'accord en dix-sept points faisant à nouveau de la région une partie de la Chine, un événement décrit par le PCC comme la « libération du Tibet »."
+  },
+  {
+   "id": "us-wh-korean-war-proxy-conflict",
+   "title_en": "La guerre de Corée : le premier conflit par procuration de la guerre froide",
+   "date_display": "25 juin 1950 – 27 juillet 1953",
+   "location": [
+    "Corée",
+    "Corée du Nord",
+    "Corée du Sud",
+    "Péninsule coréenne",
+    "Séoul",
+    "Pusan",
+    "Incheon",
+    "38e parallèle",
+    "Fleuve Yalou"
+   ],
+   "actors": [
+    "Harry S. Truman",
+    "Douglas MacArthur",
+    "Kim Il-sung",
+    "Syngman Rhee",
+    "Mao Zedong",
+    "Joseph Staline"
+   ],
+   "summary": "Le 25 juin 1950, la Corée du Nord envahit la Corée du Sud et s'empare de Séoul en deux jours. Truman, raisonnant selon la théorie des dominos qu'une Corée communiste menacerait le Japon, obtient le soutien de l'ONU (l'Union soviétique boycottait le Conseil de sécurité et ne pouvait opposer son veto) et engage des forces américaines. Le débarquement d'Incheon mené par MacArthur renverse le cours de la guerre, mais son avancée jusqu'au fleuve Yalou — contre les avertissements chinois — fait entrer des troupes chinoises dans le conflit dès octobre, repoussant les forces de l'ONU sous le 38e parallèle dans une impasse épuisante. L'armistice du 27 juillet 1953 fixe une zone démilitarisée près de la frontière d'origine ; le chapitre affirme sans détour que la guerre n'a fait gagner de territoire à aucun des deux camps, qu'elle a coûté environ trois millions de vies (surtout des civils coréens), laissé les villes coréennes en ruines et — « comme beaucoup des guerres par procuration de la guerre froide » — qu'elle fut vaine. Elle confirme l'engagement de Truman envers la NSC-68, plus que triplant les dépenses de défense américaines, et laisse la Chine isolée comme « nation agresseur » dépendante du soutien soviétique.",
+   "framing": "Fait inhabituel pour une guerre menée par les États-Unis eux-mêmes, le chapitre qualifie le résultat de « vain » de sa propre voix plutôt que de laisser le lecteur en juger — un verdict direct rare dans ce chapitre. Il affirme aussi ouvertement que Staline avait déconseillé à Kim Il-sung d'envahir et n'a envoyé aucune force soviétique, ce qui complique toute lecture simple d'une « agression soviétique ». Point de divergence : ceci constitue désormais le quatrième ou cinquième récit de cette guerre dans le corpus. La ligne chinoise l'enseigne sous le nom de cn-korean-war (« Résister à l'Amérique, aider la Corée » / 抗美援朝), avec le sacrifice de Yang Gensi comme centre émotionnel — un récit héroïque là où ce chapitre ne livre que vanité et impasse. La ligne japonaise (jp-cold-war-korean-war) enseigne la même guerre comme le choc qui relança sa propre économie, un cadrage totalement absent ici. Voir la note de la clé korean-war dans data/global-events.json pour la comparaison complète entre les quatre manuels.",
+   "quote_en": null,
+   "quote_text": "Comme beaucoup des guerres par procuration de la guerre froide, dans lesquelles les troupes des nations alliées aux États-Unis et à l'Union soviétique s'affrontaient plutôt que de risquer un conflit direct entre les superpuissances, la guerre de Corée fut vaine."
+  },
+  {
+   "id": "us-wh-seato-taiwan-strait-crises",
+   "title_en": "L'OTASE et les crises du détroit de Taïwan",
+   "date_display": "1954–1958",
+   "location": [
+    "Asie du Sud-Est",
+    "Jinmen (Quemoy)",
+    "Mazu (Matsu)",
+    "Taïwan",
+    "Chine"
+   ],
+   "actors": [
+    "États-Unis",
+    "République populaire de Chine",
+    "Taïwan"
+   ],
+   "summary": "L'entrée de la Chine dans la guerre de Corée durcit la résolution américaine sur deux fronts : protéger le Taïwan nationaliste et contenir le communisme à travers l'Asie. En 1954, les États-Unis se joignent à la Grande-Bretagne, la France, la Thaïlande, le Pakistan, les Philippines, l'Australie et la Nouvelle-Zélande pour former l'Organisation du traité de l'Asie du Sud-Est (OTASE) — une alliance que le chapitre décrit comme dépourvue de capacité à mobiliser des troupes, et surtout axée sur l'élévation du niveau de vie pour rendre le communisme moins attrayant. La RPC, alarmée par l'OTASE, bombarde les îles nationalistes de Jinmen, Mazu et Dachen lors de ce que le chapitre appelle la première crise du détroit de Taïwan, poussant les États-Unis à signer un traité de défense mutuelle avec Taïwan ; un nouveau bombardement de Jinmen et Mazu par la RPC devient la deuxième crise du détroit de Taïwan, qui prend fin lorsque les États-Unis commencent à ravitailler les garnisons nationalistes. Le chapitre note que l'impasse ne fut résolue que dans les années 1970, avec la normalisation des relations entre les États-Unis et la RPC.",
+   "framing": "Le chapitre date la « première » comme la « seconde » crise du détroit de Taïwan de 1958, sans distinguer clairement leurs années respectives — un point à relever, car la première crise du détroit de Taïwan est plus communément datée de 1954-1955 ailleurs. L'épisode est traité comme un point de friction mineur plutôt qu'une crise à part entière, absorbé dans le paragraphe sur l'OTASE plutôt que doté de sa propre sous-section, alors même qu'il annonce directement la tension entre les deux rives du détroit qui persiste jusqu'à aujourd'hui.",
+   "quote_en": null,
+   "quote_text": null
+  },
+  {
+   "id": "us-wh-vietnam-war-ho-chi-minh-independence",
+   "title_en": "La déclaration d'indépendance de Hô Chi Minh et la première guerre d'Indochine",
+   "date_display": "2 septembre 1945 – 1954",
+   "location": [
+    "Vietnam",
+    "Indochine",
+    "Nord-Vietnam",
+    "Sud-Vietnam",
+    "Dien Bien Phu"
+   ],
+   "actors": [
+    "Hô Chi Minh",
+    "Viêt-minh",
+    "France",
+    "États-Unis"
+   ],
+   "summary": "Le 2 septembre 1945, Hô Chi Minh proclame l'indépendance du Vietnam vis-à-vis de la France, dans une déclaration que le chapitre reproduit intégralement : un catalogue de griefs coloniaux (dont plus de deux millions de morts de faim sous la double administration franco-japonaise) et un appel aux mêmes principes d'autodétermination proclamés par les Alliés à Téhéran et à San Francisco. Le chapitre note que les militaires américains ayant travaillé avec Hô pendant la guerre l'appréciaient et le respectaient, sans jamais douter de son patriotisme — mais parce qu'il était aussi communiste, et parce que Washington jugeait la coopération française essentielle pour contenir le communisme en Europe, les États-Unis financent la guerre menée par la France pour reprendre sa colonie plutôt que de soutenir l'indépendance vietnamienne. La première guerre d'Indochine, avec la Chine et l'URSS soutenant les forces de Hô, se solde par la défaite française de Dien Bien Phu en 1954 ; les accords de Genève divisent le Vietnam au dix-septième parallèle, en attendant des élections de réunification en 1956 que Hô était censé remporter aisément.",
+   "framing": "En reproduisant la déclaration de Hô Chi Minh en entier dans un encadré « En ses propres mots », et en soulignant l'estime personnelle que lui portaient les soldats américains, le chapitre bâtit une vraie sympathie pour l'indépendance vietnamienne avant d'expliquer, au paragraphe suivant, pourquoi les États-Unis ont malgré tout choisi de financer la reconquête coloniale française — la tension est présentée sans être résolue ni excusée. Note du registre : vietnam-war demeure une clé globale candidate pour la ligne américaine ; cet événement et us-wh-diem-ngo-dinh-south-vietnam-dictatorship portent ensemble l'essentiel du contenu vietnamien de ce chapitre.",
+   "quote_en": null,
+   "quote_text": "Un peuple qui a courageusement résisté à la domination française pendant plus de quatre-vingts ans, un peuple qui a combattu aux côtés des Alliés contre les fascistes durant ces dernières années, un tel peuple doit être libre et indépendant !"
+  },
+  {
+   "id": "us-wh-diem-ngo-dinh-south-vietnam-dictatorship",
+   "title_en": "Le Sud-Vietnam de Ngô Đình Diệm et le début de la guerre du Vietnam",
+   "date_display": "1954–1963",
+   "location": [
+    "Sud-Vietnam",
+    "Vietnam",
+    "Hué"
+   ],
+   "actors": [
+    "Ngô Đình Diệm",
+    "Madame Nhu",
+    "John F. Kennedy",
+    "États-Unis"
+   ],
+   "summary": "Plutôt que de permettre les élections de réunification de 1956 que Hô Chi Minh aurait remportées, les États-Unis soutiennent Ngô Đình Diệm — un catholique fortuné et anticommuniste dans un pays majoritairement bouddhiste et pauvre — qui organise en 1955 un référendum truqué revendiquant 98 % de soutien et s'installe président. Diệm interdit l'opposition, utilise l'armée contre les manifestants bouddhistes et redistribue les terres des paysans bouddhistes aux catholiques ; en 1963, des moines bouddhistes commencent à s'immoler publiquement pour protester contre son règne, un spectacle que la belle-sœur de Diệm, Madame Nhu, balaie en comparant ces morts à des « barbecues ». Dès 1959, le Parti communiste du Nord a proclamé une « guerre populaire » pour réunifier le Vietnam sous le communisme, et des communistes du Sud installés au Nord après Genève forment en 1960 le Front national de libération (le Viêt-cong) pour redescendre au sud et organiser une insurrection — le début de ce que le chapitre appelle la deuxième guerre d'Indochine, ou simplement la guerre du Vietnam. Le président Kennedy réagit comme ses prédécesseurs : argent et conseillers militaires envoyés à Saïgon, mais pas de troupes au sol.",
+   "framing": "Le chapitre ne détourne pas le regard de la brutalité de Diệm et de la persécution religieuse — il n'atténue ni les auto-immolations ni la remarque de Madame Nhu — mais il donne au choix américain sous-jacent (refuser l'élection de 1956 précisément parce que Hô l'aurait remportée) moins de poids moral qu'à la conduite propre de Diệm, énonçant le fait sans commentaire supplémentaire. Note du registre : vietnam-war demeure une clé globale candidate ; cet événement porte la transition du chapitre entre le récit colonial de l'indépendance de Hô Chi Minh et le conflit par procuration de la guerre froide qui suit dans les sections ultérieures.",
+   "quote_en": null,
+   "quote_text": "La belle-sœur de Diệm, première dame officieuse du Sud-Vietnam, Madame Nhu, compara ces suicides à des « barbecues »."
+  },
+  {
+   "id": "us-wh-great-leap-forward-famine",
+   "title_en": "Le Grand Bond en avant et sa famine",
+   "date_display": "1958–1961",
+   "location": [
+    "Chine"
+   ],
+   "actors": [
+    "Mao Zedong",
+    "Peng Dehuai",
+    "Zhou Enlai",
+    "Deng Xiaoping",
+    "Liu Shaoqi"
+   ],
+   "summary": "Après un premier plan quinquennal réussi ayant développé l'industrie chinoise à partir de 1953, Mao lance le Grand Bond en avant en 1958, visant à dépasser la production industrielle britannique tout en dopant simultanément l'agriculture pour le financer. Plus de vingt-cinq mille communes rurales absorbent la propriété privée, le travail et la vie quotidienne — cantines collectives, garde d'enfants collective, quotas fixés par les chefs de commune — tandis que les travailleurs agricoles sont aussi sommés de produire de l'acier dans des hauts-fourneaux de fortune, dépouillant les campagnes de bois et de meubles pour alimenter la fabrication d'un acier que le chapitre juge « de si mauvaise qualité qu'il était sans valeur ». Les réquisitions de grain pour nourrir les villes, combinées au mauvais temps et à la main-d'œuvre détournée de l'agriculture, produisent une famine catastrophique : le chapitre rapporte l'estimation des historiens chinois, cinq millions de morts, en regard de celle des historiens occidentaux, trente à cinquante millions, entre 1959 et 1961. Sous le choc, Mao cède le contrôle quotidien à Zhou Enlai, Deng Xiaoping et Liu Shaoqi, qui entreprennent d'inverser les pires politiques — mais lorsque le ministre de la Défense Peng Dehuai critique la gestion de la crise par Mao, celui-ci le limoge et le remplace par Lin Biao.",
+   "framing": "Le chapitre présente le bilan des morts comme un désaccord direct entre sources — estimations des historiens chinois et occidentaux côte à côte, séparées d'un ordre de grandeur — plutôt que de trancher pour un chiffre, laissant l'ampleur même du désaccord communiquer la gravité de la catastrophe. Il crédite le redressement de Deng Xiaoping (autoriser les paysans à vendre leur surplus de grain) d'une réelle efficacité, et note le mobile politique de Mao (ressentiment envers les succès de Zhou, Deng et Liu) dans la purge de Peng Dehuai, reliant directement les suites de la famine à la lutte de pouvoir qui produira la Révolution culturelle. Point de divergence : la ligne chinoise enseigne cet épisode sous cn-great-leap-adjustment, sans doute avec un équilibre différent entre les objectifs affichés du Bond en avant et son coût humain.",
+   "quote_en": null,
+   "quote_text": "Certains historiens chinois situent le bilan des morts à cinq millions, tandis que les historiens occidentaux estiment que trente à cinquante millions de personnes moururent entre 1959 et 1961."
+  },
+  {
+   "id": "us-wh-cultural-revolution-red-guards",
+   "title_en": "La Révolution culturelle",
+   "date_display": "1966–1971",
+   "location": [
+    "Chine",
+    "Pékin"
+   ],
+   "actors": [
+    "Mao Zedong",
+    "Lin Biao",
+    "Liu Shaoqi",
+    "Deng Xiaoping"
+   ],
+   "summary": "En 1966, ulcéré par les dirigeants qui avaient sorti la Chine de la famine du Grand Bond en avant, Mao met en garde contre des « révisionnistes » qui subvertiraient le Parti et appelle étudiants et jeunes travailleurs à mener la « lutte des classes ». Organisés en gardes rouges et armés de citations tirées du « Petit Livre rouge » de Mao (compilé par Lin Biao), des millions d'entre eux se rassemblent à Pékin en août pour purger la Chine des « quatre vieilleries » — vieilles coutumes, vieille culture, vieilles habitudes et vieilles idées — s'en prenant aux enseignants et aux administrateurs scolaires, allant jusqu'à les tuer ; dans une école, des élèves battent à mort le jardinier pour la faute « bourgeoise » d'entretenir une pelouse. Logés et nourris aux frais de l'État, les gardes rouges déferlent ensuite sur tout le pays, détruisant livres, œuvres d'art, temples, monastères et sites historiques, rouant de coups des gens pour leur arracher des aveux de « pensées bourgeoises » — une campagne dont le bilan des morts, inconnu, pourrait avoir atteint deux millions. Liu Shaoqi et Deng Xiaoping sont purgés pour ferveur révolutionnaire insuffisante ; dès 1968, Mao entreprend de brider les gardes rouges eux-mêmes, les envoyant, avec d'autres jeunes urbains, à la campagne pour « apprendre des paysans ». Lin Biao, désigné successeur de Mao en 1969, meurt dans un accident d'avion en 1971 alors qu'il fuyait apparemment vers l'Union soviétique, peut-être par crainte que Mao ne se soit aussi retourné contre lui.",
+   "framing": "Le chapitre présente la Révolution culturelle comme née du ressentiment personnel de Mao envers des collègues ayant su réparer les dégâts de sa propre famine, avant de dégénérer en un mouvement qu'il pouvait convoquer mais finalement pas entièrement maîtriser — il déchaîne les gardes rouges en 1966 et les dissout en 1968 une fois leur utilité épuisée, et même son successeur choisi meurt en le fuyant. L'unique anecdote du jardinier battu à mort pour avoir entretenu une pelouse porte en miniature l'irrationalité essentielle du mouvement, tenant lieu des deux millions de victimes inconnues. Point de divergence : la ligne chinoise enseigne cet épisode sous cn-cultural-revolution, et un événement distinct, cn-gaokao-restoration-post-crc, désigne spécifiquement les dégâts causés par le mouvement à l'éducation — il vaut la peine de comparer dans quelle mesure chaque manuel nomme directement le rôle personnel de Mao par rapport aux causes systémiques ou idéologiques. Note de contenu : cet événement synthétise le contenu à cheval sur la coupure de page entre la partie 2 (ce fichier, jusqu'à l'anecdote du jardinier) et la partie 3 du chapitre 14 (le déferlement des gardes rouges dans tout le pays, l'estimation de ~2 millions de morts, la purge de Liu/Deng, et la nomination de Lin Biao en 1969 puis sa mort en 1971) afin d'éviter de scinder en deux un récit continu ; voir l'entrée du registre us-wh2-14-pt3, qui ne fait pas double emploi avec cet événement.",
+   "quote_en": null,
+   "quote_text": "Les gardes rouges s'en prirent ensuite à leurs enseignants et administrateurs scolaires, allant jusqu'à les tuer. Dans une école, des élèves battirent à mort le jardinier parce qu'il entretenait la pelouse, un souci jugé bourgeois."
+  },
+  {
+   "id": "us-wh-israel-founding-arab-israeli-war",
+   "title_en": "La fondation d'Israël et la première guerre israélo-arabe",
+   "date_display": "14 mai 1948 – mars 1949",
+   "location": [
+    "Palestine",
+    "Israël",
+    "Tel-Aviv",
+    "Moyen-Orient"
+   ],
+   "actors": [
+    "David Ben Gourion",
+    "Armée de libération arabe"
+   ],
+   "summary": "Tandis que des survivants de l'Holocauste cherchent refuge en Palestine et que la violence judéo-arabe s'intensifie, l'ONU recommande en 1947 de partager la Palestine entre un État juif et un État arabe, Jérusalem restant sous tutelle internationale (résolution 181) — un plan qui déclenche une guerre civile entre colons juifs et Arabes palestiniens. Lorsque la Grande-Bretagne se retire en mai 1948, David Ben Gourion proclame la fondation d'Israël ; les États-Unis et l'URSS le reconnaissent aussitôt tous deux, mais l'Égypte, la Syrie, l'Irak, le Liban et la Transjordanie envahissent plutôt que de l'accepter. Israël remporte la première guerre israélo-arabe, longue de dix mois, défendant son existence et gagnant des territoires que l'ONU avait réservés au peuplement arabe ; le chapitre affirme sans détour que des centaines de milliers d'Arabes quittent ce qui est désormais Israël pour les pays voisins. Le choc du monde arabe devant cette défaite, note le chapitre, alimentera directement la propre révolution de l'Égypte trois ans plus tard.",
+   "framing": "Le chapitre raconte largement cet épisode à travers le récit de la fondation d'Israël — refuge post-Holocauste, retrait britannique, invasion arabe repoussée —, le déplacement palestinien étant condensé en une seule phrase de clôture (« Des centaines de milliers d'Arabes quittèrent la Palestine... pour les pays voisins ») plutôt que développé en récit propre. Note d'alignement : data/global-events.json enregistre ce même événement sous nakba-1948, observant que « ni l'un ni l'autre manuel n'est celui de la Palestine elle-même » parmi les lignes qui l'enseignent actuellement (Égypte : la perte comptée à travers les échecs des armées ; Iran : la dépossession dont on se souvient) — ce récit américain constitue un troisième regard extérieur, plus proche du récit fondateur israélien que de l'un ou l'autre.",
+   "quote_en": null,
+   "quote_text": "Le 14 mai 1948, alors que les dernières forces britanniques quittaient la région, David Ben Gourion, chef de la colonie juive en Palestine, annonça la fondation de la nation d'Israël."
+  },
+  {
+   "id": "us-wh-egyptian-revolution-nasser-free-officers",
+   "title_en": "Le mouvement des Officiers libres en Égypte et l'ascension de Gamal Abdel Nasser",
+   "date_display": "23 juillet 1952",
+   "location": [
+    "Égypte",
+    "Le Caire"
+   ],
+   "actors": [
+    "Gamal Abdel Nasser",
+    "Roi Farouk"
+   ],
+   "summary": "La défaite égyptienne de 1948 face à Israël discrédite le gouvernement du pays ; le mouvement des Officiers libres, composé pour l'essentiel de jeunes officiers issus de la classe moyenne, en impute la faute à la corruption et à une direction faible, symbolisées par la dépendance du roi Farouk envers des conseillers non égyptiens, dont l'un avait vendu à l'armée des fusils défectueux. Le 23 juillet 1952, l'officier Gamal Abdel Nasser mène un coup d'État qui dépose Farouk. Le nouveau régime fait de l'Égypte un État laïque, lance une réforme agraire et s'emploie à mettre fin à l'influence britannique — obtenant le retrait de la Grande-Bretagne du Soudan et, en avance sur le calendrier prévu, son évacuation de la zone du canal de Suez.",
+   "framing": "Le chapitre traite le coup d'État de Nasser comme un correctif nationaliste face à une monarchie corrompue et dépendante de l'étranger, plutôt que comme un mouvement idéologiquement communiste dès l'origine, présentant ses premières réformes (constitution laïque, réforme agraire, fin de la présence britannique) comme immédiates et substantielles. Point de divergence : la ligne égyptienne enseigne cette même ascension sous eg-july-23-revolution et eg-farouk-abdication, avec son propre événement eg-officers-club-elections sur les griefs internes du mouvement — un récit intérieur plus étoffé que la version brève et tournée vers l'extérieur de ce chapitre.",
+   "quote_en": null,
+   "quote_text": "Le 23 juillet 1952, il mena un groupe d'officiers de l'armée dans un coup d'État qui déposa le roi Farouk d'Égypte, amateur de luxe, et prit le contrôle du pays."
+  },
+  {
+   "id": "us-wh-suez-crisis-nationalization-canal",
+   "title_en": "La crise de Suez, la doctrine Eisenhower et le Liban",
+   "date_display": "1956–1958",
+   "location": [
+    "Égypte",
+    "Canal de Suez",
+    "Israël",
+    "Royaume-Uni",
+    "France",
+    "Liban"
+   ],
+   "actors": [
+    "Gamal Abdel Nasser",
+    "Dwight D. Eisenhower",
+    "Camille Chamoun"
+   ],
+   "summary": "Après que les États-Unis eurent retiré leur offre de financer le barrage d'Assouan, Nasser ayant refusé de promettre que des armes américaines ne seraient jamais utilisées contre Israël, Nasser nationalise le canal de Suez le 26 juillet 1956 et le ferme à la navigation israélienne. Israël envahit le 29 octobre ; la Grande-Bretagne et la France s'y joignent le 5 novembre. Les États-Unis comme l'URSS exigent le retrait, les Soviétiques menaçant de frapper Londres, et le président Eisenhower — déterminé à ne pas offrir à Moscou un prétexte pour intervenir — menace ses propres alliés de sanctions économiques jusqu'à ce que les trois puissances se retirent. La crise remodèle la politique américaine au Moyen-Orient : Eisenhower proclame en 1957 que les États-Unis useraient de la force militaire pour défendre les gouvernements du Moyen-Orient menacés par le « communisme international », un engagement qu'il honore en 1958 en envoyant près de quinze mille soldats soutenir le président chrétien du Liban contre une opposition majoritairement sunnite. Nasser sort de Suez reconnu comme le chef du monde arabe, allant jusqu'à unir en 1958 l'Égypte et la Syrie au sein de la République arabe unie.",
+   "framing": "La nationalisation du canal par Nasser est présentée avec objectivité comme une riposte au retrait du financement d'Assouan plutôt que comme une agression sans provocation, et la volonté d'Eisenhower de sanctionner la Grande-Bretagne et la France — les propres alliés de guerre de Washington — est présentée comme une véritable rupture avec les réflexes impériaux, dictée par le calcul de la guerre froide plutôt que par la solidarité avec l'Égypte. Candidats pour le registre : aucune clé globale ne couvre encore la crise de Suez (la ligne égyptienne l'enseigne sous eg-tripartite-aggression-1956, son propre nom pour ce même événement) ni les guerres des Six Jours et d'Octobre qui suivent dans ce chapitre — voir l'entrée du registre pour cette unité. La nationalisation par Nasser est elle-même citée dans schema/themes.md comme exemple canonique de souveraineté sur les ressources, aux côtés de la PEMEX mexicaine et de la nationalisation pétrolière iranienne de 1951 (également enseignée dans ce chapitre, dans l'événement iranien de ce même fichier).",
+   "quote_en": null,
+   "quote_text": "en 1957, Eisenhower proclama la doctrine Eisenhower, selon laquelle les États-Unis useraient de leur puissance militaire pour défendre les gouvernements du Moyen-Orient menacés d'être renversés par les forces du « communisme international »."
+  },
+  {
+   "id": "us-wh-bandung-conference-non-aligned-movement",
+   "title_en": "La Yougoslavie, Bandung et le Mouvement des non-alignés",
+   "date_display": "1948–1965",
+   "location": [
+    "Yougoslavie",
+    "Bandung, Indonésie",
+    "Asie",
+    "Afrique"
+   ],
+   "actors": [
+    "Josip Broz Tito",
+    "Sukarno",
+    "Suharto"
+   ],
+   "summary": "Tito, dirigeant communiste de la Yougoslavie qui avait libéré son propre pays sans l'aide soviétique, refuse de devenir un satellite de Moscou ; expulsé du Kominform en 1948 et se méfiant tout autant de devenir un client des Américains, la Yougoslavie trace sa propre voie économiquement autosuffisante, et en 1960 Tito exhorte l'Assemblée générale de l'ONU à unir les « pays non alignés » autour de la décolonisation et du désarmement. Cette même impulsion, plus forte encore parmi les anciennes colonies, produit la conférence de Bandung en avril 1955 : vingt-neuf nations d'Asie et d'Afrique fondent le Mouvement des non-alignés pour s'industrialiser sans dépendre d'aucune des deux superpuissances. L'Indonésie ouvre la voie — Sukarno accepte l'aide des deux blocs tout en refusant que l'un ou l'autre lui dicte sa conduite —, mais à la fin des années 1950 sa « démocratie dirigée » penche vers le communisme et le Parti communiste indonésien, et en 1965-1967 le général Suharto, aidé par la CIA, détruit les communistes indonésiens (au prix d'environ un million de vies) et écarte Sukarno du pouvoir, mettant fin au non-alignement de l'Indonésie selon les termes de l'Occident.",
+   "framing": "Le chapitre présente le non-alignement comme une véritable troisième voie plutôt qu'une fiction, donnant aux propres mots de Tito une place centrale et traitant avec sympathie l'équilibre recherché par Sukarno avant sa fin violente. Le dénouement indonésien est raconté comme une tragédie : un dirigeant qui tentait de ne répondre à aucune des deux superpuissances est écarté par un coup d'État auquel la CIA prête main-forte, un fait que le chapitre énonce sans l'atténuer. Point de divergence : la ligne chinoise traite Bandung comme son propre avènement diplomatique (cn-five-principles-bandung / cn-five-principles-bandung-breakthrough, centré sur les Cinq principes de coexistence pacifique de Zhou Enlai), un regard d'acteur sur la même conférence que ce chapitre raconte en observateur.",
+   "quote_en": null,
+   "quote_text": "En 1960, Tito prit la parole devant l'Assemblée générale des Nations unies et appela les « pays non alignés » à s'unir pour atteindre les objectifs communs de décolonisation, de désarmement, d'interdiction des essais nucléaires et d'égalité du développement économique."
+  },
+  {
+   "id": "us-wh-india-kashmir-sino-indian-war",
+   "title_en": "L'indépendance de l'Inde, le Cachemire et la guerre sino-indienne",
+   "date_display": "1947–1962 (différends sur le Cachemire récurrents jusqu'en 1999)",
+   "location": [
+    "Inde",
+    "Pakistan",
+    "Cachemire",
+    "Tibet",
+    "Chine"
+   ],
+   "actors": [
+    "Jawaharlal Nehru",
+    "Quatorzième dalaï-lama"
+   ],
+   "summary": "Épuisée par la Seconde Guerre mondiale, incertaine de la loyauté de ses propres troupes indiennes et pressée par les États-Unis, la Grande-Bretagne accorde à l'Inde son indépendance à minuit le 15 août 1947 — détachant du même geste le Pakistan à majorité musulmane comme nation distincte. Le statut du Cachemire, à majorité musulmane mais revendiqué par l'Inde, déclenche aussitôt une guerre entre les deux nouveaux États, la première d'une série de conflits qui se répéteront en 1965, 1971 et 1999. Nehru, premier ministre de l'Inde, garde ses distances avec Washington — sympathisant du socialisme, méfiant de la politique raciale américaine, et parmi les premiers à reconnaître la République populaire de Chine — tout en acceptant l'aide des deux superpuissances, incarnant le rôle de l'Inde comme membre fondateur du Mouvement des non-alignés. Cette relation avec la Chine s'aigrit après 1950, lorsque des postes frontaliers chinois au Tibet empiètent sur des terres revendiquées par l'Inde ; un traité de 1954 affirmant les Cinq principes de coexistence pacifique ne survit pas à l'asile accordé par l'Inde au dalaï-lama après sa fuite du Tibet en 1959, et en 1962 un accrochage frontalier dégénère en guerre sino-indienne, les États-Unis soutenant l'Inde et l'Union soviétique — malgré sa neutralité officielle — la soutenant elle aussi discrètement, élargissant la fracture sino-soviétique.",
+   "framing": "Le chapitre relie directement le Cachemire aux mécanismes de la partition (un État princier à majorité musulmane dont le souverain choisit l'Inde) plutôt que de le traiter comme un différend séparé, et laisse la méfiance déclarée de Nehru envers les États-Unis — fondée explicitement sur « le traitement par le gouvernement de ses propres citoyens de couleur » — se présenter comme une raison légitime de non-alignement plutôt qu'un simple argument de guerre froide à corriger. Cet événement prolonge le récit du Tibet entamé dans l'événement de la Révolution chinoise d'us-wh2-14-pt2 (l'annexion par la RPC en 1950-1951), vu cette fois du côté indien de la même frontière. Candidats pour le registre : aucune clé globale ne couvre encore le Cachemire ou la guerre sino-indienne de 1962 en particulier.",
+   "quote_en": null,
+   "quote_text": "L'Inde et la Chine cherchèrent à entretenir une relation amicale et signèrent même en 1954 un traité affirmant les Cinq principes de coexistence pacifique. Mais lorsque le chef du Tibet, le quatorzième dalaï-lama, chercha protection en Inde après avoir fui le Tibet lors d'un soulèvement anti-chinois en 1959, le soutien de l'Inde à son égard irrita la Chine."
+  },
+  {
+   "id": "us-wh-iran-mossadegh-1953-coup",
+   "title_en": "L'Iran : la nationalisation pétrolière de Mossadegh et le coup d'État soutenu par la CIA en 1953",
+   "date_display": "1951–août 1953",
+   "location": [
+    "Iran"
+   ],
+   "actors": [
+    "Mohammad Mossadegh",
+    "Mohammad Reza Pahlavi"
+   ],
+   "summary": "En 1951, le premier ministre nationaliste iranien Mohammad Mossadegh entreprend de nationaliser les champs pétrolifères détenus par les Britanniques, s'attirant les protestations de la Grande-Bretagne et des élites iraniennes proccidentales ; le chah proccidental, Mohammad Reza Pahlavi, le renvoie en 1952 mais se voit contraint par la protestation populaire de masse de le réinstaller. Les arguments britanniques selon lesquels le nationalisme de Mossadegh servait les intérêts soviétiques — ce que le chapitre affirme qu'il n'avait probablement pas l'intention de faire — persuadent les États-Unis d'agir : en août 1953, un coup d'État orchestré par la CIA et l'armée iranienne, qui soutenait le chah, écarte à nouveau Mossadegh du pouvoir, et celui-ci est arrêté et emprisonné.",
+   "framing": "Voici un cas rare d'un manuel américain désignant sa propre agence de renseignement comme l'auteur direct d'un coup d'État à l'étranger, en une seule phrase sans détour, et concédant explicitement que la thèse britannique contre Mossadegh (qu'il s'allierait avec Moscou) était probablement erronée. Point de divergence : la ligne iranienne traite ce même coup d'État comme l'une des blessures centrales de son histoire moderne — ir-28mordad-coup (le coup d'État du 28 Mordad 1332) —, associé à ir-oil-nationalization-30tir, qui met au centre le soulèvement populaire défendant la nationalisation, que ce chapitre condense en « contraint de le réinstaller ». Ce que ce chapitre américain raconte en deux courts paragraphes constitue, vu depuis une salle de classe iranienne, un traumatisme national fondateur. Candidat pour le registre : aucune clé globale ne couvre encore ce coup d'État en particulier (distinct de la clé plus large sur la guerre froide).",
+   "quote_en": null,
+   "quote_text": "En août 1953, un coup d'État orchestré par la CIA et l'armée iranienne, qui soutenait le chah, écarta à nouveau Mossadegh du pouvoir."
+  },
+  {
+   "id": "us-wh-six-day-war-1967",
+   "title_en": "La guerre des Six Jours, 1967",
+   "date_display": "5–10 juin 1967",
+   "location": [
+    "Égypte",
+    "Israël",
+    "Péninsule du Sinaï",
+    "Bande de Gaza",
+    "Cisjordanie",
+    "Plateau du Golan",
+    "Jordanie",
+    "Syrie"
+   ],
+   "actors": [],
+   "summary": "Des années de raids de la guérilla palestinienne depuis les territoires égyptien et syrien et une tension croissante culminent en avril 1967 par des combats aériens entre pilotes israéliens et syriens ; l'Égypte, croyant à tort qu'Israël massait des troupes pour envahir la Syrie, retire les casques bleus de l'ONU du Sinaï et ferme le détroit de Tiran à la navigation israélienne, un acte qu'Israël considère comme une déclaration de guerre. Le 5 juin, Israël frappe le premier, détruisant la quasi-totalité de l'aviation égyptienne et envahissant par voie terrestre tout en repoussant la Jordanie et la Syrie ; les combats se terminent si rapidement que le chapitre les nomme simplement la guerre des Six Jours. Israël en ressort en possession du Sinaï et de Gaza, pris à l'Égypte, de la Cisjordanie, prise à la Jordanie, et du plateau du Golan, pris à la Syrie — une expansion territoriale spectaculaire qui ne met pas fin au conflit.",
+   "framing": "Le chapitre attribue l'origine de la guerre à un mauvais calcul égyptien (« sous la fausse croyance qu'Israël se préparait à envahir la Syrie ») et raconte la guerre elle-même presque entièrement à travers le succès militaire israélien, sans s'attarder sur le coût humain du conflit ni sur ce que les territoires nouvellement occupés en viendraient à signifier. Point de divergence : la ligne égyptienne enseigne cet épisode sous eg-june-1967-war, presque certainement avec le centre émotionnel inverse (la perte, à racheter en 1973) que ce récit bref et factuel ne porte pas. Candidat pour le registre : aucune clé globale ne couvre encore la guerre des Six Jours.",
+   "quote_en": null,
+   "quote_text": "Les combats prirent fin presque aussitôt qu'ils avaient commencé, valant au conflit le nom de guerre des Six Jours."
+  },
+  {
+   "id": "us-wh-yom-kippur-october-war-1973",
+   "title_en": "La guerre du Kippour / guerre d'Octobre, 1973",
+   "date_display": "6–25 octobre 1973",
+   "location": [
+    "Égypte",
+    "Syrie",
+    "Israël",
+    "Plateau du Golan",
+    "Péninsule du Sinaï"
+   ],
+   "actors": [
+    "Anouar el-Sadate"
+   ],
+   "summary": "Après la mort de Nasser en 1970, son successeur Anouar el-Sadate cherche à la fois à effacer les pertes territoriales de 1967 et à mettre fin au conflit aux conditions de l'Égypte — expulsant les conseillers soviétiques en 1972 et engageant des pourparlers avec Washington, tout en refusant la paix avant d'avoir recouvré le Sinaï et Gaza. Le 6 octobre 1973, l'Égypte et la Syrie lancent une attaque surprise le jour du Kippour, le jour le plus saint du calendrier juif, alors que de nombreux soldats israéliens sont hors service ; Israël l'emporte à nouveau, et un cessez-le-feu imposé par l'ONU entre en vigueur le 25 octobre sans qu'aucun territoire conquis ne soit restitué. Le chapitre traite avant tout la guerre comme l'événement qui pousse Sadate vers le processus de paix qui suivra, plutôt que comme un échec militaire arabe à examiner en soi.",
+   "framing": "Nommer la guerre d'après le calendrier juif plutôt que d'après le nom que lui donne l'Égypte elle-même (la guerre d'Octobre, ou la guerre du Ramadan dans certaines sources arabes) trahit le point de vue à travers lequel le récit est construit. Point de divergence : il s'agit du second récit enregistré de cette guerre — la ligne égyptienne (eg-october-war-1973, la clé globale utilisée ici) enseigne le même passage du canal comme « la rédemption de 1967 — héroïsme et sacrifice », selon la note propre de data/global-events.json ; ce chapitre américain ne porte rien de ce cadrage rédempteur, se concluant plutôt sur le résultat (aucun territoire n'a changé de mains) et la diplomatie qui a suivi.",
+   "quote_en": null,
+   "quote_text": "Le 6 octobre 1973, l'Égypte et la Syrie, qui cherchaient à récupérer le plateau du Golan, lancèrent une attaque surprise contre Israël le jour du Kippour, le jour le plus saint du calendrier religieux juif, alors que de nombreux soldats israéliens étaient hors service."
+  },
+  {
+   "id": "us-wh-hungarian-uprising-1956",
+   "title_en": "L'insurrection hongroise de 1956",
+   "date_display": "23 octobre – 10 novembre 1956",
+   "location": [
+    "Budapest",
+    "Hongrie"
+   ],
+   "actors": [
+    "Imre Nagy",
+    "Nikita Khrouchtchev",
+    "Ernő Gerő",
+    "János Kádár",
+    "Étudiants hongrois",
+    "Armée soviétique"
+   ],
+   "summary": "Inspirés par le succès de la Pologne à arracher des réformes à Moscou, des étudiants hongrois défilent à Budapest le 23 octobre 1956, réclamant le retrait des troupes soviétiques et des symboles staliniens. Lorsque la police de sûreté de l'État tire sur les manifestants, l'insurrection éclate ; l'ancienne direction s'enfuit et le réformateur Imre Nagy devient premier ministre. Le 1er novembre, Nagy déclare la Hongrie neutre et sortie du pacte de Varsovie — un pas plus audacieux encore que celui du Polonais Gomułka. Trois jours plus tard, les forces soviétiques envahissent. Au terme de l'insurrection, le 10 novembre, environ 2 500 Hongrois avaient été tués, 200 000 avaient fui le pays, et Nagy lui-même sera plus tard jugé et exécuté. Les États-Unis, malgré leur rhétorique antérieure de « refoulement » du communisme, n'interviennent pas, une retenue que Khrouchtchev raillera plus tard.",
+   "framing": "Le chapitre traite la Hongrie comme le jumeau plus rude de l'histoire polonaise de 1956 : les réformes plus modestes de Gomułka survivent parce que Moscou les juge maîtrisables, tandis que la déclaration de neutralité de Nagy franchit une ligne que Moscou ne tolérera pas. La non-intervention américaine elle-même est relevée sans détour, y compris la raillerie de Khrouchtchev à son égard, plutôt que d'être passée sous silence. Point de divergence : l'unité chinoise sur cette même période de la guerre froide (cn-prague-spring-1968) nomme et illustre expressément le Printemps de Prague de 1968 — la seule intervention du pacte de Varsovie qu'elle raconte — alors que son propre audit constate que « Hongrie » n'apparaît nulle part dans cette unité comme événement de 1956 ; les silences et les inclusions des deux manuels vont en sens opposés sur les deux interventions soviétiques, à douze ans d'intervalle. À comparer aussi avec la Tchécoslovaquie de 1968, racontée plus loin dans cette même plage de pages selon un schéma presque identique (dirigeant réformateur remplacé, doctrine Brejnev invoquée) que cette unité couvre, brièvement, dans le paragraphe suivant immédiatement l'impasse de Berlin.",
+   "quote_en": null,
+   "quote_text": "L'insurrection prit fin le 10 novembre après qu'environ 2 500 Hongrois eurent été tués, et le gouvernement communiste fut rétabli sous János Kádár."
+  },
+  {
+   "id": "us-wh-berlin-wall-division-cold-war-symbol",
+   "title_en": "Le mur de Berlin et l'affrontement des chars de 1961",
+   "date_display": "août-octobre 1961",
+   "location": [
+    "Berlin",
+    "Berlin-Est",
+    "Berlin-Ouest",
+    "Allemagne"
+   ],
+   "actors": [
+    "Nikita Khrouchtchev",
+    "Troupes est-allemandes",
+    "John F. Kennedy",
+    "Union soviétique",
+    "États-Unis"
+   ],
+   "summary": "Furieux que la prospérité et l'ouverture de Berlin-Ouest permettent aux Allemands de l'Est de s'échapper du bloc de l'Est, Khrouchtchev exige à deux reprises (1958, 1961) le départ des Alliés occidentaux de la ville. Dans la nuit du 12 au 13 août 1961, les troupes est-allemandes érigent une clôture de barbelés, bientôt remplacée par des murs de béton, scellant la frontière. Le 22 octobre, un différend sur la libre circulation des fonctionnaires américains dégénère lorsque les États-Unis se mettent à tester la mise en œuvre de l'accord soviétique en faisant traverser la ligne à des voitures, parfois escortées de chars. Le 27 octobre, l'URSS répond avec ses propres chars au point de passage de Checkpoint Charlie ; pendant des jours, des chars américains et soviétiques pointent leurs canons les uns vers les autres, jusqu'à ce que Kennedy et Khrouchtchev conviennent discrètement d'un retrait simultané.",
+   "framing": "Le mur est présenté comme un aveu d'échec communiste — une barrière construite pour empêcher la fuite, non l'entrée — et le chapitre ne présente pas le point de vue est-allemand ou soviétique (que Berlin-Ouest constituait une enclave capitaliste en plein territoire soviétique), si ce n'est pour relever la « prospérité » qui a provoqué la crise. L'affrontement des chars est raconté comme un quasi-accident désamorcé par une diplomatie discrète, plutôt que comme la victoire de l'un ou l'autre camp. Point de divergence : l'unité chinoise raconte les mêmes années sous le titre « Les crises de Berlin : du blocus au mur (1948-1961) » (cn-berlin-crises-blockade-to-wall) ; le Mexique et la Grèce portent tous deux la chute du mur en 1989 (mx-fall-of-berlin-wall, gr-berlin-wall-fall) comme un événement à part, distinct de ce moment de construction et d'affrontement de 1961.",
+   "quote_en": null,
+   "quote_text": "Dans la soirée du 12 au 13 août 1961, les troupes est-allemandes érigèrent une clôture de barbelés pour séparer la partie occidentale de Berlin de la partie orientale."
+  },
+  {
+   "id": "us-wh-bay-of-pigs-invasion-cuba",
+   "title_en": "L'invasion de la baie des Cochons : la tentative de la CIA pour renverser Castro",
+   "date_display": "17-20 avril 1961",
+   "location": [
+    "Cuba",
+    "Baie des Cochons"
+   ],
+   "actors": [
+    "Fidel Castro",
+    "CIA",
+    "John F. Kennedy",
+    "Exilés cubains",
+    "Front révolutionnaire démocratique"
+   ],
+   "summary": "À la suite de la révolution cubaine de 1959 et du virage de Castro vers le communisme — nationalisant des entreprises américaines et nommant des communistes comme Che Guevara à des postes gouvernementaux —, la CIA forme des exilés cubains en Floride pour envahir le pays et provoquer un soulèvement populaire contre lui. Dans la nuit du 17 avril 1961, environ 1 500 exilés débarquent à la baie des Cochons. L'invasion s'effondre en trois jours : les exilés parviennent à vaincre une milice locale mais ne peuvent résister à l'armée cubaine, et l'appui aérien américain promis n'arrive jamais. Les États-Unis en sortent humiliés, et loin d'affaiblir Castro, l'invasion ratée renforce vraisemblablement le nationalisme cubain et pousse Castro à rechercher la protection soviétique.",
+   "framing": "L'épisode est présenté comme un échec stratégique et moral — le chapitre analyse ce qui a mal tourné (hypothèses erronées sur un soulèvement populaire, appui aérien mal coordonné, résolution cubaine sous-estimée) sans défendre le principe sous-jacent que les États-Unis avaient le droit de renverser le gouvernement cubain. Juste avant ce passage, le chapitre raconte de façon étonnamment franche le coup d'État soutenu par la CIA en 1954, qui installa le colonel Carlos Castillo Armas au Guatemala — nommant le lobbying de la United Fruit Company et les liens des frères Dulles avec elle, et affirmant sans détour que la menace communiste d'Árbenz n'était probablement pas réelle — le même scénario qui avait fonctionné là-bas et échoué ici (non promu comme événement à part sous le plafond de huit événements de l'unité ; candidat pour une future restauration). Note intra-ligne : le manuel d'histoire nationale des États-Unis (U.S. History) traite cet événement fusionné avec la crise des missiles en un seul arc continu de 1961-1962 (voir us-cuba-bay-of-pigs-missile-crisis) ; ce manuel d'histoire mondiale raconte les deux épisodes séparément, avec leurs dynamiques propres.",
+   "quote_en": null,
+   "quote_text": "Dans la nuit du 17 avril 1961, l'invasion tant attendue de la baie des Cochons commença, tirant son nom de l'endroit où les envahisseurs devaient débarquer. Elle se termina en désastre."
+  },
+  {
+   "id": "us-wh-cuban-missile-crisis-nuclear-brink",
+   "title_en": "La crise des missiles de Cuba : l'affrontement nucléaire entre superpuissances",
+   "date_display": "22 octobre – 20 novembre 1962",
+   "location": [
+    "Cuba",
+    "Moscou",
+    "Washington",
+    "Turquie"
+   ],
+   "actors": [
+    "John F. Kennedy",
+    "Nikita Khrouchtchev",
+    "Fidel Castro",
+    "Marine américaine",
+    "Techniciens soviétiques"
+   ],
+   "summary": "À l'automne 1962, la surveillance américaine détecte l'installation de missiles nucléaires soviétiques à Cuba, pointés vers les États-Unis. Kennedy rejette l'option d'une invasion militaire, craignant des représailles soviétiques contre Berlin, et ordonne à la place une « quarantaine » navale autour de Cuba — évitant le terme juridique de « blocus », que le droit international considère comme un acte de guerre. Pendant dix jours, le monde craint la guerre nucléaire : un U-2 américain est abattu au-dessus de Cuba et son pilote tué, un autre U-2 s'égare au-dessus du territoire soviétique, et une charge de profondeur américaine contraint l'équipage d'un sous-marin soviétique — coupé de toute nouvelle sur la crise en surface et croyant la guerre déclenchée — à voter le lancement d'une torpille nucléaire, ce qu'empêche le seul refus d'un officier dissident. Khrouchtchev finit par échanger les missiles cubains contre un retrait secret des missiles américains de Turquie, et une ligne directe Washington-Moscou en résulte.",
+   "framing": "Kennedy est présenté comme mesuré et réfléchi, préférant la négociation à l'invasion ; le chapitre nomme les missiles américains en Turquie comme la contrepartie, mais seulement après avoir construit le drame autour des missiles soviétiques « pointés vers les États-Unis », sans s'attarder sur la symétrie. Le quasi-lancement du sous-marin est inclus comme un moment de terreur à part, distinct des décisions de Kennedy. Le chapitre note aussi les répercussions de la crise au sein du monde communiste : le renoncement de Khrouchtchev affaiblit sa position intérieure (il sera destitué deux ans plus tard) et renforce l'argument de Mao selon lequel Moscou s'était ramolli (la Chine et l'URSS s'étaient déjà scindées à ce stade sur la déstalinisation de Khrouchtchev et son refus d'armer la Chine nucléairement — la section suivante du chapitre, « La scission sino-soviétique », n'est pas promue séparément ici en raison du plafond de huit événements de l'unité). Point de divergence : la Chine, le Japon et le Mexique portent chacun leur propre événement sur la crise des missiles de Cuba (cn-cuban-missile-crisis, jp-cuban-missile-crisis, mx-cuban-revolution-missile-crisis), tous avec des thèmes vides plutôt qu'un cadrage héroïque — le réflexe partagé entre ces lignes narratives est de laisser les dix jours de terreur parler d'eux-mêmes, sans y ajouter de morale. Intra-ligne : fusionné avec la baie des Cochons dans le manuel d'histoire nationale sous us-cuba-bay-of-pigs-missile-crisis. Les derniers paragraphes du chapitre sur l'Amérique latine, également non promus ici, couvrent un débarquement de troupes américaines en République dominicaine en 1965 et un coup d'État soutenu par la CIA en 1973, qui tua Salvador Allende et installa Augusto Pinochet au Chili — deux candidats pour une future restauration.",
+   "quote_en": null,
+   "quote_text": "Pendant dix jours, on s'interrogea sur la possibilité d'une guerre nucléaire, tandis que l'incident, qui devint connu sous le nom de crise des missiles de Cuba, se prolongeait."
+  },
+  {
+   "id": "us-wh-gulf-of-tonkin-escalation-vietnam",
+   "title_en": "L'incident du golfe du Tonkin et l'escalade américaine au Vietnam",
+   "date_display": "août 1964",
+   "location": [
+    "Vietnam",
+    "Golfe du Tonkin",
+    "Sud-Vietnam",
+    "Nord-Vietnam"
+   ],
+   "actors": [
+    "Lyndon B. Johnson",
+    "Armée américaine",
+    "Congrès",
+    "Nord-Vietnam"
+   ],
+   "summary": "Après l'assassinat de Ngô Đình Diệm par des généraux sud-vietnamiens en 1963, sans qu'un gouvernement stable en résulte, des destroyers américains dans le golfe du Tonkin rapportent une attaque nord-vietnamienne à la torpille début août 1964, fondée sur la lecture sonar d'un seul membre d'équipage. Malgré l'absence de preuve corroborante et le fait que l'incident ne se soit probablement pas produit, le Congrès adopte la résolution du golfe du Tonkin le 7 août 1964, autorisant Johnson à riposter et à défendre les forces américaines sans déclaration de guerre en bonne et due forme. En 1965, Johnson engage des troupes au sol et entame le bombardement du Nord ; des troupes australiennes, néo-zélandaises, philippines et sud-coréennes se joignent aux combats, qui dégénèrent en l'un des conflits les plus clivants de l'histoire américaine.",
+   "framing": "Le chapitre affirme sans détour, de sa propre voix narrative plutôt que comme une controverse révélée après coup, que l'incident déclencheur « n'a très probablement pas eu lieu » — un aveu remarquablement direct pour la résolution qui a autorisé l'escalade de la guerre. Intra-ligne : le manuel d'histoire nationale couvre la même résolution sous us-gulf-of-tonkin-1964 ; ce récit d'histoire mondiale l'intègre dans un récit plus large de la guerre froide en Asie qui s'ouvre sur l'assassinat de Diệm, que la version nationale traite séparément.",
+   "quote_en": null,
+   "quote_text": "Malgré l'absence de toute autre preuve à l'appui de cette allégation et le fait que l'incident ne se soit très probablement pas produit, le Congrès adopta la résolution du golfe du Tonkin le 7 août 1964."
+  },
+  {
+   "id": "us-wh-tet-offensive-vietnam-turning-point",
+   "title_en": "L'offensive du Têt et le massacre de My Lai",
+   "date_display": "janvier 1968 - 1969 (révélation)",
+   "location": [
+    "Sud-Vietnam",
+    "My Lai"
+   ],
+   "actors": [
+    "Viêt-cong",
+    "Nord-Vietnam",
+    "Armée américaine",
+    "Opinion publique américaine"
+   ],
+   "summary": "Au début de 1968, le Viêt-cong lance des attaques coordonnées contre des villes et des installations militaires à travers le Sud-Vietnam durant le nouvel an lunaire du Têt. Bien que les autorités nord-vietnamiennes aient plus tard reconnu les lourdes pertes subies par le Viêt-cong, l'apparence initiale de l'offensive — que les États-Unis et le Sud-Vietnam n'étaient pas plus près de la victoire qu'auparavant — crève les prétentions officielles de progrès et durcit l'opposition américaine à la guerre. Cette opposition s'intensifie encore après la révélation, en 1969, que des troupes américaines avaient massacré des paysans désarmés dans le village de My Lai l'année précédente.",
+   "framing": "Le chapitre présente le Têt comme une défaite militaire pour le Viêt-cong mais un tournant politique et psychologique contre la guerre sur le front intérieur, et n'atténue pas My Lai — nommé sans détour comme un massacre de paysans désarmés, non comme un « incident ». Intra-ligne : l'us-tet-offensive-1968 du manuel d'histoire nationale couvre les mêmes événements depuis l'intérieur du front intérieur américain (le renoncement de Johnson à briguer sa réélection) ; ce récit reste sur le champ de bataille et sur la crise de crédibilité de la guerre elle-même.",
+   "quote_en": null,
+   "quote_text": "Leur opposition s'intensifia encore davantage après la révélation, en 1969, que des troupes américaines avaient massacré des paysans désarmés dans le village de My Lai l'année précédente."
+  },
+  {
+   "id": "us-wh-cambodian-genocide-khmer-rouge",
+   "title_en": "Le génocide au Cambodge sous les Khmers rouges",
+   "date_display": "1975-1978",
+   "location": [
+    "Cambodge"
+   ],
+   "actors": [
+    "Pol Pot",
+    "Khmers rouges",
+    "Prince Sihanouk",
+    "Lon Nol",
+    "Vietnam"
+   ],
+   "summary": "Resté neutre durant la majeure partie de la guerre du Vietnam, le Cambodge sombre à son tour dans son propre cauchemar après que le prince Sihanouk est déposé par le général Lon Nol en 1970 et s'allie aux Khmers rouges communistes ; en 1975, les Khmers rouges renversent le gouvernement de Lon Nol. Sous Pol Pot, admirateur de Mao, les Khmers rouges tentent de rebâtir le Cambodge en un État communiste parfait : confiscation des biens, déportation forcée des citadins à la campagne pour y travailler dans des fermes collectives, exécution de ceux incapables de travailler. Une campagne d'extermination délibérée vise les professions libérales, les intellectuels (définis assez largement pour inclure quiconque porte des lunettes), les chrétiens, les musulmans, les moines bouddhistes, ainsi que les minorités chinoise, thaïlandaise et vietnamienne. Au moment où l'invasion vietnamienne de 1978 met fin aux tueries, environ trois millions de personnes — près d'un quart de la population cambodgienne — sont mortes.",
+   "framing": "Le chapitre énonce le bilan des morts et la fraction de la population touchée sans euphémisme, et nomme qui était visé et pourquoi (classe sociale, profession, foi, ethnicité) — un génocide enseigné avec une précision inhabituelle pour un passage de deux paragraphes. Il est présenté comme le prolongement cauchemardesque de la guerre du Vietnam, survenant juste au moment où « la paix venait au Vietnam », plutôt que comme une atrocité isolée. Il s'agit d'une omission restaurée, pondérée par section : la couverture de l'Asie dans le brouillon s'arrêtait à l'offensive du Têt et à My Lai, sans atteindre ce passage, alors même qu'il constitue l'un des épisodes moraux les plus marquants de toute l'unité.",
+   "quote_en": null,
+   "quote_text": "Au moment où les tueries prirent fin avec l'invasion du Cambodge par le Vietnam en 1978, environ trois millions de personnes, soit près d'un quart de la population du Cambodge, étaient mortes."
+  }
+ ]
+}

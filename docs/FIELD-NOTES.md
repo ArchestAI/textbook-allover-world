@@ -458,6 +458,20 @@
   Pattern: pre-write id checks are necessary, not sufficient; re-sweep after writing,
   and give mid-flight agents dedup warnings the moment a sibling lands overlapping
   content.
+- **2026-08-01 · a new fleet-death class: session auth expiry (403 mid-run).** During
+  the i18n translation fleet (~24 concurrent Sonnet agents across 4 workflow pools),
+  the Claude Code session token expired mid-flight: first "connection closed
+  mid-response" on streaming agents, then every subsequent spawn 403'd ("Please run
+  /login") — ~90 agents died across 4 pools in minutes. Distinct from provider-side
+  deaths (PLAYBOOK recovery paths): nothing is wrong with the provider, and NO agent
+  can succeed until a human re-authenticates — retries inside the workflow are pure
+  waste. Two rules proved out: (1) **make batch agents idempotent** (skip-if-output-
+  exists-and-validates) so relaunching after /login costs nothing; (2) **overlapping
+  pool coverage is accidental insurance** — four pools with overlapping file ranges
+  each died at different points, and their union still covered all 103 zh batches.
+  Deliberate version of the rule: after any fleet death, census the *output files on
+  disk*, not the workflows' failure reports — the reports said 33 failed; the disk
+  said 0 missing.
 
 ## Data & meaning
 
@@ -793,3 +807,72 @@
   own text; hold judgments mentally; the only large output is the final compact
   file). Same family as the timeout lesson — the failure mode lives in the harness
   budget, not the task, and the fix is stated discipline, not smaller batches.
+
+- **2026-08-01 · translators "improve" the corpus — helpful additions are the quiet
+  fidelity killer.** The zh translation fleet (Sonnet, 103 batches) passed its
+  naturalness audits (4.6–5.0), yet a second independent audit round caught one entry
+  with a *fabricated* date+battle cross-contaminated from a neighboring entry — and a
+  mechanical sweep then found ~25 more entries where translators had **added accurate
+  calendar conversions** (Hijri↔CE in Iran/Egypt Islamic-history entries) or
+  "corrected" facts (478→477 BC). None of it is mistranslation; all of it violates the
+  project's core rule — *the corpus records what textbooks say, not what is true*.
+  Insight: fluency audits sample for **voice**, so they structurally miss low-rate
+  **content drift**; the cheap complement is a deterministic diff of typed tokens
+  (numbers, and later: proper nouns) between source and translation, with
+  target-language typography whitelisted (year-range expansion 1861–65→1865, 万/亿
+  unit conversion, comma-thousands). Tool: `i18n/tools/fidelity-numbers.mjs` — run it
+  per language before merge; expect ~3× shrink after teaching it the language's
+  number conventions. The project's thesis applies to its own translators: *every
+  teller curates — including ours.*
+
+- **2026-08-01 · addendum to the fidelity-sweep entry: the final numbers, and a twist.**
+  343 raw flags → 40 after zh typography (year-ranges, 万/亿, comma-thousands) → **8**
+  after normalizing Arabic-Indic ٠-٩/Persian ۰-۹ numerals in the *source* (31 "additions"
+  in Iran/Egypt entries were the sweep failing to read the source's own native-script
+  dates — the translators had been faithful) → **3 real fixes** (translator-computed
+  years: a derived "1996", a glossed "2005", Gregorian years glossing the Ottoman "93
+  War") + 2 audit-caught defects (cross-contaminated date; tense shift turning a warning
+  into a fact). Lesson on the lesson: **most of what a fidelity diff flags is the diff's
+  own illiteracy** — teach it both languages' number scripts before believing it; the
+  true violation rate was 5 in ~4,400 entries, all quiet "improvements," zero random
+  errors. Sweep now source-script-aware: `i18n/tools/fidelity-numbers.mjs`.
+
+- **2026-08-01 · the fr fleet found the conversion class the zh fleet only hinted at:
+  wholesale imperial→metric.** French translators converted *every* imperial measure
+  to metric — "363 miles"→"584 kilomètres", "481 feet"→"146 mètres", "1,700
+  acres"→"700 hectares", 15 entries, 18 spots — even upgrading Eratosthenes'
+  circumference estimate to the modern "40 075 km", and substituting "1914-1918"
+  where the source says "the WWI lesson". Same family as zh's Hijri↔CE glosses:
+  accurate, idiomatic, *helpful* — and every one replaces what the textbook said with
+  what a French editor would print. Metric-culture targets (es, ja next) should be
+  presumed to do this; the sweep catches it deterministically once its typography is
+  taught. Second lesson repeated with new detail: ~94% of raw flags (475→31) were the
+  diff's own illiteracy — fr thousands-spaces and decimal *commas* ("26,6 millions"
+  fused by the English comma-joiner into a fake "266"), source scale-words rendered
+  as digits ("90 trillion"→"90 000 milliards", "9–12 thousand km"→"9 000 à 12 000"),
+  and 3-decimal fusions ("4.887"→"4,887"). All whitelists now live in
+  `i18n/tools/fidelity-numbers.mjs` (separator joined only before exactly-3-digit
+  groups; scale-word expansion; fused-decimal forms); zh re-sweeps CLEAN under the
+  new rules. Accepted residue class, kept flagging on purpose: conventional-name
+  year glosses («système de 1955», "chercheurs d'or de 1849" for forty-niners) —
+  translating a name's *meaning* is not adding a fact.
+
+- **2026-08-01 · each language has its own violation signature — and ja's is the one
+  zh/fr said didn't exist.** Completing the four-language sweep: **fr/es "improve"**
+  (wholesale imperial→metric, 15+15 entries — es even converted inside prose: "300
+  pounds some 15-18 miles" → "135 kilos … veinticuatro a veintinueve kilómetros");
+  **ja preserved units faithfully** (フィート/マイル kept — no metric class at all) but
+  produced the corpus's first **random corruption errors**: 1525→1325 (digit flip),
+  2004→1826 (contaminated by the neighboring "1827 architect" fact), 120,000→12,000
+  (dropped zero) — 3 in ~4,400 entries, exactly the error class the zh audit
+  concluded was absent. Moral: don't generalize a fleet's error profile across
+  languages; the *sweep* is the invariant, the failure mode is not. Sweep literacy
+  now covers: spelled-out English numbers ("sixteen thousand"→1万6000, parser in
+  `fidelity-numbers.mjs`), duration words (century/millennia→100年/2000年), ordinals
+  ("four hundredth"→400), fractions ("two and a half centuries"→250年), CJK
+  万-boundary chunking of computed values (4.887 million→488万7000), "$14 bn"
+  abbreviations, Persian هزار. Raw→accepted per language: zh 343→0, fr 475→3,
+  es 16→1, ja 84→1 (the 180度転換 idiom). Second confirmation of the auth-death
+  census rule: the ja pools' failure reports claimed 46 batches lost (rate-limit →
+  weekly-limit cascade); the disk had 103/103 valid — every agent wrote its file
+  before dying on the final report call.

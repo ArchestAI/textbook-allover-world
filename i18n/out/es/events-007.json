@@ -1,0 +1,655 @@
+{
+ "kind": "events",
+ "events": [
+  {
+   "id": "cn-wwi-awakening",
+   "title_en": "La Primera Guerra Mundial y el despertar de la conciencia nacional-democrática",
+   "date_display": "1914-década de 1920",
+   "location": [
+    "Europa",
+    "Asia",
+    "África",
+    "China",
+    "Indochina",
+    "India"
+   ],
+   "actors": [
+    "soldados coloniales",
+    "Ho Chi Minh",
+    "Mahatma Gandhi",
+    "Jawaharlal Nehru",
+    "intelectuales del Cuatro de Mayo"
+   ],
+   "summary": "Gran Bretaña y Francia lanzaron a las trincheras a soldados coloniales de India, Argelia, Túnez y Marruecos, en una guerra cuya brutalidad el capítulo no minimiza, pero enseña que esos mismos soldados volvieron a casa habiendo demostrado, al combatir y vencer por sus gobernantes, que los blancos nunca estuvieron destinados a dominar a los pueblos de color. La autodeterminación se propagó por las colonias como un arma, con mayor fuerza en Asia: el fracaso de China en la Conferencia de Paz de París para recuperar Shandong desencadenó el Movimiento del Cuatro de Mayo y el giro de sus intelectuales hacia el marxismo, que culminó en la fundación del Partido Comunista Chino; Ho Chi Minh, decepcionado porque Francia no concedería la independencia a Indochina, se afilió al Partido Comunista Francés y se volcó hacia la liberación nacional armada; en India, la campaña de no cooperación de Gandhi continuaba mientras Nehru presionaba más lejos, hacia la exigencia de la independencia total. Las propias palabras de un funcionario francés sellan el veredicto del capítulo: los 175.000 soldados africanos que combatieron «cavaron la tumba de la vieja África en las trincheras de Francia y Flandes».",
+   "framing": "El punto álgido emocional de la unidad: el capítulo hermana el sombrío epitafio del imperio pronunciado por un funcionario colonial francés con la admisión de un gobernador francés en 1926 de que «todo ha cambiado... hasta Asia misma ha cambiado» — una condena del imperio extraída de la boca de los propios colonizadores, no una afirmación del libro de texto. El Movimiento del Cuatro de Mayo de China y la fundación del Partido ocupan un lugar de honor entre varias historias nacionales paralelas (Vietnam, India), presentadas como un hilo dentro de un despertar auténticamente global, no como el foco exclusivo.",
+   "quote_en": "Los 175.000 soldados africanos que participaron en la Primera Guerra Mundial cavaron la tumba de la vieja África en las trincheras de Francia y Flandes.",
+   "quote_text": null
+  },
+  {
+   "id": "cn-wwii-colonial-collapse",
+   "title_en": "La Segunda Guerra Mundial y el hundimiento del sistema colonial mundial",
+   "date_display": "1941-1962",
+   "location": [
+    "Europa",
+    "Asia",
+    "África",
+    "Corea",
+    "Taiwán",
+    "Argelia"
+   ],
+   "actors": [
+    "Alianza Antifascista",
+    "Winston Churchill",
+    "Charles de Gaulle"
+   ],
+   "summary": "El capítulo llama a la Segunda Guerra Mundial el golpe de muerte del colonialismo: para derrotar por completo al fascismo, las potencias aliadas emitieron una cadena de declaraciones bélicas —la Carta del Atlántico, la declaración de Yalta sobre la Europa liberada, la Carta de la ONU— que por primera vez consagraron la autodeterminación y la abolición del colonialismo como principio político, no como mera aspiración. La derrota de Japón liberó a Corea y devolvió Taiwán a China; a Egipto, Nicaragua y México siguieron movimientos de independencia y democracia, formando lo que el capítulo llama la segunda gran ola de revolución nacional-democrática del siglo. Su imagen de cierre muestra a los defensores de dos imperios superados por la historia pese a sí mismos: Winston Churchill, que juró no haberse convertido en primer ministro «para presidir la liquidación del Imperio Británico», lo vio disolverse de todos modos; Charles de Gaulle, frente a la lucha armada de Argelia, no tuvo más remedio que firmar los Acuerdos de Evian que reconocían su independencia. El centenario sistema colonial mundial, concluye el capítulo, «finalmente se derrumbó y abandonó el escenario de la historia».",
+   "framing": "AÑADIDO MEDIANTE ANÁLISIS DE COBERTURA: el borrador primario (deepseek) omitió toda una subsección con nombre propio —第二次世界大战与世界殖民体系的瓦解, con su propio recuadro de 学习聚焦 y tres citas de fuentes primarias (Carta del Atlántico, Declaración de Yalta, Carta de la ONU)— saltando directamente del despertar de la Primera Guerra Mundial a la cultura de las nuevas naciones de posguerra; el borrador del segundo proveedor (haiku), en su evento cn-wwii-colonial-system-collapse, señaló exactamente ese vacío. Marca una clara escalada respecto al evento de la Primera Guerra Mundial: allí hubo despertar; aquí el propio sistema internacional declara ilegítimo al colonialismo «en la teoría política», y el desenlace se presenta como inevitable, incapaz de ser detenido siquiera por los defensores más comprometidos del imperio. La liberación de Corea y la devolución de Taiwán a China se integran en la misma ola global de descolonización que Argelia y Egipto, presentadas como parte de la misma corriente anticolonial de la época y no como un caso aparte.",
+   "quote_en": "En cuanto al primer ministro británico Churchill, aunque se esforzó con todas sus fuerzas por preservar el Imperio Británico y se negó a ser «el primer ministro que tocó las campanas por el Imperio Británico», el Imperio Británico se disolvió de todos modos poco después.",
+   "quote_text": null
+  },
+  {
+   "id": "cn-cai-yuanpei-peking-university-reform",
+   "title_en": "De la Universidad Imperial de Pekín a la universidad moderna de Cai Yuanpei",
+   "date_display": "1898-1916",
+   "location": [
+    "Pekín"
+   ],
+   "actors": [
+    "Cai Yuanpei",
+    "Universidad de Pekín"
+   ],
+   "summary": "El capítulo llama a la Universidad Imperial de Pekín, fundada en 1898 durante la Reforma de los Cien Días como la primera universidad integral establecida centralmente en China y su máxima autoridad educativa, «el hito de la modernización educativa de China». Rebautizada Universidad de Pekín en 1912, se transformó de nuevo en 1916 cuando Cai Yuanpei asumió la presidencia y redefinió su propósito frente a la vieja idea de que la universidad existía para producir funcionarios y riqueza. Se citan directamente sus propias palabras inaugurales: los estudiantes que ingresaban en derecho no estaban allí para convertirse en funcionarios, los que ingresaban en comercio no estaban allí para enriquecerse; estaban allí, sencillamente, para buscar el conocimiento. Bajo ese lema la Universidad de Pekín se convirtió en el centro del Movimiento de la Nueva Cultura y de la investigación seria, una transformación que el capítulo trata como inseparable del nacimiento de una universidad china genuinamente moderna; la misma página acredita a un hilo más antiguo y paralelo —las misiones de Yung Wing entre 1872 y 1875, que enviaron a 120 niños a estudiar a Estados Unidos, y el movimiento de estudio y trabajo en Francia de la era de la Nueva Cultura— con haber sembrado el talento que después construiría la China moderna.",
+   "framing": "Dos momentos separados por veinte años —una fundación de la era reformista de 1898 y el discurso inaugural de Cai Yuanpei en 1916— se narran como un único acto continuo de reinvención propia, en el que la etiqueta original del libro de texto para la fundación («标志», un hito) cumple una función interpretativa real. El discurso de Cai se cita directa y extensamente, la voz en primera persona más clara de todo el capítulo dedicado a la educación escolar, y funciona como el ideario fundacional de esta institución más que como mera biografía. Nota de análisis de cobertura: el borrador del segundo proveedor (haiku), en su evento cn-beijing-university-education-reform, señaló la fundación de 1898 como un hito distinto y destacado por el libro de texto que el encuadre más estrecho del borrador primario, centrado solo en 1916, omitía; se integró en este evento (en lugar de crear uno separado) para respetar el límite de eventos de la unidad, ya que ambos momentos conciernen a la misma institución en la misma página.",
+   "quote_en": "Así que ustedes, señores, deben aferrarse con firmeza a su propósito y venir aquí a buscar el conocimiento. Quienes ingresan en la facultad de derecho no están aquí para convertirse en funcionarios; quienes ingresan en la facultad de comercio no están aquí para enriquecerse.",
+   "quote_text": null
+  },
+  {
+   "id": "cn-printed-book-revolution",
+   "title_en": "El nacimiento del libro impreso",
+   "date_display": "105 d.C. - c. 1450 d.C.",
+   "location": [
+    "China",
+    "Alemania"
+   ],
+   "actors": [
+    "Cai Lun",
+    "Bi Sheng",
+    "Johannes Gutenberg"
+   ],
+   "summary": "Los libros, abre el capítulo, son el principal vehículo de la cultura, y traza su historia desde los rollos de papiro egipcios del siglo XXX a.C. y los propios libros chinos de tiras de bambú y seda a través de una cadena de avances: el proceso de fabricación de papel mejorado por Cai Lun en el año 105 d.C., la impresión con planchas de madera bajo los Tang, y los tipos móviles de arcilla de Bi Sheng en la dinastía Song del Norte, llamados un salto cualitativo. Hacia mediados del siglo XV, el alemán Gutenberg combinó estas corrientes con los tipos móviles metálicos, un hecho que el capítulo trata como simbólicamente decisivo porque produjo directamente el libro impreso moderno y, a su vez, los periódicos y las revistas. Su veredicto es inequívoco: el libro impreso fue una transformación revolucionaria porque el control de los libros dejó de pertenecer a unos pocos, un cambio al que el capítulo atribuye la elevación del nivel cultural del pueblo llano y el avance de «el desarrollo de todos los pueblos».",
+   "framing": "Las innovaciones chinas y alemanas (el papel, los tipos móviles, la imprenta de Gutenberg) se narran como una única secuencia acumulativa hacia un solo resultado —el acceso masivo a los libros— sin afirmar explícitamente que las técnicas chinas se transmitieran o influyeran en Gutenberg; el capítulo reconoce el mérito de ambas tradiciones pero se detiene antes de trazar una línea de transmisión entre ellas, por lo que este evento se deja deliberadamente SIN la etiqueta enseñó-al-mundo (ese espíritu de reivindicación de mérito exige que el libro de texto afirme la influencia por sí mismo, algo que no hace aquí, a diferencia del propio evento cn-four-inventions de este mismo libro, que cita explícitamente a Marx atribuyendo a los inventos chinos el haber desatado a la Europa burguesa). themes_proposed «guardianes-de-la-memoria»: escuelas, imprenta, bibliotecas y museos —los cuatro «portadores» de la transmisión cultural nombrados por la propia unidad— comparten un espíritu que knowledge-quest no capta del todo (esa etiqueta trata de buscadores individuales, no de instituciones o tecnologías); véanse los eventos de biblioteca y museo más abajo para la misma propuesta.",
+   "quote_en": "El nacimiento del libro impreso puede llamarse una transformación revolucionaria: el control de los libros dejó de pertenecer a una pequeña minoría. Esto impulsó enormemente la popularización de la cultura, y tuvo gran importancia para elevar el nivel cultural del pueblo y promover el desarrollo de todos los pueblos.",
+   "quote_text": null
+  },
+  {
+   "id": "cn-palace-museum-founding",
+   "title_en": "Se funda el Museo del Palacio para salvaguardar la colección imperial Qing",
+   "date_display": "1925-2003",
+   "location": [
+    "Ciudad Prohibida, Pekín"
+   ],
+   "actors": [
+    "Museo del Palacio"
+   ],
+   "summary": "El 10 de octubre de 1925 el Museo del Palacio abrió sus puertas dentro de la Ciudad Prohibida con el propósito expreso de proteger los tesoros que dejó la corte Qing —el ancla que el capítulo elige para una historia museística más larga narrada junto a ella: una oficina preparatoria para un Museo Nacional de Historia creada en 1912 y abierta en 1926; un Museo Nacional Central propuesto en 1933 cuya primera fase, retrasada por la guerra, no se terminó hasta 1948; un Museo del Ejército de la Revolución Popular (1959) y un Museo de Historia de China/de la Revolución (1959) que se fusionaron en 2003 en el Museo Nacional de China, hoy el museo de un solo edificio más grande del mundo por superficie construida. Después de 1949, señala el capítulo, la asignación estatal, la solicitud pública y la donación privada enriquecieron los fondos del Museo del Palacio mucho más allá de su colección heredada original, hasta superar hoy los 1,86 millones de piezas, más de 8.000 de ellas tesoros de primer grado. Juntos, concluye, los museos de China «exhiben la continuidad y el esplendor del linaje de la civilización china».",
+   "framing": "Presenta 1925 como el punto de inflexión entre la posesión imperial y una institución moderna de custodia pública, y utiliza después el crecimiento de la colección tras 1949 y la fusión del Museo Nacional en 2003 como prueba de una gestión estatal activa, en lugar de detenerse en las disrupciones de las décadas intermedias (el retraso de 1948 en la finalización del Museo Nacional Central se atribuye sencillamente a «los efectos de la guerra», sin más detalle).",
+   "quote_en": "El Museo del Palacio, situado dentro de la Ciudad Prohibida de Pekín, fue fundado el 10 de octubre de 1925, con el fin de proteger los tesoros culturales que dejó la corte imperial Qing.",
+   "quote_text": null
+  },
+  {
+   "id": "cn-gaokao-restoration-post-crc",
+   "title_en": "El daño de la Revolución Cultural a la educación y la restauración del gaokao",
+   "date_display": "1966-1983",
+   "location": [
+    "China"
+   ],
+   "actors": [
+    "Estudiantes chinos",
+    "Deng Xiaoping"
+   ],
+   "summary": "En dos escuetas frases, el capítulo afirma que la Revolución Cultural causó un gran daño a la causa educativa de China, y que tras su fin se restauró el examen de acceso a la universidad —suspendido durante diez años—, devolviendo a la educación «al buen camino». La narración avanza entonces con rapidez: el llamado de Deng Xiaoping en 1983 a que la educación «mire hacia la modernización, hacia el mundo, hacia el futuro», la estrategia de «revitalizar la nación mediante la ciencia y la educación» de los años noventa, y una estadística llamativa ofrecida sin más comentario sobre la interrupción misma: el número de egresados universitarios anuales pasó de 165.000 a 8,2 millones a lo largo de más de cuarenta años de reforma y apertura.",
+   "framing": "Encuadre de vigilancia de divergencia / era sensible, registrado de manera descriptiva según los known_issues del manifiesto: la década de educación interrumpida se nombra sin rodeos («受到很大破坏», «sufrió un gran daño») pero no se elabora —sin cifra de años perdidos, sin testimonios individuales, sin causa declarada— antes de que el capítulo pase de inmediato a la restauración y luego a la estadística de crecimiento de egresados como su verdadero punto de énfasis. Es el mismo patrón de «interrupción nombrada, luego giro rápido hacia la recuperación y el logro» que el manifiesto registra para el volumen insignia de esta misma serie de libros (la sección más extensa sobre la Revolución Cultural de 纲要上, que empareja el veredicto oficial de 1981 con una sección adjunta de «logros»), aquí comprimido en dos frases porque el tema de este volumen electivo es la transmisión cultural, no la historia política.",
+   "quote_en": "Tras estallar la «Revolución Cultural», la causa de la educación sufrió un gran daño. Tras terminar la «Revolución Cultural», el sistema del gaokao, suspendido durante diez años, fue restaurado, y la causa de la educación volvió al buen camino.",
+   "quote_text": null
+  },
+  {
+   "id": "cn-china-joins-world-heritage-convention",
+   "title_en": "China se adhiere a la Convención del Patrimonio Mundial",
+   "date_display": "1985-2011",
+   "location": [
+    "China",
+    "París (UNESCO)"
+   ],
+   "actors": [
+    "UNESCO",
+    "República Popular China"
+   ],
+   "summary": "La UNESCO adoptó la Convención del Patrimonio Mundial en 1972 para aunar la fuerza del mundo contra un patrimonio «cada vez más dañado», y para 2017, señala el capítulo, 193 estados se habían adherido a ella, una de las convenciones con mayor número de adhesiones en cualquier ámbito. China se adhirió en noviembre de 1985, luego se sumó en 2004 a la Convención de 2003 sobre el Patrimonio Cultural Inmaterial y aprobó sus propias leyes internas —medidas de 2006 que insisten en la «autenticidad e integridad» y una Ley del Patrimonio Cultural Inmaterial de 2011—, construyendo hacia fuera desde aquella primera adhesión un sistema nacional de protección completo.",
+   "framing": "Presenta la protección del patrimonio como un proyecto genuinamente multilateral (193 estados, un instrumento internacional compartido) al que China después se sumó y desarrolló internamente —un encuadre internacionalista más que puramente de logro nacional—, aunque prepara el terreno para el encuadre más explícitamente nacionalista del siguiente evento sobre Liangzhu en torno al mismo compromiso.",
+   "quote_en": "En noviembre de 1985, China se adhirió formalmente a la Convención del Patrimonio Mundial, convirtiéndose en un estado contratante.",
+   "quote_text": null
+  },
+  {
+   "id": "cn-liangzhu-world-heritage-2019",
+   "title_en": "Liangzhu es inscrito en la Lista del Patrimonio Mundial",
+   "date_display": "julio de 2019",
+   "location": [
+    "Bakú, Azerbaiyán",
+    "Liangzhu, Zhejiang, China"
+   ],
+   "actors": [
+    "China",
+    "Comité del Patrimonio Mundial de la UNESCO"
+   ],
+   "summary": "En julio de 2019, durante la 43.ª sesión del Comité del Patrimonio Mundial en Bakú, la antigua ciudad de Liangzhu se sumó a la Lista del Patrimonio Mundial, elevando el total de China a 55 sitios —37 culturales, 14 naturales, 4 mixtos. El capítulo abre toda su lección sobre protección del patrimonio con esta inscripción, encuadrada no como un simple hito arqueológico sino como prueba de una afirmación: que la China de la reforma y la apertura «se ha convertido en una fuerza importante para el avance de la protección del patrimonio cultural, encarnando el sentido de responsabilidad de una gran civilización en la custodia de la riqueza común de la humanidad».",
+   "framing": "La imagen de apertura elegida por el capítulo para toda la lección sobre protección del patrimonio, con más peso narrativo que la propia relevancia arqueológica de Liangzhu: el énfasis recae en lo que la inscripción demuestra sobre la China contemporánea (la responsabilidad global de una «gran civilización») más que en el sitio en sí. Los encuadres nacionalista e internacionalista se entrelazan: la riqueza compartida de la humanidad, custodiada específicamente por China.",
+   "quote_en": "Desde la reforma y la apertura, China se ha convertido en una fuerza importante para el avance de la protección del patrimonio cultural, encarnando el sentido de responsabilidad de una gran civilización en la custodia de la riqueza común de la humanidad.",
+   "quote_text": null
+  },
+  {
+   "id": "cn-beijing-library-founding",
+   "title_en": "La fundación de la Biblioteca de Pekín y el sistema bibliotecario moderno de China",
+   "date_display": "1909-1998",
+   "location": [
+    "Pekín, China"
+   ],
+   "actors": [
+    "Gobierno Qing",
+    "Biblioteca de Pekín",
+    "Biblioteca Nacional de China"
+   ],
+   "summary": "Las bibliotecas, dice el capítulo, cargan con el deber de preservar el patrimonio escrito de la humanidad —un deber que remonta hasta el rey asirio Asurbanipal, cuya biblioteca del siglo VII a.C. de unas 25.000 tablillas de arcilla fue la más completa del mundo antiguo, y sigue adelante a través de las bibliotecas monásticas, catedralicias y universitarias que mantuvieron viva la erudición clásica en Occidente antes de que aparecieran, a finales del siglo XIX, las bibliotecas públicas abiertas a todos en Gran Bretaña y Estados Unidos. La propia tradición china se adelanta a esto a su manera: la corte imperial mantenía escribas y depósitos para sus textos, y el coleccionismo privado de libros floreció junto a las academias privadas, la más célebre de ellas la Cámara Tianyi de la dinastía Ming. El hito moderno que elige el capítulo es la decisión del gobierno Qing en 1909 de construir la Biblioteca de Pekín; desde 1916, todo libro registrado ante el Ministerio del Interior debía depositarse allí, y tras la fundación de la República Popular fue rebautizada Biblioteca Nacional en 1998, con más de 40 millones de piezas hoy, entre ellas las «Cuatro Grandes Colecciones Especiales»: los manuscritos de Dunhuang, el Canon Jin de Zhaocheng, la Enciclopedia Yongle y el Siku Quanshu.",
+   "framing": "AÑADIDO MEDIANTE ANÁLISIS DE COBERTURA: 图书馆的成长 (el crecimiento de las bibliotecas) es uno de los cuatro «portadores» de la transmisión cultural nombrados por el capítulo (junto con las escuelas, la imprenta y los museos), y sin embargo estaba completamente ausente de los seis eventos del borrador primario. El borrador del segundo proveedor (haiku), en su evento cn-beijing-library-modernization, señaló toda esta subsección faltante; se redactó de nuevo aquí a partir del texto del capítulo. El capítulo busca un linaje genuinamente global (Asiria, los monasterios europeos, las bibliotecas públicas angloamericanas) antes de asentarse en la Biblioteca de Pekín/Nacional como el propio capítulo chino de esa misma historia, replicando la estructura usada para los museos en el evento siguiente.",
+   "quote_en": "En 1909, el gobierno Qing comenzó a planificar la Biblioteca de la Capital. A partir de 1916, todos los libros publicados registrados ante el Ministerio del Interior debían depositarse allí, y las funciones de una biblioteca nacional comenzaron a tomar forma. Tras la fundación de la República Popular China, la Biblioteca de la Capital fue rebautizada «Biblioteca de Pekín», y en 1998 rebautizada de nuevo como «Biblioteca Nacional».",
+   "quote_text": null
+  },
+  {
+   "id": "cn-alexandria-museum-origins",
+   "title_en": "Del Museo de Alejandría al museo moderno",
+   "date_display": "c. 290 a.C. - siglo XVIII d.C.",
+   "location": [
+    "Alejandría, Egipto",
+    "Oxford, Inglaterra",
+    "Londres",
+    "París"
+   ],
+   "actors": [
+    "Ptolomeo I Sóter",
+    "Universidad de Oxford"
+   ],
+   "summary": "El capítulo remonta el museo en sí a un único punto de origen: el Museion que Ptolomeo I Sóter construyó en Alejandría hacia el año 290 a.C., con su biblioteca, sus jardines botánicos y zoológicos, y un tesoro de piezas culturales conocido después como el «Museo de Alejandría» —considerado en general, dice el capítulo, el primer museo de la humanidad. Luego salta casi dos mil años hasta el Museo Ashmolean de Oxford, en 1683, abierto tanto al público como a los eruditos y considerado el primer museo con rasgos claramente modernos, antes de que le siguieran el Museo Británico y el Louvre en el siglo XVIII. Solo después de establecer este linaje global el capítulo se vuelve hacia los propios museos de China, presentando Alejandría, Oxford, Londres y París como la ascendencia compartida dentro de la cual se sitúan hoy los museos de cualquier nación, incluida China.",
+   "framing": "AÑADIDO MEDIANTE ANÁLISIS DE COBERTURA: este preámbulo global (Alejandría/Ashmolean/Museo Británico/Louvre) estaba completamente ausente del borrador primario, que saltaba directamente a la Ciudad Prohibida; el borrador del segundo proveedor (haiku), en su evento cn-forbidden-city-museum-establishment, lo agrupaba con el material del Museo del Palacio ya cubierto, así que aquí se extrae como evento propio únicamente el fragmento de orígenes globales genuinamente ausente, para no duplicar la cobertura del Museo del Palacio. El capítulo lo usa para ambientar antes de su propia historia nacional, pero es un pasaje sustancial, fechado y con actores nombrados por derecho propio. También ofrece al libro de texto chino un relato independiente del mismo Museion de Alejandría que ya recogen los libros de texto griego y egipcio bajo la clave library-of-alexandria: un tercer país que recurre al mismo hito antiguo del espíritu knowledge-quest.",
+   "quote_en": "Hacia el año 290 a.C., Ptolomeo Sóter construyó el Museion de Alejandría en la ciudad egipcia de Alejandría, con una biblioteca, jardines botánicos y zoológicos, y un santuario de las musas dedicado a albergar tesoros culturales. El santuario de las musas pasó a llamarse después «Museo de Alejandría», considerado en general el museo más antiguo de la humanidad.",
+   "quote_text": null
+  },
+  {
+   "id": "eg-narmer-palette",
+   "title_en": "La Paleta de Narmer",
+   "date_display": "3200 a.C. (Primera Dinastía)",
+   "location": [
+    "Egipto"
+   ],
+   "actors": [
+    "El rey Narmer (Mina)"
+   ],
+   "summary": "El libro presenta la Paleta de Narmer como ejemplo de una inscripción en «relieve», uno de los tipos de fuentes primarias usadas para estudiar las civilizaciones antiguas. Tallada en piedra de esquisto verde con figuras en relieve en ambas caras, muestra al rey Narmer abatiendo enemigos entre filas de soldados y motivos decorativos y simbólicos; el libro la fecha en la Primera Dinastía, hacia el 3200 a.C.",
+   "framing": "Presentada puramente como ilustración de un tipo de fuente primaria dentro de la lección sobre fuentes, no como narración: la historia política de la unificación se cuenta por separado al cierre de la unidad (véase eg-narmer-unification). El propio pie de foto de la paleta la vincula directamente con la fecha de fundación de la Primera Dinastía, prefigurando en silencio la conexión sin explicitarla.",
+   "quote_en": "Es una paleta de piedra de esquisto verde, con escenas en relieve en el anverso y el reverso, que muestra al rey Narmer abatiendo enemigos, junto con escenas de soldados y formas decorativas y simbólicas; Primera Dinastía, 3200 a.C.",
+   "quote_text": null
+  },
+  {
+   "id": "eg-palermo-stone",
+   "title_en": "La Piedra de Palermo",
+   "date_display": "Del periodo predinástico al tercer rey de la Quinta Dinastía (c. 3100-2500 a.C.)",
+   "location": [
+    "Menfis, Egipto"
+   ],
+   "actors": [
+    "Reyes del antiguo Egipto"
+   ],
+   "summary": "La Piedra de Palermo se presenta como una gran losa de diorita negra, de unos dos metros de largo, hallada en Menfis e inscrita con los nombres de todos los que gobernaron Egipto desde el periodo predinástico hasta el tercer rey de la Quinta Dinastía, junto con acontecimientos importantes como guerras, construcción de templos y estatuas relevantes. Una nota al margen atribuye a esta piedra, junto con las listas reales de Karnak, Abidos y Saqqara, el mérito de que se conozca el orden de los reyes del antiguo Egipto.",
+   "framing": "Se enmarca como testimonio físico y fiable para reconstruir la sucesión real más que como una historia en sí misma: la nota al margen contigua nombra explícitamente esta piedra, junto con las listas de Karnak, Abidos y Saqqara, como la base probatoria del orden de los reyes, convirtiéndola en un pequeño monumento a la propia lección de metodología de fuentes del capítulo.",
+   "quote_en": "Es una gran losa de piedra de diorita negra, de unos dos metros de largo, hallada en Menfis; en ella se registran los nombres de todos los que gobernaron Egipto desde el periodo predinástico hasta el tercer rey de la Quinta Dinastía.",
+   "quote_text": null
+  },
+  {
+   "id": "eg-ebers-papyrus",
+   "title_en": "El Papiro Médico Ebers",
+   "date_display": "c. 1550 a.C. (datación egiptológica; el libro no da fecha)",
+   "location": [
+    "Egipto"
+   ],
+   "actors": [
+    "Médicos del antiguo Egipto"
+   ],
+   "summary": "El Papiro Ebers se presenta como el manuscrito científico más antiguo conservado de la civilización del antiguo Egipto: una obra de referencia importante sobre enfermedades internas, dolencias de ojos y piel, extremidades y afecciones femeninas, y algunas cirugías, que incluye además términos especializados de anatomía fisiológica y tratamiento.",
+   "framing": "El libro no da fecha para el propio papiro, y solo lo llama «el manuscrito científico más antiguo conservado»; la fecha de c. 1550 a.C. / Decimoctava Dinastía usada aquí para situarlo en la línea de tiempo es la datación egiptológica estándar, no una cifra que declare el capítulo. Se señala en lugar de sustituirse en silencio, dado que la cifra «3200 a.C.» del borrador original (tomada de la entrada no relacionada de Narmer un párrafo antes) carecía de fundamento textual y habría desplazado este evento en la línea de tiempo compartida por más de un milenio.",
+   "quote_en": "El Papiro Ebers se considera el manuscrito científico más antiguo conservado que legó la civilización del antiguo Egipto, y es una referencia importante para enfermedades internas, dolencias de ojos y piel, extremidades y afecciones femeninas, y algunas cirugías; incluye también algunos términos propios de la anatomía fisiológica y el tratamiento.",
+   "quote_text": null
+  },
+  {
+   "id": "eg-herodotus-manetho",
+   "title_en": "Heródoto y Manetón: historiadores antiguos como fuentes primarias",
+   "date_display": "c. 450 a.C. (Heródoto) hasta principios del siglo III a.C. (Manetón)",
+   "location": [
+    "Egipto"
+   ],
+   "actors": [
+    "Heródoto",
+    "Manetón de Sebennitos"
+   ],
+   "summary": "El libro incluye los escritos de historiadores antiguos como un tipo de fuente primaria, y nombra a Heródoto —quien visitó Egipto y dedicó la segunda de las nueve partes de su obra (traducida aquí como «Tamhis al-Ajbar», un título que subraya el escrutinio de los relatos) a la geografía de Egipto, sus ciudades, sus acontecimientos históricos, las hazañas de sus reyes y su civilización— y a Manetón de Sebennitos, a quien se acredita como el primer historiador del antiguo Egipto que intentó escribir su historia. Inmediatamente después, el libro enseña que las fuentes primarias son más exactas y contemporáneas de los hechos que las referencias secundarias, a las que valora en cambio por ser sustitutos disponibles y accesibles cuando se pierden las fuentes primarias.",
+   "framing": "Una clasificación singular: el libro archiva los escritos de Heródoto y Manetón bajo «fuentes primarias» aunque ambos escribieron mucho después de los hechos que describen (Manetón, que escribió bajo los Ptolomeos, más de dos milenios después de Narmer), mientras coloca a filósofos, poetas y mitos bajo «fuentes secundarias» unas líneas más adelante: aquí importa más la cercanía al tema histórico que la estricta contemporaneidad. La propia traducción árabe del libro para el título de Heródoto, «Tamhis al-Ajbar» (literalmente, el escrutinio o examen crítico de los relatos), pone de relieve por su nombre el escrutinio de fuentes; la jerarquía que sigue justo después —fuentes primarias valoradas por más exactas y contemporáneas, fuentes secundarias apreciadas solo como sustitutos convenientes— es la declaración más clara del capítulo sobre crítica de fuentes.",
+   "quote_en": "Heródoto: visitó Egipto y escribió sobre él en su libro «El escrutinio de los relatos» [Historias], dividido en nueve partes. Dedicó su segunda parte a Egipto, tratando su geografía y ciudades, los acontecimientos históricos que atravesó, las hazañas de sus reyes y aspectos de su civilización.",
+   "quote_text": null
+  },
+  {
+   "id": "eg-narmer-unification",
+   "title_en": "La unificación de Egipto bajo el rey Narmer (Mina)",
+   "date_display": "3200 a.C.",
+   "location": [
+    "Egipto (el delta del Nilo y el Alto Egipto)"
+   ],
+   "actors": [
+    "El rey Narmer (Mina)",
+    "Manetón"
+   ],
+   "summary": "El libro abre la propia historia del antiguo Egipto declarando que «surgió nuestra gran civilización» con el logro de la unidad histórica bajo el rey Narmer (Mina) en el año 3200 a.C. Define la historia del antiguo Egipto como el conjunto de las eras faraónicas más la posterior ocupación griega y romana de Egipto, que juntas abarcan cerca de mil años. Atribuye al historiador del antiguo Egipto Manetón la división de la historia faraónica en treinta dinastías gobernantes, y señala que los historiadores modernos agruparon estas dinastías, a su vez, en tres reinos, cada uno separado del siguiente por una era de debilidad y decadencia, precedidos todos por el periodo arcaico.",
+   "framing": "El momento fundacional se enuncia en primera persona del plural —«nuestra gran civilización»— invitando a que el propio alumno se identifique con él. Esta línea cierra la unidad de metodología y abre la historia narrativa propia del libro, con el recuento dinástico de Manetón y el marco moderno de Reino Antiguo/Medio/Nuevo construidos directamente sobre ella, en el mismo aliento.",
+   "quote_en": "Nuestra gran civilización surgió con el logro de la unidad histórica de manos del rey Narmer (Mina) en el año 3200 a.C.",
+   "quote_text": null
+  },
+  {
+   "id": "eg-old-kingdom-pyramid-builders",
+   "title_en": "El Reino Antiguo: la era de los constructores de pirámides",
+   "date_display": "2800-2200 a.C. (Tercera a Sexta Dinastías, datación propia del libro)",
+   "location": [
+    "Egipto"
+   ],
+   "actors": [
+    "Reyes del Reino Antiguo"
+   ],
+   "summary": "El libro caracteriza al Reino Antiguo como un gobierno organizado, fuertemente estructurado, rico en recursos y próspero, bajo el cual imperaba la seguridad, lo que permitió a Egipto encaminarse hacia el progreso; sus reyes pudieron construir las gigantescas pirámides, de ahí que a su era se le llame «la era de los constructores de pirámides». Enseña después que este reino terminó tras «la primera revolución social de la historia», que hundió al país en una era de debilidad y desintegración.",
+   "framing": "Las pirámides aparecen solo en esta única línea resumen, como el monumento definitorio de una era caracterizada por lo demás por la seguridad, la organización y la riqueza; el libro no se detiene en la técnica constructiva, en una pirámide concreta ni en un faraón nombrado. La caída se narra en la frase siguiente misma, con el fin del reino atribuido directamente a la revolución social que lo sucede (véase eg-first-social-revolution), una relación causa-efecto que el libro declara explícitamente en vez de tratar como temas separados.",
+   "quote_en": "La era del Reino Antiguo se caracterizó por un gobierno organizado, fuertemente estructurado, rico en recursos y abundante en riqueza; en él imperaba la seguridad, así que se encaminó hacia el progreso, y sus reyes pudieron construir las gigantescas pirámides, de ahí que se llame a su era la era de los constructores de pirámides.",
+   "quote_text": null
+  },
+  {
+   "id": "eg-first-social-revolution",
+   "title_en": "La primera revolución social de la historia",
+   "date_display": "c. 2200 a.C. (final del Reino Antiguo, datación propia del libro)",
+   "location": [
+    "Menfis, Egipto (extendiéndose por todo el país)"
+   ],
+   "actors": [
+    "El pueblo egipcio",
+    "El rey Pepi II"
+   ],
+   "summary": "A finales de la Sexta Dinastía, bajo el debilitado gobierno del rey Pepi II, el pueblo se alzó en lo que el libro llama la primera revolución social de la historia. Agravios económicos, sociales y políticos —la autoridad menguante del rey, el creciente poder de los gobernadores provinciales y los sacerdotes que explotaban los recursos del estado, el descuido de los asuntos del pueblo y la injusticia generalizada— sacaron al pueblo a un levantamiento masivo que exigía justicia social. Comenzó en Menfis y se extendió hasta que todo Egipto ardió, rechazando toda injusticia y corrupción en la sociedad, y el país vivió en el caos por un tiempo. El libro enmarca las secuelas de forma enteramente positiva: Egipto salió de su prueba más fuerte, el valor del individuo aumentó, se difundió la idea de la igualdad, surgió una clase orgullosa de su propia capacidad y no de su linaje, y los egipcios comenzaron a ver al rey como un gobernante que debía servir a sus intereses, cambiando de forma permanente la relación entre gobernantes y gobernados. El capítulo invita explícitamente a los estudiantes a comparar este levantamiento antiguo con las revoluciones del 25 de enero de 2011 y el 30 de junio de 2013.",
+   "framing": "Este es el vínculo más claro que traza el capítulo entre el Egipto antiguo y el moderno: las preguntas de discusión piden a los estudiantes que comparen directamente «la primera revolución social» con los levantamientos de 2011 y 2013, y una nota al margen atribuye al popular predicador jeque al-Shaarawi la máxima de que «el verdadero revolucionario es el que se alza contra la corrupción, y luego se calma para construir glorias» —el comentario de una autoridad religiosa moderna junto a un acontecimiento de hace 4.200 años. El libro solo relata el legado positivo y unificador de la revolución (monarquía limitada, dignidad individual respetada, gobernantes que llegaron a enorgullecerse de su justicia), sin detenerse en el caos mismo más allá de una sola frase.",
+   "quote_en": "Egipto salió de su prueba más fuerte, elevando el valor del individuo y difundiendo la idea de la igualdad.",
+   "quote_text": null
+  },
+  {
+   "id": "eg-hyksos-liberation",
+   "title_en": "La liberación de los hicsos y el nacimiento del Reino Nuevo",
+   "date_display": "1571 a.C. (según el apartado «Páginas Ilustres» del capítulo; la propia línea de tiempo del periodo redondea en otro lugar esta transición al 1570 a.C.)",
+   "location": [
+    "Avaris (Tell el-Dab'a, Sharqia), Tebas, Egipto"
+   ],
+   "actors": [
+    "El rey Ahmose",
+    "Los príncipes tebanos",
+    "El pueblo egipcio"
+   ],
+   "summary": "Con la caída de la Duodécima Dinastía, Egipto volvió a debilitarse y fragmentarse bajo príncipes y reyes rivales, hasta que el desorden atrajo a sus enemigos: el país cayó ante los hicsos en 1730 a.C., tribus pastoriles de Asia que ocuparon Egipto e hicieron de Avaris —hoy Tell el-Dab'a, cerca de Faqus, en Sharqia— su capital. Los egipcios nunca se sintieron seguros con ellos y se negaron a cooperar, mirándolos con odio y desprecio después de que insultaran los templos egipcios. Príncipes de Tebas encabezaron la lucha contra los hicsos hasta derrotarlos bajo Ahmose —quien, añade una nota al margen, dirigió la Batalla de Liberación antes de cumplir siquiera veinte años—, poniendo fin a su amenaza y abriendo una nueva etapa de la historia, el Reino Nuevo, recordada como la era de gloria militar.",
+   "framing": "La narración presenta a los hicsos como un ocupante extranjero que maltrató a los egipcios y profanó sus templos, y la liberación como una lucha nacional justa. La juventud de Ahmose (aún no cumplidos los veinte) se destaca en una nota al margen, y el episodio se enmarca a la vez como el nacimiento del imperio egipcio y como modelo de resistencia patriótica, en continuidad con el orgullo por el ejército moderno expresado unas páginas después (véase eg-egyptian-army-ethics).",
+   "quote_en": "...e insultaron sus templos, así que los egipcios no se sintieron seguros con ellos, ni cooperaron con ellos, sino que los miraron con odio y desprecio.",
+   "quote_text": null
+  },
+  {
+   "id": "eg-hatshepsut-expedition-punt",
+   "title_en": "La expedición de la reina Hatshepsut a la Tierra de Punt",
+   "date_display": "c. 1495 a.C.",
+   "location": [
+    "Tierra de Punt (Cuerno de África); Deir el-Bahari, Tebas, Egipto"
+   ],
+   "actors": [
+    "La reina Hatshepsut"
+   ],
+   "summary": "El libro presenta las relaciones económicas egipcio-africanas alcanzando su punto máximo cuando la reina Hatshepsut emprendió una gran expedición naval a la Tierra de Punt hacia el año 1495 a.C., representada en los muros de su templo funerario de Deir el-Bahari, que muestran naves cargadas de madera de ébano, marfil y árboles de incienso. Se presenta junto a las anteriores misiones comerciales de Harkhuf en el Reino Antiguo como prueba del alcance comercial profundo y duradero de Egipto en África.",
+   "framing": "Hatshepsut aparece nombrada y titulada «reina» a lo largo de todo el pasaje, sin ningún comentario sobre lo notable de que una mujer gobernante encabezara una gran expedición de estado: el libro la narra exactamente igual que narra las empresas dirigidas por reyes en otras partes del mismo capítulo (la flota de cedro de Snefru hacia Fenicia, la circunnavegación de África de Necao II), un encuadre de hecho consumado digno de nota para lectores que comparen este relato con otros que subrayan su condición de mujer.",
+   "quote_en": "Las relaciones egipcio-africanas alcanzaron su punto máximo cuando la reina Hatshepsut, hacia el año 1495 a.C., emprendió una gran expedición naval a la Tierra de Punt, representada en los muros de su templo de Deir el-Bahari, donde se muestran las naves cargadas de madera de ébano, marfil y árboles de incienso.",
+   "quote_text": null
+  },
+  {
+   "id": "eg-egyptian-army-ethics",
+   "title_en": "La conducta ética del ejército egipcio",
+   "date_display": "Reino Antiguo, c. 2350 a.C. (reinado de Pepi I)",
+   "location": [
+    "Egipto y Palestina"
+   ],
+   "actors": [
+    "El general Uni (Weni)",
+    "El rey Pepi I"
+   ],
+   "summary": "El libro enseña que el ejército egipcio combatía con fiereza a los ejércitos enemigos, pero que, cuando se trataba de civiles o de bienes civiles, se conducía «con completa civilidad», consciente de que su fuerza residía no solo en sus soldados, sino en su conducta. Esto se ilustra con las palabras de Uni, comandante del ejército egipcio bajo el rey Pepi I, que describe cómo trataron sus tropas a los civiles enemigos durante la primera batalla real de Egipto en su historia, librada contra tribus asentadas en Palestina. Una nota al margen extiende la lección hasta el presente, llamando al ejército egipcio «siempre el escudo que protege a Egipto de los peligros internos y externos».",
+   "framing": "Presentado como testimonio atemporal de una conducta disciplinada y civilizada incluso en la guerra, tendido explícitamente hasta el presente mediante la nota al margen que llama al ejército «siempre el escudo que protege a Egipto»: uno de varios lugares de este capítulo donde una institución antigua (el ejército, la judicatura, el visirato) se enmarca como el antepasado directo de su equivalente egipcio moderno.",
+   "quote_en": "Ninguno de ellos discutió, ninguno saqueó una hogaza de pan a un transeúnte, ninguno tomó pan de ninguna ciudad, y ninguno arrebató una sola cabra a nadie.",
+   "quote_text": null
+  },
+  {
+   "id": "eg-vizier-charge-justice",
+   "title_en": "El encargo del rey a su visir: «la parcialidad es tiranía contra Dios»",
+   "date_display": "Reino Antiguo-Reino Nuevo (el libro no fecha el fragmento ni nombra a su visir)",
+   "location": [
+    "Egipto"
+   ],
+   "actors": [
+    "El visir (sin nombre en el fragmento)"
+   ],
+   "summary": "El libro presenta un texto histórico titulado «La instalación del visir» como el encargo que un rey solía dirigir a un visir recién nombrado, justo después de nombrar a los dos visires más célebres de Egipto: Imhotep en el Reino Antiguo y Rejmira en el Reino Nuevo. Las líneas citadas advierten que el visirato «no es dulce sino amargo», insisten en que el cargo existe para servir al pueblo y no para hacer de él «esclavo», definen a un visir exitoso como aquel que nunca deja de instaurar la justicia —«pues el pueblo espera justicia en todas las acciones del visir»— y le instruyen a tratar por igual a quien conoce y al extraño, y de la misma manera a quien está cerca del rey y a quien está lejos de él.",
+   "framing": "La declaración más clara del libro sobre la justicia imparcial como vinculante para los funcionarios del estado, que funda el juicio justo en el mandato divino («la parcialidad es tiranía contra Dios») más que en la mera orden real, un concepto que la egiptología suele llamar Maat, aunque el libro nunca use esa palabra. No da fecha ni nombra al visir del fragmento, aunque este aparece justo después de una frase que nombra a Rejmira como el visir más célebre del Reino Nuevo, cuya tumba tebana es donde sobrevive la versión más completa de este texto según la egiptología: una conexión probable pero no declarada por el libro de texto.",
+   "quote_en": "Nunca olvides juzgar con justicia, pues la parcialidad es tiranía contra Dios.",
+   "quote_text": null
+  },
+  {
+   "id": "eg-horemheb-laws-maat",
+   "title_en": "Las leyes de Horemheb y la diosa Maat",
+   "date_display": "c. 1319-1292 a.C. (reinado de Horemheb, citado como ejemplo de un principio del Reino Medio)",
+   "location": [
+    "Egipto"
+   ],
+   "actors": [
+    "El rey Horemheb",
+    "La diosa Maat"
+   ],
+   "summary": "El libro enseña que los gobernantes del Reino Medio buscaban la justicia social y elevar el valor y la dignidad del individuo, y se empeñaban en afirmar estos valores en sus instrucciones a los visires, citando las leyes de Horemheb entre las más célebres por lograr estabilidad y enfrentar tanto la injusticia infligida a los campesinos como la corrupción extendida entre los funcionarios. Se nombran las medidas concretas de Horemheb: castigar a quienes agraviaban a los campesinos y a los recaudadores de impuestos que los estafaban, castigar los crímenes contra el pueblo y evitar la crueldad y el trabajo forzado excesivo sobre los siervos. Añade que, junto a esas leyes, el consejo de hombres sabios se ocupaba de la corrupción, el soborno y el favoritismo que aún persistían entre los poderosos, y que los antiguos egipcios llamaron a una de sus diosas Maat —que significa justicia y verdad—, que se convirtió en el emblema de los tribunales egipcios. Finalmente, atribuye a los miembros ordinarios de la sociedad, no solo al estado, el mérito de ayudar a satisfacer las necesidades de los demás, llamando a esto «lo que hoy se conoce como el papel de la sociedad civil».",
+   "framing": "Este es el segundo y más extenso tratamiento del libro sobre Maat (compárese eg-vizier-charge-justice, en la Unidad 2a, donde aparece el mismo espíritu sin nombrar a la diosa): aquí nombra explícitamente a la diosa y atribuye a los ciudadanos comunes, no solo al trono, el mérito de realizar la justicia social, un detalle vinculado directamente a «lo que hoy se conoce como el papel de la sociedad civil». El ejemplo elegido, Horemheb, en realidad reinó en el Reino Nuevo, dos dinastías después de los gobernantes del Reino Medio a quienes se atribuye haber establecido el principio; el libro se mueve entre eras para ilustrar una única tradición continua en lugar de señalar la brecha.",
+   "quote_en": "La justicia es el fundamento de la realeza.",
+   "quote_text": null
+  },
+  {
+   "id": "eg-common-life-daily",
+   "title_en": "Familia, hogar y ocio en el antiguo Egipto",
+   "date_display": "Del Reino Antiguo al Reino Nuevo (una forma de vida duradera, no un hecho fechado)",
+   "location": [
+    "Egipto"
+   ],
+   "actors": [
+    "Egipcios comunes"
+   ],
+   "summary": "El libro recorre la textura de la vida cotidiana egipcia: el matrimonio como un vínculo sagrado marcado por intercambio de regalos y el reparto de los gastos de boda entre ambas familias, tras lo cual marido y mujer dividían las tareas del hogar; la crianza de los hijos, que difería mucho según la clase (los niños pobres aprendían un oficio de sus padres o, las niñas, de sus madres en casa; los ricos contrataban nodrizas y enviaban a sus hijos a escuelas estatales, y la elite más alta enviaba a sus hijos a criarse junto a los propios hijos del faraón); la vivienda, que iba desde casas de una sola habitación de adobe con mobiliario sencillo para el pueblo llano hasta villas de varias habitaciones con jardines, salones de invitados y establos para los ricos, coronadas por el palacio real, decorado con lujo; la ropa, de lino sencillo para la mayoría, de lino fino o seda fenicia importada bordada en oro y plata para los ricos; y el ocio —salidas de caza que traían a casa una flor de loto, la lucha, el levantamiento de pesas, el salto de longitud, juegos de pelota, la natación, el remo, juegos de mesa parecidos al ajedrez y el juego rural aún vigente de la seega, música y canto, y festivales religiosos, nacionales, reales y militares.",
+   "framing": "Atribuido al sabio Ptahhotep como consejo matrimonial, este es uno de los pocos pasajes del libro con voz literal proveniente de la vida ordinaria y no de la real o religiosa, y su ternura suena sorprendentemente cercana a un consejo matrimonial moderno (el libro conserva sin suavizar «ella es un campo fértil para su dueño», una traducción fiel al modismo patriarcal de la propia fuente). El material que lo rodea se organiza casi por completo por clase social —pueblo llano, clase media, ricos, realeza— tanto para la vivienda como para la crianza de los hijos y la ropa, presentando la estratificación como un telón de fondo ordinario y no discutido, en lugar de algo que explicar o justificar.",
+   "quote_en": "Si eres sabio, establece una casa para ti mismo, y ama a tu esposa con ardor; dale su alimento y provéela de ropa, pues ella es un campo fértil para su dueño. Cuídate de reñir con ella, y no seas duro con ella, pues con dulzura puedes ganar su corazón.",
+   "quote_text": null
+  },
+  {
+   "id": "eg-women-ancient-egypt",
+   "title_en": "Las mujeres en el antiguo Egipto: gobernantes, heroínas de la resistencia y profesionales",
+   "date_display": "Del Reino Antiguo al Reino Nuevo (2700-1070 a.C.)",
+   "location": [
+    "Egipto"
+   ],
+   "actors": [
+    "Reina Hatshepsut",
+    "Reina Ahhotep",
+    "Tetisheri",
+    "Meritatón"
+   ],
+   "summary": "El libro enseña que la posición de la mujer en el antiguo Egipto era elevada: gozaba de numerosos derechos, ejercía diversas profesiones y participaba en la política. Como madres, las mujeres cargaban con la responsabilidad del hogar y la crianza de los niños pequeños. En lo político y militar, algunas mujeres gobernaron —la reina Hatshepsut sobre todas—, mientras otras ayudaron a encender el espíritu nacional de resistencia que liberó a Egipto de los hicsos, entre ellas Tetisheri, abuela de Ahmose, y su madre Ahhotep. En lo religioso, las mujeres tenían un lugar en el mundo de los dioses, y algunas servían como sacerdotisas en templos, como el de la diosa Isis. En lo económico, las mujeres salían a los mercados, compraban y vendían, trabajaban en industrias como la alimentaria y la textil, y tenían derecho a poseer y disponer de propiedad privada por venta o donación. Una nota adicional añade que algunas mujeres sabían leer y escribir —Meritatón, hija de Ajenatón, trabajó como escriba—, algunas se convirtieron en médicas, y otras se dedicaron a la música y el canto.",
+   "framing": "A diferencia del pasaje sobre la expedición de Hatshepsut en la Unidad 2a, que la nombra sin comentar su sexo, este pasaje enmarca explícitamente la elevada posición de las mujeres como un rasgo de la civilización del antiguo Egipto digno de enseñarse por derecho propio, organizado por rol (madre / política-militar / religiosa / económica) con ejemplos nombrados en cada uno. El papel de Tetisheri y Ahhotep en encender la resistencia contra los hicsos se presenta como algo natural junto al gobierno de Hatshepsut, no como algo excepcional.",
+   "quote_en": "La posición de la mujer en el antiguo Egipto se elevó; gozaba de numerosos derechos, ejercía diversas profesiones y participaba en la política.",
+   "quote_text": null
+  },
+  {
+   "id": "eg-afterlife-judgment",
+   "title_en": "La creencia en la resurrección y el juicio de los muertos",
+   "date_display": "A lo largo de la era faraónica (3000-332 a.C.)",
+   "location": [
+    "Egipto"
+   ],
+   "actors": [
+    "El dios Osiris",
+    "El difunto",
+    "42 jueces"
+   ],
+   "summary": "El libro enseña que los antiguos egipcios creían que el difunto viajaría a otro mundo y resucitaría allí, compareciendo ante un tribunal de 42 jueces que representaban a las provincias de Egipto, presidido por Osiris, dios de los muertos. El tribunal mantenía una balanza que pesaba el corazón frente a una pluma que simbolizaba la justicia: si el corazón pesaba más que la pluma, significaba que su dueño había sido malvado, y se entregaba a una bestia devoradora para ser despedazado; pero si el platillo de la justicia pesaba más que el corazón, significaba que el difunto había sido un hombre justo y bueno en vida, y entraba en el paraíso. Esta creencia, explica el libro, es la razón por la que los egipcios momificaban los cuerpos, construían tumbas fortificadas y equipaban a los muertos con mobiliario funerario para la vida siguiente.",
+   "framing": "Uno de los pasajes más vívidos del libro: un drama moral completo con un monstruo dispuesto a devorar el corazón del malvado, presentado como hecho, en tanto creencia del antiguo Egipto, sin distanciarse de él ni moralizarlo. Una nota al margen («esfuérzate por hacer el bien en este mundo») extiende la lección directamente al lector actual, el mismo recurso retórico que emplea el libro en otros lugares (compárese la nota del ejército como escudo en eg-egyptian-army-ethics, Unidad 2a). Ninguna clave temática existente encaja específicamente con la justicia divina/cósmica; véase themes_proposed, repetida dos veces más en esta línea (eg-vizier-charge-justice, Unidad 2a; eg-horemheb-laws-maat, esta unidad).",
+   "quote_en": "Pero si el platillo del símbolo de la justicia pesa más que el corazón, significa que el difunto fue un hombre justo y bueno en su vida, y así entra en el paraíso.",
+   "quote_text": null
+  },
+  {
+   "id": "eg-akhenaten-monotheism",
+   "title_en": "La revolución monoteísta de Ajenatón",
+   "date_display": "c. 1353-1336 a.C. (el periodo de Amarna)",
+   "location": [
+    "Ajetatón (actual Tell el-Amarna)",
+    "Tebas",
+    "Egipto"
+   ],
+   "actors": [
+    "El rey Amenhotep IV (Ajenatón)",
+    "Sacerdotes de Amón"
+   ],
+   "summary": "El libro enseña que el rey Amenhotep IV proclamó que el único dios que todos los pueblos debían adorar era Atón, sin lugar para adorar a muchos dioses, Amón incluido; completó su revolución religiosa cambiando su propio nombre a Ajenatón («beneficioso para Atón») y trasladando la capital de Tebas a Ajetatón (hoy Tell el-Amarna), lejos de sus opositores. Los sacerdotes de Amón y algunos hombres de estado se opusieron a su llamado, seguros de que su éxito les costaría su autoridad y su posición, lo que provocó la confrontación; el joven rey, absorto en propagar su fe y enfrentar a sus enemigos, descuidó la política y la guerra, y el imperio egipcio en Siria comenzó a fracturarse. El llamado de Ajenatón no duró mucho y comenzó a derrumbarse poco a poco, y los partidarios del sacerdocio de Amón acabaron por destruir por completo el culto a Atón y demoler sus templos y su capital. El libro plantea y responde directamente por qué fracasó el llamado pese a la sinceridad de Ajenatón: sus partidarios intentaron imponerlo por la fuerza en vez de con gradualidad y sabiduría, y los sacerdotes de Amón organizaron una contrarrevolución que puso fin a su doctrina y restauró el antiguo orden.",
+   "framing": "El libro presenta a Ajenatón como un reformador sincero derrotado por el método, no por la convicción: su propio análisis explícito en dos puntos culpa de imponer el cambio «por la fuerza, no con gradualidad y sabiduría» y a la contrarrevolución interesada del sacerdocio de Amón (temeroso de perder «su autoridad y su posición»), en vez de culpar al monoteísmo en sí. El espíritu de ansia de poder pertenece aquí al sacerdocio que resiste, no a Ajenatón, tratado con simpatía a lo largo de todo el relato; vale la pena señalarlo precisamente porque el par «reforma» + «ansia de poder» podría malinterpretarse fácilmente como si describiera a ambos por igual.",
+   "quote_en": "El rey Amenhotep IV proclamó que el único dios que todos los pueblos deben adorar es «Atón».",
+   "quote_text": null
+  },
+  {
+   "id": "eg-knowledge-centers-writing",
+   "title_en": "La Universidad de Ann, las «Casas de la Vida» y la invención de la escritura",
+   "date_display": "Desde la invención predinástica de la escritura hasta el periodo ptolemaico",
+   "location": [
+    "Heliópolis (Ann/On), Egipto"
+   ],
+   "actors": [
+    "Sabios y sacerdotes del antiguo Egipto",
+    "Imhotep",
+    "Amenhotep hijo de Hapu"
+   ],
+   "summary": "El libro atribuye a los antiguos egipcios la invención de la escritura antes de la era dinástica, y traza su evolución a través de la escritura jeroglífica («la escritura sagrada», para muros de templos y tumbas y textos religiosos), la hierática (una escritura sacerdotal simplificada para la literatura y los documentos en papiro), la demótica (la escritura vernácula de la vida diaria en el Periodo Tardío, usada hasta la época griega y romana) y, finalmente, la copta (letras griegas más signos demóticos, tras la expansión del cristianismo en Egipto). Enseña que los antiguos egipcios situaban a los sabios y al conocimiento por encima de todas las clases sociales, eximiendo a los maestros de impuestos, y describe tres tipos de centros de aprendizaje: las escuelas (especializadas en ingeniería, medicina, instrucción religiosa en los templos, y escuelas militares adscritas al ejército, que enseñaban lengua, historia, geografía, aritmética, geometría y literatura); los centros de investigación científica, encabezados por la Universidad de Ann (Heliópolis/On), llamada el primer centro de investigación científica de la historia, sobre todo en religión, ingeniería, medicina y astronomía, a la que se atribuye haber ideado el calendario solar que el mundo aún usa y que era tan célebre que atraía a estudiantes de todas partes, conocida como las «Casas de la Vida»; y las bibliotecas, que guardaban los rollos de papiro del logro civilizatorio de Egipto, la más famosa albergada en el templo del Ramesseum.",
+   "framing": "El libro hace una afirmación sin matices —«el primer centro de investigación científica de la historia»— y señala por separado, en su sección de astronomía unas páginas después, que «el emperador romano Julio César trasladó el calendario solar de Egipto a Roma», la línea más clara de la lección que presenta a Egipto como el origen y a Roma —representando a Occidente en general— como el heredero.",
+   "quote_en": "El más importante de estos centros es la Universidad de Ann (On/Heliópolis), el primer centro de investigación científica de la historia, sobre todo en religión, ingeniería, medicina y astronomía; ideó el calendario solar que el mundo aún usa, y gozó de tal fama que estudiantes del conocimiento acudían a ella desde todos los rincones del mundo.",
+   "quote_text": null
+  },
+  {
+   "id": "eg-pyramid-tomb-evolution",
+   "title_en": "De la fosa a la pirámide: la evolución de la tumba real",
+   "date_display": "c. 2670 a.C. (la Pirámide Escalonada de Zoser) hasta las tumbas excavadas en roca del Reino Nuevo",
+   "location": [
+    "Saqqara",
+    "Giza",
+    "Valle de los Reyes, Tebas, Egipto"
+   ],
+   "actors": [
+    "El rey Zoser",
+    "El rey Keops",
+    "El rey Tutankamón"
+   ],
+   "summary": "El libro traza la evolución de la tumba real: una fosa cavada en la arena para albergar el cuerpo; la mastaba, una o más cámaras funerarias de adobe coronadas por una superestructura con forma de banco; la pirámide escalonada, un apilamiento de mastabas cada vez más pequeñas que contenía numerosas habitaciones, pasajes y el mobiliario del rey, ejemplificada por la Pirámide Escalonada del rey Zoser; las pirámides «completas», las más poderosas tumbas reales construidas por los faraones, sobre todo las tres pirámides de Giza, la mayor de ellas la Gran Pirámide del rey Keops; y por último las tumbas excavadas en roca del Valle de los Reyes del Reino Nuevo, al oeste de Luxor, entre ellas la tumba de Tutankamón. Enseña luego tres razones por las que los egipcios fortificaban tanto las tumbas reales: proteger de los ladrones el oro, las joyas y los objetos de valor enterrados con el rey; la condición sagrada del rey ante los ojos del pueblo; y preservar el cuerpo del rey, una condición que el libro declara sin rodeos necesaria para la propia resurrección del pueblo en la vida ultraterrena.",
+   "framing": "Complementa a eg-old-kingdom-pyramid-builders en la Unidad 2a, que nombra las pirámides solo de pasada como prueba del orden y la riqueza del Reino Antiguo; aquí el libro ofrece la verdadera historia de ingeniería —fosa, mastaba, pirámide escalonada, pirámide verdadera— con Zoser, Keops y Tutankamón nombrados. Llamativamente, la primera razón que se da para fortificar las tumbas reales es la prevención del robo (proteger el oro y los objetos de valor enterrados), y la condición sagrada del rey y la doctrina de la resurrección aparecen como segunda y tercera razones, no como la primera.",
+   "quote_en": "Las pirámides completas: son las tumbas más poderosas que los faraones construyeron para los reyes; las más famosas son las tres pirámides de Giza, al oeste del Nilo, la mayor de ellas la pirámide del rey Keops.",
+   "quote_text": null
+  },
+  {
+   "id": "eg-sumerian-city-states",
+   "title_en": "Las ciudades-estado sumerias",
+   "date_display": "c. 4000 a.C.",
+   "location": [
+    "El antiguo Irak (Sumer, Ur, Lagash)"
+   ],
+   "actors": [
+    "Los sumerios"
+   ],
+   "summary": "Los sumerios, dice el capítulo, fueron el primer pueblo histórico en asentarse en el antiguo Irak, y fundaron ciudades prósperas como Sumer, Ur y Lagash hacia el año 4000 a.C. Como ciudades-estado independientes gozaron de estabilidad y seguridad, hasta que las guerras que estallaron entre ellas las desgarraron. La lección abre la historia de Mesopotamia con esta nota: la primera floración de la civilización, deshecha desde dentro y no por un conquistador externo.",
+   "framing": "Presenta a Mesopotamia como par civilizatorio de Egipto desde la página inicial de la unidad (que subraya las condiciones compartidas de valle fluvial de Egipto e Irak). Trata el fin de los sumerios como una fragmentación autoinfligida por la guerra interna, expuesta brevemente y sin detenerse, antes de que la lección avance hacia la unificación de Acad.",
+   "quote_en": "Fueron los primeros pueblos históricos en asentarse en el antiguo Irak",
+   "quote_text": null
+  },
+  {
+   "id": "eg-sargon-unification",
+   "title_en": "Sargón I unifica el antiguo Irak",
+   "date_display": "2350 a.C.",
+   "location": [
+    "El antiguo Irak (capital Acad)"
+   ],
+   "actors": [
+    "El rey Sargón I",
+    "Los acadios"
+   ],
+   "summary": "Los acadios llegaron desde la península arábiga y se asentaron en el centro del antiguo Irak bajo dominio sumerio, hasta que su rey, Sargón I, logró en 2350 a.C. lo que las fragmentadas ciudades-estado sumerias nunca consiguieron: unificar el antiguo Irak en un único reino con capital en Acad. Le siguieron cuatro gobernantes fuertes, pero tras ellos el estado se debilitó y se derrumbó, abriendo el camino al ascenso de la antigua Babilonia. El capítulo enmarca a Sargón como el primer unificador del antiguo Irak, y el rápido colapso que siguió a un gobierno fuerte como una temprana lección sobre lo frágil que puede ser la unidad política.",
+   "framing": "Presenta a Sargón como el primer unificador del antiguo Irak, emparejado de inmediato con el colapso del estado tras solo cuatro gobernantes fuertes más: el capítulo extrae una lección implícita sobre lo rápido que puede deshacerse una unidad construida por un solo gobernante fuerte cuando este falta.",
+   "quote_en": "Su rey (Sargón I) logró, en el año 2350 a.C., unificar el antiguo Irak en un reino unido cuya capital era (Acad)",
+   "quote_text": null
+  },
+  {
+   "id": "eg-hammurabi-code",
+   "title_en": "El Código de Leyes de Hammurabi",
+   "date_display": "1880 a.C. (fecha de la propia línea de tiempo del capítulo para el Antiguo Reino Babilónico; Hammurabi, su rey más célebre, promulgó su código dentro de esta era)",
+   "location": [
+    "Babilonia"
+   ],
+   "actors": [
+    "El rey Hammurabi"
+   ],
+   "summary": "Hammurabi, dice el capítulo, fue el rey más célebre del Antiguo Reino Babilónico, cuyo dominio se extendió hasta el propio Mediterráneo. Promulgó un conjunto de 282 leyes inscritas en una estela de piedra dura, coronada por una imagen suya recibiendo el código de manos de Shamash, dios de la sabiduría y la justicia. Un recuadro complementario recoge algunos de los propios principios del código —castigar el falso testimonio en una causa penal, el secuestro de niños, una cirugía que mata al paciente, el robo, golpear al propio padre, una casa tan mal construida que se derrumba y mata a alguien dentro—, antes de devolver el espejo al lector: ¿qué concluyes de este texto, y qué se sigue para la sociedad de aplicar estos principios? Una máxima de cierre sella el punto: defiende siempre a los débiles, y mantente siempre a su lado.",
+   "framing": "Presenta el Código de Hammurabi no como una antigüedad jurídica árida sino como un ejercicio moral vivo: el recuadro de discusión pide a los estudiantes inferir los efectos sociales del código y enumera males castigados concretos (falso testimonio, secuestro de niños, negligencia médica mortal, robo, golpear al propio padre, muertes por construcción negligente), y cierra con una exhortación directa a defender siempre a los débiles. Vigilancia de divergencia (descriptiva): el propio libro de texto de historia mundial de Irán enseña este mismo código, de manera independiente, como «el primer documento de legislación del mundo» (ir-code-of-hammurabi): dos currículos que recurren al mismo legislador antiguo como prueba de que la ley es el fundamento de la civilización.",
+   "quote_en": "Hammurabi promulgó un conjunto de leyes de 282 artículos, inscritas en una estela de piedra dura coronada por una imagen suya recibiendo las leyes del dios de la sabiduría y la justicia (Shamash)",
+   "quote_text": null
+  },
+  {
+   "id": "eg-assyrian-oppression",
+   "title_en": "El Imperio asirio y su caída",
+   "date_display": "c. 1100-604 a.C. (según la propia línea de tiempo del capítulo)",
+   "location": [
+    "El antiguo Irak (Asiria, Babilonia)"
+   ],
+   "actors": [
+    "El rey Sargón II",
+    "Los asirios"
+   ],
+   "summary": "Los asirios, según el capítulo, emigraron desde la península arábiga hacia el norte del antiguo Irak e hicieron de Asiria su capital; bajo el rey Sargón II construyeron un ejército poderoso, tomaron el control de Babilonia y forjaron un gran imperio. Pero —como el capítulo lo plantea como una pregunta directa al lector, «¿sabes por qué?»— no duró: la dureza, la injusticia y la tiranía de los reyes de este estado provocaron repetidas revueltas entre los pueblos sometidos a su dominio, y esas revueltas derribaron al imperio. El capítulo ofrece la caída asiria como una lección cívica en miniatura: la opresión, incluso respaldada por el ejército más fuerte de la época, no es un gobierno estable.",
+   "framing": "Plantea la caída del estado como un enigma para el estudiante («¿sabes por qué?») antes de responder con una moraleja directa: la tiranía provoca las revueltas que destruyen a los imperios, por fuertes que sean sus ejércitos. No se expresa simpatía ni agravio alguno por los propios súbditos de Asiria más allá del hecho de sus repetidas revueltas; figuran en el relato principalmente como el mecanismo de la caída del tirano.",
+   "quote_en": "la política de dureza, injusticia y tiranía que siguieron los reyes de este estado, lo que llevó a los pueblos de las tierras que gobernaban a resentirlos",
+   "quote_text": null
+  },
+  {
+   "id": "eg-phoenician-alphabet",
+   "title_en": "El alfabeto fenicio: el primero del mundo",
+   "date_display": "siglo XIV a.C.",
+   "location": [
+    "Fenicia (la costa levantina)"
+   ],
+   "actors": [
+    "Los fenicios"
+   ],
+   "summary": "La necesidad de una forma rápida de registrar lo que compraban y vendían, dice el capítulo, llevó a los fenicios a idear 22 letras alfabéticas adaptadas de la escritura del antiguo Egipto: el primer alfabeto verdadero del mundo, en el siglo XIV a.C. Los griegos lo tomaron de ellos y lo ajustaron, y luego lo transmitieron a los romanos, que lo difundieron por el resto de Europa; de esa cadena surgió el alfabeto europeo moderno. La lección atribuye a este único invento, nacido de la necesidad de los mercaderes, la mayor parte del mérito de haber difundido la conciencia, la cultura y la civilización por el mundo entero.",
+   "framing": "Traza una cadena explícita de transmisión (fenicio a griego a romano a europeo moderno) que culmina, implícitamente, en el propio alfabeto de base latina en el que probablemente lee esto un lector comparativo: el capítulo mide la importancia del invento por su pervivencia en múltiples civilizaciones más que por el propio uso fenicio de él. Señala también, en la misma página, que las costumbres funerarias fenicias de dejar comida y bebida junto a los muertos se tomaron de la creencia egipcia en la vida ultraterrena: un raro momento en que el capítulo traza la influencia cultural egipcia fluyendo hacia fuera en lugar de a la inversa.",
+   "quote_en": "Fue el primer alfabeto que conoció el mundo, en el siglo catorce a.C.",
+   "quote_text": null
+  },
+  {
+   "id": "eg-sparta-political-system",
+   "title_en": "Esparta: una ciudad gobernada por su ejército",
+   "date_display": "según el propio cómputo del capítulo: «200 años de dominio... hasta que cayó en el siglo IV a.C. ante los macedonios»",
+   "location": [
+    "Esparta, Grecia"
+   ],
+   "actors": [
+    "Los dos reyes espartanos",
+    "El Senado (Gerusía)",
+    "Los éforos"
+   ],
+   "summary": "Esparta, dice el capítulo, se formó de la fusión de varias aldeas pequeñas y se hizo conocida por el estricto sistema militar que aplicaba a todas las esferas de la vida, para producir ciudadanos capaces de combatir: una disciplina que moldeaba por igual la vida social, política, cultural e intelectual espartana. El poder estaba repartido, no concentrado: dos reyes, elegidos de por vida entre las dos familias principales de la ciudad, tenían el poder de declarar la guerra y encabezar el ejército; un Senado de 28 ancianos (más los dos reyes) legislaba; una Asamblea Popular solo podía aceptar o rechazar las leyes del Senado; cinco éforos elegidos anualmente ejercían el poder ejecutivo y judicial y vigilaban la moral pública; y el ejército era, en palabras del capítulo, el eje de la vida espartana, que reclamaba a todo ciudadano como soldado desde los veinte hasta los sesenta años. Sobre este sistema, dice el capítulo, Esparta dominó el mundo griego durante unos 200 años, hasta que cayó ante los macedonios en el siglo IV a.C.",
+   "framing": "Preparado para una comparación directa con Atenas: el propio objetivo de aprendizaje declarado de la unidad es comparar los sistemas políticos de Esparta y Atenas. El poder de Esparta se dibuja repartido entre cinco instituciones y no concentrado en una sola, y sus 200 años de dominio se atribuyen enteramente a la disciplina militar; el capítulo no aborda la infraclase ilota de la sociedad espartana ni el costo humano de esa disciplina.",
+   "quote_en": "La vida política en Esparta se apoyaba en el estricto sistema militar, mediante el cual pudo dominar las tierras griegas durante 200 años, hasta que cayó ante los macedonios en el siglo cuarto a.C.",
+   "quote_text": null
+  },
+  {
+   "id": "eg-solon-reforms",
+   "title_en": "Las reformas de Solón en Atenas",
+   "date_display": "594-593 a.C.",
+   "location": [
+    "Atenas, Grecia"
+   ],
+   "actors": [
+    "Solón"
+   ],
+   "summary": "Cuando los gobernantes aristocráticos de Atenas, que poseían todos los recursos económicos de la ciudad, hundieron al pueblo en una pobreza cada vez más profunda, la población se levantó contra ellos; y fue para acallar esa revuelta que los gobernantes de Atenas comenzaron a otorgar concesiones, un proceso que con el tiempo encaminó al gobierno de la ciudad hacia la democracia. Las reformas de Solón fueron el primer hito: fomentar el trabajo y la producción, crear empleos para el pueblo llano, cancelar deudas y limitar cuánto podía gastarse en festines privados. Tras asegurarse el compromiso de los atenienses de mantener sus reformas durante diez años, Solón renunció por completo al poder y navegó hacia Egipto —dice el capítulo— para conocer de primera mano su civilización y aprender de sus logros.",
+   "framing": "Solón se dibuja como un sabio que renuncia voluntariamente al poder y viaja después a Egipto en busca de conocimiento —un detalle que, como otros similares en la unidad, refuerza discretamente la propia antigüedad civilizatoria de Egipto y su atractivo para el resto del mundo antiguo, más que detenerse en las reformas de Solón por sí mismas.",
+   "quote_en": "Es difícil que quien realiza grandes obras complazca a todos.",
+   "quote_text": null
+  },
+  {
+   "id": "eg-periclean-golden-age",
+   "title_en": "La edad de oro de Atenas bajo Pericles",
+   "date_display": "467-428 a.C. (la era de Pericles, según el capítulo)",
+   "location": [
+    "Atenas, Grecia"
+   ],
+   "actors": [
+    "Pericles",
+    "Fidias",
+    "Sócrates",
+    "Platón",
+    "Aristóteles",
+    "Heródoto"
+   ],
+   "summary": "La democracia ateniense, dice el capítulo, alcanzó su apogeo bajo Pericles, quien se sumó al bando del pueblo llano pese a provenir de una familia acaudalada y creía que una sólida educación social era el camino para elevar al pueblo ateniense. Pero, con todas sus reformas, el capítulo es directo al afirmar que la democracia de Atenas nunca fue completa: reservaba los derechos electorales y legislativos solo a los hombres libres, excluyendo tanto a los esclavos como a los extranjeros, y negaba a las mujeres cualquier ejercicio directo de derechos políticos o legislativos. Aun así, dice el capítulo, la vida democrática que vivió el pueblo ateniense le dio libertad de pensamiento y creatividad: Atenas sobresalió en las artes, la literatura y la arquitectura, y se convirtió en anfitriona de filósofos y pensadores, hasta encabezar el mundo griego en los siglos V y IV a.C. en todos los campos.",
+   "framing": "Nombra explícitamente esta era como el «apogeo» de la democracia, el lenguaje de cenit más claro del capítulo para la civilización griega, y empareja ese elogio con una admisión inusualmente directa y enumerada de a quiénes excluía la democracia (esclavos, extranjeros, mujeres). Vigilancia de divergencia (descriptiva): el propio libro de texto de Grecia también señala esta misma era como su «edad de oro de Pericles» (gr-periclean-age) y registra las mismas exclusiones (tributo imperial, esclavitud en las minas de Laurión) pero sin vincularlas explícitamente a un veredicto de que la democracia era «incompleta»: el relato egipcio expone la salvedad como una conclusión directa de clase, mientras que el de Grecia deja los mismos hechos sin conectar a ninguna.",
+   "quote_en": "La democracia en Atenas alcanzó su apogeo en la era de «Pericles», quien se sumó al pueblo llano pese a provenir de una familia acaudalada",
+   "quote_text": null
+  },
+  {
+   "id": "eg-first-olympic-games",
+   "title_en": "Los primeros Juegos Olímpicos",
+   "date_display": "776 a.C.",
+   "location": [
+    "Olimpia, Grecia"
+   ],
+   "actors": [
+    "Las ciudades-estado griegas"
+   ],
+   "summary": "Los griegos, dice el capítulo, celebraban grandes competiciones atléticas en las que participaba toda ciudad griega, en la ciudad de Olimpia, de donde tomaron su nombre los Juegos Olímpicos. Celebrados por primera vez en el 776 a.C., los juegos fueron ganando importancia histórica y continuaron durante más de mil años, hasta que uno de los emperadores romanos los suspendió; reaparecieron solo a finales del penúltimo siglo, esta vez con la participación de todos los países del mundo.",
+   "framing": "Se narra como una cadena que abarca la Grecia antigua, la supresión romana y el renacimiento moderno en un solo aliento: lo que importa es la duración de más de un milenio de los juegos y su eventual alcance mundial, no una competición ni un atleta en particular.",
+   "quote_en": "Los Juegos Olímpicos siguieron celebrándose durante más de mil años, hasta que uno de los emperadores romanos los suspendió; no tardaron en reaparecer a finales del penúltimo siglo, para que todos los países del mundo participaran en ellos",
+   "quote_text": null
+  },
+  {
+   "id": "eg-alexandria-foundation",
+   "title_en": "Alejandro Magno funda Alejandría",
+   "date_display": "332 a.C.",
+   "location": [
+    "Alejandría, Egipto"
+   ],
+   "actors": [
+    "Alejandro Magno"
+   ],
+   "summary": "Tras sus victorias sobre los persas en Asia Menor, Siria y Palestina, Alejandro Magno hizo de Egipto su siguiente objetivo para completar su dominio sobre las antiguas provincias persas, y avanzó con su ejército hasta Egipto, asegurándolo sin lucha en el año 332 a.C. El capítulo plantea lo que hizo a continuación como respuesta directa a una pregunta que dirige al estudiante —¿qué hizo Alejandro para satisfacer al pueblo egipcio tras entrar en Egipto?— y responde: mostró lealtad a los dioses egipcios, sobre todo a Amón; trató bien a los egipcios; y mantuvo en pie los propios sistemas administrativos de Egipto. Entre sus actos más trascendentes, Alejandro eligió una antigua aldea egipcia llamada Racotis, frente a una pequeña isla llamada Faros, para fundar una nueva ciudad destinada a llevar su nombre, difundir la civilización griega y afianzar su control naval del Mediterráneo.",
+   "framing": "Presenta a Alejandro a través del lente del consentimiento y la bienvenida egipcios: su deferencia religiosa y su buen trato a los egipcios se enumeran como respuesta directa a una pregunta planteada sobre por qué los egipcios lo aceptaron, antes de atribuirle la fundación de una de las grandes ciudades de la historia. Una nota al margen instruye a los estudiantes a «resistir al ocupante, incluso a uno que te muestra respeto y estima», sosteniendo ambas lecturas (liberador bienvenido frente a Persia; aun así un ocupante) sin resolver la tensión.",
+   "quote_en": "La elección de Alejandro Magno recayó en una antigua aldea egipcia llamada (Racotis), frente a una pequeña isla en el mar llamada (Faros), para fundar una nueva ciudad",
+   "quote_text": null
+  },
+  {
+   "id": "eg-alexandria-museum-library",
+   "title_en": "El Museo y la Biblioteca de Alejandría",
+   "date_display": "siglo III a.C. (apogeo científico de la Alejandría ptolemaica, según el capítulo; el texto no da fechas exactas de los eruditos)",
+   "location": [
+    "Alejandría, Egipto"
+   ],
+   "actors": [
+    "Aristarco",
+    "Euclides",
+    "Arquímedes",
+    "Herófilo",
+    "Manetón"
+   ],
+   "summary": "La devoción de los Ptolomeos por el saber, dice el capítulo, convirtió a Alejandría en la ciudad puntera de la ciencia, superando a la propia Atenas, sobre todo mediante la fundación del Museion (Casa del Saber) y su Biblioteca, que atrajeron a eruditos de todos los rincones del mundo. La astronomía avanzó con Aristarco, el primero en estudiar los tamaños relativos del sol, la luna y la tierra; las matemáticas con los Elementos de Euclides y con Arquímedes; la medicina con Herófilo, que descubrió la circulación de la sangre; y la geografía con los eruditos de Alejandría, que llegaron a la teoría de la rotación de la tierra alrededor del sol y midieron la circunferencia terrestre. La afirmación de la que más se enorgullece el capítulo es historiográfica: el historiador egipcio Manetón escribió la historia del antiguo Egipto en griego y dividió el Egipto faraónico en treinta dinastías, la misma división, señala el capítulo, que aún se sigue usando en nuestros días.",
+   "framing": "Mide la grandeza de Alejandría mediante una comparación directa con Atenas («superando a la propia Atenas») y cierra con un erudito egipcio (Manetón) en lugar de uno griego, dando a toda la sección sobre ciencia helenística una nota final discretamente egiptocéntrica. Vigilancia de divergencia (descriptiva): el propio libro de texto de Grecia cubre este mismo Museo y Biblioteca (gr-alexandria-museum-library) bajo el idéntico espíritu «knowledge-quest», de manera independiente: un raro caso en que dos líneas convergen tanto en el mismo episodio como en la misma etiqueta temática sin coordinación alguna.",
+   "quote_en": "El historiador egipcio (Manetón) logró escribir la historia del antiguo Egipto en lengua griega, dividiendo la historia del Egipto faraónico en treinta dinastías, la división que aún se sigue en nuestra era.",
+   "quote_text": null
+  }
+ ]
+}

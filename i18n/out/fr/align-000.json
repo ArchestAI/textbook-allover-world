@@ -1,0 +1,695 @@
+{
+ "kind": "align",
+ "keys": [
+  {
+   "key": "wwii",
+   "title": "La Seconde Guerre mondiale",
+   "note": "L'événement partagé le plus difficile. Le Japon enseigne la défaite et la bombe ; la Grèce enseigne le « Ohi » et la famine ; le Mexique enseigne une fière petite escadrille. Une même guerre, trois chapitres qui ne se recoupent presque jamais. Les manuels chinois ajoutent un quatrième cadrage — et une horloge centrée sur l'Asie : le 7 juillet 1937 y est désigné comme le début de la guerre en Asie, des années avant le 1939 européen."
+  },
+  {
+   "key": "fall-of-constantinople",
+   "title": "La chute de Constantinople, 1453",
+   "note": "La Grèce : catastrophe et martyre. La Turquie : glorieuse conquête fondatrice — un même jour, deux fêtes sacrées opposées. Le Japon enseigne « une ville aux mille noms » ; l'Iran y marque la fin du Moyen Âge européen. La Russie enseigne les suites comme un héritage : une nièce des Paléologue emmenée à Moscou, et avec elle l'aigle. Cinq récits."
+  },
+  {
+   "key": "conquest-of-mexico",
+   "title": "La conquête de l'Empire aztèque, 1519-1521",
+   "note": "Le Mexique : catastrophe et naissance de la nation métisse, Cuauhtémoc en héros. Le récit espagnol — celui d'une expansion — rejoindra le corpus quand les manuels espagnols seront extraits."
+  },
+  {
+   "key": "harappan-civilisation",
+   "title": "La civilisation de l'Indus (harappéenne)",
+   "note": "L'Inde l'enseigne comme l'ouverture de son histoire nationale (NCERT, thème un) — une civilisation de bâtisseurs sans rois nommés. Alignement à venir : le Pakistan enseigne les mêmes cités comme SA propre origine ; les manuels irakiens et du Golfe la connaissent depuis la rive mésopotamienne, sous le nom de Meluhha."
+  },
+  {
+   "key": "honored-sacrifice",
+   "title": "La mort honorée par fidélité au devoir",
+   "note": "Les Thermopyles (GR, 480 av. J.-C.) · Socrate et la ciguë (GR, 399 av. J.-C.) · les quarante-sept rōnin (JP, 1703) · les Niños Héroes (MX, 1847). Trois continents, vingt-deux siècles, une seule leçon : il est des choses qui valent plus que la vie."
+  },
+  {
+   "key": "national-liberation",
+   "title": "Se soulever contre un maître étranger, sous la conduite de martyrs",
+   "note": "La Grèce de 1821 et le Mexique de 1810 — une décennie d'écart, la même trajectoire : des prêtres ou des capitaines qui meurent avant la victoire, des femmes dans le récit fondateur, une libération devenue anniversaire national."
+  },
+  {
+   "key": "cyprus-divide",
+   "title": "Chypre, 1571-1974 : conquête, division et 1974",
+   "note": "Le manuel turc Tarih 10 enseigne 1571 comme une conquête protectrice et 1974 comme l'« opération de paix » qui a garanti aux Chypriotes turcs le droit de vivre ; le manuel grec de terminale (Γ΄ Λυκείου) enseigne ce même 1974 comme une invasion et une blessure nationale. Une seule île, deux deuils bien vivants — montrés côte à côte, non départagés."
+  },
+  {
+   "key": "wwi",
+   "title": "La Première Guerre mondiale",
+   "note": "La Grèce enseigne un enthousiasme du déclenchement qui vire à dix millions de morts ; l'Éthiopie, une guerre lointaine qui redessine l'Afrique ; la Turquie y entre par les Dardanelles (voir « mort honorée par fidélité au devoir »). La guerre qui met fin à quatre empires, enseignée depuis trois distances."
+  },
+  {
+   "key": "french-revolution",
+   "title": "La Révolution française et Napoléon",
+   "note": "L'Éthiopie l'enseigne comme le tournant du monde vers les droits ; la Turquie, comme la source du nationalisme qui allait défaire le monde ottoman — une même tempête, bénédiction et menace à la fois."
+  },
+  {
+   "key": "industrial-revolution",
+   "title": "La révolution industrielle",
+   "note": "La Grèce, la Turquie et l'Éthiopie enseignent chacune les machines britanniques comme le moment où bascule l'équilibre mondial des puissances — aucune des trois n'était aux commandes."
+  },
+  {
+   "key": "cold-war",
+   "title": "La guerre froide",
+   "note": "La Grèce l'enseigne de l'intérieur (la doctrine Truman visait la Grèce elle-même) ; l'Éthiopie, depuis le milieu (un échiquier de superpuissances qui a armé la Corne de l'Afrique). Le mur de Berlin tombe dans les deux manuels."
+  },
+  {
+   "key": "balkan-wars",
+   "title": "Les guerres balkaniques, 1912-1913",
+   "note": "La Grèce : le territoire doublé, Thessalonique gagnée. La Turquie : la catastrophe et les colonnes de réfugiés muhacir musulmans. Une seule guerre, un même deuil en miroir — l'esprit déraciné des deux côtés."
+  },
+  {
+   "key": "young-turk-revolution",
+   "title": "La révolution jeune-turque, 1908",
+   "note": "La Turquie enseigne la seconde ère constitutionnelle comme une réforme reconquise ; la Grèce en enseigne les répercussions sur l'hellénisme au sein de l'empire. Un même espoir, lu de l'intérieur et de l'extérieur."
+  },
+  {
+   "key": "atomic-bombings",
+   "title": "Hiroshima et Nagasaki, 1945",
+   "note": "Neuf pays s'arrêtent au même instant : la Grèce, la Turquie, l'Éthiopie, le Mexique, l'Inde et la France enseignent la bombe de loin ; le récit japonais lui-même — la défaite, Hiroshima et Nagasaki, et ce qui en a été reconstruit ; le pays qui l'a larguée consacre sa page aux survivants ; et le cours russe d'histoire du monde enseigne une démonstration visant moins le Japon que Moscou — imprimant le témoignage d'une survivante de seize ans à côté de cette affirmation. Un même feu, vu depuis neuf distances."
+  },
+  {
+   "key": "crusades",
+   "title": "Les croisades",
+   "note": "La Turquie enseigne les Haçlı Seferleri comme des vagues brisées contre l'Anatolie ; le cours éthiopien d'histoire du monde les range parmi les rencontres médiévales de croyances."
+  },
+  {
+   "key": "greek-1821",
+   "title": "La guerre d'indépendance grecque, 1821",
+   "note": "La Grèce enseigne sa naissance à travers ses martyrs (Chios, Missolonghi) ; la Turquie enseigne ces mêmes années comme le « Yunan isyanı » — une rébellion qui a démembré un ordre. Un anniversaire national et une blessure voisine, côte à côte."
+  },
+  {
+   "key": "greco-persian-wars",
+   "title": "Les guerres médiques, 499-449 av. J.-C.",
+   "note": "La Grèce enseigne les Thermopyles et Salamine comme la naissance de la défense de la liberté ; les manuels iraniens enseignent le monde achéménide auquel les Grecs résistaient — l'empire comme ordre, non comme menace. Le récit fondateur de l'« Orient contre l'Occident », enfin raconté depuis les deux rives — l'arc grec de la ligue de Délos à côté des « guerres de l'Iran et de la Grèce » iraniennes (494-479, selon la chronologie même du manuel)."
+  },
+  {
+   "key": "rise-of-islam",
+   "title": "L'essor de l'islam, VIIe siècle",
+   "note": "Cinq récits : la Turquie enseigne La Mecque et Médine du Prophète de l'intérieur de la foi ; l'Éthiopie enseigne la PREMIÈRE hégire — le refuge accordé par le roi chrétien d'Aksoum, enseigné avec fierté comme l'hospitalité éthiopienne ; le cours japonais d'histoire du monde enseigne l'expansion et la jizya ; l'Iran enseigne la révélation, Médine, La Mecque et Ghadir — puis la conquête qui atteint l'Iran lui-même, avec ses traités de paix. Origine, refuge, voisin, observateur, et converti."
+  },
+  {
+   "key": "mongol-invasions",
+   "title": "Les invasions et conquêtes mongoles, 1206-1405",
+   "note": "L'Iran enseigne la catastrophe et la longue convalescence ; la Turquie enseigne Köse Dağ en 1243, brisant l'Anatolie seldjoukide ; l'histoire nationale japonaise enseigne les 元寇 comme l'épreuve qui a mis à mal l'ordre des samouraïs — tandis que le cours japonais d'histoire du monde enseigne ces mêmes Mongols comme les bâtisseurs d'une Eurasie reliée. Dans les manuels chinois, les conquêtes se résolvent en dynastie Yuan — dynastie légitime du récit continu. Et la Russie enseigne le joug : Kalka, les cendres de Riazan, deux siècles et demi de tribut, achevés debout sur l'Ougra. Blessure, toile, héritage — et joug."
+  },
+  {
+   "key": "chaldiran-1514",
+   "title": "La bataille de Tchaldiran, 1514",
+   "note": "Le manuel turc Tarih 10 enseigne une unification assurée ; le manuel iranien Tarikh 2 enseigne une défaite examinée à travers deux sources primaires contrastées (regard critique). Un même champ de bataille, des leçons opposées — le miroir ottomano-safavide de 1453."
+  },
+  {
+   "key": "renaissance",
+   "title": "La Renaissance",
+   "note": "La Grèce l'enseigne comme la contribution des savants grecs qui portèrent les manuscrits vers l'ouest — une filiation revendiquée ; l'Iran observe le tournant européen de l'extérieur ; le Japon l'associe à la Réforme en une seule leçon. La renaissance, et la question de qui en reçoit le mérite."
+  },
+  {
+   "key": "protestant-reformation",
+   "title": "La Réforme protestante",
+   "note": "La Grèce enseigne Luther depuis les 95 thèses jusqu'à Augsbourg ; le cours iranien d'histoire du monde cadre la fracture de la chrétienté ; le Japon condense Renaissance et Réforme en une double transformation de l'Europe."
+  },
+  {
+   "key": "russian-revolution",
+   "title": "La révolution russe, 1917-1922",
+   "note": "Huit filières enseignent ce même 1917 depuis l'extérieur : les voisins de la Russie (l'Iran, les chapitres d'époque turcs), les rives lointaines (le Mexique, l'Éthiopie, le Japon, la Grèce), le récit d'origine chinois, et le récit américain de lassitude de guerre. La révolution moderne la plus enseignée du corpus, désormais répondue depuis chez elle : les manuels russes eux-mêmes portent l'effondrement de la monarchie en février, foule et garnison confondues, jusqu'à octobre et la guerre civile de 1918-1922."
+  },
+  {
+   "key": "fall-of-western-rome",
+   "title": "La chute de l'Empire romain d'Occident, 476",
+   "note": "La Grèce enseigne la persistance — l'Orient continue quand l'Occident s'achève ; le Japon enseigne la naissance de l'Europe occidentale à partir de cette chute ; l'Iran raconte, de façon analytique, l'effondrement d'un tiers. Une fin qui, dans deux manuels, est un commencement."
+  },
+  {
+   "key": "iranian-constitutional-revolution",
+   "title": "La révolution constitutionnelle iranienne, 1905-1911",
+   "note": "L'Iran enseigne la Mashruteh comme son propre récit d'éveil — manifestations, un parlement conquis, bombardé, puis reconquis, avec des martyrs des deux côtés de la question constitutionnelle. Apparentée à la révolution jeune-turque de 1908 ; le 1905 russe reste en attente ; le 1911 chinois est déjà acquis — voir « révolution de Xinhai »."
+  },
+  {
+   "key": "iran-iraq-war",
+   "title": "La guerre Iran-Irak, 1980-1988",
+   "note": "L'Iran enseigne la Défense sacrée : la libération de Khorramshahr comme fête nationale, la résolution 598 acceptée comme calice supporté. Partenaire en attente : une filière irakienne enseignant ces mêmes huit années."
+  },
+  {
+   "key": "resource-sovereignty",
+   "title": "Reprendre aux mains étrangères la richesse de sa terre",
+   "note": "Mexique, 1938 : Cárdenas et l'expropriación petrolera. Iran, 1951 : Mossadegh et la melli shodan-e naft, défendue le 30 Tir. Égypte, 1956 : Nasser nationalise le canal, et l'agression tripartite s'y brise. Trois continents, un même patrimoine reconquis, une même fierté souveraine."
+  },
+  {
+   "key": "ancient-egypt-civilization",
+   "title": "L'Égypte antique : la civilisation du Nil",
+   "note": "La civilisation du Nil enseignée par elle-même et par ses voisins : la fierté propre des bâtisseurs égyptiens ; la Grèce mesurant les pyramides avec émerveillement ; l'Éthiopie enseignant un Nil nourri par ses propres hauts plateaux ; l'Iran classant l'Égypte pharaonique parmi les grands ordres du monde ancien. Quatre rives d'un même fleuve de mémoire."
+  },
+  {
+   "key": "saqifa-succession",
+   "title": "Saqifa, 632 : la succession",
+   "note": "Le lendemain de la mort du Prophète : l'Égypte enseigne Saqifa comme la fondation constitutionnelle unanime de la communauté ; l'Iran enseigne cette même après-midi par Tabari — Ali lavant le corps du Prophète pendant que le califat se règle ailleurs — et laisse aux élèves le soin de juger. Une seule succession, deux doctrines de légitimité."
+  },
+  {
+   "key": "conquest-of-mecca-630",
+   "title": "La conquête de La Mecque, 630",
+   "note": "Le retour sans effusion de sang, et les deux manuels retiennent le même centre — « Allez, car vous êtes libres. » L'Égypte enseigne l'amnistie comme clémence dans la victoire ; l'Iran enseigne une ville prise pacifiquement, ses persécuteurs pardonnés."
+  },
+  {
+   "key": "constitution-of-medina",
+   "title": "La Constitution de Médine",
+   "note": "Un pacte écrit faisant d'une seule communauté les croyants, les juifs et les tribus : l'Égypte enseigne une coexistence pluraliste sous la loi ; l'Iran enseigne l'alliance comme l'ordre fondateur de la jeune communauté."
+  },
+  {
+   "key": "code-of-hammurabi",
+   "title": "Le Code d'Hammourabi",
+   "note": "La stèle des lois touche les deux manuels : l'Égypte enseigne les 282 articles reçus du dieu de la justice ; l'Iran l'appelle le premier document législatif du monde. Ni l'un ni l'autre pays n'est Babylone ; tous deux en revendiquent la leçon."
+  },
+  {
+   "key": "sargon-akkad",
+   "title": "Sargon d'Akkad : le premier empire",
+   "note": "Le premier bâtisseur d'empire, enseigné au Caire comme à Téhéran comme le moment où des cités éparses devinrent pour la première fois un empire — les deux filières convergent vers le même esprit : l'unification."
+  },
+  {
+   "key": "periclean-golden-age",
+   "title": "L'Athènes de Périclès",
+   "note": "L'âge d'or d'Athènes, enseigné par la Grèce comme son propre sommet — et par l'Égypte avec un verdict en points que la Grèce ne trace jamais : une démocratie de citoyens seuls, non des esclaves, des étrangers ou des femmes. Un même marbre, deux miroirs."
+  },
+  {
+   "key": "library-of-alexandria",
+   "title": "La bibliothèque d'Alexandrie",
+   "note": "Le Museion et la Bibliothèque : la Grèce enseigne le phare hellénistique du savoir ; l'Égypte enseigne le don de son propre sol à la science. Toutes deux, indépendamment, y voient le même esprit : la quête de savoir."
+  },
+  {
+   "key": "urabi-revolt",
+   "title": "La révolte d'Urabi, 1881-1882",
+   "note": "Le soulèvement égyptien et son écrasement à Tel el-Kébir, enseignés chez soi comme la révolte qui s'est achevée en occupation ; enseignés en Éthiopie — l'exil à Ceylan, la réhabilitation sous Nasser — comme un arc plus complet que ne l'achève le propre chapitre égyptien."
+  },
+  {
+   "key": "nakba-1948",
+   "title": "1948 : la guerre de Palestine et la Nakba",
+   "note": "La guerre de 1948 depuis trois étagères : l'Égypte enseigne la perte de la patrie, les échecs des armées comptés ; l'Iran enseigne la Nakba comme dépossession dont on se souvient ; la Russie enseigne la fondation qu'elle a armée — les fusils tchécoslovaques permis par Staline, le témoignage de Golda Meir, et l'éloignement rapide qui suivit. Ni la blessure ni l'alliance ne sont le récit propre de la Palestine."
+  },
+  {
+   "key": "october-war-1973",
+   "title": "La guerre d'octobre, 1973",
+   "note": "La traversée égyptienne, enseignée comme la rédemption de 1967 — héroïsme et sacrifice ; le cours d'histoire du monde éthiopien range ces mêmes jours sous le nom de guerre du Kippour, qui a ébranlé le pétrole et l'ordre du monde ; la Russie enseigne l'embargo qui suivit — le pétrole comme levier du tiers monde."
+  },
+  {
+   "key": "gandhi-non-cooperation",
+   "title": "Le mouvement de non-coopération de Gandhi",
+   "note": "L'Inde enseigne son propre récit douloureux — Chauri Chaura et le mouvement suspendu, l'unité hindou-musulmane gagnée puis perdue ; la Chine enseigne trois phases de persistance tactique, de 1920 à 1942. Aucun des deux récits ne contient le centre de l'autre."
+  },
+  {
+   "key": "mexican-constitution-1917",
+   "title": "La Constitution mexicaine de 1917",
+   "note": "Le Mexique enseigne une charte sociale née de sa Révolution — terre, travail, foi, trois réformes à égalité ; la Chine isole l'article 27, la clause qui a repris le sous-sol. Un même document, deux leçons."
+  },
+  {
+   "key": "korean-war",
+   "title": "La guerre de Corée, 1950-1953",
+   "note": "Cinq manuels, cinq distances : la Chine enseigne la « résistance à l'Amérique, aide à la Corée » avec le sacrifice de Yang Gensi ; les États-Unis enseignent la guerre qu'ils ont menée jusqu'à l'impasse du 38e parallèle ; le Japon enseigne la guerre voisine qui a relancé sa propre économie ; le Mexique la range dans une guerre froide lointaine. Le cours russe d'histoire du monde ajoute un détail que les autres ne portent pas : le propre fils de Mao, officier formé en URSS, tué par un raid aérien américain — et les mots rapportés du père."
+  },
+  {
+   "key": "silk-road",
+   "title": "La route de la soie",
+   "note": "La route racontée depuis trois rives : les Parthes l'ouvrent selon l'Iran, la Grèce cartographie la toile entre la Chine et la Méditerranée, et la Chine envoie Zhang Qian vers l'ouest « percer le vide »."
+  },
+  {
+   "key": "alexander-conquests",
+   "title": "Alexandre et l'époque hellénistique",
+   "note": "La Grèce enseigne la campagne œcuménique ; l'Iran enseigne l'incendie de Persépolis et la chute d'un empire ; la Chine enseigne la culture grecque portée à l'est par les routes que la conquête a ouvertes ; l'Égypte conserve la ville qui porte son nom."
+  },
+  {
+   "key": "columbian-exchange",
+   "title": "1492 et l'échange colombien",
+   "note": "Le Mexique enseigne l'arrivée des navires ; la Chine enseigne ce qui a traversé après eux — cultures, argent, populations. La rencontre depuis le rivage, et depuis le registre."
+  },
+  {
+   "key": "meiji-restoration",
+   "title": "La restauration Meiji",
+   "note": "Le Japon enseigne sa propre refondation — préfectures, conscription, une constitution ; la Chine range l'ère Meiji parmi les expansions du capitalisme, avec un avertissement sur le militarisme qu'elle allait engendrer."
+  },
+  {
+   "key": "bandung-non-aligned",
+   "title": "Bandung et le monde non aligné",
+   "note": "La Chine enseigne les cinq principes de Zhou et la percée de Bandung comme la maturation de sa propre diplomatie ; la Grèce enseigne le mouvement des nations qui n'ont choisi ni bloc ; la Russie enseigne la doctrine de Nehru comme la troisième voie entre son bloc et l'autre. La troisième voie, vue d'un artisan, d'un observateur et d'un prétendant."
+  },
+  {
+   "key": "xinhai-1911",
+   "title": "La révolution de Xinhai, 1911",
+   "note": "La première république d'Asie, enseignée par la Chine comme la fin de deux mille ans de monarchie. Apparentée à la Mashruteh iranienne et aux Jeunes-Turcs — la crête orientale de la vague constitutionnelle ; partenaires en attente."
+  },
+  {
+   "key": "american-revolution",
+   "title": "La révolution américaine, 1775-1783",
+   "note": "Treize colonies se défont d'un empire. Les États-Unis enseignent leur épopée fondatrice — Common Sense, la Déclaration, Yorktown ; la Chine enseigne la même guerre comme la première des grandes révolutions bourgeoises de l'époque, un chapitre de la propagation mondiale de la liberté."
+  },
+  {
+   "key": "american-civil-war",
+   "title": "La guerre de Sécession, 1861-1865",
+   "note": "L'union brisée puis refaite. Les États-Unis enseignent quatre années de guerre intérieure — de Fort Sumter à Appomattox, l'émancipation au centre ; la Chine enseigne Lincoln et la guerre qui a mis fin à l'esclavage comme un pivot du XIXe siècle."
+  },
+  {
+   "key": "mexican-american-war",
+   "title": "La guerre américano-mexicaine, 1846-1848",
+   "note": "La guerre qui a déplacé la frontière. Le Mexique enseigne la perte — le Texas, puis la moitié du territoire national ; les États-Unis enseignent la Destinée manifeste accomplie, et une guerre que leurs propres écrivains ont mise en question. Une seule frontière, deux mémoires de la façon dont elle s'est faite."
+  },
+  {
+   "key": "spanish-american-war-1898",
+   "title": "La guerre hispano-américaine, 1898",
+   "note": "1898 depuis deux rives du même hémisphère : les États-Unis enseignent les débuts d'un empire — Cuba, les Philippines, une puissance mondiale qui émerge ; le Mexique enseigne une saisie préméditée, la doctrine de Monroe pour prétexte."
+  },
+  {
+   "key": "boxer-rebellion-1900",
+   "title": "La révolte des Boxers et l'intervention des huit puissances, 1900",
+   "note": "La Chine enseigne le protocole qui a suivi — l'indemnité de 450 millions de taels, une capitale sous garnison ; les États-Unis enseignent la porte ouverte tenue entrebâillée. L'indemnité est absente du récit américain ; cette omission parle d'elle-même."
+  },
+  {
+   "key": "us-civil-rights-movement",
+   "title": "Le mouvement américain des droits civiques",
+   "note": "De Montgomery au Voting Rights Act. Les États-Unis enseignent leur propre bilan — Brown, le boycott, la marche sur Washington ; la Chine enseigne ce même mouvement de l'extérieur, comme une lutte au sein du monde capitaliste. Les mêmes marches, deux leçons."
+  },
+  {
+   "key": "iran-hostage-crisis-1979",
+   "title": "La crise des otages de l'ambassade de Téhéran, 1979-1981",
+   "note": "Les mêmes portes, deux versants : l'Iran enseigne la prise du « repaire d'espionnage », une révolution qui se défend ; les États-Unis enseignent 444 jours qui ont mis fin à une présidence."
+  },
+  {
+   "key": "camp-david-accords-1978",
+   "title": "Camp David, 1978-1979",
+   "note": "L'Égypte enseigne la paix qui a récupéré le Sinaï — et ce qu'elle a coûté dans le monde arabe ; les États-Unis enseignent le triomphe diplomatique d'une présidence assiégée. Une même poignée de main, pesée différemment."
+  },
+  {
+   "key": "iran-1953-coup",
+   "title": "Le coup d'État de 1953 en Iran",
+   "note": "L'Iran enseigne le 28 Mordad comme un traumatisme national fondateur — le pétrole nationalisé, puis un gouvernement renversé ; le manuel américain d'histoire du monde nomme la CIA comme l'auteure du coup en une seule phrase sans détour. La plus ancienne paire en attente du registre, désormais close."
+  },
+  {
+   "key": "armenian-genocide-1915",
+   "title": "Le génocide arménien, 1915",
+   "note": "Le manuel américain ouvre son chapitre sur la Grande Guerre par le récit d'une survivante et enseigne le négationnisme comme une violence qui se poursuit ; le manuel mexicain le consigne parmi les crimes du siècle. Deux salles de classe lointaines, le même million et demi de disparus."
+  },
+  {
+   "key": "balfour-declaration-1917",
+   "title": "La déclaration Balfour, 1917",
+   "note": "L'Égypte enseigne la promesse comme la graine de la blessure que portent ses chapitres ultérieurs ; le manuel américain enseigne des promesses britanniques contradictoires convergeant vers une même terre."
+  },
+  {
+   "key": "sykes-picot-1916",
+   "title": "Sykes-Picot, 1916",
+   "note": "L'Égypte nomme le partage secret ; le manuel américain l'intègre à la trahison de la révolte arabe. La carte tracée en privé, enseignée en public."
+  },
+  {
+   "key": "salt-march-1930",
+   "title": "La marche du sel, 1930",
+   "note": "L'Inde enseigne de l'intérieur la marche vers Dandi — le sel comme souveraineté ; le manuel américain d'histoire du monde l'enseigne comme la preuve du siècle que la non-violence peut être une arme."
+  },
+  {
+   "key": "holocaust",
+   "title": "L'Holocauste",
+   "note": "La Grèce enseigne nommément la communauté disparue de Thessalonique ; le Mexique enseigne le crime depuis le lointain ; le manuel américain enseigne la machinerie — Einsatzgruppen, Wannsee, les camps. Trois salles de classe tournant autour d'une même obscurité."
+  },
+  {
+   "key": "zheng-he-voyages",
+   "title": "Les voyages de Zheng He, 1405-1433",
+   "note": "La Chine enseigne les flottes du trésor avec la lamentation de Liang Qichao — une grandeur qui a navigué puis fut rappelée ; le manuel américain les enseigne comme plus vastes et plus précoces que l'ère européenne des explorations, protégeant le commerce de Malacca."
+  },
+  {
+   "key": "battle-of-adwa-1896",
+   "title": "La bataille d'Adoua, 1896",
+   "note": "L'Éthiopie enseigne sa victoire à travers quatre événements distincts — la seule résistance africaine réussie à la ruée coloniale ; le manuel américain l'enseigne comme l'exception qui a prouvé que la conquête pouvait être tenue en échec."
+  },
+  {
+   "key": "battle-of-manzikert-1071",
+   "title": "Manzikert / Malazgirt, 1071",
+   "note": "La Turquie enseigne la porte par laquelle la nation est entrée en Anatolie ; la Grèce enseigne l'après-midi où Byzance a commencé de saigner ; le manuel américain enseigne la bataille qui a appelé les croisades. Un seul champ, trois verdicts."
+  },
+  {
+   "key": "fatimid-caliphate",
+   "title": "Le califat fatimide",
+   "note": "L'Égypte enseigne la fondation du Caire et al-Azhar comme son propre fil d'or — les femmes en politique incluses ; l'Iran enseigne le califat chiite qui a bâti une capitale rivale ; le manuel américain enseigne la fragmentation du monde califal."
+  },
+  {
+   "key": "mexican-independence-war",
+   "title": "La guerre d'indépendance mexicaine, 1810-1821",
+   "note": "Le Mexique enseigne le Grito et les Sentimientos comme le cri de naissance de la nation ; le manuel américain d'histoire du monde enseigne le soulèvement d'Hidalgo et le compromis d'Iturbide comme une vague des révolutions atlantiques."
+  },
+  {
+   "key": "communist-manifesto",
+   "title": "Le Manifeste du parti communiste, 1848",
+   "note": "La Chine enseigne le pamphlet comme récit d'origine — le verdict de l'histoire déjà rendu ; le manuel américain l'enseigne comme une théorie contestée, aux côtés de ses critiques. Les mêmes quarante pages, deux avenirs."
+  },
+  {
+   "key": "great-schism-1054",
+   "title": "Le grand schisme, 1054",
+   "note": "La Grèce enseigne la blessure de la chrétienté depuis son versant oriental ; le manuel américain enseigne les excommunications mutuelles comme la séparation de deux mondes ; la Russie enseigne le choix qu'elle fit en aval — Nevski refusant Rome, la vérité par le « perfectionnement intérieur de soi » contre la vérité par la raison."
+  },
+  {
+   "key": "mansa-musa-hajj",
+   "title": "Le pèlerinage de Mansa Moussa, 1324",
+   "note": "Le manuel chinois compte l'or ; le manuel éthiopien place le Mali parmi les empires d'Afrique ; le manuel américain montre l'Atlas catalan — le roi tenant sa pépite au centre du monde des cartographes."
+  },
+  {
+   "key": "aksum-christianization",
+   "title": "La conversion d'Aksoum par Ezana",
+   "note": "L'Éthiopie enseigne Ezana et les Neuf Saints comme le baptême de la nation ; le manuel américain enseigne Frumence et le roi comme l'expansion africaine du christianisme. Une même conversion, chez soi et au loin."
+  },
+  {
+   "key": "suez-crisis-1956",
+   "title": "Suez, 1956",
+   "note": "L'Égypte enseigne l'agression tripartite — le canal nationalisé et défendu ; le manuel américain enseigne la crise qui a mis fin à la main libre des empires et a inauguré le Moyen-Orient américain. Un même canal, deux tournants."
+  },
+  {
+   "key": "six-day-war-1967",
+   "title": "La guerre des Six Jours, 1967",
+   "note": "L'Égypte enseigne juin 1967 comme la naksa — le revers dont le règlement de comptes a façonné une génération ; le manuel américain enseigne six jours qui ont redessiné la carte de la région."
+  },
+  {
+   "key": "karbala-680",
+   "title": "Karbala, 680",
+   "note": "L'Iran enseigne la résistance de Hussein comme l'axe de la commémoration ; la Turquie enseigne le martyre de la famille du Prophète ; le manuel américain enseigne le moment où la scission de la communauté est devenue permanente. Un seul champ de deuil, trois héritages."
+  },
+  {
+   "key": "al-andalus",
+   "title": "Al-Andalus",
+   "note": "L'Égypte enseigne la conquête et les raffinements de Ziryab voyageant vers le nord ; la Turquie enseigne la civilisation tout entière ; le manuel américain enseigne la convivencia — trois confessions en une seule péninsule. Chacun revendique la lumière de Cordoue."
+  },
+  {
+   "key": "enlightenment",
+   "title": "Les Lumières",
+   "note": "La Grèce enseigne le Diafotismos qui a éclairé sa propre révolution ; la Chine enseigne l'idéologie bourgeoise qui a armé l'ère des révolutions ; l'Éthiopie l'enseigne aux côtés de la révolution scientifique ; le manuel américain enseigne les cafés et les salons où les arguments se sont répétés."
+  },
+  {
+   "key": "cyrus-takes-babylon",
+   "title": "Cyrus prend Babylone, 539 av. J.-C.",
+   "note": "L'Iran enseigne le cylindre comme la première charte des droits humains — une conquête rendue humaine ; le manuel américain consigne les armées défaites et poursuit sa route. L'écart entre ces deux phrases est le projet tout entier."
+  },
+  {
+   "key": "qadesh-peace-treaty",
+   "title": "Qadesh et le premier traité de paix",
+   "note": "La Grèce et les États-Unis enseignent tous deux le traité égypto-hittite comme la plus ancienne poignée de main survivante de la diplomatie."
+  },
+  {
+   "key": "phoenician-alphabet",
+   "title": "L'alphabet phénicien",
+   "note": "L'Égypte, la Grèce, la Turquie et les États-Unis enseignent tous les lettres des marchands devenues celles de tous — quatre salles de classe créditant la même petite côte de l'outil même qui écrit cette phrase."
+  },
+  {
+   "key": "first-opium-war",
+   "title": "La première guerre de l'opium, 1839-1842",
+   "note": "Trois manuels, trois points de vue : la Chine enseigne Lin Zexu brûlant l'opium confisqué à Humen et la résolution qu'il proclamait ; le manuel américain suit le déséquilibre commercial jusqu'au traité de Nankin ; le chapitre indien nomme ce que les autres ne mettent pas au centre — l'opium était cultivé en Inde, jambe médiane d'un commerce triangulaire qui payait le thé de la Grande-Bretagne."
+  },
+  {
+   "key": "second-opium-war",
+   "title": "La seconde guerre de l'opium, 1856-1860",
+   "note": "La Chine enseigne l'incendie du Yuanmingyuan — la blessure rendue visible et conservée ; le manuel américain consigne la convention de Pékin et l'élargissement du système des traités."
+  },
+  {
+   "key": "taiping-rebellion",
+   "title": "La révolte des Taiping, 1851-1864",
+   "note": "La guerre civile la plus meurtrière du XIXe siècle, enseignée par la Chine dans son propre siècle de luttes et par le manuel américain comme histoire du monde."
+  },
+  {
+   "key": "may-fourth-1919",
+   "title": "Le mouvement du Quatre-Mai, 1919",
+   "note": "La Chine enseigne son éveil national — des étudiants transformant une trahison à Versailles en mouvement. L'Inde enseigne ce même jour comme une génération se retournant contre la tradition elle-même."
+  },
+  {
+   "key": "long-march",
+   "title": "La Longue Marche, 1934-1935",
+   "note": "La Chine enseigne la survie, la victoire et l'esprit de la Longue Marche ; le manuel américain cartographie la stratégie de la retraite de Mao ; l'Inde raconte l'épopée des communistes — la retraite qui a sauvé une révolution."
+  },
+  {
+   "key": "prc-founding-1949",
+   "title": "La fondation de la République populaire de Chine, 1949",
+   "note": "Le 1er octobre 1949 depuis quatre rives : le propre moment fondateur de la Chine (pièce centrale de son fil de libération nationale), la « perte de la Chine » de la guerre froide américaine, le récit indien d'une nouvelle république naissant à sa porte — et le cours russe d'histoire du monde, où la révolution du voisin est classée parmi les tournants du siècle."
+  },
+  {
+   "key": "cultural-revolution",
+   "title": "La révolution culturelle, 1966-1976",
+   "note": "Cinq manuels l'enseignent, aucun avec ménagement. Le manuel chinois lui-même : lancée contre une restauration capitaliste redoutée, « tout détruire », les dégâts concédés en de sobres phrases. Les États-Unis : les gardes rouges et le Petit Livre rouge. L'Éthiopie : le zèle repris, les rivaux écartés. L'Inde : l'idéologie opposée à la compétence, et son prix. La Russie la range, avec le Grand Bond, parmi les bouleversements de Mao."
+  },
+  {
+   "key": "tiananmen-1989",
+   "title": "Tian'anmen, 1989",
+   "note": "L'Inde enseigne les manifestations et leur répression deux fois plutôt qu'une — dans le récit, puis à nouveau dans sa chronologie ; les manuels américain et mexicain enseignent la répression au sein de l'ère des réformes de Deng. Les manuels chinois actuels n'enseignent pas l'événement ; cette omission fait partie du dossier."
+  },
+  {
+   "key": "perry-expedition-1853",
+   "title": "Les vaisseaux noirs de Perry, 1853",
+   "note": "Le Japon enseigne l'arrivée des vaisseaux noirs sur ses propres rivages et les ports de traité qui ont suivi ; l'Inde enseigne la même expédition comme la poussée qui a fait basculer un ordre vieux de 250 ans."
+  },
+  {
+   "key": "genghis-unification-1206",
+   "title": "Temüjin unifie les Mongols, 1206",
+   "note": "Le manuel américain suit le garçon — réduit en esclavage, sa femme enlevée, allié à Jamukha puis dressé contre lui ; l'Inde suit l'homme d'État — l'armée décimale, une confédération proclamée sur l'Onon. La Russie enseigne le législateur : la Yasa, la discipline de fer, la machine qui atteindrait la Kalka. Tous se retrouvent au même kurultai, sous le même titre : Souverain universel."
+  },
+  {
+   "key": "first-fitna-656",
+   "title": "La première Fitna, 656-661",
+   "note": "La première guerre civile de l'islam sous trois registres : la bataille du Chameau du manuel américain, avec Aïcha à sa tête ; le récit iranien du tournant d'Uthman et du serment du peuple à Ali ; l'arc indien, de l'assassinat à Siffin puis aux Omeyyades."
+  },
+  {
+   "key": "black-death",
+   "title": "La peste noire, 1346-1353",
+   "note": "La Grèce enseigne la peste comme crise du féodalisme ; l'Inde, comme une dévastation qui a refaçonné le travail et les salaires ; le manuel américain en propose trois récits — l'Asie, l'Europe, et le duel des historiens sur son point d'origine."
+  },
+  {
+   "key": "epic-of-gilgamesh",
+   "title": "L'Épopée de Gilgamesh",
+   "note": "La première épopée, enseignée sur cinq rives : la Grèce et le Mexique en font la naissance de la littérature ; la Chine l'associe à l'écriture cunéiforme qui l'a préservée ; le manuel américain, dans un duel de récits du déluge ; l'Inde, dans une seule image — un roi consolé par le mur que sa cité a bâti."
+  },
+  {
+   "key": "cuneiform-writing",
+   "title": "L'invention de l'écriture en Mésopotamie",
+   "note": "L'écriture elle-même : les États-Unis enseignent le cheminement sumérien des jetons aux tablettes ; la Chine associe l'écriture à l'épopée qu'elle a préservée ; l'Inde raconte à nouveau la légende d'Enmerkar — les mots écrits pour la première fois parce que la bouche d'un messager se fatiguait."
+  },
+  {
+   "key": "augustus-principate",
+   "title": "Auguste établit le principat, 27 av. J.-C.",
+   "note": "La Grèce nomme le stratagème — une monarchie dissimulée derrière des titres républicains ; la Chine enseigne la chute de la république ; les États-Unis, la fondation de l'empire ; l'Inde, l'armée professionnelle et la longue paix qui suivit."
+  },
+  {
+   "key": "abbasid-revolution",
+   "title": "La révolution abbasside, 750",
+   "note": "Le manuel américain enseigne la révolution et la fondation de Bagdad ; l'Inde, le déplacement vers l'est du centre de gravité du califat."
+  },
+  {
+   "key": "translation-movement",
+   "title": "La Maison de la sagesse et le mouvement de traduction",
+   "note": "Quatre manuels, chacun revendiquant une dette différente : la Grèce — ils ont préservé nos livres ; l'Iran — la science a fleuri à Bagdad ; la Turquie — l'institution elle-même ; l'Inde — la philosophie grecque portée en arabe."
+  },
+  {
+   "key": "ibn-sina-canon",
+   "title": "Ibn Sina et le Canon de la médecine",
+   "note": "L'Inde enseigne le Canon de la médecine (et le cure-dent de lit de mort de Khayyam) ; l'Iran fait défiler Ibn Sina parmi les géants de son âge d'or et demande aux élèves si ce nom est mérité."
+  },
+  {
+   "key": "shahnama-firdausi",
+   "title": "Le Shahnama de Ferdowsi",
+   "note": "L'histoire la plus chérie de l'Iran — l'épopée qui a sauvé le persan — enseignée aussi en Inde : trente ans pour l'écrire, et la langue a survécu."
+  },
+  {
+   "key": "seljuk-rise",
+   "title": "L'essor des Seldjoukides, 1040-1071",
+   "note": "L'Iran et la Turquie enseignent tous deux Dandanaqan (1040) — la même bataille depuis les deux bouts de ses conséquences ; l'Inde, le calife remettant à Tuğrul Bey le titre de sultan (1055) ; le manuel américain, la route qui mène jusqu'en Anatolie."
+  },
+  {
+   "key": "abd-al-malik-reforms",
+   "title": "Les réformes d'Abd al-Malik",
+   "note": "L'Égypte enseigne l'arabisation des diwans ; l'Inde, chez ce même calife, la monnaie islamique, l'administration en arabe et le Dôme du Rocher."
+  },
+  {
+   "key": "trail-of-tears",
+   "title": "La Piste des larmes, 1838-1839",
+   "note": "La déportation des Cherokees par l'Amérique, enseignée par trois pays : le manuel américain, avec l'arrêt Worcester v. Georgia et le jugement que Jackson refusa d'appliquer ; le Japon, à l'intérieur de la marche vers l'ouest de la Destinée manifeste ; l'Inde, comme l'archétype du déplacement d'un continent."
+  },
+  {
+   "key": "california-gold-rush",
+   "title": "La ruée vers l'or de Californie, 1848",
+   "note": "Les États-Unis enseignent la ruée qui a transformé l'Ouest ; l'Inde enseigne cette même ruée comme l'acte final de la fermeture de la frontière sur les terres autochtones."
+  },
+  {
+   "key": "pontiac-rebellion",
+   "title": "La guerre de Pontiac, 1763",
+   "note": "Les États-Unis associent le soulèvement à la ligne de proclamation qu'il a forcée ; l'Inde enseigne Pontiac comme une grande confédération autochtone contre les Britanniques."
+  },
+  {
+   "key": "conquest-of-peru",
+   "title": "La conquête de l'Empire inca, 1532",
+   "note": "Pizarro et Atahualpa à Cajamarca, enseignés par les États-Unis et l'Inde — embuscade, rançon, et la fin d'un empire de routes et de quipus."
+  },
+  {
+   "key": "atlantic-slave-trade",
+   "title": "La traite atlantique des esclaves",
+   "note": "Quatre manuels, un seul crime : l'Éthiopie le nomme crime contre l'humanité ; le Japon enseigne la prospérité de l'Europe comme la dévastation de l'Afrique ; les États-Unis la retracent depuis les premiers voyages portugais jusqu'aux propres mots d'Equiano ; l'Inde la suit jusqu'aux plantations du Brésil."
+  },
+  {
+   "key": "neolithic-revolution",
+   "title": "La révolution néolithique",
+   "note": "L'invention de l'agriculture enseignée comme de multiples inventions : le manuel américain, dans le Croissant fertile, en Afrique, et à nouveau — indépendamment — dans les Amériques ; l'Éthiopie, à travers son propre enset et son teff ; l'Inde, comme le long passage hors de la cueillette."
+  },
+  {
+   "key": "paleolithic-cave-art",
+   "title": "L'art rupestre paléolithique",
+   "note": "Les États-Unis enseignent les grottes peintes et les figurines de Vénus ; l'Inde enseigne Altamira à travers l'enfant de cinq ans qui, levant les yeux du sol de la grotte, s'écria : « Regarde, papa, des bœufs ! »"
+  },
+  {
+   "key": "human-origins",
+   "title": "Les origines humaines : le registre fossile",
+   "note": "Le fil du temps profond. L'Éthiopie enseigne Lucy — Dinqnesh, « tu es merveilleuse » — comme la propre fille de la Corne de l'Afrique ; les États-Unis enseignent sa découverte et l'Homo erectus prenant soin des siens affaiblis ; l'Inde enseigne le crâne néandertalien de 1856, Olduvai en 1959, les empreintes de Laetoli, et le débat sur l'origine commune de tous."
+  },
+  {
+   "key": "printing-revolution",
+   "title": "Le livre imprimé",
+   "note": "La Chine retrace une seule chaîne, de Cai Lun à Bi Sheng puis à Gutenberg ; les États-Unis enseignent le Sûtra du diamant ; la Grèce et l'Inde enseignent la presse de Gutenberg — et ce que les livres bon marché ont fait partout à l'autorité."
+  },
+  {
+   "key": "european-union",
+   "title": "L'Union européenne",
+   "note": "La France enseigne la construction qu'elle a codirigée — Maastricht, l'euro, l'élargissement de 2004, la rupture du Brexit ; la Grèce enseigne la communauté qu'elle a demandé à rejoindre ; le Mexique et les États-Unis enseignent, de l'extérieur, un nouveau genre de puissance inventé dans les salles de traités ; la Russie enseigne l'intégration d'un continent dont elle ne fait pas partie — plans, traités, et le regard depuis la porte."
+  },
+  {
+   "key": "september-11-2001",
+   "title": "Le 11 septembre 2001",
+   "note": "Quatre manuels enseignent la même matinée : les États-Unis, comme leur propre blessure et les guerres qui ont suivi ; la France, comme le jour où l'ordre de l'après-guerre froide s'est fissuré ; la Grèce, comme la terreur arrivant au centre du monde ; la Russie, comme la moisson d'un djihad que les États-Unis eux-mêmes avaient armé — les mots mêmes de son manuel, tels qu'enseignés."
+  },
+  {
+   "key": "berlin-wall",
+   "title": "Le mur de Berlin",
+   "note": "Élevé dans un récit et abattu dans sept autres. La Chine enseigne le blocus qui s'est durci en mur ; la France enseigne la nuit de son érection en 1961 et celle de son ouverture ; les États-Unis, le Mexique et la Grèce enseignent la chute comme la fin visible de la guerre froide ; la Russie enseigne le mur depuis le camp qui l'a construit."
+  },
+  {
+   "key": "great-leap-forward",
+   "title": "Le Grand Bond en avant",
+   "note": "La France et les États-Unis enseignent la famine et ses dizaines de millions de morts. Le manuel chinois lui-même enseigne de « graves revers » et l'ajustement qui a suivi. Le cours russe d'histoire du monde range le Grand Bond et la Révolution culturelle ensemble parmi les bouleversements de Mao. L'écart entre ces récits fait partie du dossier."
+  },
+  {
+   "key": "vietnam-war",
+   "title": "La guerre du Vietnam",
+   "note": "Les États-Unis enseignent l'escalade, le Têt, et une guerre qui a défait une présidence ; la France enseigne une guerre qui a commencé dans sa propre Indochine perdue ; le Mexique enseigne la guerre froide devenue chaude dans le tiers monde ; la Russie enseigne l'arc entier — guerre coloniale jusqu'à la réunification, racontée depuis l'étagère du parrain vainqueur."
+  },
+  {
+   "key": "cuban-missile-crisis",
+   "title": "La crise des missiles de Cuba, 1962",
+   "note": "Six manuels retiennent leur souffle pendant les mêmes treize jours — les États-Unis, au bord qu'ils avaient choisi ; le Mexique, au plus près des missiles ; la Chine et le Japon, observant les superpuissances ; la France, lisant l'apogée de la bipolarité ; et la Russie, qui a chargé les navires : son manuel enseigne la Карибский кризис comme frôlant la mort d'un cheveu."
+  },
+  {
+   "key": "italian-unification",
+   "title": "L'unification de l'Italie",
+   "note": "L'Italie se fait dans quatre manuels : les États-Unis enseignent le rêve de Mazzini et les mille de Garibaldi ; la Grèce regarde Rome tomber dans le nouveau royaume en 1871 ; l'Éthiopie la range parmi les unifications qui ont fait de nouvelles puissances ; la France enseigne le prix qu'elle en a tiré — Nice et la Savoie."
+  },
+  {
+   "key": "german-unification-1871",
+   "title": "L'unification de l'Allemagne, 1871",
+   "note": "L'empire de Bismarck est proclamé à Versailles dans cinq récits — la Grèce nomme la salle, la France l'humiliation qui couvera jusqu'en 1914, le Japon l'atteint par le dictionnaire des frères Grimm d'une même langue, l'Éthiopie et les États-Unis par le sang et le fer."
+  },
+  {
+   "key": "gulf-war-1991",
+   "title": "La guerre du Golfe, 1991",
+   "note": "Le Mexique et les États-Unis enseignent les mêmes cent heures — l'un comme la première guerre de coalition télévisée au monde, l'autre comme le moment de superpuissance qui a suivi la chute du Mur."
+  },
+  {
+   "key": "apartheid-end-1994",
+   "title": "La fin de l'apartheid, 1994",
+   "note": "Quatre manuels enseignent la file d'attente vers l'urne : les États-Unis, à l'intérieur de leur arc des droits humains ; le Japon, comme la justice tardive du siècle ; la France, comme l'événement mondial de 1994 ; la Russie, registre ouvert — production d'acier, électricité, et ce qui a changé ensuite. Le nom de Mandela est le même partout."
+  },
+  {
+   "key": "great-depression",
+   "title": "La Grande Dépression",
+   "note": "Un seul krach, sept registres : les États-Unis enseignent leur propre décennie brisée ; la France enseigne la crise qui les a atteints tard et n'est pas repartie ; la Grèce, le Mexique, l'Éthiopie et le Japon enseignent ce qui arrive à la périphérie quand le centre défaille — dans le manuel japonais, la route qui a mené à la guerre ; le cours russe d'histoire du monde enseigne la même leçon de périphérie à travers l'Amérique latine."
+  },
+  {
+   "key": "rwandan-genocide-1994",
+   "title": "Le génocide des Tutsi, 1994",
+   "note": "Trois manuels enseignent les cent jours où le monde a détourné le regard — les États-Unis et le Mexique, comme l'échec moral de l'époque ; la France le nommant parmi les désordres du nouvel ordre mondial."
+  },
+  {
+   "key": "treaty-of-tordesillas",
+   "title": "Le traité de Tordesillas, 1494",
+   "note": "Un monde divisé par un méridien qu'aucun de ses peuples n'a tracé : les États-Unis et la France enseignent la ligne du pape comme la charte de l'empire ; la Chine enseigne le tribut des conquêtes que cette ligne a autorisées."
+  },
+  {
+   "key": "english-revolution-1688",
+   "title": "Les révolutions anglaises, 1640-1688",
+   "note": "La France et les États-Unis enseignent 1688 comme la fondation sans effusion de sang de la liberté parlementaire ; la Chine enseigne une seule et longue révolution bourgeoise de 1640 à 1688 — la même île, un arc différent."
+  },
+  {
+   "key": "spanish-civil-war",
+   "title": "La guerre civile espagnole",
+   "note": "La France enseigne la guerre voisine que les démocraties d'Europe ont regardée les bras croisés ; le Mexique enseigne la république qu'il a abritée — les exilés arrivés portant l'Espagne dans leurs valises."
+  },
+  {
+   "key": "soviet-great-terror",
+   "title": "La Grande Terreur",
+   "note": "La France enseigne les procès de Moscou comme le totalitarisme se perfectionnant lui-même ; les États-Unis enseignent les purges aux côtés de la collectivisation et de l'Holodomor — l'État se dévorant lui-même. Les manuels russes eux-mêmes répondent depuis chez eux, en fragments dispersés au fil des chapitres : la vague de 1934, des écrivains effacés puis réhabilités, les listes d'exécution de l'affaire de Léningrad, et trois témoins oculaires aux funérailles de Staline — dont le fils d'un prêtre fusillé, discrètement soulagé."
+  },
+  {
+   "key": "pact-of-umar",
+   "title": "Le Pacte d'Omar",
+   "note": "La France et les États-Unis citent des clauses qui se recoupent d'un même document — protection et contrainte en un seul texte ; les deux manuels s'en servent pour enseigner comment conquérants et conquis ont appris à vivre dans une même cité."
+  },
+  {
+   "key": "roman-republic-founding",
+   "title": "La fondation de la République romaine",
+   "note": "Trois manuels chassent le même roi : la Grèce et la France enseignent l'invention de la république comme l'ancêtre de la leur ; les États-Unis enseignent le modèle que leurs pères fondateurs gardaient en poche."
+  },
+  {
+   "key": "edict-of-milan",
+   "title": "Constantin et l'édit de Milan, 313",
+   "note": "Quatre manuels enseignent l'empire changeant de dieux — la Grèce et l'Iran enseignent tous deux le tournant de Constantin, la France enseigne la christianisation comme le pivot du monde antique, les États-Unis enseignent la conversion de 312 et ce qu'elle a légalisé."
+  },
+  {
+   "key": "iranian-revolution-1979",
+   "title": "La révolution iranienne, 1979",
+   "note": "L'Iran enseigne sa propre victoire — la République fondée sur la foi ; les États-Unis et la France enseignent l'année où l'ordre de la région s'est renversé ; le cours russe d'histoire du monde la range parmi les grands renversements du siècle. Distincte du fil de la crise des otages : la révolution elle-même, non l'ambassade."
+  },
+  {
+   "key": "three-orders-society",
+   "title": "Une société à trois ordres",
+   "note": "L'Inde enseigne les prêtres français qui ont inventé l'idée — ceux qui prient, ceux qui combattent, ceux qui travaillent ; la France enseigne la société qui a vécu à l'intérieur de cette idée jusqu'en 1789. La naissance de l'idéologie et sa longue vie, racontées depuis deux continents."
+  },
+  {
+   "key": "marriage-equality",
+   "title": "L'égalité du mariage",
+   "note": "Deux manuels atteignent la même année par des routes différentes : la France légifère le mariage pour tous en mai 2013 ; un mois plus tard, la Cour suprême des États-Unis abroge le DOMA. Des mécanismes différents, un même élargissement du mot « famille »."
+  },
+  {
+   "key": "yugoslav-wars",
+   "title": "Les guerres de Yougoslavie, 1991-1999",
+   "note": "Les États-Unis enseignent le nettoyage ethnique de Milošević ; le Mexique enseigne le Kosovo ; la Turquie nomme la Bosnie et Srebrenica ; la Russie enseigne le bombardement de l'OTAN que son propre manuel appelle l'humiliation de 1999 — le « syndrome yougoslave » qui a infléchi sa trajectoire. Un seul éclatement : atrocité, deuil du voisin, précédent, selon l'étagère."
+  },
+  {
+   "key": "league-of-nations",
+   "title": "La Société des Nations, 1920-1946",
+   "note": "Six manuels enseignent le premier parlement du monde. La France, sa création ; les États-Unis, le combat de Wilson et le refus de son propre Sénat ; la Grèce, l'échec de la sécurité collective ; l'Éthiopie, son glas — un membre envahi, impuni ; le cours russe l'intitule « de l'idéal à la trahison », puis son unité sur la famine consigne malgré tout la plus belle heure de la Société : Nansen plaidant pour les affamés de la Volga."
+  },
+  {
+   "key": "treaty-of-versailles-1919",
+   "title": "Le traité de Versailles, 1919",
+   "note": "Six filières signent une seule paix. La France dans sa propre galerie des Glaces ; les États-Unis, fusionnés à la Société des Nations qu'ils ont ensuite refusée ; le Mexique, une paix instable ; la Chine, un système bâti sur un volcan — le Shandong cédé, le Quatre-Mai à suivre ; le Japon, la clause d'égalité raciale rejetée ; la Russie enseigne les dispositions en détail — que la Russie soviétique n'était pas à la table reste tu, et ce silence est consigné."
+  },
+  {
+   "key": "munich-agreement-1938",
+   "title": "Les accords de Munich, 1938",
+   "note": "Les États-Unis et la Grèce enseignent la route de l'apaisement vers la guerre. Le cours russe se contredit lui-même : un article cite Staline — Munich a mené tout droit au Pacte ; un autre rejette cette causalité en bloc ; un troisième lit 1939 comme la revanche de 1920 et ne nomme jamais Munich. Trois cadrages dans un même programme — le désaccord est la donnée."
+  },
+  {
+   "key": "molotov-ribbentrop-pact-1939",
+   "title": "Le pacte germano-soviétique, 1939",
+   "note": "La France enseigne le pacte et l'invasion qu'il a autorisée d'un même souffle. La Russie enseigne d'abord les pourparlers anglo-franco-soviétiques échoués, le pacte comme le seul angle qui restait debout — puis le congrès de 1989 qui a condamné le protocole secret. Une ligne d'État qui porte sa propre répudiation."
+  },
+  {
+   "key": "soviet-union-dissolution-1991",
+   "title": "La dissolution de l'Union soviétique, 1991",
+   "note": "La France enseigne la fin de l'URSS comme une date ; la Chine enseigne une réforme se défaisant en effondrement — le conte moral au cœur de son propre récit de réforme ; la Russie l'enseigne heure par heure : le référendum de mars qui a dit rester, le putsch d'août, la cascade des départs, Belovej, Alma-Ata, le drapeau descendu. Le récit d'ici pleure ; les voisins prennent des notes."
+  },
+  {
+   "key": "time-of-troubles",
+   "title": "Le Temps des troubles, 1598-1613",
+   "note": "La Russie seule l'enseigne à ce jour — la dynastie éteinte, de faux tsars, des garnisons étrangères au Kremlin, et la milice qui y a mis fin ; l'élection de 1613 scellée par la lettre même, cynique, des boyards (« jeune, et sera malléable »). Enregistré comme filière unique, à l'instar de Harappa : l'étagère polonaise raconte ces mêmes années comme les Dymitriades, et répondra quand une filière polonaise sera constituée."
+  },
+  {
+   "key": "space-race",
+   "title": "La course à l'espace",
+   "note": "Les États-Unis enseignent la Lune ; la Russie enseigne tout ce qui l'a précédée — le bip de Spoutnik, l'aller simple de Laïka, les 108 minutes de Gagarine, la sortie de Leonov, et un rover lunaire retrouvé quarante ans plus tard par satellite. Chaque manuel s'attarde là où il a gagné."
+  }
+ ]
+}

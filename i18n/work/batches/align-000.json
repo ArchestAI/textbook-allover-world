@@ -1,0 +1,695 @@
+{
+ "kind": "align",
+ "keys": [
+  {
+   "key": "wwii",
+   "title": "World War II",
+   "note": "The hardest shared event. Japan teaches defeat and the bomb; Greece teaches 'Ohi' and famine; Mexico teaches a proud small squadron. Same war, three almost non-overlapping chapters. China's books add a fourth frame — and an Asia-first clock: 7 July 1937 is named as the war's outbreak in Asia, years before Europe's 1939."
+  },
+  {
+   "key": "fall-of-constantinople",
+   "title": "Fall of Constantinople, 1453",
+   "note": "Greece: catastrophe and martyrdom. Turkey: glorious founding conquest — one day, two opposite holy days. Japan teaches 'a city of many names'; Iran marks the close of Europe's Middle Ages. Russia teaches the aftermath as inheritance: a Palaiologina niece carried to Moscow, and with her the eagle. Five tellings."
+  },
+  {
+   "key": "conquest-of-mexico",
+   "title": "Conquest of the Aztec Empire, 1519–21",
+   "note": "Mexico: catastrophe + birth of mestizo nation, Cuauhtémoc the hero. The Spanish telling — an expansion narrative — will join when Spain's textbooks are extracted."
+  },
+  {
+   "key": "harappan-civilisation",
+   "title": "The Harappan / Indus Valley Civilisation",
+   "note": "India teaches it as the opening of national history (NCERT Theme One) — a civilisation of builders with no named kings. Future alignment: Pakistan teaches the same cities as ITS origin; Iraqi/Gulf books know it from the Mesopotamian shore as Meluhha."
+  },
+  {
+   "key": "honored-sacrifice",
+   "title": "Honored death in obedience to duty",
+   "note": "Thermopylae (GR, 480 BCE) · Socrates and the hemlock (GR, 399 BCE) · the 47 rōnin (JP, 1703) · the Niños Héroes (MX, 1847). Three continents, twenty-two centuries, one lesson: there are things worth more than living."
+  },
+  {
+   "key": "national-liberation",
+   "title": "Rising against a foreign ruler, led by martyrs",
+   "note": "Greece 1821 and Mexico 1810 — one decade apart, same arc: priests/captains who die before the victory, women in the founding story, liberation as the national birthday."
+  },
+  {
+   "key": "cyprus-divide",
+   "title": "Cyprus, 1571–1974: conquest, division, and 1974",
+   "note": "Turkey's Tarih 10 teaches 1571 as protective conquest and 1974 as the 'Peace Operation' that secured Turkish Cypriots' right to live; Greece's Γ΄ Λυκείου teaches the same 1974 as invasion and national wound. One island, two living griefs — shown side by side, not adjudicated."
+  },
+  {
+   "key": "wwi",
+   "title": "World War I",
+   "note": "Greece teaches outbreak-enthusiasm turning to ten million dead; Ethiopia a distant war that redrew Africa; Turkey enters through Çanakkale (see honored-sacrifice). The war that ended four empires, taught from three distances."
+  },
+  {
+   "key": "french-revolution",
+   "title": "The French Revolution & Napoleon",
+   "note": "Ethiopia teaches it as the world's turn toward rights; Turkey as the source of the nationalism that would unmake the Ottoman world — the same storm, blessing and threat."
+  },
+  {
+   "key": "industrial-revolution",
+   "title": "The Industrial Revolution",
+   "note": "Greece, Turkey and Ethiopia each teach Britain's machines as the moment the world's power balance tipped — none of the three was at the controls."
+  },
+  {
+   "key": "cold-war",
+   "title": "The Cold War",
+   "note": "Greece teaches it from inside (Truman Doctrine aimed at Greece itself); Ethiopia from the middle (a superpower chessboard that armed the Horn). Berlin's wall falls in both books."
+  },
+  {
+   "key": "balkan-wars",
+   "title": "The Balkan Wars, 1912–13",
+   "note": "Greece: territory doubled, Thessaloniki won. Turkey: catastrophe and the muhacir columns of Muslim refugees. One war, one grief mirrored — the uprooted spirit on both sides."
+  },
+  {
+   "key": "young-turk-revolution",
+   "title": "The Young Turk Revolution, 1908",
+   "note": "Turkey teaches the Second Constitutional Era as reform reclaimed; Greece teaches its impact on Hellenism in the empire. The same hope, read from inside and outside."
+  },
+  {
+   "key": "atomic-bombings",
+   "title": "Hiroshima and Nagasaki, 1945",
+   "note": "Nine countries pause at the same moment: Greece, Turkey, Ethiopia, Mexico, India and France teach the bomb from afar; Japan's own telling — defeat, Hiroshima and Nagasaki, and what was rebuilt from it; the country that dropped it gives its page to the survivors; and Russia's world-history course teaches a demonstration aimed less at Japan than at Moscow — and prints a sixteen-year-old survivor's testimony beside the claim. The same fire, seen from nine distances."
+  },
+  {
+   "key": "crusades",
+   "title": "The Crusades",
+   "note": "Turkey teaches the Haçlı Seferleri as waves broken against Anatolia; Ethiopia's world-history teaches them among the medieval encounters of faiths."
+  },
+  {
+   "key": "greek-1821",
+   "title": "The Greek War of Independence, 1821",
+   "note": "Greece teaches its birth through martyrs (Chios, Messolonghi); Turkey teaches the same years as the 'Yunan isyanı' — a rebellion that dismembered an order. A nation's birthday and a neighbor's wound, side by side."
+  },
+  {
+   "key": "greco-persian-wars",
+   "title": "The Greco-Persian Wars, 499–449 BCE",
+   "note": "Greece teaches Thermopylae and Salamis as the birth of freedom's defense; Iran's textbooks teach the Achaemenid world the Greeks were resisting — the empire as order, not menace. The founding story of 'East vs West', finally told from both shores — Greece's Delian-League arc beside Iran's 'Wars of Iran and Greece' (494–479 by the book's own timeline)."
+  },
+  {
+   "key": "rise-of-islam",
+   "title": "The rise of Islam, 7th century",
+   "note": "Five tellings: Turkey teaches the Prophet's Mecca and Medina from inside the faith; Ethiopia teaches the FIRST hijra — refuge with the Christian king of Aksum, taught with pride as Ethiopian hospitality; Japan's world-history teaches the expansion and jizya; Iran teaches the revelation, Medina, Mecca and Ghadir — and then the conquest that reached Iran itself, with its peace treaties. Origin, refuge, neighbor, observer, and the converted."
+  },
+  {
+   "key": "mongol-invasions",
+   "title": "The Mongol invasions and conquests, 1206–1405",
+   "note": "Iran teaches the catastrophe and the long recovery; Turkey teaches Köse Dağ 1243 breaking Seljuk Anatolia; Japan's national history teaches 元寇 as the trial that strained the samurai order — while Japan's own world-history course teaches the same Mongols as builders of a connected Eurasia. In China's books the conquests resolve into the Yuan — a legitimate dynasty of the continuous story. And Russia teaches the yoke: Kalka, Ryazan's ashes, two and a half centuries of tribute, ended standing on the Ugra. Wound, web, inheritance — and yoke."
+  },
+  {
+   "key": "chaldiran-1514",
+   "title": "The Battle of Chaldiran, 1514",
+   "note": "Turkey's Tarih 10 teaches unification secured; Iran's Tarikh 2 teaches a defeat examined through two contrasting primary sources (critical-eye). One battlefield, opposite lessons — the Ottoman–Safavid mirror of 1453."
+  },
+  {
+   "key": "renaissance",
+   "title": "The Renaissance",
+   "note": "Greece teaches it as the contribution of Greek scholars carrying manuscripts west — parentage claimed; Iran observes Europe's turn from outside; Japan pairs it with the Reformation in a single lesson. The rebirth, and who gets credit for the birth."
+  },
+  {
+   "key": "protestant-reformation",
+   "title": "The Protestant Reformation",
+   "note": "Greece teaches Luther from the 95 Theses to Augsburg; Iran's world-history frames the fracture of Christendom; Japan compresses Renaissance-and-Reformation into Europe's double transformation."
+  },
+  {
+   "key": "russian-revolution",
+   "title": "The Russian Revolution, 1917–1922",
+   "note": "Eight lanes teach the same 1917 from outside: Russia's neighbors (Iran, Turkey's era chapters), the far shores (Mexico, Ethiopia, Japan, Greece), China's origin-story telling, and the US books' war-weariness telling. The corpus's most-taught modern revolution, now answered from home: Russia's own books carry February's crowd-and-garrison collapse of the monarchy through October and the 1918–1922 civil war."
+  },
+  {
+   "key": "fall-of-western-rome",
+   "title": "The Fall of the Western Roman Empire, 476",
+   "note": "Greece teaches endurance — the East continues when the West ends; Japan teaches the birth of Western Europe out of the fall; Iran narrates a third party's collapse, analytically. An ending that is, in two books, a beginning."
+  },
+  {
+   "key": "iranian-constitutional-revolution",
+   "title": "The Iranian Constitutional Revolution, 1905–1911",
+   "note": "Iran teaches Mashruteh as its own arc of awakening — protests, a parliament won, bombarded, and won back, with martyrs on both sides of the constitutional question. Kin to the Young Turk Revolution of 1908; Russia's 1905 still pending; China's 1911 landed — see xinhai-1911."
+  },
+  {
+   "key": "iran-iraq-war",
+   "title": "The Iran–Iraq War, 1980–1988",
+   "note": "Iran teaches the Sacred Defense: Khorramshahr's liberation as a national festival, Resolution 598 accepted as the chalice endured. Partner pending: an Iraqi lane teaching the same eight years."
+  },
+  {
+   "key": "resource-sovereignty",
+   "title": "Taking back the land's wealth from foreign hands",
+   "note": "Mexico 1938: Cárdenas and the expropiación petrolera. Iran 1951: Mosaddegh and melli shodan-e naft, defended at 30 Tir. Egypt 1956: Nasser nationalizes the Canal and the Tripartite Aggression breaks against it. Three continents, one reclaimed patrimony, the same sovereign pride."
+  },
+  {
+   "key": "ancient-egypt-civilization",
+   "title": "Ancient Egypt: the Nile civilization",
+   "note": "The Nile civilization taught by itself and its neighbors: Egypt's own builders' pride; Greece measuring the pyramids in awe; Ethiopia teaching the Nile as fed from its own highlands; Iran filing pharaonic Egypt among the ancient world's great orders. Four shores of one river of memory."
+  },
+  {
+   "key": "saqifa-succession",
+   "title": "Saqifa, 632: the succession",
+   "note": "The day after the Prophet: Egypt teaches Saqifa as the community's unanimous constitutional founding; Iran teaches the same afternoon through Tabari — Ali washing the Prophet's body while the caliphate is settled elsewhere — and leaves students to judge. One succession, two doctrines of legitimacy."
+  },
+  {
+   "key": "conquest-of-mecca-630",
+   "title": "The Conquest of Mecca, 630",
+   "note": "The bloodless return, and both books keep the same center — 'Go, for you are free.' Egypt teaches the amnesty as mercy in victory; Iran teaches a city taken peacefully, its persecutors forgiven."
+  },
+  {
+   "key": "constitution-of-medina",
+   "title": "The Constitution of Medina",
+   "note": "A written pact making one community of believers, Jews and tribes: Egypt teaches pluralist coexistence under law; Iran teaches the covenant as the young community's founding order."
+  },
+  {
+   "key": "code-of-hammurabi",
+   "title": "The Code of Hammurabi",
+   "note": "The stele of laws reaches both books: Egypt teaches the 282 articles received from the god of justice; Iran calls it the world's first document of legislation. Neither country is Babylon; both claim the lesson."
+  },
+  {
+   "key": "sargon-akkad",
+   "title": "Sargon of Akkad: the first empire",
+   "note": "The first empire-builder, taught in Cairo and Tehran alike as the moment scattered cities first became an empire — both lanes reach for the same spirit: unification."
+  },
+  {
+   "key": "periclean-golden-age",
+   "title": "Periclean Athens",
+   "note": "Athens' golden age, taught by Greece as its own peak — and by Egypt with a bulleted verdict Greece never draws: a democracy of citizens only, not slaves, foreigners or women. The same marble, two mirrors."
+  },
+  {
+   "key": "library-of-alexandria",
+   "title": "The Library of Alexandria",
+   "note": "The Museum and Library: Greece teaches the Hellenistic lighthouse of knowledge; Egypt teaches its own soil's gift to science. Both, independently, tag the same spirit: knowledge-quest."
+  },
+  {
+   "key": "urabi-revolt",
+   "title": "The Urabi Revolt, 1881–82",
+   "note": "Egypt's rising and its crushing at Tel el-Kebir, taught at home as the revolt that ended in occupation; taught in Ethiopia — exile to Ceylon, Nasser-era rehabilitation — as a fuller arc than Egypt's own chapter completes."
+  },
+  {
+   "key": "nakba-1948",
+   "title": "1948: the Palestine War and the Nakba",
+   "note": "The 1948 war from three shelves: Egypt teaches the loss of the homeland with the armies' failures counted; Iran teaches the Nakba as dispossession remembered; Russia teaches the founding it armed — Czechoslovak rifles by Stalin's leave, Golda Meir's testimony, and the swift estrangement after. Neither wound nor alliance is Palestine's own telling."
+  },
+  {
+   "key": "october-war-1973",
+   "title": "The October War, 1973",
+   "note": "Egypt's crossing, taught as the redemption of 1967 — heroism and sacrifice; Ethiopia's world history files the same days as the Yom Kippur War that shook the world's oil and order; Russia teaches the embargo that followed — oil as the third world's lever."
+  },
+  {
+   "key": "gandhi-non-cooperation",
+   "title": "Gandhi's Non-cooperation Movement",
+   "note": "India teaches its own painful arc — Chauri Chaura and the movement called off, Hindu-Muslim unity won and lost; China teaches three phases of tactical persistence, 1920–42. Neither telling contains the other's center."
+  },
+  {
+   "key": "mexican-constitution-1917",
+   "title": "Mexico's 1917 Constitution",
+   "note": "Mexico teaches a social charter born of its Revolution — land, labor, faith, all three reforms co-equal; China isolates Article 27, the clause that took the subsoil back. One document, two lessons."
+  },
+  {
+   "key": "korean-war",
+   "title": "The Korean War, 1950–53",
+   "note": "Five books, five distances: China teaches 抗美援朝 with Yang Gensi's sacrifice; the US teaches the war it fought to a stalemate at the 38th parallel; Japan teaches the war next door that revived its own economy; Mexico files it in the far-off Cold War. Russia's world-history course adds one detail the others don't carry: Mao's own son, a Soviet-trained officer, killed by an American air raid — and the father's reported words."
+  },
+  {
+   "key": "silk-road",
+   "title": "The Silk Road",
+   "note": "The road told from three shores: Iran's Parthians open it, Greece maps the web between China and the Mediterranean, and China sends Zhang Qian west to 'cut through the void'."
+  },
+  {
+   "key": "alexander-conquests",
+   "title": "Alexander and the Hellenistic Age",
+   "note": "Greece teaches the ecumenical campaign; Iran teaches Persepolis burning and an empire's fall; China teaches Greek culture carried east on the roads conquest opened; Egypt keeps the city that bears his name."
+  },
+  {
+   "key": "columbian-exchange",
+   "title": "1492 and the Columbian Exchange",
+   "note": "Mexico teaches the ships arriving; China teaches what crossed after them — crops, silver, people. The encounter from the shore, and from the ledger."
+  },
+  {
+   "key": "meiji-restoration",
+   "title": "The Meiji Restoration",
+   "note": "Japan teaches its own remaking — prefectures, conscription, a constitution; China files Meiji among capitalism's expansions, with a warning of the militarism it would bring."
+  },
+  {
+   "key": "bandung-non-aligned",
+   "title": "Bandung and the Non-Aligned World",
+   "note": "China teaches Zhou's Five Principles and the Bandung breakthrough as its own diplomacy's coming-of-age; Greece teaches the movement of nations that chose neither bloc; Russia teaches Nehru's doctrine as the third way between its bloc and the other. The third way, from a maker, a watcher, and a suitor."
+  },
+  {
+   "key": "xinhai-1911",
+   "title": "The Xinhai Revolution, 1911",
+   "note": "Asia's first republic, taught by China as the end of two thousand years of monarchy. Kin to Iran's Mashruteh and the Young Turks — the constitutional wave's eastern crest; partners pending."
+  },
+  {
+   "key": "american-revolution",
+   "title": "The American Revolution, 1775–83",
+   "note": "Thirteen colonies throw off an empire. The US teaches its founding epic — Common Sense, the Declaration, Yorktown; China teaches the same war as the first of the era's great bourgeois revolutions, a chapter in liberty's worldwide spread."
+  },
+  {
+   "key": "american-civil-war",
+   "title": "The American Civil War, 1861–65",
+   "note": "The union broken and remade. The US teaches four years of inner war — Fort Sumter to Appomattox, emancipation at the center; China teaches Lincoln and the war that ended slavery as a hinge of the 19th century."
+  },
+  {
+   "key": "mexican-american-war",
+   "title": "The U.S.–Mexican War, 1846–48",
+   "note": "The war that moved the border. Mexico teaches the loss — Texas, then half the national territory; the US teaches Manifest Destiny fulfilled, and a war its own writers questioned. One border, two memories of how it got there."
+  },
+  {
+   "key": "spanish-american-war-1898",
+   "title": "The Spanish–American War, 1898",
+   "note": "1898 from two shores of the same hemisphere: the US teaches empire's debut — Cuba, the Philippines, a world power emerging; Mexico teaches a premeditated seizure with the Monroe Doctrine as pretext."
+  },
+  {
+   "key": "boxer-rebellion-1900",
+   "title": "The Boxer Rebellion and the Eight-Nation intervention, 1900",
+   "note": "China teaches the protocol that followed — the indemnity of 450 million taels, a capital garrisoned; the US teaches the Open Door held ajar. The indemnity is absent from the American telling; the omission speaks."
+  },
+  {
+   "key": "us-civil-rights-movement",
+   "title": "The American civil-rights movement",
+   "note": "Montgomery to the Voting Rights Act. The US teaches its own reckoning — Brown, the boycott, the March on Washington; China teaches the same movement from outside, as struggle inside the capitalist world. The same marches, two lessons."
+  },
+  {
+   "key": "iran-hostage-crisis-1979",
+   "title": "The Tehran embassy crisis, 1979–81",
+   "note": "The same doors, two sides: Iran teaches the taking of the 'den of espionage', a revolution defending itself; the US teaches 444 days that ended a presidency."
+  },
+  {
+   "key": "camp-david-accords-1978",
+   "title": "Camp David, 1978–79",
+   "note": "Egypt teaches the peace that recovered Sinai — and what it cost in the Arab world; the US teaches the mediation triumph of an embattled presidency. The same handshake, weighed differently."
+  },
+  {
+   "key": "iran-1953-coup",
+   "title": "The 1953 coup in Iran",
+   "note": "Iran teaches 28 Mordad as a defining national trauma — oil nationalized, then a government overthrown; the US world-history book names the CIA as the coup's author in one unhedged sentence. The registry's oldest pending pair, closed."
+  },
+  {
+   "key": "armenian-genocide-1915",
+   "title": "The Armenian Genocide, 1915",
+   "note": "The US book opens its Great-War chapter with a survivor's account and teaches denial as continuing violence; Mexico's book records it among the century's crimes. Two distant classrooms, the same missing million and a half."
+  },
+  {
+   "key": "balfour-declaration-1917",
+   "title": "The Balfour Declaration, 1917",
+   "note": "Egypt teaches the promise as the seed of the wound its later chapters carry; the US book teaches conflicting British promises converging on one land."
+  },
+  {
+   "key": "sykes-picot-1916",
+   "title": "Sykes–Picot, 1916",
+   "note": "Egypt teaches the secret partition by name; the US book folds it into the Arab Revolt's betrayal. The map drawn in private, taught in public."
+  },
+  {
+   "key": "salt-march-1930",
+   "title": "The Salt March, 1930",
+   "note": "India teaches the walk to Dandi from inside — salt as sovereignty; the US world-history book teaches it as the century's proof that nonviolence can be a weapon."
+  },
+  {
+   "key": "holocaust",
+   "title": "The Holocaust",
+   "note": "Greece teaches Thessaloniki's lost community by name; Mexico teaches the crime from afar; the US book teaches the machinery — Einsatzgruppen, Wannsee, the camps. Three classrooms circling the same darkness."
+  },
+  {
+   "key": "zheng-he-voyages",
+   "title": "Zheng He's voyages, 1405–1433",
+   "note": "China teaches the treasure fleets with Liang Qichao's lament — greatness that sailed and was recalled; the US book teaches them as larger and earlier than Europe's age of exploration, protecting Malacca's trade."
+  },
+  {
+   "key": "battle-of-adwa-1896",
+   "title": "The Battle of Adwa, 1896",
+   "note": "Ethiopia teaches its victory in four separate events — the one successful African resistance to the Scramble; the US book teaches it as the exception that proved conquest resistible."
+  },
+  {
+   "key": "battle-of-manzikert-1071",
+   "title": "Manzikert / Malazgirt, 1071",
+   "note": "Turkey teaches the gate through which the nation entered Anatolia; Greece teaches the afternoon Byzantium began to bleed; the US book teaches the battle that called forth the Crusades. One field, three verdicts."
+  },
+  {
+   "key": "fatimid-caliphate",
+   "title": "The Fatimid Caliphate",
+   "note": "Egypt teaches Cairo's founding and al-Azhar as its own golden thread — women in politics included; Iran teaches the Shi'i caliphate that built a rival capital; the US book teaches the fragmenting of the caliphal world."
+  },
+  {
+   "key": "mexican-independence-war",
+   "title": "Mexico's War of Independence, 1810–1821",
+   "note": "Mexico teaches the Grito and the Sentimientos as the nation's birth cry; the US world-history book teaches Hidalgo's uprising and Iturbide's compromise as one wave of the Atlantic revolutions."
+  },
+  {
+   "key": "communist-manifesto",
+   "title": "The Communist Manifesto, 1848",
+   "note": "China teaches the pamphlet as origin story — history's verdict already delivered; the US book teaches it as contested theory beside its critics. The same forty pages, two futures."
+  },
+  {
+   "key": "great-schism-1054",
+   "title": "The Great Schism, 1054",
+   "note": "Greece teaches the wound in Christendom from the eastern side of it; the US book teaches the mutual excommunications as the parting of two worlds; Russia teaches the choice it made downstream — Nevsky refusing Rome, truth by 'inner self-perfection' against truth by reason."
+  },
+  {
+   "key": "mansa-musa-hajj",
+   "title": "Mansa Musa's pilgrimage, 1324",
+   "note": "China's book counts the gold; Ethiopia's places Mali among Africa's empires; the US book shows the Catalan Atlas — the king holding his nugget at the center of the mapmakers' world."
+  },
+  {
+   "key": "aksum-christianization",
+   "title": "Ezana's conversion of Aksum",
+   "note": "Ethiopia teaches Ezana and the Nine Saints as the nation's baptism; the US book teaches Frumentius and the king as Christianity's African expansion. The same conversion, home and away."
+  },
+  {
+   "key": "suez-crisis-1956",
+   "title": "Suez, 1956",
+   "note": "Egypt teaches the tripartite aggression — the canal nationalized and defended; the US book teaches the crisis that ended empires' free hand and began America's Middle East. The same canal, two turning points."
+  },
+  {
+   "key": "six-day-war-1967",
+   "title": "The Six-Day War, 1967",
+   "note": "Egypt teaches June 1967 as the naksa — the setback whose reckoning shaped a generation; the US book teaches six days that redrew the region's map."
+  },
+  {
+   "key": "karbala-680",
+   "title": "Karbala, 680",
+   "note": "Iran teaches Hussein's stand as the axis of remembrance; Turkey teaches the martyrdom of the Prophet's kin; the US book teaches the moment the community's split became permanent. One field of grief, three inheritances."
+  },
+  {
+   "key": "al-andalus",
+   "title": "Al-Andalus",
+   "note": "Egypt teaches the conquest and Ziryab's refinements traveling north; Turkey teaches the civilization entire; the US book teaches convivencia — three faiths in one peninsula. Everyone claims the light of Córdoba."
+  },
+  {
+   "key": "enlightenment",
+   "title": "The Enlightenment",
+   "note": "Greece teaches the Diafotismos that lit its own revolution; China teaches the bourgeois ideology that armed the age of revolutions; Ethiopia teaches it beside the scientific revolution; the US book teaches the coffeehouses and salons where the arguments were rehearsed."
+  },
+  {
+   "key": "cyrus-takes-babylon",
+   "title": "Cyrus takes Babylon, 539 BCE",
+   "note": "Iran teaches the cylinder as the first charter of human rights — conquest made humane; the US book records the armies defeated and moves on. The gap between those two sentences is the whole project."
+  },
+  {
+   "key": "qadesh-peace-treaty",
+   "title": "Qadesh and the first peace treaty",
+   "note": "Greece and the US both teach the Egyptian–Hittite treaty as diplomacy's oldest surviving handshake."
+  },
+  {
+   "key": "phoenician-alphabet",
+   "title": "The Phoenician alphabet",
+   "note": "Egypt, Greece, Turkey, and the US all teach the merchants' letters that became everyone's — four classrooms crediting the same small coast with the tool this sentence is written in."
+  },
+  {
+   "key": "first-opium-war",
+   "title": "First Opium War, 1839-42",
+   "note": "Three books, three vantage points: China teaches Lin Zexu burning the confiscated opium at Humen and the resolve it declared; the US book follows the trade imbalance to the Treaty of Nanjing; India's chapter names what the others don't center — the opium was grown in India, middle leg of a triangular trade that paid for Britain's tea."
+  },
+  {
+   "key": "second-opium-war",
+   "title": "Second Opium War, 1856-60",
+   "note": "China teaches the burning of the Yuanmingyuan — the wound made visible and kept; the US book records the Convention of Beijing and the treaty system widening."
+  },
+  {
+   "key": "taiping-rebellion",
+   "title": "Taiping Rebellion, 1851-64",
+   "note": "The deadliest civil war of the nineteenth century, taught by China inside its century of struggle and by the US book as world history."
+  },
+  {
+   "key": "may-fourth-1919",
+   "title": "May Fourth Movement, 1919",
+   "note": "China teaches its national awakening — students turning a betrayal at Versailles into a movement. India teaches the same day as a generation turning against tradition itself."
+  },
+  {
+   "key": "long-march",
+   "title": "The Long March, 1934-35",
+   "note": "China teaches survival, victory, and the Long March spirit; the US book maps the strategy of Mao's retreat; India tells the communists' epic — the retreat that saved a revolution."
+  },
+  {
+   "key": "prc-founding-1949",
+   "title": "Founding of the People's Republic of China, 1949",
+   "note": "1 October 1949 from four shores: China's own founding moment (the centerpiece of its national-liberation thread), the US book's Cold-War 'loss of China', India's account of a new republic rising next door — and Russia's world-history course, where the neighbor's revolution is filed among the century's turnings."
+  },
+  {
+   "key": "cultural-revolution",
+   "title": "The Cultural Revolution, 1966-76",
+   "note": "Five books teach it, none gently. China's own: launched against a feared capitalist restoration, 'smash everything', the damage conceded in spare sentences. The US: Red Guards and the Little Red Book. Ethiopia: zeal recaptured, rivals removed. India: ideology set against expertise, and the price. Russia files it, with the Great Leap, among Mao's upheavals."
+  },
+  {
+   "key": "tiananmen-1989",
+   "title": "Tiananmen Square, 1989",
+   "note": "India teaches the protests and their suppression twice over — in narrative and again in its timeline; the US and Mexican books teach the crackdown inside Deng's reform era. China's current textbooks do not teach the event; the omission is part of the record."
+  },
+  {
+   "key": "perry-expedition-1853",
+   "title": "Perry's black ships, 1853",
+   "note": "Japan teaches the black ships arriving at its own shore and the treaty ports that followed; India teaches the same expedition as the shove that toppled a 250-year order."
+  },
+  {
+   "key": "genghis-unification-1206",
+   "title": "Temujin unites the Mongols, 1206",
+   "note": "The US book follows the boy — enslaved, his wife stolen, sworn to Jamukha and then against him; India follows the statesman — the decimal army, a confederation proclaimed at the Onon. Russia teaches the lawgiver: the Yasa, iron discipline, the machine that would reach the Kalka. All end at the same kurultai, with the same title: Universal Ruler."
+  },
+  {
+   "key": "first-fitna-656",
+   "title": "The First Fitna, 656-661",
+   "note": "Islam's first civil war in three registers: the US book's Battle of the Camel with Aisha leading; Iran's account of Uthman's turning and the people's oath to Ali; India's arc from assassination through Siffin to the Umayyads."
+  },
+  {
+   "key": "black-death",
+   "title": "The Black Death, 1346-53",
+   "note": "Greece teaches the plague as feudalism's crisis; India as devastation that remade labour and wages; the US book gives it three tellings — Asia, Europe, and the historians' duel over where it began."
+  },
+  {
+   "key": "epic-of-gilgamesh",
+   "title": "The Epic of Gilgamesh",
+   "note": "The first epic, taught on five shores: Greece and Mexico as the birth of literature; China alongside the cuneiform that carried it; the US in a duel of flood stories; India in a single image — a king consoled by the wall his city built."
+  },
+  {
+   "key": "cuneiform-writing",
+   "title": "The invention of writing in Mesopotamia",
+   "note": "Writing itself: the US teaches Sumer's path from tokens to tablets; China pairs the script with the epic it preserved; India retells the legend of Enmerkar — words first written because a messenger's mouth grew weary."
+  },
+  {
+   "key": "augustus-principate",
+   "title": "Augustus establishes the Principate, 27 BCE",
+   "note": "Greece names the trick — monarchy concealed behind republican titles; China teaches the republic's fall; the US the empire's founding; India the professional army and the long peace that followed."
+  },
+  {
+   "key": "abbasid-revolution",
+   "title": "The Abbasid Revolution, 750",
+   "note": "The US book teaches the revolution and the founding of Baghdad; India the caliphate's centre of gravity shifting east."
+  },
+  {
+   "key": "translation-movement",
+   "title": "The House of Wisdom and the translation movement",
+   "note": "Four books, each claiming a different debt: Greece — they preserved our books; Iran — science flowered in Baghdad; Turkey — the institution itself; India — Greek philosophy carried into Arabic."
+  },
+  {
+   "key": "ibn-sina-canon",
+   "title": "Ibn Sina and the Canon of Medicine",
+   "note": "India teaches the Canon of Medicine (and Khayyam's deathbed toothpick); Iran parades Ibn Sina among the giants of its golden age and asks students whether the name is deserved."
+  },
+  {
+   "key": "shahnama-firdausi",
+   "title": "Firdausi's Shahnama",
+   "note": "Iran's most cherished story — the epic that saved Persian — taught also in India: thirty years to write, and the language lived."
+  },
+  {
+   "key": "seljuk-rise",
+   "title": "The rise of the Seljuks, 1040-1071",
+   "note": "Iran and Turkey both teach Dandanqan (1040) — the same battle from opposite ends of its consequence; India the caliph handing Tughril Beg the sultan's title (1055); the US book the road on to Anatolia."
+  },
+  {
+   "key": "abd-al-malik-reforms",
+   "title": "Abd al-Malik's reforms",
+   "note": "Egypt teaches the Arabization of the diwans; India the same caliph's Islamic coinage, Arabic administration, and the Dome of the Rock."
+  },
+  {
+   "key": "trail-of-tears",
+   "title": "The Trail of Tears, 1838-39",
+   "note": "America's removal of the Cherokee, taught by three countries: the US book with Worcester v. Georgia and the ruling Jackson would not enforce; Japan inside Manifest Destiny's westward march; India as the archetype of a continent's displacement."
+  },
+  {
+   "key": "california-gold-rush",
+   "title": "The California Gold Rush, 1848",
+   "note": "The US teaches the rush that transformed the West; India teaches the same rush as the frontier's closing act over native land."
+  },
+  {
+   "key": "pontiac-rebellion",
+   "title": "Pontiac's War, 1763",
+   "note": "The US pairs the uprising with the Proclamation Line it forced; India teaches Pontiac as a great native confederation against the British."
+  },
+  {
+   "key": "conquest-of-peru",
+   "title": "The conquest of the Inca Empire, 1532",
+   "note": "Pizarro and Atahualpa at Cajamarca, taught by the US and India — ambush, ransom, and an empire of roads and quipus ended."
+  },
+  {
+   "key": "atlantic-slave-trade",
+   "title": "The Atlantic slave trade",
+   "note": "Four books, one crime: Ethiopia names it a crime against humanity; Japan teaches Europe's prosperity as Africa's devastation; the US traces it from Portugal's first voyages through Equiano's own words; India follows it to Brazil's plantations."
+  },
+  {
+   "key": "neolithic-revolution",
+   "title": "The Neolithic Revolution",
+   "note": "Farming's invention taught as many inventions: the US book in the Fertile Crescent, in Africa, and again — independently — in the Americas; Ethiopia through its own enset and teff; India as the long shift from foraging."
+  },
+  {
+   "key": "paleolithic-cave-art",
+   "title": "Paleolithic cave art",
+   "note": "The US teaches painted caves and Venus figurines; India teaches Altamira through the five-year-old who looked up from the cave floor and said 'Look, Papa, oxen!'"
+  },
+  {
+   "key": "human-origins",
+   "title": "Human origins: the fossil record",
+   "note": "The deep-time thread. Ethiopia teaches Lucy — Dinqnesh, 'you are marvelous' — as the Horn's own daughter; the US teaches her discovery and Homo erectus caring for its weak; India teaches the Neanderthal skull of 1856, Olduvai 1959, Laetoli's footprints, and the debate over where we all began."
+  },
+  {
+   "key": "printing-revolution",
+   "title": "The printed book",
+   "note": "China traces one chain from Cai Lun through Bi Sheng to Gutenberg; the US teaches the Diamond Sutra; Greece and India teach Gutenberg's press — and what cheap books did to authority everywhere."
+  },
+  {
+   "key": "european-union",
+   "title": "The European Union",
+   "note": "France teaches the construction it co-led — Maastricht, the euro, the 2004 enlargement, Brexit's rupture; Greece teaches the community it petitioned to join; Mexico and the US teach, from outside, a new kind of power invented in treaty rooms; Russia teaches the integration of a continent it is not part of — plans, treaties, and the view from the door."
+  },
+  {
+   "key": "september-11-2001",
+   "title": "September 11, 2001",
+   "note": "Four books teach the same morning: the US as its own wound and the wars that followed; France as the day the post-Cold-War order cracked; Greece as terror arriving at the center of the world; Russia as the harvest of a jihad the US itself had armed — its book's phrase, recorded as taught."
+  },
+  {
+   "key": "berlin-wall",
+   "title": "The Berlin Wall",
+   "note": "Raised in one telling and torn down in seven. China teaches the blockade that hardened into a wall; France teaches the night it rose in 1961 and the night it opened; the US, Mexico and Greece teach the fall as the Cold War's ending made visible; Russia teaches the wall from the side that built it."
+  },
+  {
+   "key": "great-leap-forward",
+   "title": "The Great Leap Forward",
+   "note": "France and the US teach the famine and its tens of millions of dead. China's own book teaches 'serious setbacks' and the adjustment that followed. Russia's world-history course files the Leap and the Cultural Revolution together among Mao's upheavals. The distance between those tellings is part of the record."
+  },
+  {
+   "key": "vietnam-war",
+   "title": "The Vietnam War",
+   "note": "The US teaches escalation, Tet, and a war that undid a presidency; France teaches a war that began in its own lost Indochina; Mexico teaches the Cold War turned hot in the third world; Russia teaches the arc whole — colonial war to reunification, told from the winning patron's shelf."
+  },
+  {
+   "key": "cuban-missile-crisis",
+   "title": "The Cuban Missile Crisis, 1962",
+   "note": "Six books hold their breath through the same thirteen days — the US at the brink it chose, Mexico closest to the missiles, China and Japan watching the superpowers, France reading bipolarity at its peak, and Russia, which loaded the ships: its book teaches the Карибский кризис as a hair's breadth from death."
+  },
+  {
+   "key": "italian-unification",
+   "title": "The Unification of Italy",
+   "note": "Italy is made in four books: the US teaches Mazzini's dream and Garibaldi's thousand; Greece watches Rome fall to the new kingdom in 1871; Ethiopia files it among the unifications that made new powers; France teaches the price it charged — Nice and Savoie."
+  },
+  {
+   "key": "german-unification-1871",
+   "title": "The Unification of Germany, 1871",
+   "note": "Bismarck's empire is proclaimed at Versailles in five tellings — Greece names the hall, France the humiliation that would fester into 1914, Japan reaches it through the Grimms' dictionary of one language, Ethiopia and the US through blood and iron."
+  },
+  {
+   "key": "gulf-war-1991",
+   "title": "The Gulf War, 1991",
+   "note": "Mexico and the US teach the same hundred hours — one as the world's first televised coalition war, the other as the superpower moment after the Wall."
+  },
+  {
+   "key": "apartheid-end-1994",
+   "title": "The End of Apartheid, 1994",
+   "note": "Four books teach the queue to the ballot box: the US inside its human-rights arc, Japan as the century's late justice, France as the world event of 1994, Russia with the ledger open — steel output, electricity, and what changed after. Mandela's name is the same in all of them."
+  },
+  {
+   "key": "great-depression",
+   "title": "The Great Depression",
+   "note": "One crash, seven ledgers: the US teaches its own broken decade; France teaches the crisis that reached it late and stayed; Greece, Mexico, Ethiopia and Japan teach what happens to the periphery when the center fails — in Japan's book, the road that led to war; Russia's world-history course teaches the same periphery lesson through Latin America."
+  },
+  {
+   "key": "rwandan-genocide-1994",
+   "title": "The Genocide against the Tutsi, 1994",
+   "note": "Three books teach the hundred days the world looked away — the US and Mexico as the era's moral failure, France naming it among the disorders of the new world order."
+  },
+  {
+   "key": "treaty-of-tordesillas",
+   "title": "The Treaty of Tordesillas, 1494",
+   "note": "A world divided by a meridian none of its peoples drew: the US and France teach the pope's line as the charter of empire; China teaches the toll of the conquests that line licensed."
+  },
+  {
+   "key": "english-revolution-1688",
+   "title": "The English Revolutions, 1640–1688",
+   "note": "France and the US teach 1688 as the bloodless founding of parliamentary liberty; China teaches one long bourgeois revolution from 1640 to 1688 — same island, different arc."
+  },
+  {
+   "key": "spanish-civil-war",
+   "title": "The Spanish Civil War",
+   "note": "France teaches the war next door that Europe's democracies watched with folded hands; Mexico teaches the republic it sheltered — the exiles who arrived carrying Spain in suitcases."
+  },
+  {
+   "key": "soviet-great-terror",
+   "title": "The Great Terror",
+   "note": "France teaches the Moscow trials as totalitarianism perfecting itself; the US teaches the purges alongside collectivization and the Holodomor — the state devouring its own. Russia's own books answer from home, in fragments across chapters: the 1934 wave, writers erased and rehabilitated, the Leningrad Affair's execution lists, and three eyewitnesses at Stalin's funeral — one of them a priest's son whose father was shot, quietly glad."
+  },
+  {
+   "key": "pact-of-umar",
+   "title": "The Pact of Umar",
+   "note": "France and the US quote overlapping clauses of the same document — protection and constraint in one text; both books use it to teach how conquerors and conquered learned to live in one city."
+  },
+  {
+   "key": "roman-republic-founding",
+   "title": "The Roman Republic Is Founded",
+   "note": "Three books expel the same king: Greece and France teach the republic's invention as the ancestor of their own; the US teaches the model its founders kept in their pockets."
+  },
+  {
+   "key": "edict-of-milan",
+   "title": "Constantine and the Edict of Milan, 313",
+   "note": "Four books teach the empire changing gods — Greece and Iran both teach Constantine's turn, France teaches christianisation as the ancient world's hinge, the US teaches the conversion of 312 and what it legalized."
+  },
+  {
+   "key": "iranian-revolution-1979",
+   "title": "The Iranian Revolution, 1979",
+   "note": "Iran teaches its own victory — the Republic founded on faith; the US and France teach the year the region's order overturned; Russia's world-history course files it among the century's great reversals. Distinct from the hostage-crisis thread: the revolution itself, not the embassy."
+  },
+  {
+   "key": "three-orders-society",
+   "title": "A Society of Three Orders",
+   "note": "India teaches the French priests who invented the idea — those who pray, fight, and work; France teaches the society that lived inside it until 1789. The ideology's birth and its long life, told from two continents."
+  },
+  {
+   "key": "marriage-equality",
+   "title": "Marriage Equality",
+   "note": "Two books reach the same year from different roads: France legislates le mariage pour tous in May 2013; a month later the US Supreme Court strikes down DOMA. Different mechanisms, one widening of the word 'family'."
+  },
+  {
+   "key": "yugoslav-wars",
+   "title": "The Yugoslav Wars, 1991–1999",
+   "note": "The US teaches Milošević's ethnic cleansing; Mexico teaches Kosovo; Turkey teaches Bosnia and Srebrenica by name; Russia teaches the NATO bombing its own book calls the 1999 humiliation — the 'Yugoslav syndrome' that turned its path. One breakup: atrocity, neighbor's grief, and precedent, depending on the shelf."
+  },
+  {
+   "key": "league-of-nations",
+   "title": "The League of Nations, 1920–1946",
+   "note": "Six books teach the first parliament of the world. France its creation; the US Wilson's fight and his own Senate's refusal; Greece the failure of collective security; Ethiopia its death knell — a member invaded, unpunished; Russia's course titles it 'from ideal to betrayal', and then its famine unit records the League's finest hour anyway: Nansen pleading for the starving Volga."
+  },
+  {
+   "key": "treaty-of-versailles-1919",
+   "title": "The Treaty of Versailles, 1919",
+   "note": "Six lanes sign one peace. France in its own Hall of Mirrors; the US fused with the League it then refused; Mexico an unstable peace; China a system built on a volcano — Shandong handed over, May Fourth to follow; Japan the racial-equality clause rejected; Russia teaches the provisions in detail — that Soviet Russia was not at the table goes unsaid, and the silence is recorded."
+  },
+  {
+   "key": "munich-agreement-1938",
+   "title": "The Munich Agreement, 1938",
+   "note": "The US and Greece teach appeasement's road to war. Russia's own course argues with itself: one article quotes Stalin — Munich led straight to the Pact; another rejects the causation outright; a third reads 1939 as payback for 1920 and never names Munich at all. Three framings in one curriculum — the disagreement is the data."
+  },
+  {
+   "key": "molotov-ribbentrop-pact-1939",
+   "title": "The Molotov–Ribbentrop Pact, 1939",
+   "note": "France teaches the pact and the invasion it licensed in one breath. Russia teaches the failed Anglo-French-Soviet talks first, the pact as the corner left to stand in — and then its own 1989 Congress condemning the secret protocol. A state line that carries its own repudiation."
+  },
+  {
+   "key": "soviet-union-dissolution-1991",
+   "title": "The Dissolution of the Soviet Union, 1991",
+   "note": "France teaches the end of the USSR as a date; China teaches reform unraveling into collapse — the cautionary tale at the heart of its own reform story; Russia teaches it hour by hour: the March referendum that said stay, the August coup, the cascade of departures, Belovezha, Alma-Ata, the flag coming down. The home telling mourns; the neighbors take notes."
+  },
+  {
+   "key": "time-of-troubles",
+   "title": "The Time of Troubles, 1598–1613",
+   "note": "Russia alone teaches it so far — dynasty extinct, false tsars, foreign garrisons in the Kremlin, and the militia that ended it; the 1613 election sealed with the boyars' own cynical letter ('young, and will be pliable'). Registered single-lane like Harappa: the Polish shelf tells these same years as the Dymitriady, and will answer when a Poland lane lands."
+  },
+  {
+   "key": "space-race",
+   "title": "The Space Race",
+   "note": "The US teaches the Moon; Russia teaches everything before it — Sputnik's beep, Laika's one-way ride, Gagarin's 108 minutes, Leonov's walk, and a lunar rover found again by satellite forty years on. Each book lingers where it won."
+  }
+ ]
+}

@@ -1,0 +1,765 @@
+{
+ "kind": "events",
+ "events": [
+  {
+   "id": "fr-1968-world-revolt",
+   "title_en": "1968: un año de protesta mundial",
+   "date_display": "1968",
+   "location": [
+    "Praga (Checoslovaquia)",
+    "París (Francia)",
+    "Berlín Occidental (Alemania)",
+    "Estados Unidos"
+   ],
+   "actors": [
+    "Alexander Dubček",
+    "Angela Davis",
+    "Martin Luther King",
+    "estudiantes y trabajadores de todo el mundo",
+    "ejércitos del Pacto de Varsovia"
+   ],
+   "summary": "El capítulo sitúa 1968 en el centro de su tercer Point de passage. En el Este, la Primavera de Praga intenta inventar un «socialismo con rostro humano» bajo Dubček, un programa que promete libertad de prensa, libertad de circulación —incluido «el derecho del ciudadano a viajar al extranjero»— y reparación de injusticias pasadas. En agosto llegan los tanques soviéticos y el experimento termina; Dubček es destituido. En Occidente, ese mismo año trae las protestas contra la guerra de Vietnam, la Nueva Izquierda, el movimiento de mujeres y el asesinato de Martin Luther King, que desata levantamientos en las comunidades negras de Estados Unidos: Angela Davis, que se afilió al Partido Comunista estadounidense aquel verano, deja constancia de su propia formación política. El capítulo enseña 1968 como una negativa mundial, más a menudo aplastada que triunfante.",
+   "framing": "El capítulo enseña 1968 como un acontecimiento mundial, pero la historia del bloque del Este (la Primavera de Praga) recibe más tiempo y peso emocional que los movimientos occidentales, resumidos en un único párrafo denso. El relato estadounidense de los derechos civiles entra sobre todo a través de la autobiografía de Angela Davis; Martin Luther King solo es nombrado en el momento de su muerte. Las citas de la Primavera de Praga reciben un espacio más lírico que los movimientos estudiantiles occidentales, que permanecen visuales y anónimos. Mayo del 68 en París, fundacional en la memoria francesa, está ausente de las fuentes visibles aquí: el capítulo mantiene su marco global en lugar de nacional-francés.",
+   "quote_en": "Nunca olvidaré la celebración del 1 de mayo de 1968 en Praga. [...] Después de años de escenas cuidadosamente escenificadas, fue un acontecimiento espontáneo: nadie dirigía columnas marchando al paso y enarbolando consignas dictadas desde la sede central.",
+   "quote_text": null
+  },
+  {
+   "id": "fr-great-leap-forward-famine",
+   "title_en": "El Gran Salto Adelante y su hambruna",
+   "date_display": "1958-1962",
+   "location": [
+    "China"
+   ],
+   "actors": [
+    "Mao Zedong",
+    "Partido Comunista de China"
+   ],
+   "summary": "Bajo el régimen totalitario de Mao y todavía respaldada por la URSS, China lanza una campaña de modernización industrial, pero el capítulo afirma sin rodeos que el «Gran Salto Adelante» desorganiza la economía china y provoca una hambruna que mata a aproximadamente 45 millones de personas. Mao queda apartado por un tiempo como consecuencia. La cifra se ofrece sin matices ni desarrollo; el capítulo no narra la hambruna en sí, solo nombra su magnitud y su causa política antes de pasar al retorno político de Mao.",
+   "framing": "Dos frases dentro de un párrafo compacto sobre «La Chine de Mao», sin documentos propios (contrástese con la crisis de los misiles de Cuba o el punto de passage de Vietnam, cada uno con 2-3 fuentes primarias). La cadena causal se enuncia directamente —una política «desorganiza la economía» y «provoca» la hambruna— sin suavizarla, pero también sin discutir la responsabilidad personal de Mao ni la magnitud relativa frente a otras catástrofes del siglo XX. Aviso de divergencia: este corpus ya recoge el episodio en los libros de texto de la propia China, de Etiopía, la India, Japón y Estados Unidos; el relato francés, incorporado aquí a partir del coverage-diff después de que la redactora primaria (minimax, jurisdicción CN) no encontrara contenido alguno sobre China en este capítulo, lo convierte en al menos un sexto carril, todavía sin clave de alineación registrada («great-leap-forward» aún no figura en data/global-events.json).",
+   "quote_en": "Pero el «Gran Salto Adelante» desorganiza la economía china y provoca una hambruna que mata a aproximadamente 45 millones de personas.",
+   "quote_text": null
+  },
+  {
+   "id": "fr-cultural-revolution-1966",
+   "title_en": "La Revolución Cultural y los Guardias Rojos",
+   "date_display": "1966-1969",
+   "location": [
+    "China"
+   ],
+   "actors": [
+    "Mao Zedong",
+    "Guardias Rojos"
+   ],
+   "summary": "Apartado tras el fracaso del Gran Salto Adelante, Mao vuelve al primer plano político durante la Revolución Cultural (1966-1969), apoyándose en los Guardias Rojos —una nota de vocabulario explica que se trata de estudiantes chinos de instituto y universidad inspirados por el Pequeño Libro Rojo de Mao—. El capítulo enuncia el hecho de que Mao se apoyó en los Guardias Rojos sin narrar lo que estos hicieron: en este pasaje no se describen purgas, denuncias ni violencia.",
+   "framing": "Una frase más una glosa en recuadro de vocabulario sobre «gardes rouges»; el capítulo nombra el episodio y su instrumento (Guardias Rojos, Pequeño Libro Rojo) pero no su coste humano, en el mismo tratamiento escueto dado al Gran Salto Adelante dos frases antes. Nota de registro: «cultural-revolution» ya se enseña, según este corpus, en los propios libros de texto de China, en los de Estados Unidos, Etiopía e India, «ninguno con suavidad»; el relato francés es el más benévolo de los cinco, el único sin concesión alguna de daño o coste, probablemente porque el capítulo le dedica una sola frase en lugar de un pasaje propio. Incorporado a partir del lead cn-ht-05-revolution-culturelle-gardes-rouges del coverage-diff; el lead separado del shadow cn-ht-05-mao-totalitaire-regime (la cláusula inicial del párrafo, «Mao Zedong impose un régime totalitaire») no se incorpora como evento propio por ser el tema del mismo párrafo, no contenido distinto: incorporarlo también triplicaría el recuento de un solo párrafo.",
+   "quote_en": "Mao vuelve al primer plano durante la Revolución Cultural (1966-1969), en cuyo transcurso se apoya en los Guardias Rojos.",
+   "quote_text": null
+  },
+  {
+   "id": "fr-nuclear-proliferation-1952-1964",
+   "title_en": "La proliferación nuclear más allá de las dos superpotencias: Gran Bretaña, Francia, China",
+   "date_display": "1952-1964",
+   "location": [
+    "Reino Unido",
+    "Francia",
+    "China"
+   ],
+   "actors": [
+    "Reino Unido",
+    "Francia",
+    "China"
+   ],
+   "summary": "Una vez que ambas superpotencias poseen la bomba desde 1949, el capítulo sigue una segunda oleada de proliferación nuclear entre potencias que se niegan a depender de ninguno de los dos bloques para su seguridad: Gran Bretaña prueba su bomba en 1952, Francia en 1960 y China en 1964. Las tres se nombran en una sola frase, presentadas como casos paralelos de una misma lógica más que como tres historias distintas; el capítulo no distingue la prueba propiamente francesa (tratada de nuevo, con extensión, en el relato del capítulo siguiente sobre la grandeur gaullista) de la del Reino Unido o de la de China.",
+   "framing": "Una frase en un párrafo sobre la carrera armamentística; China es uno de tres nombres, no se la destaca en particular, y Francia se nombra en el mismo aliento, así que esto no es realmente contenido específico sobre China; esta auditoría rechaza el encuadre implícito del shadow que lo presenta como un lead de «China» y lo incorpora en cambio como el hecho más amplio de proliferación que el capítulo realmente enuncia. Incorporado a partir del lead cn-ht-05-chine-bombe-atomique-1964 del coverage-diff.",
+   "quote_en": "El Reino Unido (1952), Francia (1960) y luego China (1964) adquieren sucesivamente la bomba atómica.",
+   "quote_text": null
+  },
+  {
+   "id": "fr-sino-soviet-split-border-war",
+   "title_en": "La ruptura sino-soviética, de la divergencia ideológica a la guerra fronteriza",
+   "date_display": "1956-1969",
+   "location": [
+    "China",
+    "Unión Soviética"
+   ],
+   "actors": [
+    "Mao Zedong",
+    "China",
+    "Unión Soviética"
+   ],
+   "summary": "Aliada de Moscú tras 1949, la China maoísta se enseña como un país que se distancia progresivamente del modelo soviético a lo largo de los años sesenta; el capítulo empareja explícitamente este alejamiento con la ruptura anterior de Tito con la URSS en 1948, ambos catalogados como «des modèles communistes alternatifs». El distanciamiento se profundiza a medida que el creciente poder militar y la influencia regional de China inquietan a Moscú; hacia 1969 los dos antiguos aliados libran un conflicto fronterizo breve pero real. El capítulo lo enmarca en términos puramente de rivalidad interestatal, sin detenerse en el contenido ideológico de la disputa sino-soviética.",
+   "framing": "Combina dos leads del coverage-diff que describen un mismo arco continuo procedente de dos secciones distintas del capítulo: cn-ht-05-sino-soviet-split-1960s (p. 172, «Des modèles communistes alternatifs») y cn-ht-05-chine-urss-conflit-frontalier-1969 (p. 186, «Le rôle de la Chine»); la propia frase del capítulo en la p. 186 llama a China y la URSS «les deux anciens alliés», remitiendo explícitamente al distanciamiento anterior, de modo que un solo evento, y no dos, evita fragmentar lo que el libro trata como un único hilo. «sino-soviet-split» ya figura como clave candidata en el campo _candidates de data/global-events.json (procedente del carril chino, 2026-07-07) y el carril estadounidense contiene contenido relacionado; este evento francés aporta un dato adicional y concreto para esa promoción.",
+   "quote_en": "Durante los años sesenta, el poder militar de China y su creciente influencia sobre los países vecinos generan fuertes tensiones con la URSS. Los dos antiguos aliados llegan incluso a librar un breve conflicto fronterizo en 1969.",
+   "quote_text": null
+  },
+  {
+   "id": "fr-korean-war-1950",
+   "title_en": "La guerra de Corea",
+   "date_display": "1950-1953",
+   "location": [
+    "Corea"
+   ],
+   "actors": [
+    "Corea del Norte",
+    "Corea del Sur",
+    "Estados Unidos",
+    "China",
+    "Unión Soviética",
+    "Naciones Unidas"
+   ],
+   "summary": "En 1950, Corea del Norte, respaldada por los soviéticos, invade Corea del Sur; a petición de la ONU, Estados Unidos lidera una coalición que rechaza la invasión, y a su vez el ejército chino acude en socorro del campo comunista. El capítulo relata que la guerra termina en 1953 con un retorno a la frontera original; todo el episodio se comprime en un único párrafo breve, uno más de varios «points chauds» reseñados en esta sección y no un point de passage propio.",
+   "framing": "Ausente por completo de los seis eventos del primer borrador pese a ser uno de los propios «points chauds» nombrados por el capítulo. Incorporado a partir del lead cn-ht-05-chine-vietnam-coree del coverage-diff, que el shadow había agrupado junto con Vietnam; esta auditoría divide el lead en dos: la guerra de Corea se erige aquí como evento propio (una guerra distinta con su propio párrafo y desenlace), mientras que el detalle del shadow sobre el apoyo material chino a Vietnam se incorpora a las notas de encuadre de fr-indochina-vietnam-wars, ya que ese evento cubre Vietnam extensamente y un segundo evento de Vietnam lo duplicaría.",
+   "quote_en": "En 1950, Corea del Norte, respaldada por la URSS, invade a su vecina del sur. [...] A su vez, el ejército chino acude en socorro del campo comunista.",
+   "quote_text": null
+  },
+  {
+   "id": "fr-iv-republique-atlantiste",
+   "title_en": "Francia bajo el liderazgo estadounidense (1944-1958)",
+   "date_display": "1944-1958",
+   "location": [
+    "Francia"
+   ],
+   "actors": [
+    "Estados Unidos",
+    "gobierno francés",
+    "Robert Schuman"
+   ],
+   "summary": "Francia sale debilitada de la Segunda Guerra Mundial, con una producción industrial que apenas alcanza el 40% de los niveles anteriores a la guerra. El país se apoya en el Plan Marshall y se integra en la OTAN en 1949, anclándose en un sistema de seguridad atlantista. El capítulo subraya que esta dependencia condicionó la apertura del mercado francés y permitió la reconstrucción, mientras Francia conservaba su condición de miembro permanente del Consejo de Seguridad de la ONU.",
+   "framing": "El relato presenta la orientación atlantista de Francia como necesaria pero limitada, subrayando la tensión entre independencia y dependencia de la ayuda estadounidense.",
+   "quote_en": "Potencia derrotada en 1940 y luego ocupada, Francia no dispone de los medios para una política ambiciosa tras la guerra: la producción industrial en 1946 apenas representa el 40% de su nivel anterior a la guerra.",
+   "quote_text": null
+  },
+  {
+   "id": "fr-guerre-algerie-memoires",
+   "title_en": "La guerra de Argelia y sus memorias",
+   "date_display": "1954-1962 (conflicto); memorias en curso",
+   "location": [
+    "Argelia",
+    "Francia"
+   ],
+   "actors": [
+    "Frente de Liberación Nacional (FLN)",
+    "Charles de Gaulle",
+    "pieds-noirs",
+    "harkis",
+    "Simone de Beauvoir",
+    "Djamila Boupacha"
+   ],
+   "summary": "La guerra se denominó oficialmente «acontecimientos» hasta 1999. Fue una guerra de liberación nacional, una guerra civil entre argelinos y un conflicto franco-francés que estuvo a punto de desencadenar una guerra civil en Francia. El capítulo destaca la multiplicidad de memorias en pugna (pieds-noirs, harkis, partidarios del FLN, soldados franceses) y la dificultad de construir un relato compartido.",
+   "framing": "El capítulo dedica un point de passage entero a las memorias en disputa de la guerra, subrayando la dificultad de la reconciliación y las luchas identitarias a largo plazo de los grupos minoritarios. La mención de la tortura y la inclusión de la denuncia de Simone de Beauvoir revelan un enfoque crítico y autorreflexivo.",
+   "quote_en": "Cuando los dirigentes de un país aceptan que se cometan crímenes en su nombre, todos los ciudadanos pertenecen a una nación criminal. ¿Consentiremos que esta sea la nuestra?",
+   "quote_text": null
+  },
+  {
+   "id": "fr-constitution-1958",
+   "title_en": "La Constitución de 1958 y la Quinta República",
+   "date_display": "1958",
+   "location": [
+    "Francia"
+   ],
+   "actors": [
+    "Charles de Gaulle",
+    "Michel Debré",
+    "Pierre Mendès France",
+    "electorado francés"
+   ],
+   "summary": "De vuelta al poder durante la crisis argelina, de Gaulle supervisa la redacción de una nueva Constitución, aprobada por referéndum el 28 de septiembre de 1958. Esta instaura un régimen semipresidencial con un ejecutivo fuerte, que incluye la facultad presidencial de disolver la Asamblea y de gobernar por decreto (artículo 16). La reforma de 1962 introduce la elección directa del presidente. El capítulo contrasta la visión de de Gaulle de un Estado fuerte con el republicanismo parlamentario de Mendès France.",
+   "framing": "El capítulo presenta la Constitución de 1958 como un momento fundacional que puso fin a la inestabilidad de la Cuarta República. Subraya la centralización deliberada del poder por parte de de Gaulle y el debate persistente sobre la presidencialización del régimen, incluida la crítica de Mitterrand.",
+   "quote_en": "Toda nuestra historia es la alternancia entre las inmensas penas de un pueblo disperso y la fecunda grandeza de una nación libre agrupada bajo la égida de un Estado fuerte.",
+   "quote_text": null
+  },
+  {
+   "id": "fr-politique-grandeur",
+   "title_en": "La política de grandeza de de Gaulle: disuasión nuclear e independencia",
+   "date_display": "1958-1969",
+   "location": [
+    "Francia",
+    "Sahara",
+    "Polinesia",
+    "mundo"
+   ],
+   "actors": [
+    "Charles de Gaulle",
+    "fuerzas armadas francesas",
+    "Comisión de Energía Atómica"
+   ],
+   "summary": "De Gaulle construye una postura militar francesa independiente: Francia prueba su primera bomba atómica en el Sahara en 1960 y una bomba de hidrógeno en la Polinesia francesa en 1968, y en marzo de 1966 retira las fuerzas francesas del mando integrado de la OTAN —evacuando las bases estadounidenses y trasladando la sede de la OTAN de Fontainebleau a Bruselas— mientras permanece formalmente dentro de la Alianza Atlántica. El capítulo enmarca ambos gestos como afirmaciones de soberanía nacional y un mensaje a Washington, aunque señala que el impacto de la retirada fue en gran medida simbólico, ya que Francia siguió cooperando con la OTAN.",
+   "framing": "El capítulo trata la política de grandeza de de Gaulle con admiración por su ambición, pero también señala su impacto más simbólico que real. Se presenta como un rasgo definitorio de los primeros años de la Quinta República. Acotado en la auditoría a la vertiente específica de independencia militar (bomba y salida de la OTAN, en correspondencia con el propio encabezado de este apartado del Cours); la vertiente de acercamiento diplomático que el borrador original comprimía en «se acercó al Tercer Mundo y a China» se convierte ahora en su propio evento, fr-degaulle-china-soviet-outreach, en correspondencia con el segundo apartado del capítulo. Se recorta el tema «reforma»: este pasaje trata de afirmar la soberanía mediante la postura militar, no de una refundación interna. Esta edición también resuelve la coincidencia débil (0,449) del coverage-diff con el fr-ht-06-french-atomic-bomb del shadow e incorpora el lead cn-ht-06-degaulle-exit-nato-command del shadow, que ya estaba sustancialmente presente aquí pero hasta ahora sin cita propia.",
+   "quote_en": "Charles de Gaulle decide abandonar el mando integrado de la OTAN en marzo de 1966. Se trata a la vez de conservar el control de la defensa nacional y de enviar un mensaje a Estados Unidos.",
+   "quote_text": null
+  },
+  {
+   "id": "fr-construction-europeenne",
+   "title_en": "La construcción europea: del Plan Schuman al Mercado Común",
+   "date_display": "1950-1968",
+   "location": [
+    "Europa Occidental"
+   ],
+   "actors": [
+    "Robert Schuman",
+    "Jean Monnet",
+    "Charles de Gaulle",
+    "Konrad Adenauer",
+    "Marcelle Devaud"
+   ],
+   "summary": "Francia fue miembro fundador de la Comunidad Europea del Carbón y del Acero (1951) y firmó el Tratado de Roma que instituyó la CEE (1957). De Gaulle apoyó el Mercado Común pero insistió en una «Europa de los Estados» con derecho de veto nacional, lo que desembocó en la crisis de la «silla vacía» (1965). El capítulo destaca también la reconciliación franco-alemana sellada por el Tratado del Elíseo (1963) y la ampliación de la CEE en los años setenta.",
+   "framing": "La integración europea se presenta como un instrumento clave de la influencia francesa y de la modernización económica, pero también como un espacio en disputa entre la soberanía nacional y la ambición supranacional. El capítulo subraya el papel de de Gaulle en la orientación de la CEE.",
+   "quote_en": "Durante seis meses, de junio de 1965 a enero de 1966, Charles de Gaulle no duda en suspender la participación de Francia en las reuniones del Consejo de Ministros de la CEE: como las decisiones se toman por unanimidad, esta ausencia bloquea cualquier avance. Es la «política de la silla vacía».",
+   "quote_text": null
+  },
+  {
+   "id": "fr-degaulle-china-soviet-outreach",
+   "title_en": "El desafío de de Gaulle a la lógica bipolar: reconocer a China, criticar Vietnam, cortejar al bloque del Este",
+   "date_display": "1964-1968",
+   "location": [
+    "Francia",
+    "China",
+    "Vietnam",
+    "Unión Soviética",
+    "Polonia",
+    "Rumanía"
+   ],
+   "actors": [
+    "Charles de Gaulle",
+    "Mao Zedong",
+    "Estados Unidos",
+    "Unión Soviética"
+   ],
+   "summary": "El capítulo presenta la política exterior de de Gaulle como un desafío constante a la bipolaridad de la Guerra Fría: respalda a Estados Unidos durante las crisis de Berlín (1958-61) y de Cuba (1962), pero cuestiona abiertamente el liderazgo estadounidense, critica la intervención militar de Estados Unidos en Vietnam durante una gira asiática en 1966 y —al rechazar «la lógica de bloques»— reconoce a la China de Mao en 1964, años antes de que lo hiciera Washington. Ese mismo rechazo lo lleva también hacia el propio bloque del Este: visitas de Estado a la URSS (1966), Polonia (1967) y Rumanía (1968), presentadas todas como pasos hacia una Europa no subordinada a ninguna de las dos superpotencias.",
+   "framing": "Este único párrafo agrupa tres movimientos distintos —la crítica a Vietnam, el reconocimiento de China y las visitas al bloque del Este— bajo una sola tesis («remise en cause du système bipolaire»); el capítulo no dedica a ninguno de los tres un espacio ni unos documentos propios, a diferencia de cómo Argelia y la Constitución de 1958 reciben cada una un point de passage completo. Aviso de divergencia: los propios libros de texto de China registran de forma independiente el reconocimiento francés de 1964 como un hito en la ruptura del aislamiento diplomático de China (emparejado allí con Bandung y la visita de Nixon en 1972, etiquetado bajo la clave «bandung-non-aligned» de este corpus): un mismo hecho, conservado en el libro de cada país en torno a su propio protagonista. Incorporado a partir de tres leads separados del shadow en el coverage-diff (cn-ht-06-degaulle-chine-reconnaissance-1964, cn-ht-06-degaulle-asia-vietnam-criticism, cn-ht-06-degaulle-bloc-logic-soviet-visits), combinados en un solo evento dado que la fuente los presenta como un único párrafo coherente bajo un mismo subencabezado y no como tres episodios separados; mantenerlos separados, como hicieron los borradores del shadow, habría inflado un solo párrafo hasta convertirlo en tres eventos de alta relevancia.",
+   "quote_en": "Su rechazo de la lógica de bloques lo lleva a reconocer a la China de Mao en 1964 y a acercarse al bloque soviético, en particular mediante visitas a la URSS en 1966, a Polonia en 1967 y a Rumanía en 1968.",
+   "quote_text": null
+  },
+  {
+   "id": "fr-first-oil-shock",
+   "title_en": "El primer shock petrolero (1973)",
+   "date_display": "1973",
+   "location": [
+    "Oriente Medio",
+    "Europa",
+    "Estados Unidos",
+    "Japón"
+   ],
+   "actors": [
+    "OPEP",
+    "países árabes productores de petróleo",
+    "naciones industrializadas"
+   ],
+   "summary": "En 1973, la guerra de Yom Kipur desencadena un embargo petrolero por parte de los miembros árabes de la OPEP, que cuadruplica el precio del petróleo. Esto provoca una crisis económica mundial, pone fin al auge de posguerra (los Trente Glorieuses) y da paso a la estanflación, el desempleo y la desindustrialización en los países occidentales.",
+   "framing": "El manual presenta el shock petrolero como un uso deliberado del petróleo como arma («l'arme pétrolière») contra las naciones industrializadas; las consecuencias se enmarcan como una crisis PARA Occidente, introduciendo el término «estanflación» y marcando el fin de la era de crecimiento de posguerra. Aviso de divergencia: esto difiere en su valoración de cómo los propios libros de texto de las naciones productoras de petróleo enseñan las nacionalizaciones de recursos de su época (por ejemplo, la nacionalización de Mosaddegh en Irán en 1951, etiquetada como «resource-sovereignty») como una recuperación de riqueza arrebatada; aquí el mismo tipo de acto (los Estados productores «reprennent en main» su propia producción) se enseña desde el lado receptor, como un shock hostil, no como un relato de orgullo. Temas recortados por esta razón (véase la _note del archivo).",
+   "quote_en": "En 1973, un shock petrolero provocado por la guerra de Yom Kipur desencadena una crisis económica mundial.",
+   "quote_text": null
+  },
+  {
+   "id": "fr-iranian-revolution",
+   "title_en": "La revolución iraní y el segundo shock petrolero (1979)",
+   "date_display": "1979",
+   "location": [
+    "Irán"
+   ],
+   "actors": [
+    "el ayatolá Jomeini",
+    "el sha Mohamed Reza Pahleví"
+   ],
+   "summary": "Una revolución popular derroca al sha en 1979, dando lugar al establecimiento de una República Islámica bajo el ayatolá Jomeini. Esto provoca un segundo shock petrolero, profundiza la crisis económica mundial y marca el auge del islam político en la escena internacional, con un violento rechazo del modelo occidental.",
+   "framing": "La revolución se presenta como un punto de inflexión geopolítico: desestabiliza Oriente Medio, desencadena un segundo shock petrolero e introduce un nuevo actor ideológico que rechaza el modelo occidental. El registro del manual aquí es analítico más que moralizante, y el sha no se enmarca como un gobernante «extranjero» derrocado (era el propio monarca de Irán, alineado con Estados Unidos); los temas se recortan en consecuencia (véase la _note del archivo). El capítulo no profundiza en la dinámica interna de la revolución (clero frente a izquierda, el referéndum) más allá del ascenso de Jomeini. Nota de registro: existe un buen socio en el relato de la propia Irán (ir-islamic-revolution-victory) y un evento estadounidense relacionado pero distinto cubre solo la posterior crisis de los rehenes (ya con la clave iran-hostage-crisis-1979); ninguna clave cubre todavía la revolución en sí; véase el informe.",
+   "quote_en": "En Irán, una revolución lleva al poder al ayatolá Jomeini, quien rompe con Estados Unidos y rechaza el modelo occidental.",
+   "quote_text": null
+  },
+  {
+   "id": "fr-reagan-thatcher-neoliberalism",
+   "title_en": "Reagan y Deng Xiaoping: dos arquitectos de un nuevo capitalismo",
+   "date_display": "1978-1981",
+   "location": [
+    "Estados Unidos",
+    "Reino Unido"
+   ],
+   "actors": [
+    "Ronald Reagan",
+    "Margaret Thatcher",
+    "Deng Xiaoping"
+   ],
+   "summary": "El primer point de passage de este capítulo empareja a Ronald Reagan y a Deng Xiaoping como dos líderes que, casi simultáneamente, refundaron los sistemas económicos de sus países. El discurso inaugural de Reagan en 1981 culpaba al propio gobierno de la crisis y prometía reducir el poder federal, los impuestos y la regulación. Deng, al lanzar las Cuatro Modernizaciones de China desde 1978, abre zonas económicas especiales a la inversión extranjera mientras mantiene el control político pleno del Partido Comunista, una «economía socialista de mercado» que el capítulo trata como la otra cara del capitalismo. Un documento retrospectivo señala que las reformas de Reagan redujeron la inflación del 12% al 2% pero más que duplicaron la deuda federal, un precio fiscal que el capítulo no resuelve.",
+   "framing": "Este es uno de solo dos «points de passage» formalmente designados en este capítulo (el otro es 1989), lo que señala su importancia estructural. El manual empareja explícitamente a una superpotencia capitalista que se liberaliza aún más con una comunista que se abre a los mercados mientras mantiene el régimen de partido único: «à mi-chemin entre communisme et capitalisme». El giro paralelo de Margaret Thatcher en el Reino Unido en 1979 se nombra en el relato principal del capítulo (Cours 1) como el mismo «tournant néolibéral», aunque ella no forma parte de los documentos propios de este point de passage; retitulado y reenfocado en consecuencia (véase la _note del archivo). Aviso de divergencia: este relato filtra las reformas de Deng a través de una memorialista china emigrada y crítica (Jung Chang, que describe banquetes deslumbrantes para inversores extranjeros junto a viviendas locales precarias) en lugar del triunfalismo estatal; merece compararse con cómo los propios libros de texto de China narran las mismas Cuatro Modernizaciones.",
+   "quote_en": "El gobierno no es la solución a esta crisis; el gobierno es el problema.",
+   "quote_text": null
+  },
+  {
+   "id": "fr-gorbachev-fall-of-berlin-wall",
+   "title_en": "Las reformas de Gorbachov y la caída del Muro de Berlín (1989)",
+   "date_display": "1985-1989",
+   "location": [
+    "URSS",
+    "Alemania Oriental",
+    "Berlín"
+   ],
+   "actors": [
+    "Mijaíl Gorbachov",
+    "ciudadanos de Alemania Oriental"
+   ],
+   "summary": "La perestroika y la glásnost de Gorbachov buscaban reformar la URSS sin abandonar el comunismo. En noviembre de 1989, la apertura del Muro de Berlín —derribado rápidamente por multitudes jubilosas— se convirtió en el fin físico del «Telón de Acero». La caída de los regímenes comunistas por toda Europa del Este siguió en poco tiempo, y la reunificación alemana quedó sellada en menos de un año, el 3 de octubre de 1990.",
+   "framing": "La caída del Muro se presenta como un acontecimiento alegre y espontáneo. Gorbachov aparece como un reformista que desencadenó el colapso sin proponérselo. El capítulo señala el carácter pacífico de la mayoría de las transiciones, salvo la de Rumanía. La cita procede del texto principal. Resumen recortado de su referencia anticipada a la disolución soviética de 1991, que esta auditoría separó en su propio evento (fr-ussr-dissolution-1991) para mantener cada evento en su propio momento fechado.",
+   "quote_en": "El 9 de noviembre de 1989 se abre la frontera que separa Berlín Este y Berlín Oeste. Miles de berlineses se lanzan rápidamente sobre el Muro de Berlín para destruirlo físicamente en un ambiente de júbilo popular.",
+   "quote_text": null
+  },
+  {
+   "id": "fr-1989-turning-point",
+   "title_en": "1989: el año en que cambió el mundo",
+   "date_display": "1989",
+   "location": [
+    "Todo el mundo: Berlín, Pekín, Kabul, etc."
+   ],
+   "actors": [
+    "manifestantes chinos",
+    "tropas soviéticas",
+    "Francis Fukuyama"
+   ],
+   "summary": "1989 se presenta como un año decisivo: la caída del Muro de Berlín puso fin a la Guerra Fría; las protestas de la plaza de Tiananmen fueron brutalmente reprimidas; la retirada soviética de Afganistán dejó el país devastado. Se cita la tesis del «fin de la historia» de Fukuyama: el triunfo de la democracia liberal parecía universal.",
+   "framing": "El capítulo usa 1989 para preguntar a los alumnos si el mundo realmente cambió. Contrasta la alegre caída del comunismo en Europa con la violenta represión en China y los conflictos que continuaban en Afganistán. La cita de Fukuyama se presenta como una interpretación de la época, no necesariamente respaldada. Este point de passage yuxtapone cuatro fuentes (la historia oral de Alexiévich sobre el fin de la URSS, la fotografía del «hombre del tanque» en Tiananmen, el discurso de Thatcher en Estrasburgo y el ensayo de Fukuyama) para que los alumnos sopesen si 1989 fue realmente, en la expresión de Fukuyama, el punto final de la historia. El material sobre Tiananmen se desarrolla como un evento propio y complementario (fr-tiananmen-1989), dado el peso que ya le otorgan tanto el capítulo como el resto del corpus.",
+   "quote_en": "Lo que quizá estamos presenciando no es solo el fin de la Guerra Fría, sino el fin de la historia como tal: es decir, el punto final de la evolución ideológica de la humanidad y la universalización de la democracia liberal occidental como la forma definitiva de gobierno humano.",
+   "quote_text": null
+  },
+  {
+   "id": "fr-tiananmen-1989",
+   "title_en": "La plaza de Tiananmen, 1989",
+   "date_display": "1989",
+   "location": [
+    "Pekín, China"
+   ],
+   "actors": [
+    "estudiantes chinos",
+    "gobierno chino",
+    "Deng Xiaoping"
+   ],
+   "summary": "El segundo point de passage del capítulo sitúa a China junto a las revoluciones de terciopelo de Europa para preguntar si 1989 fue realmente un año bisagra para el mundo entero. En Pekín, los estudiantes que ocupaban la plaza de Tiananmen pedían reformas democráticas y denunciaban la corrupción; el gobierno respondió con tanques, detenidos por un momento, célebremente, por un solo hombre desarmado. En otro lugar del mismo capítulo, el manual vincula directamente la represión con la propia apuesta de Deng Xiaoping: apertura económica sin liberalización política. Donde el comunismo cayó en Europa ese año, en China resistió, por la fuerza.",
+   "framing": "Presentado como contrapunto directo a la alegre y exitosa liberalización que el mismo point de passage narra en Europa; la pregunta que organiza el capítulo es si 1989 cambió «el mundo» o solo una parte de él. Un pasaje aparte del Cours 2 (manual, p. 244) hace explícito el vínculo con Deng: «la Chine ne se démocratise pas, comme le montrent les violentes répressions des manifestations étudiantes en 1989». Aviso de divergencia: el hilo tiananmen-1989 de este corpus ya recoge los relatos de la represión en los libros indio y estadounidense/mexicano, y registra que los libros de texto actuales de la propia China no enseñan el episodio en absoluto; el relato francés, como los demás, lo conserva en el registro histórico. Incorporado a partir del lead fr-ht-07-tiananmen-1989 del coverage-diff: la redactora primaria (deepseek) no omitió por completo a China aquí —tejió una frase sobre Tiananmen dentro del evento compuesto fr-1989-turning-point— pero no le dio cita ni evento propios, a diferencia de la caída del comunismo en Europa (con su propio Cours 3 completo) o de la tesis de Fukuyama (con su propia cita en el mismo point de passage). Es una versión más suave del patrón de sesgo jurisdiccional que el agente A8 encontró en ht-04/ht-05 (allí, la redactora primaria de jurisdicción CN no redactó ningún evento sobre China): aquí la cobertura es escasa y sin dedicación, no ausente.",
+   "quote_en": "Un hombre solo enfrenta a los tanques llegados para reprimir las manifestaciones en curso en la vasta plaza de Tiananmen, en Pekín. Estos manifestantes exigen reformas democráticas y denuncian la corrupción.",
+   "quote_text": null
+  },
+  {
+   "id": "fr-ussr-dissolution-1991",
+   "title_en": "El fin de la Unión Soviética (diciembre de 1991)",
+   "date_display": "1991 (golpe en agosto; disolución 25-26 de diciembre)",
+   "location": [
+    "Moscú, URSS"
+   ],
+   "actors": [
+    "Mijaíl Gorbachov",
+    "la Unión Soviética"
+   ],
+   "summary": "El capítulo cierra su relato del colapso del bloque del Este con el propio final de la URSS. En agosto de 1991, un intento de golpe de Estado estuvo a punto de destituir a Gorbachov; con su proyecto de reforma fracasado, dimite en directo por televisión el 25 de diciembre de 1991, un hecho que el manual señala que «sorprendió a muchos soviéticos». Al día siguiente, la Unión Soviética deja de existir oficialmente, sustituida por quince nuevos Estados. El capítulo lo enmarca como el acto final de una cadena que el propio Gorbachov puso en marcha con la perestroika y la glásnost seis años antes.",
+   "framing": "Cierra el arco del «Cours 3» del capítulo, que se abrió con la llegada de Gorbachov al poder en 1985 (véase el evento complementario fr-gorbachev-fall-of-berlin-wall); esta auditoría separa ambos en lugar de fusionarlos: el resumen original de la primaria había incorporado una mención de pasada a 1991 dentro de su relato sobre el Muro de Berlín, recortada aquí para que cada evento conserve su propio momento fechado. Incorporado a partir del lead fr-ht-07-ussr-dissolution-1991 del coverage-diff. Nota de registro: esto se corresponde de cerca con el relato de los propios libros de texto de China sobre el «desarrollo, la reforma y el colapso soviéticos» (cn-soviet-collapse), que ya propone el mismo tema candidato de «reforma que se deshace», un arco desde Jrushchov hasta Gorbachov que termina en colapso; un segundo dato concreto a favor de promover ese espíritu.",
+   "quote_en": "Gorbachov dimite en directo por televisión el 25 de diciembre de 1991, lo que sorprende a muchos soviéticos. Al día siguiente, la URSS deja de existir oficialmente y quince nuevos Estados aparecen en la escena internacional.",
+   "quote_text": null
+  },
+  {
+   "id": "fr-alternance-cohabitation",
+   "title_en": "La primera alternancia: de Giscard a Mitterrand y la cohabitación de 1986",
+   "date_display": "1974-1988 (cohabitación 1986-1988)",
+   "location": [
+    "Palacio del Elíseo y Matignon, París",
+    "Asamblea Nacional, París"
+   ],
+   "actors": [
+    "Valéry Giscard d'Estaing (presidente 1974-1981)",
+    "François Mitterrand (presidente 1981-1995)",
+    "Jacques Chirac (primer ministro 1974-1976 y 1986-1988)",
+    "Raymond Barre (primer ministro 1976-1981)"
+   ],
+   "summary": "El capítulo se abre presentando 1974-1988 como un punto de inflexión de la política francesa: un presidente liberal de derechas, Giscard d'Estaing (1974-1981), y el primer presidente de izquierdas de la Quinta República, François Mitterrand (1981-1988). Ambos abrieron sus septenios con importantes reformas sociales y culturales antes de verse obligados, a raíz de los shocks petroleros de 1973 y 1979, a anteponer las preocupaciones económicas. La novedad estructural del periodo es la «cohabitación» de 1986-1988, cuando un presidente socialista tuvo que gobernar con un primer ministro de derechas (Chirac), descrita en el manual como «una situación sin precedentes en la historia de la Quinta República». El capítulo la presenta como una prueba de resistencia de las instituciones republicanas que el país superó.",
+   "framing": "El propio marco del capítulo. El manual presenta la cohabitación como prueba de la resiliencia institucional de la Quinta República más que como una crisis; describe a Mitterrand conservando los poderes presidenciales que antes había combatido («monarquía republicana»). El «punto de inflexión» no trata, por tanto, únicamente de reformas, sino de la maduración de las instituciones de la V República bajo tensión económica. El capítulo también señala que Mitterrand es «réélu en avril 1988»: el capítulo termina con la alternancia restablecida, no con la cohabitación aún vigente.",
+   "quote_en": "François Mitterrand eligió como primer ministro al líder de la mayoría, Jacques Chirac: era la cohabitación, una situación sin precedentes en la historia de la Quinta República.",
+   "quote_text": null
+  },
+  {
+   "id": "fr-loi-veil-1975",
+   "title_en": "1975: la Ley Veil legaliza el aborto",
+   "date_display": "17 de enero de 1975 (promulgación); 20 de diciembre de 1974 (adopción); 26 de noviembre de 1974 (discurso de Veil)",
+   "location": [
+    "Asamblea Nacional, París"
+   ],
+   "actors": [
+    "Simone Veil (ministra de Sanidad)",
+    "Anne Sylvestre (cantante)",
+    "las 343 firmantes del Manifiesto de 1971",
+    "Françoise Giroud (secretaria de Estado para la Condición de la Mujer)"
+   ],
+   "summary": "Tras el fracaso de un proyecto de ley en 1973 y el Manifiesto de 1971 de las 343 mujeres que admitieron públicamente haber abortado ilegalmente, la nueva ministra de Sanidad, Simone Veil, recibe de Giscard d'Estaing el encargo de preparar una ley que legalice la interrupción voluntaria del embarazo. El 26 de noviembre de 1974, ante una Asamblea casi enteramente masculina, Veil sostiene que la ley «controlaría» el aborto en lugar de fomentarlo. El texto se aprueba el 20 de diciembre de 1974 (277 votos a favor, 192 en contra) y se promulga el 17 de enero de 1975; la ley, provisional, se confirma mediante una segunda ley en 1980. El capítulo lo presenta como una «longue marche» (larga marcha): la ley Neuwirth sobre anticoncepción, la primera gran manifestación del MLF, el Manifiesto de las 343, el rechazo del proyecto de 1973, la Ley Veil y sus posteriores ampliaciones a las menores y al reembolso por la Seguridad Social.",
+   "framing": "La Ley Veil es uno de los tres «points de passage» explícitos del capítulo. El manual cita simultáneamente el Manifeste des 343 y la canción de Anne Sylvestre de 1974 «Non, tu n'as pas de nom», dando primer plano a las voces de las mujeres. El pasaje de la «convicción de mujer» es un gesto retórico llamativo: una ministra se dirige a una asamblea masculina y funda su argumento en el testimonio de las mujeres. Elección de encuadre destacable: el capítulo no da amplia cobertura a la oposición católica que dominó el debate público; se registra como decisión de encuadre, sin dictaminar sobre ella.",
+   "quote_en": "Ante todo, quisiera compartir con ustedes mi convicción de mujer —les pido disculpas por hacerlo ante esta asamblea compuesta casi exclusivamente por hombres—: ninguna mujer recurre al aborto a la ligera. Basta con escuchar a las mujeres.",
+   "quote_text": null
+  },
+  {
+   "id": "fr-abolition-peine-mort-1981",
+   "title_en": "1981: Robert Badinter abole la pena de muerte",
+   "date_display": "9 de octubre de 1981 (votación); 17 de septiembre de 1981 (discurso de Badinter)",
+   "location": [
+    "Asamblea Nacional, París"
+   ],
+   "actors": [
+    "Robert Badinter (abogado, luego ministro de Justicia)",
+    "François Mitterrand (presidente)",
+    "Pascal Clément (diputado de la UDF, portavoz de la oposición)",
+    "Victor Hugo y Albert Camus (citados por Badinter)"
+   ],
+   "summary": "Tras varias ejecuciones en 1976 y un juicio por el asesinato de un niño que reavivó el debate público, el abogado abolicionista Robert Badinter encabeza la campaña. La abolición figuraba entre las 110 propuestas de Mitterrand; el 17 de septiembre de 1981, como ministro de Justicia, Badinter pide a la Asamblea que abola la pena capital. La ley se vota el 9 de octubre de 1981. El manual imprime tanto el discurso de Badinter como un contradiscurso del diputado de la UDF Pascal Clément, y deja luego que el lector sopese ambos argumentos. El capítulo interpreta este momento como aquel en que Francia, «uno de los últimos países» de Europa Occidental, se sumó al movimiento abolicionista que Hugo y Camus llevaban tiempo defendiendo.",
+   "framing": "El segundo «point de passage» explícito del capítulo. El tríptico «Demain» —un eco deliberado del discurso revolucionario— es el clímax retórico del discurso de Badinter. La elección estructural del manual es significativa: imprime íntegros tanto el discurso pro como el discurso antiabolicionista, modelando la deliberación democrática en lugar de presentar la abolición como algo evidente. Las referencias a Hugo y Camus anclan el momento en un largo linaje literario-republicano francés que el capítulo no desarrolla en otro lugar. Encuadre destacable: el capítulo presenta a Francia como «uno de los últimos» países de Europa Occidental en abolir la pena de muerte, un momento de alcanzar a los demás, no de liderar.",
+   "quote_en": "Mañana, gracias a ustedes, la justicia francesa dejará de ser una justicia que mata. Mañana, gracias a ustedes, no habrá más, para nuestra vergüenza común, ejecuciones furtivas, al amanecer, bajo el dosel negro, en las cárceles francesas.",
+   "quote_text": null
+  },
+  {
+   "id": "fr-decouverte-vih-1983",
+   "title_en": "1983: Barré-Sinoussi y Montagnier identifican el virus del sida en el Institut Pasteur",
+   "date_display": "1983 (descubrimiento); 1985 (cribado de donantes de sangre); 24 de junio de 1987 (plan nacional)",
+   "location": [
+    "Institut Pasteur, París",
+    "Asamblea Nacional, París"
+   ],
+   "actors": [
+    "Françoise Barré-Sinoussi (viróloga, Premio Nobel 2008)",
+    "Luc Montagnier (virólogo)",
+    "Jean-Marie Le Pen (presidente del FN)",
+    "Jean-Paul Aron (intelectual, primera figura pública en declarar su estado serológico en 1987)",
+    "Michèle Barzach (ministra de Sanidad, presentó el plan de 1987)"
+   ],
+   "summary": "El tercer point de passage explícito del capítulo. Los primeros casos de sida se notifican en Estados Unidos en 1981; en 1983, en el Institut Pasteur, los investigadores Françoise Barré-Sinoussi y Luc Montagnier identifican el virus (VIH). «La hazaña fue mundial», señala el manual. La enfermedad golpea inicialmente a los hombres homosexuales, que se organizan solos o mediante asociaciones para alertar a una opinión pública hostil. En mayo de 1987, Jean-Marie Le Pen llama «sidaïques» a los enfermos de sida y propone confinarlos. La respuesta estatal llega despacio: cribado de donantes de sangre desde 1985, pruebas anónimas y gratuitas en cada departamento, publicidad de preservativos autorizada, un suplemento de 100 millones de francos para investigación y un plan nacional presentado el 24 de junio de 1987 por la ministra de Sanidad. En 1987, el intelectual Jean-Paul Aron se convierte en la primera figura pública en declarar su enfermedad; el capítulo interpreta este momento como aquel en que la enfermedad «se dédiabolise» (pierde su carácter demoníaco).",
+   "framing": "El capítulo enmarca el Pasteur como un triunfo científico nacional francés («la hazaña fue mundial»), dando primer plano al Nobel de 2008 concedido a Barré-Sinoussi. También enseña una difícil historia cívica: los homosexuales tuvieron que combatir en gran medida solos una opinión pública hostil, mientras Le Pen pedía el confinamiento. La declaración de Aron en 1987 se enseña como un punto de inflexión en la visibilidad pública de la enfermedad. El capítulo no aborda el escándalo de la sangre contaminada de la misma época, una omisión notable en una historia francesa del sida, registrada aquí como decisión de encuadre y no dictaminada.",
+   "quote_en": "Estamos en 1983. Tras los muros del Institut Pasteur, los investigadores Françoise Barré-Sinoussi y Luc Montagnier acaban de identificar el virus del sida.",
+   "quote_text": null
+  },
+  {
+   "id": "fr-grands-projets-culture",
+   "title_en": "Los «grands projets» de Mitterrand y la nueva política cultural de Jack Lang",
+   "date_display": "1977 (Centro Pompidou) - años 1990 (pirámide del Louvre, Ópera Bastilla completadas)",
+   "location": [
+    "París (Centro Pompidou / Beaubourg, Museo de Orsay, Ópera Bastilla, Louvre, Biblioteca Nacional de Francia, La Villette / Ciudad de las Ciencias)",
+    "La Défense (Grande Arche)"
+   ],
+   "actors": [
+    "Valéry Giscard d'Estaing (presidente 1974-1981)",
+    "François Mitterrand (presidente 1981-1995)",
+    "Jack Lang (ministro de Cultura 1981-1986)"
+   ],
+   "summary": "El capítulo enseña la política cultural como una obra de firma presidencial. Giscard inauguró el Centro Pompidou (1977) y puso en marcha los proyectos del Museo de Orsay, la Ciudad de la Música y la Ciudad de las Ciencias de La Villette. Mitterrand completó estos proyectos y añadió sus propios «chantiers du président»: la Ópera Bastilla, la Grande Arche de la Défense, la Biblioteca Nacional de Francia y la pirámide del Louvre. La llegada de Jack Lang al Ministerio de Cultura en 1981 duplicó su presupuesto «de inmediato». La «politique culturelle» de Lang se enseña como un cambio de paradigma: apoyo estatal al cine industrial y a los artistas individuales, colaboración con las autoridades locales, subvenciones a nuevas formas artísticas, entre ellas la Fiesta de la Música (1982) y el cómic. El sector audiovisual se liberalizó en paralelo: se desmanteló el ORTF en 1974, se autorizaron las radios libres en octubre de 1981, se creó una Alta Autoridad de la Comunicación Audiovisual en 1982, se lanzó Canal+ en 1984 y se privatizó TF1 en 1987.",
+   "framing": "El capítulo presenta la política cultural presidencial como un acto de firma casi monárquico: Giscard y Mitterrand modelando cada uno el perfil de París. La Fiesta de la Música se enseña como modelo de cultura popular impulsada por el Estado. El capítulo no cuestiona el coste ni la función política de estos grands projets, ni los efectos sociales de la simultánea privatización de TF1. La sección de «culture jeune» también es notable: trata las casetes, los walkman, los CD, los videojuegos (Space Invaders, Pac-Man, Donkey Kong, la Nintendo NES) y los ordenadores personales como un único fenómeno nacional, con poca atención a la brecha digital que producía ese mismo periodo. Cita reparada: el borrador había omitido en silencio la frase intermedia («L'État travaille en partenariat avec les collectivités locales.») sin marca de elisión; restaurada con «[...]» en el punto de elisión (véase la _note del archivo).",
+   "quote_en": "Jack Lang desarrolló una nueva política cultural apoyando tanto a las industrias culturales, como el cine, como a los artistas individuales. Subvencionó todas las formas de creación artística y apoyó nuevas formas de cultura, como la música popular (la Fiesta de la Música en 1982) y el cómic.",
+   "quote_text": null
+  },
+  {
+   "id": "fr-mort-malik-oussekine-1986",
+   "title_en": "1986: Malik Oussekine muere a manos de la policía durante las protestas estudiantiles contra la ley Devaquet",
+   "date_display": "1986",
+   "location": [
+    "París (manifestaciones estudiantiles contra el proyecto Devaquet)"
+   ],
+   "actors": [
+    "Malik Oussekine (estudiante, muerto a manos de la policía)",
+    "el movimiento estudiantil contra la ley Devaquet"
+   ],
+   "summary": "En 1986, el gobierno de derechas busca derogar la ley Savary de 1984, que había reformado las universidades, e introducir la autonomía universitaria y la selección al ingreso mediante el proyecto Devaquet. Una fuerte movilización estudiantil obliga al gobierno a retirar el proyecto de ley, pero un joven, Malik Oussekine, muere a manos de la policía. El manual lo nombra. El capítulo enmarca el momento como el trágico colofón de un periodo de masificación y reforma educativa (ley Haby de 1975, el objetivo del 80% de bachilleres, las ZEP de 1981, la ley Savary de 1984) y como un ejemplo elocuente de los límites de la reforma impulsada por el Estado cuando esta se adelanta al consentimiento público.",
+   "framing": "El manual nombra a Malik Oussekine e imprime la causa de su muerte, una elección que el capítulo no extiende a otras muchas víctimas nombradas de la época. La mención es breve, dentro de un párrafo dedicado sobre todo a la educación de masas (ley Haby de 1975, ZEP de 1981, el objetivo del 80% de bachilleres, la ley Savary). La ley Devaquet se describe solo por su contenido, no por su recorrido parlamentario. El capítulo no aborda los juicios posteriores, el informe de la Fundación Désiré ni el lugar de Oussekine en la memoria colectiva francesa (hoy un jardín público de París lleva su nombre); se registra como encuadre, no como juicio de valor.",
+   "quote_en": "El proyecto de ley fue retirado tras una fuerte movilización estudiantil y la muerte de un joven, Malik Oussekine, a manos de la policía.",
+   "quote_text": null
+  },
+  {
+   "id": "fr-us-hyperpower-1991",
+   "title_en": "Estados Unidos como única hiperpotencia (1991)",
+   "date_display": "1991",
+   "location": [
+    "Global, centrado en Estados Unidos"
+   ],
+   "actors": [
+    "Estados Unidos",
+    "George H. W. Bush"
+   ],
+   "summary": "El fin de la Guerra Fría y la desaparición de la URSS en 1991 dejan a Estados Unidos como la única hiperpotencia mundial. Con más del 20% del PIB mundial y el 45% del gasto militar global, Estados Unidos asume el papel de «gendarme del mundo». El presidente George H. W. Bush proclama un «nuevo orden mundial» basado en el multilateralismo, la globalización económica y la difusión de la democracia liberal occidental.",
+   "framing": "El manual presenta el periodo inmediatamente posterior a la Guerra Fría como uno de dominio estadounidense y esperanza multilateral, pero señala con espíritu crítico que este «nuevo orden mundial» pronto se vio desafiado por conflictos y por el ascenso de nuevas potencias. El recuadro de vocabulario del propio capítulo atribuye el término «hyperpuissance» a Hubert Védrine, ministro de Asuntos Exteriores de Francia, quien lo acuñó en 1999 para describir esta supremacía estadounidense, un encuadre analítico marcadamente francés del poder de Estados Unidos tras la Guerra Fría. Tema recortado: «one-earth» (construcción de la paz entre naciones) encaja peor en este pasaje (el dominio unipolar de Estados Unidos y su papel de «gendarme du monde») que en el material aparte del capítulo sobre la CPI y la gobernanza de la ONU (fr-icc-founding-1998), donde el tema permanece ahora concentrado.",
+   "quote_en": "El fin de la Guerra Fría entre 1989 y 1991 trastoca las relaciones internacionales, ahora dominadas por Estados Unidos.",
+   "quote_text": null
+  },
+  {
+   "id": "fr-end-apartheid-1994",
+   "title_en": "El fin del apartheid en Sudáfrica (1994)",
+   "date_display": "1990-1994",
+   "location": [
+    "Sudáfrica"
+   ],
+   "actors": [
+    "Nelson Mandela",
+    "Frederik de Klerk",
+    "CNA"
+   ],
+   "summary": "Tras décadas de segregación racial, las sanciones internacionales y el fin de la Guerra Fría obligan al gobierno blanco sudafricano a negociar. En 1990, el presidente de Klerk levanta la prohibición del CNA y libera a Nelson Mandela tras 27 años de cárcel. El 27 de abril de 1994 se celebran las primeras elecciones multirraciales, que dan lugar a la presidencia de Mandela y al establecimiento de una Sudáfrica democrática y multirracial.",
+   "framing": "Presentado como un raro éxito de la presión internacional y la negociación, un modelo de transición pacífica. El manual incluye testimonios de víctimas y la Comisión de la Verdad y la Reconciliación. Número de página corregido: de la conjetura 307 de la redactora a la 306 que indica el propio encabezado de esta sección (según la regla del brief: citar solo la página que el propio encabezado muestra).",
+   "quote_en": "El 27 de abril de 1994, Nelson Mandela y otros sudafricanos negros votaron por primera vez en su vida.",
+   "quote_text": null
+  },
+  {
+   "id": "fr-rwanda-genocide-1994",
+   "title_en": "El genocidio de Ruanda (1994)",
+   "date_display": "abril-julio de 1994",
+   "location": [
+    "Ruanda"
+   ],
+   "actors": [
+    "extremistas hutus",
+    "víctimas tutsis",
+    "comunidad internacional"
+   ],
+   "summary": "De abril a julio de 1994, tras el asesinato del presidente Habyarimana, entre 800.000 y 1 millón de tutsis son exterminados sistemáticamente por los hutus. El genocidio fue preparado por un racismo de larga data, y la comunidad internacional permaneció en gran medida pasiva, interviniendo demasiado tarde con la Operación Turquesa y la UNAMIR.",
+   "framing": "El manual critica la inacción de la comunidad internacional, señalando que se trata del mayor genocidio desde 1945. Destaca el fracaso del «nuevo orden mundial» a la hora de prevenir atrocidades masivas.",
+   "quote_en": "De abril a julio de 1994, tras el asesinato del presidente ruandés Juvénal Habyarimana, entre 800.000 y 1 millón de tutsis fueron exterminados por los hutus en Ruanda.",
+   "quote_text": null
+  },
+  {
+   "id": "fr-icc-founding-1998",
+   "title_en": "Fundación de la Corte Penal Internacional (1998)",
+   "date_display": "1998",
+   "location": [
+    "Roma, Italia; La Haya, Países Bajos"
+   ],
+   "actors": [
+    "Naciones Unidas",
+    "Carla Del Ponte",
+    "diversos Estados"
+   ],
+   "summary": "En 1998, el Estatuto de Roma instituye la Corte Penal Internacional en La Haya, una institución permanente para perseguir el genocidio, los crímenes de guerra y los crímenes contra la humanidad. Representó un paso importante hacia la justicia internacional, aunque las grandes potencias nombradas por el capítulo —Estados Unidos, Rusia, Israel e Irán— se negaron a reconocerla.",
+   "framing": "Presentado como un desarrollo esperanzador para la justicia global, pero con la salvedad de que las grandes potencias la rechazaron, lo que ilustra los límites del multilateralismo. La propia lista de Estados objetores del capítulo es Estados Unidos, Rusia, Israel e Irán, no China, que el resumen del borrador había sustituido por error (corregido; véase la _note del archivo). Número de página corregido: de la conjetura 305 de la redactora a la 304 que indica el propio encabezado de esta sección.",
+   "quote_en": "En 1998 se fundó en La Haya una institución permanente: la Corte Penal Internacional (CPI). Pero Estados Unidos, Rusia, Israel e Irán se niegan a reconocer esta jurisdicción penal universal.",
+   "quote_text": null
+  },
+  {
+   "id": "fr-911-attacks-2001",
+   "title_en": "Los atentados del 11 de septiembre de 2001",
+   "date_display": "11 de septiembre de 2001",
+   "location": [
+    "Nueva York; Washington D. C.; Shanksville, Pensilvania, Estados Unidos"
+   ],
+   "actors": [
+    "Al Qaeda (Osama bin Laden)",
+    "George W. Bush",
+    "cerca de 3.000 víctimas"
+   ],
+   "summary": "El 11 de septiembre de 2001, cuatro aviones comerciales son secuestrados por terroristas de Al Qaeda y se estrellan contra las torres del World Trade Center, el Pentágono y un campo de Pensilvania. Cerca de 3.000 personas mueren. El presidente George W. Bush declara una «guerra global contra el terrorismo», que desemboca en las invasiones de Afganistán (2001) e Irak (2003), las cuales dividen a la comunidad internacional y, en última instancia, no logran establecer democracias estables.",
+   "framing": "Este acontecimiento se presenta como un trauma profundo que puso fin al optimismo del «nuevo orden mundial» y que llevó a un controvertido unilateralismo estadounidense, a escándalos de tortura y al fracaso de la construcción de naciones. La afirmación de que las invasiones «dividieron a la comunidad internacional» y «en última instancia no lograron establecer democracias estables» se desarrolla más ampliamente en una sección anterior del capítulo, «Le tournant du 11 septembre 2001» (Cours 2, manual, pp. 308-309), que también cubre el escándalo de la tortura (Guantánamo, Abu Ghraib) y la retirada estadounidense incompleta; el resumen de este evento se apoya en ambos pasajes, no solo en el point de passage citado en el localizador de la cita.",
+   "quote_en": "El 11 de septiembre de 2001, Estados Unidos sufrió varios atentados simultáneos reivindicados por Osama bin Laden, el líder de la organización terrorista Al Qaeda.",
+   "quote_text": null
+  },
+  {
+   "id": "fr-brics-summit-2009",
+   "title_en": "La primera cumbre de los BRICS y el ascenso de China (2009)",
+   "date_display": "2009",
+   "location": [
+    "Ekaterimburgo, Rusia; global"
+   ],
+   "actors": [
+    "Brasil",
+    "Rusia",
+    "India",
+    "China",
+    "Sudáfrica (incorporada en 2011)",
+    "Xi Jinping"
+   ],
+   "summary": "En 2009, la primera cumbre de los BRICS reúne a Brasil, Rusia, India y China (a las que se suma Sudáfrica en 2011). Estas economías emergentes representaban el 42% de la población mundial y el 60% del crecimiento global. En 2015 crean el Nuevo Banco de Desarrollo, con sede en Shanghái, para contrapesar al Banco Mundial, con sede en Washington D. C.",
+   "framing": "El manual trata a los BRICS como una de varias «nouvelles alliances» paralelas que remodelan el orden multipolar (la misma sección del Cours 3 perfila por separado las propias ambiciones de China, el acercamiento sino-ruso y la Iniciativa de la Franja y la Ruta como subpuntos independientes con nombre propio; véanse los eventos complementarios fr-china-ambitious-power y fr-belt-and-road-2013). Las estadísticas del 42% de población y el 60% de crecimiento son el propio anclaje probatorio del capítulo para la pretensión de los BRICS de estar remodelando el peso económico mundial. Resumen recortado de su referencia anticipada a China/Xi/la Franja y la Ruta, ahora cubierta por esos eventos complementarios en lugar de duplicarse aquí.",
+   "quote_en": "En 2009, cuatro Estados decidieron afirmarse en las relaciones internacionales y en la economía mundial: Brasil, Rusia, India y China. Sudáfrica se les unió en 2011.",
+   "quote_text": null
+  },
+  {
+   "id": "fr-china-ambitious-power",
+   "title_en": "China: una potencia ambiciosa",
+   "date_display": "2013-2017",
+   "location": [
+    "China",
+    "mar de China Meridional",
+    "Yibuti"
+   ],
+   "actors": [
+    "China",
+    "Xi Jinping"
+   ],
+   "summary": "En el panorama que el capítulo traza del giro multipolar del siglo XXI, China se perfila como una de tres grandes historias de potencia, junto a Estados Unidos y Rusia. Desde que Xi Jinping llegó al poder en 2013, enseña el capítulo, el «taller del mundo» persigue abiertamente ambiciones globales: afirma su control sobre el mar de China Meridional y abre en 2017 su primera base militar en el extranjero, en Yibuti. Con el segundo mayor presupuesto militar y la segunda mayor economía del mundo, China lleva a numerosos observadores, señala el capítulo, a concluir que la hiperpotencia estadounidense ya pertenece al pasado.",
+   "framing": "Uno de tres perfiles de potencia paralelos y nombrados en este Cours («Les États-Unis: toujours la première puissance mondiale» / «La Chine: une puissance ambitieuse» / «La Russie: le renouveau d'une puissance»), a cada uno de los cuales se dedica un peso textual aproximadamente igual; esta auditoría respeta esa equidad en lugar de adoptar la valoración más alta de emphasis-5 del borrador del shadow o su etiqueta temática de «power-hunger», que suena más cautelar y moralizada que el registro llanamente analítico de este pasaje (contrástese con la descripción, en la misma página, de la guerra de Georgia y la anexión de Crimea por Rusia como «armes»). Incorporado a partir del lead fr-ht-09-china-xi-ascent del coverage-diff; el único contenido sobre la China de la década de 2010 de la redactora primaria (deepseek) vivía dentro del resumen de fr-brics-summit-2009, que esta auditoría ha recortado ahora que existe este evento propio (evitando la doble cobertura, según la misma lógica que el agente A8 aplicó a la división Corea/Vietnam de ht-05).",
+   "quote_en": "Liderado desde 2013 por Xi Jinping, el «taller del mundo» despliega hoy sus ambiciones globales. China afirma su control sobre el mar de China Meridional y en 2017 inaugura su primera base en el extranjero, en Yibuti.",
+   "quote_text": null
+  },
+  {
+   "id": "fr-belt-and-road-2013",
+   "title_en": "La Iniciativa de la Franja y la Ruta de China (2013)",
+   "date_display": "2013 (anuncio)",
+   "location": [
+    "China",
+    "Asia Central",
+    "Europa"
+   ],
+   "actors": [
+    "China"
+   ],
+   "summary": "Como segunda vertiente nombrada del ascenso de China, el capítulo describe las «Nuevas Rutas de la Seda»: un vasto proyecto de infraestructuras que China da a conocer en 2013 para vincular a más de sesenta países mediante el ferrocarril, la carretera y el mar, atravesando Asia Central y el mar Rojo hasta Europa. El capítulo califica la inversión de «colosal» y las preocupaciones que suscita de «numerosas», pero trata el proyecto sobre todo como un nuevo eje que se está trazando entre China y Europa.",
+   "framing": "Un subpunto propio y nombrado dentro de «De nouvelles alliances», junto al acercamiento sino-ruso (OCS) y los BRICS/el Nuevo Banco de Desarrollo (véase el evento complementario fr-brics-summit-2009); esta auditoría los mantiene separados dado que el propio capítulo dedica a cada uno su propio encabezado en negrita en lugar de tratarlos como una sola historia. Incorporado a partir del lead fr-ht-09-belt-road-2013 del coverage-diff, una omisión real y no un falso negativo del emparejador: el único contenido sobre la Franja y la Ruta de la primaria era una cláusula dentro del resumen de fr-brics-summit-2009, ahora recortada. Nota de registro: los propios libros de texto de China enseñan un proyecto relacionado bajo un lema más amplio, «construir una comunidad de futuro compartido para la humanidad» (cn-community-shared-future), un socio más laxo que una correspondencia directa, registrado para que la etapa de consolidación lo valore.",
+   "quote_en": "Un vasto proyecto presentado por China en 2013, que aspira a conectar a más de sesenta países desde China hasta Europa, pasando por Asia Central y el mar Rojo, mediante acuerdos comerciales e infraestructuras ferroviarias, viarias y marítimas por igual.",
+   "quote_text": null
+  },
+  {
+   "id": "fr-trump-xi-tensions",
+   "title_en": "Trump y Xi: una asociación ambigua y tensa",
+   "date_display": "2016-2018",
+   "location": [
+    "Estados Unidos",
+    "China"
+   ],
+   "actors": [
+    "Donald Trump",
+    "Xi Jinping",
+    "Estados Unidos",
+    "China"
+   ],
+   "summary": "El capítulo se abre con este emparejamiento como su propio argumento visual: una fotografía de 2017 del rígido apretón de manos entre Trump y Xi, con un pie de foto que lo presenta como prueba de que el ascenso de China y el nuevo aislacionismo estadounidense están «redistribuyendo las cartas del poder». El capítulo desarrolla más adelante esta idea en términos de política concreta —el giro proteccionista de Trump tras 2016 y una auténtica guerra comercial con China estallada en 2018—, pero la imagen inicial en sí se ofrece antes de que nada de eso se explique, como la tesis visual del capítulo para toda la unidad.",
+   "framing": "Esta es la imagen inaugural propia del capítulo (Ouverture, Doc. 1), una ubicación estructuralmente destacada, reflejada por la fotografía de la Guerra del Golfo que abre la misma página, es decir, el libro enmarca todo su arco de la posguerra fría entre estas dos fotografías. El hecho de la guerra comercial en sí («la menace d'une guerre commerciale est devenue réalité en 2018») aparece solo en una única cláusula mucho más adelante, en el Cours 3, apartado B: escasamente narrado en relación con su prominencia visual. Incorporado a partir del lead fr-ht-09-trump-china-trade del coverage-diff.",
+   "quote_en": "El ascenso de China y la nueva política aislacionista de Estados Unidos redistribuyen las cartas del poder. El tenso apretón de manos de los dos líderes capta la ambigüedad de las relaciones políticas y comerciales entre ambos países.",
+   "quote_text": null
+  },
+  {
+   "id": "fr-maastricht-treaty",
+   "title_en": "El Tratado de Maastricht: de la CEE a la Unión Europea (1993)",
+   "date_display": "noviembre de 1993 (entrada en vigor del Tratado de Maastricht, firmado en 1992)",
+   "location": [
+    "Maastricht, Países Bajos",
+    "instituciones de la Unión Europea"
+   ],
+   "actors": [
+    "François Mitterrand",
+    "Helmut Kohl",
+    "Jacques Delors",
+    "Estados miembros de las Comunidades Europeas"
+   ],
+   "summary": "El manual presenta el Tratado de Maastricht como el momento fundacional de la Unión Europea, que transforma la CEE en una unión política con nuevas competencias en política exterior, justicia y asuntos de interior. Destaca la creación de la ciudadanía europea, el refuerzo del Parlamento Europeo y la introducción de una «Europa de los ciudadanos». El tratado también suscitó debates entre federalistas y soberanistas, con aprobaciones ajustadas en los referéndums y exenciones («opt-outs») de algunos Estados, como el Reino Unido.",
+   "framing": "El tratado se presenta como la integración regional más avanzada del mundo, subrayando tanto sus logros como las controversias que generó: federalismo frente a soberanía, exenciones y referéndums. Se destaca el papel de los dirigentes franceses y alemanes, así como las innovaciones institucionales. Aviso de divergencia: los propios eventos sobre la formación de la UE de México y de Estados Unidos anclan en este mismo momento de Maastricht pero en clave más cálida; México llama a la Unión una que «liberó a sus ciudadanos de restricciones» sin mención alguna de la fractura federalista/soberanista con la que abre este capítulo; el relato estadounidense inserta el mismo momento en un arco más largo de 1951-2020 construido en torno al propio discurso de de Gaulle de 1963 vetando la entrada británica en la CEE.",
+   "quote_en": "En noviembre de 1993, las comunidades europeas (CEE, Euratom, etc.) se fusionan en una «Unión Europea», con la entrada en vigor del Tratado de Maastricht (firmado en 1992).",
+   "quote_text": null
+  },
+  {
+   "id": "fr-channel-tunnel",
+   "title_en": "El Túnel bajo el Canal: un proyecto franco-británico para la integración europea",
+   "date_display": "1986 (acuerdo) - 1994 (inauguración)",
+   "location": [
+    "Coquelles, Francia",
+    "Folkestone, Reino Unido",
+    "Canal de la Mancha"
+   ],
+   "actors": [
+    "François Mitterrand",
+    "la reina Isabel II",
+    "Jacques Delors",
+    "gobiernos británico y francés"
+   ],
+   "summary": "El manual presenta el Túnel bajo el Canal de la Mancha como un símbolo concreto de la integración europea, que conecta el Reino Unido con el continente. Subraya la larga historia del proyecto, las difíciles negociaciones políticas y el apoyo financiero de la UE. El túnel se describe como un enlace de transporte crucial que impulsó el comercio, el turismo y los lazos culturales entre el Reino Unido y Europa, transportando millones de pasajeros y mercancías cada año.",
+   "framing": "El túnel se presenta como un ejemplo exitoso de cooperación europea, subrayando sus beneficios económicos y culturales. Se destaca el papel del apoyo de la UE, y el evento se enmarca como una contribución a la integración más que como una mera obra de infraestructura.",
+   "quote_en": "El Túnel bajo el Canal ha permitido el desarrollo de nuevos mercados y modelos de negocio que hoy son esenciales para nuestra vida cotidiana.",
+   "quote_text": null
+  },
+  {
+   "id": "fr-euro-introduction",
+   "title_en": "El euro: adopción, circulación y debates (1999-2002)",
+   "date_display": "enero de 1999 (adopción virtual) - 1 de enero de 2002 (circulación física)",
+   "location": [
+    "Unión Europea (zona euro)"
+   ],
+   "actors": [
+    "Banco Central Europeo",
+    "Estados miembros",
+    "Jean Quatremer (periodista)",
+    "Marine Le Pen"
+   ],
+   "summary": "El manual presenta el euro como un paso importante en la integración europea, previsto por el Tratado de Maastricht, adoptado en 1999 y puesto en circulación en 2002. Facilitó el comercio y simbolizó la unidad, pero la crisis económica de 2009 expuso sus debilidades: economías divergentes, ausencia de unión fiscal y crisis de deuda soberana. El capítulo incluye debates sobre la incompletud del euro, el dominio alemán y los llamamientos a la salida de políticos nacionalistas como Marine Le Pen, mientras que la adopción del euro por Estonia en 2011 se presenta como una señal de confianza.",
+   "framing": "El euro se presenta a la vez como un éxito y como un proyecto inacabado. El manual subraya los beneficios económicos pero también las tensiones políticas, en especial el papel alemán y las políticas de austeridad durante la crisis. La inclusión de una cita de Marine Le Pen muestra el auge del euroescepticismo.",
+   "quote_en": "Los padres fundadores sabían que estaban haciendo una obra incompleta al crear una moneda sin un Estado.",
+   "quote_text": null
+  },
+  {
+   "id": "fr-eastern-enlargement-2004",
+   "title_en": "La gran ampliación al Este de 2004",
+   "date_display": "1 de mayo de 2004 (adhesión de 10 países)",
+   "location": [
+    "Unión Europea (10 nuevos Estados miembros, en su mayoría de Europa Central y del Este)"
+   ],
+   "actors": [
+    "países candidatos de Europa Central y del Este",
+    "Estados miembros de la Unión Europea"
+   ],
+   "summary": "El manual presenta la ampliación de 2004 como una oportunidad histórica de unificar Europa tras la Guerra Fría, que amplía la UE a diez nuevos Estados miembros, en su mayoría de Europa del Este. Destaca los criterios de adhesión de 1993 —el acervo comunitario, la democracia y una economía de mercado— y las medidas de transición financiera para los nuevos miembros. La ampliación continuó con Bulgaria y Rumanía en 2007 y con Croacia en 2013, hasta alcanzar los 28 miembros. Sin embargo, también suscitó debates sobre la dilución de la UE y los límites de una nueva ampliación.",
+   "framing": "La ampliación se enmarca de forma positiva como una reunificación de Europa, pero el manual también señala los retos: disparidades económicas, la necesidad de reformas institucionales (Tratado de Niza) y las críticas de quienes la vieron como una «zona de libre comercio» demasiado amplia.",
+   "quote_en": "Es una oportunidad histórica de unificar el continente europeo en una única entidad democrática y ampliar el mercado interior.",
+   "quote_text": null
+  },
+  {
+   "id": "fr-brexit",
+   "title_en": "El Brexit: la salida del Reino Unido de la Unión Europea (2016-2020)",
+   "date_display": "23 de junio de 2016 (referéndum) - 1 de febrero de 2020 (salida formal, según la data del capítulo)",
+   "location": [
+    "Reino Unido",
+    "Unión Europea"
+   ],
+   "actors": [
+    "electorado británico",
+    "gobierno del Reino Unido",
+    "instituciones de la Unión Europea"
+   ],
+   "summary": "El manual presenta el Brexit como una decisión histórica en la que los ciudadanos británicos votaron por salir de la UE, lo que condujo a negociaciones largas y complejas y a la salida del Reino Unido el 1 de febrero de 2020. Se describe como una situación sin precedentes que puso a prueba la unidad de la UE. El capítulo señala que algunos temían que el Brexit debilitara a la UE, mientras que otros lo vieron como un desafío que superar. El evento se sitúa en el contexto del auge del nacionalismo y el euroescepticismo.",
+   "framing": "El Brexit se presenta como una gran crisis y un síntoma de divisiones más profundas dentro de la UE. El manual subraya la solidaridad de la UE durante las negociaciones y la incertidumbre que generó. El evento se usa para ilustrar los retos de la integración europea. Aviso de divergencia: este capítulo data la salida del Reino Unido «1er février 2020» (cómputo centroeuropeo del plazo del 31 de enero de 2020 a las 23:00 GMT), mientras que el relato estadounidense de OpenStax sobre la misma salida indica «January 31, 2020»: el mismo instante, dos fechas de calendario, sin que ninguno de los dos libros lo señale. Ningún tema existente capta el espíritu propio del Brexit —un Estado miembro que recupera su soberanía al marcharse, distinto de la «liberación» (de un dominio extranjero) o de una «derrota» militar—, por lo que se registra en themes_proposed en lugar de forzarlo dentro de una clave ya existente.",
+   "quote_en": "En 2016, los británicos deciden por referéndum iniciar el proceso de salida de la UE: es el Brexit.",
+   "quote_text": null
+  },
+  {
+   "id": "fr-v-republic-1958",
+   "title_en": "La fundación de la V República: una duradera «república monárquica»",
+   "date_display": "28 de septiembre de 1958",
+   "location": [
+    "Francia"
+   ],
+   "actors": [
+    "Charles de Gaulle",
+    "el pueblo francés (mediante referéndum)"
+   ],
+   "summary": "El capítulo se abre con un acto fundacional: el referéndum del 28 de septiembre de 1958 que instaura la V República, todavía vigente 60 años después. El manual subraya su longevidad y su carácter peculiar: el apego de Francia a los principios republicanos, a los derechos humanos y a la soberanía popular, combinado con una preeminencia del poder ejecutivo que le vale el calificativo de «república monárquica». Desde el inicio, la República se presenta como un régimen que debe evolucionar continuamente para seguir el ritmo de la sociedad francesa.",
+   "framing": "El manual enmarca la V República como una paradoja: republicana en principio, ejecutiva en la práctica. La etiqueta de «república monárquica» se enseña como una caracterización recurrente, que señala tanto la continuidad con las tradiciones francesas de ejecutivo fuerte como la tensión sin resolver entre democracia y autoridad. Notablemente ausente de esta apertura: cualquier relato de la crisis argelina que desencadenó el momento fundacional.",
+   "quote_en": "hasta el punto de que a menudo se la llama una «república monárquica»",
+   "quote_text": null
+  },
+  {
+   "id": "fr-loi-defferre-1982",
+   "title_en": "Las leyes Defferre de 1982: Francia descubre la descentralización",
+   "date_display": "1982",
+   "location": [
+    "Francia — regiones, departamentos, municipios"
+   ],
+   "actors": [
+    "Gaston Defferre (ministro del Interior) y el gobierno Mauroy",
+    "los préfets",
+    "los consejos regionales, departamentales y municipales recién elegidos"
+   ],
+   "summary": "El manual enseña que hasta 1982 la V República era un Estado centralizado, con todas las decisiones fluyendo desde París a través de los préfets. La ley Defferre de 1982 se presenta como un punto de inflexión: los poderes y los presupuestos se transfirieron de los préfets a los consejos regionales, departamentales y municipales elegidos, abriendo camino a una «república de proximidades». La descentralización se inscribe después en la Constitución en 2003, se amplía con la reforma regional de enero de 2015 (de 22 a 13 regiones) y se extiende de nuevo con la ley de Compromiso y Proximidad de 2019.",
+   "framing": "La descentralización se enmarca como un proyecto continuo de varias décadas y no como una reforma única. El manual dedica un espacio considerable a la resistencia: el titular de Le Monde de 2001, «L'État annonce, les collectivités paient», enseña a los alumnos que a finales de los años noventa y en la década de 2000 siguió una fase de «recentralización», con un refuerzo renovado de los poderes de los préfets. La tensión sin resolver entre el centro y las regiones —enmarcada explícitamente como «des États dans l'État?»— se presenta como algo aún vigente.",
+   "quote_en": "En 1982, la ley Defferre puso en marcha la descentralización al transferir parte de los poderes y presupuestos de los préfets a los consejos regionales, departamentales y municipales.",
+   "quote_text": null
+  },
+  {
+   "id": "fr-parity-law-2000",
+   "title_en": "La ley de paridad de 2000: las mujeres entran en la política representativa",
+   "date_display": "1996 - 6 de junio de 2000",
+   "location": [
+    "Francia — Asamblea Nacional, Senado, partidos políticos"
+   ],
+   "actors": [
+    "Édith Cresson, Simone Veil y otras ocho firmantes del «Manifiesto de las diez» de 1996",
+    "movimientos feministas",
+    "el gobierno Jospin (1997-2002)",
+    "Françoise Gaspard (teórica de la paridad y política)"
+   ],
+   "summary": "El capítulo traza una campaña de veinte años por la paridad: desde la ordenanza de 1944 que finalmente concedió a las mujeres francesas el voto y el derecho a presentarse a elecciones, pasando por el «Manifiesto de las diez» de 1996 que exigía cuotas y discriminación positiva constitucional, hasta la reforma constitucional de 1999 y, finalmente, la ley del 6 de junio de 2000, que obligó a los partidos a presentar igual número de hombres y mujeres en las elecciones. La paridad se enseña como un «révélateur»: hace visible la persistencia del dominio masculino en la vida pública y el reparto desigual del trabajo doméstico. Una ley posterior, del 4 de agosto de 2014, amplía la paridad a todos los ámbitos de la vida social.",
+   "framing": "El capítulo enseña la paridad como un logro constitucional y, a la vez, como un proyecto inacabado: las mujeres siguen ganando un 24% menos que los hombres en Francia, y las luchas del #MeToo posteriores a 2017 se centran en la violencia sexual, el acoso y el feminicidio. El manual enmarca la paridad como algo que «revela» más que resuelve el dominio masculino —un encuadre cuidadoso y nada triunfalista— y cierra la sección con un colofón del mundo del arte (el festival de fotografía de Arlés) para mostrar que la paridad se extiende más allá de la política electoral hacia la cultura. Aviso de divergencia: el relato propio de México sobre su ley de sufragio femenino de 1953 (mx-voto-femenino) atribuye el mérito de la reforma, por su nombre, a dos presidentes varones («un acto de eminente justicia») y no nombra a ninguna sufragista; este capítulo francés hace lo contrario, abriendo con las diez mujeres que firmaron el manifiesto de 1996 y nombrando a dos de ellas.",
+   "quote_en": "Y si la Constitución debe modificarse para introducir la discriminación positiva, estamos a favor, convencidas como estamos de que la mayoría de nuestros conciudadanos también lo están.",
+   "quote_text": null
+  }
+ ]
+}

@@ -1,0 +1,657 @@
+{
+ "kind": "events",
+ "events": [
+  {
+   "id": "cn-wwi-awakening",
+   "title_en": "第一次世界大战与民族民主意识的觉醒",
+   "date_display": "1914—20世纪20年代",
+   "location": [
+    "欧洲",
+    "亚洲",
+    "非洲",
+    "中国",
+    "印度支那",
+    "印度"
+   ],
+   "actors": [
+    "殖民地士兵",
+    "胡志明",
+    "圣雄甘地",
+    "贾瓦哈拉尔·尼赫鲁",
+    "五四知识分子"
+   ],
+   "summary": "英法把来自印度、阿尔及利亚、突尼斯和摩洛哥的殖民地士兵投入了战壕——教材并不掩饰这场战争的残酷，却指出，正是这些士兵在为宗主国浴血奋战并赢得胜利之后归国,以自己的经历证明了白人从来就没有统治有色人种的天命。民族自决作为一种武器在殖民地间蔓延，在亚洲表现得尤为深刻：中国在巴黎和会上未能收回山东，由此引发五四运动，一批知识分子转向马克思主义，最终促成中国共产党的成立；胡志明因法国拒绝给予印度支那独立而失望，加入法国共产党，转而投身武装民族解放；在印度，甘地的非暴力不合作运动持续进行，尼赫鲁则进一步提出了完全独立的诉求。教材借一位法国官员自己的话作出结论：参战的十七万五千名非洲士兵“在法国和佛兰德斯的战壕里，为旧非洲掘下了坟墓”。",
+   "framing": "本单元情感的高潮所在：教材把一位法国殖民地官员对帝国自己写下的凄怆墓志铭，与一位法国总督1926年“一切都变了……就连亚洲本身也变了”的坦承并列——对帝国的谴责出自殖民者自己之口，而非教材的断言。中国的五四运动与中共建党，在越南、印度等多条并行的民族叙事中被给予了突出地位，被呈现为一场真正全球性觉醒中的一条线索，而非唯一焦点。",
+   "quote_en": "The 175,000 African soldiers who took part in the First World War dug the grave of the old Africa in the trenches of France and Flanders.",
+   "quote_text": null
+  },
+  {
+   "id": "cn-wwii-colonial-collapse",
+   "title_en": "第二次世界大战与世界殖民体系的瓦解",
+   "date_display": "1941—1962年",
+   "location": [
+    "欧洲",
+    "亚洲",
+    "非洲",
+    "朝鲜",
+    "台湾",
+    "阿尔及利亚"
+   ],
+   "actors": [
+    "反法西斯同盟",
+    "温斯顿·丘吉尔",
+    "夏尔·戴高乐"
+   ],
+   "summary": "教材称第二次世界大战给了殖民主义致命一击：为了彻底击败法西斯，同盟国接连发表了一系列战时宣言——《大西洋宪章》、关于被解放的欧洲的雅尔塔宣言、《联合国宪章》——首次把民族自决和废除殖民主义确立为一项政治原则，而不仅仅是一种愿望。日本战败使朝鲜获得解放，台湾回归中国；埃及、尼加拉瓜和墨西哥随之出现独立与民主运动，教材称之为20世纪第二次民族民主革命的大浪潮。全文的结尾画面，是两个帝国的守护者身不由己地被历史裹挟而去：曾誓言自己出任首相“不是为了主持大英帝国的清算”的丘吉尔，还是眼睁睁看着帝国瓦解；戴高乐面对阿尔及利亚的武装斗争，最终别无选择，只能签署承认其独立的《埃维昂协议》。教材总结道，这个存续数百年的世界殖民体系“终于土崩瓦解，退出了历史舞台”。",
+   "framing": "经覆盖率比对新增：主稿（deepseek）的初稿漏掉了整整一个独立子节——第二次世界大战与世界殖民体系的瓦解，连同其自身的“学习聚焦”框和三段原始引文（《大西洋宪章》《雅尔塔宣言》《联合国宪章》）——直接从“一战觉醒”跳到了战后新兴国家的文化建设；第二家（haiku）草稿中的cn-wwii-colonial-system-collapse正好指出了这一缺口。相较于一战条目中的“觉醒”，这里标志着明显的升级：国际体系本身在“政治理论上”宣告殖民主义不再合法，其结局被叙述为不可逆转——即便帝国最坚定的捍卫者也无力阻挡。朝鲜的解放与台湾回归中国被并入与阿尔及利亚、埃及同一场全球非殖民化浪潮之中，被呈现为与那个时代反殖民潮流一体，而非单独凸显。",
+   "quote_en": "As for British Prime Minister Churchill, although he strove with all his strength to preserve the British Empire and refused to be 'the Prime Minister who tolled the bell for the British Empire,' the British Empire nonetheless soon dissolved.",
+   "quote_text": null
+  },
+  {
+   "id": "cn-cai-yuanpei-peking-university-reform",
+   "title_en": "从京师大学堂到蔡元培的现代大学",
+   "date_display": "1898—1916年",
+   "location": [
+    "北京"
+   ],
+   "actors": [
+    "蔡元培",
+    "北京大学"
+   ],
+   "summary": "教材称，1898年戊戌变法期间创办的京师大学堂，既是中国第一所由中央设立的综合性大学，又是当时全国最高教育行政机关，堪称“中国教育近代化的标志”。它于1912年更名为北京大学，1916年蔡元培就任校长后又经历了一次转型，打破了大学是为造就官员和积累财富而设的旧观念。教材直接引用了蔡元培就职演说中的原话：入法科者，非为做官；入商科者，非为致富——他们来此，只是为了求学问。在这一办学宗旨之下，北京大学成为新文化运动与学术研究的中心，教材将这场转型视为中国现代大学诞生不可分割的一部分；同一页还提及另一条较早、平行展开的脉络——容闳1872至1875年间选送120名幼童留美，以及新文化运动时期的赴法勤工俭学运动——认为它们同样为建设现代中国播下了人才的种子。",
+   "framing": "相隔二十年的两个时刻——1898年维新变法期间的创校与1916年蔡元培的就职演说——被讲述为同一场自我重塑的连续行动，创校本身在教材中的定性用语（“标志”，即一个里程碑）也在其中发挥了真实的解释作用。蔡元培的演说被直接、大段引用，是整个学校教育部分中教材最鲜明的第一人称声音，其功能更像是这所学府的立校精神，而非单纯的人物传记。覆盖率比对说明：第二家（haiku）草稿中的cn-beijing-university-education-reform指出，主稿中较窄的“仅1916年”框架遗漏了1898年建校这一独立且教材着重强调的里程碑；由于这两个时刻涉及同一机构、同一页面内容，此处将其并入本条目，而非另立一条，以尊重本单元事件数量的上限。",
+   "quote_en": "So you gentlemen must hold firmly to your purpose and come here to seek learning. Those who enter the faculty of law are not here to become officials; those who enter the faculty of commerce are not here to get rich.",
+   "quote_text": null
+  },
+  {
+   "id": "cn-printed-book-revolution",
+   "title_en": "印刷书籍的诞生",
+   "date_display": "公元105年至约1450年",
+   "location": [
+    "中国",
+    "德国"
+   ],
+   "actors": [
+    "蔡伦",
+    "毕昇",
+    "约翰内斯·古腾堡"
+   ],
+   "summary": "教材开篇即称，书籍是文化传承的主要载体，其源流可追溯至公元前30世纪左右埃及的莎草纸卷轴与中国自身的简牍帛书，此后历经一连串技术进步：公元105年蔡伦改进造纸术，唐代出现雕版印刷，北宋毕昇发明泥活字，被称为一次质的飞跃。约15世纪中叶，德国人古腾堡将这些技术潮流与金属活字结合，教材将这一事件视为具有决定性象征意义，因为它直接催生了现代印刷书籍，进而带来了报刊杂志。教材的结论毫不含糊：印刷书籍是一场革命性的变革，因为书籍不再为少数人所独占，教材认为这一变化提升了普通民众的文化素养，推动了“各民族的发展”。",
+   "framing": "中国与德国的发明（造纸、活字、古腾堡印刷机）被叙述为通向同一结果——书籍的大众化——的一条累积性序列，但并未明确断言中国技术曾传入或影响古腾堡；教材对两个传统都给予肯定，却止步于不去划出一条传播的线索，因此本事件刻意未标注“taught-the-world”（那种彰功式的定性需要教材本身明确断言其影响，而这里并没有这样做，不同于本书自己的cn-four-inventions条目，那里明确引用马克思，将中国的发明与欧洲资产阶级的崛起直接挂钩）。建议主题'guardians-of-memory'：学校、印刷、图书馆和博物馆——本单元自己命名的四种文化传承“载体”——共有一种knowledge-quest（那更关乎个人求索者，而非机构/技术）未能完全捕捉的精神；参见下文图书馆与博物馆条目中的同一建议。",
+   "quote_en": "The birth of the printed book can be called a revolutionary transformation: control of books no longer belonged to a small minority. This greatly advanced the popularization of culture, and was of great significance for raising people's cultural attainment and promoting the development of all peoples.",
+   "quote_text": null
+  },
+  {
+   "id": "cn-palace-museum-founding",
+   "title_en": "故宫博物院成立，守护清宫旧藏",
+   "date_display": "1925—2003年",
+   "location": [
+    "北京故宫"
+   ],
+   "actors": [
+    "故宫博物院"
+   ],
+   "summary": "1925年10月10日，故宫博物院在紫禁城内开院，明确以保护清宫遗留下来的珍贵文物为宗旨——教材以此作为一段更长博物馆历史的落脚点，与之并列讲述的还有：1912年设立、1926年开馆的国立历史博物馆筹备处；1933年提议筹建、因战乱延误直到1948年才完成第一期工程的国立中央博物院；1959年成立的中国人民革命军事博物馆与中国历史博物馆（及中国革命博物馆），二者于2003年合并为中国国家博物馆，如今是全球单体建筑面积最大的博物馆。教材指出，1949年以后，国家拨付、社会征集与私人捐赠使故宫博物院的藏品远远超出了最初继承的清宫旧藏，如今已逾186万件，其中一级文物超过8000件。教材总结道，中国的博物馆合力“展现出中华文明血脉的延续与灿烂”。",
+   "framing": "将1925年定格为从帝王私产转向现代公共信托机构的转折点，随后以1949年后藏品的持续增长与2003年国家博物馆的合并作为国家积极守护文化遗产的例证，而没有过多着墨于中间几十年间的动荡（国立中央博物院1948年完工延误，仅被归因于“战乱的影响”，未作详述）。",
+   "quote_en": "The Palace Museum, located within the Forbidden City in Beijing, was founded on 10 October 1925, established to protect the cultural treasures left behind by the Qing imperial court.",
+   "quote_text": null
+  },
+  {
+   "id": "cn-gaokao-restoration-post-crc",
+   "title_en": "文化大革命对教育的破坏与高考的恢复",
+   "date_display": "1966—1983年",
+   "location": [
+    "中国"
+   ],
+   "actors": [
+    "中国学生",
+    "邓小平"
+   ],
+   "summary": "教材用简短的两句话陈述：文化大革命给中国的教育事业造成了极大破坏；“文化大革命”结束后，中断了十年的高考制度得以恢复，教育事业重新“回到了正确的轨道”。此后叙述迅速向前推进：邓小平1983年提出教育要“面向现代化，面向世界，面向未来”，20世纪90年代提出“科教兴国”战略，以及一组令人瞩目、却未对那段中断本身作进一步评论的数据——四十多年改革开放期间，全国高校毕业生人数从16.5万人增长到820万人。",
+   "framing": "分歧观察／敏感年代表述：按凡例中已知问题记录的方式呈现——那段教育中断的十年被平实点名（“受到很大破坏”），但未加展开——没有具体损失年数、没有个人经历、没有明确成因——教材随即迅速转向恢复，再转向以毕业生增长数字作为真正落脚点。这与本套系列旗舰卷（《纲要（上）》更完整的文化大革命一节，将1981年官方定性与随后的“成就”一节并置）所记录的“点名中断、随即快速转向复苏与成就”的模式一致——此处压缩为两句话，因为这本选修教材关注的是文化传承，而非政治史。",
+   "quote_en": "After the 'Cultural Revolution' erupted, the cause of education suffered great damage. After the 'Cultural Revolution' ended, the gaokao system, suspended for ten years, was restored, and the cause of education returned to the right track.",
+   "quote_text": null
+  },
+  {
+   "id": "cn-china-joins-world-heritage-convention",
+   "title_en": "中国加入《世界遗产公约》",
+   "date_display": "1985—2011年",
+   "location": [
+    "中国",
+    "巴黎（联合国教科文组织）"
+   ],
+   "actors": [
+    "联合国教科文组织",
+    "中华人民共和国"
+   ],
+   "summary": "联合国教科文组织于1972年通过《世界遗产公约》，旨在汇集全球力量，共同应对“日益遭受损害”的文化与自然遗产；教材指出，到2017年已有193个国家加入该公约，是加入国数量最多的国际公约之一。中国于1985年11月正式加入公约，其后又于2004年加入2003年通过的《保护非物质文化遗产公约》，并出台了本国的相关法律——2006年颁布的要求恪守“真实性和完整性”的措施，以及2011年的《非物质文化遗产法》——以最初的加入为起点，逐步构建起一套完整的国内保护体系。",
+   "framing": "把遗产保护呈现为一项真正的多边事业（193个国家参与、共同的国际法律文书），中国加入其中并在国内予以延展——这是一种国际主义框架，而非单纯的国家成就叙事，尽管它也为随后良渚事件更为鲜明的民族主义叙事作了铺垫。",
+   "quote_en": "In November 1985, China formally acceded to the World Heritage Convention, becoming a contracting state.",
+   "quote_text": null
+  },
+  {
+   "id": "cn-liangzhu-world-heritage-2019",
+   "title_en": "良渚古城列入世界遗产名录",
+   "date_display": "2019年7月",
+   "location": [
+    "阿塞拜疆巴库",
+    "中国浙江良渚"
+   ],
+   "actors": [
+    "中国",
+    "联合国教科文组织世界遗产委员会"
+   ],
+   "summary": "2019年7月，在巴库举行的第43届世界遗产委员会会议上，良渚古城被列入世界遗产名录，使中国的世界遗产总数达到55处——37处文化遗产、14处自然遗产、4处自然与文化双遗产。教材以这次入选作为整个文化遗产保护课的开篇，将其主要不是作为一项考古学上的里程碑，而是作为一项证明——证明改革开放以来的中国“已成为推动文化遗产保护事业的重要力量，彰显出大国守护人类共同财富的责任担当”。",
+   "framing": "这是教材为整个文化遗产保护课选定的开篇画面，被赋予的叙事分量甚至超过良渚本身的考古学意义——教材着力之处在于这一入选证明了当代中国是什么样的（一个“大国”承担的全球责任），而不在于遗址本身。民族主义与国际主义两种表述交织在一起：人类共同的财富，由中国专门守护。",
+   "quote_en": "Since reform and opening up, China has become an important force in advancing the protection of cultural heritage, embodying the sense of responsibility of a great civilization in guarding humanity's common wealth.",
+   "quote_text": null
+  },
+  {
+   "id": "cn-beijing-library-founding",
+   "title_en": "北京图书馆的创建与中国现代图书馆体系",
+   "date_display": "1909—1998年",
+   "location": [
+    "中国北京"
+   ],
+   "actors": [
+    "清政府",
+    "北京图书馆",
+    "中国国家图书馆"
+   ],
+   "summary": "教材说，图书馆肩负着保存人类文字遗产的职责——这一传统可追溯至亚述国王亚述巴尼拔，他在公元前7世纪建立的藏有约2.5万块泥板的图书馆，是古代世界最完备的图书馆；此后经由修道院、大教堂与大学图书馆将古典学问延续到西方近代，直到19世纪末，面向所有人开放的公共图书馆才先后出现于英美两国。中国自身的传统以其独特方式先行发展：朝廷设有专司典籍的史官与藏书机构，私人藏书之风与私立书院并行兴盛，其中最负盛名的当属明代的天一阁。教材选定的现代里程碑，是清政府1909年决定筹建京师图书馆；自1916年起，凡在内务部注册登记的出版书籍均须送藏于此，中华人民共和国成立后，该馆于1998年更名为国家图书馆，如今馆藏逾4000万件，包括“四大专藏”——敦煌遗书、赵城金藏、《永乐大典》与《四库全书》。",
+   "framing": "经覆盖率比对新增：图书馆的成长是本章命名的四种文化传承“载体”之一（与学校、印刷、博物馆并列），却完全缺席于主稿的六个事件中。第二家（haiku）草稿中的cn-beijing-library-modernization指出了这整个缺失的子节；此处根据教材原文重新撰写。教材先追溯了一条真正全球性的谱系（亚述、欧洲修道院、英美公共图书馆），再落定到北京图书馆／国家图书馆作为中国在这同一个故事中自己的篇章，其结构与随后博物馆条目中所用的手法如出一辙。",
+   "quote_en": "In 1909, the Qing government began planning the Capital Library. From 1916 onward, all published books registered with the Ministry of the Interior were deposited there, and the functions of a national library began to take shape. After the founding of the People's Republic of China, the Capital Library was renamed 'Beijing Library,' and in 1998 renamed again as the 'National Library.'",
+   "quote_text": null
+  },
+  {
+   "id": "cn-alexandria-museum-origins",
+   "title_en": "从亚历山大博物馆到现代博物馆",
+   "date_display": "约公元前290年至公元18世纪",
+   "location": [
+    "埃及亚历山大",
+    "英国牛津",
+    "伦敦",
+    "巴黎"
+   ],
+   "actors": [
+    "托勒密一世·索特",
+    "牛津大学"
+   ],
+   "summary": "教材将博物馆本身的起源追溯到一个单一的原点：约公元前290年托勒密一世·索特在亚历山大城建立的缪塞昂，内设图书馆、植物园与动物园，以及后来被称为“亚历山大博物馆”的文物珍藏之所——教材称其一般被视为人类历史上第一座博物馆。随后叙事跳跃近两千年，来到1683年向公众与学者同时开放的牛津阿什莫林博物馆，被认为是第一座具有鲜明现代特征的博物馆，此后大英博物馆与卢浮宫又相继于18世纪成立。教材直到确立起这一全球谱系之后，才转而讲述中国自己的博物馆，将亚历山大、牛津、伦敦与巴黎视为如今包括中国在内任何国家博物馆事业共同承继的传统。",
+   "framing": "经覆盖率比对新增：这段全球性的前言（亚历山大／阿什莫林／大英博物馆／卢浮宫）完全不见于主稿，主稿直接跳到了紫禁城；第二家（haiku）草稿中的cn-forbidden-city-museum-establishment将其与已有的故宫材料捆绑在一起，因此这里只单独抽取出真正缺失的“全球起源”这一段，作为独立事件，而不与故宫博物院内容重复。教材将其用作自身国家叙事之前的场景铺垫，但这本身就是一段有实质内容、有确切年代、有具名主体的段落。它也为中国教材提供了一段对同一座亚历山大缪塞昂的独立叙述——希腊与埃及教材已在library-of-alexandria这一关键词下各自讲述过它——形成第三个国家不约而同地援引同一座知识求索精神的古老地标。",
+   "quote_en": "Around 290 BCE, Ptolemy Soter built the Musaeum of Alexandria in the Egyptian city of Alexandria, with a library, botanical and zoological gardens, and a Mouseion dedicated to housing cultural treasures. The Mouseion later came to be called the 'Museum of Alexandria,' generally considered humanity's earliest museum.",
+   "quote_text": null
+  },
+  {
+   "id": "eg-narmer-palette",
+   "title_en": "纳尔迈调色板",
+   "date_display": "公元前3200年（第一王朝）",
+   "location": [
+    "埃及"
+   ],
+   "actors": [
+    "纳尔迈王（美尼斯）"
+   ],
+   "summary": "教材将纳尔迈调色板作为“浮雕”铭刻类文物的例证，是研究古代文明所用的原始史料类型之一。这块调色板由绿色泥板岩雕成，正反两面均有浮雕人物，展现纳尔迈王击打敌人的场景，周围环绕着成排的士兵与具有象征意义的装饰纹样；教材将其年代定为第一王朝，约公元前3200年。",
+   "framing": "此处纯粹作为史料课中一种原始史料类型的图解出现，而非叙事本身——统一的政治故事在本单元结尾另行讲述（参见eg-narmer-unification）。调色板自身的图注将其直接与第一王朝建立的年代挂钩，悄然预先埋下了两者之间的联系，却未明说。",
+   "quote_en": "It is a palette of green siltstone, with relief scenes on the front and back, depicting King Narmer smiting enemies, along with scenes of soldiers and decorative and symbolic forms; First Dynasty, 3200 BCE.",
+   "quote_text": null
+  },
+  {
+   "id": "eg-palermo-stone",
+   "title_en": "巴勒莫石碑",
+   "date_display": "前王朝时期至第五王朝第三位国王（约公元前3100—前2500年）",
+   "location": [
+    "埃及孟菲斯"
+   ],
+   "actors": [
+    "古埃及历代国王"
+   ],
+   "summary": "巴勒莫石碑被呈现为一块黑色闪长岩大石板，长约两米，出土于孟菲斯，上面刻有从前王朝时期一直到第五王朝第三位国王为止历代统治埃及者的名字，以及战争、建庙、重要雕像等大事记。一处旁注指出，正是凭借这块石碑，连同卡纳克、阿拜多斯与塞加拉的王表，人们才得以了解古埃及历代国王的先后顺序。",
+   "framing": "被呈现为重建王位继承顺序的实物、可靠的证据，而非一段独立的故事——旁边的旁注明确点名这块石碑，加上卡纳克、阿拜多斯与塞加拉诸王表，作为确定王位顺序的证据基础，使其成为教材自身史料方法论课的一座小小丰碑。",
+   "quote_en": "It is a large slab of black diorite stone, about two meters long, found at Memphis; on it are recorded the names of everyone who ruled Egypt from the Predynastic period down to the third king of the Fifth Dynasty.",
+   "quote_text": null
+  },
+  {
+   "id": "eg-ebers-papyrus",
+   "title_en": "埃伯斯医学纸草书",
+   "date_display": "约公元前1550年（埃及学的年代判定；教材本身未给出年代）",
+   "location": [
+    "埃及"
+   ],
+   "actors": [
+    "古埃及医师"
+   ],
+   "summary": "埃伯斯纸草书被介绍为古埃及文明留存至今最古老的科学手稿：一部关于内科疾病、眼疾与皮肤病、四肢与妇科病症以及部分外科手术的重要参考文献，其中还收录了一些生理解剖学与治疗方面的专门术语。",
+   "framing": "教材并未给出这份纸草书本身的确切年代，只称其为“现存最古老的科学手稿”——此处用于时间轴定位的约公元前1550年／第十八王朝这一年代，是通行的埃及学年代判定，并非教材本身给出的数字。之所以特别标注而非默默替换，是因为原始草稿中所用的“公元前3200年”这一数字（借自上一段中无关的纳尔迈条目）并无文本依据，若沿用会使本事件在共享时间轴上的位置偏差超过一千年。",
+   "quote_en": "The Ebers Papyrus is considered the oldest preserved scientific manuscript given by ancient Egyptian civilization, and is an important reference for internal diseases, eye and skin ailments, limbs and women's conditions, and some surgeries; it also includes some terms specific to physiological anatomy and treatment.",
+   "quote_text": null
+  },
+  {
+   "id": "eg-herodotus-manetho",
+   "title_en": "希罗多德与曼涅托：作为原始史料的古代史家",
+   "date_display": "约公元前450年（希罗多德）至公元前3世纪初（曼涅托）",
+   "location": [
+    "埃及"
+   ],
+   "actors": [
+    "希罗多德",
+    "塞本尼托斯的曼涅托"
+   ],
+   "summary": "教材把古代史家的著述列为一类原始史料，其中点名了希罗多德——他曾亲赴埃及考察，并在其九卷本著作（此处译作《详探纪事》，强调对传闻的详加考核）的第二卷中专门讲述埃及的地理、城市、历史事件、诸王功业与文明成就——以及塞本尼托斯的曼涅托，被认为是第一位尝试撰写埃及历史的古埃及本国史家。紧接其后，教材教导学生：原始史料比转引资料更准确、也更贴近事件发生的年代，转引资料的价值仅在于原始史料佚失时，作为一种可得、易于取用的替代品。",
+   "framing": "一个颇具特色的分类选择：教材将希罗多德与曼涅托的著作归入“原始史料”，尽管二人写作的年代都远远晚于他们所记述的事件（曼涅托写作于托勒密王朝时期，距纳尔迈已逾两千年），而在稍后几行，教材却把哲学家、诗人与神话归入“转引史料”——在这里，与历史主题的贴近程度，比是否严格同时代更为重要。教材自己对希罗多德书名的阿拉伯语译法，“详探纪事”（字面意为对传闻的审视／考核），突出了对史料的审慎考订；紧随其后的排序——原始史料因更准确、更贴近事件年代而受重视，转引史料仅在原始史料佚失时作为便利的替代——是本章关于史料批判最清晰的一段表述。",
+   "quote_en": "Herodotus: he visited Egypt and wrote about it in his book 'The Scrutiny of Reports' [Histories], which is divided into nine parts. He devoted its second part to Egypt, discussing its geography and cities, the historical events it went through, the deeds of its kings, and aspects of its civilization.",
+   "quote_text": null
+  },
+  {
+   "id": "eg-narmer-unification",
+   "title_en": "纳尔迈王（美尼斯）统一埃及",
+   "date_display": "公元前3200年",
+   "location": [
+    "埃及（尼罗河三角洲与上埃及）"
+   ],
+   "actors": [
+    "纳尔迈王（美尼斯）",
+    "曼涅托"
+   ],
+   "summary": "教材以宣告“我们的伟大文明诞生了”来开启古埃及自己的历史，标志是公元前3200年纳尔迈王（美尼斯）实现的历史性统一。教材将古埃及历史定义为：法老诸朝代，加上此后希腊与罗马对埃及的占领时期，合计延续近千年。教材归功于古埃及本国史家曼涅托，将法老时代划分为三十个王朝，并指出现代史家又进一步将这些王朝归并为三大王国，每个王国之间都以一段衰弱与衰落的时期相隔，而更早的前王朝时期则先于这三大王国。",
+   "framing": "这一奠基时刻以第一人称复数发声——“我们的伟大文明”——邀请学生对其产生认同感。这句话既是方法论单元的收束，也开启了本书真正意义上的历史叙事，曼涅托的王朝划分与现代的古王国／中王国／新王国框架，在同一口气中直接建立于其上。",
+   "quote_en": "Our great civilization arose with the achievement of historical unity at the hands of King Narmer (Mina) in the year 3200 BCE.",
+   "quote_text": null
+  },
+  {
+   "id": "eg-old-kingdom-pyramid-builders",
+   "title_en": "古王国：金字塔建造者的时代",
+   "date_display": "公元前2800—前2200年（第三至第六王朝，教材自身的年代判定）",
+   "location": [
+    "埃及"
+   ],
+   "actors": [
+    "古王国历代国王"
+   ],
+   "summary": "教材将古王国时代刻画为一个组织有序、结构稳固、资源丰厚、国力昌盛的政权，境内安定太平，使埃及得以走向进步；正因如此，历代国王才得以修建起规模宏大的金字塔，因此这一时代被称为“金字塔建造者的时代”。教材随后教导，这个王国的终结源于“历史上第一次社会革命”，此后国家陷入衰弱与瓦解的时期。",
+   "framing": "金字塔仅在这句总结性的话中出现，作为一个以安定、组织与财富为特征的时代的标志性纪念物——教材并未细谈建造技术，也未点名某一座具体的金字塔或某位法老。王国的衰亡紧随其后的下一句便被叙述，其终结被直接归因于随之而来的社会革命（参见eg-first-social-revolution），教材以明确的因果关系陈述这一点，而非将两者作为彼此独立的话题处理。",
+   "quote_en": "The Old Kingdom era was marked by an organized government, strongly structured, rich in resources and abundant in wealth; security prevailed within it, so it turned toward progress, and its kings were able to build the massive pyramids — hence its era is called the age of the pyramid-builders.",
+   "quote_text": null
+  },
+  {
+   "id": "eg-first-social-revolution",
+   "title_en": "历史上第一次社会革命",
+   "date_display": "约公元前2200年（古王国末期，教材自身的年代判定）",
+   "location": [
+    "埃及孟菲斯（波及全国）"
+   ],
+   "actors": [
+    "埃及民众",
+    "佩皮二世"
+   ],
+   "summary": "第六王朝末期，在佩皮二世统治日渐衰弱之际，民众掀起了教材所称的历史上第一次社会革命。经济、社会与政治上的种种积怨——国王权威的式微、掌控国家资源的地方总督与祭司权势的膨胀、对民生的漠视，以及广泛存在的不公——将民众推上街头，发动了一场声势浩大、要求社会公正的起义。起义始于孟菲斯，随后蔓延至举国动荡，人们摒弃社会上的一切不公与腐败，国家一度陷入混乱。教材对其后果的叙述完全是正面的：埃及从这场磨难中走出，国力更为强盛，个人的价值得到提升，平等观念得以传播，一个以自身能力而非出身为荣的阶层就此崛起，埃及人开始把国王视为必须为其利益服务的统治者——这从根本上永久改变了统治者与被统治者之间的关系。教材更明确地邀请学生将这场古代起义与2011年1月25日、2013年6月30日两次革命进行比较。",
+   "framing": "这是全章古今埃及之间联系最鲜明的一处：讨论题要求学生直接把“第一次社会革命”与2011年、2013年两次起义作比较，一处旁注还援引了广受欢迎的谢赫沙拉维的名言——“真正的革命者，是先对腐败挺身而起，而后又平静下来去建设荣光的人”——将一位现代宗教权威的评述，置于一件距今4200年的历史事件旁。教材只呈现了这场革命的正面、凝聚人心的遗产（有限的王权、受尊重的个人尊严、以公正为荣的统治者），除了一句话之外，并未在混乱本身上多加停留。",
+   "quote_en": "Egypt emerged from its ordeal stronger, raising the value of the individual and spreading the idea of equality.",
+   "quote_text": null
+  },
+  {
+   "id": "eg-hyksos-liberation",
+   "title_en": "从喜克索斯人手中解放与新王国的诞生",
+   "date_display": "公元前1571年（据该章“辉煌篇章”专栏；教材别处的时期年表则将这一转折大致定为公元前1570年）",
+   "location": [
+    "埃及阿瓦里斯（今夏尔基亚省泰勒达巴）",
+    "底比斯"
+   ],
+   "actors": [
+    "阿赫摩斯王",
+    "底比斯诸王子",
+    "埃及民众"
+   ],
+   "summary": "随着第十二王朝的覆灭，埃及再次衰弱、分裂，各地王公诸侯纷争割据，这种混乱局面招来了外敌：公元前1730年，埃及沦陷于喜克索斯人手中——他们是来自亚洲的游牧部落，占领埃及后，把阿瓦里斯（即今夏尔基亚省法古斯附近的泰勒达巴）定为首都。埃及人对他们从未感到安心，也拒绝与之合作，在喜克索斯人亵渎埃及神庙之后，更是对其充满憎恶与蔑视。来自底比斯的王子们领导了反抗喜克索斯人的斗争，直到在阿赫摩斯统治下将其击败——一处旁注补充说，阿赫摩斯率军打赢这场解放之战时，还不满二十岁——终结了喜克索斯人的威胁，开启了历史新的一页：新王国，被后世铭记为军事荣耀的时代。",
+   "framing": "叙述以喜克索斯人作为一个虐待埃及人、亵渎其神庙的外来占领者为中心，把解放描绘成一场正义的民族斗争。阿赫摩斯的年少（尚未满二十岁）被特别以旁注方式突出强调，这一事件既被塑造为埃及帝国的诞生，也被视为爱国抵抗的典范，与几页之后所表达的现代军队的荣誉感一脉相承（参见eg-egyptian-army-ethics）。",
+   "quote_en": "...and they insulted their temples, so the Egyptians did not feel secure with them, nor did they cooperate with them, but rather looked at them with hatred and contempt.",
+   "quote_text": null
+  },
+  {
+   "id": "eg-hatshepsut-expedition-punt",
+   "title_en": "哈特谢普苏特女王远征邦特之地",
+   "date_display": "约公元前1495年",
+   "location": [
+    "邦特之地（非洲之角）",
+    "埃及底比斯代尔巴哈里"
+   ],
+   "actors": [
+    "哈特谢普苏特女王"
+   ],
+   "summary": "教材呈现的是，埃及与非洲的经济联系在哈特谢普苏特女王约公元前1495年组织的一次盛大海上远征——远赴邦特之地——时达到顶峰，这一场景被描绘在她位于代尔巴哈里的祭庙墙壁上，画面上船只满载乌木、象牙与香料树。这一事件与更早的古王国时期哈尔胡夫的贸易远行一同被引用，作为埃及与非洲之间深远而悠久的商业往来的证据。",
+   "framing": "哈特谢普苏特在全文中始终以“女王”相称，教材对一位女性统治者主持一场重大国家远征这件事本身未作任何评论——教材对此事的叙述方式，与本章其他地方对国王主导事业（斯尼夫鲁远赴腓尼基的雪松船队、尼科二世的环航非洲）的叙述方式并无二致，这一平实处理值得那些将本篇讲述与突出其性别身份的其他版本作比较的读者留意。",
+   "quote_en": "Egyptian-African relations reached their peak when Queen Hatshepsut, around 1495 BCE, undertook a great naval expedition to the Land of Punt, depicted on the walls of her temple at Deir el-Bahri, where the ships are shown laden with ebony wood, ivory, and incense trees.",
+   "quote_text": null
+  },
+  {
+   "id": "eg-egyptian-army-ethics",
+   "title_en": "埃及军队的道德操守",
+   "date_display": "古王国，约公元前2350年（佩皮一世在位期间）",
+   "location": [
+    "埃及与巴勒斯坦"
+   ],
+   "actors": [
+    "将军韦尼（乌尼）",
+    "佩皮一世"
+   ],
+   "summary": "教材教导，埃及军队对敌军作战英勇顽强，但一旦面对平民或平民财产，则“表现出完全的文明克制”，深知自身的实力不仅在于兵员之众，更在于军纪之严。教材以佩皮一世麾下埃及军队统帅韦尼的原话为佐证，描述其部队在埃及历史上第一场真正意义上的战役——对巴勒斯坦部落作战——中如何对待敌方平民。一处旁注将这一课延伸至当下，称埃及军队“始终是保卫埃及、抵御内外一切危险的盾牌”。",
+   "framing": "被呈现为即便身处战争之中，也保持纪律与文明操守的永恒明证，并通过点明埃及军队“始终是保卫埃及的盾牌”这一旁注，明确与当下相连——这是本章多处将古代制度（军队、司法、宰相制）直接塑造为其现代埃及对应体制之先祖的一例。",
+   "quote_en": "None of them quarreled, none of them looted a loaf of bread from a passerby, none of them took bread from any city, and none of them seized a single goat from anyone.",
+   "quote_text": null
+  },
+  {
+   "id": "eg-vizier-charge-justice",
+   "title_en": "国王对宰相的训诫：“偏私即是对神的暴政”",
+   "date_display": "古王国至新王国（教材既未标注这段摘录的年代，也未点名其中的宰相）",
+   "location": [
+    "埃及"
+   ],
+   "actors": [
+    "宰相（该摘录中未具名）"
+   ],
+   "summary": "教材呈现了一篇题为《宰相就职训词》的历史文献，作为国王习惯上对新任命宰相所作的训诫，紧接在点名埃及两位最负盛名的宰相——古王国的伊姆霍特普与新王国的雷赫米雷——之后。摘录的文字警示宰相之职“不是甜蜜，而是苦涩”，强调这一职位的设立是为了服务民众，而不是把民众当作“奴仆”，并将一位成功的宰相定义为从不懈怠伸张正义之人——“因为民众在宰相所行的一切事务中都期待着正义”——并训诫他对待熟人与陌生人一视同仁，对待王室近臣与疏远之人也须一视同仁。",
+   "framing": "这是教材中关于国家官员必须秉持公正的最清晰表述——将公正判决的根基置于神圣授权（“偏私即是对神的暴政”），而不仅仅是王命之上，这一概念在埃及学中通常被称为“玛阿特”，尽管教材本身从未使用这个词。摘录既未标注年代，也未点名宰相，但它紧随一句点名雷赫米雷为新王国最负盛名宰相的话之后——雷赫米雷位于底比斯的墓室，正是埃及学界所存这篇文献最完整版本的出处——这是一处很可能存在、却未在教材中明说的关联。",
+   "quote_en": "Never forget to judge with justice, for partiality is tyranny against God.",
+   "quote_text": null
+  },
+  {
+   "id": "eg-horemheb-laws-maat",
+   "title_en": "霍伦海布的法律与玛阿特女神",
+   "date_display": "约公元前1319—前1292年（霍伦海布在位期间，被引作中王国某一原则的典范）",
+   "location": [
+    "埃及"
+   ],
+   "actors": [
+    "霍伦海布王",
+    "玛阿特女神"
+   ],
+   "summary": "教材教导，中王国的统治者们追求社会公正、提升个人的价值与尊严，并热衷于在对宰相的训诫中确认这些价值——援引霍伦海布的法律作为其中最著名的一例，旨在实现稳定，并直面农民所受的不公与官员中蔓延的腐败。霍伦海布采取的具体举措被一一点名：惩处欺压农民者以及欺骗农民的税吏，惩治侵害民众的罪行，并防止对仆役的虐待与过度徭役。教材补充说，除了此类法律之外，贤人的谏言也针对当权者中依然存在的腐败、贿赂与徇私加以规劝，而古埃及人则以一位女神的名字命名正义与真理——玛阿特——她成为埃及法庭的象征。最后，教材将满足他人所需的功劳，不仅归于国家，也归于社会中的普通成员，称之为“今日所谓公民社会的作用”。",
+   "framing": "这是教材第二次、也是最完整一次对玛阿特的论述（对照第二单元a部分的eg-vizier-charge-justice，那里同样的精神出现，却未点出这位女神的名字）——这里明确点出了女神之名，并把实现社会公正的功劳归于普通公民，而不仅仅归于王座，这一细节与“今日所谓公民社会的作用”直接相连。教材选取的典范霍伦海布，实际统治于新王国时期，比被认为确立这一原则的中王国诸王晚了两个朝代——教材在不同时代之间穿梭，以说明一种连续不断的传统，而非提示读者其间存在的时间落差。",
+   "quote_en": "Justice is the foundation of kingship.",
+   "quote_text": null
+  },
+  {
+   "id": "eg-common-life-daily",
+   "title_en": "古埃及的家庭、居所与闲暇生活",
+   "date_display": "古王国至新王国（一种延续已久的生活方式，而非某个具体年代的单一事件）",
+   "location": [
+    "埃及"
+   ],
+   "actors": [
+    "普通埃及人"
+   ],
+   "summary": "教材细致描绘了古埃及人日常生活的方方面面：婚姻是一种以互赠礼物为标志的神圣纽带，婚礼费用由双方家庭共同承担，此后夫妻各自分担家务；抚养子女的方式则因阶层而异——贫家子女向父亲学习一门手艺，女孩则在家中随母亲学习；富人则聘请乳母，将儿子送入官办学校，其中最顶层的贵族甚至把儿子送去与法老自己的子女一同成长；住房从平民简陋的单间泥砖屋、陈设简单，到富人拥有花园、会客厅与马厩的多室别墅，直至装饰奢华、居于顶端的王宫；服饰方面，大多数人穿着简单的亚麻布，富人则穿精细亚麻布，或是用金银线绣饰的进口腓尼基丝绸；闲暇生活则包括：带回一朵莲花装点家中的狩猎出行、摔跤、举重、跳远、球类运动、游泳、划船、类似国际象棋的棋类游戏与如今乡间仍在玩的塞加棋，音乐与歌唱，以及宗教、国家、王室与军事方面的节庆活动。",
+   "framing": "这段婚姻箴言被归于智者普塔霍特普，是教材中少数几处直接来自普通人（而非王室或宗教人物）的原声之一，其语气之温和，读来惊人地接近现代的婚姻建议（教材原样保留了“她是主人的一片沃田”这一说法，未加软化，忠实呈现了原文本身的父权制修辞）。围绕文本几乎完全按社会阶层——平民、中产、富人、王室——组织，无论是住房、抚养子女还是服饰皆是如此，将社会分层作为一种寻常、未加讨论的背景加以呈现，而非需要解释或辩护之事。",
+   "quote_en": "If you are wise, establish a house for yourself, and love your wife ardently; give her her food and provide her with clothes, for she is a fruitful field for her owner. Beware of quarreling with her, and do not be harsh toward her, for with gentleness you can win her heart.",
+   "quote_text": null
+  },
+  {
+   "id": "eg-women-ancient-egypt",
+   "title_en": "古埃及的女性：统治者、抵抗女杰与职业女性",
+   "date_display": "古王国至新王国（公元前2700—前1070年）",
+   "location": [
+    "埃及"
+   ],
+   "actors": [
+    "哈特谢普苏特女王",
+    "阿霍特普王后",
+    "泰提舍里",
+    "梅里塔顿"
+   ],
+   "summary": "教材教导，古埃及女性的地位是较高的：她们享有众多权利，从事各种职业，并参与政治。作为母亲，女性肩负着操持家务与抚育幼子的责任。在政治与军事上，有些女性亲自执掌大权——首推哈特谢普苏特女王——另一些则协助点燃了解放埃及、驱逐喜克索斯人的民族抗争精神，其中包括阿赫摩斯的祖母泰提舍里及其母亲阿霍特普。在宗教方面，女性在诸神的世界中也享有一席之地，一些人担任神庙祭司，例如伊西斯女神的祭司。在经济方面，女性走出家门、上市贸易，从事食品、纺织等行业的工作，并有权通过出售或赠与的方式拥有和处置私人财产。教材另有一处补充指出，一些女性能读会写——阿肯纳顿之女梅里塔顿曾担任书吏——一些人成为医师，还有一些从事音乐与歌唱。",
+   "framing": "与第二单元a部分中哈特谢普苏特远征段落对她的性别不作任何评述不同，本段落明确将女性地位的提升当作古埃及文明本身值得单独讲授的一项特征，按角色（母亲／政治军事／宗教／经济）分类组织，每一类都有具体的人物为例。泰提舍里与阿霍特普在点燃反抗喜克索斯人斗争中的作用，与哈特谢普苏特的统治一同，被呈现为理所当然之事，而非特例。",
+   "quote_en": "The status of women in ancient Egypt rose; they enjoyed many rights, practiced various professions, and engaged in politics.",
+   "quote_text": null
+  },
+  {
+   "id": "eg-afterlife-judgment",
+   "title_en": "复活的信仰与亡灵的审判",
+   "date_display": "贯穿整个法老时代（公元前3000—前332年）",
+   "location": [
+    "埃及"
+   ],
+   "actors": [
+    "冥神奥西里斯",
+    "亡者",
+    "四十二位判官"
+   ],
+   "summary": "教材教导，古埃及人相信亡者会前往另一个世界，并在那里复活，站在由代表埃及各州的四十二位判官组成的法庭之前，由冥神奥西里斯主持审判。法庭设有一架天平，用以称量亡者的心脏与一根象征正义的羽毛：若心脏比羽毛更重，说明亡者生前作恶多端，他将被交给一头食人的怪兽吞噬撕裂；但若正义的一端更重，则说明亡者生前为人正直善良，便可进入乐土。教材解释说，正是这种信仰，使埃及人对遗体进行木乃伊处理，修建坚固的墓室，并为亡者配备来世所需的随葬器物。",
+   "framing": "本书最生动的段落之一——一场道德剧，配有随时准备吞噬恶心的怪兽——教材以事实陈述的方式呈现，作为古埃及的信仰，既未加以疏离化处理，也未流于说教。一处旁注（“要在今生热心行善”）直接把这一课延伸给当今的读者，与教材在别处所用的修辞手法如出一辙（对照第二单元a部分eg-egyptian-army-ethics中“军队即盾牌”的旁注）。目前尚无现成的主题关键词专门对应神圣／宇宙正义这一主题；参见建议主题，本条线索在本单元中另有两处呼应（第二单元a部分的eg-vizier-charge-justice；本单元的eg-horemheb-laws-maat）。",
+   "quote_en": "But if the scale of the symbol of justice outweighs the heart, it means the deceased was a just and good man in his life, and so he enters paradise.",
+   "quote_text": null
+  },
+  {
+   "id": "eg-akhenaten-monotheism",
+   "title_en": "阿肯纳顿的一神教革命",
+   "date_display": "约公元前1353—前1336年（阿马尔纳时期）",
+   "location": [
+    "阿肯塔顿（今泰勒阿马尔纳）",
+    "底比斯",
+    "埃及"
+   ],
+   "actors": [
+    "阿蒙霍特普四世王（阿肯纳顿）",
+    "阿蒙祭司团"
+   ],
+   "summary": "教材教导，阿蒙霍特普四世王宣布唯一应被所有人崇拜的神是阿顿，不容许再崇拜包括阿蒙在内的众多神祇；他将自己的名字改为阿肯纳顿（意为“阿顿的有益之人”），并把首都从底比斯迁往阿肯塔顿（今泰勒阿马尔纳），远离反对他的势力，以此完成了这场宗教革命。阿蒙祭司团及部分朝臣反对他的号召，因为他们确信一旦他成功，自己的权力与地位便将不保，由此招致冲突；这位年轻的国王一心传播其信仰、对付政敌，无暇顾及政务与战事，埃及在叙利亚的帝国版图开始出现裂痕。阿肯纳顿的号召未能持久，逐渐走向瓦解，阿蒙祭司团的支持者最终彻底摧毁了对阿顿的崇拜，捣毁了其神庙与都城。教材提出并直接回答了这场号召为何在阿肯纳顿真诚以待的情况下依然走向失败：他的支持者试图以强力、而非循序渐进与智慧的方式推行改革，而阿蒙祭司团则发动了一场终结其教义、恢复旧秩序的反革命。",
+   "framing": "教材将阿肯纳顿刻画为一位真诚的改革者，被方法而非信念本身所拖累——教材自身明确的两点分析，将失败归咎于“以强力而非循序渐进与智慧”推行变革，以及阿蒙祭司团出于自身利益（担忧丧失“权力与地位”）发动的反革命，而非归咎于一神教本身。这里对权力欲的批判所指向的是从中作梗的祭司团，而非阿肯纳顿本人——全篇对他始终持同情态度——值得特别指出，因为“改革”与“权力欲”这一对组合很容易被误读为二者说的都是他。",
+   "quote_en": "King Amenhotep IV proclaimed that the one god all people must worship is 'Aten.'",
+   "quote_text": null
+  },
+  {
+   "id": "eg-knowledge-centers-writing",
+   "title_en": "安大学、“生命之家”与文字的发明",
+   "date_display": "从王朝之前文字发明起，直至托勒密时期",
+   "location": [
+    "埃及赫利奥波利斯（安／昂）"
+   ],
+   "actors": [
+    "古埃及学者与祭司",
+    "伊姆霍特普",
+    "哈普之子阿蒙霍特普"
+   ],
+   "summary": "教材将文字的发明归功于古埃及人，早在王朝时代之前便已出现，并追溯了它的演变：象形文字（“神圣文字”，用于神庙与墓室墙壁及宗教文献）、僧侣体（一种供祭司使用的简化文字，用于文学作品与莎草纸文书）、世俗体（后期日常生活所用的通俗文字，一直沿用至希腊罗马时期），以及最终的科普特文（希腊字母加上部分世俗体符号，出现于基督教在埃及传播之后）。教材教导，古埃及人将学者与知识置于一切社会阶层之上，教师可获免税。教材还描述了三类求学中心：学校（分别专攻工程、医学、神庙内的宗教教育，以及附属于军队的军事学校，教授语言、历史、地理、算术、几何与文学）；科学研究中心，其中最重要的是安大学（赫利奥波利斯／昂），被称为历史上第一个科学研究中心，尤其在宗教、工程、医学与天文学方面，被认为设计出了至今世界仍在使用的太阳历，声名远播，吸引各地学子前来求学，被称为“生命之家”；以及收藏埃及文明成就莎草纸卷轴的图书馆，其中最著名的一座设于拉美西姆神庙。",
+   "framing": "教材提出了一个毫不保留的断言——“历史上第一个科学研究中心”——并在几页之后的天文学部分另行指出，“罗马皇帝尤利乌斯·恺撒把太阳历从埃及带到了罗马”，这是本课中一句最清楚地把埃及塑造为源头、把罗马（代表更广义的西方）塑造为继承者的话。",
+   "quote_en": "The most important of these centers is the University of Aan (On/Heliopolis), the first scientific research center in history, especially in religion, engineering, medicine, and astronomy; it devised the solar calendar the world still uses, and had such wide fame that students of knowledge came to it from every corner of the world.",
+   "quote_text": null
+  },
+  {
+   "id": "eg-pyramid-tomb-evolution",
+   "title_en": "从墓坑到金字塔：王家墓葬的演变",
+   "date_display": "约公元前2670年（乔塞尔阶梯金字塔）至新王国的岩凿墓",
+   "location": [
+    "萨卡拉",
+    "吉萨",
+    "埃及底比斯帝王谷"
+   ],
+   "actors": [
+    "乔塞尔王",
+    "胡夫王",
+    "图坦卡蒙王"
+   ],
+   "summary": "教材追溯了王家墓葬的演变过程：最初是沙地中挖出的一个墓坑；此后是马斯塔巴，即一间或多间泥砖墓室，上覆一座条凳状的上层建筑；阶梯金字塔，是由多层逐渐缩小的马斯塔巴堆叠而成、内含多个房间、通道及国王随葬家具的建筑，以乔塞尔王的阶梯金字塔为代表；“完整”金字塔，是法老所建最为宏伟的王家陵墓，最著名的当属吉萨三大金字塔，其中最大的一座为胡夫王的大金字塔；最后是新王国帝王谷的岩凿墓，位于卢克索以西，图坦卡蒙墓便在其中。教材随后教导了埃及人如此重重保护王家陵墓的三个原因：一是保护随葬于国王身边的黄金、珠宝与贵重物品不被盗贼盗取；二是国王在民众心目中神圣的地位；三是保存国王的遗体——教材明确指出，这也关乎民众自身来世复活的条件。",
+   "framing": "本条与第二单元a部分的eg-old-kingdom-pyramid-builders互为补充，那里金字塔只是顺带提及，作为古王国秩序与财富的佐证；这里教材给出的是真正的工程演变史——墓坑、马斯塔巴、阶梯金字塔、真正的金字塔——并点名了乔塞尔、胡夫与图坦卡蒙。值得注意的是，教材给出的王家墓葬重重设防的第一条理由是防盗（保护陪葬的黄金与财物），而国王的神圣地位与复活教义则被列为第二、第三条理由，而非首位。",
+   "quote_en": "The complete pyramids: these are the mightiest tombs the pharaohs built for kings; the most famous are the three Giza pyramids west of the Nile, the largest being King Khufu's pyramid.",
+   "quote_text": null
+  },
+  {
+   "id": "eg-sumerian-city-states",
+   "title_en": "苏美尔城邦",
+   "date_display": "约公元前4000年",
+   "location": [
+    "古伊拉克（苏美尔、乌尔、拉格什）"
+   ],
+   "actors": [
+    "苏美尔人"
+   ],
+   "summary": "教材说，苏美尔人是最早定居古伊拉克地区的有史可考的民族，约在公元前4000年建立了苏美尔、乌尔、拉格什等繁荣城市。作为一个个独立的城邦，他们曾享有安定与安全——直到彼此之间爆发的战争将他们撕裂。这一课以此为切入点，开启了两河流域的故事：文明最初的绽放，最终从内部瓦解，而非毁于外来的征服者。",
+   "framing": "从本单元开篇（强调埃及与伊拉克共同的河谷条件）起，就把两河流域塑造成埃及在文明地位上的同侪。苏美尔人的终结被处理为通过内部战争而自我瓦解，叙述简短、不作过多停留，随后课程便转向阿卡德的统一。",
+   "quote_en": "They were the first historical peoples to settle in ancient Iraq",
+   "quote_text": null
+  },
+  {
+   "id": "eg-sargon-unification",
+   "title_en": "萨尔贡一世统一古伊拉克",
+   "date_display": "公元前2350年",
+   "location": [
+    "古伊拉克（首都阿卡德）"
+   ],
+   "actors": [
+    "萨尔贡一世王",
+    "阿卡德人"
+   ],
+   "summary": "阿卡德人自阿拉伯半岛迁来，定居于古伊拉克中部，臣属于苏美尔人的统治之下，直到他们的国王萨尔贡一世在公元前2350年实现了四分五裂的苏美尔诸城邦从未做到的事：将古伊拉克统一为一个以阿卡德为都城的单一王国。此后四位强有力的统治者相继在位，但在他们之后，这个国家便日渐衰弱，最终瓦解，为古巴比伦的崛起铺平了道路。这一章把萨尔贡塑造为古伊拉克的第一位统一者——而随之而来的迅速衰亡，则成为一堂关于政治统一何其脆弱的早期教训。",
+   "framing": "将萨尔贡呈现为古伊拉克的第一位统一者，紧接着便是仅仅又经历四位强有力的统治者之后国家便走向瓦解——教材由此引出一种隐含的教训：由一位强有力统治者建立的统一，若无接续之人，可以何等迅速地土崩瓦解。",
+   "quote_en": "Their king (Sargon I) succeeded, in 2350 BCE, in uniting ancient Iraq into a united kingdom whose capital was (Akkad)",
+   "quote_text": null
+  },
+  {
+   "id": "eg-hammurabi-code",
+   "title_en": "汉谟拉比法典",
+   "date_display": "公元前1880年（教材自身年表中古巴比伦王国的年代；其最著名的国王汉谟拉比即在此时期内颁布了法典）",
+   "location": [
+    "巴比伦"
+   ],
+   "actors": [
+    "汉谟拉比王"
+   ],
+   "summary": "教材说，汉谟拉比是古巴比伦王国最负盛名的国王，其疆域一直延伸到地中海沿岸。他颁布了一套共282条、镌刻于一块坚硬石碑之上的法律，碑首刻有他从智慧与正义之神沙玛什手中接受法典的画面。附随的一个方框列出了法典中的一些具体条文——惩处刑事案件中的伪证、拐骗儿童、致人死亡的手术、盗窃、殴打父亲、因建造粗劣而倒塌压死人的房屋——随后把问题抛回给读者：从这段文字中你能得出什么结论？应用这些原则会给社会带来怎样的后果？结尾以一句箴言点睛：永远为弱者挺身而出，始终站在他们一边。",
+   "framing": "将汉谟拉比法典不是当作枯燥的法律古董呈现，而是作为一场鲜活的道德练习：讨论方框要求学生推断法典对社会的影响，并列出具体可惩处的过错（伪证、拐骗儿童、致命的医疗事故、盗窃、殴打父亲、因疏忽建筑致人死亡），最后以一句直接的告诫作结：始终捍卫弱者。分歧观察（描述性）：伊朗自己的世界历史教材也独立讲授了这同一部法典，将其称为“世界上第一部立法文献”（ir-code-of-hammurabi）——两套课程各自不约而同地援引同一位古代立法者，作为法律乃文明基石的证明。",
+   "quote_en": "Hammurabi issued a set of laws numbering 282 articles, inscribed on a hard stone stela topped with an image of him receiving the laws from the god of wisdom and justice (Shamash)",
+   "quote_text": null
+  },
+  {
+   "id": "eg-assyrian-oppression",
+   "title_en": "亚述帝国及其覆灭",
+   "date_display": "约公元前1100—前604年（据教材自身年表）",
+   "location": [
+    "古伊拉克（亚述、巴比伦）"
+   ],
+   "actors": [
+    "萨尔贡二世王",
+    "亚述人"
+   ],
+   "summary": "据教材所述，亚述人自阿拉伯半岛迁徙至古伊拉克北部，并把亚述定为首都；在萨尔贡二世统治下，他们建立起一支强大的军队，攻占了巴比伦，缔造出一个庞大的帝国。但——正如教材以一个直接抛向读者的问题所提出的：“你知道为什么吗？”——它并未长久：这个国家历代国王推行的严苛、不公与暴政，激起了受其统治的各族人民一再反抗，正是这些反抗最终使这个帝国覆灭。教材把亚述的覆灭当作一堂微缩的公民课：即便有着那个时代最强大的军队为后盾，压迫也无法带来稳定的统治。",
+   "framing": "先将国家的覆亡设为一道留给学生的谜题（“你知道为什么吗？”），再给出一个直接的道德解答：暴政会激起颠覆帝国的反抗，无论其军队多么强大。教材除了反复提及各族人民反抗这一事实本身外，并未对亚述臣民的苦难表达任何同情——在这段叙述中，他们主要作为推翻暴君的机制而出现。",
+   "quote_en": "the policy of harshness, injustice, and tyranny that this state's kings pursued, which led the peoples in the lands they ruled to resent them",
+   "quote_text": null
+  },
+  {
+   "id": "eg-phoenician-alphabet",
+   "title_en": "腓尼基字母：世界上最早的字母",
+   "date_display": "公元前14世纪",
+   "location": [
+    "腓尼基（黎凡特海岸）"
+   ],
+   "actors": [
+    "腓尼基人"
+   ],
+   "summary": "教材说，出于快速记录买卖交易的需要，腓尼基人在公元前14世纪从古埃及文字改造出22个字母——世界上第一套真正的字母文字。希腊人将其取来加以调整，再传给罗马人，罗马人又将其传播到欧洲其他地区；由此形成了现代欧洲字母体系。这一课把源于商人实际需要的这一项发明，视为在全世界传播知识、文化与文明方面功劳最为卓著的一项发明。",
+   "framing": "追溯了一条明确的传播链（腓尼基传希腊，再传罗马，再传现代欧洲），其终点正暗合了本书的比较读者很可能正在阅读的这种以拉丁字母为基础的文字——教材以其跨越多个文明的后续影响来衡量这项发明的重要性，而不是以腓尼基自身如何使用它来衡量。同一页还提到，腓尼基人在丧葬习俗中随葬食物与饮料的做法，借自埃及人的来世信仰——这是本章中难得一见的、追溯埃及文化向外流传（而非相反方向）的一处。",
+   "quote_en": "It was the first alphabet the world knew, in the fourteenth century BCE",
+   "quote_text": null
+  },
+  {
+   "id": "eg-sparta-political-system",
+   "title_en": "斯巴达：一座由军队统治的城邦",
+   "date_display": "教材自身的表述：“称霸200年……直至公元前4世纪败于马其顿人之手”",
+   "location": [
+    "希腊斯巴达"
+   ],
+   "actors": [
+    "斯巴达两位国王",
+    "元老院（长老会）",
+    "监察官（埃福尔）"
+   ],
+   "summary": "教材说，斯巴达由若干小村落合并而成，以其贯彻于生活各个领域的严格军事制度而著称，旨在造就能征善战的公民——这种纪律塑造了斯巴达社会、政治、文化与思想生活的方方面面。权力是分散的，而非集中于一处：两位终身在位的国王，从城邦两大望族中选出，掌握宣战与统率军队之权；一个由28位长老（加上两位国王）组成的元老院负责立法；一个公民大会只能对元老院制定的法律表示接受或否决；五位每年选举产生的监察官掌握行政与司法权力，并监督公共道德；教材称，军队是斯巴达生活的轴心，二十岁至六十岁的每一位公民都被视为士兵。教材说，正是凭借这套制度，斯巴达称霸希腊世界约200年——直至公元前4世纪败于马其顿人之手。",
+   "framing": "被设定为与雅典直接比较的对象——本单元自身设定的学习目标即是比较斯巴达与雅典两种政治制度。斯巴达的权力被描绘为分散于五个机构之中，而非集中于一处，其长达200年的霸主地位完全归功于军事纪律；教材并未讨论斯巴达社会的黑劳士底层，也未涉及这种纪律所带来的人力代价。",
+   "quote_en": "Political life in Sparta rested on the strict military system, through which it was able to dominate the Greek lands for 200 years, until it fell in the fourth century BCE to the Macedonians",
+   "quote_text": null
+  },
+  {
+   "id": "eg-solon-reforms",
+   "title_en": "梭伦在雅典的改革",
+   "date_display": "公元前594—前593年",
+   "location": [
+    "希腊雅典"
+   ],
+   "actors": [
+    "梭伦"
+   ],
+   "summary": "当雅典掌握着城邦全部经济资源的贵族统治者，把平民推入日益深重的贫困之中时，民众奋起反抗——正是为了平息这场反抗，雅典的统治者们开始作出让步，这一过程逐渐使这座城邦的政体走向民主。梭伦的改革是第一个里程碑：鼓励劳动与生产，为平民创造就业机会，废除债务，并对私人宴饮的花费设定上限。在获得雅典人承诺十年内维持其改革不变之后，梭伦便彻底放弃权力，启程前往埃及——教材说——亲眼见识那里的文明，学习其成就。",
+   "framing": "梭伦被塑造成一位主动放弃权力、随后远赴埃及求知的贤者——这一细节（正如本单元其他地方的类似插曲一样）悄然强化了埃及自身文明资历更深、对整个古代世界具有吸引力的形象，而非专注于梭伦改革本身。",
+   "quote_en": "It is difficult for one who does great deeds to please everyone.",
+   "quote_text": null
+  },
+  {
+   "id": "eg-periclean-golden-age",
+   "title_en": "伯里克利治下雅典的黄金时代",
+   "date_display": "公元前467—前428年（据教材，伯里克利时代）",
+   "location": [
+    "希腊雅典"
+   ],
+   "actors": [
+    "伯里克利",
+    "菲迪亚斯",
+    "苏格拉底",
+    "柏拉图",
+    "亚里士多德",
+    "希罗多德"
+   ],
+   "summary": "教材说，雅典民主在伯里克利治下达到顶峰，他虽出身富贵之家，却站到了平民一边，深信良好的社会教育才是提升雅典民众的途径。然而，尽管他推行了种种改革，教材仍直言不讳地指出，雅典的民主从未真正完整：它把选举权与立法权只保留给自由人，将奴隶与外邦人一概排除在外，也不承认女性拥有任何直接行使政治或立法权利的资格。即便如此，教材说，雅典人所过的民主生活赋予了他们思想与创造的自由——雅典在艺术、文学与建筑方面成就卓越，成为哲人与思想家云集之地，直至在公元前五、四世纪的各个领域都引领着整个希腊世界。",
+   "framing": "把这个时代明确称为民主的“顶峰”——这是本单元对希腊文明所使用的最鲜明的巅峰表述——同时以一种罕见的直白、条列的方式，坦承民主排除在外的人群（奴隶、外邦人、女性）。分歧观察（描述性）：希腊自己的教材也把这同一时代标记为“伯里克利的黄金时代”（gr-periclean-age），并记录了同样的排除现象（帝国贡赋、劳里昂矿场的奴隶劳动），却没有明确把这些事实与“民主并不完整”这一结论挂钩——埃及版本的讲述把这一保留意见直接作为课堂结论呈现，而希腊版本则把同样的事实留在原地，未加勾连。",
+   "quote_en": "Democracy in Athens reached its peak in the era of \"Pericles,\" who joined the common people despite coming from a wealthy family",
+   "quote_text": null
+  },
+  {
+   "id": "eg-first-olympic-games",
+   "title_en": "第一届奥林匹克运动会",
+   "date_display": "公元前776年",
+   "location": [
+    "希腊奥林匹亚"
+   ],
+   "actors": [
+    "希腊各城邦"
+   ],
+   "summary": "教材说，希腊人在奥林匹亚城举行了一场规模盛大、每一个希腊城邦都参与其中的体育竞赛——奥林匹克运动会的名称即由此而来。首届于公元前776年举行，此后这项赛事的历史地位不断提升，持续举办了逾千年之久，直到一位罗马皇帝将其中止；直到倒数第二个世纪末，这项赛事才重新出现，而这一次，全世界所有国家都参与其中。",
+   "framing": "以一口气讲述了一条横跨古希腊、罗马压制与现代复兴的链条——重点在于这项赛事历经千余年的持续与最终遍及全世界的影响，而非某一场具体比赛或某位运动员。",
+   "quote_en": "The Olympic Games continued to be held for more than a thousand years, until one of the Roman emperors halted them; they were not long in reappearing at the end of the century before last, for every country in the world to take part in",
+   "quote_text": null
+  },
+  {
+   "id": "eg-alexandria-foundation",
+   "title_en": "亚历山大大帝建立亚历山大城",
+   "date_display": "公元前332年",
+   "location": [
+    "埃及亚历山大"
+   ],
+   "actors": [
+    "亚历山大大帝"
+   ],
+   "summary": "在小亚细亚、叙利亚和巴勒斯坦相继击败波斯人之后，亚历山大大帝将埃及定为下一个目标，以完成对原波斯诸行省的控制，率军进入埃及，并于公元前332年兵不血刃地将其纳入掌控。教材把他此后的举动直接呈现为对一道提给学生问题的解答——亚历山大进入埃及后，采取了什么举措来安抚埃及民众？——并给出回答：他对埃及诸神，尤其是阿蒙神，表示了忠诚与崇敬；他善待埃及人；他保留了埃及原有的行政体制。在他最具深远影响的诸多举措之中，亚历山大选中了一座名为拉科提斯的古埃及村落，正对着海中一座名为法罗斯的小岛，在此建立一座新城，意在承载他的名字、传播希腊文明，并作为其地中海海上控制的据点。",
+   "framing": "通过埃及民众的认同与欢迎这一视角来刻画亚历山大——他对宗教的尊重与对埃及人的善待，被列为对一道关于埃及人为何接受他的提问的直接答案——随后再将其视为一座史上伟大城市的缔造者。一处旁注告诫学生要“抵抗占领者，即便他表现出对你的尊重与礼遇”，将两种解读（受欢迎的、从波斯手中解放埃及的解放者；依然是一个占领者）并置在一起，而不作明确的调和。",
+   "quote_en": "Alexander the Great's choice fell on an ancient Egyptian village called (Rhakotis), facing a small island in the sea called (Pharos), to found a new city",
+   "quote_text": null
+  },
+  {
+   "id": "eg-alexandria-museum-library",
+   "title_en": "亚历山大博物馆与图书馆",
+   "date_display": "公元前3世纪（据教材，托勒密时期亚历山大的科学鼎盛期；具体学者年代文中未给出）",
+   "location": [
+    "埃及亚历山大"
+   ],
+   "actors": [
+    "阿里斯塔克斯",
+    "欧几里得",
+    "阿基米德",
+    "希罗菲卢斯",
+    "曼涅托"
+   ],
+   "summary": "教材说，托勒密诸王对学问的推崇，使亚历山大成为科学的首善之城，甚至超越了雅典本身——首要的成就便是缪塞昂（学问之殿）及其图书馆的建立，吸引了来自世界各地的学者。天文学方面，阿里斯塔克斯首次研究了太阳、月亮与地球相对大小的关系；数学方面，有欧几里得的《几何原本》与阿基米德的成就；医学方面，希罗菲卢斯发现了血液的循环；地理学方面，亚历山大的学者们提出了地球绕太阳旋转的理论，并测算出了地球的周长。教材最引以为豪的论断，是史学方面的：埃及史家曼涅托用希腊文写成了古埃及历史，将法老埃及划分为三十个王朝——教材指出，这一划分至今仍在沿用。",
+   "framing": "以与雅典的直接比较来衡量亚历山大的伟大（“甚至超越了雅典本身”），并以一位埃及学者（曼涅托）而非希腊学者作为结尾，为整个希腊化科学一节留下了一个不动声色、以埃及为中心的收束。分歧观察（描述性）：希腊自己的教材也讲述了这同一座博物馆与图书馆（gr-alexandria-museum-library），并独立采用了完全相同的“知识求索”这一精神主题——两条线索罕见地不约而同，既讲述了同一段历史，又采用了同一个主题标签，事先并无任何协调。",
+   "quote_en": "The Egyptian historian (Manetho) succeeded in writing ancient Egypt's history in the Greek language, dividing Pharaonic Egypt's history into thirty dynasties — the division still followed in our own era.",
+   "quote_text": null
+  }
+ ]
+}
