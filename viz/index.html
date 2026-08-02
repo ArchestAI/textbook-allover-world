@@ -747,9 +747,10 @@ OneEarth.boot(document.getElementById('stage'), function initTimeline(WORLD) {
     const was = btn.classList.contains('active');
     document.querySelectorAll('.chip').forEach(c => c.classList.remove('active'));
     if (focus) { focus = null; renderFocusbar(); }
-    if (was) { active = null; applyState(); return; }
+    if (was) { active = null; setWall(false); applyState(); return; }
     btn.classList.add('active');
     active = data;
+    setWall(false);
     applyState();
   }
 
@@ -977,6 +978,10 @@ OneEarth.boot(document.getElementById('stage'), function initTimeline(WORLD) {
   /* ---------- detail panel ---------- */
   const detail = document.getElementById('detail');
   function openDetail(id, scroll) {
+    // The expanded thread wall is useful for choosing, but it leaves a very
+    // long page above the timeline. Once a choice is made, make room for the
+    // timeline and its detail again before calculating the scroll target.
+    setWall(false);
     const e = byId[id];
     const c = cinfo[e.country];
     let html = `<hr class="d-rule">

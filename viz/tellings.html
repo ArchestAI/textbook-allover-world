@@ -12,8 +12,36 @@
 <link rel="stylesheet" href="site.css">
 <style>
   main { max-width: 900px; margin: 0 auto; padding: 40px 28px 90px; }
+  main.thread-view { max-width: 1180px; }
 
   /* ---------- thread page ---------- */
+  .thread-shell {
+    display: grid; grid-template-columns: minmax(150px, 190px) minmax(0, 760px);
+    justify-content: center; align-items: start; gap: clamp(32px, 5vw, 68px);
+  }
+  .thread-content { min-width: 0; }
+  .country-nav {
+    position: sticky; top: 24px; align-self: start; max-height: calc(100vh - 48px);
+    overflow: auto; padding: 10px 0;
+  }
+  .country-nav-label {
+    color: var(--ink-faint); font-size: 11px; letter-spacing: .2em;
+    text-transform: uppercase; margin: 0 0 10px 12px;
+  }
+  .country-nav nav { display: grid; }
+  .country-nav a {
+    --country: var(--gold); display: flex; align-items: center; gap: 9px;
+    min-height: 40px; padding: 8px 10px 8px 12px; color: var(--ink-dim);
+    border: 0; border-left: 1px solid var(--line); font-size: 12.5px;
+    letter-spacing: .1em; text-transform: uppercase; line-height: 1.35;
+    transition: color .2s ease, border-color .2s ease, background .2s ease;
+  }
+  .country-nav a:hover, .country-nav a[aria-current="true"] {
+    color: var(--country); border-left-color: var(--country); background: var(--bg-soft);
+  }
+  .country-nav .country-mark {
+    width: 7px; height: 7px; border-radius: 50%; flex: 0 0 auto; background: var(--country);
+  }
   .kind-line { text-align: center; font-size: 12.5px; letter-spacing: .24em; text-transform: uppercase; color: var(--gold); }
   h1.thread { text-align: center; font-size: clamp(28px, 5vw, 38px); font-weight: 400; margin-top: 10px; line-height: 1.25; }
   .note {
@@ -21,14 +49,7 @@
     max-width: 720px; margin: 18px auto 0; line-height: 1.75;
   }
   .statline { text-align: center; color: var(--ink-faint); font-size: 13px; margin-top: 14px; letter-spacing: .05em; }
-  .jump { display: flex; flex-wrap: wrap; gap: 4px 14px; justify-content: center; margin-top: 18px; }
-  .jump a {
-    font-size: 12.5px; letter-spacing: .14em; text-transform: uppercase;
-    border: none; padding: 8px 2px; border-bottom: 1px solid transparent; min-height: 40px; display: inline-flex; align-items: center;
-  }
-  .jump a:hover { border-bottom-color: currentColor; }
-
-  section.country { margin-top: 64px; }
+  section.country { margin-top: 64px; scroll-margin-top: 32px; }
   .c-rule { border: 0; border-top: 2px solid; margin-bottom: 14px; opacity: .8; }
   .c-name { font-size: 14px; letter-spacing: .26em; text-transform: uppercase; }
   .c-local { color: var(--ink-faint); font-size: 14px; margin-left: 10px; letter-spacing: 0; text-transform: none; }
@@ -65,6 +86,27 @@
   .card .k-stat { margin-top: 12px; color: var(--ink-faint); font-size: 12.5px; letter-spacing: .04em; }
   .card .dots { margin-top: 8px; }
   .card .dots i { display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-right: 6px; }
+
+  @media (max-width: 780px) {
+    main.thread-view { max-width: none; padding: 0 0 72px; }
+    .thread-shell { display: block; }
+    .thread-content { padding: 34px 20px 0; }
+    .country-nav {
+      position: sticky; top: 0; z-index: 20; max-height: none; overflow-x: auto;
+      padding: 7px 12px; background: var(--bg); border-bottom: 1px solid var(--line);
+      scrollbar-width: thin;
+    }
+    .country-nav-label { display: none; }
+    .country-nav nav { display: flex; width: max-content; gap: 4px; }
+    .country-nav a {
+      flex: 0 0 auto; min-height: 40px; padding: 8px 10px; border-left: 0;
+      border-bottom: 1px solid transparent;
+    }
+    .country-nav a:hover, .country-nav a[aria-current="true"] {
+      border-bottom-color: var(--country);
+    }
+    section.country { scroll-margin-top: 68px; }
+  }
 </style>
 </head>
 <body>
@@ -94,8 +136,78 @@ OneEarth.boot(document.getElementById('main'), function (D) {
   const subjectName = OneEarth.subjectName;
   const keysOf = e => e.alignment ? [e.alignment.global_key, ...(e.alignment.also || [])].filter(Boolean) : [];
   const membersOf = key => events.filter(e => keysOf(e).includes(key));
+  let clearCountryNav = null;
+
+  function teardownCountryNav() {
+    if (clearCountryNav) clearCountryNav();
+    clearCountryNav = null;
+  }
+
+  function setupCountryNav(key, order) {
+    const nav = main.querySelector('.country-nav');
+    if (!nav) return;
+    const links = [...nav.querySelectorAll('a[data-country]')];
+    let ticking = false;
+    let marked = null;
+
+    function markCurrent(code) {
+      if (marked === code) return;
+      marked = code;
+      links.forEach(a => {
+        if (a.dataset.country === code) a.setAttribute('aria-current', 'true');
+        else a.removeAttribute('aria-current');
+      });
+      if (window.innerWidth <= 780) {
+        const current = links.find(a => a.dataset.country === code);
+        if (current) {
+          const left = current.offsetLeft;
+          const right = left + current.offsetWidth;
+          if (left < nav.scrollLeft || right > nav.scrollLeft + nav.clientWidth)
+            nav.scrollTo({ left: Math.max(0, left - 12), behavior: 'smooth' });
+        }
+      }
+    }
+
+    function updateCurrent() {
+      const probe = window.scrollY + Math.min(window.innerHeight * .34, 280);
+      let current = order[0];
+      for (const code of order) {
+        const section = document.getElementById('c-' + code);
+        const sectionTop = section ? section.getBoundingClientRect().top + window.scrollY : Infinity;
+        if (sectionTop <= probe) current = code;
+      }
+      markCurrent(current);
+      ticking = false;
+    }
+
+    function requestUpdate() {
+      if (ticking) return;
+      ticking = true;
+      requestAnimationFrame(updateCurrent);
+    }
+
+    links.forEach(a => a.addEventListener('click', ev => {
+      ev.preventDefault();
+      const code = a.dataset.country;
+      const section = document.getElementById('c-' + code);
+      if (!section) return;
+      history.replaceState(null, '', '#k=' + encodeURIComponent(key) + '&c=' + encodeURIComponent(code));
+      markCurrent(code);
+      section.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }));
+
+    window.addEventListener('scroll', requestUpdate, { passive: true });
+    window.addEventListener('resize', requestUpdate);
+    clearCountryNav = () => {
+      window.removeEventListener('scroll', requestUpdate);
+      window.removeEventListener('resize', requestUpdate);
+    };
+    updateCurrent();
+  }
 
   function renderIndex() {
+    teardownCountryNav();
+    main.classList.remove('thread-view');
     document.title = T('One Earth — one event, many tellings');
     const groups = [
       ['event', T('The same moment'), T('one real event, remembered in book after book')],
@@ -130,9 +242,12 @@ OneEarth.boot(document.getElementById('main'), function (D) {
   }
 
   function renderThread(key) {
+    teardownCountryNav();
+    main.classList.add('thread-view');
     const info = alignKeys.find(k => k.key === key);
     const members = membersOf(key);
     if (!info || !members.length) {
+      main.classList.remove('thread-view');
       main.innerHTML = `<p class="empty-note">${esc(T('No thread called “{k}” — it may have been renamed as the corpus grew.', { k: key }))}
         <br><a href="tellings.html">${esc(T('See all threads →'))}</a></p>`;
       return;
@@ -151,8 +266,6 @@ OneEarth.boot(document.getElementById('main'), function (D) {
       <h1 class="thread">${esc(info.title)}</h1>`;
     if (info.note) html += `<p class="note">${esc(info.note)}</p>`;
     html += `<div class="statline">${esc(members.length > 1 ? T('{n} tellings', { n: nf(members.length) }) : T('one telling'))} · ${esc(nC > 1 ? T('{n} countries', { n: nf(nC) }) : T('one country'))} · ${esc(T('every quote from the textbook itself'))}</div>`;
-    if (nC > 1) html += `<div class="jump">` + order.map(c =>
-      `<a href="#k=${encodeURIComponent(key)}&c=${c}" style="color:${cinfo[c].color}" data-anchor="${c}">${esc(cinfo[c].name)}</a>`).join('') + `</div>`;
 
     for (const c of order) {
       const ci = cinfo[c];
@@ -184,7 +297,14 @@ OneEarth.boot(document.getElementById('main'), function (D) {
       <a href="index.html#k=${encodeURIComponent(key)}">${esc(T('see this thread on the timeline →'))}</a>
       &nbsp;·&nbsp; <a href="tellings.html">${esc(T('all threads'))}</a>
     </div>`;
-    main.innerHTML = html;
+    const countryNav = `<aside class="country-nav" aria-label="${esc(T('Country lanes'))}">
+      <div class="country-nav-label">${esc(T('Country lanes'))}</div>
+      <nav>${order.map(c => `<a href="#k=${encodeURIComponent(key)}&c=${encodeURIComponent(c)}" data-country="${esc(c)}" style="--country:${cinfo[c].color}">
+        <span class="country-mark" aria-hidden="true"></span><span>${esc(cinfo[c].name)}</span>
+      </a>`).join('')}</nav>
+    </aside>`;
+    main.innerHTML = `<div class="thread-shell">${countryNav}<div class="thread-content">${html}</div></div>`;
+    setupCountryNav(key, order);
   }
 
   function route() {
