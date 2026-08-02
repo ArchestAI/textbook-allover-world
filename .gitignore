@@ -25,3 +25,6 @@ data/mined/work/
 # browser-plugin session artifacts
 .playwright-mcp/
 data/drafts/
+
+# private visit reports and secrets — generated on the hosting server only
+private/analytics/

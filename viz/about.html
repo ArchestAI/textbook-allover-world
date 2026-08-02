@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>One Earth — about the project</title>
+<meta name="description" content="Why One Earth compares the world's textbooks, how the collection is made, and the commitments behind the work.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="site.css">
+<style>
+  .about-wrap { width: min(1080px, calc(100% - 44px)); margin: 0 auto; }
+  .about-hero { padding: 92px 0 72px; border-bottom: 1px solid var(--line); }
+  .eyebrow { color: var(--gold); font-size: 12px; letter-spacing: .25em; text-transform: uppercase; }
+  .about-hero h1 { max-width: 800px; margin-top: 13px; font-size: clamp(42px, 8vw, 76px); font-weight: 400; line-height: 1.08; }
+  .about-hero .lead { max-width: 760px; margin-top: 24px; color: var(--ink-dim); font-size: clamp(18px, 2.2vw, 22px); line-height: 1.75; }
+  .about-stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; margin-top: 45px; background: var(--line); border: 1px solid var(--line); }
+  .about-stat { padding: 20px 18px; background: var(--bg); }
+  .about-stat b { display: block; color: var(--gold); font-size: 28px; font-weight: 400; }
+  .about-stat span { color: var(--ink-faint); font-size: 12px; letter-spacing: .08em; text-transform: uppercase; }
+  .about-section { display: grid; grid-template-columns: 220px 1fr; gap: 50px; padding: 72px 0; border-bottom: 1px solid var(--line); }
+  .about-section h2 { color: var(--gold); font-size: 13px; font-weight: 400; letter-spacing: .22em; text-transform: uppercase; }
+  .about-copy { max-width: 740px; }
+  .about-copy > p { color: var(--ink-dim); font-size: 18px; line-height: 1.9; }
+  .about-copy > p + p { margin-top: 22px; }
+  .method-grid, .commit-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+  .method-card, .commit-card { padding: 22px 24px; border: 1px solid var(--line); border-radius: 8px; }
+  .method-card .num { color: var(--gold); font-size: 11px; letter-spacing: .15em; }
+  .method-card h3, .commit-card h3 { margin-top: 7px; font-size: 19px; font-weight: 400; }
+  .method-card p, .commit-card p { margin-top: 8px; color: var(--ink-dim); font-size: 14px; }
+  .research-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+  .research-note { padding: 25px; border: 1px solid var(--line); border-radius: 8px; }
+  .research-note.caution { background: rgba(201, 168, 106, .055); border-color: rgba(201, 168, 106, .36); }
+  .research-note h3 { color: var(--gold); font-size: 15px; font-weight: 400; }
+  .research-note p { margin-top: 10px; color: var(--ink-dim); font-size: 14px; }
+  .project-notice { margin-top: 20px; padding-top: 17px; border-top: 1px solid var(--line); color: var(--ink); font-size: 14px; }
+  .about-actions { display: flex; flex-wrap: wrap; gap: 12px; padding: 64px 0 18px; }
+  .about-actions a, .about-actions button { min-height: 44px; padding: 10px 20px; border: 1px solid var(--line); border-radius: 999px; background: none; color: var(--ink-dim); cursor: pointer; font-size: 14px; }
+  .about-actions .primary { color: #171512; background: var(--gold); border-color: var(--gold); }
+  .about-actions a:hover, .about-actions button:hover { border-color: var(--gold); color: var(--gold); }
+  .about-actions .primary:hover { color: #171512; background: #ddbd7e; }
+  @media (max-width: 760px) {
+    .about-wrap { width: min(100% - 30px, 1080px); }
+    .about-hero { padding: 62px 0 52px; }
+    .about-stats { grid-template-columns: 1fr 1fr; }
+    .about-section { grid-template-columns: 1fr; gap: 22px; padding: 52px 0; }
+    .method-grid, .commit-grid, .research-grid { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+<header id="sitenav" class="site-nav"></header>
+<main class="about-wrap">
+  <section class="about-hero">
+    <div class="eyebrow" id="about-kicker"></div>
+    <h1 id="about-title"></h1>
+    <p class="lead" id="about-lead"></p>
+    <div class="about-stats" id="about-stats"></div>
+  </section>
+  <section class="about-section">
+    <h2 id="idea-title"></h2>
+    <div class="about-copy" id="idea-copy"></div>
+  </section>
+  <section class="about-section">
+    <h2 id="method-title"></h2>
+    <div class="method-grid" id="method-grid"></div>
+  </section>
+  <section class="about-section">
+    <h2 id="commit-title"></h2>
+    <div class="commit-grid" id="commit-grid"></div>
+  </section>
+  <section class="about-section">
+    <h2 id="source-title"></h2>
+    <div class="research-grid" id="research-grid"></div>
+  </section>
+  <div class="about-actions">
+    <button class="primary" id="tour-button" type="button"></button>
+    <a href="support.html" id="support-link"></a>
+    <a href="index.html#timeline" id="timeline-link"></a>
+  </div>
+</main>
+<footer id="sitefoot" class="site-foot"></footer>
+<script src="data-core.js"></script>
+<script src="site.js"></script>
+<script>
+(function () {
+  var t = OneEarth.t, e = OneEarth.esc, C = window.WORLD_CORE;
+  document.title = t('One Earth — about the project');
+  document.getElementById('about-kicker').textContent = t('About One Earth');
+  document.getElementById('about-title').textContent = t('One planet. Many classrooms.');
+  document.getElementById('about-lead').textContent = t("One Earth is a comparative reading room for the world's textbooks — built to make difference legible without losing sight of kinship.");
+  document.getElementById('about-stats').innerHTML = [
+    [C.counts.events, t('verified events')], [C.counts.quotes, t('textbook quotations')],
+    [C.counts.countries, t('countries')], [C.counts.threads, t('shared threads')]
+  ].map(function (x) { return '<div class="about-stat"><b>' + e(OneEarth.nf(x[0])) + '</b><span>' + e(x[1]) + '</span></div>'; }).join('');
+
+  document.getElementById('idea-title').textContent = t('The idea');
+  document.getElementById('idea-copy').innerHTML = '<p>' + e(t("Every nation gives the past a different shape. One Earth puts those shapes beside one another without appointing a single textbook as judge. We want readers to see what is emphasized, omitted, admired, or mourned — and to remain curious about why.")) + '</p><p>' + e(t('Difference is not a defect to erase. It is evidence. Yet beneath those differences, textbooks repeatedly return to courage, sacrifice, mercy, knowledge, dignity, belonging, and the cost of power. Our work is to make both the distance and the kinship visible.')) + '</p>';
+
+  document.getElementById('method-title').textContent = t('How the work is made');
+  var methods = [
+    ['01', 'Source', 'Begin with real secondary-school textbooks, official curricula, and national teaching materials.'],
+    ['02', 'Extract', "Record the event, the textbook's short original words, translation, edition, page or section, and source link together."],
+    ['03', 'Verify', 'Check published records against the cited edition and keep uncertainty visible instead of smoothing it away.'],
+    ['04', 'Align', 'Connect tellings only when they share an event, figure, place, or clearly supported human theme.']
+  ];
+  document.getElementById('method-grid').innerHTML = methods.map(function (m) { return '<article class="method-card"><div class="num">' + m[0] + '</div><h3>' + e(t(m[1])) + '</h3><p>' + e(t(m[2])) + '</p></article>'; }).join('');
+
+  document.getElementById('commit-title').textContent = t('Our commitments');
+  var commits = [
+    ['We record what is taught', "A textbook's framing is preserved as its own voice, not silently rewritten as universal truth."],
+    ['Divergence is evidence', 'Contradictions, omissions, and differences in emphasis are part of the record, not errors to hide.'],
+    ['Shared humanity without sameness', 'We look for recurring human values without flattening the histories or claiming that every tradition means the same thing.'],
+    ['Every claim stays near its source', 'Quotations, locators, and links keep our summaries and derived views open to checking and correction.']
+  ];
+  document.getElementById('commit-grid').innerHTML = commits.map(function (m) { return '<article class="commit-card"><h3>' + e(t(m[0])) + '</h3><p>' + e(t(m[1])) + '</p></article>'; }).join('');
+
+  document.getElementById('source-title').textContent = t('Data and responsibility');
+  document.getElementById('research-grid').innerHTML =
+    '<article class="research-note"><h3>' + e(t('What the collection includes')) + '</h3><p>' + e(t('The collection brings together event records, short textbook quotations, translations, bibliographic details, source locators, and carefully labeled derived views. It does not publish textbook scans.')) + '</p><div class="project-notice">' + e(t('This project is working toward open source. All content is for non-commercial use only and must not be used for commercial activities.')) + '</div></article>' +
+    '<article class="research-note caution"><h3>' + e(t('For researchers')) + '</h3><p>' + e(t('One Earth is for comparison and discovery, not a substitute for academic source work. Before citing or relying on an entry, independently verify facts, quotations, translations, locators, and interpretations against the cited edition and primary or scholarly sources.')) + '</p></article>';
+
+  document.getElementById('tour-button').textContent = t('Open the guided tour');
+  document.getElementById('tour-button').addEventListener('click', function () { OneEarth.openGuide(0); });
+  document.getElementById('support-link').textContent = t('Global donation support') + ' →';
+  document.getElementById('timeline-link').textContent = t('Explore the timeline') + ' →';
+  OneEarth.chrome('about', e(t('Built to hold difference and shared humanity in the same view.')));
+})();
+</script>
+</body>
+</html>

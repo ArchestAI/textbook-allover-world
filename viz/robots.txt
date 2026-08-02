@@ -1,0 +1,47 @@
+# Public pages may be indexed, but automated AI ingestion and model training
+# are not permitted. These signals express the site's content-use policy;
+# the Disallow rules below are the crawler access controls.
+
+# AI model-training crawlers
+User-agent: GPTBot
+Disallow: /
+
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: Google-Extended
+Disallow: /
+
+User-agent: CCBot
+Disallow: /
+
+User-agent: Bytespider
+Disallow: /
+
+User-agent: Amazonbot
+Disallow: /
+
+User-agent: Applebot-Extended
+Disallow: /
+
+User-agent: Meta-ExternalAgent
+Disallow: /
+
+# User-directed AI retrieval and answer-generation crawlers
+User-agent: ChatGPT-User
+Disallow: /
+
+User-agent: Claude-User
+Disallow: /
+
+User-agent: PerplexityBot
+Disallow: /
+
+# Ordinary search crawlers may discover the public HTML pages, but should not
+# fetch the monolithic corpus or translation payloads directly.
+User-agent: *
+Allow: /
+Disallow: /data.js
+Disallow: /data.json
+Disallow: /i18n/
+Content-Signal: search=yes, ai-input=no, ai-train=no

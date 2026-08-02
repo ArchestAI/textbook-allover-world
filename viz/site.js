@@ -15,6 +15,8 @@ window.OneEarth = (function () {
     ['figures.html', 'figures'],
     ['atlas.html', 'atlas'],
     ['quiz.html', 'quiz'],
+    ['about.html', 'about'],
+    ['support.html', 'support'],
   ];
 
   function esc(s) {
@@ -171,6 +173,201 @@ window.OneEarth = (function () {
   liftLaneColors(window.WORLD_CORE);
   liftLaneColors(window.WORLD);
 
+  /* ---------- first-visit welcome & guided tour ----------
+     Built once by chrome(), shared by every page, and remembered locally.
+     The tour uses real product screenshots with numbered annotations so the
+     first explanation a visitor sees is the actual interface, not a mockup. */
+  var GUIDE_VERSION = 'oe-welcome-2026-08-v1';
+  var guideRoot = null;
+  var guideStep = 0;
+  var guideReturnFocus = null;
+
+  function guideLegend(items) {
+    return '<ol class="guide-legend">' + items.map(function (item, i) {
+      return '<li><span class="gl-num">' + (i + 1) + '</span><div><b>' +
+        esc(t(item[0])) + '</b><p>' + esc(t(item[1])) + '</p></div></li>';
+    }).join('') + '</ol>';
+  }
+
+  function guideShot(src, alt, markers) {
+    return '<figure class="guide-shot"><img src="' + src + '" alt="' + esc(t(alt)) + '">' +
+      markers.map(function (m, i) {
+        return '<span class="guide-marker" style="left:' + m[0] + '%;top:' + m[1] + '%" aria-hidden="true">' +
+          (i + 1) + '</span>';
+      }).join('') + '</figure>';
+  }
+
+  function guideSteps() {
+    var C = window.WORLD_CORE;
+    var countLine = C ? t('{e} verified events · {q} textbook quotations · {c} countries · {t} shared threads', {
+      e: nf(C.counts.events), q: nf(C.counts.quotes), c: nf(C.counts.countries), t: nf(C.counts.threads)
+    }) : '';
+    return [
+      '<section class="guide-page guide-welcome" data-guide-title="' + esc(t('Welcome to One Earth')) + '">' +
+        '<div class="guide-kicker">' + esc(t('Before you begin')) + '</div>' +
+        '<h2>' + esc(t('No one country. One earth.')) + '</h2>' +
+        '<p class="guide-lead">' + esc(t('One Earth places the ways national textbooks teach the same past side by side. It does not decide which nation is right; it lets each book speak, then makes the differences — and the shared human values — visible.')) + '</p>' +
+        (countLine ? '<div class="guide-counts">' + esc(countLine) + '</div>' : '') +
+        '<div class="guide-intro-grid">' +
+          '<article><h3>' + esc(t('Where the material comes from')) + '</h3><ul>' +
+            '<li>' + esc(t('Real secondary-school history and literature textbooks, official curricula, and national teaching materials.')) + '</li>' +
+            '<li>' + esc(t('Events, short textbook quotations, translations, source editions, page locators, and links are recorded together.')) + '</li>' +
+            '<li>' + esc(t('Published records are checked against their cited source; derived views such as values, figures, and places are labeled as analysis.')) + '</li>' +
+          '</ul></article>' +
+          '<aside class="guide-notice"><div class="gn-label">' + esc(t('Reference only')) + '</div><p>' +
+            esc(t('This site is an invitation to compare, not an academic authority. For scholarly research, independently verify every fact, quotation, translation, locator, and interpretation against the cited edition and primary or scholarly sources.')) +
+          '</p><p class="guide-license">' + esc(t('This project is working toward open source. All content is for non-commercial use only and must not be used for commercial activities.')) + '</p></aside>' +
+        '</div>' +
+        '<div class="guide-values"><h3>' + esc(t('What we hold in common')) + '</h3><div class="gv-grid">' +
+          '<p><i></i>' + esc(t("Differences are data. No country's telling is silently corrected.")) + '</p>' +
+          '<p><i></i>' + esc(t('Shared humanity matters. Across borders, books return to courage, sacrifice, mercy, knowledge, dignity, and the cost of power.')) + '</p>' +
+          '<p><i></i>' + esc(t('Sources remain visible. Short quotations and citations keep every interpretation answerable to a book.')) + '</p>' +
+        '</div></div>' +
+      '</section>',
+
+      '<section class="guide-page" data-guide-title="' + esc(t('Begin with two voices')) + '">' +
+        '<div class="guide-kicker">01 · ' + esc(t('Begin with two voices')) + '</div>' +
+        '<h2>' + esc(t('Read the words before the comparison')) + '</h2>' +
+        '<p class="guide-lead guide-compact">' + esc(t('The home page opens with one historical moment seen from different classrooms. Read the words before reading our interpretation.')) + '</p>' +
+        guideShot('tour/home-overview.jpeg', 'The One Earth home page with a paired textbook comparison', [[13, 4], [50, 18], [50, 40], [50, 88]]) +
+        guideLegend([
+          ['Site navigation', "Move among the timeline, shared tellings, values, figures, atlas, quiz, and this project's method."],
+          ['The corpus at a glance', 'Counts show the scale of the verified collection.'],
+          ['Paired textbook voices', 'Two books are placed beside one another without declaring a winner.'],
+          ['Context, not a verdict', 'The note names the contrast and points to every aligned telling.'],
+        ]) +
+      '</section>',
+
+      '<section class="guide-page" data-guide-title="' + esc(t('Travel the world timeline')) + '">' +
+        '<div class="guide-kicker">02 · ' + esc(t('Travel the world timeline')) + '</div>' +
+        '<h2>' + esc(t('Every curriculum keeps its own lane')) + '</h2>' +
+        '<p class="guide-lead guide-compact">' + esc(t('Each country has a lane. Dots are taught events; lines connect the same moment or spirit across different books.')) + '</p>' +
+        guideShot('tour/world-timeline.jpeg', 'The world timeline with country lanes, event dots, and shared threads', [[51, 6], [7, 42], [47, 54], [57, 38]]) +
+        guideLegend([
+          ['Era controls', 'Jump to a period or return to all time.'],
+          ['Country lanes', 'Read each curriculum as its own sequence.'],
+          ['Event dots', 'Size reflects textbook emphasis; filled and open circles distinguish history and literature.'],
+          ['Shared threads', 'Faint lines reveal the same event or human lesson appearing elsewhere.'],
+        ]) +
+      '</section>',
+
+      '<section class="guide-page" data-guide-title="' + esc(t('Read one event, many tellings')) + '">' +
+        '<div class="guide-kicker">03 · ' + esc(t('Read one event, many tellings')) + '</div>' +
+        '<h2>' + esc(t('Stay with each book long enough to hear it')) + '</h2>' +
+        '<p class="guide-lead guide-compact">' + esc(t('Open a shared thread to compare full textbook voices country by country.')) + '</p>' +
+        guideShot('tour/tellings-detail.jpeg', 'A detailed telling with original quotation, translation, summary, and source notes', [[23, 16], [23, 46], [51, 66], [32, 94]]) +
+        guideLegend([
+          ['Original words', "Short quotations preserve the textbook's own language."],
+          ['Translation and locator', 'Translations support comparison; page or section locators lead back to the source.'],
+          ['Summary as taught', "The summary follows the chapter's framing rather than rewriting it as neutral truth."],
+          ['Framing and source', 'Notes describe emphasis and omission; citations make the reading checkable.'],
+        ]) +
+      '</section>',
+
+      '<section class="guide-page" data-guide-title="' + esc(t('Keep exploring')) + '">' +
+        '<div class="guide-kicker">04 · ' + esc(t('Keep exploring')) + '</div>' +
+        '<h2>' + esc(t('The same collection, four other questions')) + '</h2>' +
+        '<p class="guide-lead guide-compact">' + esc(t('The same corpus can be read through moral language, people, place, and your own response.')) + '</p>' +
+        '<div class="guide-feature-grid">' +
+          '<a href="values.html" data-guide="close"><img src="tour/values.jpeg" alt="' + esc(t('Values view screenshot')) + '"><span><b>' + esc(t('Values')) + '</b>' + esc(t("See what each telling admires or condemns — only where the textbook's language supports it.")) + '</span></a>' +
+          '<a href="atlas.html" data-guide="close"><img src="tour/atlas.jpeg" alt="' + esc(t('Atlas view screenshot')) + '"><span><b>' + esc(t('Atlas')) + '</b>' + esc(t('Watch the world emerge from the places the curricula choose to teach.')) + '</span></a>' +
+          '<a href="quiz.html" data-guide="close"><img src="tour/quiz.jpeg" alt="' + esc(t('Quiz view screenshot')) + '"><span><b>' + esc(t('Quiz')) + '</b>' + esc(t("Choose the lines that move you, then see which classroom's emphases your taste most resembles.")) + '</span></a>' +
+        '</div>' +
+        '<div class="guide-figures-note"><b>' + esc(t('Figures')) + '</b><span>' + esc(t('Follow the same person, people, or institution across different scripts and national mirrors.')) + '</span></div>' +
+        '<div class="guide-final-links"><a class="guide-about-link" data-guide="close" href="about.html">' + esc(t('Read about the project')) + ' →</a>' +
+        '<a class="guide-support-link" data-guide="close" href="support.html">' + esc(t('Support this work')) + ' →</a></div>' +
+      '</section>',
+    ];
+  }
+
+  function setGuideStep(n) {
+    if (!guideRoot) return;
+    var pages = guideRoot.querySelectorAll('.guide-page');
+    guideStep = Math.max(0, Math.min(n, pages.length - 1));
+    for (var i = 0; i < pages.length; i++) {
+      pages[i].hidden = i !== guideStep;
+      pages[i].setAttribute('aria-hidden', String(i !== guideStep));
+    }
+    var prev = guideRoot.querySelector('[data-guide="prev"]');
+    var next = guideRoot.querySelector('[data-guide="next"]');
+    var status = guideRoot.querySelector('.guide-status');
+    var dialog = guideRoot.querySelector('.guide-dialog');
+    if (prev) prev.hidden = guideStep === 0;
+    if (next) next.textContent = t(guideStep === pages.length - 1 ? 'Begin exploring' : (guideStep === 0 ? 'See how it works' : 'Next'));
+    if (status) status.innerHTML = '<span>' + esc(t('Step {n} of {total}', { n: nf(guideStep + 1), total: nf(pages.length) })) + '</span><i>' +
+      Array.prototype.map.call(pages, function (_, i) { return '<b class="' + (i === guideStep ? 'on' : '') + '"></b>'; }).join('') + '</i>';
+    if (dialog) {
+      dialog.setAttribute('aria-label', pages[guideStep].getAttribute('data-guide-title') || t('Welcome to One Earth'));
+      dialog.scrollTop = 0;
+    }
+  }
+
+  function rememberGuide() {
+    try { localStorage.setItem(GUIDE_VERSION, 'seen'); } catch (e) {}
+  }
+
+  function closeGuide() {
+    if (!guideRoot || guideRoot.hidden) return;
+    rememberGuide();
+    guideRoot.hidden = true;
+    document.body.classList.remove('guide-lock');
+    if (guideReturnFocus && guideReturnFocus.focus) guideReturnFocus.focus();
+  }
+
+  function openGuide(step) {
+    if (!guideRoot) initGuide(false);
+    if (!guideRoot) return;
+    guideReturnFocus = document.activeElement;
+    guideRoot.hidden = false;
+    document.body.classList.add('guide-lock');
+    setGuideStep(typeof step === 'number' ? step : 0);
+    var close = guideRoot.querySelector('.guide-close');
+    if (close) close.focus();
+  }
+
+  function initGuide(autoOpen) {
+    if (guideRoot) return;
+    guideRoot = document.createElement('div');
+    guideRoot.className = 'guide-overlay';
+    guideRoot.hidden = true;
+    guideRoot.innerHTML = '<div class="guide-dialog" role="dialog" aria-modal="true" tabindex="-1">' +
+      '<header class="guide-head"><div class="guide-wordmark">One <span>Earth</span> · ' + esc(t('Welcome')) + '</div>' +
+      '<button class="guide-close" type="button" data-guide="close" aria-label="' + esc(t('Close introduction')) + '">×</button></header>' +
+      '<div class="guide-pages">' + guideSteps().join('') + '</div>' +
+      '<footer class="guide-foot"><button class="guide-skip" type="button" data-guide="close">' + esc(t('Skip introduction')) + '</button>' +
+      '<div class="guide-status" aria-live="polite"></div><div class="guide-actions">' +
+      '<button type="button" data-guide="prev">' + esc(t('Previous')) + '</button>' +
+      '<button class="guide-next" type="button" data-guide="next"></button></div></footer></div>';
+    document.body.appendChild(guideRoot);
+    guideRoot.addEventListener('click', function (ev) {
+      var b = ev.target.closest ? ev.target.closest('[data-guide]') : null;
+      if (!b) return;
+      var action = b.getAttribute('data-guide');
+      if (action === 'close') closeGuide();
+      else if (action === 'prev') setGuideStep(guideStep - 1);
+      else if (action === 'next') {
+        var total = guideRoot.querySelectorAll('.guide-page').length;
+        if (guideStep >= total - 1) closeGuide(); else setGuideStep(guideStep + 1);
+      }
+    });
+    guideRoot.addEventListener('keydown', function (ev) {
+      if (ev.key === 'Escape') { ev.preventDefault(); closeGuide(); return; }
+      if (ev.key !== 'Tab') return;
+      var focusable = Array.prototype.filter.call(
+        guideRoot.querySelectorAll('a[href], button:not([hidden]):not([disabled]), [tabindex]:not([tabindex="-1"])'),
+        function (el) { return el.offsetParent !== null; }
+      );
+      if (!focusable.length) return;
+      var first = focusable[0], last = focusable[focusable.length - 1];
+      if (ev.shiftKey && document.activeElement === first) { ev.preventDefault(); last.focus(); }
+      else if (!ev.shiftKey && document.activeElement === last) { ev.preventDefault(); first.focus(); }
+    });
+    setGuideStep(0);
+    var seen = false;
+    try { seen = localStorage.getItem(GUIDE_VERSION) === 'seen'; } catch (e) {}
+    if (autoOpen !== false && !seen) window.setTimeout(function () { openGuide(0); }, 500);
+  }
+
   /* Render the shared nav into #sitenav and footer into #sitefoot. */
   function chrome(current, footLine) {
     applyUI();
@@ -205,8 +402,15 @@ window.OneEarth = (function () {
     var foot = document.getElementById('sitefoot');
     if (foot) {
       foot.innerHTML = '<div class="sf-mark">' + esc(t('No one country · One earth')) + '</div>' +
-        (footLine ? '<div class="sf-line">' + footLine + '</div>' : '');
+        (footLine ? '<div class="sf-line">' + footLine + '</div>' : '') +
+        '<div class="sf-notice">' + esc(t('Working toward open source · Non-commercial use only')) + '</div>' +
+        '<nav class="sf-links" aria-label="' + esc(t('Project links')) + '">' +
+        '<a href="about.html">' + esc(t('about')) + '</a><span aria-hidden="true">·</span>' +
+        '<a href="support.html">' + esc(t('support')) + '</a><span aria-hidden="true">·</span>' +
+        '<a href="sponsors.html">' + esc(t('sponsors')) + '</a><span aria-hidden="true">·</span>' +
+        '<a href="privacy.html">' + esc(t('privacy')) + '</a></nav>';
     }
+    initGuide(true);
   }
 
   /* The corpus, fetched once. Resolves to the same object data.js would set. */
@@ -267,6 +471,7 @@ window.OneEarth = (function () {
   return {
     chrome: chrome, loadWorld: loadWorld, boot: boot, esc: esc,
     t: t, nf: nf, fmtYear: fmtYear, lang: LANG,
+    openGuide: openGuide,
     themeName: themeName, subjectName: subjectName, valueName: valueName,
     kindName: kindName, placeKindName: placeKindName,
   };

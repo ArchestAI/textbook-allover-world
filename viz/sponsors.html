@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>One Earth — with gratitude</title>
+<meta name="description" content="Thanks to the people and communities who support One Earth.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="site.css">
+<style>
+  .sponsor-wrap { width: min(1000px, calc(100% - 40px)); margin: 0 auto; }
+  .sponsor-hero { text-align: center; padding: 88px 0 56px; }
+  .sponsor-hero .kicker { color: var(--gold); font-size: 12px; letter-spacing: .24em; text-transform: uppercase; }
+  .sponsor-hero h1 { margin-top: 10px; font-size: clamp(42px, 7vw, 70px); font-weight: 400; }
+  .sponsor-hero p { max-width: 680px; margin: 17px auto 0; color: var(--ink-dim); font-size: 17px; }
+  .sponsor-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 17px; }
+  .sponsor-card { min-height: 190px; padding: 27px; border: 1px solid var(--line); border-radius: 9px; background: var(--bg-soft); }
+  .sponsor-card .mark { display: grid; place-items: center; width: 44px; height: 44px; color: var(--gold); border: 1px solid var(--line); border-radius: 50%; font-size: 20px; }
+  .sponsor-card h2 { margin-top: 17px; font-size: 20px; font-weight: 400; }
+  .sponsor-card p { margin-top: 7px; color: var(--ink-dim); font-size: 14px; }
+  .sponsor-card .kind { margin-top: 13px; color: var(--ink-faint); font-size: 10.5px; letter-spacing: .15em; text-transform: uppercase; }
+  .sponsor-policy { margin-top: 55px; padding: 31px; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); text-align: center; }
+  .sponsor-policy h2 { color: var(--gold); font-size: 21px; font-weight: 400; }
+  .sponsor-policy p { max-width: 680px; margin: 10px auto 0; color: var(--ink-dim); }
+  .sponsor-actions { display: flex; justify-content: center; gap: 14px; padding: 39px 0 20px; }
+  .sponsor-actions a { padding: 9px 17px; border: 1px solid var(--line); border-radius: 999px; }
+  .sponsor-actions a:first-child { color: #171512; background: var(--gold); border-color: var(--gold); }
+  @media (max-width: 650px) {
+    .sponsor-wrap { width: min(100% - 28px, 1000px); }
+    .sponsor-hero { padding: 60px 0 42px; }
+    .sponsor-grid { grid-template-columns: 1fr; }
+    .sponsor-actions { align-items: stretch; flex-direction: column; text-align: center; }
+  }
+</style>
+</head>
+<body>
+<header id="sitenav" class="site-nav"></header>
+<main class="sponsor-wrap">
+  <section class="sponsor-hero">
+    <div class="kicker" id="sponsor-kicker"></div>
+    <h1 id="sponsor-title"></h1>
+    <p id="sponsor-lead"></p>
+  </section>
+  <section class="sponsor-grid" id="sponsor-grid" aria-label="Ways supporters can be acknowledged"></section>
+  <section class="sponsor-policy">
+    <h2 id="recognition-title"></h2><p id="recognition-copy"></p>
+  </section>
+  <div class="sponsor-actions">
+    <a href="support.html" id="support-cta"></a>
+    <a href="about.html" id="about-cta"></a>
+  </div>
+</main>
+<footer id="sitefoot" class="site-foot"></footer>
+<script src="data-core.js"></script>
+<script src="site.js"></script>
+<script>
+(function () {
+  var t = OneEarth.t, e = OneEarth.esc;
+  document.title = t('One Earth — with gratitude');
+  document.getElementById('sponsor-kicker').textContent = t('Our sponsors');
+  document.getElementById('sponsor-title').textContent = t('The first page is waiting to be written.');
+  document.getElementById('sponsor-lead').textContent = t('When the first supporters join, this page will thank them in the form each person chooses.');
+  var examples = [
+    ['Your name', 'A personal name, chosen display name, and an optional short dedication.'],
+    ['A classroom', 'A school, library, study group, or classroom supporting shared access.'],
+    ['An organization', 'A foundation or public-interest partner aligned with the mission.'],
+    ['Anonymous', 'Quiet support, acknowledged without publishing any identifying details.']
+  ];
+  document.getElementById('sponsor-grid').innerHTML = examples.map(function (x) { return '<article class="sponsor-card"><div class="mark" aria-hidden="true">✦</div><h2>' + e(t(x[0])) + '</h2><p>' + e(t(x[1])) + '</p><div class="kind">' + e(t('Recognition choice')) + '</div></article>'; }).join('');
+  document.getElementById('recognition-title').textContent = t('Recognition is always a choice');
+  document.getElementById('recognition-copy').textContent = t('Confirmed supporters will choose whether to appear by name, organization, a short dedication, or anonymously. Financial support will never buy influence over sources, comparisons, or conclusions.');
+  document.getElementById('support-cta').textContent = t('Global donation support') + ' →';
+  document.getElementById('about-cta').textContent = t('About the project') + ' →';
+  OneEarth.chrome('', e(t('Thanking support without selling editorial influence.')));
+})();
+</script>
+</body>
+</html>

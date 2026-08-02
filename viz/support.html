@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>One Earth — global donation support</title>
+<meta name="description" content="Support One Earth's source verification, translation, maintenance, and path toward open source.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="site.css">
+<style>
+  .support-wrap { width: min(1040px, calc(100% - 40px)); margin: 0 auto; }
+  .support-hero { text-align: center; padding: 86px 0 62px; }
+  .support-hero .kicker { color: var(--gold); font-size: 12px; letter-spacing: .24em; text-transform: uppercase; }
+  .support-hero h1 { margin-top: 11px; font-size: clamp(39px, 7vw, 68px); font-weight: 400; line-height: 1.12; }
+  .support-hero .lead { max-width: 720px; margin: 20px auto 0; color: var(--ink-dim); font-size: 18px; line-height: 1.8; }
+  .support-panel { padding: 34px; background: var(--bg-soft); border: 1px solid var(--line); border-radius: 12px; }
+  .support-panel h2, .support-section h2 { font-size: 24px; font-weight: 400; }
+  .support-panel > p { margin-top: 9px; color: var(--ink-dim); }
+  .giving-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 24px; }
+  .giving-card { padding: 23px; border: 1px solid var(--line); border-radius: 9px; background: var(--bg); }
+  .giving-card .label { color: var(--gold); font-size: 12px; letter-spacing: .14em; text-transform: uppercase; }
+  .giving-card h3 { margin-top: 6px; font-size: 20px; font-weight: 400; }
+  .giving-card p { min-height: 70px; margin-top: 8px; color: var(--ink-dim); font-size: 13.5px; }
+  .giving-card button { width: 100%; min-height: 43px; margin-top: 16px; border: 1px solid var(--line); border-radius: 999px; color: var(--ink-faint); background: transparent; cursor: not-allowed; }
+  .channel-note { margin-top: 17px; color: var(--ink-faint); font-size: 12.5px; text-align: center; }
+  .support-section { padding: 66px 0; border-bottom: 1px solid var(--line); }
+  .support-section > p { max-width: 720px; margin-top: 10px; color: var(--ink-dim); }
+  .impact-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-top: 25px; }
+  .impact-card { padding: 21px; border-top: 1px solid var(--gold); background: rgba(201, 168, 106, .045); }
+  .impact-card h3 { color: var(--ink); font-size: 16px; font-weight: 400; }
+  .impact-card p { margin-top: 7px; color: var(--ink-faint); font-size: 13px; }
+  .trust-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; margin-top: 25px; }
+  .trust-card { padding: 24px; border: 1px solid var(--line); border-radius: 8px; }
+  .trust-card h3 { color: var(--gold); font-size: 16px; font-weight: 400; }
+  .trust-card p { margin-top: 9px; color: var(--ink-dim); font-size: 14px; }
+  .thanks { display: flex; align-items: center; justify-content: space-between; gap: 22px; margin: 62px 0 20px; padding: 28px 30px; border: 1px solid rgba(201, 168, 106, .38); border-radius: 10px; background: rgba(201, 168, 106, .055); }
+  .thanks h2 { font-size: 22px; font-weight: 400; }
+  .thanks p { margin-top: 5px; color: var(--ink-dim); font-size: 14px; }
+  .thanks a { flex: none; padding: 9px 17px; border: 1px solid var(--gold); border-radius: 999px; }
+  @media (max-width: 760px) {
+    .support-wrap { width: min(100% - 28px, 1040px); }
+    .support-hero { padding: 58px 0 42px; }
+    .support-panel { padding: 22px 17px; }
+    .giving-grid, .impact-grid, .trust-grid { grid-template-columns: 1fr; }
+    .giving-card p { min-height: auto; }
+    .thanks { align-items: flex-start; flex-direction: column; padding: 23px; }
+  }
+</style>
+</head>
+<body>
+<header id="sitenav" class="site-nav"></header>
+<main class="support-wrap">
+  <section class="support-hero">
+    <div class="kicker" id="support-kicker"></div>
+    <h1 id="support-title"></h1>
+    <p class="lead" id="support-lead"></p>
+  </section>
+  <section class="support-panel">
+    <h2 id="give-title"></h2><p id="give-copy"></p>
+    <div class="giving-grid" id="giving-grid"></div>
+    <p class="channel-note" id="channel-note"></p>
+  </section>
+  <section class="support-section">
+    <h2 id="impact-title"></h2><p id="impact-copy"></p>
+    <div class="impact-grid" id="impact-grid"></div>
+  </section>
+  <section class="support-section">
+    <h2 id="trust-title"></h2><p id="trust-copy"></p>
+    <div class="trust-grid" id="trust-grid"></div>
+  </section>
+  <section class="thanks">
+    <div><h2 id="thanks-title"></h2><p id="thanks-copy"></p></div>
+    <a href="sponsors.html" id="thanks-link"></a>
+  </section>
+</main>
+<footer id="sitefoot" class="site-foot"></footer>
+<script src="data-core.js"></script>
+<script src="site.js"></script>
+<script>
+(function () {
+  var t = OneEarth.t, e = OneEarth.esc;
+  document.title = t('One Earth — global donation support');
+  document.getElementById('support-kicker').textContent = t('Global donation support');
+  document.getElementById('support-title').textContent = t('Help keep every textbook voice open to the world.');
+  document.getElementById('support-lead').textContent = t('One Earth is an independent, non-commercial project. Support helps us verify sources, translate responsibly, maintain public access, and prepare the project for open source.');
+  document.getElementById('give-title').textContent = t('Choose how to support');
+  document.getElementById('give-copy').textContent = t('The global payment channel is being prepared. The options below show the planned structure; no payment is collected on this page yet.');
+  var giving = [
+    ['One time', 'Make one contribution', 'Support a round of source checks, translation review, or site maintenance.'],
+    ['Monthly', 'Sustain the archive', 'Give the project steadier support for verification, hosting, and careful expansion.'],
+    ['Institutional', 'Partner with the project', 'For schools, libraries, foundations, and research communities that share the mission.']
+  ];
+  document.getElementById('giving-grid').innerHTML = giving.map(function (x) { return '<article class="giving-card"><div class="label">' + e(t(x[0])) + '</div><h3>' + e(t(x[1])) + '</h3><p>' + e(t(x[2])) + '</p><button type="button" disabled>' + e(t('Donation channel coming soon')) + '</button></article>'; }).join('');
+  document.getElementById('channel-note').textContent = t('No payment information is requested or stored while the donation channel is in preparation.');
+
+  document.getElementById('impact-title').textContent = t('What support makes possible');
+  document.getElementById('impact-copy').textContent = t('Donations will be used to strengthen the public-interest work behind the collection.');
+  var impacts = [
+    ['Source verification', 'Check quotations, editions, page locators, and links against the books.'],
+    ['Translation review', 'Improve cross-language comparison while keeping the original words visible.'],
+    ['Public access', 'Maintain hosting, accessibility, performance, and long-term availability.'],
+    ['Open-source preparation', 'Document the data and code so others can inspect, learn from, and responsibly contribute.']
+  ];
+  document.getElementById('impact-grid').innerHTML = impacts.map(function (x) { return '<article class="impact-card"><h3>' + e(t(x[0])) + '</h3><p>' + e(t(x[1])) + '</p></article>'; }).join('');
+
+  document.getElementById('trust-title').textContent = t('Trust and transparency');
+  document.getElementById('trust-copy').textContent = t('Before accepting donations, we will publish the receiving entity, supported currencies, fees, refund policy, privacy terms, and a plain-language account of how funds are used.');
+  document.getElementById('trust-grid').innerHTML =
+    '<article class="trust-card"><h3>' + e(t('Non-commercial project')) + '</h3><p>' + e(t('The project is working toward open source. All site content is for non-commercial use only and must not be used for commercial activities.')) + '</p></article>' +
+    '<article class="trust-card"><h3>' + e(t('Sponsor recognition')) + '</h3><p>' + e(t('Supporters may choose to be thanked by name, organization, or anonymously. Recognition never changes editorial or research decisions.')) + '</p></article>';
+
+  document.getElementById('thanks-title').textContent = t('A page of thanks');
+  document.getElementById('thanks-copy').textContent = t('We will honor the people and communities who help this work remain public.');
+  document.getElementById('thanks-link').textContent = t('Meet our sponsors') + ' →';
+  OneEarth.chrome('support', e(t('Independent, non-commercial, and working toward open source.')));
+})();
+</script>
+</body>
+</html>
