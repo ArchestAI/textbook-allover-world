@@ -28,12 +28,23 @@ window.OneEarth = (function () {
   /* Language: ?lang= wins and is remembered; localStorage carries it across
      pages (nav links have no query string). Unknown codes fall back to en. */
   var LANGS = [['en', 'EN'], ['zh', '中文'], ['ja', '日本語'], ['fr', 'FR'], ['es', 'ES']];
+  function normalizeLang(raw) {
+    var code = String(raw || '').toLowerCase().replace(/_/g, '-').split('-')[0];
+    return LANGS.some(function (p) { return p[0] === code; }) ? code : null;
+  }
   var LANG = (function () {
-    var q = null;
-    try { q = new URLSearchParams(location.search).get('lang'); } catch (e) {}
-    if (q) { try { localStorage.setItem('oe-lang', q); } catch (e) {} }
-    var l = q || (function () { try { return localStorage.getItem('oe-lang'); } catch (e) { return null; } })();
-    return LANGS.some(function (p) { return p[0] === l; }) ? l : 'en';
+    var q = null, saved = null;
+    try { q = normalizeLang(new URLSearchParams(location.search).get('lang')); } catch (e) {}
+    if (q) { try { localStorage.setItem('oe-lang', q); } catch (e) {} return q; }
+    try { saved = normalizeLang(localStorage.getItem('oe-lang')); } catch (e) {}
+    if (saved) return saved;
+    var system = [];
+    try { system = (navigator.languages && navigator.languages.length) ? navigator.languages : [navigator.language]; } catch (e) {}
+    for (var i = 0; i < system.length; i++) {
+      var detected = normalizeLang(system[i]);
+      if (detected) return detected;
+    }
+    return 'en';
   })();
   try { document.documentElement.lang = LANG === 'zh' ? 'zh-Hans' : LANG; } catch (e) {}
   var LOCALE = { en: 'en-US', zh: 'zh-CN', ja: 'ja-JP', fr: 'fr-FR', es: 'es-ES' }[LANG];
@@ -332,7 +343,10 @@ window.OneEarth = (function () {
     guideRoot.hidden = true;
     guideRoot.innerHTML = '<div class="guide-dialog" role="dialog" aria-modal="true" tabindex="-1">' +
       '<header class="guide-head"><div class="guide-wordmark">One <span>Earth</span> · ' + esc(t('Welcome')) + '</div>' +
-      '<button class="guide-close" type="button" data-guide="close" aria-label="' + esc(t('Close introduction')) + '">×</button></header>' +
+      '<div class="guide-head-tools"><nav class="guide-langs" aria-label="' + esc(t('Introduction language')) + '">' +
+      LANGS.map(function (p) { return '<button type="button" data-guide-lang="' + p[0] + '"' +
+        (p[0] === LANG ? ' aria-current="true"' : '') + '>' + p[1] + '</button>'; }).join('') + '</nav>' +
+      '<button class="guide-close" type="button" data-guide="close" aria-label="' + esc(t('Close introduction')) + '">×</button></div></header>' +
       '<div class="guide-pages">' + guideSteps().join('') + '</div>' +
       '<footer class="guide-foot"><button class="guide-skip" type="button" data-guide="close">' + esc(t('Skip introduction')) + '</button>' +
       '<div class="guide-status" aria-live="polite"></div><div class="guide-actions">' +
@@ -340,6 +354,19 @@ window.OneEarth = (function () {
       '<button class="guide-next" type="button" data-guide="next"></button></div></footer></div>';
     document.body.appendChild(guideRoot);
     guideRoot.addEventListener('click', function (ev) {
+      var languageButton = ev.target.closest ? ev.target.closest('[data-guide-lang]') : null;
+      if (languageButton) {
+        var nextLang = normalizeLang(languageButton.getAttribute('data-guide-lang'));
+        if (!nextLang || nextLang === LANG) return;
+        try {
+          localStorage.setItem('oe-lang', nextLang);
+          sessionStorage.setItem('oe-guide-reopen', '1');
+        } catch (e) {}
+        var nextUrl = new URL(location.href);
+        nextUrl.searchParams.set('lang', nextLang);
+        location.href = nextUrl.href;
+        return;
+      }
       var b = ev.target.closest ? ev.target.closest('[data-guide]') : null;
       if (!b) return;
       var action = b.getAttribute('data-guide');
@@ -363,9 +390,13 @@ window.OneEarth = (function () {
       else if (!ev.shiftKey && document.activeElement === last) { ev.preventDefault(); first.focus(); }
     });
     setGuideStep(0);
-    var seen = false;
+    var seen = false, reopen = false;
     try { seen = localStorage.getItem(GUIDE_VERSION) === 'seen'; } catch (e) {}
-    if (autoOpen !== false && !seen) window.setTimeout(function () { openGuide(0); }, 500);
+    try {
+      reopen = sessionStorage.getItem('oe-guide-reopen') === '1';
+      if (reopen) sessionStorage.removeItem('oe-guide-reopen');
+    } catch (e) {}
+    if (autoOpen !== false && (reopen || !seen)) window.setTimeout(function () { openGuide(0); }, 500);
   }
 
   /* Render the shared nav into #sitenav and footer into #sitefoot. */
@@ -391,7 +422,7 @@ window.OneEarth = (function () {
         var a = ev.target.closest ? ev.target.closest('.sn-lang') : null;
         if (!a) return;
         ev.preventDefault();
-        var code = a.getAttribute('data-lang');
+        var code = normalizeLang(a.getAttribute('data-lang'));
         if (code === LANG) return;
         try { localStorage.setItem('oe-lang', code); } catch (e) {}
         var u = new URL(location.href);
