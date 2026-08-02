@@ -876,3 +876,39 @@
   census rule: the ja pools' failure reports claimed 46 batches lost (rate-limit →
   weekly-limit cascade); the disk had 103/103 valid — every agent wrote its file
   before dying on the final report call.
+- **2026-08-01 · the untranslated translation: input-as-output passes every gate.** The
+  i18n fleet's vocab batch (50 theme labels + 3 subjects) came back *verbatim English*
+  for ja/fr/es — only zh actually translated it. merge.mjs counted the file present,
+  the length matched, JSON parsed: a no-op is indistinguishable from a completion to
+  every mechanical check we had. Sat unnoticed in `dist/` because nothing on the pages
+  consumed `vocab.themes` yet — a silent gap behind a silent gap. Caught only when
+  wiring the theme chips. Rule now in `build_ui_i18n.py`: warn when translation ==
+  source slug (with a false-positive allowance for genuine cognates — fr *endurance*,
+  *sacrifice*). General class: **for translate/transform fleets, "output identical to
+  input" needs its own detector**; presence and well-formedness prove nothing.
+
+- **2026-08-02 · The registry note promised members that never existed.**
+  honored-sacrifice's note listed the 47 rōnin (JP) and the Niños Héroes (MX) as
+  members; the stamps never existed, the JP corpus holds *no rōnin event at all*,
+  and the Niños Héroes story lives only in the **US** lane's telling of the
+  Mexican-American War. Meanwhile the actual membership had silently grown
+  3×-CN-heavy (Korean War, Paris Commune added as `also` without the note keeping
+  up). What it means: **registry notes are prose, stamps are data, and nothing
+  enforces their agreement** — a note drifts the moment anyone tags or prunes
+  events without re-reading it. The 2026-08-02 spirit expansion rewrote the note
+  from live membership; rule now in PLAYBOOK §4's alignment step: when stamping or
+  pruning a spirit key, regenerate its note's exemplar list from the stamps, never
+  trust the old note's promises.
+- **2026-08-02 · Independent curators converge on the same jewels (cross-card
+  duplicate class).** 13 parallel spirit-curation agents, each with a clean
+  per-card no-same-moment rule, produced 4 cross-card collisions — Mirabai picked
+  by both refusing-gold and women-rising, the Cyrus Cylinder by both
+  mercy-in-victory and tolerance, eg-first-social-revolution headlining both
+  justice-cry and endurance, the US Armenian-genocide telling in both uprooted
+  and never-again. Per-agent rubrics cannot see the fleet's other picks; the
+  strongest events attract *every* adjacent spirit. What it means: **any fan-out
+  that curates from overlapping pools needs a global arbitration pass** — dedup
+  by event id across all returns, resolve by which card's essence the event
+  serves, swap the loser to its agent's own named alternate (agents that list
+  alternates make arbitration nearly free). Same class as the mining fleet's
+  dedup-vs-seen lesson, one level up: dedup across *outputs*, not within them.

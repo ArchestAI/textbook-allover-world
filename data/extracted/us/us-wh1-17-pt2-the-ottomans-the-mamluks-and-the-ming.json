@@ -233,6 +233,9 @@
       ],
       "emphasis": 4,
       "framing_notes": "The US textbook frames Zheng He's voyages as diplomacy and display rather than conquest or colonization — gifts given, tribute received, no territory claimed. Cross-reference: this book's world-history volume 2 also teaches Zheng He (data/drafts/us/us-wh2-02-pt1-exchange-in-east-asia-and-the-indian-ocean, audited separately, distinct id) — two tellings within the same US lane, allowed under this project's intra-lane rule since they are different books. China's own textbooks teach the SAME voyages from the giving side with real ambivalence the US book does not carry: China's cn-gangyao-shang-u4-ming-qing.json is candid the voyages were 'a projection of prestige rather than commerce' abandoned once costs became clear, and cn-gangyao-xia-u3-zhengti-shijie.json's cn-zheng-he-voyages-liang-qichao event quotes reformer Liang Qichao's lament that 'after Columbus, there arose countless Columbuses... but after Zheng He, there was never a second Zheng He' — a self-critical historiographical question this US telling, which simply reports the voyages as evidence of Ming wealth and reach, never raises. No shared alignment key is assigned: 'zheng-he-voyages' is a standing candidate in this corpus (proposed by the China-lane audit, evidenced there by CN x3, ET, and JP; now a fifth and sixth country with this US event and its wh2-02 sibling) but is not yet in data/global-events.json's registered key list — see CONSOLIDATION-LEDGER.",
+      "alignment": {
+        "global_key": "one-earth"
+      },
       "source": {
         "title": "World History Volume 1 (OpenStax) (pp. 720-732)",
         "publisher": "OpenStax / Rice University",

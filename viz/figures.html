@@ -77,30 +77,32 @@
 <script src="data-core.js"></script>
 <script src="site.js"></script>
 <script>
-OneEarth.chrome('figures', 'Derived from the verified corpus — names normalized by machine, cross-lane identities checked against Wikidata.');
+OneEarth.chrome('figures', OneEarth.esc(OneEarth.t('Derived from the verified corpus — names normalized by machine, cross-lane identities checked against Wikidata.')));
+if (OneEarth.lang !== 'en') document.title = OneEarth.t('One Earth — the same faces, in {n} mirrors',
+  { n: window.WORLD_CORE ? OneEarth.nf(window.WORLD_CORE.counts.countries) : '13' });
 OneEarth.boot(document.getElementById('content'), function (D) {
   const figures = (D.mined && D.mined.figures) || [];
   const cinfo = Object.fromEntries(D.countries.map(c => [c.code, c]));
   const events = Object.fromEntries(D.events.map(e => [e.id, e]));
   const esc = OneEarth.esc;
+  const T = OneEarth.t, nf = OneEarth.nf, kindName = OneEarth.kindName;
 
   const WORDS = { 9: 'nine', 10: 'ten', 11: 'eleven', 12: 'twelve', 13: 'thirteen', 14: 'fourteen', 15: 'fifteen' };
-  const nWord = WORDS[D.countries.length] || String(D.countries.length);
-  document.getElementById('title-line').textContent = `The same faces, in ${nWord} mirrors`;
-  document.title = `One Earth — the same faces, in ${nWord} mirrors`;
+  const nWord = OneEarth.lang === 'en' ? (WORDS[D.countries.length] || String(D.countries.length)) : nf(D.countries.length);
+  document.getElementById('title-line').textContent = T('The same faces, in {n} mirrors', { n: nWord });
+  document.title = T('One Earth — the same faces, in {n} mirrors', { n: nWord });
   document.getElementById('lede').textContent =
-    `Every person, people, and power named by the ${nWord} curricula, resolved across languages and scripts — ` +
-    'and shown under every name a classroom gives them. Nobody agreed on this list; it emerged from what each country chooses to teach.';
+    T('Every person, people, and power named by the {n} curricula, resolved across languages and scripts — and shown under every name a classroom gives them. Nobody agreed on this list; it emerged from what each country chooses to teach.', { n: nWord });
 
   const content = document.getElementById('content');
   content.innerHTML = `
     <div class="controls">
-      <button data-kind="person" class="on">people</button>
-      <button data-kind="state">states &amp; empires</button>
-      <button data-kind="people">peoples</button>
-      <button data-kind="org">institutions</button>
-      <button data-kind="all">everything</button>
-      <input id="q" type="search" placeholder="search a name…" aria-label="Search a name">
+      <button data-kind="person" class="on">${esc(T('people'))}</button>
+      <button data-kind="state">${esc(T('states & empires'))}</button>
+      <button data-kind="people">${esc(T('peoples'))}</button>
+      <button data-kind="org">${esc(T('institutions'))}</button>
+      <button data-kind="all">${esc(T('everything'))}</button>
+      <input id="q" type="search" placeholder="${esc(T('search a name…'))}" aria-label="${esc(T('Search a name'))}">
     </div>
     <div class="wall" id="wall"></div>
     <div class="list" id="list"></div>
@@ -145,11 +147,13 @@ OneEarth.boot(document.getElementById('content'), function (D) {
   function render() {
     const pool = figures.filter(matches).sort((a, b) => b.lanes - a.lanes || b.mentions - a.mentions || a.canonical_en.localeCompare(b.canonical_en));
     const multi = pool.filter(f => f.lanes >= 2);
-    statEl.textContent = `${multi.length} ${kind === 'all' ? 'names' : kind === 'person' ? 'people' : kind} taught in more than one country · ${pool.length} shown in total`;
+    const kindWord = kind === 'all' ? T('names') : kind === 'person' ? T('people') : kind === 'state' ? T('states & empires') : kind === 'people' ? T('peoples') : T('institutions');
+    statEl.textContent = T('{m} {kind} taught in more than one country · {p} shown in total',
+      { m: nf(multi.length), kind: kindWord, p: nf(pool.length) });
 
     if (!pool.length) {
       wallEl.innerHTML = '';
-      listEl.innerHTML = `<p class="empty-note">No name in the registry matches “${esc(query)}” — try a shorter spelling, or another alphabet's form of the name.</p>`;
+      listEl.innerHTML = `<p class="empty-note">${esc(T("No name in the registry matches “{q}” — try a shorter spelling, or another alphabet's form of the name.", { q: query }))}</p>`;
       moreEl.innerHTML = '';
       return;
     }
@@ -157,7 +161,7 @@ OneEarth.boot(document.getElementById('content'), function (D) {
     // wall: the most shared (>= 4 lanes)
     const wallFigs = pool.filter(f => f.lanes >= 4);
     wallEl.innerHTML = wallFigs.length ? `
-      <h2>Taught in four countries or more</h2>
+      <h2>${esc(T('Taught in four countries or more'))}</h2>
       <div class="names">${wallFigs.map(f =>
         `<a href="#f=${esc(f.id)}" data-id="${esc(f.id)}">${esc(f.canonical_en)}<span class="n-lanes">${f.lanes}</span></a>`).join('')}</div>` : '';
 
@@ -167,7 +171,7 @@ OneEarth.boot(document.getElementById('content'), function (D) {
         <div class="f-head">
           <span class="f-name">${esc(f.canonical_en)}</span>
           <span class="f-dots">${laneDots(f)}</span>
-          <span class="f-kind">${esc(f.kind)}</span>
+          <span class="f-kind">${esc(kindName(f.kind))}</span>
           ${f.wikidata ? `<span class="f-wd"><a href="https://www.wikidata.org/wiki/${esc(f.wikidata)}" target="_blank" rel="noopener">${esc(f.wikidata)}</a></span>` : ''}
         </div>
         <div class="forms">
@@ -181,7 +185,7 @@ OneEarth.boot(document.getElementById('content'), function (D) {
       </article>`).join('');
 
     moreEl.innerHTML = pool.length > shown
-      ? `<button id="moreBtn">show ${Math.min(40, pool.length - shown)} more of ${pool.length - shown}</button>` : '';
+      ? `<button id="moreBtn">${esc(T('show {n} more of {m}', { n: nf(Math.min(40, pool.length - shown)), m: nf(pool.length - shown) }))}</button>` : '';
     const btn = document.getElementById('moreBtn');
     if (btn) btn.onclick = () => { shown += 40; render(); };
 

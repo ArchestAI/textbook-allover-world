@@ -74,7 +74,11 @@
 <script src="data-core.js"></script>
 <script src="site.js"></script>
 <script>
-OneEarth.chrome('values', 'Stances are the tellings&rsquo; own — tagged only where the textbook&rsquo;s language carries them, never inferred from the event itself.');
+OneEarth.chrome('values', OneEarth.esc(OneEarth.t("Stances are the tellings' own — tagged only where the textbook's language carries them, never inferred from the event itself.")));
+document.title = OneEarth.t('One Earth — what the heart is taught');
+document.querySelector('main h1').textContent = OneEarth.t('What the heart is taught');
+document.getElementById('lede').textContent =
+  OneEarth.t("Every event was read again and asked two questions: what does this telling admire, and what does it condemn? The answers were tagged against one small shared vocabulary — the smallest common denominator of the curricula. What emerges is below: first the values themselves, then each country's loudest lessons.");
 OneEarth.boot(document.getElementById('content'), function (D) {
   const M = D.mined || {};
   const stance = M.stance || {};
@@ -82,6 +86,7 @@ OneEarth.boot(document.getElementById('content'), function (D) {
   const cinfo = Object.fromEntries(D.countries.map(c => [c.code, c]));
   const evById = Object.fromEntries(D.events.map(e => [e.id, e]));
   const esc = OneEarth.esc;
+  const T = OneEarth.t, nf = OneEarth.nf, valueName = OneEarth.valueName;
   const statEl = document.getElementById('stat');
   const content = document.getElementById('content');
   const nLanes = D.countries.length;
@@ -92,11 +97,11 @@ OneEarth.boot(document.getElementById('content'), function (D) {
   }
 
   content.innerHTML = `
-    <h2 class="group">The common denominator</h2>
-    <div class="group-sub">every value, ordered by how many of the ${nLanes} curricula teach it — click one to hear each country say it</div>
+    <h2 class="group">${esc(T('The common denominator'))}</h2>
+    <div class="group-sub">${esc(T('every value, ordered by how many of the {n} curricula teach it — click one to hear each country say it', { n: nf(nLanes) }))}</div>
     <div id="vals"></div>
-    <h2 class="group">${nLanes} moral educations</h2>
-    <div class="group-sub">each lane's loudest virtues and condemnations, relative to all the others — with the sentence that carries them</div>
+    <h2 class="group">${esc(T('{n} moral educations', { n: nf(nLanes) }))}</h2>
+    <div class="group-sub">${esc(T("each lane's loudest virtues and condemnations, relative to all the others — with the sentence that carries them"))}</div>
     <div id="profiles"></div>`;
   const valsEl = document.getElementById('vals');
   const profEl = document.getElementById('profiles');
@@ -119,7 +124,8 @@ OneEarth.boot(document.getElementById('content'), function (D) {
       laneTotals[cc] = (laneTotals[cc] || 0) + w;
     }
   }
-  statEl.textContent = `${tagged} of ${D.events.length} tellings carry a stance · ${Object.keys(vocab).length} shared values · ${nLanes} lanes`;
+  statEl.textContent = T('{t} of {e} tellings carry a stance · {v} shared values · {n} lanes',
+    { t: nf(tagged), e: nf(D.events.length), v: nf(Object.keys(vocab).length), n: nf(nLanes) });
 
   // ---- section 1: the common denominator ----
   function exemplar(k, cc) {
@@ -140,16 +146,16 @@ OneEarth.boot(document.getElementById('content'), function (D) {
       const size = cell ? Math.min(14, 5 + Math.sqrt(cell.w)) : 4;
       const bg = cell ? c.color : 'transparent';
       const bd = cell ? c.color : 'var(--line)';
-      return `<i title="${esc(c.name)}${cell ? ' · ' + cell.evs.length + ' events' : ' · not evidenced'}" style="width:${size}px;height:${size}px;background:${bg};border:1px solid ${bd}"></i>`;
+      return `<i title="${esc(c.name)} · ${esc(cell ? T('{n} events', { n: cell.evs.length }) : T('not evidenced'))}" style="width:${size}px;height:${size}px;background:${bg};border:1px solid ${bd}"></i>`;
     }).join('');
     return `
     <article class="value" data-k="${esc(k)}">
       <div class="v-head" role="button" tabindex="0" aria-expanded="false">
         <span class="v-caret" aria-hidden="true">▶</span>
-        <span class="v-name ${v.valence}">${esc(k)}</span>
-        <span class="v-valence">${v.valence === 'virtue' ? 'upheld' : 'condemned'}</span>
+        <span class="v-name ${v.valence}">${esc(valueName(k))}</span>
+        <span class="v-valence">${esc(v.valence === 'virtue' ? T('upheld') : T('condemned'))}</span>
         <span class="v-lanes">${laneDots}</span>
-        <span class="v-count">${lanes} lanes · ${n} events</span>
+        <span class="v-count">${esc(T('{l} lanes · {n} events', { l: nf(lanes), n: nf(n) }))}</span>
         <span class="v-def">${esc(v.def)}</span>
       </div>
       <div class="v-body"></div>
@@ -211,7 +217,7 @@ OneEarth.boot(document.getElementById('content'), function (D) {
       const line = x.s.a || trim(x.e.summary_as_taught, 150);
       const width = Math.min(100, Math.max(8, 30 + z[k][cc] * 25));
       return `<div class="p-item">
-        <div class="p-key">${esc(k)}</div>
+        <div class="p-key">${esc(valueName(k))}</div>
         <div class="p-bar"><i style="width:${width}%;background:${color}"></i></div>
         <div class="p-quote">“${esc(trim(line, 170))}”<a href="index.html#e=${encodeURIComponent(x.id)}">${esc(trim(x.e.title.en, 40))}</a></div>
       </div>`;
@@ -219,8 +225,8 @@ OneEarth.boot(document.getElementById('content'), function (D) {
     return `<section class="profile">
       <div class="p-name" style="color:${c.color}">${esc(c.name)} <span style="color:var(--ink-faint);letter-spacing:0;text-transform:none;font-size:13px;margin-left:8px">${esc(c.name_local || '')}</span></div>
       <div class="p-cols">
-        <div class="p-col up"><h3>teaches the heart to admire</h3>${ups.map(k => item(k, 'var(--gold)')).join('')}</div>
-        <div class="p-col down"><h3>teaches the heart to refuse</h3>${downs.map(k => item(k, 'var(--condemn)')).join('')}</div>
+        <div class="p-col up"><h3>${esc(T('teaches the heart to admire'))}</h3>${ups.map(k => item(k, 'var(--gold)')).join('')}</div>
+        <div class="p-col down"><h3>${esc(T('teaches the heart to refuse'))}</h3>${downs.map(k => item(k, 'var(--condemn)')).join('')}</div>
       </div>
     </section>`;
   }).join('');

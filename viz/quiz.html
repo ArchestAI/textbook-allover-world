@@ -83,15 +83,16 @@
 <script src="data-core.js"></script>
 <script src="site.js"></script>
 <script>
-OneEarth.chrome('quiz', 'Scored against what the countries&rsquo; real textbooks emphasize — nothing more scientific than that, nothing less real either.');
+OneEarth.chrome('quiz', OneEarth.esc(OneEarth.t("Scored against what {n} countries' real textbooks emphasize — nothing more scientific than that, nothing less real either.",
+  { n: window.WORLD_CORE ? OneEarth.nf(window.WORLD_CORE.counts.countries) : '13' })));
+document.title = OneEarth.t('One Earth — where was your heart schooled?');
 OneEarth.boot(document.getElementById('main'), function (D) {
   const countries = D.countries;
   const events = D.events;
   const cinfo = Object.fromEntries(countries.map(c => [c.code, c]));
   const main = document.getElementById('main');
   const esc = OneEarth.esc;
-
-  OneEarth.chrome('quiz', `Scored against what ${countries.length} countries&rsquo; real textbooks emphasize — nothing more scientific than that, nothing less real either.`);
+  const T = OneEarth.t, nf = OneEarth.nf;
 
   /* ---------- the taught-spirit profiles ----------
      P(c,t): share of country c's emphasis-weighted theme mass on theme t.
@@ -144,7 +145,7 @@ OneEarth.boot(document.getElementById('main'), function (D) {
     { ask: 'A story stays with you when…', a: { text: 'the hero dies — and the death becomes a banner carried for centuries.', themes: ['martyrdom', 'sacrifice'] }, b: { text: 'the hero wins — and then refuses the reward and walks away.', themes: ['refusing-gold', 'generosity'] } },
     { ask: 'The chapter you would reread first:', a: { text: 'a remembered peak — the age when art and thought burned brightest.', themes: ['golden-age', 'art-soul'] }, b: { text: 'a catastrophe survived together — the famine, the fire, the city rebuilt.', themes: ['endurance', 'never-again'] } },
     { ask: 'A textbook does its job when it…', a: { text: 'teaches you to question the archive, the victors — even itself.', themes: ['critical-eye'] }, b: { text: 'gives ordinary lives their dignity — farmers, frontier guards, kitchens.', themes: ['common-life'] } },
-    { ask: 'Which founding feels truer to you?', a: { text: 'fragments patiently gathered into one nation.', themes: ['unification', 'builders'] }, b: { text: 'a foreign ruler thrown off — liberty as the nation’s birthday.', themes: ['liberation'] } },
+    { ask: 'Which founding feels truer to you?', a: { text: 'fragments patiently gathered into one nation.', themes: ['unification', 'builders'] }, b: { text: 'a foreign ruler thrown off — liberty as the nation\'s birthday.', themes: ['liberation'] } },
     { ask: 'The mind you admire most…', a: { text: 'turns inward — the sage who conquers the self.', themes: ['looking-inward'] }, b: { text: 'sets out — the traveler who walks off the edge of the map.', themes: ['exploration', 'knowledge-quest'] } },
   ];
   const N_QUOTE = 5;
@@ -181,7 +182,7 @@ OneEarth.boot(document.getElementById('main'), function (D) {
       const b = items.splice(bi, 1)[0];
       usedC[a.country] = (usedC[a.country] || 0) + 1;
       usedC[b.country] = (usedC[b.country] || 0) + 1;
-      pairs.push({ ask: 'Which moves you more?', a, b, quote: true });
+      pairs.push({ ask: T('Which moves you more?'), a, b, quote: true });
     }
     return pairs;
   }
@@ -209,15 +210,15 @@ OneEarth.boot(document.getElementById('main'), function (D) {
   function renderQ() {
     const q = questions[qi];
     main.innerHTML = `
-      <h1>Where was your heart schooled?</h1>
-      <p class="sub">No names, no dates — just which telling moves you. Ten choices, then the books guess.</p>
+      <h1>${esc(T('Where was your heart schooled?'))}</h1>
+      <p class="sub">${esc(T('No names, no dates — just which telling moves you. Ten choices, then the books guess.'))}</p>
       <div class="progress"><span class="p-num">${qi + 1} / ${questions.length}</span><div class="p-track"><div class="p-fill" style="width:${(qi) / questions.length * 100}%"></div></div></div>
-      <div class="ask">${esc(q.ask)}</div>
+      <div class="ask">${esc(q.quote ? q.ask : T(q.ask))}</div>
       <div class="pair">
-        <button class="opt" id="optA">${esc(q.a.text)}</button>
-        <button class="opt" id="optB">${esc(q.b.text)}</button>
+        <button class="opt" id="optA">${esc(q.quote ? q.a.text : T(q.a.text))}</button>
+        <button class="opt" id="optB">${esc(q.quote ? q.b.text : T(q.b.text))}</button>
       </div>
-      <div class="pass-row"><button class="pass" id="pass">neither — next</button></div>`;
+      <div class="pass-row"><button class="pass" id="pass">${esc(T('neither — next'))}</button></div>`;
     const go = (chosen, other, elId) => {
       document.getElementById(elId).classList.add('chosen');
       setTimeout(() => answer(q, chosen, other), 220);
@@ -235,16 +236,16 @@ OneEarth.boot(document.getElementById('main'), function (D) {
     const kin = countries.map((c, i) => ({ c, p: expv[i] / sum })).sort((a, b) => b.p - a.p);
     const nothing = picks.length === 0;
 
-    let html = `<h1>Where was your heart schooled?</h1>`;
+    let html = `<h1>${esc(T('Where was your heart schooled?'))}</h1>`;
     if (nothing) {
-      html += `<p class="sub" style="margin-top:40px">You kept your own counsel — ten passes, no verdict. That, too, is a schooling.</p>
-        <div class="again-row"><button class="again" id="again">try again</button></div>`;
+      html += `<p class="sub" style="margin-top:40px">${esc(T('You kept your own counsel — ten passes, no verdict. That, too, is a schooling.'))}</p>
+        <div class="again-row"><button class="again" id="again">${esc(T('try again'))}</button></div>`;
       main.innerHTML = html;
       document.getElementById('again').addEventListener('click', start);
       return;
     }
     const top = kin[0];
-    html += `<div class="verdict-kicker">the classroom your taste most resembles</div>
+    html += `<div class="verdict-kicker">${esc(T('the classroom your taste most resembles'))}</div>
       <div class="verdict" style="color:${top.c.color}">${esc(top.c.name)}<span class="local">${esc(top.c.name_local)}</span></div>
       <div class="kinship">` + kin.slice(0, 3).map(k =>
         `<div class="k-row"><div class="k-name" style="color:${k.c.color}">${esc(k.c.name)}</div>
@@ -257,25 +258,25 @@ OneEarth.boot(document.getElementById('main'), function (D) {
       tCount[t] = (tCount[t] || 0) + (q.quote ? 1 : 1.25);
     const tops = Object.entries(tCount).sort((a, b) => b[1] - a[1]).slice(0, 3);
     if (tops.length) {
-      html += `<h2 class="r">what you kept choosing</h2><div class="tastes">` + tops.map(([t]) =>
-        `<div class="taste"><b>${esc(t.replace(/-/g, ' '))}</b><div class="t-line">${esc(SPIRIT[t] || '')}</div></div>`).join('') + `</div>`;
+      html += `<h2 class="r">${esc(T('what you kept choosing'))}</h2><div class="tastes">` + tops.map(([t]) =>
+        `<div class="taste"><b>${esc(OneEarth.themeName(t))}</b><div class="t-line">${esc(SPIRIT[t] ? T(SPIRIT[t]) : '')}</div></div>`).join('') + `</div>`;
     }
 
     // the reveal: where the lines you loved actually come from
     const qs = picks.filter(p => p.q.quote);
     if (qs.length) {
-      html += `<h2 class="r">the lines you chose — and whose books they are</h2>
-        <div class="r-sub">this was the game: every quote is real</div><div class="sources">`;
+      html += `<h2 class="r">${esc(T('the lines you chose — and whose books they are'))}</h2>
+        <div class="r-sub">${esc(T('this was the game: every quote is real'))}</div><div class="sources">`;
       for (const { chosen } of qs) {
         const ci = cinfo[chosen.country];
         const snip = chosen.text.length > 110 ? chosen.text.slice(0, 108).replace(/\s+\S*$/, '') + '…' : chosen.text;
         html += `<div class="src"><span class="q">“${esc(snip)}”</span><br>
-          <span class="who">— <b style="color:${ci.color}">${esc(ci.name)}</b>, ${esc(chosen.src)} · <a href="index.html#e=${encodeURIComponent(chosen.id)}">see it taught →</a></span></div>`;
+          <span class="who">— <b style="color:${ci.color}">${esc(ci.name)}</b>, ${esc(chosen.src)} · <a href="index.html#e=${encodeURIComponent(chosen.id)}">${esc(T('see it taught →'))}</a></span></div>`;
       }
       html += `</div>`;
     }
-    html += `<div class="again-row"><button class="again" id="again">play again — new quotes</button></div>
-      <div class="disclaim">A game, not a verdict: hearts are bigger than curricula. But if it felt uncannily right — that is the whole thesis.</div>`;
+    html += `<div class="again-row"><button class="again" id="again">${esc(T('play again — new quotes'))}</button></div>
+      <div class="disclaim">${esc(T('A game, not a verdict: hearts are bigger than curricula. But if it felt uncannily right — that is the whole thesis.'))}</div>`;
     main.innerHTML = html;
     document.getElementById('again').addEventListener('click', start);
     window.scrollTo(0, 0);

@@ -78,7 +78,8 @@
 <script src="data-core.js"></script>
 <script src="site.js"></script>
 <script>
-OneEarth.chrome('tellings', 'Every telling verified against its source text — nothing adjudicated, everything cited.');
+OneEarth.chrome('tellings', OneEarth.esc(OneEarth.t('Every telling verified against its source text — nothing adjudicated, everything cited.')));
+document.title = OneEarth.t('One Earth — one event, many tellings');
 OneEarth.boot(document.getElementById('main'), function (D) {
   const countries = D.countries;
   const events = D.events;
@@ -88,24 +89,20 @@ OneEarth.boot(document.getElementById('main'), function (D) {
   const main = document.getElementById('main');
 
   const esc = OneEarth.esc;
-  const fmtYear = y => {
-    const a = Math.abs(y);
-    if (y <= -1000000) return (a / 1000000).toFixed(a % 1000000 ? 1 : 0).replace(/\.0$/, '') + 'M yrs ago';
-    if (y <= -20000) return Math.round(a / 1000) + 'k yrs ago';
-    if (y < 0) return a.toLocaleString('en-US') + ' BCE';
-    return '' + y;
-  };
+  const T = OneEarth.t, nf = OneEarth.nf;
+  const fmtYear = OneEarth.fmtYear;
+  const subjectName = OneEarth.subjectName;
   const keysOf = e => e.alignment ? [e.alignment.global_key, ...(e.alignment.also || [])].filter(Boolean) : [];
   const membersOf = key => events.filter(e => keysOf(e).includes(key));
 
   function renderIndex() {
-    document.title = 'One Earth — one event, many tellings';
+    document.title = T('One Earth — one event, many tellings');
     const groups = [
-      ['event', 'The same moment', 'one real event, remembered in book after book'],
-      ['spirit', 'The same spirit', 'different stories, carrying the same human lesson'],
+      ['event', T('The same moment'), T('one real event, remembered in book after book')],
+      ['spirit', T('The same spirit'), T('different stories, carrying the same human lesson')],
     ];
-    let html = `<h1 class="index">One event, many tellings</h1>
-      <p class="index-sub">Choose a thread. Read what each country's own textbook teaches — side by side, in its own words.</p>`;
+    let html = `<h1 class="index">${esc(T('One event, many tellings'))}</h1>
+      <p class="index-sub">${esc(T("Choose a thread. Read what each country's own textbook teaches — side by side, in its own words."))}</p>`;
     for (const [kind, title, sub] of groups) {
       const keys = alignKeys.filter(k => k.kind === kind)
         .map(k => ({ ...k, members: membersOf(k.key) }))
@@ -116,8 +113,10 @@ OneEarth.boot(document.getElementById('main'), function (D) {
         const cs = [...new Set(k.members.map(e => e.country))].sort((a, b) => laneIdx[a] - laneIdx[b]);
         const dots = cs.map(c => `<i style="background:${cinfo[c].color}" title="${esc(cinfo[c].name)}"></i>`).join('');
         const stat = cs.length > 1
-          ? `${k.members.length} tellings · ${cs.length} countries`
-          : `${k.members.length} telling${k.members.length > 1 ? 's' : ''} · 1 country — awaiting partners`;
+          ? T('{n} tellings · {c} countries', { n: nf(k.members.length), c: nf(cs.length) })
+          : (k.members.length > 1
+              ? T('{n} tellings · 1 country — awaiting partners', { n: nf(k.members.length) })
+              : T('1 telling · 1 country — awaiting partners'));
         html += `<a class="card" href="#k=${encodeURIComponent(k.key)}">
           <div class="k-title">${esc(k.title)}</div>
           <div class="k-note">${esc(k.note || '')}</div>
@@ -134,11 +133,11 @@ OneEarth.boot(document.getElementById('main'), function (D) {
     const info = alignKeys.find(k => k.key === key);
     const members = membersOf(key);
     if (!info || !members.length) {
-      main.innerHTML = `<p class="empty-note">No thread called “${esc(key)}” — it may have been renamed as the corpus grew.
-        <br><a href="tellings.html">See all threads →</a></p>`;
+      main.innerHTML = `<p class="empty-note">${esc(T('No thread called “{k}” — it may have been renamed as the corpus grew.', { k: key }))}
+        <br><a href="tellings.html">${esc(T('See all threads →'))}</a></p>`;
       return;
     }
-    document.title = `${info.title} — one event, many tellings`;
+    document.title = T('{t} — one event, many tellings', { t: info.title });
 
     // countries enter the story in the order their earliest telling begins
     const byCountry = {};
@@ -148,10 +147,10 @@ OneEarth.boot(document.getElementById('main'), function (D) {
       (byCountry[a][0].date.start - byCountry[b][0].date.start) || (laneIdx[a] - laneIdx[b]));
 
     const nC = order.length;
-    let html = `<div class="kind-line">${info.kind === 'spirit' ? 'the same spirit' : 'the same moment'} · ${nC === 1 ? 'one book so far' : nC + ' books'}</div>
+    let html = `<div class="kind-line">${esc(info.kind === 'spirit' ? T('the same spirit') : T('the same moment'))} · ${esc(nC === 1 ? T('one book so far') : T('{n} books', { n: nf(nC) }))}</div>
       <h1 class="thread">${esc(info.title)}</h1>`;
     if (info.note) html += `<p class="note">${esc(info.note)}</p>`;
-    html += `<div class="statline">${members.length} telling${members.length > 1 ? 's' : ''} · ${nC} ${nC === 1 ? 'country' : 'countries'} · every quote from the textbook itself</div>`;
+    html += `<div class="statline">${esc(members.length > 1 ? T('{n} tellings', { n: nf(members.length) }) : T('one telling'))} · ${esc(nC > 1 ? T('{n} countries', { n: nf(nC) }) : T('one country'))} · ${esc(T('every quote from the textbook itself'))}</div>`;
     if (nC > 1) html += `<div class="jump">` + order.map(c =>
       `<a href="#k=${encodeURIComponent(key)}&c=${c}" style="color:${cinfo[c].color}" data-anchor="${c}">${esc(cinfo[c].name)}</a>`).join('') + `</div>`;
 
@@ -163,7 +162,7 @@ OneEarth.boot(document.getElementById('main'), function (D) {
       for (const e of byCountry[c]) {
         html += `<article class="telling">
           <div class="t-title">${esc(e.title.en)}${e.title.local ? `<span class="t-local" dir="auto">${esc(e.title.local)}</span>` : ''}</div>
-          <div class="t-meta">${esc(e.date.display || fmtYear(e.date.start))} <span class="subj">· ${esc(e.subject.replace(/-/g, ' '))}</span></div>`;
+          <div class="t-meta">${esc(e.date.display || fmtYear(e.date.start))} <span class="subj">· ${esc(subjectName(e.subject))}</span></div>`;
         if (e.quote && e.quote.text) {
           html += `<div class="t-quote quote"><div class="q-orig" dir="auto">${esc(e.quote.text)}</div>`;
           if (e.quote.translation_en) html += `<div class="q-tr">${esc(e.quote.translation_en)}</div>`;
@@ -171,19 +170,19 @@ OneEarth.boot(document.getElementById('main'), function (D) {
           html += `</div>`;
         }
         html += `<p class="t-sum">${esc(e.summary_as_taught)}</p>`;
-        if (e.framing_notes) html += `<p class="t-framing"><b>How this telling is special:</b> ${esc(e.framing_notes)}</p>`;
+        if (e.framing_notes) html += `<p class="t-framing"><b>${esc(T('How this telling is special:'))}</b> ${esc(e.framing_notes)}</p>`;
         const s = e.source || {};
         const cite = [s.title, s.publisher, s.grade, s.year].filter(Boolean).join(' · ');
         let host = '';
         try { host = s.url ? new URL(s.url).hostname : ''; } catch (_) {}
-        html += `<div class="t-source">Source: ${esc(cite)}${s.url ? ` — <a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(host)}</a>` : ''}${e.status === 'verified' ? ' — verified against the source text' : ''}</div>`;
+        html += `<div class="t-source">${esc(T('Source:'))} ${esc(cite)}${s.url ? ` — <a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(host)}</a>` : ''}${e.status === 'verified' ? esc(T(' — verified against the source text')) : ''}</div>`;
         html += `</article>`;
       }
       html += `</section>`;
     }
     html += `<div class="thread-foot">
-      <a href="index.html#k=${encodeURIComponent(key)}">see this thread on the timeline →</a>
-      &nbsp;·&nbsp; <a href="tellings.html">all threads</a>
+      <a href="index.html#k=${encodeURIComponent(key)}">${esc(T('see this thread on the timeline →'))}</a>
+      &nbsp;·&nbsp; <a href="tellings.html">${esc(T('all threads'))}</a>
     </div>`;
     main.innerHTML = html;
   }

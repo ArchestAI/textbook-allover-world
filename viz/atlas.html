@@ -72,12 +72,21 @@
 <script src="data-core.js"></script>
 <script src="site.js"></script>
 <script>
-OneEarth.chrome('atlas', 'Coordinates verified against Wikidata where the place is taught by two or more countries; model-proposed elsewhere.');
+OneEarth.chrome('atlas', OneEarth.esc(OneEarth.t('Coordinates verified against Wikidata where the place is taught by two or more countries; model-proposed elsewhere.')));
+document.title = OneEarth.t('One Earth — the world as the textbooks draw it');
+document.querySelector('main h1').textContent = OneEarth.t('The world as the textbooks draw it');
+document.querySelector('main .sub').textContent =
+  OneEarth.t("No basemap — every dot is a place where a taught event happened, colored by the country whose book teaches it. The continents emerge from the curricula themselves: each lane's history clusters on its homeland, and the places everyone teaches glow where the dots overlap.");
+document.getElementById('legend-hint').textContent =
+  OneEarth.t('click a country to hide or show its dots · click any dot to see what is taught there');
+document.querySelector('.rotate-hint').textContent =
+  OneEarth.t('swipe the map sideways — or turn your phone for the whole world at once');
 OneEarth.boot(document.getElementById('content'), function (D) {
   const places = ((D.mined && D.mined.places) || []).filter(p => p.lat != null);
   const cinfo = Object.fromEntries(D.countries.map(c => [c.code, c]));
   const evById = Object.fromEntries(D.events.map(e => [e.id, e]));
   const esc = OneEarth.esc;
+  const T = OneEarth.t, nf = OneEarth.nf, placeKindName = OneEarth.placeKindName;
 
   const W = 1140, H = 600, PAD = 10;
   const px = lon => PAD + (lon + 180) / 360 * (W - 2 * PAD);
@@ -104,18 +113,19 @@ OneEarth.boot(document.getElementById('content'), function (D) {
     for (let lat = -60; lat <= 75; lat += 30) grat.push(`<line class="graticule" x1="${px(-180)}" y1="${py(lat)}" x2="${px(180)}" y2="${py(lat)}"/>`);
     grat.push(`<line class="graticule" x1="${px(-180)}" y1="${py(0)}" x2="${px(180)}" y2="${py(0)}" style="stroke:#3a352e"/>`);
 
-    const svg = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="World map of taught events">
+    const svg = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(T('World map of taught events'))}">
       ${grat.join('')}
       ${dots.map((d, i) => {
         const r = Math.min(9, 2.2 + Math.sqrt(d.n) * 1.4);
         return `<circle class="dot" data-i="${i}" cx="${px(d.p.lon).toFixed(1)}" cy="${py(d.p.lat).toFixed(1)}" r="${r.toFixed(1)}"
           fill="${d.c.color}" fill-opacity="${d.multi > 1 ? .85 : .55}">
-          <title>${esc(d.p.canonical_en)} — ${esc(d.c.name)}, ${d.n} event${d.n > 1 ? 's' : ''}</title>
+          <title>${esc(d.p.canonical_en)} — ${esc(d.c.name)}, ${esc(d.n > 1 ? T('{n} events', { n: d.n }) : T('{n} event', { n: d.n }))}</title>
         </circle>`;
       }).join('')}
     </svg>`;
     document.getElementById('mapwrap').innerHTML = svg;
-    statEl.textContent = `${places.length} geocoded places · ${places.filter(p => p.lanes >= 2).length} taught by two or more countries — click a dot`;
+    statEl.textContent = T('{p} geocoded places · {m} taught by two or more countries — click a dot',
+      { p: nf(places.length), m: nf(places.filter(p => p.lanes >= 2).length) });
 
     document.querySelectorAll('.dot').forEach(el => el.addEventListener('click', () => {
       const d = dots[+el.dataset.i];
@@ -124,10 +134,10 @@ OneEarth.boot(document.getElementById('content'), function (D) {
   }
 
   function showPanel(p) {
-    const names = (p.ancient_names && p.ancient_names.length) ? `also known as ${p.ancient_names.join(', ')}` : '';
+    const names = (p.ancient_names && p.ancient_names.length) ? T('also known as {names}', { names: p.ancient_names.join(', ') }) : '';
     panel.innerHTML = `
       <h2>${esc(p.canonical_en)}</h2>
-      <div class="p-meta">${esc(p.kind)}${p.modern_country ? ' · ' + esc((cinfo[p.modern_country] || { name: p.modern_country }).name) : ''}${p.wikidata ? ' · <a href="https://www.wikidata.org/wiki/' + esc(p.wikidata) + '" target="_blank" rel="noopener">' + esc(p.wikidata) + '</a>' : ''}</div>
+      <div class="p-meta">${esc(placeKindName(p.kind))}${p.modern_country ? ' · ' + esc((cinfo[p.modern_country] || { name: p.modern_country }).name) : ''}${p.wikidata ? ' · <a href="https://www.wikidata.org/wiki/' + esc(p.wikidata) + '" target="_blank" rel="noopener">' + esc(p.wikidata) + '</a>' : ''}</div>
       ${names ? `<div class="p-names">${esc(names)}</div>` : ''}
       ${D.countries.filter(c => p.events[c.code]).map(c => `
         <div class="p-lane">

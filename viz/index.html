@@ -234,17 +234,36 @@
 /* ---------- first paint: nav, footer, hero — no corpus needed ---------- */
 (function () {
   const C = window.WORLD_CORE;
+  const T = OneEarth.t, nf = OneEarth.nf, esc = OneEarth.esc;
   OneEarth.chrome('timeline',
-    C ? `${C.counts.events.toLocaleString('en-US')} events from the real textbooks of ${C.counts.countries} countries — every one verified against its source.`
-      : 'Events from real textbooks — every one verified against its source.');
+    C ? esc(T('{n} events from the real textbooks of {c} countries — every one verified against its source.',
+              { n: nf(C.counts.events), c: nf(C.counts.countries) }))
+      : esc(T('Events from real textbooks — every one verified against its source.')));
+  document.title = T('One Earth — what we teach our children');
+  document.querySelector('.hero .tagline').textContent =
+    T("The same past, taught very differently to each nation's children. Read it in the textbooks' own words.");
+  document.querySelector('#timeline h2').textContent = T('The world timeline');
+  document.querySelector('#timeline .tl-sub').textContent =
+    T('Every country a lane, every dot a thing its schools teach — click any dot to read it.');
+  document.querySelector('.rotate-hint').textContent =
+    T('swipe the timeline sideways — or turn your phone for the full sweep of time');
+  document.getElementById('stage-legend').innerHTML =
+    '● ' + esc(T('history')) + ' &nbsp; ○ ' + esc(T('literature')) + ' &nbsp; <span class="lg-gold">—</span> ' +
+    esc(T("the same moment, or the same spirit, in another country's book")) + ' · ' +
+    esc(T('larger = more central')) + ' · ' + esc(T('click anything')) +
+    '<span class="m-hide"> · <span class="lg-gold">' + esc(T('drag across the years to zoom')) +
+    '</span> · ' + esc(T('double-click to see all time')) + '</span>';
+  document.getElementById('duet-cycle').textContent = T('show me another moment');
   if (!C) return;
-  const esc = OneEarth.esc;
   const cinfo = Object.fromEntries(C.countries.map(c => [c.code, c]));
 
   document.getElementById('hero-stat').innerHTML =
-    `<span class="num">${C.counts.events.toLocaleString('en-US')}</span> events · ` +
-    `<span class="num">${C.counts.quotes.toLocaleString('en-US')}</span> textbook quotes · ` +
-    `<span class="num">${C.counts.countries}</span> countries · <span class="num">${C.counts.threads}</span> shared threads`;
+    T('{e} events · {q} textbook quotes · {c} countries · {t} shared threads', {
+      e: `<span class="num">${nf(C.counts.events)}</span>`,
+      q: `<span class="num">${nf(C.counts.quotes)}</span>`,
+      c: `<span class="num">${nf(C.counts.countries)}</span>`,
+      t: `<span class="num">${nf(C.counts.threads)}</span>`,
+    });
 
   const F = C.featured || [];
   if (!F.length) return;
@@ -275,7 +294,7 @@
     document.getElementById('duet-note').textContent = f.note || '';
     const link = document.getElementById('duet-link');
     link.href = 'tellings.html#k=' + encodeURIComponent(f.key);
-    link.textContent = `read all ${f.tellings} tellings of this moment →`;
+    link.textContent = T('read all {n} tellings of this moment →', { n: nf(f.tellings) });
   }
   document.getElementById('duet-cycle').addEventListener('click', () => {
     fi = (fi + 1) % F.length; renderFeatured();
@@ -291,10 +310,12 @@ OneEarth.boot(document.getElementById('stage'), function initTimeline(WORLD) {
   const alignKeys = D.alignKeys;
   const byId = Object.fromEntries(events.map(e => [e.id, e]));
   const cinfo = Object.fromEntries(countries.map(c => [c.code, c]));
+  const T = OneEarth.t, nf = OneEarth.nf;
+  const themeName = OneEarth.themeName, subjectName = OneEarth.subjectName;
 
   document.getElementById('stage-legend').removeAttribute('hidden');
 
-  const DEFAULT_EPI = 'Hover an age. Click a story. Choose a <i>✦ spirit</i> above to see the same lesson taught across the earth.';
+  const DEFAULT_EPI = T('Hover an age. Click a story. Choose a <i>✦ spirit</i> above to see the same lesson taught across the earth.');
 
   document.getElementById('countryline').innerHTML =
     countries.map(c => `<span class="cbtn" data-cc="${c.code}" style="color:${c.color}"><b>${c.name}</b> <span style="opacity:.55">${c.name_local}</span></span>`).join(' &nbsp;·&nbsp; ');
@@ -353,13 +374,7 @@ OneEarth.boot(document.getElementById('stage'), function initTimeline(WORLD) {
   function X(year) { return PAD_L + (uOf(year) - uDom[0]) / (uDom[1] - uDom[0]) * SPAN; }
   function Xinv(px) { return yearOf(uDom[0] + (px - PAD_L) / SPAN * (uDom[1] - uDom[0])); }
 
-  const fmtYear = y => {
-    const a = Math.abs(y);
-    if (y <= -1000000) return (a / 1000000).toFixed(a % 1000000 ? 1 : 0).replace(/\.0$/, '') + 'M yrs ago';
-    if (y <= -20000) return Math.round(a / 1000) + 'k yrs ago';
-    if (y < 0) return a.toLocaleString('en-US') + ' BCE';
-    return '' + Math.round(y);
-  };
+  const fmtYear = OneEarth.fmtYear;
 
   const FULLTICKS = [-6000000, -2500, -500, 0, 300, 600, 900, 1200, 1500, 1700, 1800, 1850, 1900, 1950, 2000];
   function ticksFor(a, b) {
@@ -552,8 +567,15 @@ OneEarth.boot(document.getElementById('stage'), function initTimeline(WORLD) {
       let alt = 0;
       for (const p of lane) {
         if (!labelOk[p.e.id]) continue;
-        const short = p.e.title.en.length > 34 ? p.e.title.en.slice(0, 32).replace(/\s+\S*$/, '') + '…' : p.e.title.en;
-        const wEst = short.length * 5.7;
+        // width-estimate per character, CJK glyphs counting double — the
+        // translated titles would otherwise collide across the lanes
+        const wOf = s => { let w = 0; for (const ch of s) w += ch.charCodeAt(0) > 0x2e7f ? 11.4 : 5.7; return w; };
+        let short = p.e.title.en;
+        if (wOf(short) > 194) {
+          while (short.length > 4 && wOf(short) > 188) short = short.slice(0, -1);
+          short = short.replace(/[\s,;:·—-]+\S{0,2}$/, '') + '…';
+        }
+        const wEst = wOf(short);
         const cx = Math.max(95 + wEst / 2, Math.min(p.x, W - 8 - wEst / 2));  // keep clear of the svg edges
         const L = cx - wEst / 2, R = cx + wEst / 2;
         const first = alt++ % 2 ? 'below' : 'above';
@@ -633,13 +655,13 @@ OneEarth.boot(document.getElementById('stage'), function initTimeline(WORLD) {
 
   // era buckets cut so the 134 threads land in reasonably even handfuls
   const CHIP_ERAS = [
-    ['Ancient', 'before 800 BCE', -800],
-    ['Classical', '800 BCE – 500 CE', 500],
-    ['Medieval', '500 – 1450', 1450],
-    ['Early Modern', '1450 – 1800', 1800],
-    ['19th Century', '1800 – 1900', 1900],
-    ['The World Wars', '1900 – 1945', 1945],
-    ['Contemporary', 'since 1945', Infinity],
+    [T('Ancient'), T('before 800 BCE'), -800],
+    [T('Classical'), T('800 BCE – 500 CE'), 500],
+    [T('Medieval'), T('500 – 1450'), 1450],
+    [T('Early Modern'), T('1450 – 1800'), 1800],
+    [T('19th Century'), T('1800 – 1900'), 1900],
+    [T('The World Wars'), T('1900 – 1945'), 1945],
+    [T('Contemporary'), T('since 1945'), Infinity],
   ];
   const eraIdx = key => CHIP_ERAS.findIndex(era => threadDate(key) < era[2]);
 
@@ -690,7 +712,7 @@ OneEarth.boot(document.getElementById('stage'), function initTimeline(WORLD) {
   }
 
   // the spirits are values, not moments — their own small shelf
-  const spiritBox = addGroup('Spirits', '— what the heart is taught', 'spirits');
+  const spiritBox = addGroup(T('Spirits'), T('— what the heart is taught'), 'spirits');
   for (const k of spiritKeys.slice().sort(byDate))
     addChip(k.title.toLowerCase(), 'spirit', { kind: 'spirit', key: k.key, note: k.note }, spiritBox);
 
@@ -708,15 +730,15 @@ OneEarth.boot(document.getElementById('stage'), function initTimeline(WORLD) {
   const themeFreq = {};
   for (const e of events) for (const t of e.themes) themeFreq[t] = (themeFreq[t] || 0) + 1;
   const themeSet = Object.keys(themeFreq).sort((a, b) => themeFreq[b] - themeFreq[a] || a.localeCompare(b));
-  const themeBox = addGroup('Themes', '— what the books keep returning to, most-taught first', 'later');
-  for (const t of themeSet) addChip(t.replace(/-/g, ' '), '', { kind: 'theme', key: t }, themeBox);
+  const themeBox = addGroup(T('Themes'), T('— what the books keep returning to, most-taught first'), 'later');
+  for (const t of themeSet) addChip(themeName(t), '', { kind: 'theme', key: t }, themeBox);
 
-  const wallLabel = `all ${eventKeys.length} threads & ${themeSet.length} themes ▾`;
+  const wallLabel = T('all {k} threads & {m} themes ▾', { k: nf(eventKeys.length), m: nf(themeSet.length) });
   chipsToggleBtn.textContent = wallLabel;
   function setWall(open) {
     chipsZone.classList.toggle('open', open);
     chipsToggleBtn.setAttribute('aria-expanded', String(open));
-    chipsToggleBtn.textContent = open ? 'fewer threads ▴' : wallLabel;
+    chipsToggleBtn.textContent = open ? T('fewer threads ▴') : wallLabel;
   }
   chipsToggleBtn.addEventListener('click', () => setWall(!chipsZone.classList.contains('open')));
   chipsZone.removeAttribute('hidden');
@@ -755,13 +777,13 @@ OneEarth.boot(document.getElementById('stage'), function initTimeline(WORLD) {
     for (const e of events) if (isGaze(e, focus.c)) observers[e.country] = (observers[e.country] || 0) + 1;
     const obsTotal = Object.values(observers).reduce((a, b) => a + b, 0);
     let html = `<span class="f-name" style="color:${c.color}">${c.name}</span>`;
-    html += `<button class="f-chip ${focus.mode === 'own' ? 'on' : ''}" data-m="own">its own telling · ${own}</button>`;
-    html += `<button class="f-chip ${focus.mode === 'others' && !focus.by ? 'on' : ''}" data-m="others">seen by others · ${obsTotal}</button>`;
+    html += `<button class="f-chip ${focus.mode === 'own' ? 'on' : ''}" data-m="own">${T('its own telling')} · ${own}</button>`;
+    html += `<button class="f-chip ${focus.mode === 'others' && !focus.by ? 'on' : ''}" data-m="others">${T('seen by others')} · ${obsTotal}</button>`;
     for (const [o, n] of Object.entries(observers).sort((a, b) => b[1] - a[1])) {
       html += `<button class="f-chip ${focus.by === o ? 'on' : ''}" data-by="${o}" style="border-color:${focus.by === o ? cinfo[o].color : ''}; ${focus.by === o ? 'color:' + cinfo[o].color : ''}">${cinfo[o].name} · ${n}</button>`;
     }
-    html += `<button class="f-x" title="close">✕</button>`;
-    html += `<span class="f-note">the gaze index is computed from names, places and shared threads — navigation, not extraction</span>`;
+    html += `<button class="f-x" title="${T('close')}">✕</button>`;
+    html += `<span class="f-note">${T('the gaze index is computed from names, places and shared threads — navigation, not extraction')}</span>`;
     bar.innerHTML = html; bar.className = 'wrap focusbar open';
     bar.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => {
       focus.mode = (focus.mode === b.getAttribute('data-m')) ? 'all' : b.getAttribute('data-m');
@@ -796,11 +818,13 @@ OneEarth.boot(document.getElementById('stage'), function initTimeline(WORLD) {
       const own = events.filter(e => isOwn(e, focus.c)).length;
       const gaze = events.filter(e => isGaze(e, focus.c));
       const obsC = new Set(gaze.map(e => e.country)).size;
-      const modeTxt = focus.mode === 'own' ? 'its own telling'
-        : focus.mode === 'others' ? (focus.by ? `as ${cinfo[focus.by].name} writes it` : "through others' eyes")
-        : 'its own telling, and the world watching';
-      epi.innerHTML = `<span style="color:${c.color}">${c.name}</span> — ${modeTxt}. `
-        + `${own} events in its own books; ${gaze.length} events about it in ${obsC} other countries' books.`;
+      const modeTxt = focus.mode === 'own' ? T('its own telling')
+        : focus.mode === 'others' ? (focus.by ? T('as {name} writes it', { name: cinfo[focus.by].name }) : T("through others' eyes"))
+        : T('its own telling, and the world watching');
+      epi.innerHTML = T("{name} — {mode}. {own} events in its own books; {gaze} events about it in {obs} other countries' books.", {
+        name: `<span style="color:${c.color}">${c.name}</span>`,
+        mode: modeTxt, own: nf(own), gaze: nf(gaze.length), obs: nf(obsC),
+      });
       epi.className = '';
     } else if (!active) {
       for (const k of alignKeys) drawLinks(membersOfKey(k.key).filter(p => p.inView), 0.13);
@@ -813,13 +837,15 @@ OneEarth.boot(document.getElementById('stage'), function initTimeline(WORLD) {
       const hidden = all.length - inViewPts.length;
       if (active.note) {
         const escNote = active.note.replace(/&/g, '&amp;').replace(/</g, '&lt;');
-        epi.innerHTML = escNote + (hidden > 0 ? ` — ${hidden} of its tellings lie outside this view.` : '')
-          + ` <a class="epi-link" href="tellings.html#k=${encodeURIComponent(active.key)}">read the tellings →</a>`;
+        epi.innerHTML = escNote + (hidden > 0 ? T(' — {n} of its tellings lie outside this view.', { n: nf(hidden) }) : '')
+          + ` <a class="epi-link" href="tellings.html#k=${encodeURIComponent(active.key)}">${T('read the tellings →')}</a>`;
         epi.className = '';
       } else {
         const n = all.length, c = new Set(all.map(p => p.e.country)).size;
-        epi.textContent = `“${active.key.replace(/-/g, ' ')}” — taught ${n} times across ${c} of ${countries.length} countries.`
-          + (hidden > 0 ? ` ${hidden} lie outside this view.` : '');
+        epi.textContent = T('“{key}” — taught {n} times across {c} of {total} countries.', {
+          key: active.kind === 'theme' ? themeName(active.key) : active.key.replace(/-/g, ' '),
+          n: nf(n), c: nf(c), total: nf(countries.length),
+        }) + (hidden > 0 ? T(' {n} lie outside this view.', { n: nf(hidden) }) : '');
         epi.className = '';
       }
     }
@@ -837,13 +863,13 @@ OneEarth.boot(document.getElementById('stage'), function initTimeline(WORLD) {
 
   /* ---------- zoom: eras, brush, wheel, reset ---------- */
   const ERAS = [
-    ['all time', FULL],
-    ['deep past', [-6100000, -2500]],
-    ['antiquity', [-2700, 500]],
+    [T('all time'), FULL],
+    [T('deep past'), [-6100000, -2500]],
+    [T('antiquity'), [-2700, 500]],
     ['500–1500', [500, 1500]],
     ['1500–1800', [1500, 1800]],
     ['1800–1900', [1800, 1900]],
-    ['1900–now', [1900, FULL[1]]],
+    [T('1900–now'), [1900, FULL[1]]],
   ];
   const erasBox = document.getElementById('eras');
   const eraBtns = ERAS.map(([label, d]) => {
@@ -878,7 +904,10 @@ OneEarth.boot(document.getElementById('stage'), function initTimeline(WORLD) {
   function updateViewInfo() {
     if (isFull()) { viewinfo.textContent = ''; return; }
     const n = placed.reduce((s, p) => s + (p.inView ? 1 : 0), 0);
-    viewinfo.textContent = `${fmtYear(Math.round(dom[0]))} — ${fmtYear(Math.round(dom[1]))} · ${n.toLocaleString('en-US')} of ${events.length.toLocaleString('en-US')} events in view`;
+    viewinfo.textContent = T('{a} — {b} · {n} of {total} events in view', {
+      a: fmtYear(Math.round(dom[0])), b: fmtYear(Math.round(dom[1])),
+      n: nf(n), total: nf(events.length),
+    });
   }
 
   let hashTouched = false;   // don't strip a #e= deep link the user arrived with
@@ -951,7 +980,7 @@ OneEarth.boot(document.getElementById('stage'), function initTimeline(WORLD) {
     const e = byId[id];
     const c = cinfo[e.country];
     let html = `<hr class="d-rule">
-      <div class="d-country" style="color:${c.color}">${c.name} · ${e.subject.replace(/-/g, ' ')}</div>
+      <div class="d-country" style="color:${c.color}">${c.name} · ${subjectName(e.subject)}</div>
       <div class="d-title">${e.title.en}${e.title.local ? `<span class="d-local" dir="auto">${e.title.local}</span>` : ''}</div>
       <div class="d-date">${e.date.display || fmtYear(e.date.start)}</div>
       <p class="d-summary">${e.summary_as_taught}</p>`;
@@ -961,21 +990,21 @@ OneEarth.boot(document.getElementById('stage'), function initTimeline(WORLD) {
       if (e.quote.locator) html += `<div class="q-loc">${e.quote.locator}</div>`;
       html += `</div>`;
     }
-    html += `<div class="d-themes">${e.themes.map(t => `<span class="chip" style="cursor:default">${t.replace(/-/g, ' ')}</span>`).join('')}</div>`;
-    if (e.framing_notes) html += `<p class="d-framing"><b>How this telling is special:</b> ${e.framing_notes}</p>`;
+    html += `<div class="d-themes">${e.themes.map(t => `<span class="chip" style="cursor:default">${themeName(t)}</span>`).join('')}</div>`;
+    if (e.framing_notes) html += `<p class="d-framing"><b>${T('How this telling is special:')}</b> ${e.framing_notes}</p>`;
     const s = e.source;
     const cite = [s.title, s.publisher, s.grade, s.year].filter(Boolean).join(' · ');
     let host = '';
     try { host = s.url ? new URL(s.url).hostname : ''; } catch (_) {}
-    html += `<div class="d-source">Source: ${cite}${s.url ? ` — <a href="${s.url}" target="_blank" rel="noopener">${host}</a>` : ''}${s.kind === 'illustrative-sample' ? ' — illustrative sample, pending real extraction' : (e.status === 'verified' ? ' — verified against the source text' : '')}</div>`;
+    html += `<div class="d-source">${T('Source:')} ${cite}${s.url ? ` — <a href="${s.url}" target="_blank" rel="noopener">${host}</a>` : ''}${s.kind === 'illustrative-sample' ? T(' — illustrative sample, pending real extraction') : (e.status === 'verified' ? T(' — verified against the source text') : '')}</div>`;
 
     const gk = e.alignment && e.alignment.global_key;
     if (gk) {
       const keyInfo = alignKeys.find(k => k.key === gk);
       const others = events.filter(o => o.id !== e.id && keysOf(o).includes(gk));
       if (others.length) {
-        html += `<div class="d-align"><h3>${keyInfo && keyInfo.kind === 'spirit' ? 'The same spirit, in another book' : 'The same moment, in another book'}</h3>`;
-        if (keyInfo) html += `<p class="align-note">${keyInfo.note} <a class="epi-link" href="tellings.html#k=${encodeURIComponent(gk)}">read all ${others.length + 1} tellings side by side →</a></p>`;
+        html += `<div class="d-align"><h3>${keyInfo && keyInfo.kind === 'spirit' ? T('The same spirit, in another book') : T('The same moment, in another book')}</h3>`;
+        if (keyInfo) html += `<p class="align-note">${keyInfo.note} <a class="epi-link" href="tellings.html#k=${encodeURIComponent(gk)}">${T('read all {n} tellings side by side →', { n: nf(others.length + 1) })}</a></p>`;
         html += `<div class="align-grid">` + others.map(o => {
           const oc = cinfo[o.country];
           return `<div class="align-card" style="border-top-color:${oc.color}" data-id="${o.id}" role="button" tabindex="0">

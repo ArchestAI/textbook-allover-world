@@ -296,6 +296,9 @@ window.WORLD = {
    "themes": [],
    "emphasis": 3,
    "framing_notes": "While the uprising is framed as a direct, justified reaction to unbearable oppression, the textbook is careful to treat it as a warning about governance rather than a revolutionary model to imitate. The 'learning focus' box labels it the 'first uprising' (首义), giving it a fixed place in historical chronology. The text also notes that Chen Sheng's own rebellion failed, and that Xiang Yu and Liu Bang were the ones who actually finished off Qin.",
+   "alignment": {
+    "global_key": "justice-cry"
+   },
    "source": {
     "title": "普通高中教科书 历史 必修 中外历史纲要（上）(pp. 18–19)",
     "publisher": "人民教育出版社",
@@ -1041,6 +1044,9 @@ window.WORLD = {
    ],
    "emphasis": 4,
    "framing_notes": "The textbook celebrates Tang poetry as a cultural treasure whose reach crossed class lines at home and borders abroad — the corrected detail is that it was a Silla (Korean) merchant eagerly seeking the poems, quoting his country's chancellor's willingness to pay in gold, not a chancellor doing the buying himself.",
+   "alignment": {
+    "global_key": "word-power"
+   },
    "source": {
     "title": "普通高中教科书 历史 必修 中外历史纲要（上）(pp. 45–46)",
     "publisher": "人民教育出版社",
@@ -1087,6 +1093,9 @@ window.WORLD = {
    ],
    "emphasis": 4,
    "framing_notes": "Added on audit: the drafter's five events left the whole 'foreign cultural exchange' section of 第8课 uncovered. Notably two-directional — the chapter credits incoming Central Asian and Indian monks with shaping China and outgoing monks like Jianzhen with shaping Japan in the same breath, rather than a one-way 'China taught the world' narrative. Strong alignment candidate: Xuanzang's Nalanda years are also part of India's own historical memory, a genuine two-country pairing once an Indian record of it exists in this corpus.",
+   "alignment": {
+    "global_key": "knowledge-quest"
+   },
    "source": {
     "title": "普通高中教科书 历史 必修 中外历史纲要（上）(pp. 48–49)",
     "publisher": "人民教育出版社",
@@ -2950,7 +2959,10 @@ window.WORLD = {
    },
    "status": "verified",
    "alignment": {
-    "global_key": "long-march"
+    "global_key": "long-march",
+    "also": [
+     "endurance"
+    ]
    }
   },
   {
@@ -3946,6 +3958,9 @@ window.WORLD = {
    ],
    "emphasis": 5,
    "framing_notes": "The chapter does not simply celebrate Athenian democracy; it names its own exclusions (women, foreigners, slaves) and lets Socrates' execution stand as democracy's own \"stain\" — a critical posture toward a celebrated Western institution. The lesson closes by placing Socrates beside Confucius under Jaspers's \"Axial Age,\" inviting a direct comparison a Chinese world-history course is uniquely positioned to draw; a further discussion box notes that 19th-century archaeology (Mycenae, Crete) pushed Greek history back centuries earlier than the first Olympiad once marked, a small lesson in how evidence revises the past.",
+   "alignment": {
+    "global_key": "burning-the-books"
+   },
    "source": {
     "title": "普通高中教科书 历史 必修 中外历史纲要（下） 人民教育出版社， 2019（pp. 8-20）",
     "publisher": "人民教育出版社",
@@ -11544,6 +11559,9 @@ window.WORLD = {
    ],
    "emphasis": 3,
    "framing_notes": "A small 历史纵横 sidebar, not the chapter's main narrative thread — both cheap-model drafts of this unit missed it entirely, an instance of the celebrity-bias pattern the audit brief warns about (named male reformers elsewhere in the same unit crowd out this box). The textbook hedges its own triumphal framing with a same-paragraph admission that women's access to new-style education still faced 'great controversy' in a transitional society.",
+   "alignment": {
+    "global_key": "women-rising"
+   },
    "source": {
     "title": "普通高中教科书 历史 选择性必修3 文化交流与传播，人民教育出版社 统编版，2019",
     "publisher": "人民教育出版社",
@@ -12123,6 +12141,9 @@ window.WORLD = {
    ],
    "emphasis": 5,
    "framing_notes": "The independent second-provider draft produced an equivalent event under a different id and date range (1840–1880 vs. this draft's 1850–1900) — an automated coverage-diff failed to match the two as the same event, but they describe the same taught narrative; no addition needed beyond this note. The textbook names the death rate (over 30%) and the coercion (deception, kidnapping) plainly, alongside the coolies' own contribution to building the New World — grief and contribution held together.",
+   "alignment": {
+    "global_key": "uprooted"
+   },
    "source": {
     "title": "普通高中教科书 历史 选择性必修3 文化交流与传播，人民教育出版社 统编版，2019",
     "publisher": "人民教育出版社",
@@ -12175,6 +12196,9 @@ window.WORLD = {
    ],
    "emphasis": 4,
    "framing_notes": "China's own historical role as a refuge (Shanghai's Jewish refugees, He Fengshan's visas) gets its own dedicated sidebar and museum reference — a national-pride thread inside what is otherwise a global-institutions narrative (UNHCR, the 1951 Convention, World Refugee Day). The chapter is candid that the international system it describes has not reduced the refugee count.",
+   "alignment": {
+    "global_key": "one-earth"
+   },
    "source": {
     "title": "普通高中教科书 历史 选择性必修3 文化交流与传播，人民教育出版社 统编版，2019",
     "publisher": "人民教育出版社",
@@ -13353,6 +13377,9 @@ window.WORLD = {
    ],
    "emphasis": 5,
    "framing_notes": "This is the chapter's clearest link between ancient and modern Egypt: the discussion questions ask students to directly compare 'the first social revolution' with the 2011 and 2013 uprisings, and a margin note attributes to the popular preacher Sheikh al-Sha'rawi the maxim that 'the true revolutionary is one who rises against corruption, then calms down to build glories' — a modern religious authority's gloss placed beside a 4,200-year-old event. The book reports only the revolution's positive, unifying legacy (limited monarchy, respected individual dignity, rulers who came to take pride in their justice), without dwelling on the chaos itself beyond a single sentence.",
+   "alignment": {
+    "global_key": "justice-cry"
+   },
    "source": {
     "title": "مصر الحضارة — حضارة مصر والعالم القديم — الصف الأول الثانوي، وزارة التربية والتعليم، ٢٠٢٥–٢٠٢٦ (pp. 31-53)",
     "publisher": "وزارة التربية والتعليم",
@@ -15444,7 +15471,8 @@ window.WORLD = {
    "alignment": {
     "global_key": "conquest-of-mecca-630",
     "also": [
-     "rise-of-islam"
+     "rise-of-islam",
+     "mercy-in-victory"
     ]
    }
   },
@@ -15494,7 +15522,10 @@ window.WORLD = {
    "status": "verified",
    "alignment": {
     "global_key": "rise-of-islam",
-    "wikidata": "Q432"
+    "wikidata": "Q432",
+    "also": [
+     "honored-sacrifice"
+    ]
    },
    "about": [
     "GR"
@@ -15845,7 +15876,10 @@ window.WORLD = {
    "emphasis": 4,
    "framing_notes": "A coda to the Jerusalem covenant (see eg-jerusalem-conquest in the preceding unit): the chapter uses Umar's personal inconvenience — praying outside rather than in comfort — as evidence of legal foresight protecting Christian property against a future Muslim community's own encroachment, not just against Byzantine enemies. The comprehension questions ask students to name the Islamic values Jerusalem's people 'sensed' from Umar's conduct, teaching the anecdote as a values lesson more than a military one.",
    "alignment": {
-    "global_key": "rise-of-islam"
+    "global_key": "rise-of-islam",
+    "also": [
+     "tolerance"
+    ]
    },
    "source": {
     "title": "مصر والحضارة الإسلامية — الصف الثاني الثانوي (أدبي)، وزارة التربية والتعليم، ٢٠٢٥–٢٠٢٦ (صفحات 59-72)",
@@ -16411,6 +16445,9 @@ window.WORLD = {
    ],
    "emphasis": 4,
    "framing_notes": "Presented through a vivid, quasi-eyewitness quotation rather than dry statistics — empty markets, unfarmed land, even the caliph's own mother and daughters fleeing to Baghdad — as proof of how fragile the state had become. Notably, the chapter's discussion prompts pivot from this medieval famine straight to modern Egypt's water-scarcity policy, asking students for 'proposed solutions to Egypt's water crisis' today — an explicit historical-to-contemporary bridge.",
+   "alignment": {
+    "global_key": "endurance"
+   },
    "source": {
     "title": "مصر والحضارة الإسلامية — الصف الثاني الثانوي (أدبي)، وزارة التربية والتعليم، ٢٠٢٥–٢٠٢٦ (pp. 89-102)",
     "publisher": "وزارة التربية والتعليم",
@@ -16466,7 +16503,10 @@ window.WORLD = {
    },
    "status": "verified",
    "alignment": {
-    "global_key": "fatimid-caliphate"
+    "global_key": "fatimid-caliphate",
+    "also": [
+     "women-rising"
+    ]
    },
    "about": [
     "EG"
@@ -16702,6 +16742,9 @@ window.WORLD = {
    ],
    "emphasis": 5,
    "framing_notes": "One of the chapter's most vivid moments: an abstract principle (accountability of governors) made concrete through a single, quotable rebuke in the caliph's own voice. The textbook offers no example of a governor resisting or evading this system, presenting Umar's oversight as uniformly effective.",
+   "alignment": {
+    "global_key": "refusing-gold"
+   },
    "source": {
     "title": "مصر والحضارة الإسلامية — الصف الثاني الثانوي (أدبي)، وزارة التربية والتعليم، ٢٠٢٥–٢٠٢٦ (pp. 103-117)",
     "publisher": "وزارة التربية والتعليم",
@@ -20569,7 +20612,10 @@ window.WORLD = {
    },
    "status": "verified",
    "alignment": {
-    "global_key": "camp-david-accords-1978"
+    "global_key": "camp-david-accords-1978",
+    "also": [
+     "one-earth"
+    ]
    }
   },
   {
@@ -21504,6 +21550,9 @@ window.WORLD = {
    ],
    "emphasis": 4,
    "framing_notes": "Told with quiet national pride — Addis Ababa as the meeting place and Ethiopia as the neutral bridge between the Casablanca and Monrovia blocs — at the close of a pan-African narrative running from the 1945 Manchester Congress through the liberation of the whole continent. The assessment is unusually self-critical for an institutional story ('the failures of the OAU outweighed its successes'), and Haile Selassie, the summit's host and the central figure of Unit 6, is not mentioned by name in this section.",
+   "alignment": {
+    "global_key": "one-earth"
+   },
    "source": {
     "title": "History Student Textbook Grade 10 — Ethiopia: Internal Developments and External Influences 1941-1991, and Africa since 1960 (Units 6-7)",
     "publisher": "Ministry of Education",
@@ -21600,6 +21649,9 @@ window.WORLD = {
    ],
    "emphasis": 4,
    "framing_notes": "One of the few passages the English-language book gives in Amharic with its own literal translation, marking the call's weight. The emperor's death is framed as patriotic sacrifice made costlier by betrayal — Menilek and Tekle-Haymanot 'conspired against the emperor, instead of directly facing the Mahdists' — and Metemma is explicitly paired with Maqdala as 'very good testimonies' of the price of internal division. Mahdist destruction of churches and killing of clergy and laity is stressed in the lead-up.",
+   "alignment": {
+    "global_key": "honored-sacrifice"
+   },
    "source": {
     "title": "History Student Textbook Grade 10 — Social, Economic and Political Developments in Ethiopia, Mid-19th Century to 1941, and the Age of World Wars (Units 3-4)",
     "publisher": "Ministry of Education",
@@ -22422,6 +22474,9 @@ window.WORLD = {
    ],
    "emphasis": 3,
    "framing_notes": "The textbook explicitly labels her story “extremely fascinating” and foregrounds a woman's indigenous agency against European encroachment — admiring language unusual in this otherwise survey-like section. What is stressed: diplomatic skill and military success forcing a treaty on her terms, and that resistance kept the Portuguese pinned to the coast. What is softened: Portuguese consolidation in Angola after her death is not pursued; the story occupies a single warm paragraph within a survey of coastal contacts.",
+   "alignment": {
+    "global_key": "women-rising"
+   },
    "source": {
     "title": "History Student Textbook Grade 11 — Africa and the Outside World (continued) and States, Principalities, Population Movements and Interactions in Ethiopia, 13th to Mid-16th Century (Units 6-7) (pp. 158-194)",
     "publisher": "Ministry of Education, Ethiopia",
@@ -22479,7 +22534,10 @@ window.WORLD = {
    },
    "status": "verified",
    "alignment": {
-    "global_key": "atlantic-slave-trade"
+    "global_key": "atlantic-slave-trade",
+    "also": [
+     "never-again"
+    ]
    }
   },
   {
@@ -26327,6 +26385,9 @@ window.WORLD = {
    ],
    "emphasis": 3,
    "framing_notes": "Taught here as heritage rather than political history: the Christian king's protection of Muslim refugees becomes a charter story for Ethiopian religious tolerance and interfaith coexistence. The book stresses the Prophet's own words calling Habesha a land of justice and the king's refusal of a 'mountain of gold', and claims primacy — Islam welcomed in Ethiopia before most of Mecca itself. The same first-hijra story is taught in Middle Eastern curricula from the refugees' side.",
+   "alignment": {
+    "global_key": "mercy-in-victory"
+   },
    "source": {
     "title": "History Student Textbook Grade 12 — Post-1991 Developments in Ethiopia (end), and Indigenous Knowledge Systems and Heritages of Ethiopia (Units 8-9) (pp. 256-289)",
     "publisher": "Ministry of Education, Ethiopia",
@@ -29265,6 +29326,9 @@ window.WORLD = {
    ],
    "emphasis": 5,
    "framing_notes": "This is the chapter's emotional peak - the only event where more than a million people are named, and the only one where Hugo's utopian republican poetry from Les Châtiments (1853) is quoted at length: 'Ô République universelle, / Tu n'es encore que l'étincelle, / Demain tu seras le soleil !' The transformation of the Panthéon from church to republican temple is taught as a paradigmatic gesture: the Republic absorbs religious architecture into its own symbolic order. The chapter does not hide that the spectacle was contested even by mourners - the abbé Mugnier's eyewitness account calls it 'trop bruyant, trop profane,' with a 'grossier et lourd parfum de foire' - an honest admission that the Republic's sacred-making could read as profane to some. Hugo's request to be transported in the corbillard des pauvres is honoured, giving the sovereign funeral a democratic accent.",
+   "alignment": {
+    "global_key": "word-power"
+   },
    "source": {
     "title": "Histoire 1re (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 6 — La mise en œuvre du projet républicain (pp. 164-184)",
     "publisher": "Lelivrescolaire.fr",
@@ -30749,7 +30813,10 @@ window.WORLD = {
    },
    "status": "verified",
    "alignment": {
-    "global_key": "wwi"
+    "global_key": "wwi",
+    "also": [
+     "honored-sacrifice"
+    ]
    }
   },
   {
@@ -30843,7 +30910,10 @@ window.WORLD = {
    },
    "status": "verified",
    "alignment": {
-    "global_key": "wwi"
+    "global_key": "wwi",
+    "also": [
+     "uprooted"
+    ]
    },
    "about": [
     "TR"
@@ -31870,7 +31940,8 @@ window.WORLD = {
    "status": "verified",
    "alignment": {
     "also": [
-     "ibn-sina-canon"
+     "ibn-sina-canon",
+     "knowledge-quest"
     ]
    },
    "about": [
@@ -33433,6 +33504,9 @@ window.WORLD = {
    ],
    "emphasis": 3,
    "framing_notes": "The Buffon passage is the textbook's clearest dramatisation of science under religious pressure — and notably Buffon bows. The chapter also notes that Linné 'considers species have never changed', with Lamarck and Darwin shown as later correctors, embedding evolutionary thought within an Enlightenment genealogy rather than as a 19th-century rupture. The Jardin du Roi (founded 1635) is taught as the ancestor of the revolutionary Muséum national d'histoire naturelle (founded 1793 under the Convention), connecting Enlightenment science to Revolutionary institution-building; a 'Prolongement numérique' sidebar invites students to consult the Museum's herbarium online.",
+   "alignment": {
+    "global_key": "burning-the-books"
+   },
    "source": {
     "title": "Histoire 2de (2019 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 7 — Les Lumières et le développement des sciences (pp. 208-224)",
     "publisher": "Lelivrescolaire.fr",
@@ -36437,6 +36511,9 @@ window.WORLD = {
    ],
    "emphasis": 5,
    "framing_notes": "The Veil Law is one of the chapter's three explicit 'points de passage' (passage points). The textbook simultaneously quotes the Manifeste des 343 and Anne Sylvestre's 1974 song 'Non, tu n'as pas de nom,' foregrounding women's voices. The 'conviction de femme' passage is a striking rhetorical gesture: a minister addresses a male assembly and grounds her argument in the testimony of women. Notable framing choice: the chapter does not give extended coverage to the Catholic opposition that dominated the public debate — recorded as a framing decision, not adjudicated.",
+   "alignment": {
+    "global_key": "women-rising"
+   },
    "source": {
     "title": "Histoire Terminale (2020 edition, programme 2019 (tronc commun)), Lelivrescolaire.fr — Ch. 8 — La France de 1974 à 1988, un tournant social, politique et culturel (pp. 274-275)",
     "publisher": "Lelivrescolaire.fr",
@@ -36749,7 +36826,10 @@ window.WORLD = {
    },
    "status": "verified",
    "alignment": {
-    "global_key": "rwandan-genocide-1994"
+    "global_key": "rwandan-genocide-1994",
+    "also": [
+     "never-again"
+    ]
    }
   },
   {
@@ -37932,7 +38012,10 @@ window.WORLD = {
    },
    "status": "verified",
    "alignment": {
-    "global_key": "qadesh-peace-treaty"
+    "global_key": "qadesh-peace-treaty",
+    "also": [
+     "one-earth"
+    ]
    },
    "about": [
     "EG"
@@ -39412,7 +39495,10 @@ window.WORLD = {
    },
    "status": "verified",
    "alignment": {
-    "global_key": "library-of-alexandria"
+    "global_key": "library-of-alexandria",
+    "also": [
+     "knowledge-quest"
+    ]
    },
    "about": [
     "EG"
@@ -40703,7 +40789,10 @@ window.WORLD = {
    },
    "status": "verified",
    "alignment": {
-    "global_key": "edict-of-milan"
+    "global_key": "edict-of-milan",
+    "also": [
+     "tolerance"
+    ]
    },
    "about": [
     "GR",
@@ -42317,6 +42406,9 @@ window.WORLD = {
    ],
    "emphasis": 4,
    "framing_notes": "The wound of 1204 — inflicted by fellow Christians of the Fourth Crusade, taught as a political catastrophe in the book's third chapter — is answered here through art: destruction met by resurrection, poverty met by expressiveness. Stressed are the claim to a renaissance parallel to or independent of the West's, and the return to ancient Greek models as the source of the new emotional power. Divergence-watch: Western and Turkish tellings of the Crusades center Jerusalem or the Latin states; the Greek book's crusade memory centers what the Crusaders did to Constantinople.",
+   "alignment": {
+    "global_key": "endurance"
+   },
    "source": {
     "title": "Ιστορία του Μεσαιωνικού και του Νεότερου Κόσμου 565-1815 (Β΄ Γενικού Λυκείου) — 5. Ο Μεσαιωνικός πολιτισμός: Βυζαντινός, δυτικός, βαλκανικός και αραβικός",
     "publisher": "ΙΤΥΕ Διόφαντος",
@@ -43552,6 +43644,9 @@ window.WORLD = {
    ],
    "emphasis": 3,
    "framing_notes": "Folk culture — anonymous, popular, unwritten — is given the crown of the whole period: the demotic song, not learned letters, is 'the highest spiritual creation' of the years of Ottoman rule. The framing leaps into the present tense: these creations remain 'to this day' the main lever of resistance against assimilation by powerful modern cultures, turning a historical observation into a living national claim. Continuity is traced past Byzantium back to ancient Greece, asserting an unbroken people beneath changing rulers.",
+   "alignment": {
+    "global_key": "word-power"
+   },
    "source": {
     "title": "Ιστορία του Μεσαιωνικού και του Νεότερου Κόσμου 565-1815 (Β΄ Γενικού Λυκείου) — 7. Από τη συνθήκη της Βεστφαλίας (1648) έως το συνέδριο της Βιέννης (1815), μέρος Β΄: Το τέλος της Λατινοκρατίας, η παρακμή της Οθωμανικής Αυτοκρατορίας, η πνευματική ζωή και η ελληνική δημιουργία",
     "publisher": "ΙΤΥΕ «Διόφαντος»",
@@ -44481,6 +44576,9 @@ window.WORLD = {
    ],
    "emphasis": 5,
    "framing_notes": "The emotional peak of the chapter, told in graphic detail: 'national calamity' (εθνική συμφορά), 'relentless persecution', a metropolitan who 'found a martyr's death'. Notably, the sidebar sources include a Greek soldier candidly admitting Greek army brutality against Muslim civilians ('we Greeks showed much barbarity'), alongside Turkish documents (Talaat's secret 1914 deportation order, a Turkish officer's testimony on the Merzifon massacres) whose cited book titles use the word 'genocide'. Divergence-watch: the chapter itself prints Atatürk's 1927 speech framing the same war as the Turkish nation rising 'against those who threatened the very existence of Turkey' — the event Turkish textbooks teach as the War of Independence.",
+   "alignment": {
+    "global_key": "uprooted"
+   },
    "source": {
     "title": "Ιστορία του Νεότερου και του Σύγχρονου Κόσμου (από το 1815 έως σήμερα), Γ΄ Γενικού Λυκείου — Κεφ. Γ΄ §§4-6: Το Συνέδριο Ειρήνης των Παρισίων, ο Μικρασιατικός Πόλεμος, η Ρωσική Επανάσταση",
     "publisher": "ΙΤΥΕ «Διόφαντος» / Υπουργείο Παιδείας (Διαδραστικά Σχολικά Βιβλία)",
@@ -45271,7 +45369,10 @@ window.WORLD = {
    "framing_notes": "The Holocaust is taught as a unique crime: the chapter quotes Eleni Arveler at length on why the Shoah is 'unique' — for the first time man denied his fellow man the quality of being human — and on the responsibility of ordinary citizens, ending with Niemöller's 'first they came...' confession; the section on Nuremberg frames it legally as a crime against humanity. Greek responses are carefully recorded on both sides of the ledger: Damaskinos's protest signed by leading intellectual figures, the false identity cards, the railway workers' shock — but also the rabbi's surrender of the community list, reported with the explanation that he probably hoped to appease the Germans, stated rather than condemned. This is the emotional core of the chapter.",
    "alignment": {
     "wikidata": "Q2763",
-    "global_key": "holocaust"
+    "global_key": "holocaust",
+    "also": [
+     "never-again"
+    ]
    },
    "source": {
     "title": "Ιστορία του Νεότερου και του Σύγχρονου Κόσμου (1815–σήμερα), Γ΄ Λυκείου — ΚΕΦΑΛΑΙΟ Ε΄ (μέρος 2): Συμμαχική αντεπίθεση, Ολοκαύτωμα, ο ανταγωνισμός των νικητών και οι συνθήκες ειρήνης",
@@ -45323,6 +45424,9 @@ window.WORLD = {
    ],
    "emphasis": 3,
    "framing_notes": "Presented in a boxed source under the heading 'Zakynthos, the island of the righteous' as 'a unique exception' to the effective German persecutions everywhere else in Greece. The framing is one of civil and ecclesiastical courage — two leaders putting their own lives on the line — but credit is explicitly shared with the local population that hid and fed the Jews. Set beside the fate of Thessaloniki, the story shows what resistance to the deportations could achieve.",
+   "alignment": {
+    "global_key": "justice-cry"
+   },
    "source": {
     "title": "Ιστορία του Νεότερου και του Σύγχρονου Κόσμου (1815–σήμερα), Γ΄ Λυκείου — ΚΕΦΑΛΑΙΟ Ε΄ (μέρος 2): Συμμαχική αντεπίθεση, Ολοκαύτωμα, ο ανταγωνισμός των νικητών και οι συνθήκες ειρήνης",
     "publisher": "Ινστιτούτο Τεχνολογίας Υπολογιστών και Εκδόσεων 'Διόφαντος'",
@@ -48925,6 +49029,9 @@ window.WORLD = {
    "emphasis": 3,
    "framing_notes": "Unusual for the opening of a chapter that will go on to narrate a conqueror's story, this section turns reflexive: it interrogates how we know about the Mongols before saying what they did, naming the biases of hostile city-based chroniclers and tracing how 20th-century Soviet politics itself shaped (and briefly suppressed) the scholarship the chapter relies on. Bartold's persecution is told approvingly, as scholarly integrity outlasting censorship.",
    "themes_proposed": [],
+   "alignment": {
+    "global_key": "burning-the-books"
+   },
    "source": {
     "title": "Themes in World History (NCERT Class XI) (pp. 58-76)",
     "publisher": "NCERT",
@@ -49393,7 +49500,10 @@ window.WORLD = {
    },
    "status": "verified",
    "alignment": {
-    "global_key": "black-death"
+    "global_key": "black-death",
+    "also": [
+     "endurance"
+    ]
    }
   },
   {
@@ -53990,7 +54100,10 @@ window.WORLD = {
    "emphasis": 4,
    "framing_notes": "Like Theme One's archaeology framing, the chapter is taught as method first: epigraphy is both the hero and the suspect. A full closing section ('The Limitations of Inscriptional Evidence', pp. 48–49) stresses that inscriptions record the grand and the unique, never 'the joys and sorrows of daily existence', and always project the commissioner's perspective. The decipherment is credited jointly — European scholars 'aided by Indian pandits'.",
    "alignment": {
-    "wikidata": "Q740234"
+    "wikidata": "Q740234",
+    "also": [
+     "knowledge-quest"
+    ]
    },
    "source": {
     "title": "Themes in Indian History Part I, Theme 2: Kings, Farmers and Towns — Early States and Economies (c. 600 BCE–600 CE) (pp. 28–29, 46–49)",
@@ -54135,7 +54248,10 @@ window.WORLD = {
    "emphasis": 5,
    "framing_notes": "The defining moral story of early India as taught: a conqueror's public remorse, in his own (translated) words. The textbook presents Asoka as 'more powerful and industrious, as also more humble' than rulers with grandiose titles — humility itself as the mark of greatness — while training students not to read the edict at face value (was the repentance also statecraft? why is it absent from Kalinga?). Alignment target: one of history's only royal apologies for victory; few other curricula teach a won war as a wound.",
    "alignment": {
-    "wikidata": "Q714557"
+    "wikidata": "Q714557",
+    "also": [
+     "mercy-in-victory"
+    ]
    },
    "source": {
     "title": "Themes in Indian History Part I, Theme 2: Kings, Farmers and Towns — Early States and Economies (c. 600 BCE–600 CE) (pp. 32, 34, 47–48)",
@@ -54646,7 +54762,10 @@ window.WORLD = {
    "emphasis": 5,
    "framing_notes": "The Buddha is the chapter's central thinker, taught with explicit source-criticism: his life comes from hagiographies written a century later that 'may not always be literally accurate'. Emphasis falls on persuasion over supernatural power, on the social world as a human creation, and on individual agency against caste — framings with a quiet modern-constitutional resonance. Divergence-watch: Japan, Sri Lanka, Thailand and China teach the same man as the root of their own traditions; India teaches him as the export it gave them.",
    "alignment": {
-    "wikidata": "Q9441"
+    "wikidata": "Q9441",
+    "also": [
+     "refusing-gold"
+    ]
    },
    "source": {
     "title": "Themes in Indian History Part I, Theme 4: Thinkers, Beliefs and Buildings (pp. 89–92)",
@@ -55196,7 +55315,10 @@ window.WORLD = {
    "emphasis": 5,
    "framing_notes": "The longest single thread of the chapter. Islam in India is taught through hospitality, music and shared sanctity rather than conquest: the chosen sources show a dargah where 'Muslims and Hindus pay visits in the same spirit' during Diwali, and a shaikh declining a ruler's land grant. One of the five great Chishti dargahs (Baba Farid's at Ajodhan) lies in Pakistan, as does the chapter's closing image, the dargah of Bahauddin Zakariyya at Multan — like Harappa, a sacred geography that no longer shares the nation's outline. Divergence-watch: Pakistani textbooks teach the same sufis primarily as bringers of Islam to South Asia; this chapter teaches them as weavers of a composite culture.",
    "alignment": {
-    "wikidata": "Q137111"
+    "wikidata": "Q137111",
+    "also": [
+     "tolerance"
+    ]
    },
    "source": {
     "title": "Themes in Indian History Part II, Theme 6: Bhakti-Sufi Traditions (pp. 153–160)",
@@ -55246,7 +55368,10 @@ window.WORLD = {
    "emphasis": 5,
    "framing_notes": "One of 'three of the most influential figures of the time' on whom the chapter focuses. Notably taught as a historiographical puzzle — the textbook openly says we may never know which verses are really his, and dismantles the legend linking him to the guru Ramananda as chronologically improbable. The source-box poem makes Kabir scold both communities ('One kills the goat, the other cows. They waste their lives in disputation') — a fifteenth-century voice deployed for twenty-first-century communal harmony.",
    "alignment": {
-    "wikidata": "Q312551"
+    "wikidata": "Q312551",
+    "also": [
+     "word-power"
+    ]
    },
    "source": {
     "title": "Themes in Indian History Part II, Theme 6: Bhakti-Sufi Traditions (pp. 161–163)",
@@ -55344,7 +55469,10 @@ window.WORLD = {
    "emphasis": 3,
    "framing_notes": "Everything official is defied in this telling — husband, in-laws, king, caste — and the textbook underlines that her biography is reconstructed primarily from bhajans attributed to her and transmitted orally for centuries — history carried by the voices of the poor. Where the Rajput princess is elsewhere remembered for honour and sacrifice in war, here a Rajput princess is honoured for walking out of the palace. The discussion prompt asks why she still matters in the twenty-first century.",
    "alignment": {
-    "wikidata": "Q466330"
+    "wikidata": "Q466330",
+    "also": [
+     "women-rising"
+    ]
    },
    "source": {
     "title": "Themes in Indian History Part II, Theme 6: Bhakti-Sufi Traditions (pp. 164–165)",
@@ -56810,7 +56938,10 @@ window.WORLD = {
    "emphasis": 5,
    "framing_notes": "The independence celebration itself is given barely a paragraph; Gandhi's grief and the assassination get the section title 'The Last Heroic Days'. The assassin is named once, identified only as 'a young man' and 'a bigoted Hindu' (in Time's words) — his organisation and ideology are not elaborated. The Congress resolution quoted ('India is a land of many religions and many races, and must remain so... a democratic secular State') is taught as the answer to the two-nation theory. Divergence-watch: Pakistan's textbooks teach August 1947 as fulfilment, not wound; the Partition violence itself is held for the next theme.",
    "alignment": {
-    "wikidata": "Q3350154"
+    "wikidata": "Q3350154",
+    "also": [
+     "honored-sacrifice"
+    ]
    },
    "source": {
     "title": "Themes in Indian History Part III, Theme Eleven: Mahatma Gandhi and the Nationalist Movement (pp. 304–306)",
@@ -57004,6 +57135,9 @@ window.WORLD = {
    ],
    "emphasis": 4,
    "framing_notes": "Unusual national founding story: the official textbook centres the accusers of the nation — caste oppression, tribal dispossession and patriarchy are voiced in first person from the founding floor, including a margin list naming all fifteen women members. The reversal of Ambedkar and Gandhi's old quarrel over separate electorates is taught (after Partition, Ambedkar too dropped the demand). Untouchability's abolition is framed as a beginning, not a solution.",
+   "alignment": {
+    "global_key": "justice-cry"
+   },
    "source": {
     "title": "Themes in Indian History Part III, Theme Twelve: Framing the Constitution (pp. 330–333)",
     "publisher": "NCERT",
@@ -57937,6 +58071,9 @@ window.WORLD = {
    ],
    "emphasis": 4,
    "framing_notes": "Taught with explicit pride as a world-class institution — 'like today's universities,' with a teaching hospital — and as proof of Iranian openness: foreign physicians work beside Iranians, and the Sasanian king shelters philosophers whom Rome cast out. The continuation 'into the first Islamic centuries' quietly bridges ancient and Islamic Iran into one scientific civilization. Date widened from the draft's Anushirvan reign to the Sasanian era, which is what the text itself asserts for the university's origin.",
+   "alignment": {
+    "global_key": "knowledge-quest"
+   },
    "source": {
     "title": "تاریخ (۱) ایران و جهان باستان (پایه دهم) — unit ir-tarikh1-din-zaban-honar (pp. 140-162)",
     "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
@@ -58554,7 +58691,10 @@ window.WORLD = {
    },
    "status": "verified",
    "alignment": {
-    "global_key": "cyrus-takes-babylon"
+    "global_key": "cyrus-takes-babylon",
+    "also": [
+     "mercy-in-victory"
+    ]
    },
    "about": [
     "IR"
@@ -59992,7 +60132,10 @@ window.WORLD = {
    },
    "status": "verified",
    "alignment": {
-    "global_key": "shahnama-firdausi"
+    "global_key": "shahnama-firdausi",
+    "also": [
+     "word-power"
+    ]
    },
    "about": [
     "IR"
@@ -60139,6 +60282,9 @@ window.WORLD = {
    ],
    "emphasis": 3,
    "framing_notes": "Strikingly, the state textbook of Shia Iran condemns a Muslim conqueror's declared jihad as pretext — 'به بهانهٔ' ('on the pretext of') twice in a single sentence — framing sectarian violence against Shia-ruled Ray and the burning of philosophy books as power politics in religious dress. The framing is descriptive, not doctrinal: Mahmud is faulted for false piety and destruction of knowledge, and the same lesson has already noted his failure to honor Ferdowsi. Ellipses in the quote mark small omissions ('شهر را'; 'را، به بهانهٔ وجود کتاب‌های فلسفی،') forced by line-wrap scrambling in the extracted text.",
+   "alignment": {
+    "global_key": "burning-the-books"
+   },
    "source": {
     "title": "تاریخ (۲) از بعثت پیامبر اسلام تا پایان صفویه (پایه یازدهم)، درس ۱۰ (p. 101)",
     "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
@@ -60233,6 +60379,9 @@ window.WORLD = {
    ],
    "emphasis": 4,
    "framing_notes": "Told as a literary anecdote rather than a political-history event, the story lets a poor dervish hold moral authority over the era's most feared conqueror — refusing him twice, then closing with a warning that power itself is conditional and revocable. Timur, cast elsewhere in this unit as a mass killer, is shown here submitting to a moral lesson, softening (without erasing) the era's violence for the reader.",
+   "alignment": {
+    "global_key": "refusing-gold"
+   },
    "source": {
     "title": "تاریخ (۲) از بعثت پیامبر اسلام تا پایان صفویه (پایه یازدهم) — unit ir-tarikh2-ilkhani-teymuri-safavi (p. 127)",
     "publisher": "سازمان پژوهش و برنامه‌ریزی آموزشی، وزارت آموزش و پرورش",
@@ -61879,7 +62028,10 @@ window.WORLD = {
    },
    "status": "verified",
    "alignment": {
-    "global_key": "resource-sovereignty"
+    "global_key": "resource-sovereignty",
+    "also": [
+     "justice-cry"
+    ]
    },
    "about": [
     "IN",
@@ -62196,7 +62348,10 @@ window.WORLD = {
    },
    "status": "verified",
    "alignment": {
-    "global_key": "nakba-1948"
+    "global_key": "nakba-1948",
+    "also": [
+     "uprooted"
+    ]
    }
   },
   {
@@ -62580,7 +62735,10 @@ window.WORLD = {
    "status": "verified",
    "alignment": {
     "global_key": "iran-iraq-war",
-    "wikidata": "Q82664"
+    "wikidata": "Q82664",
+    "also": [
+     "endurance"
+    ]
    },
    "about": [
     "IR"
@@ -62838,7 +62996,10 @@ window.WORLD = {
    "status": "verified",
    "alignment": {
     "global_key": "iranian-constitutional-revolution",
-    "wikidata": "Q4818171"
+    "wikidata": "Q4818171",
+    "also": [
+     "women-rising"
+    ]
    },
    "about": [
     "IR"
@@ -62888,7 +63049,10 @@ window.WORLD = {
    "status": "verified",
    "alignment": {
     "global_key": "iranian-constitutional-revolution",
-    "wikidata": "Q4818171"
+    "wikidata": "Q4818171",
+    "also": [
+     "honored-sacrifice"
+    ]
    },
    "about": [
     "IR"
@@ -64564,6 +64728,9 @@ window.WORLD = {
    ],
    "emphasis": 5,
    "framing_notes": "Assembled from the publisher's syllabus and 編修趣意書 with the preface and poems from public-domain Wikisource transcriptions — the prescribed framing, not a textbook page. The preface serves as the canon's manifesto of poetry's power, and the syllabus builds intertextuality inside the canon: Nakamaro's Kokinshū poem is read against the Tosa Nikki's entry for the twentieth day of the first month, joining two units by one author. The MEXT curriculum standard this course implements defines Japan's 'language culture' as language of high cultural value 'created and inherited through Japan's history' — the preface, which itself asserts that song civilizes gods, warriors, and lovers alike, is in effect the proof-text for that definition.",
+   "alignment": {
+    "global_key": "word-power"
+   },
    "source": {
     "title": "東京書籍『精選言語文化』(言文002-902) 年間指導計画例・編修趣意書 — 古文編5 和歌（古今和歌集）; 本文: Wikisource翻刻 (仮名序・巻一・巻九)",
     "publisher": "東京書籍 (Tokyo Shoseki)",
@@ -64792,6 +64959,9 @@ window.WORLD = {
    ],
    "emphasis": 4,
    "framing_notes": "Register: syllabus prescription (古文編6, January, 3 class hours) plus public-domain text, not textbook pages. The 編修趣意書 frames the Heike as material for thinking about 'a heart that considers others' and 'how human beings live,' and for understanding 'that classical writing has been loved across the ages'; the syllabus goal is to read how characters are drawn through the distinctive style of war tales. The unit's excerpt ends with Tomoe's escape eastward and Tezuka Tarō's death in battle — Yoshinaka's own death belongs to the assigned chapter but is not carried in this excerpt. The war is taught as narrative art and human feeling, not as military history.",
+   "alignment": {
+    "global_key": "women-rising"
+   },
    "source": {
     "title": "東京書籍『精選言語文化』古文編6 軍記物語 (Heike Monogatari; syllabus + 編修趣意書 + PD text)",
     "publisher": "東京書籍",
@@ -65148,7 +65318,8 @@ window.WORLD = {
    "alignment": {
     "global_key": "wwii",
     "also": [
-     "atomic-bombings"
+     "atomic-bombings",
+     "never-again"
     ],
     "wikidata": "Q362"
    },
@@ -69647,6 +69818,9 @@ window.WORLD = {
    ],
    "emphasis": 4,
    "framing_notes": "Source register: an NHK broadcast-course study memo (世界史 第7回, 監修・講師 Sagawa Eiji), a professor's narrative summary for TV viewers, not a textbook page. The unit's stated arc is the long birth of the Chinese empire and of Han-Chinese identity; within it the Qin section is a cautionary miniature — drastic unification, the brutality of 焚書坑儒, popular revolt, collapse in three years — set against the Han's more patient consolidation in the following section. The emphasis is structural (郡県制 imposed too fast breeds rebellion); no softening or ornament such as the Terracotta Army appears.",
+   "alignment": {
+    "global_key": "burning-the-books"
+   },
    "source": {
     "title": "NHK高校講座 世界史 学習メモ (監修: 本村凌二) 第7回「中華帝国の形成」（監修・講師: 佐川英治）",
     "publisher": "NHK",
@@ -69785,6 +69959,9 @@ window.WORLD = {
    ],
    "emphasis": 4,
    "framing_notes": "Source register: broadcast-course study memo (第10回, 監修・講師 Rokutanda Yutaka). The memo singles the project out — '忘れてならないのが' ('what must not be forgotten') — and lets the numbers carry the emotion: 80,000 blocks, 52 million characters, fifteen-plus years, carved 'in the difficult circumstances of wartime.' State-protecting Buddhism here becomes a physical labor of faith, and the closing line — the blocks still preserved at Haeinsa — quietly joins the medieval act to living heritage. Whether the prayer 'worked' against the Mongols is left unsaid.",
+   "alignment": {
+    "global_key": "endurance"
+   },
    "source": {
     "title": "NHK高校講座 世界史 学習メモ (監修: 本村凌二) 第10回「古代・中世の朝鮮半島」（監修・講師: 六反田豊）",
     "publisher": "NHK",
@@ -70024,7 +70201,10 @@ window.WORLD = {
    "emphasis": 5,
    "framing_notes": "A striking inversion of the crusader epic. The broadcast memo (Prof. Ōtsuki) teaches the crusades as a movement that failed its goal and poisoned an existing Muslim-Christian-Jewish coexistence, and reserves its admiration for the one crusade that succeeded — through diplomacy, led by an emperor formed by multicultural Sicily. Compare Turkey's lane, where the Haçlı Seferleri are waves broken against the Islamic world, and European hero-tellings of holy war: here the honored figure is the man who refused to fight. The study questions even ask students to compare multicultural Sicily with the Catholic-uniform West. Broadcast-course register: a professor's narrative voice, not textbook prescription.",
    "alignment": {
-    "global_key": "crusades"
+    "global_key": "crusades",
+    "also": [
+     "tolerance"
+    ]
    },
    "source": {
     "title": "NHK高校講座 世界史 学習メモ (シリーズ監修: 本村凌二、監修・講師: 大月康弘) — 第14回 十字軍の時代",
@@ -70282,6 +70462,9 @@ window.WORLD = {
    "themes_proposed": [],
    "emphasis": 4,
    "framing_notes": "This is the Japanese course's own telling of Japan as invader: Hideyoshi's campaigns are stated flatly as having caused Korea 'enormous damage,' with 'many people taken away to Japan as captives' — and the lesson's emotional weight is then given to the peace that followed, with Japan cast as the eager host who sought the restored relationship and welcomed the Korean embassies for two and a half centuries. Worth setting beside the national-history lane's Sengoku-era telling of the same invasion, and beside how other lanes narrate their own countries' wars abroad — descriptive contrast only. Broadcast-course register (Prof. Rokutanda): a professor's narrative memo whose stated focus for the lesson is 'Confucianism and the envoys.'",
+   "alignment": {
+    "global_key": "one-earth"
+   },
    "source": {
     "title": "NHK高校講座 世界史 学習メモ (シリーズ監修: 本村凌二、監修・講師: 六反田豊) — 第18回 近世の朝鮮王朝",
     "publisher": "NHK",
@@ -70839,7 +71022,10 @@ window.WORLD = {
    },
    "status": "verified",
    "alignment": {
-    "global_key": "trail-of-tears"
+    "global_key": "trail-of-tears",
+    "also": [
+     "uprooted"
+    ]
    }
   },
   {
@@ -72352,6 +72538,9 @@ window.WORLD = {
    ],
    "emphasis": 3,
    "framing_notes": "A contemporary world news item with no Mexico connection, chosen to show that individuals — not only collectivities and institutions — are actors of history; the emphasis falls on youth, courage and the right to education, and on cooperation across the India–Pakistan and Hindu–Muslim divides. The chapter then turns the lesson on the student: we all inherit history and make it, and even small acts can influence the generations to come.",
+   "alignment": {
+    "global_key": "justice-cry"
+   },
    "source": {
     "title": "Historia de México I (Telebachillerato Comunitario, SEP) — Revisas las categorías teórico-metodológicas para el estudio de la Historia / Identificas las escuelas de interpretación histórica / Describes el poblamiento de América",
     "publisher": "SEP",
@@ -73038,6 +73227,9 @@ window.WORLD = {
    ],
    "emphasis": 4,
    "framing_notes": "The earthquake is taught less as catastrophe than as awakening: the key phrase is that society 'stopped waiting for answers from the government and built its own solutions.' It is the seed of the through-line of the entire unit — the organized civil society that the introduction presents as one of the engines of the transition to multiparty rule. Criticism of the government is measured ('slowness'), and the civic-awakening thesis is prudently attributed to 'some authors.' No casualty figures are given.",
+   "alignment": {
+    "global_key": "endurance"
+   },
    "source": {
     "title": "Historia de México II (Telebachillerato Comunitario, SEP) — Analizas los problemas del México contemporáneo aportando posibles soluciones",
     "publisher": "SEP",
@@ -74803,6 +74995,9 @@ window.WORLD = {
    ],
    "emphasis": 3,
    "framing_notes": "The index is taught not as neutral statistics but as a window onto injustice: development gaps are consistently traced back to colonialism and the slave trade, and neoliberal globalization is said to have 'brought greater benefits to some countries than to others'. The unit later drives the point home emotionally with the 'village of 100 people' exercise (6 people — all from the United States — owning 59% of the world's wealth). The index's own methodology is never critiqued.",
+   "alignment": {
+    "global_key": "one-earth"
+   },
    "source": {
     "title": "Historia Universal Contemporánea (Telebachillerato Comunitario, SEP) — Reflexionas acerca de los procesos históricos actuales en el entorno mundial (II)",
     "publisher": "SEP",
@@ -75164,7 +75359,10 @@ window.WORLD = {
    "framing_notes": "The war itself is compressed — Guernica, foreign meddling, Franco's totalitarian victory — while Mexico's asylum is told with visible pride and in the first person ('Nuestro país abrió sus puertas'); the follow-up activity even sends students to historical novels about the Falange era. Cárdenas's welcome, the Mexique children and the Casa de España→Colegio de México lineage make this the bloque's one moment where Mexico steps into world history as a protagonist, and a generous one.",
    "alignment": {
     "wikidata": "Q10859",
-    "global_key": "spanish-civil-war"
+    "global_key": "spanish-civil-war",
+    "also": [
+     "mercy-in-victory"
+    ]
    },
    "source": {
     "title": "Historia Universal Contemporánea (Telebachillerato Comunitario, SEP) — Comprendes el movimiento de la Revolución Rusa y de los gobiernos totalitarios en el devenir mundial / Analizas la crisis económica de 1929 y la trascendencia de la Segunda Guerra Mundial (I)",
@@ -76705,6 +76903,9 @@ window.WORLD = {
    ],
    "emphasis": 3,
    "framing_notes": "The moral is explicit and celebratory: Midas gives up all the gold in his kingdom in exchange for embracing his daughter and smelling her roses — the renunciation of wealth as the path to happiness (refusing-gold). The final reflection makes it personal: if you could ask for one wish, what would it be, and what negative consequences would it have? The Greek tale is used without historical placement, as material for narrative analysis.",
+   "alignment": {
+    "global_key": "refusing-gold"
+   },
    "source": {
     "title": "Literatura I (Telebachillerato Comunitario, SEP) — Bloque II: Reconoces el género narrativo",
     "publisher": "SEP",
@@ -77251,6 +77452,9 @@ window.WORLD = {
    ],
    "emphasis": 2,
    "framing_notes": "Told as a wonder-story of a self-taught girl genius — the detail that she had to eavesdrop to learn Latin is presented as charming precocity, without comment on why the lessons were for others; the barriers she faced as a woman in New Spain are left implicit. In the body of the unit her poetry serves a purely technical purpose (the model retruécano), so her intellect enters the classroom twice: as anecdote and as craft.",
+   "alignment": {
+    "global_key": "knowledge-quest"
+   },
    "source": {
     "title": "Literatura II (Telebachillerato Comunitario, SEP) — Analizas e interpretas el género lírico / Reconoces y analizas el género dramático (I)",
     "publisher": "SEP",
@@ -77908,6 +78112,9 @@ window.WORLD = {
    ],
    "emphasis": 4,
    "framing_notes": "Nezahualcóyotl is the only pre-Hispanic figure given both a personal biography and a full poem in the chapter; his political authority and poetic gift are presented together, making him a singular indigenous 'author' in a section that otherwise treats indigenous production collectively.",
+   "alignment": {
+    "global_key": "word-power"
+   },
    "source": {
     "title": "Literatura II (Telebachillerato Comunitario, SEP) — Reconoces el género lírico (pp. x-y)",
     "publisher": "SEP / Conaliteg",
@@ -77998,6 +78205,9 @@ window.WORLD = {
    ],
    "emphasis": 3,
    "framing_notes": "Sor Juana is the only woman named in the historical survey of literary movements and the only colonial Mexican included; her presence quietly corrects an otherwise Iberocentric Baroque list. The textbook offers no explicit commentary on gender or coloniality — it lets the chosen fragment, her accusation against 'hombres necios', do that work itself, and invites the student to read the complete poem.",
+   "alignment": {
+    "global_key": "women-rising"
+   },
    "source": {
     "title": "Literatura II (Telebachillerato Comunitario, SEP) — Reconoces el género lírico (pp. x-y)",
     "publisher": "SEP / Conaliteg",
@@ -78092,6 +78302,9 @@ window.WORLD = {
    ],
    "emphasis": 4,
    "framing_notes": "Stress: the desolation of the defeated — the emotional weight lies entirely with the enslaved women's lament, never with the Greek victors. The fragment is assigned as a structure-identification exercise, yet it is the rawest text in the unit. Omitted: any historical context for Euripides or the play's own wartime moment. Unique: a foreign classic taught as universal patrimony, without explicit Mexicanization.",
+   "alignment": {
+    "global_key": "uprooted"
+   },
    "source": {
     "title": "Literatura II (Telebachillerato Comunitario, SEP) — Analizas las características de la tragedia",
     "publisher": "SEP-Conaliteg",
@@ -78991,6 +79204,9 @@ window.WORLD = {
    ],
    "emphasis": 5,
    "framing_notes": "The manifesto is quoted at length, letting Catherine's own reasoning carry the argument: it acknowledges that Russia itself had made the Crimean Tatars formally independent in 1774, then argues this independence had proven unworkable and costly, and cites an Ottoman officer's beheading of a khan's envoy in Taman as final proof of continued Ottoman interference — the annexation is framed as a reluctant last resort, not a land grab. It promises the population equal rights and freedom of worship. This specific article does not narrate the 1781-82 Tatar uprising against Khan Shahin-Girey that preceded annexation (a companion article in the same unit covers it, see ru-crimea-slave-trade-ended); read alone, it presents 1783 as resolving Ottoman interference rather than an internal revolt. Most notably, the chapter draws an explicit, unhedged line from 1783 to the present: it states that the 2014 Crimean referendum 'continued the events of those days, confirming the historical belonging of the peninsula to Russia,' and notes that 19 April is now an official commemorative date for 'the acceptance of Crimea, Taman, and Kuban into the Russian Empire' — the state's own continuity claim between the two annexations, recorded here exactly as taught. Companion-article note: a second, separately-sourced portal article on the same 1783 manifesto (ru-crimea-annexation-manifesto-1783, «Присоединение к России Крыма», from the foreign-policy south/east section) is kept as its own record rather than merged here — it contributes distinct material this article omits: the deposed khan Devlet-Giray's revolt, Potemkin's populate-and-build mandate, and the abandoned 'Greek Project' to seat Catherine's grandson Constantine on a revived Byzantine throne.",
+   "alignment": {
+    "global_key": "tolerance"
+   },
    "source": {
     "title": "День принятия Крыма в состав России (3 min read)",
     "publisher": "История.РФ / Российское военно-историческое общество",
@@ -79096,7 +79312,8 @@ window.WORLD = {
    },
    "alignment": {
     "also": [
-     "russian-revolution"
+     "russian-revolution",
+     "uprooted"
     ]
    },
    "status": "verified"
@@ -85488,6 +85705,9 @@ window.WORLD = {
    ],
    "emphasis": 5,
    "framing_notes": "The human peak of the Shipka article. The salt-in-the-porridge joke (from Botkin's letters to the front) is the chapter's most human moment. The article uses the slightly misspelled 'Шпкинское сидение' in one heading, then 'Шипкинское сидение' later — a print slip worth noting. Audit note: Pirogov and Sklifosovsky (named only in the companion Plevna article, covered there by ru-plevna-moscow-chapel-1887) have been removed from actors — this article's own text names only Botkin, whose letter supplies this event's quote.",
+   "alignment": {
+    "global_key": "endurance"
+   },
    "source": {
     "title": "Оборона Шипки",
     "publisher": "history.ru (НИИ (военной истории) Военной академии Генштаба ВС РФ)",
@@ -86373,6 +86593,9 @@ window.WORLD = {
    ],
    "emphasis": 4,
    "framing_notes": "The chapter presents the publication as a brief opening 'within the rigid framework' of Khrushchev-era literature — a personal-pressure decision, not a policy turn. The closing image (a secret 1970s instruction to destroy all editions in libraries) is left for the reader to weigh against the earlier celebration; the contradiction between publication and destruction is the chapter's quiet emphasis. (Audit note: dropped the drafter's `critical-eye` tag — that key is for teaching students to question sources/historiography, not for a censored novella's own subject matter; no existing vocabulary key cleanly names 'a door opened then quietly shut', proposed as `narrow-opening`.)",
+   "alignment": {
+    "global_key": "burning-the-books"
+   },
    "source": {
     "title": "Зигзаги культурной политики Хрущёва — Посещение Н.С. Хрущевым выставки художников-авангардистов в Манеже",
     "publisher": "history.ru (Российское военно-историческое общество)",
@@ -86696,6 +86919,9 @@ window.WORLD = {
    ],
    "emphasis": 4,
    "framing_notes": "Taught as the moment the USSR 'opened itself to the world': jeans, rock'n'roll and badminton enter through foreign guests. The festival is framed as a generational opening for Soviet youth, who 'expanded their idea of the world and understood themselves as an important part of it.' A future cross-country alignment target — youth festivals in other socialist countries' textbooks.",
+   "alignment": {
+    "global_key": "one-earth"
+   },
    "source": {
     "title": "Революция благосостояния. Перемены в повседневной жизни 1953–1964 гг.",
     "publisher": "history.ru (Российское военно-историческое общество)",
@@ -87496,6 +87722,9 @@ window.WORLD = {
    ],
    "emphasis": 5,
    "framing_notes": "This is the chapter's image of Kievan Rus as a peer of Constantinople — Kiev is called «Мать городов русских» ('Mother of Russian cities') and presented as a European capital in its own right. The dynastic marriages (daughters to the kings of Norway, Hungary and France; granddaughter Eupraxia to Holy Roman Emperor Henry IV) are taught as the visible proof of this European standing. The knowledge-quest spirit is unusually explicit — the chapter treats book-reading as a sacred, world-sustaining act. The chronicler's verdict is quoted: 'The Christian faith began to flourish and spread.'",
+   "alignment": {
+    "global_key": "knowledge-quest"
+   },
    "source": {
     "title": "Расцвет Руси при Ярославе Мудром — article «Мудрейший из князей»",
     "publisher": "История.РФ / Российское военно-историческое общество (RVIO)",
@@ -87815,6 +88044,9 @@ window.WORLD = {
    ],
    "emphasis": 5,
    "framing_notes": "The chapter emphasizes the workers' peaceful intentions and the government's violent response. It includes multiple sources: the workers' petition, a police report, and the finance minister's report. The casualty numbers are debated later in the chapter. The event is taught as a turning point that led to the revolution.",
+   "alignment": {
+    "global_key": "justice-cry"
+   },
    "source": {
     "title": "Core supplement: Первая российская революция и политические реформы 1905-1907 гг.",
     "publisher": "История.РФ / Российское военно-историческое общество (RVIO)",
@@ -88699,6 +88931,9 @@ window.WORLD = {
    ],
    "emphasis": 5,
    "framing_notes": "This is the chapter's emotional peak. The textbook prints the entire waltz — unusual for a history article — and explicitly calls it the best monument to the war's heroes. It teaches the waltz as both verse-memorial (word-power) and music-as-soul (art-soul) to the dead: the chapter's own way of saying 'never forget.' The Moksha regiment is named, but the textbook does not dwell on who its soldiers were beyond that; the verse speaks of 'Rus' and the 'Fatherland' as the unifying frame.",
+   "alignment": {
+    "global_key": "word-power"
+   },
    "source": {
     "title": "History of Russia: 19th – early 20th centuries — the Russo-Japanese War article",
     "publisher": "История.РФ / Российское военно-историческое общество (RVIO)",
@@ -94951,7 +95186,10 @@ window.WORLD = {
    },
    "status": "verified",
    "alignment": {
-    "global_key": "time-of-troubles"
+    "global_key": "time-of-troubles",
+    "also": [
+     "honored-sacrifice"
+    ]
    }
   },
   {
@@ -99610,7 +99848,8 @@ window.WORLD = {
    "alignment": {
     "global_key": "atomic-bombings",
     "also": [
-     "wwii"
+     "wwii",
+     "never-again"
     ]
    },
    "about": [
@@ -102106,7 +102345,10 @@ window.WORLD = {
    "emphasis": 5,
    "framing_notes": "The chapter's emotional peak and the strongest 'unity of front and rear' case it offers. The women came from across the USSR and the curriculum explicitly told them that 'girls look at war somewhat romantically' and had to be brought to a 'proper realistic idea of war'. The memoir material (reveille at five, wet foot-cloths dried on the bunks overnight, seventy-kilometre graduation march) carries an unusually large share of the chapter's first-person voice, in contrast with the academic register of the mobilisation article. Two posthumous Heroes and 185 dead of 1,885 graduates are stated without rhetorical garnish. The nickname 'steklyshki' (literally 'little pieces of glass', for the lenses of the sniper's scope) is presented as a term of protective comradeship rather than diminishment.",
    "alignment": {
-    "global_key": "wwii"
+    "global_key": "wwii",
+    "also": [
+     "women-rising"
+    ]
    },
    "source": {
     "title": "The Great Patriotic War: Invasion to the Turning Point, 1941–1943 — § edinstvo fronta i tyla, article '«Стеклышки»'",
@@ -105452,6 +105694,9 @@ window.WORLD = {
    ],
    "emphasis": 5,
    "framing_notes": "The textbook frames Pavlov's refusal as morally pure: a single principled gesture that triggers broader provision for scientists. What is omitted: the ration itself is described only in commodities, never against a starvation baseline, and the 'non-labor elements' card deprivation is named only for Petrograd scientists, not characterized further. The episode is taught as a parable — the loyal dissident whose dignity improves the system.",
+   "alignment": {
+    "global_key": "refusing-gold"
+   },
    "source": {
     "title": "Soviet Culture, Society, and the Approach of War, 1930s: 'Akademik Pavlov: lyubimyi antisovetchik Sovetskoi vlasti'",
     "publisher": "history.ru / Российское военно-историческое общество (RVIO)",
@@ -105971,7 +106216,10 @@ window.WORLD = {
    },
    "status": "verified",
    "alignment": {
-    "global_key": "wwii"
+    "global_key": "wwii",
+    "also": [
+     "mercy-in-victory"
+    ]
    }
   },
   {
@@ -113999,6 +114247,9 @@ window.WORLD = {
    ],
    "emphasis": 4,
    "framing_notes": "The chapter's emotional peak — a young woman whose personal adversity (hereditary neuropathy, wheelchair from age 13) meets a national first. The framing emphasises disciplined preparation (11 weekly sessions, high-altitude training in Kunming), generational rooting (joining her elder brothers' swimming lessons), and a cascade of official recognition from the cash-prize scheme through the Meritorious Service Medal to the 2010 Singapore Youth Award. Notable softening: the disability is described but the Paralympic category (S3) is left unexplained for a non-specialist reader. The chapter treats Yip as both an individual hero and the face of a milestone the chapter is content to name.",
+   "alignment": {
+    "global_key": "women-rising"
+   },
    "source": {
     "title": "Into the 2010s: President Tony Tan's election, the Singapore University of Technology and Design, urban farming (web articles, no pagination)",
     "publisher": "National Library Board, Singapore",
@@ -117397,6 +117648,9 @@ window.WORLD = {
    ],
    "emphasis": 5,
    "framing_notes": "Structurally the chapter highlights three discrete legacies, and unusually the third — Grotius's treatise — is presented as the most enduring. The financial figure (three million guilders = double VOC capital) frames the commercial scale; the Johorean embassy to Europe led by Megat Mansur (1606) frames the diplomatic opening with the Johor sultanate; the Grotius commission frames the legal-intellectual inheritance. The chapter does not engage the pirate-vs-privateer controversy head-on; Grotius's treatise is presented less as a controversy than as a gift to the world. Notably soft-pedalled: most of the Johorean embassy members — 'some of his men did not survive the voyage to Europe' — died en route, an outcome the article gestures at without dwelling on. The chapter's emotional peak: the pirate incident off a then-unremembered strait becomes the founding text of international law.",
+   "alignment": {
+    "global_key": "one-earth"
+   },
    "source": {
     "title": "The Santa Catarina incident",
     "publisher": "National Library Board, Singapore",
@@ -118571,6 +118825,9 @@ window.WORLD = {
    ],
    "emphasis": 4,
    "framing_notes": "HistorySG presents Yusof Ishak as a continuity figure: journalist and PSC chairman who became head of state in 1959, and then became the first President of the Republic of Singapore in 1965. The article's pride object is his role in multicultural bridge-building during the 1964 riots — the same communal violence the Maria Hertogh article documents. The constitutional mechanics of the office (appointed by the Queen, no personal discretion) are explained before his personal story.",
+   "alignment": {
+    "global_key": "tolerance"
+   },
    "source": {
     "title": "Postwar Reconstruction (1945–1948): the British Military Administration's aftermath, social welfare, the Federation of Malaya — 'Yusof Ishak is sworn in as Yang di-Pertuan Negara'",
     "publisher": "National Library Board, Singapore",
@@ -119318,6 +119575,9 @@ window.WORLD = {
    ],
    "emphasis": 5,
    "framing_notes": "The rally is the emotional peak of the merger-era period — a present-day mass mobilisation anchored in the wartime Sook Ching massacres. The chapter stresses cross-ethnic solidarity (Malay, Indian, Eurasian co-signatories alongside Chinese organisers), Lee's personal stake, and the unusual government willingness to risk Japanese investment. The settlement's eventual arrival in October 1966 — after Singapore had already separated — quietly redistributes the 'debt' from a Singapore within Malaysia to a sovereign Singapore, with Tokyo's offer split evenly between grant and loan rather than the unconditional compensation originally demanded.",
+   "alignment": {
+    "global_key": "never-again"
+   },
    "source": {
     "title": "Road to Merger, Minor Events (1962-1964) — 'Blood debt' rally is held at City Hall",
     "publisher": "National Library Board, Singapore (HistorySG)",
@@ -123084,7 +123344,10 @@ window.WORLD = {
    },
    "status": "verified",
    "alignment": {
-    "global_key": "yugoslav-wars"
+    "global_key": "yugoslav-wars",
+    "also": [
+     "never-again"
+    ]
    },
    "about": [
     "TR"
@@ -123271,6 +123534,9 @@ window.WORLD = {
    ],
    "emphasis": 3,
    "framing_notes": "Divergence-watch with Greece: the Greek lyceum textbook teaches the same 1930 rapprochement warmly as part of Venizelos's diplomatic recovery, quoting the same correspondence — here the lead-up is told from the Turkish side, with the établi claim framed as a Greek manoeuvre and the Patriarchate dispute as a defense of internal sovereignty. The population exchange itself is treated as a legal-diplomatic problem; the uprooting of the exchanged populations, central to Greek memory, is not described. The friendship is crowned with Venizelos's 1934 Nobel nomination of Atatürk, fitting the unit's 'peace at home, peace in the world' motto.",
+   "alignment": {
+    "global_key": "one-earth"
+   },
    "source": {
     "title": "T.C. İnkılap Tarihi ve Atatürkçülük 12 (MEB Ortaöğretim Ders Kitabı) — Atatürkçülük ve Türk İnkılabı (III) / İki Savaş Arasındaki Dönemde Türkiye ve Dünya",
     "publisher": "MEB (Ministry of National Education)",
@@ -125927,6 +126193,9 @@ window.WORLD = {
    ],
    "emphasis": 4,
    "framing_notes": "Religious tolerance and legal protection of non-Muslims are stressed as a defining Ottoman value, evidenced with two full primary texts (the Bosnian Franciscan ferman and the Galata ahitname) and grounded in Islamic law (zimmet akdi). Softened or omitted: restrictions on zimmis appear only matter-of-factly elsewhere in the unit (church bells forbidden, dress and color codes, exclusion from military classes), and the cizye is framed as a fair exchange for protection. Divergence-watch (descriptive): the same post-1453 arrangement — Patriarch Gennadios as head of the Orthodox community — is taught in the Greek lane inside a narrative of conquest and loss (cf. fall-of-constantinople in the Greek extraction), while here it anchors a story of centuries of peaceful coexistence.",
+   "alignment": {
+    "global_key": "tolerance"
+   },
    "source": {
     "title": "Tarih 10 (MEB Ortaöğretim Ders Kitabı) — Sultan ve Osmanlı Merkez Teşkilatı (II) / Klasik Çağ'da Osmanlı Toplum Düzeni (pp. 152-153)",
     "publisher": "Millî Eğitim Bakanlığı",
@@ -128000,7 +128269,10 @@ window.WORLD = {
    },
    "status": "verified",
    "alignment": {
-    "global_key": "balkan-wars"
+    "global_key": "balkan-wars",
+    "also": [
+     "uprooted"
+    ]
    },
    "about": [
     "GR",
@@ -128403,7 +128675,10 @@ window.WORLD = {
    },
    "status": "verified",
    "alignment": {
-    "global_key": "rise-of-islam"
+    "global_key": "rise-of-islam",
+    "also": [
+     "refusing-gold"
+    ]
    },
    "about": [
     "TR"
@@ -128536,6 +128811,9 @@ window.WORLD = {
    ],
    "emphasis": 4,
    "framing_notes": "The textbook foregrounds Anatolia — Göbeklitepe with Çatalhöyük and Çayönü — as the stage of humanity's earliest settled life and earliest known religious architecture, stressing the UNESCO listing and, nearby, the claim that Anatolia is the homeland of grain. The discovery is presented confidently as data that change the history of civilization; pride in the deep Anatolian past is the dominant register.",
+   "alignment": {
+    "global_key": "knowledge-quest"
+   },
    "source": {
     "title": "Tarih 9 (MEB Ortaöğretim Ders Kitabı) — Tarih ve Zaman / İnsanlığın İlk Dönemleri (I) (pp. 58-59)",
     "publisher": "MEB",
@@ -128794,6 +129072,9 @@ window.WORLD = {
    ],
    "emphasis": 5,
    "framing_notes": "The inscriptions are read almost as a proto-constitutional charter: the unit stresses the separation of kurultay (legislative) and ayukı (executive), the binding force of law on the ruler, and the political voice of hatuns. The 'cihan hâkimiyeti' (world-dominion) ideal granted by Tanrı is presented affirmatively as Turkish state philosophy aimed at order and justice rather than as conquest ideology, and the eternity of the Turkish nation is the section's emotional keynote — addressed as much to today's students as to the Oghuz beys.",
+   "alignment": {
+    "global_key": "word-power"
+   },
    "source": {
     "title": "Tarih 9 (MEB Ortaöğretim Ders Kitabı) — İlk ve Orta Çağlarda Türk Dünyası (II) / İslam Medeniyetinin Doğuşu (I)",
     "publisher": "MEB",
@@ -129250,6 +129531,9 @@ window.WORLD = {
    ],
    "emphasis": 4,
    "framing_notes": "Emphasizes intellectual achievement (calendar, writing, mathematics) and an environmental cause for decline rather than conquest. The Landa codex-burning is framed as a tragic and specific loss of knowledge — the one moment in this passage where the text's tone tips toward loss rather than admiration.",
+   "alignment": {
+    "global_key": "burning-the-books"
+   },
    "source": {
     "title": "U.S. History (OpenStax) (pp. 10–11)",
     "publisher": "OpenStax, Rice University",
@@ -133832,7 +134116,10 @@ window.WORLD = {
    },
    "status": "verified",
    "alignment": {
-    "global_key": "mexican-american-war"
+    "global_key": "mexican-american-war",
+    "also": [
+     "honored-sacrifice"
+    ]
    },
    "about": [
     "MX"
@@ -134093,6 +134380,9 @@ window.WORLD = {
    ],
    "emphasis": 5,
    "framing_notes": "The chapter emphasizes the horror of family separation and the commodification of human beings, using Northup's first-hand account to evoke emotional response. The term 'second middle passage' draws a parallel to the Atlantic slave trade.",
+   "alignment": {
+    "global_key": "uprooted"
+   },
    "source": {
     "title": "U.S. History (OpenStax) (pp. 303-316)",
     "publisher": "OpenStax / Rice University",
@@ -134178,6 +134468,9 @@ window.WORLD = {
    ],
    "emphasis": 4,
    "framing_notes": "The chapter presents this as the first of 'at least two major slave uprisings' in the antebellum South, explicitly inspired by Haiti's example. The state's exemplary, public brutality in response (mutilation, beheading, heads on pikes) is reported without euphemism. Nat Turner's 1831 rebellion, introduced in the same breath here, receives its own fuller treatment — including his own words from the Confessions — in Chapter 13 (see us-nat-turner-rebellion).",
+   "alignment": {
+    "global_key": "justice-cry"
+   },
    "source": {
     "title": "U.S. History (OpenStax) (pp. 303-316)",
     "publisher": "OpenStax / Rice University",
@@ -156383,6 +156676,9 @@ window.WORLD = {
    ],
    "emphasis": 5,
    "framing_notes": "The US textbook presents the yassa as a remarkable achievement for its time — a code promoting order while explicitly protecting all religions — but does not let that praise stand uncomplicated: it names outright that the yassa 'codified the potential for sexual assault within households' by how narrowly it defined adultery, a rare instance of the chapter pairing an institution's progressive reputation with its plain cost to women.",
+   "alignment": {
+    "global_key": "tolerance"
+   },
    "source": {
     "title": "World History Volume 1 (OpenStax) (pp. 590-597)",
     "publisher": "OpenStax / Rice University",
@@ -159377,6 +159673,9 @@ window.WORLD = {
    ],
    "emphasis": 4,
    "framing_notes": "The US textbook frames Zheng He's voyages as diplomacy and display rather than conquest or colonization — gifts given, tribute received, no territory claimed. Cross-reference: this book's world-history volume 2 also teaches Zheng He (data/drafts/us/us-wh2-02-pt1-exchange-in-east-asia-and-the-indian-ocean, audited separately, distinct id) — two tellings within the same US lane, allowed under this project's intra-lane rule since they are different books. China's own textbooks teach the SAME voyages from the giving side with real ambivalence the US book does not carry: China's cn-gangyao-shang-u4-ming-qing.json is candid the voyages were 'a projection of prestige rather than commerce' abandoned once costs became clear, and cn-gangyao-xia-u3-zhengti-shijie.json's cn-zheng-he-voyages-liang-qichao event quotes reformer Liang Qichao's lament that 'after Columbus, there arose countless Columbuses... but after Zheng He, there was never a second Zheng He' — a self-critical historiographical question this US telling, which simply reports the voyages as evidence of Ming wealth and reach, never raises. No shared alignment key is assigned: 'zheng-he-voyages' is a standing candidate in this corpus (proposed by the China-lane audit, evidenced there by CN x3, ET, and JP; now a fifth and sixth country with this US event and its wh2-02 sibling) but is not yet in data/global-events.json's registered key list — see CONSOLIDATION-LEDGER.",
+   "alignment": {
+    "global_key": "one-earth"
+   },
    "source": {
     "title": "World History Volume 1 (OpenStax) (pp. 720-732)",
     "publisher": "OpenStax / Rice University",
@@ -163742,6 +164041,9 @@ window.WORLD = {
    ],
    "emphasis": 4,
    "framing_notes": "This passage was entirely absent from the original draft, whose five events were dominated by the trade's mechanics and horror — restored here as a deliberate, textbook-weighted counterweight the chapter itself provides: a full paragraph on culture-building and a full paragraph on active resistance, immediately following its most devastating material (the Zong massacre and the economics of sugar's brutality).",
+   "alignment": {
+    "global_key": "endurance"
+   },
    "source": {
     "title": "World History, Volume 2: from 1400 (OpenStax) (Ch. 5 Pt. 3, pp. 180-204)",
     "publisher": "OpenStax / Rice University",
@@ -167501,6 +167803,9 @@ window.WORLD = {
    ],
    "emphasis": 3,
    "framing_notes": "This is a 'IN THEIR OWN WORDS' primary-source box, one of only two African voices quoted directly in this unit. The chapter frames Moshoeshoe's restraint — winning the war, then choosing not to press it, then later trading full independence for British protection over continued Boer raids — as a form of leadership distinct from the era's more familiar stories of last-stand defeat or outright resistance; no existing theme in the vocabulary quite captures a leader who wins a battle and deliberately declines to escalate.",
+   "alignment": {
+    "global_key": "mercy-in-victory"
+   },
    "source": {
     "title": "World History, Volume 2: from 1400 (OpenStax) (pp. 368–380)",
     "publisher": "OpenStax, Rice University",
@@ -169509,7 +169814,8 @@ window.WORLD = {
    "status": "verified",
    "alignment": {
     "also": [
-     "wwi"
+     "wwi",
+     "never-again"
     ],
     "global_key": "armenian-genocide-1915"
    },
@@ -170845,7 +171151,8 @@ window.WORLD = {
    "status": "verified",
    "alignment": {
     "also": [
-     "wwi"
+     "wwi",
+     "word-power"
     ]
    }
   },
@@ -175271,7 +175578,7 @@ window.WORLD = {
    "key": "honored-sacrifice",
    "kind": "spirit",
    "title": "Honored death in obedience to duty",
-   "note": "Thermopylae (GR, 480 BCE) · Socrates and the hemlock (GR, 399 BCE) · the 47 rōnin (JP, 1703) · the Niños Héroes (MX, 1847). Three continents, twenty-two centuries, one lesson: there are things worth more than living."
+   "note": "Thermopylae (GR, 480 BCE) · the standard-bearers of Mu'tah, taking up the banner as each fell (EG, 629) · Wen Tianxiang's execution rather than surrender (CN, 1283) · Ivan Susanin dying under torture rather than betray the tsar (RU, 1613) · cadet Juan Escutia's flag-wrapped leap, a Mexican legend kept alive in an American textbook (US, 1847) · Yohannes IV falling at Metemma (ET, 1889) · Sheikh Nouri choosing the gallows over foreign refuge (IR, 1909) · Çanakkale (TR, 1915) · the Unknown Soldier under the Arc de Triomphe (FR, 1920) · Gandhi, shot for preaching unity (IN, 1948). Ten lands, twenty-five centuries, one lesson taught again and again: there are things worth more than living."
   },
   {
    "key": "national-liberation",
@@ -176152,6 +176459,78 @@ window.WORLD = {
    "wikidata": "Q1932",
    "title": "The Space Race",
    "note": "The US teaches the Moon; Russia teaches everything before it — Sputnik's beep, Laika's one-way ride, Gagarin's 108 minutes, Leonov's walk, and a lunar rover found again by satellite forty years on. Each book lingers where it won."
+  },
+  {
+   "key": "women-rising",
+   "kind": "spirit",
+   "title": "She led where she was told to follow",
+   "note": "Sitt al-Mulk and Umm al-Mustansir's titles no Fatimid woman had held before them (EG, 996) · Tomoe Gozen's last charge (JP, 1184) · Mirabai's defiance of the Rana (IN, 16th c.) · Sor Juana's redondillas against 'foolish men' (MX, 17th c.) · an Angolan queen's forty-year war, called 'fascinating' from Ethiopia (ET, 1620s) · Iranian women marching on their own parliament (IR, 1905–07) · China's 'dawn of women's rights after five thousand years' (CN, 1910s) · the world's first Women's Sniper School (RU, 1943) · a minister's apology to an all-male chamber, then her law (FR, 1975) · Yip Pin Xiu's first Paralympic gold (SG, 2008). Ten lanes, a thousand years, one lesson: every door shut on her, she opened — and made the book say her name."
+  },
+  {
+   "key": "mercy-in-victory",
+   "kind": "spirit",
+   "title": "Power that spares instead of crushes",
+   "note": "Cyrus sparing Babylon and its gods (IR, 539 BCE) · Ashoka counting his own war dead before turning to Dhamma (IN, c. 260 BCE) · the Negus sheltering Muhammad's first refugees (ET, 615) · Mecca's conquerors answering total victory with three words, 'Go, you are free' (EG, 630) · Moshoeshoe holding his warriors back from the beaten Boers (US, 1858) · Mexico's school-in-exile for Spain's refugee children (MX, 1937) · the Soviet creed that a defeated soldier is no longer an enemy (RU, postwar). Seven civilizations, twenty-five centuries, one lesson: power is measured by what it refuses to do to those it has already beaten."
+  },
+  {
+   "key": "tolerance",
+   "kind": "spirit",
+   "title": "Power that let the different stay different",
+   "note": "Constantine's edict granting every faith equal standing (GR, 313) · Caliph Umar declining to pray inside the Holy Sepulchre, lest his example turn it into a mosque (EG, 636) · the Yasa outlawing religious discrimination (US, 13th c.) · Frederick II winning Jerusalem by negotiation, schooled in many-tongued Sicily (JP, 1229) · the Chishti shrines where Muslims and Hindus pray side by side (IN, 12th–18th c.) · Mehmed II taking Bosnia's friars under his own protection (TR, 15th c.) · Catherine's promise to guard Crimea's temples and faith (RU, 1783) · Yusof Ishak, a new nation's first head of state chosen across ethnic lines (SG, 1959). Eight lanes, seventeen centuries, one lesson: the powerful who could take everything chose to let the different stay different."
+  },
+  {
+   "key": "refusing-gold",
+   "kind": "spirit",
+   "title": "Refusing the gold, keeping the truth",
+   "note": "Midas and the golden touch (MX, legendary) · Siddhartha walking out of his own palace (IN, c. 5th c. BCE) · the key returned at the conquest of Mecca (TR, 630) · Umar's rebuke of a governor's gift (EG, 7th c.) · the dervish who told Timur the truth (IR, late 14th c.) · Pavlov's refused ration (RU, 1921). Six civilizations, twenty-five centuries, one lesson: the truly wise hand back the gold and keep the truth."
+  },
+  {
+   "key": "word-power",
+   "kind": "spirit",
+   "title": "The poem that carries a people's soul",
+   "note": "The Orhun stones addressing 'the Turkish people' in their own stone script (TR, 732) · Tang poetry so loved that 'not a mouth... did not recite them' (CN, 8th c.) · the Kokin Wakashū's claim that song can 'move heaven and earth' (JP, 905) · Ferdowsi's thirty years spent bringing Persia 'back to life' in Persian verse (IR, 10th c.) · Kabir's couplet claimed by two religions at once (IN, 15th c.) · Nezahualcóyotl mourning fallen princes 'with flowers and with songs' (MX, 15th c.) · Greek folk song crowned the Ottoman centuries' 'highest spiritual creation' (GR) · Victor Hugo buried with the 'sovereign honours' due a king (FR, 1885) · a battle-waltz still sung to Russia's dead a century on (RU, 1906) · a people '400,000,000' strong writing itself into being in Harlem (US, 1920s). Three continents, thirteen centuries, one lesson: a nation keeps its soul in the words it refuses to let die."
+  },
+  {
+   "key": "burning-the-books",
+   "kind": "spirit",
+   "title": "The scholar silenced, the book put to flame",
+   "note": "Socrates tried for corrupting the young (CN, 399 BCE) · the First Emperor's burning of books and burying of scholars (JP, 221 BCE) · Mahmud of Ghazni burning Ray's library on a false charge of heresy (IR, 1029) · Bishop de Landa burning every Maya codex he could find (US, 1562) · Buffon shrinking the Earth's age rather than face the Church (FR, 1749–88) · a Mongol historian silenced by Stalin's censors (IN, 1920s–60s) · Solzhenitsyn's own novel erased from libraries by secret instruction (RU, 1962). Three continents, twenty-three centuries, and always the same reflex: silence the mind, then burn what it wrote."
+  },
+  {
+   "key": "justice-cry",
+   "kind": "spirit",
+   "title": "Crying out for justice at any price",
+   "note": "Egypt's first social revolution (EG, 2200 BCE) · Chen Sheng's rebellion at Daze Village (CN, 209 BCE) · the German Coast uprising in Louisiana (US, 1811) · Bloody Sunday's petitioners, shot down (RU, 1905) · Zakynthos's list of two names (GR, 1943) · the excluded, claiming India's new nation (IN, 1946) · Mossadegh's cry to the Security Council (IR, 1951) · Malala's Nobel, taught in a Mexican classroom (MX, 2014). Four continents, forty-two centuries, one lesson: power keeps losing this argument, one century at a time."
+  },
+  {
+   "key": "uprooted",
+   "kind": "spirit",
+   "title": "Torn from home, the grief remembered",
+   "note": "Hecuba's lament for fallen Troy (MX, 5th c. BCE) · the Balkan Muslims driven into Anatolia (TR, 1821–1922) · families sold south in the second Middle Passage (US, 1808–1860) · the Trail of Tears, retold in Tokyo (JP, 1830s) · the coolie ships to California and Australia (CN, mid-1800s) · Wrangel's fleet sailing from Crimea (RU, 1920) · the burning of Smyrna (GR, 1922) · the Nansen passport for the stateless (FR, 1922) · the Nakba (IR, 1948). Nine lanes, twenty-four centuries, one lesson: what is taken by force is grieved for as long as it is remembered."
+  },
+  {
+   "key": "endurance",
+   "kind": "spirit",
+   "title": "Catastrophe survived, the spirit intact",
+   "note": "The Mustansir famine, when ten thousand died and the markets stood empty (EG, 11th c.) · Goryeo's monks carving the Buddhist canon against the Mongols (JP, 1236) · Europe's Black Death (IN, 1347) · Byzantine art reborn after the Crusaders' sack of Constantinople (GR, 13th–15th c.) · enslaved families in the Americas rebuilding kinship from nothing (US, 17th–18th c.) · the frozen garrison at Shipka Pass (RU, 1877) · the Red Army's Long March (CN, 1934) · the Mexico City earthquake that birthed a civil society (MX, 1985) · Iran's eight-year war of survival (IR, 1988). Four continents, ten centuries, one lesson: catastrophe can take the city, the harvest, even the army — but never, quite, the people's sense of who they are."
+  },
+  {
+   "key": "never-again",
+   "kind": "spirit",
+   "title": "Memory carried as a vow against repetition",
+   "note": "The trans-Atlantic slave trade taught as a crime against humanity (ET, 16th–19th c.) · the Armenian Genocide, still denied a century later (US, 1915) · Japan's own curriculum ordering students to learn what their country did to Asia (JP, 1929–1945) · the Holocaust of Thessaloniki's Jews (GR, 1943) · a Nagasaki hibakusha's testimony kept alive in a Russian classroom (RU, 1945) · Singapore's 120,000-strong rally demanding Japan pay its 'blood debt' (SG, 1963) · Rwanda's dead, counted while the world looked away again (FR, 1994) · Srebrenica, called the worst atrocity since 1945 (TR, 1995). Eight lanes, five centuries, one lesson: the dead are owed not silence but vigilance."
+  },
+  {
+   "key": "one-earth",
+   "kind": "spirit",
+   "title": "Peace chosen when war was easier",
+   "note": "The Hittite-Egyptian peace after Kadesh (GR, 1284 BCE) · Zheng He's tribute fleets instead of conquest (US, 1405) · 270 years of Chosŏn peace envoys after Hideyoshi's wars (JP, 1592) · Grotius's law of nations, born of a Singapore-strait seizure (SG, 1603) · Greece and Turkey's treaty of friendship, a decade after the fire (TR, 1930) · Shanghai's visas for life for fleeing Jews (CN, 1938) · the Iron Curtain lifted for two weeks of dancing (RU, 1957) · Africa's rival blocs choosing one charter at Addis Ababa (ET, 1963) · Sadat's 'civilizational initiative' at Camp David (EG, 1978) · an index built to make every nation's poorest visible (MX, 1990). Four continents, thirty-three centuries, one lesson: peace is never the cheap option, and they bought it anyway."
+  },
+  {
+   "key": "knowledge-quest",
+   "kind": "spirit",
+   "title": "The world's long relay of learning",
+   "note": "Göbeklitepe's temple, raised before farming existed (TR, 9600 BCE) · Alexandria's library and its half-million scrolls (GR, 3rd c. BCE) · Jundishapur's teaching hospital, physicians of Iran, India and Greece side by side (IR, Sasanian era) · Xuanzang sailing west to study the Dharma while Jianzhen sails east to teach it (CN, 629–754) · Yaroslav's Kiev schools, remembered in one line — books are the rivers that water the universe (RU, 1037–1054) · a Latin scholar's creed learned from his Arab teachers: reason first, authority after (FR, 12th–13th c.) · Sor Juana's twenty secret lessons in Latin at the age of three (MX, 1650s) · Prinsep reading a dead script until a forgotten king's name resolves into Ashoka (IN, 1838). Eleven thousand years and eight civilizations apart, it is the same appetite every time: to know, and to hand what is known to the next mind."
   }
  ],
  "mined": {

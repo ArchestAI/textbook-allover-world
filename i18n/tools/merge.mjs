@@ -20,9 +20,20 @@ for (const lang of process.argv.slice(2)) {
     if (!fs.existsSync(p)) { missing.push(f); continue; }
     const o = JSON.parse(fs.readFileSync(p, 'utf8'));
     if (o.kind === 'events') {
+      // Short field names — the schema viz/site.js applyOverlay() consumes.
+      // q: the translated rendering of the quote — from quote_en when the
+      // original was foreign-language, from quote_text when it was English.
       for (const e of o.events) {
-        const { id, ...rest } = e;
-        overlay.events[id] = rest;
+        const t = {};
+        if (e.title_en) t.title = e.title_en;
+        if (e.date_display) t.date = e.date_display;
+        if (e.location && e.location.length) t.loc = e.location;
+        if (e.actors && e.actors.length) t.act = e.actors;
+        if (e.summary) t.sum = e.summary;
+        if (e.framing) t.fra = e.framing;
+        const q = e.quote_en || e.quote_text;
+        if (q) t.q = q;
+        overlay.events[e.id] = t;
       }
     } else if (o.kind === 'stance') {
       Object.assign(overlay.stance, o.analyses);

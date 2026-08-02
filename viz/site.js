@@ -1,5 +1,10 @@
-/* One Earth — shared chrome (nav, footer) and the lazy corpus loader.
-   Load order on every page:  data-core.js → site.js → the page's own script. */
+/* One Earth — shared chrome (nav, footer), the lazy corpus loader, and the
+   language layer. Load order on every page:
+     data-core.js → site.js → [i18n/ui-<lang>.js, injected below] → page script.
+   The UI bundle is tiny and same-origin, injected with document.write so it
+   blocks like any classic script: by the time a page's own script runs, every
+   OneEarth.t() call already answers in the viewer's language — no flash of
+   English, and English viewers load nothing extra. */
 window.OneEarth = (function () {
   'use strict';
 
@@ -28,6 +33,89 @@ window.OneEarth = (function () {
     var l = q || (function () { try { return localStorage.getItem('oe-lang'); } catch (e) { return null; } })();
     return LANGS.some(function (p) { return p[0] === l; }) ? l : 'en';
   })();
+  try { document.documentElement.lang = LANG === 'zh' ? 'zh-Hans' : LANG; } catch (e) {}
+  var LOCALE = { en: 'en-US', zh: 'zh-CN', ja: 'ja-JP', fr: 'fr-FR', es: 'es-ES' }[LANG];
+
+  /* The UI bundle executes after this file, so OE_I18N is read lazily. */
+  if (LANG !== 'en') {
+    document.write('<script src="i18n/ui-' + LANG + '.js"><\/script>');
+  }
+  function I() { return window.OE_I18N || null; }
+
+  /* t('English string', {n: '5'}) — the English text is the key and the
+     fallback, so an unknown key (or a missing bundle) degrades to English. */
+  function t(key, vars) {
+    var u = I();
+    var s = (u && u.ui && u.ui[key]) || key;
+    if (vars) for (var k in vars) s = s.split('{' + k + '}').join(vars[k]);
+    return s;
+  }
+  function nf(n) { return Number(n).toLocaleString(LOCALE); }
+  function pick(map, slug, fallback) {
+    var u = I();
+    return (u && u[map] && u[map][slug]) || fallback;
+  }
+  function themeName(s) { return pick('themes', s, String(s).replace(/-/g, ' ')); }
+  function subjectName(s) { return pick('subjects', s, String(s).replace(/-/g, ' ')); }
+  function valueName(s) { return pick('values', s, s); }
+  function kindName(s) { return pick('kinds', s, s); }
+  function placeKindName(s) { return pick('placeKinds', s, s); }
+
+  /* Years, in each language's own idiom (the corpus supplies translated
+     display dates; this is for computed years — ticks, ranges, fallbacks). */
+  function fmtYear(y) {
+    var a = Math.abs(y);
+    if (LANG === 'zh' || LANG === 'ja') {
+      if (y <= -20000) {
+        var w = a / 1e4;
+        return nf(w >= 100 ? Math.round(w) : Math.round(w * 10) / 10) + '万年前';
+      }
+      if (y < 0) return (LANG === 'zh' ? '公元前' : '紀元前') + a;
+      return '' + Math.round(y);
+    }
+    if (LANG === 'fr' || LANG === 'es') {
+      var M = LANG === 'fr' ? [' M d’années', 'il y a '] : [' M de años', 'hace '];
+      if (y <= -1000000)
+        return M[1] + (a / 1e6).toFixed(a % 1e6 ? 1 : 0).replace(/\.0$/, '').replace('.', ',') + M[0];
+      if (y <= -20000) return M[1] + nf(Math.round(a / 1000) * 1000) + (LANG === 'fr' ? ' ans' : ' años');
+      if (y < 0) return nf(a) + (LANG === 'fr' ? ' av. J.-C.' : ' a. C.');
+      return '' + Math.round(y);
+    }
+    if (y <= -1000000) return (a / 1e6).toFixed(a % 1e6 ? 1 : 0).replace(/\.0$/, '') + 'M yrs ago';
+    if (y <= -20000) return Math.round(a / 1000) + 'k yrs ago';
+    if (y < 0) return a.toLocaleString('en-US') + ' BCE';
+    return '' + Math.round(y);
+  }
+
+  /* Patch the language over the first-paint core (lane names, the featured
+     duet) — idempotent, run before anything renders from WORLD_CORE. Every
+     word comes from the same pipeline translations the big overlay carries. */
+  var uiApplied = false;
+  function applyUI() {
+    if (uiApplied) return;
+    uiApplied = true;
+    var u = I(), C = window.WORLD_CORE;
+    if (!u || !C) return;
+    if (u.countries && C.countries) {
+      C.countries.forEach(function (c) { if (u.countries[c.code]) c.name = u.countries[c.code]; });
+    }
+    var F = (u.featured || {});
+    (C.featured || []).forEach(function (f) {
+      var k = (F.keys || {})[f.key];
+      if (k) {
+        if (k.lede) f.lede = k.lede;
+        if (k.title) f.title = k.title;
+        if (k.note) f.note = k.note;
+      }
+      [f.a, f.b].forEach(function (e) {
+        var tr = (F.events || {})[e.id];
+        if (!tr) return;
+        if (tr.title && e.title) e.title.en = tr.title;
+        if (tr.date && e.date) e.date.display = tr.date;
+        if (tr.q && e.quote) e.quote.translation_en = tr.q;
+      });
+    });
+  }
 
   /* Patch the translation overlay over the corpus in place. Fields the
      overlay lacks keep their English text — never a blank. */
@@ -85,6 +173,7 @@ window.OneEarth = (function () {
 
   /* Render the shared nav into #sitenav and footer into #sitefoot. */
   function chrome(current, footLine) {
+    applyUI();
     var nav = document.getElementById('sitenav');
     if (nav) {
       nav.innerHTML = '<div class="sn-in">' +
@@ -92,7 +181,7 @@ window.OneEarth = (function () {
         '<nav class="sn-links" aria-label="Site">' +
         PAGES.map(function (p) {
           var cur = p[1] === current ? ' aria-current="page"' : '';
-          return '<a class="sn-link" href="' + p[0] + '"' + cur + '>' + p[1] + '</a>';
+          return '<a class="sn-link" href="' + p[0] + '"' + cur + '>' + esc(t(p[1])) + '</a>';
         }).join('') +
         '</nav>' +
         '<nav class="sn-langs" aria-label="Language">' +
@@ -115,7 +204,7 @@ window.OneEarth = (function () {
     }
     var foot = document.getElementById('sitefoot');
     if (foot) {
-      foot.innerHTML = '<div class="sf-mark">No one country · One earth</div>' +
+      foot.innerHTML = '<div class="sf-mark">' + esc(t('No one country · One earth')) + '</div>' +
         (footLine ? '<div class="sf-line">' + footLine + '</div>' : '');
     }
   }
@@ -147,6 +236,7 @@ window.OneEarth = (function () {
   /* Show a loading state inside `host`, fetch the corpus, hand it to `init`.
      On failure: a human message and a retry button — never a blank page. */
   function boot(host, init) {
+    applyUI();
     if (typeof host === 'string') host = document.querySelector(host);
     var C = window.WORLD_CORE;
     var wait = document.createElement('div');
@@ -154,9 +244,11 @@ window.OneEarth = (function () {
     wait.setAttribute('role', 'status');
     wait.innerHTML =
       '<div class="dw-dots"><span class="dw-dot"></span><span class="dw-dot"></span><span class="dw-dot"></span></div>' +
-      '<div class="dw-msg">Opening the textbooks — ' +
-      (C ? C.counts.events.toLocaleString('en-US') + ' events from ' + C.counts.countries + ' countries' : 'the whole corpus') +
-      ' on their way…</div>';
+      '<div class="dw-msg">' +
+      esc(C ? t('Opening the textbooks — {n} events from {c} countries on their way…',
+                { n: nf(C.counts.events), c: nf(C.counts.countries) })
+            : t('Opening the textbooks — the whole corpus on its way…')) +
+      '</div>';
     if (host) host.appendChild(wait);
     return loadWorld()
       .then(function (D) { wait.remove(); return init(D); })
@@ -164,13 +256,18 @@ window.OneEarth = (function () {
         console.warn('One Earth: the corpus failed to load —', err);
         wait.className = 'data-err';
         wait.innerHTML =
-          '<div class="de-title">The books did not arrive.</div>' +
-          '<div>The corpus (data.json) could not be loaded — most likely a connection hiccup or an interrupted download.</div>' +
-          '<button class="de-retry" type="button">try again</button>';
+          '<div class="de-title">' + esc(t('The books did not arrive.')) + '</div>' +
+          '<div>' + esc(t('The corpus (data.json) could not be loaded — most likely a connection hiccup or an interrupted download.')) + '</div>' +
+          '<button class="de-retry" type="button">' + esc(t('try again')) + '</button>';
         var btn = wait.querySelector('.de-retry');
         if (btn) btn.addEventListener('click', function () { location.reload(); });
       });
   }
 
-  return { chrome: chrome, loadWorld: loadWorld, boot: boot, esc: esc };
+  return {
+    chrome: chrome, loadWorld: loadWorld, boot: boot, esc: esc,
+    t: t, nf: nf, fmtYear: fmtYear, lang: LANG,
+    themeName: themeName, subjectName: subjectName, valueName: valueName,
+    kindName: kindName, placeKindName: placeKindName,
+  };
 })();
