@@ -114,14 +114,6 @@ window.OneEarth = (function () {
       .catch(function () { return null; });
     return mePromise;
   }
-  var adminLayerLoaded = false;
-  function loadAdminLayer() {
-    if (adminLayerLoaded || window.OE_ADMIN_LOADED) return;
-    adminLayerLoaded = true;
-    var s = document.createElement('script');
-    s.src = 'admin.js';
-    document.head.appendChild(s);
-  }
   function keysOf(e) {
     return e.alignment ? [e.alignment.global_key].concat(e.alignment.also || []).filter(Boolean) : [];
   }
@@ -619,11 +611,12 @@ window.OneEarth = (function () {
           return '<a class="sn-lang" href="#" data-lang="' + p[0] + '"' + cur + '>' + p[1] + '</a>';
         }).join('') +
         '</nav>' +
-        '<a class="sn-account" href="account.html"' + (current === 'account' ? ' aria-current="page"' : '') + '>' +
+        '<a class="sn-account" href="account.html"' + (current === 'account' ? ' aria-current="page"' : ' hidden') + '>' +
         esc(t('account')) + '</a></div>';
       me().then(function (m) {
         var link = nav.querySelector('.sn-account');
         if (!link) return;
+        if (m) link.hidden = false;   // a plain static copy has no accounts: the link stays out of the nav
         if (m && m.user) {
           link.textContent = m.user.name || t('account');
           link.classList.add('signed-in');
@@ -636,7 +629,16 @@ window.OneEarth = (function () {
         var s = null;
         try { s = localStorage.getItem(SESSION_KEY); } catch (e) {}
         if (m && m.features && m.features.admin) {
-          if (!s) { try { localStorage.setItem(SESSION_KEY, 'account'); } catch (e) {} loadAdminLayer(); }
+          if (!s) {
+            /* the key was missing on this load (a fresh browser, cleared
+               storage): remember the account and start the page over, so
+               the hide list, the corpus index and admin.js load in the
+               administrator's order — never without storage, which the
+               draft needs anyway */
+            var ok = false;
+            try { localStorage.setItem(SESSION_KEY, 'account'); ok = localStorage.getItem(SESSION_KEY) === 'account'; } catch (e) {}
+            if (ok) location.reload();
+          }
         } else if (s === 'account') {
           try { localStorage.removeItem(SESSION_KEY); } catch (e) {}
         }
@@ -680,11 +682,12 @@ window.OneEarth = (function () {
   var BUILD = (window.WORLD_CORE && window.WORLD_CORE.build) || '';
   var V = BUILD ? '?v=' + BUILD : '';
   function getJSON(path, optional) {
-    return fetch(path + V).then(function (r) {
+    var p = fetch(path + V).then(function (r) {
       if (r.ok) return r.json();
       if (optional) return null;
       throw new Error('HTTP ' + r.status + ' for ' + path);
-    }, function (err) { if (optional) return null; throw err; });
+    });
+    return optional ? p.catch(function () { return null; }) : p;
   }
   function overlayFor(name) {
     return LANG === 'en' ? Promise.resolve(null) : getJSON('i18n/' + LANG + '/' + name, true);
@@ -794,8 +797,10 @@ window.OneEarth = (function () {
     }
     return txt;
   }
+  var quizPromise = null;
   function quizPool() {
-    return loadWorld().then(function (W) {
+    if (quizPromise) return quizPromise;
+    quizPromise = loadWorld().then(function (W) {
       var H = hiddenState();
       if (!W.chunked) {
         return W.events.map(function (e) {
@@ -810,6 +815,8 @@ window.OneEarth = (function () {
         return pool.filter(function (p) { return !(H.active && H.eventSet[p.id]); });
       });
     });
+    quizPromise.catch(function () { quizPromise = null; });   // a failed fetch is forgotten, so a retry refetches
+    return quizPromise;
   }
 
   /* Show a loading state inside `host`, fetch the corpus, hand it to `init`.
@@ -846,7 +853,7 @@ window.OneEarth = (function () {
   return {
     chrome: chrome, loadWorld: loadWorld, boot: boot, esc: esc,
     detail: detail, prefetch: prefetch, layer: layer, quizPool: quizPool,
-    t: t, nf: nf, fmtYear: fmtYear, lang: LANG,
+    t: t, nf: nf, fmtYear: fmtYear, lang: LANG, locale: LOCALE,
     openGuide: openGuide,
     hidden: hiddenState, isAdmin: isAdmin, keysOf: keysOf, api: api, me: me,
     storageKeys: { draft: DRAFT_KEY, reveal: REVEAL_KEY, session: SESSION_KEY },

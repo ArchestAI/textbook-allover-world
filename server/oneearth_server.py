@@ -242,9 +242,14 @@ def throttled(*keys):
 
 
 def note_failure(*keys):
+    t = time.time()
     with _attempts_lock:
         for k in keys:
-            _attempts.setdefault(k, []).append(time.time())
+            _attempts.setdefault(k, []).append(t)
+        if len(_attempts) > 5000:   # forget addresses and e-mails whose window has passed
+            cutoff = t - ATTEMPT_WINDOW
+            for k in [k for k, v in _attempts.items() if not v or v[-1] < cutoff]:
+                del _attempts[k]
 
 
 def clear_failures(*keys):
@@ -670,6 +675,7 @@ class Handler(BaseHTTPRequestHandler):
         if path is None:
             return self.fail(HTTPStatus.NOT_FOUND, "the bundle has nothing to include on this server")
         conn.execute("INSERT INTO downloads (user_id, bundle, at) VALUES (?,?,?)", (user["id"], name, iso(now())))
+        conn.commit()   # release the write lock before streaming: a slow download must not block sign-ins
         size = path.stat().st_size
         self.send_response(HTTPStatus.OK)
         self.send_header("Content-Type", "application/zip")

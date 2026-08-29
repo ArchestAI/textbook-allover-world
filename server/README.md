@@ -11,9 +11,9 @@ nginx keeps serving `viz/`; it proxies two paths to this process:
 | `/api/…` | sign-up, sign-in, profile, materials, administration |
 | `/hidden.js` | the published hide list — from the database once an administrator has published, otherwise the committed `viz/hidden.js` |
 
-Without the server the site behaves exactly as before: the account page says
-accounts are not available, the nav link is inert, and `viz/hidden.js` is
-served as a file.
+Without the server the site behaves exactly as before: the account link stays
+out of the nav, the account page (if reached) says accounts are not available,
+and `viz/hidden.js` is served as a file.
 
 ## Roles
 
@@ -70,8 +70,12 @@ the build hash in their query string, so they can be cached hard, and the build
 writes a `.gz` twin beside each one for `gzip_static`.
 
 ```nginx
-location ~* ^/(data|i18n)/ {
+# the tiered corpus only — every one of these URLs carries ?v=<build hash>.
+# Not /i18n/ui-*.js (the UI strings) nor data.json: those are unhashed and
+# must revalidate like the pages, or returning visitors keep stale copies.
+location ~* ^/(data/|i18n/[a-z]{2}/).+\.json$ {
     gzip_static on;
+    gzip on; gzip_types application/json;
     add_header Cache-Control "public, max-age=31536000, immutable";
 }
 # pages and scripts are not hashed: always revalidate them (ETag makes that
@@ -109,6 +113,9 @@ Environment=ONE_EARTH_SECURE_COOKIES=1
 Environment=ONE_EARTH_TRUST_PROXY=1
 Environment=ONE_EARTH_DB=/srv/one-earth-private/oneearth.db
 Environment=ONE_EARTH_BUNDLE_DIR=/srv/one-earth-private/bundles
+# pre-build the zips (a no-op when nothing changed) so no supporter's first
+# click waits on the build
+ExecStartPre=/usr/bin/python3 /srv/one-earth/server/oneearth_server.py build-bundles
 ExecStart=/usr/bin/python3 /srv/one-earth/server/oneearth_server.py serve --no-static
 Restart=on-failure
 

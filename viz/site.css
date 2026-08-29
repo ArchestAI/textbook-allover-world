@@ -61,6 +61,7 @@ button { font-family: var(--serif); }
   border: 1px solid var(--line); border-radius: 999px; white-space: nowrap; max-width: 180px; overflow: hidden; text-overflow: ellipsis;
 }
 .sn-account:hover, .sn-account[aria-current="page"] { color: var(--gold); border-color: var(--gold); }
+.sn-account[hidden] { display: none; }
 .sn-account.signed-in { text-transform: none; letter-spacing: .02em; font-size: 12.5px; }
 .sn-lang {
   display: inline-flex; align-items: center; min-height: 42px; padding: 2px 7px;

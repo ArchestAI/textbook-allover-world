@@ -20,7 +20,9 @@ Every file gets a pre-compressed .gz twin (nginx: gzip_static on), and the
 content hash is written into data-core.js as WORLD_CORE.build so the pages
 fetch data/…?v=<hash> and the files can be cached as immutable:
 
-  location ~* ^/(data|i18n)/ {
+  # the tiered corpus only — every one of these URLs carries ?v=<build hash>
+  # (not i18n/ui-*.js, which is unhashed and must revalidate like the pages)
+  location ~* ^/(data/|i18n/[a-z]{2}/).+\.json$ {
       gzip_static on;
       add_header Cache-Control "public, max-age=31536000, immutable";
   }
@@ -52,7 +54,8 @@ def dump(path, obj):
     path.parent.mkdir(parents=True, exist_ok=True)
     text = json.dumps(obj, ensure_ascii=False, separators=(",", ":"))
     path.write_text(text, encoding="utf-8")
-    with gzip.open(str(path) + ".gz", "wb", compresslevel=9) as z:
+    # mtime=0 and no filename in the gzip header: the twin is byte-identical across builds
+    with open(str(path) + ".gz", "wb") as f, gzip.GzipFile(fileobj=f, mode="wb", compresslevel=9, mtime=0) as z:
         z.write(text.encode("utf-8"))
     return len(text.encode("utf-8"))
 
@@ -175,7 +178,6 @@ def main():
         pool.append({"id": e["id"], "country": e["country"], "text": txt, "themes": e["themes"],
                      "title": (e.get("title") or {}).get("en"), "src": (e.get("source") or {}).get("title") or ""})
     sizes["quiz"] = dump(OUT / "quiz.json", pool)
-    pool_ids = {p["id"] for p in pool}
 
     # ---- the overlays, split the same way ----
     for lang in LANGS:
@@ -205,7 +207,7 @@ def main():
         st = {}
         for eid, a in (ov.get("stance") or {}).items():
             st[eid] = {"a": a}
-        for eid in carry:
+        for eid in sorted(carry):          # sets iterate in hash order: sort, or the build hash churns
             t = ev.get(eid) or {}
             entry = st.setdefault(eid, {})
             if t.get("q"):
@@ -213,7 +215,7 @@ def main():
             if t.get("sum"):
                 entry["s"] = trim(t["sum"], 170)
         sizes[lang + "/stance"] = dump(lang_dir / "stance.json", st)
-        qz = {eid: ev[eid]["q"] for eid in pool_ids if ev.get(eid, {}).get("q")}
+        qz = {p["id"]: ev[p["id"]]["q"] for p in pool if ev.get(p["id"], {}).get("q")}
         sizes[lang + "/quiz"] = dump(lang_dir / "quiz.json", qz)
 
     # ---- the build hash, into data-core.js ----

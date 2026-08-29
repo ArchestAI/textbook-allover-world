@@ -114,7 +114,7 @@
   function roleName(r) { return r === 'admin' ? T('administrator') : r === 'donor' ? T('supporter') : T('member'); }
   function fmtDate(s) {
     if (!s) return '—';
-    try { return new Date(s).toLocaleDateString(undefined, { year: 'numeric', month: 'short', day: 'numeric' }); } catch (e) { return s; }
+    try { return new Date(s).toLocaleDateString(OneEarth.locale || undefined, { year: 'numeric', month: 'short', day: 'numeric' }); } catch (e) { return s; }
   }
   function fmtSize(n) { return n == null ? '' : (n / 1e6).toFixed(n > 1e7 ? 0 : 1) + ' MB'; }
   function field(label, name, type, extra) {

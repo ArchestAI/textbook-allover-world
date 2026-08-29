@@ -151,6 +151,11 @@
   /* ---------- detail panel ---------- */
   #detail { max-width: 980px; margin: 0 auto; padding: 10px 28px 60px; display: none; }
   #detail .d-wait { color: var(--ink-faint); font-style: italic; }
+  #detail .d-retry {
+    margin-left: 6px; background: none; border: 1px solid var(--line); border-radius: 999px;
+    color: var(--gold); font: inherit; font-style: normal; font-size: 13px; padding: 3px 14px; cursor: pointer;
+  }
+  #detail .d-retry:hover { border-color: var(--gold); }
   #detail.open { display: block; animation: rise .45s ease; }
   @keyframes rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
   .d-rule { border: 0; border-top: 1px solid var(--line); margin: 8px 0 34px; }
@@ -1000,8 +1005,13 @@ OneEarth.boot(document.getElementById('stage'), function initTimeline(WORLD) {
     [...new Set(all.map(o => o.country))].forEach(cc => OneEarth.detail([cc]).then(() => {
       if (detail.getAttribute('data-id') === id) renderDetail(e, others, all.every(o => o.loaded));
     }, () => {
+      if (detail.getAttribute('data-id') !== id) return;
+      // a partner's book failed: its card keeps its title, nothing hangs on '…'
+      if (cc !== e.country) { if (e.loaded) renderDetail(e, others, true); return; }
       const w = detail.querySelector('.d-wait');
-      if (w && cc === e.country) w.textContent = T('The books did not arrive.') + ' ' + T('try again') + '.';
+      if (!w) return;
+      w.innerHTML = `${T('The books did not arrive.')} <button type="button" class="d-retry">${T('try again')}</button>`;
+      w.querySelector('.d-retry').addEventListener('click', () => openDetail(id, false));
     }));
   }
 

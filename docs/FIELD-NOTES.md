@@ -927,3 +927,16 @@
   it (suffix whitelist as the fallback outside a checkout, `.txt` removed from it),
   and every bundle build is followed by a suffix census. Same posture as
   `LICENSE-DATA.md` §3, enforced by the tool rather than by memory.
+- **2026-08-29 · a content hash that changed on every build.** `build_chunks.py`
+  stamps a build hash into data-core.js so the tiered corpus can be cached as
+  immutable — and two of its outputs (the per-language quiz and stance overlays)
+  were serialised straight from Python `set`s, so their key order followed hash
+  randomisation and the stamp churned on every run with identical data: each
+  deploy would have busted every visitor's cache, and eight files showed as
+  modified after every rebuild. Class: **a hash over non-deterministic
+  serialisation is no hash at all** — whatever feeds a content hash must iterate
+  in a defined order (sorted, or corpus order), and the check costs nothing:
+  build twice, compare. Same session, same family: the nginx rule that cached all
+  of `/i18n/` as immutable would have frozen the *unhashed* `ui-<lang>.js`
+  strings for a year. A cache rule is a promise about URLs; only hashed URLs may
+  make it (`server/README.md`, the build script's docstring).

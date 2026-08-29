@@ -407,6 +407,8 @@
       (draft ? '<button type="button" class="oe-adm-btn danger" data-act="discard">Discard draft</button>' : '') +
       '<button type="button" class="oe-adm-btn" data-act="signout">Sign out</button>' +
       '</span>';
+    /* the bar wraps onto two rows on narrow screens: keep the page's last lines above it */
+    document.body.style.paddingBottom = Math.max(64, bar.offsetHeight + 8) + 'px';
   }
   function barAction(act, btn) {
     if (act === 'reveal') {
