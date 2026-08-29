@@ -81,7 +81,7 @@ OneEarth.chrome('figures', OneEarth.esc(OneEarth.t('Derived from the verified co
 if (OneEarth.lang !== 'en') document.title = OneEarth.t('One Earth — the same faces, in {n} mirrors',
   { n: window.WORLD_CORE ? OneEarth.nf(window.WORLD_CORE.counts.countries) : '13' });
 OneEarth.boot(document.getElementById('content'), function (D) {
-  const figures = (D.mined && D.mined.figures) || [];
+  return OneEarth.layer('figures').then(function (figures) {
   const cinfo = Object.fromEntries(D.countries.map(c => [c.code, c]));
   const events = Object.fromEntries(D.events.map(e => [e.id, e]));
   const esc = OneEarth.esc;
@@ -211,6 +211,7 @@ OneEarth.boot(document.getElementById('content'), function (D) {
   } else {
     render();
   }
+  });
 });
 </script>
 </body>

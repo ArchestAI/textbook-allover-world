@@ -912,3 +912,18 @@
   serves, swap the loser to its agent's own named alternate (agents that list
   alternates make arbitration nearly free). Same class as the mining fleet's
   dedup-vs-seen lesson, one level up: dedup across *outputs*, not within them.
+
+## Serving & distribution
+
+- **2026-08-29 · the download bundle nearly shipped gitignored full texts.** The
+  first cut of the supporter bundles (server/oneearth_server.py) walked
+  `data/sources/` with a "text/data suffixes only" whitelist that included `.txt`
+  — and pulled in 1,166 `.txt` files: OCR'd chapter text and page dumps that live
+  on disk beside the committed manifests but are gitignored precisely because they
+  are copyrighted full text. Nothing shipped (caught in the zip audit before any
+  download existed), but the class is the point: **on a working checkout, "what is
+  in the repository" and "what is on disk" differ exactly where copyright bites.**
+  Rule now in the server: a file may enter a bundle only if `git ls-files` tracks
+  it (suffix whitelist as the fallback outside a checkout, `.txt` removed from it),
+  and every bundle build is followed by a suffix census. Same posture as
+  `LICENSE-DATA.md` §3, enforced by the tool rather than by memory.

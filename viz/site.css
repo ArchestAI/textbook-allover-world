@@ -55,6 +55,13 @@ button { font-family: var(--serif); }
 .sn-link[href="support.html"]:hover,
 .sn-link[href="support.html"][aria-current="page"] { background: rgba(201, 168, 106, .1); border-color: var(--gold); }
 .sn-langs { display: flex; flex-wrap: wrap; gap: 0 2px; margin-left: auto; }
+.sn-account {
+  display: inline-flex; align-items: center; min-height: 32px; margin: 5px 0 5px 10px; padding: 2px 12px;
+  color: var(--ink-dim); font-size: 11.5px; letter-spacing: .12em; text-transform: uppercase;
+  border: 1px solid var(--line); border-radius: 999px; white-space: nowrap; max-width: 180px; overflow: hidden; text-overflow: ellipsis;
+}
+.sn-account:hover, .sn-account[aria-current="page"] { color: var(--gold); border-color: var(--gold); }
+.sn-account.signed-in { text-transform: none; letter-spacing: .02em; font-size: 12.5px; }
 .sn-lang {
   display: inline-flex; align-items: center; min-height: 42px; padding: 2px 7px;
   color: var(--ink-faint); font-size: 11.5px; letter-spacing: .08em;
@@ -172,26 +179,59 @@ body.guide-lock { overflow: hidden; }
 .guide-actions .guide-next:hover { color: #171512; background: #ddbd7e; }
 
 @media (max-width: 760px) {
-  .guide-overlay { padding: 0; }
-  .guide-dialog { width: 100%; max-height: 100vh; min-height: 100vh; border: 0; border-radius: 0; }
-  .guide-head { align-items: flex-start; padding: 10px 10px 8px 18px; }
-  .guide-wordmark { padding-top: 9px; }
-  .guide-head-tools { gap: 3px; }
-  .guide-langs { max-width: 180px; flex-wrap: wrap; justify-content: flex-end; }
-  .guide-langs button { min-height: 28px; padding: 1px 5px; font-size: 10px; }
-  .guide-page { padding: 25px 20px 34px; }
-  .guide-pages { min-height: calc(100vh - 124px); }
+  .guide-overlay {
+    height: 100%; height: -webkit-fill-available; height: 100dvh;
+    padding: 0; align-items: stretch; overflow: hidden;
+  }
+  .guide-dialog {
+    display: grid; grid-template-rows: auto minmax(0, 1fr) auto;
+    width: 100%; height: 100%; min-height: 0; max-height: none; overflow: hidden;
+    border: 0; border-radius: 0;
+  }
+  .guide-head, .guide-foot { position: relative; top: auto; bottom: auto; }
+  .guide-head {
+    display: block; min-height: 0;
+    padding: 8px 56px 8px 18px;
+    padding: calc(8px + env(safe-area-inset-top)) 56px 8px 18px;
+  }
+  .guide-wordmark {
+    overflow: hidden; padding-top: 3px; white-space: nowrap; text-overflow: ellipsis;
+  }
+  .guide-head-tools { display: block; }
+  .guide-langs {
+    max-width: none; margin-top: 4px; overflow-x: auto; flex-wrap: nowrap; justify-content: flex-start;
+    scrollbar-width: none; -webkit-overflow-scrolling: touch;
+  }
+  .guide-langs::-webkit-scrollbar { display: none; }
+  .guide-langs button { flex: 0 0 auto; min-height: 32px; padding: 1px 6px; font-size: 10px; }
+  .guide-close {
+    position: absolute; top: 7px; right: 8px;
+    top: calc(7px + env(safe-area-inset-top));
+    width: 44px; height: 44px; z-index: 1;
+  }
+  .guide-pages {
+    min-height: 0; overflow-y: auto; overscroll-behavior: contain;
+    -webkit-overflow-scrolling: touch;
+  }
+  .guide-page { padding: 22px 20px 30px; }
+  .guide-page h2 { font-size: clamp(26px, 8vw, 32px); }
+  .guide-lead { font-size: 15.5px; line-height: 1.6; }
+  .guide-intro-grid { gap: 14px; margin-top: 22px; }
+  .guide-intro-grid article, .guide-notice { padding: 17px 18px; }
+  .guide-values { margin-top: 21px; }
   .guide-intro-grid, .guide-values .gv-grid, .guide-feature-grid { grid-template-columns: 1fr; }
   .guide-legend { grid-template-columns: 1fr 1fr; }
   .guide-marker { width: 25px; height: 25px; font-size: 11px; }
-  .guide-foot { gap: 8px; padding: 9px 12px; }
+  .guide-foot { gap: 8px; padding: 9px 12px; padding-bottom: calc(9px + env(safe-area-inset-bottom)); }
   .guide-skip { font-size: 12px; }
   .guide-status span { display: none; }
   .guide-actions button { padding: 7px 13px; }
 }
 @media (max-width: 460px) {
   .guide-legend { grid-template-columns: 1fr; }
-  .guide-page h2 { font-size: 29px; }
+  .guide-status { display: none; }
+  .guide-foot { justify-content: space-between; }
+  .guide-page h2 { font-size: 26px; }
 }
 
 /* ---------- loading & failure ---------- */

@@ -55,6 +55,195 @@ window.OneEarth = (function () {
   }
   function I() { return window.OE_I18N || null; }
 
+  /* ---------- curation: the published hide list and the admin layer ----------
+     hidden.js is a few bytes and loads synchronously, like data-core.js, so
+     even the first paint (counts, the featured duet) respects it. The admin
+     layer loads only for a signed-in administrator, or when a page is opened
+     with ?admin=1 to reach the sign-in. Hiding is curation, not secrecy: the
+     corpus stays public in data.json; hidden records are simply not shown. */
+  document.write('<script src="hidden.js"><\/script>');
+  var ADMIN_WANTED = false;
+  try {
+    ADMIN_WANTED = !!localStorage.getItem('oe-admin-session') ||
+      new URLSearchParams(location.search).has('admin');
+  } catch (e) {}
+  if (ADMIN_WANTED) document.write('<script src="admin-config.js"><\/script><script src="admin.js"><\/script>');
+
+  var DRAFT_KEY = 'oe-admin-draft', REVEAL_KEY = 'oe-admin-reveal', SESSION_KEY = 'oe-admin-session';
+  function isAdmin() {
+    if (!ADMIN_WANTED) return false;
+    var s = null;
+    try { s = localStorage.getItem(SESSION_KEY); } catch (e) {}
+    if (!s) return false;
+    if (s === 'account') return true;   // an administrator account; admin.js re-checks with the server
+    var cfg = window.OE_ADMIN_CONFIG;
+    return !!(cfg && cfg.passwordHash && s === cfg.passwordHash);
+  }
+
+  /* ---------- accounts (server/oneearth_server.py, when it is deployed) ----------
+     api('api/login', {…}) posts JSON with the CSRF header and resolves to the
+     parsed reply, or rejects with an Error carrying .status and the server's
+     message. me() resolves to {user, features} — or null when no accounts
+     server answers (a plain static deployment), in which case pages simply
+     leave the account features out. */
+  function api(path, body, method) {
+    var opts = { method: method || (body ? 'POST' : 'GET'), credentials: 'same-origin',
+                 headers: { 'Accept': 'application/json', 'X-One-Earth': '1' } };
+    if (body) { opts.headers['Content-Type'] = 'application/json'; opts.body = JSON.stringify(body); }
+    return fetch(path, opts).then(function (r) {
+      return r.text().then(function (txt) {
+        var data = null;
+        try { data = txt ? JSON.parse(txt) : null; } catch (e) {}
+        if (!r.ok) {
+          var err = new Error((data && data.error) || t('The server did not answer ({n}).', { n: r.status }));
+          err.status = r.status;
+          throw err;
+        }
+        return data;
+      });
+    });
+  }
+  var mePromise = null;
+  function me(force) {
+    if (mePromise && !force) return mePromise;
+    mePromise = fetch('api/me', { credentials: 'same-origin', headers: { 'Accept': 'application/json' } })
+      .then(function (r) {
+        if (!r.ok || (r.headers.get('Content-Type') || '').indexOf('json') < 0) return null;
+        return r.json();
+      })
+      .catch(function () { return null; });
+    return mePromise;
+  }
+  var adminLayerLoaded = false;
+  function loadAdminLayer() {
+    if (adminLayerLoaded || window.OE_ADMIN_LOADED) return;
+    adminLayerLoaded = true;
+    var s = document.createElement('script');
+    s.src = 'admin.js';
+    document.head.appendChild(s);
+  }
+  function keysOf(e) {
+    return e.alignment ? [e.alignment.global_key].concat(e.alignment.also || []).filter(Boolean) : [];
+  }
+  function cleanList(a) {
+    return Array.isArray(a) ? a.filter(function (x) { return typeof x === 'string' && x; }) : [];
+  }
+  /* What to hide right now: the published list for everyone; for a signed-in
+     administrator, their local draft (unpublished edits) if one exists, and
+     nothing at all while "show hidden" is on — the items stay visible, marked. */
+  var hiddenCache = null;
+  function hiddenState() {
+    if (hiddenCache) return hiddenCache;
+    var pub = window.OE_HIDDEN || {};
+    var st = {
+      events: cleanList(pub.events), threads: cleanList(pub.threads),
+      counts: pub.counts || null,
+      published: { events: cleanList(pub.events), threads: cleanList(pub.threads) },
+      draft: false, reveal: false, admin: isAdmin(),
+    };
+    if (st.admin) {
+      try {
+        var raw = localStorage.getItem(DRAFT_KEY);
+        if (raw) {
+          var d = JSON.parse(raw);
+          st.events = cleanList(d.events); st.threads = cleanList(d.threads);
+          st.counts = d.counts || null; st.draft = true;
+        }
+        st.reveal = localStorage.getItem(REVEAL_KEY) === '1';
+      } catch (e) {}
+    }
+    st.eventSet = {}; st.events.forEach(function (id) { st.eventSet[id] = true; });
+    st.threadSet = {}; st.threads.forEach(function (k) { st.threadSet[k] = true; });
+    st.active = !st.reveal && (st.events.length > 0 || st.threads.length > 0);
+    hiddenCache = st;
+    return st;
+  }
+
+  /* First-paint core: drop featured pairs that touch a hidden record and
+     correct the headline counts (the export records how many events, quotes
+     and threads its list removes, so the numbers stay exact). */
+  var coreHiddenApplied = false;
+  function applyHiddenCore() {
+    if (coreHiddenApplied) return;
+    coreHiddenApplied = true;
+    var C = window.WORLD_CORE, H = hiddenState();
+    if (!C || !H.active) return;
+    C.featured = (C.featured || []).filter(function (f) {
+      return !H.eventSet[f.a.id] && !H.eventSet[f.b.id] && !H.threadSet[f.key];
+    });
+    var n = H.counts || {};
+    if (C.counts) {
+      C.counts.events = Math.max(0, C.counts.events - (n.events != null ? n.events : H.events.length));
+      C.counts.quotes = Math.max(0, C.counts.quotes - (n.quotes || 0));
+      C.counts.threads = Math.max(0, C.counts.threads - (n.threads != null ? n.threads : H.threads.length));
+    }
+  }
+
+  /* The corpus: remove hidden events everywhere they are referenced, unlink
+     hidden threads (their tellings stay), and drop threads left empty. */
+  function applyHiddenWorld(d) {
+    if (!d || d.__hiddenApplied) return d;
+    d.__hiddenApplied = true;
+    var H = hiddenState();
+    if (H.admin) {
+      /* the administrator's menus need titles and links for records the
+         filter below removes — a light index of the corpus as it arrived */
+      var raw = { events: [], keys: [], byId: {}, byKey: {} };
+      (d.events || []).forEach(function (e) {
+        var r = { id: e.id, country: e.country, title: (e.title && e.title.en) || e.id,
+                  q: !!(e.q || (e.quote && e.quote.text)), keys: keysOf(e) };
+        raw.events.push(r); raw.byId[e.id] = r;
+      });
+      (d.alignKeys || []).forEach(function (k) {
+        var r = { key: k.key, title: k.title || k.key, kind: k.kind };
+        raw.keys.push(r); raw.byKey[k.key] = r;
+      });
+      window.OE_RAW = raw;
+    }
+    if (!H.active) return d;
+    var ev = H.eventSet, th = H.threadSet;
+    d.events = (d.events || []).filter(function (e) { return !ev[e.id]; });
+    if (H.threads.length) {
+      d.events.forEach(function (e) {
+        var a = e.alignment;
+        if (!a) return;
+        var also = (a.also || []).filter(function (k) { return !th[k]; });
+        var gk = a.global_key && !th[a.global_key] ? a.global_key : (also.shift() || null);
+        if (!gk) e.alignment = null;
+        else { a.global_key = gk; a.also = also; }
+      });
+    }
+    var members = {};
+    d.events.forEach(function (e) { keysOf(e).forEach(function (k) { members[k] = (members[k] || 0) + 1; }); });
+    d.alignKeys = (d.alignKeys || []).filter(function (k) { return !th[k.key] && members[k.key]; });
+    var m = d.mined || {};
+    ['figures', 'places', 'stance'].forEach(function (kind) {
+      if (m[kind]) m[kind] = hideLayer(kind, m[kind], H);
+    });
+    return d;
+  }
+  /* A mined layer with the hidden events taken out of it. */
+  function hideLayer(kind, data, H) {
+    if (!H.active || !data) return data;
+    var ev = H.eventSet;
+    if (kind === 'stance') {
+      H.events.forEach(function (id) { delete data[id]; });
+      return data;
+    }
+    if (!Array.isArray(data)) return data;
+    return data.filter(function (item) {
+      var map = item.events || {}, removed = 0;
+      Object.keys(map).forEach(function (cc) {
+        var kept = map[cc].filter(function (id) { return !ev[id]; });
+        removed += map[cc].length - kept.length;
+        if (kept.length) map[cc] = kept; else delete map[cc];
+      });
+      item.lanes = Object.keys(map).length;
+      if (typeof item.mentions === 'number') item.mentions = Math.max(0, item.mentions - removed);
+      return item.lanes > 0;
+    });
+  }
+
   /* t('English string', {n: '5'}) — the English text is the key and the
      fallback, so an unknown key (or a missing bundle) degrades to English. */
   function t(key, vars) {
@@ -105,6 +294,7 @@ window.OneEarth = (function () {
      word comes from the same pipeline translations the big overlay carries. */
   var uiApplied = false;
   function applyUI() {
+    applyHiddenCore();
     if (uiApplied) return;
     uiApplied = true;
     var u = I(), C = window.WORLD_CORE;
@@ -132,26 +322,35 @@ window.OneEarth = (function () {
 
   /* Patch the translation overlay over the corpus in place. Fields the
      overlay lacks keep their English text — never a blank. */
+  function applyEventOverlay(e, t) {
+    if (!t) return;
+    if (t.title && e.title) e.title.en = t.title;
+    if (t.date && e.date) e.date.display = t.date;
+    if (t.loc) e.location = t.loc;
+    if (t.act) e.actors = t.act;
+    if (t.sum) e.summary_as_taught = t.sum;
+    if (t.fra) e.framing_notes = t.fra;
+    if (t.q) { if (!e.quote) e.quote = {}; e.quote.translation_en = t.q; }
+  }
+  /* stance overlays come as {id: 'advocates line'} (whole-corpus overlay) or
+     {id: {a, q, s}} (the chunked one, which also carries exemplar lines) */
+  function applyStanceOverlay(stance, st) {
+    if (!stance || !st) return stance;
+    Object.keys(st).forEach(function (k) {
+      var entry = stance[k], t = st[k];
+      if (!entry) return;
+      if (typeof t === 'string') { entry.a = t; return; }
+      if (t.a) entry.a = t.a;
+      if (t.q) entry.q = t.q;
+      if (t.s) entry.s = t.s;
+    });
+    return stance;
+  }
   function applyOverlay(d, ov) {
     if (!ov) return d;
     var ev = ov.events || {};
-    (d.events || []).forEach(function (e) {
-      var t = ev[e.id];
-      if (!t) return;
-      if (t.title && e.title) e.title.en = t.title;
-      if (t.date && e.date) e.date.display = t.date;
-      if (t.loc) e.location = t.loc;
-      if (t.act) e.actors = t.act;
-      if (t.sum) e.summary_as_taught = t.sum;
-      if (t.fra) e.framing_notes = t.fra;
-      if (t.q) { if (!e.quote) e.quote = {}; e.quote.translation_en = t.q; }
-    });
-    var st = ov.stance || {};
-    if (d.mined && d.mined.stance) {
-      Object.keys(st).forEach(function (k) {
-        if (d.mined.stance[k]) d.mined.stance[k].a = st[k];
-      });
-    }
+    (d.events || []).forEach(function (e) { applyEventOverlay(e, ev[e.id]); });
+    if (d.mined && d.mined.stance) applyStanceOverlay(d.mined.stance, ov.stance);
     var al = ov.align || {};
     (d.alignKeys || []).forEach(function (k) {
       var t = al[k.key];
@@ -303,6 +502,7 @@ window.OneEarth = (function () {
     var next = guideRoot.querySelector('[data-guide="next"]');
     var status = guideRoot.querySelector('.guide-status');
     var dialog = guideRoot.querySelector('.guide-dialog');
+    var pageScroller = guideRoot.querySelector('.guide-pages');
     if (prev) prev.hidden = guideStep === 0;
     if (next) next.textContent = t(guideStep === pages.length - 1 ? 'Begin exploring' : (guideStep === 0 ? 'See how it works' : 'Next'));
     if (status) status.innerHTML = '<span>' + esc(t('Step {n} of {total}', { n: nf(guideStep + 1), total: nf(pages.length) })) + '</span><i>' +
@@ -311,6 +511,7 @@ window.OneEarth = (function () {
       dialog.setAttribute('aria-label', pages[guideStep].getAttribute('data-guide-title') || t('Welcome to One Earth'));
       dialog.scrollTop = 0;
     }
+    if (pageScroller) pageScroller.scrollTop = 0;
   }
 
   function rememberGuide() {
@@ -417,7 +618,29 @@ window.OneEarth = (function () {
           var cur = p[0] === LANG ? ' aria-current="true"' : '';
           return '<a class="sn-lang" href="#" data-lang="' + p[0] + '"' + cur + '>' + p[1] + '</a>';
         }).join('') +
-        '</nav></div>';
+        '</nav>' +
+        '<a class="sn-account" href="account.html"' + (current === 'account' ? ' aria-current="page"' : '') + '>' +
+        esc(t('account')) + '</a></div>';
+      me().then(function (m) {
+        var link = nav.querySelector('.sn-account');
+        if (!link) return;
+        if (m && m.user) {
+          link.textContent = m.user.name || t('account');
+          link.classList.add('signed-in');
+          link.title = m.user.email;
+        } else if (m) {
+          link.textContent = t('sign in');
+        }
+        /* an administrator account switches the admin layer on for this
+           browser; it goes off again as soon as the server stops agreeing */
+        var s = null;
+        try { s = localStorage.getItem(SESSION_KEY); } catch (e) {}
+        if (m && m.features && m.features.admin) {
+          if (!s) { try { localStorage.setItem(SESSION_KEY, 'account'); } catch (e) {} loadAdminLayer(); }
+        } else if (s === 'account') {
+          try { localStorage.removeItem(SESSION_KEY); } catch (e) {}
+        }
+      });
       nav.addEventListener('click', function (ev) {
         var a = ev.target.closest ? ev.target.closest('.sn-lang') : null;
         if (!a) return;
@@ -444,28 +667,149 @@ window.OneEarth = (function () {
     initGuide(true);
   }
 
-  /* The corpus, fetched once. Resolves to the same object data.js would set. */
+  /* ---------- the corpus, in tiers (viz/tools/build_chunks.py) ----------
+       data/skeleton.json       lanes, threads, one slim record per event — every page
+       data/detail/<cc>.json    the prose, per country — when an event is opened
+       data/mined/<layer>.json  figures / places / stance — only their pages
+       data/quiz.json           the quotation pool — the quiz
+     …each with its language overlay beside it under i18n/<lang>/. Files are
+     fetched with the build hash so they can be cached as immutable. Without
+     the chunks (an older build) the loader falls back to the whole data.json.
+     Overlays are best-effort: if one fails, the page opens in English rather
+     than not at all. */
+  var BUILD = (window.WORLD_CORE && window.WORLD_CORE.build) || '';
+  var V = BUILD ? '?v=' + BUILD : '';
+  function getJSON(path, optional) {
+    return fetch(path + V).then(function (r) {
+      if (r.ok) return r.json();
+      if (optional) return null;
+      throw new Error('HTTP ' + r.status + ' for ' + path);
+    }, function (err) { if (optional) return null; throw err; });
+  }
+  function overlayFor(name) {
+    return LANG === 'en' ? Promise.resolve(null) : getJSON('i18n/' + LANG + '/' + name, true);
+  }
+  function loadLegacy() {
+    var corpus = fetch('data.json').then(function (r) {
+      if (!r.ok) throw new Error('HTTP ' + r.status + ' for data.json');
+      return r.json();
+    });
+    var overlay = LANG === 'en' ? Promise.resolve(null) :
+      fetch('i18n/' + LANG + '.json')
+        .then(function (r) { return r.ok ? r.json() : null; })
+        .catch(function () { return null; });
+    return Promise.all([corpus, overlay]).then(function (pair) {
+      var d = applyOverlay(pair[0], pair[1]);
+      (d.events || []).forEach(function (e) { e.loaded = true; });
+      return d;
+    });
+  }
   var worldPromise = null;
   function loadWorld() {
-    if (window.WORLD) return Promise.resolve(window.WORLD);
+    if (window.WORLD) return Promise.resolve(applyHiddenWorld(window.WORLD));
     if (!worldPromise) {
-      var corpus = fetch('data.json').then(function (r) {
-        if (!r.ok) throw new Error('HTTP ' + r.status + ' for data.json');
-        return r.json();
-      });
-      /* The overlay is best-effort: if it fails, the page still opens in
-         English rather than not at all. */
-      var overlay = LANG === 'en' ? Promise.resolve(null) :
-        fetch('i18n/' + LANG + '.json')
-          .then(function (r) { return r.ok ? r.json() : null; })
-          .catch(function () { return null; });
-      worldPromise = Promise.all([corpus, overlay]).then(function (pair) {
-        var d = applyOverlay(pair[0], pair[1]);
-        window.WORLD = liftLaneColors(d);
-        return d;
+      worldPromise = getJSON('data/skeleton.json', true).then(function (sk) {
+        if (!sk) return loadLegacy();
+        sk.chunked = true;
+        return overlayFor('skeleton.json').then(function (ov) { return applyOverlay(sk, ov); });
+      }).then(function (d) {
+        window.WORLD = liftLaneColors(applyHiddenWorld(d));
+        return window.WORLD;
       });
     }
     return worldPromise;
+  }
+
+  /* detail(events | country codes) resolves once every listed event carries
+     its prose (summary, quote, framing, source…) — merged into the very same
+     objects the page already holds, so nothing needs re-wiring. A failed
+     chunk is forgotten so the next open retries it. */
+  var countryLoads = {};
+  function loadCountry(cc) {
+    if (!countryLoads[cc]) {
+      countryLoads[cc] = loadWorld().then(function (W) {
+        if (!W.chunked) return W;
+        return Promise.all([getJSON('data/detail/' + cc + '.json'), overlayFor('detail/' + cc + '.json')]).then(function (pair) {
+          var det = pair[0] || {}, ov = pair[1] || {};
+          W.events.forEach(function (e) {
+            if (e.country !== cc) return;
+            var x = det[e.id];
+            if (x) {
+              Object.keys(x).forEach(function (k) {
+                if (k === 'title' || k === 'date') e[k] = Object.assign({}, e[k], x[k]);
+                else e[k] = x[k];
+              });
+            }
+            applyEventOverlay(e, ov[e.id]);
+            e.loaded = true;
+          });
+          return W;
+        });
+      });
+      countryLoads[cc].catch(function () { delete countryLoads[cc]; });
+    }
+    return countryLoads[cc];
+  }
+  function detail(list) {
+    if (!Array.isArray(list)) list = [list];
+    var seen = {}, codes = [];
+    list.forEach(function (x) {
+      var cc = typeof x === 'string' ? x : (x && x.country);
+      if (cc && !seen[cc]) { seen[cc] = true; codes.push(cc); }
+    });
+    return Promise.all(codes.map(loadCountry)).then(function () { return list; });
+  }
+  function prefetch(cc) { if (cc) loadCountry(cc).catch(function () {}); }
+
+  /* layer('figures' | 'places' | 'stance') — a mined layer, loaded on demand
+     with its overlay and the hide list applied; cached on WORLD.mined. */
+  var layerLoads = {};
+  function layer(name) {
+    if (!layerLoads[name]) {
+      layerLoads[name] = loadWorld().then(function (W) {
+        W.mined = W.mined || {};
+        if (W.mined[name] || !W.chunked) return W.mined[name] || (name === 'stance' ? {} : []);
+        var ovp = name === 'stance' ? overlayFor('stance.json') : Promise.resolve(null);
+        return Promise.all([getJSON('data/mined/' + name + '.json'), ovp]).then(function (pair) {
+          var data = pair[0];
+          if (name === 'stance') applyStanceOverlay(data, pair[1]);
+          W.mined[name] = hideLayer(name, data, hiddenState());
+          return W.mined[name];
+        });
+      });
+      layerLoads[name].catch(function () { delete layerLoads[name]; });
+    }
+    return layerLoads[name];
+  }
+
+  /* quizPool() — the quotation lines the quiz samples from, in the viewer's
+     language, hidden events left out. */
+  function quoteLine(e) {
+    var q = e.quote || {};
+    var txt = q.translation_en || '';
+    if (!txt && q.text) {
+      var ascii = 0;
+      for (var i = 0; i < q.text.length; i++) if (q.text.charCodeAt(i) < 128) ascii++;
+      if (ascii / q.text.length > 0.9) txt = q.text;
+    }
+    return txt;
+  }
+  function quizPool() {
+    return loadWorld().then(function (W) {
+      var H = hiddenState();
+      if (!W.chunked) {
+        return W.events.map(function (e) {
+          var txt = quoteLine(e);
+          if (!txt || txt.length < 40 || txt.length > 240 || !(e.themes || []).length) return null;
+          return { id: e.id, country: e.country, text: txt, themes: e.themes, title: e.title.en, src: (e.source || {}).title || '' };
+        }).filter(Boolean);
+      }
+      return Promise.all([getJSON('data/quiz.json'), overlayFor('quiz.json')]).then(function (pair) {
+        var pool = pair[0] || [], ov = pair[1] || {};
+        pool.forEach(function (p) { if (ov[p.id]) p.text = ov[p.id]; });
+        return pool.filter(function (p) { return !(H.active && H.eventSet[p.id]); });
+      });
+    });
   }
 
   /* Show a loading state inside `host`, fetch the corpus, hand it to `init`.
@@ -501,8 +845,11 @@ window.OneEarth = (function () {
 
   return {
     chrome: chrome, loadWorld: loadWorld, boot: boot, esc: esc,
+    detail: detail, prefetch: prefetch, layer: layer, quizPool: quizPool,
     t: t, nf: nf, fmtYear: fmtYear, lang: LANG,
     openGuide: openGuide,
+    hidden: hiddenState, isAdmin: isAdmin, keysOf: keysOf, api: api, me: me,
+    storageKeys: { draft: DRAFT_KEY, reveal: REVEAL_KEY, session: SESSION_KEY },
     themeName: themeName, subjectName: subjectName, valueName: valueName,
     kindName: kindName, placeKindName: placeKindName,
   };

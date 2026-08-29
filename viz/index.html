@@ -150,6 +150,7 @@
 
   /* ---------- detail panel ---------- */
   #detail { max-width: 980px; margin: 0 auto; padding: 10px 28px 60px; display: none; }
+  #detail .d-wait { color: var(--ink-faint); font-style: italic; }
   #detail.open { display: block; animation: rise .45s ease; }
   @keyframes rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
   .d-rule { border: 0; border-top: 1px solid var(--line); margin: 8px 0 34px; }
@@ -420,6 +421,7 @@ OneEarth.boot(document.getElementById('stage'), function initTimeline(WORLD) {
     n.textContent = cinfo[code].name;
     n.setAttribute('fill', cinfo[code].color);
     n.addEventListener('click', () => toggleFocus(code));
+    n.addEventListener('mouseenter', () => OneEarth.prefetch(code));
     const l = el('text', { x: 18, y: y + 16, class: 'lane-local' });
     l.textContent = cinfo[code].name_local;
   });
@@ -460,6 +462,7 @@ OneEarth.boot(document.getElementById('stage'), function initTimeline(WORLD) {
       class: 'ev-dot', 'data-id': e.id,
     }, gDots);
     dot.addEventListener('mouseenter', ev => {
+      OneEarth.prefetch(e.country);   // the lane's prose, ready before the click
       showTip(ev, e);
       guide.setAttribute('x1', p.x); guide.setAttribute('x2', p.x); guide.setAttribute('opacity', .5);
       guideLbl.setAttribute('x', p.x); guideLbl.textContent = e.date.display || fmtYear(e.date.start);
@@ -686,6 +689,7 @@ OneEarth.boot(document.getElementById('stage'), function initTimeline(WORLD) {
     const b = document.createElement('button');
     b.className = 'chip ' + cls;
     b.textContent = label;
+    if (data.kind !== 'theme') b.setAttribute('data-key', data.key);
     b.addEventListener('click', () => toggle(data, b));
     box.appendChild(b);
     chipIndex.push({ btn: b, data });
@@ -983,12 +987,38 @@ OneEarth.boot(document.getElementById('stage'), function initTimeline(WORLD) {
     // timeline and its detail again before calculating the scroll target.
     setWall(false);
     const e = byId[id];
+    const gk = e.alignment && e.alignment.global_key;
+    const others = gk ? events.filter(o => o.id !== e.id && keysOf(o).includes(gk)) : [];
+    // The prose lives in per-country chunks: draw the panel from what is
+    // already here, then again once every voice in the thread has arrived.
+    const all = [e, ...others];
+    const ready = all.every(o => o.loaded);
+    renderDetail(e, others, ready);
+    if (scroll) detail.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    if (ready) return;
+    // one chunk per country, each voice filling in as its book arrives
+    [...new Set(all.map(o => o.country))].forEach(cc => OneEarth.detail([cc]).then(() => {
+      if (detail.getAttribute('data-id') === id) renderDetail(e, others, all.every(o => o.loaded));
+    }, () => {
+      const w = detail.querySelector('.d-wait');
+      if (w && cc === e.country) w.textContent = T('The books did not arrive.') + ' ' + T('try again') + '.';
+    }));
+  }
+
+  function renderDetail(e, others, ready) {
     const c = cinfo[e.country];
     let html = `<hr class="d-rule">
       <div class="d-country" style="color:${c.color}">${c.name} · ${subjectName(e.subject)}</div>
       <div class="d-title">${e.title.en}${e.title.local ? `<span class="d-local" dir="auto">${e.title.local}</span>` : ''}</div>
-      <div class="d-date">${e.date.display || fmtYear(e.date.start)}</div>
-      <p class="d-summary">${e.summary_as_taught}</p>`;
+      <div class="d-date">${e.date.display || fmtYear(e.date.start)}</div>`;
+    if (!e.loaded) {
+      html += `<p class="d-summary d-wait">${T('Opening the textbook…')}</p>`;
+      detail.innerHTML = html;
+      detail.setAttribute('data-id', e.id);
+      detail.className = 'open';
+      return;
+    }
+    html += `<p class="d-summary">${e.summary_as_taught}</p>`;
     if (e.quote) {
       html += `<div class="d-quote quote"><div class="q-orig" dir="auto">${e.quote.text}</div>`;
       if (e.quote.translation_en) html += `<div class="q-tr">${e.quote.translation_en}</div>`;
@@ -1004,31 +1034,28 @@ OneEarth.boot(document.getElementById('stage'), function initTimeline(WORLD) {
     html += `<div class="d-source">${T('Source:')} ${cite}${s.url ? ` — <a href="${s.url}" target="_blank" rel="noopener">${host}</a>` : ''}${s.kind === 'illustrative-sample' ? T(' — illustrative sample, pending real extraction') : (e.status === 'verified' ? T(' — verified against the source text') : '')}</div>`;
 
     const gk = e.alignment && e.alignment.global_key;
-    if (gk) {
+    if (gk && others.length) {
       const keyInfo = alignKeys.find(k => k.key === gk);
-      const others = events.filter(o => o.id !== e.id && keysOf(o).includes(gk));
-      if (others.length) {
-        html += `<div class="d-align"><h3>${keyInfo && keyInfo.kind === 'spirit' ? T('The same spirit, in another book') : T('The same moment, in another book')}</h3>`;
-        if (keyInfo) html += `<p class="align-note">${keyInfo.note} <a class="epi-link" href="tellings.html#k=${encodeURIComponent(gk)}">${T('read all {n} tellings side by side →', { n: nf(others.length + 1) })}</a></p>`;
-        html += `<div class="align-grid">` + others.map(o => {
-          const oc = cinfo[o.country];
-          return `<div class="align-card" style="border-top-color:${oc.color}" data-id="${o.id}" role="button" tabindex="0">
-            <div class="ac-country" style="color:${oc.color}">${oc.name}</div>
-            <div class="ac-title">${o.title.en}</div>
-            <div class="ac-date">${o.date.display || fmtYear(o.date.start)}</div>
-            <div class="ac-sum">${o.summary_as_taught}</div>
-          </div>`;
-        }).join('') + `</div></div>`;
-      }
+      html += `<div class="d-align"><h3>${keyInfo && keyInfo.kind === 'spirit' ? T('The same spirit, in another book') : T('The same moment, in another book')}</h3>`;
+      if (keyInfo) html += `<p class="align-note">${keyInfo.note} <a class="epi-link" href="tellings.html#k=${encodeURIComponent(gk)}">${T('read all {n} tellings side by side →', { n: nf(others.length + 1) })}</a></p>`;
+      html += `<div class="align-grid">` + others.map(o => {
+        const oc = cinfo[o.country];
+        return `<div class="align-card" style="border-top-color:${oc.color}" data-id="${o.id}" role="button" tabindex="0">
+          <div class="ac-country" style="color:${oc.color}">${oc.name}</div>
+          <div class="ac-title">${o.title.en}</div>
+          <div class="ac-date">${o.date.display || fmtYear(o.date.start)}</div>
+          <div class="ac-sum">${o.loaded ? o.summary_as_taught : (ready ? '' : '…')}</div>
+        </div>`;
+      }).join('') + `</div></div>`;
     }
     detail.innerHTML = html;
+    detail.setAttribute('data-id', e.id);
     detail.className = 'open';
     detail.querySelectorAll('.align-card').forEach(card => {
       const open = () => openDetail(card.getAttribute('data-id'), false);
       card.addEventListener('click', open);
       card.addEventListener('keydown', ev => { if (ev.key === 'Enter' || ev.key === ' ') { ev.preventDefault(); open(); } });
     });
-    if (scroll) detail.scrollIntoView({ behavior: 'smooth', block: 'start' });
   }
 
   /* ---------- first paint + deep links ----------

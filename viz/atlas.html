@@ -82,7 +82,8 @@ document.getElementById('legend-hint').textContent =
 document.querySelector('.rotate-hint').textContent =
   OneEarth.t('swipe the map sideways — or turn your phone for the whole world at once');
 OneEarth.boot(document.getElementById('content'), function (D) {
-  const places = ((D.mined && D.mined.places) || []).filter(p => p.lat != null);
+  return OneEarth.layer('places').then(function (placesAll) {
+  const places = placesAll.filter(p => p.lat != null);
   const cinfo = Object.fromEntries(D.countries.map(c => [c.code, c]));
   const evById = Object.fromEntries(D.events.map(e => [e.id, e]));
   const esc = OneEarth.esc;
@@ -170,6 +171,7 @@ OneEarth.boot(document.getElementById('content'), function (D) {
   } else {
     render();
   }
+  });
 });
 </script>
 </body>

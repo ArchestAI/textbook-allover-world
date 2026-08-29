@@ -7,7 +7,8 @@
                       before the corpus arrives.
 
 Run from anywhere:  python3 viz/tools/build_split.py
-Re-run after every data.js regeneration (scripts/build_viz_data.py).
+Re-run after every data.js regeneration (scripts/build_viz_data.py), then
+build_i18n.py and finally build_chunks.py (the tiered files the pages load).
 Nothing here is hand-written data — everything is lifted verbatim from data.js.
 """
 import json

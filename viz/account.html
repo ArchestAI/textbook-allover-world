@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>One Earth — your account</title>
+<meta name="description" content="Sign in or create a One Earth account. Supporters can download the project's material bundles.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="site.css">
+<style>
+  .acct-wrap { width: min(980px, calc(100% - 40px)); margin: 0 auto; padding-bottom: 70px; }
+  .acct-hero { text-align: center; padding: 70px 0 44px; }
+  .acct-hero .kicker { color: var(--gold); font-size: 12px; letter-spacing: .24em; text-transform: uppercase; }
+  .acct-hero h1 { margin-top: 11px; font-size: clamp(32px, 5.5vw, 52px); font-weight: 400; line-height: 1.15; }
+  .acct-hero .lead { max-width: 640px; margin: 16px auto 0; color: var(--ink-dim); font-size: 17px; line-height: 1.75; }
+  .acct-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+  .panel { padding: 28px 30px; background: var(--bg-soft); border: 1px solid var(--line); border-radius: 12px; }
+  .panel h2 { font-size: 22px; font-weight: 400; }
+  .panel h2 small { display: block; margin-top: 3px; color: var(--ink-faint); font-size: 12.5px; letter-spacing: .05em; }
+  .panel > p { margin-top: 8px; color: var(--ink-dim); font-size: 14.5px; }
+  .panel + .panel { margin-top: 18px; }
+  form.acct { margin-top: 18px; display: grid; gap: 12px; }
+  form.acct label { display: grid; gap: 5px; color: var(--ink-faint); font-size: 12px; letter-spacing: .1em; text-transform: uppercase; }
+  form.acct input {
+    padding: 10px 12px; background: var(--bg); border: 1px solid var(--line); border-radius: 7px;
+    color: var(--ink); font: 15.5px var(--serif);
+  }
+  form.acct input:focus { border-color: var(--gold); outline: none; }
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 6px; min-height: 42px; padding: 8px 20px;
+    border: 1px solid var(--gold); border-radius: 999px; background: transparent; color: var(--gold);
+    font: 14px var(--serif); letter-spacing: .04em; cursor: pointer; text-decoration: none;
+  }
+  .btn:hover { background: rgba(201, 168, 106, .12); }
+  .btn.primary { background: var(--gold); color: #171512; }
+  .btn.primary:hover { background: #ddbd7e; }
+  .btn.quiet { border-color: var(--line); color: var(--ink-dim); }
+  .btn.quiet:hover { border-color: var(--gold); color: var(--gold); background: transparent; }
+  .btn[disabled] { opacity: .5; cursor: wait; }
+  .btn.small { min-height: 32px; padding: 4px 13px; font-size: 12.5px; }
+  .msg { min-height: 1.4em; font-size: 14px; color: var(--condemn); }
+  .msg.ok { color: #8fbf8a; }
+  .who { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; }
+  .who .name { font-size: 26px; }
+  .who .mail { color: var(--ink-dim); }
+  .role {
+    display: inline-block; padding: 2px 11px; border-radius: 999px; font-size: 11.5px; letter-spacing: .14em; text-transform: uppercase;
+    border: 1px solid var(--line); color: var(--ink-dim);
+  }
+  .role.donor { border-color: var(--gold); color: var(--gold); }
+  .role.admin { border-color: #b05f52; color: #d68a7e; }
+  .who .actions { margin-left: auto; }
+  .bundles { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 20px; }
+  .bundle { display: flex; flex-direction: column; padding: 20px; border: 1px solid var(--line); border-radius: 9px; background: var(--bg); }
+  .bundle h3 { font-size: 18px; font-weight: 400; }
+  .bundle p { flex: 1; margin-top: 8px; color: var(--ink-dim); font-size: 13.5px; line-height: 1.55; }
+  .bundle .meta { margin-top: 12px; color: var(--ink-faint); font-size: 12px; letter-spacing: .04em; }
+  .bundle .btn { margin-top: 12px; }
+  .bundle.locked { opacity: .7; }
+  .bundle.locked .meta::before { content: '🔒 '; }
+  .note-box { margin-top: 18px; padding: 16px 18px; border: 1px dashed var(--line); border-radius: 9px; color: var(--ink-dim); font-size: 14px; }
+  .note-box a { border-bottom: 1px dotted var(--gold); }
+  .excluded { margin-top: 14px; color: var(--ink-faint); font-size: 12.5px; font-style: italic; }
+  table.users { width: 100%; margin-top: 18px; border-collapse: collapse; font-size: 13.5px; }
+  table.users th { text-align: left; color: var(--ink-faint); font-weight: 400; font-size: 11.5px; letter-spacing: .12em; text-transform: uppercase; padding: 6px 8px; border-bottom: 1px solid var(--line); }
+  table.users td { padding: 9px 8px; border-bottom: 1px solid var(--line); vertical-align: middle; }
+  table.users td small { display: block; color: var(--ink-faint); font-size: 12px; }
+  table.users select, table.users input {
+    padding: 5px 8px; background: var(--bg); border: 1px solid var(--line); border-radius: 6px; color: var(--ink); font: 13px var(--serif);
+  }
+  table.users input { width: 100%; min-width: 120px; }
+  .table-wrap { overflow-x: auto; }
+  .dl-log { margin-top: 14px; color: var(--ink-faint); font-size: 12.5px; }
+  .dl-log li { list-style: none; padding: 3px 0; border-bottom: 1px solid var(--line); }
+  .status-line { margin-top: 12px; font-size: 14px; color: var(--ink-dim); }
+  .status-line b { color: var(--ink); font-weight: 400; }
+  @media (max-width: 760px) {
+    .acct-wrap { width: min(100% - 28px, 980px); }
+    .acct-hero { padding: 48px 0 32px; }
+    .acct-grid, .bundles { grid-template-columns: 1fr; }
+    .panel { padding: 22px 18px; }
+    .who .actions { margin-left: 0; }
+  }
+</style>
+</head>
+<body>
+
+<header id="sitenav" class="site-nav"></header>
+<main class="acct-wrap" id="account">
+  <section class="acct-hero">
+    <div class="kicker" id="acct-kicker"></div>
+    <h1 id="acct-title"></h1>
+    <p class="lead" id="acct-lead"></p>
+  </section>
+  <div id="acct-body"></div>
+</main>
+<footer id="sitefoot" class="site-foot"></footer>
+
+<script src="data-core.js"></script>
+<script src="site.js"></script>
+<script>
+(function () {
+  var T = OneEarth.t, esc = OneEarth.esc, api = OneEarth.api, nf = OneEarth.nf;
+  OneEarth.chrome('account', esc(T('Accounts exist for one reason: to thank supporters with the material behind the site.')));
+  document.title = T('One Earth — your account');
+  document.getElementById('acct-kicker').textContent = T('Your account');
+  document.getElementById('acct-title').textContent = T('Sign in, or create an account');
+  document.getElementById('acct-lead').textContent = T('An account is free. Supporters who donate receive the right to download the project\'s materials — the verified dataset, the mined layers and the site data. The textbooks themselves are never distributed: they remain their publishers\'.');
+
+  var body = document.getElementById('acct-body');
+  var ME = null;
+
+  function roleName(r) { return r === 'admin' ? T('administrator') : r === 'donor' ? T('supporter') : T('member'); }
+  function fmtDate(s) {
+    if (!s) return '—';
+    try { return new Date(s).toLocaleDateString(undefined, { year: 'numeric', month: 'short', day: 'numeric' }); } catch (e) { return s; }
+  }
+  function fmtSize(n) { return n == null ? '' : (n / 1e6).toFixed(n > 1e7 ? 0 : 1) + ' MB'; }
+  function field(label, name, type, extra) {
+    return '<label>' + esc(label) + '<input name="' + name + '" type="' + type + '" ' + (extra || '') + '></label>';
+  }
+  function setMsg(form, text, ok) {
+    var m = form.querySelector('.msg');
+    m.textContent = text || '';
+    m.className = 'msg' + (ok ? ' ok' : '');
+  }
+  function busy(form, on) {
+    form.querySelectorAll('button').forEach(function (b) { b.disabled = on; });
+  }
+
+  /* ---------- no accounts server (plain static deployment) ---------- */
+  function renderNoServer() {
+    body.innerHTML = '<section class="panel"><h2>' + esc(T('Accounts are not available on this copy of the site')) + '</h2>' +
+      '<p>' + esc(T('This deployment serves the pages only; the accounts server is not running here. Everything else works without an account.')) + '</p>' +
+      '<p style="margin-top:14px"><a class="btn quiet" href="support.html">' + esc(T('Support this work')) + ' →</a></p></section>';
+  }
+
+  /* ---------- signed out ---------- */
+  function renderSignedOut() {
+    var canSignUp = ME.features && ME.features.signup;
+    body.innerHTML = '<div class="acct-grid">' +
+      '<section class="panel"><h2>' + esc(T('Sign in')) + '</h2><p>' + esc(T('Welcome back.')) + '</p>' +
+        '<form class="acct" data-form="login" autocomplete="on">' +
+          field(T('E-mail'), 'email', 'email', 'required autocomplete="email"') +
+          field(T('Password'), 'password', 'password', 'required autocomplete="current-password"') +
+          '<div class="msg" aria-live="polite"></div>' +
+          '<div><button class="btn primary" type="submit">' + esc(T('Sign in')) + '</button></div>' +
+        '</form></section>' +
+      '<section class="panel"><h2>' + esc(T('Create an account')) + '</h2>' +
+        (canSignUp
+          ? '<p>' + esc(T('Free, and never required to read the site.')) + '</p>' +
+            '<form class="acct" data-form="signup" autocomplete="on">' +
+              field(T('Name'), 'name', 'text', 'maxlength="80" autocomplete="name"') +
+              field(T('E-mail'), 'email', 'email', 'required autocomplete="email"') +
+              field(T('Password'), 'password', 'password', 'required minlength="8" autocomplete="new-password"') +
+              '<div class="msg" aria-live="polite"></div>' +
+              '<div><button class="btn" type="submit">' + esc(T('Create account')) + '</button></div>' +
+            '</form>'
+          : '<p>' + esc(T('Sign-up is closed at the moment.')) + '</p>') +
+      '</section></div>' +
+      '<div class="note-box">' + esc(T('We store your e-mail, your name, a salted hash of your password, and the dates you signed in and downloaded. Nothing is shared or sold.')) + ' <a href="privacy.html">' + esc(T('privacy')) + '</a></div>';
+
+    body.querySelectorAll('form[data-form]').forEach(function (form) {
+      form.addEventListener('submit', function (ev) {
+        ev.preventDefault();
+        var kind = form.getAttribute('data-form');
+        var data = {};
+        form.querySelectorAll('input').forEach(function (i) { data[i.name] = i.value; });
+        setMsg(form, '');
+        busy(form, true);
+        api('api/' + kind, data).then(function (m) {
+          afterAuth(m);
+        }, function (err) {
+          busy(form, false);
+          setMsg(form, err.message);
+        });
+      });
+    });
+  }
+
+  function afterAuth(m) {
+    ME = m;
+    try {
+      if (m.features && m.features.admin) localStorage.setItem('oe-admin-session', 'account');
+      else if (localStorage.getItem('oe-admin-session') === 'account') localStorage.removeItem('oe-admin-session');
+    } catch (e) {}
+    OneEarth.me(true);
+    location.reload();   // the nav, the admin layer and the hide list all re-read the session
+  }
+
+  /* ---------- signed in ---------- */
+  function renderSignedIn() {
+    var u = ME.user, f = ME.features || {};
+    document.getElementById('acct-title').textContent = T('Welcome, {name}', { name: u.name || u.email });
+    var html = '<section class="panel"><div class="who">' +
+      '<span class="name">' + esc(u.name || u.email) + '</span>' +
+      '<span class="mail">' + esc(u.email) + '</span>' +
+      '<span class="role ' + esc(u.role) + '">' + esc(roleName(u.role)) + '</span>' +
+      '<span class="actions"><button class="btn quiet small" type="button" data-act="logout">' + esc(T('Sign out')) + '</button></span>' +
+      '</div>' +
+      '<div class="status-line">' + esc(T('Member since {d}', { d: fmtDate(u.created) })) +
+      (u.donor_since ? ' · ' + esc(T('supporter since {d}', { d: fmtDate(u.donor_since) })) : '') + '</div>' +
+      '</section>';
+
+    html += '<section class="panel" id="materials"><h2>' + esc(T('Materials')) +
+      '<small>' + esc(f.downloads ? T('Thank you — every bundle is yours to download.') : T('Available to supporters once a donation is confirmed.')) + '</small></h2>' +
+      '<div class="bundles" id="bundles"><p style="color:var(--ink-faint)">' + esc(T('Loading…')) + '</p></div>' +
+      (f.downloads ? '' :
+        '<div class="note-box">' + esc(T('To become a supporter, give through the support page; once the donation is confirmed an administrator opens downloads on this account. Giving is not open yet — this page will say so the moment it is.')) +
+        ' <a href="support.html">' + esc(T('Support this work')) + ' →</a></div>') +
+      '<p class="excluded">' + esc(T('Not included, anywhere, ever: textbook scans, PDFs or full text. The bundles carry the project\'s own records and registries, licensed CC BY 4.0, with short cited quotations that remain their publishers\'.')) + '</p>' +
+      '</section>';
+
+    html += '<section class="panel"><h2>' + esc(T('Change password')) + '</h2>' +
+      '<form class="acct" data-form="password" style="max-width:420px">' +
+        '<input type="text" name="username" value="' + esc(u.email) + '" autocomplete="username" hidden aria-hidden="true" tabindex="-1">' +
+        field(T('Current password'), 'current', 'password', 'required autocomplete="current-password"') +
+        field(T('New password'), 'new', 'password', 'required minlength="8" autocomplete="new-password"') +
+        '<div class="msg" aria-live="polite"></div>' +
+        '<div><button class="btn" type="submit">' + esc(T('Change password')) + '</button></div>' +
+      '</form></section>';
+
+    if (f.admin) {
+      html += '<section class="panel" id="admin-users"><h2>' + esc(T('Accounts')) + '<small>' + esc(T('administrators only')) + '</small></h2>' +
+        '<p>' + esc(T('Mark an account as supporter once its donation is confirmed; the note is for your own records (receipt, date, channel).')) + '</p>' +
+        '<div class="table-wrap"><table class="users"><thead><tr><th>' + esc(T('Who')) + '</th><th>' + esc(T('Role')) + '</th><th>' + esc(T('Note')) + '</th><th></th></tr></thead>' +
+        '<tbody id="users-body"><tr><td colspan="4" style="color:var(--ink-faint)">' + esc(T('Loading…')) + '</td></tr></tbody></table></div>' +
+        '<ul class="dl-log" id="dl-log"></ul>' +
+        '</section>';
+      html += '<section class="panel" id="admin-hidden"><h2>' + esc(T('The hide list')) + '<small>' + esc(T('what the site currently leaves out')) + '</small></h2>' +
+        '<div class="status-line" id="hidden-status">' + esc(T('Loading…')) + '</div>' +
+        '<p style="margin-top:12px">' + esc(T('Hide or restore records from the timeline and tellings pages — the admin bar at the bottom of every page publishes your draft to the site with one click.')) + ' <a href="index.html">' + esc(T('timeline')) + ' →</a></p>' +
+        '</section>';
+    }
+    body.innerHTML = html;
+
+    body.querySelector('[data-act="logout"]').addEventListener('click', function () {
+      api('api/logout', {}).then(function () {
+        try { if (localStorage.getItem('oe-admin-session') === 'account') localStorage.removeItem('oe-admin-session'); } catch (e) {}
+        location.reload();
+      }, function (err) { alert(err.message); });
+    });
+    var pw = body.querySelector('form[data-form="password"]');
+    pw.addEventListener('submit', function (ev) {
+      ev.preventDefault();
+      setMsg(pw, ''); busy(pw, true);
+      api('api/password', { current: pw.current.value, new: pw['new'].value }).then(function () {
+        busy(pw, false); pw.reset(); setMsg(pw, T('Password changed.'), true);
+      }, function (err) { busy(pw, false); setMsg(pw, err.message); });
+    });
+
+    api('api/materials').then(renderBundles, function (err) {
+      document.getElementById('bundles').innerHTML = '<p class="msg">' + esc(err.message) + '</p>';
+    });
+    if (f.admin) { loadUsers(); loadHiddenStatus(); }
+  }
+
+  function renderBundles(res) {
+    var box = document.getElementById('bundles');
+    box.innerHTML = res.bundles.map(function (b) {
+      var meta = res.allowed
+        ? (b.size != null ? fmtSize(b.size) + ' · ' + T('{n} files', { n: nf(b.files) }) : T('{n} files · built on first download', { n: nf(b.files) }))
+        : T('supporters only');
+      return '<article class="bundle' + (res.allowed ? '' : ' locked') + '"><h3>' + esc(b.title) + '</h3><p>' + esc(b.note) + '</p>' +
+        '<div class="meta">' + esc(meta) + '</div>' +
+        (res.allowed ? '<a class="btn small" href="api/materials/' + encodeURIComponent(b.name) + '.zip">' + esc(T('Download')) + ' ↓</a>' : '') +
+        '</article>';
+    }).join('');
+  }
+
+  function loadUsers() {
+    api('api/admin/users').then(function (res) {
+      var tb = document.getElementById('users-body');
+      tb.innerHTML = res.users.map(function (u) {
+        var self = ME.user && u.id === ME.user.id;
+        return '<tr data-id="' + u.id + '"><td>' + esc(u.name) + '<small>' + esc(u.email) + ' · ' + esc(T('joined {d}', { d: fmtDate(u.created) })) +
+          (u.last_login ? ' · ' + esc(T('last sign-in {d}', { d: fmtDate(u.last_login) })) : '') +
+          (u.downloads ? ' · ' + esc(T('{n} downloads', { n: nf(u.downloads) })) : '') + '</small></td>' +
+          '<td><select name="role"' + (self ? ' disabled title="' + esc(T('your own role')) + '"' : '') + '>' +
+            ['member', 'donor', 'admin'].map(function (r) { return '<option value="' + r + '"' + (u.role === r ? ' selected' : '') + '>' + esc(roleName(r)) + '</option>'; }).join('') +
+          '</select></td>' +
+          '<td><input name="donor_note" value="' + esc(u.donor_note || '') + '" placeholder="' + esc(T('receipt, date, channel…')) + '"></td>' +
+          '<td><button class="btn quiet small" type="button" data-act="save">' + esc(T('Save')) + '</button></td></tr>';
+      }).join('') || '<tr><td colspan="4">' + esc(T('No accounts yet.')) + '</td></tr>';
+      tb.querySelectorAll('[data-act="save"]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var tr = btn.closest('tr');
+          var data = { donor_note: tr.querySelector('[name="donor_note"]').value };
+          var sel = tr.querySelector('[name="role"]');
+          if (!sel.disabled) data.role = sel.value;
+          btn.disabled = true; btn.textContent = T('Saving…');
+          api('api/admin/users/' + tr.getAttribute('data-id'), data).then(function () {
+            btn.disabled = false; btn.textContent = T('Saved');
+            setTimeout(function () { btn.textContent = T('Save'); }, 1800);
+          }, function (err) { btn.disabled = false; btn.textContent = T('Save'); alert(err.message); });
+        });
+      });
+    }, function (err) {
+      document.getElementById('users-body').innerHTML = '<tr><td colspan="4" class="msg">' + esc(err.message) + '</td></tr>';
+    });
+    api('api/admin/downloads').then(function (res) {
+      var log = document.getElementById('dl-log');
+      if (!res.downloads.length) { log.innerHTML = ''; return; }
+      log.innerHTML = '<li style="border:0;color:var(--gold);letter-spacing:.12em;text-transform:uppercase;font-size:11px">' + esc(T('Recent downloads')) + '</li>' +
+        res.downloads.slice(0, 20).map(function (d) { return '<li>' + esc(fmtDate(d.at)) + ' · ' + esc(d.email) + ' · ' + esc(d.bundle) + '</li>'; }).join('');
+    }, function () {});
+  }
+
+  function loadHiddenStatus() {
+    api('api/admin/hidden').then(function (res) {
+      var b = res.body || {};
+      var n = (b.events || []).length, k = (b.threads || []).length;
+      document.getElementById('hidden-status').innerHTML =
+        '<b>' + esc(T('{n} events and {k} threads hidden', { n: nf(n), k: nf(k) })) + '</b> · ' +
+        esc(res.source === 'server'
+          ? T('published from the admin bar on {d} by {who}', { d: fmtDate(res.updated), who: res.updated_by })
+          : T('served from the committed hidden.js — nothing published from the server yet'));
+    }, function (err) { document.getElementById('hidden-status').textContent = err.message; });
+  }
+
+  OneEarth.me().then(function (m) {
+    if (m === null) return renderNoServer();
+    ME = m;
+    if (m.user) renderSignedIn(); else renderSignedOut();
+  });
+})();
+</script>
+</body>
+</html>

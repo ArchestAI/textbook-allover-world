@@ -150,19 +150,10 @@ OneEarth.boot(document.getElementById('main'), function (D) {
   ];
   const N_QUOTE = 5;
 
-  /* ---------- quote pool for the sampled questions ---------- */
-  const pool = [];
-  for (const e of events) {
-    const q = e.quote || {};
-    let txt = q.translation_en || '';
-    if (!txt && q.text) {
-      let ascii = 0; for (const ch of q.text) if (ch.charCodeAt(0) < 128) ascii++;
-      if (ascii / q.text.length > 0.9) txt = q.text;
-    }
-    if (!txt || txt.length < 40 || txt.length > 240) continue;
-    if (!e.themes.length || !e.themes.some(distinct)) continue;
-    pool.push({ country: e.country, text: txt, themes: e.themes, id: e.id, title: e.title.en, src: (e.source || {}).title || '' });
-  }
+  /* ---------- quote pool for the sampled questions ----------
+     built at build time (data/quiz.json), in the viewer's language */
+  return OneEarth.quizPool().then(function (poolAll) {
+  const pool = poolAll.filter(p => p.themes.length && p.themes.some(distinct));
 
   const shuffle = arr => { for (let i = arr.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [arr[i], arr[j]] = [arr[j], arr[i]]; } return arr; };
 
@@ -291,6 +282,7 @@ OneEarth.boot(document.getElementById('main'), function (D) {
       answer(q, pick[0], pick[1]);
     }
   }
+  });
 });
 </script>
 </body>

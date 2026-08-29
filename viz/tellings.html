@@ -68,6 +68,7 @@
   .t-source a { border-bottom: 1px dotted var(--gold); }
 
   .thread-foot { margin-top: 70px; text-align: center; }
+  .loading-note { font-style: italic; color: var(--ink-faint); }
   .thread-foot a { font-size: 13.5px; letter-spacing: .06em; border-bottom: 1px dotted var(--gold); padding: 8px 0; display: inline-block; }
 
   /* ---------- index of threads ---------- */
@@ -229,7 +230,7 @@ OneEarth.boot(document.getElementById('main'), function (D) {
           : (k.members.length > 1
               ? T('{n} tellings · 1 country — awaiting partners', { n: nf(k.members.length) })
               : T('1 telling · 1 country — awaiting partners'));
-        html += `<a class="card" href="#k=${encodeURIComponent(k.key)}">
+        html += `<a class="card" href="#k=${encodeURIComponent(k.key)}" data-key="${esc(k.key)}">
           <div class="k-title">${esc(k.title)}</div>
           <div class="k-note">${esc(k.note || '')}</div>
           <div class="k-stat">${stat}</div>
@@ -241,9 +242,11 @@ OneEarth.boot(document.getElementById('main'), function (D) {
     main.innerHTML = html;
   }
 
+  let currentKey = null;
   function renderThread(key) {
     teardownCountryNav();
     main.classList.add('thread-view');
+    currentKey = key;
     const info = alignKeys.find(k => k.key === key);
     const members = membersOf(key);
     if (!info || !members.length) {
@@ -253,6 +256,24 @@ OneEarth.boot(document.getElementById('main'), function (D) {
       return;
     }
     document.title = T('{t} — one event, many tellings', { t: info.title });
+    // The tellings' prose lives in per-country chunks: show the thread's
+    // head at once, the books as soon as every voice has arrived.
+    if (members.every(e => e.loaded)) return renderThreadNow(key, info, members);
+    main.innerHTML = `<div class="thread-shell"><div class="thread-content" data-key="${esc(key)}">
+      <div class="kind-line">${esc(info.kind === 'spirit' ? T('the same spirit') : T('the same moment'))}</div>
+      <h1 class="thread">${esc(info.title)}</h1>
+      ${info.note ? `<p class="note">${esc(info.note)}</p>` : ''}
+      <p class="statline loading-note">${esc(T('Opening the books…'))}</p></div></div>`;
+    window.scrollTo(0, 0);
+    OneEarth.detail(members).then(() => {
+      if (currentKey === key) renderThreadNow(key, info, members);
+    }).catch(() => {
+      const n = main.querySelector('.loading-note');
+      if (n) n.innerHTML = `${esc(T('The books did not arrive.'))} <a href="#k=${encodeURIComponent(key)}" onclick="location.reload()">${esc(T('try again'))}</a>`;
+    });
+  }
+
+  function renderThreadNow(key, info, members) {
 
     // countries enter the story in the order their earliest telling begins
     const byCountry = {};
@@ -273,7 +294,7 @@ OneEarth.boot(document.getElementById('main'), function (D) {
         <hr class="c-rule" style="border-color:${ci.color}">
         <div class="c-name" style="color:${ci.color}">${esc(ci.name)}<span class="c-local">${esc(ci.name_local)}</span></div>`;
       for (const e of byCountry[c]) {
-        html += `<article class="telling">
+        html += `<article class="telling" data-id="${esc(e.id)}">
           <div class="t-title">${esc(e.title.en)}${e.title.local ? `<span class="t-local" dir="auto">${esc(e.title.local)}</span>` : ''}</div>
           <div class="t-meta">${esc(e.date.display || fmtYear(e.date.start))} <span class="subj">· ${esc(subjectName(e.subject))}</span></div>`;
         if (e.quote && e.quote.text) {
@@ -303,9 +324,21 @@ OneEarth.boot(document.getElementById('main'), function (D) {
         <span class="country-mark" aria-hidden="true"></span><span>${esc(cinfo[c].name)}</span>
       </a>`).join('')}</nav>
     </aside>`;
-    main.innerHTML = `<div class="thread-shell">${countryNav}<div class="thread-content">${html}</div></div>`;
+    main.innerHTML = `<div class="thread-shell">${countryNav}<div class="thread-content" data-key="${esc(key)}">${html}</div></div>`;
     setupCountryNav(key, order);
   }
+
+  // a hovered thread card warms its countries' chunks before the click
+  let hoverTimer = null;
+  main.addEventListener('mouseover', ev => {
+    const card = ev.target.closest && ev.target.closest('a.card[data-key]');
+    if (!card) return;
+    clearTimeout(hoverTimer);
+    hoverTimer = setTimeout(() => {
+      [...new Set(membersOf(card.getAttribute('data-key')).map(e => e.country))].forEach(OneEarth.prefetch);
+    }, 180);
+  });
+  main.addEventListener('mouseout', () => clearTimeout(hoverTimer));
 
   function route() {
     const params = new URLSearchParams(decodeURIComponent(location.hash.slice(1)).replace(/^#/, ''));

@@ -80,8 +80,8 @@ document.querySelector('main h1').textContent = OneEarth.t('What the heart is ta
 document.getElementById('lede').textContent =
   OneEarth.t("Every event was read again and asked two questions: what does this telling admire, and what does it condemn? The answers were tagged against one small shared vocabulary — the smallest common denominator of the curricula. What emerges is below: first the values themselves, then each country's loudest lessons.");
 OneEarth.boot(document.getElementById('content'), function (D) {
+  return OneEarth.layer('stance').then(function (stance) {
   const M = D.mined || {};
-  const stance = M.stance || {};
   const vocab = M.values || {};
   const cinfo = Object.fromEntries(D.countries.map(c => [c.code, c]));
   const evById = Object.fromEntries(D.events.map(e => [e.id, e]));
@@ -168,15 +168,16 @@ OneEarth.boot(document.getElementById('content'), function (D) {
       const k = art.dataset.k;
       const body = art.querySelector('.v-body');
       if (!art.classList.contains('open') && !body.innerHTML) {
-        body.innerHTML = D.countries.filter(c => (agg[k] || {})[c.code]).map(c => {
-          const x = exemplar(k, c.code);
-          const line = x.s.a || (x.e.quote && (x.e.quote.translation_en || x.e.quote.text)) || x.e.summary_as_taught;
+        const xs = D.countries.filter(c => (agg[k] || {})[c.code]).map(c => ({ c, x: exemplar(k, c.code) }));
+        const draw = () => body.innerHTML = xs.map(({ c, x }) => {
+          const line = lineOf(x, 220);
           return `<div class="exemplar" style="border-left-color:${c.color}">
             <div class="x-cc" style="color:${c.color}">${esc(c.name)}</div>
             <div class="x-line">${esc(trim(line, 220))}</div>
             <div class="x-ev"><a href="index.html#e=${encodeURIComponent(x.id)}">${esc(x.e.title.en)}</a></div>
           </div>`;
         }).join('');
+        withLines(xs.map(p => p.x), draw);
       }
       art.classList.toggle('open');
       head.setAttribute('aria-expanded', String(art.classList.contains('open')));
@@ -186,6 +187,19 @@ OneEarth.boot(document.getElementById('content'), function (D) {
   });
 
   function trim(s, n) { s = String(s || ''); return s.length > n ? s.slice(0, n - 1) + '…' : s; }
+  // the sentence that carries a stance: the advocates line, else the quote or
+  // summary the stance layer carries for its exemplars, else the event's own
+  function lineOf(x, n) {
+    return x.s.a || x.s.q || x.s.s ||
+      (x.e.quote && (x.e.quote.translation_en || x.e.quote.text)) || trim(x.e.summary_as_taught, n) || '';
+  }
+  // draw now if every exemplar has a line; otherwise fetch the missing
+  // events' chunks first (rare: only when the hide list shifted an exemplar)
+  function withLines(xs, draw) {
+    const missing = xs.filter(x => !lineOf(x, 150) && !x.e.loaded).map(x => x.e);
+    if (!missing.length) return draw();
+    OneEarth.detail(missing).then(draw, draw);
+  }
 
   // ---- section 2: per-lane profiles (share z-scored across lanes) ----
   const keys = Object.keys(vocab);
@@ -206,15 +220,19 @@ OneEarth.boot(document.getElementById('content'), function (D) {
     for (const c of D.countries) z[k][c.code] = (share[k][c.code] - mean) / sd;
   }
 
-  profEl.innerHTML = D.countries.map(c => {
+  const profiles = D.countries.map(c => {
     const cc = c.code;
     const ranked = keys.filter(k => (agg[k] || {})[cc] && agg[k][cc].evs.length >= 2)
       .sort((a, b) => z[b][cc] - z[a][cc]);
-    const ups = ranked.filter(k => vocab[k].valence === 'virtue').slice(0, 3);
-    const downs = ranked.filter(k => vocab[k].valence === 'vice').slice(0, 3);
+    return { c, ups: ranked.filter(k => vocab[k].valence === 'virtue').slice(0, 3),
+             downs: ranked.filter(k => vocab[k].valence === 'vice').slice(0, 3) };
+  });
+  withLines(profiles.flatMap(p => [...p.ups, ...p.downs].map(k => exemplar(k, p.c.code))), () =>
+  profEl.innerHTML = profiles.map(({ c, ups, downs }) => {
+    const cc = c.code;
     const item = (k, color) => {
       const x = exemplar(k, cc);
-      const line = x.s.a || trim(x.e.summary_as_taught, 150);
+      const line = x.s.a || x.s.s || trim(x.e.summary_as_taught, 150);
       const width = Math.min(100, Math.max(8, 30 + z[k][cc] * 25));
       return `<div class="p-item">
         <div class="p-key">${esc(valueName(k))}</div>
@@ -229,7 +247,8 @@ OneEarth.boot(document.getElementById('content'), function (D) {
         <div class="p-col down"><h3>${esc(T('teaches the heart to refuse'))}</h3>${downs.map(k => item(k, 'var(--condemn)')).join('')}</div>
       </div>
     </section>`;
-  }).join('');
+  }).join(''));
+  });
 });
 </script>
 </body>

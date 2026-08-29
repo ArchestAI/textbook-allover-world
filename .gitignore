@@ -28,3 +28,12 @@ data/drafts/
 
 # private visit reports and secrets — generated on the hosting server only
 private/analytics/
+
+# accounts server: the user database and the cached download bundles
+server/oneearth.db*
+server/bundles/
+
+# pre-compressed twins of the tiered corpus (viz/tools/build_chunks.py writes
+# them for nginx gzip_static) — regenerate on deploy rather than commit them
+viz/data/**/*.gz
+viz/i18n/**/*.gz
