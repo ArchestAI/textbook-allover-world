@@ -188,7 +188,7 @@ IMP = [0] * N
 for c in CC:
     idx = [i for i, e in enumerate(EV) if e["country"] == c]
     idx.sort(key=lambda i: (-(EV[i].get("emphasis") or 3), -xdeg[i], -deg[i], T[i]))
-    k = max(6, min(22, round(0.06 * len(idx))))
+    k = max(3, min(8, round(0.03 * len(idx))))
     for i in idx[:k]: IMP[i] = 1
 print("important nodes:", sum(IMP))
 
