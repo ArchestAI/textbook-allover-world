@@ -1,0 +1,68 @@
+<!doctype html><meta charset="utf-8"><title>One Earth · galaxy variants — pick one</title>
+<style>
+body{margin:0;background:#07070c;color:#efe9db;font-family:"Iowan Old Style",Palatino,Georgia,serif;padding:28px 36px}
+h1{font-weight:500;letter-spacing:.18em;font-size:20px;margin:0 0 4px}h1 b{color:#e8c97a;font-weight:500}
+p.lead{color:rgba(240,236,226,.6);font-size:14px;margin:0 0 26px;max-width:900px;line-height:1.6}
+h2{font-weight:500;font-size:15px;letter-spacing:.14em;text-transform:uppercase;color:#e8c97a;margin:34px 0 10px;border-bottom:1px solid rgba(232,201,122,.2);padding-bottom:6px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+figure{margin:0}figure img{width:100%;border-radius:10px;border:1px solid rgba(232,201,122,.15);display:block}
+figcaption{font-size:13px;color:rgba(240,236,226,.75);margin:8px 2px 0;line-height:1.5}figcaption b{color:#efe9db;font-weight:500}
+a{color:#e8c97a}
+.one{grid-template-columns:1fr;max-width:1100px}
+</style>
+<h1>ONE <b>EARTH</b> — thirteen galaxies</h1>
+<p class="lead">Five layouts of the same 3,732 textbook events. Every variant shares the engine: one galaxy per country (nebula colour = country), star colour = the telling's moral stance (gold virtue · blue warning · rose tragedy-and-heroism · grey no stance), star size = emphasis, threads = same event / same spirit / same figure across textbooks. Open the live pages over <code>python3 -m http.server</code> from <code>viz/</code>: 
+<a href="../column.html">column</a> · <a href="../spiral-now.html">spiral-now</a> · <a href="../spiral-past.html">spiral-past</a> · <a href="../clock.html">clock</a> · <a href="../tower.html">tower</a> · <a href="../force.html">force</a> (each page has links to the others, top-left).</p>
+
+<h2>★ column — your spec: y = time, countries as intermingling vertical nebulae</h2>
+<div class="row">
+<figure><img src="column.jpg"><figcaption><b>Overview.</b> Height is strictly time (ruler on the left, era-piecewise scale). Each textbook is a vertical nebula in its own colour; column positions are computed from how many tellings two textbooks share (more shared → closer, edges overlap). Star colour = the country the event is <em>about</em>; the halo is the textbook's own colour.</figcaption></figure>
+<figure><img src="column-top.jpg"><figcaption><b>From above.</b> The x-z cross-section: 13 columns piled by affinity, not by geography.</figcaption></figure>
+<figure><img src="column-greece.jpg"><figcaption><b>Close-up, Greece.</b> Chronological chains run up each column; same-event bridges cross to neighbours at the same height. Linked events sit on the side of their column that faces their partner, in an even time-ordered row.</figcaption></figure>
+<figure><img src="column-thread.jpg"><figcaption><b>World War II</b> — 153 tellings in 11 textbooks lit as one thread at the 1939–45 height.</figcaption></figure>
+<figure><img src="column-gaze-japan.jpg"><figcaption><b>The gaze, Japan.</b> Stars in other columns that are about Japan glow red.</figcaption></figure>
+<figure><img src="column-dive.jpg"><figcaption><b>Pilot view inside the columns</b> — flying up a column is flying through that textbook's time.</figcaption></figure>
+</div>
+
+<h2>A · spiral-now — today at the core, deep past at the rim (earlier proposal)</h2>
+<div class="row">
+<figure><img src="spiral-now.jpg"><figcaption><b>Overview.</b> Two arms per galaxy: national-history arm and world-history arm. Bright dense core = 1945–today. All 13 spirals share the same orientation, so the same era sits at the same spot in every galaxy.</figcaption></figure>
+<figure><img src="spiral-now-greece.jpg"><figcaption><b>Close-up, Greece.</b> Event labels appear as you dive in; thread labels (“The rise of Islam, 7th century”, “The Crusades”) are written along the light-trails that leave the galaxy.</figcaption></figure>
+</div>
+
+<h2>B · spiral-past — deep past at the core, today at the rim</h2>
+<div class="row">
+<figure><img src="spiral-past.jpg"><figcaption><b>Overview.</b> Same arms reversed: modern history is the bright outer ring, antiquity the dim core. Russia (no events before year 0) becomes a ring with a hollow centre.</figcaption></figure>
+<figure><img src="spiral-past-greece.jpg"><figcaption><b>Close-up, Greece.</b></figcaption></figure>
+</div>
+
+<h2>C · clock — flat disc, angle = time (12 o'clock = today)</h2>
+<div class="row">
+<figure><img src="clock.jpg"><figcaption><b>Overview.</b> Each galaxy is a clock face: inner ring national history, outer ring world history, a gap at 12 between Lucy and 2024. Crescent shapes.</figcaption></figure>
+<figure><img src="clock-greece.jpg"><figcaption><b>Close-up, Greece.</b></figcaption></figure>
+</div>
+
+<h2>D · tower — one helix, height = time, thirteen strands</h2>
+<div class="row">
+<figure><img src="tower.jpg"><figcaption><b>Overview.</b> All countries wind up the same column: same height = same era everywhere. Reads as a DNA of world history; least “galaxy”, most “comparison”.</figcaption></figure>
+<figure><img src="tower-greece.jpg"><figcaption><b>Close-up, Greece strand.</b></figcaption></figure>
+</div>
+
+<h2>E · force — one sky: galaxies deform toward each other along their threads</h2>
+<div class="row">
+<figure><img src="force.jpg"><figcaption><b>Overview.</b> Starts from spiral-now, then every linked star drifts toward its partners in other textbooks. Europe/Middle East merge into one nebula; the isolated “only we teach this” stars stay out at the edges.</figcaption></figure>
+<figure><img src="force-greece.jpg"><figcaption><b>Close-up, Greece.</b></figcaption></figure>
+</div>
+
+<h2>Features (shown on spiral-now, identical in every variant)</h2>
+<div class="row">
+<figure><img src="spiral-now-select.jpg"><figcaption><b>Click a star.</b> The card: Greek title, date, emphasis stars, themes, the textbook's own quote + translation, the telling, framing notes, and every other country's telling of the same event / same spirit / same figure — click to jump.</figcaption></figure>
+<figure><img src="spiral-now-thread.jpg"><figcaption><b>Search a thread.</b> “Fall of Constantinople” lights its 18 tellings in 9 galaxies as one constellation, and lists them by country.</figcaption></figure>
+<figure><img src="spiral-now-1500.jpg"><figcaption><b>Time scrubber</b> set to 1500: unborn history goes dark; ▶ play lets the world grow from Lucy to today across all 13 books at once.</figcaption></figure>
+<figure><img src="spiral-now-gaze-japan.jpg"><figcaption><b>The gaze.</b> Click the Japan chip: fly to Japan's galaxy, and every star in the <em>other</em> galaxies that is about Japan lights up — Japan as taught by the world.</figcaption></figure>
+<figure><img src="spiral-now-lens-era.jpg"><figcaption><b>Lens: era.</b> Star colour can also mean theme family, era, or country (switcher top-right).</figcaption></figure>
+<figure><img src="spiral-now-lens-theme.jpg"><figcaption><b>Lens: theme family</b>, close-up on the United States.</figcaption></figure>
+</div>
+<div class="row one">
+<figure><img src="spiral-now-dive.jpg"><figcaption><b>🚀 fly → dive into a star.</b> Pilot mode from the drama galaxy, on textbook events: fly into Japan's WWII star and its telling appears on the light, in the textbook's own words.</figcaption></figure>
+</div>
