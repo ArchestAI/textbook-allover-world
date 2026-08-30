@@ -14,6 +14,8 @@
   #head h1{margin:0;font-size:17px;font-weight:500;letter-spacing:.22em;color:var(--ink);font-family:var(--serif);}
   #head h1 b{color:var(--gold);font-weight:500;}
   #head p{margin:4px 0 0;font-size:11px;color:var(--ink3);letter-spacing:.06em;}
+  #langsel{position:absolute;z-index:7;top:12px;right:334px;background:rgba(10,12,20,.66);border:1px solid rgba(232,201,122,.2);color:var(--ink);border-radius:10px;padding:7px 10px;font-size:12px;font-family:inherit;outline:none;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);cursor:pointer;appearance:none;-webkit-appearance:none;}
+  #langsel option{background:#0a0c14;color:#eee;}
   #vars{margin-top:5px;font-size:10.5px;letter-spacing:.08em;pointer-events:auto;} #vars a{color:var(--ink3);text-decoration:none;margin-right:9px;} #vars a:hover{color:var(--ink);} #vars a.on{color:var(--gold);}
   #tip{position:absolute;z-index:6;pointer-events:none;display:none;max-width:300px;background:rgba(8,10,18,.84);border:1px solid rgba(232,201,122,.16);
        border-radius:9px;padding:8px 11px;font-size:12px;line-height:1.5;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);box-shadow:0 4px 24px rgba(0,0,0,.5);}
@@ -127,7 +129,7 @@
   .sv .sbd{font-size:12.5px;line-height:1.75;opacity:.9;margin-top:14px;text-align:left;}
   .sv .sthru{margin-top:18px;font-size:11px;opacity:.45;letter-spacing:.06em;}
   #err{position:absolute;inset:0;z-index:9;display:none;place-items:center;color:var(--ink2);font-size:14px;text-align:center;padding:30px;}
-  @media (max-width:640px){ #sbox{width:160px} #card{width:calc(100vw - 36px);max-height:46vh} #head p{display:none} #pfly{right:184px} }
+  @media (max-width:640px){ #sbox{width:160px} #card{width:calc(100vw - 36px);max-height:46vh} #head p{display:none} #pfly{right:184px} #langsel{right:262px} }
 </style>
 
 <div id="app">
@@ -147,6 +149,7 @@
     <div id="chips"></div>
   </div>
   <div id="hint">drag · rotate — ⇧ drag · move — scroll · zoom — click · open a telling</div>
+  <select id="langsel" title="language"></select>
   <button id="pfly">🚀 fly</button>
   <div id="pilot">
     <div id="pflash"></div>
@@ -191,10 +194,107 @@ const PAL = D.palette.map(hex), CPAL = CT.map(c=>hex(c.color));
 let lens=D.lenses.about?'about':'stance', CI=D.lenses[lens];
 const ADJ = Array.from({length:Nn},()=>[]);          // [j, w, edgeIdx]
 for (let e=0;e<Ne;e++){ ADJ[EA[e]].push([EB[e],EW[e],e]); ADJ[EB[e]].push([EA[e],EW[e],e]); }
-const SUBN=['national history','world history','literature'];
-document.getElementById('sub').textContent =
-  `${Nn.toLocaleString()} events · ${NC} countries' textbooks · ${Ne.toLocaleString()} threads between them — ${D.variant}`;
+const SUBN=['national history','world history','literature'];   // translated in place when a language loads
+function setSub(){ document.getElementById('sub').textContent =
+  `${Nn.toLocaleString()} ${T('events')} · ${NC} ${T("countries' textbooks")} · ${Ne.toLocaleString()} ${T('threads between them')} — ${D.variant}`; }
 const MAXD = D.cam.dist*1.45, CLAMP_T = D.cam.dist*1.1;
+
+/* ============ languages — the site's five, its ?lang= / oe-lang convention ============ */
+const LANGS=[['en','English'],['zh','中文'],['ja','日本語'],['fr','Français'],['es','Español']];
+function normLang(raw){ const c=String(raw||'').toLowerCase().replace(/_/g,'-').split('-')[0]; return LANGS.some(p=>p[0]===c)?c:null; }
+const LANG=(()=>{ let q=null,s=null; try{ q=normLang(new URLSearchParams(location.search).get('lang')); }catch(e){}
+  if(q){ try{ localStorage.setItem('oe-lang',q); }catch(e){} return q; }
+  try{ s=normLang(localStorage.getItem('oe-lang')); }catch(e){} if(s) return s;
+  let sys=[]; try{ sys=(navigator.languages&&navigator.languages.length)?navigator.languages:[navigator.language]; }catch(e){}
+  for(const l of sys){ const d=normLang(l); if(d) return d; } return 'en'; })();
+try{ document.documentElement.lang = LANG==='zh'?'zh-Hans':LANG; }catch(e){}
+const UI={
+ zh:{"search events, figures, threads…":"搜索事件、人物、线索…","about":"关于","stance":"立场","theme":"主题","era":"时代","country":"国家",
+  "virtue story":"美德叙事","warning story":"警示叙事","tragedy & heroism":"悲剧与英雄","no stance":"无立场",
+  "heroic":"英雄","freedom":"自由","mind":"思想","builders":"建设","wound":"创伤","warning":"警示","none":"无",
+  "deep past":"远古","antiquity":"古代","2000–now":"2000–今","today":"今天","▶ play":"▶ 播放","❚❚ pause":"❚❚ 暂停",
+  "Myr ago":"百万年前","kyr ago":"千年前","BCE":"公元前","year 0":"公元元年","1000 BCE":"公元前1000年","10 000 BCE":"公元前1万年","1 Myr ago":"100万年前",
+  "drag · rotate — ⇧ drag · move — scroll · zoom — click · open a telling":"拖动·旋转 — ⇧拖动·平移 — 滚轮·缩放 — 点击·打开讲述",
+  "🚀 fly":"🚀 飞行","🚀 Choose where to begin":"🚀 选择起点","Choose a textbook and a year. You start inside that country's nebula at that moment, looking toward the future.":"选择一本教科书和一个年份。你将从那个国家星云中的那一刻出发，面向未来。",
+  "cancel":"取消","launch →":"出发 →","search events…":"搜索事件…","nothing found":"没有找到",
+  "no target":"未锁定","targets":"目标","warp":"跃迁","exit":"退出","nearest":"最近","farthest":"最远","search targets…":"搜索目标…","ly":"光年","ly/s":"光年/秒",
+  "mouse: look (the lines run up through time) · Space forward · X back · W/S up/down through time · A/D sideways · Ctrl+wheel: field of view · click a star / T: lock · ⚡ warp · fly straight into a star and it bursts into its telling · ESC pulls back":"鼠标：环视（线沿时间向上）· 空格 前进 · X 后退 · W/S 沿时间上下 · A/D 横移 · Ctrl+滚轮：视野 · 点击星 / T：锁定 · ⚡跃迁 · 正面撞入一颗星，它便绽放出讲述 · ESC 退回",
+  "keep flying to pass through the star → / ESC to pull back":"继续前进即可穿过这颗星 → / ESC 退回",
+  "in this textbook":"同一教科书中","↑ before":"↑ 之前","↓ after":"↓ 之后","same event, other textbooks":"同一事件，其他教科书","same spirit, other stories":"同一精神，不同故事","same figure":"同一人物",
+  "reading the telling…":"正在读取讲述…","open this page over http (python3 -m http.server) to read the telling.":"请通过 http（python3 -m http.server）打开本页以阅读讲述。","no prose for this event.":"此事件没有正文。",
+  "the textbook says":"教科书原文","as taught":"教科书的讲法","framing":"叙事框架","tellings":"种讲述","countries":"个国家","thread":"线索","figure":"人物","other telling":"种其他讲述","other tellings":"种其他讲述",
+  "national history":"本国史","world history":"世界史","literature":"文学","view":"视野","language":"语言",
+  "click: fly · eye: show/hide":"点击：飞往 · 眼睛：显示/隐藏","show / hide this textbook":"显示 / 隐藏这本教科书",
+  "events":"个事件","countries' textbooks":"国的教科书","threads between them":"条线索相连"},
+ ja:{"search events, figures, threads…":"出来事・人物・糸を検索…","about":"対象","stance":"立場","theme":"主題","era":"時代","country":"国",
+  "virtue story":"美徳の物語","warning story":"警告の物語","tragedy & heroism":"悲劇と英雄","no stance":"立場なし",
+  "heroic":"英雄","freedom":"自由","mind":"精神","builders":"建設","wound":"傷","warning":"警告","none":"なし",
+  "deep past":"太古","antiquity":"古代","2000–now":"2000–現在","today":"現在","▶ play":"▶ 再生","❚❚ pause":"❚❚ 停止",
+  "Myr ago":"百万年前","kyr ago":"千年前","BCE":"紀元前","year 0":"紀元元年","1000 BCE":"紀元前1000年","10 000 BCE":"紀元前1万年","1 Myr ago":"100万年前",
+  "drag · rotate — ⇧ drag · move — scroll · zoom — click · open a telling":"ドラッグ・回転 — ⇧ドラッグ・移動 — スクロール・ズーム — クリック・語りを開く",
+  "🚀 fly":"🚀 飛ぶ","🚀 Choose where to begin":"🚀 出発地を選ぶ","Choose a textbook and a year. You start inside that country's nebula at that moment, looking toward the future.":"教科書と年を選んでください。その国の星雲の中、その時代から未来へ向かって出発します。",
+  "cancel":"やめる","launch →":"発進 →","search events…":"出来事を検索…","nothing found":"見つかりません",
+  "no target":"目標なし","targets":"目標一覧","warp":"ワープ","exit":"終了","nearest":"近い順","farthest":"遠い順","search targets…":"目標を検索…","ly":"光年","ly/s":"光年/秒",
+  "mouse: look (the lines run up through time) · Space forward · X back · W/S up/down through time · A/D sideways · Ctrl+wheel: field of view · click a star / T: lock · ⚡ warp · fly straight into a star and it bursts into its telling · ESC pulls back":"マウス：視点（線は時間を上へ）· Space 前進 · X 後退 · W/S 時間を上下 · A/D 横移動 · Ctrl+ホイール：視野 · 星をクリック / T：照準 · ⚡ワープ · 星に正面から突入すると語りが開く · ESC で戻る",
+  "keep flying to pass through the star → / ESC to pull back":"そのまま進めば星を突き抜けます → / ESC で戻る",
+  "in this textbook":"同じ教科書の中で","↑ before":"↑ 前","↓ after":"↓ 後","same event, other textbooks":"同じ出来事、ほかの教科書","same spirit, other stories":"同じ精神、別の物語","same figure":"同じ人物",
+  "reading the telling…":"語りを読み込み中…","open this page over http (python3 -m http.server) to read the telling.":"語りを読むには http（python3 -m http.server）でこのページを開いてください。","no prose for this event.":"この出来事には本文がありません。",
+  "the textbook says":"教科書の言葉","as taught":"教科書の語り","framing":"語りの枠組み","tellings":"の語り","countries":"か国","thread":"糸","figure":"人物","other telling":"の別の語り","other tellings":"の別の語り",
+  "national history":"自国史","world history":"世界史","literature":"文学","view":"視野","language":"言語",
+  "click: fly · eye: show/hide":"クリック：飛ぶ · 目：表示/非表示","show / hide this textbook":"この教科書を表示 / 非表示",
+  "events":"件の出来事","countries' textbooks":"か国の教科書","threads between them":"本の糸"},
+ fr:{"search events, figures, threads…":"chercher événements, figures, fils…","about":"sujet","stance":"posture","theme":"thème","era":"époque","country":"pays",
+  "virtue story":"récit de vertu","warning story":"récit d'avertissement","tragedy & heroism":"tragédie et héroïsme","no stance":"sans posture",
+  "heroic":"héroïque","freedom":"liberté","mind":"esprit","builders":"bâtisseurs","wound":"blessure","warning":"avertissement","none":"aucun",
+  "deep past":"passé lointain","antiquity":"antiquité","2000–now":"2000–aujourd'hui","today":"aujourd'hui","▶ play":"▶ lecture","❚❚ pause":"❚❚ pause",
+  "Myr ago":"Ma","kyr ago":"ka","BCE":"av. J.-C.","year 0":"an 0","1000 BCE":"1000 av. J.-C.","10 000 BCE":"10 000 av. J.-C.","1 Myr ago":"il y a 1 Ma",
+  "drag · rotate — ⇧ drag · move — scroll · zoom — click · open a telling":"glisser · tourner — ⇧ glisser · déplacer — molette · zoom — clic · ouvrir un récit",
+  "🚀 fly":"🚀 voler","🚀 Choose where to begin":"🚀 Choisir le départ","Choose a textbook and a year. You start inside that country's nebula at that moment, looking toward the future.":"Choisissez un manuel et une année. Vous partez de la nébuleuse de ce pays à cet instant, tourné vers l'avenir.",
+  "cancel":"annuler","launch →":"partir →","search events…":"chercher un événement…","nothing found":"rien trouvé",
+  "no target":"pas de cible","targets":"cibles","warp":"saut","exit":"quitter","nearest":"les plus proches","farthest":"les plus lointaines","search targets…":"chercher une cible…","ly":"al","ly/s":"al/s",
+  "mouse: look (the lines run up through time) · Space forward · X back · W/S up/down through time · A/D sideways · Ctrl+wheel: field of view · click a star / T: lock · ⚡ warp · fly straight into a star and it bursts into its telling · ESC pulls back":"souris : regarder (les lignes montent le temps) · Espace avancer · X reculer · W/S monter/descendre le temps · A/D latéral · Ctrl+molette : champ de vision · clic sur une étoile / T : verrouiller · ⚡ saut · foncez droit dans une étoile et elle s'ouvre en récit · Échap recule",
+  "keep flying to pass through the star → / ESC to pull back":"continuez pour traverser l'étoile → / Échap pour reculer",
+  "in this textbook":"dans ce manuel","↑ before":"↑ avant","↓ after":"↓ après","same event, other textbooks":"même événement, autres manuels","same spirit, other stories":"même esprit, autres histoires","same figure":"même figure",
+  "reading the telling…":"lecture du récit…","open this page over http (python3 -m http.server) to read the telling.":"ouvrez cette page via http (python3 -m http.server) pour lire le récit.","no prose for this event.":"pas de texte pour cet événement.",
+  "the textbook says":"le manuel dit","as taught":"tel qu'enseigné","framing":"cadrage","tellings":"récits","countries":"pays","thread":"fil","figure":"figure","other telling":"autre récit","other tellings":"autres récits",
+  "national history":"histoire nationale","world history":"histoire mondiale","literature":"littérature","view":"champ","language":"langue",
+  "click: fly · eye: show/hide":"clic : voler · œil : afficher/masquer","show / hide this textbook":"afficher / masquer ce manuel",
+  "events":"événements","countries' textbooks":"manuels de pays","threads between them":"fils entre eux"},
+ es:{"search events, figures, threads…":"buscar eventos, figuras, hilos…","about":"sobre","stance":"postura","theme":"tema","era":"época","country":"país",
+  "virtue story":"relato de virtud","warning story":"relato de advertencia","tragedy & heroism":"tragedia y heroísmo","no stance":"sin postura",
+  "heroic":"heroico","freedom":"libertad","mind":"mente","builders":"constructores","wound":"herida","warning":"advertencia","none":"ninguno",
+  "deep past":"pasado remoto","antiquity":"antigüedad","2000–now":"2000–hoy","today":"hoy","▶ play":"▶ reproducir","❚❚ pause":"❚❚ pausa",
+  "Myr ago":"Ma","kyr ago":"ka","BCE":"a. C.","year 0":"año 0","1000 BCE":"1000 a. C.","10 000 BCE":"10 000 a. C.","1 Myr ago":"hace 1 Ma",
+  "drag · rotate — ⇧ drag · move — scroll · zoom — click · open a telling":"arrastrar · girar — ⇧ arrastrar · mover — rueda · zoom — clic · abrir un relato",
+  "🚀 fly":"🚀 volar","🚀 Choose where to begin":"🚀 Elige dónde empezar","Choose a textbook and a year. You start inside that country's nebula at that moment, looking toward the future.":"Elige un libro de texto y un año. Partes desde la nebulosa de ese país en ese momento, mirando hacia el futuro.",
+  "cancel":"cancelar","launch →":"despegar →","search events…":"buscar eventos…","nothing found":"nada encontrado",
+  "no target":"sin objetivo","targets":"objetivos","warp":"salto","exit":"salir","nearest":"más cercanos","farthest":"más lejanos","search targets…":"buscar objetivo…","ly":"al","ly/s":"al/s",
+  "mouse: look (the lines run up through time) · Space forward · X back · W/S up/down through time · A/D sideways · Ctrl+wheel: field of view · click a star / T: lock · ⚡ warp · fly straight into a star and it bursts into its telling · ESC pulls back":"ratón: mirar (las líneas suben por el tiempo) · Espacio avanzar · X retroceder · W/S subir/bajar por el tiempo · A/D lateral · Ctrl+rueda: campo de visión · clic en una estrella / T: fijar · ⚡ salto · vuela de frente contra una estrella y estalla en su relato · Esc retrocede",
+  "keep flying to pass through the star → / ESC to pull back":"sigue volando para atravesar la estrella → / Esc para retroceder",
+  "in this textbook":"en este libro","↑ before":"↑ antes","↓ after":"↓ después","same event, other textbooks":"mismo evento, otros libros","same spirit, other stories":"mismo espíritu, otras historias","same figure":"misma figura",
+  "reading the telling…":"leyendo el relato…","open this page over http (python3 -m http.server) to read the telling.":"abre esta página por http (python3 -m http.server) para leer el relato.","no prose for this event.":"no hay texto para este evento.",
+  "the textbook says":"dice el libro","as taught":"tal como se enseña","framing":"encuadre","tellings":"relatos","countries":"países","thread":"hilo","figure":"figura","other telling":"otro relato","other tellings":"otros relatos",
+  "national history":"historia nacional","world history":"historia mundial","literature":"literatura","view":"campo","language":"idioma",
+  "click: fly · eye: show/hide":"clic: volar · ojo: mostrar/ocultar","show / hide this textbook":"mostrar / ocultar este libro",
+  "events":"eventos","countries' textbooks":"libros de texto de países","threads between them":"hilos entre ellos"}};
+function T(s){ const d=UI[LANG]; return (d&&d[s])||s; }
+const LBL=D.labels.slice();                                   // edge-label strings, swapped per language
+const KEYBYTITLE=new Map(D.keys.map(k=>[k.title,k.key]));
+let TTL=LANG==='en'?null:fetch(`../i18n/${LANG}/skeleton.json`).then(r=>r.ok?r.json():null).catch(()=>null).then(s=>{
+  if(!s) return null;
+  const ev=s.events||{};
+  for(let i=0;i<Nn;i++){ const e=ev[EIDS[i]]; if(!e) continue; if(e.title) NAME[i]=e.title; if(e.date) DD[i]=e.date; }
+  const al=s.align||{};
+  for(const k of D.keys){ const a=al[k.key]; if(a&&a.title){ k.title=a.title; } }
+  for(let l=0;l<LBL.length;l++){ const key=KEYBYTITLE.get(D.labels[l]); if(key&&al[key]&&al[key].title) LBL[l]=al[key].title; }
+  const v=s.vocab||{};
+  if(v.countries) for(const c of CT){ if(v.countries[c.code]) c.name=v.countries[c.code]; }
+  if(v.subjects&&v.subjects.length===3) for(let k=0;k<3;k++) SUBN[k]=v.subjects[k];
+  if(v.themes&&v.themes.length===D.themes.length) for(let k=0;k<D.themes.length;k++) D.themes[k]=v.themes[k];
+  return s; });
+(function(){ const sel=document.getElementById('langsel');
+  sel.innerHTML=LANGS.map(([c,n])=>`<option value="${c}" ${c===LANG?'selected':''}>${n}</option>`).join('');
+  sel.onchange=()=>{ try{ localStorage.setItem('oe-lang',sel.value); }catch(e){} const u=new URL(location.href); u.searchParams.set('lang',sel.value); location.href=u.toString(); }; })();
 document.getElementById('vars').innerHTML=['column','spiral-now','spiral-past','clock','tower','force'].map(v=>`<a href="${v}.html" class="${v===D.variant?'on':''}">${v}</a>`).join('');
 
 /* ============ tiny mat4 ============ */
@@ -400,7 +500,7 @@ gl.bindVertexArray(null);
 
 /* ============ camera ============ */
 let FOV = 50*Math.PI/180;
-function setFov(deg){ deg=Math.min(110,Math.max(22,deg)); FOV=deg*Math.PI/180; resize(); toast(`view ${deg.toFixed(0)}°`); }
+function setFov(deg){ deg=Math.min(110,Math.max(22,deg)); FOV=deg*Math.PI/180; resize(); toast(`${T('view')} ${deg.toFixed(0)}°`); }
 let toastT=null; function toast(s){ const t=document.getElementById('toast'); t.textContent=s; t.style.opacity=1; clearTimeout(toastT); toastT=setTimeout(()=>{ t.style.opacity=0; },900); }
 const cam = { th:D.cam.th, ph:D.cam.ph, dist:D.cam.dist, tgt:(D.cam.tgt||[0,0,0]).slice(), vth:0, vph:0, pvx:0, pvy:0, pvz:0 };
 window.__cam = cam;
@@ -463,7 +563,7 @@ function setHover(i){
   if(i<0){ tip.style.display='none'; cvs.style.cursor='grab'; return; }
   cvs.style.cursor='pointer';
   const c=CT[CCI[i]];
-  tip.innerHTML=`<b>${esc(NAME[i])}</b><br><span class="m"><i style="background:${c.color}"></i>${esc(c.name)} · ${esc(DD[i])}${XDEG[i]?` · ${XDEG[i]} other telling${XDEG[i]>1?'s':''}`:''}</span>`;
+  tip.innerHTML=`<b>${esc(NAME[i])}</b><br><span class="m"><i style="background:${c.color}"></i>${esc(c.name)} · ${esc(DD[i])}${XDEG[i]?` · ${XDEG[i]} ${T(XDEG[i]>1?'other tellings':'other telling')}`:''}</span>`;
   tip.style.display='block';
 }
 function isNb(j){ if(selected<0)return false; for(const [k] of ADJ[selected]) if(k===j) return true; return false; }
@@ -478,12 +578,12 @@ function tToYear(t){
   for(let k=1;k<BRK.length;k++){ if(t<=FRAC[k]) return Math.round(lo+(BRK[k]-lo)*(t-flo)/(FRAC[k]-flo)); lo=BRK[k]; flo=FRAC[k]; }
   return 2026;
 }
-function fmtYear(y){ if(y>=2026) return 'today'; if(y<=-100000) return `${(-y/1e6).toFixed(1)} Myr ago`; if(y<=-10000) return `${Math.round(-y/1000)} kyr ago`; return y<0?`${-y} BCE`:`${y}`; }
+function fmtYear(y){ if(y>=2026) return T('today'); if(y<=-100000) return `${(-y/1e6).toFixed(1)} ${T('Myr ago')}`; if(y<=-10000) return `${Math.round(-y/1000)} ${T('kyr ago')}`; return y<0?`${-y} ${T('BCE')}`:`${y}`; }
 let tcut=1, tplay=false;
 const tsl=document.getElementById('tsl'), tlab=document.getElementById('tlab');
 function setCut(t){ tcut=t; tsl.value=Math.round(t*1000); tlab.textContent=fmtYear(tToYear(t)); }
 tsl.addEventListener('input',()=>{ setCut(+tsl.value/1000); tplay=false; document.getElementById('tplay').textContent='▶ play'; lastInteract=performance.now(); });
-document.getElementById('tplay').onclick=()=>{ tplay=!tplay; if(tplay&&tcut>=1) setCut(0); document.getElementById('tplay').textContent=tplay?'❚❚ pause':'▶ play'; lastInteract=performance.now(); };
+document.getElementById('tplay').onclick=()=>{ tplay=!tplay; if(tplay&&tcut>=1) setCut(0); document.getElementById('tplay').textContent=T(tplay?'❚❚ pause':'▶ play'); lastInteract=performance.now(); };
 setCut(1);
 
 /* ============ picking & labels ============ */
@@ -538,7 +638,7 @@ function drawGalaxyNames(boxes){
   hctx.textAlign='start'; hctx.textBaseline='bottom'; hctx.globalAlpha=1;
 }
 const RULER = D.variant==='column' || D.variant==='tower';
-const RULER_Y=[[2000,'2000'],[1945,'1945'],[1900,'1900'],[1800,'1800'],[1500,'1500'],[1000,'1000'],[500,'500'],[0,'year 0'],[-1000,'1000 BCE'],[-10000,'10 000 BCE'],[-1000000,'1 Myr ago']];
+const RULER_Y=[[2000,'2000'],[1945,'1945'],[1900,'1900'],[1800,'1800'],[1500,'1500'],[1000,'1000'],[500,'500'],[0,'year 0'],[-1000,'1000 BCE'],[-10000,'10 000 BCE'],[-1000000,'1 Myr ago']].map(([y,l])=>[y,T(l)]);
 function tOfYear(y){ if(y< -1000){ const a0=Math.log10(3026), a1=Math.log10(6.0e6+2026); return FRAC[0]*(1-(Math.log10(2026-y)-a0)/(a1-a0)); }
   let lo=-1000, flo=FRAC[0]; for(let k=1;k<BRK.length;k++){ if(y<=BRK[k]) return flo+(FRAC[k]-flo)*(y-lo)/(BRK[k]-lo); lo=BRK[k]; flo=FRAC[k]; } return 1; }
 function drawRuler(){
@@ -630,7 +730,7 @@ function drawLabels(){
       for(const [sx,sy] of [[-1,-1],[1,-1],[1,1],[-1,1]]){ hctx.moveTo(x+sx*rr, y+sy*(rr-7)); hctx.lineTo(x+sx*rr, y+sy*rr); hctx.lineTo(x+sx*(rr-7), y+sy*rr); }
       hctx.stroke();
       hctx.font='400 10.5px -apple-system,sans-serif';
-      const dtx=`${distTo(i).toFixed(0)} ly`, dw=hctx.measureText(dtx).width;
+      const dtx=`${distTo(i).toFixed(0)} ${T('ly')}`, dw=hctx.measureText(dtx).width;
       hctx.globalAlpha=0.92; hctx.fillStyle='#ffd98a'; hctx.fillText(dtx, x-dw/2, y+rr+15);
     }
     if(++drawn>(RULER?30:48)) break;
@@ -666,7 +766,7 @@ function drawEdgeLabels(nameBoxes){
     let ok=true;
     for(const p of put){ if((p[0]-px)*(p[0]-px)+(p[1]-py)*(p[1]-py)<19600){ ok=false; break; } }
     if(!ok) continue;
-    const txt=D.labels[EL[e]]; if(!txt||usedTxt.has(txt)) continue;
+    const txt=LBL[EL[e]]; if(!txt||usedTxt.has(txt)) continue;
     const fs=10+Math.min(2.5,(L-TH)/300);
     hctx.font='400 '+fs.toFixed(1)+'px '+SERIF;
     const tw=hctx.measureText(txt).width;
@@ -762,7 +862,14 @@ function cdot(k){ const c=CT[k].color; return `<i style="background:${c};color:$
 const DETAIL={};                                   // country code → promise of {id: detail}
 function detailFor(i){
   const cc=CT[CCI[i]].code;
-  if(!DETAIL[cc]) DETAIL[cc]=fetch(`../data/detail/${cc}.json`).then(r=>{ if(!r.ok) throw new Error(r.status); return r.json(); }).catch(err=>{ DETAIL[cc]=null; throw err; });
+  if(!DETAIL[cc]){
+    const en=fetch(`../data/detail/${cc}.json`).then(r=>{ if(!r.ok) throw new Error(r.status); return r.json(); });
+    const tr=LANG==='en'?Promise.resolve(null):fetch(`../i18n/${LANG}/detail/${cc}.json`).then(r=>r.ok?r.json():null).catch(()=>null);
+    DETAIL[cc]=Promise.all([en,tr]).then(([e,t])=>{ if(!t) return e;             // translated prose over the English chunk; the quote stays in its own script
+      const out={}; for(const id in e){ const x=e[id], y=t[id]; if(!y){ out[id]=x; continue; }
+        out[id]={...x, summary_as_taught:y.sum||x.summary_as_taught, framing_notes:y.fra||x.framing_notes, quote:{...(x.quote||{}), translation_en:y.q||(x.quote||{}).translation_en}}; }
+      return out; }).catch(err=>{ DETAIL[cc]=null; throw err; });
+  }
   return DETAIL[cc].then(d=>d[EIDS[i]]||null);
 }
 function stars(n){ return '★'.repeat(n)+'<span style="opacity:.3">'+'★'.repeat(5-n)+'</span>'; }
@@ -775,43 +882,45 @@ function renderCard(){
   document.getElementById('cst').innerHTML=`${esc(DD[i])} &nbsp;·&nbsp; <b title="emphasis in the textbook">${stars(EM[i])}</b>`;
   let h='';
   const th=TH[i]; if(th.length) h+=`<div style="margin-top:8px">${th.map(t=>`<span class="tg">${esc(D.themes[t])}</span>`).join('')}</div>`;
-  h+=`<div id="cdetail"><div class="wait">reading the telling…</div></div>`;
+  h+=`<div id="cdetail"><div class="wait">${T('reading the telling…')}</div></div>`;
   // threads: same event / same spirit / same figure, grouped
   const byKey=new Map();
   const chain=[];
   for(const [j,w,e] of ADJ[i]){ if(EK[e]===3){ chain.push(j); continue; } const l=EL[e]; if(!byKey.has(l)) byKey.set(l,{k:EK[e],rows:[]}); byKey.get(l).rows.push(j); }
-  if(chain.length){ h+=`<h4>in this textbook</h4>`; for(const j of chain.sort((a,b)=>YR[a]-YR[b])) h+=`<div class="lk" data-i="${j}">${cdot(CCI[j])}<em>${YR[j]<YR[i]||(YR[j]===YR[i]&&j<i)?'↑ before':'↓ after'} · ${esc(shortName(NAME[j],56))}</em><small>${esc(DD[j])}</small></div>`; }
+  if(chain.length){ h+=`<h4>${T('in this textbook')}</h4>`; for(const j of chain.sort((a,b)=>YR[a]-YR[b])) h+=`<div class="lk" data-i="${j}">${cdot(CCI[j])}<em>${T(YR[j]<YR[i]||(YR[j]===YR[i]&&j<i)?'↑ before':'↓ after')} · ${esc(shortName(NAME[j],56))}</em><small>${esc(DD[j])}</small></div>`; }
   const groups=[...byKey.entries()].sort((a,b)=>a[1].k-b[1].k||b[1].rows.length-a[1].rows.length);
   for(const [l,g] of groups){
     const rows=g.rows.sort((a,b)=>YR[a]-YR[b]);
-    h+=`<h4>${g.k===0?'same event, other textbooks':g.k===1?'same spirit, other stories':'same figure'} — <span style="color:var(--gold);text-transform:none;letter-spacing:0">${esc(D.labels[l])}</span></h4>`;
+    h+=`<h4>${T(g.k===0?'same event, other textbooks':g.k===1?'same spirit, other stories':'same figure')} — <span style="color:var(--gold);text-transform:none;letter-spacing:0">${esc(LBL[l])}</span></h4>`;
     for(const j of rows) h+=`<div class="lk" data-i="${j}">${cdot(CCI[j])}<em>${esc(shortName(NAME[j],64))}</em><small>${esc(CT[CCI[j]].name)} · ${esc(DD[j])}</small></div>`;
   }
-  if(ABOUT[i].length) h+=`<h4>about</h4><div class="co">${ABOUT[i].map(k=>`<button data-c="${k}">${cdot(k)}<b>${esc(CT[k].name)}</b></button>`).join('')}</div>`;
+  if(ABOUT[i].length) h+=`<h4>${T('about')}</h4><div class="co">${ABOUT[i].map(k=>`<button data-c="${k}">${cdot(k)}<b>${esc(CT[k].name)}</b></button>`).join('')}</div>`;
   const bd=document.getElementById('cbd'); bd.innerHTML=h; bd.scrollTop=0;
   bd.querySelectorAll('.lk').forEach(b=>b.onclick=()=>select(+b.dataset.i));
   bd.querySelectorAll('button[data-c]').forEach(b=>b.onclick=()=>setGaze(+b.dataset.c));
   cardEl.style.display='flex';
   detailFor(i).then(d=>{ if(selected!==i) return; const el=document.getElementById('cdetail'); if(!el) return; el.innerHTML=detailHTML(d); })
-    .catch(()=>{ const el=document.getElementById('cdetail'); if(el) el.innerHTML='<div class="wait">open this page over http (python3 -m http.server) to read the telling.</div>'; });
+    .catch(()=>{ const el=document.getElementById('cdetail'); if(el) el.innerHTML=`<div class="wait">${T('open this page over http (python3 -m http.server) to read the telling.')}</div>`; });
 }
 function detailHTML(d){
-  if(!d) return '<div class="wait">no prose for this event.</div>';
+  if(!d) return `<div class="wait">${T('no prose for this event.')}</div>`;
   let h='';
   const q=d.quote||{};
-  if(q.text){ h+=`<h4>the textbook says</h4><div class="q">“${esc(q.text)}”</div>`; if(q.translation_en&&q.translation_en!==q.text) h+=`<div class="qt">${esc(q.translation_en)}</div>`; }
-  if(d.summary_as_taught) h+=`<h4>as taught</h4><div class="p">${esc(d.summary_as_taught)}</div>`;
-  if(d.framing_notes) h+=`<h4>framing</h4><div class="fn">${esc(d.framing_notes)}</div>`;
+  if(q.text){ h+=`<h4>${T('the textbook says')}</h4><div class="q">“${esc(q.text)}”</div>`; if(q.translation_en&&q.translation_en!==q.text) h+=`<div class="qt">${esc(q.translation_en)}</div>`; }
+  if(d.summary_as_taught) h+=`<h4>${T('as taught')}</h4><div class="p">${esc(d.summary_as_taught)}</div>`;
+  if(d.framing_notes) h+=`<h4>${T('framing')}</h4><div class="fn">${esc(d.framing_notes)}</div>`;
   const s=d.source||{}; if(s.title) h+=`<div class="src">${esc(s.title)}${s.publisher?` — ${esc(s.publisher)}`:''}${s.year?` · ${s.year}`:''}${q.locator?` · ${esc(q.locator)}`:''}</div>`;
   return h;
 }
 /* country chips: click = fly there; click again = the gaze (how OTHER textbooks teach this country) */
 const chipsEl=document.getElementById('chips');
-chipsEl.innerHTML=CT.map((c,k)=>`<button class="chip" data-c="${k}" title="${esc(c.local)} — click: fly · eye: show/hide">${cdot(k)}${esc(c.name)}<span>${c.n}</span><i class="eye" title="show / hide this textbook">◉</i></button>`).join('');
-chipsEl.querySelectorAll('.chip').forEach(b=>b.onclick=e=>{ const k=+b.dataset.c;
+function renderChips(){ chipsEl.innerHTML=CT.map((c,k)=>`<button class="chip${VIS[k]?'':' off'}" data-c="${k}" title="${esc(c.local)} — ${T('click: fly · eye: show/hide')}">${cdot(k)}${esc(c.name)}<span>${c.n}</span><i class="eye" title="${T('show / hide this textbook')}">${VIS[k]?'◉':'○'}</i></button>`).join('');
+chipsEl.querySelectorAll('.chip').forEach(b=>b.onclick=chipClick); }
+function chipClick(e){ const b=e.currentTarget, k=+b.dataset.c;
   if(e.target.classList.contains('eye')){ setVis(k,!VIS[k]); return; }
   if(!VIS[k]) setVis(k,true);
-  if(gaze===k){ setGaze(-1); return; } flyToCountry(k); setGaze(k); });
+  if(gaze===k){ setGaze(-1); return; } flyToCountry(k); setGaze(k); }
+renderChips();
 function setVis(k,on){                              // hide a textbook: its stars, threads, halo and axis all go dark
   VIS[k]=on?1:0;
   for(let i=0;i<Nn;i++) starVis[i]=VIS[CCI[i]];
@@ -828,11 +937,11 @@ function setGaze(k){ gaze=k; if(selected>=0){ selected=-1; renderCard(); } apply
 function renderChipsState(){ chipsEl.querySelectorAll('.chip').forEach(b=>{ const k=+b.dataset.c; b.classList.toggle('on', k===gaze || (selected>=0&&CCI[selected]===k)); }); }
 /* lens: what the star colour means */
 const lensEl=document.getElementById('lens'), legEl=document.getElementById('legend');
-lensEl.innerHTML=Object.keys(D.lenses).map(k=>`<button data-l="${k}" class="${k===lens?'on':''}">${k}</button>`).join('');
+lensEl.innerHTML=Object.keys(D.lenses).map(k=>`<button data-l="${k}" class="${k===lens?'on':''}">${T(k)}</button>`).join('');
 lensEl.querySelectorAll('button').forEach(b=>b.onclick=()=>setLens(b.dataset.l));
 function setLens(k){ lens=k; CI=D.lenses[k]; fillStarCol(); gl.bindBuffer(gl.ARRAY_BUFFER,starColBuf); gl.bufferSubData(gl.ARRAY_BUFFER,0,starCol);
   lensEl.querySelectorAll('button').forEach(b=>b.classList.toggle('on',b.dataset.l===k));
-  legEl.innerHTML=D.lensMeta[k].map(([n,c])=>`<span><i style="background:${c};color:${c}"></i>${esc(n)}</span>`).join(''); }
+  legEl.innerHTML=D.lensMeta[k].map(([n,c])=>`<span><i style="background:${c};color:${c}"></i>${esc(k==='country'||k==='about'?(CT.find(x=>x.color===c)||{name:n}).name:T(n))}</span>`).join(''); }
 setLens(lens);
 /* search: titles (en + local), shared threads, figures */
 const sinp=document.getElementById('sinp'), sres=document.getElementById('sres');
@@ -851,8 +960,8 @@ function doSearch(q){
   if(!out.length){ sres.style.display='none'; return; }
   sres.innerHTML=out.map((o,k)=> o.t==='ev'
     ? `<div data-k="${k}">${cdot(CCI[o.k])}<b>${esc(NAME[o.k])}</b><span class="e">${esc(DD[o.k])}</span></div>`
-    : o.t==='key' ? `<div data-k="${k}"><i style="background:var(--gold)"></i><b>${esc(D.keys[o.k].title)}</b><span class="e">thread · ${KEYMEM[o.k].length} tellings</span></div>`
-    : `<div data-k="${k}"><i style="background:#fff"></i><b>${esc(D.figs[o.k])}</b><span class="e">figure · ${FIGMEM[o.k].length}</span></div>`).join('');
+    : o.t==='key' ? `<div data-k="${k}"><i style="background:var(--gold)"></i><b>${esc(D.keys[o.k].title)}</b><span class="e">${T('thread')} · ${KEYMEM[o.k].length} ${T('tellings')}</span></div>`
+    : `<div data-k="${k}"><i style="background:#fff"></i><b>${esc(D.figs[o.k])}</b><span class="e">${T('figure')} · ${FIGMEM[o.k].length}</span></div>`).join('');
   sres.style.display='block';
   sres.querySelectorAll('div[data-k]').forEach(d=>d.onclick=()=>pickSearch(+d.dataset.k));
 }
@@ -875,7 +984,7 @@ function showSet(mem,title){
   flyToPoint([cx,cy,cz], Math.max(300, R*2.3), 1800, 0.2);
   // list them in the card
   const byC=new Map(); for(const i of mem){ if(!byC.has(CCI[i])) byC.set(CCI[i],[]); byC.get(CCI[i]).push(i); }
-  document.getElementById('cct').innerHTML=`<i style="background:var(--gold);color:var(--gold)"></i>${mem.length} tellings · ${byC.size} countries`;
+  document.getElementById('cct').innerHTML=`<i style="background:var(--gold);color:var(--gold)"></i>${mem.length} ${T('tellings')} · ${byC.size} ${T('countries')}`;
   document.getElementById('cnm').textContent=title; document.getElementById('clo').textContent=''; document.getElementById('cst').innerHTML='';
   let h='';
   for(const [k,rows] of [...byC.entries()].sort((a,b)=>b[1].length-a[1].length)){
@@ -926,7 +1035,7 @@ function drawTargetIndicator(){
   hctx.globalAlpha=0.95; hctx.fillStyle='#ffd98a';
   hctx.beginPath(); hctx.moveTo(11,0); hctx.lineTo(-6,-7); hctx.lineTo(-6,7); hctx.closePath(); hctx.fill();
   hctx.rotate(-a); hctx.font='500 11.5px '+SERIF;
-  const s=`${shortName(NAME[i],40)} ${distTo(i).toFixed(0)} ly`, tw=hctx.measureText(s).width;
+  const s=`${shortName(NAME[i],40)} ${distTo(i).toFixed(0)} ${T('ly')}`, tw=hctx.measureText(s).width;
   const tx=Math.max(-px+8, Math.min(-tw/2, W-px-tw-8));
   hctx.lineWidth=3; hctx.strokeStyle='rgba(0,0,6,.85)'; hctx.strokeText(s,tx,-14); hctx.fillText(s,tx,-14);
   hctx.restore(); hctx.globalAlpha=1;
@@ -934,9 +1043,9 @@ function drawTargetIndicator(){
 function stepShip(dt){
   const f=shipFwd(), rl=Math.hypot(f[0],f[2])||1, rx=-f[2]/rl, rz=f[0]/rl, k=ship.keys;
   let dx=0,dy=0,dz=0;
-  if(k.w){dx+=f[0];dy+=f[1];dz+=f[2];} if(k.s){dx-=f[0];dy-=f[1];dz-=f[2];}
+  if(k.fwd){dx+=f[0];dy+=f[1];dz+=f[2];} if(k.back){dx-=f[0];dy-=f[1];dz-=f[2];}
   if(k.d){dx+=rx;dz+=rz;} if(k.a){dx-=rx;dz-=rz;}
-  if(k.r||k[' ']) dy+=1; if(k.f||k.c) dy-=1;
+  if(k.up) dy+=1; if(k.down) dy-=1;
   const dl=Math.hypot(dx,dy,dz), sp=ship.speed*(k.shift?3.6:1);
   const tx=dl?dx/dl*sp:0, ty=dl?dy/dl*sp:0, tz=dl?dz/dl*sp:0;
   const g=Math.min(1,dt*3.4), v=ship.vel;
@@ -949,10 +1058,10 @@ function stepShip(dt){
 }
 function updateHUD(){
   if(!ship.on) return;
-  $('pspeed').textContent= TF ? `${fmtYear(yearAtY(ship.pos[1]))} · ${CT[nearestColumn()].name} · ${Math.hypot(...ship.vel).toFixed(0)} ly/s` : `${Math.hypot(...ship.vel).toFixed(0)} ly/s`;
+  $('pspeed').textContent= TF ? `${fmtYear(yearAtY(ship.pos[1]))} · ${CT[nearestColumn()].name} · ${Math.hypot(...ship.vel).toFixed(0)} ${T('ly/s')}` : `${Math.hypot(...ship.vel).toFixed(0)} ${T('ly/s')}`;
   const [ni,nd]=nearestStar();
-  $('pnear').textContent= ni>=0?`nearest: ${shortName(NAME[ni],30)} ${nd.toFixed(0)} ly`:'';
-  $('ptgt').textContent= ship.target>=0?`🎯 ${shortName(NAME[ship.target],30)} · ${TF?fmtYear(YR[ship.target])+' · ':''}${distTo(ship.target).toFixed(0)} ly`:'🎯 no target';
+  $('pnear').textContent= ni>=0?`${T('nearest')}: ${shortName(NAME[ni],30)} ${nd.toFixed(0)} ${T('ly')}`:'';
+  $('ptgt').textContent= ship.target>=0?`🎯 ${shortName(NAME[ship.target],30)} · ${TF?fmtYear(YR[ship.target])+' · ':''}${distTo(ship.target).toFixed(0)} ${T('ly')}`:`🎯 ${T('no target')}`;
 }
 function warpToTarget(){
   if(ship.target<0) return;
@@ -997,41 +1106,38 @@ function buildSunContent(i){
   let h=`<div class="sct">${esc(CT[CCI[i]].name)} · ${esc(SUBN[SUB[i]])} · ${esc(DD[i])}</div><div class="snm">${esc(NAME[i])}</div>`;
   if(LOC[i]) h+=`<div class="sen">${esc(LOC[i])}</div>`;
   h+=`<div id="sundetail"><div class="sbd" style="text-align:center;opacity:.5">…</div></div>`;
-  h+=`<div class="sthru">keep flying to pass through the star → / ESC to pull back</div>`;
+  h+=`<div class="sthru">${T('keep flying to pass through the star → / ESC to pull back')}</div>`;
   svcEl.innerHTML=h;
   detailFor(i).then(d=>{ if(sunFor!==i) return; const el=$('sundetail'); if(!el||!d) return; let s='';
     const q=d.quote||{}; if(q.text) s+=`<div class="sq">“${esc(q.text)}”</div>`; if(q.translation_en&&q.translation_en!==q.text) s+=`<div class="sqt">${esc(q.translation_en)}</div>`;
     if(d.summary_as_taught) s+=`<div class="sbd">${esc(d.summary_as_taught)}</div>`; el.innerHTML=s; }).catch(()=>{});
 }
-function diveVt(i){                       // 0..1: how far into the approach we are (1 = touching), head-on only
+function diveVt(i){                       // 1 only while the ship is IN the star and moving (or, at rest, looking) straight at it
   const d=distTo(i), R=sunR(i);
-  let vt=sstep(2.4,1.0,d/R); if(vt<=0) return 0;
+  if(d>R) return 0;
+  if(d<R*0.35) return 1;                                     // inside the body
   let ux=POS[i*3]-ship.pos[0], uy=POS[i*3+1]-ship.pos[1], uz=POS[i*3+2]-ship.pos[2];
   const ul=Math.hypot(ux,uy,uz)||1; ux/=ul; uy/=ul; uz/=ul;
   const fw=shipFwd(), aim=fw[0]*ux+fw[1]*uy+fw[2]*uz;
   const v=ship.vel, vl=Math.hypot(v[0],v[1],v[2]);
-  const closing = vl>3 ? (v[0]*ux+v[1]*uy+v[2]*uz)/vl : aim;
-  let intent=sstep(0.90,0.985,Math.min(aim,closing));
-  if(d<R*0.9) intent=1;
-  vt*=intent;
-  if(scr[i*3+2]<=0 && d>R) vt*=Math.max(0,1-(d-R)/(R*0.7));
-  return vt;
+  const dir = vl>3 ? (v[0]*ux+v[1]*uy+v[2]*uz)/vl : aim;   // a pass-by has its velocity pointing past the star → no hit
+  return dir>0.96 ? 1 : 0;
 }
-let diveStar=-1;
-function pickDiveStar(){
-  if(ship.target>=0){ const v=diveVt(ship.target); if(v>0.12) return [ship.target,v]; }   // a locked target is always the sun
-  let bi=diveStar, bv=diveStar>=0?diveVt(diveStar):0;
-  if(bv>0.25) return [bi,bv];
+let diveStar=-1, burstStar=-1, burstAt=0;
+function pickDiveStar(){                  // the star we are colliding with, if any — the locked target first
+  if(ship.target>=0 && VIS[CCI[ship.target]] && diveVt(ship.target)>0) return [ship.target,1];
+  let bi=-1,bd=1e18;
   const sx=ship.pos[0], sy=ship.pos[1], sz=ship.pos[2];
   for(let i=0;i<Nn;i++){
-    const dx=POS[i*3]-sx, dy=POS[i*3+1]-sy, dz=POS[i*3+2]-sz; const d2=dx*dx+dy*dy+dz*dz, reach=sunR(i)*2.6;
-    if(d2>reach*reach||i===diveStar||!VIS[CCI[i]]) continue;
-    const v=diveVt(i); if(v>bv+0.02){ bv=v; bi=i; }
+    if(!VIS[CCI[i]]) continue;
+    const dx=POS[i*3]-sx, dy=POS[i*3+1]-sy, dz=POS[i*3+2]-sz; const d2=dx*dx+dy*dy+dz*dz, R=sunR(i);
+    if(d2>R*R||d2>=bd) continue;
+    if(diveVt(i)>0){ bd=d2; bi=i; }
   }
-  return bv>0?[bi,bv]:[-1,0];
+  return bi>=0?[bi,1]:[-1,0];
 }
-function sunExit(){
-  const i=diveStar; if(i<0) return;
+function sunExit(){                       // ESC during the telling: step back out in front of the star
+  const i=burstStar; if(i<0) return;
   const px=POS[i*3], py=POS[i*3+1], pz=POS[i*3+2];
   let ax=ship.pos[0]-px, ay=ship.pos[1]-py, az=ship.pos[2]-pz, l=Math.hypot(ax,ay,az);
   if(l<1){ const f=shipFwd(); ax=-f[0]; ay=-f[1]; az=-f[2]; l=1; }
@@ -1039,36 +1145,35 @@ function sunExit(){
   ship.pos=[px+ax/l*d, py+ay/l*d, pz+az/l*d]; lookToward(px-ship.pos[0], py-ship.pos[1], pz-ship.pos[2]);
   burstStar=-1; sndBlip(); updateHUD();
 }
-let burstStar=-1, burstAt=0;
 function drawSun(now,dt){
-  /* approach: from ~2.4R in, a star flown at head-on swells (its corona grows on the HUD) but shows nothing;
-     touching it (d ≤ R) is the collision — flash, and it bursts into its telling. Pull away past 1.6R and it closes. */
-  let i=-1, g=0, d=0, R=0;
-  if(ship.on){ const pick=pickDiveStar(); i=pick[0]; g=pick[1]; if(i>=0){ d=distTo(i); R=sunR(i); } }
-  if(i!==diveStar){ diveStar=i; }
-  if(i>=0 && d<=R && g>0.5 && burstStar!==i){
+  /* nothing happens on approach — a star keeps its size, so you can pass beside it or through it.
+     Only a head-on contact (inside R, moving straight at it) is a hit: flash, and it bursts into its telling. */
+  let i=-1, d=0, R=0;
+  if(ship.on){ const pick=pickDiveStar(); i=pick[0]; if(i>=0){ d=distTo(i); R=sunR(i); } }
+  diveStar=i;
+  if(i>=0 && burstStar!==i){
     burstStar=i; burstAt=now; buildSunContent(i);
     const fl=$('pflash'); fl.style.transition='none'; fl.style.opacity=0.95; requestAnimationFrame(()=>{ fl.style.transition='opacity 1.1s'; fl.style.opacity=0; });
     sndWarp();
   }
-  if(burstStar>=0 && (burstStar!==i || d>R*1.6)) burstStar=-1;
-  const burst = burstStar>=0 ? Math.min(1,(now-burstAt)/420) : 0;
-  const target = burstStar>=0 ? 1 : g*0.5;                      // before contact: a growing glow, never the wash-out
+  if(burstStar>=0 && distTo(burstStar)>sunR(burstStar)*1.6) burstStar=-1;      // pulled away: it closes
+  const burst = burstStar>=0 ? Math.min(1,(now-burstAt)/520) : 0;
+  const target = burstStar>=0 ? 1 : 0;
   sunA+=(target-sunA)*Math.min(1,dt*(burstStar>=0?10:6)); ship.sunF=sunA;
   if(sunA<0.015 && burstStar<0){ if(sunEl.style.opacity!=='0'){ sunEl.style.opacity=0; vigEl.style.opacity=''; } return; }
-  if(i>=0) sunCol=hex2rgb(D.palette[CI[i]]);
+  const b = burstStar>=0?burstStar:diveStar;
+  if(b>=0) sunCol=hex2rgb(D.palette[CI[b]]);
   const diag=Math.hypot(W,H);
-  const ck = burstStar>=0 ? 1 : sstep(0.5,1,g)*0.6;             // drifts toward centre as it swells, snaps there on burst
   let cx=W/2, cy=H/2;
-  if(i>=0&&scr[i*3+2]>0){ cx=scr[i*3]+(W/2-scr[i*3])*ck; cy=scr[i*3+1]+(H/2-scr[i*3+1])*ck; }
+  if(b>=0&&scr[b*3+2]>0){ const ck=sstep(0,0.6,burst); cx=scr[b*3]+(W/2-scr[b*3])*ck; cy=scr[b*3+1]+(H/2-scr[b*3+1])*ck; }
   const pul=reduceMotion?1:1+0.025*Math.sin(now*0.0021);
-  let rr=(i>=0? R*(uPx/DPR)/Math.max(d,1)*(0.3+0.9*g) : diag*0.3); rr=Math.max(Math.min(rr,diag)*pul, burst*diag*0.9);
+  let rr=Math.max(40, sstep(0,1,burst)*diag*0.95)*pul;                            // blooms out from the star
   const w1=mixW(sunCol,0.78), w2=mixW(sunCol,0.34), A=Math.min(1,0.12+0.88*sunA);
   const grd=hctx.createRadialGradient(cx,cy,0,cx,cy,rr);
   grd.addColorStop(0,`rgba(255,254,250,${A.toFixed(3)})`); grd.addColorStop(0.42,`rgba(${w1[0]},${w1[1]},${w1[2]},${(A*0.94).toFixed(3)})`);
   grd.addColorStop(0.75,`rgba(${w2[0]},${w2[1]},${w2[2]},${(A*0.45).toFixed(3)})`); grd.addColorStop(1,`rgba(${w2[0]},${w2[1]},${w2[2]},0)`);
   hctx.globalAlpha=1; hctx.fillStyle=grd; hctx.fillRect(0,0,W,H);
-  const ca= burstStar>=0 ? sstep(0.12,1,burst) : 0;           // the telling only after the burst
+  const ca= burstStar>=0 ? sstep(0.25,1,burst) : 0;           // the telling only after the burst
   sunEl.style.opacity=ca.toFixed(3); svcEl.style.transform=`scale(${(0.9+0.1*ca).toFixed(3)})`; vigEl.style.opacity=(1-sunA*0.92).toFixed(2);
 }
 let pmSort='near';
@@ -1077,7 +1182,7 @@ function renderPMenu(){
   const q=$('pmsearch').value.trim().toLowerCase(), rows=[];
   for(let i=0;i<Nn;i++){ if(!VIS[CCI[i]]) continue; if(q && !(NAME[i].toLowerCase().includes(q)||(LOC[i]&&LOC[i].toLowerCase().includes(q)))) continue; rows.push([i,distTo(i)]); }
   rows.sort((a,b)=> pmSort==='near'? a[1]-b[1] : b[1]-a[1]); rows.length=Math.min(rows.length,40);
-  $('pmlist').innerHTML=rows.map(([i,d])=>`<div class="prow${i===ship.target?' on':''}" data-i="${i}">${cdot(CCI[i])}<b>${esc(NAME[i])}</b><span>${d.toFixed(0)} ly</span><button class="wp" data-w="${i}" title="warp">⚡</button></div>`).join('');
+  $('pmlist').innerHTML=rows.map(([i,d])=>`<div class="prow${i===ship.target?' on':''}" data-i="${i}">${cdot(CCI[i])}<b>${esc(NAME[i])}</b><span>${d.toFixed(0)} ${T('ly')}</span><button class="wp" data-w="${i}" title="${T('warp')}">⚡</button></div>`).join('');
   $('pmlist').querySelectorAll('.prow').forEach(r=>{ r.onclick=e=>{ if(e.target.classList.contains('wp')) return; setTarget(+r.dataset.i); }; });
   $('pmlist').querySelectorAll('.wp').forEach(b=>b.onclick=()=>{ setTarget(+b.dataset.w); warpToTarget(); $('pmenu').style.display='none'; });
 }
@@ -1086,7 +1191,7 @@ let psCty=-1;
 function openStart(){ fly=null; lastInteract=performance.now();
   if(TF){
     $('psevent').style.display='none'; $('pstime').style.display='block';
-    $('psp').textContent='Choose a textbook and a year. You start inside that country\'s nebula at that moment, looking toward the future.';
+    $('psp').textContent=T("Choose a textbook and a year. You start inside that country's nebula at that moment, looking toward the future.");
     if(psCty<0) psCty = selected>=0?CCI[selected]:(gaze>=0?gaze:9);
     if(selected>=0) $('psyear').value=Math.round(TT[selected]*1000);
     $('pscty').innerHTML=CT.map((c,k)=>`<button data-c="${k}" class="${k===psCty?'on':''}">${cdot(k)}${esc(c.name)}</button>`).join('');
@@ -1100,11 +1205,11 @@ function startPilotAt(ci,t){                               // time-flight launch
   const c=CT[ci]; ship.pos=[c.cx+gaussish(ci)*c.r*0.18, (t-0.5)*HTY, c.cz+gaussish(ci+7)*c.r*0.18]; ship.vel=[0,0,0]; ship.country=ci;
   ship.yaw=0.7; ship.pitch=1.25;                               // start looking up the time axis, toward the future
   ship.on=true; ship.target=-1; applyTargetMask();
-  $('pstart').style.display='none'; $('pfly').style.display='none';
+  $('pstart').style.display='none'; $('pfly').style.display='none'; $('langsel').style.display='none';
   $('sbox').style.display='none'; $('bar').style.display='none'; $('hint').style.display='none';
   $('pilot').style.display='block'; $('pbwarp').disabled=true;
   initAudio(); updateHUD();
-  $('philt').textContent='mouse: look (the lines run up through time) · W/S forward/back · A/D sideways · R/F up/down through time · Ctrl+wheel: field of view · click a star / T: lock · ⚡ warp · fly into a star: it grows, touch it and it bursts into its telling · ESC pulls back';
+  $('philt').textContent=T('mouse: look (the lines run up through time) · Space forward · X back · W/S up/down through time · A/D sideways · Ctrl+wheel: field of view · click a star / T: lock · ⚡ warp · fly straight into a star and it bursts into its telling · ESC pulls back');
   $('philt').style.opacity=1; setTimeout(()=>{ if(ship.on) $('philt').style.opacity=0; },12000);
 }
 function gaussish(k){ const x=Math.sin(k*12.9898)*43758.5453; return (x-Math.floor(x))*2-1; }
@@ -1113,7 +1218,7 @@ function renderStartList(q){
   if(q){ for(let i=0;i<Nn&&idxs.length<9;i++){ if(NAME[i].toLowerCase().includes(q)||(LOC[i]&&LOC[i].toLowerCase().includes(q))) idxs.push(i); } }
   else{ const s=new Set(); if(selected>=0) s.add(selected); for(const i of labelBase.slice(0,3)) s.add(i);
     while(s.size<8){ const r=Math.floor(Math.random()*Nn); if(XDEG[r]>2) s.add(r); } idxs=[...s]; }
-  if(!idxs.length){ $('pslist').innerHTML='<div class="prow"><span>nothing found</span></div>'; return; }
+  if(!idxs.length){ $('pslist').innerHTML=`<div class="prow"><span>${T('nothing found')}</span></div>`; return; }
   if(!idxs.includes(pStartSel)) pStartSel=idxs[0];
   $('pslist').innerHTML=idxs.map(i=>`<div class="prow${i===pStartSel?' on':''}" data-i="${i}">${cdot(CCI[i])}<b>${esc(NAME[i])}</b><span>${esc(DD[i])}</span></div>`).join('');
   $('pslist').querySelectorAll('.prow').forEach(r=>r.onclick=()=>{ pStartSel=+r.dataset.i; $('pslist').querySelectorAll('.prow').forEach(x=>x.classList.toggle('on',+x.dataset.i===pStartSel)); });
@@ -1125,7 +1230,7 @@ function startPilot(i){
   ship.pos=[px+nx*d,py+ny*d,pz+nz*d]; ship.vel=[0,0,0];
   lookToward(px-ship.pos[0],py-ship.pos[1],pz-ship.pos[2]);
   ship.on=true; ship.target=-1; applyTargetMask();
-  $('pstart').style.display='none'; $('pfly').style.display='none';
+  $('pstart').style.display='none'; $('pfly').style.display='none'; $('langsel').style.display='none';
   $('sbox').style.display='none'; $('bar').style.display='none'; $('hint').style.display='none';
   $('pilot').style.display='block'; $('pbwarp').disabled=true;
   initAudio(); updateHUD();
@@ -1136,7 +1241,7 @@ function exitPilot(){
   sunA=0; ship.sunF=0; sunFor=-1; diveStar=-1; burstStar=-1; sunEl.style.opacity=0; vigEl.style.opacity='';
   if(ship.audio) ship.audio.ctx.suspend();
   ship.target=-1; applyTargetMask(); setHover(-1);
-  $('pilot').style.display='none'; $('pmenu').style.display='none'; $('pfly').style.display='';
+  $('pilot').style.display='none'; $('pmenu').style.display='none'; $('pfly').style.display=''; $('langsel').style.display='';
   $('sbox').style.display=''; $('bar').style.display='';
   cam.tgt=[ship.pos[0],ship.pos[1],ship.pos[2]]; clampTgt(); cam.dist=420;
 }
@@ -1145,17 +1250,17 @@ $('pssearch').addEventListener('input',()=>renderStartList($('pssearch').value))
 $('pbexit').onclick=exitPilot; $('pbwarp').onclick=warpToTarget;
 $('pbmenu').onclick=()=>{ const m=$('pmenu'), v=m.style.display==='block'; m.style.display=v?'none':'block'; if(!v){ document.exitPointerLock&&document.exitPointerLock(); renderPMenu(); $('pmsearch').focus(); } };
 $('pmsearch').addEventListener('input',renderPMenu);
-$('pmsort').onclick=()=>{ pmSort=pmSort==='near'?'far':'near'; $('pmsort').textContent=pmSort==='near'?'nearest':'farthest'; renderPMenu(); };
+$('pmsort').onclick=()=>{ pmSort=pmSort==='near'?'far':'near'; $('pmsort').textContent=T(pmSort==='near'?'nearest':'farthest'); renderPMenu(); };
 $('pbsnd').onclick=()=>{ const A=ship.audio; if(!A) return; A.muted=!A.muted; $('pbsnd').textContent=A.muted?'🔇':'🔊'; A.master.gain.setTargetAtTime(A.muted?0:0.05,A.ctx.currentTime,0.1); };
 document.addEventListener('pointerlockchange',()=>{ ship.ptrLock=document.pointerLockElement===cvs; $('pcross').style.opacity=ship.ptrLock?1:0.35; if(ship.ptrLock) setHover(-1); else if(ship.on&&burstStar>=0) sunExit(); });
-const PKEYS={w:'w',arrowup:'w',s:'s',arrowdown:'s',a:'a',arrowleft:'a',d:'d',arrowright:'d',r:'r',f:'f',' ':' ',c:'c',shift:'shift'};
+const PKEYS={' ':'fwd',arrowup:'fwd',x:'back',arrowdown:'back',w:'up',s:'down',r:'up',f:'down',a:'a',arrowleft:'a',d:'d',arrowright:'d',shift:'shift'};
 addEventListener('keydown',e=>{
   if(!ship.on||e.target.tagName==='INPUT') return;
   const kl=e.key.toLowerCase();
   if(kl==='escape'&&burstStar>=0){ sunExit(); return; }
   if(kl==='t'){ const i=pickCenter(); if(i>=0) setTarget(i); return; }
   const k=PKEYS[kl]; if(!k) return; ship.keys[k]=true; lastInteract=performance.now();
-  if(k===' '||kl.startsWith('arrow')) e.preventDefault();
+  if(kl===' '||kl.startsWith('arrow')) e.preventDefault();
 });
 addEventListener('keyup',e=>{ if(!ship.on) return; const k=PKEYS[e.key.toLowerCase()]; if(k) ship.keys[k]=false; });
 addEventListener('blur',()=>{ ship.keys={}; });
@@ -1218,6 +1323,18 @@ const NEBK = D.nebula.gain||1.0;
 cam.dist=D.cam.dist*1.75; cam.th-=0.35;
 setTimeout(()=>{ if(!lastInteract) flyToPoint(cam.tgt.slice(), D.cam.dist, 3400, 0.35); }, 300);
 requestAnimationFrame(frame);
+function applyUI(){
+  setSub(); sinp.placeholder=T('search events, figures, threads…');
+  document.getElementById('hint').textContent=T('drag · rotate — ⇧ drag · move — scroll · zoom — click · open a telling');
+  $('pfly').textContent=T('🚀 fly'); $('tplay').textContent=T(tplay?'❚❚ pause':'▶ play'); tlab.textContent=fmtYear(tToYear(tcut));
+  $('pstart').querySelector('h3').textContent=T('🚀 Choose where to begin'); $('pscancel').textContent=T('cancel'); $('psgo').textContent=T('launch →');
+  $('pssearch').placeholder=T('search events…'); $('pmsearch').placeholder=T('search targets…'); $('pmsort').textContent=T(pmSort==='near'?'nearest':'farthest');
+  $('pbmenu').textContent='🎯 '+T('targets'); $('pbwarp').textContent='⚡ '+T('warp'); $('pbexit').textContent='✕ '+T('exit'); $('ptgt').textContent='🎯 '+T('no target');
+  $('langsel').title=T('language');
+  lensEl.querySelectorAll('button').forEach(b=>b.textContent=T(b.dataset.l)); setLens(lens); renderChips(); renderChipsState();
+}
+applyUI();
+if(TTL) TTL.then(()=>{ applyUI(); if(selected>=0) renderCard(); });
 window.__api={select,flyToCountry,showSet,setLens,setCut,startPilot,startPilotAt,setTarget,warpToTarget,exitPilot,setGaze,setVis,setFov,KEYMEM,FIGMEM};
 console.log('galaxy ready', {nodes:Nn, edges:Ne, variant:D.variant});
 setTimeout(()=>{ document.getElementById('hint').style.opacity=0; }, 14000);
