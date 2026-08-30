@@ -103,6 +103,10 @@
   #pstart{position:absolute;inset:0;z-index:9;display:none;place-items:center;background:rgba(2,3,8,.55);backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px);}
   #pstart .pbox{width:360px;max-width:calc(100vw - 40px);background:rgba(10,12,20,.92);border:1px solid rgba(232,201,122,.2);border-radius:16px;padding:18px;box-shadow:0 12px 60px rgba(0,0,0,.6);}
   #pstart h3{margin:0 0 4px;font-size:15px;font-family:var(--serif);font-weight:500;} #pstart p{margin:0 0 10px;font-size:11.5px;color:var(--ink3);line-height:1.6;}
+  #pscty button{border:1px solid rgba(232,201,122,.18);background:rgba(232,201,122,.06);color:var(--ink2);border-radius:99px;padding:4px 10px;font-size:12px;cursor:pointer;font-family:var(--serif);display:flex;gap:6px;align-items:center;}
+  #pscty button.on{background:rgba(232,201,122,.2);color:var(--ink);border-color:rgba(232,201,122,.5);} #pscty i{width:7px;height:7px;border-radius:50%;}
+  #psyear{-webkit-appearance:none;appearance:none;height:2px;background:linear-gradient(90deg,rgba(74,99,200,.8),rgba(241,233,214,.6),rgba(255,152,96,.9));border-radius:2px;outline:none;}
+  #psyear::-webkit-slider-thumb{-webkit-appearance:none;width:14px;height:14px;border-radius:50%;background:#fff;box-shadow:0 0 10px rgba(255,230,170,.9);cursor:pointer;}
   #pstart input{width:100%;box-sizing:border-box;background:rgba(10,12,20,.66);border:1px solid rgba(232,201,122,.16);color:var(--ink);border-radius:9px;padding:7px 10px;font-size:12.5px;outline:none;font-family:inherit;}
   #pslist{margin:8px 0;max-height:250px;overflow-y:auto;}
   #pstart .pactions{display:flex;gap:8px;justify-content:flex-end;margin-top:6px;}
@@ -153,9 +157,12 @@
   </div>
   <div id="pstart"><div class="pbox">
     <h3>🚀 Choose where to begin</h3>
-    <p>Pick the star you want to launch from. Search, or take one of the suggestions below.</p>
-    <input id="pssearch" placeholder="search events…" autocomplete="off" spellcheck="false">
-    <div id="pslist"></div>
+    <p id="psp">Pick the star you want to launch from. Search, or take one of the suggestions below.</p>
+    <div id="psevent"><input id="pssearch" placeholder="search events…" autocomplete="off" spellcheck="false"><div id="pslist"></div></div>
+    <div id="pstime" style="display:none">
+      <div id="pscty" style="display:flex;flex-wrap:wrap;gap:5px;margin:4px 0 12px"></div>
+      <div style="display:flex;align-items:center;gap:10px"><input id="psyear" type="range" min="0" max="1000" value="760" style="flex:1"><label id="psyl" style="font-family:var(--serif);color:var(--gold);min-width:90px;text-align:right">1945</label></div>
+    </div>
     <div class="pactions"><button id="pscancel">cancel</button><button id="psgo">launch →</button></div>
   </div></div>
   <div id="err"></div>
@@ -168,7 +175,9 @@
 const D   = JSON.parse(document.getElementById('gdata').textContent);
 const NDS = D.nodes, Nn = NDS.name.length, NAME = NDS.name, LOC = NDS.loc, CCI = NDS.cc, YR = NDS.y, DD = NDS.dd;
 const TT = NDS.t, EM = NDS.em, SUB = NDS.sub, TH = NDS.th, KEYS = NDS.keys, FIGS = NDS.figs, ABOUT = NDS.about, STN = NDS.st;
-const SZ = NDS.s, DEG = NDS.deg, XDEG = NDS.xdeg, EIDS = NDS.id;
+const SZ = NDS.s, DEG = NDS.deg, XDEG = NDS.xdeg, EIDS = NDS.id, IMP = NDS.imp||[];
+const TF = D.variant==='column', HTY = 2000;                 // time-flight: screen ⟂ y, forward = the future
+function yearAtY(y){ return tToYear(Math.min(1,Math.max(0,y/HTY+0.5))); }
 const CT = D.countries, NC = CT.length;
 const EA = D.edges.a, EB = D.edges.b, EW = D.edges.w, EK = D.edges.k, EL = D.edges.l, Ne = EA.length;
 const POS = new Float32Array(Nn*3);
@@ -539,7 +548,13 @@ function drawLabels(){
   if(ship.on&&ship.target>=0) cands.push([ship.target,3]);
   if(hovered>=0) cands.push([hovered,3]);
   if(gaze>=0&&selected<0){ let n=0; for(let i=0;i<Nn&&n<40;i++) if(ABOUT[i].includes(gaze)&&scr[i*3+2]>0){ cands.push([i,2]); n++; } }
-  for(const i of labelBase) cands.push([i,1]);
+  if(ship.on&&TF){
+    const cc=nearestColumn(), near=[];
+    for(let i=0;i<Nn;i++){ if(CCI[i]!==cc||scr[i*3+2]<=0) continue; near.push([i,distTo(i)]); }
+    near.sort((a,b)=>a[1]-b[1]);
+    for(const [i] of near.slice(0,10)) cands.push([i,2]);
+    for(let i=0;i<Nn;i++) if(IMP[i]&&scr[i*3+2]>0) cands.push([i,4]);           // 4 = important, gold
+  } else for(const i of labelBase) cands.push([i,1]);
   let drawn=0, tgtDrawn=false; const seen=new Set();
   hctx.textBaseline='bottom';
   for(const [i,pr] of cands){
@@ -550,11 +565,11 @@ function drawLabels(){
     const x=scr[i*3], y=scr[i*3+1];
     if(x<-40||x>W+40||y<-20||y>H+30) continue;
     const rPx=(1.5+SZ[i]*23)*uPx/w/DPR;
-    let fs = 5 + rPx*0.55; if(pr===3) fs=Math.max(fs,16); if(pr===2) fs=Math.max(fs,11.5);
+    let fs = 5 + rPx*0.55; if(pr===3) fs=Math.max(fs,16); if(pr===2) fs=Math.max(fs,11.5); if(pr===4) fs=Math.max(Math.min(fs,15),10.5);
     if(fs<(RULER?11.5:9.8) && pr===1) continue;
     fs=Math.min(fs, pr===3?22:17);
     const dimOther = selected>=0 && pr===1 && i!==selected;
-    let al = Math.min(1, (fs-7)/9) * (pr===3?1:pr===2?0.92:0.78);
+    let al = Math.min(1, (fs-7)/9) * (pr===3?1:pr===2?0.92:pr===4?0.9:0.78);
     if(dimOther) al*=0.35;
     const nm=shortName(NAME[i], pr>=2?60:34);
     hctx.font=(pr>=2?'500 ':'400 ')+fs+'px '+SERIF;
@@ -567,9 +582,9 @@ function drawLabels(){
     const isTgt = ship.on && i===ship.target;
     hctx.globalAlpha=al*0.9; hctx.lineWidth=Math.max(2.5,fs*0.18); hctx.strokeStyle='rgba(0,0,6,0.85)';
     hctx.strokeText(nm,bx,by_+fs);
-    hctx.globalAlpha=al; hctx.fillStyle= isTgt ? '#ffd98a' : pr>=2 ? '#ffffff' : 'rgba(236,232,220,0.94)';
+    hctx.globalAlpha=al; hctx.fillStyle= (isTgt||pr===4) ? '#ffd98a' : pr>=2 ? '#ffffff' : 'rgba(236,232,220,0.94)';
     hctx.fillText(nm,bx,by_+fs);
-    if(pr>=2 && fs>=12){                                  // small country · year line under important labels
+    if(pr>=2 && pr!==4 && fs>=12){                        // small country · year line under important labels
       hctx.font='400 10px '+'-apple-system,"Helvetica Neue",sans-serif';
       const sub=`${CT[CCI[i]].name} · ${DD[i]}`, sw=hctx.measureText(sub).width;
       hctx.globalAlpha=al*0.7; hctx.lineWidth=2.2; hctx.strokeText(sub,x-sw/2,by_+fs+12); hctx.fillStyle=CT[CCI[i]].color; hctx.fillText(sub,x-sw/2,by_+fs+12);
@@ -594,7 +609,7 @@ function drawLabels(){
 
 /* ---- edge labels: the thread two stars share (shared event key or figure), written along the line ---- */
 function drawEdgeLabels(nameBoxes){
-  if(cam.dist>1400) return;
+  if(cam.dist>1400 || (ship.on&&TF)) return;             // in time-flight only star names: nearest ten + the important ones in gold
   const TH=170, m=VP, zf=Math.min(1,(1400-cam.dist)/450);
   const cand=[];
   for(let e=0;e<Ne;e++){
@@ -664,7 +679,9 @@ cvs.addEventListener('pointerdown',e=>{
 });
 cvs.addEventListener('pointermove',e=>{
   if(ship.on){
-    if(ship.ptrLock){ ship.yaw-=e.movementX*0.0021; ship.pitch=Math.max(-1.45,Math.min(1.45,ship.pitch-e.movementY*0.0021)); }
+    if(ship.ptrLock){
+      if(TF){ const g=0.55; ship.pos[0]+=(e.movementX*CR[0]-e.movementY*CU[0])*g; ship.pos[2]+=(e.movementX*CR[2]-e.movementY*CU[2])*g; }
+      else { ship.yaw-=e.movementX*0.0021; ship.pitch=Math.max(-1.45,Math.min(1.45,ship.pitch-e.movementY*0.0021)); } }
     else { setHover(pick(e.clientX,e.clientY)); const t=document.getElementById('tip'); t.style.left=Math.min(e.clientX+14,W-310)+'px'; t.style.top=(e.clientY+16)+'px'; }
     return; }
   const prev=ptrs.get(e.pointerId);
@@ -833,10 +850,11 @@ addEventListener('keydown',e=>{ if(e.key==='/'&&!ship.on&&document.activeElement
 document.addEventListener('pointerdown',e=>{ if(!document.getElementById('sbox').contains(e.target)) sres.style.display='none'; });
 
 /* ============ pilot mode: first-person spaceship ============ */
-const ship={on:false,pos:[0,0,0],yaw:0,pitch:0,vel:[0,0,0],speed:90,keys:{},target:-1,ptrLock:false,audio:null,hudT:0};
+const ship={on:false,pos:[0,0,0],yaw:0,pitch:0,vel:[0,0,0],speed:90,keys:{},target:-1,ptrLock:false,audio:null,hudT:0,country:-1};
 window.__ship=ship;
 const $=id=>document.getElementById(id);
-function shipFwd(){ const cp=Math.cos(ship.pitch); return [cp*Math.sin(ship.yaw), Math.sin(ship.pitch), cp*Math.cos(ship.yaw)]; }
+function shipFwd(){ if(TF) return [0,1,0]; const cp=Math.cos(ship.pitch); return [cp*Math.sin(ship.yaw), Math.sin(ship.pitch), cp*Math.cos(ship.yaw)]; }
+function nearestColumn(){ let b=-1,bd=1e18; for(let k=0;k<NC;k++){ const dx=CT[k].cx-ship.pos[0], dz=CT[k].cz-ship.pos[2], d=dx*dx+dz*dz; if(d<bd){bd=d;b=k;} } return b; }
 function lookToward(dx,dy,dz){ const l=Math.hypot(dx,dy,dz)||1; ship.pitch=Math.asin(Math.max(-1,Math.min(1,dy/l))); ship.yaw=Math.atan2(dx,dz); }
 function distTo(i){ return Math.hypot(POS[i*3]-ship.pos[0],POS[i*3+1]-ship.pos[1],POS[i*3+2]-ship.pos[2]); }
 function nearestStar(){ let bi=-1,bd=1e18;
@@ -866,27 +884,28 @@ function drawTargetIndicator(){
   hctx.restore(); hctx.globalAlpha=1;
 }
 function stepShip(dt){
-  const f=shipFwd(), rl=Math.hypot(f[0],f[2])||1, rx=-f[2]/rl, rz=f[0]/rl, k=ship.keys;
+  const f=shipFwd(), rl=Math.hypot(f[0],f[2])||1, rx=TF?CR[0]:-f[2]/rl, rz=TF?CR[2]:f[0]/rl, k=ship.keys;
   let dx=0,dy=0,dz=0;
   if(k.w){dx+=f[0];dy+=f[1];dz+=f[2];} if(k.s){dx-=f[0];dy-=f[1];dz-=f[2];}
   if(k.d){dx+=rx;dz+=rz;} if(k.a){dx-=rx;dz-=rz;}
-  if(k.r||k[' ']) dy+=1; if(k.f||k.c) dy-=1;
+  if(TF){ if(k.r||k[' ']){dx+=CU[0];dz+=CU[2];} if(k.f||k.c){dx-=CU[0];dz-=CU[2];} }
+  else { if(k.r||k[' ']) dy+=1; if(k.f||k.c) dy-=1; }
   const dl=Math.hypot(dx,dy,dz), sp=ship.speed*(k.shift?3.6:1);
   const tx=dl?dx/dl*sp:0, ty=dl?dy/dl*sp:0, tz=dl?dz/dl*sp:0;
   const g=Math.min(1,dt*3.4), v=ship.vel;
   v[0]+=(tx-v[0])*g; v[1]+=(ty-v[1])*g; v[2]+=(tz-v[2])*g;
   ship.pos[0]+=v[0]*dt; ship.pos[1]+=v[1]*dt; ship.pos[2]+=v[2]*dt;
-  const R=Math.hypot(ship.pos[0],ship.pos[1],ship.pos[2]);
-  if(R>MAXD){ const s=MAXD/R; ship.pos[0]*=s; ship.pos[1]*=s; ship.pos[2]*=s; }
+  if(TF){ ship.pos[1]=Math.max(-HTY*0.56,Math.min(HTY*0.58,ship.pos[1])); const Rxz=Math.hypot(ship.pos[0],ship.pos[2]); if(Rxz>2200){ ship.pos[0]*=2200/Rxz; ship.pos[2]*=2200/Rxz; } }
+  else { const R=Math.hypot(ship.pos[0],ship.pos[1],ship.pos[2]); if(R>MAXD){ const s=MAXD/R; ship.pos[0]*=s; ship.pos[1]*=s; ship.pos[2]*=s; } }
   audioTick(Math.min(1,Math.hypot(v[0],v[1],v[2])/(ship.speed*3.6)));
   if((ship.hudT=(ship.hudT+1)%6)===0) updateHUD();
 }
 function updateHUD(){
   if(!ship.on) return;
-  $('pspeed').textContent=`${Math.hypot(...ship.vel).toFixed(0)} ly/s`;
+  $('pspeed').textContent= TF ? `${fmtYear(yearAtY(ship.pos[1]))} · ${CT[nearestColumn()].name} · ${Math.hypot(...ship.vel).toFixed(0)} ly/s` : `${Math.hypot(...ship.vel).toFixed(0)} ly/s`;
   const [ni,nd]=nearestStar();
   $('pnear').textContent= ni>=0?`nearest: ${shortName(NAME[ni],30)} ${nd.toFixed(0)} ly`:'';
-  $('ptgt').textContent= ship.target>=0?`🎯 ${shortName(NAME[ship.target],30)} ${distTo(ship.target).toFixed(0)} ly`:'🎯 no target';
+  $('ptgt').textContent= ship.target>=0?`🎯 ${shortName(NAME[ship.target],30)} · ${TF?fmtYear(YR[ship.target])+' · ':''}${distTo(ship.target).toFixed(0)} ly`:'🎯 no target';
 }
 function warpToTarget(){
   if(ship.target<0) return;
@@ -894,8 +913,8 @@ function warpToTarget(){
   let ax=ship.pos[0]-px, ay=ship.pos[1]-py, az=ship.pos[2]-pz, l=Math.hypot(ax,ay,az);
   if(l<1){ ax=0; ay=0; az=1; l=1; }
   const d=sunR(i)*1.02;
-  ship.pos=[px+ax/l*d, py+ay/l*d, pz+az/l*d]; ship.vel=[0,0,0];
-  lookToward(px-ship.pos[0],py-ship.pos[1],pz-ship.pos[2]);
+  if(TF){ ship.pos=[px, py-d, pz]; ship.vel=[0,0,0]; }
+  else { ship.pos=[px+ax/l*d, py+ay/l*d, pz+az/l*d]; ship.vel=[0,0,0]; lookToward(px-ship.pos[0],py-ship.pos[1],pz-ship.pos[2]); }
   const fl=$('pflash'); fl.style.transition='none'; fl.style.opacity=0.85;
   requestAnimationFrame(()=>{ fl.style.transition='opacity .6s'; fl.style.opacity=0; });
   sndWarp(); updateHUD();
@@ -947,7 +966,7 @@ function diveVt(i){
   const fw=shipFwd(), aim=fw[0]*ux+fw[1]*uy+fw[2]*uz;
   const v=ship.vel, vl=Math.hypot(v[0],v[1],v[2]);
   const closing = vl>3 ? (v[0]*ux+v[1]*uy+v[2]*uz)/vl : aim;
-  let intent=sstep(0.93,0.990,Math.min(aim,closing));
+  let intent= TF ? sstep(0.86,0.975,Math.min(aim,closing)) : sstep(0.93,0.990,Math.min(aim,closing));
   if(d<R*0.9) intent=1;
   vt*=intent;
   if(scr[i*3+2]<=0 && d>R) vt*=Math.max(0,1-(d-R)/(R*0.7));
@@ -971,8 +990,9 @@ function sunExit(){
   const px=POS[i*3], py=POS[i*3+1], pz=POS[i*3+2];
   let ax=ship.pos[0]-px, ay=ship.pos[1]-py, az=ship.pos[2]-pz, l=Math.hypot(ax,ay,az);
   if(l<1){ const f=shipFwd(); ax=-f[0]; ay=-f[1]; az=-f[2]; l=1; }
-  const d=sunR(i)*1.4; ship.pos=[px+ax/l*d, py+ay/l*d, pz+az/l*d]; ship.vel=[0,0,0]; ship.keys={};
-  lookToward(px-ship.pos[0], py-ship.pos[1], pz-ship.pos[2]); sndBlip(); updateHUD();
+  const d=sunR(i)*1.4; ship.vel=[0,0,0]; ship.keys={};
+  if(TF){ ship.pos=[px, py-d, pz]; } else { ship.pos=[px+ax/l*d, py+ay/l*d, pz+az/l*d]; lookToward(px-ship.pos[0], py-ship.pos[1], pz-ship.pos[2]); }
+  sndBlip(); updateHUD();
 }
 function drawSun(now,dt){
   let i=-1, vt=0, d=0, R=0;
@@ -1011,7 +1031,31 @@ function renderPMenu(){
   $('pmlist').querySelectorAll('.wp').forEach(b=>b.onclick=()=>{ setTarget(+b.dataset.w); warpToTarget(); $('pmenu').style.display='none'; });
 }
 let pStartSel=0;
-function openStart(){ fly=null; lastInteract=performance.now(); pStartSel = selected>=0?selected:labelBase[0]; $('pssearch').value=''; renderStartList(''); $('pstart').style.display='grid'; }
+let psCty=-1;
+function openStart(){ fly=null; lastInteract=performance.now();
+  if(TF){
+    $('psevent').style.display='none'; $('pstime').style.display='block';
+    $('psp').textContent='Choose a textbook and a year. You start inside that country\'s nebula at that moment, looking toward the future.';
+    if(psCty<0) psCty = selected>=0?CCI[selected]:(gaze>=0?gaze:9);
+    if(selected>=0) $('psyear').value=Math.round(TT[selected]*1000);
+    $('pscty').innerHTML=CT.map((c,k)=>`<button data-c="${k}" class="${k===psCty?'on':''}">${cdot(k)}${esc(c.name)}</button>`).join('');
+    $('pscty').querySelectorAll('button').forEach(b=>b.onclick=()=>{ psCty=+b.dataset.c; $('pscty').querySelectorAll('button').forEach(x=>x.classList.toggle('on',+x.dataset.c===psCty)); });
+    $('psyl').textContent=fmtYear(tToYear(+$('psyear').value/1000));
+  } else { pStartSel = selected>=0?selected:labelBase[0]; $('pssearch').value=''; renderStartList(''); }
+  $('pstart').style.display='grid'; }
+$('psyear').addEventListener('input',()=>{ $('psyl').textContent=fmtYear(tToYear(+$('psyear').value/1000)); });
+function startPilotAt(ci,t){                               // time-flight launch: inside the column, at that year
+  select(-1,false); setHover(-1); fly=null; lastInteract=performance.now(); gaze=-1; renderChipsState();
+  const c=CT[ci]; ship.pos=[c.cx+gaussish(ci)*c.r*0.18, (t-0.5)*HTY, c.cz+gaussish(ci+7)*c.r*0.18]; ship.vel=[0,0,0]; ship.country=ci;
+  ship.on=true; ship.target=-1; applyTargetMask();
+  $('pstart').style.display='none'; $('pfly').style.display='none';
+  $('sbox').style.display='none'; $('bar').style.display='none'; $('hint').style.display='none';
+  $('pilot').style.display='block'; $('pbwarp').disabled=true;
+  initAudio(); updateHUD();
+  $('philt').textContent='W/S: forward into the future / back into the past · mouse or A/D R/F: slide across the plane · click a star / T: lock · ⚡ warp · fly into a star to read its telling · ESC pulls back';
+  $('philt').style.opacity=1; setTimeout(()=>{ if(ship.on) $('philt').style.opacity=0; },12000);
+}
+function gaussish(k){ const x=Math.sin(k*12.9898)*43758.5453; return (x-Math.floor(x))*2-1; }
 function renderStartList(q){
   q=(q||'').trim().toLowerCase(); let idxs=[];
   if(q){ for(let i=0;i<Nn&&idxs.length<9;i++){ if(NAME[i].toLowerCase().includes(q)||(LOC[i]&&LOC[i].toLowerCase().includes(q))) idxs.push(i); } }
@@ -1044,7 +1088,7 @@ function exitPilot(){
   $('sbox').style.display=''; $('bar').style.display='';
   cam.tgt=[ship.pos[0],ship.pos[1],ship.pos[2]]; clampTgt(); cam.dist=420;
 }
-$('pfly').onclick=openStart; $('psgo').onclick=()=>startPilot(pStartSel); $('pscancel').onclick=()=>{ $('pstart').style.display='none'; };
+$('pfly').onclick=openStart; $('psgo').onclick=()=>{ if(TF) startPilotAt(psCty, +$('psyear').value/1000); else startPilot(pStartSel); }; $('pscancel').onclick=()=>{ $('pstart').style.display='none'; };
 $('pssearch').addEventListener('input',()=>renderStartList($('pssearch').value));
 $('pbexit').onclick=exitPilot; $('pbwarp').onclick=warpToTarget;
 $('pbmenu').onclick=()=>{ const m=$('pmenu'), v=m.style.display==='block'; m.style.display=v?'none':'block'; if(!v){ document.exitPointerLock&&document.exitPointerLock(); renderPMenu(); $('pmsearch').focus(); } };
@@ -1082,7 +1126,7 @@ function frame(now){
     if(!reduceMotion && now-lastInteract>3500) cam.th+=0.00030; }
   const P=persp(FOV,W/H,4,40000);
   let V;
-  if(ship.on){ const f=shipFwd(); V=lookAt(ship.pos,[ship.pos[0]+f[0],ship.pos[1]+f[1],ship.pos[2]+f[2]],[0,1,0]); }
+  if(ship.on){ const f=shipFwd(); V=lookAt(ship.pos,[ship.pos[0]+f[0],ship.pos[1]+f[1],ship.pos[2]+f[2]],TF?[0,0,-1]:[0,1,0]); }
   else V=lookAt(eye(),cam.tgt,[0,1,0]);
   VP=mul(P,V);
   CR[0]=V[0];CR[1]=V[4];CR[2]=V[8]; CU[0]=V[1];CU[1]=V[5];CU[2]=V[9];
@@ -1120,7 +1164,7 @@ const NEBK = D.nebula.gain||1.0;
 cam.dist=D.cam.dist*1.75; cam.th-=0.35;
 setTimeout(()=>{ if(!lastInteract) flyToPoint(cam.tgt.slice(), D.cam.dist, 3400, 0.35); }, 300);
 requestAnimationFrame(frame);
-window.__api={select,flyToCountry,showSet,setLens,setCut,startPilot,setTarget,warpToTarget,exitPilot,setGaze,KEYMEM,FIGMEM};
+window.__api={select,flyToCountry,showSet,setLens,setCut,startPilot,startPilotAt,setTarget,warpToTarget,exitPilot,setGaze,KEYMEM,FIGMEM};
 console.log('galaxy ready', {nodes:Nn, edges:Ne, variant:D.variant});
 setTimeout(()=>{ document.getElementById('hint').style.opacity=0; }, 14000);
 </script>

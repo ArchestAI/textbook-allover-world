@@ -182,6 +182,16 @@ for i, e in enumerate(EV):
     s = 0.10 + 0.16 * (em - 1) ** 1.35 / 4 ** 1.35 * 4 + 0.30 * min(1, xdeg[i] / 10)   # 5-star & shared ⇒ big
     SZ.append(round(min(1.0, s), 3))
 
+# ---------------- important nodes: decided in advance, per country ----------------
+# the textbook's defining stories: emphasis first, then how many other textbooks tell it
+IMP = [0] * N
+for c in CC:
+    idx = [i for i, e in enumerate(EV) if e["country"] == c]
+    idx.sort(key=lambda i: (-(EV[i].get("emphasis") or 3), -xdeg[i], -deg[i], T[i]))
+    k = max(6, min(22, round(0.06 * len(idx))))
+    for i in idx[:k]: IMP[i] = 1
+print("important nodes:", sum(IMP))
+
 # ---------------- galaxy centres: geography, relaxed so discs don't overlap ----------------
 GEO = {"IN": (20, 78), "GR": (39, 22), "TR": (39, 35), "ET": (9, 40), "JP": (36, 138), "MX": (23, -102),
        "IR": (32, 53), "EG": (26, 30), "CN": (35, 104), "US": (38, -97), "FR": (46, 2), "SG": (1, 103), "RU": (58, 80)}
@@ -462,9 +472,11 @@ def emit(name, P, cam, clouds=None):
         m = P[idx].mean(axis=0)
         if name in ("tower", "column"):                        # label at the top of the strand
             top = sorted(idx, key=lambda i: -T[i])[:12]; m = P[top].mean(axis=0) + np.array([0, 80 + 70 * (CIDX[c["code"]] % 3), 0])
+        cen = C2[c["code"]] if name == "column" else (P[idx].mean(axis=0)[[0, 2]])
         ctry.append({"code": c["code"], "name": c["name"], "local": c["name_local"], "color": c["color"],
                      "x": round(float(m[0])), "y": round(float(m[1])), "z": round(float(m[2])),
-                     "r": round(GR[c["code"]]), "n": len(idx)})
+                     "cx": round(float(cen[0])), "cz": round(float(cen[1])),
+                     "r": round(CR[c["code"]] if name == "column" else GR[c["code"]]), "n": len(idx)})
     nodes = {
         "id": [e["id"] for e in EV],
         "name": [e["title"]["en"] for e in EV],
@@ -479,6 +491,7 @@ def emit(name, P, cam, clouds=None):
         "st": [stance_group(e["id"]) for e in EV],
         "x": [round(float(v)) for v in P[:, 0]], "yy": [round(float(v)) for v in P[:, 1]], "z": [round(float(v)) for v in P[:, 2]],
         "s": SZ, "deg": [deg[i] for i in range(N)], "xdeg": [xdeg[i] for i in range(N)],
+        "imp": IMP,
     }
     data = {
         "variant": name, "cam": cam,
