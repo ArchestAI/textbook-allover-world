@@ -73,7 +73,7 @@ writes a `.gz` twin beside each one for `gzip_static`.
 # the tiered corpus only — every one of these URLs carries ?v=<build hash>.
 # Not /i18n/ui-*.js (the UI strings) nor data.json: those are unhashed and
 # must revalidate like the pages, or returning visitors keep stale copies.
-location ~* ^/(data/|i18n/[a-z]{2}/).+\.json$ {
+location ~* "^/(data/|i18n/[a-z]{2}/).+\.json$" {
     gzip_static on;
     gzip on; gzip_types application/json;
     add_header Cache-Control "public, max-age=31536000, immutable";
@@ -148,3 +148,35 @@ All replies are JSON. State-changing calls need the `X-One-Earth: 1` header
 Passwords: PBKDF2-HMAC-SHA256, 600 000 rounds, 16-byte salt per user. Sessions: 32-byte
 random token in an `HttpOnly; SameSite=Lax` cookie, SHA-256 stored, 30 days,
 renewed on use.
+
+## Live deployment — tellings.archest.io
+
+The public site is the static tier only (no accounts server yet). It lives on
+the `wh-deploy` VPS (`~/.ssh/config`, user `cc`):
+
+- files: `~/tellings-site/site/`, bind-mounted read-only into the
+  `tellings-site-tellings-web-1` container (`nginx:alpine`; config
+  `~/tellings-site/nginx-site.conf`, `docker-compose.yml` beside it)
+- TLS + vhost: the shared gateway container, `~/gateway/nginx-active.conf`
+  (`# >>> tellings BEGIN` / `tellings-443` blocks; Let's Encrypt)
+- backups: `~/tellings-site/backups/site-<UTC stamp>.tar.gz` — take one first
+
+Deploy from a clean checkout after `python3 viz/tools/build_chunks.py`:
+
+```sh
+rsync -az --delete --delete-excluded \
+  --exclude '.polish-shots' --exclude '.polish-notes.md' --exclude '.playwright-mcp' \
+  --exclude 'tools' --exclude 'data.js' --exclude '.DS_Store' \
+  viz/ wh-deploy:~/tellings-site/site/
+```
+
+The gitignored `.gz` twins ship too (`gzip_static`). To change the nginx
+config, write the file *in place* (`cat > nginx-site.conf`; never `mv` — the
+single-file bind mount follows the inode), then
+`docker exec tellings-site-tellings-web-1 nginx -t` and `… nginx -s reload`.
+A `location ~` regex containing `{}` must be quoted or nginx reads the brace
+as a block.
+
+Verify: `curl -sI https://tellings.archest.io/` (Last-Modified), the build
+stamp in `/data-core.js`, and a tier file fetched with `?v=<build>` answering
+`content-encoding: gzip` and `cache-control: … immutable`.

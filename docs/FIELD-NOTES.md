@@ -940,3 +940,27 @@
   of `/i18n/` as immutable would have frozen the *unhashed* `ui-<lang>.js`
   strings for a year. A cache rule is a promise about URLs; only hashed URLs may
   make it (`server/README.md`, the build script's docstring).
+- **2026-08-30 · the live site had no address in the repo.** Asked "is the server on
+  the freshest code?", a session swept both VPSes for `one-earth`/`textbook`, found
+  nothing, and answered "not deployed anywhere" — while https://tellings.archest.io/
+  had been live since Aug 2 in `~/tellings-site/site/` on `wh-deploy` (docker
+  nginx behind the shared gateway), four weeks behind HEAD, carrying an Aug 12
+  server-side hotfix (`site.js`/`site.css`, mobile welcome guide) that reached git
+  only on Aug 29 (`be66c1c`). Two lessons. **A deployment whose location lives only
+  in a session transcript is invisible to every later session** — the repo must name
+  its own production target and recipe. And **a search keyed on the repo's name
+  cannot find a deployment keyed on the product's domain**; absence of evidence was
+  read as evidence of absence. Rule: verify freshness from the outside in — resolve
+  the domain with a public resolver (the local proxy fakes `198.18.x.x`), read
+  `Last-Modified`/build stamps, checksum the live files against a git commit, then
+  inspect the host. Recipe and host: project memory (`project-site-serving-layer`);
+  belongs in `server/README.md` next to the nginx/systemd recipe.
+- **2026-08-30 · the documented nginx recipe had never been run through `nginx -t`.**
+  Deploying HEAD to tellings.archest.io, the tier-cache `location` copied from
+  `server/README.md` failed to parse: nginx reads an unquoted `{2}` inside a
+  regex as a block brace. The files were already live, the reload failed, and
+  the on-disk config was invalid for about a minute — a container restart in
+  that window would have taken the site down. Rule: quote every `location ~`
+  regex that contains `{}`, and no config snippet enters the docs without a
+  `nginx -t` round-trip on the real image. Fixed in `server/README.md` and the
+  `build_chunks.py` docstring; the deploy recipe now lives in the README.

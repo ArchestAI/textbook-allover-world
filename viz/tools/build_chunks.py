@@ -22,7 +22,7 @@ fetch data/…?v=<hash> and the files can be cached as immutable:
 
   # the tiered corpus only — every one of these URLs carries ?v=<build hash>
   # (not i18n/ui-*.js, which is unhashed and must revalidate like the pages)
-  location ~* ^/(data/|i18n/[a-z]{2}/).+\.json$ {
+  location ~* "^/(data/|i18n/[a-z]{2}/).+\.json$" {
       gzip_static on;
       add_header Cache-Control "public, max-age=31536000, immutable";
   }
