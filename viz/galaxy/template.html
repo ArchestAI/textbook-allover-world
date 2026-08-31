@@ -152,7 +152,7 @@
     <div id="time"><button id="tplay">▶ play</button><input id="tsl" type="range" min="0" max="1000" value="1000"><label id="tlab">today</label></div>
     <div id="chips"></div>
   </div>
-  <div id="hint">drag · rotate — ⇧ drag · move — scroll · zoom — click · open a telling</div>
+  <div id="hint">drag · rotate — ⇧ drag · move — ⌃ drag · move in the plane, time frozen — scroll · zoom — click a star or a thread</div>
   <select id="langsel" title="language"></select>
   <button id="pfly">🚀 fly</button>
   <div id="pilot">
@@ -229,7 +229,7 @@ const UI={
   "heroic":"英雄","freedom":"自由","mind":"思想","builders":"建设","wound":"创伤","warning":"警示","none":"无",
   "deep past":"远古","antiquity":"古代","2000–now":"2000–今","today":"今天","▶ play":"▶ 播放","❚❚ pause":"❚❚ 暂停",
   "Myr ago":"百万年前","kyr ago":"千年前","BCE":"公元前","year 0":"公元元年","1000 BCE":"公元前1000年","10 000 BCE":"公元前1万年","1 Myr ago":"100万年前",
-  "drag · rotate — ⇧ drag · move — scroll · zoom — click · open a telling":"拖动·旋转 — ⇧拖动·平移 — 滚轮·缩放 — 点击·打开讲述",
+  "drag · rotate — ⇧ drag · move — ⌃ drag · move in the plane, time frozen — scroll · zoom — click a star or a thread":"拖动·旋转 — ⇧拖动·平移 — ⌃拖动·横截面内移动（时间不变） — 滚轮·缩放 — 点击星或线索",
   "🚀 fly":"🚀 飞行","🚀 Choose where to begin":"🚀 选择起点","Choose a textbook and a year. You start inside that country's nebula at that moment, looking toward the future.":"选择一本教科书和一个年份。你将从那个国家星云中的那一刻出发，面向未来。",
   "cancel":"取消","launch →":"出发 →","search events…":"搜索事件…","nothing found":"没有找到",
   "no target":"未锁定","targets":"目标","warp":"跃迁","exit":"退出","nearest":"最近","farthest":"最远","search targets…":"搜索目标…","ly":"光年","ly/s":"光年/秒",
@@ -246,7 +246,7 @@ const UI={
   "heroic":"英雄","freedom":"自由","mind":"精神","builders":"建設","wound":"傷","warning":"警告","none":"なし",
   "deep past":"太古","antiquity":"古代","2000–now":"2000–現在","today":"現在","▶ play":"▶ 再生","❚❚ pause":"❚❚ 停止",
   "Myr ago":"百万年前","kyr ago":"千年前","BCE":"紀元前","year 0":"紀元元年","1000 BCE":"紀元前1000年","10 000 BCE":"紀元前1万年","1 Myr ago":"100万年前",
-  "drag · rotate — ⇧ drag · move — scroll · zoom — click · open a telling":"ドラッグ・回転 — ⇧ドラッグ・移動 — スクロール・ズーム — クリック・語りを開く",
+  "drag · rotate — ⇧ drag · move — ⌃ drag · move in the plane, time frozen — scroll · zoom — click a star or a thread":"ドラッグ・回転 — ⇧ドラッグ・移動 — ⌃ドラッグ・時間を固定して面内移動 — スクロール・ズーム — 星や糸をクリック",
   "🚀 fly":"🚀 飛ぶ","🚀 Choose where to begin":"🚀 出発地を選ぶ","Choose a textbook and a year. You start inside that country's nebula at that moment, looking toward the future.":"教科書と年を選んでください。その国の星雲の中、その時代から未来へ向かって出発します。",
   "cancel":"やめる","launch →":"発進 →","search events…":"出来事を検索…","nothing found":"見つかりません",
   "no target":"目標なし","targets":"目標一覧","warp":"ワープ","exit":"終了","nearest":"近い順","farthest":"遠い順","search targets…":"目標を検索…","ly":"光年","ly/s":"光年/秒",
@@ -263,7 +263,7 @@ const UI={
   "heroic":"héroïque","freedom":"liberté","mind":"esprit","builders":"bâtisseurs","wound":"blessure","warning":"avertissement","none":"aucun",
   "deep past":"passé lointain","antiquity":"antiquité","2000–now":"2000–aujourd'hui","today":"aujourd'hui","▶ play":"▶ lecture","❚❚ pause":"❚❚ pause",
   "Myr ago":"Ma","kyr ago":"ka","BCE":"av. J.-C.","year 0":"an 0","1000 BCE":"1000 av. J.-C.","10 000 BCE":"10 000 av. J.-C.","1 Myr ago":"il y a 1 Ma",
-  "drag · rotate — ⇧ drag · move — scroll · zoom — click · open a telling":"glisser · tourner — ⇧ glisser · déplacer — molette · zoom — clic · ouvrir un récit",
+  "drag · rotate — ⇧ drag · move — ⌃ drag · move in the plane, time frozen — scroll · zoom — click a star or a thread":"glisser · tourner — ⇧ glisser · déplacer — ⌃ glisser · déplacer dans le plan, temps figé — molette · zoom — clic sur une étoile ou un fil",
   "🚀 fly":"🚀 voler","🚀 Choose where to begin":"🚀 Choisir le départ","Choose a textbook and a year. You start inside that country's nebula at that moment, looking toward the future.":"Choisissez un manuel et une année. Vous partez de la nébuleuse de ce pays à cet instant, tourné vers l'avenir.",
   "cancel":"annuler","launch →":"partir →","search events…":"chercher un événement…","nothing found":"rien trouvé",
   "no target":"pas de cible","targets":"cibles","warp":"saut","exit":"quitter","nearest":"les plus proches","farthest":"les plus lointaines","search targets…":"chercher une cible…","ly":"al","ly/s":"al/s",
@@ -280,7 +280,7 @@ const UI={
   "heroic":"heroico","freedom":"libertad","mind":"mente","builders":"constructores","wound":"herida","warning":"advertencia","none":"ninguno",
   "deep past":"pasado remoto","antiquity":"antigüedad","2000–now":"2000–hoy","today":"hoy","▶ play":"▶ reproducir","❚❚ pause":"❚❚ pausa",
   "Myr ago":"Ma","kyr ago":"ka","BCE":"a. C.","year 0":"año 0","1000 BCE":"1000 a. C.","10 000 BCE":"10 000 a. C.","1 Myr ago":"hace 1 Ma",
-  "drag · rotate — ⇧ drag · move — scroll · zoom — click · open a telling":"arrastrar · girar — ⇧ arrastrar · mover — rueda · zoom — clic · abrir un relato",
+  "drag · rotate — ⇧ drag · move — ⌃ drag · move in the plane, time frozen — scroll · zoom — click a star or a thread":"arrastrar · girar — ⇧ arrastrar · mover — ⌃ arrastrar · mover en el plano, tiempo fijo — rueda · zoom — clic en una estrella o un hilo",
   "🚀 fly":"🚀 volar","🚀 Choose where to begin":"🚀 Elige dónde empezar","Choose a textbook and a year. You start inside that country's nebula at that moment, looking toward the future.":"Elige un libro de texto y un año. Partes desde la nebulosa de ese país en ese momento, mirando hacia el futuro.",
   "cancel":"cancelar","launch →":"despegar →","search events…":"buscar eventos…","nothing found":"nada encontrado",
   "no target":"sin objetivo","targets":"objetivos","warp":"salto","exit":"salir","nearest":"más cercanos","farthest":"más lejanos","search targets…":"buscar objetivo…","ly":"al","ly/s":"al/s",
@@ -616,6 +616,32 @@ function projectAll(){
 }
 function projPt(x,y,z){ const m=VP; const w=m[3]*x+m[7]*y+m[11]*z+m[15]; if(w<1) return null;
   return [((m[0]*x+m[4]*y+m[8]*z+m[12])/w*0.5+0.5)*W, (0.5-(m[1]*x+m[5]*y+m[9]*z+m[13])/w*0.5)*H, w]; }
+let edgeLblBoxes=[];
+function distSeg2(px,py,x0,y0,x1,y1){ const vx=x1-x0,vy=y1-y0,wx=px-x0,wy=py-y0; const c=vx*vx+vy*vy||1; let t=(wx*vx+wy*vy)/c; t=Math.max(0,Math.min(1,t)); const ex=x0+vx*t-px, ey=y0+vy*t-py; return ex*ex+ey*ey; }
+function pickEdgeAt(mx,my){
+  for(const b of edgeLblBoxes){ if(mx>=b.x0&&mx<=b.x1&&my>=b.y0&&my<=b.y1) return b.e; }   // the thread's written name is the easiest thing to tap
+  if(selected<0&&!setShown) return -1;
+  const m=VP; let best=-1, bd=90;
+  for(let e=0;e<Ne;e++){
+    if(eM[e*VPE]<1.5) continue;                                                            // only the lit relations of the current selection
+    let lx=null, ly=null;
+    for(let k=0;k<=SEG;k++){
+      const vi=(e*VPE+Math.min(k*2,VPE-1))*3;
+      const x=ePos[vi],y=ePos[vi+1],z=ePos[vi+2];
+      const w=m[3]*x+m[7]*y+m[11]*z+m[15]; if(w<1){ lx=null; continue; }
+      const sx=((m[0]*x+m[4]*y+m[8]*z+m[12])/w*0.5+0.5)*W, sy=(0.5-(m[1]*x+m[5]*y+m[9]*z+m[13])/w*0.5)*H;
+      if(lx!==null){ const d2=distSeg2(mx,my,lx,ly,sx,sy); if(d2<bd){ bd=d2; best=e; } }
+      lx=sx; ly=sy;
+    }
+  }
+  return best;
+}
+function jumpViaEdge(e,mx,my){
+  const a=EA[e], b=EB[e]; let to;
+  if(selected===a) to=b; else if(selected===b) to=a;
+  else { const da=(scr[a*3]-mx)**2+(scr[a*3+1]-my)**2, db=(scr[b*3]-mx)**2+(scr[b*3+1]-my)**2; to=da<db?a:b; }
+  select(to);
+}
 function pick(mx,my){
   let best=-1,bs=1e9;
   for(let i=0;i<Nn;i++){
@@ -758,6 +784,7 @@ function drawLabels(){
 
 /* ---- edge labels: the thread two stars share (shared event key or figure), written along the line ---- */
 function drawEdgeLabels(nameBoxes){
+  edgeLblBoxes=[];
   if(cam.dist>1400 || (ship.on&&TF)) return;             // in time-flight only star names: nearest ten + the important ones in gold
   const TH=170, m=VP, zf=Math.min(1,(1400-cam.dist)/450);
   const cand=[];
@@ -790,7 +817,7 @@ function drawEdgeLabels(nameBoxes){
     const bx0=px-tw/2-6, by0=py-14, bx1=px+tw/2+6, by1=py+14;
     for(const b of nameBoxes){ if(bx0<b[2]&&bx1>b[0]&&by0<b[3]&&by1>b[1]){ ok=false; break; } }
     if(!ok) continue;
-    put.push([px,py]); usedTxt.add(txt);
+    put.push([px,py]); usedTxt.add(txt); edgeLblBoxes.push({x0:px-tw/2-8,y0:py-17,x1:px+tw/2+8,y1:py+17,e});
     let ang=ang0; if(ang>Math.PI/2) ang-=Math.PI; else if(ang<-Math.PI/2) ang+=Math.PI;
     const al=Math.min(1,(L-TH)/220)*zf;
     hctx.save(); hctx.translate(px,py); hctx.rotate(ang);
@@ -813,8 +840,15 @@ function panBy(dxPix,dyPix){
   cam.tgt[0]+=mx; cam.tgt[1]+=my; cam.tgt[2]+=mz; clampTgt();
   gpx=gpx*0.6+mx*0.4; gpy=gpy*0.6+my*0.4; gpz=gpz*0.6+mz*0.4; lastMoveT=performance.now();
 }
+function panByXZ(dxPix,dyPix){                      // ⌃+drag: slide across the cross-section — the time axis stays frozen
+  const s=2*cam.dist*Math.tan(FOV/2)/H;
+  const mx=(-CR[0]*dxPix+CU[0]*dyPix)*s, mz=(-CR[2]*dxPix+CU[2]*dyPix)*s;
+  cam.tgt[0]+=mx; cam.tgt[2]+=mz; clampTgt();
+  gpx=gpx*0.6+mx*0.4; gpy=0; gpz=gpz*0.6+mz*0.4; lastMoveT=performance.now();
+}
+cvs.addEventListener('contextmenu',e=>e.preventDefault());
 cvs.addEventListener('pointerdown',e=>{
-  if(e.button>0) return;
+  if(e.button>0 && !((e.ctrlKey||e.metaKey)&&e.button===2)) return;   // mac turns ⌃+click into a right-click — still ours
   if(ship.on){ lastInteract=performance.now();
     if(ship.ptrLock){ const i=pickCenter(); if(i>=0) setTarget(i); }
     else{ const i=pick(e.clientX,e.clientY); if(i>=0) setTarget(i); else if(cvs.requestPointerLock) cvs.requestPointerLock(); }
@@ -822,8 +856,8 @@ cvs.addEventListener('pointerdown',e=>{
   cvs.setPointerCapture(e.pointerId); ptrs.set(e.pointerId,[e.clientX,e.clientY]);
   downAt=[e.clientX,e.clientY,performance.now()]; moved=0; fly=null; lastInteract=performance.now();
   gvx=gvy=gpx=gpy=gpz=0; cam.vth=cam.vph=0; cam.pvx=cam.pvy=cam.pvz=0;
-  if(ptrs.size===1) dragMode=e.shiftKey?'pan':'rotate';
-  cvs.style.cursor=dragMode==='pan'?'move':'grabbing';
+  if(ptrs.size===1) dragMode=(e.ctrlKey||e.metaKey)?'panxz':e.shiftKey?'pan':'rotate';
+  cvs.style.cursor=dragMode==='rotate'?'grabbing':'move';
   if(ptrs.size===2){ const p=[...ptrs.values()]; pinch0=Math.hypot(p[0][0]-p[1][0],p[0][1]-p[1][1]); pmid=[(p[0][0]+p[1][0])/2,(p[0][1]+p[1][1])/2]; }
 });
 cvs.addEventListener('pointermove',e=>{
@@ -837,6 +871,7 @@ cvs.addEventListener('pointermove',e=>{
     moved+=Math.abs(dx)+Math.abs(dy); lastInteract=performance.now();
     if(ptrs.size===1){
       if(dragMode==='pan'){ panBy(dx,dy); }
+      else if(dragMode==='panxz'){ panByXZ(dx,dy); }
       else { const rx=-dx*SENS, ry=-dy*SENS; cam.th+=rx; cam.ph=clampPh(cam.ph+ry); gvx=gvx*0.65+rx*0.35; gvy=gvy*0.65+ry*0.35; lastMoveT=performance.now(); }
     } else if(ptrs.size===2){
       const p=[...ptrs.values()], d=Math.hypot(p[0][0]-p[1][0],p[0][1]-p[1][1]);
@@ -848,6 +883,7 @@ cvs.addEventListener('pointermove',e=>{
   } else {
     const t=document.getElementById('tip'); setHover(pick(e.clientX,e.clientY));
     t.style.left=Math.min(e.clientX+14,W-310)+'px'; t.style.top=(e.clientY+16)+'px';
+    if(hovered<0) cvs.style.cursor = pickEdgeAt(e.clientX,e.clientY)>=0?'pointer':'grab';
   }
 });
 addEventListener('pointerup',e=>{
@@ -856,9 +892,12 @@ addEventListener('pointerup',e=>{
   if(!ptrs.size) cvs.style.cursor='grab';
   if(downAt && moved<6 && dragMode==='rotate' && performance.now()-downAt[2]<500){
     const i=pick(e.clientX,e.clientY);
-    if(i>=0) select(i); else if(selected>=0) select(-1,false);
+    if(i>=0) select(i);
+    else { const pe=pickEdgeAt(e.clientX,e.clientY);
+      if(pe>=0) jumpViaEdge(pe,e.clientX,e.clientY);
+      else if(selected>=0) select(-1,false); }
   } else if(downAt && !ptrs.size && performance.now()-lastMoveT<80){
-    if(dragMode==='pan'){ const m=Math.hypot(gpx,gpy,gpz); if(m>2){ const k=Math.min(1,14/m); cam.pvx=gpx*k; cam.pvy=gpy*k; cam.pvz=gpz*k; } }
+    if(dragMode==='pan'||dragMode==='panxz'){ const m=Math.hypot(gpx,gpy,gpz); if(m>2){ const k=Math.min(1,14/m); cam.pvx=gpx*k; cam.pvy=gpy*k; cam.pvz=gpz*k; } }
     else { const sp=Math.hypot(gvx,gvy); if(sp>0.08){ const k=Math.min(1,0.06/sp); cam.vth=gvx*k; cam.vph=gvy*k; } }
   }
   downAt=null;
@@ -1341,7 +1380,7 @@ setTimeout(()=>{ if(!lastInteract) flyToPoint(cam.tgt.slice(), D.cam.dist, 3400,
 requestAnimationFrame(frame);
 function applyUI(){
   setSub(); sinp.placeholder=T('search events, figures, threads…');
-  document.getElementById('hint').textContent=T('drag · rotate — ⇧ drag · move — scroll · zoom — click · open a telling');
+  document.getElementById('hint').textContent=T('drag · rotate — ⇧ drag · move — ⌃ drag · move in the plane, time frozen — scroll · zoom — click a star or a thread');
   $('pfly').textContent=T('🚀 fly'); $('tplay').textContent=T(tplay?'❚❚ pause':'▶ play'); tlab.textContent=fmtYear(tToYear(tcut));
   $('pstart').querySelector('h3').textContent=T('🚀 Choose where to begin'); $('pscancel').textContent=T('cancel'); $('psgo').textContent=T('launch →');
   $('pssearch').placeholder=T('search events…'); $('pmsearch').placeholder=T('search targets…'); $('pmsort').textContent=T(pmSort==='near'?'nearest':'farthest');
