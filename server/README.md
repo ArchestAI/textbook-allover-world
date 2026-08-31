@@ -168,8 +168,9 @@ renewed on use.
 
 ## Live deployment — tellings.archest.io
 
-The public site is the static tier only (no accounts server yet). It lives on
-the `wh-deploy` VPS (`~/.ssh/config`, user `cc`):
+The public site is the static tier plus, since 2026-08-31, the accounts
+server (see *The accounts server* below). It lives on the `wh-deploy` VPS
+(`~/.ssh/config`, user `cc`):
 
 - files: `~/tellings-site/site/`, bind-mounted read-only into the
   `tellings-site-tellings-web-1` container (`nginx:alpine`; config
@@ -208,3 +209,58 @@ e.g. `ssh huyu-jp 'curl -sI https://tellings.archest.io/'`; this Mac routes
 the hostname through a local fake-IP proxy that can take 22 and 443 down
 together. If SSH keeps getting dropped mid-connect, retry in a loop and keep
 one ControlMaster connection for the whole deploy.
+
+### The accounts server — live since 2026-08-31
+
+`oneearth_server.py` runs as a second service in the same compose file
+(`~/tellings-site/docker-compose.yml`, service `tellings-accounts`, image
+`python:3.12-alpine`, stdlib only, running as the `cc` user). On the VPS:
+
+- `~/tellings-site/app/` — the git-tracked subset the bundles are built from
+  (`server/`, `data/extracted`, `data/countries.json`, `data/global-events.json`,
+  the `data/sources` manifests, `data/eval`, `schema/`, `data/mined/figures.json`,
+  `data/mined/places.json`, `data/mined/stance`, the four `docs/*.md` the bundles
+  cite, `LICENSE-DATA.md`, `viz/data.json`, the four `viz/i18n/<lang>.json`
+  overlays and `viz/hidden.js`), mounted read-only at `/app`; the script finds
+  everything relative to itself.
+- `~/tellings-site/private/` (mode 700) — `oneearth.db` and the bundle cache,
+  mounted at `/private`. Outside the web root; **back it up** (e-mails, salted
+  password hashes, session hashes, the download log).
+- `nginx-site.conf` proxies `/api/` and `= /hidden.js` to
+  `http://tellings-accounts:8788`, resolved through Docker's DNS
+  (`resolver 127.0.0.11`) per request, so the container may restart with a new
+  address without an nginx reload; when the server is down `/hidden.js` falls
+  back to the file deployed with the site (`error_page 502 … = @hidden_file`).
+- The container runs `build-bundles`, then `serve --host 0.0.0.0 --port 8788
+  --no-static`, with `ONE_EARTH_SECURE_COOKIES=1` and `ONE_EARTH_TRUST_PROXY=1`
+  (the gateway puts the client address first in `X-Forwarded-For`, which is the
+  entry the login limiter keys on).
+
+Ship the app tree from a clean checkout — tracked files only, so nothing
+gitignored can land on the server — then restart the service so the bundles
+rebuild (a no-op when nothing changed):
+
+```sh
+git archive HEAD -- server data/extracted data/countries.json data/global-events.json \
+  data/sources data/eval schema LICENSE-DATA.md docs/RIGHTS.md docs/METHODOLOGY.md \
+  docs/sources.md data/mined/figures.json data/mined/places.json data/mined/stance \
+  docs/MINING.md viz/data.json viz/i18n/zh.json viz/i18n/ja.json viz/i18n/fr.json \
+  viz/i18n/es.json viz/hidden.js \
+  | ssh wh-deploy 'tar -x -C ~/tellings-site/app'
+ssh wh-deploy 'cd ~/tellings-site && docker compose restart tellings-accounts'
+```
+
+Administration runs inside the container:
+`cd ~/tellings-site && docker compose exec -e OE_PW=… tellings-accounts python3
+/app/server/oneearth_server.py create-admin you@example.org --password-env OE_PW`
+(likewise `set-role`, `list-users`). The first administrator was created at
+deploy time.
+
+SSH to the VPS: open one connection and reuse it
+(`-o ControlMaster=auto -o ControlPath=~/.ssh/cm-%C -o ControlPersist=1800`).
+Two parallel sessions from the same address were both dropped at connect and
+the address was refused for a while afterwards; `huyu-jp` cannot serve as a
+jump host (`AllowTcpForwarding no`). A ControlPath under the long scratch
+directory exceeds the socket-path limit (104 bytes), and in zsh the options
+must live in an array (`"${CM[@]}"`) — an unquoted `$CM` is passed as one
+argument and every attempt fails with "keyword controlmaster extra arguments".

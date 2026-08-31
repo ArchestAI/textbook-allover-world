@@ -1017,3 +1017,20 @@
   checker — before blaming the server, change vantage point**; the deploy
   recipe's verification now names a second vantage. Related: the 2026-08-30
   note on the same proxy faking DNS.
+- **2026-08-31 · locked out of the VPS by my own parallel sessions, then misled
+  by my own tooling.** Deploying the accounts server, two SSH sessions to
+  `wh-deploy` opened in the same instant were both "closed by remote host" and
+  the Mac's address was refused for a few minutes (raw TCP to :22 got no
+  banner; from `huyu-jp` the banner came at once). Every retry loop then
+  "failed" for reasons that were not the server at all: in zsh an unquoted
+  `$OPTS` is *one* argument (ssh dies on "keyword controlmaster extra
+  arguments"), and a ControlPath under the scratch directory exceeds the
+  104-byte socket-path limit — both silent under `2>/dev/null`. The jump host
+  was no escape either (`AllowTcpForwarding no`). Class: **a lockout you caused
+  is indistinguishable from an outage, and the recovery tooling can fail in
+  ways that look like the same outage — surface stderr before concluding
+  anything about the network.** Rule: one ControlMaster connection per deploy
+  (`~/.ssh/cm-%C`, options in an array), never parallel sessions; recipe in
+  `server/README.md` → "The accounts server". A bonus confirmation from the
+  same deploy: the bundle zips built on the VPS carry the same content hashes
+  as the local build — the deterministic build holds across machines.
