@@ -70,13 +70,18 @@ the build hash in their query string, so they can be cached hard, and the build
 writes a `.gz` twin beside each one for `gzip_static`.
 
 ```nginx
-# the tiered corpus only — every one of these URLs carries ?v=<build hash>.
-# Not /i18n/ui-*.js (the UI strings) nor data.json: those are unhashed and
-# must revalidate like the pages, or returning visitors keep stale copies.
+# the tiered corpus only, and only when the request carries the build hash —
+# the galaxy pages fetch the same files without ?v= and must revalidate, or
+# their visitors would keep stale detail for a year. Not /i18n/ui-*.js (the
+# UI strings) nor data.json: unhashed, always revalidated.
+map $arg_v $oe_tier_cache {
+    ""      "no-cache";
+    default "public, max-age=31536000, immutable";
+}
 location ~* "^/(data/|i18n/[a-z]{2}/).+\.json$" {
     gzip_static on;
     gzip on; gzip_types application/json;
-    add_header Cache-Control "public, max-age=31536000, immutable";
+    add_header Cache-Control $oe_tier_cache;
 }
 # pages and scripts are not hashed: always revalidate them (ETag makes that
 # a 304 round-trip), so a deploy is seen at once and never mixes old pages
@@ -179,8 +184,14 @@ Deploy from a clean checkout after `python3 viz/tools/build_chunks.py`:
 rsync -az --delete --delete-excluded \
   --exclude '.polish-shots' --exclude '.polish-notes.md' --exclude '.playwright-mcp' \
   --exclude 'tools' --exclude 'data.js' --exclude '.DS_Store' \
+  --exclude 'galaxy/shots' --exclude 'galaxy/template.html' --exclude 'galaxy/OPEN-GALAXY.command' \
   viz/ wh-deploy:~/tellings-site/site/
 ```
+
+The galaxy pages ship, but not their dev artefacts: `galaxy/shots/` are
+working screenshots, `galaxy/template.html` is the generator's source
+(`scripts/build_galaxy.py` splices data into it) and the `.command` file is a
+local launcher.
 
 The gitignored `.gz` twins ship too (`gzip_static`). To change the nginx
 config, write the file *in place* (`cat > nginx-site.conf`; never `mv` — the

@@ -15,6 +15,7 @@ window.OneEarth = (function () {
     ['figures.html', 'figures'],
     ['atlas.html', 'atlas'],
     ['quiz.html', 'quiz'],
+    ['galaxy/', 'galaxy'],
     ['about.html', 'about'],
     ['support.html', 'support'],
   ];
