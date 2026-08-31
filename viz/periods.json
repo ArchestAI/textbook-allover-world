@@ -1,12 +1,16 @@
 {
- "_note": "Major periods shown on the Browse Mode axis. 'global' is the all-countries set; each country key lists its own periods in lane order of use. from/to are years (negative = BCE); 'to' may be omitted for 'to the present'. Names: en now; zh/ja/fr/es are added once the list is settled. Visitors can hide any period in their own browser; editing here changes the default for everyone.",
+ "_note": "Major periods shown on the Browse Mode axis. 'global' is the all-countries set; each country key lists its own periods in lane order of use. from/to are years (negative = BCE); 'to' may be omitted for 'to the present'. Names: en/zh/ja/fr/es. Visitors can hide any period in their own browser; editing here changes the default for everyone.",
  "global": [
   {
    "id": "deep-past",
    "from": -6100000,
    "to": -3500,
    "name": {
-    "en": "Deep past"
+    "en": "Deep past",
+    "zh": "远古",
+    "ja": "太古",
+    "fr": "Temps profonds",
+    "es": "Pasado profundo"
    }
   },
   {
@@ -14,7 +18,11 @@
    "from": -3500,
    "to": 500,
    "name": {
-    "en": "Antiquity"
+    "en": "Antiquity",
+    "zh": "古代",
+    "ja": "古代",
+    "fr": "Antiquité",
+    "es": "Antigüedad"
    }
   },
   {
@@ -22,7 +30,11 @@
    "from": 500,
    "to": 1500,
    "name": {
-    "en": "Middle Ages"
+    "en": "Middle Ages",
+    "zh": "中世纪",
+    "ja": "中世",
+    "fr": "Moyen Âge",
+    "es": "Edad Media"
    }
   },
   {
@@ -30,7 +42,11 @@
    "from": 1500,
    "to": 1800,
    "name": {
-    "en": "Early modern"
+    "en": "Early modern",
+    "zh": "近代早期",
+    "ja": "近世",
+    "fr": "Temps modernes",
+    "es": "Edad Moderna"
    }
   },
   {
@@ -38,7 +54,11 @@
    "from": 1800,
    "to": 1914,
    "name": {
-    "en": "19th century"
+    "en": "19th century",
+    "zh": "19世纪",
+    "ja": "19世紀",
+    "fr": "XIXe siècle",
+    "es": "Siglo XIX"
    }
   },
   {
@@ -46,24 +66,48 @@
    "from": 1914,
    "to": 1945,
    "name": {
-    "en": "World wars"
+    "en": "World wars",
+    "zh": "世界大战",
+    "ja": "世界大戦",
+    "fr": "Guerres mondiales",
+    "es": "Guerras mundiales"
    }
   },
   {
    "id": "contemporary",
    "from": 1945,
    "name": {
-    "en": "Contemporary"
+    "en": "Contemporary",
+    "zh": "当代",
+    "ja": "現代",
+    "fr": "Époque contemporaine",
+    "es": "Época actual"
    }
   }
  ],
  "IN": [
   {
+   "id": "in-prehistory",
+   "from": -3600000,
+   "to": -3300,
+   "name": {
+    "en": "Prehistory",
+    "zh": "史前时代",
+    "ja": "先史時代",
+    "fr": "Préhistoire",
+    "es": "Prehistoria"
+   }
+  },
+  {
    "id": "in-indus",
    "from": -3300,
    "to": -1300,
    "name": {
-    "en": "Indus Valley"
+    "en": "Indus Valley",
+    "zh": "印度河文明",
+    "ja": "インダス文明",
+    "fr": "Vallée de l'Indus",
+    "es": "Valle del Indo"
    }
   },
   {
@@ -71,7 +115,23 @@
    "from": -1500,
    "to": -500,
    "name": {
-    "en": "Vedic age"
+    "en": "Vedic age",
+    "zh": "吠陀时代",
+    "ja": "ヴェーダ時代",
+    "fr": "Période védique",
+    "es": "Período védico"
+   }
+  },
+  {
+   "id": "in-mahajanapadas",
+   "from": -600,
+   "to": -322,
+   "name": {
+    "en": "Mahajanapadas",
+    "zh": "列国时代",
+    "ja": "十六大国時代",
+    "fr": "Mahajanapadas",
+    "es": "Mahajanapadas"
    }
   },
   {
@@ -79,7 +139,23 @@
    "from": -322,
    "to": -185,
    "name": {
-    "en": "Maurya"
+    "en": "Maurya",
+    "zh": "孔雀王朝",
+    "ja": "マウリヤ朝",
+    "fr": "Maurya",
+    "es": "Maurya"
+   }
+  },
+  {
+   "id": "in-middle-kingdoms",
+   "from": -200,
+   "to": 320,
+   "name": {
+    "en": "Middle kingdoms",
+    "zh": "中期王朝",
+    "ja": "諸王朝時代",
+    "fr": "Royaumes intermédiaires",
+    "es": "Reinos medios"
    }
   },
   {
@@ -87,7 +163,23 @@
    "from": 320,
    "to": 550,
    "name": {
-    "en": "Gupta"
+    "en": "Gupta",
+    "zh": "笈多王朝",
+    "ja": "グプタ朝",
+    "fr": "Gupta",
+    "es": "Gupta"
+   }
+  },
+  {
+   "id": "in-early-medieval",
+   "from": 550,
+   "to": 1206,
+   "name": {
+    "en": "Early medieval",
+    "zh": "中世纪早期",
+    "ja": "中世前期",
+    "fr": "Moyen Âge indien",
+    "es": "Medieval temprano"
    }
   },
   {
@@ -95,7 +187,11 @@
    "from": 1206,
    "to": 1526,
    "name": {
-    "en": "Delhi Sultanate"
+    "en": "Delhi Sultanate",
+    "zh": "德里苏丹国",
+    "ja": "デリー・スルタン朝",
+    "fr": "Sultanat de Delhi",
+    "es": "Sultanato de Delhi"
    }
   },
   {
@@ -103,7 +199,11 @@
    "from": 1526,
    "to": 1857,
    "name": {
-    "en": "Mughal"
+    "en": "Mughal",
+    "zh": "莫卧儿王朝",
+    "ja": "ムガル帝国",
+    "fr": "Empire moghol",
+    "es": "Mogol"
    }
   },
   {
@@ -111,24 +211,48 @@
    "from": 1858,
    "to": 1947,
    "name": {
-    "en": "British Raj"
+    "en": "British Raj",
+    "zh": "英属印度",
+    "ja": "英領インド",
+    "fr": "Raj britannique",
+    "es": "Raj británico"
    }
   },
   {
    "id": "in-republic",
    "from": 1947,
    "name": {
-    "en": "Independent India"
+    "en": "Independent India",
+    "zh": "独立印度",
+    "ja": "独立インド",
+    "fr": "Inde indépendante",
+    "es": "India independiente"
    }
   }
  ],
  "GR": [
   {
+   "id": "gr-first-civs",
+   "from": -4000,
+   "to": -1600,
+   "name": {
+    "en": "First civilizations",
+    "zh": "早期文明",
+    "ja": "エーゲ文明",
+    "fr": "Premières civilisations",
+    "es": "Primeras civilizaciones"
+   }
+  },
+  {
    "id": "gr-mycenaean",
    "from": -1600,
    "to": -1100,
    "name": {
-    "en": "Mycenaean"
+    "en": "Mycenaean",
+    "zh": "迈锡尼",
+    "ja": "ミケーネ文明",
+    "fr": "Époque mycénienne",
+    "es": "Micénico"
    }
   },
   {
@@ -136,7 +260,11 @@
    "from": -800,
    "to": -480,
    "name": {
-    "en": "Archaic"
+    "en": "Archaic",
+    "zh": "古风时代",
+    "ja": "アルカイック期",
+    "fr": "Époque archaïque",
+    "es": "Arcaico"
    }
   },
   {
@@ -144,7 +272,11 @@
    "from": -480,
    "to": -323,
    "name": {
-    "en": "Classical"
+    "en": "Classical",
+    "zh": "古典时代",
+    "ja": "古典期",
+    "fr": "Époque classique",
+    "es": "Clásico"
    }
   },
   {
@@ -152,7 +284,23 @@
    "from": -323,
    "to": -31,
    "name": {
-    "en": "Hellenistic"
+    "en": "Hellenistic",
+    "zh": "希腊化时代",
+    "ja": "ヘレニズム時代",
+    "fr": "Époque hellénistique",
+    "es": "Helenístico"
+   }
+  },
+  {
+   "id": "gr-roman",
+   "from": -31,
+   "to": 330,
+   "name": {
+    "en": "Roman Greece",
+    "zh": "罗马希腊",
+    "ja": "ローマ支配",
+    "fr": "Grèce romaine",
+    "es": "Grecia romana"
    }
   },
   {
@@ -160,7 +308,11 @@
    "from": 330,
    "to": 1453,
    "name": {
-    "en": "Byzantine"
+    "en": "Byzantine",
+    "zh": "拜占庭时期",
+    "ja": "ビザンツ帝国",
+    "fr": "Empire byzantin",
+    "es": "Bizantino"
    }
   },
   {
@@ -168,24 +320,72 @@
    "from": 1453,
    "to": 1821,
    "name": {
-    "en": "Ottoman rule"
+    "en": "Ottoman rule",
+    "zh": "奥斯曼统治",
+    "ja": "オスマン支配",
+    "fr": "Domination ottomane",
+    "es": "Dominio otomano"
    }
   },
   {
    "id": "gr-modern",
    "from": 1821,
    "name": {
-    "en": "Modern Greece"
+    "en": "Modern Greece",
+    "zh": "现代希腊",
+    "ja": "近代ギリシア",
+    "fr": "Grèce moderne",
+    "es": "Grecia moderna"
    }
   }
  ],
  "TR": [
   {
+   "id": "tr-first-civs",
+   "from": -10000,
+   "to": -1650,
+   "name": {
+    "en": "Neolithic · first civilizations",
+    "zh": "新石器时代·早期文明",
+    "ja": "新石器・初期文明",
+    "fr": "Néolithique · premières civilisations",
+    "es": "Neolítico · primeras civilizaciones"
+   }
+  },
+  {
    "id": "tr-hittite",
    "from": -1650,
    "to": -1180,
    "name": {
-    "en": "Hittite"
+    "en": "Hittite",
+    "zh": "赫梯",
+    "ja": "ヒッタイト",
+    "fr": "Empire hittite",
+    "es": "Hitita"
+   }
+  },
+  {
+   "id": "tr-classical-anatolia",
+   "from": -1180,
+   "to": 330,
+   "name": {
+    "en": "Classical Anatolia",
+    "zh": "古典安纳托利亚",
+    "ja": "古典期アナトリア",
+    "fr": "Anatolie classique",
+    "es": "Anatolia clásica"
+   }
+  },
+  {
+   "id": "tr-first-turkic",
+   "from": -220,
+   "to": 840,
+   "name": {
+    "en": "First Turkic states",
+    "zh": "早期突厥国家",
+    "ja": "初期テュルク系国家",
+    "fr": "Premiers États turcs",
+    "es": "Primeros estados túrquicos"
    }
   },
   {
@@ -193,7 +393,11 @@
    "from": 330,
    "to": 1453,
    "name": {
-    "en": "Byzantine Anatolia"
+    "en": "Byzantine Anatolia",
+    "zh": "拜占庭安纳托利亚",
+    "ja": "ビザンツ帝国",
+    "fr": "Anatolie byzantine",
+    "es": "Anatolia bizantina"
    }
   },
   {
@@ -201,7 +405,11 @@
    "from": 1071,
    "to": 1308,
    "name": {
-    "en": "Seljuk"
+    "en": "Seljuk",
+    "zh": "塞尔柱",
+    "ja": "ルーム・セルジューク朝",
+    "fr": "Seldjoukides",
+    "es": "Selyúcida"
    }
   },
   {
@@ -209,24 +417,72 @@
    "from": 1299,
    "to": 1922,
    "name": {
-    "en": "Ottoman"
+    "en": "Ottoman",
+    "zh": "奥斯曼帝国",
+    "ja": "オスマン帝国",
+    "fr": "Empire ottoman",
+    "es": "Otomano"
    }
   },
   {
    "id": "tr-republic",
    "from": 1923,
    "name": {
-    "en": "Republic"
+    "en": "Republic",
+    "zh": "共和国",
+    "ja": "共和国時代",
+    "fr": "République",
+    "es": "República"
    }
   }
  ],
  "ET": [
   {
+   "id": "et-origins",
+   "from": -6000000,
+   "to": -3500,
+   "name": {
+    "en": "Cradle of humankind",
+    "zh": "人类摇篮",
+    "ja": "人類のゆりかご",
+    "fr": "Berceau de l'humanité",
+    "es": "Cuna de la humanidad"
+   }
+  },
+  {
+   "id": "et-first-civs",
+   "from": -3500,
+   "to": -1000,
+   "name": {
+    "en": "First civilizations",
+    "zh": "早期文明",
+    "ja": "初期文明",
+    "fr": "Premières civilisations",
+    "es": "Primeras civilizaciones"
+   }
+  },
+  {
+   "id": "et-pre-aksumite",
+   "from": -1000,
+   "to": 100,
+   "name": {
+    "en": "Pre-Aksumite",
+    "zh": "前阿克苏姆时期",
+    "ja": "先アクスム時代",
+    "fr": "Période préaksoumite",
+    "es": "Preaksumita"
+   }
+  },
+  {
    "id": "et-aksum",
    "from": 100,
    "to": 940,
    "name": {
-    "en": "Aksum"
+    "en": "Aksum",
+    "zh": "阿克苏姆",
+    "ja": "アクスム王国",
+    "fr": "Aksoum",
+    "es": "Axum"
    }
   },
   {
@@ -234,7 +490,11 @@
    "from": 900,
    "to": 1270,
    "name": {
-    "en": "Zagwe"
+    "en": "Zagwe",
+    "zh": "扎格维王朝",
+    "ja": "ザグウェ朝",
+    "fr": "Zagwé",
+    "es": "Zagüe"
    }
   },
   {
@@ -242,7 +502,11 @@
    "from": 1270,
    "to": 1974,
    "name": {
-    "en": "Solomonic dynasty"
+    "en": "Solomonic dynasty",
+    "zh": "所罗门王朝",
+    "ja": "ソロモン朝",
+    "fr": "Dynastie salomonienne",
+    "es": "Dinastía salomónica"
    }
   },
   {
@@ -250,7 +514,11 @@
    "from": 1936,
    "to": 1941,
    "name": {
-    "en": "Italian occupation"
+    "en": "Italian occupation",
+    "zh": "意大利占领",
+    "ja": "イタリア占領",
+    "fr": "Occupation italienne",
+    "es": "Ocupación italiana"
    }
   },
   {
@@ -258,24 +526,48 @@
    "from": 1974,
    "to": 1991,
    "name": {
-    "en": "Derg"
+    "en": "Derg",
+    "zh": "德尔格",
+    "ja": "デルグ政権",
+    "fr": "Derg",
+    "es": "Derg"
    }
   },
   {
    "id": "et-federal",
    "from": 1991,
    "name": {
-    "en": "Federal republic"
+    "en": "Federal republic",
+    "zh": "联邦共和国",
+    "ja": "連邦共和制",
+    "fr": "République fédérale",
+    "es": "República federal"
    }
   }
  ],
  "JP": [
   {
+   "id": "jp-paleolithic",
+   "from": -300000,
+   "to": -14000,
+   "name": {
+    "en": "Paleolithic",
+    "zh": "旧石器时代",
+    "ja": "旧石器時代",
+    "fr": "Paléolithique",
+    "es": "Paleolítico"
+   }
+  },
+  {
    "id": "jp-jomon-yayoi",
    "from": -14000,
    "to": 300,
    "name": {
-    "en": "Jōmon · Yayoi"
+    "en": "Jōmon · Yayoi",
+    "zh": "绳文·弥生",
+    "ja": "縄文・弥生",
+    "fr": "Jōmon · Yayoi",
+    "es": "Jōmon · Yayoi"
    }
   },
   {
@@ -283,7 +575,11 @@
    "from": 300,
    "to": 710,
    "name": {
-    "en": "Kofun · Asuka"
+    "en": "Kofun · Asuka",
+    "zh": "古坟·飞鸟",
+    "ja": "古墳・飛鳥",
+    "fr": "Kofun · Asuka",
+    "es": "Kofun · Asuka"
    }
   },
   {
@@ -291,7 +587,11 @@
    "from": 710,
    "to": 794,
    "name": {
-    "en": "Nara"
+    "en": "Nara",
+    "zh": "奈良",
+    "ja": "奈良",
+    "fr": "Nara",
+    "es": "Nara"
    }
   },
   {
@@ -299,7 +599,11 @@
    "from": 794,
    "to": 1185,
    "name": {
-    "en": "Heian"
+    "en": "Heian",
+    "zh": "平安",
+    "ja": "平安",
+    "fr": "Heian",
+    "es": "Heian"
    }
   },
   {
@@ -307,7 +611,11 @@
    "from": 1185,
    "to": 1333,
    "name": {
-    "en": "Kamakura"
+    "en": "Kamakura",
+    "zh": "镰仓",
+    "ja": "鎌倉",
+    "fr": "Kamakura",
+    "es": "Kamakura"
    }
   },
   {
@@ -315,7 +623,11 @@
    "from": 1336,
    "to": 1573,
    "name": {
-    "en": "Muromachi · Sengoku"
+    "en": "Muromachi · Sengoku",
+    "zh": "室町·战国",
+    "ja": "室町・戦国",
+    "fr": "Muromachi · Sengoku",
+    "es": "Muromachi · Sengoku"
    }
   },
   {
@@ -323,7 +635,11 @@
    "from": 1573,
    "to": 1603,
    "name": {
-    "en": "Azuchi–Momoyama"
+    "en": "Azuchi–Momoyama",
+    "zh": "安土桃山",
+    "ja": "安土桃山",
+    "fr": "Azuchi-Momoyama",
+    "es": "Azuchi-Momoyama"
    }
   },
   {
@@ -331,7 +647,11 @@
    "from": 1603,
    "to": 1868,
    "name": {
-    "en": "Edo"
+    "en": "Edo",
+    "zh": "江户",
+    "ja": "江戸",
+    "fr": "Edo",
+    "es": "Edo"
    }
   },
   {
@@ -339,7 +659,11 @@
    "from": 1868,
    "to": 1912,
    "name": {
-    "en": "Meiji"
+    "en": "Meiji",
+    "zh": "明治",
+    "ja": "明治",
+    "fr": "Meiji",
+    "es": "Meiji"
    }
   },
   {
@@ -347,32 +671,60 @@
    "from": 1912,
    "to": 1989,
    "name": {
-    "en": "Taishō · Shōwa"
+    "en": "Taishō · Shōwa",
+    "zh": "大正·昭和",
+    "ja": "大正・昭和",
+    "fr": "Taishō · Shōwa",
+    "es": "Taishō · Shōwa"
    }
   },
   {
    "id": "jp-heisei-reiwa",
    "from": 1989,
    "name": {
-    "en": "Heisei · Reiwa"
+    "en": "Heisei · Reiwa",
+    "zh": "平成·令和",
+    "ja": "平成・令和",
+    "fr": "Heisei · Reiwa",
+    "es": "Heisei · Reiwa"
    }
   }
  ],
  "MX": [
   {
-   "id": "mx-olmec",
-   "from": -1200,
-   "to": -400,
+   "id": "mx-first-peoples",
+   "from": -70000,
+   "to": -2500,
    "name": {
-    "en": "Olmec"
+    "en": "First peoples",
+    "zh": "早期先民",
+    "ja": "先住民の起源",
+    "fr": "Premiers peuples",
+    "es": "Primeros pobladores"
    }
   },
   {
-   "id": "mx-maya",
-   "from": 250,
+   "id": "mx-preclassic",
+   "from": -2500,
+   "to": 200,
+   "name": {
+    "en": "Preclassic · Olmec",
+    "zh": "前古典期·奥尔梅克",
+    "ja": "先古典期・オルメカ",
+    "fr": "Préclassique · Olmèques",
+    "es": "Preclásico · olmecas"
+   }
+  },
+  {
+   "id": "mx-classic",
+   "from": 200,
    "to": 900,
    "name": {
-    "en": "Classic Maya"
+    "en": "Classic · Maya",
+    "zh": "古典期·玛雅",
+    "ja": "古典期・マヤ",
+    "fr": "Classique · Mayas",
+    "es": "Clásico · mayas"
    }
   },
   {
@@ -380,7 +732,11 @@
    "from": 900,
    "to": 1521,
    "name": {
-    "en": "Toltec · Aztec"
+    "en": "Toltec · Aztec",
+    "zh": "托尔特克·阿兹特克",
+    "ja": "トルテカ・アステカ",
+    "fr": "Toltèques · Aztèques",
+    "es": "Posclásico · toltecas y aztecas"
    }
   },
   {
@@ -388,7 +744,11 @@
    "from": 1521,
    "to": 1821,
    "name": {
-    "en": "New Spain"
+    "en": "New Spain",
+    "zh": "新西班牙",
+    "ja": "ヌエバ・エスパーニャ",
+    "fr": "Nouvelle-Espagne",
+    "es": "Nueva España"
    }
   },
   {
@@ -396,7 +756,11 @@
    "from": 1821,
    "to": 1876,
    "name": {
-    "en": "Independence · Reform"
+    "en": "Independence · Reform",
+    "zh": "独立·改革",
+    "ja": "独立・改革期",
+    "fr": "Indépendance · Réforme",
+    "es": "Independencia · Reforma"
    }
   },
   {
@@ -404,7 +768,11 @@
    "from": 1876,
    "to": 1911,
    "name": {
-    "en": "Porfiriato"
+    "en": "Porfiriato",
+    "zh": "迪亚斯时代",
+    "ja": "ポルフィリアート",
+    "fr": "Porfiriato",
+    "es": "Porfiriato"
    }
   },
   {
@@ -412,24 +780,48 @@
    "from": 1910,
    "to": 1920,
    "name": {
-    "en": "Revolution"
+    "en": "Revolution",
+    "zh": "革命",
+    "ja": "メキシコ革命",
+    "fr": "Révolution",
+    "es": "Revolución"
    }
   },
   {
    "id": "mx-modern",
    "from": 1920,
    "name": {
-    "en": "Modern Mexico"
+    "en": "Modern Mexico",
+    "zh": "现代墨西哥",
+    "ja": "現代メキシコ",
+    "fr": "Mexique moderne",
+    "es": "México moderno"
    }
   }
  ],
  "IR": [
   {
+   "id": "ir-prehistory",
+   "from": -1000000,
+   "to": -2700,
+   "name": {
+    "en": "Prehistoric Iran",
+    "zh": "史前伊朗",
+    "ja": "先史イラン",
+    "fr": "Iran préhistorique",
+    "es": "Irán prehistórico"
+   }
+  },
+  {
    "id": "ir-elam-media",
    "from": -2700,
    "to": -550,
    "name": {
-    "en": "Elam · Media"
+    "en": "Elam · Media",
+    "zh": "埃兰·米底",
+    "ja": "エラム・メディア",
+    "fr": "Élam · Médie",
+    "es": "Elam · Media"
    }
   },
   {
@@ -437,7 +829,11 @@
    "from": -550,
    "to": -330,
    "name": {
-    "en": "Achaemenid"
+    "en": "Achaemenid",
+    "zh": "阿契美尼德",
+    "ja": "アケメネス朝",
+    "fr": "Empire achéménide",
+    "es": "Aqueménida"
    }
   },
   {
@@ -445,7 +841,11 @@
    "from": -247,
    "to": 224,
    "name": {
-    "en": "Parthian"
+    "en": "Parthian",
+    "zh": "帕提亚",
+    "ja": "パルティア",
+    "fr": "Empire parthe",
+    "es": "Parto"
    }
   },
   {
@@ -453,7 +853,11 @@
    "from": 224,
    "to": 651,
    "name": {
-    "en": "Sasanian"
+    "en": "Sasanian",
+    "zh": "萨珊",
+    "ja": "ササン朝",
+    "fr": "Empire sassanide",
+    "es": "Sasánida"
    }
   },
   {
@@ -461,7 +865,11 @@
    "from": 651,
    "to": 1501,
    "name": {
-    "en": "Caliphates to Timurids"
+    "en": "Caliphates to Timurids",
+    "zh": "哈里发至帖木儿",
+    "ja": "イスラーム時代",
+    "fr": "Califats · Timourides",
+    "es": "Califatos y timúridas"
    }
   },
   {
@@ -469,7 +877,23 @@
    "from": 1501,
    "to": 1736,
    "name": {
-    "en": "Safavid"
+    "en": "Safavid",
+    "zh": "萨法维",
+    "ja": "サファヴィー朝",
+    "fr": "Empire safavide",
+    "es": "Safávida"
+   }
+  },
+  {
+   "id": "ir-afsharid-zand",
+   "from": 1736,
+   "to": 1789,
+   "name": {
+    "en": "Afsharids · Zand",
+    "zh": "阿夫沙尔·赞德",
+    "ja": "アフシャール朝・ザンド朝",
+    "fr": "Afsharides · Zand",
+    "es": "Afsáridas · Zand"
    }
   },
   {
@@ -477,7 +901,11 @@
    "from": 1789,
    "to": 1925,
    "name": {
-    "en": "Qajar"
+    "en": "Qajar",
+    "zh": "卡扎尔",
+    "ja": "ガージャール朝",
+    "fr": "Qajars",
+    "es": "Qajar"
    }
   },
   {
@@ -485,24 +913,48 @@
    "from": 1925,
    "to": 1979,
    "name": {
-    "en": "Pahlavi"
+    "en": "Pahlavi",
+    "zh": "巴列维",
+    "ja": "パフラヴィー朝",
+    "fr": "Pahlavi",
+    "es": "Pahlaví"
    }
   },
   {
    "id": "ir-islamic-republic",
    "from": 1979,
    "name": {
-    "en": "Islamic Republic"
+    "en": "Islamic Republic",
+    "zh": "伊斯兰共和国",
+    "ja": "イスラーム共和国",
+    "fr": "République islamique",
+    "es": "República Islámica"
    }
   }
  ],
  "EG": [
   {
+   "id": "eg-predynastic",
+   "from": -4000,
+   "to": -2686,
+   "name": {
+    "en": "Predynastic · unification",
+    "zh": "前王朝·统一",
+    "ja": "先王朝時代・統一",
+    "fr": "Prédynastique · unification",
+    "es": "Predinástico · unificación"
+   }
+  },
+  {
    "id": "eg-old-kingdom",
    "from": -2686,
    "to": -2181,
    "name": {
-    "en": "Old Kingdom"
+    "en": "Old Kingdom",
+    "zh": "古王国",
+    "ja": "古王国",
+    "fr": "Ancien Empire",
+    "es": "Imperio Antiguo"
    }
   },
   {
@@ -510,23 +962,35 @@
    "from": -2055,
    "to": -1650,
    "name": {
-    "en": "Middle Kingdom"
+    "en": "Middle Kingdom",
+    "zh": "中王国",
+    "ja": "中王国",
+    "fr": "Moyen Empire",
+    "es": "Imperio Medio"
    }
   },
   {
    "id": "eg-new-kingdom",
-   "from": -1550,
+   "from": -1580,
    "to": -1069,
    "name": {
-    "en": "New Kingdom"
+    "en": "New Kingdom",
+    "zh": "新王国",
+    "ja": "新王国",
+    "fr": "Nouvel Empire",
+    "es": "Imperio Nuevo"
    }
   },
   {
    "id": "eg-late-ptolemaic",
-   "from": -664,
+   "from": -1069,
    "to": -30,
    "name": {
-    "en": "Late period · Ptolemies"
+    "en": "Late period · Ptolemies",
+    "zh": "后期·托勒密",
+    "ja": "末期王朝・プトレマイオス朝",
+    "fr": "Basse Époque · Ptolémées",
+    "es": "Época Tardía · Ptolomeos"
    }
   },
   {
@@ -534,7 +998,11 @@
    "from": -30,
    "to": 641,
    "name": {
-    "en": "Roman · Byzantine"
+    "en": "Roman · Byzantine",
+    "zh": "罗马·拜占庭",
+    "ja": "ローマ・ビザンツ時代",
+    "fr": "Égypte romaine · byzantine",
+    "es": "Romano · bizantino"
    }
   },
   {
@@ -542,7 +1010,11 @@
    "from": 641,
    "to": 1517,
    "name": {
-    "en": "Islamic Egypt"
+    "en": "Islamic Egypt",
+    "zh": "伊斯兰埃及",
+    "ja": "イスラーム時代",
+    "fr": "Égypte islamique",
+    "es": "Egipto islámico"
    }
   },
   {
@@ -550,7 +1022,11 @@
    "from": 1517,
    "to": 1882,
    "name": {
-    "en": "Ottoman · Muhammad Ali"
+    "en": "Ottoman · Muhammad Ali",
+    "zh": "奥斯曼·穆罕默德阿里",
+    "ja": "オスマン・ムハンマド・アリー朝",
+    "fr": "Ottomans · Méhémet Ali",
+    "es": "Otomano · Muhammad Ali"
    }
   },
   {
@@ -558,32 +1034,60 @@
    "from": 1882,
    "to": 1952,
    "name": {
-    "en": "British occupation"
+    "en": "British occupation",
+    "zh": "英国占领",
+    "ja": "イギリス占領",
+    "fr": "Occupation britannique",
+    "es": "Ocupación británica"
    }
   },
   {
    "id": "eg-republic",
    "from": 1952,
    "name": {
-    "en": "Republic"
+    "en": "Republic",
+    "zh": "共和国",
+    "ja": "共和政時代",
+    "fr": "République",
+    "es": "República"
    }
   }
  ],
  "CN": [
   {
+   "id": "cn-neolithic",
+   "from": -8000,
+   "to": -2070,
+   "name": {
+    "en": "Neolithic",
+    "zh": "新石器时代",
+    "ja": "新石器時代",
+    "fr": "Néolithique",
+    "es": "Neolítico"
+   }
+  },
+  {
    "id": "cn-xia-shang-zhou",
    "from": -2070,
    "to": -256,
    "name": {
-    "en": "Xia · Shang · Zhou"
+    "en": "Xia · Shang · Zhou",
+    "zh": "夏商周",
+    "ja": "夏・殷・周",
+    "fr": "Xia · Shang · Zhou",
+    "es": "Xia · Shang · Zhou"
    }
   },
   {
    "id": "cn-qin-han",
-   "from": -221,
+   "from": -230,
    "to": 220,
    "name": {
-    "en": "Qin · Han"
+    "en": "Qin · Han",
+    "zh": "秦汉",
+    "ja": "秦・漢",
+    "fr": "Qin · Han",
+    "es": "Qin · Han"
    }
   },
   {
@@ -591,7 +1095,11 @@
    "from": 220,
    "to": 589,
    "name": {
-    "en": "Three Kingdoms to Six Dynasties"
+    "en": "Three Kingdoms to Six Dynasties",
+    "zh": "三国两晋南北朝",
+    "ja": "魏晋南北朝",
+    "fr": "Trois Royaumes · Six Dynasties",
+    "es": "Tres Reinos · Seis Dinastías"
    }
   },
   {
@@ -599,7 +1107,11 @@
    "from": 581,
    "to": 907,
    "name": {
-    "en": "Sui · Tang"
+    "en": "Sui · Tang",
+    "zh": "隋唐",
+    "ja": "隋・唐",
+    "fr": "Sui · Tang",
+    "es": "Sui · Tang"
    }
   },
   {
@@ -607,7 +1119,11 @@
    "from": 960,
    "to": 1279,
    "name": {
-    "en": "Song"
+    "en": "Song",
+    "zh": "宋",
+    "ja": "宋",
+    "fr": "Song",
+    "es": "Song"
    }
   },
   {
@@ -615,7 +1131,11 @@
    "from": 1271,
    "to": 1368,
    "name": {
-    "en": "Yuan"
+    "en": "Yuan",
+    "zh": "元",
+    "ja": "元",
+    "fr": "Yuan",
+    "es": "Yuan"
    }
   },
   {
@@ -623,7 +1143,11 @@
    "from": 1368,
    "to": 1644,
    "name": {
-    "en": "Ming"
+    "en": "Ming",
+    "zh": "明",
+    "ja": "明",
+    "fr": "Ming",
+    "es": "Ming"
    }
   },
   {
@@ -631,7 +1155,11 @@
    "from": 1636,
    "to": 1912,
    "name": {
-    "en": "Qing"
+    "en": "Qing",
+    "zh": "清",
+    "ja": "清",
+    "fr": "Qing",
+    "es": "Qing"
    }
   },
   {
@@ -639,24 +1167,96 @@
    "from": 1912,
    "to": 1949,
    "name": {
-    "en": "Republic"
+    "en": "Republic",
+    "zh": "民国",
+    "ja": "中華民国",
+    "fr": "République",
+    "es": "República de China"
    }
   },
   {
    "id": "cn-prc",
    "from": 1949,
    "name": {
-    "en": "People's Republic"
+    "en": "People's Republic",
+    "zh": "新中国",
+    "ja": "中華人民共和国",
+    "fr": "République populaire",
+    "es": "República Popular"
    }
   }
  ],
  "US": [
   {
+   "id": "us-human-origins",
+   "from": -2600000,
+   "to": -10000,
+   "name": {
+    "en": "Human origins",
+    "zh": "人类起源",
+    "ja": "人類の起源",
+    "fr": "Origines humaines",
+    "es": "Orígenes humanos"
+   }
+  },
+  {
+   "id": "us-first-civs",
+   "from": -10000,
+   "to": -600,
+   "name": {
+    "en": "First civilizations",
+    "zh": "早期文明",
+    "ja": "初期文明",
+    "fr": "Premières civilisations",
+    "es": "Primeras civilizaciones"
+   }
+  },
+  {
+   "id": "us-classical",
+   "from": -600,
+   "to": 500,
+   "name": {
+    "en": "Classical world",
+    "zh": "古典世界",
+    "ja": "古典古代",
+    "fr": "Monde classique",
+    "es": "Mundo clásico"
+   }
+  },
+  {
+   "id": "us-postclassical",
+   "from": 500,
+   "to": 1450,
+   "name": {
+    "en": "Medieval world",
+    "zh": "中世纪世界",
+    "ja": "中世",
+    "fr": "Monde médiéval",
+    "es": "Mundo medieval"
+   }
+  },
+  {
+   "id": "us-exploration",
+   "from": 1450,
+   "to": 1607,
+   "name": {
+    "en": "Age of exploration",
+    "zh": "大航海时代",
+    "ja": "大航海時代",
+    "fr": "Grandes découvertes",
+    "es": "Era de los descubrimientos"
+   }
+  },
+  {
    "id": "us-colonial",
    "from": 1607,
    "to": 1775,
    "name": {
-    "en": "Colonial era"
+    "en": "Colonial era",
+    "zh": "殖民地时期",
+    "ja": "植民地時代",
+    "fr": "Période coloniale",
+    "es": "Época colonial"
    }
   },
   {
@@ -664,7 +1264,11 @@
    "from": 1775,
    "to": 1789,
    "name": {
-    "en": "Revolution · Founding"
+    "en": "Revolution · Founding",
+    "zh": "革命·建国",
+    "ja": "独立革命・建国",
+    "fr": "Révolution · Fondation",
+    "es": "Revolución · fundación"
    }
   },
   {
@@ -672,7 +1276,11 @@
    "from": 1789,
    "to": 1861,
    "name": {
-    "en": "Early republic"
+    "en": "Early republic",
+    "zh": "早期共和国",
+    "ja": "初期共和政",
+    "fr": "Jeune République",
+    "es": "República temprana"
    }
   },
   {
@@ -680,7 +1288,11 @@
    "from": 1861,
    "to": 1877,
    "name": {
-    "en": "Civil War · Reconstruction"
+    "en": "Civil War · Reconstruction",
+    "zh": "内战·重建",
+    "ja": "南北戦争・再建期",
+    "fr": "Guerre de Sécession · Reconstruction",
+    "es": "Guerra Civil · Reconstrucción"
    }
   },
   {
@@ -688,7 +1300,11 @@
    "from": 1877,
    "to": 1917,
    "name": {
-    "en": "Gilded Age · Progressive era"
+    "en": "Gilded Age · Progressive era",
+    "zh": "镀金时代·进步时代",
+    "ja": "金ぴか・革新主義時代",
+    "fr": "Âge doré · Ère progressiste",
+    "es": "Edad Dorada · Era Progresista"
    }
   },
   {
@@ -696,32 +1312,60 @@
    "from": 1917,
    "to": 1945,
    "name": {
-    "en": "World wars · Depression"
+    "en": "World wars · Depression",
+    "zh": "世界大战·大萧条",
+    "ja": "世界大戦・大恐慌",
+    "fr": "Guerres mondiales · Dépression",
+    "es": "Guerras mundiales · Depresión"
    }
   },
   {
    "id": "us-cold-war",
-   "from": 1947,
+   "from": 1945,
    "to": 1991,
    "name": {
-    "en": "Cold War"
+    "en": "Cold War",
+    "zh": "冷战",
+    "ja": "冷戦",
+    "fr": "Guerre froide",
+    "es": "Guerra Fría"
    }
   },
   {
    "id": "us-contemporary",
    "from": 1991,
    "name": {
-    "en": "Contemporary"
+    "en": "Contemporary",
+    "zh": "当代",
+    "ja": "現代",
+    "fr": "Époque contemporaine",
+    "es": "Época actual"
    }
   }
  ],
  "FR": [
   {
+   "id": "fr-first-civs",
+   "from": -4000,
+   "to": -600,
+   "name": {
+    "en": "First civilizations",
+    "zh": "早期文明",
+    "ja": "初期文明",
+    "fr": "Premières civilisations",
+    "es": "Primeras civilizaciones"
+   }
+  },
+  {
    "id": "fr-gaul",
    "from": -600,
    "to": 476,
    "name": {
-    "en": "Gaul · Roman Gaul"
+    "en": "Gaul · Roman Gaul",
+    "zh": "高卢·罗马高卢",
+    "ja": "ガリア・ローマ時代",
+    "fr": "Gaule · Gaule romaine",
+    "es": "Galia · Galia romana"
    }
   },
   {
@@ -729,7 +1373,11 @@
    "from": 481,
    "to": 987,
    "name": {
-    "en": "Merovingians · Carolingians"
+    "en": "Merovingians · Carolingians",
+    "zh": "墨洛温·加洛林",
+    "ja": "メロヴィング朝・カロリング朝",
+    "fr": "Mérovingiens · Carolingiens",
+    "es": "Merovingios · Carolingios"
    }
   },
   {
@@ -737,7 +1385,11 @@
    "from": 987,
    "to": 1328,
    "name": {
-    "en": "Capetians"
+    "en": "Capetians",
+    "zh": "卡佩王朝",
+    "ja": "カペー朝",
+    "fr": "Capétiens",
+    "es": "Capetos"
    }
   },
   {
@@ -745,7 +1397,11 @@
    "from": 1328,
    "to": 1589,
    "name": {
-    "en": "Valois · Hundred Years' War"
+    "en": "Valois · Hundred Years' War",
+    "zh": "瓦卢瓦·百年战争",
+    "ja": "ヴァロワ朝・百年戦争",
+    "fr": "Valois · guerre de Cent Ans",
+    "es": "Valois · Guerra de los Cien Años"
    }
   },
   {
@@ -753,7 +1409,11 @@
    "from": 1589,
    "to": 1789,
    "name": {
-    "en": "Bourbons · Ancien Régime"
+    "en": "Bourbons · Ancien Régime",
+    "zh": "波旁·旧制度",
+    "ja": "ブルボン朝・アンシャン・レジーム",
+    "fr": "Bourbons · Ancien Régime",
+    "es": "Borbones · Antiguo Régimen"
    }
   },
   {
@@ -761,7 +1421,11 @@
    "from": 1789,
    "to": 1815,
    "name": {
-    "en": "Revolution · Empire"
+    "en": "Revolution · Empire",
+    "zh": "大革命·帝国",
+    "ja": "フランス革命・帝政",
+    "fr": "Révolution · Empire",
+    "es": "Revolución · Imperio"
    }
   },
   {
@@ -769,7 +1433,11 @@
    "from": 1815,
    "to": 1914,
    "name": {
-    "en": "19th century"
+    "en": "19th century",
+    "zh": "19世纪",
+    "ja": "19世紀",
+    "fr": "XIXe siècle",
+    "es": "Siglo XIX"
    }
   },
   {
@@ -777,14 +1445,34 @@
    "from": 1914,
    "to": 1945,
    "name": {
-    "en": "World wars"
+    "en": "World wars",
+    "zh": "世界大战",
+    "ja": "世界大戦",
+    "fr": "Guerres mondiales",
+    "es": "Guerras mundiales"
+   }
+  },
+  {
+   "id": "fr-fourth-republic",
+   "from": 1945,
+   "to": 1958,
+   "name": {
+    "en": "Fourth Republic",
+    "zh": "第四共和国",
+    "ja": "第四共和政",
+    "fr": "IVe République",
+    "es": "Cuarta República"
    }
   },
   {
    "id": "fr-fifth-republic",
    "from": 1958,
    "name": {
-    "en": "Fifth Republic"
+    "en": "Fifth Republic",
+    "zh": "第五共和国",
+    "ja": "第五共和政",
+    "fr": "Ve République",
+    "es": "Quinta República"
    }
   }
  ],
@@ -794,7 +1482,11 @@
    "from": 1299,
    "to": 1819,
    "name": {
-    "en": "Temasek · early Singapura"
+    "en": "Temasek · early Singapura",
+    "zh": "淡马锡·新加坡王国",
+    "ja": "テマセク・シンガプーラ",
+    "fr": "Temasek · débuts de Singapura",
+    "es": "Temasek · Singapura antigua"
    }
   },
   {
@@ -802,7 +1494,11 @@
    "from": 1819,
    "to": 1942,
    "name": {
-    "en": "Colonial Singapore"
+    "en": "Colonial Singapore",
+    "zh": "英属新加坡",
+    "ja": "英領シンガポール",
+    "fr": "Singapour colonial",
+    "es": "Singapur colonial"
    }
   },
   {
@@ -810,7 +1506,11 @@
    "from": 1942,
    "to": 1945,
    "name": {
-    "en": "Japanese occupation"
+    "en": "Japanese occupation",
+    "zh": "日据时期",
+    "ja": "日本占領",
+    "fr": "Occupation japonaise",
+    "es": "Ocupación japonesa"
    }
   },
   {
@@ -818,24 +1518,36 @@
    "from": 1945,
    "to": 1965,
    "name": {
-    "en": "Road to independence"
+    "en": "Road to independence",
+    "zh": "独立之路",
+    "ja": "独立への道",
+    "fr": "Vers l'indépendance",
+    "es": "Camino a la independencia"
    }
   },
   {
    "id": "sg-republic",
    "from": 1965,
    "name": {
-    "en": "Republic"
+    "en": "Republic",
+    "zh": "共和国",
+    "ja": "共和国時代",
+    "fr": "République",
+    "es": "República"
    }
   }
  ],
  "RU": [
   {
    "id": "ru-kievan",
-   "from": 882,
+   "from": 862,
    "to": 1240,
    "name": {
-    "en": "Kievan Rus'"
+    "en": "Kievan Rus'",
+    "zh": "基辅罗斯",
+    "ja": "キエフ・ルーシ",
+    "fr": "Rus' de Kiev",
+    "es": "Rus de Kiev"
    }
   },
   {
@@ -843,7 +1555,11 @@
    "from": 1240,
    "to": 1480,
    "name": {
-    "en": "Mongol rule"
+    "en": "Mongol rule",
+    "zh": "蒙古统治",
+    "ja": "モンゴル支配",
+    "fr": "Domination mongole",
+    "es": "Dominio mongol"
    }
   },
   {
@@ -851,7 +1567,11 @@
    "from": 1480,
    "to": 1721,
    "name": {
-    "en": "Muscovy"
+    "en": "Muscovy",
+    "zh": "莫斯科公国",
+    "ja": "モスクワ大公国",
+    "fr": "Moscovie",
+    "es": "Moscovia"
    }
   },
   {
@@ -859,7 +1579,11 @@
    "from": 1721,
    "to": 1917,
    "name": {
-    "en": "Russian Empire"
+    "en": "Russian Empire",
+    "zh": "俄罗斯帝国",
+    "ja": "ロシア帝国",
+    "fr": "Empire russe",
+    "es": "Imperio ruso"
    }
   },
   {
@@ -867,7 +1591,11 @@
    "from": 1917,
    "to": 1922,
    "name": {
-    "en": "Revolution · Civil War"
+    "en": "Revolution · Civil War",
+    "zh": "革命·内战",
+    "ja": "ロシア革命・内戦",
+    "fr": "Révolution · Guerre civile",
+    "es": "Revolución · Guerra Civil"
    }
   },
   {
@@ -875,14 +1603,22 @@
    "from": 1922,
    "to": 1991,
    "name": {
-    "en": "Soviet Union"
+    "en": "Soviet Union",
+    "zh": "苏联",
+    "ja": "ソ連",
+    "fr": "Union soviétique",
+    "es": "Unión Soviética"
    }
   },
   {
    "id": "ru-federation",
    "from": 1991,
    "name": {
-    "en": "Russian Federation"
+    "en": "Russian Federation",
+    "zh": "俄罗斯联邦",
+    "ja": "ロシア連邦",
+    "fr": "Fédération de Russie",
+    "es": "Federación Rusa"
    }
   }
  ]
