@@ -10,6 +10,7 @@
 <meta property="og:type" content="website">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="browse.css">
 <style>
   .wrap { max-width: 1340px; margin: 0 auto; padding: 0 28px; }
 
@@ -44,6 +45,12 @@
   .tl-head { text-align: center; padding: 74px 24px 6px; }
   .tl-head h2 { font-weight: 400; font-size: 15px; letter-spacing: .26em; text-transform: uppercase; color: var(--gold); }
   .tl-head .tl-sub { margin-top: 8px; color: var(--ink-dim); font-style: italic; font-size: 15px; }
+  .tl-head .tl-mode {
+    margin-top: 14px; background: none; border: 1px solid var(--gold); border-radius: 999px; color: var(--gold);
+    font: inherit; font-size: 13px; letter-spacing: .06em; padding: 8px 18px; cursor: pointer; min-height: 38px;
+  }
+  .tl-head .tl-mode:hover { background: rgba(127, 97, 34, .1); }
+  .tl-head .tl-mode[disabled] { opacity: .45; cursor: default; }
 
   /* ---------- lanes / focus ---------- */
   .countries { text-align: center; margin-top: 22px; font-size: 14px; letter-spacing: .12em; color: var(--ink-dim); line-height: 2; }
@@ -236,6 +243,7 @@
 
 <script src="data-core.js"></script>
 <script src="site.js"></script>
+<script src="browse.js"></script>
 <script>
 /* ---------- first paint: nav, footer, hero — no corpus needed ---------- */
 (function () {
@@ -436,8 +444,10 @@ OneEarth.boot(document.getElementById('stage'), function initTimeline(WORLD) {
   const gLabels = el('g', { class: 'fade-layer' });
 
   // meanwhile guide line
-  const guide = el('line', { x1: 0, y1: LANE_TOP - 18, x2: 0, y2: H - 36, stroke: 'var(--gold)', 'stroke-width': 1, opacity: 0 });
-  const guideLbl = el('text', { x: 0, y: LANE_TOP - 26, 'text-anchor': 'middle', fill: 'var(--gold)', 'font-size': 12, opacity: 0 });
+  // the hover guide is drawn on top of the dots and jumps to the hovered dot's
+  // x — without pointer-events: none it would catch a click aimed at the dot's centre
+  const guide = el('line', { x1: 0, y1: LANE_TOP - 18, x2: 0, y2: H - 36, stroke: 'var(--gold)', 'stroke-width': 1, opacity: 0, 'pointer-events': 'none' });
+  const guideLbl = el('text', { x: 0, y: LANE_TOP - 26, 'text-anchor': 'middle', fill: 'var(--gold)', 'font-size': 12, opacity: 0, 'pointer-events': 'none' });
 
   // brush visuals
   const brushRect = el('rect', { y: LANE_TOP - 18, height: H - 36 - (LANE_TOP - 18), fill: 'var(--gold)', 'fill-opacity': .08, stroke: 'var(--gold)', 'stroke-opacity': .55, 'stroke-width': 1, visibility: 'hidden' });
@@ -930,6 +940,7 @@ OneEarth.boot(document.getElementById('stage'), function initTimeline(WORLD) {
       if (focus.by) parts.push('by=' + focus.by);
     }
     if (!isFull()) parts.push(`y=${Math.round(dom[0])},${Math.round(dom[1])}`);
+    if (window.OE_BROWSE && window.OE_BROWSE.active()) return;   // browse.js owns the hash while it is on
     if (parts.length) hashTouched = true;
     if (!parts.length && !hashTouched) return;
     const url = location.href.split('#')[0] + (parts.length ? '#' + parts.join('&') : '');
@@ -1019,7 +1030,7 @@ OneEarth.boot(document.getElementById('stage'), function initTimeline(WORLD) {
     const c = cinfo[e.country];
     let html = `<hr class="d-rule">
       <div class="d-country" style="color:${c.color}">${c.name} · ${subjectName(e.subject)}</div>
-      <div class="d-title">${e.title.en}${e.title.local ? `<span class="d-local" dir="auto">${e.title.local}</span>` : ''}</div>
+      <div class="d-title">${e.title.en}${e.title.local && e.title.local !== e.title.en ? `<span class="d-local" dir="auto">${e.title.local}</span>` : ''}</div>
       <div class="d-date">${e.date.display || fmtYear(e.date.start)}</div>`;
     if (!e.loaded) {
       html += `<p class="d-summary d-wait">${T('Opening the textbook…')}</p>`;
@@ -1044,7 +1055,9 @@ OneEarth.boot(document.getElementById('stage'), function initTimeline(WORLD) {
     html += `<div class="d-source">${T('Source:')} ${cite}${s.url ? ` — <a href="${s.url}" target="_blank" rel="noopener">${host}</a>` : ''}${s.kind === 'illustrative-sample' ? T(' — illustrative sample, pending real extraction') : (e.status === 'verified' ? T(' — verified against the source text') : '')}</div>`;
 
     const gk = e.alignment && e.alignment.global_key;
-    if (gk && others.length) {
+    const grouped = window.OE_TL_LINKS ? window.OE_TL_LINKS(e, others, ready) : null;   // browse mode: by thread, then country
+    if (grouped !== null) html += grouped;
+    else if (gk && others.length) {
       const keyInfo = alignKeys.find(k => k.key === gk);
       html += `<div class="d-align"><h3>${keyInfo && keyInfo.kind === 'spirit' ? T('The same spirit, in another book') : T('The same moment, in another book')}</h3>`;
       if (keyInfo) html += `<p class="align-note">${keyInfo.note} <a class="epi-link" href="tellings.html#k=${encodeURIComponent(gk)}">${T('read all {n} tellings side by side →', { n: nf(others.length + 1) })}</a></p>`;
@@ -1061,6 +1074,7 @@ OneEarth.boot(document.getElementById('stage'), function initTimeline(WORLD) {
     detail.innerHTML = html;
     detail.setAttribute('data-id', e.id);
     detail.className = 'open';
+    if (window.OE_TL_OPENED) window.OE_TL_OPENED(e.id);
     detail.querySelectorAll('.align-card').forEach(card => {
       const open = () => openDetail(card.getAttribute('data-id'), false);
       card.addEventListener('click', open);
@@ -1096,6 +1110,15 @@ OneEarth.boot(document.getElementById('stage'), function initTimeline(WORLD) {
   const wantE = params.get('e');
   if (wantE && byId[wantE]) openDetail(wantE, true);
   else if (wantKey || wantC) document.getElementById('timeline').scrollIntoView({ block: 'start' });
+
+  /* ---------- the bridge for browse.js (Browse / Navigate Mode) ---------- */
+  window.OE_TL = {
+    countries, events, alignKeys, byId, cinfo, keysOf,
+    membersOfKey: key => membersOfKey(key).map(p => p.e),
+    uOf, yearOf, FULL, fmtYear,
+    openDetail, detailEl: detail, getDom: () => dom,
+  };
+  document.dispatchEvent(new CustomEvent('oe-timeline-ready'));
 });
 </script>
 </body>

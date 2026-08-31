@@ -138,12 +138,24 @@ All replies are JSON. State-changing calls need the `X-One-Earth: 1` header
 | `POST /api/login` | anyone | `{email, password}` — 10 failures per address or e-mail in 15 min, then 429 |
 | `POST /api/logout` | signed in | — |
 | `POST /api/password` | signed in | `{current, new}` — ends every other session |
+| `POST /api/name` | signed in | `{name}` — the name the acknowledgments page thanks a supporter by (≤ 80 characters) |
 | `GET /api/materials` | anyone | the bundle list; `allowed` says whether this account may download |
 | `GET /api/materials/<name>.zip` | donor, admin | the zip (logged) |
 | `GET /api/admin/users` | admin | every account |
 | `POST /api/admin/users/<id>` | admin | `{role?, donor_note?, name?}` (you cannot drop your own admin role) |
 | `GET /api/admin/downloads` | admin | the last 200 downloads |
 | `GET /api/admin/hidden` · `PUT` | admin | the published hide list; PUT takes the admin bar's payload |
+
+When testing by hand, send at least two state-changing requests on **one**
+connection — a browser does, curl does not unless told to — so a body left
+unread (or reused) on a keep-alive socket shows up as a `501 Unsupported
+method` on the request that follows:
+
+```sh
+curl -b jar -H 'X-One-Earth: 1' -H 'Content-Type: application/json' -d '{"name":"A"}' http://127.0.0.1:8788/api/name \
+  --next -b jar -H 'X-One-Earth: 1' -H 'Content-Type: application/json' -d '{"name":"B"}' http://127.0.0.1:8788/api/name \
+  --next -b jar http://127.0.0.1:8788/api/me     # must answer with "B"
+```
 
 Passwords: PBKDF2-HMAC-SHA256, 600 000 rounds, 16-byte salt per user. Sessions: 32-byte
 random token in an `HttpOnly; SameSite=Lax` cookie, SHA-256 stored, 30 days,
@@ -179,4 +191,9 @@ as a block.
 
 Verify: `curl -sI https://tellings.archest.io/` (Last-Modified), the build
 stamp in `/data-core.js`, and a tier file fetched with `?v=<build>` answering
-`content-encoding: gzip` and `cache-control: … immutable`.
+`content-encoding: gzip` and `cache-control: … immutable`. If every check
+fails from your machine, change vantage point before blaming the server —
+e.g. `ssh huyu-jp 'curl -sI https://tellings.archest.io/'`; this Mac routes
+the hostname through a local fake-IP proxy that can take 22 and 443 down
+together. If SSH keeps getting dropped mid-connect, retry in a loop and keep
+one ControlMaster connection for the whole deploy.

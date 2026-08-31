@@ -1,0 +1,129 @@
+/* One Earth — PORCELAIN. A cool white page with a faint blue-grey tint, clean
+   white cards, slate ink and crisp cool hairlines: morning light, a reading app.
+   The accent moves to a deep lapis indigo (links, kickers, active nav, buttons);
+   the gold survives only as a small mark — the wordmark's "Earth", the rule beside
+   every textbook quotation, the spirit stars — so the quotation is the warm thing.
+   Palette  page #f3f5f8 · card #ffffff · ink #1c2733 · dim #4c5b6b · faint #6c7a89
+            lapis #33409b · condemn #a2402f · line #d6dde5 · gold #8a6a24 / #a8842f
+   Contrast (WCAG, on --bg / on the white card)   target: 7 / 4.5 / 3.5 / 4.5 / 3
+     ink 13.9 / 15.1   ink-dim 6.4 / 7.0   ink-faint 4.0 / 4.4   condemn 5.8 / 6.3
+     lapis 8.2 (white ON lapis 9.0; on hover #3f4eb4 7.1)   gold 4.6 text, 3.2 rule
+     13 lanes on --bg: 3.6–7.7 (lowest SG 3.56, CN 3.64); closest pair GR–FR, wider
+     apart than the shipped dark set; nearest lane to the lapis accent is US. */
+
+:root {
+  color-scheme: light;
+  --bg: #f3f5f8;          /* porcelain: white with a breath of blue-grey */
+  --bg-soft: #ffffff;     /* cards and panels lift off the page in clean white */
+  --ink: #1c2733;         /* slate — dark blue-grey, never brown, never black */
+  --ink-dim: #4c5b6b;
+  --ink-faint: #6c7a89;   /* metadata */
+  --ink-ghost: #b4c0cc;   /* hairline decoration only */
+  --gold: #33409b;        /* THE ACCENT is now lapis; real gold lives in --mark */
+  --condemn: #a2402f;
+  --line: #d6dde5;
+  --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+
+  /* the two survivors of the old gold, and the lapis washes */
+  --mark: #8a6a24;              /* gold as text: the wordmark, the footer mark */
+  --mark-rule: #a8842f;         /* gold as a 2px rule or a small ornament */
+  --accent-hi: #3f4eb4;         /* the lit button */
+  --tint: rgba(51, 64, 155, .055);
+  --tint-2: rgba(51, 64, 155, .09);
+  --edge: rgba(51, 64, 155, .28);
+  --shadow: rgba(28, 39, 51, .13);
+
+  /* Lane colours redrawn for a light surface: same hue, lowered lightness.
+     ET/CN/SG lose their glare, US/RU drop their dark-theme lift, and the blues
+     step away from the lapis accent (GR royal, FR azure, US steel). */
+  --lane-IN: #b45a10;  --lane-GR: #3d6ecb;  --lane-TR: #bd3d78;  --lane-ET: #66692b;
+  --lane-JP: #c0332e;  --lane-MX: #2e8450;  --lane-IR: #12817a;  --lane-EG: #7a5aa8;
+  --lane-CN: #9b7c0a;  --lane-US: #4a7194;  --lane-FR: #0f74c4;  --lane-SG: #5c8f22;
+  --lane-RU: #8a2b40;
+}
+
+::selection { background: rgba(51, 64, 155, .15); }
+
+/* ---------- where the gold still shows ---------- */
+.sn-brand .accent,
+.guide-wordmark span,
+.hero h1 .accent { color: var(--mark); }
+.site-foot .sf-mark { color: var(--mark); }
+.duet-lede { color: var(--mark); }
+.chip.spirit::before { color: var(--mark-rule); }
+.quote { border-left-color: var(--mark-rule); }   /* the warm rule beside every quotation */
+
+/* ---------- nav ---------- */
+.sn-link[href="support.html"] { border-color: var(--edge); }
+.sn-link[href="support.html"]:hover,
+.sn-link[href="support.html"][aria-current="page"] { background: var(--tint-2); border-color: var(--gold); }
+.sn-lang, .guide-lang { color-scheme: light; }
+
+/* ---------- the welcome guide ---------- */
+.guide-overlay { background: rgba(28, 39, 51, .34); }
+.guide-dialog {
+  background: var(--bg-soft); border-color: var(--line);
+  box-shadow: 0 24px 70px rgba(28, 39, 51, .22);
+}
+.guide-head, .guide-foot { background: rgba(255, 255, 255, .95); }
+.guide-notice { background: var(--tint); border-color: var(--edge); }
+.guide-notice .guide-license { border-top-color: var(--edge); }
+.guide-figures-note { background: var(--tint); }
+.guide-shot { border-color: var(--line); }
+.guide-shot img, .guide-feature-grid img { opacity: 1; }   /* dark tour shots keep their depth */
+.guide-marker {
+  color: #fff; border: 2px solid #fff;
+  box-shadow: 0 2px 10px rgba(28, 39, 51, .38);
+}
+.guide-legend .gl-num { color: #fff; }
+.guide-actions .guide-next { color: #fff; }
+.guide-actions .guide-next:hover { color: #fff; background: var(--accent-hi); border-color: var(--accent-hi); }
+
+/* ---------- buttons and chips ---------- */
+.chip.active { background: var(--tint-2); }
+.focusbar .f-chip.on { background: var(--tint-2); }
+.about-actions .primary,
+.sponsor-actions a:first-child,
+.btn.primary { color: #fff; }
+.about-actions .primary:hover,
+.btn.primary:hover { color: #fff; background: var(--accent-hi); border-color: var(--accent-hi); }
+.btn:hover { background: var(--tint-2); }
+
+/* ---------- cards on the tinted page ---------- */
+.align-card, .card, .opt, .panel, .support-panel, .sponsor-card, #panel {
+  box-shadow: 0 1px 2px rgba(28, 39, 51, .05);
+}
+.opt.chosen { background: var(--tint); }
+.v-head:hover { background: var(--tint); }
+
+/* ---------- the accent-tinted notes ---------- */
+.research-note.caution,
+.privacy-status,
+.perk-card,
+.thanks { background: var(--tint); border-color: var(--edge); }
+.impact-card { background: var(--tint); }
+
+/* ---------- index: timeline, tooltip, detail ---------- */
+#tooltip { box-shadow: 0 6px 22px var(--shadow); }
+.dim { opacity: .22; }        /* on a light ground a dimmed dot must keep a ghost */
+.lit-dim { opacity: .36; }
+
+/* ---------- atlas: the equator carries an inline stroke ---------- */
+[data-theme="porcelain"] line.graticule[style] { stroke: #a9b5c3 !important; }
+[data-theme="porcelain"] .legend button.dim { opacity: .38; }
+
+/* ---------- quiz ---------- */
+.k-track { background: #e3e9f0; }
+
+/* ---------- account ---------- */
+.msg.ok { color: #2f6b3c; }
+.role.admin { border-color: var(--condemn); color: var(--condemn); }
+
+/* The admin bar, menu and dialog stay dark on purpose. The hide list is the one
+   admin fragment that renders inside a light page panel, so it is relit here. */
+#hidden-list .oe-adm-list h3 { color: var(--gold); }
+#hidden-list .oe-adm-list li { border-bottom-color: var(--line); }
+#hidden-list .oe-adm-list li small { color: var(--ink-faint); }
+#hidden-list .oe-adm-list li i { color: var(--ink-dim); border-color: var(--line); }
+#hidden-list .oe-adm-list li i.add { color: var(--mark); border-color: var(--mark-rule); }
+#hidden-list .oe-adm-list li i.del { color: #2f6b3c; border-color: #a9c9ae; }

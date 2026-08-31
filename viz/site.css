@@ -54,7 +54,13 @@ button { font-family: var(--serif); }
 }
 .sn-link[href="support.html"]:hover,
 .sn-link[href="support.html"][aria-current="page"] { background: rgba(201, 168, 106, .1); border-color: var(--gold); }
-.sn-langs { display: flex; flex-wrap: wrap; gap: 0 2px; margin-left: auto; }
+/* the language picker: a bare <select>, the wrapper draws the caret */
+.sn-langs { position: relative; display: inline-flex; align-items: center; margin-left: auto; color: var(--ink-faint); }
+.sn-langs::after {
+  content: ''; position: absolute; right: 7px; top: 50%; width: 5px; height: 5px; margin-top: -4px;
+  border: solid currentColor; border-width: 0 1px 1px 0; transform: rotate(45deg); pointer-events: none;
+}
+.sn-langs:hover { color: var(--ink); }
 .sn-account {
   display: inline-flex; align-items: center; min-height: 32px; margin: 5px 0 5px 10px; padding: 2px 12px;
   color: var(--ink-dim); font-size: 11.5px; letter-spacing: .12em; text-transform: uppercase;
@@ -64,12 +70,12 @@ button { font-family: var(--serif); }
 .sn-account[hidden] { display: none; }
 .sn-account.signed-in { text-transform: none; letter-spacing: .02em; font-size: 12.5px; }
 .sn-lang {
-  display: inline-flex; align-items: center; min-height: 42px; padding: 2px 7px;
-  color: var(--ink-faint); font-size: 11.5px; letter-spacing: .08em;
-  transition: color .2s ease;
+  appearance: none; -webkit-appearance: none; min-height: 42px; padding: 2px 20px 2px 7px;
+  color: var(--gold); background: none; border: 0; border-radius: 0; cursor: pointer; color-scheme: dark;
+  font: 11.5px var(--serif); letter-spacing: .08em; transition: color .2s ease;
 }
-.sn-lang:hover { color: var(--ink); }
-.sn-lang[aria-current="true"] { color: var(--gold); }
+.sn-lang:hover, .sn-lang:focus-visible { color: var(--ink); outline: none; }
+.sn-lang option { color: var(--ink); background: var(--bg-soft); }
 @media (max-width: 640px) {
   .sn-in { padding: 6px 14px 8px; }
   .sn-link { padding: 2px 8px; letter-spacing: .12em; }
@@ -106,13 +112,19 @@ body.guide-lock { overflow: hidden; }
 .guide-wordmark { color: var(--ink); font-size: 12px; letter-spacing: .18em; text-transform: uppercase; }
 .guide-wordmark span { color: var(--gold); }
 .guide-head-tools { display: flex; align-items: center; gap: 10px; }
-.guide-langs { display: flex; align-items: center; gap: 2px; }
-.guide-langs button {
-  min-width: 32px; min-height: 34px; padding: 3px 7px; color: var(--ink-faint); background: none;
-  border: 0; border-bottom: 1px solid transparent; cursor: pointer; font-size: 11px; letter-spacing: .04em;
+.guide-langs { position: relative; display: inline-flex; align-items: center; color: var(--ink-faint); }
+.guide-langs::after {
+  content: ''; position: absolute; right: 7px; top: 50%; width: 5px; height: 5px; margin-top: -4px;
+  border: solid currentColor; border-width: 0 1px 1px 0; transform: rotate(45deg); pointer-events: none;
 }
-.guide-langs button:hover { color: var(--ink); }
-.guide-langs button[aria-current="true"] { color: var(--gold); border-bottom-color: var(--gold); }
+.guide-langs:hover { color: var(--ink); }
+.guide-lang {
+  appearance: none; -webkit-appearance: none; min-height: 34px; padding: 3px 20px 3px 7px;
+  color: var(--gold); background: none; border: 0; border-radius: 0; cursor: pointer; color-scheme: dark;
+  font: 11px var(--serif); letter-spacing: .04em;
+}
+.guide-lang:hover, .guide-lang:focus-visible { color: var(--ink); outline: none; }
+.guide-lang option { color: var(--ink); background: var(--bg-soft); }
 .guide-close {
   width: 38px; height: 38px; border: 0; background: none; color: var(--ink-dim); cursor: pointer;
   font-size: 28px; font-weight: 200; line-height: 1;
@@ -191,20 +203,15 @@ body.guide-lock { overflow: hidden; }
   }
   .guide-head, .guide-foot { position: relative; top: auto; bottom: auto; }
   .guide-head {
-    display: block; min-height: 0;
+    display: flex; align-items: center; justify-content: space-between; gap: 8px; min-height: 0;
     padding: 8px 56px 8px 18px;
     padding: calc(8px + env(safe-area-inset-top)) 56px 8px 18px;
   }
   .guide-wordmark {
-    overflow: hidden; padding-top: 3px; white-space: nowrap; text-overflow: ellipsis;
+    flex: 1; min-width: 0; overflow: hidden; padding-top: 3px; white-space: nowrap; text-overflow: ellipsis;
   }
-  .guide-head-tools { display: block; }
-  .guide-langs {
-    max-width: none; margin-top: 4px; overflow-x: auto; flex-wrap: nowrap; justify-content: flex-start;
-    scrollbar-width: none; -webkit-overflow-scrolling: touch;
-  }
-  .guide-langs::-webkit-scrollbar { display: none; }
-  .guide-langs button { flex: 0 0 auto; min-height: 32px; padding: 1px 6px; font-size: 10px; }
+  .guide-head-tools { flex: none; }
+  .guide-lang { min-height: 32px; font-size: 10.5px; }
   .guide-close {
     position: absolute; top: 7px; right: 8px;
     top: calc(7px + env(safe-area-inset-top));
@@ -287,3 +294,115 @@ body.guide-lock { overflow: hidden; }
     font-size: 12.5px; font-style: italic; padding: 8px 18px 2px;
   }
 }
+
+/* ---------- the default theme: parchment ----------
+   One Earth reads, by default, like a well-printed museum catalogue: warm laid
+   paper with fresher sheets mounted on it, brown-black ink, hairline tan rules,
+   the gold lowered to bronze so it reads as text. Everything above this line is
+   the original dark palette; it stays the base, and these rules sit on top of
+   it whenever <html> carries no data-theme — so the default needs no second
+   stylesheet and cannot flash dark. `data-theme="dark"` (the Appearance
+   setting on the account page, or ?theme=dark) switches them off; any other
+   name loads viz/themes/<name>.css on top of the dark base (see site.js).
+   Palette  paper #f8f0e6 · sheet #fffdf8 · ink #26211b · dim #655d4e · faint #817766
+            ghost #b3a894 · rule #e0d6c2 · bronze #7f6122 · gilt #dcb875 · condemn #a24e42
+   Contrast (WCAG, paper / sheet): ink 14.1 / 15.7 · dim 5.8 / 6.4 · faint 3.9 / 4.3
+            bronze 5.1 / 5.7 · condemn 5.0 / 5.6 · ink on gilt 8.5 · every lane ≥ 3.4 */
+:root:not([data-theme]) {
+  color-scheme: light;
+
+  --bg: #f8f0e6;          /* laid paper */
+  --bg-soft: #fffdf8;     /* a fresher sheet, mounted on the paper */
+  --ink: #26211b;         /* printed brown-black */
+  --ink-dim: #655d4e;
+  --ink-faint: #817766;   /* metadata */
+  --ink-ghost: #b3a894;   /* hairline decoration only, never body text */
+  --gold: #7f6122;        /* the identity, darkened to bronze so it reads as text */
+  --condemn: #a24e42;
+  --line: #e0d6c2;        /* the faint rule of a ruled page */
+
+  /* the 13 lanes, re-cut for a light surface: same hues, lowered lightness;
+     CN pulled toward amber and ET toward olive so the two yellows stay apart,
+     GR/FR spread either side of US so the three blues stay apart, and the
+     already-dark US/RU lifted so no lane reads as ink. */
+  --lane-IN: #ba6b20;   --lane-GR: #5575ce;   --lane-TR: #c45a88;
+  --lane-ET: #6f750e;   --lane-JP: #d05751;   --lane-MX: #29854b;
+  --lane-IR: #16877f;   --lane-EG: #8d6eb4;   --lane-CN: #9b7f19;
+  --lane-US: #486993;   --lane-FR: #1887d4;   --lane-SG: #578e17;
+  --lane-RU: #a34d5e;
+
+  /* theme-local: gilt for anything the dark theme filled with gold, and the
+     bronze washes that replace its gold-on-black tints */
+  --pm-gilt: #dcb875;
+  --pm-gilt-hi: #cba55f;
+  --pm-wash: rgba(127, 97, 34, .1);
+  --pm-wash-soft: rgba(127, 97, 34, .06);
+  --pm-wash-hi: rgba(127, 97, 34, .16);
+  --pm-edge: rgba(127, 97, 34, .32);
+  --pm-hair: rgba(127, 97, 34, .2);
+  --pm-scrim: rgba(44, 36, 25, .4);
+  --pm-float: 0 18px 44px rgba(72, 56, 28, .14);
+  --pm-ok: #3f7a46;
+}/* ---------- base ---------- */
+html:not([data-theme]) ::selection { background: rgba(127, 97, 34, .22); }
+html:not([data-theme]) .sn-lang,
+html:not([data-theme]) .guide-lang { color-scheme: light; }
+html:not([data-theme]) .sn-link[href="support.html"] { border-color: var(--pm-edge); }
+html:not([data-theme]) .sn-link[href="support.html"]:hover,
+html:not([data-theme]) .sn-link[href="support.html"][aria-current="page"] { background: var(--pm-wash); border-color: var(--gold); }/* ---------- gilt: every surface the dark theme filled with gold ----------
+   bronze is right for text but too dark to sit behind it, so filled marks
+   take a leaf-gold tint and keep the ink on top (8.5:1). */
+html:not([data-theme]) .btn.primary,
+html:not([data-theme]) .about-actions .primary,
+html:not([data-theme]) .sponsor-actions a:first-child,
+html:not([data-theme]) .guide-actions .guide-next,
+html:not([data-theme]) .guide-legend .gl-num,
+html:not([data-theme]) .guide-marker { background: var(--pm-gilt); color: var(--ink); }
+html:not([data-theme]) .btn.primary:hover,
+html:not([data-theme]) .about-actions .primary:hover,
+html:not([data-theme]) .guide-actions .guide-next:hover { background: var(--pm-gilt-hi); color: var(--ink); }
+html:not([data-theme]) .btn:hover { background: var(--pm-wash-hi); }
+html:not([data-theme]) .guide-marker { box-shadow: 0 3px 12px rgba(28, 22, 12, .5); }/* it sits on a dark screenshot *//* ---------- bronze washes: the tinted plates of the catalogue ---------- */
+html:not([data-theme]) .chip.active,
+html:not([data-theme]) .focusbar .f-chip.on,
+html:not([data-theme]) .opt.chosen { background: var(--pm-wash); }
+html:not([data-theme]) .v-head:hover { background: var(--pm-wash-soft); }
+html:not([data-theme]) .guide-notice,
+html:not([data-theme]) .guide-figures-note,
+html:not([data-theme]) .research-note.caution,
+html:not([data-theme]) .privacy-status,
+html:not([data-theme]) .impact-card,
+html:not([data-theme]) .perk-card,
+html:not([data-theme]) .thanks { background: var(--pm-wash); }
+html:not([data-theme]) .guide-notice,
+html:not([data-theme]) .research-note.caution,
+html:not([data-theme]) .privacy-status,
+html:not([data-theme]) .perk-card,
+html:not([data-theme]) .thanks { border-color: var(--pm-edge); }
+html:not([data-theme]) .guide-notice .guide-license { border-top-color: var(--pm-hair); }/* ---------- the welcome guide: a clean sheet laid over the page ---------- */
+html:not([data-theme]) .guide-overlay { background: var(--pm-scrim); }
+html:not([data-theme]) .guide-dialog {
+  background: var(--bg-soft); border-color: var(--line);
+  box-shadow: var(--pm-float);
+}
+html:not([data-theme]) .guide-head,
+html:not([data-theme]) .guide-foot { background: rgba(255, 253, 248, .94); }
+html:not([data-theme]) .guide-shot { border-color: var(--line); background: var(--bg-soft); }
+html:not([data-theme]) .guide-shot img,
+html:not([data-theme]) .guide-feature-grid img { opacity: 1; }/* dark plates stay crisp on paper *//* ---------- the timeline ---------- */
+html:not([data-theme]) #tooltip { box-shadow: 0 10px 26px rgba(72, 56, 28, .16); }
+html:not([data-theme]) .viewinfo { opacity: 1; }/* alpha costs more contrast on paper */
+html:not([data-theme]) .cgroup.spirits .cg-label { opacity: 1; }/* the lane rules are drawn at opacity .28 for a dark ground; paper needs more */
+html:not([data-theme]) line[opacity="0.28"] { opacity: .36; }/* ---------- the atlas ---------- */
+html:not([data-theme]) line.graticule[style] { stroke: var(--ink-ghost) !important; }/* the equator */
+html:not([data-theme]) .dot[fill-opacity="0.55"] { fill-opacity: .8; }/* one lane */
+html:not([data-theme]) .dot[fill-opacity="0.85"] { fill-opacity: 1; }/* shared place, drawn on top *//* ---------- the quiz ---------- */
+html:not([data-theme]) .k-track { background: rgba(127, 97, 34, .13); }/* a groove, not a sheet *//* ---------- accounts ---------- */
+html:not([data-theme]) .msg.ok { color: var(--pm-ok); }
+html:not([data-theme]) .role.admin { border-color: var(--condemn); color: var(--condemn); }/* the hidden-titles list is page content inside a light panel, unlike the
+   admin bar and its dialogs, which stay dark by design */
+html:not([data-theme]) #hidden-list .oe-adm-list li { border-bottom-color: var(--line); }
+html:not([data-theme]) #hidden-list .oe-adm-list li small { color: var(--ink-faint); }
+html:not([data-theme]) #hidden-list .oe-adm-list li i { color: var(--ink-dim); border-color: var(--line); }
+html:not([data-theme]) #hidden-list .oe-adm-list li i.add { color: var(--gold); border-color: var(--pm-edge); }
+html:not([data-theme]) #hidden-list .oe-adm-list li i.del { color: var(--pm-ok); border-color: rgba(63, 122, 70, .4); }

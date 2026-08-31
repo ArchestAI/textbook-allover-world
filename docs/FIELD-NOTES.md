@@ -964,3 +964,56 @@
   regex that contains `{}`, and no config snippet enters the docs without a
   `nginx -t` round-trip on the real image. Fixed in `server/README.md` and the
   `build_chunks.py` docstring; the deploy recipe now lives in the README.
+- **2026-08-30 · a request-body cache that outlived its request.** The accounts
+  server cached the parsed POST body on the handler object (`self._body`) so it
+  could be drained once and read once. But `BaseHTTPRequestHandler` keeps one
+  handler per keep-alive *connection*, not per request: the second POST a browser
+  sent on the same socket was served with the first POST's body (a name change
+  silently "saved" the previous name) and its own body stayed unread — parsed as
+  the next request line, hence a `501 Unsupported method ('{"name":…}GET')`.
+  Every curl test had passed because curl opens a fresh connection per call.
+  Class: **per-request state stored on a per-connection object**; the check is
+  two POSTs on one connection (`curl … --next …`), which is now in the README.
+  Fix: `route()` forgets the cache at the start of every request.
+- **2026-08-30 · the hover guide ate the click it was pointing at.** On the
+  timeline, hovering a dot moves a vertical guide line to the dot's own x. The
+  line is drawn above the dots and had no `pointer-events: none`, so a click
+  aimed at a dot's centre landed on the line — neither the event panel nor the
+  admin menu opened, with no error anywhere. Found only because a scripted
+  click aims at the exact centre every time; a human misses the 1-px line most
+  of the time and reads the rest as "clicks are flaky". Class: **a decorative
+  element that follows the cursor must be click-transparent**; the diagnostic is
+  a capture-phase listener logging `event.target`, not `elementFromPoint`
+  (which was queried before the hover moved the line).
+- **2026-08-30 · translating while coding produces translationese.** Twenty-four
+  new UI strings were translated inline, by the same session that wrote the
+  code, as a side task — and came out word-for-word (挖掘层 for "mined layers",
+  …的一切 chains). The owner rejected them on sight. Re-done by one Sonnet
+  agent per language given a copywriter's brief ("clear, precise, local,
+  web-savvy, a little humour — sentences, not words"), the site's register
+  anchors from `ui-strings/<lang>.json`, per-string context (page, element)
+  and hard constraints (verbatim keys, placeholders, typography), the same
+  strings read like native copy (你的名字，你说了算 / お名前は、お好きなかたちで).
+  Class: **translation is a writing task, not a mapping task** — give it its
+  own agent, its own brief and its own validator; the coding session only
+  integrates. Recipe: memory `feedback-translation-quality`.
+- **2026-08-31 · axis ticks for a non-linear time scale.** Browse Mode's bottom
+  axis reuses the timeline's band scale (deep time compressed into a twelfth of
+  the width). A tick generator that chose one year-step for the whole window
+  stacked a dozen "million years ago" labels on the first inch and left the
+  rest bare. Placing ticks every ~80 px of *axis* and rounding each to a step
+  that suits the years under it gives even labels at every zoom. Class:
+  **on a non-uniform scale, sample the pixels, not the units.** Same session,
+  same page: a hover tooltip and a click both need the pointer-down target,
+  not `elementFromPoint` — the hover itself can move what is under the cursor.
+- **2026-08-31 · every check failed from one machine; the site was fine.** After
+  a deploy, all HTTPS verification from the working Mac died mid-handshake and
+  SSH connections were "closed by remote host" — reading exactly like a broken
+  server. The server was healthy: this Mac routes that hostname through a
+  fake-IP proxy (dig returns 198.18.x), and the proxy's path was flapping,
+  taking ports 22 and 443 down together while google.com still answered.
+  Verified instead from the *other* VPS (`ssh huyu-jp 'curl …'`): 200 with the
+  new Last-Modified. Class: **a dead check shares every network hop with the
+  checker — before blaming the server, change vantage point**; the deploy
+  recipe's verification now names a second vantage. Related: the 2026-08-30
+  note on the same proxy faking DNS.

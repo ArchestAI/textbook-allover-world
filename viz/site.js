@@ -27,7 +27,8 @@ window.OneEarth = (function () {
 
   /* Language: ?lang= wins and is remembered; localStorage carries it across
      pages (nav links have no query string). Unknown codes fall back to en. */
-  var LANGS = [['en', 'EN'], ['zh', '中文'], ['ja', '日本語'], ['fr', 'FR'], ['es', 'ES']];
+  /* code → the language's own name, as the picker lists it (the list will grow) */
+  var LANGS = [['en', 'English'], ['zh', '中文'], ['ja', '日本語'], ['fr', 'Français'], ['es', 'Español']];
   function normalizeLang(raw) {
     var code = String(raw || '').toLowerCase().replace(/_/g, '-').split('-')[0];
     return LANGS.some(function (p) { return p[0] === code; }) ? code : null;
@@ -48,6 +49,52 @@ window.OneEarth = (function () {
   })();
   try { document.documentElement.lang = LANG === 'zh' ? 'zh-Hans' : LANG; } catch (e) {}
   var LOCALE = { en: 'en-US', zh: 'zh-CN', ja: 'ja-JP', fr: 'fr-FR', es: 'es-ES' }[LANG];
+
+  /* ---------- theme ----------
+     Parchment — the light palette at the end of site.css, on whenever <html>
+     carries no data-theme — is the default. 'dark' switches that guard off
+     and shows the original palette underneath; any other name loads
+     viz/themes/<name>.css on top of the dark palette (Gallery, Porcelain).
+     The choice is remembered in this browser (the Appearance setting on the
+     account page, or ?theme=<name>); ?theme= (empty) or ?theme=parchment
+     returns to the default. */
+  var DEFAULT_THEME = 'parchment';
+  function cleanTheme(v) {
+    v = String(v || '').replace(/[^a-z0-9-]/gi, '').slice(0, 40);
+    return (!v || v === DEFAULT_THEME) ? null : v;
+  }
+  function rememberTheme(name) {
+    try { if (name) localStorage.setItem('oe-theme', name); else localStorage.removeItem('oe-theme'); } catch (e) {}
+  }
+  function stampTheme(name) {
+    try {
+      if (name) document.documentElement.setAttribute('data-theme', name);
+      else document.documentElement.removeAttribute('data-theme');
+    } catch (e) {}
+  }
+  var THEME = (function () {
+    var q = null, saved = null;
+    try { q = new URLSearchParams(location.search).get('theme'); } catch (e) {}
+    if (q !== null) { q = cleanTheme(q); rememberTheme(q); return q; }
+    try { saved = cleanTheme(localStorage.getItem('oe-theme')); } catch (e) {}
+    return saved;
+  })();
+  if (THEME) {
+    stampTheme(THEME);
+    if (THEME !== 'dark') document.write('<link rel="stylesheet" href="themes/' + THEME + '.css">');
+  }
+  /* setTheme(null | 'dark' | '<file theme>'): remember and apply. The default
+     and dark switch in place; a stylesheet theme needs its file, so the page
+     reloads once when one is entered or left. */
+  function setTheme(raw) {
+    var name = cleanTheme(raw);
+    rememberTheme(name);
+    var file = function (n) { return !!n && n !== 'dark'; };
+    if (file(THEME) || file(name)) { THEME = name; location.reload(); return; }
+    THEME = name;
+    stampTheme(name);
+  }
+  function getTheme() { return THEME; }
 
   /* The UI bundle executes after this file, so OE_I18N is read lazily. */
   if (LANG !== 'en') {
@@ -287,6 +334,7 @@ window.OneEarth = (function () {
   var uiApplied = false;
   function applyUI() {
     applyHiddenCore();
+    liftLaneColors(window.WORLD_CORE);   // the theme stylesheet has loaded by now
     if (uiApplied) return;
     uiApplied = true;
     var u = I(), C = window.WORLD_CORE;
@@ -362,18 +410,44 @@ window.OneEarth = (function () {
 
   /* Display-layer lifts for lane colors that fall below 3:1 contrast on the
      dark surface (same hue, raised lightness). One shared definition — applied
-     to every countries[] the pages see, so all six pages stay consistent. */
+     to every countries[] the pages see, so all six pages stay consistent.
+     A theme may set --lane-<CC> on :root instead (a light surface needs its
+     own lifts); applyUI() re-reads them once the theme stylesheet is in. */
   var LANE_COLOR_LIFT = { US: '#5b7ca3', RU: '#a34e60' };
+  function laneColor(code, current) {
+    var v = '';
+    try { v = getComputedStyle(document.documentElement).getPropertyValue('--lane-' + code).trim(); } catch (e) {}
+    return v || LANE_COLOR_LIFT[code] || current;
+  }
   function liftLaneColors(d) {
-    if (d && d.countries) {
-      d.countries.forEach(function (c) {
-        if (LANE_COLOR_LIFT[c.code]) c.color = LANE_COLOR_LIFT[c.code];
-      });
-    }
+    if (d && d.countries) d.countries.forEach(function (c) { c.color = laneColor(c.code, c.color); });
     return d;
   }
   liftLaneColors(window.WORLD_CORE);
   liftLaneColors(window.WORLD);
+
+  /* ---------- the language picker ----------
+     One <select> wherever the language can be changed (the nav, the welcome
+     guide): closed, it shows only the current language, however many the
+     site carries. A choice is remembered and reloads the page with ?lang=
+     so every layer re-reads it. */
+  function langPicker(wrapCls, selCls, label) {
+    return '<span class="' + wrapCls + '"><select class="' + selCls + '" aria-label="' + esc(label) + '">' +
+      LANGS.map(function (p) {
+        return '<option value="' + p[0] + '"' + (p[0] === LANG ? ' selected' : '') + '>' + esc(p[1]) + '</option>';
+      }).join('') + '</select></span>';
+  }
+  function switchLang(raw, reopenGuide) {
+    var code = normalizeLang(raw);
+    if (!code || code === LANG) return;
+    try {
+      localStorage.setItem('oe-lang', code);
+      if (reopenGuide) sessionStorage.setItem('oe-guide-reopen', '1');
+    } catch (e) {}
+    var u = new URL(location.href);
+    u.searchParams.set('lang', code);
+    location.href = u.href;
+  }
 
   /* ---------- first-visit welcome & guided tour ----------
      Built once by chrome(), shared by every page, and remembered locally.
@@ -536,9 +610,7 @@ window.OneEarth = (function () {
     guideRoot.hidden = true;
     guideRoot.innerHTML = '<div class="guide-dialog" role="dialog" aria-modal="true" tabindex="-1">' +
       '<header class="guide-head"><div class="guide-wordmark">One <span>Earth</span> · ' + esc(t('Welcome')) + '</div>' +
-      '<div class="guide-head-tools"><nav class="guide-langs" aria-label="' + esc(t('Introduction language')) + '">' +
-      LANGS.map(function (p) { return '<button type="button" data-guide-lang="' + p[0] + '"' +
-        (p[0] === LANG ? ' aria-current="true"' : '') + '>' + p[1] + '</button>'; }).join('') + '</nav>' +
+      '<div class="guide-head-tools">' + langPicker('guide-langs', 'guide-lang', t('Introduction language')) +
       '<button class="guide-close" type="button" data-guide="close" aria-label="' + esc(t('Close introduction')) + '">×</button></div></header>' +
       '<div class="guide-pages">' + guideSteps().join('') + '</div>' +
       '<footer class="guide-foot"><button class="guide-skip" type="button" data-guide="close">' + esc(t('Skip introduction')) + '</button>' +
@@ -546,20 +618,11 @@ window.OneEarth = (function () {
       '<button type="button" data-guide="prev">' + esc(t('Previous')) + '</button>' +
       '<button class="guide-next" type="button" data-guide="next"></button></div></footer></div>';
     document.body.appendChild(guideRoot);
+    guideRoot.addEventListener('change', function (ev) {
+      var sel = ev.target.closest ? ev.target.closest('.guide-lang') : null;
+      if (sel) switchLang(sel.value, true);
+    });
     guideRoot.addEventListener('click', function (ev) {
-      var languageButton = ev.target.closest ? ev.target.closest('[data-guide-lang]') : null;
-      if (languageButton) {
-        var nextLang = normalizeLang(languageButton.getAttribute('data-guide-lang'));
-        if (!nextLang || nextLang === LANG) return;
-        try {
-          localStorage.setItem('oe-lang', nextLang);
-          sessionStorage.setItem('oe-guide-reopen', '1');
-        } catch (e) {}
-        var nextUrl = new URL(location.href);
-        nextUrl.searchParams.set('lang', nextLang);
-        location.href = nextUrl.href;
-        return;
-      }
       var b = ev.target.closest ? ev.target.closest('[data-guide]') : null;
       if (!b) return;
       var action = b.getAttribute('data-guide');
@@ -574,7 +637,7 @@ window.OneEarth = (function () {
       if (ev.key === 'Escape') { ev.preventDefault(); closeGuide(); return; }
       if (ev.key !== 'Tab') return;
       var focusable = Array.prototype.filter.call(
-        guideRoot.querySelectorAll('a[href], button:not([hidden]):not([disabled]), [tabindex]:not([tabindex="-1"])'),
+        guideRoot.querySelectorAll('a[href], button:not([hidden]):not([disabled]), select, [tabindex]:not([tabindex="-1"])'),
         function (el) { return el.offsetParent !== null; }
       );
       if (!focusable.length) return;
@@ -605,12 +668,7 @@ window.OneEarth = (function () {
           return '<a class="sn-link" href="' + p[0] + '"' + cur + '>' + esc(t(p[1])) + '</a>';
         }).join('') +
         '</nav>' +
-        '<nav class="sn-langs" aria-label="Language">' +
-        LANGS.map(function (p) {
-          var cur = p[0] === LANG ? ' aria-current="true"' : '';
-          return '<a class="sn-lang" href="#" data-lang="' + p[0] + '"' + cur + '>' + p[1] + '</a>';
-        }).join('') +
-        '</nav>' +
+        langPicker('sn-langs', 'sn-lang', t('Language')) +
         '<a class="sn-account" href="account.html"' + (current === 'account' ? ' aria-current="page"' : ' hidden') + '>' +
         esc(t('account')) + '</a></div>';
       me().then(function (m) {
@@ -643,16 +701,9 @@ window.OneEarth = (function () {
           try { localStorage.removeItem(SESSION_KEY); } catch (e) {}
         }
       });
-      nav.addEventListener('click', function (ev) {
-        var a = ev.target.closest ? ev.target.closest('.sn-lang') : null;
-        if (!a) return;
-        ev.preventDefault();
-        var code = normalizeLang(a.getAttribute('data-lang'));
-        if (code === LANG) return;
-        try { localStorage.setItem('oe-lang', code); } catch (e) {}
-        var u = new URL(location.href);
-        u.searchParams.set('lang', code);
-        location.href = u.href;
+      nav.addEventListener('change', function (ev) {
+        var sel = ev.target.closest ? ev.target.closest('.sn-lang') : null;
+        if (sel) switchLang(sel.value, false);
       });
     }
     var foot = document.getElementById('sitefoot');
@@ -664,6 +715,7 @@ window.OneEarth = (function () {
         '<a href="about.html">' + esc(t('about')) + '</a><span aria-hidden="true">·</span>' +
         '<a href="support.html">' + esc(t('support')) + '</a><span aria-hidden="true">·</span>' +
         '<a href="sponsors.html">' + esc(t('sponsors')) + '</a><span aria-hidden="true">·</span>' +
+        '<a href="account.html#appearance">' + esc(t('settings')) + '</a><span aria-hidden="true">·</span>' +
         '<a href="privacy.html">' + esc(t('privacy')) + '</a></nav>';
     }
     initGuide(true);
@@ -854,6 +906,7 @@ window.OneEarth = (function () {
     chrome: chrome, loadWorld: loadWorld, boot: boot, esc: esc,
     detail: detail, prefetch: prefetch, layer: layer, quizPool: quizPool,
     t: t, nf: nf, fmtYear: fmtYear, lang: LANG, locale: LOCALE,
+    getTheme: getTheme, setTheme: setTheme,
     openGuide: openGuide,
     hidden: hiddenState, isAdmin: isAdmin, keysOf: keysOf, api: api, me: me,
     storageKeys: { draft: DRAFT_KEY, reveal: REVEAL_KEY, session: SESSION_KEY },

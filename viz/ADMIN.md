@@ -48,7 +48,9 @@ that links them.
 
 **Show hidden** keeps hidden records on screen, marked in red, so they can be
 unhidden in place. **Hidden items…** lists everything hidden (with the diff
-against the published list) and offers Unhide.
+against the published list) and offers Unhide. With an administrator account
+the same list, with titles, sits on `account.html` under *Hidden content*,
+together with **Publish to site** and **Discard draft**.
 
 ## Publishing
 

@@ -1,0 +1,889 @@
+{
+ "_note": "Major periods shown on the Browse Mode axis. 'global' is the all-countries set; each country key lists its own periods in lane order of use. from/to are years (negative = BCE); 'to' may be omitted for 'to the present'. Names: en now; zh/ja/fr/es are added once the list is settled. Visitors can hide any period in their own browser; editing here changes the default for everyone.",
+ "global": [
+  {
+   "id": "deep-past",
+   "from": -6100000,
+   "to": -3500,
+   "name": {
+    "en": "Deep past"
+   }
+  },
+  {
+   "id": "antiquity",
+   "from": -3500,
+   "to": 500,
+   "name": {
+    "en": "Antiquity"
+   }
+  },
+  {
+   "id": "middle-ages",
+   "from": 500,
+   "to": 1500,
+   "name": {
+    "en": "Middle Ages"
+   }
+  },
+  {
+   "id": "early-modern",
+   "from": 1500,
+   "to": 1800,
+   "name": {
+    "en": "Early modern"
+   }
+  },
+  {
+   "id": "long-19th",
+   "from": 1800,
+   "to": 1914,
+   "name": {
+    "en": "19th century"
+   }
+  },
+  {
+   "id": "world-wars",
+   "from": 1914,
+   "to": 1945,
+   "name": {
+    "en": "World wars"
+   }
+  },
+  {
+   "id": "contemporary",
+   "from": 1945,
+   "name": {
+    "en": "Contemporary"
+   }
+  }
+ ],
+ "IN": [
+  {
+   "id": "in-indus",
+   "from": -3300,
+   "to": -1300,
+   "name": {
+    "en": "Indus Valley"
+   }
+  },
+  {
+   "id": "in-vedic",
+   "from": -1500,
+   "to": -500,
+   "name": {
+    "en": "Vedic age"
+   }
+  },
+  {
+   "id": "in-maurya",
+   "from": -322,
+   "to": -185,
+   "name": {
+    "en": "Maurya"
+   }
+  },
+  {
+   "id": "in-gupta",
+   "from": 320,
+   "to": 550,
+   "name": {
+    "en": "Gupta"
+   }
+  },
+  {
+   "id": "in-sultanate",
+   "from": 1206,
+   "to": 1526,
+   "name": {
+    "en": "Delhi Sultanate"
+   }
+  },
+  {
+   "id": "in-mughal",
+   "from": 1526,
+   "to": 1857,
+   "name": {
+    "en": "Mughal"
+   }
+  },
+  {
+   "id": "in-raj",
+   "from": 1858,
+   "to": 1947,
+   "name": {
+    "en": "British Raj"
+   }
+  },
+  {
+   "id": "in-republic",
+   "from": 1947,
+   "name": {
+    "en": "Independent India"
+   }
+  }
+ ],
+ "GR": [
+  {
+   "id": "gr-mycenaean",
+   "from": -1600,
+   "to": -1100,
+   "name": {
+    "en": "Mycenaean"
+   }
+  },
+  {
+   "id": "gr-archaic",
+   "from": -800,
+   "to": -480,
+   "name": {
+    "en": "Archaic"
+   }
+  },
+  {
+   "id": "gr-classical",
+   "from": -480,
+   "to": -323,
+   "name": {
+    "en": "Classical"
+   }
+  },
+  {
+   "id": "gr-hellenistic",
+   "from": -323,
+   "to": -31,
+   "name": {
+    "en": "Hellenistic"
+   }
+  },
+  {
+   "id": "gr-byzantine",
+   "from": 330,
+   "to": 1453,
+   "name": {
+    "en": "Byzantine"
+   }
+  },
+  {
+   "id": "gr-ottoman",
+   "from": 1453,
+   "to": 1821,
+   "name": {
+    "en": "Ottoman rule"
+   }
+  },
+  {
+   "id": "gr-modern",
+   "from": 1821,
+   "name": {
+    "en": "Modern Greece"
+   }
+  }
+ ],
+ "TR": [
+  {
+   "id": "tr-hittite",
+   "from": -1650,
+   "to": -1180,
+   "name": {
+    "en": "Hittite"
+   }
+  },
+  {
+   "id": "tr-byzantine",
+   "from": 330,
+   "to": 1453,
+   "name": {
+    "en": "Byzantine Anatolia"
+   }
+  },
+  {
+   "id": "tr-seljuk",
+   "from": 1071,
+   "to": 1308,
+   "name": {
+    "en": "Seljuk"
+   }
+  },
+  {
+   "id": "tr-ottoman",
+   "from": 1299,
+   "to": 1922,
+   "name": {
+    "en": "Ottoman"
+   }
+  },
+  {
+   "id": "tr-republic",
+   "from": 1923,
+   "name": {
+    "en": "Republic"
+   }
+  }
+ ],
+ "ET": [
+  {
+   "id": "et-aksum",
+   "from": 100,
+   "to": 940,
+   "name": {
+    "en": "Aksum"
+   }
+  },
+  {
+   "id": "et-zagwe",
+   "from": 900,
+   "to": 1270,
+   "name": {
+    "en": "Zagwe"
+   }
+  },
+  {
+   "id": "et-solomonic",
+   "from": 1270,
+   "to": 1974,
+   "name": {
+    "en": "Solomonic dynasty"
+   }
+  },
+  {
+   "id": "et-occupation",
+   "from": 1936,
+   "to": 1941,
+   "name": {
+    "en": "Italian occupation"
+   }
+  },
+  {
+   "id": "et-derg",
+   "from": 1974,
+   "to": 1991,
+   "name": {
+    "en": "Derg"
+   }
+  },
+  {
+   "id": "et-federal",
+   "from": 1991,
+   "name": {
+    "en": "Federal republic"
+   }
+  }
+ ],
+ "JP": [
+  {
+   "id": "jp-jomon-yayoi",
+   "from": -14000,
+   "to": 300,
+   "name": {
+    "en": "Jōmon · Yayoi"
+   }
+  },
+  {
+   "id": "jp-kofun-asuka",
+   "from": 300,
+   "to": 710,
+   "name": {
+    "en": "Kofun · Asuka"
+   }
+  },
+  {
+   "id": "jp-nara",
+   "from": 710,
+   "to": 794,
+   "name": {
+    "en": "Nara"
+   }
+  },
+  {
+   "id": "jp-heian",
+   "from": 794,
+   "to": 1185,
+   "name": {
+    "en": "Heian"
+   }
+  },
+  {
+   "id": "jp-kamakura",
+   "from": 1185,
+   "to": 1333,
+   "name": {
+    "en": "Kamakura"
+   }
+  },
+  {
+   "id": "jp-muromachi",
+   "from": 1336,
+   "to": 1573,
+   "name": {
+    "en": "Muromachi · Sengoku"
+   }
+  },
+  {
+   "id": "jp-azuchi-momoyama",
+   "from": 1573,
+   "to": 1603,
+   "name": {
+    "en": "Azuchi–Momoyama"
+   }
+  },
+  {
+   "id": "jp-edo",
+   "from": 1603,
+   "to": 1868,
+   "name": {
+    "en": "Edo"
+   }
+  },
+  {
+   "id": "jp-meiji",
+   "from": 1868,
+   "to": 1912,
+   "name": {
+    "en": "Meiji"
+   }
+  },
+  {
+   "id": "jp-taisho-showa",
+   "from": 1912,
+   "to": 1989,
+   "name": {
+    "en": "Taishō · Shōwa"
+   }
+  },
+  {
+   "id": "jp-heisei-reiwa",
+   "from": 1989,
+   "name": {
+    "en": "Heisei · Reiwa"
+   }
+  }
+ ],
+ "MX": [
+  {
+   "id": "mx-olmec",
+   "from": -1200,
+   "to": -400,
+   "name": {
+    "en": "Olmec"
+   }
+  },
+  {
+   "id": "mx-maya",
+   "from": 250,
+   "to": 900,
+   "name": {
+    "en": "Classic Maya"
+   }
+  },
+  {
+   "id": "mx-postclassic",
+   "from": 900,
+   "to": 1521,
+   "name": {
+    "en": "Toltec · Aztec"
+   }
+  },
+  {
+   "id": "mx-new-spain",
+   "from": 1521,
+   "to": 1821,
+   "name": {
+    "en": "New Spain"
+   }
+  },
+  {
+   "id": "mx-independence",
+   "from": 1821,
+   "to": 1876,
+   "name": {
+    "en": "Independence · Reform"
+   }
+  },
+  {
+   "id": "mx-porfiriato",
+   "from": 1876,
+   "to": 1911,
+   "name": {
+    "en": "Porfiriato"
+   }
+  },
+  {
+   "id": "mx-revolution",
+   "from": 1910,
+   "to": 1920,
+   "name": {
+    "en": "Revolution"
+   }
+  },
+  {
+   "id": "mx-modern",
+   "from": 1920,
+   "name": {
+    "en": "Modern Mexico"
+   }
+  }
+ ],
+ "IR": [
+  {
+   "id": "ir-elam-media",
+   "from": -2700,
+   "to": -550,
+   "name": {
+    "en": "Elam · Media"
+   }
+  },
+  {
+   "id": "ir-achaemenid",
+   "from": -550,
+   "to": -330,
+   "name": {
+    "en": "Achaemenid"
+   }
+  },
+  {
+   "id": "ir-parthian",
+   "from": -247,
+   "to": 224,
+   "name": {
+    "en": "Parthian"
+   }
+  },
+  {
+   "id": "ir-sasanian",
+   "from": 224,
+   "to": 651,
+   "name": {
+    "en": "Sasanian"
+   }
+  },
+  {
+   "id": "ir-islamic",
+   "from": 651,
+   "to": 1501,
+   "name": {
+    "en": "Caliphates to Timurids"
+   }
+  },
+  {
+   "id": "ir-safavid",
+   "from": 1501,
+   "to": 1736,
+   "name": {
+    "en": "Safavid"
+   }
+  },
+  {
+   "id": "ir-qajar",
+   "from": 1789,
+   "to": 1925,
+   "name": {
+    "en": "Qajar"
+   }
+  },
+  {
+   "id": "ir-pahlavi",
+   "from": 1925,
+   "to": 1979,
+   "name": {
+    "en": "Pahlavi"
+   }
+  },
+  {
+   "id": "ir-islamic-republic",
+   "from": 1979,
+   "name": {
+    "en": "Islamic Republic"
+   }
+  }
+ ],
+ "EG": [
+  {
+   "id": "eg-old-kingdom",
+   "from": -2686,
+   "to": -2181,
+   "name": {
+    "en": "Old Kingdom"
+   }
+  },
+  {
+   "id": "eg-middle-kingdom",
+   "from": -2055,
+   "to": -1650,
+   "name": {
+    "en": "Middle Kingdom"
+   }
+  },
+  {
+   "id": "eg-new-kingdom",
+   "from": -1550,
+   "to": -1069,
+   "name": {
+    "en": "New Kingdom"
+   }
+  },
+  {
+   "id": "eg-late-ptolemaic",
+   "from": -664,
+   "to": -30,
+   "name": {
+    "en": "Late period · Ptolemies"
+   }
+  },
+  {
+   "id": "eg-roman",
+   "from": -30,
+   "to": 641,
+   "name": {
+    "en": "Roman · Byzantine"
+   }
+  },
+  {
+   "id": "eg-islamic",
+   "from": 641,
+   "to": 1517,
+   "name": {
+    "en": "Islamic Egypt"
+   }
+  },
+  {
+   "id": "eg-ottoman",
+   "from": 1517,
+   "to": 1882,
+   "name": {
+    "en": "Ottoman · Muhammad Ali"
+   }
+  },
+  {
+   "id": "eg-british",
+   "from": 1882,
+   "to": 1952,
+   "name": {
+    "en": "British occupation"
+   }
+  },
+  {
+   "id": "eg-republic",
+   "from": 1952,
+   "name": {
+    "en": "Republic"
+   }
+  }
+ ],
+ "CN": [
+  {
+   "id": "cn-xia-shang-zhou",
+   "from": -2070,
+   "to": -256,
+   "name": {
+    "en": "Xia · Shang · Zhou"
+   }
+  },
+  {
+   "id": "cn-qin-han",
+   "from": -221,
+   "to": 220,
+   "name": {
+    "en": "Qin · Han"
+   }
+  },
+  {
+   "id": "cn-six-dynasties",
+   "from": 220,
+   "to": 589,
+   "name": {
+    "en": "Three Kingdoms to Six Dynasties"
+   }
+  },
+  {
+   "id": "cn-sui-tang",
+   "from": 581,
+   "to": 907,
+   "name": {
+    "en": "Sui · Tang"
+   }
+  },
+  {
+   "id": "cn-song",
+   "from": 960,
+   "to": 1279,
+   "name": {
+    "en": "Song"
+   }
+  },
+  {
+   "id": "cn-yuan",
+   "from": 1271,
+   "to": 1368,
+   "name": {
+    "en": "Yuan"
+   }
+  },
+  {
+   "id": "cn-ming",
+   "from": 1368,
+   "to": 1644,
+   "name": {
+    "en": "Ming"
+   }
+  },
+  {
+   "id": "cn-qing",
+   "from": 1636,
+   "to": 1912,
+   "name": {
+    "en": "Qing"
+   }
+  },
+  {
+   "id": "cn-republic",
+   "from": 1912,
+   "to": 1949,
+   "name": {
+    "en": "Republic"
+   }
+  },
+  {
+   "id": "cn-prc",
+   "from": 1949,
+   "name": {
+    "en": "People's Republic"
+   }
+  }
+ ],
+ "US": [
+  {
+   "id": "us-colonial",
+   "from": 1607,
+   "to": 1775,
+   "name": {
+    "en": "Colonial era"
+   }
+  },
+  {
+   "id": "us-revolution",
+   "from": 1775,
+   "to": 1789,
+   "name": {
+    "en": "Revolution · Founding"
+   }
+  },
+  {
+   "id": "us-early-republic",
+   "from": 1789,
+   "to": 1861,
+   "name": {
+    "en": "Early republic"
+   }
+  },
+  {
+   "id": "us-civil-war",
+   "from": 1861,
+   "to": 1877,
+   "name": {
+    "en": "Civil War · Reconstruction"
+   }
+  },
+  {
+   "id": "us-gilded",
+   "from": 1877,
+   "to": 1917,
+   "name": {
+    "en": "Gilded Age · Progressive era"
+   }
+  },
+  {
+   "id": "us-wars-depression",
+   "from": 1917,
+   "to": 1945,
+   "name": {
+    "en": "World wars · Depression"
+   }
+  },
+  {
+   "id": "us-cold-war",
+   "from": 1947,
+   "to": 1991,
+   "name": {
+    "en": "Cold War"
+   }
+  },
+  {
+   "id": "us-contemporary",
+   "from": 1991,
+   "name": {
+    "en": "Contemporary"
+   }
+  }
+ ],
+ "FR": [
+  {
+   "id": "fr-gaul",
+   "from": -600,
+   "to": 476,
+   "name": {
+    "en": "Gaul · Roman Gaul"
+   }
+  },
+  {
+   "id": "fr-franks",
+   "from": 481,
+   "to": 987,
+   "name": {
+    "en": "Merovingians · Carolingians"
+   }
+  },
+  {
+   "id": "fr-capetian",
+   "from": 987,
+   "to": 1328,
+   "name": {
+    "en": "Capetians"
+   }
+  },
+  {
+   "id": "fr-valois",
+   "from": 1328,
+   "to": 1589,
+   "name": {
+    "en": "Valois · Hundred Years' War"
+   }
+  },
+  {
+   "id": "fr-ancien-regime",
+   "from": 1589,
+   "to": 1789,
+   "name": {
+    "en": "Bourbons · Ancien Régime"
+   }
+  },
+  {
+   "id": "fr-revolution-empire",
+   "from": 1789,
+   "to": 1815,
+   "name": {
+    "en": "Revolution · Empire"
+   }
+  },
+  {
+   "id": "fr-19th",
+   "from": 1815,
+   "to": 1914,
+   "name": {
+    "en": "19th century"
+   }
+  },
+  {
+   "id": "fr-world-wars",
+   "from": 1914,
+   "to": 1945,
+   "name": {
+    "en": "World wars"
+   }
+  },
+  {
+   "id": "fr-fifth-republic",
+   "from": 1958,
+   "name": {
+    "en": "Fifth Republic"
+   }
+  }
+ ],
+ "SG": [
+  {
+   "id": "sg-temasek",
+   "from": 1299,
+   "to": 1819,
+   "name": {
+    "en": "Temasek · early Singapura"
+   }
+  },
+  {
+   "id": "sg-colonial",
+   "from": 1819,
+   "to": 1942,
+   "name": {
+    "en": "Colonial Singapore"
+   }
+  },
+  {
+   "id": "sg-occupation",
+   "from": 1942,
+   "to": 1945,
+   "name": {
+    "en": "Japanese occupation"
+   }
+  },
+  {
+   "id": "sg-road",
+   "from": 1945,
+   "to": 1965,
+   "name": {
+    "en": "Road to independence"
+   }
+  },
+  {
+   "id": "sg-republic",
+   "from": 1965,
+   "name": {
+    "en": "Republic"
+   }
+  }
+ ],
+ "RU": [
+  {
+   "id": "ru-kievan",
+   "from": 882,
+   "to": 1240,
+   "name": {
+    "en": "Kievan Rus'"
+   }
+  },
+  {
+   "id": "ru-mongol",
+   "from": 1240,
+   "to": 1480,
+   "name": {
+    "en": "Mongol rule"
+   }
+  },
+  {
+   "id": "ru-muscovy",
+   "from": 1480,
+   "to": 1721,
+   "name": {
+    "en": "Muscovy"
+   }
+  },
+  {
+   "id": "ru-empire",
+   "from": 1721,
+   "to": 1917,
+   "name": {
+    "en": "Russian Empire"
+   }
+  },
+  {
+   "id": "ru-revolution",
+   "from": 1917,
+   "to": 1922,
+   "name": {
+    "en": "Revolution · Civil War"
+   }
+  },
+  {
+   "id": "ru-soviet",
+   "from": 1922,
+   "to": 1991,
+   "name": {
+    "en": "Soviet Union"
+   }
+  },
+  {
+   "id": "ru-federation",
+   "from": 1991,
+   "name": {
+    "en": "Russian Federation"
+   }
+  }
+ ]
+}

@@ -33,6 +33,11 @@
   .trust-card { padding: 24px; border: 1px solid var(--line); border-radius: 8px; }
   .trust-card h3 { color: var(--gold); font-size: 16px; font-weight: 400; }
   .trust-card p { margin-top: 9px; color: var(--ink-dim); font-size: 14px; }
+  .perk-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; margin-top: 25px; }
+  .perk-card { padding: 24px; border: 1px solid rgba(201, 168, 106, .38); border-radius: 8px; background: rgba(201, 168, 106, .055); }
+  .perk-card h3 { color: var(--gold); font-size: 16px; font-weight: 400; }
+  .perk-card p { margin-top: 9px; color: var(--ink-dim); font-size: 14px; }
+  .perk-note { max-width: 760px; margin-top: 22px; padding: 16px 18px; border: 1px dashed var(--line); border-radius: 9px; color: var(--ink-dim); font-size: 14px; }
   .thanks { display: flex; align-items: center; justify-content: space-between; gap: 22px; margin: 62px 0 20px; padding: 28px 30px; border: 1px solid rgba(201, 168, 106, .38); border-radius: 10px; background: rgba(201, 168, 106, .055); }
   .thanks h2 { font-size: 22px; font-weight: 400; }
   .thanks p { margin-top: 5px; color: var(--ink-dim); font-size: 14px; }
@@ -41,7 +46,7 @@
     .support-wrap { width: min(100% - 28px, 1040px); }
     .support-hero { padding: 58px 0 42px; }
     .support-panel { padding: 22px 17px; }
-    .giving-grid, .impact-grid, .trust-grid { grid-template-columns: 1fr; }
+    .giving-grid, .impact-grid, .trust-grid, .perk-grid { grid-template-columns: 1fr; }
     .giving-card p { min-height: auto; }
     .thanks { align-items: flex-start; flex-direction: column; padding: 23px; }
   }
@@ -59,6 +64,11 @@
     <h2 id="give-title"></h2><p id="give-copy"></p>
     <div class="giving-grid" id="giving-grid"></div>
     <p class="channel-note" id="channel-note"></p>
+  </section>
+  <section class="support-section">
+    <h2 id="perk-title"></h2><p id="perk-copy"></p>
+    <div class="perk-grid" id="perk-grid"></div>
+    <p class="perk-note" id="perk-note"></p>
   </section>
   <section class="support-section">
     <h2 id="impact-title"></h2><p id="impact-copy"></p>
@@ -92,6 +102,13 @@
   ];
   document.getElementById('giving-grid').innerHTML = giving.map(function (x) { return '<article class="giving-card"><div class="label">' + e(t(x[0])) + '</div><h3>' + e(t(x[1])) + '</h3><p>' + e(t(x[2])) + '</p><button type="button" disabled>' + e(t('Giving opens soon')) + '</button></article>'; }).join('');
   document.getElementById('channel-note').textContent = t('Until giving opens, we never ask for or store payment details.');
+
+  document.getElementById('perk-title').textContent = t('What comes back to you');
+  document.getElementById('perk-copy').textContent = t('Two things, and both are yours the moment a donation is confirmed.');
+  document.getElementById('perk-grid').innerHTML =
+    '<article class="perk-card"><h3>' + e(t('Everything analysed, yours to download')) + '</h3><p>' + e(t('Supporters download every material bundle from their account page: the verified dataset, the mined layers — figures, places, stances — and the site data. The whole analysis, in open CC BY 4.0 records. Never the textbooks themselves: they remain their publishers\'.')) + '</p></article>' +
+    '<article class="perk-card"><h3>' + e(t('Your name, the way you want it')) + '</h3><p>' + e(t('Supporters are thanked on the acknowledgments page by the name they choose — a personal name, a classroom, an organization, a short dedication, or anonymously. You set it on your account page and can change it at any time.')) + '</p></article>';
+  document.getElementById('perk-note').textContent = t('Rather not give? The site stays free for everyone, and the same analysed material will be free to download from the project\'s GitHub page once the copyright questions are settled.');
 
   document.getElementById('impact-title').textContent = t('What your support makes possible');
   document.getElementById('impact-copy').textContent = t('Every contribution strengthens the public-interest work behind the collection.');

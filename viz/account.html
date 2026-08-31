@@ -19,7 +19,21 @@
   .panel h2 { font-size: 22px; font-weight: 400; }
   .panel h2 small { display: block; margin-top: 3px; color: var(--ink-faint); font-size: 12.5px; letter-spacing: .05em; }
   .panel > p { margin-top: 8px; color: var(--ink-dim); font-size: 14.5px; }
-  .panel + .panel { margin-top: 18px; }
+  #acct-body > * + .panel { margin-top: 18px; }
+  .theme-opts { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; max-width: 560px; margin-top: 16px; }
+  .theme-opt {
+    display: grid; grid-template-columns: 34px 1fr; gap: 2px 14px; align-items: center; text-align: left;
+    padding: 14px 16px; border: 1px solid var(--line); border-radius: 10px; background: var(--bg); color: var(--ink);
+    font: inherit; cursor: pointer;
+  }
+  .theme-opt:hover { border-color: var(--gold); }
+  .theme-opt.on { border-color: var(--gold); box-shadow: inset 0 0 0 1px var(--gold); }
+  .theme-opt b { font-weight: 400; font-size: 16px; }
+  .theme-opt small { grid-column: 2; color: var(--ink-faint); font-size: 12.5px; line-height: 1.4; }
+  .theme-swatch { grid-row: 1 / span 2; width: 34px; height: 34px; border-radius: 50%; border: 1px solid var(--line); }
+  .theme-swatch.light { background: linear-gradient(135deg, #f8f0e6 50%, #7f6122 50%); }
+  .theme-swatch.dark { background: linear-gradient(135deg, #121110 50%, #c9a86a 50%); }
+  .panel + .note-box { margin-top: 18px; }
   form.acct { margin-top: 18px; display: grid; gap: 12px; }
   form.acct label { display: grid; gap: 5px; color: var(--ink-faint); font-size: 12px; letter-spacing: .1em; text-transform: uppercase; }
   form.acct input {
@@ -75,10 +89,13 @@
   .dl-log li { list-style: none; padding: 3px 0; border-bottom: 1px solid var(--line); }
   .status-line { margin-top: 12px; font-size: 14px; color: var(--ink-dim); }
   .status-line b { color: var(--ink); font-weight: 400; }
+  .hide-tools { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+  #hidden-list { margin-top: 4px; }
+  #hidden-list .oe-adm-list li span { color: var(--ink); }
   @media (max-width: 760px) {
     .acct-wrap { width: min(100% - 28px, 980px); }
     .acct-hero { padding: 48px 0 32px; }
-    .acct-grid, .bundles { grid-template-columns: 1fr; }
+    .acct-grid, .bundles, .theme-opts { grid-template-columns: 1fr; }
     .panel { padding: 22px 18px; }
     .who .actions { margin-left: 0; }
   }
@@ -106,7 +123,7 @@
   document.title = T('One Earth — your account');
   document.getElementById('acct-kicker').textContent = T('Your account');
   document.getElementById('acct-title').textContent = T('Sign in, or create an account');
-  document.getElementById('acct-lead').textContent = T('An account is free. Supporters who donate receive the right to download the project\'s materials — the verified dataset, the mined layers and the site data. The textbooks themselves are never distributed: they remain their publishers\'.');
+  document.getElementById('acct-lead').textContent = T('An account is free. Supporters who donate can download everything the project has analysed — the verified dataset, the mined layers and the site data — and are thanked on the acknowledgments page by the name they choose. The textbooks themselves are never distributed: they remain their publishers\'.');
 
   var body = document.getElementById('acct-body');
   var ME = null;
@@ -129,11 +146,40 @@
     form.querySelectorAll('button').forEach(function (b) { b.disabled = on; });
   }
 
+  /* ---------- appearance: the theme, remembered in this browser ---------- */
+  function appearancePanel() {
+    var cur = OneEarth.getTheme() || 'light';
+    function opt(value, label, note) {
+      var on = cur === value;
+      return '<button type="button" class="theme-opt' + (on ? ' on' : '') + '" data-theme-opt="' + value + '" aria-pressed="' + on + '">' +
+        '<span class="theme-swatch ' + value + '" aria-hidden="true"></span><b>' + esc(label) + '</b><small>' + esc(note) + '</small></button>';
+    }
+    return '<section class="panel" id="appearance"><h2>' + esc(T('Appearance')) + '<small>' + esc(T('how the site looks in this browser')) + '</small></h2>' +
+      '<div class="theme-opts">' +
+        opt('light', T('Light'), T('the default — warm paper, bronze accent')) +
+        opt('dark', T('Dark'), T('the original — black, gold accent')) +
+      '</div><p>' + esc(T('Remembered in this browser, not on your account — pick it again on another device.')) + '</p></section>';
+  }
+  function bindAppearance() {
+    var opts = body.querySelectorAll('[data-theme-opt]');
+    opts.forEach(function (b) {
+      b.addEventListener('click', function () {
+        var v = b.getAttribute('data-theme-opt');
+        OneEarth.setTheme(v === 'light' ? null : v);
+        opts.forEach(function (o) { var on = o === b; o.classList.toggle('on', on); o.setAttribute('aria-pressed', String(on)); });
+      });
+    });
+  }
+
   /* ---------- no accounts server (plain static deployment) ---------- */
   function renderNoServer() {
-    body.innerHTML = '<section class="panel"><h2>' + esc(T('Accounts are not available on this copy of the site')) + '</h2>' +
-      '<p>' + esc(T('This deployment serves the pages only; the accounts server is not running here. Everything else works without an account.')) + '</p>' +
-      '<p style="margin-top:14px"><a class="btn quiet" href="support.html">' + esc(T('Support this work')) + ' →</a></p></section>';
+    document.getElementById('acct-kicker').textContent = T('Settings');
+    document.getElementById('acct-title').textContent = T('Appearance');
+    document.getElementById('acct-lead').textContent = T('This deployment serves the pages only; the accounts server is not running here. Everything else works without an account.');
+    body.innerHTML = appearancePanel() +
+      '<div class="note-box">' + esc(T('Accounts are not available on this copy of the site')) + '. ' +
+      '<a href="support.html">' + esc(T('Support this work')) + ' →</a></div>';
+    bindAppearance();
   }
 
   /* ---------- signed out ---------- */
@@ -159,7 +205,9 @@
             '</form>'
           : '<p>' + esc(T('Sign-up is closed at the moment.')) + '</p>') +
       '</section></div>' +
-      '<div class="note-box">' + esc(T('We store your e-mail, your name, a salted hash of your password, and the dates you signed in and downloaded. Nothing is shared or sold.')) + ' <a href="privacy.html">' + esc(T('privacy')) + '</a></div>';
+      '<div class="note-box">' + esc(T('We store your e-mail, your name, a salted hash of your password, and the dates you signed in and downloaded. Nothing is shared or sold.')) + ' <a href="privacy.html">' + esc(T('privacy')) + '</a></div>' +
+      appearancePanel();
+    bindAppearance();
 
     body.querySelectorAll('form[data-form]').forEach(function (form) {
       form.addEventListener('submit', function (ev) {
@@ -207,10 +255,22 @@
       '<small>' + esc(f.downloads ? T('Thank you — every bundle is yours to download.') : T('Available to supporters once a donation is confirmed.')) + '</small></h2>' +
       '<div class="bundles" id="bundles"><p style="color:var(--ink-faint)">' + esc(T('Loading…')) + '</p></div>' +
       (f.downloads ? '' :
-        '<div class="note-box">' + esc(T('To become a supporter, give through the support page; once the donation is confirmed an administrator opens downloads on this account. Giving is not open yet — this page will say so the moment it is.')) +
-        ' <a href="support.html">' + esc(T('Support this work')) + ' →</a></div>') +
+        '<div class="note-box">' + esc(T('Supporters download everything the project has analysed and are thanked on the acknowledgments page by the name they choose. To become one, give through the support page; once the donation is confirmed an administrator opens downloads on this account. Giving is not open yet — this page will say so the moment it is.')) +
+        ' <a href="support.html">' + esc(T('Support this work')) + ' →</a>' +
+        '<p style="margin-top:10px">' + esc(T('Rather not give? The same material will be free to download from the project\'s GitHub page once the copyright questions are settled — the site itself stays free for everyone.')) + '</p></div>') +
       '<p class="excluded">' + esc(T('Not included, anywhere, ever: textbook scans, PDFs or full text. The bundles carry the project\'s own records and registries, licensed CC BY 4.0, with short cited quotations that remain their publishers\'.')) + '</p>' +
       '</section>';
+
+    html += '<section class="panel" id="honour"><h2>' + esc(T('The name we thank you by')) +
+      '<small>' + esc(T('shown on the acknowledgments page once you are a supporter')) + '</small></h2>' +
+      '<p>' + esc(T('Any name is fine — your own, a classroom, an organization, a short dedication — or “Anonymous”. Change it whenever you like.')) + '</p>' +
+      '<form class="acct" data-form="name" style="max-width:420px">' +
+        field(T('Name'), 'name', 'text', 'required maxlength="80" autocomplete="name" value="' + esc(u.name || '') + '"') +
+        '<div class="msg" aria-live="polite"></div>' +
+        '<div><button class="btn" type="submit">' + esc(T('Save name')) + '</button></div>' +
+      '</form></section>';
+
+    html += appearancePanel();
 
     html += '<section class="panel"><h2>' + esc(T('Change password')) + '</h2>' +
       '<form class="acct" data-form="password" style="max-width:420px">' +
@@ -228,9 +288,10 @@
         '<tbody id="users-body"><tr><td colspan="4" style="color:var(--ink-faint)">' + esc(T('Loading…')) + '</td></tr></tbody></table></div>' +
         '<ul class="dl-log" id="dl-log"></ul>' +
         '</section>';
-      html += '<section class="panel" id="admin-hidden"><h2>' + esc(T('The hide list')) + '<small>' + esc(T('what the site currently leaves out')) + '</small></h2>' +
+      html += '<section class="panel" id="admin-hidden"><h2>' + esc(T('Hidden content')) + '<small>' + esc(T('what the site currently leaves out — administrators only')) + '</small></h2>' +
         '<div class="status-line" id="hidden-status">' + esc(T('Loading…')) + '</div>' +
-        '<p style="margin-top:12px">' + esc(T('Hide or restore records from the timeline and tellings pages — the admin bar at the bottom of every page publishes your draft to the site with one click.')) + ' <a href="index.html">' + esc(T('timeline')) + ' →</a></p>' +
+        '<div id="hidden-list"></div>' +
+        '<p style="margin-top:14px">' + esc(T('Hide more from the timeline and tellings pages: with an administrator account the admin bar sits at the bottom of every page, and “Publish to site” sends your draft to every visitor.')) + ' <a href="index.html">' + esc(T('timeline')) + ' →</a></p>' +
         '</section>';
     }
     body.innerHTML = html;
@@ -240,6 +301,23 @@
         try { if (localStorage.getItem('oe-admin-session') === 'account') localStorage.removeItem('oe-admin-session'); } catch (e) {}
         location.reload();
       }, function (err) { alert(err.message); });
+    });
+    bindAppearance();
+    var nameForm = body.querySelector('form[data-form="name"]');
+    nameForm.addEventListener('submit', function (ev) {
+      ev.preventDefault();
+      setMsg(nameForm, ''); busy(nameForm, true);
+      api('api/name', { name: nameForm.querySelector('input[name="name"]').value }).then(function (m) {
+        busy(nameForm, false);
+        ME = m;
+        var shown = m.user.name || m.user.email;
+        body.querySelector('.who .name').textContent = shown;
+        document.getElementById('acct-title').textContent = T('Welcome, {name}', { name: shown });
+        var link = document.querySelector('.sn-account');
+        if (link) link.textContent = shown;
+        OneEarth.me(true);
+        setMsg(nameForm, T('Saved — this is the name we will use.'), true);
+      }, function (err) { busy(nameForm, false); setMsg(nameForm, err.message); });
     });
     var pw = body.querySelector('form[data-form="password"]');
     pw.addEventListener('submit', function (ev) {
@@ -317,6 +395,37 @@
           ? T('published from the admin bar on {d} by {who}', { d: fmtDate(res.updated), who: res.updated_by })
           : T('served from the committed hidden.js — nothing published from the server yet'));
     }, function (err) { document.getElementById('hidden-status').textContent = err.message; });
+    renderHiddenList();
+  }
+
+  /* The list comes from the admin layer (admin.js, on for an administrator
+     account), which also holds the local draft; the corpus skeleton is
+     fetched here only so every entry carries its title. Unhide, Publish and
+     Discard behave exactly as in the admin bar (the page reloads). */
+  function renderHiddenList() {
+    var box = document.getElementById('hidden-list');
+    var A = window.OE_ADMIN;
+    if (!A) {
+      box.innerHTML = '<p class="status-line">' + esc(T('The admin tools are switching on — reload this page to see the list.')) + '</p>';
+      return;
+    }
+    box.innerHTML = '<p class="status-line">' + esc(T('Loading…')) + '</p>';
+    function draw() {
+      var draft = A.isDraft();
+      box.innerHTML = (draft
+        ? '<p class="status-line" style="color:var(--gold)">' + esc(T('This browser holds an unpublished draft: {diff}. Publish it to change what visitors see, or discard it.', { diff: A.diffLabel() })) + '</p>'
+        : '') +
+        A.listHTML() +
+        (draft ? '<div class="hide-tools"><button class="btn primary small" type="button" data-hide="publish">' + esc(T('Publish to site')) + '</button>' +
+                 '<button class="btn quiet small" type="button" data-hide="discard">' + esc(T('Discard draft')) + '</button></div>' : '');
+      A.bindList(box);
+      box.querySelectorAll('[data-hide]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          if (btn.getAttribute('data-hide') === 'publish') A.publish(btn); else A.discard();
+        });
+      });
+    }
+    OneEarth.loadWorld().then(draw, draw);
   }
 
   OneEarth.me().then(function (m) {

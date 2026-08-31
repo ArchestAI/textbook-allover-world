@@ -433,9 +433,10 @@ class Handler(BaseHTTPRequestHandler):
         self.send_json({"error": message}, status)
 
     def read_body(self):
-        """Consume the request body exactly once. Every POST/PUT drains it before
-        dispatch — on a keep-alive connection an unread body would otherwise be
-        parsed as the start of the next request line."""
+        """Consume the request body exactly once per request. Every POST/PUT drains
+        it before dispatch — on a keep-alive connection an unread body would
+        otherwise be parsed as the start of the next request line (route()
+        forgets the cache between requests)."""
         if hasattr(self, "_body"):
             return self._body
         length = int(self.headers.get("Content-Length") or 0)
@@ -519,6 +520,11 @@ class Handler(BaseHTTPRequestHandler):
         self.route("PUT")
 
     def route(self, method):
+        # One handler serves every request on a keep-alive connection, so the
+        # cached body must not outlive the request that carried it: a second
+        # POST would otherwise reuse the first one's body and leave its own
+        # in the socket, to be parsed as the next request line (a 501).
+        self.__dict__.pop("_body", None)
         path = urlsplit(self.path).path
         try:
             if method in ("POST", "PUT"):
@@ -562,6 +568,8 @@ class Handler(BaseHTTPRequestHandler):
                 return self.logout(conn)
             if head == "password" and method == "POST":
                 return self.change_password(conn, user)
+            if head == "name" and method == "POST":
+                return self.change_name(conn, user)
             if head == "materials" and method in ("GET", "HEAD"):
                 if len(parts) == 1:
                     return self.materials(user)
@@ -652,6 +660,17 @@ class Handler(BaseHTTPRequestHandler):
         conn.execute("DELETE FROM sessions WHERE user_id = ?", (user["id"],))
         token = self.start_session(conn, user["id"])
         return self.send_json({"ok": True}, HTTPStatus.OK, self.set_session_cookie(token))
+
+    def change_name(self, conn, user):
+        """The name the acknowledgments page thanks a supporter by — theirs to set."""
+        if user is None:
+            return self.fail(HTTPStatus.UNAUTHORIZED, "sign in first")
+        name = str(self.read_json().get("name", "")).strip()[:80]
+        if not name:
+            return self.fail(HTTPStatus.BAD_REQUEST, "give a name — or write “Anonymous”")
+        conn.execute("UPDATE users SET name = ? WHERE id = ?", (name, user["id"]))
+        row = conn.execute("SELECT * FROM users WHERE id = ?", (user["id"],)).fetchone()
+        return self.send_json(self.me_payload(row))
 
     # -- materials ---------------------------------------------------------
     def materials(self, user):

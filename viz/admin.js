@@ -15,6 +15,7 @@
        card its own "hide node"
      · "show hidden": keep hidden records on screen, marked, so they can be
        unhidden in place; "hidden items" lists them all with the draft diff
+       (the account page shows the same list in its own panel: OE_ADMIN)
      · export / copy hidden.js, discard the draft, sign out. */
 (function () {
   'use strict';
@@ -254,6 +255,20 @@
     };
   }
 
+  function draftDiff() {
+    var pub = H.published;
+    return {
+      added: list.events.filter(function (x) { return pub.events.indexOf(x) < 0; }).length +
+             list.threads.filter(function (x) { return pub.threads.indexOf(x) < 0; }).length,
+      removed: pub.events.filter(function (x) { return list.events.indexOf(x) < 0; }).length +
+               pub.threads.filter(function (x) { return list.threads.indexOf(x) < 0; }).length,
+    };
+  }
+  function diffLabel() {
+    var d = draftDiff();
+    return (d.added ? '+' + d.added : '') + (d.added && d.removed ? ' / ' : '') + (d.removed ? '−' + d.removed : '');
+  }
+
   function payload() {
     return {
       version: 1,
@@ -388,15 +403,10 @@
       document.body.classList.add('oe-adm-on');
     }
     var draft = isDraft();
-    var pub = H.published;
-    var added = list.events.filter(function (x) { return pub.events.indexOf(x) < 0; }).length +
-      list.threads.filter(function (x) { return pub.threads.indexOf(x) < 0; }).length;
-    var removed = pub.events.filter(function (x) { return list.events.indexOf(x) < 0; }).length +
-      pub.threads.filter(function (x) { return list.threads.indexOf(x) < 0; }).length;
     bar.innerHTML = '<span class="oe-adm-tag">Admin</span>' +
       '<span class="oe-adm-info"><b>' + list.events.length + '</b> event' + (list.events.length === 1 ? '' : 's') + ' hidden · ' +
       '<b>' + list.threads.length + '</b> thread' + (list.threads.length === 1 ? '' : 's') + ' hidden' +
-      (draft ? ' · <span class="oe-adm-draft">draft: ' + (added ? '+' + added : '') + (added && removed ? ' / ' : '') + (removed ? '−' + removed : '') +
+      (draft ? ' · <span class="oe-adm-draft">draft: ' + diffLabel() +
         (ACCOUNT ? ' unpublished — publish when ready' : ' unpublished — export hidden.js and commit it') + '</span>' : ' · published') + '</span>' +
       '<span class="oe-adm-tools">' +
       '<button type="button" class="oe-adm-btn' + (reveal ? ' on' : '') + '" data-act="reveal" aria-pressed="' + reveal + '">Show hidden</button>' +
@@ -469,13 +479,13 @@
       '<div class="oe-adm-row" style="margin-top:12px"><button type="button" class="oe-adm-btn" data-act="close">Close</button></div>')
       .querySelector('textarea').select();
   }
-  function openList() {
+  function listHTML() {
     var pub = H.published;
     function tag(kind, id) {
       var inPub = (kind === 'e' ? pub.events : pub.threads).indexOf(id) >= 0;
       return inPub ? '<i>published</i>' : '<i class="add">draft +</i>';
     }
-    var html = '<h2>Hidden items</h2><p>' + (raw() ? 'Titles come from the corpus.' : 'Open the timeline or tellings page for titles — the corpus is not loaded here.') + '</p><div class="oe-adm-list">';
+    var html = (raw() ? '' : '<p>Open the timeline or tellings page for titles — the corpus is not loaded here.</p>') + '<div class="oe-adm-list">';
     html += '<h3>Threads · ' + list.threads.length + '</h3><ul>' + (list.threads.length ? list.threads.map(function (k) {
       return '<li><span>' + esc(threadLabel(k)) + '<small>' + esc(k) + '</small></span>' + tag('t', k) +
         '<button type="button" class="oe-adm-btn" data-unhide-thread="' + esc(k) + '">Unhide</button></li>';
@@ -492,9 +502,10 @@
           '<button type="button" class="oe-adm-btn" data-rehide-' + (g[0] === 'e' ? 'event' : 'thread') + '="' + esc(g[1]) + '">Hide again</button></li>';
       }).join('') + '</ul>';
     }
-    html += '</div><div class="oe-adm-row" style="margin-top:16px"><button type="button" class="oe-adm-btn" data-act="close">Close</button></div>';
-    var modal = dialog(html);
-    modal.addEventListener('click', function (ev) {
+    return html + '</div>';
+  }
+  function bindList(root) {
+    root.addEventListener('click', function (ev) {
       var b = ev.target.closest('button[data-unhide-event],button[data-unhide-thread],button[data-rehide-event],button[data-rehide-thread]');
       if (!b) return;
       if (b.hasAttribute('data-unhide-event')) unhideEvent(b.getAttribute('data-unhide-event'));
@@ -503,6 +514,17 @@
       else hideThread(b.getAttribute('data-rehide-thread'));
     });
   }
+  function openList() {
+    bindList(dialog('<h2>Hidden items</h2>' + listHTML() +
+      '<div class="oe-adm-row" style="margin-top:16px"><button type="button" class="oe-adm-btn" data-act="close">Close</button></div>'));
+  }
+  /* The account page renders the same list, with Publish and Discard, in its
+     own panel (it loads the corpus skeleton first so the entries have titles). */
+  window.OE_ADMIN = {
+    listHTML: listHTML, bindList: bindList, isDraft: isDraft, diffLabel: diffLabel,
+    publish: function (btn) { barAction('publish', btn); },
+    discard: function () { barAction('discard'); },
+  };
 
   /* ---------- page hooks: marks, corner buttons, inline toolbars ---------- */
   var passThrough = false;

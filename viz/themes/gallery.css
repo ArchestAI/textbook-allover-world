@@ -1,0 +1,131 @@
+/* gallery — the white cube, not the reading lamp: a pure-white page, one
+   barely-there neutral grey for cards, hairline rules, near-black ink and a
+   lot of air.  The gold contracts to a restrained bronze kept for kickers,
+   links, active states and the single filled button, so the thirteen lane
+   colours and the quotations carry all the colour on the page.
+   bg #ffffff · soft #f6f6f6 · ink #1a1a1a · dim #5a5a5a · faint #767676
+   ghost #c6c6c6 · line #d9d9d9 · bronze #8a6a2f · condemn #9e4b3e (greys R=G=B)
+   WCAG on #ffffff (#f6f6f6): ink 17.4 (16.1) · dim 6.9 (6.4) · faint 4.5 (4.2)
+   bronze 5.0 (4.7) · white-on-bronze 5.0 · condemn 6.0 (5.5) · ghost/line = rule only
+   lanes on #ffffff: IN 3.5 GR 4.7 TR 4.0 ET 3.9 JP 4.1 MX 3.5 IR 3.5 EG 3.6
+   CN 3.5 US 5.8 FR 3.5 SG 3.5 RU 6.1 — all ≥3.4 white, ≥3.1 on grey cards;
+   closest pair ΔE 17.2 (the dark palette's own closest pair is 8.1). */
+
+:root {
+  color-scheme: light;
+  --bg: #ffffff;
+  --bg-soft: #f6f6f6;
+  --ink: #1a1a1a;
+  --ink-dim: #5a5a5a;
+  --ink-faint: #767676;
+  --ink-ghost: #c6c6c6;
+  --gold: #8a6a2f;        /* bronze: the accent, never the field */
+  --condemn: #9e4b3e;
+  --line: #d9d9d9;
+  --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+
+  /* the whole set re-cut for a white surface: original hues, lightness and
+     saturation moved so every lane clears 3:1 and no two lanes collapse */
+  --lane-IN: #cc7215;   --lane-GR: #496ed4;   --lane-TR: #c75c89;
+  --lane-ET: #84852d;   --lane-JP: #d4544f;   --lane-MX: #41995d;
+  --lane-IR: #29988e;   --lane-EG: #9778c2;   --lane-CN: #a18900;
+  --lane-US: #436796;   --lane-FR: #258ce8;   --lane-SG: #679630;
+  --lane-RU: #a44058;
+
+  --bronze-hover: #6f5624;          /* filled button, pressed */
+  --tint: rgba(138, 106, 47, .09);  /* the only bronze wash on the site */
+}
+
+::selection { background: rgba(138, 106, 47, .16); }
+
+/* ---------- nav ---------- */
+.sn-link[href="support.html"] { border-color: rgba(138, 106, 47, .4); }
+.sn-link[href="support.html"]:hover,
+.sn-link[href="support.html"][aria-current="page"] { background: var(--tint); border-color: var(--gold); }
+.sn-lang, .guide-lang { color-scheme: light; }
+
+/* ---------- welcome guide: a white sheet under a neutral scrim ---------- */
+.guide-overlay { background: rgba(24, 24, 24, .4); }
+.guide-dialog {
+  background: var(--bg); border: 1px solid var(--line);
+  box-shadow: 0 26px 70px rgba(0, 0, 0, .16), 0 2px 8px rgba(0, 0, 0, .06);
+  scrollbar-color: var(--ink-ghost) transparent;
+}
+.guide-head, .guide-foot { background: rgba(255, 255, 255, .94); }
+/* the gold-washed panels become quiet grey cards; only the label stays bronze */
+.guide-notice { background: var(--bg-soft); border-color: var(--line); }
+.guide-notice .guide-license { border-top-color: var(--line); }
+.guide-figures-note { background: var(--bg-soft); }
+.guide-shot { border-color: var(--line); }
+.guide-shot img, .guide-feature-grid img { opacity: 1; }   /* dark shots stay crisp, not washed */
+.guide-marker {
+  color: #fff; border-color: #fff;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, .35);
+}
+.guide-legend .gl-num { color: #fff; }
+.guide-actions .guide-next { color: #fff; }
+.guide-actions .guide-next:hover { color: #fff; background: var(--bronze-hover); border-color: var(--bronze-hover); }
+
+/* ---------- shared pieces ---------- */
+.chip.active { background: var(--bg-soft); }
+
+/* ---------- index.html: timeline, tooltip, detail ---------- */
+.focusbar .f-chip.on { background: var(--bg-soft); }
+#tooltip {
+  background: var(--bg); border-color: var(--line);
+  box-shadow: 0 6px 24px rgba(0, 0, 0, .14), 0 1px 3px rgba(0, 0, 0, .07);
+}
+/* a light field carries less ink than a dark one: give the quiet layers a little more */
+.cgroup.spirits .cg-label { opacity: 1; }
+.viewinfo { opacity: 1; }
+.dim { opacity: .18; }
+.lit-dim { opacity: .3; }
+/* the lane rules are drawn as opacity="0.28"; the hover guide line is "0" and is left alone */
+[data-theme="gallery"] #stage > svg > line[opacity="0.28"] { opacity: .42; }
+/* the drag-to-zoom brush: the only <rect> on the timeline, a gold wash too faint on white */
+[data-theme="gallery"] #stage > svg > rect { fill-opacity: .12; stroke-opacity: .75; }
+
+/* ---------- atlas.html ---------- */
+/* map dots carry fill-opacity .55/.85 from the markup — a hairline ring keeps
+   the single-place dots readable on white without flattening that difference */
+[data-theme="gallery"] .dot { stroke: rgba(26, 26, 26, .3); stroke-width: .5; }
+[data-theme="gallery"] .dot:hover { stroke: var(--ink); stroke-width: 1; }
+[data-theme="gallery"] .graticule[style] { stroke: #c2c2c2 !important; }   /* the equator */
+
+/* ---------- quiz.html ---------- */
+.opt.chosen { background: var(--bg); box-shadow: inset 0 0 0 1px var(--gold); }
+.k-track { background: #ebebeb; }
+
+/* ---------- values.html ---------- */
+.v-head:hover { background: var(--bg-soft); }
+
+/* ---------- account.html ---------- */
+.btn:hover { background: var(--bg-soft); }
+.btn.primary { color: #fff; }
+.btn.primary:hover { background: var(--bronze-hover); color: #fff; }
+.msg.ok { color: #2f7336; }                                   /* 5.8:1 on white */
+.role.admin { border-color: var(--condemn); color: var(--condemn); }
+/* the hidden-content list is admin markup rendered inside a light page panel,
+   so it is re-inked here; the admin bar itself (viz/admin.js) stays dark */
+[data-theme="gallery"] #hidden-list .oe-adm-list h3 { color: var(--gold); }
+[data-theme="gallery"] #hidden-list .oe-adm-list li { border-bottom-color: var(--line); }
+[data-theme="gallery"] #hidden-list .oe-adm-list li small { color: var(--ink-faint); }
+[data-theme="gallery"] #hidden-list .oe-adm-list li i { color: var(--ink-dim); border-color: var(--line); }
+[data-theme="gallery"] #hidden-list .oe-adm-list li i.add { color: var(--gold); border-color: rgba(138, 106, 47, .5); }
+[data-theme="gallery"] #hidden-list .oe-adm-list li i.del { color: #2f7336; border-color: rgba(47, 115, 54, .45); }
+
+/* ---------- support.html ---------- */
+.impact-card { background: var(--bg-soft); }                  /* keeps its bronze top rule */
+.perk-card { border-color: var(--line); background: var(--bg-soft); }
+.thanks { border-color: var(--line); background: var(--bg-soft); }
+
+/* ---------- about.html ---------- */
+.research-note.caution { background: var(--bg-soft); border-color: var(--line); }
+.about-actions .primary { color: #fff; }
+.about-actions .primary:hover { color: #fff; background: var(--bronze-hover); border-color: var(--bronze-hover); }
+
+/* ---------- sponsors.html ---------- */
+.sponsor-actions a:first-child { color: #fff; }
+
+/* ---------- privacy.html ---------- */
+.privacy-status { border-color: var(--line); background: var(--bg-soft); }
