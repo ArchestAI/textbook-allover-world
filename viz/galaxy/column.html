@@ -82,6 +82,9 @@
   .chip span{color:var(--ink3);font-size:10.5px;font-variant-numeric:tabular-nums;font-family:var(--sans);}
   .chip .eye{font-style:normal;color:var(--ink3);font-size:12px;line-height:1;padding:0 2px;border-radius:50%;} .chip .eye:hover{color:var(--gold);}
   .chip.off{opacity:.36;} .chip.off .eye{color:var(--ink3);}
+  #httpwarn{position:absolute;z-index:9;left:50%;top:64px;transform:translateX(-50%);max-width:640px;background:rgba(60,30,10,.92);border:1px solid rgba(255,190,120,.5);color:#ffe2c0;border-radius:12px;padding:12px 38px 12px 16px;font-size:13px;line-height:1.6;display:none;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);}
+  #httpwarn b{color:#ffd98a;} #httpwarn code{font-size:12px;background:rgba(0,0,0,.3);padding:1px 5px;border-radius:5px;}
+  #httpwarn .x{position:absolute;top:6px;right:9px;border:0;background:none;color:#ffe2c0;font-size:15px;cursor:pointer;font-family:inherit;}
   #toast{position:absolute;z-index:8;left:50%;top:18%;transform:translateX(-50%);font-family:var(--serif);font-size:15px;color:var(--gold);letter-spacing:.08em;pointer-events:none;opacity:0;transition:opacity .4s;text-shadow:0 1px 8px #000;}
   #hint{position:absolute;z-index:5;right:16px;bottom:92px;font-size:10.5px;color:var(--ink3);pointer-events:none;text-shadow:0 1px 6px #000;transition:opacity 1s;letter-spacing:.04em;}
   /* pilot mode */
@@ -139,6 +142,7 @@
   <div id="head"><h1>ONE <b>EARTH</b></h1><p id="sub"></p><div id="vars"></div></div>
   <div id="tip"></div>
   <div id="toast"></div>
+  <div id="httpwarn"></div>
   <div id="sbox">
     <input id="sinp" placeholder="search events, figures, threads…" autocomplete="off" spellcheck="false"><div id="sres"></div>
     <div id="lens"></div><div id="legend"></div>
@@ -208,8 +212,19 @@ const LANG=(()=>{ let q=null,s=null; try{ q=normLang(new URLSearchParams(locatio
   let sys=[]; try{ sys=(navigator.languages&&navigator.languages.length)?navigator.languages:[navigator.language]; }catch(e){}
   for(const l of sys){ const d=normLang(l); if(d) return d; } return 'en'; })();
 try{ document.documentElement.lang = LANG==='zh'?'zh-Hans':LANG; }catch(e){}
+/* opened as a local file? the browser blocks every fetch (translations, prose). If the local
+   server is running, jump to it — same page, same language; otherwise say clearly what to do. */
+function showFileBanner(){ const w=document.getElementById('httpwarn');
+  w.innerHTML=`<button class="x" onclick="this.parentNode.style.display='none'">✕</button><b>⚠ file://</b> — ${esc(T("This page needs http for the translations and the tellings. Double-click OPEN-GALAXY.command (in viz/galaxy), or run:"))} <code>cd viz && python3 -m http.server 8765</code> → <code>http://localhost:8765/galaxy/</code>`;
+  w.style.display='block'; }
+if(location.protocol==='file:'){
+  const page=(location.pathname.split('/').pop()||'index.html')+location.search;
+  (async()=>{ for(const port of [8765,8000,8080]){
+      try{ await fetch(`http://localhost:${port}/galaxy/index.html`,{mode:'no-cors',cache:'no-store'}); location.replace(`http://localhost:${port}/galaxy/${page}`); return; }catch(e){}
+    } showFileBanner(); })();
+}
 const UI={
- zh:{"search events, figures, threads…":"搜索事件、人物、线索…","about":"关于","stance":"立场","theme":"主题","era":"时代","country":"国家",
+ zh:{"This page needs http for the translations and the tellings. Double-click OPEN-GALAXY.command (in viz/galaxy), or run:":"本页需要通过 http 打开，才能加载翻译与讲述。请双击 viz/galaxy 里的 OPEN-GALAXY.command，或运行：","search events, figures, threads…":"搜索事件、人物、线索…","about":"关于","stance":"立场","theme":"主题","era":"时代","country":"国家",
   "virtue story":"美德叙事","warning story":"警示叙事","tragedy & heroism":"悲剧与英雄","no stance":"无立场",
   "heroic":"英雄","freedom":"自由","mind":"思想","builders":"建设","wound":"创伤","warning":"警示","none":"无",
   "deep past":"远古","antiquity":"古代","2000–now":"2000–今","today":"今天","▶ play":"▶ 播放","❚❚ pause":"❚❚ 暂停",
@@ -226,7 +241,7 @@ const UI={
   "national history":"本国史","world history":"世界史","literature":"文学","view":"视野","language":"语言",
   "click: fly · eye: show/hide":"点击：飞往 · 眼睛：显示/隐藏","show / hide this textbook":"显示 / 隐藏这本教科书",
   "events":"个事件","countries' textbooks":"国的教科书","threads between them":"条线索相连"},
- ja:{"search events, figures, threads…":"出来事・人物・糸を検索…","about":"対象","stance":"立場","theme":"主題","era":"時代","country":"国",
+ ja:{"This page needs http for the translations and the tellings. Double-click OPEN-GALAXY.command (in viz/galaxy), or run:":"このページは翻訳と語りの読み込みに http が必要です。viz/galaxy の OPEN-GALAXY.command をダブルクリックするか、次を実行してください：","search events, figures, threads…":"出来事・人物・糸を検索…","about":"対象","stance":"立場","theme":"主題","era":"時代","country":"国",
   "virtue story":"美徳の物語","warning story":"警告の物語","tragedy & heroism":"悲劇と英雄","no stance":"立場なし",
   "heroic":"英雄","freedom":"自由","mind":"精神","builders":"建設","wound":"傷","warning":"警告","none":"なし",
   "deep past":"太古","antiquity":"古代","2000–now":"2000–現在","today":"現在","▶ play":"▶ 再生","❚❚ pause":"❚❚ 停止",
@@ -243,7 +258,7 @@ const UI={
   "national history":"自国史","world history":"世界史","literature":"文学","view":"視野","language":"言語",
   "click: fly · eye: show/hide":"クリック：飛ぶ · 目：表示/非表示","show / hide this textbook":"この教科書を表示 / 非表示",
   "events":"件の出来事","countries' textbooks":"か国の教科書","threads between them":"本の糸"},
- fr:{"search events, figures, threads…":"chercher événements, figures, fils…","about":"sujet","stance":"posture","theme":"thème","era":"époque","country":"pays",
+ fr:{"This page needs http for the translations and the tellings. Double-click OPEN-GALAXY.command (in viz/galaxy), or run:":"Cette page a besoin de http pour charger les traductions et les récits. Double-cliquez OPEN-GALAXY.command (dans viz/galaxy), ou lancez :","search events, figures, threads…":"chercher événements, figures, fils…","about":"sujet","stance":"posture","theme":"thème","era":"époque","country":"pays",
   "virtue story":"récit de vertu","warning story":"récit d'avertissement","tragedy & heroism":"tragédie et héroïsme","no stance":"sans posture",
   "heroic":"héroïque","freedom":"liberté","mind":"esprit","builders":"bâtisseurs","wound":"blessure","warning":"avertissement","none":"aucun",
   "deep past":"passé lointain","antiquity":"antiquité","2000–now":"2000–aujourd'hui","today":"aujourd'hui","▶ play":"▶ lecture","❚❚ pause":"❚❚ pause",
@@ -260,7 +275,7 @@ const UI={
   "national history":"histoire nationale","world history":"histoire mondiale","literature":"littérature","view":"champ","language":"langue",
   "click: fly · eye: show/hide":"clic : voler · œil : afficher/masquer","show / hide this textbook":"afficher / masquer ce manuel",
   "events":"événements","countries' textbooks":"manuels de pays","threads between them":"fils entre eux"},
- es:{"search events, figures, threads…":"buscar eventos, figuras, hilos…","about":"sobre","stance":"postura","theme":"tema","era":"época","country":"país",
+ es:{"This page needs http for the translations and the tellings. Double-click OPEN-GALAXY.command (in viz/galaxy), or run:":"Esta página necesita http para cargar las traducciones y los relatos. Haz doble clic en OPEN-GALAXY.command (en viz/galaxy) o ejecuta:","search events, figures, threads…":"buscar eventos, figuras, hilos…","about":"sobre","stance":"postura","theme":"tema","era":"época","country":"país",
   "virtue story":"relato de virtud","warning story":"relato de advertencia","tragedy & heroism":"tragedia y heroísmo","no stance":"sin postura",
   "heroic":"heroico","freedom":"libertad","mind":"mente","builders":"constructores","wound":"herida","warning":"advertencia","none":"ninguno",
   "deep past":"pasado remoto","antiquity":"antigüedad","2000–now":"2000–hoy","today":"hoy","▶ play":"▶ reproducir","❚❚ pause":"❚❚ pausa",
