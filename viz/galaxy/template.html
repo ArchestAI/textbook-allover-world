@@ -572,7 +572,10 @@ function applySelection(i){                     // 3 = the chosen star, 2 = ever
     if(S.size){ S.add(i); for(let e=0;e<Ne;e++) if(EK[e]===0 && S.has(EA[e]) && S.has(EB[e])) eM.fill(2, e*VPE, e*VPE+VPE); }
   }
   if(i<0 && gaze>=0){ for(let k=0;k<Nn;k++) if(ABOUT[k].includes(gaze)) baseMask[k]=2; }
+  REVEAL.fill(0);
+  if(i>=0){ REVEAL[i]=1; for(const j of sameEvent(i)) REVEAL[j]=1; }   // inside a dark country, only the same event's tellings light up
   refreshMask(); uploadMask(eMBuf,eM);
+  if(typeof applyVis==='function') applyVis();
 }
 function select(i,fly_){
   selected=i; applySelection(i); renderCard(); renderChipsState();
@@ -651,7 +654,7 @@ function jumpViaEdge(e,mx,my){
 function pick(mx,my){
   let best=-1,bs=1e9;
   for(let i=0;i<Nn;i++){
-    const w=scr[i*3+2]; if(w<=0||TT[i]>tcut||!VIS[CCI[i]]) continue;
+    const w=scr[i*3+2]; if(w<=0||TT[i]>tcut||!starVisOf(i)) continue;
     const dx=scr[i*3]-mx, dy=scr[i*3+1]-my, d2=dx*dx+dy*dy;
     if(d2>580) continue;
     const r=(1.5+SZ[i]*23)*uPx/w/DPR;
@@ -740,7 +743,7 @@ function drawLabels(){
   for(const [i,pr] of cands){
     if(seen.has(i)) continue; seen.add(i);
     if(TT[i]>tcut && pr<3) continue;
-    if(!VIS[CCI[i]]) continue;
+    if(!starVisOf(i)) continue;
     if(pr===1 && cam.dist>1600) continue;                          // overview: galaxy names only; event labels appear as you dive in
     const w=scr[i*3+2]; if(w<=0) continue;
     const x=scr[i*3], y=scr[i*3+1];
@@ -984,18 +987,24 @@ function chipClick(e){ const b=e.currentTarget, k=+b.dataset.c;
   if(!VIS[k]) setVis(k,true);
   if(gaze===k){ setGaze(-1); return; } flyToCountry(k); setGaze(k); }
 renderChips();
+const REVEAL=new Uint8Array(Nn);                     // stars shown despite their country being dark (the same-event tellings of a selection)
+function starVisOf(i){ return REVEAL[i] ? 1 : VIS[CCI[i]]; }
 function allVisible(){ for(let c=0;c<NC;c++) if(!VIS[c]) return false; return true; }
 function applyVis(){                                 // darken every hidden textbook: stars, threads, halo, axis — no light at all
-  for(let i=0;i<Nn;i++) starVis[i]=VIS[CCI[i]];
-  for(let e=0;e<Ne;e++){ const v=Math.min(VIS[CCI[EA[e]]],VIS[CCI[EB[e]]]); eVis.fill(v, e*VPE, e*VPE+VPE); }
+  for(let i=0;i<Nn;i++) starVis[i]=starVisOf(i);
+  for(let e=0;e<Ne;e++){                             // a lit node's relations stay visible: the line fades away toward the dark country
+    const va=starVisOf(EA[e]), vb=starVisOf(EB[e]);
+    if(va===vb) eVis.fill(va, e*VPE, e*VPE+VPE);
+    else for(let k=0;k<SEG;k++) for(let hh=0;hh<2;hh++){ const tt=(k+hh)/SEG; eVis[e*VPE+k*2+hh]=va*(1-tt)+vb*tt; }
+  }
   uploadMask(starVisBuf,starVis); uploadMask(dustVisBuf,starVis); uploadMask(eVisBuf,eVis);
   if(AXIS){ for(let v=0;v<axVerts;v++) axVis[v]=VIS[axCty[v]]; uploadMask(axVisBuf,axVis); }
   chipsEl.querySelectorAll('.chip[data-c]').forEach(b=>{ const c=+b.dataset.c; b.classList.toggle('off',!VIS[c]); const ey=b.querySelector('.eye'); if(ey) ey.textContent=VIS[c]?'◉':'○'; });
   const ca=document.getElementById('chipall'); if(ca) ca.hidden=allVisible();
-  if(selected>=0 && !VIS[CCI[selected]]) select(-1,false);
+  if(selected>=0 && !starVisOf(selected)) select(-1,false);
   if(gaze>=0 && !VIS[gaze]) setGaze(-1);
-  if(hovered>=0 && !VIS[CCI[hovered]]) setHover(-1);
-  if(ship.target>=0 && !VIS[CCI[ship.target]]) setTarget(-1);
+  if(hovered>=0 && !starVisOf(hovered)) setHover(-1);
+  if(ship.target>=0 && !starVisOf(ship.target)) setTarget(-1);
   if(typeof burstStar!=='undefined' && burstStar>=0 && !VIS[CCI[burstStar]]) burstStar=-1;
   renderPCty();
   lastInteract=performance.now();
@@ -1057,10 +1066,13 @@ function pickSearch(k){
 let setShown=null;
 function showSet(mem,title){
   select(-1,false); gaze=-1; renderChipsState();
-  baseMask.fill(0); for(const i of mem) baseMask[i]=2; refreshMask();
+  baseMask.fill(0); for(const i of mem) baseMask[i]=2;
+  REVEAL.fill(0); for(const i of mem) REVEAL[i]=1;                    // a thread reveals its tellings even in dark countries
+  refreshMask();
   eM.fill(1); const S=new Set(mem);
   for(let e=0;e<Ne;e++) if(S.has(EA[e])&&S.has(EB[e])) eM.fill(2,e*VPE,e*VPE+VPE);
   uploadMask(eMBuf,eM); selected=-1; setShown={mem,title};
+  if(typeof applyVis==='function') applyVis();
   let cx=0,cy=0,cz=0; for(const i of mem){ cx+=POS[i*3]; cy+=POS[i*3+1]; cz+=POS[i*3+2]; } cx/=mem.length; cy/=mem.length; cz/=mem.length;
   let R=0; for(const i of mem) R=Math.max(R,Math.hypot(POS[i*3]-cx,POS[i*3+1]-cy,POS[i*3+2]-cz));
   flyToPoint([cx,cy,cz], Math.max(300, R*2.3), 1800, 0.2);
