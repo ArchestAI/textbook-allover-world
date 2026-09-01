@@ -1053,3 +1053,16 @@
   last one — pad the axis row out. Test gotcha: `page.goto` to a URL that differs only in
   its hash is a same-document navigation — the edited script never reloads; change a
   query parameter to force a real load.
+
+- **2026-09-01 · The donation worked and the owner still reported two bugs.** Codex's
+  Stripe integration was correct end to end (signed webhook, single-use account reference,
+  role upgrade, redirect back to the account page) — and the owner's test still ended in
+  "my name is not on the support page" and "it never let me write a sentence". The
+  acknowledgments page was a static placeholder and the account page offered a bare name
+  field, so the flow's last step led nowhere. Class: **a transaction is only finished where
+  the person expects to arrive; a correct backend with no landing step reads as broken.**
+  Rule: every flow that changes someone's standing (a payment, a role, a publish) must end
+  on the page that shows the change and offers the next action — here `/api/thanks` +
+  `/api/supporters`, the "How we thank you" panel that appears the moment support is
+  confirmed, and the sponsors page that writes itself from the list (nobody is listed
+  until they have chosen how).

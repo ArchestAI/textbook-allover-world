@@ -159,7 +159,10 @@ CREATE TABLE IF NOT EXISTS users (
   created TEXT NOT NULL,
   last_login TEXT,
   donor_since TEXT,
-  donor_note TEXT NOT NULL DEFAULT ''
+  donor_note TEXT NOT NULL DEFAULT '',
+  thanks_kind TEXT NOT NULL DEFAULT 'name',
+  thanks_note TEXT NOT NULL DEFAULT '',
+  thanks_set TEXT
 );
 CREATE TABLE IF NOT EXISTS sessions (
   token_hash TEXT PRIMARY KEY,
@@ -206,6 +209,14 @@ CREATE TABLE IF NOT EXISTS support_payments (
 );
 CREATE INDEX IF NOT EXISTS support_payments_user ON support_payments(user_id);
 """
+# columns added after a table first shipped: CREATE TABLE IF NOT EXISTS leaves an
+# existing table alone, so each one is added to a live database when missing
+MIGRATIONS = (
+    ("users", "thanks_kind", "TEXT NOT NULL DEFAULT 'name'"),
+    ("users", "thanks_note", "TEXT NOT NULL DEFAULT ''"),
+    ("users", "thanks_set", "TEXT"),
+)
+THANKS_KINDS = ("name", "classroom", "organization", "anonymous")
 
 
 @contextmanager
@@ -229,6 +240,10 @@ def db():
 def init_db():
     with db() as conn:
         conn.executescript(SCHEMA)
+        for table, column, decl in MIGRATIONS:
+            have = [r[1] for r in conn.execute("PRAGMA table_info(%s)" % table)]
+            if column not in have:
+                conn.execute("ALTER TABLE %s ADD COLUMN %s %s" % (table, column, decl))
 
 
 PBKDF2_ROUNDS = 600000   # OWASP's 2023 figure for PBKDF2-HMAC-SHA256
@@ -249,6 +264,7 @@ def public_user(row):
     return {
         "id": row["id"], "email": row["email"], "name": row["name"], "role": row["role"],
         "created": row["created"], "donor_since": row["donor_since"],
+        "thanks_kind": row["thanks_kind"], "thanks_note": row["thanks_note"], "thanks_set": row["thanks_set"],
     }
 
 
@@ -260,6 +276,46 @@ def create_user(conn, email, name, password, role="member"):
          iso(now()) if role == "donor" else None),
     )
     return conn.execute("SELECT * FROM users WHERE email = ?", (email,)).fetchone()
+
+
+# ---------------------------------------------------------------------------
+# the acknowledgments page: each supporter decides how — or whether — to appear
+# ---------------------------------------------------------------------------
+def set_thanks(conn, user_id, body):
+    """Store how a supporter wants to be thanked; returns an error message, or None."""
+    kind = str(body.get("kind") or "").strip().lower()
+    if kind not in THANKS_KINDS:
+        return "choose how you would like to appear"
+    note = " ".join(str(body.get("note") or "").split())[:200]
+    name = str(body.get("name") or "").strip()[:80]
+    if not name:
+        row = conn.execute("SELECT name FROM users WHERE id = ?", (user_id,)).fetchone()
+        name = (row["name"] if row else "") or ""
+    if kind != "anonymous" and not name:
+        return "give the name to thank you by — or choose Anonymous"
+    conn.execute(
+        "UPDATE users SET thanks_kind = ?, thanks_note = ?, thanks_set = ?, name = ? WHERE id = ?",
+        (kind, note, iso(now()), name, user_id),
+    )
+    return None
+
+
+def supporters_payload(conn):
+    """Confirmed supporters who chose how to appear — never anyone who has not
+    said so, and never an e-mail or an id — plus how many stay unnamed."""
+    rows = conn.execute(
+        "SELECT name, thanks_kind, thanks_note, thanks_set, donor_since FROM users "
+        "WHERE role = 'donor' OR id IN (SELECT user_id FROM support_payments) "
+        "ORDER BY COALESCE(donor_since, created), id"
+    ).fetchall()
+    listed, unnamed = [], 0
+    for r in rows:
+        if r["thanks_set"] and r["thanks_kind"] != "anonymous" and r["name"]:
+            listed.append({"name": r["name"], "kind": r["thanks_kind"], "note": r["thanks_note"],
+                           "since": (r["donor_since"] or "")[:10]})
+        else:
+            unnamed += 1
+    return {"supporters": listed, "anonymous": unnamed, "count": len(rows)}
 
 
 # ---------------------------------------------------------------------------
@@ -709,6 +765,10 @@ class Handler(BaseHTTPRequestHandler):
                 return self.change_password(conn, user)
             if head == "name" and method == "POST":
                 return self.change_name(conn, user)
+            if head == "thanks" and method == "POST":
+                return self.change_thanks(conn, user)
+            if head == "supporters" and method in ("GET", "HEAD"):
+                return self.send_json(supporters_payload(conn))
             if head == "support" and method == "POST" and parts[1:] == ["checkout"]:
                 return self.support_checkout(conn, user)
             if head == "materials" and method in ("GET", "HEAD"):
@@ -810,6 +870,17 @@ class Handler(BaseHTTPRequestHandler):
         if not name:
             return self.fail(HTTPStatus.BAD_REQUEST, "give a name — or write “Anonymous”")
         conn.execute("UPDATE users SET name = ? WHERE id = ?", (name, user["id"]))
+        row = conn.execute("SELECT * FROM users WHERE id = ?", (user["id"],)).fetchone()
+        return self.send_json(self.me_payload(row))
+
+    def change_thanks(self, conn, user):
+        """How the acknowledgments page thanks a supporter — by name, as a classroom
+        or an organization, with a line of their own, or not at all."""
+        if user is None:
+            return self.fail(HTTPStatus.UNAUTHORIZED, "sign in first")
+        err = set_thanks(conn, user["id"], self.read_json())
+        if err:
+            return self.fail(HTTPStatus.BAD_REQUEST, err)
         row = conn.execute("SELECT * FROM users WHERE id = ?", (user["id"],)).fetchone()
         return self.send_json(self.me_payload(row))
 

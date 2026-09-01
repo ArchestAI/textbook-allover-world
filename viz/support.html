@@ -29,6 +29,7 @@
   .giving-card .price { min-height: 20px; margin-top: 14px; color: var(--gold); font-size: 13px; }
   .channel-note { margin-top: 17px; color: var(--ink-faint); font-size: 12.5px; text-align: center; }
   .channel-note.error { color: var(--condemn); }
+  .thanks-names { margin-top: 10px; color: var(--gold); font-size: 14px; }
   .support-section { padding: 66px 0; border-bottom: 1px solid var(--line); }
   .support-section > p { max-width: 720px; margin-top: 10px; color: var(--ink-dim); }
   .impact-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-top: 25px; }
@@ -85,7 +86,7 @@
     <div class="trust-grid" id="trust-grid"></div>
   </section>
   <section class="thanks">
-    <div><h2 id="thanks-title"></h2><p id="thanks-copy"></p></div>
+    <div><h2 id="thanks-title"></h2><p id="thanks-copy"></p><p id="thanks-names" class="thanks-names" hidden></p></div>
     <a href="sponsors.html" id="thanks-link"></a>
   </section>
 </main>
@@ -191,6 +192,13 @@
   document.getElementById('thanks-title').textContent = t('A place to say thank you');
   document.getElementById('thanks-copy').textContent = t("We'll honor the people and communities who help keep this work public.");
   document.getElementById('thanks-link').textContent = t('See our acknowledgments') + ' →';
+  OneEarth.api('api/supporters').then(function (d) {
+    var names = ((d && d.supporters) || []).map(function (s) { return s.name; });
+    if (!names.length) return;
+    var shown = names.slice(-6).reverse(), rest = names.length - shown.length, el = document.getElementById('thanks-names');
+    el.textContent = t('With thanks to {names}', { names: shown.join(' · ') }) + (rest > 0 ? ' ' + t('and {n} more', { n: OneEarth.nf(rest) }) : '');
+    el.hidden = false;
+  }).catch(function () {});
   OneEarth.chrome('support', e(t('Independent. Non-commercial. Opening the work, one step at a time.')));
 })();
 </script>

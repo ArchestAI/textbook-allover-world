@@ -36,11 +36,16 @@
   .panel + .note-box { margin-top: 18px; }
   form.acct { margin-top: 18px; display: grid; gap: 12px; }
   form.acct label { display: grid; gap: 5px; color: var(--ink-faint); font-size: 12px; letter-spacing: .1em; text-transform: uppercase; }
-  form.acct input {
+  form.acct input, form.acct textarea {
     padding: 10px 12px; background: var(--bg); border: 1px solid var(--line); border-radius: 7px;
     color: var(--ink); font: 15.5px var(--serif);
   }
-  form.acct input:focus { border-color: var(--gold); outline: none; }
+  form.acct textarea { resize: vertical; min-height: 58px; }
+  form.acct .kinds { display: flex; flex-wrap: wrap; gap: 6px 18px; }
+  form.acct .kinds label { display: inline-flex; align-items: center; gap: 7px; text-transform: none; letter-spacing: 0; font-size: 14px; color: var(--ink); cursor: pointer; }
+  form.acct .kinds input { width: 15px; height: 15px; margin: 0; padding: 0; border: 0; accent-color: var(--gold); }
+  form.acct .hint { color: var(--ink-faint); font-size: 12.5px; margin-left: 10px; }
+  form.acct input:focus, form.acct textarea:focus { border-color: var(--gold); outline: none; }
   .btn {
     display: inline-flex; align-items: center; justify-content: center; gap: 6px; min-height: 42px; padding: 8px 20px;
     border: 1px solid var(--gold); border-radius: 999px; background: transparent; color: var(--gold);
@@ -134,6 +139,10 @@
   }
 
   function roleName(r) { return r === 'admin' ? T('administrator') : r === 'donor' ? T('supporter') : T('member'); }
+  function thanksState(u) {
+    if (!u.thanks_set) return T('Not listed yet — save to appear on the acknowledgments page.');
+    return u.thanks_kind === 'anonymous' ? T('Listed anonymously') : T('Listed as {name}', { name: u.name });
+  }
   function fmtDate(s) {
     if (!s) return '—';
     try { return new Date(s).toLocaleDateString(OneEarth.locale || undefined, { year: 'numeric', month: 'short', day: 'numeric' }); } catch (e) { return s; }
@@ -247,6 +256,7 @@
   /* ---------- signed in ---------- */
   function renderSignedIn() {
     var u = ME.user, f = ME.features || {};
+    var tk = u.thanks_kind || 'name', chosen = !!u.thanks_set;
     var supportReturn = new URLSearchParams(location.search).get('support') === 'thanks';
     document.getElementById('acct-title').textContent = T('Welcome, {name}', { name: u.name || u.email });
     var html = '<section class="panel"><div class="who">' +
@@ -262,7 +272,9 @@
     html += '<section class="panel" id="support-status"><h2>' + esc(f.downloads ? T('Support connected') : T('Support One Earth')) +
       '<small>' + esc(f.downloads ? T('Stripe has confirmed support on this account.') : T('A confirmed donation opens the supporter materials automatically.')) + '</small></h2>' +
       (f.downloads
-        ? '<p>' + esc(T('Thank you. Your supporter access is active, and you can give again whenever you wish.')) + '</p><p><a class="btn small" href="support.html">' + esc(T('Support again')) + ' →</a></p>'
+        ? '<p>' + esc(T('Thank you. Your supporter access is active, and you can give again whenever you wish.')) + '</p><p>' +
+          (chosen ? '' : '<a class="btn primary small" href="#honour">' + esc(T('How we thank you')) + ' →</a> ') +
+          '<a class="btn small" href="support.html">' + esc(T('Support again')) + ' →</a></p>'
         : (supportReturn ? '<div class="note-box" id="support-confirming">' + esc(T('Thank you — Stripe is confirming the payment. This page will update automatically.')) + '</div>' : '') +
           '<p><a class="btn primary small" href="support.html?checkout=once">' + esc(T('Give once')) + '</a> <a class="btn small" href="support.html?checkout=monthly">' + esc(T('Give monthly')) + '</a></p>') +
       '</section>';
@@ -277,13 +289,19 @@
       '<p class="excluded">' + esc(T('Not included, anywhere, ever: textbook scans, PDFs or full text. The bundles carry the project\'s own records and registries, licensed CC BY 4.0, with short cited quotations that remain their publishers\'.')) + '</p>' +
       '</section>';
 
-    html += '<section class="panel" id="honour"><h2>' + esc(T('The name we thank you by')) +
+    var KINDS = [['name', T('Your name')], ['classroom', T('A classroom')], ['organization', T('An organization')], ['anonymous', T('Anonymous')]];
+    html += '<section class="panel" id="honour"><h2>' + esc(T('How we thank you')) +
       '<small>' + esc(T('shown on the acknowledgments page once you are a supporter')) + '</small></h2>' +
-      '<p>' + esc(T('Any name is fine — your own, a classroom, an organization, a short dedication — or “Anonymous”. Change it whenever you like.')) + '</p>' +
-      '<form class="acct" data-form="name" style="max-width:420px">' +
-        field(T('Name'), 'name', 'text', 'required maxlength="80" autocomplete="name" value="' + esc(u.name || '') + '"') +
+      (f.downloads && !chosen ? '<div class="note-box">' + esc(T('Your support is confirmed — choose how the acknowledgments page should thank you.')) + '</div>' : '') +
+      '<p>' + esc(T('Any name is fine — your own, a classroom, an organization — with a line of your own if you like; or stay anonymous. Change it whenever you like.')) + '</p>' +
+      '<form class="acct" data-form="thanks" style="max-width:520px">' +
+        '<div class="kinds">' + KINDS.map(function (k) {
+          return '<label><input type="radio" name="kind" value="' + k[0] + '"' + (tk === k[0] ? ' checked' : '') + '><span>' + esc(k[1]) + '</span></label>';
+        }).join('') + '</div>' +
+        field(T('Name'), 'name', 'text', 'maxlength="80" autocomplete="name" value="' + esc(u.name || '') + '"') +
+        '<label>' + esc(T('A line of your own (optional)')) + '<textarea name="note" maxlength="200" rows="2" placeholder="' + esc(T('a dedication, a classroom, a reason…')) + '">' + esc(u.thanks_note || '') + '</textarea></label>' +
         '<div class="msg" aria-live="polite"></div>' +
-        '<div><button class="btn" type="submit">' + esc(T('Save name')) + '</button></div>' +
+        '<div><button class="btn" type="submit">' + esc(T('Save')) + '</button><span class="hint" id="thanks-state">' + esc(thanksState(u)) + '</span></div>' +
       '</form></section>';
 
     html += appearancePanel();
@@ -319,21 +337,25 @@
       }, function (err) { alert(err.message); });
     });
     bindAppearance();
-    var nameForm = body.querySelector('form[data-form="name"]');
-    nameForm.addEventListener('submit', function (ev) {
+    var thanksForm = body.querySelector('form[data-form="thanks"]');
+    thanksForm.addEventListener('submit', function (ev) {
       ev.preventDefault();
-      setMsg(nameForm, ''); busy(nameForm, true);
-      api('api/name', { name: nameForm.querySelector('input[name="name"]').value }).then(function (m) {
-        busy(nameForm, false);
+      setMsg(thanksForm, ''); busy(thanksForm, true);
+      var kindEl = thanksForm.querySelector('input[name="kind"]:checked');
+      api('api/thanks', { kind: kindEl ? kindEl.value : 'name', name: thanksForm.querySelector('input[name="name"]').value,
+                          note: thanksForm.querySelector('textarea[name="note"]').value }).then(function (m) {
+        busy(thanksForm, false);
         ME = m;
         var shown = m.user.name || m.user.email;
         body.querySelector('.who .name').textContent = shown;
         document.getElementById('acct-title').textContent = T('Welcome, {name}', { name: shown });
         var link = document.querySelector('.sn-account');
         if (link) link.textContent = shown;
+        document.getElementById('thanks-state').textContent = thanksState(m.user);
+        Array.prototype.forEach.call(document.querySelectorAll('#honour .note-box, #support-status a[href="#honour"]'), function (el) { el.remove(); });
         OneEarth.me(true);
-        setMsg(nameForm, T('Saved — this is the name we will use.'), true);
-      }, function (err) { busy(nameForm, false); setMsg(nameForm, err.message); });
+        setMsg(thanksForm, T('Saved — this is how the acknowledgments page will thank you.'), true);
+      }, function (err) { busy(thanksForm, false); setMsg(thanksForm, err.message); });
     });
     var pw = body.querySelector('form[data-form="password"]');
     pw.addEventListener('submit', function (ev) {
@@ -353,7 +375,7 @@
           checks += 1;
           if (m && m.features && m.features.downloads) {
             clearInterval(timer);
-            location.replace('account.html');
+            location.replace('account.html#honour');
           } else if (checks >= 10) {
             clearInterval(timer);
             var note = document.getElementById('support-confirming');
@@ -363,6 +385,7 @@
       }, 2000);
     }
     if (f.admin) { loadUsers(); loadHiddenStatus(); }
+    if (location.hash === '#honour') { var hp = document.getElementById('honour'); if (hp) hp.scrollIntoView({ block: 'start' }); }
   }
 
   function renderBundles(res) {

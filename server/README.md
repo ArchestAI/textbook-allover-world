@@ -148,6 +148,8 @@ All replies are JSON. State-changing calls need the `X-One-Earth: 1` header
 | `POST /api/logout` | signed in | — |
 | `POST /api/password` | signed in | `{current, new}` — ends every other session |
 | `POST /api/name` | signed in | `{name}` — the name the acknowledgments page thanks a supporter by (≤ 80 characters) |
+| `POST /api/thanks` | signed in | `{kind: "name" \| "classroom" \| "organization" \| "anonymous", name?, note?}` — how the acknowledgments page thanks a supporter (name ≤ 80, note ≤ 200 characters); nobody is listed until they have saved this once |
+| `GET /api/supporters` | anyone | `{supporters: [{name, kind, note, since}], anonymous, count}` — confirmed supporters who chose to appear; the rest are only counted |
 | `POST /api/support/checkout` | signed in | `{kind: "once" | "monthly"}` → the Stripe Payment Link with a single-use account reference and locked e-mail |
 | `POST /api/stripe/webhook` | Stripe | raw signed Stripe event; no browser CSRF header (Stripe HMAC is required) |
 | `GET /api/materials` | anyone | the bundle list; `allowed` says whether this account may download |

@@ -55,7 +55,7 @@
 <script src="site.js"></script>
 <script>
 (function () {
-  var t = OneEarth.t, e = OneEarth.esc;
+  var t = OneEarth.t, e = OneEarth.esc, nf = OneEarth.nf;
   document.title = t('One Earth — with gratitude');
   document.getElementById('sponsor-kicker').textContent = t('Our sponsors');
   document.getElementById('sponsor-title').textContent = t('The first page is waiting to be written.');
@@ -67,6 +67,20 @@
     ['Anonymous', 'Quiet support, acknowledged without publishing any identifying details.']
   ];
   document.getElementById('sponsor-grid').innerHTML = examples.map(function (x) { return '<article class="sponsor-card"><div class="mark" aria-hidden="true">✦</div><h2>' + e(t(x[0])) + '</h2><p>' + e(t(x[1])) + '</p><div class="kind">' + e(t('Recognition choice')) + '</div></article>'; }).join('');
+  /* the page writes itself once supporters have said how they want to appear */
+  function kindLabel(k) { return k === 'classroom' ? t('A classroom') : k === 'organization' ? t('An organization') : t('supporter'); }
+  OneEarth.api('api/supporters').then(function (d) {
+    var list = (d && d.supporters) || [], unnamed = (d && d.anonymous) || 0;
+    if (!list.length && !unnamed) return;
+    document.getElementById('sponsor-title').textContent = t('With gratitude');
+    document.getElementById('sponsor-lead').textContent = t('The people and communities who keep this work public — each thanked the way they chose.');
+    var cards = list.map(function (s) {
+      return '<article class="sponsor-card"><div class="mark" aria-hidden="true">✦</div><h2>' + e(s.name) + '</h2>' + (s.note ? '<p>' + e(s.note) + '</p>' : '') +
+        '<div class="kind">' + e(kindLabel(s.kind)) + (s.since ? ' · ' + e(s.since.slice(0, 4)) : '') + '</div></article>';
+    });
+    if (unnamed) cards.push('<article class="sponsor-card"><div class="mark" aria-hidden="true">✦</div><h2>' + e(t('Anonymous')) + '</h2><p>' + e(t('{n} who chose to stay anonymous', { n: nf(unnamed) })) + '</p></article>');
+    document.getElementById('sponsor-grid').innerHTML = cards.join('');
+  }).catch(function () {});
   document.getElementById('recognition-title').textContent = t('Recognition is always a choice');
   document.getElementById('recognition-copy').textContent = t('Confirmed supporters choose whether to appear by name, organization, a short dedication, or anonymously — the name is set on their account page and can be changed at any time. Financial support will never buy influence over sources, comparisons, or conclusions.');
   document.getElementById('support-cta').textContent = t('Support One Earth') + ' →';
