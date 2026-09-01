@@ -1034,3 +1034,22 @@
   `server/README.md` → "The accounts server". A bonus confirmation from the
   same deploy: the bundle zips built on the VPS carry the same content hashes
   as the local build — the deterministic build holds across machines.
+
+- **2026-09-01 · "Navigate mode shows fewer events" — the owner read a curation rule as
+  data loss.** Browse/Navigate mode picked at most 14 emphasis-ranked events per lane and
+  kept them 30px apart (`viz/browse.js`, by design, "density is not adjustable here"). Two
+  things were wrong with that. The visible one: the owner wanted every event and saw a
+  timeline that had quietly lost most of them. The hidden one: ties among equally
+  emphasised events broke by *earliest x*, so a crowded lane (US, 452 events in view)
+  spent its 14 slots before 1950 and showed nothing after — a whole era gone without a
+  sign. Class: **a rule that drops data silently reads as data loss, and a tie-break that
+  correlates with time is a bias.** Rules: every event stays on screen by default (rows
+  above/below the lane line, smaller dots when crowded, the timeline's own tier idea) with
+  an explicit *Highlights* toggle, and picks spread before they fill. Two smaller finds
+  from the same session: dates are year-precise, so a lane's same-year events (RU 1945 has
+  26) share one x and no zoom can part them — fan them out inside the year's pixel span
+  once it is wider than a few dots; and a grid column that spans the stage *and* the axis
+  row distributes its 13 country buttons over both, drifting 50px off their lanes by the
+  last one — pad the axis row out. Test gotcha: `page.goto` to a URL that differs only in
+  its hash is a same-document navigation — the edited script never reloads; change a
+  query parameter to force a real load.

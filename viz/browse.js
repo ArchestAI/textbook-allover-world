@@ -10,8 +10,11 @@
    #detail element, moved in here, with the same moment's other tellings
    grouped by thread and country.
 
-   "Sparse" means: within the window, each lane shows its most emphasised
-   events that keep a minimum distance apart; density is not adjustable here. */
+   Density: "All events" (the default on a desktop) draws every event in the window —
+   dots step into rows where they crowd and shrink where they crowd hard, the
+   timeline's tiers at browse scale; "Highlights" keeps only each lane's most
+   emphasised events, spaced apart. Zoom (pinch, Ctrl/⌘ + scroll, + −, the
+   two buttons) narrows or widens the window of band space on screen. */
 (function () {
   'use strict';
   var OE = window.OneEarth;
@@ -19,13 +22,17 @@
   var T = OE.t, nf = OE.nf, esc = OE.esc, fmtYear = OE.fmtYear;
   var COARSE = false;
   try { COARSE = matchMedia('(pointer: coarse)').matches || ('ontouchstart' in window && innerWidth < 950); } catch (e) {}
-  var MODE_KEY = 'oe-tl-mode', OFF_KEY = 'oe-periods-off';
+  var MODE_KEY = 'oe-tl-mode', OFF_KEY = 'oe-periods-off', DENS_KEY = 'oe-br-density';
+  var ZOOM_MAX = 64;   // × the fitted window: about three years across a desktop screen in the modern band
   var NS = 'http://www.w3.org/2000/svg';
 
   var TL = null;              // the timeline's bridge
   var root = null, els = {};  // the overlay and its parts
   var active = false;
-  var S = { cc: null, u0: 0, win: 0.12, sel: null, lanes: [], nodes: [], sw: 0, sh: 0, periods: null, off: {} };
+  var S = { cc: null, u0: 0, base: 0.12, zoom: 1, win: 0.12, sel: null, lanes: [], nodes: [], sw: 0, sh: 0, periods: null, off: {}, all: true };
+  // desktops open on every event; a sideways phone, where the lanes are 20px
+  // tall, opens on the highlights — either way the visitor's last choice wins
+  try { var dens = localStorage.getItem(DENS_KEY); S.all = dens ? dens === 'all' : !COARSE; } catch (e) { S.all = !COARSE; }
   try { JSON.parse(localStorage.getItem(OFF_KEY) || '[]').forEach(function (id) { S.off[id] = true; }); } catch (e) {}
 
   function lsSet(k, v) { try { if (v == null) localStorage.removeItem(k); else localStorage.setItem(k, v); } catch (e) {} }
@@ -66,8 +73,23 @@
       if (t < 1) requestAnimationFrame(step);
     })(t0);
   }
+  /* zoom: the window is the fitted one (S.base, from the stage width) over
+     S.zoom; the year under px stays put, so a pinch or a wheel zooms into
+     what it points at. zoom ≥ base keeps the window within all of history. */
+  function setZoom(z, px, now) {
+    var zoom = clamp(z, S.base, ZOOM_MAX), anchor = px == null ? S.sw / 2 : px;
+    var uAt = S.u0 + anchor / S.sw * S.win;
+    S.zoom = zoom; S.win = S.base / zoom;
+    setU0(uAt - anchor / S.sw * S.win, now);
+    syncZoomButtons();
+  }
+  function syncZoomButtons() {
+    if (!els.zoomIn) return;
+    els.zoomIn.disabled = S.zoom >= ZOOM_MAX - 1e-9;
+    els.zoomOut.disabled = S.zoom <= S.base + 1e-9;
+  }
 
-  /* ---------- lanes and the sparse pick ---------- */
+  /* ---------- lanes: every event, or the highlights ---------- */
   var byLane = null;   // code -> events sorted by date.start
   function indexLanes() {
     byLane = {};
@@ -80,23 +102,81 @@
     while (lo < hi) { var m = (lo + hi) >> 1; if (arr[m].date.start < year) lo = m + 1; else hi = m; }
     return lo;
   }
-  function pickLane(code, y, single) {
-    var arr = byLane[code], a = yearAt(0), b = yearAt(S.sw);
-    var lo = lowerBound(arr, a), hi = lowerBound(arr, b + 1e-6);
-    var cand = [];
-    for (var i = lo; i < hi; i++) cand.push({ e: arr[i], x: xOf(arr[i].date.start) });
+  /* every event in the window, a dot's width past each edge included */
+  function laneEvents(code) {
+    var arr = byLane[code], a = yearAt(-12), b = yearAt(S.sw + 12);
+    var lo = lowerBound(arr, a), hi = lowerBound(arr, b + 1e-6), out = [];
+    for (var i = lo; i < hi; i++) out.push({ e: arr[i], x: xOf(arr[i].date.start) });
+    return out;
+  }
+  /* Highlights: the most emphasised events that keep a minimum distance apart */
+  function pickSparse(cand, y, single) {
     cand.sort(function (p, q) { return (q.e.emphasis || 3) - (p.e.emphasis || 3) || p.x - q.x; });
     var gap = single ? 64 : 30, cap = single ? 60 : 14, picked = [];
-    for (var j = 0; j < cand.length && picked.length < cap; j++) {
-      var c = cand[j], ok = true;
-      for (var k = 0; k < picked.length; k++) if (Math.abs(picked[k].x - c.x) < gap) { ok = false; break; }
-      if (ok) picked.push(c);
-    }
+    /* two passes: first with a wide spacing so the picks spread across the
+       window (a crowded lane would otherwise spend its cap on the earliest
+       of its equally emphasised events), then the ordinary spacing fills up */
+    [Math.max(gap, S.sw / cap), gap].forEach(function (g) {
+      for (var j = 0; j < cand.length && picked.length < cap; j++) {
+        var c = cand[j], ok = picked.indexOf(c) < 0;
+        for (var k = 0; ok && k < picked.length; k++) if (Math.abs(picked[k].x - c.x) < g) ok = false;
+        if (ok) picked.push(c);
+      }
+    });
     picked.sort(function (p, q) { return p.x - q.x; });
     var rowH = S.sh / S.lanes.length;
     var base = single ? 6 : Math.min(4.5, rowH / 9), per = single ? 1.9 : Math.min(1.3, rowH / 30);
     picked.forEach(function (p) { p.y = y; p.r = base + (p.e.emphasis || 3) * per; });
     return picked;
+  }
+  /* All events: nothing is dropped. Where dots would overlap they step into
+     rows above and below the lane line (0, +1, −1, +2, −2 …) and a crowded
+     lane draws them smaller; when even the rows are full they overlap the
+     row with the most room rather than vanish — zooming in spreads them. */
+  function stackAll(cand, y, single) {
+    cand.sort(function (p, q) { return p.x - q.x || (q.e.emphasis || 3) - (p.e.emphasis || 3); });
+    var rowH = S.sh / S.lanes.length;
+    var step = single ? 14 : clamp(rowH / 6, 5, 10);   // row pitch; the largest dot is half of it, so rows touch, never overlap
+    var base = single ? 3 : step * 0.22, per = single ? 0.8 : step * 0.056;
+    var per100 = cand.length / Math.max(1, S.sw / 100), scale = per100 > 12 ? 0.65 : per100 > 6 ? 0.85 : 1;
+    var rmax = (base + 5 * per) * scale;
+    var side = Math.max(0, Math.floor((rowH / 2 - rmax) / step)), order = [0];
+    for (var k = 1; k <= side; k++) order.push(k, -k);
+    /* dates are year-precise, so a lane's same-year events share one x and
+       no zoom could part them; once a year is wider than a few dots, fan
+       them out side by side inside that year's span instead */
+    var slotW = 2 * rmax + 2;
+    for (var g = 0; g < cand.length;) {
+      var h = g + 1, start = cand[g].e.date.start;
+      while (h < cand.length && cand[h].e.date.start === start) h++;
+      var fit = Math.floor((xOf(start + 1) - xOf(start)) / slotW);
+      if (h - g > 1 && fit > 1) for (var m = g; m < h; m++) cand[m].x = xOf(start) + ((m - g) % fit) * slotW;
+      g = h;
+    }
+    var ends = {};                                   // row -> right edge of its last dot
+    cand.forEach(function (p) {
+      p.r = (base + (p.e.emphasis || 3) * per) * scale;
+      var row = null, spare = order[0];
+      for (var i = 0; i < order.length; i++) {
+        var ri = order[i];
+        if (ends[ri] === undefined || p.x - p.r > ends[ri] + 1) { row = ri; break; }
+        if (ends[ri] < ends[spare]) spare = ri;
+      }
+      if (row === null) row = spare;
+      ends[row] = p.x + p.r;
+      p.y = y + row * step;
+    });
+    return cand;
+  }
+  function pickLane(code, y, single) {
+    var cand = laneEvents(code);
+    return S.all ? stackAll(cand, y, single) : pickSparse(cand, y, single);
+  }
+  function setDensity(all, quiet) {
+    S.all = !!all;
+    if (!quiet) lsSet(DENS_KEY, S.all ? 'all' : 'highlights');   // only a visitor's own choice is remembered
+    Array.prototype.forEach.call(els.dens || [], function (b) { b.classList.toggle('on', (b.getAttribute('data-dens') === 'all') === S.all); });
+    if (!quiet) layout();
   }
 
   function layout() {
@@ -330,19 +410,41 @@
     if (!active) return;
     S.sw = Math.max(120, els.stage.clientWidth);
     S.sh = Math.max(80, els.stage.clientHeight);
-    S.win = clamp(S.sw / 4200, 0.07, 0.3);
-    setU0(S.u0, true);
+    S.base = clamp(S.sw / 4200, 0.07, 0.3);
+    setZoom(S.zoom, S.sw / 2, true);
   }
 
   /* ---------- input: swipe, drag, wheel, keys ---------- */
-  var drag = null;
+  var drag = null, pts = {}, pinch = null;   // pts: fingers on the stage; two of them pinch
+  function stagePt(ev) { var r = els.stage.getBoundingClientRect(); return { x: ev.clientX - r.left, y: ev.clientY - r.top }; }
+  function pinchGeom() {
+    var ids = Object.keys(pts), a = pts[ids[0]], b = pts[ids[1]];
+    return { d: Math.max(1, Math.hypot(a.x - b.x, a.y - b.y)), mx: (a.x + b.x) / 2 };
+  }
   function onDown(ev) {
     if (ev.button != null && ev.button !== 0) return;
-    drag = { id: ev.pointerId, x0: ev.clientX, y0: ev.clientY, u0: S.u0, t0: performance.now(), moved: 0, vx: 0, lastX: ev.clientX, lastT: performance.now() };
-    els.stage.classList.add('dragging');
+    if (ev.isPrimary) pts = {};                // a new gesture: forget any finger whose release was never seen
+    pts[ev.pointerId] = stagePt(ev);
     try { els.stage.setPointerCapture(ev.pointerId); } catch (e) {}
+    els.stage.classList.add('dragging');
+    if (Object.keys(pts).length >= 2) {        // a second finger: the drag becomes a pinch
+      var g = pinchGeom();
+      drag = null;
+      pinch = { d0: g.d, win0: S.win, uMid: S.u0 + g.mx / S.sw * S.win };
+      return;
+    }
+    drag = { id: ev.pointerId, x0: ev.clientX, y0: ev.clientY, u0: S.u0, t0: performance.now(), moved: 0, vx: 0, lastX: ev.clientX, lastT: performance.now() };
   }
   function onMove(ev) {
+    if (pts[ev.pointerId]) pts[ev.pointerId] = stagePt(ev);
+    if (pinch) {
+      if (Object.keys(pts).length < 2) return;
+      var g = pinchGeom(), win = clamp(pinch.win0 * pinch.d0 / g.d, S.base / ZOOM_MAX, 1);
+      S.zoom = S.base / win; S.win = win;
+      setU0(pinch.uMid - g.mx / S.sw * win);   // the midpoint keeps its year, and pans with the fingers
+      syncZoomButtons();
+      return;
+    }
     if (!drag || ev.pointerId !== drag.id) { if (!drag) hoverTip(ev); return; }
     var dx = ev.clientX - drag.x0, now = performance.now();
     drag.moved = Math.max(drag.moved, Math.abs(dx), Math.abs(ev.clientY - drag.y0));
@@ -350,10 +452,15 @@
     drag.lastX = ev.clientX; drag.lastT = now;
     setU0(drag.u0 - dx / S.sw * S.win);
   }
+  function endPointer(ev) {
+    delete pts[ev.pointerId];
+    if (pinch && Object.keys(pts).length < 2) pinch = null;
+    if (!Object.keys(pts).length) els.stage.classList.remove('dragging');
+  }
   function onUp(ev) {
+    endPointer(ev);
     if (!drag || ev.pointerId !== drag.id) return;
     var d = drag; drag = null;
-    els.stage.classList.remove('dragging');
     if (d.moved < 7 && performance.now() - d.t0 < 600) {
       var r = els.stage.getBoundingClientRect(), px = ev.clientX - r.left, py = ev.clientY - r.top, best = null, bd = 1e9;
       S.nodes.forEach(function (n) { var dd = Math.hypot(n.x - px, n.y - py); if (dd < bd) { bd = dd; best = n; } });
@@ -381,16 +488,24 @@
       els.tip.style.top = Math.min(py + 14, S.sh - 60) + 'px';
     } else els.tip.style.display = 'none';
   }
+  function wheelPx(v, mode) { return mode === 1 ? v * 16 : mode === 2 ? v * 100 : v; }   // lines / pages → pixels
   function onWheel(ev) {
     ev.preventDefault();
+    if (ev.ctrlKey || ev.metaKey) {            // a trackpad pinch arrives as Ctrl + wheel
+      var dy = clamp(wheelPx(ev.deltaY, ev.deltaMode), -40, 40);
+      setZoom(S.zoom * Math.exp(-dy * 0.01), stagePt(ev).x);
+      return;
+    }
     var d = Math.abs(ev.deltaX) > Math.abs(ev.deltaY) ? ev.deltaX : ev.deltaY;
-    setU0(S.u0 + d / S.sw * S.win * 0.9);
+    setU0(S.u0 + wheelPx(d, ev.deltaMode) / S.sw * S.win * 0.9);
   }
   function onKey(ev) {
     if (!active) return;
     if (ev.target && /input|textarea|select/i.test(ev.target.tagName)) return;
     if (ev.key === 'Escape') { ev.preventDefault(); if (!els.sheet.hidden) els.sheet.hidden = true; else if (!els.panel.hidden) closePanel(); else exit(); }
     else if (ev.key === 'ArrowLeft' || ev.key === 'ArrowRight') { ev.preventDefault(); var dir = ev.key === 'ArrowLeft' ? -1 : 1, from = S.u0, target = clamp(from + dir * S.win / 2, 0, 1 - S.win), t0 = performance.now(); (function step(now) { var t = Math.min(1, (now - t0) / 300), k = 1 - Math.pow(1 - t, 3); setU0(from + (target - from) * k, true); if (t < 1) requestAnimationFrame(step); })(t0); }
+    else if (ev.key === '+' || ev.key === '=') { ev.preventDefault(); setZoom(S.zoom * 1.5, null, true); }
+    else if (ev.key === '-' || ev.key === '_') { ev.preventDefault(); setZoom(S.zoom / 1.5, null, true); }
     else if (ev.key === 'Home') { ev.preventDefault(); setU0(0, true); }
     else if (ev.key === 'End') { ev.preventDefault(); setU0(1, true); }
   }
@@ -416,7 +531,11 @@
     root.innerHTML =
       '<div class="br-top"><span class="br-mode"></span>' +
         '<button type="button" class="br-btn br-all on" data-cc="">' + esc(T('All countries')) + '</button>' +
-        '<span class="br-hint">' + esc(COARSE ? T('swipe to move through time · tap a dot to read') : T('drag, scroll or press ← → to move through time · click a dot to read')) + '</span>' +
+        '<span class="br-seg" role="group"><button type="button" class="br-btn br-dens" data-dens="all">' + esc(T('All events')) + '</button>' +
+          '<button type="button" class="br-btn br-dens" data-dens="hi">' + esc(T('Highlights')) + '</button></span>' +
+        '<span class="br-hint">' + esc(COARSE ? T('swipe to move through time · tap a dot to read') : T('drag, scroll or press ← → to move through time · click a dot to read') + ' · ' + T('pinch or Ctrl + scroll to zoom')) + '</span>' +
+        '<span class="br-zoom"><button type="button" class="br-btn br-zoom-out" aria-label="' + esc(T('Zoom out')) + '" title="' + esc(T('Zoom out')) + ' (−)">−</button>' +
+          '<button type="button" class="br-btn br-zoom-in" aria-label="' + esc(T('Zoom in')) + '" title="' + esc(T('Zoom in')) + ' (+)">+</button></span>' +
         '<button type="button" class="br-btn br-periods">' + esc(T('Periods…')) + '</button>' +
         '<button type="button" class="br-btn br-exit">' + esc(T('← the full timeline')) + '</button></div>' +
       '<nav class="br-countries" aria-label="' + esc(T('Countries')) + '"></nav>' +
@@ -448,6 +567,12 @@
       setCountry(S.cc === code ? null : code);
     });
     els.allBtn.addEventListener('click', function () { setCountry(null); });
+    els.dens = root.querySelectorAll('.br-dens');
+    Array.prototype.forEach.call(els.dens, function (b) { b.addEventListener('click', function () { setDensity(b.getAttribute('data-dens') === 'all'); }); });
+    setDensity(S.all, true);
+    els.zoomIn = root.querySelector('.br-zoom-in'); els.zoomOut = root.querySelector('.br-zoom-out');
+    els.zoomIn.addEventListener('click', function () { setZoom(S.zoom * 1.5, null, true); });
+    els.zoomOut.addEventListener('click', function () { setZoom(S.zoom / 1.5, null, true); });
     root.querySelector('.br-periods').addEventListener('click', openSheet);
     Array.prototype.forEach.call(root.querySelectorAll('.br-exit'), function (b) { b.addEventListener('click', exit); });
     root.querySelector('.br-panel-x').addEventListener('click', closePanel);
@@ -468,7 +593,7 @@
     els.stage.addEventListener('pointerdown', onDown);
     els.stage.addEventListener('pointermove', onMove);
     els.stage.addEventListener('pointerup', onUp);
-    els.stage.addEventListener('pointercancel', function () { drag = null; els.stage.classList.remove('dragging'); });
+    els.stage.addEventListener('pointercancel', function (ev) { endPointer(ev); drag = null; pinch = null; });
     els.stage.addEventListener('pointerleave', function () { els.tip.style.display = 'none'; });
     els.stage.addEventListener('wheel', onWheel, { passive: false });
     document.addEventListener('keydown', onKey);
