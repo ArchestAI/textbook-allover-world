@@ -128,6 +128,11 @@
   var body = document.getElementById('acct-body');
   var ME = null;
 
+  function nextAfterAuth() {
+    var next = new URLSearchParams(location.search).get('next') || '';
+    return /^[a-z0-9][a-z0-9._-]*\.html(?:\?[a-z0-9_=&-]*)?$/i.test(next) ? next : '';
+  }
+
   function roleName(r) { return r === 'admin' ? T('administrator') : r === 'donor' ? T('supporter') : T('member'); }
   function fmtDate(s) {
     if (!s) return '—';
@@ -234,12 +239,15 @@
       else if (localStorage.getItem('oe-admin-session') === 'account') localStorage.removeItem('oe-admin-session');
     } catch (e) {}
     OneEarth.me(true);
-    location.reload();   // the nav, the admin layer and the hide list all re-read the session
+    var next = nextAfterAuth();
+    if (next) location.assign(next);
+    else location.reload();   // the nav, the admin layer and the hide list all re-read the session
   }
 
   /* ---------- signed in ---------- */
   function renderSignedIn() {
     var u = ME.user, f = ME.features || {};
+    var supportReturn = new URLSearchParams(location.search).get('support') === 'thanks';
     document.getElementById('acct-title').textContent = T('Welcome, {name}', { name: u.name || u.email });
     var html = '<section class="panel"><div class="who">' +
       '<span class="name">' + esc(u.name || u.email) + '</span>' +
@@ -251,11 +259,19 @@
       (u.donor_since ? ' · ' + esc(T('supporter since {d}', { d: fmtDate(u.donor_since) })) : '') + '</div>' +
       '</section>';
 
+    html += '<section class="panel" id="support-status"><h2>' + esc(f.downloads ? T('Support connected') : T('Support One Earth')) +
+      '<small>' + esc(f.downloads ? T('Stripe has confirmed support on this account.') : T('A confirmed donation opens the supporter materials automatically.')) + '</small></h2>' +
+      (f.downloads
+        ? '<p>' + esc(T('Thank you. Your supporter access is active, and you can give again whenever you wish.')) + '</p><p><a class="btn small" href="support.html">' + esc(T('Support again')) + ' →</a></p>'
+        : (supportReturn ? '<div class="note-box" id="support-confirming">' + esc(T('Thank you — Stripe is confirming the payment. This page will update automatically.')) + '</div>' : '') +
+          '<p><a class="btn primary small" href="support.html?checkout=once">' + esc(T('Give once')) + '</a> <a class="btn small" href="support.html?checkout=monthly">' + esc(T('Give monthly')) + '</a></p>') +
+      '</section>';
+
     html += '<section class="panel" id="materials"><h2>' + esc(T('Materials')) +
       '<small>' + esc(f.downloads ? T('Thank you — every bundle is yours to download.') : T('Available to supporters once a donation is confirmed.')) + '</small></h2>' +
       '<div class="bundles" id="bundles"><p style="color:var(--ink-faint)">' + esc(T('Loading…')) + '</p></div>' +
       (f.downloads ? '' :
-        '<div class="note-box">' + esc(T('Supporters download everything the project has analysed and are thanked on the acknowledgments page by the name they choose. To become one, give through the support page; once the donation is confirmed an administrator opens downloads on this account. Giving is not open yet — this page will say so the moment it is.')) +
+        '<div class="note-box">' + esc(T('Supporters download everything the project has analysed and are thanked on the acknowledgments page by the name they choose. Give through the support page while signed in; Stripe confirmation opens downloads on this account automatically.')) +
         ' <a href="support.html">' + esc(T('Support this work')) + ' →</a>' +
         '<p style="margin-top:10px">' + esc(T('Rather not give? The same material will be free to download from the project\'s GitHub page once the copyright questions are settled — the site itself stays free for everyone.')) + '</p></div>') +
       '<p class="excluded">' + esc(T('Not included, anywhere, ever: textbook scans, PDFs or full text. The bundles carry the project\'s own records and registries, licensed CC BY 4.0, with short cited quotations that remain their publishers\'.')) + '</p>' +
@@ -283,7 +299,7 @@
 
     if (f.admin) {
       html += '<section class="panel" id="admin-users"><h2>' + esc(T('Accounts')) + '<small>' + esc(T('administrators only')) + '</small></h2>' +
-        '<p>' + esc(T('Mark an account as supporter once its donation is confirmed; the note is for your own records (receipt, date, channel).')) + '</p>' +
+        '<p>' + esc(T('Account-linked Stripe payments open supporter access automatically. Use the role control only as a manual fallback; the note is for your own records.')) + '</p>' +
         '<div class="table-wrap"><table class="users"><thead><tr><th>' + esc(T('Who')) + '</th><th>' + esc(T('Role')) + '</th><th>' + esc(T('Note')) + '</th><th></th></tr></thead>' +
         '<tbody id="users-body"><tr><td colspan="4" style="color:var(--ink-faint)">' + esc(T('Loading…')) + '</td></tr></tbody></table></div>' +
         '<ul class="dl-log" id="dl-log"></ul>' +
@@ -331,6 +347,21 @@
     api('api/materials').then(renderBundles, function (err) {
       document.getElementById('bundles').innerHTML = '<p class="msg">' + esc(err.message) + '</p>';
     });
+    if (supportReturn && !f.downloads) {
+      var checks = 0, timer = setInterval(function () {
+        OneEarth.me(true).then(function (m) {
+          checks += 1;
+          if (m && m.features && m.features.downloads) {
+            clearInterval(timer);
+            location.replace('account.html');
+          } else if (checks >= 10) {
+            clearInterval(timer);
+            var note = document.getElementById('support-confirming');
+            if (note) note.textContent = T('Confirmation is taking longer than usual. You may safely refresh this page in a moment.');
+          }
+        });
+      }, 2000);
+    }
     if (f.admin) { loadUsers(); loadHiddenStatus(); }
   }
 

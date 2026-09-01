@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>One Earth — privacy and visitor counts</title>
-<meta name="description" content="How One Earth approaches visitor statistics without requiring an account.">
+<meta name="description" content="How One Earth handles visitor, account, and support information.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="site.css">
 <style>
@@ -50,11 +50,13 @@
   document.getElementById('status-title').textContent = t('Current status');
   document.getElementById('status-copy').textContent = t('First-party visitor reporting is being prepared. No additional browser analytics tracker or advertising tracker has been added by this update.');
   document.getElementById('collect-title').textContent = t('What the server receives');
-  document.getElementById('collect-copy').innerHTML = '<p>' + e(t('Like every web server, the hosting infrastructure receives an IP address in order to deliver a page. Operational logs may also include the requested path, time, response status, referrer, and browser user agent.')) + '</p>';
+  document.getElementById('collect-copy').innerHTML = '<p>' + e(t('Like every web server, the hosting infrastructure receives an IP address in order to deliver a page. Operational logs may also include the requested path, time, response status, referrer, and browser user agent.')) + '</p>' +
+    '<p>' + e(t('If you create an account, we store its e-mail, chosen name, salted password hash, role, and sign-in and download dates. When you give while signed in, Stripe receives the account e-mail and a single-use reference; after payment, One Earth records that reference, the Checkout session, support type, amount, currency, and confirmation time. Card details never pass through this server.')) + '</p>';
   document.getElementById('purpose-title').textContent = t('The planned visit table');
   document.getElementById('purpose-copy').innerHTML = '<p>' + e(t('The private report is designed to contain only:')) + '</p><ul><li>' + e(t('time rounded to the minute;')) + '</li><li>' + e(t('the page path and referrer domain;')) + '</li><li>' + e(t('a day-scoped pseudonymous visitor code used to estimate unique visits.')) + '</li></ul><p>' + e(t('It will not contain raw IP addresses, names, email addresses, cookies, full referrer URLs, or advertising identifiers.')) + '</p>';
   document.getElementById('retention-title').textContent = t('Retention and access');
-  document.getElementById('retention-copy').innerHTML = '<p>' + e(t('The target policy is no more than 7 days for raw operational access logs and no more than 90 days for the private detailed visit table. Longer-lived statistics should be aggregated. Access is limited to the site operator and the tables are never published with the website.')) + '</p>';
+  document.getElementById('retention-copy').innerHTML = '<p>' + e(t('The target policy is no more than 7 days for raw operational access logs and no more than 90 days for the private detailed visit table. Longer-lived statistics should be aggregated. Access is limited to the site operator and the tables are never published with the website.')) + '</p>' +
+    '<p>' + e(t('Account and confirmed support records are kept for account access, supporter benefits, fraud prevention, and accounting. Stripe keeps payment information under its own privacy policy.')) + '</p>';
   document.getElementById('limits-title').textContent = t('What an IP address cannot tell us');
   document.getElementById('limits-copy').innerHTML = '<p>' + e(t("An IP address is not a person's name. Families, schools, companies, and mobile networks may share one address; VPNs and network changes can give one person many addresses. Counts are therefore estimates, not a list of identifiable readers.")) + '</p>';
   document.getElementById('privacy-about').textContent = t('About the project') + ' →';

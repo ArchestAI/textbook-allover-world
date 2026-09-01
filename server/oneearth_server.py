@@ -14,7 +14,8 @@ serves viz/ itself.
 
 Roles
     member  — anyone who signs up; a profile, nothing more
-    donor   — granted by an administrator once a donation is confirmed;
+    donor   — granted by a signed Stripe webhook after an account-linked
+              donation (an administrator can still grant it manually);
               may download the material bundles (dataset, mined layers,
               site data — never textbook scans, PDFs or full text, which
               are not in the repository and remain their publishers')
@@ -27,6 +28,9 @@ Environment
     ONE_EARTH_SECURE_COOKIES  1 when served over https (sets the Secure flag)
     ONE_EARTH_SIGNUP          "off" to close self-service sign-up
     ONE_EARTH_TRUST_PROXY     1 to read the client IP from X-Forwarded-For
+    ONE_EARTH_STRIPE_WEBHOOK_SECRET  Stripe endpoint secret (whsec_...)
+    ONE_EARTH_STRIPE_ONE_TIME_LINK   one-time Payment Link (public URL)
+    ONE_EARTH_STRIPE_MONTHLY_LINK    monthly Payment Link (public URL)
 
 Security notes
     · passwords: PBKDF2-HMAC-SHA256, 600 000 rounds, per-user 16-byte salt
@@ -56,7 +60,7 @@ from datetime import datetime, timedelta, timezone
 from http import HTTPStatus
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
-from urllib.parse import unquote, urlsplit
+from urllib.parse import unquote, urlencode, urlsplit
 
 ROOT = Path(__file__).resolve().parent.parent
 VIZ = ROOT / "viz"
@@ -65,6 +69,17 @@ BUNDLE_DIR = Path(os.environ.get("ONE_EARTH_BUNDLE_DIR", str(ROOT / "server" / "
 SECURE_COOKIES = os.environ.get("ONE_EARTH_SECURE_COOKIES", "") in ("1", "true", "yes")
 SIGNUP_OPEN = os.environ.get("ONE_EARTH_SIGNUP", "open").lower() != "off"
 TRUST_PROXY = os.environ.get("ONE_EARTH_TRUST_PROXY", "") in ("1", "true", "yes")
+STRIPE_WEBHOOK_SECRET = os.environ.get("ONE_EARTH_STRIPE_WEBHOOK_SECRET", "").strip()
+STRIPE_LINKS = {
+    "once": os.environ.get(
+        "ONE_EARTH_STRIPE_ONE_TIME_LINK",
+        "https://donate.stripe.com/3cIdRa5s9gE068x2A16kg08",
+    ).strip(),
+    "monthly": os.environ.get(
+        "ONE_EARTH_STRIPE_MONTHLY_LINK",
+        "https://donate.stripe.com/bJe8wQcUBfzWbsR6Qh6kg09",
+    ).strip(),
+}
 
 ROLES = ("member", "donor", "admin")
 SESSION_DAYS = 30
@@ -165,6 +180,31 @@ CREATE TABLE IF NOT EXISTS downloads (
   bundle TEXT NOT NULL,
   at TEXT NOT NULL
 );
+CREATE TABLE IF NOT EXISTS support_checkout_refs (
+  reference TEXT PRIMARY KEY,
+  user_id INTEGER NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+  kind TEXT NOT NULL CHECK (kind IN ('once', 'monthly')),
+  created TEXT NOT NULL,
+  completed TEXT,
+  stripe_session_id TEXT
+);
+CREATE INDEX IF NOT EXISTS support_checkout_refs_user ON support_checkout_refs(user_id);
+CREATE TABLE IF NOT EXISTS stripe_events (
+  event_id TEXT PRIMARY KEY,
+  event_type TEXT NOT NULL,
+  received TEXT NOT NULL
+);
+CREATE TABLE IF NOT EXISTS support_payments (
+  event_id TEXT PRIMARY KEY REFERENCES stripe_events(event_id),
+  user_id INTEGER NOT NULL REFERENCES users(id),
+  reference TEXT NOT NULL REFERENCES support_checkout_refs(reference),
+  kind TEXT NOT NULL,
+  stripe_session_id TEXT NOT NULL,
+  amount_total INTEGER,
+  currency TEXT,
+  paid_at TEXT NOT NULL
+);
+CREATE INDEX IF NOT EXISTS support_payments_user ON support_payments(user_id);
 """
 
 
@@ -220,6 +260,100 @@ def create_user(conn, email, name, password, role="member"):
          iso(now()) if role == "donor" else None),
     )
     return conn.execute("SELECT * FROM users WHERE email = ?", (email,)).fetchone()
+
+
+# ---------------------------------------------------------------------------
+# Stripe support: signed, single-use references connect a hosted Payment Link
+# checkout to the account that started it. No Stripe secret API key is needed;
+# the endpoint secret verifies the raw webhook body before any role changes.
+# ---------------------------------------------------------------------------
+STRIPE_TOLERANCE_SECONDS = 5 * 60
+
+
+def stripe_signature_ok(raw, header, secret, at=None):
+    """Verify Stripe's t=...,v1=... signature without a third-party SDK."""
+    if not raw or not header or not secret:
+        return False
+    fields = {}
+    for item in header.split(","):
+        if "=" not in item:
+            continue
+        key, value = item.strip().split("=", 1)
+        fields.setdefault(key, []).append(value)
+    try:
+        timestamp = int(fields.get("t", [""])[0])
+    except (TypeError, ValueError):
+        return False
+    current = int(time.time() if at is None else at)
+    if abs(current - timestamp) > STRIPE_TOLERANCE_SECONDS:
+        return False
+    expected = hmac.new(
+        secret.encode("utf-8"), str(timestamp).encode("ascii") + b"." + raw, hashlib.sha256
+    ).hexdigest()
+    return any(hmac.compare_digest(expected, signature) for signature in fields.get("v1", []))
+
+
+def apply_stripe_event(conn, event):
+    """Idempotently turn a paid, account-bound Checkout Session into support."""
+    event_id = str(event.get("id") or "")
+    event_type = str(event.get("type") or "")
+    if not event_id or not event_type:
+        raise ValueError("Stripe event is missing an id or type")
+    if conn.execute("SELECT 1 FROM stripe_events WHERE event_id = ?", (event_id,)).fetchone():
+        return {"received": True, "duplicate": True}
+    conn.execute(
+        "INSERT INTO stripe_events (event_id, event_type, received) VALUES (?,?,?)",
+        (event_id, event_type, iso(now())),
+    )
+
+    supported = ("checkout.session.completed", "checkout.session.async_payment_succeeded")
+    if event_type not in supported:
+        return {"received": True, "ignored": True}
+    session = (event.get("data") or {}).get("object") or {}
+    if not isinstance(session, dict):
+        raise ValueError("Stripe event has no Checkout Session")
+    # A completed event may precede a delayed payment. Its later
+    # async_payment_succeeded event will carry payment_status=paid.
+    if str(session.get("payment_status") or "") != "paid":
+        return {"received": True, "awaiting_payment": True}
+
+    reference = str(session.get("client_reference_id") or "")
+    ref = conn.execute(
+        "SELECT * FROM support_checkout_refs WHERE reference = ?", (reference,)
+    ).fetchone()
+    if ref is None:
+        return {"received": True, "unmatched": True}
+    if ref["completed"]:
+        return {"received": True, "duplicate": True}
+    expected_mode = "subscription" if ref["kind"] == "monthly" else "payment"
+    if session.get("mode") != expected_mode:
+        return {"received": True, "mode_mismatch": True}
+
+    session_id = str(session.get("id") or "")
+    if not session_id:
+        raise ValueError("Stripe Checkout Session is missing an id")
+    paid_at = iso(now())
+    conn.execute(
+        "UPDATE support_checkout_refs SET completed = ?, stripe_session_id = ? WHERE reference = ?",
+        (paid_at, session_id, reference),
+    )
+    conn.execute(
+        "INSERT INTO support_payments "
+        "(event_id, user_id, reference, kind, stripe_session_id, amount_total, currency, paid_at) "
+        "VALUES (?,?,?,?,?,?,?,?)",
+        (event_id, ref["user_id"], reference, ref["kind"], session_id,
+         session.get("amount_total"), str(session.get("currency") or "").lower() or None, paid_at),
+    )
+    note = "Stripe %s · %s" % ("monthly" if ref["kind"] == "monthly" else "one-time", session_id)
+    conn.execute(
+        "UPDATE users SET "
+        "role = CASE WHEN role = 'member' THEN 'donor' ELSE role END, "
+        "donor_since = COALESCE(donor_since, ?), "
+        "donor_note = CASE WHEN donor_note = '' THEN ? ELSE donor_note END "
+        "WHERE id = ?",
+        (paid_at, note[:500], ref["user_id"]),
+    )
+    return {"received": True, "supporter": True}
 
 
 # ---------------------------------------------------------------------------
@@ -534,7 +668,10 @@ class Handler(BaseHTTPRequestHandler):
                     self.close_connection = True
                     return self.fail(HTTPStatus.REQUEST_ENTITY_TOO_LARGE, str(e))
             if path.startswith("/api/"):
-                if method in ("POST", "PUT") and not self.csrf_ok():
+                # Stripe cannot send our browser CSRF header; this one exact
+                # endpoint authenticates the raw request with Stripe's HMAC.
+                is_stripe_webhook = path == "/api/stripe/webhook" and method == "POST"
+                if method in ("POST", "PUT") and not is_stripe_webhook and not self.csrf_ok():
                     return self.fail(HTTPStatus.FORBIDDEN, "cross-site request refused")
                 return self.api(method, path)
             if path == "/hidden.js" and method in ("GET", "HEAD"):
@@ -558,6 +695,8 @@ class Handler(BaseHTTPRequestHandler):
         head = parts[0] if parts else ""
         with db() as conn:
             user = self.current_user(conn)
+            if head == "stripe" and method == "POST" and parts[1:] == ["webhook"]:
+                return self.stripe_webhook(conn)
             if head == "me" and method in ("GET", "HEAD"):
                 return self.send_json(self.me_payload(user))
             if head == "signup" and method == "POST":
@@ -570,6 +709,8 @@ class Handler(BaseHTTPRequestHandler):
                 return self.change_password(conn, user)
             if head == "name" and method == "POST":
                 return self.change_name(conn, user)
+            if head == "support" and method == "POST" and parts[1:] == ["checkout"]:
+                return self.support_checkout(conn, user)
             if head == "materials" and method in ("GET", "HEAD"):
                 if len(parts) == 1:
                     return self.materials(user)
@@ -671,6 +812,50 @@ class Handler(BaseHTTPRequestHandler):
         conn.execute("UPDATE users SET name = ? WHERE id = ?", (name, user["id"]))
         row = conn.execute("SELECT * FROM users WHERE id = ?", (user["id"],)).fetchone()
         return self.send_json(self.me_payload(row))
+
+    # -- support -----------------------------------------------------------
+    def support_checkout(self, conn, user):
+        """Make a short-lived, single-use account reference and attach it to a
+        Stripe-hosted Payment Link. The account e-mail is locked in Checkout so
+        the receipt and the signed-in identity stay together."""
+        if user is None:
+            return self.fail(HTTPStatus.UNAUTHORIZED, "sign in before giving so we can connect it to your account")
+        if not STRIPE_WEBHOOK_SECRET:
+            return self.fail(HTTPStatus.SERVICE_UNAVAILABLE, "support confirmation is not configured yet")
+        kind = str(self.read_json().get("kind") or "")
+        link = STRIPE_LINKS.get(kind)
+        if not link:
+            return self.fail(HTTPStatus.SERVICE_UNAVAILABLE, "that support option is not available")
+        cutoff = iso(now() - timedelta(days=7))
+        conn.execute("DELETE FROM support_checkout_refs WHERE completed IS NULL AND created < ?", (cutoff,))
+        reference = "oe_" + secrets.token_urlsafe(24)
+        conn.execute(
+            "INSERT INTO support_checkout_refs (reference, user_id, kind, created) VALUES (?,?,?,?)",
+            (reference, user["id"], kind, iso(now())),
+        )
+        query = urlencode({
+            "client_reference_id": reference,
+            "locked_prefilled_email": user["email"],
+        })
+        return self.send_json({"url": link + ("&" if "?" in link else "?") + query})
+
+    def stripe_webhook(self, conn):
+        if not STRIPE_WEBHOOK_SECRET:
+            return self.fail(HTTPStatus.SERVICE_UNAVAILABLE, "Stripe webhook is not configured")
+        raw = self.read_body()
+        if not stripe_signature_ok(raw, self.headers.get("Stripe-Signature", ""), STRIPE_WEBHOOK_SECRET):
+            return self.fail(HTTPStatus.BAD_REQUEST, "invalid Stripe signature")
+        try:
+            event = json.loads(raw.decode("utf-8"))
+        except (UnicodeDecodeError, json.JSONDecodeError):
+            return self.fail(HTTPStatus.BAD_REQUEST, "invalid Stripe event")
+        if not isinstance(event, dict):
+            return self.fail(HTTPStatus.BAD_REQUEST, "invalid Stripe event")
+        result = apply_stripe_event(conn, event)
+        if result.get("supporter"):
+            session = ((event.get("data") or {}).get("object") or {})
+            self.log_message("Stripe support connected: %s", session.get("id", "unknown session"))
+        return self.send_json(result)
 
     # -- materials ---------------------------------------------------------
     def materials(self, user):

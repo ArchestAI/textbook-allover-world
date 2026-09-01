@@ -21,8 +21,14 @@
   .giving-card .label { color: var(--gold); font-size: 12px; letter-spacing: .14em; text-transform: uppercase; }
   .giving-card h3 { margin-top: 6px; font-size: 20px; font-weight: 400; }
   .giving-card p { min-height: 70px; margin-top: 8px; color: var(--ink-dim); font-size: 13.5px; }
-  .giving-card button { width: 100%; min-height: 43px; margin-top: 16px; border: 1px solid var(--line); border-radius: 999px; color: var(--ink-faint); background: transparent; cursor: not-allowed; }
+  .giving-card button { width: 100%; min-height: 43px; margin-top: 16px; padding: 8px 14px; border: 1px solid var(--gold); border-radius: 999px; color: #171512; background: var(--gold); font: 14px var(--serif); cursor: pointer; }
+  .giving-card button:hover { background: #ddbd7e; }
+  .giving-card button:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+  .giving-card button[disabled] { opacity: .55; cursor: wait; }
+  .giving-card.institutional button { border-color: var(--line); color: var(--ink-faint); background: transparent; cursor: not-allowed; }
+  .giving-card .price { min-height: 20px; margin-top: 14px; color: var(--gold); font-size: 13px; }
   .channel-note { margin-top: 17px; color: var(--ink-faint); font-size: 12.5px; text-align: center; }
+  .channel-note.error { color: var(--condemn); }
   .support-section { padding: 66px 0; border-bottom: 1px solid var(--line); }
   .support-section > p { max-width: 720px; margin-top: 10px; color: var(--ink-dim); }
   .impact-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-top: 25px; }
@@ -89,19 +95,75 @@
 <script>
 (function () {
   var t = OneEarth.t, e = OneEarth.esc;
+  var PAYMENT_LINKS = {
+    once: 'https://donate.stripe.com/3cIdRa5s9gE068x2A16kg08',
+    monthly: 'https://donate.stripe.com/bJe8wQcUBfzWbsR6Qh6kg09'
+  };
+  var ME;
   document.title = t('One Earth — support the project');
   document.getElementById('support-kicker').textContent = t('Support One Earth');
   document.getElementById('support-title').textContent = t('Across borders, every voice brings us closer.');
   document.getElementById('support-lead').textContent = t('One Earth belongs to no nation and answers to no commercial interest. Your support gives us the time to trace each claim to its source, carry voices carefully across languages, and keep this collection open to everyone.');
   document.getElementById('give-title').textContent = t("Choose how you'd like to help");
-  document.getElementById('give-copy').textContent = t("We're preparing a secure way to give from anywhere in the world. No payment is taken on this page yet.");
+  document.getElementById('give-copy').textContent = t('Secure checkout is handled by Stripe. Sign in first and a confirmed donation will automatically unlock the supporter materials on that account.');
   var giving = [
-    ['One time', 'Give the work a push', 'Fund a round of source checking, translation review, or site care.'],
-    ['Monthly', 'Keep the archive growing', 'Give steady support to verification, hosting, and careful expansion.'],
-    ['Institutional', 'Build with us', 'For schools, libraries, foundations, and research communities that share the mission.']
+    ['once', 'One time', 'Give the work a push', 'Fund a round of source checking, translation review, or site care.', '$5 suggested · $1 minimum'],
+    ['monthly', 'Monthly', 'Keep the archive growing', 'Give steady support to verification, hosting, and careful expansion.', '$1 each month'],
+    ['', 'Institutional', 'Build with us', 'For schools, libraries, foundations, and research communities that share the mission.', 'A direct channel is coming next']
   ];
-  document.getElementById('giving-grid').innerHTML = giving.map(function (x) { return '<article class="giving-card"><div class="label">' + e(t(x[0])) + '</div><h3>' + e(t(x[1])) + '</h3><p>' + e(t(x[2])) + '</p><button type="button" disabled>' + e(t('Giving opens soon')) + '</button></article>'; }).join('');
-  document.getElementById('channel-note').textContent = t('Until giving opens, we never ask for or store payment details.');
+  function actionLabel(kind) {
+    if (!kind) return t('Contact channel soon');
+    if (ME && ME.user) return kind === 'once' ? t('Give once with this account') : t('Give monthly with this account');
+    if (ME === null) return kind === 'once' ? t('Give once securely') : t('Give monthly securely');
+    return t('Sign in to give');
+  }
+  function renderGiving() {
+    document.getElementById('giving-grid').innerHTML = giving.map(function (x) {
+      var disabled = !x[0], waiting = x[0] && typeof ME === 'undefined';
+      return '<article class="giving-card' + (disabled ? ' institutional' : '') + '"><div class="label">' + e(t(x[1])) + '</div><h3>' + e(t(x[2])) + '</h3><p>' + e(t(x[3])) + '</p><div class="price">' + e(t(x[4])) + '</div><button type="button"' + (x[0] ? ' data-give="' + x[0] + '"' : '') + (disabled || waiting ? ' disabled' : '') + '>' + e(actionLabel(x[0])) + '</button></article>';
+    }).join('');
+    document.querySelectorAll('[data-give]').forEach(function (button) {
+      button.addEventListener('click', function () { beginCheckout(button.getAttribute('data-give'), button); });
+    });
+  }
+  function setChannel(message, error) {
+    var note = document.getElementById('channel-note');
+    note.textContent = message;
+    note.className = 'channel-note' + (error ? ' error' : '');
+  }
+  function beginCheckout(kind, button) {
+    if (!PAYMENT_LINKS[kind]) return;
+    if (typeof ME === 'undefined') return;
+    if (ME === null) {
+      location.assign(PAYMENT_LINKS[kind]);
+      return;
+    }
+    if (!ME.user) {
+      location.assign('account.html?next=' + encodeURIComponent('support.html?checkout=' + kind));
+      return;
+    }
+    if (button) { button.disabled = true; button.textContent = t('Opening secure checkout…'); }
+    setChannel(t('Connecting this donation to {email}…', { email: ME.user.email }));
+    OneEarth.api('api/support/checkout', { kind: kind }).then(function (res) {
+      if (!res || !res.url) throw new Error(t('Stripe checkout is not available right now.'));
+      location.assign(res.url);
+    }).catch(function (err) {
+      if (button) { button.disabled = false; button.textContent = actionLabel(kind); }
+      setChannel(err.message, true);
+    });
+  }
+  renderGiving();
+  setChannel(t('Your card details go directly to Stripe. One Earth stores only the account link and the confirmed payment record.'));
+  OneEarth.me().then(function (m) {
+    ME = m;
+    renderGiving();
+    if (m && m.user) setChannel(t('Signed in as {email}. A confirmed donation will be joined to this account.', { email: m.user.email }));
+    var kind = new URLSearchParams(location.search).get('checkout');
+    if (m && m.user && PAYMENT_LINKS[kind]) {
+      history.replaceState(null, '', 'support.html');
+      beginCheckout(kind, document.querySelector('[data-give="' + kind + '"]'));
+    }
+  });
 
   document.getElementById('perk-title').textContent = t('What comes back to you');
   document.getElementById('perk-copy').textContent = t('Two things, and both are yours the moment a donation is confirmed.');
@@ -121,9 +183,9 @@
   document.getElementById('impact-grid').innerHTML = impacts.map(function (x) { return '<article class="impact-card"><h3>' + e(t(x[0])) + '</h3><p>' + e(t(x[1])) + '</p></article>'; }).join('');
 
   document.getElementById('trust-title').textContent = t('Trust and transparency');
-  document.getElementById('trust-copy').textContent = t("Before the first donation is accepted, we'll publish who receives the funds, which currencies and fees apply, our refund and privacy terms, and a clear account of how the money is used.");
+  document.getElementById('trust-copy').textContent = t('Payments are received by Archest, LLC in USD and processed by Stripe. The amount and recurrence are shown again before you pay.');
   document.getElementById('trust-grid').innerHTML =
-    '<article class="trust-card"><h3>' + e(t('Independent by design')) + '</h3><p>' + e(t('The project is working toward open source. All site content is for non-commercial use only and must not be used for commercial activities.')) + '</p></article>' +
+    '<article class="trust-card"><h3>' + e(t('Payment privacy')) + '</h3><p>' + e(t('Stripe handles the payment details. One Earth records the linked account, Checkout session, support type, amount, currency, and confirmation time — never the card number.')) + ' <a href="privacy.html">' + e(t('privacy')) + ' →</a></p></article>' +
     '<article class="trust-card"><h3>' + e(t('Gratitude, never influence')) + '</h3><p>' + e(t("Supporters can be thanked by name, organization, or anonymously. A donation will never buy a say in editorial or research decisions.")) + '</p></article>';
 
   document.getElementById('thanks-title').textContent = t('A place to say thank you');

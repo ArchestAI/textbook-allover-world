@@ -20,7 +20,7 @@ and `viz/hidden.js` is served as a file.
 | role | how it is granted | rights |
 | --- | --- | --- |
 | member | self-service sign-up | profile, change password |
-| donor (shown as *supporter*) | an administrator, once a donation is confirmed (`account.html` → Accounts, or `set-role`) | download the material bundles |
+| donor (shown as *supporter*) | a paid, account-linked Stripe Checkout webhook; an administrator can still grant it manually (`account.html` → Accounts, or `set-role`) | download the material bundles |
 | admin | `create-admin` on the command line, or another administrator | everything, plus user management and one-click publishing of the hide list from the admin bar |
 
 ## The material bundles
@@ -53,7 +53,10 @@ Environment: `ONE_EARTH_DB` (default `server/oneearth.db`),
 `ONE_EARTH_BUNDLE_DIR` (default `server/bundles`),
 `ONE_EARTH_SECURE_COOKIES=1` behind https (always, in production),
 `ONE_EARTH_TRUST_PROXY=1` behind nginx (client address from `X-Forwarded-For`),
-`ONE_EARTH_SIGNUP=off` to close sign-up.
+`ONE_EARTH_SIGNUP=off` to close sign-up,
+`ONE_EARTH_STRIPE_WEBHOOK_SECRET=whsec_…` to confirm Stripe events. The public
+Payment Link URLs have live defaults; they can be replaced with
+`ONE_EARTH_STRIPE_ONE_TIME_LINK` and `ONE_EARTH_STRIPE_MONTHLY_LINK`.
 
 Local development, serving the pages too:
 
@@ -118,6 +121,7 @@ Environment=ONE_EARTH_SECURE_COOKIES=1
 Environment=ONE_EARTH_TRUST_PROXY=1
 Environment=ONE_EARTH_DB=/srv/one-earth-private/oneearth.db
 Environment=ONE_EARTH_BUNDLE_DIR=/srv/one-earth-private/bundles
+Environment=ONE_EARTH_STRIPE_WEBHOOK_SECRET=whsec_replace_me
 # pre-build the zips (a no-op when nothing changed) so no supporter's first
 # click waits on the build
 ExecStartPre=/usr/bin/python3 /srv/one-earth/server/oneearth_server.py build-bundles
@@ -144,6 +148,8 @@ All replies are JSON. State-changing calls need the `X-One-Earth: 1` header
 | `POST /api/logout` | signed in | — |
 | `POST /api/password` | signed in | `{current, new}` — ends every other session |
 | `POST /api/name` | signed in | `{name}` — the name the acknowledgments page thanks a supporter by (≤ 80 characters) |
+| `POST /api/support/checkout` | signed in | `{kind: "once" | "monthly"}` → the Stripe Payment Link with a single-use account reference and locked e-mail |
+| `POST /api/stripe/webhook` | Stripe | raw signed Stripe event; no browser CSRF header (Stripe HMAC is required) |
 | `GET /api/materials` | anyone | the bundle list; `allowed` says whether this account may download |
 | `GET /api/materials/<name>.zip` | donor, admin | the zip (logged) |
 | `GET /api/admin/users` | admin | every account |
@@ -165,6 +171,37 @@ curl -b jar -H 'X-One-Earth: 1' -H 'Content-Type: application/json' -d '{"name":
 Passwords: PBKDF2-HMAC-SHA256, 600 000 rounds, 16-byte salt per user. Sessions: 32-byte
 random token in an `HttpOnly; SameSite=Lax` cookie, SHA-256 stored, 30 days,
 renewed on use.
+
+## Stripe account linking
+
+The support page never handles card details. A signed-in visitor asks the
+server to start checkout; the server stores a random, single-use reference and
+adds it plus the account's locked e-mail to the hosted Payment Link. Stripe
+returns that reference in its signed Checkout Session webhook. A successful
+payment changes `member` to `donor`, records the Stripe session and opens the
+downloads. E-mail addresses and user IDs are never placed in the reference.
+
+In Stripe Workbench, create a live webhook destination:
+
+- URL: `https://tellings.archest.io/api/stripe/webhook`
+- Events: `checkout.session.completed` and
+  `checkout.session.async_payment_succeeded`
+- Put its signing secret in the accounts service as
+  `ONE_EARTH_STRIPE_WEBHOOK_SECRET`; never commit it.
+
+Set both Payment Links' post-payment redirect to
+`https://tellings.archest.io/account.html?support=thanks`. The account page
+polls briefly while the webhook arrives, then shows the newly opened bundles.
+No Stripe API secret key or Stripe SDK is needed for this design. Signature
+verification uses the unmodified request body, supports key rotation's multiple
+`v1` signatures, rejects events outside Stripe's five-minute replay window and
+processes event IDs idempotently.
+
+Run the support tests with:
+
+```sh
+python3 -m unittest discover -s server -p 'test_*.py'
+```
 
 ## Live deployment — tellings.archest.io
 
@@ -234,7 +271,9 @@ one ControlMaster connection for the whole deploy.
 - The container runs `build-bundles`, then `serve --host 0.0.0.0 --port 8788
   --no-static`, with `ONE_EARTH_SECURE_COOKIES=1` and `ONE_EARTH_TRUST_PROXY=1`
   (the gateway puts the client address first in `X-Forwarded-For`, which is the
-  entry the login limiter keys on).
+  entry the login limiter keys on). Its private environment also supplies
+  `ONE_EARTH_STRIPE_WEBHOOK_SECRET`; keep that value outside the app tree and
+  its archives.
 
 Ship the app tree from a clean checkout — tracked files only, so nothing
 gitignored can land on the server — then restart the service so the bundles
