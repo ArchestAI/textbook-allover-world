@@ -303,3 +303,48 @@ jump host (`AllowTcpForwarding no`). A ControlPath under the long scratch
 directory exceeds the socket-path limit (104 bytes), and in zsh the options
 must live in an array (`"${CM[@]}"`) — an unquoted `$CM` is passed as one
 argument and every attempt fails with "keyword controlmaster extra arguments".
+
+### Backups
+
+The database holds e-mails, salted password hashes, session hashes, the
+download log and the published hide list; nothing else in the deployment is
+irreplaceable (the site and the app tree come from git). Two routines cover it.
+
+**On the VPS — a nightly snapshot.** `server/backup_db.py` (stdlib only; the
+host's python3 runs it against the bind-mounted file) copies the live database
+with SQLite's online backup API — consistent even mid-transaction, which a
+plain `cp` of a WAL database is not — checks the copy's integrity, gzips it and
+rotates: everything younger than 60 days stays, so does the first snapshot of
+each month for 400 days, and never fewer than the 14 newest. The `cc` crontab
+runs it at 03:10 UTC and logs one line per run to
+`~/tellings-site/backups/db-backup.log`:
+
+```
+10 3 * * * /usr/bin/python3 /home/cc/tellings-site/app/server/backup_db.py --db /home/cc/tellings-site/private/oneearth.db --dir /home/cc/tellings-site/private/backups >> /home/cc/tellings-site/backups/db-backup.log 2>&1
+```
+
+The snapshots sit beside the database in `~/tellings-site/private/backups/`
+(directory 700, files 600). Run the same command by hand before any risky
+change to the database.
+
+**Off the VPS — a daily pull to the owner's Mac.** `server/pull_backups.sh`
+rsyncs that directory to `~/Backups/tellings-db/` (outside every repository)
+and warns — a log line plus a macOS notification — when the newest snapshot is
+more than two days old, which means the cron job has stopped. launchd runs it
+daily at 13:20 JST (`~/Library/LaunchAgents/com.archest.tellings-db-backup.plist`,
+log in `~/Backups/tellings-db/pull.log`);
+`launchctl kickstart -k gui/$(id -u)/com.archest.tellings-db-backup` runs it now.
+
+**Restore.** Check the snapshot, put it in place with the service stopped, start
+the service again:
+
+```sh
+python3 server/backup_db.py --verify ~/Backups/tellings-db/oneearth-20260901T031000Z.db.gz   # integrity + row counts
+gunzip -c ~/Backups/tellings-db/oneearth-20260901T031000Z.db.gz | ssh wh-deploy 'cat > ~/tellings-site/private/oneearth.db.restore'
+ssh wh-deploy 'cd ~/tellings-site && docker compose stop tellings-accounts \
+  && cd private && mv oneearth.db oneearth.db.bad && rm -f oneearth.db-wal oneearth.db-shm \
+  && mv oneearth.db.restore oneearth.db && cd .. && docker compose start tellings-accounts'
+```
+
+Sessions from before the snapshot are gone (everyone signs in again); accounts,
+roles, the download log and the hide list are as of the snapshot's stamp.
