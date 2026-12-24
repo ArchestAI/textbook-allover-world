@@ -77,10 +77,16 @@ button { font-family: var(--serif); }
 .sn-lang:hover, .sn-lang:focus-visible { color: var(--ink); outline: none; }
 .sn-lang option { color: var(--ink); background: var(--bg-soft); }
 @media (max-width: 640px) {
-  .sn-in { padding: 6px 14px 8px; }
+  .sn-in { padding: 4px 14px; gap: 0 8px; }
+  .sn-links {
+    order: 3; width: 100%; flex-wrap: nowrap; overflow-x: auto;
+    scrollbar-width: thin; -webkit-overflow-scrolling: touch;
+  }
+  .sn-link { flex: none; white-space: nowrap; }
   .sn-link { padding: 2px 8px; letter-spacing: .12em; }
-  .sn-langs { margin-left: 0; }
-  .sn-lang { min-height: 34px; }
+  .sn-langs { margin-left: auto; }
+  .sn-lang { min-height: 40px; }
+  .site-foot .sf-links { flex-wrap: wrap; }
 }
 
 /* ---------- shared footer ---------- */

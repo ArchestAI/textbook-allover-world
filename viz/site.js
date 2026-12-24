@@ -665,6 +665,11 @@ window.OneEarth = (function () {
         langPicker('sn-langs', 'sn-lang', t('Language')) +
         '<a class="sn-account" href="account.html"' + (current === 'account' ? ' aria-current="page"' : ' hidden') + '>' +
         esc(t('account')) + '</a></div>';
+      var links = nav.querySelector('.sn-links');
+      var active = links.querySelector('[aria-current]');
+      if (active && links.scrollWidth > links.clientWidth) {
+        links.scrollLeft = active.offsetLeft - links.offsetLeft - (links.clientWidth - active.offsetWidth) / 2;
+      }
       me().then(function (m) {
         var link = nav.querySelector('.sn-account');
         if (!link) return;
@@ -762,10 +767,10 @@ window.OneEarth = (function () {
   function loadWorld() {
     if (window.WORLD) return Promise.resolve(applyHiddenWorld(window.WORLD));
     if (!worldPromise) {
-      worldPromise = getJSON('data/skeleton.json', true).then(function (sk) {
-        if (!sk) return loadLegacy();
-        sk.chunked = true;
-        return overlayFor('skeleton.json').then(function (ov) { return applyOverlay(sk, ov); });
+      worldPromise = Promise.all([getJSON('data/skeleton.json', true), overlayFor('skeleton.json')]).then(function (pair) {
+        if (!pair[0]) return loadLegacy();
+        pair[0].chunked = true;
+        return applyOverlay(pair[0], pair[1]);
       }).then(function (d) {
         window.WORLD = liftLaneColors(applyHiddenWorld(d));
         return window.WORLD;
@@ -851,6 +856,9 @@ window.OneEarth = (function () {
   var quizPromise = null;
   function quizPool() {
     if (quizPromise) return quizPromise;
+    // Download the questions alongside the timeline data on the quiz page.
+    var chunks = Promise.all([getJSON('data/quiz.json'), overlayFor('quiz.json')]);
+    chunks.catch(function () {}); // Older single-file builds never consume these.
     quizPromise = loadWorld().then(function (W) {
       var H = hiddenState();
       if (!W.chunked) {
@@ -860,7 +868,7 @@ window.OneEarth = (function () {
           return { id: e.id, country: e.country, text: txt, themes: e.themes, title: e.title.en, src: (e.source || {}).title || '' };
         }).filter(Boolean);
       }
-      return Promise.all([getJSON('data/quiz.json'), overlayFor('quiz.json')]).then(function (pair) {
+      return chunks.then(function (pair) {
         var pool = pair[0] || [], ov = pair[1] || {};
         pool.forEach(function (p) { if (ov[p.id]) p.text = ov[p.id]; });
         return pool.filter(function (p) { return !(H.active && H.eventSet[p.id]); });
@@ -888,7 +896,8 @@ window.OneEarth = (function () {
       '</div>';
     if (host) host.appendChild(wait);
     return loadWorld()
-      .then(function (D) { wait.remove(); return init(D); })
+      .then(function (D) { return init(D); })
+      .then(function () { wait.remove(); })
       .catch(function (err) {
         console.warn('One Earth: the corpus failed to load —', err);
         wait.className = 'data-err';
