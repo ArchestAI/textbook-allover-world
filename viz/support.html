@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>One Earth — support the project</title>
-<meta name="description" content="Support One Earth's source verification, translation, maintenance, and path toward open source.">
+<meta name="description" content="Help One Earth check sources, review translations and keep its open-source project running.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="site.css">
 <style>
@@ -169,9 +169,9 @@
   document.getElementById('perk-title').textContent = t('What comes back to you');
   document.getElementById('perk-copy').textContent = t('Two things, and both are yours the moment a donation is confirmed.');
   document.getElementById('perk-grid').innerHTML =
-    '<article class="perk-card"><h3>' + e(t('Everything analysed, yours to download')) + '</h3><p>' + e(t('Supporters download every material bundle from their account page: the verified dataset, the mined layers — figures, places, stances — and the site data. The whole analysis, in open CC BY 4.0 records. Never the textbooks themselves: they remain their publishers\'.')) + '</p></article>' +
+    '<article class="perk-card"><h3>' + e(t('Everything analysed, yours to download')) + '</h3><p>' + e(t('Your account brings together three ready-to-download bundles with our dataset, analyses and site data. Textbook excerpts keep their original credits. The books themselves stay with their publishers.')) + '</p></article>' +
     '<article class="perk-card"><h3>' + e(t('Your name, the way you want it')) + '</h3><p>' + e(t('Supporters are thanked on the acknowledgments page by the name they choose — a personal name, a classroom, an organization, a short dedication, or anonymously. You set it on your account page and can change it at any time.')) + '</p></article>';
-  document.getElementById('perk-note').textContent = t('Rather not give? The site stays free for everyone, and the same analysed material will be free to download from the project\'s GitHub page once the copyright questions are settled.');
+  document.getElementById('perk-note').innerHTML = OneEarth.publicAccess();
 
   document.getElementById('impact-title').textContent = t('What your support makes possible');
   document.getElementById('impact-copy').textContent = t('Every contribution strengthens the public-interest work behind the collection.');
@@ -179,7 +179,7 @@
     ['Source verification', 'Check every quotation, edition, page locator, and link against the book itself.'],
     ['Translation review', 'Carry meaning across languages without letting the original words disappear.'],
     ['Public access', 'Keep the site fast, accessible, and available for the long term.'],
-    ['Open-source preparation', 'Document the data and code so others can inspect, learn from, and responsibly contribute.']
+    ['Open-source maintenance', 'Document the data and code so others can inspect, learn from, and responsibly contribute.']
   ];
   document.getElementById('impact-grid').innerHTML = impacts.map(function (x) { return '<article class="impact-card"><h3>' + e(t(x[0])) + '</h3><p>' + e(t(x[1])) + '</p></article>'; }).join('');
 
@@ -199,7 +199,7 @@
     el.textContent = t('With thanks to {names}', { names: shown.join(' · ') }) + (rest > 0 ? ' ' + t('and {n} more', { n: OneEarth.nf(rest) }) : '');
     el.hidden = false;
   }).catch(function () {});
-  OneEarth.chrome('support', e(t('Independent. Non-commercial. Opening the work, one step at a time.')));
+  OneEarth.chrome('support', e(t('Thank you for keeping One Earth open to everyone.')));
 })();
 </script>
 </body>

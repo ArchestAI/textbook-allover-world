@@ -285,8 +285,8 @@
       (f.downloads ? '' :
         '<div class="note-box">' + esc(T('Supporters download everything the project has analysed and are thanked on the acknowledgments page by the name they choose. Give through the support page while signed in; Stripe confirmation opens downloads on this account automatically.')) +
         ' <a href="support.html">' + esc(T('Support this work')) + ' →</a>' +
-        '<p style="margin-top:10px">' + esc(T('Rather not give? The same material will be free to download from the project\'s GitHub page once the copyright questions are settled — the site itself stays free for everyone.')) + '</p></div>') +
-      '<p class="excluded">' + esc(T('Not included, anywhere, ever: textbook scans, PDFs or full text. The bundles carry the project\'s own records and registries, licensed CC BY 4.0, with short cited quotations that remain their publishers\'.')) + '</p>' +
+        '<p style="margin-top:10px">' + OneEarth.publicAccess() + '</p></div>') +
+      '<p class="excluded">' + esc(T('The bundles include our curated data under CC BY 4.0 and short, credited excerpts. Rights in those excerpts stay with their holders. We do not distribute the books or scans.')) + '</p>' +
       '</section>';
 
     var KINDS = [['name', T('Your name')], ['classroom', T('A classroom')], ['organization', T('An organization')], ['anonymous', T('Anonymous')]];

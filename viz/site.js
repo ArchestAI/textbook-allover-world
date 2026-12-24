@@ -8,6 +8,7 @@
 window.OneEarth = (function () {
   'use strict';
 
+  var REPOSITORY = 'https://github.com/ArchestAI/textbook-allover-world';
   var PAGES = [
     ['index.html', 'timeline'],
     ['tellings.html', 'tellings'],
@@ -474,6 +475,16 @@ window.OneEarth = (function () {
       }).join('') + '</figure>';
   }
 
+  function projectLinks() {
+    return '<a href="' + REPOSITORY + '">' + esc(t('Open source on GitHub')) + '</a>' +
+      ' · <a href="about.html#open-source" data-guide="close">' + esc(t('Textbook rights and reuse')) + '</a>';
+  }
+
+  function publicAccess() {
+    return esc(t('Everyone can read the site and explore our code and data for free.')) +
+      ' <a href="' + REPOSITORY + '">' + esc(t('View on GitHub')) + ' →</a>';
+  }
+
   function guideSteps() {
     var C = window.WORLD_CORE;
     var countLine = C ? t('{e} verified events · {q} textbook quotations · {c} countries · {t} shared threads', {
@@ -493,7 +504,7 @@ window.OneEarth = (function () {
           '</ul></article>' +
           '<aside class="guide-notice"><div class="gn-label">' + esc(t('Reference only')) + '</div><p>' +
             esc(t('This site is an invitation to compare, not an academic authority. For scholarly research, independently verify every fact, quotation, translation, locator, and interpretation against the cited edition and primary or scholarly sources.')) +
-          '</p><p class="guide-license">' + esc(t('This project is working toward open source. All content is for non-commercial use only and must not be used for commercial activities.')) + '</p></aside>' +
+          '</p><p class="guide-license">' + projectLinks() + '<br>' + esc(t('Rights in quoted passages remain with their respective holders.')) + '</p></aside>' +
         '</div>' +
         '<div class="guide-values"><h3>' + esc(t('What we hold in common')) + '</h3><div class="gv-grid">' +
           '<p><i></i>' + esc(t("Differences are data. No country's telling is silently corrected.")) + '</p>' +
@@ -711,7 +722,7 @@ window.OneEarth = (function () {
     if (foot) {
       foot.innerHTML = '<div class="sf-mark">' + esc(t('No one country · One earth')) + '</div>' +
         (footLine ? '<div class="sf-line">' + footLine + '</div>' : '') +
-        '<div class="sf-notice">' + esc(t('Working toward open source · Non-commercial use only')) + '</div>' +
+        '<div class="sf-notice">' + projectLinks() + '</div>' +
         '<nav class="sf-links" aria-label="' + esc(t('Project links')) + '">' +
         '<a href="about.html">' + esc(t('about')) + '</a><span aria-hidden="true">·</span>' +
         '<a href="support.html">' + esc(t('support')) + '</a><span aria-hidden="true">·</span>' +
@@ -719,7 +730,7 @@ window.OneEarth = (function () {
         '<a href="account.html#appearance">' + esc(t('settings')) + '</a><span aria-hidden="true">·</span>' +
         '<a href="privacy.html">' + esc(t('privacy')) + '</a></nav>';
     }
-    initGuide(true);
+    initGuide(!(current === 'about' && location.hash === '#open-source'));
   }
 
   /* ---------- the corpus, in tiers (viz/tools/build_chunks.py) ----------
@@ -908,7 +919,7 @@ window.OneEarth = (function () {
     detail: detail, prefetch: prefetch, layer: layer, quizPool: quizPool,
     t: t, nf: nf, fmtYear: fmtYear, lang: LANG, locale: LOCALE,
     getTheme: getTheme, setTheme: setTheme,
-    openGuide: openGuide,
+    openGuide: openGuide, repository: REPOSITORY, publicAccess: publicAccess,
     hidden: hiddenState, isAdmin: isAdmin, keysOf: keysOf, api: api, me: me,
     storageKeys: { draft: DRAFT_KEY, reveal: REVEAL_KEY, session: SESSION_KEY },
     themeName: themeName, subjectName: subjectName, valueName: valueName,

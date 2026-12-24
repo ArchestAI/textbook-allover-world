@@ -32,7 +32,12 @@
   .research-note.caution { background: rgba(201, 168, 106, .055); border-color: rgba(201, 168, 106, .36); }
   .research-note h3 { color: var(--gold); font-size: 15px; font-weight: 400; }
   .research-note p { margin-top: 10px; color: var(--ink-dim); font-size: 14px; }
-  .project-notice { margin-top: 20px; padding-top: 17px; border-top: 1px solid var(--line); color: var(--ink); font-size: 14px; }
+  .rights-copy { max-width: 700px; line-height: 1.75; color: var(--ink-dim); }
+  .rights-copy h3 { margin: 28px 0 8px; font-weight: 400; font-size: 21px; color: var(--ink); }
+  .rights-copy p + p { margin-top: 14px; }
+  .rights-links { display: flex; flex-wrap: wrap; gap: 6px 22px; margin-top: 14px; }
+  .rights-copy a { text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 1px; }
+  .rights-copy a:hover { color: var(--ink); }
   .about-actions { display: flex; flex-wrap: wrap; gap: 12px; padding: 64px 0 18px; }
   .about-actions a, .about-actions button { min-height: 44px; padding: 10px 20px; border: 1px solid var(--line); border-radius: 999px; background: none; color: var(--ink-dim); cursor: pointer; font-size: 14px; }
   .about-actions .primary { color: #171512; background: var(--gold); border-color: var(--gold); }
@@ -71,6 +76,22 @@
   <section class="about-section">
     <h2 id="source-title"></h2>
     <div class="research-grid" id="research-grid"></div>
+  </section>
+  <section class="about-section" id="open-source" aria-labelledby="open-title">
+    <h2 id="open-title"></h2>
+    <div class="rights-copy">
+      <p id="open-copy"></p>
+      <div class="rights-links">
+        <a id="repo-link"></a>
+        <a id="code-link"></a>
+        <a id="data-link"></a>
+      </div>
+      <h3 id="rights-title"></h3>
+      <p id="rights-credit"></p>
+      <p id="rights-reuse"></p>
+      <p id="rights-contact"></p>
+      <div class="rights-links"><a id="review-link"></a></div>
+    </div>
   </section>
   <div class="about-actions">
     <button class="primary" id="tour-button" type="button"></button>
@@ -116,8 +137,24 @@
 
   document.getElementById('source-title').textContent = t('Data and responsibility');
   document.getElementById('research-grid').innerHTML =
-    '<article class="research-note"><h3>' + e(t('What the collection includes')) + '</h3><p>' + e(t('The collection brings together event records, short textbook quotations, translations, bibliographic details, source locators, and carefully labeled derived views. It does not publish textbook scans.')) + '</p><div class="project-notice">' + e(t('This project is working toward open source. All content is for non-commercial use only and must not be used for commercial activities.')) + '</div></article>' +
+    '<article class="research-note"><h3>' + e(t('What the collection includes')) + '</h3><p>' + e(t('The collection brings together event records, short textbook quotations, translations, bibliographic details, source locators, and carefully labeled derived views. It does not publish textbook scans.')) + '</p></article>' +
     '<article class="research-note caution"><h3>' + e(t('For researchers')) + '</h3><p>' + e(t('One Earth is for comparison and discovery, not a substitute for academic source work. Before citing or relying on an entry, independently verify facts, quotations, translations, locators, and interpretations against the cited edition and primary or scholarly sources.')) + '</p></article>';
+
+  function projectLink(id, path, label) {
+    var a = document.getElementById(id);
+    a.href = OneEarth.repository + path;
+    a.textContent = label;
+  }
+  document.getElementById('open-title').textContent = t('Open source');
+  document.getElementById('open-copy').textContent = t('Curious how two passages came to sit side by side? On GitHub you can explore our code, follow the sources behind each comparison and suggest a correction.');
+  projectLink('repo-link', '', t('View on GitHub') + ' ↗');
+  projectLink('code-link', '/blob/main/LICENSE', t('Code · MIT'));
+  projectLink('data-link', '/blob/main/LICENSE-DATA.md', t('Curated dataset · CC BY 4.0'));
+  document.getElementById('rights-title').textContent = t('Textbook rights and reuse');
+  document.getElementById('rights-credit').textContent = t('We’re grateful to the authors and publishers whose work makes these comparisons possible. We quote brief passages for study and discussion. Our translations and notes reflect our reading. They do not imply endorsement by the authors or publishers.');
+  document.getElementById('rights-reuse').textContent = t('Our licenses do not cover textbook excerpts. Rights remain with the respective rights holders. Before reusing a passage, please check the original source and whether you need permission.');
+  document.getElementById('rights-contact').textContent = t('If a credit needs correcting or you’d like us to review or remove a passage, please tell us the title, edition and page. We’ll look into it with care.');
+  projectLink('review-link', '/issues/new', t('Request a review on GitHub (public)') + ' ↗');
 
   document.getElementById('tour-button').textContent = t('Open the guided tour');
   document.getElementById('tour-button').addEventListener('click', function () { OneEarth.openGuide(0); });
