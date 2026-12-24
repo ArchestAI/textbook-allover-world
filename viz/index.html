@@ -276,7 +276,9 @@
   document.getElementById('start-quiz').textContent = ({
     zh: '开始测验', ja: 'クイズに挑戦', fr: 'Faire le quiz', es: 'Hacer el test'
   }[OneEarth.lang] || 'Take the quiz') + ' →';
-  document.getElementById('start-timeline').textContent = T('Explore the timeline') + ' ↓';
+  document.getElementById('start-timeline').textContent = ({
+    ja: '年表を見る', fr: 'Explorer la chronologie', es: 'Explorar la cronología'
+  }[OneEarth.lang] || T('Explore the timeline')) + ' ↓';
   document.querySelector('#timeline h2').textContent = T('The world timeline');
   document.querySelector('#timeline .tl-sub').textContent =
     T('Every country a lane, every dot a thing its schools teach — click any dot to read it.');
