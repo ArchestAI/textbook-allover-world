@@ -8,6 +8,10 @@
 window.OneEarth = (function () {
   'use strict';
 
+  var REPO = 'https://github.com/BertieJim/textbook-allover-world';
+  var STATIC_PAGES = location.hostname.endsWith('.github.io');
+  var licenses = '<a href="' + REPO + '/blob/main/LICENSE">MIT</a> · ' +
+    '<a href="' + REPO + '/blob/main/LICENSE-DATA.md">CC BY 4.0</a>';
   var PAGES = [
     ['index.html', 'timeline'],
     ['tellings.html', 'tellings'],
@@ -17,7 +21,7 @@ window.OneEarth = (function () {
     ['quiz.html', 'quiz'],
     ['galaxy/', 'galaxy'],
     ['about.html', 'about'],
-    ['support.html', 'support'],
+    STATIC_PAGES ? [REPO, 'GitHub'] : ['support.html', 'support'],
   ];
 
   function esc(s) {
@@ -49,6 +53,10 @@ window.OneEarth = (function () {
     return 'en';
   })();
   try { document.documentElement.lang = LANG === 'zh' ? 'zh-Hans' : LANG; } catch (e) {}
+  licenses += ' · ' + ({
+    zh: '教材引文版权归原出版方所有', ja: '引用文の著作権は各出版社に帰属します',
+    fr: 'Les citations restent la propriété des éditeurs', es: 'Las citas pertenecen a sus editoriales'
+  }[LANG] || 'Textbook excerpts © their publishers');
   var LOCALE = { en: 'en-US', zh: 'zh-CN', ja: 'ja-JP', fr: 'fr-FR', es: 'es-ES' }[LANG];
 
   /* ---------- theme ----------
@@ -153,6 +161,7 @@ window.OneEarth = (function () {
   }
   var mePromise = null;
   function me(force) {
+    if (STATIC_PAGES) return Promise.resolve(null);
     if (mePromise && !force) return mePromise;
     mePromise = fetch('api/me', { credentials: 'same-origin', headers: { 'Accept': 'application/json' } })
       .then(function (r) {
@@ -450,11 +459,7 @@ window.OneEarth = (function () {
     location.href = u.href;
   }
 
-  /* ---------- first-visit welcome & guided tour ----------
-     Built once by chrome(), shared by every page, and remembered locally.
-     The tour uses real product screenshots with numbered annotations so the
-     first explanation a visitor sees is the actual interface, not a mockup. */
-  var GUIDE_VERSION = 'oe-welcome-2026-08-v1';
+  /* Load the tour and its screenshots only when requested. */
   var guideRoot = null;
   var guideStep = 0;
   var guideReturnFocus = null;
@@ -493,7 +498,7 @@ window.OneEarth = (function () {
           '</ul></article>' +
           '<aside class="guide-notice"><div class="gn-label">' + esc(t('Reference only')) + '</div><p>' +
             esc(t('This site is an invitation to compare, not an academic authority. For scholarly research, independently verify every fact, quotation, translation, locator, and interpretation against the cited edition and primary or scholarly sources.')) +
-          '</p><p class="guide-license">' + esc(t('This project is working toward open source. All content is for non-commercial use only and must not be used for commercial activities.')) + '</p></aside>' +
+          '</p><p class="guide-license">' + licenses + '</p></aside>' +
         '</div>' +
         '<div class="guide-values"><h3>' + esc(t('What we hold in common')) + '</h3><div class="gv-grid">' +
           '<p><i></i>' + esc(t("Differences are data. No country's telling is silently corrected.")) + '</p>' +
@@ -552,7 +557,7 @@ window.OneEarth = (function () {
         '</div>' +
         '<div class="guide-figures-note"><b>' + esc(t('Figures')) + '</b><span>' + esc(t('Follow the same person, people, or institution across different scripts and national mirrors.')) + '</span></div>' +
         '<div class="guide-final-links"><a class="guide-about-link" data-guide="close" href="about.html">' + esc(t('Read about the project')) + ' →</a>' +
-        '<a class="guide-support-link" data-guide="close" href="support.html">' + esc(t('Support this work')) + ' →</a></div>' +
+        '<a class="guide-support-link" data-guide="close" href="' + (STATIC_PAGES ? REPO : 'support.html') + '">' + (STATIC_PAGES ? 'GitHub' : esc(t('Support this work'))) + ' →</a></div>' +
       '</section>',
     ];
   }
@@ -581,20 +586,15 @@ window.OneEarth = (function () {
     if (pageScroller) pageScroller.scrollTop = 0;
   }
 
-  function rememberGuide() {
-    try { localStorage.setItem(GUIDE_VERSION, 'seen'); } catch (e) {}
-  }
-
   function closeGuide() {
     if (!guideRoot || guideRoot.hidden) return;
-    rememberGuide();
     guideRoot.hidden = true;
     document.body.classList.remove('guide-lock');
     if (guideReturnFocus && guideReturnFocus.focus) guideReturnFocus.focus();
   }
 
   function openGuide(step) {
-    if (!guideRoot) initGuide(false);
+    if (!guideRoot) initGuide();
     if (!guideRoot) return;
     guideReturnFocus = document.activeElement;
     guideRoot.hidden = false;
@@ -604,7 +604,7 @@ window.OneEarth = (function () {
     if (close) close.focus();
   }
 
-  function initGuide(autoOpen) {
+  function initGuide() {
     if (guideRoot) return;
     guideRoot = document.createElement('div');
     guideRoot.className = 'guide-overlay';
@@ -647,13 +647,6 @@ window.OneEarth = (function () {
       else if (!ev.shiftKey && document.activeElement === last) { ev.preventDefault(); first.focus(); }
     });
     setGuideStep(0);
-    var seen = false, reopen = false;
-    try { seen = localStorage.getItem(GUIDE_VERSION) === 'seen'; } catch (e) {}
-    try {
-      reopen = sessionStorage.getItem('oe-guide-reopen') === '1';
-      if (reopen) sessionStorage.removeItem('oe-guide-reopen');
-    } catch (e) {}
-    if (autoOpen !== false && (reopen || !seen)) window.setTimeout(function () { openGuide(0); }, 500);
   }
 
   /* Render the shared nav into #sitenav and footer into #sitefoot. */
@@ -711,15 +704,20 @@ window.OneEarth = (function () {
     if (foot) {
       foot.innerHTML = '<div class="sf-mark">' + esc(t('No one country · One earth')) + '</div>' +
         (footLine ? '<div class="sf-line">' + footLine + '</div>' : '') +
-        '<div class="sf-notice">' + esc(t('Working toward open source · Non-commercial use only')) + '</div>' +
+        '<div class="sf-notice">' + '<a href="' + REPO + '">GitHub</a> · ' + licenses + '</div>' +
         '<nav class="sf-links" aria-label="' + esc(t('Project links')) + '">' +
         '<a href="about.html">' + esc(t('about')) + '</a><span aria-hidden="true">·</span>' +
-        '<a href="support.html">' + esc(t('support')) + '</a><span aria-hidden="true">·</span>' +
-        '<a href="sponsors.html">' + esc(t('sponsors')) + '</a><span aria-hidden="true">·</span>' +
+        (STATIC_PAGES ? '' : '<a href="support.html">' + esc(t('support')) + '</a><span aria-hidden="true">·</span>' +
+        '<a href="sponsors.html">' + esc(t('sponsors')) + '</a><span aria-hidden="true">·</span>') +
         '<a href="account.html#appearance">' + esc(t('settings')) + '</a><span aria-hidden="true">·</span>' +
         '<a href="privacy.html">' + esc(t('privacy')) + '</a></nav>';
     }
-    initGuide(true);
+    try {
+      if (sessionStorage.getItem('oe-guide-reopen') === '1') {
+        sessionStorage.removeItem('oe-guide-reopen');
+        openGuide(0);
+      }
+    } catch (e) {}
   }
 
   /* ---------- the corpus, in tiers (viz/tools/build_chunks.py) ----------
@@ -908,7 +906,7 @@ window.OneEarth = (function () {
     detail: detail, prefetch: prefetch, layer: layer, quizPool: quizPool,
     t: t, nf: nf, fmtYear: fmtYear, lang: LANG, locale: LOCALE,
     getTheme: getTheme, setTheme: setTheme,
-    openGuide: openGuide,
+    openGuide: openGuide, licenses: licenses, repo: REPO, staticPages: STATIC_PAGES,
     hidden: hiddenState, isAdmin: isAdmin, keysOf: keysOf, api: api, me: me,
     storageKeys: { draft: DRAFT_KEY, reveal: REVEAL_KEY, session: SESSION_KEY },
     themeName: themeName, subjectName: subjectName, valueName: valueName,

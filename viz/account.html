@@ -190,7 +190,7 @@
     document.getElementById('acct-kicker').textContent = T('Settings');
     document.getElementById('acct-title').textContent = T('Appearance');
     document.getElementById('acct-lead').textContent = T('This deployment serves the pages only; the accounts server is not running here. Everything else works without an account.');
-    body.innerHTML = appearancePanel() +
+    body.innerHTML = OneEarth.staticPages ? appearancePanel() : appearancePanel() +
       '<div class="note-box">' + esc(T('Accounts are not available on this copy of the site')) + '. ' +
       '<a href="support.html">' + esc(T('Support this work')) + ' →</a></div>';
     bindAppearance();

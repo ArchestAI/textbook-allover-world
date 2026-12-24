@@ -211,6 +211,8 @@ OneEarth.boot(document.getElementById('main'), function (D) {
       </div>
       <div class="pass-row"><button class="pass" id="pass">${esc(T('neither — next'))}</button></div>`;
     const go = (chosen, other, elId) => {
+      // A second tap during the transition must not answer the next question.
+      main.querySelectorAll('button').forEach(button => { button.disabled = true; });
       document.getElementById(elId).classList.add('chosen');
       setTimeout(() => answer(q, chosen, other), 220);
     };

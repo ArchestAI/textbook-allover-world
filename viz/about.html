@@ -116,12 +116,14 @@
 
   document.getElementById('source-title').textContent = t('Data and responsibility');
   document.getElementById('research-grid').innerHTML =
-    '<article class="research-note"><h3>' + e(t('What the collection includes')) + '</h3><p>' + e(t('The collection brings together event records, short textbook quotations, translations, bibliographic details, source locators, and carefully labeled derived views. It does not publish textbook scans.')) + '</p><div class="project-notice">' + e(t('This project is working toward open source. All content is for non-commercial use only and must not be used for commercial activities.')) + '</div></article>' +
+    '<article class="research-note"><h3>' + e(t('What the collection includes')) + '</h3><p>' + e(t('The collection brings together event records, short textbook quotations, translations, bibliographic details, source locators, and carefully labeled derived views. It does not publish textbook scans.')) + '</p><div class="project-notice">' + OneEarth.licenses + '</div></article>' +
     '<article class="research-note caution"><h3>' + e(t('For researchers')) + '</h3><p>' + e(t('One Earth is for comparison and discovery, not a substitute for academic source work. Before citing or relying on an entry, independently verify facts, quotations, translations, locators, and interpretations against the cited edition and primary or scholarly sources.')) + '</p></article>';
 
   document.getElementById('tour-button').textContent = t('Open the guided tour');
   document.getElementById('tour-button').addEventListener('click', function () { OneEarth.openGuide(0); });
-  document.getElementById('support-link').textContent = t('Support One Earth') + ' →';
+  const support = document.getElementById('support-link');
+  if (OneEarth.staticPages) support.href = OneEarth.repo;
+  support.textContent = (OneEarth.staticPages ? 'GitHub' : t('Support One Earth')) + ' →';
   document.getElementById('timeline-link').textContent = t('Explore the timeline') + ' →';
   OneEarth.chrome('about', e(t('Built to hold difference and shared humanity in the same view.')));
 })();
