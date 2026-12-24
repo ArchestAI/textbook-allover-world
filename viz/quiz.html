@@ -40,14 +40,6 @@
   }
   .pass:hover { color: var(--ink-dim); border-bottom-color: var(--ink-dim); }
 
-  @media (max-width: 600px) {
-    main { padding: 22px 16px 54px; }
-    .progress { margin-top: 22px; }
-    .opt { min-height: 100px; padding: 16px; line-height: 1.5; font-size: 16px; }
-    .ask { margin: 16px 0; }
-    .pair { gap: 12px; }
-  }
-
   /* result */
   .verdict-kicker { text-align: center; font-size: 12.5px; letter-spacing: .24em; text-transform: uppercase; color: var(--gold); margin-top: 40px; }
   .verdict { text-align: center; font-size: clamp(32px, 6vw, 44px); font-weight: 400; margin-top: 10px; }
@@ -94,7 +86,6 @@
 OneEarth.chrome('quiz', OneEarth.esc(OneEarth.t("Scored against what {n} countries' real textbooks emphasize — nothing more scientific than that, nothing less real either.",
   { n: window.WORLD_CORE ? OneEarth.nf(window.WORLD_CORE.counts.countries) : '13' })));
 document.title = OneEarth.t('One Earth — where was your heart schooled?');
-const questionsReady = OneEarth.quizPool();
 OneEarth.boot(document.getElementById('main'), function (D) {
   const countries = D.countries;
   const events = D.events;
@@ -161,7 +152,7 @@ OneEarth.boot(document.getElementById('main'), function (D) {
 
   /* ---------- quote pool for the sampled questions ----------
      built at build time (data/quiz.json), in the viewer's language */
-  return questionsReady.then(function (poolAll) {
+  return OneEarth.quizPool().then(function (poolAll) {
   const pool = poolAll.filter(p => p.themes.length && p.themes.some(distinct));
 
   const shuffle = arr => { for (let i = arr.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [arr[i], arr[j]] = [arr[j], arr[i]]; } return arr; };
@@ -220,8 +211,6 @@ OneEarth.boot(document.getElementById('main'), function (D) {
       </div>
       <div class="pass-row"><button class="pass" id="pass">${esc(T('neither — next'))}</button></div>`;
     const go = (chosen, other, elId) => {
-      // A second tap during the transition must not answer the next question.
-      main.querySelectorAll('button').forEach(button => { button.disabled = true; });
       document.getElementById(elId).classList.add('chosen');
       setTimeout(() => answer(q, chosen, other), 220);
     };
@@ -248,7 +237,7 @@ OneEarth.boot(document.getElementById('main'), function (D) {
     }
     const top = kin[0];
     html += `<div class="verdict-kicker">${esc(T('the classroom your taste most resembles'))}</div>
-      <div class="verdict" style="color:${top.c.color}">${esc(top.c.name)}${top.c.name_local && top.c.name_local !== top.c.name ? '<span class="local">' + esc(top.c.name_local) + '</span>' : ''}</div>
+      <div class="verdict" style="color:${top.c.color}">${esc(top.c.name)}<span class="local">${esc(top.c.name_local)}</span></div>
       <div class="kinship">` + kin.slice(0, 3).map(k =>
         `<div class="k-row"><div class="k-name" style="color:${k.c.color}">${esc(k.c.name)}</div>
           <div class="k-track"><div class="k-fill" style="width:${Math.round(k.p * 100)}%;background:${k.c.color}"></div></div>

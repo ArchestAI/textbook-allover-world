@@ -118,24 +118,15 @@
 
 <footer id="sitefoot" class="site-foot"></footer>
 
-<script src="data-core.js?v=threads-1"></script>
-<script src="site.js?v=threads-1"></script>
+<script src="data-core.js"></script>
+<script src="site.js"></script>
 <script>
 OneEarth.chrome('tellings', OneEarth.esc(OneEarth.t('Every telling verified against its source text — nothing adjudicated, everything cited.')));
 document.title = OneEarth.t('One Earth — one event, many tellings');
 OneEarth.boot(document.getElementById('main'), function (D) {
   const countries = D.countries;
   const events = D.events;
-  // The introductory prompt is editorial. Counts come from the current records.
-  const cityPrompt = {
-    en: 'One book calls it the fall of Constantinople, another the conquest of Istanbul. What does each make of the saying about a turban and a hat?',
-    zh: '一本书写君士坦丁堡的陷落，另一本写伊斯坦布尔的征服。两本书怎样解读那句关于头巾和帽子的话？',
-    ja: 'ある本ではコンスタンティノープルの陥落、別の本ではイスタンブルの征服。ターバンと帽子をめぐる言葉を、それぞれどう伝えているでしょうか。',
-    fr: 'Un livre raconte la chute de Constantinople, un autre la conquête d’Istanbul. Comment chacun interprète-t-il la formule sur le turban et le chapeau ?',
-    es: 'Un libro cuenta la caída de Constantinopla y otro, la conquista de Estambul. ¿Cómo interpreta cada uno la frase sobre el turbante y el sombrero?'
-  };
-  const alignKeys = D.alignKeys.map(k => k.key === 'fall-of-constantinople'
-    ? { ...k, note: cityPrompt[OneEarth.lang] || cityPrompt.en } : k);
+  const alignKeys = D.alignKeys;
   const cinfo = Object.fromEntries(countries.map(c => [c.code, c]));
   const laneIdx = Object.fromEntries(countries.map((c, i) => [c.code, i]));
   const main = document.getElementById('main');
@@ -217,7 +208,6 @@ OneEarth.boot(document.getElementById('main'), function (D) {
 
   function renderIndex() {
     teardownCountryNav();
-    currentKey = null;
     main.classList.remove('thread-view');
     document.title = T('One Earth — one event, many tellings');
     const groups = [
@@ -266,7 +256,8 @@ OneEarth.boot(document.getElementById('main'), function (D) {
       return;
     }
     document.title = T('{t} — one event, many tellings', { t: info.title });
-    // Show the heading while the readings load.
+    // The tellings' prose lives in per-country chunks: show the thread's
+    // head at once, the books as soon as every voice has arrived.
     if (members.every(e => e.loaded)) return renderThreadNow(key, info, members);
     main.innerHTML = `<div class="thread-shell"><div class="thread-content" data-key="${esc(key)}">
       <div class="kind-line">${esc(info.kind === 'spirit' ? T('the same spirit') : T('the same moment'))}</div>
@@ -274,7 +265,7 @@ OneEarth.boot(document.getElementById('main'), function (D) {
       ${info.note ? `<p class="note">${esc(info.note)}</p>` : ''}
       <p class="statline loading-note">${esc(T('Opening the books…'))}</p></div></div>`;
     window.scrollTo(0, 0);
-    OneEarth.threadDetail(key, members).then(() => {
+    OneEarth.detail(members).then(() => {
       if (currentKey === key) renderThreadNow(key, info, members);
     }).catch(() => {
       const n = main.querySelector('.loading-note');
@@ -284,19 +275,15 @@ OneEarth.boot(document.getElementById('main'), function (D) {
 
   function renderThreadNow(key, info, members) {
 
-    // Sort each country's records chronologically.
+    // countries enter the story in the order their earliest telling begins
     const byCountry = {};
     for (const e of members) (byCountry[e.country] = byCountry[e.country] || []).push(e);
     for (const c in byCountry) byCountry[c].sort((a, b) => a.date.start - b.date.start);
-    // Continue the pair the visitor just saw on the home page.
-    const pair = (window.WORLD_CORE?.featured || []).find(f => f.key === key);
-    const lead = pair ? [pair.a.country, pair.b.country] : [];
-    const rank = c => lead.includes(c) ? lead.indexOf(c) : lead.length;
-    const order = Object.keys(byCountry).sort((a, b) => rank(a) - rank(b) ||
+    const order = Object.keys(byCountry).sort((a, b) =>
       (byCountry[a][0].date.start - byCountry[b][0].date.start) || (laneIdx[a] - laneIdx[b]));
 
     const nC = order.length;
-    let html = `<div class="kind-line">${esc(info.kind === 'spirit' ? T('the same spirit') : T('the same moment'))}</div>
+    let html = `<div class="kind-line">${esc(info.kind === 'spirit' ? T('the same spirit') : T('the same moment'))} · ${esc(nC === 1 ? T('one book so far') : T('{n} books', { n: nf(nC) }))}</div>
       <h1 class="thread">${esc(info.title)}</h1>`;
     if (info.note) html += `<p class="note">${esc(info.note)}</p>`;
     html += `<div class="statline">${esc(members.length > 1 ? T('{n} tellings', { n: nf(members.length) }) : T('one telling'))} · ${esc(nC > 1 ? T('{n} countries', { n: nf(nC) }) : T('one country'))} · ${esc(T('every quote from the textbook itself'))}</div>`;
@@ -339,19 +326,16 @@ OneEarth.boot(document.getElementById('main'), function (D) {
     </aside>`;
     main.innerHTML = `<div class="thread-shell">${countryNav}<div class="thread-content" data-key="${esc(key)}">${html}</div></div>`;
     setupCountryNav(key, order);
-    const requested = new URLSearchParams(location.hash.slice(1)).get('c');
-    if (requested) document.getElementById('c-' + requested)?.scrollIntoView();
   }
 
-  // Warm just the hovered topic, never a full set of countries.
+  // a hovered thread card warms its countries' chunks before the click
   let hoverTimer = null;
   main.addEventListener('mouseover', ev => {
     const card = ev.target.closest && ev.target.closest('a.card[data-key]');
-    if (!card || !window.OE_THREAD_BUNDLES) return;
+    if (!card) return;
     clearTimeout(hoverTimer);
     hoverTimer = setTimeout(() => {
-      const key = card.getAttribute('data-key');
-      OneEarth.threadDetail(key, membersOf(key)).catch(() => {});
+      [...new Set(membersOf(card.getAttribute('data-key')).map(e => e.country))].forEach(OneEarth.prefetch);
     }, 180);
   });
   main.addEventListener('mouseout', () => clearTimeout(hoverTimer));
@@ -361,7 +345,9 @@ OneEarth.boot(document.getElementById('main'), function (D) {
     const k = params.get('k');
     if (k) {
       renderThread(k);
-      if (!params.get('c')) window.scrollTo(0, 0);
+      const c = params.get('c');
+      if (c && document.getElementById('c-' + c)) document.getElementById('c-' + c).scrollIntoView();
+      else window.scrollTo(0, 0);
     } else {
       renderIndex();
       window.scrollTo(0, 0);

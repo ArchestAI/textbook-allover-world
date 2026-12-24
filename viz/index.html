@@ -8,9 +8,6 @@
 <meta property="og:title" content="One Earth — what we teach our children">
 <meta property="og:description" content="The same history, taught thirteen ways. Real textbook quotes, side by side, on one world timeline.">
 <meta property="og:type" content="website">
-<meta property="og:image" content="https://bertiejim.github.io/textbook-allover-world/one-earth-1453.png">
-<meta property="og:image:alt" content="A Greek and a Turkish textbook share a saying about the events of 1453.">
-<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="site.css">
 <link rel="stylesheet" href="browse.css">
@@ -18,26 +15,14 @@
   .wrap { max-width: 1340px; margin: 0 auto; padding: 0 28px; }
 
   /* ---------- hero: one moment, two books ---------- */
-  .hero { text-align: center; padding: 32px 24px 0; }
+  .hero { text-align: center; padding: 54px 24px 0; }
   .hero h1 { font-size: clamp(32px, 6vw, 46px); font-weight: 400; letter-spacing: .22em; text-transform: uppercase; }
   .hero h1 .accent { color: var(--gold); }
   .hero .tagline { margin: 14px auto 0; max-width: 640px; color: var(--ink-dim); font-size: 17px; font-style: italic; line-height: 1.8; }
   .hero .statline { margin-top: 10px; color: var(--ink-faint); font-size: 13px; letter-spacing: .06em; }
   .hero .statline .num { color: var(--gold); }
 
-  .duet-wrap { max-width: 1120px; margin: 36px auto 0; padding: 0 24px; }
-  .start-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px 18px; margin-top: 20px; }
-  .start-links a { display: inline-flex; align-items: center; padding: 9px 16px; min-height: 44px;
-    font-size: 15px; line-height: 1.35; border: 1px solid var(--line); border-radius: 24px; }
-  .start-links a:first-child { background: var(--ink); color: var(--bg); }
-  .start-links a:hover { border-color: var(--gold); text-decoration: underline; }
-  @media (max-width: 600px) {
-    .hero { padding: 22px 14px 0; }
-    .hero .tagline { font-size: 16px; line-height: 1.5; }
-    .start-links { gap: 8px; }
-    .start-links a { font-size: 14px; padding: 9px 12px; }
-    .duet-wrap { margin-top: 28px; }
-  }
+  .duet-wrap { max-width: 1120px; margin: 50px auto 0; padding: 0 24px; }
   .duet-lede { text-align: center; font-size: 12.5px; letter-spacing: .26em; text-transform: uppercase; color: var(--gold); }
   .duet { display: grid; grid-template-columns: 1fr 1fr; gap: 38px 60px; margin-top: 28px; text-align: left; }
   @media (max-width: 780px) { .duet { grid-template-columns: 1fr; gap: 36px; } }
@@ -48,6 +33,7 @@
   .voice .v-line { font-size: 21px; font-style: italic; line-height: 1.8; color: var(--ink); }
   .voice .v-orig { margin-top: 10px; color: var(--ink-dim); font-size: 15px; line-height: 1.8; }
   .voice .v-src { margin-top: 12px; color: var(--ink-faint); font-size: 12.5px; line-height: 1.6; }
+  .duet-note { text-align: center; max-width: 700px; margin: 32px auto 0; color: var(--ink-dim); font-style: italic; font-size: 15px; line-height: 1.8; }
   .duet-actions { margin-top: 20px; display: flex; gap: 10px 30px; justify-content: center; align-items: center; flex-wrap: wrap; }
   .duet-actions a { font-size: 14px; border-bottom: 1px dotted var(--gold); padding: 8px 0; }
   .duet-actions button {
@@ -217,15 +203,12 @@
   <p class="tagline">The same past, taught very differently to each nation's children.
     Read it in the textbooks' own words.</p>
   <div class="statline" id="hero-stat"></div>
-  <div class="start-links">
-    <a id="start-quiz" href="quiz.html">Take the quiz →</a>
-    <a id="start-timeline" href="#timeline">Explore the timeline ↓</a>
-  </div>
 </section>
 
 <section class="duet-wrap" id="duet-wrap" hidden aria-label="One moment, two textbooks">
   <div class="duet-lede" id="duet-lede"></div>
-  <div class="duet" id="duet" aria-live="polite"></div>
+  <div class="duet" id="duet"></div>
+  <p class="duet-note" id="duet-note"></p>
   <div class="duet-actions">
     <a id="duet-link" href="tellings.html">read every telling of this moment →</a>
     <button id="duet-cycle" type="button">show me another moment</button>
@@ -273,12 +256,6 @@
   document.title = T('One Earth — what we teach our children');
   document.querySelector('.hero .tagline').textContent =
     T("The same past, taught very differently to each nation's children. Read it in the textbooks' own words.");
-  document.getElementById('start-quiz').textContent = ({
-    zh: '开始测验', ja: 'クイズに挑戦', fr: 'Faire le quiz', es: 'Hacer el test'
-  }[OneEarth.lang] || 'Take the quiz') + ' →';
-  document.getElementById('start-timeline').textContent = ({
-    ja: '年表を見る', fr: 'Explorer la chronologie', es: 'Explorar la cronología'
-  }[OneEarth.lang] || T('Explore the timeline')) + ' ↓';
   document.querySelector('#timeline h2').textContent = T('The world timeline');
   document.querySelector('#timeline .tl-sub').textContent =
     T('Every country a lane, every dot a thing its schools teach — click any dot to read it.');
@@ -328,6 +305,7 @@
     const f = F[fi];
     document.getElementById('duet-lede').textContent = f.lede;
     document.getElementById('duet').innerHTML = voiceHTML(f.a) + voiceHTML(f.b);
+    document.getElementById('duet-note').textContent = f.note || '';
     const link = document.getElementById('duet-link');
     link.href = 'tellings.html#k=' + encodeURIComponent(f.key);
     link.textContent = T('read all {n} tellings of this moment →', { n: nf(f.tellings) });

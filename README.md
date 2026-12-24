@@ -2,25 +2,25 @@
 
 **What did the rest of the world learn in school?**
 
-[**Open One Earth →**](https://bertiejim.github.io/textbook-allover-world/) · [Take the 10-question quiz](https://bertiejim.github.io/textbook-allover-world/quiz.html) · [Browse the world timeline](https://bertiejim.github.io/textbook-allover-world/#timeline)
+[**Open One Earth →**](https://tellings.archest.io/) · [Take the 10-question quiz](https://tellings.archest.io/quiz.html) · [Browse the world timeline](https://tellings.archest.io/#timeline) · [Support One Earth](https://tellings.archest.io/support.html)
 
 One Earth puts history and literature lessons from 13 countries side by side. Read a passage in its original language, compare translations, and follow the citation back to the book. You can start in your browser without an account.
 
-[English](https://bertiejim.github.io/textbook-allover-world/?lang=en) · [中文](https://bertiejim.github.io/textbook-allover-world/?lang=zh) · [日本語](https://bertiejim.github.io/textbook-allover-world/?lang=ja) · [Français](https://bertiejim.github.io/textbook-allover-world/?lang=fr) · [Español](https://bertiejim.github.io/textbook-allover-world/?lang=es)
+[English](https://tellings.archest.io/?lang=en) · [中文](https://tellings.archest.io/?lang=zh) · [日本語](https://tellings.archest.io/?lang=ja) · [Français](https://tellings.archest.io/?lang=fr) · [Español](https://tellings.archest.io/?lang=es)
 
 ## What happened on 29 May 1453?
 
 A Greek history book tells the story of the fall of Constantinople. A Turkish book describes the conquest of Istanbul. We expected the different names. What surprised us was finding versions of the same saying in both books.
 
-[![Greek and Turkish textbook passages in English translation. Both compare an Ottoman turban with a Latin hat. Open all 18 accounts of 1453.](viz/one-earth-1453.png)](https://bertiejim.github.io/textbook-allover-world/tellings.html#k=fall-of-constantinople)
+[![Greek and Turkish textbook passages in English translation. Both compare an Ottoman turban with a Latin hat. Open all 18 accounts of 1453.](docs/one-earth-1453.png)](https://tellings.archest.io/tellings.html#k=fall-of-constantinople)
 
-[Read all 18 accounts of 1453](https://bertiejim.github.io/textbook-allover-world/tellings.html#k=fall-of-constantinople) · [Greek source record](data/extracted/gr/gr-b-lyk-kef4-latinokratia-palaiologoi.json#L206) · [Turkish source record](data/extracted/tr/tr-t10-dunya-gucu-osmanli-1.json#L31)
+[Read all 18 accounts of 1453](https://tellings.archest.io/tellings.html#k=fall-of-constantinople) · [Greek source record](data/extracted/gr/gr-b-lyk-kef4-latinokratia-palaiologoi.json#L206) · [Turkish source record](data/extracted/tr/tr-t10-dunya-gucu-osmanli-1.json#L31)
 
 ## Try another question
 
-- [What can King Midas and the Buddha have in common?](https://bertiejim.github.io/textbook-allover-world/tellings.html#k=refusing-gold) Follow a theme across stories from different places and centuries.
-- [Who appears in more than one country's lessons?](https://bertiejim.github.io/textbook-allover-world/figures.html) Look up a person and compare how the books introduce them.
-- [Which stories move you?](https://bertiejim.github.io/textbook-allover-world/quiz.html) Make ten choices and see which books emphasize similar themes. Play again for a different set of passages.
+- [What can King Midas and the Buddha have in common?](https://tellings.archest.io/tellings.html#k=refusing-gold) Follow a theme across stories from different places and centuries.
+- [Who appears in more than one country's lessons?](https://tellings.archest.io/figures.html) Look up a person and compare how the books introduce them.
+- [Which stories move you?](https://tellings.archest.io/quiz.html) Make ten choices and see which books emphasize similar themes. Play again for a different set of passages.
 
 ## Inside the collection
 
@@ -40,9 +40,11 @@ cd textbook-allover-world
 python3 -m http.server 8000 --bind 127.0.0.1 --directory viz
 ```
 
-Open [localhost:8000](http://127.0.0.1:8000/). No build, database or API key is needed. The [Pages workflow](.github/workflows/pages.yml) publishes the static reader when its files change on `main`.
+Open [localhost:8000](http://127.0.0.1:8000/). The local reader runs without a build, database or API key. For accounts and donations, use the [official site](https://tellings.archest.io/).
 
-## Contribute
+## Support and contribute
+
+[Support One Earth](https://tellings.archest.io/support.html) with a one-time or monthly donation through Stripe. Contributions help us check sources, translate passages and maintain the site.
 
 Found a translation we should revisit or a book we missed? [Open an issue](https://github.com/BertieJim/textbook-allover-world/issues/new) with the title, edition, page or section, and a source link if available. Please leave out scans and full chapters.
 

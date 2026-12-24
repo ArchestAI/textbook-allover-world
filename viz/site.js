@@ -8,10 +8,6 @@
 window.OneEarth = (function () {
   'use strict';
 
-  var REPO = 'https://github.com/BertieJim/textbook-allover-world';
-  var STATIC_PAGES = location.hostname.endsWith('.github.io');
-  var licenses = '<a href="' + REPO + '/blob/main/LICENSE">MIT</a> · ' +
-    '<a href="' + REPO + '/blob/main/LICENSE-DATA.md">CC BY 4.0</a>';
   var PAGES = [
     ['index.html', 'timeline'],
     ['tellings.html', 'tellings'],
@@ -21,7 +17,7 @@ window.OneEarth = (function () {
     ['quiz.html', 'quiz'],
     ['galaxy/', 'galaxy'],
     ['about.html', 'about'],
-    STATIC_PAGES ? [REPO, 'GitHub'] : ['support.html', 'support'],
+    ['support.html', 'support'],
   ];
 
   function esc(s) {
@@ -53,10 +49,6 @@ window.OneEarth = (function () {
     return 'en';
   })();
   try { document.documentElement.lang = LANG === 'zh' ? 'zh-Hans' : LANG; } catch (e) {}
-  licenses += ' · ' + ({
-    zh: '教材引文版权归原出版方所有', ja: '引用文の著作権は各出版社に帰属します',
-    fr: 'Les citations restent la propriété des éditeurs', es: 'Las citas pertenecen a sus editoriales'
-  }[LANG] || 'Textbook excerpts © their publishers');
   var LOCALE = { en: 'en-US', zh: 'zh-CN', ja: 'ja-JP', fr: 'fr-FR', es: 'es-ES' }[LANG];
 
   /* ---------- theme ----------
@@ -161,7 +153,6 @@ window.OneEarth = (function () {
   }
   var mePromise = null;
   function me(force) {
-    if (STATIC_PAGES) return Promise.resolve(null);
     if (mePromise && !force) return mePromise;
     mePromise = fetch('api/me', { credentials: 'same-origin', headers: { 'Accept': 'application/json' } })
       .then(function (r) {
@@ -459,7 +450,11 @@ window.OneEarth = (function () {
     location.href = u.href;
   }
 
-  /* Load the tour and its screenshots only when requested. */
+  /* ---------- first-visit welcome & guided tour ----------
+     Built once by chrome(), shared by every page, and remembered locally.
+     The tour uses real product screenshots with numbered annotations so the
+     first explanation a visitor sees is the actual interface, not a mockup. */
+  var GUIDE_VERSION = 'oe-welcome-2026-08-v1';
   var guideRoot = null;
   var guideStep = 0;
   var guideReturnFocus = null;
@@ -498,7 +493,7 @@ window.OneEarth = (function () {
           '</ul></article>' +
           '<aside class="guide-notice"><div class="gn-label">' + esc(t('Reference only')) + '</div><p>' +
             esc(t('This site is an invitation to compare, not an academic authority. For scholarly research, independently verify every fact, quotation, translation, locator, and interpretation against the cited edition and primary or scholarly sources.')) +
-          '</p><p class="guide-license">' + licenses + '</p></aside>' +
+          '</p><p class="guide-license">' + esc(t('This project is working toward open source. All content is for non-commercial use only and must not be used for commercial activities.')) + '</p></aside>' +
         '</div>' +
         '<div class="guide-values"><h3>' + esc(t('What we hold in common')) + '</h3><div class="gv-grid">' +
           '<p><i></i>' + esc(t("Differences are data. No country's telling is silently corrected.")) + '</p>' +
@@ -557,7 +552,7 @@ window.OneEarth = (function () {
         '</div>' +
         '<div class="guide-figures-note"><b>' + esc(t('Figures')) + '</b><span>' + esc(t('Follow the same person, people, or institution across different scripts and national mirrors.')) + '</span></div>' +
         '<div class="guide-final-links"><a class="guide-about-link" data-guide="close" href="about.html">' + esc(t('Read about the project')) + ' →</a>' +
-        '<a class="guide-support-link" data-guide="close" href="' + (STATIC_PAGES ? REPO : 'support.html') + '">' + (STATIC_PAGES ? 'GitHub' : esc(t('Support this work'))) + ' →</a></div>' +
+        '<a class="guide-support-link" data-guide="close" href="support.html">' + esc(t('Support this work')) + ' →</a></div>' +
       '</section>',
     ];
   }
@@ -586,15 +581,20 @@ window.OneEarth = (function () {
     if (pageScroller) pageScroller.scrollTop = 0;
   }
 
+  function rememberGuide() {
+    try { localStorage.setItem(GUIDE_VERSION, 'seen'); } catch (e) {}
+  }
+
   function closeGuide() {
     if (!guideRoot || guideRoot.hidden) return;
+    rememberGuide();
     guideRoot.hidden = true;
     document.body.classList.remove('guide-lock');
     if (guideReturnFocus && guideReturnFocus.focus) guideReturnFocus.focus();
   }
 
   function openGuide(step) {
-    if (!guideRoot) initGuide();
+    if (!guideRoot) initGuide(false);
     if (!guideRoot) return;
     guideReturnFocus = document.activeElement;
     guideRoot.hidden = false;
@@ -604,7 +604,7 @@ window.OneEarth = (function () {
     if (close) close.focus();
   }
 
-  function initGuide() {
+  function initGuide(autoOpen) {
     if (guideRoot) return;
     guideRoot = document.createElement('div');
     guideRoot.className = 'guide-overlay';
@@ -647,6 +647,13 @@ window.OneEarth = (function () {
       else if (!ev.shiftKey && document.activeElement === last) { ev.preventDefault(); first.focus(); }
     });
     setGuideStep(0);
+    var seen = false, reopen = false;
+    try { seen = localStorage.getItem(GUIDE_VERSION) === 'seen'; } catch (e) {}
+    try {
+      reopen = sessionStorage.getItem('oe-guide-reopen') === '1';
+      if (reopen) sessionStorage.removeItem('oe-guide-reopen');
+    } catch (e) {}
+    if (autoOpen !== false && (reopen || !seen)) window.setTimeout(function () { openGuide(0); }, 500);
   }
 
   /* Render the shared nav into #sitenav and footer into #sitefoot. */
@@ -665,11 +672,6 @@ window.OneEarth = (function () {
         langPicker('sn-langs', 'sn-lang', t('Language')) +
         '<a class="sn-account" href="account.html"' + (current === 'account' ? ' aria-current="page"' : ' hidden') + '>' +
         esc(t('account')) + '</a></div>';
-      var links = nav.querySelector('.sn-links');
-      var active = links.querySelector('[aria-current]');
-      if (active && links.scrollWidth > links.clientWidth) {
-        links.scrollLeft = active.offsetLeft - links.offsetLeft - (links.clientWidth - active.offsetWidth) / 2;
-      }
       me().then(function (m) {
         var link = nav.querySelector('.sn-account');
         if (!link) return;
@@ -709,20 +711,15 @@ window.OneEarth = (function () {
     if (foot) {
       foot.innerHTML = '<div class="sf-mark">' + esc(t('No one country · One earth')) + '</div>' +
         (footLine ? '<div class="sf-line">' + footLine + '</div>' : '') +
-        '<div class="sf-notice">' + '<a href="' + REPO + '">GitHub</a> · ' + licenses + '</div>' +
+        '<div class="sf-notice">' + esc(t('Working toward open source · Non-commercial use only')) + '</div>' +
         '<nav class="sf-links" aria-label="' + esc(t('Project links')) + '">' +
         '<a href="about.html">' + esc(t('about')) + '</a><span aria-hidden="true">·</span>' +
-        (STATIC_PAGES ? '' : '<a href="support.html">' + esc(t('support')) + '</a><span aria-hidden="true">·</span>' +
-        '<a href="sponsors.html">' + esc(t('sponsors')) + '</a><span aria-hidden="true">·</span>') +
+        '<a href="support.html">' + esc(t('support')) + '</a><span aria-hidden="true">·</span>' +
+        '<a href="sponsors.html">' + esc(t('sponsors')) + '</a><span aria-hidden="true">·</span>' +
         '<a href="account.html#appearance">' + esc(t('settings')) + '</a><span aria-hidden="true">·</span>' +
         '<a href="privacy.html">' + esc(t('privacy')) + '</a></nav>';
     }
-    try {
-      if (sessionStorage.getItem('oe-guide-reopen') === '1') {
-        sessionStorage.removeItem('oe-guide-reopen');
-        openGuide(0);
-      }
-    } catch (e) {}
+    initGuide(true);
   }
 
   /* ---------- the corpus, in tiers (viz/tools/build_chunks.py) ----------
@@ -767,10 +764,10 @@ window.OneEarth = (function () {
   function loadWorld() {
     if (window.WORLD) return Promise.resolve(applyHiddenWorld(window.WORLD));
     if (!worldPromise) {
-      worldPromise = Promise.all([getJSON('data/skeleton.json', true), overlayFor('skeleton.json')]).then(function (pair) {
-        if (!pair[0]) return loadLegacy();
-        pair[0].chunked = true;
-        return applyOverlay(pair[0], pair[1]);
+      worldPromise = getJSON('data/skeleton.json', true).then(function (sk) {
+        if (!sk) return loadLegacy();
+        sk.chunked = true;
+        return overlayFor('skeleton.json').then(function (ov) { return applyOverlay(sk, ov); });
       }).then(function (d) {
         window.WORLD = liftLaneColors(applyHiddenWorld(d));
         return window.WORLD;
@@ -783,45 +780,25 @@ window.OneEarth = (function () {
      its prose (summary, quote, framing, source…) — merged into the very same
      objects the page already holds, so nothing needs re-wiring. A failed
      chunk is forgotten so the next open retries it. */
-  function mergeDetails(events, pair) {
-    var det = pair[0], ov = pair[1] || {};
-    events.forEach(function (e) {
-      var x = det[e.id];
-      if (!x) return;
-      Object.keys(x).forEach(function (k) {
-        if (k === 'title' || k === 'date') e[k] = Object.assign({}, e[k], x[k]);
-        else e[k] = x[k];
-      });
-      applyEventOverlay(e, ov[e.id]);
-      e.loaded = true;
-    });
-  }
-
-  // Hosted copies can fetch a thread without loading multiple entire countries.
-  var threadLoads = new Map();
-  function threadDetail(key, members) {
-    if (!window.OE_THREAD_BUNDLES) return detail(members);
-    if (!threadLoads.has(key)) {
-      var name = 'threads/' + encodeURIComponent(key) + '.json';
-      var promise = Promise.all([getJSON('data/' + name), overlayFor(name)])
-        .then(function (pair) {
-          if (!members.every(function (e) { return pair[0][e.id]; })) return detail(members);
-          mergeDetails(members, pair);
-          return members;
-        }, function () { return detail(members); });
-      threadLoads.set(key, promise);
-      promise.catch(function () { threadLoads.delete(key); });
-    }
-    return threadLoads.get(key);
-  }
-
   var countryLoads = {};
   function loadCountry(cc) {
     if (!countryLoads[cc]) {
       countryLoads[cc] = loadWorld().then(function (W) {
         if (!W.chunked) return W;
         return Promise.all([getJSON('data/detail/' + cc + '.json'), overlayFor('detail/' + cc + '.json')]).then(function (pair) {
-          mergeDetails(W.events.filter(function (e) { return e.country === cc; }), pair);
+          var det = pair[0] || {}, ov = pair[1] || {};
+          W.events.forEach(function (e) {
+            if (e.country !== cc) return;
+            var x = det[e.id];
+            if (x) {
+              Object.keys(x).forEach(function (k) {
+                if (k === 'title' || k === 'date') e[k] = Object.assign({}, e[k], x[k]);
+                else e[k] = x[k];
+              });
+            }
+            applyEventOverlay(e, ov[e.id]);
+            e.loaded = true;
+          });
           return W;
         });
       });
@@ -876,9 +853,6 @@ window.OneEarth = (function () {
   var quizPromise = null;
   function quizPool() {
     if (quizPromise) return quizPromise;
-    // Download the questions alongside the timeline data on the quiz page.
-    var chunks = Promise.all([getJSON('data/quiz.json'), overlayFor('quiz.json')]);
-    chunks.catch(function () {}); // Older single-file builds never consume these.
     quizPromise = loadWorld().then(function (W) {
       var H = hiddenState();
       if (!W.chunked) {
@@ -888,7 +862,7 @@ window.OneEarth = (function () {
           return { id: e.id, country: e.country, text: txt, themes: e.themes, title: e.title.en, src: (e.source || {}).title || '' };
         }).filter(Boolean);
       }
-      return chunks.then(function (pair) {
+      return Promise.all([getJSON('data/quiz.json'), overlayFor('quiz.json')]).then(function (pair) {
         var pool = pair[0] || [], ov = pair[1] || {};
         pool.forEach(function (p) { if (ov[p.id]) p.text = ov[p.id]; });
         return pool.filter(function (p) { return !(H.active && H.eventSet[p.id]); });
@@ -916,8 +890,7 @@ window.OneEarth = (function () {
       '</div>';
     if (host) host.appendChild(wait);
     return loadWorld()
-      .then(function (D) { return init(D); })
-      .then(function () { wait.remove(); })
+      .then(function (D) { wait.remove(); return init(D); })
       .catch(function (err) {
         console.warn('One Earth: the corpus failed to load —', err);
         wait.className = 'data-err';
@@ -932,10 +905,10 @@ window.OneEarth = (function () {
 
   return {
     chrome: chrome, loadWorld: loadWorld, boot: boot, esc: esc,
-    detail: detail, threadDetail: threadDetail, prefetch: prefetch, layer: layer, quizPool: quizPool,
+    detail: detail, prefetch: prefetch, layer: layer, quizPool: quizPool,
     t: t, nf: nf, fmtYear: fmtYear, lang: LANG, locale: LOCALE,
     getTheme: getTheme, setTheme: setTheme,
-    openGuide: openGuide, licenses: licenses, repo: REPO, staticPages: STATIC_PAGES,
+    openGuide: openGuide,
     hidden: hiddenState, isAdmin: isAdmin, keysOf: keysOf, api: api, me: me,
     storageKeys: { draft: DRAFT_KEY, reveal: REVEAL_KEY, session: SESSION_KEY },
     themeName: themeName, subjectName: subjectName, valueName: valueName,
