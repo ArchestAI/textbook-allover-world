@@ -118,8 +118,8 @@
 
 <footer id="sitefoot" class="site-foot"></footer>
 
-<script src="data-core.js"></script>
-<script src="site.js"></script>
+<script src="data-core.js?v=threads-1"></script>
+<script src="site.js?v=threads-1"></script>
 <script>
 OneEarth.chrome('tellings', OneEarth.esc(OneEarth.t('Every telling verified against its source text — nothing adjudicated, everything cited.')));
 document.title = OneEarth.t('One Earth — one event, many tellings');
@@ -266,8 +266,7 @@ OneEarth.boot(document.getElementById('main'), function (D) {
       return;
     }
     document.title = T('{t} — one event, many tellings', { t: info.title });
-    // The tellings' prose lives in per-country chunks: show the thread's
-    // head at once, the books as soon as every voice has arrived.
+    // Show the heading while the readings load.
     if (members.every(e => e.loaded)) return renderThreadNow(key, info, members);
     main.innerHTML = `<div class="thread-shell"><div class="thread-content" data-key="${esc(key)}">
       <div class="kind-line">${esc(info.kind === 'spirit' ? T('the same spirit') : T('the same moment'))}</div>
@@ -275,7 +274,7 @@ OneEarth.boot(document.getElementById('main'), function (D) {
       ${info.note ? `<p class="note">${esc(info.note)}</p>` : ''}
       <p class="statline loading-note">${esc(T('Opening the books…'))}</p></div></div>`;
     window.scrollTo(0, 0);
-    OneEarth.detail(members).then(() => {
+    OneEarth.threadDetail(key, members).then(() => {
       if (currentKey === key) renderThreadNow(key, info, members);
     }).catch(() => {
       const n = main.querySelector('.loading-note');
@@ -344,14 +343,15 @@ OneEarth.boot(document.getElementById('main'), function (D) {
     if (requested) document.getElementById('c-' + requested)?.scrollIntoView();
   }
 
-  // a hovered thread card warms its countries' chunks before the click
+  // Warm just the hovered topic, never a full set of countries.
   let hoverTimer = null;
   main.addEventListener('mouseover', ev => {
     const card = ev.target.closest && ev.target.closest('a.card[data-key]');
-    if (!card) return;
+    if (!card || !window.OE_THREAD_BUNDLES) return;
     clearTimeout(hoverTimer);
     hoverTimer = setTimeout(() => {
-      [...new Set(membersOf(card.getAttribute('data-key')).map(e => e.country))].forEach(OneEarth.prefetch);
+      const key = card.getAttribute('data-key');
+      OneEarth.threadDetail(key, membersOf(key)).catch(() => {});
     }, 180);
   });
   main.addEventListener('mouseout', () => clearTimeout(hoverTimer));

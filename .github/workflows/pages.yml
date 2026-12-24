@@ -33,6 +33,8 @@ jobs:
           cp viz/galaxy/{index,column,clock,force,spiral-now,spiral-past,tower}.html _site/galaxy/
           test -s _site/data/skeleton.json
           test -s _site/data/quiz.json
+          python3 viz/tools/build_threads.py _site
+          echo 'window.OE_THREAD_BUNDLES = true;' >> _site/data-core.js
       - uses: actions/upload-pages-artifact@v4
         with:
           path: _site

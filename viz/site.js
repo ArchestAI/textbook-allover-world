@@ -783,25 +783,45 @@ window.OneEarth = (function () {
      its prose (summary, quote, framing, source…) — merged into the very same
      objects the page already holds, so nothing needs re-wiring. A failed
      chunk is forgotten so the next open retries it. */
+  function mergeDetails(events, pair) {
+    var det = pair[0], ov = pair[1] || {};
+    events.forEach(function (e) {
+      var x = det[e.id];
+      if (!x) return;
+      Object.keys(x).forEach(function (k) {
+        if (k === 'title' || k === 'date') e[k] = Object.assign({}, e[k], x[k]);
+        else e[k] = x[k];
+      });
+      applyEventOverlay(e, ov[e.id]);
+      e.loaded = true;
+    });
+  }
+
+  // Hosted copies can fetch a thread without loading multiple entire countries.
+  var threadLoads = new Map();
+  function threadDetail(key, members) {
+    if (!window.OE_THREAD_BUNDLES) return detail(members);
+    if (!threadLoads.has(key)) {
+      var name = 'threads/' + encodeURIComponent(key) + '.json';
+      var promise = Promise.all([getJSON('data/' + name), overlayFor(name)])
+        .then(function (pair) {
+          if (!members.every(function (e) { return pair[0][e.id]; })) return detail(members);
+          mergeDetails(members, pair);
+          return members;
+        }, function () { return detail(members); });
+      threadLoads.set(key, promise);
+      promise.catch(function () { threadLoads.delete(key); });
+    }
+    return threadLoads.get(key);
+  }
+
   var countryLoads = {};
   function loadCountry(cc) {
     if (!countryLoads[cc]) {
       countryLoads[cc] = loadWorld().then(function (W) {
         if (!W.chunked) return W;
         return Promise.all([getJSON('data/detail/' + cc + '.json'), overlayFor('detail/' + cc + '.json')]).then(function (pair) {
-          var det = pair[0] || {}, ov = pair[1] || {};
-          W.events.forEach(function (e) {
-            if (e.country !== cc) return;
-            var x = det[e.id];
-            if (x) {
-              Object.keys(x).forEach(function (k) {
-                if (k === 'title' || k === 'date') e[k] = Object.assign({}, e[k], x[k]);
-                else e[k] = x[k];
-              });
-            }
-            applyEventOverlay(e, ov[e.id]);
-            e.loaded = true;
-          });
+          mergeDetails(W.events.filter(function (e) { return e.country === cc; }), pair);
           return W;
         });
       });
@@ -912,7 +932,7 @@ window.OneEarth = (function () {
 
   return {
     chrome: chrome, loadWorld: loadWorld, boot: boot, esc: esc,
-    detail: detail, prefetch: prefetch, layer: layer, quizPool: quizPool,
+    detail: detail, threadDetail: threadDetail, prefetch: prefetch, layer: layer, quizPool: quizPool,
     t: t, nf: nf, fmtYear: fmtYear, lang: LANG, locale: LOCALE,
     getTheme: getTheme, setTheme: setTheme,
     openGuide: openGuide, licenses: licenses, repo: REPO, staticPages: STATIC_PAGES,
